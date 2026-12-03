@@ -281,3 +281,8 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 .ticks{list-style:none;padding:0;margin:8px 0}.ticks li{padding:7px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .ticks label{display:flex;gap:10px;align-items:center;cursor:pointer}.ticks input{width:20px;height:20px;accent-color:var(--accent)}
 .ticks .scale{display:flex;gap:6px}.ticks .scale button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.ftree{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px;margin:6px 0 12px;text-align:center}
+.frow{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.fline{width:2px;height:16px;background:var(--accent);margin:4px auto;opacity:.5}
+.fp{display:inline-flex;flex-direction:column;align-items:center;background:var(--card);border:2px solid var(--accent);border-radius:999px;padding:6px 14px;min-width:70px;line-height:1.2}
+.fp small{font-size:11px;color:var(--muted)}

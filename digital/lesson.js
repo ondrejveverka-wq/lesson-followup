@@ -135,11 +135,14 @@
     }
   };
   R.vocab = function (b, sec) {
+    instr(sec, b);
     var wrap = el("div", "tablewrap");
     var t = el("table", "vocab");
-    t.innerHTML = "<thead><tr><th>Word</th><th>Meaning</th><th>Example</th><th class=\"cz\">Czech</th></tr></thead>";
+    /* a column that is empty in every row is left out */
+    var has = [1, 2, 3].map(function (k) { return b.rows.some(function (r) { return r[k]; }); });
+    t.innerHTML = "<thead><tr><th>Word</th>" + (has[0] ? "<th>Meaning</th>" : "") + (has[1] ? "<th>Example</th>" : "") + (has[2] ? "<th class=\"cz\">Czech</th>" : "") + "</tr></thead>";
     var tb = el("tbody");
-    b.rows.forEach(function (r) { tb.append(el("tr", "", "<td><b>" + esc(r[0]) + "</b></td><td>" + esc(r[1]) + "</td><td><i>" + esc(r[2]) + "</i></td><td class=\"cz\">" + esc(r[3]) + "</td>")); });
+    b.rows.forEach(function (r) { tb.append(el("tr", "", "<td><b>" + esc(r[0]) + "</b></td>" + (has[0] ? "<td>" + esc(r[1]) + "</td>" : "") + (has[1] ? "<td><i>" + esc(r[2]) + "</i></td>" : "") + (has[2] ? "<td class=\"cz\">" + esc(r[3]) + "</td>" : ""))); });
     t.append(tb); wrap.append(t); sec.append(wrap);
   };
   R.video = function (b, sec) {
