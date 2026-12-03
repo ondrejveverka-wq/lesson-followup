@@ -10,6 +10,8 @@ var LIB=[
 {
 "id": "halloween-bundle",
 "k": "free",
+"dig": "digital/lesson.html?l=fear-ladder",
+"digl": "Digital: The Fear Ladder",
 "t": "Halloween bundle",
 "m": "4 lessons · PDF + audio",
 "d": "Four lessons with audio: The Fear Ladder, Monster Day, Halloween Story and Dispatch Desk.",
@@ -590,6 +592,7 @@ var LIB=[
 {
 "id": "mr-fox",
 "k": "bundle",
+"dig": "digital/lesson.html?l=mr-fox",
 "t": "Who Is Mr. Fox?",
 "m": "A1-A2 · 60-80 min",
 "d": "A detective lesson: a strange new neighbour, three witnesses and the present simple with he and she. Inside: Student Book, Teacher Book, listening.",
@@ -655,7 +658,7 @@ function buttons(it,i){
   if(it.k==="free") return '<a class="mini go" href="'+it.href+'">Open the lesson</a>';
   if(it.etsy) b+='<a class="mini etsy" href="'+esc(it.etsy)+'" target="_blank" rel="noopener">Buy on Etsy'+(it.price?' · '+esc(it.price):'')+'</a>';
   if(it.u) b+='<a class="mini uc" href="'+esc(it.u)+'" target="_blank" rel="noopener">Učitelnice</a>';
-  if(it.dig) b+='<a class="mini dig" href="'+esc(it.dig)+'">Digital version</a>';
+  if(it.dig) b+='<a class="mini dig" href="'+esc(it.dig)+'">'+esc(it.digl||'Digital version')+'</a>';
   return b+'<button class="mini want" type="button" data-i="'+i+'">I want this</button>';
 }
 function card(it,i){

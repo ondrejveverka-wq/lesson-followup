@@ -282,7 +282,7 @@
     st.g = st.g || {};
     var box = el("div", "wbox", "");
     box.setAttribute("aria-label", "Word box");
-    b.box.forEach(function (w) { var c = button(esc(w), "chip", function () { pick(c); }); c.dataset.w = w; dragChip(c, w); box.append(c); });
+    (b.box || []).forEach(function (w) { var c = button(esc(w), "chip", function () { pick(c); }); c.dataset.w = w; dragChip(c, w); box.append(c); });
     sec.append(box);
     var text = el("div", "story" + (b.lines ? " lines" : ""));
     if (b.heading) sec.append(el("h3", "sh", esc(b.heading)));

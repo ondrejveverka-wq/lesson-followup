@@ -93,7 +93,7 @@ window.LESSONS["art-crime"] = {
       intro: "Write one or two sentences for each question. Then tell your partner.",
       teacher: "Quick class vote: which moment was the plot twist? No right answers. Likely twists: \"I painted it myself\"; Bakelite in the paint; famous Vermeers were fakes. Accept any answer with a reason. Nobody can name a twist: \"What surprised you most? The confession or the Bakelite?\" Let go: all accuracy.",
       questions: ["Which moment was the plot twist?", "Which moment made the story most interesting for you? Why?"] },
-    { type: "story", title: "1.6 Which verb? · Exercise 12", level: "Medium", img: "ink_1.6.png",
+    { type: "story", lines: true, title: "1.6 Which verb? · Exercise 12", level: "Medium", img: "ink_1.6.png",
       instr: "Complete the sentences with the correct form of the verbs in the box. Use each verb once.", cz: "Doplň věty správným tvarem sloves z rámečku. Každé sloveso použij jednou.",
       teacher: "Fix: discover for sentence 3. Ask \"Did they see something new, or did they learn a fact?\"",
       box: ["notice", "suspect", "find out", "discover", "realise"],
@@ -146,7 +146,7 @@ window.LESSONS["art-crime"] = {
       questions: ["I can retell the Van Meegeren case in my own words.", "I can explain the difference between noticed and realised.", "I can say how sure I am about the past with must have / might have / can't have.", "I can say must've naturally."] }
   ]},
   { label: "Take-home", blocks: [
-    { type: "story", title: "Take-home 1", level: "Easy", instr: "Complete with the correct form of the verbs in the box.", cz: "Doplň správný tvar sloves z rámečku.",
+    { type: "story", lines: true, title: "Take-home 1", level: "Easy", instr: "Complete with the correct form of the verbs in the box.", cz: "Doplň správný tvar sloves z rámečku.",
       box: ["notice", "suspect", "find out", "discover", "realise"],
       text: "1. I {1} a small scratch on my new car.\n2. I {2} my flatmate had used my shampoo, but I couldn't prove it.\n3. I {3} from a friend that the concert was cancelled.\n4. Scientists {4} a new species of frog in the rainforest.\n5. Halfway to work, I {5} I had left the oven on.",
       answers: { 1: ["noticed"], 2: ["suspected"], 3: ["found out"], 4: ["discovered"], 5: ["realised", "realized"] } },
