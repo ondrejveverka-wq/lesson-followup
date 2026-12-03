@@ -10,6 +10,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=10">
+<style>
+.dsec{margin:22px 0 30px}
+.dsec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.dsec h2,.exh{font:700 26px Georgia,"Times New Roman",serif;margin:0 0 12px}
+.dsec h2 span{font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#C8481A;color:#fff;border-radius:999px;padding:4px 8px;vertical-align:middle}
+.dsec-h a{font-weight:600;color:#C8481A}
+.drow{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.dl-card{display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;box-shadow:0 5px 0 rgba(0,0,0,.07);border:1px solid rgba(0,0,0,.08);transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s}
+.dl-card:hover{transform:translateY(-5px);box-shadow:0 10px 0 rgba(0,0,0,.08)}
+.dl-card img{width:100%;height:150px;object-fit:cover;display:block}
+.dl-card div{padding:12px 14px 14px;border-top:6px solid var(--c)}
+.dl-card small{font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.dl-card b{display:block;font:700 20px Georgia,serif;margin:4px 0}
+.dl-card i{color:#555;font-size:14px}
+</style>
 </head>
 <body data-sec="practice">
 <div class="topswitch" role="navigation" aria-label="Choose a section">
@@ -19,7 +34,12 @@
 <div class="wrap">
   <p class="eyebrow">Interactive exercises</p>
   <h1>Practice your English, <em>by playing.</em></h1>
-  <p class="sub">Pick an exercise. No login, no sign-up. Works on your phone.</p>
+  <p class="sub">Pick an exercise or a whole lesson. No login, no sign-up. Works on your phone.</p>
+  <section class="dsec" aria-labelledby="dlh">
+    <div class="dsec-h"><h2 id="dlh">Digital lessons <span>new</span></h2><a href="../digital/index.html">All digital lessons ›</a></div>
+    <div class="drow" id="drow"></div>
+  </section>
+  <h2 class="exh">Exercises</h2>
   <div class="filters" id="filters"></div>
   <div class="list" id="list"></div>
 </div>
@@ -31,7 +51,13 @@
 <script src="exercises-pictures2.js"></script>
 <script src="exercises-notion.js?v=1"></script>
 <script src="exercises-notion2.js?v=1"></script>
+<script src="exercises-notion3.js?v=1"></script>
 <script src="app.js?v=8"></script>
-<script>startIndex()</script>
+<script src="../digital/catalog.js?v=1"></script>
+<script>startIndex();
+(function(){var r=document.getElementById("drow");if(!r)return;function e(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+(window.DIGITAL||[]).forEach(function(x){var a=document.createElement("a");a.className="dl-card";a.href="../digital/lesson.html?l="+encodeURIComponent(x.slug);a.style.setProperty("--c",x.color);
+var src=/^\.\.\//.test(x.cover)?x.cover.replace("../","../"):"../digital/"+x.cover;
+a.innerHTML='<img src="'+e(src)+'" alt="" loading="lazy"><div><small>'+e(x.level)+' · '+e(x.topic)+'</small><b>'+e(x.title)+'</b><i>'+e(x.sub)+'</i></div>';r.appendChild(a)})})();</script>
 </body>
 </html>
