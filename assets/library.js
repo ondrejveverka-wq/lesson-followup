@@ -559,6 +559,7 @@ var LIB=[
 },
 {
 "id": "animal-clock",
+"dig": "digital/lesson.html?l=animal-clock",
 "k": "bundle",
 "t": "The Animal Clock: How often do you...?",
 "m": "A2 · grammar + speaking",
@@ -653,7 +654,7 @@ function buttons(it,i){
   if(it.k==="free") return '<a class="mini go" href="'+it.href+'">Open the lesson</a>';
   if(it.etsy) b+='<a class="mini etsy" href="'+esc(it.etsy)+'" target="_blank" rel="noopener">Buy on Etsy'+(it.price?' · '+esc(it.price):'')+'</a>';
   if(it.u) b+='<a class="mini uc" href="'+esc(it.u)+'" target="_blank" rel="noopener">Učitelnice</a>';
-  if(it.dig) b+='<a class="mini dig" href="'+esc(it.dig)+'">Try Part 1 free</a>';
+  if(it.dig) b+='<a class="mini dig" href="'+esc(it.dig)+'">Digital version</a>';
   return b+'<button class="mini want" type="button" data-i="'+i+'">I want this</button>';
 }
 function card(it,i){
@@ -720,7 +721,7 @@ var ta=dlg.querySelector("textarea"),what=dlg.querySelector(".what"),subj="";
 function openAsk(title){
   subj=title?("I want this: "+title):"A question about your lessons";
   what.textContent=title||"your lessons";
-  ta.value="Hi Ondřej,\n\n"+(title?"I really like \""+title+"\" and I want it. How can I get it?":"I have a question.")+"\n\nThank you!\n";
+  ta.value="Hi Ondřej,\n\n"+(title?"I really like \""+title+"\" and I want it. Could you send me the PDF, and the digital lesson and practice exercises if there are any?":"I have a question.")+"\n\nThank you!\n";
   if(dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","");
   var cb=dlg.querySelector(".copy"); cb.textContent="Copy message"; clearTimeout(cb._t);
   ta.scrollTop=0; ta.focus({preventScroll:true}); ta.setSelectionRange(0,0); ta.scrollTop=0;

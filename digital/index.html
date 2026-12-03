@@ -2,31 +2,31 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Digital lessons · English Coffee Break</title>
-<meta name="theme-color" content="#FFD966">
+<meta name="theme-color" content="#C8481A">
 <meta name="description" content="Interactive English lessons for adults: drag and drop, clickable gaps, speaking questions. Use them on a projector, a shared screen or one tablet.">
-<link rel="icon" type="image/svg+xml" href="../assets/favicon-lessons.svg?v=5">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon-practice.svg?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=10"><link rel="stylesheet" href="lesson.css?v=1"></head>
-<body data-sec="lessons" class="t-lessons dig"><div class="topswitch" role="navigation" aria-label="Choose a section">
+<link rel="stylesheet" href="../assets/style.css?v=10"><link rel="stylesheet" href="lesson.css?v=4"></head>
+<body data-sec="practice" class="t-practice dig"><div class="topswitch" role="navigation" aria-label="Choose a section">
 <a class="ts-tool" href="../index.html"><b>Follow-up tool</b><span>Lesson e-mails that write themselves</span></a>
-<a class="ts-lessons" href="../lessons.html" aria-current="page"><b>Lesson plans</b><span>Lessons for teachers</span></a><a class="ts-practice" href="../practice/index.html"><b>Practice</b><span>Interactive exercises for students</span></a></div>
+<a class="ts-lessons" href="../lessons.html"><b>Lesson plans</b><span>Lessons for teachers</span></a><a class="ts-practice" href="../practice/index.html" aria-current="page"><b>Practice</b><span>Interactive exercises for students</span></a></div>
 <main class="wrapl">
-<header class="lhead"><a class="back" href="../lessons.html">‹ Lesson plans</a>
-<p class="eyebrow">Digital lessons</p><h1>Teach it on a screen.</h1>
-<p class="summary">The same lessons as the PDFs, made clickable: drag words into gaps, check answers, sort and talk. Use them on a projector, a shared screen online, or one tablet in a private lesson. Teacher notes and answers are one click away.</p></header>
+<header class="lhead"><a class="back" href="../practice/index.html">‹ Practice</a>
+<p class="eyebrow">Digital lessons</p><h1>Whole lessons, made clickable.</h1>
+<p class="summary">Each lesson looks like its PDF, but you click, drag, listen and play. Use it on a projector, a shared screen online, or alone on a phone. Your answers and notes stay on your device. Teachers: press <b>Share with students</b> inside a lesson to get a link that sends you their results.</p></header>
 <div id="dlist" class="dlist"></div>
-<p class="soon">More lessons are coming. Want one as a digital lesson first? <a href="mailto:onrejveverka@gmail.com?subject=Digital%20lesson%20request">Tell me which.</a></p>
+<p class="soon">More lessons are coming.</p>
 </main>
 <footer><div class="in"><span>© Ondřej Veverka · English Coffee Break. Please don't resell these lessons or share them as your own.</span>
 <span><a href="../privacy.html">Privacy policy</a> · <a href="../terms.html">Terms</a></span></div></footer>
-<script src="lessons-data.js?v=1"></script>
+<script src="catalog.js?v=1"></script>
 <script>
-(function(){var box=document.getElementById("dlist"),L=window.LESSONS||{};
+(function(){var box=document.getElementById("dlist");
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-Object.keys(L).forEach(function(k){var x=L[k],n=0;x.parts.forEach(function(p){n+=p.blocks.length});
-var a=document.createElement("a");a.className="dcard";a.href="lesson.html?l="+encodeURIComponent(k);
-a.innerHTML='<img src="'+esc(x.cover)+'" alt="" width="240" height="320"><div><p class="meta"><span>'+esc(x.level)+'</span><span>'+esc(x.minutes)+' min</span><span>'+n+' steps</span></p><h2>'+esc(x.title)+'</h2><p>'+esc(x.summary)+'</p><span class="lbtn">Open the lesson ›</span></div>';
+(window.DIGITAL||[]).forEach(function(x){
+var a=document.createElement("a");a.className="dcard";a.href="lesson.html?l="+encodeURIComponent(x.slug);a.style.borderTop="8px solid "+x.color;
+a.innerHTML='<img src="'+esc(x.cover)+'" alt="" width="240" height="160" loading="lazy"><div><p class="meta"><span>'+esc(x.level)+'</span><span>'+esc(x.topic)+'</span><span>'+esc(x.minutes)+' min</span></p><h2>'+esc(x.title)+'</h2><p><i>'+esc(x.sub)+'</i></p><p>'+esc(x.summary)+'</p><span class="lbtn" style="background:'+x.color+';border-color:'+x.color+'">Open the lesson ›</span></div>';
 box.appendChild(a)});})();
 </script>
 </body></html>

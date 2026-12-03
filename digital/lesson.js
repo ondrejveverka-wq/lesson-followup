@@ -1,14 +1,27 @@
-/* Digital lesson player: reads window.LESSONS[slug] (lessons-data.js) and builds the page.
+/* Digital lesson player: loads lessons/<slug>.js (window.LESSONS[slug]) and builds the page in that lesson's own design.
    Student mode: answers and notes are saved in this browser (localStorage) only.
    A teacher link (?t=...) carries the teacher's name and e-mail, so the student can send the result to them. */
 (function () {
   "use strict";
   var EMAIL = "onrejveverka@gmail.com";
   var params = new URLSearchParams(location.search);
-  var slug = params.get("l");
-  var L = window.LESSONS && window.LESSONS[slug];
+  var slug = params.get("l") || "";
+  if (!/^[a-z0-9-]+$/.test(slug)) { location.replace("index.html"); return; }
+  window.LESSONS = window.LESSONS || {};
+  if (window.LESSONS[slug]) start();
+  else {
+    var sc = document.createElement("script");
+    sc.src = "lessons/" + slug + ".js?v=" + (window.DL_V || 1);
+    sc.onload = function () { if (window.LESSONS[slug]) start(); else location.replace("index.html"); };
+    sc.onerror = function () { location.replace("index.html"); };
+    document.head.appendChild(sc);
+  }
+
+  function start() {
+  var L = window.LESSONS[slug];
   var root = document.getElementById("lesson");
-  if (!L) { location.replace("index.html"); return; }
+  var IMG = "lessons/" + slug + "/";
+  function img(src) { return /^(https?:|\.\.\/|\/)/.test(src) ? src : IMG + src; }
 
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -18,6 +31,14 @@
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
 
   document.title = L.title + " · Digital lesson · English Coffee Break";
+
+  /* ---------- the lesson's own design (colours and fonts from its PDF) ---------- */
+  var TH = L.theme || {};
+  var VARS = { ink: "--ink", ink2: "--ink2", muted: "--muted", accent: "--accent", gold: "--gold", warm: "--warm", page: "--page", card: "--card", soft: "--soft", soft2: "--soft2", line: "--line", th: "--th", thInk: "--th-ink", hero: "--hero", heroInk: "--hero-ink", heroEyebrow: "--hero-eyebrow", hf: "--hf" };
+  Object.keys(VARS).forEach(function (k) { if (TH[k]) document.body.style.setProperty(VARS[k], TH[k]); });
+  if (TH.bf) { document.body.style.setProperty("--bf", TH.bf); document.body.style.fontFamily = TH.bf; }
+  if (TH.fonts) { var lk = document.createElement("link"); lk.rel = "stylesheet"; lk.href = TH.fonts; document.head.appendChild(lk); }
+  if (TH.bar) { var mt = document.querySelector('meta[name="theme-color"]'); if (mt) mt.content = TH.bar; }
 
   /* ---------- teacher link ---------- */
   function encodeT(name, mail) {
@@ -99,6 +120,19 @@
   R.discuss = function (b, sec) {
     if (b.intro) sec.append(el("p", "", esc(b.intro)));
     var ol = el("ol", "talk"); b.questions.forEach(function (q) { ol.append(el("li", "", esc(q))); }); sec.append(ol);
+    if (b.timer) {
+      var left = b.timer, iv = null;
+      var c = el("div", "counter"), num = el("span", "n", fmt(left));
+      function fmt(x) { return Math.floor(x / 60) + ":" + ("0" + (x % 60)).slice(-2); }
+      var go = button("▶ Start " + b.timer + " s", "", function () {
+        if (iv) { clearInterval(iv); iv = null; go.innerHTML = "▶ Go on"; return; }
+        if (left <= 0) left = b.timer;
+        go.innerHTML = "❚❚ Pause";
+        iv = setInterval(function () { left--; num.textContent = fmt(left); if (left <= 0) { clearInterval(iv); iv = null; num.textContent = "Time!"; go.innerHTML = "▶ Again"; c.classList.add("bump"); } }, 1000);
+      });
+      c.append(el("span", "", "⏱"), num, go, button("Reset", "light", function () { clearInterval(iv); iv = null; left = b.timer; num.textContent = fmt(left); go.innerHTML = "▶ Start " + b.timer + " s"; }));
+      sec.append(c);
+    }
   };
   R.vocab = function (b, sec) {
     var wrap = el("div", "tablewrap");
@@ -353,8 +387,244 @@
     };
   };
 
+  /* ---------- games and listening ---------- */
+  /* flip cards: tap to turn */
+  R.cards = function (b, sec) {
+    instr(sec, b);
+    var g = el("div", "fcards");
+    b.cards.forEach(function (c) {
+      var x = el("button", "fcard"); x.type = "button";
+      x.innerHTML = '<div class="in"><div class="f">' + (c.img ? '<img src="' + esc(img(c.img)) + '" alt="" loading="lazy">' : "") + "<small>" + esc(c.label || "Read this") + "</small><p>" + esc(c.front) + '</p><span class="tap">Tap to turn ↻</span></div><div class="b"><small>' + esc(c.backLabel || "Then ask") + "</small><p>" + esc(c.back) + '</p><span class="tap">Tap to turn back ↻</span></div></div>';
+      x.onclick = function () { x.classList.toggle("flip"); };
+      g.append(x);
+    });
+    sec.append(g);
+  };
+
+  /* Who am I? clue game: say the clue, type the How often question, then guess */
+  R.whoami = function (b, sec, id, st) {
+    instr(sec, b);
+    st.done = st.done || {};
+    var wrap = el("div", "wai");
+    var stage = el("div", "wstage");
+    var animals = el("div", "animals");
+    var total = 0, got = 0, played = 0, ms = [];
+    var cur = null, step = 0, guessed = false;
+    function q(s) { return norm(s).replace(/[?!.]+$/, "").replace(/\s+/g, " "); }
+    function pts() { return Math.max(1, 3 - step); }
+    function finish(ok, a) {
+      guessed = true; played++; total += 3;
+      var p = ok ? pts() : 0; got += p;
+      if (!ok) ms.push(cur.name + " (you said " + a + ")");
+      st.done[cur.name] = p; save();
+      stage.innerHTML = "";
+      var big = el("div", "wbig");
+      big.innerHTML = (cur.card ? '<img src="' + esc(img(cur.card)) + '" alt="">' : "") + "<div><p class=\"verdict " + (ok ? "ok" : "") + "\">" + (ok ? "✓ Yes! It's the " + esc(cur.name) + ". +" + p + " points" : "It's the " + esc(cur.name) + ".") + "</p>" + (cur.cz ? '<p class="cz">' + esc(cur.cz) + "</p>" : "") + (b.after ? '<p class="follow"><span>?</span> ' + esc(b.after) + "</p>" : "") + "</div>";
+      stage.append(big);
+      [].forEach.call(animals.children, function (x) { x.disabled = true; if (x.dataset.n === cur.name) x.classList.add("ok"); });
+      stage.append(toolbar([left().length ? button("Next card ›", "", next) : null, button("Play again", "light", function () { st.done = {}; save(); rebuild(sec, b, id); })]));
+      report(id, got, total, ms.slice(), !left().length);
+    }
+    function left() { return b.animals.filter(function (a) { return !(a.name in st.done); }); }
+    function showClue() {
+      var c = cur.clues[step];
+      var box = el("div", "reveal");
+      box.innerHTML = '<p class="clue">Clue ' + (step + 1) + ": <b>" + esc(c.clue) + "</b></p><p class=\"small\">Ask the question first: <i>How often…?</i></p>";
+      var inp = el("input"); inp.type = "text"; inp.className = "ans"; inp.placeholder = "How often does it…?"; inp.setAttribute("aria-label", "Your question"); inp.spellcheck = false;
+      var res = el("div", "res");
+      function ok() {
+        res.innerHTML = ""; inp.disabled = true; inp.classList.add("ok");
+        res.append(el("p", "clue", "→ <b>" + esc(c.answer) + "</b>"));
+        tools.remove();
+        var more = step < cur.clues.length - 1;
+        res.append(el("p", "pts", "Guess now for " + pts() + " point" + (pts() === 1 ? "" : "s") + (more ? ", or get the next clue." : ".")));
+        if (more) res.append(toolbar([button("Next clue", "light", function () { this.parentNode.remove(); step++; showClue(); })]));
+      }
+      var tools = toolbar([
+        button("Ask", "", function () {
+          var v = q(inp.value);
+          if (c.q.some(function (x) { return v === q(x) || v.indexOf(q(x)) === 0; })) ok();
+          else {
+            res.innerHTML = "";
+            var hint = /\bdoes\b.*\b\w+s\b/.test(v) && !/\bdoes it\b$/.test(v) ? "After <b>does</b>: no -s on the verb." : "Start with <b>How often does it…?</b> (or <i>do</i> for more than one).";
+            res.append(el("p", "verdict", "Not quite. " + hint));
+            inp.classList.add("bad"); setTimeout(function () { inp.classList.remove("bad"); }, 600);
+          }
+        }),
+        button("Show me", "light", function () { inp.value = c.q[0]; ok(); })
+      ]);
+      inp.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); tools.firstChild.click(); } });
+      box.append(inp); box.append(tools); box.append(res);
+      stage.append(box); inp.focus({ preventScroll: true });
+    }
+    function next() {
+      var l = left(); if (!l.length) return;
+      cur = l[Math.floor(Math.random() * l.length)]; step = 0; guessed = false;
+      stage.innerHTML = "<p class=\"small\">Card " + (b.animals.length - l.length + 1) + " of " + b.animals.length + ". The animal is secret.</p>";
+      [].forEach.call(animals.children, function (x) { x.disabled = false; x.classList.remove("ok", "bad"); });
+      showClue();
+    }
+    b.animals.forEach(function (a) {
+      var x = button((a.icon ? '<img src="' + esc(img(a.icon)) + '" alt="">' : "") + esc(a.name), "", function () {
+        if (!cur || guessed) return;
+        if (!stage.querySelector(".clue b") || !stage.querySelector(".ans.ok")) { stage.querySelector(".ans") && stage.querySelector(".ans").focus(); return; }
+        if (a.name === cur.name) finish(true, a.name);
+        else { x.classList.add("bad"); x.disabled = true; if (step < cur.clues.length - 1) { ms.push(cur.name + ": guessed " + a.name + " first"); var nb = stage.querySelector(".brow .lbtn.light"); if (nb && nb.textContent === "Next clue") nb.click(); } else finish(false, a.name); }
+      });
+      x.dataset.n = a.name; animals.append(x);
+    });
+    wrap.append(stage);
+    wrap.append(el("p", "small", "<b>Your guess:</b>"));
+    wrap.append(animals);
+    sec.append(wrap);
+    Object.keys(st.done).forEach(function (n) { played++; total += 3; got += st.done[n]; });
+    if (left().length) { stage.append(toolbar([button(played ? "Next card ›" : "Take a card", "", next)])); if (played) stage.prepend(el("p", "small", played + " cards played.")); }
+    else stage.append(el("p", "verdict ok", "All cards played. " + got + " of " + total + " points."), toolbar([button("Play again", "light", function () { st.done = {}; save(); rebuild(sec, b, id); })]));
+    return function restore() { if (played) report(id, got, total, [], !left().length); };
+  };
+
+  /* True or false? */
+  R.truefalse = function (b, sec, id, st) {
+    instr(sec, b);
+    st.a = st.a || {};
+    var r = 0, done = 0, ms = [];
+    var g = el("div", "tf");
+    var fns = [];
+    b.items.forEach(function (it, n) {
+      var row = el("div", "tfi");
+      row.innerHTML = (it.img ? '<img src="' + esc(img(it.img)) + '" alt="" loading="lazy">' : "<span></span>") + '<div><p class="st">' + esc(it.s) + "</p></div>";
+      var body = row.lastChild, res = el("div", "res");
+      function answer(v) {
+        if (row.classList.contains("answered")) return;
+        row.classList.add("answered"); done++;
+        st.a[n] = v; save();
+        var ok = v === it.a; if (ok) r++; else ms.push(it.s + " → " + (it.a ? "TRUE" : "FALSE"));
+        [].forEach.call(btns.children, function (x) { x.disabled = true; if ((x.dataset.v === "1") === it.a) x.classList.add("ok"); else if ((x.dataset.v === "1") === v) x.classList.add("bad"); });
+        res.append(el("p", "verdict " + (ok ? "ok" : ""), (ok ? "✓ Right! " : "No. ") + "<b>" + (it.a ? "TRUE" : "FALSE") + "</b>" + (it.why ? " · " + esc(it.why) : "")));
+        var f = follow(it.ask); if (f) res.append(f);
+        report(id, r, b.items.length, ms.slice(), done === b.items.length);
+      }
+      var btns = toolbar([button("True", "opt", function () { answer(true); }), button("False", "opt", function () { answer(false); })]);
+      btns.children[0].dataset.v = "1"; btns.children[1].dataset.v = "0";
+      body.append(btns); body.append(res);
+      g.append(row);
+      fns[n] = answer;
+    });
+    sec.append(g);
+    sec.append(toolbar([button("Try again", "light", function () { rebuild(sec, b, id); })]));
+    return function restore() { Object.keys(st.a).forEach(function (n) { fns[n](st.a[n]); }); };
+  };
+
+  /* match with a drop-down */
+  R.match = function (b, sec, id, st) {
+    instr(sec, b);
+    st.s = st.s || {};
+    var ol = el("ol", "items match");
+    var sels = [];
+    b.items.forEach(function (it, n) {
+      var li = el("li", "item");
+      var sel = el("select"); sel.setAttribute("aria-label", it.q);
+      sel.innerHTML = '<option value="">choose…</option>' + b.options.map(function (o, i) { return '<option value="' + i + '">' + esc(o) + "</option>"; }).join("");
+      sel.onchange = function () { st.s[n] = sel.value; save(); sel.classList.remove("ok", "bad"); };
+      li.append(el("span", "lab", esc(it.q) + " → ")); li.append(sel);
+      ol.append(li); sels.push(sel);
+    });
+    sec.append(ol);
+    var out = el("div", "res");
+    var check = button("Check", "", function () {
+      var r = 0, ms = [];
+      sels.forEach(function (sel, n) { var ok = sel.value !== "" && +sel.value === b.items[n].a; sel.classList.toggle("ok", ok); sel.classList.toggle("bad", !ok); if (ok) r++; else ms.push(b.items[n].q + " → " + b.options[b.items[n].a]); });
+      st.ch = 1; save();
+      out.innerHTML = ""; out.append(el("p", "verdict " + (r === sels.length ? "ok" : ""), r + " of " + sels.length + " right" + (r === sels.length ? " ✓" : ". Fix the red ones.")));
+      report(id, r, sels.length, ms);
+    });
+    sec.append(toolbar([check])); sec.append(out);
+    whyBox(sec, b);
+    return function restore() { Object.keys(st.s).forEach(function (n) { if (sels[n]) sels[n].value = st.s[n]; }); if (st.ch) check.click(); };
+  };
+
+  /* listening: the browser reads the text aloud (normal or slow); the text stays hidden until "Show the text" */
+  R.listen = function (b, sec) {
+    sec.classList.add("listen");
+    instr(sec, b);
+    var sentences = b.text.match(/[^.!?]+[.!?]+["”]?\s*/g) || [b.text];
+    var script = el("div", "script");
+    script.innerHTML = sentences.map(function (t, i) { return '<span data-i="' + i + '">' + esc(t) + "</span>"; }).join("");
+    var can = "speechSynthesis" in window;
+    var player = el("div", "player");
+    var bars = el("span", "bars", "<i></i><i></i><i></i><i></i>");
+    var playing = false, idx = 0, rate = 0.92;
+    function voice() {
+      var vs = speechSynthesis.getVoices().filter(function (v) { return /^en[-_]/i.test(v.lang); });
+      var pref = ["Samantha", "Google US English", "Microsoft Aria", "Microsoft Jenny", "Daniel", "Karen", "Moira"];
+      for (var i = 0; i < pref.length; i++) { var f = vs.filter(function (v) { return v.name.indexOf(pref[i]) > -1; })[0]; if (f) return f; }
+      return vs.filter(function (v) { return /en[-_]US/i.test(v.lang); })[0] || vs[0];
+    }
+    function hl(i) { [].forEach.call(script.children, function (s) { s.classList.toggle("on", +s.dataset.i === i); }); }
+    function say() {
+      if (!playing) return;
+      if (idx >= sentences.length) { stop(); idx = 0; return; }
+      var u = new SpeechSynthesisUtterance(sentences[idx]);
+      var v = voice(); if (v) u.voice = v; u.lang = (v && v.lang) || "en-US"; u.rate = rate;
+      hl(idx);
+      u.onend = function () { idx++; say(); };
+      speechSynthesis.speak(u);
+    }
+    function stop() { playing = false; sec.classList.remove("playing"); playBtn.innerHTML = "▶ Listen"; speechSynthesis.cancel(); hl(-1); }
+    var playBtn = button("▶ Listen", "", function () {
+      if (playing) { stop(); return; }
+      playing = true; sec.classList.add("playing"); playBtn.innerHTML = "■ Stop"; speechSynthesis.cancel(); say();
+    });
+    var slow = button("🐢 Slow", "light", function () { rate = rate > 0.8 ? 0.72 : 0.92; slow.innerHTML = rate < 0.8 ? "🐇 Normal speed" : "🐢 Slow"; if (playing) { speechSynthesis.cancel(); playing = true; say(); } });
+    var again = button("⟲ From the start", "light", function () { idx = 0; if (playing) { speechSynthesis.cancel(); say(); } });
+    var showT = button("📄 Show the text", "light", function () { var on = sec.classList.toggle("show"); showT.innerHTML = on ? "📄 Hide the text" : "📄 Show the text"; });
+    if (can) { player.append(playBtn, bars, slow, again, showT); }
+    else { player.append(el("span", "", "This browser can't read aloud. Read the text instead.")); sec.classList.add("show"); }
+    sec.append(player); sec.append(script);
+    if (b.after) sec.append(el("p", "small", b.after));
+    window.addEventListener("pagehide", function () { if (can) speechSynthesis.cancel(); });
+  };
+
+  /* question chain: a ladder of starters and a link counter */
+  R.chain = function (b, sec, id, st) {
+    instr(sec, b);
+    if (b.steps) { var ol0 = el("ol", "talk"); b.steps.forEach(function (x) { ol0.append(el("li", "", x)); }); sec.append(ol0); }
+    var lad = el("div", "ladder");
+    b.ladder.forEach(function (r) { var d = el("div"); d.innerHTML = "<h4>" + esc(r.h) + "</h4><ol start=\"" + (r.start || 1) + "\">" + r.items.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ol>"; lad.append(d); });
+    sec.append(lad);
+    if (b.example) sec.append(el("p", "ex", b.example));
+    var n = 0;
+    var c = el("div", "counter");
+    var num = el("span", "n", "0");
+    var best = el("span", "small", "");
+    function show() { num.textContent = n; best.innerHTML = st.best ? "Best chain: <b>" + st.best + "</b>" + (b.goal ? " · try to beat " + b.goal + "!" : "") : (b.goal ? "Try to beat " + b.goal + "!" : ""); }
+    c.append(el("span", "", "Links:"), num,
+      button("+1 link", "", function () { n++; if (n > (st.best || 0)) { st.best = n; save(); } num.parentNode.classList.remove("bump"); void num.offsetWidth; show(); }),
+      button("Chain broke ↺", "light", function () { n = 0; show(); }), best);
+    sec.append(c); show();
+  };
+
+  /* survey: one question, five people */
+  R.survey = function (b, sec, id, st) {
+    instr(sec, b);
+    if (b.ideas) { var ul = el("ul", ""); b.ideas.forEach(function (x) { ul.append(el("li", "", esc(x))); }); sec.append(ul); }
+    st.r = st.r || [];
+    var qi = el("input"); qi.className = "ans"; qi.placeholder = "My question: How often…?"; qi.value = st.q || ""; qi.setAttribute("aria-label", "My question");
+    qi.oninput = function () { st.q = qi.value; save(); refreshResult(); };
+    sec.append(qi);
+    var t = el("table", "vocab"); t.innerHTML = "<thead><tr><th>#</th><th>Name</th><th>Answer</th></tr></thead>";
+    var tb = el("tbody");
+    for (var i = 0; i < (b.rows || 5); i++) (function (i) {
+      var tr = el("tr", "", "<td>" + (i + 1) + "</td>");
+      [0, 1].forEach(function (k) { var td = el("td"); var inp = el("input"); inp.className = "cell"; inp.value = (st.r[i] || [])[k] || ""; inp.oninput = function () { st.r[i] = st.r[i] || ["", ""]; st.r[i][k] = inp.value; save(); refreshResult(); }; td.append(inp); tr.append(td); });
+      tb.append(tr);
+    })(i);
+    t.append(tb); var tw = el("div", "tablewrap"); tw.append(t); sec.append(tw);
+    if (b.report) sec.append(el("p", "ex", b.report));
+  };
+
   /* my notes: under every block that asks the student to do or say something */
-  var NOTES_IN = { discuss: 1, text: 1, choose: 1, write: 1, story: 1, sort: 1, vocab: 1, grammar: 1, video: 1 };
+  var NOTES_IN = { discuss: 1, text: 1, choose: 1, write: 1, story: 1, sort: 1, vocab: 1, grammar: 1, video: 1, cards: 1, whoami: 1, truefalse: 1, match: 1, listen: 1, chain: 1 };
   function notes(sec, b, st) {
     if (!NOTES_IN[b.type]) return;
     var speak = b.type === "discuss";
@@ -389,6 +659,7 @@
     titles[id] = b.title;
     var st = stOf(id, b);
     sec.append(head(b));
+    if (b.img) { var bi = el("img", "bimg" + (b.imgBig ? " big" : "")); bi.src = img(b.img); bi.alt = ""; bi.loading = "lazy"; sec.append(bi); }
     extras(sec, b);
     var restore = (R[b.type] || R.text)(b, sec, id, st);
     notes(sec, b, st);
@@ -399,10 +670,11 @@
   var pending = [];
 
   /* ---------- page ---------- */
-  var top = el("header", "lhead");
+  var top = el("header", "lhead" + (TH.hero ? " lhero" : "") + (TH.heroLight ? " hlight" : "") + (L.heroImg ? " hasimg" : ""));
   top.innerHTML = '<a class="back" href="index.html">‹ Digital lessons</a>' +
-    '<div class="lt"><img src="' + esc(L.cover) + '" alt="" width="120" height="160"><div><p class="eyebrow">Digital lesson</p><h1>' + esc(L.title) + '</h1><p class="sub">' + esc(L.sub) + '</p><p class="meta"><span>' + esc(L.level) + "</span><span>" + esc(L.topic) + "</span><span>" + esc(L.minutes) + " min</span></p></div></div>" +
+    '<div class="lt"><img src="' + esc(img(L.cover)) + '" alt="" width="120" height="160"><div><p class="eyebrow">Digital lesson</p><h1>' + esc(L.title) + '</h1><p class="sub">' + esc(L.sub) + '</p><p class="meta"><span>' + esc(L.level) + "</span><span>" + esc(L.topic) + "</span><span>" + esc(L.minutes) + " min</span></p></div></div>" +
     '<p class="summary">' + esc(L.summary) + "</p>";
+  if (L.heroImg) { var hi0 = el("img", "heroimg"); hi0.src = img(L.heroImg); hi0.alt = ""; top.append(hi0); }
   root.append(top);
 
   /* name fields stay in step with each other */
@@ -448,7 +720,7 @@
     toc.append(el("p", "tp", esc(p.label)));
     p.blocks.forEach(function (b) {
       var id = "b" + (++n);
-      if (/^(choose|write|story|sort)$/.test(b.type)) nEx++;
+      if (/^(choose|write|story|sort|whoami|truefalse|match)$/.test(b.type)) nEx++;
       main.append(build(b, id));
       var a = el("a", "", esc(b.title)); a.href = "#" + id; toc.append(a);
     });
@@ -597,4 +869,5 @@
     [].forEach.call(main.querySelectorAll(".blk[id]"), function (s) { io.observe(s); });
   }
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && picked) pick(picked); });
+  }
 })();
