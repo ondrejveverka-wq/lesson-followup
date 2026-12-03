@@ -1,0 +1,593 @@
+/* Exercise engine. Each exercise type is one function: (exercise, stage, helpers) */
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, cls, text) => {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+};
+const shuffle = (a) => {
+  a = a.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = (Math.random() * (i + 1)) | 0;
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+/* Pictures: a text starting with "img:" shows a photo (img/<name>.jpg, or embedded data in the single-file build). */
+const picSrc = (name) => (window.IMG && window.IMG[name]) || `img/${name}.jpg`;
+const setContent = (node, text, cls) => {
+  if (typeof text === 'string' && text.startsWith('img:')) {
+    const i = document.createElement('img');
+    i.src = picSrc(text.slice(4));
+    i.alt = '';
+    i.className = cls || 'pic';
+    node.textContent = '';
+    node.append(i);
+  } else node.textContent = text;
+};
+const norm = (s) => s.trim().toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ');
+
+const TYPES = {
+  quiz: 'Multiple choice',
+  gap: 'Gap fill',
+  match: 'Matching',
+  flip: 'Flip cards',
+  wheel: 'Spin the wheel',
+  sort: 'Sorting',
+  order: 'Word order',
+  memory: 'Memory',
+};
+
+/* ---------- MATCHING: tap two tiles that belong together ---------- */
+function runMatch(ex, stage, h) {
+  const cards = shuffle(ex.pairs.flatMap(([a, b], i) => [{ t: a, i }, { t: b, i }]));
+  const grid = el('div', 'grid');
+  let sel = null, found = 0, tries = 0;
+  h.progress(0, ex.pairs.length);
+  cards.forEach((c) => {
+    const b = el('button', 'tile');
+    setContent(b, c.t, 'tilepic');
+    if (c.t.startsWith('img:')) b.classList.add('hasimg');
+    b.onclick = () => {
+      if (b.classList.contains('done')) return;
+      if (sel && sel.b === b) { b.classList.remove('sel'); sel = null; return; }
+      if (!sel) { sel = { c, b }; b.classList.add('sel'); return; }
+      tries++;
+      const first = sel;
+      sel = null;
+      if (first.c.i === c.i) {
+        first.b.classList.remove('sel');
+        first.b.classList.add('done');
+        b.classList.add('done');
+        found++;
+        h.progress(found, ex.pairs.length);
+        if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found + 2);
+      } else {
+        first.b.classList.remove('sel');
+        [first.b, b].forEach((x) => {
+          x.classList.add('shake');
+          setTimeout(() => x.classList.remove('shake'), 450);
+        });
+      }
+    };
+    grid.append(b);
+  });
+  stage.append(grid);
+}
+
+/* ---------- QUIZ: one question at a time ---------- */
+function runQuiz(ex, stage, h) {
+  const items = ex.shuffle === false ? ex.items : shuffle(ex.items);
+  let n = 0, score = 0;
+  const show = () => {
+    stage.innerHTML = '';
+    h.progress(n, items.length);
+    const it = items[n];
+    const card = el('div', 'card');
+    if (it.img) card.append(Object.assign(el('img', 'pic'), { src: picSrc(it.img), alt: '' }));
+    card.append(el('p', 'q', it.q));
+    const opts = el('div', 'opts');
+    const order = shuffle(it.options.map((o, i) => ({ o, i })));
+    order.forEach(({ o, i }) => {
+      const b = el('button', 'opt', o);
+      b.onclick = () => {
+        opts.querySelectorAll('button').forEach((x) => (x.disabled = true));
+        const right = i === it.answer;
+        if (right) score++;
+        b.classList.add(right ? 'ok' : 'bad');
+        if (!right) opts.children[order.findIndex((x) => x.i === it.answer)].classList.add('ok');
+        if (it.explain) card.append(el('p', 'hint', it.explain));
+        const next = el('div', 'row');
+        const nb = el('button', 'btn go', n === items.length - 1 ? 'Finish' : 'Next →');
+        nb.onclick = () => {
+          n++;
+          if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} correct.`, score >= items.length * 0.7); }
+          else show();
+        };
+        next.append(nb);
+        card.append(next);
+        nb.focus();
+      };
+      opts.append(b);
+    });
+    card.append(opts);
+    stage.append(card);
+  };
+  show();
+}
+
+/* ---------- GAP FILL: type the missing word ---------- */
+function runGap(ex, stage, h) {
+  const items = ex.shuffle === false ? ex.items : shuffle(ex.items);
+  let n = 0, score = 0;
+  const show = () => {
+    stage.innerHTML = '';
+    h.progress(n, items.length);
+    const it = items[n];
+    const answers = [].concat(it.answer);
+    const [pre, post = ''] = it.text.split('___');
+    const card = el('div', 'card');
+    if (it.img) card.append(Object.assign(el('img', 'pic'), { src: picSrc(it.img), alt: '' }));
+    const q = el('p', 'q');
+    const inp = el('input', 'gapin');
+    inp.autocomplete = 'off';
+    inp.autocapitalize = 'off';
+    inp.spellcheck = false;
+    inp.style.width = Math.max(6, Math.max(...answers.map((a) => a.length)) + 2) + 'ch';
+    q.append(pre, inp, post);
+    const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : '');
+    card.append(q, hint);
+    const row = el('div', 'row');
+    const check = el('button', 'btn', 'Check');
+    const reveal = el('button', 'btn ghost', 'Show answer');
+    reveal.style.display = 'none';
+    row.append(check, reveal);
+    card.append(row);
+    let wrong = 0, locked = false;
+    const advance = () => {
+      n++;
+      if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} right first time.`, score >= items.length * 0.7); }
+      else show();
+    };
+    const next = () => {
+      locked = true;
+      row.innerHTML = '';
+      const nb = el('button', 'btn go', n === items.length - 1 ? 'Finish' : 'Next →');
+      nb.onclick = advance;
+      row.append(nb);
+      nb.focus();
+    };
+    check.onclick = () => {
+      if (locked || !inp.value.trim()) return;
+      if (answers.some((a) => norm(a) === norm(inp.value))) {
+        inp.classList.remove('bad'); inp.classList.add('ok'); inp.disabled = true;
+        if (wrong === 0) score++;
+        hint.textContent = it.explain || '✓';
+        next();
+      } else {
+        wrong++;
+        inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
+        if (wrong >= 2) reveal.style.display = '';
+        inp.select();
+      }
+    };
+    reveal.onclick = () => {
+      inp.value = answers[0]; inp.disabled = true; inp.classList.add('ok');
+      hint.textContent = it.explain || '';
+      next();
+    };
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') check.click(); });
+    stage.append(card);
+    inp.focus();
+  };
+  show();
+}
+
+/* ---------- FLIP CARDS: front/back study ---------- */
+function runFlip(ex, stage, h) {
+  let cards = ex.cards.slice();
+  let n = 0;
+  const wrap = el('div', 'flipwrap');
+  const flip = el('div', 'flip');
+  const front = el('div', 'face front');
+  const back = el('div', 'face back');
+  flip.append(front, back);
+  wrap.append(flip);
+  const nav = el('div', 'nav');
+  const prev = el('button', 'btn ghost', '← Back');
+  const shuf = el('button', 'btn ghost', '🔀 Shuffle');
+  const nextb = el('button', 'btn', 'Next →');
+  nav.append(prev, shuf, nextb);
+  const paint = () => {
+    flip.classList.remove('on');
+    const [a, b, note] = cards[n];
+    setTimeout(() => {
+      setContent(front, a, 'facepic');
+      setContent(back, b, 'facepic');
+      front.classList.toggle('hasimg', a.startsWith('img:'));
+      if (note) back.append(el('small', '', note));
+    }, 120);
+    h.progress(n + 1, cards.length);
+  };
+  flip.onclick = () => flip.classList.toggle('on');
+  prev.onclick = () => { n = (n - 1 + cards.length) % cards.length; paint(); };
+  nextb.onclick = () => { n = (n + 1) % cards.length; paint(); };
+  shuf.onclick = () => { cards = shuffle(cards); n = 0; paint(); };
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') nextb.click();
+    if (e.key === 'ArrowLeft') prev.click();
+    if (e.key === ' ') { e.preventDefault(); flip.click(); }
+  });
+  stage.append(wrap, nav);
+  paint();
+}
+
+/* ---------- WHEEL: spin for a random prompt (great on the classroom screen) ---------- */
+function runWheel(ex, stage, h) {
+  const all = ex.items.slice();
+  let items = all.slice();
+  const colors = ['#1F3864', '#FFD966', '#2B5EA6', '#C8481A', '#B0512B', '#7A3E6B'];
+  const wrap = el('div', 'wheelwrap');
+  const cv = el('canvas', 'wheel');
+  cv.width = cv.height = 920;
+  wrap.append(el('div', 'pointer'), cv);
+  const draw = () => {
+    const c = cv.getContext('2d'), R = cv.width / 2, n = items.length, seg = (2 * Math.PI) / n;
+    c.clearRect(0, 0, cv.width, cv.height);
+    items.forEach((t, i) => {
+      c.beginPath();
+      c.moveTo(R, R);
+      c.arc(R, R, R - 6, -Math.PI / 2 + i * seg, -Math.PI / 2 + (i + 1) * seg);
+      c.closePath();
+      c.fillStyle = colors[i % colors.length];
+      c.fill();
+      c.strokeStyle = '#fff';
+      c.lineWidth = 6;
+      c.stroke();
+      c.save();
+      c.translate(R, R);
+      c.rotate(-Math.PI / 2 + (i + 0.5) * seg);
+      c.fillStyle = colors[i % colors.length] === '#FFD966' ? '#1B2A47' : '#fff';
+      c.font = `800 ${n > 10 ? 34 : 44}px Nunito, system-ui, sans-serif`;
+      c.textAlign = 'right';
+      c.textBaseline = 'middle';
+      c.fillText(t.length > 26 ? t.slice(0, 25) + '…' : t, R - 40, 0, R - 120);
+      c.restore();
+    });
+  };
+  const result = el('div', 'result', 'Spin the wheel!');
+  const row = el('div', 'row center');
+  const spin = el('button', 'btn go big', 'SPIN');
+  const label = el('label', 'check');
+  const remove = el('input');
+  remove.type = 'checkbox';
+  label.append(remove, ' Remove each pick');
+  row.append(spin, label);
+  let rot = 0, spinning = false, pending = null;
+  const picked = () => all.length - items.length + (pending != null ? 1 : 0);
+  spin.onclick = () => {
+    if (spinning) return;
+    if (pending != null) {
+      items.splice(pending, 1);
+      pending = null;
+      cv.style.transition = 'none';
+      rot = 0;
+      cv.style.transform = 'rotate(0deg)';
+      draw();
+      void cv.offsetWidth;
+    }
+    if (!items.length) return;
+    spinning = true;
+    spin.disabled = true;
+    result.textContent = '…';
+    rot += 1440 + Math.random() * 360;
+    cv.style.transition = 'transform 4.2s cubic-bezier(.12,.6,.1,1)';
+    cv.style.transform = `rotate(${rot}deg)`;
+    setTimeout(() => {
+      const seg = 360 / items.length;
+      const idx = Math.floor((((360 - (rot % 360)) % 360)) / seg) % items.length;
+      result.textContent = items[idx];
+      if (remove.checked) pending = idx;
+      h.progress(picked(), all.length);
+      spinning = false;
+      spin.disabled = false;
+      if (remove.checked && items.length - (pending != null ? 1 : 0) === 0) {
+        spin.disabled = true;
+        spin.textContent = 'ALL DONE';
+      }
+    }, 4300);
+  };
+  remove.onchange = () => {
+    if (!remove.checked && pending != null) pending = null;
+  };
+  draw();
+  h.progress(0, all.length);
+  stage.append(wrap, result, row);
+}
+
+/* ---------- SORT: tap a word, then tap the right box ---------- */
+function runSort(ex, stage, h) {
+  const all = ex.categories.flatMap((c, ci) => c.items.map((t) => ({ t, ci })));
+  const total = all.length;
+  let placed = 0, mistakes = 0, sel = null;
+  h.progress(0, total);
+  const pool = el('div', 'pool');
+  const buckets = el('div', 'buckets');
+  const shakeEl = (x) => {
+    x.classList.add('shake');
+    setTimeout(() => x.classList.remove('shake'), 450);
+  };
+  ex.categories.forEach((cat, ci) => {
+    const b = el('div', 'bucket');
+    b.style.setProperty('--c', ['#B0512B', '#C8481A', '#2B5EA6', '#9A7400'][ci % 4]);
+    b.append(el('h3', '', cat.name));
+    const list = el('div', 'blist');
+    b.append(list);
+    b.onclick = () => {
+      if (!sel) return;
+      if (sel.c.ci === ci) {
+        list.append(sel.b);
+        sel.b.classList.remove('sel');
+        sel.b.classList.add('placed');
+        sel = null;
+        placed++;
+        h.progress(placed, total);
+        if (placed === total) h.finish(`${total} sorted, ${mistakes} mistake${mistakes === 1 ? '' : 's'}.`, mistakes <= 2);
+      } else {
+        mistakes++;
+        shakeEl(b);
+        sel.b.classList.remove('sel');
+        sel = null;
+      }
+    };
+    buckets.append(b);
+  });
+  shuffle(all).forEach((c) => {
+    const b = el('button', 'chip', c.t);
+    b.onclick = () => {
+      if (b.classList.contains('placed')) return;
+      if (sel) sel.b.classList.remove('sel');
+      if (sel && sel.b === b) { sel = null; return; }
+      sel = { c, b };
+      b.classList.add('sel');
+    };
+    pool.append(b);
+  });
+  stage.append(pool, buckets);
+}
+
+/* ---------- WORD ORDER: build the sentence ---------- */
+function runOrder(ex, stage, h) {
+  const items = ex.shuffle === false ? ex.items : shuffle(ex.items);
+  let n = 0, score = 0;
+  const show = () => {
+    stage.innerHTML = '';
+    h.progress(n, items.length);
+    const it = items[n];
+    const words = it.text.split(/\s+/);
+    let mixed;
+    do { mixed = shuffle(words.map((w, i) => ({ w, i }))); }
+    while (words.length > 1 && mixed.every((m, i) => m.i === i));
+    const card = el('div', 'card');
+    card.append(el('p', 'hint', it.hint ? `🇨🇿 ${it.hint}` : 'Put the words in the right order.'));
+    const ans = el('div', 'slots answer');
+    const pool = el('div', 'slots');
+    mixed.forEach((m) => {
+      const b = el('button', 'word', m.w);
+      b.onclick = () => (b.parentNode === pool ? ans : pool).append(b);
+      pool.append(b);
+    });
+    const row = el('div', 'row');
+    const check = el('button', 'btn', 'Check');
+    const reveal = el('button', 'btn ghost', 'Show answer');
+    reveal.style.display = 'none';
+    row.append(check, reveal);
+    card.append(ans, pool, row);
+    let wrong = 0;
+    const next = () => {
+      row.innerHTML = '';
+      const nb = el('button', 'btn go', n === items.length - 1 ? 'Finish' : 'Next →');
+      nb.onclick = () => {
+        n++;
+        if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} right first time.`, score >= items.length * 0.7); }
+        else show();
+      };
+      row.append(nb);
+      nb.focus();
+    };
+    check.onclick = () => {
+      const got = [...ans.children].map((x) => x.textContent).join(' ');
+      if (norm(got) === norm(it.text)) {
+        ans.classList.add('ok');
+        pool.querySelectorAll('button').forEach((x) => (x.disabled = true));
+        ans.querySelectorAll('button').forEach((x) => (x.disabled = true));
+        if (wrong === 0) score++;
+        next();
+      } else {
+        wrong++;
+        shakeOnce(ans);
+        if (wrong >= 2) reveal.style.display = '';
+      }
+    };
+    reveal.onclick = () => {
+      [...pool.children, ...ans.children].forEach((x) => x.remove());
+      words.forEach((w) => { const b = el('button', 'word', w); b.disabled = true; ans.append(b); });
+      ans.classList.add('ok');
+      next();
+    };
+    stage.append(card);
+  };
+  const shakeOnce = (x) => {
+    x.classList.remove('shake');
+    void x.offsetWidth;
+    x.classList.add('shake');
+  };
+  show();
+}
+
+/* ---------- MEMORY: turn two cards, find the pairs ---------- */
+function runMemory(ex, stage, h) {
+  const cards = shuffle(ex.pairs.flatMap(([a, b], i) => [{ t: a, i }, { t: b, i }]));
+  const grid = el('div', 'grid mem');
+  let open = [], found = 0, tries = 0, lock = false;
+  h.progress(0, ex.pairs.length);
+  cards.forEach((c) => {
+    const b = el('button', 'tile memcard', '?');
+    b.onclick = () => {
+      if (lock || b.classList.contains('up') || b.classList.contains('done')) return;
+      b.textContent = c.t;
+      b.classList.add('up');
+      open.push({ c, b });
+      if (open.length < 2) return;
+      tries++;
+      const [x, y] = open;
+      open = [];
+      if (x.c.i === y.c.i) {
+        [x.b, y.b].forEach((e) => { e.classList.remove('up'); e.classList.add('done'); });
+        found++;
+        h.progress(found, ex.pairs.length);
+        if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found * 2);
+      } else {
+        lock = true;
+        setTimeout(() => {
+          [x.b, y.b].forEach((e) => { e.classList.remove('up'); e.textContent = '?'; });
+          lock = false;
+        }, 1000);
+      }
+    };
+    grid.append(b);
+  });
+  stage.append(grid);
+}
+
+const RUNNERS = {
+  match: runMatch, quiz: runQuiz, gap: runGap, flip: runFlip,
+  wheel: runWheel, sort: runSort, order: runOrder, memory: runMemory,
+};
+
+/* ---------- confetti ---------- */
+function confetti() {
+  const bits = ['🎉', '⭐', '✨', '🎊', '🍀'];
+  for (let i = 0; i < 40; i++) {
+    const c = el('span', 'confetti', bits[i % bits.length]);
+    c.style.left = Math.random() * 100 + 'vw';
+    c.style.animationDuration = 2 + Math.random() * 2 + 's';
+    c.style.animationDelay = Math.random() * 0.6 + 's';
+    document.body.append(c);
+    setTimeout(() => c.remove(), 5000);
+  }
+}
+
+/* ---------- player page ---------- */
+function startPlayer() {
+  const slug = new URLSearchParams(location.search).get('e');
+  const ex = window.EXERCISES && window.EXERCISES[slug];
+  const root = $('#app');
+  if (!ex) {
+    root.append(el('h1', '', 'Exercise not found'));
+    const a = el('a', '', '← All exercises');
+    a.href = 'index.html';
+    root.append(a);
+    return;
+  }
+  document.title = ex.title;
+  const top = el('div', 'top');
+  const back = el('a', 'btn ghost', '←');
+  back.href = 'index.html';
+  back.title = 'All exercises';
+  const title = el('h1', 'title', ex.title);
+  const fs = el('button', 'btn ghost', '⛶');
+  fs.title = 'Full screen';
+  fs.onclick = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen());
+  top.append(back, title, el('span', 'spacer'), fs);
+  const bar = el('div', 'bar');
+  const fill = el('i');
+  bar.append(fill);
+  const stage = el('div');
+  root.append(top);
+  if (ex.instructions) root.append(el('p', 'meta', ex.instructions));
+  root.append(bar, stage);
+
+  const helpers = {
+    progress: (n, total) => (fill.style.width = (total ? (n / total) * 100 : 0) + '%'),
+    finish: (msg, great) => {
+      if (great) confetti();
+      const o = el('div', 'fin');
+      const box = el('div', 'box');
+      box.append(el('p', 'big', great ? '🎉' : '👍'), el('h2', '', great ? 'Great job!' : 'Nice try!'), el('p', '', msg));
+      const row = el('div', 'row');
+      const again = el('button', 'btn go', 'Play again');
+      again.onclick = () => location.reload();
+      const all = el('a', 'btn ghost', 'All exercises');
+      all.href = 'index.html';
+      row.append(again, all);
+      box.append(row);
+      o.append(box);
+      document.body.append(o);
+    },
+  };
+  RUNNERS[ex.type](ex, stage, helpers);
+}
+
+/* ---------- index page ---------- */
+function startIndex() {
+  const list = $('#list');
+  const filters = $('#filters');
+  const entries = Object.entries(window.EXERCISES);
+  let level = 'all', type = 'all', pack = 'all';
+  const render = () => {
+    list.innerHTML = '';
+    entries
+      .filter(([, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || ex.level === level) && (pack === 'all' || ex.pack === pack))
+      .forEach(([slug, ex]) => {
+        const a = el('a', 'ex');
+        a.href = `play.html?e=${encodeURIComponent(slug)}`;
+        const head = el('div', 'exhead');
+        head.append(el('span', `badge t-${ex.type}`, TYPES[ex.type]));
+        if (ex.level) head.append(el('span', 'pill', ex.level));
+        a.append(head, el('h2', '', ex.title), el('p', '', ex.description || ''));
+        if (ex.pack) a.append(el('p', 'packtag', '📘 ' + ex.pack));
+        list.append(a);
+      });
+    if (!list.children.length) list.append(el('p', 'sub', 'Nothing here yet.'));
+  };
+  const group = (label, values, names, set) => {
+    const row = el('div', 'frow');
+    row.append(el('span', 'flabel', label));
+    ['all', ...values].forEach((v) => {
+      const b = el('button', 'fbtn' + (v === 'all' ? ' on' : ''), v === 'all' ? 'All' : names[v] || v);
+      b.onclick = () => {
+        set(v);
+        row.querySelectorAll('.fbtn').forEach((x) => x.classList.toggle('on', x === b));
+        render();
+      };
+      row.append(b);
+    });
+    filters.append(row);
+  };
+  const levels = [...new Set(entries.map(([, e]) => e.level).filter(Boolean))].sort();
+  const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t));
+  group('Level', levels, {}, (v) => (level = v));
+  group('Type', types, TYPES, (v) => (type = v));
+  const packs = [...new Set(entries.map(([, e]) => e.pack).filter(Boolean))].sort();
+  if (packs.length) {
+    const row = el('div', 'frow');
+    row.append(el('span', 'flabel', 'Lesson / topic'));
+    const sel = el('select', 'fsel');
+    sel.append(new Option('All lessons and topics', 'all'));
+    packs.forEach((p) => sel.append(new Option(p, p)));
+    sel.onchange = () => { pack = sel.value; render(); };
+    row.append(sel);
+    filters.append(row);
+  }
+  render();
+  const credit = el('p', 'credit');
+  credit.append('Photos: ');
+  const pa = el('a', '', 'Pixabay');
+  pa.href = 'https://pixabay.com';
+  pa.target = '_blank';
+  pa.rel = 'noopener';
+  credit.append(pa, ' (free to use under the Pixabay Content License).');
+  list.after(credit);
+}
