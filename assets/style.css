@@ -177,7 +177,7 @@ section[id]{scroll-margin-top:90px}
 .topswitch span{font-size:clamp(12px,1.5vw,14px);opacity:.8;line-height:1.25}
 .topswitch .ts-tool{background:#1F3864;color:#fff}
 .topswitch .ts-lessons{background:#FFD966;color:#1F3864}
-.topswitch .ts-practice{background:#1FA58F;color:#fff}
+.topswitch .ts-practice{background:#C8481A;color:#fff}
 @media(max-width:560px){.topswitch span{display:none}.topswitch a{padding:14px 6px}}
 .topswitch a[aria-current="page"]{border-bottom-color:#B0512B}
 .topswitch a:not([aria-current="page"]) b::after{content:" \203A"}

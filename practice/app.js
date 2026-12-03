@@ -227,7 +227,7 @@ function runFlip(ex, stage, h) {
 function runWheel(ex, stage, h) {
   const all = ex.items.slice();
   let items = all.slice();
-  const colors = ['#ff6b57', '#ffc93c', '#18b6a4', '#7c5cff', '#4aa3ff', '#ff8fb1'];
+  const colors = ['#1F3864', '#FFD966', '#2B5EA6', '#C8481A', '#B0512B', '#7A3E6B'];
   const wrap = el('div', 'wheelwrap');
   const cv = el('canvas', 'wheel');
   cv.width = cv.height = 920;
@@ -248,7 +248,7 @@ function runWheel(ex, stage, h) {
       c.save();
       c.translate(R, R);
       c.rotate(-Math.PI / 2 + (i + 0.5) * seg);
-      c.fillStyle = colors[i % colors.length] === '#ffc93c' ? '#1f2a44' : '#fff';
+      c.fillStyle = colors[i % colors.length] === '#FFD966' ? '#1B2A47' : '#fff';
       c.font = `800 ${n > 10 ? 34 : 44}px Nunito, system-ui, sans-serif`;
       c.textAlign = 'right';
       c.textBaseline = 'middle';
@@ -320,7 +320,7 @@ function runSort(ex, stage, h) {
   };
   ex.categories.forEach((cat, ci) => {
     const b = el('div', 'bucket');
-    b.style.setProperty('--c', ['#ff6b57', '#18b6a4', '#7c5cff', '#e6a800'][ci % 4]);
+    b.style.setProperty('--c', ['#B0512B', '#C8481A', '#2B5EA6', '#9A7400'][ci % 4]);
     b.append(el('h3', '', cat.name));
     const list = el('div', 'blist');
     b.append(list);
