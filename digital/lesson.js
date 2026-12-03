@@ -639,6 +639,36 @@
     if (b.report) sec.append(el("p", "ex", b.report));
   };
 
+  /* tick list: checkboxes, or a 1..scale rating per row (b.scale) */
+  R.tick = function (b, sec, id, st) {
+    instr(sec, b);
+    st.tk = st.tk || {};
+    var ul = el("ul", "ticks");
+    b.items.forEach(function (x, i) {
+      var li = el("li", "");
+      if (b.scale) {
+        li.append(el("span", "tl", esc(x)));
+        var g = el("span", "scale");
+        for (var n = 1; n <= b.scale; n++) (function (n) {
+          var bt = button(String(n), "small light" + (st.tk[i] === n ? " on" : ""), function () {
+            st.tk[i] = n; save();
+            [].forEach.call(g.children, function (c) { c.classList.toggle("on", +c.textContent === n); });
+          });
+          g.append(bt);
+        })(n);
+        li.append(g);
+      } else {
+        var lab = el("label", "");
+        var cb = el("input"); cb.type = "checkbox"; cb.checked = !!st.tk[i];
+        cb.onchange = function () { st.tk[i] = cb.checked; save(); };
+        lab.append(cb, document.createTextNode(" " + x));
+        li.append(lab);
+      }
+      ul.append(li);
+    });
+    sec.append(ul);
+  };
+
   /* my notes: under every block that asks the student to do or say something */
   var NOTES_IN = { discuss: 1, text: 1, choose: 1, write: 1, story: 1, sort: 1, vocab: 1, grammar: 1, video: 1, cards: 1, whoami: 1, truefalse: 1, match: 1, listen: 1, chain: 1 };
   function notes(sec, b, st) {

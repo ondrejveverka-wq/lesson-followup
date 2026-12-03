@@ -607,6 +607,7 @@ var LIB=[
 {
 "id": "passive-to-active",
 "k": "bundle",
+"dig": "digital/lesson.html?l=passive-to-active",
 "t": "Passive to Active: three speaking tasks",
 "m": "Low A2-B1 · speaking",
 "d": "For students who understand more than they can say: Chase the Word, Explain It and Squeeze It. Inside: Student Book and Teacher Book for each task.",
