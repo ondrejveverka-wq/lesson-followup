@@ -55,6 +55,7 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 .bad{color:var(--bad);text-decoration:line-through;text-decoration-thickness:1px}
 .tablewrap{overflow-x:auto}
 .nocz .cz{display:none}
+.czi{color:#6B5A1E;font-style:italic;font-size:15px;margin-top:-2px}
 .talk{font-size:18px;line-height:1.5;padding-left:22px}
 .talk li{margin:6px 0}
 
@@ -131,7 +132,9 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 .tonly,.tonly-inline{display:none}
 .teacher .tonly{display:block}
 .teacher .tonly-inline{display:inline-block}
-.tnote,.why{background:#F1ECFB;border-left:4px solid #7A5CC2;border-radius:0 8px 8px 0;padding:8px 12px;font-size:14px;margin:8px 0}
+.tnote{background:#F1ECFB;border-left:4px solid #7A5CC2;border-radius:0 8px 8px 0;padding:8px 12px;font-size:14px;margin:8px 0}
+.why{display:none;background:#E5F4EA;border-left:4px solid var(--ok);border-radius:0 8px 8px 0;padding:8px 12px;font-size:15px;margin:10px 0 4px;animation:rise .4s var(--pop) both}
+.blk.checked .why,.teacher .why{display:block}
 
 /* big text (projector) */
 .big .wrapl{max-width:1400px}
@@ -159,6 +162,35 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 @media (max-width:860px){.llayout{grid-template-columns:1fr}.toc{display:none}.blk{padding:18px 16px}.cols{grid-template-columns:1fr}.wbox{top:64px}}
 @media (max-width:560px){.lt img{width:84px}.dcard{grid-template-columns:1fr}.dcard img{max-width:180px}.lbar{top:0;gap:6px}.lbtn.tg{font-size:12px;padding:7px 9px}}
 @media (prefers-reduced-motion:reduce){.dig *{animation:none!important;transition:none!important}}
-@media print{.topswitch,.lbar,.toc,.brow,footer,.back,.bundle .brow{display:none!important}.dig{background:#fff}.blk{box-shadow:none;break-inside:avoid;animation:none}.llayout{display:block}.wbox{position:static}}
+@media print{.topswitch,.lbar,.toc,.brow,footer,.back,.bundle,.flag,.keep,.hello,.notes:not([open]),.finish .small,.namef{display:none!important}.printhead{display:block!important}.notes summary{list-style:none}.dig{background:#fff}.blk{box-shadow:none;break-inside:avoid;animation:none}.llayout{display:block}.wbox{position:static}}
 .dig .topswitch{position:relative}
 @media (max-width:560px){.lbar{position:static}.wbox{top:0}}
+
+/* student mode */
+.printhead{display:none;font:600 15px var(--bf);margin:10px 0}
+.hello{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:16px 20px;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;animation:rise .5s var(--pop) both}
+.hello p{margin:0;flex:1 1 320px}
+.namef{display:flex;flex-direction:column;gap:4px;font:600 13px var(--bf);color:var(--muted);margin:4px 0 10px;max-width:340px}
+.namef input,.share input{font:500 17px var(--bf);padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:#FFFEF8;color:var(--ink);width:100%}
+.namef input:focus,.share input:focus{outline:none;border-color:var(--accent)}
+.hello .namef{margin:0;flex:0 1 300px}
+.lbtn.tg.send{background:var(--ok);border-color:var(--ok);color:#fff}
+.notes{margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
+.notes summary{cursor:pointer;font:600 14px var(--bf);color:var(--accent);width:max-content}
+.notes .ans{margin-top:8px;font-size:16px}
+.flag{display:block;width:max-content;margin:12px 0 -6px auto;font:500 12px var(--bf);color:var(--muted);opacity:.75}
+.flag:hover{opacity:1;color:var(--bad)}
+.finish{border:2px solid var(--accent)}
+.finish h2{font:700 26px Georgia,serif;margin:0 0 10px}
+.result{white-space:pre-wrap;word-break:break-word;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#FBF8EC;border:1px solid var(--line);border-radius:10px;padding:12px 14px;max-height:320px;overflow:auto;margin:6px 0}
+.finish .small,.share .small{font-size:13px;color:var(--muted);margin:10px 0 0}
+.keep{font-size:14px;background:#EAF0FA;border-radius:10px;padding:10px 12px;margin:14px 0 0}
+.share{border:0;border-radius:18px;padding:0;max-width:520px;width:calc(100% - 32px);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.share::backdrop{background:rgba(27,42,71,.45)}
+.sh-in{padding:24px;position:relative;font-family:var(--bf)}
+.sh-in h2{font:700 24px Georgia,serif;margin:0 0 8px}
+.sh-in label{display:flex;flex-direction:column;gap:4px;font:600 13px var(--bf);color:var(--muted);margin:10px 0}
+.sh-in .x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--muted)}
+.sh-in .out{margin-top:12px}
+.sh-in .err{color:var(--bad);font-size:14px;margin:0}
+.big .notes .ans{font-size:22px}
