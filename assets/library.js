@@ -421,6 +421,7 @@ var LIB=[
 {
 "id": "etsy-4601750566",
 "k": "etsy",
+"dig": "digital/lesson.html?l=fear-ladder",
 "t": "The Fear Ladder, Lessons 1–2 (Halloween), B1–B2, Listening + Speaking",
 "m": "Etsy · PDF",
 "price": "€1.50",
@@ -434,7 +435,7 @@ var LIB=[
 "https://i.etsystatic.com/66575853/r/il/6106ad/8777529943/il_794xN.8777529943_qisc.jpg"
 ],
 "etsy": "https://www.etsy.com/listing/4601750566/the-fear-ladder-lessons-12-halloween",
-"u": ""
+"u": "https://www.ucitelnice.cz/produkt/121105"
 },
 {
 "id": "etsy-4579617834",
@@ -470,7 +471,7 @@ var LIB=[
 "https://i.etsystatic.com/66575853/r/il/c0aeac/8603453367/il_794xN.8603453367_5s80.jpg"
 ],
 "etsy": "https://www.etsy.com/listing/4579603270/esl-debate-lesson-b1-b2-8-debate-topics",
-"u": ""
+"u": "https://www.ucitelnice.cz/produkt/120659"
 },
 {
 "id": "etsy-4579586128",
@@ -511,6 +512,7 @@ var LIB=[
 {
 "id": "etsy-4577202811",
 "k": "etsy",
+"dig": "digital/lesson.html?l=usa-history",
 "t": "ESL US History Lesson B2 | Used To vs Past Continuous, BBC Listening + Audio",
 "m": "Etsy · PDF",
 "price": "€2.00",
@@ -524,7 +526,7 @@ var LIB=[
 "https://i.etsystatic.com/66575853/r/il/081dbd/8537808662/il_794xN.8537808662_fdoe.jpg"
 ],
 "etsy": "https://www.etsy.com/listing/4577202811/esl-us-history-lesson-b2-used-to-vs-past",
-"u": ""
+"u": "https://www.ucitelnice.cz/produkt/117167"
 },
 {
 "id": "etsy-4577193911",
@@ -587,7 +589,8 @@ var LIB=[
 "assets/thumbs/inside/art-crime-files-1.jpg",
 "assets/thumbs/inside/art-crime-files-2.jpg",
 "assets/thumbs/inside/art-crime-files-3.jpg"
-]
+],
+"u": "https://www.ucitelnice.cz/produkt/121998"
 },
 {
 "id": "mr-fox",
@@ -602,7 +605,8 @@ var LIB=[
 "assets/thumbs/inside/mr-fox-1.jpg",
 "assets/thumbs/inside/mr-fox-2.jpg",
 "assets/thumbs/inside/mr-fox-3.jpg"
-]
+],
+"u": "https://www.ucitelnice.cz/produkt/118700"
 },
 {
 "id": "passive-to-active",
@@ -635,6 +639,8 @@ var LIB=[
 },
 {
 "id": "dispatch-desk",
+"dig": "digital/lesson.html?l=dispatch-desk",
+"digl": "Digital: Volume 1",
 "k": "bundle",
 "t": "Dispatch Desk: English for logistics",
 "m": "Business English · 8 volumes",
@@ -657,8 +663,8 @@ function avg(id){var r=REV[id]||[];if(!r.length)return null;var t=0;r.forEach(fu
 function buttons(it,i){
   var b="";
   if(it.k==="free") return '<a class="mini go" href="'+it.href+'">Open the lesson</a>';
-  if(it.etsy) b+='<a class="mini etsy" href="'+esc(it.etsy)+'" target="_blank" rel="noopener">Buy on Etsy'+(it.price?' · '+esc(it.price):'')+'</a>';
   if(it.u) b+='<a class="mini uc" href="'+esc(it.u)+'" target="_blank" rel="noopener">Učitelnice</a>';
+  if(it.etsy) b+='<a class="mini etsy" href="'+esc(it.etsy)+'" target="_blank" rel="noopener">Buy on Etsy'+(it.price?' · '+esc(it.price):'')+'</a>';
   if(it.dig) b+='<a class="mini dig" href="'+esc(it.dig)+'">'+esc(it.digl||'Digital version')+'</a>';
   return b+'<button class="mini want" type="button" data-i="'+i+'">I want this</button>';
 }
