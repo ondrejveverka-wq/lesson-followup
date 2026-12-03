@@ -49,9 +49,9 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 .reading{font:19px/1.6 var(--hf);background:var(--soft);border-left:4px solid var(--gold);padding:14px 18px;border-radius:0 10px 10px 0}
 .board{font:600 20px/1.5 "Comic Sans MS","Chalkboard SE",var(--bf);background:#24443A;color:#F4F1E6;padding:16px 20px;border-radius:10px;display:inline-block}
 .gbox{background:var(--soft);border-color:var(--gold)}
-.gbox table,.vocab{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 12px}
-.gbox th,.gbox td,.vocab th,.vocab td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-.gbox th,.vocab th{background:var(--th);color:var(--th-ink);font-weight:600}
+.gbox table,.prose table,.vocab{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 12px}
+.gbox th,.gbox td,.prose th,.prose td,.vocab th,.vocab td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.gbox th,.prose th,.vocab th{background:var(--th);color:var(--th-ink);font-weight:600}
 .bad{color:var(--bad);text-decoration:line-through;text-decoration-thickness:1px}
 .tablewrap{overflow-x:auto}
 .nocz .cz{display:none}

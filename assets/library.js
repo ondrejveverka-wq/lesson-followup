@@ -575,6 +575,7 @@ var LIB=[
 {
 "id": "art-crime-files",
 "k": "bundle",
+"dig": "digital/lesson.html?l=art-crime",
 "t": "Art Crime Files, Case 1: The Vermeer in the Salt Mine",
 "m": "B1+-B2 · listening + speaking",
 "d": "A true art-crime case told as a detective file. Two lessons of listening, speaking and debate. Inside: Student Book, Teacher Book, Teacher Guide (colour and black and white).",

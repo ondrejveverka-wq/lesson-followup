@@ -115,11 +115,11 @@
 
   /* ---------- block renderers ---------- */
   var R = {};
-  R.text = function (b, sec) { sec.append(el("div", "prose", b.html)); };
+  R.text = function (b, sec) { instr(sec, b); sec.append(el("div", "prose", b.html)); };
   R.grammar = function (b, sec) { sec.classList.add("gbox"); sec.append(el("div", "prose", b.html)); };
   R.discuss = function (b, sec) {
     if (b.intro) sec.append(el("p", "", esc(b.intro)));
-    var ol = el("ol", "talk"); b.questions.forEach(function (q) { ol.append(el("li", "", esc(q))); }); sec.append(ol);
+    var ol = el("ol", "talk"); (b.questions || []).forEach(function (q) { ol.append(el("li", "", esc(q))); }); if (ol.children.length) sec.append(ol);
     if (b.timer) {
       var left = b.timer, iv = null;
       var c = el("div", "counter"), num = el("span", "n", fmt(left));
@@ -555,7 +555,8 @@
       au.addEventListener("ratechange", function () {});
       au.addEventListener("play", function () { sec.classList.add("playing"); });
       au.addEventListener("pause", function () { sec.classList.remove("playing"); });
-      pl.append(au, el("span", "bars", "<i></i><i></i><i></i><i></i>"), sl, stx);
+      pl.append(au, el("span", "bars", "<i></i><i></i><i></i><i></i>"), sl);
+      if (b.html || b.text) pl.append(stx);
       sec.append(pl);
       var scr = el("div", "script prose"); scr.innerHTML = b.html || esc(b.text);
       sec.append(scr);
