@@ -7,7 +7,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/favicon-practice.svg?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=10"><link rel="stylesheet" href="lesson.css?v=4"></head>
+<link rel="stylesheet" href="../assets/style.css?v=10"><link rel="stylesheet" href="lesson.css?v=5"></head>
 <body data-sec="practice" class="t-practice dig"><div class="topswitch" role="navigation" aria-label="Choose a section">
 <a class="ts-tool" href="../index.html"><b>Follow-up tool</b><span>Lesson e-mails that write themselves</span></a>
 <a class="ts-lessons" href="../lessons.html"><b>Lesson plans</b><span>Lessons for teachers</span></a><a class="ts-practice" href="../practice/index.html" aria-current="page"><b>Practice</b><span>Interactive exercises for students</span></a></div>
@@ -26,7 +26,7 @@
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 (window.DIGITAL||[]).forEach(function(x){
 var a=document.createElement("a");a.className="dcard";a.href="lesson.html?l="+encodeURIComponent(x.slug);a.style.borderTop="8px solid "+x.color;
-a.innerHTML='<img src="'+esc(x.cover)+'" alt="" width="240" height="160" loading="lazy"><div><p class="meta"><span>'+esc(x.level)+'</span><span>'+esc(x.topic)+'</span><span>'+esc(x.minutes)+' min</span></p><h2>'+esc(x.title)+'</h2><p><i>'+esc(x.sub)+'</i></p><p>'+esc(x.summary)+'</p><span class="lbtn" style="background:'+x.color+';border-color:'+x.color+'">Open the lesson ›</span></div>';
+a.innerHTML='<img src="'+esc(x.cover)+'" alt="" width="240" height="160" loading="lazy"><div><p class="meta"><span>'+esc(x.level)+'</span><span>'+esc(x.topic)+'</span><span>'+esc(x.minutes)+(/\d$/.test(x.minutes)?' min':'')+'</span></p><h2>'+esc(x.title)+'</h2><p><i>'+esc(x.sub)+'</i></p><p>'+esc(x.summary)+'</p><span class="lbtn" style="background:'+x.color+';border-color:'+x.color+'">Open the lesson ›</span></div>';
 box.appendChild(a)});})();
 </script>
 </body></html>

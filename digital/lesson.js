@@ -547,6 +547,21 @@
   R.listen = function (b, sec) {
     sec.classList.add("listen");
     instr(sec, b);
+    if (b.audio) {
+      var au = el("audio"); au.controls = true; au.preload = "none"; au.src = img(b.audio); au.style.width = "100%";
+      var pl = el("div", "player");
+      var sl = button("🐢 Slow", "light", function () { au.playbackRate = au.playbackRate < 1 ? 1 : 0.85; sl.innerHTML = au.playbackRate < 1 ? "🐇 Normal speed" : "🐢 Slow"; });
+      var stx = button("📄 Show the text", "light", function () { var on = sec.classList.toggle("show"); stx.innerHTML = on ? "📄 Hide the text" : "📄 Show the text"; });
+      au.addEventListener("ratechange", function () {});
+      au.addEventListener("play", function () { sec.classList.add("playing"); });
+      au.addEventListener("pause", function () { sec.classList.remove("playing"); });
+      pl.append(au, el("span", "bars", "<i></i><i></i><i></i><i></i>"), sl, stx);
+      sec.append(pl);
+      var scr = el("div", "script prose"); scr.innerHTML = b.html || esc(b.text);
+      sec.append(scr);
+      if (b.after) sec.append(el("p", "small", b.after));
+      return;
+    }
     var sentences = b.text.match(/[^.!?]+[.!?]+["”]?\s*/g) || [b.text];
     var script = el("div", "script");
     script.innerHTML = sentences.map(function (t, i) { return '<span data-i="' + i + '">' + esc(t) + "</span>"; }).join("");
@@ -672,7 +687,7 @@
   /* ---------- page ---------- */
   var top = el("header", "lhead" + (TH.hero ? " lhero" : "") + (TH.heroLight ? " hlight" : "") + (L.heroImg ? " hasimg" : ""));
   top.innerHTML = '<a class="back" href="index.html">‹ Digital lessons</a>' +
-    '<div class="lt"><img src="' + esc(img(L.cover)) + '" alt="" width="120" height="160"><div><p class="eyebrow">Digital lesson</p><h1>' + esc(L.title) + '</h1><p class="sub">' + esc(L.sub) + '</p><p class="meta"><span>' + esc(L.level) + "</span><span>" + esc(L.topic) + "</span><span>" + esc(L.minutes) + " min</span></p></div></div>" +
+    '<div class="lt"><img src="' + esc(img(L.cover)) + '" alt="" width="120" height="160"><div><p class="eyebrow">Digital lesson</p><h1>' + esc(L.title) + '</h1><p class="sub">' + esc(L.sub) + '</p><p class="meta"><span>' + esc(L.level) + "</span><span>" + esc(L.topic) + "</span><span>" + esc(L.minutes) + (/\d$/.test(L.minutes) ? " min" : "") + "</span></p></div></div>" +
     '<p class="summary">' + esc(L.summary) + "</p>";
   if (L.heroImg) { var hi0 = el("img", "heroimg"); hi0.src = img(L.heroImg); hi0.alt = ""; top.append(hi0); }
   root.append(top);
