@@ -66,6 +66,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "A2", pack: "Wedding",
     title: "Plan your dream (or crazy!) wedding",
     description: "Spin and decide with your partner.",
+    instructions: "Spin and decide with your partner.",
     items: ["Where?", "What food?", "What music?", "What clothes?", "How many guests?", "Where for the honeymoon?", "Who catches the bouquet?", "What do you say in your vows?"],
   },
 
@@ -174,6 +175,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "A2", pack: "Shopping",
     title: "Talk about shopping",
     description: "Spin and talk for one minute.",
+    instructions: "Spin and talk for one minute.",
     items: [
       "Online or in shops? Why?",
       "What do you usually buy on sale?",
@@ -321,6 +323,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "A2", pack: "Travel situations",
     title: "Plan a two-week holiday together",
     description: "Spin and agree with your partner.",
+    instructions: "Spin and agree with your partner.",
     items: ["Destination", "Accommodation", "How many people?", "Transport", "Food", "Price", "Activities there", "What do you pack?"],
   },
 });

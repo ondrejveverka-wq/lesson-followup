@@ -38,6 +38,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "B1", pack: "Giving feedback",
     title: "Talk about feedback",
     description: "Spin and answer. Then ask a follow-up question.",
+    instructions: "Spin and answer. Then ask a follow-up question.",
     items: [
       "A time someone gave you good feedback",
       "Is it easy for you to give feedback?",
@@ -85,6 +86,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "B1", pack: "Past simple and past continuous",
     title: "…when suddenly!",
     description: "Spin and finish the sentence with when + past simple.",
+    instructions: "Spin and finish the sentence with when + past simple.",
     items: [
       "The tiger was chasing a red ball when…",
       "The parrot was copying people's words when…",
@@ -165,6 +167,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "A2", pack: "Conjunctions: and, but, so, because",
     title: "Finish the sentence",
     description: "Spin, say the sentence, add and, but, so, because, when or where, and one more detail.",
+    instructions: "Spin, say the sentence, add and, but, so, because, when or where, and one more detail.",
     items: [
       "I like my job…", "I don't like vegetables…", "I want to travel…", "I'm learning English…",
       "I usually go to bed early…", "I want to save money…", "I can't decide…", "I'm going to start exercising…",

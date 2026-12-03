@@ -176,6 +176,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "A2", pack: "Present tenses for the future",
     title: "What are you doing…?",
     description: "Spin and answer with your real plans: I'm meeting…, I'm going…",
+    instructions: "Spin and answer with your real plans: I'm meeting…, I'm going…",
     items: ["this evening", "tomorrow morning", "on Saturday", "next week", "on your next holiday", "for your next birthday", "after this lesson", "next month"],
   },
 
@@ -387,6 +388,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "A2", pack: "Rooms, things and furniture",
     title: "Talk about your home",
     description: "Spin and talk for one minute.",
+    instructions: "Spin and talk for one minute.",
     items: [
       "What's your favourite room? Why?",
       "Which household item could you not live without?",

@@ -45,6 +45,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "A2", pack: "The UK and British English",
     title: "Talk about the UK",
     description: "Spin and answer in two or three sentences.",
+    instructions: "Spin and answer in two or three sentences.",
     items: [
       "Name the four nations of the UK",
       "What is understatement? Give an example",
@@ -112,6 +113,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "A2", pack: "Present Perfect",
     title: "Have you ever…?",
     description: "Spin and ask. Answer: Yes, I have, it was… / No, I haven't, but…",
+    instructions: "Spin and ask. Answer: Yes, I have, it was… / No, I haven't, but…",
     items: [
       "…been to another country?", "…flown on an airplane?", "…eaten something strange?", "…lost your phone?",
       "…met a famous person?", "…forgotten an important date?", "…slept in a tent?", "…broken a bone?",
@@ -185,6 +187,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "A2", pack: "Polite English: dinner with the boss",
     title: "Your boss asks…",
     description: "Spin and answer. Present, past or future? Watch the tense!",
+    instructions: "Spin and answer. Present, past or future? Watch the tense!",
     items: [
       "What do you do?", "How do you get to work?", "Do you have any hobbies?", "Where did you grow up?",
       "When did you start at the company?", "What did you do last weekend?", "Will you have a starter?", "Will you travel anywhere next month?",
@@ -239,6 +242,7 @@ Object.assign(window.EXERCISES, {
     type: "wheel", level: "A2", pack: "Modal verbs: can, might, should, would",
     title: "Advice clinic",
     description: "Spin a problem. Your partner gives advice with should, could, must, might or can.",
+    instructions: "Spin a problem. Your partner gives advice with should, could, must, might or can.",
     items: [
       "I'm always tired.", "I can't sleep at night.", "I'm always late.", "I have a headache.",
       "My back hurts.", "My roommate is messy.", "I don't know how to say no.", "I have an exam tomorrow and I didn't study.",
