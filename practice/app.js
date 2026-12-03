@@ -62,7 +62,7 @@ function runMatch(ex, stage, h) {
         b.classList.add('done');
         found++;
         h.progress(found, ex.pairs.length);
-        if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found + 2);
+        if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found + 2, { right: found, total: ex.pairs.length, wrong: tries - found });
       } else {
         first.b.classList.remove('sel');
         [first.b, b].forEach((x) => {
@@ -102,7 +102,7 @@ function runQuiz(ex, stage, h) {
         const nb = el('button', 'btn go', n === items.length - 1 ? 'Finish' : 'Next →');
         nb.onclick = () => {
           n++;
-          if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} correct.`, score >= items.length * 0.7); }
+          if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} correct.`, score >= items.length * 0.7, { right: score, total: items.length, wrong: items.length - score }); }
           else show();
         };
         next.append(nb);
@@ -147,7 +147,7 @@ function runGap(ex, stage, h) {
     let wrong = 0, locked = false;
     const advance = () => {
       n++;
-      if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} right first time.`, score >= items.length * 0.7); }
+      if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} right first time.`, score >= items.length * 0.7, { right: score, total: items.length, wrong: items.length - score }); }
       else show();
     };
     const next = () => {
@@ -333,7 +333,7 @@ function runSort(ex, stage, h) {
         sel = null;
         placed++;
         h.progress(placed, total);
-        if (placed === total) h.finish(`${total} sorted, ${mistakes} mistake${mistakes === 1 ? '' : 's'}.`, mistakes <= 2);
+        if (placed === total) h.finish(`${total} sorted, ${mistakes} mistake${mistakes === 1 ? '' : 's'}.`, mistakes <= 2, { right: total, total, wrong: mistakes });
       } else {
         mistakes++;
         shakeEl(b);
@@ -392,7 +392,7 @@ function runOrder(ex, stage, h) {
       const nb = el('button', 'btn go', n === items.length - 1 ? 'Finish' : 'Next →');
       nb.onclick = () => {
         n++;
-        if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} right first time.`, score >= items.length * 0.7); }
+        if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} right first time.`, score >= items.length * 0.7, { right: score, total: items.length, wrong: items.length - score }); }
         else show();
       };
       row.append(nb);
@@ -450,7 +450,7 @@ function runMemory(ex, stage, h) {
         [x.b, y.b].forEach((e) => { e.classList.remove('up'); e.classList.add('done'); });
         found++;
         h.progress(found, ex.pairs.length);
-        if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found * 2);
+        if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found * 2, { right: found, total: ex.pairs.length, wrong: tries - found });
       } else {
         lock = true;
         setTimeout(() => {
@@ -514,11 +514,20 @@ function startPlayer() {
 
   const helpers = {
     progress: (n, total) => (fill.style.width = (total ? (n / total) * 100 : 0) + '%'),
-    finish: (msg, great) => {
+    finish: (msg, great, sc) => {
       if (great) confetti();
+      const secs = Math.round((Date.now() - started) / 1000);
+      const time = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;
       const o = el('div', 'fin');
       const box = el('div', 'box');
-      box.append(el('p', 'big', great ? '🎉' : '👍'), el('h2', '', great ? 'Great job!' : 'Nice try!'), el('p', '', msg));
+      box.append(el('p', 'big', great ? '🎉' : '👍'), el('h2', '', great ? 'Great job!' : 'Nice try!'));
+      if (sc) {
+        const st = el('div', 'stats');
+        const stat = (v, l) => { const d = el('div', 'stat'); d.append(el('b', '', v), el('span', '', l)); return d; };
+        st.append(stat(`${sc.right}/${sc.total}`, 'score'), stat(String(sc.wrong), sc.wrong === 1 ? 'mistake' : 'mistakes'), stat(time, 'time'));
+        box.append(st);
+      }
+      box.append(el('p', '', msg));
       const row = el('div', 'row');
       const again = el('button', 'btn go', 'Play again');
       again.onclick = () => location.reload();
@@ -526,10 +535,40 @@ function startPlayer() {
       all.href = 'index.html';
       row.append(again, all);
       box.append(row);
+      if (sc) {
+        const send = el('details', 'send');
+        send.append(el('summary', '', '✉️ Send my score'));
+        const nm = el('input'); Object.assign(nm, { type: 'text', placeholder: 'Your name', autocomplete: 'name' });
+        const to = el('input'); Object.assign(to, { type: 'email', placeholder: "Your teacher's e-mail", autocomplete: 'email' });
+        const err = el('p', 'senderr', '');
+        const body = () => [
+          `Name: ${nm.value.trim() || '(no name)'}`,
+          `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`,
+          `Score: ${sc.right} / ${sc.total}`,
+          `Mistakes: ${sc.wrong}`,
+          `Time: ${time}`,
+          `Date: ${new Date().toLocaleString()}`,
+          `Exercise link: ${location.href.split('#')[0]}`,
+        ].join('\n');
+        const subj = () => `My score: ${ex.title} ${sc.right}/${sc.total}`;
+        const ok = () => {
+          const v = to.value.trim();
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { err.textContent = 'Please type a full e-mail address.'; to.focus(); return null; }
+          err.textContent = ''; return v;
+        };
+        const gm = el('button', 'btn', 'Send with Gmail');
+        gm.onclick = () => { const v = ok(); if (v) window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(v)}&su=${encodeURIComponent(subj())}&body=${encodeURIComponent(body())}`, '_blank', 'noopener'); };
+        const ma = el('button', 'btn ghost', 'Other mail app');
+        ma.onclick = () => { const v = ok(); if (v) location.href = `mailto:${encodeURIComponent(v)}?subject=${encodeURIComponent(subj())}&body=${encodeURIComponent(body())}`; };
+        const r2 = el('div', 'row'); r2.append(gm, ma);
+        send.append(nm, to, err, r2);
+        box.append(send);
+      }
       o.append(box);
       document.body.append(o);
     },
   };
+  const started = Date.now();
   RUNNERS[ex.type](ex, stage, helpers);
 }
 
@@ -570,6 +609,8 @@ function startIndex() {
   const group = (label, values, names, set) => {
     const row = el('div', 'frow');
     row.append(el('span', 'flabel', label));
+    const btns = el('div', 'fbtns');
+    row.append(btns);
     ['all', ...values].forEach((v) => {
       const b = el('button', 'fbtn' + (v === 'all' ? ' on' : ''), v === 'all' ? 'All' : names[v] || v);
       b.onclick = () => {
@@ -577,7 +618,7 @@ function startIndex() {
         row.querySelectorAll('.fbtn').forEach((x) => x.classList.toggle('on', x === b));
         render();
       };
-      row.append(b);
+      btns.append(b);
     });
     filters.append(row);
   };

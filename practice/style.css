@@ -255,3 +255,23 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .chip.hasimg{padding:4px;border-radius:14px}
 .chippic{width:64px;height:64px;object-fit:contain;display:block}
 .blist .chip.hasimg .chippic{width:44px;height:44px}
+
+/* score screen */
+.fin{overflow:auto}
+.fin .box{max-height:calc(100vh - 40px);overflow:auto}
+.stats{display:flex;justify-content:center;gap:10px;margin:6px 0 10px}
+.stat{background:#FFF1E8;border-radius:14px;padding:10px 14px;min-width:84px;animation:pop .45s var(--pop) both}
+.stat:nth-child(2){animation-delay:.08s}.stat:nth-child(3){animation-delay:.16s}
+.stat b{display:block;font:700 28px/1.1 var(--hf);color:var(--orange-d)}
+.stat span{font-size:13px;color:var(--muted);font-weight:600}
+.send{margin-top:18px;text-align:left;border-top:1px solid #f0ddd2;padding-top:14px}
+.send summary{cursor:pointer;font-weight:700;color:var(--orange-d);text-align:center;list-style:none}
+.send summary::-webkit-details-marker{display:none}
+.send input{display:block;width:100%;margin-top:10px;font:500 16px Inter,sans-serif;padding:12px 14px;border:2px solid #f0ddd2;border-radius:12px;outline:none}
+.send input:focus{border-color:var(--orange)}
+.send .row{justify-content:center;margin-top:12px}
+.senderr{color:var(--bad);font-size:14px;margin:6px 0 0!important;min-height:0}
+.frow{display:grid;grid-template-columns:120px 1fr;align-items:start}
+.frow .flabel{padding-top:7px}
+.fbtns{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:560px){.frow{grid-template-columns:1fr}.frow .flabel{padding-top:0}}
