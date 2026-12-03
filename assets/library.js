@@ -283,33 +283,33 @@ var LIB=[
 }
 ];
 (function(){
-var lib=document.getElementById("lib"); if(!lib) return;
-var filt="all";
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function card(it,i){
   var b="";
-  if(it.k==="free") b='<a class="mini go" href="'+it.href+'">Open</a>';
+  if(it.k==="free") b='<a class="mini go" href="'+it.href+'">Open the lesson</a>';
   else{
     if(it.etsy) b+='<a class="mini etsy" href="'+esc(it.etsy)+'" target="_blank" rel="noopener">Buy on Etsy</a>';
     if(it.u) b+='<a class="mini uc" href="'+esc(it.u)+'" target="_blank" rel="noopener">U\u010ditelnice</a>';
     b+='<button class="mini want" type="button" data-i="'+i+'">I want this</button>';
   }
-  var badge=it.k==="free"?"Free":(it.k==="bundle"?"Bundle":"");
   var im='<img src="'+esc(it.img)+'" alt="" loading="lazy" width="320" height="240">';
-  var top=it.k==="free"?'<a class="im" href="'+it.href+'">'+im+(badge?'<span class="badge">'+badge+'</span>':'')+'</a>':'<div class="im">'+im+(badge?'<span class="badge">'+badge+'</span>':'')+'</div>';
-  return '<div class="lc" data-k="'+(it.k==="free"?"free":"paid")+'">'+top+'<div class="lb"><span class="m">'+esc(it.m)+'</span><h3 title="'+esc(it.t)+'">'+esc(it.t)+'</h3><div class="acts">'+b+'</div></div></div>';
+  var top=it.k==="free"?'<a class="im" href="'+it.href+'" tabindex="-1">'+im+'</a>':'<div class="im">'+im+'</div>';
+  return '<div class="lc" data-i="'+i+'">'+top+'<div class="lb"><span class="m">'+esc(it.m)+'</span><h3 title="'+esc(it.t)+'">'+esc(it.t)+'</h3><div class="acts">'+b+'</div></div></div>';
 }
-function draw(){
-  lib.innerHTML=LIB.map(card).join("");
-  lib.querySelectorAll(".lc").forEach(function(c){c.hidden=!(filt==="all"||c.getAttribute("data-k")===filt)});
-}
-document.querySelectorAll(".chips button").forEach(function(b){b.addEventListener("click",function(){
-  filt=b.getAttribute("data-f");
-  document.querySelectorAll(".chips button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
-  draw();
-})});
-draw();
-
+var spots={free:document.getElementById("lib-free"),etsy:document.getElementById("lib-etsy"),bundle:document.getElementById("lib-ask")};
+var html={free:"",etsy:"",bundle:""};
+LIB.forEach(function(it,i){html[it.k]+=card(it,i)});
+Object.keys(spots).forEach(function(k){if(spots[k])spots[k].innerHTML=html[k]});
+var lib=document.getElementById("library");
+var q=document.getElementById("libq"),cnt=document.getElementById("libcount"),nores=document.getElementById("nores");
+function fold(t){return String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+if(q) q.addEventListener("input",function(){
+  var ws=fold(q.value.trim()).split(/\s+/).filter(Boolean),shown=0;
+  Object.keys(spots).forEach(function(k){var box=spots[k];if(!box)return;var n=0;
+    [].forEach.call(box.children,function(c){var it=LIB[+c.getAttribute("data-i")];var h=fold(it.t+" "+it.m+" "+(it.k==="free"?"free":"buy etsy bundle pack"));var ok=ws.every(function(w){return h.indexOf(w)>-1});c.hidden=!ok;if(ok)n++});
+    box.parentNode.hidden=!n;shown+=n});
+  cnt.textContent=ws.length?shown+" found":"";nores.hidden=shown>0;
+});
 /* ---- the "write me" popup ---- */
 var dlg=document.getElementById("ask"); if(!dlg) return;
 var ta=dlg.querySelector("textarea"),what=dlg.querySelector(".what"),subj="";

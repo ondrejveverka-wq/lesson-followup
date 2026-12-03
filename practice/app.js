@@ -15,7 +15,7 @@ const shuffle = (a) => {
   return a;
 };
 /* Pictures: a text starting with "img:" shows a photo (img/<name>.jpg, or embedded data in the single-file build). */
-const picSrc = (name) => (window.IMG && window.IMG[name]) || `img/${name}.jpg`;
+const picSrc = (name) => (window.IMG && window.IMG[name]) || (name.includes('.') ? `img/${name}` : `img/${name}.jpg`);
 const setContent = (node, text, cls) => {
   if (typeof text === 'string' && text.startsWith('img:')) {
     const i = document.createElement('img');
@@ -344,7 +344,9 @@ function runSort(ex, stage, h) {
     buckets.append(b);
   });
   shuffle(all).forEach((c) => {
-    const b = el('button', 'chip', c.t);
+    const b = el('button', 'chip');
+    setContent(b, c.t, 'chippic');
+    if (c.t.startsWith('img:')) b.classList.add('hasimg');
     b.onclick = () => {
       if (b.classList.contains('placed')) return;
       if (sel) sel.b.classList.remove('sel');
@@ -436,7 +438,8 @@ function runMemory(ex, stage, h) {
     const b = el('button', 'tile memcard', '?');
     b.onclick = () => {
       if (lock || b.classList.contains('up') || b.classList.contains('done')) return;
-      b.textContent = c.t;
+      setContent(b, c.t, 'tilepic');
+      b.classList.toggle('hasimg', c.t.startsWith('img:'));
       b.classList.add('up');
       open.push({ c, b });
       if (open.length < 2) return;
@@ -451,7 +454,7 @@ function runMemory(ex, stage, h) {
       } else {
         lock = true;
         setTimeout(() => {
-          [x.b, y.b].forEach((e) => { e.classList.remove('up'); e.textContent = '?'; });
+          [x.b, y.b].forEach((e) => { e.classList.remove('up', 'hasimg'); e.textContent = '?'; });
           lock = false;
         }, 1000);
       }
@@ -535,11 +538,14 @@ function startIndex() {
   const list = $('#list');
   const filters = $('#filters');
   const entries = Object.entries(window.EXERCISES);
-  let level = 'all', type = 'all', pack = 'all';
+  let level = 'all', type = 'all', pack = 'all', query = '';
+  const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const hay = new Map(entries.map(([slug, ex]) => [slug, fold([ex.title, ex.description, ex.pack, TYPES[ex.type], ex.level, JSON.stringify(ex.items || ex.pairs || ex.cards || ex.categories || '').replace(/img:[^"]*/g, '')].join(' '))]));
+  const matches = (slug) => !query || query.split(/\s+/).every((w) => hay.get(slug).includes(w));
   const render = () => {
     list.innerHTML = '';
     entries
-      .filter(([, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || ex.level === level) && (pack === 'all' || ex.pack === pack))
+      .filter(([slug, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || ex.level === level) && (pack === 'all' || ex.pack === pack) && matches(slug))
       .forEach(([slug, ex]) => {
         const a = el('a', 'ex');
         a.href = `play.html?e=${encodeURIComponent(slug)}`;
@@ -550,8 +556,17 @@ function startIndex() {
         if (ex.pack) a.append(el('p', 'packtag', '📘 ' + ex.pack));
         list.append(a);
       });
-    if (!list.children.length) list.append(el('p', 'sub', 'Nothing here yet.'));
+    if (!list.children.length) list.append(el('p', 'sub', 'No exercise matches. Try another word, or clear the filters.'));
+    count.textContent = `${list.querySelectorAll('.ex').length} exercises`;
   };
+  const srow = el('div', 'searchrow');
+  const search = el('input', 'search');
+  Object.assign(search, { type: 'search', placeholder: 'Search: a word, a topic, a lesson…', autocomplete: 'off' });
+  search.setAttribute('aria-label', 'Search the exercises');
+  const count = el('span', 'count');
+  search.oninput = () => { query = fold(search.value.trim()); render(); };
+  srow.append(search, count);
+  filters.append(srow);
   const group = (label, values, names, set) => {
     const row = el('div', 'frow');
     row.append(el('span', 'flabel', label));
@@ -588,6 +603,11 @@ function startIndex() {
   pa.href = 'https://pixabay.com';
   pa.target = '_blank';
   pa.rel = 'noopener';
-  credit.append(pa, ' (free to use under the Pixabay Content License).');
+  credit.append(pa, ' (free to use under the Pixabay Content License). Icons: ');
+  const tw = el('a', '', 'Twemoji');
+  tw.href = 'https://github.com/jdecked/twemoji';
+  tw.target = '_blank';
+  tw.rel = 'noopener';
+  credit.append(tw, ' (CC-BY 4.0).');
   list.after(credit);
 }

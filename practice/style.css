@@ -197,6 +197,61 @@ h1,.title,.ex h2,.q,.result,.bucket h3,.fin h2{font-family:var(--hf);letter-spac
 .fin .box{border-radius:8px}
 .credit a{color:var(--blue)}
 
-/* Practice = orange-red, tinted right away */
-:root{--bg:#FFE3D4}
-body{background:linear-gradient(180deg,#FFD2BC 0,#FFE3D4 260px)}
+/* ===== Practice = orange-red, with the playful feel of the first version ===== */
+@view-transition{navigation:auto}
+:root{--bg:#FBE1D3;--orange:#C8481A;--orange-d:#A83A12;--r:16px;--shadow:0 5px 0 rgba(31,42,68,.13);--pop:cubic-bezier(.3,1.5,.5,1)}
+body{background:linear-gradient(180deg,#F4BBA1 0,#FBE1D3 300px,#FDEEE6 100%) fixed}
+.eyebrow{color:var(--orange);font-weight:600}
+.wrap h1 em{background:linear-gradient(transparent 62%,#FFB38F 62%)}
+.flabel{color:var(--orange-d)}
+.topswitch{border-top:6px solid var(--orange)}
+.topswitch a{transition:transform .25s var(--pop),filter .15s}
+.topswitch a:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.topswitch a[aria-current="page"]{border-bottom-color:#FFD966;box-shadow:inset 0 -4px 0 #FFD966}
+.topswitch a[aria-current="page"] span::before{content:"You are here \00B7 "}
+/* cards and controls: soft 3D shadow, lift on hover, press on click */
+.ex,.tile,.chip,.word,.opt,.fbtn,.fsel,.bucket{box-shadow:var(--shadow)}
+.ex{border:2px solid #fff;border-radius:var(--r);transition:transform .2s var(--pop),box-shadow .2s,border-color .2s}
+.ex:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 10px 0 rgba(31,42,68,.13);border-color:var(--orange)}
+.tile,.opt,.word,.chip{border-radius:14px;transition:transform .18s var(--pop),background .15s,border-color .15s,box-shadow .15s}
+.tile:hover,.opt:hover,.word:hover,.chip:hover{transform:translateY(-3px)}
+.tile:active,.opt:active,.word:active,.chip:active,.fbtn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(31,42,68,.2)}
+.tile.sel,.chip.sel{transform:scale(1.06);border-color:var(--orange)}
+.tile.done{animation:pop .45s var(--pop)}
+.btn{border-radius:12px;background:var(--orange);box-shadow:0 4px 0 var(--orange-d);transition:transform .12s,box-shadow .12s,background .15s}
+.btn:hover{background:var(--orange-d)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--orange-d)}
+.btn.ghost{background:#fff;color:var(--navy);border:0;box-shadow:var(--shadow)}
+.btn.go{background:var(--ok);box-shadow:0 4px 0 #1f6b40}
+.fbtn{border:0;border-radius:99px;transition:transform .15s var(--pop)}
+.fbtn:hover{transform:translateY(-2px)}
+.fbtn.on{background:var(--orange);color:#fff}
+.fsel{border:0;border-radius:99px}
+.bar i{background:linear-gradient(90deg,#FFD966,var(--orange))}
+.face{border-radius:24px;box-shadow:0 8px 0 rgba(31,42,68,.15)}
+.memcard{background:var(--navy)}.memcard.up{animation:pop .3s var(--pop)}
+.fin .box{border-radius:28px}
+.pill{border-radius:99px}
+.packtag{color:var(--orange-d)!important}
+/* entrance: things arrive one after another */
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.wrap>.eyebrow,.wrap>h1,.wrap>.sub,.filters{animation:rise .5s var(--pop) both}
+.wrap>h1{animation-delay:.05s}.wrap>.sub{animation-delay:.1s}.filters{animation-delay:.15s}
+.list .ex{animation:rise .45s var(--pop) both}
+.list .ex:nth-child(2){animation-delay:.04s}.list .ex:nth-child(3){animation-delay:.08s}.list .ex:nth-child(4){animation-delay:.12s}
+.list .ex:nth-child(5){animation-delay:.16s}.list .ex:nth-child(6){animation-delay:.2s}.list .ex:nth-child(n+7){animation-delay:.24s}
+#app>*{animation:rise .45s var(--pop) both}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.searchrow{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.search{flex:1;font:600 18px/1.2 Inter,sans-serif;padding:14px 18px;border-radius:99px;border:2px solid #fff;background:#fff;box-shadow:var(--shadow);color:var(--ink);outline:none;transition:border-color .15s,transform .2s var(--pop)}
+.search:focus{border-color:var(--orange);transform:translateY(-1px)}
+.count{font-weight:700;color:var(--orange-d);white-space:nowrap}
+
+/* pictures: icons (svg) are shown whole on white, photos fill the box */
+img[src$=".svg"].pic{object-fit:contain;background:#fff;padding:14px;width:min(150px,40vw);height:auto;max-height:150px;margin-bottom:14px}
+img[src$=".svg"].tilepic{object-fit:contain;background:#fff;padding:12px}
+img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
+.memcard.hasimg{padding:6px}
+.chip.hasimg{padding:4px;border-radius:14px}
+.chippic{width:64px;height:64px;object-fit:contain;display:block}
+.blist .chip.hasimg .chippic{width:44px;height:44px}

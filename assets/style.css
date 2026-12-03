@@ -330,3 +330,49 @@ body.t-lessons:not(.is-tool){
 .askbtns .btn.light{background:#fff;color:#1F3864}
 .askhint{margin:12px 0 0;font-size:13px;color:#5E6577}
 .ask .close{position:absolute;top:8px;right:12px;font-size:28px;line-height:1;border:0;background:none;cursor:pointer;color:#5E6577}
+
+/* ====== v5: section colours on top, motion, 4-per-row library ====== */
+@view-transition{navigation:auto}
+:root{--pop:cubic-bezier(.3,1.5,.5,1)}
+.topswitch{border-top:6px solid #1F3864}
+body[data-sec="lessons"] .topswitch{border-top-color:#FFD966}
+body[data-sec="practice"] .topswitch{border-top-color:#C8481A}
+.topswitch a{transition:transform .25s var(--pop),filter .15s}
+.topswitch a:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.topswitch a[aria-current="page"]{border-bottom-color:#B0512B;box-shadow:inset 0 -4px 0 #B0512B}
+.topswitch a[aria-current="page"] span::before{content:"You are here \00B7 "}
+@media (max-width:640px){.topswitch span{display:none}.topswitch a{padding:12px 4px}.topswitch b{font-size:17px}}
+
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.hero .eyebrow,.hero .h-hero,.hero .sub,.hero .row{animation:rise .55s var(--pop) both}
+.hero .h-hero{animation-delay:.05s}.hero .sub{animation-delay:.1s}.hero .row{animation-delay:.15s}
+.hero .stage img{animation:rise .6s var(--pop) both;animation-delay:.2s}
+.hero .stage img.mid{animation-delay:.28s}
+
+.libnav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:8px}
+.libnav a{font:600 14px/1 var(--bf);padding:9px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);transition:transform .2s var(--pop)}
+.libnav a:hover{text-decoration:none;transform:translateY(-2px);border-color:var(--accent)}
+.libblock{padding-top:34px;text-align:center}
+.libblock .h-sec{font-size:clamp(26px,3.4vw,40px)}
+.libblock .libnote{text-align:center;margin-top:8px}
+.lib{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
+@media (max-width:900px){.lib{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.lib{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.lc{box-shadow:0 4px 0 rgba(31,56,100,.08);transition:transform .22s var(--pop),box-shadow .22s,border-color .2s;animation:rise .5s var(--pop) both}
+.lc:hover{transform:translateY(-5px);box-shadow:0 10px 0 rgba(31,56,100,.1);border-color:var(--accent)}
+.lb h3{font-size:15px}
+.acts .mini{flex:1 1 auto;text-align:center}
+.mini{transition:transform .12s,background .15s,color .15s}
+.mini:active{transform:translateY(2px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.libsearch{display:flex;align-items:center;gap:12px;max-width:640px;margin:0 auto 14px}
+.libsearch input{flex:1;font:500 17px/1.2 var(--bf);padding:13px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);box-shadow:0 4px 0 rgba(31,56,100,.06);outline:none}
+.libsearch input:focus{border-color:var(--accent)}
+#libcount{font-weight:600;color:var(--muted);white-space:nowrap}
+.lc[hidden],.libblock[hidden]{display:none}
+
+.hero.compact .libsearch{margin-top:20px}
+.hero.compact .libnav{margin-top:4px}
+.hero.compact .stage{max-width:330px;margin-top:18px;padding-bottom:18px}
+.hero.compact .h-hero{font-size:clamp(30px,4.2vw,46px)}
