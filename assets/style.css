@@ -170,13 +170,15 @@ section[id]{scroll-margin-top:64px}
 section[id]{scroll-margin-top:90px}
 
 /* ---------- big top switch: constant height, sticky, same on every page ---------- */
-.topswitch{display:grid;grid-template-columns:1fr 1fr;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.topswitch{display:grid;grid-template-columns:repeat(3,1fr);position:sticky;top:0;z-index:40;box-shadow:0 1px 0 rgba(0,0,0,.08)}
 .topswitch a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:18px 14px;text-align:center;color:inherit;border-bottom:4px solid transparent;transition:filter .15s}
 .topswitch a:hover{text-decoration:none;filter:brightness(1.06)}
 .topswitch b{font-size:clamp(20px,3vw,30px);line-height:1.1;letter-spacing:-.02em;font-family:Georgia,"Times New Roman",serif}
 .topswitch span{font-size:clamp(12px,1.5vw,14px);opacity:.8;line-height:1.25}
 .topswitch .ts-tool{background:#1F3864;color:#fff}
 .topswitch .ts-lessons{background:#FFD966;color:#1F3864}
+.topswitch .ts-practice{background:#1FA58F;color:#fff}
+@media(max-width:560px){.topswitch span{display:none}.topswitch a{padding:14px 6px}}
 .topswitch a[aria-current="page"]{border-bottom-color:#B0512B}
 .topswitch a:not([aria-current="page"]) b::after{content:" \203A"}
 .topswitch a[aria-current="page"] span::before{content:"You are here \00B7 "}
@@ -254,3 +256,34 @@ section[id]{scroll-margin-top:90px}
 
 /* ---------- 404 ---------- */
 .nf{text-align:center;padding:96px 0}
+
+/* ====== Follow-up tool = blue, Lesson plans = a spark of yellow ====== */
+body.is-tool{
+  --bg:#2456A0; --band:#1D4584; --card:rgba(255,255,255,.09); --ink:#FFFFFF; --muted:#CFDBF2; --line:rgba(255,255,255,.2);
+  --accent:#FFD966; --accent-d:#F2C53D; --on-accent:#1F3864; --hl:#FFD966;
+  --nav-bg:rgba(36,86,160,.9);
+}
+.is-tool .h-hero span{background:none;font-style:italic;color:var(--hl)}
+.is-tool .step i{color:var(--hl)}
+.is-tool .banner:hover{background:rgba(255,255,255,.08)}
+.is-tool .cap{color:var(--muted)}
+.is-tool .doc,.is-tool .mail{border:0;box-shadow:rgba(8,24,56,.45) 4px 14px 40px}
+.is-tool footer a{color:var(--muted)}
+
+body.t-lessons:not(.is-tool){
+  --bg:#FFF7D1; --band:#FFEBA3; --line:#EBD58A; --hl:#FFD24A;
+  --nav-bg:rgba(255,247,209,.88);
+}
+.t-lessons:not(.is-tool) .banner:hover{background:#FFE48A}
+.t-lessons:not(.is-tool) .hero{background:linear-gradient(180deg,#FFEFAE 0,var(--bg) 70%)}
+
+/* ---------- bundles shop ---------- */
+.bundles .sub{max-width:36em}
+.card.bundle{cursor:default}
+.card.bundle:hover{border-color:var(--line)}
+.card.bundle .badge{background:var(--dark);color:#FFD966}
+.card.bundle .inc{margin-top:8px;font-size:13px;color:var(--muted);line-height:1.4}
+.card.bundle .want{margin-top:14px;text-align:center;font-size:15px;padding:11px 18px}
+.card.bundle .want:hover{text-decoration:none}
+.bundle-cta{margin-top:44px;padding:26px 22px;border:2px dashed var(--accent);border-radius:var(--r);background:rgba(255,255,255,.55)}
+.bundle-cta p{font-size:18px;margin-bottom:14px}
