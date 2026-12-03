@@ -141,7 +141,7 @@ h1{font-size:clamp(28px,5vw,46px);margin:0 0 6px;letter-spacing:-.5px}
 .topswitch a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:18px 14px;text-align:center;color:inherit;text-decoration:none;border-bottom:4px solid transparent}
 .topswitch b{font-size:clamp(18px,3vw,28px);line-height:1.1;font-family:Georgia,"Times New Roman",serif}
 .topswitch span{font-size:clamp(12px,1.5vw,14px);opacity:.85}
-.topswitch .ts-tool{background:#1F3864;color:#fff}.topswitch .ts-lessons{background:#FFD966;color:#1F3864}.topswitch .ts-practice{background:#C8481A;color:#fff}
+.topswitch .ts-tool{background:#2456A0;color:#fff}.topswitch .ts-lessons{background:#FFD966;color:#1F3864}.topswitch .ts-practice{background:#C8481A;color:#fff}
 .topswitch a[aria-current="page"]{border-bottom-color:#B0512B}
 .topswitch a:not([aria-current="page"]) b::after{content:" \203A"}
 @media(max-width:560px){.topswitch span{display:none}.topswitch a{padding:14px 6px}}
@@ -208,7 +208,7 @@ body{background:linear-gradient(180deg,#F4BBA1 0,#FBE1D3 300px,#FDEEE6 100%) fix
 .topswitch a{transition:transform .25s var(--pop),filter .15s}
 .topswitch a:hover{transform:translateY(-2px);filter:brightness(1.08)}
 .topswitch a[aria-current="page"]{border-bottom-color:#FFD966;box-shadow:inset 0 -4px 0 #FFD966}
-.topswitch a[aria-current="page"] span::before{content:"You are here \00B7 "}
+.topswitch a[aria-current="page"] span::before{content:"You are here \00B7\00A0"}
 /* cards and controls: soft 3D shadow, lift on hover, press on click */
 .ex,.tile,.chip,.word,.opt,.fbtn,.fsel,.bucket{box-shadow:var(--shadow)}
 .ex{border:2px solid #fff;border-radius:var(--r);transition:transform .2s var(--pop),box-shadow .2s,border-color .2s}
