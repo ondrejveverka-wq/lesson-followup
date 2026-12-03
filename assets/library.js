@@ -544,6 +544,7 @@ var LIB=[
 },
 {
 "id": "linking-words",
+"dig": "digital/lesson.html?l=linking-contrast",
 "k": "bundle",
 "t": "Linking Words: Contrast, Addition, Reason and result",
 "m": "B1-B2 · 3 parts",
@@ -652,6 +653,7 @@ function buttons(it,i){
   if(it.k==="free") return '<a class="mini go" href="'+it.href+'">Open the lesson</a>';
   if(it.etsy) b+='<a class="mini etsy" href="'+esc(it.etsy)+'" target="_blank" rel="noopener">Buy on Etsy'+(it.price?' · '+esc(it.price):'')+'</a>';
   if(it.u) b+='<a class="mini uc" href="'+esc(it.u)+'" target="_blank" rel="noopener">Učitelnice</a>';
+  if(it.dig) b+='<a class="mini dig" href="'+esc(it.dig)+'">Try Part 1 free</a>';
   return b+'<button class="mini want" type="button" data-i="'+i+'">I want this</button>';
 }
 function card(it,i){
