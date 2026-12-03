@@ -582,4 +582,12 @@ function startIndex() {
     filters.append(row);
   }
   render();
+  const credit = el('p', 'credit');
+  credit.append('Photos: ');
+  const pa = el('a', '', 'Pixabay');
+  pa.href = 'https://pixabay.com';
+  pa.target = '_blank';
+  pa.rel = 'noopener';
+  credit.append(pa, ' (free to use under the Pixabay Content License).');
+  list.after(credit);
 }
