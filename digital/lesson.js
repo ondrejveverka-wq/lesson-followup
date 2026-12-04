@@ -113,6 +113,15 @@
   }
   function toolbar(btns) { var r = el("div", "brow"); btns.forEach(function (x) { if (x) r.append(x); }); return r; }
   function button(label, cls, fn) { var b = el("button", "lbtn " + (cls || ""), label); b.type = "button"; b.onclick = fn; return b; }
+  /* every exercise: start it again from empty (your notes stay) */
+  function again(sec, b, id) { var x = button("↺ Try again", "light again", function () { rebuild(x.closest(".blk") || sec, b, id); }); x.title = "Empty this exercise and do it again"; return x; }
+  /* a Show / Hide button: click once to show, click again to hide */
+  function showHide(label, onShow, onHide) {
+    var on = false, x = button("👁 Show " + label, "light", function () { on = !on; x.innerHTML = (on ? "🙈 Hide " : "👁 Show ") + label; x.setAttribute("aria-pressed", on); (on ? onShow : onHide)(); });
+    x.setAttribute("aria-pressed", "false");
+    x.off = function () { if (on) { on = false; x.innerHTML = "👁 Show " + label; x.setAttribute("aria-pressed", "false"); } };
+    return x;
+  }
 
   /* ---------- block renderers ---------- */
   var R = {};
@@ -166,6 +175,7 @@
       mine.append(ta); tr.append(mine); tb.append(tr);
     });
     t.append(tb); wrap.append(t); sec.append(wrap);
+    sec.append(toolbar([again(sec, b, id)]));
     ANS[id] = function () {
       var out = [];
       b.rows.forEach(function (r, n) {
@@ -223,12 +233,12 @@
           var f = follow(it.f); if (f) li.append(f);
           report(id, right, b.items.length, mistakes(), done === b.items.length);
         });
-        btn.dataset.i = x.i; opts.append(btn);
+        btn.dataset.i = x.i; if (x.i === it.a) btn.classList.add("isright"); opts.append(btn);
       });
       li.append(opts); ol.append(li);
     });
     sec.append(ol);
-    sec.append(toolbar([button("Try again", "light", function () { rebuild(sec, b, id); })]));
+    sec.append(toolbar([showHide("answers", function () { sec.classList.add("showans"); }, function () { sec.classList.remove("showans"); }), again(sec, b, id)]));
     whyBox(sec, b);
     return function restore() {
       Object.keys(st.c).forEach(function (n) {
@@ -268,7 +278,7 @@
       }
       function doCheck() {
         var v = ta.value.trim();
-        res.innerHTML = "";
+        res.innerHTML = ""; if (show) show.off();
         var exact = v && it.a.some(function (a) { return norm(a) === norm(v); });
         var models = el("p", "models", "<b>" + (it.a.length > 1 ? "Model answers" : "Model answer") + ":</b> " + it.a.map(esc).join(" <span class=\"or\">or</span> "));
         var q = null;
@@ -287,13 +297,15 @@
         return { exact: exact, q: q };
       }
       var check = button("Check", "", doCheck);
-      var show = button("Show answer", "light tonly-inline", function () { res.innerHTML = ""; res.append(el("p", "models", "<b>Answer:</b> " + it.a.map(esc).join(" <span class=\"or\">or</span> "))); });
+      var show = showHide("answer", function () { res.innerHTML = ""; res.append(el("p", "models", "<b>Answer:</b> " + it.a.map(esc).join(" <span class=\"or\">or</span> "))); }, function () { res.innerHTML = ""; });
+      show.classList.add("tonly-inline");
       li.append(toolbar([check, show])); li.append(res);
       ta.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); check.click(); } });
       ol.append(li);
       checks.push({ ta: ta, doCheck: doCheck, mark: mark });
     });
     sec.append(ol);
+    sec.append(toolbar([again(sec, b, id)]));
     whyBox(sec, b);
     return function restore() {
       checks.forEach(function (c, n) {
@@ -374,14 +386,19 @@
       if (st.shown) ms.push("(Show answers was used.)");
       report(id, r, gaps.length, ms);
     });
-    var show = button("Show answers", "light", function () {
+    var before = null;
+    var show = showHide("answers", function () {
+      before = {}; Object.keys(st.g).forEach(function (k) { before[k] = st.g[k]; });
       gaps.forEach(function (g) { setGap(g, b.answers[g.dataset.k][0]); g.classList.add("ok"); });
       st.shown = 1; save();
       out.innerHTML = ""; out.append(el("p", "models", "Other correct answers: " + (gaps.map(function (g) { var a = b.answers[g.dataset.k]; return a.length > 1 ? g.dataset.k + " " + a.join(" / ") : null; }).filter(Boolean).join(" · ") || "none")));
       sec.classList.add("checked");
+    }, function () {
+      /* hide: put back what the student had */
+      gaps.forEach(function (g) { setGap(g, (before && before[g.dataset.k]) || ""); });
+      out.innerHTML = "";
     });
-    var clear = button("Clear", "light", function () { gaps.forEach(function (g) { setGap(g, ""); }); out.innerHTML = ""; st.ch = 0; st.shown = 0; save(); unreport(id); });
-    sec.append(toolbar([check, show, clear])); sec.append(out);
+    sec.append(toolbar([check, show, again(sec, b, id)])); sec.append(out);
     whyBox(sec, b);
     return function restore() {
       var saved = st.g; st.g = {};
@@ -424,8 +441,13 @@
       out.innerHTML = ""; out.append(el("p", "verdict " + (r === b.items.length ? "ok" : ""), r + " of " + b.items.length + " right" + (placed < b.items.length ? " (" + (b.items.length - placed) + " not placed yet)" : "")));
       report(id, r, b.items.length, ms);
     });
-    sec.append(toolbar([check, button("Start again", "light", function () { rebuild(sec, b, id); })]));
-    sec.append(out);
+    var key = el("div", "res anskey");
+    var show = showHide("answers", function () {
+      key.innerHTML = b.cols.map(function (c, i) { return "<p><b>" + esc(c) + ":</b> " + b.items.filter(function (x) { return x[1] === i; }).map(function (x) { return esc(x[0]); }).join(", ") + "</p>"; }).join("");
+      st.shown = 1; save();
+    }, function () { key.innerHTML = ""; });
+    sec.append(toolbar([check, show, again(sec, b, id)]));
+    sec.append(out); sec.append(key);
     whyBox(sec, b);
     return function restore() {
       var saved = st.p; st.p = {};
@@ -469,7 +491,7 @@
       big.innerHTML = (cur.card ? '<img src="' + esc(img(cur.card)) + '" alt="">' : "") + "<div><p class=\"verdict " + (ok ? "ok" : "") + "\">" + (ok ? "✓ Yes! It's the " + esc(cur.name) + ". +" + p + " points" : "It's the " + esc(cur.name) + ".") + "</p>" + (cur.cz ? '<p class="cz">' + esc(cur.cz) + "</p>" : "") + (b.after ? '<p class="follow"><span>?</span> ' + esc(b.after) + "</p>" : "") + "</div>";
       stage.append(big);
       [].forEach.call(animals.children, function (x) { x.disabled = true; if (x.dataset.n === cur.name) x.classList.add("ok"); });
-      stage.append(toolbar([left().length ? button("Next card ›", "", next) : null, button("Play again", "light", function () { st.done = {}; save(); rebuild(sec, b, id); })]));
+      if (left().length) stage.append(toolbar([button("Next card ›", "", next)]));
       report(id, got, total, ms.slice(), !left().length);
     }
     function left() { return b.animals.filter(function (a) { return !(a.name in st.done); }); }
@@ -526,7 +548,8 @@
     sec.append(wrap);
     Object.keys(st.done).forEach(function (n) { played++; total += 3; got += st.done[n]; });
     if (left().length) { stage.append(toolbar([button(played ? "Next card ›" : "Take a card", "", next)])); if (played) stage.prepend(el("p", "small", played + " cards played.")); }
-    else stage.append(el("p", "verdict ok", "All cards played. " + got + " of " + total + " points."), toolbar([button("Play again", "light", function () { st.done = {}; save(); rebuild(sec, b, id); })]));
+    else stage.append(el("p", "verdict ok", "All cards played. " + got + " of " + total + " points."));
+    sec.append(toolbar([again(sec, b, id)]));
     return function restore() { if (played) report(id, got, total, [], !left().length); };
   };
 
@@ -553,12 +576,13 @@
       }
       var btns = toolbar([button("True", "opt", function () { answer(true); }), button("False", "opt", function () { answer(false); })]);
       btns.children[0].dataset.v = "1"; btns.children[1].dataset.v = "0";
+      btns.children[it.a ? 0 : 1].classList.add("isright");
       body.append(btns); body.append(res);
       g.append(row);
       fns[n] = answer;
     });
     sec.append(g);
-    sec.append(toolbar([button("Try again", "light", function () { rebuild(sec, b, id); })]));
+    sec.append(toolbar([showHide("answers", function () { sec.classList.add("showans"); }, function () { sec.classList.remove("showans"); }), again(sec, b, id)]));
     return function restore() { Object.keys(st.a).forEach(function (n) { fns[n](st.a[n]); }); };
   };
 
@@ -573,7 +597,7 @@
       var sel = el("select"); sel.setAttribute("aria-label", it.q);
       sel.innerHTML = '<option value="">choose…</option>' + b.options.map(function (o, i) { return '<option value="' + i + '">' + esc(o) + "</option>"; }).join("");
       sel.onchange = function () { st.s[n] = sel.value; save(); sel.classList.remove("ok", "bad"); };
-      li.append(el("span", "lab", esc(it.q) + " → ")); li.append(sel);
+      li.append(el("span", "lab", esc(it.q) + " → ")); li.append(sel); li.append(el("span", "mkey", "✓ " + esc(b.options[it.a])));
       ol.append(li); sels.push(sel);
     });
     sec.append(ol);
@@ -582,10 +606,12 @@
       var r = 0, ms = [];
       sels.forEach(function (sel, n) { var ok = sel.value !== "" && +sel.value === b.items[n].a; sel.classList.toggle("ok", ok); sel.classList.toggle("bad", !ok); if (ok) r++; else ms.push(b.items[n].q + " · You: " + (sel.value === "" ? "(nothing)" : b.options[+sel.value]) + " · Right: " + b.options[b.items[n].a]); });
       st.ch = 1; save();
+      if (st.shown) ms.push("(Show answers was used.)");
       out.innerHTML = ""; out.append(el("p", "verdict " + (r === sels.length ? "ok" : ""), r + " of " + sels.length + " right" + (r === sels.length ? " ✓" : ". Fix the red ones.")));
       report(id, r, sels.length, ms);
     });
-    sec.append(toolbar([check])); sec.append(out);
+    var show = showHide("answers", function () { sec.classList.add("showans"); st.shown = 1; save(); }, function () { sec.classList.remove("showans"); });
+    sec.append(toolbar([check, show, again(sec, b, id)])); sec.append(out);
     whyBox(sec, b);
     return function restore() { Object.keys(st.s).forEach(function (n) { if (sels[n]) sels[n].value = st.s[n]; }); if (st.ch) check.click(); };
   };
@@ -684,6 +710,7 @@
     })(i);
     t.append(tb); var tw = el("div", "tablewrap"); tw.append(t); sec.append(tw);
     if (b.report) sec.append(el("p", "ex", b.report));
+    sec.append(toolbar([again(sec, b, id)]));
   };
 
   /* tick list: checkboxes, or a 1..scale rating per row (b.scale) */
@@ -714,6 +741,7 @@
       ul.append(li);
     });
     sec.append(ul);
+    sec.append(toolbar([again(sec, b, id)]));
   };
 
   /* my notes: under every block that asks the student to do or say something */
@@ -742,7 +770,8 @@
 
   var io;
   function rebuild(sec, b, id) {
-    delete S.b[id]; save();
+    var note = S.b[id] && S.b[id].note;
+    delete S.b[id]; if (note) S.b[id] = { t: b.title, note: note }; save();
     unreport(id);
     var fresh = build(b, id); sec.replaceWith(fresh);
     if (io) io.observe(fresh);
@@ -818,6 +847,13 @@
   bar.append(toggle("🔍 Big text", "big", "dl-big", false));
   if (document.documentElement.requestFullscreen) bar.append(button("⛶ Full screen", "tg", function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); }));
   bar.append(button("🖨 Print", "tg", function () { window.print(); }));
+  var wipe = button("🧹 Erase everything", "tg wipe", function () {
+    if (!confirm("Erase everything in this lesson? All answers, notes, the score and the name are deleted. You can't undo this.")) return;
+    store(KEY, null); S = { v: 1, name: "", secs: 0, b: {} }; clearTimeout(saveTimer);
+    location.reload();
+  });
+  wipe.title = "Clean the whole lesson: all answers, notes and the score";
+  bar.append(wipe);
   var presB = button("📺 Present", "tg", function () {
     var on = document.body.classList.toggle("present");
     presB.textContent = on ? "✕ Stop presenting" : "📺 Present";

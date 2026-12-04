@@ -254,11 +254,12 @@ function runSpeak(ex, stage, h) {
     const it = items[n];
     q.textContent = it.q;
     ans.textContent = ''; ans.hidden = true; help.textContent = ''; help.hidden = true;
-    hint.hidden = !it.help; reveal.hidden = false;
+    hint.hidden = !it.help; reveal.textContent = '💬 Show a possible answer'; hint.textContent = '💡 Need ideas?';
     h.progress(n + 1, items.length);
   };
-  reveal.onclick = () => { ans.textContent = items[n].a; ans.hidden = false; reveal.hidden = true; };
-  hint.onclick = () => { help.textContent = items[n].help; help.hidden = false; hint.hidden = true; };
+  /* click once to show, click again to hide */
+  reveal.onclick = () => { const on = ans.hidden; ans.textContent = items[n].a; ans.hidden = !on; reveal.textContent = on ? '🙈 Hide the answer' : '💬 Show a possible answer'; };
+  hint.onclick = () => { const on = help.hidden; help.textContent = items[n].help; help.hidden = !on; hint.textContent = on ? '🙈 Hide ideas' : '💡 Need ideas?'; };
   prev.onclick = () => { n = (n - 1 + items.length) % items.length; paint(); };
   nextb.onclick = () => { n = (n + 1) % items.length; paint(); };
   shuf.onclick = () => { items = shuffle(items); n = 0; paint(); };
@@ -266,7 +267,7 @@ function runSpeak(ex, stage, h) {
     if (e.target.tagName === 'INPUT') return;
     if (e.key === 'ArrowRight') nextb.click();
     if (e.key === 'ArrowLeft') prev.click();
-    if (e.key === ' ') { e.preventDefault(); if (!reveal.hidden) reveal.click(); }
+    if (e.key === ' ') { e.preventDefault(); reveal.click(); }
   });
   stage.append(card, nav);
   paint();
@@ -563,7 +564,10 @@ function startPlayer() {
     if (on && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
     if (!on && document.fullscreenElement) document.exitFullscreen();
   };
-  top.append(back, title, el('span', 'spacer'), pres, fs);
+  const redo = el('button', 'btn ghost', '↺ Start again');
+  redo.title = 'Start this exercise again from the beginning';
+  redo.onclick = () => location.reload();
+  top.append(back, title, el('span', 'spacer'), redo, pres, fs);
   const bar = el('div', 'bar');
   const fill = el('i');
   bar.append(fill);
@@ -591,7 +595,7 @@ function startPlayer() {
       }
       box.append(el('p', '', msg));
       const row = el('div', 'row');
-      const again = el('button', 'btn go', 'Play again');
+      const again = el('button', 'btn go', '↺ Try again');
       again.onclick = () => location.reload();
       const all = el('a', 'btn ghost', 'All exercises');
       all.href = 'index.html';

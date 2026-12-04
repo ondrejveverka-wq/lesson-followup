@@ -326,3 +326,13 @@ table.dgrid td.g-mine textarea{width:100%;border:1px solid var(--line);border-ra
 .sendbox .sendmsg{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;margin:8px 0 4px}
 .sendout{margin:8px 0 0;font-weight:600}.sendout.ok{color:#2E7D4F}.sendout.bad{color:var(--bad)}
 @media print{.sendbox{display:none}}
+
+/* Show / Hide answers and Try again */
+.showans .opt.isright:not(:disabled){box-shadow:inset 0 0 0 2px #3E7D5A;background:#E5F2EA}
+.showans .answered .opt.isright{box-shadow:inset 0 0 0 2px #3E7D5A}
+.match .mkey{display:none;margin-left:.5em;font-size:.9em;color:#3E7D5A;font-weight:600}
+.showans .match .mkey{display:inline}
+.anskey p{margin:.25em 0}
+.lbtn.again{margin-left:auto}
+.lbtn[aria-pressed="true"]{background:#FFF4D6}
+.lbar .tg.wipe{color:#B3412C}
