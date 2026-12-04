@@ -1,0 +1,39 @@
+/* Modern base: colour tokens + top switch. Used on every page, digital lessons too. */
+:root{
+  --m-bg:#FBF8F4; --m-bg2:#F3EEE7; --m-card:#fff;
+  --m-ink:#17141F; --m-ink2:#3B3647; --m-muted:#6B6578;
+  --m-line:rgba(23,20,31,.09); --m-line2:rgba(23,20,31,.16);
+  --m-r:24px; --m-r-sm:14px;
+  --m-shadow:0 1px 2px rgba(23,20,31,.04),0 12px 32px -12px rgba(23,20,31,.14);
+  --m-shadow-lg:0 2px 4px rgba(23,20,31,.04),0 30px 70px -24px rgba(23,20,31,.28);
+  --m-ease:cubic-bezier(.2,.8,.2,1); --m-spring:cubic-bezier(.34,1.56,.64,1);
+  --m-f:"Bricolage Grotesque",ui-sans-serif,system-ui,-apple-system,sans-serif;
+  /* zone colours */
+  --blue:#1F5FD6;   --blue-soft:#E7EFFD;
+  --yellow:#FFC629; --yellow-soft:#FFF4CF; --yellow-ink:#8A6200;
+  --red:#E4472A;    --red-soft:#FDE8E3;
+}
+/* current zone → --z (accent), --z-soft (tint), --z-ink (accent as text), --z-on (text on accent) */
+body[data-sec="tool"]{--z:var(--blue);--z-soft:var(--blue-soft);--z-ink:var(--blue);--z-on:#fff}
+body[data-sec="lessons"]{--z:var(--yellow);--z-soft:var(--yellow-soft);--z-ink:var(--yellow-ink);--z-on:var(--m-ink)}
+body[data-sec="practice"]{--z:var(--red);--z-soft:var(--red-soft);--z-ink:#C6361C;--z-on:#fff}
+
+/* ---------- top switch: glass bar, three pills, one dot of colour each ---------- */
+.topswitch{position:sticky;top:0;z-index:40;display:flex!important;justify-content:center;gap:6px;padding:10px 12px;
+  background:rgba(251,248,244,.82);backdrop-filter:blur(16px) saturate(1.6);-webkit-backdrop-filter:blur(16px) saturate(1.6);
+  border:0!important;border-bottom:1px solid var(--m-line)!important;box-shadow:none!important}
+.topswitch a{flex:0 1 auto;flex-direction:row!important;gap:10px!important;padding:10px 18px!important;border-radius:999px;border:1px solid transparent!important;
+  background:transparent!important;color:var(--m-ink2)!important;box-shadow:none!important;filter:none!important;
+  transition:transform .45s var(--m-spring),background .25s,box-shadow .3s,color .2s!important}
+.topswitch a::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--c);transition:transform .45s var(--m-spring)}
+.topswitch .ts-tool{--c:var(--blue);--on:#fff}.topswitch .ts-lessons{--c:var(--yellow);--on:var(--m-ink)}.topswitch .ts-practice{--c:var(--red);--on:#fff}
+.topswitch b{font:700 16px/1.1 var(--m-f)!important;letter-spacing:-.02em!important}
+.topswitch b::after{content:none!important}
+.topswitch span{display:none!important}
+.topswitch a:hover{text-decoration:none;background:var(--m-card)!important;box-shadow:var(--m-shadow)!important;transform:translateY(-2px)!important}
+.topswitch a:hover::before{transform:scale(1.35)}
+.topswitch a[aria-current="page"]{background:var(--c)!important;color:var(--on)!important;box-shadow:0 10px 26px -12px var(--c)!important}
+.topswitch a[aria-current="page"]::before{background:currentColor;opacity:.55}
+@media (max-width:560px){.topswitch{gap:2px;padding:8px 6px}.topswitch a{padding:9px 11px!important;gap:7px!important}.topswitch b{font-size:14px!important}.topswitch a::before{width:8px;height:8px}}
+.dig .topswitch{position:sticky}
+

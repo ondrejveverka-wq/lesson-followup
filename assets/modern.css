@@ -1,0 +1,200 @@
+/* =========================================================
+   Modern layer (Dec 2026). Loaded LAST on every page.
+   One font (Bricolage Grotesque), one light neutral background,
+   and ONE accent colour per zone:
+     tool = blue · lessons = yellow · practice = red
+   Motion: spring easing, scroll reveal (motion.js), hover lift.
+   Remove this file's <link> to go back to the old look.
+   ========================================================= */
+
+/* ---------- re-map every old theme to the new tokens (not inside digital lessons) ---------- */
+body[data-sec][data-sec][data-sec]:not(.dig),body.dig-index[data-sec][data-sec]{
+  --bg:var(--m-bg); --band:var(--m-bg2); --card:var(--m-card); --ink:var(--m-ink); --muted:var(--m-muted); --line:var(--m-line);
+  --accent:var(--z-ink); --accent-d:var(--m-ink); --on-accent:var(--z-on); --hl:var(--z);
+  --dark:var(--m-ink); --on-dark:#fff; --dark-muted:#B9B4C6;
+  --hf:var(--m-f); --bf:var(--m-f); --mf:var(--m-f);
+  --nav-bg:rgba(251,248,244,.85); --r:var(--m-r);
+  /* practice/style.css names */
+  --navy:var(--m-ink); --gold:var(--z-soft); --orange:var(--red); --orange-d:#C6361C;
+  --shadow:var(--m-shadow); --pop:var(--m-spring);
+  /* digital index */
+  --page:var(--m-bg);
+  background:var(--m-bg); color:var(--m-ink);
+  font-family:var(--m-f); letter-spacing:-.01em;
+}
+body:not(.dig) h1,body:not(.dig) h2,body:not(.dig) h3,body:not(.dig) h4,body.dig-index h1,body.dig-index h2,body.dig-index h3{font-family:var(--m-f);font-weight:800;letter-spacing:-.035em}
+body[data-sec]:not(.dig) .h-hero{font-size:clamp(42px,6.4vw,80px);line-height:.98;letter-spacing:-.05em}
+body[data-sec]:not(.dig) .h-sec{line-height:1;letter-spacing:-.045em}
+body[data-sec]:not(.dig) .sub{color:var(--m-ink2)}
+::selection{background:var(--z);color:var(--z-on)}
+
+/* hero words: soft marker in the zone colour, no italics */
+.t-lessons .h-hero em,.t-lessons .h-sec em,.is-tool .h-hero span,.wrap h1 em{
+  font-style:normal;color:inherit;background:linear-gradient(transparent 60%,var(--z-soft) 60%,var(--z-soft) 94%,transparent 94%);padding:0 .06em}
+.is-tool .h-hero span{color:var(--z)}
+
+/* eyebrow = small pill with a dot */
+body:not(.dig) .eyebrow,body.dig-index .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font:600 14px/1 var(--m-f)!important;letter-spacing:0!important;text-transform:none!important;font-style:normal!important;
+  color:var(--m-ink2)!important;background:var(--m-card);border:1px solid var(--m-line);border-radius:999px;padding:8px 14px 8px 12px;box-shadow:var(--m-shadow)}
+body:not(.dig) .eyebrow::before,body.dig-index .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--z);box-shadow:0 0 0 4px var(--z-soft);animation:m-live 2.4s ease-in-out infinite}
+@keyframes m-live{50%{box-shadow:0 0 0 7px transparent}}
+.dark .eyebrow{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.14)!important;color:#fff!important}
+
+/* small header under the switch */
+.nav{background:transparent!important;border-bottom:0!important}
+.brand{font:800 15px/1 var(--m-f)!important;letter-spacing:-.02em!important;text-transform:none!important}
+.nav li a{font-size:14px;font-weight:500}
+.nav .pill{background:var(--m-ink);color:#fff}
+
+/* ---------- hero: soft drifting blobs in the zone colour ---------- */
+.hero{position:relative;isolation:isolate;background:none!important}
+.hero::before,.hero::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(60px);pointer-events:none;opacity:.75}
+.hero::before{width:46vmax;height:46vmax;left:-14vmax;top:-20vmax;background:radial-gradient(circle,var(--z-soft),transparent 65%);animation:m-drift 16s ease-in-out infinite alternate}
+.hero::after{width:34vmax;height:34vmax;right:-12vmax;top:4vmax;background:radial-gradient(circle,var(--z-soft),transparent 65%);animation:m-drift 20s ease-in-out infinite alternate-reverse}
+@keyframes m-drift{to{transform:translate3d(4vmax,-3vmax,0) rotate(6deg) scale(1.08)}}
+.hero .stage img{border-radius:18px!important;border:0!important;box-shadow:var(--m-shadow-lg)!important;transition:transform .5s var(--m-spring)}
+.hero .stage img:not(.mid){animation:rise .6s var(--m-spring) both,m-float 7s ease-in-out 1s infinite}
+.hero .stage img.mid{animation:rise .6s var(--m-spring) .1s both,m-float 7s ease-in-out 2s infinite}
+.hero .stage img:first-child{rotate:-4deg}.hero .stage img:last-child{rotate:4deg}
+.hero .stage:hover img{transform:translateY(-8px)}
+@keyframes m-float{50%{translate:0 -10px}}
+
+/* ---------- buttons: pills that lift, press and glow ---------- */
+.btn,.gbtn,.mini,.libnav a,.chips button,.seg button,.fbtn,.fsel{transition:transform .3s var(--m-spring),box-shadow .3s,background .2s,color .2s,border-color .2s!important}
+body:not(.dig) .btn,body.dig-index .btn{border-radius:999px!important;background:var(--m-ink);color:#fff;border:0;font-family:var(--m-f);font-weight:700;padding:14px 26px;box-shadow:0 10px 24px -12px rgba(23,20,31,.55)}
+body[data-sec]:not(.dig) .btn:hover{background:var(--m-ink);transform:translateY(-2px) scale(1.02);text-decoration:none;box-shadow:0 16px 30px -12px rgba(23,20,31,.5)}
+body[data-sec]:not(.dig) .btn:active,.mini:active,.gbtn:active{transform:scale(.97)!important}
+.btn.light,.btn.ghost{background:var(--m-card)!important;color:var(--m-ink)!important;border:1px solid var(--m-line2)!important;box-shadow:var(--m-shadow)!important}
+.btn.go{background:var(--z)!important;color:var(--z-on)!important}
+.gbtn:hover{transform:translateY(-2px)}
+.more{color:var(--m-ink)!important;font-weight:700}
+.more::after{display:inline-block;transition:transform .3s var(--m-spring)}
+.more:hover::after{transform:translateX(4px)}
+/* practice buttons keep their zone colour */
+body[data-sec="practice"]:not(.dig) .btn{background:var(--red);box-shadow:0 10px 24px -12px var(--red)}
+body[data-sec="practice"]:not(.dig) .btn:hover{background:#C6361C}
+body[data-sec="practice"]:not(.dig) .btn.ghost{background:var(--m-card)!important}
+body[data-sec="practice"]:not(.dig) .btn.go{background:var(--m-ink)!important;color:#fff!important;box-shadow:0 10px 24px -12px rgba(23,20,31,.5)}
+body[data-sec="tool"] .btn:not(.light){background:var(--blue);box-shadow:0 10px 24px -12px var(--blue)}
+body[data-sec="tool"] .btn:not(.light):hover{background:#174BB0}
+
+/* small card buttons: neutral outline, the main one filled with the zone colour */
+.mini{border-radius:999px!important;border:1px solid var(--m-line2)!important;background:var(--m-card)!important;color:var(--m-ink)!important;font-family:var(--m-f)!important;font-weight:600}
+.mini:hover{transform:translateY(-2px);background:var(--m-bg2)!important;text-decoration:none}
+.mini.want,.mini.go{background:var(--z)!important;border-color:var(--z)!important;color:var(--z-on)!important}
+.mini.want:hover,.mini.go:hover{filter:brightness(.95);background:var(--z)!important}
+.mini.etsy,.mini.dig{border-color:var(--m-line2)!important;color:var(--m-ink)!important}
+
+/* chips / segmented filters */
+.libnav a,.chips,.seg{border-radius:999px}
+.libnav a{background:var(--m-card)!important;border:1px solid var(--m-line)!important;box-shadow:var(--m-shadow);font-family:var(--m-f)!important}
+.libnav a:hover{transform:translateY(-2px)!important;border-color:var(--m-line2)!important}
+.chips button[aria-pressed="true"],.seg button[aria-pressed="true"]{background:var(--m-ink)!important;color:#fff!important}
+.libsearch input,.search{font-family:var(--m-f)!important;border:1px solid var(--m-line)!important;background:var(--m-card)!important;box-shadow:var(--m-shadow)!important;border-radius:999px!important;transition:box-shadow .3s,border-color .2s,transform .3s var(--m-spring)!important}
+.libsearch input:focus,.search:focus{border-color:var(--z)!important;box-shadow:0 0 0 4px var(--z-soft),var(--m-shadow)!important}
+#libcount,.count{color:var(--m-muted)!important}
+
+/* ---------- cards: white, rounded, soft shadow, lift + tiny tilt on hover ---------- */
+.card,.lc,.fact,.step,.dl,.tr,.ex,.dl-card,.freecard{
+  border-radius:var(--m-r)!important;border:1px solid var(--m-line)!important;background:var(--m-card)!important;box-shadow:var(--m-shadow)!important;
+  transition:transform .45s var(--m-spring),box-shadow .3s,border-color .2s!important}
+.card:hover,.lc:hover,.ex:hover,.dl-card:hover,.dl:hover{transform:translateY(-6px) rotate(-.6deg)!important;box-shadow:var(--m-shadow-lg)!important;border-color:var(--m-line)!important;text-decoration:none}
+.lc .im,.card .im{border-bottom:0!important;background:var(--m-bg2)!important}
+.lc .im img,.card .im img{transition:transform .6s var(--m-ease)}
+.lc:hover .im img,.card:hover .im img{transform:scale(1.04)}
+.badge{border-radius:999px!important;background:var(--m-card)!important;color:var(--m-ink)!important;box-shadow:var(--m-shadow);font-family:var(--m-f)!important}
+.card.bundle .badge{background:var(--m-ink)!important;color:#fff!important}
+.lb .m,.card .m{color:var(--m-muted)!important}
+.lb h3{font-family:var(--m-f)!important;font-weight:700!important;letter-spacing:-.02em!important}
+.price{color:var(--m-ink)!important;font-weight:700}
+.rate{color:var(--yellow)}
+.more-pics{background:rgba(23,20,31,.78)!important}
+.fact b{font-family:var(--m-f)!important;font-weight:800!important;letter-spacing:-.05em!important;color:var(--z-ink)}
+.step i{color:var(--z-ink)!important;font-family:var(--m-f)!important}
+.step i{display:inline-grid!important;place-items:center;min-width:34px;height:34px;border-radius:12px;background:var(--z-soft)}
+.step:hover{transform:translateY(-4px)}
+
+/* sections */
+.band{background:var(--m-bg2)!important}
+.dark{background:var(--m-ink)!important;border-radius:clamp(0px,3vw,36px);margin:0 clamp(0px,1.5vw,20px)}
+.freecard{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.12)!important;box-shadow:none!important}
+.freecard .lv{color:var(--z)!important}
+.freecard .btn{background:var(--z)!important;color:var(--z-on)!important}
+.banner{background:var(--m-card)!important;border-bottom:1px solid var(--m-line)!important;font-family:var(--m-f)}
+.banner b{background:var(--z)!important;color:var(--z-on);border-radius:999px!important}
+.bundle-cta{border:1px dashed var(--m-line2)!important;background:var(--m-card)!important;border-radius:var(--m-r)!important}
+.heads-up{background:var(--z-soft)!important;border-left-color:var(--z)!important;border-radius:var(--m-r-sm)}
+.lesson .cover{border-radius:var(--m-r)!important;border:0!important;box-shadow:var(--m-shadow-lg)!important}
+.lesson .tag{background:var(--m-card)!important;border-color:var(--m-line)!important}
+.inside li b,.dl span{color:var(--m-muted)!important}
+footer{background:transparent!important;border-top:1px solid var(--m-line)!important;font-family:var(--m-f)}
+
+/* tool page: light now, the blue is the accent */
+.is-tool .doc,.is-tool .mail,.doc,.mail{border-radius:20px!important;border:1px solid var(--m-line)!important;box-shadow:var(--m-shadow-lg)!important;font-family:var(--m-f)}
+.is-tool .chip,.chip{background:var(--blue-soft)!important;color:var(--blue)!important;border-color:transparent!important}
+.arrow{color:var(--z)!important}
+.mock .doc{rotate:-1.2deg}.mock .mail{rotate:1.2deg}
+.mock .doc,.mock .mail{transition:rotate .5s var(--m-spring),transform .5s var(--m-spring)}
+.mock:hover .doc,.mock:hover .mail{rotate:0deg;transform:translateY(-4px)}
+
+/* popups */
+.ask,.pv{border-radius:var(--m-r)!important;font-family:var(--m-f)}
+.ask h3,.pvinfo h3,.revs h4{font-family:var(--m-f)!important;font-weight:800;letter-spacing:-.03em}
+.askbtns .btn,.wr .btn{border-radius:999px!important;background:var(--m-ink)!important;border-color:var(--m-ink)!important}
+.askbtns .btn.light,.wr .btn.light{background:#fff!important;color:var(--m-ink)!important}
+.pvprice{color:var(--m-ink)!important}
+.pvmain,.pvthumbs button{background:var(--m-bg2)!important}
+
+/* ---------- practice ---------- */
+body[data-sec="practice"]:not(.dig){background:var(--m-bg)!important;background-image:none!important}
+body[data-sec="practice"]:not(.dig) .wrap{position:relative;isolation:isolate}
+body[data-sec="practice"]:not(.dig) .wrap::before{content:"";position:absolute;z-index:-1;width:46vmax;height:46vmax;left:-20vmax;top:-24vmax;border-radius:50%;filter:blur(60px);background:radial-gradient(circle,var(--red-soft),transparent 65%);animation:m-drift 16s ease-in-out infinite alternate;pointer-events:none}
+body[data-sec="practice"] .wrap h1{font-size:clamp(36px,5.6vw,64px);line-height:1;letter-spacing:-.05em}
+.dsec h2,.exh,.dl-card b{font-family:var(--m-f)!important;font-weight:800!important;letter-spacing:-.03em}
+.dsec h2 span{font-family:var(--m-f)!important;background:var(--red)!important}
+.dsec-h a{color:var(--z-ink)!important}
+.dl-card div{border-top:0!important}
+.dl-card img{height:84px!important}
+.ex .badge,[class*="t-"].badge,.badge.t-lesson{background:var(--red-soft)!important;color:#C6361C!important;box-shadow:none!important}
+.ex.t-lessoncard{border-left:1px solid var(--m-line)!important}
+.fbtn{background:var(--m-card)!important;border:1px solid var(--m-line)!important;font-family:var(--m-f)!important}
+.fbtn.on{background:var(--m-ink)!important;color:#fff!important;border-color:var(--m-ink)!important}
+.fsel{border:1px solid var(--m-line)!important;font-family:var(--m-f)!important;background:var(--m-card)}
+.flabel{color:var(--m-muted)!important;font-family:var(--m-f)}
+.tile,.opt,.word,.chip,.bucket,.card{font-family:var(--m-f)!important}
+.tile,.opt,.word{border-radius:18px!important;border:1px solid var(--m-line)!important;box-shadow:var(--m-shadow)!important}
+.tile.sel{background:var(--red-soft)!important;border-color:var(--red)!important}
+.opt:hover{border-color:var(--m-line2)!important}
+.face{font-family:var(--m-f)!important;border-radius:var(--m-r)!important;box-shadow:var(--m-shadow-lg)!important}
+.face.front{background:var(--m-card)!important;color:var(--m-ink)!important;border:1px solid var(--m-line)}
+.face.back{background:var(--m-ink)!important;color:#fff!important}
+.memcard{background:var(--m-ink)!important;border-radius:18px!important}
+.memcard.up{background:var(--red-soft)!important;color:var(--m-ink)!important}
+.bar{background:var(--m-bg2)!important;box-shadow:none!important}
+.bar i{background:var(--red)!important}
+.gapin{color:#C6361C!important;border-bottom-color:var(--red)!important;font-family:var(--m-f)!important}
+.stat{background:var(--red-soft)!important;border-radius:18px!important}
+.stat b{color:#C6361C!important;font-family:var(--m-f)!important}
+.packtag{color:var(--m-muted)!important}
+
+/* ---------- scroll reveal (classes added by motion.js) ---------- */
+.m-rv{opacity:0;translate:0 28px;transition:opacity .8s var(--m-ease),translate .9s var(--m-spring),transform .45s var(--m-spring),box-shadow .3s!important;transition-delay:var(--d,0s),var(--d,0s),0s,0s!important}
+.m-rv.m-in{opacity:1;translate:0 0}
+
+/* back to top */
+.m-top{position:fixed;right:18px;bottom:18px;z-index:50;width:46px;height:46px;border-radius:50%;border:0;background:var(--m-ink);color:#fff;font:700 20px/1 var(--m-f);cursor:pointer;box-shadow:var(--m-shadow-lg);opacity:0;scale:.6;pointer-events:none;transition:opacity .3s,scale .45s var(--m-spring),transform .3s var(--m-spring)}
+.m-top.on{opacity:1;scale:1;pointer-events:auto}
+.m-top:hover{transform:translateY(-3px)}
+
+@media (prefers-reduced-motion:reduce){
+  .m-rv{opacity:1;translate:none}
+  .hero::before,.hero::after,.hero .stage img,body:not(.dig) .eyebrow::before{animation:none!important}
+}
+
+/* long option names must not widen the page on phones */
+.fsel{max-width:100%;min-width:0;width:100%}
+.frow{grid-template-columns:120px minmax(0,1fr)}
+@media(max-width:560px){.frow{grid-template-columns:minmax(0,1fr)}}
+.filters,.searchrow,.frow,.fbtns{min-width:0}
+.searchrow{flex-wrap:wrap}.search{min-width:0;flex:1 1 220px}
