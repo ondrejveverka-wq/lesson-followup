@@ -178,6 +178,8 @@ window.LESSONS["linking-contrast"] = {
       why: "1 and 6 have a subject and a verb; 2 has a noun; 5 has an -ing form about the same subject (the agent); 3 compares two people; 4 shows the other side of the agent." }
   ]},
   { label: "Finish", blocks: [
+    { type: "text", title: "All three parts",
+      html: "<p>Linking Words has three parts. Each one works on its own.</p><ul><li><a href=\"lesson.html?l=linking-contrast\">Part 1: Contrast</a> (although, however, despite, whereas)</li><li><a href=\"lesson.html?l=linking-reason\">Part 2: Reason and Result</a> (because, due to, therefore, so … that)</li><li><a href=\"lesson.html?l=linking-addition\">Part 3: Addition</a> (also, besides, moreover, not only … but also)</li></ul>" },
     { type: "practice", title: "More practice at home", items: [["linking-contrast-quiz","Contrast: although, however, despite","Quiz · B1"],["linking-contrast-gap","Contrast: fill the gap","Gap fill · B1"],["linking-quiz","Linking words: multiple choice","Quiz · B1"],["linking-sort","What does it show?","Sort · B1"]] },
     { type: "text", title: "Optional homework",
       html: "<p><b>B1, Chatbot test:</b> ask a chatbot a question you already know the answer to. Find one thing it got right and one thing it got wrong. Write two sentences: one with <i>although</i> and one with <i>however</i>.</p><p><b>B2, Two sides:</b> write a short paragraph (five to six sentences) about a tool you use every day. Use <i>whereas</i>, <i>on the other hand</i> and <i>despite</i> once each.</p>" }

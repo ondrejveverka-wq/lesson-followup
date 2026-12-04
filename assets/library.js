@@ -549,6 +549,7 @@ var LIB=[
 {
 "id": "linking-words",
 "dig": "digital/lesson.html?l=linking-contrast",
+"digl": "Digital: all 3 parts",
 "k": "bundle",
 "t": "Linking Words: Contrast, Addition, Reason and result",
 "m": "B1-B2 · 3 parts",
