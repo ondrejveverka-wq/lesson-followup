@@ -774,6 +774,15 @@
   bar.append(toggle("🔍 Big text", "big", "dl-big", false));
   if (document.documentElement.requestFullscreen) bar.append(button("⛶ Full screen", "tg", function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); }));
   bar.append(button("🖨 Print", "tg", function () { window.print(); }));
+  var presB = button("📺 Present", "tg", function () {
+    var on = document.body.classList.toggle("present");
+    presB.textContent = on ? "✕ Stop presenting" : "📺 Present";
+    presB.setAttribute("aria-pressed", on);
+    if (on) { document.body.classList.remove("teacher"); document.body.classList.add("big"); if (document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(function () {}); }
+    else { document.body.classList.toggle("big", store("dl-big") === "1"); if (document.fullscreenElement) document.exitFullscreen(); }
+  });
+  presB.title = "Present: the student version, big and clean, for a projector or a shared screen";
+  if (!T) bar.append(presB);
   if (T) bar.append(button("📨 Send to my teacher", "tg send", function () { document.getElementById("finish").scrollIntoView({ behavior: "smooth" }); }));
   else bar.append(button("🔗 Share with students", "tg", openShare));
   root.append(bar);

@@ -211,3 +211,23 @@ footer{font-size:14px!important}
 .brand small{font:400 12px/1 var(--m-f);letter-spacing:0;text-transform:none;color:var(--m-muted);margin-left:8px}
 .drow{overflow-y:hidden!important;align-items:stretch;padding:8px 4px 16px!important}
 .drow .dl-card div{flex:1}
+
+/* ---------- speaking prompts, lesson activities, present mode (4 Dec 2026) ---------- */
+.speak .speaktip{color:var(--m-muted);font-size:15px;margin:0 0 10px}
+.speak .q{margin-bottom:18px}
+.speakhelp{background:var(--z-soft);border-radius:12px;padding:10px 14px;margin:0 0 12px;font-size:18px}
+.speakans{border-left:4px solid var(--z);background:#fff;border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 14px;font-size:clamp(18px,2.4vw,24px);line-height:1.45;animation:rise .35s var(--m-spring) both}
+.speakhelp[hidden],.speakans[hidden],.speak .btn[hidden]{display:none}
+.speak .nav{justify-content:flex-start;margin-top:8px}
+.ex.t-lessonex .packtag{color:var(--m-muted)!important}
+.badge.t-speak,.badge.t-lessonex{white-space:nowrap}
+body.present .topswitch,body.present .credit,body.present .top>a.btn{display:none!important}
+body.present .wrap{max-width:1400px}
+body.present .title{font-size:clamp(28px,3.6vw,48px)}
+body.present .q{font-size:clamp(32px,4.6vw,60px)}
+body.present .opt,body.present .tile,body.present .word{font-size:clamp(22px,3vw,36px)}
+body.present .speakans{font-size:clamp(24px,3.2vw,40px)}
+body.present .meta{font-size:22px}
+@media (max-width:640px){.presbtn{display:none!important}}
+.presbtn{white-space:nowrap}
+@media (max-width:640px){.title{font-size:clamp(22px,6.4vw,30px)!important;overflow-wrap:normal!important;word-break:normal!important}}

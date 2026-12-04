@@ -37,6 +37,8 @@ const TYPES = {
   sort: 'Sorting',
   order: 'Word order',
   memory: 'Memory',
+  speak: 'Speaking',
+  lessonex: 'From a lesson',
   lesson: 'Whole lesson',
 };
 
@@ -221,6 +223,46 @@ function runFlip(ex, stage, h) {
     if (e.key === ' ') { e.preventDefault(); flip.click(); }
   });
   stage.append(wrap, nav);
+  paint();
+}
+
+/* ---------- SPEAK: say it out loud, then reveal a possible answer ---------- */
+function runSpeak(ex, stage, h) {
+  let items = ex.prompts.map((p) => (Array.isArray(p) ? { q: p[0], a: p[1], help: p[2] } : p));
+  let n = 0;
+  const card = el('div', 'card speak');
+  const q = el('p', 'q');
+  const help = el('div', 'speakhelp');
+  const ans = el('div', 'speakans');
+  const reveal = el('button', 'btn go', '💬 Show a possible answer');
+  const hint = el('button', 'btn ghost', '💡 Need ideas?');
+  const btns = el('div', 'nav');
+  btns.append(hint, reveal);
+  card.append(el('p', 'speaktip', '🗣️ Say your answer out loud first. Then compare.'), q, help, ans, btns);
+  const nav = el('div', 'nav');
+  const prev = el('button', 'btn ghost', '← Back');
+  const shuf = el('button', 'btn ghost', '🔀 Shuffle');
+  const nextb = el('button', 'btn', 'Next →');
+  nav.append(prev, shuf, nextb);
+  const paint = () => {
+    const it = items[n];
+    q.textContent = it.q;
+    ans.textContent = ''; ans.hidden = true; help.textContent = ''; help.hidden = true;
+    hint.hidden = !it.help; reveal.hidden = false;
+    h.progress(n + 1, items.length);
+  };
+  reveal.onclick = () => { ans.textContent = items[n].a; ans.hidden = false; reveal.hidden = true; };
+  hint.onclick = () => { help.textContent = items[n].help; help.hidden = false; hint.hidden = true; };
+  prev.onclick = () => { n = (n - 1 + items.length) % items.length; paint(); };
+  nextb.onclick = () => { n = (n + 1) % items.length; paint(); };
+  shuf.onclick = () => { items = shuffle(items); n = 0; paint(); };
+  document.addEventListener('keydown', (e) => {
+    if (e.target.tagName === 'INPUT') return;
+    if (e.key === 'ArrowRight') nextb.click();
+    if (e.key === 'ArrowLeft') prev.click();
+    if (e.key === ' ') { e.preventDefault(); if (!reveal.hidden) reveal.click(); }
+  });
+  stage.append(card, nav);
   paint();
 }
 
@@ -467,7 +509,7 @@ function runMemory(ex, stage, h) {
 
 const RUNNERS = {
   match: runMatch, quiz: runQuiz, gap: runGap, flip: runFlip,
-  wheel: runWheel, sort: runSort, order: runOrder, memory: runMemory,
+  wheel: runWheel, sort: runSort, order: runOrder, memory: runMemory, speak: runSpeak,
 };
 
 /* ---------- confetti ---------- */
@@ -504,7 +546,15 @@ function startPlayer() {
   const fs = el('button', 'btn ghost', '⛶');
   fs.title = 'Full screen';
   fs.onclick = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen());
-  top.append(back, title, el('span', 'spacer'), fs);
+  const pres = el('button', 'btn ghost presbtn', '📺 Present');
+  pres.title = 'Present: big and clean, for a projector or a shared screen';
+  pres.onclick = () => {
+    const on = document.body.classList.toggle('present');
+    pres.textContent = on ? '✕ Stop presenting' : '📺 Present';
+    if (on && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+    if (!on && document.fullscreenElement) document.exitFullscreen();
+  };
+  top.append(back, title, el('span', 'spacer'), pres, fs);
   const bar = el('div', 'bar');
   const fill = el('i');
   bar.append(fill);
@@ -583,30 +633,38 @@ function startIndex() {
   const entries = Object.entries(window.EXERCISES).concat((window.DIGITAL || []).map((d) => ['dl:' + d.slug, {
     type: 'lesson', level: (String(d.level).match(/[ABC][12]/) || [''])[0], lvl: d.level, title: d.title,
     description: d.sub + '. ' + d.summary, topic: d.topic, color: d.color, href: '../digital/lesson.html?l=' + encodeURIComponent(d.slug),
-  }]));
+  }])).concat((window.LESSON_ACTIVITIES || []).map((a) => {
+    const d = (window.DIGITAL || []).find((x) => x.slug === a.l);
+    return ['la:' + a.l + ':' + a.id, {
+      type: 'lessonex', kind: a.k, level: a.lv, title: a.t, description: a.d, words: a.w, area: 'other',
+      pack: d ? d.title : a.l, from: d ? d.title : a.l, color: d && d.color,
+      href: '../digital/lesson.html?l=' + encodeURIComponent(a.l) + '&only=' + a.id,
+    }];
+  }));
   let level = 'all', type = 'all', pack = 'all', query = '';
   const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  const hay = new Map(entries.map(([slug, ex]) => [slug, fold([ex.title, ex.description, ex.pack, TYPES[ex.type], ex.level, ex.topic, JSON.stringify(ex.items || ex.pairs || ex.cards || ex.categories || '').replace(/img:[^"]*/g, '')].join(' '))]));
+  const hay = new Map(entries.map(([slug, ex]) => [slug, fold([ex.title, ex.description, ex.pack, TYPES[ex.type], ex.kind, ex.words, ex.level, ex.topic, JSON.stringify(ex.prompts || ''), JSON.stringify(ex.items || ex.pairs || ex.cards || ex.categories || '').replace(/img:[^"]*/g, '')].join(' '))]));
   const matches = (slug) => !query || query.split(/\s+/).every((w) => hay.get(slug).includes(w));
   const render = () => {
     list.innerHTML = '';
     entries
       .filter(([slug, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || ex.level === level) && (pack === 'all' || ex.pack === pack) && matches(slug))
       .forEach(([slug, ex]) => {
-        const a = el('a', 'ex' + (ex.href ? ' t-lessoncard' : ''));
+        const a = el('a', 'ex' + (ex.type === 'lesson' ? ' t-lessoncard' : ex.type === 'lessonex' ? ' t-lessonex' : ''));
         a.href = ex.href || `play.html?e=${encodeURIComponent(slug)}`;
         if (ex.color) a.style.setProperty('--c', ex.color);
         const head = el('div', 'exhead');
-        head.append(el('span', `badge t-${ex.type}`, TYPES[ex.type]));
+        head.append(el('span', `badge t-${ex.type}`, ex.type === 'lessonex' ? 'From a lesson · ' + ex.kind : TYPES[ex.type]));
         if (ex.level) head.append(el('span', 'pill', ex.lvl || ex.level));
         a.append(head, el('h2', '', ex.title), el('p', '', ex.description || ''));
-        if (ex.pack) a.append(el('p', 'packtag', '📘 ' + ex.pack));
+        if (ex.from) a.append(el('p', 'packtag', '🖥️ In the lesson: ' + ex.from));
+        else if (ex.pack) a.append(el('p', 'packtag', '📘 ' + ex.pack));
         if (ex.topic) a.append(el('p', 'packtag', '🖥️ Whole digital lesson · ' + ex.topic));
         list.append(a);
       });
     if (!list.children.length) list.append(el('p', 'sub', 'No exercise matches. Try another word, or clear the filters.'));
     const nl = list.querySelectorAll('.t-lessoncard').length, ne = list.querySelectorAll('.ex').length - nl;
-    count.textContent = `${ne} exercises` + (nl ? ` · ${nl} lessons` : '');
+    count.textContent = `${ne} ${ne === 1 ? 'exercise' : 'exercises'}` + (nl ? ` · ${nl} ${nl === 1 ? 'lesson' : 'lessons'}` : '');
   };
   const srow = el('div', 'searchrow');
   const search = el('input', 'search');
