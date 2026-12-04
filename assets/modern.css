@@ -1,6 +1,6 @@
 /* =========================================================
    Modern layer (Dec 2026). Loaded LAST on every page.
-   One font (Bricolage Grotesque), one light neutral background,
+   Fonts: Georgia headings + Inter text. Background tinted with the zone colour,
    and ONE accent colour per zone:
      tool = blue · lessons = yellow · practice = red
    Motion: spring easing, scroll reveal (motion.js), hover lift.
@@ -12,8 +12,8 @@ body[data-sec][data-sec][data-sec]:not(.dig),body.dig-index[data-sec][data-sec]{
   --bg:var(--m-bg); --band:var(--m-bg2); --card:var(--m-card); --ink:var(--m-ink); --muted:var(--m-muted); --line:var(--m-line);
   --accent:var(--z-ink); --accent-d:var(--m-ink); --on-accent:var(--z-on); --hl:var(--z);
   --dark:var(--m-ink); --on-dark:#fff; --dark-muted:#B9B4C6;
-  --hf:var(--m-f); --bf:var(--m-f); --mf:var(--m-f);
-  --nav-bg:rgba(251,248,244,.85); --r:var(--m-r);
+  --hf:var(--m-hf); --bf:var(--m-f); --mf:var(--m-f);
+  --nav-bg:color-mix(in srgb,var(--m-bg) 85%,transparent); --r:var(--m-r);
   /* practice/style.css names */
   --navy:var(--m-ink); --gold:var(--z-soft); --orange:var(--red); --orange-d:#C6361C;
   --shadow:var(--m-shadow); --pop:var(--m-spring);
@@ -22,9 +22,9 @@ body[data-sec][data-sec][data-sec]:not(.dig),body.dig-index[data-sec][data-sec]{
   background:var(--m-bg); color:var(--m-ink);
   font-family:var(--m-f); letter-spacing:-.01em;
 }
-body:not(.dig) h1,body:not(.dig) h2,body:not(.dig) h3,body:not(.dig) h4,body.dig-index h1,body.dig-index h2,body.dig-index h3{font-family:var(--m-f);font-weight:800;letter-spacing:-.035em}
-body[data-sec]:not(.dig) .h-hero{font-size:clamp(42px,6.4vw,80px);line-height:.98;letter-spacing:-.05em}
-body[data-sec]:not(.dig) .h-sec{line-height:1;letter-spacing:-.045em}
+body:not(.dig) h1,body:not(.dig) h2,body:not(.dig) h3,body:not(.dig) h4,body.dig-index h1,body.dig-index h2,body.dig-index h3{font-family:var(--m-hf);font-weight:700;letter-spacing:-.02em}
+body[data-sec]:not(.dig) .h-hero{font-size:clamp(40px,6vw,76px);line-height:1.02;letter-spacing:-.025em}
+body[data-sec]:not(.dig) .h-sec{line-height:1.05;letter-spacing:-.02em}
 body[data-sec]:not(.dig) .sub{color:var(--m-ink2)}
 ::selection{background:var(--z);color:var(--z-on)}
 
@@ -43,7 +43,7 @@ body:not(.dig) .eyebrow::before,body.dig-index .eyebrow::before{content:"";width
 
 /* small header under the switch */
 .nav{background:transparent!important;border-bottom:0!important}
-.brand{font:800 15px/1 var(--m-f)!important;letter-spacing:-.02em!important;text-transform:none!important}
+.brand{font:700 13px/1 var(--m-hf)!important;letter-spacing:.16em!important;text-transform:none!important}
 .nav li a{font-size:14px;font-weight:500}
 .nav .pill{background:var(--m-ink);color:#fff}
 
@@ -106,11 +106,11 @@ body[data-sec="tool"] .btn:not(.light):hover{background:#174BB0}
 .badge{border-radius:999px!important;background:var(--m-card)!important;color:var(--m-ink)!important;box-shadow:var(--m-shadow);font-family:var(--m-f)!important}
 .card.bundle .badge{background:var(--m-ink)!important;color:#fff!important}
 .lb .m,.card .m{color:var(--m-muted)!important}
-.lb h3{font-family:var(--m-f)!important;font-weight:700!important;letter-spacing:-.02em!important}
+.lb h3{font-family:var(--m-hf)!important;font-weight:700!important;letter-spacing:-.01em!important}
 .price{color:var(--m-ink)!important;font-weight:700}
 .rate{color:var(--yellow)}
 .more-pics{background:rgba(23,20,31,.78)!important}
-.fact b{font-family:var(--m-f)!important;font-weight:800!important;letter-spacing:-.05em!important;color:var(--z-ink)}
+.fact b{font-family:var(--m-hf)!important;font-weight:700!important;letter-spacing:-.02em!important;color:var(--z-ink)}
 .step i{color:var(--z-ink)!important;font-family:var(--m-f)!important}
 .step i{display:inline-grid!important;place-items:center;min-width:34px;height:34px;border-radius:12px;background:var(--z-soft)}
 .step:hover{transform:translateY(-4px)}
@@ -140,7 +140,7 @@ footer{background:transparent!important;border-top:1px solid var(--m-line)!impor
 
 /* popups */
 .ask,.pv{border-radius:var(--m-r)!important;font-family:var(--m-f)}
-.ask h3,.pvinfo h3,.revs h4{font-family:var(--m-f)!important;font-weight:800;letter-spacing:-.03em}
+.ask h3,.pvinfo h3,.revs h4{font-family:var(--m-hf)!important;font-weight:700;letter-spacing:-.01em}
 .askbtns .btn,.wr .btn{border-radius:999px!important;background:var(--m-ink)!important;border-color:var(--m-ink)!important}
 .askbtns .btn.light,.wr .btn.light{background:#fff!important;color:var(--m-ink)!important}
 .pvprice{color:var(--m-ink)!important}
@@ -150,8 +150,8 @@ footer{background:transparent!important;border-top:1px solid var(--m-line)!impor
 body[data-sec="practice"]:not(.dig){background:var(--m-bg)!important;background-image:none!important}
 body[data-sec="practice"]:not(.dig) .wrap{position:relative;isolation:isolate}
 body[data-sec="practice"]:not(.dig) .wrap::before{content:"";position:absolute;z-index:-1;width:46vmax;height:46vmax;left:-20vmax;top:-24vmax;border-radius:50%;filter:blur(60px);background:radial-gradient(circle,var(--red-soft),transparent 65%);animation:m-drift 16s ease-in-out infinite alternate;pointer-events:none}
-body[data-sec="practice"] .wrap h1{font-size:clamp(36px,5.6vw,64px);line-height:1;letter-spacing:-.05em}
-.dsec h2,.exh,.dl-card b{font-family:var(--m-f)!important;font-weight:800!important;letter-spacing:-.03em}
+body[data-sec="practice"] .wrap h1{font-family:var(--m-hf);font-size:clamp(34px,5.2vw,60px);line-height:1.05;letter-spacing:-.02em}
+.dsec h2,.exh,.dl-card b{font-family:var(--m-hf)!important;font-weight:700!important;letter-spacing:-.01em}
 .dsec h2 span{font-family:var(--m-f)!important;background:var(--red)!important}
 .dsec-h a{color:var(--z-ink)!important}
 .dl-card div{border-top:0!important}
@@ -166,7 +166,7 @@ body[data-sec="practice"] .wrap h1{font-size:clamp(36px,5.6vw,64px);line-height:
 .tile,.opt,.word{border-radius:18px!important;border:1px solid var(--m-line)!important;box-shadow:var(--m-shadow)!important}
 .tile.sel{background:var(--red-soft)!important;border-color:var(--red)!important}
 .opt:hover{border-color:var(--m-line2)!important}
-.face{font-family:var(--m-f)!important;border-radius:var(--m-r)!important;box-shadow:var(--m-shadow-lg)!important}
+.face{font-family:var(--m-hf)!important;border-radius:var(--m-r)!important;box-shadow:var(--m-shadow-lg)!important}
 .face.front{background:var(--m-card)!important;color:var(--m-ink)!important;border:1px solid var(--m-line)}
 .face.back{background:var(--m-ink)!important;color:#fff!important}
 .memcard{background:var(--m-ink)!important;border-radius:18px!important}
@@ -175,7 +175,7 @@ body[data-sec="practice"] .wrap h1{font-size:clamp(36px,5.6vw,64px);line-height:
 .bar i{background:var(--red)!important}
 .gapin{color:#C6361C!important;border-bottom-color:var(--red)!important;font-family:var(--m-f)!important}
 .stat{background:var(--red-soft)!important;border-radius:18px!important}
-.stat b{color:#C6361C!important;font-family:var(--m-f)!important}
+.stat b{color:#C6361C!important;font-family:var(--m-hf)!important}
 .packtag{color:var(--m-muted)!important}
 
 /* ---------- scroll reveal (classes added by motion.js) ---------- */
@@ -198,3 +198,6 @@ body[data-sec="practice"] .wrap h1{font-size:clamp(36px,5.6vw,64px);line-height:
 @media(max-width:560px){.frow{grid-template-columns:minmax(0,1fr)}}
 .filters,.searchrow,.frow,.fbtns{min-width:0}
 .searchrow{flex-wrap:wrap}.search{min-width:0;flex:1 1 220px}
+
+/* Georgia for big practice headings */
+.title,.q,.ex h2{font-family:var(--m-hf)!important;font-weight:700!important;letter-spacing:-.01em}
