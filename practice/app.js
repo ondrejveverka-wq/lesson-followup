@@ -37,6 +37,7 @@ const TYPES = {
   sort: 'Sorting',
   order: 'Word order',
   memory: 'Memory',
+  lesson: 'Whole lesson',
 };
 
 /* ---------- MATCHING: tap two tiles that belong together ---------- */
@@ -573,30 +574,39 @@ function startPlayer() {
 }
 
 /* ---------- index page ---------- */
+/* Older packs, sorted for the topic menu (new packs carry their own area). */
+const GRAMMAR_PACKS = ['Short Answers', 'Present Perfect', 'Modals in the Past', 'Comparing Adjectives', 'Past, Present, Future', 'Conditionals (0, 1, 2, 3)', 'Reported speech', 'Passive voice', 'Past simple and past continuous', 'Future: will and going to', 'Articles', 'Much, many, some, any', 'Adverbs of frequency', 'Gerund or infinitive', 'Possessives and pronouns', 'Wish, if only, had better', 'Questions and question words', 'GET: change of state', 'Future continuous & future perfect', 'Present perfect continuous', 'Present tenses for the future', 'Reflexive pronouns: myself, yourself', 'If alternatives: unless, in case…', 'Participle clauses (přechodníky)', 'Modal verbs: can, might, should, would', 'Conjunctions: and, but, so, because', 'This, that, these, those', 'Linking words', 'Prepositions', 'He / She / It', 'Word formation'];
+const VOCAB_PACKS = ['Countries & Nationalities', 'Describe the Job', 'Body Parts & Injuries', 'Phrasal verbs', 'Everyday phrasal verbs', 'Rooms, things and furniture', 'Telling the time', 'Shopping', 'Homophones and rhymes', 'Names & Spelling', 'Picture Practice', 'Wedding', 'Travel situations', 'Hotel stay', 'The UK and British English', 'Describing a home'];
 function startIndex() {
   const list = $('#list');
   const filters = $('#filters');
-  const entries = Object.entries(window.EXERCISES);
+  const entries = Object.entries(window.EXERCISES).concat((window.DIGITAL || []).map((d) => ['dl:' + d.slug, {
+    type: 'lesson', level: (String(d.level).match(/[ABC][12]/) || [''])[0], lvl: d.level, title: d.title,
+    description: d.sub + '. ' + d.summary, topic: d.topic, color: d.color, href: '../digital/lesson.html?l=' + encodeURIComponent(d.slug),
+  }]));
   let level = 'all', type = 'all', pack = 'all', query = '';
   const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  const hay = new Map(entries.map(([slug, ex]) => [slug, fold([ex.title, ex.description, ex.pack, TYPES[ex.type], ex.level, JSON.stringify(ex.items || ex.pairs || ex.cards || ex.categories || '').replace(/img:[^"]*/g, '')].join(' '))]));
+  const hay = new Map(entries.map(([slug, ex]) => [slug, fold([ex.title, ex.description, ex.pack, TYPES[ex.type], ex.level, ex.topic, JSON.stringify(ex.items || ex.pairs || ex.cards || ex.categories || '').replace(/img:[^"]*/g, '')].join(' '))]));
   const matches = (slug) => !query || query.split(/\s+/).every((w) => hay.get(slug).includes(w));
   const render = () => {
     list.innerHTML = '';
     entries
       .filter(([slug, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || ex.level === level) && (pack === 'all' || ex.pack === pack) && matches(slug))
       .forEach(([slug, ex]) => {
-        const a = el('a', 'ex');
-        a.href = `play.html?e=${encodeURIComponent(slug)}`;
+        const a = el('a', 'ex' + (ex.href ? ' t-lessoncard' : ''));
+        a.href = ex.href || `play.html?e=${encodeURIComponent(slug)}`;
+        if (ex.color) a.style.setProperty('--c', ex.color);
         const head = el('div', 'exhead');
         head.append(el('span', `badge t-${ex.type}`, TYPES[ex.type]));
-        if (ex.level) head.append(el('span', 'pill', ex.level));
+        if (ex.level) head.append(el('span', 'pill', ex.lvl || ex.level));
         a.append(head, el('h2', '', ex.title), el('p', '', ex.description || ''));
         if (ex.pack) a.append(el('p', 'packtag', '📘 ' + ex.pack));
+        if (ex.topic) a.append(el('p', 'packtag', '🖥️ Whole digital lesson · ' + ex.topic));
         list.append(a);
       });
     if (!list.children.length) list.append(el('p', 'sub', 'No exercise matches. Try another word, or clear the filters.'));
-    count.textContent = `${list.querySelectorAll('.ex').length} exercises`;
+    const nl = list.querySelectorAll('.t-lessoncard').length, ne = list.querySelectorAll('.ex').length - nl;
+    count.textContent = `${ne} exercises` + (nl ? ` · ${nl} lessons` : '');
   };
   const srow = el('div', 'searchrow');
   const search = el('input', 'search');
@@ -626,13 +636,19 @@ function startIndex() {
   const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t));
   group('Level', levels, {}, (v) => (level = v));
   group('Type', types, TYPES, (v) => (type = v));
-  const packs = [...new Set(entries.map(([, e]) => e.pack).filter(Boolean))].sort();
+  const packs = [...new Set(entries.map(([, e]) => e.pack).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   if (packs.length) {
     const row = el('div', 'frow');
     row.append(el('span', 'flabel', 'Lesson / topic'));
     const sel = el('select', 'fsel');
     sel.append(new Option('All lessons and topics', 'all'));
-    packs.forEach((p) => sel.append(new Option(p, p)));
+    const areaOf = (p) => { const e = entries.find(([, x]) => x.pack === p)[1]; return e.area || (GRAMMAR_PACKS.includes(p) ? 'grammar' : VOCAB_PACKS.includes(p) ? 'vocab' : 'other'); };
+    [['grammar', 'Grammar'], ['vocab', 'Vocabulary'], ['other', 'From lessons, speaking and more']].forEach(([k, label]) => {
+      const og = document.createElement('optgroup');
+      og.label = label;
+      packs.filter((p) => areaOf(p) === k).forEach((p) => og.append(new Option(p, p)));
+      if (og.children.length) sel.append(og);
+    });
     sel.onchange = () => { pack = sel.value; render(); };
     row.append(sel);
     filters.append(row);
