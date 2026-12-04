@@ -275,3 +275,4 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .frow .flabel{padding-top:7px}
 .fbtns{display:flex;flex-wrap:wrap;gap:8px}
 @media(max-width:560px){.frow{grid-template-columns:1fr}.frow .flabel{padding-top:0}}
+.sendme{border-top:0}.sendhd{font-weight:700;margin:0;text-align:center}

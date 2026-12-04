@@ -4,6 +4,7 @@
 (function () {
   "use strict";
   var EMAIL = "onrejveverka@gmail.com";
+  var SEND_KEY = "076182cf-8546-4cfe-be8f-e8f8f6f88a89"; /* Web3Forms access key for Ondřej's inbox (public by design) */
   var params = new URLSearchParams(location.search);
   var slug = params.get("l") || "";
   if (!/^[a-z0-9-]+$/.test(slug)) { location.replace("index.html"); return; }
@@ -74,7 +75,7 @@
   setInterval(function () { if (!document.hidden && Date.now() - lastAct < 90000) { S.secs = (S.secs || 0) + 10; save(); } }, 10000);
 
   /* ---------- score ---------- */
-  var tally = {}, miss = {}, titles = {};
+  var tally = {}, miss = {}, titles = {}, ANS = {};
   var scoreEl;
   var restoring = false;
   function report(id, right, total, mistakes, complete) {
@@ -133,6 +134,48 @@
       c.append(el("span", "", "⏱"), num, go, button("Reset", "light", function () { clearInterval(iv); iv = null; left = b.timer; num.textContent = fmt(left); go.innerHTML = "▶ Start " + b.timer + " s"; }));
       sec.append(c);
     }
+  };
+  /* grid: a table like the PDF's. Filled cells are the cue; empty cells and "Your answer" are for the student. */
+  R.grid = function (b, sec, id, st) {
+    instr(sec, b);
+    st.c = st.c || {};
+    var cols = b.cols || ["Level", "Situation", "Linking words", "C1 vocabulary", "Connecting ideas"];
+    var wrap = el("div", "tablewrap"), t = el("table", "dgrid");
+    t.innerHTML = "<thead><tr>" + cols.map(function (c) { return "<th>" + esc(c) + "</th>"; }).join("") + "<th>" + esc(b.answerCol || "Your answer") + "</th></tr></thead>";
+    var tb = el("tbody");
+    var fields = [];
+    if (b.exRow) {
+      var ex = el("tr", "ex");
+      ex.innerHTML = b.exRow.map(function (c, i) { return i === 0 ? '<td class="g-lv">' + esc(c) + "</td>" : i === b.exRow.length - 1 ? '<td class="g-mine"><i>' + esc(c) + "</i></td>" : "<td" + (i > 1 ? ' class="g-cue"' : "") + ">" + esc(c) + "</td>"; }).join("");
+      tb.append(ex);
+    }
+    b.rows.forEach(function (r, n) {
+      var tr = el("tr");
+      r.forEach(function (c, i) {
+        var td = el("td");
+        if (i === 0) { td.className = "g-lv g-lv-" + norm(c); td.textContent = c; }
+        else if (i === 1) { td.className = "g-ctx"; td.textContent = c; }
+        else if (c) { td.className = "g-cue"; td.textContent = c; }
+        else { td.className = "g-gap"; var inp = el("input"); inp.type = "text"; inp.setAttribute("aria-label", cols[i] + ", row " + (n + 1)); inp.placeholder = "…"; var k = n + "-" + i; inp.value = st.c[k] || ""; inp.addEventListener("input", function () { st.c[k] = inp.value; save(); refreshResult(); }); td.append(inp); }
+        td.setAttribute("data-col", cols[i]);
+        tr.append(td);
+      });
+      var mine = el("td", "g-mine"); mine.setAttribute("data-col", b.answerCol || "Your answer");
+      var ta = el("textarea"); ta.rows = 2; ta.placeholder = "Say it, or write it here…"; ta.setAttribute("aria-label", "Your answer, row " + (n + 1)); var key = n + "-a"; ta.value = st.c[key] || "";
+      ta.addEventListener("input", function () { st.c[key] = ta.value; save(); refreshResult(); });
+      mine.append(ta); tr.append(mine); tb.append(tr);
+    });
+    t.append(tb); wrap.append(t); sec.append(wrap);
+    ANS[id] = function () {
+      var out = [];
+      b.rows.forEach(function (r, n) {
+        var extra = [];
+        r.forEach(function (c, i) { var v = st.c[n + "-" + i]; if (!c && v && v.trim()) extra.push(cols[i] + ": " + v.trim()); });
+        var a = st.c[n + "-a"];
+        if ((a && a.trim()) || extra.length) out.push((n + 1) + ". " + r[1] + (extra.length ? "\n      [" + extra.join(" · ") + "]" : "") + (a && a.trim() ? "\n      → " + a.trim() : ""));
+      });
+      return out;
+    };
   };
   R.vocab = function (b, sec) {
     instr(sec, b);
@@ -209,6 +252,7 @@
     }
     var ol = el("ol", "items");
     var checks = [];
+    ANS[id] = function () { return b.items.map(function (it, n) { return st.v[n] && st.v[n].trim() ? (n + 1) + ". " + plain(it.q) + "\n      → " + st.v[n].trim() : null; }).filter(Boolean); };
     b.items.forEach(function (it, n) {
       var li = el("li", "item");
       li.append(el("p", "q", esc(it.q)));
@@ -822,6 +866,7 @@
     fin.append(toolbar([mailA, gmailA, copyBtn]));
     fin.append(el("p", "small", "This opens your e-mail with the result already written. Nothing is sent until you press Send there. No e-mail on this device? Press <b>Copy my result</b> and paste it into a message to your teacher."));
   } else {
+    fin.append(sendBox(null));
     fin.append(toolbar([copyBtn, button("🖨 Print or save as PDF", "light", function () { window.print(); })]));
   }
   var keep = el("p", "keep", "💾 Your answers and notes are saved <b>in this browser on this device only</b>. On another phone or computer you start again. ");
@@ -833,8 +878,31 @@
   fin.append(keep);
   main.append(fin);
 
+  /* Send straight to Ondřej's inbox (Web3Forms: no login, the key is public by design) */
+  function sendBox(only) {
+    var w = el("div", "sendbox");
+    w.append(el("h3", "", "📨 Send it to Ondřej"));
+    if (only) w.append(nameField("Your name"));
+    var msg = el("textarea", "sendmsg"); msg.rows = 2; msg.placeholder = "A message for Ondřej (optional)"; msg.setAttribute("aria-label", "Message");
+    var out = el("p", "sendout", "");
+    var go = button("📨 Send", "", function () {
+      if (!S.name || !S.name.trim()) { out.className = "sendout bad"; out.textContent = "Please write your name first."; var n = w.querySelector(".namef input") || document.querySelector(".namef input"); if (n) n.focus(); return; }
+      var txt = resultText(only) + (msg.value.trim() ? "\n\nMessage:\n" + msg.value.trim() : "");
+      go.disabled = true; out.className = "sendout"; out.textContent = "Sending…";
+      fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ access_key: SEND_KEY, subject: "Answers: " + S.name.trim() + " · " + (only ? titles[only] + " · " : "") + L.title, from_name: "Lesson Follow-up", name: S.name.trim(), message: txt }) })
+        .then(function (r) { return r.json(); })
+        .then(function (j) { if (!j.success) throw new Error(j.message || "error"); out.className = "sendout ok"; out.textContent = "✓ Sent. Ondřej has your answers. Thank you!"; go.textContent = "📨 Send again"; go.disabled = false; })
+        .catch(function () {
+          go.disabled = false; out.className = "sendout bad";
+          out.innerHTML = "It didn't send (no internet?). Try again, or <a href=\"mailto:" + EMAIL + "?subject=" + encodeURIComponent("Answers: " + L.title) + "&body=" + encodeURIComponent(txt) + "\">send it by e-mail</a>.";
+        });
+    });
+    w.append(msg, toolbar([go]), out);
+    return w;
+  }
   function mins() { var m = Math.round((S.secs || 0) / 60); return m < 1 ? "less than a minute" : m + " min"; }
-  function resultText() {
+  function resultText(only) {
     var r = 0, t = 0; Object.keys(tally).forEach(function (k) { r += tally[k].r; t += tally[k].t; });
     var lines = [];
     lines.push("Lesson: " + L.title + " (digital lesson)");
@@ -843,18 +911,22 @@
     lines.push("Exercises done: " + Object.keys(tally).length + " of " + nEx);
     lines.push("Time: " + mins());
     var ids = Object.keys(titles).sort(function (a, c) { return a.slice(1) - c.slice(1); });
+    if (only) ids = ids.filter(function (x) { return x === only; });
     var body = [];
     ids.forEach(function (id) {
       var st = S.b[id], parts = [];
       if (tally[id]) parts.push(titles[id] + ": " + tally[id].r + " / " + tally[id].t);
       if (miss[id] && miss[id].length) miss[id].forEach(function (m) { parts.push("   ✗ " + m); });
+      var an = ANS[id] ? ANS[id]() : [];
+      if (an.length) { if (!tally[id]) parts.push(titles[id]); an.forEach(function (x) { parts.push("   " + x); }); }
       if (st && st.note && st.note.trim()) parts.push((tally[id] ? "" : titles[id] + "\n") + "   ✎ " + st.note.trim().replace(/\n/g, "\n     "));
       if (parts.length) body.push(parts.join("\n"));
     });
     if (body.length) { lines.push(""); lines.push(body.join("\n")); }
     else { lines.push(""); lines.push("(Nothing done yet.)"); }
     lines.push("");
-    lines.push("Lesson link: " + location.origin + location.pathname + "?l=" + slug);
+    if (only) lines.splice(1, 0, "Exercise: " + titles[only] + " (one-exercise link)");
+    lines.push("Lesson link: " + location.origin + location.pathname + "?l=" + slug + (only ? "&only=" + only : ""));
     return lines.join("\n");
   }
   var rTimer;
@@ -947,6 +1019,7 @@
     var full = new URL(location.href); full.searchParams.delete("only");
     var note = el("p", "only1-note", "You are doing <b>one exercise</b> from this lesson. <a href=\"" + esc(full.href) + "\">Open the whole lesson ›</a>");
     oneBlk.parentNode.insertBefore(note, oneBlk);
+    if (!T) { var ob = el("section", "blk the1 onesend"); ob.append(sendBox(ONLY)); oneBlk.parentNode.insertBefore(ob, oneBlk.nextSibling); }
   }
 
   /* highlight the step you are on */

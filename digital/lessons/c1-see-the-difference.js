@@ -198,99 +198,371 @@ window.LESSONS["c1-see-the-difference"] = {
     {
      "type": "text",
      "title": "How the grid works",
-     "html": "<p>Each row gives a <b>situation</b>, not a question, so you have to come up with the idea yourself, just like in the exam. Say <b>one to three sentences</b> about it.</p><p><b>Use what's already in the row.</b> If you want to add something, just say it. Where there are options, pick one. The word in brackets is the simpler word it replaces.</p>",
+     "html": "<p>Each row gives a <b>situation</b>, not a question, so you have to come up with the idea yourself, just like in the exam. Say <b>one to three sentences</b> about it.</p><p><b>Use what's already in the row.</b> If you want to add something, just say it. Where there are options, pick one. The word in brackets is the simpler word it replaces.</p><p>Empty cells are your space: write in them if you like. Write your sentences in <b>Your answer</b>, or just say them. At the end you can send them to Ondřej.</p>",
      "example": "Your neighbour's dog barks every night. → whereas: \"I don't mind cats, whereas a dog barking every night would drive me mad.\"",
      "teacher": "The rule in one sentence: use what's already in the row. Since the target is the point here, correct it on the spot if he uses it wrongly."
     },
     {
-     "type": "discuss",
+     "type": "grid",
      "title": "Level 1 · Easy",
-     "intro": "Say one to three sentences about each situation. Use what's in the row.",
+     "instr": "Say one to three sentences about each situation. Use what's already in the row. Where there are options, pick one. The word in brackets is the simpler word it replaces.",
+     "rows": [
+      [
+       "Easy",
+       "People choose between having a cat or a dog.",
+       "whereas",
+       "",
+       ""
+      ],
+      [
+       "Easy",
+       "Your new flat is next to a busy road, and it's noisy at night.",
+       "",
+       "unbearable (very bad) · disrupt · exhausting",
+       ""
+      ],
+      [
+       "Easy",
+       "Many cities still keep elephants and lions in zoos.",
+       "",
+       "",
+       "what matters most is…"
+      ],
+      [
+       "Easy",
+       "A friend is always 20 minutes late, but she is great fun to be with.",
+       "even so",
+       "",
+       ""
+      ],
+      [
+       "Easy",
+       "A restaurant near you is always full, but the food is only average.",
+       "",
+       "overrated (not as good as people say) · hype · reputation",
+       ""
+      ],
+      [
+       "Easy",
+       "Your town wants to replace an old park with a shopping centre.",
+       "not only… but also",
+       "green space · sacrifice · convenience",
+       ""
+      ],
+      [
+       "Easy",
+       "Many people in your city drive to work, although the bus is cheaper.",
+       "",
+       "commute · reliable (you can depend on it) · congestion",
+       ""
+      ],
+      [
+       "Easy",
+       "You are staying abroad for a month and you miss your food and your routines.",
+       "",
+       "homesick · unfamiliar surroundings · take comfort in familiar things",
+       ""
+      ],
+      [
+       "Easy",
+       "Your cousin buys a pet snake, and the whole family is nervous.",
+       "nevertheless",
+       "reptile · non-poisonous · a lot of responsibility",
+       ""
+      ],
+      [
+       "Easy",
+       "Your friend joins a keep-fit class at 6 a.m. and says she has never felt better.",
+       "as well as",
+       "push yourself to the limit · keep-fit enthusiast · discipline",
+       ""
+      ]
+     ],
      "teacher": "Right after the listening. Every row has at least one cell filled. He uses it, and adds more if he wants. Correct the target on the spot if he uses it wrongly. Use your notes: tick which rows worked, then decide what to keep. Levels 3 and 4 can roll into next week.",
-     "questions": [
-      "People choose between having a cat or a dog.  →  Use: whereas",
-      "Your new flat is next to a busy road, and it's noisy at night.  →  Use: unbearable (very bad) · disrupt · exhausting",
-      "Many cities still keep elephants and lions in zoos.  →  Use: what matters most is…",
-      "A friend is always 20 minutes late, but she is great fun to be with.  →  Use: even so",
-      "A restaurant near you is always full, but the food is only average.  →  Use: overrated (not as good as people say) · hype · reputation",
-      "Your town wants to replace an old park with a shopping centre.  →  Use: not only… but also  |  green space · sacrifice · convenience",
-      "Many people in your city drive to work, although the bus is cheaper.  →  Use: commute · reliable (you can depend on it) · congestion",
-      "You are staying abroad for a month and you miss your food and your routines.  →  Use: homesick · unfamiliar surroundings · take comfort in familiar things",
-      "Your cousin buys a pet snake, and the whole family is nervous.  →  Use: nevertheless  |  reptile · non-poisonous · a lot of responsibility",
-      "Your friend joins a keep-fit class at 6 a.m. and says she has never felt better.  →  Use: as well as  |  push yourself to the limit · keep-fit enthusiast · discipline"
+     "exRow": [
+      "Example",
+      "Your neighbour's dog barks every night.",
+      "whereas",
+      "",
+      "",
+      "“I don't mind cats, whereas a dog barking every night would drive me mad.”"
      ]
     },
     {
-     "type": "discuss",
+     "type": "grid",
      "title": "Level 1 · Medium",
-     "intro": "Say one to three sentences about each situation. Use what's in the row.",
-     "questions": [
-      "A friend wants to quit her job and travel for a year.  →  Use: that said",
-      "Your colleague answers work emails at 11 p.m. every night.  →  Use: burnout · boundaries · overwhelmed (stressed)",
-      "A 15-year-old spends six hours a day on his phone.  →  Use: to some extent",
-      "Your uncle has a serious illness and has to stop working for a year.  →  Use: despite",
-      "A colleague takes credit for your idea in a team meeting.  →  Use: rather than  |  resentful (angry about being treated unfairly) · confront · undermine",
-      "Your parents want you to take over the family shop, but you want to study abroad.  →  Use: provided that  |  expectations · obligation · independent",
-      "A cheap flight saves you 200 euros, but it adds eight hours of travel.  →  Use: bargain · tedious (long and boring)  |  all things considered",
-      "A friend spends every weekend gaming and has stopped meeting people.  →  Use: as a result  |  withdrawn · isolated",
-      "Your company introduces a four-day working week with the same pay.  →  Use: boost productivity · workload · flexible  |  the downside is that…",
-      "A colleague is moving abroad for work and is nervous about it.  →  Use: in spite of  |  culture shock · language barrier · integrate (become part of a community)",
-      "Your friend can't decide between renting a flat and taking out a mortgage.  →  Use: mortgage · hidden costs · deposit  |  it's only an advantage if…",
-      "A teenager shares every detail of his life online.  →  Use: admittedly  |  privacy settings · draw the line · a false sense of friendship",
-      "A woman waits outside a meeting room for a job interview.  →  Use: apprehensive (nervous about what will happen) · preoccupied · pass the time"
+     "instr": "Say one to three sentences about each situation. Use what's already in the row. Where there are options, pick one. The word in brackets is the simpler word it replaces.",
+     "rows": [
+      [
+       "Medium",
+       "A friend wants to quit her job and travel for a year.",
+       "that said",
+       "",
+       ""
+      ],
+      [
+       "Medium",
+       "Your colleague answers work emails at 11 p.m. every night.",
+       "",
+       "burnout · boundaries · overwhelmed (stressed)",
+       ""
+      ],
+      [
+       "Medium",
+       "A 15-year-old spends six hours a day on his phone.",
+       "",
+       "",
+       "to some extent"
+      ],
+      [
+       "Medium",
+       "Your uncle has a serious illness and has to stop working for a year.",
+       "despite",
+       "",
+       ""
+      ],
+      [
+       "Medium",
+       "A colleague takes credit for your idea in a team meeting.",
+       "rather than",
+       "resentful (angry about being treated unfairly) · confront · undermine",
+       ""
+      ],
+      [
+       "Medium",
+       "Your parents want you to take over the family shop, but you want to study abroad.",
+       "provided that",
+       "expectations · obligation · independent",
+       ""
+      ],
+      [
+       "Medium",
+       "A cheap flight saves you 200 euros, but it adds eight hours of travel.",
+       "",
+       "bargain · tedious (long and boring)",
+       "all things considered"
+      ],
+      [
+       "Medium",
+       "A friend spends every weekend gaming and has stopped meeting people.",
+       "as a result",
+       "withdrawn · isolated",
+       ""
+      ],
+      [
+       "Medium",
+       "Your company introduces a four-day working week with the same pay.",
+       "",
+       "boost productivity · workload · flexible",
+       "the downside is that…"
+      ],
+      [
+       "Medium",
+       "A colleague is moving abroad for work and is nervous about it.",
+       "in spite of",
+       "culture shock · language barrier · integrate (become part of a community)",
+       ""
+      ],
+      [
+       "Medium",
+       "Your friend can't decide between renting a flat and taking out a mortgage.",
+       "",
+       "mortgage · hidden costs · deposit",
+       "it's only an advantage if…"
+      ],
+      [
+       "Medium",
+       "A teenager shares every detail of his life online.",
+       "admittedly",
+       "privacy settings · draw the line · a false sense of friendship",
+       ""
+      ],
+      [
+       "Medium",
+       "A woman waits outside a meeting room for a job interview.",
+       "",
+       "apprehensive (nervous about what will happen) · preoccupied · pass the time",
+       ""
+      ]
      ]
     },
     {
-     "type": "discuss",
+     "type": "grid",
      "title": "Level 1 · Difficult",
-     "intro": "Say one to three sentences about each situation. Use what's in the row.",
-     "questions": [
-      "A young family loses half their income when the father loses his job.  →  Use: make ends meet · cut back on · a financial burden  |  given that",
-      "Your best friend has felt low for months but won't see a doctor.  →  Use: even though  |  reluctant (doesn't want to) · vulnerable · stigma",
-      "A hospital must choose between new equipment and hiring more nurses.  →  Use: while  |  crucial (important) · prioritise · shortage  |  the two go hand in hand",
-      "Your grandmother is in hospital and the doctors suggest a risky operation.  →  Use: weigh up the risks · consent (official agreement) · a gamble  |  the key question is whether…",
-      "A talented student can't afford university, and his school has no money to help.  →  Use: even if  |  tuition fees · scholarship · inequality",
-      "A company pays a young employee less than an older colleague doing the same job.  →  Use: by contrast  |  discrimination · seniority (years in the job) · justify (give a good reason for)  |  I'd argue that…",
-      "Your friend lent her savings to her brother, who lost them all gambling.  →  Use: no matter how  |  enable (help someone keep doing something harmful) · addiction · resentment  |  at the end of the day…",
-      "A village's only school is closing because there are too few children.  →  Use: consequently  |  rural · viable (able to survive financially) · depopulation  |  on balance",
-      "A student abroad feels lonely, and her mood changes from day to day.  →  Use: mood swings · isolated · well-being  |  in principle…, but…",
-      "A young couple pays high rent but cannot save enough for a deposit.  →  Use: deposit · guarantor · property ladder  |  in the long run",
-      "An online argument turns cruel, and a girl deactivates her account.  →  Use: so much so that  |  cyber-bullying · deactivate your account · block",
-      "A father signs his shy son up for rock climbing to help him overcome his fears.  →  Use: unless  |  overcome fears · thrill-seeker · sense of accomplishment"
+     "instr": "Say one to three sentences about each situation. Use what's already in the row. Where there are options, pick one. The word in brackets is the simpler word it replaces.",
+     "rows": [
+      [
+       "Difficult",
+       "A young family loses half their income when the father loses his job.",
+       "",
+       "make ends meet · cut back on · a financial burden",
+       "given that"
+      ],
+      [
+       "Difficult",
+       "Your best friend has felt low for months but won't see a doctor.",
+       "even though",
+       "reluctant (doesn't want to) · vulnerable · stigma",
+       ""
+      ],
+      [
+       "Difficult",
+       "A hospital must choose between new equipment and hiring more nurses.",
+       "while",
+       "crucial (important) · prioritise · shortage",
+       "the two go hand in hand"
+      ],
+      [
+       "Difficult",
+       "Your grandmother is in hospital and the doctors suggest a risky operation.",
+       "",
+       "weigh up the risks · consent (official agreement) · a gamble",
+       "the key question is whether…"
+      ],
+      [
+       "Difficult",
+       "A talented student can't afford university, and his school has no money to help.",
+       "even if",
+       "tuition fees · scholarship · inequality",
+       ""
+      ],
+      [
+       "Difficult",
+       "A company pays a young employee less than an older colleague doing the same job.",
+       "by contrast",
+       "discrimination · seniority (years in the job) · justify (give a good reason for)",
+       "I'd argue that…"
+      ],
+      [
+       "Difficult",
+       "Your friend lent her savings to her brother, who lost them all gambling.",
+       "no matter how",
+       "enable (help someone keep doing something harmful) · addiction · resentment",
+       "at the end of the day…"
+      ],
+      [
+       "Difficult",
+       "A village's only school is closing because there are too few children.",
+       "consequently",
+       "rural · viable (able to survive financially) · depopulation",
+       "on balance"
+      ],
+      [
+       "Difficult",
+       "A student abroad feels lonely, and her mood changes from day to day.",
+       "",
+       "mood swings · isolated · well-being",
+       "in principle…, but…"
+      ],
+      [
+       "Difficult",
+       "A young couple pays high rent but cannot save enough for a deposit.",
+       "",
+       "deposit · guarantor · property ladder",
+       "in the long run"
+      ],
+      [
+       "Difficult",
+       "An online argument turns cruel, and a girl deactivates her account.",
+       "so much so that",
+       "cyber-bullying · deactivate your account · block",
+       ""
+      ],
+      [
+       "Difficult",
+       "A father signs his shy son up for rock climbing to help him overcome his fears.",
+       "unless",
+       "overcome fears · thrill-seeker · sense of accomplishment",
+       ""
+      ]
      ]
     },
     {
-     "type": "discuss",
+     "type": "grid",
      "title": "Level 2 · From the transcripts",
-     "intro": "Look at Conversation B, the C1 one. Use any C1 language you like from it.",
-     "teacher": "He looks at Script B and uses any C1 language he likes from it.",
-     "questions": [
-      "Easy: Your sister wants to learn Spanish in three months before a trip.",
-      "Medium: Your company bans phones in all meetings.",
-      "Difficult: A student fails his final exam after studying all night."
-     ]
+     "instr": "Look at Conversation B, the C1 one. Use any C1 language you like from it. Fill in the empty cells.",
+     "rows": [
+      [
+       "Easy",
+       "Your sister wants to learn Spanish in three months before a trip.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Medium",
+       "Your company bans phones in all meetings.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Difficult",
+       "A student fails his final exam after studying all night.",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "teacher": "He looks at Script B and uses any C1 language he likes from it."
     },
     {
-     "type": "discuss",
+     "type": "grid",
      "title": "Level 3 · From the textbook",
-     "intro": "Find C1 linking words and phrases in the textbook. Use them for these situations. Then we go through your choices together.",
-     "teacher": "He finds C1 linking words and phrases in the textbook and fills the rows himself, then you go through his choices together.",
-     "questions": [
-      "Easy: Your town wants to build a new airport close to houses.",
-      "Medium: Your grandmother lives alone and refuses to move to a care home.",
-      "Difficult: A small café you love is closing because the rent has doubled."
-     ]
+     "instr": "Find C1 linking words and phrases in the textbook. Fill in the rows yourself. Then we go through your choices together.",
+     "rows": [
+      [
+       "Easy",
+       "Your town wants to build a new airport close to houses.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Medium",
+       "Your grandmother lives alone and refuses to move to a care home.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Difficult",
+       "A small café you love is closing because the rent has doubled.",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "teacher": "He finds C1 linking words and phrases in the textbook and fills the rows himself, then you go through his choices together."
     },
     {
-     "type": "discuss",
+     "type": "grid",
      "title": "Level 4 · With AI",
-     "intro": "Ask the AI for C1 linking words or phrases for each situation. Say why you picked each one, and use it aloud once.",
-     "teacher": "He has to say why he picked each one and use it aloud once, so he doesn't just copy a long list.",
-     "questions": [
-      "Easy: Your friend wants a rescue dog but works ten hours a day.",
-      "Medium: A colleague gets promoted after two months; you've been there five years.",
-      "Difficult: A friend borrowed a lot of money from you and has stopped answering."
-     ]
+     "instr": "Ask the AI for C1 linking words or phrases for each situation. Say why you picked each one, and use it aloud once.",
+     "rows": [
+      [
+       "Easy",
+       "Your friend wants a rescue dog but works ten hours a day.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Medium",
+       "A colleague gets promoted after two months; you've been there five years.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Difficult",
+       "A friend borrowed a lot of money from you and has stopped answering.",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "teacher": "He has to say why he picked each one and use it aloud once, so he doesn't just copy a long list."
     }
    ]
   },

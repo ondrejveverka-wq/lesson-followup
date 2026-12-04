@@ -8,8 +8,8 @@ const dir = path.join(__dirname, 'lessons');
 global.window = {};
 for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.js')).sort()) eval(fs.readFileSync(path.join(dir, f), 'utf8'));
 
-const KEEP = /^(choose|write|story|sort|match|truefalse|whoami|listen|discuss|vocab|chain|survey|tick|cards)$/;
-const KIND = { choose: 'Choose', write: 'Write', story: 'Story gaps', sort: 'Sorting', match: 'Matching', truefalse: 'True or false', whoami: 'Who am I?', listen: 'Listening', discuss: 'Speaking', vocab: 'Words', chain: 'Speaking', survey: 'Speaking', tick: 'Tick', cards: 'Speaking cards' };
+const KEEP = /^(choose|write|story|sort|match|truefalse|whoami|listen|discuss|vocab|chain|survey|tick|cards|grid)$/;
+const KIND = { choose: 'Choose', write: 'Write', story: 'Story gaps', sort: 'Sorting', match: 'Matching', truefalse: 'True or false', whoami: 'Who am I?', listen: 'Listening', discuss: 'Speaking', vocab: 'Words', chain: 'Speaking', survey: 'Speaking', tick: 'Tick', cards: 'Speaking cards', grid: 'Grid' };
 const strip = (s) => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
 const words = (b) => {
   const out = [];

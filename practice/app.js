@@ -587,8 +587,30 @@ function startPlayer() {
       row.append(again, all);
       box.append(row);
       if (sc) {
+        /* one click: straight to Ondřej's inbox (Web3Forms, no login; the key is public by design) */
+        const me = el('div', 'send sendme');
+        me.append(el('p', 'sendhd', '📨 Send your score to Ondřej'));
+        const mn = el('input'); Object.assign(mn, { type: 'text', placeholder: 'Your name', autocomplete: 'name' });
+        try { mn.value = localStorage.getItem('lf-name') || ''; } catch (e) {}
+        const mm = el('input'); Object.assign(mm, { type: 'text', placeholder: 'A message (optional)' });
+        const mo = el('p', 'senderr', '');
+        const mb = el('button', 'btn go', '📨 Send');
+        mb.onclick = () => {
+          const name = mn.value.trim();
+          if (!name) { mo.textContent = 'Please write your name first.'; mn.focus(); return; }
+          try { localStorage.setItem('lf-name', name); } catch (e) {}
+          const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + (mm.value.trim() ? '\n\nMessage:\n' + mm.value.trim() : '');
+          mb.disabled = true; mo.textContent = 'Sending…';
+          fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Score: ${name} · ${ex.title} ${sc.right}/${sc.total}`, from_name: 'Lesson Follow-up', name, message: txt }) })
+            .then((r) => r.json()).then((j) => { if (!j.success) throw 0; mo.textContent = '✓ Sent. Thank you!'; mb.disabled = false; mb.textContent = '📨 Send again'; })
+            .catch(() => { mb.disabled = false; mo.textContent = "It didn't send. Check your internet and try again."; });
+        };
+        const r1 = el('div', 'row'); r1.append(mb);
+        me.append(mn, mm, mo, r1);
+        box.append(me);
         const send = el('details', 'send');
-        send.append(el('summary', '', '✉️ Send my score'));
+        send.append(el('summary', '', '✉️ Send it to another teacher'));
         const nm = el('input'); Object.assign(nm, { type: 'text', placeholder: 'Your name', autocomplete: 'name' });
         const to = el('input'); Object.assign(to, { type: 'email', placeholder: "Your teacher's e-mail", autocomplete: 'email' });
         const err = el('p', 'senderr', '');

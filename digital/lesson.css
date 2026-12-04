@@ -289,7 +289,7 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 /* link to one exercise (4 Dec 2026) */
 .one-share{margin-top:14px;padding-top:10px;border-top:1px dashed var(--line);display:flex;justify-content:flex-end}
 .one-share .lbtn{font-size:13px;padding:7px 12px}
-.only1 .blk:not(.the1),.only1 .toc,.only1 .lhead .summary{display:none!important}
+.only1 .blk:not(.the1),.only1 .lmain>.part,.only1 .toc,.only1 .lhead .summary{display:none!important}
 .only1 .llayout{grid-template-columns:1fr!important}
 .only1 .the1 .one-share{display:none}
 .only1-note{background:var(--soft2);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 14px;font-size:16px}
@@ -298,3 +298,31 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 .present .topswitch,.present .toc,.present .one-share,.present .lhead .summary,.present .back,.present footer,.present .bundle{display:none!important}
 .present .llayout{grid-template-columns:1fr!important}
 .present .lbar .lbtn:not([aria-pressed="true"]):not(.score){opacity:.55}
+/* grid block: a table like the PDF */
+table.dgrid{display:table;border-collapse:collapse;width:100%;table-layout:fixed;font-size:15px;background:var(--card)}
+table.dgrid th:nth-child(1){width:76px}table.dgrid th:nth-child(2){width:27%}table.dgrid th:nth-child(3){width:13%}table.dgrid th:nth-child(4){width:18%}table.dgrid th:nth-child(5){width:13%}
+table.dgrid th{background:var(--th);color:var(--th-ink);text-align:left;padding:9px 10px;font-size:13px}
+table.dgrid td{border:1px solid var(--line);padding:8px 10px;vertical-align:middle}
+table.dgrid td.g-lv{font-weight:700;font-size:13px;width:78px}
+table.dgrid .g-lv-easy{background:#E5F2EA;color:#3E7D5A}
+table.dgrid .g-lv-medium{background:#F8EEDB;color:#A0701A}
+table.dgrid .g-lv-difficult{background:#F7E2DE;color:#B3412C}
+table.dgrid tr.ex td{background:var(--soft2)}
+table.dgrid td.g-cue{font-weight:700}
+table.dgrid td.g-gap input{width:100%;border:1px dashed var(--line);border-radius:6px;padding:5px 7px;font:inherit;background:transparent}
+table.dgrid td.g-mine textarea{width:100%;border:1px solid var(--line);border-radius:6px;padding:5px 7px;font:inherit;resize:vertical}
+@media (max-width:760px){
+ table.dgrid,table.dgrid tbody{display:block}
+ table.dgrid thead{display:none}
+ table.dgrid tr{display:block;border:1px solid var(--line);border-radius:10px;margin:0 0 12px;overflow:hidden}
+ table.dgrid td{display:block;border:0;border-top:1px solid var(--line);width:auto!important}
+ table.dgrid td:first-child{border-top:0}
+ table.dgrid td.g-cue::before,table.dgrid td.g-gap::before,table.dgrid td.g-mine::before{content:attr(data-col);display:block;font-size:12px;font-weight:600;color:var(--muted)}
+}
+@media print{table.dgrid td.g-gap input,table.dgrid td.g-mine textarea{border:0}}
+/* send to Ondřej */
+.sendbox{background:var(--soft2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.sendbox h3{margin:0 0 8px}
+.sendbox .sendmsg{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;margin:8px 0 4px}
+.sendout{margin:8px 0 0;font-weight:600}.sendout.ok{color:#2E7D4F}.sendout.bad{color:var(--bad)}
+@media print{.sendbox{display:none}}
