@@ -563,6 +563,20 @@ var LIB=[
 ]
 },
 {
+"id": "c1-see-the-difference",
+"k": "bundle",
+"t": "C1 Speaking: See the difference? Linking and interaction",
+"m": "C1 · Cambridge Speaking Part 3 · audio",
+"d": "Students hear the same Part 3 task done twice, at B2 and at C1, and find what makes the difference. Then they build C1 answers in a grid of situations, in four levels. Inside: Student Book, Teacher Book with transcripts and key, two listening tracks.",
+"img": "assets/thumbs/c1-see-the-difference.jpg",
+"g": [
+"assets/thumbs/c1-see-the-difference.jpg",
+"assets/thumbs/inside/c1-see-the-difference-1.jpg",
+"assets/thumbs/inside/c1-see-the-difference-2.jpg",
+"assets/thumbs/inside/c1-see-the-difference-3.jpg"
+]
+},
+{
 "id": "animal-clock",
 "dig": "digital/lesson.html?l=animal-clock",
 "k": "bundle",
