@@ -42,6 +42,8 @@ const TYPES = {
   lesson: 'Whole lesson',
 };
 
+const tx = (t) => (String(t).startsWith('img:') ? '(picture)' : String(t));
+
 /* ---------- MATCHING: tap two tiles that belong together ---------- */
 function runMatch(ex, stage, h) {
   const cards = shuffle(ex.pairs.flatMap(([a, b], i) => [{ t: a, i }, { t: b, i }]));
@@ -67,6 +69,7 @@ function runMatch(ex, stage, h) {
         h.progress(found, ex.pairs.length);
         if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found + 2, { right: found, total: ex.pairs.length, wrong: tries - found });
       } else {
+        h.miss(`"${tx(first.c.t)}" + "${tx(c.t)}" is not a pair. Right: "${tx(first.c.t)}" = "${tx(ex.pairs[first.c.i].find((x) => x !== first.c.t))}"`);
         first.b.classList.remove('sel');
         [first.b, b].forEach((x) => {
           x.classList.add('shake');
@@ -98,6 +101,7 @@ function runQuiz(ex, stage, h) {
         opts.querySelectorAll('button').forEach((x) => (x.disabled = true));
         const right = i === it.answer;
         if (right) score++;
+        else h.miss(`${tx(it.q)} · You: ${tx(o)} · Right: ${tx(it.options[it.answer])}`);
         b.classList.add(right ? 'ok' : 'bad');
         if (!right) opts.children[order.findIndex((x) => x.i === it.answer)].classList.add('ok');
         if (it.explain) card.append(el('p', 'hint', it.explain));
@@ -148,7 +152,9 @@ function runGap(ex, stage, h) {
     row.append(check, reveal);
     card.append(row);
     let wrong = 0, locked = false;
+    const tried = [];
     const advance = () => {
+      if (tried.length) h.miss(`${it.text.replace('___', '___')} · You: ${tried.join(', ')} · Right: ${answers[0]}`);
       n++;
       if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} right first time.`, score >= items.length * 0.7, { right: score, total: items.length, wrong: items.length - score }); }
       else show();
@@ -169,7 +175,7 @@ function runGap(ex, stage, h) {
         hint.textContent = it.explain || '✓';
         next();
       } else {
-        wrong++;
+        wrong++; tried.push(inp.value.trim());
         inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
         if (wrong >= 2) reveal.style.display = '';
         inp.select();
@@ -379,6 +385,7 @@ function runSort(ex, stage, h) {
         if (placed === total) h.finish(`${total} sorted, ${mistakes} mistake${mistakes === 1 ? '' : 's'}.`, mistakes <= 2, { right: total, total, wrong: mistakes });
       } else {
         mistakes++;
+        h.miss(`"${tx(sel.c.t)}" put in "${cat.name}" · Right: "${ex.categories[sel.c.ci].name}"`);
         shakeEl(b);
         sel.b.classList.remove('sel');
         sel = null;
@@ -430,7 +437,9 @@ function runOrder(ex, stage, h) {
     row.append(check, reveal);
     card.append(ans, pool, row);
     let wrong = 0;
+    const tried = [];
     const next = () => {
+      if (tried.length) h.miss(`You: ${tried[0]} · Right: ${it.text}`);
       row.innerHTML = '';
       const nb = el('button', 'btn go', n === items.length - 1 ? 'Finish' : 'Next →');
       nb.onclick = () => {
@@ -450,7 +459,7 @@ function runOrder(ex, stage, h) {
         if (wrong === 0) score++;
         next();
       } else {
-        wrong++;
+        wrong++; tried.push([...ans.children].map((x) => x.textContent).join(' ') || '(empty)');
         shakeOnce(ans);
         if (wrong >= 2) reveal.style.display = '';
       }
@@ -563,7 +572,9 @@ function startPlayer() {
   if (ex.instructions) root.append(el('p', 'meta', ex.instructions));
   root.append(bar, stage);
 
+  const missed = [];
   const helpers = {
+    miss: (t) => { missed.push(t); },
     progress: (n, total) => (fill.style.width = (total ? (n / total) * 100 : 0) + '%'),
     finish: (msg, great, sc) => {
       if (great) confetti();
@@ -587,6 +598,7 @@ function startPlayer() {
       row.append(again, all);
       box.append(row);
       if (sc) {
+        const mlist = () => (missed.length ? '\n\nMistakes:\n' + missed.slice(0, 60).map((m, i) => `${i + 1}. ${m}`).join('\n') + (missed.length > 60 ? `\n… and ${missed.length - 60} more` : '') : (sc.wrong && ex.type === 'memory' ? '\n\n(Memory game: wrong tries are not listed.)' : ''));
         /* one click: straight to Ondřej's inbox (Web3Forms, no login; the key is public by design) */
         const me = el('div', 'send sendme');
         me.append(el('p', 'sendhd', '📨 Send your score to Ondřej'));
@@ -599,7 +611,7 @@ function startPlayer() {
           const name = mn.value.trim();
           if (!name) { mo.textContent = 'Please write your name first.'; mn.focus(); return; }
           try { localStorage.setItem('lf-name', name); } catch (e) {}
-          const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + (mm.value.trim() ? '\n\nMessage:\n' + mm.value.trim() : '');
+          const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + (mm.value.trim() ? '\n\nMessage:\n' + mm.value.trim() : '');
           mb.disabled = true; mo.textContent = 'Sending…';
           fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Score: ${name} · ${ex.title} ${sc.right}/${sc.total}`, from_name: 'Lesson Follow-up', name, message: txt }) })
@@ -622,7 +634,7 @@ function startPlayer() {
           `Time: ${time}`,
           `Date: ${new Date().toLocaleString()}`,
           `Exercise link: ${location.href.split('#')[0]}`,
-        ].join('\n');
+        ].join('\n') + mlist();
         const subj = () => `My score: ${ex.title} ${sc.right}/${sc.total}`;
         const ok = () => {
           const v = to.value.trim();

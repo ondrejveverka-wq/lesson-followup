@@ -580,7 +580,7 @@
     var out = el("div", "res");
     var check = button("Check", "", function () {
       var r = 0, ms = [];
-      sels.forEach(function (sel, n) { var ok = sel.value !== "" && +sel.value === b.items[n].a; sel.classList.toggle("ok", ok); sel.classList.toggle("bad", !ok); if (ok) r++; else ms.push(b.items[n].q + " → " + b.options[b.items[n].a]); });
+      sels.forEach(function (sel, n) { var ok = sel.value !== "" && +sel.value === b.items[n].a; sel.classList.toggle("ok", ok); sel.classList.toggle("bad", !ok); if (ok) r++; else ms.push(b.items[n].q + " · You: " + (sel.value === "" ? "(nothing)" : b.options[+sel.value]) + " · Right: " + b.options[b.items[n].a]); });
       st.ch = 1; save();
       out.innerHTML = ""; out.append(el("p", "verdict " + (r === sels.length ? "ok" : ""), r + " of " + sels.length + " right" + (r === sels.length ? " ✓" : ". Fix the red ones.")));
       report(id, r, sels.length, ms);
@@ -903,13 +903,13 @@
   }
   function mins() { var m = Math.round((S.secs || 0) / 60); return m < 1 ? "less than a minute" : m + " min"; }
   function resultText(only) {
-    var r = 0, t = 0; Object.keys(tally).forEach(function (k) { r += tally[k].r; t += tally[k].t; });
+    var r = 0, t = 0; Object.keys(tally).forEach(function (k) { if (!only || k === only) { r += tally[k].r; t += tally[k].t; } });
     var lines = [];
     lines.push("Lesson: " + L.title + " (digital lesson)");
     lines.push("Student: " + (S.name && S.name.trim() ? S.name.trim() : "(no name)"));
-    lines.push("Score: " + r + " / " + t + (t ? " (" + Math.round(r / t * 100) + " %)" : ""));
-    lines.push("Exercises done: " + Object.keys(tally).length + " of " + nEx);
-    lines.push("Time: " + mins());
+    if (t || !only) lines.push("Score: " + r + " / " + t + (t ? " (" + Math.round(r / t * 100) + " %)" : ""));
+    if (!only) lines.push("Exercises done: " + Object.keys(tally).length + " of " + nEx);
+    lines.push("Time" + (only ? " in the lesson page" : "") + ": " + mins());
     var ids = Object.keys(titles).sort(function (a, c) { return a.slice(1) - c.slice(1); });
     if (only) ids = ids.filter(function (x) { return x === only; });
     var body = [];
@@ -1019,6 +1019,8 @@
     var full = new URL(location.href); full.searchParams.delete("only");
     var note = el("p", "only1-note", "You are doing <b>one exercise</b> from this lesson. <a href=\"" + esc(full.href) + "\">Open the whole lesson ›</a>");
     oneBlk.parentNode.insertBefore(note, oneBlk);
+    [].forEach.call(document.querySelectorAll(".lbar .lbtn"), function (x) { if (/Teacher notes|Share with students/.test(x.textContent)) x.style.display = "none"; });
+    document.body.classList.remove("teacher");
     if (!T) { var ob = el("section", "blk the1 onesend"); ob.append(sendBox(ONLY)); oneBlk.parentNode.insertBefore(ob, oneBlk.nextSibling); }
   }
 
