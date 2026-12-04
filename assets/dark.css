@@ -1,0 +1,108 @@
+/* =========================================================
+   Dark sections (colour guide, 4 Dec 2026). Loaded after modern.css.
+   Each section: dark page, cream text. Cards, exercises, previews:
+   light cream surface with navy text.
+   Guide: https://claude.ai/artifact/XEc2c26ueEMzPe2GZo2wtx
+   ========================================================= */
+body[data-sec="tool"]{--d-bg:#16294A;--d-band:#0F1D36;--d-panel:#223C69;--d-acc:#7FB0FF;--d-cacc:#2456A0}
+body[data-sec="lessons"]{--d-bg:#5A3F00;--d-band:#452F00;--d-panel:#6F5000;--d-acc:#F2C14E;--d-cacc:#8F6200}
+body[data-sec="practice"]{--d-bg:#6B2412;--d-band:#541B0C;--d-panel:#82301B;--d-acc:#F08A5D;--d-cacc:#A93A16}
+
+/* page level: dark, cream text */
+body[data-sec][data-sec][data-sec][data-sec]:not(.dig){
+  --bg:var(--d-bg); --band:var(--d-band); --ink:#FFFDF5; --muted:#E6DFC8; --line:rgba(255,253,245,.16);
+  --accent:var(--d-acc); --accent-d:var(--d-acc); --on-accent:#1B2A47; --hl:var(--d-acc);
+  --dark:var(--d-band); --dark-muted:#E6DFC8; --nav-bg:var(--d-bg);
+  --m-bg:var(--d-bg); --m-bg2:var(--d-band); --m-ink:#FFFDF5; --m-ink2:#E6DFC8; --m-muted:#E6DFC8;
+  --m-line:rgba(255,253,245,.16); --m-line2:rgba(255,253,245,.4);
+  --z:var(--d-acc); --z-soft:var(--d-panel); --z-ink:var(--d-acc); --z-on:#1B2A47;
+  --navy:#FFFDF5; --gold:var(--d-panel); --orange:var(--d-acc); --orange-d:var(--d-acc); --blue:var(--d-acc);
+  background:var(--d-bg)!important; background-image:none!important; color:#FFFDF5; font-size:17px}
+body:not(.dig) .hero::before,body:not(.dig) .hero::after,body[data-sec="practice"]:not(.dig) .wrap::before{display:none!important}
+::selection{background:var(--d-acc);color:#1B2A47}
+
+/* light cream surface: everything you read or click through */
+.card,.lc,.fact,.step,.dl,.tr,.ex,.dl-card,.doc,.mail,.ask,.pv,.bundle-cta,#app,.fin .box,.libsearch input,.search,.pvinfo{
+  --ink:#1B2A47; --muted:#5E6577; --line:#E7DFC2; --accent:var(--d-cacc); --accent-d:var(--d-cacc); --on-accent:#fff; --hl:var(--d-cacc);
+  --m-ink:#1B2A47; --m-ink2:#33405C; --m-muted:#5E6577; --m-line:#E7DFC2; --m-line2:#CFC6A0; --m-bg2:#F6F0DA; --m-card:#FFFDF5;
+  --z:var(--d-cacc); --z-soft:#F3ECD6; --z-ink:var(--d-cacc); --z-on:#fff; --navy:#1B2A47; --gold:#F3ECD6; --blue:var(--d-cacc);
+  --orange:var(--d-cacc); --orange-d:var(--d-cacc); --dark:#1B2A47;
+  color:#1B2A47}
+.card,.lc,.fact,.step,.dl,.tr,.ex,.dl-card,.bundle-cta{background:#FFFDF5!important;border-color:#E7DFC2!important;box-shadow:0 10px 30px -14px rgba(0,0,0,.55)!important}
+.card a,.lc a,.ex a,.dl-card a{color:var(--d-cacc)}
+.libsearch input,.search{background:#FFFDF5!important;color:#1B2A47!important;border-color:transparent!important}
+.libsearch input::placeholder,.search::placeholder{color:#5E6577}
+
+/* opened exercise: one big cream card */
+body[data-sec="practice"].is-play .wrap{background:#FFFDF5;color:#1B2A47;border-radius:24px;margin-top:22px;margin-bottom:40px;box-shadow:0 20px 60px -24px rgba(0,0,0,.6);
+  --ink:#1B2A47; --muted:#5E6577; --line:#E7DFC2; --m-ink:#1B2A47; --m-ink2:#33405C; --m-muted:#5E6577; --m-line:#E7DFC2; --m-line2:#CFC6A0; --m-bg2:#F6F0DA; --m-card:#fff;
+  --z:var(--d-cacc); --z-soft:#F3ECD6; --z-ink:var(--d-cacc); --navy:#1B2A47; --gold:#F3ECD6; --blue:var(--d-cacc); --red:var(--d-cacc); --red-soft:#F8E1D8}
+body.is-play .wrap a{color:var(--d-cacc)}
+@media (max-width:640px){body[data-sec="practice"].is-play .wrap{border-radius:0;margin:0}}
+
+/* buttons: accent pill with navy text; secondary = cream outline; on cards = section colour, white text */
+body[data-sec]:not(.dig) .btn{background:var(--d-acc)!important;color:#1B2A47!important;border:0!important;border-radius:999px!important;box-shadow:none!important}
+body[data-sec]:not(.dig) .btn:hover{filter:brightness(1.08);background:var(--d-acc)!important}
+body[data-sec]:not(.dig) .btn.light,body[data-sec]:not(.dig) .btn.ghost{background:transparent!important;color:#FFFDF5!important;border:1.5px solid rgba(255,253,245,.7)!important}
+.card .btn,.lc .btn,#app .btn,.fin .btn,.ask .btn,.pv .btn,body.is-play .wrap .btn{background:var(--d-cacc)!important;color:#fff!important}
+#app .btn.ghost,body.is-play .wrap .btn.ghost,.ask .btn.light,.card .btn.light{background:#fff!important;color:#1B2A47!important;border:1.5px solid #CFC6A0!important}
+.more{color:#FFFDF5!important}
+.mini{background:#fff!important;color:#1B2A47!important;border:1px solid #CFC6A0!important}
+.mini.want,.mini.go{background:var(--d-cacc)!important;border-color:var(--d-cacc)!important;color:#fff!important}
+.gbtn{border-color:transparent}
+
+/* page-level pills, filters, labels */
+body:not(.dig) .eyebrow{background:var(--d-panel)!important;border-color:rgba(255,253,245,.18)!important;color:#FFFDF5!important;box-shadow:none!important}
+body:not(.dig) .eyebrow::before{background:var(--d-acc)!important;box-shadow:none!important;animation:none!important}
+.libnav a,.fbtn,.chips button,.seg button{background:transparent!important;color:#FFFDF5!important;border:1.5px solid rgba(255,253,245,.45)!important;box-shadow:none!important}
+.libnav a:hover,.fbtn:hover{background:rgba(255,253,245,.08)!important}
+.fbtn.on,.chips button[aria-pressed="true"],.seg button[aria-pressed="true"]{background:var(--d-acc)!important;color:#1B2A47!important;border-color:var(--d-acc)!important}
+.fsel{background:#FFFDF5!important;color:#1B2A47!important;border-color:transparent!important}
+.flabel,#libcount,.count,.libnote,.dhint,.fine,.cap{color:#E6DFC8!important}
+.dsec h2 span{background:var(--d-acc)!important;color:#1B2A47!important}
+.dsec-h a{color:var(--d-acc)!important}
+.badge{background:#FFFDF5!important;color:#1B2A47!important}
+.ex .badge,[class*="t-"].badge{background:#F3ECD6!important;color:#1B2A47!important}
+body[data-sec="practice"] .wrap h1 em,.t-lessons .h-hero em,.t-lessons .h-sec em,.is-tool .h-hero span{background:none!important;color:var(--d-acc)!important;font-style:italic}
+.h-hero em::after,.h-hero span::after{display:none}
+
+/* sections and bands */
+.band{background:var(--d-band)!important}
+.dark{background:var(--d-band)!important;border-radius:0!important;margin:0!important}
+.freecard{background:var(--d-panel)!important;border-color:rgba(255,253,245,.14)!important}
+.freecard .btn{background:var(--d-acc)!important;color:#1B2A47!important}
+.banner{background:var(--d-band)!important;color:#FFFDF5!important;border-bottom-color:rgba(255,253,245,.12)!important}
+.banner b{background:var(--d-acc)!important;color:#1B2A47!important}
+.heads-up{background:var(--d-panel)!important;border-left-color:var(--d-acc)!important;color:#FFFDF5}
+.lesson .tag{background:transparent!important;border:1.5px solid rgba(255,253,245,.4)!important;color:#FFFDF5}
+.inside ul,.inside li{border-color:rgba(255,253,245,.16)!important}
+.inside li b,.facts-dl dt,.packlabel{color:#E6DFC8!important}
+.legal p,.legal li{color:#E6DFC8}.legal b{color:#FFFDF5}
+footer{background:var(--d-band)!important;color:#E6DFC8!important;border-top:0!important;font-size:14px!important}
+footer a{color:#E6DFC8!important}
+.nav{background:transparent!important}.nav li a,.brand{color:#FFFDF5!important}
+.nav .pill{background:var(--d-acc)!important;color:#1B2A47!important}
+.brand small{font:400 12px/1 var(--m-f);letter-spacing:0;text-transform:none;color:#E6DFC8;margin-left:8px}
+.m-top{background:var(--d-acc)!important;color:#1B2A47!important}
+.stage img{box-shadow:0 18px 40px -16px rgba(0,0,0,.7)!important}
+
+/* typography: bigger small text, sentence case, no small ochre/orange text */
+.card p:not(.q),.lc p,.ex p,.step span,.lb .m,.card .m,.fact span{font-size:16px}
+.lb .m,.card .m,.badge,.lv,.dsec h2 span,.dl-card small,.inside li b,.facts-dl dt,.packlabel,.dl span,.pvinfo .m,.doc th,.cap,.t-tool .eyebrow,.freecard .lv,.banner b,.m,.ex .badge{text-transform:none!important;letter-spacing:0!important}
+.lb .m,.card .m,.dl-card small,.pvinfo .m{color:#5E6577!important;font-size:13px!important;font-weight:600}
+.freecard .lv{color:#FFFDF5!important}
+.price{color:#1B2A47!important}
+
+.ex h2{color:#1B2A47}
+.ex .pill{background:#1B2A47!important;color:#FFFDF5!important}
+
+/* digital lessons list: dark practice page, lessons on cream cards */
+body.dig-index{background:#6B2412!important;--page:#6B2412}
+body.dig-index .lhead h1{color:#FFFDF5}
+body.dig-index .summary{color:#E6DFC8}
+body.dig-index .summary b{color:#FFFDF5}
+body.dig-index .lhead .back{color:#F08A5D}
+body.dig-index .eyebrow{background:#82301B!important;color:#FFFDF5!important;border-color:rgba(255,253,245,.18)!important;box-shadow:none!important}
+body.dig-index .eyebrow::before{background:#F08A5D!important;box-shadow:none!important;animation:none!important}
+body.dig-index .dcard{background:#FFFDF5;border-color:#E7DFC2;box-shadow:0 10px 30px -14px rgba(0,0,0,.55)}
+body.dig-index footer{background:#541B0C!important;color:#E6DFC8}
