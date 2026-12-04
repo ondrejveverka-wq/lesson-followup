@@ -8,7 +8,7 @@
   }, { rootMargin: '0px 0px -6% 0px', threshold: 0.08 }) : null;
 
   function prep(el) {
-    if (!io || el.__m || el.closest('.hero,dialog,#app,.fin')) return;
+    if (!io || el.__m || el.closest('.hero,dialog,#app,.fin,.drow')) return;
     el.__m = 1;
     var sibs = el.parentNode ? Array.prototype.indexOf.call(el.parentNode.children, el) : 0;
     el.style.setProperty('--d', ((sibs % 6) * 0.06) + 's');

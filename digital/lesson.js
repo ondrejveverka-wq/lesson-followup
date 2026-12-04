@@ -713,10 +713,28 @@
     var restore = (R[b.type] || R.text)(b, sec, id, st);
     notes(sec, b, st);
     if (b.type !== "practice") reportLink(sec, b);
+    if (!T) sec.append(shareOne(id));
     if (restore) pending.push(restore);
     return sec;
   }
   var pending = [];
+
+  /* ---------- link to one exercise: the student sees only that exercise ---------- */
+  function oneLink(id) {
+    var q = new URLSearchParams(location.search), u = new URL(location.pathname, location.href);
+    u.searchParams.set("l", q.get("l")); u.searchParams.set("only", id);
+    return u.href;
+  }
+  function shareOne(id) {
+    var w = el("div", "one-share");
+    var b = button("🔗 Copy a link to just this exercise", "light small", function () {
+      var link = oneLink(id);
+      function ok() { b.textContent = "✓ Link copied. Paste it to your student."; setTimeout(function () { b.textContent = "🔗 Copy a link to just this exercise"; }, 3000); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(link).then(ok, function () { prompt("Copy this link:", link); });
+      else prompt("Copy this link:", link);
+    });
+    w.append(b); return w;
+  }
 
   /* ---------- page ---------- */
   var top = el("header", "lhead" + (TH.hero ? " lhero" : "") + (TH.heroLight ? " hlight" : "") + (L.heroImg ? " hasimg" : ""));
@@ -911,6 +929,16 @@
   pending.forEach(function (fn) { try { fn(); } catch (e) {} });
   restoring = false;
   refreshResult();
+
+  /* ?only=<id>: show just that exercise */
+  var ONLY = new URLSearchParams(location.search).get("only");
+  var oneBlk = ONLY && document.getElementById(ONLY);
+  if (oneBlk && oneBlk.classList.contains("blk")) {
+    document.body.classList.add("only1"); oneBlk.classList.add("the1");
+    var full = new URL(location.href); full.searchParams.delete("only");
+    var note = el("p", "only1-note", "You are doing <b>one exercise</b> from this lesson. <a href=\"" + esc(full.href) + "\">Open the whole lesson ›</a>");
+    oneBlk.parentNode.insertBefore(note, oneBlk);
+  }
 
   /* highlight the step you are on */
   if ("IntersectionObserver" in window) {

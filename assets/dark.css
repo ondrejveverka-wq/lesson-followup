@@ -106,3 +106,8 @@ body.dig-index .eyebrow{background:#82301B!important;color:#FFFDF5!important;bor
 body.dig-index .eyebrow::before{background:#F08A5D!important;box-shadow:none!important;animation:none!important}
 body.dig-index .dcard{background:#FFFDF5;border-color:#E7DFC2;box-shadow:0 10px 30px -14px rgba(0,0,0,.55)}
 body.dig-index footer{background:#541B0C!important;color:#E6DFC8}
+
+/* whole-lessons row: one row, scrolls sideways only, all cards the same height */
+.drow{overflow-y:hidden!important;align-items:stretch;padding:8px 4px 16px!important}
+.drow .dl-card{height:auto}
+.drow .dl-card div{flex:1}
