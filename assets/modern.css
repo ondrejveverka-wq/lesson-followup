@@ -201,3 +201,13 @@ body[data-sec="practice"] .wrap h1{font-family:var(--m-hf);font-size:clamp(34px,
 
 /* Georgia for big practice headings */
 .title,.q,.ex h2{font-family:var(--m-hf)!important;font-weight:700!important;letter-spacing:-.01em}
+
+/* kept from the dark version (Dec 2026): sentence-case labels, bigger small text,
+   brand line, lessons row scrolls sideways only */
+.card p:not(.q),.lc p,.ex p,.step span,.fact span{font-size:16px}
+.lb .m,.card .m,.badge,.lv,.dsec h2 span,.dl-card small,.inside li b,.facts-dl dt,.packlabel,.dl span,.pvinfo .m,.doc th,.cap,.freecard .lv,.banner b,.ex .badge{text-transform:none!important;letter-spacing:0!important}
+.lb .m,.card .m,.dl-card small,.pvinfo .m{font-size:13px!important;font-weight:600}
+footer{font-size:14px!important}
+.brand small{font:400 12px/1 var(--m-f);letter-spacing:0;text-transform:none;color:var(--m-muted);margin-left:8px}
+.drow{overflow-y:hidden!important;align-items:stretch;padding:8px 4px 16px!important}
+.drow .dl-card div{flex:1}

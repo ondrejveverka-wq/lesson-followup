@@ -42,15 +42,3 @@ body[data-sec="practice"]{--m-bg:#FDEDE8;--m-bg2:#FADCD3;--red-soft:#F8CFC3;--z:
 .topswitch b{white-space:nowrap}
 @media (max-width:560px){.topswitch a{padding:9px 10px!important;gap:6px!important}.topswitch b{font-size:14px!important;letter-spacing:-.02em!important}}
 @media (max-width:360px){.topswitch b{font-size:13px!important}.topswitch a{padding:8px 7px!important}}
-
-/* ===== Switch bar from the colour guide (4 Dec 2026): one dark strip, cream text,
-   a dot per tab, the current tab underlined in its own accent ===== */
-.topswitch{background:#0F1D36!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
-  border-bottom:1px solid rgba(255,253,245,.12)!important;gap:2px!important;padding:6px 10px!important}
-.topswitch .ts-tool{--c:#7FB0FF}.topswitch .ts-lessons{--c:#F2C14E}.topswitch .ts-practice{--c:#F08A5D}
-.topswitch a{background:transparent!important;color:#E6DFC8!important;border-radius:10px!important;padding:12px 18px!important;box-shadow:none!important;position:relative}
-.topswitch a::before{background:var(--c)!important;opacity:1!important}
-.topswitch a:hover{background:rgba(255,253,245,.07)!important;color:#FFFDF5!important;box-shadow:none!important}
-.topswitch a[aria-current="page"]{background:transparent!important;color:#FFFDF5!important;box-shadow:none!important}
-.topswitch a[aria-current="page"]::after{content:"";position:absolute;left:14px;right:14px;bottom:2px;height:4px;border-radius:4px;background:var(--c)}
-@media (max-width:560px){.topswitch{padding:4px 2px!important}.topswitch a{padding:11px 9px!important}.topswitch a[aria-current="page"]::after{left:8px;right:8px}}
