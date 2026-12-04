@@ -42,24 +42,3 @@ body[data-sec="practice"]{--m-bg:#FDEDE8;--m-bg2:#FADCD3;--red-soft:#F8CFC3;--z:
 .topswitch b{white-space:nowrap}
 @media (max-width:560px){.topswitch a{padding:9px 10px!important;gap:6px!important}.topswitch b{font-size:14px!important;letter-spacing:-.02em!important}}
 @media (max-width:360px){.topswitch b{font-size:13px!important}.topswitch a{padding:8px 7px!important}}
-
-/* ===== Binder tabs (Dec 2026, v4): the three sections are folder tabs ===== */
-body[data-sec="tool"]{--z-deep:#1F5FD6}
-body[data-sec="lessons"]{--z-deep:#E8A900}
-body[data-sec="practice"]{--z-deep:#E4472A}
-.topswitch{align-items:flex-end!important;gap:4px!important;padding:12px 12px 0!important;
-  background:#E8E1D2!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
-  border-bottom:2px solid #17141F!important;
-  background-image:linear-gradient(rgba(23,20,31,.05),transparent 60%)!important}
-.topswitch a{border-radius:12px 12px 0 0!important;border:2px solid #17141F!important;border-bottom:0!important;
-  padding:9px 20px 10px!important;color:#17141F!important;translate:0 4px;margin-bottom:0;
-  transition:translate .35s var(--m-spring),background .2s!important}
-.topswitch a::before{display:none}
-.topswitch .ts-tool{background:#BCD1F6!important}
-.topswitch .ts-lessons{background:#FFE37E!important}
-.topswitch .ts-practice{background:#F7BBAA!important}
-.topswitch a:hover{translate:0 0;transform:none!important;box-shadow:none!important}
-.topswitch .ts-tool:hover{background:#BCD1F6!important}.topswitch .ts-lessons:hover{background:#FFE37E!important}.topswitch .ts-practice:hover{background:#F7BBAA!important}
-.topswitch a[aria-current="page"]{translate:0 2px;padding-top:12px!important;background:var(--m-bg)!important;color:#17141F!important;box-shadow:none!important;position:relative;z-index:1}
-.topswitch a[aria-current="page"]::after{content:"";position:absolute;left:12px;right:12px;top:4px;height:4px;border-radius:4px;background:var(--z-deep,var(--c))}
-@media (max-width:560px){.topswitch{gap:2px!important;padding:8px 4px 0!important}.topswitch a{padding:8px 9px 9px!important;border-radius:10px 10px 0 0!important}.topswitch a[aria-current="page"]{padding-top:10px!important}}

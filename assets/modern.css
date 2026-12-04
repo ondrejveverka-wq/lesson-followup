@@ -162,8 +162,8 @@ body[data-sec="practice"] .wrap h1{font-family:var(--m-hf);font-size:clamp(34px,
 .fbtn.on{background:var(--m-ink)!important;color:#fff!important;border-color:var(--m-ink)!important}
 .fsel{border:1px solid var(--m-line)!important;font-family:var(--m-f)!important;background:var(--m-card)}
 .flabel{color:var(--m-muted)!important;font-family:var(--m-f)}
-.tile,button.opt,.word,.chip,.bucket,.card{font-family:var(--m-f)!important}
-.tile,button.opt,.word{border-radius:18px!important;border:1px solid var(--m-line)!important;box-shadow:var(--m-shadow)!important}
+.tile,.opt,.word,.chip,.bucket,.card{font-family:var(--m-f)!important}
+.tile,.opt,.word{border-radius:18px!important;border:1px solid var(--m-line)!important;box-shadow:var(--m-shadow)!important}
 .tile.sel{background:var(--red-soft)!important;border-color:var(--red)!important}
 .opt:hover{border-color:var(--m-line2)!important}
 .face{font-family:var(--m-hf)!important;border-radius:var(--m-r)!important;box-shadow:var(--m-shadow-lg)!important}
