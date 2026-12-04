@@ -1,0 +1,91 @@
+/* =========================================================
+   Notebook layer (Dec 2026, v1). Loaded after modern.css.
+   Paper background · index cards (tilt, tape, offset shadow)
+   · marker underlines · hand-drawn arrows.
+   Remove its <link> to go back to the plainer modern look.
+   ========================================================= */
+
+/* ---------- 2. notebook paper ---------- */
+body[data-sec]:not(.dig),body.dig-index{
+  --rule:color-mix(in srgb,var(--z-deep) 14%,transparent);
+  background-color:var(--m-bg)!important;
+  background-image:repeating-linear-gradient(180deg,transparent 0 31px,var(--rule) 31px 32px)!important;
+  background-attachment:local!important}
+/* the drifting blobs belonged to the other site: gone */
+.hero::before,.hero::after,body[data-sec="practice"]:not(.dig) .wrap::before{display:none!important}
+.dark{background-image:none}
+
+/* ---------- 3. index cards ---------- */
+:root{--ink-b:2px solid #17141F}
+.card,.lc,.fact,.step,.dl,.tr,.ex,.dl-card,.bundle-cta{
+  border-radius:6px!important;border:var(--ink-b)!important;background:#fff!important;
+  box-shadow:5px 5px 0 var(--z-deep)!important;overflow:visible!important;position:relative;
+  rotate:var(--tilt,0deg);
+  transition:transform .35s var(--m-spring),box-shadow .25s,rotate .35s var(--m-spring),opacity .8s var(--m-ease),translate .9s var(--m-spring)!important}
+.card:hover,.lc:hover,.ex:hover,.dl-card:hover,.dl:hover,.fact:hover,.step:hover{
+  rotate:0deg;transform:translate(-3px,-3px)!important;box-shadow:8px 8px 0 var(--z-deep)!important}
+.card:active,.lc:active,.ex:active,.dl-card:active{transform:translate(2px,2px)!important;box-shadow:2px 2px 0 var(--z-deep)!important}
+.lc .im,.card .im,.dl-card img{border-radius:4px 4px 0 0;overflow:hidden;border-bottom:var(--ink-b)!important}
+.lc:hover .im img,.card:hover .im img{transform:none}
+/* a strip of tape on some cards (motion.js marks them) */
+.m-tape::after{content:"";position:absolute;z-index:3;top:-11px;left:50%;width:74px;height:22px;margin-left:-37px;
+  background:rgba(222,206,160,.82);border-left:1px dashed rgba(23,20,31,.25);border-right:1px dashed rgba(23,20,31,.25);
+  box-shadow:0 1px 2px rgba(23,20,31,.12);rotate:var(--tape,-3deg);pointer-events:none}
+.badge{border-radius:3px!important;border:1.5px solid #17141F!important;box-shadow:none!important}
+.dark .freecard{border:2px solid rgba(255,255,255,.5)!important;border-radius:6px!important}
+
+/* buttons: printed, square-ish, offset shadow, press in */
+body[data-sec]:not(.dig) .btn,body.dig-index .btn,.gbtn{border-radius:8px!important;border:var(--ink-b)!important;box-shadow:3px 3px 0 #17141F!important}
+body[data-sec]:not(.dig) .btn:hover,.gbtn:hover{transform:translate(-2px,-2px)!important;box-shadow:5px 5px 0 #17141F!important}
+body[data-sec]:not(.dig) .btn:active,.gbtn:active{transform:translate(2px,2px)!important;box-shadow:1px 1px 0 #17141F!important}
+body[data-sec="lessons"] .btn:not(.light){background:#17141F}
+.mini{border-radius:6px!important;border:1.5px solid #17141F!important;box-shadow:2px 2px 0 #17141F}
+.mini:hover{transform:translate(-1px,-1px)}
+.mini.want,.mini.go{border-color:#17141F!important}
+.libnav a,.fbtn,.chips button,.fsel{border-radius:6px!important;border:1.5px solid #17141F!important;box-shadow:2px 2px 0 #17141F!important}
+.fbtn.on,.chips button[aria-pressed="true"]{background:var(--z-deep)!important;color:#fff!important;border-color:#17141F!important}
+body[data-sec="lessons"] .fbtn.on{color:#17141F!important}
+.libsearch input,.search{border-radius:8px!important;border:var(--ink-b)!important;box-shadow:3px 3px 0 #17141F!important}
+.libsearch input:focus,.search:focus{box-shadow:3px 3px 0 var(--z-deep)!important}
+/* eyebrow = a little paper label, slightly crooked */
+body:not(.dig) .eyebrow,body.dig-index .eyebrow{border-radius:3px!important;border:1.5px solid #17141F!important;background:var(--z-soft)!important;
+  box-shadow:2px 2px 0 #17141F!important;rotate:-2deg;color:#17141F!important}
+body:not(.dig) .eyebrow::before,body.dig-index .eyebrow::before{display:none}
+/* popups, previews, mock-ups */
+.doc,.mail{border-radius:6px!important;border:var(--ink-b)!important;box-shadow:6px 6px 0 var(--z-deep)!important}
+.ask,.pv{border-radius:8px!important;border:var(--ink-b)!important;box-shadow:8px 8px 0 var(--z-deep)!important}
+.hero .stage img{border-radius:4px!important;border:var(--ink-b)!important;box-shadow:5px 5px 0 var(--z-deep)!important}
+.lesson .cover{border-radius:6px!important;border:var(--ink-b)!important;box-shadow:7px 7px 0 var(--z-deep)!important}
+.m-top{border-radius:8px!important;border:var(--ink-b);box-shadow:3px 3px 0 var(--z-deep)!important}
+/* practice player pieces */
+.tile,button.opt,.word,.chip:not(.is-tool .chip),.card.q-card{border-radius:8px!important;border:var(--ink-b)!important;box-shadow:3px 3px 0 #17141F!important}
+.tile:hover,button.opt:hover,.word:hover{transform:translate(-2px,-2px)!important;box-shadow:5px 5px 0 #17141F!important}
+.tile:active,button.opt:active,.word:active{transform:translate(2px,2px)!important;box-shadow:1px 1px 0 #17141F!important}
+#app .card{rotate:0deg}
+.face{border-radius:6px!important;border:var(--ink-b)!important;box-shadow:6px 6px 0 var(--z-deep)!important}
+.face.front{background:#fff repeating-linear-gradient(180deg,transparent 0 27px,rgba(31,95,214,.18) 27px 28px)!important;
+  background-position:0 52px!important;border-top:10px solid #E4472A!important}
+.memcard{border-radius:6px!important;border:var(--ink-b)!important}
+.bar{border:var(--ink-b);border-radius:6px!important;height:16px}
+.bar i{border-radius:0!important}
+
+/* ---------- 4. marker underline + hand-drawn arrows ---------- */
+.h-hero em,.h-hero span,.h-sec em,.wrap h1 em{position:relative;background:none!important;white-space:nowrap;z-index:0}
+.h-hero em::after,.h-hero span::after,.h-sec em::after,.wrap h1 em::after{content:"";position:absolute;z-index:-1;left:-.08em;right:-.08em;bottom:-.06em;height:.32em;
+  background:var(--z-deep);opacity:.55;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 14 C40 6 80 4 120 7 S180 12 197 6' fill='none' stroke='%23000' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 14 C40 6 80 4 120 7 S180 12 197 6' fill='none' stroke='%23000' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+body[data-sec="lessons"] .h-hero em::after,body[data-sec="lessons"] .h-sec em::after{opacity:.85}
+.is-tool .h-hero span{color:inherit!important}
+/* arrows: point from section titles down to what follows */
+.libblock .h-sec,.exh,section .h-sec{position:relative}
+.libblock .h-sec::before,.exh::before,.dsec-h h2::before{content:"";display:inline-block;width:.9em;height:.9em;margin-right:.25em;vertical-align:-.05em;background:var(--z-deep);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M6 6 C10 22 18 30 32 32 M22 26 L33 32 L26 22' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M6 6 C10 22 18 30 32 32 M22 26 L33 32 L26 22' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+/* a curly arrow pointing at the main button in a hero */
+.hero .row{position:relative}
+.hero .row .btn:not([hidden]):first-of-type{position:relative}
+.hero .row .btn:not([hidden]):first-of-type::before{content:"";position:absolute;left:-64px;top:-34px;width:56px;height:46px;background:#17141F;pointer-events:none;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 50'%3E%3Cpath d='M4 8 C18 2 30 6 30 18 C30 28 20 30 20 22 C20 14 34 14 46 30 M38 30 L47 32 L46 22' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 50'%3E%3Cpath d='M4 8 C18 2 30 6 30 18 C30 28 20 30 20 22 C20 14 34 14 46 30 M38 30 L47 32 L46 22' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+@media (max-width:640px){.hero .row .btn:not([hidden]):first-of-type::before{display:none}.h-hero em,.h-hero span,.h-sec em,.wrap h1 em{white-space:normal}}
