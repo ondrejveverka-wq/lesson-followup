@@ -38,6 +38,9 @@ const TYPES = {
   order: 'Word order',
   memory: 'Memory',
   speak: 'Speaking',
+  circle: 'Choose the right form',
+  write: 'Write the sentence',
+  dialogue: 'Conversation',
   lessonex: 'From a lesson',
   lesson: 'Whole lesson',
 };
@@ -225,6 +228,192 @@ function runGap(ex, stage, h) {
     stage.append(card);
     inp.focus();
   });
+}
+
+/* ---------- CIRCLE: pick the right form inside the sentence. Text: "I {haven't finished|didn't finish} it." (first = right) ---------- */
+function runCircle(ex, stage, h) {
+  const items = ex.shuffle === false ? ex.items : shuffle(ex.items);
+  steps(items, h, (s, t) => `${s} / ${t} correct.`, (n, st) => {
+    stage.innerHTML = '';
+    const it = items[n];
+    const m = it.text.match(/^([\s\S]*?)\{([^}]*)\}([\s\S]*)$/);
+    const opts = m[2].split('|'), right = opts[0];
+    const card = el('div', 'card');
+    doneBefore(card, st.before);
+    const q = el('p', 'q circleq');
+    const box = el('span', 'circbox');
+    let done = false;
+    shuffle(opts).forEach((o) => {
+      const b = el('button', 'circ', o);
+      b.onclick = () => {
+        if (done) return;
+        done = true;
+        const ok = o === right;
+        st.record(ok, ok ? null : `${m[1]}[${o}]${m[3]} · Right: ${right}`.replace(/\s+/g, ' ').trim());
+        box.querySelectorAll('button').forEach((x) => { x.disabled = true; if (x.textContent === right) x.classList.add('ok'); });
+        if (!ok) b.classList.add('bad');
+        if (it.explain) card.insertBefore(el('p', 'hint', it.explain), navr);
+        if (it.ask) card.insertBefore(el('p', 'askq', '🗣️ ' + it.ask), navr);
+        const row = el('div', 'row');
+        const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
+        nb.onclick = st.next;
+        row.append(nb);
+        card.insertBefore(row, navr);
+        navr.answered();
+        nb.focus();
+      };
+      box.append(b);
+    });
+    q.append(m[1], box, m[3]);
+    card.append(q);
+    const navr = st.nav();
+    card.append(navr);
+    stage.append(card);
+  });
+}
+
+/* ---------- WRITE: write the whole sentence from a cue (+ she / study three languages) ----------
+   Contractions and full forms both count (I've = I have), unless ex.exact. */
+const expand = (t) => t.replace(/\bcan't\b/g, 'cannot').replace(/\bwon't\b/g, 'will not').replace(/\bshan't\b/g, 'shall not')
+  .replace(/n't\b/g, ' not').replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will').replace(/\bcannot\b/g, 'can not');
+const sentNorm = (t, exact) => {
+  let x = String(t).toLowerCase().replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/[.!?,;:]+/g, ' ').replace(/\s+/g, ' ').trim();
+  return exact ? x : expand(x).replace(/\s+/g, ' ');
+};
+function runWrite(ex, stage, h) {
+  const items = ex.shuffle === false ? ex.items : shuffle(ex.items);
+  const SIGN = { '+': ['➕', 'positive', 'pos'], '-': ['➖', 'negative', 'neg'], '?': ['❓', 'question', 'que'] };
+  steps(items, h, (s, t) => `${s} / ${t} right first time.`, (n, st) => {
+    stage.innerHTML = '';
+    const it = items[n];
+    const answers = [].concat(it.answer);
+    const card = el('div', 'card');
+    doneBefore(card, st.before);
+    const cue = el('p', 'q cue');
+    if (it.sign && SIGN[it.sign]) { const b = el('span', 'sign ' + SIGN[it.sign][2], SIGN[it.sign][0]); b.title = SIGN[it.sign][1]; cue.append(b, ' '); }
+    cue.append(it.prompt);
+    card.append(cue);
+    const inp = el('input', 'writein');
+    Object.assign(inp, { autocomplete: 'off', autocapitalize: 'sentences', spellcheck: false, placeholder: it.start ? it.start + ' …' : 'Write the whole sentence…' });
+    if (it.start) inp.value = it.start + ' ';
+    const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : '');
+    card.append(inp, hint);
+    const row = el('div', 'row');
+    const check = el('button', 'btn', 'Check');
+    const reveal = el('button', 'btn ghost', 'Show answer');
+    reveal.style.display = 'none';
+    row.append(check, reveal);
+    card.append(row);
+    const navr = st.nav();
+    card.append(navr);
+    let wrong = 0, locked = false;
+    const tried = [];
+    const done = (ok) => {
+      locked = true;
+      if (it.ask) card.insertBefore(el('p', 'askq', '🗣️ ' + it.ask), row);
+      st.record(ok, tried.length ? `${it.sign ? it.sign + ' ' : ''}${it.prompt} · You: ${tried.join(' / ')} · Right: ${answers[0]}` : null);
+      row.innerHTML = '';
+      const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
+      nb.onclick = st.next;
+      row.append(nb);
+      navr.answered();
+      nb.focus();
+    };
+    check.onclick = () => {
+      if (locked || !inp.value.trim() || inp.value.trim() === (it.start || '')) return;
+      const v = sentNorm(inp.value, ex.exact);
+      if (answers.some((a) => sentNorm(a, ex.exact) === v)) {
+        inp.classList.remove('bad'); inp.classList.add('ok'); inp.disabled = true;
+        const shownOther = sentNorm(answers[0], true) !== sentNorm(inp.value, true);
+        hint.textContent = (it.explain ? it.explain + ' ' : '') + (shownOther ? `✓ Also right: ${answers[0]}` : '✓');
+        done(wrong === 0);
+      } else {
+        wrong++; tried.push(inp.value.trim());
+        inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
+        if (wrong >= 2) reveal.style.display = '';
+        if (wrong === 1 && it.hint == null) hint.textContent = 'Not quite. Check the verb form and the word order.';
+      }
+    };
+    reveal.onclick = () => {
+      inp.value = answers[0]; inp.disabled = true; inp.classList.add('ok');
+      hint.textContent = it.explain || '';
+      done(false);
+    };
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); if (!locked) check.click(); else row.querySelector('.go') && row.querySelector('.go').click(); } });
+    stage.append(card);
+    inp.focus();
+    inp.setSelectionRange(inp.value.length, inp.value.length);
+  });
+}
+
+/* ---------- DIALOGUE: a conversation with several gaps. lines: [['A', 'Where {were} you last night? (be)'], …]
+   {a|b} = all of these are right. One screen; Check marks every gap. ---------- */
+function runDialogue(ex, stage, h) {
+  const card = el('div', 'card dlg');
+  const gaps = [];
+  ex.lines.forEach(([who, text]) => {
+    const line = el('div', 'dline');
+    line.append(el('span', 'who who-' + String(who).toLowerCase().replace(/[^a-z]/g, ''), who));
+    const p = el('p', 'dtext');
+    text.split(/(\{[^}]*\})/).forEach((part) => {
+      const m = part.match(/^\{([^}]*)\}$/);
+      if (!m) { if (part) p.append(part); return; }
+      const ans = m[1].split('|');
+      const inp = el('input', 'gapin dgap');
+      Object.assign(inp, { autocomplete: 'off', autocapitalize: 'off', spellcheck: false });
+      inp.style.width = Math.max(5, Math.max(...ans.map((a) => a.length)) + 2) + 'ch';
+      inp.setAttribute('aria-label', `Gap ${gaps.length + 1}`);
+      const g = { inp, ans, bad: 0, line: `${who}: ${text.replace(/\{[^}]*\}/g, '___')}` };
+      inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); const nx = gaps[gaps.indexOf(g) + 1]; if (nx && !nx.inp.disabled) nx.inp.focus(); else check.click(); } });
+      inp.addEventListener('input', () => inp.classList.remove('bad'));
+      gaps.push(g);
+      p.append(inp);
+    });
+    line.append(p);
+    card.append(line);
+  });
+  const out = el('p', 'hint', '');
+  const row = el('div', 'row');
+  const check = el('button', 'btn', 'Check');
+  const reveal = el('button', 'btn ghost', 'Show answers');
+  reveal.style.display = 'none';
+  row.append(check, reveal);
+  card.append(out, row);
+  stage.append(card);
+  h.progress(0, gaps.length);
+  let tries = 0;
+  const finish = () => {
+    if (ex.ask && !card.querySelector('.askq')) card.insertBefore(el('p', 'askq', '🗣️ ' + ex.ask), row);
+    gaps.forEach((g) => { if (g.bad) h.miss(`${g.line} · You: ${g.tried.join(' / ')} · Right: ${g.ans[0]}`); });
+    const score = gaps.filter((g) => !g.bad).length;
+    row.innerHTML = '';
+    const nb = el('button', 'btn go', 'Finish');
+    nb.onclick = () => { h.progress(gaps.length, gaps.length); h.finish(`${score} / ${gaps.length} right first time.`, score >= gaps.length * 0.7, { right: score, total: gaps.length, wrong: gaps.length - score }); };
+    row.append(nb);
+    nb.focus();
+  };
+  check.onclick = () => {
+    tries++;
+    let right = 0;
+    gaps.forEach((g) => {
+      if (g.inp.disabled) { right++; return; }
+      const v = g.inp.value.trim();
+      if (g.ans.some((a) => sentNorm(a) === sentNorm(v) && v)) { g.inp.classList.add('ok'); g.inp.disabled = true; right++; }
+      else if (v) { g.bad++; (g.tried = g.tried || []).push(v); g.inp.classList.remove('bad'); void g.inp.offsetWidth; g.inp.classList.add('bad'); }
+    });
+    h.progress(right, gaps.length);
+    if (right === gaps.length) { out.textContent = '✓ All right!'; finish(); return; }
+    const empty = gaps.filter((g) => !g.inp.disabled && !g.inp.value.trim()).length;
+    out.textContent = `${right} of ${gaps.length} right.` + (empty ? ` ${empty} still empty.` : ' Fix the red ones and check again.');
+    if (tries >= 2) reveal.style.display = '';
+    const first = gaps.find((g) => !g.inp.disabled); if (first) first.inp.focus();
+  };
+  reveal.onclick = () => {
+    gaps.forEach((g) => { if (!g.inp.disabled) { if (!g.bad) { g.bad = 1; g.tried = [g.inp.value.trim() || '(empty)']; } g.inp.value = g.ans[0]; g.inp.disabled = true; g.inp.classList.remove('bad'); g.inp.classList.add('ok'); } });
+    out.textContent = 'Here are the answers. Read the conversation out loud.';
+    finish();
+  };
+  gaps[0] && gaps[0].inp.focus();
 }
 
 /* ---------- FLIP CARDS: front/back study ---------- */
@@ -542,7 +731,7 @@ function runMemory(ex, stage, h) {
 }
 
 const RUNNERS = {
-  match: runMatch, quiz: runQuiz, gap: runGap, flip: runFlip,
+  match: runMatch, quiz: runQuiz, gap: runGap, flip: runFlip, circle: runCircle, write: runWrite, dialogue: runDialogue,
   wheel: runWheel, sort: runSort, order: runOrder, memory: runMemory, speak: runSpeak,
 };
 
@@ -618,6 +807,13 @@ function startPlayer() {
         box.append(st);
       }
       box.append(el('p', '', msg));
+      if (ex.rule) {
+        const r = el('div', 'rulebox');
+        r.append(el('p', 'rulehd', '📘 The rule'));
+        [].concat(ex.rule.en || []).forEach((t) => r.append(el('p', 'rule-en', t)));
+        [].concat(ex.rule.cz || []).forEach((t) => r.append(el('p', 'rule-cz', t)));
+        box.append(r);
+      }
       const row = el('div', 'row');
       const again = el('button', 'btn go', '↺ Try again');
       again.onclick = () => location.reload();
