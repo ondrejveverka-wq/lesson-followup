@@ -41,6 +41,7 @@ const TYPES = {
   circle: 'Choose the right form',
   write: 'Write the sentence',
   dialogue: 'Conversation',
+  listen: 'Listening',
   lessonex: 'From a lesson',
   lesson: 'Whole lesson',
 };
@@ -416,6 +417,112 @@ function runDialogue(ex, stage, h) {
   gaps[0] && gaps[0].inp.focus();
 }
 
+/* ---------- LISTEN: before you listen → listen and answer → check → then the text and the important words ---------- */
+function runListen(ex, stage, h) {
+  const card = el('div', 'card lis');
+  if (ex.before) card.append(el('p', 'askq before', '🗣️ Before you listen: ' + ex.before));
+  const au = el('audio');
+  au.controls = true; au.preload = 'metadata'; au.src = ex.audio;
+  const pl = el('div', 'lplayer');
+  const back = el('button', 'btn ghost', '⏪ 5 s');
+  back.onclick = () => { au.currentTime = Math.max(0, au.currentTime - 5); };
+  const slow = el('button', 'btn ghost', '🐢 Slower');
+  slow.onclick = () => { const s = au.playbackRate < 1; au.playbackRate = s ? 1 : 0.85; slow.textContent = s ? '🐢 Slower' : '🐇 Normal speed'; };
+  pl.append(au, back, slow);
+  const missing = el('p', 'hint', '');
+  au.addEventListener('error', () => { missing.textContent = 'The recording is coming soon. For now, read the text below and answer.'; tbox.hidden = false; tbtn.style.display = 'none'; });
+  card.append(pl, missing);
+  card.append(el('p', 'meta', 'Listen and answer. You can listen as many times as you like.'));
+  const qs = el('ol', 'lqs');
+  const picks = [];
+  ex.items.forEach((it, n) => {
+    const li = el('li', 'lq');
+    li.append(el('p', 'lqq', it.q));
+    const opts = el('div', 'lopts');
+    shuffle(it.options.map((o, i) => ({ o, i }))).forEach(({ o, i }) => {
+      const b = el('button', 'lopt', o);
+      b.onclick = () => { if (li.classList.contains('done')) return; opts.querySelectorAll('.lopt').forEach((x) => x.classList.remove('sel', 'bad')); b.classList.add('sel'); picks[n] = { i, o }; };
+      b.dataset.i = i;
+      opts.append(b);
+    });
+    li.append(opts);
+    qs.append(li);
+  });
+  card.append(qs);
+  const out = el('p', 'hint', '');
+  const row = el('div', 'row');
+  const check = el('button', 'btn', 'Check');
+  row.append(check);
+  card.append(out, row);
+  /* after checking: the text and the words */
+  const tbtn = el('button', 'btn ghost', '📄 Show the text');
+  const tbox = el('div', 'ltext');
+  tbox.hidden = true;
+  ex.lines.forEach(([who, t]) => { const p = el('p', 'tl'); p.append(el('b', '', who + ': '), t); tbox.append(p); });
+  tbtn.onclick = () => { tbox.hidden = !tbox.hidden; tbtn.textContent = tbox.hidden ? '📄 Show the text' : '📄 Hide the text'; };
+  const extra = el('div', 'lextra');
+  extra.hidden = true;
+  extra.append(el('div', 'row', null));
+  extra.firstChild.append(tbtn);
+  extra.append(tbox);
+  if (ex.words && ex.words.length) {
+    const wb = el('div', 'lwords');
+    wb.append(el('p', 'rulehd', '📘 Important words'));
+    const t = el('table', '');
+    ex.words.forEach(([w, d, e, cz]) => {
+      const tr = el('tr', '');
+      const a = el('td', ''); a.append(el('b', '', w)); tr.append(a);
+      const b = el('td', ''); b.append(d); if (e) b.append(el('i', 'lex', e)); tr.append(b);
+      if (cz) tr.append(el('td', 'lcz', cz));
+      t.append(tr);
+    });
+    wb.append(t);
+    extra.append(wb);
+  }
+  if (ex.ask) extra.append(el('p', 'askq', '🗣️ ' + ex.ask));
+  card.append(extra);
+  stage.append(card);
+  h.progress(0, ex.items.length);
+  let checks = 0;
+  const firstWrong = new Set();
+  check.onclick = () => {
+    const open = ex.items.map((_, n) => n).filter((n) => !qs.children[n].classList.contains('done'));
+    const unanswered = open.filter((n) => !picks[n]);
+    if (unanswered.length === open.length) { out.textContent = 'Listen and choose your answers first.'; return; }
+    checks++;
+    let right = ex.items.length - open.length;
+    open.forEach((n) => {
+      const li = qs.children[n], it = ex.items[n], p = picks[n];
+      if (!p) return;
+      const btn = li.querySelector('.lopt.sel');
+      if (p.i === it.answer) { li.classList.add('done'); btn.classList.add('ok'); li.querySelectorAll('.lopt').forEach((x) => (x.disabled = true)); right++; }
+      else { btn.classList.remove('sel'); btn.classList.add('bad'); if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · You: ${p.o} · Right: ${it.options[it.answer]}`); } picks[n] = null; }
+    });
+    h.progress(right, ex.items.length);
+    extra.hidden = false;
+    const left = ex.items.length - right;
+    if (!left) { out.textContent = '✓ All right! Now read the text and look at the important words.'; finish(); return; }
+    out.textContent = `${right} of ${ex.items.length} right. Listen again and try the others.`;
+    if (checks >= 2 && !row.querySelector('.reveal')) {
+      const rv = el('button', 'btn ghost reveal', 'Show answers');
+      rv.onclick = () => {
+        ex.items.forEach((it, n) => { const li = qs.children[n]; if (li.classList.contains('done')) return; if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · (no answer) · Right: ${it.options[it.answer]}`); } li.classList.add('done'); li.querySelectorAll('.lopt').forEach((x) => { x.disabled = true; x.classList.remove('sel'); if (+x.dataset.i === it.answer) x.classList.add('ok'); }); });
+        out.textContent = 'Here are the answers. Read the text and listen once more.';
+        tbox.hidden = false; tbtn.textContent = '📄 Hide the text';
+        finish();
+      };
+      row.append(rv);
+    }
+  };
+  const finish = () => {
+    row.innerHTML = '';
+    const score = ex.items.length - firstWrong.size;
+    const nb = el('button', 'btn go', 'Finish');
+    nb.onclick = () => { au.pause(); h.finish(`${score} / ${ex.items.length} right first time.`, score >= ex.items.length * 0.7, { right: score, total: ex.items.length, wrong: firstWrong.size }); };
+    row.append(nb);
+  };
+}
+
 /* ---------- FLIP CARDS: front/back study ---------- */
 function runFlip(ex, stage, h) {
   let cards = ex.cards.slice();
@@ -731,7 +838,7 @@ function runMemory(ex, stage, h) {
 }
 
 const RUNNERS = {
-  match: runMatch, quiz: runQuiz, gap: runGap, flip: runFlip, circle: runCircle, write: runWrite, dialogue: runDialogue,
+  match: runMatch, quiz: runQuiz, gap: runGap, flip: runFlip, circle: runCircle, write: runWrite, dialogue: runDialogue, listen: runListen,
   wheel: runWheel, sort: runSort, order: runOrder, memory: runMemory, speak: runSpeak,
 };
 
