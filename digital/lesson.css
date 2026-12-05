@@ -336,3 +336,7 @@ table.dgrid td.g-mine textarea{width:100%;border:1px solid var(--line);border-ra
 .lbtn.again{margin-left:auto}
 .lbtn[aria-pressed="true"]{background:#FFF4D6}
 .lbar .tg.wipe{color:#B3412C}
+/* 6 Dec 2026: wider on big screens */
+@media (min-width:1500px){.wrapl{max-width:1380px}}
+/* phones: the vocabulary table fits the screen (smaller text, words may wrap) */
+@media (max-width:560px){#lesson table{width:100%;max-width:100%;table-layout:fixed;font-size:13px}#lesson th,#lesson td{padding:6px 5px;overflow-wrap:anywhere;hyphens:auto}}

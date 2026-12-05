@@ -659,14 +659,50 @@ var LIB=[
 "digl": "Digital: Volume 1",
 "k": "bundle",
 "t": "Dispatch Desk: English for logistics",
-"m": "Business English · 8 volumes",
-"d": "A series for people who work in logistics and dispatch. Each volume teaches one small thing, with trucks, orders and a team to talk about. Inside: Student Book and Teacher Book for each volume, Teacher Guides.",
+"m": "A1 · Business English · 8 volumes",
+"d": "A series for people who work in logistics and dispatch. Each volume teaches one small thing, with trucks, orders and a team to talk about. Volume 1: Is the truck ready? (verb be, spelling on the phone) · Volume 2: Be or Do? · Volume 3: Does she drive trucks? (he, she, it) · Volume 4: Solve it by phone (read the email, call, write the plan) · Volume 5: How often? · Volume 5.2: How often? (late, delayed, cancelled) · Volume 6: What’s happening now? (present continuous) · Volume 6.2: Can you send it today? (can / can’t). Inside: Student Book and Teacher Book for each volume, Teacher Guides for Volumes 1–5, and an International edition of Volumes 1–4.",
 "img": "assets/thumbs/dispatch-desk.jpg",
 "g": [
 "assets/thumbs/dispatch-desk.jpg",
+"assets/thumbs/inside/dispatch-desk-v1.jpg",
+"assets/thumbs/inside/dispatch-desk-v2.jpg",
+"assets/thumbs/inside/dispatch-desk-v3.jpg",
+"assets/thumbs/inside/dispatch-desk-v4.jpg",
+"assets/thumbs/inside/dispatch-desk-v5.jpg",
+"assets/thumbs/inside/dispatch-desk-v5-2.jpg",
+"assets/thumbs/inside/dispatch-desk-v6.jpg",
+"assets/thumbs/inside/dispatch-desk-v6-2.jpg",
 "assets/thumbs/inside/dispatch-desk-1.jpg",
 "assets/thumbs/inside/dispatch-desk-2.jpg",
 "assets/thumbs/inside/dispatch-desk-3.jpg"
+]
+},
+{
+"id": "live-cameras",
+"k": "bundle",
+"t": "Live Cameras: What’s happening right now?",
+"m": "A0–A1 · present continuous · 3 lessons",
+"d": "Students look at a real public live camera (Tokyo, Rio, New York, Prague) and say what is happening: Can you see…?, orders like Find a dog!, then He is walking, isn’t / aren’t, questions and Now or every day?. Works one-to-one or in groups, with nothing to print. Inside: Student Book (20 pages) and Teacher Book (21 pages) with timings, answers and homework.",
+"img": "assets/thumbs/live-cameras.jpg",
+"g": [
+"assets/thumbs/live-cameras.jpg",
+"assets/thumbs/inside/live-cameras-1.jpg",
+"assets/thumbs/inside/live-cameras-2.jpg",
+"assets/thumbs/inside/live-cameras-3.jpg"
+]
+},
+{
+"id": "b1-keep-it-going",
+"k": "bundle",
+"t": "Keep it going: B1 Speaking Parts 3 and 4",
+"m": "B1 Preliminary for Schools · speaking · 2 lessons",
+"d": "Students learn not to wait to be asked: every turn is a suggestion or a question to their partner, with because, so, but and although as stars on a tick sheet. Two lessons: Birthday party and School eco project, each with a real-test video task, Part 3 tasks and Part 4 discussion. Inside: Student Book and Teacher Book for each lesson, with model answers and ideas for each picture.",
+"img": "assets/thumbs/b1-keep-it-going.jpg",
+"g": [
+"assets/thumbs/b1-keep-it-going.jpg",
+"assets/thumbs/inside/b1-keep-it-going-1.jpg",
+"assets/thumbs/inside/b1-keep-it-going-2.jpg",
+"assets/thumbs/inside/b1-keep-it-going-3.jpg"
 ]
 }
 ];
