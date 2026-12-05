@@ -87,7 +87,7 @@ const ADD = {
       { text: 'If I {have|will have} time tomorrow, I will call you.', explain: 'No will after if: If I have time…' },
       { text: 'If I {had|would have} more money, I would travel.', explain: 'Second conditional: If I had…, I would…' },
       { text: '{I agree|I am agree} with you.', explain: 'agree is a verb. No am.' },
-      { text: 'It depends {on|of} the weather.', explain: 'depend on.' },
+      { text: 'The price depends {on|of} the size.', explain: 'depend on.' },
       { text: 'Can you give me some {information|informations}?', explain: 'information is uncountable. No -s.' },
       { text: '{I really like|I very like} this song.', explain: 'really like, not very like.' },
       { text: "I don't know {anything|nothing} about it.", explain: 'One negative only: don’t … anything.' },
@@ -125,7 +125,7 @@ const ADD = {
       { q: "You can always rely ___ Martin. He never forgets.", options: ['on', 'at', 'of'], answer: 0 },
       { q: "I'm looking forward to ___ you.", options: ['seeing', 'see', 'saw'], answer: 0, explain: 'look forward to + -ing. Here to is a preposition.' },
       { q: "My brother is familiar ___ this app. Ask him.", options: ['with', 'to', 'for'], answer: 0 },
-      { q: "Who does this bag belong ___?", options: ['to', 'for', 'at'], answer: 0 },
+      { q: "This old guitar belongs ___ my grandad.", options: ['to', 'for', 'at'], answer: 0 },
     ],
   },
 };

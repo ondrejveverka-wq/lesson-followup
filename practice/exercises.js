@@ -145,7 +145,7 @@ window.EXERCISES = {
     items: [
       { q: 'I need to ___ the washing-up.', options: ['make', 'do', 'have'], answer: 1 },
       { q: "Let's ___ a plan for the weekend.", options: ['make', 'do', 'take'], answer: 0 },
-      { q: 'Can you ___ me a favour?', options: ['make', 'do', 'give'], answer: 1, explain: 'do a favour' },
+      { q: 'I have to ___ the shopping after work.', options: ['make', 'do', 'give'], answer: 1, explain: 'do the shopping' },
       { q: 'I always ___ mistakes when I speak fast.', options: ['do', 'take', 'make'], answer: 2, explain: 'make a mistake' },
       { q: 'She has to ___ her homework before dinner.', options: ['do', 'make', 'have'], answer: 0 },
       { q: "It's hard to ___ a decision.", options: ['do', 'make', 'take'], answer: 1, explain: 'make a decision' },
@@ -185,10 +185,10 @@ window.EXERCISES = {
     title: 'Prepositions: in, on, at, of, to',
     description: 'Type the missing preposition.',
     items: [
-      { text: 'I was born ___ 1990.', answer: 'in', hint: 'year' },
-      { text: 'See you ___ Monday!', answer: 'on', hint: 'day' },
+      { text: 'The school year starts ___ September.', answer: 'in', hint: 'month' },
+      { text: 'The meeting is ___ Friday.', answer: 'on', hint: 'day' },
       { text: 'The meeting starts ___ 3 p.m.', answer: 'at', hint: 'clock time' },
-      { text: 'She lives ___ Brno.', answer: 'in', hint: 'city' },
+      { text: 'My cousin works ___ Ostrava.', answer: 'in', hint: 'city' },
       { text: "I'm really good ___ cooking.", answer: 'at', hint: 'good ___' },
       { text: "He's afraid ___ spiders.", answer: 'of', hint: 'afraid ___' },
       { text: 'We arrived ___ the airport early.', answer: 'at', hint: 'arrive at a place' },

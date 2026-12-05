@@ -276,7 +276,7 @@ const ADD = {
     description: 'Words for illness, injuries and getting better.',
     instructions: 'Write one word. The hint helps.',
     items: [
-      { text: "I think I've ___ a cold. My nose is running.", answer: 'caught', hint: 'catch – caught – caught' },
+      { text: "I think I've ___ a cold. My nose is running.", answer: 'caught', hint: 'past participle of catch' },
       { text: 'She had to have an ___ on her knee.', answer: 'operation', hint: 'a surgeon does it' },
       { text: 'The doctor gave me a ___ for antibiotics.', answer: 'prescription', hint: 'the paper you take to the pharmacy' },
       { text: 'He ___ his ankle playing football.', answer: ['sprained', 'twisted'], hint: 'hurt it by turning it badly' },
@@ -477,7 +477,7 @@ const ADD = {
       { text: 'We need to ___ out a few problems before the launch.', answer: 'iron', hint: 'solve small problems' },
       { text: 'The deal ___ through at the last minute.', answer: 'fell', hint: 'failed, didn’t happen' },
       { text: 'I must brush ___ on my German before the trip.', answer: 'up', hint: 'practise and improve' },
-      { text: 'Most of his problems stem ___ his childhood.', answer: 'from', hint: 'come from, are caused by' },
+      { text: 'Most of his problems stem ___ his childhood.', answer: 'from', hint: '= have their origin in' },
       { text: 'The government tried to play ___ the crisis.', answer: 'down', hint: 'make it seem less important' },
       { text: "The film didn't live ___ to my expectations.", answer: 'up', hint: 'was not as good as I hoped' },
       { text: 'The report glossed ___ the most serious mistakes.', answer: 'over', hint: 'treated them as unimportant' },

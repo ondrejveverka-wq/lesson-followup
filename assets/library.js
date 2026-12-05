@@ -679,6 +679,8 @@ var LIB=[
 },
 {
 "id": "live-cameras",
+"dig": "digital/lesson.html?l=live-cameras",
+"digl": "Digital: all 3 lessons",
 "k": "bundle",
 "t": "Live Cameras: What’s happening right now?",
 "m": "A0–A1 · present continuous · 3 lessons",
@@ -693,6 +695,8 @@ var LIB=[
 },
 {
 "id": "b1-keep-it-going",
+"dig": "digital/lesson.html?l=b1-birthday",
+"digl": "Digital: Birthday party",
 "k": "bundle",
 "t": "Keep it going: B1 Speaking Parts 3 and 4",
 "m": "B1 Preliminary for Schools · speaking · 2 lessons",

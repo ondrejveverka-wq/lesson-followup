@@ -29,6 +29,15 @@
   function plain(s) { var d = document.createElement("div"); d.innerHTML = String(s == null ? "" : s); return d.textContent.replace(/\s+/g, " ").trim(); }
   function norm(s) { return String(s).replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, " ").trim().toLowerCase(); }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  /* word boxes: never in the order of the gaps (ref = the answers in gap order) */
+  function mixBox(a, ref) {
+    if (a.length < 3) return a.slice();
+    ref = (ref && ref.length ? ref : a).map(function (w) { return String(w).toLowerCase(); });
+    function bad(m) { var n = 0; for (var i = 1; i < m.length; i++) { var p = ref.indexOf(String(m[i - 1]).toLowerCase()), q = ref.indexOf(String(m[i]).toLowerCase()); if (p > -1 && q === p + 1) n++; } if (ref.indexOf(String(m[0]).toLowerCase()) === 0) n++; return n; }
+    var best = shuffle(a), bs = bad(best);
+    for (var t = 0; t < 60 && bs > 0; t++) { var m = shuffle(a), s = bad(m); if (s < bs) { best = m; bs = s; } }
+    return best;
+  }
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
 
   document.title = L.title + " · Digital lesson · English Coffee Break";
@@ -200,7 +209,7 @@
   };
   R.video = function (b, sec) {
     var f = el("div", "video");
-    f.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.youtube) + '" title="' + esc(b.title) + '" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    f.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.youtube) + (b.start ? '?start=' + (+b.start) : '') + '" title="' + esc(b.title) + '" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
     sec.append(f); if (b.caption) sec.append(el("p", "cap", esc(b.caption)));
   };
   R.link = function (b, sec) { sec.append(el("p", "", '<a class="lbtn" href="' + esc(b.url) + '" target="_blank" rel="noopener">' + esc(b.text || b.url) + " ↗</a>")); };
@@ -341,7 +350,7 @@
     st.g = st.g || {};
     var box = el("div", "wbox", "");
     box.setAttribute("aria-label", "Word box");
-    (b.box || []).forEach(function (w) { var c = button(esc(w), "chip", function () { pick(c); }); c.dataset.w = w; dragChip(c, w); box.append(c); });
+    mixBox(b.box || [], b.answers ? Object.keys(b.answers).sort(function (x, y) { return x - y; }).map(function (k) { return [].concat(b.answers[k])[0]; }) : null).forEach(function (w) { var c = button(esc(w), "chip", function () { pick(c); }); c.dataset.w = w; dragChip(c, w); box.append(c); });
     sec.append(box);
     var text = el("div", "story" + (b.lines ? " lines" : ""));
     if (b.heading) sec.append(el("h3", "sh", esc(b.heading)));

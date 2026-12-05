@@ -155,7 +155,7 @@ Object.assign(window.EXERCISES, {
       { q: "The dress doesn't ___ me. It's too small.", options: ["fit", "sit", "suit to"], answer: 0, explain: "Czech sedí → fit." },
       { q: "Do you have it in ___ M?", options: ["size", "number", "big"], answer: 0 },
       { q: "I'd like to ___ this shirt. It's the wrong colour.", options: ["exchange", "change me", "return back"], answer: 0 },
-      { q: "How ___ apples do you want?", options: ["much", "many"], answer: 1, explain: "apples can be counted: how many." },
+      { q: "How ___ eggs do we need?", options: ["much", "many"], answer: 1, explain: "eggs can be counted: how many." },
       { q: "How ___ bread do we need?", options: ["much", "many"], answer: 0, explain: "bread is uncountable: how much." },
     ],
   },

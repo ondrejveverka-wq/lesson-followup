@@ -7,7 +7,7 @@ Object.assign(window.EXERCISES, {
     type: "gap", level: "B1", pack: "Giving feedback",
     title: "Petra gives Tomáš feedback",
     description: "A team leader talks about a presentation. Fill in the feedback phrase.",
-    instructions: "Use: I noticed that · One thing that worked well was · Your strength is · I appreciate how you · However · That said · You could try · What if you · I'd suggest · Next time, consider",
+    instructions: "Use: That said · I'd suggest · Your strength is · What if you · I noticed that · Next time, consider · However · I appreciate how you · You could try · One thing that worked well was",
     items: [
       { text: "___ you used a lot of real data to support your points.", answer: "I noticed that" },
       { text: "___ your opening story. It grabbed everyone's attention.", answer: "One thing that worked well was" },

@@ -62,7 +62,7 @@ const ADD = {
   'toast-gap-a2': {
     type: 'gap', level: 'A2', pack: P, area: V, tags: T,
     title: 'Fill the gaps: a Christmas toast',
-    description: 'welcome · hope · words · journey · together · thank · enjoy · raise · proud · wish',
+    description: 'A short, warm toast for a company Christmas party, one word in each gap.',
     instructions: 'Word box: proud · journey · raise · welcome · enjoy · words · wish · together · hope · thank. Write one word in each gap.',
     items: [
       { text: '___ to our Christmas party!', answer: 'Welcome' },
@@ -72,7 +72,7 @@ const ADD = {
       { text: 'We did a lot of good work ___.', answer: 'together' },
       { text: 'I would like to ___ everyone for their help.', answer: 'thank' },
       { text: 'Please ___ the evening!', answer: 'enjoy' },
-      { text: 'Please ___ your glasses.', answer: 'raise' },
+      { text: 'Let\'s all ___ a glass to the new year!', answer: 'raise' },
       { text: 'I am very ___ of our team.', answer: 'proud' },
       { text: 'I would like to ___ you all a happy new year.', answer: 'wish' },
     ],

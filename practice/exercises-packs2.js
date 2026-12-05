@@ -473,11 +473,11 @@ Object.assign(window.EXERCISES, {
     title: "a / an and plurals: fill the gap",
     description: "Complete the sentence.",
     items: [
-      { text: "I have ___ umbrella.", answer: "an" },
+      { text: "She has ___ orange cat.", answer: "an" },
       { text: "I have ___ phone.", answer: "a" },
       { text: "One box, two ___.", answer: "boxes" },
-      { text: "One baby, two ___.", answer: "babies" },
-      { text: "One child, two ___.", answer: "children" },
+      { text: "One city, two ___.", answer: "cities" },
+      { text: "One woman, two ___.", answer: "women" },
       { text: "___ are my keys. (two keys, near me)", answer: "these" },
     ],
   },
@@ -578,7 +578,7 @@ Object.assign(window.EXERCISES, {
       { q: "This phone is ___ a battery.", options: ["powered by", "power by", "powering by"], answer: 0 },
       { q: "Success ___ hard work.", options: ["depends on", "depends of", "depends to"], answer: 0 },
       { q: "She is ___ a strong dream.", options: ["driven by", "driven for", "drive by"], answer: 0 },
-      { q: "A marathon ___ a lot of energy.", options: ["requires", "requests", "requiring"], answer: 0 },
+      { q: "This job ___ a lot of patience.", options: ["requires", "requests", "requiring"], answer: 0 },
     ],
   },
   "city-quiz": {
@@ -624,9 +624,9 @@ Object.assign(window.EXERCISES, {
     items: [
       { text: "He is rich, ___ he is not happy.", answer: "but" },
       { text: "I like it ___ it is cheap.", answer: "because" },
-      { text: "___ it was raining, we went out.", answer: ["although", "though"] },
+      { text: "___ the film was long, nobody left early.", answer: ["although", "though"] },
       { text: "It was late, ___ we went home.", answer: "so" },
-      { text: "I agree ___ you on this point.", answer: "with" },
+      { text: "My boss doesn't agree ___ my plan.", answer: "with" },
     ],
   },
   "pta-quiz": {

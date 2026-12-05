@@ -113,7 +113,7 @@ Object.assign(window.EXERCISES, {
     type: "gap", level: "A2", pack: "Prom and graduation",
     title: "Prom night: fill the gap",
     description: "Words for a prom or a graduation ball.",
-    instructions: "Use: gown · suit · formal clothes · get dressed · celebrated · corsage · after-party · dance floor · took · wear",
+    instructions: "Use: after-party · wear · corsage · suit · dance floor · gown · took · celebrated · formal clothes · get dressed",
     items: [
       { text: "Before prom, I went shopping for a beautiful ___.", answer: ["gown", "dress"] },
       { text: "He looked very elegant in his black ___ and tie.", answer: "suit" },

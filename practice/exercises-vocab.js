@@ -233,7 +233,7 @@ const ADD = {
     description: 'symptoms, prescription, appointment…',
     items: [
       { text: "I'd like to make an ___ with Dr Novák.", answer: 'appointment' },
-      { text: 'The doctor gave me a ___ for antibiotics.', answer: 'prescription' },
+      { text: 'I took the ___ to the pharmacy and got my medicine.', answer: 'prescription' },
       { text: 'Take this medicine three times a ___.', answer: 'day' },
       { text: 'I feel ___ . I think I\'m going to be sick.', answer: ['sick', 'ill'] },
       { text: "I'm allergic ___ penicillin.", answer: 'to' },

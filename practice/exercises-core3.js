@@ -81,7 +81,7 @@ const ADD = {
       { text: "I'm going to ___ for a job at the new hotel.", answer: 'apply' },
       { text: 'She got a ___ and now she is the team leader.', answer: 'promotion' },
       { text: "We have to finish the project by Friday. That's the ___.", answer: 'deadline' },
-      { text: 'He works ___ time: only mornings.', answer: 'part', hint: 'part-time / full-time' },
+      { text: 'He works ___ time: only mornings.', answer: 'part', hint: 'only some hours, not the whole day' },
       { text: 'My job is great, but the ___ is low. (money)', answer: ['salary', 'pay'] },
       { text: 'She was ___ because she was always late.', answer: ['fired', 'sacked', 'dismissed'] },
       { text: 'I work from home, so I don\'t have to ___ every day. (travel to work)', answer: 'commute' },
