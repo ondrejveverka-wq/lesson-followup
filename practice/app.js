@@ -82,15 +82,57 @@ function runMatch(ex, stage, h) {
   stage.append(grid);
 }
 
+/* ---------- STEPS: one sentence at a time, with Back ----------
+   Each sentence keeps its last result. Back opens the sentence before; you can do it again.
+   A sentence you already did also has "Skip →", so you don't have to do the rest again. */
+function steps(items, h, msg, render) {
+  const res = [];
+  let n = 0;
+  const go = (k) => {
+    n = k;
+    if (n === items.length) {
+      const score = res.filter((r) => r && r.ok).length;
+      res.forEach((r) => { if (r && r.miss) h.miss(r.miss); });
+      h.progress(n, items.length);
+      h.finish(msg(score, items.length), score >= items.length * 0.7, { right: score, total: items.length, wrong: items.length - score });
+      return;
+    }
+    h.progress(n, items.length);
+    render(n, {
+      last: n === items.length - 1,
+      before: res[n],
+      record: (ok, miss) => { res[n] = { ok, miss }; },
+      next: () => go(n + 1),
+      nav: () => {
+        const r = el('div', 'stepnav');
+        const back = el('button', 'btn ghost', '← Back');
+        back.title = 'Go to the sentence before';
+        back.disabled = n === 0;
+        back.onclick = () => go(n - 1);
+        r.append(back, el('span', 'stepno', `${n + 1} / ${items.length}`));
+        if (res[n]) {
+          const skip = el('button', 'btn ghost', n === items.length - 1 ? 'Finish →' : 'Skip →');
+          skip.title = 'You did this one already. Keep your answer and go on.';
+          skip.onclick = () => go(n + 1);
+          r.append(skip);
+          r.answered = () => skip.replaceWith(el('span', 'stepsp'));
+        } else { r.append(el('span', 'stepsp')); r.answered = () => {}; }
+        return r;
+      },
+    });
+  };
+  go(0);
+}
+const doneBefore = (card, r) => { if (r) card.append(el('p', 'donebefore', r.ok ? '✓ You did this one right. Do it again, or press Skip.' : 'You did this one before. Try it again, or press Skip.')); };
+
 /* ---------- QUIZ: one question at a time ---------- */
 function runQuiz(ex, stage, h) {
   const items = ex.shuffle === false ? ex.items : shuffle(ex.items);
-  let n = 0, score = 0;
-  const show = () => {
+  steps(items, h, (s, t) => `${s} / ${t} correct.`, (n, st) => {
     stage.innerHTML = '';
-    h.progress(n, items.length);
     const it = items[n];
     const card = el('div', 'card');
+    doneBefore(card, st.before);
     if (it.img) card.append(Object.assign(el('img', 'pic'), { src: picSrc(it.img), alt: '' }));
     card.append(el('p', 'q', it.q));
     const opts = el('div', 'opts');
@@ -100,41 +142,37 @@ function runQuiz(ex, stage, h) {
       b.onclick = () => {
         opts.querySelectorAll('button').forEach((x) => (x.disabled = true));
         const right = i === it.answer;
-        if (right) score++;
-        else h.miss(`${tx(it.q)} · You: ${tx(o)} · Right: ${tx(it.options[it.answer])}`);
+        st.record(right, right ? null : `${tx(it.q)} · You: ${tx(o)} · Right: ${tx(it.options[it.answer])}`);
         b.classList.add(right ? 'ok' : 'bad');
         if (!right) opts.children[order.findIndex((x) => x.i === it.answer)].classList.add('ok');
-        if (it.explain) card.append(el('p', 'hint', it.explain));
+        if (it.explain) card.insertBefore(el('p', 'hint', it.explain), navr);
         const next = el('div', 'row');
-        const nb = el('button', 'btn go', n === items.length - 1 ? 'Finish' : 'Next →');
-        nb.onclick = () => {
-          n++;
-          if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} correct.`, score >= items.length * 0.7, { right: score, total: items.length, wrong: items.length - score }); }
-          else show();
-        };
+        const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
+        nb.onclick = st.next;
         next.append(nb);
-        card.append(next);
+        card.insertBefore(next, navr);
+        navr.answered();
         nb.focus();
       };
       opts.append(b);
     });
     card.append(opts);
+    const navr = st.nav();
+    card.append(navr);
     stage.append(card);
-  };
-  show();
+  });
 }
 
 /* ---------- GAP FILL: type the missing word ---------- */
 function runGap(ex, stage, h) {
   const items = ex.shuffle === false ? ex.items : shuffle(ex.items);
-  let n = 0, score = 0;
-  const show = () => {
+  steps(items, h, (s, t) => `${s} / ${t} right first time.`, (n, st) => {
     stage.innerHTML = '';
-    h.progress(n, items.length);
     const it = items[n];
     const answers = [].concat(it.answer);
     const [pre, post = ''] = it.text.split('___');
     const card = el('div', 'card');
+    doneBefore(card, st.before);
     if (it.img) card.append(Object.assign(el('img', 'pic'), { src: picSrc(it.img), alt: '' }));
     const q = el('p', 'q');
     const inp = el('input', 'gapin');
@@ -151,29 +189,26 @@ function runGap(ex, stage, h) {
     reveal.style.display = 'none';
     row.append(check, reveal);
     card.append(row);
+    const navr = st.nav();
+    card.append(navr);
     let wrong = 0, locked = false;
     const tried = [];
-    const advance = () => {
-      if (tried.length) h.miss(`${it.text.replace('___', '___')} · You: ${tried.join(', ')} · Right: ${answers[0]}`);
-      n++;
-      if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} right first time.`, score >= items.length * 0.7, { right: score, total: items.length, wrong: items.length - score }); }
-      else show();
-    };
-    const next = () => {
+    const done = (ok) => {
       locked = true;
+      st.record(ok, tried.length ? `${it.text} · You: ${tried.join(', ')} · Right: ${answers[0]}` : null);
       row.innerHTML = '';
-      const nb = el('button', 'btn go', n === items.length - 1 ? 'Finish' : 'Next →');
-      nb.onclick = advance;
+      const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
+      nb.onclick = st.next;
       row.append(nb);
+      navr.answered();
       nb.focus();
     };
     check.onclick = () => {
       if (locked || !inp.value.trim()) return;
       if (answers.some((a) => norm(a) === norm(inp.value))) {
         inp.classList.remove('bad'); inp.classList.add('ok'); inp.disabled = true;
-        if (wrong === 0) score++;
         hint.textContent = it.explain || '✓';
-        next();
+        done(wrong === 0);
       } else {
         wrong++; tried.push(inp.value.trim());
         inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
@@ -184,13 +219,12 @@ function runGap(ex, stage, h) {
     reveal.onclick = () => {
       inp.value = answers[0]; inp.disabled = true; inp.classList.add('ok');
       hint.textContent = it.explain || '';
-      next();
+      done(false);
     };
-    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') check.click(); });
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); if (!locked) check.click(); else row.querySelector('.go') && row.querySelector('.go').click(); } });
     stage.append(card);
     inp.focus();
-  };
-  show();
+  });
 }
 
 /* ---------- FLIP CARDS: front/back study ---------- */
@@ -413,16 +447,16 @@ function runSort(ex, stage, h) {
 /* ---------- WORD ORDER: build the sentence ---------- */
 function runOrder(ex, stage, h) {
   const items = ex.shuffle === false ? ex.items : shuffle(ex.items);
-  let n = 0, score = 0;
-  const show = () => {
+  const shakeOnce = (x) => { x.classList.remove('shake'); void x.offsetWidth; x.classList.add('shake'); };
+  steps(items, h, (s, t) => `${s} / ${t} right first time.`, (n, st) => {
     stage.innerHTML = '';
-    h.progress(n, items.length);
     const it = items[n];
     const words = it.text.split(/\s+/);
     let mixed;
     do { mixed = shuffle(words.map((w, i) => ({ w, i }))); }
     while (words.length > 1 && mixed.every((m, i) => m.i === i));
     const card = el('div', 'card');
+    doneBefore(card, st.before);
     card.append(el('p', 'hint', it.hint ? `🇨🇿 ${it.hint}` : 'Put the words in the right order.'));
     const ans = el('div', 'slots answer');
     const pool = el('div', 'slots');
@@ -436,31 +470,27 @@ function runOrder(ex, stage, h) {
     const reveal = el('button', 'btn ghost', 'Show answer');
     reveal.style.display = 'none';
     row.append(check, reveal);
-    card.append(ans, pool, row);
+    const navr = st.nav();
+    card.append(ans, pool, row, navr);
     let wrong = 0;
     const tried = [];
-    const next = () => {
-      if (tried.length) h.miss(`You: ${tried[0]} · Right: ${it.text}`);
+    const done = (ok) => {
+      st.record(ok, tried.length ? `You: ${tried[0]} · Right: ${it.text}` : null);
       row.innerHTML = '';
-      const nb = el('button', 'btn go', n === items.length - 1 ? 'Finish' : 'Next →');
-      nb.onclick = () => {
-        n++;
-        if (n === items.length) { h.progress(n, items.length); h.finish(`${score} / ${items.length} right first time.`, score >= items.length * 0.7, { right: score, total: items.length, wrong: items.length - score }); }
-        else show();
-      };
+      const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
+      nb.onclick = st.next;
       row.append(nb);
+      navr.answered();
       nb.focus();
     };
     check.onclick = () => {
       const got = [...ans.children].map((x) => x.textContent).join(' ');
       if (norm(got) === norm(it.text)) {
         ans.classList.add('ok');
-        pool.querySelectorAll('button').forEach((x) => (x.disabled = true));
-        ans.querySelectorAll('button').forEach((x) => (x.disabled = true));
-        if (wrong === 0) score++;
-        next();
+        card.querySelectorAll('.word').forEach((x) => (x.disabled = true));
+        done(wrong === 0);
       } else {
-        wrong++; tried.push([...ans.children].map((x) => x.textContent).join(' ') || '(empty)');
+        wrong++; tried.push(got || '(empty)');
         shakeOnce(ans);
         if (wrong >= 2) reveal.style.display = '';
       }
@@ -469,16 +499,10 @@ function runOrder(ex, stage, h) {
       [...pool.children, ...ans.children].forEach((x) => x.remove());
       words.forEach((w) => { const b = el('button', 'word', w); b.disabled = true; ans.append(b); });
       ans.classList.add('ok');
-      next();
+      done(false);
     };
     stage.append(card);
-  };
-  const shakeOnce = (x) => {
-    x.classList.remove('shake');
-    void x.offsetWidth;
-    x.classList.add('shake');
-  };
-  show();
+  });
 }
 
 /* ---------- MEMORY: turn two cards, find the pairs ---------- */
@@ -662,6 +686,68 @@ function startPlayer() {
 }
 
 /* ---------- index page ---------- */
+/* Topic tags: read from the title, topic, description and instructions, plus the exercise's own tags. */
+const TAG_RULES = [
+  ['be', /\bverb (to )?be\b|\bam ?\/ ?is ?\/ ?are\b|\bam, is, are\b|\bwas ?\/ ?were\b|\bwas or were\b|\bi'?m not\b/],
+  ['do / does', /\bdo ?\/ ?does\b|\bdo or does\b|\bdon'?t\b|\bdoesn'?t\b/],
+  ['present simple', /present simple|\bhe \/ she \/ it\b|adverbs of frequency|how often/],
+  ['present continuous', /present continuous|-ing now/],
+  ['present perfect', /present perfect|\bjust, already, yet\b|\bfor and since\b|have you ever/],
+  ['past simple', /past simple|irregular|\bwas ?\/ ?were\b|\bdid\b/],
+  ['past continuous', /past continuous|narrative tense/],
+  ['past perfect', /past perfect|had \+ past participle|narrative tense/],
+  ['future', /\bfuture\b|\bwill\b|going to|be about to/],
+  ['conditionals', /conditional|\bif\b|\bwish\b|unless|had i known|should you/],
+  ['passive', /passive|have something done|get something done|it is said/],
+  ['reported speech', /reported|backshift/],
+  ['modal verbs', /modal|\bmust\b|\bmight\b|can'?t|\bshould\b|have to|mustn'?t|needn'?t|\bcould\b/],
+  ['questions', /question|whose|\bwh-/],
+  ['articles', /articles?\b|\ba ?\/ ?an\b|\bthe\b and|\bthe\b or/],
+  ['prepositions', /preposition|\bin, on, at\b|\bat ?\/ ?on ?\/ ?in\b/],
+  ['phrasal verbs', /phrasal/],
+  ['idioms', /idiom/],
+  ['collocations', /collocation|make or do|make \/ do/],
+  ['word formation', /word formation|prefix|suffix|compound/],
+  ['linking words', /linking|conjunction|although|discourse|albeit|contrast|connect/],
+  ['comparatives', /compar|superlative|the more/],
+  ['-ing or to', /-ing or to|gerund|infinitive|verb \+ -ing/],
+  ['relative clauses', /relative|\bwho, which\b/],
+  ['quantifiers', /countable|much, many|quantif|\bboth\b|\bneither\b|some, any/],
+  ['pronouns', /pronoun|possessive|myself/],
+  ['adjectives & adverbs', /adjective|adverb/],
+  ['word order', /word order|inversion|cleft|build it/],
+  ['formal / informal', /formal|register|e-?mail/],
+  ['speaking', /speak|discuss|debate|conversation/],
+  ['pronunciation', /pronunc|homophone|rhyme|sound/],
+  ['travel', /travel|hotel|holiday|airport|directions|in town/],
+  ['work', /\bwork\b|\bjobs?\b|office|career|business/],
+  ['food', /\bfood\b|drink|restaurant|cooking/],
+  ['home', /\bhome\b|rooms|furniture|\bflat\b/],
+  ['health', /health|medic|body|doctor|injur/],
+  ['people', /describing people|personality|appearance|relationship|family/],
+  ['crime & law', /crime|\blaw\b|court|lawsuit|police/],
+  ['environment', /environment|climate|planet/],
+  ['news & media', /\bnews\b|media|headline/],
+  ['money & shopping', /money|price|shop/],
+  ['numbers & time', /number|\btime\b|dates?\b|days|months|clock/],
+  ['feelings', /feeling|emotion|fear/],
+  ['Czech mistakes', /czech|false friend|přechodník/],
+];
+const BIZ_RE = /business|office|meeting|negotiat|e-?mail|career|company|client/;
+function tagsOf(ex) {
+  const t = String([ex.title, ex.pack, ex.description, ex.instructions, ex.topic].join(' ')).toLowerCase();
+  const out = (ex.tags || []).slice();
+  TAG_RULES.forEach(([name, re]) => { if (re.test(t)) out.push(name); });
+  if (BIZ_RE.test(String([ex.title, ex.pack, ex.topic].join(' ')).toLowerCase())) out.push('business');
+  return [...new Set(out)];
+}
+/* search words that mean the same thing */
+const SEARCH_SAME = {
+  be: ['be', 'am', 'is', 'are', 'was', 'were', "i'm", "isn't", "aren't"], do: ['do', 'does', 'did', "don't", "doesn't", "didn't"],
+  have: ['have', 'has', 'had'], business: ['business', 'work', 'office', 'meeting', 'email', 'e-mail'], email: ['email', 'e-mail'],
+  phrasal: ['phrasal'], tense: ['tense', 'present', 'past', 'future'], vocabulary: ['vocabulary', 'vocab', 'words'], vocab: ['vocabulary', 'vocab', 'words'],
+};
+const SEARCH_SKIP = new Set(['vs', 'vs.', 'versus', 'v', 'or', 'and', 'x', 'compare', 'compared', 'comparing', 'difference', 'between', 'exercise', 'exercises', '/', '-', '+']);
 /* Older packs, sorted for the topic menu (new packs carry their own area). */
 const GRAMMAR_PACKS = ['Short Answers', 'Present Perfect', 'Modals in the Past', 'Comparing Adjectives', 'Past, Present, Future', 'Conditionals (0, 1, 2, 3)', 'Reported speech', 'Passive voice', 'Past simple and past continuous', 'Future: will and going to', 'Articles', 'Much, many, some, any', 'Adverbs of frequency', 'Gerund or infinitive', 'Possessives and pronouns', 'Wish, if only, had better', 'Questions and question words', 'GET: change of state', 'Future continuous & future perfect', 'Present perfect continuous', 'Present tenses for the future', 'Reflexive pronouns: myself, yourself', 'If alternatives: unless, in case…', 'Participle clauses (přechodníky)', 'Modal verbs: can, might, should, would', 'Conjunctions: and, but, so, because', 'This, that, these, those', 'Linking words', 'Prepositions', 'He / She / It', 'Word formation'];
 const VOCAB_PACKS = ['Countries & Nationalities', 'Describe the Job', 'Body Parts & Injuries', 'Phrasal verbs', 'Everyday phrasal verbs', 'Rooms, things and furniture', 'Telling the time', 'Shopping', 'Homophones and rhymes', 'Names & Spelling', 'Picture Practice', 'Wedding', 'Travel situations', 'Hotel stay', 'The UK and British English', 'Describing a home'];
@@ -680,14 +766,39 @@ function startIndex() {
     }];
   }));
   let level = 'all', type = 'all', pack = 'all', query = '';
-  const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  const hay = new Map(entries.map(([slug, ex]) => [slug, fold([ex.title, ex.description, ex.pack, TYPES[ex.type], ex.kind, ex.words, ex.level, ex.topic, JSON.stringify(ex.prompts || ''), JSON.stringify(ex.items || ex.pairs || ex.cards || ex.categories || '').replace(/img:[^"]*/g, '')].join(' '))]));
-  const matches = (slug) => !query || query.split(/\s+/).every((w) => hay.get(slug).includes(w));
+  const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘']/g, '');
+  entries.forEach(([, ex]) => { ex._tags = tagsOf(ex); });
+  /* three layers to search: name and tags (best), description, then the sentences inside */
+  const hay = new Map(entries.map(([slug, ex]) => [slug, [
+    fold([ex.title, ex.pack, ex._tags.join(' '), ex.topic, ex.from].join(' · ')),
+    fold([ex.description, ex.instructions, TYPES[ex.type], ex.kind, ex.words, ex.level].join(' · ')),
+    fold([JSON.stringify(ex.prompts || ''), JSON.stringify(ex.items || ex.pairs || ex.cards || ex.categories || '').replace(/img:[^"]*/g, '')].join(' ')),
+  ]]));
+  const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  /* short words (be, do, at…) must be whole words, so "be" doesn't find "because" */
+  const finder = (w) => { const vs = (SEARCH_SAME[w] || [w]).map(fold); return vs.map((v) => (v.length <= 3 ? new RegExp(`(^|[^a-z])${esc(v)}($|[^a-z])`) : { test: (s) => s.includes(v) })); };
+  /* a tag that says exactly what you typed ("be vs do", "phrasal verbs") wins */
+  const tagWords = (t) => fold(t).split(/[\s\/,;+&]+/).filter((w) => w && !SEARCH_SKIP.has(w)).sort().join(' ');
+  const scoreOf = (slug, ex, words, raw, any) => {
+    if (!words.length) return 1;
+    const [a, b, c] = hay.get(slug);
+    let sc = 0, all = true;
+    words.forEach((f) => { const hit = (s) => f.some((r) => r.test(s)); const p = hit(a) ? 10 : hit(b) ? 3 : hit(c) ? 1 : 0; if (!p) all = false; sc += p; });
+    if (raw && ex._tags.some((t) => tagWords(t) === raw)) sc += 50;
+    if (raw && fold(ex.pack || '').includes(fold(query))) sc += 20;
+    return all || any ? sc : 0;
+  };
+  const busy = (ex) => ex._tags.includes('business');
   const render = () => {
     list.innerHTML = '';
-    entries
-      .filter(([slug, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || ex.level === level) && (pack === 'all' || ex.pack === pack) && matches(slug))
-      .forEach(([slug, ex]) => {
+    const plain = query.split(/[\s\/,;+&]+/).filter((w) => w && !SEARCH_SKIP.has(w));
+    const words = plain.map(finder), raw = plain.slice().sort().join(' ');
+    const pool = entries.filter(([, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || (level === 'business' ? busy(ex) : ex.level === level)) && (pack === 'all' || ex.pack === pack));
+    const rank = (any) => pool.map(([slug, ex], i) => [slug, ex, scoreOf(slug, ex, words, raw, any), i]).filter((x) => x[2] > 0).sort((x, y) => y[2] - x[2] || x[3] - y[3]);
+    let shown = rank(false), near = false;
+    if (!shown.length && words.length > 1) { shown = rank(true).slice(0, 40); near = shown.length > 0; }
+    if (near) list.append(el('p', 'sub near', 'Nothing has all of those words. These come closest:'));
+    shown.forEach(([slug, ex]) => {
         const a = el('a', 'ex' + (ex.type === 'lesson' ? ' t-lessoncard' : ex.type === 'lessonex' ? ' t-lessonex' : ''));
         a.href = ex.href || `play.html?e=${encodeURIComponent(slug)}`;
         if (ex.color) a.style.setProperty('--c', ex.color);
@@ -698,15 +809,27 @@ function startIndex() {
         if (ex.from) a.append(el('p', 'packtag', '🖥️ In the lesson: ' + ex.from));
         else if (ex.pack) a.append(el('p', 'packtag', '📘 ' + ex.pack));
         if (ex.topic) a.append(el('p', 'packtag', '🖥️ Whole digital lesson · ' + ex.topic));
+        const tg = [ex.area === 'grammar' ? 'grammar' : ex.area === 'vocab' ? 'vocabulary' : null].concat(ex._tags).filter(Boolean);
+        if (tg.length) {
+          const tw = el('div', 'tags');
+          [...new Set(tg)].slice(0, 6).forEach((t) => {
+            const b = el('button', 'tag' + (t === 'business' ? ' biz' : ''), (t === 'business' ? '💼 ' : '#') + t);
+            b.type = 'button';
+            b.title = 'Show all exercises about ' + t;
+            b.onclick = (e) => { e.preventDefault(); e.stopPropagation(); search.value = t; query = fold(t); render(); search.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
+            tw.append(b);
+          });
+          a.append(tw);
+        }
         list.append(a);
       });
-    if (!list.children.length) list.append(el('p', 'sub', 'No exercise matches. Try another word, or clear the filters.'));
+    if (!shown.length) list.append(el('p', 'sub', 'No exercise matches. Try another word, or clear the filters.'));
     const nl = list.querySelectorAll('.t-lessoncard').length, ne = list.querySelectorAll('.ex').length - nl;
     count.textContent = `${ne} ${ne === 1 ? 'exercise' : 'exercises'}` + (nl ? ` · ${nl} ${nl === 1 ? 'lesson' : 'lessons'}` : '');
   };
   const srow = el('div', 'searchrow');
   const search = el('input', 'search');
-  Object.assign(search, { type: 'search', placeholder: 'Search: a word, a topic, a lesson…', autocomplete: 'off' });
+  Object.assign(search, { type: 'search', placeholder: 'Search: be vs do, past simple, phrasal verbs, business…', autocomplete: 'off' });
   search.setAttribute('aria-label', 'Search the exercises');
   const count = el('span', 'count');
   search.oninput = () => { query = fold(search.value.trim()); render(); };
@@ -730,7 +853,7 @@ function startIndex() {
   };
   const levels = [...new Set(entries.map(([, e]) => e.level).filter(Boolean))].sort();
   const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t));
-  group('Level', levels, {}, (v) => (level = v));
+  group('Level', levels.concat(entries.some(([, e]) => busy(e)) ? ['business'] : []), { business: '💼 Business English' }, (v) => (level = v));
   group('Type', types, TYPES, (v) => (type = v));
   const packs = [...new Set(entries.map(([, e]) => e.pack).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   if (packs.length) {
