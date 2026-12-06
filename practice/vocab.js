@@ -1,0 +1,408 @@
+/* Vocabulary box for each topic pack (idea 5). Hidden at first: the student opens it with "Show words".
+   Each row: [word, short meaning, example, Czech]. No Czech from B2 up. Only words the pack's exercises use. */
+window.VOCAB = {
+  "Adjectives: opposites": [
+    ["cheap", "it doesn't cost much money", "This T-shirt is cheap.", "levný"],
+    ["empty", "with nothing inside", "The fridge is empty.", "prázdný"],
+    ["early", "before the usual time", "I get up early.", "brzy"],
+    ["dark blue", "a deep blue colour", "My coat is dark blue.", "tmavě modrý"],
+    ["light green", "a pale green colour", "The walls are light green.", "světle zelený"]],
+  "Food and drink": [
+    ["egg", "food from a chicken, white outside", "I have an egg for breakfast.", "vejce"],
+    ["rice", "small white grains you cook", "We eat rice with chicken.", "rýže"],
+    ["cheese", "yellow or white food made from milk", "Do you like cheese?", "sýr"],
+    ["sandwich", "two pieces of bread with food inside", "I take a sandwich to work.", "sendvič"]],
+  "Where Are My Keys?": [
+    ["key", "you open a door with it", "Where is my key?", "klíč"],
+    ["watch", "a small clock on your arm", "My watch is new.", "hodinky"],
+    ["box", "a container for things", "The pens are in a box.", "krabice"],
+    ["these", "the things here (more than one)", "These are my keys.", "tyto"]],
+  "Family Trees": [
+    ["husband", "the man you are married to", "Her husband is a doctor.", "manžel"],
+    ["wife", "the woman you are married to", "His wife is from Brno.", "manželka"],
+    ["daughter", "your female child", "They have one daughter.", "dcera"],
+    ["son", "your male child", "Their son is five.", "syn"],
+    ["Tom's", "belonging to Tom", "This is Tom's car.", "Tomův"]],
+  "Who Is Mr. Fox?": [
+    ["neighbour", "a person who lives next to you", "Mr. Fox is my new neighbour.", "soused"],
+    ["get up", "leave your bed in the morning", "He gets up at five.", "vstávat"],
+    ["witness", "a person who saw something", "The witness knows his routine.", "svědek"],
+    ["pay in cash", "pay with notes and coins", "He always pays in cash.", "platit hotově"]],
+  "Countries & Nationalities": [
+    ["Switzerland", "a country in the Alps", "Switzerland is famous for chocolate.", "Švýcarsko"],
+    ["Turkish", "from Turkey", "I love Turkish coffee.", "turecký"],
+    ["Polish", "from Poland", "My colleague is Polish.", "polský"],
+    ["Portuguese", "from Portugal", "Brazilians speak Portuguese.", "portugalský"],
+    ["the USA", "the United States of America", "She lives in the USA.", "USA"]],
+  "Describe the Job": [
+    ["firefighter", "a person who stops fires", "A firefighter is very brave.", "hasič"],
+    ["mechanic", "a person who repairs cars", "The mechanic fixed my car.", "automechanik"],
+    ["accountant", "a person who works with a company's money", "My sister is an accountant.", "účetní"],
+    ["shop assistant", "a person who helps you in a shop", "The shop assistant was nice.", "prodavač"],
+    ["work as", "have a job of", "I work as a nurse.", "pracovat jako"]],
+  "Body Parts & Injuries": [
+    ["bruise", "a blue mark on your skin after a hit", "I have a bruise on my leg.", "modřina"],
+    ["sprain", "hurt a joint by turning it badly", "I sprained my ankle.", "vymknout si"],
+    ["burn", "an injury from something hot", "I burnt my hand on the oven.", "spálenina, spálit se"],
+    ["fracture", "a broken bone", "It's a fracture, not a sprain.", "zlomenina"],
+    ["swollen", "bigger than normal after an injury", "My knee is swollen.", "oteklý"]],
+  "What Fuels You?": [
+    ["fuel", "what gives a machine or a body energy", "Petrol is fuel for a car.", "palivo"],
+    ["solar panel", "it makes electricity from the sun", "We have solar panels on the roof.", "solární panel"],
+    ["powered by", "it gets its energy from", "The train is powered by steam.", "poháněný"],
+    ["require", "need", "A marathon requires a lot of energy.", "vyžadovat"]],
+  "City vs Countryside": [
+    ["traffic", "a lot of cars on the road", "There is a lot of traffic in the city.", "doprava, provoz"],
+    ["nightlife", "bars, clubs and fun at night", "Prague has great nightlife.", "noční život"],
+    ["fresh air", "clean air outside", "I need some fresh air.", "čerstvý vzduch"],
+    ["peace and quiet", "calm, no noise", "I go to the village for peace and quiet.", "klid"],
+    ["farm", "land with animals and fields", "My grandad lives on a farm.", "farma, statek"]],
+  "Culture & Corrida": [
+    ["cruel", "it hurts people or animals on purpose", "Many people think it's cruel.", "krutý"],
+    ["tradition", "something people do for many years", "It is an old tradition.", "tradice"],
+    ["ban", "say officially that it is not allowed", "Some cities want to ban it.", "zakázat"],
+    ["outsider", "a person from another place or group", "As an outsider, I find it strange.", "člověk zvenčí"],
+    ["shocking", "very surprising in a bad way", "The pictures were shocking.", "šokující"]],
+  "Dispatch Desk": [
+    ["shipment", "things that travel together", "The shipment is late.", "zásilka"],
+    ["pallet", "a flat wooden thing for boxes", "Load the pallet onto the truck.", "paleta"],
+    ["invoice", "a paper that says how much to pay", "Is the invoice ready?", "faktura"],
+    ["delay", "when something is late", "Sorry for the delay.", "zpoždění"],
+    ["load", "put things into a truck", "We are loading the truck.", "nakládat"]],
+  "Kin-Ball: Rules of the Game": [
+    ["allowed", "you can do it, it's OK", "You are allowed to use your hands.", "povolený"],
+    ["must", "it's a rule, you have to", "You must call the colour.", "muset"],
+    ["don't have to", "it's not necessary", "You don't have to be tall.", "nemuset"],
+    ["team", "a group of players", "There are three teams.", "tým"]],
+  "Are the Apps to Blame? (Lawsuit)": [
+    ["addicted", "unable to stop doing something", "She was addicted to social media."],
+    ["sue", "take someone to court for money", "She sued Meta and Google."],
+    ["jury", "the people who decide in court", "The jury listened for weeks."],
+    ["liable", "responsible by law", "The companies were found liable."],
+    ["infinite scroll", "a feed that never ends", "Infinite scroll keeps you on the app."]],
+  "The Fear Ladder": [
+    ["frightening", "it makes you afraid", "The film was frightening.", "děsivý"],
+    ["terrified", "very, very afraid", "I was terrified of the dark.", "vyděšený"],
+    ["scary", "a little frightening", "It's a scary story.", "strašidelný"],
+    ["unlucky", "bringing bad luck", "Is 13 an unlucky number?", "nešťastný (smůla)"],
+    ["superstition", "a belief in luck and magic", "A black cat is a superstition.", "pověra"]],
+  "Art Crime Files (True Crime)": [
+    ["evidence", "facts that show something is true", "There was no evidence."],
+    ["witness", "a person who saw what happened", "The witness saw a van."],
+    ["forgery", "a fake copy made to trick people", "The Vermeer was a forgery."],
+    ["must have", "I'm sure it happened", "He must have known."]],
+  "Names & Spelling": [
+    ["spell", "say the letters of a word", "Can you spell your name?", "hláskovat"],
+    ["surname", "your family name", "My surname is Novák.", "příjmení"],
+    ["double", "two of the same letter", "It's double L.", "dvojité"],
+    ["dot", "the . in an e-mail address", "jana dot novak at gmail dot com", "tečka"]],
+  "Agreeing and disagreeing": [
+    ["I see your point, but…", "I understand, but I think differently", "I see your point, but it's expensive.", "chápu, ale…"],
+    ["I'm not convinced.", "I don't really believe it", "I'm not convinced. Why?", "nejsem přesvědčený"],
+    ["That's true.", "you are right", "That's true. It is cheaper.", "to je pravda"],
+    ["as far as I know", "I think so, but I'm not 100% sure", "As far as I know, it's free.", "pokud vím"]],
+  "Homophones and rhymes": [
+    ["homophone", "a word that sounds the same as another", "'Right' and 'write' are homophones.", "homofon"],
+    ["their", "belonging to them", "That's their house.", "jejich"],
+    ["peace", "a time with no war", "We want peace.", "mír"],
+    ["rhyme", "end with the same sound", "'Night' rhymes with 'kite'.", "rýmovat se"]],
+  "Rooms, things and furniture": [
+    ["wardrobe", "a tall cupboard for clothes", "My clothes are in the wardrobe.", "skříň"],
+    ["dishwasher", "a machine that washes plates", "Put the cups in the dishwasher.", "myčka"],
+    ["kettle", "you boil water in it", "Turn on the kettle.", "rychlovarná konvice"],
+    ["pillow", "a soft thing for your head in bed", "I need a new pillow.", "polštář"],
+    ["vacuum cleaner", "a machine that cleans the floor", "Where is the vacuum cleaner?", "vysavač"]],
+  "Wedding": [
+    ["bride", "the woman who is getting married", "The bride wore a white dress.", "nevěsta"],
+    ["groom", "the man who is getting married", "The groom was nervous.", "ženich"],
+    ["vows", "the promises at a wedding", "They wrote their own vows.", "svatební slib"],
+    ["reception", "the party after the wedding", "The reception was in a castle.", "svatební hostina"],
+    ["honeymoon", "a holiday after the wedding", "They went to Bali on honeymoon.", "líbánky"]],
+  "Telling the time": [
+    ["quarter past", "15 minutes after the hour", "It's quarter past six.", "čtvrt na"],
+    ["half past", "30 minutes after the hour", "It's half past six.", "půl"],
+    ["noon", "12 o'clock in the day", "We have lunch at noon.", "poledne"],
+    ["midnight", "12 o'clock at night", "I go to bed at midnight.", "půlnoc"],
+    ["dawn", "when the sun comes up", "The birds sing at dawn.", "svítání"]],
+  "Shopping": [
+    ["receipt", "the paper that shows what you paid", "Keep the receipt.", "účtenka"],
+    ["changing room", "where you try on clothes", "The changing room is over there.", "zkušební kabinka"],
+    ["bargain", "something cheap and good", "It was a real bargain.", "výhodná koupě"],
+    ["refund", "money you get back", "Can I have a refund?", "vrácení peněz"],
+    ["trolley", "a big basket on wheels", "Take a trolley.", "nákupní vozík"]],
+  "Everyday phrasal verbs": [
+    ["put on", "start wearing clothes", "Put on your coat.", "obléct si"],
+    ["take off", "stop wearing clothes", "Take off your shoes.", "sundat si"],
+    ["turn off", "stop a machine or light", "Turn off the TV.", "vypnout"],
+    ["get on", "go into a bus or train", "Get on the bus here.", "nastoupit"],
+    ["look for", "try to find", "I'm looking for my phone.", "hledat"]],
+  "Giving feedback": [
+    ["I noticed that…", "I saw that…", "I noticed that you spoke slowly.", "všiml jsem si, že…"],
+    ["strength", "something you do very well", "Your strength is clear slides.", "silná stránka"],
+    ["That said, …", "but, on the other hand", "That said, it was a bit long.", "na druhou stranu"],
+    ["I'd suggest…", "a polite way to give advice", "I'd suggest fewer slides.", "navrhoval bych…"]],
+  "Describing a home": [
+    ["spacious", "with a lot of space", "The living room is spacious."],
+    ["cramped", "too small for the people in it", "The kitchen is a bit cramped."],
+    ["damp", "a little wet in a bad way", "The bathroom is damp."],
+    ["run-down", "old and in bad condition", "It's a run-down building."],
+    ["renovated", "repaired and made new", "The flat was renovated last year."]],
+  "The UK and British English": [
+    ["biscuit", "British for cookie", "Would you like a biscuit with your tea?", "sušenka"],
+    ["lift", "British for elevator", "Take the lift to the fifth floor.", "výtah"],
+    ["flat", "British for apartment", "I live in a small flat.", "byt"],
+    ["chemist's", "British for drugstore", "Get some tablets at the chemist's.", "lékárna, drogerie"],
+    ["holiday", "British for vacation", "We're on holiday in Spain.", "dovolená"]],
+  "Hotel stay": [
+    ["reservation", "a room you booked", "I have a reservation for two nights.", "rezervace"],
+    ["reception desk", "where you check in", "Ask at the reception desk.", "recepce"],
+    ["complaint", "when you say something is wrong", "I'd like to make a complaint.", "stížnost"],
+    ["wake-up call", "the hotel phones to wake you", "Can I have a wake-up call at six?", "buzení telefonem"],
+    ["view", "what you can see from a window", "The room has a sea view.", "výhled"]],
+  "Polite English: dinner with the boss": [
+    ["I'd like…", "a polite 'I want'", "I'd like the fish, please.", "rád bych…"],
+    ["May I…?", "a very polite 'Can I'", "May I sit here?", "smím…?"],
+    ["I'm afraid…", "a polite way to say bad news", "I'm afraid I can't stay long.", "obávám se, že…"],
+    ["split the bill", "everyone pays part", "Shall we split the bill?", "rozdělit si účet"]],
+  "Introducing yourself": [
+    ["come from", "be from a place", "I come from Ostrava.", "pocházet z"],
+    ["work as", "have a job of", "I work as a teacher.", "pracovat jako"],
+    ["study", "learn at school or university", "I study law.", "studovat"],
+    ["Nice to meet you.", "what you say to a new person", "Hi, I'm Jana. Nice to meet you.", "Rád tě poznávám."]],
+  "A trip to Budapest": [
+    ["book", "reserve a room or ticket", "We booked a hostel.", "rezervovat"],
+    ["realise", "suddenly understand", "We realised the train was late.", "uvědomit si"],
+    ["thermal bath", "a pool with warm water from the ground", "Budapest is famous for its thermal baths.", "termální lázně"],
+    ["How about…?", "a way to suggest", "How about going by train?", "co třeba…?"]],
+  "Prom and graduation": [
+    ["gown", "a long formal dress", "She wore a blue gown.", "společenské šaty"],
+    ["corsage", "small flowers worn on the wrist", "He gave her a corsage.", "korsáž (květina na zápěstí)"],
+    ["after-party", "a party after the main party", "The after-party ended at four.", "afterparty"],
+    ["graduation", "the day you finish school", "My graduation is in June.", "promoce, maturita"]],
+  "Daily routine": [
+    ["wake up", "stop sleeping", "I wake up at seven.", "probudit se"],
+    ["get dressed", "put on your clothes", "I get dressed after breakfast.", "obléct se"],
+    ["brush my teeth", "clean my teeth", "I brush my teeth twice a day.", "čistit si zuby"],
+    ["have a shower", "wash under water", "I have a shower in the morning.", "osprchovat se"]],
+  "Weather": [
+    ["foggy", "with thick grey air, you can't see far", "It's foggy this morning.", "mlhavo"],
+    ["freezing", "very, very cold", "It's freezing outside!", "mrazivo"],
+    ["humid", "hot and wet air", "Bangkok is very humid.", "vlhko, dusno"],
+    ["forecast", "what the weather will be", "The forecast says rain.", "předpověď"],
+    ["lightning", "a flash of light in a storm", "I saw lightning.", "blesk"]],
+  "Clothes": [
+    ["sandals", "summer shoes, open at the top", "I wear sandals at the beach.", "sandály"],
+    ["gloves", "you wear them on your hands", "Take your gloves, it's cold.", "rukavice"],
+    ["scarf", "you wear it round your neck", "This scarf is warm.", "šála"],
+    ["boots", "shoes that cover the ankle", "I need new winter boots.", "boty, kozačky"]],
+  "Feelings and emotions": [
+    ["proud", "happy about what you did", "I'm proud of my son.", "hrdý"],
+    ["jealous", "unhappy because someone has what you want", "He's jealous of his brother.", "žárlivý, závistivý"],
+    ["relieved", "happy that a problem is over", "I was relieved when he called.", "ulevilo se mi"],
+    ["embarrassed", "you feel silly in front of others", "I was so embarrassed!", "trapně, v rozpacích"],
+    ["grateful", "thankful", "I'm grateful for your help.", "vděčný"]],
+  "Personality": [
+    ["stubborn", "never changes their mind", "My dad is very stubborn.", "tvrdohlavý"],
+    ["reliable", "you can trust them to do it", "She's a reliable colleague.", "spolehlivý"],
+    ["bossy", "always tells others what to do", "Don't be so bossy!", "panovačný"],
+    ["easy-going", "relaxed, not stressed", "My boss is easy-going.", "pohodový"],
+    ["outgoing", "friendly and likes meeting people", "She's very outgoing.", "společenský"]],
+  "Money and banking": [
+    ["borrow", "take money you must give back", "Can I borrow 100 crowns?", "půjčit si"],
+    ["lend", "give money that comes back", "Can you lend me 100 crowns?", "půjčit (někomu)"],
+    ["afford", "have enough money for", "We can't afford a new car.", "dovolit si"],
+    ["mortgage", "a loan to buy a home", "We pay the mortgage every month.", "hypotéka"],
+    ["owe", "need to pay back", "You owe me 200 crowns.", "dlužit"]],
+  "Technology and computers": [
+    ["charge", "put energy into a battery", "I need to charge my phone.", "nabít"],
+    ["download", "get a file from the internet", "Download the app.", "stáhnout"],
+    ["restart", "turn off and on again", "Restart the computer.", "restartovat"],
+    ["the server is down", "it is not working", "Sorry, the server is down.", "server nefunguje"]],
+  "Environment and nature": [
+    ["pollution", "dirt in the air, water or ground", "Cars cause pollution.", "znečištění"],
+    ["renewable energy", "energy from sun, wind or water", "We need more renewable energy.", "obnovitelná energie"],
+    ["endangered", "almost gone, very few left", "Pandas are endangered.", "ohrožený"],
+    ["drought", "a long time with no rain", "The drought killed the plants.", "sucho"],
+    ["flood", "too much water on the land", "The flood closed the roads.", "povodeň"]],
+  "Transport and travel": [
+    ["return", "a ticket there and back", "A return to Brno, please.", "zpáteční jízdenka"],
+    ["single", "a ticket for one way", "Just a single, please.", "jednosměrná jízdenka"],
+    ["platform", "where you get on the train", "The train leaves from platform 3.", "nástupiště"],
+    ["delayed", "late", "Our flight is delayed.", "zpožděný"],
+    ["miss", "be too late for", "I missed the bus.", "zmeškat"]],
+  "Sport and free time": [
+    ["go running", "run as a sport", "I go running on Sundays.", "chodit běhat"],
+    ["play chess", "a board game with a king", "My grandad plays chess.", "hrát šachy"],
+    ["do yoga", "slow exercise for body and mind", "She does yoga every morning.", "cvičit jógu"],
+    ["go skiing", "slide on snow", "We go skiing in February.", "jezdit lyžovat"]],
+  "Health: at the doctor's": [
+    ["appointment", "a time to see the doctor", "I have an appointment at ten.", "objednání (u lékaře)"],
+    ["prescription", "the doctor's paper for medicine", "Take the prescription to the pharmacy.", "recept"],
+    ["temperature", "a body heat that is too high", "I've got a temperature.", "teplota, horečka"],
+    ["cough", "air coming out of your throat noisily", "I've got a bad cough.", "kašel"]],
+  "Numbers and prices": [
+    ["thirteen / thirty", "13 / 30: listen for the stress", "thir-TEEN, THIR-ty", "třináct / třicet"],
+    ["third", "number 3 in order", "It's the third street.", "třetí"],
+    ["twelfth", "number 12 in order", "My birthday is on the twelfth.", "dvanáctý"],
+    ["How much is it?", "the question about price", "How much is this bag?", "Kolik to stojí?"]],
+  "Days, months and dates": [
+    ["Wednesday", "the day after Tuesday", "I have English on Wednesday.", "středa"],
+    ["Thursday", "the day before Friday", "See you on Thursday.", "čtvrtek"],
+    ["August", "the eighth month", "We go to the sea in August.", "srpen"],
+    ["the third of March", "how we say 3 March", "My birthday is on the third of March.", "třetího března"]],
+  "make or do?": [
+    ["make a mistake", "do something wrong", "Everyone makes mistakes.", "udělat chybu"],
+    ["make a phone call", "call someone", "I need to make a phone call.", "telefonovat"],
+    ["do homework", "work for school at home", "Did you do your homework?", "dělat úkoly"],
+    ["do the shopping", "buy food for the week", "I do the shopping on Saturday.", "nakupovat"]],
+  "In town: places and directions": [
+    ["post office", "where you buy stamps", "I need some stamps from the post office.", "pošta"],
+    ["chemist's", "where you buy medicine", "Is there a chemist's near here?", "lékárna"],
+    ["opposite", "on the other side, facing", "The bank is opposite the park.", "naproti"],
+    ["turning", "a road on the left or right", "Take the second turning on the left.", "odbočka"],
+    ["go straight on", "don't turn", "Go straight on for 200 metres.", "jít rovně"]],
+  "Czech false friends": [
+    ["currently", "now (not 'actually')", "I'm currently working from home.", "aktuálně"],
+    ["possibly", "maybe (not 'eventually')", "We could possibly meet on Friday.", "eventuálně"],
+    ["nice, likeable", "a good person (not 'sympathetic')", "Your brother is really nice.", "sympatický"],
+    ["prescription", "the doctor's paper (not 'recipe')", "I need a prescription.", "recept (od lékaře)"],
+    ["check", "look to see if it's right (not 'control')", "Can you check my e-mail?", "kontrolovat"]],
+  "Collocations: take, have, catch, miss": [
+    ["take a photo", "use a camera", "Can you take a photo of us?", "vyfotit"],
+    ["take your time", "don't hurry", "Take your time, no stress.", "nespěchej"],
+    ["catch a cold", "become ill with a cold", "I caught a cold.", "nachladit se"],
+    ["miss a chance", "not use an opportunity", "Don't miss this chance!", "promarnit šanci"]],
+  "Phrasal verbs for work and life (B2)": [
+    ["come up with", "think of an idea", "She came up with a great plan."],
+    ["put off", "move to a later time", "Don't put off the meeting again."],
+    ["turn down", "say no to an offer", "He turned down the job."],
+    ["run out of", "have no more", "We've run out of coffee."],
+    ["figure out", "understand after thinking", "I can't figure out this form."]],
+  "Everyday idioms (B2)": [
+    ["a piece of cake", "very easy", "The test was a piece of cake."],
+    ["break the ice", "start a conversation with new people", "A joke can break the ice."],
+    ["cost an arm and a leg", "be very expensive", "The new phone cost an arm and a leg."],
+    ["under the weather", "a little ill", "I'm feeling under the weather."],
+    ["once in a blue moon", "very rarely", "I eat fast food once in a blue moon."]],
+  "Prefixes: mis-, over-, under-, dis-": [
+    ["misunderstand", "understand wrongly", "Sorry, I misunderstood you."],
+    ["underpaid", "paid too little", "Nurses are often underpaid."],
+    ["oversleep", "sleep too long", "I overslept and missed the train."],
+    ["underestimate", "think something is smaller than it is", "Never underestimate the traffic."]],
+  "Formal or informal?": [
+    ["obtain", "formal for get", "Visitors must obtain a permit."],
+    ["commence", "formal for start", "The meeting will commence at nine."],
+    ["sufficient", "formal for enough", "There is sufficient evidence."],
+    ["subsequently", "formal for later", "He subsequently left the company."],
+    ["regarding", "formal for about", "I am writing regarding your order."]],
+  "Work and jobs (B1)": [
+    ["salary", "money you get for work every month", "The salary is good.", "plat"],
+    ["resign", "leave your job yourself", "She resigned last week.", "dát výpověď"],
+    ["be fired", "lose your job because the boss says so", "He was fired for being late.", "dostat padáka"],
+    ["overtime", "work after your normal hours", "I did ten hours of overtime.", "přesčas"],
+    ["commute", "travel to work every day", "My commute takes an hour.", "dojíždět"]],
+  "Relationships": [
+    ["get on well with", "have a good relationship", "I get on well with my sister.", "dobře vycházet s"],
+    ["fall out with", "stop being friends after an argument", "He fell out with his best friend.", "pohádat se s"],
+    ["break up", "end a relationship", "They broke up last year.", "rozejít se"],
+    ["make up", "be friends again after an argument", "They argued, then made up.", "usmířit se"],
+    ["get engaged", "agree to marry", "They got engaged in Paris.", "zasnoubit se"]],
+  "Describing people: appearance": [
+    ["curly", "hair with circles in it", "She has curly hair.", "kudrnatý"],
+    ["slim", "thin in a nice way", "He's tall and slim.", "štíhlý"],
+    ["freckles", "small brown dots on the skin", "She has freckles on her nose.", "pihy"],
+    ["beard", "hair on a man's chin", "My dad has a beard.", "plnovous"],
+    ["wrinkles", "lines on old skin", "My grandma has wrinkles.", "vrásky"]],
+  "Crime and the law (B2)": [
+    ["burglary", "breaking into a house to steal", "There was a burglary next door."],
+    ["shoplifting", "stealing from a shop", "He was caught shoplifting."],
+    ["fine", "money you pay as a punishment", "She got a fine for speeding."],
+    ["acquitted", "found not guilty", "The man was acquitted."],
+    ["community service", "unpaid work as a punishment", "He did 100 hours of community service."]],
+  "News and media (B2)": [
+    ["headline", "the title of a news story", "Did you see the headline?"],
+    ["biased", "unfair, showing one side", "That article is biased."],
+    ["clickbait", "a title made to get clicks", "It's just clickbait."],
+    ["go viral", "spread fast online", "The video went viral."],
+    ["tabloid", "a newspaper with gossip", "The tabloids love scandals."]],
+  "The environment (B2)": [
+    ["carbon footprint", "how much CO₂ your life makes", "Flying increases your carbon footprint."],
+    ["deforestation", "cutting down forests", "Deforestation is a huge problem."],
+    ["landfill", "a place where rubbish is buried", "Most plastic ends up in landfill."],
+    ["biodegradable", "it breaks down naturally", "These bags are biodegradable."]],
+  "Health and medicine (B2)": [
+    ["sprain", "hurt a joint by twisting it", "She sprained her wrist."],
+    ["infected", "with bacteria in it", "The cut got infected."],
+    ["allergic", "your body reacts badly to something", "I'm allergic to nuts."],
+    ["recover", "get better after an illness", "He recovered quickly."]],
+  "Idioms (C1)": [
+    ["bite the bullet", "do something hard you've been avoiding", "I bit the bullet and called him."],
+    ["a blessing in disguise", "something bad that turns out good", "Losing that job was a blessing in disguise."],
+    ["cut corners", "do it cheaply or badly to save time", "Don't cut corners on safety."],
+    ["the elephant in the room", "a big problem nobody mentions", "Money was the elephant in the room."]],
+  "Business English: e-mails": [
+    ["Please find attached…", "the file is with this e-mail", "Please find attached the report.", "v příloze zasílám…"],
+    ["Further to…", "after (a call or meeting)", "Further to our call, here are the prices.", "v návaznosti na…"],
+    ["I look forward to hearing from you.", "a polite ending: please reply", "I look forward to hearing from you.", "těším se na vaši odpověď"],
+    ["Kind regards", "a polite sign-off", "Kind regards, Jana", "s pozdravem"]],
+  "Business English: words and collocations": [
+    ["turnover", "all the money a company takes in", "Our turnover grew by 10%."],
+    ["stakeholder", "a person with an interest in a project", "We met all the stakeholders."],
+    ["bottleneck", "a point that slows everything down", "Approval is the bottleneck."],
+    ["outsource", "pay another company to do the work", "We outsource IT support."],
+    ["overheads", "regular business costs like rent", "Our overheads are too high."]],
+  "Christmas toast: say a few words": [
+    ["toast", "a short speech before people drink", "The boss gave a toast.", "přípitek"],
+    ["raise a glass", "lift your glass before you drink together", "Please raise your glasses.", "pozvednout sklenku"],
+    ["journey", "a long trip", "Thank you for the long journey.", "cesta"],
+    ["proud", "happy about what your team did", "I'm proud of our team.", "hrdý"]],
+  "B1 Preliminary: exam practice": [
+    ["purchase", "a formal word for buy", "You can purchase tickets online.", "zakoupit"],
+    ["reside", "a formal word for live", "He resides in London.", "pobývat, bydlet"],
+    ["at least", "not less than", "Write at least 100 words.", "alespoň"],
+    ["by mistake", "not on purpose", "I took your bag by mistake.", "omylem"]],
+  "C1 Speaking: Linking & Interaction": [
+    ["whereas", "but (comparing two things)", "City life is fast, whereas village life is slow."],
+    ["to some extent", "partly", "I agree to some extent."],
+    ["crucial", "extremely important", "Timing is crucial."],
+    ["reluctant", "not wanting to do something", "Older people are reluctant to change."]],
+  "Planet Earth, You Are a Crew": [
+    ["crew", "the people who work on a ship or plane", "The crew prepared the ship."],
+    ["mission", "an important trip with a goal", "The mission lasted six months."],
+    ["had already left", "it happened before another past event", "The ship had already left when we arrived."]],
+  "Vacation Series": [
+    ["get lost", "not know where you are", "We got lost in Rome.", "ztratit se"],
+    ["sightseeing", "visiting famous places", "We went sightseeing.", "prohlídka památek"],
+    ["luggage", "your bags when you travel", "My luggage didn't arrive.", "zavazadla"]],
+  "Travel situations": [
+    ["check in", "tell the hotel or airport you are here", "We checked in at noon.", "odbavit se, ubytovat se"],
+    ["boarding pass", "the paper to get on a plane", "Can I see your boarding pass?", "palubní lístek"],
+    ["gate", "where you get on the plane", "Go to gate 12.", "brána (na letišti)"]],
+  "Just a Minute": [
+    ["to be honest", "I'll tell you what I really think", "To be honest, I hate mornings.", "upřímně řečeno"],
+    ["explain", "say why or how", "Can you explain why?", "vysvětlit"],
+    ["hesitate", "stop because you are not sure", "Don't hesitate, keep talking!", "váhat"]],
+  "The Animal Clock": [
+    ["hunt", "chase and catch animals for food", "Owls hunt at night.", "lovit"],
+    ["lay eggs", "make eggs (birds)", "Hens lay eggs every day.", "snášet vejce"],
+    ["how often", "the question about frequency", "How often do you sleep?", "jak často"],
+    ["once a week", "one time every week", "I go swimming once a week.", "jednou týdně"]],
+  "The Overlooked Story of America": [
+    ["colony", "land ruled by another country", "There were thirteen colonies."],
+    ["slavery", "owning people as property", "The Civil War was fought mainly over slavery."],
+    ["used to", "something that was true in the past, not now", "People used to travel by horse."]],
+  "Linking words": [
+    ["although", "but (at the start of a sentence)", "Although it rained, we went out.", "ačkoli"],
+    ["however", "but (new sentence)", "It's cheap. However, it's slow.", "avšak"],
+    ["therefore", "so (formal)", "It's late. Therefore, we'll stop.", "proto"],
+    ["due to", "because of", "The train was late due to snow.", "kvůli"]],
+  "Word formation": [
+    ["suffix", "letters at the end of a word: -ness, -ful", "'-ful' is a suffix.", "přípona"],
+    ["prefix", "letters at the start of a word: un-, dis-", "'un-' is a prefix.", "předpona"],
+    ["noun / adjective", "a thing / a word that describes", "danger (noun) → dangerous (adjective)", "podstatné / přídavné jméno"]],
+  "Word formation: suffixes": [
+    ["awareness", "knowing about something", "We need more awareness of the problem."],
+    ["shortage", "not enough of something", "There is a shortage of teachers."],
+    ["refusal", "saying no", "His refusal surprised us."],
+    ["impractical", "not useful in real life", "White sofas are impractical."]]
+};

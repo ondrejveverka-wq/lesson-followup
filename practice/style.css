@@ -349,3 +349,17 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 @media (min-width:1300px){.wrap{max-width:1220px}}
 @media (min-width:1600px){.wrap{max-width:1440px}.list{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}}
 @media (min-width:1900px){.wrap{max-width:1640px}}
+/* worked example (idea 4) */
+.workex{background:rgba(31,42,68,.05);border:2px dashed rgba(31,42,68,.18);border-radius:18px;padding:12px 18px;margin:0 0 14px;color:#6b7284}
+.workhd{margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8a90a0}
+.worktx{margin:0;font-size:17px;line-height:1.5}
+.workans{color:#4d5568;background:rgba(31,42,68,.08);border-radius:6px;padding:0 6px}
+.workpic{display:block;max-height:90px;border-radius:10px;margin:0 0 8px;opacity:.8}
+/* vocabulary box (idea 5) */
+.vocabbox{margin:0 0 12px}
+.vbtn{font-size:14px;padding:6px 14px}
+.vtable{margin-top:10px;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:6px 16px}
+.vrow{display:grid;grid-template-columns:minmax(110px,1fr) 2fr 2fr 1.3fr;gap:4px 14px;padding:9px 0;border-bottom:1px solid rgba(31,42,68,.08);font-size:15px;align-items:baseline}
+.vrow:last-child{border-bottom:0}
+.vw{color:var(--ink)}.vm{color:#4d5568}.vx{color:#6b7284}.vc{color:#6b7284;font-size:14px}
+@media(max-width:700px){.vrow{grid-template-columns:1fr}.vrow>*{display:block}}

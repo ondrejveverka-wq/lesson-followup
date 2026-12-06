@@ -858,7 +858,7 @@ function confetti() {
 /* ---------- player page ---------- */
 function startPlayer() {
   const slug = new URLSearchParams(location.search).get('e');
-  const ex = window.EXERCISES && window.EXERCISES[slug];
+  let ex = window.EXERCISES && window.EXERCISES[slug];
   const root = $('#app');
   if (!ex) {
     root.append(el('h1', '', 'Exercise not found'));
@@ -985,7 +985,58 @@ function startPlayer() {
     },
   };
   const started = Date.now();
+  const vb = vocabBox(ex);
+  if (vb) root.insertBefore(vb, bar);
+  const exb = workedExample(ex);
+  if (exb) { root.insertBefore(exb.box, bar); ex = exb.ex; }
   RUNNERS[ex.type](ex, stage, helpers);
+}
+
+/* ---------- VOCABULARY BOX: hidden at first, opened with "Show words". No Czech from B2 up. ---------- */
+function vocabBox(ex) {
+  const rows = window.VOCAB && window.VOCAB[ex.pack];
+  if (!rows || !rows.length) return null;
+  const cz = !/^(B2|C1|C2)/.test(ex.level || '');
+  const wrap = el('div', 'vocabbox');
+  const btn = el('button', 'btn ghost vbtn', '📖 Show words');
+  btn.setAttribute('aria-expanded', 'false');
+  const tbl = el('div', 'vtable');
+  tbl.hidden = true;
+  rows.forEach((r) => {
+    const d = el('div', 'vrow');
+    d.append(el('b', 'vw', r[0]), el('span', 'vm', r[1]), el('i', 'vx', r[2]));
+    if (cz && r[3]) d.append(el('span', 'vc', '🇨🇿 ' + r[3]));
+    tbl.append(d);
+  });
+  btn.onclick = () => { tbl.hidden = !tbl.hidden; btn.textContent = tbl.hidden ? '📖 Show words' : '📖 Hide words'; btn.setAttribute('aria-expanded', String(!tbl.hidden)); };
+  wrap.append(btn, tbl);
+  return wrap;
+}
+
+/* ---------- WORKED EXAMPLE: the first item is shown done (greyed), so the student sees how it works ---------- */
+function workedExample(ex) {
+  if (!['quiz', 'gap', 'circle', 'write', 'order'].includes(ex.type) || ex.example === false || ex.shuffle === false) return null;
+  if (!ex.items || ex.items.length < 4) return null;
+  const it = ex.items[0];
+  const box = el('div', 'workex');
+  box.append(el('p', 'workhd', 'Example'));
+  if (it.img) box.append(Object.assign(el('img', 'workpic'), { src: picSrc(it.img), alt: '' }));
+  const p = el('p', 'worktx');
+  const put = (pre, ans, post) => { p.append(pre || ''); p.append(el('b', 'workans', ans)); p.append(post || ''); };
+  if (ex.type === 'quiz') {
+    const a = it.options[it.answer];
+    if (/_{2,}/.test(it.q)) { const [x, y] = it.q.split(/_{2,}/); put(x, a, y); } else { p.append(it.q + ' '); put('→ ', a, ''); }
+  } else if (ex.type === 'gap') {
+    const [x, y = ''] = it.text.split('___'); put(x, [].concat(it.answer)[0], y);
+  } else if (ex.type === 'circle') {
+    const m = it.text.match(/^([\s\S]*?)\{([^}]*)\}([\s\S]*)$/); if (!m) return null; put(m[1], m[2].split('|')[0], m[3]);
+  } else if (ex.type === 'write') {
+    p.append((it.sign ? it.sign + ' ' : '') + it.prompt + ' '); put('→ ', [].concat(it.answer)[0], '');
+  } else if (ex.type === 'order') {
+    const w = it.text.split(/\s+/); p.append(w.slice().reverse().join(' / ') + ' '); put('→ ', it.text, '');
+  }
+  box.append(p);
+  return { box, ex: Object.assign({}, ex, { items: ex.items.slice(1) }) };
 }
 
 /* ---------- index page ---------- */
