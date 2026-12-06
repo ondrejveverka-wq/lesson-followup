@@ -109,7 +109,7 @@ window.LESSONS["dispatch-desk-3"] = {
       ["face", "eyes, nose and mouth", "The box has a face.", "obličej"], ["pumpkin", "a big orange vegetable", "There is a pumpkin in the box.", "dýně"], ["candle", "it gives a small light", "There is a candle in it.", "svíčka"],
       ["move", "go from one place to another", "The face doesn't move.", "hýbat se"], ["laugh", "make a happy \"ha ha\" sound", "Petra laughs.", "smát se"], ["behind", "at the back of", "He is behind the forklift.", "za"],
       ["forklift", "a small machine that lifts pallets", "Marek is behind the forklift.", "vysokozdvižný vozík"]]),
-    { type: "listen", title: "Exercise 10 · Listen: The Box at Gate 3", instr: "It's Halloween at the Toyota warehouse. Listen. What is in the box? Then answer the questions below.", cz: "Poslouchej příběh. Co je v krabici?",
+    { type: "listen", title: "Exercise 10 · Listen: The Box at Gate 3", audio: "halloween.m4a", instr: "It's Halloween at the Toyota warehouse. Listen. What is in the box? Then answer the questions below.", cz: "Poslouchej příběh. Co je v krabici?",
       teacher: "First listening: only listen, no text. If it flops play it again and stop after each paragraph. No sound? Read the story aloud yourself, slowly, once.", text: STORY },
     W("Exercise 10 · Answer", "Medium", "Answer with a short answer: Yes, she does. / No, it isn't…", "Odpověz krátce.", [
       ["Does Petra like Halloween?", "No, she doesn't."], ["Is the warehouse quiet?", "Yes, it is."], ["Does Petra use Gate 1?", "No, she doesn't. She uses Gate 3."],
