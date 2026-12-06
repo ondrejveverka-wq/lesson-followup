@@ -241,6 +241,7 @@ function runCircle(ex, stage, h) {
     const opts = m[2].split('|'), right = opts[0];
     const card = el('div', 'card');
     doneBefore(card, st.before);
+    if (it.img) card.append(Object.assign(el('img', 'pic'), { src: picSrc(it.img), alt: '' }));
     const q = el('p', 'q circleq');
     const box = el('span', 'circbox');
     let done = false;
@@ -290,6 +291,7 @@ function runWrite(ex, stage, h) {
     const answers = [].concat(it.answer);
     const card = el('div', 'card');
     doneBefore(card, st.before);
+    if (it.img) card.append(Object.assign(el('img', 'pic'), { src: picSrc(it.img), alt: '' }));
     const cue = el('p', 'q cue');
     if (it.sign && SIGN[it.sign]) { const b = el('span', 'sign ' + SIGN[it.sign][2], SIGN[it.sign][0]); b.title = SIGN[it.sign][1]; cue.append(b, ' '); }
     cue.append(it.prompt);
@@ -753,6 +755,7 @@ function runOrder(ex, stage, h) {
     while (words.length > 1 && mixed.every((m, i) => m.i === i));
     const card = el('div', 'card');
     doneBefore(card, st.before);
+    if (it.img) card.append(Object.assign(el('img', 'pic'), { src: picSrc(it.img), alt: '' }));
     card.append(el('p', 'hint', it.hint ? `🇨🇿 ${it.hint}` : 'Put the words in the right order.'));
     const ans = el('div', 'slots answer');
     const pool = el('div', 'slots');
@@ -873,6 +876,7 @@ function startPlayer() {
   back.href = 'index.html';
   back.title = 'All exercises';
   const title = el('h1', 'title', ex.title);
+  if (ex.icon) title.prepend(Object.assign(el('img', 'hero-ic'), { src: picSrc(ex.icon), alt: '' }));
   const fs = el('button', 'btn ghost', '⛶');
   fs.title = 'Full screen';
   fs.onclick = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen());

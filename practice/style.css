@@ -363,3 +363,13 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .vrow:last-child{border-bottom:0}
 .vw{color:var(--ink)}.vm{color:#4d5568}.vx{color:#6b7284}.vc{color:#6b7284;font-size:14px}
 @media(max-width:700px){.vrow{grid-template-columns:1fr}.vrow>*{display:block}}
+
+/* exercise in the centre of the page */
+.is-play .card{text-align:center}
+.is-play .card .opts{max-width:780px;margin-left:auto;margin-right:auto}
+.is-play .card .opt{text-align:center}
+.is-play .card .writein{display:block;max-width:780px;margin-left:auto;margin-right:auto;text-align:center}
+.is-play .card .slots{justify-content:center}
+.is-play .workex{text-align:center}
+.is-play .workex .workpic{margin-left:auto;margin-right:auto}
+.hero-ic{width:.95em;height:.95em;vertical-align:-.12em;margin-right:.3em}
