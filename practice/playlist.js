@@ -1,0 +1,138 @@
+/* Goal playlists (idea 1). Teacher mode: type a goal, the page suggests exercises from easy to hard,
+   tick the ones you want and copy one link. Student mode (?p=id,id,…): the exercises in order, with ticks for the ones done. */
+(function () {
+  const EX = window.EXERCISES || {};
+  const $ = (s) => document.querySelector(s);
+  const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const LV = { A0: 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
+  const lvOf = (e) => { const m = String(e.level || '').match(/[ABC][0-2]/); return m ? LV[m[0]] : 3; };
+  const TYPE_STEP = { flip: 0, match: 0, memory: 0, wheel: 1, quiz: 1, circle: 1, sort: 2, gap: 2, order: 2, listen: 3, dialogue: 3, write: 3, speak: 4 };
+  const TYPE_NAME = { flip: 'Flip cards', match: 'Matching', memory: 'Memory', wheel: 'Spin the wheel', quiz: 'Multiple choice', circle: 'Choose the form', sort: 'Sorting', gap: 'Gap fill', order: 'Word order', listen: 'Listening', dialogue: 'Conversation', write: 'Write the sentence', speak: 'Speaking' };
+
+  /* goals teachers often have → packs that fit (checked against the pack names) */
+  const GOALS = [
+    [/\bno like|\bi no\b|\bhe no\b|\bshe no\b|negative|zápor|i not like|don'?t or doesn'?t|don'?t \/ doesn'?t/, ['be or do? I’m not / I don’t', 'Step by step: present simple I / you / we / they', 'Step by step: present simple he / she / it', 'Present simple: I work, she works', 'Short Answers', 'He / She / It', 'Who Is Mr. Fox?']],
+    [/\bhe go\b|\bshe go\b|he have|she have|third person|he \/ she|-s\b/, ['Step by step: present simple he / she / it', 'He / She / It', 'Present simple: I work, she works', 'Who Is Mr. Fox?', 'My Dog, Your Dog']],
+    [/rome|ital|paris|london|spain|trip|travel|holiday|vacation|airport|hotel|abroad|journey|fly|flight/, ['Travel situations', 'Hotel stay', 'Transport and travel', 'In town: places and directions', 'Food and drink', 'Numbers and prices', 'Vacation Series', 'A trip to Budapest', 'Travel and holidays (B1)', 'Polite English: dinner with the boss']],
+    [/restaurant|food|order|menu|eat|dinner/, ['Food and drink', 'Polite English: dinner with the boss', 'Numbers and prices', 'Much, many, some, any']],
+    [/shop|buy|price|money|bank/, ['Shopping', 'Numbers and prices', 'Money and banking', 'Much, many, some, any']],
+    [/interview|job|cv|career|work/, ['Introducing yourself', 'Describe the Job', 'Work and jobs (B1)', 'Personality', 'Present Perfect', 'Phrasal verbs for work and life (B2)']],
+    [/meeting|e-?mail|business|client|office|call|negotiat|logistic|dispatch/, ['Business English: e-mails', 'Business English: meetings and phone calls', 'Business English: words and collocations', 'Business English: negotiating', 'Giving feedback', 'Dispatch Desk', 'Formal or informal?']],
+    [/b1|pet|preliminary|cambridge|exam/, ['B1 Preliminary: exam practice', 'Linking words', 'Agreeing and disagreeing', 'Speaking for teens (B1)', 'Czech false friends', 'Typical Czech mistakes']],
+    [/c1|cae|advanced/, ['C1 Speaking: Linking & Interaction', 'Formal or informal?', 'Idioms (C1)', 'Inversion: Never have I…', 'Cleft sentences: What I need is…', 'Strong collocations (C1)']],
+    [/past|yesterday|last (week|year|weekend)|went|did|story/, ['Step by step: past simple', 'Step by step: was / were', 'Past simple: regular and irregular', 'Talking about the past', 'Past simple and past continuous', 'Vacation Series']],
+    [/ever|been|since|for\b|present perfect|already|yet/, ['Step by step: present perfect (Have you ever…?)', 'Present Perfect', 'Step by step: present perfect or past simple', 'just, already, yet']],
+    [/future|\bwill\b|be going to|going to +|future plans/, ['Step by step: be going to', 'Future: will and going to', 'Present tenses for the future', 'Plan a party']],
+    [/doctor|ill|sick|health|hurt|hospital/, ['Body Parts & Injuries', 'Health: at the doctor\'s', 'Health and medicine (B2)']],
+    [/small talk|conversation|speak|fluen|talk|shy/, ['Casual questions', 'Introducing yourself', 'Agreeing and disagreeing', 'Just a Minute', 'Speaking prompts', 'Passive to Active']],
+    [/christmas|toast|party|speech|celebrat|wedding/, ['Christmas toast: say a few words', 'Plan a party', 'Wedding', 'Prom and graduation']],
+    [/\ba\b.*\bthe\b|article|a \/ an|\ban\b/, ['a / an and plurals', 'Articles', 'Articles: a, the or nothing']],
+    [/preposition|\bin\b.*\bon\b|\bat\b/, ['in, on, at: time', 'Prepositions', 'Words + prepositions: good at, depend on']],
+    [/compar|better|bigger|than/, ['Step by step: comparatives and superlatives', 'Comparing Adjectives', 'Superlatives: the biggest, the best']],
+    [/linking|because|although|however/, ['Conjunctions: and, but, so, because', 'Linking words']],
+    [/family|brother|sister|his|her\b/, ['Family Trees', 'Possessives and pronouns', 'Possessive \'s and whose']],
+    [/clock|telling the time|\bdates?\b|days and months|\bnumbers?\b|prices?\b/, ['Telling the time', 'Days, months and dates', 'Numbers and prices']],
+    [/czech|typical mistake|false friend/, ['Typical Czech mistakes', 'Czech false friends', 'be or do? I’m not / I don’t']],
+    [/listen/, ['Listening: true stories']],
+  ];
+  const norm = (s) => String(s || '').toLowerCase().replace(/[’‘]/g, "'");
+  const STOP = new Set(['my', 'student', 'students', 'says', 'say', 'wants', 'want', 'to', 'the', 'a', 'an', 'is', 'and', 'or', 'for', 'of', 'in', 'on', 'she', 'he', 'they', 'i', 'we', 'needs', 'need', 'going', 'learn', 'practise', 'practice', 'better', 'with', 'about', 'english', 'help', 'like', 'no', 'not', 'doesn\'t', 'don\'t', 'can\'t', 'very', 'good', 'well', 'her', 'his', 'their', 'next', 'week', 'month']);
+
+  function suggest(goal, level) {
+    const g = norm(goal);
+    const packs = new Map();
+    GOALS.forEach(([re, ps]) => { if (re.test(g)) ps.forEach((p, i) => packs.set(p, Math.max(packs.get(p) || 0, 20 - i))); });
+    const words = g.split(/[^a-z0-9']+/).filter((w) => w.length > 2 && !STOP.has(w));
+    const out = [];
+    Object.entries(EX).forEach(([id, e]) => {
+      let s = packs.get(e.pack) || 0;
+      const hay = norm([e.title, e.pack, e.description, e.instructions, (e.tags || []).join(' ')].join(' '));
+      words.forEach((w) => { if (new RegExp('\\b' + w.replace(/[^a-z0-9']/g, '')).test(hay)) s += 4; });
+      if (!s) return;
+      const lv = lvOf(e);
+      if (level != null) { const d = lv - level; if (d > 1 || d < -1) return; s -= Math.abs(d) * 3; }
+      out.push({ id, e, s, lv, step: TYPE_STEP[e.type] != null ? TYPE_STEP[e.type] : 2 });
+    });
+    out.sort((a, b) => b.s - a.s);
+    const top = out.slice(0, 24);
+    top.sort((a, b) => a.lv - b.lv || a.step - b.step || b.s - a.s);
+    return top;
+  }
+
+  const base = location.href.split('?')[0];
+  const params = new URLSearchParams(location.search);
+  const listParam = params.get('p');
+
+  function teacher() {
+    $('#teacher').hidden = false;
+    const goal = $('#goal'), lvl = $('#lvl'), res = $('#results'), out = $('#out');
+    const run = () => {
+      const v = goal.value.trim();
+      res.innerHTML = ''; out.hidden = true;
+      if (!v) return;
+      const items = suggest(v, lvl.value === '' ? null : +lvl.value);
+      if (!items.length) { res.append(h('p', 'sub', 'Nothing fits yet. Try other words: a topic (hotel, meeting), a mistake ("I no like") or a grammar point (past simple).')); return; }
+      res.append(h('p', 'plhint', 'From easy to hard. The first six are ticked: change them as you like.'));
+      const ol = h('ol', 'pllist');
+      items.forEach((x, i) => {
+        const li = h('li', 'plitem');
+        const lab = h('label');
+        const cb = h('input'); cb.type = 'checkbox'; cb.value = x.id; cb.checked = i < 6;
+        const t = h('span', 'pltx');
+        t.append(h('b', '', x.e.title), h('small', '', `${x.e.level || ''} · ${TYPE_NAME[x.e.type] || x.e.type} · ${x.e.pack || ''}`));
+        const try_ = h('a', 'pltry', 'Try ↗'); try_.href = 'play.html?e=' + encodeURIComponent(x.id); try_.target = '_blank'; try_.rel = 'noopener';
+        lab.append(cb, t); li.append(lab, try_); ol.append(li);
+      });
+      res.append(ol);
+      const mk = h('button', 'btn go', '🔗 Make the link');
+      mk.onclick = () => {
+        const ids = [...ol.querySelectorAll('input:checked')].map((c) => c.value);
+        if (!ids.length) { mk.textContent = 'Tick at least one exercise'; setTimeout(() => (mk.textContent = '🔗 Make the link'), 1600); return; }
+        const url = base + '?p=' + ids.map(encodeURIComponent).join(',') + '&t=' + encodeURIComponent(v.slice(0, 80));
+        out.hidden = false;
+        $('#link').value = url;
+        $('#open').href = url;
+        out.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      };
+      res.append(mk);
+    };
+    $('#go').onclick = run;
+    goal.addEventListener('keydown', (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); run(); } });
+    lvl.onchange = () => { if (goal.value.trim()) run(); };
+    document.querySelectorAll('[data-goal]').forEach((b) => (b.onclick = () => { goal.value = b.dataset.goal; run(); }));
+    $('#copy').onclick = () => {
+      const l = $('#link'); l.select();
+      const ok = () => { $('#copy').textContent = '✓ Copied'; setTimeout(() => ($('#copy').textContent = 'Copy'), 1600); };
+      if (navigator.clipboard) navigator.clipboard.writeText(l.value).then(ok, () => { document.execCommand('copy'); ok(); }); else { document.execCommand('copy'); ok(); }
+    };
+  }
+
+  function student() {
+    const ids = listParam.split(',').map(decodeURIComponent).filter((id) => EX[id]);
+    $('#student').hidden = false;
+    const t = params.get('t');
+    $('#ptitle').textContent = t ? 'Your practice: ' + t : 'Your practice';
+    const key = 'lf-pl-' + ids.join(',');
+    let done = {};
+    try { done = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) {}
+    const ol = $('#steps');
+    const paint = () => {
+      ol.innerHTML = '';
+      ids.forEach((id, i) => {
+        const e = EX[id];
+        const li = h('li', 'plstep' + (done[id] ? ' done' : ''));
+        const a = h('a');
+        a.href = 'play.html?e=' + encodeURIComponent(id) + '&pl=' + encodeURIComponent(location.search.slice(1));
+        a.append(h('span', 'plno', done[id] ? '✓' : String(i + 1)), h('b', '', e.title), h('small', '', `${TYPE_NAME[e.type] || e.type} · ${e.level || ''}`));
+        a.onclick = () => { done[id] = 1; try { localStorage.setItem(key, JSON.stringify(done)); } catch (err) {} };
+        li.append(a); ol.append(li);
+      });
+      const n = ids.filter((id) => done[id]).length;
+      $('#pcount').textContent = `${n} of ${ids.length} done`;
+    };
+    paint();
+    window.addEventListener('pageshow', () => { try { done = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) {} paint(); });
+  }
+
+  if (listParam) student(); else teacher();
+})();

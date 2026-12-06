@@ -927,6 +927,18 @@ function startPlayer() {
       const all = el('a', 'btn ghost', 'All exercises');
       all.href = 'index.html';
       row.append(again, all);
+      const pl = new URLSearchParams(location.search).get('pl');
+      if (pl) {
+        const ids = (new URLSearchParams(pl).get('p') || '').split(',').map(decodeURIComponent);
+        const i = ids.indexOf(slug);
+        all.textContent = 'Back to the playlist'; all.href = 'playlist.html?' + pl;
+        if (i > -1 && i < ids.length - 1 && window.EXERCISES[ids[i + 1]]) {
+          const nx = el('a', 'btn go', 'Next in your playlist →');
+          nx.href = 'play.html?e=' + encodeURIComponent(ids[i + 1]) + '&pl=' + encodeURIComponent(pl);
+          nx.onclick = () => { try { const k = 'lf-pl-' + ids.join(','); const d = JSON.parse(localStorage.getItem(k) || '{}'); d[ids[i + 1]] = 1; localStorage.setItem(k, JSON.stringify(d)); } catch (e) {} };
+          row.append(nx);
+        }
+      }
       box.append(row);
       if (sc) {
         const mlist = () => (missed.length ? '\n\nMistakes:\n' + missed.slice(0, 60).map((m, i) => `${i + 1}. ${m}`).join('\n') + (missed.length > 60 ? `\n… and ${missed.length - 60} more` : '') : (sc.wrong && ex.type === 'memory' ? '\n\n(Memory game: wrong tries are not listed.)' : ''));

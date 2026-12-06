@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goal playlist | Practice | Lesson Follow-up</title>
+<meta name="theme-color" content="#FDEDE8">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon-practice.svg?v=5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=18">
+<style>
+.plbox{background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:20px 22px;margin:0 0 18px}
+.plrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.plrow input[type=text]{flex:1 1 320px;font:inherit;font-size:17px;padding:12px 16px;border-radius:14px;border:2px solid rgba(31,42,68,.15)}
+.plrow select{font:inherit;padding:10px 12px;border-radius:12px;border:2px solid rgba(31,42,68,.15);background:#fff}
+.plex{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.plex button{font:inherit;font-size:14px;border:0;border-radius:999px;padding:6px 12px;background:#FDEDE8;color:#8a3416;cursor:pointer}
+.plhint{color:#6b7284;margin:6px 0 10px}
+.pllist{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:8px}
+.plitem{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 1px 0 rgba(31,42,68,.08);border:1px solid rgba(31,42,68,.08)}
+.plitem label{display:flex;gap:10px;align-items:flex-start;flex:1;cursor:pointer}
+.plitem input{width:20px;height:20px;margin-top:2px;accent-color:#C8481A}
+.pltx b{display:block}.pltx small{color:#6b7284}
+.pltry{font-size:13px;color:#C8481A;font-weight:600;white-space:nowrap}
+#out .plrow input{font-size:14px}
+.plsteps{list-style:none;padding:0;margin:0;display:grid;gap:10px;max-width:720px}
+.plstep a{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:14px 18px;text-decoration:none;color:inherit;box-shadow:var(--shadow)}
+.plstep b{flex:1}.plstep small{color:#6b7284}
+.plno{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#C8481A;color:#fff;font-weight:700}
+.plstep.done .plno{background:#2f9e5b}.plstep.done b{color:#6b7284}
+</style>
+<link rel="stylesheet" href="../assets/modern-base.css?v=6"><link rel="stylesheet" href="../assets/modern.css?v=8"></head>
+<body data-sec="practice">
+<div class="topswitch" role="navigation" aria-label="Choose a section">
+<a class="ts-tool" href="../index.html"><b>Follow-up tool</b><span>Lesson e-mails that write themselves</span></a>
+<a class="ts-lessons" href="../lessons.html"><b>Lesson plans</b><span>Lessons for teachers</span></a>
+<a class="ts-practice" href="index.html" aria-current="page"><b>Practice</b><span>Interactive exercises for students</span></a></div>
+<div class="wrap">
+ <div id="teacher" hidden>
+  <p class="eyebrow">For teachers</p>
+  <h1>A playlist for <em>one goal.</em></h1>
+  <p class="sub">Type what your student needs. Tick the exercises you like. Send one link.</p>
+  <div class="plbox">
+   <div class="plrow">
+    <input type="text" id="goal" placeholder='e.g. my student says "I no like" · going to Rome · job interview' aria-label="The goal">
+    <select id="lvl" aria-label="Student level"><option value="">Any level</option><option value="1">A1</option><option value="2">A2</option><option value="3">B1</option><option value="4">B2</option><option value="5">C1</option></select>
+    <button class="btn go" id="go">Find exercises</button>
+   </div>
+   <div class="plex"><span class="plhint" style="margin:6px 4px 0 0">Try:</span>
+    <button data-goal='My student says "I no like"'>"I no like"</button>
+    <button data-goal="Going to Rome next month">Going to Rome</button>
+    <button data-goal="Job interview in English">Job interview</button>
+    <button data-goal="Meetings and e-mails at work">Meetings and e-mails</button>
+    <button data-goal="Past simple: what did you do yesterday">Past simple</button>
+    <button data-goal="B1 Preliminary exam">B1 exam</button></div>
+  </div>
+  <div id="results"></div>
+  <div class="plbox" id="out" hidden>
+   <p><b>Your link.</b> Send it to your student: the exercises open one after another, in this order.</p>
+   <div class="plrow"><input type="text" id="link" readonly aria-label="The link"><button class="btn" id="copy">Copy</button><a class="btn ghost" id="open" target="_blank" rel="noopener">Open ↗</a></div>
+  </div>
+ </div>
+ <div id="student" hidden>
+  <p class="eyebrow">Practice playlist</p>
+  <h1 id="ptitle">Your practice</h1>
+  <p class="sub">Do them in this order, from easy to hard. <b id="pcount"></b></p>
+  <ol class="plsteps" id="steps"></ol>
+ </div>
+</div>
+<script src="exercises.js"></script>
+<script src="exercises-packs.js"></script>
+<script src="exercises-packs2.js"></script>
+<script src="exercises-topics.js"></script>
+<script src="exercises-pictures.js"></script>
+<script src="exercises-pictures2.js"></script>
+<script src="exercises-notion.js?v=2"></script>
+<script src="exercises-notion2.js?v=2"></script>
+<script src="exercises-notion3.js?v=2"></script>
+<script src="exercises-notion4.js?v=2"></script>
+<script src="exercises-notion5.js?v=1"></script>
+<script src="exercises-notion6.js?v=1"></script>
+<script src="exercises-grammar.js?v=2"></script>
+<script src="exercises-vocab.js?v=2"></script>
+<script src="exercises-speaking.js?v=1"></script>
+<script src="exercises-core.js?v=1"></script>
+<script src="exercises-core2.js?v=1"></script>
+<script src="exercises-core3.js?v=1"></script>
+<script src="exercises-core4.js?v=1"></script>
+<script src="exercises-core5.js?v=1"></script>
+<script src="exercises-steps.js?v=1"></script>
+<script src="exercises-listening.js?v=1"></script>
+<script src="exercises-toast.js?v=1"></script>
+<script src="exercises-b1exam.js?v=2"></script>
+<script src="playlist.js?v=3"></script>
+</body>
+</html>
