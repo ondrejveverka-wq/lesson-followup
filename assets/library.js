@@ -655,8 +655,8 @@ var LIB=[
 },
 {
 "id": "dispatch-desk",
-"dig": "digital/lesson.html?l=dispatch-desk",
-"digl": "Digital: Volume 1",
+"dig": "digital/index.html",
+"digl": "Digital: all 8 volumes",
 "k": "bundle",
 "t": "Dispatch Desk: English for logistics",
 "m": "A1 · Business English · 8 volumes",
