@@ -21,6 +21,16 @@
   function start() {
   var L = window.LESSONS[slug];
   var root = document.getElementById("lesson");
+  /* boards: an exercise that says "look at the board" gets that board inside it (same part, taken from the board text block) */
+  L.parts.forEach(function (p) {
+    var src = p.blocks.filter(function (x) { return x.type === "text" && x.html && /board/i.test(x.title || ""); });
+    if (!src.length) return;
+    var html = src.map(function (x) { return x.html; }).join("");
+    p.blocks.forEach(function (x) {
+      if (src.indexOf(x) > -1 || x.board || x.type === "text") return;
+      if (/\bboards?\b/i.test((x.instr || "") + " " + (x.intro || ""))) x.board = html;
+    });
+  });
   var IMG = "lessons/" + slug + "/";
   function img(src) { return /^(https?:|\.\.\/|\/)/.test(src) ? src : IMG + src; }
 
@@ -793,6 +803,11 @@
     if (b.img) { var bi = el("img", "bimg" + (b.imgBig ? " big" : "")); bi.src = img(b.img); bi.alt = ""; bi.loading = "lazy"; sec.append(bi); }
     extras(sec, b);
     var restore = (R[b.type] || R.text)(b, sec, id, st);
+    if (b.board) {
+      var bx = el("details", "boardbox"); bx.open = true; bx.innerHTML = "<summary>📋 The board</summary><div class=\"prose\">" + b.board + "</div>";
+      var last = [].filter.call(sec.children, function (c) { return /(^| )(instr|ex)( |$)/.test(c.className); }).pop();
+      if (last) last.after(bx); else sec.children[0].after(bx);
+    }
     notes(sec, b, st);
     if (b.type !== "practice") reportLink(sec, b);
     if (!T) sec.append(shareOne(id));
