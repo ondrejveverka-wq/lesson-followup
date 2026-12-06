@@ -927,6 +927,23 @@ function startPlayer() {
       const all = el('a', 'btn ghost', 'All exercises');
       all.href = 'index.html';
       row.append(again, all);
+      /* "More like this": asks Ondřej (his inbox) to make a Volume 2 of this exercise */
+      {
+        const mk = 'lf-more-' + slug;
+        const more = el('button', 'btn ghost', '➕ More like this (Volume 2)');
+        const note = el('p', 'rule-en', '');
+        const thanks = () => { more.hidden = true; note.textContent = '✨ The team is working on Volume 2 of this exercise, just for you.'; };
+        let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
+        if (asked) thanks();
+        more.onclick = () => {
+          more.disabled = true; more.textContent = 'Asking…';
+          fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Volume 2 wanted: ${ex.title}`, from_name: 'Lesson Follow-up', name: 'A student', message: `A student liked this exercise and wants more.\nExercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}\nLink: ${location.href.split('#')[0]}\nDate: ${new Date().toLocaleString()}` }) })
+            .then((r) => r.json()).then((j) => { if (!j.success) throw 0; try { localStorage.setItem(mk, '1'); } catch (e) {} thanks(); })
+            .catch(() => { more.disabled = false; more.textContent = '➕ More like this (Volume 2)'; note.textContent = "It didn't send. Check your internet and try again."; });
+        };
+        row.append(more); box.append(note);
+      }
       const pl = new URLSearchParams(location.search).get('pl');
       if (pl) {
         const ids = (new URLSearchParams(pl).get('p') || '').split(',').map(decodeURIComponent);

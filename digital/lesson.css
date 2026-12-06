@@ -342,3 +342,5 @@ table.dgrid td.g-mine textarea{width:100%;border:1px solid var(--line);border-ra
 @media (max-width:560px){#lesson table{width:100%;max-width:100%;table-layout:fixed;font-size:13px}#lesson th,#lesson td{padding:6px 5px;overflow-wrap:anywhere;hyphens:auto}}
 
 .boardbox{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:6px 12px 2px;margin:8px 0 12px}.boardbox>.prose{max-height:42vh;overflow:auto}.boardbox summary{cursor:pointer;font-weight:700;font-size:14px;padding:4px 0}.boardbox .prose h4{margin:10px 0 2px;font-size:14px}
+
+.morerow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 0}
