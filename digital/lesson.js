@@ -788,12 +788,14 @@
   }
 
   /* "More like this": asks Ondřej (his inbox) to make a Volume 2 of this exercise */
+  function who() { try { return localStorage.getItem("lf-name") || "A student"; } catch (e) { return "A student"; } }
   function moreLike(sec, b, id) {
     var mk = "lf-more-" + slug + "-" + id, row = el("div", "morerow"), btn = button("➕ More like this (Volume 2)", "light", function () {
+      try { if (!localStorage.getItem("lf-name")) { var nm = (prompt("Your name? (so your teacher knows who wants Volume 2)") || "").trim(); if (nm) localStorage.setItem("lf-name", nm); } } catch (e) {}
       btn.disabled = true; btn.innerHTML = "Asking…";
       fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ access_key: "076182cf-8546-4cfe-be8f-e8f8f6f88a89", subject: "Volume 2 wanted: " + b.title + " (" + L.title + ")", from_name: "Lesson Follow-up", name: "A student",
-          message: "A student liked this exercise and wants more.\nLesson: " + L.title + "\nExercise: " + b.title + (b.level ? " (" + b.level + ")" : "") + "\nLink: " + location.origin + location.pathname + "?l=" + slug + "\nDate: " + new Date().toLocaleString() }) })
+        body: JSON.stringify({ access_key: "076182cf-8546-4cfe-be8f-e8f8f6f88a89", subject: "Volume 2 wanted: " + b.title + " (" + L.title + ")", from_name: "Lesson Follow-up", name: who(),
+          message: "A student liked this exercise and wants more.\nStudent: " + who() + "\nLesson: " + L.title + "\nExercise: " + b.title + (b.level ? " (" + b.level + ")" : "") + "\nLink: " + location.origin + location.pathname + "?l=" + slug + "\nDate: " + new Date().toLocaleString() }) })
         .then(function (r) { return r.json(); }).then(function (j) { if (!j.success) throw 0; try { localStorage.setItem(mk, "1"); } catch (e) {} thanks(); })
         .catch(function () { btn.disabled = false; btn.innerHTML = "➕ More like this (Volume 2)"; msg.textContent = "It didn't send. Check your internet and try again."; });
     }), msg = el("span", "small", "");

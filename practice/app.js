@@ -934,15 +934,21 @@ function startPlayer() {
       /* "More like this": asks Ondřej (his inbox) to make a Volume 2 of this exercise */
       {
         const mk = 'lf-more-' + slug;
+        const v2 = slug + '-2';
+        if (window.EXERCISES[v2] && !/-2$/.test(slug)) {
+          const go = el('a', 'btn go', '➕ More like this: Volume 2 →'); go.href = 'play.html?e=' + encodeURIComponent(v2); row.append(go);
+        }
         const more = el('button', 'btn ghost', '➕ More like this (Volume 2)');
+        if (window.EXERCISES[v2] && !/-2$/.test(slug)) more.hidden = true;
         const note = el('p', 'rule-en', '');
         const thanks = () => { more.hidden = true; note.textContent = '✨ The team is working on Volume 2 of this exercise, just for you.'; };
         let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
         if (asked) thanks();
         more.onclick = () => {
+          try { if (!localStorage.getItem('lf-name')) { const nm = (prompt('Your name? (so your teacher knows who wants Volume 2)') || '').trim(); if (nm) localStorage.setItem('lf-name', nm); } } catch (e) {}
           more.disabled = true; more.textContent = 'Asking…';
           fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-            body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Volume 2 wanted: ${ex.title}`, from_name: 'Lesson Follow-up', name: 'A student', message: `A student liked this exercise and wants more.\nExercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}\nLink: ${location.href.split('#')[0]}\nDate: ${new Date().toLocaleString()}` }) })
+            body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Volume 2 wanted: ${ex.title}`, from_name: 'Lesson Follow-up', name: (() => { try { return localStorage.getItem('lf-name') || 'A student'; } catch (e) { return 'A student'; } })(), message: `A student liked this exercise and wants more.\nStudent: ${(() => { try { return localStorage.getItem('lf-name') || '(no name given)'; } catch (e) { return '(no name given)'; } })()}\nExercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}\nLink: ${location.href.split('#')[0]}\nDate: ${new Date().toLocaleString()}` }) })
             .then((r) => r.json()).then((j) => { if (!j.success) throw 0; try { localStorage.setItem(mk, '1'); } catch (e) {} thanks(); })
             .catch(() => { more.disabled = false; more.textContent = '➕ More like this (Volume 2)'; note.textContent = "It didn't send. Check your internet and try again."; });
         };
