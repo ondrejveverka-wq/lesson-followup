@@ -3,7 +3,8 @@
 .dig{background:var(--page);color:var(--ink)}
 .wrapl{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
 .lhead{animation:rise .5s var(--pop) both}
-.back{display:inline-block;font:600 14px var(--bf);color:var(--accent);margin-bottom:14px}
+.back{display:inline-block;font:700 15px var(--bf);color:var(--accent);margin-bottom:14px;background:#fff;border:2px solid currentColor;border-radius:999px;padding:7px 16px;text-decoration:none}
+.back.backend{margin:18px 0 0}
 .lhead h1{font:700 clamp(30px,4.4vw,48px)/1.08 var(--hf);margin:2px 0 6px;letter-spacing:-.02em}
 .lhead .eyebrow{font:italic 400 19px var(--hf);color:var(--warm);margin:0}
 .lhead .sub{font:italic 20px var(--hf);margin:0 0 10px;color:var(--ink2)}
@@ -197,7 +198,7 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 
 /* lesson hero, in the colours of the lesson's own PDF */
 .lhead.lhero{background:var(--hero);color:var(--hero-ink);border-radius:20px;padding:26px 30px 24px;position:relative;overflow:hidden;box-shadow:0 8px 0 rgba(0,0,0,.08)}
-.lhead.lhero .back{color:var(--hero-ink);opacity:.85}
+.lhead.lhero .back{color:var(--hero-ink);background:rgba(255,255,255,.12);opacity:.95}
 .lhead.lhero h1{color:var(--hero-ink)}
 .lhead.lhero .eyebrow{color:var(--hero-eyebrow,var(--warm))}
 .lhead.lhero .sub,.lhead.lhero .summary{color:var(--hero-ink);opacity:.9}

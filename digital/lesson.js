@@ -853,7 +853,7 @@
 
   /* ---------- page ---------- */
   var top = el("header", "lhead" + (TH.hero ? " lhero" : "") + (TH.heroLight ? " hlight" : "") + (L.heroImg ? " hasimg" : ""));
-  top.innerHTML = '<a class="back" href="index.html">‹ Digital lessons</a>' +
+  top.innerHTML = '<a class="back" href="index.html">← All digital lessons</a>' +
     '<div class="lt"><img src="' + esc(img(L.cover)) + '" alt="" width="120" height="160"><div><p class="eyebrow">Digital lesson</p><h1>' + esc(L.title) + '</h1><p class="sub">' + esc(L.sub) + '</p><p class="meta"><span>' + esc(L.level) + "</span><span>" + esc(L.topic) + "</span><span>" + esc(L.minutes) + (/\d$/.test(L.minutes) ? " min" : "") + "</span></p></div></div>" +
     '<p class="summary">' + esc(L.summary) + "</p>";
   if (L.heroImg) { var hi0 = el("img", "heroimg"); hi0.src = img(L.heroImg); hi0.alt = ""; top.append(hi0); }
@@ -954,6 +954,7 @@
     location.reload();
   }));
   fin.append(keep);
+  var fb = el("a", "back backend", "← Back to all digital lessons"); fb.href = "index.html"; fin.append(fb);
   main.append(fin);
 
   /* Send straight to Ondřej's inbox (Web3Forms: no login, the key is public by design) */

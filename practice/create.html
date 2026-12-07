@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create an activity or a lesson | Practice | Lesson Follow-up</title>
+<meta name="theme-color" content="#FDEDE8">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon-practice.svg?v=5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=21">
+<style>
+.kind{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
+.kind label{flex:1 1 240px;cursor:pointer;background:#fff;border-radius:18px;padding:14px 18px;border:2px solid rgba(31,42,68,.12);box-shadow:0 2px 0 rgba(0,0,0,.04)}
+.kind input{position:absolute;opacity:0}
+.kind b{display:block;font:700 18px/1.25 Georgia,serif}
+.kind small{color:#6b7284}
+.kind label:has(input:checked){border-color:#C8481A;background:#FFF7F3}
+.cbox{background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:22px;max-width:760px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:14px}
+.cbox label.f{display:block;font-weight:600;margin:0 0 6px}
+.cbox label.f small{font-weight:400;color:#6b7284}
+.cbox input[type=text],.cbox input[type=email],.cbox input[type=number],.cbox select,.cbox textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:11px 14px;border-radius:14px;border:2px solid rgba(31,42,68,.15);background:#fff}
+.cbox textarea{min-height:120px;resize:vertical}
+.cbox .full{margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.chips button{font:inherit;font-size:13px;border:0;border-radius:999px;padding:6px 12px;background:#FDEDE8;color:#8a3416;cursor:pointer}
+.cnote{color:#6b7284;font-size:14px;margin:10px 0 0}
+.cdone{background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:26px;max-width:760px;text-align:center}
+.cdone h2{font:700 26px/1.2 Georgia,serif;margin:0 0 8px}
+.cerr{color:#b3261e;font-weight:600}
+.hp{position:absolute;left:-9999px}
+</style>
+<link rel="stylesheet" href="../assets/modern-base.css?v=6"><link rel="stylesheet" href="../assets/modern.css?v=8"></head>
+<body data-sec="practice">
+<div class="topswitch" role="navigation" aria-label="Choose a section">
+<a class="ts-tool" href="../index.html"><b>Follow-up tool</b><span>Lesson e-mails that write themselves</span></a>
+<a class="ts-lessons" href="../lessons.html"><b>Lesson plans</b><span>Lessons for teachers</span></a>
+<a class="ts-practice" href="index.html" aria-current="page"><b>Practice</b><span>Interactive exercises for students</span></a></div>
+<div class="wrap">
+ <p><a class="btn ghost backbtn" href="index.html">← Back to Practice</a></p>
+ <p class="eyebrow">Made for you</p>
+ <h1 id="h">Create an <em>activity.</em></h1>
+ <p class="sub">Tell us the problem. We make the exercise for you and send you the link.</p>
+
+ <form id="f" novalidate>
+  <div class="kind" role="radiogroup" aria-label="What do you want?">
+   <label><input type="radio" name="kind" value="activity" checked><b>✨ An activity</b><small>One exercise for one problem. About 10–15 minutes.</small></label>
+   <label><input type="radio" name="kind" value="lesson"><b>📚 A whole lesson</b><small>A full lesson: exercises, a rule, speaking. 45–60 minutes.</small></label>
+  </div>
+  <div class="cbox">
+   <div class="full">
+    <label class="f" for="problem">What is the problem? <small>(the most important part)</small></label>
+    <textarea id="problem" required placeholder='e.g. My student says "I be here" and never uses "am".'></textarea>
+    <div class="chips" aria-label="Examples">
+     <button type="button" data-p='My student says "I be here" and never uses "am".'>"I be here"</button>
+     <button type="button" data-p='My student forgets "does" in questions: "Where she works?"'>No "does" in questions</button>
+     <button type="button" data-p="My student mixes up past simple and present perfect.">Past simple vs present perfect</button>
+     <button type="button" data-p="My student is going to Rome and needs English for the trip.">A trip abroad</button>
+    </div>
+   </div>
+   <div class="cgrid">
+    <div><label class="f" for="level">Level</label>
+     <select id="level"><option value="">Not sure</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></div>
+    <div><label class="f" for="students">Number of students</label>
+     <select id="students"><option>1</option><option>2</option><option>3–5</option><option>6–12</option><option>More than 12</option></select></div>
+    <div><label class="f" for="topic">Topic <small>(optional)</small></label>
+     <input type="text" id="topic" placeholder="e.g. logistics, travel, football"></div>
+    <div><label class="f" for="length">Exercises</label>
+     <select id="length"><option>Fewer, longer exercises</option><option>More, shorter exercises</option><option>No preference</option></select></div>
+   </div>
+   <div class="full">
+    <label class="f" for="notes">Anything else? <small>(optional)</small></label>
+    <textarea id="notes" style="min-height:70px" placeholder="e.g. Lots of speaking, please. Czech explanations. For homework."></textarea>
+   </div>
+   <div class="cgrid">
+    <div><label class="f" for="name">Your name <small>(optional)</small></label><input type="text" id="name" autocomplete="name"></div>
+    <div><label class="f" for="email">Your e-mail <small>(so we can send you the link)</small></label><input type="email" id="email" autocomplete="email" placeholder="you@example.com"></div>
+   </div>
+   <input type="text" class="hp" id="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <button class="btn go" id="send" type="submit">Send my request</button>
+   <p class="cnote">Your request goes to Ondřej, the teacher behind this site. Nothing else is saved. We only use your e-mail to send you the link.</p>
+   <p class="cerr" id="err" hidden></p>
+  </div>
+ </form>
+
+ <div class="cdone" id="done" hidden>
+  <h2>✨ Thank you!</h2>
+  <p id="donetx">The team is working on it, just for you.</p>
+  <p><a class="btn ghost backbtn" href="index.html">← Back to Practice</a></p>
+ </div>
+</div>
+<script>
+(function () {
+  var $ = function (s) { return document.querySelector(s); };
+  var q = new URLSearchParams(location.search);
+  function kind() { return document.querySelector('input[name=kind]:checked').value; }
+  function setHead() {
+    var k = kind();
+    $('#h').innerHTML = k === 'lesson' ? 'Create a <em>lesson.</em>' : 'Create an <em>activity.</em>';
+    $('#send').textContent = k === 'lesson' ? 'Send my lesson request' : 'Send my activity request';
+    document.title = (k === 'lesson' ? 'Create a lesson' : 'Create an activity') + ' | Practice | Lesson Follow-up';
+  }
+  if (q.get('kind') === 'lesson') document.querySelector('input[value=lesson]').checked = true;
+  document.querySelectorAll('input[name=kind]').forEach(function (r) { r.onchange = function () { setHead(); history.replaceState(null, '', '?kind=' + kind()); }; });
+  setHead();
+  try { var nm = localStorage.getItem('lf-name'); if (nm) $('#name').value = nm; } catch (e) {}
+  document.querySelectorAll('.chips button').forEach(function (b) { b.onclick = function () { $('#problem').value = b.dataset.p; $('#problem').focus(); }; });
+
+  $('#f').onsubmit = function (e) {
+    e.preventDefault();
+    var err = $('#err'); err.hidden = true;
+    var problem = $('#problem').value.trim();
+    var email = $('#email').value.trim();
+    if (problem.length < 8) { err.textContent = 'Please describe the problem in a sentence or two.'; err.hidden = false; $('#problem').focus(); return; }
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'That e-mail looks wrong. Check it, or leave it empty.'; err.hidden = false; $('#email').focus(); return; }
+    if ($('#botcheck').value) return;
+    var k = kind(), lvl = $('#level').value || 'level not sure', topic = $('#topic').value.trim(), name = $('#name').value.trim();
+    try { if (name) localStorage.setItem('lf-name', name); } catch (e2) {}
+    var what = k === 'lesson' ? 'lesson' : 'activity';
+    var msg = 'New request: create a ' + what.toUpperCase() + '\n\n' +
+      'Problem: ' + problem + '\n' +
+      'Level: ' + lvl + '\n' +
+      'Students: ' + $('#students').value + '\n' +
+      'Topic: ' + (topic || '-') + '\n' +
+      'Exercises: ' + $('#length').value + '\n' +
+      'Notes: ' + ($('#notes').value.trim() || '-') + '\n' +
+      'Name: ' + (name || '-') + '\n' +
+      'E-mail: ' + (email || '- (no e-mail given)') + '\n' +
+      'Date: ' + new Date().toLocaleString() + '\n\n' +
+      'To build it: give this e-mail to Claude Code with the practice-exercises skill (activity) or the pdf-to-digital-lesson skill (lesson).';
+    var btn = $('#send'); btn.disabled = true; btn.textContent = 'Sending…';
+    var body = { access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89',
+      subject: 'Create ' + (k === 'lesson' ? 'a lesson' : 'an activity') + ': ' + (topic || problem.slice(0, 50)) + ' (' + lvl + ')',
+      from_name: 'Lesson Follow-up', name: name || 'Someone on Practice', message: msg };
+    if (email) body.replyto = email;
+    fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (!j.success) throw 0;
+        $('#f').hidden = true; $('#done').hidden = false;
+        $('#donetx').textContent = 'The team is working on your ' + what + ', just for you.' + (email ? ' We will send the link to ' + email + '.' : ' Ask your teacher for the link.');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      })
+      .catch(function () { btn.disabled = false; setHead(); err.textContent = "It didn't send. Check your internet and try again."; err.hidden = false; });
+  };
+})();
+</script>
+</body>
+</html>

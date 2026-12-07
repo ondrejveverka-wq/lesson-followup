@@ -374,3 +374,6 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .is-play .workex .workpic{margin-left:auto;margin-right:auto}
 .hero-ic{width:.95em;height:.95em;vertical-align:-.12em;margin-right:.3em}
 .iconstrip{display:flex;justify-content:center;gap:clamp(10px,2vw,22px);flex-wrap:wrap;margin:6px 0 16px}.iconstrip img{width:clamp(48px,7vw,76px);height:auto;background:#fff;border-radius:18px;padding:10px;box-shadow:var(--shadow)}
+
+.btn.backbtn{font-weight:700;color:#C8481A;border:2px solid rgba(200,72,26,.35);background:#fff}
+.btn.backbtn:hover{border-color:#C8481A}

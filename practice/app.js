@@ -872,9 +872,10 @@ function startPlayer() {
   }
   document.title = ex.title;
   const top = el('div', 'top');
-  const back = el('a', 'btn ghost', '←');
-  back.href = 'index.html';
-  back.title = 'All exercises';
+  const plq = new URLSearchParams(location.search).get('pl');
+  const back = el('a', 'btn ghost backbtn', plq ? '← Playlist' : '← All exercises');
+  back.href = plq ? 'playlist.html?' + plq : 'index.html';
+  back.title = plq ? 'Back to the playlist' : 'Back to all exercises';
   const title = el('h1', 'title', ex.title);
   if (ex.icon) title.prepend(Object.assign(el('img', 'hero-ic'), { src: picSrc(ex.icon), alt: '' }));
   const fs = el('button', 'btn ghost', '⛶');
@@ -928,7 +929,7 @@ function startPlayer() {
       const row = el('div', 'row');
       const again = el('button', 'btn go', '↺ Try again');
       again.onclick = () => location.reload();
-      const all = el('a', 'btn ghost', 'All exercises');
+      const all = el('a', 'btn ghost backbtn', '← Back to all exercises');
       all.href = 'index.html';
       row.append(again, all);
       /* "More like this": asks Ondřej (his inbox) to make a Volume 2 of this exercise */
@@ -958,7 +959,7 @@ function startPlayer() {
       if (pl) {
         const ids = (new URLSearchParams(pl).get('p') || '').split(',').map(decodeURIComponent);
         const i = ids.indexOf(slug);
-        all.textContent = 'Back to the playlist'; all.href = 'playlist.html?' + pl;
+        all.textContent = '← Back to the playlist'; all.href = 'playlist.html?' + pl;
         if (i > -1 && i < ids.length - 1 && window.EXERCISES[ids[i + 1]]) {
           const nx = el('a', 'btn go', 'Next in your playlist →');
           nx.href = 'play.html?e=' + encodeURIComponent(ids[i + 1]) + '&pl=' + encodeURIComponent(pl);
