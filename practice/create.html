@@ -110,6 +110,14 @@ window.LF_AI_URL = '';
   document.querySelectorAll('input[name=kind]').forEach(function (r) { r.onchange = function () { setHead(); history.replaceState(null, '', '?kind=' + kind()); }; });
   setHead();
   try { var nm = localStorage.getItem('lf-name'); if (nm) $('#name').value = nm; } catch (e) {}
+  /* a request whose e-mail failed last time: send it quietly now */
+  try {
+    var un = JSON.parse(localStorage.getItem('lf-unsent-request') || 'null');
+    if (un && un.msg) fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: 'Create ' + (un.k === 'lesson' ? 'a lesson' : 'an activity') + ': ' + (un.topic || un.subject) + ' (' + un.lvl + ') · AI draft made · sent late',
+        from_name: 'Lesson Follow-up', name: un.name || 'Someone on Practice', message: un.msg + '\n\nThe student already got this AI draft:\n' + JSON.stringify(un.ex, null, 1), replyto: un.email || undefined }) })
+      .then(function (r) { return r.json(); }).then(function (j) { if (j.success) localStorage.removeItem('lf-unsent-request'); }).catch(function () {});
+  } catch (e0) {}
   document.querySelectorAll('.chips button').forEach(function (b) { b.onclick = function () { $('#problem').value = b.dataset.p; $('#problem').focus(); }; });
 
   $('#f').onsubmit = function (e) {
@@ -155,10 +163,16 @@ window.LF_AI_URL = '';
         .then(function (j) { clearTimeout(t); return j && j.exercise ? j.exercise : null; })
         .catch(function () { clearTimeout(t); return null; });
     }
+    var mailLost = false;
     btn.textContent = 'Sending…';
     aiDraft().then(function (ex) {
       btn.textContent = 'Sending…';
-      return mail(ex).then(function () { return ex; }, function (e) { if (ex) return ex; throw e; });
+      var retry = function () { return new Promise(function (r) { setTimeout(r, 2500); }).then(function () { return mail(ex); }); };
+      return mail(ex).catch(retry).then(function () { return ex; }, function (e) {
+        if (!ex) throw e;
+        mailLost = true; try { localStorage.setItem('lf-unsent-request', JSON.stringify({ subject: problem.slice(0, 80), msg: msg, ex: ex, email: email, name: name, k: k, topic: topic, lvl: lvl })); } catch (e4) {}
+        return ex;
+      });
     }).then(function (ex) {
       $('#f').hidden = true; $('#done').hidden = false;
       var tail = email ? ' We will send the link to ' + email + '.' : ' Ask your teacher for the link.';
@@ -168,6 +182,12 @@ window.LF_AI_URL = '';
         $('#donetx').textContent = 'Your exercise is ready: a first draft, made by AI. Ondřej will also check it and make the final version.' + (email ? ' We will send the checked version to ' + email + '.' : '');
         var go = document.createElement('a'); go.className = 'btn go'; go.href = 'play.html?e=' + id; go.textContent = '▶ Start your exercise';
         var p = document.createElement('p'); p.append(go); $('#donetx').after(p);
+        if (mailLost) {
+          var w = document.createElement('p'); w.className = 'cerr'; w.textContent = "Your exercise works, but we couldn't tell Ondřej about it. ";
+          var rb = document.createElement('button'); rb.className = 'btn ghost'; rb.type = 'button'; rb.textContent = '📨 Try again';
+          rb.onclick = function () { rb.disabled = true; mail(ex).then(function () { try { localStorage.removeItem('lf-unsent-request'); } catch (e5) {} w.className = 'cnote'; w.textContent = '✓ Sent to Ondřej.'; }, function () { rb.disabled = false; }); };
+          w.append(rb); p.after(w);
+        }
       } else {
         $('#donetx').textContent = 'The team is working on your ' + what + ', just for you.' + tail;
       }

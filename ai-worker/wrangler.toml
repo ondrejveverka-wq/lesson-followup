@@ -3,12 +3,14 @@ main = "src/index.js"
 compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
 
-# Counts requests per day, so nobody can burn the budget.
-# Create it once with:  npx wrangler kv namespace create LIMITS
-# then paste the id it prints here.
-[[kv_namespaces]]
-binding = "LIMITS"
-id = "PASTE_THE_KV_ID_HERE"
+# The daily counter (one copy, handles requests one by one, so the limits really hold).
+[[durable_objects.bindings]]
+name = "LIMITER"
+class_name = "Limiter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Limiter"]
 
 [vars]
 ALLOWED_ORIGIN = "https://lessonfollowup.com"

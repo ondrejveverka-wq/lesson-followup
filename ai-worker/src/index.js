@@ -52,7 +52,7 @@ const json = (body, status, origin) =>
     headers: { "Content-Type": "application/json", "Access-Control-Allow-Origin": origin, "Access-Control-Allow-Methods": "POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type" },
   });
 
-const clip = (s, n) => String(s || "").replace(/[<>]/g, "").slice(0, n).trim();
+const clip = (s, n) => String(s || "").replace(/<[^>]*>/g, "").replace(/[<>]/g, "").slice(0, n).trim();
 
 export default {
   async fetch(request, env) {
@@ -67,16 +67,13 @@ export default {
     const problem = clip(body.problem, 600);
     if (problem.length < 8) return json({ error: "Describe the problem." }, 400, origin);
 
-    // Daily limits: all visitors together, and per visitor.
-    const day = new Date().toISOString().slice(0, 10);
+    // Daily limits: all visitors together, and per visitor. One Limiter object
+    // handles every request one at a time, so parallel requests can't slip past.
     const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-    const kAll = `all:${day}`, kIp = `ip:${day}:${ip}`;
-    const nAll = +(await env.LIMITS.get(kAll)) || 0;
-    const nIp = +(await env.LIMITS.get(kIp)) || 0;
-    if (nAll >= +env.DAILY_CAP || nIp >= +env.PER_VISITOR_CAP)
+    const lim = env.LIMITER.get(env.LIMITER.idFromName("global"));
+    const gate = await (await lim.fetch("https://limiter/take", { method: "POST", body: JSON.stringify({ ip, capAll: +env.DAILY_CAP || 30, capIp: +env.PER_VISITOR_CAP || 3 }) })).json();
+    if (!gate.ok)
       return json({ error: "limit", message: "Too many requests today. Your request still went to the teacher." }, 429, origin);
-    await env.LIMITS.put(kAll, String(nAll + 1), { expirationTtl: 172800 });
-    await env.LIMITS.put(kIp, String(nIp + 1), { expirationTtl: 172800 });
 
     const level = ["A1", "A2", "B1", "B2", "C1"].includes(body.level) ? body.level : "not sure (guess from the problem)";
     const userText = [
@@ -106,3 +103,19 @@ export default {
     }
   },
 };
+
+/* The daily counter. Cloudflare runs one copy of it and handles its requests one by one. */
+export class Limiter {
+  constructor(state) { this.store = state.storage; }
+  async fetch(request) {
+    const { ip, capAll, capIp } = await request.json();
+    const day = new Date().toISOString().slice(0, 10);
+    if ((await this.store.get("day")) !== day) { await this.store.deleteAll(); await this.store.put("day", day); }
+    const all = (await this.store.get("all")) || 0;
+    const mine = (await this.store.get("ip:" + ip)) || 0;
+    if (all >= capAll || mine >= capIp) return Response.json({ ok: false });
+    await this.store.put("all", all + 1);
+    await this.store.put("ip:" + ip, mine + 1);
+    return Response.json({ ok: true });
+  }
+}

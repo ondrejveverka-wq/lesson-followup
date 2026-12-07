@@ -1,6 +1,6 @@
 /* Turns Claude's answer into one Practice exercise (the window.EXERCISES format).
    Bad items are dropped; fewer than 5 good items = no exercise. */
-const clean = (s) => String(s == null ? "" : s).replace(/[<>]/g, "").trim();
+const clean = (s) => String(s == null ? "" : s).replace(/<[^>]*>/g, "").replace(/[<>]/g, "").replace(/\s+/g, " ").trim();
 
 export function toExercise(a) {
   if (!a || !Array.isArray(a.items)) return null;

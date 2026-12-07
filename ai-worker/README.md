@@ -18,7 +18,6 @@ It is OFF until you do the steps below (`window.LF_AI_URL = ''` in `practice/cre
    ```
    npm install
    npx wrangler login
-   npx wrangler kv namespace create LIMITS     # paste the id into wrangler.toml
    npx wrangler secret put ANTHROPIC_API_KEY   # paste the key when asked
    npx wrangler deploy                         # prints the address, e.g. https://lessonfollowup-ai.<you>.workers.dev
    ```

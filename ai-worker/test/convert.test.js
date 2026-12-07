@@ -10,5 +10,5 @@ const gap = toExercise({ ...base, type: "gap", items: [1,2,3,4,5].map((i) => it(
 assert.equal(gap.items[0].hint, undefined); assert.equal(gap.items[1].hint, "be");
 assert.equal(toExercise({ ...base, type: "gap", items: [it({ question: "x ___", answers: ["a"] })] }), null);
 const w = toExercise({ ...base, level: "B1", type: "write", items: [1,2,3,4,5].map((i) => it({ question: "I / here", sign: "?", answers: ["<b>Am I here?</b>"] })) });
-assert.equal(w.items[0].answer[0], "bAm I here?/b"); assert.equal(w.rule.cz, undefined);
+assert.equal(w.items[0].answer[0], "Am I here?"); assert.equal(w.rule.cz, undefined);
 console.log("convert tests OK");
