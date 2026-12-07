@@ -5,6 +5,8 @@
   "use strict";
   var EMAIL = "onrejveverka@gmail.com";
   var SEND_KEY = "076182cf-8546-4cfe-be8f-e8f8f6f88a89"; /* Web3Forms access key for Ondřej's inbox (public by design) */
+  /* Homework link from a follow-up e-mail (?s=<class code>, 7 Dec 2026): the student still decides to send; the name is optional and the code goes with the answers. */
+  var CLASS = (new URLSearchParams(location.search).get("s") || "").trim(); if (!/^[a-z0-9]{6}$/.test(CLASS)) CLASS = "";
   var params = new URLSearchParams(location.search);
   var slug = params.get("l") || "";
   if (!/^[a-z0-9-]+$/.test(slug)) { location.replace("index.html"); return; }
@@ -961,15 +963,15 @@
   function sendBox(only) {
     var w = el("div", "sendbox");
     w.append(el("h3", "", "📨 Send it to Ondřej"));
-    if (only) w.append(nameField("Your name"));
+    if (only) w.append(nameField(CLASS ? "Your name (optional)" : "Your name"));
     var msg = el("textarea", "sendmsg"); msg.rows = 2; msg.placeholder = "A message for Ondřej (optional)"; msg.setAttribute("aria-label", "Message");
     var out = el("p", "sendout", "");
     var go = button("📨 Send", "", function () {
-      if (!S.name || !S.name.trim()) { out.className = "sendout bad"; out.textContent = "Please write your name first."; var n = w.querySelector(".namef input") || document.querySelector(".namef input"); if (n) n.focus(); return; }
+      if (!CLASS && (!S.name || !S.name.trim())) { out.className = "sendout bad"; out.textContent = "Please write your name first."; var n = w.querySelector(".namef input") || document.querySelector(".namef input"); if (n) n.focus(); return; }
       var txt = resultText(only) + (msg.value.trim() ? "\n\nMessage:\n" + msg.value.trim() : "");
       go.disabled = true; out.className = "sendout"; out.textContent = "Sending…";
       fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ access_key: SEND_KEY, subject: "Answers: " + S.name.trim() + " · " + (only ? titles[only] + " · " : "") + L.title, from_name: "Lesson Follow-up", name: S.name.trim(), message: txt }) })
+        body: JSON.stringify({ access_key: SEND_KEY, subject: "Answers" + (CLASS ? " [" + CLASS + "]" : "") + ": " + ((S.name || "").trim() || "(no name)") + " · " + (only ? titles[only] + " · " : "") + L.title, from_name: "Lesson Follow-up", name: (S.name || "").trim() || "A student", message: txt }) })
         .then(function (r) { return r.json(); })
         .then(function (j) { if (!j.success) throw new Error(j.message || "error"); out.className = "sendout ok"; out.textContent = "✓ Sent. Ondřej has your answers. Thank you!"; go.textContent = "📨 Send again"; go.disabled = false; })
         .catch(function () {
@@ -1006,6 +1008,7 @@
     lines.push("");
     if (only) lines.splice(1, 0, "Exercise: " + titles[only] + " (one-exercise link)");
     lines.push("Lesson link: " + location.origin + location.pathname + "?l=" + slug + (only ? "&only=" + only : ""));
+    if (CLASS) lines.push("Code: " + CLASS);
     return lines.join("\n");
   }
   var rTimer;
