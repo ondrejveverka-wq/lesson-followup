@@ -906,6 +906,10 @@ function startPlayer() {
   root.append(bar, stage);
 
   const missed = [];
+  /* Homework link from a follow-up e-mail (?s=<class code>): the result goes to Ondřej by itself, once per attempt (7 Dec 2026). */
+  const sTok = ((new URLSearchParams(location.search).get('s')) || '').trim();
+  const autoCode = /^[a-z0-9]{6}$/.test(sTok) ? sTok : '';
+  let autoSent = false;
   const helpers = {
     miss: (t) => { missed.push(t); },
     progress: (n, total) => (fill.style.width = (total ? (n / total) * 100 : 0) + '%'),
@@ -975,6 +979,33 @@ function startPlayer() {
       box.append(row);
       if (sc) {
         const mlist = () => (missed.length ? '\n\nMistakes:\n' + missed.slice(0, 60).map((m, i) => `${i + 1}. ${m}`).join('\n') + (missed.length > 60 ? `\n… and ${missed.length - 60} more` : '') : (sc.wrong && ex.type === 'memory' ? '\n\n(Memory game: wrong tries are not listed.)' : ''));
+        const scoreText = (name) => [`Name: ${name || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`, `Code: ${autoCode}`].join('\n') + mlist();
+        const post = (subject, name, message) => fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject, from_name: 'Lesson Follow-up', name: name || 'A student', message }) }).then((r) => r.json()).then((j) => { if (!j.success) throw 0; });
+        if (autoCode) {
+          const subj = `Score [${autoCode}]: ${ex.title} ${sc.right}/${sc.total}`;
+          let failed = false;
+          let saved = ''; try { saved = localStorage.getItem('lf-name') || ''; } catch (e) {}
+          const am = el('div', 'send sendme');
+          am.append(el('p', 'sendhd', '📨 Your result goes to Ondřej.'));
+          const ao = el('p', 'senderr', '');
+          if (!autoSent) {
+            autoSent = true;
+            post(subj, saved, scoreText(saved)).then(() => { ao.textContent = '✓ Sent.'; }).catch(() => { failed = true; ab.textContent = '📨 Send again'; ao.textContent = "It didn't send. Check your internet and press Send again."; });
+          }
+          const an = el('input'); Object.assign(an, { type: 'text', placeholder: 'Your name (optional)', autocomplete: 'name' }); an.value = saved;
+          const ab = el('button', 'btn ghost', 'Add my name');
+          ab.onclick = () => {
+            const name = an.value.trim();
+            if (!name && !failed) { ao.textContent = 'Please write your name first.'; an.focus(); return; }
+            if (name) try { localStorage.setItem('lf-name', name); } catch (e) {}
+            ab.disabled = true; ao.textContent = 'Sending…';
+            post(subj, name, scoreText(name)).then(() => { failed = false; ab.disabled = false; ab.textContent = 'Add my name'; ao.textContent = name ? '✓ Sent with your name. Thank you!' : '✓ Sent.'; }).catch(() => { ab.disabled = false; ao.textContent = "It didn't send. Check your internet and try again."; });
+          };
+          const ar = el('div', 'row'); ar.append(ab);
+          am.append(an, ao, ar);
+          box.append(am);
+        } else {
         /* one click: straight to Ondřej's inbox (Web3Forms, no login; the key is public by design) */
         const me = el('div', 'send sendme');
         me.append(el('p', 'sendhd', '📨 Send your score to Ondřej'));
@@ -997,6 +1028,7 @@ function startPlayer() {
         const r1 = el('div', 'row'); r1.append(mb);
         me.append(mn, mm, mo, r1);
         box.append(me);
+        }
         const send = el('details', 'send');
         send.append(el('summary', '', '✉️ Send it to another teacher'));
         const nm = el('input'); Object.assign(nm, { type: 'text', placeholder: 'Your name', autocomplete: 'name' });
