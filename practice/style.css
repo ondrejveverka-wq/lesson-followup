@@ -377,3 +377,6 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 
 .btn.backbtn{font-weight:700;color:#C8481A;border:2px solid rgba(200,72,26,.35);background:#fff}
 .btn.backbtn:hover{border-color:#C8481A}
+/* Narrow screens: the title gets its own full row under the buttons, so it is never squeezed into a tall column */
+.top{row-gap:10px}.top .title{order:5;flex:1 1 100%}
+@media (max-width:480px){.top{gap:8px}.top .btn{font-size:14px;padding:8px 11px;min-height:0}.top .presbtn,.top .btn[title="Full screen"]{display:none}}
