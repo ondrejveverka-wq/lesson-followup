@@ -373,3 +373,4 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .is-play .workex{text-align:center}
 .is-play .workex .workpic{margin-left:auto;margin-right:auto}
 .hero-ic{width:.95em;height:.95em;vertical-align:-.12em;margin-right:.3em}
+.iconstrip{display:flex;justify-content:center;gap:clamp(10px,2vw,22px);flex-wrap:wrap;margin:6px 0 16px}.iconstrip img{width:clamp(48px,7vw,76px);height:auto;background:#fff;border-radius:18px;padding:10px;box-shadow:var(--shadow)}

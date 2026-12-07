@@ -1020,6 +1020,10 @@ function startPlayer() {
   const started = Date.now();
   const vb = vocabBox(ex);
   if (vb) root.insertBefore(vb, bar);
+  if (!(ex.items || []).some((i) => i.img)) {
+    const ics = (ex.icons && ex.icons.length ? ex.icons : [ex.icon]).filter(Boolean);
+    if (ics.length) { const strip = el('div', 'iconstrip'); ics.forEach((f) => strip.append(Object.assign(el('img'), { src: picSrc(f), alt: '' }))); root.insertBefore(strip, bar); }
+  }
   const exb = workedExample(ex);
   if (exb) { root.insertBefore(exb.box, bar); ex = exb.ex; }
   RUNNERS[ex.type](ex, stage, helpers);
