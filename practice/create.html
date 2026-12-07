@@ -92,9 +92,13 @@
  </div>
 </div>
 <script>
+/* Instant AI drafts: the address of the ai-worker server. Empty = off (requests only go by e-mail). */
+window.LF_AI_URL = '';
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var q = new URLSearchParams(location.search);
+  var AI = window.LF_AI_URL;
+  if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && q.get('ai')) AI = q.get('ai');
   function kind() { return document.querySelector('input[name=kind]:checked').value; }
   function setHead() {
     var k = kind();
@@ -130,20 +134,45 @@
       'E-mail: ' + (email || '- (no e-mail given)') + '\n' +
       'Date: ' + new Date().toLocaleString() + '\n\n' +
       'To build it: give this e-mail to Claude Code with the practice-exercises skill (activity) or the pdf-to-digital-lesson skill (lesson).';
-    var btn = $('#send'); btn.disabled = true; btn.textContent = 'Sending…';
-    var body = { access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89',
-      subject: 'Create ' + (k === 'lesson' ? 'a lesson' : 'an activity') + ': ' + (topic || problem.slice(0, 50)) + ' (' + lvl + ')',
-      from_name: 'Lesson Follow-up', name: name || 'Someone on Practice', message: msg };
-    if (email) body.replyto = email;
-    fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
-      .then(function (r) { return r.json(); })
-      .then(function (j) {
-        if (!j.success) throw 0;
-        $('#f').hidden = true; $('#done').hidden = false;
-        $('#donetx').textContent = 'The team is working on your ' + what + ', just for you.' + (email ? ' We will send the link to ' + email + '.' : ' Ask your teacher for the link.');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      })
-      .catch(function () { btn.disabled = false; setHead(); err.textContent = "It didn't send. Check your internet and try again."; err.hidden = false; });
+    var btn = $('#send'); btn.disabled = true;
+    function mail(ex) {
+      var body = { access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89',
+        subject: 'Create ' + (k === 'lesson' ? 'a lesson' : 'an activity') + ': ' + (topic || problem.slice(0, 50)) + ' (' + lvl + ')' + (ex ? ' · AI draft made' : ''),
+        from_name: 'Lesson Follow-up', name: name || 'Someone on Practice',
+        message: msg + (ex ? '\n\nThe student already got this AI draft (check it, then publish a checked version):\n' + JSON.stringify(ex, null, 1) : '') };
+      if (email) body.replyto = email;
+      return fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
+        .then(function (r) { return r.json(); }).then(function (j) { if (!j.success) throw 0; });
+    }
+    function aiDraft() {
+      if (!AI || k !== 'activity') return Promise.resolve(null);
+      btn.textContent = '✨ Making your exercise… (about a minute)';
+      var ctl = window.AbortController ? new AbortController() : null;
+      var t = setTimeout(function () { if (ctl) ctl.abort(); }, 120000);
+      return fetch(AI, { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: ctl && ctl.signal,
+        body: JSON.stringify({ problem: problem, level: $('#level').value, students: $('#students').value, topic: topic, length: $('#length').value, notes: $('#notes').value.trim() }) })
+        .then(function (r) { return r.json(); })
+        .then(function (j) { clearTimeout(t); return j && j.exercise ? j.exercise : null; })
+        .catch(function () { clearTimeout(t); return null; });
+    }
+    btn.textContent = 'Sending…';
+    aiDraft().then(function (ex) {
+      btn.textContent = 'Sending…';
+      return mail(ex).then(function () { return ex; }, function (e) { if (ex) return ex; throw e; });
+    }).then(function (ex) {
+      $('#f').hidden = true; $('#done').hidden = false;
+      var tail = email ? ' We will send the link to ' + email + '.' : ' Ask your teacher for the link.';
+      if (ex) {
+        var id = 'ai-' + Date.now().toString(36);
+        try { localStorage.setItem('lf-' + id, JSON.stringify(ex)); } catch (e3) {}
+        $('#donetx').textContent = 'Your exercise is ready: a first draft, made by AI. Ondřej will also check it and make the final version.' + (email ? ' We will send the checked version to ' + email + '.' : '');
+        var go = document.createElement('a'); go.className = 'btn go'; go.href = 'play.html?e=' + id; go.textContent = '▶ Start your exercise';
+        var p = document.createElement('p'); p.append(go); $('#donetx').after(p);
+      } else {
+        $('#donetx').textContent = 'The team is working on your ' + what + ', just for you.' + tail;
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }).catch(function () { btn.disabled = false; setHead(); err.textContent = "It didn't send. Check your internet and try again."; err.hidden = false; });
   };
 })();
 </script>

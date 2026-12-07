@@ -1,0 +1,14 @@
+import assert from "node:assert";
+import { toExercise } from "../src/convert.js";
+const base = { level: "A1", title: "I am here", description: "be: am", instructions: "Choose the right word.", rule_en: ["I am"], rule_cz: ["Já jsem"], speaking_question: "Where are you now?" };
+const it = (o) => ({ question: "", options: [], answers: [], hint: "", explain: "", sign: "", ...o });
+const circ = toExercise({ ...base, type: "circle", items: [1,2,3,4,5,6].map((i) => it({ question: `I {am|be|is} at the depot ${i}.` })).concat([it({ question: "no braces" })]) });
+assert.equal(circ.items.length, 6); assert.deepEqual(circ.rule.cz, ["Já jsem"]); assert.equal(circ.ask, "Where are you now?");
+const quiz = toExercise({ ...base, type: "quiz", items: [1,2,3,4,5].map((i) => it({ question: `I ___ here ${i}.`, options: ["be", "am", "is"], answers: ["am"] })) });
+assert.equal(quiz.items[0].answer, 1);
+const gap = toExercise({ ...base, type: "gap", items: [1,2,3,4,5].map((i) => it({ question: `I ___ in the warehouse ${i}.`, answers: ["am", "'m"], hint: i === 1 ? "am" : "be" })) });
+assert.equal(gap.items[0].hint, undefined); assert.equal(gap.items[1].hint, "be");
+assert.equal(toExercise({ ...base, type: "gap", items: [it({ question: "x ___", answers: ["a"] })] }), null);
+const w = toExercise({ ...base, level: "B1", type: "write", items: [1,2,3,4,5].map((i) => it({ question: "I / here", sign: "?", answers: ["<b>Am I here?</b>"] })) });
+assert.equal(w.items[0].answer[0], "bAm I here?/b"); assert.equal(w.rule.cz, undefined);
+console.log("convert tests OK");

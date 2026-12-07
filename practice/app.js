@@ -861,6 +861,9 @@ function confetti() {
 /* ---------- player page ---------- */
 function startPlayer() {
   const slug = new URLSearchParams(location.search).get('e');
+  if (/^ai-[a-z0-9]+$/.test(slug || '') && window.EXERCISES && !window.EXERCISES[slug]) {
+    try { const d = JSON.parse(localStorage.getItem('lf-' + slug) || 'null'); if (d && RUNNERS[d.type]) window.EXERCISES[slug] = d; } catch (e) {}
+  }
   let ex = window.EXERCISES && window.EXERCISES[slug];
   const root = $('#app');
   if (!ex) {
@@ -898,6 +901,7 @@ function startPlayer() {
   bar.append(fill);
   const stage = el('div');
   root.append(top);
+  if (ex.ai) root.append(el('p', 'rule-en', '🤖 A first draft made by AI, just for you. Your teacher will check it.'));
   if (ex.instructions) root.append(el('p', 'meta', ex.instructions));
   root.append(bar, stage);
 
@@ -926,6 +930,7 @@ function startPlayer() {
         [].concat(ex.rule.cz || []).forEach((t) => r.append(el('p', 'rule-cz', t)));
         box.append(r);
       }
+      if (ex.ai && ex.ask) box.append(el('p', 'askq', '🗣️ ' + ex.ask));
       const row = el('div', 'row');
       const again = el('button', 'btn go', '↺ Try again');
       again.onclick = () => location.reload();
@@ -940,7 +945,7 @@ function startPlayer() {
           const go = el('a', 'btn go', '➕ More like this: Volume 2 →'); go.href = 'play.html?e=' + encodeURIComponent(v2); row.append(go);
         }
         const more = el('button', 'btn ghost', '➕ More like this (Volume 2)');
-        if (window.EXERCISES[v2] && !/-2$/.test(slug)) more.hidden = true;
+        if ((window.EXERCISES[v2] && !/-2$/.test(slug)) || ex.ai) more.hidden = true;
         const note = el('p', 'rule-en', '');
         const thanks = () => { more.hidden = true; note.textContent = '✨ The team is working on Volume 2 of this exercise, just for you.'; };
         let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
