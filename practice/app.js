@@ -906,7 +906,7 @@ function startPlayer() {
   root.append(bar, stage);
 
   const missed = [];
-  /* Homework link from a follow-up e-mail (?s=<class code>): the result goes to Ondřej by itself, once per attempt (7 Dec 2026). */
+  /* Homework link from a follow-up e-mail (?s=<class code>): the Send box adds the class code; the student decides to send (7 Dec 2026). */
   const sTok = ((new URLSearchParams(location.search).get('s')) || '').trim();
   const autoCode = /^[a-z0-9]{6}$/.test(sTok) ? sTok : '';
   let autoSent = false;
@@ -983,24 +983,21 @@ function startPlayer() {
         const post = (subject, name, message) => fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject, from_name: 'Lesson Follow-up', name: name || 'A student', message }) }).then((r) => r.json()).then((j) => { if (!j.success) throw 0; });
         if (autoCode) {
+          /* homework link: the student decides; one press sends score, mistakes and the class code. The name is optional. */
           const subj = `Score [${autoCode}]: ${ex.title} ${sc.right}/${sc.total}`;
-          let failed = false;
           let saved = ''; try { saved = localStorage.getItem('lf-name') || ''; } catch (e) {}
           const am = el('div', 'send sendme');
-          am.append(el('p', 'sendhd', '📨 Your result goes to Ondřej.'));
-          const ao = el('p', 'senderr', '');
-          if (!autoSent) {
-            autoSent = true;
-            post(subj, saved, scoreText(saved)).then(() => { ao.textContent = '✓ Sent.'; }).catch(() => { failed = true; ab.textContent = '📨 Send again'; ao.textContent = "It didn't send. Check your internet and press Send again."; });
-          }
+          am.append(el('p', 'sendhd', '📨 Send your result to Ondřej'));
           const an = el('input'); Object.assign(an, { type: 'text', placeholder: 'Your name (optional)', autocomplete: 'name' }); an.value = saved;
-          const ab = el('button', 'btn ghost', 'Add my name');
+          const ao = el('p', 'senderr', '');
+          const ab = el('button', 'btn go', '📨 Send');
           ab.onclick = () => {
+            if (autoSent) return;
             const name = an.value.trim();
-            if (!name && !failed) { ao.textContent = 'Please write your name first.'; an.focus(); return; }
             if (name) try { localStorage.setItem('lf-name', name); } catch (e) {}
-            ab.disabled = true; ao.textContent = 'Sending…';
-            post(subj, name, scoreText(name)).then(() => { failed = false; ab.disabled = false; ab.textContent = 'Add my name'; ao.textContent = name ? '✓ Sent with your name. Thank you!' : '✓ Sent.'; }).catch(() => { ab.disabled = false; ao.textContent = "It didn't send. Check your internet and try again."; });
+            autoSent = true; ab.disabled = true; ao.textContent = 'Sending…';
+            post(subj, name, scoreText(name)).then(() => { ao.textContent = '✓ Sent. Thank you!'; ab.textContent = '✓ Sent'; })
+              .catch(() => { autoSent = false; ab.disabled = false; ao.textContent = "It didn't send. Check your internet and try again."; });
           };
           const ar = el('div', 'row'); ar.append(ab);
           am.append(an, ao, ar);
