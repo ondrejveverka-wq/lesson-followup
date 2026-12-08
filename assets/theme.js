@@ -9,18 +9,29 @@
   function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
+  /* F turns colours dark; R turns them back. */
+  var F = 'invert(1) hue-rotate(180deg) contrast(.86)', R = 'contrast(1.163) hue-rotate(180deg) invert(1)';
+  var AREA = 'html.lf-dark body>*:not(.topswitch):not(.lf-theme):not(.lf-keep)';
   var css =
     '@media screen{' +
-    'html.lf-dark{filter:invert(1) hue-rotate(180deg) contrast(.86);background:#fff}' +
+    /* everything on the page except the section bar and the switch goes through F */
+    AREA + '{filter:' + F + ';color-scheme:light;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}' +
+    'html.lf-dark,html.lf-dark body{background:var(--lf-bg,#1b1820)!important;color-scheme:dark}' +
     /* turn real pictures and emoji back */
-    'html.lf-dark img,html.lf-dark video,html.lf-dark picture,html.lf-dark canvas,html.lf-dark iframe,html.lf-dark svg.g,html.lf-dark .lf-emo{filter:contrast(1.163) hue-rotate(180deg) invert(1)}' +
+    'html.lf-dark img,html.lf-dark video,html.lf-dark picture,html.lf-dark canvas,html.lf-dark iframe,html.lf-dark svg.g,html.lf-dark .lf-emo{filter:' + R + '}' +
     'html.lf-dark picture img{filter:none}' +
-    /* the three section colours stay bright: blue, yellow, red */
-    'html.lf-dark .topswitch a[aria-current="page"],html.lf-dark .topswitch a:not([aria-current="page"])::before{filter:contrast(1.163) hue-rotate(180deg) invert(1)!important}' +
     /* big blocks that are dark already (some lessons have a dark header) keep their own look */
-    'html.lf-dark .lf-keep{filter:contrast(1.163) hue-rotate(180deg) invert(1)}' +
+    'html.lf-dark .lf-keep{filter:' + R + '}' +
+    'html.lf-dark body>.lf-keep{filter:none}' +
     'html.lf-dark .lf-keep img,html.lf-dark .lf-keep video,html.lf-dark .lf-keep picture,html.lf-dark .lf-keep canvas,html.lf-dark .lf-keep iframe,html.lf-dark .lf-keep .lf-emo{filter:none}' +
-    /* soft shadows look like glows when they are turned round: make them faint */
+    /* the section bar: real dark colours, so blue, yellow and red stay exactly as bright as in light mode */
+    'html.lf-dark .topswitch{background:color-mix(in srgb,var(--lf-bg,#1b1820) 86%,transparent)!important;border-bottom-color:rgba(255,255,255,.08)!important}' +
+    'html.lf-dark .topswitch a{color:#E9E5EF!important}' +
+    'html.lf-dark .topswitch a:hover{background:rgba(255,255,255,.09)!important;box-shadow:none!important}' +
+    'html.lf-dark .topswitch a[aria-current="page"]{color:var(--on)!important}' +
+    'html.lf-dark .topswitch .lf-emo,html.lf-dark .topswitch img,html.lf-dark .lf-theme .lf-emo{filter:none}' +
+    'html.lf-dark .lf-theme{background:#2B2733;border-color:rgba(255,255,255,.16);box-shadow:0 4px 16px rgba(0,0,0,.45)}' +
+    /* soft shadows look like glows when they are turned round */
     'html.lf-dark *{text-shadow:none!important}' +
     '}' +
     /* the switch: top right, level with the section bar; on phones bottom left, where the bar has no room */
@@ -39,9 +50,40 @@
   (document.head || root).appendChild(st);
 
   function isDark() { return root.classList.contains('lf-dark'); }
+
+  /* the page background in dark mode: this page's own light colour, put through F (same maths as the filter) */
+  function darken(r, g, b) {
+    r = 1 - r / 255; g = 1 - g / 255; b = 1 - b / 255;                       /* invert */
+    var R = -0.574 * r + 1.43 * g + 0.144 * b, G = 0.426 * r + 0.43 * g + 0.144 * b, B = 0.426 * r + 1.43 * g - 0.856 * b;  /* hue-rotate 180 */
+    function c(x) { x = Math.min(1, Math.max(0, x)); return Math.round(((x - 0.5) * 0.86 + 0.5) * 255); }  /* contrast .86 */
+    return 'rgb(' + c(R) + ',' + c(G) + ',' + c(B) + ')';
+  }
+  function pageColour() {
+    var src = document.body || root;
+    var v = (getComputedStyle(src).getPropertyValue('--m-bg') || '').trim() || '#ffffff';
+    var m = /^#([0-9a-f]{6})$/i.exec(v);
+    if (!m) return;
+    var n = parseInt(m[1], 16);
+    var dark = darken(n >> 16, (n >> 8) & 255, n & 255);
+    root.style.setProperty('--lf-bg', dark);
+    /* some pages force their background with !important: a style on the body itself wins */
+    if (document.body) {
+      if (!document.body.hasAttribute('data-lf-body')) document.body.setAttribute('data-lf-body', document.body.style.getPropertyValue('background') || '');
+      document.body.style.setProperty('background', dark, 'important');
+    }
+  }
+  function pageColourOff() {
+    root.style.removeProperty('--lf-bg');
+    var b = document.body;
+    if (b && b.hasAttribute('data-lf-body')) {
+      var v = b.getAttribute('data-lf-body');
+      if (v) b.style.setProperty('background', v); else b.style.removeProperty('background');
+      b.removeAttribute('data-lf-body');
+    }
+  }
   function apply(dark) {
     root.classList.toggle('lf-dark', dark);
-    root.style.colorScheme = dark ? 'dark' : '';
+    if (dark) pageColour(); else pageColourOff();
     var b = document.querySelector('.lf-theme');
     if (b) {
       b.innerHTML = '<i class="lf-emo" aria-hidden="true">' + (dark ? '☀️' : '🌙') + '</i>';
