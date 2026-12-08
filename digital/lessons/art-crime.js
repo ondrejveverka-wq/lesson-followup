@@ -94,9 +94,9 @@ window.LESSONS["art-crime"] = {
       teacher: "Quick class vote: which moment was the plot twist? No right answers. Likely twists: \"I painted it myself\"; Bakelite in the paint; famous Vermeers were fakes. Accept any answer with a reason. Nobody can name a twist: \"What surprised you most? The confession or the Bakelite?\" Let go: all accuracy.",
       questions: ["Which moment was the plot twist?", "Which moment made the story most interesting for you? Why?"] },
     { type: "story", lines: true, title: "1.6 Which verb? · Exercise 12", level: "Medium", img: "ink_1.6.png",
-      instr: "Complete the sentences with the correct form of the verbs in the box. Use each verb once.", cz: "Doplň věty správným tvarem sloves z rámečku. Každé sloveso použij jednou.",
+      instr: "Complete the sentences with the verbs in the box. Use each verb once.", cz: "Doplň věty slovesy z rámečku. Každé sloveso použij jednou.",
       teacher: "Fix: discover for sentence 3. Ask \"Did they see something new, or did they learn a fact?\"",
-      box: ["notice", "suspect", "find out", "discover", "realise"],
+      box: ["noticed", "suspected", "found out", "discovered", "realised"],
       text: "1. In May 1945, soldiers {1} a huge collection of stolen art in an Austrian salt mine.\n2. When the officers checked the list, they {2} that the painting was not on it.\n3. After they questioned a German banker, the investigators {3} who had sold the painting.\n4. The Dutch authorities {4} Van Meegeren of helping the enemy.\n5. When the scientists found plastic in the paint, the experts finally {5} that they had been wrong.",
       answers: { 1: ["discovered"], 2: ["noticed"], 3: ["found out"], 4: ["suspected"], 5: ["realised", "realized"] } },
     { type: "write", title: "Exercise 13 · What am I still not sure about?", instr: "Write three questions about the story. Keep them for Lesson 2.", cz: "Napiš tři otázky k příběhu. Schovej si je na druhou lekci.",
@@ -146,8 +146,8 @@ window.LESSONS["art-crime"] = {
       questions: ["I can retell the Van Meegeren case in my own words.", "I can explain the difference between noticed and realised.", "I can say how sure I am about the past with must have / might have / can't have.", "I can say must've naturally."] }
   ]},
   { label: "Take-home", blocks: [
-    { type: "story", lines: true, title: "Take-home 1", level: "Easy", instr: "Complete with the correct form of the verbs in the box.", cz: "Doplň správný tvar sloves z rámečku.",
-      box: ["notice", "suspect", "find out", "discover", "realise"],
+    { type: "story", lines: true, title: "Take-home 1", level: "Easy", instr: "Complete the sentences with the verbs in the box.", cz: "Doplň věty slovesy z rámečku.",
+      box: ["noticed", "suspected", "found out", "discovered", "realised"],
       text: "1. I {1} a small scratch on my new car.\n2. I {2} my flatmate had used my shampoo, but I couldn't prove it.\n3. I {3} from a friend that the concert was cancelled.\n4. Scientists {4} a new species of frog in the rainforest.\n5. Halfway to work, I {5} I had left the oven on.",
       answers: { 1: ["noticed"], 2: ["suspected"], 3: ["found out"], 4: ["discovered"], 5: ["realised", "realized"] } },
     { type: "write", title: "Take-home 2", instr: "Write about a time you noticed, found out or realised something surprising. 3–5 sentences.", cz: "Napiš o chvíli, kdy jsi něco překvapivého zjistil/a nebo si uvědomil/a. 3–5 vět.",
