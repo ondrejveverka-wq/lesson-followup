@@ -20,7 +20,7 @@ window.LESSONS["linking-reason"] = {
   parts: [
   { label: "Start", blocks: [
     { type: "story", title: "Optional: words from Part 1", level: "Easy",
-      instr: "Fill the gaps from memory, out loud. Skip this if you have not done Part 1 (Contrast).", cz: "Doplň mezery zpaměti, nahlas. Přeskoč to, pokud jsi nedělal(a) 1. část (Contrast).",
+      instr: "Fill the gaps with the words from the box, then say each sentence out loud. Skip this if you have not done Part 1 (Contrast).", cz: "Doplň mezery slovy z rámečku a pak každou větu řekni nahlas. Přeskoč to, pokud jsi nedělal(a) 1. část (Contrast).",
       box: ["but", "although", "even though", "however"], lines: true,
       text: "Chatbots are fast, {1} they make mistakes.\n{2} the app is free, I never use it.\nThe film was long. {3}, I loved it.",
       answers: { 1: ["but", "although"], 2: ["although", "even though"], 3: ["however"] },

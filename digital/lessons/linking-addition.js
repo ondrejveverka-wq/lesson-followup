@@ -20,7 +20,7 @@ window.LESSONS["linking-addition"] = {
   parts: [
   { label: "Start", blocks: [
     { type: "story", title: "Optional: words from Parts 1 and 2", level: "Easy",
-      instr: "Fill the gaps from memory, out loud. Skip this if you have not done Parts 1 and 2.", cz: "Doplň mezery zpaměti, nahlas. Přeskoč to, pokud jsi nedělal(a) 1. a 2. část.",
+      instr: "Fill the gaps with the words from the box, then say each sentence out loud. Skip this if you have not done Parts 1 and 2.", cz: "Doplň mezery slovy z rámečku a pak každou větu řekni nahlas. Přeskoč to, pokud jsi nedělal(a) 1. a 2. část.",
       box: ["but", "so", "despite", "therefore"], lines: true,
       text: "Chatbots are fast, {1} they make mistakes.\nThe filter failed, {2} Tay repeated rude words.\n{3} the delay, the agent found me a seat.\nThe data was old. {4}, the answers were wrong.",
       answers: { 1: ["but"], 2: ["so"], 3: ["despite"], 4: ["therefore"] },
