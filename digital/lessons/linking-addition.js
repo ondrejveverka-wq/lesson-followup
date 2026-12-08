@@ -127,7 +127,7 @@ window.LESSONS["linking-addition"] = {
         { q: "Which one is right?", o: ["Besides the app is free, it is fast.", "Besides being free, the app is fast."], a: 1 },
         { q: "Which one is right?", o: ["In addition to the delay, the agent booked the wrong hotel.", "In addition to the agent was late, it booked the wrong hotel."], a: 0 }
       ], why: "After <i>in addition to</i>, <i>besides</i> and <i>as well as</i>: a noun or an -ing form." },
-    { type: "story", title: "Station 1 · Fill", level: "Medium", instr: "Choose the right form of the verb in brackets. After <i>to</i>, <i>besides</i> and <i>as well as</i> you need an -ing form.", cz: "Napiš sloveso v závorce ve správném tvaru. Po <i>to</i>, <i>besides</i> a <i>as well as</i> potřebuješ tvar -ing.",
+    { type: "story", title: "Station 1 · Fill", level: "Medium", instr: "Choose the right form of the verb in brackets. After <i>to</i>, <i>besides</i> and <i>as well as</i> you need an -ing form.", cz: "Vyber správný tvar slovesa v závorce. Po <i>to</i>, <i>besides</i> a <i>as well as</i> potřebuješ tvar -ing.",
       box: ["writing", "write", "saving", "to save", "having", "have", "being", "be", "reading", "checking", "to check"], lines: true,
       text: "Besides {1} (write) emails, the chatbot translates texts.\nAs well as {2} (save) time, the agent saves money.\nIn addition to {3} (have) a camera, my phone is also a map.\nBesides {4} (be) free, the app is easy to use.\nAs well as {5} (read) the text, the app translates it.\nIn addition to {6} (check) the answer, she asked a colleague.",
       answers: { 1: ["writing"], 2: ["saving"], 3: ["having"], 4: ["being"], 5: ["reading"], 6: ["checking"] },
