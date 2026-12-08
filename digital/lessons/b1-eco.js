@@ -177,7 +177,7 @@ window.LESSONS["b1-eco"] = {
        ],
        "a": 1
       }
-     ]
+     , {"q": "Partner: A bike day is a good idea.", "o": ["Yes, good.", "I agree, and it's healthy too. But what about students who live far away?", "Bike."], "a": 1}, {"q": "Partner: A swap day is a bit strange.", "o": ["Strange, yes.", "Maybe, but it saves money and clothes. Have you ever been to one?", "No."], "a": 1}, {"q": "Partner: Turning off the lights is easy.", "o": ["That's true, so let's start with that. Who could check the classrooms?", "Easy.", "Lights."], "a": 0}, {"q": "Partner: I prefer the garden.", "o": ["OK.", "Me too.", "Why do you prefer it? Who would look after it in summer?"], "a": 2}]
     },
     {
      "type": "vocab",
@@ -263,7 +263,7 @@ window.LESSONS["b1-eco"] = {
       "Who waters it in the holidays?",
       "Students forget.",
       "Some clothes are in bad condition."
-     ],
+     , "It's expensive to start.", "It uses a lot of paper.", "Not everyone likes it."],
      "items": [
       {
        "q": "Lights-off rule",
@@ -285,7 +285,7 @@ window.LESSONS["b1-eco"] = {
        "q": "Recycling bins",
        "a": 1
       }
-     ]
+     , {"q": "Solar panels", "a": 5}, {"q": "Posters about saving energy", "a": 6}, {"q": "Meat-free Monday", "a": 7}]
     }
    ]
   },
@@ -381,7 +381,7 @@ window.LESSONS["b1-eco"] = {
       "because",
       "but"
      ],
-     "text": "1. A garden is good {1} students can eat the vegetables.\n2. Some students live far away, {2} a bike day is difficult.\n3. {3} recycling is easy, many people do it wrongly.\n4. A swap day is cheap, {4} some clothes are in bad condition.",
+     "text": "1. A garden is good {1} students can eat the vegetables.\n2. Some students live far away, {2} a bike day is difficult.\n3. {3} recycling is easy, many people do it wrongly.\n4. A swap day is cheap, {4} some clothes are in bad condition.\n5. Solar panels are expensive, {5} they save money later.\n6. The canteen throws away a lot of food, {6} we need a plan.\n7. {7} there are bins in every room, people still throw rubbish on the floor.\n8. We should walk to school {8} it's good for the planet.",
      "answers": {
       "1": [
        "because"
@@ -396,7 +396,7 @@ window.LESSONS["b1-eco"] = {
       "4": [
        "but"
       ]
-     },
+     , "5": ["but"], "6": ["so"], "7": ["Although", "although"], "8": ["because"]},
      "why": "Why <b>although</b> and not <b>because</b>? Although shows a problem at the start of the sentence: the second half goes the other way."
     },
     {

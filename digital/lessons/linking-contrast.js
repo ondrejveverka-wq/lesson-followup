@@ -102,7 +102,7 @@ window.LESSONS["linking-contrast"] = {
         { q: "Which one is right?", o: ["Even though his trust in the chatbot, he checks every number.", "Even though he trusts the chatbot, he checks every number."], a: 1 },
         { q: "Which one is right?", o: ["The agent booked the wrong hotel, even though I gave it all the details.", "The agent booked the wrong hotel, even though all the details."], a: 0 },
         { q: "Which one is right?", o: ["Even though a clear prompt, the answer was strange.", "Even though I wrote a clear prompt, the answer was strange."], a: 1 }
-      ], why: "In 1 <i>even although</i> does not exist; in 2, 3 and 4 <i>even though</i> needs a subject and a verb." },
+      , {"q": "Which one is right?", "o": ["Even though the rain, we went out.", "Even though it was raining, we went out."], "a": 1}, {"q": "Which one is right?", "o": ["I trusted the chatbot even though I knew it makes mistakes.", "I trusted the chatbot even I knew it makes mistakes."], "a": 0}, {"q": "Which one is right?", "o": ["Even though the agent is cheap, few people use it.", "Even the agent is cheap, few people use it."], "a": 0}, {"q": "Which one is right?", "o": ["Even though, I checked it twice, it was wrong.", "Even though I checked it twice, it was wrong."], "a": 1}], why: "In 1 <i>even although</i> does not exist; in 2, 3 and 4 <i>even though</i> needs a subject and a verb." },
     { type: "write", title: "Station 1 · Join", level: "Medium", instr: "Join the two sentences with <b>even though</b>. Put it at the start or in the middle.", cz: "Spoj obě věty pomocí <b>even though</b>. Dej ho na začátek, nebo doprostřed.",
       example: "The chatbot is cheap. It is very slow. → Even though the chatbot is cheap, it is very slow.",
       items: [
@@ -120,7 +120,7 @@ window.LESSONS["linking-contrast"] = {
         { q: "Which one is right?", o: ["Despite the delay, the agent booked a seat.", "Although the delay, the agent booked a seat."], a: 0 },
         { q: "Which one is right?", o: ["Despite check twice, she missed the mistake.", "Despite checking twice, she missed the mistake."], a: 1 },
         { q: "Which one is right?", o: ["In spite of the fact that it looked perfect, I checked it.", "In spite of the fact it looked perfect that, I checked it."], a: 0 }
-      ] },
+      , {"q": "Which one is right?", "o": ["Despite it was raining, we went out.", "Despite the rain, we went out."], "a": 1}, {"q": "Which one is right?", "o": ["In spite of being tired, she finished the report.", "In spite of she was tired, she finished the report."], "a": 0}, {"q": "Which one is right?", "o": ["Despite the fact that the app is free, few people use it.", "Despite that the app is free, few people use it."], "a": 0}] },
     { type: "story", title: "Station 2 · Fill", level: "Medium",
       instr: "Look at what comes after the gap: a noun or -ing form → <i>despite / in spite of</i>; a subject and a verb → <i>although / even though</i>.", cz: "Podívej se, co je za mezerou: podstatné jméno nebo tvar s -ing → <i>despite / in spite of</i>; podmět a sloveso → <i>although / even though</i>.",
       box: ["although", "even though", "despite", "in spite of"],

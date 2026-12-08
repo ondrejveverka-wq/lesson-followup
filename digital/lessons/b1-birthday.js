@@ -176,7 +176,7 @@ window.LESSONS["b1-birthday"] = {
        ],
        "a": 1
       }
-     ]
+     , {"q": "Partner: A party at home is boring.", "o": ["Boring, yes.", "That's true, but we could have a theme, like a film night. Would she like that?", "No."], "a": 1}, {"q": "Partner: Let's go to the cinema.", "o": ["Good idea, because it's warm inside. Which film would she enjoy?", "Cinema.", "OK, fine."], "a": 0}, {"q": "Partner: The zoo is too far.", "o": ["Far.", "Yes, it's far.", "You're right, so what about the trampoline park? It's closer."], "a": 2}, {"q": "Partner: I like the pizza idea.", "o": ["Me too, and it's cheap. Shall we choose that one?", "Pizza.", "Yes."], "a": 0}]
     },
     {
      "type": "vocab",
@@ -264,7 +264,7 @@ window.LESSONS["b1-birthday"] = {
       "It's far away and tiring.",
       "Tickets cost money.",
       "It's cold and crowded."
-     ],
+     , "You need good weather.", "It's very noisy.", "Some people can't skate."],
      "items": [
       {
        "q": "Trampoline park",
@@ -286,7 +286,7 @@ window.LESSONS["b1-birthday"] = {
        "q": "Football match",
        "a": 3
       }
-     ]
+     , {"q": "Picnic in the park", "a": 5}, {"q": "Karaoke night", "a": 6}, {"q": "Ice skating", "a": 7}]
     }
    ]
   },
@@ -382,7 +382,7 @@ window.LESSONS["b1-birthday"] = {
       "because",
       "but"
      ],
-     "text": "1. A picnic is cheap, {1} it might rain.\n2. We don't have much money, {2} a party at home is a good idea.\n3. {3} the restaurant is expensive, the food is great.\n4. I prefer bowling {4} it's fun for everybody.",
+     "text": "1. A picnic is cheap, {1} it might rain.\n2. We don't have much money, {2} a party at home is a good idea.\n3. {3} the restaurant is expensive, the food is great.\n4. I prefer bowling {4} it's fun for everybody.\n5. The cinema is warm, {5} the tickets are expensive.\n6. {6} she loves animals, the zoo is a good choice.\n7. Her birthday is on Saturday, {7} we need to decide today.\n8. {8} bowling is fun, some people find it boring.",
      "answers": {
       "1": [
        "but"
@@ -397,7 +397,7 @@ window.LESSONS["b1-birthday"] = {
       "4": [
        "because"
       ]
-     },
+     , "5": ["but"], "6": ["Because", "because"], "7": ["so"], "8": ["Although", "although"]},
      "why": "Why <b>although</b> and not <b>because</b>? Although shows a problem at the start of the sentence: the second half goes the other way."
     },
     {

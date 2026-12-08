@@ -121,7 +121,7 @@ window.LESSONS["dispatch-desk"] = {
         { q: "Tom / here", a: ["Is Tom here?"] },
         { q: "Mr Novák / in a meeting", a: ["Is Mr Novák in a meeting?"] },
         { q: "Tom and the parcel / ready", a: ["Are Tom and the parcel ready?"] },
-        { q: "you / the manager", a: ["Are you the manager?"] }] },
+        { q: "you / the manager", a: ["Are you the manager?"] }, {"q": "the trucks / late", "a": ["Are the trucks late?"]}, {"q": "Anna / at Gate 2", "a": ["Is Anna at Gate 2?"]}, {"q": "the pallets / in the warehouse", "a": ["Are the pallets in the warehouse?"]}] },
     { type: "write", title: "1.4 Fix it · Exercise 7 · Find the mistake", level: "Hard", instr: "Right or wrong? If it's wrong, write the correct sentence. If it's right, write \"right\". Two are right.", cz: "Správně, nebo špatně? Opravenou větu napiš. Dvě věty jsou správně.",
       teacher: "He says the correct sentence out loud first, then writes it. Don't tell him which ones are wrong. If it flops: items 1–5 have four mistakes.",
       items: [

@@ -22,8 +22,8 @@ window.LESSONS["linking-reason"] = {
     { type: "story", title: "Optional: words from Part 1", level: "Easy",
       instr: "Fill the gaps with the words from the box, then say each sentence out loud. Skip this if you have not done Part 1 (Contrast).", cz: "Doplň mezery slovy z rámečku a pak každou větu řekni nahlas. Přeskoč to, pokud jsi nedělal(a) 1. část (Contrast).",
       box: ["but", "although", "even though", "however"], lines: true,
-      text: "Chatbots are fast, {1} they make mistakes.\n{2} the app is free, I never use it.\nThe film was long. {3}, I loved it.",
-      answers: { 1: ["but", "although"], 2: ["although", "even though"], 3: ["however"] },
+      text: "Chatbots are fast, {1} they make mistakes.\n{2} the app is free, I never use it.\nThe film was long. {3}, I loved it.\nThe test was hard, {4} I passed.\n{5} I was tired, I went to the party.\nThe hotel was cheap. {6}, the room was dirty.",
+      answers: { 1: ["but", "although"], 2: ["although", "even though"], 3: ["however"] , "4": ["but"], "5": ["although", "even though"], "6": ["however"]},
       teacher: "Retrieval from Part 1. If these are shaky, do the Part 1 recap first. If they are easy, go on." },
     { type: "vocab", title: "AI word bank", teacher: "Teach these before Exercise 1 and keep the focus on the linking words. For B2 students, hide the Czech column. Say each meaning in your own words and let the student guess the word.",
       rows: [
@@ -147,7 +147,7 @@ window.LESSONS["linking-reason"] = {
         { q: "Which one is right?", o: ["Thanks to the filter, no rude words got through.", "Thanks the filter, no rude words got through."], a: 0 },
         { q: "Which one is right?", o: ["Because of being busy, the agent was slow.", "Because of busy, the agent was slow."], a: 0 },
         { q: "Which one is right?", o: ["The delay was due to a problem with the data.", "The delay was due a problem with the data."], a: 0 }
-      ], why: "<i>because of, due to, owing to</i> and <i>thanks to</i> take a noun or an -ing form. <i>Thanks</i> and <i>due</i> need <i>to</i>." },
+      , {"q": "Which one is right?", "o": ["Thanks to the new update, the app is faster.", "Thanks for the new update, the app is faster."], "a": 0}, {"q": "Which one is right?", "o": ["Due to it snowed, the flight was cancelled.", "Due to heavy snow, the flight was cancelled."], "a": 1}, {"q": "Which one is right?", "o": ["Because the storm, we stayed at home.", "Because of the storm, we stayed at home."], "a": 1}], why: "<i>because of, due to, owing to</i> and <i>thanks to</i> take a noun or an -ing form. <i>Thanks</i> and <i>due</i> need <i>to</i>." },
     { type: "story", title: "Station 2 · Fill", level: "Medium", instr: "Look at what comes next: a noun or an -ing form → <i>because of / due to / thanks to</i>; a subject and a verb → <i>because</i>.", cz: "Podívej se, co následuje: podstatné jméno nebo tvar -ing → <i>because of / due to / thanks to</i>; podmět a sloveso → <i>because</i>.",
       box: ["thanks to", "because", "due to", "because of"], lines: true,
       text: "{1} a bug in the update, the app stopped working.\nThe app stopped working {2} it had a bug.\n{3} the good prompt, the answer was perfect.\n{4} being very busy, the agent was slow.\nThe agent was slow {5} it was very busy.\nThe delay was {6} a problem with the data.",
@@ -182,7 +182,7 @@ window.LESSONS["linking-reason"] = {
         { q: "Which one is right?", o: ["Tay offended many people. Consequently, Microsoft shut it down.", "Tay offended many people. Consequently Microsoft, shut it down."], a: 0 },
         { q: "Which one is right?", o: ["The prompt was unclear. As a result of, the agent booked the wrong hotel.", "The prompt was unclear. As a result, the agent booked the wrong hotel."], a: 1 },
         { q: "Which one is right?", o: ["Chatbots invent facts. Therefore, we must check every answer.", "Chatbots invent facts, therefore we must check every answer."], a: 0 }
-      ], why: "Full stop before, comma after." },
+      , {"q": "Which one is right?", "o": ["The battery was low. Therefore, the robot stopped.", "The battery was low, therefore the robot stopped."], "a": 0}, {"q": "Which one is right?", "o": ["Sales fell, consequently, the company closed a shop.", "Sales fell. Consequently, the company closed a shop."], "a": 1}, {"q": "Which one is right?", "o": ["The chatbot gave a wrong date. As a result, we missed the meeting.", "The chatbot gave a wrong date. As a result we, missed the meeting."], "a": 0}, {"q": "Which one is right?", "o": ["Nobody tested the update. Therefore the app, crashed.", "Nobody tested the update. Therefore, the app crashed."], "a": 1}], why: "Full stop before, comma after." },
     { type: "story", title: "Station 3 · Fill", level: "Medium", instr: "Choose the word for the gap. Mind the punctuation.", cz: "Vyber slovo do mezery. Pozor na interpunkci.",
       box: ["consequently", "so", "as a result", "therefore"], lines: true,
       text: "The filter failed, {1} Tay repeated rude words.\nThe filter failed. {2}, Tay repeated rude words.\nTay offended many people. {3}, Microsoft shut it down.\nI don't trust chatbots with numbers, {4} I check every figure.\nThe data was old. {5}, the answers were wrong.\nThe agent is cheap and fast, {6} many students use it.",
@@ -214,11 +214,11 @@ window.LESSONS["linking-reason"] = {
         { q: "Which one is right?", o: ["The app was so slow that I gave up.", "The app was such slow that I gave up."], a: 0 },
         { q: "Which one is right?", o: ["It was so useful tool that I use it every day.", "It was such a useful tool that I use it every day."], a: 1 },
         { q: "Which one is right?", o: ["The data was so old that the dates were wrong.", "The data was such old that the dates were wrong."], a: 0 }
-      ] },
+      , {"q": "Which one is right?", "o": ["It was such a cold day that we stayed in.", "It was so cold day that we stayed in."], "a": 0}, {"q": "Which one is right?", "o": ["They are so nice people.", "They are such nice people."], "a": 1}, {"q": "Which one is right?", "o": ["The test was so easy that everyone passed.", "The test was such easy that everyone passed."], "a": 0}, {"q": "Which one is right?", "o": ["She speaks such quickly that I can't follow her.", "She speaks so quickly that I can't follow her."], "a": 1}] },
     { type: "story", title: "Station 4 · Fill", level: "Medium", instr: "Choose <i>so</i> or <i>such</i>.", cz: "Vyber <i>so</i>, nebo <i>such</i>.",
       box: ["so", "such"], lines: true,
-      text: "The agent was {1} cheap that everyone bought one.\nIt was {2} a long prompt that the chatbot stopped.\nThe mistake was {3} small that nobody noticed.\nIt was {4} a clever tool that the whole team used it.\nThe answer came {5} quickly that I did not believe it.",
-      answers: { 1: ["so"], 2: ["such"], 3: ["so"], 4: ["such"], 5: ["so"] },
+      text: "The agent was {1} cheap that everyone bought one.\nIt was {2} a long prompt that the chatbot stopped.\nThe mistake was {3} small that nobody noticed.\nIt was {4} a clever tool that the whole team used it.\nThe answer came {5} quickly that I did not believe it.\nThe coffee was {6} hot that I couldn't drink it.\nThey were {7} good answers that the teacher was surprised.\nIt was {8} an easy task that the robot finished it in a second.",
+      answers: { 1: ["so"], 2: ["such"], 3: ["so"], 4: ["such"], 5: ["so"] , "6": ["so"], "7": ["such"], "8": ["such"]},
       follow: { 5: "Tell me about something that was so good (or so bad) that you told everyone about it." } },
     { type: "write", title: "Station 4 · Join", level: "Medium to hard", instr: "Join the sentences with <i>so … that</i> or <i>such … that</i>.", cz: "Spoj věty pomocí <i>so … that</i>, nebo <i>such … that</i>.",
       example: "The chatbot was very fast. I had no time to read the answer. → The chatbot was so fast that I had no time to read the answer.",

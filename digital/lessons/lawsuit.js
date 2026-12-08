@@ -49,9 +49,9 @@ window.LESSONS["lawsuit"] = {
       ["responsible", "being the cause of something, or having a duty for it", "Who is really responsible: the companies or the users?", "odpovědný"],
       ["landmark", "an event or case so important it changes what follows", "It was a landmark case that could reshape the law.", "přelomový"]] },
     { type: "story", lines: true, title: "Vocabulary check", level: "Easy", instr: "Complete each sentence with a word from the box.", cz: "Doplň do každé věty slovo z rámečku.",
-      box: ["trial", "sue", "damages", "addictive", "responsible"],
-      text: "1. The young woman decided to {1} two of the world's biggest companies.\n2. The {2} took place in Los Angeles and lasted several weeks.\n3. The jury decided the companies were {3} for the harm.\n4. Experts argued that the apps had been designed to be {4}.\n5. In the end, the companies were ordered to pay millions in {5}.",
-      answers: { 1: ["sue"], 2: ["trial"], 3: ["responsible"], 4: ["addictive"], 5: ["damages"] } }
+      box: ["trial", "sue", "damages", "addictive", "responsible", "lawyer", "verdict", "appeal"],
+      text: "1. The young woman decided to {1} two of the world's biggest companies.\n2. The {2} took place in Los Angeles and lasted several weeks.\n3. The jury decided the companies were {3} for the harm.\n4. Experts argued that the apps had been designed to be {4}.\n5. In the end, the companies were ordered to pay millions in {5}.\n6. Her {6} told the jury that the companies knew about the risks.\n7. After days of discussion, the jury reached a {7}.\n8. The companies said they would {8} against the decision.",
+      answers: { 1: ["sue"], 2: ["trial"], 3: ["responsible"], 4: ["addictive"], 5: ["damages"] , "6": ["lawyer"], "7": ["verdict"], "8": ["appeal"]} }
   ]},
   { label: "Grammar", blocks: [
     { type: "grammar", title: "1 · Word families",

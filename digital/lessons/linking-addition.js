@@ -22,8 +22,8 @@ window.LESSONS["linking-addition"] = {
     { type: "story", title: "Optional: words from Parts 1 and 2", level: "Easy",
       instr: "Fill the gaps with the words from the box, then say each sentence out loud. Skip this if you have not done Parts 1 and 2.", cz: "Doplň mezery slovy z rámečku a pak každou větu řekni nahlas. Přeskoč to, pokud jsi nedělal(a) 1. a 2. část.",
       box: ["but", "so", "despite", "therefore"], lines: true,
-      text: "Chatbots are fast, {1} they make mistakes.\nThe filter failed, {2} Tay repeated rude words.\n{3} the delay, the agent found me a seat.\nThe data was old. {4}, the answers were wrong.",
-      answers: { 1: ["but"], 2: ["so"], 3: ["despite"], 4: ["therefore"] },
+      text: "Chatbots are fast, {1} they make mistakes.\nThe filter failed, {2} Tay repeated rude words.\n{3} the delay, the agent found me a seat.\nThe data was old. {4}, the answers were wrong.\nThe answer looked perfect, {5} it was wrong.\n{6} the warning, he trusted the chatbot.\nThe agent was cheap, {7} we bought it.\nThe tests failed. {8}, the launch was cancelled.",
+      answers: { 1: ["but"], 2: ["so"], 3: ["despite"], 4: ["therefore"] , "5": ["but"], "6": ["despite"], "7": ["so"], "8": ["therefore"]},
       teacher: "Retrieval from Parts 1 and 2. Also correct: <i>although</i> (1), <i>in spite of</i> (3), <i>as a result</i> (4). If these are shaky, do the recap of Part 1 or 2 first." },
     { type: "vocab", title: "Robot word bank", teacher: "Teach these before Exercise 1 and keep the focus on the linking words. For B2 students, hide the Czech column. Say each meaning in your own words and let the student guess the word.",
       rows: [
@@ -126,7 +126,7 @@ window.LESSONS["linking-addition"] = {
         { q: "Which one is right?", o: ["As well as being cheap, the app is reliable.", "As well as is cheap, the app is reliable."], a: 0 },
         { q: "Which one is right?", o: ["Besides the app is free, it is fast.", "Besides being free, the app is fast."], a: 1 },
         { q: "Which one is right?", o: ["In addition to the delay, the agent booked the wrong hotel.", "In addition to the agent was late, it booked the wrong hotel."], a: 0 }
-      ], why: "After <i>in addition to</i>, <i>besides</i> and <i>as well as</i>: a noun or an -ing form." },
+      , {"q": "Which one is right?", "o": ["As well as booking flights, the agent finds hotels.", "As well as book flights, the agent finds hotels."], "a": 0}, {"q": "Which one is right?", "o": ["Besides it is cheap, the robot is quiet.", "Besides being cheap, the robot is quiet."], "a": 1}, {"q": "Which one is right?", "o": ["In addition to answering emails, it writes reports.", "In addition to answer emails, it writes reports."], "a": 0}], why: "After <i>in addition to</i>, <i>besides</i> and <i>as well as</i>: a noun or an -ing form." },
     { type: "story", title: "Station 1 · Fill", level: "Medium", instr: "Choose the right form of the verb in brackets. After <i>to</i>, <i>besides</i> and <i>as well as</i> you need an -ing form.", cz: "Vyber správný tvar slovesa v závorce. Po <i>to</i>, <i>besides</i> a <i>as well as</i> potřebuješ tvar -ing.",
       box: ["writing", "write", "saving", "to save", "having", "have", "being", "be", "reading", "checking", "to check"], lines: true,
       text: "Besides {1} (write) emails, the chatbot translates texts.\nAs well as {2} (save) time, the agent saves money.\nIn addition to {3} (have) a camera, my phone is also a map.\nBesides {4} (be) free, the app is easy to use.\nAs well as {5} (read) the text, the app translates it.\nIn addition to {6} (check) the answer, she asked a colleague.",
@@ -191,7 +191,7 @@ window.LESSONS["linking-addition"] = {
         { q: "Which one is right?", o: ["It is not only cheap but also easy to use.", "It is not only cheap but also easy using."], a: 0 },
         { q: "Which one is right?", o: ["The robot can not only clean but also cook.", "The robot can not only clean but also cooking."], a: 0 },
         { q: "Which one is right?", o: ["Not only fast but also the chatbot is cheap.", "The chatbot is not only fast but also cheap."], a: 1 }
-      ], why: "The two parts must be the same kind of word." },
+      , {"q": "Which one is right?", "o": ["She not only speaks English but also Chinese.", "She speaks not only English but also Chinese."], "a": 1}, {"q": "Which one is right?", "o": ["The tool is not only fast but also accurate.", "The tool is not only fast but also accuracy."], "a": 0}, {"q": "Which one is right?", "o": ["The chatbot not only answers questions but also writes poems.", "The chatbot not only answers questions but also writing poems."], "a": 0}, {"q": "Which one is right?", "o": ["Not only it saves time, but it also saves money.", "Not only does it save time, but it also saves money."], "a": 1}], why: "The two parts must be the same kind of word." },
     { type: "write", title: "Station 3 · Join", level: "Medium", instr: "Join the two sentences with <i>not only … but also</i>.", cz: "Spoj obě věty pomocí <i>not only … but also</i>.",
       example: "The agent is fast. It is reliable. → The agent is not only fast but also reliable.",
       items: [

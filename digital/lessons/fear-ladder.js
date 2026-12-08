@@ -63,7 +63,7 @@
         { q: "0. I was very scared when I heard the noise. → FEAR", a: ["When I heard the noise, I was full of fear.", "I felt a lot of fear when I heard the noise."] },
         { q: "1. She is scared of flying. → FEAR", a: ["She has a fear of flying.", "She has a real fear of flying."] },
         { q: "2. The film was frightening. → SCARED", a: ["I was scared by the film.", "The film made me scared.", "I felt scared watching the film."] },
-        { q: "3. The children were very scared of the big dog. → TERRIFIED", a: ["The big dog terrified the children.", "The children were terrified of the big dog."] }],
+        { q: "3. The children were very scared of the big dog. → TERRIFIED", a: ["The big dog terrified the children.", "The children were terrified of the big dog."] }, {"q": "4. I was very frightened in the old house. → TERRIFIED", "a": ["I was terrified in the old house.", "The old house terrified me."]}, {"q": "5. Spiders make my sister scared. → AFRAID", "a": ["My sister is afraid of spiders."]}, {"q": "6. The story frightened everyone. → SCARY", "a": ["The story was scary.", "Everyone thought the story was scary.", "It was a scary story."]}, {"q": "7. He was frightened of the dark as a child. → FEAR", "a": ["He had a fear of the dark as a child.", "As a child, he had a fear of the dark."]}],
         "Model item 0 aloud yourself, then hand over. Item 0 is never skipped. Student changes the key word: point to the capitals. Never give the first words."),
 
       first("1.2 Lucky or unlucky? · Part 1", "p1.m4a", "Listen. Which superstition is different in Britain?", null, "Poslouchej. Která pověra je v Británii jiná? Pak napiš tři slova, která jsi nezachytil/a."),
