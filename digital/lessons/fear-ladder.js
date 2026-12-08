@@ -213,7 +213,7 @@
           { q: "\"She waited with dread.\" means …", o: ["Čekala s tíživou hrůzou.", "Čekala s radostí.", "Čekala dlouho."], a: 0 },
           { q: "If you are petrified, you are …", o: ["trochu ospalý", "ztuhlý hrůzou", "velmi hladový"], a: 1 }] },
       { type: "story", lines: true, title: "Exercise 22", level: "Medium", instr: "Listen again. Fill the gaps with words from the box.", cz: "Poslouchej znovu. Doplň slova z rámečku.",
-        box: ["dread", "eerie", "explain", "mystery", "petrified", "search", "unnerving (extra)"],
+        box: ["dread", "eerie", "explain", "mystery", "petrified", "search", "unnerving"],
         text: "1. At home, the families waited with growing {1}.\n2. Finally, a {2} party went up the mountain.\n3. There was an {3} silence on the mountain.\n4. Many scientists have tried to {4} it.\n5. Something made them run. They were probably {5}.\n6. It is a spine-chilling {6}.\n7. Extra. The most {7} detail is still the tent.",
         answers: { 1: ["dread"], 2: ["search"], 3: ["eerie"], 4: ["explain"], 5: ["petrified"], 6: ["mystery"], 7: ["unnerving"] } },
       sayAgain("Exercise 23 · Say it again", [
@@ -257,7 +257,7 @@
           { q: "\"There was no evidence.\" means …", o: ["Nebyl žádný soudce.", "Nebyl žádný svědek.", "Nebyly žádné důkazy."], a: 2 },
           { q: "\"She claimed that it was true.\" means …", o: ["Tvrdila, že je to pravda.", "Doufala, že je to pravda.", "Ukázala, že je to pravda."], a: 0 }] },
       { type: "story", lines: true, title: "Exercise 27", level: "Medium", instr: "Listen again. Fill the gaps with words from the box.", cz: "Poslouchej znovu. Doplň slova z rámečku.",
-        box: ["claimed", "evidence", "guilty", "judge", "possessed", "trial", "sinister (extra)"],
+        box: ["claimed", "evidence", "guilty", "judge", "possessed", "trial", "sinister"],
         text: "1. Before this, a local family had said that their young son was {1} by a demon.\n2. The day after the killing, Lorraine Warren {2} that Johnson was possessed too.\n3. At the {3}, Johnson's lawyer first wanted to say that Johnson was not guilty because he was possessed.\n4. But the {4} refused.\n5. The judge said there was no {5} that possession could be a defence.\n6. In the end, the jury found Johnson {6} of manslaughter, not murder.\n7. Extra. It is a {7} story, but the only thing we know for sure is that a real man died.",
         answers: { 1: ["possessed"], 2: ["claimed"], 3: ["trial"], 4: ["judge"], 5: ["evidence"], 6: ["guilty"], 7: ["sinister"] } },
       sayAgain("Exercise 28 · Say it again", [

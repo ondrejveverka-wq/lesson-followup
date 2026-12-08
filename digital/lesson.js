@@ -366,7 +366,12 @@
     sec.append(box);
     var text = el("div", "story" + (b.lines ? " lines" : ""));
     if (b.heading) sec.append(el("h3", "sh", esc(b.heading)));
-    var html = esc(b.text).replace(/\{(\d+)\}/g, function (m, k) { return '<button type="button" class="gap" data-k="' + k + '" aria-label="Gap ' + k + '"><small>' + k + '</small><span class="gv"></span></button>'; });
+    /* typed gaps: when an answer is not a word in the box (e.g. box "notice", answer "noticed"), the student types; a tapped word goes in and can be changed */
+    var typed = !!b.answers && Object.keys(b.answers).some(function (k) { return ![].concat(b.answers[k]).some(function (a) { return (b.box || []).some(function (w) { return norm(w) === norm(a); }); }); });
+    if (typed) sec.append(el("p", "boxnote", "Tap a word, or type it. Then change its form if you need to."));
+    var html = esc(b.text).replace(/\{(\d+)\}/g, function (m, k) { return typed
+      ? '<span class="gap gt" data-k="' + k + '"><small>' + k + '</small><input class="gin" aria-label="Gap ' + k + '" autocomplete="off" autocapitalize="off" spellcheck="false"></span>'
+      : '<button type="button" class="gap" data-k="' + k + '" aria-label="Gap ' + k + '"><small>' + k + '</small><span class="gv"></span></button>'; });
     text.innerHTML = b.lines ? html.split("\n").map(function (l) { return "<p>" + l + "</p>"; }).join("") : "<p>" + html + "</p>";
     sec.append(text);
     var gaps = [].slice.call(text.querySelectorAll(".gap"));
@@ -382,10 +387,19 @@
       if (w) st.g[g.dataset.k] = w; else delete st.g[g.dataset.k];
       save();
       var shown = w && startOfSentence(g) ? w.charAt(0).toUpperCase() + w.slice(1) : w;
-      g.querySelector(".gv").textContent = shown || "";
+      if (typed) { var inp = g.querySelector("input"); if (inp.value !== (w || "")) inp.value = w || ""; }
+      else g.querySelector(".gv").textContent = shown || "";
       g.classList.toggle("full", !!w); g.classList.remove("ok", "bad");
     }
     gaps.forEach(function (g) {
+      if (typed) {
+        var inp = g.querySelector("input");
+        inp.addEventListener("input", function () { setGap(g, inp.value); });
+        inp.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); check.click(); } });
+        g.onclick = function () { if (picked && box.contains(picked)) { setGap(g, picked.dataset.w); pick(picked); inp.focus(); } };
+        dropZone(g, function (w) { if (w) { setGap(g, w); inp.focus(); } });
+        return;
+      }
       g.onclick = function () {
         if (picked && box.contains(picked)) { setGap(g, picked.dataset.w); pick(picked); }
         else if (g.dataset.v) setGap(g, "");
