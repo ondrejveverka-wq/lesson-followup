@@ -455,6 +455,8 @@ var LIB=[
 },
 {
 "id": "etsy-4579617834",
+"dig": "digital/lesson.html?l=planet-earth",
+"digl": "Digital lesson",
 "k": "etsy",
 "t": "Past perf. that shows grammar in context of space travel",
 "m": "Etsy · PDF",
