@@ -1351,7 +1351,7 @@ const TAG_RULES = [
   ['feelings', /feeling|emotion|fear/],
   ['Czech mistakes', /czech|false friend|přechodník/],
 ];
-const BIZ_RE = /business|office|meeting|negotiat|e-?mail|career|company|client/;
+const BIZ_RE = /business|office|meeting|negotiat|e-?mail|career|company|client|logistic|dispatch|with the boss/;
 function tagsOf(ex) {
   const t = String([ex.title, ex.pack, ex.description, ex.instructions, ex.topic].join(' ')).toLowerCase();
   const out = (ex.tags || []).slice();
@@ -1383,7 +1383,7 @@ function startIndex() {
       href: '../digital/lesson.html?l=' + encodeURIComponent(a.l) + '&only=' + a.id,
     }];
   }));
-  let level = 'all', type = 'all', pack = 'all', query = '', limit = 20;
+  let level = 'all', biz = 'all', type = 'all', pack = 'all', query = '', limit = 20;
   const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘']/g, '');
   entries.forEach(([, ex]) => { ex._tags = tagsOf(ex); });
   /* three layers to search: name and tags (best), description, then the sentences inside */
@@ -1413,7 +1413,7 @@ function startIndex() {
     document.querySelectorAll('.morewrap').forEach((m) => m.remove());
     const plain = query.split(/[\s\/,;+&]+/).filter((w) => w && !SEARCH_SKIP.has(w));
     const words = plain.map(finder), raw = plain.slice().sort().join(' ');
-    const pool = entries.filter(([, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || (level === 'business' ? busy(ex) : ex.level === level)) && (pack === 'all' || ex.pack === pack));
+    const pool = entries.filter(([, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || ex.level === level) && (biz === 'all' || (biz === 'biz' ? busy(ex) : !busy(ex))) && (pack === 'all' || ex.pack === pack));
     const rank = (any) => pool.map(([slug, ex], i) => [slug, ex, scoreOf(slug, ex, words, raw, any), i]).filter((x) => x[2] > 0).sort((x, y) => y[2] - x[2] || x[3] - y[3]);
     let shown = rank(false), near = false;
     if (!shown.length && words.length > 1) { shown = rank(true).slice(0, 40); near = shown.length > 0; }
@@ -1472,13 +1472,13 @@ function startIndex() {
   search.oninput = () => { query = fold(search.value.trim()); render(); };
   srow.append(search, count);
   filters.append(srow);
-  const group = (label, values, names, set) => {
+  const group = (label, values, names, set, allName) => {
     const row = el('div', 'frow');
     row.append(el('span', 'flabel', label));
     const btns = el('div', 'fbtns');
     row.append(btns);
     ['all', ...values].forEach((v) => {
-      const b = el('button', 'fbtn' + (v === 'all' ? ' on' : ''), v === 'all' ? 'All' : names[v] || v);
+      const b = el('button', 'fbtn' + (v === 'all' ? ' on' : ''), v === 'all' ? (allName || 'All') : names[v] || v);
       b.onclick = () => {
         set(v);
         row.querySelectorAll('.fbtn').forEach((x) => x.classList.toggle('on', x === b));
@@ -1490,7 +1490,9 @@ function startIndex() {
   };
   const levels = [...new Set(entries.map(([, e]) => e.level).filter(Boolean))].sort();
   const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t));
-  group('Level', levels.concat(entries.some(([, e]) => busy(e)) ? ['business'] : []), { business: '💼 Business English' }, (v) => (level = v));
+  group('Level', levels, {}, (v) => (level = v));
+  /* Business is its own switch, so it combines with a level (A1 + Business) */
+  if (entries.some(([, e]) => busy(e))) group('English', ['everyday', 'biz'], { everyday: 'Everyday', biz: '💼 Business' }, (v) => (biz = v), 'Both');
   group('Type', types, TYPES, (v) => (type = v));
   const packs = [...new Set(entries.map(([, e]) => e.pack).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   if (packs.length) {
