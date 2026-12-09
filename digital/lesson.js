@@ -892,6 +892,13 @@
   bar.append(toggle("🔍 Big text", "big", "dl-big", false));
   if (document.documentElement.requestFullscreen) bar.append(button("⛶ Full screen", "tg", function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); }));
   bar.append(button("🖨 Print", "tg", function () { window.print(); }));
+  if (L.pdfs && L.pdfs.length) {
+    var pdfBox = el("span", "pdfbox"), pdfList = el("span", "pdflist"); pdfList.hidden = true;
+    L.pdfs.forEach(function (f) { var a = el("a", "pdfl", "⬇ " + f.label); a.href = "lessons/" + slug + "/" + f.file; a.download = ""; a.target = "_blank"; a.rel = "noopener"; pdfList.append(a); });
+    var pdfBtn = button("⬇ PDF", "tg", function () { pdfList.hidden = !pdfList.hidden; });
+    pdfBtn.title = "Download the finished PDFs of this lesson";
+    pdfBox.append(pdfBtn, pdfList); bar.append(pdfBox);
+  }
   var wipe = button("🧹 Erase everything", "tg wipe", function () {
     if (!confirm("Erase everything in this lesson? All answers, notes, the score and the name are deleted. You can't undo this.")) return;
     store(KEY, null); S = { v: 1, name: "", secs: 0, b: {} }; clearTimeout(saveTimer);

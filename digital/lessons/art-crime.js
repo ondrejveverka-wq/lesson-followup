@@ -2,6 +2,7 @@
    Design: the PDF's charcoal, brass and white, with its ink drawings. Audio: the Standard tracks (00 name track, 01–04 parts, full story). */
 window.LESSONS = window.LESSONS || {};
 window.LESSONS["art-crime"] = {
+  pdfs: [{label:"Student Book (PDF)",file:"pdf/student-book.pdf"},{label:"Teacher Book (PDF)",file:"pdf/teacher-book.pdf"},{label:"Teacher Guide (PDF)",file:"pdf/teacher-guide.pdf"}],
   title: "The Vermeer in the Salt Mine",
   sub: "Art Crime Files · Case 1",
   level: "B1+–B2",

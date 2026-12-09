@@ -402,3 +402,4 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
   .lprintdoc table{border-collapse:collapse;width:100%}.lprintdoc td{border-top:1px solid #ccc;padding:3px 6px;vertical-align:top}
   .lprintdoc .lnotes{height:160px;border:1px solid #999}
 }
+@media print{input::placeholder,textarea::placeholder{color:transparent!important;opacity:0!important}input[type=text],input:not([type]),input[type=search],textarea{border:0!important;border-bottom:1px solid #555!important;background:transparent!important;box-shadow:none!important;border-radius:0!important}}
