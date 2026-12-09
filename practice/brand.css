@@ -111,7 +111,7 @@ body[data-sec="practice"]:not(.dig) .fin .stat b{color:#F5C842!important}body[da
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig){--nv-900:#FBF5E6;--nv-800:#FFFFFF;--nv-700:#F4ECDB;--nv-600:#E9DEC6;--nv-line:#E2D6BC;--cream:#0E1A33;--nv-muted:#5B5446;--lfgold:#8A6A2C;
   --m-line:rgba(14,26,51,.12);--m-line2:rgba(14,26,51,.22);--m-shadow:0 1px 2px rgba(14,26,51,.06),0 10px 24px -14px rgba(14,26,51,.18);--m-shadow-lg:0 24px 50px -24px rgba(14,26,51,.25);--m-ink2:#2A3550;
   --shadow:0 10px 24px -14px rgba(14,26,51,.2);background:#FBF5E6!important;color:#0E1A33!important;color-scheme:light}
-html:not(.ecb-night):has(body[data-sec="practice"]:not(.dig)){background:#FBF5E6!important}
+html:not(.ecb-night):has(body[data-sec="practice"]:not(.dig)){background:#0E1A33!important}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) a:not(.btn):not(.ex):not(.pltry):not(.bh-go){color:#0E1A33}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .wrap h1 em{color:#0E1A33;font-style:italic;background:linear-gradient(transparent 62%,#F5C842 62%,#F5C842 92%,transparent 92%)!important;padding:0 .06em}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.btn.ghost,.btn.backbtn){color:#0E1A33!important;border:1px solid rgba(14,26,51,.3)!important;background:#fff!important}
@@ -119,7 +119,7 @@ html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.btn.ghost,.btn.bac
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .pllink a{color:#0E1A33!important;border-color:rgba(14,26,51,.25)!important;background:#fff!important}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.pill,.lvl,.badge){background:#F7E7B0!important;color:#5A4410!important}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .packtag{color:#8A6A2C!important}
-html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .eyebrow{color:#8A6A2C!important;background:#F7E7B0!important;border-color:#EAD58F!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .eyebrow{color:#8A6A2C!important;background:none!important;border:0!important}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .workans{color:#0E1A33!important;background:#F7E7B0!important}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .workex{background:#FFFBEF!important;border-color:#EAD58F!important}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.opt,.lopt,.tile,.circ).bad,html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .gapin.bad{background:#FBE3DC!important;color:#8E2F1C!important;border-color:#E5A08F!important}
@@ -175,3 +175,29 @@ html:not(.ecb-night) body[data-sec="practice"]:not(.dig) #sec-ls .dsec-h a{color
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) #sec-ls .dl-card{background:#fff;border:1px solid #E2D6BC}
 html.ecb-night body[data-sec="practice"]:not(.dig) #sec-ls .dl-card{background:var(--nv-800);border:1px solid var(--nv-line);color:var(--cream)}
 html:has(body[data-sec="practice"]){scroll-padding-top:84px}#browse,#sec-ex,#sec-ls{scroll-margin-top:84px}
+/* 9 Dec v4: sub-pages (Goal playlist, Create): tidy top, labels, and no empty void */
+body[data-sec="practice"]:not(.dig) .wrap > p:has(> .backbtn){margin:28px 0 14px}
+body[data-sec="practice"]:not(.dig) .backbtn{display:inline-flex!important;align-items:center;min-height:40px!important;padding:0 16px!important;font:600 15px 'DM Sans',sans-serif!important;text-decoration:none!important;border-radius:999px!important;box-shadow:none!important}
+body[data-sec="practice"]:not(.dig) .wrap .eyebrow{display:block;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0 0 8px!important;font:700 12.5px/1.4 'DM Sans',sans-serif!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:var(--lfgold)!important}
+body[data-sec="practice"]:not(.dig) .wrap .eyebrow::before{display:none!important}
+.plhow{list-style:none;padding:0;margin:26px 0 10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:s}
+@media (max-width:760px){.plhow{grid-template-columns:1fr}}
+.plhow li{counter-increment:s;background:var(--nv-800);border:1px solid var(--nv-line);border-radius:18px;padding:18px 18px 16px;color:var(--cream)}
+.plhow li::before{content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--ly);color:#0E1A33;font-weight:700;margin-bottom:10px}
+.plhow b{display:block;font:700 18px 'Gelasio',Georgia,serif;margin-bottom:4px}
+.plhow span{color:var(--nv-muted);font-size:15px;line-height:1.5}
+body[data-sec="practice"]:not(.dig) .wrap{padding-bottom:56px}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .plex button{background:#F4ECDB!important;color:#0E1A33!important;border:1px solid #E2D6BC!important}
+html.ecb-night body[data-sec="practice"]:not(.dig) .plex button{background:#1F3158!important;color:#F2E6CA!important}
+/* Create + Playlist boxes follow the theme (white in light, navy in dark) */
+body[data-sec="practice"]:not(.dig) :is(.cbox,.cdone,.plbox,.plitem,.plstep a,.kind label){background:var(--nv-800)!important;color:var(--cream)!important;border:1px solid var(--nv-line)!important}
+body[data-sec="practice"]:not(.dig) .kind label:has(input:checked){border:2px solid var(--ly)!important;background:var(--nv-700)!important}
+body[data-sec="practice"]:not(.dig) :is(.kind b,.cbox label.f,.cdone h2,.pltx b,.plstep b){color:var(--cream)!important}
+body[data-sec="practice"]:not(.dig) :is(.kind small,.cbox label.f small,.cnote,.pltx small,.plstep small,.plhint){color:var(--nv-muted)!important}
+body[data-sec="practice"]:not(.dig) :is(.cbox input[type=text],.cbox input[type=email],.cbox input[type=number],.cbox select,.cbox textarea,.plrow input[type=text],.plrow select){background:var(--nv-700)!important;color:var(--cream)!important;border:1.5px solid var(--nv-line)!important}
+body[data-sec="practice"]:not(.dig) :is(.cbox,.plrow) :is(input,textarea)::placeholder{color:var(--nv-muted);opacity:.85}
+body[data-sec="practice"]:not(.dig) :is(.chips button,.plex button){background:var(--nv-700)!important;color:var(--cream)!important;border:1px solid var(--nv-line)!important}
+body[data-sec="practice"]:not(.dig) .plno{background:var(--ly)!important;color:#0E1A33!important}
+body[data-sec="practice"]:not(.dig) :is(.plpv,.pltry){color:var(--ly)!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.plpv,.pltry){color:#8A6A2C!important}
+body[data-sec="practice"]:not(.dig) .plitem input{accent-color:#F5C842;width:20px;height:20px;flex:none}

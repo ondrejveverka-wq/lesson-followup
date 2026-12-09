@@ -9,7 +9,7 @@ body[data-sec="tool"],body[data-sec="lessons"]{
   --z:#0E1A33;--z-soft:#F7E7B0;--z-ink:#0E1A33;--z-on:#0E1A33;--yellow-soft:#F7E7B0;--yellow-ink:#0E1A33;
   --accent:#F5C842;--accent-d:#E2B42F;--on-accent:#0E1A33;--ly-bg:#FBF5E6;--ly-bg2:#F4EBD6;
   background:#FBF5E6!important;color:#0E1A33;font-family:'DM Sans',Inter,system-ui,sans-serif!important}
-html:has(body[data-sec="tool"]),html:has(body[data-sec="lessons"]){background:#FBF5E6}
+html:has(body[data-sec="tool"]),html:has(body[data-sec="lessons"]){background:#0E1A33}
 body:is([data-sec="tool"],[data-sec="lessons"]) :is(main,section,.hero,.band,.libsec){background-color:transparent}
 body:is([data-sec="tool"],[data-sec="lessons"]) :is(.hero,.wrap)::before,body:is([data-sec="tool"],[data-sec="lessons"]) .hero::after{display:none!important}
 body:is([data-sec="tool"],[data-sec="lessons"]) :is(h1,h2,h3,.h-hero,.h-sec,.brand){font-family:'Gelasio',Georgia,serif!important;letter-spacing:-.01em;color:#0E1A33}
