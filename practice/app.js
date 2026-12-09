@@ -1064,6 +1064,7 @@ function startPlayer() {
     progress: (n, total) => (fill.style.width = (total ? (n / total) * 100 : 0) + '%'),
     finish: (msg, great, sc) => {
       if (great) confetti();
+      if (window.lfStat) window.lfStat('done/' + slug, 'Finished: ' + ex.title); /* private stats: who finished, not just opened (assets/stats.js) */
       const secs = Math.round((Date.now() - started) / 1000);
       const time = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;
       const o = el('div', 'fin');

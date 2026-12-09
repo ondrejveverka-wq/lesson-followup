@@ -35,6 +35,8 @@
     '@media(max-width:420px){' + F + ' .lff-in{grid-template-columns:1fr}}' +
     'html.lf-dark body footer.lff{filter:none!important}' +
     '@media print{' + F + '{display:none!important}}';
+  /* private visit counts, cookie-free (assets/stats.js, 9 Dec 2026) */
+  if (!window.lfStat) { var gs = document.createElement('script'); gs.src = R + 'assets/stats.js?v=1'; gs.async = true; document.head.append(gs); }
   function put() {
     if (document.querySelector('.lff')) return;
     var st = document.createElement('style'); st.textContent = css; document.head.append(st);
@@ -43,9 +45,10 @@
     if (old) old.replaceWith(f); else document.body.append(f);
     note();
   }
-  /* one-time notice (9 Dec 2026): no cookies, no tracking; only the visitor's own settings are saved in this browser */
+  /* one-time notice (9 Dec 2026): no cookies, no ads; anonymous visit counts (GoatCounter); own settings stay in this browser.
+     Key lf-ok2 (was lf-ok) so earlier visitors see the updated wording once. */
   function note() {
-    var seen; try { seen = localStorage.getItem('lf-ok'); } catch (e) { return; }
+    var seen; try { seen = localStorage.getItem('lf-ok2'); } catch (e) { return; }
     if (seen || document.querySelector('.lfok') || window.self !== window.top) return;
     var st = document.createElement('style');
     st.textContent = '.lfok{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:80;width:min(640px,calc(100% - 24px));display:flex;gap:14px;align-items:center;background:#0E1A33;color:#F2E6CA;border:1px solid #2C3F69;border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px -16px rgba(0,0,0,.55);font:15px/1.45 "DM Sans",Inter,system-ui,sans-serif;animation:lfokin .45s ease-out both}' +
@@ -54,8 +57,8 @@
     document.head.append(st);
     var b = document.createElement('div'); b.className = 'lfok'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'About cookies'); b.setAttribute('translate', 'no');
     var root = /\/(practice|digital)\//.test(location.pathname) ? '../' : '';
-    b.innerHTML = '<p>☕ No tracking, no ads, no tracking cookies. This site only saves your coffee card and settings in this browser, and they never leave your device. <a href="' + root + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
-    b.querySelector('button').onclick = function () { try { localStorage.setItem('lf-ok', '1'); } catch (e) {} b.remove(); };
+    b.innerHTML = '<p>☕ No cookies, no ads, no personal data. I only count visits anonymously, to see which exercises are used. Your coffee card and settings stay in this browser. <a href="' + root + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
+    b.querySelector('button').onclick = function () { try { localStorage.setItem('lf-ok2', '1'); } catch (e) {} b.remove(); };
     document.body.append(b);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', put); else put();
