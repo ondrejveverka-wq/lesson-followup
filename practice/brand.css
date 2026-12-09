@@ -266,3 +266,12 @@ html:not(.zz) body[data-sec="practice"] .bucket .chip.ok{background:#22A05A!impo
 html:not(.zz) body[data-sec="practice"] .pool .chip.bad{background:#D9472B!important;border-color:#D9472B!important;color:#fff!important;animation:shake .4s}
 /* 9 Dec: the speaking question (🗣️) was white on white with only a curved left border showing, which looked like a stray "(" */
 html:not(.zz) body[data-sec="practice"]:not(.dig) .askq{background:color-mix(in srgb,#F5C842 16%,transparent)!important;border:0!important;border-left:4px solid #F5C842!important;border-radius:4px 12px 12px 4px!important;color:var(--cream)!important;text-align:left;padding:10px 14px!important}
+/* Flip cards: visible way to flip and to finish (9 Dec 2026) */
+.fliptip{text-align:center;margin:14px 0 6px;opacity:.75;font-size:15px}
+.flipshow{display:block;margin:8px auto 0}
+.flipjudge{justify-content:center;gap:12px;margin-top:10px}
+.flipjudge[hidden],.flipshow[hidden]{display:none!important}
+body[data-sec="practice"] .face{flex-direction:column}
+body[data-sec="practice"] .face.back{background:#0E1A33!important;color:#FBF5E6!important}
+html.ecb-night body[data-sec="practice"] .face.back{background:#F5C842!important;color:#0E1A33!important}
+@media (max-width:600px){body[data-sec="practice"] .flipwrap + .fliptip ~ .nav{flex-wrap:wrap;gap:8px}body[data-sec="practice"] .flipwrap ~ .nav .stepno{order:-1;flex-basis:100%;text-align:center}}

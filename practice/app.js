@@ -672,19 +672,46 @@ function listenAgain(ex, au) {
 
 /* ---------- FLIP CARDS: front/back study ---------- */
 function runFlip(ex, stage, h) {
+  /* Flip cards: see the front, guess, flip (tap the card or the button), then say if you knew it.
+     The last card ends with the result card (fixed 9 Dec 2026: before this, the cards looped for ever). */
   let cards = ex.cards.slice();
   let n = 0;
+  let known = {};
   const wrap = el('div', 'flipwrap');
   const flip = el('div', 'flip');
   const front = el('div', 'face front');
   const back = el('div', 'face back');
   flip.append(front, back);
+  flip.setAttribute('role', 'button');
+  flip.tabIndex = 0;
+  flip.title = 'Tap to flip the card';
   wrap.append(flip);
+  const tip = el('p', 'fliptip', '👆 Say the word, then tap the card to check.');
+  const show = el('button', 'btn go flipshow', '🔄 Show the word');
+  const yes = el('button', 'btn go', '✓ I knew it');
+  const no = el('button', 'btn ghost', '✗ Not yet');
+  const judge = el('div', 'row flipjudge');
+  judge.append(no, yes);
   const nav = el('div', 'nav');
   const prev = el('button', 'btn ghost', '← Back');
   const shuf = el('button', 'btn ghost', '🔀 Shuffle');
   const nextb = el('button', 'btn', 'Next →');
-  nav.append(prev, shuf, nextb);
+  const count = el('span', 'stepno');
+  nav.append(prev, shuf, count, nextb);
+  const finish = () => {
+    const ids = Object.keys(known);
+    const right = ids.filter((k) => known[k]).length;
+    cards.forEach((c, i) => { if (known[c[1]] === false) h.miss(`${String(c[0]).startsWith('img:') ? '(picture)' : c[0]} → ${c[1]}`); });
+    h.progress(cards.length, cards.length);
+    h.finish(`You knew ${right} of ${cards.length} cards.`, right >= cards.length * 0.7, { right, total: cards.length, wrong: cards.length - right });
+  };
+  const state = () => {
+    const on = flip.classList.contains('on');
+    show.hidden = on;
+    judge.hidden = !on;
+    show.textContent = '🔄 Show the word';
+    nextb.textContent = n === cards.length - 1 ? 'Finish ✓' : 'Next →';
+  };
   const paint = () => {
     flip.classList.remove('on');
     const [a, b, note] = cards[n];
@@ -694,18 +721,27 @@ function runFlip(ex, stage, h) {
       front.classList.toggle('hasimg', a.startsWith('img:'));
       if (note) back.append(el('small', '', note));
     }, 120);
-    h.progress(n + 1, cards.length);
+    count.textContent = `${n + 1} / ${cards.length}`;
+    prev.disabled = n === 0;
+    h.progress(n, cards.length);
+    state();
   };
-  flip.onclick = () => flip.classList.toggle('on');
-  prev.onclick = () => { n = (n - 1 + cards.length) % cards.length; paint(); };
-  nextb.onclick = () => { n = (n + 1) % cards.length; paint(); };
-  shuf.onclick = () => { cards = shuffle(cards); n = 0; paint(); };
+  const go = (k) => { if (k >= cards.length) return finish(); n = Math.max(0, k); paint(); };
+  const toggle = () => { flip.classList.toggle('on'); state(); };
+  flip.onclick = toggle;
+  show.onclick = toggle;
+  yes.onclick = () => { known[cards[n][1]] = true; go(n + 1); };
+  no.onclick = () => { known[cards[n][1]] = false; go(n + 1); };
+  prev.onclick = () => go(n - 1);
+  nextb.onclick = () => go(n + 1);
+  shuf.onclick = () => { cards = shuffle(cards); known = {}; go(0); };
   document.addEventListener('keydown', (e) => {
+    if (e.target.tagName === 'INPUT' || document.querySelector('.fin')) return;
     if (e.key === 'ArrowRight') nextb.click();
-    if (e.key === 'ArrowLeft') prev.click();
-    if (e.key === ' ') { e.preventDefault(); flip.click(); }
+    if (e.key === 'ArrowLeft' && !prev.disabled) prev.click();
+    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggle(); }
   });
-  stage.append(wrap, nav);
+  stage.append(wrap, tip, show, judge, nav);
   paint();
 }
 
@@ -737,13 +773,14 @@ function runSpeak(ex, stage, h) {
     q.textContent = it.q;
     ans.textContent = ''; ans.hidden = true; help.textContent = ''; help.hidden = true;
     hint.hidden = !it.help; reveal.textContent = '💬 Show a possible answer'; hint.textContent = '💡 Need ideas?';
-    h.progress(n + 1, items.length);
+    nextb.textContent = n === items.length - 1 ? 'Finish ✓' : 'Next →';
+    h.progress(n, items.length);
   };
   /* click once to show, click again to hide */
   reveal.onclick = () => { const on = ans.hidden; ans.textContent = items[n].a; ans.hidden = !on; reveal.textContent = on ? '🙈 Hide the answer' : '💬 Show a possible answer'; };
   hint.onclick = () => { const on = help.hidden; help.textContent = items[n].help; help.hidden = !on; hint.textContent = on ? '🙈 Hide ideas' : '💡 Need ideas?'; };
   prev.onclick = () => { n = (n - 1 + items.length) % items.length; paint(); };
-  nextb.onclick = () => { n = (n + 1) % items.length; paint(); };
+  nextb.onclick = () => { if (n === items.length - 1) { h.progress(items.length, items.length); h.finish(`You talked about ${items.length} questions. Well done!`, true); return; } n += 1; paint(); };
   shuf.onclick = () => { items = shuffle(items); n = 0; paint(); };
   document.addEventListener('keydown', (e) => {
     if (e.target.tagName === 'INPUT') return;
