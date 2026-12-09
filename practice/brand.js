@@ -91,19 +91,26 @@
       note.textContent = ''; note.classList.remove('czh');
       go.href = 'e/' + encodeURIComponent(cur.slug) + '.html';
     }
-    function step() {
-      var os = opts.children, a = cur.it.answer;
-      var cur_ = demo.querySelector('.bd-cur');
-      if (ph === 1 && os[a]) { os[a].classList.add('hl'); if (cur_) { cur_.style.transform = 'translate(' + (os[a].offsetLeft + os[a].offsetWidth * 0.7) + 'px,' + (os[a].offsetTop + os[a].offsetHeight * 0.55) + 'px)'; cur_.classList.add('on'); } }
-      if (ph === 2 && os[a]) { os[a].classList.remove('hl'); os[a].classList.add('ok'); if (cur_) { cur_.classList.remove('tap'); void cur_.offsetWidth; cur_.classList.add('tap'); } }
-      if (ph === 4 && cur_) cur_.classList.remove('on');
-      if (ph === 3 && cur.it.explain) { note.textContent = cur.it.explain; note.classList.toggle('czh', CZ.test(cur.it.explain)); }
-      bar.style.width = ((ph + 1) * 25) + '%';
-      ph = (ph + 1) % 5;
-      if (ph === 0) { i++; show(); }
+    /* each question is a little script: sometimes a wrong tap first (red), then the right one (green) */
+    var seq = [], k = 0;
+    function plan() {
+      var a = cur.it.answer, n = cur.it.options.length, w = -1;
+      if (i % 2 === 1 && n > 1) { w = (a + 1 + Math.floor(Math.random() * (n - 1))) % n; }
+      seq = w > -1 ? [['move', w], ['tap', w, 'bad'], ['wait'], ['move', a], ['tap', a, 'ok'], ['note'], ['wait'], ['next']]
+                   : [['move', a], ['tap', a, 'ok'], ['note'], ['wait'], ['next']];
+      k = 0;
     }
-    show();
-    if (!reduce) setInterval(step, 1500); else { ph = 2; step(); ph = 3; step(); }
+    function step() {
+      var os = opts.children, cur_ = demo.querySelector('.bd-cur'), s2 = seq[k] || ['next'];
+      if (s2[0] === 'move' && os[s2[1]]) { [].forEach.call(os, function (o) { o.classList.remove('hl'); }); os[s2[1]].classList.add('hl'); if (cur_) cur_.style.transform = 'translate(' + (os[s2[1]].offsetLeft + os[s2[1]].offsetWidth * 0.7) + 'px,' + (os[s2[1]].offsetTop + os[s2[1]].offsetHeight * 0.55) + 'px)'; }
+      if (s2[0] === 'tap' && os[s2[1]]) { os[s2[1]].classList.remove('hl'); os[s2[1]].classList.add(s2[2]); if (cur_) { cur_.classList.remove('tap'); void cur_.offsetWidth; cur_.classList.add('tap'); } }
+      if (s2[0] === 'note' && cur.it.explain) { note.textContent = cur.it.explain; note.classList.toggle('czh', CZ.test(cur.it.explain)); }
+      k++;
+      bar.style.width = Math.min(100, (k / seq.length) * 100) + '%';
+      if (s2[0] === 'next') { i++; show(); plan(); bar.style.width = '0%'; }
+    }
+    show(); plan();
+    if (!reduce) setInterval(step, 1300); else { seq = [['move', cur.it.answer], ['tap', cur.it.answer, 'ok'], ['note']]; step(); step(); step(); }
   };
 
   /* opening animation: once per visit to the site */
