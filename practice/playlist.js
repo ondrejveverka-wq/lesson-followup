@@ -17,7 +17,7 @@
     [/restaurant|food|order|menu|eat|dinner/, ['Food and drink', 'Polite English: dinner with the boss', 'Numbers and prices', 'Much, many, some, any']],
     [/shop|buy|price|money|bank/, ['Shopping', 'Numbers and prices', 'Money and banking', 'Much, many, some, any']],
     [/interview|job|cv|career|work/, ['Introducing yourself', 'Describe the Job', 'Work and jobs (B1)', 'Personality', 'Present Perfect', 'Phrasal verbs for work and life (B2)']],
-    [/meeting|e-?mail|business|client|office|call|negotiat|logistic|dispatch/, ['Business English: e-mails', 'Business English: meetings and phone calls', 'Business English: words and collocations', 'Business English: negotiating', 'Giving feedback', 'Dispatch Desk', 'Formal or informal?']],
+    [/meeting|e-?mail|business|client|office|call|negotiat|logistic|dispatch/, ['Business English: e-mails', 'Business English: meetings and phone calls', 'Business English: words and collocations', 'Business English: negotiating', 'Giving feedback', 'Dispatch Desk', 'Formal or informal?', 'Listening: business English']],
     [/b1|pet|preliminary|cambridge|exam/, ['B1 Preliminary: exam practice', 'Linking words', 'Agreeing and disagreeing', 'Speaking for teens (B1)', 'Czech false friends', 'Typical Czech mistakes']],
     [/c1|cae|advanced/, ['C1 Speaking: Linking & Interaction', 'Formal or informal?', 'Idioms (C1)', 'Inversion: Never have I…', 'Cleft sentences: What I need is…', 'Strong collocations (C1)']],
     [/past|yesterday|last (week|year|weekend)|went|did|story/, ['Step by step: past simple', 'Step by step: was / were', 'Past simple: regular and irregular', 'Talking about the past', 'Past simple and past continuous', 'Vacation Series']],
@@ -31,7 +31,7 @@
     [/compar|better|bigger|than/, ['Step by step: comparatives and superlatives', 'Comparing Adjectives', 'Superlatives: the biggest, the best']],
     [/linking|because|although|however/, ['Conjunctions: and, but, so, because', 'Linking words']],
     [/family|brother|sister|his|her\b/, ['Family Trees', 'Possessives and pronouns', 'Possessive \'s and whose']],
-    [/clock|telling the time|\bdates?\b|days and months|\bnumbers?\b|prices?\b/, ['Telling the time', 'Days, months and dates', 'Numbers and prices']],
+    [/clock|telling the time|\bdates?\b|days and months|\bnumbers?\b|prices?\b|ranking|first.*second|ordinal|favou?rite/, ['Telling the time', 'Days, months and dates', 'Numbers and prices', 'Rankings: first, second, third']],
     [/czech|typical mistake|false friend/, ['Typical Czech mistakes', 'Czech false friends', 'be or do? I’m not / I don’t']],
     [/listen/, ['Listening: true stories']],
   ];

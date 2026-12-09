@@ -380,3 +380,25 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 /* Narrow screens: the title gets its own full row under the buttons, so it is never squeezed into a tall column */
 .top{row-gap:10px}.top .title{order:5;flex:1 1 100%}
 @media (max-width:480px){.top{gap:8px}.top .btn{font-size:14px;padding:8px 11px;min-height:0}.top .presbtn,.top .btn[title="Full screen"]{display:none}}
+
+/* listening: vocabulary bank, matching task, print version */
+.lbank{background:#F2F6FD;border:1px solid #D3E2FB;border-radius:14px;padding:10px 16px;margin:12px 0}
+.lbank summary{cursor:pointer;font-weight:700;color:#174BB0}
+.lbank table{border-collapse:collapse;width:100%;font-size:15px;margin-top:8px}
+.lbank td{padding:6px 8px;vertical-align:top;border-top:1px solid #D3E2FB}
+.lbank .lex{display:block;color:#6b6676;margin-top:2px}.lbank .lcz{color:#6b6676;font-style:italic;white-space:nowrap}
+.lbank .btn{margin-top:12px}
+.lmatch{margin-top:10px}
+.lmrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:8px 10px;border-radius:10px;background:#fff;margin:6px 0;border:2px solid transparent}
+.lmrow .lmdef{flex:1 1 260px}
+.lmrow select{font:inherit;padding:8px 10px;border-radius:10px;border:2px solid rgba(31,42,68,.15);background:#fff}
+.lmrow.ok{border-color:#2E8B57;background:#EAF6EF}.lmrow.bad{border-color:#C0392B;background:#FBEBE8}
+.lprintdoc{display:none}
+@media print{
+  body.printing-listen > *:not(.lprintdoc){display:none!important}
+  body.printing-listen .lprintdoc{display:block!important;font:14px/1.5 Georgia,serif;color:#000;background:#fff;padding:0}
+  .lprintdoc h1{font-size:24px;margin:0 0 4px}.lprintdoc h2{font-size:16px;margin:18px 0 6px;border-bottom:1px solid #999}
+  .lprintdoc ul{list-style:none;padding-left:14px;margin:2px 0 8px}.lprintdoc li{break-inside:avoid}
+  .lprintdoc table{border-collapse:collapse;width:100%}.lprintdoc td{border-top:1px solid #ccc;padding:3px 6px;vertical-align:top}
+  .lprintdoc .lnotes{height:160px;border:1px solid #999}
+}

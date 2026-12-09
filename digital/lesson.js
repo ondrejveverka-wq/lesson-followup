@@ -784,10 +784,10 @@
     sec.append(d);
   }
   function reportLink(sec, b) {
-    var a = el("a", "flag", "⚑ Report a problem");
+    var a = el("a", "flag", "🐞 Flag bug · Report a problem");
     var subj = "Problem in a digital lesson: " + L.title;
     a.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent("Lesson: " + L.title + "\nPart: " + b.title + "\nLink: " + location.origin + location.pathname + "?l=" + slug + "\n\nWhat is wrong:\n");
-    a.title = "Tell Ondřej about a mistake in this part";
+    a.title = "Found a bug or a mistake? Tell Ondřej";
     sec.append(a);
   }
 

@@ -435,6 +435,46 @@ function runListen(ex, stage, h) {
   au.addEventListener('error', () => { missing.textContent = 'The recording is coming soon. For now, read the text below and answer.'; tbox.hidden = false; tbtn.style.display = 'none'; });
   card.append(pl, missing);
   card.append(el('p', 'meta', 'Listen and answer. You can listen as many times as you like.'));
+  /* vocabulary bank (open it before you listen) + a hidden "match the word to its definition" task */
+  if (ex.words && ex.words.length) {
+    const vb = el('details', 'lbank');
+    vb.append(el('summary', '', '📘 Vocabulary bank: words that help you understand'));
+    const vt = el('table', '');
+    ex.words.forEach(([w, d, e, cz]) => {
+      const tr = el('tr', ''); const a = el('td', ''); a.append(el('b', '', w)); tr.append(a);
+      const b = el('td', ''); b.append(d); if (e) b.append(el('i', 'lex', e)); tr.append(b);
+      if (cz) tr.append(el('td', 'lcz', cz));
+      vt.append(tr);
+    });
+    vb.append(vt);
+    const mbtn = el('button', 'btn ghost', '🧩 Match the words to their meanings');
+    mbtn.type = 'button';
+    const mbox = el('div', 'lmatch'); mbox.hidden = true;
+    mbtn.onclick = () => { mbox.hidden = !mbox.hidden; mbtn.textContent = mbox.hidden ? '🧩 Match the words to their meanings' : '🧩 Hide the matching task'; };
+    const names = ex.words.map((x) => x[0]);
+    const order = shuffle(ex.words.map((x, i) => i));
+    const sels = [];
+    mbox.append(el('p', 'meta', 'Choose the word that matches each meaning.'));
+    order.forEach((i, k) => {
+      const r = el('div', 'lmrow');
+      r.append(el('span', 'lmdef', (k + 1) + '. ' + ex.words[i][1]));
+      const sel = el('select', 'fsel'); sel.append(new Option('…', ''));
+      shuffle(names.slice()).forEach((nme) => sel.append(new Option(nme, nme)));
+      sel.onchange = () => { r.classList.remove('ok', 'bad'); };
+      sels.push([sel, i, r]); r.append(sel); mbox.append(r);
+    });
+    const mout = el('p', 'hint', '');
+    const mcheck = el('button', 'btn', 'Check');
+    mcheck.type = 'button';
+    mcheck.onclick = () => {
+      let right = 0;
+      sels.forEach(([sel, i, r]) => { const ok = sel.value === ex.words[i][0]; if (ok) right++; r.classList.toggle('ok', ok); r.classList.toggle('bad', !!sel.value && !ok); });
+      mout.textContent = right === sels.length ? '✓ All right! Now listen again with these words in mind.' : `${right} of ${sels.length} right. Fix the red ones.`;
+    };
+    mbox.append(mout, mcheck);
+    vb.append(mbtn, mbox);
+    card.append(vb);
+  }
   const qs = el('ol', 'lqs');
   const picks = [];
   ex.items.forEach((it, n) => {
@@ -456,6 +496,35 @@ function runListen(ex, stage, h) {
   const check = el('button', 'btn', 'Check');
   row.append(check);
   card.append(out, row);
+  /* print: the text, the questions and the words on paper, no answers marked */
+  const pbtn = el('button', 'btn ghost', '🖨 Print the text and questions');
+  pbtn.type = 'button';
+  pbtn.onclick = () => {
+    const old = document.querySelector('.lprintdoc'); if (old) old.remove();
+    const d = el('div', 'lprintdoc');
+    d.append(el('h1', '', ex.title), el('p', 'meta', `${ex.level || ''} · Listening · ${location.href.split('#')[0]}`));
+    if (ex.before) d.append(el('p', '', 'Before you listen: ' + ex.before));
+    d.append(el('h2', '', 'Questions'));
+    const ol = el('ol', '');
+    ex.items.forEach((it) => { const li = el('li', ''); li.append(el('b', '', it.q)); const u = el('ul', ''); it.options.forEach((o) => u.append(el('li', '', '☐ ' + o))); li.append(u); ol.append(li); });
+    d.append(ol);
+    if (ex.words && ex.words.length) {
+      d.append(el('h2', '', 'Vocabulary'));
+      const t = el('table', '');
+      ex.words.forEach(([w, df, e, cz]) => { const tr = el('tr', ''); const a = el('td', ''); a.append(el('b', '', w)); const b = el('td', '', df + (e ? ' · ' + e : '')); tr.append(a, b); if (cz) tr.append(el('td', '', cz)); t.append(tr); });
+      d.append(t);
+    }
+    d.append(el('h2', '', 'Text'));
+    ex.lines.forEach(([who, t]) => { const p = el('p', 'tl'); p.append(el('b', '', who + ': '), t); d.append(p); });
+    if (ex.ask) d.append(el('p', '', 'Speaking: ' + ex.ask));
+    d.append(el('h2', '', 'My notes'), el('div', 'lnotes', ''));
+    document.body.append(d);
+    document.body.classList.add('printing-listen');
+    const done = () => { document.body.classList.remove('printing-listen'); d.remove(); window.removeEventListener('afterprint', done); };
+    window.addEventListener('afterprint', done);
+    window.print();
+  };
+  row.append(pbtn);
   /* after checking: the text and the words */
   const tbtn = el('button', 'btn ghost', '📄 Show the text');
   const tbox = el('div', 'ltext');
