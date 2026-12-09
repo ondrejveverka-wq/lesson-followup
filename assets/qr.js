@@ -2,7 +2,9 @@
    Needs assets/qrcode.js (qrcode-generator, MIT, Kazuhiko Arase). Pages with <body data-qr="float"> get a floating button;
    the practice player adds its own button to the top bar and calls lfShowQR(). */
 (function () {
-  function url() { return location.href.split('#')[0]; }
+  /* the QR link carries ?ref=qr, so the private stats show visits from QR codes separately (assets/stats.js) */
+  function url() { var u = new URL(location.href); u.hash = ''; if (!u.searchParams.get('ref')) u.searchParams.set('ref', 'qr'); return u.href; }
+  function shown() { var u = new URL(url()); u.searchParams.delete('ref'); return u.href.replace(/^https?:\/\//, ''); }
   function close(o) { o.remove(); document.removeEventListener('keydown', o._k); }
   window.lfShowQR = function () {
     if (typeof qrcode !== 'function') return;
@@ -11,7 +13,7 @@
     var b = document.createElement('div'); b.className = 'lfqr-box';
     var h = document.createElement('p'); h.className = 'lfqr-h'; h.textContent = 'Scan to open this on your phone';
     var img = document.createElement('div'); img.className = 'lfqr-img'; img.innerHTML = q.createSvgTag({ cellSize: 8, margin: 2, scalable: true });
-    var u = document.createElement('p'); u.className = 'lfqr-u'; u.textContent = url().replace(/^https?:\/\//, '');
+    var u = document.createElement('p'); u.className = 'lfqr-u'; u.textContent = shown();
     var x = document.createElement('button'); x.type = 'button'; x.className = 'lfqr-x'; x.textContent = 'Close';
     x.onclick = function () { close(o); };
     o.onclick = function (e) { if (e.target === o) close(o); };
