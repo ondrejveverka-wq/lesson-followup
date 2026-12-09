@@ -8,7 +8,11 @@
       cz: "Fakt, příběh, nebo to nikdo neví jistě? Přetáhni každou větu do sloupce. Pak ji řekni nahlas.", teacher: teacher, cols: FSN, items: items };
   }
   function sayAgain(title, items, teacher) {
+    /* item 0 is the worked example (shown, not scored); the list numbers itself, so drop "1. " from the text */
+    var ex0 = items[0] && /^0\.\s/.test(items[0].q) ? items.shift() : null;
+    items = items.map(function (it) { return Object.assign({}, it, { q: it.q.replace(/^\d+\.\s*/, "") }); });
     return { type: "write", title: title, level: "Hard",
+      example: ex0 ? ex0.q.replace(/^0\.\s*/, "").replace(/\s*→\s*(\S+)\s*$/, " (<b>$1</b>)") + " → <i>" + ex0.a[0] + "</i>" : undefined,
       instr: "Write the sentence again with the <b>key word</b>. Keep the meaning. Do not change the key word.",
       cz: "Přepiš větu s klíčovým slovem. Zachovej význam. Klíčové slovo neměň.",
       teacher: teacher || "Student changes the key word: point to the capitals, repeat the item. Stuck: ask what kind of word the key word is and where it can go. Never give the first words.",

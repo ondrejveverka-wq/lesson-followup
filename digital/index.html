@@ -11,13 +11,15 @@
 <link rel="icon" type="image/svg+xml" href="../assets/favicon-practice.svg?v=6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=11"><link rel="stylesheet" href="lesson.css?v=24"><link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><script src="../assets/footer.js?v=7" defer></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500;1,700&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/brand-dig.css?v=3"><script src="../assets/mode.js?v=1"></script></head>
+<link rel="stylesheet" href="../assets/style.css?v=11"><link rel="stylesheet" href="lesson.css?v=24"><link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><script src="../assets/footer.js?v=8" defer></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500;1,700&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/brand-dig.css?v=4"><script src="../assets/mode.js?v=1"></script></head>
 <body data-sec="practice" class="t-practice dig dig-index"><div class="topswitch" role="navigation" aria-label="Choose a section">
-<a class="ts-practice" href="../practice/index.html" aria-current="page"><b>Practice</b><span>Exercises and digital lessons for students</span></a><a class="ts-lessons" href="../lessons.html"><b>For teachers</b><span>Lesson plans and the follow-up tool</span></a></div>
+<a class="ts-practice" href="../practice/index.html"><b>Practice</b><span>Exercises and digital lessons for students</span></a><a class="ts-lessons" href="../lessons.html" aria-current="page"><b>For teachers</b><span>Lesson plans and the follow-up tool</span></a>
+<nav class="ts-sub" aria-label="For teachers"><a href="../lessons.html">Lesson plans</a><a href="../tool.html">Follow-up tool</a><a href="index.html" aria-current="page">Digital lessons</a></nav></div>
 <main class="wrapl">
 <header class="lhead"><a class="back" href="../practice/index.html">← Back to Practice</a>
 <p class="eyebrow">Digital lessons</p><h1>Whole lessons, made <em>clickable</em>.</h1>
 <p class="summary">Each lesson looks like its PDF, but you click, drag, listen and play. Use it on a projector, a shared screen online, or alone on a phone. Your answers and notes stay on your device. Teachers: press <b>Share with students</b> inside a lesson to get a link that sends you their results.</p></header>
+<div class="filters" id="dfilters"></div>
 <div id="dlist" class="dlist"></div>
 <p class="soon">More lessons are coming.</p>
 </main>
@@ -25,12 +27,25 @@
 <span><a href="../privacy.html">Privacy policy</a> · <a href="../terms.html">Terms</a></span></div></footer>
 <script src="catalog.js?v=10"></script>
 <script>
-(function(){var box=document.getElementById("dlist");
+(function(){var box=document.getElementById("dlist"),fb=document.getElementById("dfilters");
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-(window.DIGITAL||[]).forEach(function(x){
-var a=document.createElement("a");a.className="dcard";a.href="l/"+encodeURIComponent(x.slug)+".html";a.style.borderTop="6px solid "+x.color;
+function fold(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
+var all=(window.DIGITAL||[]).map(function(x){return{x:x,lv:String(x.level).match(/[ABC][12]/g)||[],hay:fold([x.title,x.sub,x.summary,x.topic,x.level].join(" "))}});
+var lv="all",q="";
+var row=document.createElement("div");row.className="dsearch";var inp=document.createElement("input");inp.type="search";inp.placeholder="Search: history, past perfect, animals, debate…";inp.setAttribute("aria-label","Search the digital lessons");inp.autocomplete="off";
+var cnt=document.createElement("span");cnt.className="dcount";row.append(inp,cnt);fb.append(row);
+var bs=document.createElement("div");bs.className="dlv";fb.append(bs);
+["all","A1","A2","B1","B2","C1"].forEach(function(v){if(v!=="all"&&!all.some(function(o){return o.lv.indexOf(v)>=0}))return;var b=document.createElement("button");b.type="button";b.className="dlvb"+(v==="all"?" on":"");b.textContent=v==="all"?"All levels":v;
+b.onclick=function(){lv=v;bs.querySelectorAll("button").forEach(function(y){y.classList.toggle("on",y===b)});draw()};bs.append(b)});
+inp.oninput=function(){q=fold(inp.value.trim());draw()};
+function draw(){box.innerHTML="";var ws=q.split(/\s+/).filter(Boolean);
+var sh=all.filter(function(o){return(lv==="all"||o.lv.indexOf(lv)>=0)&&ws.every(function(w){return o.hay.indexOf(w)>=0})});
+sh.forEach(function(o){var x=o.x;var a=document.createElement("a");a.className="dcard";a.href="lesson.html?l="+encodeURIComponent(x.slug);a.style.borderTop="6px solid "+x.color;
 a.innerHTML='<img src="'+esc(x.cover)+'" alt="" width="240" height="160" loading="lazy"><div><p class="meta"><span>'+esc(x.level)+'</span><span>'+esc(x.topic)+'</span><span>'+esc(x.minutes)+(/\d$/.test(x.minutes)?' min':'')+'</span></p><h2>'+esc(x.title)+'</h2><p><i>'+esc(x.sub)+'</i></p><p>'+esc(x.summary)+'</p><span class="lbtn" style="background:'+x.color+';border-color:'+x.color+'">Open the lesson ›</span></div>';
-box.appendChild(a)});})();
+box.appendChild(a)});
+cnt.textContent=sh.length+(sh.length===1?" lesson":" lessons");
+if(!sh.length){var p=document.createElement("p");p.className="summary";p.textContent="No lesson matches. Try another word or level.";box.append(p)}}
+draw()})();
 </script>
 <script src="../assets/motion.js?v=3"></script>
 </body></html>

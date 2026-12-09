@@ -57,7 +57,7 @@ html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(.pill,.tag,.b
 html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(input[type=search],input[type=text],textarea,select){background:#1F3158!important;color:#F2E6CA!important;border-color:#2C3F68!important}
 html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .libnav a{background:transparent!important;color:#F5C842!important;border-color:rgba(245,200,66,.45)!important}
 html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) header.nav{background:rgba(14,26,51,.94)!important;border-bottom-color:#2C3F68!important}
-html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav a:not(.btn){color:#F2E6CA!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav a:not(.btn):not(.pill){color:#F2E6CA!important}
 html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(section,.band,.hero,main) {background-color:transparent!important}
 html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]){--z-soft:rgba(245,200,66,.16);--z-on:#0E1A33}
 html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch > a[aria-current="page"],html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch > a[aria-current="page"] *{color:#0E1A33!important}
@@ -71,3 +71,9 @@ html body .topswitch .ts-sub a::before{display:none!important}
 html body .topswitch .ts-sub a:hover{color:#F2E6CA!important;background:rgba(255,233,138,.1)!important}
 html.lf-x body .topswitch .ts-sub a[aria-current="page"],html body .topswitch .ts-sub a[aria-current="page"][href]{color:#F5C842!important;background:transparent!important;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 @media (max-width:520px){html body .topswitch .ts-sub a{font-size:13px!important;padding:5px 8px!important}}
+/* 9 Dec v8: tool page dark mode: readable buttons, yellow words instead of a grey bar */
+html.ecb-night body[data-sec] header.nav a.pill,html.ecb-night body[data-sec] header.nav a.pill *{background:#F5C842!important;color:#0E1A33!important;border-color:#F5C842!important}
+html.ecb-night body[data-sec] a.gbtn,html.ecb-night body[data-sec] a.gbtn *{background:#fff!important;color:#0E1A33!important}
+html.ecb-night body[data-sec] a.gbtn{border:1px solid #fff!important}
+html.ecb-night body[data-sec] .h-hero span{color:#F5C842!important;background:none!important;-webkit-text-fill-color:#F5C842}
+html.ecb-night body[data-sec] .chip{color:#F5C842!important}

@@ -1026,7 +1026,7 @@ function startPlayer() {
   document.title = ex.title;
   const top = el('div', 'top');
   const plq = new URLSearchParams(location.search).get('pl');
-  const back = el('a', 'btn ghost backbtn', plq ? '← Playlist' : '← All exercises');
+  const back = el('a', 'btn ghost backbtn'); back.innerHTML = '← <span class="lbl">' + (plq ? 'Playlist' : 'All exercises') + '</span>';
   back.href = plq ? 'playlist.html?' + plq : 'index.html';
   back.title = plq ? 'Back to the playlist' : 'Back to all exercises';
   const title = el('h1', 'title', ex.title);
@@ -1042,10 +1042,10 @@ function startPlayer() {
     if (on && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
     if (!on && document.fullscreenElement) document.exitFullscreen();
   };
-  const redo = el('button', 'btn ghost', '↺ Start again');
+  const redo = el('button', 'btn ghost'); redo.innerHTML = '↺ <span class="lbl">Start again</span>';
   redo.title = 'Start this exercise again from the beginning';
   redo.onclick = () => location.reload();
-  const qrb = el('button', 'btn ghost qrbtn', '▦ Show QR');
+  const qrb = el('button', 'btn ghost qrbtn'); qrb.innerHTML = '▦ <span class="lbl">Show </span>QR';
   qrb.title = 'Show a QR code of this exercise, so a class can scan it and play on their phones';
   qrb.onclick = () => window.lfShowQR && window.lfShowQR();
   const czb = window.lfCzButton ? window.lfCzButton() : el('span');

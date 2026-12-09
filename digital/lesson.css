@@ -18,7 +18,7 @@
 /* toolbar */
 .lbar{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 8px;padding:10px 12px;background:color-mix(in srgb,var(--page) 92%,transparent);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:14px}
 .score{font:600 14px var(--bf);margin-right:auto;background:var(--accent);color:#fff;padding:8px 14px;border-radius:999px}
-.score b{font-size:17px;color:var(--gold)}
+.score b{font-size:17px;color:#fff}
 .score.bump{animation:bump .4s var(--pop)}
 @keyframes bump{50%{transform:scale(1.12)}}
 .lbtn.tg{box-shadow:none;font:600 13px var(--bf);padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
@@ -367,3 +367,9 @@ table.dgrid td.g-mine textarea{width:100%;border:1px solid var(--line);border-ra
 .pdfbox{position:relative;display:inline-block}.pdflist{position:absolute;top:100%;left:0;z-index:30;margin-top:6px;display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.15);min-width:200px}.pdflist[hidden]{display:none}.pdfl{padding:8px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font:600 13px var(--bf);white-space:nowrap}.pdfl:hover{background:var(--soft)}@media print{.pdfbox{display:none!important}}
 
 .blksend{margin:-4px 0 22px;padding:8px 14px;border:1px dashed var(--line);border-radius:12px;background:rgba(255,255,255,.6)}.blksend summary{cursor:pointer;font:600 13px var(--bf);color:var(--muted)}.blksend[open] summary{margin-bottom:8px}@media print{.blksend{display:none!important}}
+/* 9 Dec: the site's top bar is sticky too, so the lesson bar and side lists sit under it, not behind it */
+body.dig .lbar{top:var(--tsh,62px)}
+body.dig .toc{top:calc(var(--tsh,62px) + 76px);max-height:calc(100vh - var(--tsh,62px) - 96px)}
+body.dig .wbox{top:calc(var(--tsh,62px) + 70px)}
+body.dig .road{top:calc(var(--tsh,62px) + 88px);height:calc(100vh - var(--tsh,62px) - 120px)}
+@media (max-width:700px){body.dig{--tsh:52px}}

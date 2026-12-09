@@ -22,3 +22,21 @@ html:not(.ecb-night) body.dig-index .dcard .meta span{background:#F4ECDB!importa
 html:not(.ecb-night) body.dig-index :is(.btn,.lbtn){background:#F5C842!important;border-color:#F5C842!important;color:#0E1A33!important;box-shadow:0 3px 0 #E2B42F!important}
 html:not(.ecb-night) body.dig-index .soon{color:#5B5446!important}
 html.ecb-night body.dig-index .dcard .meta span{background:#16264A!important;color:#C9BFA8!important;border:1px solid rgba(255,233,138,.18)!important}
+/* 9 Dec v4: teacher second row, search, spacing */
+.topswitch{flex-wrap:wrap!important}
+.topswitch .ts-sub{flex:1 0 100%;display:flex;justify-content:center;gap:4px;margin:2px 0 -2px}
+html body .topswitch .ts-sub a{font:500 14px/1 'DM Sans',Inter,system-ui,sans-serif!important;padding:6px 12px!important;border-radius:999px;color:#C9BFA8!important;background:transparent!important;box-shadow:none!important;transform:none!important}
+html body .topswitch .ts-sub a::before{display:none!important}
+html body .topswitch .ts-sub a[aria-current="page"][href]{color:#F5C842!important;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+@media (max-width:520px){html body .topswitch .ts-sub a{font-size:13px!important;padding:5px 8px!important}}
+body.dig-index .lhead .back{margin-right:12px}
+body.dig-index .dsearch{display:flex;gap:12px;align-items:center;margin:20px 0 10px;flex-wrap:wrap}
+body.dig-index .dsearch input{flex:1 1 280px;font:500 16px 'DM Sans',sans-serif;padding:12px 18px;border-radius:999px;border:1.5px solid #E2D6BC;background:#fff;color:#0E1A33}
+body.dig-index .dcount{font:600 14px 'DM Sans',sans-serif;color:#5B5446!important}
+body.dig-index .dlv{display:flex;gap:6px;flex-wrap:wrap}
+body.dig-index .dlvb{font:600 14px 'DM Sans',sans-serif;padding:8px 14px;border-radius:999px;border:1px solid #E2D6BC;background:#F4ECDB;color:#0E1A33;cursor:pointer}
+body.dig-index .dlvb.on{background:#F5C842;border-color:#F5C842}
+html.ecb-night body.dig-index .dsearch input{background:#16264A;border-color:#2C3F68;color:#F2E6CA}
+html.ecb-night body.dig-index .dcount{color:#C9BFA8!important}
+html.ecb-night body.dig-index .dlvb{background:#16264A;border-color:#2C3F68;color:#F2E6CA}
+html.ecb-night body.dig-index .dlvb.on{background:#F5C842;border-color:#F5C842;color:#0E1A33}

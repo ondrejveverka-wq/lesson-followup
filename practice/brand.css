@@ -174,7 +174,7 @@ html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .pend-btns .bh-alt{colo
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) #sec-ls .dsec-h a{color:#8A6A2C}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) #sec-ls .dl-card{background:#fff;border:1px solid #E2D6BC}
 html.ecb-night body[data-sec="practice"]:not(.dig) #sec-ls .dl-card{background:var(--nv-800);border:1px solid var(--nv-line);color:var(--cream)}
-html:has(body[data-sec="practice"]){scroll-padding-top:84px}#browse,#sec-ex,#sec-ls{scroll-margin-top:84px}
+html:has(body[data-sec="practice"]){scroll-padding-top:0}#browse,#sec-ex,#sec-ls{scroll-margin-top:var(--ecb-topbar,76px)}
 /* 9 Dec v4: sub-pages (Goal playlist, Create): tidy top, labels, and no empty void */
 body[data-sec="practice"]:not(.dig) .wrap > p:has(> .backbtn){margin:28px 0 14px}
 body[data-sec="practice"]:not(.dig) .backbtn{display:inline-flex!important;align-items:center;min-height:40px!important;padding:0 16px!important;font:600 15px 'DM Sans',sans-serif!important;text-decoration:none!important;border-radius:999px!important;box-shadow:none!important}
@@ -248,3 +248,12 @@ body.present .exbanner{display:none}
 .speak .speakpic{width:100%;max-width:560px;aspect-ratio:4/3;height:auto}
 @media (max-width:600px){body[data-sec="practice"] .exbanner{height:112px;border-radius:14px;margin-bottom:12px}body[data-sec="practice"] .ex .exph{aspect-ratio:3/1}}
 @media (prefers-reduced-motion:reduce){body[data-sec="practice"] .ex.hasph:hover .exph img{transform:none}}
+/* 9 Dec v7: on phones the exercise tools are one slim row, so the question is on the first screen */
+@media (max-width:600px){
+  body.is-play .top{flex-wrap:wrap;gap:6px!important;row-gap:8px!important;margin-bottom:10px}
+  body.is-play .top .btn{flex:0 0 auto;font-size:13px!important;padding:0 11px!important;min-height:36px!important;height:36px;border-radius:999px!important}
+  body.is-play .top .spacer{display:none}
+  body.is-play .top .lbl{display:none}
+  body.is-play .top .title{order:5;flex:1 1 100%;font-size:28px!important;margin:4px 0 0}
+  body.is-play .top .backbtn .lbl{display:inline}
+}

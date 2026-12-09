@@ -34,7 +34,10 @@
     '@media(max-width:900px){' + F + ' .lff-in{grid-template-columns:1fr 1fr}' + F + ' .lff-brand{grid-column:1/-1}}' +
     '@media(max-width:420px){' + F + ' .lff-in{grid-template-columns:1fr}}' +
     'html.lf-dark body footer.lff{filter:none!important}' +
-    '@media print{' + F + '{display:none!important}}';
+    '@media print{' + F + '{display:none!important}}' +
+    /* site-wide (9 Dec): top-bar dots, and the light/dark button sits in the top bar on phones */
+    'html body .topswitch > a::before{background:#C9A45C!important}html body .topswitch > a[aria-current="page"]::before{background:#0E1A33!important}' +
+    '@media (max-width:700px){html body .ecb-mode{top:9px!important;bottom:auto!important;left:auto!important;right:10px!important;width:36px!important;height:36px!important;font-size:17px!important;box-shadow:none!important}}';
   /* private visit counts, cookie-free (assets/stats.js, 9 Dec 2026) */
   if (!window.lfStat) { var gs = document.createElement('script'); gs.src = R + 'assets/stats.js?v=2'; gs.async = true; document.head.append(gs); }
   function put() {
