@@ -792,10 +792,10 @@
   }
 
   /* "More like this": asks Ondřej (his inbox) to make a Volume 2 of this exercise */
-  function who() { try { return localStorage.getItem("lf-name") || "A student"; } catch (e) { return "A student"; } }
+  function who() { var n = (S.name || "").trim(); if (n) return n; try { return localStorage.getItem("lf-name") || "A student"; } catch (e) { return "A student"; } }
   function moreLike(sec, b, id) {
     var mk = "lf-more-" + slug + "-" + id, row = el("div", "morerow"), btn = button("➕ More like this (Volume 2)", "light", function () {
-      try { if (!localStorage.getItem("lf-name")) { var nm = (prompt("Your surname? (so your teacher knows who wants Volume 2)") || "").trim(); if (nm) localStorage.setItem("lf-name", nm); } } catch (e) {}
+      try { if (!(S.name || "").trim() && !localStorage.getItem("lf-name")) { var nm = (prompt("Your surname? (so your teacher knows who wants Volume 2)") || "").trim(); if (nm) localStorage.setItem("lf-name", nm); } } catch (e) {}
       btn.disabled = true; btn.innerHTML = "Asking…";
       fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({ access_key: "076182cf-8546-4cfe-be8f-e8f8f6f88a89", subject: "Volume 2 wanted: " + b.title + " (" + L.title + ")", from_name: "Lesson Follow-up", name: who(),
@@ -867,8 +867,8 @@
   var nameInputs = [];
   function nameField(label) {
     var w = el("label", "namef", "<span>" + label + "</span>");
-    var i = el("input"); i.type = "text"; i.autocomplete = "name"; i.maxLength = 60; i.placeholder = "Surname"; i.value = S.name || "";
-    i.addEventListener("input", function () { S.name = i.value; save(); nameInputs.forEach(function (o) { if (o !== i) o.value = i.value; }); refreshResult(); });
+    var i = el("input"); i.type = "text"; i.autocomplete = "name"; i.maxLength = 60; i.placeholder = "Surname"; i.value = S.name || (function () { try { return localStorage.getItem("lf-name") || ""; } catch (e) { return ""; } })(); if (i.value && !S.name) S.name = i.value;
+    i.addEventListener("input", function () { S.name = i.value; save(); try { if (i.value.trim()) localStorage.setItem("lf-name", i.value.trim()); } catch (e) {} nameInputs.forEach(function (o) { if (o !== i) o.value = i.value; }); refreshResult(); });
     nameInputs.push(i); w.append(i); return w;
   }
   if (T) {

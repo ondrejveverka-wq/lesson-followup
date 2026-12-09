@@ -1126,6 +1126,7 @@ function startPlayer() {
         let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
         if (asked) thanks();
         more.onclick = () => {
+          try { const typed = [...document.querySelectorAll('.fin input[autocomplete="name"]')].map((i) => i.value.trim()).find(Boolean); if (typed) localStorage.setItem('lf-name', typed); } catch (e) {}
           try { if (!localStorage.getItem('lf-name')) { const nm = (prompt('Your surname? (so your teacher knows who wants Volume 2)') || '').trim(); if (nm) localStorage.setItem('lf-name', nm); } } catch (e) {}
           more.disabled = true; more.textContent = 'Asking…';
           fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
