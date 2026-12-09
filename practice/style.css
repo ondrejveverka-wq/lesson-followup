@@ -403,3 +403,10 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
   .lprintdoc .lnotes{height:160px;border:1px solid #999}
 }
 @media print{input::placeholder,textarea::placeholder{color:transparent!important;opacity:0!important}input[type=text],input:not([type]),input[type=search],textarea{border:0!important;border-bottom:1px solid #555!important;background:transparent!important;box-shadow:none!important;border-radius:0!important}}
+
+.lagain{margin-top:14px;text-align:left}.lagtask{background:rgba(31,42,68,.04);border-radius:14px;padding:8px 14px;margin:8px 0}.lagtask summary{cursor:pointer;font-weight:700}
+.lgap{margin:8px 0;line-height:1.9}.lgap input{font:inherit;border:0;border-bottom:2px solid var(--ink,#1f2a44);background:transparent;text-align:center}.lgap.ok input{border-color:#2e8b57;color:#2e8b57}.lgap.bad input{border-color:#c0392b;color:#c0392b}
+.lwho{margin:10px 0}.lwho .lopt.ok{background:#d9f2e3;border-color:#2e8b57}.lwho .lopt.bad{background:#fbe0dc;border-color:#c0392b}
+.lagain .lmrow{display:flex;gap:8px;align-items:center;margin:6px 0}.lagain .lmrow.ok{color:#2e8b57}.lagain .lmrow.bad{color:#c0392b}
+@media print{.lagain{display:none!important}}
+.lagtask summary{display:block;position:static}.lagtask .meta{position:static;margin:6px 0 8px;display:block}.lagtask .row{margin-top:8px}

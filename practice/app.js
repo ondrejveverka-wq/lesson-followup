@@ -551,6 +551,7 @@ function runListen(ex, stage, h) {
     extra.append(wb);
   }
   if (ex.ask) extra.append(el('p', 'askq', '🗣️ ' + ex.ask));
+  extra.append(listenAgain(ex, au));
   card.append(extra);
   stage.append(card);
   h.progress(0, ex.items.length);
@@ -592,6 +593,80 @@ function runListen(ex, stage, h) {
     nb.onclick = () => { au.pause(); h.finish(`${score} / ${ex.items.length} right first time.`, score >= ex.items.length * 0.7, { right: score, total: ex.items.length, wrong: firstWrong.size }); };
     row.append(nb);
   };
+}
+
+
+/* ---------- LISTEN AGAIN: tasks for the 2nd and 3rd listening, built from the text of the listening itself ---------- */
+function listenAgain(ex, au) {
+  const wrap = el('div', 'lagain');
+  const lines = ex.lines || [];
+  const norm = (t) => t.toLowerCase().replace(/[^a-z0-9' ]/g, '').trim();
+  const spread = (arr, n) => { if (arr.length <= n) return arr.slice(); const out = []; for (let k = 0; k < n; k++) out.push(arr[Math.round(k * (arr.length - 1) / (n - 1))]); return out; };
+  const task = (icon, title, intro) => { const d = el('details', 'lagtask'); d.append(el('summary', '', icon + ' ' + title)); d.append(el('p', 'meta', intro)); wrap.append(d); return d; };
+  wrap.append(el('p', 'rulehd', '🔁 Listen again: more to do'));
+  /* 2nd listening: fill the gaps */
+  const vocab = (ex.words || []).map((w) => norm(w[0]));
+  const cand = [];
+  lines.forEach(([who, t], n) => {
+    if (t.length < 28) return;
+    const ws = t.match(/[A-Za-z][A-Za-z']+/g) || [];
+    const inV = ws.filter((w) => vocab.includes(norm(w)));
+    const long = ws.filter((w) => w.length >= 6).sort((a, b) => b.length - a.length);
+    const pick = inV[0] || long[0];
+    if (pick) cand.push({ n, who, t, pick });
+  });
+  const gaps = spread(cand, 8);
+  if (gaps.length >= 4) {
+    const d = task('🎧', '2nd listening: fill the gaps', 'Listen a second time. Type the missing word in each sentence.');
+    const rows = [];
+    gaps.forEach((g, k) => {
+      const i = g.t.indexOf(g.pick);
+      const r = el('p', 'lgap');
+      const inp = el('input'); Object.assign(inp, { type: 'text', autocomplete: 'off', spellcheck: false }); inp.style.width = Math.max(5, g.pick.length + 2) + 'ch';
+      r.append((k + 1) + '. ' + g.t.slice(0, i), inp, g.t.slice(i + g.pick.length));
+      rows.push([inp, g.pick, r]); d.append(r);
+    });
+    const out = el('p', 'hint', ''); const row = el('div', 'row');
+    const ck = el('button', 'btn', 'Check'); ck.type = 'button';
+    ck.onclick = () => { let ok = 0; rows.forEach(([inp, a, r]) => { const good = norm(inp.value) === norm(a); if (good) ok++; r.classList.toggle('ok', good); r.classList.toggle('bad', !!inp.value && !good); }); out.textContent = ok === rows.length ? '✓ All right!' : ok + ' of ' + rows.length + ' right. Listen again and fix the red ones.'; };
+    const sh = el('button', 'btn ghost', 'Show answers'); sh.type = 'button';
+    sh.onclick = () => { rows.forEach(([inp, a, r]) => { inp.value = a; r.classList.add('ok'); r.classList.remove('bad'); }); out.textContent = 'Here are the words.'; };
+    row.append(ck, sh); d.append(out, row);
+  }
+  /* 3rd listening: who said it */
+  const spk = [...new Set(lines.map((l) => l[0]))];
+  if (spk.length >= 2 && spk.length <= 4) {
+    const qs = spread(lines.filter(([w, t]) => t.length >= 30 && t.length <= 130), 6);
+    if (qs.length >= 4) {
+      const d = task('🎧', '3rd listening: who said it?', 'Listen a third time. Who says each sentence?');
+      qs.forEach(([who, t]) => {
+        const r = el('div', 'lwho'); r.append(el('p', 'lqq', '“' + t + '”'));
+        const o = el('div', 'lopts');
+        spk.forEach((nm) => { const b = el('button', 'lopt', nm); b.type = 'button'; b.onclick = () => { if (r.classList.contains('done')) return; if (nm === who) { b.classList.add('ok'); r.classList.add('done'); o.querySelectorAll('.lopt').forEach((x) => (x.disabled = true)); } else { b.classList.add('bad'); b.disabled = true; } }; o.append(b); });
+        r.append(o); d.append(r);
+      });
+    }
+  }
+  /* 3rd listening: put the story in order */
+  const ord = spread(lines.map((l, n) => ({ n, t: l[1] })).filter((x) => x.t.length >= 28 && x.t.length <= 140), 5);
+  if (ord.length === 5) {
+    const d = task('🎧', '3rd listening: put it in order', 'Listen a third time. Number the five sentences 1 to 5 in the order you hear them.');
+    const sels = [];
+    shuffle(ord.slice()).forEach((x) => {
+      const r = el('div', 'lmrow'); const sel = el('select', 'fsel'); sel.append(new Option('…', ''));
+      for (let k = 1; k <= 5; k++) sel.append(new Option(String(k), String(k)));
+      sel.onchange = () => r.classList.remove('ok', 'bad');
+      r.append(sel, el('span', 'lmdef', ' ' + x.t)); sels.push([sel, x, r]); d.append(r);
+    });
+    const out = el('p', 'hint', ''); const ck = el('button', 'btn', 'Check'); ck.type = 'button';
+    ck.onclick = () => { let ok = 0; sels.forEach(([sel, x, r]) => { const good = Number(sel.value) === ord.indexOf(ord.find((o) => o.n === x.n)) + 1; if (good) ok++; r.classList.toggle('ok', good); r.classList.toggle('bad', !!sel.value && !good); }); out.textContent = ok === 5 ? '✓ All right!' : ok + ' of 5 right. Listen again.'; };
+    d.append(out, ck);
+  }
+  /* 3rd listening: retell it */
+  const kw = (ex.words || []).slice(0, 6).map((w) => w[0]);
+  const d4 = task('🗣️', 'After the 3rd listening: say it in your own words', 'Close the text. Tell the story or the main ideas to your teacher or a partner in 5 sentences' + (kw.length ? ', using these words: ' + kw.join(' · ') : '') + '.');
+  d4.append(el('p', 'meta', 'Then: Which part surprised you? Would you do the same?'));
+  return wrap;
 }
 
 /* ---------- FLIP CARDS: front/back study ---------- */
