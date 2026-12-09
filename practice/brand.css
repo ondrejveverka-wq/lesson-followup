@@ -264,3 +264,5 @@ body[data-sec="practice"] .chip.dragging{opacity:.35}
 body[data-sec="practice"] .bucket.dragover{border-color:#F5C842!important;border-style:solid!important;background:color-mix(in srgb,#F5C842 14%,transparent)!important}
 html:not(.zz) body[data-sec="practice"] .bucket .chip.ok{background:#22A05A!important;border-color:#22A05A!important;color:#fff!important}
 html:not(.zz) body[data-sec="practice"] .pool .chip.bad{background:#D9472B!important;border-color:#D9472B!important;color:#fff!important;animation:shake .4s}
+/* 9 Dec: the speaking question (🗣️) was white on white with only a curved left border showing, which looked like a stray "(" */
+html:not(.zz) body[data-sec="practice"]:not(.dig) .askq{background:color-mix(in srgb,#F5C842 16%,transparent)!important;border:0!important;border-left:4px solid #F5C842!important;border-radius:4px 12px 12px 4px!important;color:var(--cream)!important;text-align:left;padding:10px 14px!important}
