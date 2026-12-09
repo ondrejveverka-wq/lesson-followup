@@ -1040,7 +1040,11 @@ function startPlayer() {
   const redo = el('button', 'btn ghost', '↺ Start again');
   redo.title = 'Start this exercise again from the beginning';
   redo.onclick = () => location.reload();
-  top.append(back, title, el('span', 'spacer'), redo, pres, fs);
+  const qrb = el('button', 'btn ghost qrbtn', '▦ Show QR');
+  qrb.title = 'Show a QR code of this exercise, so a class can scan it and play on their phones';
+  qrb.onclick = () => window.lfShowQR && window.lfShowQR();
+  const czb = window.lfCzButton ? window.lfCzButton() : el('span');
+  top.append(back, title, el('span', 'spacer'), redo, czb, qrb, pres, fs);
   const bar = el('div', 'bar');
   const fill = el('i');
   bar.append(fill);
@@ -1199,6 +1203,7 @@ function startPlayer() {
         send.append(nm, to, err, r2);
         box.append(send);
       }
+      if (window.lfStamp) window.lfStamp(box, great, sc);
       o.append(box);
       document.body.append(o);
       /* click outside the box (or press Escape) closes it; a small button brings the result back */

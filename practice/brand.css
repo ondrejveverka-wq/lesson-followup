@@ -1,0 +1,83 @@
+/* English Coffee Break, "Night Shift" look for Practice (9 Dec 2026).
+   Navy + yellow, with espresso brown and gold. Gelasio headings (same as the lesson books), Special Elite labels, DM Sans text.
+   Loaded LAST on practice pages; it re-points the zone colours from zones.css and adds the new hero, stamp card and Czech switch. */
+body[data-sec="practice"]:not(.dig){--nv-900:#0E1A33;--nv-800:#16264A;--nv-700:#1F3158;--nv-600:#2A3F6C;--nv-line:#2C3F68;--cream:#F2E6CA;--nv-muted:#C9BFA8;--ly:#F5C842;--ly-d:#E2B42F;--lfgold:#C9A45C;--espresso:#6B4A31;
+  --hf:'Gelasio',Georgia,serif;--m-hf:'Gelasio',Georgia,serif;font-family:'DM Sans',Inter,system-ui,sans-serif!important}
+html:has(body[data-sec="practice"]:not(.dig)){background:#0E1A33!important}
+body[data-sec="practice"]:not(.dig) .wrap::before,body[data-sec="practice"]:not(.dig) .hero::before,body[data-sec="practice"]:not(.dig) .hero::after{display:none!important}
+body[data-sec="practice"]:not(.dig) :is(h1,h2,h3,.title,.q,.ex h2,.fin h2,.exh){font-family:'Gelasio',Georgia,serif!important;letter-spacing:-.01em}
+body[data-sec="practice"]:not(.dig) .wrap h1 em{background:none!important;color:var(--ly);font-weight:500;padding:0}
+body[data-sec="practice"]:not(.dig) :is(.badge,.pill,.flabel,.count,.packtag){font-family:'Special Elite',ui-monospace,monospace!important;letter-spacing:.02em;font-weight:400!important}
+body[data-sec="practice"]:not(.dig) :is(.btn,.fbtn,.tag,.ptabs button,.pllink a){font-family:'DM Sans',Inter,sans-serif!important}
+body[data-sec="practice"]:not(.dig) .topswitch a b{font-family:'Gelasio',Georgia,serif}
+/* cards */
+body[data-sec="practice"]:not(.dig) .ex{border-radius:18px!important;border:1px solid var(--nv-line)!important;transition:transform .2s,border-color .2s!important}
+body[data-sec="practice"]:not(.dig) .ex:hover{transform:translateY(-3px)!important;border-color:var(--ly)!important}
+body[data-sec="practice"]:not(.dig) .ex h2{font-size:22px!important;line-height:1.2}
+body[data-sec="practice"]:not(.dig) .tag{background:transparent!important;border:1px solid var(--nv-line)!important;color:var(--nv-muted)!important;border-radius:999px}
+body[data-sec="practice"]:not(.dig) .tag:hover{border-color:var(--lfgold)!important;color:var(--cream)!important}
+
+/* ---------- hero (practice/index.html) ---------- */
+.bhero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;padding:28px 0 36px}
+@media (max-width:860px){.bhero{grid-template-columns:1fr;gap:28px}}
+.bh-kick{margin:0 0 14px;font:15px 'Special Elite',monospace;color:var(--lfgold)}
+body[data-sec="practice"] .bhero h1{font-size:clamp(44px,6.2vw,84px)!important;line-height:1!important;margin:0 0 18px!important;font-weight:700}
+.bhero .sub{font-size:18px;line-height:1.6;max-width:520px;margin:0 0 22px;color:var(--nv-muted)}
+.bh-btns{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.bh-btns a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:14px;font-weight:700;text-decoration:none!important}
+body[data-sec="practice"]:not(.dig) .bh-btns .bh-go{background:var(--ly);color:#0E1A33!important}
+body[data-sec="practice"]:not(.dig) .bh-btns .bh-alt{border:1.5px solid var(--lfgold);color:var(--cream)!important}
+.bh-demo{margin:0;background:var(--nv-800);border:1px solid var(--nv-line);border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.bd-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 18px;background:#0B152B;font-size:13px}
+.bd-lab{font-weight:700;display:flex;align-items:center;gap:8px;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.bd-lab::before{content:"";flex:0 0 9px;height:9px;border-radius:50%;background:#E0623F;animation:bdblink 1.2s infinite}
+@keyframes bdblink{50%{opacity:.25}}
+.bd-lvl{font-family:'Special Elite',monospace;color:var(--lfgold)}
+.bd-body{padding:26px 24px 22px;display:flex;flex-direction:column;gap:16px;min-height:300px}
+body[data-sec="practice"] .bd-q{margin:0;font:400 28px/1.3 'Gelasio',Georgia,serif;color:var(--cream)}
+.bd-opts{display:flex;flex-direction:column;gap:9px}
+.bd-opt{padding:13px 16px;border-radius:12px;border:1.5px solid var(--nv-line);background:var(--nv-700);font-weight:700;transition:background .35s,border-color .35s,color .35s}
+.bd-opt.hl{border-color:var(--ly);background:#24375F}
+.bd-opt.ok{background:var(--ly);border-color:var(--ly);color:#0E1A33}
+.bd-opt.ok::after{content:" ✓"}
+.bd-note{margin:0;font-size:15px;color:var(--nv-muted);min-height:22px}
+.bd-foot{display:flex;justify-content:flex-end}
+body[data-sec="practice"]:not(.dig) .bd-go{font-weight:700;color:var(--ly)!important;font-size:15px}
+.bd-bar{height:4px;background:#22345A}.bd-bar i{display:block;height:4px;width:0;background:var(--ly);transition:width 1s linear}
+
+/* ---------- coffee stamp card ---------- */
+.stampcard{background:var(--nv-800);border:1px solid var(--nv-line);border-radius:20px;padding:18px 20px;margin:0 0 26px;display:flex;flex-direction:column;gap:12px;max-width:560px;color:var(--cream)}
+.fin .stampcard{margin:16px auto 0;text-align:left}
+.sc-head{display:flex;justify-content:space-between;align-items:baseline}.sc-head b{font:700 19px 'Gelasio',Georgia,serif}
+.sc-n{font-family:'Special Elite',monospace;color:var(--lfgold)}
+.sc-row{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.sc-dot{aspect-ratio:1/1;border-radius:50%;border:2px dashed var(--ly);opacity:.7}
+.sc-dot.on{opacity:1;border:3px solid var(--cream);background:radial-gradient(ellipse 34% 50% at 50% 50%,var(--espresso) 92%,transparent 100%),var(--lfgold)}
+.sc-dot.fresh{animation:scpop .6s cubic-bezier(.3,1.4,.5,1) .3s both}
+@keyframes scpop{0%{transform:scale(0) rotate(-30deg)}70%{transform:scale(1.25) rotate(8deg)}100%{transform:scale(1) rotate(0)}}
+.sc-note{margin:0;font-size:14px;color:var(--nv-muted)}
+
+/* ---------- Czech help: hidden until switched on ---------- */
+html:not(.cz-on) :is(.czh,.lcz,.rule-cz,.vc){display:none!important}
+body[data-sec="practice"]:not(.dig) .czbtn[aria-pressed="true"]{background:var(--ly)!important;color:#0E1A33!important}
+
+/* ---------- opening animation ---------- */
+.bintro{position:fixed;inset:0;z-index:300;background:#0B152B;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;animation:bilift 1s cubic-bezier(.75,0,.2,1) 2.7s forwards;cursor:pointer}
+@keyframes bilift{to{transform:translateY(-100%)}}
+.bi-line{stroke-dasharray:400;stroke-dashoffset:400;animation:bidraw 1.1s ease-out .1s forwards}
+@keyframes bidraw{to{stroke-dashoffset:0}}
+.bi-fill{animation:bifill 1.1s cubic-bezier(.3,.7,.2,1) .9s both}
+@keyframes bifill{from{transform:translateY(100%)}to{transform:none}}
+.bi-st{animation:bist 1.6s ease-in-out 1.6s infinite;opacity:0}
+@keyframes bist{0%{opacity:0;transform:translateY(8px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-26px)}}
+.bi-word{font:700 clamp(30px,6vw,46px) 'Gelasio',Georgia,serif;color:#F2E6CA;animation:birise .8s ease-out 1.2s both}.bi-word em{color:#F5C842;font-weight:500}
+.bi-tag{font:15px 'Special Elite',monospace;color:#C9A45C;animation:birise .8s ease-out 1.6s both}
+@keyframes birise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+/* ---------- support box ---------- */
+.support{display:flex;gap:20px;align-items:center;flex-wrap:wrap;background:var(--nv-800);border:1px solid var(--nv-line);border-radius:20px;padding:20px;margin:40px 0 0;color:var(--cream)}
+.support img{width:132px;height:auto;border-radius:12px;background:#fff;padding:6px}
+.support h2{margin:0 0 6px;font-size:22px}.support p{margin:0;color:var(--nv-muted);max-width:460px}
+@media print{.bintro,.bh-demo,.stampcard,.support{display:none!important}}
+body[data-sec="practice"]:not(.dig) .packtag{background:transparent!important;color:var(--lfgold)!important;font-family:'Special Elite',monospace;font-size:13px;padding:0!important}
+.bd-foot{padding:0 20px 16px}
