@@ -232,3 +232,6 @@ html:not(.zz):not(.zy) body[data-sec][data-sec="practice"]:not(.dig):not(.zz) .t
 .bd-opt.ok{background:#22A05A!important;border-color:#22A05A!important;color:#fff!important}
 body[data-sec="practice"]:not(.dig) .fin .finnext{text-decoration:none!important}
 html:not(.zz) body[data-sec="practice"] :is(input,.gapin).bad::selection{background:rgba(255,255,255,.35);color:#fff}
+.bd-opt.bad{background:#D9472B!important;border:1.5px solid #D9472B!important;color:#fff!important}
+.bd-opt.bad::after{content:" ✗"}
+.bd-opt.ok::after{content:" ✓"}

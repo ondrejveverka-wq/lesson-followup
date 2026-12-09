@@ -1,0 +1,709 @@
+# English Coffee Break (lessonfollowup.com)
+
+> Free interactive English exercises and whole digital lessons for adult learners of English, CEFR levels A1 to C1. No login, no ads, works on a phone. Made by Ondřej Veverka, an English teacher, from the lessons he teaches every week. Some exercises have optional Czech help. Teachers can also find free printable lesson plans and a follow-up tool that turns lesson notes into an e-mail for the student.
+
+Good to know:
+- Every exercise has its own page and link, which a teacher can send to a student or show as a QR code in class.
+- Exercise types: Multiple choice, Gap fill, Matching, Flip cards, Spin the wheel, Sorting, Word order, Memory game, Speaking, Choose the right form, Write the sentence, Conversation, Listening.
+- Levels: A1 beginner, A2 elementary, B1 intermediate, B2 upper-intermediate, C1 advanced. Many exercises focus on mistakes Czech speakers often make.
+- Free to use for learning and teaching. Please do not resell the materials.
+
+## Start here
+- [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
+- [All 635 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [Digital lessons](https://lessonfollowup.com/digital/index.html): 42 whole interactive lessons for a projector, a shared screen or a tablet.
+- [Free lesson plans for teachers](https://lessonfollowup.com/lessons.html)
+- [Lesson Follow-up tool for teachers](https://lessonfollowup.com/tool.html)
+
+## Digital lessons
+- [The Animal Clock: How often do you…?](https://lessonfollowup.com/digital/l/animal-clock.html): A2. Listen to Ruby the hummingbird, put the frequency word in the right place, then play Who am I? and True or false.
+- [The Overlooked Story of America: Used to vs. past continuous](https://lessonfollowup.com/digital/l/usa-history.html): B2. Four overlooked moments that shaped the USA, a BBC report from Mount Rushmore, and the grammar that tells history.
+- [The Vermeer in the Salt Mine: Art Crime Files · Case 1](https://lessonfollowup.com/digital/l/art-crime.html): B1+-B2. A true story in four audio parts: stolen art, a fake Vermeer and Hermann Göring. Discovery verbs and must have / might have / can't have.
+- [Who Is Mr. Fox?: A detective lesson](https://lessonfollowup.com/digital/l/mr-fox.html): A1-A2. A strange new neighbour, three witnesses, one question. Ask, collect clues and find out who he is: he works, he doesn't work, does he work?
+- [The Fear Ladder: Five spooky stories](https://lessonfollowup.com/digital/l/fear-ladder.html): B1-B2. Superstitions, Halloween, horror films and two true stories. Climb from scared to petrified, one rung at a time.
+- [Passive to Active: Three speaking lessons](https://lessonfollowup.com/digital/l/passive-to-active.html): A2-B1. Chase the missing word, explain how you do things and why, then say it faster and clearer each round.
+- [Modal verbs + have: should have · must have · can't have](https://lessonfollowup.com/digital/l/modals-have.html): B1-B2. One broken window, three captions. Then a Czech cheat sheet, gap fill, rewrites and six situation cards.
+- [Family Trees: his · her · their](https://lessonfollowup.com/digital/l/family-trees.html): A0-A1. Seven famous families, from the Simpsons to the Kardashians. Say who is whose without mixing up his and her.
+- [Are the Apps to Blame?: Social Media & the Law](https://lessonfollowup.com/digital/l/lawsuit.html): B1-B2. A jury found Meta and Google liable for a young woman's social media addiction. Court words, a BBC report and a debate.
+- [Is the truck ready?: Dispatch Desk · Volume 1](https://lessonfollowup.com/digital/l/dispatch-desk.html): A1. You are the dispatcher at a Toyota logistics desk: am / is / are with trucks and parcels, spelling on the phone, and Dispatch Week 1.
+- [Be or Do?: Dispatch Desk · Volume 2](https://lessonfollowup.com/digital/l/dispatch-desk-2.html): A1. Choose Is / Are / Am or Do to start a question, give the matching short answer and ask a parts centre four questions on the phone. Includes Dispatch Week 2.
+- [Does she drive trucks?: Dispatch Desk · Volume 3](https://lessonfollowup.com/digital/l/dispatch-desk-3.html): A1. He, she, it: does, doesn't and the whole present simple. Say what colleagues do, call a car dealership about opening hours, and run Dispatch Week 3. Bonus: a Halloween story.
+- [Solve it by phone: Dispatch Desk · Volume 4](https://lessonfollowup.com/digital/l/dispatch-desk-4.html): A1. Read a problem email, call a supplier to get the two missing facts, and write a three-sentence plan. Includes Dispatch Week 4.
+- [How often?: Dispatch Desk · Volume 5](https://lessonfollowup.com/digital/l/dispatch-desk-5.html): A1. Say how often things happen at work, ask How often…?, and call a supplier to find out which truck is never late. Includes Dispatch Week 5.
+- [How often? (late, delayed, cancelled): Dispatch Desk · Volume 5.2](https://lessonfollowup.com/digital/l/dispatch-desk-5-2.html): A1. The improved Volume 5: five status words, numbers up to twelve times a week, and a phone call to choose the truck that is never cancelled.
+- [What's happening now?: Dispatch Desk · Volume 6](https://lessonfollowup.com/digital/l/dispatch-desk-6.html): A1. Say what is happening right now (Radek is fixing Truck 11.) and what people do every day. Ask Is he…? / What is she doing?, and find out on the phone why the parts are late.
+- [Can you send it today?: Dispatch Desk · Volume 6.2](https://lessonfollowup.com/digital/l/dispatch-desk-6-2.html): A1. Say what people can and can't do, ask for help politely, say no with a reason, and call Euro Trans and a driver to get an order to a customer on time.
+- [C1 Speaking: See the difference?: Linking & Interaction · Part 3](https://lessonfollowup.com/digital/l/c1-see-the-difference.html): C1. The same Part 3 task done twice, at B2 and at C1. Hear what makes the difference, then build C1 answers in a grid of 35 situations.
+- [What's happening right now?: Live Cameras](https://lessonfollowup.com/digital/l/live-cameras.html): A0-A1. Open a live camera anywhere in the world. Say what you can see, play Camera Boss, then say what people are doing right now.
+- [Keep it going: Birthday party: B1 Speaking Parts 3 and 4](https://lessonfollowup.com/digital/l/b1-birthday.html): B1. Plan a surprise party with a partner. Every turn is a suggestion or a question: that's what gets the marks.
+- [Keep it going: School eco project: B1 Speaking Parts 3 and 4](https://lessonfollowup.com/digital/l/b1-eco.html): B1. A school project for the environment: first with no pictures, then with five ideas. Suggest, ask, give a reason.
+- [Linking Words: Contrast: Although, despite, whereas](https://lessonfollowup.com/digital/l/linking-contrast.html): B1-B2. But, although, though, however (B1), then even though, despite, whereas and on the other hand (B2), told through AI stories.
+- [Linking Words: Reason and Result: Because, due to, therefore](https://lessonfollowup.com/digital/l/linking-reason.html): B1-B2. Because, so, because of, that's why (B1), then since, due to, thanks to, therefore, as a result and so … that (B2), told through Tay, the chatbot that lasted one day.
+- [Linking Words: Addition: Also, besides, moreover](https://lessonfollowup.com/digital/l/linking-addition.html): B1-B2. And, also, too, as well (B1), then in addition to, besides, as well as, moreover, what's more and not only … but also (B2), with robots and the Czech word that went around the world.
+- [Paired Comparisons: City vs. countryside: 13 pairs of pictures](https://lessonfollowup.com/digital/l/city-vs-countryside.html): A2-C1. Thirteen pairs of photos, from city vs. countryside to rules vs. freedom. Prepositions and comparatives, first and second conditional, whereas and hedging.
+- [Present Perfect: the no-time tense: Lost keys, signal words, forcing questions](https://lessonfollowup.com/digital/l/present-perfect.html): B1-B2. The present perfect and its most common trap: no time mentioned. Signal words, three exercises and questions that force the tense.
+- [Where Are My Keys?: Memory game, a/an, plurals, this/that](https://lessonfollowup.com/digital/l/where-are-my-keys.html): A1. A memory game with small things. Fix the form, unscramble words, this / that / these / those.
+- [Students: logistics: Dispatcher English for beginners](https://lessonfollowup.com/digital/l/students-logistics.html): A1. Is / are, short forms, spelling and short answers for people who work in logistics.
+- [Is It Worth It? Giving opinions: 20 statements, one photo each](https://lessonfollowup.com/digital/l/is-it-worth-it.html): A2-B1. Twenty statements with photos, phrases and models for giving opinions, plus four Quick Recaps.
+- [Apple vs the EU: Reported speech through real news](https://lessonfollowup.com/digital/l/apple-vs-eu.html): B1-B2. Reported speech through a real news story: Apple, the EU and the users. Three patterns, eleven reporting verbs and speaking in three levels.
+- [Body Parts, Injuries and Past Simple: What hurts, what happened, at the doctor's](https://lessonfollowup.com/digital/l/body-parts.html): A2+. Two lessons: body parts, injuries, his / her, then the past simple with picture stories about Tom and Anna.
+- [Countries, Nationalities and the verb BE: Where are you from? He is American.](https://lessonfollowup.com/digital/l/countries-nationalities.html): A2. Countries and nationalities with BE: flag table, nationality vs. from + country, three levels of questions and an anthem game.
+- [Planet Earth, You Are a Crew: Past perfect through the Moon missions](https://lessonfollowup.com/digital/l/planet-earth.html): B1-B2. Past perfect through six Moon missions: the anchor rule, four verbs that look backwards, a flat text to rewrite and a Mission briefing.
+- [Compare It! 1 · Two things: Two flats, one decision: -er, more and than.](https://lessonfollowup.com/digital/l/compare-it-1.html): A2. Compare two things in a full, correct sentence. Sort 24 adjectives, write your own rule, then build, fix and say comparisons with -er, more and than.
+- [Compare It! 2 · Three or more: Three flats, one winner: -est, most, the, in and of.](https://lessonfollowup.com/digital/l/compare-it-2.html): A2. Compare three or more things: -est or most, always the, and in or of. Recall, notice, sort, build, fix, say and translate.
+- [Compare It! 3 · Special words: Three hotels, one holiday: better, worse, further, more.](https://lessonfollowup.com/digital/l/compare-it-3.html): A2. The four special words: good, bad, far, much and many. Recall, test the rules, then choose, build, fix, say and translate.
+- [Describe the Job: An A2 speaking course: name jobs, build sentences, describe your own work.](https://lessonfollowup.com/digital/l/jobs-a2.html): A2. Name 12 jobs, sort card words, practise work as / in / at / for, and describe any job in 4–6 sentences. Listen and guess, describe and guess, Incognito.
+- [Giving Feedback: How to say what you really think, and still sound kind.](https://lessonfollowup.com/digital/l/giving-feedback.html): A2-B2. Ten phrases in four steps: notice what works, pivot, suggest a change, close with appreciation. Dialogue gap-fill, three real situations and a live exchange.
+- [English Games: Four no-prep games: Categories, Hangman, Famous Person, Two Truths One Lie.](https://lessonfollowup.com/digital/l/english-games.html): A2-B2. Four classic games set up properly for an English lesson: rules in English, scoring, level sets, spelling aloud, is / does / did questions and game vocabulary.
+- [Past, Present, Future: Three simple tenses, side by side.](https://lessonfollowup.com/digital/l/past-present-future.html): A2-B1. Present simple, past simple and the future side by side: hints, Anna's story, answer-to-question and negatives, 40 items.
+- [Vacation Series: Four A2 lessons: packing, at the doctor, airport security, the market.](https://lessonfollowup.com/digital/l/vacation-series.html): A2. Four stand-alone A2 lessons for holidays: name what you pack, talk to a doctor, pass airport security and bargain at a market. Take-home review at the end of each lesson.
+- [The Great Classroom Debate: Defend a side. Answer a real opponent. English only.](https://lessonfollowup.com/digital/l/great-classroom-debate.html): A2-B2. Nine polarising topics, from zoos to homework. Learn the polite-disagreement toolkit, defend a side, answer a real opponent with 'react, then add' and close to an exact time.
+
+## Exercises A1 (beginner)
+- [Opposites memory](https://lessonfollowup.com/practice/e/opposites-memory.html): Memory game, Adjectives: opposites. big – small, cheap – expensive…
+- [a or an?](https://lessonfollowup.com/practice/e/keys-a-an.html): Multiple choice, Where Are My Keys?. Choose a or an for everyday objects.
+- [Make the plural](https://lessonfollowup.com/practice/e/keys-plurals.html): Sorting, Where Are My Keys?. How do these nouns make their plural?
+- [This, that, these or those?](https://lessonfollowup.com/practice/e/keys-this-that.html): Multiple choice, Where Are My Keys?. Near or far? One or more than one?
+- [Family words: English – Czech](https://lessonfollowup.com/practice/e/family-words-memory.html): Memory game, Family Trees. Match the family word with its Czech meaning.
+- [his, her or their?](https://lessonfollowup.com/practice/e/family-his-her-their.html): Multiple choice, Family Trees. The owner decides: his, her or their.
+- [Whose is it? ('s)](https://lessonfollowup.com/practice/e/family-possessive-s.html): Gap fill, Family Trees. Add the possessive 's.
+- [am, is or are?](https://lessonfollowup.com/practice/e/be-gap.html): Gap fill, Verb to be: am, is, are. I am, you are, he is… the first verb in English.
+- [don't, doesn't, isn't, aren't](https://lessonfollowup.com/practice/e/dog-quiz.html): Multiple choice, My Dog, Your Dog. Choose the correct word.
+- [Negatives and questions](https://lessonfollowup.com/practice/e/dog-gap.html): Gap fill, My Dog, Your Dog. Write the missing words.
+- [he, she, it, we, they](https://lessonfollowup.com/practice/e/hesheit-quiz.html): Multiple choice, He / She / It. Choose the correct pronoun.
+- [Write the pronoun](https://lessonfollowup.com/practice/e/hesheit-gap.html): Gap fill, He / She / It. Write he, she, it, we or they.
+- [a / an and plurals: fill the gap](https://lessonfollowup.com/practice/e/keys-gap.html): Gap fill, Where Are My Keys?. Complete the sentence.
+- [much, many, some, any](https://lessonfollowup.com/practice/e/much-many-quiz.html): Multiple choice, Much, many, some, any. Choose the correct word.
+- [much, many, some, any: fill the gap](https://lessonfollowup.com/practice/e/much-many-gap.html): Gap fill, Much, many, some, any. Write the correct word.
+- [always, usually, sometimes, never](https://lessonfollowup.com/practice/e/freq-quiz.html): Multiple choice, Adverbs of frequency. Choose the correct sentence.
+- [Adverbs of frequency: fill the gap](https://lessonfollowup.com/practice/e/freq-gap.html): Gap fill, Adverbs of frequency. Write the missing word.
+- [my, mine, me, myself](https://lessonfollowup.com/practice/e/pron-quiz.html): Multiple choice, Possessives and pronouns. Choose the correct word.
+- [Possessives: fill the gap](https://lessonfollowup.com/practice/e/pron-gap.html): Gap fill, Possessives and pronouns. Write the correct word.
+- [Question words](https://lessonfollowup.com/practice/e/questions-quiz.html): Multiple choice, Questions and question words. Choose the correct question word.
+- [Questions: fill the gap](https://lessonfollowup.com/practice/e/questions-gap.html): Gap fill, Questions and question words. Write the missing word.
+- [Is it ready? To be at work](https://lessonfollowup.com/practice/e/logistics-quiz.html): Multiple choice, Students Logistics. Choose the correct word.
+- [Logistics: fill the gap](https://lessonfollowup.com/practice/e/logistics-gap.html): Gap fill, Students Logistics. Write the missing word.
+- [Logistics: build the question](https://lessonfollowup.com/practice/e/logistics-order.html): Word order, Students Logistics. Put the words in the right order.
+- [Picture words: things and places](https://lessonfollowup.com/practice/e/pic-things-flip.html): Flip cards, Picture Practice. Look at the photo, say the word, then flip the card.
+- [Picture words: food](https://lessonfollowup.com/practice/e/pic-food-flip.html): Flip cards, Picture Practice. Look at the photo, say the word, then flip the card.
+- [Match the photo and the word](https://lessonfollowup.com/practice/e/pic-match-things.html): Matching, Picture Practice. Tap a photo, then tap its word.
+- [Match: nature and weather](https://lessonfollowup.com/practice/e/pic-match-nature.html): Matching, Picture Practice. Tap a photo, then tap its word.
+- [What is it? (photos)](https://lessonfollowup.com/practice/e/pic-quiz.html): Multiple choice, Picture Practice. Look at the photo and choose the right word.
+- [Describe the photo](https://lessonfollowup.com/practice/e/pic-gap.html): Gap fill, Picture Practice. Look at the photo and write the missing word.
+- [Family photos: who is it?](https://lessonfollowup.com/practice/e/pic-family-gap.html): Gap fill, Picture Practice. Write the family word.
+- [Flags: which country?](https://lessonfollowup.com/practice/e/pic-flags-match.html): Matching, Countries & Nationalities. Match each picture with its word.
+- [Flags: nationalities](https://lessonfollowup.com/practice/e/pic-flags-quiz.html): Multiple choice, Countries & Nationalities. Look at the flag and choose the nationality.
+- [Jobs in pictures](https://lessonfollowup.com/practice/e/pic-jobs-match.html): Matching, Describe the Job. Match each picture with its word.
+- [What does she do?](https://lessonfollowup.com/practice/e/pic-jobs-quiz.html): Multiple choice, Describe the Job. Look at the picture and choose the job.
+- [Food memory with pictures](https://lessonfollowup.com/practice/e/pic-food-memory.html): Memory game, Picture Practice. Find the picture and its word.
+- [Animals in pictures](https://lessonfollowup.com/practice/e/pic-animals-match.html): Matching, The Animal Clock. Match each picture with its word.
+- [Body parts in pictures](https://lessonfollowup.com/practice/e/pic-body-match.html): Matching, Body Parts & Injuries. Match each picture with its word.
+- [Family in pictures](https://lessonfollowup.com/practice/e/pic-family-match.html): Matching, Family Trees. Match each picture with its word.
+- [A or an? With pictures](https://lessonfollowup.com/practice/e/pic-a-an-quiz.html): Multiple choice, Where Are My Keys?. Look at the picture. A or an?
+- [What's the weather like?](https://lessonfollowup.com/practice/e/pic-weather-quiz.html): Multiple choice, Picture Practice. Look at the picture and choose the sentence.
+- [At the café: pictures](https://lessonfollowup.com/practice/e/pic-cafe-match.html): Matching, Picture Practice. Match each picture with its word.
+- [Some or any? With pictures](https://lessonfollowup.com/practice/e/pic-food-gap.html): Gap fill, Much, many, some, any. Look at the picture and write some or any.
+- [Which room?](https://lessonfollowup.com/practice/e/house-sort.html): Sorting, Rooms, things and furniture. Where do you usually find it?
+- [What time is it?](https://lessonfollowup.com/practice/e/time-quiz.html): Multiple choice, Telling the time. past = po, to = do. quarter = čtvrt, half = půl.
+- [Clock and words](https://lessonfollowup.com/practice/e/time-match.html): Matching, Telling the time. Match the time with the words.
+- [Parts of the day](https://lessonfollowup.com/practice/e/day-words-sort.html): Sorting, Telling the time. When do you usually do it?
+- [this, that, these or those?](https://lessonfollowup.com/practice/e/this-that-quiz.html): Multiple choice, This, that, these, those. this = tento (blízko), that = tamten (daleko), these = tyhle, those = tamty.
+- [One or many? Near or far?](https://lessonfollowup.com/practice/e/this-that-sort.html): Sorting, This, that, these, those. Put each phrase in the right box.
+- [The safe version: 4 sentences that always work](https://lessonfollowup.com/practice/e/intro-order.html): Word order, Introducing yourself. Build the sentences. Then say them about you.
+- [Introduce yourself: English – Czech](https://lessonfollowup.com/practice/e/intro-match.html): Matching, Introducing yourself. Match the phrase with its Czech meaning.
+- [there is or there are?](https://lessonfollowup.com/practice/e/there-is-gap.html): Gap fill, There is, there are. Write is or are.
+- [have got or has got?](https://lessonfollowup.com/practice/e/have-got-quiz.html): Multiple choice, have got, has got. I have got, she has got, have you got…?
+- [Can you…?](https://lessonfollowup.com/practice/e/can-ability-wheel.html): Spin the wheel, can, can't. Ask your partner. Answer: Yes, I can. / No, I can't.
+- [can or can't?](https://lessonfollowup.com/practice/e/can-ability-gap.html): Gap fill, can, can't. Write can or can't.
+- [I or me? she or her?](https://lessonfollowup.com/practice/e/object-pronouns-quiz.html): Multiple choice, Object pronouns: me, him, her, us, them. Choose the object pronoun.
+- [My day: English – Czech](https://lessonfollowup.com/practice/e/routine-match.html): Matching, Daily routine. wake up, get dressed, have breakfast…
+- [My morning](https://lessonfollowup.com/practice/e/routine-order.html): Word order, Daily routine. Put the words in order.
+- [What time do you…?](https://lessonfollowup.com/practice/e/routine-wheel.html): Spin the wheel, Daily routine. Ask and answer about your day.
+- [Summer or winter?](https://lessonfollowup.com/practice/e/clothes-sort.html): Sorting, Clothes. Which clothes for which season?
+- [Talk about you](https://lessonfollowup.com/practice/e/speak-about-me-a1.html): Speaking, Speaking prompts. Easy questions about you. Answer in a full sentence.
+- [to be: questions and negatives](https://lessonfollowup.com/practice/e/be-quiz.html): Multiple choice, Verb to be: am, is, are. Are you…? Is he…? I'm not, he isn't, they aren't.
+- [Make the sentence: to be](https://lessonfollowup.com/practice/e/be-order.html): Word order, Verb to be: am, is, are. Put the words in order.
+- [a or an?](https://lessonfollowup.com/practice/e/a-an-sort.html): Sorting, a / an and plurals. an before a vowel SOUND: an apple, an hour, a university.
+- [One… two…: plurals](https://lessonfollowup.com/practice/e/plurals-gap.html): Gap fill, a / an and plurals. children, knives, books, people, babies, buses.
+- [He works, she goes: the -s](https://lessonfollowup.com/practice/e/ps-he-gap.html): Gap fill, Present simple: I work, she works. he / she / it + -s. The mistake everybody makes.
+- [Do or does? Don't or doesn't?](https://lessonfollowup.com/practice/e/ps-dodoes-quiz.html): Multiple choice, Present simple: I work, she works. Questions and negatives in the present simple.
+- [Questions: word order](https://lessonfollowup.com/practice/e/ps-order.html): Word order, Present simple: I work, she works. Question word + do/does + person + verb.
+- [Petr's car, my parents' house](https://lessonfollowup.com/practice/e/poss-s-quiz.html): Multiple choice, Possessive 's and whose. 's for one person, s' for more people. Whose…?
+- [Sit down! Let's go!](https://lessonfollowup.com/practice/e/imperative-match.html): Matching, Imperatives and let's. Match the situation with what you say.
+- [in, on or at?](https://lessonfollowup.com/practice/e/time-prep-sort.html): Sorting, in, on, at: time. at 6 o'clock, on Monday, in July.
+- [in, on, at: fill the gap](https://lessonfollowup.com/practice/e/time-prep-gap.html): Gap fill, in, on, at: time. Times, days, months, parts of the day.
+- [was or were?](https://lessonfollowup.com/practice/e/was-were-gap.html): Gap fill, was, were (past of be). I was, you were, he was, we were, they were.
+- [Thirteen or thirty?](https://lessonfollowup.com/practice/e/numbers-match.html): Matching, Numbers and prices. Numbers that sound similar.
+- [Write the number in words](https://lessonfollowup.com/practice/e/numbers-gap.html): Gap fill, Numbers and prices. Spelling numbers: forty (not fourty), ninety, twelve.
+- [Saying the date](https://lessonfollowup.com/practice/e/dates-quiz.html): Multiple choice, Days, months and dates. the fifth of May, on Monday, in June.
+- [Days or months?](https://lessonfollowup.com/practice/e/days-months-order.html): Sorting, Days, months and dates. Sort the words. Check the spelling too.
+- [Colours: English – Czech](https://lessonfollowup.com/practice/e/colours-match.html): Matching, Adjectives: opposites. red, grey, brown, purple…
+- [I'm not at work or I don't work there?](https://lessonfollowup.com/practice/e/be-do-quiz-a1.html): Multiple choice, be or do? I’m not / I don’t. be (am / is / are) + a place, an adjective, a job. do / does + a verb (work, like, live).
+- [be or do? Write the missing word](https://lessonfollowup.com/practice/e/be-do-gap-a1.html): Gap fill, be or do? I’m not / I don’t. I'm not a teacher. · He doesn't like football. · Is she married? · Does she speak English?
+- [I'm not … or I don't …?](https://lessonfollowup.com/practice/e/be-do-sort-a1.html): Sorting, be or do? I’m not / I don’t. Which words go with I’m not, which with I don’t?
+- [Step 1 · Choose: am, is or are?](https://lessonfollowup.com/practice/e/steps-be-1.html): Choose the right form, Step by step: verb be (am / is / are). I am, she is, they are – and the short forms.
+- [Step 2 · Write: ➕ ➖ ❓ sentences with be](https://lessonfollowup.com/practice/e/steps-be-2.html): Write the sentence, Step by step: verb be (am / is / are). From a cue to a whole sentence.
+- [Step 3 · Conversation: Taller in summer?](https://lessonfollowup.com/practice/e/steps-be-3.html): Conversation, Step by step: verb be (am / is / are). A strange fact about the Eiffel Tower.
+- [Step 1 · Choose: do or don’t?](https://lessonfollowup.com/practice/e/steps-ps1-1.html): Choose the right form, Step by step: present simple I / you / we / they. I like, I don’t like, Do you like…?
+- [Step 2 · Write: ➕ ➖ ❓ in the present simple](https://lessonfollowup.com/practice/e/steps-ps1-2.html): Write the sentence, Step by step: present simple I / you / we / they. From a cue to a whole sentence.
+- [Step 3 · Conversation: No tips in Japan](https://lessonfollowup.com/practice/e/steps-ps1-3.html): Conversation, Step by step: present simple I / you / we / they. Why a waiter ran after a tourist.
+- [Step 1 · Choose: works or work? does or do?](https://lessonfollowup.com/practice/e/steps-ps2-1.html): Choose the right form, Step by step: present simple he / she / it. The -s, doesn’t and does.
+- [Step 2 · Write: Change the sentence](https://lessonfollowup.com/practice/e/steps-ps2-2.html): Write the sentence, Step by step: present simple he / she / it. I → she / he: change the verb.
+- [Step 3 · Conversation: Three hearts](https://lessonfollowup.com/practice/e/steps-ps2-3.html): Conversation, Step by step: present simple he / she / it. Meet Tereza and the octopus.
+- [Step 1 · Choose: can, can’t or can to?](https://lessonfollowup.com/practice/e/steps-can-1.html): Choose the right form, Step by step: can / can’t. I can swim. Can you drive?
+- [Step 2 · Write: ➕ ➖ ❓ with can](https://lessonfollowup.com/practice/e/steps-can-2.html): Write the sentence, Step by step: can / can’t. From a cue to a whole sentence.
+- [Step 3 · Conversation: What can animals do?](https://lessonfollowup.com/practice/e/steps-can-3.html): Conversation, Step by step: can / can’t. Two surprising animal facts.
+- [Step 1 · Choose: Which form is right?](https://lessonfollowup.com/practice/e/steps-pc-1.html): Choose the right form, Step by step: present continuous (I’m doing). I’m working, she isn’t sleeping, are you listening?
+- [Step 2 · Write: What’s happening now?](https://lessonfollowup.com/practice/e/steps-pc-2.html): Write the sentence, Step by step: present continuous (I’m doing). From a cue to a whole sentence.
+- [Step 3 · Conversation: Over Africa](https://lessonfollowup.com/practice/e/steps-pc-3.html): Conversation, Step by step: present continuous (I’m doing). A live camera in space.
+- [Sorry, the train was early!](https://lessonfollowup.com/practice/e/listen-train-a1.html): Listening, Listening: true stories. A train in Japan leaves 20 seconds early. What does the company do?
+
+## Exercises A2 (elementary)
+- [At the café](https://lessonfollowup.com/practice/e/at-the-cafe.html): Gap fill. Type the missing word.
+- [Café vocabulary](https://lessonfollowup.com/practice/e/cafe-words.html): Flip cards. Flip the cards: English → Czech.
+- [Countable or uncountable?](https://lessonfollowup.com/practice/e/countable-uncountable.html): Sorting. Sort the nouns into the right box.
+- [a, an, the or nothing?](https://lessonfollowup.com/practice/e/articles-quiz.html): Multiple choice. Choose the correct article.
+- [Prepositions: in, on, at, of, to](https://lessonfollowup.com/practice/e/prepositions-gap.html): Gap fill. Type the missing preposition.
+- [Irregular past simple](https://lessonfollowup.com/practice/e/irregular-past.html): Gap fill. Write the past form of the verb in brackets.
+- [This or that?](https://lessonfollowup.com/practice/e/would-you-rather.html): Spin the wheel. Choose one and say why.
+- [Can you count it?](https://lessonfollowup.com/practice/e/food-sort.html): Sorting, Food and drink. an apple / some bread. a / many or some / much?
+- [Regular or irregular past?](https://lessonfollowup.com/practice/e/regular-irregular.html): Sorting. Is the past simple regular (-ed) or irregular?
+- [Past simple sentences](https://lessonfollowup.com/practice/e/past-simple-order.html): Word order. Build the sentence.
+- [Food: English – Czech](https://lessonfollowup.com/practice/e/food-memory-cz.html): Memory game. Match the English word with the Czech one.
+- [Present simple: he / she / it](https://lessonfollowup.com/practice/e/fox-third-person.html): Gap fill, Who Is Mr. Fox?. Complete the detective's notes.
+- [Interview questions](https://lessonfollowup.com/practice/e/fox-questions-order.html): Word order, Who Is Mr. Fox?. Build the detective's questions.
+- [Which sentence is correct?](https://lessonfollowup.com/practice/e/fox-error-quiz.html): Multiple choice, Who Is Mr. Fox?. Spot the mistake before it happens to you.
+- [Choose the short answer](https://lessonfollowup.com/practice/e/short-answers-quiz.html): Multiple choice, Short Answers. The auxiliary always comes back.
+- [Question + short answer](https://lessonfollowup.com/practice/e/short-answers-match.html): Matching, Short Answers. Match each question with its short answer.
+- [Country → nationality](https://lessonfollowup.com/practice/e/nationalities-match.html): Matching, Countries & Nationalities. Match each country with its nationality.
+- [Nationality endings](https://lessonfollowup.com/practice/e/nationalities-sort.html): Sorting, Countries & Nationalities. Sort the nationalities by their ending.
+- [What do they do?](https://lessonfollowup.com/practice/e/jobs-match.html): Matching, Describe the Job. Match the job with what the person does.
+- [works as / in / at / for](https://lessonfollowup.com/practice/e/jobs-prepositions.html): Gap fill, Describe the Job. Choose the right preposition.
+- [Where do they work?](https://lessonfollowup.com/practice/e/jobs-sort.html): Sorting, Describe the Job. Sort the jobs by the place where people usually work.
+- [Body parts](https://lessonfollowup.com/practice/e/body-flip.html): Flip cards, Body Parts & Injuries. English → Czech.
+- [Injury words](https://lessonfollowup.com/practice/e/injuries-match.html): Matching, Body Parts & Injuries. Match the injury word with its meaning.
+- [What happened? (past simple)](https://lessonfollowup.com/practice/e/injuries-past-gap.html): Gap fill, Body Parts & Injuries. Write the past simple of the verb.
+- [At the doctor's](https://lessonfollowup.com/practice/e/doctor-order.html): Word order, Body Parts & Injuries. Build the sentences from the doctor's visit.
+- [Which tense?](https://lessonfollowup.com/practice/e/ppf-quiz.html): Multiple choice, Past, Present, Future. Look at the time word and choose the tense.
+- [Three tenses, three sentences](https://lessonfollowup.com/practice/e/ppf-order.html): Word order, Past, Present, Future. Build the sentence.
+- [Comparative or superlative?](https://lessonfollowup.com/practice/e/comparatives-quiz.html): Multiple choice, Comparing Adjectives. Choose the correct form.
+- [Which pattern?](https://lessonfollowup.com/practice/e/comparatives-sort.html): Sorting, Comparing Adjectives. Sort the adjectives by how they make the comparative.
+- [The biggest, the most expensive](https://lessonfollowup.com/practice/e/superlative-gap.html): Gap fill, Superlatives: the biggest, the best. the + -est / the most + long adjective / irregular best, worst.
+- [Describe it, don't name it](https://lessonfollowup.com/practice/e/describe-object-wheel.html): Spin the wheel, Passive to Active. Spin, then describe the object without saying its name.
+- [Choose and explain why](https://lessonfollowup.com/practice/e/choose-and-explain-wheel.html): Spin the wheel, Passive to Active. Pick one and give a reason, in English, no Czech.
+- [What does it run on?](https://lessonfollowup.com/practice/e/fuel-match.html): Matching, What Fuels You?. Match the machine or person with its fuel.
+- [Frequency words](https://lessonfollowup.com/practice/e/animal-clock-quiz.html): Multiple choice, The Animal Clock. How often? Choose the right word or the right place.
+- [Animals: present simple](https://lessonfollowup.com/practice/e/animal-clock-gap.html): Gap fill, The Animal Clock. Complete the sentences about animals.
+- [Famous Person: yes/no questions](https://lessonfollowup.com/practice/e/games-famous-order.html): Word order, English Games. Build the questions you ask in the game.
+- [Game questions: which is correct?](https://lessonfollowup.com/practice/e/games-quiz.html): Multiple choice, English Games. Choose the correct question or sentence.
+- [Games: fill the gap](https://lessonfollowup.com/practice/e/games-gap.html): Gap fill, English Games. Complete the game language.
+- [Categories wheel](https://lessonfollowup.com/practice/e/games-categories-wheel.html): Spin the wheel, English Games. Spin a category. Name as many words as you can in 30 seconds.
+- [Which spelling is correct?](https://lessonfollowup.com/practice/e/spelling-quiz.html): Multiple choice, Names & Spelling. Choose the correct spelling.
+- [Spelling your name](https://lessonfollowup.com/practice/e/spelling-gap.html): Gap fill, Names & Spelling. Complete the conversation.
+- [On holiday](https://lessonfollowup.com/practice/e/vacation-quiz.html): Multiple choice, Vacation Series. Choose the correct word.
+- [Holiday: fill the gap](https://lessonfollowup.com/practice/e/vacation-gap.html): Gap fill, Vacation Series. Complete the sentence.
+- [Short answers: fill the gap](https://lessonfollowup.com/practice/e/short-answers-gap.html): Gap fill, Short Answers. Write the short answer.
+- [Countries and nationalities](https://lessonfollowup.com/practice/e/countries-quiz.html): Multiple choice, Countries & Nationalities. Choose the correct word.
+- [Jobs: multiple choice](https://lessonfollowup.com/practice/e/jobs-quiz.html): Multiple choice, Describe the Job. Choose the correct job or phrase.
+- [Body and injuries: multiple choice](https://lessonfollowup.com/practice/e/body-quiz.html): Multiple choice, Body Parts & Injuries. Choose the correct word.
+- [Past, present, future: fill the gap](https://lessonfollowup.com/practice/e/ppf-gap.html): Gap fill, Past, Present, Future. Write the correct form.
+- [Describe it: which word?](https://lessonfollowup.com/practice/e/pta-quiz.html): Multiple choice, Passive to Active. Guess the word from the description.
+- [Describe it: fill the gap](https://lessonfollowup.com/practice/e/pta-gap.html): Gap fill, Passive to Active. Use who, that, where, like or for.
+- [in, on, at: time](https://lessonfollowup.com/practice/e/prep-time-quiz.html): Multiple choice, Prepositions. Choose the correct preposition.
+- [in, on, at, under: place](https://lessonfollowup.com/practice/e/prep-place-quiz.html): Multiple choice, Prepositions. Choose the correct preposition.
+- [Prepositions: fill the gap](https://lessonfollowup.com/practice/e/prep-gap.html): Gap fill, Prepositions. Write one preposition.
+- [Past simple or past continuous?](https://lessonfollowup.com/practice/e/pastcont-quiz.html): Multiple choice, Past simple and past continuous. Choose the correct form.
+- [Past simple and continuous: fill the gap](https://lessonfollowup.com/practice/e/pastcont-gap.html): Gap fill, Past simple and past continuous. Write the correct form.
+- [Present perfect: multiple choice](https://lessonfollowup.com/practice/e/pp-basic-quiz.html): Multiple choice, Present Perfect. Choose the correct form.
+- [Present perfect: fill the gap](https://lessonfollowup.com/practice/e/pp-basic-gap.html): Gap fill, Present Perfect. Write the correct form.
+- [will or going to?](https://lessonfollowup.com/practice/e/future-quiz.html): Multiple choice, Future: will and going to. Choose the best form.
+- [Future: fill the gap](https://lessonfollowup.com/practice/e/future-gap.html): Gap fill, Future: will and going to. Write will or going to, with the verb.
+- [a, an, the or nothing](https://lessonfollowup.com/practice/e/articles-gap.html): Gap fill, Articles. Write a, an, the, or – (for no article).
+- [Comparatives: fill the gap](https://lessonfollowup.com/practice/e/comp-gap.html): Gap fill, Comparing Adjectives. Write the correct form.
+- [Articles: multiple choice](https://lessonfollowup.com/practice/e/articles-quiz2.html): Multiple choice, Articles. Choose a, an, the or no article.
+- [Comparatives: multiple choice](https://lessonfollowup.com/practice/e/comp-quiz.html): Multiple choice, Comparing Adjectives. Choose the correct form.
+- [City and countryside photos](https://lessonfollowup.com/practice/e/pic-city-quiz.html): Multiple choice, Picture Practice. Choose the best sentence for each photo.
+- [Travel words in pictures](https://lessonfollowup.com/practice/e/pic-travel-match.html): Matching, Vacation Series. Match each picture with its word.
+- [Halloween in pictures](https://lessonfollowup.com/practice/e/pic-halloween-match.html): Matching, The Fear Ladder. Match each picture with its word.
+- [City or countryside? Pictures](https://lessonfollowup.com/practice/e/pic-city-country-sort.html): Sorting, City vs Countryside. Put each picture in the city or in the countryside.
+- [Dispatch Desk: transport and papers](https://lessonfollowup.com/practice/e/pic-transport-match.html): Matching, Dispatch Desk. Match each picture with its word.
+- [get, gets, getting, got](https://lessonfollowup.com/practice/e/get-change-gap.html): Gap fill, GET: change of state. Use the right form of get: get, gets, is getting, got or will get.
+- [get + word: Czech meaning](https://lessonfollowup.com/practice/e/get-phrases-match.html): Matching, GET: change of state. Match the phrase with get and its Czech meaning.
+- [for or since?](https://lessonfollowup.com/practice/e/for-since-sort.html): Sorting, Present perfect continuous. for = how long, since = from when.
+- [What are you doing…?](https://lessonfollowup.com/practice/e/plans-wheel.html): Spin the wheel, Present tenses for the future. Spin and answer with your real plans: I'm meeting…, I'm going…
+- [myself, yourself, themselves…](https://lessonfollowup.com/practice/e/reflexive-quiz.html): Multiple choice, Reflexive pronouns: myself, yourself. Travel stories: choose the right reflexive pronoun.
+- [Reflexive pronouns: fill the gap](https://lessonfollowup.com/practice/e/reflexive-gap.html): Gap fill, Reflexive pronouns: myself, yourself. myself, yourself, himself, herself, itself, ourselves, yourselves, themselves
+- [Pronoun pairs](https://lessonfollowup.com/practice/e/reflexive-match.html): Matching, Reflexive pronouns: myself, yourself. Match the person with the reflexive pronoun.
+- [Same sound, different word](https://lessonfollowup.com/practice/e/homophones-quiz.html): Multiple choice, Homophones and rhymes. Homophones sound the same. Choose the right spelling.
+- [Homophone pairs](https://lessonfollowup.com/practice/e/homophones-memory.html): Memory game, Homophones and rhymes. Find the two words that sound the same.
+- [Which words rhyme?](https://lessonfollowup.com/practice/e/rhymes-sort.html): Sorting, Homophones and rhymes. Put each word with the word it rhymes with.
+- [House words: English → Czech](https://lessonfollowup.com/practice/e/house-flip.html): Flip cards, Rooms, things and furniture. Flip the cards and learn the words for your home.
+- [What do you use it for?](https://lessonfollowup.com/practice/e/house-match.html): Matching, Rooms, things and furniture. Match the thing with what you do with it.
+- [Talk about your home](https://lessonfollowup.com/practice/e/house-wheel.html): Spin the wheel, Rooms, things and furniture. Spin and talk for one minute.
+- [Wedding words](https://lessonfollowup.com/practice/e/wedding-quiz.html): Multiple choice, Wedding. Bride, groom, vows… choose the right word.
+- [Wedding words: English – Czech](https://lessonfollowup.com/practice/e/wedding-match.html): Matching, Wedding. Match the English word with the Czech word.
+- [Wedding: the right form of get](https://lessonfollowup.com/practice/e/wedding-get-gap.html): Gap fill, Wedding. get, gets or got?
+- [Wedding under the sea (past simple)](https://lessonfollowup.com/practice/e/wedding-story-gap.html): Gap fill, Wedding. A true story from Thailand. Put the verbs in the past simple.
+- [Plan your dream (or crazy!) wedding](https://lessonfollowup.com/practice/e/wedding-wheel.html): Spin the wheel, Wedding. Spin and decide with your partner.
+- [What is the most likely time?](https://lessonfollowup.com/practice/e/time-day-quiz.html): Multiple choice, Telling the time. Read the situation and choose the best time.
+- [Groceries, clothes or technology?](https://lessonfollowup.com/practice/e/shopping-sort.html): Sorting, Shopping. Put each word in the right group.
+- [In the shop: English – Czech](https://lessonfollowup.com/practice/e/shopping-match.html): Matching, Shopping. Match the shopping word with the Czech word.
+- [Czech traps in the shop](https://lessonfollowup.com/practice/e/shopping-traps-quiz.html): Multiple choice, Shopping. Words that Czech speakers often mix up.
+- [In the clothes shop](https://lessonfollowup.com/practice/e/shopping-order.html): Word order, Shopping. Build the customer's sentences.
+- [Talk about shopping](https://lessonfollowup.com/practice/e/shopping-wheel.html): Spin the wheel, Shopping. Spin and talk for one minute.
+- [Everyday phrasal verbs: Czech](https://lessonfollowup.com/practice/e/phrasal-a2-match.html): Matching, Everyday phrasal verbs. Match the phrasal verb with its Czech meaning.
+- [Everyday phrasal verbs: fill the gap](https://lessonfollowup.com/practice/e/phrasal-a2-gap.html): Gap fill, Everyday phrasal verbs. Write the missing small word: up, on, off, out, back, for…
+- [What do you say?](https://lessonfollowup.com/practice/e/travel-situations-quiz.html): Multiple choice, Travel situations. Choose the best sentence for each travel situation. Then say it out loud.
+- [Plan a two-week holiday together](https://lessonfollowup.com/practice/e/holiday-plan-wheel.html): Spin the wheel, Travel situations. Spin and agree with your partner.
+- [What does the modal mean?](https://lessonfollowup.com/practice/e/modals-meaning-sort.html): Sorting, Modal verbs: can, might, should, would. Ability, possibility, advice or condition?
+- [and, but, or, so, because?](https://lessonfollowup.com/practice/e/conjunctions-quiz.html): Multiple choice, Conjunctions: and, but, so, because. Choose the word that connects the sentence.
+- [Finish the sentence](https://lessonfollowup.com/practice/e/conjunctions-wheel.html): Spin the wheel, Conjunctions: and, but, so, because. Spin, say the sentence, add and, but, so, because, when or where, and one more detail.
+- [American or British?](https://lessonfollowup.com/practice/e/us-uk-match.html): Matching, The UK and British English. Match the American word with the British word.
+- [US / UK memory](https://lessonfollowup.com/practice/e/us-uk-memory.html): Memory game, The UK and British English. Find the American and British pairs.
+- [Talk about the UK](https://lessonfollowup.com/practice/e/uk-wheel.html): Spin the wheel, The UK and British English. Spin and answer in two or three sentences.
+- [Have you ever…? (third form)](https://lessonfollowup.com/practice/e/have-you-ever-gap.html): Gap fill, Present Perfect. Write the past participle of the verb in brackets.
+- [Have you ever…?](https://lessonfollowup.com/practice/e/have-you-ever-wheel.html): Spin the wheel, Present Perfect. Spin and ask. Answer: Yes, I have, it was… / No, I haven't, but…
+- [Hotel words: English – Czech](https://lessonfollowup.com/practice/e/hotel-match.html): Matching, Hotel stay. Match the hotel word with the Czech word.
+- [Peter's hotel or Anna's hotel?](https://lessonfollowup.com/practice/e/hotel-sort.html): Sorting, Hotel stay. Peter's stay in Egypt was awful. Anna's was amazing. Sort what they said.
+- [At the hotel: was or were, some or any?](https://lessonfollowup.com/practice/e/hotel-quiz.html): Multiple choice, Hotel stay. Grammar from the hotel dialogue.
+- [Make it polite](https://lessonfollowup.com/practice/e/polite-quiz.html): Multiple choice, Polite English: dinner with the boss. You are at a business dinner. Choose the more polite sentence.
+- [Polite phrases: English – Czech](https://lessonfollowup.com/practice/e/polite-match.html): Matching, Polite English: dinner with the boss. Match the phrase with its Czech meaning.
+- [Your boss asks…](https://lessonfollowup.com/practice/e/boss-questions-wheel.html): Spin the wheel, Polite English: dinner with the boss. Spin and answer. Present, past or future? Watch the tense!
+- [Advice clinic](https://lessonfollowup.com/practice/e/advice-clinic-wheel.html): Spin the wheel, Modal verbs: can, might, should, would. Spin a problem. Your partner gives advice with should, could, must, might or can.
+- [Eva introduces herself at a meeting](https://lessonfollowup.com/practice/e/intro-eva-quiz.html): Multiple choice, Introducing yourself. Read Eva's short introduction and answer the questions.
+- [Casual questions: say it in English](https://lessonfollowup.com/practice/e/casual-questions-flip.html): Flip cards, Casual questions. Read the Czech, say the English question, then flip and check.
+- [Which question is correct?](https://lessonfollowup.com/practice/e/casual-questions-quiz.html): Multiple choice, Casual questions. Small mistakes Czech speakers often make in questions.
+- [Tell me about the last time…](https://lessonfollowup.com/practice/e/tell-me-past-wheel.html): Spin the wheel, Talking about the past. Spin and talk in the past simple. Your partner asks one follow-up question.
+- [Irregular verbs story game](https://lessonfollowup.com/practice/e/irregular-story-wheel.html): Spin the wheel, Talking about the past. Spin three times. Make a short story with all three verbs in the past. Yesterday I went…, met…, ate…
+- [Ask about the story](https://lessonfollowup.com/practice/e/past-questions-gap.html): Gap fill, Talking about the past. Make the follow-up question in the past simple.
+- [Two-minute talk about the future](https://lessonfollowup.com/practice/e/future-talks-wheel.html): Spin the wheel, Future: will and going to. First, say what will happen. Next, explain why. Finally, say how you feel about it.
+- [Handy language for speaking](https://lessonfollowup.com/practice/e/speaking-phrases-sort.html): Sorting, Agreeing and disagreeing. What does each phrase do?
+- [Let's plan a party!](https://lessonfollowup.com/practice/e/party-order.html): Word order, Plan a party. Build the sentences for agreeing on a plan.
+- [Plan the party: decide together](https://lessonfollowup.com/practice/e/party-wheel.html): Spin the wheel, Plan a party. Spin and agree with your group. Use: I think we should… / Maybe we could… / Let's agree on…
+- [Problem and solution](https://lessonfollowup.com/practice/e/hotel-problems-match.html): Matching, Hotel stay. The guest has a problem. Match it with the receptionist's answer.
+- [Guest or receptionist?](https://lessonfollowup.com/practice/e/hotel-roles-sort.html): Sorting, Hotel stay. Who says it?
+- [Hotel roleplay: what's the problem?](https://lessonfollowup.com/practice/e/hotel-problems-wheel.html): Spin the wheel, Hotel stay. Spin a problem. The guest explains politely, the receptionist apologises and offers a solution. Then switch roles.
+- [Lost in Budapest (past simple)](https://lessonfollowup.com/practice/e/budapest-story-gap.html): Gap fill, A trip to Budapest. A holiday story that started well and ended badly. Put the verbs in the past simple.
+- [Lost in Budapest: what happened?](https://lessonfollowup.com/practice/e/budapest-story-quiz.html): Multiple choice, A trip to Budapest. Questions about the story.
+- [Planning phrases](https://lessonfollowup.com/practice/e/trip-planning-sort.html): Sorting, A trip to Budapest. What does each phrase do?
+- [Plan the trip: cheap or comfortable?](https://lessonfollowup.com/practice/e/budapest-plan-wheel.html): Spin the wheel, A trip to Budapest. Student A wants cheap and simple, Student B wants comfortable and expensive. Spin and agree.
+- [Prom night: fill the gap](https://lessonfollowup.com/practice/e/prom-gap.html): Gap fill, Prom and graduation. Words for a prom or a graduation ball.
+- [get dressed, wear or put on?](https://lessonfollowup.com/practice/e/prom-wear-quiz.html): Multiple choice, Prom and graduation. Czech oblékat se can be three different things in English.
+- [Talk about prom](https://lessonfollowup.com/practice/e/prom-wheel.html): Spin the wheel, Prom and graduation. Spin and answer.
+- [A2 test: 15 questions](https://lessonfollowup.com/practice/e/a2-test-1.html): Multiple choice, A2 level check. A quick A2 grammar check with short explanations in Czech.
+- [A1 to B1 test: part 1](https://lessonfollowup.com/practice/e/a2-test-2a.html): Multiple choice, A2 level check. Fifteen questions from A1 to B1. How far can you go?
+- [Illness, films, directions or work?](https://lessonfollowup.com/practice/e/exam-vocab-sort.html): Sorting, A2 level check. Sort the words into four topics.
+- [I work or I am working?](https://lessonfollowup.com/practice/e/ps-pc-quiz.html): Multiple choice, Present simple or present continuous. Every day or right now?
+- [Present simple or continuous: fill the gap](https://lessonfollowup.com/practice/e/ps-pc-gap.html): Gap fill, Present simple or present continuous. Write the verb in the right form.
+- [too or enough?](https://lessonfollowup.com/practice/e/too-enough-quiz.html): Multiple choice, too, enough, so, such. too big, not big enough, enough money…
+- [So do I or neither do I?](https://lessonfollowup.com/practice/e/so-neither-quiz.html): Multiple choice, So do I, neither do I. Agree in the short way.
+- [Me too! Find what you share](https://lessonfollowup.com/practice/e/so-neither-wheel.html): Spin the wheel, So do I, neither do I. Say a true sentence. Your partner answers: So do I / Neither do I / Really? I don't.
+- [When I was a child, I used to…](https://lessonfollowup.com/practice/e/used-to-gap.html): Gap fill, used to. used to, didn't use to, did you use to…?
+- [Then and now](https://lessonfollowup.com/practice/e/used-to-wheel.html): Spin the wheel, used to. Talk about your childhood with used to.
+- [bored or boring?](https://lessonfollowup.com/practice/e/ed-ing-quiz.html): Multiple choice, bored or boring? (-ed / -ing). How you feel (-ed), what makes you feel it (-ing).
+- [into, across, through, along…](https://lessonfollowup.com/practice/e/prep-movement-quiz.html): Multiple choice, Prepositions of movement. Where does it go?
+- [Weather words](https://lessonfollowup.com/practice/e/weather-match.html): Matching, Weather. Match the word and the meaning.
+- [What's the weather like?](https://lessonfollowup.com/practice/e/weather-gap.html): Gap fill, Weather. Write the weather word.
+- [wear, put on, try on, take off](https://lessonfollowup.com/practice/e/clothes-quiz.html): Multiple choice, Clothes. Clothes verbs.
+- [How do you feel?](https://lessonfollowup.com/practice/e/feelings-match.html): Matching, Feelings and emotions. Match the feeling and the situation.
+- [Computer verbs](https://lessonfollowup.com/practice/e/tech-gap.html): Gap fill, Technology and computers. download, log in, save, charge…
+- [get on or get in?](https://lessonfollowup.com/practice/e/transport-sort.html): Sorting, Transport and travel. We get on big transport and get in small transport.
+- [At the station](https://lessonfollowup.com/practice/e/transport-gap.html): Gap fill, Transport and travel. Travel words.
+- [play, go or do?](https://lessonfollowup.com/practice/e/sport-sort.html): Sorting, Sport and free time. play football, go swimming, do yoga.
+- [Free time questions](https://lessonfollowup.com/practice/e/hobbies-wheel.html): Spin the wheel, Sport and free time. Ask your partner. Ask one more question!
+- [What's the matter?](https://lessonfollowup.com/practice/e/health-match.html): Matching, Health: at the doctor's. Match the problem and the advice.
+- [Everyday questions](https://lessonfollowup.com/practice/e/speak-everyday-a2.html): Speaking, Speaking prompts. Talk about your day, the past and your plans.
+- [Irregular verbs memory](https://lessonfollowup.com/practice/e/past-irregular-match.html): Memory game, Past simple: regular and irregular. go – went, buy – bought, take – took…
+- [My weekend: past simple](https://lessonfollowup.com/practice/e/past-gap.html): Gap fill, Past simple: regular and irregular. Regular -ed and irregular verbs in a story.
+- [-ed spelling: stopped, studied, lived](https://lessonfollowup.com/practice/e/past-spelling-gap.html): Gap fill, Past simple: regular and irregular. When do we double the letter or change y?
+- [Did you…? I didn't…](https://lessonfollowup.com/practice/e/past-quiz.html): Multiple choice, Past simple: regular and irregular. Questions and negatives: did + verb (no -ed!).
+- [Bigger or the biggest?](https://lessonfollowup.com/practice/e/compare-sup-quiz.html): Multiple choice, Superlatives: the biggest, the best. Comparative (two things) or superlative (all of them)?
+- [quick or quickly?](https://lessonfollowup.com/practice/e/adverb-quiz.html): Multiple choice, Adjective or adverb? quick / quickly. Adjectives describe things. Adverbs describe how we do things.
+- [don't have to or mustn't?](https://lessonfollowup.com/practice/e/have-to-quiz.html): Multiple choice, have to, don't have to, mustn't. mustn't = it's forbidden. don't have to = it's not necessary.
+- [just, already or yet?](https://lessonfollowup.com/practice/e/just-yet-gap.html): Gap fill, just, already, yet. Present perfect with just, already and yet.
+- [make or do?](https://lessonfollowup.com/practice/e/make-do-sort.html): Sorting, make or do?. Czech has one verb, English has two.
+- [make or do: in sentences](https://lessonfollowup.com/practice/e/make-do-gap.html): Gap fill, make or do?. Write the right form of make or do.
+- [Where do you go?](https://lessonfollowup.com/practice/e/town-match.html): Matching, In town: places and directions. Match what you need with the place.
+- [Giving directions](https://lessonfollowup.com/practice/e/directions-gap.html): Gap fill, In town: places and directions. go straight on, turn left, opposite, next to…
+- [At the table: what do you say?](https://lessonfollowup.com/practice/e/food-quiz.html): Multiple choice, Food and drink. Ordering, asking, offering.
+- [Hair, body or face?](https://lessonfollowup.com/practice/e/appearance-sort.html): Sorting, Describing people: appearance. curly, slim, freckles, bald…
+- [I wasn't or I didn't?](https://lessonfollowup.com/practice/e/be-do-past-quiz-a2.html): Multiple choice, be or do? I’m not / I don’t. In the past: was / were + a place or an adjective. did / didn’t + a verb.
+- [Step 1 · Choose: was or were?](https://lessonfollowup.com/practice/e/steps-waswere-1.html): Choose the right form, Step by step: was / were. I was tired. Were you at home?
+- [Step 2 · Write: ➕ ➖ ❓ with was / were](https://lessonfollowup.com/practice/e/steps-waswere-2.html): Write the sentence, Step by step: was / were. From a cue to a whole sentence.
+- [Step 3 · Conversation: Older than the Aztecs](https://lessonfollowup.com/practice/e/steps-waswere-3.html): Conversation, Step by step: was / were. A weekend in Oxford.
+- [Step 1 · Choose: Which form is right?](https://lessonfollowup.com/practice/e/steps-past-1.html): Choose the right form, Step by step: past simple. went or go? didn’t see or didn’t saw?
+- [Step 2 · Write: ➕ ➖ ❓ in the past](https://lessonfollowup.com/practice/e/steps-past-2.html): Write the sentence, Step by step: past simple. From a cue to a whole sentence.
+- [Step 3 · Conversation: The card game](https://lessonfollowup.com/practice/e/steps-past-3.html): Conversation, Step by step: past simple. How the sandwich got its name – or so people say.
+- [Step 1 · Choose: is or are? some or any?](https://lessonfollowup.com/practice/e/steps-there-1.html): Choose the right form, Step by step: there is / there are, some / any. There’s a park. Are there any shops?
+- [Step 2 · Write: ➕ ➖ ❓ with there is / are](https://lessonfollowup.com/practice/e/steps-there-2.html): Write the sentence, Step by step: there is / there are, some / any. From a cue to a whole sentence.
+- [Step 3 · Conversation: A man on the roof](https://lessonfollowup.com/practice/e/steps-there-3.html): Conversation, Step by step: there is / there are, some / any. A strange statue in the centre of Prague.
+- [Step 1 · Choose: Which form is right?](https://lessonfollowup.com/practice/e/steps-compare-1.html): Choose the right form, Step by step: comparatives and superlatives. bigger than, the most expensive, better.
+- [Step 2 · Write: Compare them](https://lessonfollowup.com/practice/e/steps-compare-2.html): Write the sentence, Step by step: comparatives and superlatives. From a cue to a whole sentence.
+- [Step 3 · Conversation: The tallest mountain?](https://lessonfollowup.com/practice/e/steps-compare-3.html): Conversation, Step by step: comparatives and superlatives. Everest is the highest – but is it the tallest?
+- [Step 1 · Choose: Which form is right?](https://lessonfollowup.com/practice/e/steps-goingto-1.html): Choose the right form, Step by step: be going to. I’m going to, she isn’t going to, are you going to?
+- [Step 2 · Write: Plans and predictions](https://lessonfollowup.com/practice/e/steps-goingto-2.html): Write the sentence, Step by step: be going to. From a cue to a whole sentence.
+- [Step 3 · Conversation: No night in Tromsø](https://lessonfollowup.com/practice/e/steps-goingto-3.html): Conversation, Step by step: be going to. Summer plans in the north of Norway.
+- [Step 1 · Choose: Which form is right?](https://lessonfollowup.com/practice/e/steps-pp-1.html): Choose the right form, Step by step: present perfect (Have you ever…?). I’ve seen, she’s been, have you ever…?
+- [Step 2 · Write: Life experiences](https://lessonfollowup.com/practice/e/steps-pp-2.html): Write the sentence, Step by step: present perfect (Have you ever…?). From a cue to a whole sentence.
+- [Step 3 · Conversation: Bananas are berries](https://lessonfollowup.com/practice/e/steps-pp-3.html): Conversation, Step by step: present perfect (Have you ever…?). A fact that surprises everyone.
+- [The dog at the station](https://lessonfollowup.com/practice/e/listen-hachiko-a2.html): Listening, Listening: true stories. Anna is back from Tokyo. The thing she remembers best is… a dog.
+- [Numbers in order: 1st, 2nd, 3rd…](https://lessonfollowup.com/practice/e/rank-ordinals-match.html): Matching, Rankings: first, second, third. Match the short form with the word.
+- [First, second, third: complete the sentence](https://lessonfollowup.com/practice/e/rank-ordinals-gap.html): Gap fill, Rankings: first, second, third. Write the number in words.
+- [Favourite films: read the list](https://lessonfollowup.com/practice/e/rank-films-quiz.html): Multiple choice, Rankings: first, second, third. A made-up list of the top films. Find the right number.
+- [Write: who is in which place?](https://lessonfollowup.com/practice/e/rank-write.html): Write the sentence, Rankings: first, second, third. Turn the cue into a sentence with first, second, third…
+- [The six moves of a toast](https://lessonfollowup.com/practice/e/toast-moves-sort-a2.html): Sorting, Christmas toast: say a few words. A toast is six small jobs: greet, welcome, guests, look back, invite, toast. Which phrase does which job?
+- [I would like to … (welcome, thank, say)](https://lessonfollowup.com/practice/e/toast-would-like-write-a2.html): Write the sentence, Christmas toast: say a few words. One frame, many jobs: I would like to welcome… / thank… / say… / wish…
+- [Thank you for your help / for coming](https://lessonfollowup.com/practice/e/toast-thank-for-write-a2.html): Write the sentence, Christmas toast: say a few words. After for: a noun (your help) or a verb + -ing (coming). Never to come.
+- [Fill the gaps: a Christmas toast](https://lessonfollowup.com/practice/e/toast-gap-a2.html): Gap fill, Christmas toast: say a few words. A short, warm toast for a company Christmas party, one word in each gap.
+- [Toast tools: choose the best answer](https://lessonfollowup.com/practice/e/toast-quiz-a2.html): Multiple choice, Christmas toast: say a few words. Welcome to… · Thank you for coming · I would like to… · the Netherlands
+- [Czech traps in a toast](https://lessonfollowup.com/practice/e/toast-traps-circle-a2.html): Choose the right form, Christmas toast: say a few words. The mistakes Czech speakers make most in a speech. Tap the right form.
+- [Upgrade it: which sounds more confident?](https://lessonfollowup.com/practice/e/toast-upgrade-quiz-a2.html): Multiple choice, Christmas toast: say a few words. Polite, positive, grammatical, a clear end, no apology.
+- [Say it out loud: toast practice](https://lessonfollowup.com/practice/e/toast-speak-a2.html): Speaking, Christmas toast: say a few words. Short speaking tasks, 20–30 seconds each. Slow is confident.
+- [A toast, a fish and chocolate letters](https://lessonfollowup.com/practice/e/listen-toast-a2.html): Listening, Listening: true stories. Eva gives the toast at the office Christmas party. Jan from Amsterdam learns about a very strange Czech tradition.
+- [Cooking verbs: boil, fry, bake…](https://lessonfollowup.com/practice/e/cooking-verbs-match.html): Matching, Cooking: verbs and recipes. Ten verbs you need in the kitchen.
+- [In the kitchen: fill the gap](https://lessonfollowup.com/practice/e/cooking-verbs-gap.html): Gap fill, Cooking: verbs and recipes. Recipes, food facts and cooking verbs.
+- [Talk about cooking](https://lessonfollowup.com/practice/e/cooking-speak.html): Speaking, Cooking: verbs and recipes. Your kitchen, your favourite dish and your worst cooking story.
+- [do the dishes, make the bed](https://lessonfollowup.com/practice/e/housework-circle.html): Choose the right form, Housework and chores. The jobs we do at home, and the verbs that go with them.
+- [Who does what at home?](https://lessonfollowup.com/practice/e/housework-wheel.html): Spin the wheel, Housework and chores. Talk about housework: what you love, what you hate.
+- [Small talk: what do you say back?](https://lessonfollowup.com/practice/e/small-talk-match-a2.html): Matching, Small talk: start, keep going, finish. Match each question or comment with a natural answer.
+
+## Exercises B1 (intermediate)
+- [Phrasal verbs](https://lessonfollowup.com/practice/e/phrasal-verbs.html): Matching. Match each phrasal verb with its meaning.
+- [Past simple or present perfect?](https://lessonfollowup.com/practice/e/past-or-perfect.html): Multiple choice. Choose the correct tense.
+- [Speaking wheel](https://lessonfollowup.com/practice/e/speaking-wheel.html): Spin the wheel. Spin and talk for one minute.
+- [Put the words in order](https://lessonfollowup.com/practice/e/word-order.html): Word order. Build the sentence by tapping the words.
+- [Travel words](https://lessonfollowup.com/practice/e/travel-vocab.html): Matching. Match the travel word with its meaning.
+- [Make or do?](https://lessonfollowup.com/practice/e/make-or-do.html): Multiple choice. Choose the correct verb.
+- [First or second conditional?](https://lessonfollowup.com/practice/e/conditionals-quiz.html): Multiple choice. Choose the correct form.
+- [Emails and phone calls](https://lessonfollowup.com/practice/e/email-phrases.html): Gap fill. Complete the useful phrases.
+- [Travel vocabulary](https://lessonfollowup.com/practice/e/travel-flip.html): Flip cards. English → Czech.
+- [Tell me about… (past tenses)](https://lessonfollowup.com/practice/e/past-speaking-wheel.html): Spin the wheel. Speaking prompts for past simple and past continuous.
+- [Questions: word order](https://lessonfollowup.com/practice/e/question-order.html): Word order. Build the question.
+- [for or since?](https://lessonfollowup.com/practice/e/pp-for-since.html): Gap fill, Present Perfect. for = how long · since = the starting point.
+- [Correct or incorrect?](https://lessonfollowup.com/practice/e/pp-correct-or-not.html): Multiple choice, Present Perfect. Is the sentence right?
+- [Past simple vs past participle](https://lessonfollowup.com/practice/e/pp-forms-sort.html): Sorting, Present Perfect. Is the past participle the same as the past simple?
+- [Is it worth it?](https://lessonfollowup.com/practice/e/worth-it-wheel.html): Spin the wheel, Is It Worth It?. Spin a statement, then give your opinion.
+- [Opinion phrases](https://lessonfollowup.com/practice/e/opinion-phrases-gap.html): Gap fill, Is It Worth It?. Complete the phrase.
+- [runs on, powered by, depends on…](https://lessonfollowup.com/practice/e/fuel-phrases-gap.html): Gap fill, What Fuels You?. Complete the functional phrase.
+- [City or countryside?](https://lessonfollowup.com/practice/e/city-country-sort.html): Sorting, City vs Countryside. Where do you usually find it?
+- [City or countryside? Discuss](https://lessonfollowup.com/practice/e/city-country-wheel.html): Spin the wheel, City vs Countryside. Spin a question and talk about it.
+- [Customs and traditions: key words](https://lessonfollowup.com/practice/e/culture-vocab-match.html): Matching, Culture & Corrida. Match each word with its meaning.
+- [used to, be used to, -ing/-ed](https://lessonfollowup.com/practice/e/culture-quiz.html): Multiple choice, Culture & Corrida. Choose the correct form.
+- [Customs: fill the gap](https://lessonfollowup.com/practice/e/culture-gap.html): Gap fill, Culture & Corrida. Complete the sentences.
+- [Logistics words](https://lessonfollowup.com/practice/e/dispatch-match.html): Matching, Dispatch Desk. Match the word with its meaning.
+- [Dispatch language](https://lessonfollowup.com/practice/e/dispatch-quiz.html): Multiple choice, Dispatch Desk. Choose the correct word or phrase.
+- [Dispatch: fill the gap](https://lessonfollowup.com/practice/e/dispatch-gap.html): Gap fill, Dispatch Desk. Complete the phone-call and email phrases.
+- [have to, must not, don't have to](https://lessonfollowup.com/practice/e/kinball-quiz.html): Multiple choice, Kin-Ball: Rules of the Game. Rules and obligations.
+- [Explaining the rules](https://lessonfollowup.com/practice/e/kinball-gap.html): Gap fill, Kin-Ball: Rules of the Game. Complete the rule.
+- [scared or scary?](https://lessonfollowup.com/practice/e/fear-quiz.html): Multiple choice, The Fear Ladder. Feelings (-ed) or things that cause them (-ing).
+- [Fear words: fill the gap](https://lessonfollowup.com/practice/e/fear-gap.html): Gap fill, The Fear Ladder. Complete the sentence.
+- [Just a minute](https://lessonfollowup.com/practice/e/just-a-minute-wheel.html): Spin the wheel, Just a Minute. Spin a topic. Talk for one minute without stopping.
+- [Keep talking: useful phrases](https://lessonfollowup.com/practice/e/just-a-minute-quiz.html): Multiple choice, Just a Minute. Which phrase helps you keep going?
+- [Keep talking: fill the gap](https://lessonfollowup.com/practice/e/just-a-minute-gap.html): Gap fill, Just a Minute. Complete the useful phrase.
+- [Giving opinions: multiple choice](https://lessonfollowup.com/practice/e/worth-it-quiz.html): Multiple choice, Is It Worth It?. Choose the correct phrase.
+- [runs on, powered by…: multiple choice](https://lessonfollowup.com/practice/e/fuel-quiz.html): Multiple choice, What Fuels You?. Choose the correct phrase.
+- [City or countryside: comparing](https://lessonfollowup.com/practice/e/city-quiz.html): Multiple choice, City vs Countryside. Choose the correct form.
+- [City or countryside: fill the gap](https://lessonfollowup.com/practice/e/city-gap.html): Gap fill, City vs Countryside. Write the comparative or superlative.
+- [Linking words: multiple choice](https://lessonfollowup.com/practice/e/linking-quiz.html): Multiple choice, Linking words. Choose the best linking word.
+- [Linking words: fill the gap](https://lessonfollowup.com/practice/e/linking-gap.html): Gap fill, Linking words. Write one linking word.
+- [What does it show?](https://lessonfollowup.com/practice/e/linking-sort.html): Sorting, Linking words. Sort the linking words by their job.
+- [Linking words: sentence order](https://lessonfollowup.com/practice/e/linking-order.html): Word order, Linking words. Put the words in the right order.
+- [Verb + preposition](https://lessonfollowup.com/practice/e/prep-dependent-gap.html): Gap fill, Prepositions. Write the missing preposition.
+- [Conditionals: which type?](https://lessonfollowup.com/practice/e/cond-quiz.html): Multiple choice, Conditionals (0, 1, 2, 3). Choose the correct form.
+- [Conditionals: fill the gap](https://lessonfollowup.com/practice/e/cond-gap.html): Gap fill, Conditionals (0, 1, 2, 3). Write the correct verb form.
+- [Conditionals: sentence order](https://lessonfollowup.com/practice/e/cond-order.html): Word order, Conditionals (0, 1, 2, 3). Put the words in the right order.
+- [Passive voice: multiple choice](https://lessonfollowup.com/practice/e/passive-quiz.html): Multiple choice, Passive voice. Choose the correct passive form.
+- [Passive voice: fill the gap](https://lessonfollowup.com/practice/e/passive-gap.html): Gap fill, Passive voice. Write the passive form.
+- [Passive voice: sentence order](https://lessonfollowup.com/practice/e/passive-order.html): Word order, Passive voice. Put the words in the right order.
+- [-ing or to + verb?](https://lessonfollowup.com/practice/e/gerund-quiz.html): Multiple choice, Gerund or infinitive. Choose the correct form.
+- [-ing or to + verb: fill the gap](https://lessonfollowup.com/practice/e/gerund-gap.html): Gap fill, Gerund or infinitive. Write the correct form of the verb.
+- [Agreeing and disagreeing](https://lessonfollowup.com/practice/e/opinion-quiz.html): Multiple choice, Agreeing and disagreeing. Choose the best phrase.
+- [Opinions: fill the gap](https://lessonfollowup.com/practice/e/opinion-gap.html): Gap fill, Agreeing and disagreeing. Complete the phrase.
+- [Phrasal verbs: multiple choice](https://lessonfollowup.com/practice/e/pv-quiz.html): Multiple choice, Phrasal verbs. Choose the correct particle or meaning.
+- [Phrasal verbs: fill the gap](https://lessonfollowup.com/practice/e/pv-gap.html): Gap fill, Phrasal verbs. Write the missing particle.
+- [Contrast: although, however, despite](https://lessonfollowup.com/practice/e/linking-contrast-quiz.html): Multiple choice, Linking words. Choose the right word. Watch the punctuation too.
+- [Contrast: fill the gap](https://lessonfollowup.com/practice/e/linking-contrast-gap.html): Gap fill, Linking words. Write one linking word.
+- [Contrast: although, however, despite · Volume 2](https://lessonfollowup.com/practice/e/linking-contrast-quiz-2.html): Multiple choice, Linking words. A bit harder: though, even though, in spite of, nevertheless, despite the fact that. With surprising facts.
+- [Contrast: although, however, despite · Volume 3](https://lessonfollowup.com/practice/e/linking-contrast-quiz-3.html): Multiple choice, Linking words. Harder again: even if or even though, still, on the other hand, despite + -ing. With surprising facts.
+- [will be doing or will do?](https://lessonfollowup.com/practice/e/future-continuous-quiz.html): Multiple choice, Future continuous & future perfect. Future continuous (will be + -ing) or future simple?
+- [Action or state verb?](https://lessonfollowup.com/practice/e/action-state-sort.html): Sorting, Future continuous & future perfect. Action verbs can be continuous (I'll be working). State verbs usually not (I'll know).
+- [have done or have been doing?](https://lessonfollowup.com/practice/e/pp-continuous-quiz.html): Multiple choice, Present perfect continuous. Result (present perfect) or activity and how long (present perfect continuous)?
+- [Present perfect continuous: fill the gap](https://lessonfollowup.com/practice/e/pp-continuous-gap.html): Gap fill, Present perfect continuous. Write have / has been + -ing.
+- [Timetable or arrangement?](https://lessonfollowup.com/practice/e/present-for-future-quiz.html): Multiple choice, Present tenses for the future. Present simple for timetables, present continuous for personal plans.
+- [Plans and timetables: fill the gap](https://lessonfollowup.com/practice/e/present-for-future-gap.html): Gap fill, Present tenses for the future. Use present simple or present continuous.
+- [Change the word](https://lessonfollowup.com/practice/e/word-formation-gap.html): Gap fill, Word formation. Make the word in brackets fit the sentence.
+- [-ful, -less, -ous or -ive?](https://lessonfollowup.com/practice/e/adjective-endings-sort.html): Sorting, Word formation. Which ending makes the adjective?
+- [un-, im-, il-, ir-, dis-?](https://lessonfollowup.com/practice/e/negative-prefix-quiz.html): Multiple choice, Word formation. Choose the right negative.
+- [Verb or adjective → noun](https://lessonfollowup.com/practice/e/noun-endings-match.html): Matching, Word formation. Match the word with its noun.
+- [Petra gives Tomáš feedback](https://lessonfollowup.com/practice/e/feedback-gap.html): Gap fill, Giving feedback. A team leader talks about a presentation. Fill in the feedback phrase.
+- [Too direct? Make it softer](https://lessonfollowup.com/practice/e/feedback-soften-quiz.html): Multiple choice, Giving feedback. Czech speakers often go straight to the problem. Choose the friendlier version.
+- [Talk about feedback](https://lessonfollowup.com/practice/e/feedback-wheel.html): Spin the wheel, Giving feedback. Spin and answer. Then ask a follow-up question.
+- [Yesterday at the zoo](https://lessonfollowup.com/practice/e/zoo-actions-match.html): Matching, Past simple and past continuous. Strange things were happening! Match the animal with what it was doing.
+- [At the zoo: past simple or past continuous?](https://lessonfollowup.com/practice/e/zoo-mistakes-gap.html): Gap fill, Past simple and past continuous. Write the correct form of the verb in brackets.
+- […when suddenly!](https://lessonfollowup.com/practice/e/zoo-when-wheel.html): Spin the wheel, Past simple and past continuous. Spin and finish the sentence with when + past simple.
+- [can, might, should, would?](https://lessonfollowup.com/practice/e/modals-quiz.html): Multiple choice, Modal verbs: can, might, should, would. Možnost, schopnost, rada, podmínka. Choose the best modal.
+- [Modal verbs: fill the gap](https://lessonfollowup.com/practice/e/modals-gap.html): Gap fill, Modal verbs: can, might, should, would. can, could, may, might, should or would?
+- [The UK: true or false?](https://lessonfollowup.com/practice/e/uk-true-false.html): Multiple choice, The UK and British English. Guess, then read why. Can you say it in a full sentence?
+- [until, unless, when, if?](https://lessonfollowup.com/practice/e/conjunctions-b1-quiz.html): Multiple choice, Conjunctions: and, but, so, because. Choose the correct conjunction.
+- [Will it happen? Agree or disagree](https://lessonfollowup.com/practice/e/future-opinions-wheel.html): Spin the wheel, Future: will and going to. Spin and react in 30 seconds. I think it will… / I don't think it will…
+- [Oh no! A problem](https://lessonfollowup.com/practice/e/party-problems-wheel.html): Spin the wheel, Plan a party. Something changed. Find a new plan together.
+- [School trip invitation (passive)](https://lessonfollowup.com/practice/e/budapest-passive-gap.html): Gap fill, A trip to Budapest. The school is inviting students to Budapest. Use the passive: will be + third form, or is/are + third form.
+- [School debate](https://lessonfollowup.com/practice/e/teen-debate-wheel.html): Spin the wheel, Speaking for teens (B1). Spin a motion. 1 minute for, 1 minute against, then your opinion.
+- [Story ladder: tell a small challenge](https://lessonfollowup.com/practice/e/story-ladder-order.html): Word order, Speaking for teens (B1). Six steps for a good short story. Build each step's sentence, then tell your own story.
+- [Two-minute talk](https://lessonfollowup.com/practice/e/teen-talks-wheel.html): Spin the wheel, Speaking for teens (B1). Spin a topic and talk for two minutes.
+- [A1 to B1 test: part 2](https://lessonfollowup.com/practice/e/a2-test-2b.html): Multiple choice, A2 level check. The harder half. Good luck!
+- [New words: what do they mean?](https://lessonfollowup.com/practice/e/word-of-year-match.html): Matching, Word of the Year. Every year Oxford chooses a Word of the Year. Match the word with its meaning.
+- [Word association](https://lessonfollowup.com/practice/e/word-of-year-wheel.html): Spin the wheel, Word of the Year. Spin a word. Say the first word that comes to mind, then your partner continues.
+- [Yes, but only if…](https://lessonfollowup.com/practice/e/yes-but-wheel.html): Spin the wheel, Yes, but only if…. Spin a question. Say yes, but add a condition.
+- [Yes, but…: model answers](https://lessonfollowup.com/practice/e/yes-but-flip.html): Flip cards, Yes, but only if…. Read the question, answer it with a condition, then flip for an example.
+- [Yes, but…: fill the gap](https://lessonfollowup.com/practice/e/yes-but-gap.html): Gap fill, Yes, but only if…. as long as, only if, provided, unless, on condition.
+- [Yes, but…: which answer is correct?](https://lessonfollowup.com/practice/e/yes-but-quiz.html): Multiple choice, Yes, but only if…. Choose the correct condition.
+- [State verbs: no -ing!](https://lessonfollowup.com/practice/e/state-verbs-sort.html): Sorting, Present simple or present continuous. Which verbs we (almost) never use in the continuous?
+- [who, which, where or whose?](https://lessonfollowup.com/practice/e/relative-quiz.html): Multiple choice, Relative clauses: who, which, that, where. Choose the right relative pronoun.
+- [Define it! (relative clauses)](https://lessonfollowup.com/practice/e/relative-gap.html): Gap fill, Relative clauses: who, which, that, where. Finish the definitions with who, which, where or whose.
+- [Explain it, don't say it](https://lessonfollowup.com/practice/e/relative-wheel.html): Spin the wheel, Relative clauses: who, which, that, where. Describe the word with who, which or where. Your partner guesses.
+- [so or such?](https://lessonfollowup.com/practice/e/so-such-gap.html): Gap fill, too, enough, so, such. so + adjective, such (a) + noun.
+- [a few, a little, few, little](https://lessonfollowup.com/practice/e/few-little-quiz.html): Multiple choice, a few, a little, a lot of, no. For countable and uncountable nouns.
+- [It's nice, isn't it?](https://lessonfollowup.com/practice/e/tags-quiz.html): Multiple choice, Question tags. Choose the right question tag.
+- [Question tags: fill the gap](https://lessonfollowup.com/practice/e/tags-gap.html): Gap fill, Question tags. Write the tag, for example: isn't it
+- [both, either or neither?](https://lessonfollowup.com/practice/e/both-either-quiz.html): Multiple choice, both, either, neither. Talking about two things.
+- [Could you tell me where it is?](https://lessonfollowup.com/practice/e/indirect-q-order.html): Word order, Polite questions: Could you tell me…?. Indirect questions: no do, no question word order.
+- [Which polite question is correct?](https://lessonfollowup.com/practice/e/indirect-q-quiz.html): Multiple choice, Polite questions: Could you tell me…?. Spot the right word order.
+- [I cut my hair or I had my hair cut?](https://lessonfollowup.com/practice/e/causative-quiz.html): Multiple choice, Have something done. Did you do it, or did someone do it for you?
+- [Have something done: fill the gap](https://lessonfollowup.com/practice/e/causative-gap.html): Gap fill, Have something done. Write the past participle.
+- [had gone or went?](https://lessonfollowup.com/practice/e/past-perfect-quiz.html): Multiple choice, Past perfect. Which happened first?
+- [Active or passive?](https://lessonfollowup.com/practice/e/passive-sort.html): Sorting, Passive voice. Who does it? Or what happens to it?
+- [The last time I felt…](https://lessonfollowup.com/practice/e/feelings-wheel.html): Spin the wheel, Feelings and emotions. Tell a short story about the feeling.
+- [What kind of person?](https://lessonfollowup.com/practice/e/personality-match.html): Matching, Personality. Match the adjective and the description.
+- [Personality opposites](https://lessonfollowup.com/practice/e/personality-opposites.html): Memory game, Personality. Find the opposite pairs.
+- [Money verbs](https://lessonfollowup.com/practice/e/money-gap.html): Gap fill, Money and banking. spend, save, lend, borrow, owe, afford…
+- [At the bank: English – Czech](https://lessonfollowup.com/practice/e/money-match.html): Matching, Money and banking. Bank words.
+- [Tech talk](https://lessonfollowup.com/practice/e/tech-wheel.html): Spin the wheel, Technology and computers. Talk for one minute.
+- [Environment words](https://lessonfollowup.com/practice/e/environment-match.html): Matching, Environment and nature. Match the word and the meaning.
+- [Green or not?](https://lessonfollowup.com/practice/e/environment-wheel.html): Spin the wheel, Environment and nature. What do you do? What should we do?
+- [School words](https://lessonfollowup.com/practice/e/education-quiz.html): Multiple choice, School and education. Czech learners mix these up.
+- [At the doctor's: fill the gap](https://lessonfollowup.com/practice/e/health-gap.html): Gap fill, Health: at the doctor's. symptoms, prescription, appointment…
+- [Give your opinion](https://lessonfollowup.com/practice/e/speak-opinions-b1.html): Speaking, Speaking prompts. Say what you think and give a reason.
+- [Tell a short story](https://lessonfollowup.com/practice/e/speak-stories-b1.html): Speaking, Speaking prompts. Talk about something that happened to you.
+- [The man who sold the Eiffel Tower](https://lessonfollowup.com/practice/e/articles-gap-b1.html): Gap fill, Articles: a, the or nothing. A true story from 1925. Write a, an, the, or – (nothing).
+- [Which sentence is right?](https://lessonfollowup.com/practice/e/articles-quiz-b1.html): Multiple choice, Articles: a, the or nothing. Typical article mistakes of Czech speakers.
+- [good at, interested in, depend on](https://lessonfollowup.com/practice/e/dep-prep-gap.html): Gap fill, Words + prepositions: good at, depend on. The preposition after a word is often different from Czech.
+- [When I get home… (not will get)](https://lessonfollowup.com/practice/e/time-clauses-quiz.html): Multiple choice, when, as soon as, before + present. After when, as soon as, before, after, until → present tense for the future.
+- [say, tell, make, let](https://lessonfollowup.com/practice/e/say-tell-quiz.html): Multiple choice, say or tell? make or let?. tell SOMEBODY, say SOMETHING. make = force, let = allow.
+- [False friends: actual, eventually, sympathetic…](https://lessonfollowup.com/practice/e/false-friends-quiz.html): Multiple choice, Czech false friends. English words that look Czech but mean something else.
+- [Say it right: Czech word → English word](https://lessonfollowup.com/practice/e/false-friends-match.html): Matching, Czech false friends. How to say the Czech word correctly.
+- [Find the right sentence](https://lessonfollowup.com/practice/e/czech-mistakes-quiz.html): Multiple choice, Typical Czech mistakes. "I am agree", "I have 30 years"… mistakes Czech speakers make.
+- [take, have, catch or miss?](https://lessonfollowup.com/practice/e/collocations-sort-b1.html): Sorting, Collocations: take, have, catch, miss. Words that go together.
+- [He must be tired / She can't be at home](https://lessonfollowup.com/practice/e/deduction-quiz-b1.html): Multiple choice, must, might, can't: guessing. must = I am sure it is true. can't = I am sure it is not. might = maybe.
+- [Talking about work](https://lessonfollowup.com/practice/e/work-match-b1.html): Matching, Work and jobs (B1). salary, apply, resign, colleague…
+- [Work: fill the gap](https://lessonfollowup.com/practice/e/work-gap-b1.html): Gap fill, Work and jobs (B1). Words and phrases about jobs.
+- [Relationships: phrases](https://lessonfollowup.com/practice/e/relationships-match-b1.html): Matching, Relationships. get on with, fall out, break up…
+- [What does he look like?](https://lessonfollowup.com/practice/e/appearance-quiz.html): Multiple choice, Describing people: appearance. look like, be like, like – three different questions.
+- [travel, trip or journey?](https://lessonfollowup.com/practice/e/travel-quiz-b1.html): Multiple choice, Travel and holidays (B1). And other travel words people mix up.
+- [E-mail phrases: what are they for?](https://lessonfollowup.com/practice/e/biz-email-match-b1.html): Matching, Business English: e-mails. I am writing to… · Please find attached… · I look forward to hearing from you.
+- [Meeting language: Shall we get started?](https://lessonfollowup.com/practice/e/biz-meetings-quiz-b1.html): Multiple choice, Business English: meetings and phone calls. Start, interrupt, disagree politely and finish a meeting.
+- [On the phone at work: build it](https://lessonfollowup.com/practice/e/biz-phone-order-b1.html): Word order, Business English: meetings and phone calls. Put the words in order.
+- [Step 1 · Choose: Which tense?](https://lessonfollowup.com/practice/e/steps-pp-past-1.html): Choose the right form, Step by step: present perfect or past simple. Have you ever…? – When did you…?
+- [Step 2 · Write: Ask and answer](https://lessonfollowup.com/practice/e/steps-pp-past-2.html): Write the sentence, Step by step: present perfect or past simple. One question in the present perfect, one in the past simple.
+- [Step 3 · Conversation: The national animal](https://lessonfollowup.com/practice/e/steps-pp-past-3.html): Conversation, Step by step: present perfect or past simple. Scotland chose a very strange animal.
+- [The man who sold the Eiffel Tower](https://lessonfollowup.com/practice/e/listen-eiffel-b1.html): Listening, Listening: true stories. In 1925 a con man sold the Eiffel Tower. Then he tried to sell it again.
+- [Where are our chairs?](https://lessonfollowup.com/practice/e/listen-delivery-b1.html): Listening, Listening: business English. Mark calls a supplier about a late delivery. The reason is very small, and very funny.
+- [Who is fourth? Race and team ranking](https://lessonfollowup.com/practice/e/rank-race-quiz.html): Multiple choice, Rankings: first, second, third. Read the results. One rider can be fourth while his team is third.
+- [Your favourite thing: who is number one?](https://lessonfollowup.com/practice/e/rank-speak.html): Speaking, Rankings: first, second, third. Talk about your favourite sport, film or series and the ranking in it.
+- [Spin: your top three](https://lessonfollowup.com/practice/e/rank-wheel.html): Spin the wheel, Rankings: first, second, third. Spin the wheel and talk for one minute about your own ranking.
+- [Which party is it? Christmas, promotion, birthday, goodbye](https://lessonfollowup.com/practice/e/toast-occasions-sort-b1.html): Sorting, Christmas toast: say a few words. Toasts for other occasions use the same tools. Which toast is each line from?
+- [Reading Part 5: Is your phone to blame?](https://lessonfollowup.com/practice/e/b1-reading5-phone.html): Multiple choice, B1 Preliminary: exam practice. Exam task: a short news text with gaps. Choose the word that fits. Tip: look at what comes after the gap (-ing, with, a noun).
+- [Too hard? Use a B1 word: purchase → buy](https://lessonfollowup.com/practice/e/b1-simple-words-match.html): Matching, B1 Preliminary: exam practice. In a B1 exam, simple words are safer. Match each hard word with the easy one.
+- [at, by, in or on? Fixed phrases](https://lessonfollowup.com/practice/e/b1-fixed-phrases-sort.html): Sorting, B1 Preliminary: exam practice. at least · by mistake · in time · on purpose. Which word starts each phrase?
+- [Fixed phrases in sentences: on time, by mistake, out of order](https://lessonfollowup.com/practice/e/b1-fixed-phrases-gap.html): Gap fill, B1 Preliminary: exam practice. Write the missing small word: at, by, in, on or out of.
+- [Typical Czech mistakes in B1 exams](https://lessonfollowup.com/practice/e/b1-czech-errors-circle.html): Choose the right form, B1 Preliminary: exam practice. If I will have… · I am agree · depend of · informations. Tap the right form.
+- [decide to or enjoy doing?](https://lessonfollowup.com/practice/e/b1-verb-patterns-sort.html): Sorting, B1 Preliminary: exam practice. Some verbs take to + verb, some take -ing. Sort them.
+- [afraid of, good at, rely on](https://lessonfollowup.com/practice/e/b1-adj-prep-quiz.html): Multiple choice, B1 Preliminary: exam practice. Adjective or verb + the right preposition. A favourite in B1 exams.
+- [When a trip goes wrong](https://lessonfollowup.com/practice/e/travel-problems-quiz.html): Multiple choice, Travel problems: delays, lost bags, complaints. Delays, lost bags and refunds: the words you need.
+- [At the lost luggage desk](https://lessonfollowup.com/practice/e/travel-problems-dialogue.html): Conversation, Travel problems: delays, lost bags, complaints. Ana's suitcase stayed in Lisbon. What does she say?
+- [Complain politely](https://lessonfollowup.com/practice/e/travel-problems-speak.html): Speaking, Travel problems: delays, lost bags, complaints. Something is wrong. Say it nicely, but clearly.
+- [get on, fall out, make up](https://lessonfollowup.com/practice/e/pv-relationships-match.html): Matching, Phrasal verbs: relationships. Ten phrasal verbs for friends, family and love.
+- [Friends, family and love: fill the gap](https://lessonfollowup.com/practice/e/pv-relationships-gap.html): Gap fill, Phrasal verbs: relationships. Put the phrasal verb in the right form.
+- [Talk about people in your life](https://lessonfollowup.com/practice/e/pv-relationships-wheel.html): Spin the wheel, Phrasal verbs: relationships. Use the phrasal verbs to talk about real people.
+- [to, so that or for?](https://lessonfollowup.com/practice/e/purpose-circle.html): Choose the right form, Why? to, so that, in order to, for. How to say why someone does something.
+- [Join the sentences](https://lessonfollowup.com/practice/e/purpose-write.html): Write the sentence, Why? to, so that, in order to, for. Make one sentence that says why.
+- [very cold = freezing](https://lessonfollowup.com/practice/e/extreme-adj-match.html): Matching, Extreme adjectives: freezing, starving, huge. Strong words that already mean "very".
+- [very cold or absolutely freezing?](https://lessonfollowup.com/practice/e/extreme-adj-circle.html): Choose the right form, Extreme adjectives: freezing, starving, huge. very + normal adjective, absolutely + strong adjective.
+- [Keep the conversation going](https://lessonfollowup.com/practice/e/small-talk-quiz-b1.html): Multiple choice, Small talk: start, keep going, finish. Short answers kill small talk. Pick the answer that keeps it going.
+- [At the coffee machine](https://lessonfollowup.com/practice/e/small-talk-dialogue-b1.html): Conversation, Small talk: start, keep going, finish. Two colleagues meet on Monday morning. Write the missing words.
+- [Small talk practice: one minute each](https://lessonfollowup.com/practice/e/small-talk-wheel-b1.html): Spin the wheel, Small talk: start, keep going, finish. Answer, add one detail, then ask something back.
+- [Food idioms: a piece of cake](https://lessonfollowup.com/practice/e/idioms-food-b1.html): Matching, Idioms by topic: food. English is full of food. What do these really mean?
+- [Food idioms: write the missing word](https://lessonfollowup.com/practice/e/idioms-food-gap-b1.html): Gap fill, Idioms by topic: food. Each gap is one food word.
+- [The Vermeer case: words you need](https://lessonfollowup.com/practice/e/vermeer-words-match.html): Matching, Art Crime Files (True Crime). Eight words from the true story of a fake Vermeer. Match each word with its meaning.
+- [The Vermeer in the Salt Mine: what happened?](https://lessonfollowup.com/practice/e/vermeer-story-quiz.html): Multiple choice, Art Crime Files (True Crime). A true story from 1945: Nazi art, a famous Dutch painter and a very clever fake. How much do you remember?
+- [noticed, suspected, found out, discovered, realised](https://lessonfollowup.com/practice/e/vermeer-discovery-circle.html): Choose the right form, Art Crime Files (True Crime). The discovery ladder: from noticed (small: you see something) to realised (big: you suddenly understand).
+- [AI words: chatbot, prompt, agent…](https://lessonfollowup.com/practice/e/lwai-words-match.html): Matching, Linking words: contrast and AI. Eight words you need to talk about AI. Match each word with its meaning.
+- [Chatbots are fast. However, … (although, though, however, but)](https://lessonfollowup.com/practice/e/lwai-b1-circle.html): Choose the right form, Linking words: contrast and AI. Two facts that fight each other. Pick the word that fits the sentence shape.
+- [Comma or full stop? Fix the linking word](https://lessonfollowup.com/practice/e/lwai-b1-punct.html): Multiple choice, Linking words: contrast and AI. One sentence in each group is right. The others have a mistake in the linking word or the punctuation.
+- [Martin and the AI agent](https://lessonfollowup.com/practice/e/lwai-b1-story.html): Choose the right form, Linking words: contrast and AI. Martin asked an AI agent to plan a weekend in Lisbon. Read the story one sentence at a time.
+- [Join the two sentences: but, although, though, however](https://lessonfollowup.com/practice/e/lwai-b1-write.html): Write the sentence, Linking words: contrast and AI. Make one idea from two sentences. Keep the order of the ideas.
+- [used to or was used to? Common mistakes](https://lessonfollowup.com/practice/e/usa-usedto-mistakes.html): Choose the right form, The Overlooked Story of America. Czech speakers often add “was” (býval jsem zvyklý). Pick the right form.
+
+## Exercises B2 (upper-intermediate)
+- [Everyday idioms](https://lessonfollowup.com/practice/e/everyday-idioms.html): Matching. Match the idiom with what it means.
+- [Work vocabulary](https://lessonfollowup.com/practice/e/work-flip.html): Flip cards. English → Czech.
+- [Formal or informal?](https://lessonfollowup.com/practice/e/formal-informal.html): Sorting. Sort the phrases by style.
+- [Phrasal verbs memory](https://lessonfollowup.com/practice/e/phrasal-memory.html): Memory game. Find each phrasal verb and its meaning.
+- [must have, can't have, might have…](https://lessonfollowup.com/practice/e/modal-past-quiz.html): Multiple choice, Modals in the Past. Guess what happened.
+- [Guess or regret?](https://lessonfollowup.com/practice/e/modal-past-sort.html): Sorting, Modals in the Past. Is the speaker guessing what happened, or expressing regret / criticism?
+- [Modals in the past: build it](https://lessonfollowup.com/practice/e/modal-past-order.html): Word order, Modals in the Past. Put the words in order.
+- [Past perfect: had + past participle](https://lessonfollowup.com/practice/e/pastperfect-gap.html): Gap fill, Planet Earth, You Are a Crew. Write the past perfect of the verb.
+- [What happened first?](https://lessonfollowup.com/practice/e/pastperfect-first.html): Multiple choice, Planet Earth, You Are a Crew. Past perfect shows the earlier event.
+- [Past perfect sentences](https://lessonfollowup.com/practice/e/pastperfect-order.html): Word order, Planet Earth, You Are a Crew. Build the sentence.
+- [Debate wheel](https://lessonfollowup.com/practice/e/debate-wheel.html): Spin the wheel, The Great Classroom Debate. Spin a statement. Argue for it, then against it.
+- [Reported speech](https://lessonfollowup.com/practice/e/reported-quiz.html): Multiple choice, Apple vs the EU. Choose the correct reported form.
+- [Reported speech: backshift](https://lessonfollowup.com/practice/e/reported-gap.html): Gap fill, Apple vs the EU. Write the verb in the reported sentence.
+- [Court and addiction words](https://lessonfollowup.com/practice/e/lawsuit-match.html): Matching, Are the Apps to Blame? (Lawsuit). Match the word with its meaning.
+- [Court language](https://lessonfollowup.com/practice/e/lawsuit-quiz.html): Multiple choice, Are the Apps to Blame? (Lawsuit). Choose the correct word.
+- [Lawsuit: fill the gap](https://lessonfollowup.com/practice/e/lawsuit-gap.html): Gap fill, Are the Apps to Blame? (Lawsuit). Complete the sentence.
+- [Who did it? must have, can't have, might have](https://lessonfollowup.com/practice/e/crime-quiz.html): Multiple choice, Art Crime Files (True Crime). Use the clues.
+- [Crime: fill the gap](https://lessonfollowup.com/practice/e/crime-gap.html): Gap fill, Art Crime Files (True Crime). Complete the sentence.
+- [used to and past continuous](https://lessonfollowup.com/practice/e/usa-quiz.html): Multiple choice, The Overlooked Story of America. Choose the correct form.
+- [Then and now](https://lessonfollowup.com/practice/e/usa-gap.html): Gap fill, The Overlooked Story of America. Complete the sentence.
+- [Modals in the past: fill the gap](https://lessonfollowup.com/practice/e/modal-past-gap.html): Gap fill, Modals in the Past. Complete with have or the past participle.
+- [Debate phrases](https://lessonfollowup.com/practice/e/debate-quiz.html): Multiple choice, The Great Classroom Debate. Choose the best phrase.
+- [Debate: linking words](https://lessonfollowup.com/practice/e/debate-gap.html): Gap fill, The Great Classroom Debate. Complete the sentence.
+- [Reported speech: multiple choice](https://lessonfollowup.com/practice/e/rs-quiz.html): Multiple choice, Reported speech. Choose the correct reported sentence.
+- [wish, if only, had better](https://lessonfollowup.com/practice/e/wish-quiz.html): Multiple choice, Wish, if only, had better. Choose the correct form.
+- [wish and had better: fill the gap](https://lessonfollowup.com/practice/e/wish-gap.html): Gap fill, Wish, if only, had better. Complete the sentence.
+- [Reported speech: fill the gap](https://lessonfollowup.com/practice/e/rs-gap.html): Gap fill, Reported speech. Write the reported form.
+- [Reason and result: because, so, due to, therefore](https://lessonfollowup.com/practice/e/linking-reason-quiz.html): Multiple choice, Linking words. Choose the correct word.
+- [Reason and result: fill the gap](https://lessonfollowup.com/practice/e/linking-reason-gap.html): Gap fill, Linking words. Write one or two words.
+- [Addition: also, moreover, besides](https://lessonfollowup.com/practice/e/linking-addition-quiz.html): Multiple choice, Linking words. Choose the correct word or position.
+- [Addition: fill the gap](https://lessonfollowup.com/practice/e/linking-addition-gap.html): Gap fill, Linking words. Write one word.
+- [get, become, grow or turn?](https://lessonfollowup.com/practice/e/get-become-quiz.html): Multiple choice, GET: change of state. Choose the most natural verb for the change.
+- [Future continuous or future perfect?](https://lessonfollowup.com/practice/e/future-perfect-gap.html): Gap fill, Future continuous & future perfect. will be + -ing (in progress) or will have + past participle (finished before then).
+- [Instead of if](https://lessonfollowup.com/practice/e/if-alternatives-quiz.html): Multiple choice, If alternatives: unless, in case…. unless, in case, as long as, provided that, suppose, but for…
+- [What does it mean?](https://lessonfollowup.com/practice/e/if-alternatives-match.html): Matching, If alternatives: unless, in case…. Match each word with its meaning.
+- [If I had known…](https://lessonfollowup.com/practice/e/third-conditional-gap.html): Gap fill, Conditionals (0, 1, 2, 3). If + had + past participle, would have + past participle.
+- [What really happened?](https://lessonfollowup.com/practice/e/third-conditional-quiz.html): Multiple choice, Conditionals (0, 1, 2, 3). Read the third conditional sentence. What is the real past?
+- [Czech přechodník → English](https://lessonfollowup.com/practice/e/participle-clauses-match.html): Matching, Participle clauses (přechodníky). Match the Czech sentence start with the English -ing or having form.
+- [-ing or having + past participle?](https://lessonfollowup.com/practice/e/participle-clauses-quiz.html): Multiple choice, Participle clauses (přechodníky). Same time → -ing. Earlier → having + past participle.
+- [hard or hardly? late or lately?](https://lessonfollowup.com/practice/e/adverb-twins-quiz.html): Multiple choice, Word formation. Some adverbs have a twin with a different meaning.
+- [Make a verb](https://lessonfollowup.com/practice/e/make-verbs-gap.html): Gap fill, Word formation. en-, -en, -ify, -ise, or a prefix like un- and re-.
+- [Describing a flat](https://lessonfollowup.com/practice/e/home-adjectives-match.html): Matching, Describing a home. Match the adjective with its meaning.
+- [Would you rent it?](https://lessonfollowup.com/practice/e/home-adjectives-sort.html): Sorting, Describing a home. Is the word good news or bad news for a flat?
+- [in case, although, provided that…](https://lessonfollowup.com/practice/e/conjunctions-b2-quiz.html): Multiple choice, Conjunctions: and, but, so, because. Advanced linking. Choose the best option.
+- [Conjunctions: English – Czech](https://lessonfollowup.com/practice/e/conjunctions-match.html): Matching, Conjunctions: and, but, so, because. Match the linking word with its Czech meaning.
+- [Smart move or bad idea?](https://lessonfollowup.com/practice/e/teen-b2-debate-wheel.html): Spin the wheel, Speaking for teens (B2). Spin a topic and argue both sides.
+- [Polite B2 phrases](https://lessonfollowup.com/practice/e/teen-b2-speaker-quiz.html): Multiple choice, Speaking for teens (B2). Choose the phrase that fits the job.
+- [She asked me where I lived](https://lessonfollowup.com/practice/e/reported-q-gap.html): Gap fill, Reported speech. Reported questions: no do, no question order.
+- [Which word goes with it?](https://lessonfollowup.com/practice/e/collocations-quiz.html): Multiple choice, Collocations. Words that go together.
+- [Discussion questions](https://lessonfollowup.com/practice/e/speak-discuss-b2.html): Speaking, Speaking prompts. Bigger questions. Give your view, a reason and an example.
+- [used to do or be used to doing?](https://lessonfollowup.com/practice/e/used-to-quiz-b2.html): Multiple choice, used to, be used to, get used to. used to = dříve. be used to = jsem zvyklý. get used to = zvykám si.
+- [He is said to be rich](https://lessonfollowup.com/practice/e/reporting-passive-gap.html): Gap fill, It is said that… / He is said to…. Formal reporting, like in the news.
+- [Phrasal verbs: meaning](https://lessonfollowup.com/practice/e/phrasal-b2-match.html): Matching, Phrasal verbs for work and life (B2). come up with, put off, turn down, carry out…
+- [Phrasal verbs in sentences](https://lessonfollowup.com/practice/e/phrasal-b2-gap.html): Gap fill, Phrasal verbs for work and life (B2). Write the missing particle: up, off, down, out, over, into.
+- [Idioms: what do they mean?](https://lessonfollowup.com/practice/e/idioms-b2-match.html): Matching, Everyday idioms (B2). a piece of cake, break the ice, on the fence…
+- [Use the idiom](https://lessonfollowup.com/practice/e/idioms-b2-quiz.html): Multiple choice, Everyday idioms (B2). Choose the idiom that fits.
+- [Tell the story: past simple, continuous, perfect](https://lessonfollowup.com/practice/e/narrative-gap-b2.html): Gap fill, Narrative tenses: telling a story. When I arrived, the party had started and everyone was dancing.
+- [must have, might have, can't have](https://lessonfollowup.com/practice/e/deduction-past-quiz-b2.html): Multiple choice, must, might, can't: guessing. Guessing about the past.
+- [Crime, criminal or punishment?](https://lessonfollowup.com/practice/e/crime-sort-b2.html): Sorting, Crime and the law (B2). burglary, a shoplifter, a fine…
+- [Crime: verbs and collocations](https://lessonfollowup.com/practice/e/crime-gap-b2.html): Gap fill, Crime and the law (B2). commit a crime, be arrested, plead guilty…
+- [News words](https://lessonfollowup.com/practice/e/media-match-b2.html): Matching, News and media (B2). headline, biased, a source, clickbait…
+- [who, which, whose, where, what?](https://lessonfollowup.com/practice/e/relative-b2-quiz.html): Multiple choice, Relative clauses: who, which, whose, where. My sister, who lives in Brno… · the café where we met · the man whose car…
+- [Relative clauses: fill the gap](https://lessonfollowup.com/practice/e/relative-b2-gap.html): Gap fill, Relative clauses: who, which, whose, where. Write who, which, whose, where or when.
+- [remember doing or remember to do?](https://lessonfollowup.com/practice/e/ing-to-b2-quiz.html): Multiple choice, Verb + -ing or to: remember, stop, try. Some verbs change their meaning: stop smoking / stop to smoke, try to open / try opening.
+- [-ing or to? Fill the gap](https://lessonfollowup.com/practice/e/ing-to-b2-gap.html): Gap fill, Verb + -ing or to: remember, stop, try. enjoy doing, refuse to do, used to doing, no use complaining…
+- [I had my hair cut](https://lessonfollowup.com/practice/e/causative-b2-gap.html): Gap fill, have / get something done. Someone else does it for you: I had my car repaired. I’m getting my eyes tested.
+- [have something done: build it](https://lessonfollowup.com/practice/e/causative-b2-order.html): Word order, have / get something done. Put the words in order.
+- [is being built, has been sold, had been eaten](https://lessonfollowup.com/practice/e/passive-b2-gap.html): Gap fill, The passive: all tenses. The passive in every tense: be + past participle.
+- [You're coming, aren't you?](https://lessonfollowup.com/practice/e/question-tags-b2-quiz.html): Multiple choice, Question tags: isn’t it? did you?. Positive sentence → negative tag. Negative sentence → positive tag.
+- [so tired, such a nice day, too hot, old enough](https://lessonfollowup.com/practice/e/so-such-b2-quiz.html): Multiple choice, so, such, too, enough. so + adjective · such (a) + noun · too + adjective · adjective + enough.
+- [The more you practise, the better you get](https://lessonfollowup.com/practice/e/the-more-b2-order.html): Word order, Comparatives: the more…, the better. Put the words in order.
+- [both, neither, either, none, each](https://lessonfollowup.com/practice/e/quantifiers-b2-quiz.html): Multiple choice, both, neither, either, none, each. two things: both / neither / either · more than two: all / none / each.
+- [I'd rather stay · you'd better go · you're supposed to…](https://lessonfollowup.com/practice/e/would-rather-b2-quiz.html): Multiple choice, would rather, prefer, be supposed to. would rather + verb · would rather you + past · prefer X to Y · be supposed to.
+- [rise or raise? rob or steal? affect or effect?](https://lessonfollowup.com/practice/e/confusing-words-b2-quiz.html): Multiple choice, Words people often mix up. Pairs of words that look alike but mean different things.
+- [decide → decision, help → helpful](https://lessonfollowup.com/practice/e/word-formation-b2-gap.html): Gap fill, Word formation: suffixes. Make a new word from the word in brackets.
+- [Environment words](https://lessonfollowup.com/practice/e/environment-b2-match.html): Matching, The environment (B2). carbon footprint, drought, renewable energy, landfill…
+- [At the doctor’s: prescription, sprained, recover](https://lessonfollowup.com/practice/e/health-b2-gap.html): Gap fill, Health and medicine (B2). Words for illness, injuries and getting better.
+- [Phrasal verbs with get and take](https://lessonfollowup.com/practice/e/phrasal-get-take-b2-match.html): Matching, Phrasal verbs for work and life (B2). get by, get away with, take after, take up…
+- [open-minded, time-consuming, well-known](https://lessonfollowup.com/practice/e/compound-adj-b2-gap.html): Gap fill, Compound adjectives: open-minded, well-paid. Two words, one adjective.
+- [Write a professional e-mail](https://lessonfollowup.com/practice/e/biz-email-gap-b2.html): Gap fill, Business English: e-mails. Please find attached… · with regard to… · I would be grateful if…
+- [Money, people or meetings?](https://lessonfollowup.com/practice/e/biz-words-sort-b2.html): Sorting, Business English: words and collocations. profit, invoice, client, supplier, agenda, minutes…
+- [Czech false friends at work: actual, control, provision](https://lessonfollowup.com/practice/e/biz-false-friends-b2.html): Multiple choice, Business English: words and collocations. aktuální is not actual, kontrolovat is not control, provize is not provision.
+- [The summer people couldn’t stop dancing](https://lessonfollowup.com/practice/e/listen-dancing-b2.html): Listening, Listening: true stories. Strasbourg, 1518: hundreds of people danced for weeks – and the doctors prescribed more dancing.
+- [Friday is the worst day to launch](https://lessonfollowup.com/practice/e/listen-launch-b2.html): Listening, Listening: business English. Two colleagues look at the data and change the date of a product launch.
+- [Hard word → easy phrase: deteriorate → get worse](https://lessonfollowup.com/practice/e/b1-simple-words-match-2.html): Matching, B1 Preliminary: exam practice. Many long Latin words have a short English phrase. Match them.
+- [I was going to call you…](https://lessonfollowup.com/practice/e/future-past-quiz.html): Multiple choice, Future in the past: was going to, would. Plans and predictions that were in the future then.
+- [It was supposed to be funny](https://lessonfollowup.com/practice/e/future-past-gap.html): Gap fill, Future in the past: was going to, would. One word in each gap: about, due, would, were, on…
+- [Plans that changed](https://lessonfollowup.com/practice/e/future-past-wheel.html): Spin the wheel, Future in the past: was going to, would. Talk about plans and predictions from your past.
+- [in hospital or in the hospital?](https://lessonfollowup.com/practice/e/articles-b2-quiz.html): Multiple choice, Articles: hospital, the Danube, the rich. The harder article rules: places, institutions and groups.
+- [the Vltava, but Lake Lipno](https://lessonfollowup.com/practice/e/articles-b2-sort.html): Sorting, Articles: hospital, the Danube, the rich. Which place names take the?
+- [Up, down or no change?](https://lessonfollowup.com/practice/e/trends-sort.html): Sorting, Describing trends: rise, fall, level off. Verbs for graphs, prices and sales.
+- [Sales rose by 10%](https://lessonfollowup.com/practice/e/trends-gap.html): Gap fill, Describing trends: rise, fall, level off. Prepositions, verb forms and adverbs for numbers.
+- [Election words](https://lessonfollowup.com/practice/e/politics-match.html): Matching, Politics and elections. The words you hear in the news before and after an election.
+- [Politics: facts and words](https://lessonfollowup.com/practice/e/politics-quiz.html): Multiple choice, Politics and elections. Real facts about voting around the world.
+- [Debate: how should we vote?](https://lessonfollowup.com/practice/e/politics-wheel.html): Spin the wheel, Politics and elections. Big questions about elections. Give your opinion and a reason.
+- [Live cams: upgrade the linking word](https://lessonfollowup.com/practice/e/mfy-livecam-quiz-b2.html): Multiple choice, Made for you: live cams and linking words. The simple word is in brackets. Choose the advanced word that means the same.
+- [Live cams: write the advanced word](https://lessonfollowup.com/practice/e/mfy-livecam-gap-b2.html): Gap fill, Made for you: live cams and linking words. Each sentence needs an advanced linking word. The hint gives the simple word.
+- [Live cams: join the two sentences](https://lessonfollowup.com/practice/e/mfy-livecam-write-b2.html): Write the sentence, Made for you: live cams and linking words. Make one better sentence (or two) with the linking word in brackets.
+- [Live cams: say it with better linking words](https://lessonfollowup.com/practice/e/mfy-livecam-speak-b2.html): Speaking, Made for you: live cams and linking words. Short speaking tasks. Use at least one advanced linking word in every answer.
+- [Money and time idioms](https://lessonfollowup.com/practice/e/idioms-money-time-b2.html): Matching, Idioms by topic: money and time. cost an arm and a leg · in the nick of time · tighten your belt
+- [Which idiom fits?](https://lessonfollowup.com/practice/e/idioms-money-time-quiz-b2.html): Multiple choice, Idioms by topic: money and time. Choose the idiom that fits the sentence.
+- [News words: headline, source, clickbait](https://lessonfollowup.com/practice/e/media-words-b2.html): Matching, The news and media. Words you need to talk about the news.
+- [The story that wasn’t true](https://lessonfollowup.com/practice/e/media-gap-b2.html): Gap fill, The news and media. In 1957 the BBC showed Swiss farmers picking spaghetti from trees. It was an April Fool. Fill the gaps.
+- [You and the news](https://lessonfollowup.com/practice/e/media-wheel-b2.html): Spin the wheel, The news and media. Talk about how you get your news.
+- [had done or had been doing?](https://lessonfollowup.com/practice/e/past-perfect-cont-quiz-b2.html): Multiple choice, Past perfect continuous: had been doing. had been + -ing = a long action before another past moment, often with a visible result.
+- [Which future?](https://lessonfollowup.com/practice/e/future-forms-quiz-b2.html): Multiple choice, Future forms: will, going to, present continuous. will · going to · present continuous · future continuous · future perfect
+- [How sure are you? must have, might have, can’t have](https://lessonfollowup.com/practice/e/vermeer-modals-circle.html): Choose the right form, Art Crime Files (True Crime). can’t have = I’m sure it is NOT true · might / could have = it’s possible · must have = I’m sure it IS true.
+- [Rewrite it: must have, might have, can’t have](https://lessonfollowup.com/practice/e/vermeer-modals-write.html): Write the sentence, Art Crime Files (True Crime). Say how sure you are about the past. The first word is there for you.
+- [Criminal or hero? Talk about the Vermeer case](https://lessonfollowup.com/practice/e/vermeer-speak.html): Speaking, Art Crime Files (True Crime). What the story does not tell us. Guess, give your opinion and use the discovery verbs and must / might / can’t have.
+- [even though, despite, in spite of: which is correct?](https://lessonfollowup.com/practice/e/lwai-b2-which.html): Multiple choice, Linking words: contrast and AI. even though + a full sentence. despite / in spite of + a noun or an -ing form.
+- [although or despite? Look at what comes next](https://lessonfollowup.com/practice/e/lwai-b2-gap.html): Gap fill, Linking words: contrast and AI. A noun or an -ing form → despite / in spite of. A subject and a verb → although / even though.
+- [Cut and change: rewrite with despite or in spite of](https://lessonfollowup.com/practice/e/lwai-b2-write.html): Write the sentence, Linking words: contrast and AI. 1 Cross out although. 2 Change the verb part into a noun or an -ing form. 3 Check who the -ing is about.
+- [whereas or on the other hand?](https://lessonfollowup.com/practice/e/lwai-b2-whereas.html): Multiple choice, Linking words: contrast and AI. Two different things → whereas. One thing with two sides → on the other hand.
+- [Priya’s weekend in Prague: all the contrast words](https://lessonfollowup.com/practice/e/lwai-b2-priya.html): Choose the right form, Linking words: contrast and AI. The final check. Priya asked an AI agent to plan a weekend in Prague. Read it one sentence at a time.
+- [Argue with the chatbot](https://lessonfollowup.com/practice/e/lwai-speak.html): Speaking, Linking words: contrast and AI. A very confident chatbot says things. Answer back with a contrast word: although, but, however, though, despite, whereas.
+- [Four moments that shaped America: did you know?](https://lessonfollowup.com/practice/e/usa-story-quiz.html): Multiple choice, The Overlooked Story of America. The Founding Fathers, the Civil War, the Civil Rights Movement and the American Dream. Some answers may surprise you.
+- [US history: key people and terms](https://lessonfollowup.com/practice/e/usa-terms-match.html): Matching, The Overlooked Story of America. Know these before you read the story. Match each term with its meaning.
+- [overlooked, subtle, foreseen: words from the story](https://lessonfollowup.com/practice/e/usa-words-quiz.html): Multiple choice, The Overlooked Story of America. Thirteen useful B2 words from the story of America. Choose the word that fits.
+- [Then and now: rewrite with used to or didn’t use to](https://lessonfollowup.com/practice/e/usa-usedto-write.html): Write the sentence, The Overlooked Story of America. What has changed in America? ➕ = positive answer, ➖ = negative answer.
+- [A moment frozen in time: was / were + -ing](https://lessonfollowup.com/practice/e/usa-pastcont-gap.html): Gap fill, The Overlooked Story of America. Famous moments in American history. What was happening at that exact moment?
+- [used to or past continuous?](https://lessonfollowup.com/practice/e/usa-mixed-gap.html): Gap fill, The Overlooked Story of America. A habit or state from the past (used to), or an action in progress at one moment (was / were + -ing)?
+- [Talk about it: America then and now](https://lessonfollowup.com/practice/e/usa-speak.html): Speaking, The Overlooked Story of America. Questions from the lesson. Use used to for what has changed and was / were + -ing for one moment.
+
+## Exercises C1 (advanced)
+- [C1 linking phrases](https://lessonfollowup.com/practice/e/c1-link-quiz.html): Multiple choice, C1 Speaking: Linking & Interaction. Choose the most natural C1 phrase.
+- [C1 linking: fill the gap](https://lessonfollowup.com/practice/e/c1-link-gap.html): Gap fill, C1 Speaking: Linking & Interaction. Complete the phrase.
+- [C1 words: simpler word to C1 word](https://lessonfollowup.com/practice/e/c1-vocab-match.html): Matching, C1 Speaking: Linking & Interaction. Match the everyday word with the C1 word.
+- [C1 words memory](https://lessonfollowup.com/practice/e/c1-memory.html): Memory game, C1 Speaking: Linking & Interaction. Find the pairs: C1 word and meaning.
+- [If I had studied, I would be…](https://lessonfollowup.com/practice/e/mixed-cond-quiz.html): Multiple choice, Mixed conditionals. Past cause, present result (and the other way).
+- [Mixed conditionals: fill the gap](https://lessonfollowup.com/practice/e/mixed-cond-gap.html): Gap fill, Mixed conditionals. Write two or three words.
+- [What would you do if…?](https://lessonfollowup.com/practice/e/speak-c1-hypotheticals.html): Speaking, Speaking prompts. Imagine and explain. Use advanced conditionals.
+- [Never have I seen…](https://lessonfollowup.com/practice/e/inversion-gap-c1.html): Gap fill, Inversion: Never have I…. Negative adverb first → question word order. Formal and emphatic.
+- [Build the inversion](https://lessonfollowup.com/practice/e/inversion-order-c1.html): Word order, Inversion: Never have I…. Put the words in order.
+- [What I need is… / It was Tom who…](https://lessonfollowup.com/practice/e/cleft-gap-c1.html): Gap fill, Cleft sentences: What I need is…. Put the important part in focus.
+- [misunderstand, overestimate, underpaid](https://lessonfollowup.com/practice/e/prefix-gap-c1.html): Gap fill, Prefixes: mis-, over-, under-, dis-. One prefix changes the whole meaning.
+- [Formal word ↔ everyday word](https://lessonfollowup.com/practice/e/register-match-c1.html): Matching, Formal or informal?. For emails, reports and the C1 writing exam.
+- [Which fits a formal email?](https://lessonfollowup.com/practice/e/register-quiz-c1.html): Multiple choice, Formal or informal?. Choose the more formal version.
+- [heavy rain, a fierce debate, highly unlikely](https://lessonfollowup.com/practice/e/collocations-c1-quiz.html): Multiple choice, Strong collocations (C1). Native speakers put these words together.
+- [Mind you, as it happens, that said](https://lessonfollowup.com/practice/e/discourse-quiz-c1.html): Multiple choice, Discourse markers: mind you, as it happens. Small phrases that make spoken English sound natural.
+- [needn't have or didn't need to?](https://lessonfollowup.com/practice/e/modals-past-c1-quiz.html): Multiple choice, needn't have, should have, would have. needn't have done = you did it, but it wasn't necessary. didn't need to = it wasn't necessary (so you probably didn't).
+- [about to, due to, bound to, on the verge of](https://lessonfollowup.com/practice/e/future-c1-quiz.html): Multiple choice, Future: be about to, be due to, be bound to. More ways to talk about the future than will and going to.
+- [Should you need help… / Were it not for…](https://lessonfollowup.com/practice/e/formal-conditionals-c1-gap.html): Gap fill, Formal conditionals: Had I known, Should you…. Conditionals without if: Had I known… Should you need… Were I you… But for…
+- [Formal conditionals: build it](https://lessonfollowup.com/practice/e/formal-conditionals-c1-order.html): Word order, Formal conditionals: Had I known, Should you…. Put the words in order.
+- [It's high time we went · as if he were the boss](https://lessonfollowup.com/practice/e/unreal-past-c1-quiz.html): Multiple choice, It's time we went, as if, I wish. Past forms that talk about now: it’s time, as if, if only, suppose, suggest that…
+- [albeit, much as, however hard, strange as it may seem](https://lessonfollowup.com/practice/e/concession-c1-gap.html): Gap fill, Contrast: albeit, much as, however hard. Advanced ways to say although.
+- [bitterly disappointed, utterly ridiculous, sorely missed](https://lessonfollowup.com/practice/e/intensifiers-c1-quiz.html): Multiple choice, Strong collocations (C1). Which adverb goes with which adjective? Native speakers choose these without thinking.
+- [bite the bullet, sit on the fence…](https://lessonfollowup.com/practice/e/idioms-c1-match.html): Matching, Idioms (C1). Idioms you hear at work and in the news.
+- [iron out, fall through, play down, stem from](https://lessonfollowup.com/practice/e/phrasal-c1-gap.html): Gap fill, Phrasal verbs (C1). Phrasal verbs from work, the news and serious conversation.
+- [glance or stare? stroll or limp?](https://lessonfollowup.com/practice/e/precise-verbs-c1-quiz.html): Multiple choice, Precise verbs: glance, stroll, mutter. Instead of look, walk and say: the exact verb.
+- [object to doing, insist on doing, deter from doing](https://lessonfollowup.com/practice/e/verb-patterns-c1-gap.html): Gap fill, Words + prepositions. Verb or adjective + preposition + -ing.
+- [I hope not · So have I · I had to](https://lessonfollowup.com/practice/e/ellipsis-c1-quiz.html): Multiple choice, Short answers: I hope so, Neither do I. Don’t repeat the whole sentence: use so, not, neither, to or an auxiliary.
+- [Academic verbs: assess, enhance, undermine](https://lessonfollowup.com/practice/e/academic-c1-match.html): Matching, Formal or informal?. Verbs for reports, essays and serious discussion.
+- [fail → failure, refuse → refusal](https://lessonfollowup.com/practice/e/word-formation-c1-gap.html): Gap fill, Word formation: suffixes. Harder word formation: nouns, negative prefixes and adverbs.
+- [It would appear that… · arguably · to some extent](https://lessonfollowup.com/practice/e/hedging-c1-quiz.html): Multiple choice, Hedging: It would appear that…. Careful language: say what you think without sounding too sure.
+- [Negotiating: provided that, meet halfway, common ground](https://lessonfollowup.com/practice/e/biz-negotiation-c1.html): Multiple choice, Business English: negotiating. Make offers, set conditions and say no politely.
+- [Business words: stakeholder, bottleneck, streamline](https://lessonfollowup.com/practice/e/biz-vocab-match-c1.html): Matching, Business English: words and collocations. Words from reports, meetings and LinkedIn.
+- [The war Australia lost to birds](https://lessonfollowup.com/practice/e/listen-emu-c1.html): Listening, Listening: true stories. In 1932 the Australian army sent soldiers with machine guns to fight emus. It did not go to plan.
+- [Never have I … : inversion](https://lessonfollowup.com/practice/e/inversion-quiz-c1.html): Multiple choice, Inversion and cleft sentences. After a negative word at the start, the verb comes before the subject.
+
+## Optional
+- [Privacy policy](https://lessonfollowup.com/privacy.html): no tracking cookies.
+- [Terms](https://lessonfollowup.com/terms.html)

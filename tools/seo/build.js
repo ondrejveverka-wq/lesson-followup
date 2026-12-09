@@ -1,0 +1,211 @@
+/* SEO + AI-search build (9 Dec 2026). Run from the repo root:  node tools/seo/build.js
+   Makes one real page per exercise (practice/e/<slug>.html) and per digital lesson (digital/l/<slug>.html),
+   each with its own title, description, share preview and structured data, plus text that search engines
+   and AI tools can read without running scripts. Also writes practice/all.html, sitemap.xml and llms.txt.
+   The pages are copies of practice/play.html and digital/lesson.html, so the exercise itself works the same.
+   A GitHub Action (.github/workflows/seo.yml) runs this after every push, so new exercises get pages by themselves. */
+'use strict';
+const fs = require('fs'), path = require('path'), vm = require('vm');
+const ROOT = path.resolve(__dirname, '../..'), SITE = 'https://lessonfollowup.com';
+const R = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
+const W = (p, s) => { const f = path.join(ROOT, p); fs.mkdirSync(path.dirname(f), { recursive: true }); if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== s) fs.writeFileSync(f, s); };
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const plain = (s) => String(s == null ? '' : s).replace(/<[^>]+>/g, '').replace(/\{([^}|]*)(\|[^}]*)?\}/g, '___').replace(/img:\S+/g, '').replace(/\s+/g, ' ').trim();
+const cut = (s, n) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
+const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
+const AUTHOR = { '@type': 'Person', name: 'Ondřej Veverka', jobTitle: 'English teacher', url: SITE + '/lessons.html' };
+const PUB = { '@type': 'Organization', name: 'English Coffee Break', url: SITE + '/' };
+
+/* ---------- load the data the same way the pages do ---------- */
+const playTpl = R('practice/play.html');
+const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx);
+for (const s of [...playTpl.matchAll(/<script src="(exercises[^"?]*\.js)/g)].map((m) => m[1])) vm.runInContext('(function(window){' + R('practice/' + s) + '\n})(window)', ctx);
+const EX = ctx.window.EXERCISES;
+const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', flip: 'Flip cards', wheel: 'Spin the wheel', sort: 'Sorting', order: 'Word order', memory: 'Memory game', speak: 'Speaking', circle: 'Choose the right form', write: 'Write the sentence', dialogue: 'Conversation', listen: 'Listening' };
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+const LEVEL_NAME = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper-intermediate', C1: 'advanced' };
+const slugs = Object.keys(EX).filter((k) => /^[a-z0-9-]+$/.test(k) && !/^ai-/.test(k) && TYPES[EX[k].type]);
+
+const dctx = { window: {} }; dctx.window.window = dctx.window; vm.createContext(dctx);
+vm.runInContext('(function(window){' + R('digital/catalog.js') + '\n})(window)', dctx);
+const DIG = (dctx.window.DIGITAL || []).filter((x) => /^[a-z0-9-]+$/.test(x.slug) && fs.existsSync(path.join(ROOT, 'digital/lessons', x.slug + '.js')));
+for (const x of DIG) { try { vm.runInContext('(function(window){' + R('digital/lessons/' + x.slug + '.js') + '\n})(window)', dctx); } catch (e) { /* lesson file that needs a browser: catalog data is enough */ } }
+const LES = dctx.window.LESSONS || {};
+
+/* ---------- exercise text that can be read without scripts ---------- */
+function itemsOf(e) {
+  const out = [], add = (s) => { s = plain(s); if (s) out.push(s); };
+  switch (e.type) {
+    case 'match': case 'memory': (e.pairs || []).forEach((p) => add(p[0] + ' – ' + p[1])); break;
+    case 'flip': (e.cards || []).forEach((c) => add(c[0])); break;
+    case 'quiz': (e.items || []).forEach((i) => add(i.q + (i.options ? ' (' + i.options.map(plain).join(' / ') + ')' : ''))); break;
+    case 'gap': case 'circle': (e.items || []).forEach((i) => add(typeof i === 'string' ? i : i.text)); break;
+    case 'wheel': (e.items || []).forEach((i) => add(typeof i === 'string' ? i : i.text || i.q)); break;
+    case 'sort': (e.categories || []).forEach((c) => add(c.name + ': ' + (c.items || []).map(plain).join(', '))); break;
+    case 'write': (e.items || []).forEach((i) => add((i.sign ? i.sign + ' ' : '') + (i.prompt || i.text || ''))); break;
+    case 'speak': (e.prompts || []).forEach((p) => add(Array.isArray(p) ? p[0] : p)); break;
+    case 'dialogue': (e.lines || []).forEach((l) => add(l[0] + ': ' + l[1])); break;
+    case 'listen': if (e.before) add(e.before); break;
+    case 'order': (e.items || []).forEach((i) => { if (i.hint) add('Czech: ' + i.hint); }); break;
+  }
+  return out.slice(0, 14);
+}
+const lvl = (e) => (LEVELS.includes(e.level) ? e.level : e.level || '');
+function exTitle(e) { return `${e.title} · ${lvl(e)} English ${TYPES[e.type].toLowerCase()} exercise`; }
+function exDesc(e) {
+  const d = plain(e.description).replace(/[.…!?]*$/, '');
+  return cut(`${d}. Free interactive ${lvl(e)} English exercise (${TYPES[e.type].toLowerCase()})${e.pack ? ', topic: ' + plain(e.pack) : ''}. No login, works on a phone.`, 200);
+}
+const ogImg = (t) => `${SITE}/assets/og/${t}.png`;
+
+/* ---------- head block shared by generated pages ---------- */
+function head({ title, desc, url, image, ld, extra = '' }) {
+  return `<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="English Coffee Break"><meta property="og:locale" content="en_GB">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${url}"><meta property="og:image" content="${image}"><meta property="og:image:alt" content="${esc(title)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${image}">
+<script type="application/ld+json">${json(ld)}</script>${extra}`;
+}
+const crumbs = (list) => ({ '@type': 'BreadcrumbList', itemListElement: list.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) });
+
+/* ---------- 1. one page per exercise ---------- */
+const GEN = '<!-- Made by tools/seo/build.js from practice/play.html. Do not edit: change play.html or the exercise, then run the build. -->';
+if (!/<div class="wrap" id="app"><\/div>/.test(playTpl) || !/<script>startPlayer\(\)<\/script>/.test(playTpl)) throw new Error('play.html changed shape: update tools/seo/build.js');
+const byPack = {};
+slugs.forEach((k) => { const p = EX[k].pack; if (p) (byPack[p] = byPack[p] || []).push(k); });
+const keepE = new Set();
+for (const k of slugs) {
+  const e = EX[k], url = `${SITE}/practice/e/${k}.html`, title = exTitle(e), desc = exDesc(e), items = itemsOf(e);
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'LearningResource', '@id': url + '#exercise', name: plain(e.title), headline: title, description: desc, url, image: ogImg(e.type),
+      learningResourceType: e.type === 'quiz' ? 'Quiz' : 'Exercise', interactivityType: 'active', educationalLevel: e.level ? 'CEFR ' + e.level : undefined,
+      educationalAlignment: e.level ? { '@type': 'AlignmentObject', alignmentType: 'educationalLevel', educationalFramework: 'CEFR', targetName: e.level } : undefined,
+      teaches: e.pack ? plain(e.pack) : plain(e.title), about: { '@type': 'Thing', name: 'English as a foreign language' }, keywords: [e.pack, ...(e.tags || []), TYPES[e.type], 'English ' + e.level].filter(Boolean).map(plain).join(', '),
+      audience: { '@type': 'EducationalAudience', educationalRole: 'student', audienceType: 'Adult learners of English' },
+      inLanguage: 'en', isAccessibleForFree: true, isFamilyFriendly: true, author: AUTHOR, publisher: PUB, isPartOf: { '@type': 'WebSite', name: 'English Coffee Break', url: SITE + '/' } },
+    crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', SITE + '/practice/all.html'], [plain(e.title), url]]),
+  ] };
+  const related = (e.pack ? byPack[e.pack] : []).filter((x) => x !== k).slice(0, 6);
+  const body = `<div class="wrap" id="app"><article class="seo-static">
+<p><a href="index.html">English Coffee Break · Practice</a> › <a href="all.html">All exercises</a></p>
+<h1>${esc(plain(e.title))}</h1>
+<p><b>${esc(lvl(e))}${LEVEL_NAME[e.level] ? ' (' + LEVEL_NAME[e.level] + ')' : ''}</b> · ${esc(TYPES[e.type])}${e.pack ? ' · ' + esc(plain(e.pack)) : ''}</p>
+<p>${esc(plain(e.description))}</p>${e.instructions ? `\n<p>How it works: ${esc(plain(e.instructions))}</p>` : ''}
+${items.length ? `<ul>${items.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
+<p>A free interactive English exercise for adult learners. No login, no ads. Made by Ondřej Veverka, an English teacher, from his own lessons. This page needs JavaScript to play.</p>
+${related.length ? `<p>More on this topic: ${related.map((x) => `<a href="e/${x}.html">${esc(plain(EX[x].title))}</a>`).join(' · ')}</p>` : ''}
+</article></div>`;
+  let h = playTpl
+    .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN}\n<base href="../">`)
+    .replace(/<meta name="robots"[^>]*>\n?/, '')
+    .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image: ogImg(e.type), ld }))
+    .replace('<div class="wrap" id="app"></div>', body)
+    .replace('<script>startPlayer()</script>', `<script>window.EX_SLUG=${json(k)};document.getElementById('app').innerHTML='';startPlayer()</script>`);
+  W(`practice/e/${k}.html`, h); keepE.add(k + '.html');
+}
+
+/* ---------- 2. one page per digital lesson ---------- */
+const lessonTpl = R('digital/lesson.html');
+if (!/<main id="lesson" class="wrapl">[\s\S]*?<\/main>/.test(lessonTpl) || !/<script>window\.DL_V=/.test(lessonTpl)) throw new Error('digital/lesson.html changed shape: update tools/seo/build.js');
+const keepL = new Set();
+for (const x of DIG) {
+  const L = LES[x.slug] || {}, url = `${SITE}/digital/l/${x.slug}.html`;
+  const title = `${plain(x.title)}: ${plain(x.sub)} · ${plain(x.level)} digital English lesson`;
+  const desc = cut(`${plain(x.summary)} Free interactive English lesson for adults (${plain(x.level)}, ${plain(x.minutes)}${/\d$/.test(x.minutes) ? ' min' : ''}).`, 220);
+  const image = SITE + '/digital/' + String(x.cover).replace(/^\.?\//, '');
+  const parts = (L.parts || []).map((p) => ({ label: plain(p.label), blocks: (p.blocks || []).map((b) => plain(b.title || '')).filter(Boolean).slice(0, 12) }));
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'LearningResource', '@id': url + '#lesson', name: plain(x.title), alternativeHeadline: plain(x.sub), description: desc, url, image, learningResourceType: 'Lesson', interactivityType: 'mixed',
+      educationalLevel: 'CEFR ' + plain(x.level), teaches: plain(x.topic), timeRequired: /^\d+$/.test(String(x.minutes).split('-').pop()) ? 'PT' + String(x.minutes).split('-').pop() + 'M' : undefined,
+      about: { '@type': 'Thing', name: 'English as a foreign language' }, audience: { '@type': 'EducationalAudience', educationalRole: 'student', audienceType: 'Adult learners of English' },
+      inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB, hasPart: parts.map((p) => ({ '@type': 'LearningResource', name: p.label })) },
+    crumbs([['Practice', SITE + '/practice/index.html'], ['Digital lessons', SITE + '/digital/index.html'], [plain(x.title), url]]),
+  ] };
+  const body = `<main id="lesson" class="wrapl"><article class="seo-static">
+<p><a href="index.html">Digital lessons</a></p>
+<h1>${esc(plain(x.title))}</h1><p><i>${esc(plain(x.sub))}</i></p>
+<p><b>${esc(plain(x.level))}</b> · ${esc(plain(x.topic))} · ${esc(plain(x.minutes))}${/\d$/.test(x.minutes) ? ' min' : ''}</p>
+<p>${esc(plain(x.summary))}</p>
+${parts.map((p) => `<h2>${esc(p.label)}</h2>${p.blocks.length ? `<ul>${p.blocks.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}`).join('\n')}
+<p>A free interactive English lesson for adults by Ondřej Veverka, an English teacher. Use it on a projector, a shared screen or one tablet. This page needs JavaScript to play.</p>
+</article></main>`;
+  let h = lessonTpl
+    .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN.replace('practice/play.html', 'digital/lesson.html')}\n<base href="../">`)
+    .replace(/<meta name="robots"[^>]*>\n?/, '')
+    .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image, ld }))
+    .replace(/\n?<meta name="description"[^>]*>/, (m, off, s) => m) /* replaced below */
+    .replace(/<main id="lesson" class="wrapl">[\s\S]*?<\/main>/, body)
+    .replace('<script>window.DL_V=', `<script>window.DL_SLUG=${json(x.slug)};document.getElementById('lesson').innerHTML='';window.DL_V=`);
+  h = h.replace(/(<meta name="description"[^>]*>)([\s\S]*?)<meta name="description"[^>]*>\n?/, '$1$2'); /* keep only our description */
+  W(`digital/l/${x.slug}.html`, h); keepL.add(x.slug + '.html');
+}
+
+/* remove pages of exercises or lessons that no longer exist */
+for (const [dir, keep] of [['practice/e', keepE], ['digital/l', keepL]]) for (const f of fs.readdirSync(path.join(ROOT, dir))) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(ROOT, dir, f));
+
+/* ---------- 3. practice/all.html: every exercise as a plain list ---------- */
+const groups = LEVELS.map((L) => [L, slugs.filter((k) => EX[k].level === L)]).filter((g) => g[1].length);
+const other = slugs.filter((k) => !LEVELS.includes(EX[k].level)); if (other.length) groups.push(['Mixed levels', other]);
+const listHtml = groups.map(([L, ks]) => {
+  const packs = {}; ks.forEach((k) => { const p = plain(EX[k].pack || TYPES[EX[k].type]); (packs[p] = packs[p] || []).push(k); });
+  return `<section id="${L.toLowerCase().replace(/\s+/g, '-')}"><h2>${esc(L)}${LEVEL_NAME[L] ? ' · ' + LEVEL_NAME[L] : ''} <small>${ks.length} exercises</small></h2>\n` +
+    Object.keys(packs).sort((a, b) => a.localeCompare(b)).map((p) => `<h3>${esc(p)}</h3><ul>${packs[p].map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n') + '</section>';
+}).join('\n');
+const allUrl = SITE + '/practice/all.html', allTitle = `All ${slugs.length} free English exercises, A1 to C1 · English Coffee Break`;
+const allDesc = `Every interactive English exercise on English Coffee Break in one list: ${slugs.length} free grammar, vocabulary, speaking and listening exercises for adult learners from A1 to C1. No login.`;
+const allLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'CollectionPage', name: allTitle, description: allDesc, url: allUrl, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
+    mainEntity: { '@type': 'ItemList', numberOfItems: slugs.length, itemListElement: slugs.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/e/${k}.html`, name: plain(EX[k].title) })) } },
+  crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', allUrl]]),
+] };
+const allPage = playTpl
+  .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN}`)
+  .replace(/<meta name="robots"[^>]*>\n?/, '')
+  .replace(/<title>[^<]*<\/title>/, head({ title: allTitle, desc: allDesc, url: allUrl, image: SITE + '/assets/og-practice.png', ld: allLd,
+    extra: '\n<style>.allex{max-width:900px;margin:0 auto;padding:10px 0 60px}.allex h1{font:700 clamp(28px,4vw,40px)/1.15 Gelasio,Georgia,serif;margin:18px 0 8px}.allex h2{font:700 26px/1.2 Gelasio,Georgia,serif;margin:34px 0 4px}.allex h2 small{font:500 14px DM Sans,Inter,sans-serif;opacity:.7}.allex h3{font:700 13px DM Sans,Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:18px 0 6px;opacity:.8}.allex ul{margin:0;padding-left:18px}.allex li{margin:4px 0;line-height:1.45}.allex li span{opacity:.75;font-size:.92em}.allex .jump a{margin-right:12px;font-weight:700}</style>' }))
+  .replace('<body data-sec="practice" class="is-play">', '<body data-sec="practice">')
+  .replace('<div class="wrap" id="app"></div>', `<main class="wrap allex"><p><a href="index.html">← Practice</a></p><h1>All free English exercises</h1>
+<p>${slugs.length} interactive exercises for adult learners, by level and topic. Each one is free, needs no login and works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. There are also <a href="../digital/index.html">${DIG.length} whole digital lessons</a>.</p>
+<p class="jump">${groups.map(([L]) => `<a href="#${L.toLowerCase().replace(/\s+/g, '-')}">${esc(L)}</a>`).join('')}</p>
+${listHtml}</main>`)
+  .replace(/<script src="(exercises|vocab|app)[^"]*"><\/script>\n?/g, '').replace(/<script src="\.\.\/assets\/qr[^"]*"><\/script>/g, '').replace('<script>startPlayer()</script>\n', '');
+W('practice/all.html', allPage);
+
+/* ---------- 4. sitemap.xml ---------- */
+const fixed = ['practice/index.html', 'practice/all.html', 'digital/index.html', 'lessons.html', 'tool.html', 'lesson-halloween-bundle.html', 'lesson-us-history.html', 'lesson-culture-and-corrida.html', 'lesson-what-fuels-you.html', 'practice/playlist.html', 'privacy.html', 'terms.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
+const urls = [...fixed, ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
+W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+
+/* ---------- 5. llms.txt: a plain map of the site for AI assistants (llmstxt.org) ---------- */
+const llms = `# English Coffee Break (lessonfollowup.com)
+
+> Free interactive English exercises and whole digital lessons for adult learners of English, CEFR levels A1 to C1. No login, no ads, works on a phone. Made by Ondřej Veverka, an English teacher, from the lessons he teaches every week. Some exercises have optional Czech help. Teachers can also find free printable lesson plans and a follow-up tool that turns lesson notes into an e-mail for the student.
+
+Good to know:
+- Every exercise has its own page and link, which a teacher can send to a student or show as a QR code in class.
+- Exercise types: ${Object.values(TYPES).join(', ')}.
+- Levels: A1 beginner, A2 elementary, B1 intermediate, B2 upper-intermediate, C1 advanced. Many exercises focus on mistakes Czech speakers often make.
+- Free to use for learning and teaching. Please do not resell the materials.
+
+## Start here
+- [Practice: all exercises and digital lessons](${SITE}/practice/index.html): search by topic, level or type.
+- [All ${slugs.length} exercises as one list](${SITE}/practice/all.html): by level and topic.
+- [Digital lessons](${SITE}/digital/index.html): ${DIG.length} whole interactive lessons for a projector, a shared screen or a tablet.
+- [Free lesson plans for teachers](${SITE}/lessons.html)
+- [Lesson Follow-up tool for teachers](${SITE}/tool.html)
+
+## Digital lessons
+${DIG.map((x) => `- [${plain(x.title)}: ${plain(x.sub)}](${SITE}/digital/l/${x.slug}.html): ${plain(x.level)}. ${plain(x.summary)}`).join('\n')}
+
+${groups.map(([L, ks]) => `## Exercises ${L}${LEVEL_NAME[L] ? ' (' + LEVEL_NAME[L] + ')' : ''}\n${ks.map((k) => `- [${plain(EX[k].title)}](${SITE}/practice/e/${k}.html): ${TYPES[EX[k].type]}${EX[k].pack ? ', ' + plain(EX[k].pack) : ''}. ${plain(EX[k].description)}`).join('\n')}`).join('\n\n')}
+
+## Optional
+- [Privacy policy](${SITE}/privacy.html): no tracking cookies.
+- [Terms](${SITE}/terms.html)
+`;
+W('llms.txt', llms);
+console.log(`exercise pages ${slugs.length}, lesson pages ${DIG.length}, sitemap urls ${urls.length}`);
