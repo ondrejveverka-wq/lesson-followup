@@ -1355,7 +1355,7 @@ function startIndex() {
       href: '../digital/lesson.html?l=' + encodeURIComponent(a.l) + '&only=' + a.id,
     }];
   }));
-  let level = 'all', type = 'all', pack = 'all', query = '';
+  let level = 'all', type = 'all', pack = 'all', query = '', limit = 20;
   const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘']/g, '');
   entries.forEach(([, ex]) => { ex._tags = tagsOf(ex); });
   /* three layers to search: name and tags (best), description, then the sentences inside */
@@ -1379,8 +1379,10 @@ function startIndex() {
     return all || any ? sc : 0;
   };
   const busy = (ex) => ex._tags.includes('business');
-  const render = () => {
+  const render = (more) => {
+    if (!more) limit = 20;
     list.innerHTML = '';
+    document.querySelectorAll('.morewrap').forEach((m) => m.remove());
     const plain = query.split(/[\s\/,;+&]+/).filter((w) => w && !SEARCH_SKIP.has(w));
     const words = plain.map(finder), raw = plain.slice().sort().join(' ');
     const pool = entries.filter(([, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || (level === 'business' ? busy(ex) : ex.level === level)) && (pack === 'all' || ex.pack === pack));
@@ -1388,7 +1390,7 @@ function startIndex() {
     let shown = rank(false), near = false;
     if (!shown.length && words.length > 1) { shown = rank(true).slice(0, 40); near = shown.length > 0; }
     if (near) list.append(el('p', 'sub near', 'Nothing has all of those words. These come closest:'));
-    shown.forEach(([slug, ex]) => {
+    shown.slice(0, limit).forEach(([slug, ex]) => {
         const a = el('a', 'ex' + (ex.type === 'lesson' ? ' t-lessoncard' : ex.type === 'lessonex' ? ' t-lessonex' : ''));
         a.href = ex.href || `play.html?e=${encodeURIComponent(slug)}`;
         if (ex.color) a.style.setProperty('--c', ex.color);
@@ -1414,7 +1416,16 @@ function startIndex() {
         list.append(a);
       });
     if (!shown.length) list.append(el('p', 'sub', 'No exercise matches. Try another word, or clear the filters.'));
-    const nl = list.querySelectorAll('.t-lessoncard').length, ne = list.querySelectorAll('.ex').length - nl;
+    if (shown.length > limit) {
+      const left = shown.length - limit;
+      const mw = el('div', 'morewrap');
+      const mb = el('button', 'btn moreb', `Show ${Math.min(20, left)} more`);
+      mb.type = 'button';
+      mb.onclick = () => { const y = scrollY; limit += 20; render(true); scrollTo(0, y); };
+      mw.append(el('p', 'morec', `You've seen ${limit} of ${shown.length}`), mb);
+      list.after(mw);
+    }
+    const nl = shown.filter(([, e]) => e.type === 'lesson').length, ne = shown.length - nl;
     count.textContent = `${ne} ${ne === 1 ? 'exercise' : 'exercises'}` + (nl ? ` · ${nl} ${nl === 1 ? 'lesson' : 'lessons'}` : '');
   };
   const srow = el('div', 'searchrow');

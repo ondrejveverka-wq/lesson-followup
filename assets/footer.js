@@ -28,7 +28,7 @@
     F + ' .lff-in{max-width:1180px;margin:0 auto;padding:48px 24px 32px;display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:32px}' +
     F + ' .lff-logo{display:flex!important;align-items:center;gap:10px;font:700 21px/1.2 "Gelasio",Georgia,serif!important;color:#F2E6CA!important}' + F + ' .lff-logo em{color:#F5C842!important;font-style:italic}' +
     F + ' .lff-brand p{margin:12px 0!important;color:#C9BFA8!important;max-width:300px;font-size:15px!important}' + F + ' a.lff-mail{color:#F5C842!important;font-weight:600!important}' +
-    F + ' h2{margin:4px 0 14px!important;padding:0!important;font:13px/1.3 "Special Elite",ui-monospace,monospace!important;letter-spacing:.06em!important;text-transform:uppercase!important;color:#C9A45C!important;background:none!important}' +
+    F + ' h2{margin:4px 0 14px!important;padding:0!important;font:13px/1.3 "DM Sans",system-ui,sans-serif!important;letter-spacing:.06em!important;text-transform:uppercase!important;color:#C9A45C!important;background:none!important}' +
     F + ' ul{list-style:none!important;margin:0!important;padding:0!important;display:grid;gap:10px}' + F + ' li{margin:0!important;padding:0!important}' + F + ' li::before{content:none!important}' +
     F + ' .lff-base{max-width:1180px;margin:0 auto;padding:18px 24px 28px;border-top:1px solid #22345A;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:13px;color:#A99F88!important}' +
     '@media(max-width:900px){' + F + ' .lff-in{grid-template-columns:1fr 1fr}' + F + ' .lff-brand{grid-column:1/-1}}' +
@@ -41,6 +41,22 @@
     var f = document.createElement('footer'); f.className = 'lff lf-keep'; f.setAttribute('translate', 'no'); f.innerHTML = html;
     var old = document.querySelector('body > footer:not(.lff)');
     if (old) old.replaceWith(f); else document.body.append(f);
+    note();
+  }
+  /* one-time notice (9 Dec 2026): no cookies, no tracking; only the visitor's own settings are saved in this browser */
+  function note() {
+    var seen; try { seen = localStorage.getItem('lf-ok'); } catch (e) { return; }
+    if (seen || document.querySelector('.lfok') || window.self !== window.top) return;
+    var st = document.createElement('style');
+    st.textContent = '.lfok{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:80;width:min(640px,calc(100% - 24px));display:flex;gap:14px;align-items:center;background:#0E1A33;color:#F2E6CA;border:1px solid #2C3F69;border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px -16px rgba(0,0,0,.55);font:15px/1.45 "DM Sans",Inter,system-ui,sans-serif;animation:lfokin .45s ease-out both}' +
+      '.lfok p{margin:0;flex:1}.lfok a{color:#F5C842}.lfok button{flex:none;border:0;border-radius:12px;background:#F5C842;color:#0E1A33;font:700 15px "DM Sans",Inter,sans-serif;padding:11px 20px;cursor:pointer}' +
+      '@keyframes lfokin{from{opacity:0;transform:translate(-50%,16px)}}@media(max-width:520px){.lfok{bottom:10px;font-size:13.5px;padding:12px;gap:10px}.lfok button{padding:10px 14px;font-size:14px}}@media print{.lfok{display:none}}';
+    document.head.append(st);
+    var b = document.createElement('div'); b.className = 'lfok'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'About cookies'); b.setAttribute('translate', 'no');
+    var root = /\/(practice|digital)\//.test(location.pathname) ? '../' : '';
+    b.innerHTML = '<p>☕ No tracking, no ads, no tracking cookies. This site only saves your coffee card and settings in this browser, and they never leave your device. <a href="' + root + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
+    b.querySelector('button').onclick = function () { try { localStorage.setItem('lf-ok', '1'); } catch (e) {} b.remove(); };
+    document.body.append(b);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', put); else put();
 })();

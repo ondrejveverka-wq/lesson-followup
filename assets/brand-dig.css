@@ -1,7 +1,7 @@
 /* Digital lessons list (digital/index.html), 9 Dec 2026: light by default like the rest of the site,
    navy (zones.css) only in dark mode (html.ecb-night from assets/mode.js). Header bar and footer stay navy. */
 body.dig-index :is(h1,h2,h3){font-family:'Gelasio',Georgia,serif!important}
-body.dig-index .eyebrow{font-family:'Special Elite',ui-monospace,monospace!important;font-weight:400!important}
+body.dig-index .eyebrow{font-family:'DM Sans',system-ui,sans-serif!important;font-weight:700!important;text-transform:uppercase!important;font-size:12.5px!important;letter-spacing:.12em!important}
 body.dig-index .eyebrow::before{display:none!important}
 html.ecb-night body.dig-index .eyebrow{color:#C9A45C!important;background:transparent!important;border:0!important;box-shadow:none!important;padding-left:0!important}
 html.ecb-night body.dig-index h1 em{color:#F5C842;font-style:italic}

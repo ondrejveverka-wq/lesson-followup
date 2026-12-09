@@ -36,7 +36,7 @@
 #sec-ls .dl-card{flex:0 1 220px}
 .ex.t-lessoncard{border-left:6px solid var(--c,#1F5FD6)}
 </style>
-<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=5"><script src="brand.js?v=3"></script><script src="../assets/footer.js?v=3" defer></script></head>
+<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=6"><script src="brand.js?v=3"></script><script src="../assets/footer.js?v=4" defer></script></head>
 <body data-sec="practice">
 <div class="topswitch" role="navigation" aria-label="Choose a section">
 <a class="ts-practice" href="index.html" aria-current="page"><b>Practice</b><span>Exercises and digital lessons for students</span></a><a class="ts-lessons" href="../lessons.html"><b>For teachers</b><span>Lesson plans and the follow-up tool</span></a></div>
@@ -46,31 +46,26 @@
       <p class="bh-kick">Interactive exercises · free · no login</p>
       <h1>Practise English <em>with your coffee.</em></h1>
       <p class="sub">Short games made from real lessons. Pick one, play it on your phone, and collect a stamp when you do well.</p>
-      <p class="bh-btns"><a class="bh-go" href="#sec-ex">Pick an exercise</a><a class="bh-alt" id="surprise" href="#">☕ Surprise me</a></p>
+      <p class="bh-btns"><a class="bh-go" id="surprise" href="#">☕ Pick an exercise for me</a><a class="bh-alt" href="#sec-ex">Browse all</a></p>
       <p class="pllink"><a href="playlist.html">🎯 Playlist for one goal</a><a href="create.html?kind=activity">✨ Create an activity</a><a href="create.html?kind=lesson">📚 Create a lesson</a></p>
     </div>
     <div class="bh-demowrap">
     <figure class="bh-demo" id="bhdemo" aria-label="A short demo: a real exercise answering itself">
-      <div class="bd-top"><span class="bd-rec">▶ Demo</span><span class="bd-hint">plays by itself, just watch</span></div>
+      <div class="bd-top"><span class="bd-hint">plays by itself, just watch</span></div>
       <div class="bd-body"><p class="bd-meta"><span class="bd-lab"></span> <span class="bd-lvl"></span></p><p class="bd-q"></p><div class="bd-opts"></div><p class="bd-note"></p><span class="bd-cur" aria-hidden="true"></span></div>
       <div class="bd-bar"><i></i></div>
     </figure>
     <p class="bd-foot"><a class="bd-go" href="#">Try this one yourself ›</a></p>
     </div>
   </section>
-  <div class="bh-row"><div id="stampslot"></div>
-  <aside class="support">
-      <img src="../assets/support-qr.png" alt="QR code for a 50 CZK payment" width="150" height="150" loading="lazy">
-      <div><h2>Support this website</h2><p>Everything here is free. If it helps you or your class, you can send 50 CZK for a coffee. Scan the code in your banking app. It is completely optional.</p></div>
-    </aside>
-  </div>
+  <div class="bh-row one"><div id="stampslot"></div></div>
   <div class="ptabs" role="tablist" aria-label="Exercises or whole lessons">
     <button type="button" role="tab" id="tab-ex" aria-selected="true">Exercises</button>
     <button type="button" role="tab" id="tab-ls" aria-selected="false">Whole lessons</button>
   </div>
   <section class="dsec" id="sec-ls" aria-labelledby="dlh" hidden>
-    <div class="dsec-h"><h2 id="dlh">Whole lessons <span>new</span></h2><a href="../digital/index.html">See them all ›</a></div>
-    <p class="dhint">Scroll sideways. Or pick “Whole lesson” in the filter below.</p>
+    <div class="dsec-h"><h2 id="dlh" class="exh">Whole lessons</h2><a href="../digital/index.html">Open the big list ›</a></div>
+    <div class="filters" id="lfilters"></div>
     <div class="drow" id="drow"></div>
   </section>
   <div id="sec-ex">
@@ -78,6 +73,17 @@
   <div class="filters" id="filters"></div>
   <div class="list" id="list"></div>
   </div>
+  <section class="pend" aria-label="Contact and support">
+    <div class="pend-me">
+      <h2>Missing something?</h2>
+      <p>I'm Ondřej, an English teacher in the Czech Republic, and I make every exercise here from my own lessons. If you need a topic that isn't here, or you find a mistake, write to me. I read everything.</p>
+      <p class="pend-btns"><a class="bh-go" href="mailto:onrejveverka@gmail.com?subject=Practice%20idea">E-mail me</a><a class="bh-alt" href="mailto:onrejveverka@gmail.com?subject=Mistake%20in%20an%20exercise">Report a mistake</a></p>
+    </div>
+    <aside class="support">
+      <img src="../assets/support-qr.png" alt="QR code for a 50 CZK payment" width="150" height="150" loading="lazy">
+      <div><h2>Support this website</h2><p>Everything here is free. If it helps you or your class, you can send 50 CZK for a coffee. Scan the code in your banking app. It is completely optional.</p></div>
+    </aside>
+  </section>
 </div>
 <script src="exercises.js"></script>
 <script src="exercises-packs.js"></script>
@@ -110,13 +116,28 @@
 <script src="exercises-more.js?v=1"></script>
 <script src="exercises-madeforyou.js?v=1"></script><script src="exercises-new.js?v=1"></script>
 <script src="../digital/activities.js?v=3"></script>
-<script src="app.js?v=35"></script>
+<script src="app.js?v=36"></script>
 <script src="../digital/catalog.js?v=10"></script>
 <script>startIndex();window.lfIndex&&lfIndex();window.lfIntro&&lfIntro();
-(function(){var r=document.getElementById("drow");if(!r)return;function e(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-(window.DIGITAL||[]).forEach(function(x){var a=document.createElement("a");a.className="dl-card";a.href="../digital/lesson.html?l="+encodeURIComponent(x.slug);a.style.setProperty("--c",x.color);
-var src=/^\.\.\//.test(x.cover)?x.cover.replace("../","../"):"../digital/"+x.cover;
-a.innerHTML='<img src="'+e(src)+'" alt="" loading="lazy"><div><small>'+e(x.level)+'</small><b>'+e(x.title)+'</b></div>';r.appendChild(a)})})();</script>
+(function(){var r=document.getElementById("drow"),fb=document.getElementById("lfilters");if(!r||!fb)return;
+function e(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fold(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+var all=(window.DIGITAL||[]).map(function(x){return{x:x,lv:(String(x.level).match(/[ABC][12]/g)||[]),hay:fold([x.title,x.sub,x.summary,x.topic,x.level].join(" "))}});
+var lv="all",q="";
+var row=document.createElement("div");row.className="searchrow";var inp=document.createElement("input");inp.className="search";inp.type="search";inp.placeholder="Search the lessons: history, past perfect, animals, debate…";inp.setAttribute("aria-label","Search the whole lessons");inp.autocomplete="off";
+var cnt=document.createElement("span");cnt.className="count";row.append(inp,cnt);fb.append(row);
+var fr=document.createElement("div");fr.className="frow";fr.innerHTML='<span class="flabel">Level</span>';var bs=document.createElement("div");bs.className="fbtns";fr.append(bs);fb.append(fr);
+["all","A1","A2","B1","B2","C1"].forEach(function(v){if(v!=="all"&&!all.some(function(o){return o.lv.indexOf(v)>=0}))return;var b=document.createElement("button");b.type="button";b.className="fbtn"+(v==="all"?" on":"");b.textContent=v==="all"?"All":v;
+b.onclick=function(){lv=v;bs.querySelectorAll(".fbtn").forEach(function(y){y.classList.toggle("on",y===b)});draw()};bs.append(b)});
+inp.oninput=function(){q=fold(inp.value.trim());draw()};
+function draw(){r.innerHTML="";var ws=q.split(/\s+/).filter(Boolean);
+var sh=all.filter(function(o){return(lv==="all"||o.lv.indexOf(lv)>=0)&&ws.every(function(w){return o.hay.indexOf(w)>=0})});
+sh.forEach(function(o){var x=o.x,a=document.createElement("a");a.className="dl-card";a.href="../digital/lesson.html?l="+encodeURIComponent(x.slug);a.style.setProperty("--c",x.color);
+var src=/^\.\.\//.test(x.cover)?x.cover:"../digital/"+x.cover;
+a.innerHTML='<img src="'+e(src)+'" alt="" loading="lazy"><div><small>'+e(x.level)+' · '+e(x.minutes)+(/\d$/.test(x.minutes)?' min':'')+'</small><b>'+e(x.title)+'</b><i>'+e(x.sub)+'</i></div>';r.appendChild(a)});
+cnt.textContent=sh.length+(sh.length===1?" lesson":" lessons");
+if(!sh.length){var p=document.createElement("p");p.className="sub";p.textContent="No lesson matches. Try another word or level.";r.append(p)}}
+draw()})();</script>
 <script>(function(){var te=document.getElementById("tab-ex"),tl=document.getElementById("tab-ls"),ex=document.getElementById("sec-ex"),ls=document.getElementById("sec-ls");
 function show(w){var l=w==="lessons";ex.hidden=l;ls.hidden=!l;te.setAttribute("aria-selected",!l);tl.setAttribute("aria-selected",l);try{history.replaceState(null,"",l?"#lessons":location.pathname+location.search)}catch(e){}}
 te.onclick=function(){show("exercises")};tl.onclick=function(){show("lessons")};
