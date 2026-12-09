@@ -1,0 +1,65 @@
+/* English Coffee Break, light look for the teacher side (Follow-up tool, Lesson plans, lesson pages, privacy, terms). 9 Dec 2026.
+   Same brand as Practice: warm paper, white cards, navy text, yellow = the one action (navy text on it), Gelasio + DM Sans + Special Elite.
+   Loaded LAST. Header and footer stay navy (zones.css / footer.js). */
+body[data-sec="tool"],body[data-sec="lessons"]{
+  --m-bg:#FBF5E6;--m-bg2:#F4EBD6;--m-card:#FFFFFF;--m-ink:#0E1A33;--m-ink2:#2A3550;--m-muted:#5B5446;
+  --m-line:rgba(14,26,51,.12);--m-line2:rgba(14,26,51,.22);
+  --m-shadow:0 1px 2px rgba(14,26,51,.05),0 12px 28px -18px rgba(14,26,51,.25);--m-shadow-lg:0 24px 50px -24px rgba(14,26,51,.28);
+  --m-hf:'Gelasio',Georgia,serif;--hf:'Gelasio',Georgia,serif;--m-f:'DM Sans',Inter,system-ui,sans-serif;
+  --z:#0E1A33;--z-soft:#F7E7B0;--z-ink:#0E1A33;--z-on:#0E1A33;--yellow-soft:#F7E7B0;--yellow-ink:#0E1A33;
+  --accent:#F5C842;--accent-d:#E2B42F;--on-accent:#0E1A33;--ly-bg:#FBF5E6;--ly-bg2:#F4EBD6;
+  background:#FBF5E6!important;color:#0E1A33;font-family:'DM Sans',Inter,system-ui,sans-serif!important}
+html:has(body[data-sec="tool"]),html:has(body[data-sec="lessons"]){background:#FBF5E6}
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(main,section,.hero,.band,.libsec){background-color:transparent}
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(.hero,.wrap)::before,body:is([data-sec="tool"],[data-sec="lessons"]) .hero::after{display:none!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(h1,h2,h3,.h-hero,.h-sec,.brand){font-family:'Gelasio',Georgia,serif!important;letter-spacing:-.01em;color:#0E1A33}
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(h1,h2,.h-hero,.h-sec) em{font-style:italic;color:#0E1A33;background:linear-gradient(transparent 62%,#F5C842 62%,#F5C842 92%,transparent 92%)!important;padding:0 .06em;-webkit-text-fill-color:currentColor}
+body:is([data-sec="tool"],[data-sec="lessons"]) .eyebrow{font-family:'Special Elite',ui-monospace,monospace!important;font-weight:400!important;letter-spacing:.02em;color:#8A6A2C!important;background:transparent!important;border:0!important;box-shadow:none!important;padding-left:0!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) .eyebrow::before{display:none!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(.sub,.libnote,p){color:inherit}
+body:is([data-sec="tool"],[data-sec="lessons"]) .sub{color:#5B5446!important}
+/* buttons: yellow = main action, white with a navy line = the rest */
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(.btn,.btn.go,.mini.go,.mini.want){background:#F5C842!important;color:#0E1A33!important;border:1px solid #F5C842!important;font-family:'DM Sans',Inter,sans-serif!important;font-weight:700!important;box-shadow:none!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(.btn,.btn.go,.mini.go,.mini.want):hover{background:#E2B42F!important;border-color:#E2B42F!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(.btn.light,.btn.ghost,.btn.ghost-dark,.mini:not(.go):not(.want)){background:#fff!important;color:#0E1A33!important;border:1px solid rgba(14,26,51,.3)!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) a:not(.btn):not(.mini):not(.lf-keep a){color:#0E1A33}
+/* cards and panels */
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(.card,.lcard,.item,.step,.perm,.doc,.mail,.mock,.lib > *,.faq details,.panel){background:#fff!important;border-color:#E2D6BC!important;color:#0E1A33}
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(.pill,.tag,.badge,.lvl,.chip){background:#F7E7B0!important;color:#5A4410!important;border-color:#EAD58F!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) :is(input[type=search],input[type=text],textarea,select){background:#fff!important;color:#0E1A33!important;border:1px solid #E2D6BC!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) .libnav a{background:#fff!important;color:#0E1A33!important;border:1px solid rgba(14,26,51,.2)!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) header.nav{background:rgba(251,245,230,.94)!important;border-bottom:1px solid #E2D6BC!important;box-shadow:none!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav a:not(.btn){background:transparent!important;border:0!important;box-shadow:none!important;color:#0E1A33!important;font-weight:500}
+body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav a:not(.btn):hover{text-decoration:underline!important;text-decoration-color:#F5C842!important;text-decoration-thickness:3px!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) header.nav .brand{letter-spacing:0!important;font-size:19px!important;font-weight:700}
+body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav :is(li,ul){border:0!important;background:none!important;box-shadow:none!important;outline:0!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav a::before,body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav a::after{display:none!important}
+/* the section bar: navy on every page, also where zones.css is not loaded */
+body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch{background:#0E1A33!important;border-bottom:1px solid rgba(245,200,66,.18)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch a{color:#F2E6CA!important;box-shadow:none!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch a[aria-current="page"]{background:#F5C842!important;color:#0E1A33!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch a::before{background:#C9A45C!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) .lf-theme{background:#16264A!important;border-color:rgba(245,200,66,.3)!important}
+/* ===== dark mode = the navy look (html.ecb-night, from assets/mode.js) ===== */
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]){--m-bg:#0E1A33;--m-bg2:#13203F;--m-card:#16264A;--m-ink:#F2E6CA;--m-ink2:#E6DCC2;--m-muted:#C9BFA8;--m-line:rgba(245,200,66,.16);--m-line2:rgba(245,200,66,.28);
+  --m-shadow:0 1px 2px rgba(0,0,0,.25),0 12px 32px -12px rgba(0,0,0,.5);--z:#F5C842;--z-ink:#F5C842;--yellow-soft:rgba(245,200,66,.16);--yellow-ink:#F5C842;
+  background:#0E1A33!important;color:#F2E6CA!important;color-scheme:dark}
+html.ecb-night:has(body[data-sec="tool"]),html.ecb-night:has(body[data-sec="lessons"]){background:#0E1A33}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(h1,h2,h3,.h-hero,.h-sec,.brand,b,strong,th,dt){color:#F2E6CA!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(p,li,td,dd,span,label,small):not(.pill):not(.tag):not(.badge){color:inherit}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .sub{color:#C9BFA8!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(h1,h2,.h-hero,.h-sec) em{color:#F5C842!important;background:none!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .eyebrow{color:#C9A45C!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) a:not(.btn):not(.mini){color:#F5C842}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(.btn.light,.btn.ghost,.btn.ghost-dark,.mini:not(.go):not(.want)){background:transparent!important;color:#F5C842!important;border:1px solid rgba(245,200,66,.45)!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(.card,.lcard,.item,.step,.perm,.doc,.mail,.mock,.lib > *,.faq details,.panel){background:#16264A!important;border-color:#2C3F68!important;color:#F2E6CA!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(.pill,.tag,.badge,.lvl,.chip){background:rgba(245,200,66,.16)!important;color:#F5C842!important;border-color:rgba(245,200,66,.3)!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(input[type=search],input[type=text],textarea,select){background:#1F3158!important;color:#F2E6CA!important;border-color:#2C3F68!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .libnav a{background:transparent!important;color:#F5C842!important;border-color:rgba(245,200,66,.45)!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) header.nav{background:rgba(14,26,51,.94)!important;border-bottom-color:#2C3F68!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav a:not(.btn){color:#F2E6CA!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(section,.band,.hero,main) {background-color:transparent!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]){--z-soft:rgba(245,200,66,.16);--z-on:#0E1A33}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch a[aria-current="page"],html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch a[aria-current="page"] *{color:#0E1A33!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch a[aria-current="page"] *{color:#0E1A33!important}
+body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav a.pill{background:#F5C842!important;color:#0E1A33!important;border-radius:999px!important;padding:8px 16px!important;font-weight:700!important}

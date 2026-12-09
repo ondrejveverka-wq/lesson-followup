@@ -1,0 +1,19 @@
+/* Light / dark for the teacher pages (9 Dec 2026), the same way as Practice: light by default, and dark mode = the navy look,
+   drawn with real colours (html.ecb-night) instead of the old colour-inverting filter (html.lf-dark). Same saved choice: lf-theme. */
+(function () {
+  var H = document.documentElement;
+  var night = function () { try { return localStorage.getItem('lf-theme') === 'dark'; } catch (e) { return false; } };
+  H.classList.remove('lf-dark'); H.classList.toggle('ecb-night', night());
+  try { new MutationObserver(function () { if (H.classList.contains('lf-dark')) H.classList.remove('lf-dark'); }).observe(H, { attributes: true, attributeFilter: ['class'] }); } catch (e) {}
+  function button() {
+    if (document.querySelector('.ecb-mode')) return;
+    var st = document.createElement('style');
+    st.textContent = '.lf-theme{display:none!important}.ecb-mode{position:fixed;top:10px;right:14px;z-index:60;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:#16264A;color:#F5C842;font-size:19px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;box-shadow:0 4px 14px rgba(0,0,0,.25)}.ecb-mode:hover{transform:scale(1.08)}.ecb-mode:focus-visible{outline:3px solid #F5C842;outline-offset:2px}@media (max-width:700px){.ecb-mode{top:auto;bottom:16px;left:16px;right:auto;width:40px;height:40px}}@media print{.ecb-mode{display:none!important}}';
+    document.head.append(st);
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'ecb-mode';
+    var paint = function () { var n = H.classList.contains('ecb-night'); b.textContent = n ? '☀' : '☾'; b.title = n ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', n ? 'Switch to light mode' : 'Switch to dark mode'); b.setAttribute('aria-pressed', n); };
+    b.onclick = function () { var n = !H.classList.contains('ecb-night'); H.classList.toggle('ecb-night', n); try { localStorage.setItem('lf-theme', n ? 'dark' : 'light'); } catch (e) {} paint(); };
+    paint(); document.body.append(b);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', button); else button();
+})();
