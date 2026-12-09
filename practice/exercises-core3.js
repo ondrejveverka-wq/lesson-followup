@@ -112,7 +112,7 @@ const ADD = {
     type: 'sort', level: 'A2', pack: 'Describing people: appearance', area: V,
     title: 'Hair, body or face?',
     description: 'curly, slim, freckles, bald…',
-    instructions: 'Tap a word, then the box.',
+    instructions: 'Drag each word into the right box (or tap it, then the box).',
     categories: [
       { name: 'Hair', items: ['curly', 'straight', 'blonde', 'bald', 'ponytail', 'wavy'] },
       { name: 'Body', items: ['slim', 'tall', 'overweight', 'well-built', 'short', 'skinny'] },
@@ -157,7 +157,7 @@ const ADD = {
     type: 'sort', level: 'B2', pack: 'Crime and the law (B2)', area: V,
     title: 'Crime, criminal or punishment?',
     description: 'burglary, a shoplifter, a fine…',
-    instructions: 'Tap a word, then the box.',
+    instructions: 'Drag each word into the right box (or tap it, then the box).',
     categories: [
       { name: 'Crime', items: ['burglary', 'fraud', 'shoplifting', 'kidnapping', 'vandalism'] },
       { name: 'Person', items: ['a burglar', 'a pickpocket', 'a witness', 'a suspect', 'a judge'] },

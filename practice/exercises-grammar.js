@@ -100,7 +100,7 @@ const ADD = {
     type: 'sort', level: 'B1', pack: 'Present simple or present continuous',
     title: 'State verbs: no -ing!',
     description: 'Which verbs we (almost) never use in the continuous?',
-    instructions: 'Tap a verb, then tap the right box.',
+    instructions: 'Drag each verb into the right box (or tap it, then the box).',
     categories: [
       { name: 'State (no -ing)', items: ['know', 'believe', 'want', 'need', 'belong', 'understand', 'prefer', 'own'] },
       { name: 'Action (-ing is fine)', items: ['run', 'cook', 'write', 'listen', 'build', 'study', 'travel', 'play'] },
@@ -479,7 +479,7 @@ const ADD = {
     type: 'sort', level: 'B1', pack: 'Passive voice',
     title: 'Active or passive?',
     description: 'Who does it? Or what happens to it?',
-    instructions: 'Tap a sentence, then tap the right box.',
+    instructions: 'Drag each sentence into the right box (or tap it, then the box).',
     categories: [
       { name: 'Active', items: ['They built the bridge in 1900.', 'My mum makes great cakes.', 'Someone stole my bike.', 'Apple sells iPhones.'] },
       { name: 'Passive', items: ['The bridge was built in 1900.', 'Cheese is made from milk.', 'My bike was stolen.', 'iPhones are sold everywhere.'] },

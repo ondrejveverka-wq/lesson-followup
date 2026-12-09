@@ -257,3 +257,10 @@ body.present .exbanner{display:none}
   body.is-play .top .title{order:5;flex:1 1 100%;font-size:28px!important;margin:4px 0 0}
   body.is-play .top .backbtn .lbl{display:inline}
 }
+/* 9 Dec: drag and drop in sorting */
+body[data-sec="practice"] .pool .chip:not(.placed){touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+body[data-sec="practice"] .chip.dragging{opacity:.35}
+.chip.dragghost{position:fixed!important;left:0;top:0;margin:0!important;z-index:9999;pointer-events:none;cursor:grabbing;box-shadow:0 12px 28px rgba(14,26,51,.28)!important;border-color:#F5C842!important;background:#FFF6D6!important;color:#0E1A33!important}
+body[data-sec="practice"] .bucket.dragover{border-color:#F5C842!important;border-style:solid!important;background:color-mix(in srgb,#F5C842 14%,transparent)!important}
+html:not(.zz) body[data-sec="practice"] .bucket .chip.ok{background:#22A05A!important;border-color:#22A05A!important;color:#fff!important}
+html:not(.zz) body[data-sec="practice"] .pool .chip.bad{background:#D9472B!important;border-color:#D9472B!important;color:#fff!important;animation:shake .4s}

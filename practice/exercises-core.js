@@ -59,7 +59,7 @@ const ADD = {
     type: 'sort', level: 'A1', pack: 'a / an and plurals', area: G,
     title: 'a or an?',
     description: 'an before a vowel SOUND: an apple, an hour, a university.',
-    instructions: 'Listen to the first sound in your head. Tap a word, then the box.',
+    instructions: 'Listen to the first sound in your head. Drag each word into the right box (or tap it, then the box).',
     categories: [
       { name: 'a', items: ['banana', 'university', 'car', 'European city', 'house', 'one-way ticket', 'job', 'uniform'] },
       { name: 'an', items: ['apple', 'hour', 'egg', 'island', 'umbrella', 'honest man', 'email', 'old friend'] },
@@ -271,7 +271,7 @@ const ADD = {
     type: 'sort', level: 'A1', pack: 'Days, months and dates', area: V,
     title: 'Days or months?',
     description: 'Sort the words. Check the spelling too.',
-    instructions: 'Tap a word, then the box.',
+    instructions: 'Drag each word into the right box (or tap it, then the box).',
     categories: [
       { name: 'Day', items: ['Wednesday', 'Thursday', 'Saturday', 'Tuesday', 'Friday', 'Monday'] },
       { name: 'Month', items: ['January', 'March', 'August', 'October', 'December', 'April'] },
@@ -513,7 +513,7 @@ const ADD = {
     type: 'sort', level: 'A2', pack: 'Food and drink', area: V,
     title: 'Can you count it?',
     description: 'an apple / some bread. a / many or some / much?',
-    instructions: 'Tap the food, then the box.',
+    instructions: 'Drag each food into the right box (or tap it, then the box).',
     categories: [
       { name: 'Countable (an egg, two eggs)', items: ['egg', 'apple', 'sandwich', 'potato', 'biscuit', 'onion'] },
       { name: 'Uncountable (some rice)', items: ['bread', 'rice', 'cheese', 'milk', 'butter', 'pasta'] },

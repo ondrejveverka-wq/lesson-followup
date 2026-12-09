@@ -838,7 +838,7 @@ function runWheel(ex, stage, h) {
   stage.append(wrap, result, row);
 }
 
-/* ---------- SORT: tap a word, then tap the right box ---------- */
+/* ---------- SORT: drag a word into the right box, or tap the word, then the box ---------- */
 function runSort(ex, stage, h) {
   const all = ex.categories.flatMap((c, ci) => c.items.map((t) => ({ t, ci })));
   const total = all.length;
@@ -861,7 +861,7 @@ function runSort(ex, stage, h) {
       if (sel.c.ci === ci) {
         list.append(sel.b);
         sel.b.classList.remove('sel');
-        sel.b.classList.add('placed');
+        sel.b.classList.add('placed', 'ok');
         sel = null;
         placed++;
         h.progress(placed, total);
@@ -870,7 +870,10 @@ function runSort(ex, stage, h) {
         mistakes++;
         h.miss(`"${tx(sel.c.t)}" put in "${cat.name}" · Right: "${ex.categories[sel.c.ci].name}"`);
         shakeEl(b);
-        sel.b.classList.remove('sel');
+        const wb = sel.b;
+        wb.classList.remove('sel');
+        wb.classList.add('bad');
+        setTimeout(() => wb.classList.remove('bad'), 900);
         sel = null;
       }
     };
@@ -880,8 +883,9 @@ function runSort(ex, stage, h) {
     const b = el('button', 'chip');
     setContent(b, c.t, 'chippic');
     if (c.t.startsWith('img:')) b.classList.add('hasimg');
+    b._c = c;
     b.onclick = () => {
-      if (b.classList.contains('placed')) return;
+      if (b.classList.contains('placed') || b.dataset.nodrag) return;
       if (sel) sel.b.classList.remove('sel');
       if (sel && sel.b === b) { sel = null; return; }
       sel = { c, b };
@@ -890,6 +894,50 @@ function runSort(ex, stage, h) {
     pool.append(b);
   });
   stage.append(pool, buckets);
+  /* drag and drop (mouse and touch); tapping still works */
+  let drag = null;
+  const overBucket = (x, y) => { const t = document.elementFromPoint(x, y); return t && t.closest ? t.closest('.bucket') : null; };
+  const lit = (bk) => buckets.querySelectorAll('.bucket').forEach((k) => k.classList.toggle('dragover', k === bk));
+  pool.addEventListener('pointerdown', (e) => {
+    const b = e.target.closest('.chip');
+    if (!b || b.classList.contains('placed') || e.button > 0) return;
+    drag = { b, x: e.clientX, y: e.clientY, on: false, id: e.pointerId };
+  });
+  window.addEventListener('pointermove', (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    if (!drag.on) {
+      if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 6) return;
+      drag.on = true;
+      const r = drag.b.getBoundingClientRect();
+      drag.dx = drag.x - r.left; drag.dy = drag.y - r.top;
+      drag.ghost = drag.b.cloneNode(true);
+      drag.ghost.className = 'chip dragghost';
+      Object.assign(drag.ghost.style, { width: r.width + 'px', height: r.height + 'px' });
+      document.body.append(drag.ghost);
+      drag.b.classList.add('dragging');
+      if (sel) sel.b.classList.remove('sel');
+      sel = null;
+    }
+    e.preventDefault();
+    drag.ghost.style.transform = `translate(${e.clientX - drag.dx}px, ${e.clientY - drag.dy}px) rotate(-2deg)`;
+    lit(overBucket(e.clientX, e.clientY));
+    /* scroll the page when the finger is near the top or bottom edge */
+    const edge = 70;
+    if (e.clientY > innerHeight - edge) scrollBy(0, 14); else if (e.clientY < edge + 60) scrollBy(0, -14);
+  }, { passive: false });
+  const end = (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const d = drag; drag = null;
+    if (!d.on) return;
+    d.ghost.remove();
+    d.b.classList.remove('dragging');
+    lit(null);
+    const bk = e.type === 'pointerup' ? overBucket(e.clientX, e.clientY) : null;
+    d.b.dataset.nodrag = '1'; setTimeout(() => delete d.b.dataset.nodrag, 0);
+    if (bk) { sel = { c: d.b._c, b: d.b }; bk.onclick(); }
+  };
+  window.addEventListener('pointerup', end);
+  window.addEventListener('pointercancel', end);
 }
 
 /* ---------- WORD ORDER: build the sentence ---------- */
