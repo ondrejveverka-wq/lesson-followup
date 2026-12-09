@@ -142,6 +142,8 @@ var LIB=[
 },
 {
 "id": "etsy-4536067276",
+"dig": "digital/lesson.html?l=past-present-future",
+"digl": "Digital lesson",
 "k": "etsy",
 "t": "ESL Past Present Future Simple Grammar Worksheets | Mixed Tenses Exercises (Printable PDF)",
 "m": "Etsy · PDF",
@@ -237,6 +239,8 @@ var LIB=[
 },
 {
 "id": "etsy-4533427192",
+"dig": "digital/lesson.html?l=giving-feedback",
+"digl": "Digital lesson",
 "k": "etsy",
 "t": "ESL Giving Feedback Lesson B1-B2 | Received Feedback Phrases, Dialogue and Speaking PDF",
 "m": "Etsy · PDF",
@@ -273,6 +277,8 @@ var LIB=[
 },
 {
 "id": "etsy-4533400014",
+"dig": "digital/lesson.html?l=english-games",
+"digl": "Digital lesson",
 "k": "etsy",
 "t": "ESL Speaking Games Bundle | No Prep Conversation Games A2-B2 | Printable PDF Teacher's Guide",
 "m": "Etsy · PDF",
@@ -467,6 +473,8 @@ var LIB=[
 },
 {
 "id": "etsy-4579603270",
+"dig": "digital/lesson.html?l=great-classroom-debate",
+"digl": "Digital lesson",
 "k": "etsy",
 "t": "ESL Debate Lesson B1 B2 | 8 Debate Topics for Adults, Speaking Activity + Vocabulary PDF",
 "m": "Etsy · PDF",
