@@ -222,6 +222,7 @@ window.LESSONS["b1-birthday"] = {
     {
      "type": "discuss",
      "title": "Task A · Surprise party for a friend",
+     "img": "mindmap-a.jpg", "imgBig": true,
      "intro": "Examiner: A friend has a birthday soon, and you want to organise a surprise party. Here are some ideas for the party. Talk together about the different ideas, and say which would be best.",
      "questions": [
       "Restaurant dinner",
@@ -241,6 +242,7 @@ window.LESSONS["b1-birthday"] = {
     {
      "type": "discuss",
      "title": "Task B · Birthday for your little brother",
+     "img": "pictures-b.jpg", "imgBig": true,
      "intro": "Examiner: Your little brother is eight, and his birthday is coming. Here are some ideas for his birthday. Talk together about the different things you could do, and say which would be best. This time you start, and you decide at the end.",
      "questions": [
       "Football match",

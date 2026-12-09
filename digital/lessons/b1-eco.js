@@ -223,6 +223,7 @@ window.LESSONS["b1-eco"] = {
     {
      "type": "discuss",
      "title": "Task A · A school project to help the environment (open)",
+     "img": "mindmap-a.jpg", "imgBig": true,
      "intro": "Examiner: Your class wants to do a project at school to help the environment. Talk together about what project you could do, and decide which one would be best. There are no pictures: the ideas are up to you!",
      "questions": [
       "Your idea 1: ?",
@@ -240,6 +241,7 @@ window.LESSONS["b1-eco"] = {
     {
      "type": "discuss",
      "title": "Task B · An eco-friendly school",
+     "img": "pictures-b.jpg", "imgBig": true,
      "intro": "Examiner: Your school wants to be more eco-friendly. Here are some ideas. Talk together about the different ideas, and say which would be best for your school. This time you start, and you decide at the end.",
      "questions": [
       "Recycling bins",
