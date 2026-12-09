@@ -410,3 +410,6 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .lagain .lmrow{display:flex;gap:8px;align-items:center;margin:6px 0}.lagain .lmrow.ok{color:#2e8b57}.lagain .lmrow.bad{color:#c0392b}
 @media print{.lagain{display:none!important}}
 .lagtask summary{display:block;position:static}.lagtask .meta{position:static;margin:6px 0 8px;display:block}.lagtask .row{margin-top:8px}
+
+.reopen{position:fixed;right:16px;bottom:16px;z-index:8;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.fin{cursor:pointer}.fin .box{cursor:default}

@@ -102,6 +102,7 @@ function steps(items, h, msg, render) {
       return;
     }
     h.progress(n, items.length);
+    [n + 1, n + 2].forEach((k) => { const nx = items[k]; if (nx && nx.img && typeof nx.img === 'string') { const im = new Image(); im.src = picSrc(nx.img); } });
     render(n, {
       last: n === items.length - 1,
       before: res[n],
@@ -524,7 +525,7 @@ function runListen(ex, stage, h) {
     window.addEventListener('afterprint', done);
     window.print();
   };
-  row.append(pbtn);
+  pl.append(pbtn);
   /* after checking: the text and the words */
   const tbtn = el('button', 'btn ghost', '📄 Show the text');
   const tbox = el('div', 'ltext');
@@ -1200,6 +1201,14 @@ function startPlayer() {
       }
       o.append(box);
       document.body.append(o);
+      /* click outside the box (or press Escape) closes it; a small button brings the result back */
+      const reopen = el('button', 'btn ghost reopen', '📊 Show my result');
+      reopen.type = 'button';
+      const closeFin = () => { o.remove(); document.removeEventListener('keydown', onKey); if (!document.querySelector('.reopen')) document.body.append(reopen); };
+      const onKey = (e) => { if (e.key === 'Escape') closeFin(); };
+      o.addEventListener('click', (e) => { if (e.target === o) closeFin(); });
+      document.addEventListener('keydown', onKey);
+      reopen.onclick = () => { reopen.remove(); document.body.append(o); document.addEventListener('keydown', onKey); };
     },
   };
   const started = Date.now();

@@ -1,0 +1,73 @@
+/* Zones (Notion decision, 9 Dec 2026): ONE rule across the site.
+   Header: deep navy everywhere.
+   Practice (exercises): navy base, light-yellow details ("yellow on blue").
+   Follow-up tool + Lesson plans (shop): light-yellow base, navy details ("blue on yellow").
+   No red, no green. Yellow is used for buttons, correct answers and highlights; softer gold for small text and thin lines;
+   dark navy text on yellow, never white on yellow. Digital lessons keep the colours of their own PDF. */
+:root{--nv-900:#0B1A33;--nv-800:#10264A;--nv-700:#1A3560;--nv-600:#274876;--nv-line:#2F4F82;--cream:#F4F1E4;--nv-muted:#A9B7D3;--ly:#FFE98A;--ly-d:#F3D766;--gold:#E3C768;--ly-bg:#FFF6D6;--ly-bg2:#FDEDB8}
+
+/* ---------- header: navy on every page ---------- */
+.topswitch{background:var(--nv-900)!important;border-bottom:1px solid rgba(255,233,138,.18)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.topswitch a{color:var(--cream)!important}
+.topswitch a:hover{background:rgba(255,233,138,.12)!important;box-shadow:none!important}
+.topswitch .ts-tool,.topswitch .ts-lessons,.topswitch .ts-practice{--c:var(--ly);--on:var(--nv-900)}
+.topswitch a[aria-current="page"]{background:var(--ly)!important;color:var(--nv-900)!important;box-shadow:none!important}
+.topswitch a::before{background:var(--gold)!important}
+.lf-theme{background:var(--nv-800)!important;border-color:rgba(255,233,138,.3)!important;color:var(--cream)}
+
+/* ---------- yellow zones: light-yellow base, navy details ---------- */
+body[data-sec="tool"],body[data-sec="lessons"]{
+  --m-bg:var(--ly-bg);--m-bg2:var(--ly-bg2);--m-ink:var(--nv-900);--m-ink2:#1E3358;--m-muted:#4C5B78;
+  --z:var(--nv-800);--z-soft:#FFE58A;--z-ink:var(--nv-800);--z-on:var(--ly);--yellow-soft:#FFE58A;--yellow-ink:var(--nv-800);
+  --accent:var(--nv-800);--accent-d:var(--nv-900);--on-accent:var(--ly)}
+body[data-sec="tool"] .btn.go,body[data-sec="lessons"] .btn.go,body[data-sec="tool"] .mini.want,body[data-sec="lessons"] .mini.want,body[data-sec="lessons"] .mini.go{background:var(--nv-800)!important;color:var(--ly)!important;border-color:var(--nv-800)!important}
+body[data-sec="tool"] a,body[data-sec="lessons"] a{--link:var(--nv-800)}
+
+/* ---------- practice: navy base, light-yellow details ---------- */
+body[data-sec="practice"]:not(.dig),body.dig-index{
+  --m-bg:var(--nv-900);--m-bg2:var(--nv-800);--m-card:var(--nv-800);--m-ink:var(--cream);--m-ink2:#DAD7CA;--m-muted:var(--nv-muted);
+  --m-line:rgba(255,233,138,.16);--m-line2:rgba(255,233,138,.3);
+  --m-shadow:0 1px 2px rgba(0,0,0,.25),0 12px 32px -12px rgba(0,0,0,.5);--m-shadow-lg:0 30px 70px -24px rgba(0,0,0,.6);
+  --z:var(--ly);--z-soft:rgba(255,233,138,.16);--z-ink:var(--ly);--z-on:var(--nv-900);--red:var(--ly);--red-soft:rgba(255,233,138,.16);
+  --bg:var(--nv-900);--band:var(--nv-800);--card:var(--nv-800);--ink:var(--cream);--muted:var(--nv-muted);--line:var(--nv-line);
+  --blue:var(--ly);--blue-d:var(--ly-d);--gold:#E3C768;--shadow:0 10px 26px -14px rgba(0,0,0,.6);--accent:var(--ly);--accent-d:var(--ly-d);--on-accent:var(--nv-900);--hl:var(--ly);
+  background:var(--nv-900)!important;color:var(--cream)!important;color-scheme:dark}
+html.lf-dark body[data-sec="practice"]:not(.dig)>*,html.lf-dark body.dig-index>*{filter:none!important}
+html.lf-dark body[data-sec="practice"]:not(.dig),html.lf-dark body.dig-index,html:has(body[data-sec="practice"]:not(.dig)){background:var(--nv-900)!important}
+body[data-sec="practice"]:not(.dig) .lf-theme,body.dig-index .lf-theme{display:none!important}
+body[data-sec="practice"]:not(.dig) h1,body[data-sec="practice"]:not(.dig) h2,body[data-sec="practice"]:not(.dig) h3,body.dig-index h1,body.dig-index h2,body.dig-index h3,
+body[data-sec="practice"]:not(.dig) .q,body[data-sec="practice"]:not(.dig) .title{color:var(--cream)!important}
+body[data-sec="practice"]:not(.dig) a:not(.btn):not(.ex):not(.pltry){color:var(--ly)}
+/* surfaces */
+body[data-sec="practice"]:not(.dig) :is(.card,.ex,.bucket,.vtable,.lmrow,.workex,.fin .box,.speakans,.askq,.stat,.rulebox,.send,.lbank,.lagtask,.dcard,.plbox,.lq){background:var(--nv-800)!important;color:var(--cream)!important;border-color:var(--nv-line)!important}
+body[data-sec="practice"]:not(.dig) :is(.opt,.tile,.chip,.word,.circ,.lopt,.fsel,.fbtn,.writein,.search,.gapin,.slots.answer,.lmrow select,input,textarea,select){background:var(--nv-700)!important;color:var(--cream)!important;border-color:var(--nv-line)!important}
+body[data-sec="practice"]:not(.dig) :is(.opt,.tile,.chip,.word,.circ,.lopt):hover{border-color:var(--ly)!important}
+body[data-sec="practice"]:not(.dig) :is(.opt,.tile,.chip,.word,.circ,.lopt).sel,body[data-sec="practice"]:not(.dig) .fbtn.on{background:var(--ly)!important;color:var(--nv-900)!important;border-color:var(--ly)!important}
+body[data-sec="practice"]:not(.dig) :is(.opt,.lopt,.tile,.circ).ok,body[data-sec="practice"]:not(.dig) .gapin.ok{background:var(--ly)!important;color:var(--nv-900)!important;border-color:var(--ly)!important}
+body[data-sec="practice"]:not(.dig) :is(.opt,.lopt,.tile,.circ).bad,body[data-sec="practice"]:not(.dig) .gapin.bad{background:#3A2A3F!important;color:#F6B8A8!important;border-color:#F29E8E!important}
+body[data-sec="practice"]:not(.dig) :is(.btn,.btn.go,.mini.go,.mini.want){background:var(--ly)!important;color:var(--nv-900)!important;border:0!important}
+body[data-sec="practice"]:not(.dig) :is(.btn:hover){background:var(--ly-d)!important}
+body[data-sec="practice"]:not(.dig) .btn.ghost,body[data-sec="practice"]:not(.dig) .btn.backbtn{background:transparent!important;color:var(--ly)!important;border:1px solid rgba(255,233,138,.45)!important;box-shadow:none!important}
+body[data-sec="practice"]:not(.dig) .bar{background:var(--nv-700)!important;box-shadow:none}
+body[data-sec="practice"]:not(.dig) .bar i{background:var(--ly)!important}
+body[data-sec="practice"]:not(.dig) :is(.pill,.packtag,.lvl,.badge){background:rgba(255,233,138,.14)!important;color:var(--ly)!important}
+body[data-sec="practice"]:not(.dig) :is(.sub,.meta,.hint,.eyebrow,.stepno,.lex,.lcz,small){color:var(--nv-muted)!important}
+body[data-sec="practice"]:not(.dig) .eyebrow{background:rgba(255,233,138,.1)!important;border-color:rgba(255,233,138,.25)!important;color:var(--gold)!important}
+body[data-sec="practice"]:not(.dig) .workex{background:rgba(255,233,138,.06)!important;border:1px dashed rgba(255,233,138,.3)!important}
+body[data-sec="practice"]:not(.dig) .workans{background:rgba(255,233,138,.18)!important;color:var(--ly)!important}
+body[data-sec="practice"]:not(.dig) :is(.gapin,.writein){border-bottom:2px solid var(--ly)!important}
+body[data-sec="practice"]:not(.dig) img.pic,body[data-sec="practice"]:not(.dig) img.tilepic{background:#fff!important;border-radius:16px}
+body[data-sec="practice"]:not(.dig) .fin{background:rgba(5,12,28,.72)!important}
+body[data-sec="practice"]:not(.dig) .hero::before,body[data-sec="practice"]:not(.dig) .hero::after{opacity:.5}
+/* the digital-lesson list uses the same navy */
+body.dig-index :is(.dcard,.lcard,.card){background:var(--nv-800)!important;color:var(--cream)!important;border-color:var(--nv-line)!important}
+body.dig-index :is(.btn,.lbtn){background:var(--ly)!important;color:var(--nv-900)!important}
+body[data-sec="practice"]:not(.dig) .pllink a{background:transparent!important;color:var(--ly)!important;border:1px solid rgba(255,233,138,.45)!important;box-shadow:none!important}
+body[data-sec="practice"]:not(.dig) .pllink a:hover{background:rgba(255,233,138,.12)!important}
+body[data-sec="practice"]:not(.dig) .ptabs{background:var(--nv-800)!important;border:1px solid var(--nv-line)!important;box-shadow:none!important}
+body[data-sec="practice"]:not(.dig) .ptabs [role=tab]{background:transparent!important;color:var(--cream)!important}
+body[data-sec="practice"]:not(.dig) .ptabs [role=tab][aria-selected="true"]{background:var(--ly)!important;color:var(--nv-900)!important}
+body.dig-index main :is(p,i,b,span):not(.lbtn):not(.eyebrow):not(.back){color:var(--nv-muted)!important}
+body.dig-index main :is(h1,h2,h3){color:var(--cream)!important}
+body.dig-index main .lbtn{color:var(--nv-900)!important}
+body.dig-index main .back{background:transparent!important;border:1px solid rgba(255,233,138,.45)!important}

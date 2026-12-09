@@ -930,6 +930,11 @@
       var id = "b" + (++n);
       if (/^(choose|write|story|sort|whoami|truefalse|match)$/.test(b.type)) nEx++;
       main.append(build(b, id));
+      if (!T && !new URLSearchParams(location.search).get("only") && /^(choose|write|story|sort|whoami|truefalse|match|listen)$/.test(b.type)) {
+        var sd = el("details", "blksend"); sd.append(el("summary", "", "📨 Send this exercise to your teacher"));
+        sd.addEventListener("toggle", function (sdd) { return function () { if (sdd.open && !sdd.querySelector(".sendbox")) sdd.append(sendBox(id)); }; }(sd));
+        main.append(sd);
+      }
       var a = el("a", "", esc(b.title)); a.href = "#" + id; toc.append(a);
     });
   });
