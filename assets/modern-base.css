@@ -15,9 +15,9 @@
   --red:#E4472A;    --red-soft:#FDE8E3;
 }
 /* current zone → --z (accent), --z-soft (tint), --z-ink (accent as text), --z-on (text on accent) */
-body[data-sec="tool"]{--m-bg:#EAF1FD;--m-bg2:#DCE7FA;--blue-soft:#D3E2FB;--z:var(--blue);--z-soft:var(--blue-soft);--z-ink:var(--blue);--z-on:#fff}
+body[data-sec="tool"]{--m-bg:#FFF6D6;--m-bg2:#FDEDB8;--yellow-soft:#FFE58A;--z:var(--yellow);--z-soft:var(--yellow-soft);--z-ink:var(--yellow-ink);--z-on:var(--m-ink)}
 body[data-sec="lessons"]{--m-bg:#FFF6D6;--m-bg2:#FDEDB8;--yellow-soft:#FFE58A;--z:var(--yellow);--z-soft:var(--yellow-soft);--z-ink:var(--yellow-ink);--z-on:var(--m-ink)}
-body[data-sec="practice"]{--m-bg:#FDEDE8;--m-bg2:#FADCD3;--red-soft:#F8CFC3;--z:var(--red);--z-soft:var(--red-soft);--z-ink:#C6361C;--z-on:#fff}
+body[data-sec="practice"]{--m-bg:#EDF3FC;--m-bg2:#D3E2FB;--red:var(--blue);--red-soft:#D3E2FB;--z:var(--blue);--z-soft:var(--blue-soft);--z-ink:#174BB0;--z-on:#fff}
 
 /* ---------- top switch: glass bar, three pills, one dot of colour each ---------- */
 .topswitch{position:sticky;top:0;z-index:40;display:flex!important;justify-content:center;gap:6px;padding:10px 12px;
@@ -27,7 +27,7 @@ body[data-sec="practice"]{--m-bg:#FDEDE8;--m-bg2:#FADCD3;--red-soft:#F8CFC3;--z:
   background:transparent!important;color:var(--m-ink2)!important;box-shadow:none!important;filter:none!important;
   transition:transform .45s var(--m-spring),background .25s,box-shadow .3s,color .2s!important}
 .topswitch a::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--c);transition:transform .45s var(--m-spring)}
-.topswitch .ts-tool{--c:var(--blue);--on:#fff}.topswitch .ts-lessons{--c:var(--yellow);--on:var(--m-ink)}.topswitch .ts-practice{--c:var(--red);--on:#fff}
+.topswitch .ts-tool{--c:#F2A900;--on:var(--m-ink)}.topswitch .ts-lessons{--c:var(--yellow);--on:var(--m-ink)}.topswitch .ts-practice{--c:var(--blue);--on:#fff}
 .topswitch b{font:700 17px/1.1 var(--m-hf)!important;letter-spacing:-.01em!important}
 .topswitch b::after{content:none!important}
 .topswitch span{display:none!important}

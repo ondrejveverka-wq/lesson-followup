@@ -609,7 +609,7 @@ function runSpeak(ex, stage, h) {
 function runWheel(ex, stage, h) {
   const all = ex.items.slice();
   let items = all.slice();
-  const colors = ['#1F3864', '#FFD966', '#2B5EA6', '#C8481A', '#B0512B', '#7A3E6B'];
+  const colors = ['#1F3864', '#FFD966', '#2B5EA6', '#1F5FD6', '#8A6200', '#7A3E6B'];
   const wrap = el('div', 'wheelwrap');
   const cv = el('canvas', 'wheel');
   cv.width = cv.height = 920;
@@ -702,7 +702,7 @@ function runSort(ex, stage, h) {
   };
   ex.categories.forEach((cat, ci) => {
     const b = el('div', 'bucket');
-    b.style.setProperty('--c', ['#B0512B', '#C8481A', '#2B5EA6', '#9A7400'][ci % 4]);
+    b.style.setProperty('--c', ['#8A6200', '#1F5FD6', '#2B5EA6', '#9A7400'][ci % 4]);
     b.append(el('h3', '', cat.name));
     const list = el('div', 'blist');
     b.append(list);
@@ -955,7 +955,7 @@ function startPlayer() {
         let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
         if (asked) thanks();
         more.onclick = () => {
-          try { if (!localStorage.getItem('lf-name')) { const nm = (prompt('Your name? (so your teacher knows who wants Volume 2)') || '').trim(); if (nm) localStorage.setItem('lf-name', nm); } } catch (e) {}
+          try { if (!localStorage.getItem('lf-name')) { const nm = (prompt('Your surname? (so your teacher knows who wants Volume 2)') || '').trim(); if (nm) localStorage.setItem('lf-name', nm); } } catch (e) {}
           more.disabled = true; more.textContent = 'Asking…';
           fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Volume 2 wanted: ${ex.title}`, from_name: 'Lesson Follow-up', name: (() => { try { return localStorage.getItem('lf-name') || 'A student'; } catch (e) { return 'A student'; } })(), message: `A student liked this exercise and wants more.\nStudent: ${(() => { try { return localStorage.getItem('lf-name') || '(no name given)'; } catch (e) { return '(no name given)'; } })()}\nExercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}\nLink: ${location.href.split('#')[0]}\nDate: ${new Date().toLocaleString()}` }) })
@@ -988,7 +988,7 @@ function startPlayer() {
           let saved = ''; try { saved = localStorage.getItem('lf-name') || ''; } catch (e) {}
           const am = el('div', 'send sendme');
           am.append(el('p', 'sendhd', '📨 Send your result to Ondřej'));
-          const an = el('input'); Object.assign(an, { type: 'text', placeholder: 'Your name (optional)', autocomplete: 'name' }); an.value = saved;
+          const an = el('input'); Object.assign(an, { type: 'text', placeholder: 'Your surname (optional)', autocomplete: 'name' }); an.value = saved;
           const ao = el('p', 'senderr', '');
           const ab = el('button', 'btn go', '📨 Send');
           ab.onclick = () => {
@@ -1006,14 +1006,14 @@ function startPlayer() {
         /* one click: straight to Ondřej's inbox (Web3Forms, no login; the key is public by design) */
         const me = el('div', 'send sendme');
         me.append(el('p', 'sendhd', '📨 Send your score to Ondřej'));
-        const mn = el('input'); Object.assign(mn, { type: 'text', placeholder: 'Your name', autocomplete: 'name' });
+        const mn = el('input'); Object.assign(mn, { type: 'text', placeholder: 'Your surname', autocomplete: 'name' });
         try { mn.value = localStorage.getItem('lf-name') || ''; } catch (e) {}
         const mm = el('input'); Object.assign(mm, { type: 'text', placeholder: 'A message (optional)' });
         const mo = el('p', 'senderr', '');
         const mb = el('button', 'btn go', '📨 Send');
         mb.onclick = () => {
           const name = mn.value.trim();
-          if (!name) { mo.textContent = 'Please write your name first.'; mn.focus(); return; }
+          if (!name) { mo.textContent = 'Please write your surname first.'; mn.focus(); return; }
           try { localStorage.setItem('lf-name', name); } catch (e) {}
           const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + (mm.value.trim() ? '\n\nMessage:\n' + mm.value.trim() : '');
           mb.disabled = true; mo.textContent = 'Sending…';
@@ -1028,7 +1028,7 @@ function startPlayer() {
         }
         const send = el('details', 'send');
         send.append(el('summary', '', '✉️ Send it to another teacher'));
-        const nm = el('input'); Object.assign(nm, { type: 'text', placeholder: 'Your name', autocomplete: 'name' });
+        const nm = el('input'); Object.assign(nm, { type: 'text', placeholder: 'Your surname', autocomplete: 'name' });
         const to = el('input'); Object.assign(to, { type: 'email', placeholder: "Your teacher's e-mail", autocomplete: 'email' });
         const err = el('p', 'senderr', '');
         const body = () => [

@@ -107,6 +107,7 @@
     if (!restoring) { scoreEl.parentNode.classList.remove("bump"); void scoreEl.offsetWidth; scoreEl.parentNode.classList.add("bump"); }
     var nav = document.querySelector('.toc a[href="#' + id + '"]'); if (nav) nav.classList.add("done");
     var sec = document.getElementById(id); if (sec && complete !== false) sec.classList.add("checked");
+    if (window.__road) window.__road();
     refreshResult();
   }
   function unreport(id) {
@@ -114,6 +115,7 @@
     var nav = document.querySelector('.toc a[href="#' + id + '"]'); if (nav) nav.classList.remove("done");
     var r = 0, t = 0; Object.keys(tally).forEach(function (k) { r += tally[k].r; t += tally[k].t; });
     scoreEl.innerHTML = "<b>" + r + "</b> / " + t;
+    if (window.__road) window.__road();
     refreshResult();
   }
   function follow(text) { return text ? el("p", "follow", "<span aria-hidden=\"true\">?</span> " + esc(text)) : null; }
@@ -793,7 +795,7 @@
   function who() { try { return localStorage.getItem("lf-name") || "A student"; } catch (e) { return "A student"; } }
   function moreLike(sec, b, id) {
     var mk = "lf-more-" + slug + "-" + id, row = el("div", "morerow"), btn = button("➕ More like this (Volume 2)", "light", function () {
-      try { if (!localStorage.getItem("lf-name")) { var nm = (prompt("Your name? (so your teacher knows who wants Volume 2)") || "").trim(); if (nm) localStorage.setItem("lf-name", nm); } } catch (e) {}
+      try { if (!localStorage.getItem("lf-name")) { var nm = (prompt("Your surname? (so your teacher knows who wants Volume 2)") || "").trim(); if (nm) localStorage.setItem("lf-name", nm); } } catch (e) {}
       btn.disabled = true; btn.innerHTML = "Asking…";
       fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({ access_key: "076182cf-8546-4cfe-be8f-e8f8f6f88a89", subject: "Volume 2 wanted: " + b.title + " (" + L.title + ")", from_name: "Lesson Follow-up", name: who(),
@@ -865,14 +867,13 @@
   var nameInputs = [];
   function nameField(label) {
     var w = el("label", "namef", "<span>" + label + "</span>");
-    var i = el("input"); i.type = "text"; i.autocomplete = "name"; i.maxLength = 60; i.placeholder = "First name and surname"; i.value = S.name || "";
+    var i = el("input"); i.type = "text"; i.autocomplete = "name"; i.maxLength = 60; i.placeholder = "Surname"; i.value = S.name || "";
     i.addEventListener("input", function () { S.name = i.value; save(); nameInputs.forEach(function (o) { if (o !== i) o.value = i.value; }); refreshResult(); });
     nameInputs.push(i); w.append(i); return w;
   }
   if (T) {
     var hi = el("div", "hello");
-    hi.innerHTML = "<p><b>👋 Your teacher" + (T.name ? ", " + esc(T.name) + "," : "") + " sent you this lesson.</b> Write your name, do the exercises, and at the end press <b>Send to my teacher</b>.</p>";
-    hi.append(nameField("Your name"));
+    hi.innerHTML = "<p><b>👋 Your teacher" + (T.name ? ", " + esc(T.name) + "," : "") + " sent you this lesson.</b> Do the exercises, and at the end write your surname and press <b>Send to my teacher</b>.</p>";
     root.append(hi);
   }
 
@@ -929,7 +930,7 @@
   /* ---------- finish: result, send to teacher, saving note ---------- */
   var fin = el("section", "blk finish"); fin.id = "finish";
   fin.append(el("h2", "", T ? "Finished? Send it to your teacher" : "Your result"));
-  if (!T) fin.append(nameField("Your name (optional)"));
+  fin.append(nameField(T ? "Your surname" : "Your surname (optional)"));
   var pre = el("pre", "result");
   fin.append(pre);
   var copyBtn = button("📋 Copy my result", "light", function () {
@@ -963,11 +964,11 @@
   function sendBox(only) {
     var w = el("div", "sendbox");
     w.append(el("h3", "", "📨 Send it to Ondřej"));
-    if (only) w.append(nameField(CLASS ? "Your name (optional)" : "Your name"));
+    if (only) w.append(nameField(CLASS ? "Your surname (optional)" : "Your surname"));
     var msg = el("textarea", "sendmsg"); msg.rows = 2; msg.placeholder = "A message for Ondřej (optional)"; msg.setAttribute("aria-label", "Message");
     var out = el("p", "sendout", "");
     var go = button("📨 Send", "", function () {
-      if (!CLASS && (!S.name || !S.name.trim())) { out.className = "sendout bad"; out.textContent = "Please write your name first."; var n = w.querySelector(".namef input") || document.querySelector(".namef input"); if (n) n.focus(); return; }
+      if (!CLASS && (!S.name || !S.name.trim())) { out.className = "sendout bad"; out.textContent = "Please write your surname first."; var n = w.querySelector(".namef input") || document.querySelector(".namef input"); if (n) n.focus(); return; }
       var txt = resultText(only) + (msg.value.trim() ? "\n\nMessage:\n" + msg.value.trim() : "");
       go.disabled = true; out.className = "sendout"; out.textContent = "Sending…";
       fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
@@ -1039,7 +1040,18 @@
   }
   toc.append(el("p", "tp", "End"));
   var fa = el("a", "", T ? "Send to my teacher" : "Your result"); fa.href = "#finish"; toc.append(fa);
-  layout.append(toc); layout.append(main); root.append(layout);
+  /* the road: one dot for each exercise; the line fills as you finish them (computers only, see lesson.css) */
+  var road = el("aside", "road"); road.setAttribute("aria-hidden", "true");
+  var rtrack = el("div", "rtrack"), rfill = el("div", "rfill"); rtrack.append(rfill); road.append(rtrack);
+  var rdots = [].map.call(toc.querySelectorAll("a"), function (a) { var d = el("span", "rdot"); d.title = a.textContent; road.append(d); return [a, d]; });
+  window.__road = function () {
+    var n = 0, last = -1;
+    rdots.forEach(function (x, i) { var on = x[0].classList.contains("done"); x[1].classList.toggle("on", on); if (on) { n++; last = i; } });
+    var pct = rdots.length > 1 ? Math.max(0, last) / (rdots.length - 1) * 100 : 0;
+    rfill.style.height = (last < 0 ? 0 : pct) + "%";
+    road.title = n + " of " + rdots.length + " steps done";
+  };
+  layout.append(toc); layout.append(main); layout.append(road); root.append(layout); window.__road();
 
   /* print header: name, date, score */
   var ph = el("p", "printhead"); root.insertBefore(ph, layout);

@@ -15,7 +15,7 @@ body[data-sec][data-sec][data-sec]:not(.dig),body.dig-index[data-sec][data-sec]{
   --hf:var(--m-hf); --bf:var(--m-f); --mf:var(--m-f);
   --nav-bg:color-mix(in srgb,var(--m-bg) 85%,transparent); --r:var(--m-r);
   /* practice/style.css names */
-  --navy:var(--m-ink); --gold:var(--z-soft); --orange:var(--red); --orange-d:#C6361C;
+  --navy:var(--m-ink); --gold:var(--z-soft); --orange:var(--red); --orange-d:#174BB0;
   --shadow:var(--m-shadow); --pop:var(--m-spring);
   /* digital index */
   --page:var(--m-bg);
@@ -73,11 +73,11 @@ body[data-sec]:not(.dig) .btn:active,.mini:active,.gbtn:active{transform:scale(.
 .more:hover::after{transform:translateX(4px)}
 /* practice buttons keep their zone colour */
 body[data-sec="practice"]:not(.dig) .btn{background:var(--red);box-shadow:0 10px 24px -12px var(--red)}
-body[data-sec="practice"]:not(.dig) .btn:hover{background:#C6361C}
+body[data-sec="practice"]:not(.dig) .btn:hover{background:#174BB0}
 body[data-sec="practice"]:not(.dig) .btn.ghost{background:var(--m-card)!important}
 body[data-sec="practice"]:not(.dig) .btn.go{background:var(--m-ink)!important;color:#fff!important;box-shadow:0 10px 24px -12px rgba(23,20,31,.5)}
-body[data-sec="tool"] .btn:not(.light){background:var(--blue);box-shadow:0 10px 24px -12px var(--blue)}
-body[data-sec="tool"] .btn:not(.light):hover{background:#174BB0}
+body[data-sec="tool"] .btn:not(.light){background:var(--yellow);color:var(--m-ink);box-shadow:0 10px 24px -12px var(--yellow)}
+body[data-sec="tool"] .btn:not(.light):hover{background:var(--m-ink);color:#fff}
 
 /* small card buttons: neutral outline, the main one filled with the zone colour */
 .mini{border-radius:999px!important;border:1px solid var(--m-line2)!important;background:var(--m-card)!important;color:var(--m-ink)!important;font-family:var(--m-f)!important;font-weight:600}
@@ -156,7 +156,7 @@ body[data-sec="practice"] .wrap h1{font-family:var(--m-hf);font-size:clamp(34px,
 .dsec-h a{color:var(--z-ink)!important}
 .dl-card div{border-top:0!important}
 .dl-card img{height:84px!important}
-.ex .badge,[class*="t-"].badge,.badge.t-lesson{background:var(--red-soft)!important;color:#C6361C!important;box-shadow:none!important}
+.ex .badge,[class*="t-"].badge,.badge.t-lesson{background:var(--red-soft)!important;color:#174BB0!important;box-shadow:none!important}
 .ex.t-lessoncard{border-left:1px solid var(--m-line)!important}
 .fbtn{background:var(--m-card)!important;border:1px solid var(--m-line)!important;font-family:var(--m-f)!important}
 .fbtn.on{background:var(--m-ink)!important;color:#fff!important;border-color:var(--m-ink)!important}
@@ -173,9 +173,9 @@ body[data-sec="practice"] .wrap h1{font-family:var(--m-hf);font-size:clamp(34px,
 .memcard.up{background:var(--red-soft)!important;color:var(--m-ink)!important}
 .bar{background:var(--m-bg2)!important;box-shadow:none!important}
 .bar i{background:var(--red)!important}
-.gapin{color:#C6361C!important;border-bottom-color:var(--red)!important;font-family:var(--m-f)!important}
+.gapin{color:#174BB0!important;border-bottom-color:var(--red)!important;font-family:var(--m-f)!important}
 .stat{background:var(--red-soft)!important;border-radius:18px!important}
-.stat b{color:#C6361C!important;font-family:var(--m-hf)!important}
+.stat b{color:#174BB0!important;font-family:var(--m-hf)!important}
 .packtag{color:var(--m-muted)!important}
 
 /* ---------- scroll reveal (classes added by motion.js) ---------- */

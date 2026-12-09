@@ -177,9 +177,9 @@ section[id]{scroll-margin-top:90px}
 .topswitch span{font-size:clamp(12px,1.5vw,14px);opacity:.8;line-height:1.25}
 .topswitch .ts-tool{background:#2456A0;color:#fff}
 .topswitch .ts-lessons{background:#FFD966;color:#1F3864}
-.topswitch .ts-practice{background:#C8481A;color:#fff}
+.topswitch .ts-practice{background:#1F5FD6;color:#fff}
 @media(max-width:560px){.topswitch span{display:none}.topswitch a{padding:14px 6px}}
-.topswitch a[aria-current="page"]{border-bottom-color:#B0512B}
+.topswitch a[aria-current="page"]{border-bottom-color:#8A6200}
 .topswitch a:not([aria-current="page"]) b::after{content:" \203A"}
 .topswitch a[aria-current="page"] span::before{content:"You are here \00B7\00A0"}
 @media (max-width:520px){.topswitch a{padding:12px 8px}.topswitch span{display:none}}
@@ -336,10 +336,10 @@ body.t-lessons:not(.is-tool){
 :root{--pop:cubic-bezier(.3,1.5,.5,1)}
 .topswitch{border-top:6px solid #2456A0}
 body[data-sec="lessons"] .topswitch{border-top-color:#FFD966}
-body[data-sec="practice"] .topswitch{border-top-color:#C8481A}
+body[data-sec="practice"] .topswitch{border-top-color:#1F5FD6}
 .topswitch a{transition:transform .25s var(--pop),filter .15s}
 .topswitch a:hover{transform:translateY(-2px);filter:brightness(1.08)}
-.topswitch a[aria-current="page"]{border-bottom-color:#B0512B;box-shadow:inset 0 -4px 0 #B0512B}
+.topswitch a[aria-current="page"]{border-bottom-color:#8A6200;box-shadow:inset 0 -4px 0 #8A6200}
 .topswitch a[aria-current="page"] span::before{content:"You are here \00B7\00A0"}
 @media (max-width:640px){.topswitch span{display:none}.topswitch a{padding:12px 4px}.topswitch b{font-size:17px}}
 

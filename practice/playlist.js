@@ -59,6 +59,35 @@
     return top;
   }
 
+  /* Preview pop-up: the title, the task and the first two items, so a teacher can look without leaving the draft */
+  const flat = (x) => String(x == null ? '' : Array.isArray(x) ? x[0] : x);
+  function sample(e) {
+    const out = [];
+    const items = e.items || [];
+    if (e.pairs) e.pairs.slice(0, 2).forEach((p) => out.push(p[0] + '  →  ' + p[1]));
+    else if (e.cards) e.cards.slice(0, 2).forEach((c) => out.push(c[0] + '  →  ' + c[1]));
+    else if (e.prompts) e.prompts.slice(0, 2).forEach((p) => out.push(flat(p)));
+    else if (e.categories) e.categories.slice(0, 2).forEach((c) => out.push(c.name + ': ' + c.items.slice(0, 3).join(', ') + '…'));
+    else if (e.lines) e.lines.slice(0, 2).forEach((l) => out.push(l[0] + ': ' + l[1]));
+    else items.slice(0, 2).forEach((it) => out.push(typeof it === 'string' ? it : flat(it.q || it.text || it.prompt || it.sentence || '')));
+    return out.filter(Boolean);
+  }
+  let dlg;
+  function preview(id) {
+    const e = EX[id]; if (!e) return;
+    if (!dlg) { dlg = h('dialog', 'plprev'); dlg.addEventListener('click', (ev) => { if (ev.target === dlg) dlg.close(); }); document.body.append(dlg); }
+    dlg.innerHTML = '';
+    const x = h('button', 'plx', '✕'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.onclick = () => dlg.close();
+    dlg.append(x, h('p', 'eyebrow', `${e.level || ''} · ${TYPE_NAME[e.type] || e.type}`), h('h2', '', e.title));
+    if (e.description) dlg.append(h('p', 'plhint', e.description));
+    if (e.instructions) dlg.append(h('p', '', e.instructions));
+    const sm = sample(e);
+    if (sm.length) { const ul = h('ul', 'plsample'); sm.forEach((t) => ul.append(h('li', '', t))); dlg.append(ul); }
+    const back = h('button', 'btn go', 'Back to my playlist'); back.type = 'button'; back.onclick = () => dlg.close();
+    dlg.append(back);
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+
   const base = location.href.split('?')[0];
   const params = new URLSearchParams(location.search);
   const listParam = params.get('p');
@@ -80,8 +109,9 @@
         const cb = h('input'); cb.type = 'checkbox'; cb.value = x.id; cb.checked = i < 6;
         const t = h('span', 'pltx');
         t.append(h('b', '', x.e.title), h('small', '', `${x.e.level || ''} · ${TYPE_NAME[x.e.type] || x.e.type} · ${x.e.pack || ''}`));
+        const pv = h('button', 'pltry plpv', '👁 Preview'); pv.type = 'button'; pv.onclick = () => preview(x.id);
         const try_ = h('a', 'pltry', 'Try ↗'); try_.href = 'play.html?e=' + encodeURIComponent(x.id); try_.target = '_blank'; try_.rel = 'noopener';
-        lab.append(cb, t); li.append(lab, try_); ol.append(li);
+        lab.append(cb, t); li.append(lab, pv, try_); ol.append(li);
       });
       res.append(ol);
       const mk = h('button', 'btn go', '🔗 Make the link');

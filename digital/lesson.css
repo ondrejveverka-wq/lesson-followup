@@ -1,5 +1,5 @@
 /* Digital lessons (yellow Lesson plans theme) */
-.dig{--page:#FFF7D1;--soft:#FBF8EC;--soft2:#FFF3C4;--warm:#B0512B;--hf:Georgia,"Times New Roman",serif;--ink2:#33405C;--th:#FFF3C4;--th-ink:#1B2A47;--hero:transparent;--hero-ink:#1B2A47;--ink:#1B2A47;--muted:#5E6577;--line:#E6DDB8;--card:#fff;--accent:#1F3864;--gold:#FFD966;--ok:#2E7D4F;--okbg:#E5F4EA;--bad:#B3261E;--badbg:#FBE6E4;--pop:cubic-bezier(.34,1.56,.64,1)}
+.dig{--page:#FFF7D1;--soft:#FBF8EC;--soft2:#FFF3C4;--warm:#8A6200;--hf:Georgia,"Times New Roman",serif;--ink2:#33405C;--th:#FFF3C4;--th-ink:#1B2A47;--hero:transparent;--hero-ink:#1B2A47;--ink:#1B2A47;--muted:#5E6577;--line:#E6DDB8;--card:#fff;--accent:#1F3864;--gold:#FFD966;--ok:#2E7D4F;--okbg:#E5F4EA;--bad:#B3261E;--badbg:#FBE6E4;--pop:cubic-bezier(.34,1.56,.64,1)}
 .dig{background:var(--page);color:var(--ink)}
 .wrapl{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
 .lhead{animation:rise .5s var(--pop) both}
@@ -119,9 +119,9 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 .zone{display:flex;flex-direction:column;gap:6px}
 .pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
 .pcard{display:flex;flex-direction:column;gap:4px;padding:14px;border:1px solid var(--line);border-radius:12px;background:#FFF7F2;color:var(--ink);transition:transform .2s var(--pop),border-color .2s}
-.pcard:hover{transform:translateY(-4px);border-color:#C8481A;text-decoration:none}
-.pcard span{font:700 11px var(--bf);letter-spacing:.06em;text-transform:uppercase;color:#C8481A}
-.pcard i{font-style:normal;font-weight:600;color:#C8481A;margin-top:auto}
+.pcard:hover{transform:translateY(-4px);border-color:#1F5FD6;text-decoration:none}
+.pcard span{font:700 11px var(--bf);letter-spacing:.06em;text-transform:uppercase;color:#1F5FD6}
+.pcard i{font-style:normal;font-weight:600;color:#1F5FD6;margin-top:auto}
 .video{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .bundle{background:#1F3864;color:#fff;border:0}
@@ -307,7 +307,7 @@ table.dgrid td{border:1px solid var(--line);padding:8px 10px;vertical-align:midd
 table.dgrid td.g-lv{font-weight:700;font-size:13px;width:78px}
 table.dgrid .g-lv-easy{background:#E5F2EA;color:#3E7D5A}
 table.dgrid .g-lv-medium{background:#F8EEDB;color:#A0701A}
-table.dgrid .g-lv-difficult{background:#F7E2DE;color:#B3412C}
+table.dgrid .g-lv-difficult{background:#E7EFFD;color:#174BB0}
 table.dgrid tr.ex td{background:var(--soft2)}
 table.dgrid td.g-cue{font-weight:700}
 table.dgrid td.g-gap input{width:100%;border:1px dashed var(--line);border-radius:6px;padding:5px 7px;font:inherit;background:transparent}
@@ -336,7 +336,7 @@ table.dgrid td.g-mine textarea{width:100%;border:1px solid var(--line);border-ra
 .anskey p{margin:.25em 0}
 .lbtn.again{margin-left:auto}
 .lbtn[aria-pressed="true"]{background:#FFF4D6}
-.lbar .tg.wipe{color:#B3412C}
+.lbar .tg.wipe{color:#174BB0}
 /* 6 Dec 2026: wider on big screens */
 @media (min-width:1500px){.wrapl{max-width:1380px}}
 /* phones: the vocabulary table fits the screen (smaller text, words may wrap) */
@@ -345,3 +345,21 @@ table.dgrid td.g-mine textarea{width:100%;border:1px solid var(--line);border-ra
 .boardbox{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:6px 12px 2px;margin:8px 0 12px}.boardbox>.prose{max-height:42vh;overflow:auto}.boardbox summary{cursor:pointer;font-weight:700;font-size:14px;padding:4px 0}.boardbox .prose h4{margin:10px 0 2px;font-size:14px}
 
 .morerow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 0}
+
+/* print: no hint text inside the empty fields; they print as plain writing lines */
+@media print{input::placeholder,textarea::placeholder{color:transparent!important;opacity:0!important}input[type=text],input:not([type]),textarea{border:0!important;border-bottom:1px solid #555!important;background:transparent!important;box-shadow:none!important;border-radius:0!important}}
+
+/* wider lesson on computers, with a road on the right that fills as you do the exercises */
+.road{display:none}
+@media (min-width:1100px){
+  .wrapl{max-width:1560px;padding-left:14px;padding-right:14px}
+  .llayout{grid-template-columns:210px minmax(0,1fr) 44px;gap:22px}
+  .big .llayout,.only1 .llayout,.present .llayout{grid-template-columns:1fr!important}
+  .road{display:flex;flex-direction:column;justify-content:space-between;align-items:center;position:sticky;top:88px;height:calc(100vh - 120px);max-height:640px;padding:6px 0}
+  .rtrack{position:absolute;top:10px;bottom:10px;left:50%;width:0;border-left:3px dotted var(--line,#d9d2c5);transform:translateX(-50%)}
+  .rfill{position:absolute;top:0;left:-3px;width:3px;background:var(--gold,#FFC629);border-radius:3px;transition:height .6s}
+  .rdot{position:relative;z-index:1;width:12px;height:12px;border-radius:50%;background:var(--card,#fff);border:3px solid var(--line,#d9d2c5);transition:.3s}
+  .rdot.on{background:var(--gold,#FFC629);border-color:var(--gold,#FFC629);transform:scale(1.15)}
+  .big .road,.only1 .road,.present .road{display:none}
+}
+@media print{.road{display:none!important}}

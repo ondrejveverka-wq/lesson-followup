@@ -5,18 +5,18 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Practice | Lesson Follow-up</title>
-<meta name="theme-color" content="#FDEDE8">
+<meta name="theme-color" content="#E7EFFD">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon-practice.svg?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=22">
+<link rel="stylesheet" href="style.css?v=23">
 <style>
 .dsec{margin:14px 0 22px}
 .dsec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}
 .dsec h2{font:700 20px Georgia,"Times New Roman",serif;margin:0}
 .exh{font:700 26px Georgia,"Times New Roman",serif;margin:0 0 12px}
-.dsec h2 span{font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#C8481A;color:#fff;border-radius:999px;padding:3px 8px;vertical-align:middle}
-.dsec-h a{font-weight:600;color:#C8481A;font-size:15px}
+.dsec h2 span{font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#1F5FD6;color:#fff;border-radius:999px;padding:3px 8px;vertical-align:middle}
+.dsec-h a{font-weight:600;color:#1F5FD6;font-size:15px}
 .drow{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;-webkit-overflow-scrolling:touch}
 .dl-card{flex:0 0 200px;scroll-snap-align:start;display:flex;flex-direction:column;background:#fff;border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;border:1px solid rgba(0,0,0,.08);transition:transform .2s}
 .dl-card:hover{transform:translateY(-3px)}
@@ -25,11 +25,17 @@
 .dl-card small{font-weight:700;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
 .dl-card b{display:block;font:700 15px/1.25 Georgia,serif;margin:2px 0 0}
 .dhint{font-size:13px;color:#666;margin:0}
-.t-lesson{background:#C8481A}
-.pllink{margin:-4px 0 14px;display:flex;flex-wrap:wrap;gap:8px}.pllink a{display:inline-block;font-weight:600;color:#C8481A;background:#fff;border-radius:999px;padding:8px 16px;box-shadow:0 2px 0 rgba(0,0,0,.06);text-decoration:none}
-.ex.t-lessoncard{border-left:6px solid var(--c,#C8481A)}
+.t-lesson{background:#1F5FD6}
+.pllink{margin:-4px 0 14px;display:flex;flex-wrap:wrap;gap:8px}.pllink a{display:inline-block;font-weight:600;color:#1F5FD6;background:#fff;border-radius:999px;padding:8px 16px;box-shadow:0 2px 0 rgba(0,0,0,.06);text-decoration:none}
+.ptabs{display:inline-flex;gap:4px;background:#fff;border-radius:999px;padding:4px;margin:0 0 18px;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.ptabs button{font:700 15px Inter,sans-serif;border:0;background:none;border-radius:999px;padding:10px 20px;cursor:pointer;color:#17141F}
+.ptabs button[aria-selected="true"]{background:#1F5FD6;color:#fff}
+#sec-ls .dhint{display:none}
+#sec-ls .drow{flex-wrap:wrap;overflow:visible}
+#sec-ls .dl-card{flex:0 1 220px}
+.ex.t-lessoncard{border-left:6px solid var(--c,#1F5FD6)}
 </style>
-<link rel="stylesheet" href="../assets/modern-base.css?v=6"><link rel="stylesheet" href="../assets/modern.css?v=8"><script src="../assets/theme.js?v=16"></script></head>
+<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><script src="../assets/theme.js?v=16"></script></head>
 <body data-sec="practice">
 <div class="topswitch" role="navigation" aria-label="Choose a section">
 <a class="ts-tool" href="../index.html"><b>Follow-up tool</b><span>Lesson e-mails that write themselves</span></a>
@@ -40,14 +46,20 @@
   <h1>Practice your English, <em>by playing.</em></h1>
   <p class="sub">Pick an exercise or a whole lesson. No login, no sign-up. Works on your phone.</p>
   <p class="pllink"><a href="playlist.html">🎯 Playlist for one goal</a><a href="create.html?kind=activity">✨ Create an activity</a><a href="create.html?kind=lesson">📚 Create a lesson</a></p>
-  <section class="dsec" aria-labelledby="dlh">
+  <div class="ptabs" role="tablist" aria-label="Exercises or whole lessons">
+    <button type="button" role="tab" id="tab-ex" aria-selected="true">Exercises</button>
+    <button type="button" role="tab" id="tab-ls" aria-selected="false">Whole lessons</button>
+  </div>
+  <section class="dsec" id="sec-ls" aria-labelledby="dlh" hidden>
     <div class="dsec-h"><h2 id="dlh">Whole lessons <span>new</span></h2><a href="../digital/index.html">See them all ›</a></div>
     <p class="dhint">Scroll sideways. Or pick “Whole lesson” in the filter below.</p>
     <div class="drow" id="drow"></div>
   </section>
+  <div id="sec-ex">
   <h2 class="exh">Exercises</h2>
   <div class="filters" id="filters"></div>
   <div class="list" id="list"></div>
+  </div>
 </div>
 <script src="exercises.js"></script>
 <script src="exercises-packs.js"></script>
@@ -78,13 +90,17 @@
 <script src="exercises-more.js?v=1"></script>
 <script src="exercises-madeforyou.js?v=1"></script>
 <script src="../digital/activities.js?v=3"></script>
-<script src="app.js?v=29"></script>
+<script src="app.js?v=30"></script>
 <script src="../digital/catalog.js?v=9"></script>
 <script>startIndex();
 (function(){var r=document.getElementById("drow");if(!r)return;function e(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 (window.DIGITAL||[]).forEach(function(x){var a=document.createElement("a");a.className="dl-card";a.href="../digital/lesson.html?l="+encodeURIComponent(x.slug);a.style.setProperty("--c",x.color);
 var src=/^\.\.\//.test(x.cover)?x.cover.replace("../","../"):"../digital/"+x.cover;
 a.innerHTML='<img src="'+e(src)+'" alt="" loading="lazy"><div><small>'+e(x.level)+'</small><b>'+e(x.title)+'</b></div>';r.appendChild(a)})})();</script>
+<script>(function(){var te=document.getElementById("tab-ex"),tl=document.getElementById("tab-ls"),ex=document.getElementById("sec-ex"),ls=document.getElementById("sec-ls");
+function show(w){var l=w==="lessons";ex.hidden=l;ls.hidden=!l;te.setAttribute("aria-selected",!l);tl.setAttribute("aria-selected",l);try{history.replaceState(null,"",l?"#lessons":location.pathname+location.search)}catch(e){}}
+te.onclick=function(){show("exercises")};tl.onclick=function(){show("lessons")};
+if(location.hash==="#lessons")show("lessons");})();</script>
 <script src="../assets/motion.js?v=3"></script>
 </body>
 </html>

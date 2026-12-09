@@ -1,6 +1,6 @@
 :root{
   --bg:#fff7ec;--ink:#1f2a44;--muted:#6b7490;--card:#fff;
-  --coral:#ff6b57;--teal:#C8481A;--sun:#ffc93c;--violet:#7c5cff;
+  --coral:#ff6b57;--teal:#1F5FD6;--sun:#ffc93c;--violet:#7c5cff;
   --ok:#1fb86a;--bad:#ef4444;--r:20px;
   --shadow:0 6px 0 rgba(31,42,68,.12);
 }
@@ -141,15 +141,15 @@ h1{font-size:clamp(28px,5vw,46px);margin:0 0 6px;letter-spacing:-.5px}
 .topswitch a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:18px 14px;text-align:center;color:inherit;text-decoration:none;border-bottom:4px solid transparent}
 .topswitch b{font-size:clamp(18px,3vw,28px);line-height:1.1;font-family:Georgia,"Times New Roman",serif}
 .topswitch span{font-size:clamp(12px,1.5vw,14px);opacity:.85}
-.topswitch .ts-tool{background:#2456A0;color:#fff}.topswitch .ts-lessons{background:#FFD966;color:#1F3864}.topswitch .ts-practice{background:#C8481A;color:#fff}
-.topswitch a[aria-current="page"]{border-bottom-color:#B0512B}
+.topswitch .ts-tool{background:#2456A0;color:#fff}.topswitch .ts-lessons{background:#FFD966;color:#1F3864}.topswitch .ts-practice{background:#1F5FD6;color:#fff}
+.topswitch a[aria-current="page"]{border-bottom-color:#8A6200}
 .topswitch a:not([aria-current="page"]) b::after{content:" \203A"}
 @media(max-width:560px){.topswitch span{display:none}.topswitch a{padding:14px 6px}}
 .credit{margin:36px 0 0;text-align:center;color:var(--muted);font-size:14px}
 
 /* ===== Site theme: matches lessonfollowup.com (cream/yellow, navy, Georgia headings, Inter body) ===== */
 :root{--bg:#FFF7D1;--band:#FFEBA3;--ink:#1B2A47;--muted:#5E6577;--line:#E7DFC2;--navy:#1F3864;--blue:#2B5EA6;--blue-d:#1F4A85;--gold:#FFD966;
-  --coral:#B0512B;--teal:#C8481A;--sun:#FFD966;--violet:#2B5EA6;--ok:#2E8B57;--bad:#C0392B;--r:6px;--shadow:none;--hf:Georgia,"Times New Roman",serif}
+  --coral:#8A6200;--teal:#1F5FD6;--sun:#FFD966;--violet:#2B5EA6;--ok:#2E8B57;--bad:#C0392B;--r:6px;--shadow:none;--hf:Georgia,"Times New Roman",serif}
 body{font-family:Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;background:var(--bg);background-image:none;letter-spacing:-.011em;-webkit-font-smoothing:antialiased}
 h1,.title,.ex h2,.q,.result,.bucket h3,.fin h2{font-family:var(--hf);letter-spacing:-.02em;font-weight:700}
 .eyebrow{font:italic 400 18px/1.3 var(--hf);color:var(--blue);margin:0 0 8px}
@@ -199,8 +199,8 @@ h1,.title,.ex h2,.q,.result,.bucket h3,.fin h2{font-family:var(--hf);letter-spac
 
 /* ===== Practice = orange-red, with the playful feel of the first version ===== */
 @view-transition{navigation:auto}
-:root{--bg:#FBE1D3;--orange:#C8481A;--orange-d:#A83A12;--r:16px;--shadow:0 5px 0 rgba(31,42,68,.13);--pop:cubic-bezier(.3,1.5,.5,1)}
-body{background:linear-gradient(180deg,#F4BBA1 0,#FBE1D3 300px,#FDEEE6 100%) fixed}
+:root{--bg:#E4ECFA;--orange:#1F5FD6;--orange-d:#174BB0;--r:16px;--shadow:0 5px 0 rgba(31,42,68,.13);--pop:cubic-bezier(.3,1.5,.5,1)}
+body{background:linear-gradient(180deg,#F4BBA1 0,#E4ECFA 300px,#FDEEE6 100%) fixed}
 .eyebrow{color:var(--orange);font-weight:600}
 .wrap h1 em{background:linear-gradient(transparent 62%,#FFB38F 62%)}
 .flabel{color:var(--orange-d)}
@@ -306,7 +306,7 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 /* conversation */
 .dlg .dline{display:flex;gap:12px;align-items:flex-start;margin:0 0 14px}
 .dlg .who{flex:0 0 auto;font-weight:900;font-size:15px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#1F3864;color:#fff;margin-top:4px}
-.dlg .who-b{background:#C8481A}
+.dlg .who-b{background:#1F5FD6}
 .dlg .dtext{margin:0;font-size:clamp(17px,2.4vw,22px);font-weight:600;line-height:2}
 .dlg .gapin{font-size:.95em;margin:0 4px}
 .gapin.bad{color:var(--bad);border-color:var(--bad)}
@@ -375,8 +375,8 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .hero-ic{width:.95em;height:.95em;vertical-align:-.12em;margin-right:.3em}
 .iconstrip{display:flex;justify-content:center;gap:clamp(10px,2vw,22px);flex-wrap:wrap;margin:6px 0 16px}.iconstrip img{width:clamp(48px,7vw,76px);height:auto;background:#fff;border-radius:18px;padding:10px;box-shadow:var(--shadow)}
 
-.btn.backbtn{font-weight:700;color:#C8481A;border:2px solid rgba(200,72,26,.35);background:#fff}
-.btn.backbtn:hover{border-color:#C8481A}
+.btn.backbtn{font-weight:700;color:#1F5FD6;border:2px solid rgba(31,95,214,.35);background:#fff}
+.btn.backbtn:hover{border-color:#1F5FD6}
 /* Narrow screens: the title gets its own full row under the buttons, so it is never squeezed into a tall column */
 .top{row-gap:10px}.top .title{order:5;flex:1 1 100%}
 @media (max-width:480px){.top{gap:8px}.top .btn{font-size:14px;padding:8px 11px;min-height:0}.top .presbtn,.top .btn[title="Full screen"]{display:none}}
