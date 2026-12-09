@@ -1507,14 +1507,6 @@ function startIndex() {
         const a = el('a', 'ex' + (ex.type === 'lesson' ? ' t-lessoncard' : ex.type === 'lessonex' ? ' t-lessonex' : ''));
         a.href = ex.href || (/^ai-/.test(slug) ? `play.html?e=${encodeURIComponent(slug)}` : `e/${encodeURIComponent(slug)}.html`);
         if (ex.color) a.style.setProperty('--c', ex.color);
-        /* topic photo on the card (photos.js); whole lessons show their own cover */
-        const ph = ex.type === 'lesson' ? (ex.cover ? { src: ex.cover, alt: '' } : null) : (window.lfPhoto && window.lfPhoto(ex, true));
-        if (ph) {
-          const fig = el('div', 'exph');
-          fig.append(Object.assign(el('img'), { src: ph.src, alt: ph.alt, loading: 'lazy', decoding: 'async', width: 480, height: 240 }));
-          a.append(fig);
-          a.classList.add('hasph');
-        }
         const head = el('div', 'exhead');
         head.append(el('span', `badge t-${ex.type}`, ex.type === 'lessonex' ? 'From a lesson · ' + ex.kind : TYPES[ex.type]));
         if (ex.level) head.append(el('span', 'pill', ex.lvl || ex.level));
