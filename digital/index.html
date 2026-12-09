@@ -3,18 +3,17 @@
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Digital lessons · English Coffee Break</title>
-<meta name="theme-color" content="#FBF8F4">
+<meta name="theme-color" content="#0E1A33">
 <meta name="description" content="Interactive English lessons for adults: drag and drop, clickable gaps, speaking questions. Use them on a projector, a shared screen or one tablet.">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon-practice.svg?v=6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=11"><link rel="stylesheet" href="lesson.css?v=24"><link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><script src="../assets/footer.js?v=3" defer></script></head>
+<link rel="stylesheet" href="../assets/style.css?v=11"><link rel="stylesheet" href="lesson.css?v=24"><link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><script src="../assets/footer.js?v=3" defer></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500;1,700&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/brand-dig.css?v=2"><script src="../assets/mode.js?v=1"></script></head>
 <body data-sec="practice" class="t-practice dig dig-index"><div class="topswitch" role="navigation" aria-label="Choose a section">
-<a class="ts-tool" href="../index.html"><b>Follow-up tool</b><span>Lesson e-mails that write themselves</span></a>
-<a class="ts-lessons" href="../lessons.html"><b>Lesson plans</b><span>Lessons for teachers</span></a><a class="ts-practice" href="../practice/index.html" aria-current="page"><b>Practice</b><span>Interactive exercises for students</span></a></div>
+<a class="ts-practice" href="../practice/index.html" aria-current="page"><b>Practice</b><span>Exercises and digital lessons for students</span></a><a class="ts-lessons" href="../lessons.html"><b>For teachers</b><span>Lesson plans and the follow-up tool</span></a></div>
 <main class="wrapl">
 <header class="lhead"><a class="back" href="../practice/index.html">← Back to Practice</a>
-<p class="eyebrow">Digital lessons</p><h1>Whole lessons, made clickable.</h1>
+<p class="eyebrow">Digital lessons</p><h1>Whole lessons, made <em>clickable</em>.</h1>
 <p class="summary">Each lesson looks like its PDF, but you click, drag, listen and play. Use it on a projector, a shared screen online, or alone on a phone. Your answers and notes stay on your device. Teachers: press <b>Share with students</b> inside a lesson to get a link that sends you their results.</p></header>
 <div id="dlist" class="dlist"></div>
 <p class="soon">More lessons are coming.</p>
@@ -26,7 +25,7 @@
 (function(){var box=document.getElementById("dlist");
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 (window.DIGITAL||[]).forEach(function(x){
-var a=document.createElement("a");a.className="dcard";a.href="lesson.html?l="+encodeURIComponent(x.slug);a.style.borderTop="8px solid "+x.color;
+var a=document.createElement("a");a.className="dcard";a.href="lesson.html?l="+encodeURIComponent(x.slug);a.style.borderTop="6px solid "+x.color;
 a.innerHTML='<img src="'+esc(x.cover)+'" alt="" width="240" height="160" loading="lazy"><div><p class="meta"><span>'+esc(x.level)+'</span><span>'+esc(x.topic)+'</span><span>'+esc(x.minutes)+(/\d$/.test(x.minutes)?' min':'')+'</span></p><h2>'+esc(x.title)+'</h2><p><i>'+esc(x.sub)+'</i></p><p>'+esc(x.summary)+'</p><span class="lbtn" style="background:'+x.color+';border-color:'+x.color+'">Open the lesson ›</span></div>';
 box.appendChild(a)});})();
 </script>

@@ -890,7 +890,7 @@
   if (!T) bar.append(toggle("👩‍🏫 Teacher notes", "teacher", "dl-teacher", false));
   bar.append(toggle("🇨🇿 Czech help", "nocz", "dl-cz", true, true));
   bar.append(toggle("🔍 Big text", "big", "dl-big", false));
-  if (document.documentElement.requestFullscreen) bar.append(button("⛶ Full screen", "tg", function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); }));
+  if (T && document.documentElement.requestFullscreen) bar.append(button("⛶ Full screen", "tg", function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); }));
   bar.append(button("🖨 Print", "tg", function () { window.print(); }));
   if (L.pdfs && L.pdfs.length) {
     var pdfBox = el("span", "pdfbox"), pdfList = el("span", "pdflist"); pdfList.hidden = true;

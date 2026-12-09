@@ -60,6 +60,14 @@ html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) header.nav{backgr
 html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav a:not(.btn){color:#F2E6CA!important}
 html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) :is(section,.band,.hero,main) {background-color:transparent!important}
 html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]){--z-soft:rgba(245,200,66,.16);--z-on:#0E1A33}
-html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch a[aria-current="page"],html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch a[aria-current="page"] *{color:#0E1A33!important}
+html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch > a[aria-current="page"],html.ecb-night body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch > a[aria-current="page"] *{color:#0E1A33!important}
 body:is([data-sec="tool"],[data-sec="lessons"]) .topswitch a[aria-current="page"] *{color:#0E1A33!important}
 body:is([data-sec="tool"],[data-sec="lessons"]) header.nav nav a.pill{background:#F5C842!important;color:#0E1A33!important;border-radius:999px!important;padding:8px 16px!important;font-weight:700!important}
+/* 9 Dec 2026: two doors (Practice / For teachers); teacher pages get a small second row */
+.topswitch{flex-wrap:wrap!important}
+.topswitch .ts-sub{flex:1 0 100%;display:flex;justify-content:center;gap:4px;margin:2px 0 -2px;padding:0}
+html body .topswitch .ts-sub a{font:500 14px/1 'DM Sans',Inter,system-ui,sans-serif!important;padding:6px 12px!important;border-radius:999px;color:#C9BFA8!important;background:transparent!important;box-shadow:none!important;transform:none!important}
+html body .topswitch .ts-sub a::before{display:none!important}
+html body .topswitch .ts-sub a:hover{color:#F2E6CA!important;background:rgba(255,233,138,.1)!important}
+html.lf-x body .topswitch .ts-sub a[aria-current="page"],html body .topswitch .ts-sub a[aria-current="page"][href]{color:#F5C842!important;background:transparent!important;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+@media (max-width:520px){html body .topswitch .ts-sub a{font-size:13px!important;padding:5px 8px!important}}

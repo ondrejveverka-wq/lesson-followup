@@ -1,0 +1,24 @@
+/* Digital lessons list (digital/index.html), 9 Dec 2026: light by default like the rest of the site,
+   navy (zones.css) only in dark mode (html.ecb-night from assets/mode.js). Header bar and footer stay navy. */
+body.dig-index :is(h1,h2,h3){font-family:'Gelasio',Georgia,serif!important}
+body.dig-index .eyebrow{font-family:'Special Elite',ui-monospace,monospace!important;font-weight:400!important}
+body.dig-index .eyebrow::before{display:none!important}
+html.ecb-night body.dig-index .eyebrow{color:#C9A45C!important;background:transparent!important;border:0!important;box-shadow:none!important;padding-left:0!important}
+html.ecb-night body.dig-index h1 em{color:#F5C842;font-style:italic}
+html:not(.ecb-night) body.dig-index{
+  --m-bg:#FBF5E6;--m-card:#FFFFFF;--m-ink:#0E1A33;--m-ink2:#2A3550;--m-muted:#5B5446;--m-line:rgba(14,26,51,.12);--m-line2:rgba(14,26,51,.22);
+  --bg:#FBF5E6;--card:#fff;--ink:#0E1A33;--ink2:#2A3550;--muted:#5B5446;--line:#E2D6BC;--accent:#F5C842;--on-accent:#0E1A33;
+  background:#FBF5E6!important;color:#0E1A33!important;color-scheme:light;font-family:'DM Sans',Inter,system-ui,sans-serif!important}
+html:not(.ecb-night):has(body.dig-index){background:#FBF5E6!important}
+html:not(.ecb-night) body.dig-index main :is(h1,h2,h3){color:#0E1A33!important}
+html:not(.ecb-night) body.dig-index main h1 em{font-style:italic;background:linear-gradient(transparent 62%,#F5C842 62%,#F5C842 92%,transparent 92%);padding:0 .06em}
+html:not(.ecb-night) body.dig-index main :is(p,i,b,span):not(.lbtn):not(.eyebrow):not(.back){color:#5B5446!important}
+html:not(.ecb-night) body.dig-index main .summary b{color:#0E1A33!important}
+html:not(.ecb-night) body.dig-index .eyebrow{color:#8A6A2C!important;background:transparent!important;border:0!important;box-shadow:none!important;padding-left:0!important}
+html:not(.ecb-night) body.dig-index main .back{background:#fff!important;color:#0E1A33!important;border:1px solid #E2D6BC!important}
+html:not(.ecb-night) body.dig-index :is(.dcard,.lcard,.card){background:#fff!important;color:#0E1A33!important;border:1px solid #E2D6BC!important;box-shadow:0 1px 2px rgba(14,26,51,.05),0 12px 28px -18px rgba(14,26,51,.25)!important}
+html:not(.ecb-night) body.dig-index .dcard:hover{border-color:#C9A45C!important}
+html:not(.ecb-night) body.dig-index .dcard .meta span{background:#F4ECDB!important;color:#5B5446!important;border:1px solid #E2D6BC!important}
+html:not(.ecb-night) body.dig-index :is(.btn,.lbtn){background:#F5C842!important;border-color:#F5C842!important;color:#0E1A33!important;box-shadow:0 3px 0 #E2B42F!important}
+html:not(.ecb-night) body.dig-index .soon{color:#5B5446!important}
+html.ecb-night body.dig-index .dcard .meta span{background:#16264A!important;color:#C9BFA8!important;border:1px solid rgba(255,233,138,.18)!important}
