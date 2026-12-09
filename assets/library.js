@@ -98,6 +98,8 @@ var LIB=[
 "https://i.etsystatic.com/66575853/r/il/f17189/8239987466/il_794xN.8239987466_daiu.jpg"
 ],
 "etsy": "https://www.etsy.com/listing/4536252434/esl-speaking-lesson-plan-city-vs",
+"dig": "digital/lesson.html?l=city-vs-countryside",
+"digl": "Digital lesson",
 "u": ""
 },
 {
