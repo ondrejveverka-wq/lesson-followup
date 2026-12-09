@@ -653,6 +653,8 @@ var LIB=[
 },
 {
 "id": "compare-it",
+"dig": "digital/lesson.html?l=compare-it-1",
+"digl": "Digital lessons 1–3",
 "k": "bundle",
 "t": "Compare It! Comparing adjectives",
 "m": "3 lessons · grammar + speaking",
