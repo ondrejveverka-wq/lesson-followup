@@ -104,3 +104,4 @@ body[data-sec="practice"]:not(.dig) .packtag{background:transparent!important;co
 .bh-row #stampslot .stampcard{margin:0}
 @media (max-width:820px){.bh-row{grid-template-columns:1fr}}
 .bh-row #stampslot .stampcard{max-width:none}
+body[data-sec="practice"]:not(.dig) .fin .stat b{color:#F5C842!important}body[data-sec="practice"]:not(.dig) .fin .stat span{color:#C9BFA8!important}
