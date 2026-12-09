@@ -36,7 +36,7 @@
 #sec-ls .dl-card{flex:0 1 220px}
 .ex.t-lessoncard{border-left:6px solid var(--c,#1F5FD6)}
 </style>
-<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=1"><script src="brand.js?v=1"></script></head>
+<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=2"><script src="brand.js?v=2"></script><script src="../assets/footer.js?v=2" defer></script></head>
 <body data-sec="practice">
 <div class="topswitch" role="navigation" aria-label="Choose a section">
 <a class="ts-tool" href="../index.html"><b>Follow-up tool</b><span>Lesson e-mails that write themselves</span></a>
@@ -51,13 +51,21 @@
       <p class="bh-btns"><a class="bh-go" href="#sec-ex">Pick an exercise</a><a class="bh-alt" id="surprise" href="#">☕ Surprise me</a></p>
       <p class="pllink"><a href="playlist.html">🎯 Playlist for one goal</a><a href="create.html?kind=activity">✨ Create an activity</a><a href="create.html?kind=lesson">📚 Create a lesson</a></p>
     </div>
-    <figure class="bh-demo" id="bhdemo" aria-label="A random exercise playing by itself">
-      <div class="bd-top"><span class="bd-lab">Now playing</span><span class="bd-lvl"></span></div>
-      <div class="bd-body"><p class="bd-q"></p><div class="bd-opts"></div><p class="bd-note"></p></div>
-      <div class="bd-foot"><div class="bd-bar"><i></i></div><a class="bd-go" href="#">Play this one ›</a></div>
+    <div class="bh-demowrap">
+    <figure class="bh-demo" id="bhdemo" aria-label="A short demo: a real exercise answering itself">
+      <div class="bd-top"><span class="bd-rec">▶ Demo</span><span class="bd-hint">plays by itself, just watch</span></div>
+      <div class="bd-body"><p class="bd-meta"><span class="bd-lab"></span> <span class="bd-lvl"></span></p><p class="bd-q"></p><div class="bd-opts"></div><p class="bd-note"></p><span class="bd-cur" aria-hidden="true"></span></div>
+      <div class="bd-bar"><i></i></div>
     </figure>
+    <p class="bd-foot"><a class="bd-go" href="#">Try this one yourself ›</a></p>
+    </div>
   </section>
-  <div id="stampslot"></div>
+  <div class="bh-row"><div id="stampslot"></div>
+  <aside class="support">
+      <img src="../assets/support-qr.png" alt="QR code for a 50 CZK payment" width="150" height="150" loading="lazy">
+      <div><h2>Support this website</h2><p>Everything here is free. If it helps you or your class, you can send 50 CZK for a coffee. Scan the code in your banking app. It is completely optional.</p></div>
+    </aside>
+  </div>
   <div class="ptabs" role="tablist" aria-label="Exercises or whole lessons">
     <button type="button" role="tab" id="tab-ex" aria-selected="true">Exercises</button>
     <button type="button" role="tab" id="tab-ls" aria-selected="false">Whole lessons</button>
@@ -72,10 +80,6 @@
   <div class="filters" id="filters"></div>
   <div class="list" id="list"></div>
   </div>
-  <aside class="support">
-    <img src="../assets/support-qr.png" alt="QR code for a 50 CZK payment" width="150" height="150" loading="lazy">
-    <div><h2>Support this website</h2><p>Everything here is free. If it helps you or your class, you can send 50 CZK for a coffee. Scan the code in your banking app. It is completely optional.</p></div>
-  </aside>
 </div>
 <script src="exercises.js"></script>
 <script src="exercises-packs.js"></script>
@@ -108,7 +112,7 @@
 <script src="exercises-more.js?v=1"></script>
 <script src="exercises-madeforyou.js?v=1"></script>
 <script src="../digital/activities.js?v=3"></script>
-<script src="app.js?v=34"></script>
+<script src="app.js?v=35"></script>
 <script src="../digital/catalog.js?v=10"></script>
 <script>startIndex();window.lfIndex&&lfIndex();window.lfIntro&&lfIntro();
 (function(){var r=document.getElementById("drow");if(!r)return;function e(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}

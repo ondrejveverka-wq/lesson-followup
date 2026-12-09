@@ -1044,7 +1044,7 @@ function startPlayer() {
   qrb.title = 'Show a QR code of this exercise, so a class can scan it and play on their phones';
   qrb.onclick = () => window.lfShowQR && window.lfShowQR();
   const czb = window.lfCzButton ? window.lfCzButton() : el('span');
-  top.append(back, title, el('span', 'spacer'), redo, czb, qrb, pres, fs);
+  top.append(back, title, el('span', 'spacer'), redo, czb, qrb, pres);
   const bar = el('div', 'bar');
   const fill = el('i');
   bar.append(fill);

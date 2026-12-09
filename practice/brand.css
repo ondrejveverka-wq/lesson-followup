@@ -81,3 +81,26 @@ body[data-sec="practice"]:not(.dig) .czbtn[aria-pressed="true"]{background:var(-
 @media print{.bintro,.bh-demo,.stampcard,.support{display:none!important}}
 body[data-sec="practice"]:not(.dig) .packtag{background:transparent!important;color:var(--lfgold)!important;font-family:'Special Elite',monospace;font-size:13px;padding:0!important}
 .bd-foot{padding:0 20px 16px}
+/* 9 Dec v2: demo reads as a video, not a form; higher contrast */
+.bh-demo{position:relative;border:1px solid #3A4E7A;background:#13203F}
+.bd-top{background:#0A1328;justify-content:flex-start}
+.bd-rec{font:700 12px/1 'DM Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#E0623F;color:#fff;padding:6px 10px;border-radius:6px}
+.bd-hint{font:15px 'Special Elite',monospace;color:#E9DDBF}
+.bd-meta{margin:0;font-size:14px;color:#E9DDBF;display:flex;gap:10px;align-items:center}
+.bd-meta .bd-lab{font-weight:700;color:#F2E6CA}.bd-meta .bd-lab::before{display:none}
+.bd-meta .bd-lvl{border:1px solid var(--lfgold);border-radius:6px;padding:1px 7px;color:#F5C842}
+.bd-body{position:relative;pointer-events:none;user-select:none}
+.bd-opt{background:transparent;border:1.5px dashed #5A6E99;color:#F2E6CA;font-weight:600;border-radius:10px}
+.bd-opt.hl{border-style:solid;border-color:#F5C842;background:rgba(245,200,66,.12)}
+.bd-opt.ok{border-style:solid}
+.bd-note{color:#E9DDBF}
+.bd-cur{position:absolute;left:0;top:0;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:rgba(245,242,230,.9);box-shadow:0 0 0 6px rgba(245,242,230,.25);opacity:0;transform:translate(60%,80%);transition:transform .9s cubic-bezier(.4,.1,.2,1),opacity .3s}
+.bd-cur.on{opacity:1}
+.bd-cur.tap{animation:bdtap .5s}
+@keyframes bdtap{0%{box-shadow:0 0 0 6px rgba(245,242,230,.25)}50%{box-shadow:0 0 0 18px rgba(245,242,230,0)}100%{box-shadow:0 0 0 6px rgba(245,242,230,.25)}}
+.bh-demowrap .bd-foot{margin:12px 0 0;padding:0;text-align:right;display:block}
+.bh-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start;margin:8px 0 28px}
+.bh-row .support{margin:0}
+.bh-row #stampslot .stampcard{margin:0}
+@media (max-width:820px){.bh-row{grid-template-columns:1fr}}
+.bh-row #stampslot .stampcard{max-width:none}

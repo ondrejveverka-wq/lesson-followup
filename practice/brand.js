@@ -7,6 +7,11 @@
   };
   var mk = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
+  /* Practice is already dark: the site-wide dark-mode filter would invert it to a pale, unreadable page (9 Dec fix). */
+  var H = document.documentElement;
+  H.classList.remove('lf-dark');
+  try { new MutationObserver(function () { if (H.classList.contains('lf-dark')) H.classList.remove('lf-dark'); }).observe(H, { attributes: true, attributeFilter: ['class'] }); } catch (e) {}
+
   /* ---------- Czech help: hidden by default, one switch for everything Czech ---------- */
   var CZ = /[ěščřžýůťďňĚŠČŘŽÝŮŤĎŇ]|🇨🇿|\b(je|jsem|jsou|není|nebo|když|protože|tvrdě|skoro)\b/;
   function czOn() { return S.get('lf-cz', '0') === '1'; }
@@ -38,7 +43,7 @@
     for (var i = 0; i < 8; i++) { var d = mk('span', 'sc-dot' + (i < on ? ' on' : '') + (fresh && i === on - 1 ? ' fresh' : '')); d.setAttribute('aria-hidden', 'true'); row.append(d); }
     c.append(head, row);
     var full = Math.floor(n / 8);
-    c.append(mk('p', 'sc-note', on === 8 ? 'Card full! Your coffee break is complete. Have a real one.' : 'One stamp for every exercise you finish with half or more right.' + (full ? ' Full cards so far: ' + full + '.' : '')));
+    c.append(mk('p', 'sc-note', on === 8 ? 'Card full! Your coffee break is complete. Have a real one.' : 'One stamp for every exercise you finish with half or more right. Your card is saved in this browser, so it is still here when you come back.' + (full ? ' Full cards so far: ' + full + '.' : '')));
     return c;
   }
   window.lfStamp = function (box, great, sc) {
@@ -62,12 +67,12 @@
     var demo = document.getElementById('bhdemo');
     if (!demo || !pool.length) return;
     pool = pool.sort(function () { return Math.random() - 0.5; }).slice(0, 30);
-    var lab = demo.querySelector('.bd-lab'), lvl = demo.querySelector('.bd-lvl'), q = demo.querySelector('.bd-q'), opts = demo.querySelector('.bd-opts'), note = demo.querySelector('.bd-note'), bar = demo.querySelector('.bd-bar i'), go = demo.querySelector('.bd-go');
+    var lab = demo.querySelector('.bd-lab'), lvl = demo.querySelector('.bd-lvl'), q = demo.querySelector('.bd-q'), opts = demo.querySelector('.bd-opts'), note = demo.querySelector('.bd-note'), bar = demo.querySelector('.bd-bar i'), go = document.querySelector('.bd-go');
     var i = 0, ph = 0, cur;
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     function show() {
       cur = pool[i % pool.length];
-      lab.textContent = 'Now playing · ' + (cur.ex.title || 'Multiple choice');
+      lab.textContent = (cur.ex.title || 'Multiple choice');
       lvl.textContent = cur.ex.level || '';
       q.textContent = cur.it.q;
       opts.innerHTML = '';
@@ -77,15 +82,17 @@
     }
     function step() {
       var os = opts.children, a = cur.it.answer;
-      if (ph === 1 && os[a]) os[a].classList.add('hl');
-      if (ph === 2 && os[a]) { os[a].classList.remove('hl'); os[a].classList.add('ok'); }
+      var cur_ = demo.querySelector('.bd-cur');
+      if (ph === 1 && os[a]) { os[a].classList.add('hl'); if (cur_) { cur_.style.transform = 'translate(' + (os[a].offsetLeft + os[a].offsetWidth * 0.7) + 'px,' + (os[a].offsetTop + os[a].offsetHeight * 0.55) + 'px)'; cur_.classList.add('on'); } }
+      if (ph === 2 && os[a]) { os[a].classList.remove('hl'); os[a].classList.add('ok'); if (cur_) { cur_.classList.remove('tap'); void cur_.offsetWidth; cur_.classList.add('tap'); } }
+      if (ph === 4 && cur_) cur_.classList.remove('on');
       if (ph === 3 && cur.it.explain) { note.textContent = cur.it.explain; note.classList.toggle('czh', CZ.test(cur.it.explain)); }
       bar.style.width = ((ph + 1) * 25) + '%';
       ph = (ph + 1) % 5;
       if (ph === 0) { i++; show(); }
     }
     show();
-    if (!reduce) setInterval(step, 1100); else { ph = 2; step(); ph = 3; step(); }
+    if (!reduce) setInterval(step, 1500); else { ph = 2; step(); ph = 3; step(); }
   };
 
   /* opening animation: once per visit to the site */
