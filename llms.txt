@@ -10,7 +10,7 @@ Good to know:
 
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
-- [All 635 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 641 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 42 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Free lesson plans for teachers](https://lessonfollowup.com/lessons.html)
 - [Lesson Follow-up tool for teachers](https://lessonfollowup.com/tool.html)
@@ -157,6 +157,8 @@ Good to know:
 - [Step 2 · Write: What’s happening now?](https://lessonfollowup.com/practice/e/steps-pc-2.html): Write the sentence, Step by step: present continuous (I’m doing). From a cue to a whole sentence.
 - [Step 3 · Conversation: Over Africa](https://lessonfollowup.com/practice/e/steps-pc-3.html): Conversation, Step by step: present continuous (I’m doing). A live camera in space.
 - [Sorry, the train was early!](https://lessonfollowup.com/practice/e/listen-train-a1.html): Listening, Listening: true stories. A train in Japan leaves 20 seconds early. What does the company do?
+- [At the café: what is it? (photos)](https://lessonfollowup.com/practice/e/photo-cafe-menu.html): Multiple choice, Food and drink. Look at the photo and choose the right word from the menu.
+- [Clothes in photos](https://lessonfollowup.com/practice/e/photo-clothes.html): Flip cards, Clothes. Look at the photo, say the word, then flip the card.
 
 ## Exercises A2 (elementary)
 - [At the café](https://lessonfollowup.com/practice/e/at-the-cafe.html): Gap fill. Type the missing word.
@@ -366,6 +368,10 @@ Good to know:
 - [do the dishes, make the bed](https://lessonfollowup.com/practice/e/housework-circle.html): Choose the right form, Housework and chores. The jobs we do at home, and the verbs that go with them.
 - [Who does what at home?](https://lessonfollowup.com/practice/e/housework-wheel.html): Spin the wheel, Housework and chores. Talk about housework: what you love, what you hate.
 - [Small talk: what do you say back?](https://lessonfollowup.com/practice/e/small-talk-match-a2.html): Matching, Small talk: start, keep going, finish. Match each question or comment with a natural answer.
+- [At the airport (photos)](https://lessonfollowup.com/practice/e/photo-airport.html): Matching, Travel situations. Match each photo with the right airport word.
+- [Cooking verbs in photos](https://lessonfollowup.com/practice/e/photo-cooking.html): Matching, Cooking: verbs and recipes. What is the cook doing? Match the photo and the verb.
+- [Places in town (photos)](https://lessonfollowup.com/practice/e/photo-town.html): Multiple choice, In town: places and directions. Where can you do it? Look at the photo and choose.
+- [Describe the photo (speaking)](https://lessonfollowup.com/practice/e/photo-describe-speak.html): Speaking, Speaking prompts. Look at the photo and talk about it for one minute.
 
 ## Exercises B1 (intermediate)
 - [Phrasal verbs](https://lessonfollowup.com/practice/e/phrasal-verbs.html): Matching. Match each phrasal verb with its meaning.
