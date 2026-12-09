@@ -1005,7 +1005,7 @@ function confetti() {
 
 /* ---------- player page ---------- */
 function startPlayer() {
-  const slug = new URLSearchParams(location.search).get('e');
+  const slug = new URLSearchParams(location.search).get('e') || window.EX_SLUG; /* EX_SLUG: the exercise's own page practice/e/<slug>.html (tools/seo/build.js) */
   if (/^ai-[a-z0-9]+$/.test(slug || '') && window.EXERCISES && !window.EXERCISES[slug]) {
     try { const d = JSON.parse(localStorage.getItem('lf-' + slug) || 'null'); if (d && RUNNERS[d.type]) window.EXERCISES[slug] = d; } catch (e) {}
   }
@@ -1094,7 +1094,7 @@ function startPlayer() {
       const same = pool.filter((k) => window.EXERCISES[k].level === ex.level);
       const nextId = (same.length ? same : pool)[Math.floor(Math.random() * (same.length ? same : pool).length)];
       const nextB = el('a', 'btn go finnext', 'Next exercise →');
-      nextB.href = 'play.html?e=' + encodeURIComponent(nextId);
+      nextB.href = 'e/' + encodeURIComponent(nextId) + '.html';
       const row2 = el('div', 'row finlinks');
       row.append(nextB);
       row2.append(again, all);
@@ -1103,7 +1103,7 @@ function startPlayer() {
         const mk = 'lf-more-' + slug;
         const v2 = slug + '-2';
         if (window.EXERCISES[v2] && !/-2$/.test(slug)) {
-          const go = el('a', 'btn go', '➕ More like this: Volume 2 →'); go.href = 'play.html?e=' + encodeURIComponent(v2); nextB.remove(); row.append(go);
+          const go = el('a', 'btn go', '➕ More like this: Volume 2 →'); go.href = 'e/' + encodeURIComponent(v2) + '.html'; nextB.remove(); row.append(go);
         }
         const more = el('button', 'btn ghost', '➕ More like this (Volume 2)');
         if ((window.EXERCISES[v2] && !/-2$/.test(slug)) || ex.ai) more.hidden = true;
@@ -1405,7 +1405,7 @@ function startIndex() {
     if (near) list.append(el('p', 'sub near', 'Nothing has all of those words. These come closest:'));
     shown.slice(0, limit).forEach(([slug, ex]) => {
         const a = el('a', 'ex' + (ex.type === 'lesson' ? ' t-lessoncard' : ex.type === 'lessonex' ? ' t-lessonex' : ''));
-        a.href = ex.href || `play.html?e=${encodeURIComponent(slug)}`;
+        a.href = ex.href || (/^ai-/.test(slug) ? `play.html?e=${encodeURIComponent(slug)}` : `e/${encodeURIComponent(slug)}.html`);
         if (ex.color) a.style.setProperty('--c', ex.color);
         const head = el('div', 'exhead');
         head.append(el('span', `badge t-${ex.type}`, ex.type === 'lessonex' ? 'From a lesson · ' + ex.kind : TYPES[ex.type]));

@@ -8,7 +8,7 @@
   /* Homework link from a follow-up e-mail (?s=<class code>, 7 Dec 2026): the student still decides to send; the name is optional and the code goes with the answers. */
   var CLASS = (new URLSearchParams(location.search).get("s") || "").trim(); if (!/^[a-z0-9]{6}$/.test(CLASS)) CLASS = "";
   var params = new URLSearchParams(location.search);
-  var slug = params.get("l") || "";
+  var slug = params.get("l") || window.DL_SLUG || ""; /* DL_SLUG: the lesson's own page digital/l/<slug>.html (tools/seo/build.js) */
   if (!/^[a-z0-9-]+$/.test(slug)) { location.replace("index.html"); return; }
   window.LESSONS = window.LESSONS || {};
   if (window.LESSONS[slug]) start();

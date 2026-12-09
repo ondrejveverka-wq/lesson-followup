@@ -5,6 +5,9 @@
 <title>Digital lessons · English Coffee Break</title>
 <meta name="theme-color" content="#0E1A33">
 <meta name="description" content="Interactive English lessons for adults: drag and drop, clickable gaps, speaking questions. Use them on a projector, a shared screen or one tablet.">
+<link rel="canonical" href="https://lessonfollowup.com/digital/index.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="English Coffee Break"><meta property="og:title" content="Free digital English lessons for adults · English Coffee Break"><meta property="og:description" content="Interactive English lessons for adults: drag and drop, clickable gaps, speaking questions. Use them on a projector, a shared screen or one tablet."><meta property="og:url" content="https://lessonfollowup.com/digital/index.html"><meta property="og:image" content="https://lessonfollowup.com/assets/og-practice.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://lessonfollowup.com/#site", "name": "English Coffee Break", "alternateName": "Lesson Follow-up", "url": "https://lessonfollowup.com/", "inLanguage": "en", "description": "Free interactive English exercises and digital lessons for adult learners, A1 to C1. No login.", "publisher": {"@id": "https://lessonfollowup.com/#org"}}, {"@type": "Organization", "@id": "https://lessonfollowup.com/#org", "name": "English Coffee Break", "url": "https://lessonfollowup.com/", "logo": "https://lessonfollowup.com/assets/favicon-practice.svg", "founder": {"@id": "https://lessonfollowup.com/#ondrej"}, "email": "onrejveverka@gmail.com"}, {"@type": "Person", "@id": "https://lessonfollowup.com/#ondrej", "name": "Ondřej Veverka", "jobTitle": "English teacher", "url": "https://lessonfollowup.com/lessons.html"}, {"@type": "CollectionPage", "name": "Digital lessons", "url": "https://lessonfollowup.com/digital/index.html", "isPartOf": {"@id": "https://lessonfollowup.com/#site"}, "isAccessibleForFree": true}]}</script>
 <link rel="icon" type="image/svg+xml" href="../assets/favicon-practice.svg?v=6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -25,7 +28,7 @@
 (function(){var box=document.getElementById("dlist");
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 (window.DIGITAL||[]).forEach(function(x){
-var a=document.createElement("a");a.className="dcard";a.href="lesson.html?l="+encodeURIComponent(x.slug);a.style.borderTop="6px solid "+x.color;
+var a=document.createElement("a");a.className="dcard";a.href="l/"+encodeURIComponent(x.slug)+".html";a.style.borderTop="6px solid "+x.color;
 a.innerHTML='<img src="'+esc(x.cover)+'" alt="" width="240" height="160" loading="lazy"><div><p class="meta"><span>'+esc(x.level)+'</span><span>'+esc(x.topic)+'</span><span>'+esc(x.minutes)+(/\d$/.test(x.minutes)?' min':'')+'</span></p><h2>'+esc(x.title)+'</h2><p><i>'+esc(x.sub)+'</i></p><p>'+esc(x.summary)+'</p><span class="lbtn" style="background:'+x.color+';border-color:'+x.color+'">Open the lesson ›</span></div>';
 box.appendChild(a)});})();
 </script>

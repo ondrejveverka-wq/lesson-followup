@@ -9,6 +9,8 @@
 <meta name="theme-color" content="#E7EFFD">
 <meta property="og:type" content="website"><meta property="og:site_name" content="English Coffee Break"><meta property="og:title" content="Practise English with your coffee · English Coffee Break"><meta property="og:description" content="Free interactive English exercises and whole digital lessons for adults, A1 to C1. No login. Made by a teacher from his own lessons."><meta property="og:url" content="https://lessonfollowup.com/practice/index.html"><meta property="og:image" content="https://lessonfollowup.com/assets/og-practice.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="English Coffee Break: Practise English with your coffee"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://lessonfollowup.com/assets/og-practice.png">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon-practice.svg?v=6">
+<link rel="canonical" href="https://lessonfollowup.com/practice/index.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://lessonfollowup.com/#site", "name": "English Coffee Break", "alternateName": "Lesson Follow-up", "url": "https://lessonfollowup.com/", "inLanguage": "en", "description": "Free interactive English exercises and digital lessons for adult learners, A1 to C1. No login.", "publisher": {"@id": "https://lessonfollowup.com/#org"}}, {"@type": "Organization", "@id": "https://lessonfollowup.com/#org", "name": "English Coffee Break", "url": "https://lessonfollowup.com/", "logo": "https://lessonfollowup.com/assets/favicon-practice.svg", "founder": {"@id": "https://lessonfollowup.com/#ondrej"}, "email": "onrejveverka@gmail.com"}, {"@type": "Person", "@id": "https://lessonfollowup.com/#ondrej", "name": "Ondřej Veverka", "jobTitle": "English teacher", "url": "https://lessonfollowup.com/lessons.html"}, {"@type": "CollectionPage", "name": "Practise English with your coffee", "url": "https://lessonfollowup.com/practice/index.html", "isPartOf": {"@id": "https://lessonfollowup.com/#site"}, "about": "English as a foreign language", "audience": {"@type": "EducationalAudience", "audienceType": "Adult learners of English"}, "isAccessibleForFree": true, "hasPart": [{"@type": "CollectionPage", "name": "All exercises", "url": "https://lessonfollowup.com/practice/all.html"}, {"@type": "CollectionPage", "name": "Digital lessons", "url": "https://lessonfollowup.com/digital/index.html"}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=29">
@@ -39,6 +41,7 @@
 </style>
 <link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=10"><script src="brand.js?v=3"></script><script src="../assets/footer.js?v=5" defer></script></head>
 <body data-sec="practice">
+<noscript><p>Free interactive English exercises for adult learners, A1 to C1. See <a href="all.html">the full list of exercises by level and topic</a> and <a href="../digital/index.html">the digital lessons</a>.</p></noscript>
 <div class="topswitch" role="navigation" aria-label="Choose a section">
 <a class="ts-practice" href="index.html" aria-current="page"><b>Practice</b><span>Exercises and digital lessons for students</span></a><a class="ts-lessons" href="../lessons.html"><b>For teachers</b><span>Lesson plans and the follow-up tool</span></a></div>
 <div class="wrap">
@@ -133,7 +136,7 @@ b.onclick=function(){lv=v;bs.querySelectorAll(".fbtn").forEach(function(y){y.cla
 inp.oninput=function(){q=fold(inp.value.trim());draw()};
 function draw(){r.innerHTML="";var ws=q.split(/\s+/).filter(Boolean);
 var sh=all.filter(function(o){return(lv==="all"||o.lv.indexOf(lv)>=0)&&ws.every(function(w){return o.hay.indexOf(w)>=0})});
-sh.forEach(function(o){var x=o.x,a=document.createElement("a");a.className="dl-card";a.href="../digital/lesson.html?l="+encodeURIComponent(x.slug);a.style.setProperty("--c",x.color);
+sh.forEach(function(o){var x=o.x,a=document.createElement("a");a.className="dl-card";a.href="../digital/l/"+encodeURIComponent(x.slug)+".html";a.style.setProperty("--c",x.color);
 var src=/^\.\.\//.test(x.cover)?x.cover:"../digital/"+x.cover;
 a.innerHTML='<img src="'+e(src)+'" alt="" loading="lazy"><div><small>'+e(x.level)+' · '+e(x.minutes)+(/\d$/.test(x.minutes)?' min':'')+'</small><b>'+e(x.title)+'</b><i>'+e(x.sub)+'</i></div>';r.appendChild(a)});
 cnt.textContent=sh.length+(sh.length===1?" lesson":" lessons");

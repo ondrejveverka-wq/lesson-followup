@@ -70,7 +70,7 @@
     if (cardSlot) cardSlot.append(card(stamps(), false));
     var ids = Object.keys(window.EXERCISES || {}).filter(function (k) { return !/^ai-/.test(k); });
     var sur = document.getElementById('surprise');
-    if (sur) sur.onclick = function (e) { e.preventDefault(); location.href = 'play.html?e=' + encodeURIComponent(ids[(Math.random() * ids.length) | 0]); };
+    if (sur) sur.onclick = function (e) { e.preventDefault(); location.href = 'e/' + encodeURIComponent(ids[(Math.random() * ids.length) | 0]) + '.html'; };
     /* demo: real multiple-choice questions from the site, answered by themselves */
     var pool = [];
     ids.forEach(function (k) { var x = window.EXERCISES[k]; if (x.type !== 'quiz' || !x.items) return;
@@ -89,7 +89,7 @@
       opts.innerHTML = '';
       cur.it.options.forEach(function (o) { opts.append(mk('span', 'bd-opt', o)); });
       note.textContent = ''; note.classList.remove('czh');
-      go.href = 'play.html?e=' + encodeURIComponent(cur.slug);
+      go.href = 'e/' + encodeURIComponent(cur.slug) + '.html';
     }
     function step() {
       var os = opts.children, a = cur.it.answer;
