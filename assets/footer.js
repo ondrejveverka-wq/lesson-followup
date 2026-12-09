@@ -36,7 +36,7 @@
     'html.lf-dark body footer.lff{filter:none!important}' +
     '@media print{' + F + '{display:none!important}}';
   /* private visit counts, cookie-free (assets/stats.js, 9 Dec 2026) */
-  if (!window.lfStat) { var gs = document.createElement('script'); gs.src = R + 'assets/stats.js?v=1'; gs.async = true; document.head.append(gs); }
+  if (!window.lfStat) { var gs = document.createElement('script'); gs.src = R + 'assets/stats.js?v=2'; gs.async = true; document.head.append(gs); }
   function put() {
     if (document.querySelector('.lff')) return;
     var st = document.createElement('style'); st.textContent = css; document.head.append(st);

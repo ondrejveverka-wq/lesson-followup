@@ -32,7 +32,7 @@
   };
   var s = document.createElement('script');
   s.async = true;
-  s.src = 'https://gc.zgo.at/count.js';
+  s.src = '/assets/gc-count.js?v=1'; /* GoatCounter's count.js (ISC licence), kept on this site: ad blockers often block gc.zgo.at */
   s.setAttribute('data-goatcounter', 'https://' + CODE + '.goatcounter.com/count');
   s.onload = function () { queue.splice(0).forEach(function (x) { send(x[0], x[1]); }); };
   document.head.append(s);
