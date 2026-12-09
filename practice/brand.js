@@ -62,6 +62,70 @@
     var n = stamps();
     if (ok) { n += 1; S.set('lf-stamps', String(n)); }
     box.append(card(n, ok));
+    if (ok && n % 8 === 0) setTimeout(function () { window.lfCelebrate(n / 8); }, 700);
+  };
+
+  /* ---------- full card: big celebration + share it (9 Dec, Ondrej's idea) ---------- */
+  var SITE = 'https://lessonfollowup.com/practice/';
+  window.lfCelebrate = function (cards, visitor) {
+    var old = document.querySelector('.cheers'); if (old) old.remove();
+    var ov = mk('div', 'cheers'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', '8 coffees!');
+    var rain = mk('div', 'ch-rain'); rain.setAttribute('aria-hidden', 'true');
+    var bits = ['☕', '☕', '☕', '🥐', '✨', '⭐', '🍪'];
+    for (var i = 0; i < 46; i++) {
+      var d = mk('span', 'ch-drop', bits[i % bits.length]);
+      d.style.left = (Math.random() * 100) + '%';
+      d.style.animationDelay = (Math.random() * 2.2) + 's';
+      d.style.animationDuration = (2.6 + Math.random() * 2.4) + 's';
+      d.style.fontSize = (18 + Math.random() * 26) + 'px';
+      d.style.setProperty('--r', ((Math.random() * 720) - 360) + 'deg');
+      rain.append(d);
+    }
+    var bx = mk('div', 'ch-box');
+    var x = mk('button', 'ch-x', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Close');
+    var cup = mk('div', 'ch-cup'); cup.setAttribute('aria-hidden', 'true');
+    cup.innerHTML = '<div class="ch-steam"><i></i><i></i><i></i></div><div class="ch-mug"><div class="ch-fill"></div></div><div class="ch-handle"></div>';
+    var dots = mk('div', 'ch-dots'); dots.setAttribute('aria-hidden', 'true');
+    for (var j = 0; j < 8; j++) { var o = mk('span', 'ch-dot'); o.style.animationDelay = (0.25 + j * 0.12) + 's'; dots.append(o); }
+    var link = SITE + 'cheers.html' + (cards > 1 ? '?n=' + cards : '');
+    bx.append(x, cup, dots);
+    if (visitor) {
+      bx.append(mk('h2', '', 'Someone just drank 8 coffees!'),
+        mk('p', 'ch-sub', 'They finished a whole coffee card of English exercises on English Coffee Break. One coffee for every exercise done. Your turn?'));
+      var go = mk('a', 'btn go ch-go', 'Start my own card'); go.href = 'index.html';
+      bx.append(go);
+    } else {
+      bx.append(mk('h2', '', 'You finished 8 coffees!'),
+        mk('p', 'ch-sub', (cards > 1 ? 'That is coffee card number ' + cards + '. ' : '') + 'Eight exercises done. Your coffee break is complete. Have a real one, then tell someone.'));
+      var msg = 'Hey, I finished 8 coffees of English on English Coffee Break ☕☕☕☕☕☕☕☕ Let\'s go! ' + link;
+      var sh = mk('div', 'ch-share');
+      if (navigator.share) { var ns = mk('button', 'btn go', 'Send it'); ns.type = 'button'; ns.onclick = function () { navigator.share({ title: '8 coffees!', text: 'Hey, I finished 8 coffees of English. Let\'s go!', url: link }).catch(function () {}); }; sh.append(ns); }
+      var wa = mk('a', 'btn ' + (navigator.share ? 'ghost' : 'go'), 'WhatsApp'); wa.href = 'https://wa.me/?text=' + encodeURIComponent(msg); wa.target = '_blank'; wa.rel = 'noopener';
+      var em = mk('button', 'btn ghost', 'E-mail'); em.type = 'button';
+      var cp = mk('button', 'btn ghost', 'Copy link'); cp.type = 'button';
+      cp.onclick = function () { var done = function () { cp.textContent = '✓ Copied'; }; if (navigator.clipboard) navigator.clipboard.writeText(link).then(done, function () { prompt('Copy this link:', link); }); else prompt('Copy this link:', link); };
+      sh.append(wa, em, cp);
+      var ed = mk('div', 'ch-mail'); ed.hidden = true;
+      var to = mk('input'); to.type = 'email'; to.placeholder = 'Their e-mail (optional)'; to.setAttribute('aria-label', 'Their e-mail');
+      var tx = mk('textarea'); tx.rows = 4; tx.value = 'Hey,\n\nI just finished 8 coffees of English on English Coffee Break ☕ (8 exercises, one coffee each). Let\'s go, try it too:\n' + link + '\n';
+      var sd = mk('a', 'btn go', 'Open in my e-mail →');
+      var upd = function () { sd.href = 'mailto:' + encodeURIComponent(to.value.trim()).replace(/%40/g, '@') + '?subject=' + encodeURIComponent('I finished 8 coffees! ☕') + '&body=' + encodeURIComponent(tx.value); };
+      to.oninput = upd; tx.oninput = upd; upd();
+      ed.append(to, tx, sd);
+      em.onclick = function () { ed.hidden = !ed.hidden; if (!ed.hidden) tx.focus(); };
+      var next = mk('button', 'ch-next', 'Start a fresh card →'); next.type = 'button';
+      next.onclick = function () { close(); };
+      bx.append(sh, ed, next);
+    }
+    ov.append(rain, bx);
+    function close() { ov.classList.add('out'); setTimeout(function () { ov.remove(); }, 300); document.removeEventListener('keydown', key); }
+    function key(e) { if (e.key === 'Escape') close(); }
+    x.onclick = close;
+    ov.addEventListener('click', function (e) { if (e.target === ov) close(); });
+    document.addEventListener('keydown', key);
+    document.body.append(ov);
+    try { if (navigator.vibrate) navigator.vibrate([60, 40, 60]); } catch (e) {}
+    setTimeout(function () { x.focus({ preventScroll: true }); }, 50);
   };
 
   /* ---------- index page: intro, demo, surprise, card ---------- */

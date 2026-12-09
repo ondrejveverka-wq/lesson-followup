@@ -275,3 +275,39 @@ body[data-sec="practice"] .face{flex-direction:column}
 body[data-sec="practice"] .face.back{background:#0E1A33!important;color:#FBF5E6!important}
 html.ecb-night body[data-sec="practice"] .face.back{background:#F5C842!important;color:#0E1A33!important}
 @media (max-width:600px){body[data-sec="practice"] .flipwrap + .fliptip ~ .nav{flex-wrap:wrap;gap:8px}body[data-sec="practice"] .flipwrap ~ .nav .stepno{order:-1;flex-basis:100%;text-align:center}}
+/* 9 Dec: 8 coffees celebration */
+.cheers{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:16px;background:rgba(14,26,51,.72);backdrop-filter:blur(3px);animation:chIn .3s ease-out;overflow:hidden}
+.cheers.out{opacity:0;transition:opacity .3s}
+@keyframes chIn{from{opacity:0}}
+.ch-rain{position:absolute;inset:0;pointer-events:none}
+.ch-drop{position:absolute;top:-60px;animation:chFall linear infinite;will-change:transform}
+@keyframes chFall{to{transform:translateY(calc(100vh + 120px)) rotate(var(--r))}}
+.ch-box{position:relative;width:min(460px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#FBF5E6;color:#0E1A33;border-radius:26px;padding:26px 24px 20px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.45);border:3px solid #F5C842;animation:chPop .6s cubic-bezier(.2,1.4,.4,1)}
+html.ecb-night .ch-box{background:#16264A;color:#F2E6CA}
+@keyframes chPop{from{transform:scale(.6) translateY(40px);opacity:0}}
+.ch-x{position:absolute;top:10px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(14,26,51,.08);color:inherit;font-size:22px;cursor:pointer}
+html.ecb-night .ch-x{background:rgba(242,230,202,.12)}
+.ch-cup{position:relative;width:110px;height:112px;margin:4px auto 6px}
+.ch-mug{position:absolute;left:12px;bottom:0;width:78px;height:72px;border:5px solid #0E1A33;border-top:0;border-radius:0 0 26px 26px;overflow:hidden;background:#fff}
+html.ecb-night .ch-mug{border-color:#F2E6CA;background:#0E1A33}
+.ch-fill{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(#C9A45C 0 14%,#6B3F1D 14%);animation:chFill 1.4s .3s ease-out forwards}
+@keyframes chFill{to{height:86%}}
+.ch-handle{position:absolute;left:88px;bottom:22px;width:22px;height:30px;border:5px solid #0E1A33;border-left:0;border-radius:0 16px 16px 0}
+html.ecb-night .ch-handle{border-color:#F2E6CA}
+.ch-steam{position:absolute;left:24px;top:0;width:56px;height:36px;display:flex;justify-content:space-around}
+.ch-steam i{width:6px;height:30px;border-radius:6px;background:#C9A45C;opacity:0;animation:chSteam 2s 1.5s ease-in-out infinite}
+.ch-steam i:nth-child(2){animation-delay:1.8s}.ch-steam i:nth-child(3){animation-delay:2.1s}
+@keyframes chSteam{0%{opacity:0;transform:translateY(12px) scaleY(.6)}40%{opacity:.8}100%{opacity:0;transform:translateY(-14px) scaleY(1.1)}}
+.ch-dots{display:flex;gap:6px;justify-content:center;margin:4px 0 10px}
+.ch-dot{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#8A5A2B,#5A3518);border:2px solid #C9A45C;transform:scale(0);animation:chDot .4s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes chDot{to{transform:scale(1)}}
+.ch-box h2{font-family:Gelasio,Georgia,serif;font-size:clamp(26px,6vw,34px);margin:4px 0 6px;line-height:1.1}
+.ch-sub{margin:0 0 16px;opacity:.85;line-height:1.45}
+.ch-share{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.ch-box .btn{margin:0}
+.ch-mail{display:grid;gap:8px;margin:12px 0 0;text-align:left}
+.ch-mail input,.ch-mail textarea{font:inherit;font-size:15px;padding:10px 12px;border-radius:12px;border:2px solid rgba(14,26,51,.15);background:#fff;color:#0E1A33;width:100%;box-sizing:border-box}
+.ch-next{margin:14px auto 0;display:block;background:none;border:0;color:inherit;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;opacity:.8}
+.ch-go{display:inline-block}
+@media (prefers-reduced-motion:reduce){.ch-drop{display:none}.ch-box,.ch-fill,.ch-dot{animation-duration:.01s}}
+.ch-box a.btn{text-decoration:none}
