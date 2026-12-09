@@ -174,3 +174,4 @@ html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .pend-btns .bh-alt{colo
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) #sec-ls .dsec-h a{color:#8A6A2C}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) #sec-ls .dl-card{background:#fff;border:1px solid #E2D6BC}
 html.ecb-night body[data-sec="practice"]:not(.dig) #sec-ls .dl-card{background:var(--nv-800);border:1px solid var(--nv-line);color:var(--cream)}
+html:has(body[data-sec="practice"]){scroll-padding-top:84px}#browse,#sec-ex,#sec-ls{scroll-margin-top:84px}
