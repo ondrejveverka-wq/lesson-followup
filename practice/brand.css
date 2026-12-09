@@ -201,3 +201,34 @@ body[data-sec="practice"]:not(.dig) .plno{background:var(--ly)!important;color:#
 body[data-sec="practice"]:not(.dig) :is(.plpv,.pltry){color:var(--ly)!important}
 html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.plpv,.pltry){color:#8A6A2C!important}
 body[data-sec="practice"]:not(.dig) .plitem input{accent-color:#F5C842;width:20px;height:20px;flex:none}
+/* 9 Dec v5: compact result card: fits under the top bar, one main action, send form folded away */
+body[data-sec="practice"]:not(.dig) .fin{align-items:flex-start;padding:80px 14px 14px;overflow:auto}
+body[data-sec="practice"]:not(.dig) .fin .box{position:relative;max-width:420px;width:100%;max-height:calc(100dvh - 96px);overflow:auto;padding:22px 24px 20px;border-radius:24px!important}
+body[data-sec="practice"]:not(.dig) .fin .big{font-size:38px;line-height:1.1;margin:2px 0 0;overflow:visible}
+body[data-sec="practice"]:not(.dig) .fin h2{font-size:28px!important;margin:2px 0 10px!important}
+body[data-sec="practice"]:not(.dig) .fin .stats{margin:0 0 12px;gap:18px}
+body[data-sec="practice"]:not(.dig) .fin .stat b{font-size:24px}
+body[data-sec="practice"]:not(.dig) .fin p{font-size:15px;margin:0 0 12px}
+body[data-sec="practice"]:not(.dig) .fin .stampcard{margin:0 0 14px!important;padding:12px 14px!important;border-radius:16px}
+body[data-sec="practice"]:not(.dig) .fin .stampcard .sc-head b{font-size:15px}
+body[data-sec="practice"]:not(.dig) .fin .sc-row{grid-template-columns:repeat(8,minmax(0,28px))!important;gap:6px!important;justify-content:center;margin:6px 0 0}
+body[data-sec="practice"]:not(.dig) .fin .sc-note{display:none}
+body[data-sec="practice"]:not(.dig) .fin .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:0 0 8px!important}
+body[data-sec="practice"]:not(.dig) .fin .finnext,body[data-sec="practice"]:not(.dig) .fin .row:first-of-type .btn.go{flex:1 1 100%;justify-content:center;min-height:50px;font-size:17px!important}
+body[data-sec="practice"]:not(.dig) .fin .finlinks .btn{min-height:40px!important;padding:0 14px!important;font-size:14px!important;text-decoration:none!important}
+body[data-sec="practice"]:not(.dig) .fin details.send{margin:8px 0 0;text-align:left;border-top:1px solid var(--nv-line);padding-top:8px}
+body[data-sec="practice"]:not(.dig) .fin details.send summary{cursor:pointer;font-weight:700;font-size:15px;padding:6px 0;color:var(--cream);list-style-position:inside}
+body[data-sec="practice"]:not(.dig) .fin details.send input{width:100%;box-sizing:border-box;margin:6px 0;font-size:15px;padding:10px 12px;border-radius:12px}
+body[data-sec="practice"]:not(.dig) .fin .rulebox{text-align:left;margin:0 0 12px}
+.finx{position:absolute;top:10px;right:12px;width:34px;height:34px;border-radius:50%;border:0;background:transparent;color:var(--nv-muted);font-size:24px;line-height:1;cursor:pointer}
+.finx:hover{background:var(--nv-700)}
+/* 9 Dec v6: right = green, wrong = red (his request), in every exercise and both modes */
+html:not(.zz):not(.zy) body[data-sec][data-sec="practice"]:not(.dig):not(.zz) :is(.opt,.lopt,.tile,.circ,.chip,.word,.lbtn,.pair,.mcard,.mem,.card .item,.lmrow,.sel-ok).ok,
+html:not(.zz):not(.zy) body[data-sec][data-sec="practice"]:not(.dig):not(.zz) :is(input,select,textarea,.gapin).ok{background:#22A05A!important;border-color:#22A05A!important;color:#fff!important}
+html:not(.zz):not(.zy) body[data-sec][data-sec="practice"]:not(.dig):not(.zz) :is(.opt,.lopt,.tile,.circ,.chip,.word,.lbtn,.pair,.mcard,.mem,.card .item,.lmrow).bad,
+html:not(.zz):not(.zy) body[data-sec][data-sec="practice"]:not(.dig):not(.zz) :is(input,select,textarea,.gapin).bad,html:not(.zz):not(.zy) body[data-sec][data-sec="practice"]:not(.dig):not(.zz) :is(input,.gapin).bad:focus{background:#D9472B!important;border-color:#D9472B!important;color:#fff!important}
+html:not(.zz):not(.zy) body[data-sec][data-sec="practice"]:not(.dig):not(.zz) :is(.opt,.lopt,.tile,.circ).ok *,html:not(.zz):not(.zy) body[data-sec][data-sec="practice"]:not(.dig):not(.zz) :is(.opt,.lopt,.tile,.circ).bad *{color:#fff!important}
+html:not(.zz):not(.zy) body[data-sec][data-sec="practice"]:not(.dig):not(.zz) .tile.done{background:#22A05A!important;color:#fff!important;border-color:#22A05A!important}
+.bd-opt.ok{background:#22A05A!important;border-color:#22A05A!important;color:#fff!important}
+body[data-sec="practice"]:not(.dig) .fin .finnext{text-decoration:none!important}
+html:not(.zz) body[data-sec="practice"] :is(input,.gapin).bad::selection{background:rgba(255,255,255,.35);color:#fff}

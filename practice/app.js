@@ -1075,7 +1075,7 @@ function startPlayer() {
         st.append(stat(`${sc.right}/${sc.total}`, 'score'), stat(String(sc.wrong), sc.wrong === 1 ? 'mistake' : 'mistakes'), stat(time, 'time'));
         box.append(st);
       }
-      box.append(el('p', '', msg));
+      if (!sc) box.append(el('p', '', msg));
       if (ex.rule) {
         const r = el('div', 'rulebox');
         r.append(el('p', 'rulehd', '📘 The rule'));
@@ -1085,17 +1085,25 @@ function startPlayer() {
       }
       if (ex.ai && ex.ask) box.append(el('p', 'askq', '🗣️ ' + ex.ask));
       const row = el('div', 'row');
-      const again = el('button', 'btn go', '↺ Try again');
+      const again = el('button', 'btn ghost', '↺ Try again');
       again.onclick = () => location.reload();
-      const all = el('a', 'btn ghost backbtn', '← Back to all exercises');
+      const all = el('a', 'btn ghost backbtn', '← All exercises');
       all.href = 'index.html';
-      row.append(again, all);
+      /* one main action: the next exercise (random, same level if possible) */
+      const pool = Object.keys(window.EXERCISES).filter((k) => k !== slug && !/^ai-/.test(k));
+      const same = pool.filter((k) => window.EXERCISES[k].level === ex.level);
+      const nextId = (same.length ? same : pool)[Math.floor(Math.random() * (same.length ? same : pool).length)];
+      const nextB = el('a', 'btn go finnext', 'Next exercise →');
+      nextB.href = 'play.html?e=' + encodeURIComponent(nextId);
+      const row2 = el('div', 'row finlinks');
+      row.append(nextB);
+      row2.append(again, all);
       /* "More like this": asks Ondřej (his inbox) to make a Volume 2 of this exercise */
       {
         const mk = 'lf-more-' + slug;
         const v2 = slug + '-2';
         if (window.EXERCISES[v2] && !/-2$/.test(slug)) {
-          const go = el('a', 'btn go', '➕ More like this: Volume 2 →'); go.href = 'play.html?e=' + encodeURIComponent(v2); row.append(go);
+          const go = el('a', 'btn go', '➕ More like this: Volume 2 →'); go.href = 'play.html?e=' + encodeURIComponent(v2); nextB.remove(); row.append(go);
         }
         const more = el('button', 'btn ghost', '➕ More like this (Volume 2)');
         if ((window.EXERCISES[v2] && !/-2$/.test(slug)) || ex.ai) more.hidden = true;
@@ -1111,7 +1119,7 @@ function startPlayer() {
             .then((r) => r.json()).then((j) => { if (!j.success) throw 0; try { localStorage.setItem(mk, '1'); } catch (e) {} thanks(); })
             .catch(() => { more.disabled = false; more.textContent = '➕ More like this (Volume 2)'; note.textContent = "It didn't send. Check your internet and try again."; });
         };
-        row.append(more); box.append(note);
+        row2.append(more); box.append(note);
       }
       const pl = new URLSearchParams(location.search).get('pl');
       if (pl) {
@@ -1119,13 +1127,14 @@ function startPlayer() {
         const i = ids.indexOf(slug);
         all.textContent = '← Back to the playlist'; all.href = 'playlist.html?' + pl;
         if (i > -1 && i < ids.length - 1 && window.EXERCISES[ids[i + 1]]) {
+          nextB.remove();
           const nx = el('a', 'btn go', 'Next in your playlist →');
           nx.href = 'play.html?e=' + encodeURIComponent(ids[i + 1]) + '&pl=' + encodeURIComponent(pl);
           nx.onclick = () => { try { const k = 'lf-pl-' + ids.join(','); const d = JSON.parse(localStorage.getItem(k) || '{}'); d[ids[i + 1]] = 1; localStorage.setItem(k, JSON.stringify(d)); } catch (e) {} };
           row.append(nx);
         }
       }
-      box.append(row);
+      box.append(row, row2);
       if (sc) {
         const mlist = () => (missed.length ? '\n\nMistakes:\n' + missed.slice(0, 60).map((m, i) => `${i + 1}. ${m}`).join('\n') + (missed.length > 60 ? `\n… and ${missed.length - 60} more` : '') : (sc.wrong && ex.type === 'memory' ? '\n\n(Memory game: wrong tries are not listed.)' : ''));
         const scoreText = (name) => [`Name: ${name || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`, `Code: ${autoCode}`].join('\n') + mlist();
@@ -1153,8 +1162,8 @@ function startPlayer() {
           box.append(am);
         } else {
         /* one click: straight to Ondřej's inbox (Web3Forms, no login; the key is public by design) */
-        const me = el('div', 'send sendme');
-        me.append(el('p', 'sendhd', '📨 Send your score to Ondřej'));
+        const me = el('details', 'send sendme');
+        me.append(el('summary', '', '📨 Send my score to Ondřej'));
         const mn = el('input'); Object.assign(mn, { type: 'text', placeholder: 'Your surname', autocomplete: 'name' });
         try { mn.value = localStorage.getItem('lf-name') || ''; } catch (e) {}
         const mm = el('input'); Object.assign(mm, { type: 'text', placeholder: 'A message (optional)' });
@@ -1204,6 +1213,9 @@ function startPlayer() {
         box.append(send);
       }
       if (window.lfStamp) window.lfStamp(box, great, sc);
+      { const scard = box.querySelector('.stampcard'), st = box.querySelector('.stats'); if (scard) (st || box.querySelector('h2')).after(scard); }
+      const x = el('button', 'finx', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Close');
+      box.prepend(x);
       o.append(box);
       document.body.append(o);
       /* click outside the box (or press Escape) closes it; a small button brings the result back */
@@ -1212,6 +1224,7 @@ function startPlayer() {
       const closeFin = () => { o.remove(); document.removeEventListener('keydown', onKey); if (!document.querySelector('.reopen')) document.body.append(reopen); };
       const onKey = (e) => { if (e.key === 'Escape') closeFin(); };
       o.addEventListener('click', (e) => { if (e.target === o) closeFin(); });
+      x.onclick = closeFin;
       document.addEventListener('keydown', onKey);
       reopen.onclick = () => { reopen.remove(); document.body.append(o); document.addEventListener('keydown', onKey); };
     },
