@@ -80,6 +80,8 @@ var LIB=[
 "https://i.etsystatic.com/66575853/r/il/de4eda/8252417474/il_794xN.8252417474_rthv.jpg"
 ],
 "etsy": "https://www.etsy.com/listing/4537917788/esl-lesson-apple-vs-eu-digital-markets",
+"dig": "digital/lesson.html?l=apple-vs-eu",
+"digl": "Digital lesson",
 "u": ""
 },
 {
@@ -227,6 +229,8 @@ var LIB=[
 "https://i.etsystatic.com/66575853/r/il/d8ec0d/8555376710/il_794xN.8555376710_n2ij.jpg"
 ],
 "etsy": "https://www.etsy.com/listing/4533814588/present-perfect-present-perfect-tense",
+"dig": "digital/lesson.html?l=present-perfect",
+"digl": "Digital lesson",
 "u": ""
 },
 {
@@ -399,6 +403,8 @@ var LIB=[
 "https://i.etsystatic.com/66575853/r/il/bade8e/8795324389/il_794xN.8795324389_q25t.jpg"
 ],
 "etsy": "https://www.etsy.com/listing/4603787593/b1-preliminary-pet-exam-practice",
+"dig": "digital/lesson.html?l=is-it-worth-it",
+"digl": "Digital lesson",
 "u": ""
 },
 {
@@ -509,6 +515,8 @@ var LIB=[
 "https://i.etsystatic.com/66575853/r/il/6b8b24/8555485472/il_794xN.8555485472_tmy7.jpg"
 ],
 "etsy": "https://www.etsy.com/listing/4579577364/esl-beginner-lesson-a1-aan-plurals-this",
+"dig": "digital/lesson.html?l=where-are-my-keys",
+"digl": "Digital lesson",
 "u": ""
 },
 {
