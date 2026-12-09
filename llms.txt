@@ -10,7 +10,7 @@ Good to know:
 
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
-- [All 610 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 635 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 42 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Free lesson plans for teachers](https://lessonfollowup.com/lessons.html)
 - [Lesson Follow-up tool for teachers](https://lessonfollowup.com/tool.html)
@@ -534,6 +534,15 @@ Good to know:
 - [Small talk practice: one minute each](https://lessonfollowup.com/practice/e/small-talk-wheel-b1.html): Spin the wheel, Small talk: start, keep going, finish. Answer, add one detail, then ask something back.
 - [Food idioms: a piece of cake](https://lessonfollowup.com/practice/e/idioms-food-b1.html): Matching, Idioms by topic: food. English is full of food. What do these really mean?
 - [Food idioms: write the missing word](https://lessonfollowup.com/practice/e/idioms-food-gap-b1.html): Gap fill, Idioms by topic: food. Each gap is one food word.
+- [The Vermeer case: words you need](https://lessonfollowup.com/practice/e/vermeer-words-match.html): Matching, Art Crime Files (True Crime). Eight words from the true story of a fake Vermeer. Match each word with its meaning.
+- [The Vermeer in the Salt Mine: what happened?](https://lessonfollowup.com/practice/e/vermeer-story-quiz.html): Multiple choice, Art Crime Files (True Crime). A true story from 1945: Nazi art, a famous Dutch painter and a very clever fake. How much do you remember?
+- [noticed, suspected, found out, discovered, realised](https://lessonfollowup.com/practice/e/vermeer-discovery-circle.html): Choose the right form, Art Crime Files (True Crime). The discovery ladder: from noticed (small: you see something) to realised (big: you suddenly understand).
+- [AI words: chatbot, prompt, agent…](https://lessonfollowup.com/practice/e/lwai-words-match.html): Matching, Linking words: contrast and AI. Eight words you need to talk about AI. Match each word with its meaning.
+- [Chatbots are fast. However, … (although, though, however, but)](https://lessonfollowup.com/practice/e/lwai-b1-circle.html): Choose the right form, Linking words: contrast and AI. Two facts that fight each other. Pick the word that fits the sentence shape.
+- [Comma or full stop? Fix the linking word](https://lessonfollowup.com/practice/e/lwai-b1-punct.html): Multiple choice, Linking words: contrast and AI. One sentence in each group is right. The others have a mistake in the linking word or the punctuation.
+- [Martin and the AI agent](https://lessonfollowup.com/practice/e/lwai-b1-story.html): Choose the right form, Linking words: contrast and AI. Martin asked an AI agent to plan a weekend in Lisbon. Read the story one sentence at a time.
+- [Join the two sentences: but, although, though, however](https://lessonfollowup.com/practice/e/lwai-b1-write.html): Write the sentence, Linking words: contrast and AI. Make one idea from two sentences. Keep the order of the ideas.
+- [used to or was used to? Common mistakes](https://lessonfollowup.com/practice/e/usa-usedto-mistakes.html): Choose the right form, The Overlooked Story of America. Czech speakers often add “was” (býval jsem zvyklý). Pick the right form.
 
 ## Exercises B2 (upper-intermediate)
 - [Everyday idioms](https://lessonfollowup.com/practice/e/everyday-idioms.html): Matching. Match the idiom with what it means.
@@ -642,6 +651,22 @@ Good to know:
 - [You and the news](https://lessonfollowup.com/practice/e/media-wheel-b2.html): Spin the wheel, The news and media. Talk about how you get your news.
 - [had done or had been doing?](https://lessonfollowup.com/practice/e/past-perfect-cont-quiz-b2.html): Multiple choice, Past perfect continuous: had been doing. had been + -ing = a long action before another past moment, often with a visible result.
 - [Which future?](https://lessonfollowup.com/practice/e/future-forms-quiz-b2.html): Multiple choice, Future forms: will, going to, present continuous. will · going to · present continuous · future continuous · future perfect
+- [How sure are you? must have, might have, can’t have](https://lessonfollowup.com/practice/e/vermeer-modals-circle.html): Choose the right form, Art Crime Files (True Crime). can’t have = I’m sure it is NOT true · might / could have = it’s possible · must have = I’m sure it IS true.
+- [Rewrite it: must have, might have, can’t have](https://lessonfollowup.com/practice/e/vermeer-modals-write.html): Write the sentence, Art Crime Files (True Crime). Say how sure you are about the past. The first word is there for you.
+- [Criminal or hero? Talk about the Vermeer case](https://lessonfollowup.com/practice/e/vermeer-speak.html): Speaking, Art Crime Files (True Crime). What the story does not tell us. Guess, give your opinion and use the discovery verbs and must / might / can’t have.
+- [even though, despite, in spite of: which is correct?](https://lessonfollowup.com/practice/e/lwai-b2-which.html): Multiple choice, Linking words: contrast and AI. even though + a full sentence. despite / in spite of + a noun or an -ing form.
+- [although or despite? Look at what comes next](https://lessonfollowup.com/practice/e/lwai-b2-gap.html): Gap fill, Linking words: contrast and AI. A noun or an -ing form → despite / in spite of. A subject and a verb → although / even though.
+- [Cut and change: rewrite with despite or in spite of](https://lessonfollowup.com/practice/e/lwai-b2-write.html): Write the sentence, Linking words: contrast and AI. 1 Cross out although. 2 Change the verb part into a noun or an -ing form. 3 Check who the -ing is about.
+- [whereas or on the other hand?](https://lessonfollowup.com/practice/e/lwai-b2-whereas.html): Multiple choice, Linking words: contrast and AI. Two different things → whereas. One thing with two sides → on the other hand.
+- [Priya’s weekend in Prague: all the contrast words](https://lessonfollowup.com/practice/e/lwai-b2-priya.html): Choose the right form, Linking words: contrast and AI. The final check. Priya asked an AI agent to plan a weekend in Prague. Read it one sentence at a time.
+- [Argue with the chatbot](https://lessonfollowup.com/practice/e/lwai-speak.html): Speaking, Linking words: contrast and AI. A very confident chatbot says things. Answer back with a contrast word: although, but, however, though, despite, whereas.
+- [Four moments that shaped America: did you know?](https://lessonfollowup.com/practice/e/usa-story-quiz.html): Multiple choice, The Overlooked Story of America. The Founding Fathers, the Civil War, the Civil Rights Movement and the American Dream. Some answers may surprise you.
+- [US history: key people and terms](https://lessonfollowup.com/practice/e/usa-terms-match.html): Matching, The Overlooked Story of America. Know these before you read the story. Match each term with its meaning.
+- [overlooked, subtle, foreseen: words from the story](https://lessonfollowup.com/practice/e/usa-words-quiz.html): Multiple choice, The Overlooked Story of America. Thirteen useful B2 words from the story of America. Choose the word that fits.
+- [Then and now: rewrite with used to or didn’t use to](https://lessonfollowup.com/practice/e/usa-usedto-write.html): Write the sentence, The Overlooked Story of America. What has changed in America? ➕ = positive answer, ➖ = negative answer.
+- [A moment frozen in time: was / were + -ing](https://lessonfollowup.com/practice/e/usa-pastcont-gap.html): Gap fill, The Overlooked Story of America. Famous moments in American history. What was happening at that exact moment?
+- [used to or past continuous?](https://lessonfollowup.com/practice/e/usa-mixed-gap.html): Gap fill, The Overlooked Story of America. A habit or state from the past (used to), or an action in progress at one moment (was / were + -ing)?
+- [Talk about it: America then and now](https://lessonfollowup.com/practice/e/usa-speak.html): Speaking, The Overlooked Story of America. Questions from the lesson. Use used to for what has changed and was / were + -ing for one moment.
 
 ## Exercises C1 (advanced)
 - [C1 linking phrases](https://lessonfollowup.com/practice/e/c1-link-quiz.html): Multiple choice, C1 Speaking: Linking & Interaction. Choose the most natural C1 phrase.
