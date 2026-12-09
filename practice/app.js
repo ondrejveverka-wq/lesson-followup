@@ -439,7 +439,7 @@ function runListen(ex, stage, h) {
   /* vocabulary bank (open it before you listen) + a hidden "match the word to its definition" task */
   if (ex.words && ex.words.length) {
     const vb = el('details', 'lbank');
-    vb.append(el('summary', '', '📘 Vocabulary bank: words that help you understand'));
+    vb.append(el('summary', '', 'Vocabulary bank: words that help you understand'));
     const vt = el('table', '');
     ex.words.forEach(([w, d, e, cz]) => {
       const tr = el('tr', ''); const a = el('td', ''); a.append(el('b', '', w)); tr.append(a);
@@ -539,7 +539,7 @@ function runListen(ex, stage, h) {
   extra.append(tbox);
   if (ex.words && ex.words.length) {
     const wb = el('div', 'lwords');
-    wb.append(el('p', 'rulehd', '📘 Important words'));
+    wb.append(el('p', 'rulehd', 'Important words'));
     const t = el('table', '');
     ex.words.forEach(([w, d, e, cz]) => {
       const tr = el('tr', '');
@@ -1119,11 +1119,11 @@ function startPlayer() {
   const fs = el('button', 'btn ghost', '⛶');
   fs.title = 'Full screen';
   fs.onclick = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen());
-  const pres = el('button', 'btn ghost presbtn', '📺 Present');
+  const pres = el('button', 'btn ghost presbtn', 'Present');
   pres.title = 'Present: big and clean, for a projector or a shared screen';
   pres.onclick = () => {
     const on = document.body.classList.toggle('present');
-    pres.textContent = on ? '✕ Stop presenting' : '📺 Present';
+    pres.textContent = on ? '✕ Stop presenting' : 'Present';
     if (on && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
     if (!on && document.fullscreenElement) document.exitFullscreen();
   };
@@ -1177,7 +1177,7 @@ function startPlayer() {
       if (!sc) box.append(el('p', '', msg));
       if (ex.rule) {
         const r = el('div', 'rulebox');
-        r.append(el('p', 'rulehd', '📘 The rule'));
+        r.append(el('p', 'rulehd', 'The rule'));
         [].concat(ex.rule.en || []).forEach((t) => r.append(el('p', 'rule-en', t)));
         [].concat(ex.rule.cz || []).forEach((t) => r.append(el('p', 'rule-cz', t)));
         box.append(r);
@@ -1207,7 +1207,7 @@ function startPlayer() {
         const more = el('button', 'btn ghost', '➕ More like this (Volume 2)');
         if ((window.EXERCISES[v2] && !/-2$/.test(slug)) || ex.ai) more.hidden = true;
         const note = el('p', 'rule-en', '');
-        const thanks = () => { more.hidden = true; note.textContent = '✨ The team is working on Volume 2 of this exercise, just for you.'; };
+        const thanks = () => { more.hidden = true; note.textContent = 'I am working on Volume 2 of this exercise, just for you.'; };
         let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
         if (asked) thanks();
         more.onclick = () => {
@@ -1520,13 +1520,13 @@ function startIndex() {
         if (ex.level) head.append(el('span', 'pill', ex.lvl || ex.level));
         a.append(head, el('h2', '', ex.title), el('p', '', ex.description || ''));
         if (ex.from) a.append(el('p', 'packtag', '🖥️ In the lesson: ' + ex.from));
-        else if (ex.pack) a.append(el('p', 'packtag', '📘 ' + ex.pack));
+        else if (ex.pack) a.append(el('p', 'packtag', ex.pack));
         if (ex.topic) a.append(el('p', 'packtag', '🖥️ Whole digital lesson · ' + ex.topic));
         const tg = [ex.area === 'grammar' ? 'grammar' : ex.area === 'vocab' ? 'vocabulary' : null].concat(ex._tags).filter(Boolean);
         if (tg.length) {
           const tw = el('div', 'tags');
           [...new Set(tg)].slice(0, 6).forEach((t) => {
-            const b = el('button', 'tag' + (t === 'business' ? ' biz' : ''), (t === 'business' ? '💼 ' : '#') + t);
+            const b = el('button', 'tag' + (t === 'business' ? ' biz' : ''), (t === 'business' ? 'business' : t));
             b.type = 'button';
             b.title = 'Show all exercises about ' + t;
             b.onclick = (e) => { e.preventDefault(); e.stopPropagation(); search.value = t; query = fold(t); render(); search.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
@@ -1577,7 +1577,7 @@ function startIndex() {
   const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t));
   group('Level', levels, {}, (v) => (level = v));
   /* Business is its own switch, so it combines with a level (A1 + Business) */
-  if (entries.some(([, e]) => busy(e))) group('English', ['everyday', 'biz'], { everyday: 'Everyday', biz: '💼 Business' }, (v) => (biz = v), 'Both');
+  if (entries.some(([, e]) => busy(e))) group('English', ['everyday', 'biz'], { everyday: 'Everyday', biz: 'Business' }, (v) => (biz = v), 'Both');
   group('Type', types, TYPES, (v) => (type = v));
   const packs = [...new Set(entries.map(([, e]) => e.pack).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   if (packs.length) {

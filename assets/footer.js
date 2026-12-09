@@ -60,7 +60,7 @@
     document.head.append(st);
     var b = document.createElement('div'); b.className = 'lfok'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'About cookies'); b.setAttribute('translate', 'no');
     var root = /\/(practice|digital)\//.test(location.pathname) ? '../' : '';
-    b.innerHTML = '<p>☕ No cookies, no ads, no personal data. I only count visits anonymously, to see which exercises are used. Your coffee card and settings stay in this browser. <a href="' + root + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
+    b.innerHTML = '<p>No cookies, no ads, no personal data. I only count visits anonymously, to see which exercises are used. Your coffee card and settings stay in this browser. <a href="' + root + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
     b.querySelector('button').onclick = function () { try { localStorage.setItem('lf-ok2', '1'); } catch (e) {} b.remove(); };
     document.body.append(b);
   }
