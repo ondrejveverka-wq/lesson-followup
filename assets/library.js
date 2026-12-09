@@ -175,6 +175,8 @@ var LIB=[
 "https://i.etsystatic.com/66575853/r/il/5cb2fc/8238530800/il_794xN.8238530800_kwn7.jpg"
 ],
 "etsy": "https://www.etsy.com/listing/4536065362/esl-lesson-plan-countries-nationalities",
+"dig": "digital/lesson.html?l=countries-nationalities",
+"digl": "Digital lesson",
 "u": ""
 },
 {
