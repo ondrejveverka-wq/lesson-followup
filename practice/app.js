@@ -715,13 +715,16 @@ function runSpeak(ex, stage, h) {
   let n = 0;
   const card = el('div', 'card speak');
   const q = el('p', 'q');
+  const spic = el('img', 'pic speakpic');
+  spic.alt = '';
+  spic.hidden = true;
   const help = el('div', 'speakhelp');
   const ans = el('div', 'speakans');
   const reveal = el('button', 'btn go', '💬 Show a possible answer');
   const hint = el('button', 'btn ghost', '💡 Need ideas?');
   const btns = el('div', 'nav');
   btns.append(hint, reveal);
-  card.append(el('p', 'speaktip', '🗣️ Say your answer out loud first. Then compare.'), q, help, ans, btns);
+  card.append(el('p', 'speaktip', '🗣️ Say your answer out loud first. Then compare.'), spic, q, help, ans, btns);
   const nav = el('div', 'nav');
   const prev = el('button', 'btn ghost', '← Back');
   const shuf = el('button', 'btn ghost', '🔀 Shuffle');
@@ -729,6 +732,8 @@ function runSpeak(ex, stage, h) {
   nav.append(prev, shuf, nextb);
   const paint = () => {
     const it = items[n];
+    spic.hidden = !it.img;
+    if (it.img) spic.src = picSrc(it.img);
     q.textContent = it.q;
     ans.textContent = ''; ans.hidden = true; help.textContent = ''; help.hidden = true;
     hint.hidden = !it.help; reveal.textContent = '💬 Show a possible answer'; hint.textContent = '💡 Need ideas?';
@@ -1050,6 +1055,14 @@ function startPlayer() {
   bar.append(fill);
   const stage = el('div');
   root.append(top);
+  /* topic photo banner, only when the exercise has no photos of its own */
+  const ownPics = /"img:|"img"\s*:/.test(JSON.stringify([ex.items, ex.pairs, ex.cards, ex.prompts, ex.categories]));
+  const bph = !ownPics && window.lfPhoto && window.lfPhoto(ex, false);
+  if (bph) {
+    const fig = el('figure', 'exbanner');
+    fig.append(Object.assign(el('img'), { src: bph.src, alt: bph.alt, decoding: 'async', width: 1200, height: 600 }));
+    root.append(fig);
+  }
   if (ex.ai) root.append(el('p', 'rule-en', '🤖 A first draft made by AI, just for you. Your teacher will check it.'));
   if (ex.instructions) root.append(el('p', 'meta', ex.instructions));
   root.append(bar, stage);
@@ -1233,7 +1246,7 @@ function startPlayer() {
   const started = Date.now();
   const vb = vocabBox(ex);
   if (vb) root.insertBefore(vb, bar);
-  if (!(ex.items || []).some((i) => i.img)) {
+  if (!bph && !(ex.items || []).some((i) => i.img)) {
     const ics = (ex.icons && ex.icons.length ? ex.icons : [ex.icon]).filter(Boolean);
     if (ics.length) { const strip = el('div', 'iconstrip'); ics.forEach((f) => strip.append(Object.assign(el('img'), { src: picSrc(f), alt: '' }))); root.insertBefore(strip, bar); }
   }
@@ -1360,7 +1373,7 @@ function startIndex() {
   const filters = $('#filters');
   const entries = Object.entries(window.EXERCISES).concat((window.DIGITAL || []).map((d) => ['dl:' + d.slug, {
     type: 'lesson', level: (String(d.level).match(/[ABC][12]/) || [''])[0], lvl: d.level, title: d.title,
-    description: d.sub + '. ' + d.summary, topic: d.topic, color: d.color, href: '../digital/lesson.html?l=' + encodeURIComponent(d.slug),
+    description: d.sub + '. ' + d.summary, topic: d.topic, color: d.color, cover: d.cover ? (/^(https?:|\/)/.test(d.cover) ? d.cover : '../digital/' + d.cover) : '', href: '../digital/lesson.html?l=' + encodeURIComponent(d.slug),
   }])).concat((window.LESSON_ACTIVITIES || []).map((a) => {
     const d = (window.DIGITAL || []).find((x) => x.slug === a.l);
     return ['la:' + a.l + ':' + a.id, {
@@ -1408,6 +1421,14 @@ function startIndex() {
         const a = el('a', 'ex' + (ex.type === 'lesson' ? ' t-lessoncard' : ex.type === 'lessonex' ? ' t-lessonex' : ''));
         a.href = ex.href || (/^ai-/.test(slug) ? `play.html?e=${encodeURIComponent(slug)}` : `e/${encodeURIComponent(slug)}.html`);
         if (ex.color) a.style.setProperty('--c', ex.color);
+        /* topic photo on the card (photos.js); whole lessons show their own cover */
+        const ph = ex.type === 'lesson' ? (ex.cover ? { src: ex.cover, alt: '' } : null) : (window.lfPhoto && window.lfPhoto(ex, true));
+        if (ph) {
+          const fig = el('div', 'exph');
+          fig.append(Object.assign(el('img'), { src: ph.src, alt: ph.alt, loading: 'lazy', decoding: 'async', width: 480, height: 240 }));
+          a.append(fig);
+          a.classList.add('hasph');
+        }
         const head = el('div', 'exhead');
         head.append(el('span', `badge t-${ex.type}`, ex.type === 'lessonex' ? 'From a lesson · ' + ex.kind : TYPES[ex.type]));
         if (ex.level) head.append(el('span', 'pill', ex.lvl || ex.level));
@@ -1490,6 +1511,11 @@ function startIndex() {
   render();
   const credit = el('p', 'credit');
   credit.append('Photos: ');
+  const ua = el('a', '', 'Unsplash');
+  ua.href = 'https://unsplash.com/license';
+  ua.target = '_blank';
+  ua.rel = 'noopener';
+  credit.append(ua, ' (free under the Unsplash License) and ');
   const pa = el('a', '', 'Pixabay');
   pa.href = 'https://pixabay.com';
   pa.target = '_blank';
