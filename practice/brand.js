@@ -10,6 +10,17 @@
   /* Practice is already dark: the site-wide dark-mode filter would invert it to a pale, unreadable page (9 Dec fix). */
   var H = document.documentElement;
   H.classList.remove('lf-dark');
+  /* Light is the default; the navy look is this section's dark mode. Same saved choice as the rest of the site (lf-theme). */
+  var night = function () { try { return localStorage.getItem('lf-theme') === 'dark'; } catch (e) { return false; } };
+  H.classList.toggle('ecb-night', night());
+  function modeButton() {
+    if (document.querySelector('.ecb-mode')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'ecb-mode';
+    var paint = function () { var n = H.classList.contains('ecb-night'); b.textContent = n ? '☀' : '☾'; b.title = n ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', n ? 'Switch to light mode' : 'Switch to dark mode'); b.setAttribute('aria-pressed', n); };
+    b.onclick = function () { var n = !H.classList.contains('ecb-night'); H.classList.toggle('ecb-night', n); try { localStorage.setItem('lf-theme', n ? 'dark' : 'light'); } catch (e) {} paint(); };
+    paint(); document.body.append(b);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', modeButton); else modeButton();
   try { new MutationObserver(function () { if (H.classList.contains('lf-dark')) H.classList.remove('lf-dark'); }).observe(H, { attributes: true, attributeFilter: ['class'] }); } catch (e) {}
 
   /* ---------- Czech help: hidden by default, one switch for everything Czech ---------- */

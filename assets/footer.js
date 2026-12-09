@@ -22,7 +22,7 @@
   });
   html += '</div><div class="lff-base"><span>© ' + new Date().getFullYear() + ' Ondřej Veverka · English Coffee Break</span>' +
     '<span>Free lessons are free to use in your own teaching. Please don\'t resell them or share them as your own.</span></div>';
-  var F = 'html body footer.lff';
+  var F = 'html body footer.lff[translate]';
   var css = F + '{all:revert;display:block!important;background:#0A1328!important;color:#E9DDBF!important;font:15px/1.5 "DM Sans",Inter,system-ui,sans-serif!important;margin:56px 0 0!important;padding:0!important;border:0!important;border-top:1px solid #22345A!important;text-align:left!important;position:relative;z-index:1}' +
     F + ' a{color:#F2E6CA!important;text-decoration:none!important;font:inherit!important;background:none!important}' + F + ' a:hover{color:#F5C842!important;text-decoration:underline!important}' +
     F + ' .lff-in{max-width:1180px;margin:0 auto;padding:48px 24px 32px;display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:32px}' +

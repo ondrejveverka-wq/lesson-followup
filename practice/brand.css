@@ -106,3 +106,40 @@ body[data-sec="practice"]:not(.dig) .packtag{background:transparent!important;co
 .bh-row #stampslot .stampcard{max-width:none}
 body[data-sec="practice"]:not(.dig) .fin .stat b{color:#F5C842!important}body[data-sec="practice"]:not(.dig) .fin .stat span{color:#C9BFA8!important}
 .sc-row{grid-template-columns:repeat(8,minmax(0,52px));justify-content:start;gap:10px}
+
+/* ===== 9 Dec v3: LIGHT is the default ("Day"); the navy look is dark mode (html.ecb-night, set by brand.js from the site's lf-theme choice) ===== */
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig){--nv-900:#FBF5E6;--nv-800:#FFFFFF;--nv-700:#F4ECDB;--nv-600:#E9DEC6;--nv-line:#E2D6BC;--cream:#0E1A33;--nv-muted:#5B5446;--lfgold:#8A6A2C;
+  --m-line:rgba(14,26,51,.12);--m-line2:rgba(14,26,51,.22);--m-shadow:0 1px 2px rgba(14,26,51,.06),0 10px 24px -14px rgba(14,26,51,.18);--m-shadow-lg:0 24px 50px -24px rgba(14,26,51,.25);--m-ink2:#2A3550;
+  --shadow:0 10px 24px -14px rgba(14,26,51,.2);background:#FBF5E6!important;color:#0E1A33!important;color-scheme:light}
+html:not(.ecb-night):has(body[data-sec="practice"]:not(.dig)){background:#FBF5E6!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) a:not(.btn):not(.ex):not(.pltry):not(.bh-go){color:#0E1A33}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .wrap h1 em{color:#0E1A33;font-style:italic;background:linear-gradient(transparent 62%,#F5C842 62%,#F5C842 92%,transparent 92%)!important;padding:0 .06em}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.btn.ghost,.btn.backbtn){color:#0E1A33!important;border:1px solid rgba(14,26,51,.3)!important;background:#fff!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.btn.ghost,.btn.backbtn):hover{border-color:#0E1A33!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .pllink a{color:#0E1A33!important;border-color:rgba(14,26,51,.25)!important;background:#fff!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.pill,.lvl,.badge){background:#F7E7B0!important;color:#5A4410!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .packtag{color:#8A6A2C!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .eyebrow{color:#8A6A2C!important;background:#F7E7B0!important;border-color:#EAD58F!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .workans{color:#0E1A33!important;background:#F7E7B0!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .workex{background:#FFFBEF!important;border-color:#EAD58F!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.opt,.lopt,.tile,.circ).bad,html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .gapin.bad{background:#FBE3DC!important;color:#8E2F1C!important;border-color:#E5A08F!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .fin{background:rgba(14,26,51,.45)!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .fin .stat b{color:#0E1A33!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .fin .stat span{color:#5B5446!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(.ex,.stampcard,.support,.fin .box){box-shadow:0 1px 2px rgba(14,26,51,.05),0 12px 28px -18px rgba(14,26,51,.25)!important}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .bd-go{color:#0E1A33!important}
+html:not(.ecb-night) .sc-dot{border-color:#C9A45C;opacity:1}
+html:not(.ecb-night) .sc-dot.on{border-color:#fff;box-shadow:0 0 0 1px #C9A45C}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .bar{background:#EFE6D2!important}
+/* the demo stays a dark "screen" in both modes, so it reads as a video, not part of the page */
+.bh-demo{--cream:#F2E6CA;--nv-muted:#C9BFA8;--nv-line:#3A4E7A;--nv-700:#1F3158;--nv-800:#13203F;color:#F2E6CA}
+.bd-bar{background:#22345A}
+/* mode switch (replaces the site switch on Practice) */
+.ecb-mode{position:fixed;top:10px;right:14px;z-index:60;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:#16264A;color:#F5C842;font-size:19px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.ecb-mode:hover{transform:scale(1.08)}.ecb-mode:focus-visible{outline:3px solid #F5C842;outline-offset:2px}
+@media (max-width:700px){.ecb-mode{top:auto;bottom:16px;left:16px;right:auto;width:40px;height:40px}}
+@media print{.ecb-mode{display:none!important}}
+/* light mode: the header keeps the navy of the rest of the site; text on yellow stays navy */
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) .topswitch{--nv-900:#0E1A33;--nv-800:#16264A;--cream:#F2E6CA;--nv-muted:#C9BFA8;--lfgold:#C9A45C}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig){--z-on:#0E1A33;--on-accent:#0E1A33}
+html:not(.ecb-night) body[data-sec="practice"]:not(.dig) :is(:is(.opt,.tile,.chip,.word,.circ,.lopt).sel,.fbtn.on,:is(.opt,.lopt,.tile,.circ).ok,.gapin.ok,.btn:not(.ghost):not(.backbtn),.btn.go,.mini.go,.mini.want,.ptabs [role=tab][aria-selected="true"]){color:#0E1A33!important}
