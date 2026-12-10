@@ -54,6 +54,7 @@ function runMatch(ex, stage, h) {
   const cards = shuffle(ex.pairs.flatMap(([a, b], i) => [{ t: a, i }, { t: b, i }]));
   const grid = el('div', 'grid');
   let sel = null, found = 0, tries = 0;
+  const missed = new Set(); /* pairs that had a wrong try: they don't count as right (test 10 Dec) */
   h.progress(0, ex.pairs.length);
   cards.forEach((c) => {
     const b = el('button', 'tile');
@@ -72,8 +73,9 @@ function runMatch(ex, stage, h) {
         b.classList.add('done');
         found++;
         h.progress(found, ex.pairs.length);
-        if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found + 2, { right: found, total: ex.pairs.length, wrong: tries - found });
+        if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found + 2, { right: ex.pairs.length - missed.size, total: ex.pairs.length, wrong: tries - found });
       } else {
+        missed.add(first.c.i); missed.add(c.i);
         h.miss(`"${tx(first.c.t)}" + "${tx(c.t)}" is not a pair. Right: "${tx(first.c.t)}" = "${tx(ex.pairs[first.c.i].find((x) => x !== first.c.t))}"`);
         first.b.classList.remove('sel');
         [first.b, b].forEach((x) => {
@@ -863,8 +865,9 @@ function runWheel(ex, stage, h) {
       spinning = false;
       spin.disabled = false;
       if (remove.checked && items.length - (pending != null ? 1 : 0) === 0) {
-        spin.disabled = true;
-        spin.textContent = 'ALL DONE';
+        /* every item was picked: one "Finish" press shows the result card like other exercises (test 10 Dec) */
+        spin.textContent = 'FINISH ✓';
+        spin.onclick = () => { spin.disabled = true; spin.textContent = 'ALL DONE'; h.finish(`You talked about all ${all.length}. Well done!`, true); };
       }
     }, 4300);
   };
@@ -881,6 +884,7 @@ function runSort(ex, stage, h) {
   const all = ex.categories.flatMap((c, ci) => c.items.map((t) => ({ t, ci })));
   const total = all.length;
   let placed = 0, mistakes = 0, sel = null;
+  const missed = new Set(); /* words that went into a wrong box first: not right (test 10 Dec) */
   h.progress(0, total);
   const pool = el('div', 'pool');
   const buckets = el('div', 'buckets');
@@ -903,9 +907,10 @@ function runSort(ex, stage, h) {
         sel = null;
         placed++;
         h.progress(placed, total);
-        if (placed === total) h.finish(`${total} sorted, ${mistakes} mistake${mistakes === 1 ? '' : 's'}.`, mistakes <= 2, { right: total, total, wrong: mistakes });
+        if (placed === total) h.finish(`${total} sorted, ${mistakes} mistake${mistakes === 1 ? '' : 's'}.`, mistakes <= 2, { right: total - missed.size, total, wrong: mistakes });
       } else {
         mistakes++;
+        missed.add(sel.c);
         h.miss(`"${tx(sel.c.t)}" put in "${cat.name}" · Right: "${ex.categories[sel.c.ci].name}"`);
         shakeEl(b);
         const wb = sel.b;
@@ -1062,7 +1067,7 @@ function runMemory(ex, stage, h) {
         [x.b, y.b].forEach((e) => { e.classList.remove('up'); e.classList.add('done'); });
         found++;
         h.progress(found, ex.pairs.length);
-        if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found * 2, { right: found, total: ex.pairs.length, wrong: tries - found });
+        if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found * 2, { right: Math.max(0, found - Math.max(0, tries - found * 2)), total: ex.pairs.length, wrong: tries - found }); /* memory: one wrong try per pair is part of the game; more costs points (test 10 Dec) */
       } else {
         lock = true;
         setTimeout(() => {
@@ -1217,6 +1222,7 @@ function runSpell(ex, stage, h) {
     play.onclick = speak;
     slowb.onclick = () => { slow = !slow; slowb.textContent = slow ? 'Normal speed' : 'Slower'; speak(); };
     voiceb.onclick = () => { SPEAK.next(); showV(); speak(); };
+    play.addEventListener('click', () => setTimeout(() => checkV(), 300));
     pl.append(play, slowb, voiceb);
     card.append(pl, vname);
     if (!SPEAK.can) card.append(el('p', 'hint', 'This browser cannot read aloud. Open the page in Chrome, Safari or Edge, or ask your teacher to read it: press "Show what it says".'));
@@ -1246,6 +1252,11 @@ function runSpell(ex, stage, h) {
     said.onclick = () => { script.hidden = false; script.textContent = it.script; said.style.display = 'none'; };
     row.append(check, reveal, said);
     card.append(hint, script, row);
+    /* the browser can speak but has no English voice (some phones): say so and offer the text (test 10 Dec) */
+    const noV = el('p', 'hint', 'No English voice found on this device, so it may read in another voice or not at all. If you hear nothing, press "Show what it says" or ask your teacher to read it.');
+    noV.hidden = true; vname.after(noV);
+    const checkV = () => { if (!SPEAK.can || SPEAK.count()) { noV.hidden = true; voiceb.style.display = ''; return; } noV.hidden = false; voiceb.style.display = 'none'; if (!script.hidden) return; said.style.display = ''; };
+    setTimeout(checkV, 1500);
     const navr = st.nav();
     card.append(navr);
     let wrong = 0, locked = false;
@@ -1473,37 +1484,42 @@ function startPlayer() {
       /* "More like this": asks Ondřej (his inbox) to make a Volume 2 of this exercise */
       {
         const mk = 'lf-more-' + slug;
-        const v2 = slug + '-2';
-        if (window.EXERCISES[v2] && !/-2$/.test(slug)) {
-          const go = el('a', 'btn go', '➕ More like this: Volume 2 →'); go.href = 'e/' + encodeURIComponent(v2) + '.html'; nextB.remove(); row.append(go);
+        /* on a Volume N page (slug-N whose base exists) ask for Volume N+1 (test 10 Dec) */
+        const vm = slug.match(/^(.+)-(\d+)$/);
+        const isVol = !!(vm && window.EXERCISES[vm[1]] && +vm[2] >= 2);
+        const vN = isVol ? +vm[2] + 1 : 2;
+        const v2 = (isVol ? vm[1] : slug) + '-' + vN;
+        if (window.EXERCISES[v2]) {
+          const go = el('a', 'btn go', `➕ More like this: Volume ${vN} →`); go.href = 'e/' + encodeURIComponent(v2) + '.html'; nextB.remove(); row.append(go);
         }
-        const more = el('button', 'btn ghost', '➕ More like this (Volume 2)');
-        if ((window.EXERCISES[v2] && !/-2$/.test(slug)) || ex.ai) more.hidden = true;
+        const more = el('button', 'btn ghost', `➕ More like this (Volume ${vN})`);
+        if (window.EXERCISES[v2] || ex.ai) more.hidden = true;
         const note = el('p', 'rule-en', '');
-        const thanks = () => { more.hidden = true; note.textContent = 'I am working on Volume 2 of this exercise, just for you.'; };
+        const thanks = () => { more.hidden = true; note.textContent = `I am working on Volume ${vN} of this exercise, just for you.`; };
         let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
         if (asked) thanks();
         more.onclick = () => {
           try { const typed = [...document.querySelectorAll('.fin input[autocomplete="name"]')].map((i) => i.value.trim()).find(Boolean); if (typed) localStorage.setItem('lf-name', typed); } catch (e) {}
-          try { if (!localStorage.getItem('lf-name')) { const nm = (prompt('Your surname? (so your teacher knows who wants Volume 2)') || '').trim(); if (nm) localStorage.setItem('lf-name', nm); } } catch (e) {}
+          try { if (!localStorage.getItem('lf-name')) { const nm = (prompt('Your surname? (so your teacher knows who wants more)') || '').trim(); if (nm) localStorage.setItem('lf-name', nm); } } catch (e) {}
           more.disabled = true; more.textContent = 'Asking…';
           fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-            body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Volume 2 wanted: ${ex.title}`, from_name: 'Lesson Follow-up', name: (() => { try { return localStorage.getItem('lf-name') || 'A student'; } catch (e) { return 'A student'; } })(), message: `A student liked this exercise and wants more.\nStudent: ${(() => { try { return localStorage.getItem('lf-name') || '(no name given)'; } catch (e) { return '(no name given)'; } })()}\nExercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}\nLink: ${location.href.split('#')[0]}\nDate: ${new Date().toLocaleString()}` }) })
+            body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Volume ${vN} wanted: ${ex.title}`, from_name: 'Lesson Follow-up', name: (() => { try { return localStorage.getItem('lf-name') || 'A student'; } catch (e) { return 'A student'; } })(), message: `A student liked this exercise and wants more.\nStudent: ${(() => { try { return localStorage.getItem('lf-name') || '(no name given)'; } catch (e) { return '(no name given)'; } })()}\nExercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}\nLink: ${location.href.split('#')[0]}\nDate: ${new Date().toLocaleString()}` }) })
             .then((r) => r.json()).then((j) => { if (!j.success) throw 0; try { localStorage.setItem(mk, '1'); } catch (e) {} thanks(); })
-            .catch(() => { more.disabled = false; more.textContent = '➕ More like this (Volume 2)'; note.textContent = "It didn't send. Check your internet and try again."; });
+            .catch(() => { more.disabled = false; more.textContent = `➕ More like this (Volume ${vN})`; note.textContent = "It didn't send. Check your internet and try again."; });
         };
         row2.append(more); box.append(note);
       }
       const pl = new URLSearchParams(location.search).get('pl');
       if (pl) {
-        const ids = (new URLSearchParams(pl).get('p') || '').split(',').map(decodeURIComponent);
+        const ids = (new URLSearchParams(pl).get('p') || '').split(',').map(decodeURIComponent).filter((id) => window.EXERCISES[id]); /* same list as playlist.js, so the done-ticks share one key */
         const i = ids.indexOf(slug);
+        /* tick this step as done when it is finished, not when it is opened (test 10 Dec) */
+        if (i > -1) try { const k = 'lf-pl-' + ids.join(','); const d = JSON.parse(localStorage.getItem(k) || '{}'); d[slug] = 1; localStorage.setItem(k, JSON.stringify(d)); } catch (e) {}
         all.textContent = '← Back to the playlist'; all.href = 'playlist.html?' + pl;
         if (i > -1 && i < ids.length - 1 && window.EXERCISES[ids[i + 1]]) {
           nextB.remove();
           const nx = el('a', 'btn go', 'Next in your playlist →');
           nx.href = 'play.html?e=' + encodeURIComponent(ids[i + 1]) + '&pl=' + encodeURIComponent(pl);
-          nx.onclick = () => { try { const k = 'lf-pl-' + ids.join(','); const d = JSON.parse(localStorage.getItem(k) || '{}'); d[ids[i + 1]] = 1; localStorage.setItem(k, JSON.stringify(d)); } catch (e) {} };
           row.append(nx);
         }
       }
@@ -1812,7 +1828,7 @@ function startIndex() {
       list.after(mw);
     }
     const nl = shown.filter(([, e]) => e.type === 'lesson').length, ne = shown.length - nl;
-    count.textContent = `${ne} ${ne === 1 ? 'exercise' : 'exercises'}` + (nl ? ` · ${nl} ${nl === 1 ? 'lesson' : 'lessons'}` : '');
+    count.textContent = [ne || !nl ? `${ne} ${ne === 1 ? 'exercise' : 'exercises'}` : '', nl ? `${nl} ${nl === 1 ? 'lesson' : 'lessons'}` : ''].filter(Boolean).join(' · ');
   };
   const srow = el('div', 'searchrow');
   const search = el('input', 'search');

@@ -55,14 +55,19 @@
     if (seen || document.querySelector('.lfok') || window.self !== window.top) return;
     var st = document.createElement('style');
     st.textContent = '.lfok{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:80;width:min(640px,calc(100% - 24px));display:flex;gap:14px;align-items:center;background:#0E1A33;color:#F2E6CA;border:1px solid #2C3F69;border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px -16px rgba(0,0,0,.55);font:15px/1.45 "DM Sans",Inter,system-ui,sans-serif;animation:lfokin .45s ease-out both}' +
-      '.lfok p{margin:0;flex:1}.lfok a{color:#F5C842}.lfok button{flex:none;border:0;border-radius:12px;background:#F5C842;color:#0E1A33;font:700 15px "DM Sans",Inter,sans-serif;padding:11px 20px;cursor:pointer}' +
+      '.lfok p{margin:0;flex:1}.lfok a,.lfok a:visited{color:#F5C842!important;text-decoration:underline}.lfok button{flex:none;border:0;border-radius:12px;background:#F5C842;color:#0E1A33;font:700 15px "DM Sans",Inter,sans-serif;padding:11px 20px;cursor:pointer}' +
       '@keyframes lfokin{from{opacity:0;transform:translate(-50%,16px)}}@media(max-width:520px){.lfok{bottom:10px;font-size:13.5px;padding:12px;gap:10px}.lfok button{padding:10px 14px;font-size:14px}}@media print{.lfok{display:none}}';
     document.head.append(st);
     var b = document.createElement('div'); b.className = 'lfok'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'About cookies'); b.setAttribute('translate', 'no');
-    var root = /\/(practice|digital)\//.test(location.pathname) ? '../' : '';
-    b.innerHTML = '<p>No cookies, no ads, no personal data. I only count visits anonymously, to see which exercises are used. Your coffee card and settings stay in this browser. <a href="' + root + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
+    b.innerHTML = '<p>No cookies, no ads, no personal data. I only count visits anonymously, to see which exercises are used. Your coffee card and settings stay in this browser. <a href="' + R + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
     b.querySelector('button').onclick = function () { try { localStorage.setItem('lf-ok2', '1'); } catch (e) {} b.remove(); };
     document.body.append(b);
+    /* lesson pages on phones have the round dark-mode button at the bottom left: keep the notice above it (test 10 Dec) */
+    function lift() {
+      var t = document.querySelector('.lf-theme'); b.style.bottom = '';
+      if (t && getComputedStyle(t).display !== 'none') { var r = t.getBoundingClientRect(); if (r.height && r.top > innerHeight / 2) b.style.bottom = Math.round(innerHeight - r.top + 10) + 'px'; }
+    }
+    lift(); setTimeout(lift, 400); setTimeout(lift, 1500); addEventListener('resize', lift);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', put); else put();
 })();

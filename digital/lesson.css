@@ -373,3 +373,9 @@ body.dig .toc{top:calc(var(--tsh,62px) + 76px);max-height:calc(100vh - var(--tsh
 body.dig .wbox{top:calc(var(--tsh,62px) + 70px)}
 body.dig .road{top:calc(var(--tsh,62px) + 88px);height:calc(100vh - var(--tsh,62px) - 120px)}
 @media (max-width:700px){body.dig{--tsh:52px}}
+/* ===== fixes from the 10 Dec 2026 site test ===== */
+/* "Czech help" / "Teacher notes" when on: readable text (was 4.2:1 light, 2:1 dark) */
+.lbtn.tg[aria-pressed="true"]{color:#111}
+html.lf-dark .lbtn.tg[aria-pressed="true"]{color:#fff}
+/* phones: word tables start below a floated picture instead of squeezing next to it (Animal Clock) */
+@media (max-width:600px){.blk :is(table,.tablewrap){clear:both}.counter{flex-wrap:wrap;row-gap:6px}}

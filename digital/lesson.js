@@ -786,7 +786,7 @@
   function reportLink(sec, b) {
     var a = el("a", "flag", "🐞 Flag bug · Report a problem");
     var subj = "Problem in a digital lesson: " + L.title;
-    a.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent("Lesson: " + L.title + "\nPart: " + b.title + "\nLink: " + location.origin + location.pathname + "?l=" + slug + "\n\nWhat is wrong:\n");
+    a.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent("Lesson: " + L.title + "\nPart: " + b.title + "\nLink: " + lessonLink() + "\n\nWhat is wrong:\n");
     a.title = "Found a bug or a mistake? Tell Ondřej";
     sec.append(a);
   }
@@ -799,7 +799,7 @@
       btn.disabled = true; btn.innerHTML = "Asking…";
       fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({ access_key: "076182cf-8546-4cfe-be8f-e8f8f6f88a89", subject: "Volume 2 wanted: " + b.title + " (" + L.title + ")", from_name: "Lesson Follow-up", name: who(),
-          message: "A student liked this exercise and wants more.\nStudent: " + who() + "\nLesson: " + L.title + "\nExercise: " + b.title + (b.level ? " (" + b.level + ")" : "") + "\nLink: " + location.origin + location.pathname + "?l=" + slug + "\nDate: " + new Date().toLocaleString() }) })
+          message: "A student liked this exercise and wants more.\nStudent: " + who() + "\nLesson: " + L.title + "\nExercise: " + b.title + (b.level ? " (" + b.level + ")" : "") + "\nLink: " + lessonLink() + "\nDate: " + new Date().toLocaleString() }) })
         .then(function (r) { return r.json(); }).then(function (j) { if (!j.success) throw 0; try { localStorage.setItem(mk, "1"); } catch (e) {} thanks(); })
         .catch(function () { btn.disabled = false; btn.innerHTML = "➕ More like this (Volume 2)"; msg.textContent = "It didn't send. Check your internet and try again."; });
     }), msg = el("span", "small", "");
@@ -839,10 +839,10 @@
   var pending = [];
 
   /* ---------- link to one exercise: the student sees only that exercise ---------- */
+  /* the lesson's link, also from its own page digital/l/<slug>.html, which has no ?l= (bug from the 10 Dec test) */
+  function lessonLink() { return new URL("lesson.html?l=" + encodeURIComponent(slug), document.baseURI).href; }
   function oneLink(id) {
-    var q = new URLSearchParams(location.search), u = new URL(location.pathname, location.href);
-    u.searchParams.set("l", q.get("l")); u.searchParams.set("only", id);
-    return u.href;
+    return lessonLink() + "&only=" + id;
   }
   function shareOne(id) {
     var w = el("div", "one-share");
@@ -1020,7 +1020,7 @@
     else { lines.push(""); lines.push("(Nothing done yet.)"); }
     lines.push("");
     if (only) lines.splice(1, 0, "Exercise: " + titles[only] + " (one-exercise link)");
-    lines.push("Lesson link: " + location.origin + location.pathname + "?l=" + slug + (only ? "&only=" + only : ""));
+    lines.push("Lesson link: " + lessonLink() + (only ? "&only=" + only : ""));
     if (CLASS) lines.push("Code: " + CLASS);
     return lines.join("\n");
   }
@@ -1096,7 +1096,7 @@
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) { err.hidden = false; f.e.focus(); return; }
         err.hidden = true;
         store("dl-teacher-me", JSON.stringify({ n: name, e: mail }));
-        link.value = location.origin + location.pathname + "?l=" + encodeURIComponent(slug) + "&t=" + encodeT(name, mail);
+        link.value = lessonLink() + "&t=" + encodeT(name, mail);
         dlg.querySelector(".tryit").href = link.value;
         out.hidden = false; link.select();
       };

@@ -33,7 +33,7 @@ window.LESSONS["dispatch-desk"] = {
     fonts: "https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,600;0,700;1,400&display=swap",
     hf: "Gelasio, Georgia, serif", bf: "Arial, Helvetica, sans-serif",
     ink: "#25262B", ink2: "#25262B", muted: "#6B665E",
-    accent: "#C4521F", gold: "#D9622B", warm: "#C4521F",
+    accent: "#B34A1B", gold: "#D9622B", warm: "#B34A1B",
     page: "#F7F6F2", card: "#FFFFFF", soft: "#F7F6F2", soft2: "#FBE7DC", line: "#DEDAD2",
     th: "#25262B", thInk: "#FFFFFF",
     hero: "linear-gradient(180deg,#25262B 0,#25262B calc(100% - 10px),transparent calc(100% - 10px)),repeating-linear-gradient(-45deg,#D9622B 0 10px,#25262B 10px 20px)", heroInk: "#FFFFFF", heroEyebrow: "#F0A070", bar: "#25262B"
