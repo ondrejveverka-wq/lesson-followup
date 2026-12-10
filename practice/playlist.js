@@ -7,7 +7,7 @@
   const LV = { A0: 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
   const lvOf = (e) => { const m = String(e.level || '').match(/[ABC][0-2]/); return m ? LV[m[0]] : 3; };
   const TYPE_STEP = { flip: 0, match: 0, memory: 0, wheel: 1, quiz: 1, circle: 1, sort: 2, gap: 2, order: 2, listen: 3, dialogue: 3, write: 3, speak: 4 };
-  const TYPE_NAME = { flip: 'Flip cards', match: 'Matching', memory: 'Memory', wheel: 'Spin the wheel', quiz: 'Multiple choice', circle: 'Choose the form', sort: 'Sorting', gap: 'Gap fill', order: 'Word order', listen: 'Listening', dialogue: 'Conversation', write: 'Write the sentence', speak: 'Speaking' };
+  const TYPE_NAME = { flip: 'Flip cards', match: 'Matching', memory: 'Memory', wheel: 'Spin the wheel', quiz: 'Multiple choice', circle: 'Choose the form', sort: 'Sorting', gap: 'Gap fill', order: 'Word order', listen: 'Listening', dialogue: 'Conversation', write: 'Write the sentence', speak: 'Speaking', spell: 'Listen and write', lessonex: 'From a lesson', lesson: 'Whole lesson' };
 
   /* goals teachers often have → packs that fit (checked against the pack names) */
   const GOALS = [
@@ -154,7 +154,6 @@
         const a = h('a');
         a.href = 'play.html?e=' + encodeURIComponent(id) + '&pl=' + encodeURIComponent(location.search.slice(1));
         a.append(h('span', 'plno', done[id] ? '✓' : String(i + 1)), h('b', '', e.title), h('small', '', `${TYPE_NAME[e.type] || e.type} · ${e.level || ''}`));
-        a.onclick = () => { done[id] = 1; try { localStorage.setItem(key, JSON.stringify(done)); } catch (err) {} };
         li.append(a); ol.append(li);
       });
       const n = ids.filter((id) => done[id]).length;

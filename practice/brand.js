@@ -124,7 +124,7 @@
     ov.addEventListener('click', function (e) { if (e.target === ov) close(); });
     document.addEventListener('keydown', key);
     document.body.append(ov);
-    try { if (navigator.vibrate) navigator.vibrate([60, 40, 60]); } catch (e) {}
+    try { if (navigator.vibrate && !(navigator.userActivation && !navigator.userActivation.hasBeenActive)) navigator.vibrate([60, 40, 60]); } catch (e) {} /* no vibrate before a tap (cheers.html console error, test 10 Dec) */
     setTimeout(function () { x.focus({ preventScroll: true }); }, 50);
   };
 

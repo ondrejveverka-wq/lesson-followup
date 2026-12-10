@@ -123,3 +123,39 @@ html:not(#z):not(#z) body .spl .row{justify-content:center}
 /* filter pills: no blue browser focus ring after a click; a yellow ring only for keyboard users (10 Dec 2026) */
 html:not(#z):not(#z) body .fbtn:focus{outline:none}
 html:not(#z):not(#z) body .fbtn:focus-visible{outline:3px solid #F5C842;outline-offset:2px}
+/* ===== fixes from the 10 Dec 2026 site test ===== */
+/* exercise starts on the first screen of a small phone: compact top, title, how-to, words button, progress bar */
+@media (max-width:520px){
+html:not(#z):not(#z) body[data-sec="practice"] .wrap>.top{margin-bottom:6px;gap:6px}
+html:not(#z):not(#z) body[data-sec="practice"] .wrap>.top .qrbtn{display:none}
+html:not(#z):not(#z) body[data-sec="practice"] .wrap>.top>.btn{padding:6px 10px;min-height:34px}
+html:not(#z):not(#z) body[data-sec="practice"] .top h1.title{font-size:22px!important;line-height:1.15;margin-top:2px}
+html:not(#z):not(#z) body[data-sec="practice"] h1.title .hero-ic{height:22px;width:auto}
+html:not(#z):not(#z) body[data-sec="practice"] .howto{padding:8px 12px;margin-bottom:8px}
+html:not(#z):not(#z) body[data-sec="practice"] .howto-en{font-size:14px;line-height:1.4}
+html:not(#z):not(#z) body[data-sec="practice"] .vocabbox{margin-bottom:8px}
+html:not(#z):not(#z) body[data-sec="practice"] .vbtn{padding:7px 12px;min-height:0;font-size:13px}
+html:not(#z):not(#z) body[data-sec="practice"] .workex{margin-bottom:6px;padding:6px 10px}
+html:not(#z):not(#z) body[data-sec="practice"] .wrap>.bar{margin-bottom:10px;height:8px}
+html:not(#z):not(#z) body[data-sec="practice"] .card{padding-top:14px}
+html:not(#z):not(#z) body[data-sec="practice"] .card .q{font-size:20px;margin-bottom:14px}
+html:not(#z):not(#z) body[data-sec="practice"] .exbanner{display:none}
+html:not(#z):not(#z) body[data-sec="practice"] .wrap>p.meta{font-size:14px;margin:4px 0 8px}
+html:not(#z):not(#z) body[data-sec="practice"] .speakpic{max-height:130px;width:100%;object-fit:cover;margin-bottom:10px}
+html:not(#z):not(#z) body[data-sec="practice"] .speaktip{font-size:14px;margin-bottom:6px}
+html:not(#z):not(#z) body[data-sec="practice"] .nav{flex-wrap:wrap;gap:8px}
+html:not(#z):not(#z) body[data-sec="practice"] .nav .btn{padding:10px 14px;min-width:0}
+}
+/* "Example" label: readable grey in light mode (was 3.1:1) */
+html:not(#z):not(#z) body .workhd{color:#5F6474}
+html.ecb-night:not(#z) body .workhd{color:#AEB7CC}
+/* dark mode: listening "Vocabulary bank" was blue on navy */
+html.ecb-night:not(#z) body .lbank summary{color:#F5C842}
+html.ecb-night:not(#z) body .lbank :is(.lex,.lcz){color:#B9C2D6}
+html.ecb-night:not(#z) body .lbank td{border-color:#2C3F69}
+/* dark mode: back-to-top arrow was white on cream */
+html.ecb-night:not(#z) body .m-top{background:#F5C842;color:#0E1A33}
+/* dark mode: grey text in the Follow-up tool example picture (was about 2:1) */
+html.ecb-night:not(#z) body[data-sec="tool"] .mock .bar{background:#13203F!important;color:#C9BFA8!important;border-color:#2C3F68!important}
+html.ecb-night:not(#z) body[data-sec="tool"] .mock :is(.hdr,.doc th){color:#C9BFA8!important}
+html.ecb-night:not(#z) body[data-sec="tool"] .mock .hdr b{color:#F2E6CA!important}
