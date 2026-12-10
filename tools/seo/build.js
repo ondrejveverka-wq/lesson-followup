@@ -21,7 +21,7 @@ const playTpl = R('practice/play.html');
 const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx);
 for (const s of [...playTpl.matchAll(/<script src="(exercises[^"?]*\.js)/g)].map((m) => m[1])) vm.runInContext('(function(window){' + R('practice/' + s) + '\n})(window)', ctx);
 const EX = ctx.window.EXERCISES;
-const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', flip: 'Flip cards', wheel: 'Spin the wheel', sort: 'Sorting', order: 'Word order', memory: 'Memory game', speak: 'Speaking', circle: 'Choose the right form', write: 'Write the sentence', dialogue: 'Conversation', listen: 'Listening', spell: 'Listen and write' };
+const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', flip: 'Flip cards', wheel: 'Spin the wheel', sort: 'Sorting', order: 'Word order', memory: 'Memory game', speak: 'Speaking', circle: 'Choose the right form', write: 'Write the sentence', dialogue: 'Conversation', listen: 'Listening', spell: 'Listen and write', story: 'Reading' };
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const LEVEL_NAME = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper-intermediate', C1: 'advanced' };
 const slugs = Object.keys(EX).filter((k) => /^[a-z0-9-]+$/.test(k) && !/^ai-/.test(k) && TYPES[EX[k].type]);
@@ -48,6 +48,7 @@ function itemsOf(e) {
     case 'listen': if (e.before) add(e.before); break;
     case 'spell': if (e.instructions) add(e.instructions); (e.examples || []).forEach((x) => add('Example: ' + x)); ((e.gen && e.gen.frames) || []).slice(0, 6).forEach((f) => add(f.replace(/\{code\}/g, '…').replace(/\{name\}/g, '…'))); break;
     case 'order': (e.items || []).forEach((i) => { if (i.hint) add('Czech: ' + i.hint); }); break;
+    case 'story': if (e.before) add('Before you read: ' + e.before); ((e.pages || [])[0] || []).forEach((p) => add(p.replace(/[\[\]]/g, ''))); return out.slice(0, 40);
   }
   return out.slice(0, 14);
 }
@@ -87,7 +88,7 @@ for (const k of slugs) {
   const e = EX[k], url = `${SITE}/practice/e/${k}.html`, title = exTitle(e), desc = exDesc(e), items = itemsOf(e);
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'LearningResource', '@id': url + '#exercise', name: plain(e.title), headline: title, description: desc, url, image: ogImg(e.type),
-      learningResourceType: e.type === 'quiz' ? 'Quiz' : 'Exercise', interactivityType: 'active', educationalLevel: e.level ? 'CEFR ' + e.level : undefined,
+      learningResourceType: e.type === 'quiz' ? 'Quiz' : e.type === 'story' ? 'Reading' : 'Exercise', interactivityType: 'active', educationalLevel: e.level ? 'CEFR ' + e.level : undefined,
       educationalAlignment: e.level ? { '@type': 'AlignmentObject', alignmentType: 'educationalLevel', educationalFramework: 'CEFR', targetName: e.level } : undefined,
       teaches: e.pack ? plain(e.pack) : plain(e.title), about: { '@type': 'Thing', name: 'English as a foreign language' }, keywords: [e.pack, ...(e.tags || []), TYPES[e.type], 'English ' + e.level].filter(Boolean).map(plain).join(', '),
       audience: { '@type': 'EducationalAudience', educationalRole: 'student', audienceType: 'Adult learners of English' },

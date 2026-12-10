@@ -16,6 +16,7 @@ const T = {
   write: ['Write the sentence', 'From a cue to a whole sentence.', { q: '➖  I / hungry', type: "I'm not hungry." }],
   dialogue: ['Conversation', 'Fill in the dialogue, then read it out loud.', { lines: [['A', 'Is it really taller in summer?'], ['B', 'Yes, it ____ !']] }],
   listen: ['Listening', 'Listen to a true story, then answer.', { listen: 'The dog at the station' }],
+  story: ['Short story', 'Read a story. Tap the words you don’t know.', { story: ['On the twentieth of December, my dad came home with a ', 'fish', ' in a plastic bag.'] }],
   spell: ['Listen and write', 'Hear the letters and numbers. Write them.', { q: '▶  “My licence plate is…”', type: 'H12 C1893' }],
 };
 const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
@@ -31,6 +32,7 @@ function card(name, d) {
   else if (d.mem) inner = `<div class="mem">${d.mem.map((c) => `<span class="${c === '?' ? 'back' : ''}">${esc(c === '?' ? '☕' : c)}</span>`).join('')}</div>`;
   else if (d.note) inner = `<p class="q">${esc(d.q)}</p><div class="opt typed">🎙  ${esc(d.note)}</div>`;
   else if (d.lines) inner = d.lines.map(([s, l]) => `<div class="line"><b>${s}</b><span>${esc(l)}</span></div>`).join('');
+  else if (d.story) inner = `<p class="q" style="font-family:Gelasio,serif;font-weight:400;line-height:1.6">${esc(d.story[0])}<span style="background:#F5C842;border-radius:4px;padding:0 3px">${esc(d.story[1])}</span>${esc(d.story[2])}</p><div class="opt"><b>fish</b> · an animal that lives in water <i style="opacity:.6">· I give up</i></div>`;
   else if (d.listen) inner = `<div class="play"><span>▶</span><div class="bar"><i></i></div></div><p class="q sm">${esc(d.listen)}</p>`;
   return `<div class="card"><div class="ch">▶ ${esc(name.toUpperCase())}</div><div class="cb">${inner}</div></div>`;
 }
