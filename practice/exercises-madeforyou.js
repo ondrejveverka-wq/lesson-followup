@@ -82,6 +82,42 @@ const ADD = {
       ['Would you like to go on a real safari? What could stop you?', 'I would love to, provided that I could afford it. Unless the flights get cheaper, though, it will stay a dream.', 'provided that · unless · owing to'],
     ],
   },
+  'extreme-adj-match-2': {
+    type: 'match', level: 'B1', pack: 'Extreme adjectives: freezing, starving, huge', area: 'vocab', tags: ['adjectives'],
+    title: 'very cold = freezing · Volume 2',
+    description: 'More strong words that already mean "very".',
+    instructions: 'Tap the normal words, then the strong adjective with the same meaning.',
+    pairs: [
+      ['very happy', 'delighted'],
+      ['very good', 'brilliant'],
+      ['very funny', 'hilarious'],
+      ['very clean', 'spotless'],
+      ['very surprised', 'astonished'],
+      ['very crowded', 'packed'],
+      ['very beautiful', 'gorgeous'],
+      ['very interesting', 'fascinating'],
+      ['very wet', 'soaked'],
+      ['very old', 'ancient'],
+    ],
+  },
+  'dispatch-match-2': {
+    type: 'match', level: 'B1', pack: 'Dispatch Desk', area: 'vocab', tags: ['logistics'],
+    title: 'Logistics words · Volume 2',
+    description: 'More words from the warehouse and the road.',
+    instructions: 'Tap a word, then its meaning.',
+    pairs: [
+      ['a warehouse', 'a large building where goods are stored'],
+      ['a forklift', 'a small vehicle that lifts heavy loads'],
+      ['a delivery note', 'a paper listing what arrives with the goods'],
+      ['a supplier', 'a company that provides goods to another company'],
+      ['a loading bay', 'the place where lorries are filled or emptied'],
+      ['stock', 'goods kept ready to sell or use'],
+      ['a deadline', 'the latest time something must be done'],
+      ['to unload', 'to take goods out of a vehicle'],
+      ['customs', 'the officials who check goods crossing a border'],
+      ['a consignment', 'a group of goods sent together to one buyer'],
+    ],
+  },
 };
 Object.assign(window.EXERCISES = window.EXERCISES || {}, ADD);
 })();
