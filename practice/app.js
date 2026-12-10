@@ -1093,6 +1093,42 @@ function confetti() {
   }
 }
 
+
+/* ---------- HOW TO PLAY: one short line per exercise type, Czech behind the flag (10 Dec 2026, a student did not know what to do) ---------- */
+const HOWTO = {
+  quiz: ['Read the question and tap the answer you think is right. You see at once if it is correct.', 'Přečti si otázku a klepni na odpověď, která je podle tebe správná. Hned uvidíš, jestli je to dobře.'],
+  gap: ['Type the missing word in the gap and press Check.', 'Napiš chybějící slovo do mezery a stiskni Check.'],
+  circle: ['In each sentence, tap the right one of the two forms.', 'V každé větě klepni na ten správný ze dvou tvarů.'],
+  write: ['Write the whole sentence from the words you see, then press Check.', 'Napiš celou větu ze slov, která vidíš, a stiskni Check.'],
+  dialogue: ['Read the conversation and type the missing words in the gaps.', 'Přečti si rozhovor a doplň do mezer chybějící slova.'],
+  listen: ['Press play and listen, then answer the questions. You can listen again.', 'Pusť si nahrávku, poslouchej a odpověz na otázky. Můžeš si ji pustit znovu.'],
+  flip: ['Look at the word and try to remember what it means. Tap the card to turn it over, then say if you knew it.', 'Podívej se na slovo a zkus si vybavit, co znamená. Klepnutím kartu otočíš, pak řekni, jestli jsi ho znal(a).'],
+  speak: ['Read the question and answer it out loud, alone or with a partner. Then compare with a possible answer.', 'Přečti si otázku a odpověz nahlas, sám/sama nebo ve dvojici. Pak si to porovnej s možnou odpovědí.'],
+  wheel: ['Spin the wheel and talk about what it stops on, alone or with a partner.', 'Roztoč kolo a mluv o tom, na čem se zastaví, sám/sama nebo ve dvojici.'],
+  sort: ['Drag each word into the right box, or tap the word and then the box.', 'Přetáhni každé slovo do správného rámečku, nebo klepni na slovo a pak na rámeček.'],
+  order: ['Tap the words in the right order to build the sentence.', 'Klepej na slova ve správném pořadí, aby vznikla věta.'],
+  memory: ['Turn over two cards at a time and find the pairs that belong together.', 'Otáčej vždy dvě karty a najdi dvojice, které k sobě patří.'],
+  match: ['Tap a tile, then tap the tile that goes with it. Find all the pairs.', 'Klepni na kartičku a pak na tu, která k ní patří. Najdi všechny dvojice.'],
+};
+function howtoLine(ex) {
+  const h = HOWTO[ex.type];
+  if (!h) return null;
+  const box = el('div', 'howto');
+  const en = el('p', 'howto-en');
+  en.append(el('b', '', 'How to play: '), document.createTextNode(h[0]));
+  const flag = el('button', 'howto-flag', '🇨🇿');
+  flag.type = 'button';
+  flag.title = 'Česky';
+  flag.setAttribute('aria-label', 'Show this in Czech');
+  flag.setAttribute('aria-expanded', 'false');
+  const cz = el('p', 'howto-cz', h[1]);
+  cz.lang = 'cs';
+  flag.onclick = () => { const on = box.classList.toggle('cz'); flag.setAttribute('aria-expanded', String(on)); };
+  en.prepend(flag);
+  box.append(en, cz);
+  return box;
+}
+
 /* ---------- player page ---------- */
 function startPlayer() {
   const slug = new URLSearchParams(location.search).get('e') || window.EX_SLUG; /* EX_SLUG: the exercise's own page practice/e/<slug>.html (tools/seo/build.js) */
@@ -1149,6 +1185,8 @@ function startPlayer() {
     root.append(fig);
   }
   if (ex.ai) root.append(el('p', 'rule-en', '🤖 A first draft made by AI, just for you. Your teacher will check it.'));
+  const how = howtoLine(ex);
+  if (how) root.append(how);
   if (ex.instructions) root.append(el('p', 'meta', ex.instructions));
   root.append(bar, stage);
 
