@@ -106,3 +106,10 @@ html:not(#z):not(#z) body .badge.t-listen::before{background-image:url("/assets/
 html:not(#z):not(#z) body .badge.t-lessonex::before{background-image:url("/assets/icons/doc.svg")}
 html:not(#z):not(#z) body .badge.t-lesson::before{background-image:url("/assets/icons/tablet.svg")}
 html:not(#z):not(#z) body .ic-qr::before{background-image:url("/assets/icons/qr.svg")}
+
+/* 13. Drawing of Ondřej next to his own words */
+html:not(#z):not(#z) body .me{border-radius:50%;flex:none}
+html:not(#z):not(#z) body .me-line{display:flex!important;gap:14px;align-items:center}
+html:not(#z):not(#z) body .me-line .me{width:72px;height:72px}
+html:not(#z):not(#z) body h2 .me.sm{width:1.5em;height:1.5em;vertical-align:middle;margin:-.2em .35em 0 0}
+@media (max-width:600px){html:not(#z):not(#z) body .me-line{align-items:flex-start}html:not(#z):not(#z) body .me-line .me{width:56px;height:56px}}
