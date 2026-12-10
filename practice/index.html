@@ -40,7 +40,7 @@
 #sec-ls .dl-card{flex:0 1 220px}
 .ex.t-lessoncard{border-left:6px solid var(--c,#1F5FD6)}
 </style>
-<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=18"><script src="brand.js?v=7"></script><script src="../assets/footer.js?v=9" defer></script><link rel="stylesheet" href="../assets/plain.css?v=1">
+<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=18"><script src="brand.js?v=8"></script><script src="../assets/footer.js?v=9" defer></script><link rel="stylesheet" href="../assets/plain.css?v=6">
 </head>
 <body data-sec="practice">
 <noscript><p>Free interactive English exercises for adult learners, A1 to C1. See <a href="all.html">the full list of exercises by level and topic</a> and <a href="../digital/index.html">the digital lessons</a>.</p></noscript>
@@ -49,10 +49,10 @@
 <div class="wrap">
   <section class="bhero">
     <div class="bh-text">
-      <h1>Practise English with your coffee.</h1>
+      <h1>Practise English <em>with your coffee.</em></h1>
       <p class="sub">I'm Ondřej, and I teach English to adults in the Czech Republic. After my lessons I turn what we practised into short games. They are free and need no login: play one on your phone and get a coffee stamp when you get half or more right.</p>
-      <p class="bh-btns"><a class="bh-go" id="surprise" href="#">Pick an exercise for me</a><a class="bh-alt" href="#browse">Browse all</a></p>
-      <p class="pllink"><a href="playlist.html">Playlist for one goal</a><a href="create.html?kind=activity">Create an activity</a><a href="create.html?kind=lesson">Create a lesson</a></p>
+      <p class="bh-btns"><a class="bh-go ic ic-cup" id="surprise" href="#">Pick an exercise for me</a><a class="bh-alt ic ic-search" href="#browse">Browse all</a></p>
+      <p class="pllink"><a class="ic ic-playlist" href="playlist.html">Playlist for one goal</a><a class="ic ic-create" href="create.html?kind=activity">Create an activity</a><a class="ic ic-book" href="create.html?kind=lesson">Create a lesson</a></p>
     </div>
     <div class="bh-demowrap">
     <figure class="bh-demo" id="bhdemo" aria-label="A short demo: a real exercise answering itself">
@@ -82,11 +82,11 @@
     <div class="pend-me">
       <h2>Missing something?</h2>
       <p>I'm Ondřej, an English teacher in the Czech Republic, and I make every exercise here from my own lessons. If you need a topic that isn't here, or you find a mistake, write to me. I read everything.</p>
-      <p class="pend-btns"><a class="bh-go" href="mailto:onrejveverka@gmail.com?subject=Practice%20idea">E-mail me</a><a class="bh-alt" href="mailto:onrejveverka@gmail.com?subject=Mistake%20in%20an%20exercise">Report a mistake</a></p>
+      <p class="pend-btns"><a class="bh-go ic ic-mail" href="mailto:onrejveverka@gmail.com?subject=Practice%20idea">E-mail me</a><a class="bh-alt" href="mailto:onrejveverka@gmail.com?subject=Mistake%20in%20an%20exercise">Report a mistake</a></p>
     </div>
     <aside class="support" id="support">
       <img src="../assets/support-qr.png" alt="QR code for a 50 CZK payment" width="150" height="150" loading="lazy">
-      <div><h2>Support this website</h2><p>Everything here is free. If it helps you or your class, you can send 50 CZK for a coffee. Scan the code in your banking app. It is completely optional.</p></div>
+      <div><h2 class="ic ic-coin">Support this website</h2><p>Everything here is free. If it helps you or your class, you can send 50 CZK for a coffee. Scan the code in your banking app. It is completely optional.</p></div>
     </aside>
   </section>
 </div>
@@ -121,7 +121,7 @@
 <script src="exercises-more.js?v=1"></script>
 <script src="exercises-madeforyou.js?v=1"></script><script src="exercises-new.js?v=1"></script><script src="exercises-photos.js?v=1"></script><script src="photos.js?v=1"></script><script src="exercises-fromlessons.js?v=1"></script>
 <script src="../digital/activities.js?v=3"></script>
-<script src="app.js?v=47"></script>
+<script src="app.js?v=49"></script>
 <script src="../digital/catalog.js?v=11"></script>
 <script>startIndex();window.lfIndex&&lfIndex();window.lfIntro&&lfIntro();
 (function(){var r=document.getElementById("drow"),fb=document.getElementById("lfilters");if(!r||!fb)return;
@@ -135,7 +135,7 @@ var fr=document.createElement("div");fr.className="frow";fr.innerHTML='<span cla
 ["all","A1","A2","B1","B2","C1"].forEach(function(v){if(v!=="all"&&!all.some(function(o){return o.lv.indexOf(v)>=0}))return;var b=document.createElement("button");b.type="button";b.className="fbtn"+(v==="all"?" on":"");b.textContent=v==="all"?"All":v;
 b.onclick=function(){lv=v;bs.querySelectorAll(".fbtn").forEach(function(y){y.classList.toggle("on",y===b)});draw()};bs.append(b)});
 if(all.some(function(o){return o.biz})){var br=document.createElement("div");br.className="frow";br.innerHTML='<span class="flabel">English</span>';var bb=document.createElement("div");bb.className="fbtns";br.append(bb);fb.append(br);
-[["all","Both"],["everyday","Everyday"],["biz","Business"]].forEach(function(p){var b=document.createElement("button");b.type="button";b.className="fbtn"+(p[0]==="all"?" on":"");b.textContent=p[1];b.onclick=function(){bz=p[0];bb.querySelectorAll(".fbtn").forEach(function(y){y.classList.toggle("on",y===b)});draw()};bb.append(b)})}
+[["all","Both"],["everyday","Everyday"],["biz","Business"]].forEach(function(p){var b=document.createElement("button");b.type="button";b.className="fbtn"+(p[0]==="all"?" on":"")+(p[0]==="biz"?" ic ic-briefcase":"");b.textContent=p[1];b.onclick=function(){bz=p[0];bb.querySelectorAll(".fbtn").forEach(function(y){y.classList.toggle("on",y===b)});draw()};bb.append(b)})}
 inp.oninput=function(){q=fold(inp.value.trim());draw()};
 function draw(){r.innerHTML="";var ws=q.split(/\s+/).filter(Boolean);
 var sh=all.filter(function(o){return(lv==="all"||o.lv.indexOf(lv)>=0)&&(bz==="all"||(bz==="biz")===o.biz)&&ws.every(function(w){return o.hay.indexOf(w)>=0})});

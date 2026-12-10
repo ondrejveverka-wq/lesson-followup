@@ -33,7 +33,7 @@
   }
   window.lfCzButton = function () {
     var b = mk('button', 'btn ghost czbtn'); b.type = 'button';
-    var paint = function () { b.innerHTML = '🇨🇿 <span class="lbl">Czech help: </span>' + (czOn() ? 'on' : 'off'); b.setAttribute('aria-pressed', czOn()); };
+    var paint = function () { b.innerHTML = '<img class="czic" src="../assets/icons/czech.svg" alt="" width="20" height="20"> <span class="lbl">Czech help: </span>' + (czOn() ? 'on' : 'off'); b.setAttribute('aria-pressed', czOn()); };
     b.title = 'Show or hide the Czech hints and translations';
     b.onclick = function () { S.set('lf-cz', czOn() ? '0' : '1'); applyCz(); paint(); };
     paint(); return b;

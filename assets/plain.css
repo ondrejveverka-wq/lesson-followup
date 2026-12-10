@@ -2,8 +2,7 @@
    Loaded last. Removes: italic+highlighter headline words, capital eyebrow labels, pill shapes,
    soft shadows on cards, centred teacher pages. Radius scale: buttons 6px, cards 6px, inputs and badges 4px. */
 
-/* 1. Headline words: no italic, no yellow bar */
-html:not(#z):not(#z) body :is(h1,h2,h3,.h-hero,.h-sec) :is(em,span){font-style:normal!important;background:none!important;color:inherit!important;padding:0!important;-webkit-text-fill-color:currentColor!important;font-weight:inherit!important}
+/* 1. (10 Dec) Headline italic + yellow highlight is back: Ondrej likes it. */
 
 /* 2. Small labels: sentence case, no wide spacing */
 html:not(#z):not(#z) body :is(.eyebrow,.bh-kick,.cap,footer h2,.site-foot h2,.lf-foot h2,.bd-rec){text-transform:none!important;letter-spacing:0!important}
@@ -13,13 +12,7 @@ html:not(#z):not(#z) body .eyebrow{font:600 15px/1.3 'DM Sans',system-ui,sans-se
 html:not(#z):not(#z) body :is(.topswitch a,.ts-sub a,.bh-btns a,.pend-btns a,.moreb,.backbtn,.back,.gbtn,.btn,.mini,.lbtn,a.pill,header.nav nav a.pill,.m-top){border-radius:6px!important}
 html:not(#z):not(#z) body :is(input[type=search],input.search,.fsel,select,.libsearch input,.dsearch input){border-radius:4px!important;box-shadow:none!important}
 
-/* 4. Filters as text tabs with an underline */
-html:not(#z):not(#z) body :is(.fbtn,.dlvb,.ptabs button){background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;box-shadow:none!important;padding:6px 2px!important;margin:0 14px 0 0!important;color:inherit!important;opacity:.75;font-weight:500!important;min-height:0!important}
-html:not(#z):not(#z) body :is(.fbtn,.dlvb,.ptabs button):hover{opacity:1}
-html:not(#z):not(#z) body :is(.fbtn.on,.dlvb.on,.ptabs button[aria-selected=true]){border-bottom-color:currentColor!important;opacity:1;font-weight:700!important;background:transparent!important;color:inherit!important}
-html:not(#z):not(#z) body :is(.fbtns,.dlv){gap:2px 0!important}
-html:not(#z):not(#z) body .ptabs{background:transparent!important;border:0!important;border-bottom:1px solid color-mix(in srgb,currentColor 20%,transparent)!important;border-radius:0!important;padding:0!important;box-shadow:none!important;display:flex!important;gap:0!important;width:auto!important}
-html:not(#z):not(#z) body .ptabs button{font-size:17px!important;padding:8px 2px!important;margin-right:22px!important}
+/* 4. (10 Dec) Filters and tabs keep their pill shape again: Ondrej likes the circled active filter. */
 
 /* 5. Tags and badges become plain text */
 html:not(#z):not(#z) body :is(.tag,.badge,.ex .pill,.exhead .pill,.meta span,.more-pics,.chip,.libnav a){border-radius:3px!important;box-shadow:none!important}
@@ -53,3 +46,56 @@ html:not(#z):not(#z) body .pllink a{background:transparent!important;border:0!im
 html:not(#z):not(#z) body .libsec :is(.libblock,.h-sec,.libnote,p){text-align:left!important;margin-left:0!important}
 html:not(#z):not(#z) body.is-tool .h-hero,html:not(#z):not(#z) body[data-sec="tool"] .h-hero{font-size:clamp(34px,5.2vw,64px)!important;max-width:20ch}
 html:not(#z):not(#z) body:is([data-sec="tool"],[data-sec="lessons"]) .h-sec{font-size:clamp(28px,3.4vw,40px)!important}
+
+/* 10. How to play line on every exercise, Czech behind the flag */
+html:not(#z):not(#z) body .howto{margin:4px 0 14px;padding:10px 14px;border-radius:6px;background:color-mix(in srgb,#F5C842 16%,transparent);border-left:4px solid #F5C842;max-width:720px}
+html:not(#z):not(#z) body .howto p{margin:0;font-size:15.5px;line-height:1.5}
+html:not(#z):not(#z) body .howto-en{display:block}
+html:not(#z):not(#z) body .howto-flag{float:right;margin:-2px 0 4px 12px;font-size:18px;line-height:1;padding:4px 8px;border-radius:6px;border:1px solid color-mix(in srgb,currentColor 25%,transparent);background:transparent;cursor:pointer;min-height:32px}
+html:not(#z):not(#z) body .howto.cz .howto-flag{background:#F5C842;border-color:#F5C842}
+html:not(#z):not(#z) body .howto-cz{display:none;margin-top:6px!important;opacity:.85;font-style:italic}
+html:not(#z):not(#z) body .howto.cz .howto-cz,html.cz-on:not(#z):not(#z) body .howto-cz{display:block}
+
+/* 11. (10 Dec, round 3) Playful but handmade: the italic headline word gets a hand-drawn pen stroke
+   instead of the flat highlighter bar, Selected filters stay pills (he found the hand-drawn circle bad, 10 Dec). */
+html:not(#z):not(#z) body :is(h1,.h-hero,.h-sec) em{font-style:italic!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 22' preserveAspectRatio='none'%3E%3Cpath d='M4 12 C 38 6, 92 4, 142 7 S 188 12, 196 8' fill='none' stroke='%23F5C842' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M16 18 C 62 13, 118 13, 176 15' fill='none' stroke='%23F5C842' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 0 100% / 100% .32em!important;padding:0 .04em .14em!important;color:inherit!important;-webkit-text-fill-color:currentColor!important}
+/* cards: rounder again, and a small lift on hover */
+html:not(#z):not(#z) body :is(.ex,.lc,.dcard){border-radius:16px!important;transition:transform .2s,box-shadow .2s!important}
+html:not(#z):not(#z) body :is(.ex,.lc,.dcard):hover{transform:translateY(-3px) rotate(-.4deg)!important;box-shadow:0 10px 22px -14px rgba(14,26,51,.45)!important}
+html:not(#z):not(#z) body .ex .exph,html:not(#z):not(#z) body .lc img{border-radius:15px 15px 0 0!important}
+@media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body :is(.ex,.lc,.dcard):hover{transform:none!important}}
+
+/* 12. Custom picture icons (assets/icons, own set in the style of the exercise pictures) instead of emoji */
+html:not(#z):not(#z) body .ic::before{content:"";display:inline-block;width:1.35em;height:1.35em;margin:-.2em .45em -.25em 0;background:no-repeat center/contain;vertical-align:middle;flex:none}
+html:not(#z):not(#z) body .ic-cup::before{background-image:url("/assets/icons/cup.svg")}
+html:not(#z):not(#z) body .ic-search::before{background-image:url("/assets/icons/search.svg")}
+html:not(#z):not(#z) body .ic-playlist::before{background-image:url("/assets/icons/playlist.svg")}
+html:not(#z):not(#z) body .ic-create::before{background-image:url("/assets/icons/create.svg")}
+html:not(#z):not(#z) body .ic-book::before{background-image:url("/assets/icons/book.svg")}
+html:not(#z):not(#z) body .ic-mail::before{background-image:url("/assets/icons/mail.svg")}
+html:not(#z):not(#z) body .ic-coin::before{background-image:url("/assets/icons/coin.svg")}
+html:not(#z):not(#z) body .ic-briefcase::before{background-image:url("/assets/icons/briefcase.svg")}
+html:not(#z):not(#z) body .ic-present::before{background-image:url("/assets/icons/present.svg")}
+html:not(#z):not(#z) body .ic-restart::before{background-image:url("/assets/icons/restart.svg")}
+html:not(#z):not(#z) body .pllink a.ic{display:inline-flex;align-items:center}
+html:not(#z):not(#z) body h2.ic::before{width:1.1em;height:1.1em}
+html:not(#z):not(#z) body .lfqr-btn::before{content:"";display:inline-block;width:1.25em;height:1.25em;margin:-.2em .4em -.25em 0;vertical-align:middle;background:url("/assets/icons/qr.svg") no-repeat center/contain}
+html:not(#z):not(#z) body .czic{vertical-align:-5px;margin-right:2px}
+html:not(#z):not(#z) body .howto-flag img{display:block}
+html:not(#z):not(#z) body .badge::before{content:"";display:inline-block;width:15px;height:15px;margin:-2px 5px -3px 0;vertical-align:middle;background:no-repeat center/contain;opacity:1}
+html:not(#z):not(#z) body .badge.t-quiz::before{background-image:url("/assets/icons/quiz.svg")}
+html:not(#z):not(#z) body .badge.t-gap::before{background-image:url("/assets/icons/gap.svg")}
+html:not(#z):not(#z) body .badge.t-match::before{background-image:url("/assets/icons/match.svg")}
+html:not(#z):not(#z) body .badge.t-flip::before{background-image:url("/assets/icons/flip.svg")}
+html:not(#z):not(#z) body .badge.t-wheel::before{background-image:url("/assets/icons/wheel.svg")}
+html:not(#z):not(#z) body .badge.t-sort::before{background-image:url("/assets/icons/sort.svg")}
+html:not(#z):not(#z) body .badge.t-order::before{background-image:url("/assets/icons/order.svg")}
+html:not(#z):not(#z) body .badge.t-memory::before{background-image:url("/assets/icons/memory.svg")}
+html:not(#z):not(#z) body .badge.t-speak::before{background-image:url("/assets/icons/speak.svg")}
+html:not(#z):not(#z) body .badge.t-circle::before{background-image:url("/assets/icons/circle.svg")}
+html:not(#z):not(#z) body .badge.t-write::before{background-image:url("/assets/icons/write.svg")}
+html:not(#z):not(#z) body .badge.t-dialogue::before{background-image:url("/assets/icons/speak.svg")}
+html:not(#z):not(#z) body .badge.t-listen::before{background-image:url("/assets/icons/listen.svg")}
+html:not(#z):not(#z) body .badge.t-lessonex::before{background-image:url("/assets/icons/doc.svg")}
+html:not(#z):not(#z) body .badge.t-lesson::before{background-image:url("/assets/icons/tablet.svg")}
+html:not(#z):not(#z) body .ic-qr::before{background-image:url("/assets/icons/qr.svg")}
