@@ -43,6 +43,7 @@ const TYPES = {
   dialogue: 'Conversation',
   listen: 'Listening',
   spell: 'Listen and write',
+  story: 'Short story',
   lessonex: 'From a lesson',
   lesson: 'Whole lesson',
 };
@@ -1353,6 +1354,7 @@ const HOWTO = {
   order: ['Tap the words in the right order to build the sentence.', 'Klepej na slova ve správném pořadí, aby vznikla věta.'],
   spell: ['Press Listen. Write the letters or numbers you hear, then press Check. You can listen again, slower, or with another voice.', 'Stiskni Listen. Napiš písmena nebo čísla, která slyšíš, a stiskni Check. Můžeš si to pustit znovu, pomaleji nebo jiným hlasem.'],
   memory: ['Turn over two cards at a time and find the pairs that belong together.', 'Otáčej vždy dvě karty a najdi dvojice, které k sobě patří.'],
+  story: ['Read the story. Tap any word you don’t know: you get the meaning in English. At the end, answer the questions and tell your teacher what you think.', 'Přečti si příběh. Klepni na slovo, které neznáš: uvidíš jeho význam v angličtině. Na konci odpověz na otázky a napiš učiteli, co si o příběhu myslíš.'],
   match: ['Tap a tile, then tap the tile that goes with it. Find all the pairs.', 'Klepni na kartičku a pak na tu, která k ní patří. Najdi všechny dvojice.'],
 };
 function howtoLine(ex) {
@@ -1459,6 +1461,8 @@ function startPlayer() {
         box.append(st);
       }
       if (!sc) box.append(el('p', '', msg));
+      if (sc && sc.box) box.append(sc.box); /* story: words you didn't know + practice (story.js) */
+      const rep = () => (sc && sc.report ? '\n\n' + sc.report() : '');
       if (ex.rule) {
         const r = el('div', 'rulebox');
         r.append(el('p', 'rulehd', 'The rule'));
@@ -1493,7 +1497,7 @@ function startPlayer() {
           const go = el('a', 'btn go', `➕ More like this: Volume ${vN} →`); go.href = 'e/' + encodeURIComponent(v2) + '.html'; nextB.remove(); row.append(go);
         }
         const more = el('button', 'btn ghost', `➕ More like this (Volume ${vN})`);
-        if (window.EXERCISES[v2] || ex.ai) more.hidden = true;
+        if (window.EXERCISES[v2] || ex.ai || ex.mine) more.hidden = true;
         const note = el('p', 'rule-en', '');
         const thanks = () => { more.hidden = true; note.textContent = `I am working on Volume ${vN} of this exercise, just for you.`; };
         let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
@@ -1526,7 +1530,7 @@ function startPlayer() {
       box.append(row, row2);
       if (sc) {
         const mlist = () => (missed.length ? '\n\nMistakes:\n' + missed.slice(0, 60).map((m, i) => `${i + 1}. ${m}`).join('\n') + (missed.length > 60 ? `\n… and ${missed.length - 60} more` : '') : (sc.wrong && ex.type === 'memory' ? '\n\n(Memory game: wrong tries are not listed.)' : ''));
-        const scoreText = (name) => [`Name: ${name || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`, `Code: ${autoCode}`].join('\n') + mlist();
+        const scoreText = (name) => [`Name: ${name || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`, `Code: ${autoCode}`].join('\n') + mlist() + rep();
         const post = (subject, name, message) => fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject, from_name: 'Lesson Follow-up', name: name || 'A student', message }) }).then((r) => r.json()).then((j) => { if (!j.success) throw 0; });
         if (autoCode) {
@@ -1552,7 +1556,8 @@ function startPlayer() {
         } else {
         /* one click: straight to Ondřej's inbox (Web3Forms, no login; the key is public by design) */
         const me = el('details', 'send sendme');
-        me.append(el('summary', '', '📨 Send my score to Ondřej'));
+        me.append(el('summary', '', ex.type === 'story' ? '📨 Send my answers and words to Ondřej' : '📨 Send my score to Ondřej'));
+        if (ex.type === 'story') me.open = true; /* the opinion text is written for the teacher, so the send box is open */
         const mn = el('input'); Object.assign(mn, { type: 'text', placeholder: 'Your surname', autocomplete: 'name' });
         try { mn.value = localStorage.getItem('lf-name') || ''; } catch (e) {}
         const mm = el('input'); Object.assign(mm, { type: 'text', placeholder: 'A message (optional)' });
@@ -1562,7 +1567,7 @@ function startPlayer() {
           const name = mn.value.trim();
           if (!name) { mo.textContent = 'Please write your surname first.'; mn.focus(); return; }
           try { localStorage.setItem('lf-name', name); } catch (e) {}
-          const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + (mm.value.trim() ? '\n\nMessage:\n' + mm.value.trim() : '');
+          const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep() + (mm.value.trim() ? '\n\nMessage:\n' + mm.value.trim() : '');
           mb.disabled = true; mo.textContent = 'Sending…';
           fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Score: ${name} · ${ex.title} ${sc.right}/${sc.total}`, from_name: 'Lesson Follow-up', name, message: txt }) })
@@ -1586,7 +1591,7 @@ function startPlayer() {
           `Time: ${time}`,
           `Date: ${new Date().toLocaleString()}`,
           `Exercise link: ${location.href.split('#')[0]}`,
-        ].join('\n') + mlist();
+        ].join('\n') + mlist() + rep();
         const subj = () => `My score: ${ex.title} ${sc.right}/${sc.total}`;
         const ok = () => {
           const v = to.value.trim();
