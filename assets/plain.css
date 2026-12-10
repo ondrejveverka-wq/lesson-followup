@@ -120,3 +120,6 @@ html:not(#z):not(#z) body .spldiff i.n{background:#D9472B}
 html:not(#z):not(#z) body .splscript{margin:10px auto 4px;max-width:620px;padding:10px 14px;border-left:4px solid var(--ly);background:var(--nv-700);border-radius:0 10px 10px 0;text-align:left;color:var(--cream)}
 html:not(#z):not(#z) body .spl .row{justify-content:center}
 @media (max-width:600px){html:not(#z):not(#z) body .splin{font-size:24px}html:not(#z):not(#z) body .splsit{font-size:19px}html:not(#z):not(#z) body .splplay{font-size:18px;padding:12px 22px}}
+/* filter pills: no blue browser focus ring after a click; a yellow ring only for keyboard users (10 Dec 2026) */
+html:not(#z):not(#z) body .fbtn:focus{outline:none}
+html:not(#z):not(#z) body .fbtn:focus-visible{outline:3px solid #F5C842;outline-offset:2px}
