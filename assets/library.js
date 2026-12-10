@@ -631,6 +631,21 @@ var LIB=[
 "u": "https://www.ucitelnice.cz/produkt/121998"
 },
 {
+"id": "art-crime-files-2",
+"k": "bundle",
+"dig": "digital/lesson.html?l=art-crime-2",
+"t": "Art Crime Files, Case 2: The Empty Frames",
+"m": "B1+-B2 · listening + speaking",
+"d": "The 1990 Boston museum theft told as a detective file. Two lessons: a story in four audio parts, five discovery verbs and must have / might have / can't have. Inside: Student Book, Teacher Book, Teacher Guide (colour and black and white), audio.",
+"img": "assets/thumbs/art-crime-files-2.jpg",
+"g": [
+"assets/thumbs/art-crime-files-2.jpg",
+"assets/thumbs/inside/art-crime-files-2-1.jpg",
+"assets/thumbs/inside/art-crime-files-2-2.jpg",
+"assets/thumbs/inside/art-crime-files-2-3.jpg"
+]
+},
+{
 "id": "mr-fox",
 "k": "bundle",
 "dig": "digital/lesson.html?l=mr-fox",
