@@ -43,7 +43,7 @@ const TYPES = {
   dialogue: 'Conversation',
   listen: 'Listening',
   spell: 'Listen and write',
-  story: 'Short story',
+  story: 'Reading',
   lessonex: 'From a lesson',
   lesson: 'Whole lesson',
 };
