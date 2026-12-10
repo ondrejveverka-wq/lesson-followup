@@ -4,13 +4,13 @@
 
 Good to know:
 - Every exercise has its own page and link, which a teacher can send to a student or show as a QR code in class.
-- Exercise types: Multiple choice, Gap fill, Matching, Flip cards, Spin the wheel, Sorting, Word order, Memory game, Speaking, Choose the right form, Write the sentence, Conversation, Listening, Listen and write.
+- Exercise types: Multiple choice, Gap fill, Matching, Flip cards, Spin the wheel, Sorting, Word order, Memory game, Speaking, Choose the right form, Write the sentence, Conversation, Listening, Listen and write, Reading.
 - Levels: A1 beginner, A2 elementary, B1 intermediate, B2 upper-intermediate, C1 advanced. Many exercises focus on mistakes Czech speakers often make.
 - Free to use for learning and teaching. Please do not resell the materials.
 
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
-- [All 656 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 658 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 43 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Free lesson plans for teachers](https://lessonfollowup.com/lessons.html)
 - [Lesson Follow-up tool for teachers](https://lessonfollowup.com/tool.html)
@@ -386,6 +386,7 @@ Good to know:
 - [Cooking verbs in photos](https://lessonfollowup.com/practice/e/photo-cooking.html): Matching, Cooking: verbs and recipes. What is the cook doing? Match the photo and the verb.
 - [Places in town (photos)](https://lessonfollowup.com/practice/e/photo-town.html): Multiple choice, In town: places and directions. Where can you do it? Look at the photo and choose.
 - [Describe the photo (speaking)](https://lessonfollowup.com/practice/e/photo-describe-speak.html): Speaking, Speaking prompts. Look at the photo and talk about it for one minute.
+- [The fish in the bath](https://lessonfollowup.com/practice/e/story-fish-in-the-bath-a2.html): Reading, Short stories. Four days before Christmas, Dad comes home with a live fish in a plastic bag. Somebody has to kill it.
 
 ## Exercises B1 (intermediate)
 - [Phrasal verbs](https://lessonfollowup.com/practice/e/phrasal-verbs.html): Matching. Match each phrasal verb with its meaning.
@@ -565,6 +566,7 @@ Good to know:
 - [Martin and the AI agent](https://lessonfollowup.com/practice/e/lwai-b1-story.html): Choose the right form, Linking words: contrast and AI. Martin asked an AI agent to plan a weekend in Lisbon. Read the story one sentence at a time.
 - [Join the two sentences: but, although, though, however](https://lessonfollowup.com/practice/e/lwai-b1-write.html): Write the sentence, Linking words: contrast and AI. Make one idea from two sentences. Keep the order of the ideas.
 - [used to or was used to? Common mistakes](https://lessonfollowup.com/practice/e/usa-usedto-mistakes.html): Choose the right form, The Overlooked Story of America. Czech speakers often add “was” (býval jsem zvyklý). Pick the right form.
+- [Sixteen minutes](https://lessonfollowup.com/practice/e/story-sixteen-minutes-b1.html): Reading, Short stories. Lukáš answers phones in Brno for an English energy company, and every call is timed. Then an old man from Sunderland starts calling every Tuesday.
 
 ## Exercises B2 (upper-intermediate)
 - [Everyday idioms](https://lessonfollowup.com/practice/e/everyday-idioms.html): Matching. Match the idiom with what it means.
