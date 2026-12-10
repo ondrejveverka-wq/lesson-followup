@@ -1116,7 +1116,8 @@ function howtoLine(ex) {
   const box = el('div', 'howto');
   const en = el('p', 'howto-en');
   en.append(el('b', '', 'How to play: '), document.createTextNode(h[0]));
-  const flag = el('button', 'howto-flag', '🇨🇿');
+  const flag = el('button', 'howto-flag');
+  flag.append(Object.assign(el('img'), { src: '../assets/icons/czech.svg', alt: '', width: 22, height: 22 }));
   flag.type = 'button';
   flag.title = 'Česky';
   flag.setAttribute('aria-label', 'Show this in Czech');
@@ -1155,7 +1156,7 @@ function startPlayer() {
   const fs = el('button', 'btn ghost', '⛶');
   fs.title = 'Full screen';
   fs.onclick = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen());
-  const pres = el('button', 'btn ghost presbtn', 'Present');
+  const pres = el('button', 'btn ghost presbtn ic ic-present', 'Present');
   pres.title = 'Present: big and clean, for a projector or a shared screen';
   pres.onclick = () => {
     const on = document.body.classList.toggle('present');
@@ -1163,10 +1164,10 @@ function startPlayer() {
     if (on && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
     if (!on && document.fullscreenElement) document.exitFullscreen();
   };
-  const redo = el('button', 'btn ghost'); redo.innerHTML = '↺ <span class="lbl">Start again</span>';
+  const redo = el('button', 'btn ghost ic ic-restart'); redo.innerHTML = '<span class="lbl">Start again</span>';
   redo.title = 'Start this exercise again from the beginning';
   redo.onclick = () => location.reload();
-  const qrb = el('button', 'btn ghost qrbtn'); qrb.innerHTML = '▦ <span class="lbl">Show </span>QR';
+  const qrb = el('button', 'btn ghost qrbtn ic ic-qr'); qrb.innerHTML = '<span class="lbl">Show </span>QR';
   qrb.title = 'Show a QR code of this exercise, so a class can scan it and play on their phones';
   qrb.onclick = () => window.lfShowQR && window.lfShowQR();
   const czb = window.lfCzButton ? window.lfCzButton() : el('span');

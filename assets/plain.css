@@ -71,3 +71,38 @@ html:not(#z):not(#z) body .ex .exph,html:not(#z):not(#z) body .lc img{border-rad
 @media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body :is(.ex,.lc,.dcard):hover{transform:none!important}}
 html:not(#z):not(#z) body .ptabs{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
 html:not(#z):not(#z) body .ptabs button{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:9px 18px!important;font-size:17px!important;color:inherit!important;opacity:.75}
+
+/* 12. Custom picture icons (assets/icons, own set in the style of the exercise pictures) instead of emoji */
+html:not(#z):not(#z) body .ic::before{content:"";display:inline-block;width:1.35em;height:1.35em;margin:-.2em .45em -.25em 0;background:no-repeat center/contain;vertical-align:middle;flex:none}
+html:not(#z):not(#z) body .ic-cup::before{background-image:url("/assets/icons/cup.svg")}
+html:not(#z):not(#z) body .ic-search::before{background-image:url("/assets/icons/search.svg")}
+html:not(#z):not(#z) body .ic-playlist::before{background-image:url("/assets/icons/playlist.svg")}
+html:not(#z):not(#z) body .ic-create::before{background-image:url("/assets/icons/create.svg")}
+html:not(#z):not(#z) body .ic-book::before{background-image:url("/assets/icons/book.svg")}
+html:not(#z):not(#z) body .ic-mail::before{background-image:url("/assets/icons/mail.svg")}
+html:not(#z):not(#z) body .ic-coin::before{background-image:url("/assets/icons/coin.svg")}
+html:not(#z):not(#z) body .ic-briefcase::before{background-image:url("/assets/icons/briefcase.svg")}
+html:not(#z):not(#z) body .ic-present::before{background-image:url("/assets/icons/present.svg")}
+html:not(#z):not(#z) body .ic-restart::before{background-image:url("/assets/icons/restart.svg")}
+html:not(#z):not(#z) body .pllink a.ic{display:inline-flex;align-items:center}
+html:not(#z):not(#z) body h2.ic::before{width:1.1em;height:1.1em}
+html:not(#z):not(#z) body .lfqr-btn::before{content:"";display:inline-block;width:1.25em;height:1.25em;margin:-.2em .4em -.25em 0;vertical-align:middle;background:url("/assets/icons/qr.svg") no-repeat center/contain}
+html:not(#z):not(#z) body .czic{vertical-align:-5px;margin-right:2px}
+html:not(#z):not(#z) body .howto-flag img{display:block}
+html:not(#z):not(#z) body .badge::before{content:"";display:inline-block;width:15px;height:15px;margin:-2px 5px -3px 0;vertical-align:middle;background:no-repeat center/contain;opacity:1}
+html:not(#z):not(#z) body .badge.t-quiz::before{background-image:url("/assets/icons/quiz.svg")}
+html:not(#z):not(#z) body .badge.t-gap::before{background-image:url("/assets/icons/gap.svg")}
+html:not(#z):not(#z) body .badge.t-match::before{background-image:url("/assets/icons/match.svg")}
+html:not(#z):not(#z) body .badge.t-flip::before{background-image:url("/assets/icons/flip.svg")}
+html:not(#z):not(#z) body .badge.t-wheel::before{background-image:url("/assets/icons/wheel.svg")}
+html:not(#z):not(#z) body .badge.t-sort::before{background-image:url("/assets/icons/sort.svg")}
+html:not(#z):not(#z) body .badge.t-order::before{background-image:url("/assets/icons/order.svg")}
+html:not(#z):not(#z) body .badge.t-memory::before{background-image:url("/assets/icons/memory.svg")}
+html:not(#z):not(#z) body .badge.t-speak::before{background-image:url("/assets/icons/speak.svg")}
+html:not(#z):not(#z) body .badge.t-circle::before{background-image:url("/assets/icons/circle.svg")}
+html:not(#z):not(#z) body .badge.t-write::before{background-image:url("/assets/icons/write.svg")}
+html:not(#z):not(#z) body .badge.t-dialogue::before{background-image:url("/assets/icons/speak.svg")}
+html:not(#z):not(#z) body .badge.t-listen::before{background-image:url("/assets/icons/listen.svg")}
+html:not(#z):not(#z) body .badge.t-lessonex::before{background-image:url("/assets/icons/doc.svg")}
+html:not(#z):not(#z) body .badge.t-lesson::before{background-image:url("/assets/icons/tablet.svg")}
+html:not(#z):not(#z) body .ic-qr::before{background-image:url("/assets/icons/qr.svg")}
