@@ -4,13 +4,13 @@
 
 Good to know:
 - Every exercise has its own page and link, which a teacher can send to a student or show as a QR code in class.
-- Exercise types: Multiple choice, Gap fill, Matching, Flip cards, Spin the wheel, Sorting, Word order, Memory game, Speaking, Choose the right form, Write the sentence, Conversation, Listening.
+- Exercise types: Multiple choice, Gap fill, Matching, Flip cards, Spin the wheel, Sorting, Word order, Memory game, Speaking, Choose the right form, Write the sentence, Conversation, Listening, Listen and write.
 - Levels: A1 beginner, A2 elementary, B1 intermediate, B2 upper-intermediate, C1 advanced. Many exercises focus on mistakes Czech speakers often make.
 - Free to use for learning and teaching. Please do not resell the materials.
 
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
-- [All 641 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 654 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 43 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Free lesson plans for teachers](https://lessonfollowup.com/lessons.html)
 - [Lesson Follow-up tool for teachers](https://lessonfollowup.com/tool.html)
@@ -158,6 +158,16 @@ Good to know:
 - [Step 2 · Write: What’s happening now?](https://lessonfollowup.com/practice/e/steps-pc-2.html): Write the sentence, Step by step: present continuous (I’m doing). From a cue to a whole sentence.
 - [Step 3 · Conversation: Over Africa](https://lessonfollowup.com/practice/e/steps-pc-3.html): Conversation, Step by step: present continuous (I’m doing). A live camera in space.
 - [Sorry, the train was early!](https://lessonfollowup.com/practice/e/listen-train-a1.html): Listening, Listening: true stories. A train in Japan leaves 20 seconds early. What does the company do?
+- [Level 1: letters A to M](https://lessonfollowup.com/practice/e/spell-letters-a-m.html): Listen and write, Spelling and numbers. Listen to the letters A to M and write them. One letter first, then two, then three.
+- [Level 1: letters N to Z](https://lessonfollowup.com/practice/e/spell-letters-n-z.html): Listen and write, Spelling and numbers. Listen to the letters N to Z and write them. Watch out for R, W and Y.
+- [Level 1: the whole alphabet](https://lessonfollowup.com/practice/e/spell-letters-all.html): Listen and write, Spelling and numbers. Letters from A to Z, three or four at a time, like when someone spells a word.
+- [Level 1: tricky letters (A E I, G J, R Y)](https://lessonfollowup.com/practice/e/spell-letters-tricky.html): Listen and write, Spelling and numbers. The letters Czech speakers mix up most: A, E, I, G, J, R, Y, H, U, W, Q and K.
+- [Level 1: numbers 0 to 20](https://lessonfollowup.com/practice/e/spell-numbers-0-20.html): Listen and write, Spelling and numbers. Listen to the numbers from zero to twenty and write them in digits.
+- [Level 1: 13 or 30? 15 or 50?](https://lessonfollowup.com/practice/e/spell-numbers-teens-tens.html): Listen and write, Spelling and numbers. Thirteen or thirty? Fifteen or fifty? Listen for the end of the word and write the number.
+- [Level 1: numbers 1 to 100](https://lessonfollowup.com/practice/e/spell-numbers-20-100.html): Listen and write, Spelling and numbers. Numbers like 1, 8, 9, 99. Listen and write them in digits.
+- [Level 2: new orders today (H12, C18, 3J)](https://lessonfollowup.com/practice/e/spell-codes-orders.html): Listen and write, Spelling and numbers. At work in logistics: new orders arrived today. Listen to the short order codes and write them.
+- [Level 2: in the warehouse (shelf B7)](https://lessonfollowup.com/practice/e/spell-codes-warehouse.html): Listen and write, Spelling and numbers. Logistics English: where is it in the warehouse? Listen to the shelf and gate codes and write them.
+- [Level 2: spell the name (on the phone)](https://lessonfollowup.com/practice/e/spell-names-booking.html): Listen and write, Spelling and numbers. Someone says their surname and spells it, like on the phone at a hotel or an office. Write the name.
 - [At the café: what is it? (photos)](https://lessonfollowup.com/practice/e/photo-cafe-menu.html): Multiple choice, Food and drink. Look at the photo and choose the right word from the menu.
 - [Clothes in photos](https://lessonfollowup.com/practice/e/photo-clothes.html): Flip cards, Clothes. Look at the photo, say the word, then flip the card.
 
@@ -350,6 +360,9 @@ Good to know:
 - [Step 2 · Write: Life experiences](https://lessonfollowup.com/practice/e/steps-pp-2.html): Write the sentence, Step by step: present perfect (Have you ever…?). From a cue to a whole sentence.
 - [Step 3 · Conversation: Bananas are berries](https://lessonfollowup.com/practice/e/steps-pp-3.html): Conversation, Step by step: present perfect (Have you ever…?). A fact that surprises everyone.
 - [The dog at the station](https://lessonfollowup.com/practice/e/listen-hachiko-a2.html): Listening, Listening: true stories. Anna is back from Tokyo. The thing she remembers best is… a dog.
+- [Level 3: licence plates (a phone call)](https://lessonfollowup.com/practice/e/spell-calls-licence-plates.html): Listen and write, Spelling and numbers. Drivers call the warehouse and say their licence plate, like H12 C1893. Listen and write the whole plate.
+- [Level 3: phone numbers (call me back)](https://lessonfollowup.com/practice/e/spell-calls-phone-numbers.html): Listen and write, Spelling and numbers. Colleagues and customers leave their phone numbers. Listen to the call and write the number.
+- [Level 3: tracking numbers (where is my parcel?)](https://lessonfollowup.com/practice/e/spell-calls-tracking.html): Listen and write, Spelling and numbers. Customers call about their parcels and read the long tracking number. Listen and write it.
 - [Numbers in order: 1st, 2nd, 3rd…](https://lessonfollowup.com/practice/e/rank-ordinals-match.html): Matching, Rankings: first, second, third. Match the short form with the word.
 - [First, second, third: complete the sentence](https://lessonfollowup.com/practice/e/rank-ordinals-gap.html): Gap fill, Rankings: first, second, third. Write the number in words.
 - [Favourite films: read the list](https://lessonfollowup.com/practice/e/rank-films-quiz.html): Multiple choice, Rankings: first, second, third. A made-up list of the top films. Find the right number.
