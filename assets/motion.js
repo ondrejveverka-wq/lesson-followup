@@ -1,9 +1,9 @@
-/* Scroll reveal + back-to-top. Pairs with modern.css. Safe to remove. */
+/* Back-to-top button. The scroll reveal was switched off on purpose (Dec 2026 audit: fading every block in reads as template). */
 (function () {
   if (document.body.classList.contains('dig') && !document.body.classList.contains('dig-index')) return;
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var SEL = '.card,.lc,.fact,.step,.freecard,.ex,.dl-card,.dl,.libblock .h-sec,section .h-sec,.mock,.about p,.inside li,.pack h2';
-  var io = !reduce && 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+  var io = false && 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('m-in'); io.unobserve(e.target); } });
   }, { rootMargin: '0px 0px -6% 0px', threshold: 0.08 }) : null;
 

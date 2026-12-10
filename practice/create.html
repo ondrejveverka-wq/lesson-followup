@@ -33,7 +33,8 @@
 .cerr{color:#b3261e;font-weight:600}
 .hp{position:absolute;left:-9999px}
 </style>
-<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=18"><script src="brand.js?v=7"></script><script src="../assets/footer.js?v=8" defer></script></head>
+<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=3"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=18"><script src="brand.js?v=7"></script><script src="../assets/footer.js?v=9" defer></script><link rel="stylesheet" href="../assets/plain.css?v=1">
+</head>
 <body data-sec="practice">
 <div class="topswitch" role="navigation" aria-label="Choose a section">
 <a class="ts-practice" href="index.html" aria-current="page"><b>Practice</b><span>Exercises and digital lessons for students</span></a><a class="ts-lessons" href="../lessons.html"><b>For teachers</b><span>Lesson plans and the follow-up tool</span></a></div>
@@ -45,8 +46,8 @@
 
  <form id="f" novalidate>
   <div class="kind" role="radiogroup" aria-label="What do you want?">
-   <label><input type="radio" name="kind" value="activity" checked><b>✨ An activity</b><small>One exercise for one problem. About 10–15 minutes.</small></label>
-   <label><input type="radio" name="kind" value="lesson"><b>📚 A whole lesson</b><small>A full lesson: exercises, a rule, speaking. 45–60 minutes.</small></label>
+   <label><input type="radio" name="kind" value="activity" checked><b>An activity</b><small>One exercise for one problem. About 10–15 minutes.</small></label>
+   <label><input type="radio" name="kind" value="lesson"><b>A whole lesson</b><small>A full lesson: exercises, a rule, speaking. 45–60 minutes.</small></label>
   </div>
   <div class="cbox">
    <div class="full">
@@ -85,7 +86,7 @@
  </form>
 
  <div class="cdone" id="done" hidden>
-  <h2>✨ Thank you!</h2>
+  <h2>Thank you!</h2>
   <p id="donetx">The team is working on it, just for you.</p>
   <p><a class="btn ghost backbtn" href="index.html">← Back to Practice</a></p>
  </div>
@@ -153,7 +154,7 @@ window.LF_AI_URL = '';
     }
     function aiDraft() {
       if (!AI || k !== 'activity') return Promise.resolve(null);
-      btn.textContent = '✨ Making your exercise… (about a minute)';
+      btn.textContent = 'Making your exercise… (about a minute)';
       var ctl = window.AbortController ? new AbortController() : null;
       var t = setTimeout(function () { if (ctl) ctl.abort(); }, 120000);
       return fetch(AI, { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: ctl && ctl.signal,
