@@ -1771,7 +1771,7 @@ function startIndex() {
     document.querySelectorAll('.morewrap').forEach((m) => m.remove());
     const plain = query.split(/[\s\/,;+&]+/).filter((w) => w && !SEARCH_SKIP.has(w));
     const words = plain.map(finder), raw = plain.slice().sort().join(' ');
-    const pool = entries.filter(([, ex]) => (type === 'all' || ex.type === type) && (level === 'all' || ex.level === level) && (biz === 'all' || (biz === 'biz' ? busy(ex) : !busy(ex))) && (pack === 'all' || ex.pack === pack));
+    const pool = entries.filter(([, ex]) => (type === 'all' || ex.type === type || (type === 'listen' && (ex.type === 'spell' || (ex.type === 'lessonex' && /listen/i.test(ex.kind || ''))))) && (level === 'all' || ex.level === level) && (biz === 'all' || (biz === 'biz' ? busy(ex) : !busy(ex))) && (pack === 'all' || ex.pack === pack));
     const rank = (any) => pool.map(([slug, ex], i) => [slug, ex, scoreOf(slug, ex, words, raw, any), i]).filter((x) => x[2] > 0).sort((x, y) => y[2] - x[2] || x[3] - y[3]);
     let shown = rank(false), near = false;
     if (!shown.length && words.length > 1) { shown = rank(true).slice(0, 40); near = shown.length > 0; }
