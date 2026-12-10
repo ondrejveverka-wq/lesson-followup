@@ -1860,7 +1860,7 @@ function startIndex() {
     filters.append(row);
   };
   const levels = [...new Set(entries.map(([, e]) => e.level).filter(Boolean))].sort();
-  const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t));
+  const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t)).sort((a, b) => TYPES[a].localeCompare(TYPES[b])); /* A to Z, his ask 10 Dec */
   group('Level', levels, {}, (v) => (level = v));
   /* Business is its own switch, so it combines with a level (A1 + Business) */
   if (entries.some(([, e]) => busy(e))) group('English', ['everyday', 'biz'], { everyday: 'Everyday', biz: 'Business' }, (v) => (biz = v), 'Both');
