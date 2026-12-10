@@ -21,7 +21,7 @@ const playTpl = R('practice/play.html');
 const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx);
 for (const s of [...playTpl.matchAll(/<script src="(exercises[^"?]*\.js)/g)].map((m) => m[1])) vm.runInContext('(function(window){' + R('practice/' + s) + '\n})(window)', ctx);
 const EX = ctx.window.EXERCISES;
-const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', flip: 'Flip cards', wheel: 'Spin the wheel', sort: 'Sorting', order: 'Word order', memory: 'Memory game', speak: 'Speaking', circle: 'Choose the right form', write: 'Write the sentence', dialogue: 'Conversation', listen: 'Listening' };
+const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', flip: 'Flip cards', wheel: 'Spin the wheel', sort: 'Sorting', order: 'Word order', memory: 'Memory game', speak: 'Speaking', circle: 'Choose the right form', write: 'Write the sentence', dialogue: 'Conversation', listen: 'Listening', spell: 'Listen and write' };
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const LEVEL_NAME = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper-intermediate', C1: 'advanced' };
 const slugs = Object.keys(EX).filter((k) => /^[a-z0-9-]+$/.test(k) && !/^ai-/.test(k) && TYPES[EX[k].type]);
@@ -46,6 +46,7 @@ function itemsOf(e) {
     case 'speak': (e.prompts || []).forEach((p) => add(Array.isArray(p) ? p[0] : p)); break;
     case 'dialogue': (e.lines || []).forEach((l) => add(l[0] + ': ' + l[1])); break;
     case 'listen': if (e.before) add(e.before); break;
+    case 'spell': if (e.instructions) add(e.instructions); (e.examples || []).forEach((x) => add('Example: ' + x)); ((e.gen && e.gen.frames) || []).slice(0, 6).forEach((f) => add(f.replace(/\{code\}/g, '…').replace(/\{name\}/g, '…'))); break;
     case 'order': (e.items || []).forEach((i) => { if (i.hint) add('Czech: ' + i.hint); }); break;
   }
   return out.slice(0, 14);

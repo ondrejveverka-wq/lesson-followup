@@ -99,3 +99,24 @@ html:not(#z):not(#z) body .badge.t-listen::before{background-image:url("/assets/
 html:not(#z):not(#z) body .badge.t-lessonex::before{background-image:url("/assets/icons/doc.svg")}
 html:not(#z):not(#z) body .badge.t-lesson::before{background-image:url("/assets/icons/tablet.svg")}
 html:not(#z):not(#z) body .ic-qr::before{background-image:url("/assets/icons/qr.svg")}
+/* ---------- Listen and write (spelling and numbers, type "spell", 10 Dec 2026) ---------- */
+html:not(#z):not(#z) body .badge.t-spell::before{background-image:url("/assets/icons/abc.svg")}
+html:not(#z):not(#z) body .spl{text-align:center}
+html:not(#z):not(#z) body .splsit{margin:0 0 14px;font:italic 500 22px/1.3 'Gelasio',Georgia,serif;color:var(--cream)}
+html:not(#z):not(#z) body .splplayer{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin:6px 0 4px}
+html:not(#z):not(#z) body .splplay{display:inline-flex;align-items:center;gap:10px;font-size:20px;padding:14px 26px;border-radius:999px}
+html:not(#z):not(#z) body .splico{width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='14' fill='%230E1A33'/%3E%3Cpath d='M11 8.5v11l9-5.5z' fill='%23F5C842'/%3E%3C/svg%3E") no-repeat center/contain}
+html:not(#z):not(#z) body .splplay.on .splico{animation:splpulse .9s ease-in-out infinite}
+@keyframes splpulse{50%{transform:scale(1.18)}}
+html:not(#z):not(#z) body .splvname{display:block;min-height:18px;font-size:13px;color:var(--nv-muted);margin:2px 0 8px}
+html:not(#z):not(#z) body .splins{display:flex;flex-direction:column;align-items:center;gap:12px;margin:18px 0 6px}
+html:not(#z):not(#z) body .splrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+html:not(#z):not(#z) body .splno{font-weight:700;color:var(--nv-muted)}
+html:not(#z):not(#z) body .splin{font:700 30px/1.2 'DM Sans',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;min-width:5ch;max-width:100%;padding:8px 12px}
+html:not(#z):not(#z) body .spldiff{display:inline-flex;gap:3px;font:700 18px 'DM Sans',system-ui,sans-serif;color:var(--nv-muted)}
+html:not(#z):not(#z) body .spldiff i{font-style:normal;min-width:1.3em;padding:2px 4px;border-radius:6px;color:#fff}
+html:not(#z):not(#z) body .spldiff i.y{background:#22A05A}
+html:not(#z):not(#z) body .spldiff i.n{background:#D9472B}
+html:not(#z):not(#z) body .splscript{margin:10px auto 4px;max-width:620px;padding:10px 14px;border-left:4px solid var(--ly);background:var(--nv-700);border-radius:0 10px 10px 0;text-align:left;color:var(--cream)}
+html:not(#z):not(#z) body .spl .row{justify-content:center}
+@media (max-width:600px){html:not(#z):not(#z) body .splin{font-size:24px}html:not(#z):not(#z) body .splsit{font-size:19px}html:not(#z):not(#z) body .splplay{font-size:18px;padding:12px 22px}}
