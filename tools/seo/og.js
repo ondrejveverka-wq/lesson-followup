@@ -1,5 +1,5 @@
 /* Share-preview pictures for exercise pages, one per exercise type (assets/og/<type>.png, 1200×630).
-   Same look as assets/og-practice.png. Run once after changing a type: node tools/seo/og.js  (needs Playwright) */
+   Same look as assets/og-practice.png. Run once after changing a type: node tools/seo/og.js [type…]  (needs Playwright) */
 const { chromium } = require('playwright');
 const path = require('path');
 const T = {
@@ -16,6 +16,7 @@ const T = {
   write: ['Write the sentence', 'From a cue to a whole sentence.', { q: '➖  I / hungry', type: "I'm not hungry." }],
   dialogue: ['Conversation', 'Fill in the dialogue, then read it out loud.', { lines: [['A', 'Is it really taller in summer?'], ['B', 'Yes, it ____ !']] }],
   listen: ['Listening', 'Listen to a true story, then answer.', { listen: 'The dog at the station' }],
+  spell: ['Listen and write', 'Hear the letters and numbers. Write them.', { q: '▶  “My licence plate is…”', type: 'H12 C1893' }],
 };
 const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 function card(name, d) {
@@ -57,6 +58,7 @@ const html = (k) => { const [name, sub, d] = T[k]; return `<!doctype html><html>
 ${card(name, d)}<p class="foot"><b>lessonfollowup.com</b> · exercises from real lessons</p></body></html>`; };
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1200, height: 630 } });
-  for (const k of Object.keys(T)) { await p.setContent(html(k), { waitUntil: 'networkidle' }); await p.screenshot({ path: path.join(__dirname, '../../assets/og', k + '.png') }); }
+  const only = process.argv.slice(2); /* node tools/seo/og.js spell  = only that type */
+  for (const k of Object.keys(T).filter((k) => !only.length || only.includes(k))) { await p.setContent(html(k), { waitUntil: 'networkidle' }); await p.screenshot({ path: path.join(__dirname, '../../assets/og', k + '.png') }); }
   await b.close();
 })();

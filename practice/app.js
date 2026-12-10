@@ -42,6 +42,7 @@ const TYPES = {
   write: 'Write the sentence',
   dialogue: 'Conversation',
   listen: 'Listening',
+  spell: 'Listen and write',
   lessonex: 'From a lesson',
   lesson: 'Whole lesson',
 };
@@ -1075,9 +1076,241 @@ function runMemory(ex, stage, h) {
   stage.append(grid);
 }
 
+/* ---------- LISTEN AND WRITE (spelling and numbers): the browser reads letters, numbers and codes aloud, the student types them.
+   Every round is new (made at random from ex.gen), so a beginner can play as many rounds as they need. Added 10 Dec 2026.
+   gen.kind: letters | numbers | codes | calls | names (see practice/exercises-spelling.js) ---------- */
+const SPEAK = (() => {
+  const can = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  const good = /natural|neural|premium|enhanced|google uk english|google us english|daniel|serena|kate|arthur|martha|samantha|karen|moira|libby|sonia|ryan|thomas|maisie|aria|jenny|guy/i;
+  let list = [], idx = -1, keep = [];
+  const load = () => {
+    if (!can) return;
+    const all = speechSynthesis.getVoices().filter((v) => /^en[-_]/i.test(v.lang));
+    const score = (v) => (/en[-_]GB/i.test(v.lang) ? 4 : /en[-_](US|IE|AU)/i.test(v.lang) ? 2 : 0) + (good.test(v.name) ? 5 : 0) + (v.localService ? 0 : 1) - (/compact|novelty|whisper|bad news|good news|kathy|bells|boing|bubbles|cellos|jester|organ|trinoids|zarvox|albert|bahh|fred|junior|ralph|superstar|wobble|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley/i.test(v.name) ? 20 : 0);
+    list = all.filter((v) => score(v) > -5).sort((a, b) => score(b) - score(a));
+    let saved = null; try { saved = localStorage.getItem('lf-voice'); } catch (e) {}
+    const k = list.findIndex((v) => v.name === saved);
+    idx = k >= 0 ? k : list.length ? 0 : -1;
+  };
+  if (can) { load(); speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', load); }
+  return {
+    can,
+    voice: () => list[idx] || null,
+    count: () => list.length,
+    next: () => { if (!list.length) load(); if (!list.length) return null; idx = (idx + 1) % list.length; try { localStorage.setItem('lf-voice', list[idx].name); } catch (e) {} return list[idx]; },
+    stop: () => { if (can) speechSynthesis.cancel(); keep = []; },
+    /* parts: strings, read one after the other with a short pause between them */
+    say: (parts, rate, done) => {
+      if (!can) return;
+      if (!list.length) load();
+      speechSynthesis.cancel();
+      keep = [];
+      const v = list[idx];
+      parts.forEach((t, n) => {
+        const u = new SpeechSynthesisUtterance(t);
+        if (v) u.voice = v;
+        u.lang = (v && v.lang) || 'en-GB';
+        u.rate = rate;
+        if (n === parts.length - 1) u.onend = u.onerror = () => done && done();
+        keep.push(u); /* keep a reference, or Chrome can forget the utterance and never call onend */
+        speechSynthesis.speak(u);
+      });
+      if (speechSynthesis.paused) speechSynthesis.resume();
+    },
+  };
+})();
+window.addEventListener('pagehide', () => SPEAK.stop());
+
+const SPELL_ABC = 'ABCDEFGHJKLMNPRSTUVWXYZ'; /* letters for codes: no I and O (they look like 1 and 0) */
+const rnd = (n) => (Math.random() * n) | 0;
+const pickOne = (a) => a[rnd(a.length)];
+/* a code from a pattern: L = letter, # = digit 0-9, N = digit 1-9, D = number 10-99, anything else stays (a space) */
+function spellCode(pat, abc) {
+  return pat.replace(/[L#ND]/g, (c) => (c === 'L' ? pickOne(abc || SPELL_ABC) : c === '#' ? String(rnd(10)) : c === 'N' ? String(1 + rnd(9)) : String(10 + rnd(90))));
+}
+/* how a code is read aloud. mode 'num': digits together as a number (H12 = "H, 12"); 'digits': one by one (H12 = "H, 1 2") */
+function spellSay(code, mode, slow) {
+  const runs = code.match(/[A-Z]+|[0-9]+/g) || [];
+  const sep = slow ? '. ' : ', ';
+  return runs.map((r) => (/[A-Z]/.test(r) ? r.split('').join(sep) : mode === 'digits' || r.length > 3 ? r.split('').join(slow ? ', ' : ' ') : String(Number(r)) === r ? r : r.split('').join(' '))).join(sep);
+}
+const spellNorm = (s) => String(s).toUpperCase().replace(/[^A-Z0-9]/g, '');
+const NUMWORD = ['zero', 'one', 'two', 'three', 'four', 'five', 'six'];
+
+/* one round of items: { answers: [...], parts: (slow) => [...strings to read], script: 'what was said' } */
+function spellRound(g, rounds) {
+  const out = [];
+  const bag = (pool) => { let b = []; return () => { if (!b.length) b = shuffle(pool.slice()); return b.pop(); }; };
+  const per = (n) => (g.per ? g.per[Math.min(n, g.per.length - 1)] : 1);
+  if (g.kind === 'letters') {
+    const take = bag(g.pool.split(''));
+    for (let n = 0; n < rounds; n++) {
+      const k = per(n), ls = [];
+      while (ls.length < k) { const l = take(); if (!ls.includes(l)) ls.push(l); }
+      const code = ls.join('');
+      out.push({ answers: [code], parts: (slow) => [ls.join(slow ? '. ' : ', ')], script: ls.join(', '), show: [ls.join(' ')] });
+    }
+  } else if (g.kind === 'numbers') {
+    const take = bag(g.pool);
+    for (let n = 0; n < rounds; n++) {
+      const k = per(n), ns = [];
+      while (ns.length < k) { const x = take(); if (!ns.includes(x)) ns.push(x); }
+      out.push({ answers: ns.map(String), parts: () => [ns.join('. ') + '.'], script: ns.join(', '), show: ns.map(String) });
+    }
+  } else if (g.kind === 'names') {
+    const take = bag(g.names), fr = bag(g.frames);
+    for (let n = 0; n < rounds; n++) {
+      const nm = take(), f = fr(), up = nm.toUpperCase();
+      const [a, b = ''] = f.split('{name}');
+      out.push({
+        answers: [up],
+        parts: (slow) => [a + nm + b, up.split('').join(slow ? '. ' : ', ') + '.'],
+        script: (a + nm + b + ' ' + up.split('').join('-') + '.').trim(), show: [nm],
+      });
+    }
+  } else { /* codes and calls: a sentence with one or more codes in it */
+    const fr = bag(g.frames);
+    for (let n = 0; n < rounds; n++) {
+      const f = fr();
+      const k = (f.match(/\{code\}/g) || []).length || 1;
+      const codes = [];
+      while (codes.length < k) { const c = spellCode(pickOne(g.patterns), g.abc); if (!codes.includes(c)) codes.push(c); }
+      const bits = f.split('{code}');
+      out.push({
+        answers: codes.map(spellNorm),
+        parts: (slow) => { const p = []; bits.forEach((t, i) => { if (/[A-Za-z0-9]/.test(t)) p.push(t.trim().replace(/^[,.]\s*/, '')); if (i < codes.length) p.push(spellSay(codes[i], g.say, slow) + '.'); }); return p; },
+        script: bits.map((t, i) => t + (i < codes.length ? codes[i] : '')).join('').replace(/\s+/g, ' ').trim(), show: codes,
+        situation: g.situation ? g.situation : null,
+      });
+    }
+  }
+  return out;
+}
+
+function runSpell(ex, stage, h) {
+  const g = ex.gen;
+  const items = spellRound(g, ex.rounds || 10);
+  let slow = false, fromClick = false;
+  steps(items, h, (s, t) => `${s} / ${t} right first time. Press Start again for a new round.`, (n, st) => {
+    stage.innerHTML = '';
+    SPEAK.stop();
+    const it = items[n];
+    const card = el('div', 'card spl');
+    doneBefore(card, st.before);
+    if (g.situation) card.append(el('p', 'splsit', g.situation));
+    const pl = el('div', 'splplayer');
+    const play = el('button', 'btn go splplay');
+    play.type = 'button';
+    play.innerHTML = '<span class="splico" aria-hidden="true"></span><span>Listen</span>';
+    const slowb = el('button', 'btn ghost', slow ? 'Normal speed' : 'Slower');
+    slowb.type = 'button';
+    const voiceb = el('button', 'btn ghost splvoice', 'Change voice');
+    voiceb.type = 'button';
+    const vname = el('span', 'splvname', '');
+    const showV = () => { const v = SPEAK.voice(); vname.textContent = v ? 'Voice: ' + v.name.replace(/\s*\(.*\)$/, '').replace(/^(Microsoft|Google)\s+/, '') : ''; };
+    const speak = () => {
+      play.classList.add('on');
+      SPEAK.say(it.parts(slow), slow ? 0.62 : 0.88, () => play.classList.remove('on'));
+      setTimeout(showV, 50);
+      const f = ins.find((x) => !x.disabled); if (f && !('ontouchstart' in window)) f.focus();
+    };
+    play.onclick = speak;
+    slowb.onclick = () => { slow = !slow; slowb.textContent = slow ? 'Normal speed' : 'Slower'; speak(); };
+    voiceb.onclick = () => { SPEAK.next(); showV(); speak(); };
+    pl.append(play, slowb, voiceb);
+    card.append(pl, vname);
+    if (!SPEAK.can) card.append(el('p', 'hint', 'This browser cannot read aloud. Open the page in Chrome, Safari or Edge, or ask your teacher to read it: press "Show what it says".'));
+    const list = el('div', 'splins');
+    const ins = [], marks = [];
+    it.answers.forEach((a, i) => {
+      const r = el('div', 'splrow');
+      if (it.answers.length > 1) r.append(el('span', 'splno', (i + 1) + '.'));
+      const inp = el('input', 'gapin splin');
+      Object.assign(inp, { type: 'text', autocomplete: 'off', spellcheck: false, autocapitalize: 'characters', inputMode: /^[0-9]+$/.test(a) ? 'numeric' : 'text' });
+      inp.setAttribute('autocorrect', 'off');
+      inp.setAttribute('aria-label', it.answers.length > 1 ? 'Answer ' + (i + 1) : 'Your answer');
+      inp.style.width = Math.max(5, a.length + 3) + 'ch';
+      const mk = el('span', 'spldiff');
+      r.append(inp, mk); list.append(r); ins.push(inp); marks.push(mk);
+    });
+    card.append(list);
+    const hint = el('p', 'hint', '');
+    const script = el('p', 'splscript', '');
+    script.hidden = true;
+    const row = el('div', 'row');
+    const check = el('button', 'btn', 'Check');
+    const reveal = el('button', 'btn ghost', 'Show answer');
+    reveal.style.display = 'none';
+    const said = el('button', 'btn ghost', 'Show what it says');
+    said.style.display = SPEAK.can ? 'none' : '';
+    said.onclick = () => { script.hidden = false; script.textContent = it.script; said.style.display = 'none'; };
+    row.append(check, reveal, said);
+    card.append(hint, script, row);
+    const navr = st.nav();
+    card.append(navr);
+    let wrong = 0, locked = false;
+    const tried = [];
+    const done = (ok) => {
+      locked = true;
+      ins.forEach((x) => (x.disabled = true));
+      st.record(ok, tried.length ? `${it.answers.join(' ')} · You: ${tried.join(' / ')}` : null);
+      script.hidden = false;
+      script.innerHTML = '';
+      script.append(el('b', '', 'You heard: '), document.createTextNode(it.script));
+      row.innerHTML = '';
+      const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
+      nb.onclick = () => { SPEAK.stop(); fromClick = true; st.next(); };
+      row.append(nb);
+      navr.answered();
+      nb.focus();
+    };
+    /* letters right in the right place = green, wrong = red (only when the length is the same) */
+    const showDiff = (mk, got, want) => {
+      mk.innerHTML = '';
+      if (got.length !== want.length) { mk.textContent = got.length < want.length ? 'Something is missing.' : 'Too many.'; return; }
+      got.split('').forEach((c, i) => mk.append(el('i', c === want[i] ? 'y' : 'n', c)));
+    };
+    check.onclick = () => {
+      if (locked) return;
+      if (ins.every((x) => !x.value.trim())) { hint.textContent = 'Press Listen, then write what you hear.'; return; }
+      let all = true, empty = 0;
+      const typed = [];
+      ins.forEach((inp, i) => {
+        if (inp.disabled) return;
+        const got = spellNorm(inp.value), want = it.answers[i];
+        typed.push(inp.value.trim() || '–');
+        if (got === want) { inp.classList.remove('bad'); inp.classList.add('ok'); inp.disabled = true; marks[i].innerHTML = ''; }
+        else if (!got) { all = false; empty++; inp.classList.remove('bad'); marks[i].innerHTML = ''; }
+        else { all = false; inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad'); showDiff(marks[i], got, want); }
+      });
+      if (all) { hint.textContent = wrong ? '✓ Now it is right.' : '✓ Right!'; done(wrong === 0); return; }
+      if (empty && !ins.some((x) => x.classList.contains('bad'))) { hint.textContent = 'Write something in every box.'; const e1 = ins.find((x) => !x.disabled && !x.value.trim()); if (e1) e1.focus(); return; }
+      wrong++; tried.push(typed.join(', '));
+      hint.textContent = wrong === 1 ? 'Not yet. Listen again and fix the red one.' : 'Listen again, slower. Or show the answer.';
+      if (wrong >= 2) reveal.style.display = '';
+      const first = ins.find((x) => !x.disabled); if (first) first.select();
+    };
+    reveal.onclick = () => {
+      ins.forEach((inp, i) => { if (!inp.disabled) { inp.value = it.show && it.show.length === it.answers.length ? it.show[i] : it.answers[i]; inp.classList.remove('bad'); inp.classList.add('ok'); marks[i].innerHTML = ''; } });
+      hint.textContent = 'Listen once more and read it.';
+      done(false);
+    };
+    ins.forEach((inp, i) => inp.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter') return;
+      e.preventDefault();
+      if (locked) { const go = row.querySelector('.go'); if (go) go.click(); return; }
+      const nx = ins.slice(i + 1).find((x) => !x.disabled && !x.value.trim());
+      if (nx) nx.focus(); else check.click();
+    }));
+    stage.append(card);
+    showV();
+    if (fromClick && SPEAK.can) speak(); /* the next item plays by itself after a tap on Next */
+  });
+}
+
 const RUNNERS = {
   match: runMatch, quiz: runQuiz, gap: runGap, flip: runFlip, circle: runCircle, write: runWrite, dialogue: runDialogue, listen: runListen,
-  wheel: runWheel, sort: runSort, order: runOrder, memory: runMemory, speak: runSpeak,
+  wheel: runWheel, sort: runSort, order: runOrder, memory: runMemory, speak: runSpeak, spell: runSpell,
 };
 
 /* ---------- confetti ---------- */
@@ -1107,6 +1340,7 @@ const HOWTO = {
   wheel: ['Spin the wheel and talk about what it stops on, alone or with a partner.', 'Roztoč kolo a mluv o tom, na čem se zastaví, sám/sama nebo ve dvojici.'],
   sort: ['Drag each word into the right box, or tap the word and then the box.', 'Přetáhni každé slovo do správného rámečku, nebo klepni na slovo a pak na rámeček.'],
   order: ['Tap the words in the right order to build the sentence.', 'Klepej na slova ve správném pořadí, aby vznikla věta.'],
+  spell: ['Press Listen. Write the letters or numbers you hear, then press Check. You can listen again, slower, or with another voice.', 'Stiskni Listen. Napiš písmena nebo čísla, která slyšíš, a stiskni Check. Můžeš si to pustit znovu, pomaleji nebo jiným hlasem.'],
   memory: ['Turn over two cards at a time and find the pairs that belong together.', 'Otáčej vždy dvě karty a najdi dvojice, které k sobě patří.'],
   match: ['Tap a tile, then tap the tile that goes with it. Find all the pairs.', 'Klepni na kartičku a pak na tu, která k ní patří. Najdi všechny dvojice.'],
 };
