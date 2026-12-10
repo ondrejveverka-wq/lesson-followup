@@ -57,20 +57,13 @@ html:not(#z):not(#z) body .howto-cz{display:none;margin-top:6px!important;opacit
 html:not(#z):not(#z) body .howto.cz .howto-cz,html.cz-on:not(#z):not(#z) body .howto-cz{display:block}
 
 /* 11. (10 Dec, round 3) Playful but handmade: the italic headline word gets a hand-drawn pen stroke
-   instead of the flat highlighter bar, and the selected filter is circled like a teacher marks an answer. */
+   instead of the flat highlighter bar, Selected filters stay pills (he found the hand-drawn circle bad, 10 Dec). */
 html:not(#z):not(#z) body :is(h1,.h-hero,.h-sec) em{font-style:italic!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 22' preserveAspectRatio='none'%3E%3Cpath d='M4 12 C 38 6, 92 4, 142 7 S 188 12, 196 8' fill='none' stroke='%23F5C842' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M16 18 C 62 13, 118 13, 176 15' fill='none' stroke='%23F5C842' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 0 100% / 100% .32em!important;padding:0 .04em .14em!important;color:inherit!important;-webkit-text-fill-color:currentColor!important}
-html:not(#z):not(#z) body :is(.fbtn,.dlvb){background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:7px 14px!important;color:inherit!important;opacity:.8;font-weight:600!important;transform:none!important}
-html:not(#z):not(#z) body :is(.fbtn,.dlvb):hover{opacity:1}
-html:not(#z):not(#z) body:not(#y) :is(.fbtn.on,.dlvb.on,.ptabs button[aria-selected=true]){opacity:1!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 50' preserveAspectRatio='none'%3E%3Cpath d='M64 4 C 30 2, 4 12, 5 26 C 6 41, 40 48, 70 46 C 101 44, 117 33, 114 20 C 111 8, 82 2, 46 7' fill='none' stroke='%230E1A33' stroke-width='2.6' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat center / 100% 100%!important;opacity:1;font-weight:700!important;color:inherit!important}
-html.ecb-night:not(#z):not(#z) body:not(#y) :is(.fbtn.on,.dlvb.on,.ptabs button[aria-selected=true]){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 50' preserveAspectRatio='none'%3E%3Cpath d='M64 4 C 30 2, 4 12, 5 26 C 6 41, 40 48, 70 46 C 101 44, 117 33, 114 20 C 111 8, 82 2, 46 7' fill='none' stroke='%23F5C842' stroke-width='2.6' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E")!important}
-html:not(#z):not(#z) body :is(.fbtns,.dlv){gap:2px 2px!important}
 /* cards: rounder again, and a small lift on hover */
 html:not(#z):not(#z) body :is(.ex,.lc,.dcard){border-radius:16px!important;transition:transform .2s,box-shadow .2s!important}
 html:not(#z):not(#z) body :is(.ex,.lc,.dcard):hover{transform:translateY(-3px) rotate(-.4deg)!important;box-shadow:0 10px 22px -14px rgba(14,26,51,.45)!important}
 html:not(#z):not(#z) body .ex .exph,html:not(#z):not(#z) body .lc img{border-radius:15px 15px 0 0!important}
 @media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body :is(.ex,.lc,.dcard):hover{transform:none!important}}
-html:not(#z):not(#z) body .ptabs{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
-html:not(#z):not(#z) body .ptabs button{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:9px 18px!important;font-size:17px!important;color:inherit!important;opacity:.75}
 
 /* 12. Custom picture icons (assets/icons, own set in the style of the exercise pictures) instead of emoji */
 html:not(#z):not(#z) body .ic::before{content:"";display:inline-block;width:1.35em;height:1.35em;margin:-.2em .45em -.25em 0;background:no-repeat center/contain;vertical-align:middle;flex:none}
