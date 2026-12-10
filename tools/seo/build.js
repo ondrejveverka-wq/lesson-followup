@@ -73,6 +73,10 @@ function head({ title, desc, url, image, ld, extra = '' }) {
 const crumbs = (list) => ({ '@type': 'BreadcrumbList', itemListElement: list.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) });
 
 /* ---------- 1. one page per exercise ---------- */
+/* The page carries plain text for Google and AI search; the app replaces it once its scripts have loaded.
+   Hide that text from the first paint when JavaScript runs, so visitors never see it flash (10 Dec 2026).
+   Without JavaScript (and for crawlers reading the HTML) the text stays. */
+const NOFLASH = '<script>document.documentElement.classList.add(\'seo-js\')</script><style>.seo-js .seo-static{display:none}</style>';
 const GEN = '<!-- Made by tools/seo/build.js from practice/play.html. Do not edit: change play.html or the exercise, then run the build. -->';
 if (!/<div class="wrap" id="app"><\/div>/.test(playTpl) || !/<script>startPlayer\(\)<\/script>/.test(playTpl)) throw new Error('play.html changed shape: update tools/seo/build.js');
 const byPack = {};
@@ -100,7 +104,7 @@ ${items.length ? `<ul>${items.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` :
 ${related.length ? `<p>More on this topic: ${related.map((x) => `<a href="e/${x}.html">${esc(plain(EX[x].title))}</a>`).join(' · ')}</p>` : ''}
 </article></div>`;
   let h = playTpl
-    .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN}\n<base href="../">`)
+    .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN}\n<base href="../">\n${NOFLASH}`)
     .replace(/<meta name="robots"[^>]*>\n?/, '')
     .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image: ogImg(e.type), ld }))
     .replace('<div class="wrap" id="app"></div>', body)
@@ -134,7 +138,7 @@ ${parts.map((p) => `<h2>${esc(p.label)}</h2>${p.blocks.length ? `<ul>${p.blocks.
 <p>A free interactive English lesson for adults by Ondřej Veverka, an English teacher. Use it on a projector, a shared screen or one tablet. This page needs JavaScript to play.</p>
 </article></main>`;
   let h = lessonTpl
-    .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN.replace('practice/play.html', 'digital/lesson.html')}\n<base href="../">`)
+    .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN.replace('practice/play.html', 'digital/lesson.html')}\n<base href="../">\n${NOFLASH}`)
     .replace(/<meta name="robots"[^>]*>\n?/, '')
     .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image, ld }))
     .replace(/\n?<meta name="description"[^>]*>/, (m, off, s) => m) /* replaced below */
