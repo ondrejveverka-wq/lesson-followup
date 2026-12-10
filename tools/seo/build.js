@@ -182,7 +182,7 @@ ${listHtml}</main>`)
 W('practice/all.html', allPage);
 
 /* ---------- 4. sitemap.xml ---------- */
-const fixed = ['practice/index.html', 'practice/all.html', 'digital/index.html', 'lessons.html', 'tool.html', 'lesson-halloween-bundle.html', 'lesson-us-history.html', 'lesson-culture-and-corrida.html', 'lesson-what-fuels-you.html', 'practice/playlist.html', 'privacy.html', 'terms.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
+const fixed = ['practice/index.html', 'practice/all.html', 'digital/index.html', 'lessons.html', 'tool.html', 'lesson-halloween-bundle.html', 'lesson-us-history.html', 'lesson-culture-and-corrida.html', 'lesson-what-fuels-you.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
 const urls = [...fixed, ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
