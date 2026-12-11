@@ -1418,7 +1418,16 @@ function startPlayer() {
   qrb.title = 'Show a QR code of this exercise, so a class can scan it and play on their phones';
   qrb.onclick = () => window.lfShowQR && window.lfShowQR();
   const czb = window.lfCzButton ? window.lfCzButton() : el('span');
-  top.append(back, title, el('span', 'spacer'), redo, czb, qrb, pres);
+  /* teacher accounts (assets/teacher.js): "Share as homework" makes a ?h= link whose results go to the teacher's e-mail */
+  const TCH = window.lfTeacher && window.lfTeacher.on ? window.lfTeacher : null;
+  const hwCode = TCH ? TCH.hwCode() : '';
+  let shb = el('span');
+  if (TCH && !hwCode && !ex.ai && !ex.mine && !/^ai-/.test(slug)) {
+    shb = el('button', 'btn ghost sharebtn'); shb.innerHTML = '<span class="lbl">Share as </span>homework';
+    shb.title = 'Teachers: make a homework link. Students\' results come to your e-mail.';
+    shb.onclick = () => TCH.shareDialog({ kind: 'exercise', title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), url: new URL('e/' + encodeURIComponent(slug) + '.html', document.baseURI).href });
+  }
+  top.append(back, title, el('span', 'spacer'), redo, czb, shb, qrb, pres);
   const bar = el('div', 'bar');
   const fill = el('i');
   bar.append(fill);
@@ -1436,6 +1445,7 @@ function startPlayer() {
   const how = howtoLine(ex);
   if (how) root.append(how);
   if (ex.instructions) root.append(el('p', 'meta', ex.instructions));
+  if (hwCode) root.append(el('p', 'meta hwnote', 'Homework from your teacher. When you finish, write your name and press Send: your result goes straight to your teacher.'));
   root.append(bar, stage);
 
   const missed = [];
@@ -1533,7 +1543,33 @@ function startPlayer() {
         const scoreText = (name) => [`Name: ${name || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`, `Code: ${autoCode}`].join('\n') + mlist() + rep();
         const post = (subject, name, message) => fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject, from_name: 'Lesson Follow-up', name: name || 'A student', message }) }).then((r) => r.json()).then((j) => { if (!j.success) throw 0; });
-        if (autoCode) {
+        if (hwCode) {
+          /* a teacher's homework link (?h=): the result goes to that teacher's e-mail through the teacher server, never to Ondřej */
+          let saved = ''; try { saved = localStorage.getItem('lf-name') || ''; } catch (e) {}
+          const hw = el('div', 'send sendme hwsend');
+          const hd = el('p', 'sendhd', 'Send your result to your teacher');
+          hw.append(hd);
+          TCH.shareInfo(hwCode).then((j) => { if (j.teacher) hd.textContent = 'Send your result to your teacher, ' + j.teacher; if (!j.active) { ho.textContent = 'Your teacher has switched this homework link off, so it cannot send.'; hb.disabled = true; } }).catch(() => {});
+          const hn = el('input'); Object.assign(hn, { type: 'text', placeholder: 'Your name', autocomplete: 'name', maxLength: 60 }); hn.value = saved;
+          const hm = el('input'); Object.assign(hm, { type: 'text', placeholder: 'A message for your teacher (optional)', maxLength: 500 });
+          const ho = el('p', 'senderr', '');
+          const hb = el('button', 'btn go', 'Send');
+          let hSent = false;
+          hb.onclick = () => {
+            if (hSent) return;
+            const name = hn.value.trim();
+            if (!name) { ho.textContent = 'Please write your name first, so your teacher knows who you are.'; hn.focus(); return; }
+            try { localStorage.setItem('lf-name', name); } catch (e) {}
+            hSent = true; hb.disabled = true; ho.textContent = 'Sending…';
+            const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep() + (hm.value.trim() ? '\n\nMessage:\n' + hm.value.trim() : '');
+            TCH.send({ code: hwCode, name, subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt })
+              .then((j) => { ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + '. Thank you!'; hb.textContent = '✓ Sent'; })
+              .catch((e) => { hSent = false; hb.disabled = false; ho.textContent = e.message || "It didn't send. Check your internet and try again."; });
+          };
+          const hr = el('div', 'row'); hr.append(hb);
+          hw.append(hn, hm, ho, hr);
+          box.append(hw);
+        } else if (autoCode) {
           /* homework link: the student decides; one press sends score, mistakes and the class code. The name is optional. */
           const subj = `Score [${autoCode}]: ${ex.title} ${sc.right}/${sc.total}`;
           let saved = ''; try { saved = localStorage.getItem('lf-name') || ''; } catch (e) {}
