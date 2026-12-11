@@ -1,0 +1,30 @@
+name = "lessonfollowup-teachers"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# The database. "npx wrangler d1 create lessonfollowup-teachers" prints the database_id: paste it below.
+[[d1_databases]]
+binding = "DB"
+database_name = "lessonfollowup-teachers"
+database_id = "PASTE-THE-ID-HERE"
+
+# Once a day: delete old rate-limit counters and expired sign-ins.
+[triggers]
+crons = ["17 3 * * *"]
+
+[vars]
+# Pages that may call this server, and that teachers may share. The first one is used in e-mail links.
+ALLOWED_ORIGINS = "https://lessonfollowup.com"
+# The Google sign-in "Web client ID" (not secret). Same value as LF_TEACHER.googleClientId in assets/teacher.js.
+GOOGLE_CLIENT_ID = "PASTE-THE-CLIENT-ID-HERE.apps.googleusercontent.com"
+# Who the result e-mails come from (the domain must be verified in Resend).
+MAIL_FROM = "Lesson Follow-up <results@lessonfollowup.com>"
+# Who sees the private teacher counts on teacher.html.
+ADMIN_EMAILS = "onrejveverka@gmail.com"
+# Limits (stop the send button being used for spam). DAILY_CAP matches Resend's free 100 e-mails a day.
+DAILY_CAP = "100"
+PER_LINK_PER_DAY = "60"
+PER_DEVICE_PER_MINUTE = "5"
+PER_DEVICE_PER_DAY = "40"
+SHARES_PER_DAY = "200"
+# The e-mail key is NOT here. Set it with:  npx wrangler secret put RESEND_API_KEY

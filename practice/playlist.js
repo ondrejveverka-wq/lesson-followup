@@ -119,10 +119,24 @@
         const ids = [...ol.querySelectorAll('input:checked')].map((c) => c.value);
         if (!ids.length) { mk.textContent = 'Tick at least one exercise'; setTimeout(() => (mk.textContent = '🔗 Make the link'), 1600); return; }
         const url = base + '?p=' + ids.map(encodeURIComponent).join(',') + '&t=' + encodeURIComponent(v.slice(0, 80));
-        out.hidden = false;
-        $('#link').value = url;
-        $('#open').href = url;
-        out.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        const show = (u, note) => {
+          out.hidden = false;
+          $('#link').value = u;
+          $('#open').href = u;
+          $('#hwnote').innerHTML = note || '';
+          out.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        };
+        /* teacher accounts (assets/teacher.js): signed-in teachers get a ?h= link, so results come to their e-mail */
+        const TCH = window.lfTeacher && window.lfTeacher.on ? window.lfTeacher : null;
+        if (TCH && TCH.signedIn()) {
+          mk.disabled = true; mk.textContent = 'Making the link…';
+          TCH.createShare({ kind: 'playlist', title: 'Playlist: ' + v.slice(0, 80), url })
+            .then((j) => show(url + '&h=' + j.share.code, 'Students\' results from this link come to your e-mail. <a href="' + TCH.pageUrl + '">Your homework links</a>'))
+            .catch((e) => show(url, 'This link works, but results will not come to you: ' + e.message.replace(/[<>&]/g, '')))
+            .then(() => { mk.disabled = false; mk.textContent = '🔗 Make the link'; });
+        } else if (TCH) {
+          show(url, 'Want each student\'s result in your e-mail? <a href="' + TCH.pageUrl + '?next=' + encodeURIComponent(location.href) + '">Sign in as a teacher</a> (free), then make the link again.');
+        } else show(url);
       };
       res.append(mk);
     };
