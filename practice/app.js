@@ -1125,7 +1125,47 @@ const SPEAK = (() => {
     },
   };
 })();
-window.addEventListener('pagehide', () => SPEAK.stop());
+/* REC: recorded natural voices (practice/spell-audio.js, made by tools/audio/build_spell.py, 12 Dec 2026).
+   One <audio> element plays the clips one after the other (one element, so phones allow it after the first tap).
+   If a file can't play, fail() is called and the browser voice (SPEAK) reads it instead. */
+const REC = (() => {
+  const M = window.SPELL_AUDIO || null;
+  const au = M && typeof Audio !== 'undefined' ? new Audio() : null;
+  const ok = !!(M && au && au.canPlayType && au.canPlayType('audio/mpeg'));
+  let token = 0, timer = 0, vi = 0;
+  if (ok) { let sv = null; try { sv = localStorage.getItem('lf-rec-voice'); } catch (e) {} const k = M.voices.findIndex((v) => v.id === sv); if (k >= 0) vi = k; }
+  const stop = () => { token++; clearTimeout(timer); if (au) { au.onended = au.onerror = null; au.pause(); } };
+  return {
+    ok,
+    base: M ? M.base : '',
+    items: (slug) => (ok && slug && M.items[slug]) || null,
+    voice: () => (ok ? M.voices[vi] : null),
+    next: () => { if (!ok) return null; vi = (vi + 1) % M.voices.length; try { localStorage.setItem('lf-rec-voice', M.voices[vi].id); } catch (e) {} return M.voices[vi]; },
+    preload: (seq) => seq.forEach((x) => { const a = new Audio(); a.preload = 'auto'; a.src = x.src; }),
+    stop,
+    /* seq: [{ src, gap (ms of silence after it) }] */
+    play: (seq, rate, done, fail) => {
+      stop();
+      const my = token;
+      let i = 0;
+      const bad = () => { if (my !== token) return; stop(); if (fail) fail(); };
+      const next = () => {
+        if (my !== token) return;
+        if (i >= seq.length) { if (done) done(); return; }
+        const x = seq[i++];
+        au.onended = () => { if (my === token) timer = setTimeout(next, x.gap || 0); };
+        au.onerror = bad;
+        au.src = x.src;
+        au.playbackRate = rate || 1;
+        const pr = au.play();
+        if (pr && pr.catch) pr.catch((e) => { if (!e || e.name !== 'AbortError') bad(); });
+      };
+      next();
+    },
+  };
+})();
+const stopVoices = () => { SPEAK.stop(); REC.stop(); };
+window.addEventListener('pagehide', stopVoices);
 
 const SPELL_ABC = 'ABCDEFGHJKLMNPRSTUVWXYZ'; /* letters for codes: no I and O (they look like 1 and 0) */
 const rnd = (n) => (Math.random() * n) | 0;
@@ -1154,14 +1194,14 @@ function spellRound(g, rounds) {
       const k = per(n), ls = [];
       while (ls.length < k) { const l = take(); if (!ls.includes(l)) ls.push(l); }
       const code = ls.join('');
-      out.push({ answers: [code], parts: (slow) => [ls.join(slow ? '. ' : ', ')], script: ls.join(', '), show: [ls.join(' ')] });
+      out.push({ answers: [code], parts: (slow) => [ls.join(slow ? '. ' : ', ')], script: ls.join(', '), show: [ls.join(' ')], clips: ls.map((l) => l.toLowerCase()), gap: [300, 900] });
     }
   } else if (g.kind === 'numbers') {
     const take = bag(g.pool);
     for (let n = 0; n < rounds; n++) {
       const k = per(n), ns = [];
       while (ns.length < k) { const x = take(); if (!ns.includes(x)) ns.push(x); }
-      out.push({ answers: ns.map(String), parts: () => [ns.join('. ') + '.'], script: ns.join(', '), show: ns.map(String) });
+      out.push({ answers: ns.map(String), parts: () => [ns.join('. ') + '.'], script: ns.join(', '), show: ns.map(String), clips: ns.map(String), gap: [550, 1300] });
     }
   } else if (g.kind === 'names') {
     const take = bag(g.names), fr = bag(g.frames);
@@ -1193,14 +1233,38 @@ function spellRound(g, rounds) {
   return out;
 }
 
+/* a round from the recorded sentences: the next n of the list (it goes round, so every round is different), in random order */
+function spellRecRound(g, slug, rec, n) {
+  let o = 0;
+  try { o = Number(localStorage.getItem('lf-rec-' + slug)) || 0; } catch (e) {}
+  const pick = [];
+  for (let i = 0; i < Math.min(n, rec.length); i++) pick.push(rec[(o + i) % rec.length]);
+  try { localStorage.setItem('lf-rec-' + slug, String((o + pick.length) % rec.length)); } catch (e) {}
+  return shuffle(pick).map((r) => ({
+    answers: r.a, show: r.s, script: r.t, situation: g.situation || null,
+    rec: (slow) => REC.base + slug + '/' + r.f + (slow ? 's' : '') + '.mp3',
+    /* the browser voice, only if the file can't play */
+    parts: (slow) => {
+      let t = r.t;
+      if (g.kind === 'names') { t = t.replace(/\s+[A-Z](-[A-Z])+\.$/, ''); return [t, r.a[0].split('').join(slow ? '. ' : ', ') + '.']; }
+      r.s.forEach((c) => { t = t.replace(c, spellSay(c, g.say, slow)); });
+      return [t];
+    },
+  }));
+}
+
 function runSpell(ex, stage, h) {
   const g = ex.gen;
-  const items = spellRound(g, ex.rounds || 10);
+  const slug = Object.keys(window.EXERCISES || {}).find((k) => window.EXERCISES[k] === ex);
+  const rec = REC.items(slug);
+  const items = rec ? spellRecRound(g, slug, rec, ex.rounds || 10) : spellRound(g, ex.rounds || 10);
+  const canHear = REC.ok || SPEAK.can;
   let slow = false, fromClick = false;
   steps(items, h, (s, t) => `${s} / ${t} right first time. Press Start again for a new round.`, (n, st) => {
     stage.innerHTML = '';
-    SPEAK.stop();
+    stopVoices();
     const it = items[n];
+    const useRec = REC.ok && !!(it.rec || it.clips);
     const card = el('div', 'card spl');
     doneBefore(card, st.before);
     if (g.situation) card.append(el('p', 'splsit', g.situation));
@@ -1213,20 +1277,28 @@ function runSpell(ex, stage, h) {
     const voiceb = el('button', 'btn ghost splvoice', 'Change voice');
     voiceb.type = 'button';
     const vname = el('span', 'splvname', '');
-    const showV = () => { const v = SPEAK.voice(); vname.textContent = v ? 'Voice: ' + v.name.replace(/\s*\(.*\)$/, '').replace(/^(Microsoft|Google)\s+/, '') : ''; };
+    let recFailed = false;
+    const showV = () => {
+      if (useRec && !recFailed) { const r = REC.voice(); vname.textContent = it.clips && r ? 'Voice: ' + r.name + ' (' + r.accent + ')' : ''; return; }
+      const v = SPEAK.voice(); vname.textContent = v ? 'Voice: ' + v.name.replace(/\s*\(.*\)$/, '').replace(/^(Microsoft|Google)\s+/, '') : '';
+    };
+    const seq = () => (it.rec ? [{ src: it.rec(slow) }] : it.clips.map((c) => ({ src: REC.base + REC.voice().id + '/' + c + '.mp3', gap: it.gap[slow ? 1 : 0] })));
+    const browserSay = () => { SPEAK.say(it.parts(slow), slow ? 0.62 : 0.88, () => play.classList.remove('on')); setTimeout(showV, 50); };
     const speak = () => {
       play.classList.add('on');
-      SPEAK.say(it.parts(slow), slow ? 0.62 : 0.88, () => play.classList.remove('on'));
-      setTimeout(showV, 50);
+      if (useRec && !recFailed) REC.play(seq(), slow && it.clips ? 0.9 : 1, () => play.classList.remove('on'), () => { recFailed = true; voiceb.style.display = ''; showV(); browserSay(); });
+      else browserSay();
       const f = ins.find((x) => !x.disabled); if (f && !('ontouchstart' in window)) f.focus();
     };
     play.onclick = speak;
     slowb.onclick = () => { slow = !slow; slowb.textContent = slow ? 'Normal speed' : 'Slower'; speak(); };
-    voiceb.onclick = () => { SPEAK.next(); showV(); speak(); };
+    voiceb.onclick = () => { if (useRec && !recFailed) REC.next(); else SPEAK.next(); showV(); speak(); };
+    if (useRec && it.rec) voiceb.style.display = 'none'; /* recorded sentences: each call has its own speaker */
+    if (useRec) REC.preload(seq());
     play.addEventListener('click', () => setTimeout(() => checkV(), 300));
     pl.append(play, slowb, voiceb);
     card.append(pl, vname);
-    if (!SPEAK.can) card.append(el('p', 'hint', 'This browser cannot read aloud. Open the page in Chrome, Safari or Edge, or ask your teacher to read it: press "Show what it says".'));
+    if (!canHear) card.append(el('p', 'hint', 'This browser cannot read aloud. Open the page in Chrome, Safari or Edge, or ask your teacher to read it: press "Show what it says".'));
     const list = el('div', 'splins');
     const ins = [], marks = [];
     it.answers.forEach((a, i) => {
@@ -1249,14 +1321,14 @@ function runSpell(ex, stage, h) {
     const reveal = el('button', 'btn ghost', 'Show answer');
     reveal.style.display = 'none';
     const said = el('button', 'btn ghost', 'Show what it says');
-    said.style.display = SPEAK.can ? 'none' : '';
+    said.style.display = canHear ? 'none' : '';
     said.onclick = () => { script.hidden = false; script.textContent = it.script; said.style.display = 'none'; };
     row.append(check, reveal, said);
     card.append(hint, script, row);
     /* the browser can speak but has no English voice (some phones): say so and offer the text (test 10 Dec) */
     const noV = el('p', 'hint', 'No English voice found on this device, so it may read in another voice or not at all. If you hear nothing, press "Show what it says" or ask your teacher to read it.');
     noV.hidden = true; vname.after(noV);
-    const checkV = () => { if (!SPEAK.can || SPEAK.count()) { noV.hidden = true; voiceb.style.display = ''; return; } noV.hidden = false; voiceb.style.display = 'none'; if (!script.hidden) return; said.style.display = ''; };
+    const checkV = () => { if (useRec && !recFailed) { noV.hidden = true; return; } if (!SPEAK.can || SPEAK.count()) { noV.hidden = true; voiceb.style.display = ''; return; } noV.hidden = false; voiceb.style.display = 'none'; if (!script.hidden) return; said.style.display = ''; };
     setTimeout(checkV, 1500);
     const navr = st.nav();
     card.append(navr);
@@ -1271,7 +1343,7 @@ function runSpell(ex, stage, h) {
       script.append(el('b', '', 'You heard: '), document.createTextNode(it.script));
       row.innerHTML = '';
       const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
-      nb.onclick = () => { SPEAK.stop(); fromClick = true; st.next(); };
+      nb.onclick = () => { stopVoices(); fromClick = true; st.next(); };
       row.append(nb);
       navr.answered();
       nb.focus();
@@ -1316,7 +1388,7 @@ function runSpell(ex, stage, h) {
     }));
     stage.append(card);
     showV();
-    if (fromClick && SPEAK.can) speak(); /* the next item plays by itself after a tap on Next */
+    if (fromClick && canHear) speak(); /* the next item plays by itself after a tap on Next */
   });
 }
 
