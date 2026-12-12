@@ -640,9 +640,9 @@
   };
 
   /* listening: the browser reads the text aloud (normal or slow); the text stays hidden until "Show the text" */
-  R.listen = function (b, sec) {
+  R.listen = function (b, sec, id, st, again) {
     sec.classList.add("listen");
-    instr(sec, b);
+    if (!again) instr(sec, b);
     if (b.audio) {
       var au = el("audio"); au.controls = true; au.preload = "none"; au.src = img(b.audio); au.style.width = "100%";
       var pl = el("div", "player");
@@ -657,6 +657,25 @@
       var scr = el("div", "script prose"); scr.innerHTML = b.html || esc(b.text);
       sec.append(scr);
       if (b.after) sec.append(el("p", "small", b.after));
+      return;
+    }
+    /* tts: a recording of b.text made with a natural voice (tools/audio/build_lessons.py). If the file can't load, the browser voice reads it. */
+    if (b.tts && !b._ttsFailed) {
+      var ta = el("audio"); ta.controls = true; ta.preload = "metadata"; ta.src = img(b.tts); ta.style.width = "100%";
+      var tp = el("div", "player");
+      var tsl = button("🐢 Slow", "light", function () { ta.playbackRate = ta.playbackRate < 1 ? 1 : 0.8; tsl.innerHTML = ta.playbackRate < 1 ? "🐇 Normal speed" : "🐢 Slow"; });
+      var tst = button("📄 Show the text", "light", function () { var on = sec.classList.toggle("show"); tst.innerHTML = on ? "📄 Hide the text" : "📄 Show the text"; });
+      ta.addEventListener("play", function () { sec.classList.add("playing"); });
+      ta.addEventListener("pause", function () { sec.classList.remove("playing"); });
+      ta.addEventListener("ended", function () { sec.classList.remove("playing"); });
+      tp.append(ta, el("span", "bars", "<i></i><i></i><i></i><i></i>"), tsl, tst);
+      var tsc = el("div", "script prose"); tsc.textContent = b.text;
+      var tafter = b.after ? el("p", "small", b.after) : null;
+      sec.append(tp, tsc); if (tafter) sec.append(tafter);
+      ta.addEventListener("error", function () {
+        b._ttsFailed = true; tp.remove(); tsc.remove(); if (tafter) tafter.remove(); sec.classList.remove("playing", "show");
+        R.listen(b, sec, id, st, true);
+      });
       return;
     }
     var sentences = b.text.match(/[^.!?]+[.!?]+["”]?\s*/g) || [b.text];
