@@ -1029,6 +1029,7 @@ function runOrder(ex, stage, h) {
       if (norm(got) === norm(it.text)) {
         ans.classList.add('ok');
         card.querySelectorAll('.word').forEach((x) => (x.disabled = true));
+        ans.querySelectorAll('.word').forEach((x) => x.classList.add('ok')); /* the words turn green (his wish 12 Dec) */
         done(wrong === 0);
       } else {
         wrong++; tried.push(got || '(empty)');
@@ -1038,7 +1039,7 @@ function runOrder(ex, stage, h) {
     };
     reveal.onclick = () => {
       [...pool.children, ...ans.children].forEach((x) => x.remove());
-      words.forEach((w) => { const b = el('button', 'word', w); b.disabled = true; ans.append(b); });
+      words.forEach((w) => { const b = el('button', 'word ok', w); b.disabled = true; ans.append(b); });
       ans.classList.add('ok');
       done(false);
     };
