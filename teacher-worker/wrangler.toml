@@ -1,12 +1,13 @@
 name = "lessonfollowup-teachers"
 main = "src/index.js"
+account_id = "64ad914491ff671c1896c86173739040"
 compatibility_date = "2026-12-01"
 
 # The database. "npx wrangler d1 create lessonfollowup-teachers" prints the database_id: paste it below.
 [[d1_databases]]
 binding = "DB"
 database_name = "lessonfollowup-teachers"
-database_id = "4f377314-949c-4af8-8689-ee3668b7249c"
+database_id = "aafd660c-e25e-48f3-9e74-0619001dc7cc"
 
 # Once a day: delete old rate-limit counters and expired sign-ins.
 [triggers]
