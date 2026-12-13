@@ -6,7 +6,7 @@ compatibility_date = "2026-12-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "lessonfollowup-teachers"
-database_id = "PASTE-THE-ID-HERE"
+database_id = "4f377314-949c-4af8-8689-ee3668b7249c"
 
 # Once a day: delete old rate-limit counters and expired sign-ins.
 [triggers]

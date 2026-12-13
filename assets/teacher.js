@@ -5,7 +5,7 @@
    OFF until both values below are filled in (see teacher-worker/README.md). While it is off,
    the site behaves exactly as before: no Share button, results go to Ondřej as today. */
 window.LF_TEACHER = window.LF_TEACHER || {
-  api: '',            /* the teacher server, e.g. https://lessonfollowup-teachers.<you>.workers.dev */
+  api: 'https://lessonfollowup-teachers.lessonfollowup-teachers.workers.dev', /* the teacher server (teacher-worker/) */
   googleClientId: '', /* Google "Web client ID", e.g. 1234-abc.apps.googleusercontent.com */
 };
 
