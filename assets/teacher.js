@@ -6,7 +6,7 @@
    the site behaves exactly as before: no Share button, results go to Ondřej as today. */
 window.LF_TEACHER = window.LF_TEACHER || {
   api: 'https://lessonfollowup-teachers.lessonfollowup-teachers.workers.dev', /* the teacher server (teacher-worker/) */
-  googleClientId: '', /* Google "Web client ID", e.g. 1234-abc.apps.googleusercontent.com */
+  googleClientId: '701113500359-lded3a92gejerjufnkca3mlcr4b5af7h.apps.googleusercontent.com', /* Google "Web client ID" (not secret) */
 };
 
 (function () {

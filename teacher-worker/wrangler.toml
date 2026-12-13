@@ -16,7 +16,7 @@ crons = ["17 3 * * *"]
 # Pages that may call this server, and that teachers may share. The first one is used in e-mail links.
 ALLOWED_ORIGINS = "https://lessonfollowup.com"
 # The Google sign-in "Web client ID" (not secret). Same value as LF_TEACHER.googleClientId in assets/teacher.js.
-GOOGLE_CLIENT_ID = "PASTE-THE-CLIENT-ID-HERE.apps.googleusercontent.com"
+GOOGLE_CLIENT_ID = "701113500359-lded3a92gejerjufnkca3mlcr4b5af7h.apps.googleusercontent.com"
 # Who the result e-mails come from (the domain must be verified in Resend).
 MAIL_FROM = "Lesson Follow-up <results@lessonfollowup.com>"
 # Who sees the private teacher counts on teacher.html.
