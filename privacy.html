@@ -29,7 +29,7 @@
   <div class="wrap" style="max-width:720px">
     <p class="eyebrow">Privacy policy</p>
     <h1 class="h-sec">How Lesson Follow-up handles your data.</h1>
-    <p class="sub" style="margin-left:0">Last updated 9 December 2026.</p>
+    <p class="sub" style="margin-left:0">Last updated 11 December 2026.</p>
     <div class="legal">
       <h2>Who runs this</h2>
       <p>Lesson Follow-up is run by Ondřej Veverka, an English teacher in the Czech Republic. Contact: <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a>.</p>
@@ -39,6 +39,18 @@
       <ul>
         <li><b>Hosting.</b> The site is hosted on GitHub Pages. GitHub may log technical data such as your IP address when you load a page.</li>
         <li><b>Fonts.</b> The text uses fonts loaded from Google Fonts, so your browser contacts Google to fetch them.</li>
+      </ul>
+
+      <h2 id="teachers">Teacher accounts and homework links</h2>
+      <p>Teachers can sign in with Google on the <a href="teacher.html">teacher page</a> to share exercises as homework. This is separate from the follow-up tool below and asks Google only for your name and e-mail address, nothing else in your Google account.</p>
+      <ul>
+        <li><b>What is stored about a teacher:</b> your Google account id, name and e-mail address, when you joined and last signed in, whether you agreed to occasional news e-mails, and your homework links (the exercise, your class note, when you made it, whether it is on, and how many results it has sent).</li>
+        <li><b>What is stored about students: nothing.</b> When a student finishes a homework exercise and presses Send, the result (the name they typed, the score, their mistakes and an optional message) is e-mailed to the teacher who made the link and is not kept on the site. Only the number of results per link is counted. Students do not create accounts.</li>
+        <li><b>Who sends the e-mails:</b> Resend, an e-mail service, sends the result from results@lessonfollowup.com to the teacher only. A homework link never e-mails anyone else, and daily limits stop it being used for spam.</li>
+        <li><b>Where it is kept:</b> in a Cloudflare database (D1). Your browser keeps a sign-in key for 30 days; signing out ends it.</li>
+        <li><b>News e-mails:</b> only if you tick the box, and you can untick it on the teacher page at any time.</li>
+        <li><b>Deleting:</b> the teacher page has a "Delete my account" button that removes your account and all your homework links at once. You can also e-mail me and I will do it within 30 days.</li>
+        <li><b>Teachers using it with minors:</b> students only type a name. You can ask them to use initials or a nickname.</li>
       </ul>
 
       <h2 id="tool">What Lesson Follow-up does</h2>
@@ -64,7 +76,7 @@
       <ul>
         <li><b>Google</b>, because your Docs, Drive and Gmail are Google services.</li>
         <li><b>An AI service (Anthropic).</b> To write a draft, the text of your notes, the new words, the date, and the student's or group's name as it appears in your student list are sent to Anthropic, the company that makes the Claude AI model. Files you tag in your notes are not opened or sent; only their names and links are used. Anthropic processes the text to produce that draft, under its terms and privacy policy. Student e-mail addresses are not sent. Neither are your private notes, the focus or the level from your student list.</li>
-        <li><b>Cloudflare</b>, which hosts the sign-in page. For up to 14 days, or until I collect it, it holds your Google access key in encrypted form. After that it is deleted.</li>
+        <li><b>Cloudflare</b>, which hosts the sign-in pages and the teacher-account database. For up to 14 days, or until I collect it, it holds your Google access key in encrypted form. After that it is deleted.</li>
       </ul>
       <p><b>Sharing you choose.</b> When you set the tool up, you can tick a box to share your new folder with me (view only) so that I can see what went wrong and help. It is optional, off unless you tick it, and you can stop sharing the folder in Drive at any time.</p>
       <p>I do not share your data with anyone else. Some of these providers process data outside the EU/EEA, and rely on recognised safeguards such as standard contractual clauses.</p>

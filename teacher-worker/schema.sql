@@ -1,0 +1,50 @@
+-- Teacher accounts for lessonfollowup.com (Cloudflare D1 = SQLite).
+-- Run once:  npx wrangler d1 execute lessonfollowup-teachers --remote --file=schema.sql
+-- Student results are NOT stored: they are e-mailed to the teacher and only counted.
+
+CREATE TABLE IF NOT EXISTS teachers (
+  id            TEXT PRIMARY KEY,          -- Google account id ("sub")
+  email         TEXT NOT NULL,
+  name          TEXT NOT NULL DEFAULT '',
+  created_at    INTEGER NOT NULL,          -- unix seconds
+  last_login_at INTEGER NOT NULL,
+  news_ok       INTEGER NOT NULL DEFAULT 0, -- 1 = ticked "send me occasional news"
+  news_ok_at    INTEGER
+);
+
+CREATE TABLE IF NOT EXISTS sessions (
+  token_hash  TEXT PRIMARY KEY,            -- SHA-256 of the token; the token itself is only in the teacher's browser
+  teacher_id  TEXT NOT NULL,
+  expires_at  INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS sessions_teacher ON sessions(teacher_id);
+
+CREATE TABLE IF NOT EXISTS shares (
+  code          TEXT PRIMARY KEY,          -- 8 letters/digits, goes into the link as ?h=
+  teacher_id    TEXT NOT NULL,
+  kind          TEXT NOT NULL DEFAULT 'exercise', -- exercise | playlist
+  title         TEXT NOT NULL,
+  url           TEXT NOT NULL,
+  label         TEXT NOT NULL DEFAULT '',  -- e.g. "3.B Tuesday"
+  created_at    INTEGER NOT NULL,
+  active        INTEGER NOT NULL DEFAULT 1,
+  sends         INTEGER NOT NULL DEFAULT 0,
+  last_send_at  INTEGER
+);
+CREATE INDEX IF NOT EXISTS shares_teacher ON shares(teacher_id, created_at);
+
+-- Rate-limit counters (rows expire; the daily cron deletes old ones).
+CREATE TABLE IF NOT EXISTS counters (
+  k    TEXT PRIMARY KEY,
+  n    INTEGER NOT NULL,
+  exp  INTEGER NOT NULL
+);
+
+-- Only used when DEV_OUTBOX = "1" (local tests): e-mails are written here instead of being sent.
+CREATE TABLE IF NOT EXISTS outbox (
+  id       INTEGER PRIMARY KEY AUTOINCREMENT,
+  to_addr  TEXT NOT NULL,
+  subject  TEXT NOT NULL,
+  body     TEXT NOT NULL,
+  at       INTEGER NOT NULL
+);

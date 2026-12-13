@@ -1,0 +1,236 @@
+/* lessonfollowup.com teacher accounts (Cloudflare Worker + D1).
+
+   Teacher side (needs "Authorization: Bearer <token>" after sign-in):
+     POST   /auth/google      {credential, news?}  -> {token, teacher}   Google ID token from "Sign in with Google"
+     GET    /me                                    -> {teacher, admin}
+     POST   /me               {news}               -> {teacher}           consent to occasional news e-mails
+     DELETE /me                                    -> {ok}                deletes the account and all its shares
+     POST   /logout                                -> {ok}
+     POST   /shares           {kind, title, url, label} -> {share}        a homework link (?h=<code>)
+     GET    /shares                                -> {shares}
+     POST   /shares/<code>    {active}             -> {share}             switch a link off or on
+     GET    /admin/stats                           -> per-teacher counts (only for ADMIN_EMAILS)
+
+   Student side (no account):
+     GET    /h/<code>                              -> {active, teacher, title}
+     POST   /send             {code, name, subject, message} -> {ok}     e-mails the result to that teacher only
+
+   Results are not stored. Limits stop the send button being used for spam. */
+import { verifyGoogleIdToken } from "./google.js";
+
+const DAY = 86400;
+const SESSION_DAYS = 30;
+const CODE_RE = /^[a-z0-9]{8}$/;
+const now = () => Math.floor(Date.now() / 1000);
+const today = () => new Date().toISOString().slice(0, 10);
+const minute = () => Math.floor(Date.now() / 60000);
+
+/* ---------- small helpers ---------- */
+function origins(env) { return String(env.ALLOWED_ORIGINS || "").split(",").map((s) => s.trim()).filter(Boolean); }
+function cors(req, env) {
+  const o = req.headers.get("Origin") || "";
+  const h = { "Access-Control-Allow-Methods": "GET,POST,DELETE,OPTIONS", "Access-Control-Allow-Headers": "Content-Type,Authorization", "Access-Control-Max-Age": "86400", Vary: "Origin" };
+  if (origins(env).includes(o)) h["Access-Control-Allow-Origin"] = o;
+  return h;
+}
+function json(req, env, data, status = 200) {
+  return new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...cors(req, env) } });
+}
+const fail = (req, env, status, error) => json(req, env, { error }, status);
+async function body(req) { try { const b = await req.json(); return b && typeof b === "object" ? b : {}; } catch { return {}; } }
+const clean = (s, max) => String(s == null ? "" : s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "").trim().slice(0, max);
+const oneLine = (s, max) => clean(s, max).replace(/[\r\n]+/g, " ");
+
+function randomCode(len = 8) {
+  const abc = "abcdefghijkmnpqrstuvwxyz23456789"; /* no l, o, 0, 1: easy to read aloud */
+  const b = crypto.getRandomValues(new Uint8Array(len));
+  return [...b].map((x) => abc[x % abc.length]).join("");
+}
+function randomToken() { return [...crypto.getRandomValues(new Uint8Array(32))].map((x) => x.toString(16).padStart(2, "0")).join(""); }
+async function sha256(s) { const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)); return [...new Uint8Array(d)].map((x) => x.toString(16).padStart(2, "0")).join(""); }
+
+/* counter += 1 and return the new value; the row lives until exp */
+async function bump(env, k, ttl) {
+  const r = await env.DB.prepare("INSERT INTO counters (k, n, exp) VALUES (?1, 1, ?2) ON CONFLICT(k) DO UPDATE SET n = n + 1 RETURNING n")
+    .bind(k, now() + ttl).first();
+  return r ? r.n : 1;
+}
+const cap = (env, name, dflt) => { const v = parseInt(env[name], 10); return Number.isFinite(v) && v > 0 ? v : dflt; };
+
+function publicTeacher(t) { return t && { email: t.email, name: t.name, news: !!t.news_ok, since: t.created_at }; }
+function publicShare(s) { return s && { code: s.code, kind: s.kind, title: s.title, url: s.url, label: s.label, created: s.created_at, active: !!s.active, sends: s.sends, lastSend: s.last_send_at }; }
+const firstName = (n) => clean(n, 60).split(/\s+/)[0] || "";
+
+async function signedIn(req, env) {
+  const m = (req.headers.get("Authorization") || "").match(/^Bearer ([a-f0-9]{64})$/);
+  if (!m) return null;
+  const row = await env.DB.prepare("SELECT t.* FROM sessions s JOIN teachers t ON t.id = s.teacher_id WHERE s.token_hash = ?1 AND s.expires_at > ?2")
+    .bind(await sha256(m[1]), now()).first();
+  return row || null;
+}
+const isAdmin = (env, t) => !!t && String(env.ADMIN_EMAILS || "").toLowerCase().split(",").map((s) => s.trim()).includes(t.email);
+
+function urlAllowed(env, u) {
+  try { const x = new URL(u); return origins(env).includes(x.origin) && /^https?:$/.test(x.protocol); } catch { return false; }
+}
+
+/* ---------- e-mail ---------- */
+async function sendMail(env, to, subject, text) {
+  if (env.DEV_OUTBOX === "1") {
+    await env.DB.prepare("INSERT INTO outbox (to_addr, subject, body, at) VALUES (?1, ?2, ?3, ?4)").bind(to, subject, text, now()).run();
+    return;
+  }
+  if (!env.RESEND_API_KEY) throw new Error("E-mail is not set up yet");
+  const payload = { from: env.MAIL_FROM || "Lesson Follow-up <results@lessonfollowup.com>", to: [to], subject, text };
+  if (env.REPLY_TO) payload.reply_to = env.REPLY_TO;
+  const r = await fetch("https://api.resend.com/emails", {
+    method: "POST", headers: { Authorization: "Bearer " + env.RESEND_API_KEY, "Content-Type": "application/json" }, body: JSON.stringify(payload),
+  });
+  if (!r.ok) throw new Error("E-mail service said " + r.status + ": " + (await r.text()).slice(0, 200));
+}
+
+/* ---------- routes ---------- */
+async function route(req, env) {
+  const url = new URL(req.url);
+  const p = url.pathname.replace(/\/+$/, "") || "/";
+  const M = req.method;
+
+  if (p === "/" && M === "GET") return json(req, env, { ok: true, service: "lessonfollowup teachers" });
+
+  /* sign in */
+  if (p === "/auth/google" && M === "POST") {
+    const b = await body(req);
+    if (await bump(env, "login:" + (req.headers.get("CF-Connecting-IP") || "?") + ":" + minute(), 120) > 10) return fail(req, env, 429, "Too many tries. Wait a minute.");
+    let g;
+    try { g = await verifyGoogleIdToken(b.credential, env); } catch (e) { return fail(req, env, 401, "Google sign-in did not work: " + e.message); }
+    const t = now();
+    await env.DB.prepare(
+      "INSERT INTO teachers (id, email, name, created_at, last_login_at, news_ok, news_ok_at) VALUES (?1, ?2, ?3, ?4, ?4, ?5, ?6) " +
+      "ON CONFLICT(id) DO UPDATE SET email = ?2, name = ?3, last_login_at = ?4")
+      .bind(g.id, g.email, clean(g.name, 80), t, b.news ? 1 : 0, b.news ? t : null).run();
+    const token = randomToken();
+    await env.DB.prepare("INSERT INTO sessions (token_hash, teacher_id, expires_at) VALUES (?1, ?2, ?3)").bind(await sha256(token), g.id, t + SESSION_DAYS * DAY).run();
+    const teacher = await env.DB.prepare("SELECT * FROM teachers WHERE id = ?1").bind(g.id).first();
+    return json(req, env, { token, teacher: publicTeacher(teacher), admin: isAdmin(env, teacher) });
+  }
+
+  /* student side */
+  let m = p.match(/^\/h\/([a-z0-9]+)$/);
+  if (m && M === "GET") {
+    if (!CODE_RE.test(m[1])) return fail(req, env, 404, "Unknown link");
+    const s = await env.DB.prepare("SELECT s.active, s.title, t.name FROM shares s JOIN teachers t ON t.id = s.teacher_id WHERE s.code = ?1").bind(m[1]).first();
+    if (!s) return fail(req, env, 404, "Unknown link");
+    return json(req, env, { active: !!s.active, teacher: firstName(s.name), title: s.title });
+  }
+
+  if (p === "/send" && M === "POST") {
+    const b = await body(req);
+    const code = String(b.code || "");
+    if (!CODE_RE.test(code)) return fail(req, env, 400, "This homework link is not valid.");
+    const message = clean(b.message, 20000);
+    if (!message) return fail(req, env, 400, "Nothing to send.");
+    const ip = req.headers.get("CF-Connecting-IP") || "?";
+    if (await bump(env, "ipm:" + ip + ":" + minute(), 120) > cap(env, "PER_DEVICE_PER_MINUTE", 5)) return fail(req, env, 429, "Too many sends. Wait a minute and try again.");
+    if (await bump(env, "ipd:" + ip + ":" + today(), 2 * DAY) > cap(env, "PER_DEVICE_PER_DAY", 40)) return fail(req, env, 429, "Too many sends from this device today.");
+    const s = await env.DB.prepare("SELECT s.*, t.email AS t_email, t.name AS t_name FROM shares s JOIN teachers t ON t.id = s.teacher_id WHERE s.code = ?1").bind(code).first();
+    if (!s) return fail(req, env, 404, "This homework link is not valid.");
+    if (!s.active) return fail(req, env, 410, "Your teacher has switched this homework link off.");
+    if (await bump(env, "code:" + code + ":" + today(), 2 * DAY) > cap(env, "PER_LINK_PER_DAY", 60)) return fail(req, env, 429, "This homework link has had too many results today. Try again tomorrow.");
+    if (await bump(env, "all:" + today(), 2 * DAY) > cap(env, "DAILY_CAP", 100)) return fail(req, env, 503, "The site has sent too many results today. Try again tomorrow, or show your result to your teacher.");
+
+    const name = oneLine(b.name, 60) || "A student";
+    const subject = oneLine(b.subject, 150) || ("Homework result: " + s.title);
+    const label = s.label ? " (" + s.label + ")" : "";
+    const site = origins(env)[0] || "https://lessonfollowup.com";
+    const text = message +
+      "\n\n----\nHomework link: " + s.title + label +
+      "\nYou get this e-mail because you shared this homework on lessonfollowup.com. The student typed the name above; it is not checked." +
+      "\nSee your links or switch this one off: " + site + "/teacher.html";
+    try { await sendMail(env, s.t_email, subject + " · " + name, text); }
+    catch (e) { console.log("send failed", e.message); return fail(req, env, 502, "It didn't send. Try again in a moment."); }
+    await env.DB.prepare("UPDATE shares SET sends = sends + 1, last_send_at = ?2 WHERE code = ?1").bind(code, now()).run();
+    return json(req, env, { ok: true, teacher: firstName(s.t_name) });
+  }
+
+  /* everything below needs a signed-in teacher */
+  const me = await signedIn(req, env);
+  if (!me) return fail(req, env, 401, "Please sign in again.");
+
+  if (p === "/me" && M === "GET") return json(req, env, { teacher: publicTeacher(me), admin: isAdmin(env, me) });
+  if (p === "/me" && M === "POST") {
+    const b = await body(req);
+    const news = b.news ? 1 : 0;
+    await env.DB.prepare("UPDATE teachers SET news_ok = ?2, news_ok_at = ?3 WHERE id = ?1").bind(me.id, news, now()).run();
+    return json(req, env, { teacher: publicTeacher({ ...me, news_ok: news }) });
+  }
+  if (p === "/me" && M === "DELETE") {
+    await env.DB.batch([
+      env.DB.prepare("DELETE FROM shares WHERE teacher_id = ?1").bind(me.id),
+      env.DB.prepare("DELETE FROM sessions WHERE teacher_id = ?1").bind(me.id),
+      env.DB.prepare("DELETE FROM teachers WHERE id = ?1").bind(me.id),
+    ]);
+    return json(req, env, { ok: true });
+  }
+  if (p === "/logout" && M === "POST") {
+    const tok = (req.headers.get("Authorization") || "").slice(7);
+    await env.DB.prepare("DELETE FROM sessions WHERE token_hash = ?1").bind(await sha256(tok)).run();
+    return json(req, env, { ok: true });
+  }
+
+  if (p === "/shares" && M === "GET") {
+    const r = await env.DB.prepare("SELECT * FROM shares WHERE teacher_id = ?1 ORDER BY created_at DESC LIMIT 500").bind(me.id).all();
+    return json(req, env, { shares: (r.results || []).map(publicShare) });
+  }
+  if (p === "/shares" && M === "POST") {
+    const b = await body(req);
+    const link = clean(b.url, 2000);
+    if (!urlAllowed(env, link)) return fail(req, env, 400, "Only lessonfollowup.com pages can be shared.");
+    if (await bump(env, "share:" + me.id + ":" + today(), 2 * DAY) > cap(env, "SHARES_PER_DAY", 200)) return fail(req, env, 429, "That's a lot of links for one day. Try again tomorrow.");
+    const kind = b.kind === "playlist" ? "playlist" : "exercise";
+    const title = oneLine(b.title, 150) || "Homework";
+    const label = oneLine(b.label, 60);
+    for (let i = 0; i < 5; i++) {
+      const code = randomCode();
+      const r = await env.DB.prepare("INSERT OR IGNORE INTO shares (code, teacher_id, kind, title, url, label, created_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)")
+        .bind(code, me.id, kind, title, link, label, now()).run();
+      if (r.meta && r.meta.changes === 1) {
+        const s = await env.DB.prepare("SELECT * FROM shares WHERE code = ?1").bind(code).first();
+        return json(req, env, { share: publicShare(s) });
+      }
+    }
+    return fail(req, env, 500, "Could not make a link. Try again.");
+  }
+  m = p.match(/^\/shares\/([a-z0-9]{8})$/);
+  if (m && M === "POST") {
+    const b = await body(req);
+    const r = await env.DB.prepare("UPDATE shares SET active = ?3 WHERE code = ?1 AND teacher_id = ?2").bind(m[1], me.id, b.active ? 1 : 0).run();
+    if (!r.meta || r.meta.changes !== 1) return fail(req, env, 404, "Link not found.");
+    return json(req, env, { share: publicShare(await env.DB.prepare("SELECT * FROM shares WHERE code = ?1").bind(m[1]).first()) });
+  }
+
+  if (p === "/admin/stats" && M === "GET") {
+    if (!isAdmin(env, me)) return fail(req, env, 403, "Only for the site owner.");
+    const r = await env.DB.prepare(
+      "SELECT t.email, t.name, t.created_at, t.last_login_at, t.news_ok, COUNT(s.code) AS shares, COALESCE(SUM(s.sends), 0) AS sends, " +
+      "COUNT(DISTINCT CASE WHEN s.sends > 0 THEN s.code END) AS shares_used, MAX(s.created_at) AS last_share " +
+      "FROM teachers t LEFT JOIN shares s ON s.teacher_id = t.id GROUP BY t.id ORDER BY last_share DESC NULLS LAST, t.created_at DESC").all();
+    return json(req, env, { teachers: r.results || [] });
+  }
+
+  return fail(req, env, 404, "Not found");
+}
+
+export default {
+  async fetch(req, env) {
+    if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req, env) });
+    try { return await route(req, env); }
+    catch (e) { console.log("error", e && e.stack); return fail(req, env, 500, "Something went wrong. Try again."); }
+  },
+  /* once a day: forget old rate-limit counters and expired sign-ins */
+  async scheduled(_ev, env) {
+    await env.DB.batch([
+      env.DB.prepare("DELETE FROM counters WHERE exp < ?1").bind(now()),
+      env.DB.prepare("DELETE FROM sessions WHERE expires_at < ?1").bind(now()),
+    ]);
+  },
+};

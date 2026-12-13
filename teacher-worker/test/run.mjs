@@ -1,0 +1,119 @@
+/* Full local test of the teacher server: starts it with a local database and a fake
+   Google key, signs in, makes a homework link, sends results as a student, checks limits.
+   No internet, no real e-mails (they go to the local "outbox" table).
+   Run:  npm test */
+import { spawn, execFileSync } from "node:child_process";
+import { generateKeyPairSync, createSign } from "node:crypto";
+import { writeFileSync, rmSync } from "node:fs";
+import assert from "node:assert/strict";
+
+const PORT = 8788, BASE = `http://127.0.0.1:${PORT}`, ORIGIN = "http://localhost:8000";
+const CLIENT = "test-client.apps.googleusercontent.com";
+const dir = new URL("..", import.meta.url).pathname;
+const wr = (args) => execFileSync("npx", ["wrangler", ...args], { cwd: dir, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+
+/* fake Google key + tokens */
+const { publicKey, privateKey } = generateKeyPairSync("rsa", { modulusLength: 2048 });
+const jwk = { ...publicKey.export({ format: "jwk" }), kid: "test1", alg: "RS256", use: "sig" };
+const b64u = (o) => Buffer.from(typeof o === "string" ? o : JSON.stringify(o)).toString("base64url");
+function idToken(claims) {
+  const h = b64u({ alg: "RS256", kid: "test1", typ: "JWT" });
+  const t = Math.floor(Date.now() / 1000);
+  const p = b64u({ iss: "https://accounts.google.com", aud: CLIENT, exp: t + 3600, iat: t, email_verified: true, ...claims });
+  const s = createSign("RSA-SHA256").update(h + "." + p).sign(privateKey).toString("base64url");
+  return h + "." + p + "." + s;
+}
+
+rmSync(dir + ".wrangler/state", { recursive: true, force: true });
+writeFileSync(dir + ".dev.vars", [
+  `DEV_JWKS=${Buffer.from(JSON.stringify({ keys: [jwk] })).toString("base64")}`,
+  "DEV_OUTBOX=1",
+  `GOOGLE_CLIENT_ID=${CLIENT}`,
+  `ALLOWED_ORIGINS=${ORIGIN},https://lessonfollowup.com`,
+  "ADMIN_EMAILS=owner@example.com",
+  "PER_LINK_PER_DAY=3",
+  "PER_DEVICE_PER_MINUTE=50",
+].join("\n") + "\n");
+wr(["d1", "execute", "lessonfollowup-teachers", "--local", "--file=schema.sql"]);
+
+const srv = spawn("npx", ["wrangler", "dev", "--local", "--port", String(PORT), "--ip", "127.0.0.1"], { cwd: dir, stdio: ["ignore", "pipe", "pipe"], detached: true });
+let log = ""; srv.stdout.on("data", (d) => (log += d)); srv.stderr.on("data", (d) => (log += d));
+const stop = () => { try { process.kill(-srv.pid, "SIGTERM"); } catch {} }; /* the whole group, so the local server does not keep running */
+process.on("exit", stop);
+
+async function call(path, { method = "GET", token, body, origin = ORIGIN } = {}) {
+  const h = { Origin: origin };
+  if (token) h.Authorization = "Bearer " + token;
+  if (body) h["Content-Type"] = "application/json";
+  const r = await fetch(BASE + path, { method, headers: h, body: body ? JSON.stringify(body) : undefined });
+  return { status: r.status, cors: r.headers.get("access-control-allow-origin"), data: await r.json().catch(() => null) };
+}
+const outbox = () => JSON.parse(wr(["d1", "execute", "lessonfollowup-teachers", "--local", "--json", "--command", "SELECT to_addr, subject, body FROM outbox ORDER BY id"]))[0].results;
+
+let passed = 0;
+const ok = (name) => { passed++; console.log("  ✓ " + name); };
+
+try {
+  for (let i = 0; ; i++) { try { await fetch(BASE + "/"); break; } catch { if (i > 60) throw new Error("server did not start\n" + log); await new Promise((r) => setTimeout(r, 500)); } }
+
+  let r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "111", email: "Jana@Example.com", name: "Jana Nováková" }), news: true } });
+  assert.equal(r.status, 200, JSON.stringify(r.data)); assert.equal(r.cors, ORIGIN);
+  const tok = r.data.token; assert.match(tok, /^[a-f0-9]{64}$/); assert.equal(r.data.teacher.email, "jana@example.com"); assert.equal(r.data.teacher.news, true); assert.equal(r.data.admin, false);
+  ok("teacher signs in with Google (e-mail lower-cased, news consent saved)");
+
+  r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "111", email: "x@y.z", aud: "someone-else" }) } });
+  assert.equal(r.status, 401); ok("token made for another app is refused");
+  const bad = idToken({ sub: "111", email: "a@b.c" }).replace(/\.[^.]+$/, ".AAAA");
+  r = await call("/auth/google", { method: "POST", body: { credential: bad } }); assert.equal(r.status, 401); ok("forged signature is refused");
+  r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "111", email: "a@b.c", exp: 1000 }) } }); assert.equal(r.status, 401); ok("expired token is refused");
+  r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "111", email: "a@b.c", email_verified: false }) } }); assert.equal(r.status, 401); ok("unverified e-mail is refused");
+
+  r = await call("/me", { token: tok }); assert.equal(r.status, 200); assert.equal(r.data.teacher.name, "Jana Nováková"); ok("/me knows the teacher");
+  r = await call("/me"); assert.equal(r.status, 401); ok("/me without sign-in is refused");
+  r = await call("/me", { method: "POST", token: tok, body: { news: false } }); assert.equal(r.data.teacher.news, false); ok("teacher can untick news");
+
+  r = await call("/shares", { method: "POST", token: tok, body: { kind: "exercise", title: "Past simple", url: ORIGIN + "/practice/e/past-simple.html", label: "3.B Tuesday" } });
+  assert.equal(r.status, 200, JSON.stringify(r.data)); const code = r.data.share.code; assert.match(code, /^[a-z0-9]{8}$/); assert.equal(r.data.share.label, "3.B Tuesday");
+  ok("teacher makes a homework link (code " + code + ")");
+  r = await call("/shares", { method: "POST", token: tok, body: { title: "Evil", url: "https://evil.example/x" } }); assert.equal(r.status, 400); ok("only lessonfollowup pages can be shared");
+
+  r = await call("/h/" + code, { origin: "https://lessonfollowup.com" }); assert.deepEqual(r.data, { active: true, teacher: "Jana", title: "Past simple" }); ok("student page sees the teacher's first name only");
+  r = await call("/h/zzzzzzzz"); assert.equal(r.status, 404); ok("unknown link is 404");
+
+  r = await call("/send", { method: "POST", body: { code, name: "Petr\nBcc: x@y.z", subject: "Score: Past simple 8/10", message: "Name: Petr\nScore: 8 / 10\n\nMistakes:\n1. I goed → I went" } });
+  assert.equal(r.status, 200, JSON.stringify(r.data)); assert.equal(r.data.teacher, "Jana");
+  let mails = outbox(); assert.equal(mails.length, 1); assert.equal(mails[0].to_addr, "jana@example.com");
+  assert.ok(!/[\r\n]/.test(mails[0].subject), "subject has no line breaks"); assert.match(mails[0].subject, /Past simple 8\/10 · Petr Bcc/);
+  assert.match(mails[0].body, /I goed → I went/); assert.match(mails[0].body, /3\.B Tuesday/);
+  ok("student result is e-mailed to that teacher only, with the mistake report");
+
+  await call("/send", { method: "POST", body: { code, name: "A", message: "x" } });
+  await call("/send", { method: "POST", body: { code, name: "B", message: "x" } });
+  r = await call("/send", { method: "POST", body: { code, name: "C", message: "x" } }); assert.equal(r.status, 429); ok("per-link daily limit holds (3 in this test)");
+
+  r = await call("/shares", { token: tok }); assert.equal(r.data.shares.length, 1); assert.equal(r.data.shares[0].sends, 3); ok("My shares shows the send count");
+
+  r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "222", email: "other@example.com", name: "Other" }) } }); const tok2 = r.data.token;
+  r = await call("/shares/" + code, { method: "POST", token: tok2, body: { active: false } }); assert.equal(r.status, 404); ok("another teacher cannot switch my link off");
+  r = await call("/shares/" + code, { method: "POST", token: tok, body: { active: false } }); assert.equal(r.data.share.active, false);
+  r = await call("/send", { method: "POST", body: { code, name: "D", message: "x" } }); assert.equal(r.status, 410); ok("switched-off link stops sending");
+
+  r = await call("/admin/stats", { token: tok }); assert.equal(r.status, 403); ok("teacher counts are hidden from normal teachers");
+  r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } });
+  assert.equal(r.data.admin, true);
+  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 3); assert.equal(jana.shares, 1);
+  ok("owner sees per-teacher counts");
+
+  r = await call("/logout", { method: "POST", token: tok2 }); r = await call("/me", { token: tok2 }); assert.equal(r.status, 401); ok("sign out ends the session");
+  r = await call("/me", { method: "DELETE", token: tok }); assert.equal(r.status, 200);
+  r = await call("/me", { token: tok }); assert.equal(r.status, 401);
+  r = await call("/h/" + code); assert.equal(r.status, 404); ok("delete account removes the teacher and their links");
+
+  r = await call("/me", { origin: "https://evil.example" }); assert.equal(r.cors, null); ok("other websites get no CORS permission");
+
+  console.log(`\n${passed} checks passed`);
+  stop(); process.exit(0);
+} catch (e) {
+  console.error("\nFAILED:", e.message, "\n--- server log ---\n" + log.slice(-3000));
+  stop(); process.exit(1);
+}
