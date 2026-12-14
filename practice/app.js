@@ -1496,7 +1496,7 @@ function startPlayer() {
   const hwCode = TCH ? TCH.hwCode() : '';
   let shb = el('span');
   if (TCH && !hwCode && !ex.ai && !ex.mine && !/^ai-/.test(slug)) {
-    shb = el('button', 'btn ghost sharebtn'); shb.innerHTML = '<span class="lbl">Share as </span>homework';
+    shb = el('button', 'btn ghost sharebtn'); shb.innerHTML = 'Share<span class="lbl"> as homework</span>';
     shb.title = 'Teachers: make a homework link. Students\' results come to your e-mail.';
     shb.onclick = () => TCH.shareDialog({ kind: 'exercise', title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), url: new URL('e/' + encodeURIComponent(slug) + '.html', document.baseURI).href });
   }
@@ -1518,6 +1518,7 @@ function startPlayer() {
   const how = howtoLine(ex);
   if (how) root.append(how);
   if (ex.instructions) root.append(el('p', 'meta', ex.instructions));
+  if (hwCode) TCH.opened(hwCode);
   if (hwCode) root.append(el('p', 'meta hwnote', 'Homework from your teacher. When you finish, write your name and press Send: your result goes straight to your teacher.'));
   root.append(bar, stage);
 
@@ -1635,7 +1636,7 @@ function startPlayer() {
             try { localStorage.setItem('lf-name', name); } catch (e) {}
             hSent = true; hb.disabled = true; ho.textContent = 'Sending…';
             const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep() + (hm.value.trim() ? '\n\nMessage:\n' + hm.value.trim() : '');
-            TCH.send({ code: hwCode, name, subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt })
+            TCH.send({ code: hwCode, name, subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total } })
               .then((j) => { ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + '. Thank you!'; hb.textContent = '✓ Sent'; })
               .catch((e) => { hSent = false; hb.disabled = false; ho.textContent = e.message || "It didn't send. Check your internet and try again."; });
           };

@@ -50,11 +50,17 @@ googleClientId: '1234-abc.apps.googleusercontent.com',
 Push, then do the loop yourself: sign in on lessonfollowup.com/teacher.html, share an exercise,
 open the link on your phone, finish it, press Send, and check the e-mail.
 
+## Updating a live database
+After pulling a newer version that changes the tables, run the matching file once:
+`npx wrangler d1 execute lessonfollowup-teachers --remote --file=migrations/002-stats.sql` (adds opens and average score), then `npx wrangler deploy`.
+
 ## Your private counts
 Signed in with an address in `ADMIN_EMAILS`, teacher.html also shows every teacher: links made,
-links that got results, and results. Repeat use (several links that got results) is the signal.
+students who opened them, and results sent. Repeat use (the same teacher sharing again and again) is the signal.
+A button there copies the e-mail addresses of teachers who ticked "news". You also get an e-mail
+(to `NOTIFY_EMAIL`) when a new teacher signs in for the first time.
 
 ## Test locally
 `npm test` starts the server on this computer with a fake Google key and a local database,
-and checks 22 things (sign-in, forged tokens, sharing, sending, limits, switch off, delete).
+and checks 26 things (sign-in, forged tokens, sharing, sending, limits, switch off, delete).
 No e-mails are sent: they go to a local `outbox` table.

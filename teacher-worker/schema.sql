@@ -29,7 +29,11 @@ CREATE TABLE IF NOT EXISTS shares (
   created_at    INTEGER NOT NULL,
   active        INTEGER NOT NULL DEFAULT 1,
   sends         INTEGER NOT NULL DEFAULT 0,
-  last_send_at  INTEGER
+  last_send_at  INTEGER,
+  opens         INTEGER NOT NULL DEFAULT 0, -- students who opened the link (one per device per day)
+  last_open_at  INTEGER,
+  score_n       INTEGER NOT NULL DEFAULT 0, -- results that came with a score
+  score_sum     REAL NOT NULL DEFAULT 0     -- sum of right/total, for the average (no names or answers kept)
 );
 CREATE INDEX IF NOT EXISTS shares_teacher ON shares(teacher_id, created_at);
 

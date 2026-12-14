@@ -52,6 +52,11 @@ window.LF_TEACHER = window.LF_TEACHER || {
     saveSession: save,
     signOut: function () { var p = T.signedIn() ? api('/logout', { method: 'POST' }).catch(function () {}) : Promise.resolve(); return p.then(function () { save(null); }); },
     shareInfo: function (code) { return api('/h/' + code, { auth: false }); },
+    /* a student opened a homework link: counted once per device per day (the server also limits it) */
+    opened: function (code) {
+      try { var k = 'lf-open-' + code, d = new Date().toISOString().slice(0, 10); if (localStorage.getItem(k) === d) return; localStorage.setItem(k, d); } catch (e) {}
+      api('/h/' + code + '/open', { method: 'POST', auth: false }).catch(function () {});
+    },
     send: function (o) { return api('/send', { method: 'POST', auth: false, body: o }); },
     createShare: function (o) { return api('/shares', { method: 'POST', body: o }); },
     pageUrl: ROOT + 'teacher.html',

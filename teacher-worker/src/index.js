@@ -13,7 +13,8 @@
 
    Student side (no account):
      GET    /h/<code>                              -> {active, teacher, title}
-     POST   /send             {code, name, subject, message} -> {ok}     e-mails the result to that teacher only
+     POST   /h/<code>/open                         -> {ok}             counts that a student opened the link (client sends once per device per day)
+     POST   /send             {code, name, subject, message, score?} -> {ok}  e-mails the result to that teacher only
 
    Results are not stored. Limits stop the send button being used for spam. */
 import { verifyGoogleIdToken } from "./google.js";
@@ -58,7 +59,13 @@ async function bump(env, k, ttl) {
 const cap = (env, name, dflt) => { const v = parseInt(env[name], 10); return Number.isFinite(v) && v > 0 ? v : dflt; };
 
 function publicTeacher(t) { return t && { email: t.email, name: t.name, news: !!t.news_ok, since: t.created_at }; }
-function publicShare(s) { return s && { code: s.code, kind: s.kind, title: s.title, url: s.url, label: s.label, created: s.created_at, active: !!s.active, sends: s.sends, lastSend: s.last_send_at }; }
+function publicShare(s) {
+  return s && {
+    code: s.code, kind: s.kind, title: s.title, url: s.url, label: s.label, created: s.created_at, active: !!s.active,
+    sends: s.sends, lastSend: s.last_send_at, opens: s.opens || 0, lastOpen: s.last_open_at || null,
+    avgScore: s.score_n ? Math.round((100 * s.score_sum) / s.score_n) : null, /* percent, from the numbers students sent; no names or answers */
+  };
+}
 const firstName = (n) => clean(n, 60).split(/\s+/)[0] || "";
 
 async function signedIn(req, env) {
@@ -104,6 +111,7 @@ async function route(req, env) {
     let g;
     try { g = await verifyGoogleIdToken(b.credential, env); } catch (e) { return fail(req, env, 401, "Google sign-in did not work: " + e.message); }
     const t = now();
+    const existed = await env.DB.prepare("SELECT id FROM teachers WHERE id = ?1").bind(g.id).first();
     await env.DB.prepare(
       "INSERT INTO teachers (id, email, name, created_at, last_login_at, news_ok, news_ok_at) VALUES (?1, ?2, ?3, ?4, ?4, ?5, ?6) " +
       "ON CONFLICT(id) DO UPDATE SET email = ?2, name = ?3, last_login_at = ?4")
@@ -111,6 +119,17 @@ async function route(req, env) {
     const token = randomToken();
     await env.DB.prepare("INSERT INTO sessions (token_hash, teacher_id, expires_at) VALUES (?1, ?2, ?3)").bind(await sha256(token), g.id, t + SESSION_DAYS * DAY).run();
     const teacher = await env.DB.prepare("SELECT * FROM teachers WHERE id = ?1").bind(g.id).first();
+    /* the owner gets an e-mail when a NEW teacher signs up (best effort: a failure never blocks the sign-in) */
+    if (!existed) {
+      const owner = String(env.NOTIFY_EMAIL || env.ADMIN_EMAILS || "").split(",")[0].trim();
+      if (owner) {
+        try {
+          await sendMail(env, owner, "New teacher on lessonfollowup.com: " + (oneLine(g.name, 60) || g.email),
+            "A teacher just signed in for the first time.\n\nName: " + oneLine(g.name, 80) + "\nE-mail: " + g.email +
+            "\nWants news e-mails: " + (b.news ? "yes" : "no") + "\n\nAll teachers: " + (origins(env)[0] || "https://lessonfollowup.com") + "/teacher.html");
+        } catch (e) { console.log("owner notice failed", e.message); }
+      }
+    }
     return json(req, env, { token, teacher: publicTeacher(teacher), admin: isAdmin(env, teacher) });
   }
 
@@ -121,6 +140,14 @@ async function route(req, env) {
     const s = await env.DB.prepare("SELECT s.active, s.title, t.name FROM shares s JOIN teachers t ON t.id = s.teacher_id WHERE s.code = ?1").bind(m[1]).first();
     if (!s) return fail(req, env, 404, "Unknown link");
     return json(req, env, { active: !!s.active, teacher: firstName(s.name), title: s.title });
+  }
+
+  m = p.match(/^\/h\/([a-z0-9]{8})\/open$/);
+  if (m && M === "POST") {
+    const ip = req.headers.get("CF-Connecting-IP") || "?";
+    if (await bump(env, "open:" + ip + ":" + m[1] + ":" + today(), 2 * DAY) > cap(env, "OPENS_PER_DEVICE_PER_LINK_DAY", 5)) return json(req, env, { ok: true }); /* quietly ignored */
+    await env.DB.prepare("UPDATE shares SET opens = opens + 1, last_open_at = ?2 WHERE code = ?1 AND active = 1").bind(m[1], now()).run();
+    return json(req, env, { ok: true });
   }
 
   if (p === "/send" && M === "POST") {
@@ -148,7 +175,12 @@ async function route(req, env) {
       "\nSee your links or switch this one off: " + site + "/teacher.html";
     try { await sendMail(env, s.t_email, subject + " · " + name, text); }
     catch (e) { console.log("send failed", e.message); return fail(req, env, 502, "It didn't send. Try again in a moment."); }
-    await env.DB.prepare("UPDATE shares SET sends = sends + 1, last_send_at = ?2 WHERE code = ?1").bind(code, now()).run();
+    /* the score only counts when it is a sensible pair of numbers; nothing else about the result is kept */
+    const sc = b.score && typeof b.score === "object" ? b.score : null;
+    const right = sc ? Number(sc.right) : NaN, total = sc ? Number(sc.total) : NaN;
+    const hasScore = Number.isFinite(right) && Number.isFinite(total) && total >= 1 && total <= 1000 && right >= 0 && right <= total;
+    await env.DB.prepare("UPDATE shares SET sends = sends + 1, last_send_at = ?2, score_n = score_n + ?3, score_sum = score_sum + ?4 WHERE code = ?1")
+      .bind(code, now(), hasScore ? 1 : 0, hasScore ? right / total : 0).run();
     return json(req, env, { ok: true, teacher: firstName(s.t_name) });
   }
 
@@ -211,7 +243,7 @@ async function route(req, env) {
   if (p === "/admin/stats" && M === "GET") {
     if (!isAdmin(env, me)) return fail(req, env, 403, "Only for the site owner.");
     const r = await env.DB.prepare(
-      "SELECT t.email, t.name, t.created_at, t.last_login_at, t.news_ok, COUNT(s.code) AS shares, COALESCE(SUM(s.sends), 0) AS sends, " +
+      "SELECT t.email, t.name, t.created_at, t.last_login_at, t.news_ok, COUNT(s.code) AS shares, COALESCE(SUM(s.sends), 0) AS sends, COALESCE(SUM(s.opens), 0) AS opens, " +
       "COUNT(DISTINCT CASE WHEN s.sends > 0 THEN s.code END) AS shares_used, MAX(s.created_at) AS last_share " +
       "FROM teachers t LEFT JOIN shares s ON s.teacher_id = t.id GROUP BY t.id ORDER BY last_share DESC NULLS LAST, t.created_at DESC").all();
     return json(req, env, { teachers: r.results || [] });
