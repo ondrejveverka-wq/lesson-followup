@@ -52,16 +52,23 @@
   function loadShares() {
     T.api('/shares').then(function (j) {
       var box = $('shares');
-      if (!j.shares.length) { box.innerHTML = '<p class="fine">No homework links yet. Open an exercise and press <b>Share as homework</b>.</p>'; return; }
+      if (!j.shares.length) { $('totals').innerHTML = ''; $('sharesnote').hidden = true; box.innerHTML = '<p class="fine">No homework links yet. Open an exercise and press <b>Share as homework</b>.</p>'; return; }
+      var opens = 0, sends = 0;
+      j.shares.forEach(function (s) { opens += s.opens; sends += s.sends; });
+      var scored = j.shares.filter(function (s) { return s.avgScore != null; });
+      var avg = scored.length ? Math.round(scored.reduce(function (a, s) { return a + s.avgScore * s.sends; }, 0) / scored.reduce(function (a, s) { return a + s.sends; }, 0)) : null;
+      $('totals').innerHTML = '<div class="tot"><div><b>' + j.shares.length + '</b><span>links shared</span></div><div><b>' + opens + '</b><span>opened</span></div><div><b>' + sends + '</b><span>results sent to you</span></div><div><b>' + (avg == null ? '–' : avg + '%') + '</b><span>average score</span></div></div>';
+      $('sharesnote').hidden = false;
       var rows = j.shares.map(function (s) {
         var link = s.url + (s.url.indexOf('?') < 0 ? '?' : '&') + 'h=' + s.code;
+        var last = Math.max(s.lastSend || 0, s.lastOpen || 0);
         return '<tr class="' + (s.active ? '' : 'off') + '"><td><a href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' +
-          '<small>' + esc(s.label || (s.kind === 'playlist' ? 'Playlist' : '')) + (s.active ? '' : ' · switched off') + '</small></td>' +
-          '<td class="hide-s">' + day(s.created) + '</td><td class="num">' + s.sends + '</td>' +
+          '<small>' + esc(s.label || (s.kind === 'playlist' ? 'Playlist' : '')) + (s.active ? '' : ' · switched off') + (last ? (s.label ? ' · ' : '') + 'last used ' + day(last) : '') + '</small></td>' +
+          '<td class="hide-s">' + day(s.created) + '</td><td class="num">' + s.opens + '</td><td class="num">' + s.sends + '</td><td class="num">' + (s.avgScore == null ? '–' : s.avgScore + '%') + '</td>' +
           '<td><button class="mini" data-copy="' + esc(link) + '" type="button">Copy link</button>' +
           '<button class="mini" data-code="' + s.code + '" data-on="' + (s.active ? 0 : 1) + '" type="button">' + (s.active ? 'Switch off' : 'Switch on') + '</button></td></tr>';
       }).join('');
-      box.innerHTML = '<table><thead><tr><th>Exercise</th><th class="hide-s">Shared</th><th class="num">Results</th><th></th></tr></thead><tbody>' + rows + '</tbody></table>';
+      box.innerHTML = '<table><thead><tr><th>Exercise</th><th class="hide-s">Shared</th><th class="num">Opened</th><th class="num">Results</th><th class="num">Avg score</th><th></th></tr></thead><tbody>' + rows + '</tbody></table>';
     }).catch(function (e) { $('shares').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; if (e.status === 401) showOut(); });
   }
 
@@ -76,17 +83,25 @@
     }
   });
 
+  var newsEmails = [];
   function loadStats() {
     T.api('/admin/stats').then(function (j) {
       var rows = j.teachers.map(function (t) {
         return '<tr><td>' + esc(t.name || '') + '<small>' + esc(t.email) + (t.news_ok ? ' · news OK' : '') + '</small></td><td class="hide-s">' + day(t.created_at) + '</td>' +
-          '<td class="num">' + t.shares + '</td><td class="num">' + t.shares_used + '</td><td class="num">' + t.sends + '</td><td class="hide-s">' + day(t.last_share) + '</td></tr>';
+          '<td class="num">' + t.shares + '</td><td class="num">' + t.opens + '</td><td class="num">' + t.sends + '</td><td class="hide-s">' + day(t.last_share) + '</td></tr>';
       }).join('');
-      $('stats').innerHTML = '<table><thead><tr><th>Teacher</th><th class="hide-s">Joined</th><th class="num">Links</th><th class="num">Used</th><th class="num">Results</th><th class="hide-s">Last link</th></tr></thead><tbody>' + rows + '</tbody></table>' +
-        '<p class="fine">Links = homework links made. Used = links that got at least one result.</p>';
+      $('stats').innerHTML = '<table><thead><tr><th>Teacher</th><th class="hide-s">Joined</th><th class="num">Links</th><th class="num">Opened</th><th class="num">Results</th><th class="hide-s">Last link</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+        '<p class="fine">Links = homework links made. Opened = students who opened them. Results = results sent to teachers.</p>';
+      newsEmails = j.teachers.filter(function (t) { return t.news_ok; }).map(function (t) { return t.email; });
+      $('copynews').textContent = 'Copy e-mails of teachers who want news (' + newsEmails.length + ')';
     }).catch(function () {});
   }
 
+  $('copynews').onclick = function () {
+    var b = $('copynews'), t = newsEmails.join(', '), n = b.textContent;
+    var done = function () { b.textContent = 'Copied ' + newsEmails.length + ' e-mails'; setTimeout(function () { b.textContent = n; }, 1800); };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, function () {}); else done();
+  };
   $('news2').onchange = function () {
     var v = $('news2').checked;
     T.api('/me', { method: 'POST', body: { news: v } }).then(function (j) { var s = T.session(); s.teacher = j.teacher; T.saveSession(s); }).catch(function () { $('news2').checked = !v; });

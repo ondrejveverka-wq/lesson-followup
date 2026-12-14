@@ -3,20 +3,24 @@
 (function () {
   var me = document.currentScript && document.currentScript.getAttribute('src') || 'assets/footer.js';
   var R = me.replace(/assets\/footer\.js.*$/, '');
+  /* 14 Dec 2026: the "For teachers" section (lesson plans, follow-up tool) is hidden from menus for now. Its pages still work if you know the address.
+     To bring it back: set window.LF_TEACHER_MENU = true before this script, or change the next line to true. */
+  var SHOW_TEACHER_MENU = window.LF_TEACHER_MENU === true;
   var MAIL = 'onrejveverka@gmail.com';
   var cols = [
     ['Practice', [['All exercises', 'practice/index.html'], ['Whole digital lessons', 'digital/index.html'], ['Playlist for one goal', 'practice/playlist.html'], ['Create an activity', 'practice/create.html?kind=activity']]],
     ['For teachers', [['Lesson plans', 'lessons.html'], ['Free lessons', 'lessons.html#free'], ['Follow-up tool', 'tool.html'], ['Shop on Etsy', 'https://www.etsy.com/shop/ESLCoffeeBreak']]],
     ['Contact', [['E-mail me', 'mailto:' + MAIL], ['Ask about a lesson pack', 'mailto:' + MAIL + '?subject=Lesson%20pack'], ['Report a mistake in an exercise', 'mailto:' + MAIL + '?subject=Mistake%20in%20an%20exercise']]],
-    ['This website', [['Support it (50 CZK)', 'practice/index.html#support'], ['Privacy policy', 'privacy.html'], ['Terms', 'terms.html']]]
+    ['This website', [['Support it (50 CZK)', 'practice/index.html#support'], ['Teacher login', 'teacher.html'], ['Privacy policy', 'privacy.html'], ['Terms', 'terms.html']]]
   ];
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var href = function (h) { return /^(https?:|mailto:)/.test(h) ? h : R + h; };
   var html = '<div class="lff-in"><div class="lff-brand"><a class="lff-logo" href="' + R + 'practice/index.html">' +
     '<svg width="34" height="34" viewBox="0 0 120 120" fill="none" aria-hidden="true"><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9z" fill="#6B4A31"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9zM84 54h6a10 10 0 0 1 0 20h-9M16 108h76" stroke="#F5C842" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-    '<span>English <em>Coffee</em> Break</span></a><p>English lessons and exercises by Ondřej Veverka, an English teacher. Free to practise, no login.</p>' +
+    '<span>English <em>Coffee</em> Break</span></a><p>English lessons and exercises by Ondřej Veverka, an English teacher. Free to practise. Students need no login.</p>' +
     '<a class="lff-mail" href="mailto:' + MAIL + '">' + MAIL + '</a></div>';
   cols.forEach(function (c) {
+    if (c[0] === 'For teachers' && !SHOW_TEACHER_MENU) return;
     html += '<nav class="lff-col" aria-label="' + esc(c[0]) + '"><h2>' + esc(c[0]) + '</h2><ul>' +
       c[1].map(function (l) { var ext = /^https?:/.test(l[1]); return '<li><a href="' + esc(href(l[1])) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + esc(l[0]) + (ext ? ' ↗' : '') + '</a></li>'; }).join('') + '</ul></nav>';
   });
@@ -25,7 +29,7 @@
   var F = 'html body footer.lff[translate]';
   var css = F + '{all:revert;display:block!important;background:#0A1328!important;color:#E9DDBF!important;font:15px/1.5 "DM Sans",Inter,system-ui,sans-serif!important;margin:56px 0 0!important;padding:0!important;border:0!important;border-top:1px solid #22345A!important;text-align:left!important;position:relative;z-index:1}' +
     F + ' a{color:#F2E6CA!important;text-decoration:none!important;font:inherit!important;background:none!important}' + F + ' a:hover{color:#F5C842!important;text-decoration:underline!important}' +
-    F + ' .lff-in{max-width:1180px;margin:0 auto;padding:48px 24px 32px;display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:32px}' +
+    F + ' .lff-in{max-width:1180px;margin:0 auto;padding:48px 24px 32px;display:grid;grid-template-columns:1.4fr repeat(' + (SHOW_TEACHER_MENU ? 4 : 3) + ',1fr);gap:32px}' +
     F + ' .lff-logo{display:flex!important;align-items:center;gap:10px;font:700 21px/1.2 "Gelasio",Georgia,serif!important;color:#F2E6CA!important}' + F + ' .lff-logo em{color:#F5C842!important;font-style:italic}' +
     F + ' .lff-brand p{margin:12px 0!important;color:#C9BFA8!important;max-width:300px;font-size:15px!important}' + F + ' a.lff-mail{color:#F5C842!important;font-weight:600!important}' +
     F + ' h2{margin:4px 0 14px!important;padding:0!important;font:13px/1.3 "DM Sans",system-ui,sans-serif!important;letter-spacing:.06em!important;text-transform:uppercase!important;color:#C9A45C!important;background:none!important}' +
@@ -37,10 +41,31 @@
     '@media print{' + F + '{display:none!important}}' +
     /* site-wide (9 Dec): top-bar dots, and the light/dark button sits in the top bar on phones */
     'html body .topswitch > a::before{background:#C9A45C!important}html body .topswitch > a[aria-current="page"]::before{background:#0E1A33!important}' +
+    (SHOW_TEACHER_MENU ? '' : 'html body .topswitch .ts-lessons,html body .topswitch .ts-sub{display:none!important}') +
+    /* teacher login chip, top right, left of the light/dark button (14 Dec 2026) */
+    'html body a.lf-acct{position:fixed;top:10px;right:66px;z-index:60;height:42px;max-width:min(240px,42vw);box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#16264A!important;color:#F2E6CA!important;font:600 15px/1 "DM Sans",Inter,system-ui,sans-serif!important;text-decoration:none!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
+    'html body a.lf-acct:hover{border-color:#F5C842;color:#F5C842!important;text-decoration:none!important}html body a.lf-acct:focus-visible{outline:3px solid #F5C842;outline-offset:2px}' +
+    'html body a.lf-acct.on{color:#F5C842!important}html body a.lf-acct svg{flex:none}html body a.lf-acct span{overflow:hidden;text-overflow:ellipsis}' +
+    '@media (max-width:700px){html body a.lf-acct{top:9px;right:54px;height:36px;padding:0 11px;font-size:13px;gap:6px;max-width:calc(100vw - 164px)}html body .topswitch{justify-content:flex-start!important}}' +
+    'body.present a.lf-acct,body.lfpresent a.lf-acct{display:none!important}@media print{a.lf-acct{display:none!important}}' +
     '@media (max-width:700px){html body .ecb-mode{top:9px!important;bottom:auto!important;left:auto!important;right:10px!important;width:36px!important;height:36px!important;font-size:17px!important;box-shadow:none!important}}';
   /* private visit counts, cookie-free (assets/stats.js, 9 Dec 2026) */
   if (!window.lfStat) { var gs = document.createElement('script'); gs.src = R + 'assets/stats.js?v=2'; gs.async = true; document.head.append(gs); }
+  /* "Teacher login" chip, or the teacher's first name once signed in (the sign-in is kept in this browser by assets/teacher.js).
+     Hidden on links a student gets from a teacher (?h= ?s= ?t= ?pl= ?p=), because students need no account. */
+  function chip() {
+    if (document.querySelector('.lf-acct') || window.self !== window.top) return;
+    var q = new URLSearchParams(location.search);
+    if (['h', 's', 't', 'pl', 'p'].some(function (k) { return q.has(k); })) return;
+    var name = ''; try { var t = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); if (t && t.token && t.teacher) name = String(t.teacher.name || t.teacher.email || '').trim().split(/\s+/)[0]; } catch (e) {}
+    var a = document.createElement('a'); a.className = 'lf-acct' + (name ? ' on' : ''); a.href = R + 'teacher.html'; a.setAttribute('translate', 'no');
+    a.title = name ? 'Your teacher account' : 'Teachers: sign in to share homework and get the results';
+    a.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-6.5 8-6.5s7 2 8 6.5"/></svg><span></span>';
+    a.lastChild.textContent = name || 'Teacher login';
+    document.body.append(a);
+  }
   function put() {
+    chip();
     if (document.querySelector('.lff')) return;
     var st = document.createElement('style'); st.textContent = css; document.head.append(st);
     var f = document.createElement('footer'); f.className = 'lff lf-keep'; f.setAttribute('translate', 'no'); f.innerHTML = html;

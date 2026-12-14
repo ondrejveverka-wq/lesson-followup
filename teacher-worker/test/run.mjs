@@ -31,6 +31,7 @@ writeFileSync(dir + ".dev.vars", [
   `GOOGLE_CLIENT_ID=${CLIENT}`,
   `ALLOWED_ORIGINS=${ORIGIN},https://lessonfollowup.com`,
   "ADMIN_EMAILS=owner@example.com",
+  "NOTIFY_EMAIL=owner@example.com",
   "PER_LINK_PER_DAY=3",
   "PER_DEVICE_PER_MINUTE=50",
 ].join("\n") + "\n");
@@ -82,16 +83,24 @@ try {
 
   r = await call("/send", { method: "POST", body: { code, name: "Petr\nBcc: x@y.z", subject: "Score: Past simple 8/10", message: "Name: Petr\nScore: 8 / 10\n\nMistakes:\n1. I goed → I went" } });
   assert.equal(r.status, 200, JSON.stringify(r.data)); assert.equal(r.data.teacher, "Jana");
-  let mails = outbox(); assert.equal(mails.length, 1); assert.equal(mails[0].to_addr, "jana@example.com");
+  let all = outbox();
+  const owner1 = all.filter((m) => m.to_addr === "owner@example.com"); assert.equal(owner1.length, 1); assert.match(owner1[0].subject, /New teacher.*Jana/); assert.match(owner1[0].body, /jana@example\.com/);
+  ok("the owner gets an e-mail when a new teacher signs up (only the first time)");
+  let mails = all.filter((m) => m.to_addr !== "owner@example.com"); assert.equal(mails.length, 1); assert.equal(mails[0].to_addr, "jana@example.com");
   assert.ok(!/[\r\n]/.test(mails[0].subject), "subject has no line breaks"); assert.match(mails[0].subject, /Past simple 8\/10 · Petr Bcc/);
   assert.match(mails[0].body, /I goed → I went/); assert.match(mails[0].body, /3\.B Tuesday/);
   ok("student result is e-mailed to that teacher only, with the mistake report");
 
-  await call("/send", { method: "POST", body: { code, name: "A", message: "x" } });
-  await call("/send", { method: "POST", body: { code, name: "B", message: "x" } });
+  await call("/send", { method: "POST", body: { code, name: "A", message: "x", score: { right: 6, total: 10 } } });
+  await call("/send", { method: "POST", body: { code, name: "B", message: "x", score: { right: 11, total: 10 } } }); /* nonsense score is ignored */
   r = await call("/send", { method: "POST", body: { code, name: "C", message: "x" } }); assert.equal(r.status, 429); ok("per-link daily limit holds (3 in this test)");
 
   r = await call("/shares", { token: tok }); assert.equal(r.data.shares.length, 1); assert.equal(r.data.shares[0].sends, 3); ok("My shares shows the send count");
+  assert.equal(r.data.shares[0].avgScore, 60); ok("average score = only from sensible scores (6/10 counted, 11/10 ignored)");
+  r = await call("/h/" + code + "/open", { method: "POST" }); assert.equal(r.status, 200);
+  for (let i = 0; i < 8; i++) await call("/h/" + code + "/open", { method: "POST" });
+  r = await call("/shares", { token: tok }); assert.equal(r.data.shares[0].opens, 5); ok("opens are counted, and one device cannot inflate them (cap 5 a day per link)");
+  r = await call("/h/zzzzzzzz/open", { method: "POST" }); assert.equal(r.status, 200); ok("opening an unknown link does nothing and does not fail");
 
   r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "222", email: "other@example.com", name: "Other" }) } }); const tok2 = r.data.token;
   r = await call("/shares/" + code, { method: "POST", token: tok2, body: { active: false } }); assert.equal(r.status, 404); ok("another teacher cannot switch my link off");
@@ -101,7 +110,7 @@ try {
   r = await call("/admin/stats", { token: tok }); assert.equal(r.status, 403); ok("teacher counts are hidden from normal teachers");
   r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } });
   assert.equal(r.data.admin, true);
-  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 3); assert.equal(jana.shares, 1);
+  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 3); assert.equal(jana.shares, 1); assert.equal(jana.opens, 5);
   ok("owner sees per-teacher counts");
 
   r = await call("/logout", { method: "POST", token: tok2 }); r = await call("/me", { token: tok2 }); assert.equal(r.status, 401); ok("sign out ends the session");
