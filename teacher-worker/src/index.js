@@ -102,6 +102,19 @@ async function sendMail(env, to, subject, text) {
   if (!r.ok) throw new Error("E-mail service said " + r.status + ": " + (await r.text()).slice(0, 200));
 }
 
+/* optional copy of a result for the student: fixed wrapper, hard limits per address, device and day */
+const EMAIL_RE = /^[^\s@,;<>]{1,64}@[^\s@,;<>]{1,190}\.[^\s@,;<>]{2,}$/;
+async function sendCopy(env, req, to, subject, message) {
+  const addr = String(to || "").trim().toLowerCase();
+  if (!EMAIL_RE.test(addr) || addr.length > 254) return { ok: false, error: "Please type a full e-mail address." };
+  if (await bump(env, "cpto:" + addr + ":" + today(), 2 * DAY) > cap(env, "COPIES_PER_ADDRESS_DAY", 3)) return { ok: false, error: "That address has already had a few copies today." };
+  if (await bump(env, "cpall:" + today(), 2 * DAY) > cap(env, "COPIES_DAILY_CAP", 30)) return { ok: false, error: "Too many copies were sent today. Try again tomorrow." };
+  const text = "Here is your result from lessonfollowup.com, as you asked.\n\n" + clean(message, 6000) +
+    "\n\n----\nSomeone typed your address on lessonfollowup.com to get this copy. If it was not you, ignore this e-mail; nothing else will be sent.";
+  try { await sendMail(env, addr, oneLine(subject, 150) || "Your result", text); } catch (e) { console.log("copy failed", e.message); return { ok: false, error: "The copy didn't send. Try again in a moment." }; }
+  return { ok: true };
+}
+
 /* ---------- routes ---------- */
 async function route(req, env) {
   const url = new URL(req.url);
@@ -187,7 +200,21 @@ async function route(req, env) {
     const hasScore = Number.isFinite(right) && Number.isFinite(total) && total >= 1 && total <= 1000 && right >= 0 && right <= total;
     await env.DB.prepare("UPDATE shares SET sends = sends + 1, last_send_at = ?2, score_n = score_n + ?3, score_sum = score_sum + ?4 WHERE code = ?1")
       .bind(code, now(), hasScore ? 1 : 0, hasScore ? right / total : 0).run();
-    return json(req, env, { ok: true, teacher: firstName(s.t_name) });
+    let copied = false, copyError = "";
+    if (b.copyTo) { const c = await sendCopy(env, req, b.copyTo, subject, message); copied = c.ok; copyError = c.ok ? "" : c.error; }
+    return json(req, env, { ok: true, teacher: firstName(s.t_name), copied, copyError });
+  }
+
+  /* a visitor with no homework link asks for a copy of their own result */
+  if (p === "/copy" && M === "POST") {
+    const b = await body(req);
+    const message = clean(b.message, 6000);
+    if (!message) return fail(req, env, 400, "Nothing to send.");
+    const ip = req.headers.get("CF-Connecting-IP") || "?";
+    if (await bump(env, "cpm:" + ip + ":" + minute(), 120) > cap(env, "COPIES_PER_DEVICE_MINUTE", 3)) return fail(req, env, 429, "Too many tries. Wait a minute.");
+    if (await bump(env, "cpd:" + ip + ":" + today(), 2 * DAY) > cap(env, "COPIES_PER_DEVICE_DAY", 6)) return fail(req, env, 429, "Too many copies from this device today.");
+    const c = await sendCopy(env, req, b.email, b.subject, message);
+    return c.ok ? json(req, env, { ok: true }) : fail(req, env, 400, c.error);
   }
 
   /* everything below needs a signed-in teacher */

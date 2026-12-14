@@ -34,6 +34,7 @@ writeFileSync(dir + ".dev.vars", [
   "NOTIFY_EMAIL=owner@example.com",
   "PER_LINK_PER_DAY=3",
   "PER_DEVICE_PER_MINUTE=50",
+  "COPIES_PER_DEVICE_MINUTE=50",
 ].join("\n") + "\n");
 wr(["d1", "execute", "lessonfollowup-teachers", "--local", "--file=schema.sql"]);
 
@@ -91,9 +92,20 @@ try {
   assert.match(mails[0].body, /I goed → I went/); assert.match(mails[0].body, /3\.B Tuesday/);
   ok("student result is e-mailed to that teacher only, with the mistake report");
 
-  await call("/send", { method: "POST", body: { code, name: "A", message: "x", score: { right: 6, total: 10 } } });
+  r = await call("/send", { method: "POST", body: { code, name: "A", message: "Score: 6 / 10", subject: "Homework: x", copyTo: "Kid@Example.com", score: { right: 6, total: 10 } } });
+  assert.equal(r.status, 200); assert.equal(r.data.copied, true);
+  let kid = outbox().filter((m) => m.to_addr === "kid@example.com"); assert.equal(kid.length, 1); assert.match(kid[0].body, /Score: 6 \/ 10/); assert.match(kid[0].body, /ignore this e-mail/);
+  ok("a student can also get a copy of the result (teacher still gets theirs)");
+  r = await call("/send", { method: "POST", body: { code: "zzzzzzzz", name: "A", message: "x", copyTo: "x@example.com" } }); assert.equal(r.status, 404);
+  assert.equal(outbox().filter((m) => m.to_addr === "x@example.com").length, 0); ok("no copy is sent for an invalid link");
   await call("/send", { method: "POST", body: { code, name: "B", message: "x", score: { right: 11, total: 10 } } }); /* nonsense score is ignored */
   r = await call("/send", { method: "POST", body: { code, name: "C", message: "x" } }); assert.equal(r.status, 429); ok("per-link daily limit holds (3 in this test)");
+
+  r = await call("/copy", { method: "POST", body: { email: "not-an-email", message: "Score 3/4" } }); assert.equal(r.status, 400);
+  r = await call("/copy", { method: "POST", body: { email: "me@example.org", subject: "My result", message: "Score 3/4" } }); assert.equal(r.status, 200);
+  assert.equal(outbox().filter((m) => m.to_addr === "me@example.org").length, 1); ok("a visitor without a homework link can e-mail the result to themselves");
+  for (let i = 0; i < 3; i++) r = await call("/copy", { method: "POST", body: { email: "me@example.org", message: "again" } });
+  assert.equal(r.status, 400); ok("copies to one address are limited per day");
 
   r = await call("/shares", { token: tok }); assert.equal(r.data.shares.length, 1); assert.equal(r.data.shares[0].sends, 3); ok("My shares shows the send count");
   assert.equal(r.data.shares[0].avgScore, 60); ok("average score = only from sensible scores (6/10 counted, 11/10 ignored)");

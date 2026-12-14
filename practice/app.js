@@ -1495,9 +1495,9 @@ function startPlayer() {
   const TCH = window.lfTeacher && window.lfTeacher.on ? window.lfTeacher : null;
   const hwCode = TCH ? TCH.hwCode() : '';
   let shb = el('span');
-  if (TCH && !hwCode && !ex.ai && !ex.mine && !/^ai-/.test(slug)) {
+  if (TCH && TCH.signedIn() && !hwCode && !ex.ai && !ex.mine && !/^ai-/.test(slug)) {
     shb = el('button', 'btn ghost sharebtn'); shb.innerHTML = 'Share<span class="lbl"> as homework</span>';
-    shb.title = 'Teachers: make a homework link. Students\' results come to your e-mail.';
+    shb.title = 'Make a homework link and QR code. Students\' results come to your e-mail.';
     shb.onclick = () => TCH.shareDialog({ kind: 'exercise', title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), url: new URL('e/' + encodeURIComponent(slug) + '.html', document.baseURI).href });
   }
   top.append(back, title, el('span', 'spacer'), redo, czb, shb, qrb, pres);
@@ -1626,6 +1626,7 @@ function startPlayer() {
           TCH.shareInfo(hwCode).then((j) => { if (j.teacher) hd.textContent = 'Send your result to your teacher, ' + j.teacher; if (!j.active) { ho.textContent = 'Your teacher has switched this homework link off, so it cannot send.'; hb.disabled = true; } }).catch(() => {});
           const hn = el('input'); Object.assign(hn, { type: 'text', placeholder: 'Your name', autocomplete: 'name', maxLength: 60 }); hn.value = saved;
           const hm = el('input'); Object.assign(hm, { type: 'text', placeholder: 'A message for your teacher (optional)', maxLength: 500 });
+          const he = el('input'); Object.assign(he, { type: 'email', placeholder: 'Your e-mail, to get a copy yourself (optional)', autocomplete: 'email', maxLength: 120 });
           const ho = el('p', 'senderr', '');
           const hb = el('button', 'btn go', 'Send');
           let hSent = false;
@@ -1633,15 +1634,17 @@ function startPlayer() {
             if (hSent) return;
             const name = hn.value.trim();
             if (!name) { ho.textContent = 'Please write your name first, so your teacher knows who you are.'; hn.focus(); return; }
+            const mine = he.value.trim();
+            if (mine && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mine)) { ho.textContent = 'Please type a full e-mail address, or leave it empty.'; he.focus(); return; }
             try { localStorage.setItem('lf-name', name); } catch (e) {}
             hSent = true; hb.disabled = true; ho.textContent = 'Sending…';
             const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep() + (hm.value.trim() ? '\n\nMessage:\n' + hm.value.trim() : '');
-            TCH.send({ code: hwCode, name, subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total } })
-              .then((j) => { ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + '. Thank you!'; hb.textContent = '✓ Sent'; })
+            TCH.send({ code: hwCode, name, subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total }, copyTo: mine || undefined })
+              .then((j) => { ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + (mine ? (j.copied ? ' and to you' : ' (your copy did not send: ' + (j.copyError || 'try again') + ')') : '') + '. Thank you!'; hb.textContent = '✓ Sent'; })
               .catch((e) => { hSent = false; hb.disabled = false; ho.textContent = e.message || "It didn't send. Check your internet and try again."; });
           };
           const hr = el('div', 'row'); hr.append(hb);
-          hw.append(hn, hm, ho, hr);
+          hw.append(hn, hm, he, ho, hr);
           box.append(hw);
         } else if (autoCode) {
           /* homework link: the student decides; one press sends score, mistakes and the class code. The name is optional. */
@@ -1687,6 +1690,29 @@ function startPlayer() {
         const r1 = el('div', 'row'); r1.append(mb);
         me.append(mn, mm, mo, r1);
         box.append(me);
+        }
+        if (!hwCode && window.lfTeacher && window.lfTeacher.on) {
+          /* any visitor: a copy of their own result to their own e-mail */
+          const cp = el('details', 'send');
+          cp.append(el('summary', '', '📧 Send the result to my e-mail'));
+          const cn = el('input'); Object.assign(cn, { type: 'text', placeholder: 'Your name (optional)', autocomplete: 'name', maxLength: 60 });
+          try { cn.value = localStorage.getItem('lf-name') || ''; } catch (e) {}
+          const ce = el('input'); Object.assign(ce, { type: 'email', placeholder: 'Your e-mail', autocomplete: 'email', maxLength: 120 });
+          const co = el('p', 'senderr', '');
+          const cb = el('button', 'btn go', 'Send to me');
+          cb.onclick = () => {
+            const v = ce.value.trim();
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { co.textContent = 'Please type a full e-mail address.'; ce.focus(); return; }
+            const nmv = cn.value.trim();
+            const txt = [`Name: ${nmv || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep();
+            cb.disabled = true; co.textContent = 'Sending…';
+            window.lfTeacher.copy({ email: v, subject: `Your result: ${ex.title} ${sc.right}/${sc.total}`, message: txt })
+              .then(() => { co.textContent = '✓ Sent to ' + v + '. Check your inbox (and spam).'; cb.textContent = '✓ Sent'; })
+              .catch((e) => { cb.disabled = false; co.textContent = e.message || "It didn't send. Try again."; });
+          };
+          const cr = el('div', 'row'); cr.append(cb);
+          cp.append(cn, ce, co, cr);
+          box.append(cp);
         }
         const send = el('details', 'send');
         send.append(el('summary', '', '✉️ Send it to another teacher'));
