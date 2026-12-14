@@ -71,9 +71,15 @@ const firstName = (n) => clean(n, 60).split(/\s+/)[0] || "";
 async function signedIn(req, env) {
   const m = (req.headers.get("Authorization") || "").match(/^Bearer ([a-f0-9]{64})$/);
   if (!m) return null;
-  const row = await env.DB.prepare("SELECT t.* FROM sessions s JOIN teachers t ON t.id = s.teacher_id WHERE s.token_hash = ?1 AND s.expires_at > ?2")
-    .bind(await sha256(m[1]), now()).first();
-  return row || null;
+  const hash = await sha256(m[1]);
+  const row = await env.DB.prepare("SELECT t.*, s.expires_at AS session_expires FROM sessions s JOIN teachers t ON t.id = s.teacher_id WHERE s.token_hash = ?1 AND s.expires_at > ?2")
+    .bind(hash, now()).first();
+  if (!row) return null;
+  /* stay signed in: every visit that finds the session more than half used renews it to a full 30 days */
+  if (row.session_expires < now() + (SESSION_DAYS / 2) * DAY) {
+    await env.DB.prepare("UPDATE sessions SET expires_at = ?1 WHERE token_hash = ?2").bind(now() + SESSION_DAYS * DAY, hash).run();
+  }
+  return row;
 }
 const isAdmin = (env, t) => !!t && String(env.ADMIN_EMAILS || "").toLowerCase().split(",").map((s) => s.trim()).includes(t.email);
 
