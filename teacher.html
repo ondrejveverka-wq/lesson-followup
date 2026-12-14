@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=11"><link rel="stylesheet" href="assets/modern-base.css?v=7"><link rel="stylesheet" href="assets/modern.css?v=9"><link rel="stylesheet" href="assets/zones.css?v=3"><script src="assets/theme.js?v=16"></script><script src="assets/footer.js?v=14" defer></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500;1,700&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/brand-day.css?v=8"><script src="assets/mode.js?v=1"></script><style>
+<link rel="stylesheet" href="assets/style.css?v=11"><link rel="stylesheet" href="assets/modern-base.css?v=7"><link rel="stylesheet" href="assets/modern.css?v=9"><link rel="stylesheet" href="assets/zones.css?v=3"><script src="assets/theme.js?v=16"></script><script src="assets/footer.js?v=15" defer></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500;1,700&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/brand-day.css?v=8"><script src="assets/mode.js?v=1"></script><style>
 .tch .tbox{background:#fff;border:1px solid #E4DCC6;border-radius:16px;padding:20px 22px;margin:22px 0}
 .tch .tbox.warn{border-color:#D9472B}
 .tch .steps{margin:0 0 16px;padding-left:22px;line-height:1.6}.tch .steps li{margin:4px 0}
@@ -22,6 +22,7 @@
 .tch .h-sub{font:700 24px/1.25 Gelasio,Georgia,serif;margin:36px 0 6px}
 .tch .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;justify-content:flex-start}
 .tch .tbtn{font:700 15px "DM Sans",Inter,sans-serif;border:0;border-radius:12px;padding:12px 18px;cursor:pointer;min-height:46px;text-decoration:none;display:inline-flex;align-items:center}
+html body .tch a.tbtn.go{color:#0E1A33!important;-webkit-text-fill-color:#0E1A33!important}
 .tch .go{background:#F5C842;color:#0E1A33}.tch .gh{background:transparent;color:#0E1A33;border:1.5px solid #0E1A33}.tch .danger{background:#D9472B;color:#fff}
 .tch .hello{margin:0 0 6px}
 .tch .tot{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 6px}.tch .tot div{background:#fff;border:1px solid #E4DCC6;border-radius:14px;padding:12px 14px}.tch .tot b{display:block;font:700 28px/1.1 Gelasio,Georgia,serif}.tch .tot span{font-size:13px;color:#55607A}
@@ -49,7 +50,6 @@ html.ecb-night .tch .gh,html.ecb-night .tch .mini{color:#F2E6CA;border-color:#F2
   <div class="wrap tch" style="max-width:760px">
     <p class="eyebrow">Teacher login</p>
     <h1 class="h-sec">Homework that sends you the results</h1>
-    <p class="sub" style="margin-left:0">Sign in with Google, pick any exercise, and share it with your class. When a student finishes and presses Send, you get an e-mail with their score and every mistake, and here you see how many students opened it and finished it. Free, and your students do not need an account.</p>
 
     <div id="off" hidden class="tbox"><p>Teacher sign-in is not open yet. If you would like to try it, write to <a href="mailto:onrejveverka@gmail.com?subject=Teacher%20sign-in">onrejveverka@gmail.com</a>.</p></div>
 
@@ -66,7 +66,9 @@ html.ecb-night .tch .gh,html.ecb-night .tch .mini{color:#F2E6CA;border-color:#F2
     </div>
 
     <div id="in" hidden>
-      <div class="tbox">
+      <p class="fine" id="mini" hidden>Signed in as <b id="who2"></b> · <a href="#" id="signout2">Sign out</a> · <a href="#" id="showhelp">Show help</a></p>
+      <div class="tbox" id="helpbox" style="position:relative">
+        <button type="button" id="closehelp" aria-label="Close" title="Close" style="position:absolute;top:8px;right:10px;border:0;background:none;font-size:24px;line-height:1;cursor:pointer;color:inherit;padding:4px 8px">&times;</button>
         <p class="hello">Signed in as <b id="who"></b></p>
         <p>Open any exercise and press <b>Share as homework</b>, or make a <a href="practice/playlist.html">playlist</a> of several exercises. Students do not need an account.</p>
         <div class="row"><a class="tbtn go" href="practice/index.html">Find an exercise</a><button class="tbtn gh" id="signout" type="button">Sign out</button></div>
@@ -96,6 +98,6 @@ html.ecb-night .tch .gh,html.ecb-night .tch .mini{color:#F2E6CA;border-color:#F2
 <footer><div class="in"><span>© Ondřej Veverka · Lesson Follow-up</span>
 <span><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a></span></div></footer>
 <script src="assets/teacher.js?v=2"></script>
-<script src="assets/teacher-page.js?v=2"></script>
+<script src="assets/teacher-page.js?v=3"></script>
 <script src="assets/motion.js?v=3"></script>
 </body></html>

@@ -44,6 +44,7 @@
     (SHOW_TEACHER_MENU ? '' : 'html body .topswitch .ts-lessons,html body .topswitch .ts-sub{display:none!important}') +
     /* teacher login chip, top right, left of the light/dark button (14 Dec 2026) */
     'html body a.lf-acct{position:fixed;top:10px;left:14px;z-index:60;height:42px;max-width:min(240px,42vw);box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#16264A!important;color:#F2E6CA!important;font:600 15px/1 "DM Sans",Inter,system-ui,sans-serif!important;text-decoration:none!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
+    'html body ::selection{background:#F5C842!important;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33!important}html body ::-moz-selection{background:#F5C842!important;color:#0E1A33!important}' +
     'html body a.lf-acct:hover{border-color:#F5C842;color:#F5C842!important;text-decoration:none!important}html body a.lf-acct:focus-visible{outline:3px solid #F5C842;outline-offset:2px}' +
     'html body a.lf-acct.on{color:#F5C842!important}html body a.lf-acct svg{flex:none}html body a.lf-acct span{overflow:hidden;text-overflow:ellipsis}' +
     '@media (max-width:700px){html body a.lf-acct{top:9px;left:10px;height:36px;padding:0 11px;font-size:13px;gap:6px;max-width:calc(100vw - 164px)}html body .topswitch{justify-content:flex-end!important;padding-right:56px!important}}' +

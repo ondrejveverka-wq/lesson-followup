@@ -36,10 +36,18 @@
       .catch(function (e) { $('err').textContent = e.message; });
   }
 
+  function applyHelp() {
+    var hid = false; try { hid = localStorage.getItem('lf-teacher-help') === 'off'; } catch (e) {}
+    $('helpbox').hidden = hid; $('mini').hidden = !hid;
+  }
+  function setHelp(off) { try { if (off) localStorage.setItem('lf-teacher-help', 'off'); else localStorage.removeItem('lf-teacher-help'); } catch (e) {} applyHelp(); }
+
   function showIn() {
     var s = T.session();
     $('out').hidden = true; $('in').hidden = false;
     $('who').textContent = s.teacher.name ? s.teacher.name + ' (' + s.teacher.email + ')' : s.teacher.email;
+    $('who2').textContent = $('who').textContent;
+    applyHelp();
     $('news2').checked = !!s.teacher.news;
     T.api('/me').then(function (j) {
       T.saveSession({ token: s.token, teacher: j.teacher, admin: j.admin });
@@ -106,6 +114,9 @@
     var v = $('news2').checked;
     T.api('/me', { method: 'POST', body: { news: v } }).then(function (j) { var s = T.session(); s.teacher = j.teacher; T.saveSession(s); }).catch(function () { $('news2').checked = !v; });
   };
+  $('closehelp').onclick = function () { setHelp(true); };
+  $('showhelp').onclick = function (e) { e.preventDefault(); setHelp(false); };
+  $('signout2').onclick = function (e) { e.preventDefault(); $('signout').onclick(); };
   $('signout').onclick = function () { T.signOut().then(function () { if (window.google && google.accounts) google.accounts.id.disableAutoSelect(); showOut(); }); };
   $('del').onclick = function () { $('delbox').hidden = false; $('delno').focus(); };
   $('delno').onclick = function () { $('delbox').hidden = true; };
