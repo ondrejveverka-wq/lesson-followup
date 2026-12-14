@@ -134,8 +134,6 @@
             .then((j) => show(url + '&h=' + j.share.code, 'Students\' results from this link come to your e-mail. <a href="' + TCH.pageUrl + '">Your homework links</a>'))
             .catch((e) => show(url, 'This link works, but results will not come to you: ' + e.message.replace(/[<>&]/g, '')))
             .then(() => { mk.disabled = false; mk.textContent = '🔗 Make the link'; });
-        } else if (TCH) {
-          show(url, 'Want each student\'s result in your e-mail? <a href="' + TCH.pageUrl + '?next=' + encodeURIComponent(location.href) + '">Sign in as a teacher</a> (free), then make the link again.');
         } else show(url);
       };
       res.append(mk);

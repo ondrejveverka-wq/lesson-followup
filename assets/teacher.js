@@ -57,6 +57,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
       try { var k = 'lf-open-' + code, d = new Date().toISOString().slice(0, 10); if (localStorage.getItem(k) === d) return; localStorage.setItem(k, d); } catch (e) {}
       api('/h/' + code + '/open', { method: 'POST', auth: false }).catch(function () {});
     },
+    copy: function (o) { return api('/copy', { method: 'POST', auth: false, body: o }); },
     send: function (o) { return api('/send', { method: 'POST', auth: false, body: o }); },
     createShare: function (o) { return api('/shares', { method: 'POST', body: o }); },
     pageUrl: ROOT + 'teacher.html',
@@ -102,33 +103,29 @@ window.LF_TEACHER = window.LF_TEACHER || {
       document.body.append(ov); a.focus(); return;
     }
 
-    box.append(el('h2', '', 'Share as homework'), el('p', 'sm', esc(o.title)));
-    var lab = el('input'); lab.type = 'text'; lab.placeholder = 'Class or note, e.g. 3.B Tuesday (optional)'; lab.maxLength = 60; if (o.label) lab.value = o.label;
-    var err = el('p', 'err sm', '');
-    var mk = el('button', 'go', 'Make the homework link'); mk.type = 'button';
-    var r1 = el('div', 'row'); r1.append(mk, x);
-    box.append(el('p', '', 'Results from this link come to your e-mail. Add a class name, so you know which class sent them.'), lab, err, r1);
-    mk.onclick = function () {
-      mk.disabled = true; err.textContent = 'Making the link…';
-      T.createShare({ kind: o.kind || 'exercise', title: o.title, url: o.url, label: lab.value.trim() }).then(function (j) {
-        var u = new URL(o.url); u.searchParams.set('h', j.share.code);
-        var link = u.href;
-        box.innerHTML = '';
-        box.append(el('h2', '', 'Your homework link'), el('p', 'sm', esc(o.title) + (j.share.label ? ' · ' + esc(j.share.label) : '')));
-        var li = el('input'); li.type = 'text'; li.readOnly = true; li.value = link; li.onfocus = function () { li.select(); };
-        var cp = el('button', 'go', 'Copy the link'); cp.type = 'button'; cp.onclick = function () { copy(link, cp); };
-        var r2 = el('div', 'row'); r2.append(cp);
-        if (navigator.share) { var sh = el('button', 'gh', 'Share…'); sh.type = 'button'; sh.onclick = function () { navigator.share({ title: o.title, url: link }).catch(function () {}); }; r2.append(sh); }
-        box.append(li, r2);
-        if (typeof qrcode === 'function') { var q = qrcode(0, 'M'); q.addData(link); q.make(); var qd = el('div', 'qr', q.createSvgTag({ cellSize: 6, margin: 2, scalable: true })); box.append(qd); }
-        box.append(el('p', 'sm', 'Send it to your students or show the QR code. When a student finishes and presses Send, you get an e-mail with their score and every mistake. You can switch the link off on <a href="' + T.pageUrl + '">your teacher page</a>.'));
-        var r3 = el('div', 'row'); r3.append(x); box.append(r3);
-        cp.focus();
-      }).catch(function (e) {
-        mk.disabled = false; err.textContent = e.message;
-        if (e.status === 401) { err.textContent = 'Please sign in again.'; setTimeout(function () { close(); T.shareDialog(o); }, 900); }
-      });
-    };
-    document.body.append(ov); lab.focus();
+    box.append(el('h2', '', 'Your homework link'), el('p', 'sm', esc(o.title)));
+    var st = el('p', 'sm', 'Making the link…'); box.append(st);
+    document.body.append(ov);
+    var ck = 'lf-hwc:' + o.url, cached = null;
+    try { cached = JSON.parse(sessionStorage.getItem(ck) || 'null'); } catch (e) {}
+    var made = cached ? Promise.resolve({ share: cached }) : T.createShare({ kind: o.kind || 'exercise', title: o.title, url: o.url, label: '' });
+    made.then(function (j) {
+      try { sessionStorage.setItem(ck, JSON.stringify({ code: j.share.code, label: j.share.label || '' })); } catch (e) {}
+      var u = new URL(o.url); u.searchParams.set('h', j.share.code);
+      var link = u.href;
+      st.remove();
+      var li = el('input'); li.type = 'text'; li.readOnly = true; li.value = link; li.onfocus = function () { li.select(); };
+      var cp = el('button', 'go', 'Copy link'); cp.type = 'button'; cp.onclick = function () { copy(link, cp); };
+      var r2 = el('div', 'row'); r2.append(cp);
+      if (navigator.share) { var sh = el('button', 'gh', 'Share…'); sh.type = 'button'; sh.onclick = function () { navigator.share({ title: o.title, url: link }).catch(function () {}); }; r2.append(sh); }
+      r2.append(x);
+      box.append(li, r2);
+      if (typeof qrcode === 'function') { var q = qrcode(0, 'M'); q.addData(link); q.make(); box.append(el('div', 'qr', q.createSvgTag({ cellSize: 6, margin: 2, scalable: true }))); }
+      box.append(el('p', 'sm', 'Send the link or show the QR code. When a student finishes and presses Send, the result comes to your e-mail. See your links and switch them off on <a href="' + T.pageUrl + '">your teacher page</a>.'));
+      cp.focus();
+    }).catch(function (e) {
+      if (e.status === 401) { st.textContent = 'Please sign in again.'; setTimeout(function () { close(); T.shareDialog(o); }, 900); return; }
+      st.className = 'err'; st.textContent = e.message || 'The link could not be made. Try again.'; var r4 = el('div', 'row'); r4.append(x); box.append(r4);
+    });
   };
 })();
