@@ -126,6 +126,7 @@
   }
   function extras(sec, b) {
     if (b.teacher) sec.append(el("p", "tonly tnote", "<b>Teacher:</b> " + b.teacher));
+    if (b.key) sec.append(el("div", "tonly tnote key", "🔑 <b>Answers (teacher):</b> " + b.key));
   }
   /* explanations: hidden until the student has checked the exercise; always shown in teacher mode */
   function whyBox(sec, b) { if (b.why) sec.append(el("p", "why", "<b>Why?</b> " + b.why)); }
@@ -836,7 +837,7 @@
     if (io) io.observe(fresh);
   }
   function build(b, id) {
-    var sec = el("section", "blk t-" + b.type); sec.id = id;
+    var sec = el("section", "blk t-" + b.type + (b.teacherOnly ? " tonly" : "")); sec.id = id;
     titles[id] = b.title;
     var st = stOf(id, b);
     sec.append(head(b));
@@ -899,15 +900,17 @@
   var bar = el("div", "lbar");
   bar.innerHTML = '<span class="score" title="Your score in this lesson">Score <span class="sv"><b>0</b> / 0</span></span>';
   scoreEl = bar.querySelector(".sv");
-  function toggle(label, cls, key, dflt, invert) {
+  function toggle(label, cls, key, dflt, invert, showState) {
     var saved = store(key);
     var on = saved === null ? dflt : saved === "1";
     var b = button(label, "tg", function () { on = !on; apply(); store(key, on ? "1" : "0"); });
-    function apply() { document.body.classList.toggle(cls, invert ? !on : on); b.setAttribute("aria-pressed", on); }
+    function apply() { document.body.classList.toggle(cls, invert ? !on : on); b.setAttribute("aria-pressed", on); if (showState) b.textContent = label + ": " + (on ? "ON" : "OFF"); }
     apply(); return b;
   }
   if (!T) bar.append(toggle("👩‍🏫 Teacher notes", "teacher", "dl-teacher", false));
-  bar.append(toggle("🇨🇿 Czech help", "nocz", "dl-cz", true, true));
+  /* a lesson can start with Czech help OFF (czDefault: false); it then keeps its own setting, so other lessons' choice doesn't turn it on */
+  var czOff = L.czDefault === false;
+  bar.append(toggle("🇨🇿 Czech help", "nocz", czOff ? "dl-cz-off" : "dl-cz", !czOff, true, czOff));
   bar.append(toggle("🔍 Big text", "big", "dl-big", false));
   if (T && document.documentElement.requestFullscreen) bar.append(button("⛶ Full screen", "tg", function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); }));
   bar.append(button("🖨 Print", "tg", function () { window.print(); }));
