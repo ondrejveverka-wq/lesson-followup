@@ -1,5 +1,5 @@
 /* Beyond Christmas: Four Mystery Holidays (B1+ to B2). Content from Ondřej's lesson plan, 15 Dec 2026.
-   Czech help starts OFF (czDefault:false). Audio: tools/audio/build_christmas.py (Kokoro, voice Emma). Generated once from a script; edit freely. */
+   Czech help starts OFF (czDefault:false). Audio: Google AI Studio Gemini TTS, voice Lumi, style Friendly (15 Dec 2026). Generated once from a script; edit freely. */
 window.LESSONS = window.LESSONS || {};
 window.LESSONS["beyond-christmas"] = {
  "title": "Beyond Christmas: Four Mystery Holidays",
