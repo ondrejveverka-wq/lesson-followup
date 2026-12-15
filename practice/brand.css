@@ -313,7 +313,11 @@ html.ecb-night .ch-handle{border-color:#F2E6CA}
 .ch-box a.btn{text-decoration:none}
 
 /* ===== 15 Dec: "New lesson" banner above the coffee card (Beyond Christmas). Own green/red colours, so it looks the same in light and dark mode. ===== */
+.newbans{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 4px}
+.newbans .newban{margin:0}
 .newban{display:flex;align-items:center;gap:22px;margin:22px 0 4px;padding:20px 26px 20px 20px;background:#1F5A3C;border-radius:18px;border:1px solid #17462F;text-decoration:none;position:relative;transition:transform .2s,box-shadow .2s}
+.newban.nb-starter{background:#9B2D2D;border-color:#7A2222}
+.newban.nb-starter:hover{box-shadow:0 14px 30px -14px rgba(122,34,34,.7)}
 .newban:hover{transform:translateY(-2px);box-shadow:0 14px 30px -14px rgba(23,70,47,.7)}
 .newban .nb-wreath{flex:none}
 .newban .nb-text{flex:1;min-width:0;display:block}
@@ -324,5 +328,15 @@ html.ecb-night .ch-handle{border-color:#F2E6CA}
 body[data-sec="practice"] a.newban,body[data-sec="practice"] a.newban b{color:#FFFFFF!important}
 body[data-sec="practice"] a.newban .nb-d{color:#E8EFE6!important}
 body[data-sec="practice"] a.newban .nb-tag{color:#FFF6E3!important}
+.newban.nb-starter .nb-tag{background:#F5C842;color:#2A1A14}
+body[data-sec="practice"] a.newban.nb-starter .nb-tag{color:#2A1A14!important}
+.newban.nb-starter .nb-d{color:#FBE9E4}
+body[data-sec="practice"] a.newban.nb-starter .nb-d{color:#FBE9E4!important}
 body[data-sec="practice"] a.newban .nb-go{color:#2A1A14!important}
 @media (max-width:640px){.newban{flex-wrap:wrap;gap:12px;padding:16px}.newban .nb-wreath{width:48px;height:48px}.newban .nb-text{flex-basis:calc(100% - 64px)}.newban .nb-text b{font-size:19px}.newban .nb-go{width:100%;text-align:center;box-sizing:border-box}}
+
+/* Two banners side by side: each card stacks its parts (icon, text, button); one column on phones. */
+.newbans .newban{flex-direction:column;align-items:flex-start;gap:12px;padding:20px}
+.newbans .newban .nb-text{flex:1 1 auto}
+.newbans .newban .nb-go{align-self:flex-start}
+@media (max-width:760px){.newbans{grid-template-columns:1fr}.newbans .newban{flex-direction:row;flex-wrap:wrap;align-items:center;padding:16px}.newbans .newban .nb-text{flex:1;flex-basis:calc(100% - 64px)}.newbans .newban .nb-go{align-self:auto}}
