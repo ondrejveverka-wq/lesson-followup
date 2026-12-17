@@ -838,20 +838,8 @@
     try { if (localStorage.getItem(mk)) thanks(); } catch (e) {}
     row.append(btn, msg); return row;
   }
-  /* like / dislike on every activity: remembered in this browser, and Ondřej gets a short note */
-  function likeBtns(sec, b, id) {
-    var key = "lf-like-" + slug + "-" + id, row = el("div", "likerow"), cur = "";
-    try { cur = localStorage.getItem(key) || ""; } catch (e) {}
-    var up = button(ic("like") + "Like", "tg lk", function () { pick("like"); }), dn = button(ic("dislike") + "Dislike", "tg lk", function () { pick("dislike"); });
-    up.setAttribute("aria-label", "I like this activity"); dn.setAttribute("aria-label", "I don't like this activity");
-    function paint() { up.setAttribute("aria-pressed", cur === "like"); dn.setAttribute("aria-pressed", cur === "dislike"); }
-    function pick(v) {
-      if (cur === v) return; cur = v; paint();
-      try { localStorage.setItem(key, v); } catch (e) {}
-      sendNote((v === "like" ? "Liked: " : "Disliked: ") + b.title + " (" + L.title + ")", "Student: " + who() + "\nLesson: " + L.title + "\nActivity: " + b.title + (b.level ? " (" + b.level + ")" : "") + "\nVote: " + v + "\nLink: " + lessonLink() + "\nDate: " + new Date().toLocaleString()).catch(function () {});
-    }
-    paint(); row.append(up, dn); sec.append(row);
-  }
+  /* like / dislike on every activity, with public counts (assets/likes.js) */
+  function likeBtns(sec, b, id) { if (window.lfLike) { var row = el("div", "likerow"); row.append(window.lfLike("l-" + slug + "-" + id, b.title)); sec.append(row); } }
 
   var io;
   function rebuild(sec, b, id) {

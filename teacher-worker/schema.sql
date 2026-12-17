@@ -52,3 +52,6 @@ CREATE TABLE IF NOT EXISTS outbox (
   body     TEXT NOT NULL,
   at       INTEGER NOT NULL
 );
+
+-- Likes and dislikes (17 Dec 2026)
+CREATE TABLE IF NOT EXISTS likes (k TEXT NOT NULL, vid TEXT NOT NULL, v INTEGER NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (k, vid));
