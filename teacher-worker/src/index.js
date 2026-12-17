@@ -123,6 +123,21 @@ async function route(req, env) {
 
   if (p === "/" && M === "GET") return json(req, env, { ok: true, service: "lessonfollowup teachers" });
 
+  /* likes and dislikes on exercises and lessons (public counts, one vote per browser id) */
+  if (p === "/likes" && M === "GET") {
+    const r = await env.DB.prepare("SELECT k, SUM(v = 1) AS l, SUM(v = -1) AS d FROM likes GROUP BY k").all();
+    const out = {}; for (const x of r.results || []) out[x.k] = { l: x.l || 0, d: x.d || 0 };
+    const res = json(req, env, out); res.headers.set("Cache-Control", "public, max-age=30"); return res;
+  }
+  if (p === "/likes" && M === "POST") {
+    const b = await body(req);
+    const k = oneLine(b.k, 120), vid = oneLine(b.vid, 40), v = b.v === 1 ? 1 : b.v === -1 ? -1 : 0;
+    if (!/^[a-z0-9._-]+$/i.test(k) || vid.length < 8 || !v) return fail(req, env, 400, "Bad vote");
+    if (await bump(env, "like:" + (req.headers.get("CF-Connecting-IP") || "?") + ":" + minute(), 120) > 30) return fail(req, env, 429, "Too many votes. Wait a minute.");
+    await env.DB.prepare("INSERT INTO likes (k, vid, v, at) VALUES (?1, ?2, ?3, ?4) ON CONFLICT(k, vid) DO UPDATE SET v = ?3, at = ?4").bind(k, vid, v, now()).run();
+    return json(req, env, { ok: true });
+  }
+
   /* sign in */
   if (p === "/auth/google" && M === "POST") {
     const b = await body(req);

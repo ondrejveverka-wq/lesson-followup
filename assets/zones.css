@@ -80,3 +80,4 @@ body.dig-index main .back{background:transparent!important;border:1px solid rgba
 .lfl-i{width:1.3em;height:1.3em;background:no-repeat center/contain}
 .lfl-like .lfl-i{background-image:url("/assets/icons/like.svg")}
 .lfl-dislike .lfl-i{background-image:url("/assets/icons/dislike.svg")}
+.lfl-n{font-weight:700;opacity:.7;min-width:1ch}.lfl-n[hidden]{display:none}
