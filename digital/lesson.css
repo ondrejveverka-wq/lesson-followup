@@ -419,3 +419,10 @@ body.dig .road{top:calc(var(--tsh,62px) + 24px)}
 /* 17 Dec: Like / Dislike use the same pill as the toolbar buttons */
 .likerow .lbtn.lk{box-shadow:none}
 .likerow .lbtn.lk[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#111}
+
+.oddline{line-height:2.1;margin:6px 0}
+.oddw{font:inherit;background:none;border:0;border-bottom:2px dotted var(--line);padding:0 2px;margin:0;color:inherit;cursor:pointer;border-radius:4px}
+.oddw:hover:not(:disabled){border-bottom-color:var(--accent)}
+.oddw:disabled{cursor:default}
+.oddw.ok{background:var(--okbg);color:var(--ok);font-weight:700;border-bottom-color:var(--ok)}
+.oddw.bad{background:var(--badbg);color:var(--bad);border-bottom-color:var(--bad)}

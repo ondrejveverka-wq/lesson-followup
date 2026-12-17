@@ -10,7 +10,7 @@ Good to know:
 
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
-- [All 658 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 666 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Free lesson plans for teachers](https://lessonfollowup.com/lessons.html)
 - [Lesson Follow-up tool for teachers](https://lessonfollowup.com/tool.html)
@@ -172,6 +172,8 @@ Good to know:
 - [Level 2: spell the name (on the phone)](https://lessonfollowup.com/practice/e/spell-names-booking.html): Listen and write, Spelling and numbers. Someone says their surname and spells it, like on the phone at a hotel or an office. Write the name.
 - [At the café: what is it? (photos)](https://lessonfollowup.com/practice/e/photo-cafe-menu.html): Multiple choice, Food and drink. Look at the photo and choose the right word from the menu.
 - [Clothes in photos](https://lessonfollowup.com/practice/e/photo-clothes.html): Flip cards, Clothes. Look at the photo, say the word, then flip the card.
+- [The cat at my door](https://lessonfollowup.com/practice/e/story-the-cat-at-my-door-a1.html): Reading, Short stories. Every morning a grey cat waits at Jana’s door. She gives it milk. Then she meets the cat’s real family.
+- [At the pharmacy](https://lessonfollowup.com/practice/e/listen-pharmacy-a1.html): Listening, Listening: everyday situations. Mark has a headache. He goes to the pharmacy and asks for help.
 
 ## Exercises A2 (elementary)
 - [At the café](https://lessonfollowup.com/practice/e/at-the-cafe.html): Gap fill. Type the missing word.
@@ -389,6 +391,8 @@ Good to know:
 - [Places in town (photos)](https://lessonfollowup.com/practice/e/photo-town.html): Multiple choice, In town: places and directions. Where can you do it? Look at the photo and choose.
 - [Describe the photo (speaking)](https://lessonfollowup.com/practice/e/photo-describe-speak.html): Speaking, Speaking prompts. Look at the photo and talk about it for one minute.
 - [The fish in the bath](https://lessonfollowup.com/practice/e/story-fish-in-the-bath-a2.html): Reading, Short stories. Four days before Christmas, Dad comes home with a live fish in a plastic bag. Somebody has to kill it.
+- [The coat from the market](https://lessonfollowup.com/practice/e/story-the-coat-from-the-market-a2.html): Reading, Short stories. Lucie buys a second-hand coat for 300 crowns. In the pocket there is a note with a phone number.
+- [There is a problem with my room](https://lessonfollowup.com/practice/e/listen-hotel-a2.html): Listening, Listening: everyday situations. Eva arrives at a hotel late at night. Her room has a problem, and she has to ask for help.
 
 ## Exercises B1 (intermediate)
 - [Phrasal verbs](https://lessonfollowup.com/practice/e/phrasal-verbs.html): Matching. Match each phrasal verb with its meaning.
@@ -569,6 +573,8 @@ Good to know:
 - [Join the two sentences: but, although, though, however](https://lessonfollowup.com/practice/e/lwai-b1-write.html): Write the sentence, Linking words: contrast and AI. Make one idea from two sentences. Keep the order of the ideas.
 - [used to or was used to? Common mistakes](https://lessonfollowup.com/practice/e/usa-usedto-mistakes.html): Choose the right form, The Overlooked Story of America. Czech speakers often add “was” (býval jsem zvyklý). Pick the right form.
 - [Sixteen minutes](https://lessonfollowup.com/practice/e/story-sixteen-minutes-b1.html): Reading, Short stories. Lukáš answers phones in Brno for an English energy company, and every call is timed. Then an old man from Sunderland starts calling every Tuesday.
+- [Stuck in the lift](https://lessonfollowup.com/practice/e/story-stuck-in-the-lift-b1.html): Reading, Short stories. Martin is late for the most important interview of his life. Then the lift stops between two floors, and he is not alone.
+- [The shortest war in history](https://lessonfollowup.com/practice/e/listen-shortest-war-b1.html): Listening, Listening: true stories. In 1896 a war between Britain and Zanzibar ended before most people finished their morning tea.
 
 ## Exercises B2 (upper-intermediate)
 - [Everyday idioms](https://lessonfollowup.com/practice/e/everyday-idioms.html): Matching. Match the idiom with what it means.
@@ -693,6 +699,8 @@ Good to know:
 - [A moment frozen in time: was / were + -ing](https://lessonfollowup.com/practice/e/usa-pastcont-gap.html): Gap fill, The Overlooked Story of America. Famous moments in American history. What was happening at that exact moment?
 - [used to or past continuous?](https://lessonfollowup.com/practice/e/usa-mixed-gap.html): Gap fill, The Overlooked Story of America. A habit or state from the past (used to), or an action in progress at one moment (was / were + -ing)?
 - [Talk about it: America then and now](https://lessonfollowup.com/practice/e/usa-speak.html): Speaking, The Overlooked Story of America. Questions from the lesson. Use used to for what has changed and was / were + -ing for one moment.
+- [Five stars](https://lessonfollowup.com/practice/e/story-five-stars-b2.html): Reading, Short stories. A small restaurant in Plzeň gets a flood of perfect reviews from people who never ate there. The owner has no idea who is doing it, or why.
+- [What happened when Iceland tried a shorter week](https://lessonfollowup.com/practice/e/listen-four-day-week-b2.html): Listening, Listening: true stories. Between 2015 and 2019, thousands of Icelandic workers got shorter hours for the same pay. A podcast host explains what happened.
 
 ## Exercises C1 (advanced)
 - [C1 linking phrases](https://lessonfollowup.com/practice/e/c1-link-quiz.html): Multiple choice, C1 Speaking: Linking & Interaction. Choose the most natural C1 phrase.
