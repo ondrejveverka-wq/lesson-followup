@@ -936,7 +936,7 @@
   /* a lesson can start with Czech help OFF (czDefault: false); it then keeps its own setting, so other lessons' choice doesn't turn it on */
   var czOff = L.czDefault === false;
   bar.append(toggle(ic("czech") + "Czech help", "nocz", czOff ? "dl-cz-off" : "dl-cz", !czOff, true, czOff));
-  bar.append(toggle(ic("search") + "Big text", "big", "dl-big", false));
+  bar.append(toggle(ic("search") + "Bigger text", "big", "dl-big", false));
   if (T && document.documentElement.requestFullscreen) bar.append(button("⛶ Full screen", "tg", function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); }));
   bar.append(button(ic("print") + "Print", "tg", function () { window.print(); }));
   if (L.pdfs && L.pdfs.length) {
