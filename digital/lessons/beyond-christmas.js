@@ -247,7 +247,7 @@ window.LESSONS["beyond-christmas"] = {
      "type": "truefalse",
      "title": "Exercise 3 · Does it make sense?",
      "level": "Medium",
-     "instr": "True = the sentence makes sense. False = it does not, so fix the sentence.",
+     "instr": "True = the sentence makes sense. False = it does not. Then tap the one odd word that does not belong and fix the sentence out loud.",
      "cz": "Dává věta smysl? Pokud ne, opravte ji.",
      "items": [
       {
@@ -257,6 +257,7 @@ window.LESSONS["beyond-christmas"] = {
       {
        "s": "She ate the tinsel with her coffee.",
        "a": false,
+       "odd": "tinsel",
        "why": "Tinsel is a decoration, not food. Fix: She ate gingerbread with her coffee.",
        "ask": "Say the fixed sentence out loud."
       },
@@ -267,6 +268,7 @@ window.LESSONS["beyond-christmas"] = {
       {
        "s": "He plugged the mistletoe in so that the tree would light up.",
        "a": false,
+       "odd": "mistletoe",
        "why": "You plug in fairy lights, not mistletoe (a plant).",
        "ask": "Say the fixed sentence out loud."
       },
@@ -277,11 +279,30 @@ window.LESSONS["beyond-christmas"] = {
       {
        "s": "I cut the eggnog into slices and put it on a plate.",
        "a": false,
+       "odd": "eggnog",
        "why": "Eggnog is a drink; you do not slice it. Fix: I poured the eggnog into a glass.",
+       "ask": "Say the fixed sentence out loud."
+      },
+      {
+       "s": "Every year we put fairy lights on the tree.",
+       "a": true
+      },
+      {
+       "s": "Grandma baked a lovely wreath for dessert.",
+       "a": false,
+       "odd": "wreath",
+       "why": "A wreath is a decoration for the door. Fix: Grandma baked a lovely gingerbread house for dessert.",
+       "ask": "Say the fixed sentence out loud."
+      },
+      {
+       "s": "Before bed the children hung their gingerbread by the fireplace.",
+       "a": false,
+       "odd": "gingerbread",
+       "why": "You hang a stocking by the fireplace. Fix: ...hung their stockings by the fireplace.",
        "ask": "Say the fixed sentence out loud."
       }
      ],
-     "key": "1 ✔ · 2 ✘ (She ate gingerbread with her coffee.) · 3 ✔ · 4 ✘ (You plug in fairy lights, not mistletoe.) · 5 ✔ · 6 ✘ (I poured the eggnog into a glass.)"
+     "key": "1 ✔ · 2 ✘ (She ate gingerbread with her coffee.) · 3 ✔ · 4 ✘ (You plug in fairy lights, not mistletoe.) · 5 ✔ · 6 ✘ (I poured the eggnog into a glass.) · 7 ✔ · 8 ✘ wreath (a gingerbread house) · 9 ✘ gingerbread (stockings). The odd words are tinsel, mistletoe, eggnog, wreath, gingerbread."
     }
    ]
   },

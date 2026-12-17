@@ -239,7 +239,7 @@ window.LESSONS["beyond-christmas-starter"] = {
      "type": "truefalse",
      "title": "Exercise 3 · Does it make sense?",
      "level": "Easy",
-     "instr": "True = the sentence makes sense. False = it does not, so change the sentence.",
+     "instr": "True = the sentence makes sense. False = it does not. Then tap the odd word and change the sentence.",
      "cz": "Dává věta smysl? Pokud ne, opravte ji.",
      "items": [
       {
@@ -249,6 +249,7 @@ window.LESSONS["beyond-christmas-starter"] = {
       {
        "s": "I eat the candle.",
        "a": false,
+       "odd": "eat",
        "why": "A candle is not food. Fix: I light the candle.",
        "ask": "Say the fixed sentence out loud."
       },
@@ -263,12 +264,14 @@ window.LESSONS["beyond-christmas-starter"] = {
       {
        "s": "She sings a present.",
        "a": false,
+       "odd": "sings",
        "why": "You sing a song. Fix: She sings a song.",
        "ask": "Say the fixed sentence out loud."
       },
       {
        "s": "Children drink sweets.",
        "a": false,
+       "odd": "drink",
        "why": "You eat sweets. Fix: Children eat sweets.",
        "ask": "Say the fixed sentence out loud."
       }

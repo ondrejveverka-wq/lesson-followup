@@ -602,6 +602,22 @@
         var ok = v === it.a; if (ok) r++; else ms.push(it.s + " → " + (it.a ? "TRUE" : "FALSE"));
         [].forEach.call(btns.children, function (x) { x.disabled = true; if ((x.dataset.v === "1") === it.a) x.classList.add("ok"); else if ((x.dataset.v === "1") === v) x.classList.add("bad"); });
         res.append(el("p", "verdict " + (ok ? "ok" : ""), (ok ? "✓ Right! " : "No. ") + "<b>" + (it.a ? "TRUE" : "FALSE") + "</b>" + (it.why ? " · " + esc(it.why) : "")));
+        if (it.odd && !it.a) {
+          var oddBox = el("div", "oddbox"); oddBox.append(el("p", "small", "Now tap the word that doesn’t belong."));
+          var line = el("p", "oddline");
+          it.s.split(" ").forEach(function (w, i, arr) {
+            var bw = el("button", "oddw", esc(w)); bw.type = "button";
+            bw.onclick = function () {
+              var hit = w.replace(/[^\w’'-]/g, "").toLowerCase() === it.odd.toLowerCase();
+              [].forEach.call(line.children, function (x) { x.disabled = true; });
+              bw.classList.add(hit ? "ok" : "bad");
+              if (!hit) [].forEach.call(line.children, function (x) { if (x.textContent.replace(/[^\w’'-]/g, "").toLowerCase() === it.odd.toLowerCase()) x.classList.add("ok"); });
+              oddBox.append(el("p", "verdict " + (hit ? "ok" : ""), hit ? "✓ Yes, <b>" + esc(it.odd) + "</b> is the odd word." : "No, the odd word is <b>" + esc(it.odd) + "</b>."));
+            };
+            line.append(bw); if (i < arr.length - 1) line.append(document.createTextNode(" "));
+          });
+          oddBox.append(line); res.append(oddBox);
+        }
         var f = follow(it.ask); if (f) res.append(f);
         report(id, r, b.items.length, ms.slice(), done === b.items.length);
       }
