@@ -842,7 +842,7 @@
   function likeBtns(sec, b, id) {
     var key = "lf-like-" + slug + "-" + id, row = el("div", "likerow"), cur = "";
     try { cur = localStorage.getItem(key) || ""; } catch (e) {}
-    var up = button(ic("like") + "Like", "light small lk", function () { pick("like"); }), dn = button(ic("dislike") + "Dislike", "light small lk", function () { pick("dislike"); });
+    var up = button(ic("like") + "Like", "tg lk", function () { pick("like"); }), dn = button(ic("dislike") + "Dislike", "tg lk", function () { pick("dislike"); });
     up.setAttribute("aria-label", "I like this activity"); dn.setAttribute("aria-label", "I don't like this activity");
     function paint() { up.setAttribute("aria-pressed", cur === "like"); dn.setAttribute("aria-pressed", cur === "dislike"); }
     function pick(v) {
