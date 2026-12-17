@@ -71,3 +71,11 @@ body.dig-index main :is(p,i,b,span):not(.lbtn):not(.eyebrow):not(.back){color:va
 body.dig-index main :is(h1,h2,h3){color:var(--cream)!important}
 body.dig-index main .lbtn{color:var(--nv-900)!important}
 body.dig-index main .back{background:transparent!important;border:1px solid rgba(255,233,138,.45)!important}
+
+/* like / dislike on cards (assets/likes.js) */
+.lfl{display:flex;gap:6px;margin-top:10px}
+.lfl-b{display:inline-flex;align-items:center;gap:6px;font:600 12px/1 inherit;font-family:inherit;padding:6px 10px;border-radius:999px;border:1px solid rgba(120,110,90,.35);background:#fff;color:#1B2A47;cursor:pointer}
+.lfl-b[aria-pressed="true"]{background:#FFD966;border-color:#FFD966;color:#111}
+.lfl-i{width:16px;height:16px;background:no-repeat center/contain}
+.lfl-like .lfl-i{background-image:url("/assets/icons/like.svg")}
+.lfl-dislike .lfl-i{background-image:url("/assets/icons/dislike.svg")}

@@ -27,6 +27,7 @@
 <footer><div class="in"><span>© Ondřej Veverka · English Coffee Break. Please don't resell these lessons or share them as your own.</span>
 <span><a href="../privacy.html">Privacy policy</a> · <a href="../terms.html">Terms</a></span></div></footer>
 <script src="catalog.js?v=12"></script>
+<script src="../assets/likes.js"></script>
 <script>
 (function(){var box=document.getElementById("dlist"),fb=document.getElementById("dfilters");
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
@@ -43,6 +44,7 @@ function draw(){box.innerHTML="";var ws=q.split(/\s+/).filter(Boolean);
 var sh=all.filter(function(o){return(lv==="all"||o.lv.indexOf(lv)>=0)&&ws.every(function(w){return o.hay.indexOf(w)>=0})});
 sh.forEach(function(o){var x=o.x;var a=document.createElement("a");a.className="dcard";a.href="lesson.html?l="+encodeURIComponent(x.slug);a.style.borderTop="6px solid "+x.color;
 a.innerHTML='<img src="'+esc(x.cover)+'" alt="" width="240" height="160" loading="lazy"><div><p class="meta"><span>'+esc(x.level)+'</span><span>'+esc(x.topic)+'</span><span>'+esc(x.minutes)+(/\d$/.test(x.minutes)?' min':'')+'</span></p><h2>'+esc(x.title)+'</h2><p><i>'+esc(x.sub)+'</i></p><p>'+esc(x.summary)+'</p><span class="lbtn" style="background:'+x.color+';border-color:'+x.color+'">Open the lesson ›</span></div>';
+if(window.lfLike)a.lastChild.appendChild(window.lfLike("lesson-"+x.slug,x.title));
 box.appendChild(a)});
 cnt.textContent=sh.length+(sh.length===1?" lesson":" lessons");
 if(!sh.length){var p=document.createElement("p");p.className="summary";p.textContent="No lesson matches. Try another word or level.";box.append(p)}}
