@@ -379,3 +379,39 @@ body.dig .road{top:calc(var(--tsh,62px) + 88px);height:calc(100vh - var(--tsh,62
 html.lf-dark .lbtn.tg[aria-pressed="true"]{color:#fff}
 /* phones: word tables start below a floated picture instead of squeezing next to it (Animal Clock) */
 @media (max-width:600px){.blk :is(table,.tablewrap){clear:both}.counter{flex-wrap:wrap;row-gap:6px}}
+
+/* 17 Dec: own icons in the lesson bar and buttons (were emoji) */
+.dic{display:inline-block;width:1.3em;height:1.3em;margin:-.25em .4em -.25em 0;vertical-align:middle;background:no-repeat center/contain}
+.dic-teacher{background-image:url("../assets/icons/teacher.svg")}
+.dic-czech{background-image:url("../assets/icons/czech.svg")}
+.dic-search{background-image:url("../assets/icons/search.svg")}
+.dic-print{background-image:url("../assets/icons/print.svg")}
+.dic-pdf{background-image:url("../assets/icons/pdf.svg")}
+.dic-erase{background-image:url("../assets/icons/erase.svg")}
+.dic-send{background-image:url("../assets/icons/send.svg")}
+.dic-share{background-image:url("../assets/icons/share.svg")}
+.dic-present{background-image:url("../assets/icons/present.svg")}
+.dic-like{background-image:url("../assets/icons/like.svg")}
+.dic-dislike{background-image:url("../assets/icons/dislike.svg")}
+.dic-more{background-image:url("../assets/icons/more.svg")}
+
+/* the bar was see-through, so exercise text showed behind it while scrolling: now solid, with a soft shadow, and one tidy row of pills */
+.lbar{background:var(--page);backdrop-filter:none;box-shadow:0 6px 16px -8px rgba(27,42,71,.35);margin-left:0;margin-right:0}
+.present{--tsh:0px}
+.likerow{display:flex;gap:8px;margin:10px 0 0}
+.lbtn.lk[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#111}
+html.lf-dark .lbtn.lk[aria-pressed="true"]{color:#111}
+.lmain+.morerow,.morerow{margin:6px 0 4px}
+/* print: only what you can read, fill in or do on paper */
+@media print{
+ .morerow,.likerow,.tonly,.blksend,.road,.wbox,.one-share,.bimg.big+.x{display:none!important}
+ .blk .lbtn:not(.opt):not(.chip),.blk .player,.blk .bars,.blk audio,.t-video,.t-link,.t-survey{display:none!important}
+ .listen .script{display:block!important;opacity:1!important;height:auto!important;max-height:none!important}
+ .blk{border:1px solid #bbb}
+}
+
+/* 17 Dec: the bar no longer floats over the content (it was see-through and hurt the page); it sits at the top of the lesson and scrolls away. Present mode too. */
+.lbar,body.dig .lbar{position:static;top:auto;box-shadow:none;backdrop-filter:none}
+body.dig .toc{top:calc(var(--tsh,62px) + 12px);max-height:calc(100vh - var(--tsh,62px) - 32px)}
+body.dig .wbox{top:calc(var(--tsh,62px) + 12px)}
+body.dig .road{top:calc(var(--tsh,62px) + 24px)}

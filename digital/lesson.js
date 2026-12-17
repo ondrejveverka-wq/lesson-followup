@@ -136,6 +136,7 @@
     if (b.example) sec.append(el("p", "ex", "<b>Example:</b> " + b.example));
   }
   function toolbar(btns) { var r = el("div", "brow"); btns.forEach(function (x) { if (x) r.append(x); }); return r; }
+  function ic(n) { return '<span class="dic dic-' + n + '"></span>'; }
   function button(label, cls, fn) { var b = el("button", "lbtn " + (cls || ""), label); b.type = "button"; b.onclick = fn; return b; }
   /* every exercise: start it again from empty (your notes stay) */
   function again(sec, b, id) { var x = button("↺ Try again", "light again", function () { rebuild(x.closest(".blk") || sec, b, id); }); x.title = "Empty this exercise and do it again"; return x; }
@@ -234,6 +235,12 @@
     sec.append(g);
   };
 
+  /* the question is shown only if it says something new: "mother · father · sister · money" above the same four buttons was a repeat */
+  function shownQ(it) {
+    if (!it.q || it.q === "Which one is right?") return false;
+    var w = it.q.split(/\s*·\s*/).map(function (x) { return x.trim().toLowerCase(); }).sort().join("|");
+    return w !== it.o.map(function (x) { return String(x).trim().toLowerCase(); }).sort().join("|");
+  }
   R.choose = function (b, sec, id, st) {
     instr(sec, b);
     st.c = st.c || {};
@@ -242,14 +249,14 @@
     function mistakes() { return Object.keys(wrong).sort(function (a, c) { return a - c; }).map(function (k) { return wrong[k]; }); }
     b.items.forEach(function (it, n) {
       var li = el("li", "item");
-      if (it.q && it.q !== "Which one is right?") li.append(el("p", "q", esc(it.q).replace("___", '<span class="blank">___</span>')));
+      if (shownQ(it)) li.append(el("p", "q", esc(it.q).replace("___", '<span class="blank">___</span>')));
       var opts = el("div", "opts" + (it.o.some(function (o) { return o.length > 30; }) ? " long" : ""));
       shuffle(it.o.map(function (o, i) { return { o: o, i: i }; })).forEach(function (x) {
         var btn = button(esc(x.o), "opt", function () {
           if (li.classList.contains("answered")) return;
           li.classList.add("answered"); done++;
           var ok = x.i === it.a; if (ok) right++;
-          else wrong[n] = (n + 1) + ". " + (it.q && it.q !== "Which one is right?" ? it.q.replace("___", "…") + " " : "") + "You: " + x.o + " · Right: " + it.o[it.a];
+          else wrong[n] = (n + 1) + ". " + (shownQ(it) ? it.q.replace("___", "…") + " " : "") + "You: " + x.o + " · Right: " + it.o[it.a];
           st.c[n] = x.i; save();
           btn.classList.add(ok ? "ok" : "bad");
           [].forEach.call(opts.children, function (c) { c.disabled = true; if (+c.dataset.i === it.a) c.classList.add("ok"); });
@@ -813,19 +820,37 @@
 
   /* "More like this": asks Ondřej (his inbox) to make a Volume 2 of this exercise */
   function who() { var n = (S.name || "").trim(); if (n) return n; try { return localStorage.getItem("lf-name") || "A student"; } catch (e) { return "A student"; } }
-  function moreLike(sec, b, id) {
-    var mk = "lf-more-" + slug + "-" + id, row = el("div", "morerow"), btn = button("➕ More like this (Volume 2)", "light", function () {
+  function sendNote(subject, message) {
+    return fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({ access_key: "076182cf-8546-4cfe-be8f-e8f8f6f88a89", subject: subject, from_name: "Lesson Follow-up", name: who(), message: message }) })
+      .then(function (r) { return r.json(); }).then(function (j) { if (!j.success) throw 0; });
+  }
+  /* "More like this": ONCE, at the top of the whole lesson. Asks Ondřej (his inbox) for a Volume 2 */
+  function moreLikeLesson() {
+    var mk = "lf-more-" + slug, row = el("div", "morerow"), btn = button(ic("more") + "More like this (Volume 2)", "light", function () {
       try { if (!(S.name || "").trim() && !localStorage.getItem("lf-name")) { var nm = (prompt("Your surname? (so your teacher knows who wants Volume 2)") || "").trim(); if (nm) localStorage.setItem("lf-name", nm); } } catch (e) {}
       btn.disabled = true; btn.innerHTML = "Asking…";
-      fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ access_key: "076182cf-8546-4cfe-be8f-e8f8f6f88a89", subject: "Volume 2 wanted: " + b.title + " (" + L.title + ")", from_name: "Lesson Follow-up", name: who(),
-          message: "A student liked this exercise and wants more.\nStudent: " + who() + "\nLesson: " + L.title + "\nExercise: " + b.title + (b.level ? " (" + b.level + ")" : "") + "\nLink: " + lessonLink() + "\nDate: " + new Date().toLocaleString() }) })
-        .then(function (r) { return r.json(); }).then(function (j) { if (!j.success) throw 0; try { localStorage.setItem(mk, "1"); } catch (e) {} thanks(); })
-        .catch(function () { btn.disabled = false; btn.innerHTML = "➕ More like this (Volume 2)"; msg.textContent = "It didn't send. Check your internet and try again."; });
+      sendNote("Volume 2 wanted: " + L.title, "A student liked this lesson and wants more.\nStudent: " + who() + "\nLesson: " + L.title + "\nLink: " + lessonLink() + "\nDate: " + new Date().toLocaleString())
+        .then(function () { try { localStorage.setItem(mk, "1"); } catch (e) {} thanks(); })
+        .catch(function () { btn.disabled = false; btn.innerHTML = ic("more") + "More like this (Volume 2)"; msg.textContent = "It didn't send. Check your internet and try again."; });
     }), msg = el("span", "small", "");
-    function thanks() { btn.hidden = true; msg.textContent = "✨ The team is working on Volume 2 of this exercise, just for you."; }
+    function thanks() { btn.hidden = true; msg.textContent = "The team is working on Volume 2 of this lesson, just for you."; }
     try { if (localStorage.getItem(mk)) thanks(); } catch (e) {}
-    row.append(btn, msg); sec.append(row);
+    row.append(btn, msg); return row;
+  }
+  /* like / dislike on every activity: remembered in this browser, and Ondřej gets a short note */
+  function likeBtns(sec, b, id) {
+    var key = "lf-like-" + slug + "-" + id, row = el("div", "likerow"), cur = "";
+    try { cur = localStorage.getItem(key) || ""; } catch (e) {}
+    var up = button(ic("like") + "Like", "light small lk", function () { pick("like"); }), dn = button(ic("dislike") + "Dislike", "light small lk", function () { pick("dislike"); });
+    up.setAttribute("aria-label", "I like this activity"); dn.setAttribute("aria-label", "I don't like this activity");
+    function paint() { up.setAttribute("aria-pressed", cur === "like"); dn.setAttribute("aria-pressed", cur === "dislike"); }
+    function pick(v) {
+      if (cur === v) return; cur = v; paint();
+      try { localStorage.setItem(key, v); } catch (e) {}
+      sendNote((v === "like" ? "Liked: " : "Disliked: ") + b.title + " (" + L.title + ")", "Student: " + who() + "\nLesson: " + L.title + "\nActivity: " + b.title + (b.level ? " (" + b.level + ")" : "") + "\nVote: " + v + "\nLink: " + lessonLink() + "\nDate: " + new Date().toLocaleString()).catch(function () {});
+    }
+    paint(); row.append(up, dn); sec.append(row);
   }
 
   var io;
@@ -851,7 +876,7 @@
     }
     notes(sec, b, st);
     if (b.type !== "practice") reportLink(sec, b);
-    if (!/^(text|grammar|vocab|discuss|practice)$/.test(b.type)) moreLike(sec, b, id);
+    if (!/^(text|grammar|vocab|discuss|practice)$/.test(b.type)) likeBtns(sec, b, id);
     if (!T) sec.append(shareOne(id));
     if (restore) pending.push(restore);
     return sec;
@@ -904,42 +929,43 @@
     var saved = store(key);
     var on = saved === null ? dflt : saved === "1";
     var b = button(label, "tg", function () { on = !on; apply(); store(key, on ? "1" : "0"); });
-    function apply() { document.body.classList.toggle(cls, invert ? !on : on); b.setAttribute("aria-pressed", on); if (showState) b.textContent = label + ": " + (on ? "ON" : "OFF"); }
+    function apply() { document.body.classList.toggle(cls, invert ? !on : on); b.setAttribute("aria-pressed", on); if (showState) b.innerHTML = label + ": " + (on ? "ON" : "OFF"); }
     apply(); return b;
   }
-  if (!T) bar.append(toggle("👩‍🏫 Teacher notes", "teacher", "dl-teacher", false));
+  if (!T) bar.append(toggle(ic("teacher") + "Teacher notes", "teacher", "dl-teacher", false));
   /* a lesson can start with Czech help OFF (czDefault: false); it then keeps its own setting, so other lessons' choice doesn't turn it on */
   var czOff = L.czDefault === false;
-  bar.append(toggle("🇨🇿 Czech help", "nocz", czOff ? "dl-cz-off" : "dl-cz", !czOff, true, czOff));
-  bar.append(toggle("🔍 Big text", "big", "dl-big", false));
+  bar.append(toggle(ic("czech") + "Czech help", "nocz", czOff ? "dl-cz-off" : "dl-cz", !czOff, true, czOff));
+  bar.append(toggle(ic("search") + "Bigger text", "big", "dl-big", false));
   if (T && document.documentElement.requestFullscreen) bar.append(button("⛶ Full screen", "tg", function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); }));
-  bar.append(button("🖨 Print", "tg", function () { window.print(); }));
+  bar.append(button(ic("print") + "Print", "tg", function () { window.print(); }));
   if (L.pdfs && L.pdfs.length) {
     var pdfBox = el("span", "pdfbox"), pdfList = el("span", "pdflist"); pdfList.hidden = true;
     L.pdfs.forEach(function (f) { var a = el("a", "pdfl", "⬇ " + f.label); a.href = "lessons/" + slug + "/" + f.file; a.download = ""; a.target = "_blank"; a.rel = "noopener"; pdfList.append(a); });
-    var pdfBtn = button("⬇ PDF", "tg", function () { pdfList.hidden = !pdfList.hidden; });
+    var pdfBtn = button(ic("pdf") + "PDF", "tg", function () { pdfList.hidden = !pdfList.hidden; });
     pdfBtn.title = "Download the finished PDFs of this lesson";
     pdfBox.append(pdfBtn, pdfList); bar.append(pdfBox);
   }
-  var wipe = button("🧹 Erase everything", "tg wipe", function () {
+  var wipe = button(ic("erase") + "Erase everything", "tg wipe", function () {
     if (!confirm("Erase everything in this lesson? All answers, notes, the score and the name are deleted. You can't undo this.")) return;
     store(KEY, null); S = { v: 1, name: "", secs: 0, b: {} }; clearTimeout(saveTimer);
     location.reload();
   });
   wipe.title = "Clean the whole lesson: all answers, notes and the score";
   bar.append(wipe);
-  var presB = button("📺 Present", "tg", function () {
+  var presB = button(ic("present") + "Present", "tg", function () {
     var on = document.body.classList.toggle("present");
-    presB.textContent = on ? "✕ Stop presenting" : "📺 Present";
+    presB.innerHTML = on ? "✕ Stop presenting" : ic("present") + "Present";
     presB.setAttribute("aria-pressed", on);
     if (on) { document.body.classList.remove("teacher"); document.body.classList.add("big"); if (document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(function () {}); }
     else { document.body.classList.toggle("big", store("dl-big") === "1"); if (document.fullscreenElement) document.exitFullscreen(); }
   });
   presB.title = "Present: the student version, big and clean, for a projector or a shared screen";
   if (!T) bar.append(presB);
-  if (T) bar.append(button("📨 Send to my teacher", "tg send", function () { document.getElementById("finish").scrollIntoView({ behavior: "smooth" }); }));
-  else bar.append(button("🔗 Share with students", "tg", openShare));
+  if (T) bar.append(button(ic("send") + "Send to my teacher", "tg send", function () { document.getElementById("finish").scrollIntoView({ behavior: "smooth" }); }));
+  else bar.append(button(ic("share") + "Share with students", "tg", openShare));
   root.append(bar);
+  if (!T) root.append(moreLikeLesson());
 
   var layout = el("div", "llayout");
   var toc = el("nav", "toc"); toc.setAttribute("aria-label", "Lesson steps");
@@ -982,7 +1008,7 @@
     fin.append(el("p", "small", "This opens your e-mail with the result already written. Nothing is sent until you press Send there. No e-mail on this device? Press <b>Copy my result</b> and paste it into a message to your teacher."));
   } else {
     fin.append(sendBox(null));
-    fin.append(toolbar([copyBtn, button("🖨 Print or save as PDF", "light", function () { window.print(); })]));
+    fin.append(toolbar([copyBtn, button(ic("print") + "Print or save as PDF", "light", function () { window.print(); })]));
   }
   var keep = el("p", "keep", "💾 Your answers and notes are saved <b>in this browser on this device only</b>. On another phone or computer you start again. ");
   keep.append(button("Start the lesson again", "small light", function () {
