@@ -415,3 +415,7 @@ html.lf-dark .lbtn.lk[aria-pressed="true"]{color:#111}
 body.dig .toc{top:calc(var(--tsh,62px) + 12px);max-height:calc(100vh - var(--tsh,62px) - 32px)}
 body.dig .wbox{top:calc(var(--tsh,62px) + 12px)}
 body.dig .road{top:calc(var(--tsh,62px) + 24px)}
+
+/* 17 Dec: Like / Dislike use the same pill as the toolbar buttons */
+.likerow .lbtn.lk{box-shadow:none}
+.likerow .lbtn.lk[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#111}
