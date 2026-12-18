@@ -239,13 +239,9 @@ window.LESSONS["beyond-christmas-starter"] = {
      "type": "truefalse",
      "title": "Exercise 3 · Does it make sense?",
      "level": "Easy",
-     "instr": "True = the sentence makes sense. False = it does not. Then tap the odd word and change the sentence.",
+     "instr": "Does the sentence make sense? If it does not, then tap the odd word and change the sentence.",
      "cz": "Dává věta smysl? Pokud ne, opravte ji.",
      "items": [
-      {
-       "s": "We eat a cake at the party.",
-       "a": true
-      },
       {
        "s": "I eat the candle.",
        "a": false,
@@ -254,11 +250,11 @@ window.LESSONS["beyond-christmas-starter"] = {
        "ask": "Say the fixed sentence out loud."
       },
       {
-       "s": "We send a card to our family.",
+       "s": "We eat a cake at the party.",
        "a": true
       },
       {
-       "s": "The lights are on the tree.",
+       "s": "We send a card to our family.",
        "a": true
       },
       {
@@ -274,6 +270,10 @@ window.LESSONS["beyond-christmas-starter"] = {
        "odd": "drink",
        "why": "You eat sweets. Fix: Children eat sweets.",
        "ask": "Say the fixed sentence out loud."
+      },
+      {
+       "s": "The lights are on the tree.",
+       "a": true
       }
      ],
      "key": "1 ✔ · 2 ✘ (I light the candle.) · 3 ✔ · 4 ✔ · 5 ✘ (She sings a song.) · 6 ✘ (Children eat sweets.)"
@@ -699,14 +699,14 @@ window.LESSONS["beyond-christmas-starter"] = {
      "cz": "Pravda, nebo nepravda? Opravte nepravdivé věty.",
      "items": [
       {
+       "s": "The lamp burned for eight days.",
+       "a": true
+      },
+      {
        "s": "Hanukkah is in summer.",
        "a": false,
        "why": "It is in winter (December or late November).",
        "ask": "Say the true sentence out loud."
-      },
-      {
-       "s": "The lamp burned for eight days.",
-       "a": true
       },
       {
        "s": "Families light two candles on the first night.",
@@ -815,18 +815,18 @@ window.LESSONS["beyond-christmas-starter"] = {
        "ask": "Say the true sentence out loud."
       },
       {
+       "s": "Diwali is only for Hindus.",
+       "a": false,
+       "why": "Hindus, Sikhs and Jains all have Diwali.",
+       "ask": "Say the true sentence out loud."
+      },
+      {
        "s": "People put lamps in windows and doors.",
        "a": true
       },
       {
        "s": "People draw pictures on the floor.",
        "a": true
-      },
-      {
-       "s": "Diwali is only for Hindus.",
-       "a": false,
-       "why": "Hindus, Sikhs and Jains all have Diwali.",
-       "ask": "Say the true sentence out loud."
       }
      ],
      "key": "1 F (five days) · 2 T · 3 T · 4 F (Hindus, Sikhs and Jains)"
@@ -919,24 +919,24 @@ window.LESSONS["beyond-christmas-starter"] = {
      "cz": "Pravda, nebo nepravda? Opravte nepravdivé věty.",
      "items": [
       {
+       "s": "Eid starts when the month ends.",
+       "a": true
+      },
+      {
+       "s": "People give food or money to poor people.",
+       "a": true
+      },
+      {
        "s": "In Ramadan, Muslims eat all day.",
        "a": false,
        "why": "They do not eat or drink in the day.",
        "ask": "Say the true sentence out loud."
       },
       {
-       "s": "Eid starts when the month ends.",
-       "a": true
-      },
-      {
        "s": "People wear old clothes.",
        "a": false,
        "why": "They wear new clothes.",
        "ask": "Say the true sentence out loud."
-      },
-      {
-       "s": "People give food or money to poor people.",
-       "a": true
       }
      ],
      "key": "1 F (they do not eat or drink in the day) · 2 T · 3 F (new clothes) · 4 T"
@@ -1029,14 +1029,14 @@ window.LESSONS["beyond-christmas-starter"] = {
      "cz": "Pravda, nebo nepravda? Opravte nepravdivé věty.",
      "items": [
       {
-       "s": "Oshogatsu is on 1 January.",
-       "a": true
-      },
-      {
        "s": "Temples ring bells 50 times.",
        "a": false,
        "why": "They ring bells 108 times.",
        "ask": "Say the true sentence out loud."
+      },
+      {
+       "s": "Oshogatsu is on 1 January.",
+       "a": true
       },
       {
        "s": "Children get money.",

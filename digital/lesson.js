@@ -9,6 +9,7 @@
   var CLASS = (new URLSearchParams(location.search).get("s") || "").trim(); if (!/^[a-z0-9]{6}$/.test(CLASS)) CLASS = "";
   var params = new URLSearchParams(location.search);
   var slug = params.get("l") || window.DL_SLUG || ""; /* DL_SLUG: the lesson's own page digital/l/<slug>.html (tools/seo/build.js) */
+  if (slug && window.lfUse) window.lfUse("lesson-" + slug, "open"); /* anonymous play count */
   if (!/^[a-z0-9-]+$/.test(slug)) { location.replace("index.html"); return; }
   window.LESSONS = window.LESSONS || {};
   if (window.LESSONS[slug]) start();
@@ -589,6 +590,9 @@
     instr(sec, b);
     st.a = st.a || {};
     var r = 0, done = 0, ms = [];
+    /* "Does it make sense?" blocks say "Makes sense" / "Doesn't make sense" instead of True / False */
+    var sense = !!b.sense || /make sense/i.test(b.title || "");
+    var yesL = sense ? "Makes sense" : "True", noL = sense ? "Doesn’t make sense" : "False";
     var g = el("div", "tf");
     var fns = [];
     b.items.forEach(function (it, n) {
@@ -599,9 +603,9 @@
         if (row.classList.contains("answered")) return;
         row.classList.add("answered"); done++;
         st.a[n] = v; save();
-        var ok = v === it.a; if (ok) r++; else ms.push(it.s + " → " + (it.a ? "TRUE" : "FALSE"));
+        var ok = v === it.a; if (ok) r++; else ms.push(it.s + " → " + (it.a ? yesL : noL).toUpperCase());
         [].forEach.call(btns.children, function (x) { x.disabled = true; if ((x.dataset.v === "1") === it.a) x.classList.add("ok"); else if ((x.dataset.v === "1") === v) x.classList.add("bad"); });
-        res.append(el("p", "verdict " + (ok ? "ok" : ""), (ok ? "✓ Right! " : "No. ") + "<b>" + (it.a ? "TRUE" : "FALSE") + "</b>" + (it.why ? " · " + esc(it.why) : "")));
+        res.append(el("p", "verdict " + (ok ? "ok" : ""), (ok ? "✓ Right! " : "No. ") + "<b>" + (it.a ? yesL : noL) + "</b>" + (it.why ? " · " + esc(it.why) : "")));
         if (it.odd && !it.a) {
           var oddBox = el("div", "oddbox"); oddBox.append(el("p", "small", "Now tap the word that doesn’t belong."));
           var line = el("p", "oddline");
@@ -621,7 +625,7 @@
         var f = follow(it.ask); if (f) res.append(f);
         report(id, r, b.items.length, ms.slice(), done === b.items.length);
       }
-      var btns = toolbar([button("True", "opt", function () { answer(true); }), button("False", "opt", function () { answer(false); })]);
+      var btns = toolbar([button(yesL, "opt", function () { answer(true); }), button(noL, "opt", function () { answer(false); })]);
       btns.children[0].dataset.v = "1"; btns.children[1].dataset.v = "0";
       btns.children[it.a ? 0 : 1].classList.add("isright");
       body.append(btns); body.append(res);

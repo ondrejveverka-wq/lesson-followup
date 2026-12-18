@@ -126,7 +126,11 @@ async function route(req, env) {
   /* likes and dislikes on exercises and lessons (public counts, one vote per browser id) */
   if (p === "/likes" && M === "GET") {
     const r = await env.DB.prepare("SELECT k, SUM(v = 1) AS l, SUM(v = -1) AS d FROM likes GROUP BY k").all();
-    const out = {}; for (const x of r.results || []) out[x.k] = { l: x.l || 0, d: x.d || 0 };
+    const out = {}; for (const x of r.results || []) out[x.k] = { l: x.l || 0, d: x.d || 0, u: 0, f: 0 };
+    try { /* u = opened, f = finished (table "usage"; skipped quietly if the migration has not been run yet) */
+      const u = await env.DB.prepare("SELECT k, opens, done FROM usage").all();
+      for (const x of u.results || []) { const o = out[x.k] = out[x.k] || { l: 0, d: 0, u: 0, f: 0 }; o.u = x.opens || 0; o.f = x.done || 0; }
+    } catch (e) { /* no usage table yet */ }
     const res = json(req, env, out); res.headers.set("Cache-Control", "public, max-age=30"); return res;
   }
   if (p === "/likes" && M === "POST") {
@@ -135,6 +139,16 @@ async function route(req, env) {
     if (!/^[a-z0-9._-]+$/i.test(k) || vid.length < 8 || !v) return fail(req, env, 400, "Bad vote");
     if (await bump(env, "like:" + (req.headers.get("CF-Connecting-IP") || "?") + ":" + minute(), 120) > 30) return fail(req, env, 429, "Too many votes. Wait a minute.");
     await env.DB.prepare("INSERT INTO likes (k, vid, v, at) VALUES (?1, ?2, ?3, ?4) ON CONFLICT(k, vid) DO UPDATE SET v = ?3, at = ?4").bind(k, vid, v, now()).run();
+    return json(req, env, { ok: true });
+  }
+
+  /* anonymous usage counts: an exercise or lesson was opened or finished. Nothing about the person is stored. */
+  if (p === "/use" && M === "POST") {
+    const b = await body(req);
+    const k = oneLine(b.k, 120), t = b.t === "done" ? "done" : b.t === "open" ? "opens" : "";
+    if (!/^[a-z0-9._-]+$/i.test(k) || !t) return fail(req, env, 400, "Bad count");
+    if (await bump(env, "use:" + (req.headers.get("CF-Connecting-IP") || "?") + ":" + minute(), 120) > 60) return fail(req, env, 429, "Too many. Wait a minute.");
+    await env.DB.prepare("INSERT INTO usage (k, opens, done) VALUES (?1, ?2, ?3) ON CONFLICT(k) DO UPDATE SET " + t + " = " + t + " + 1").bind(k, t === "opens" ? 1 : 0, t === "done" ? 1 : 0).run();
     return json(req, env, { ok: true });
   }
 
