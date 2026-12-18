@@ -1,6 +1,6 @@
 # English Coffee Break (lessonfollowup.com)
 
-> Free interactive English exercises and whole digital lessons for adult learners of English, CEFR levels A1 to C1. No login, no ads, works on a phone. Made by Ondřej Veverka, an English teacher, from the lessons he teaches every week. Some exercises have optional Czech help. Teachers can also find free printable lesson plans and a follow-up tool that turns lesson notes into an e-mail for the student.
+> Free interactive English exercises and whole digital lessons for adult learners of English, CEFR levels A1 to C1. No login, no ads, works on a phone. Made by Ondřej Veverka, an English teacher, from the lessons he teaches every week. Some exercises have optional Czech help.
 
 Good to know:
 - Every exercise has its own page and link, which a teacher can send to a student or show as a QR code in class.
@@ -12,8 +12,6 @@ Good to know:
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [All 666 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
-- [Free lesson plans for teachers](https://lessonfollowup.com/lessons.html)
-- [Lesson Follow-up tool for teachers](https://lessonfollowup.com/tool.html)
 
 ## Digital lessons
 - [Beyond Christmas: Four Mystery Holidays: Winter traditions, belief and one big question.](https://lessonfollowup.com/digital/l/beyond-christmas.html): B1+-B2. Ten festive words, a mystery listening about Hanukkah, Diwali, Eid al-Fitr and Japanese New Year, a short reading for each, and a discussion: should people who are not Christian celebrate Christmas? Czech help is off until you switch it on.

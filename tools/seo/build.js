@@ -13,7 +13,7 @@ const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': 
 const plain = (s) => String(s == null ? '' : s).replace(/<[^>]+>/g, '').replace(/\{([^}|]*)(\|[^}]*)?\}/g, '___').replace(/img:\S+/g, '').replace(/\s+/g, ' ').trim();
 const cut = (s, n) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
-const AUTHOR = { '@type': 'Person', name: 'Ondřej Veverka', jobTitle: 'English teacher', url: SITE + '/lessons.html' };
+const AUTHOR = { '@type': 'Person', name: 'Ondřej Veverka', jobTitle: 'English teacher', url: SITE + '/practice/index.html' };
 const PUB = { '@type': 'Organization', name: 'English Coffee Break', url: SITE + '/' };
 
 /* ---------- load the data the same way the pages do ---------- */
@@ -185,14 +185,14 @@ ${listHtml}</main>`)
 W('practice/all.html', allPage);
 
 /* ---------- 4. sitemap.xml ---------- */
-const fixed = ['practice/index.html', 'practice/all.html', 'digital/index.html', 'lessons.html', 'tool.html', 'lesson-halloween-bundle.html', 'lesson-us-history.html', 'lesson-culture-and-corrida.html', 'lesson-what-fuels-you.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
+const fixed = ['practice/index.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
 const urls = [...fixed, ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
 /* ---------- 5. llms.txt: a plain map of the site for AI assistants (llmstxt.org) ---------- */
 const llms = `# English Coffee Break (lessonfollowup.com)
 
-> Free interactive English exercises and whole digital lessons for adult learners of English, CEFR levels A1 to C1. No login, no ads, works on a phone. Made by Ondřej Veverka, an English teacher, from the lessons he teaches every week. Some exercises have optional Czech help. Teachers can also find free printable lesson plans and a follow-up tool that turns lesson notes into an e-mail for the student.
+> Free interactive English exercises and whole digital lessons for adult learners of English, CEFR levels A1 to C1. No login, no ads, works on a phone. Made by Ondřej Veverka, an English teacher, from the lessons he teaches every week. Some exercises have optional Czech help.
 
 Good to know:
 - Every exercise has its own page and link, which a teacher can send to a student or show as a QR code in class.
@@ -204,8 +204,6 @@ Good to know:
 - [Practice: all exercises and digital lessons](${SITE}/practice/index.html): search by topic, level or type.
 - [All ${slugs.length} exercises as one list](${SITE}/practice/all.html): by level and topic.
 - [Digital lessons](${SITE}/digital/index.html): ${DIG.length} whole interactive lessons for a projector, a shared screen or a tablet.
-- [Free lesson plans for teachers](${SITE}/lessons.html)
-- [Lesson Follow-up tool for teachers](${SITE}/tool.html)
 
 ## Digital lessons
 ${DIG.map((x) => `- [${plain(x.title)}: ${plain(x.sub)}](${SITE}/digital/l/${x.slug}.html): ${plain(x.level)}. ${plain(x.summary)}`).join('\n')}
