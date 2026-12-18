@@ -9,6 +9,12 @@
   try { vid = localStorage.getItem("lf-vid"); if (!vid) { vid = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()).replace(/-/g, ""); localStorage.setItem("lf-vid", vid); } } catch (e) { vid = "x" + String(Math.random()).slice(2); }
   var counts = null, waiting = [];
   if (LIVE) fetch(API + "/likes").then(function (r) { return r.json(); }).then(function (j) { counts = j; waiting.splice(0).forEach(function (f) { f(); }); }).catch(function () {});
+  /* Anonymous usage counts: window.lfUse(key, "open" | "done"). Once per browser tab per key (so reloads do not inflate). */
+  window.lfUse = function (key, t) {
+    if (!LIVE) return;
+    try { var sk = "lf-use-" + t + "-" + key; if (sessionStorage.getItem(sk)) return; sessionStorage.setItem(sk, "1"); } catch (e) {}
+    try { fetch(API + "/use", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ k: key, t: t }), keepalive: true }).catch(function () {}); } catch (e) {}
+  };
   window.lfLike = function (key, title) {
     var k = "lf-like-" + key, cur = "", base = { l: 0, d: 0 };
     try { cur = localStorage.getItem(k) || ""; } catch (e) {}
@@ -37,8 +43,16 @@
       var c = counts && counts[key] || null;
       [[up, c ? c.l : 0], [dn, c ? c.d : 0]].forEach(function (x) { var n = x[0].querySelector(".lfl-n"); n.hidden = !counts; n.textContent = x[1] > 0 ? x[1] : "0"; });
     }
+    var use = document.createElement("span"); use.className = "lfl-u"; use.hidden = true;
+    function paintUse() {
+      var c = counts && counts[key], f = /^ex-/.test(key); /* lessons only count opens: "finished" is not defined for them */
+      if (!c) { use.hidden = true; return; }
+      use.hidden = false;
+      use.textContent = (c.u || 0) + (c.u === 1 ? " play" : " plays") + (f ? " · " + (c.f || 0) + " finished" : "");
+    }
+    var paintLikes = paint; paint = function () { paintLikes(); paintUse(); };
     paint(); if (LIVE && !counts) waiting.push(paint);
-    row.append(up, dn);
+    row.append(up, dn, use);
     row.addEventListener("click", function (e) { e.stopPropagation(); });
     return row;
   };
@@ -1498,6 +1512,7 @@ function howtoLine(ex) {
 /* ---------- player page ---------- */
 function startPlayer() {
   const slug = new URLSearchParams(location.search).get('e') || window.EX_SLUG; /* EX_SLUG: the exercise's own page practice/e/<slug>.html (tools/seo/build.js) */
+  if (slug && !/^ai-/.test(slug) && window.lfUse) window.lfUse('ex-' + slug, 'open'); /* anonymous play count */
   if (/^ai-[a-z0-9]+$/.test(slug || '') && window.EXERCISES && !window.EXERCISES[slug]) {
     try { const d = JSON.parse(localStorage.getItem('lf-' + slug) || 'null'); if (d && RUNNERS[d.type]) window.EXERCISES[slug] = d; } catch (e) {}
   }
@@ -1578,6 +1593,7 @@ function startPlayer() {
     progress: (n, total) => (fill.style.width = (total ? (n / total) * 100 : 0) + '%'),
     finish: (msg, great, sc) => {
       if (great) confetti();
+      if (window.lfUse) window.lfUse('ex-' + slug, 'done');
       if (window.lfStat) window.lfStat('done/' + slug, 'Finished: ' + ex.title); /* private stats: who finished, not just opened (assets/stats.js) */
       const secs = Math.round((Date.now() - started) / 1000);
       const time = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;

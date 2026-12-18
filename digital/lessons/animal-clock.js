@@ -204,11 +204,11 @@ window.LESSONS["animal-clock"] = {
       instr: "Read the fact. Do you think it's true or false? Say why: <i>\"I think it's true, because…\"</i> Then ask the question.", cz: "Přečti fakt. Myslíš, že je pravda, nebo ne? Řekni proč.",
       teacher: "In class: A gets sheet A (the first four), B gets sheet B (the last four). Fix: when the answer is FALSE, the guesser repeats the correct fact: \"Oh — a chameleon changes colour several times a day!\" Let go of the because sentences. The cat usually gets the biggest No way!",
       items: [
-        { s: "A horse sleeps about ten hours a day.", a: false, why: "Only about 3 hours a day.", ask: "How many hours did you sleep last night?", img: "tf_horse.jpg" },
         { s: "A blue whale's heart beats only a few times a minute.", a: true, why: "When it dives, only about 2 times a minute!", ask: "When does your heart beat really fast?" },
-        { s: "A chameleon changes colour once a month.", a: false, why: "Several times in one day.", ask: "How often do you change your look: hair, glasses, style?", img: "tf_chameleon.jpg" },
         { s: "A group of cicadas in the USA comes out of the ground only once every 17 years.", a: true, why: "They live underground for 17 years, then come out once.", ask: "What do you do only once every few years?" },
+        { s: "A horse sleeps about ten hours a day.", a: false, why: "Only about 3 hours a day.", ask: "How many hours did you sleep last night?", img: "tf_horse.jpg" },
         { s: "A dolphin never fully sleeps — half of its brain stays awake.", a: true, ask: "How often do you wake up at night? Why?", img: "tf_dolphin.jpg" },
+        { s: "A chameleon changes colour once a month.", a: false, why: "Several times in one day.", ask: "How often do you change your look: hair, glasses, style?", img: "tf_chameleon.jpg" },
         { s: "A cat purrs only when it's happy.", a: false, why: "Cats also purr when they're scared or hurt.", ask: "Do you have a pet? What does it do every day?", img: "tf_cat.jpg" },
         { s: "Elephant seals come onto the beach once a year to change their skin and hair.", a: true, ask: "Have you ever seen a seal? Where?", img: "tf_sealelephant.jpg" },
         { s: "Most people blink about once a minute.", a: false, why: "About 15 to 20 times a minute.", ask: "How often do you blink when you look at a screen?" }] },

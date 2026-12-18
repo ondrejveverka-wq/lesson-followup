@@ -19,6 +19,9 @@ const PUB = { '@type': 'Organization', name: 'English Coffee Break', url: SITE +
 /* ---------- load the data the same way the pages do ---------- */
 const playTpl = R('practice/play.html');
 const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx);
+/* the Practice list (index.html) must load the same exercise files as the player, or its count goes stale (18 Dec 2026: stuck at 963) */
+{ const ex = (h) => [...h.matchAll(/<script src="(exercises[^"?]*\.js)/g)].map((m) => m[1]); const idx = new Set(ex(R('practice/index.html')));
+  const missing = ex(playTpl).filter((f) => f !== 'exercises-icons.js' && !idx.has(f)); if (missing.length) throw new Error('practice/index.html does not load: ' + missing.join(', ')); }
 for (const s of [...playTpl.matchAll(/<script src="(exercises[^"?]*\.js)/g)].map((m) => m[1])) vm.runInContext('(function(window){' + R('practice/' + s) + '\n})(window)', ctx);
 const EX = ctx.window.EXERCISES;
 const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', flip: 'Flip cards', wheel: 'Spin the wheel', sort: 'Sorting', order: 'Word order', memory: 'Memory game', speak: 'Speaking', circle: 'Choose the right form', write: 'Write the sentence', dialogue: 'Conversation', listen: 'Listening', spell: 'Listen and write', story: 'Reading' };
