@@ -173,6 +173,20 @@
       bar.style.width = Math.min(100, (k / seq.length) * 100) + '%';
       if (s2[0] === 'next') { i++; show(); plan(); bar.style.width = '0%'; }
     }
+    /* keep the panel the height of its tallest question so the page beside it never jumps */
+    var body = demo.querySelector('.bd-body');
+    function fit() {
+      if (!body) return;
+      var keep = i, h = 0; body.style.minHeight = '';
+      for (var n = 0; n < pool.length; n++) {
+        i = n; show(); note.textContent = pool[n].it.explain || '';
+        h = Math.max(h, body.offsetHeight);
+      }
+      i = keep; show(); body.style.minHeight = h + 'px';
+    }
+    fit();
+    var fitT; window.addEventListener('resize', function () { clearTimeout(fitT); fitT = setTimeout(fit, 150); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
     show(); plan();
     if (!reduce) setInterval(step, 1300); else { seq = [['move', cur.it.answer], ['tap', cur.it.answer, 'ok'], ['note']]; step(); step(); step(); }
   };
