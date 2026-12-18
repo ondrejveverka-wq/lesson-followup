@@ -9,7 +9,7 @@
   var MAIL = 'onrejveverka@gmail.com';
   var cols = [
     ['Practice', [['All exercises', 'practice/index.html'], ['Whole digital lessons', 'digital/index.html'], ['Playlist for one goal', 'practice/playlist.html'], ['Create an activity', 'practice/create.html?kind=activity']]],
-    ['For teachers', [['Lesson plans', 'lessons.html'], ['Free lessons', 'lessons.html#free'], ['Follow-up tool', 'tool.html'], ['Shop on Etsy', 'https://www.etsy.com/shop/ESLCoffeeBreak']]],
+    ['For teachers', [['Shop on Etsy', 'https://www.etsy.com/shop/ESLCoffeeBreak']]],
     ['Contact', [['E-mail me', 'mailto:' + MAIL], ['Ask about a lesson pack', 'mailto:' + MAIL + '?subject=Lesson%20pack'], ['Report a mistake in an exercise', 'mailto:' + MAIL + '?subject=Mistake%20in%20an%20exercise']]],
     ['This website', [['Support it (50 CZK)', 'practice/index.html#support'], ['Teacher login', 'teacher.html'], ['Privacy policy', 'privacy.html'], ['Terms', 'terms.html']]]
   ];
