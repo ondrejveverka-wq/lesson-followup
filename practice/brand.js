@@ -136,35 +136,93 @@
     var gap = Math.round((new Date(dkey(Date.now())) - new Date(s.last)) / 864e5);
     return gap <= 1 ? s.n : 0; /* today or yesterday keeps it alive */
   }
+  /* days I practised (last 21), for the coffee cups. Older browsers only have the streak: rebuild the days from it. */
+  function daysDone() {
+    var d = jget('lf-days', null);
+    if (Array.isArray(d)) return d;
+    var s = jget('lf-streak', null); d = [];
+    if (s && s.last && s.n) { for (var i = 0; i < s.n && i < 21; i++) d.unshift(dkey(new Date(s.last + 'T12:00:00').getTime() - i * 864e5)); }
+    return d;
+  }
+  /* My words: saved words, shown again after 1, 3, 7, 21, 45 days (this browser only). */
+  var INT = [1, 3, 7, 21, 45];
+  function wget() { var a = jget('lf-words', []); return Array.isArray(a) ? a : []; }
+  function wsave(a) { S.set('lf-words', JSON.stringify(a.slice(0, 300))); }
+  function wkey(w) { return String(w || '').trim().toLowerCase(); }
+  function startOfToday() { return new Date(dkey(Date.now()) + 'T00:00:00').getTime(); }
+  function nextStep(x, g) { return g === 'again' ? 0 : Math.min((x.n || 0) + (g === 'easy' ? 2 : 1), INT.length - 1); }
+  window.lfWords = {
+    all: wget,
+    has: function (w) { return wget().some(function (x) { return wkey(x.w) === wkey(w); }); },
+    add: function (w, d, cz, from) {
+      w = String(w || '').trim(); if (!w) return false;
+      var a = wget(), i = a.findIndex(function (x) { return wkey(x.w) === wkey(w); });
+      if (i > -1) { if (!a[i].d && d) { a[i].d = d; wsave(a); } return false; }
+      a.unshift({ w: w, d: d || '', cz: cz || '', f: from || '', n: 0, t: Date.now() }); wsave(a); return true;
+    },
+    remove: function (w) { wsave(wget().filter(function (x) { return wkey(x.w) !== wkey(w); })); },
+    due: function () { var now = Date.now(); return wget().filter(function (x) { return x.t <= now; }); },
+    days: function (x, g) { return INT[nextStep(x, g)]; },
+    grade: function (w, g) {
+      var a = wget(), x = a.find(function (y) { return wkey(y.w) === wkey(w); }); if (!x) return;
+      x.n = nextStep(x, g); x.t = startOfToday() + INT[x.n] * 864e5; wsave(a);
+    }
+  };
   window.lfProgress = {
     opened: function (slug) { S.set('lf-last', JSON.stringify({ s: slug, t: Date.now() })); },
     done: function (slug, sc) {
       var l = jget('lf-last', null); if (l && l.s === slug) S.set('lf-last', '');
       var today = dkey(Date.now()), s = jget('lf-streak', null) || { n: 0, last: '' };
       if (s.last !== today) { s.n = streakNow() ? s.n + 1 : 1; s.last = today; S.set('lf-streak', JSON.stringify(s)); }
+      var ds = daysDone(); if (ds.indexOf(today) < 0) { ds.push(today); S.set('lf-days', JSON.stringify(ds.slice(-21))); }
       var m = jget('lf-mistakes', []).filter(function (x) { return x !== slug; });
       if (sc && sc.total && sc.wrong > 0) m.unshift(slug);
       S.set('lf-mistakes', JSON.stringify(m.slice(0, 30)));
     }
   };
+  var CUP = function (on, today) {
+    var c = on ? '#F5C842' : '#C9A45C';
+    return '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 12h24v12a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8z" fill="' + (on ? '#6B4A31' : 'none') + '" stroke="' + c + '" stroke-width="2.5"' + (on ? '' : ' stroke-dasharray="4 3"') + '/><path d="M30 15h3a4 4 0 0 1 0 8h-3" fill="none" stroke="' + c + '" stroke-width="2.5"/>' + (on ? '<path d="M13 5q-2 3 0 5M19 4q-2 3 0 6" stroke="#C9A45C" stroke-width="1.5" fill="none"/>' : '') + '</svg>';
+  };
   function progressBox() {
     var ex = window.EXERCISES || {}, s = streakNow();
-    var m = jget('lf-mistakes', []).filter(function (x) { return ex[x]; });
     var l = jget('lf-last', null); if (l && !ex[l.s]) l = null;
-    if (!s && !m.length && !l) return null;
+    if (!s && !l) return null;
     var c = mk('div', 'progcard');
-    if (s) c.append(mk('p', 'pg-streak', (s >= 3 ? '🔥 ' : '') + s + (s === 1 ? ' day' : ' days') + ' in a row. Do one exercise today to keep it going.'));
-    var row = mk('div', 'pg-btns');
-    if (l) { var a = mk('a', 'pg-go', 'Continue: ' + ex[l.s].title); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; row.append(a); }
-    if (m.length) { var r = mk('a', 'pg-alt', 'Review my mistakes (' + m.length + ')'); r.href = 'play.html?e=' + encodeURIComponent(m[0]) + '&pl=' + encodeURIComponent('p=' + m.map(encodeURIComponent).join(',')); r.title = 'Practise again the exercises where you made mistakes'; row.append(r); }
-    if (row.childNodes.length) c.append(row);
+    if (s) {
+      c.append(mk('p', 'pg-streak', (s >= 3 ? '🔥 ' : '') + s + (s === 1 ? ' day' : ' days') + ' in a row. One coffee for every day you practise.'));
+      var done = daysDone(), row = mk('div', 'pg-cups'), names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+      for (var i = 6; i >= 0; i--) {
+        var t = Date.now() - i * 864e5, k = dkey(t), on = done.indexOf(k) > -1;
+        var cup = mk('span', 'pg-cup' + (on ? ' on' : '') + (i === 0 ? ' today' : '')); cup.innerHTML = CUP(on, i === 0);
+        cup.append(mk('small', '', i === 0 ? 'Today' : names[new Date(t).getDay()]));
+        cup.setAttribute('aria-label', names[new Date(t).getDay()] + (on ? ': practised' : ': not yet'));
+        row.append(cup);
+      }
+      c.append(row);
+    }
+    if (l) { var r2 = mk('div', 'pg-btns'), a = mk('a', 'pg-go', 'Continue: ' + ex[l.s].title); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; r2.append(a); c.append(r2); }
     return c;
+  }
+  /* the three helper pills in the pill row under the hero buttons */
+  function helperPills() {
+    var ex = window.EXERCISES || {}, row = document.querySelector('.pllink'); if (!row) return;
+    var m = jget('lf-mistakes', []).filter(function (x) { return ex[x]; }), due = window.lfWords.due().length, lv = S.get('lf-level', '');
+    function pill(href, icon, label, n, title) {
+      var a = mk('a', 'hp ic ic-' + icon, label); a.href = href; if (title) a.title = title;
+      if (n) a.append(mk('span', 'hp-n', String(n)));
+      row.append(a);
+    }
+    pill('level.html', 'quiz', lv ? 'Level test (' + lv + ')' : 'Find your level', 0, 'A short test: which level are you?');
+    pill('review.html#words', 'flip', 'My words', due, 'Words you saved from stories, shown again at the right time');
+    pill('review.html#mistakes', 'restart', 'Review mistakes', m.length, 'Practise again the exercises where you made mistakes');
   }
 
   /* ---------- index page: intro, demo, surprise, card ---------- */
   window.lfIndex = function () {
     var cardSlot = document.getElementById('stampslot');
-    if (cardSlot) { cardSlot.append(card(stamps(), false)); var pb = progressBox(); if (pb) cardSlot.append(pb); }
+    helperPills();
+    if (cardSlot) { var cd = card(stamps(), false); cardSlot.append(cd); var pb = progressBox(); if (pb) cd.append(pb); }
     var ids = Object.keys(window.EXERCISES || {}).filter(function (k) { return !/^ai-/.test(k); });
     var sur = document.getElementById('surprise');
     if (sur) sur.onclick = function (e) { e.preventDefault(); location.href = 'e/' + encodeURIComponent(ids[(Math.random() * ids.length) | 0]) + '.html'; };

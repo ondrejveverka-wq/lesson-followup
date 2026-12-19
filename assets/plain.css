@@ -159,3 +159,6 @@ html.ecb-night:not(#z) body .m-top{background:#F5C842;color:#0E1A33}
 html.ecb-night:not(#z) body[data-sec="tool"] .mock .bar{background:#13203F!important;color:#C9BFA8!important;border-color:#2C3F68!important}
 html.ecb-night:not(#z) body[data-sec="tool"] .mock :is(.hdr,.doc th){color:#C9BFA8!important}
 html.ecb-night:not(#z) body[data-sec="tool"] .mock .hdr b{color:#F2E6CA!important}
+html:not(#z):not(#z) body .ic-quiz::before{background-image:url("/assets/icons/quiz.svg")}
+html:not(#z):not(#z) body .ic-flip::before{background-image:url("/assets/icons/flip.svg")}
+html:not(#z):not(#z) body .ic-print::before{background-image:url("/assets/icons/print.svg")}

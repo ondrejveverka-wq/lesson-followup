@@ -1963,6 +1963,8 @@ function startIndex() {
     }];
   }));
   let level = 'all', biz = 'all', type = 'all', pack = 'all', query = '', limit = 20;
+  const PRINTABLE = { quiz: 1, gap: 1, match: 1, order: 1, sort: 1 };
+  let mistakeSet = new Set(); try { mistakeSet = new Set(JSON.parse(localStorage.getItem('lf-mistakes') || '[]')); } catch (e) {}
   const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘']/g, '');
   entries.forEach(([, ex]) => { ex._tags = tagsOf(ex); });
   /* three layers to search: name and tags (best), description, then the sentences inside */
@@ -2020,7 +2022,18 @@ function startIndex() {
           });
           a.append(tw);
         }
-        if (window.lfLike) a.append(window.lfLike((ex.type === 'lesson' ? 'lesson-' : 'ex-') + slug, ex.title));
+        if (mistakeSet.has(slug)) a.append(el('p', 'packtag tag-review', 'To review: you had a mistake here last time'));
+        if (window.lfLike) {
+          const lr = window.lfLike((ex.type === 'lesson' ? 'lesson-' : 'ex-') + slug, ex.title);
+          if (PRINTABLE[ex.type] && !ex.href && !/^ai-/.test(slug) && !/img:/.test(JSON.stringify(ex.items || ex.pairs || ex.categories || ''))) {
+            const pb = el('button', 'lfl-b lfl-print'); pb.type = 'button';
+            pb.innerHTML = '<span class="lfl-i"></span><span class="lfl-t">Print</span>';
+            pb.setAttribute('aria-label', 'Print a worksheet: ' + ex.title);
+            pb.onclick = (e) => { e.preventDefault(); e.stopPropagation(); location.href = 'print.html?e=' + encodeURIComponent(slug); };
+            lr.insertBefore(pb, lr.querySelector('.lfl-u'));
+          }
+          a.append(lr);
+        }
         list.append(a);
       });
     if (!shown.length) list.append(el('p', 'sub', 'No exercise matches. Try another word, or clear the filters.'));
@@ -2063,6 +2076,8 @@ function startIndex() {
   const levels = [...new Set(entries.map(([, e]) => e.level).filter(Boolean))].sort();
   const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t)).sort((a, b) => TYPES[a].localeCompare(TYPES[b])); /* A to Z, his ask 10 Dec */
   group('Level', levels, {}, (v) => (level = v));
+  { const ql = new URLSearchParams(location.search).get('level'); /* from the level test: index.html?level=B1 */
+    if (ql && levels.includes(ql)) { level = ql; const fr = filters.querySelector('.frow'); if (fr) fr.querySelectorAll('.fbtn').forEach((x) => x.classList.toggle('on', x.textContent === ql)); } }
   /* Business is its own switch, so it combines with a level (A1 + Business) */
   if (entries.some(([, e]) => busy(e))) group('English', ['everyday', 'biz'], { everyday: 'Everyday', biz: 'Business' }, (v) => (biz = v), 'Both');
   group('Type', types, TYPES, (v) => (type = v));
