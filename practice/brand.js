@@ -187,26 +187,27 @@
   function progressBox() {
     var ex = window.EXERCISES || {}, s = streakNow();
     var l = jget('lf-last', null); if (l && !ex[l.s]) l = null;
-    if (!s && !l) return null;
+    var done = daysDone(), todayDone = done.indexOf(dkey(Date.now())) > -1;
     var c = mk('div', 'progcard');
-    if (s) {
-      c.append(mk('p', 'pg-streak', (s >= 3 ? '🔥 ' : '') + s + (s === 1 ? ' day' : ' days') + ' in a row. One coffee for every day you practise.'));
-      var done = daysDone(), row = mk('div', 'pg-cups'), names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-      for (var i = 6; i >= 0; i--) {
-        var t = Date.now() - i * 864e5, k = dkey(t), on = done.indexOf(k) > -1;
-        var cup = mk('span', 'pg-cup' + (on ? ' on' : '') + (i === 0 ? ' today' : '')); cup.innerHTML = CUP(on, i === 0);
-        cup.append(mk('small', '', i === 0 ? 'Today' : names[new Date(t).getDay()]));
-        cup.setAttribute('aria-label', names[new Date(t).getDay()] + (on ? ': practised' : ': not yet'));
-        row.append(cup);
-      }
-      c.append(row);
+    var msg = !s ? 'Finish one exercise today to start your streak. You get one coffee for every day you practise.'
+      : (s >= 3 ? '🔥 ' : '') + s + (s === 1 ? ' day' : ' days') + ' in a row. ' + (todayDone ? 'One coffee for every day you practise.' : 'Do one exercise today to keep it going.');
+    c.append(mk('p', 'pg-streak', msg));
+    var row = mk('div', 'pg-cups'), names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    for (var i = 6; i >= 0; i--) {
+      var t = Date.now() - i * 864e5, k = dkey(t), on = done.indexOf(k) > -1;
+      var cup = mk('span', 'pg-cup' + (on ? ' on' : '') + (i === 0 ? ' today' : '')); cup.innerHTML = CUP(on, i === 0);
+      cup.append(mk('small', '', i === 0 ? 'Today' : names[new Date(t).getDay()]));
+      cup.setAttribute('aria-label', names[new Date(t).getDay()] + (on ? ': practised' : ': not yet'));
+      row.append(cup);
     }
+    c.append(row);
     if (l) { var r2 = mk('div', 'pg-btns'), a = mk('a', 'pg-go', 'Continue: ' + ex[l.s].title); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; r2.append(a); c.append(r2); }
     return c;
   }
   /* the three helper pills in the pill row under the hero buttons */
   function helperPills() {
-    var ex = window.EXERCISES || {}, row = document.querySelector('.pllink'); if (!row) return;
+    var ex = window.EXERCISES || {}, host = document.querySelector('.pllink'); if (!host) return;
+    var row = mk('div', 'hprow'); host.parentNode.insertBefore(row, host);
     var m = jget('lf-mistakes', []).filter(function (x) { return ex[x]; }), due = window.lfWords.due().length, lv = S.get('lf-level', '');
     function pill(href, icon, label, n, title) {
       var a = mk('a', 'hp ic ic-' + icon, label); a.href = href; if (title) a.title = title;
@@ -281,6 +282,11 @@
     show(); plan();
     if (!reduce) setInterval(step, 1300); else { seq = [['move', cur.it.answer], ['tap', cur.it.answer, 'ok'], ['note']]; step(); step(); step(); }
   };
+
+  /* faster repeat visits: sw.js keeps versioned scripts/styles (?v=) and shows them at once while it checks for newer ones */
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+  }
 
   /* opening animation: once per visit to the site */
   window.lfIntro = function () {
