@@ -135,6 +135,12 @@
       pop.style.left = left + 'px'; pop.style.top = topY + 'px';
     };
     const keyOf = (span) => span.dataset.k;
+    const saveBtn = (u) => { /* "+ Save to My words": the review page shows it again after 1, 3, 7, 21, 45 days */
+      const b = el('button', 'btn ghost wpsave', ''); b.type = 'button';
+      const paint = () => { const on = window.lfWords && window.lfWords.has(u.head); b.textContent = on ? '✓ Saved in My words' : '+ Save to My words'; b.classList.toggle('saved', !!on); };
+      b.onclick = () => { if (!window.lfWords) return; if (window.lfWords.has(u.head)) window.lfWords.remove(u.head); else window.lfWords.add(u.head, u.def, u.cz, ex.title); paint(); paintList(); };
+      paint(); return b;
+    };
     const remember = (span, e) => {
       const k = lc(e.head);
       let u = unknown.get(k);
@@ -161,12 +167,13 @@
         
         const a = el('a', 'wpgive', 'I give up. Look it up in Czech ↗'); a.href = seznam(span.textContent); a.target = '_blank'; a.rel = 'noopener';
         a.onclick = () => { u0.gaveUp = true; paintList(); };
-        pop.append(a);
+        pop.append(a, saveBtn(u0));
         return;
       }
       pop.append(el('p', 'wpd', e.def));
       if (e.ex) { const p = el('p', 'wpx-ex'); p.append(el('span', 'wpl', 'Example: '), e.ex); pop.append(p); }
       const u = remember(span, e);
+      pop.append(saveBtn(u));
       if (!czOK) return;
       const czp = el('p', 'wpcz');
       czp.lang = 'cs';
