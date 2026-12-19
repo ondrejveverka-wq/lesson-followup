@@ -340,3 +340,9 @@ body[data-sec="practice"] a.newban .nb-go{color:#2A1A14!important}
 .newbans .newban .nb-text{flex:1 1 auto}
 .newbans .newban .nb-go{align-self:flex-start}
 @media (max-width:760px){.newbans{grid-template-columns:1fr}.newbans .newban{flex-direction:row;flex-wrap:wrap;align-items:center;padding:16px}.newbans .newban .nb-text{flex:1;flex-basis:calc(100% - 64px)}.newbans .newban .nb-go{align-self:auto}}
+.progcard{margin:12px 0 0;display:flex;flex-direction:column;gap:10px}
+.pg-streak{margin:0;font-weight:700}
+.pg-btns{display:flex;flex-wrap:wrap;gap:8px}
+.pg-btns a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;font-weight:700;text-decoration:none;max-width:100%}
+.pg-go{background:var(--nv-800,#1c2b4a)!important;color:var(--cream,#fff)!important}
+.pg-alt{border:2px solid currentColor;color:inherit}

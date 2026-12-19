@@ -128,10 +128,43 @@
     setTimeout(function () { x.focus({ preventScroll: true }); }, 50);
   };
 
+  /* ---------- progress: streak, continue where you left off, review my mistakes (19 Dec 2026) ---------- */
+  function jget(k, d) { try { var v = JSON.parse(S.get(k, '') || 'null'); return v == null ? d : v; } catch (e) { return d; } }
+  function dkey(t) { var d = new Date(t); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function streakNow() {
+    var s = jget('lf-streak', null); if (!s || !s.last) return 0;
+    var gap = Math.round((new Date(dkey(Date.now())) - new Date(s.last)) / 864e5);
+    return gap <= 1 ? s.n : 0; /* today or yesterday keeps it alive */
+  }
+  window.lfProgress = {
+    opened: function (slug) { S.set('lf-last', JSON.stringify({ s: slug, t: Date.now() })); },
+    done: function (slug, sc) {
+      var l = jget('lf-last', null); if (l && l.s === slug) S.set('lf-last', '');
+      var today = dkey(Date.now()), s = jget('lf-streak', null) || { n: 0, last: '' };
+      if (s.last !== today) { s.n = streakNow() ? s.n + 1 : 1; s.last = today; S.set('lf-streak', JSON.stringify(s)); }
+      var m = jget('lf-mistakes', []).filter(function (x) { return x !== slug; });
+      if (sc && sc.total && sc.wrong > 0) m.unshift(slug);
+      S.set('lf-mistakes', JSON.stringify(m.slice(0, 30)));
+    }
+  };
+  function progressBox() {
+    var ex = window.EXERCISES || {}, s = streakNow();
+    var m = jget('lf-mistakes', []).filter(function (x) { return ex[x]; });
+    var l = jget('lf-last', null); if (l && !ex[l.s]) l = null;
+    if (!s && !m.length && !l) return null;
+    var c = mk('div', 'progcard');
+    if (s) c.append(mk('p', 'pg-streak', (s >= 3 ? '🔥 ' : '') + s + (s === 1 ? ' day' : ' days') + ' in a row. Do one exercise today to keep it going.'));
+    var row = mk('div', 'pg-btns');
+    if (l) { var a = mk('a', 'pg-go', 'Continue: ' + ex[l.s].title); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; row.append(a); }
+    if (m.length) { var r = mk('a', 'pg-alt', 'Review my mistakes (' + m.length + ')'); r.href = 'play.html?e=' + encodeURIComponent(m[0]) + '&pl=' + encodeURIComponent('p=' + m.map(encodeURIComponent).join(',')); r.title = 'Practise again the exercises where you made mistakes'; row.append(r); }
+    if (row.childNodes.length) c.append(row);
+    return c;
+  }
+
   /* ---------- index page: intro, demo, surprise, card ---------- */
   window.lfIndex = function () {
     var cardSlot = document.getElementById('stampslot');
-    if (cardSlot) cardSlot.append(card(stamps(), false));
+    if (cardSlot) { cardSlot.append(card(stamps(), false)); var pb = progressBox(); if (pb) cardSlot.append(pb); }
     var ids = Object.keys(window.EXERCISES || {}).filter(function (k) { return !/^ai-/.test(k); });
     var sur = document.getElementById('surprise');
     if (sur) sur.onclick = function (e) { e.preventDefault(); location.href = 'e/' + encodeURIComponent(ids[(Math.random() * ids.length) | 0]) + '.html'; };
