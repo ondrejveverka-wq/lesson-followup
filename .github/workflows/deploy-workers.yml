@@ -1,0 +1,24 @@
+# Deploys the teacher server from GitHub, so a lost laptop does not stop updates.
+# Needs one repository secret: CLOUDFLARE_API_TOKEN (Cloudflare > My Profile > API Tokens > "Edit Cloudflare Workers" template).
+# Until that secret exists this workflow does nothing.
+name: Deploy teacher server
+on:
+  push:
+    branches: [main]
+    paths: ['teacher-worker/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Deploy
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        working-directory: teacher-worker
+        run: npm ci && npx wrangler deploy
