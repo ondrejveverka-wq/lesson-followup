@@ -88,7 +88,7 @@
       });
       root.append(opts);
     } else {
-      root.append(el('p', 'sub', 'Type the missing word or words' + (it.hint ? ' (' + it.hint + ')' : '') + '.'));
+      root.append(el('p', 'sub', 'Fill in the gap. It does not have to be just one word.' + (it.hint ? ' Hint: ' + it.hint + '.' : '')));
       var f = el('form', 'lvgap'), inp = el('input'), go = el('button', 'btn go', 'Check'); go.type = 'submit';
       inp.type = 'text'; inp.autocomplete = 'off'; inp.autocapitalize = 'off'; inp.spellcheck = false; inp.setAttribute('aria-label', 'Your answer'); inp.maxLength = 40;
       f.onsubmit = function (e) { e.preventDefault(); answer(isRight(it, inp.value)); };
@@ -106,9 +106,9 @@
     root.append(el('p', '', beginner ? 'Start with the easiest exercises and build up. Everyone starts here.' : NOTE[lvl]));
     root.append(el('p', 'sub', 'Answered ' + st.asked + ' questions. A short test can be off by one level, so if the exercises feel too easy or too hard, just change the level filter.'));
     var a = el('a', 'btn go', 'Show me ' + lvl + ' exercises'); a.href = 'index.html?level=' + lvl + '#browse';
-    var r = el('button', 'btn ghost', 'Take the test again'); r.type = 'button'; r.style.marginLeft = '8px';
+    var r = el('button', 'btn ghost', 'Take the test again'); r.type = 'button';
     r.onclick = function () { st = start(); order = {}; root.classList.remove('lvres'); ask(); };
-    var p = el('p'); p.append(a, r); root.append(p);
+    var p = el('div', 'lvbtns'); p.append(a, r); root.append(p);
   }
   ask();
 })();
