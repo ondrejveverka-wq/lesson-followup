@@ -174,7 +174,7 @@ Good to know:
 - [At the pharmacy](https://lessonfollowup.com/practice/e/listen-pharmacy-a1.html): Listening, Listening: everyday situations. Mark has a headache. He goes to the pharmacy and asks for help.
 - [Soup for her parents](https://lessonfollowup.com/practice/e/story-soup-for-her-parents-a1.html): Reading, Short stories. Tomáš wants to cook dinner for his girlfriend’s parents. But he can only cook one thing.
 - [Lunch at a restaurant](https://lessonfollowup.com/practice/e/listen-restaurant-a1.html): Listening, Listening: everyday situations. Sara has lunch with her friend. She orders food and drinks.
-- [At the doctor’s: I do not feel well](https://lessonfollowup.com/practice/e/hospital-dialogue-a1.html): Conversation, At the doctor and in hospital. Anna goes to the doctor because she has a sore throat.
+- [At the doctor’s: I do not feel well](https://lessonfollowup.com/practice/e/hospital-dialogue-a1.html): Conversation, At the doctor and in hospital. Anna goes to the doctor because she has a sore throat. A is the doctor, B is Anna.
 
 ## Exercises A2 (elementary)
 - [At the café](https://lessonfollowup.com/practice/e/at-the-cafe.html): Gap fill. Type the missing word.
@@ -399,9 +399,9 @@ Good to know:
 - [Food and restaurants: fill the gap](https://lessonfollowup.com/practice/e/food-gap.html): Gap fill, Food and restaurants. Write one word.
 - [Housing: multiple choice](https://lessonfollowup.com/practice/e/housing-quiz.html): Multiple choice, Housing. Choose the best word about homes and renting.
 - [Shopping: multiple choice](https://lessonfollowup.com/practice/e/shopping-quiz.html): Multiple choice, Shopping. Choose the best word for shopping.
-- [At the hospital: I hurt my leg](https://lessonfollowup.com/practice/e/hospital-dialogue-a2.html): Conversation, At the doctor and in hospital. Peter fell down the stairs. He goes to the hospital reception.
+- [At the hospital: I hurt my leg](https://lessonfollowup.com/practice/e/hospital-dialogue-a2.html): Conversation, At the doctor and in hospital. Peter fell down the stairs. He goes to the hospital reception. A is the receptionist, B is Peter.
 - [The doctor and the hospital: multiple choice](https://lessonfollowup.com/practice/e/hospital-quiz-a2.html): Multiple choice, At the doctor and in hospital. Choose the best word.
-- [A business phone call](https://lessonfollowup.com/practice/e/business-phone-dialogue.html): Conversation, Business English: the phone. Jana calls a company to speak to Mr Brown. He is not there.
+- [A business phone call](https://lessonfollowup.com/practice/e/business-phone-dialogue.html): Conversation, Business English: the phone. Jana calls a company to speak to Mr Brown. He is not there. A is the receptionist, B is Jana.
 
 ## Exercises B1 (intermediate)
 - [Phrasal verbs](https://lessonfollowup.com/practice/e/phrasal-verbs.html): Matching. Match each phrasal verb with its meaning.
@@ -589,7 +589,7 @@ Good to know:
 - [Shopping: fill the gap](https://lessonfollowup.com/practice/e/shopping-gap.html): Gap fill, Shopping. Write one word.
 - [Family and relationships: multiple choice](https://lessonfollowup.com/practice/e/family-quiz.html): Multiple choice, Family and relationships. Choose the best word about family, friends and relationships.
 - [Family and relationships: fill the gap](https://lessonfollowup.com/practice/e/family-gap.html): Gap fill, Family and relationships. Write one word.
-- [Describing your symptoms](https://lessonfollowup.com/practice/e/hospital-dialogue-b1.html): Conversation, At the doctor and in hospital. Mr Kovář has had bad headaches for two weeks. He sees the doctor.
+- [Describing your symptoms](https://lessonfollowup.com/practice/e/hospital-dialogue-b1.html): Conversation, At the doctor and in hospital. Mr Kovář has had bad headaches for two weeks. He sees the doctor. A is the doctor, B is Mr Kovář.
 - [The doctor and the hospital: fill the gap](https://lessonfollowup.com/practice/e/hospital-gap-b1.html): Gap fill, At the doctor and in hospital. Write one word.
 - [Say what is wrong](https://lessonfollowup.com/practice/e/hospital-speak-b1.html): Speaking, At the doctor and in hospital. You are at the doctor or at the hospital. Say it clearly and politely.
 - [Meetings: multiple choice](https://lessonfollowup.com/practice/e/business-meetings-quiz.html): Multiple choice, Business English: meetings. Choose the best phrase for a business meeting.
@@ -727,7 +727,7 @@ Good to know:
 - [What happened when Iceland tried a shorter week](https://lessonfollowup.com/practice/e/listen-four-day-week-b2.html): Listening, Listening: true stories. Between 2015 and 2019, thousands of Icelandic workers got shorter hours for the same pay. A podcast host explains what happened.
 - [The best man’s speech](https://lessonfollowup.com/practice/e/story-the-speech-b2.html): Reading, Short stories. Daniel has to give a speech at his brother’s wedding. He and his brother have not spoken for six years.
 - [What my sister taught me](https://lessonfollowup.com/practice/e/listen-brothers-b2.html): Listening, Listening: everyday situations. A woman talks about growing up with an older sister, and how their relationship changed.
-- [Negotiating a price](https://lessonfollowup.com/practice/e/business-negotiation-dialogue.html): Conversation, Business English: negotiation. A buyer and a supplier discuss a price for 500 chairs.
+- [Negotiating a price](https://lessonfollowup.com/practice/e/business-negotiation-dialogue.html): Conversation, Business English: negotiation. A buyer and a supplier discuss a price for 500 chairs. A is the buyer, B is the supplier.
 
 ## Exercises C1 (advanced)
 - [C1 linking phrases](https://lessonfollowup.com/practice/e/c1-link-quiz.html): Multiple choice, C1 Speaking: Linking & Interaction. Choose the most natural C1 phrase.
