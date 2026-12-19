@@ -388,3 +388,4 @@ body[data-sec="practice"] a.newban .nb-go{color:#2A1A14!important}
 html.ecb-night .tag-review{color:#F5C842!important}
 .rvgrade[hidden],.rvcard[hidden]{display:none}
 .stampcard .progcard{border-top:1px solid var(--nv-line,#E2D6BC);padding-top:12px;margin-top:2px}
+.lvgap{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.lvgap input{flex:1 1 200px;font:600 18px 'DM Sans',Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--nv-line,#E2D6BC);background:var(--nv-800,#fff);color:inherit}
