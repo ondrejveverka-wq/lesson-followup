@@ -9,7 +9,7 @@ const ADD = {
     before: 'Can you cook? What is the one dish you always make?',
     minutes: 3,
     names: ['Tomáš', 'Lucie', 'Brno'],
-    icon: 'tw/1f372.svg', icons: ['tw/1f372.svg', 'tw/1f9c5.svg', 'tw/1f956.svg', 'tw/1f37d.svg'],
+    icon: 'tw/1f372.svg', icons: ['tw/1f372.svg', 'tw/1f9c5.svg', 'tw/1f35e.svg', 'tw/1f37d.svg'],
     pages: [
       [
         'My name is Tomáš. My girlfriend is Lucie. On Saturday, her mother and father come to my flat for dinner.',
@@ -85,7 +85,7 @@ const ADD = {
     before: 'How did you find your home? Was it easy? What is more important for you: the price or the place?',
     minutes: 4,
     names: ['Petra', 'Prague', 'Mr Horák', 'Vinohrady'],
-    icon: 'tw/1f3e0.svg', icons: ['tw/1f3e0.svg', 'tw/1f511.svg', 'tw/1f4e6.svg', 'tw/1f3b6.svg'],
+    icon: 'tw/1f3e0.svg', icons: ['tw/1f3e0.svg', 'tw/1f511.svg', 'tw/1f4e6.svg', 'tw/1f3b9.svg'],
     pages: [
       [
         'Petra needed a flat. She worked in Prague, but she lived with her parents in a small town and she travelled for two hours every day.',
@@ -162,7 +162,7 @@ const ADD = {
     before: 'Have you ever had a quarrel with someone in your family? How did it end, or did it?',
     minutes: 5,
     names: ['Daniel', 'Martin', 'Klára', 'Olomouc'],
-    icon: 'tw/1f942.svg', icons: ['tw/1f942.svg', 'tw/1f470.svg', 'tw/1f4dd.svg', 'tw/1f91d.svg'],
+    icon: 'tw/1f48d.svg', icons: ['tw/1f37e.svg', 'tw/1f48d.svg', 'tw/1f4dd.svg', 'tw/1f91d.svg'],
     pages: [
       [
         'Daniel read the invitation three times. “Martin and Klára are getting married on 14 June in Olomouc. We would be honoured if you could be there.” At the bottom, in Martin’s handwriting, there was a second line: “Please be my [best man].”',
