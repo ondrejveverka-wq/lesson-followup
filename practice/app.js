@@ -1593,6 +1593,7 @@ function startPlayer() {
     progress: (n, total) => (fill.style.width = (total ? (n / total) * 100 : 0) + '%'),
     finish: (msg, great, sc) => {
       if (great) confetti();
+      if (window.lfProgress) window.lfProgress.done(slug, sc);
       if (window.lfUse) window.lfUse('ex-' + slug, 'done');
       if (window.lfStat) window.lfStat('done/' + slug, 'Finished: ' + ex.title); /* private stats: who finished, not just opened (assets/stats.js) */
       const secs = Math.round((Date.now() - started) / 1000);
@@ -1822,6 +1823,7 @@ function startPlayer() {
     },
   };
   const started = Date.now();
+  if (window.lfProgress) window.lfProgress.opened(slug);
   const vb = vocabBox(ex);
   if (vb) root.insertBefore(vb, bar);
   if (!bph && !(ex.items || []).some((i) => i.img)) {
