@@ -402,3 +402,4 @@ html.ecb-night .tag-review{color:#F5C842!important}
 .progrow .pg-cup{flex:1 1 0;min-width:0;width:auto;max-width:56px}
 .progrow .pg-cup svg{width:100%;max-width:44px;height:auto}
 .lvgap{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.lvgap input{flex:1 1 200px;font:600 18px 'DM Sans',Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--nv-line,#E2D6BC);background:var(--nv-800,#fff);color:inherit}
+.lvbtns{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 0}.lvbtns .btn{margin:0!important;text-decoration:none!important}
