@@ -10,7 +10,7 @@ Good to know:
 
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
-- [All 666 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 695 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Digital lessons
@@ -172,6 +172,9 @@ Good to know:
 - [Clothes in photos](https://lessonfollowup.com/practice/e/photo-clothes.html): Flip cards, Clothes. Look at the photo, say the word, then flip the card.
 - [The cat at my door](https://lessonfollowup.com/practice/e/story-the-cat-at-my-door-a1.html): Reading, Short stories. Every morning a grey cat waits at Jana’s door. She gives it milk. Then she meets the cat’s real family.
 - [At the pharmacy](https://lessonfollowup.com/practice/e/listen-pharmacy-a1.html): Listening, Listening: everyday situations. Mark has a headache. He goes to the pharmacy and asks for help.
+- [Soup for her parents](https://lessonfollowup.com/practice/e/story-soup-for-her-parents-a1.html): Reading, Short stories. Tomáš wants to cook dinner for his girlfriend’s parents. But he can only cook one thing.
+- [Lunch at a restaurant](https://lessonfollowup.com/practice/e/listen-restaurant-a1.html): Listening, Listening: everyday situations. Sara has lunch with her friend. She orders food and drinks.
+- [At the doctor’s: I do not feel well](https://lessonfollowup.com/practice/e/hospital-dialogue-a1.html): Conversation, At the doctor and in hospital. Anna goes to the doctor because she has a sore throat.
 
 ## Exercises A2 (elementary)
 - [At the café](https://lessonfollowup.com/practice/e/at-the-cafe.html): Gap fill. Type the missing word.
@@ -340,7 +343,7 @@ Good to know:
 - [make or do: in sentences](https://lessonfollowup.com/practice/e/make-do-gap.html): Gap fill, make or do?. Write the right form of make or do.
 - [Where do you go?](https://lessonfollowup.com/practice/e/town-match.html): Matching, In town: places and directions. Match what you need with the place.
 - [Giving directions](https://lessonfollowup.com/practice/e/directions-gap.html): Gap fill, In town: places and directions. go straight on, turn left, opposite, next to…
-- [At the table: what do you say?](https://lessonfollowup.com/practice/e/food-quiz.html): Multiple choice, Food and drink. Ordering, asking, offering.
+- [Food and restaurants: multiple choice](https://lessonfollowup.com/practice/e/food-quiz.html): Multiple choice, Food and restaurants. Choose the best word for eating out and cooking.
 - [Hair, body or face?](https://lessonfollowup.com/practice/e/appearance-sort.html): Sorting, Describing people: appearance. curly, slim, freckles, bald…
 - [I wasn't or I didn't?](https://lessonfollowup.com/practice/e/be-do-past-quiz-a2.html): Multiple choice, be or do? I’m not / I don’t. In the past: was / were + a place or an adjective. did / didn’t + a verb.
 - [Step 1 · Choose: was or were?](https://lessonfollowup.com/practice/e/steps-waswere-1.html): Choose the right form, Step by step: was / were. I was tired. Were you at home?
@@ -391,6 +394,14 @@ Good to know:
 - [The fish in the bath](https://lessonfollowup.com/practice/e/story-fish-in-the-bath-a2.html): Reading, Short stories. Four days before Christmas, Dad comes home with a live fish in a plastic bag. Somebody has to kill it.
 - [The coat from the market](https://lessonfollowup.com/practice/e/story-the-coat-from-the-market-a2.html): Reading, Short stories. Lucie buys a second-hand coat for 300 crowns. In the pocket there is a note with a phone number.
 - [There is a problem with my room](https://lessonfollowup.com/practice/e/listen-hotel-a2.html): Listening, Listening: everyday situations. Eva arrives at a hotel late at night. Her room has a problem, and she has to ask for help.
+- [Flat number seven](https://lessonfollowup.com/practice/e/story-flat-seven-a2.html): Reading, Short stories. Petra finds a cheap flat in the centre of Prague. It is almost too good. Why is it so cheap?
+- [The wrong size](https://lessonfollowup.com/practice/e/listen-shopping-a2.html): Listening, Listening: everyday situations. Ben buys a jacket as a present. It does not fit. He goes back to the shop.
+- [Food and restaurants: fill the gap](https://lessonfollowup.com/practice/e/food-gap.html): Gap fill, Food and restaurants. Write one word.
+- [Housing: multiple choice](https://lessonfollowup.com/practice/e/housing-quiz.html): Multiple choice, Housing. Choose the best word about homes and renting.
+- [Shopping: multiple choice](https://lessonfollowup.com/practice/e/shopping-quiz.html): Multiple choice, Shopping. Choose the best word for shopping.
+- [At the hospital: I hurt my leg](https://lessonfollowup.com/practice/e/hospital-dialogue-a2.html): Conversation, At the doctor and in hospital. Peter fell down the stairs. He goes to the hospital reception.
+- [The doctor and the hospital: multiple choice](https://lessonfollowup.com/practice/e/hospital-quiz-a2.html): Multiple choice, At the doctor and in hospital. Choose the best word.
+- [A business phone call](https://lessonfollowup.com/practice/e/business-phone-dialogue.html): Conversation, Business English: the phone. Jana calls a company to speak to Mr Brown. He is not there.
 
 ## Exercises B1 (intermediate)
 - [Phrasal verbs](https://lessonfollowup.com/practice/e/phrasal-verbs.html): Matching. Match each phrasal verb with its meaning.
@@ -573,6 +584,21 @@ Good to know:
 - [Sixteen minutes](https://lessonfollowup.com/practice/e/story-sixteen-minutes-b1.html): Reading, Short stories. Lukáš answers phones in Brno for an English energy company, and every call is timed. Then an old man from Sunderland starts calling every Tuesday.
 - [Stuck in the lift](https://lessonfollowup.com/practice/e/story-stuck-in-the-lift-b1.html): Reading, Short stories. Martin is late for the most important interview of his life. Then the lift stops between two floors, and he is not alone.
 - [The shortest war in history](https://lessonfollowup.com/practice/e/listen-shortest-war-b1.html): Listening, Listening: true stories. In 1896 a war between Britain and Zanzibar ended before most people finished their morning tea.
+- [Looking for a flat](https://lessonfollowup.com/practice/e/listen-viewing-b1.html): Listening, Listening: everyday situations. Hana is looking for a flat to rent. She tells us about three flats she saw this week.
+- [Housing: fill the gap](https://lessonfollowup.com/practice/e/housing-gap.html): Gap fill, Housing. Write one word.
+- [Shopping: fill the gap](https://lessonfollowup.com/practice/e/shopping-gap.html): Gap fill, Shopping. Write one word.
+- [Family and relationships: multiple choice](https://lessonfollowup.com/practice/e/family-quiz.html): Multiple choice, Family and relationships. Choose the best word about family, friends and relationships.
+- [Family and relationships: fill the gap](https://lessonfollowup.com/practice/e/family-gap.html): Gap fill, Family and relationships. Write one word.
+- [Describing your symptoms](https://lessonfollowup.com/practice/e/hospital-dialogue-b1.html): Conversation, At the doctor and in hospital. Mr Kovář has had bad headaches for two weeks. He sees the doctor.
+- [The doctor and the hospital: fill the gap](https://lessonfollowup.com/practice/e/hospital-gap-b1.html): Gap fill, At the doctor and in hospital. Write one word.
+- [Say what is wrong](https://lessonfollowup.com/practice/e/hospital-speak-b1.html): Speaking, At the doctor and in hospital. You are at the doctor or at the hospital. Say it clearly and politely.
+- [Meetings: multiple choice](https://lessonfollowup.com/practice/e/business-meetings-quiz.html): Multiple choice, Business English: meetings. Choose the best phrase for a business meeting.
+- [Meetings: fill the gap](https://lessonfollowup.com/practice/e/business-meetings-gap.html): Gap fill, Business English: meetings. Write one word.
+- [Business emails: multiple choice](https://lessonfollowup.com/practice/e/business-email-quiz.html): Multiple choice, Business English: emails. Choose the best phrase for a professional email.
+- [Business emails: fill the gap](https://lessonfollowup.com/practice/e/business-email-gap.html): Gap fill, Business English: emails. Write one word.
+- [Phone phrases: multiple choice](https://lessonfollowup.com/practice/e/business-phone-quiz.html): Multiple choice, Business English: the phone. Choose the best phrase.
+- [Presentations: multiple choice](https://lessonfollowup.com/practice/e/business-presentation-quiz.html): Multiple choice, Business English: presentations. Choose the best phrase for the beginning, the middle and the end.
+- [Business situations: what do you say?](https://lessonfollowup.com/practice/e/business-smalltalk-speak.html): Speaking, Business English: everyday situations. Typical moments at work. Say it, then check a possible answer.
 
 ## Exercises B2 (upper-intermediate)
 - [Everyday idioms](https://lessonfollowup.com/practice/e/everyday-idioms.html): Matching. Match the idiom with what it means.
@@ -699,6 +725,9 @@ Good to know:
 - [Talk about it: America then and now](https://lessonfollowup.com/practice/e/usa-speak.html): Speaking, The Overlooked Story of America. Questions from the lesson. Use used to for what has changed and was / were + -ing for one moment.
 - [Five stars](https://lessonfollowup.com/practice/e/story-five-stars-b2.html): Reading, Short stories. A small restaurant in Plzeň gets a flood of perfect reviews from people who never ate there. The owner has no idea who is doing it, or why.
 - [What happened when Iceland tried a shorter week](https://lessonfollowup.com/practice/e/listen-four-day-week-b2.html): Listening, Listening: true stories. Between 2015 and 2019, thousands of Icelandic workers got shorter hours for the same pay. A podcast host explains what happened.
+- [The best man’s speech](https://lessonfollowup.com/practice/e/story-the-speech-b2.html): Reading, Short stories. Daniel has to give a speech at his brother’s wedding. He and his brother have not spoken for six years.
+- [What my sister taught me](https://lessonfollowup.com/practice/e/listen-brothers-b2.html): Listening, Listening: everyday situations. A woman talks about growing up with an older sister, and how their relationship changed.
+- [Negotiating a price](https://lessonfollowup.com/practice/e/business-negotiation-dialogue.html): Conversation, Business English: negotiation. A buyer and a supplier discuss a price for 500 chairs.
 
 ## Exercises C1 (advanced)
 - [C1 linking phrases](https://lessonfollowup.com/practice/e/c1-link-quiz.html): Multiple choice, C1 Speaking: Linking & Interaction. Choose the most natural C1 phrase.
