@@ -388,3 +388,5 @@ body[data-sec="practice"] a.newban .nb-go{color:#2A1A14!important}
 html.ecb-night .tag-review{color:#F5C842!important}
 .rvgrade[hidden],.rvcard[hidden]{display:none}
 .stampcard .progcard{border-top:1px solid var(--nv-line,#E2D6BC);padding-top:12px;margin-top:2px}
+.pg-left{margin:6px 0 -4px;font-size:15px;opacity:.8}
+.pg-btns a.pg-go{background:#F5C842!important;color:#0E1A33!important}

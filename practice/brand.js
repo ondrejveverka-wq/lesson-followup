@@ -201,7 +201,7 @@
       row.append(cup);
     }
     c.append(row);
-    if (l) { var r2 = mk('div', 'pg-btns'), a = mk('a', 'pg-go', 'Continue: ' + ex[l.s].title); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; r2.append(a); c.append(r2); }
+    if (l) { c.append(mk('p', 'pg-left', "You didn't finish this exercise:")); var r2 = mk('div', 'pg-btns'), a = mk('a', 'pg-go', ex[l.s].title + ' ›'); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; a.title = 'Open it again and finish it'; r2.append(a); c.append(r2); }
     return c;
   }
   /* the three helper pills in the pill row under the hero buttons */
