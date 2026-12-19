@@ -390,3 +390,14 @@ html.ecb-night .tag-review{color:#F5C842!important}
 .stampcard .progcard{border-top:1px solid var(--nv-line,#E2D6BC);padding-top:12px;margin-top:2px}
 .pg-left{margin:6px 0 -4px;font-size:15px;opacity:.8}
 .pg-btns a.pg-go{background:#F5C842!important;color:#0E1A33!important}
+
+/* separate cards: coffee card, streak, not finished (19 Dec, he found one combined card confusing) */
+.progrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px;margin:14px 0 26px;max-width:900px}
+.progrow .progcard{margin:0;background:var(--nv-800,#fff);border:1px solid var(--nv-line,#E2D6BC);border-radius:20px;padding:18px 20px;color:var(--cream,#0E1A33);gap:6px}
+.pg-h{font:700 19px Gelasio,Georgia,serif;margin:0}.pg-big{margin:2px 0 0;font:700 24px 'DM Sans',Inter,sans-serif}.pg-title{font-size:20px;line-height:1.3}.pg-sub{margin:0 0 6px;font-size:15px;opacity:.8}
+.progrow a.pg-go{align-self:flex-start;display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;margin-top:6px}
+.progrow{max-width:none}
+.progrow a.pg-go{background:#F5C842!important;color:#0E1A33!important}
+.progrow .pg-cups{flex-wrap:nowrap;gap:4px}
+.progrow .pg-cup{flex:1 1 0;min-width:0;width:auto;max-width:56px}
+.progrow .pg-cup svg{width:100%;max-width:44px;height:auto}

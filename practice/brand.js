@@ -188,10 +188,12 @@
     var ex = window.EXERCISES || {}, s = streakNow();
     var l = jget('lf-last', null); if (l && !ex[l.s]) l = null;
     var done = daysDone(), todayDone = done.indexOf(dkey(Date.now())) > -1;
+    var wrap = mk('div', 'progrow');
+    /* card 1: streak */
     var c = mk('div', 'progcard');
-    var msg = !s ? 'Finish one exercise today to start your streak. You get one coffee for every day you practise.'
-      : (s >= 3 ? '🔥 ' : '') + s + (s === 1 ? ' day' : ' days') + ' in a row. ' + (todayDone ? 'One coffee for every day you practise.' : 'Do one exercise today to keep it going.');
-    c.append(mk('p', 'pg-streak', msg));
+    c.append(mk('h3', 'pg-h', 'Your streak'));
+    c.append(mk('p', 'pg-big', s ? s + (s === 1 ? ' day' : ' days') + ' in a row' + (s >= 3 ? ' 🔥' : '') : 'Not started yet'));
+    c.append(mk('p', 'pg-sub', !s ? 'Finish one exercise today to start. You get a coffee for every day you practise.' : todayDone ? 'Nice, today is done. Come back tomorrow.' : 'Do one exercise today to keep it going.'));
     var row = mk('div', 'pg-cups'), names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
     for (var i = 6; i >= 0; i--) {
       var t = Date.now() - i * 864e5, k = dkey(t), on = done.indexOf(k) > -1;
@@ -200,9 +202,15 @@
       cup.setAttribute('aria-label', names[new Date(t).getDay()] + (on ? ': practised' : ': not yet'));
       row.append(cup);
     }
-    c.append(row);
-    if (l) { c.append(mk('p', 'pg-left', "You didn't finish this exercise:")); var r2 = mk('div', 'pg-btns'), a = mk('a', 'pg-go', ex[l.s].title + ' ›'); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; a.title = 'Open it again and finish it'; r2.append(a); c.append(r2); }
-    return c;
+    c.append(row); wrap.append(c);
+    /* card 2: the exercise I opened and did not finish */
+    if (l) {
+      var u = mk('div', 'progcard'); u.append(mk('h3', 'pg-h', 'Not finished'));
+      u.append(mk('p', 'pg-sub', 'You started this exercise but did not finish it:'));
+      u.append(mk('p', 'pg-big pg-title', ex[l.s].title));
+      var a = mk('a', 'pg-go', 'Finish it ›'); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; u.append(a); wrap.append(u);
+    }
+    return wrap;
   }
   /* the three helper pills in the pill row under the hero buttons */
   function helperPills() {
@@ -223,7 +231,7 @@
   window.lfIndex = function () {
     var cardSlot = document.getElementById('stampslot');
     helperPills();
-    if (cardSlot) { var cd = card(stamps(), false); cardSlot.append(cd); var pb = progressBox(); if (pb) cd.append(pb); }
+    if (cardSlot) { var cd = card(stamps(), false); cardSlot.append(cd); var pb = progressBox(); if (pb) cardSlot.append(pb); }
     var ids = Object.keys(window.EXERCISES || {}).filter(function (k) { return !/^ai-/.test(k); });
     var sur = document.getElementById('surprise');
     if (sur) sur.onclick = function (e) { e.preventDefault(); location.href = 'e/' + encodeURIComponent(ids[(Math.random() * ids.length) | 0]) + '.html'; };
