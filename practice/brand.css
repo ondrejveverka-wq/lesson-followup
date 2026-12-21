@@ -403,3 +403,10 @@ html.ecb-night .tag-review{color:#F5C842!important}
 .progrow .pg-cup svg{width:100%;max-width:44px;height:auto}
 .lvgap{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.lvgap input{flex:1 1 200px;font:600 18px 'DM Sans',Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--nv-line,#E2D6BC);background:var(--nv-800,#fff);color:inherit}
 .lvbtns{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 0}.lvbtns .btn{margin:0!important;text-decoration:none!important}
+
+.lvmodes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:10px 0 18px}
+.lvmode{border:1.5px solid var(--nv-line,#E2D6BC);border-radius:16px;padding:16px;background:var(--nv-800,#fff);display:flex;flex-direction:column;gap:8px}
+.lvmode h3{margin:0;font-size:24px}.lvmode p{margin:0;flex:1}
+.lvparts{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.lvpart{border:1.5px solid var(--nv-line,#E2D6BC);border-radius:12px;padding:8px 14px;display:flex;flex-direction:column;min-width:96px}
+.lvpart b{font:700 20px 'DM Sans',Inter,sans-serif}.lvpart span{font-size:13px;opacity:.75}
