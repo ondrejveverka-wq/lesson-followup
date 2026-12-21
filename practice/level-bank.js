@@ -1274,7 +1274,7 @@ window.lfLevelBank = {
   },
   "C1": {
    "title": "urban gardens",
-   "text": "Urban gardening has moved from a hobby to a serious part of city planning. Critics argue that the amount of food it produces is negligible, but supporters point to benefits that are harder to measure: stronger neighbourhood bonds, cooler streets in summer, and a better understanding among children of where food comes from. What began as a grassroots movement is now attracting public funding, though some activists fear this could limit its independence.",
+   "text": "Urban gardening has moved from a hobby to a serious part of city planning. Critics argue that the amount of food it produces is negligible, but supporters point to benefits that are harder to measure. These include stronger neighbourhood bonds, cooler streets in summer, and a better understanding among children of where food comes from. What began as a grassroots movement is now attracting public funding, though some activists fear this could limit its independence.",
    "q": [
     {
      "q": "What do supporters say is the main benefit?",
