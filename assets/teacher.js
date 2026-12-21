@@ -77,6 +77,8 @@ window.LF_TEACHER = window.LF_TEACHER || {
     '.lfsh .qr{width:min(260px,70vw);align-self:center;background:#fff;padding:8px;border-radius:12px}.lfsh .qr svg{width:100%;height:auto;display:block}' +
     '.lfsh .err{color:#B3261E;min-height:1.2em}' +
     'html.ecb-night .lfsh-box{background:#16223F;color:#F2E6CA}html.ecb-night .lfsh .sm{color:#cfd6e6}html.ecb-night .lfsh .gh{color:#F2E6CA;border-color:#F2E6CA}' +
+    '.lfsh .pk{display:flex;flex-direction:column;gap:6px;max-height:44vh;overflow:auto;margin:0;padding:0;list-style:none}.lfsh .pk button{width:100%;justify-content:flex-start;background:#fff;color:#0E1A33;border:1.5px solid #c9c2b0;font-weight:600}.lfsh .pk button:hover,.lfsh .pk button:focus-visible{border-color:#0E1A33;background:#FFF3C4}' +
+    '.lfsh select{font:inherit;padding:10px 12px;border:1.5px solid #c9c2b0;border-radius:10px;background:#fff;color:#0E1A33;max-width:100%}' +
     '@media print{.lfsh{display:none!important}}';
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -84,6 +86,60 @@ window.LF_TEACHER = window.LF_TEACHER || {
     var done = function () { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = t; }, 1500); };
     if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {}); else done();
   }
+
+  /* ---------- student side: "Who are you?" (class links) and the automatic result ---------- */
+  /* a class link (?h=) gives the class list; the student taps their name once and this browser remembers it for that class.
+     No account, no cookie: the choice sits in localStorage. Resolves to {sid, name, group} or null (no list: the student types a name on Send). */
+  function picker(info) {
+    return new Promise(function (resolve) {
+      if (!document.getElementById('lfsh-css')) { var st = el('style'); st.id = 'lfsh-css'; st.textContent = css; document.head.append(st); }
+      var ov = el('div', 'lfsh'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Who are you?');
+      var box = el('div', 'lfsh-box'); ov.append(box);
+      box.append(el('h2', '', 'Who are you?'), el('p', 'sm', esc((info.group && info.group.name) || '') + (info.teacher ? ' · homework from ' + esc(info.teacher) : '') + '. Tap your name.'));
+      var q = el('input'); q.type = 'text'; q.placeholder = 'Search your name'; q.setAttribute('aria-label', 'Search your name'); q.autocomplete = 'off'; q.maxLength = 60;
+      var ul = el('ul', 'pk'); var free = el('div');
+      box.append(q, ul, free);
+      function norm(x) { try { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { return x.toLowerCase(); } }
+      function done(w) { ov.remove(); resolve(w); }
+      function draw() {
+        var t = norm(q.value.trim()); ul.innerHTML = '';
+        var hits = info.students.filter(function (s) { return !t || norm(s.name).indexOf(t) >= 0; });
+        hits.forEach(function (s) {
+          var li = el('li'), b = el('button', '', esc(s.name)); b.type = 'button';
+          b.onclick = function () { done({ sid: s.id, name: s.name, group: info.group }); };
+          li.append(b); ul.append(li);
+        });
+        free.innerHTML = '';
+        if (!hits.length) free.append(el('p', 'sm', 'No name like that on the list.'));
+        var nb = el('button', 'gh', 'My name is not on the list'); nb.type = 'button';
+        nb.onclick = function () {
+          free.innerHTML = ''; var ti = el('input'); ti.type = 'text'; ti.placeholder = 'Type your name'; ti.maxLength = 60; ti.value = q.value.trim();
+          var ok = el('button', 'go', 'Continue'); ok.type = 'button';
+          ok.onclick = function () { var n = ti.value.trim(); if (!n) { ti.focus(); return; } done({ sid: null, name: n, group: info.group }); };
+          ti.onkeydown = function (e) { if (e.key === 'Enter') ok.click(); };
+          var r = el('div', 'row'); r.append(ok); free.append(ti, r); ti.focus();
+        };
+        free.append(nb);
+      }
+      q.oninput = draw; draw();
+      document.body.append(ov); q.focus();
+    });
+  }
+  var whoCache = {};
+  T.who = function (code, forget) {
+    if (!forget && whoCache[code]) return whoCache[code];
+    return (whoCache[code] = T.shareInfo(code).then(function (j) {
+      if (!j.active || !j.group || !j.students || !j.students.length) return null;
+      var key = 'lf-who-' + j.group.id, saved = null;
+      try { saved = forget ? null : JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) {}
+      if (saved && j.students.some(function (s) { return s.id === saved.sid; })) return { sid: saved.sid, name: saved.name, group: j.group };
+      return picker(j).then(function (w) { try { if (w.sid) localStorage.setItem(key, JSON.stringify({ sid: w.sid, name: w.name })); if (w.name) localStorage.setItem('lf-name', w.name); } catch (e) {} return w; });
+    }).catch(function () { return null; }));
+  };
+  /* "Not you?": forget the remembered name for that class and ask again */
+  T.notMe = function (code) { return T.shareInfo(code).then(function (j) { try { if (j.group) localStorage.removeItem('lf-who-' + j.group.id); } catch (e) {} return T.who(code, true); }); };
+  /* the finished exercise goes to the dashboard by itself (only for a student who picked a name; no e-mail) */
+  T.report = function (o) { return api('/report', { method: 'POST', auth: false, body: o }); };
 
   /* o = {kind, title, url (without ?h=), label?} */
   T.shareDialog = function (o) {
@@ -111,7 +167,11 @@ window.LF_TEACHER = window.LF_TEACHER || {
     document.body.append(ov);
     var ck = 'lf-hwc:' + o.url, cached = null;
     try { cached = JSON.parse(sessionStorage.getItem(ck) || 'null'); } catch (e) {}
-    var made = cached ? Promise.resolve({ share: cached }) : T.createShare({ kind: o.kind || 'exercise', title: o.title, url: o.url, label: '' });
+    var lastG = ''; try { lastG = localStorage.getItem('lf-last-group') || ''; } catch (e) {}
+    var made = cached ? Promise.resolve({ share: cached }) : api('/groups').catch(function () { return { groups: [] }; }).then(function (g) {
+      var okG = g.groups.some(function (x) { return x.id === lastG; });
+      return T.createShare({ kind: o.kind || 'exercise', title: o.title, url: o.url, label: '', group: okG ? lastG : undefined });
+    });
     made.then(function (j) {
       try { sessionStorage.setItem(ck, JSON.stringify({ code: j.share.code, label: j.share.label || '' })); } catch (e) {}
       var u = new URL(o.url); u.searchParams.set('h', j.share.code);
@@ -123,6 +183,23 @@ window.LF_TEACHER = window.LF_TEACHER || {
       if (navigator.share) { var sh = el('button', 'gh', 'Share…'); sh.type = 'button'; sh.onclick = function () { navigator.share({ title: o.title, url: link }).catch(function () {}); }; r2.append(sh); }
       r2.append(x);
       box.append(li, r2);
+      api('/groups').then(function (g) {
+        if (!g.groups.length) return;
+        var sel = el('select'); sel.setAttribute('aria-label', 'Class for this homework');
+        sel.append(new Option('No class (students type their name)', ''));
+        g.groups.forEach(function (x) { sel.append(new Option(x.name + ' (' + x.n + ')', x.id)); });
+        sel.value = j.share.group || (g.groups.some(function (x) { return x.id === lastG; }) && !cached ? lastG : '');
+        var note = el('p', 'sm', '');
+        sel.onchange = function () {
+          note.textContent = 'Saving…';
+          api('/shares/' + j.share.code, { method: 'POST', body: { group: sel.value || null } }).then(function () {
+            try { if (sel.value) localStorage.setItem('lf-last-group', sel.value); else localStorage.removeItem('lf-last-group'); } catch (e) {}
+            note.textContent = sel.value ? 'Students open the link and pick their name from this class.' : 'Students type their name.';
+          }).catch(function (e) { note.textContent = e.message || 'Could not save.'; });
+        };
+        var wrap = el('div'); wrap.append(el('p', 'sm', 'Class for this homework:'), sel, note);
+        li.before(wrap);
+      }).catch(function () {});
       if (typeof qrcode === 'function') { var q = qrcode(0, 'M'); q.addData(link); q.make(); box.append(el('div', 'qr', q.createSvgTag({ cellSize: 6, margin: 2, scalable: true }))); }
       box.append(el('p', 'sm', 'Send the link or show the QR code. When a student finishes and presses Send, the result comes to your e-mail. See your links and switch them off on <a href="' + T.pageUrl + '">your teacher page</a>.'));
       cp.focus();

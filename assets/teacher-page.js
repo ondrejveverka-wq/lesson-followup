@@ -52,7 +52,9 @@
     T.api('/me').then(function (j) {
       T.saveSession({ token: s.token, teacher: j.teacher, admin: j.admin });
       $('news2').checked = !!j.teacher.news;
-      if (j.admin) { $('tabs').hidden = false; loadStats(); }
+      $('tabs').hidden = false;
+      if (j.admin) { $('tab-a').hidden = false; loadStats(); }
+      document.dispatchEvent(new CustomEvent('lf-teacher-in', { detail: { mode: j.teacher.mode || null, admin: !!j.admin } }));
     }).catch(function (e) { if (e.status === 401) showOut(); });
     loadShares();
   }
@@ -93,10 +95,11 @@
 
   var newsEmails = [];
   function tab(which) {
-    var an = which === 'a';
-    $('tab-links').hidden = an; $('admin').hidden = !an;
-    $('tab-l').className = 'tbtn ' + (an ? 'gh' : 'go'); $('tab-a').className = 'tbtn ' + (an ? 'go' : 'gh');
+    $('tab-links').hidden = which !== 'l'; $('tab-class').hidden = which !== 'c'; $('admin').hidden = which !== 'a';
+    ['l', 'c', 'a'].forEach(function (k) { $('tab-' + k).className = 'tbtn ' + (k === which ? 'go' : 'gh'); });
+    if (which === 'c' && window.lfClassUI) window.lfClassUI.open();
   }
+  $('tab-c').onclick = function () { tab('c'); };
   $('tab-l').onclick = function () { tab('l'); };
   $('tab-a').onclick = function () { tab('a'); };
 
