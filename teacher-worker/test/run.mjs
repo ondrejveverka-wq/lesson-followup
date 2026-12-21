@@ -112,6 +112,12 @@ try {
   r = await call("/h/" + code + "/open", { method: "POST" }); assert.equal(r.status, 200);
   for (let i = 0; i < 8; i++) await call("/h/" + code + "/open", { method: "POST" });
   r = await call("/shares", { token: tok }); assert.equal(r.data.shares[0].opens, 5); ok("opens are counted, and one device cannot inflate them (cap 5 a day per link)");
+  /* unique devices: 30 students behind one school address, each counted once, repeat opens ignored */
+  const before = (await call("/shares", { token: tok })).data.shares[0].opens;
+  for (let i = 0; i < 30; i++) await call("/h/" + code + "/open", { method: "POST", body: { did: "student" + String(i).padStart(3, "0") + "abcdefgh" } });
+  for (let i = 0; i < 10; i++) await call("/h/" + code + "/open", { method: "POST", body: { did: "student000abcdefgh" } });
+  r = await call("/shares", { token: tok }); assert.equal(r.data.shares[0].opens, before + 30); ok("each student device is counted once, even 30 behind one address and with repeat opens");
+  await call("/h/" + code + "/open", { method: "POST", body: { did: "student000abcdefgh" } });
   r = await call("/h/zzzzzzzz/open", { method: "POST" }); assert.equal(r.status, 200); ok("opening an unknown link does nothing and does not fail");
 
   r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "222", email: "other@example.com", name: "Other" }) } }); const tok2 = r.data.token;
@@ -122,7 +128,8 @@ try {
   r = await call("/admin/stats", { token: tok }); assert.equal(r.status, 403); ok("teacher counts are hidden from normal teachers");
   r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } });
   assert.equal(r.data.admin, true);
-  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 3); assert.equal(jana.shares, 1); assert.equal(jana.opens, 5);
+  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 3); assert.equal(jana.shares, 1); assert.equal(jana.opens, 35);
+  assert.equal(r.data.tracked, true); assert.equal(jana.students_opened, 30); assert.equal(jana.own_opens, 0); ok("owner Analytics: 30 different students opened Jana's link, exact");
   ok("owner sees per-teacher counts");
 
   r = await call("/logout", { method: "POST", token: tok2 }); r = await call("/me", { token: tok2 }); assert.equal(r.status, 401); ok("sign out ends the session");

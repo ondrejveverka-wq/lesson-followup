@@ -22,6 +22,7 @@ import { verifyGoogleIdToken } from "./google.js";
 const DAY = 86400;
 const SESSION_DAYS = 30;
 const CODE_RE = /^[a-z0-9]{8}$/;
+const DID_RE = /^[a-z0-9]{12,40}$/;
 const now = () => Math.floor(Date.now() / 1000);
 const today = () => new Date().toISOString().slice(0, 10);
 const minute = () => Math.floor(Date.now() / 60000);
@@ -149,6 +150,11 @@ async function route(req, env) {
     if (!/^[a-z0-9._-]+$/i.test(k) || !t) return fail(req, env, 400, "Bad count");
     if (await bump(env, "use:" + (req.headers.get("CF-Connecting-IP") || "?") + ":" + minute(), 120) > 60) return fail(req, env, 429, "Too many. Wait a minute.");
     await env.DB.prepare("INSERT INTO usage (k, opens, done) VALUES (?1, ?2, ?3) ON CONFLICT(k) DO UPDATE SET " + t + " = " + t + " + 1").bind(k, t === "opens" ? 1 : 0, t === "done" ? 1 : 0).run();
+    /* when a signed-in teacher is the one practising, count it for them too (only the owner sees this) */
+    if (req.headers.get("Authorization")) {
+      const tc = await signedIn(req, env);
+      if (tc) try { await env.DB.prepare("INSERT INTO teacher_use (teacher_id, day, opens, done) VALUES (?1, ?2, ?3, ?4) ON CONFLICT(teacher_id, day) DO UPDATE SET " + t + " = " + t + " + 1").bind(tc.id, today(), t === "opens" ? 1 : 0, t === "done" ? 1 : 0).run(); } catch (e) { /* migration 005 not run yet */ }
+    }
     return json(req, env, { ok: true });
   }
 
@@ -193,7 +199,16 @@ async function route(req, env) {
   m = p.match(/^\/h\/([a-z0-9]{8})\/open$/);
   if (m && M === "POST") {
     const ip = req.headers.get("CF-Connecting-IP") || "?";
-    if (await bump(env, "open:" + ip + ":" + m[1] + ":" + today(), 2 * DAY) > cap(env, "OPENS_PER_DEVICE_PER_LINK_DAY", 5)) return json(req, env, { ok: true }); /* quietly ignored */
+    /* a device id (random, made by the student's browser) makes "opened" count each student once, however often they return.
+       A whole class shares one school IP, so with an id the per-address limit is high (200 a day); without one it stays 5. */
+    const ob = await body(req), did = DID_RE.test(String(ob.did || "")) ? String(ob.did) : "";
+    if (await bump(env, "open:" + ip + ":" + m[1] + ":" + today(), 2 * DAY) > (did ? cap(env, "OPENS_WITH_ID_PER_LINK_DAY", 200) : cap(env, "OPENS_PER_DEVICE_PER_LINK_DAY", 5))) return json(req, env, { ok: true }); /* quietly ignored */
+    if (did) {
+      try {
+        const ins = await env.DB.prepare("INSERT OR IGNORE INTO link_devices (code, did, opened_at) SELECT ?1, ?2, ?3 WHERE EXISTS (SELECT 1 FROM shares WHERE code = ?1 AND active = 1)").bind(m[1], did, now()).run();
+        if (!ins.meta || ins.meta.changes !== 1) return json(req, env, { ok: true }); /* this device opened it before */
+      } catch (e) { /* migration 005 not run yet: fall back to counting every open */ }
+    }
     await env.DB.prepare("UPDATE shares SET opens = opens + 1, last_open_at = ?2 WHERE code = ?1 AND active = 1").bind(m[1], now()).run();
     return json(req, env, { ok: true });
   }
@@ -229,6 +244,9 @@ async function route(req, env) {
     const hasScore = Number.isFinite(right) && Number.isFinite(total) && total >= 1 && total <= 1000 && right >= 0 && right <= total;
     await env.DB.prepare("UPDATE shares SET sends = sends + 1, last_send_at = ?2, score_n = score_n + ?3, score_sum = score_sum + ?4 WHERE code = ?1")
       .bind(code, now(), hasScore ? 1 : 0, hasScore ? right / total : 0).run();
+    if (DID_RE.test(String(b.did || ""))) try {
+      await env.DB.prepare("INSERT INTO link_devices (code, did, opened_at, sent) VALUES (?1, ?2, ?3, 1) ON CONFLICT(code, did) DO UPDATE SET sent = 1").bind(code, String(b.did), now()).run();
+    } catch (e) { /* migration 005 not run yet */ }
     let copied = false, copyError = "";
     if (b.copyTo) { const c = await sendCopy(env, req, b.copyTo, subject, message); copied = c.ok; copyError = c.ok ? "" : c.error; }
     return json(req, env, { ok: true, teacher: firstName(s.t_name), copied, copyError });
@@ -259,6 +277,8 @@ async function route(req, env) {
   }
   if (p === "/me" && M === "DELETE") {
     await env.DB.batch([
+      env.DB.prepare("DELETE FROM link_devices WHERE code IN (SELECT code FROM shares WHERE teacher_id = ?1)").bind(me.id),
+      env.DB.prepare("DELETE FROM teacher_use WHERE teacher_id = ?1").bind(me.id),
       env.DB.prepare("DELETE FROM shares WHERE teacher_id = ?1").bind(me.id),
       env.DB.prepare("DELETE FROM sessions WHERE teacher_id = ?1").bind(me.id),
       env.DB.prepare("DELETE FROM teachers WHERE id = ?1").bind(me.id),
@@ -308,7 +328,18 @@ async function route(req, env) {
       "SELECT t.email, t.name, t.created_at, t.last_login_at, t.news_ok, COUNT(s.code) AS shares, COALESCE(SUM(s.sends), 0) AS sends, COALESCE(SUM(s.opens), 0) AS opens, " +
       "COUNT(DISTINCT CASE WHEN s.sends > 0 THEN s.code END) AS shares_used, MAX(s.created_at) AS last_share " +
       "FROM teachers t LEFT JOIN shares s ON s.teacher_id = t.id GROUP BY t.id ORDER BY last_share DESC NULLS LAST, t.created_at DESC").all();
-    return json(req, env, { teachers: r.results || [] });
+    const teachers = r.results || [];
+    /* accurate extras (migration 005): students who opened and who sent, per teacher; the teacher's own practice */
+    try {
+      const byT = {};
+      const d = await env.DB.prepare("SELECT t.email, COUNT(l.did) AS students_opened, COALESCE(SUM(l.sent), 0) AS students_sent FROM teachers t JOIN shares s ON s.teacher_id = t.id JOIN link_devices l ON l.code = s.code GROUP BY t.id").all();
+      for (const x of d.results || []) byT[x.email] = x;
+      const week = new Date(Date.now() - 6 * DAY * 1000).toISOString().slice(0, 10);
+      const u = await env.DB.prepare("SELECT t.email, COALESCE(SUM(u.opens), 0) AS own_opens, COALESCE(SUM(u.done), 0) AS own_done, COALESCE(SUM(CASE WHEN u.day >= ?1 THEN u.opens ELSE 0 END), 0) AS own_opens_7d, MAX(u.day) AS own_last FROM teachers t JOIN teacher_use u ON u.teacher_id = t.id GROUP BY t.id").bind(week).all();
+      for (const x of u.results || []) byT[x.email] = Object.assign(byT[x.email] || {}, x);
+      for (const t of teachers) Object.assign(t, { students_opened: 0, students_sent: 0, own_opens: 0, own_done: 0, own_opens_7d: 0, own_last: null }, byT[t.email] || {});
+    } catch (e) { /* migration 005 not run yet */ }
+    return json(req, env, { teachers, tracked: teachers.length > 0 && "students_opened" in teachers[0] });
   }
 
   return fail(req, env, 404, "Not found");

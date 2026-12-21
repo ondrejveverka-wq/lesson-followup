@@ -10,10 +10,11 @@
   var counts = null, waiting = [];
   if (LIVE) fetch(API + "/likes").then(function (r) { return r.json(); }).then(function (j) { counts = j; waiting.splice(0).forEach(function (f) { f(); }); }).catch(function () {});
   /* Anonymous usage counts: window.lfUse(key, "open" | "done"). Once per browser tab per key (so reloads do not inflate). */
+  function lfUseHeaders() { var h = { "Content-Type": "application/json" }; try { var s = JSON.parse(localStorage.getItem("lf-teacher") || "null"); if (s && s.token) h.Authorization = "Bearer " + s.token; } catch (e) {} return h; }
   window.lfUse = function (key, t) {
     if (!LIVE) return;
     try { var sk = "lf-use-" + t + "-" + key; if (sessionStorage.getItem(sk)) return; sessionStorage.setItem(sk, "1"); } catch (e) {}
-    try { fetch(API + "/use", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ k: key, t: t }), keepalive: true }).catch(function () {}); } catch (e) {}
+    try { fetch(API + "/use", { method: "POST", headers: lfUseHeaders(), body: JSON.stringify({ k: key, t: t }), keepalive: true }).catch(function () {}); } catch (e) {}
   };
   window.lfLike = function (key, title) {
     var k = "lf-like-" + key, cur = "", base = { l: 0, d: 0 };

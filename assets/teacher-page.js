@@ -52,7 +52,7 @@
     T.api('/me').then(function (j) {
       T.saveSession({ token: s.token, teacher: j.teacher, admin: j.admin });
       $('news2').checked = !!j.teacher.news;
-      if (j.admin) { $('admin').hidden = false; loadStats(); }
+      if (j.admin) { $('tabs').hidden = false; loadStats(); }
     }).catch(function (e) { if (e.status === 401) showOut(); });
     loadShares();
   }
@@ -92,14 +92,32 @@
   });
 
   var newsEmails = [];
+  function tab(which) {
+    var an = which === 'a';
+    $('tab-links').hidden = an; $('admin').hidden = !an;
+    $('tab-l').className = 'tbtn ' + (an ? 'gh' : 'go'); $('tab-a').className = 'tbtn ' + (an ? 'go' : 'gh');
+  }
+  $('tab-l').onclick = function () { tab('l'); };
+  $('tab-a').onclick = function () { tab('a'); };
+
   function loadStats() {
     T.api('/admin/stats').then(function (j) {
+      var tr = j.tracked;
+      var sum = function (k) { return j.teachers.reduce(function (n, t) { return n + (t[k] || 0); }, 0); };
+      var tile = function (n, l) { return '<div class="tbox" style="flex:1;min-width:120px;text-align:center"><b style="font-size:26px">' + n + '</b><br><small>' + l + '</small></div>'; };
       var rows = j.teachers.map(function (t) {
         return '<tr><td>' + esc(t.name || '') + '<small>' + esc(t.email) + (t.news_ok ? ' · news OK' : '') + '</small></td><td class="hide-s">' + day(t.created_at) + '</td>' +
-          '<td class="num">' + t.shares + '</td><td class="num">' + t.opens + '</td><td class="num">' + t.sends + '</td><td class="hide-s">' + day(t.last_share) + '</td></tr>';
+          '<td class="num">' + t.shares + '</td>' +
+          (tr ? '<td class="num">' + t.students_opened + '</td><td class="num">' + t.students_sent + '</td>' : '<td class="num">' + t.opens + '</td><td class="num">–</td>') +
+          '<td class="num">' + t.sends + '</td>' +
+          (tr ? '<td class="num hide-s">' + t.own_opens + ' <small>(' + t.own_opens_7d + ' this week)</small></td><td class="num hide-s">' + t.own_done + '</td>' : '') +
+          '<td class="hide-s">' + day(t.last_share) + '</td></tr>';
       }).join('');
-      $('stats').innerHTML = '<table><thead><tr><th>Teacher</th><th class="hide-s">Joined</th><th class="num">Links</th><th class="num">Opened</th><th class="num">Results</th><th class="hide-s">Last link</th></tr></thead><tbody>' + rows + '</tbody></table>' +
-        '<p class="fine">Links = homework links made. Opened = students who opened them. Results = results sent to teachers.</p>';
+      $('stats').innerHTML = '<div class="row" style="gap:10px;flex-wrap:wrap">' + tile(j.teachers.length, 'teachers') + tile(sum('shares'), 'links shared') + tile(tr ? sum('students_opened') : sum('opens'), 'students opened') + tile(sum('sends'), 'results sent') + '</div>' +
+        '<table><thead><tr><th>Teacher</th><th class="hide-s">Joined</th><th class="num">Links</th><th class="num">Students opened</th>' + (tr ? '<th class="num">Students sent</th>' : '<th class="num">Students sent</th>') + '<th class="num">Results sent</th>' +
+        (tr ? '<th class="num hide-s">Exercises they opened</th><th class="num hide-s">They finished</th>' : '') + '<th class="hide-s">Last link</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+        '<p class="fine">Links = homework links made. Students opened = different students (devices) who opened a link, each counted once; your own opens when signed in are left out. Students sent = different students who pressed Send. Results sent = every Send (a student can send twice). Exercises they opened / finished = what the teacher did themselves while signed in.' +
+        (tr ? ' Exact counting started 21 Dec 2026; older links were counted once per device per day.' : ' (Exact counting is not switched on yet: the database step is missing, so "opened" is the old rough count.)') + '</p>';
       newsEmails = j.teachers.filter(function (t) { return t.news_ok; }).map(function (t) { return t.email; });
       $('copynews').textContent = 'Copy e-mails of teachers who want news (' + newsEmails.length + ')';
     }).catch(function () {});

@@ -54,11 +54,14 @@ window.LF_TEACHER = window.LF_TEACHER || {
     shareInfo: function (code) { return api('/h/' + code, { auth: false }); },
     /* a student opened a homework link: counted once per device per day (the server also limits it) */
     opened: function (code) {
+      if (T.signedIn()) return; /* a teacher previewing a link is not a student */
       try { var k = 'lf-open-' + code, d = new Date().toISOString().slice(0, 10); if (localStorage.getItem(k) === d) return; localStorage.setItem(k, d); } catch (e) {}
-      api('/h/' + code + '/open', { method: 'POST', auth: false }).catch(function () {});
+      api('/h/' + code + '/open', { method: 'POST', auth: false, body: { did: T.did() } }).catch(function () {});
     },
     copy: function (o) { return api('/copy', { method: 'POST', auth: false, body: o }); },
-    send: function (o) { return api('/send', { method: 'POST', auth: false, body: o }); },
+    /* a random id for this browser (no name in it); lets the server count each student once */
+    did: function () { try { var d = localStorage.getItem('lf-did'); if (!/^[a-z0-9]{12,40}$/.test(d || '')) { d = ''; var a = new Uint8Array(12); (window.crypto || {}).getRandomValues ? crypto.getRandomValues(a) : a.forEach(function (_, i) { a[i] = Math.random() * 256; }); a.forEach(function (x) { d += (x % 36).toString(36); }); localStorage.setItem('lf-did', d); } return d; } catch (e) { return ''; } },
+    send: function (o) { o = Object.assign({ did: T.did() }, o); return api('/send', { method: 'POST', auth: false, body: o }); },
     createShare: function (o) { return api('/shares', { method: 'POST', body: o }); },
     pageUrl: ROOT + 'teacher.html',
   };
