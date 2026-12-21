@@ -47,15 +47,17 @@
   /* ---------- hand-drawn coffee beans (own drawing, 3 slightly different wobbly outlines) ---------- */
   var TILT = [-18, 12, -6, 20, -14, 8, -22, 15];
   var BEAN = [
-    'M20 3.5C28.5 3 34.5 11 34 20.5C33.5 30 27.5 36.8 19.8 36.5C11.5 36.2 5.3 29 6 19.5C6.6 10.5 12 4 20 3.5Z',
-    'M20.5 3C29 4.2 34.8 12 33.6 21C32.5 30 26.8 37 19 36.4C11 35.8 5.6 28 6.6 18.8C7.5 10 12.5 2.2 20.5 3Z',
-    'M19.6 3.2C27.6 2.8 34.2 10 34.2 19.6C34.2 29.5 28 36.6 20.4 36.8C12 37 5.8 30.2 5.8 20.6C5.8 11.2 11.6 3.6 19.6 3.2Z'
+    'M20 2.8C29.5 2.5 36 10.5 35.6 20.4C35.2 30.5 28.6 37.4 20 37.2C11 37 4.6 30 4.8 20C5 10.4 11 3 20 2.8Z',
+    'M20.6 2.5C30 3.4 36.2 11.4 35.4 21C34.6 30.8 28 37.6 19.4 37C10.6 36.4 4.4 29.2 5.2 19.6C6 10.2 11.6 1.7 20.6 2.5Z',
+    'M19.4 2.6C28.6 2.4 35.8 9.8 35.8 19.6C35.8 29.8 28.8 37.5 20.2 37.5C11.2 37.5 4.4 30.4 4.6 20.4C4.8 10.6 10.4 2.8 19.4 2.6Z'
   ];
-  var CREASE = ['M19.5 4.5C26 10.5 14 16.5 20 22C26 27.5 15 31.5 20.5 36', 'M21 4C27 11 15 15.5 19.5 21.5C24 27 15.5 32 19 36', 'M20 4C25.5 9 14.5 17 20.5 21.5C26 26 16 30.5 20.5 36.5'];
+  var CREASE = ['M23 4C14 11.5 26.5 17 20 22C13.5 27 25.5 31.5 17.5 36', 'M22 3.5C14.5 10.5 26 16.5 20.5 22C15 27.5 25 31 18.5 36.5', 'M22.5 3.8C13.5 11 26 17.5 19.5 22.2C13 27 25.5 31.8 17 36.2'];
   function bean(i) {
-    var v = i % 3;
-    var svg = '<svg viewBox="0 0 40 40" focusable="false">';
-    return svg + '<path class="b-body" d="' + BEAN[v] + '"/><path class="b-seam" d="' + CREASE[v] + '"/><path class="b-shine" d="M11 12C12.2 9.6 14.2 8 16.2 7.2"/></svg>';
+    var v = i % 3, id = 'bc' + i;
+    return '<svg viewBox="0 0 40 40" focusable="false"><defs><clipPath id="' + id + '"><path d="' + BEAN[v] + '"/></clipPath></defs>' +
+      '<path class="b-fill" d="' + BEAN[v] + '"/>' +
+      '<g clip-path="url(#' + id + ')"><path class="b-half" d="' + CREASE[v] + 'L44 44L44 0Z"/></g>' +
+      '<path class="b-seam" d="' + CREASE[v] + '"/><path class="b-out" d="' + BEAN[v] + '"/></svg>';
   }
   function stamps() { return parseInt(S.get('lf-stamps', '0'), 10) || 0; }
   function card(n, fresh) {
