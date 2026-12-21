@@ -10,10 +10,11 @@
   var counts = null, waiting = [];
   if (LIVE) fetch(API + "/likes").then(function (r) { return r.json(); }).then(function (j) { counts = j; waiting.splice(0).forEach(function (f) { f(); }); }).catch(function () {});
   /* Anonymous usage counts: window.lfUse(key, "open" | "done"). Once per browser tab per key (so reloads do not inflate). */
+  function lfUseHeaders() { var h = { "Content-Type": "application/json" }; try { var s = JSON.parse(localStorage.getItem("lf-teacher") || "null"); if (s && s.token) h.Authorization = "Bearer " + s.token; } catch (e) {} return h; }
   window.lfUse = function (key, t) {
     if (!LIVE) return;
     try { var sk = "lf-use-" + t + "-" + key; if (sessionStorage.getItem(sk)) return; sessionStorage.setItem(sk, "1"); } catch (e) {}
-    try { fetch(API + "/use", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ k: key, t: t }), keepalive: true }).catch(function () {}); } catch (e) {}
+    try { fetch(API + "/use", { method: "POST", headers: lfUseHeaders(), body: JSON.stringify({ k: key, t: t }), keepalive: true }).catch(function () {}); } catch (e) {}
   };
   window.lfLike = function (key, title) {
     var k = "lf-like-" + key, cur = "", base = { l: 0, d: 0 };
@@ -1580,7 +1581,21 @@ function startPlayer() {
   if (how) root.append(how);
   if (ex.instructions) root.append(el('p', 'meta', ex.instructions));
   if (hwCode) TCH.opened(hwCode);
-  if (hwCode) root.append(el('p', 'meta hwnote', 'Homework from your teacher. When you finish, write your name and press Send: your result goes straight to your teacher.'));
+  /* class link: the student picks their name from the teacher's list (remembered in this browser); hwWho = {sid, name} or null */
+  let hwWho = null;
+  const whoOf = (c) => (TCH && TCH.who ? TCH.who(c) : Promise.resolve(null)); /* an older cached teacher.js has no class list: then students just type their name */
+  const hwNote = hwCode ? el('p', 'meta hwnote', 'Homework from your teacher. When you finish, write your name and press Send: your result goes straight to your teacher.') : null;
+  if (hwCode) {
+    root.append(hwNote);
+    whoOf(hwCode).then((w) => {
+      hwWho = w;
+      if (w && w.sid) {
+        hwNote.textContent = 'Homework from your teacher. You are ' + w.name + '. When you finish, your result is saved for your teacher. ';
+        const nm = el('a', '', 'Not you?'); nm.href = '#'; nm.onclick = (e) => { e.preventDefault(); TCH.notMe(hwCode).then((w2) => { hwWho = w2; hwNote.textContent = w2 && w2.name ? 'Homework from your teacher. You are ' + w2.name + '.' : 'Homework from your teacher.'; }); };
+        hwNote.append(nm);
+      }
+    });
+  }
   root.append(bar, stage);
 
   const missed = [];
@@ -1598,6 +1613,12 @@ function startPlayer() {
       if (window.lfStat) window.lfStat('done/' + slug, 'Finished: ' + ex.title); /* private stats: who finished, not just opened (assets/stats.js) */
       const secs = Math.round((Date.now() - started) / 1000);
       const time = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;
+      let savedNote = null;
+      if (hwCode && sc) {
+        /* picked from the class list: the result reaches the teacher's dashboard by itself (no e-mail, nothing to press) */
+        savedNote = el('p', 'meta hwsaved', '');
+        whoOf(hwCode).then((w) => { if (w && w.sid && TCH.report) { savedNote.textContent = 'Saving your result for your teacher…'; return TCH.report({ code: hwCode, sid: w.sid, score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs }).then(() => { savedNote.textContent = '✓ Your result is saved for your teacher.'; }).catch((e) => { savedNote.textContent = (e && e.message) || 'It did not save. Press Send below.'; }); } });
+      }
       const o = el('div', 'fin');
       const box = el('div', 'box');
       box.append(el('p', 'big', great ? '🎉' : '👍'), el('h2', '', great ? 'Great job!' : 'Nice try!'));
@@ -1685,9 +1706,9 @@ function startPlayer() {
           let saved = ''; try { saved = localStorage.getItem('lf-name') || ''; } catch (e) {}
           const hw = el('div', 'send sendme hwsend');
           const hd = el('p', 'sendhd', 'Send your result to your teacher');
-          hw.append(hd);
+          hw.append(savedNote || el('span'), hd);
           TCH.shareInfo(hwCode).then((j) => { if (j.teacher) hd.textContent = 'Send your result to your teacher, ' + j.teacher; if (!j.active) { ho.textContent = 'Your teacher has switched this homework link off, so it cannot send.'; hb.disabled = true; } }).catch(() => {});
-          const hn = el('input'); Object.assign(hn, { type: 'text', placeholder: 'Your name', autocomplete: 'name', maxLength: 60 }); hn.value = saved;
+          const hn = el('input'); Object.assign(hn, { type: 'text', placeholder: 'Your name', autocomplete: 'name', maxLength: 60 }); hn.value = (hwWho && hwWho.name) || saved;
           const hm = el('input'); Object.assign(hm, { type: 'text', placeholder: 'A message for your teacher (optional)', maxLength: 500 });
           const he = el('input'); Object.assign(he, { type: 'email', placeholder: 'Your e-mail, to get a copy yourself (optional)', autocomplete: 'email', maxLength: 120 });
           const ho = el('p', 'senderr', '');
@@ -1702,7 +1723,7 @@ function startPlayer() {
             try { localStorage.setItem('lf-name', name); } catch (e) {}
             hSent = true; hb.disabled = true; ho.textContent = 'Sending…';
             const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep() + (hm.value.trim() ? '\n\nMessage:\n' + hm.value.trim() : '');
-            TCH.send({ code: hwCode, name, subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total }, copyTo: mine || undefined })
+            TCH.send({ code: hwCode, name, subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs, sid: (hwWho && hwWho.sid && hwWho.name === name) ? hwWho.sid : undefined, copyTo: mine || undefined })
               .then((j) => { ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + (mine ? (j.copied ? ' and to you' : ' (your copy did not send: ' + (j.copyError || 'try again') + ')') : '') + '. Thank you!'; hb.textContent = '✓ Sent'; })
               .catch((e) => { hSent = false; hb.disabled = false; ho.textContent = e.message || "It didn't send. Check your internet and try again."; });
           };
