@@ -44,6 +44,19 @@
   });
 
   /* ---------- coffee stamp card: a stamp for every exercise finished with at least half right ---------- */
+  /* ---------- hand-drawn coffee beans (own drawing, 3 slightly different wobbly outlines) ---------- */
+  var TILT = [-18, 12, -6, 20, -14, 8, -22, 15];
+  var BEAN = [
+    'M20 3.5C28.5 3 34.5 11 34 20.5C33.5 30 27.5 36.8 19.8 36.5C11.5 36.2 5.3 29 6 19.5C6.6 10.5 12 4 20 3.5Z',
+    'M20.5 3C29 4.2 34.8 12 33.6 21C32.5 30 26.8 37 19 36.4C11 35.8 5.6 28 6.6 18.8C7.5 10 12.5 2.2 20.5 3Z',
+    'M19.6 3.2C27.6 2.8 34.2 10 34.2 19.6C34.2 29.5 28 36.6 20.4 36.8C12 37 5.8 30.2 5.8 20.6C5.8 11.2 11.6 3.6 19.6 3.2Z'
+  ];
+  var CREASE = ['M19.5 4.5C26 10.5 14 16.5 20 22C26 27.5 15 31.5 20.5 36', 'M21 4C27 11 15 15.5 19.5 21.5C24 27 15.5 32 19 36', 'M20 4C25.5 9 14.5 17 20.5 21.5C26 26 16 30.5 20.5 36.5'];
+  function bean(i) {
+    var v = i % 3;
+    var svg = '<svg viewBox="0 0 40 40" focusable="false">';
+    return svg + '<path class="b-body" d="' + BEAN[v] + '"/><path class="b-seam" d="' + CREASE[v] + '"/><path class="b-shine" d="M11 12C12.2 9.6 14.2 8 16.2 7.2"/></svg>';
+  }
   function stamps() { return parseInt(S.get('lf-stamps', '0'), 10) || 0; }
   function card(n, fresh) {
     var c = mk('div', 'stampcard');
@@ -51,7 +64,8 @@
     var head = mk('div', 'sc-head');
     head.append(mk('b', '', 'Your coffee card'), mk('span', 'sc-n', on + ' / 8'));
     var row = mk('div', 'sc-row');
-    for (var i = 0; i < 8; i++) { var d = mk('span', 'sc-dot' + (i < on ? ' on' : '') + (fresh && i === on - 1 ? ' fresh' : '')); d.setAttribute('aria-hidden', 'true'); row.append(d); }
+    row.setAttribute('role', 'img'); row.setAttribute('aria-label', on + ' of 8 coffee beans collected');
+    for (var i = 0; i < 8; i++) { var d = mk('span', 'sc-dot' + (i < on ? ' on' : '') + (fresh && i === on - 1 ? ' fresh' : '')); d.setAttribute('aria-hidden', 'true'); d.style.setProperty('--tilt', TILT[i] + 'deg'); d.style.setProperty('--spin', '-' + (i * 0.83).toFixed(2) + 's'); d.innerHTML = bean(i); row.append(d); }
     c.append(head, row);
     var full = Math.floor(n / 8);
     c.append(mk('p', 'sc-note', on === 8 ? 'Card full! Your coffee break is complete. Have a real one.' : 'One stamp for every exercise you finish with half or more right. Your card is saved in this browser, so it is still here when you come back.' + (full ? ' Full cards so far: ' + full + '.' : '')));
