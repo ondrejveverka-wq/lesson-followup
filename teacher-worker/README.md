@@ -3,7 +3,8 @@
 A small server (a Cloudflare Worker with a D1 database). Teachers sign in with Google on
 `teacher.html`, press **Share as homework** on any exercise (or make a playlist), and every
 student who finishes and presses **Send** e-mails the result straight to that teacher.
-Students never sign up. Results are not stored, only counted.
+Students never sign up. Teachers choose **private** (own students) or **school** (classes) and see a morning view
+of who did the homework. Results (score, time, mistakes) are kept 90 days (`RESULT_DAYS`), then deleted by the daily cron.
 
 It is OFF until the two values in `assets/teacher.js` are filled in. While it is off, the site
 works exactly as before.
@@ -53,6 +54,13 @@ open the link on your phone, finish it, press Send, and check the e-mail.
 ## Updating a live database
 After pulling a newer version that changes the tables, run the matching file once:
 `npx wrangler d1 execute lessonfollowup-teachers --remote --file=migrations/002-stats.sql` (adds opens and average score), then `npx wrangler deploy`.
+
+## Dashboard (classes, students, results)
+Migrations `005-analytics.sql` (exact counts for the owner) and `006-dashboard.sql` (mode, classes, students, results), run in order
+with `npx wrangler d1 execute lessonfollowup-teachers --remote --file=migrations/00N-....sql`, then `npx wrangler deploy`.
+Teacher side: `GET/POST /groups`, `GET/POST /students`, `POST /students/<id>/merge`, `GET /students/<id>/results`, `GET /board?code=`.
+Student side: `GET /h/<code>` returns the class list (ids and names only), `POST /report` saves a picked student's result without e-mail,
+`POST /send` also saves it (typed names are matched ignoring capitals or added). UI: `assets/teacher-class.js`; picker: `assets/teacher.js`.
 
 ## Your private counts
 Signed in with an address in `ADMIN_EMAILS`, teacher.html also shows every teacher: links made,
