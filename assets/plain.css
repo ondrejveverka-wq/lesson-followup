@@ -252,3 +252,32 @@ html:not(#z):not(#z).ecb-night body .hprow a.hp{background:#16264A;color:#F2E6CA
 html:not(#z):not(#z) body .hprow a.hp::before{width:1.5em!important;height:1.5em!important;margin:-.2em .5em -.2em 0!important}
 html:not(#z):not(#z) body .hprow a.hp .hp-n{min-width:24px;line-height:24px;font-size:14px;margin-left:8px}
 @media (max-width:560px){html:not(#z):not(#z) body .hprow a.hp{flex:1 1 100%;justify-content:center}}
+
+/* Quiz Live entry on the Practice home (22 Dec 2026): a big navy card, yellow button, steaming cup */
+.qlive{display:grid;grid-template-columns:auto 1fr auto;gap:22px 28px;align-items:center;background:#0E1A33;color:#F2E6CA;border-radius:22px;padding:26px 30px;margin:6px 0 22px;position:relative;overflow:hidden;box-shadow:0 18px 40px -22px rgba(14,26,51,.7)}
+.qlive::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 240px at 12% 0,rgba(245,200,66,.18),transparent 70%);pointer-events:none}
+.qlive>*{position:relative}
+.qlive .ql-cup{width:clamp(84px,12vw,128px);height:auto}
+.qlive .ql-steam path{opacity:0;animation:qlsteam 3s ease-in-out infinite}.qlive .ql-steam path:nth-child(2){animation-delay:.9s}.qlive .ql-steam path:nth-child(3){animation-delay:1.8s}
+@keyframes qlsteam{0%{opacity:0;transform:translateY(8px)}35%{opacity:.95}100%{opacity:0;transform:translateY(-8px)}}
+.qlive .ql-lab{margin:0 0 4px;font-size:13px;font-weight:700;color:#C9A45C}
+.qlive h2{margin:0 0 8px;font:700 clamp(24px,3.4vw,38px)/1.12 Gelasio,Georgia,serif;letter-spacing:-.02em;color:#FBF5E6}
+.qlive h2 em{font-style:italic;color:#F5C842}
+.qlive .ql-sub{margin:0 0 16px;max-width:52ch;color:#E5DCC3}
+.qlive .ql-btns{margin:0}
+.qlive .ql-go{display:inline-block;font:700 19px "DM Sans",sans-serif;background:#F5C842;color:#0E1A33!important;text-decoration:none!important;border-radius:999px;padding:15px 32px;box-shadow:0 4px 0 #E2B42F;transition:transform .15s,box-shadow .15s}
+.qlive .ql-go:hover{transform:translateY(-2px)}.qlive .ql-go:active{transform:translateY(3px);box-shadow:0 1px 0 #E2B42F}
+.qlive .ql-join{background:rgba(31,49,88,.85);border:1px solid #2C3F68;border-radius:16px;padding:14px 16px;max-width:260px}
+.qlive .ql-join label{display:block;font-size:14px;font-weight:600;margin:0 0 8px;color:#F2E6CA}
+.qlive .ql-row{display:flex;gap:8px}
+.qlive .ql-join input{width:100%;min-width:0;font:700 22px "DM Sans",sans-serif;letter-spacing:.12em;text-align:center;padding:9px 6px;border-radius:12px;border:1.5px solid #2C3F68;background:#0E1A33;color:#F5C842}
+.qlive .ql-join button{font:700 16px "DM Sans",sans-serif;border:0;border-radius:12px;background:#F2E6CA;color:#0E1A33;padding:0 16px;cursor:pointer}
+@media(max-width:860px){.qlive{grid-template-columns:auto 1fr}.qlive .ql-join{grid-column:1/-1;max-width:none}}
+@media(max-width:520px){.qlive{grid-template-columns:1fr;padding:22px 20px}.qlive .ql-cup{width:80px}.qlive .ql-go{display:block;text-align:center}}
+@media(prefers-reduced-motion:reduce){.qlive .ql-steam path{animation:none;opacity:.7}}
+html:not(#z):not(#z) body .qlive h2{color:#FBF5E6!important;font-family:Gelasio,Georgia,serif!important;margin:0 0 8px!important}
+html:not(#z):not(#z) body .qlive h2 em{color:#F5C842!important;background:none!important}
+html:not(#z):not(#z) body .qlive .ql-sub{color:#E5DCC3!important}
+html:not(#z):not(#z) body .qlive .ql-lab{color:#C9A45C!important}
+html:not(#z):not(#z) body .qlive .ql-join label{color:#F2E6CA!important}
+.qlive{border:1px solid #2C3F68}

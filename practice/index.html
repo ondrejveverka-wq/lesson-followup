@@ -41,7 +41,7 @@
 #sec-ls .dl-card{flex:0 1 220px}
 .ex.t-lessoncard{border-left:6px solid var(--c,#1F5FD6)}
 </style>
-<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=6"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=36"><script src="brand.js?v=22"></script><script src="../assets/footer.js?v=16" defer></script><link rel="stylesheet" href="../assets/plain.css?v=13"><link rel="stylesheet" href="story.css?v=1">
+<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=6"><script src="../assets/theme.js?v=16"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=36"><script src="brand.js?v=22"></script><script src="../assets/footer.js?v=16" defer></script><link rel="stylesheet" href="../assets/plain.css?v=15"><link rel="stylesheet" href="story.css?v=1">
 </head>
 <body data-sec="practice">
 <noscript><p>Free interactive English exercises for adult learners, A1 to C1. See <a href="all.html">the full list of exercises by level and topic</a> and <a href="../digital/index.html">the digital lessons</a>.</p></noscript>
@@ -58,7 +58,7 @@
       <h1>Practise English <em>with your coffee.</em></h1>
       <p class="sub">I'm Ondřej, and I teach English to adults in the Czech Republic. After my lessons I turn what we practised into short games. They are free and need no login: play one on your phone and get a coffee stamp when you get half or more right.</p>
       <p class="bh-btns"><a class="bh-go ic ic-cup" id="surprise" href="#">Pick an exercise for me</a><a class="bh-alt ic ic-search" href="#browse">Browse all</a></p>
-      <p class="pllink"><a href="playlist.html">Playlist for one goal</a><a href="live.html">Class game: Quiz Live</a><a href="create.html?kind=activity">Create an activity</a><a href="create.html?kind=lesson">Create a lesson</a></p>
+      <p class="pllink"><a href="playlist.html">Playlist for one goal</a><a href="create.html?kind=activity">Create an activity</a><a href="create.html?kind=lesson">Create a lesson</a></p>
     </div>
     <div class="bh-demowrap">
     <figure class="bh-demo" id="bhdemo" aria-label="A short demo: a real exercise answering itself">
@@ -68,6 +68,19 @@
     </figure>
     <p class="bd-foot"><a class="bd-go" href="#">Try this one yourself ›</a></p>
     </div>
+  </section>
+  <section class="qlive" aria-labelledby="qlive-h">
+    <svg class="ql-cup" viewBox="0 0 120 120" fill="none" aria-hidden="true"><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9z" fill="#6B4A31"/><rect x="24" y="52" width="58" height="6" fill="#C9A45C"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9zM84 54h6a10 10 0 0 1 0 20h-9M14 108h80" stroke="#F5C842" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><g class="ql-steam" stroke="#F2E6CA" stroke-width="5" stroke-linecap="round"><path d="M44 34c-4-6 4-10 0-16"/><path d="M56 32c-4-6 4-10 0-16"/><path d="M68 34c-4-6 4-10 0-16"/></g></svg>
+    <div class="ql-text">
+      <p class="ql-lab">For teachers · new</p>
+      <h2 id="qlive-h">Quiz Live: play a quiz with your <em>whole class.</em></h2>
+      <p class="ql-sub">Students scan a QR code, type their name and answer on their phones. Your board shows the questions and a live leaderboard.</p>
+      <p class="ql-btns"><a class="ql-go" href="live.html">Start a class game</a></p>
+    </div>
+    <form class="ql-join" action="join.html" method="get" aria-label="Join a class game">
+      <label for="ql-g">Got a game number from your teacher?</label>
+      <span class="ql-row"><input id="ql-g" name="g" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="12345" autocomplete="off" required><button type="submit">Join</button></span>
+    </form>
   </section>
   <div class="bh-row one"><div id="stampslot"></div></div>
   <div class="ptabs" id="browse" role="tablist" aria-label="Exercises or whole lessons">
