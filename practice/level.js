@@ -1,11 +1,11 @@
 /* Find your level, adaptive (21 Dec 2026). Items live in level-bank.js (per level 12 grammar + 12 vocabulary, one 30-second listening).
-   Quick: blocks of 4 items (2 grammar, 2 vocabulary). Accurate: blocks of 6 (3 + 3), then a listening.
+   Quick: blocks of 4 items (2 grammar, 2 vocabulary). Medium: blocks of 6 (3 + 3), no listening. Accurate: the same as Medium, then a listening.
    A block is passed with 70% right, failed with 30% or less. In between, 3 (Quick) or 4 (Accurate) more items of the SAME level are asked to be sure.
    The test starts at A2 and only goes up one level after a passed level, so nobody meets C1 items without passing B2. After a failed level it goes one level down
    (never back to a level it already settled). The whole decision lives in step(), so the page and tools/level-sim/sim.js use the very same rules. */
 (function () {
   var ORDER = ['A1', 'A2', 'B1', 'B2', 'C1'];
-  var CFG = { quick: { n: 4, c: 3, total: 14 }, accurate: { n: 6, c: 4, total: 24 } };
+  var CFG = { quick: { n: 4, c: 3, total: 14 }, medium: { n: 6, c: 4, total: 22 }, accurate: { n: 6, c: 4, total: 24 } };
   var NOTE = {
     A1: 'You can handle very simple everyday English. Start with short, easy exercises.',
     A2: 'You can talk about everyday things in simple sentences. Past simple, comparing and everyday vocabulary are a good focus.',
@@ -92,6 +92,7 @@
     root.append(el('p', 'sub', 'Choose a test'));
     var w = el('div', 'lvmodes');
     [['quick', 'Quick', 'About 3 minutes, around 14 questions. Grammar and vocabulary.', 'Start the quick test'],
+     ['medium', 'Medium', 'About 7 minutes, around 22 questions. Grammar and vocabulary, checked more carefully.', 'Start the medium test'],
      ['accurate', 'Accurate', 'About 10 minutes. Grammar, vocabulary and short listenings. Headphones help.', 'Start the accurate test']].forEach(function (m) {
       var c = el('div', 'lvmode'); c.append(el('h3', 'serif', m[1]), el('p', '', m[2]));
       var b = el('button', 'btn go', m[3]); b.type = 'button'; b.onclick = function () { begin(m[0]); }; c.append(b); w.append(c);
@@ -99,7 +100,7 @@
     root.append(w);
     if (TCH && TCH.signedIn() && !hw) {
       var sh = el('p', 'sub'); sh.append('Teacher? Send this test to your students and the results come to you: ');
-      [['quick', 'Quick test'], ['accurate', 'Accurate test']].forEach(function (m, i) {
+      [['quick', 'Quick test'], ['medium', 'Medium test'], ['accurate', 'Accurate test']].forEach(function (m, i) {
         var a = el('button', 'btn ghost', 'Share the ' + m[1]); a.type = 'button';
         a.onclick = function () { TCH.shareDialog({ kind: 'exercise', title: 'Level test: ' + m[1], url: new URL('level.html?m=' + m[0], document.baseURI).href }); };
         sh.append(a, ' ');
@@ -190,7 +191,7 @@
     [['Grammar', res.grammar], ['Vocabulary', res.vocabulary]].concat(ls ? [['Listening', res.listening]] : []).forEach(function (p) { var d = el('div', 'lvpart'); d.append(el('b', '', p[1]), el('span', '', p[0])); row.append(d); });
     root.append(row);
     root.append(el('p', '', beginner ? 'Start with the easiest exercises and build up. Everyone starts here.' : NOTE[lvl]));
-    root.append(el('p', 'sub', 'Answered ' + st.asked + ' questions' + (ls ? ' and ' + ls.asked + ' listening' + (ls.asked > 1 ? 's' : '') : '') + '. A short test can be off by one level, so if the exercises feel too easy or too hard, just change the level filter.' + (st.mode === 'quick' ? ' The accurate test adds listening.' : '')));
+    root.append(el('p', 'sub', 'Answered ' + st.asked + ' questions' + (ls ? ' and ' + ls.asked + ' listening' + (ls.asked > 1 ? 's' : '') : '') + '. A short test can be off by one level, so if the exercises feel too easy or too hard, just change the level filter.' + (st.mode !== 'accurate' ? ' The accurate test adds listening.' : '')));
     var a = el('a', 'btn go', 'Show me ' + lvl + ' exercises'); a.href = 'index.html?level=' + lvl + '#browse';
     var r = el('button', 'btn ghost', 'Take the test again'); r.type = 'button'; r.onclick = function () { chooser(); };
     var p = el('div', 'lvbtns'); p.append(a, r); root.append(p);
@@ -218,5 +219,5 @@
   }
   if (TCH && hw) TCH.opened(hw);
   var qm = new URLSearchParams(location.search).get('m');
-  if (qm === 'quick' || qm === 'accurate') begin(qm); else chooser();
+  if (qm === 'quick' || qm === 'medium' || qm === 'accurate') begin(qm); else chooser();
 })();

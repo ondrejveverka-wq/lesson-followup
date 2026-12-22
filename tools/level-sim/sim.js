@@ -13,7 +13,7 @@ function run(T, acc, mode, guesser) {
   if (mode === 'accurate') { ls = X.lstart(st); while (!ls.done) { const l = ls.li; const pr = guesser ? 0.25 : p(l, T, 'mc', acc); X.lstep(ls, Math.random() < pr && Math.random() < pr); } }
   return { lvl: X.overall(st, ls), asked: st.asked, lis: ls ? ls.asked : 0, above };
 }
-for (const mode of ['quick', 'accurate']) {
+for (const mode of ['quick', 'medium', 'accurate']) {
   console.log('\n' + mode);
   for (const acc of [0.7, 0.8, 0.9]) {
     let exact = 0, within = 0, n = 0, asked = 0, lis = 0, above = 0; const rows = [];
