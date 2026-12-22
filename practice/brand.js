@@ -1,4 +1,4 @@
-/* English Coffee Break look for Practice (9 Dec 2026): opening animation, "now playing" demo, Surprise me,
+/* Lesson Follow Up look for Practice (9 Dec 2026): opening animation, "now playing" demo, Surprise me,
    coffee stamp card, and Czech help hidden until the student turns it on. */
 (function () {
   var S = {
@@ -109,13 +109,13 @@
     bx.append(x, cup, dots);
     if (visitor) {
       bx.append(mk('h2', '', 'Someone just drank 8 coffees!'),
-        mk('p', 'ch-sub', 'They finished a whole coffee card of English exercises on English Coffee Break. One coffee for every exercise done. Your turn?'));
+        mk('p', 'ch-sub', 'They finished a whole coffee card of English exercises on Lesson Follow Up. One coffee for every exercise done. Your turn?'));
       var go = mk('a', 'btn go ch-go', 'Start my own card'); go.href = 'index.html';
       bx.append(go);
     } else {
       bx.append(mk('h2', '', 'You finished 8 coffees!'),
         mk('p', 'ch-sub', (cards > 1 ? 'That is coffee card number ' + cards + '. ' : '') + 'Eight exercises done. Your coffee break is complete. Have a real one, then tell someone.'));
-      var msg = 'Hey, I finished 8 coffees of English on English Coffee Break ☕☕☕☕☕☕☕☕ Let\'s go! ' + link;
+      var msg = 'Hey, I finished 8 coffees of English on Lesson Follow Up ☕☕☕☕☕☕☕☕ Let\'s go! ' + link;
       var sh = mk('div', 'ch-share');
       if (navigator.share) { var ns = mk('button', 'btn go', 'Send it'); ns.type = 'button'; ns.onclick = function () { navigator.share({ title: '8 coffees!', text: 'Hey, I finished 8 coffees of English. Let\'s go!', url: link }).catch(function () {}); }; sh.append(ns); }
       var wa = mk('a', 'btn ' + (navigator.share ? 'ghost' : 'go'), 'WhatsApp'); wa.href = 'https://wa.me/?text=' + encodeURIComponent(msg); wa.target = '_blank'; wa.rel = 'noopener';
@@ -125,7 +125,7 @@
       sh.append(wa, em, cp);
       var ed = mk('div', 'ch-mail'); ed.hidden = true;
       var to = mk('input'); to.type = 'email'; to.placeholder = 'Their e-mail (optional)'; to.setAttribute('aria-label', 'Their e-mail');
-      var tx = mk('textarea'); tx.rows = 4; tx.value = 'Hey,\n\nI just finished 8 coffees of English on English Coffee Break ☕ (8 exercises, one coffee each). Let\'s go, try it too:\n' + link + '\n';
+      var tx = mk('textarea'); tx.rows = 4; tx.value = 'Hey,\n\nI just finished 8 coffees of English on Lesson Follow Up ☕ (8 exercises, one coffee each). Let\'s go, try it too:\n' + link + '\n';
       var sd = mk('a', 'btn go', 'Open in my e-mail →');
       var upd = function () { sd.href = 'mailto:' + encodeURIComponent(to.value.trim()).replace(/%40/g, '@') + '?subject=' + encodeURIComponent('I finished 8 coffees! ☕') + '&body=' + encodeURIComponent(tx.value); };
       to.oninput = upd; tx.oninput = upd; upd();
@@ -347,7 +347,7 @@
       '<g clip-path="url(#bcup)"><rect class="bi-fill" x="20" y="54" width="70" height="52" fill="#6B4A31"/><rect class="bi-fill" x="20" y="54" width="70" height="5" fill="#C9A45C"/></g>' +
       '<path class="bi-line" d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9zM84 54h6a10 10 0 0 1 0 20h-9M16 108h76" stroke="#F5C842" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>' +
       '<path class="bi-st" d="M44 34c-4-6 4-10 0-16" stroke="#F2E6CA" stroke-width="2.5" stroke-linecap="round"/><path class="bi-st" style="animation-delay:1.9s" d="M56 32c-4-6 4-10 0-16" stroke="#F2E6CA" stroke-width="2.5" stroke-linecap="round"/><path class="bi-st" style="animation-delay:2.1s" d="M68 34c-4-6 4-10 0-16" stroke="#F2E6CA" stroke-width="2.5" stroke-linecap="round"/></svg>' +
-      '<div class="bi-word">English <em>Coffee</em> Break</div><div class="bi-tag">brewing your English…</div>';
+      '<div class="bi-word">Lesson <em>Follow</em> Up</div><div class="bi-tag">brewing your English…</div>';
     document.body.append(o);
     o.addEventListener('click', function () { o.remove(); });
     setTimeout(function () { o.remove(); }, 3800);

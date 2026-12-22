@@ -53,7 +53,7 @@
   }
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
 
-  document.title = L.title + " · Digital lesson · English Coffee Break";
+  document.title = L.title + " · Digital lesson · Lesson Follow Up";
 
   /* ---------- the lesson's own design (colours and fonts from its PDF) ---------- */
   var TH = L.theme || {};

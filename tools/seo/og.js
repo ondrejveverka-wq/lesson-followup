@@ -55,7 +55,7 @@ const html = (k) => { const [name, sub, d] = T[k]; return `<!doctype html><html>
 .mem{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.mem span{height:90px;border-radius:12px;background:#F2E6CA;color:#0E1A33;display:grid;place-items:center;font:700 24px Gelasio,serif}.mem .back{background:#0A1428;border:2px solid rgba(242,230,202,.25);font-size:30px}
 .line{display:flex;gap:12px;align-items:baseline;margin:6px 0 14px}.line b{background:#F5C842;color:#0E1A33;border-radius:50%;width:36px;height:36px;flex:none;display:grid;place-items:center;font:700 18px 'DM Sans'}.line span{font:600 24px/1.3 'DM Sans'}
 .play{display:flex;align-items:center;gap:16px}.play span{width:72px;height:72px;border-radius:50%;background:#F5C842;color:#0E1A33;display:grid;place-items:center;font-size:30px}.bar{flex:1;height:10px;border-radius:9px;background:rgba(242,230,202,.2)}.bar i{display:block;width:40%;height:100%;border-radius:9px;background:#F5C842}
-</style></head><body><div class="l"><div class="logo"><span class="cup">☕</span><span>English <i>Coffee</i> Break</span></div>
+</style></head><body><div class="l"><div class="logo"><span class="cup">☕</span><span>Lesson <i>Follow</i> Up</span></div>
 <p class="eb">FREE · NO LOGIN · A1 TO C1</p><h1>${k === 'all' ? 'All the <em>exercises</em>' : esc(name)}</h1><p class="sub">${k === 'all' ? 'Free English exercises by level and topic.' : 'Free English exercise. ' + esc(sub)}</p></div>
 ${card(name, d)}<p class="foot"><b>lessonfollowup.com</b> · exercises from real lessons</p></body></html>`; };
 (async () => {
