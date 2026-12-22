@@ -215,3 +215,13 @@ html.lf-night body .lv-list button.on,html.lf-night body .lv-board tr.me td{back
 html.lf-night body .lv-warn{background:#3A1F22;color:#FFC9C0}
 html.lf-night body .lv-qr{background:#fff}
 html.lf-night body{min-height:100vh}
+/* race: progress bar on the board */
+.lv-prog{display:inline-block;width:min(220px,28vw);height:12px;border-radius:99px;background:var(--sand);border:1px solid var(--line);overflow:hidden;vertical-align:middle}
+.lv-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--yellow),#FFE08A);transition:width .6s cubic-bezier(.3,1,.5,1)}
+.lv-board td small{color:var(--muted);font-weight:600}
+/* race: feedback line and wrong answer on the phone */
+.ph-fb{min-height:1.6em;margin:14px 0 0;font:700 19px "DM Sans",sans-serif;text-align:center}
+.ph-fb.ok{color:var(--yellow)}.ph-fb.no{color:#FFB3A6}
+.lv-o.wrong{border-color:var(--bad);background:rgba(192,57,43,.22);animation:lvshake .35s}
+@keyframes lvshake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@media (prefers-reduced-motion:reduce){.lv-o.wrong{animation:none}}
