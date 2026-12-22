@@ -48,10 +48,10 @@
     $('who').textContent = s.teacher.name ? s.teacher.name + ' (' + s.teacher.email + ')' : s.teacher.email;
     $('who2').textContent = $('who').textContent;
     applyHelp();
-    $('news2').checked = !!s.teacher.news;
+    $('news2').checked = !!s.teacher.news; $('results2').checked = s.teacher.emailResults !== false;
     T.api('/me').then(function (j) {
       T.saveSession({ token: s.token, teacher: j.teacher, admin: j.admin });
-      $('news2').checked = !!j.teacher.news;
+      $('news2').checked = !!j.teacher.news; $('results2').checked = j.teacher.emailResults !== false;
       $('tabs').hidden = false;
       if (j.admin) { $('tab-a').hidden = false; loadStats(); }
       document.dispatchEvent(new CustomEvent('lf-teacher-in', { detail: { mode: j.teacher.mode || null, admin: !!j.admin } }));
@@ -130,6 +130,10 @@
     var b = $('copynews'), t = newsEmails.join(', '), n = b.textContent;
     var done = function () { b.textContent = 'Copied ' + newsEmails.length + ' e-mails'; setTimeout(function () { b.textContent = n; }, 1800); };
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, function () {}); else done();
+  };
+  $('results2').onchange = function () {
+    var v = $('results2').checked;
+    T.api('/me', { method: 'POST', body: { emailResults: v } }).then(function (j) { var s = T.session(); s.teacher = j.teacher; T.saveSession(s); }).catch(function (e) { $('results2').checked = !v; alert(e.message); });
   };
   $('news2').onchange = function () {
     var v = $('news2').checked;

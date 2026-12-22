@@ -101,7 +101,7 @@ async function saveResult(env, share, o) {
   return st;
 }
 
-function publicTeacher(t) { return t && { email: t.email, name: t.name, news: !!t.news_ok, since: t.created_at, mode: t.mode || null }; } /* mode: "private" (own students) | "school" (classes) | null = not chosen yet */
+function publicTeacher(t) { return t && { email: t.email, name: t.name, news: !!t.news_ok, since: t.created_at, mode: t.mode || null, emailResults: t.results_email === 0 ? false : true }; } /* mode: "private" (own students) | "school" (classes) | null = not chosen yet */
 function publicShare(s) {
   return s && {
     code: s.code, group: s.group_id || null, student: s.student_id || null, kind: s.kind, title: s.title, url: s.url, label: s.label, created: s.created_at, active: !!s.active,
@@ -311,8 +311,13 @@ async function route(req, env) {
       "\n\n----\nHomework link: " + s.title + label +
       "\nYou get this e-mail because you shared this homework on lessonfollowup.com. The student typed the name above; it is not checked." +
       "\nSee your links or switch this one off: " + site + "/teacher.html";
-    try { await sendMail(env, s.t_email, subject + " · " + name, text); }
-    catch (e) { console.log("send failed", e.message); return fail(req, env, 502, "It didn't send. Try again in a moment."); }
+    /* the teacher can switch result e-mails off (migration 009): the result is then only on the dashboard. A result that cannot be saved there is still e-mailed. */
+    let mailOn = true;
+    if (b.sid || (b.name && oneLine(b.name, 60))) { try { const tr = await env.DB.prepare("SELECT results_email FROM teachers WHERE id = ?1").bind(s.teacher_id).first(); if (tr && tr.results_email === 0) mailOn = false; } catch (e) { /* migration 009 not run yet */ } }
+    if (mailOn) {
+      try { await sendMail(env, s.t_email, subject + " · " + name, text); }
+      catch (e) { console.log("send failed", e.message); return fail(req, env, 502, "It didn't send. Try again in a moment."); }
+    }
     /* the score only counts when it is a sensible pair of numbers; nothing else about the result is kept */
     const sc = b.score && typeof b.score === "object" ? b.score : null;
     const right = sc ? Number(sc.right) : NaN, total = sc ? Number(sc.total) : NaN;
@@ -354,7 +359,13 @@ async function route(req, env) {
     if (b.mode === "private" || b.mode === "school") { mode = b.mode; await env.DB.prepare("UPDATE teachers SET mode = ?2 WHERE id = ?1").bind(me.id, mode).run(); }
     let news = me.news_ok ? 1 : 0;
     if ("news" in b) { news = b.news ? 1 : 0; await env.DB.prepare("UPDATE teachers SET news_ok = ?2, news_ok_at = ?3 WHERE id = ?1").bind(me.id, news, now()).run(); }
-    return json(req, env, { teacher: publicTeacher({ ...me, news_ok: news, mode }) });
+    let re = me.results_email === 0 ? 0 : 1;
+    if ("emailResults" in b) {
+      re = b.emailResults ? 1 : 0;
+      try { await env.DB.prepare("UPDATE teachers SET results_email = ?2 WHERE id = ?1").bind(me.id, re).run(); }
+      catch (e) { return fail(req, env, 503, "This setting is not ready yet. Try again later."); }
+    }
+    return json(req, env, { teacher: publicTeacher({ ...me, news_ok: news, mode, results_email: re }) });
   }
   if (p === "/me" && M === "DELETE") {
     await env.DB.batch([
@@ -516,7 +527,8 @@ async function route(req, env) {
     const st = await env.DB.prepare("SELECT id, name, group_id FROM students WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id).first();
     if (!st) return fail(req, env, 404, "Student not found.");
     const r = await env.DB.prepare("SELECT r.code, s.title, s.label, s.url, r.right_n, r.total, r.wrong, r.mistakes, r.secs, r.attempts, r.at FROM results r JOIN shares s ON s.code = r.code WHERE r.student_id = ?1 AND s.teacher_id = ?2 ORDER BY r.at DESC LIMIT 200").bind(st.id, me.id).all();
-    return json(req, env, { student: st, results: (r.results || []).map((x) => ({ ...x, mistakes: safeList(x.mistakes) })) });
+    const gv = await env.DB.prepare("SELECT code, title, url, created_at FROM shares WHERE teacher_id = ?1 AND (student_id = ?2 OR (student_id IS NULL AND group_id = ?3)) ORDER BY created_at DESC LIMIT 100").bind(me.id, st.id, st.group_id || "-").all();
+    return json(req, env, { student: st, given: gv.results || [], results: (r.results || []).map((x) => ({ ...x, mistakes: safeList(x.mistakes) })) });
   }
 
   /* ---- private mode: one big table. Every student with note and group, and for one homework link who got it, who did it, who did not ---- */
