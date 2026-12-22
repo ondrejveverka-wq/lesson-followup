@@ -168,7 +168,7 @@ const ADD = {
     icon: 'tw/1f4bc.svg', icons: ['tw/1f4bc.svg', 'tw/23f0.svg', 'tw/1f4f1.svg', 'tw/2b50.svg'],
     pages: [
       [
-        'Martin was already twelve minutes late when he ran into the building. The interview was at ten, and it was ten past. He had a suit he did not like, a folder with his CV, and a very dry mouth.',
+        'Martin was already ten minutes late when he ran into the building. The interview was at ten, and it was ten past. He had a suit he did not like, a folder with his CV, and a very dry mouth.',
         'The lift was waiting on the [ground floor]. A woman in a grey jacket was standing inside, looking at her phone. “Fifth floor?” she asked, without looking up. “Fifth floor,” said Martin.',
         'The doors closed. The lift went up for about six seconds. Then there was a loud noise, a small jump, and everything went quiet.',
       ],
