@@ -115,3 +115,12 @@ button.lv-o:active{transform:scale(.985)}
 @media(prefers-reduced-motion:reduce){.lv-cup .lv-steam path{animation:none;opacity:.7}.lv-chip,.lv-pic,.lv-o.right,.lv-podium div{animation:none}.lv-mark path{animation:none;stroke-dashoffset:0}}
 .lv-o.right .lv-bar2{background:var(--yellow-d)}
 .lv-pic{border-radius:16px}
+.ph-res{padding:16px 18px}
+.ph-resrow{display:flex;gap:14px;align-items:center}
+.ph-resrow .lv-mark{width:54px;height:54px;margin:0;flex:none}
+.ph-resrow h2{margin:0}.ph-resrow p{margin:0}
+.ph-pen{color:var(--bad);font-weight:700;margin:10px 0 0}
+.ph-top{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line);display:grid;gap:4px}
+.ph-top li{display:flex;justify-content:space-between;padding:4px 8px;border-radius:8px}
+.ph-top li.me{background:#FFF3C4}
+.ph-top span{font-family:Gelasio,Georgia,serif;font-weight:700}

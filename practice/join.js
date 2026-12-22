@@ -129,15 +129,19 @@
   }
 
   function reveal() {
-    var m = st.me, c = h('div', 'lv-card');
-    if (!m.answered) c.append(UI.mark('no'), h('h2', '', 'No answer in time'));
-    else if (m.ok) c.append(UI.mark('ok'), h('h2', '', 'Correct! +' + m.pts + ' points'));
-    else c.append(UI.mark('no'), h('h2', '', 'Not this time'));
-    c.append(h('p', 'lv-sub', 'The answer: ' + st.q.options[st.correct]));
-    if (m.leftNow) c.append(h('div', 'lv-warn', 'You left the page during this question: −' + st.penaltyPoints + ' points.'));
-    app.append(c);
-    app.append(h('h2', '', 'Top 5'), (function () { var k = h('div', 'lv-card'); k.append(board(st.top)); return k; })());
-    app.append(h('p', 'lv-msg', 'Look at the board for the next question.'));
+    var m = st.me, c = h('div', 'lv-card ph-res'), top = h('div', 'ph-resrow');
+    var head = h('div');
+    if (!m.answered) { top.append(UI.mark('no')); head.append(h('h2', '', 'No answer in time')); }
+    else if (m.ok) { top.append(UI.mark('ok')); head.append(h('h2', '', 'Correct! +' + m.pts)); }
+    else { top.append(UI.mark('no')); head.append(h('h2', '', 'Not this time')); }
+    head.append(h('p', 'lv-msg', 'Answer: ' + st.q.options[st.correct]));
+    top.append(head); c.append(top);
+    if (m.leftNow) c.append(h('p', 'ph-pen', 'You left the page: −' + st.penaltyPoints + ' points.'));
+    var list = h('ol', 'ph-top');
+    st.top.slice(0, 3).forEach(function (r) { var li = h('li', r.name === m.name ? 'me' : ''); li.append(h('span', '', r.rank + '. ' + r.name), h('b', '', String(r.total))); list.append(li); });
+    if (m.rank > 3) { var me = h('li', 'me'); me.append(h('span', '', m.rank + '. ' + m.name), h('b', '', String(m.total))); list.append(me); }
+    c.append(list);
+    app.append(c, h('p', 'lv-msg', 'Look at the board for the next question.'));
   }
   function board(rows) {
     var t = h('table', 'lv-board'), hd = h('tr');
