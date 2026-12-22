@@ -33,7 +33,8 @@ export async function handleGames(req, env, p, M, h) {
     if (!me) return fail(req, env, 401, "Please sign in again.");
     if (await bump(env, "gm:" + me.id + ":" + new Date().toISOString().slice(0, 10), 2 * 86400) > cap(env, "GAMES_PER_DAY", 40)) return fail(req, env, 429, "That is a lot of games for one day.");
     const b = await body(req);
-    const qs = Array.isArray(b.qs) ? b.qs.slice(0, MAX_Q).map((x) => ({ q: clean(x && x.q, 300), options: Array.isArray(x && x.options) ? x.options.slice(0, 4).map((o) => clean(o, 120)) : [] })) : [];
+    const pic = (v) => (/^img\/(tw\/)?[A-Za-z0-9._-]{1,80}\.(jpg|jpeg|png|svg|webp)$/.test(String(v || "")) ? String(v) : "");
+    const qs = Array.isArray(b.qs) ? b.qs.slice(0, MAX_Q).map((x) => ({ q: clean(x && x.q, 300), img: pic(x && x.img), options: Array.isArray(x && x.options) ? x.options.slice(0, 4).map((o) => clean(o, 120)) : [] })) : [];
     const key = Array.isArray(b.key) ? b.key.slice(0, MAX_Q).map((k) => parseInt(k, 10)) : [];
     if (qs.length < 2 || qs.length !== key.length || qs.some((x, i) => !x.q || x.options.length < 2 || x.options.some((o) => !o) || !(key[i] >= 0 && key[i] < x.options.length))) return fail(req, env, 400, "Those questions can't be used for a game.");
     const secs = Math.min(60, Math.max(8, parseInt(b.secs, 10) || 20));
@@ -43,8 +44,8 @@ export async function handleGames(req, env, p, M, h) {
       if (!(await env.DB.prepare("SELECT 1 AS x FROM games WHERE code = ?1").bind(t).first())) c = t;
     }
     if (!c) return fail(req, env, 503, "Try again in a moment.");
-    await env.DB.prepare("INSERT INTO games (code, teacher_id, ex_id, title, n, secs, qs, key, created_at) VALUES (?1,?2,?3,?4,?5,?6,?7,?8,?9)")
-      .bind(c, me.id, clean(b.ex, 120), clean(b.title, 120), qs.length, secs, JSON.stringify(qs), JSON.stringify(key), now()).run();
+    await env.DB.prepare("INSERT INTO games (code, teacher_id, ex_id, title, n, secs, qs, key, created_at, icon) VALUES (?1,?2,?3,?4,?5,?6,?7,?8,?9,?10)")
+      .bind(c, me.id, clean(b.ex, 120), clean(b.title, 120), qs.length, secs, JSON.stringify(qs), JSON.stringify(key), now(), pic(b.icon)).run();
     return json(req, env, { code: c });
   }
   if (!/^\d{5}$/.test(code || "")) return fail(req, env, 404, "No game with that code.");
@@ -66,13 +67,13 @@ export async function handleGames(req, env, p, M, h) {
     const reveal = g.state === "reveal" || g.state === "end";
     const row = (x, i) => ({ rank: i + 1, name: x.name, total: total(x), correct: x.correct, leaves: x.leaves, penalty: x.penalty, ...(host ? { pid: x.pid, answered: answered.has(x.pid), left: x.lq === cur && cur >= 0 } : {}) });
     const out = {
-      code, title: g.title, n: g.n, secs: g.secs, state: g.state, qi: g.qi, players: players.length, serverNow: Date.now(),
+      code, title: g.title, icon: g.icon || "", n: g.n, secs: g.secs, state: g.state, qi: g.qi, players: players.length, serverNow: Date.now(),
       answered: answered.size,
       top: (host || g.state === "end" ? players : players.slice(0, 5)).map(row),
       penaltyPoints: LEAVE_PENALTY,
     };
     if (cur >= 0 && (g.state === "q" || reveal)) {
-      out.q = { q: qs[cur].q, options: qs[cur].options };
+      out.q = { q: qs[cur].q, img: qs[cur].img || "", options: qs[cur].options };
       out.left = g.state === "q" ? Math.max(0, g.qstart + g.secs * 1000 - Date.now()) : 0;
     }
     if (reveal && cur >= 0) {

@@ -4,7 +4,8 @@
   'use strict';
   var T = window.lfTeacher, EX = window.EXERCISES || {};
   var app = document.getElementById('app');
-  var SHAPES = ['▲', '◆', '●', '■'];
+  var LETTERS = ['A', 'B', 'C', 'D'];
+  var UI = window.LFLive;
   var game = null;      /* {code} once a room is open */
   var st = null;        /* last state from the server */
   var deadline = 0;     /* when the question time ends, by this computer's clock */
@@ -14,6 +15,7 @@
   function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function clear() { app.textContent = ''; }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function pic(n) { return n ? (n.indexOf('.') >= 0 ? 'img/' + n : 'img/' + n + '.jpg') : ''; }
   function call(path, opt) { return T.api(path, opt); }
 
   /* exercises that can be played as a quiz: every item has a question and 2 to 4 text options, one right */
@@ -27,7 +29,7 @@
     clear();
     if (!T || !T.on || !T.signedIn()) {
       var c = h('div', 'lv-card');
-      c.append(h('h1', '', 'Quiz Live'), h('p', 'lv-sub', 'A class game: students scan a QR code, type their name and answer together. You run it from here, so you need to be signed in as a teacher.'));
+      var t0 = h('h1'); t0.append('Quiz ', h('em', '', 'Live')); c.append(t0, h('p', 'lv-sub', 'A class game: students scan a QR code, type their name and answer together. You run it from here, so you need to be signed in as a teacher.'));
       var a = h('a', 'lv-btn', 'Sign in as a teacher'); a.href = '../teacher.html'; a.style.textDecoration = 'none'; a.style.display = 'inline-block';
       c.append(a); app.append(c); return;
     }
@@ -38,7 +40,7 @@
     clear();
     var list = Object.keys(EX).filter(function (k) { return usable(EX[k]); }).map(function (k) { return { id: k, e: EX[k] }; });
     var sel = null;
-    app.append(h('h1', '', 'Quiz Live'), h('p', 'lv-sub', 'Pick a multiple-choice exercise. Your students answer on their phones, you show the question on the board. Fast and right = more points.'));
+    var t1 = h('h1'); t1.append('Pick a quiz, play it ', h('em', '', 'together'), '.'); app.append(t1, h('p', 'lv-sub', 'Your students answer on their phones, you show the question on the board. Right and fast earns more points.'));
     var card = h('div', 'lv-card');
     var q = h('input', 'lv-in'); q.type = 'search'; q.placeholder = 'Search: past simple, travel, B1…'; q.style.width = '100%'; q.setAttribute('aria-label', 'Search exercises');
     var ul = h('ul', 'lv-list');
@@ -56,6 +58,7 @@
       shown.forEach(function (x) {
         var li = h('li'), b = h('button'); b.type = 'button';
         if (sel === x.id) b.className = 'on';
+        if (x.e.icon) { var ic = h('img'); ic.src = pic(x.e.icon); ic.alt = ''; b.append(ic); }
         b.append(h('b', '', x.e.title), h('small', '', (x.e.level || '') + ' · ' + x.e.items.length + ' questions'));
         b.onclick = function () { sel = x.id; go.disabled = false; paint(); };
         li.append(b); ul.append(li);
@@ -66,15 +69,15 @@
       var e = EX[sel], n = Math.min(parseInt(nSel.value, 10), e.items.length);
       var items = shuffle(e.items).slice(0, n).map(function (it) {
         var order = shuffle(it.options.map(function (_, i) { return i; })); /* shuffled answers, so a neighbour's phone is no help */
-        return { q: it.q, options: order.map(function (i) { return it.options[i]; }), right: order.indexOf(it.answer) };
+        return { q: it.q, img: pic(it.img), options: order.map(function (i) { return it.options[i]; }), right: order.indexOf(it.answer) };
       });
       go.disabled = true; err.hidden = true;
-      call('/games', { method: 'POST', body: { ex: sel, title: e.title, secs: parseInt(sSel.value, 10), qs: items.map(function (x) { return { q: x.q, options: x.options }; }), key: items.map(function (x) { return x.right; }) } })
-        .then(function (r) { game = { code: r.code, title: e.title }; revealed = -1; st = null; chosen = null; lobby(); begin(); })
+      call('/games', { method: 'POST', body: { ex: sel, title: e.title, icon: pic(e.icon), secs: parseInt(sSel.value, 10), qs: items.map(function (x) { return { q: x.q, img: x.img, options: x.options }; }), key: items.map(function (x) { return x.right; }) } })
+        .then(function (r) { game = { code: r.code, title: e.title, icon: pic(e.icon) }; revealed = -1; st = null; chosen = null; lobby(); begin(); })
         .catch(function (x) { err.textContent = x.message; err.hidden = false; go.disabled = false; });
     };
     card.append(q, ul, opts, err); app.append(card);
-    var tip = h('p', 'lv-msg', 'Only multiple-choice exercises appear here. More game types come later.'); app.append(tip);
+    var tip = h('p', 'lv-msg', 'Only multiple-choice quizzes appear here. More games are coming.'); app.append(tip);
   }
 
   /* ---------- polling ---------- */
@@ -112,10 +115,12 @@
   function chips(box) {
     box.textContent = '';
     (st ? st.top : []).forEach(function (p) {
-      var c = h('span', 'lv-chip', p.name), x = h('button', '', '✕'); x.type = 'button'; x.title = 'Remove ' + p.name; x.setAttribute('aria-label', 'Remove ' + p.name);
+      var c = h('span', 'lv-chip', p.name), x = h('button', '', '×'); x.type = 'button'; x.title = 'Remove ' + p.name; x.setAttribute('aria-label', 'Remove ' + p.name);
       x.onclick = function () { call('/games/' + game.code + '/kick', { method: 'POST', body: { pid: p.pid } }).then(tick); };
       c.append(x); box.append(c);
     });
+    var cn = document.getElementById('cnt'); if (cn) cn.textContent = st && st.players ? st.players + (st.players === 1 ? ' player is in' : ' players are in') : 'Waiting for the first player…';
+    var cu = document.getElementById('lobbycup'); if (cu) UI.setLevel(cu, Math.min(1, ((st && st.players) || 0) / 20 + 0.08));
   }
   function lobby() {
     clear();
@@ -125,12 +130,14 @@
     var qr = h('div', 'lv-qr'); qr.innerHTML = q.createSvgTag({ cellSize: 8, margin: 1, scalable: true });
     left.append(qr);
     var right = h('div');
-    right.append(h('h1', '', game.title), h('p', 'lv-sub', 'Scan the QR code, or go to this page and type the number:'), h('p', 'lv-code', game.code), h('p', 'lv-url', joinUrl().replace(/^https?:\/\//, '').replace(/\?.*/, '')));
-    var who = h('p', 'lv-msg'); who.id = 'cnt';
-    var box = h('div', 'lv-chips'); box.id = 'chips'; chips(box);
+    var lh = h('div', 'lv-head'); if (game.icon) { var gi = h('img', 'lv-pic'); gi.src = game.icon; gi.alt = ''; gi.style.cssText = 'width:44px;height:44px;animation:none'; lh.append(gi); } lh.append(h('span', 'lv-lab', game.title)); right.append(lh);
+    var t = h('h1'); t.append('Scan with your phone, ', h('em', '', 'join'), '.'); right.append(t);
+    right.append(h('p', 'lv-sub', 'Or open this page and type the number:'), h('p', 'lv-code', game.code), h('p', 'lv-url', joinUrl().replace(/^https?:\/\//, '').replace(/\?.*/, '')));
+    var who = h('div', 'lv-who'); var cp = UI.cup(0.1); cp.id = 'lobbycup'; var wt = h('p', 'lv-msg'); wt.id = 'cnt'; who.append(cp, wt);
+    var box = h('div', 'lv-chips'); box.id = 'chips';
     var go = h('button', 'lv-btn big', 'Start the game'); go.onclick = function () { go.disabled = true; act('start'); };
-    right.append(h('h2', '', 'Players'), box);
-    right.append(h('div', 'lv-note', 'Tell students: stay on the game page. If you leave it during a question, you lose ' + ((st && st.penaltyPoints) || 200) + ' points, and I can see it.'));
+    right.append(who, box); chips(box);
+    right.append(h('div', 'lv-note', 'Tell your students: stay on the game page. If you leave it during a question, you lose ' + ((st && st.penaltyPoints) || 200) + ' points, and I can see it.'));
     var row = h('div', 'lv-row'); row.append(go);
     var cancel = h('button', 'lv-btn ghost', 'Close this game'); cancel.onclick = function () { if (confirm('Close this game?')) { act('end').then(function () { stop(); pick(); }); } };
     row.append(cancel);
@@ -149,20 +156,25 @@
   }
   function question(reveal) {
     clear(); clearInterval(timer);
-    var head = h('div', 'lv-row');
-    head.append(h('span', 'lv-brand', 'Question ' + (st.qi + 1) + ' of ' + st.n), h('span', 'lv-sp'));
+    var head = h('div', 'lv-head');
+    head.append(h('span', 'lv-lab', 'Question ' + (st.qi + 1) + ' of ' + st.n), h('span', 'lv-sp'));
     if (!reveal) { var s = h('b', '', ''); s.id = 'sec'; head.append(s); }
     app.append(head);
     if (!reveal) { var tm = h('div', 'lv-timer'), f = h('i'); f.id = 'fill'; tm.append(f); app.append(tm); }
-    app.append(h('p', 'lv-q', st.q.q));
+    var qr = h('div', 'lv-qrow'); qr.append(h('p', 'lv-q', st.q.q));
+    if (st.q.img) { var im = h('img', 'lv-pic'); im.src = st.q.img; im.alt = ''; qr.append(im); }
+    app.append(qr);
     var o = h('div', 'lv-opts board');
+    var tot = reveal ? (st.counts || []).reduce(function (a, b) { return a + b; }, 0) : 0;
     st.q.options.forEach(function (t, i) {
-      var d = h('div', 'lv-o c' + i, t); d.dataset.shape = SHAPES[i];
-      if (reveal) { if (i === st.correct) d.classList.add('right'); else d.classList.add('dim'); d.append(h('span', 'lv-n', String((st.counts || [])[i] || 0))); }
+      var d = h('div', 'lv-o');
+      if (reveal) { d.style.setProperty('--p', (tot ? Math.round(100 * (st.counts[i] || 0) / tot) : 0) + '%'); d.append(h('span', 'lv-bar2')); }
+      d.append(h('span', 'lv-l', LETTERS[i]), h('span', 'lv-t', t));
+      if (reveal) { d.classList.add(i === st.correct ? 'right' : 'dim'); d.append(h('span', 'lv-n', String((st.counts || [])[i] || 0))); }
       o.append(d);
     });
     app.append(o);
-    var foot = h('div', 'lv-row'); foot.style.marginTop = '18px';
+    var foot = h('div', 'lv-row'); foot.style.marginTop = '20px';
     if (!reveal) {
       var a = h('span', 'lv-msg', st.answered + ' of ' + st.players + ' answered'); a.id = 'ans';
       var rv = h('button', 'lv-btn ghost', 'Show the answer'); rv.onclick = function () { revealed = st.qi; act('reveal'); };
@@ -171,14 +183,15 @@
     } else {
       var last = st.qi + 1 >= st.n;
       var nx = h('button', 'lv-btn big', last ? 'Finish: show the results' : 'Next question →'); nx.onclick = function () { nx.disabled = true; act('next'); };
-      app.append(h('h2', '', 'Top 5'), table(st.top.slice(0, 5), false));
-      foot.append(h('span', 'lv-sp'), nx); app.append(foot);
+      app.append(h('h2', '', 'Top 5'), h('div', 'lv-card', null), foot);
+      app.querySelector('.lv-card').append(table(st.top.slice(0, 5), false));
+      foot.append(h('span', 'lv-sp'), nx);
     }
   }
 
   function table(rows, full) {
     var t = h('table', 'lv-board'), hd = h('tr');
-    ['#', 'Name', 'Points', 'Right'].concat(full ? ['Left the page'] : []).forEach(function (x, i) { var c = h('th', i > 1 ? 'n' : '', x); if (i > 1) c.style.textAlign = 'right'; hd.append(c); });
+    ['#', 'Name', 'Points', 'Right'].concat(full ? ['Left the page'] : []).forEach(function (x, i) { hd.append(h('th', i > 1 ? 'n' : '', x)); });
     t.append(hd);
     rows.forEach(function (r) {
       var tr = h('tr');
@@ -192,9 +205,9 @@
   /* ---------- 4. the end ---------- */
   function finish() {
     clear(); clearInterval(timer); clearInterval(poll);
-    app.append(h('h1', '', 'Results'), h('p', 'lv-sub', game.title + ' · ' + st.n + ' questions · ' + st.top.length + ' players'));
+    var t = h('h1'); t.append('Well ', h('em', '', 'brewed'), '!'); app.append(t, h('p', 'lv-sub', game.title + ' · ' + st.n + ' questions · ' + st.top.length + ' players'));
     var pod = h('div', 'lv-podium');
-    [1, 0, 2].forEach(function (i) { var r = st.top[i]; if (!r) return; var d = h('div', 'p' + (i + 1)); d.append(h('b', '', r.name), h('span', '', r.total + ' points')); pod.append(d); });
+    [1, 0, 2].forEach(function (i) { var r = st.top[i]; if (!r) return; var d = h('div', 'p' + (i + 1)); if (i === 0) d.append(UI.cup(1, 'sm')); d.append(h('b', '', r.name), h('span', '', r.total + ' points')); pod.append(d); });
     app.append(pod);
     var c = h('div', 'lv-card'); c.append(table(st.top, true));
     if (st.top.some(function (r) { return r.leaves; })) c.append(h('p', 'lv-msg', 'Points were taken off for leaving the game page during a question (' + st.penaltyPoints + ' per question).'));

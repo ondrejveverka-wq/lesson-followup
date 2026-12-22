@@ -4,7 +4,8 @@
   'use strict';
   var API = 'https://lessonfollowup-teachers.onrejveverka.workers.dev';
   var app = document.getElementById('app');
-  var SHAPES = ['▲', '◆', '●', '■'];
+  var LETTERS = ['A', 'B', 'C', 'D'];
+  var UI = window.LFLive;
   var code = (new URLSearchParams(location.search).get('g') || '').replace(/\D/g, '').slice(0, 5);
   var pid = '', myName = '', st = null, deadline = 0, poll = null, timer = null, sent = -1, warned = -1, sending = false;
 
@@ -21,7 +22,7 @@
   function ask() {
     clear(); stopAll();
     var c = h('div', 'lv-card');
-    c.append(h('h1', '', 'Join the game'), h('p', 'lv-sub', 'Type the number from the board.'));
+    var t0 = h('h1'); t0.append('Join the ', h('em', '', 'game')); c.append(t0, h('p', 'lv-sub', 'Type the number from the board.'));
     var inp = h('input', 'lv-in'); inp.inputMode = 'numeric'; inp.maxLength = 5; inp.placeholder = '12345'; inp.autocomplete = 'off'; inp.style.width = '100%'; inp.style.fontSize = '32px'; inp.setAttribute('aria-label', 'Game number');
     var go = h('button', 'lv-btn big', 'Next'); go.style.marginTop = '14px'; go.style.width = '100%';
     var err = h('p', 'lv-err'); err.hidden = true;
@@ -41,7 +42,7 @@
     if (pid) { myName = ls('lf-game-name') || 'you'; return run(); }
     clear();
     var c = h('div', 'lv-card');
-    c.append(h('h1', '', 'Who are you?'), h('p', 'lv-sub', 'Type your name. If you prefer, a nickname is fine too.'));
+    var t1 = h('h1'); t1.append('Who ', h('em', '', 'are'), ' you?'); c.append(t1, h('p', 'lv-sub', 'Type your name. A nickname is fine too.'));
     var inp = h('input', 'lv-in'); inp.maxLength = 24; inp.placeholder = 'Your name'; inp.autocomplete = 'given-name'; inp.style.width = '100%'; inp.style.fontSize = '24px'; inp.value = ls('lf-game-name') || ''; inp.setAttribute('aria-label', 'Your name or nickname');
     var go = h('button', 'lv-btn big', 'Join'); go.style.marginTop = '14px'; go.style.width = '100%';
     var err = h('p', 'lv-err'); err.hidden = true;
@@ -81,7 +82,8 @@
 
   function statline() {
     var d = h('div', 'ph-stat'); d.id = 'stat';
-    d.append(h('span', '', st.me.name), h('span', '', st.me.total + ' points' + (st.me.penalty ? ' (−' + st.me.penalty + ' for leaving the page)' : '')), h('span', '', '#' + st.me.rank));
+    var pts = h('span'); pts.append(h('b', '', st.me.total + ' points'), st.me.penalty ? ' (−' + st.me.penalty + ' for leaving the page)' : '');
+    d.append(h('span', '', st.me.name), pts, h('span', '', '#' + st.me.rank));
     return d;
   }
   function updateStat() { var s = document.getElementById('stat'); if (s) s.replaceWith(statline()); }
@@ -90,7 +92,9 @@
     clearInterval(timer);
     clear();
     if (st.state === 'lobby') {
-      var c = h('div', 'lv-card'); c.append(h('h1', '', 'You are in!'), h('p', 'lv-sub', myName + ', wait for your teacher to start. ' + st.players + ' player' + (st.players === 1 ? '' : 's') + ' so far.'), h('div', 'lv-note', 'Stay on this page. Leaving it during a question costs ' + st.penaltyPoints + ' points, and your teacher sees it.'));
+      var c = h('div', 'lv-card'), t = h('h1'); t.append('You are ', h('em', '', 'in'), '!');
+      var w = h('div', 'ph-wait'); w.append(UI.cup(0.6, 'sm'), h('span', '', myName + ', wait for your teacher to start. ' + st.players + ' player' + (st.players === 1 ? '' : 's') + ' so far.'));
+      c.append(t, w, h('div', 'lv-note', 'Stay on this page. Leaving it during a question costs ' + st.penaltyPoints + ' points, and your teacher sees it.'));
       app.append(c); return;
     }
     app.append(statline());
@@ -101,21 +105,24 @@
 
   function question() {
     if (st.me.leftNow) { app.append(h('div', 'lv-warn', 'You left the game page during this question: −' + st.penaltyPoints + ' points. Your teacher can see it. Please stay on this page.')); warned = st.qi; }
+    app.append(h('div', 'lv-head', null)); app.lastChild.append(h('span', 'lv-lab', 'Question ' + (st.qi + 1) + ' of ' + st.n));
     var tm = h('div', 'lv-timer'), f = h('i'); f.id = 'fill'; tm.append(f); app.append(tm);
-    app.append(h('p', 'lv-q', st.q.q));
+    var qr = h('div', 'lv-qrow'); qr.append(h('p', 'lv-q', st.q.q));
+    if (st.q.img) { var im = h('img', 'lv-pic'); im.src = st.q.img; im.alt = ''; qr.append(im); }
+    app.append(qr);
     var o = h('div', 'lv-opts');
     st.q.options.forEach(function (t, i) {
-      var b = h('button', 'lv-o c' + i, t); b.type = 'button'; b.dataset.shape = SHAPES[i];
+      var b = h('button', 'lv-o'); b.type = 'button'; b.append(h('span', 'lv-l', LETTERS[i]), h('span', 'lv-t', t));
       if (st.me.answered) { b.disabled = true; if (st.me.choice === i) b.classList.add('mine'); else b.classList.add('dim'); }
       b.onclick = function () {
         if (sending || st.me.answered) return; sending = true;
-        o.querySelectorAll('button').forEach(function (x) { x.disabled = true; }); b.classList.add('mine');
+        o.querySelectorAll('button').forEach(function (x) { x.disabled = true; if (x !== b) x.classList.add('dim'); }); b.classList.add('mine');
         api('/games/' + code + '/answer', { method: 'POST', body: { pid: pid, q: st.qi, choice: i } }).catch(function () {}).then(function () { sending = false; tick(); });
       };
       o.append(b);
     });
     app.append(o);
-    if (st.me.answered) app.append(h('p', 'lv-msg', 'Answer sent. Wait for the others…'));
+    if (st.me.answered) { var w = h('div', 'ph-wait'); w.append(UI.cup(0.7, 'sm'), h('span', '', 'Answer sent. Waiting for the others…')); app.append(w); }
     var total = st.secs * 1000;
     function upd() { var fl = document.getElementById('fill'); if (fl) fl.style.width = Math.round(100 * Math.max(0, deadline - Date.now()) / total) + '%'; }
     upd(); timer = setInterval(upd, 250);
@@ -123,27 +130,30 @@
 
   function reveal() {
     var m = st.me, c = h('div', 'lv-card');
-    if (!m.answered) { c.append(h('div', 'ph-big ph-no', '⏱'), h('h2', '', 'No answer in time')); }
-    else if (m.ok) { c.append(h('div', 'ph-big ph-ok', '✓'), h('h2', '', 'Correct! +' + m.pts)); }
-    else c.append(h('div', 'ph-big ph-no', '✗'), h('h2', '', 'Not this time'));
+    if (!m.answered) c.append(UI.mark('no'), h('h2', '', 'No answer in time'));
+    else if (m.ok) c.append(UI.mark('ok'), h('h2', '', 'Correct! +' + m.pts + ' points'));
+    else c.append(UI.mark('no'), h('h2', '', 'Not this time'));
     c.append(h('p', 'lv-sub', 'The answer: ' + st.q.options[st.correct]));
     if (m.leftNow) c.append(h('div', 'lv-warn', 'You left the page during this question: −' + st.penaltyPoints + ' points.'));
     app.append(c);
-    app.append(h('h2', '', 'Top 5'), board(st.top));
+    app.append(h('h2', '', 'Top 5'), (function () { var k = h('div', 'lv-card'); k.append(board(st.top)); return k; })());
     app.append(h('p', 'lv-msg', 'Look at the board for the next question.'));
   }
   function board(rows) {
     var t = h('table', 'lv-board'), hd = h('tr');
-    ['#', 'Name', 'Points'].forEach(function (x, i) { var c = h('th', i > 1 ? 'n' : '', x); if (i > 1) c.style.textAlign = 'right'; hd.append(c); }); t.append(hd);
-    rows.forEach(function (r) { var tr = h('tr', r.name === st.me.name ? 'me' : ''); tr.append(h('td', '', String(r.rank)), h('td', '', r.name + (r.leaves ? ' ⚠' : '')), h('td', 'n', String(r.total))); t.append(tr); });
+    ['#', 'Name', 'Points'].forEach(function (x, i) { hd.append(h('th', i > 1 ? 'n' : '', x)); }); t.append(hd);
+    rows.forEach(function (r) { var tr = h('tr', r.name === st.me.name ? 'me' : ''); tr.append(h('td', '', String(r.rank)), h('td', '', r.name), h('td', 'n' + (r.leaves ? ' pen' : ''), String(r.total) + (r.leaves ? ' (−' + r.penalty + ')' : ''))); t.append(tr); });
     return t;
   }
   function finish() {
     clearInterval(poll);
-    var m = st.me, c = h('div', 'lv-card');
-    c.append(h('h1', '', m.rank === 1 ? '🏆 You won!' : 'Game over'), h('p', 'lv-sub', 'You finished #' + m.rank + ' of ' + st.players + ' with ' + m.total + ' points.'));
+    var m = st.me, c = h('div', 'lv-card'), t = h('h1');
+    if (m.rank === 1) t.append('You ', h('em', '', 'won'), '!'); else t.append('Game ', h('em', '', 'over'));
+    c.append(t, h('p', 'lv-sub', 'You finished #' + m.rank + ' of ' + st.players + ' with ' + m.total + ' points.'));
+    if (m.rank === 1) c.append(UI.cup(1, ''));
     if (m.penalty) c.append(h('div', 'lv-warn', 'You lost ' + m.penalty + ' points for leaving the page (' + m.leaves + ' question' + (m.leaves === 1 ? '' : 's') + ').'));
-    app.append(c, board(st.top.slice(0, 10)));
+    var k = h('div', 'lv-card'); k.append(board(st.top.slice(0, 10)));
+    app.append(c, k);
     ls('lf-game-pid-' + code, null);
   }
 
