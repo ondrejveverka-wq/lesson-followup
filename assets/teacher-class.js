@@ -27,7 +27,15 @@
   $('mode-private').onclick = function () { chooseMode('private'); };
   $('mode-school').onclick = function () { chooseMode('school'); };
 
-  document.addEventListener('lf-teacher-in', function (ev) { setMode((ev.detail && ev.detail.mode) || null); if ($('tab-c')) $('tab-c').click(); });
+  /* start loading at once from the saved session (the mode is remembered there), instead of waiting for the server's answer about the account first */
+  var early = null;
+  document.addEventListener('lf-teacher-in', function (ev) {
+    var m = (ev.detail && ev.detail.mode) || null;
+    setMode(m);
+    if (early && early === m) { early = null; return; } /* already loading this */
+    early = null; if ($('tab-c')) $('tab-c').click();
+  });
+  try { var s0 = T.session(); if (s0 && s0.teacher && s0.teacher.mode) { early = s0.teacher.mode; setMode(early); setTimeout(function () { if (early) open(); }, 0); } } catch (e) { /* no saved session */ }
 
   /* ---------- loading ---------- */
   function loadAll() {
