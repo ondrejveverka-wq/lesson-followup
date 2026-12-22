@@ -236,3 +236,15 @@ html:not(#z):not(#z) body.is-play .playstage .workex{margin-top:0;margin-bottom:
 html:not(#z):not(#z) body.is-play .stepno{white-space:nowrap}
 html:not(#z):not(#z) body.is-play .stepnav{flex-wrap:nowrap;gap:8px}
 html:not(#z):not(#z) body.is-play .stepnav .btn{white-space:nowrap}
+/* new-class banner: pill the size of the "Review mistakes" button, full width when alone, two side by side, red = beginners, green = advanced (22 Dec 2026) */
+html:not(#z):not(#z) body .newpills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:18px 0 6px}
+html:not(#z):not(#z) body a.np,html:not(#z):not(#z) body a.np:visited{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 22px;border-radius:999px;border:0;box-shadow:0 4px 0 var(--npe,#174630);color:#fff!important;font:700 17px/1.2 "DM Sans",Inter,sans-serif;text-decoration:none!important;transition:transform .15s,box-shadow .15s}
+html:not(#z):not(#z) body a.np-green{background:#1F5A3C;--npe:#143B28}
+html:not(#z):not(#z) body a.np-red{background:#9B2D2D;--npe:#6E1F1F}
+html:not(#z):not(#z) body a.np:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--npe)}
+html:not(#z):not(#z) body a.np:active{transform:translateY(2px);box-shadow:0 2px 0 var(--npe)}
+html:not(#z):not(#z) body a.np .np-new{flex:none;background:#F5C842;color:#0E1A33;border-radius:99px;padding:3px 11px;font-size:13px;letter-spacing:.02em}
+html:not(#z):not(#z) body a.np .np-t{flex:1;min-width:0}
+html:not(#z):not(#z) body a.np .np-t i{font-style:normal;font-weight:500;opacity:.92;margin-left:6px}
+html:not(#z):not(#z) body a.np .np-go{flex:none;font-size:26px;line-height:1;color:#F5C842}
+@media (max-width:560px){html:not(#z):not(#z) body a.np{padding:0 16px;font-size:16px}html:not(#z):not(#z) body a.np .np-t i{display:block;margin:2px 0 0;font-size:13px}html:not(#z):not(#z) body a.np{min-height:60px}}
