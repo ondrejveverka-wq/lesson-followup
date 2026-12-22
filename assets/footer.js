@@ -48,6 +48,7 @@
     'html body a.lf-acct:hover{border-color:#F5C842;color:#F5C842!important;text-decoration:none!important}html body a.lf-acct:focus-visible{outline:3px solid #F5C842;outline-offset:2px}' +
     'html body a.lf-acct.on{color:#F5C842!important}html body a.lf-acct svg{flex:none}html body a.lf-acct span{overflow:hidden;text-overflow:ellipsis}' +
     '@media (max-width:700px){html body a.lf-acct{top:9px;left:10px;height:36px;padding:0 11px;font-size:13px;gap:6px;max-width:calc(100vw - 164px)}html body .topswitch{justify-content:flex-end!important;padding-right:56px!important}}' +
+    '@media (max-width:520px){html body a.lf-acct{width:36px;padding:0!important;justify-content:center;gap:0!important}html body a.lf-acct span{display:none}html body .topswitch{padding-right:56px!important}}' +
     'body.present a.lf-acct,body.lfpresent a.lf-acct{display:none!important}@media print{a.lf-acct{display:none!important}}' +
     '@media (max-width:700px){html body .ecb-mode{top:9px!important;bottom:auto!important;left:auto!important;right:10px!important;width:36px!important;height:36px!important;font-size:17px!important;box-shadow:none!important}}';
   /* private visit counts, cookie-free (assets/stats.js, 9 Dec 2026) */
@@ -94,20 +95,22 @@
     var seen; try { seen = localStorage.getItem('lf-ok2'); } catch (e) { return; }
     if (seen || document.querySelector('.lfok') || window.self !== window.top) return;
     var st = document.createElement('style');
-    st.textContent = '.lfok{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:80;width:min(640px,calc(100% - 24px));display:flex;gap:14px;align-items:center;background:#0E1A33;color:#F2E6CA;border:1px solid #2C3F69;border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px -16px rgba(0,0,0,.55);font:15px/1.45 "DM Sans",Inter,system-ui,sans-serif;animation:lfokin .45s ease-out both}' +
-      '.lfok p{margin:0;flex:1}.lfok a,.lfok a:visited{color:#F5C842!important;text-decoration:underline}.lfok button{flex:none;border:0;border-radius:12px;background:#F5C842;color:#0E1A33;font:700 15px "DM Sans",Inter,sans-serif;padding:11px 20px;cursor:pointer}' +
-      '@keyframes lfokin{from{opacity:0;transform:translate(-50%,16px)}}@media(max-width:520px){.lfok{bottom:10px;font-size:13.5px;padding:12px;gap:10px}.lfok button{padding:10px 14px;font-size:14px}}@media print{.lfok{display:none}}';
+    st.textContent = '.lfok{position:fixed;left:0;right:0;bottom:0;z-index:80;display:flex;gap:12px;align-items:center;justify-content:center;background:#0E1A33;color:#F2E6CA;border-top:1px solid #2C3F69;padding:7px 12px;font:13px/1.35 "DM Sans",Inter,system-ui,sans-serif;animation:lfokin .4s ease both;transition:opacity .5s}' +
+      '.lfok.out{opacity:0}.lfok p{margin:0}.lfok a,.lfok a:visited{color:#F5C842!important;text-decoration:underline}.lfok button{flex:none;border:0;border-radius:8px;background:transparent;color:#F2E6CA;font:700 13px "DM Sans",Inter,sans-serif;padding:4px 10px;cursor:pointer;border:1px solid #2C3F69}' +
+      '@keyframes lfokin{from{opacity:0}}@media print{.lfok{display:none}}';
     document.head.append(st);
     var b = document.createElement('div'); b.className = 'lfok'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'About cookies'); b.setAttribute('translate', 'no');
-    b.innerHTML = '<p>No cookies, no ads, no personal data. I only count visits anonymously, to see which exercises are used. Your coffee card and settings stay in this browser. <a href="' + R + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
-    b.querySelector('button').onclick = function () { try { localStorage.setItem('lf-ok2', '1'); } catch (e) {} b.remove(); };
+    b.innerHTML = '<p>No cookies, no ads, no personal data. Visits are counted anonymously. <a href="' + R + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
+    /* one slim line; it also fades away by itself after 8 seconds and is then remembered as seen (22 Dec 2026) */
+    function done() { try { localStorage.setItem('lf-ok2', '1'); } catch (e) {} b.classList.add('out'); setTimeout(function () { b.remove(); }, 500); }
+    b.querySelector('button').onclick = done; setTimeout(done, 8000);
     document.body.append(b);
     /* lesson pages on phones have the round dark-mode button at the bottom left: keep the notice above it (test 10 Dec) */
     function lift() {
       var t = document.querySelector('.lf-theme'); b.style.bottom = '';
       if (t && getComputedStyle(t).display !== 'none') { var r = t.getBoundingClientRect(); if (r.height && r.top > innerHeight / 2) b.style.bottom = Math.round(innerHeight - r.top + 10) + 'px'; }
     }
-    lift(); setTimeout(lift, 400); setTimeout(lift, 1500); addEventListener('resize', lift);
+    /* slim bar spans the width, so no lift is needed */
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', put); else put();
 })();

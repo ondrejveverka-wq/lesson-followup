@@ -108,6 +108,7 @@ const TYPES = {
   lesson: 'Whole lesson',
 };
 
+const CARD_ICON = { quiz: 'quiz', gap: 'gap', match: 'match', flip: 'flip', wheel: 'wheel', sort: 'sort', order: 'order', memory: 'memory', speak: 'speak', circle: 'circle', write: 'write', dialogue: 'speak', listen: 'listen', spell: 'abc', story: 'book', lessonex: 'doc', lesson: 'tablet' };
 const tx = (t) => (String(t).startsWith('img:') ? '(picture)' : String(t));
 
 /* ---------- MATCHING: tap two tiles that belong together ---------- */
@@ -1535,7 +1536,7 @@ function startPlayer() {
   back.href = plq ? 'playlist.html?' + plq : 'index.html';
   back.title = plq ? 'Back to the playlist' : 'Back to all exercises';
   const title = el('h1', 'title', ex.title);
-  if (ex.icon) title.prepend(Object.assign(el('img', 'hero-ic'), { src: picSrc(ex.icon), alt: '' }));
+  if (ex.icon && !(/tw\/1f1[e-f]/.test(ex.icon) && !/countr|nationalit|capital|flag|europe|world|czech|brit|engl|ameri|usa|fran|german|ital|spanish|spain|japan|polish|slovak|travel|abroad/i.test(ex.title))) title.prepend(Object.assign(el('img', 'hero-ic'), { src: picSrc(ex.icon), alt: '' }));
   const fs = el('button', 'btn ghost', '⛶');
   fs.title = 'Full screen';
   fs.onclick = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen());
@@ -1563,7 +1564,13 @@ function startPlayer() {
     shb.title = 'Make a homework link and QR code. Students\' results come to your e-mail.';
     shb.onclick = () => TCH.shareDialog({ kind: 'exercise', title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), url: new URL('e/' + encodeURIComponent(slug) + '.html', document.baseURI).href });
   }
-  top.append(back, title, el('span', 'spacer'), redo, czb, shb, qrb, pres);
+  /* 22 Dec 2026: only Back, Czech help and a "More" menu sit above the exercise; Start again, QR, Present and Share live in the menu */
+  const more = el('details', 'tmenu');
+  const sum = el('summary', 'btn ghost', '⋯'); sum.title = 'More: start again, QR code, present'; sum.setAttribute('aria-label', 'More');
+  const panel = el('div', 'tmenu-p'); panel.append(redo, qrb, pres, shb);
+  more.append(sum, panel);
+  document.addEventListener('click', (e) => { if (more.open && !more.contains(e.target)) more.open = false; });
+  top.append(back, title, el('span', 'spacer'), czb, more);
   if (window.lfLike) top.append(window.lfLike('ex-' + slug, ex.title));
   const bar = el('div', 'bar');
   const fill = el('i');
@@ -1699,6 +1706,7 @@ function startPlayer() {
           row.append(nx);
         }
       }
+      if (window.lfLike) box.append(window.lfLike('ex-' + slug, ex.title)); /* Like / Dislike also on the finish screen (22 Dec 2026) */
       box.append(row, row2);
       if (sc) {
         const mlist = () => (missed.length ? '\n\nMistakes:\n' + missed.slice(0, 60).map((m, i) => `${i + 1}. ${m}`).join('\n') + (missed.length > 60 ? `\n… and ${missed.length - 60} more` : '') : (sc.wrong && ex.type === 'memory' ? '\n\n(Memory game: wrong tries are not listed.)' : ''));
@@ -2028,37 +2036,35 @@ function startIndex() {
         const a = el('a', 'ex' + (ex.type === 'lesson' ? ' t-lessoncard' : ex.type === 'lessonex' ? ' t-lessonex' : ''));
         a.href = ex.href || (/^ai-/.test(slug) ? `play.html?e=${encodeURIComponent(slug)}` : `e/${encodeURIComponent(slug)}.html`);
         if (ex.color) a.style.setProperty('--c', ex.color);
-        const head = el('div', 'exhead');
-        head.append(el('span', `badge t-${ex.type}`, ex.type === 'lessonex' ? 'From a lesson · ' + ex.kind : TYPES[ex.type]));
-        if (ex.level) head.append(el('span', 'pill', ex.lvl || ex.level));
-        a.append(head, el('h2', '', ex.title), el('p', '', ex.description || ''));
-        if (ex.from) a.append(el('p', 'packtag', '🖥️ In the lesson: ' + ex.from));
-        else if (ex.pack) a.append(el('p', 'packtag', ex.pack));
-        if (ex.topic) a.append(el('p', 'packtag', '🖥️ Whole digital lesson · ' + ex.topic));
+        /* 22 Dec 2026 card: own type icon on a tile, one quiet kind-and-level line, no Like/Dislike (they live on the exercise page) */
+        const ic = el('span', 'ex-ic'); ic.setAttribute('aria-hidden', 'true');
+        ic.append(Object.assign(el('img'), { src: '../assets/icons/' + (CARD_ICON[ex.type] || 'doc') + '.svg', alt: '', width: 32, height: 32, loading: 'lazy' }));
+        const body = el('div', 'ex-b');
+        const lvl = ex.level ? (ex.lvl || ex.level) : '';
+        body.append(el('p', 'ex-k', (ex.type === 'lessonex' ? 'From a lesson · ' + ex.kind : TYPES[ex.type]) + (lvl ? ' · ' + lvl : '')), el('h2', '', ex.title), el('p', 'ex-d', ex.description || ''));
+        if (ex.from) body.append(el('p', 'packtag', 'In the lesson: ' + ex.from));
+        else if (ex.pack) body.append(el('p', 'packtag', ex.pack));
+        if (ex.topic) body.append(el('p', 'packtag', 'Whole digital lesson · ' + ex.topic));
         const tg = [ex.area === 'grammar' ? 'grammar' : ex.area === 'vocab' ? 'vocabulary' : null].concat(ex._tags).filter(Boolean);
         if (tg.length) {
           const tw = el('div', 'tags');
-          [...new Set(tg)].slice(0, 6).forEach((t) => {
+          [...new Set(tg)].slice(0, 3).forEach((t) => {
             const b = el('button', 'tag' + (t === 'business' ? ' biz' : ''), (t === 'business' ? 'business' : t));
             b.type = 'button';
             b.title = 'Show all exercises about ' + t;
             b.onclick = (e) => { e.preventDefault(); e.stopPropagation(); search.value = t; query = fold(t); render(); search.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
             tw.append(b);
           });
-          a.append(tw);
+          body.append(tw);
         }
-        if (mistakeSet.has(slug)) a.append(el('p', 'packtag tag-review', 'To review: you had a mistake here last time'));
-        if (window.lfLike) {
-          const lr = window.lfLike((ex.type === 'lesson' ? 'lesson-' : 'ex-') + slug, ex.title);
-          if (PRINTABLE[ex.type] && !ex.href && !/^ai-/.test(slug) && !/img:/.test(JSON.stringify(ex.items || ex.pairs || ex.categories || ''))) {
-            const pb = el('button', 'lfl-b lfl-print'); pb.type = 'button';
-            pb.innerHTML = '<span class="lfl-i"></span><span class="lfl-t">Print</span>';
-            pb.setAttribute('aria-label', 'Print a worksheet: ' + ex.title);
-            pb.onclick = (e) => { e.preventDefault(); e.stopPropagation(); location.href = 'print.html?e=' + encodeURIComponent(slug); };
-            lr.insertBefore(pb, lr.querySelector('.lfl-u'));
-          }
-          a.append(lr);
+        if (mistakeSet.has(slug)) body.append(el('p', 'packtag tag-review', 'To review: you had a mistake here last time'));
+        if (PRINTABLE[ex.type] && !ex.href && !/^ai-/.test(slug) && !/img:/.test(JSON.stringify(ex.items || ex.pairs || ex.categories || ''))) {
+          const pb = el('button', 'ex-print'); pb.type = 'button'; pb.textContent = 'Print';
+          pb.setAttribute('aria-label', 'Print a worksheet: ' + ex.title);
+          pb.onclick = (e) => { e.preventDefault(); e.stopPropagation(); location.href = 'print.html?e=' + encodeURIComponent(slug); };
+          body.append(pb);
         }
+        a.append(ic, body);
         list.append(a);
       });
     if (!shown.length) list.append(el('p', 'sub', 'No exercise matches. Try another word, or clear the filters.'));
