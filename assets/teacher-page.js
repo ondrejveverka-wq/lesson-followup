@@ -56,7 +56,11 @@
       $('tabs').hidden = false;
       if (j.admin) { $('tab-a').hidden = false; loadStats(); }
       document.dispatchEvent(new CustomEvent('lf-teacher-in', { detail: { mode: j.teacher.mode || null, admin: !!j.admin } }));
-    }).catch(function (e) { if (e.status === 401) showOut(); });
+    }).catch(function (e) {
+      if (e.status === 401) { showOut(); return; }
+      /* the account answer failed (slow network): still show the students from the saved session */
+      $('tabs').hidden = false; document.dispatchEvent(new CustomEvent('lf-teacher-in', { detail: { mode: (s.teacher && s.teacher.mode) || null, admin: false } }));
+    });
     loadShares();
   }
 
