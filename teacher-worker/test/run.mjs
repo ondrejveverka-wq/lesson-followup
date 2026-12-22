@@ -79,7 +79,7 @@ try {
   ok("teacher makes a homework link (code " + code + ")");
   r = await call("/shares", { method: "POST", token: tok, body: { title: "Evil", url: "https://evil.example/x" } }); assert.equal(r.status, 400); ok("only lessonfollowup pages can be shared");
 
-  r = await call("/h/" + code, { origin: "https://lessonfollowup.com" }); assert.deepEqual(r.data, { active: true, teacher: "Jana", title: "Past simple", group: null, students: null }); ok("student page sees the teacher's first name only");
+  r = await call("/h/" + code, { origin: "https://lessonfollowup.com" }); assert.deepEqual(r.data, { active: true, teacher: "Jana", title: "Past simple", group: null, students: null, student: null }); ok("student page sees the teacher's first name only");
   r = await call("/h/zzzzzzzz"); assert.equal(r.status, 404); ok("unknown link is 404");
 
   r = await call("/send", { method: "POST", body: { code, name: "Petr\nBcc: x@y.z", subject: "Score: Past simple 8/10", message: "Name: Petr\nScore: 8 / 10\n\nMistakes:\n1. I goed → I went" } });
@@ -146,6 +146,20 @@ try {
   r = await call("/students/" + honza.id + "/results", { token: tok }); assert.equal(r.data.results.length, 1); ok("merge works; another teacher cannot delete my student");
   r = await call("/students/" + eva.id, { method: "DELETE", token: tok }); r = await call("/board?code=" + code2, { token: tok }); assert.equal(r.data.total, 2); ok("deleting a student removes them and their results");
   r = await call("/groups/" + gid, { method: "DELETE", token: tok }); r = await call("/h/" + code2); assert.equal(r.data.students, null); r = await call("/students", { token: tok }); assert.ok(r.data.students.every((s) => s.group_id !== gid)); ok("deleting a class removes its students; the link stays but has no list");
+  /* ---- private mode: nickname, note, group typed by name, a link for one student, the big table ---- */
+  r = await call("/students", { method: "POST", token: tok, body: { name: "Tomáš Novotný", nick: "Tom", note: "Prefers speaking", groupName: "Pardubice B1" } }); const tom = r.data.id; assert.ok(tom);
+  r = await call("/students", { method: "POST", token: tok, body: { name: "Lenka", groupName: "pardubice b1" } }); const lenka = r.data.id;
+  r = await call("/groups", { token: tok }); assert.equal(r.data.groups.filter((g) => g.name === "Pardubice B1").length, 1); assert.equal(r.data.groups.find((g) => g.name === "Pardubice B1").n, 2); ok("a group typed by name is found again ignoring capitals, not duplicated");
+  r = await call("/students", { token: tok }); assert.equal(r.data.students.find((s) => s.id === tom).note, "Prefers speaking"); assert.equal(r.data.students.find((s) => s.id === tom).nick, "Tom"); ok("nickname and note are kept");
+  r = await call("/students/" + tom, { method: "POST", token: tok, body: { note: "B1, wants more listening" } }); r = await call("/students", { token: tok }); assert.equal(r.data.students.find((s) => s.id === tom).note, "B1, wants more listening"); assert.equal(r.data.students.find((s) => s.id === tom).name, "Tomáš Novotný");
+  r = await call("/shares", { method: "POST", token: tok, body: { kind: "exercise", title: "Personal", url: "https://lessonfollowup.com/practice/play.html?e=y", student: tom } }); const pc = r.data.share.code; assert.equal(r.data.share.student, tom);
+  r = await call("/h/" + pc); assert.equal(r.data.student.name, "Tomáš Novotný"); assert.equal(r.data.students, null); ok("a link for one student tells the page who it is (no name list)");
+  r = await call("/overview", { token: tok }); assert.equal(r.data.share.code, pc); assert.equal(r.data.students.find((s) => s.id === tom).assigned, true); assert.equal(r.data.students.find((s) => s.id === lenka).assigned, false);
+  await call("/report", { method: "POST", body: { code: pc, sid: tom, score: { right: 4, total: 5 }, mistakes: ["x"], secs: 30 } });
+  r = await call("/overview?code=" + pc, { token: tok }); assert.equal(r.data.students.find((s) => s.id === tom).status.right, 4); assert.equal(r.data.students.find((s) => s.id === lenka).status, null); ok("big table: who got it, who did it, who did not");
+  r = await call("/shares/" + pc, { method: "POST", token: tok, body: { group: r.data.groups.find((g) => g.name === "Pardubice B1").id } }); r = await call("/overview?code=" + pc, { token: tok }); assert.equal(r.data.students.find((s) => s.id === lenka).assigned, true); assert.equal(r.data.share.student, null); ok("the same link can be given to a whole group instead");
+  r = await call("/send", { method: "POST", body: { code: pc, name: "tom", message: "x", score: { right: 5, total: 5 } } }); r = await call("/overview?code=" + pc, { token: tok }); assert.equal(r.data.students.find((s) => s.id === tom).status.right, 5); ok("a typed nickname finds the right student");
+  r = await call("/overview", { token: tok2 }); assert.equal(r.data.students.length, 0); ok("another teacher sees none of it");
   r = await call("/shares/" + code, { method: "POST", token: tok2, body: { active: false } }); assert.equal(r.status, 404); ok("another teacher cannot switch my link off");
   r = await call("/shares/" + code, { method: "POST", token: tok, body: { active: false } }); assert.equal(r.data.share.active, false);
   r = await call("/send", { method: "POST", body: { code, name: "D", message: "x" } }); assert.equal(r.status, 410); ok("switched-off link stops sending");
@@ -153,7 +167,7 @@ try {
   r = await call("/admin/stats", { token: tok }); assert.equal(r.status, 403); ok("teacher counts are hidden from normal teachers");
   r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } });
   assert.equal(r.data.admin, true);
-  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 7); assert.equal(jana.shares, 2); assert.equal(jana.opens, 35);
+  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 9); assert.equal(jana.shares, 3); assert.equal(jana.opens, 35);
   assert.equal(r.data.tracked, true); assert.equal(jana.students_opened, 30); assert.equal(jana.own_opens, 0); ok("owner Analytics: 30 different students opened Jana's link, exact");
   ok("owner sees per-teacher counts");
 

@@ -68,13 +68,25 @@ async function findStudent(env, teacherId, groupId, sid, name) {
   if (sid) return await env.DB.prepare("SELECT id, name FROM students WHERE id = ?1 AND teacher_id = ?2").bind(String(sid), teacherId).first();
   const n = oneLine(name, 60);
   if (!n) return null;
-  const hit = await env.DB.prepare("SELECT id, name FROM students WHERE teacher_id = ?1 AND LOWER(name) = LOWER(?2) ORDER BY (group_id IS ?3) DESC LIMIT 1").bind(teacherId, n, groupId || null).first();
+  const hit = await env.DB.prepare("SELECT id, name FROM students WHERE teacher_id = ?1 AND (LOWER(name) = LOWER(?2) OR LOWER(COALESCE(nick, '')) = LOWER(?2)) ORDER BY (group_id IS ?3) DESC LIMIT 1").bind(teacherId, n, groupId || null).first();
   if (hit) return hit;
   const c = await env.DB.prepare("SELECT COUNT(*) AS c FROM students WHERE teacher_id = ?1").bind(teacherId).first();
   if (c && c.c >= 1500) return null;
   const id = newId();
   await env.DB.prepare("INSERT INTO students (id, teacher_id, group_id, name, created_at) VALUES (?1, ?2, ?3, ?4, ?5)").bind(id, teacherId, groupId || null, n, now()).run();
   return { id, name: n };
+}
+/* a group typed by name: found ignoring capitals, or made (max 100) */
+async function groupByName(env, teacherId, name) {
+  const n = oneLine(name, 60);
+  if (!n) return null;
+  const g = await env.DB.prepare("SELECT id FROM groups WHERE teacher_id = ?1 AND LOWER(name) = LOWER(?2)").bind(teacherId, n).first();
+  if (g) return g.id;
+  const c = await env.DB.prepare("SELECT COUNT(*) AS c FROM groups WHERE teacher_id = ?1").bind(teacherId).first();
+  if (c && c.c >= 100) return null;
+  const id = newId();
+  await env.DB.prepare("INSERT INTO groups (id, teacher_id, name, created_at) VALUES (?1, ?2, ?3, ?4)").bind(id, teacherId, n, now()).run();
+  return id;
 }
 async function saveResult(env, share, o) {
   const st = await findStudent(env, share.teacher_id, share.group_id, o.sid, o.name);
@@ -91,7 +103,7 @@ async function saveResult(env, share, o) {
 function publicTeacher(t) { return t && { email: t.email, name: t.name, news: !!t.news_ok, since: t.created_at, mode: t.mode || null }; } /* mode: "private" (own students) | "school" (classes) | null = not chosen yet */
 function publicShare(s) {
   return s && {
-    code: s.code, group: s.group_id || null, kind: s.kind, title: s.title, url: s.url, label: s.label, created: s.created_at, active: !!s.active,
+    code: s.code, group: s.group_id || null, student: s.student_id || null, kind: s.kind, title: s.title, url: s.url, label: s.label, created: s.created_at, active: !!s.active,
     sends: s.sends, lastSend: s.last_send_at, opens: s.opens || 0, lastOpen: s.last_open_at || null,
     avgScore: s.score_n ? Math.round((100 * s.score_sum) / s.score_n) : null, /* percent, from the numbers students sent; no names or answers */
   };
@@ -221,7 +233,7 @@ async function route(req, env) {
   let m = p.match(/^\/h\/([a-z0-9]+)$/);
   if (m && M === "GET") {
     if (!CODE_RE.test(m[1])) return fail(req, env, 404, "Unknown link");
-    const s = await env.DB.prepare("SELECT s.active, s.title, s.group_id, t.name FROM shares s JOIN teachers t ON t.id = s.teacher_id WHERE s.code = ?1").bind(m[1]).first();
+    const s = await env.DB.prepare("SELECT s.active, s.title, s.group_id, s.student_id, t.name FROM shares s JOIN teachers t ON t.id = s.teacher_id WHERE s.code = ?1").bind(m[1]).first();
     if (!s) return fail(req, env, 404, "Unknown link");
     /* a class link also gives the class list (names only), so the student can pick theirs */
     let students = null, group = null;
@@ -232,7 +244,9 @@ async function route(req, env) {
         students = ((await env.DB.prepare("SELECT id, name FROM students WHERE group_id = ?1 ORDER BY name COLLATE NOCASE LIMIT 300").bind(s.group_id).all()).results) || [];
       } catch (e) { /* tables not there yet */ }
     }
-    return json(req, env, { active: !!s.active, teacher: firstName(s.name), title: s.title, group, students });
+    let student = null;
+    if (s.student_id && s.active) { try { const x = await env.DB.prepare("SELECT id, name FROM students WHERE id = ?1").bind(s.student_id).first(); if (x) student = { id: x.id, name: x.name }; } catch (e) { /* tables not there yet */ } }
+    return json(req, env, { active: !!s.active, teacher: firstName(s.name), title: s.title, group, students, student });
   }
 
   m = p.match(/^\/h\/([a-z0-9]{8})\/open$/);
@@ -367,10 +381,12 @@ async function route(req, env) {
     const label = oneLine(b.label, 60);
     let gid = null;
     if (b.group) { const g = await env.DB.prepare("SELECT id FROM groups WHERE id = ?1 AND teacher_id = ?2").bind(String(b.group), me.id).first(); if (!g) return fail(req, env, 400, "That class does not exist."); gid = g.id; }
+    let sidT = null;
+    if (b.student) { const x = await env.DB.prepare("SELECT id, group_id FROM students WHERE id = ?1 AND teacher_id = ?2").bind(String(b.student), me.id).first(); if (!x) return fail(req, env, 400, "That student does not exist."); sidT = x.id; gid = null; }
     for (let i = 0; i < 5; i++) {
       const code = randomCode();
-      const r = await env.DB.prepare("INSERT OR IGNORE INTO shares (code, teacher_id, kind, title, url, label, created_at, group_id) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)")
-        .bind(code, me.id, kind, title, link, label, now(), gid).run();
+      const r = await env.DB.prepare("INSERT OR IGNORE INTO shares (code, teacher_id, kind, title, url, label, created_at, group_id, student_id) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)")
+        .bind(code, me.id, kind, title, link, label, now(), gid, sidT).run();
       if (r.meta && r.meta.changes === 1) {
         const s = await env.DB.prepare("SELECT * FROM shares WHERE code = ?1").bind(code).first();
         return json(req, env, { share: publicShare(s) });
@@ -381,10 +397,11 @@ async function route(req, env) {
   m = p.match(/^\/shares\/([a-z0-9]{8})$/);
   if (m && M === "POST") {
     const b = await body(req);
-    if ("group" in b) {
-      let gid = null;
-      if (b.group) { const g = await env.DB.prepare("SELECT id FROM groups WHERE id = ?1 AND teacher_id = ?2").bind(String(b.group), me.id).first(); if (!g) return fail(req, env, 400, "That class does not exist."); gid = g.id; }
-      const r2 = await env.DB.prepare("UPDATE shares SET group_id = ?3 WHERE code = ?1 AND teacher_id = ?2").bind(m[1], me.id, gid).run();
+    if ("group" in b || "student" in b) {
+      let gid = null, sidT = null;
+      if (b.student) { const x = await env.DB.prepare("SELECT id FROM students WHERE id = ?1 AND teacher_id = ?2").bind(String(b.student), me.id).first(); if (!x) return fail(req, env, 400, "That student does not exist."); sidT = x.id; }
+      else if (b.group) { const g = await env.DB.prepare("SELECT id FROM groups WHERE id = ?1 AND teacher_id = ?2").bind(String(b.group), me.id).first(); if (!g) return fail(req, env, 400, "That class does not exist."); gid = g.id; }
+      const r2 = await env.DB.prepare("UPDATE shares SET group_id = ?3, student_id = ?4 WHERE code = ?1 AND teacher_id = ?2").bind(m[1], me.id, gid, sidT).run();
       if (!r2.meta || r2.meta.changes !== 1) return fail(req, env, 404, "Link not found.");
     }
     if ("active" in b) {
@@ -432,7 +449,7 @@ async function route(req, env) {
   if (p === "/students" && M === "GET") {
     const g = url.searchParams.get("group");
     const q = g === "none" ? " AND s.group_id IS NULL" : g ? " AND s.group_id = ?2" : "";
-    const st = env.DB.prepare("SELECT s.id, s.name, s.group_id, (SELECT COUNT(*) FROM results r WHERE r.student_id = s.id) AS done, (SELECT MAX(at) FROM results r WHERE r.student_id = s.id) AS last_at " +
+    const st = env.DB.prepare("SELECT s.id, s.name, s.nick, s.note, s.group_id, (SELECT COUNT(*) FROM results r WHERE r.student_id = s.id) AS done, (SELECT MAX(at) FROM results r WHERE r.student_id = s.id) AS last_at " +
       "FROM students s WHERE s.teacher_id = ?1" + q + " ORDER BY s.name COLLATE NOCASE LIMIT 1600");
     const r = await (g && g !== "none" ? st.bind(me.id, g) : st.bind(me.id)).all();
     return json(req, env, { students: r.results || [] });
@@ -441,12 +458,15 @@ async function route(req, env) {
     const b = await body(req);
     let gid = null;
     if (b.group) { const g = await env.DB.prepare("SELECT id FROM groups WHERE id = ?1 AND teacher_id = ?2").bind(String(b.group), me.id).first(); if (!g) return fail(req, env, 400, "That class does not exist."); gid = g.id; }
+    if (!b.group && b.groupName) gid = await groupByName(env, me.id, b.groupName);
+    const nick = oneLine(b.nick, 60), note = clean(b.note, 500);
     const names = [...new Set(String(b.names || b.name || "").split(/[\r\n;]+/).map((x) => oneLine(x, 60)).filter(Boolean))].slice(0, 300);
     if (!names.length) return fail(req, env, 400, "Type at least one name.");
     const c = await env.DB.prepare("SELECT COUNT(*) AS c FROM students WHERE teacher_id = ?1").bind(me.id).first();
     if ((c ? c.c : 0) + names.length > 1500) return fail(req, env, 400, "That is too many students (1500 in total).");
-    await env.DB.batch(names.map((n) => env.DB.prepare("INSERT INTO students (id, teacher_id, group_id, name, created_at) VALUES (?1, ?2, ?3, ?4, ?5)").bind(newId(), me.id, gid, n, now())));
-    return json(req, env, { added: names.length });
+    const ids = names.map(() => newId());
+    await env.DB.batch(names.map((n, i) => env.DB.prepare("INSERT INTO students (id, teacher_id, group_id, name, created_at, nick, note) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)").bind(ids[i], me.id, gid, n, now(), names.length === 1 ? nick : "", names.length === 1 ? note : "")));
+    return json(req, env, { added: names.length, id: names.length === 1 ? ids[0] : undefined });
   }
   m = p.match(/^\/students\/([a-z0-9]{10})$/);
   if (m && M === "POST") {
@@ -455,13 +475,16 @@ async function route(req, env) {
     if (!cur) return fail(req, env, 404, "Student not found.");
     let gid = cur.group_id;
     if ("group" in b) { gid = null; if (b.group) { const g = await env.DB.prepare("SELECT id FROM groups WHERE id = ?1 AND teacher_id = ?2").bind(String(b.group), me.id).first(); if (!g) return fail(req, env, 400, "That class does not exist."); gid = g.id; } }
+    if ("groupName" in b) gid = b.groupName ? await groupByName(env, me.id, b.groupName) : null;
     const name = "name" in b ? oneLine(b.name, 60) || cur.name : cur.name;
-    await env.DB.prepare("UPDATE students SET name = ?3, group_id = ?4 WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id, name, gid).run();
+    const nick = "nick" in b ? oneLine(b.nick, 60) : (cur.nick || ""), note = "note" in b ? clean(b.note, 500) : (cur.note || "");
+    await env.DB.prepare("UPDATE students SET name = ?3, group_id = ?4, nick = ?5, note = ?6 WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id, name, gid, nick, note).run();
     return json(req, env, { ok: true });
   }
   if (m && M === "DELETE") {
     await env.DB.batch([
       env.DB.prepare("DELETE FROM results WHERE student_id = ?1 AND student_id IN (SELECT id FROM students WHERE teacher_id = ?2)").bind(m[1], me.id),
+      env.DB.prepare("UPDATE shares SET student_id = NULL WHERE student_id = ?1 AND teacher_id = ?2").bind(m[1], me.id),
       env.DB.prepare("DELETE FROM students WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id),
     ]);
     return json(req, env, { ok: true });
@@ -486,6 +509,29 @@ async function route(req, env) {
     if (!st) return fail(req, env, 404, "Student not found.");
     const r = await env.DB.prepare("SELECT r.code, s.title, s.label, r.right_n, r.total, r.wrong, r.mistakes, r.secs, r.attempts, r.at FROM results r JOIN shares s ON s.code = r.code WHERE r.student_id = ?1 AND s.teacher_id = ?2 ORDER BY r.at DESC LIMIT 200").bind(st.id, me.id).all();
     return json(req, env, { student: st, results: (r.results || []).map((x) => ({ ...x, mistakes: safeList(x.mistakes) })) });
+  }
+
+  /* ---- private mode: one big table. Every student with note and group, and for one homework link who got it, who did it, who did not ---- */
+  if (p === "/overview" && M === "GET") {
+    const shs = ((await env.DB.prepare("SELECT * FROM shares WHERE teacher_id = ?1 ORDER BY created_at DESC LIMIT 100").bind(me.id).all()).results) || [];
+    const code = String(url.searchParams.get("code") || "");
+    const sh = code === "none" ? null : (shs.find((x) => x.code === code) || shs[0] || null);
+    const studs = ((await env.DB.prepare("SELECT s.id, s.name, s.nick, s.note, s.group_id, (SELECT COUNT(*) FROM results r WHERE r.student_id = s.id) AS done, (SELECT MAX(at) FROM results r WHERE r.student_id = s.id) AS last_at FROM students s WHERE s.teacher_id = ?1 ORDER BY s.name COLLATE NOCASE LIMIT 1600").bind(me.id).all()).results) || [];
+    const groups = ((await env.DB.prepare("SELECT g.id, g.name, (SELECT COUNT(*) FROM students x WHERE x.group_id = g.id) AS n FROM groups g WHERE g.teacher_id = ?1 ORDER BY g.name COLLATE NOCASE").bind(me.id).all()).results) || [];
+    let res = new Map(), missed = [];
+    if (sh) {
+      const rr = ((await env.DB.prepare("SELECT student_id, right_n, total, secs, attempts, at, mistakes FROM results WHERE code = ?1").bind(sh.code).all()).results) || [];
+      res = new Map(rr.map((x) => [x.student_id, x]));
+      const cnt = new Map();
+      for (const x of rr) for (const q of safeList(x.mistakes)) cnt.set(q, (cnt.get(q) || 0) + 1);
+      missed = [...cnt.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([q, n]) => ({ q, n }));
+    }
+    const rows = studs.map((x) => {
+      const r = res.get(x.id);
+      const assigned = !!sh && (sh.student_id ? sh.student_id === x.id : sh.group_id ? sh.group_id === x.group_id : false);
+      return { ...x, assigned, done: x.done, status: r ? { right: r.right_n, total: r.total, secs: r.secs, attempts: r.attempts, at: r.at, mistakes: safeList(r.mistakes) } : null };
+    });
+    return json(req, env, { students: rows, groups, shares: shs.map((x) => publicShare(x)), share: sh ? publicShare(sh) : null, missed });
   }
 
   /* ---- the morning view: one homework link, who did it, who did not, what was missed ---- */

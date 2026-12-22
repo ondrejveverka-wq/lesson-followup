@@ -56,9 +56,9 @@ After pulling a newer version that changes the tables, run the matching file onc
 `npx wrangler d1 execute lessonfollowup-teachers --remote --file=migrations/002-stats.sql` (adds opens and average score), then `npx wrangler deploy`.
 
 ## Dashboard (classes, students, results)
-Migrations `005-analytics.sql` (exact counts for the owner) and `006-dashboard.sql` (mode, classes, students, results), run in order
+Migrations `005-analytics.sql` (exact counts for the owner), `006-dashboard.sql` (mode, classes, students, results) and `007-private.sql` (nickname, note, links for one student), run in order
 with `npx wrangler d1 execute lessonfollowup-teachers --remote --file=migrations/00N-....sql`, then `npx wrangler deploy`.
-Teacher side: `GET/POST /groups`, `GET/POST /students`, `POST /students/<id>/merge`, `GET /students/<id>/results`, `GET /board?code=`.
+Teacher side: `GET/POST /groups`, `GET/POST /students`, `POST /students/<id>/merge`, `GET /students/<id>/results`, `GET /board?code=` (school), `GET /overview?code=` (private mode: the big table).
 Student side: `GET /h/<code>` returns the class list (ids and names only), `POST /report` saves a picked student's result without e-mail,
 `POST /send` also saves it (typed names are matched ignoring capitals or added). UI: `assets/teacher-class.js`; picker: `assets/teacher.js`.
 
