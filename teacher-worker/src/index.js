@@ -98,6 +98,17 @@ async function saveResult(env, share, o) {
   await env.DB.prepare("INSERT INTO results (code, student_id, right_n, total, wrong, mistakes, secs, attempts, first_at, at) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, 1, ?8, ?8) " +
     "ON CONFLICT(code, student_id) DO UPDATE SET right_n = ?3, total = ?4, wrong = ?5, mistakes = ?6, secs = ?7, attempts = attempts + 1, at = ?8")
     .bind(share.code, st.id, right, total, total - right, JSON.stringify(cleanMistakes(o.mistakes)), secs, now()).run();
+  /* playlist link: also keep one result per exercise (migration 010), so the teacher sees the mistakes of every exercise, not only the last */
+  const ex = String(o.ex || "");
+  if (/^[a-z0-9-]{1,80}$/.test(ex)) {
+    try {
+      const row = await env.DB.prepare("SELECT parts FROM results WHERE code = ?1 AND student_id = ?2").bind(share.code, st.id).first();
+      let parts = {}; try { parts = JSON.parse((row && row.parts) || "{}") || {}; } catch { parts = {}; }
+      parts[ex] = { t: oneLine(o.exTitle, 120) || ex, r: right, n: total, m: cleanMistakes(o.mistakes), s: secs, at: now() };
+      const keys = Object.keys(parts); if (keys.length > 15) { keys.sort((a, b) => parts[a].at - parts[b].at); for (const k of keys.slice(0, keys.length - 15)) delete parts[k]; }
+      await env.DB.prepare("UPDATE results SET parts = ?3 WHERE code = ?1 AND student_id = ?2").bind(share.code, st.id, JSON.stringify(parts)).run();
+    } catch (e) { /* migration 010 not run yet: the latest exercise is still saved above */ }
+  }
   return st;
 }
 
@@ -278,7 +289,7 @@ async function route(req, env) {
     if (!s) return fail(req, env, 404, "This homework link is not valid.");
     if (!s.active) return fail(req, env, 410, "Your teacher has switched this homework link off.");
     if (await bump(env, "repd:" + code + ":" + today(), 2 * DAY) > cap(env, "REPORTS_PER_LINK_DAY", 1000)) return fail(req, env, 429, "Too many results on this link today.");
-    const st = await saveResult(env, s, { sid: b.sid, right: b.score && b.score.right, total: b.score && b.score.total, mistakes: b.mistakes, secs: b.secs });
+    const st = await saveResult(env, s, { sid: b.sid, right: b.score && b.score.right, total: b.score && b.score.total, mistakes: b.mistakes, secs: b.secs, ex: b.ex, exTitle: b.exTitle });
     if (!st) return fail(req, env, 400, "That name is not on your teacher's list.");
     await env.DB.prepare("UPDATE shares SET sends = sends + 1, last_send_at = ?2 WHERE code = ?1").bind(code, now()).run();
     /* an automatic result counts as "sent" in Analytics, same as pressing Send */
@@ -324,7 +335,7 @@ async function route(req, env) {
     const hasScore = Number.isFinite(right) && Number.isFinite(total) && total >= 1 && total <= 1000 && right >= 0 && right <= total;
     await env.DB.prepare("UPDATE shares SET sends = sends + 1, last_send_at = ?2, score_n = score_n + ?3, score_sum = score_sum + ?4 WHERE code = ?1")
       .bind(code, now(), hasScore ? 1 : 0, hasScore ? right / total : 0).run();
-    try { if (b.sid || (b.name && oneLine(b.name, 60))) await saveResult(env, s, { sid: b.sid, name: b.name, right, total, mistakes: b.mistakes, secs: b.secs }); } catch (e) { console.log("save result failed", e.message); }
+    try { if (b.sid || (b.name && oneLine(b.name, 60))) await saveResult(env, s, { sid: b.sid, name: b.name, right, total, mistakes: b.mistakes, secs: b.secs, ex: b.ex, exTitle: b.exTitle }); } catch (e) { console.log("save result failed", e.message); }
     if (DID_RE.test(String(b.did || ""))) try {
       await env.DB.prepare("INSERT INTO link_devices (code, did, opened_at, sent) VALUES (?1, ?2, ?3, 1) ON CONFLICT(code, did) DO UPDATE SET sent = 1").bind(code, String(b.did), now()).run();
     } catch (e) { /* migration 005 not run yet */ }
@@ -526,9 +537,10 @@ async function route(req, env) {
   if (m && M === "GET") {
     const st = await env.DB.prepare("SELECT id, name, group_id FROM students WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id).first();
     if (!st) return fail(req, env, 404, "Student not found.");
-    const r = await env.DB.prepare("SELECT r.code, s.title, s.label, s.url, r.right_n, r.total, r.wrong, r.mistakes, r.secs, r.attempts, r.at FROM results r JOIN shares s ON s.code = r.code WHERE r.student_id = ?1 AND s.teacher_id = ?2 ORDER BY r.at DESC LIMIT 200").bind(st.id, me.id).all();
+    const q1 = "SELECT r.code, s.title, s.label, s.url, r.right_n, r.total, r.wrong, r.mistakes, r.secs, r.attempts, r.at#P FROM results r JOIN shares s ON s.code = r.code WHERE r.student_id = ?1 AND s.teacher_id = ?2 ORDER BY r.at DESC LIMIT 200";
+    let r; try { r = await env.DB.prepare(q1.replace("#P", ", r.parts")).bind(st.id, me.id).all(); } catch (e) { r = await env.DB.prepare(q1.replace("#P", "")).bind(st.id, me.id).all(); } /* parts = migration 010 */
     const gv = await env.DB.prepare("SELECT code, title, url, created_at FROM shares WHERE teacher_id = ?1 AND (student_id = ?2 OR (student_id IS NULL AND group_id = ?3)) ORDER BY created_at DESC LIMIT 100").bind(me.id, st.id, st.group_id || "-").all();
-    return json(req, env, { student: st, given: gv.results || [], results: (r.results || []).map((x) => ({ ...x, mistakes: safeList(x.mistakes) })) });
+    return json(req, env, { student: st, given: gv.results || [], results: (r.results || []).map((x) => { let parts = null; try { const o = JSON.parse(x.parts || "{}"); parts = o && Object.keys(o).length ? Object.keys(o).map((k) => ({ ex: k, ...o[k] })).sort((a, b) => a.at - b.at) : null; } catch { parts = null; } const { parts: _p, ...rest } = x; return { ...rest, mistakes: safeList(x.mistakes), parts }; }) });
   }
 
   /* ---- private mode: one big table. Every student with note and group, and for one homework link who got it, who did it, who did not ---- */
