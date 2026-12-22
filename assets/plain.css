@@ -203,3 +203,4 @@ html:not(#z):not(#z) body .tmenu-p .presbtn{display:inline-flex!important}
 html:not(#z):not(#z) body .tmenu-p>span{display:none}
 html:not(#z):not(#z) body.present .top .tmenu{display:block!important}
 html:not(#z):not(#z) body .top:has(.tmenu){position:relative;z-index:40}
+html:not(#z):not(#z) body .fin .box .lfl{margin:10px 0 14px;justify-content:center}
