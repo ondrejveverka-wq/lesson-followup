@@ -249,32 +249,38 @@
     h += '<option value="none"' + (pv.group === 'none' ? ' selected' : '') + '>No group</option></select>';
     h += '<button class="tbtn go" id="p-add" type="button">+ Add student</button></div>';
     if (pv.adding) h += privAddForm();
-    /* homework picker */
-    if (d.shares.length) {
+    /* homework: the newest five are columns; click a heading to look at that one (most missed, "who did not") */
+    if (d.cols.length) {
       var asg = d.students.filter(function (r) { return r.assigned; }), did = asg.filter(function (r) { return r.status; }).length;
-      h += '<div class="row" style="gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px"><label class="fine" for="p-h">Homework</label><select id="p-h" class="tsel">';
-      d.shares.forEach(function (x) { h += '<option value="' + x.code + '"' + (x.code === pv.code ? ' selected' : '') + '>' + esc(x.title) + ' · ' + new Date(x.created * 1000).toLocaleDateString() + (x.student || x.group ? '' : ' (open link)') + '</option>'; });
-      h += '</select>';
-      if (asg.length) h += '<b>' + did + ' of ' + asg.length + ' did it</b>';
-      h += '<select id="p-f" class="tsel" aria-label="Show"><option value="all">Show everyone</option><option value="did"' + (pv.filt === 'did' ? ' selected' : '') + '>Only who did it</option><option value="not"' + (pv.filt === 'not' ? ' selected' : '') + '>Only who did not</option></select></div>';
+      h += '<div class="row" style="gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px">';
+      if (asg.length) h += '<b>' + esc(d.share.title) + ': ' + did + ' of ' + asg.length + ' did it</b>';
+      h += '<select id="p-f" class="tsel" aria-label="Show"><option value="all">Show everyone</option><option value="did"' + (pv.filt === 'did' ? ' selected' : '') + '>Only who did it</option><option value="not"' + (pv.filt === 'not' ? ' selected' : '') + '>Only who did not</option></select>' +
+        '<span class="fine">Click a homework heading to look at it.</span></div>';
       if (!asg.length) h += '<p class="fine">This link was given to nobody in particular, so only students who sent a result show a tick. When you press <b>Share as homework</b>, choose a student or a group and the others will show as "not yet".</p>';
     } else {
       h += '<p class="fine" style="margin-top:10px">No homework yet. Open an exercise, press <b>Share as homework</b> and choose a student or a group.</p>';
     }
     /* the table */
     var rows = privRows();
-    h += '<table style="margin-top:10px"><thead><tr><th>Student</th><th class="hide-s">Group</th><th class="hide-s">Note</th><th>Homework</th><th class="num hide-s">Done</th></tr></thead><tbody>';
-    if (!rows.length) h += '<tr><td colspan="5" class="fine">No student matches.</td></tr>';
+    var nc = 4 + d.cols.length;
+    h += '<div style="overflow-x:auto"><table style="margin-top:10px"><thead><tr><th>Student</th><th class="hide-s">Group</th><th class="hide-s">Note <small style="display:inline;font-weight:400">(click to edit)</small></th>';
+    d.cols.forEach(function (c) { h += '<th class="num hcol" data-code="' + c.code + '" style="cursor:pointer;' + (c.code === pv.code ? 'text-decoration:underline;' : '') + '" title="' + esc(c.title) + '">' + esc(c.title.length > 14 ? c.title.slice(0, 13) + '…' : c.title) + '<small style="display:block;font-weight:400">' + new Date(c.created * 1000).toLocaleDateString(undefined, { day: 'numeric', month: 'short' }) + '</small></th>'; });
+    h += '<th class="num hide-s">Done</th></tr></thead><tbody>';
+    if (!rows.length) h += '<tr><td colspan="' + (nc + 1) + '" class="fine">No student matches.</td></tr>';
     rows.slice(0, 500).forEach(function (r) {
-      var st = r.status, cell;
-      if (st) cell = '<b style="color:#1d7a3c">✓</b> ' + st.right + '/' + st.total + ' <small style="display:inline">' + ago(st.at) + '</small>';
-      else if (r.assigned) cell = '<b style="color:#B3261E">✗ not yet</b>';
-      else cell = '<span class="fine">–</span>';
+      var cells = '';
+      d.cols.forEach(function (c) {
+        var x = r.cells[c.code], cell;
+        if (x.status) cell = '<b style="color:#1d7a3c">✓</b> ' + x.status.right + '/' + x.status.total;
+        else if (x.assigned) cell = '<b style="color:#B3261E">✗ not yet</b>';
+        else cell = '<span class="fine">–</span>';
+        cells += '<td class="num">' + cell + '</td>';
+      });
       h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + '</td>' +
-        '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s">' + esc((r.note || '').slice(0, 60)) + '</td><td>' + cell + '</td><td class="num hide-s">' + r.done + '</td></tr>';
-      if (pv.open === r.id) h += '<tr><td colspan="5">' + privDetail(r) + '</td></tr>';
+        '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s pnote" data-id="' + r.id + '" style="cursor:text" title="Click to edit the note">' + (r.note ? esc(r.note.slice(0, 80)) : '<span class="fine">+ note</span>') + '</td>' + cells + '<td class="num hide-s">' + r.done + '</td></tr>';
+      if (pv.open === r.id) h += '<tr><td colspan="' + (nc + 1) + '">' + privDetail(r) + '</td></tr>';
     });
-    h += '</tbody></table>' + (rows.length > 500 ? '<p class="fine">Showing 500. Search to narrow it.</p>' : '');
+    h += '</tbody></table></div>' + (rows.length > 500 ? '<p class="fine">Showing 500. Search to narrow it.</p>' : '');
     if (d.missed.length && d.share) h += '<h3 style="margin:16px 0 4px;font-size:17px">Most missed in this homework</h3><ol style="margin:0 0 0 18px;padding:0">' + d.missed.map(function (m) { return '<li>' + esc(m.q) + ' <small style="display:inline">· ' + m.n + '</small></li>'; }).join('') + '</ol>';
     h += '<div class="row" style="margin-top:14px"><button class="tbtn gh" id="p-copy" type="button">Copy names of who did not do it</button><button class="tbtn gh" id="p-csv" type="button">Download the table (CSV)</button></div>';
     h += '<p class="fine" style="margin-top:14px">Results are kept for 90 days and then deleted; students and notes stay until you delete them. Mode: private · <a href="#" id="p-sw">switch to school (beta)</a></p>';
@@ -308,7 +314,14 @@
     var q = $('p-q'); if (q) q.oninput = function () { pv.q = q.value; var pos = q.selectionStart; privDraw(); var n = $('p-q'); n.focus(); n.setSelectionRange(pos, pos); };
     var g = $('p-g'); if (g) g.onchange = function () { pv.group = g.value; privDraw(); };
     var f = $('p-f'); if (f) f.onchange = function () { pv.filt = f.value; privDraw(); };
-    var hs = $('p-h'); if (hs) hs.onchange = function () { pv.code = hs.value; pv.open = ''; privOpen(); };
+    app.querySelectorAll('.hcol').forEach(function (th) { th.onclick = function () { pv.code = th.dataset.code; privOpen(); }; });
+    app.querySelectorAll('.pnote').forEach(function (td) { td.onclick = function (e) {
+      e.stopPropagation(); if (td.querySelector('input')) return;
+      var id = td.dataset.id, cur = pv.d.students.filter(function (x) { return x.id === id; })[0], inp = document.createElement('input'); inp.type = 'text'; inp.className = 'tin'; inp.maxLength = 500; inp.value = cur.note || ''; inp.style.width = '100%'; inp.setAttribute('aria-label', 'Note');
+      td.innerHTML = ''; td.append(inp); inp.focus();
+      var done = false, save = function () { if (done) return; done = true; if (inp.value === (cur.note || '')) { privDraw(); return; } api('/students/' + id, { method: 'POST', body: { note: inp.value } }).then(function () { cur.note = inp.value; privDraw(); }).catch(function (er) { alert(er.message); privDraw(); }); };
+      inp.onblur = save; inp.onkeydown = function (ev) { if (ev.key === 'Enter') save(); if (ev.key === 'Escape') { done = true; privDraw(); } };
+    }; });
     on('p-add', function () { pv.adding = !pv.adding; privDraw(); if (pv.adding && $('a-n')) $('a-n').focus(); });
     on('a-cancel', function () { pv.adding = false; privDraw(); });
     on('a-save', function () {

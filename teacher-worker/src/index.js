@@ -526,12 +526,22 @@ async function route(req, env) {
       for (const x of rr) for (const q of safeList(x.mistakes)) cnt.set(q, (cnt.get(q) || 0) + 1);
       missed = [...cnt.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([q, n]) => ({ q, n }));
     }
+    /* the newest 5 homeworks become columns: for each student, were they given it and did they do it */
+    const cols = shs.slice(0, 5);
+    const cres = new Map();
+    if (cols.length) {
+      const rr = ((await env.DB.prepare("SELECT code, student_id, right_n, total, at FROM results WHERE code IN (" + cols.map((_, i) => "?" + (i + 1)).join(",") + ")").bind(...cols.map((c) => c.code)).all()).results) || [];
+      for (const x of rr) cres.set(x.code + "|" + x.student_id, x);
+    }
+    const given = (c, x) => (c.student_id ? c.student_id === x.id : c.group_id ? c.group_id === x.group_id : false);
     const rows = studs.map((x) => {
       const r = res.get(x.id);
-      const assigned = !!sh && (sh.student_id ? sh.student_id === x.id : sh.group_id ? sh.group_id === x.group_id : false);
-      return { ...x, assigned, done: x.done, status: r ? { right: r.right_n, total: r.total, secs: r.secs, attempts: r.attempts, at: r.at, mistakes: safeList(r.mistakes) } : null };
+      const assigned = !!sh && given(sh, x);
+      const cells = {};
+      for (const c of cols) { const q = cres.get(c.code + "|" + x.id); cells[c.code] = { assigned: given(c, x), status: q ? { right: q.right_n, total: q.total, at: q.at } : null }; }
+      return { ...x, assigned, done: x.done, cells, status: r ? { right: r.right_n, total: r.total, secs: r.secs, attempts: r.attempts, at: r.at, mistakes: safeList(r.mistakes) } : null };
     });
-    return json(req, env, { students: rows, groups, shares: shs.map((x) => publicShare(x)), share: sh ? publicShare(sh) : null, missed });
+    return json(req, env, { students: rows, groups, shares: shs.map((x) => publicShare(x)), cols: cols.map((x) => publicShare(x)), share: sh ? publicShare(sh) : null, missed });
   }
 
   /* ---- the morning view: one homework link, who did it, who did not, what was missed ---- */
