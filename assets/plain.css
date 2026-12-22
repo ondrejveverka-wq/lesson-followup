@@ -204,3 +204,35 @@ html:not(#z):not(#z) body .tmenu-p>span{display:none}
 html:not(#z):not(#z) body.present .top .tmenu{display:block!important}
 html:not(#z):not(#z) body .top:has(.tmenu){position:relative;z-index:40}
 html:not(#z):not(#z) body .fin .box .lfl{margin:10px 0 14px;justify-content:center}
+
+/* 22 Dec 2026: focus layout. The exercise fills the screen and sits in the middle; header + pills are above it, the footer below it. */
+html:not(#z):not(#z) body.is-play .playstage{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;gap:8px;padding:24px 0;box-sizing:border-box}
+html:not(#z):not(#z) body.is-play .playstage>*{margin-left:auto;margin-right:auto;width:100%;max-width:880px}
+html:not(#z):not(#z) body.is-play .playstage .title{font-size:clamp(22px,2.6vw,32px)!important;line-height:1.2;text-align:center;margin:0 0 4px}
+html:not(#z):not(#z) body.is-play .playstage .hero-ic{width:.9em;height:.9em}
+html:not(#z):not(#z) body.is-play .playstage .exbanner{display:none}
+html:not(#z):not(#z) body.is-play .playstage .howto,html:not(#z):not(#z) body.is-play .playstage .meta{text-align:center;margin:0 auto;font-size:15px}
+html:not(#z):not(#z) body.is-play .playstage .card{margin-top:4px}
+html:not(#z):not(#z) body.is-play .playstage .card .q{font-size:clamp(22px,3.2vw,34px)}
+html:not(#z):not(#z) body.is-play .playstage .card .pic{max-height:22vh;width:auto}
+html:not(#z):not(#z) body.is-play .top{max-width:1180px;margin-left:auto;margin-right:auto;flex-wrap:wrap;gap:8px}
+html:not(#z):not(#z) body.is-play .helpbtn{margin-left:auto}
+html:not(#z):not(#z) body.is-play .opt.crossed{opacity:.35;text-decoration:line-through}
+html:not(#z):not(#z) body.is-play .helpout{text-align:center;margin:8px 0 0}
+.presexit{display:none}
+/* Present: nothing but the exercise */
+html:not(#z):not(#z) body.present .top,html:not(#z):not(#z) body.present footer,html:not(#z):not(#z) body.present .lfok,html:not(#z):not(#z) body.present .playstage .exbanner,html:not(#z):not(#z) body.present .playstage .howto,html:not(#z):not(#z) body.present .playstage .meta,html:not(#z):not(#z) body.present .playstage .title,html:not(#z):not(#z) body.present .playstage .workex,html:not(#z):not(#z) body.present .playstage .vocabbox{display:none!important}
+html:not(#z):not(#z) body.present>*:not(.wrap):not(.presexit):not(script):not(style){display:none!important}
+html:not(#z):not(#z) body.present .wrap{max-width:1400px}
+html:not(#z):not(#z) body.present .playstage>*{max-width:1200px}
+html:not(#z):not(#z) body.present .presexit{display:flex;position:fixed;top:12px;right:12px;z-index:60;width:40px;height:40px;border-radius:50%;border:1px solid rgba(14,26,51,.25);background:rgba(255,255,255,.85);color:#0E1A33;font:700 16px "DM Sans",sans-serif;align-items:center;justify-content:center;cursor:pointer;opacity:.55}
+html:not(#z):not(#z) body.present .presexit:hover{opacity:1}
+html:not(#z):not(#z) body.is-play .topswitch{position:static!important}
+html:not(#z):not(#z) body.is-play .playstage{gap:6px;padding:12px 0}
+html:not(#z):not(#z) body.is-play .playstage .card{padding-top:14px;padding-bottom:12px}
+html:not(#z):not(#z) body.is-play .playstage .card .pic{max-height:15vh}
+html:not(#z):not(#z) body.is-play .playstage .vocabbox{margin:0 auto}
+html:not(#z):not(#z) body.is-play .playstage .workex{margin-top:0;margin-bottom:0}
+html:not(#z):not(#z) body.is-play .stepno{white-space:nowrap}
+html:not(#z):not(#z) body.is-play .stepnav{flex-wrap:nowrap;gap:8px}
+html:not(#z):not(#z) body.is-play .stepnav .btn{white-space:nowrap}
