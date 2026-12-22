@@ -311,12 +311,12 @@
     if (!r) { pv.modal = ''; return ''; }
     var h = '<div class="pmodal" id="pm-bg" role="dialog" aria-modal="true" aria-label="' + esc(r.name) + '"><div class="pbox">';
     h += '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">' + esc(r.name) + '</h2><div class="fine">' + esc([r.nick, pgName(r.group_id)].filter(Boolean).join(' · ')) + '</div></div><button class="tbtn gh" id="pm-x" type="button" aria-label="Close">✕</button></div><div class="row" style="margin:10px 0 0"><button class="tbtn go" id="pm-give" type="button">Give homework</button></div>';
-    h += '<h3 class="plab" style="margin:14px 0 4px">History: homework and mistakes</h3><div id="pm-hist" class="fine">Loading…</div>';
-    h += '<h3 class="plab" style="margin:14px 0 4px">Edit</h3><div class="row" style="gap:8px;flex-wrap:wrap"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname"><input class="tin e-g" type="text" list="p-gl" value="' + esc(pgName(r.group_id)) + '" placeholder="Group" maxlength="60" aria-label="Group"></div>' + groupOptions() +
+    h += '<h3 class="plab" style="margin:14px 0 4px">History: homework and mistakes</h3><div id="pm-hist" class="fine" style="font-size:15px">Loading the history…</div>';
+    h += '<details style="margin-top:16px;border-top:2px solid #E6DDC3;padding-top:8px"><summary class="plab" style="cursor:pointer">Edit, merge or delete this student</summary><div class="row" style="gap:8px;flex-wrap:wrap;margin-top:8px"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname"><input class="tin e-g" type="text" list="p-gl" value="' + esc(pgName(r.group_id)) + '" placeholder="Group" maxlength="60" aria-label="Group"></div>' + groupOptions() +
       '<textarea class="tin e-o" rows="3" style="width:100%;box-sizing:border-box;margin-top:8px" placeholder="Note" maxlength="500" aria-label="Note">' + esc(r.note || '') + '</textarea>' +
       '<div class="row" style="margin-top:8px"><button class="tbtn go" id="pm-save" type="button">Save</button><button class="tbtn gh" id="pm-del" type="button">Delete student</button></div>' +
       '<details style="margin-top:8px"><summary class="fine">Same person twice? Merge</summary><div class="row" style="gap:8px;margin-top:6px"><select class="tsel e-m">' + pv.d.students.filter(function (x) { return x.id !== r.id; }).map(function (x) { return '<option value="' + x.id + '">' + esc(x.name) + '</option>'; }).join('') + '</select><button class="tbtn gh" id="pm-merge" type="button">Merge into this one</button></div><p class="fine">The student you choose is removed; their results move to ' + esc(r.name) + '.</p></details>';
-    return h + '</div></div>';
+    return h + '</details></div></div>';
   }
   function loadHist() {
     var id = pv.modal; if (!id) return;
@@ -328,7 +328,9 @@
       j.results.forEach(function (x) { if (!seen[x.code]) items.push({ at: x.at, g: { code: x.code, title: x.title, url: x.url, created_at: 0 }, r: x }); });
       items.sort(function (a, b) { return ((b.g.created_at || b.at) - (a.g.created_at || a.at)); });
       if (!items.length) { el.textContent = 'No homework given to this student yet.'; return; }
-      el.innerHTML = items.map(function (it) {
+      var nDone = items.filter(function (it) { return it.r; }).length;
+      var sum = '<div style="margin-bottom:6px"><b>' + items.length + '</b> given · <b style="color:#1d7a3c">' + nDone + '</b> done · <b style="color:#B3261E">' + (items.length - nDone) + '</b> not done</div>';
+      el.innerHTML = sum + items.map(function (it) {
         var x = it.r, g = it.g, when = function (t) { return new Date(t * 1000).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); };
         if (!x) return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b style="color:#B3261E">not done</b></div><small>given ' + when(g.created_at) + ' · ' + ago(g.created_at) + '</small></div>';
         var mist = function (r) { return r.mistakes && r.mistakes.length ? '<div style="margin-top:4px"><b style="color:#B3261E">Mistakes</b><ol style="margin:2px 0 0 18px;padding:0">' + r.mistakes.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ol></div>' : (r.right_n < r.total ? '<small style="display:block">No mistakes were recorded for this one.</small>' : ''); };
