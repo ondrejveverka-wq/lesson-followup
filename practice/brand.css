@@ -1,4 +1,4 @@
-/* English Coffee Break, "Night Shift" look for Practice (9 Dec 2026).
+/* Lesson Follow Up, "Night Shift" look for Practice (9 Dec 2026).
    Navy + yellow, with espresso brown and gold. Gelasio headings (same as the lesson books), DM Sans small-caps labels, DM Sans text.
    Loaded LAST on practice pages; it re-points the zone colours from zones.css and adds the new hero, stamp card and Czech switch. */
 body[data-sec="practice"]:not(.dig){--nv-900:#0E1A33;--nv-800:#16264A;--nv-700:#1F3158;--nv-600:#2A3F6C;--nv-line:#2C3F68;--cream:#F2E6CA;--nv-muted:#C9BFA8;--ly:#F5C842;--ly-d:#E2B42F;--lfgold:#C9A45C;--espresso:#6B4A31;

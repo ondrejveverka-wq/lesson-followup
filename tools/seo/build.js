@@ -14,7 +14,7 @@ const plain = (s) => String(s == null ? '' : s).replace(/<[^>]+>/g, '').replace(
 const cut = (s, n) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 const AUTHOR = { '@type': 'Person', name: 'Ondřej Veverka', jobTitle: 'English teacher', url: SITE + '/practice/index.html' };
-const PUB = { '@type': 'Organization', name: 'English Coffee Break', url: SITE + '/' };
+const PUB = { '@type': 'Organization', name: 'Lesson Follow Up', url: SITE + '/' };
 
 /* ---------- load the data the same way the pages do ---------- */
 const playTpl = R('practice/play.html');
@@ -69,7 +69,7 @@ function head({ title, desc, url, image, ld, extra = '' }) {
 <meta name="description" content="${esc(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="${url}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="English Coffee Break"><meta property="og:locale" content="en_GB">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Lesson Follow Up"><meta property="og:locale" content="en_GB">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}"><meta property="og:image" content="${image}"><meta property="og:image:alt" content="${esc(title)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${image}">
@@ -95,12 +95,12 @@ for (const k of slugs) {
       educationalAlignment: e.level ? { '@type': 'AlignmentObject', alignmentType: 'educationalLevel', educationalFramework: 'CEFR', targetName: e.level } : undefined,
       teaches: e.pack ? plain(e.pack) : plain(e.title), about: { '@type': 'Thing', name: 'English as a foreign language' }, keywords: [e.pack, ...(e.tags || []), TYPES[e.type], 'English ' + e.level].filter(Boolean).map(plain).join(', '),
       audience: { '@type': 'EducationalAudience', educationalRole: 'student', audienceType: 'Adult learners of English' },
-      inLanguage: 'en', isAccessibleForFree: true, isFamilyFriendly: true, author: AUTHOR, publisher: PUB, isPartOf: { '@type': 'WebSite', name: 'English Coffee Break', url: SITE + '/' } },
+      inLanguage: 'en', isAccessibleForFree: true, isFamilyFriendly: true, author: AUTHOR, publisher: PUB, isPartOf: { '@type': 'WebSite', name: 'Lesson Follow Up', url: SITE + '/' } },
     crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', SITE + '/practice/all.html'], [plain(e.title), url]]),
   ] };
   const related = (e.pack ? byPack[e.pack] : []).filter((x) => x !== k).slice(0, 6);
   const body = `<div class="wrap" id="app"><article class="seo-static">
-<p><a href="index.html">English Coffee Break · Practice</a> › <a href="all.html">All exercises</a></p>
+<p><a href="index.html">Lesson Follow Up · Practice</a> › <a href="all.html">All exercises</a></p>
 <h1>${esc(plain(e.title))}</h1>
 <p><b>${esc(lvl(e))}${LEVEL_NAME[e.level] ? ' (' + LEVEL_NAME[e.level] + ')' : ''}</b> · ${esc(TYPES[e.type])}${e.pack ? ' · ' + esc(plain(e.pack)) : ''}</p>
 <p>${esc(plain(e.description))}</p>${e.instructions ? `\n<p>How it works: ${esc(plain(e.instructions))}</p>` : ''}
@@ -164,8 +164,8 @@ const listHtml = groups.map(([L, ks]) => {
   return `<section id="${L.toLowerCase().replace(/\s+/g, '-')}"><h2>${esc(L)}${LEVEL_NAME[L] ? ' · ' + LEVEL_NAME[L] : ''} <small>${ks.length} exercises</small></h2>\n` +
     Object.keys(packs).sort((a, b) => a.localeCompare(b)).map((p) => `<h3>${esc(p)}</h3><ul>${packs[p].map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n') + '</section>';
 }).join('\n');
-const allUrl = SITE + '/practice/all.html', allTitle = `All ${slugs.length} free English exercises, A1 to C1 · English Coffee Break`;
-const allDesc = `Every interactive English exercise on English Coffee Break in one list: ${slugs.length} free grammar, vocabulary, speaking and listening exercises for adult learners from A1 to C1. No login.`;
+const allUrl = SITE + '/practice/all.html', allTitle = `All ${slugs.length} free English exercises, A1 to C1 · Lesson Follow Up`;
+const allDesc = `Every interactive English exercise on Lesson Follow Up in one list: ${slugs.length} free grammar, vocabulary, speaking and listening exercises for adult learners from A1 to C1. No login.`;
 const allLd = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'CollectionPage', name: allTitle, description: allDesc, url: allUrl, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
     mainEntity: { '@type': 'ItemList', numberOfItems: slugs.length, itemListElement: slugs.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/e/${k}.html`, name: plain(EX[k].title) })) } },
@@ -190,7 +190,7 @@ const urls = [...fixed, ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
 /* ---------- 5. llms.txt: a plain map of the site for AI assistants (llmstxt.org) ---------- */
-const llms = `# English Coffee Break (lessonfollowup.com)
+const llms = `# Lesson Follow Up (lessonfollowup.com)
 
 > Free interactive English exercises and whole digital lessons for adult learners of English, CEFR levels A1 to C1. No login, no ads, works on a phone. Made by Ondřej Veverka, an English teacher, from the lessons he teaches every week. Some exercises have optional Czech help.
 

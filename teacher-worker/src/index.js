@@ -137,7 +137,7 @@ async function sendMail(env, to, subject, text) {
     return;
   }
   if (!env.RESEND_API_KEY) throw new Error("E-mail is not set up yet");
-  const payload = { from: env.MAIL_FROM || "Lesson Follow-up <results@lessonfollowup.com>", to: [to], subject, text };
+  const payload = { from: env.MAIL_FROM || "Lesson Follow Up <results@lessonfollowup.com>", to: [to], subject, text };
   if (env.REPLY_TO) payload.reply_to = env.REPLY_TO;
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST", headers: { Authorization: "Bearer " + env.RESEND_API_KEY, "Content-Type": "application/json" }, body: JSON.stringify(payload),

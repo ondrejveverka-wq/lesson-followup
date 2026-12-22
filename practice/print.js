@@ -18,7 +18,7 @@
     root.append(el('h1', '', 'This exercise cannot be printed'), el('p', 'sub', 'Printing works for multiple choice, gap fill, matching, word order and sorting exercises without pictures.'));
     var b0 = el('a', 'btn go', 'Back to Practice'); b0.href = 'index.html'; root.append(b0); return;
   }
-  document.title = 'Worksheet: ' + ex.title + ' · English Coffee Break';
+  document.title = 'Worksheet: ' + ex.title + ' · Lesson Follow Up';
   var seed = 7; function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
   function shuf(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = (rnd() * (i + 1)) | 0, t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   var L = 'ABCDEFGHIJKLMNOP';
@@ -69,7 +69,7 @@
     var tk = el('table', 'prtab'), h2 = el('tr'), b2 = el('tr'); ex.categories.forEach(function (c) { h2.append(el('th', '', c.name)); var td = el('td', '', c.items.join(', ')); td.style.height = 'auto'; b2.append(td); }); tk.append(h2, b2); ky.append(tk);
   }
   if (olw.childNodes.length) ws.append(olw); if (olk.childNodes.length) ky.append(olk);
-  var f1 = el('p', 'prfoot', 'lessonfollowup.com · English Coffee Break'), f2 = el('p', 'prfoot', 'lessonfollowup.com · English Coffee Break');
+  var f1 = el('p', 'prfoot', 'lessonfollowup.com · Lesson Follow Up'), f2 = el('p', 'prfoot', 'lessonfollowup.com · Lesson Follow Up');
   ws.append(f1); ky.append(f2);
   var bar = el('div', 'prbar noprint'), pw = el('button', 'btn go', 'Print worksheet'), pk = el('button', 'btn ghost', 'Print answer key'), pb = el('button', 'btn ghost', 'Print both');
   [pw, pk, pb].forEach(function (b) { b.type = 'button'; });
