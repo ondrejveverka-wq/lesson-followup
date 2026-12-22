@@ -131,7 +131,7 @@ const ADD = {
       { q: "She's in her ___.", options: ['thirties', 'thirty', 'thirty years'], answer: 0, explain: 'She is about 30–39.' },
       { q: 'Polite word for "fat":', options: ['overweight / a bit big', 'thick', 'heavy man'], answer: 0 },
       { q: 'He ___ like his father.', options: ['looks', 'sees', 'watches'], answer: 0 },
-      { q: 'Correct order:', options: ['long black straight hair', 'black long straight hair'], answer: 0, explain: 'size/length → shape → colour (often: long straight black hair).' },
+      { q: 'Correct order:', options: ['long straight black hair', 'long black straight hair'], answer: 0, explain: 'size/length → shape → colour (often: long straight black hair).' },
     ],
   },
 

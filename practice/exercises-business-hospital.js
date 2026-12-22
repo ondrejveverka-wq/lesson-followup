@@ -67,7 +67,7 @@ const ADD = {
     title: 'The doctor and the hospital: multiple choice',
     description: 'Choose the best word.',
     items: [
-      { q: 'A doctor who works in a hospital and helps you with medicines and injections is a ___.', options: ['nurse', 'waiter', 'pilot'], answer: 0 },
+      { q: 'A person who works in a hospital and helps you with medicines and injections is a ___.', options: ['nurse', 'waiter', 'pilot'], answer: 0 },
       { q: 'You go to the ___ to buy medicine without seeing a doctor.', options: ['pharmacy', 'library', 'bank'], answer: 0 },
       { q: 'I have a ___ . My head hurts.', options: ['headache', 'toothache', 'backache'], answer: 0 },
       { q: 'The doctor gave me a ___ for antibiotics. (a paper you take to the pharmacy)', options: ['prescription', 'receipt', 'invoice'], answer: 0 },

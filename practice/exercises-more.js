@@ -14,7 +14,7 @@ function more(id, add) {
 more('word-order', [
   { text: 'How long have you been learning English?', hint: 'Jak dlouho se učíš anglicky?' },
   { text: "I'm not sure what time the train leaves.", hint: 'Nejsem si jistý, kdy odjíždí vlak.' },
-  { text: 'They usually go skiing in the mountains in February.', hint: 'V únoru obvykle jezdí lyžovat na hory.' },
+  { text: 'They usually go skiing in the mountains in February.', alt: ["In February they usually go skiing in the mountains.", "They usually go skiing in February in the mountains."], hint: 'V únoru obvykle jezdí lyžovat na hory.' },
 ]);
 more('question-order', [
   { text: 'Who did you talk to at the party?', hint: 'S kým jsi mluvil na večírku?' },
@@ -22,9 +22,9 @@ more('question-order', [
   { text: 'How often do you visit your parents?', hint: 'Jak často navštěvuješ rodiče?' },
 ]);
 more('past-simple-order', [
-  { text: 'We went to Vienna by train last weekend.', hint: 'Minulý víkend jsme jeli do Vídně vlakem.' },
+  { text: 'We went to Vienna by train last weekend.', alt: ["Last weekend we went to Vienna by train.", "We went to Vienna last weekend by train.", "By train we went to Vienna last weekend."], hint: 'Minulý víkend jsme jeli do Vídně vlakem.' },
   { text: 'Where did you buy that jacket?', hint: 'Kde sis koupil tu bundu?' },
-  { text: "I didn't sleep well last night.", hint: 'Včera v noci jsem se dobře nevyspal.' },
+  { text: "I didn't sleep well last night.", alt: ["Last night I didn't sleep well."], hint: 'Včera v noci jsem se dobře nevyspal.' },
 ]);
 more('fox-questions-order', [
   { text: 'Who does he live with?', hint: 'S kým bydlí?' },
@@ -37,20 +37,20 @@ more('doctor-order', [
   { text: 'Can you give me something for the pain?', hint: 'Můžete mi dát něco proti bolesti?' },
 ]);
 more('ppf-order', [
-  { text: 'Tomorrow we are going to clean the whole flat.', hint: 'Zítra budeme uklízet celý byt.' },
-  { text: 'My grandmother walks her dog every morning.', hint: 'Babička venčí psa každé ráno.' },
-  { text: "We didn't go out because it was too cold.", hint: 'Nešli jsme ven, protože byla moc zima.' },
+  { text: 'Tomorrow we are going to clean the whole flat.', alt: ["We are going to clean the whole flat tomorrow."], hint: 'Zítra budeme uklízet celý byt.' },
+  { text: 'My grandmother walks her dog every morning.', alt: ["Every morning my grandmother walks her dog."], hint: 'Babička venčí psa každé ráno.' },
+  { text: "We didn't go out because it was too cold.", alt: ["Because it was too cold we didn't go out."], hint: 'Nešli jsme ven, protože byla moc zima.' },
 ]);
 more('modal-past-order', [
   { text: 'They might have got lost in the forest.', hint: 'Možná se ztratili v lese.' },
-  { text: 'I could have helped you if you had asked.', hint: 'Mohl jsem ti pomoct, kdyby ses zeptal.' },
+  { text: 'I could have helped you if you had asked.', alt: ["If you had asked I could have helped you."], hint: 'Mohl jsem ti pomoct, kdyby ses zeptal.' },
   { text: "He can't have seen the message yet.", hint: 'Určitě ještě neviděl tu zprávu.' },
   { text: 'You must have been very tired after the trip.', hint: 'Po té cestě jsi musel být hodně unavený.' },
 ]);
 more('pastperfect-order', [
-  { text: 'When I got to the station, the train had already left.', hint: 'Když jsem přišel na nádraží, vlak už odjel.' },
+  { text: 'When I got to the station, the train had already left.', alt: ["The train had already left when I got to the station."], hint: 'Když jsem přišel na nádraží, vlak už odjel.' },
   { text: 'They had never flown before their honeymoon.', hint: 'Před svatební cestou nikdy neletěli.' },
-  { text: "She was angry because he hadn't called.", hint: 'Byla naštvaná, protože nezavolal.' },
+  { text: "She was angry because he hadn't called.", alt: ["Because he hadn't called she was angry."], hint: 'Byla naštvaná, protože nezavolal.' },
   { text: 'How long had you known each other before you got married?', hint: 'Jak dlouho jste se znali, než jste se vzali?' },
 ]);
 more('games-famous-order', [
@@ -61,21 +61,21 @@ more('games-famous-order', [
 more('linking-order', [
   { text: 'We missed the bus, so we took a taxi.', hint: 'Ujel nám autobus, tak jsme jeli taxíkem.' },
   { text: 'I like my job, but the pay is low.', hint: 'Práce mě baví, ale plat je nízký.' },
-  { text: 'She went to bed early because she had an exam.', hint: 'Šla brzy spát, protože měla zkoušku.' },
-  { text: 'Even though he was tired, he finished the race.', hint: 'I když byl unavený, doběhl závod.' },
+  { text: 'She went to bed early because she had an exam.', alt: ["Because she had an exam she went to bed early."], hint: 'Šla brzy spát, protože měla zkoušku.' },
+  { text: 'Even though he was tired, he finished the race.', alt: ["He finished the race even though he was tired."], hint: 'I když byl unavený, doběhl závod.' },
 ]);
 more('cond-order', [
-  { text: 'If you heat ice, it melts.', hint: 'Když zahřeješ led, roztaje.' },
-  { text: 'If I had more time, I would learn the guitar.', hint: 'Kdybych měl víc času, učil bych se na kytaru.' },
-  { text: 'What would you do if you won the lottery?', hint: 'Co bys dělal, kdybys vyhrál v loterii?' },
-  { text: "If we don't leave now, we will miss the plane.", hint: 'Když hned neodejdeme, zmeškáme letadlo.' },
-  { text: 'If he had studied harder, he would have passed.', hint: 'Kdyby se víc učil, byl by prošel.' },
+  { text: 'If you heat ice, it melts.', alt: ["It melts if you heat ice."], hint: 'Když zahřeješ led, roztaje.' },
+  { text: 'If I had more time, I would learn the guitar.', alt: ["I would learn the guitar if I had more time."], hint: 'Kdybych měl víc času, učil bych se na kytaru.' },
+  { text: 'What would you do if you won the lottery?', alt: ["If you won the lottery what would you do?"], hint: 'Co bys dělal, kdybys vyhrál v loterii?' },
+  { text: "If we don't leave now, we will miss the plane.", alt: ["We will miss the plane if we don't leave now."], hint: 'Když hned neodejdeme, zmeškáme letadlo.' },
+  { text: 'If he had studied harder, he would have passed.', alt: ["He would have passed if he had studied harder."], hint: 'Kdyby se víc učil, byl by prošel.' },
 ]);
 more('passive-order', [
   { text: 'This bridge was built in the fourteenth century.', hint: 'Tento most byl postaven ve 14. století.' },
   { text: 'Coffee is grown in Brazil and Vietnam.', hint: 'Káva se pěstuje v Brazílii a Vietnamu.' },
-  { text: 'The winners will be announced on Friday.', hint: 'Vítězové budou vyhlášeni v pátek.' },
-  { text: 'My bike was stolen last night.', hint: 'Včera v noci mi ukradli kolo.' },
+  { text: 'The winners will be announced on Friday.', alt: ["On Friday the winners will be announced."], hint: 'Vítězové budou vyhlášeni v pátek.' },
+  { text: 'My bike was stolen last night.', alt: ["Last night my bike was stolen."], hint: 'Včera v noci mi ukradli kolo.' },
   { text: 'Are the rooms cleaned every day?', hint: 'Uklízí se pokoje každý den?' },
 ]);
 more('logistics-order', [
@@ -90,9 +90,9 @@ more('shopping-order', [
   { text: 'Where are the changing rooms?', hint: 'Kde jsou kabinky?' },
 ]);
 more('routine-order', [
-  { text: 'I have lunch at twelve.', hint: 'Obědvám ve dvanáct.' },
-  { text: 'In the evening I watch TV.', hint: 'Večer se dívám na televizi.' },
-  { text: 'I go to bed at eleven.', hint: 'Chodím spát v jedenáct.' },
+  { text: 'I have lunch at twelve.', alt: ["At twelve I have lunch."], hint: 'Obědvám ve dvanáct.' },
+  { text: 'In the evening I watch TV.', alt: ["I watch TV in the evening."], hint: 'Večer se dívám na televizi.' },
+  { text: 'I go to bed at eleven.', alt: ["At eleven I go to bed."], hint: 'Chodím spát v jedenáct.' },
 ]);
 more('inversion-order-c1', [
   { text: 'Only then did I understand the problem.', hint: 'Teprve tehdy jsem pochopil ten problém.' },

@@ -48,10 +48,10 @@ Object.assign(window.EXERCISES, {
     title: "Linking words: sentence order",
     description: "Put the words in the right order.",
     items: [
-      { text: "Although it was late, we kept working.", hint: "Ačkoli bylo pozdě, pracovali jsme dál." },
-      { text: "He stayed at home because he was ill.", hint: "Zůstal doma, protože byl nemocný." },
-      { text: "She is clever, however she never studies.", hint: "Je chytrá, nicméně se nikdy neučí." },
-      { text: "I won't go unless you come with me.", hint: "Nepůjdu, pokud nepůjdeš se mnou." },
+      { text: "Although it was late, we kept working.", alt: ["We kept working although it was late."], hint: "Ačkoli bylo pozdě, pracovali jsme dál." },
+      { text: "He stayed at home because he was ill.", alt: ["Because he was ill he stayed at home."], hint: "Zůstal doma, protože byl nemocný." },
+      { text: "She is clever. However, she never studies.", hint: "Je chytrá, nicméně se nikdy neučí." },
+      { text: "I won't go unless you come with me.", alt: ["Unless you come with me I won't go."], hint: "Nepůjdu, pokud nepůjdeš se mnou." },
     ],
   },
 
@@ -142,9 +142,9 @@ Object.assign(window.EXERCISES, {
     title: "Conditionals: sentence order",
     description: "Put the words in the right order.",
     items: [
-      { text: "If it rains, we will stay at home.", hint: "Když bude pršet, zůstaneme doma." },
-      { text: "If I were you, I would apologise.", hint: "Být tebou, omluvil bych se." },
-      { text: "If she had called, I would have answered.", hint: "Kdyby zavolala, byl bych to zvedl." },
+      { text: "If it rains, we will stay at home.", alt: ["We will stay at home if it rains."], hint: "Když bude pršet, zůstaneme doma." },
+      { text: "If I were you, I would apologise.", alt: ["I would apologise if I were you."], hint: "Být tebou, omluvil bych se." },
+      { text: "If she had called, I would have answered.", alt: ["I would have answered if she had called."], hint: "Kdyby zavolala, byl bych to zvedl." },
     ],
   },
 

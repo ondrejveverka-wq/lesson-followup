@@ -294,7 +294,7 @@ const ADD = {
     items: [
       { q: 'I ___ call you last night, but my phone died.', options: ['was going to', 'will', 'am going to'], answer: 0 },
       { q: 'In 1900, many people believed that by 2000 we ___ all have flying cars.', options: ['will', 'are going to', 'would'], answer: 2, explain: 'will → would when we look at the future from the past.' },
-      { q: 'We were ___ leave when the phone rang.', options: ['due', 'going', 'about to'], answer: 2, explain: 'be about to = very soon, in a moment.' },
+      { q: 'We were ___ leave when the phone rang.', options: ['near', 'going', 'about to'], answer: 2, explain: 'be about to = very soon, in a moment.' },
       { q: 'The Titanic ___ arrive in New York on 17 April 1912, but it never did.', options: ['would to', 'was due to', 'is due to'], answer: 1, explain: 'be due to = planned for a time (timetables, ships, trains).' },
       { q: 'In 1865, nobody knew that a small paper mill in Finland ___ one day become Nokia.', options: ['would', 'will', 'was'], answer: 0 },
       { q: 'I thought you ___ coming to the party. What happened?', options: ['would', 'were', 'will be'], answer: 1, explain: 'Past continuous = an arrangement in the past.' },

@@ -95,7 +95,7 @@ window.EXERCISES = {
       { text: 'Could you tell me where the station is?', hint: 'Mohl byste mi říct, kde je nádraží?' },
       { text: 'I have never been to Scotland.', hint: 'Nikdy jsem nebyl ve Skotsku.' },
       { text: 'What time does the shop open?', hint: 'V kolik se otevírá obchod?' },
-      { text: "We didn't see anything yesterday.", hint: 'Včera jsme nic neviděli.' },
+      { text: "We didn't see anything yesterday.", alt: ["Yesterday we didn't see anything."], hint: 'Včera jsme nic neviděli.' },
     ],
   },
 
@@ -309,11 +309,11 @@ window.EXERCISES = {
     title: 'Past simple sentences',
     description: 'Build the sentence.',
     items: [
-      { text: 'I met my best friend at university.', hint: 'Svou nejlepší kamarádku jsem poznal na univerzitě.' },
+      { text: 'I met my best friend at university.', alt: ["At university I met my best friend."], hint: 'Svou nejlepší kamarádku jsem poznal na univerzitě.' },
       { text: "They didn't enjoy the film.", hint: 'Film je nebavil.' },
       { text: 'Did she call you last night?', hint: 'Volala ti včera večer?' },
-      { text: 'He bought a new car last month.', hint: 'Minulý měsíc si koupil nové auto.' },
-      { text: 'We stayed at home because it rained.', hint: 'Zůstali jsme doma, protože pršelo.' },
+      { text: 'He bought a new car last month.', alt: ["Last month he bought a new car."], hint: 'Minulý měsíc si koupil nové auto.' },
+      { text: 'We stayed at home because it rained.', alt: ["Because it rained we stayed at home."], hint: 'Zůstali jsme doma, protože pršelo.' },
     ],
   },
 

@@ -135,7 +135,7 @@ Object.assign(window.EXERCISES, {
     items: [
       { q: "At the prom, he ___ a black suit and a red bow tie.", options: ["wore", "got dressed", "put"], answer: 0, explain: "wear = have clothes on your body." },
       { q: "She ___ quickly because she was late.", options: ["wore", "got dressed", "dressed on"], answer: 1, explain: "get dressed = put all your clothes on." },
-      { q: "It's cold. ___ your jacket!", options: ["Wear", "Put on", "Get dressed"], answer: 1, explain: "put on = the action of putting one thing on." },
+      { q: "It's cold. ___ your jacket!", options: ["Dress", "Put on", "Get dressed"], answer: 1, explain: "put on = the action of putting one thing on." },
       { q: "What are you going to ___ to the ball?", options: ["wear", "get dressed", "dress"], answer: 0 },
       { q: "Most guys ___ a suit and tie to prom.", options: ["get dressed", "wear", "put"], answer: 1 },
     ],
@@ -169,12 +169,12 @@ Object.assign(window.EXERCISES, {
     description: "Six steps for a good short story. Build each step's sentence, then tell your own story.",
     instructions: "Build the sentences in story order. Then tell your own small challenge in six steps.",
     items: [
-      { text: "Last Monday, I was at school.", hint: "1 Setting: when and where" },
+      { text: "Last Monday, I was at school.", alt: ["I was at school last Monday."], hint: "1 Setting: when and where" },
       { text: "I wanted to finish my project.", hint: "2 Goal: what you wanted" },
       { text: "But the printer stopped working.", hint: "3 Problem: what went wrong" },
       { text: "I tried to print it at the library.", hint: "4 Attempt: what you tried" },
-      { text: "In the end, I handed it in on time.", hint: "5 Result: what happened" },
-      { text: "Next time, I will print it the day before.", hint: "6 Reflection: what you learned" },
+      { text: "In the end, I handed it in on time.", alt: ["I handed it in on time in the end."], hint: "5 Result: what happened" },
+      { text: "Next time, I will print it the day before.", alt: ["I will print it the day before next time."], hint: "6 Reflection: what you learned" },
     ],
   },
   "teen-talks-wheel": {

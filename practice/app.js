@@ -1086,7 +1086,9 @@ function runOrder(ex, stage, h) {
     };
     check.onclick = () => {
       const got = [...ans.children].map((x) => x.textContent).join(' ');
-      if (norm(got) === norm(it.text)) {
+      /* other correct orders (it.alt) count too; compared without punctuation, because a word carries its own comma or full stop */
+      const bare = (x) => norm(x).replace(/[.,;:!?]/g, '').replace(/\s+/g, ' ');
+      if (norm(got) === norm(it.text) || (it.alt || []).some((a) => bare(a) === bare(got))) {
         ans.classList.add('ok');
         card.querySelectorAll('.word').forEach((x) => (x.disabled = true));
         ans.querySelectorAll('.word').forEach((x) => x.classList.add('ok')); /* the words turn green (his wish 12 Dec) */
