@@ -39,7 +39,7 @@ export async function handleGames(req, env, p, M, h) {
     const qs = Array.isArray(b.qs) ? b.qs.slice(0, MAX_Q).map((x) => ({ q: clean(x && x.q, 300), img: pic(x && x.img), options: Array.isArray(x && x.options) ? x.options.slice(0, 4).map((o) => clean(o, 120)) : [] })) : [];
     const key = Array.isArray(b.key) ? b.key.slice(0, MAX_Q).map((k) => parseInt(k, 10)) : [];
     if (qs.length < 2 || qs.length !== key.length || qs.some((x, i) => !x.q || x.options.length < 2 || x.options.some((o) => !o) || !(key[i] >= 0 && key[i] < x.options.length))) return fail(req, env, 400, "Those questions can't be used for a game.");
-    const secs = Math.min(60, Math.max(8, parseInt(b.secs, 10) || 20));
+    const secs = Math.min(60, Math.max(5, parseInt(b.secs, 10) || 5));
     let c = "";
     for (let i = 0; i < 12 && !c; i++) {
       const t = String(10000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 90000));
