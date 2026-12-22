@@ -291,3 +291,6 @@ html:not(#z):not(#z) body a.np-xmas::after{content:"";position:absolute;right:72
 @keyframes npdrift{0%,100%{transform:translateY(0);opacity:.9}50%{transform:translateY(3px);opacity:1}}
 @media (max-width:700px){html:not(#z):not(#z) body a.np-xmas::after{width:150px;right:48px;opacity:.7}}
 @media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body a.np-xmas::after{animation:none}}
+/* side by side (narrow) banners: small ornament strip, so it never sits behind the text */
+html:not(#z):not(#z) body .newpills:not(.one) a.np-xmas::after{width:84px;right:54px;opacity:.6}
+@media (max-width:900px){html:not(#z):not(#z) body .newpills:not(.one) a.np-xmas::after{display:none}}
