@@ -1589,7 +1589,9 @@ function startPlayer() {
     root.append(hwNote);
     whoOf(hwCode).then((w) => {
       hwWho = w;
-      if (w && w.sid) {
+      if (w && w.sid && w.personal) {
+        hwNote.textContent = 'Homework from your teacher for ' + w.name + '. When you finish, your result is saved for your teacher.';
+      } else if (w && w.sid) {
         hwNote.textContent = 'Homework from your teacher. You are ' + w.name + '. When you finish, your result is saved for your teacher. ';
         const nm = el('a', '', 'Not you?'); nm.href = '#'; nm.onclick = (e) => { e.preventDefault(); TCH.notMe(hwCode).then((w2) => { hwWho = w2; hwNote.textContent = w2 && w2.name ? 'Homework from your teacher. You are ' + w2.name + '.' : 'Homework from your teacher.'; }); };
         hwNote.append(nm);

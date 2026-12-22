@@ -129,6 +129,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
   T.who = function (code, forget) {
     if (!forget && whoCache[code]) return whoCache[code];
     return (whoCache[code] = T.shareInfo(code).then(function (j) {
+      if (j.active && j.student) return { sid: j.student.id, name: j.student.name, personal: true }; /* a link made for one student: no list */
       if (!j.active || !j.group || !j.students || !j.students.length) return null;
       var key = 'lf-who-' + j.group.id, saved = null;
       try { saved = forget ? null : JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) {}
@@ -183,21 +184,24 @@ window.LF_TEACHER = window.LF_TEACHER || {
       if (navigator.share) { var sh = el('button', 'gh', 'Share…'); sh.type = 'button'; sh.onclick = function () { navigator.share({ title: o.title, url: link }).catch(function () {}); }; r2.append(sh); }
       r2.append(x);
       box.append(li, r2);
-      api('/groups').then(function (g) {
-        if (!g.groups.length) return;
-        var sel = el('select'); sel.setAttribute('aria-label', 'Class for this homework');
-        sel.append(new Option('No class (students type their name)', ''));
-        g.groups.forEach(function (x) { sel.append(new Option(x.name + ' (' + x.n + ')', x.id)); });
-        sel.value = j.share.group || (g.groups.some(function (x) { return x.id === lastG; }) && !cached ? lastG : '');
+      Promise.all([api('/groups'), api('/students')]).then(function (r) {
+        var groups = r[0].groups, studs = r[1].students;
+        if (!groups.length && !studs.length) return;
+        var sel = el('select'); sel.setAttribute('aria-label', 'Who is this homework for');
+        sel.append(new Option('Anyone with the link (they type their name)', ''));
+        if (groups.length) { var og = el('optgroup'); og.label = 'A group or class'; groups.forEach(function (x) { og.append(new Option(x.name + ' (' + x.n + ')', 'g:' + x.id)); }); sel.append(og); }
+        if (studs.length) { var os = el('optgroup'); os.label = 'One student'; studs.forEach(function (x) { os.append(new Option(x.name + (x.nick ? ' (' + x.nick + ')' : ''), 's:' + x.id)); }); sel.append(os); }
+        sel.value = j.share.student ? 's:' + j.share.student : j.share.group ? 'g:' + j.share.group : (!cached && groups.some(function (x) { return x.id === lastG; }) ? 'g:' + lastG : '');
         var note = el('p', 'sm', '');
         sel.onchange = function () {
           note.textContent = 'Saving…';
-          api('/shares/' + j.share.code, { method: 'POST', body: { group: sel.value || null } }).then(function () {
-            try { if (sel.value) localStorage.setItem('lf-last-group', sel.value); else localStorage.removeItem('lf-last-group'); } catch (e) {}
-            note.textContent = sel.value ? 'Students open the link and pick their name from this class.' : 'Students type their name.';
+          var v = sel.value, body = v.slice(0, 2) === 's:' ? { student: v.slice(2) } : { group: v.slice(2) || null };
+          api('/shares/' + j.share.code, { method: 'POST', body: body }).then(function () {
+            try { if (v.slice(0, 2) === 'g:') localStorage.setItem('lf-last-group', v.slice(2)); else localStorage.removeItem('lf-last-group'); } catch (e) {}
+            note.textContent = !v ? 'Students type their name.' : v.slice(0, 2) === 's:' ? 'This link is for one student. They do not need to pick a name, and you will see if they did it.' : 'Students open the link and pick their name from this group.';
           }).catch(function (e) { note.textContent = e.message || 'Could not save.'; });
         };
-        var wrap = el('div'); wrap.append(el('p', 'sm', 'Class for this homework:'), sel, note);
+        var wrap = el('div'); wrap.append(el('p', 'sm', 'Who is this homework for?'), sel, note);
         li.before(wrap);
       }).catch(function () {});
       if (typeof qrcode === 'function') { var q = qrcode(0, 'M'); q.addData(link); q.make(); box.append(el('div', 'qr', q.createSvgTag({ cellSize: 6, margin: 2, scalable: true }))); }
