@@ -256,3 +256,17 @@ html:not(#z):not(#z) body .hprow a.hp::before{width:1.5em!important;height:1.5em
 html:not(#z):not(#z) body .hprow a.hp .hp-n{min-width:24px;line-height:24px;font-size:14px;margin-left:8px}
 @media (max-width:560px){html:not(#z):not(#z) body .hprow a.hp{flex:1 1 100%;justify-content:center}}
 html:not(#z):not(#z) body a.np .np-t i{color:#fff!important}
+
+/* fancy New banners: gradient + warm glow like the Quiz Live card, shine on hover (22 Dec 2026) */
+html:not(#z):not(#z) body a.np{position:relative;overflow:hidden;isolation:isolate;min-height:64px;border:1px solid rgba(245,200,66,.35);box-shadow:0 4px 0 var(--npe,#174630),0 10px 26px -8px var(--npg,rgba(20,59,40,.55))}
+html:not(#z):not(#z) body a.np-green{background:radial-gradient(120% 220% at 100% 0%,rgba(245,200,66,.30) 0%,rgba(245,200,66,0) 45%),linear-gradient(100deg,#0F2E20 0%,#1F5A3C 55%,#2F7A52 100%);--npg:rgba(31,90,60,.6)}
+html:not(#z):not(#z) body a.np-red{background:radial-gradient(120% 220% at 100% 0%,rgba(245,200,66,.30) 0%,rgba(245,200,66,0) 45%),linear-gradient(100deg,#561818 0%,#9B2D2D 55%,#B84545 100%);--npg:rgba(155,45,45,.55)}
+html:not(#z):not(#z) body a.np::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.22) 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s ease}
+html:not(#z):not(#z) body a.np:hover::before{transform:translateX(120%)}
+html:not(#z):not(#z) body a.np .np-new{box-shadow:0 0 0 3px rgba(245,200,66,.25),0 0 16px rgba(245,200,66,.55);animation:npglow 2.6s ease-in-out infinite}
+html:not(#z):not(#z) body a.np .np-t{font-family:Gelasio,Georgia,serif;font-size:19px;letter-spacing:.005em}
+html:not(#z):not(#z) body a.np .np-t i{font-family:"DM Sans",Inter,sans-serif;font-size:15px;opacity:.85}
+html:not(#z):not(#z) body a.np .np-go{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:rgba(245,200,66,.18);transition:transform .2s,background .2s}
+html:not(#z):not(#z) body a.np:hover .np-go{transform:translateX(4px);background:rgba(245,200,66,.32)}
+@keyframes npglow{0%,100%{box-shadow:0 0 0 3px rgba(245,200,66,.2),0 0 10px rgba(245,200,66,.4)}50%{box-shadow:0 0 0 5px rgba(245,200,66,.22),0 0 20px rgba(245,200,66,.7)}}
+@media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body a.np .np-new{animation:none}html:not(#z):not(#z) body a.np::before{display:none}}
