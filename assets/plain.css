@@ -168,14 +168,6 @@ html:not(#z):not(#z) body .xmas{display:flex;flex-wrap:wrap;align-items:center;g
 html:not(#z):not(#z) body .xmas .xm-tag{font-weight:700;color:#F5C842}
 html:not(#z):not(#z) body .xmas .xm-t{flex:1 1 auto;font-weight:600}
 html:not(#z):not(#z) body .xmas a,html:not(#z):not(#z) body .xmas a:visited{color:#F5C842!important;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-html:not(#z):not(#z) body .hprow{display:flex;flex-wrap:wrap;gap:6px 22px;margin:4px 0 4px}
-html:not(#z):not(#z) body .hprow a.hp{display:inline-flex;align-items:center;gap:0;min-height:0;padding:4px 0;border:0;border-radius:0;background:none;box-shadow:none;transform:none;font:600 15px "DM Sans",Inter,sans-serif;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(14,26,51,.35)}
-html:not(#z):not(#z) body .hprow a.hp::before{width:1.25em!important;height:1.25em!important;margin:0 .45em 0 0!important}
-html:not(#z):not(#z) body .hprow a.hp:hover{box-shadow:none;transform:none;text-decoration-color:#F5C842}
-html:not(#z):not(#z) body .hprow a.hp .hp-n{min-width:20px;line-height:20px;font-size:13px;margin-left:8px;padding:0 6px}
-@media (max-width:560px){html:not(#z):not(#z) body .hprow a.hp{flex:0 0 auto;justify-content:flex-start}}
-html:not(#z):not(#z).ecb-night body .hprow a.hp{color:#F2E6CA!important;text-decoration-color:rgba(242,230,202,.4)}
-html:not(#z):not(#z):not(.ecb-night) body .hprow a.hp{color:#0E1A33!important}
 html:not(#z):not(#z) body .pllink{margin:2px 0 14px}
 /* exercise cards */
 html:not(#z):not(#z) body .list .ex{display:flex;gap:14px;align-items:flex-start;padding:16px}
@@ -204,3 +196,59 @@ html:not(#z):not(#z) body .tmenu-p>span{display:none}
 html:not(#z):not(#z) body.present .top .tmenu{display:block!important}
 html:not(#z):not(#z) body .top:has(.tmenu){position:relative;z-index:40}
 html:not(#z):not(#z) body .fin .box .lfl{margin:10px 0 14px;justify-content:center}
+
+/* 22 Dec 2026: focus layout. The exercise fills the screen and sits in the middle; header + pills are above it, the footer below it. */
+html:not(#z):not(#z) body.is-play .playstage{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;gap:8px;padding:24px 0;box-sizing:border-box}
+html:not(#z):not(#z) body.is-play .playstage>*{margin-left:auto;margin-right:auto;width:100%;max-width:880px}
+html:not(#z):not(#z) body.is-play .playstage .title{font-size:clamp(22px,2.6vw,32px)!important;line-height:1.2;text-align:center;margin:0 0 4px}
+html:not(#z):not(#z) body.is-play .playstage .hero-ic{width:.9em;height:.9em}
+html:not(#z):not(#z) body.is-play .playstage .exbanner{display:none}
+html:not(#z):not(#z) body.is-play .playstage .howto,html:not(#z):not(#z) body.is-play .playstage .meta{text-align:center;margin:0 auto;font-size:15px}
+html:not(#z):not(#z) body.is-play .playstage .card{margin-top:4px}
+html:not(#z):not(#z) body.is-play .playstage .card .q{font-size:clamp(22px,3.2vw,34px)}
+html:not(#z):not(#z) body.is-play .playstage .card .pic{max-height:22vh;width:auto}
+html:not(#z):not(#z) body.is-play .top{max-width:1180px;margin-left:auto;margin-right:auto;flex-wrap:wrap;gap:8px}
+html:not(#z):not(#z) body.is-play .helpbtn{margin-left:auto}
+html:not(#z):not(#z) body.is-play .opt.crossed{opacity:.35;text-decoration:line-through}
+html:not(#z):not(#z) body.is-play .helpout{text-align:center;margin:8px 0 0}
+.presexit{display:none}
+/* Present: nothing but the exercise */
+html:not(#z):not(#z) body.present .top,html:not(#z):not(#z) body.present footer,html:not(#z):not(#z) body.present .lfok,html:not(#z):not(#z) body.present .playstage .exbanner,html:not(#z):not(#z) body.present .playstage .howto,html:not(#z):not(#z) body.present .playstage .meta,html:not(#z):not(#z) body.present .playstage .title,html:not(#z):not(#z) body.present .playstage .workex,html:not(#z):not(#z) body.present .playstage .vocabbox{display:none!important}
+html:not(#z):not(#z) body.present>*:not(.wrap):not(.presexit):not(script):not(style){display:none!important}
+html:not(#z):not(#z) body.present .wrap{max-width:1400px}
+html:not(#z):not(#z) body.present .playstage>*{max-width:1200px}
+html:not(#z):not(#z) body.present .presexit{display:flex;position:fixed;top:12px;right:12px;z-index:60;width:40px;height:40px;border-radius:50%;border:1px solid rgba(14,26,51,.25);background:rgba(255,255,255,.85);color:#0E1A33;font:700 16px "DM Sans",sans-serif;align-items:center;justify-content:center;cursor:pointer;opacity:.55}
+html:not(#z):not(#z) body.present .presexit:hover{opacity:1}
+html:not(#z):not(#z) body.is-play .topswitch{position:static!important}
+html:not(#z):not(#z) body.is-play .playstage{gap:6px;padding:12px 0}
+html:not(#z):not(#z) body.is-play .playstage .card{padding-top:14px;padding-bottom:12px}
+html:not(#z):not(#z) body.is-play .playstage .card .pic{max-height:15vh}
+html:not(#z):not(#z) body.is-play .playstage .vocabbox{margin:0 auto}
+html:not(#z):not(#z) body.is-play .playstage .workex{margin-top:0;margin-bottom:0}
+html:not(#z):not(#z) body.is-play .stepno{white-space:nowrap}
+html:not(#z):not(#z) body.is-play .stepnav{flex-wrap:nowrap;gap:8px}
+html:not(#z):not(#z) body.is-play .stepnav .btn{white-space:nowrap}
+/* new-class banner: pill the size of the "Review mistakes" button, full width when alone, two side by side, red = beginners, green = advanced (22 Dec 2026) */
+html:not(#z):not(#z) body .newpills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:18px 0 6px}
+html:not(#z):not(#z) body a.np,html:not(#z):not(#z) body a.np:visited{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 22px;border-radius:999px;border:0;box-shadow:0 4px 0 var(--npe,#174630);color:#fff!important;font:700 17px/1.2 "DM Sans",Inter,sans-serif;text-decoration:none!important;transition:transform .15s,box-shadow .15s}
+html:not(#z):not(#z) body a.np-green{background:#1F5A3C;--npe:#143B28}
+html:not(#z):not(#z) body a.np-red{background:#9B2D2D;--npe:#6E1F1F}
+html:not(#z):not(#z) body a.np:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--npe)}
+html:not(#z):not(#z) body a.np:active{transform:translateY(2px);box-shadow:0 2px 0 var(--npe)}
+html:not(#z):not(#z) body a.np .np-new{flex:none;background:#F5C842;color:#0E1A33;border-radius:99px;padding:3px 11px;font-size:13px;letter-spacing:.02em}
+html:not(#z):not(#z) body a.np .np-t{flex:1;min-width:0}
+html:not(#z):not(#z) body a.np .np-t i{font-style:normal;font-weight:500;opacity:.92;margin-left:6px}
+html:not(#z):not(#z) body a.np .np-go{flex:none;font-size:26px;line-height:1;color:#F5C842}
+@media (max-width:560px){html:not(#z):not(#z) body a.np{padding:0 16px;font-size:16px}html:not(#z):not(#z) body a.np .np-t i{display:block;margin:2px 0 0;font-size:13px}html:not(#z):not(#z) body a.np{min-height:60px}}
+html:not(#z):not(#z) body .list .ex{flex-wrap:wrap}
+html:not(#z):not(#z) body .ex>.lfl{flex:0 0 100%;margin-top:2px}
+html:not(#z):not(#z) body .ex>.lfl{gap:6px}
+html:not(#z):not(#z) body .ex>.lfl .lfl-b{padding:6px 9px;gap:4px;font-size:12.5px}
+
+/* helper pills under the hero: the big pills again, a touch smaller than before (22 Dec 2026) */
+html:not(#z):not(#z) body .hprow{gap:10px;margin:2px 0 16px}
+html:not(#z):not(#z) body .hprow a.hp{min-height:48px;padding:0 20px;font-size:17px;border:2px solid #F5C842;border-radius:999px;box-shadow:0 4px 0 #F5C842;background:#fff;color:#0E1A33!important;text-decoration:none!important}
+html:not(#z):not(#z).ecb-night body .hprow a.hp{background:#16264A;color:#F2E6CA!important}
+html:not(#z):not(#z) body .hprow a.hp::before{width:1.5em!important;height:1.5em!important;margin:-.2em .5em -.2em 0!important}
+html:not(#z):not(#z) body .hprow a.hp .hp-n{min-width:24px;line-height:24px;font-size:14px;margin-left:8px}
+@media (max-width:560px){html:not(#z):not(#z) body .hprow a.hp{flex:1 1 100%;justify-content:center}}

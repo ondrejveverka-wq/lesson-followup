@@ -17,14 +17,14 @@
   var href = function (h) { return /^(https?:|mailto:)/.test(h) ? h : R + h; };
   var html = '<div class="lff-in"><div class="lff-brand"><a class="lff-logo" href="' + R + 'practice/index.html">' +
     '<svg width="34" height="34" viewBox="0 0 120 120" fill="none" aria-hidden="true"><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9z" fill="#6B4A31"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9zM84 54h6a10 10 0 0 1 0 20h-9M16 108h76" stroke="#F5C842" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-    '<span>English <em>Coffee</em> Break</span></a><p>English lessons and exercises by Ondřej Veverka, an English teacher. Free to practise. Students need no login.</p>' +
+    '<span>Lesson <em>Follow</em> Up</span></a><p>English lessons and exercises by Ondřej Veverka, an English teacher. Free to practise. Students need no login.</p>' +
     '<a class="lff-mail" href="mailto:' + MAIL + '">' + MAIL + '</a></div>';
   cols.forEach(function (c) {
     if (c[0] === 'For teachers' && !SHOW_TEACHER_MENU) return;
     html += '<nav class="lff-col" aria-label="' + esc(c[0]) + '"><h2>' + esc(c[0]) + '</h2><ul>' +
       c[1].map(function (l) { var ext = /^https?:/.test(l[1]); return '<li><a href="' + esc(href(l[1])) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + esc(l[0]) + (ext ? ' ↗' : '') + '</a></li>'; }).join('') + '</ul></nav>';
   });
-  html += '</div><div class="lff-base"><span>© ' + new Date().getFullYear() + ' Ondřej Veverka · English Coffee Break</span>' +
+  html += '</div><div class="lff-base"><span>© ' + new Date().getFullYear() + ' Ondřej Veverka · Lesson Follow Up</span>' +
     '<span>Free lessons are free to use in your own teaching. Please don\'t resell them or share them as your own.</span></div>';
   var F = 'html body footer.lff[translate]';
   var css = F + '{all:revert;display:block!important;background:#0A1328!important;color:#E9DDBF!important;font:15px/1.5 "DM Sans",Inter,system-ui,sans-serif!important;margin:56px 0 0!important;padding:0!important;border:0!important;border-top:1px solid #22345A!important;text-align:left!important;position:relative;z-index:1}' +
@@ -66,11 +66,11 @@
     a.lastChild.textContent = name || 'Teacher login';
     document.body.append(a);
   }
-  /* 22 Dec 2026: the top bar's only tab is now a big coffee-cup logo + "English Coffee Break" that leads to the home page (was "Practice"). */
+  /* 22 Dec 2026: the top bar's only tab is now a big coffee-cup logo + "Lesson Follow Up" that leads to the home page (was "Practice"). */
   function logo() {
     var a = document.querySelector('.topswitch a.ts-practice'); if (!a || a.getAttribute('data-logo')) return;
-    a.setAttribute('data-logo', '1'); a.href = R + 'practice/index.html'; a.removeAttribute('aria-current'); a.setAttribute('aria-label', 'English Coffee Break, home page'); a.setAttribute('translate', 'no');
-    a.innerHTML = '<svg width="52" height="52" viewBox="0 0 120 120" fill="none" aria-hidden="true"><path d="M44 34c-4-6 4-10 0-16M56 32c-4-6 4-10 0-16M68 34c-4-6 4-10 0-16" stroke="#F2E6CA" stroke-width="5" stroke-linecap="round"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9z" fill="#6B4A31"/><rect x="24" y="52" width="58" height="6" fill="#C9A45C"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9zM84 54h6a10 10 0 0 1 0 20h-9M16 108h76" stroke="#F5C842" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><b>English <i style="font-style:normal;white-space:nowrap"><em>Coffee</em> Break</i></b>';
+    a.setAttribute('data-logo', '1'); a.href = R + 'practice/index.html'; a.removeAttribute('aria-current'); a.setAttribute('aria-label', 'Lesson Follow Up, home page'); a.setAttribute('translate', 'no');
+    a.innerHTML = '<svg width="52" height="52" viewBox="0 0 120 120" fill="none" aria-hidden="true"><path d="M44 34c-4-6 4-10 0-16M56 32c-4-6 4-10 0-16M68 34c-4-6 4-10 0-16" stroke="#F2E6CA" stroke-width="5" stroke-linecap="round"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9z" fill="#6B4A31"/><rect x="24" y="52" width="58" height="6" fill="#C9A45C"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9zM84 54h6a10 10 0 0 1 0 20h-9M16 108h76" stroke="#F5C842" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Lesson <i style="font-style:normal;white-space:nowrap"><em>Follow</em> Up</i></b>';
     var st = document.createElement('style');
     st.textContent = 'html body .topswitch a.ts-practice[data-logo]{background:transparent!important;box-shadow:none!important;color:#F2E6CA!important;gap:14px!important;padding:6px 18px!important;transform:none!important;border-color:transparent!important}' +
       'html body .topswitch a[data-logo]::before{display:none!important}' +
