@@ -101,3 +101,6 @@ CREATE TABLE IF NOT EXISTS ganswers (
 
 -- Result e-mails can be switched off (22 Dec 2026)
 ALTER TABLE teachers ADD COLUMN results_email INTEGER NOT NULL DEFAULT 1;
+
+-- 22 Dec 2026 (migration 010): one result per exercise inside a playlist link
+ALTER TABLE results ADD COLUMN parts TEXT NOT NULL DEFAULT '{}';

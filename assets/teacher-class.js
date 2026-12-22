@@ -331,8 +331,18 @@
       el.innerHTML = items.map(function (it) {
         var x = it.r, g = it.g, when = function (t) { return new Date(t * 1000).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); };
         if (!x) return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b style="color:#B3261E">not done</b></div><small>given ' + when(g.created_at) + ' · ' + ago(g.created_at) + '</small></div>';
+        var mist = function (r) { return r.mistakes && r.mistakes.length ? '<div style="margin-top:4px"><b style="color:#B3261E">Mistakes</b><ol style="margin:2px 0 0 18px;padding:0">' + r.mistakes.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ol></div>' : (r.right_n < r.total ? '<small style="display:block">No mistakes were recorded for this one.</small>' : ''); };
+        if (x.parts && x.parts.length) {
+          /* playlist: one block per exercise the student finished */
+          var cnt = 0; try { cnt = (new URL(g.url, location.href).searchParams.get('p') || '').split(',').filter(Boolean).length; } catch (e) {}
+          return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b>' + x.parts.length + (cnt ? ' of ' + cnt : '') + ' exercises done</b></div><small>last ' + when(x.at) + ' · ' + agoP(x.at) + (g.created_at ? ' · given ' + ago(g.created_at) : '') + '</small>' +
+            x.parts.map(function (q) {
+              var r = { right_n: q.r, total: q.n, mistakes: q.m || [] };
+              return '<div style="margin:6px 0 0 10px;padding-left:10px;border-left:3px solid #F5C842"><div class="row" style="justify-content:space-between"><span>' + exLink(new URL('practice/play.html?e=' + encodeURIComponent(q.ex), location.href).href, q.t) + '</span><b style="color:' + (q.r === q.n ? '#1d7a3c' : '#0E1A33') + '">' + q.r + '/' + q.n + '</b></div><small>' + when(q.at) + (q.s ? ' · ' + Math.round(q.s / 60 * 10) / 10 + ' min' : '') + '</small>' + mist(r) + '</div>';
+            }).join('') + '</div>';
+        }
         return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b style="color:' + (x.right_n === x.total ? '#1d7a3c' : '#0E1A33') + '">' + x.right_n + '/' + x.total + '</b></div><small>done ' + when(x.at) + ' · ' + agoP(x.at) + (g.created_at ? ' · given ' + ago(g.created_at) : '') + (x.secs ? ' · ' + Math.round(x.secs / 60 * 10) / 10 + ' min' : '') + '</small>' +
-          (x.mistakes && x.mistakes.length ? '<div style="margin-top:4px"><b style="color:#B3261E">Mistakes</b><ol style="margin:2px 0 0 18px;padding:0">' + x.mistakes.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ol></div>' : (x.right_n < x.total ? '<small style="display:block">No mistakes were recorded for this one.</small>' : '')) + '</div>';
+          mist(x) + '</div>';
       }).join('');
     }).catch(function () { var el = $('pm-hist'); if (el) el.textContent = ''; });
   }
