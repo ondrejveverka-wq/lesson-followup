@@ -76,3 +76,9 @@ CREATE INDEX IF NOT EXISTS students_teacher ON students(teacher_id, group_id);
 CREATE TABLE IF NOT EXISTS results (code TEXT NOT NULL, student_id TEXT NOT NULL, right_n INTEGER NOT NULL, total INTEGER NOT NULL, wrong INTEGER NOT NULL, mistakes TEXT NOT NULL DEFAULT '[]', secs INTEGER NOT NULL DEFAULT 0, attempts INTEGER NOT NULL DEFAULT 1, first_at INTEGER NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (code, student_id));
 CREATE INDEX IF NOT EXISTS results_student ON results(student_id);
 CREATE INDEX IF NOT EXISTS results_at ON results(at);
+
+-- Private mode student table (22 Dec 2026): nickname, note, and who was given which homework
+ALTER TABLE students ADD COLUMN nick TEXT;
+ALTER TABLE students ADD COLUMN note TEXT;
+CREATE TABLE IF NOT EXISTS assigned (code TEXT NOT NULL, student_id TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (code, student_id));
+CREATE INDEX IF NOT EXISTS assigned_student ON assigned(student_id);

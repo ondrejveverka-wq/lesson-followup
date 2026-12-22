@@ -100,6 +100,13 @@
     if (which === 'c' && window.lfClassUI) window.lfClassUI.open();
   }
   $('tab-c').onclick = function () { tab('c'); };
+  /* once the mode is known, open the Students table first and keep the help box out of the way */
+  document.addEventListener('lf-teacher-in', function (ev) {
+    if (!ev.detail || !ev.detail.mode) { $('tabs').hidden = true; $('tab-links').hidden = true; return; }
+    $('tabs').hidden = false;
+    try { if (localStorage.getItem('lf-teacher-help') === null) localStorage.setItem('lf-teacher-help', 'off'); } catch (e) {}
+    applyHelp(); setTimeout(function () { tab('c'); }, 0); /* after teacher-class.js has set the mode */
+  });
   $('tab-l').onclick = function () { tab('l'); };
   $('tab-a').onclick = function () { tab('a'); };
 

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=11"><link rel="stylesheet" href="assets/modern-base.css?v=7"><link rel="stylesheet" href="assets/modern.css?v=9"><link rel="stylesheet" href="assets/zones.css?v=6"><script src="assets/theme.js?v=16"></script><script src="assets/footer.js?v=15" defer></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500;1,700&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/brand-day.css?v=8"><script src="assets/mode.js?v=1"></script><style>
-.tch .tbox{background:#fff;border:1px solid #E4DCC6;border-radius:16px;padding:20px 22px;margin:22px 0}
+.tch #out,.tch #off,.tch #helpbox,.tch #modebox,.tch #tab-links,.tch #admin,.tch #delbox{max-width:760px}.tch .tbox{background:#fff;border:1px solid #E4DCC6;border-radius:16px;padding:20px 22px;margin:22px 0}
 .tch .tbox.warn{border-color:#D9472B}
 .tch .steps{margin:0 0 16px;padding-left:22px;line-height:1.6}.tch .steps li{margin:4px 0}
 .tch .chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0 16px;line-height:1.45;cursor:pointer}.tch .chk input{margin-top:4px;width:18px;height:18px;flex:none}
@@ -48,7 +48,7 @@ html.ecb-night .tch .gh,html.ecb-night .tch .mini{color:#F2E6CA;border-color:#F2
 </ul></nav></div></header>
 <main>
 <section style="padding-top:48px">
-  <div class="wrap tch" style="max-width:760px">
+  <div class="wrap tch" style="max-width:1120px">
     <p class="eyebrow">Teacher login</p>
     <h1 class="h-sec">Homework that sends you the results</h1>
 
@@ -77,11 +77,11 @@ html.ecb-night .tch .gh,html.ecb-night .tch .mini{color:#F2E6CA;border-color:#F2
 
       <div class="tbox" id="modebox" hidden>
         <p class="hello">How do you teach?</p>
-        <p class="fine">This only changes how your students are organised. You can switch later.</p>
-        <div class="row"><button class="tbtn go" id="mode-private" type="button">Private: my own students</button><button class="tbtn go" id="mode-school" type="button">School: classes</button></div>
+        <p class="fine">This only changes how your students are organised. You can switch later. <b>Private</b> is the finished one. <b>School</b> is still in beta: it works, but expect rough edges.</p>
+        <div class="row"><button class="tbtn go" id="mode-private" type="button">Private: my own students</button><button class="tbtn go" id="mode-school" type="button">School: classes <small style="font-weight:600;opacity:.8">(beta)</small></button></div>
         <p class="err" id="modeerr"></p>
       </div>
-      <div class="row" id="tabs" hidden><button class="tbtn go" id="tab-l" type="button">My links</button><button class="tbtn gh" id="tab-c" type="button">Students</button><button class="tbtn gh" id="tab-a" type="button" hidden>Analytics (only you)</button></div>
+      <div class="row" id="tabs" hidden><button class="tbtn go" id="tab-c" type="button">Students</button><button class="tbtn gh" id="tab-l" type="button">My links</button><button class="tbtn gh" id="tab-a" type="button" hidden>Analytics (only you)</button></div>
       <div id="tab-class" hidden><div id="classapp"><p class="fine">Loading…</p></div></div>
       <div id="tab-links">
       <h2 class="h-sub">Your homework links</h2>
@@ -110,7 +110,8 @@ html.ecb-night .tch .gh,html.ecb-night .tch .mini{color:#F2E6CA;border-color:#F2
 <footer><div class="in"><span>© Ondřej Veverka · Lesson Follow-up</span>
 <span><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a></span></div></footer>
 <script src="assets/teacher.js?v=4"></script>
-<script src="assets/teacher-page.js?v=5"></script>
-<script src="assets/teacher-class.js?v=1"></script>
+<script src="assets/teacher-page.js?v=7"></script>
+<script src="assets/teacher-class.js?v=3"></script>
+<script src="assets/teacher-students.js?v=3"></script>
 <script src="assets/motion.js?v=3"></script>
 </body></html>

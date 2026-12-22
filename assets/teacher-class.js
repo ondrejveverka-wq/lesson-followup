@@ -21,7 +21,7 @@
     api('/me', { method: 'POST', body: { mode: m } }).then(function (j) {
       var s = T.session(); if (s) { s.teacher = j.teacher; T.saveSession(s); }
       setMode(j.teacher.mode);
-      if (m === 'school') { document.getElementById('tab-c').click(); }
+      $('tabs').hidden = false; $('tab-c').click();
     }).catch(function (e) { $('modeerr').textContent = e.message; });
   }
   $('mode-private').onclick = function () { chooseMode('private'); };
@@ -48,7 +48,9 @@
     if (!st.share) return Promise.resolve();
     return api('/board?code=' + st.share).then(function (b) { st.board = b; }).catch(function () { st.board = null; });
   }
-  function open() { loadAll().then(draw).catch(function (e) { $('classapp').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; }); }
+  function open() {
+    if (st.mode !== 'school' && window.lfStudentsUI) { window.lfStudentsUI.open(); return; }
+    loadAll().then(draw).catch(function (e) { $('classapp').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; }); }
 
   /* ---------- drawing ---------- */
   function ago(t) { if (!t) return ''; var d = Math.floor((Date.now() / 1000 - t) / 86400); return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d + ' days ago'; }
@@ -57,7 +59,7 @@
 
   function draw() {
     var school = st.mode === 'school';
-    var h = '';
+    var h = '<p class="tbox" style="margin:0 0 14px;padding:12px 16px"><b>School mode is in beta.</b> It works, but it is still being tested, so tell Ondřej what is missing or confusing. <a href="#" id="swmode2">Switch to private mode</a></p>';
     /* class / group picker */
     h += '<div class="row" style="gap:10px;align-items:center;flex-wrap:wrap">';
     h += '<label class="fine" for="cg">' + (school ? 'Class' : 'Group') + '</label><select id="cg" class="tsel">';
@@ -92,7 +94,7 @@
     /* footer */
     h += '<p class="fine" style="margin-top:18px">Results are kept for 90 days and then deleted; the names stay until you delete them. ' +
       (st.group ? '<a href="#" id="renameg">Rename this ' + (school ? 'class' : 'group') + '</a> · <a href="#" id="delg">Delete it with its students</a> · ' : '') +
-      'Mode: ' + (school ? 'school (classes)' : 'private (my own students)') + ' · <a href="#" id="swmode">switch to ' + (school ? 'private' : 'school') + '</a></p>';
+      'Mode: ' + (school ? 'school (classes, beta)' : 'private (my own students)') + ' · <a href="#" id="swmode">switch to ' + (school ? 'private' : 'school') + '</a></p>';
     $('classapp').innerHTML = h;
     wire();
   }
@@ -173,10 +175,11 @@
       if (!confirm('Delete ' + groupName(st.group) + ' with all its students and their results? This cannot be undone.')) return;
       api('/groups/' + st.group, { method: 'DELETE' }).then(function () { st.group = ''; return loadAll(); }).then(draw);
     });
+    on('swmode2', function (e) { var s = $('swmode'); if (s) s.onclick(e); });
     on('swmode', function (e) {
       e.preventDefault();
       var m = st.mode === 'school' ? 'private' : 'school';
-      api('/me', { method: 'POST', body: { mode: m } }).then(function (j) { var s = T.session(); if (s) { s.teacher = j.teacher; T.saveSession(s); } setMode(j.teacher.mode); st.group = ''; return loadAll(); }).then(draw);
+      api('/me', { method: 'POST', body: { mode: m } }).then(function (j) { var s = T.session(); if (s) { s.teacher = j.teacher; T.saveSession(s); } setMode(j.teacher.mode); st.group = ''; open(); });
     });
   }
 

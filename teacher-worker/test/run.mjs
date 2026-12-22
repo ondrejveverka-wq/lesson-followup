@@ -145,6 +145,16 @@ try {
   r = await call("/students/" + lucie.id + "/merge", { method: "POST", token: tok, body: { into: honza.id } }); assert.equal(r.status, 200);
   r = await call("/students/" + honza.id + "/results", { token: tok }); assert.equal(r.data.results.length, 1); ok("merge works; another teacher cannot delete my student");
   r = await call("/students/" + eva.id, { method: "DELETE", token: tok }); r = await call("/board?code=" + code2, { token: tok }); assert.equal(r.data.total, 2); ok("deleting a student removes them and their results");
+  /* ---- private mode: nickname, note, who was given which homework ---- */
+  r = await call("/students", { method: "POST", token: tok, body: { people: [{ name: "Marta P.", nick: "Maruška", note: "Mondays 5pm, B1" }, { name: "Tomáš R.", note: "" }, { name: "Ivo Z." }] } }); assert.equal(r.data.added, 3);
+  r = await call("/students", { token: tok }); const marta = r.data.students.find((s) => s.name === "Marta P."), tomas = r.data.students.find((s) => s.name === "Tomáš R."); assert.equal(marta.nick, "Maruška"); assert.equal(marta.note, "Mondays 5pm, B1");
+  r = await call("/students/" + tomas.id, { method: "POST", token: tok, body: { note: "Quiet, needs speaking" } }); r = await call("/students", { token: tok }); assert.equal(r.data.students.find((s) => s.id === tomas.id).note, "Quiet, needs speaking"); assert.equal(r.data.students.find((s) => s.id === tomas.id).name, "Tomáš R."); ok("students keep a nickname and a note; editing the note keeps the name");
+  r = await call("/h/" + code); assert.equal(r.data.students, null); ok("a link nobody was given to does not show any names");
+  r = await call("/assign", { method: "POST", token: tok, body: { code, students: [marta.id, tomas.id] } }); assert.equal(r.data.n, 2);
+  r = await call("/assign", { method: "POST", token: tok2, body: { code, students: [marta.id] } }); assert.equal(r.status, 404);
+  r = await call("/h/" + code); assert.deepEqual(r.data.students.map((s) => s.name).sort(), ["Marta P.", "Tomáš R."]); ok("a link with no class lists only the students it was given to (not Ivo)");
+  r = await call("/matrix?limit=5", { token: tok }); assert.ok(r.data.shares.some((s) => s.code === code)); assert.equal(r.data.assigned.filter((a) => a.code === code).length, 2); ok("the students table gets the latest links, results and who was given them");
+  r = await call("/assign", { method: "POST", token: tok, body: { code, students: [tomas.id], on: false } }); r = await call("/h/" + code); assert.equal(r.data.students.length, 1); ok("taking a homework back works");
   r = await call("/groups/" + gid, { method: "DELETE", token: tok }); r = await call("/h/" + code2); assert.equal(r.data.students, null); r = await call("/students", { token: tok }); assert.ok(r.data.students.every((s) => s.group_id !== gid)); ok("deleting a class removes its students; the link stays but has no list");
   r = await call("/shares/" + code, { method: "POST", token: tok2, body: { active: false } }); assert.equal(r.status, 404); ok("another teacher cannot switch my link off");
   r = await call("/shares/" + code, { method: "POST", token: tok, body: { active: false } }); assert.equal(r.data.share.active, false);
