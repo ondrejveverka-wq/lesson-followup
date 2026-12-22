@@ -31,6 +31,7 @@ writeFileSync(dir + ".dev.vars", [
   `GOOGLE_CLIENT_ID=${CLIENT}`,
   `ALLOWED_ORIGINS=${ORIGIN},https://lessonfollowup.com`,
   "ADMIN_EMAILS=owner@example.com",
+  "GAME_READY_MS=0",
   "NOTIFY_EMAIL=owner@example.com",
   "PER_LINK_PER_DAY=3",
   "PER_DEVICE_PER_MINUTE=50",

@@ -14,6 +14,7 @@
 const LEAVE_PENALTY = 200; /* points off each question in which a student left the page */
 const MAX_PLAYERS = 80;
 const MAX_Q = 20;
+const readyMs = (env) => { const v = parseInt(env.GAME_READY_MS, 10); return Number.isFinite(v) && v >= 0 ? v : 3000; }; /* "3, 2, 1" before each question */
 
 const clean = (s, max) => String(s == null ? "" : s).replace(/[\u0000-\u001F\u007F<>]/g, "").replace(/\s+/g, " ").trim().slice(0, max);
 const total = (p) => Math.max(0, p.score - p.penalty);
@@ -75,6 +76,7 @@ export async function handleGames(req, env, p, M, h) {
     if (cur >= 0 && (g.state === "q" || reveal)) {
       out.q = { q: qs[cur].q, img: qs[cur].img || "", options: qs[cur].options };
       out.left = g.state === "q" ? Math.max(0, g.qstart + g.secs * 1000 - Date.now()) : 0;
+      out.startsIn = g.state === "q" ? Math.max(0, g.qstart - Date.now()) : 0;
     }
     if (reveal && cur >= 0) {
       out.correct = key[cur];
@@ -113,6 +115,7 @@ export async function handleGames(req, env, p, M, h) {
     const pid = clean(b.pid, 20), q = parseInt(b.q, 10), choice = parseInt(b.choice, 10);
     if (g.state !== "q" || q !== g.qi) return fail(req, env, 409, "Too late for that question.");
     const ms = Date.now() - g.qstart;
+    if (ms < 0) return fail(req, env, 409, "Get ready…");
     if (ms > g.secs * 1000 + 1500) return fail(req, env, 409, "Time is up.");
     if (!(choice >= 0 && choice < qs[q].options.length)) return fail(req, env, 400, "Bad answer.");
     if (!(await env.DB.prepare("SELECT 1 AS x FROM gplayers WHERE code = ?1 AND pid = ?2").bind(code, pid).first())) return fail(req, env, 404, "You are not in this game.");
@@ -143,12 +146,12 @@ export async function handleGames(req, env, p, M, h) {
     const b = await body(req);
     const a = b.action;
     if (a === "start" && g.state === "lobby") {
-      await env.DB.prepare("UPDATE games SET state = 'q', qi = 0, qstart = ?2 WHERE code = ?1").bind(code, Date.now()).run();
+      await env.DB.prepare("UPDATE games SET state = 'q', qi = 0, qstart = ?2 WHERE code = ?1").bind(code, Date.now() + readyMs(env)).run();
     } else if (a === "reveal" && g.state === "q") {
       await env.DB.prepare("UPDATE games SET state = 'reveal' WHERE code = ?1").bind(code).run();
     } else if (a === "next" && (g.state === "reveal" || g.state === "q")) {
       if (g.qi + 1 >= g.n) await env.DB.prepare("UPDATE games SET state = 'end' WHERE code = ?1").bind(code).run();
-      else await env.DB.prepare("UPDATE games SET state = 'q', qi = qi + 1, qstart = ?2 WHERE code = ?1").bind(code, Date.now()).run();
+      else await env.DB.prepare("UPDATE games SET state = 'q', qi = qi + 1, qstart = ?2 WHERE code = ?1").bind(code, Date.now() + readyMs(env)).run();
     } else if (a === "end") {
       await env.DB.prepare("UPDATE games SET state = 'end' WHERE code = ?1").bind(code).run();
     } else return fail(req, env, 409, "That doesn't fit the game right now.");

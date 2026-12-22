@@ -19,5 +19,58 @@ window.LFLive = (function () {
     s.innerHTML = '<circle cx="24" cy="24" r="22"/><path d="' + (kind === 'ok' ? 'M14 25l7 7 14-15' : 'M16 16l16 16M32 16L16 32') + '"/>';
     return s;
   }
-  return { cup: cup, setLevel: setLevel, mark: mark };
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* confetti in the brand colours: beans, ribbons and dots. opts: {x, y (0..1 of the screen), count, spread, power, rain} */
+  var COL = ['#F5C842', '#F2E6CA', '#C9A45C', '#E2B42F', '#6B4A31', '#FFFFFF'];
+  var cv = null, ctx = null, parts = [], raf = 0;
+  function confetti(o) {
+    if (calm) return;
+    o = o || {};
+    if (!cv) { cv = document.createElement('canvas'); cv.className = 'lv-confetti'; cv.setAttribute('aria-hidden', 'true'); document.body.append(cv); ctx = cv.getContext('2d'); }
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    cv.width = innerWidth * dpr; cv.height = innerHeight * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = o.count || 90, x0 = (o.x == null ? .5 : o.x) * innerWidth, y0 = (o.y == null ? .4 : o.y) * innerHeight;
+    for (var i = 0; i < n; i++) {
+      var a = o.rain ? Math.PI / 2 : -Math.PI / 2 + (Math.random() - .5) * (o.spread || 2.4), v = (o.power || 13) * (.4 + Math.random() * .8);
+      parts.push({ x: o.rain ? Math.random() * innerWidth : x0, y: o.rain ? -20 - Math.random() * 200 : y0, vx: Math.cos(a) * v * (o.rain ? .15 : 1) + (Math.random() - .5) * 2, vy: Math.sin(a) * v * (o.rain ? .3 : 1),
+        r: Math.random() * 6.28, vr: (Math.random() - .5) * .35, w: 6 + Math.random() * 8, h: 4 + Math.random() * 5, c: COL[Math.floor(Math.random() * COL.length)], k: Math.floor(Math.random() * 3), life: 0 });
+    }
+    if (!raf) raf = requestAnimationFrame(step);
+  }
+  function step() {
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    parts = parts.filter(function (p) { return p.y < innerHeight + 30 && p.life < 420; });
+    parts.forEach(function (p) {
+      p.life++; p.vy += .32; p.vx *= .992; p.vy *= .992; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.c; ctx.globalAlpha = Math.min(1, (420 - p.life) / 60);
+      if (p.k === 0) { ctx.beginPath(); ctx.ellipse(0, 0, p.w / 2, p.h / 2, 0, 0, 6.3); ctx.fill(); ctx.strokeStyle = 'rgba(14,26,51,.55)'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(-p.w / 2 + 2, 0); ctx.lineTo(p.w / 2 - 2, 0); ctx.stroke(); } /* a coffee bean */
+      else if (p.k === 1) ctx.fillRect(-p.w / 2, -p.h / 4, p.w, p.h / 2); /* a ribbon */
+      else { ctx.beginPath(); ctx.arc(0, 0, p.h / 2, 0, 6.3); ctx.fill(); }
+      ctx.restore();
+    });
+    if (parts.length) raf = requestAnimationFrame(step); else { raf = 0; ctx.clearRect(0, 0, innerWidth, innerHeight); }
+  }
+  /* beans drifting up behind everything (once per page) */
+  function ambient() {
+    if (calm || document.querySelector('.lv-beans')) return;
+    var d = document.createElement('div'); d.className = 'lv-beans'; d.setAttribute('aria-hidden', 'true');
+    for (var i = 0; i < 16; i++) { var b = document.createElement('i'); b.style.cssText = 'left:' + Math.round(Math.random() * 100) + '%;--s:' + (14 + Math.random() * 20).toFixed(0) + 'px;--d:' + (14 + Math.random() * 16).toFixed(1) + 's;--w:' + (-Math.random() * 20).toFixed(1) + 's;--r:' + Math.round(Math.random() * 360) + 'deg'; d.append(b); }
+    document.body.append(d);
+  }
+  /* a number that counts up to its value */
+  function countUp(el, from, to, ms, fmt) {
+    fmt = fmt || String;
+    if (calm || from === to) { el.textContent = fmt(to); return; }
+    var t0 = performance.now(); ms = ms || 900;
+    (function f(t) { var k = Math.min(1, (t - t0) / ms); k = 1 - Math.pow(1 - k, 3); el.textContent = fmt(Math.round(from + (to - from) * k)); if (k < 1) requestAnimationFrame(f); })(t0);
+  }
+  /* the big "3, 2, 1" before a question */
+  function countdown(ms, host) {
+    var o = document.createElement('div'); o.className = 'lv-count'; o.setAttribute('aria-hidden', 'true'); host.append(o);
+    var end = Date.now() + ms, last = -1;
+    var iv = setInterval(function () { var n = Math.ceil((end - Date.now()) / 1000); if (n <= 0) { clearInterval(iv); o.remove(); return; } if (n !== last) { last = n; o.innerHTML = '<b>' + n + '</b>'; } }, 80);
+    return function () { clearInterval(iv); o.remove(); };
+  }
+  return { cup: cup, setLevel: setLevel, mark: mark, confetti: confetti, ambient: ambient, countUp: countUp, countdown: countdown, calm: calm };
 })();

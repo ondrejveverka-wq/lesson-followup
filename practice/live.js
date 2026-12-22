@@ -16,6 +16,8 @@
   function clear() { app.textContent = ''; }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function pic(n) { return n ? (n.indexOf('.') >= 0 ? 'img/' + n : 'img/' + n + '.jpg') : ''; }
+  function party(on) { document.body.classList.toggle('party', on); if (on) UI.ambient(); if (stopCount) { stopCount(); stopCount = null; } }
+  var stopCount = null, lastTotals = null;
   function call(path, opt) { return T.api(path, opt); }
 
   /* exercises that can be played as a quiz: every item has a question and 2 to 4 text options, one right */
@@ -26,7 +28,7 @@
 
   /* ---------- 1. sign in check + pick an exercise ---------- */
   function start() {
-    clear();
+    party(false); clear();
     if (!T || !T.on || !T.signedIn()) {
       var c = h('div', 'lv-card');
       var t0 = h('h1'); t0.append('Quiz ', h('em', '', 'Live')); c.append(t0, h('p', 'lv-sub', 'A class game: students scan a QR code, type their name and answer together. You run it from here, so you need to be signed in as a teacher.'));
@@ -37,7 +39,7 @@
   }
 
   function pick() {
-    clear();
+    party(false); clear();
     var list = Object.keys(EX).filter(function (k) { return usable(EX[k]); }).map(function (k) { return { id: k, e: EX[k] }; });
     var sel = null;
     var t1 = h('h1'); t1.append('Pick a quiz, play it ', h('em', '', 'together'), '.'); app.append(t1, h('p', 'lv-sub', 'Your students answer on their phones, you show the question on the board. Right and fast earns more points.'));
@@ -123,7 +125,7 @@
     var cu = document.getElementById('lobbycup'); if (cu) UI.setLevel(cu, Math.min(1, ((st && st.players) || 0) / 20 + 0.08));
   }
   function lobby() {
-    clear();
+    party(true); clear();
     var top = h('div', 'lv-lobby');
     var left = h('div');
     var q = qrcode(0, 'M'); q.addData(joinUrl()); q.make();
@@ -151,19 +153,27 @@
     clearInterval(timer);
     var fill = document.getElementById('fill'); if (!fill) return;
     var total = st.secs * 1000;
-    function upd() { var l = Math.max(0, deadline - Date.now()); fill.style.width = Math.round(100 * l / total) + '%'; var t = document.getElementById('sec'); if (t) t.textContent = Math.ceil(l / 1000) + ' s'; }
+    function upd() {
+      var l = Math.max(0, deadline - Date.now());
+      fill.style.width = Math.min(100, Math.round(100 * l / total)) + '%';
+      var sec = Math.min(st.secs, Math.ceil(l / 1000)), t = document.getElementById('sec');
+      if (t) { t.textContent = sec; t.classList.toggle('hot', sec <= 5 && l > 0); }
+      fill.classList.toggle('hot', sec <= 5);
+    }
     upd(); timer = setInterval(upd, 250);
   }
   function question(reveal) {
-    clear(); clearInterval(timer);
+    party(true); clear(); clearInterval(timer);
     var head = h('div', 'lv-head');
     head.append(h('span', 'lv-lab', 'Question ' + (st.qi + 1) + ' of ' + st.n), h('span', 'lv-sp'));
-    if (!reveal) { var s = h('b', '', ''); s.id = 'sec'; head.append(s); }
+    if (!reveal) { var s = h('b', 'lv-sec', ''); s.id = 'sec'; head.append(s); }
     app.append(head);
     if (!reveal) { var tm = h('div', 'lv-timer'), f = h('i'); f.id = 'fill'; tm.append(f); app.append(tm); }
     var qr = h('div', 'lv-qrow'); qr.append(h('p', 'lv-q', st.q.q));
     if (st.q.img) { var im = h('img', 'lv-pic'); im.src = st.q.img; im.alt = ''; qr.append(im); }
     app.append(qr);
+    if (!reveal && st.startsIn > 0) stopCount = UI.countdown(st.startsIn, document.body);
+    if (reveal && (st.counts || [])[st.correct] > 0) setTimeout(function () { UI.confetti({ count: 50, y: .32, power: 11 }); }, 250);
     var o = h('div', 'lv-opts board');
     var tot = reveal ? (st.counts || []).reduce(function (a, b) { return a + b; }, 0) : 0;
     st.q.options.forEach(function (t, i) {
@@ -184,19 +194,25 @@
       var last = st.qi + 1 >= st.n;
       var nx = h('button', 'lv-btn big', last ? 'Finish: show the results' : 'Next question →'); nx.onclick = function () { nx.disabled = true; act('next'); };
       app.append(h('h2', '', 'Top 5'), h('div', 'lv-card', null), foot);
-      app.querySelector('.lv-card').append(table(st.top.slice(0, 5), false));
+      app.querySelector('.lv-card').append(table(st.top.slice(0, 5), false, true));
+      lastTotals = {}; st.top.forEach(function (r) { lastTotals[r.name] = { rank: r.rank, total: r.total }; });
       foot.append(h('span', 'lv-sp'), nx);
     }
   }
 
-  function table(rows, full) {
+  function table(rows, full, moves) {
     var t = h('table', 'lv-board'), hd = h('tr');
     ['#', 'Name', 'Points', 'Right'].concat(full ? ['Left the page'] : []).forEach(function (x, i) { hd.append(h('th', i > 1 ? 'n' : '', x)); });
     t.append(hd);
     rows.forEach(function (r) {
-      var tr = h('tr');
-      tr.append(h('td', '', String(r.rank)), h('td', '', r.name), h('td', 'n', String(r.total)), h('td', 'n', String(r.correct)));
-      if (full) { var l = h('td', 'n pen', r.leaves ? r.leaves + '× (−' + r.penalty + ')' : ''); tr.append(l); }
+      var tr = h('tr'), nm = h('td', '', r.name), pt = h('td', 'n', String(r.total));
+      if (moves && lastTotals && lastTotals[r.name] != null) {
+        var d = lastTotals[r.name].rank - r.rank;
+        if (d) nm.append(h('span', 'lv-mv ' + (d > 0 ? 'up' : 'down'), (d > 0 ? '↑' : '↓') + Math.abs(d)));
+        UI.countUp(pt, lastTotals[r.name].total, r.total, 1000);
+      }
+      tr.append(h('td', '', String(r.rank)), nm, pt, h('td', 'n', String(r.correct)));
+      if (full) tr.append(h('td', 'n pen', r.leaves ? r.leaves + '× (−' + r.penalty + ')' : ''));
       t.append(tr);
     });
     return t;
@@ -204,10 +220,12 @@
 
   /* ---------- 4. the end ---------- */
   function finish() {
-    clear(); clearInterval(timer); clearInterval(poll);
+    party(true); clear(); clearInterval(timer); clearInterval(poll);
+    setTimeout(function () { UI.confetti({ x: .15, y: .55, count: 110, power: 17 }); UI.confetti({ x: .85, y: .55, count: 110, power: 17 }); }, 500);
+    setTimeout(function () { UI.confetti({ rain: true, count: 140 }); }, 1100);
     var t = h('h1'); t.append('Well ', h('em', '', 'brewed'), '!'); app.append(t, h('p', 'lv-sub', game.title + ' · ' + st.n + ' questions · ' + st.top.length + ' players'));
     var pod = h('div', 'lv-podium');
-    [1, 0, 2].forEach(function (i) { var r = st.top[i]; if (!r) return; var d = h('div', 'p' + (i + 1)); if (i === 0) d.append(UI.cup(1, 'sm')); d.append(h('b', '', r.name), h('span', '', r.total + ' points')); pod.append(d); });
+    [1, 0, 2].forEach(function (i) { var r = st.top[i]; if (!r) return; var d = h('div', 'p' + (i + 1)); if (i === 0) d.append(UI.cup(1, 'sm')); var sp = h('span', '', '0 points'); UI.countUp(sp, 0, r.total, 1400, function (v) { return v + ' points'; }); d.append(h('span', 'lv-medal', ['1st', '2nd', '3rd'][i]), h('b', '', r.name), sp); pod.append(d); });
     app.append(pod);
     var c = h('div', 'lv-card'); c.append(table(st.top, true));
     if (st.top.some(function (r) { return r.leaves; })) c.append(h('p', 'lv-msg', 'Points were taken off for leaving the game page during a question (' + st.penaltyPoints + ' per question).'));

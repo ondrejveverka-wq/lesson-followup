@@ -7,8 +7,10 @@
   var LETTERS = ['A', 'B', 'C', 'D'];
   var UI = window.LFLive;
   var code = (new URLSearchParams(location.search).get('g') || '').replace(/\D/g, '').slice(0, 5);
+  var streak = 0, counted = -1, startAt = 0, shownTotal = 0, stopCount = null;
   var pid = '', myName = '', st = null, deadline = 0, poll = null, timer = null, sent = -1, warned = -1, sending = false;
 
+  document.body.classList.add('party'); UI.ambient();
   function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function clear() { app.textContent = ''; }
   function api(path, opt) {
@@ -82,14 +84,15 @@
 
   function statline() {
     var d = h('div', 'ph-stat'); d.id = 'stat';
-    var pts = h('span'); pts.append(h('b', '', st.me.total + ' points'), st.me.penalty ? ' (−' + st.me.penalty + ' for leaving the page)' : '');
+    var pts = h('span'); var pb = h('b', '', st.me.total + ' points'); if (st.me.total !== shownTotal) { UI.countUp(pb, shownTotal, st.me.total, 900, function (v) { return v + ' points'; }); shownTotal = st.me.total; }
+    pts.append(pb, st.me.penalty ? ' (−' + st.me.penalty + ' for leaving the page)' : '');
     d.append(h('span', '', st.me.name), pts, h('span', '', '#' + st.me.rank));
     return d;
   }
   function updateStat() { var s = document.getElementById('stat'); if (s) s.replaceWith(statline()); }
 
   function render() {
-    clearInterval(timer);
+    clearInterval(timer); if (stopCount) { stopCount(); stopCount = null; }
     clear();
     if (st.state === 'lobby') {
       var c = h('div', 'lv-card'), t = h('h1'); t.append('You are ', h('em', '', 'in'), '!');
@@ -110,12 +113,14 @@
     var qr = h('div', 'lv-qrow'); qr.append(h('p', 'lv-q', st.q.q));
     if (st.q.img) { var im = h('img', 'lv-pic'); im.src = st.q.img; im.alt = ''; qr.append(im); }
     app.append(qr);
+    startAt = Date.now() + (st.startsIn || 0);
+    if (st.startsIn > 0 && !st.me.answered) stopCount = UI.countdown(st.startsIn, document.body);
     var o = h('div', 'lv-opts');
     st.q.options.forEach(function (t, i) {
       var b = h('button', 'lv-o'); b.type = 'button'; b.append(h('span', 'lv-l', LETTERS[i]), h('span', 'lv-t', t));
       if (st.me.answered) { b.disabled = true; if (st.me.choice === i) b.classList.add('mine'); else b.classList.add('dim'); }
       b.onclick = function () {
-        if (sending || st.me.answered) return; sending = true;
+        if (sending || st.me.answered || Date.now() < startAt - 30) return; sending = true;
         o.querySelectorAll('button').forEach(function (x) { x.disabled = true; if (x !== b) x.classList.add('dim'); }); b.classList.add('mine');
         api('/games/' + code + '/answer', { method: 'POST', body: { pid: pid, q: st.qi, choice: i } }).catch(function () {}).then(function () { sending = false; tick(); });
       };
@@ -124,18 +129,20 @@
     app.append(o);
     if (st.me.answered) { var w = h('div', 'ph-wait'); w.append(UI.cup(0.7, 'sm'), h('span', '', 'Answer sent. Waiting for the others…')); app.append(w); }
     var total = st.secs * 1000;
-    function upd() { var fl = document.getElementById('fill'); if (fl) fl.style.width = Math.round(100 * Math.max(0, deadline - Date.now()) / total) + '%'; }
+    function upd() { var fl = document.getElementById('fill'); if (fl) var l = Math.max(0, deadline - Date.now()); fl.style.width = Math.min(100, Math.round(100 * l / total)) + '%'; fl.classList.toggle('hot', l <= 5000); }
     upd(); timer = setInterval(upd, 250);
   }
 
   function reveal() {
     var m = st.me, c = h('div', 'lv-card ph-res'), top = h('div', 'ph-resrow');
+    if (counted !== st.qi) { counted = st.qi; streak = m.ok ? streak + 1 : 0; if (m.ok) setTimeout(function () { UI.confetti({ y: .3, count: 70, power: 12 }); }, 200); }
     var head = h('div');
     if (!m.answered) { top.append(UI.mark('no')); head.append(h('h2', '', 'No answer in time')); }
-    else if (m.ok) { top.append(UI.mark('ok')); head.append(h('h2', '', 'Correct! +' + m.pts)); }
+    else if (m.ok) { top.append(UI.mark('ok')); var hh = h('h2', '', 'Correct! +0'); UI.countUp(hh, 0, m.pts, 900, function (v) { return 'Correct! +' + v; }); head.append(hh); }
     else { top.append(UI.mark('no')); head.append(h('h2', '', 'Not this time')); }
     head.append(h('p', 'lv-msg', 'Answer: ' + st.q.options[st.correct]));
     top.append(head); c.append(top);
+    if (streak >= 2) { var sk = h('div', 'ph-streak'); sk.append(UI.cup(1), h('span', '', streak + ' in a row!')); c.append(sk); }
     if (m.leftNow) c.append(h('p', 'ph-pen', 'You left the page: −' + st.penaltyPoints + ' points.'));
     var list = h('ol', 'ph-top');
     st.top.slice(0, 3).forEach(function (r) { var li = h('li', r.name === m.name ? 'me' : ''); li.append(h('span', '', r.rank + '. ' + r.name), h('b', '', String(r.total))); list.append(li); });
@@ -151,6 +158,7 @@
   }
   function finish() {
     clearInterval(poll);
+    if (st.me.rank <= 3) { setTimeout(function () { UI.confetti({ y: .35, count: 140, power: 16 }); }, 300); if (st.me.rank === 1) setTimeout(function () { UI.confetti({ rain: true, count: 120 }); }, 900); }
     var m = st.me, c = h('div', 'lv-card'), t = h('h1');
     if (m.rank === 1) t.append('You ', h('em', '', 'won'), '!'); else t.append('Game ', h('em', '', 'over'));
     c.append(t, h('p', 'lv-sub', 'You finished #' + m.rank + ' of ' + st.players + ' with ' + m.total + ' points.'));
