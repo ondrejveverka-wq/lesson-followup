@@ -580,6 +580,7 @@ function runListen(ex, stage, h) {
   ex.items.forEach((it, n) => {
     const li = el('li', 'lq');
     li.append(el('p', 'lqq', it.q));
+    czAdd(li, it.q);
     const opts = el('div', 'lopts');
     shuffle(it.options.map((o, i) => ({ o, i }))).forEach(({ o, i }) => {
       const b = el('button', 'lopt', o);
@@ -816,6 +817,7 @@ function runFlip(ex, stage, h) {
     const [a, b, note] = cards[n];
     setTimeout(() => {
       setContent(front, a, 'facepic');
+      { const c = window.CZ_TR && window.CZ_TR[a]; if (c) front.append(el('span', 'czline czflip', '🇨🇿 ' + c)); }
       setContent(back, b, 'facepic');
       front.classList.toggle('hasimg', a.startsWith('img:'));
       if (note) back.append(el('small', '', note));
@@ -859,7 +861,8 @@ function runSpeak(ex, stage, h) {
   const hint = el('button', 'btn ghost', '💡 Need ideas?');
   const btns = el('div', 'nav');
   btns.append(hint, reveal);
-  card.append(el('p', 'speaktip', '🗣️ Say your answer out loud first. Then compare.'), spic, q, help, ans, btns);
+  const qcz = el('p', 'czline');
+  card.append(el('p', 'speaktip', '🗣️ Say your answer out loud first. Then compare.'), spic, q, qcz, help, ans, btns);
   const nav = el('div', 'nav');
   const prev = el('button', 'btn ghost', '← Back');
   const shuf = el('button', 'btn ghost', '🔀 Shuffle');
@@ -870,6 +873,7 @@ function runSpeak(ex, stage, h) {
     spic.hidden = !it.img;
     if (it.img) spic.src = picSrc(it.img);
     q.textContent = it.q;
+    { const c = window.CZ_TR && window.CZ_TR[it.q]; qcz.textContent = c ? '🇨🇿 ' + c : ''; qcz.hidden = !c; }
     ans.textContent = ''; ans.hidden = true; help.textContent = ''; help.hidden = true;
     hint.hidden = !it.help; reveal.textContent = '💬 Show a possible answer'; hint.textContent = '💡 Need ideas?';
     nextb.textContent = n === items.length - 1 ? 'Finish ✓' : 'Next →';
@@ -925,6 +929,7 @@ function runWheel(ex, stage, h) {
     });
   };
   const result = el('div', 'result', 'Spin the wheel!');
+  const rescz = el('p', 'czline czwheel');
   const row = el('div', 'row center');
   const spin = el('button', 'btn go big', 'SPIN');
   const label = el('label', 'check');
@@ -948,7 +953,7 @@ function runWheel(ex, stage, h) {
     if (!items.length) return;
     spinning = true;
     spin.disabled = true;
-    result.textContent = '…';
+    result.textContent = '…'; rescz.textContent = '';
     rot += 1440 + Math.random() * 360;
     cv.style.transition = 'transform 4.2s cubic-bezier(.12,.6,.1,1)';
     cv.style.transform = `rotate(${rot}deg)`;
@@ -956,6 +961,7 @@ function runWheel(ex, stage, h) {
       const seg = 360 / items.length;
       const idx = Math.floor((((360 - (rot % 360)) % 360)) / seg) % items.length;
       result.textContent = items[idx];
+      { const c = window.CZ_TR && window.CZ_TR[items[idx]]; rescz.textContent = c ? '🇨🇿 ' + c : ''; }
       if (remove.checked) pending = idx;
       h.progress(picked(), all.length);
       spinning = false;
@@ -972,7 +978,7 @@ function runWheel(ex, stage, h) {
   };
   draw();
   h.progress(0, all.length);
-  stage.append(wrap, result, row);
+  stage.append(wrap, result, rescz, row);
 }
 
 /* ---------- SORT: drag a word into the right box, or tap the word, then the box ---------- */
