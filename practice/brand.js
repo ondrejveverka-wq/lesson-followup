@@ -245,11 +245,23 @@
     pill('review.html#mistakes', 'restart', 'Review mistakes', m.length, 'Practise again the exercises where you made mistakes');
   }
 
+  /* gentle fade-up for blocks below the fold (22 Dec 2026). Off for "reduce motion"; if this script fails nothing is hidden. */
+  function softReveal() {
+    if (!('IntersectionObserver' in window) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    var vh = window.innerHeight, els = document.querySelectorAll('.stampcard,.progcard,#sec-ex>.exh,.pend-me,.pend .support,.dsec-h');
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('rv-in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+    Array.prototype.forEach.call(els, function (el, i) {
+      if (el.getBoundingClientRect().top < vh) return;
+      el.classList.add('rv'); el.style.transitionDelay = (i % 2) * 90 + 'ms'; io.observe(el);
+    });
+  }
+
   /* ---------- index page: intro, demo, surprise, card ---------- */
   window.lfIndex = function () {
     var cardSlot = document.getElementById('stampslot');
     helperPills();
     if (cardSlot) { var cd = card(stamps(), false); cardSlot.append(cd); var pb = progressBox(); if (pb) cardSlot.append(pb); }
+    softReveal();
     var ids = Object.keys(window.EXERCISES || {}).filter(function (k) { return !/^ai-/.test(k); });
     var sur = document.getElementById('surprise');
     if (sur) sur.onclick = function (e) { e.preventDefault(); location.href = 'e/' + encodeURIComponent(ids[(Math.random() * ids.length) | 0]) + '.html'; };
