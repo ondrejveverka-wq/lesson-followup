@@ -65,7 +65,21 @@
     a.lastChild.textContent = name || 'Teacher login';
     document.body.append(a);
   }
+  /* 22 Dec 2026: the top bar's only tab is now a big coffee-cup logo + "English Coffee Break" that leads to the home page (was "Practice"). */
+  function logo() {
+    var a = document.querySelector('.topswitch a.ts-practice'); if (!a || a.getAttribute('data-logo')) return;
+    a.setAttribute('data-logo', '1'); a.href = R + 'practice/index.html'; a.removeAttribute('aria-current'); a.setAttribute('aria-label', 'English Coffee Break, home page'); a.setAttribute('translate', 'no');
+    a.innerHTML = '<svg width="52" height="52" viewBox="0 0 120 120" fill="none" aria-hidden="true"><path d="M44 34c-4-6 4-10 0-16M56 32c-4-6 4-10 0-16M68 34c-4-6 4-10 0-16" stroke="#F2E6CA" stroke-width="5" stroke-linecap="round"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9z" fill="#6B4A31"/><rect x="24" y="52" width="58" height="6" fill="#C9A45C"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9zM84 54h6a10 10 0 0 1 0 20h-9M16 108h76" stroke="#F5C842" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><b>English <i style="font-style:normal;white-space:nowrap"><em>Coffee</em> Break</i></b>';
+    var st = document.createElement('style');
+    st.textContent = 'html body .topswitch a.ts-practice[data-logo]{background:transparent!important;box-shadow:none!important;color:#F2E6CA!important;gap:14px!important;padding:6px 18px!important;transform:none!important;border-color:transparent!important}' +
+      'html body .topswitch a[data-logo]::before{display:none!important}' +
+      'html body .topswitch a[data-logo] b{font:700 clamp(22px,4.2vw,32px)/1.1 "Gelasio",Georgia,serif!important;color:#F2E6CA!important;letter-spacing:0!important}html body .topswitch a[data-logo] b em{color:#F5C842!important;font-style:italic}' +
+      'html body .topswitch a[data-logo]:hover{background:rgba(245,200,66,.1)!important}html body .topswitch a[data-logo]:hover b{text-decoration:none!important}' +
+      '@media (max-width:700px){html body .topswitch a[data-logo]{padding:4px 8px!important;gap:9px!important}html body .topswitch a[data-logo] svg{width:34px;height:34px}html body .topswitch a[data-logo] b{font-size:15px!important;max-width:115px;white-space:normal!important}html body .topswitch a[data-logo]{flex:0 0 auto!important}html body .topswitch a[data-logo] b{flex:none}}';
+    document.head.append(st);
+  }
   function put() {
+    logo();
     chip();
     if (document.querySelector('.lff')) return;
     var st = document.createElement('style'); st.textContent = css; document.head.append(st);
