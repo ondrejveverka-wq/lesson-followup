@@ -15,9 +15,9 @@ const ADD = {
     title: 'My morning',
     description: 'Put the words in order.',
     items: [
-      { text: 'I wake up at six.', hint: 'Budím se v šest.' },
+      { text: 'I wake up at six.', alt: ["At six I wake up."], hint: 'Budím se v šest.' },
       { text: 'Then I have a shower.', hint: 'Pak se osprchuju.' },
-      { text: 'I usually have coffee for breakfast.', hint: 'Ke snídani obvykle piju kávu.' },
+      { text: 'I usually have coffee for breakfast.', alt: ["For breakfast I usually have coffee.", "I have coffee for breakfast usually."], hint: 'Ke snídani obvykle piju kávu.' },
       { text: 'I go to work by tram.', hint: 'Do práce jezdím tramvají.' },
       { text: 'She gets home at five.', hint: 'Domů přijde v pět.' },
     ],
@@ -66,7 +66,7 @@ const ADD = {
     description: 'Clothes verbs.',
     items: [
       { q: 'Can I ___ these jeans? Where is the changing room?', options: ['try on', 'put on', 'wear'], answer: 0 },
-      { q: 'It\'s cold. ___ your coat.', options: ['Put on', 'Wear', 'Dress'], answer: 0 },
+      { q: 'It\'s cold. ___ your coat.', options: ['Put on', 'Fit', 'Dress'], answer: 0 },
       { q: 'She always ___ black.', options: ['wears', 'puts on', 'tries on'], answer: 0 },
       { q: 'Please ___ your shoes. The floor is clean.', options: ['take off', 'take out', 'put off'], answer: 0 },
       { q: 'This dress doesn\'t ___ me. It\'s too big.', options: ['fit', 'suit', 'wear'], answer: 0, explain: 'fit = the right size; suit = it looks good on you' },

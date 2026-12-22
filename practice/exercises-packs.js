@@ -288,9 +288,9 @@ Object.assign(window.EXERCISES, {
     title: "Three tenses, three sentences",
     description: "Build the sentence.",
     items: [
-      { text: "Every evening he cooks dinner for his family.", hint: "Každý večer vaří rodině večeři." },
-      { text: "Last night we watched a documentary about whales.", hint: "Včera večer jsme se dívali na dokument o velrybách." },
-      { text: "Next month I am going to visit my cousin.", hint: "Příští měsíc navštívím sestřenici." },
+      { text: "Every evening he cooks dinner for his family.", alt: ["He cooks dinner for his family every evening."], hint: "Každý večer vaří rodině večeři." },
+      { text: "Last night we watched a documentary about whales.", alt: ["We watched a documentary about whales last night."], hint: "Včera večer jsme se dívali na dokument o velrybách." },
+      { text: "Next month I am going to visit my cousin.", alt: ["I am going to visit my cousin next month."], hint: "Příští měsíc navštívím sestřenici." },
       { text: "Did they enjoy the concert on Friday?", hint: "Líbil se jim koncert v pátek?" },
       { text: "She doesn't drink milk in her coffee.", hint: "Nepije mléko do kávy." },
     ],
@@ -399,7 +399,7 @@ Object.assign(window.EXERCISES, {
     title: "Past perfect sentences",
     description: "Build the sentence.",
     items: [
-      { text: "By the time we arrived, the meeting had finished.", hint: "Než jsme dorazili, schůzka skončila." },
+      { text: "By the time we arrived, the meeting had finished.", alt: ["The meeting had finished by the time we arrived."], hint: "Než jsme dorazili, schůzka skončila." },
       { text: "She realised she had lost her keys.", hint: "Uvědomila si, že ztratila klíče." },
       { text: "He hadn't slept for two days.", hint: "Dva dny nespal." },
       { text: "Had you seen the film before?", hint: "Viděl jsi ten film už předtím?" },

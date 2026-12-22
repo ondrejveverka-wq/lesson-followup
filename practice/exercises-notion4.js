@@ -179,7 +179,7 @@ Object.assign(window.EXERCISES, {
     description: "Match the phrase with its Czech meaning.",
     pairs: [
       ["I'd like…", "rád/a bych"], ["Could you…?", "mohl byste…?"], ["May I…?", "smím…?"],
-      ["Shall we…?", "máme…?"], ["I'm afraid…", "obávám se…"], ["split the bill", "rozdělit účet"],
+      ["Shall we…?", "co kdybychom…?"], ["I'm afraid…", "obávám se…"], ["split the bill", "rozdělit účet"],
       ["contribution", "příspěvek"],
     ],
   },

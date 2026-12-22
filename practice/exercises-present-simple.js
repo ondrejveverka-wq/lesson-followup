@@ -206,14 +206,14 @@ const ADD = {
     description: "Questions and negatives: be or do?",
     instructions: "Tap the right form.",
     items: [
-      { text: "{Are|Do|Does} you work here?", ask: "Do you like your job?" },
+      { text: "{Do|Are|Does} you work here?", ask: "Do you like your job?" },
       { text: "She {doesn't|isn't|don't} work on Fridays." },
       { text: "{Is|Does|Do} your boss a nice person?" },
       { text: "I {am not|don't|doesn't} tired. I feel great." },
-      { text: "{Do|Are|Is} you often late for work?" },
-      { text: "He {isn't|doesn't|don't} like early mornings." },
+      { text: "{Are|Do|Is} you often late for work?" },
+      { text: "He {doesn't|isn't|don't} like early mornings." },
       { text: "{Does|Is|Do} this bus go to the station?" },
-      { text: "We {aren't|don't|doesn't} have any milk." },
+      { text: "We {don't|aren't|doesn't} have any milk." },
     ],
   },
   "ps-write-negatives": {
