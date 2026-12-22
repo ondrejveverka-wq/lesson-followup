@@ -12,7 +12,7 @@
 
   function setMode(mode) {
     st.mode = mode;
-    var b = $('tab-c'); if (b) b.textContent = mode === 'school' ? 'Classes' : 'Students';
+    var b = $('tab-c'); if (b) b.textContent = mode === 'school' ? 'Classes (beta)' : 'My students';
     $('modebox').hidden = !!mode;
   }
 
@@ -27,7 +27,7 @@
   $('mode-private').onclick = function () { chooseMode('private'); };
   $('mode-school').onclick = function () { chooseMode('school'); };
 
-  document.addEventListener('lf-teacher-in', function (ev) { setMode((ev.detail && ev.detail.mode) || null); });
+  document.addEventListener('lf-teacher-in', function (ev) { setMode((ev.detail && ev.detail.mode) || null); if ($('tab-c')) $('tab-c').click(); });
 
   /* ---------- loading ---------- */
   function loadAll() {
@@ -48,7 +48,7 @@
     if (!st.share) return Promise.resolve();
     return api('/board?code=' + st.share).then(function (b) { st.board = b; }).catch(function () { st.board = null; });
   }
-  function open() { loadAll().then(draw).catch(function (e) { $('classapp').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; }); }
+  function open() { if (st.mode !== 'school') { privOpen(); return; } loadAll().then(draw).catch(function (e) { $('classapp').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; }); }
 
   /* ---------- drawing ---------- */
   function ago(t) { if (!t) return ''; var d = Math.floor((Date.now() / 1000 - t) / 86400); return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d + ' days ago'; }
@@ -57,7 +57,7 @@
 
   function draw() {
     var school = st.mode === 'school';
-    var h = '';
+    var h = '<p class="fine" style="background:#FFF3C4;padding:8px 12px;border-radius:10px"><b>Beta:</b> classes for schools are still being tried out. Private mode is the finished part.</p>';
     /* class / group picker */
     h += '<div class="row" style="gap:10px;align-items:center;flex-wrap:wrap">';
     h += '<label class="fine" for="cg">' + (school ? 'Class' : 'Group') + '</label><select id="cg" class="tsel">';
@@ -92,7 +92,7 @@
     /* footer */
     h += '<p class="fine" style="margin-top:18px">Results are kept for 90 days and then deleted; the names stay until you delete them. ' +
       (st.group ? '<a href="#" id="renameg">Rename this ' + (school ? 'class' : 'group') + '</a> · <a href="#" id="delg">Delete it with its students</a> · ' : '') +
-      'Mode: ' + (school ? 'school (classes)' : 'private (my own students)') + ' · <a href="#" id="swmode">switch to ' + (school ? 'private' : 'school') + '</a></p>';
+      'Mode: school (beta)' + ' · <a href="#" id="swmode">switch to private</a></p>';
     $('classapp').innerHTML = h;
     wire();
   }
@@ -207,6 +207,146 @@
     var blob = new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
     var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'homework-' + (b.share.code || 'results') + '.csv';
     document.body.append(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  }
+
+  /* =====================================================================
+     PRIVATE MODE: one big table of my students. Filter by name, nickname, group or note.
+     Each row: group, note, and whether they did the homework I picked above the table.
+     ===================================================================== */
+  var pv = { d: null, q: '', group: '', filt: 'all', code: '', adding: false, open: '', edit: '', msg: '' };
+
+  function privOpen() {
+    var url = '/overview' + (pv.code ? '?code=' + encodeURIComponent(pv.code) : '');
+    return api(url).then(function (d) { pv.d = d; if (d.share) pv.code = d.share.code; else pv.code = ''; privDraw(); }).catch(function (e) { $('classapp').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; });
+  }
+  function pgName(id) { var g = pv.d.groups.filter(function (x) { return x.id === id; })[0]; return g ? g.name : ''; }
+  function plain(x) { try { return String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { return String(x || '').toLowerCase(); } }
+
+  function privRows() {
+    var q = plain(pv.q.trim());
+    return pv.d.students.filter(function (r) {
+      if (pv.group === 'none' ? r.group_id : pv.group && r.group_id !== pv.group) return false;
+      if (pv.filt === 'did' && !r.status) return false;
+      if (pv.filt === 'not' && !(r.assigned && !r.status)) return false;
+      if (!q) return true;
+      return plain(r.name + ' ' + (r.nick || '') + ' ' + pgName(r.group_id) + ' ' + (r.note || '')).indexOf(q) >= 0;
+    });
+  }
+
+  function privDraw() {
+    var d = pv.d, h = '';
+    if (!d.students.length && !pv.adding) {
+      $('classapp').innerHTML = '<div class="tbox" style="text-align:center;padding:28px 18px"><p class="hello" style="margin:0 0 6px">Your students will be here</p>' +
+        '<p class="fine" style="margin:0 0 14px">Add the people you teach once. Then you can give them homework and see who did it and who did not.</p>' +
+        '<button class="tbtn go" id="p-add0" type="button">+ Add my first student</button></div>';
+      $('p-add0').onclick = function () { pv.adding = true; privDraw(); };
+      return;
+    }
+    /* toolbar */
+    h += '<div class="row" style="gap:10px;align-items:center;flex-wrap:wrap"><input id="p-q" type="text" class="tin" style="flex:1;min-width:180px" placeholder="Search name, nickname, group or note" maxlength="60" value="' + esc(pv.q) + '" aria-label="Search students">';
+    h += '<select id="p-g" class="tsel" aria-label="Group"><option value="">All groups</option>';
+    d.groups.forEach(function (g) { h += '<option value="' + g.id + '"' + (pv.group === g.id ? ' selected' : '') + '>' + esc(g.name) + ' (' + g.n + ')</option>'; });
+    h += '<option value="none"' + (pv.group === 'none' ? ' selected' : '') + '>No group</option></select>';
+    h += '<button class="tbtn go" id="p-add" type="button">+ Add student</button></div>';
+    if (pv.adding) h += privAddForm();
+    /* homework picker */
+    if (d.shares.length) {
+      var asg = d.students.filter(function (r) { return r.assigned; }), did = asg.filter(function (r) { return r.status; }).length;
+      h += '<div class="row" style="gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px"><label class="fine" for="p-h">Homework</label><select id="p-h" class="tsel">';
+      d.shares.forEach(function (x) { h += '<option value="' + x.code + '"' + (x.code === pv.code ? ' selected' : '') + '>' + esc(x.title) + ' · ' + new Date(x.created * 1000).toLocaleDateString() + (x.student || x.group ? '' : ' (open link)') + '</option>'; });
+      h += '</select>';
+      if (asg.length) h += '<b>' + did + ' of ' + asg.length + ' did it</b>';
+      h += '<select id="p-f" class="tsel" aria-label="Show"><option value="all">Show everyone</option><option value="did"' + (pv.filt === 'did' ? ' selected' : '') + '>Only who did it</option><option value="not"' + (pv.filt === 'not' ? ' selected' : '') + '>Only who did not</option></select></div>';
+      if (!asg.length) h += '<p class="fine">This link was given to nobody in particular, so only students who sent a result show a tick. When you press <b>Share as homework</b>, choose a student or a group and the others will show as "not yet".</p>';
+    } else {
+      h += '<p class="fine" style="margin-top:10px">No homework yet. Open an exercise, press <b>Share as homework</b> and choose a student or a group.</p>';
+    }
+    /* the table */
+    var rows = privRows();
+    h += '<table style="margin-top:10px"><thead><tr><th>Student</th><th class="hide-s">Group</th><th class="hide-s">Note</th><th>Homework</th><th class="num hide-s">Done</th></tr></thead><tbody>';
+    if (!rows.length) h += '<tr><td colspan="5" class="fine">No student matches.</td></tr>';
+    rows.slice(0, 500).forEach(function (r) {
+      var st = r.status, cell;
+      if (st) cell = '<b style="color:#1d7a3c">✓</b> ' + st.right + '/' + st.total + ' <small style="display:inline">' + ago(st.at) + '</small>';
+      else if (r.assigned) cell = '<b style="color:#B3261E">✗ not yet</b>';
+      else cell = '<span class="fine">–</span>';
+      h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + '</td>' +
+        '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s">' + esc((r.note || '').slice(0, 60)) + '</td><td>' + cell + '</td><td class="num hide-s">' + r.done + '</td></tr>';
+      if (pv.open === r.id) h += '<tr><td colspan="5">' + privDetail(r) + '</td></tr>';
+    });
+    h += '</tbody></table>' + (rows.length > 500 ? '<p class="fine">Showing 500. Search to narrow it.</p>' : '');
+    if (d.missed.length && d.share) h += '<h3 style="margin:16px 0 4px;font-size:17px">Most missed in this homework</h3><ol style="margin:0 0 0 18px;padding:0">' + d.missed.map(function (m) { return '<li>' + esc(m.q) + ' <small style="display:inline">· ' + m.n + '</small></li>'; }).join('') + '</ol>';
+    h += '<div class="row" style="margin-top:14px"><button class="tbtn gh" id="p-copy" type="button">Copy names of who did not do it</button><button class="tbtn gh" id="p-csv" type="button">Download the table (CSV)</button></div>';
+    h += '<p class="fine" style="margin-top:14px">Results are kept for 90 days and then deleted; students and notes stay until you delete them. Mode: private · <a href="#" id="p-sw">switch to school (beta)</a></p>';
+    $('classapp').innerHTML = h;
+    privWire();
+  }
+
+  function groupOptions() { return '<datalist id="p-gl">' + pv.d.groups.map(function (g) { return '<option value="' + esc(g.name) + '">'; }).join('') + '</datalist>'; }
+  function privAddForm() {
+    return '<div class="tbox" style="margin-top:12px"><p class="hello" style="margin:0 0 8px">Add a student</p>' +
+      '<div class="row" style="gap:10px;flex-wrap:wrap"><input id="a-n" class="tin" type="text" placeholder="Name (e.g. Tomáš N.)" maxlength="60" aria-label="Name"><input id="a-k" class="tin" type="text" placeholder="Nickname (optional)" maxlength="60" aria-label="Nickname"><input id="a-g" class="tin" type="text" list="p-gl" placeholder="Group (optional)" maxlength="60" aria-label="Group"></div>' + groupOptions() +
+      '<textarea id="a-o" class="tin" rows="2" style="width:100%;box-sizing:border-box;margin-top:10px" placeholder="Note (optional): level, goals, what to remember" maxlength="500" aria-label="Note"></textarea>' +
+      '<div class="row" style="margin-top:8px"><button class="tbtn go" id="a-save" type="button">Save student</button><button class="tbtn gh" id="a-cancel" type="button">Cancel</button><span class="err" id="a-err"></span></div>' +
+      '<details style="margin-top:10px"><summary class="fine">Add many at once (paste a list)</summary><p class="fine">One name per line. They all go into the group above, if you typed one.</p><textarea id="a-list" class="tin" rows="5" style="width:100%;box-sizing:border-box" maxlength="12000" placeholder="Honza K.\nEva N."></textarea><div class="row"><button class="tbtn gh" id="a-many" type="button">Add the list</button></div></details></div>';
+  }
+  function privDetail(r) {
+    var st = r.status, h = '<div class="row" style="gap:10px;flex-wrap:wrap;align-items:flex-start">';
+    h += '<div style="flex:1;min-width:220px">';
+    if (st && st.mistakes.length) h += '<small style="display:block">Mistakes in this homework:</small><ol style="margin:2px 0 8px 18px;padding:0">' + st.mistakes.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ol>';
+    else if (st) h += '<small style="display:block">No mistakes listed in this homework.</small>';
+    h += '<a href="#" class="p-hist" data-id="' + r.id + '">All their results</a><div id="hist-' + r.id + '"></div></div>';
+    h += '<div style="flex:1;min-width:240px"><div class="row" style="gap:8px;flex-wrap:wrap"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname"><input class="tin e-g" type="text" list="p-gl" value="' + esc(pgName(r.group_id)) + '" placeholder="Group" maxlength="60" aria-label="Group"></div>' + groupOptions() +
+      '<textarea class="tin e-o" rows="3" style="width:100%;box-sizing:border-box;margin-top:8px" placeholder="Note" maxlength="500" aria-label="Note">' + esc(r.note || '') + '</textarea>' +
+      '<div class="row" style="margin-top:6px"><button class="tbtn go e-save" type="button" data-id="' + r.id + '">Save</button><button class="tbtn gh e-del" type="button" data-id="' + r.id + '">Delete student</button></div>' +
+      '<details style="margin-top:6px"><summary class="fine">Same person twice? Merge</summary><div class="row" style="gap:8px;margin-top:6px"><select class="tsel e-m">' + pv.d.students.filter(function (x) { return x.id !== r.id; }).map(function (x) { return '<option value="' + x.id + '">' + esc(x.name) + '</option>'; }).join('') + '</select><button class="tbtn gh e-merge" type="button" data-id="' + r.id + '">Merge into this one</button></div><p class="fine">The student you choose is removed; their results move to ' + esc(r.name) + '.</p></details></div></div>';
+    return h;
+  }
+
+  function privWire() {
+    var app = $('classapp'), on = function (id, fn) { var e = $(id); if (e) e.onclick = fn; };
+    var q = $('p-q'); if (q) q.oninput = function () { pv.q = q.value; var pos = q.selectionStart; privDraw(); var n = $('p-q'); n.focus(); n.setSelectionRange(pos, pos); };
+    var g = $('p-g'); if (g) g.onchange = function () { pv.group = g.value; privDraw(); };
+    var f = $('p-f'); if (f) f.onchange = function () { pv.filt = f.value; privDraw(); };
+    var hs = $('p-h'); if (hs) hs.onchange = function () { pv.code = hs.value; pv.open = ''; privOpen(); };
+    on('p-add', function () { pv.adding = !pv.adding; privDraw(); if (pv.adding && $('a-n')) $('a-n').focus(); });
+    on('a-cancel', function () { pv.adding = false; privDraw(); });
+    on('a-save', function () {
+      var n = $('a-n').value.trim(); if (!n) { $('a-err').textContent = 'Please type a name.'; $('a-n').focus(); return; }
+      $('a-save').disabled = true;
+      api('/students', { method: 'POST', body: { name: n, nick: $('a-k').value, groupName: $('a-g').value, note: $('a-o').value } }).then(function () { pv.adding = false; return privOpen(); }).catch(function (e) { $('a-save').disabled = false; $('a-err').textContent = e.message; });
+    });
+    on('a-many', function () {
+      var v = $('a-list').value; if (!v.trim()) return;
+      api('/students', { method: 'POST', body: { names: v, groupName: $('a-g').value } }).then(function () { pv.adding = false; return privOpen(); }).catch(function (e) { $('a-err').textContent = e.message; });
+    });
+    app.querySelectorAll('.prow').forEach(function (tr) { tr.onclick = function () { pv.open = pv.open === tr.dataset.id ? '' : tr.dataset.id; privDraw(); }; });
+    app.querySelectorAll('.p-hist').forEach(function (a) { a.onclick = function (e) { e.preventDefault(); api('/students/' + a.dataset.id + '/results').then(function (j) { $('hist-' + a.dataset.id).innerHTML = j.results.length ? j.results.map(function (r) { return '<div style="margin:4px 0">' + esc(r.title) + ' · ' + r.right_n + '/' + r.total + ' · ' + ago(r.at) + '</div>'; }).join('') : '<small>No results in the last 90 days.</small>'; }); }; });
+    app.querySelectorAll('.e-save').forEach(function (b) { b.onclick = function () {
+      var box = b.closest('td'), id = b.dataset.id;
+      api('/students/' + id, { method: 'POST', body: { name: box.querySelector('.e-n').value, nick: box.querySelector('.e-k').value, groupName: box.querySelector('.e-g').value, note: box.querySelector('.e-o').value } }).then(function () { return privOpen(); }).catch(function (e) { alert(e.message); });
+    }; });
+    app.querySelectorAll('.e-del').forEach(function (b) { b.onclick = function () {
+      if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Really delete? Press again'; return; }
+      api('/students/' + b.dataset.id, { method: 'DELETE' }).then(function () { pv.open = ''; return privOpen(); });
+    }; });
+    app.querySelectorAll('.e-merge').forEach(function (b) { b.onclick = function () {
+      var other = b.closest('td').querySelector('.e-m').value; if (!other) return;
+      api('/students/' + other + '/merge', { method: 'POST', body: { into: b.dataset.id } }).then(function () { return privOpen(); }).catch(function (e) { alert(e.message); });
+    }; });
+    on('p-copy', function () {
+      var t = pv.d.students.filter(function (r) { return r.assigned && !r.status; }).map(function (r) { return r.name; }).join('\n');
+      var b = $('p-copy'), n = b.textContent, done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = n; }, 1500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(t || '(everyone did it)').then(done, function () {}); else done();
+    });
+    on('p-csv', function () {
+      var qv = function (x) { return '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"'; };
+      var lines = [['Name', 'Nickname', 'Group', 'Note', 'Homework', 'Status', 'Right', 'Total', 'Date'].map(qv).join(',')];
+      privRows().forEach(function (r) { var st = r.status; lines.push([r.name, r.nick, pgName(r.group_id), r.note, pv.d.share ? pv.d.share.title : '', st ? 'done' : r.assigned ? 'not yet' : '', st ? st.right : '', st ? st.total : '', st ? new Date(st.at * 1000).toISOString().slice(0, 10) : ''].map(qv).join(',')); });
+      var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' })); a.download = 'students.csv';
+      document.body.append(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    });
+    on('p-sw', function (e) { e.preventDefault(); api('/me', { method: 'POST', body: { mode: 'school' } }).then(function (j) { var s = T.session(); if (s) { s.teacher = j.teacher; T.saveSession(s); } setMode('school'); open(); }); });
   }
 
   window.lfClassUI = { open: open };
