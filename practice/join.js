@@ -8,7 +8,7 @@
   var UI = window.LFLive;
   var code = (new URLSearchParams(location.search).get('g') || '').replace(/\D/g, '').slice(0, 5);
   var streak = 0, counted = -1, startAt = 0, shownTotal = 0, stopCount = null;
-  var pid = '', myName = '', st = null, deadline = 0, poll = null, timer = null, sent = -1, warned = -1, sending = false;
+  var pid = '', myName = '', st = null, deadline = 0, poll = null, timer = null, sent = -1, warned = -1, sending = false, holdUntil = 0;
 
   document.body.classList.add('party'); UI.ambient();
   function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -64,9 +64,11 @@
   function run() { st = null; clearInterval(poll); poll = setInterval(tick, 2000); tick(); }
   function tick() {
     api('/games/' + code + '?pid=' + encodeURIComponent(pid)).then(function (s) {
-      var prev = st; st = s; deadline = Date.now() + (s.left || 0);
+      var prev = st; st = s; deadline = Date.now() + (s.mode === 'race' && s.me ? s.me.left || 0 : s.left || 0);
       if (!s.me) { ls('lf-game-pid-' + code, null); pid = ''; stopAll(); return gone(); }
-      if (!prev || prev.state !== s.state || prev.qi !== s.qi || prev.me.answered !== s.me.answered || (s.me.leftNow && warned !== s.qi)) render(); else updateStat();
+      if (holdUntil > Date.now()) return; /* the right answer is on the screen for a moment */
+      var rc = s.mode === 'race' && prev && (prev.me.qi !== s.me.qi || prev.me.done !== s.me.done);
+      if (!prev || rc || prev.state !== s.state || prev.qi !== s.qi || prev.me.answered !== s.me.answered || (s.me.leftNow && warned !== (s.mode === 'race' ? s.me.qi : s.qi))) render(); else updateStat();
     }).catch(function (e) { if (e.status === 404) { stopAll(); ask(); } });
   }
   function gone() {
@@ -78,7 +80,7 @@
   /* leaving the page during a question costs points (the server counts it once per question) */
   document.addEventListener('visibilitychange', function () {
     if (document.visibilityState === 'hidden') {
-      if (st && st.state === 'q' && pid && !st.me.answered) api('/games/' + code + '/leave', { method: 'POST', body: { pid: pid }, keepalive: true }).catch(function () {});
+      if (st && st.state === 'q' && pid && !st.me.answered && (st.mode !== 'race' || (!st.me.done && st.me.q && Date.now() >= holdUntil))) api('/games/' + code + '/leave', { method: 'POST', body: { pid: pid }, keepalive: true }).catch(function () {});
     } else if (pid) tick();
   });
 
@@ -101,7 +103,7 @@
       app.append(c); return;
     }
     app.append(statline());
-    if (st.state === 'q') return question();
+    if (st.state === 'q') return st.mode === 'race' ? raceView() : question();
     if (st.state === 'reveal') return reveal();
     return finish();
   }
@@ -130,6 +132,58 @@
     if (st.me.answered) { var w = h('div', 'ph-wait'); w.append(UI.cup(0.7, 'sm'), h('span', '', 'Answer sent. Waiting for the others…')); app.append(w); }
     var total = st.secs * 1000;
     function upd() { var fl = document.getElementById('fill'); if (fl) var l = Math.max(0, deadline - Date.now()); fl.style.width = Math.min(100, Math.round(100 * l / total)) + '%'; fl.classList.toggle('hot', l <= 5000); }
+    upd(); timer = setInterval(upd, 250);
+  }
+
+  /* ---------- race: my own questions at my own pace ---------- */
+  function raceView() {
+    var m = st.me;
+    if (m.done) {
+      var c = h('div', 'lv-card'), t = h('h1'); t.append('You ', h('em', '', 'finished'), '!');
+      c.append(t, h('p', 'lv-sub', m.correct + ' right of ' + st.n + ' · ' + m.total + ' points · #' + m.rank + ' so far'));
+      var w = h('div', 'ph-wait'); w.append(UI.cup(0.9, 'sm'), h('span', '', 'Waiting for the others. The places can still change.')); c.append(w);
+      var k = h('div', 'lv-card'); k.append(board(st.top.slice(0, 5)));
+      app.append(c, k);
+      if (warned !== -2) { warned = -2; setTimeout(function () { UI.confetti({ y: .35, count: 90, power: 14 }); }, 250); }
+      return;
+    }
+    if (!m.q) { var wc = h('div', 'lv-card'); wc.append(h('h1', '', 'Get ready…')); app.append(wc); return; }
+    var qn = m.qi;
+    if (m.leftNow) { app.append(h('div', 'lv-warn', 'You left the game page during this question: −' + st.penaltyPoints + ' points. Your teacher can see it. Please stay on this page.')); warned = qn; }
+    var hd = h('div', 'lv-head'); hd.append(h('span', 'lv-lab', 'Question ' + (qn + 1) + ' of ' + st.n)); app.append(hd);
+    var tm = h('div', 'lv-timer'), f = h('i'); f.id = 'fill'; tm.append(f); app.append(tm);
+    var qr = h('div', 'lv-qrow'); qr.append(h('p', 'lv-q', m.q.q));
+    if (m.q.img) { var im = h('img', 'lv-pic'); im.src = m.q.img; im.alt = ''; qr.append(im); }
+    app.append(qr);
+    startAt = Date.now() + (m.startsIn || 0);
+    if (m.startsIn > 0) stopCount = UI.countdown(m.startsIn, document.body);
+    var o = h('div', 'lv-opts'), fb = h('div', 'ph-fb'); fb.setAttribute('aria-live', 'polite');
+    function send(choice, b) {
+      if (sending) return; sending = true;
+      o.querySelectorAll('button').forEach(function (x) { x.disabled = true; if (x !== b) x.classList.add('dim'); }); if (b) b.classList.add('mine');
+      api('/games/' + code + '/answer', { method: 'POST', body: { pid: pid, q: qn, choice: choice } }).then(function (r) {
+        var btns = o.querySelectorAll('button');
+        btns.forEach(function (x, j) { x.classList.remove('dim', 'mine'); if (j === r.correct) x.classList.add('right'); else if (j === choice) x.classList.add('wrong'); else x.classList.add('dim'); });
+        streak = r.right ? streak + 1 : 0;
+        if (r.right) { fb.textContent = 'Correct! +' + r.pts + (streak >= 2 ? ' · ' + streak + ' in a row!' : ''); fb.className = 'ph-fb ok'; setTimeout(function () { UI.confetti({ y: .4, count: 50, power: 11 }); }, 100); }
+        else { fb.textContent = choice === -1 ? 'Time is up. The answer is ' + m.q.options[r.correct] : 'Not this time. The answer is ' + m.q.options[r.correct]; fb.className = 'ph-fb no'; }
+        holdUntil = Date.now() + (r.done ? 1600 : 1400);
+        setTimeout(function () { holdUntil = 0; sending = false; st = null; tick(); }, r.done ? 1600 : 1400);
+      }, function () { sending = false; holdUntil = 0; st = null; tick(); });
+    }
+    m.q.options.forEach(function (t, i) {
+      var b = h('button', 'lv-o'); b.type = 'button'; b.append(h('span', 'lv-l', LETTERS[i]), h('span', 'lv-t', t));
+      b.onclick = function () { if (Date.now() < startAt - 30) return; send(i, b); };
+      o.append(b);
+    });
+    app.append(o, fb);
+    var total = st.secs * 1000;
+    function upd() {
+      var fl = document.getElementById('fill'); if (!fl) return;
+      var l = Math.max(0, deadline - Date.now());
+      fl.style.width = Math.min(100, Math.round(100 * l / total)) + '%'; fl.classList.toggle('hot', l <= 5000);
+      if (l <= 0 && !sending && Date.now() > startAt) send(-1, null); /* time ran out: the next question comes */
+    }
     upd(); timer = setInterval(upd, 250);
   }
 

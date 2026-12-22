@@ -1,0 +1,56 @@
+/* Digital lesson pages in dark mode (22 Dec 2026).
+   Drawn with real colours (html.ecb-night, set by assets/mode.js) instead of the old colour-inverting filter.
+   Every lesson keeps the feel of its own PDF: the dark page and cards are tinted with the lesson's accent colour
+   (--t-accent, set in lesson.js), the hero keeps its own colours, gold stays gold.
+   Light mode is not touched by this file. */
+html.ecb-night{color-scheme:dark;background:#0B0F18}
+html.ecb-night body.dig{
+  --page:color-mix(in srgb,var(--t-accent,#1F3864) 12%,#0D111A)!important;
+  --card:color-mix(in srgb,var(--t-accent,#1F3864) 16%,#151B27)!important;
+  --soft:color-mix(in srgb,var(--t-accent,#1F3864) 24%,#161C28)!important;
+  --soft2:color-mix(in srgb,var(--t-gold,#D9A530) 16%,#1A1D26)!important;
+  --line:color-mix(in srgb,var(--t-accent,#1F3864) 34%,#2A3243)!important;
+  --ink:#EEEBE3!important;--ink2:#D6D3CA!important;--muted:#A9AEBB!important;
+  --th:color-mix(in srgb,var(--t-accent,#1F3864) 55%,#10151F)!important;--th-ink:#F4F1E6!important;
+  --accent:color-mix(in srgb,var(--t-accent,#1F3864) 40%,#DCE3F2)!important;
+  --warm:color-mix(in srgb,var(--t-gold,#D9A530) 70%,#fff)!important;
+  --ok:#6FD39A!important;--okbg:rgba(111,211,154,.15)!important;
+  --bad:#FF9A92!important;--badbg:rgba(255,154,146,.15)!important;
+  --tsh:rgba(0,0,0,.35);
+  background:var(--page)!important;color:var(--ink)!important;color-scheme:dark}
+html.ecb-night body.dig :is(.blk,.dcard,.hello,.pdflist,.lbtn.opt,.lbtn.tg,.chip,.gap.full,.back,.meta span,.toc a:hover,.toc a.on){background:var(--card)}
+html.ecb-night body.dig .blk{box-shadow:0 5px 0 rgba(0,0,0,.35)}
+html.ecb-night body.dig .blksend{background:rgba(255,255,255,.04)}
+html.ecb-night body.dig :is(.lbtn.opt,.lbtn.tg,.chip){color:var(--ink)}
+html.ecb-night body.dig .lbtn.opt:hover{background:var(--soft)}
+html.ecb-night body.dig .lbtn.tg[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#14110A}
+html.ecb-night body.dig .lbtn.light{background:var(--card);color:var(--accent)}
+/* main buttons and the score pill: gold with dark text, readable on every lesson colour */
+html.ecb-night body.dig :is(.lbtn:not(.light):not(.opt):not(.tg),.score,.score b,.follow span,.chip.picked,.ticks .scale button.on){background:var(--gold);border-color:var(--gold);color:#14110A}
+html.ecb-night body.dig .score b{background:none}
+html.ecb-night body.dig .lbtn:not(.light):not(.opt):not(.tg){box-shadow:0 3px 0 rgba(0,0,0,.4)}
+html.ecb-night body.dig .lbtn.tg.send{background:var(--ok);border-color:var(--ok);color:#0B1A12}
+html.ecb-night body.dig .back{color:var(--accent);border-color:var(--line)}
+html.ecb-night body.dig .lhead.lhero .back{color:var(--hero-ink);background:rgba(255,255,255,.12);border-color:currentColor}
+html.ecb-night body.dig .lhead.lhero.hlight .meta span{background:rgba(255,255,255,.14);color:var(--hero-ink);border-color:rgba(255,255,255,.3)}
+html.ecb-night body.dig .lbar{background:color-mix(in srgb,var(--page) 90%,transparent)}
+html.ecb-night body.dig .czi{color:#D9C27A}
+html.ecb-night body.dig :is(.lvl){background:rgba(111,211,154,.16);color:var(--ok)}
+html.ecb-night body.dig .lvl-medium{background:rgba(245,200,66,.16);color:#F2CF6B}
+html.ecb-night body.dig .lvl-hard{background:rgba(255,154,146,.16);color:var(--bad)}
+html.ecb-night body.dig .rdot{background:var(--card)}
+html.ecb-night body.dig :is(input,textarea,select){background:var(--soft);color:var(--ink);border-color:var(--line)}
+html.ecb-night body.dig :is(input,textarea)::placeholder{color:var(--muted)}
+html.ecb-night body.dig .gbox{background:var(--soft)}
+html.ecb-night body.dig .reading{background:var(--soft)}
+html.ecb-night body.dig a:not(.lbtn):not(.back):not(.btn){color:var(--accent)}
+html.ecb-night body.dig .toc a{color:var(--ink)}
+html.ecb-night body.dig .toc a.on{background:var(--soft)}
+/* pictures drawn on white (scans, PDF pages) get a soft frame instead of glaring */
+html.ecb-night body.dig .blk img:not(.bimg){border-radius:8px}
+html.ecb-night body.dig img{filter:brightness(.92)}
+/* the black "board" and the dark bundle card already work in dark mode */
+/* Like / Dislike */
+html.ecb-night body.dig .likerow .lbtn.lk:not([aria-pressed="true"]){background:var(--card)!important;color:var(--ink)!important;border-color:var(--line)!important}
+html.ecb-night body.dig .likerow .lbtn.lk[aria-pressed="true"]{background:var(--gold)!important;color:#14110A!important}
+html.ecb-night body.dig .lfl-b{background:var(--card)!important;color:var(--ink)!important;border-color:var(--line)!important}
