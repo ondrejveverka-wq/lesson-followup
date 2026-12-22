@@ -265,17 +265,17 @@
     }
     var rows = privRows();
     h += '<div class="row" style="gap:10px;align-items:flex-end;flex-wrap:wrap">';
-    h += '<label class="plab">Search<input id="p-q" type="search" class="tin" style="min-width:210px" placeholder="Name, nickname or note" maxlength="60" value="' + esc(pv.q) + '"></label>';
-    h += '<label class="plab">Group<select id="p-g" class="tsel"><option value="">All groups</option>';
+    h += '<label class="plab" style="flex:1;min-width:140px">Search<input id="p-q" type="search" class="tin" placeholder="Search…" maxlength="60" value="' + esc(pv.q) + '"></label>';
+    h += '<label class="plab" style="width:150px">Group<select id="p-g" class="tsel"><option value="">All groups</option>';
     d.groups.forEach(function (g) { h += '<option value="' + g.id + '"' + (pv.group === g.id ? ' selected' : '') + '>' + esc(g.name) + ' (' + g.n + ')</option>'; });
     h += '<option value="none"' + (pv.group === 'none' ? ' selected' : '') + '>No group</option></select></label>';
-    h += '<label class="plab">Show<select id="p-f" class="tsel"><option value="all">Everyone</option><option value="waiting"' + (pv.filt === 'waiting' ? ' selected' : '') + '>Homework waiting</option></select></label>';
-    h += '<label class="plab">Sort by<select id="p-s" class="tsel">' + [['name', 'Name A–Z'], ['waiting', 'Most homework waiting'], ['done', 'Most exercises done'], ['group', 'Group'], ['last', 'Last active']].map(function (o) { return '<option value="' + o[0] + '"' + (pv.sort === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>';
-    h += '<span style="flex:1"></span><span class="fine">' + rows.length + ' students</span>';
+    h += '<label class="plab" style="width:135px">Show<select id="p-f" class="tsel"><option value="all">Everyone</option><option value="waiting"' + (pv.filt === 'waiting' ? ' selected' : '') + '>Homework waiting</option></select></label>';
+    h += '<label class="plab" style="width:175px">Sort by<select id="p-s" class="tsel">' + [['name', 'Name A–Z'], ['waiting', 'Most homework waiting'], ['done', 'Most exercises done'], ['group', 'Group'], ['last', 'Last active']].map(function (o) { return '<option value="' + o[0] + '"' + (pv.sort === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>';
+    h += '<span class="fine" style="white-space:nowrap">' + rows.length + ' students</span>';
     h += '<button class="tbtn gh" id="p-csv" type="button">Export to Excel</button><button class="tbtn go" id="p-add" type="button">+ Add student</button></div>';
     if (pv.adding) h += privAddForm();
     if (!d.cols.length) h += '<p class="fine" style="margin-top:10px">No homework yet. Open an exercise, press <b>Share as homework</b> and choose a student or a group.</p>';
-    h += '<div style="overflow-x:auto"><table style="margin-top:10px"><thead><tr><th>Name</th><th class="hide-s">Group</th><th class="hide-s">Note <small style="display:inline;font-weight:400">(click to edit)</small></th><th>Homework for this week</th><th class="hide-s">Done exercises</th></tr></thead><tbody>';
+    h += '<div class="pcard"><table class="ptab"><thead><tr><th>Name</th><th class="hide-s">Group</th><th class="hide-s">Note <small style="display:inline;font-weight:400">(click to edit)</small></th><th>Homework for this week</th><th class="hide-s">Done exercises</th></tr></thead><tbody>';
     if (!rows.length) h += '<tr><td colspan="5" class="fine">No student matches.</td></tr>';
     rows.slice(0, 500).forEach(function (r) {
       var hw = weekHw(r), cell = '';
