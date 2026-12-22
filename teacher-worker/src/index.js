@@ -535,7 +535,8 @@ async function route(req, env) {
       missed = [...cnt.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([q, n]) => ({ q, n }));
     }
     /* the newest 5 homeworks become columns: for each student, were they given it and did they do it */
-    const cols = shs.slice(0, 5);
+    const weekAgo = now() - 7 * DAY;
+    const cols = shs.filter((x, i) => i < 5 || x.created_at >= weekAgo).slice(0, 60); /* newest 5, plus everything from the last 7 days (the table shows "homework for this week") */
     const cres = new Map();
     if (cols.length) {
       const rr = ((await env.DB.prepare("SELECT code, student_id, right_n, total, at FROM results WHERE code IN (" + cols.map((_, i) => "?" + (i + 1)).join(",") + ")").bind(...cols.map((c) => c.code)).all()).results) || [];
