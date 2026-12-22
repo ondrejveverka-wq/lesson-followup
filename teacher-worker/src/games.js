@@ -1,0 +1,170 @@
+/* Quiz Live: a class game. The teacher opens a room (5-digit code), students scan a QR, type a name and answer
+   the same questions together. The teacher's screen shows the question and the leaderboard.
+
+     POST /games                {ex, title, secs, qs:[{q,options}], key:[n]}  (teacher) -> {code}
+     GET  /games/<code>?pid=    -> state (anyone; the teacher with a sign-in also gets the full player list)
+     POST /games/<code>/join    {name, pid?}            -> {pid}
+     POST /games/<code>/answer  {pid, q, choice}        -> {ok}
+     POST /games/<code>/leave   {pid}                   -> {ok}   the student left the page during a question: points off
+     POST /games/<code>/host    {action: start|reveal|next|end}   (the teacher who made the room)
+     POST /games/<code>/kick    {pid}                   (the teacher)
+   Rooms, names and answers are deleted after 24 hours. Answers are checked here, so the key never reaches a student's phone
+   before the answer is revealed. */
+
+const LEAVE_PENALTY = 200; /* points off each question in which a student left the page */
+const MAX_PLAYERS = 80;
+const MAX_Q = 20;
+const readyMs = (env) => { const v = parseInt(env.GAME_READY_MS, 10); return Number.isFinite(v) && v >= 0 ? v : 3000; }; /* "3, 2, 1" before each question */
+
+const clean = (s, max) => String(s == null ? "" : s).replace(/[\u0000-\u001F\u007F<>]/g, "").replace(/\s+/g, " ").trim().slice(0, max);
+const total = (p) => Math.max(0, p.score - p.penalty);
+const rankOf = (a, b) => total(b) - total(a) || b.correct - a.correct || a.ms - b.ms || a.joined_at - b.joined_at;
+const rid = (n) => [...crypto.getRandomValues(new Uint8Array(n))].map((x) => "abcdefghjkmnpqrstuvwxyz23456789"[x % 31]).join("");
+
+export async function handleGames(req, env, p, M, h) {
+  if (p !== "/games" && !p.startsWith("/games/")) return null;
+  const { json, fail, body, bump, signedIn, now, cap } = h;
+  const parts = p.split("/").filter(Boolean); /* ["games", code?, action?] */
+  const code = parts[1];
+  const act = parts[2];
+
+  /* ---- teacher opens a room ---- */
+  if (!code && M === "POST") {
+    const me = await signedIn(req, env);
+    if (!me) return fail(req, env, 401, "Please sign in again.");
+    if (await bump(env, "gm:" + me.id + ":" + new Date().toISOString().slice(0, 10), 2 * 86400) > cap(env, "GAMES_PER_DAY", 40)) return fail(req, env, 429, "That is a lot of games for one day.");
+    const b = await body(req);
+    const pic = (v) => (/^img\/(tw\/)?[A-Za-z0-9._-]{1,80}\.(jpg|jpeg|png|svg|webp)$/.test(String(v || "")) ? String(v) : "");
+    const qs = Array.isArray(b.qs) ? b.qs.slice(0, MAX_Q).map((x) => ({ q: clean(x && x.q, 300), img: pic(x && x.img), options: Array.isArray(x && x.options) ? x.options.slice(0, 4).map((o) => clean(o, 120)) : [] })) : [];
+    const key = Array.isArray(b.key) ? b.key.slice(0, MAX_Q).map((k) => parseInt(k, 10)) : [];
+    if (qs.length < 2 || qs.length !== key.length || qs.some((x, i) => !x.q || x.options.length < 2 || x.options.some((o) => !o) || !(key[i] >= 0 && key[i] < x.options.length))) return fail(req, env, 400, "Those questions can't be used for a game.");
+    const secs = Math.min(60, Math.max(8, parseInt(b.secs, 10) || 20));
+    let c = "";
+    for (let i = 0; i < 12 && !c; i++) {
+      const t = String(10000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 90000));
+      if (!(await env.DB.prepare("SELECT 1 AS x FROM games WHERE code = ?1").bind(t).first())) c = t;
+    }
+    if (!c) return fail(req, env, 503, "Try again in a moment.");
+    await env.DB.prepare("INSERT INTO games (code, teacher_id, ex_id, title, n, secs, qs, key, created_at, icon) VALUES (?1,?2,?3,?4,?5,?6,?7,?8,?9,?10)")
+      .bind(c, me.id, clean(b.ex, 120), clean(b.title, 120), qs.length, secs, JSON.stringify(qs), JSON.stringify(key), now(), pic(b.icon)).run();
+    return json(req, env, { code: c });
+  }
+  if (!/^\d{5}$/.test(code || "")) return fail(req, env, 404, "No game with that code.");
+  const g = await env.DB.prepare("SELECT * FROM games WHERE code = ?1").bind(code).first();
+  if (!g || g.created_at < now() - 86400) return fail(req, env, 404, "No game with that code. Check the number on the board.");
+  const qs = JSON.parse(g.qs), key = JSON.parse(g.key);
+
+  /* ---- state (polled every 2 seconds by the phones and the board) ---- */
+  if (!act && M === "GET") {
+    const pid = clean(new URL(req.url).searchParams.get("pid"), 20);
+    let host = false;
+    if ((req.headers.get("Authorization") || "").startsWith("Bearer ")) { const me = await signedIn(req, env); host = !!me && me.id === g.teacher_id; }
+    const players = (await env.DB.prepare("SELECT pid, name, score, correct, ms, leaves, penalty, lq, joined_at FROM gplayers WHERE code = ?1").bind(code).all()).results || [];
+    players.sort(rankOf);
+    const cur = g.qi >= 0 && g.qi < g.n ? g.qi : -1;
+    let answers = [];
+    if (cur >= 0) answers = (await env.DB.prepare("SELECT pid, choice, ok, pts FROM ganswers WHERE code = ?1 AND q = ?2").bind(code, cur).all()).results || [];
+    const answered = new Set(answers.map((a) => a.pid));
+    const reveal = g.state === "reveal" || g.state === "end";
+    const row = (x, i) => ({ rank: i + 1, name: x.name, total: total(x), correct: x.correct, leaves: x.leaves, penalty: x.penalty, ...(host ? { pid: x.pid, answered: answered.has(x.pid), left: x.lq === cur && cur >= 0 } : {}) });
+    const out = {
+      code, title: g.title, icon: g.icon || "", n: g.n, secs: g.secs, state: g.state, qi: g.qi, players: players.length, serverNow: Date.now(),
+      answered: answered.size,
+      top: (host || g.state === "end" ? players : players.slice(0, 5)).map(row),
+      penaltyPoints: LEAVE_PENALTY,
+    };
+    if (cur >= 0 && (g.state === "q" || reveal)) {
+      out.q = { q: qs[cur].q, img: qs[cur].img || "", options: qs[cur].options };
+      out.left = g.state === "q" ? Math.max(0, g.qstart + g.secs * 1000 - Date.now()) : 0;
+      out.startsIn = g.state === "q" ? Math.max(0, g.qstart - Date.now()) : 0;
+    }
+    if (reveal && cur >= 0) {
+      out.correct = key[cur];
+      out.counts = qs[cur].options.map((_, i) => answers.filter((a) => a.choice === i).length);
+    }
+    if (pid) {
+      const i = players.findIndex((x) => x.pid === pid);
+      if (i >= 0) {
+        const m = players[i], a = answers.find((x) => x.pid === pid);
+        out.me = { name: m.name, rank: i + 1, total: total(m), leaves: m.leaves, penalty: m.penalty, leftNow: cur >= 0 && m.lq === cur, answered: !!a, choice: a ? a.choice : null, ok: a ? !!a.ok : null, pts: a ? a.pts : 0 };
+      } else out.me = null; /* kicked or never joined */
+    }
+    return json(req, env, out);
+  }
+
+  /* ---- students ---- */
+  if (act === "join" && M === "POST") {
+    const b = await body(req);
+    let name = clean(b.name, 24);
+    if (!name) return fail(req, env, 400, "Please type your name or a nickname.");
+    const ip = req.headers.get("CF-Connecting-IP") || "?";
+    if (await bump(env, "gj:" + ip + ":" + Math.floor(Date.now() / 600000), 1200) > cap(env, "JOINS_PER_IP_10MIN", 120)) return fail(req, env, 429, "Too many tries. Wait a minute.");
+    const mine = clean(b.pid, 20);
+    if (mine) { const ex = await env.DB.prepare("SELECT name FROM gplayers WHERE code = ?1 AND pid = ?2").bind(code, mine).first(); if (ex) return json(req, env, { pid: mine, name: ex.name }); }
+    const names = ((await env.DB.prepare("SELECT name FROM gplayers WHERE code = ?1").bind(code).all()).results || []).map((x) => x.name.toLowerCase());
+    if (names.length >= MAX_PLAYERS) return fail(req, env, 409, "This game is full.");
+    if (g.state === "end") return fail(req, env, 409, "This game is over.");
+    let k = 1, base = name;
+    while (names.includes(name.toLowerCase())) name = base.slice(0, 21) + " " + ++k; /* two Janas: Jana, Jana 2 */
+    const pid = rid(12);
+    await env.DB.prepare("INSERT INTO gplayers (code, pid, name, joined_at) VALUES (?1,?2,?3,?4)").bind(code, pid, name, now()).run();
+    return json(req, env, { pid, name });
+  }
+  if (act === "answer" && M === "POST") {
+    const b = await body(req);
+    const pid = clean(b.pid, 20), q = parseInt(b.q, 10), choice = parseInt(b.choice, 10);
+    if (g.state !== "q" || q !== g.qi) return fail(req, env, 409, "Too late for that question.");
+    const ms = Date.now() - g.qstart;
+    if (ms < 0) return fail(req, env, 409, "Get ready…");
+    if (ms > g.secs * 1000 + 1500) return fail(req, env, 409, "Time is up.");
+    if (!(choice >= 0 && choice < qs[q].options.length)) return fail(req, env, 400, "Bad answer.");
+    if (!(await env.DB.prepare("SELECT 1 AS x FROM gplayers WHERE code = ?1 AND pid = ?2").bind(code, pid).first())) return fail(req, env, 404, "You are not in this game.");
+    const okk = choice === key[q] ? 1 : 0;
+    const pts = okk ? Math.round(500 + 500 * Math.max(0, 1 - ms / (g.secs * 1000))) : 0;
+    const ins = await env.DB.prepare("INSERT OR IGNORE INTO ganswers (code, pid, q, choice, ok, pts, ms) VALUES (?1,?2,?3,?4,?5,?6,?7)").bind(code, pid, q, choice, okk, pts, Math.max(0, ms)).run();
+    if (ins.meta && ins.meta.changes) await env.DB.prepare("UPDATE gplayers SET score = score + ?3, correct = correct + ?4, ms = ms + ?5 WHERE code = ?1 AND pid = ?2").bind(code, pid, pts, okk, Math.max(0, ms)).run();
+    return json(req, env, { ok: true });
+  }
+  if (act === "leave" && M === "POST") {
+    const b = await body(req);
+    const pid = clean(b.pid, 20);
+    if (g.state !== "q") return json(req, env, { ok: true, counted: false });
+    /* once per question, however often the phone flickers */
+    const r = await env.DB.prepare("UPDATE gplayers SET lq = ?3, leaves = leaves + 1, penalty = penalty + ?4 WHERE code = ?1 AND pid = ?2 AND lq != ?3").bind(code, pid, g.qi, LEAVE_PENALTY).run();
+    return json(req, env, { ok: true, counted: !!(r.meta && r.meta.changes) });
+  }
+
+  /* ---- the teacher who made the room ---- */
+  const me = await signedIn(req, env);
+  if (!me || me.id !== g.teacher_id) return fail(req, env, 401, "Only the teacher who opened this game can do that.");
+  if (act === "kick" && M === "POST") {
+    const b = await body(req); const pid = clean(b.pid, 20);
+    await env.DB.batch([env.DB.prepare("DELETE FROM gplayers WHERE code = ?1 AND pid = ?2").bind(code, pid), env.DB.prepare("DELETE FROM ganswers WHERE code = ?1 AND pid = ?2").bind(code, pid)]);
+    return json(req, env, { ok: true });
+  }
+  if (act === "host" && M === "POST") {
+    const b = await body(req);
+    const a = b.action;
+    if (a === "start" && g.state === "lobby") {
+      await env.DB.prepare("UPDATE games SET state = 'q', qi = 0, qstart = ?2 WHERE code = ?1").bind(code, Date.now() + readyMs(env)).run();
+    } else if (a === "reveal" && g.state === "q") {
+      await env.DB.prepare("UPDATE games SET state = 'reveal' WHERE code = ?1").bind(code).run();
+    } else if (a === "next" && (g.state === "reveal" || g.state === "q")) {
+      if (g.qi + 1 >= g.n) await env.DB.prepare("UPDATE games SET state = 'end' WHERE code = ?1").bind(code).run();
+      else await env.DB.prepare("UPDATE games SET state = 'q', qi = qi + 1, qstart = ?2 WHERE code = ?1").bind(code, Date.now() + readyMs(env)).run();
+    } else if (a === "end") {
+      await env.DB.prepare("UPDATE games SET state = 'end' WHERE code = ?1").bind(code).run();
+    } else return fail(req, env, 409, "That doesn't fit the game right now.");
+    return json(req, env, { ok: true });
+  }
+  return fail(req, env, 404, "Not found.");
+}
+
+export function forgetOldGames(env, now) {
+  const old = now - 86400;
+  return [
+    env.DB.prepare("DELETE FROM ganswers WHERE code IN (SELECT code FROM games WHERE created_at < ?1)").bind(old),
+    env.DB.prepare("DELETE FROM gplayers WHERE code IN (SELECT code FROM games WHERE created_at < ?1)").bind(old),
+    env.DB.prepare("DELETE FROM games WHERE created_at < ?1").bind(old),
+  ];
+}
