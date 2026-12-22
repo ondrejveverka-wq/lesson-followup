@@ -10,7 +10,7 @@
   var st = null;        /* last state from the server */
   var deadline = 0;     /* when the question time ends, by this computer's clock */
   var timer = null, poll = null, revealed = -1, busy = false;
-  var chosen = null;
+  var chosen = null, ended = false;
 
   function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function clear() { app.textContent = ''; }
@@ -49,9 +49,10 @@
     var opts = h('div', 'lv-row'); opts.style.marginTop = '14px';
     var nSel = h('select', 'lv-in'); [['6', '6 questions'], ['10', '10 questions'], ['15', '15 questions']].forEach(function (o) { var op = h('option', '', o[1]); op.value = o[0]; nSel.append(op); }); nSel.value = '10';
     var sSel = h('select', 'lv-in'); [['15', '15 seconds each'], ['20', '20 seconds each'], ['30', '30 seconds each']].forEach(function (o) { var op = h('option', '', o[1]); op.value = o[0]; sSel.append(op); }); sSel.value = '20';
+    var mSel = h('select', 'lv-in'); [['live', 'Everyone together (I show each question)'], ['race', 'Race: each student at their own pace']].forEach(function (o) { var op = h('option', '', o[1]); op.value = o[0]; mSel.append(op); }); mSel.setAttribute('aria-label', 'Game type');
     var go = h('button', 'lv-btn', 'Open the game'); go.disabled = true;
     var err = h('p', 'lv-err'); err.hidden = true;
-    opts.append(nSel, sSel, go);
+    opts.append(mSel, nSel, sSel, go);
     function paint() {
       ul.textContent = '';
       var t = q.value.trim().toLowerCase();
@@ -74,8 +75,8 @@
         return { q: it.q, img: pic(it.img), options: order.map(function (i) { return it.options[i]; }), right: order.indexOf(it.answer) };
       });
       go.disabled = true; err.hidden = true;
-      call('/games', { method: 'POST', body: { ex: sel, title: e.title, icon: pic(e.icon), secs: parseInt(sSel.value, 10), qs: items.map(function (x) { return { q: x.q, img: x.img, options: x.options }; }), key: items.map(function (x) { return x.right; }) } })
-        .then(function (r) { game = { code: r.code, title: e.title, icon: pic(e.icon) }; revealed = -1; st = null; chosen = null; lobby(); begin(); })
+      call('/games', { method: 'POST', body: { ex: sel, title: e.title, icon: pic(e.icon), secs: parseInt(sSel.value, 10), mode: mSel.value, qs: items.map(function (x) { return { q: x.q, img: x.img, options: x.options }; }), key: items.map(function (x) { return x.right; }) } })
+        .then(function (r) { game = { code: r.code, title: e.title, icon: pic(e.icon), mode: mSel.value }; revealed = -1; ended = false; st = null; chosen = null; lobby(); begin(); })
         .catch(function (x) { err.textContent = x.message; err.hidden = false; go.disabled = false; });
     };
     card.append(q, ul, opts, err); app.append(card);
@@ -90,8 +91,10 @@
       var prev = st; st = s;
       deadline = Date.now() + (s.left || 0);
       if (!prev || prev.state !== s.state || prev.qi !== s.qi) render(); else live();
+      /* a race ends by itself when every student has finished */
+      if (s.mode === 'race' && s.state === 'q' && !ended && s.players > 0 && s.finished >= s.players) { ended = true; act('end'); }
       /* the board moves on by itself: when time is up or everyone answered, show the answer */
-      if (s.state === 'q' && revealed !== s.qi && ((s.left || 0) <= 0 || (s.players > 0 && s.answered >= s.players))) { revealed = s.qi; act('reveal'); }
+      if (s.mode !== 'race' && s.state === 'q' && revealed !== s.qi && ((s.left || 0) <= 0 || (s.players > 0 && s.answered >= s.players))) { revealed = s.qi; act('reveal'); }
     }).catch(function () {});
   }
   function act(action) {
@@ -102,12 +105,13 @@
   function render() {
     if (!st) return;
     if (st.state === 'lobby') return lobby();
-    if (st.state === 'q') return question(false);
+    if (st.state === 'q') return st.mode === 'race' ? race() : question(false);
     if (st.state === 'reveal') return question(true);
     if (st.state === 'end') return finish();
   }
   function live() {
     if (st.state === 'lobby') { var c = document.getElementById('chips'); if (c) chips(c); }
+    if (st.state === 'q' && st.mode === 'race') { var rb = document.getElementById('racebox'); if (rb) raceTable(rb); return; }
     if (st.state === 'q') { var a = document.getElementById('ans'); if (a) a.textContent = st.answered + ' of ' + st.players + ' answered'; }
   }
 
@@ -139,6 +143,7 @@
     var box = h('div', 'lv-chips'); box.id = 'chips';
     var go = h('button', 'lv-btn big', 'Start the game'); go.onclick = function () { go.disabled = true; act('start'); };
     right.append(who, box); chips(box);
+    if (st && st.mode === 'race') right.append(h('p', 'lv-sub', 'Race: each student answers the questions at their own speed. Most right answers wins, the faster the better.'));
     right.append(h('div', 'lv-note', 'Tell your students: stay on the game page. If you leave it during a question, you lose ' + ((st && st.penaltyPoints) || 200) + ' points, and I can see it.'));
     var row = h('div', 'lv-row'); row.append(go);
     var cancel = h('button', 'lv-btn ghost', 'Close this game'); cancel.onclick = function () { if (confirm('Close this game?')) { act('end').then(function () { stop(); pick(); }); } };
@@ -198,6 +203,30 @@
       lastTotals = {}; st.top.forEach(function (r) { lastTotals[r.name] = { rank: r.rank, total: r.total }; });
       foot.append(h('span', 'lv-sp'), nx);
     }
+  }
+
+  /* ---------- 3b. race: live leaderboard with everybody's progress ---------- */
+  function race() {
+    party(true); clear(); clearInterval(timer);
+    var head = h('div', 'lv-head'); head.append(h('span', 'lv-lab', game.title + ' · race'), h('span', 'lv-sp'));
+    var fin = h('span', 'lv-msg'); fin.id = 'racecnt'; head.append(fin); app.append(head);
+    var t = h('h1'); t.append('The race is ', h('em', '', 'on'), '!'); app.append(t);
+    var box = h('div', 'lv-card'); box.id = 'racebox'; app.append(box); raceTable(box);
+    var row = h('div', 'lv-row'); var end = h('button', 'lv-btn big', 'Finish the race: show the results'); end.onclick = function () { end.disabled = true; ended = true; act('end'); };
+    row.append(end); app.append(row);
+  }
+  function raceTable(box) {
+    box.textContent = '';
+    var c = document.getElementById('racecnt'); if (c) c.textContent = st.finished + ' of ' + st.players + ' finished';
+    var t = h('table', 'lv-board'), hd = h('tr');
+    ['#', 'Name', 'Done', 'Points', 'Right'].forEach(function (x, i) { hd.append(h('th', i > 2 ? 'n' : '', x)); }); t.append(hd);
+    st.top.forEach(function (r) {
+      var tr = h('tr'), nm = h('td', '', r.name);
+      if (r.left) nm.append(h('span', 'lv-mv down', 'left the page'));
+      var pg = h('td', ''), bar = h('span', 'lv-prog'), fill = h('i'); fill.style.width = Math.round(100 * (r.at || 0) / st.n) + '%'; bar.append(fill); pg.append(bar, h('small', '', ' ' + (r.at || 0) + '/' + st.n));
+      tr.append(h('td', '', String(r.rank)), nm, pg, h('td', 'n', String(r.total)), h('td', 'n', String(r.correct))); t.append(tr);
+    });
+    box.append(t);
   }
 
   function table(rows, full, moves) {
