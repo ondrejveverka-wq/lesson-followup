@@ -462,3 +462,7 @@ html.dark .czline,html[data-theme=dark] .czline{color:#e6c97a}
 .czline.czflip{display:block;margin-top:.6rem;font:italic 400 .95rem/1.3 "DM Sans",system-ui,sans-serif}
 .czline.czwheel{text-align:center;margin:.3rem 0 .8rem}
 .lq .czline{margin:.1rem 0 .5rem}
+
+/* Czech help under tiles, chips, listening options, dialogue lines (22 Dec 2026) */
+.tile .czline.czopt,.chip .czline.czopt,.lopt .czline.czopt,.face .czline.czopt{display:block;margin:.15rem 0 0;font:italic 400 .75rem/1.2 "DM Sans",system-ui,sans-serif;opacity:.85}
+.czline.czdl{display:block;margin-top:.15rem;font:italic 400 .85rem/1.3 "DM Sans",system-ui,sans-serif}

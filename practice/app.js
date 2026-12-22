@@ -112,6 +112,7 @@ const CARD_ICON = { quiz: 'quiz', gap: 'gap', match: 'match', flip: 'flip', whee
 /* Czech help (22 Dec 2026 preview): window.CZ_TR (cz-tr.js) maps an English question/sentence/option to its Czech; shown only when the Czech help switch is on (.czline is hidden otherwise, see brand.css) */
 const czLine = (t) => { const c = window.CZ_TR && window.CZ_TR[t]; return c ? el('p', 'czline', '🇨🇿 ' + c) : null; };
 const czAdd = (card, t) => { const l = czLine(t); if (l) card.append(l); };
+const czSub = (b, t) => { const c = window.CZ_TR && window.CZ_TR[t]; if (c) b.append(el('span', 'czline czopt', c)); };
 const tx = (t) => (String(t).startsWith('img:') ? '(picture)' : String(t));
 
 /* ---------- MATCHING: tap two tiles that belong together ---------- */
@@ -124,6 +125,7 @@ function runMatch(ex, stage, h) {
   cards.forEach((c) => {
     const b = el('button', 'tile');
     setContent(b, c.t, 'tilepic');
+    czSub(b, c.t);
     if (c.t.startsWith('img:')) b.classList.add('hasimg');
     b.onclick = () => {
       if (b.classList.contains('done')) return;
@@ -472,6 +474,7 @@ function runDialogue(ex, stage, h) {
       gaps.push(g);
       p.append(inp);
     });
+    { const c = window.CZ_TR && window.CZ_TR[text]; if (c) p.append(el('span', 'czline czdl', '🇨🇿 ' + c)); }
     line.append(p);
     card.append(line);
   });
@@ -584,6 +587,7 @@ function runListen(ex, stage, h) {
     const opts = el('div', 'lopts');
     shuffle(it.options.map((o, i) => ({ o, i }))).forEach(({ o, i }) => {
       const b = el('button', 'lopt', o);
+      czSub(b, o);
       b.onclick = () => { if (li.classList.contains('done')) return; opts.querySelectorAll('.lopt').forEach((x) => x.classList.remove('sel', 'bad')); b.classList.add('sel'); picks[n] = { i, o }; };
       b.dataset.i = i;
       opts.append(b);
@@ -819,6 +823,7 @@ function runFlip(ex, stage, h) {
       setContent(front, a, 'facepic');
       { const c = window.CZ_TR && window.CZ_TR[a]; if (c) front.append(el('span', 'czline czflip', '🇨🇿 ' + c)); }
       setContent(back, b, 'facepic');
+      czSub(back, b);
       front.classList.toggle('hasimg', a.startsWith('img:'));
       if (note) back.append(el('small', '', note));
     }, 120);
@@ -1027,6 +1032,7 @@ function runSort(ex, stage, h) {
   shuffle(all).forEach((c) => {
     const b = el('button', 'chip');
     setContent(b, c.t, 'chippic');
+    czSub(b, c.t);
     if (c.t.startsWith('img:')) b.classList.add('hasimg');
     b._c = c;
     b.onclick = () => {
@@ -1162,6 +1168,7 @@ function runMemory(ex, stage, h) {
     b.onclick = () => {
       if (lock || b.classList.contains('up') || b.classList.contains('done')) return;
       setContent(b, c.t, 'tilepic');
+      czSub(b, c.t);
       b.classList.toggle('hasimg', c.t.startsWith('img:'));
       b.classList.add('up');
       open.push({ c, b });
