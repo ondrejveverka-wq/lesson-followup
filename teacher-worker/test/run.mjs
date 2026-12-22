@@ -171,6 +171,40 @@ try {
   assert.equal(r.data.tracked, true); assert.equal(jana.students_opened, 30); assert.equal(jana.own_opens, 0); ok("owner Analytics: 30 different students opened Jana's link, exact");
   ok("owner sees per-teacher counts");
 
+  /* ---- Quiz Live ---- */
+  {
+    const qs = [{ q: "She ___ tea.", options: ["like", "likes", "liking"] }, { q: "___ you tired?", options: ["Do", "Are", "Is"] }, { q: "I ___ a car.", options: ["has", "have"] }];
+    r = await call("/games", { method: "POST", body: { qs, key: [1, 1, 1] } }); assert.equal(r.status, 401); ok("game: a stranger cannot open a room");
+    r = await call("/games", { method: "POST", token: tok, body: { qs, key: [1, 1, 5] } }); assert.equal(r.status, 400); ok("game: a key outside the options is refused");
+    r = await call("/games", { method: "POST", token: tok, body: { ex: "x", title: "Test quiz", secs: 20, qs, key: [1, 1, 1] } }); assert.equal(r.status, 200, JSON.stringify(r.data));
+    const gc = r.data.code; assert.match(gc, /^\d{5}$/);
+    r = await call("/games/" + gc); assert.equal(r.data.state, "lobby"); assert.equal(r.data.q, undefined); assert.ok(!JSON.stringify(r.data).includes("key")); ok("game: room opens in the lobby, no questions or key shown yet");
+    const join = async (name) => (await call("/games/" + gc + "/join", { method: "POST", body: { name } })).data;
+    const ana = await join("Ana"), ben = await join("Ben"), ana2 = await join("ana");
+    assert.equal(ana2.name, "ana 2"); ok("game: same name twice becomes 'ana 2'");
+    r = await call("/games/" + gc + "/join", { method: "POST", body: { name: "Ben", pid: ben.pid } }); assert.equal(r.data.pid, ben.pid); ok("game: a student who reloads gets the same seat back");
+    r = await call("/games/" + gc + "/answer", { method: "POST", body: { pid: ana.pid, q: 0, choice: 1 } }); assert.equal(r.status, 409); ok("game: no answers before the start");
+    r = await call("/games/" + gc + "/host", { method: "POST", token: tok2, body: { action: "start" } }); assert.equal(r.status, 401); ok("game: another teacher cannot run my game");
+    r = await call("/games/" + gc + "/host", { method: "POST", token: tok, body: { action: "start" } }); assert.equal(r.status, 200);
+    r = await call("/games/" + gc + "?pid=" + ana.pid); assert.equal(r.data.state, "q"); assert.equal(r.data.q.q, "She ___ tea."); assert.equal(r.data.correct, undefined); assert.equal(r.data.me.name, "Ana"); ok("game: question shows, the right answer does not");
+    await call("/games/" + gc + "/answer", { method: "POST", body: { pid: ana.pid, q: 0, choice: 1 } });
+    await call("/games/" + gc + "/answer", { method: "POST", body: { pid: ben.pid, q: 0, choice: 0 } });
+    r = await call("/games/" + gc + "/answer", { method: "POST", body: { pid: ana.pid, q: 0, choice: 0 } });
+    r = await call("/games/" + gc + "/leave", { method: "POST", body: { pid: ben.pid } }); assert.equal(r.data.counted, true);
+    r = await call("/games/" + gc + "/leave", { method: "POST", body: { pid: ben.pid } }); assert.equal(r.data.counted, false); ok("game: leaving the page counts once per question");
+    r = await call("/games/" + gc + "/host", { method: "POST", token: tok, body: { action: "reveal" } });
+    r = await call("/games/" + gc + "?pid=" + ben.pid); assert.equal(r.data.correct, 1); assert.deepEqual(r.data.counts, [1, 1, 0]); assert.equal(r.data.me.ok, false); assert.equal(r.data.me.penalty, 200); assert.equal(r.data.me.rank, 3);
+    assert.equal(r.data.top[0].name, "Ana"); assert.ok(r.data.top[0].total >= 500); ok("game: first answer counts, Ana leads, Ben loses 200 for leaving");
+    r = await call("/games/" + gc + "/answer", { method: "POST", body: { pid: ana.pid, q: 0, choice: 1 } }); assert.equal(r.status, 409);
+    await call("/games/" + gc + "/host", { method: "POST", token: tok, body: { action: "next" } });
+    r = await call("/games/" + gc); assert.equal(r.data.qi, 1); assert.equal(r.data.top.length <= 5, true); ok("game: next question");
+    r = await call("/games/" + gc + "?pid=" + ana.pid, { token: tok }); assert.ok(r.data.top[0].pid); r = await call("/games/" + gc + "?pid=" + ana.pid); assert.equal(r.data.top[0].pid, undefined); ok("game: only the teacher sees player ids");
+    await call("/games/" + gc + "/host", { method: "POST", token: tok, body: { action: "end" } });
+    r = await call("/games/" + gc); assert.equal(r.data.state, "end"); assert.equal(r.data.top.length, 3); ok("game: end shows everyone");
+    r = await call("/games/" + gc + "/join", { method: "POST", body: { name: "Late" } }); assert.equal(r.status, 409);
+    r = await call("/games/00000"); assert.equal(r.status, 404); ok("game: unknown code");
+  }
+
   r = await call("/logout", { method: "POST", token: tok2 }); r = await call("/me", { token: tok2 }); assert.equal(r.status, 401); ok("sign out ends the session");
   r = await call("/me", { method: "DELETE", token: tok }); assert.equal(r.status, 200);
   r = await call("/me", { token: tok }); assert.equal(r.status, 401);

@@ -1,0 +1,72 @@
+/* Quiz Live (class game): the board (live.html) and the phones (join.html). Own look: dark navy, yellow, big and readable. */
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#0E1A33;color:#F4F1E8;font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+body{padding:0 0 40px}
+.lv-wrap{max-width:1100px;margin:0 auto;padding:18px 18px 0}
+.lv-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.lv-top a{color:#F5C842;text-decoration:none;font-weight:700}
+.lv-brand{font-weight:800;letter-spacing:.02em;color:#F5C842}
+.lv-sp{flex:1}
+h1{font:700 clamp(28px,5vw,46px)/1.1 Georgia,"Times New Roman",serif;margin:8px 0 6px}
+h2{font:700 24px Georgia,serif;margin:6px 0}
+.lv-sub{color:#B9C2D8;margin:0 0 16px}
+.lv-card{background:#16254a;border-radius:20px;padding:20px 22px;margin:0 0 16px}
+.lv-btn{font:700 18px system-ui,sans-serif;border:0;border-radius:14px;background:#F5C842;color:#0E1A33;padding:14px 26px;min-height:52px;cursor:pointer}
+.lv-btn:disabled{opacity:.45;cursor:default}
+.lv-btn.ghost{background:transparent;color:#F5C842;border:2px solid #F5C842}
+.lv-btn.big{font-size:22px;padding:16px 34px}
+.lv-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.lv-in{font:inherit;font-size:18px;padding:12px 14px;border-radius:12px;border:2px solid #34456f;background:#0E1A33;color:#fff;min-width:0}
+.lv-in:focus{outline:3px solid #F5C842;outline-offset:1px}
+select.lv-in{padding:11px 10px}
+.lv-list{list-style:none;margin:10px 0 0;padding:0;max-height:46vh;overflow:auto;display:grid;gap:8px}
+.lv-list button{width:100%;text-align:left;font:inherit;background:#0E1A33;color:#F4F1E8;border:2px solid #34456f;border-radius:14px;padding:12px 16px;cursor:pointer;display:flex;gap:10px;align-items:baseline}
+.lv-list button b{flex:1}.lv-list small{color:#B9C2D8}
+.lv-list button.on{border-color:#F5C842;background:#223163}
+.lv-err{color:#ff9a9a;font-weight:600;margin:10px 0 0}
+.lv-msg{color:#B9C2D8}
+/* lobby */
+.lv-lobby{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:26px;align-items:start}
+@media(max-width:760px){.lv-lobby{grid-template-columns:1fr}}
+.lv-qr{background:#fff;border-radius:20px;padding:14px}.lv-qr svg{width:100%;height:auto;display:block}
+.lv-code{font:800 clamp(54px,11vw,110px)/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;color:#F5C842;margin:0}
+.lv-url{font:16px ui-monospace,Menlo,monospace;color:#B9C2D8;word-break:break-all}
+.lv-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.lv-chip{background:#223163;border-radius:999px;padding:7px 14px;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.lv-chip button{border:0;background:none;color:#B9C2D8;cursor:pointer;font-size:16px;padding:0}
+/* question */
+.lv-q{font:700 clamp(26px,4.6vw,52px)/1.2 Georgia,serif;margin:10px 0 18px}
+.lv-timer{height:14px;border-radius:99px;background:#223163;overflow:hidden;margin:0 0 16px}
+.lv-timer i{display:block;height:100%;background:#F5C842;width:100%;transition:width .4s linear}
+.lv-opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:700px){.lv-opts.board{grid-template-columns:1fr}}
+.lv-o{position:relative;font:700 clamp(18px,3vw,32px)/1.25 system-ui,sans-serif;border:0;border-radius:18px;padding:20px 22px 20px 64px;text-align:left;color:#fff;min-height:84px;display:flex;align-items:center;overflow:hidden}
+.lv-o::before{content:attr(data-shape);position:absolute;left:20px;top:50%;transform:translateY(-50%);font-size:1.1em;opacity:.9}
+.lv-o.c0{background:#c8423b}.lv-o.c1{background:#2c6fd6}.lv-o.c2{background:#b78310}.lv-o.c3{background:#2f8f55}
+button.lv-o{cursor:pointer;width:100%}
+button.lv-o:active{transform:scale(.98)}
+.lv-o.dim{opacity:.35}
+.lv-o.right{outline:6px solid #fff}
+.lv-o .lv-n{margin-left:auto;font-size:1.1em;padding-left:12px}
+.lv-o.mine{box-shadow:inset 0 0 0 5px #fff}
+/* leaderboard */
+.lv-board{width:100%;border-collapse:collapse;font-size:19px}
+.lv-board td,.lv-board th{padding:9px 12px;text-align:left;border-bottom:1px solid #2b3b66}
+.lv-board th{color:#B9C2D8;font-weight:600;font-size:15px}
+.lv-board td.n{text-align:right;font-variant-numeric:tabular-nums}
+.lv-board .pen{color:#ff9a9a;font-weight:700}
+.lv-board tr.me td{background:#223163}
+.lv-podium{display:flex;gap:14px;align-items:flex-end;justify-content:center;margin:18px 0 8px}
+.lv-podium div{background:#223163;border-radius:16px 16px 0 0;padding:14px 18px;text-align:center;min-width:120px}
+.lv-podium b{display:block;font-size:22px}.lv-podium span{color:#F5C842;font-weight:700}
+.lv-podium .p1{height:170px;background:#F5C842;color:#0E1A33}.lv-podium .p1 span{color:#0E1A33}.lv-podium .p2{height:130px}.lv-podium .p3{height:100px}
+.lv-warn{background:#7a1f1f;color:#fff;border-radius:14px;padding:12px 16px;font-weight:700;margin:0 0 12px}
+.lv-note{background:#223163;border-radius:14px;padding:12px 16px;margin:12px 0}
+/* phone */
+.ph{max-width:560px;margin:0 auto;padding:16px 16px 0;min-height:100vh}
+.ph .lv-q{font-size:clamp(22px,6vw,32px)}
+.ph .lv-opts{grid-template-columns:1fr}
+.ph .lv-o{min-height:72px;font-size:clamp(18px,5vw,24px)}
+.ph-stat{display:flex;gap:10px;justify-content:space-between;color:#B9C2D8;font-weight:600;margin:0 0 10px;flex-wrap:wrap}
+.ph-big{font:800 56px/1 Georgia,serif;margin:6px 0}
+.ph-ok{color:#7be0a0}.ph-no{color:#ff9a9a}

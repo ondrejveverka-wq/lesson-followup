@@ -18,6 +18,7 @@
 
    Results are not stored. Limits stop the send button being used for spam. */
 import { verifyGoogleIdToken } from "./google.js";
+import { handleGames, forgetOldGames } from "./games.js";
 
 const DAY = 86400;
 const SESSION_DAYS = 30;
@@ -335,6 +336,9 @@ async function route(req, env) {
     return c.ok ? json(req, env, { ok: true }) : fail(req, env, 400, c.error);
   }
 
+  /* Quiz Live (class game): students need no sign-in, the teacher does (checked inside) */
+  { const gr = await handleGames(req, env, p, M, { json, fail, body, bump, signedIn, now, cap }); if (gr) return gr; }
+
   /* everything below needs a signed-in teacher */
   const me = await signedIn(req, env);
   if (!me) return fail(req, env, 401, "Please sign in again.");
@@ -604,6 +608,7 @@ export default {
     await env.DB.batch([
       env.DB.prepare("DELETE FROM counters WHERE exp < ?1").bind(now()),
       env.DB.prepare("DELETE FROM sessions WHERE expires_at < ?1").bind(now()),
+      ...forgetOldGames(env, now()),
       /* students' results are kept 90 days, then forgotten (the names stay on the teacher's list until they delete them) */
       env.DB.prepare("DELETE FROM results WHERE at < ?1").bind(now() - cap(env, "RESULT_DAYS", 90) * DAY),
     ]);
