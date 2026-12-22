@@ -48,6 +48,7 @@
     $('who').textContent = s.teacher.name ? s.teacher.name + ' (' + s.teacher.email + ')' : s.teacher.email;
     $('who2').textContent = $('who').textContent;
     applyHelp();
+    tab('c', true); /* always land on My students, not My links, even before the server answers */
     $('news2').checked = !!s.teacher.news; $('results2').checked = s.teacher.emailResults !== false;
     T.api('/me').then(function (j) {
       T.saveSession({ token: s.token, teacher: j.teacher, admin: j.admin });
@@ -94,10 +95,10 @@
   });
 
   var newsEmails = [];
-  function tab(which) {
+  function tab(which, quiet) {
     $('tab-links').hidden = which !== 'l'; $('tab-class').hidden = which !== 'c'; $('admin').hidden = which !== 'a';
     ['l', 'c', 'a'].forEach(function (k) { $('tab-' + k).className = 'tbtn ' + (k === which ? 'go' : 'gh'); });
-    if (which === 'c' && window.lfClassUI) window.lfClassUI.open();
+    if (which === 'c' && !quiet && window.lfClassUI) window.lfClassUI.open();
   }
   $('tab-c').onclick = function () { tab('c'); };
   $('tab-l').onclick = function () { tab('l'); };
