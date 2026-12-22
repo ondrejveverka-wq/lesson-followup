@@ -204,3 +204,14 @@ body.party .ph-streak{color:#0E1A33}
 html:has(body.party){background:#0E1A33}
 body.party{min-height:100vh}
 .lv-bar a.mk{text-decoration:none;color:#F2E6CA}.lv-bar a.mk:hover em{text-decoration:underline;text-underline-offset:4px}
+/* Dark mode (site choice lf-theme = dark): the setup screens use the same navy look as the game, so nothing opens bright */
+html.lf-night,html.lf-night:has(body){background:#0E1A33}
+html.lf-night body{--paper:#0E1A33;--ink:#F2E6CA;--sand:#1F3158;--line:#2C3F68;--muted:#B9B3A3;--card:#16264A;--gold:#C9A45C;--bad:#FF8F7E;background:radial-gradient(1200px 600px at 50% -10%,#26407A 0%,#16264A 45%,#0E1A33 100%) fixed;color:var(--ink)}
+html.lf-night body .lv-bar{background:rgba(6,12,26,.6)}
+html.lf-night body h1,html.lf-night body h2,html.lf-night body .lv-q{color:#FBF5E6}
+html.lf-night body .lv-btn{color:#0E1A33}
+html.lf-night body .lv-btn.ghost{color:var(--ink);border-color:rgba(242,230,202,.6)}
+html.lf-night body .lv-list button.on,html.lf-night body .lv-board tr.me td{background:#2A3F6E}
+html.lf-night body .lv-warn{background:#3A1F22;color:#FFC9C0}
+html.lf-night body .lv-qr{background:#fff}
+html.lf-night body{min-height:100vh}
