@@ -381,7 +381,7 @@
     var ov = $('gv-bg'); if (!ov) { ov = document.createElement('div'); ov.id = 'gv-bg'; ov.className = 'pmodal'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); (document.querySelector('.tch') || document.body).append(ov); }
     var keepQ = document.activeElement && document.activeElement.id === 'gv-q' ? document.activeElement.selectionStart : -1;
     if (!gv.msgEdited) gv.msg = giveBody();
-    var h = '<div class="pbox" style="width:min(680px,100%)"><div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">Give homework</h2><div class="fine">1 to 3 exercises. You send the message yourself, so the site never sees an e-mail address.</div></div><button class="tbtn gh" id="gv-x" type="button" aria-label="Close">✕</button></div>';
+    var h = '<div class="pbox" style="width:min(680px,100%)"><div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">Give homework</h2><div class="fine">1 to 3 exercises. You send the message yourself; the site sends nothing.</div></div><button class="tbtn gh" id="gv-x" type="button" aria-label="Close">✕</button></div>';
     h += '<h3 class="plab" style="margin:14px 0 4px">For</h3><div class="row" style="gap:14px">';
     if (gv.st) h += '<label><input type="radio" name="gv-t" value="student"' + (gv.target === 'student' ? ' checked' : '') + '> Only ' + esc(gv.st.name) + '</label>';
     if (gv.gid) h += '<label><input type="radio" name="gv-t" value="group"' + (gv.target === 'group' ? ' checked' : '') + '> Whole group: ' + esc(gv.gname) + '</label>';
