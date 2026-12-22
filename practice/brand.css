@@ -454,3 +454,8 @@ html.ecb-night .tag-review{color:#F5C842!important}
 .czline{margin:.25rem 0 .6rem;font-size:.92rem;color:#7a5a1a;font-style:italic}
 .opt .czline.czopt{display:block;margin:.1rem 0 0;font-size:.8rem;font-style:italic;opacity:.8}
 html.dark .czline,html[data-theme=dark] .czline{color:#e6c97a}
+
+/* 22 Dec 2026: streak mugs as big as the beans (the cup drawing has air around it, so the svg is wider than its column) */
+.progrow .pg-cup svg,.pg-cup svg{width:100%;max-width:none;height:auto;margin:0 0 2px}
+.pg-cup{overflow:visible}
+.progrow .pg-cups{gap:3px}
