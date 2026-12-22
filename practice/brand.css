@@ -72,7 +72,7 @@ body[data-sec="practice"]:not(.dig) .bd-go{font-weight:700;color:var(--ly)!impor
 .sc-note{margin:0;font-size:14px;color:var(--nv-muted)}
 
 /* ---------- Czech help: hidden until switched on ---------- */
-html:not(.cz-on) :is(.czh,.lcz,.rule-cz,.vc){display:none!important}
+html:not(.cz-on) :is(.czh,.lcz,.rule-cz,.vc,.czline){display:none!important}
 body[data-sec="practice"]:not(.dig) .czbtn[aria-pressed="true"]{background:var(--ly)!important;color:#0E1A33!important}
 
 /* ---------- opening animation ---------- */
@@ -449,3 +449,8 @@ html.ecb-night .tag-review{color:#F5C842!important}
 @keyframes cupsteam{0%{transform:translateY(5px);opacity:0}35%{opacity:.9}100%{transform:translateY(-6px);opacity:0}}
 @keyframes cupslosh{from{transform:translateX(-1.6px) rotate(-5deg) scaleX(.96)}to{transform:translateX(1.6px) rotate(5deg) scaleX(1.04)}}
 @media (prefers-reduced-motion:reduce){.cp-crema{animation:none}.cp-steam{animation:none;opacity:.7}}
+
+/* Czech help translations under questions / sentences / options (22 Dec 2026) */
+.czline{margin:.25rem 0 .6rem;font-size:.92rem;color:#7a5a1a;font-style:italic}
+.opt .czline.czopt{display:block;margin:.1rem 0 0;font-size:.8rem;font-style:italic;opacity:.8}
+html.dark .czline,html[data-theme=dark] .czline{color:#e6c97a}

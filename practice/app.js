@@ -109,6 +109,9 @@ const TYPES = {
 };
 
 const CARD_ICON = { quiz: 'quiz', gap: 'gap', match: 'match', flip: 'flip', wheel: 'wheel', sort: 'sort', order: 'order', memory: 'memory', speak: 'speak', circle: 'circle', write: 'write', dialogue: 'speak', listen: 'listen', spell: 'abc', story: 'book', lessonex: 'doc', lesson: 'tablet' };
+/* Czech help (22 Dec 2026 preview): window.CZ_TR (cz-tr.js) maps an English question/sentence/option to its Czech; shown only when the Czech help switch is on (.czline is hidden otherwise, see brand.css) */
+const czLine = (t) => { const c = window.CZ_TR && window.CZ_TR[t]; return c ? el('p', 'czline', '🇨🇿 ' + c) : null; };
+const czAdd = (card, t) => { const l = czLine(t); if (l) card.append(l); };
 const tx = (t) => (String(t).startsWith('img:') ? '(picture)' : String(t));
 
 /* ---------- MATCHING: tap two tiles that belong together ---------- */
@@ -230,10 +233,12 @@ function runQuiz(ex, stage, h) {
     doneBefore(card, st.before);
     if (it.img) card.append(Object.assign(el('img', 'pic'), { src: picSrc(it.img), alt: '' }));
     card.append(el('p', 'q', it.q));
+    czAdd(card, it.q);
     const opts = el('div', 'opts');
     const order = shuffle(it.options.map((o, i) => ({ o, i })));
     order.forEach(({ o, i }) => {
       const b = el('button', 'opt', o);
+      const oc = window.CZ_TR && window.CZ_TR[o]; if (oc) b.append(el('span', 'czline czopt', oc));
       b.onclick = () => {
         opts.querySelectorAll('button').forEach((x) => (x.disabled = true));
         const right = i === it.answer;
@@ -277,7 +282,9 @@ function runGap(ex, stage, h) {
     inp.style.width = Math.max(6, Math.max(...answers.map((a) => a.length)) + 2) + 'ch';
     q.append(pre, inp, post);
     const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : '');
-    card.append(q, hint);
+    card.append(q);
+    czAdd(card, it.text);
+    card.append(hint);
     const row = el('div', 'row');
     const check = el('button', 'btn', 'Check');
     const reveal = el('button', 'btn ghost', 'Show answer');
@@ -359,6 +366,7 @@ function runCircle(ex, stage, h) {
     });
     q.append(m[1], box, m[3]);
     card.append(q);
+    czAdd(card, it.text);
     const navr = st.nav();
     card.append(navr);
     stage.append(card);
@@ -387,6 +395,7 @@ function runWrite(ex, stage, h) {
     if (it.sign && SIGN[it.sign]) { const b = el('span', 'sign ' + SIGN[it.sign][2], SIGN[it.sign][0]); b.title = SIGN[it.sign][1]; cue.append(b, ' '); }
     cue.append(it.prompt);
     card.append(cue);
+    czAdd(card, it.prompt);
     const inp = el('input', 'writein');
     Object.assign(inp, { autocomplete: 'off', autocapitalize: 'sentences', spellcheck: false, placeholder: it.start ? it.start + ' …' : 'Write the whole sentence…' });
     if (it.start) inp.value = it.start + ' ';
@@ -1085,6 +1094,7 @@ function runOrder(ex, stage, h) {
     doneBefore(card, st.before);
     if (it.img) card.append(Object.assign(el('img', 'pic'), { src: picSrc(it.img), alt: '' }));
     card.append(el('p', 'hint', it.hint ? `🇨🇿 ${it.hint}` : 'Put the words in the right order.'));
+    if (!it.hint) czAdd(card, it.text);
     const ans = el('div', 'slots answer');
     const pool = el('div', 'slots');
     mixed.forEach((m) => {
