@@ -63,6 +63,8 @@ const cap = (env, name, dflt) => { const v = parseInt(env[name], 10); return Num
 /* ---------- students, groups and results (dashboard) ---------- */
 const newId = () => randomCode(10);
 const MISTAKE_MAX = 60;
+/* optional student e-mail (kept only for the teacher, never shown to students): "" = none, null = not valid */
+function cleanEmail(v) { const e = String(v == null ? "" : v).trim().toLowerCase(); if (!e) return ""; return EMAIL_RE.test(e) && e.length <= 254 ? e : null; }
 function cleanMistakes(a) { return (Array.isArray(a) ? a : []).slice(0, MISTAKE_MAX).map((x) => oneLine(x, 160)).filter(Boolean); }
 /* works out which of the teacher's students a result belongs to: a picked id, else the typed name (matched ignoring capitals, or added) */
 async function findStudent(env, teacherId, groupId, sid, name) {
@@ -495,7 +497,12 @@ async function route(req, env) {
     const c = await env.DB.prepare("SELECT COUNT(*) AS c FROM students WHERE teacher_id = ?1").bind(me.id).first();
     if ((c ? c.c : 0) + names.length > 1500) return fail(req, env, 400, "That is too many students (1500 in total).");
     const ids = names.map(() => newId());
-    await env.DB.batch(names.map((n, i) => env.DB.prepare("INSERT INTO students (id, teacher_id, group_id, name, created_at, nick, note) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)").bind(ids[i], me.id, gid, n, now(), names.length === 1 ? nick : "", names.length === 1 ? note : "")));
+    const email = names.length === 1 ? cleanEmail(b.email) : "";
+    if (email === null) return fail(req, env, 400, "That e-mail address does not look right.");
+    const mk = (withEmail) => names.map((n, i) => withEmail
+      ? env.DB.prepare("INSERT INTO students (id, teacher_id, group_id, name, created_at, nick, note, email) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)").bind(ids[i], me.id, gid, n, now(), names.length === 1 ? nick : "", names.length === 1 ? note : "", email)
+      : env.DB.prepare("INSERT INTO students (id, teacher_id, group_id, name, created_at, nick, note) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)").bind(ids[i], me.id, gid, n, now(), names.length === 1 ? nick : "", names.length === 1 ? note : ""));
+    try { await env.DB.batch(mk(!!email)); } catch (e) { if (!email) throw e; return fail(req, env, 503, "E-mail addresses are not ready yet. Try again in a few minutes."); } /* migration 011 */
     return json(req, env, { added: names.length, id: names.length === 1 ? ids[0] : undefined });
   }
   m = p.match(/^\/students\/([a-z0-9]{10})$/);
@@ -509,6 +516,11 @@ async function route(req, env) {
     const name = "name" in b ? oneLine(b.name, 60) || cur.name : cur.name;
     const nick = "nick" in b ? oneLine(b.nick, 60) : (cur.nick || ""), note = "note" in b ? clean(b.note, 500) : (cur.note || "");
     await env.DB.prepare("UPDATE students SET name = ?3, group_id = ?4, nick = ?5, note = ?6 WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id, name, gid, nick, note).run();
+    if ("email" in b) {
+      const email = cleanEmail(b.email);
+      if (email === null) return fail(req, env, 400, "That e-mail address does not look right.");
+      try { await env.DB.prepare("UPDATE students SET email = ?3 WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id, email).run(); } catch (e) { return fail(req, env, 503, "E-mail addresses are not ready yet. Try again in a few minutes."); } /* migration 011 */
+    }
     return json(req, env, { ok: true });
   }
   if (m && M === "DELETE") {
@@ -548,7 +560,8 @@ async function route(req, env) {
     const shs = ((await env.DB.prepare("SELECT * FROM shares WHERE teacher_id = ?1 ORDER BY created_at DESC LIMIT 100").bind(me.id).all()).results) || [];
     const code = String(url.searchParams.get("code") || "");
     const sh = code === "none" ? null : (shs.find((x) => x.code === code) || shs[0] || null);
-    const studs = ((await env.DB.prepare("SELECT s.id, s.name, s.nick, s.note, s.group_id, (SELECT COUNT(*) FROM results r WHERE r.student_id = s.id) AS done, (SELECT MAX(at) FROM results r WHERE r.student_id = s.id) AS last_at FROM students s WHERE s.teacher_id = ?1 ORDER BY s.name COLLATE NOCASE LIMIT 1600").bind(me.id).all()).results) || [];
+    const sq = "SELECT s.id, s.name, s.nick, s.note#E, s.group_id, (SELECT COUNT(*) FROM results r WHERE r.student_id = s.id) AS done, (SELECT MAX(at) FROM results r WHERE r.student_id = s.id) AS last_at FROM students s WHERE s.teacher_id = ?1 ORDER BY s.name COLLATE NOCASE LIMIT 1600";
+    let studs; try { studs = ((await env.DB.prepare(sq.replace("#E", ", s.email")).bind(me.id).all()).results) || []; } catch (e) { studs = ((await env.DB.prepare(sq.replace("#E", "")).bind(me.id).all()).results) || []; } /* email = migration 011 */
     const groups = ((await env.DB.prepare("SELECT g.id, g.name, (SELECT COUNT(*) FROM students x WHERE x.group_id = g.id) AS n FROM groups g WHERE g.teacher_id = ?1 ORDER BY g.name COLLATE NOCASE").bind(me.id).all()).results) || [];
     let res = new Map(), missed = [];
     if (sh) {

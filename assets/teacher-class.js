@@ -285,7 +285,7 @@
       var hw = weekHw(r), cell = '';
       hw.forEach(function (x) { cell += '<div style="display:flex;gap:6px;align-items:baseline"><span aria-hidden="true" style="color:' + (x.done ? '#1d7a3c' : '#B3261E') + '">●</span><span>' + exLink(x.url, x.title) + ' · <b>' + (x.done ? 'done ' + x.status.right + '/' + x.status.total : 'not yet') + '</b>' + (x.done ? ' <small style="display:inline">' + agoP(x.status.at) + '</small>' : '') + '</span></div>'; });
       if (!hw.length) cell = '<span class="fine">nothing this week</span>';
-      h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + '</td>' +
+      h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + (r.email ? '<small>' + esc(r.email) + '</small>' : '') + '</td>' +
         '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s pnote" data-id="' + r.id + '" style="cursor:text" title="Click to edit the note">' + (r.note ? esc(r.note.slice(0, 80)) : '<span class="fine">+ note</span>') + '</td>' +
         '<td>' + cell + '</td><td class="hide-s"><b>' + r.done + '</b> ' + (r.done === 1 ? 'exercise' : 'exercises') + (r.last_at ? '<small>last: ' + ago(r.last_at) + '</small>' : '') + '</td><td><button class="tbtn gh phist" type="button" style="padding:5px 12px;font-size:14px">History</button></td></tr>';
     });
@@ -299,7 +299,7 @@
   function groupOptions() { return '<datalist id="p-gl">' + pv.d.groups.map(function (g) { return '<option value="' + esc(g.name) + '">'; }).join('') + '</datalist>'; }
   function privAddForm() {
     return '<div class="tbox" style="margin-top:12px"><p class="hello" style="margin:0 0 8px">Add a student</p>' +
-      '<div class="row" style="gap:10px;flex-wrap:wrap"><input id="a-n" class="tin" type="text" placeholder="Name (e.g. Tomáš N.)" maxlength="60" aria-label="Name"><input id="a-k" class="tin" type="text" placeholder="Nickname (optional)" maxlength="60" aria-label="Nickname"><input id="a-g" class="tin" type="text" list="p-gl" placeholder="Group (optional)" maxlength="60" aria-label="Group"></div>' + groupOptions() +
+      '<div class="row" style="gap:10px;flex-wrap:wrap"><input id="a-n" class="tin" type="text" placeholder="Name (e.g. Tomáš N.)" maxlength="60" aria-label="Name"><input id="a-k" class="tin" type="text" placeholder="Nickname (optional)" maxlength="60" aria-label="Nickname"><input id="a-g" class="tin" type="text" list="p-gl" placeholder="Group (optional)" maxlength="60" aria-label="Group"><input id="a-e" class="tin" type="email" placeholder="E-mail (optional)" maxlength="254" aria-label="E-mail (optional)"></div>' + groupOptions() +
       '<textarea id="a-o" class="tin" rows="2" style="width:100%;box-sizing:border-box;margin-top:10px" placeholder="Note (optional): level, goals, what to remember" maxlength="500" aria-label="Note"></textarea>' +
       '<div class="row" style="margin-top:8px"><button class="tbtn go" id="a-save" type="button">Save student</button><button class="tbtn gh" id="a-cancel" type="button">Cancel</button><span class="err" id="a-err"></span></div>' +
       '<details style="margin-top:10px"><summary class="fine">Add many at once (paste a list)</summary><p class="fine">One name per line. They all go into the group above, if you typed one.</p><textarea id="a-list" class="tin" rows="5" style="width:100%;box-sizing:border-box" maxlength="12000" placeholder="Honza K.\nEva N."></textarea><div class="row"><button class="tbtn gh" id="a-many" type="button">Add the list</button></div></details></div>';
@@ -312,7 +312,7 @@
     var h = '<div class="pmodal" id="pm-bg" role="dialog" aria-modal="true" aria-label="' + esc(r.name) + '"><div class="pbox">';
     h += '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">' + esc(r.name) + '</h2><div class="fine">' + esc([r.nick, pgName(r.group_id)].filter(Boolean).join(' · ')) + '</div></div><button class="tbtn gh" id="pm-x" type="button" aria-label="Close">✕</button></div><div class="row" style="margin:10px 0 0"><button class="tbtn go" id="pm-give" type="button">Give homework</button></div>';
     h += '<h3 class="plab" style="margin:14px 0 4px">History: homework and mistakes</h3><div id="pm-hist" class="fine" style="font-size:15px">Loading the history…</div>';
-    h += '<details style="margin-top:16px;border-top:2px solid #E6DDC3;padding-top:8px"><summary class="plab" style="cursor:pointer">Edit, merge or delete this student</summary><div class="row" style="gap:8px;flex-wrap:wrap;margin-top:8px"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname"><input class="tin e-g" type="text" list="p-gl" value="' + esc(pgName(r.group_id)) + '" placeholder="Group" maxlength="60" aria-label="Group"></div>' + groupOptions() +
+    h += '<details style="margin-top:16px;border-top:2px solid #E6DDC3;padding-top:8px"><summary class="plab" style="cursor:pointer">Edit, merge or delete this student</summary><div class="row" style="gap:8px;flex-wrap:wrap;margin-top:8px"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname"><input class="tin e-g" type="text" list="p-gl" value="' + esc(pgName(r.group_id)) + '" placeholder="Group" maxlength="60" aria-label="Group"><input class="tin e-e" type="email" value="' + esc(r.email || '') + '" placeholder="E-mail (optional)" maxlength="254" aria-label="E-mail (optional)"></div>' + groupOptions() +
       '<textarea class="tin e-o" rows="3" style="width:100%;box-sizing:border-box;margin-top:8px" placeholder="Note" maxlength="500" aria-label="Note">' + esc(r.note || '') + '</textarea>' +
       '<div class="row" style="margin-top:8px"><button class="tbtn go" id="pm-save" type="button">Save</button><button class="tbtn gh" id="pm-del" type="button">Delete student</button></div>' +
       '<details style="margin-top:8px"><summary class="fine">Same person twice? Merge</summary><div class="row" style="gap:8px;margin-top:6px"><select class="tsel e-m">' + pv.d.students.filter(function (x) { return x.id !== r.id; }).map(function (x) { return '<option value="' + x.id + '">' + esc(x.name) + '</option>'; }).join('') + '</select><button class="tbtn gh" id="pm-merge" type="button">Merge into this one</button></div><p class="fine">The student you choose is removed; their results move to ' + esc(r.name) + '.</p></details>';
@@ -386,6 +386,7 @@
     if (gv.st) h += '<label><input type="radio" name="gv-t" value="student"' + (gv.target === 'student' ? ' checked' : '') + '> Only ' + esc(gv.st.name) + '</label>';
     if (gv.gid) h += '<label><input type="radio" name="gv-t" value="group"' + (gv.target === 'group' ? ' checked' : '') + '> Whole group: ' + esc(gv.gname) + '</label>';
     h += '</div>';
+    var mm = giveMail(); h += '<div class="fine" style="margin-top:4px">' + (gv.target === 'student' ? (mm.to ? 'To: ' + esc(mm.to) : 'No e-mail saved for this student (add one in Edit, or type it in the mail).') : (mm.bcc ? 'Bcc: ' + mm.bcc.split(',').length + ' addresses from this group (students do not see each other\'s addresses).' : 'No e-mails saved in this group. Type them in the mail.')) + '</div>';
     h += '<h3 class="plab" style="margin:14px 0 4px">Exercises (' + gv.picks.length + ' of 3)</h3>';
     if (gv.picks.length) h += '<div class="row" style="gap:6px;flex-wrap:wrap;margin-bottom:6px">' + gv.picks.map(function (x, i) { return '<button class="tbtn gh gv-rm" data-i="' + i + '" type="button" title="Remove">' + esc(x.t) + ' ✕</button>'; }).join('') + '</div>';
     if (!catalog) h += '<p class="fine">' + esc(gv.status || 'Loading the exercises…') + '</p>';
@@ -415,7 +416,7 @@
     var $g = function (id) { return $(id); };
     ov.onclick = function (e) { if (e.target === ov) giveClose(); };
     $g('gv-x').onclick = giveClose;
-    ov.querySelectorAll('input[name=gv-t]').forEach(function (r) { r.onchange = function () { gv.target = r.value; }; });
+    ov.querySelectorAll('input[name=gv-t]').forEach(function (r) { r.onchange = function () { gv.target = r.value; giveDraw(); }; });
     ov.querySelectorAll('.gv-rm').forEach(function (b) { b.onclick = function () { gv.picks.splice(+b.dataset.i, 1); gv.msgEdited = false; giveDraw(); }; });
     ov.querySelectorAll('.gv-add').forEach(function (b) { b.onclick = function () {
       var x = catalog.filter(function (c) { return c.i === b.dataset.i; })[0]; if (!x) return;
@@ -434,6 +435,13 @@
   }
   function giveKey(e) { if (e.key === 'Escape') giveClose(); }
   function giveClose() { gv = null; document.removeEventListener('keydown', giveKey); var ov = $('gv-bg'); if (ov) ov.remove(); }
+  /* who the mail goes to: one student = To; a whole group = Bcc, so students do not see each other's addresses */
+  function giveMail() {
+    if (!gv) return { to: '', bcc: '' };
+    if (gv.target === 'student' && gv.st) return { to: (gv.st.email || ''), bcc: '' };
+    var list = pv.d.students.filter(function (x) { return x.group_id === gv.gid && x.email; }).map(function (x) { return x.email; });
+    return { to: '', bcc: list.join(',') };
+  }
   function giveSend(how) {
     if (!gv || !gv.picks.length || gv.busy) return;
     var L = LANG[gv.lang], base = location.href.replace(/[#?].*$/, '').replace(/[^/]*$/, ''), ids = gv.picks.map(function (x) { return x.i; });
@@ -446,7 +454,7 @@
     gv.busy = true; gv.status = 'Making the link…'; var msg = gv.msg;
     try { localStorage.setItem('lf-mailpref', how); } catch (e) {}
     T.createShare(o).then(function (j) {
-      var u = new URL(o.url); u.searchParams.set('h', j.share.code);
+      var rc = giveMail(), u = new URL(o.url); u.searchParams.set('h', j.share.code);
       var text = msg.indexOf('[link]') >= 0 ? msg.replace('[link]', u.href) : msg + '\n' + u.href, subj = L.subject;
       gv.busy = false; privOpen();
       var done = function (t) { gv.status = t; giveDraw(); };
@@ -456,11 +464,11 @@
         return;
       }
       var url = how === 'gmail'
-        ? 'https://mail.google.com/mail/?view=cm&fs=1&su=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(text)
-        : 'mailto:?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(text);
+        ? 'https://mail.google.com/mail/?view=cm&fs=1' + (rc.to ? '&to=' + encodeURIComponent(rc.to) : '') + (rc.bcc ? '&bcc=' + encodeURIComponent(rc.bcc) : '') + '&su=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(text)
+        : 'mailto:' + encodeURIComponent(rc.to).replace(/%40/g, '@') + '?' + (rc.bcc ? 'bcc=' + encodeURIComponent(rc.bcc) + '&' : '') + 'subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(text);
       if (url.length > 7000) { if (win) win.close(); done('This message is too long for a mail link. Use Copy message.'); return; }
       if (how === 'gmail') { if (win) win.location.href = url; else window.open(url, '_blank'); } else location.href = url;
-      done('Opened. Type the name in the To box and send it. The link is saved, so results will show up here.');
+      done('Opened. ' + (rc.to || rc.bcc ? 'Check the address and send it.' : 'Type the address in the To box and send it.') + ' The link is saved, so results will show up here.');
     }).catch(function (e) { gv.busy = false; if (win) win.close(); gv.status = e.message || 'Something went wrong.'; giveDraw(); });
   }
 
@@ -484,7 +492,7 @@
     on('a-save', function () {
       var n = $('a-n').value.trim(); if (!n) { $('a-err').textContent = 'Please type a name.'; $('a-n').focus(); return; }
       $('a-save').disabled = true;
-      api('/students', { method: 'POST', body: { name: n, nick: $('a-k').value, groupName: $('a-g').value, note: $('a-o').value } }).then(function () { pv.adding = false; return privOpen(); }).catch(function (e) { $('a-save').disabled = false; $('a-err').textContent = e.message; });
+      api('/students', { method: 'POST', body: { name: n, nick: $('a-k').value, groupName: $('a-g').value, note: $('a-o').value, email: $('a-e') ? $('a-e').value : '' } }).then(function () { pv.adding = false; return privOpen(); }).catch(function (e) { $('a-save').disabled = false; $('a-err').textContent = e.message; });
     });
     on('a-many', function () {
       var v = $('a-list').value; if (!v.trim()) return;
@@ -499,7 +507,7 @@
       on('pm-give', function () { giveOpen({ student: pv.modal }); });
       on('pm-save', function () {
         var box = $('pm-bg');
-        api('/students/' + pv.modal, { method: 'POST', body: { name: box.querySelector('.e-n').value, nick: box.querySelector('.e-k').value, groupName: box.querySelector('.e-g').value, note: box.querySelector('.e-o').value } }).then(function () { pv.modal = ''; return privOpen(); }).catch(function (e) { alert(e.message); });
+        api('/students/' + pv.modal, { method: 'POST', body: { name: box.querySelector('.e-n').value, nick: box.querySelector('.e-k').value, groupName: box.querySelector('.e-g').value, note: box.querySelector('.e-o').value, email: box.querySelector('.e-e').value } }).then(function () { pv.modal = ''; return privOpen(); }).catch(function (e) { alert(e.message); });
       });
       on('pm-del', function () {
         var b = $('pm-del'); if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Really delete? Press again'; return; }
@@ -513,10 +521,10 @@
     on('p-giveg', function () { giveOpen({ group: pv.group }); });
     on('p-csv', function () {
       var qv = function (x) { return '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"'; };
-      var lines = [['Name', 'Nickname', 'Group', 'Note', 'Homework this week', 'Exercises done', 'Last active'].map(qv).join(',')];
+      var lines = [['Name', 'Nickname', 'E-mail', 'Group', 'Note', 'Homework this week', 'Exercises done', 'Last active'].map(qv).join(',')];
       privRows().forEach(function (r) {
         var hw = weekHw(r).map(function (x) { return x.title + ': ' + (x.done ? 'done ' + x.status.right + '/' + x.status.total : 'not yet'); }).join('; ');
-        lines.push([r.name, r.nick, pgName(r.group_id), r.note, hw, r.done, r.last_at ? new Date(r.last_at * 1000).toISOString().slice(0, 10) : ''].map(qv).join(','));
+        lines.push([r.name, r.nick, r.email || '', pgName(r.group_id), r.note, hw, r.done, r.last_at ? new Date(r.last_at * 1000).toISOString().slice(0, 10) : ''].map(qv).join(','));
       });
       var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' })); a.download = 'students.csv';
       document.body.append(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
