@@ -203,3 +203,4 @@ body.party .ph-streak{color:#0E1A33}
 .lv-beans{display:none}body.party .lv-beans{display:block}
 html:has(body.party){background:#0E1A33}
 body.party{min-height:100vh}
+.lv-bar a.mk{text-decoration:none;color:#F2E6CA}.lv-bar a.mk:hover em{text-decoration:underline;text-underline-offset:4px}
