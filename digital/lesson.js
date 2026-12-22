@@ -59,6 +59,7 @@
   var TH = L.theme || {};
   var VARS = { ink: "--ink", ink2: "--ink2", muted: "--muted", accent: "--accent", gold: "--gold", warm: "--warm", page: "--page", card: "--card", soft: "--soft", soft2: "--soft2", line: "--line", th: "--th", thInk: "--th-ink", hero: "--hero", heroInk: "--hero-ink", heroEyebrow: "--hero-eyebrow", hf: "--hf" };
   Object.keys(VARS).forEach(function (k) { if (TH[k]) document.body.style.setProperty(VARS[k], TH[k]); });
+  if (L.okButtons) document.body.classList.add("okbtns"); /* Check / Show answers / Try again stay green in a lesson whose colour is red */
   if (TH.bf) { document.body.style.setProperty("--bf", TH.bf); document.body.style.fontFamily = TH.bf; }
   if (TH.fonts) { var lk = document.createElement("link"); lk.rel = "stylesheet"; lk.href = TH.fonts; document.head.appendChild(lk); }
   if (TH.bar) { var mt = document.querySelector('meta[name="theme-color"]'); if (mt) mt.content = TH.bar; }
