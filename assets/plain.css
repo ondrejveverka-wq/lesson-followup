@@ -168,14 +168,6 @@ html:not(#z):not(#z) body .xmas{display:flex;flex-wrap:wrap;align-items:center;g
 html:not(#z):not(#z) body .xmas .xm-tag{font-weight:700;color:#F5C842}
 html:not(#z):not(#z) body .xmas .xm-t{flex:1 1 auto;font-weight:600}
 html:not(#z):not(#z) body .xmas a,html:not(#z):not(#z) body .xmas a:visited{color:#F5C842!important;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-html:not(#z):not(#z) body .hprow{display:flex;flex-wrap:wrap;gap:6px 22px;margin:4px 0 4px}
-html:not(#z):not(#z) body .hprow a.hp{display:inline-flex;align-items:center;gap:0;min-height:0;padding:4px 0;border:0;border-radius:0;background:none;box-shadow:none;transform:none;font:600 15px "DM Sans",Inter,sans-serif;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(14,26,51,.35)}
-html:not(#z):not(#z) body .hprow a.hp::before{width:1.25em!important;height:1.25em!important;margin:0 .45em 0 0!important}
-html:not(#z):not(#z) body .hprow a.hp:hover{box-shadow:none;transform:none;text-decoration-color:#F5C842}
-html:not(#z):not(#z) body .hprow a.hp .hp-n{min-width:20px;line-height:20px;font-size:13px;margin-left:8px;padding:0 6px}
-@media (max-width:560px){html:not(#z):not(#z) body .hprow a.hp{flex:0 0 auto;justify-content:flex-start}}
-html:not(#z):not(#z).ecb-night body .hprow a.hp{color:#F2E6CA!important;text-decoration-color:rgba(242,230,202,.4)}
-html:not(#z):not(#z):not(.ecb-night) body .hprow a.hp{color:#0E1A33!important}
 html:not(#z):not(#z) body .pllink{margin:2px 0 14px}
 /* exercise cards */
 html:not(#z):not(#z) body .list .ex{display:flex;gap:14px;align-items:flex-start;padding:16px}
@@ -252,3 +244,11 @@ html:not(#z):not(#z) body .list .ex{flex-wrap:wrap}
 html:not(#z):not(#z) body .ex>.lfl{flex:0 0 100%;margin-top:2px}
 html:not(#z):not(#z) body .ex>.lfl{gap:6px}
 html:not(#z):not(#z) body .ex>.lfl .lfl-b{padding:6px 9px;gap:4px;font-size:12.5px}
+
+/* helper pills under the hero: the big pills again, a touch smaller than before (22 Dec 2026) */
+html:not(#z):not(#z) body .hprow{gap:10px;margin:2px 0 16px}
+html:not(#z):not(#z) body .hprow a.hp{min-height:48px;padding:0 20px;font-size:17px;border:2px solid #F5C842;border-radius:999px;box-shadow:0 4px 0 #F5C842;background:#fff;color:#0E1A33!important;text-decoration:none!important}
+html:not(#z):not(#z).ecb-night body .hprow a.hp{background:#16264A;color:#F2E6CA!important}
+html:not(#z):not(#z) body .hprow a.hp::before{width:1.5em!important;height:1.5em!important;margin:-.2em .5em -.2em 0!important}
+html:not(#z):not(#z) body .hprow a.hp .hp-n{min-width:24px;line-height:24px;font-size:14px;margin-left:8px}
+@media (max-width:560px){html:not(#z):not(#z) body .hprow a.hp{flex:1 1 100%;justify-content:center}}
