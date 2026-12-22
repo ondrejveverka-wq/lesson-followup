@@ -785,6 +785,14 @@ Good to know:
 - [The war Australia lost to birds](https://lessonfollowup.com/practice/e/listen-emu-c1.html): Listening, Listening: true stories. In 1932 the Australian army sent soldiers with machine guns to fight emus. It did not go to plan.
 - [Never have I … : inversion](https://lessonfollowup.com/practice/e/inversion-quiz-c1.html): Multiple choice, Inversion and cleft sentences. After a negative word at the start, the verb comes before the subject.
 
+## Blog
+- [Blog index](https://lessonfollowup.com/blog/index.html): short answers to English questions, each with a free exercise.
+- [Present perfect or past simple? Ask one question](https://lessonfollowup.com/blog/present-perfect-vs-past-simple.html): Use the past simple for a finished time and the present perfect when the time is not finished or the result matters now. Clear rules, examples and Czech traps.
+- [How to write a formal email in English](https://lessonfollowup.com/blog/formal-email-in-english.html): A simple structure, ready phrases and mistakes to avoid for formal and business emails in English, with a template and a free exercise.
+- [What is my English level? A1 to C1 explained](https://lessonfollowup.com/blog/find-your-english-level.html): Find out your English level (A1, A2, B1, B2, C1) with simple can-do descriptions and a free level test. What each CEFR level means in real life.
+- [Do or make? The 40 phrases you really need](https://lessonfollowup.com/blog/do-vs-make.html): When to use do and when to use make in English, with the most common collocations, easy rules of thumb, Czech traps and a free exercise.
+- [12 mistakes Czech speakers make in English, and why](https://lessonfollowup.com/blog/czech-mistakes-in-english.html): The 12 most common English mistakes made by Czech speakers, with the Czech reason behind each one, the correct sentence and a free exercise.
+
 ## Optional
 - [Privacy policy](https://lessonfollowup.com/privacy.html): no tracking cookies.
 - [Terms](https://lessonfollowup.com/terms.html)
