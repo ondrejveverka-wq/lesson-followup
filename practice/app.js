@@ -1616,15 +1616,15 @@ function startPlayer() {
   /* class link: the student picks their name from the teacher's list (remembered in this browser); hwWho = {sid, name} or null */
   let hwWho = null;
   const whoOf = (c) => (TCH && TCH.who ? TCH.who(c) : Promise.resolve(null)); /* an older cached teacher.js has no class list: then students just type their name */
-  const hwNote = hwCode ? el('p', 'meta hwnote', 'Homework from your teacher. When you finish, write your name and press Send: your result goes straight to your teacher.') : null;
+  const hwNote = hwCode ? el('p', 'meta hwnote', 'Homework from your teacher. When you finish, write your name and press Send: your result is shared with your teacher.') : null;
   if (hwCode) {
     ps.append(hwNote);
     whoOf(hwCode).then((w) => {
       hwWho = w;
       if (w && w.sid && w.personal) {
-        hwNote.textContent = 'Homework from your teacher for ' + w.name + '. When you finish, your result is saved for your teacher.';
+        hwNote.textContent = 'Homework from your teacher for ' + w.name + '. When you finish, your result is shared with your teacher.';
       } else if (w && w.sid) {
-        hwNote.textContent = 'Homework from your teacher. You are ' + w.name + '. When you finish, your result is saved for your teacher. ';
+        hwNote.textContent = 'Homework from your teacher. You are ' + w.name + '. When you finish, your result is shared with your teacher. ';
         const nm = el('a', '', 'Not you?'); nm.href = '#'; nm.onclick = (e) => { e.preventDefault(); TCH.notMe(hwCode).then((w2) => { hwWho = w2; hwNote.textContent = w2 && w2.name ? 'Homework from your teacher. You are ' + w2.name + '.' : 'Homework from your teacher.'; }); };
         hwNote.append(nm);
       }

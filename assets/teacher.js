@@ -140,7 +140,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
   /* "Not you?": forget the remembered name for that class and ask again */
   T.notMe = function (code) { return T.shareInfo(code).then(function (j) { try { if (j.group) localStorage.removeItem('lf-who-' + j.group.id); } catch (e) {} return T.who(code, true); }); };
   /* the finished exercise goes to the dashboard by itself (only for a student who picked a name; no e-mail) */
-  T.report = function (o) { return api('/report', { method: 'POST', auth: false, body: o }); };
+  T.report = function (o) { try { if (!o.did && T.did) o.did = T.did(); } catch (e) { /* no storage */ } return api('/report', { method: 'POST', auth: false, body: o }); };
 
   /* o = {kind, title, url (without ?h=), label?} */
   T.shareDialog = function (o) {

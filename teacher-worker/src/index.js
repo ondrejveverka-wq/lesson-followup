@@ -281,6 +281,10 @@ async function route(req, env) {
     const st = await saveResult(env, s, { sid: b.sid, right: b.score && b.score.right, total: b.score && b.score.total, mistakes: b.mistakes, secs: b.secs });
     if (!st) return fail(req, env, 400, "That name is not on your teacher's list.");
     await env.DB.prepare("UPDATE shares SET sends = sends + 1, last_send_at = ?2 WHERE code = ?1").bind(code, now()).run();
+    /* an automatic result counts as "sent" in Analytics, same as pressing Send */
+    if (DID_RE.test(String(b.did || ""))) try {
+      await env.DB.prepare("INSERT INTO link_devices (code, did, opened_at, sent) VALUES (?1, ?2, ?3, 1) ON CONFLICT(code, did) DO UPDATE SET sent = 1").bind(code, String(b.did), now()).run();
+    } catch (e) { /* migration 005 not run yet */ }
     return json(req, env, { ok: true, name: st.name });
   }
 

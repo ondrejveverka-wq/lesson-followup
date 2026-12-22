@@ -132,7 +132,7 @@ try {
   r = await call("/shares", { method: "POST", token: tok, body: { kind: "exercise", title: "Class link", url: "https://lessonfollowup.com/practice/play.html?e=x", group: gid } }); const code2 = r.data.share.code; assert.equal(r.data.share.group, gid);
   r = await call("/h/" + code2); assert.equal(r.data.students.length, 3); assert.equal(r.data.group.name, "3.B"); assert.deepEqual(Object.keys(r.data.students[0]).sort(), ["id", "name"]); ok("student link gives the class list: ids and names only");
   r = await call("/report", { method: "POST", body: { code: code2, sid: honza.id, score: { right: 7, total: 10 }, mistakes: ["She ___ my sister", "He go"], secs: 95 } }); assert.equal(r.status, 200); assert.equal(r.data.name, "Honza K.");
-  r = await call("/report", { method: "POST", body: { code: code2, sid: eva.id, score: { right: 5, total: 10 }, mistakes: ["She ___ my sister"], secs: 120 } }); assert.equal(r.status, 200); ok("a picked student reports with no e-mail");
+  r = await call("/report", { method: "POST", body: { code: code2, sid: eva.id, score: { right: 5, total: 10 }, mistakes: ["She ___ my sister"], secs: 120, did: "abcdefgh12345678" } }); assert.equal(r.status, 200); ok("a picked student reports with no e-mail");
   r = await call("/report", { method: "POST", body: { code: code2, sid: "zzzzzzzzzz", score: { right: 5, total: 10 } } }); assert.equal(r.status, 400); ok("an unknown student id is refused");
   r = await call("/board?code=" + code2, { token: tok }); assert.equal(r.data.total, 3); assert.equal(r.data.done, 2); assert.equal(r.data.rows.filter((x) => !x.done)[0].name, "Petr S."); assert.deepEqual(r.data.missed[0], { q: "She ___ my sister", n: 2 }); ok("morning view: 2 of 3 did it, Petr did not, most missed question counted");
   r = await call("/send", { method: "POST", body: { code: code2, name: "honza k.", message: "Mistakes: x", score: { right: 9, total: 10 }, mistakes: [] } }); assert.equal(r.status, 200);
@@ -169,7 +169,7 @@ try {
   r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } });
   assert.equal(r.data.admin, true);
   r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 9); assert.equal(jana.shares, 3); assert.equal(jana.opens, 35);
-  assert.equal(r.data.tracked, true); assert.equal(jana.students_opened, 30); assert.equal(jana.own_opens, 0); ok("owner Analytics: 30 different students opened Jana's link, exact");
+  assert.equal(r.data.tracked, true); assert.equal(jana.students_opened, 31); assert.ok(jana.students_sent >= 1, "automatic result counts as sent"); assert.equal(jana.own_opens, 0); ok("owner Analytics: 30 different students opened Jana's link, exact");
   ok("owner sees per-teacher counts");
 
   /* ---- Quiz Live ---- */
