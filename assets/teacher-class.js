@@ -279,7 +279,7 @@
     h += (pv.group && pv.group !== 'none' ? '<button class="tbtn go" id="p-giveg" type="button">Give homework to ' + esc(pgName(pv.group)) + '</button>' : '') + '<button class="tbtn gh" id="p-csv" type="button">Export to Excel</button><button class="tbtn go" id="p-add" type="button">+ Add student</button></div>';
     if (pv.adding) h += privAddForm();
     if (!d.cols.length) h += '<p class="fine" style="margin-top:10px">No homework yet. Open an exercise, press <b>Share as homework</b> and choose a student or a group.</p>';
-    h += '<div class="pcard"><table class="ptab"><thead><tr><th>Name</th><th class="hide-s">Group</th><th class="hide-s">Note <small style="display:inline;font-weight:400">(click to edit)</small></th><th>Homework for this week</th><th class="hide-s">Done exercises</th></tr></thead><tbody>';
+    h += '<div class="pcard"><table class="ptab"><thead><tr><th>Name</th><th class="hide-s">Group</th><th class="hide-s">Note <small style="display:inline;font-weight:400">(click to edit)</small></th><th>Homework for this week</th><th class="hide-s">Done exercises</th><th>History</th></tr></thead><tbody>';
     if (!rows.length) h += '<tr><td colspan="5" class="fine">No student matches.</td></tr>';
     rows.slice(0, 500).forEach(function (r) {
       var hw = weekHw(r), cell = '';
@@ -287,7 +287,7 @@
       if (!hw.length) cell = '<span class="fine">nothing this week</span>';
       h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + '</td>' +
         '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s pnote" data-id="' + r.id + '" style="cursor:text" title="Click to edit the note">' + (r.note ? esc(r.note.slice(0, 80)) : '<span class="fine">+ note</span>') + '</td>' +
-        '<td>' + cell + '</td><td class="hide-s"><b>' + r.done + '</b> ' + (r.done === 1 ? 'exercise' : 'exercises') + (r.last_at ? '<small>last: ' + ago(r.last_at) + '</small>' : '') + '</td></tr>';
+        '<td>' + cell + '</td><td class="hide-s"><b>' + r.done + '</b> ' + (r.done === 1 ? 'exercise' : 'exercises') + (r.last_at ? '<small>last: ' + ago(r.last_at) + '</small>' : '') + '</td><td><button class="tbtn gh phist" type="button" style="padding:5px 12px;font-size:14px">History</button></td></tr>';
     });
     h += '</tbody></table></div>' + (rows.length > 500 ? '<p class="fine">Showing 500. Search to narrow it.</p>' : '');
     h += '<p class="fine" style="margin-top:14px">Results are kept for 90 days and then deleted; students and notes stay until you delete them. Mode: private · <a href="#" id="p-sw">switch to school (beta)</a></p>';
@@ -344,7 +344,7 @@
         return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b style="color:' + (x.right_n === x.total ? '#1d7a3c' : '#0E1A33') + '">' + x.right_n + '/' + x.total + '</b></div><small>done ' + when(x.at) + ' · ' + agoP(x.at) + (g.created_at ? ' · given ' + ago(g.created_at) : '') + (x.secs ? ' · ' + Math.round(x.secs / 60 * 10) / 10 + ' min' : '') + '</small>' +
           mist(x) + '</div>';
       }).join('');
-    }).catch(function () { var el = $('pm-hist'); if (el) el.textContent = ''; });
+    }).catch(function (e) { var el = $('pm-hist'); if (el) el.textContent = 'The history could not be loaded' + (e && e.message ? ': ' + e.message : '') + '. Close this and open it again.'; });
   }
   /* =====================================================================
      GIVE HOMEWORK: pick exercises, choose one student or the whole group, and the message opens in Gmail or the mail app (or is copied).
