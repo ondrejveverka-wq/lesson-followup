@@ -51,6 +51,7 @@
   function open() { if (st.mode !== 'school') { privOpen(); return; } loadAll().then(draw).catch(function (e) { $('classapp').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; }); }
 
   /* ---------- drawing ---------- */
+  function agoP(t) { if (!t) return ''; var m = Math.floor((Date.now() / 1000 - t) / 60); return m < 1 ? 'just now' : m < 60 ? m + (m === 1 ? ' minute ago' : ' minutes ago') : m < 1440 ? Math.floor(m / 60) + (m < 120 ? ' hour ago' : ' hours ago') : ago(t); }
   function ago(t) { if (!t) return ''; var d = Math.floor((Date.now() / 1000 - t) / 86400); return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d + ' days ago'; }
   function mmss(s) { return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
   function groupName(id) { var g = st.groups.filter(function (x) { return x.id === id; })[0]; return g ? g.name : ''; }
@@ -241,6 +242,8 @@
     var rows = pv.d.students.filter(function (r) {
       if (pv.group === 'none' ? r.group_id : pv.group && r.group_id !== pv.group) return false;
       if (pv.filt === 'waiting' && !waiting(r)) return false;
+      if (pv.filt === 'done' && !(weekHw(r).length && !waiting(r))) return false;
+      if (pv.filt === 'none' && weekHw(r).length) return false;
       if (!q) return true;
       return plain(r.name + ' ' + (r.nick || '') + ' ' + pgName(r.group_id) + ' ' + (r.note || '')).indexOf(q) >= 0;
     });
@@ -270,7 +273,7 @@
     h += '<label class="plab" style="width:150px">Group<select id="p-g" class="tsel"><option value="">All groups</option>';
     d.groups.forEach(function (g) { h += '<option value="' + g.id + '"' + (pv.group === g.id ? ' selected' : '') + '>' + esc(g.name) + ' (' + g.n + ')</option>'; });
     h += '<option value="none"' + (pv.group === 'none' ? ' selected' : '') + '>No group</option></select></label>';
-    h += '<label class="plab" style="width:135px">Show<select id="p-f" class="tsel"><option value="all">Everyone</option><option value="waiting"' + (pv.filt === 'waiting' ? ' selected' : '') + '>Homework waiting</option></select></label>';
+    h += '<label class="plab" style="width:135px">Show<select id="p-f" class="tsel"><option value="all">Everyone</option><option value="waiting"' + (pv.filt === 'waiting' ? ' selected' : '') + '>Homework not done</option><option value="done"' + (pv.filt === 'done' ? ' selected' : '') + '>Homework done</option><option value="none"' + (pv.filt === 'none' ? ' selected' : '') + '>Nothing given this week</option></select></label>';
     h += '<label class="plab" style="width:175px">Sort by<select id="p-s" class="tsel">' + [['name', 'Name A–Z'], ['waiting', 'Most homework waiting'], ['done', 'Most exercises done'], ['group', 'Group'], ['last', 'Last active']].map(function (o) { return '<option value="' + o[0] + '"' + (pv.sort === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>';
     h += '<span class="fine" style="white-space:nowrap">' + rows.length + ' students</span>';
     h += '<button class="tbtn gh" id="p-csv" type="button">Export to Excel</button><button class="tbtn go" id="p-add" type="button">+ Add student</button></div>';
@@ -280,7 +283,7 @@
     if (!rows.length) h += '<tr><td colspan="5" class="fine">No student matches.</td></tr>';
     rows.slice(0, 500).forEach(function (r) {
       var hw = weekHw(r), cell = '';
-      hw.forEach(function (x) { cell += '<div style="display:flex;gap:6px;align-items:baseline"><span aria-hidden="true" style="color:' + (x.done ? '#1d7a3c' : '#B3261E') + '">●</span><span>' + exLink(x.url, x.title) + ' · <b>' + (x.done ? 'done ' + x.status.right + '/' + x.status.total : 'not yet') + '</b>' + (x.done ? ' <small style="display:inline">' + ago(x.status.at) + '</small>' : '') + '</span></div>'; });
+      hw.forEach(function (x) { cell += '<div style="display:flex;gap:6px;align-items:baseline"><span aria-hidden="true" style="color:' + (x.done ? '#1d7a3c' : '#B3261E') + '">●</span><span>' + exLink(x.url, x.title) + ' · <b>' + (x.done ? 'done ' + x.status.right + '/' + x.status.total : 'not yet') + '</b>' + (x.done ? ' <small style="display:inline">' + agoP(x.status.at) + '</small>' : '') + '</span></div>'; });
       if (!hw.length) cell = '<span class="fine">nothing this week</span>';
       h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + '</td>' +
         '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s pnote" data-id="' + r.id + '" style="cursor:text" title="Click to edit the note">' + (r.note ? esc(r.note.slice(0, 80)) : '<span class="fine">+ note</span>') + '</td>' +
@@ -306,14 +309,9 @@
   function privModal() {
     var r = pv.d.students.filter(function (x) { return x.id === pv.modal; })[0];
     if (!r) { pv.modal = ''; return ''; }
-    var hw = weekHw(r), h = '<div class="pmodal" id="pm-bg" role="dialog" aria-modal="true" aria-label="' + esc(r.name) + '"><div class="pbox">';
+    var h = '<div class="pmodal" id="pm-bg" role="dialog" aria-modal="true" aria-label="' + esc(r.name) + '"><div class="pbox">';
     h += '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">' + esc(r.name) + '</h2><div class="fine">' + esc([r.nick, pgName(r.group_id)].filter(Boolean).join(' · ')) + '</div></div><button class="tbtn gh" id="pm-x" type="button" aria-label="Close">✕</button></div>';
-    h += '<h3 class="plab" style="margin:14px 0 4px">Homework for this week</h3>';
-    if (!hw.length) h += '<p class="fine" style="margin:0">Nothing given this week.</p>';
-    hw.forEach(function (x) {
-      h += '<div class="row" style="justify-content:space-between;padding:6px 0;border-top:1px solid #E6DDC3"><span>' + exLink(x.url, x.title) + '</span><b style="color:' + (x.done ? '#1d7a3c' : '#B3261E') + '">' + (x.done ? 'done ' + x.status.right + '/' + x.status.total + ' · ' + ago(x.status.at) : 'not yet') + '</b></div>';
-    });
-    h += '<h3 class="plab" style="margin:14px 0 4px">Results and mistakes (' + r.done + ')</h3><div id="pm-hist" class="fine">Loading…</div>';
+    h += '<h3 class="plab" style="margin:14px 0 4px">History: homework and mistakes</h3><div id="pm-hist" class="fine">Loading…</div>';
     h += '<h3 class="plab" style="margin:14px 0 4px">Edit</h3><div class="row" style="gap:8px;flex-wrap:wrap"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname"><input class="tin e-g" type="text" list="p-gl" value="' + esc(pgName(r.group_id)) + '" placeholder="Group" maxlength="60" aria-label="Group"></div>' + groupOptions() +
       '<textarea class="tin e-o" rows="3" style="width:100%;box-sizing:border-box;margin-top:8px" placeholder="Note" maxlength="500" aria-label="Note">' + esc(r.note || '') + '</textarea>' +
       '<div class="row" style="margin-top:8px"><button class="tbtn go" id="pm-save" type="button">Save</button><button class="tbtn gh" id="pm-del" type="button">Delete student</button></div>' +
@@ -324,7 +322,18 @@
     var id = pv.modal; if (!id) return;
     api('/students/' + id + '/results').then(function (j) {
       var el = $('pm-hist'); if (!el || pv.modal !== id) return;
-      el.innerHTML = j.results.length ? j.results.map(function (x) { return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(x.url, x.title) + '</span><b>' + x.right_n + '/' + x.total + '</b></div><small>' + new Date(x.at * 1000).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + ' · ' + ago(x.at) + (x.secs ? ' · ' + Math.round(x.secs / 60 * 10) / 10 + ' min' : '') + '</small>' + (x.mistakes && x.mistakes.length ? '<div style="margin-top:4px"><b style="color:#B3261E">Mistakes</b><ol style="margin:2px 0 0 18px;padding:0">' + x.mistakes.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ol></div>' : (x.right_n < x.total ? '<small>No mistakes were recorded for this one.</small>' : '')) + '</div>'; }).join('') : 'No results in the last 90 days.';
+      var byCode = {}; j.results.forEach(function (x) { byCode[x.code] = x; });
+      var seen = {}, items = [];
+      (j.given || []).forEach(function (g) { seen[g.code] = 1; items.push({ at: (byCode[g.code] ? byCode[g.code].at : g.created_at), g: g, r: byCode[g.code] || null }); });
+      j.results.forEach(function (x) { if (!seen[x.code]) items.push({ at: x.at, g: { code: x.code, title: x.title, url: x.url, created_at: 0 }, r: x }); });
+      items.sort(function (a, b) { return ((b.g.created_at || b.at) - (a.g.created_at || a.at)); });
+      if (!items.length) { el.textContent = 'No homework given to this student yet.'; return; }
+      el.innerHTML = items.map(function (it) {
+        var x = it.r, g = it.g, when = function (t) { return new Date(t * 1000).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); };
+        if (!x) return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b style="color:#B3261E">not done</b></div><small>given ' + when(g.created_at) + ' · ' + ago(g.created_at) + '</small></div>';
+        return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b style="color:' + (x.right_n === x.total ? '#1d7a3c' : '#0E1A33') + '">' + x.right_n + '/' + x.total + '</b></div><small>done ' + when(x.at) + ' · ' + agoP(x.at) + (g.created_at ? ' · given ' + ago(g.created_at) : '') + (x.secs ? ' · ' + Math.round(x.secs / 60 * 10) / 10 + ' min' : '') + '</small>' +
+          (x.mistakes && x.mistakes.length ? '<div style="margin-top:4px"><b style="color:#B3261E">Mistakes</b><ol style="margin:2px 0 0 18px;padding:0">' + x.mistakes.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ol></div>' : (x.right_n < x.total ? '<small style="display:block">No mistakes were recorded for this one.</small>' : '')) + '</div>';
+      }).join('');
     }).catch(function () { var el = $('pm-hist'); if (el) el.textContent = ''; });
   }
   function closeModal() { pv.modal = ''; privDraw(); }

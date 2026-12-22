@@ -134,6 +134,20 @@ try {
   r = await call("/report", { method: "POST", body: { code: code2, sid: honza.id, score: { right: 7, total: 10 }, mistakes: ["She ___ my sister", "He go"], secs: 95 } }); assert.equal(r.status, 200); assert.equal(r.data.name, "Honza K.");
   r = await call("/report", { method: "POST", body: { code: code2, sid: eva.id, score: { right: 5, total: 10 }, mistakes: ["She ___ my sister"], secs: 120, did: "abcdefgh12345678" } }); assert.equal(r.status, 200); ok("a picked student reports with no e-mail");
   r = await call("/report", { method: "POST", body: { code: code2, sid: "zzzzzzzzzz", score: { right: 5, total: 10 } } }); assert.equal(r.status, 400); ok("an unknown student id is refused");
+  { /* result e-mails can be switched off: the result stays on the dashboard */
+    const sx = (await call("/shares", { method: "POST", token: tok, body: { kind: "exercise", title: "Mail switch", url: "https://lessonfollowup.com/practice/play.html?e=x", group: gid } })).data.share.code;
+    const cnt = () => outbox().filter((m) => m.to_addr === "jana@example.com").length;
+    r = await call("/me", { method: "POST", token: tok, body: { emailResults: false } }); assert.equal(r.data.teacher.emailResults, false);
+    const before = cnt();
+    r = await call("/send", { method: "POST", body: { code: sx, sid: eva.id, message: "Eva finished", mistakes: ["She ___ my sister"], score: { right: 9, total: 10 } } }); assert.equal(r.status, 200);
+    assert.equal(cnt(), before); ok("with result e-mails switched off, a result is saved but not e-mailed");
+    r = await call("/send", { method: "POST", body: { code: sx, message: "Someone with no name", score: { right: 1, total: 2 } } }); assert.equal(r.status, 200);
+    assert.equal(cnt(), before + 1); ok("a result that cannot be saved to the dashboard is still e-mailed");
+    r = await call("/me", { method: "POST", token: tok, body: { emailResults: true } }); assert.equal(r.data.teacher.emailResults, true);
+    r = await call("/send", { method: "POST", body: { code: sx, sid: eva.id, message: "Eva again", mistakes: ["She ___ my sister"], score: { right: 10, total: 10 } } });
+    assert.equal(cnt(), before + 2); ok("switched back on, results are e-mailed again");
+    r = await call("/students/" + eva.id + "/results", { token: tok }); assert.ok(Array.isArray(r.data.given) && r.data.given.some((g) => g.code === sx)); ok("a student's history lists the homework given to their group, done or not");
+  }
   r = await call("/board?code=" + code2, { token: tok }); assert.equal(r.data.total, 3); assert.equal(r.data.done, 2); assert.equal(r.data.rows.filter((x) => !x.done)[0].name, "Petr S."); assert.deepEqual(r.data.missed[0], { q: "She ___ my sister", n: 2 }); ok("morning view: 2 of 3 did it, Petr did not, most missed question counted");
   r = await call("/send", { method: "POST", body: { code: code2, name: "honza k.", message: "Mistakes: x", score: { right: 9, total: 10 }, mistakes: [] } }); assert.equal(r.status, 200);
   r = await call("/send", { method: "POST", body: { code: code2, name: "Lucie V.", message: "x", score: { right: 3, total: 10 }, mistakes: ["a"] } }); assert.equal(r.status, 200);
@@ -168,7 +182,7 @@ try {
   r = await call("/admin/stats", { token: tok }); assert.equal(r.status, 403); ok("teacher counts are hidden from normal teachers");
   r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } });
   assert.equal(r.data.admin, true);
-  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 9); assert.equal(jana.shares, 3); assert.equal(jana.opens, 35);
+  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 12); assert.equal(jana.shares, 4); assert.equal(jana.opens, 35);
   assert.equal(r.data.tracked, true); assert.equal(jana.students_opened, 31); assert.ok(jana.students_sent >= 1, "automatic result counts as sent"); assert.equal(jana.own_opens, 0); ok("owner Analytics: 30 different students opened Jana's link, exact");
   ok("owner sees per-teacher counts");
 

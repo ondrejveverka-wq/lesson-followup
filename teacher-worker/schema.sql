@@ -98,3 +98,6 @@ CREATE TABLE IF NOT EXISTS ganswers (
   code TEXT NOT NULL, pid TEXT NOT NULL, q INTEGER NOT NULL, choice INTEGER NOT NULL, ok INTEGER NOT NULL, pts INTEGER NOT NULL, ms INTEGER NOT NULL,
   PRIMARY KEY (code, pid, q)
 );
+
+-- Result e-mails can be switched off (22 Dec 2026)
+ALTER TABLE teachers ADD COLUMN results_email INTEGER NOT NULL DEFAULT 1;
