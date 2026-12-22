@@ -255,6 +255,8 @@ html:not(#z):not(#z).ecb-night body .hprow a.hp{background:#16264A;color:#F2E6CA
 html:not(#z):not(#z) body .hprow a.hp::before{width:1.5em!important;height:1.5em!important;margin:-.2em .5em -.2em 0!important}
 html:not(#z):not(#z) body .hprow a.hp .hp-n{min-width:24px;line-height:24px;font-size:14px;margin-left:8px}
 @media (max-width:560px){html:not(#z):not(#z) body .hprow a.hp{flex:1 1 100%;justify-content:center}}
+
+html:not(#z):not(#z) body .newpills.one{grid-template-columns:1fr;margin:12px 0 6px}
 html:not(#z):not(#z) body a.np .np-t i{color:#fff!important}
 
 /* fancy New banners: gradient + warm glow like the Quiz Live card, shine on hover (22 Dec 2026) */
@@ -270,3 +272,16 @@ html:not(#z):not(#z) body a.np .np-go{width:34px;height:34px;display:grid;place-
 html:not(#z):not(#z) body a.np:hover .np-go{transform:translateX(4px);background:rgba(245,200,66,.32)}
 @keyframes npglow{0%,100%{box-shadow:0 0 0 3px rgba(245,200,66,.2),0 0 10px rgba(245,200,66,.4)}50%{box-shadow:0 0 0 5px rgba(245,200,66,.22),0 0 20px rgba(245,200,66,.7)}}
 @media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body a.np .np-new{animation:none}html:not(#z):not(#z) body a.np::before{display:none}}
+/* Quiz Live banner: navy with a warm glow, a steaming cup and a slow shine (22 Dec 2026) */
+html:not(#z):not(#z) body a.np-navy{--npe:#060D1C;position:relative;overflow:hidden;min-height:72px;background:radial-gradient(360px 130px at 6% 0,rgba(245,200,66,.34),transparent 70%),radial-gradient(420px 140px at 96% 120%,rgba(76,120,220,.45),transparent 70%),linear-gradient(100deg,#0E1A33 0%,#1B2F63 52%,#0E1A33 100%);box-shadow:0 4px 0 var(--npe),0 14px 30px -14px rgba(27,47,99,.8)}
+html:not(#z):not(#z) body a.np-navy::after{content:"";position:absolute;top:0;bottom:0;left:-30%;width:22%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent);transform:skewX(-20deg);animation:npshine 6s ease-in-out 1.5s infinite;pointer-events:none}
+@keyframes npshine{0%{left:-30%}35%,100%{left:130%}}
+html:not(#z):not(#z) body a.np-navy .np-cup{flex:none;width:52px;height:52px;margin:0 -4px 0 -8px}
+html:not(#z):not(#z) body a.np-navy .np-steam path{opacity:0;animation:npsteam 3s ease-in-out infinite}
+html:not(#z):not(#z) body a.np-navy .np-steam path:nth-child(2){animation-delay:.9s}
+html:not(#z):not(#z) body a.np-navy .np-steam path:nth-child(3){animation-delay:1.8s}
+@keyframes npsteam{0%{opacity:0;transform:translateY(8px)}35%{opacity:.95}100%{opacity:0;transform:translateY(-8px)}}
+html:not(#z):not(#z) body a.np-navy .np-t{font-size:19px}
+html:not(#z):not(#z) body a.np-navy .np-new{box-shadow:0 0 0 3px rgba(245,200,66,.25),0 0 18px rgba(245,200,66,.55)}
+@media (max-width:560px){html:not(#z):not(#z) body a.np-navy .np-cup{width:42px;height:42px}html:not(#z):not(#z) body a.np-navy .np-t{font-size:17px}}
+@media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body a.np-navy::after{animation:none;display:none}html:not(#z):not(#z) body a.np-navy .np-steam path{animation:none;opacity:.7}}
