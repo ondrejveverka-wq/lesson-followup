@@ -48,7 +48,7 @@
     var ul = h('ul', 'lv-list');
     var opts = h('div', 'lv-row'); opts.style.marginTop = '14px';
     var nSel = h('select', 'lv-in'); [['6', '6 questions'], ['10', '10 questions'], ['15', '15 questions']].forEach(function (o) { var op = h('option', '', o[1]); op.value = o[0]; nSel.append(op); }); nSel.value = '10';
-    var sSel = h('select', 'lv-in'); [['5', '5 seconds each'], ['10', '10 seconds each'], ['15', '15 seconds each'], ['20', '20 seconds each'], ['30', '30 seconds each']].forEach(function (o) { var op = h('option', '', o[1]); op.value = o[0]; sSel.append(op); }); sSel.value = '5';
+    var sSel = h('select', 'lv-in'); [['10', '10 seconds each'], ['15', '15 seconds each'], ['20', '20 seconds each'], ['30', '30 seconds each']].forEach(function (o) { var op = h('option', '', o[1]); op.value = o[0]; sSel.append(op); }); sSel.value = '10';
     var mSel = h('select', 'lv-in'); [['live', 'Everyone together (I show each question)'], ['race', 'Race: each student at their own pace']].forEach(function (o) { var op = h('option', '', o[1]); op.value = o[0]; mSel.append(op); }); mSel.setAttribute('aria-label', 'Game type');
     var go = h('button', 'lv-btn', 'Open the game'); go.disabled = true;
     var err = h('p', 'lv-err'); err.hidden = true;
