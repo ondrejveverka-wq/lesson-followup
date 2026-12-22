@@ -198,9 +198,20 @@
       S.set('lf-mistakes', JSON.stringify(m.slice(0, 30)));
     }
   };
-  var CUP = function (on, today) {
-    var c = on ? '#F5C842' : '#C9A45C';
-    return '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 12h24v12a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8z" fill="' + (on ? '#6B4A31' : 'none') + '" stroke="' + c + '" stroke-width="2.5"' + (on ? '' : ' stroke-dasharray="4 3"') + '/><path d="M30 15h3a4 4 0 0 1 0 8h-3" fill="none" stroke="' + c + '" stroke-width="2.5"/>' + (on ? '<path d="M13 5q-2 3 0 5M19 4q-2 3 0 6" stroke="#C9A45C" stroke-width="1.5" fill="none"/>' : '') + '</svg>';
+  /* hand-drawn coffee cup for the streak (own drawing): yellow two-tone cup on a saucer, rising steam, coffee that sloshes a little */
+  var CUPBODY = 'M6.6 14.2C6.5 13.2 7.4 12.6 8.4 12.6L29.6 12.6C30.6 12.6 31.5 13.2 31.4 14.2C31.6 21 30.8 26.6 27.6 29.8C25.4 32 21.6 32.6 19 32.6C15.6 32.6 11.8 31.6 10 28.2C7.8 24.2 6.8 19.4 6.6 14.2Z';
+  var CUP = function (on, today, k) {
+    var d = ' style="--d:-' + ((k || 0) * 0.7).toFixed(1) + 's"', id = 'cpc' + (k || 0);
+    var handle = '<path class="cp-hd" d="M31 15.4C36.4 14.2 37.6 22.2 30.4 24.6"/>';
+    var saucer = '<path class="cp-sc" d="M4.4 34.6C10 37.6 28 37.6 33.6 34.6"/>';
+    if (!on) return '<svg viewBox="0 0 42 42" aria-hidden="true" class="cp-off"><path class="cp-line" d="' + CUPBODY + '"/>' + handle.replace('cp-hd', 'cp-line') + saucer.replace('cp-sc', 'cp-line') + '</svg>';
+    return '<svg viewBox="0 0 42 42" aria-hidden="true"' + d + '><defs><clipPath id="' + id + '"><path d="' + CUPBODY + '"/></clipPath></defs>' +
+      '<path class="cp-steam s1" d="M13 9.4C10.6 7.4 15 5.6 12.6 2.6"/><path class="cp-steam s2" d="M19.4 9.4C17 7.4 21.4 5.6 19 2.6"/><path class="cp-steam s3" d="M25.8 9.4C23.4 7.4 27.8 5.6 25.4 2.6"/>' +
+      handle + saucer +
+      '<path class="cp-fill" d="' + CUPBODY + '"/>' +
+      '<g clip-path="url(#' + id + ')"><path class="cp-shade" d="M4 24C12 28 26 28 34 23L34 36L4 36Z"/><path class="cp-hl" d="M9.6 17C9.8 20.4 10.4 23.2 11.6 25.4"/></g>' +
+      '<ellipse class="cp-coffee" cx="19" cy="13.2" rx="11.4" ry="2.9"/><ellipse class="cp-crema" cx="19" cy="13.4" rx="6.6" ry="1.4"/>' +
+      '<path class="cp-out" d="' + CUPBODY + '"/></svg>';
   };
   function progressBox() {
     var ex = window.EXERCISES || {}, s = streakNow();
@@ -215,7 +226,7 @@
     var row = mk('div', 'pg-cups'), names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
     for (var i = 6; i >= 0; i--) {
       var t = Date.now() - i * 864e5, k = dkey(t), on = done.indexOf(k) > -1;
-      var cup = mk('span', 'pg-cup' + (on ? ' on' : '') + (i === 0 ? ' today' : '')); cup.innerHTML = CUP(on, i === 0);
+      var cup = mk('span', 'pg-cup' + (on ? ' on' : '') + (i === 0 ? ' today' : '')); cup.innerHTML = CUP(on, i === 0, i);
       cup.append(mk('small', '', i === 0 ? 'Today' : names[new Date(t).getDay()]));
       cup.setAttribute('aria-label', names[new Date(t).getDay()] + (on ? ': practised' : ': not yet'));
       row.append(cup);
