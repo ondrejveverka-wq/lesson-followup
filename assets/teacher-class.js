@@ -276,7 +276,7 @@
     h += '<label class="plab" style="width:135px">Show<select id="p-f" class="tsel"><option value="all">Everyone</option><option value="waiting"' + (pv.filt === 'waiting' ? ' selected' : '') + '>Homework not done</option><option value="done"' + (pv.filt === 'done' ? ' selected' : '') + '>Homework done</option><option value="none"' + (pv.filt === 'none' ? ' selected' : '') + '>Nothing given this week</option></select></label>';
     h += '<label class="plab" style="width:175px">Sort by<select id="p-s" class="tsel">' + [['name', 'Name A–Z'], ['waiting', 'Most homework waiting'], ['done', 'Most exercises done'], ['group', 'Group'], ['last', 'Last active']].map(function (o) { return '<option value="' + o[0] + '"' + (pv.sort === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>';
     h += '<span class="fine" style="white-space:nowrap">' + rows.length + ' students</span>';
-    h += '<button class="tbtn gh" id="p-csv" type="button">Export to Excel</button><button class="tbtn go" id="p-add" type="button">+ Add student</button></div>';
+    h += (pv.group && pv.group !== 'none' ? '<button class="tbtn go" id="p-giveg" type="button">Give homework to ' + esc(pgName(pv.group)) + '</button>' : '') + '<button class="tbtn gh" id="p-csv" type="button">Export to Excel</button><button class="tbtn go" id="p-add" type="button">+ Add student</button></div>';
     if (pv.adding) h += privAddForm();
     if (!d.cols.length) h += '<p class="fine" style="margin-top:10px">No homework yet. Open an exercise, press <b>Share as homework</b> and choose a student or a group.</p>';
     h += '<div class="pcard"><table class="ptab"><thead><tr><th>Name</th><th class="hide-s">Group</th><th class="hide-s">Note <small style="display:inline;font-weight:400">(click to edit)</small></th><th>Homework for this week</th><th class="hide-s">Done exercises</th></tr></thead><tbody>';
@@ -310,7 +310,7 @@
     var r = pv.d.students.filter(function (x) { return x.id === pv.modal; })[0];
     if (!r) { pv.modal = ''; return ''; }
     var h = '<div class="pmodal" id="pm-bg" role="dialog" aria-modal="true" aria-label="' + esc(r.name) + '"><div class="pbox">';
-    h += '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">' + esc(r.name) + '</h2><div class="fine">' + esc([r.nick, pgName(r.group_id)].filter(Boolean).join(' · ')) + '</div></div><button class="tbtn gh" id="pm-x" type="button" aria-label="Close">✕</button></div>';
+    h += '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">' + esc(r.name) + '</h2><div class="fine">' + esc([r.nick, pgName(r.group_id)].filter(Boolean).join(' · ')) + '</div></div><button class="tbtn gh" id="pm-x" type="button" aria-label="Close">✕</button></div><div class="row" style="margin:10px 0 0"><button class="tbtn go" id="pm-give" type="button">Give homework</button></div>';
     h += '<h3 class="plab" style="margin:14px 0 4px">History: homework and mistakes</h3><div id="pm-hist" class="fine">Loading…</div>';
     h += '<h3 class="plab" style="margin:14px 0 4px">Edit</h3><div class="row" style="gap:8px;flex-wrap:wrap"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname"><input class="tin e-g" type="text" list="p-gl" value="' + esc(pgName(r.group_id)) + '" placeholder="Group" maxlength="60" aria-label="Group"></div>' + groupOptions() +
       '<textarea class="tin e-o" rows="3" style="width:100%;box-sizing:border-box;margin-top:8px" placeholder="Note" maxlength="500" aria-label="Note">' + esc(r.note || '') + '</textarea>' +
@@ -336,6 +336,122 @@
       }).join('');
     }).catch(function () { var el = $('pm-hist'); if (el) el.textContent = ''; });
   }
+  /* =====================================================================
+     GIVE HOMEWORK: pick exercises, choose one student or the whole group, and the message opens in Gmail or the mail app (or is copied).
+     The site sends nothing and keeps no e-mail addresses: the teacher adds the recipient in the mail.
+     ===================================================================== */
+  var gv = null, catalog = null;
+  var LANG = {
+    cz: { subject: 'Cvičení na doma', intro: 'posílám pár cvičení na doma:', hi: 'Ahoj,', end: 'Na konci prosím napište své jméno a stiskněte Send, ať vidím, jak to dopadlo.', bye: 'Díky!', pl: 'Cvičení na doma' },
+    en: { subject: 'Homework', intro: 'here is some homework for you:', hi: 'Hi,', end: 'At the end, please type your name and press Send so I can see how it went.', bye: 'Thanks,', pl: 'Homework' }
+  };
+  function loadCatalog() {
+    if (catalog) return Promise.resolve(catalog);
+    return fetch('practice/catalog.json').then(function (r) { if (!r.ok) throw new Error('The exercise list did not load.'); return r.json(); }).then(function (j) { catalog = j; return j; });
+  }
+  function giveOpen(o) {
+    var d = pv.d, st = o.student ? d.students.filter(function (x) { return x.id === o.student; })[0] : null;
+    var gid = st ? st.group_id : o.group, gname = gid ? pgName(gid) : '';
+    var nm = ''; try { nm = ((T.session() || {}).teacher || {}).name || ''; } catch (e) {}
+    var lang = 'cz'; try { lang = localStorage.getItem('lf-hwlang') || 'cz'; } catch (e) {}
+    gv = { st: st, gid: gid, gname: gname, target: st ? 'student' : 'group', picks: [], q: '', lvl: '', typ: '', lang: lang, teacher: nm.split(' ')[0] || '', msgEdited: false, msg: '', busy: false, status: '' };
+    pv.modal = ''; privDraw();
+    document.addEventListener('keydown', giveKey); giveDraw(); loadCatalog().then(giveDraw).catch(function (e) { gv.status = e.message; giveDraw(); });
+  }
+  function giveBody() {
+    var L = LANG[gv.lang], lines = [L.hi, '', L.intro, '[link]'];
+    gv.picks.forEach(function (x) { lines.push('- ' + x.t + (x.l ? ' (' + x.l + ')' : '')); });
+    lines.push(L.end, '', L.bye, gv.teacher);
+    return lines.join('\n').replace(/\n+$/, '');
+  }
+  function giveDraw() {
+    if (!gv) return;
+    var ov = $('gv-bg'); if (!ov) { ov = document.createElement('div'); ov.id = 'gv-bg'; ov.className = 'pmodal'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); (document.querySelector('.tch') || document.body).append(ov); }
+    var keepQ = document.activeElement && document.activeElement.id === 'gv-q' ? document.activeElement.selectionStart : -1;
+    if (!gv.msgEdited) gv.msg = giveBody();
+    var h = '<div class="pbox" style="width:min(680px,100%)"><div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">Give homework</h2><div class="fine">1 to 3 exercises. You send the message yourself, so the site never sees an e-mail address.</div></div><button class="tbtn gh" id="gv-x" type="button" aria-label="Close">✕</button></div>';
+    h += '<h3 class="plab" style="margin:14px 0 4px">For</h3><div class="row" style="gap:14px">';
+    if (gv.st) h += '<label><input type="radio" name="gv-t" value="student"' + (gv.target === 'student' ? ' checked' : '') + '> Only ' + esc(gv.st.name) + '</label>';
+    if (gv.gid) h += '<label><input type="radio" name="gv-t" value="group"' + (gv.target === 'group' ? ' checked' : '') + '> Whole group: ' + esc(gv.gname) + '</label>';
+    h += '</div>';
+    h += '<h3 class="plab" style="margin:14px 0 4px">Exercises (' + gv.picks.length + ' of 3)</h3>';
+    if (gv.picks.length) h += '<div class="row" style="gap:6px;flex-wrap:wrap;margin-bottom:6px">' + gv.picks.map(function (x, i) { return '<button class="tbtn gh gv-rm" data-i="' + i + '" type="button" title="Remove">' + esc(x.t) + ' ✕</button>'; }).join('') + '</div>';
+    if (!catalog) h += '<p class="fine">' + esc(gv.status || 'Loading the exercises…') + '</p>';
+    else {
+      var types = {}; catalog.forEach(function (x) { types[x.y] = 1; });
+      h += '<div class="row" style="gap:8px;flex-wrap:wrap"><input id="gv-q" class="tin" type="search" style="flex:1;min-width:160px" placeholder="Search exercises" maxlength="60" value="' + esc(gv.q) + '" aria-label="Search exercises">' +
+        '<select id="gv-l" class="tsel" aria-label="Level"><option value="">All levels</option>' + ['A1', 'A2', 'B1', 'B2', 'C1'].map(function (l) { return '<option' + (gv.lvl === l ? ' selected' : '') + '>' + l + '</option>'; }).join('') + '</select>' +
+        '<select id="gv-y" class="tsel" aria-label="Type"><option value="">All types</option>' + Object.keys(types).sort().map(function (y) { return '<option' + (gv.typ === y ? ' selected' : '') + '>' + esc(y) + '</option>'; }).join('') + '</select></div>';
+      var q = plain(gv.q.trim()), hits = catalog.filter(function (x) { return (!gv.lvl || x.l === gv.lvl) && (!gv.typ || x.y === gv.typ) && (!q || plain(x.t + ' ' + x.p + ' ' + x.d).indexOf(q) >= 0); });
+      h += '<div style="max-height:240px;overflow:auto;margin-top:8px;border:1.5px solid #E6DDC3;border-radius:10px">';
+      hits.slice(0, 40).forEach(function (x) {
+        var on = gv.picks.some(function (p) { return p.i === x.i; });
+        h += '<div class="row" style="gap:8px;padding:8px 10px;border-top:1px solid #E6DDC3;align-items:flex-start"><div style="flex:1;min-width:0"><b>' + esc(x.t) + '</b> <span class="fine"> ' + esc(x.l) + ' · ' + esc(x.y) + '</span><div class="fine">' + esc(x.d) + '</div></div>' +
+          '<a href="practice/play.html?e=' + encodeURIComponent(x.i) + '" target="_blank" rel="noopener" class="fine">Preview ↗</a><button class="tbtn ' + (on ? 'gh' : 'go') + ' gv-add" data-i="' + esc(x.i) + '" type="button"' + (!on && gv.picks.length >= 3 ? ' disabled' : '') + '>' + (on ? 'Added' : 'Add') + '</button></div>';
+      });
+      if (!hits.length) h += '<p class="fine" style="padding:8px 10px;margin:0">Nothing matches.</p>';
+      else if (hits.length > 40) h += '<p class="fine" style="padding:8px 10px;margin:0">Showing 40 of ' + hits.length + '. Search to narrow it.</p>';
+      h += '</div>';
+    }
+    h += '<h3 class="plab" style="margin:14px 0 4px">Message <select id="gv-lang" class="tsel" style="padding:3px 8px" aria-label="Language"><option value="cz"' + (gv.lang === 'cz' ? ' selected' : '') + '>Čeština</option><option value="en"' + (gv.lang === 'en' ? ' selected' : '') + '>English</option></select></h3>';
+    h += '<textarea id="gv-msg" class="tin" rows="8" style="width:100%;box-sizing:border-box" aria-label="Message">' + esc(gv.msg) + '</textarea><div class="fine">The [link] is made when you press one of the buttons below.</div>';
+    var pref = ''; try { pref = localStorage.getItem('lf-mailpref') || ''; } catch (e) {}
+    var dis = !gv.picks.length || gv.busy ? ' disabled' : '';
+    h += '<div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap"><button class="tbtn ' + (pref === 'gmail' || !pref ? 'go' : 'gh') + '" id="gv-gmail" type="button"' + dis + '>Open in Gmail</button><button class="tbtn ' + (pref === 'app' ? 'go' : 'gh') + '" id="gv-app" type="button"' + dis + '>Open in mail app</button><button class="tbtn ' + (pref === 'copy' ? 'go' : 'gh') + '" id="gv-copy" type="button"' + dis + '>Copy message</button></div>';
+    h += '<p class="fine" id="gv-st" style="min-height:1.4em">' + esc(gv.status) + '</p></div>';
+    ov.innerHTML = h;
+    var $g = function (id) { return $(id); };
+    ov.onclick = function (e) { if (e.target === ov) giveClose(); };
+    $g('gv-x').onclick = giveClose;
+    ov.querySelectorAll('input[name=gv-t]').forEach(function (r) { r.onchange = function () { gv.target = r.value; }; });
+    ov.querySelectorAll('.gv-rm').forEach(function (b) { b.onclick = function () { gv.picks.splice(+b.dataset.i, 1); gv.msgEdited = false; giveDraw(); }; });
+    ov.querySelectorAll('.gv-add').forEach(function (b) { b.onclick = function () {
+      var x = catalog.filter(function (c) { return c.i === b.dataset.i; })[0]; if (!x) return;
+      var at = gv.picks.findIndex(function (p) { return p.i === x.i; });
+      if (at >= 0) gv.picks.splice(at, 1); else if (gv.picks.length < 3) gv.picks.push(x);
+      gv.msgEdited = false; giveDraw();
+    }; });
+    var q2 = $g('gv-q'); if (q2) { q2.oninput = function () { gv.q = q2.value; giveDraw(); }; if (keepQ >= 0) { q2.focus(); q2.setSelectionRange(keepQ, keepQ); } }
+    var l2 = $g('gv-l'); if (l2) l2.onchange = function () { gv.lvl = l2.value; giveDraw(); };
+    var y2 = $g('gv-y'); if (y2) y2.onchange = function () { gv.typ = y2.value; giveDraw(); };
+    $g('gv-lang').onchange = function () { gv.lang = this.value; try { localStorage.setItem('lf-hwlang', gv.lang); } catch (e) {} gv.msgEdited = false; giveDraw(); };
+    $g('gv-msg').oninput = function () { gv.msg = this.value; gv.msgEdited = true; };
+    $g('gv-gmail').onclick = function () { giveSend('gmail'); };
+    $g('gv-app').onclick = function () { giveSend('app'); };
+    $g('gv-copy').onclick = function () { giveSend('copy'); };
+  }
+  function giveKey(e) { if (e.key === 'Escape') giveClose(); }
+  function giveClose() { gv = null; document.removeEventListener('keydown', giveKey); var ov = $('gv-bg'); if (ov) ov.remove(); }
+  function giveSend(how) {
+    if (!gv || !gv.picks.length || gv.busy) return;
+    var L = LANG[gv.lang], base = location.href.replace(/[#?].*$/, '').replace(/[^/]*$/, ''), ids = gv.picks.map(function (x) { return x.i; });
+    var o = gv.picks.length === 1
+      ? { kind: 'exercise', title: gv.picks[0].t, url: base + 'practice/play.html?e=' + encodeURIComponent(ids[0]) }
+      : { kind: 'playlist', title: 'Playlist: ' + L.pl, url: base + 'practice/playlist.html?p=' + ids.map(encodeURIComponent).join(',') + '&t=' + encodeURIComponent(L.pl) };
+    o.label = '';
+    if (gv.target === 'student' && gv.st) o.student = gv.st.id; else if (gv.gid) o.group = gv.gid; else { gv.status = 'Choose who it is for.'; giveDraw(); return; }
+    var win = null; if (how === 'gmail') { try { win = window.open('', '_blank'); } catch (e) {} } /* opened now, filled after the link exists, so the browser does not block it */
+    gv.busy = true; gv.status = 'Making the link…'; var msg = gv.msg;
+    try { localStorage.setItem('lf-mailpref', how); } catch (e) {}
+    T.createShare(o).then(function (j) {
+      var u = new URL(o.url); u.searchParams.set('h', j.share.code);
+      var text = msg.indexOf('[link]') >= 0 ? msg.replace('[link]', u.href) : msg + '\n' + u.href, subj = L.subject;
+      gv.busy = false; privOpen();
+      var done = function (t) { gv.status = t; giveDraw(); };
+      if (how === 'copy') {
+        if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done('Copied. Paste it into your mail or chat. The link is saved, so results will show up here.'); }, function () { done('Could not copy. Select the message and copy it yourself.'); });
+        else done('Could not copy. Select the message and copy it yourself.');
+        return;
+      }
+      var url = how === 'gmail'
+        ? 'https://mail.google.com/mail/?view=cm&fs=1&su=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(text)
+        : 'mailto:?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(text);
+      if (url.length > 7000) { if (win) win.close(); done('This message is too long for a mail link. Use Copy message.'); return; }
+      if (how === 'gmail') { if (win) win.location.href = url; else window.open(url, '_blank'); } else location.href = url;
+      done('Opened. Type the name in the To box and send it. The link is saved, so results will show up here.');
+    }).catch(function (e) { gv.busy = false; if (win) win.close(); gv.status = e.message || 'Something went wrong.'; giveDraw(); });
+  }
+
   function closeModal() { pv.modal = ''; privDraw(); }
 
   function privWire() {
@@ -368,6 +484,7 @@
     if (pv.modal) {
       var bg = $('pm-bg'); if (bg) { bg.onclick = function (e) { if (e.target === bg) closeModal(); }; bg.onkeydown = function (e) { if (e.key === 'Escape') closeModal(); }; }
       on('pm-x', closeModal);
+      on('pm-give', function () { giveOpen({ student: pv.modal }); });
       on('pm-save', function () {
         var box = $('pm-bg');
         api('/students/' + pv.modal, { method: 'POST', body: { name: box.querySelector('.e-n').value, nick: box.querySelector('.e-k').value, groupName: box.querySelector('.e-g').value, note: box.querySelector('.e-o').value } }).then(function () { pv.modal = ''; return privOpen(); }).catch(function (e) { alert(e.message); });
@@ -381,6 +498,7 @@
         api('/students/' + other + '/merge', { method: 'POST', body: { into: pv.modal } }).then(function () { pv.modal = ''; return privOpen(); }).catch(function (e) { alert(e.message); });
       });
     }
+    on('p-giveg', function () { giveOpen({ group: pv.group }); });
     on('p-csv', function () {
       var qv = function (x) { return '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"'; };
       var lines = [['Name', 'Nickname', 'Group', 'Note', 'Homework this week', 'Exercises done', 'Last active'].map(qv).join(',')];
