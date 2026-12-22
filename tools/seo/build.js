@@ -58,7 +58,7 @@ function itemsOf(e) {
   return out.slice(0, 14);
 }
 const lvl = (e) => (LEVELS.includes(e.level) ? e.level : e.level || '');
-function exTitle(e) { return `${e.title} · ${lvl(e)} English ${TYPES[e.type].toLowerCase()} exercise`; }
+function exTitle(e) { return `${e.title} · ${lvl(e)} English ${TYPES[e.type].toLowerCase()} exercise · Lesson Follow Up`; }
 function exDesc(e) {
   const d = plain(e.description).replace(/[.…!?]*$/, '');
   return cut(`${d}. Free interactive ${lvl(e)} English exercise (${TYPES[e.type].toLowerCase()})${e.pack ? ', topic: ' + plain(e.pack) : ''}. No login, works on a phone.`, 200);
@@ -125,7 +125,7 @@ if (!/<main id="lesson" class="wrapl">[\s\S]*?<\/main>/.test(lessonTpl) || !/<sc
 const keepL = new Set();
 for (const x of DIG) {
   const L = LES[x.slug] || {}, url = `${SITE}/digital/l/${x.slug}.html`;
-  const title = `${plain(x.title)}: ${plain(x.sub)} · ${plain(x.level)} digital English lesson`;
+  const title = `${plain(x.title)}: ${plain(x.sub)} · ${plain(x.level)} digital English lesson · Lesson Follow Up`;
   const desc = cut(`${plain(x.summary)} Free interactive English lesson for adults (${plain(x.level)}, ${plain(x.minutes)}${/\d$/.test(x.minutes) ? ' min' : ''}).`, 220);
   const image = SITE + '/digital/' + String(x.cover).replace(/^\.?\//, '');
   const parts = (L.parts || []).map((p) => ({ label: plain(p.label), blocks: (p.blocks || []).map((b) => plain(b.title || '')).filter(Boolean).slice(0, 12) }));
@@ -184,11 +184,40 @@ const allPage = playTpl
 <p class="jump">${groups.map(([L]) => `<a href="#${L.toLowerCase().replace(/\s+/g, '-')}">${esc(L)}</a>`).join('')}</p>
 ${listHtml}</main>`)
   .replace(/<script src="(exercises|vocab|app|story)[^"]*"><\/script>\n?/g, '').replace(/<script src="\.\.\/assets\/qr[^"]*"><\/script>/g, '').replace('<script>startPlayer()</script>\n', '');
-W('practice/all.html', allPage);
+
+/* ---------- 3b. hub pages: one page per level, per exercise type and per topic, for searches like "A2 gap fill exercises" ---------- */
+const slugify = (t) => plain(t).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const HUBS = [];
+LEVELS.forEach((L) => { const ks = slugs.filter((k) => EX[k].level === L); if (ks.length >= 3) HUBS.push({ file: `level-${L.toLowerCase()}.html`, h1: `Free ${L} English exercises (${LEVEL_NAME[L]})`, name: `${L} English exercises`, keys: ks,
+  title: `${ks.length} free ${L} English exercises (${LEVEL_NAME[L]}) · Lesson Follow Up`, desc: `${ks.length} free interactive ${L} (${LEVEL_NAME[L]}) English exercises for adults: grammar, vocabulary, listening and speaking. No login, works on a phone.` }); });
+Object.keys(TYPES).forEach((t) => { const ks = slugs.filter((k) => EX[k].type === t); if (ks.length >= 5) HUBS.push({ file: `type-${slugify(TYPES[t])}.html`, h1: `Free English exercises: ${TYPES[t].toLowerCase()}`, name: `${TYPES[t]} exercises`, keys: ks,
+  title: `${ks.length} free English ${TYPES[t].toLowerCase()} exercises, A1 to C1 · Lesson Follow Up`, desc: `${ks.length} free interactive English ${TYPES[t].toLowerCase()} exercises for adult learners, A1 to C1. No login, works on a phone.` }); });
+{ const packs = {}; slugs.forEach((k) => { const p = EX[k].pack && plain(EX[k].pack); if (p) (packs[p] = packs[p] || []).push(k); });
+  Object.keys(packs).forEach((p) => { const ks = packs[p]; if (ks.length >= 4 && slugify(p)) HUBS.push({ file: `topic-${slugify(p)}.html`, h1: `Free English exercises: ${p}`, name: `${p} exercises`, keys: ks,
+    title: `${p}: ${ks.length} free English exercises · Lesson Follow Up`, desc: `${ks.length} free interactive English exercises on ${p}, for adult learners. No login, works on a phone.` }); }); }
+const browse = `<p class="jump">Browse by: ${LEVELS.filter((L) => HUBS.some((h) => h.file === 'level-' + L.toLowerCase() + '.html')).map((L) => `<a href="level-${L.toLowerCase()}.html">${L} exercises</a>`).join('')}${HUBS.filter((h) => /^type-/.test(h.file)).map((h) => `<a href="${h.file}">${esc(h.name)}</a>`).join('')}</p>`;
+W('practice/all.html', allPage.replace('<p class="jump">', browse + '\n<p class="jump">'));
+const keepH = new Set();
+for (const H of HUBS) {
+  const url = `${SITE}/practice/${H.file}`;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'CollectionPage', name: H.h1, description: H.desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
+      mainEntity: { '@type': 'ItemList', numberOfItems: H.keys.length, itemListElement: H.keys.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/e/${k}.html`, name: plain(EX[k].title) })) } },
+    crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', allUrl], [H.name, url]]) ] };
+  const sorted = [...H.keys].sort((a, b) => (LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level)) || plain(EX[a].title).localeCompare(plain(EX[b].title)));
+  const page = allPage
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: H.title, desc: H.desc, url, image: SITE + '/assets/og-practice.png', ld }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="all.html">All exercises</a></p><h1>${esc(H.h1)}</h1>
+<p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons.</p>
+<ul>${sorted.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(EX[k].level)} · ${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>
+<p>More: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')} · <a href="all.html">everything</a></p></main>`);
+  W(`practice/${H.file}`, page); keepH.add(H.file);
+}
+for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|topic)-.*\.html$/.test(f) && !keepH.has(f)) fs.unlinkSync(path.join(ROOT, 'practice', f));
 
 /* ---------- 4. sitemap.xml ---------- */
 const fixed = ['practice/index.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
-const urls = [...fixed, ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
+const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
 /* ---------- 5. llms.txt: a plain map of the site for AI assistants (llmstxt.org) ---------- */
@@ -206,6 +235,9 @@ Good to know:
 - [Practice: all exercises and digital lessons](${SITE}/practice/index.html): search by topic, level or type.
 - [All ${slugs.length} exercises as one list](${SITE}/practice/all.html): by level and topic.
 - [Digital lessons](${SITE}/digital/index.html): ${DIG.length} whole interactive lessons for a projector, a shared screen or a tablet.
+
+## Exercises by level, type and topic
+${HUBS.map((h) => `- [${h.name}](${SITE}/practice/${h.file}): ${h.keys.length} exercises.`).join('\n')}
 
 ## Digital lessons
 ${DIG.map((x) => `- [${plain(x.title)}: ${plain(x.sub)}](${SITE}/digital/l/${x.slug}.html): ${plain(x.level)}. ${plain(x.summary)}`).join('\n')}
