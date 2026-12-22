@@ -229,10 +229,11 @@
     pv.d.cols.forEach(function (c) {
       if (c.created < since) return;
       var x = r.cells[c.code]; if (!x || !x.assigned) return;
-      out.push({ title: c.title, done: !!x.status, status: x.status });
+      out.push({ title: c.title, url: c.url, code: c.code, done: !!x.status, status: x.status });
     });
     return out;
   }
+  function exLink(url, title) { return /^https:\/\/(www\.)?lessonfollowup\.com\//.test(url || '') || /^http:\/\/localhost[:/]/.test(url || '') ? '<a href="' + esc(url) + '" target="_blank" rel="noopener" class="exl" title="Open this exercise">' + esc(title) + ' ↗</a>' : esc(title); }
   function waiting(r) { return weekHw(r).filter(function (h) { return !h.done; }).length; }
 
   function privRows() {
@@ -279,7 +280,7 @@
     if (!rows.length) h += '<tr><td colspan="5" class="fine">No student matches.</td></tr>';
     rows.slice(0, 500).forEach(function (r) {
       var hw = weekHw(r), cell = '';
-      hw.forEach(function (x) { cell += '<div style="display:flex;gap:6px;align-items:baseline"><span aria-hidden="true" style="color:' + (x.done ? '#1d7a3c' : '#B3261E') + '">●</span><span>' + esc(x.title) + ' · <b>' + (x.done ? 'done ' + x.status.right + '/' + x.status.total : 'not yet') + '</b></span></div>'; });
+      hw.forEach(function (x) { cell += '<div style="display:flex;gap:6px;align-items:baseline"><span aria-hidden="true" style="color:' + (x.done ? '#1d7a3c' : '#B3261E') + '">●</span><span>' + exLink(x.url, x.title) + ' · <b>' + (x.done ? 'done ' + x.status.right + '/' + x.status.total : 'not yet') + '</b>' + (x.done ? ' <small style="display:inline">' + ago(x.status.at) + '</small>' : '') + '</span></div>'; });
       if (!hw.length) cell = '<span class="fine">nothing this week</span>';
       h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + '</td>' +
         '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s pnote" data-id="' + r.id + '" style="cursor:text" title="Click to edit the note">' + (r.note ? esc(r.note.slice(0, 80)) : '<span class="fine">+ note</span>') + '</td>' +
@@ -310,9 +311,9 @@
     h += '<h3 class="plab" style="margin:14px 0 4px">Homework for this week</h3>';
     if (!hw.length) h += '<p class="fine" style="margin:0">Nothing given this week.</p>';
     hw.forEach(function (x) {
-      h += '<div class="row" style="justify-content:space-between;padding:6px 0;border-top:1px solid #E6DDC3"><span>' + esc(x.title) + '</span><b style="color:' + (x.done ? '#1d7a3c' : '#B3261E') + '">' + (x.done ? 'done ' + x.status.right + '/' + x.status.total : 'not yet') + '</b></div>';
+      h += '<div class="row" style="justify-content:space-between;padding:6px 0;border-top:1px solid #E6DDC3"><span>' + exLink(x.url, x.title) + '</span><b style="color:' + (x.done ? '#1d7a3c' : '#B3261E') + '">' + (x.done ? 'done ' + x.status.right + '/' + x.status.total + ' · ' + ago(x.status.at) : 'not yet') + '</b></div>';
     });
-    h += '<h3 class="plab" style="margin:14px 0 4px">Done exercises (' + r.done + ')</h3><div id="pm-hist" class="fine">Loading…</div>';
+    h += '<h3 class="plab" style="margin:14px 0 4px">Results and mistakes (' + r.done + ')</h3><div id="pm-hist" class="fine">Loading…</div>';
     h += '<h3 class="plab" style="margin:14px 0 4px">Edit</h3><div class="row" style="gap:8px;flex-wrap:wrap"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname"><input class="tin e-g" type="text" list="p-gl" value="' + esc(pgName(r.group_id)) + '" placeholder="Group" maxlength="60" aria-label="Group"></div>' + groupOptions() +
       '<textarea class="tin e-o" rows="3" style="width:100%;box-sizing:border-box;margin-top:8px" placeholder="Note" maxlength="500" aria-label="Note">' + esc(r.note || '') + '</textarea>' +
       '<div class="row" style="margin-top:8px"><button class="tbtn go" id="pm-save" type="button">Save</button><button class="tbtn gh" id="pm-del" type="button">Delete student</button></div>' +
@@ -323,7 +324,7 @@
     var id = pv.modal; if (!id) return;
     api('/students/' + id + '/results').then(function (j) {
       var el = $('pm-hist'); if (!el || pv.modal !== id) return;
-      el.innerHTML = j.results.length ? j.results.map(function (x) { return '<div style="padding:5px 0;border-top:1px solid #E6DDC3">' + esc(x.title) + ' · ' + x.right_n + '/' + x.total + ' · ' + ago(x.at) + (x.mistakes && x.mistakes.length ? '<small style="display:block">Mistakes: ' + esc(x.mistakes.slice(0, 5).join(' / ')) + '</small>' : '') + '</div>'; }).join('') : 'No results in the last 90 days.';
+      el.innerHTML = j.results.length ? j.results.map(function (x) { return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(x.url, x.title) + '</span><b>' + x.right_n + '/' + x.total + '</b></div><small>' + new Date(x.at * 1000).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + ' · ' + ago(x.at) + (x.secs ? ' · ' + Math.round(x.secs / 60 * 10) / 10 + ' min' : '') + '</small>' + (x.mistakes && x.mistakes.length ? '<div style="margin-top:4px"><b style="color:#B3261E">Mistakes</b><ol style="margin:2px 0 0 18px;padding:0">' + x.mistakes.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ol></div>' : (x.right_n < x.total ? '<small>No mistakes were recorded for this one.</small>' : '')) + '</div>'; }).join('') : 'No results in the last 90 days.';
     }).catch(function () { var el = $('pm-hist'); if (el) el.textContent = ''; });
   }
   function closeModal() { pv.modal = ''; privDraw(); }
@@ -352,7 +353,8 @@
       var v = $('a-list').value; if (!v.trim()) return;
       api('/students', { method: 'POST', body: { names: v, groupName: $('a-g').value } }).then(function () { pv.adding = false; return privOpen(); }).catch(function (e) { $('a-err').textContent = e.message; });
     });
-    app.querySelectorAll('.prow').forEach(function (tr) { tr.onclick = function () { pv.modal = tr.dataset.id; privDraw(); var b = $('pm-x'); if (b) b.focus(); loadHist(); }; });
+    app.querySelectorAll('.exl').forEach(function (a) { a.onclick = function (e) { e.stopPropagation(); }; });
+    app.querySelectorAll('.prow').forEach(function (tr) { tr.onclick = function (e) { if (e.target.closest && e.target.closest('a')) return; pv.modal = tr.dataset.id; privDraw(); var b = $('pm-x'); if (b) b.focus(); loadHist(); }; });
     /* pop-up */
     if (pv.modal) {
       var bg = $('pm-bg'); if (bg) { bg.onclick = function (e) { if (e.target === bg) closeModal(); }; bg.onkeydown = function (e) { if (e.key === 'Escape') closeModal(); }; }

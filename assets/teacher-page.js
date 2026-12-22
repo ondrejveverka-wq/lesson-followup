@@ -56,51 +56,15 @@
       if (j.admin) { $('tab-a').hidden = false; loadStats(); }
       document.dispatchEvent(new CustomEvent('lf-teacher-in', { detail: { mode: j.teacher.mode || null, admin: !!j.admin } }));
     }).catch(function (e) { if (e.status === 401) showOut(); });
-    loadShares();
   }
-
-  function loadShares() {
-    T.api('/shares').then(function (j) {
-      var box = $('shares');
-      if (!j.shares.length) { $('totals').innerHTML = ''; $('sharesnote').hidden = true; box.innerHTML = '<p class="fine">No homework links yet. Open an exercise and press <b>Share as homework</b>.</p>'; return; }
-      var opens = 0, sends = 0;
-      j.shares.forEach(function (s) { opens += s.opens; sends += s.sends; });
-      var scored = j.shares.filter(function (s) { return s.avgScore != null; });
-      var avg = scored.length ? Math.round(scored.reduce(function (a, s) { return a + s.avgScore * s.sends; }, 0) / scored.reduce(function (a, s) { return a + s.sends; }, 0)) : null;
-      $('totals').innerHTML = '<div class="tot"><div><b>' + j.shares.length + '</b><span>links shared</span></div><div><b>' + opens + '</b><span>opened</span></div><div><b>' + sends + '</b><span>results sent to you</span></div><div><b>' + (avg == null ? '–' : avg + '%') + '</b><span>average score</span></div></div>';
-      $('sharesnote').hidden = false;
-      var rows = j.shares.map(function (s) {
-        var link = s.url + (s.url.indexOf('?') < 0 ? '?' : '&') + 'h=' + s.code;
-        var last = Math.max(s.lastSend || 0, s.lastOpen || 0);
-        return '<tr class="' + (s.active ? '' : 'off') + '"><td><a href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' +
-          '<small>' + esc(s.label || (s.kind === 'playlist' ? 'Playlist' : '')) + (s.active ? '' : ' · switched off') + (last ? (s.label ? ' · ' : '') + 'last used ' + day(last) : '') + '</small></td>' +
-          '<td class="hide-s">' + day(s.created) + '</td><td class="num">' + s.opens + '</td><td class="num">' + s.sends + '</td><td class="num">' + (s.avgScore == null ? '–' : s.avgScore + '%') + '</td>' +
-          '<td><button class="mini" data-copy="' + esc(link) + '" type="button">Copy link</button>' +
-          '<button class="mini" data-code="' + s.code + '" data-on="' + (s.active ? 0 : 1) + '" type="button">' + (s.active ? 'Switch off' : 'Switch on') + '</button></td></tr>';
-      }).join('');
-      box.innerHTML = '<table><thead><tr><th>Exercise</th><th class="hide-s">Shared</th><th class="num">Opened</th><th class="num">Results</th><th class="num">Avg score</th><th></th></tr></thead><tbody>' + rows + '</tbody></table>';
-    }).catch(function (e) { $('shares').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; if (e.status === 401) showOut(); });
-  }
-
-  $('shares').addEventListener('click', function (ev) {
-    var b = ev.target.closest('button'); if (!b) return;
-    if (b.dataset.copy) {
-      var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy link'; }, 1500); };
-      if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(done, function () {}); else done();
-    } else if (b.dataset.code) {
-      b.disabled = true;
-      T.api('/shares/' + b.dataset.code, { method: 'POST', body: { active: b.dataset.on === '1' } }).then(loadShares).catch(function (e) { b.disabled = false; b.textContent = e.message; });
-    }
-  });
 
   var newsEmails = [];
   function tab(which) {
-    $('tab-links').hidden = which !== 'l'; $('tab-class').hidden = which !== 'c'; $('admin').hidden = which !== 'a';
-    ['l', 'c', 'a'].forEach(function (k) { $('tab-' + k).className = 'tbtn ' + (k === which ? 'go' : 'gh'); });
+    $('tab-class').hidden = which !== 'c'; $('admin').hidden = which !== 'a';
+    ['c', 'a'].forEach(function (k) { $('tab-' + k).className = 'tbtn ' + (k === which ? 'go' : 'gh'); });
     if (which === 'c' && window.lfClassUI) window.lfClassUI.open();
   }
   $('tab-c').onclick = function () { tab('c'); };
-  $('tab-l').onclick = function () { tab('l'); };
   $('tab-a').onclick = function () { tab('a'); };
 
   function loadStats() {

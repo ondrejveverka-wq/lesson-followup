@@ -515,7 +515,7 @@ async function route(req, env) {
   if (m && M === "GET") {
     const st = await env.DB.prepare("SELECT id, name, group_id FROM students WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id).first();
     if (!st) return fail(req, env, 404, "Student not found.");
-    const r = await env.DB.prepare("SELECT r.code, s.title, s.label, r.right_n, r.total, r.wrong, r.mistakes, r.secs, r.attempts, r.at FROM results r JOIN shares s ON s.code = r.code WHERE r.student_id = ?1 AND s.teacher_id = ?2 ORDER BY r.at DESC LIMIT 200").bind(st.id, me.id).all();
+    const r = await env.DB.prepare("SELECT r.code, s.title, s.label, s.url, r.right_n, r.total, r.wrong, r.mistakes, r.secs, r.attempts, r.at FROM results r JOIN shares s ON s.code = r.code WHERE r.student_id = ?1 AND s.teacher_id = ?2 ORDER BY r.at DESC LIMIT 200").bind(st.id, me.id).all();
     return json(req, env, { student: st, results: (r.results || []).map((x) => ({ ...x, mistakes: safeList(x.mistakes) })) });
   }
 
