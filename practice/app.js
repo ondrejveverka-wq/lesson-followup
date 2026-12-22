@@ -2040,8 +2040,8 @@ function startIndex() {
     fold([JSON.stringify(ex.prompts || ''), JSON.stringify(ex.items || ex.pairs || ex.cards || ex.categories || '').replace(/img:[^"]*/g, '')].join(' ')),
   ]]));
   const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  /* short words (be, do, at…) must be whole words, so "be" doesn't find "because" */
-  const finder = (w) => { const vs = (SEARCH_SAME[w] || [w]).map(fold); return vs.map((v) => (v.length <= 3 ? new RegExp(`(^|[^a-z])${esc(v)}($|[^a-z])`) : { test: (s) => s.includes(v) })); };
+  /* 1-2 letter words (be, do, at…) must be whole words, so "be" doesn't find "because"; 3 letters match the start of a word, so "hos" finds hospital while typing */
+  const finder = (w) => { const vs = (SEARCH_SAME[w] || [w]).map(fold); return vs.map((v) => (v.length <= 2 || (v.length === 3 && SEARCH_SAME[w]) ? new RegExp(`(^|[^a-z])${esc(v)}($|[^a-z])`) : v.length === 3 && !SEARCH_SAME[w] ? new RegExp(`(^|[^a-z])${esc(v)}`) : { test: (s) => s.includes(v) })); };
   /* a tag that says exactly what you typed ("be vs do", "phrasal verbs") wins */
   const tagWords = (t) => fold(t).split(/[\s\/,;+&]+/).filter((w) => w && !SEARCH_SKIP.has(w)).sort().join(' ');
   const scoreOf = (slug, ex, words, raw, any) => {
