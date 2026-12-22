@@ -28,6 +28,8 @@ const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', fli
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const LEVEL_NAME = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper-intermediate', C1: 'advanced' };
 const slugs = Object.keys(EX).filter((k) => /^[a-z0-9-]+$/.test(k) && !/^ai-/.test(k) && TYPES[EX[k].type]);
+/* a small list for the teacher page ("Give homework": search, filter, preview): id, title, level, type, pack, short description */
+W('practice/catalog.json', JSON.stringify(slugs.map((k) => ({ i: k, t: plain(EX[k].title || k), l: EX[k].level || '', y: TYPES[EX[k].type], p: EX[k].pack || '', d: cut(plain(EX[k].description || ''), 90) }))));
 
 const dctx = { window: {} }; dctx.window.window = dctx.window; vm.createContext(dctx);
 vm.runInContext('(function(window){' + R('digital/catalog.js') + '\n})(window)', dctx);
