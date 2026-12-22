@@ -44,6 +44,23 @@
   });
 
   /* ---------- coffee stamp card: a stamp for every exercise finished with at least half right ---------- */
+  /* ---------- hand-drawn coffee beans (own drawing, 3 slightly different wobbly outlines) ---------- */
+  var TILT = [-18, 12, -6, 20, -14, 8, -22, 15];
+  var BEAN = [
+    'M20 2.8C29.5 2.5 36 10.5 35.6 20.4C35.2 30.5 28.6 37.4 20 37.2C11 37 4.6 30 4.8 20C5 10.4 11 3 20 2.8Z',
+    'M20.6 2.5C30 3.4 36.2 11.4 35.4 21C34.6 30.8 28 37.6 19.4 37C10.6 36.4 4.4 29.2 5.2 19.6C6 10.2 11.6 1.7 20.6 2.5Z',
+    'M19.4 2.6C28.6 2.4 35.8 9.8 35.8 19.6C35.8 29.8 28.8 37.5 20.2 37.5C11.2 37.5 4.4 30.4 4.6 20.4C4.8 10.6 10.4 2.8 19.4 2.6Z'
+  ];
+  var CREASE = ['M23 4C14 11.5 26.5 17 20 22C13.5 27 25.5 31.5 17.5 36', 'M22 3.5C14.5 10.5 26 16.5 20.5 22C15 27.5 25 31 18.5 36.5', 'M22.5 3.8C13.5 11 26 17.5 19.5 22.2C13 27 25.5 31.8 17 36.2'];
+  var RIB = 'M23.0 4.0L20.9 5.2L19.6 6.7L18.7 8.3L18.3 10.0L18.4 11.6L18.6 13.1L19.0 14.6L19.5 15.8L19.8 17.0L20.0 17.9L20.0 18.6L19.9 19.1L19.5 19.7L18.8 20.4L17.3 21.8L16.4 23.4L16.1 25.0L16.2 26.5L16.7 27.8L17.2 29.0L17.8 29.9L18.4 30.8L18.8 31.6L19.1 32.2L19.2 32.8L19.1 33.6L18.5 34.6L17.5 36.0L17.5 36.0L19.3 35.5L20.5 34.6L21.3 33.4L21.6 32.1L21.5 30.7L21.2 29.5L20.8 28.4L20.4 27.4L20.1 26.5L19.9 25.8L19.9 25.3L20.1 24.9L20.4 24.3L21.2 23.6L22.7 22.2L23.6 20.5L23.9 18.8L23.7 17.2L23.3 15.8L22.7 14.5L22.1 13.3L21.6 12.2L21.1 11.1L20.9 10.0L20.8 8.8L21.1 7.5L21.8 6.0L23.0 4.0Z';
+  function bean(i) {
+    var v = i % 3, id = 'bc' + i;
+    return '<svg viewBox="0 0 40 40" focusable="false"><defs><clipPath id="' + id + '"><path d="' + BEAN[v] + '"/></clipPath></defs>' +
+      '<path class="b-fill" d="' + BEAN[v] + '"/>' +
+      '<g clip-path="url(#' + id + ')"><path class="b-half" d="' + CREASE[0] + 'L44 44L44 0Z"/>' +
+      '<path class="b-hl" d="M9 14C10 10 13 6.8 16.5 5.5"/><path class="b-hl2" d="M30.5 17C31.6 21 31.2 25.5 29.4 29"/></g>' +
+      '<path class="b-seam" d="' + RIB + '"/><path class="b-out" d="' + BEAN[v] + '"/></svg>';
+  }
   function stamps() { return parseInt(S.get('lf-stamps', '0'), 10) || 0; }
   function card(n, fresh) {
     var c = mk('div', 'stampcard');
@@ -51,7 +68,8 @@
     var head = mk('div', 'sc-head');
     head.append(mk('b', '', 'Your coffee card'), mk('span', 'sc-n', on + ' / 8'));
     var row = mk('div', 'sc-row');
-    for (var i = 0; i < 8; i++) { var d = mk('span', 'sc-dot' + (i < on ? ' on' : '') + (fresh && i === on - 1 ? ' fresh' : '')); d.setAttribute('aria-hidden', 'true'); row.append(d); }
+    row.setAttribute('role', 'img'); row.setAttribute('aria-label', on + ' of 8 coffee beans collected');
+    for (var i = 0; i < 8; i++) { var d = mk('span', 'sc-dot' + (i < on ? ' on' : '') + (fresh && i === on - 1 ? ' fresh' : '')); d.setAttribute('aria-hidden', 'true'); d.style.setProperty('--tilt', TILT[i] + 'deg'); d.style.setProperty('--spin', '-' + (i * 0.83).toFixed(2) + 's'); d.innerHTML = bean(i); row.append(d); }
     c.append(head, row);
     var full = Math.floor(n / 8);
     c.append(mk('p', 'sc-note', on === 8 ? 'Card full! Your coffee break is complete. Have a real one.' : 'One stamp for every exercise you finish with half or more right. Your card is saved in this browser, so it is still here when you come back.' + (full ? ' Full cards so far: ' + full + '.' : '')));
