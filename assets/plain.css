@@ -248,3 +248,7 @@ html:not(#z):not(#z) body a.np .np-t{flex:1;min-width:0}
 html:not(#z):not(#z) body a.np .np-t i{font-style:normal;font-weight:500;opacity:.92;margin-left:6px}
 html:not(#z):not(#z) body a.np .np-go{flex:none;font-size:26px;line-height:1;color:#F5C842}
 @media (max-width:560px){html:not(#z):not(#z) body a.np{padding:0 16px;font-size:16px}html:not(#z):not(#z) body a.np .np-t i{display:block;margin:2px 0 0;font-size:13px}html:not(#z):not(#z) body a.np{min-height:60px}}
+html:not(#z):not(#z) body .list .ex{flex-wrap:wrap}
+html:not(#z):not(#z) body .ex>.lfl{flex:0 0 100%;margin-top:2px}
+html:not(#z):not(#z) body .ex>.lfl{gap:6px}
+html:not(#z):not(#z) body .ex>.lfl .lfl-b{padding:6px 9px;gap:4px;font-size:12.5px}

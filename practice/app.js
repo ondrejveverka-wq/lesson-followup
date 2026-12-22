@@ -2069,7 +2069,7 @@ function startIndex() {
         const a = el('a', 'ex' + (ex.type === 'lesson' ? ' t-lessoncard' : ex.type === 'lessonex' ? ' t-lessonex' : ''));
         a.href = ex.href || (/^ai-/.test(slug) ? `play.html?e=${encodeURIComponent(slug)}` : `e/${encodeURIComponent(slug)}.html`);
         if (ex.color) a.style.setProperty('--c', ex.color);
-        /* 22 Dec 2026 card: own type icon on a tile, one quiet kind-and-level line, no Like/Dislike (they live on the exercise page) */
+        /* 22 Dec 2026 card: own type icon on a tile, one quiet kind-and-level line, Like/Dislike + plays below */
         const ic = el('span', 'ex-ic'); ic.setAttribute('aria-hidden', 'true');
         ic.append(Object.assign(el('img'), { src: '../assets/icons/' + (CARD_ICON[ex.type] || 'doc') + '.svg', alt: '', width: 32, height: 32, loading: 'lazy' }));
         const body = el('div', 'ex-b');
@@ -2091,13 +2091,18 @@ function startIndex() {
           body.append(tw);
         }
         if (mistakeSet.has(slug)) body.append(el('p', 'packtag tag-review', 'To review: you had a mistake here last time'));
-        if (PRINTABLE[ex.type] && !ex.href && !/^ai-/.test(slug) && !/img:/.test(JSON.stringify(ex.items || ex.pairs || ex.categories || ''))) {
-          const pb = el('button', 'ex-print'); pb.type = 'button'; pb.textContent = 'Print';
-          pb.setAttribute('aria-label', 'Print a worksheet: ' + ex.title);
-          pb.onclick = (e) => { e.preventDefault(); e.stopPropagation(); location.href = 'print.html?e=' + encodeURIComponent(slug); };
-          body.append(pb);
-        }
-        a.append(ic, body);
+        /* Like / Dislike, plays and finished counts stay on every card (his ask 22 Dec 2026): he compares exercises at a level by these */
+        if (window.lfLike) {
+          const lr = window.lfLike((ex.type === 'lesson' ? 'lesson-' : 'ex-') + slug, ex.title);
+          if (PRINTABLE[ex.type] && !ex.href && !/^ai-/.test(slug) && !/img:/.test(JSON.stringify(ex.items || ex.pairs || ex.categories || ''))) {
+            const pb = el('button', 'lfl-b lfl-print'); pb.type = 'button';
+            pb.innerHTML = '<span class="lfl-i"></span><span class="lfl-t">Print</span>';
+            pb.setAttribute('aria-label', 'Print a worksheet: ' + ex.title);
+            pb.onclick = (e) => { e.preventDefault(); e.stopPropagation(); location.href = 'print.html?e=' + encodeURIComponent(slug); };
+            lr.insertBefore(pb, lr.querySelector('.lfl-u'));
+          }
+          a.append(ic, body, lr); /* row under icon + text, full card width, so the three pills fit on one line */
+        } else a.append(ic, body);
         list.append(a);
       });
     if (!shown.length) list.append(el('p', 'sub', 'No exercise matches. Try another word, or clear the filters.'));
