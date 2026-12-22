@@ -180,6 +180,7 @@ function steps(items, h, msg, render) {
         back.disabled = n === 0;
         back.onclick = () => go(n - 1);
         r.append(back, el('span', 'stepno', `${n + 1} / ${items.length}`));
+        r.append(helpBtn(items[n], r));
         if (res[n]) {
           const skip = el('button', 'btn ghost', n === items.length - 1 ? 'Finish →' : 'Skip →');
           skip.title = 'You did this one already. Keep your answer and go on.';
@@ -192,6 +193,30 @@ function steps(items, h, msg, render) {
     });
   };
   go(0);
+}
+/* Help (22 Dec 2026): the item's own hint, else a nudge made from the answer; in a quiz it also crosses out one wrong option */
+function helpBtn(it, nav) {
+  const b = el('button', 'btn ghost helpbtn', 'Help'); b.type = 'button';
+  b.title = 'A hint for this one';
+  let step = 0, out = null;
+  b.onclick = () => {
+    const card = nav.parentNode; if (!card) return;
+    if (!out) { out = el('p', 'hint helpout'); card.insertBefore(out, nav); }
+    const ans = [].concat(it.answer != null && typeof it.answer !== 'number' ? it.answer : (it.text ? [] : []))[0];
+    const lines = [];
+    if (it.hint) lines.push(String(it.hint).replace(/^Hint:\s*/, ''));
+    if (typeof ans === 'string' && ans) lines.push(`It starts with "${ans[0]}" and has ${ans.replace(/\s/g, '').length} letters.`);
+    if (it.options && typeof it.answer === 'number') {
+      const opts = [...card.querySelectorAll('.opts .opt')].filter((x) => !x.disabled && x.textContent !== it.options[it.answer]);
+      if (opts.length > 1 && step === 0) { const x = opts[Math.floor(Math.random() * opts.length)]; x.disabled = true; x.classList.add('crossed'); lines.push('One wrong answer is crossed out.'); }
+      else if (!lines.length) lines.push('Read it slowly. Which one sounds natural?');
+    }
+    if (it.explain && step > 0 && !(it.options && typeof it.answer === 'number')) lines.push(it.explain);
+    if (!lines.length) lines.push('Read the sentence slowly and think about who does the action and when.');
+    out.textContent = lines[Math.min(step, lines.length - 1)] ? lines.slice(0, step + 1).join(' ') : lines.join(' ');
+    step++;
+  };
+  return b;
 }
 const doneBefore = (card, r) => { if (r) card.append(el('p', 'donebefore', r.ok ? '✓ You did this one right. Do it again, or press Skip.' : 'You did this one before. Try it again, or press Skip.')); };
 
@@ -1545,6 +1570,7 @@ function startPlayer() {
   pres.onclick = () => {
     const on = document.body.classList.toggle('present');
     pres.textContent = on ? '✕ Stop presenting' : 'Present';
+    ps.scrollIntoView({ block: 'start' });
     if (on && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
     if (!on && document.fullscreenElement) document.exitFullscreen();
   };
@@ -1564,38 +1590,35 @@ function startPlayer() {
     shb.title = 'Make a homework link and QR code. Students\' results come to your e-mail.';
     shb.onclick = () => TCH.shareDialog({ kind: 'exercise', title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), url: new URL('e/' + encodeURIComponent(slug) + '.html', document.baseURI).href });
   }
-  /* 22 Dec 2026: only Back, Czech help and a "More" menu sit above the exercise; Start again, QR, Present and Share live in the menu */
-  const more = el('details', 'tmenu');
-  const sum = el('summary', 'btn ghost', '⋯'); sum.title = 'More: start again, QR code, present'; sum.setAttribute('aria-label', 'More');
-  const panel = el('div', 'tmenu-p'); panel.append(redo, qrb, pres, shb);
-  more.append(sum, panel);
-  document.addEventListener('click', (e) => { if (more.open && !more.contains(e.target)) more.open = false; });
-  top.append(back, title, el('span', 'spacer'), czb, more);
+  /* 22 Dec 2026 (focus layout): the pills (back, Czech help, start again, share, QR, present, like) sit ABOVE the exercise; the page opens scrolled to the exercise, so scrolling up shows them and scrolling down shows the footer */
+  top.append(back, el('span', 'spacer'), czb, redo, shb, qrb, pres);
   if (window.lfLike) top.append(window.lfLike('ex-' + slug, ex.title));
   const bar = el('div', 'bar');
   const fill = el('i');
   bar.append(fill);
   const stage = el('div');
-  root.append(top);
+  const ps = el('div', 'playstage'); /* the exercise itself: fills the screen and sits in the middle */
+  root.append(top, ps);
+  ps.append(title);
   /* topic photo banner, only when the exercise has no photos of its own */
   const ownPics = /"img:|"img"\s*:/.test(JSON.stringify([ex.items, ex.pairs, ex.cards, ex.prompts, ex.categories]));
   const bph = !ownPics && window.lfPhoto && window.lfPhoto(ex, false);
   if (bph) {
     const fig = el('figure', 'exbanner');
     fig.append(Object.assign(el('img'), { src: bph.src, alt: bph.alt, decoding: 'async', width: 1200, height: 600 }));
-    root.append(fig);
+    ps.append(fig);
   }
-  if (ex.ai) root.append(el('p', 'rule-en', '🤖 A first draft made by AI, just for you. Your teacher will check it.'));
+  if (ex.ai) ps.append(el('p', 'rule-en', '🤖 A first draft made by AI, just for you. Your teacher will check it.'));
   const how = howtoLine(ex);
-  if (how) root.append(how);
-  if (ex.instructions) root.append(el('p', 'meta', ex.instructions));
+  if (how) ps.append(how);
+  if (ex.instructions) ps.append(el('p', 'meta', ex.instructions));
   if (hwCode) TCH.opened(hwCode);
   /* class link: the student picks their name from the teacher's list (remembered in this browser); hwWho = {sid, name} or null */
   let hwWho = null;
   const whoOf = (c) => (TCH && TCH.who ? TCH.who(c) : Promise.resolve(null)); /* an older cached teacher.js has no class list: then students just type their name */
   const hwNote = hwCode ? el('p', 'meta hwnote', 'Homework from your teacher. When you finish, write your name and press Send: your result goes straight to your teacher.') : null;
   if (hwCode) {
-    root.append(hwNote);
+    ps.append(hwNote);
     whoOf(hwCode).then((w) => {
       hwWho = w;
       if (w && w.sid && w.personal) {
@@ -1607,7 +1630,7 @@ function startPlayer() {
       }
     });
   }
-  root.append(bar, stage);
+  ps.append(bar, stage);
 
   const missed = [];
   /* Homework link from a follow-up e-mail (?s=<class code>): the Send box adds the class code; the student decides to send (7 Dec 2026). */
@@ -1858,14 +1881,24 @@ function startPlayer() {
   const started = Date.now();
   if (window.lfProgress) window.lfProgress.opened(slug);
   const vb = vocabBox(ex);
-  if (vb) root.insertBefore(vb, bar);
+  if (vb) ps.insertBefore(vb, bar);
   if (!bph && !(ex.items || []).some((i) => i.img)) {
     const ics = (ex.icons && ex.icons.length ? ex.icons : [ex.icon]).filter(Boolean);
-    if (ics.length) { const strip = el('div', 'iconstrip'); ics.forEach((f) => strip.append(Object.assign(el('img'), { src: picSrc(f), alt: '' }))); root.insertBefore(strip, bar); }
+    if (ics.length) { const strip = el('div', 'iconstrip'); ics.forEach((f) => strip.append(Object.assign(el('img'), { src: picSrc(f), alt: '' }))); ps.insertBefore(strip, bar); }
   }
   const exb = workedExample(ex);
-  if (exb) { root.insertBefore(exb.box, bar); ex = exb.ex; }
+  if (exb) { ps.insertBefore(exb.box, bar); ex = exb.ex; }
   RUNNERS[ex.type](ex, stage, helpers);
+  /* focus layout: open scrolled to the exercise (header + pills are just above), unless the person already scrolled */
+  try { history.scrollRestoration = 'manual'; } catch (e) {}
+  const toStage = () => { if (!location.hash) window.scrollTo(0, ps.getBoundingClientRect().top + window.scrollY); };
+  toStage();
+  window.addEventListener('load', () => { if (window.scrollY < 40 || Math.abs(window.scrollY - (ps.getBoundingClientRect().top + window.scrollY)) < 120) toStage(); }, { once: true });
+  /* present mode: only the exercise stays; a small round button (and Esc) brings the rest back */
+  const exit = el('button', 'presexit', '✕'); exit.type = 'button'; exit.title = 'Stop presenting (Esc)'; exit.setAttribute('aria-label', 'Stop presenting');
+  exit.onclick = () => pres.click();
+  document.body.append(exit);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.body.classList.contains('present')) pres.click(); });
 }
 
 /* ---------- VOCABULARY BOX: hidden at first, opened with "Show words". No Czech from B2 up. ---------- */
