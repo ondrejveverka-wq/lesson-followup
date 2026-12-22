@@ -179,6 +179,10 @@ try {
   await call("/report", { method: "POST", body: { code: plc, sid: tom, score: { right: 5, total: 5 }, mistakes: [], secs: 20, ex: "bb", exTitle: "Second one" } });
   r = await call("/students/" + tom + "/results", { token: tok }); const pr = r.data.results.find((x) => x.code === plc);
   assert.equal(pr.parts.length, 2); assert.equal(pr.parts[0].t, "First one"); assert.deepEqual(pr.parts[0].m, ["m-one"]); assert.equal(pr.parts[1].r, 5); assert.equal(pr.right_n, 5); assert.equal(r.data.results.find((x) => x.code === pc).parts, null); ok("a playlist keeps one result per exercise, with the mistakes of each");
+  r = await call("/students/" + tom, { method: "POST", token: tok, body: { email: "Tom@Example.com " } }); assert.equal(r.status, 200);
+  r = await call("/students/" + tom, { method: "POST", token: tok, body: { email: "not an address" } }); assert.equal(r.status, 400);
+  r = await call("/overview", { token: tok }); assert.equal(r.data.students.find((s) => s.id === tom).email, "tom@example.com");
+  r = await call("/h/" + pc); assert.ok(!JSON.stringify(r.data).includes("tom@example.com")); ok("a student e-mail is saved cleaned, checked, and never shown on a homework link");
   r = await call("/overview", { token: tok2 }); assert.equal(r.data.students.length, 0); ok("another teacher sees none of it");
   r = await call("/shares/" + code, { method: "POST", token: tok2, body: { active: false } }); assert.equal(r.status, 404); ok("another teacher cannot switch my link off");
   r = await call("/shares/" + code, { method: "POST", token: tok, body: { active: false } }); assert.equal(r.data.share.active, false);

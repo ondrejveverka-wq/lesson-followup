@@ -104,3 +104,6 @@ ALTER TABLE teachers ADD COLUMN results_email INTEGER NOT NULL DEFAULT 1;
 
 -- 22 Dec 2026 (migration 010): one result per exercise inside a playlist link
 ALTER TABLE results ADD COLUMN parts TEXT NOT NULL DEFAULT '{}';
+
+-- 22 Dec 2026 (migration 011): optional student e-mail, only for the teacher
+ALTER TABLE students ADD COLUMN email TEXT NOT NULL DEFAULT '';
