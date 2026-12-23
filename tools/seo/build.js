@@ -307,13 +307,29 @@ const CZ_INTRO = {
   'Question tags': 'Dov\u011btkov\u00e1 ot\u00e1zka je kr\u00e1tk\u00e1 ot\u00e1zka na konci v\u011bty, kter\u00e1 si ov\u011b\u0159uje nebo souhlas\u00ed. Kladn\u00e1 v\u011bta dostane z\u00e1pornou dov\u011btku a naopak: You like coffee, don\u2019t you? She isn\u2019t here, is she?',
 };
 const CZ_SEC = { 'Tenses': 'P\u0159\u00edtomn\u00fd, minul\u00fd a budouc\u00ed \u010das: jak se tvo\u0159\u00ed a kdy se pou\u017e\u00edvaj\u00ed. Ka\u017ed\u00fd obr\u00e1zek ukazuje, kdy se d\u011bj odehr\u00e1v\u00e1, s \u201Ete\u010f\u201C uprost\u0159ed.', 'Grammar': 'Pravidla, d\u00edky kter\u00fdm jsou v\u011bty spr\u00e1vn\u011b.', 'Words and phrases': 'Slovn\u00ed z\u00e1soba, kter\u00e1 zn\u00ed p\u0159irozen\u011b.', 'Themes and situations': 'Procvi\u010dte angli\u010dtinu na skute\u010dn\u00fdch situac\u00edch: cestov\u00e1n\u00ed, pr\u00e1ce, zdrav\u00ed, n\u00e1kupy a dal\u0161\u00ed.' };
+
+/* Present simple chart and worksheet picture on the topic pages (23 Dec 2026): what Czech and English pages that rank for "present simple" also have: rules, a chart, exercises, the Czech name */
+const TOPIC_CHART = {
+  'Present simple': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvo\u0159\u00ed')}
+<div class="pschart"><table><thead><tr><th></th><th>Affirmative (+)</th><th>Negative (\u2212)</th><th>Question (?)</th></tr></thead><tbody>
+<tr><th>I / you / we / they</th><td>I <b>work</b>.</td><td>I <b>don\u2019t work</b>.</td><td><b>Do</b> you <b>work</b>?</td></tr>
+<tr><th>he / she / it</th><td>She <b>works</b>.</td><td>She <b>doesn\u2019t work</b>.</td><td><b>Does</b> she <b>work</b>?</td></tr></tbody></table></div>
+<p><b>Spelling of the -s:</b> most verbs add <b>-s</b> (works, plays). After -s, -sh, -ch, -x, -o add <b>-es</b> (watches, goes, does). After a consonant + y change to <b>-ies</b> (study \u2192 studies).</p>
+${czs('Pravopis koncovky -s: v\u011bt\u0161ina sloves p\u0159id\u00e1 -s (works). Po -s, -sh, -ch, -x, -o p\u0159id\u00e1me -es (watches, goes). Souhl\u00e1ska + y m\u011bn\u00edme na -ies (study \u2192 studies).')}
+<p><b>Time words:</b> always, usually, often, sometimes, never, every day, on Mondays, in the morning.</p>`,
+};
+const wsFile = (n) => `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`;
+const WS_IMAGES = {};
 const keepH = new Set();
+const WS_LD = {};
+HUBS.forEach((H) => { const tn = H.name.replace(/ exercises$/, ''); if (CZ_NAME[tn] && GRAMMAR_TOPICS.has(tn) && fs.existsSync(path.join(ROOT, wsFile(tn)))) { const u = `${SITE}/${wsFile(tn)}`; WS_LD[H.file] = { '@type': 'ImageObject', contentUrl: u, url: u, name: `${tn} worksheet, A1 to A2 (${CZ_NAME[tn]})`, description: `${tn} worksheet for A1 to A2: gap-fill sentences with the verb in brackets, made from the exercises on Lesson Follow Up. No answers on the picture.`, encodingFormat: 'image/png', width: 1240, height: 1754, creator: AUTHOR, creditText: 'Ond\u0159ej Veverka, Lesson Follow Up' }; } });
 for (const H of HUBS) {
   const url = `${SITE}/practice/${H.file}`;
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'CollectionPage', name: H.h1, description: H.desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
       mainEntity: { '@type': 'ItemList', numberOfItems: H.keys.length, itemListElement: H.keys.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/e/${k}.html`, name: plain(EX[k].title) })) } },
-    crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', allUrl], [H.name, url]]) ] };
+    crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', allUrl], [H.name, url]]),
+    ...(WS_LD[H.file] ? [WS_LD[H.file]] : []) ] };
   const M = TOPIC_MORE[H.name.replace(/ exercises$/, '')] || null;
   const byL = LEVELS.map((L) => [L, H.keys.filter((k) => EX[k].level === L).sort((a, b) => plain(EX[a].title).localeCompare(plain(EX[b].title)))]).filter((g) => g[1].length);
   const rest = H.keys.filter((k) => !LEVELS.includes(EX[k].level));
@@ -323,10 +339,20 @@ for (const H of HUBS) {
   const relatedT = TOPIC_SECTIONS.flatMap((g) => g[2]).filter((n) => n !== topicName && topicFile(n)).slice(0, 40);
   const first = [...H.keys].sort((a, b) => LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level))[0];
   const moreHtml = M ? `<div class="tmore"><h2>Examples</h2><ul>${M.examples.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p>${esc(M.signals)}</p>${M.vs ? `<p>${esc(M.vs)}</p>` : ''}<h2>Mistakes Czech speakers often make</h2><ul>${M.czech.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
+  const czN = CZ_NAME[topicName], tens = czN && GRAMMAR_TOPICS.has(topicName);
+  const wsPath = path.join(ROOT, wsFile(topicName)), hasWs = tens && fs.existsSync(wsPath);
+  const wsAlt = `${topicName} worksheet for A1 to A2: gap-fill sentences with the verb in brackets (${czN}), from Lesson Follow Up`;
+  const wsUrl = `${SITE}/${wsFile(topicName)}`;
+  if (hasWs) WS_IMAGES[H.file] = { loc: wsUrl, title: `${topicName} worksheet, A1 to A2 (${czN})`, caption: wsAlt };
+  const chartHtml = (tens && TOPIC_CHART[topicName] ? `<div class="tmore tchart"><style>.pschart{overflow-x:auto}.pschart table{border-collapse:collapse;width:100%;font-size:16px}.pschart th,.pschart td{border:1.5px solid #D9B968;padding:8px 10px;text-align:left}.pschart thead th{background:rgba(245,200,66,.35)}.pschart tbody th{background:rgba(201,164,92,.16);font-weight:700}.wsheet{margin:18px 0}.wsheet img{width:min(100%,520px);height:auto;border:1.5px solid #D9B968;border-radius:10px;box-shadow:0 12px 28px -18px rgba(14,26,51,.55)}.wsheet figcaption{margin-top:8px;font-size:15px}</style>${TOPIC_CHART[topicName]}</div>` : '')
+    + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, A1 to A2, made from the exercises on this page (no answers). <a href="../${wsFile(topicName)}" download>Download the picture</a> or practise the same sentences online below.${czs('Pracovní list ke stažení. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
+  const hubTitle = tens ? `${topicName} (${czN}): rules${TOPIC_CHART[topicName] ? ', chart' : ''} and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
+  const hubH1 = tens ? `${H.h1} (${czN})` : H.h1;
+  const hubDesc = tens ? `${topicName} (${czN}): the rule, ${TOPIC_CHART[topicName] ? 'a chart, ' : ''}${hasWs ? 'a free worksheet picture and ' : ''}${H.keys.length} interactive exercises from A1 to C1, with Czech help. Free, no login.` : H.desc;
   const page = allPage
-    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: H.title, desc: H.desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' }))
-    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${esc(H.h1)}</h1>
-${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: hubTitle, desc: hubDesc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${esc(hubH1)}</h1>
+${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}${chartHtml}
 <p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. Teachers can send any exercise to students as a link or a QR code.</p>
 ${czs(`${H.keys.length} interaktivních cvičení, zdarma, bez přihlášení, funguje na telefonu. Vytvořil Ondřej Veverka, učitel angličtiny, ze svých vlastních lekcí.`)}
 ${sections}
@@ -514,7 +540,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|t
 /* ---------- 4. sitemap.xml ---------- */
 const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/about.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
 const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
-W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.map((u) => { const wi = WS_IMAGES[u.replace(/^practice\//, '')]; return wi ? `  <url><loc>${SITE}/${u}</loc><image:image><image:loc>${wi.loc}</image:loc><image:title>${esc(wi.title)}</image:title><image:caption>${esc(wi.caption)}</image:caption></image:image></url>` : `  <url><loc>${SITE}/${u}</loc></url>`; }).join('\n')}\n</urlset>\n`);
 
 /* ---------- 5. llms.txt: a plain map of the site for AI assistants (llmstxt.org) ---------- */
 const llms = `# Lesson Follow Up (lessonfollowup.com)
