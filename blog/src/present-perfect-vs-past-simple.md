@@ -1,66 +1,84 @@
 ---
-title: Present perfect or past simple? Ask one question
-desc: Use the past simple for a finished time and the present perfect when the time is not finished or the result matters now. Clear rules, examples and Czech traps.
-keyword: present perfect vs past simple
-image: img/present-perfect-vs-past-simple-timeline.png
-imagealt: Present perfect vs past simple: finished time uses past simple, unfinished time or a result now uses present perfect
-draft: true
+title: Present Perfect vs Past Simple: 3 Easy Rules with Examples
+keyword: present perfect
+desc: The present perfect says it happened, but not when. Learn when to use present perfect and when past simple, with a timeline picture, examples and free exercises.
 level: B1 grammar
 date: 2026-12-23
-lead: Use the **past simple** when the time is finished ("I saw him yesterday"). Use the **present perfect** when the time is not finished or the result matters now ("I've seen him today", "I've lost my keys").
-tryit: Past simple or present perfect? (B1 quiz) | ../practice/e/past-or-perfect.html | 10 questions, instant feedback
-tryit: Present perfect: fill the gap (A2) | ../practice/e/pp-basic-gap.html | easier, if you are still learning the form
-tryit: Past simple vs past participle (B1) | ../practice/e/pp-forms-sort.html | sort the forms: went or gone?
-faq: What is the difference between present perfect and past simple? || The past simple talks about a finished time ("I met her in 2019"). The present perfect connects the past with now ("I've met her", so I know her now). If you can say *when* it happened with a finished time word, use the past simple.
-faq: Can I say "I have seen him yesterday"? || No. Yesterday is a finished time, so you need the past simple: "I saw him yesterday". Never use the present perfect with finished time words such as yesterday, last week, in 2019 or two days ago.
-faq: Why is "Did you ever…?" sometimes correct? || American English often uses the past simple where British English uses the present perfect ("Did you eat yet?"). Both are understood. For exams and for Czech learners, the British rule in this article is the safest.
+image: img/present-perfect-timeline-arrow-vs-past-simple-point.png
+imagealt: Present perfect timeline: an arrow back from now for "I have been to Italy", and a point on the line for the past simple "a year and a half ago"
+lead: The **present perfect** says something happened in the past, but you don't know, or don't want to say, when. If you do say when, use the past simple. That is the whole idea, and it is easier to use than "it's still current".
+tryit: Present perfect: fill the gap (A2) | ../practice/e/pp-basic-gap.html | start here, 10 gaps
+tryit: Past simple or present perfect? (B1 quiz) | ../practice/e/past-or-perfect.html | the choice from this article
+tryit: Have you ever…? (A2) | ../practice/e/have-you-ever-gap.html | life experiences with the third form
+faq: What is the present perfect? || The present perfect is have or has plus the third form of the verb (the past participle). It says that something happened in the past, without saying when, or that a situation started in the past and continues now: "I've lost my key", "I've lived here since 2020".
+faq: When do I use the present perfect and when the past simple? || If you say when it happened (yesterday, in 2019, a year and a half ago), use the past simple. If you don't say when, or the time isn't finished (today, this week), use the present perfect.
+faq: What is the difference between "been to" and "gone to"? || "I've been to Italy" means you went and you are back. "She has gone to Italy" means she went and she is still there.
+faq: Can I say "I have seen him yesterday"? || No. Yesterday says exactly when, so you need the past simple: "I saw him yesterday".
 ---
-## The one question that decides
+## Present perfect: it happened, but I'm not saying when
 
-Ask yourself: **is the time finished, and do I say when?**
+When I'm teaching, a student says: "I lost my key." I ask: "When?" They say: "I don't know." And I tell them: see, you don't tell me when. That is exactly the present perfect. So the better sentence is "**I've lost my key.**"
 
-- Yes, finished time → **past simple**: *I lost my keys yesterday.*
-- No, the time includes now, or I do not say when → **present perfect**: *I've lost my keys* (and I still cannot find them).
+## Why "it's still current" doesn't help much
 
-That is nearly the whole rule. Most mistakes come from asking "is it in the past?" Both tenses talk about the past, so that question does not help.
+Many people learn the present perfect as "it's still going on" or "it's still now". That is partly right, but it is really hard to use. Take "I've lost my key", "somebody has broken the window" or "I have been to Italy". Are you still in Italy? No. The key is gone and the window is broken, but the "still now" rule doesn't tell you when to say it.
 
-## Past simple: a finished time
+## Rule 1: past, but no time
 
-Use it with finished time words: **yesterday, last week, in 2019, two days ago, when I was a child, at 5 o'clock.**
+The present perfect says two things:
 
-- I **visited** Prague last summer.
-- She **didn't come** to the meeting yesterday.
-- **Did** you **see** the match on Saturday?
+- it happened in the past,
+- you don't know, or don't want to say, when.
 
-The time can also be clear from the situation, without a time word: *"How was the film?" "I loved it."* Everybody knows you mean the film you just saw.
+That makes the present perfect much wider and much easier to use. It is also what [Cambridge's English Grammar Today](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked) says about experiences: "The time of the experiences is not important." Although we do not give a specific time, we often use words like *ever, never, before, so far, just, already* and *yet*.
 
-## Present perfect: connected to now
+## Draw it: the present perfect timeline
 
-Use **have / has + past participle** in three main situations.
+![Present perfect timeline: an arrow back from now for "I have been to Italy", and a point for the past simple "a year and a half ago"](img/present-perfect-timeline-arrow-vs-past-simple-point.png)
 
-- **Life experience, no finished time:** *I've been to Scotland twice.* (The time of the trips does not matter.)
-- **A result you can see now:** *Look! It has stopped raining.* *I've broken my phone.*
-- **A time that is not finished:** *I've had three coffees today.* (Today is not over.) *We haven't met this week.*
+Imagine a line with *now* on one end and a point two years ago further back. When you say "**I have been to Italy**", you are drawing an arrow from now back into the past: somewhere in this time you have been to Italy. When you say "**I was in Italy a year and a half ago**", you are telling me where to look on the timeline, so I can draw a point.
 
-Typical partners of the present perfect: **ever, never, already, yet, just, so far, this week, today, for, since.**
+## Rule 2: you say when? Use the past simple
+
+If you know when it happened, and you say it, use the **past simple**. That is how the reader knows where to draw the point.
+
+- *I've been to Italy.* → *I was in Italy a year and a half ago.*
+- *I've lost my key.* → *I lost my key on the bus this morning.*
+- *Somebody has broken the window.* → *Somebody broke the window at eight o'clock.*
+
+So "I have seen him yesterday" is wrong. *Yesterday* says exactly when, so the sentence needs the past simple: "I saw him yesterday". For a quick test, try [past simple or present perfect?](../practice/e/past-or-perfect.html)
 
 ::: czech
-In Czech you can say "Byl jsem tam včera" and "Byl jsem tam už dvakrát" with the same past tense. English cannot. "I have been there yesterday" is wrong, because *yesterday* is finished time. The Czech past tense is both English tenses, so you have to choose.
+In Czech one past tense does both jobs: "Byl jsem v Itálii" can mean "I was in Italy" or "I've been to Italy". English makes you choose. Ask yourself one thing: **am I saying when?** If yes, past simple. If no, present perfect.
 :::
 
-## Three mistakes to watch for
+## Rule 3: how to form the present perfect
 
-- ✗ *I have seen him yesterday.* → ✓ I **saw** him yesterday.
-- ✗ *I live here since 2020.* → ✓ I **have lived** here since 2020. (I still live here, so the time is not finished.)
-- ✗ *When have you arrived?* → ✓ When **did** you arrive? (A question with *when* asks about a finished moment.)
+The form is always the same: **have or has + the third form** of the verb.
 
-## Quick check
+- **I, you, we, they** + *have*: *I have lost my key. We have finished.*
+- **he, she, it** + *has*: *She has been to Italy. Somebody has broken the window.*
+- **Negative:** *haven't / hasn't* + third form: *I haven't seen that film.*
+- **Question:** *Have / Has* + subject + third form: *Have you ever been to Italy?*
 
-Which one is correct?
+The third form of a regular verb ends in **-ed** (*worked, finished*). Irregular verbs you have to learn: *be → been, lose → lost, break → broken, see → seen, do → done*. The sorting game [past simple vs past participle](../practice/e/pp-forms-sort.html) helps with that.
 
-- "I (**have finished** / **finished**) my homework an hour ago." → *finished* (an hour ago is finished time)
-- "I (**have finished** / **finished**) my homework, so now I can relax." → *have finished* (the result matters now)
+## One more case: it started in the past and goes on
 
-## For and since
+My "not saying when" idea doesn't cover everything. The present perfect is also used for a situation that started in the past and **continues now**: *I've lived here for five years. I've lived here since 2020.* Here you do say a time, but the situation is still going on, so the past simple would be wrong ("I lived here since 2020" means something else). Use **for** with a length of time and **since** with a starting point. Practise it with [for or since?](../practice/e/pp-for-since.html)
 
-With the present perfect, **for** is a length of time (*for three years*) and **since** is the starting point (*since 2023*). Compare: *I've worked here for three years.* = *I've worked here since 2023.*
+The British Council's [present perfect page](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect) gives the same two uses: something that started in the past and continues in the present, and our experience up to the present.
+
+## Present perfect examples
+
+- *I've never eaten sushi.* (no time given)
+- *Have you ever been to Italy?*
+- *She has already left.*
+- *We haven't finished yet.*
+- *They've just arrived.*
+
+Try them in [just, already or yet?](../practice/e/just-yet-gap.html) and [Have you ever…?](../practice/e/have-you-ever-gap.html)
+
+## A small catch: the past simple without a time
+
+You don't always have to say the time out loud. "How was the film?" "I loved it." Both people know which film and when, so the past simple is fine. The question to ask is still the same: do we both know when?

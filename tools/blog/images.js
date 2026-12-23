@@ -40,13 +40,20 @@ const cards = {
 <div class="r"><span class="pill">B2</span><span class="t">“Could you check your system, please?”</span></div>
 <div class="r"><span class="pill navy">C1</span><span class="t">“I'd rather we settle this now than argue about whose fault it is.”</span></div>
 <div class="brand">Lesson Follow Up<i>lessonfollowup.com</i></div>`,
-  'present-perfect-vs-past-simple-timeline': `
-<h1>Present perfect or past simple?</h1><div class="sub">Ask one question: is the time finished?</div>
-<style>.col{display:flex;gap:22px}.box{flex:1;border-radius:18px;padding:22px 26px;height:350px}
-.box h2{font:700 34px Gelasio,serif;margin-bottom:8px}.box p{font-size:25px;margin-bottom:10px}.k{font-weight:700;color:#F5C842}
-.line{height:6px;border-radius:3px;margin:16px 0 14px}</style>
-<div class="col"><div class="box" style="background:#fff;border:2px solid rgba(14,26,51,.18)"><h2>Past simple</h2><p>Finished time: <b>yesterday, last week, in 2019</b></p><div class="line" style="background:#0E1A33;width:65%"></div><p>I <b>saw</b> him yesterday.</p></div>
-<div class="box navy"><h2 style="color:#F2E6CA">Present perfect</h2><p>Time not finished, or the result matters now: <b class="k">today, ever, just, yet</b></p><div class="line" style="background:#F5C842"></div><p>I<b class="k">'ve seen</b> him today.</p></div></div>
+  'present-perfect-timeline-arrow-vs-past-simple-point': `
+<h1>Present perfect: past, but no time</h1><div class="sub">No time given: an arrow back from now. Time given: a point on the line.</div>
+<style>.lane{position:relative;height:190px;margin-bottom:6px}.lane .say{font:700 31px Gelasio,serif;position:absolute;left:0;top:0}
+.lane svg{position:absolute;left:0;top:50px}.tag{font:700 20px 'DM Sans';position:absolute}.pp{background:#F5C842;border-radius:999px;padding:2px 14px;font-size:19px;font-weight:700;margin-left:12px;vertical-align:middle}.ps{background:#0E1A33;color:#F2E6CA;border-radius:999px;padding:2px 14px;font-size:19px;font-weight:700;margin-left:12px;vertical-align:middle}</style>
+<div class="lane"><div class="say">“I have been to Italy.”<span class="pp">present perfect</span></div>
+<svg width="1088" height="120" viewBox="0 0 1088 120"><line x1="20" y1="70" x2="1060" y2="70" stroke="#0E1A33" stroke-width="5"/><circle cx="1040" cy="70" r="13" fill="#0E1A33"/>
+<text x="1040" y="112" text-anchor="middle" font-family="DM Sans" font-weight="700" font-size="22" fill="#0E1A33">now</text>
+<path d="M1010 40 C 800 -5, 450 -5, 200 40" fill="none" stroke="#E2B42F" stroke-width="9" stroke-linecap="round"/><path d="M215 18 L 190 44 L 226 50" fill="none" stroke="#E2B42F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="30" text-anchor="middle" font-family="DM Sans" font-size="22" fill="#5B5446">somewhere in here, I'm not saying when</text></svg></div>
+<div class="lane"><div class="say">“I was in Italy a year and a half ago.”<span class="ps">past simple</span></div>
+<svg width="1088" height="120" viewBox="0 0 1088 120"><line x1="20" y1="70" x2="1060" y2="70" stroke="#0E1A33" stroke-width="5"/><circle cx="1040" cy="70" r="13" fill="#0E1A33"/>
+<text x="1040" y="112" text-anchor="middle" font-family="DM Sans" font-weight="700" font-size="22" fill="#0E1A33">now</text>
+<circle cx="640" cy="70" r="15" fill="#F5C842" stroke="#0E1A33" stroke-width="4"/>
+<text x="640" y="112" text-anchor="middle" font-family="DM Sans" font-weight="700" font-size="22" fill="#0E1A33">1.5 years ago: draw the point here</text></svg></div>
 <div class="brand">Lesson Follow Up<i>free exercise: past simple or present perfect?</i></div>`,
   'do-vs-make-collocations-cheat-sheet': `
 <h1>Do or make?</h1><div class="sub">Make creates something. Do is a task or an activity.</div>
