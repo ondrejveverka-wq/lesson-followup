@@ -355,7 +355,7 @@ function runCircle(ex, stage, h) {
         box.querySelectorAll('button').forEach((x) => { x.disabled = true; if (x.textContent === right) x.classList.add('ok'); });
         if (!ok) b.classList.add('bad');
         if (it.explain) card.insertBefore(el('p', 'hint', it.explain), navr);
-        if (it.ask) card.insertBefore(el('p', 'askq', '🗣️ ' + it.ask), navr);
+        if (it.ask) card.insertBefore(el('p', 'askq', '' + it.ask), navr);
         const row = el('div', 'row');
         const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
         nb.onclick = st.next;
@@ -415,7 +415,7 @@ function runWrite(ex, stage, h) {
     const tried = [];
     const done = (ok) => {
       locked = true;
-      if (it.ask) card.insertBefore(el('p', 'askq', '🗣️ ' + it.ask), row);
+      if (it.ask) card.insertBefore(el('p', 'askq', '' + it.ask), row);
       st.record(ok, tried.length ? `${it.sign ? it.sign + ' ' : ''}${it.prompt} · You: ${tried.join(' / ')} · Right: ${answers[0]}` : null);
       row.innerHTML = '';
       const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
@@ -489,7 +489,7 @@ function runDialogue(ex, stage, h) {
   h.progress(0, gaps.length);
   let tries = 0;
   const finish = () => {
-    if (ex.ask && !card.querySelector('.askq')) card.insertBefore(el('p', 'askq', '🗣️ ' + ex.ask), row);
+    if (ex.ask && !card.querySelector('.askq')) card.insertBefore(el('p', 'askq', '' + ex.ask), row);
     gaps.forEach((g) => { if (g.bad) h.miss(`${g.line} · You: ${g.tried.join(' / ')} · Right: ${g.ans[0]}`); });
     const score = gaps.filter((g) => !g.bad).length;
     row.innerHTML = '';
@@ -525,14 +525,14 @@ function runDialogue(ex, stage, h) {
 /* ---------- LISTEN: before you listen → listen and answer → check → then the text and the important words ---------- */
 function runListen(ex, stage, h) {
   const card = el('div', 'card lis');
-  if (ex.before) card.append(el('p', 'askq before', '🗣️ Before you listen: ' + ex.before));
+  if (ex.before) card.append(el('p', 'askq before', 'Before you listen: ' + ex.before));
   const au = el('audio');
   au.controls = true; au.preload = 'metadata'; au.src = ex.audio;
   const pl = el('div', 'lplayer');
   const back = el('button', 'btn ghost', '⏪ 5 s');
   back.onclick = () => { au.currentTime = Math.max(0, au.currentTime - 5); };
-  const slow = el('button', 'btn ghost', '🐢 Slower');
-  slow.onclick = () => { const s = au.playbackRate < 1; au.playbackRate = s ? 1 : 0.85; slow.textContent = s ? '🐢 Slower' : '🐇 Normal speed'; };
+  const slow = el('button', 'btn ghost', 'Slower');
+  slow.onclick = () => { const s = au.playbackRate < 1; au.playbackRate = s ? 1 : 0.85; slow.textContent = s ? 'Slower' : 'Normal speed'; };
   pl.append(au, back, slow);
   const missing = el('p', 'hint', '');
   au.addEventListener('error', () => { missing.textContent = 'The recording is coming soon. For now, read the text below and answer.'; tbox.hidden = false; tbtn.style.display = 'none'; });
@@ -550,10 +550,10 @@ function runListen(ex, stage, h) {
       vt.append(tr);
     });
     vb.append(vt);
-    const mbtn = el('button', 'btn ghost', '🧩 Match the words to their meanings');
+    const mbtn = el('button', 'btn ghost', 'Match the words to their meanings');
     mbtn.type = 'button';
     const mbox = el('div', 'lmatch'); mbox.hidden = true;
-    mbtn.onclick = () => { mbox.hidden = !mbox.hidden; mbtn.textContent = mbox.hidden ? '🧩 Match the words to their meanings' : '🧩 Hide the matching task'; };
+    mbtn.onclick = () => { mbox.hidden = !mbox.hidden; mbtn.textContent = mbox.hidden ? 'Match the words to their meanings' : 'Hide the matching task'; };
     const names = ex.words.map((x) => x[0]);
     const order = shuffle(ex.words.map((x, i) => i));
     const sels = [];
@@ -602,7 +602,7 @@ function runListen(ex, stage, h) {
   row.append(check);
   card.append(out, row);
   /* print: the text, the questions and the words on paper, no answers marked */
-  const pbtn = el('button', 'btn ghost', '🖨 Print the text and questions');
+  const pbtn = el('button', 'btn ghost', 'Print the text and questions');
   pbtn.type = 'button';
   pbtn.onclick = () => {
     const old = document.querySelector('.lprintdoc'); if (old) old.remove();
@@ -631,11 +631,11 @@ function runListen(ex, stage, h) {
   };
   pl.append(pbtn);
   /* after checking: the text and the words */
-  const tbtn = el('button', 'btn ghost', '📄 Show the text');
+  const tbtn = el('button', 'btn ghost', 'Show the text');
   const tbox = el('div', 'ltext');
   tbox.hidden = true;
   ex.lines.forEach(([who, t]) => { const p = el('p', 'tl'); p.append(el('b', '', who + ': '), t); tbox.append(p); });
-  tbtn.onclick = () => { tbox.hidden = !tbox.hidden; tbtn.textContent = tbox.hidden ? '📄 Show the text' : '📄 Hide the text'; };
+  tbtn.onclick = () => { tbox.hidden = !tbox.hidden; tbtn.textContent = tbox.hidden ? 'Show the text' : 'Hide the text'; };
   const extra = el('div', 'lextra');
   extra.hidden = true;
   extra.append(el('div', 'row', null));
@@ -655,7 +655,7 @@ function runListen(ex, stage, h) {
     wb.append(t);
     extra.append(wb);
   }
-  if (ex.ask) extra.append(el('p', 'askq', '🗣️ ' + ex.ask));
+  if (ex.ask) extra.append(el('p', 'askq', '' + ex.ask));
   extra.append(listenAgain(ex, au));
   card.append(extra);
   stage.append(card);
@@ -685,7 +685,7 @@ function runListen(ex, stage, h) {
       rv.onclick = () => {
         ex.items.forEach((it, n) => { const li = qs.children[n]; if (li.classList.contains('done')) return; if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · (no answer) · Right: ${it.options[it.answer]}`); } li.classList.add('done'); li.querySelectorAll('.lopt').forEach((x) => { x.disabled = true; x.classList.remove('sel'); if (+x.dataset.i === it.answer) x.classList.add('ok'); }); });
         out.textContent = 'Here are the answers. Read the text and listen once more.';
-        tbox.hidden = false; tbtn.textContent = '📄 Hide the text';
+        tbox.hidden = false; tbtn.textContent = 'Hide the text';
         finish();
       };
       row.append(rv);
@@ -708,7 +708,7 @@ function listenAgain(ex, au) {
   const norm = (t) => t.toLowerCase().replace(/[^a-z0-9' ]/g, '').trim();
   const spread = (arr, n) => { if (arr.length <= n) return arr.slice(); const out = []; for (let k = 0; k < n; k++) out.push(arr[Math.round(k * (arr.length - 1) / (n - 1))]); return out; };
   const task = (icon, title, intro) => { const d = el('details', 'lagtask'); d.append(el('summary', '', icon + ' ' + title)); d.append(el('p', 'meta', intro)); wrap.append(d); return d; };
-  wrap.append(el('p', 'rulehd', '🔁 Listen again: more to do'));
+  wrap.append(el('p', 'rulehd', 'Listen again: more to do'));
   /* 2nd listening: fill the gaps */
   const vocab = (ex.words || []).map((w) => norm(w[0]));
   const cand = [];
@@ -790,15 +790,15 @@ function runFlip(ex, stage, h) {
   flip.tabIndex = 0;
   flip.title = 'Tap to flip the card';
   wrap.append(flip);
-  const tip = el('p', 'fliptip', '👆 Say the word, then tap the card to check.');
-  const show = el('button', 'btn go flipshow', '🔄 Show the word');
+  const tip = el('p', 'fliptip', 'Say the word, then tap the card to check.');
+  const show = el('button', 'btn go flipshow', 'Show the word');
   const yes = el('button', 'btn go', '✓ I knew it');
   const no = el('button', 'btn ghost', '✗ Not yet');
   const judge = el('div', 'row flipjudge');
   judge.append(no, yes);
   const nav = el('div', 'nav');
   const prev = el('button', 'btn ghost', '← Back');
-  const shuf = el('button', 'btn ghost', '🔀 Shuffle');
+  const shuf = el('button', 'btn ghost', 'Shuffle');
   const nextb = el('button', 'btn', 'Next →');
   const count = el('span', 'stepno');
   nav.append(prev, shuf, count, nextb);
@@ -813,7 +813,7 @@ function runFlip(ex, stage, h) {
     const on = flip.classList.contains('on');
     show.hidden = on;
     judge.hidden = !on;
-    show.textContent = '🔄 Show the word';
+    show.textContent = 'Show the word';
     nextb.textContent = n === cards.length - 1 ? 'Finish ✓' : 'Next →';
   };
   const paint = () => {
@@ -862,15 +862,15 @@ function runSpeak(ex, stage, h) {
   spic.hidden = true;
   const help = el('div', 'speakhelp');
   const ans = el('div', 'speakans');
-  const reveal = el('button', 'btn go', '💬 Show a possible answer');
-  const hint = el('button', 'btn ghost', '💡 Need ideas?');
+  const reveal = el('button', 'btn go', 'Show a possible answer');
+  const hint = el('button', 'btn ghost', 'Need ideas?');
   const btns = el('div', 'nav');
   btns.append(hint, reveal);
   const qcz = el('p', 'czline');
-  card.append(el('p', 'speaktip', '🗣️ Say your answer out loud first. Then compare.'), spic, q, qcz, help, ans, btns);
+  card.append(el('p', 'speaktip', 'Say your answer out loud first. Then compare.'), spic, q, qcz, help, ans, btns);
   const nav = el('div', 'nav');
   const prev = el('button', 'btn ghost', '← Back');
-  const shuf = el('button', 'btn ghost', '🔀 Shuffle');
+  const shuf = el('button', 'btn ghost', 'Shuffle');
   const nextb = el('button', 'btn', 'Next →');
   nav.append(prev, shuf, nextb);
   const paint = () => {
@@ -880,13 +880,13 @@ function runSpeak(ex, stage, h) {
     q.textContent = it.q;
     { const c = window.CZ_TR && window.CZ_TR[it.q]; qcz.textContent = c ? '🇨🇿 ' + c : ''; qcz.hidden = !c; }
     ans.textContent = ''; ans.hidden = true; help.textContent = ''; help.hidden = true;
-    hint.hidden = !it.help; reveal.textContent = '💬 Show a possible answer'; hint.textContent = '💡 Need ideas?';
+    hint.hidden = !it.help; reveal.textContent = 'Show a possible answer'; hint.textContent = 'Need ideas?';
     nextb.textContent = n === items.length - 1 ? 'Finish ✓' : 'Next →';
     h.progress(n, items.length);
   };
   /* click once to show, click again to hide */
-  reveal.onclick = () => { const on = ans.hidden; ans.textContent = items[n].a; ans.hidden = !on; reveal.textContent = on ? '🙈 Hide the answer' : '💬 Show a possible answer'; };
-  hint.onclick = () => { const on = help.hidden; help.textContent = items[n].help; help.hidden = !on; hint.textContent = on ? '🙈 Hide ideas' : '💡 Need ideas?'; };
+  reveal.onclick = () => { const on = ans.hidden; ans.textContent = items[n].a; ans.hidden = !on; reveal.textContent = on ? 'Hide the answer' : 'Show a possible answer'; };
+  hint.onclick = () => { const on = help.hidden; help.textContent = items[n].help; help.hidden = !on; hint.textContent = on ? 'Hide ideas' : 'Need ideas?'; };
   prev.onclick = () => { n = (n - 1 + items.length) % items.length; paint(); };
   nextb.onclick = () => { if (n === items.length - 1) { h.progress(items.length, items.length); h.finish(`You talked about ${items.length} questions. Well done!`, true); return; } n += 1; paint(); };
   shuf.onclick = () => { items = shuffle(items); n = 0; paint(); };
@@ -1639,7 +1639,7 @@ function startPlayer() {
     fig.append(Object.assign(el('img'), { src: bph.src, alt: bph.alt, decoding: 'async', width: 1200, height: 600 }));
     ps.append(fig);
   }
-  if (ex.ai) ps.append(el('p', 'rule-en', '🤖 A first draft made by AI, just for you. Your teacher will check it.'));
+  if (ex.ai) ps.append(el('p', 'rule-en', 'A first draft made by AI, just for you. Your teacher will check it.'));
   const how = howtoLine(ex);
   if (how) ps.append(how);
   if (ex.instructions) ps.append(el('p', 'meta', ex.instructions));
@@ -1703,7 +1703,7 @@ function startPlayer() {
         [].concat(ex.rule.cz || []).forEach((t) => r.append(el('p', 'rule-cz', t)));
         box.append(r);
       }
-      if (ex.ai && ex.ask) box.append(el('p', 'askq', '🗣️ ' + ex.ask));
+      if (ex.ai && ex.ask) box.append(el('p', 'askq', '' + ex.ask));
       const row = el('div', 'row');
       const again = el('button', 'btn ghost', '↺ Try again');
       again.onclick = () => location.reload();
@@ -1727,9 +1727,9 @@ function startPlayer() {
         const vN = isVol ? +vm[2] + 1 : 2;
         const v2 = (isVol ? vm[1] : slug) + '-' + vN;
         if (window.EXERCISES[v2]) {
-          const go = el('a', 'btn go', `➕ More like this: Volume ${vN} →`); go.href = 'e/' + encodeURIComponent(v2) + '.html'; nextB.remove(); row.append(go);
+          const go = el('a', 'btn go', `More like this: Volume ${vN} →`); go.href = 'e/' + encodeURIComponent(v2) + '.html'; nextB.remove(); row.append(go);
         }
-        const more = el('button', 'btn ghost', `➕ More like this (Volume ${vN})`);
+        const more = el('button', 'btn ghost', `More like this (Volume ${vN})`);
         if (window.EXERCISES[v2] || ex.ai || ex.mine) more.hidden = true;
         const note = el('p', 'rule-en', '');
         const thanks = () => { more.hidden = true; note.textContent = `I am working on Volume ${vN} of this exercise, just for you.`; };
@@ -1742,7 +1742,7 @@ function startPlayer() {
           fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Volume ${vN} wanted: ${ex.title}`, from_name: 'Lesson Follow-up', name: (() => { try { return localStorage.getItem('lf-name') || 'A student'; } catch (e) { return 'A student'; } })(), message: `A student liked this exercise and wants more.\nStudent: ${(() => { try { return localStorage.getItem('lf-name') || '(no name given)'; } catch (e) { return '(no name given)'; } })()}\nExercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}\nLink: ${location.href.split('#')[0]}\nDate: ${new Date().toLocaleString()}` }) })
             .then((r) => r.json()).then((j) => { if (!j.success) throw 0; try { localStorage.setItem(mk, '1'); } catch (e) {} thanks(); })
-            .catch(() => { more.disabled = false; more.textContent = `➕ More like this (Volume ${vN})`; note.textContent = "It didn't send. Check your internet and try again."; });
+            .catch(() => { more.disabled = false; more.textContent = `More like this (Volume ${vN})`; note.textContent = "It didn't send. Check your internet and try again."; });
         };
         row2.append(more); box.append(note);
       }
@@ -1801,10 +1801,10 @@ function startPlayer() {
           const subj = `Score [${autoCode}]: ${ex.title} ${sc.right}/${sc.total}`;
           let saved = ''; try { saved = localStorage.getItem('lf-name') || ''; } catch (e) {}
           const am = el('div', 'send sendme');
-          am.append(el('p', 'sendhd', '📨 Send your result to Ondřej'));
+          am.append(el('p', 'sendhd', 'Send your result to Ondřej'));
           const an = el('input'); Object.assign(an, { type: 'text', placeholder: 'Your surname (optional)', autocomplete: 'name' }); an.value = saved;
           const ao = el('p', 'senderr', '');
-          const ab = el('button', 'btn go', '📨 Send');
+          const ab = el('button', 'btn go', 'Send');
           ab.onclick = () => {
             if (autoSent) return;
             const name = an.value.trim();
@@ -1819,13 +1819,13 @@ function startPlayer() {
         } else {
         /* one click: straight to Ondřej's inbox (Web3Forms, no login; the key is public by design) */
         const me = el('details', 'send sendme');
-        me.append(el('summary', '', ex.type === 'story' ? '📨 Send my answers and words to Ondřej' : '📨 Send my score to Ondřej'));
+        me.append(el('summary', '', ex.type === 'story' ? 'Send my answers and words to Ondřej' : 'Send my score to Ondřej'));
         if (ex.type === 'story') me.open = true; /* the opinion text is written for the teacher, so the send box is open */
         const mn = el('input'); Object.assign(mn, { type: 'text', placeholder: 'Your surname', autocomplete: 'name' });
         try { mn.value = localStorage.getItem('lf-name') || ''; } catch (e) {}
         const mm = el('input'); Object.assign(mm, { type: 'text', placeholder: 'A message (optional)' });
         const mo = el('p', 'senderr', '');
-        const mb = el('button', 'btn go', '📨 Send');
+        const mb = el('button', 'btn go', 'Send');
         mb.onclick = () => {
           const name = mn.value.trim();
           if (!name) { mo.textContent = 'Please write your surname first.'; mn.focus(); return; }
@@ -1834,7 +1834,7 @@ function startPlayer() {
           mb.disabled = true; mo.textContent = 'Sending…';
           fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Score: ${name} · ${ex.title} ${sc.right}/${sc.total}`, from_name: 'Lesson Follow-up', name, message: txt }) })
-            .then((r) => r.json()).then((j) => { if (!j.success) throw 0; mo.textContent = '✓ Sent. Thank you!'; mb.disabled = false; mb.textContent = '📨 Send again'; })
+            .then((r) => r.json()).then((j) => { if (!j.success) throw 0; mo.textContent = '✓ Sent. Thank you!'; mb.disabled = false; mb.textContent = 'Send again'; })
             .catch(() => { mb.disabled = false; mo.textContent = "It didn't send. Check your internet and try again."; });
         };
         const r1 = el('div', 'row'); r1.append(mb);
@@ -1844,7 +1844,7 @@ function startPlayer() {
         if (!hwCode && window.lfTeacher && window.lfTeacher.on) {
           /* any visitor: a copy of their own result to their own e-mail */
           const cp = el('details', 'send');
-          cp.append(el('summary', '', '📧 Send the result to my e-mail'));
+          cp.append(el('summary', '', 'Send the result to my e-mail'));
           const cn = el('input'); Object.assign(cn, { type: 'text', placeholder: 'Your name (optional)', autocomplete: 'name', maxLength: 60 });
           try { cn.value = localStorage.getItem('lf-name') || ''; } catch (e) {}
           const ce = el('input'); Object.assign(ce, { type: 'email', placeholder: 'Your e-mail', autocomplete: 'email', maxLength: 120 });
@@ -1865,7 +1865,7 @@ function startPlayer() {
           box.append(cp);
         }
         const send = el('details', 'send');
-        send.append(el('summary', '', '✉️ Send it to another teacher'));
+        send.append(el('summary', '', 'Send it to another teacher'));
         const nm = el('input'); Object.assign(nm, { type: 'text', placeholder: 'Your surname', autocomplete: 'name' });
         const to = el('input'); Object.assign(to, { type: 'email', placeholder: "Your teacher's e-mail", autocomplete: 'email' });
         const err = el('p', 'senderr', '');
@@ -1899,7 +1899,7 @@ function startPlayer() {
       o.append(box);
       document.body.append(o);
       /* click outside the box (or press Escape) closes it; a small button brings the result back */
-      const reopen = el('button', 'btn ghost reopen', '📊 Show my result');
+      const reopen = el('button', 'btn ghost reopen', 'Show my result');
       reopen.type = 'button';
       const closeFin = () => { o.remove(); document.removeEventListener('keydown', onKey); if (!document.querySelector('.reopen')) document.body.append(reopen); };
       const onKey = (e) => { if (e.key === 'Escape') closeFin(); };
@@ -1938,7 +1938,7 @@ function vocabBox(ex) {
   if (!rows || !rows.length) return null;
   const cz = !/^(B2|C1|C2)/.test(ex.level || '');
   const wrap = el('div', 'vocabbox');
-  const btn = el('button', 'btn ghost vbtn', '📖 Show words');
+  const btn = el('button', 'btn ghost vbtn', 'Show words');
   btn.setAttribute('aria-expanded', 'false');
   const tbl = el('div', 'vtable');
   tbl.hidden = true;
@@ -1948,7 +1948,7 @@ function vocabBox(ex) {
     if (cz && r[3]) d.append(el('span', 'vc', '🇨🇿 ' + r[3]));
     tbl.append(d);
   });
-  btn.onclick = () => { tbl.hidden = !tbl.hidden; btn.textContent = tbl.hidden ? '📖 Show words' : '📖 Hide words'; btn.setAttribute('aria-expanded', String(!tbl.hidden)); };
+  btn.onclick = () => { tbl.hidden = !tbl.hidden; btn.textContent = tbl.hidden ? 'Show words' : 'Hide words'; btn.setAttribute('aria-expanded', String(!tbl.hidden)); };
   wrap.append(btn, tbl);
   return wrap;
 }

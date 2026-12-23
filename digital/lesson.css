@@ -461,3 +461,5 @@ html.ecb-night body.dig.okbtns .brow .lbtn:not(.opt):not(.chip):not(.oddw){color
   #dlist .dcard .meta span{font-size:11px;padding:2px 7px}
   #dlist .dcard div>p:nth-of-type(3),#dlist .dcard .lbtn{display:none}
 }
+
+@media(max-width:600px){.prose table,.gbox table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}.prose td,.prose th,.gbox td,.gbox th{min-width:70px}}
