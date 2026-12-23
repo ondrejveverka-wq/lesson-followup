@@ -12,6 +12,7 @@ The blog exists to bring people to lessonfollowup.com through Google, Google Ima
 1. **Always his ideas and his descriptions.** The content comes from Ondrej. Even if he says "write it yourself", do not just write. First tell him what you think about the topic (angle, why people search it, what you would cover), ask for his own ideas, stories and descriptions, and then build the article on what he says. Back his broad ideas up with real sources and quotations (Cambridge, Council of Europe, Cambridge Dictionary and similar), but his experience is the article. Example: for level A1 to C1 he gave the hotel story (someone was in his booked room in Vienna) and described each level through it; the official CEFR wording was added as a quotation.
 2. **Always use the Rank Math checklist from his screenshots** (below, and in `rank-math-screenshots/`). Every article must pass it, without keyword stuffing.
 3. **Make it read like a human wrote it.** See "Human voice" below.
+4. **Always correct him when he is wrong (23 Dec, 16:52).** If something Ondrej says is incorrect or ungrammatical, you must tell him plainly and say what is right, even if it is awkward. Example he gave: if he says the past perfect is always used with the future, correct him. Do not write the wrong claim into the article. List the corrections in your reply to him ("you said X, but Y, so I wrote Y"). Also mention places where his idea is right but too narrow (present perfect article: "no time given" does not cover situations that continue up to now, for/since, so that case was added).
 
 ## Rank Math checklist (screenshots of his school blog, skolakoala.cz, score 86/100)
 
@@ -74,4 +75,4 @@ Also in his screenshot: Rank Math keyword box shows one main keyword plus relate
 - Never merge or publish; draft PR only. Nothing is sent to anyone.
 - Links: root-relative paths do not work in the preview; the build uses `../` paths for the live site.
 - `blog/*.html` is generated: change `blog/src/*.md` and run the build.
-- Other four first articles (`present-perfect-vs-past-simple`, `do-vs-make`, `formal-email-in-english`, `czech-mistakes-in-english`) do not yet pass the checklist.
+- Articles `do-vs-make`, `formal-email-in-english`, `czech-mistakes-in-english` are drafts and do not yet pass the checklist.
