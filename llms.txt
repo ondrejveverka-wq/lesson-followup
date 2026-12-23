@@ -795,6 +795,7 @@ Good to know:
 
 
 
+
 ## Blog
 - [Blog index](https://lessonfollowup.com/blog/index.html): short answers to English questions, each with a free exercise.
 - [Present perfect or past simple? Ask one question](https://lessonfollowup.com/blog/present-perfect-vs-past-simple.html): Use the past simple for a finished time and the present perfect when the time is not finished or the result matters now. Clear rules, examples and Czech traps.
