@@ -91,7 +91,8 @@
     if (timer) { clearTimeout(timer); timer = null; } if (auto && n < slides.length - 1) timer = setTimeout(function () { go(cur + 1); }, sec);
   }
   function setAuto(v) { auto = v; document.getElementById('auto').classList.toggle('on', v); if (timer) clearTimeout(timer); if (v) timer = setTimeout(function () { go(cur + 1); }, 1500); }
-  function fit() { var s = Math.min(innerWidth / 1280, innerHeight / 720); stage.style.transform = 'scale(' + s + ')'; }
+  /* narrow or tall windows (a phone, or the frame on the How it works page) get a portrait layout */
+  function fit() { var pt = innerWidth < innerHeight * 0.85, W = pt ? 640 : 1280, H = pt ? Math.min(1500, Math.max(900, Math.round(640 * innerHeight / innerWidth))) : 720; stage.classList.toggle('pt', pt); stage.style.width = W + 'px'; stage.style.height = H + 'px'; stage.style.transform = 'translate(-50%,-50%) scale(' + Math.min(innerWidth / W, innerHeight / H) + ')'; }
   function fs() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen && document.documentElement.requestFullscreen(); }
   addEventListener('resize', fit); fit();
   addEventListener('keydown', function (e) {

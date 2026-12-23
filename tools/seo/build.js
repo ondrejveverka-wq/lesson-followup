@@ -36,6 +36,9 @@ vm.runInContext('(function(window){' + R('digital/catalog.js') + '\n})(window)',
 const DIG = (dctx.window.DIGITAL || []).filter((x) => /^[a-z0-9-]+$/.test(x.slug) && fs.existsSync(path.join(ROOT, 'digital/lessons', x.slug + '.js')));
 for (const x of DIG) { try { vm.runInContext('(function(window){' + R('digital/lessons/' + x.slug + '.js') + '\n})(window)', dctx); } catch (e) { /* lesson file that needs a browser: catalog data is enough */ } }
 const LES = dctx.window.LESSONS || {};
+/* exercises that live inside digital lessons: the Practice header counts them too (715 catalog + these = the number visitors see) */
+try { vm.runInContext('(function(window){' + R('digital/activities.js') + '\n})(window)', dctx); } catch (e) { /* counted as 0 */ }
+const N_LESSON_EX = (dctx.window.LESSON_ACTIVITIES || []).length;
 
 /* ---------- exercise text that can be read without scripts ---------- */
 function itemsOf(e) {
@@ -336,7 +339,11 @@ ${secs.map(([t, d, ns]) => `<h2>${esc(t)}</h2><p>${esc(d)}</p><ul class="tgrid">
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">Topics</a></p><h1>How the website works</h1>
-<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${slugs.length} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).</p>
+<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${slugs.length + N_LESSON_EX} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).</p>
+<h2>Watch it in 40 seconds</h2>
+<div class="tour"><iframe src="../start/index.html?for=teachers&amp;lang=en" title="Animated tour of Lesson Follow Up: 7 slides" loading="lazy" allow="fullscreen"></iframe></div>
+<p class="tourn">Use the arrows or tap to move on. The buttons under the slides switch between the teacher and student versions and between English and Czech. <a href="../start/index.html?for=students">Open it full page</a>.</p>
+<style>.tour{margin:14px 0 6px;border-radius:14px;overflow:hidden;background:#0B1426;aspect-ratio:16/9;box-shadow:0 14px 36px -18px rgba(14,26,51,.6)}.tour iframe{display:block;width:100%;height:100%;border:0}.tourn{font-size:14px;opacity:.75}@media (max-width:640px){.tour{aspect-ratio:3/4.4}}</style>
 <h2>For students</h2>
 <ul><li><b>No login, no ads.</b> Open an exercise and play. It works on a phone.</li>
 <li><b>Find something to practise.</b> Use <a href="topics.html">Topics</a> (tenses, grammar, words), search by level or type, or press "Pick an exercise for me".</li>
@@ -352,7 +359,7 @@ ${secs.map(([t, d, ns]) => `<h2>${esc(t)}</h2><p>${esc(d)}</p><ul class="tgrid">
 <p>Yes. The exercises are free to use for learning and teaching, please do not resell them. The site counts visits anonymously and uses no tracking cookies; see the <a href="../privacy.html">privacy policy</a>.</p>
 <h2>Questions or a mistake in an exercise?</h2>
 <p>Write to <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a>.</p></main>`);
-  W('practice/how-it-works.html', page);
+  W('practice/how-it-works.html', page.replace('frame-src ', "frame-src 'self' "));
 }
 for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|topic)-.*\.html$/.test(f) && !keepH.has(f)) fs.unlinkSync(path.join(ROOT, 'practice', f));
 

@@ -3,7 +3,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:#0B1426;font-family:'DM Sans',system-ui,sans-serif;color:var(--navy);overflow:hidden}
 #frame{position:fixed;inset:0;display:grid;place-items:center}
-#stage{width:1280px;height:720px;position:relative;transform-origin:center;background:var(--paper);overflow:hidden;border-radius:6px}
+#stage{width:1280px;height:720px;position:absolute;left:50%;top:50%;transform-origin:center;background:var(--paper);overflow:hidden;border-radius:6px}
 .slide{position:absolute;inset:0;padding:64px 84px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;visibility:hidden}
 .slide.cur{visibility:visible}
 .slide.dark{background:var(--navy);color:#F2E6CA}
@@ -97,3 +97,18 @@ p.lead{font-size:26px;line-height:1.4;margin:22px 0 0;color:var(--muted)}
 .tr.th{font:700 14px 'DM Sans';letter-spacing:.08em;text-transform:uppercase;color:var(--brown)}
 .st,.st.y,.st.n{background:none;padding:5px 0}.st.y{color:var(--ok)}.st.n{color:#B3382C}
 @media (prefers-reduced-motion:reduce){.cur .tick{animation:none!important;transform:translateX(50%)}}
+
+/* portrait layout: one column, text on top, picture below */
+#stage.pt{width:640px;height:900px}
+.pt .slide{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;gap:30px;padding:40px 40px 110px;text-align:center;justify-items:center}
+.pt h1{font-size:56px}.pt h2{font-size:42px}.pt p.lead{font-size:23px;margin-top:16px}
+.pt .phone{transform:scale(.82);margin:-50px 0}
+.pt .big{font-size:96px}.pt .pills{margin-top:16px}.pt .cup{width:170px;height:170px}
+.pt .mess{height:250px;width:300px}.pt .mess i{width:120px;height:160px}
+.pt .board,.pt .tbl{max-width:100%}.pt .qrbox svg{width:190px;height:190px}.pt .url{font-size:36px}
+.pt .pills{justify-content:center}
+.pt .row .bar{max-width:60%}
+#ui{max-width:96vw;flex-wrap:nowrap;white-space:nowrap;justify-content:center}
+
+@media (max-width:700px){#ui{font-size:12px;gap:2px;padding:4px 6px;bottom:10px}#ui button,#ui a{padding:5px 7px}}
+@media (max-width:700px){#fs{display:none}}
