@@ -57,8 +57,13 @@ function itemsOf(e) {
   }
   return out.slice(0, 14);
 }
+
 const lvl = (e) => (LEVELS.includes(e.level) ? e.level : e.level || '');
-function exTitle(e) { return `${e.title} · ${lvl(e)} English ${TYPES[e.type].toLowerCase()} exercise`; }
+function exTitle(e, k) {
+  const t = plain(e.title), topic = k ? TOPIC[k] : '', pre = topic && GRAMMAR_TOPICS.has(topic) && !t.toLowerCase().includes(topic.toLowerCase()) ? topic + ': ' : '';
+  const core = `${pre}${t} \u00b7 ${lvl(e)} English ${TYPES[e.type].toLowerCase()} exercise`;
+  return core.length <= 62 ? core + ' \u00b7 Lesson Follow Up' : core;
+}
 function exDesc(e) {
   const d = plain(e.description).replace(/[.…!?]*$/, '');
   return cut(`${d}. Free interactive ${lvl(e)} English exercise (${TYPES[e.type].toLowerCase()})${e.pack ? ', topic: ' + plain(e.pack) : ''}. No login, works on a phone.`, 200);
@@ -79,28 +84,88 @@ function head({ title, desc, url, image, ld, extra = '' }) {
 }
 const crumbs = (list) => ({ '@type': 'BreadcrumbList', itemListElement: list.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) });
 
+
+/* ---------- topics: one clear grammar/vocabulary topic per exercise, for titles and hub pages (23 Dec 2026) ----------
+   Several packs belong to one topic a learner would search ("Step by step: present perfect (Have you ever…?)", "Present Perfect", "just, already, yet"
+   are all present perfect). The first matching rule wins, so more specific rules come first. Everything else keeps its pack name. */
+const TOPICS = [
+  ['Present perfect continuous', /present perfect continuous/i],
+  ['Present perfect', /present perfect|have you ever|just, already, yet|for or since|^pp-/i],
+  ['Past perfect', /past perfect/i],
+  ['Past simple', /past simple|was, were|was \/ were|regular and irregular|^step by step: was/i],
+  ['Present continuous', /present continuous/i],
+  ['Present simple', /present simple|do, does|he \/ she \/ it|be or do|adverbs of frequency/i],
+  ['Conditionals', /conditional|if alternatives|wish, if only|unless/i],
+  ['Passive voice', /passive|is said that/i],
+  ['Modal verbs', /modal|can, can.t|can \/ can.t|must, might|have to|needn.t|would rather/i],
+  ['Future forms', /future|going to|will and/i],
+  ['Articles', /^articles|a \/ an|a, the or nothing/i],
+  ['Prepositions', /^prepositions|in, on, at|words \+ prepositions/i],
+  ['Reported speech', /reported speech/i],
+  ['Relative clauses', /relative clauses/i],
+  ['Comparatives and superlatives', /comparing adjectives|comparatives|superlatives/i],
+  ['Question tags', /question tags/i],
+  ['Phrasal verbs', /phrasal verbs/i],
+  ['Linking words', /linking words|conjunctions|discourse markers|contrast:/i],
+  ['Business English', /business english|negotiat/i],
+  ['Idioms', /idioms/i],
+  ['Collocations', /collocations/i],
+];
+/* the ones that read badly as a topic in Google, or are a story or game rather than a topic: no hub page, no topic prefix */
+const NOHUB = /yes, but only|where are my keys|english games|made for you|a2 level check|students logistics|just a minute/i;
+const GRAMMAR_TOPICS = new Set(TOPICS.map((t) => t[0]).filter((n) => !/^(Business English|Idioms|Collocations|Phrasal verbs|Linking words)$/.test(n)));
+const topicOf = (k) => { const e = EX[k], text = [e.pack || '', plain(e.title), k.startsWith('pp-') ? 'pp-' : ''].join(' ');
+  for (const [n, re] of TOPICS) if (re.test(e.pack || '') || re.test(plain(e.title)) || (n === 'Present perfect' && k.startsWith('pp-'))) return n;
+  return e.pack && !NOHUB.test(e.pack) ? plain(e.pack) : ''; };
+const TOPIC = {}; slugs.forEach((k) => { TOPIC[k] = topicOf(k); });
+const topicGroups = {}; slugs.forEach((k) => { if (TOPIC[k]) (topicGroups[TOPIC[k]] = topicGroups[TOPIC[k]] || []).push(k); });
+const slugify = (t) => plain(t).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const topicFile = (n) => (topicGroups[n] && topicGroups[n].length >= 4 && slugify(n) ? `topic-${slugify(n)}.html` : '');
+const levelFile = (L) => (LEVELS.includes(L) ? `level-${L.toLowerCase()}.html` : '');
+const typeFile = (t) => (slugs.filter((k) => EX[k].type === t).length >= 5 ? `type-${slugify(TYPES[t])}.html` : '');
+/* a short plain-English rule for the main grammar topics: shown on the exercise page and the topic page, and the sentence a search engine or chatbot can quote */
+const TOPIC_INTRO = {
+  'Present perfect': 'The present perfect (have / has + past participle) links the past to now. We use it for life experience (I have been to Italy), for something that started in the past and continues (I have lived here for ten years) and for finished actions with a result now (I have lost my keys). We do not use it with a finished time such as yesterday or in 2019: there we use the past simple.',
+  'Present perfect continuous': 'The present perfect continuous (have / has been + -ing) shows an activity that started in the past and is still going on or has just stopped, and it stresses how long: I have been waiting for an hour.',
+  'Past perfect': 'The past perfect (had + past participle) shows an action that happened before another moment in the past: when I arrived, the film had already started.',
+  'Past simple': 'The past simple describes finished actions at a finished time: I visited Prague last year. Regular verbs end in -ed (worked); irregular verbs change (went, saw, had). Questions and negatives use did / didn\u2019t + the base verb: Did you see it? I didn\u2019t go.',
+  'Present simple': 'The present simple is for habits, routines and facts: I work in Brno. She works in Brno. With he / she / it the verb takes -s, and questions and negatives use do / does: Does she work here? He doesn\u2019t work here.',
+  'Present continuous': 'The present continuous (am / is / are + -ing) describes what is happening now or around now, and fixed plans: I am reading. We are meeting at six.',
+  'Conditionals': 'Conditionals use if. Zero: if + present, present (facts). First: if + present, will (real future). Second: if + past, would (unreal now). Third: if + past perfect, would have (unreal past).',
+  'Passive voice': 'The passive (be + past participle) puts the action or the object first: The window was broken. We use it when the person who did the action is unknown or not important.',
+  'Modal verbs': 'Modal verbs (can, could, should, must, might, would) are followed by the base verb and do not add -s: She can swim. You should rest. They show ability, advice, obligation, permission and possibility.',
+  'Future forms': 'Use will for decisions at the moment of speaking and predictions, going to for plans and for things we can see are about to happen, and the present continuous for fixed arrangements.',
+  'Articles': 'Use a / an for one of many or when we first mention something, the when both speaker and listener know which one, and no article for general plurals and uncountable nouns: I like music.',
+  'Prepositions': 'Prepositions show time, place and direction. For time: at a time (at six), on a day (on Monday), in a month or year (in May, in 2019). For place: at a point, in a space, on a surface.',
+  'Reported speech': 'In reported speech the tense usually moves one step back: \u201CI am tired\u201D becomes She said she was tired. Pronouns and time words change as well (today becomes that day).',
+  'Relative clauses': 'Relative clauses add information about a noun: who for people, which for things, that for both, where for places, whose for possession. The man who lives next door is a doctor.',
+  'Comparatives and superlatives': 'Short adjectives add -er / -est (taller, the tallest); longer ones use more / the most (more interesting, the most interesting). Irregular: good, better, the best.',
+  'Question tags': 'A question tag is a short question at the end of a sentence to check or agree. A positive sentence gets a negative tag and the other way round: You like coffee, don\u2019t you? She isn\u2019t here, is she?',
+};
+
 /* ---------- 1. one page per exercise ---------- */
 /* The page carries plain text for Google and AI search; the app replaces it once its scripts have loaded.
    Hide that text from the first paint when JavaScript runs, so visitors never see it flash (10 Dec 2026).
    Without JavaScript (and for crawlers reading the HTML) the text stays. */
 const NOFLASH = '<script>document.documentElement.classList.add(\'seo-js\')</script><style>.seo-js .seo-static{display:none}</style>';
+const SEOMORE_CSS = '\n<style>.seo-more{max-width:760px;margin:10px auto 40px;padding:0 16px;line-height:1.55;font-size:15px}.seo-more nav{font-size:13px;opacity:.75;margin-bottom:8px}.seo-more h2{font:700 20px/1.25 Gelasio,Georgia,serif;margin:10px 0}.seo-more details{margin:10px 0}.seo-more summary{cursor:pointer;font-weight:700}.seo-more ol{padding-left:20px}.seo-more a{text-decoration:underline}</style>';
 const GEN = '<!-- Made by tools/seo/build.js from practice/play.html. Do not edit: change play.html or the exercise, then run the build. -->';
 if (!/<div class="wrap" id="app"><\/div>/.test(playTpl) || !/<script>startPlayer\(\)<\/script>/.test(playTpl)) throw new Error('play.html changed shape: update tools/seo/build.js');
 const byPack = {};
 slugs.forEach((k) => { const p = EX[k].pack; if (p) (byPack[p] = byPack[p] || []).push(k); });
 const keepE = new Set();
 for (const k of slugs) {
-  const e = EX[k], url = `${SITE}/practice/e/${k}.html`, title = exTitle(e), desc = exDesc(e), items = itemsOf(e);
+  const e = EX[k], url = `${SITE}/practice/e/${k}.html`, title = exTitle(e, k), desc = exDesc(e), items = itemsOf(e);
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'LearningResource', '@id': url + '#exercise', name: plain(e.title), headline: title, description: desc, url, image: ogImg(e.type),
       learningResourceType: e.type === 'quiz' ? 'Quiz' : e.type === 'story' ? 'Reading' : 'Exercise', interactivityType: 'active', educationalLevel: e.level ? 'CEFR ' + e.level : undefined,
       educationalAlignment: e.level ? { '@type': 'AlignmentObject', alignmentType: 'educationalLevel', educationalFramework: 'CEFR', targetName: e.level } : undefined,
-      teaches: e.pack ? plain(e.pack) : plain(e.title), about: { '@type': 'Thing', name: 'English as a foreign language' }, keywords: [e.pack, ...(e.tags || []), TYPES[e.type], 'English ' + e.level].filter(Boolean).map(plain).join(', '),
-      audience: { '@type': 'EducationalAudience', educationalRole: 'student', audienceType: 'Adult learners of English' },
+      teaches: TOPIC[k] || (e.pack ? plain(e.pack) : plain(e.title)), about: { '@type': 'Thing', name: TOPIC[k] ? 'English ' + TOPIC[k].toLowerCase() : 'English as a foreign language' }, educationalUse: 'practice', timeRequired: 'PT10M', keywords: [e.pack, ...(e.tags || []), TYPES[e.type], 'English ' + e.level].filter(Boolean).map(plain).join(', '),
+      audience: [{ '@type': 'EducationalAudience', educationalRole: 'student', audienceType: 'Adult learners of English' }, { '@type': 'EducationalAudience', educationalRole: 'teacher', audienceType: 'English teachers looking for ready exercises' }],
       inLanguage: 'en', isAccessibleForFree: true, isFamilyFriendly: true, author: AUTHOR, publisher: PUB, isPartOf: { '@type': 'WebSite', name: 'Lesson Follow Up', url: SITE + '/' } },
-    crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', SITE + '/practice/all.html'], [plain(e.title), url]]),
+    crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', SITE + '/practice/all.html'], ...(topicFile(TOPIC[k]) ? [[TOPIC[k] + ' exercises', SITE + '/practice/' + topicFile(TOPIC[k])]] : []), [plain(e.title), url]]),
   ] };
-  const related = (e.pack ? byPack[e.pack] : []).filter((x) => x !== k).slice(0, 6);
+  const related = (TOPIC[k] && topicGroups[TOPIC[k]] ? topicGroups[TOPIC[k]] : e.pack ? byPack[e.pack] : []).filter((x) => x !== k).slice(0, 8);
   const body = `<div class="wrap" id="app"><article class="seo-static">
 <p><a href="index.html">Lesson Follow Up · Practice</a> › <a href="all.html">All exercises</a></p>
 <h1>${esc(plain(e.title))}</h1>
@@ -110,11 +175,18 @@ ${items.length ? `<ul>${items.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` :
 <p>A free interactive English exercise for adult learners. No login, no ads. Made by Ondřej Veverka, an English teacher, from his own lessons. This page needs JavaScript to play.</p>
 ${related.length ? `<p>More on this topic: ${related.map((x) => `<a href="e/${x}.html">${esc(plain(EX[x].title))}</a>`).join(' · ')}</p>` : ''}
 </article></div>`;
+
+  const rule = e.rule && e.rule.en ? [].concat(e.rule.en).map(plain).join(' ') : (TOPIC_INTRO[TOPIC[k]] || '');
+  const hubLinks = [topicFile(TOPIC[k]) && `<a href="${topicFile(TOPIC[k])}">${esc(TOPIC[k])} exercises</a>`, levelFile(e.level) && `<a href="${levelFile(e.level)}">${esc(e.level)} English exercises</a>`, typeFile(e.type) && `<a href="${typeFile(e.type)}">${esc(TYPES[e.type])} exercises</a>`, '<a href="all.html">All exercises</a>'].filter(Boolean);
+  const more = `<section class="wrap seo-more" aria-label="About this exercise"><nav aria-label="Breadcrumb"><a href="index.html">Practice</a> \u203a ${topicFile(TOPIC[k]) ? `<a href="${topicFile(TOPIC[k])}">${esc(TOPIC[k])}</a> \u203a ` : ''}${esc(plain(e.title))}</nav>
+<h2>${esc(TOPIC[k] && GRAMMAR_TOPICS.has(TOPIC[k]) ? TOPIC[k] + ' exercise' : 'About this exercise')}: ${esc(plain(e.title))}</h2>
+<p>${esc(lvl(e))}${LEVEL_NAME[e.level] ? ' (' + LEVEL_NAME[e.level] + ')' : ''} · ${esc(TYPES[e.type].toLowerCase())}. ${esc(plain(e.description))} Free, no login, works on a phone. Teachers: share the link with your students or show the QR code in class.</p>${rule ? `\n<p><b>The rule in short.</b> ${esc(rule)}</p>` : ''}
+<p>More: ${hubLinks.join(' · ')}</p>${related.length ? `\n<p>Related: ${related.map((x) => `<a href="e/${x}.html">${esc(plain(EX[x].title))} (${esc(EX[x].level || '')})</a>`).join(' · ')}</p>` : ''}</section>`;
   let h = playTpl
     .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN}\n<base href="../">\n${NOFLASH}`)
     .replace(/<meta name="robots"[^>]*>\n?/, '')
-    .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image: ogImg(e.type), ld }))
-    .replace('<div class="wrap" id="app"></div>', body)
+    .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image: ogImg(e.type), ld, extra: SEOMORE_CSS }))
+    .replace('<div class="wrap" id="app"></div>', body + '\n' + more)
     .replace('<script>startPlayer()</script>', `<script>window.EX_SLUG=${json(k)};document.getElementById('app').innerHTML='';startPlayer()</script>`);
   W(`practice/e/${k}.html`, h); keepE.add(k + '.html');
 }
@@ -125,7 +197,7 @@ if (!/<main id="lesson" class="wrapl">[\s\S]*?<\/main>/.test(lessonTpl) || !/<sc
 const keepL = new Set();
 for (const x of DIG) {
   const L = LES[x.slug] || {}, url = `${SITE}/digital/l/${x.slug}.html`;
-  const title = `${plain(x.title)}: ${plain(x.sub)} · ${plain(x.level)} digital English lesson`;
+  const title = `${plain(x.title)}: ${plain(x.sub)} · ${plain(x.level)} digital English lesson · Lesson Follow Up`;
   const desc = cut(`${plain(x.summary)} Free interactive English lesson for adults (${plain(x.level)}, ${plain(x.minutes)}${/\d$/.test(x.minutes) ? ' min' : ''}).`, 220);
   const image = SITE + '/digital/' + String(x.cover).replace(/^\.?\//, '');
   const parts = (L.parts || []).map((p) => ({ label: plain(p.label), blocks: (p.blocks || []).map((b) => plain(b.title || '')).filter(Boolean).slice(0, 12) }));
@@ -184,11 +256,38 @@ const allPage = playTpl
 <p class="jump">${groups.map(([L]) => `<a href="#${L.toLowerCase().replace(/\s+/g, '-')}">${esc(L)}</a>`).join('')}</p>
 ${listHtml}</main>`)
   .replace(/<script src="(exercises|vocab|app|story)[^"]*"><\/script>\n?/g, '').replace(/<script src="\.\.\/assets\/qr[^"]*"><\/script>/g, '').replace('<script>startPlayer()</script>\n', '');
-W('practice/all.html', allPage);
+
+/* ---------- 3b. hub pages: one page per level, per exercise type and per topic, for searches like "A2 gap fill exercises" ---------- */
+const HUBS = [];
+LEVELS.forEach((L) => { const ks = slugs.filter((k) => EX[k].level === L); if (ks.length >= 3) HUBS.push({ file: `level-${L.toLowerCase()}.html`, h1: `Free ${L} English exercises (${LEVEL_NAME[L]})`, name: `${L} English exercises`, keys: ks,
+  title: `${ks.length} free ${L} English exercises (${LEVEL_NAME[L]}) · Lesson Follow Up`, desc: `${ks.length} free interactive ${L} (${LEVEL_NAME[L]}) English exercises for adults: grammar, vocabulary, listening and speaking. No login, works on a phone.` }); });
+Object.keys(TYPES).forEach((t) => { const ks = slugs.filter((k) => EX[k].type === t); if (ks.length >= 5) HUBS.push({ file: `type-${slugify(TYPES[t])}.html`, h1: `Free English exercises: ${TYPES[t].toLowerCase()}`, name: `${TYPES[t]} exercises`, keys: ks,
+  title: `${ks.length} free English ${TYPES[t].toLowerCase()} exercises, A1 to C1 · Lesson Follow Up`, desc: `${ks.length} free interactive English ${TYPES[t].toLowerCase()} exercises for adult learners, A1 to C1. No login, works on a phone.` }); });
+Object.keys(topicGroups).forEach((p) => { const ks = topicGroups[p], f = topicFile(p), g = GRAMMAR_TOPICS.has(p); if (f) HUBS.push({ file: f, h1: g ? `${p} exercises` : `Free English exercises: ${p}`, name: `${p} exercises`, keys: ks, intro: TOPIC_INTRO[p] || '',
+  title: g ? `${p} exercises: ${ks.length} free, A1 to C1 \u00b7 Lesson Follow Up` : `${p}: ${ks.length} free English exercises \u00b7 Lesson Follow Up`, desc: g ? `${ks.length} free ${p.toLowerCase()} exercises for learners and teachers, with a short rule. No login, works on a phone.` : `${ks.length} free interactive English exercises on ${p}, for adult learners. No login, works on a phone.` }); });
+const browse = `<p class="jump">Browse by: ${LEVELS.filter((L) => HUBS.some((h) => h.file === 'level-' + L.toLowerCase() + '.html')).map((L) => `<a href="level-${L.toLowerCase()}.html">${L} exercises</a>`).join('')}${HUBS.filter((h) => /^type-/.test(h.file)).map((h) => `<a href="${h.file}">${esc(h.name)}</a>`).join('')}</p>`;
+W('practice/all.html', allPage.replace('<p class="jump">', browse + '\n<p class="jump">'));
+const keepH = new Set();
+for (const H of HUBS) {
+  const url = `${SITE}/practice/${H.file}`;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'CollectionPage', name: H.h1, description: H.desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
+      mainEntity: { '@type': 'ItemList', numberOfItems: H.keys.length, itemListElement: H.keys.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/e/${k}.html`, name: plain(EX[k].title) })) } },
+    crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', allUrl], [H.name, url]]) ] };
+  const sorted = [...H.keys].sort((a, b) => (LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level)) || plain(EX[a].title).localeCompare(plain(EX[b].title)));
+  const page = allPage
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: H.title, desc: H.desc, url, image: SITE + '/assets/og-practice.png', ld }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="all.html">All exercises</a></p><h1>${esc(H.h1)}</h1>
+${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}<p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. Teachers can send any exercise to students as a link or a QR code.</p>
+<ul>${sorted.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(EX[k].level)} · ${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>
+<p>More: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')} · <a href="all.html">everything</a></p></main>`);
+  W(`practice/${H.file}`, page); keepH.add(H.file);
+}
+for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|topic)-.*\.html$/.test(f) && !keepH.has(f)) fs.unlinkSync(path.join(ROOT, 'practice', f));
 
 /* ---------- 4. sitemap.xml ---------- */
 const fixed = ['practice/index.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
-const urls = [...fixed, ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
+const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
 /* ---------- 5. llms.txt: a plain map of the site for AI assistants (llmstxt.org) ---------- */
@@ -206,6 +305,9 @@ Good to know:
 - [Practice: all exercises and digital lessons](${SITE}/practice/index.html): search by topic, level or type.
 - [All ${slugs.length} exercises as one list](${SITE}/practice/all.html): by level and topic.
 - [Digital lessons](${SITE}/digital/index.html): ${DIG.length} whole interactive lessons for a projector, a shared screen or a tablet.
+
+## Exercises by level, type and topic
+${HUBS.map((h) => `- [${h.name}](${SITE}/practice/${h.file}): ${h.keys.length} exercises.`).join('\n')}
 
 ## Digital lessons
 ${DIG.map((x) => `- [${plain(x.title)}: ${plain(x.sub)}](${SITE}/digital/l/${x.slug}.html): ${plain(x.level)}. ${plain(x.summary)}`).join('\n')}
