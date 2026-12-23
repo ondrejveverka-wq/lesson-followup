@@ -105,6 +105,14 @@
       '.lf-menu a{display:inline-flex;flex-direction:column;align-items:center;line-height:1.2}.lf-menu a small.lfcz,html.cz-on .lf-menu a small.lfcz{font-size:.72em;font-weight:500;margin:0;color:inherit;opacity:.75}.lf-menu .lf-czb{border:1.5px solid transparent;background:transparent;border-radius:999px;padding:3px 6px;cursor:pointer;opacity:.55;display:inline-flex;align-items:center}.lf-menu .lf-czb[aria-pressed="true"]{opacity:1;background:rgba(245,200,66,.38);border-color:#D9B968}.lf-menu .lf-s{display:none}@media (max-width:520px){.lf-menu{font-size:12px;padding:6px 0;gap:0;flex-wrap:nowrap}.lf-menu a{padding:5px 3px;white-space:nowrap}.lf-menu .lf-f{display:none}.lf-menu .lf-s{display:inline}}';
     document.head.append(st); ts.parentNode.insertBefore(nav, ts.nextSibling);
   }
+  /* 23 Dec 2026: the "Exercises" menu link jumps to #browse; the page above it is still loading and growing, so the browser lands too high and then it shifts. Scroll again as the page settles, until the person scrolls themselves. */
+  function settle() {
+    if (location.hash !== '#browse') return;
+    var stop = false, go = function () { var e = document.getElementById('browse'); if (e && !stop) e.scrollIntoView(); };
+    ['wheel', 'touchmove', 'keydown', 'mousedown'].forEach(function (ev) { window.addEventListener(ev, function () { stop = true; }, { passive: true, once: true }); });
+    [300, 900, 1800, 3200, 4500].forEach(function (ms) { setTimeout(go, ms); });
+  }
+  settle();
   function put() {
     logo();
     menu();

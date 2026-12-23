@@ -294,3 +294,22 @@ html:not(#z):not(#z) body a.np-xmas::after{content:"";position:absolute;right:72
 /* side by side (narrow) banners: small ornament strip, so it never sits behind the text */
 html:not(#z):not(#z) body .newpills:not(.one) a.np-xmas::after{width:84px;right:54px;opacity:.6}
 @media (max-width:900px){html:not(#z):not(#z) body .newpills:not(.one) a.np-xmas::after{display:none}}
+
+/* 23 Dec 2026: exercise list in two columns on phones (his request). Icon on top, kind + title, short description; tags hidden; Like/Dislike/Print row stays but compact. */
+@media (max-width:560px){
+  html body .list{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+  html body .list .ex{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:6px!important;padding:12px!important;min-width:0}
+  html body .list .ex .ex-ic{width:44px!important;height:44px!important;flex:none}
+  html body .list .ex .ex-ic img{width:26px;height:26px}
+  html body .list .ex .ex-b{min-width:0;width:100%}
+  html body .list .ex .ex-k{font-size:11px!important;margin:0 0 2px!important}
+  html body .list .ex h2{font-size:17px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  html body .list .ex .ex-d{font-size:13px!important;line-height:1.35!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  html body .list .ex .tags{display:none!important}
+  html body .list .ex>.lfl{display:flex!important;flex:none!important;width:100%!important;gap:4px!important;flex-wrap:wrap;margin-top:auto}
+  html body .list .ex .lfl .lfl-b{padding:5px 8px!important;font-size:12px!important}
+  html body .list .ex .lfl .lfl-t{display:none}
+  html body .list .ex .lfl .lfl-n:not([hidden]){display:inline}
+}
+
+#browse{scroll-margin-top:64px}
