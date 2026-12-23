@@ -24,6 +24,14 @@ const SETS = [
     re: /^(had|hadn't|hadn’t)\s+(already\s+|never\s+|just\s+)?(?!to\b|better\b|been\s+\w+ing)\w+$/i, not: /xxxx/ },
   { slug: 'future-forms', title: 'Future forms', cz: 'Budoucí časy a vyjádření budoucnosti', rule: 'will for decisions, offers and predictions. Be going to for plans and what we can see. Present continuous for fixed arrangements.', url: 'practice/topic-future-forms.html',
     re: new RegExp("^(will|'ll|’ll|won't|won’t|" + AUX + "\\s+(not\\s+)?going to)\\s+\\w+", 'i'), not: /xxxx/ },
+  { slug: 'conditionals', skip: /If only|I wish|wish I|wishes|You can watch TV|\(I failed\)|I'll call you|Wash your hands|had ___ hurry|He was tired/i, title: 'Conditionals', cz: 'Podmínkové věty', topic: /conditional|if alternatives|wish, if only|unless/i, gapHead: 'Write the correct form of the verb in brackets.', rule: 'If + present, will (real future). If + past, would (unreal now). If + had + past participle, would have + past participle (unreal past). We do not use would in the if-part.', url: 'practice/topic-conditionals.html' },
+  { slug: 'passive-voice', skip: /new hospital|known ___|believed to|said that|is ___ that|past perfect|\) \u2192|→|^A hotel|^More information/i, title: 'Passive voice', cz: 'Trpný rod', topic: /passive|is said that/i, exclude: /passive to active/i, rule: 'be + past participle: This house was built in 1981. Use it when we do not know who did it or it is not important. Add by + the doer if you need it.', url: 'practice/topic-passive-voice.html' },
+  { slug: 'modal-verbs', skip: /^(Fish|Birds) |without stopping|can't ___ seen|Not bad|\(criticism\)|^___ you like|^___ you help|^I ___ help you|^You ___ check|^You ___ have told|cheated|more money, I ___/i, gapHead: 'Write the missing word, or the correct form of the verb in brackets.', title: 'Modal verbs', cz: 'Modální slovesa', topic: /modal|can, can.t|can \/ can.t|must, might|have to|needn.t|would rather/i, rule: 'can, could, should, must, might + the base verb (no -s, no to). should = advice. must = necessary or sure. mustn’t = don’t. don’t have to = not necessary.', url: 'practice/topic-modal-verbs.html' },
+  { slug: 'articles', gapHead: 'Write a / an / the, or nothing (–).', skip: /plural|^one |^___ are my keys|two ___|prison|Kilimanjaro|government wanted/i, title: 'Articles', cz: 'Členy (a / an / the)', topic: /^articles|a \/ an|a, the or nothing/i, rule: 'a / an = one of many, or the first time we mention it. the = we both know which one. No article for plurals and uncountable nouns in general: I like music.', url: 'practice/topic-articles.html' },
+  { slug: 'prepositions', gapHead: 'Write the correct preposition.', title: 'Prepositions', cz: 'Předložky', topic: /^prepositions|in, on, at|words \+ prepositions/i, rule: 'Time: at six, on Monday, in May / in 2019. Place: at a point (at the door), in a space (in a room), on a surface (on the wall).', url: 'practice/topic-prepositions.html' },
+  { slug: 'reported-speech', gapHead: 'Finish the reported sentence.', title: 'Reported speech', cz: 'Nepřímá řeč', topic: /reported speech/i, rule: 'After said / told the verb usually moves back: am / is → was, will → would, can → could. We say told me, but said (to me).', url: 'practice/topic-reported-speech.html' },
+  { slug: 'relative-clauses', skip: /used ___ cutting|looks ___ a small|opposite ___ hot/i, gapHead: 'Write who, which, that, whose or where (or like).', title: 'Relative clauses', cz: 'Vztažné věty', topic: /relative clauses|passive to active/i, rule: 'who = people, which = things, that = people or things, whose = belonging to, where = places. Do not repeat the noun: the keys that were on the table (not “they”).', url: 'practice/topic-relative-clauses.html' },
+  { slug: 'comparatives-and-superlatives', skip: /Everest is the ___/i, gapHead: 'Write the correct form of the word in brackets.', title: 'Comparatives and superlatives', cz: 'Stupňování přídavných jmen', topic: /comparing adjectives|comparatives|superlatives/i, rule: 'Short words: cheaper, the cheapest. Longer words: more expensive, the most expensive. Irregular: good, better, the best. After a comparative we use than; with a superlative we use the.', url: 'practice/topic-comparatives-and-superlatives.html' },
 ];
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const hash = (str) => [...str].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
@@ -31,7 +39,14 @@ function collect(S) {
   const gaps = [], choices = [];
   for (const [k, e] of Object.entries(EX)) {
     if (!LV.includes(e.level) || e.level === 'C1') continue;
+    if (S.topic && !((S.topic.test(e.pack || '') || S.topic.test(plain(e.title))) && !(S.exclude && (S.exclude.test(e.pack || '') || S.exclude.test(plain(e.title)))))) continue;
     for (const i of e.items || []) {
+      if (S.topic) {
+        if (S.skip && S.skip.test(i.text || i.q || '')) continue;
+        if (e.type === 'gap' && i.text && /___/.test(i.text)) gaps.push({ t: i.text, l: e.level });
+        else if (e.type === 'quiz' && i.q && /___/.test(i.q) && i.options && i.options.length >= 2 && !i.q.includes('"')) choices.push({ t: i.q, o: i.options, l: e.level, c: i.options[i.answer] });
+        continue;
+      }
       if (e.type === 'gap' && i.text && /___/.test(i.text) && /\(([^)]+)\)/.test(i.text)) {
         const a = [].concat(i.answer)[0] || ''; if (S.re.test(a) && !S.not.test(i.text) && !/\(.*(now|every|always|never|often|usually|sometimes|\d|%).*\)/i.test(i.text)) gaps.push({ t: i.text, l: e.level });
       } else if (e.type === 'quiz' && i.q && /___/.test(i.q) && i.options && i.options.length >= 2 && !i.q.includes('"')) {
@@ -46,19 +61,20 @@ function collect(S) {
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 (async () => {
   const { chromium } = require('playwright'); const b = await chromium.launch();
-  const MAN = {};
+  const MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'worksheets', 'manifest.json'), 'utf8')); } catch (e) { return {}; } })(); const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;
   for (const S of SETS) {
+    if (ONLY && !ONLY.includes(S.slug)) continue;
     if (S.legacy) { MAN[S.title] = { file: S.file, level: 'A1 to A2' }; continue; }
     const { gaps, choices } = collect(S);
     const spread = (arr, n) => arr.length <= n ? arr : Array.from({ length: n }, (_, i) => arr[Math.floor(i * arr.length / n)]);
     const nG = Math.min(gaps.length, choices.length ? 7 : 12), g = spread(gaps, nG), ch = spread(choices, Math.min(choices.length, 12 - g.length));
-    const used = [...g, ...ch]; if (used.length < 8) { console.log('TOO FEW', S.title, used.length); continue; }
+    const used = [...g, ...ch]; if (process.env.SHOW) { console.log('==', S.slug); g.forEach((x) => console.log(' G', x.l, x.t)); ch.forEach((x) => console.log(' Q', x.l, x.t, '|', x.o.join('/'), '=>', x.c)); } if (used.length < 8) { console.log('TOO FEW', S.title, used.length); continue; }
     const ls = used.map((x) => LV.indexOf(x.l)); S.levelLabel = LV[Math.min(...ls)] === LV[Math.max(...ls)] ? LV[Math.min(...ls)] : LV[Math.min(...ls)] + '–' + LV[Math.max(...ls)];
     S.file = S.slug + '-worksheet.png'; S.level = S.levelLabel;
     let n = 0;
     const gapRows = g.map((x) => `<li><span class="n">${++n}</span><span>${esc(x.t).replace(/___/g, '<u></u>')}</span></li>`).join('');
     const chRows = ch.map((x) => { const o = x.o.slice(); const r = hash(x.t) % o.length; const rot = o.slice(r).concat(o.slice(0, r)); return `<li><span class="n">${++n}</span><span>${esc(x.t).replace(/___/g, '<u class="s"></u>')}<br><i>${rot.map((z) => esc(z)).join('  /  ')}</i></span></li>`; }).join('');
-    const parts = (g.length ? `<h2>${ch.length ? 'A · ' : ''}Write the correct form of the verb in brackets.</h2><ol>${gapRows}</ol>` : '') + (ch.length ? `<h2 style="margin-top:22px">${g.length ? 'B · ' : ''}Circle the correct answer.</h2><ol>${chRows}</ol>` : '');
+    const parts = (g.length ? `<h2>${ch.length ? 'A · ' : ''}${esc(S.gapHead || 'Write the correct form of the verb in brackets.')}</h2><ol>${gapRows}</ol>` : '') + (ch.length ? `<h2 style="margin-top:22px">${g.length ? 'B · ' : ''}Circle the correct answer.</h2><ol>${chRows}</ol>` : '');
     const html = `<!doctype html><meta charset="utf-8"><style>
       *{box-sizing:border-box}body{margin:0;width:1240px;height:1754px;background:#FBF5E6;color:#0E1A33;font:28px/1.35 "DM Sans",Inter,Arial,sans-serif;padding:84px 96px;position:relative}
       .top{display:flex;justify-content:space-between;align-items:center;font:700 26px Georgia,serif;color:#6B4A31}.top b{color:#C9A45C;font-style:italic}
