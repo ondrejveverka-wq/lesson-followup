@@ -2,6 +2,8 @@
 <!-- Made by tools/seo/build.js -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://lessonfollowup.com/practice/index.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/topics.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/how-it-works.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/all.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/index.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/level-a1.html</loc></url>
@@ -831,9 +833,4 @@
   <url><loc>https://lessonfollowup.com/practice/e/ps-first-day-dialogue.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/ps-b1-quiz.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/ps-b1-gap.html</loc></url>
-  <url><loc>https://lessonfollowup.com/blog/index.html</loc></url>
-  <url><loc>https://lessonfollowup.com/blog/present-perfect-vs-past-simple.html</loc></url>
-  <url><loc>https://lessonfollowup.com/blog/english-speaking-practice.html</loc></url>
-  <url><loc>https://lessonfollowup.com/blog/english-listening-practice.html</loc></url>
-  <url><loc>https://lessonfollowup.com/blog/english-level-test.html</loc></url>
 </urlset>
