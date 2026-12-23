@@ -29,7 +29,7 @@ The official wording below comes from the Council of Europe's [CEFR global scale
 
 At A1 you can speak, with mistakes, about the moment you are in: who you are, where you are, what you see. You couldn't go to a party and chat, and you couldn't sort out the Vienna problem. You would point at the room and ask for help.
 
-- *"Room, my room. Man in room. Help, please."*
+- *"I am in my room. Please help me."*
 - *"My name is Petr. I am here with my wife."*
 
 > **Official wording:** "Can understand and use familiar everyday expressions and very basic phrases… Can interact in a simple way provided the other person talks slowly and clearly and is prepared to help."

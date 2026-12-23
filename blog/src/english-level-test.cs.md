@@ -25,7 +25,7 @@ Oficiální znění pochází ze [souhrnné škály CEFR](https://www.coe.int/en
 
 Na A1 umíte s chybami mluvit o okamžiku, ve kterém jste: kdo jste, kde jste, co vidíte. Nedokázali byste jít na večírek a povídat si a nevyřešili byste vídeňský problém. Ukázali byste na pokoj a požádali o pomoc.
 
-- *„Room, my room. Man in room. Help, please.“*
+- *„I am in my room. Please help me.“*
 - *„My name is Petr. I am here with my wife.“*
 
 > **Oficiální znění (volný překlad):** „Rozumí běžným každodenním výrazům a velmi základním frázím… Dokáže jednoduše komunikovat, pokud druhý mluví pomalu a zřetelně a je ochotný pomoci.“

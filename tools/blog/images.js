@@ -34,7 +34,7 @@ const cards = {
 <h1>One hotel problem, five levels</h1><div class="sub">Somebody is in your room. What can you say?</div>
 <style>.r{display:flex;align-items:center;gap:16px;margin-bottom:20px}.r .pill{width:64px;text-align:center;flex:none}
 .r span.t{background:#fff;border:2px solid rgba(14,26,51,.18);border-radius:16px;padding:9px 20px;font-size:28px}</style>
-<div class="r"><span class="pill">A1</span><span class="t">“Room. Man in room. Help, please.”</span></div>
+<div class="r"><span class="pill">A1</span><span class="t">“I am in my room. Please help me.”</span></div>
 <div class="r"><span class="pill">A2</span><span class="t">“Somebody is in our room. Can you come, please?”</span></div>
 <div class="r"><span class="pill">B1</span><span class="t">“Could you tell me what happened?”</span></div>
 <div class="r"><span class="pill">B2</span><span class="t">“Could you check your system, please?”</span></div>
