@@ -1,5 +1,6 @@
 ---
 title: English Speaking Practice: 5 Ways to Stop Freezing Up
+topics: Speaking prompts, Small talk: start, keep going, finish
 keyword: english speaking practice
 desc: English speaking practice starts with one idea: nobody cares about your mistakes. Real stories, what to do when you freeze, and free speaking exercises for every level.
 level: all levels

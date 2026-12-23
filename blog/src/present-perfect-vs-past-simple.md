@@ -1,5 +1,6 @@
 ---
 title: Present Perfect vs Past Simple: 3 Easy Rules with Examples
+topics: Present perfect, Past simple
 keyword: present perfect
 desc: The present perfect says it happened, but not when. Learn when to use present perfect and when past simple, with a timeline picture, examples and free exercises.
 level: B1 grammar
