@@ -2190,6 +2190,12 @@ function startIndex() {
     row.append(sel);
     filters.append(row);
   }
+  /* 23 Dec 2026: on phones the four filter rows are far too long, so they fold behind one "Filters" button (CSS shows the button only on small screens). */
+  { const rows = [...filters.querySelectorAll('.frow')]; const wrap = el('div', 'fwrap'); rows.forEach((r) => wrap.append(r)); filters.append(wrap);
+    const tg = el('button', 'ftoggle', 'Filters'); tg.type = 'button'; tg.setAttribute('aria-expanded', 'false'); srow.after(tg);
+    const upd = () => { const n = rows.filter((r) => { const on = r.querySelector('.fbtn.on'); const sl = r.querySelector('select'); return sl ? sl.value !== 'all' : on && on !== r.querySelector('.fbtn'); }).length; tg.textContent = 'Filters' + (n ? ' (' + n + ')' : ''); };
+    tg.onclick = () => { const o = filters.classList.toggle('fopen'); tg.setAttribute('aria-expanded', o); };
+    filters.addEventListener('click', upd); filters.addEventListener('change', upd); upd(); }
   render();
   const credit = el('p', 'credit');
   credit.append('Photos: ');

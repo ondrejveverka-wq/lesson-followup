@@ -313,3 +313,13 @@ html:not(#z):not(#z) body .newpills:not(.one) a.np-xmas::after{width:84px;right:
 }
 
 #browse{scroll-margin-top:64px}
+
+/* 23 Dec 2026: filters fold behind a button on phones */
+.ftoggle{display:none}
+@media (max-width:640px){
+  html body .filters .ftoggle{display:inline-flex;align-items:center;margin:10px 0 4px;padding:9px 18px;border-radius:999px;border:1.5px solid #D9B968;background:#FBF3DD;color:#0E1A33;font:700 15px "DM Sans",Inter,system-ui,sans-serif;cursor:pointer}
+  html body .filters .ftoggle[aria-expanded="true"]{background:rgba(245,200,66,.45)}
+  html body .filters .fwrap{display:none}
+  html body .filters.fopen .fwrap{display:block}
+  html.ecb-night body .filters .ftoggle{background:#101C36;color:#F2E6CA;border-color:#8A7236}
+}
