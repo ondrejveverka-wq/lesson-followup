@@ -7,11 +7,15 @@
      To bring it back: set window.LF_TEACHER_MENU = true before this script, or change the next line to true. */
   var SHOW_TEACHER_MENU = window.LF_TEACHER_MENU === true;
   var MAIL = 'onrejveverka@gmail.com';
+  /* 23 Dec 2026: Czech help switch for the static pages. Same key as the exercises (lf-cz). Text marked .lfcz shows only when it is on. */
+  function czOn() { try { return localStorage.getItem('lf-cz') === '1'; } catch (e) { return false; } }
+  document.documentElement.classList.toggle('cz-on', czOn());
+  (function () { var c = document.createElement('style'); c.textContent = '.lfcz{display:none}html.cz-on .lfcz{display:block;color:#7a5a2c;font-size:.93em;margin:2px 0 8px}html.cz-on li>.lfcz{margin-top:3px}html.ecb-night.cz-on .lfcz,html.cz-on.ecb-night .lfcz{color:#d9b968}'; document.head.append(c); })();
   var cols = [
     ['Practice', [['All exercises', 'practice/index.html'], ['Whole digital lessons', 'digital/index.html'], ['Playlist for one goal', 'practice/playlist.html'], ['Blog: learn English', 'blog/index.html'], ['Create an activity', 'practice/create.html?kind=activity']]],
     ['Exercises by topic', [['Present perfect', 'practice/topic-present-perfect.html'], ['Present simple', 'practice/topic-present-simple.html'], ['Past simple', 'practice/topic-past-simple.html'], ['Conditionals', 'practice/topic-conditionals.html'], ['Passive voice', 'practice/topic-passive-voice.html'], ['Modal verbs', 'practice/topic-modal-verbs.html'], ['All topics', 'practice/topics.html'], ['All levels A1 to C1', 'practice/all.html']]],
     ['For teachers', [['Shop on Etsy', 'https://www.etsy.com/shop/ESLCoffeeBreak']]],
-    ['Contact', [['E-mail me', 'mailto:' + MAIL], ['Ask about a lesson pack', 'mailto:' + MAIL + '?subject=Lesson%20pack'], ['Report a mistake in an exercise', 'mailto:' + MAIL + '?subject=Mistake%20in%20an%20exercise']]],
+    ['Contact', [['Contact and English classes', 'practice/about.html'], ['E-mail me', 'mailto:' + MAIL], ['Ask about a lesson pack', 'mailto:' + MAIL + '?subject=Lesson%20pack'], ['Report a mistake in an exercise', 'mailto:' + MAIL + '?subject=Mistake%20in%20an%20exercise']]],
     ['This website', [['Support it (50 CZK)', 'practice/index.html#support'], ['Teacher login', 'teacher.html'], ['Privacy policy', 'privacy.html'], ['Terms', 'terms.html']]]
   ];
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
@@ -87,15 +91,18 @@
     if (!ts || document.querySelector('.lf-menu') || document.body.classList.contains('is-play')) return;
     if (/\/practice\/(e\/|play\.html)|\/digital\/(l\/|lesson\.html)/.test(path)) return;
     var cur = /\/practice\/about\.html$/.test(path) ? 'contact' : /\/blog\//.test(path) ? 'blog' : /\/practice\/all\.html$/.test(path) ? 'ex' : /how-it-works/.test(path) ? 'how' : /\/practice\/(topics|topic-[^\/]*)\.html$/.test(path) ? 'topics' : /\/practice\/(index\.html)?$|\/digital\/index\.html$/.test(path) ? 'home' : '';
+    var CZL = { ex: 'Cvičení', topics: 'Témata', home: 'Domů', blog: 'Blog', how: 'Jak to funguje', contact: 'Kontakt' };
     var items = [['ex', 'Exercises', R + 'practice/all.html'], ['topics', 'Topics', R + 'practice/topics.html'], ['home', 'Home', R + 'practice/index.html'], ['blog', 'Blog', R + 'blog/index.html'], ['how', 'How the website works', R + 'practice/how-it-works.html'], ['contact', 'Contact', R + 'practice/about.html']];
     var nav = document.createElement('nav'); nav.className = 'lf-menu'; nav.setAttribute('aria-label', 'Site menu'); nav.setAttribute('translate', 'no');
-    nav.innerHTML = items.map(function (i) { return '<a href="' + i[2] + '"' + (i[0] === cur ? ' aria-current="page"' : '') + '>' + (i[0] === 'how' ? '<span class="lf-f">How the website works</span><span class="lf-s">How it works</span>' : esc(i[1])) + '</a>'; }).join('');
+    nav.innerHTML = items.map(function (i) { return '<a href="' + i[2] + '"' + (i[0] === cur ? ' aria-current="page"' : '') + '>' + (i[0] === 'how' ? '<span class="lf-f">How the website works</span><span class="lf-s">How it works</span>' : esc(i[1])) + '<small class="lfcz">' + CZL[i[0]] + '</small></a>'; }).join('') + '<button type="button" class="lf-czb" aria-label="Czech help" title="Czech help: show Czech translations"><img src="' + R + 'assets/icons/czech.svg" alt="" width="20" height="20"></button>';
+    var cb = nav.querySelector('.lf-czb'); var paintCb = function () { cb.setAttribute('aria-pressed', czOn() ? 'true' : 'false'); }; paintCb();
+    cb.onclick = function () { try { localStorage.setItem('lf-cz', czOn() ? '0' : '1'); } catch (e) {} document.documentElement.classList.toggle('cz-on', czOn()); paintCb(); };
     var st = document.createElement('style');
     st.textContent = '.lf-menu{position:sticky;top:0;z-index:70;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;padding:9px 12px;background:#FBF3DD;border-bottom:1.5px solid rgba(201,164,92,.5);font:600 15px "DM Sans",Inter,system-ui,sans-serif}' +
       '.lf-menu a,.lf-menu a:visited{color:#0E1A33;text-decoration:none;padding:6px 15px;border-radius:999px;border:1.5px solid transparent}.lf-menu a:hover{background:rgba(245,200,66,.2)}' +
       '.lf-menu a[aria-current="page"]{background:rgba(245,200,66,.38);border-color:#D9B968}' +
       'html.ecb-night .lf-menu{background:#101C36;border-bottom-color:#2C3F69}html.ecb-night .lf-menu a,html.ecb-night .lf-menu a:visited{color:#F2E6CA}html.ecb-night .lf-menu a[aria-current="page"]{background:rgba(245,200,66,.2);border-color:#8A7236}' +
-      '.lf-menu .lf-s{display:none}@media (max-width:520px){.lf-menu{font-size:12.5px;padding:6px 0;gap:0;flex-wrap:nowrap}.lf-menu a{padding:5px 5px;white-space:nowrap}.lf-menu .lf-f{display:none}.lf-menu .lf-s{display:inline}}';
+      '.lf-menu a{display:inline-flex;flex-direction:column;align-items:center;line-height:1.2}.lf-menu a small.lfcz,html.cz-on .lf-menu a small.lfcz{font-size:.72em;font-weight:500;margin:0;color:inherit;opacity:.75}.lf-menu .lf-czb{border:1.5px solid transparent;background:transparent;border-radius:999px;padding:3px 6px;cursor:pointer;opacity:.55;display:inline-flex;align-items:center}.lf-menu .lf-czb[aria-pressed="true"]{opacity:1;background:rgba(245,200,66,.38);border-color:#D9B968}.lf-menu .lf-s{display:none}@media (max-width:520px){.lf-menu{font-size:12px;padding:6px 0;gap:0;flex-wrap:nowrap}.lf-menu a{padding:5px 3px;white-space:nowrap}.lf-menu .lf-f{display:none}.lf-menu .lf-s{display:inline}}';
     document.head.append(st); ts.parentNode.insertBefore(nav, ts.nextSibling);
   }
   function put() {
