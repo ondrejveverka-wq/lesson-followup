@@ -428,7 +428,10 @@ for (const H of HUBS) {
   const byL = LEVELS.map((L) => [L, H.keys.filter((k) => EX[k].level === L).sort((a, b) => plain(EX[a].title).localeCompare(plain(EX[b].title)))]).filter((g) => g[1].length);
   const rest = H.keys.filter((k) => !LEVELS.includes(EX[k].level));
   if (rest.length) byL.push(['Mixed levels', rest]);
-  const sections = byL.map(([L, ks]) => `<h2>${esc(L)}${LEVEL_NAME[L] ? ' <small>' + LEVEL_NAME[L] + '</small>' : ''}</h2><ul>${ks.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n');
+  const sectionsL = byL.map(([L, ks]) => `<h2>${esc(L)}${LEVEL_NAME[L] ? ' <small>' + LEVEL_NAME[L] + '</small>' : ''}</h2><ul>${ks.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n');
+  const mins = (k) => Math.max(2, Math.round(((EX[k].items || []).length || 8) * 0.4));
+  const byT = Object.keys(TYPES).map((t) => [t, H.keys.filter((k) => EX[k].type === t).sort((a, b) => LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level) || plain(EX[a].title).localeCompare(plain(EX[b].title)))]).filter((g) => g[1].length);
+  const sectionsT = byT.map(([t, ks]) => `<h2>${esc(TYPES[t])}</h2><ul>${ks.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span><b>${esc(EX[k].level)}</b> \u00b7 about ${mins(k)} min. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n');
   const topicName = H.name.replace(/ exercises$/, '');
   const relatedT = TOPIC_SECTIONS.flatMap((g) => g[2]).filter((n) => n !== topicName && topicFile(n)).slice(0, 40);
   const first = [...H.keys].sort((a, b) => LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level))[0];
@@ -454,7 +457,7 @@ for (const H of HUBS) {
 ${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}${chartHtml}${stepsHtml}${tryHtml}${faqHtml}
 <p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. Teachers can send any exercise to students as a link or a QR code.</p>
 ${czs(`${H.keys.length} interaktivních cvičení, zdarma, bez přihlášení, funguje na telefonu. Vytvořil Ondřej Veverka, učitel angličtiny, ze svých vlastních lekcí.`)}
-${sections}
+${tens ? sectionsT : sectionsL}
 <p>Other topics: ${relatedT.map((n) => `<a href="${topicFile(n)}">${esc(n)}</a>`).join(' · ')}</p>
 <p>By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')} · <a href="all.html">everything</a></p></main>`);
   W(`practice/${H.file}`, page); keepH.add(H.file);
