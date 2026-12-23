@@ -422,7 +422,7 @@ html:not(.zz) body[data-sec] main.tp .gal .pic .badge{color:#F5C842!important;-w
 .tp-none{display:none;margin:26px 0;font-size:16px}
 .tp-by{margin-top:70px;padding-top:18px;border-top:1px solid #E2D6BC}.tp-by a{margin-right:14px;font-weight:700}
 html.ecb-night body[data-sec] .gal .nm{color:#F2E6CA!important}html.ecb-night body[data-sec] .gal .ds{color:#D6DEEF!important}html.ecb-night .tp-by{border-color:#2C3F68}html.ecb-night .tp-sub,html.ecb-night .tp .tpback{color:#E2B42F!important}
-@media (max-width:640px){.gal{grid-template-columns:1fr;gap:28px}.tp-sec{margin-top:48px}}
+@media (max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.tp-sec{margin-top:44px}.gal .pic{border-radius:16px}.gal .nm{font-size:16px}.gal .ds{display:none}.gal .cap{padding:10px 2px 0}html:not(.zz) body[data-sec] main.tp .gal .pic .badge{left:8px;top:8px;bottom:auto;font-size:10px!important;padding:3px 8px}}
 @media (prefers-reduced-motion:reduce){.gal .pic,.gart{transition:none}}
 </style>`;
 {
