@@ -22,5 +22,37 @@
  "Future forms": {
   "file": "future-forms-worksheet.png",
   "level": "A2 to B2"
+ },
+ "Conditionals": {
+  "file": "conditionals-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Passive voice": {
+  "file": "passive-voice-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Modal verbs": {
+  "file": "modal-verbs-worksheet.png",
+  "level": "A1 to B2"
+ },
+ "Prepositions": {
+  "file": "prepositions-worksheet.png",
+  "level": "A1 to B1"
+ },
+ "Reported speech": {
+  "file": "reported-speech-worksheet.png",
+  "level": "B2"
+ },
+ "Relative clauses": {
+  "file": "relative-clauses-worksheet.png",
+  "level": "A2 to B2"
+ },
+ "Comparatives and superlatives": {
+  "file": "comparatives-and-superlatives-worksheet.png",
+  "level": "A2"
+ },
+ "Articles": {
+  "file": "articles-worksheet.png",
+  "level": "A1 to B2"
  }
 }

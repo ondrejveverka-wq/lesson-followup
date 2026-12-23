@@ -99,13 +99,13 @@ const TOPICS = [
   ['Present continuous', /present continuous/i],
   ['Present simple', /present simple|do, does|he \/ she \/ it|be or do|adverbs of frequency/i],
   ['Conditionals', /conditional|if alternatives|wish, if only|unless/i],
-  ['Passive voice', /passive|is said that/i],
+  ['Passive voice', /(?<!to )passive|is said that/i],
   ['Modal verbs', /modal|can, can.t|can \/ can.t|must, might|have to|needn.t|would rather/i],
   ['Future forms', /future|going to|will and/i],
   ['Articles', /^articles|a \/ an|a, the or nothing/i],
   ['Prepositions', /^prepositions|in, on, at|words \+ prepositions/i],
   ['Reported speech', /reported speech/i],
-  ['Relative clauses', /relative clauses/i],
+  ['Relative clauses', /relative clauses|passive to active/i],
   ['Comparatives and superlatives', /comparing adjectives|comparatives|superlatives/i],
   ['Question tags', /question tags/i],
   ['Phrasal verbs', /phrasal verbs/i],
@@ -380,6 +380,88 @@ Object.assign(TOPIC_FAQ, {
     ['What about after if and when?', 'After if, when, as soon as, before use the present simple, not will: If it rains, we will stay home.'],
   ], mistakes: ['If it will rain, we stay home. \u2192 If it rains, we will stay home.', 'I will to go. \u2192 I will go.', 'I go to the cinema tomorrow. \u2192 I\u2019m going to the cinema tomorrow.'], links: [['Present continuous', 'present continuous'], ['Present simple', 'present simple']] },
 });
+/* Grammar topic pages, same layout as the tense pages (23 Dec 2026). Every rule checked against Murphy's English Grammar in Use (5th ed.); the wording and the examples are our own. */
+Object.assign(TOPIC_CHART, {
+  'Conditionals': `<h2>Chart: the four types</h2>${czs('Tabulka: čtyři typy podmínkových vět')}
+${tbl(['Type', 'If-part', 'Main part', 'Example'], [['Zero (facts)', 'if + present simple', 'present simple', 'If you heat ice, it <b>melts</b>.'], ['First (real, possible)', 'if + present simple', 'will + base verb', 'If it <b>rains</b>, we <b>will stay</b> at home.'], ['Second (unreal or unlikely now)', 'if + past simple', 'would + base verb', 'If I <b>had</b> more time, I <b>would learn</b> Italian.'], ['Third (unreal past)', 'if + past perfect', 'would have + past participle', 'If I <b>had known</b>, I <b>would have called</b>.']])}
+<p><b>Do not put would in the if-part:</b> If we went by bus, it would be cheaper (not “If we would go”). With I / he / she / it we can say <b>If I were</b> you, I would call him.</p>
+${czs('Do části s „if“ nikdy nedáváme would: „If we would go“ je chyba. Po if, when, before, until i pro budoucnost používáme přítomný čas: If it rains, … (ne „If it will rain“).')}
+<p><b>Could and might</b> are possible in the main part: If it stopped raining, we <b>could</b> go out.</p>`,
+  'Passive voice': `<h2>Chart: be + past participle</h2>${czs('Tabulka: být + příčestí minulé')}
+${tbl(['Tense', 'Active (who does it)', 'Passive (what happens to it)'], [['Present simple', 'Somebody cleans this room every day.', 'This room <b>is cleaned</b> every day.'], ['Past simple', 'Somebody cleaned this room yesterday.', 'This room <b>was cleaned</b> yesterday.'], ['Present perfect', 'Somebody has cleaned this room.', 'This room <b>has been cleaned</b>.'], ['Future (will)', 'Somebody will clean this room later.', 'This room <b>will be cleaned</b> later.'], ['Present continuous', 'They are building a new bridge.', 'A new bridge <b>is being built</b>.'], ['Past perfect', 'Somebody had cleaned the room.', 'The room <b>had been cleaned</b>.']])}
+<p><b>How to make it:</b> 1) put the object first, 2) use the right form of <b>be</b> for the tense, 3) add the past participle (cleaned, built, stolen). Add <b>by + the doer</b> only if it is important: This house was built by my grandfather.</p>
+${czs('Postup: 1) předmět dáme na začátek, 2) tvar slovesa be podle času, 3) příčestí minulé. „By“ + kdo to udělal přidáme jen když je to důležité. Časování se mění jen u be, příčestí zůstává.')}
+<p><b>Use it</b> when we do not know who did it, or it is not important: A lot of money was stolen in the robbery.</p>`,
+  'Modal verbs': `<h2>Chart: what each modal means</h2>${czs('Tabulka: co která modální slovesa znamenají')}
+${tbl(['Meaning', 'Modal', 'Example'], [['ability', '<b>can</b> / could', 'She <b>can</b> swim. I <b>could</b> read when I was four.'], ['advice', '<b>should</b>', 'You <b>should</b> go to bed. I think you <b>should</b> apply.'], ['necessary (rule or opinion)', '<b>must</b> / have to', 'I <b>must</b> hurry. Karen <b>has to</b> work late.'], ['not allowed', '<b>mustn’t</b>', 'You <b>mustn’t</b> tell anyone. (= don’t tell)'], ['not necessary', '<b>don’t have to</b> / needn’t', 'We <b>don’t have to</b> hurry. We <b>needn’t</b> hurry.'], ['sure (guess)', '<b>must</b> / can’t', 'You’ve been travelling all day, you <b>must</b> be tired. He <b>can’t</b> be hungry already.'], ['maybe', '<b>might</b> / may / could', 'It <b>might</b> rain later.'], ['polite request', '<b>could</b> / would', '<b>Could</b> you help me, please?']])}
+<p><b>The rules:</b> a modal is followed by the <b>base verb</b> (no -s, no to): She <b>can</b> swim (not “cans”, not “can to swim”). Questions and negatives need no do: <b>Can</b> she swim? She <b>can’t</b> swim. Exception: have to takes do: <b>Do</b> you <b>have to</b> go?</p>
+${czs('Pravidla: za modálním slovesem je holý infinitiv (bez to, bez -s). Otázku tvoříme přehozením (Can she swim?), ne pomocí do. Pozor: mustn’t = nesmíš, don’t have to = nemusíš.')}
+<p><b>In the past:</b> must have done (I am sure it happened), can’t have done, might have done, should have done (it was a good idea, but you didn’t).</p>`,
+  'Articles': `<h2>Chart: a / an, the or nothing?</h2>${czs('Tabulka: a / an, the, nebo žádný člen?')}
+${tbl(['Article', 'When we use it', 'Example'], [['<b>a / an</b>', 'one of many, or the first time we mention something', 'I had <b>a</b> sandwich and <b>an</b> apple.'], ['<b>the</b>', 'we both know which one, or we mentioned it before', '<b>The</b> sandwich was good, but <b>the</b> apple was bad.'], ['<b>nothing (–)</b>', 'plural and uncountable nouns in general', 'I like – music. – Dogs are friendly.']])}
+<p><b>a or an?</b> It depends on the <b>sound</b>, not the letter: <b>a</b> before a consonant sound (a book, a university), <b>an</b> before a vowel sound (an apple, an hour).</p>
+${czs('Čeština členy nemá. Ptejte se: ví posluchač, o kterém konkrétním? Ano = the. Jeden z mnoha, poprvé = a / an. Obecně o množném čísle nebo látce = žádný člen. a / an závisí na výslovnosti (an hour, a university).')}
+<p><b>Also:</b> a / an with jobs (She is <b>a</b> dentist) and in phrases like once <b>a</b> week, £2 <b>a</b> kilo. We say most people (not “the most people”).</p>`,
+  'Prepositions': `<h2>Chart: at, on, in</h2>${czs('Tabulka: at, on, in')}
+${tbl(['', 'at', 'on', 'in'], [['<b>Time</b>', 'clock time, night, the weekend: <b>at</b> six, <b>at</b> night', 'days and dates: <b>on</b> Monday, <b>on</b> 5 May', 'months, years, seasons, parts of the day: <b>in</b> May, <b>in</b> 2019, <b>in</b> winter, <b>in</b> the morning'], ['<b>Place</b>', 'a point: <b>at</b> the bus stop, <b>at</b> the door', 'a surface: <b>on</b> the wall, <b>on</b> the table, <b>on</b> page 7', 'a space or place: <b>in</b> a room, <b>in</b> Brno, <b>in</b> the box']])}
+<p><b>Careful:</b> in the morning, but <b>on</b> Friday morning. No preposition before next, last, this, every: I’ll see you <b>next</b> Friday (not “on next Friday”). <b>In</b> two weeks = two weeks from now.</p>
+${czs('Čeština používá pády, a proto předložky nepřekládejte slovo od slova: české „na“ může být on, at i in. Naučte se je ve dvojicích (at night, on Monday, in May). Před next, last, this, every se předložka nedává.')}`,
+  'Reported speech': `<h2>Chart: direct speech → reported speech</h2>${czs('Tabulka: přímá řeč → nepřímá řeč')}
+${tbl(['Direct speech', 'Reported speech', 'What changes'], [['“I <b>work</b> in Brno.”', 'He said he <b>worked</b> in Brno.', 'present → past'], ['“We <b>are</b> ready.”', 'They said they <b>were</b> ready.', 'am / is / are → was / were'], ['“I <b>have finished</b>.”', 'She said she <b>had finished</b>.', 'have / has done → had done'], ['“I <b>will</b> call you.”', 'He said he <b>would</b> call me.', 'will → would'], ['“I <b>can’t</b> come.”', 'She said she <b>couldn’t</b> come.', 'can → could'], ['“Where <b>do you live</b>?”', 'She asked me where I <b>lived</b>.', 'normal word order, no do / does'], ['“<b>Don’t go</b>!”', 'She told me <b>not to go</b>.', 'told + person + (not) to']])}
+<p><b>Say or tell?</b> If we say who we talk to, we use tell: She <b>told me</b> that she was ill. Otherwise say: She <b>said</b> that she was ill (not “said me”).</p>
+${czs('Say × tell: když řekneme komu, použijeme tell (told me). Jinak say. Časy se posouvají o krok zpět. V nepřímé otázce je slovosled jako ve větě oznamovací: She asked where I lived (ne „where did I live“).')}`,
+  'Relative clauses': `<h2>Chart: who, which, that, whose, where</h2>${czs('Tabulka: who, which, that, whose, where')}
+${tbl(['Word', 'We use it for', 'Example'], [['<b>who</b> / that', 'people', 'The woman <b>who</b> lives next door is a doctor.'], ['<b>which</b> / that', 'things', 'I don’t like stories <b>that</b> have unhappy endings.'], ['<b>whose</b>', 'belonging to (his, her, their)', 'A widow is a woman <b>whose</b> husband is dead.'], ['<b>where</b>', 'places', 'This is the town <b>where</b> I grew up.']])}
+<p><b>You can leave out who / which / that</b> when it is the <b>object</b> of the clause: The keys (that) you lost are here. You cannot leave it out when it is the subject: The woman <b>who</b> lives next door… Do not repeat the noun with a pronoun: the keys that were on the table (not “the keys they were”).</p>
+${czs('Který / která → who (osoby), which (věci), that (obojí). Jehož / jejíž → whose. Kde → where. Když who / which / that nahrazuje předmět, můžeme je vynechat. Nikdy nepřidáváme další zájmeno (ne „the keys that you lost them“).')}`,
+  'Comparatives and superlatives': `<h2>Chart: how to form them</h2>${czs('Tabulka: jak se tvoří')}
+${tbl(['Type of word', 'Comparative', 'Superlative'], [['short (one syllable)', 'cheap → cheap<b>er</b>', 'the cheap<b>est</b>'], ['short, one vowel + one consonant', 'big → big<b>ger</b>', 'the big<b>gest</b>'], ['ending in -y', 'easy → eas<b>ier</b>', 'the eas<b>iest</b>'], ['longer (two or more syllables)', '<b>more</b> expensive', 'the <b>most</b> expensive'], ['irregular', 'good → <b>better</b>, bad → <b>worse</b>, far → <b>further</b>', 'the <b>best</b>, the <b>worst</b>, the <b>furthest</b>']])}
+<p><b>Than and the:</b> after a comparative we use <b>than</b> (Driving is cheaper <b>than</b> going by train). A superlative takes <b>the</b> (It is <b>the</b> cheapest). With places and groups we say <b>in</b> (the longest river <b>in</b> the world), with a period of time <b>of</b> (the hottest day <b>of</b> the year).</p>
+${czs('Krátká přídavná jména: -er / -est. Delší: more / most. Po comparativu následuje than (ne „as“), před superlativem the. „Nejdelší řeka světa“ = the longest river in the world (ne „of the world“).')}
+<p><b>Same level:</b> as … as: Prague is as old as Brno.</p>`,
+});
+Object.assign(TOPIC_FAQ, {
+  'Conditionals': { q: [
+    ['First or second conditional?', 'First: something that can really happen (If it rains, we will stay home). Second: something unreal or unlikely (If I won the lottery, I would travel). Czech: první = reálná možnost, druhý = představa.'],
+    ['If or when?', 'Use if for things that may or may not happen, and when for things that are sure to happen: If I go out, I’ll get some bread (maybe). When I go out, I’ll get some bread (I am going out).'],
+    ['Can I use will after if?', 'No. After if, when, before, until and as soon as we use a present tense, even for the future: If it rains, we will stay home.'],
+  ], mistakes: ['If it will rain, we stay home. → If it rains, we will stay home.', 'If I would have known, I would have called. → If I had known, I would have called.', 'If I would be rich, I would buy a boat. → If I were rich, I would buy a boat.'], links: [['Future forms', 'future forms'], ['Past perfect', 'past perfect']] },
+  'Passive voice': { q: [
+    ['When do we use the passive?', 'When we do not know who did the action, or it is not important: A lot of money was stolen. Czech: když je důležité, co se stalo, ne kdo to udělal.'],
+    ['How do I make a question or a negative?', 'Use the verb be as in any question: Was the room cleaned? The room wasn’t cleaned. How is this word pronounced?'],
+    ['What is “He is said to be rich”?', 'A common newspaper form: People say he is rich = He is said to be rich. It is also used with believed, known, expected and reported.'],
+  ], mistakes: ['The window broke by the children. → The window was broken by the children.', 'The letters sent yesterday. → The letters were sent yesterday.', 'Something was happened. → Something happened. (happen, arrive and die have no passive)'], links: [['Past simple', 'past simple'], ['Present perfect', 'present perfect']] },
+  'Modal verbs': { q: [
+    ['Must or have to?', 'Both are similar. Use must for your own opinion (I must call her) and in written rules (Seat belts must be worn). Use have to for facts and rules from outside (I have to work from 8 to 5). In the past always had to.'],
+    ['Mustn’t or don’t have to?', 'They are completely different. You mustn’t tell anyone = do not tell. You don’t have to tell anyone = it is not necessary. Czech: mustn’t = nesmíš, don’t have to = nemusíš.'],
+    ['Should or must?', 'Should is advice, a good idea: You should apologise. Must and have to are stronger: you have no choice.'],
+  ], mistakes: ['She cans swim. → She can swim.', 'You must to go. → You must go.', 'Do you can help me? → Can you help me?', 'You don’t must tell him. → You mustn’t tell him. / You don’t have to tell him.'], links: [['Conditionals', 'conditionals'], ['Passive voice', 'passive voice']] },
+  'Articles': { q: [
+    ['When do I use the?', 'When the speaker and the listener both know which one: Can you turn off the light? Also for something mentioned before: I saw a man. The man was tall.'],
+    ['When do I use no article?', 'With plural and uncountable nouns in general: I’m afraid of dogs. Life has changed. We say most people, not “the most people”.'],
+    ['Why do we say “in hospital” but “in the hospital”?', 'No article often means the usual purpose of the place (He is in hospital = he is ill). With the, we mean the building. This is a short rule, check a dictionary for each word.'],
+  ], mistakes: ['I like the music. (in general) → I like music.', 'She is teacher. → She is a teacher.', 'The most people like pizza. → Most people like pizza.', 'I have a dog. Dog is brown. → The dog is brown.'], links: [['Prepositions', 'prepositions'], ['Comparatives and superlatives', 'comparatives']] },
+  'Prepositions': { q: [
+    ['At, on or in with time?', 'At for clock times (at six), on for days and dates (on Monday, on 5 May), in for longer periods (in May, in 2019, in winter).'],
+    ['In the morning or on Friday morning?', 'In the morning, in the evening, but on Friday morning, on Monday evening. At night, but in the night for one particular night.'],
+    ['Does it differ in American English?', 'Yes, a little: at the weekend (British) = on the weekend (American).'],
+  ], mistakes: ['I’ll see you on next Friday. → I’ll see you next Friday.', 'We met in Monday. → We met on Monday.', 'I’m interested on art. → I’m interested in art.', 'It depends of the price. → It depends on the price.'], links: [['Articles', 'articles'], ['Phrasal verbs', 'phrasal verbs']] },
+  'Reported speech': { q: [
+    ['Does the tense always change?', 'Usually it moves one step back (am → was, will → would). But if the situation is still true, you may keep the present: Paul said his job is boring. If it has changed or finished, use the past. Using the past is always safe.'],
+    ['How do I report a question?', 'Use normal word order, no do / does, no question mark: “Where do you live?” → She asked where I lived. Yes/no questions take if: He asked if I could help.'],
+    ['How do I report a command?', 'Use told / asked + person + to: “Drink water.” → The doctor told me to drink water. “Don’t work too hard.” → I told him not to work too hard.'],
+  ], mistakes: ['He said me that he was tired. → He told me that he was tired.', 'She asked me where did I live. → She asked me where I lived.', 'He told that he was ill. → He said that he was ill.'], links: [['Past simple', 'past simple'], ['Past perfect', 'past perfect']] },
+  'Relative clauses': { q: [
+    ['Who, which or that?', 'Who for people, which for things, that for both (that is more usual for things). We do not use which for people.'],
+    ['When can I leave it out?', 'When who / which / that is the object of its clause: the woman I wanted to see, the keys you lost. Never when it is the subject: the woman who lives next door.'],
+    ['Whose or who’s?', 'They sound the same. Whose shows belonging: a friend whose sister plays in a band. Who’s is who is or who has.'],
+  ], mistakes: ['The woman which lives next door is a doctor. → The woman who lives next door is a doctor.', 'The keys that you lost them. → The keys that you lost.', 'Everything what happened was my fault. → Everything that happened was my fault.'], links: [['Conditionals', 'conditionals'], ['Passive voice', 'passive voice']] },
+  'Comparatives and superlatives': { q: [
+    ['More or -er?', 'Short words (one syllable) and many two-syllable words ending in -y take -er: cheaper, easier. Longer words take more: more expensive. Never both: not “more cheaper”.'],
+    ['In or of after a superlative?', 'In with places and groups (the best in the world, the youngest in the class), of with time (the happiest day of my life).'],
+    ['What tense follows a superlative?', 'Often the present perfect: That was the best film I have ever seen.'],
+  ], mistakes: ['She is more tall than me. → She is taller than me.', 'He is more better. → He is better.', 'The most tallest boy. → The tallest boy.', 'The biggest city of the world. → The biggest city in the world.'], links: [['Articles', 'articles'], ['Present perfect', 'present perfect']] },
+});
 const WS_MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/worksheets/manifest.json'), 'utf8')); } catch (e) { return {}; } })();
 const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
 const wsFile = (n) => (WS_MAN[n] ? `assets/worksheets/${WS_MAN[n].file}` : `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`);
@@ -410,7 +492,7 @@ for (const H of HUBS) {
   if (hasWs) WS_IMAGES[H.file] = { loc: wsUrl, title: `${topicName} worksheet, ${wsLvl(topicName)} (${czN})`, caption: wsAlt };
   const chartHtml = (tens && TOPIC_CHART[topicName] ? `<div class="tmore tchart"><style>.pschart{overflow-x:auto}.pschart table{border-collapse:collapse;width:100%;font-size:16px}.pschart th,.pschart td{border:1.5px solid #D9B968;padding:8px 10px;text-align:left}.pschart thead th{background:rgba(245,200,66,.35)}.pschart tbody th{background:rgba(201,164,92,.16);font-weight:700}.wsheet{margin:18px 0}.wsheet img{width:min(100%,520px);height:auto;border:1.5px solid #D9B968;border-radius:10px;box-shadow:0 12px 28px -18px rgba(14,26,51,.55)}.wsheet figcaption{margin-top:8px;font-size:15px}</style>${TOPIC_CHART[topicName]}</div>` : '')
     + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, ${wsLvl(topicName)}, made from the exercises on this page (no answers). <a class="wspdf" href="../${wsFile(topicName).replace('.png', '.pdf')}" download><b>Download the free PDF worksheet</b></a> (A4, print it), or <a href="../${wsFile(topicName)}" download>get the picture</a>. Or practise the same sentences online below.${czs('Pracovní list v PDF ke stažení zdarma. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
-  const pickTry = (() => { const out = [], seen = new Set(); const pref = ['A1', 'A2', 'B1', 'B2']; for (const L of pref) { const ks = H.keys.filter((k) => EX[k].level === L && ['gap', 'quiz', 'circle', 'write'].includes(EX[k].type) && !seen.has(EX[k].type + L)); if (ks.length) { const k = ks[0]; seen.add(EX[k].type + L); out.push(k); } } return out.slice(0, 4); })();
+  const pickTry = (() => { const out = [], seen = new Set(); const pref = ['A1', 'A2', 'B1', 'B2']; for (const L of pref) { const ks = H.keys.filter((k) => EX[k].level === L && ['gap', 'quiz', 'circle', 'write'].includes(EX[k].type) && !seen.has(EX[k].type + L)); if (ks.length) { const k = ks[0]; seen.add(EX[k].type + L); out.push(k); } } if (out.length < 3) for (const k of H.keys) { if (out.length >= 4) break; if (!out.includes(k) && ['gap', 'quiz', 'circle', 'write', 'order', 'sort', 'match'].includes(EX[k].type)) out.push(k); } return out.slice(0, 4); })();
   const tryHtml = tens && pickTry.length >= 3 ? `<div class="tmore ttry"><h2>Try it now</h2>${czs('Vyzkoušej si to')}<p>${pickTry.map((k) => `<a href="e/${k}.html">${esc(plain(EX[k].title))}</a> (${EX[k].level})`).join(' \u00b7 ')}</p></div>` : '';
   const FQ = tens && TOPIC_FAQ[topicName];
   const faqHtml = FQ ? `<div class="tmore tfaq"><h2>Common questions</h2>${czs('Časté otázky')}${FQ.q.map((x) => `<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>`).join('')}${FQ.mistakes && !M ? `<h3>Common mistakes</h3><ul>${FQ.mistakes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p><b>Compare:</b> ${FQ.links.map((l) => topicFile(l[0]) ? `<a href="${topicFile(l[0])}">${esc(l[0])}</a>` : '').filter(Boolean).join(' \u00b7 ')}</p></div>` : '';
