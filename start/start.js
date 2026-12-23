@@ -105,7 +105,7 @@
   document.getElementById('next').onclick = function (e) { e.stopPropagation(); go(cur + 1); };
   document.getElementById('auto').onclick = function (e) { e.stopPropagation(); setAuto(!auto); };
   document.getElementById('fs').onclick = function (e) { e.stopPropagation(); fs(); };
-  var hid; addEventListener('mousemove', function () { ui.classList.remove('hide'); clearTimeout(hid); hid = setTimeout(function () { ui.classList.add('hide'); }, 2500); });
+  /* the controls always stay visible (his request, 23 Dec): no fading after the mouse stops */
   document.documentElement.lang = L ? 'cs' : 'en';
   setAuto(auto);
   go((parseInt(location.hash.slice(1), 10) || 1) - 1);
