@@ -1623,6 +1623,14 @@ function startPlayer() {
   const ps = el('div', 'playstage'); /* the exercise itself: fills the screen and sits in the middle */
   root.append(top, ps);
   ps.append(title);
+  /* 23 Dec 2026: once the first answer is given, How to play and the example fold away; a new Next / Finish button is scrolled into view above the phone's bottom bar */
+  ps.addEventListener('click', (ev) => { if (ev.target.closest && ev.target.closest('.card') && !ev.target.closest('.top')) ps.classList.add('started'); });
+  let lastNext = null;
+  new MutationObserver(() => {
+    const nb = [...ps.querySelectorAll('button')].find((x) => /^(Next|Finish|Check)\b/.test(x.textContent.trim()) && x.offsetParent);
+    if (!nb || nb === lastNext) return; lastNext = nb;
+    requestAnimationFrame(() => { const r = nb.getBoundingClientRect(), lim = window.innerHeight - 110; if (r.bottom > lim) window.scrollBy({ top: r.bottom - lim, behavior: 'auto' }); });
+  }).observe(ps, { childList: true, subtree: true });
   /* topic photo banner, only when the exercise has no photos of its own */
   const ownPics = /"img:|"img"\s*:/.test(JSON.stringify([ex.items, ex.pairs, ex.cards, ex.prompts, ex.categories]));
   const bph = !ownPics && window.lfPhoto && window.lfPhoto(ex, false);
