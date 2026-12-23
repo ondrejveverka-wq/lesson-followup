@@ -80,8 +80,27 @@
       '@media (max-width:700px){html body .topswitch a[data-logo]{padding:4px 8px!important;gap:9px!important}html body .topswitch a[data-logo] svg{width:34px;height:34px}html body .topswitch a[data-logo] b{font-size:15px!important;max-width:115px;white-space:normal!important}html body .topswitch a[data-logo]{flex:0 0 auto!important}html body .topswitch a[data-logo] b{flex:none}}';
     document.head.append(st);
   }
+
+  /* 23 Dec 2026: a slim menu row under the top bar: Topics, Blog, Home, How the website works, Contact. The page you are on is marked with a pale gold rounded shape. */
+  function menu() {
+    var ts = document.querySelector('.topswitch'), path = location.pathname;
+    if (!ts || document.querySelector('.lf-menu') || document.body.classList.contains('is-play')) return;
+    if (!/\/practice\/(index|topics|all|how-it-works|level-[^\/]*|type-[^\/]*|topic-[^\/]*)\.html$|\/practice\/$|\/digital\/index\.html$/.test(path)) return;
+    var cur = /how-it-works/.test(path) ? 'how' : /\/practice\/(topics|topic-[^\/]*)\.html$/.test(path) ? 'topics' : /\/practice\/(index\.html)?$/.test(path) ? 'home' : '';
+    var items = [['topics', 'Topics', R + 'practice/topics.html'], ['blog', 'Blog', R + 'blog/index.html'], ['home', 'Home', R + 'practice/index.html'], ['how', 'How the website works', R + 'practice/how-it-works.html'], ['contact', 'Contact', 'mailto:' + MAIL]];
+    var nav = document.createElement('nav'); nav.className = 'lf-menu'; nav.setAttribute('aria-label', 'Site menu'); nav.setAttribute('translate', 'no');
+    nav.innerHTML = items.map(function (i) { return '<a href="' + i[2] + '"' + (i[0] === cur ? ' aria-current="page"' : '') + '>' + esc(i[1]) + '</a>'; }).join('');
+    var st = document.createElement('style');
+    st.textContent = '.lf-menu{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;padding:9px 12px;background:#FBF3DD;border-bottom:1.5px solid rgba(201,164,92,.5);font:600 15px "DM Sans",Inter,system-ui,sans-serif}' +
+      '.lf-menu a,.lf-menu a:visited{color:#0E1A33;text-decoration:none;padding:6px 15px;border-radius:999px;border:1.5px solid transparent}.lf-menu a:hover{background:rgba(245,200,66,.2)}' +
+      '.lf-menu a[aria-current="page"]{background:rgba(245,200,66,.38);border-color:#D9B968}' +
+      'html.ecb-night .lf-menu{background:#101C36;border-bottom-color:#2C3F69}html.ecb-night .lf-menu a,html.ecb-night .lf-menu a:visited{color:#F2E6CA}html.ecb-night .lf-menu a[aria-current="page"]{background:rgba(245,200,66,.2);border-color:#8A7236}' +
+      '@media (max-width:520px){.lf-menu{font-size:14px;padding:8px 6px}.lf-menu a{padding:5px 11px}}';
+    document.head.append(st); ts.parentNode.insertBefore(nav, ts.nextSibling);
+  }
   function put() {
     logo();
+    menu();
     chip();
     if (document.querySelector('.lff')) return;
     var st = document.createElement('style'); st.textContent = css; document.head.append(st);

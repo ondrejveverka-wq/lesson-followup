@@ -328,10 +328,36 @@ ${secs.map(([t, d, ns]) => `<h2>${esc(t)}</h2><p>${esc(d)}</p><ul class="tgrid">
 <p>By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')}</p></main>`);
   W('practice/topics.html', page);
 }
+
+/* ---------- 3d. practice/how-it-works.html: what the site does, for students and teachers (23 Dec 2026) ---------- */
+{
+  const url = SITE + '/practice/how-it-works.html', title = 'How Lesson Follow Up works: free English exercises for students and teachers', desc = `Free interactive English exercises from A1 to C1, with Czech help, a level test and a coffee card for your streak. Teachers send exercises as links or QR codes and give homework. No login for students.`;
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'How Lesson Follow Up works', description: desc, url, inLanguage: 'en', author: AUTHOR, publisher: PUB }, crumbs([['Practice', SITE + '/practice/index.html'], ['How the website works', url]])] };
+  const page = allPage
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">Topics</a></p><h1>How the website works</h1>
+<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${slugs.length} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).</p>
+<h2>For students</h2>
+<ul><li><b>No login, no ads.</b> Open an exercise and play. It works on a phone.</li>
+<li><b>Find something to practise.</b> Use <a href="topics.html">Topics</a> (tenses, grammar, words), search by level or type, or press "Pick an exercise for me".</li>
+<li><b>Not sure of your level?</b> The level test gives you an A1 to C1 result in a few minutes.</li>
+<li><b>Czech help.</b> Switch it on and many exercises show Czech under the English.</li>
+<li><b>Keep going.</b> Your coffee card and streak are saved in your browser. "My words" brings saved words back at the right time, and "Review mistakes" lets you try the exercises you got wrong again.</li></ul>
+<h2>For teachers</h2>
+<ul><li><b>Send an exercise.</b> Every exercise has its own link and a QR code you can show in class. "Present" shows it large on a projector.</li>
+<li><b>Give homework.</b> With a free teacher login you choose exercises, send one link to a student or a class, and see who did it, when, and which questions went wrong.</li>
+<li><b>Play together.</b> Quiz Live is a class game: students join with a code on their phones and compete on a leaderboard.</li>
+<li><b>Make your own.</b> You can create an activity or a whole lesson.</li></ul>
+<h2>Is it really free?</h2>
+<p>Yes. The exercises are free to use for learning and teaching, please do not resell them. The site counts visits anonymously and uses no tracking cookies; see the <a href="../privacy.html">privacy policy</a>.</p>
+<h2>Questions or a mistake in an exercise?</h2>
+<p>Write to <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a>.</p></main>`);
+  W('practice/how-it-works.html', page);
+}
 for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|topic)-.*\.html$/.test(f) && !keepH.has(f)) fs.unlinkSync(path.join(ROOT, 'practice', f));
 
 /* ---------- 4. sitemap.xml ---------- */
-const fixed = ['practice/index.html', 'practice/topics.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
+const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
 const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
