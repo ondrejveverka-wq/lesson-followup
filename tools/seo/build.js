@@ -381,7 +381,7 @@ Object.assign(TOPIC_FAQ, {
   ], mistakes: ['If it will rain, we stay home. \u2192 If it rains, we will stay home.', 'I will to go. \u2192 I will go.', 'I go to the cinema tomorrow. \u2192 I\u2019m going to the cinema tomorrow.'], links: [['Present continuous', 'present continuous'], ['Present simple', 'present simple']] },
 });
 
-const stp = (h, body) => `<h3 class="lfcz">${h}</h3>${body.map((x) => czs(x)).join('')}`;
+const stp = (h, body) => `<h3 lang="cs">${h}</h3>${body.map((x) => `<p lang="cs">${esc(x)}</p>`).join('')}`;
 const TOPIC_STEPS = {
   'Present simple': [
     ['Jak se tvo\u0159\u00ed oznamovac\u00ed v\u011bta', ['Pro v\u011bt\u0161inu sloves existuje jen jeden tvar: ten, kter\u00fd najde\u0161 ve slovn\u00edku (bez to). I work, you work, we work, they work.', 'Jen u he, she, it se p\u0159id\u00e1v\u00e1 -s: she works. Po s, sh, ch, x, o se p\u0159id\u00e1 -es (watches, goes). Souhl\u00e1ska + y se m\u011bn\u00ed na -ies (study \u2192 studies). Nepravideln\u00e9 je have \u2192 has.']],
@@ -445,7 +445,7 @@ for (const H of HUBS) {
     + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, ${wsLvl(topicName)}, made from the exercises on this page (no answers). <a class="wspdf" href="../${wsFile(topicName).replace('.png', '.pdf')}" download><b>Download the free PDF worksheet</b></a> (A4, print it), or <a href="../${wsFile(topicName)}" download>get the picture</a>. Or practise the same sentences online below.${czs('Pracovní list v PDF ke stažení zdarma. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
   const pickTry = (() => { const out = [], seen = new Set(); const pref = ['A1', 'A2', 'B1', 'B2']; for (const L of pref) { const ks = H.keys.filter((k) => EX[k].level === L && ['gap', 'quiz', 'circle', 'write'].includes(EX[k].type) && !seen.has(EX[k].type + L)); if (ks.length) { const k = ks[0]; seen.add(EX[k].type + L); out.push(k); } } return out.slice(0, 4); })();
   const tryHtml = tens && pickTry.length >= 3 ? `<div class="tmore ttry"><h2>Try it now</h2>${czs('Vyzkoušej si to')}<p>${pickTry.map((k) => `<a href="e/${k}.html">${esc(plain(EX[k].title))}</a> (${EX[k].level})`).join(' \u00b7 ')}</p></div>` : '';
-  const stepsHtml = tens && TOPIC_STEPS[topicName] ? `<div class="tmore tsteps">${TOPIC_STEPS[topicName].map((x) => stp(x[0], x[1])).join('')}</div>` : '';
+  const stepsHtml = tens && TOPIC_STEPS[topicName] ? `<div class="tmore tsteps"><h2 lang="cs">Vysv\u011btlen\u00ed \u010desky</h2>${TOPIC_STEPS[topicName].map((x) => stp(x[0], x[1])).join('')}</div>` : '';
   const FQ = tens && TOPIC_FAQ[topicName];
   const faqHtml = FQ ? `<div class="tmore tfaq"><h2>Common questions</h2>${czs('Časté otázky')}${FQ.q.map((x) => `<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>`).join('')}${FQ.mistakes && !M ? `<h3>Common mistakes</h3><ul>${FQ.mistakes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p><b>Compare:</b> ${FQ.links.map((l) => topicFile(l[0]) ? `<a href="${topicFile(l[0])}">${esc(l[0])}</a>` : '').filter(Boolean).join(' \u00b7 ')}</p></div>` : '';
   const hubTitle = tens && TOPIC_CHART[topicName] ? `${topicName} \u2013 cvi\u010den\u00ed (${czN.toLowerCase()}) \u00b7 rules, chart, worksheet \u00b7 Lesson Follow Up` : tens ? `${topicName} (${czN}): rules and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
