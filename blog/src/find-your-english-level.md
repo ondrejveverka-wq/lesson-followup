@@ -23,17 +23,19 @@ It is a quick guide, not an exam. It does not test speaking or listening, so use
 
 ## What each English level means
 
-**A1 · Beginner.** You understand and use very basic phrases. You can introduce yourself, say where you live and ask simple questions like "How much is this?" You need people to speak slowly.
+The levels come from the CEFR, the European scale for languages. You can read the official descriptions on the [Council of Europe CEFR page](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) and see how the levels match exams on [Cambridge English's CEFR page](https://www.cambridgeenglish.org/exams-and-tests/cefr/).
 
-**A2 · Elementary.** You handle simple everyday situations: shopping, ordering food, asking for directions, talking about your family and your day. You write short, simple messages.
+**A1 · Beginner.** You understand and use very basic phrases, such as introducing yourself, saying where you live and asking "How much is this?" You need people to speak slowly and clearly. Cambridge starts its adult exams at A2, so A1 is best checked with the free test above and the [Council of Europe descriptions](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions).
 
-**B1 · Intermediate.** You deal with most situations when travelling. You talk about experiences, plans and opinions and understand the main points of clear speech on familiar topics. This is where many adults feel "I can speak, but I make mistakes."
+**A2 · Elementary.** You handle simple everyday situations: shopping, ordering food, asking for directions and talking about your family and your day. You can write short, simple messages. The matching exam is [Cambridge A2 Key](https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/).
 
-**B2 · Upper-intermediate.** You follow longer talks and films, join discussions with native speakers without much stress, and write clear, detailed texts. This is the level most employers want.
+**B1 · Intermediate.** You deal with most situations when travelling and talk about experiences, plans and opinions. You understand the main points of clear speech on familiar topics. Many adults feel "I can speak, but I make mistakes" here. The matching exam is [Cambridge B1 Preliminary](https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/).
 
-**C1 · Advanced.** You express yourself fluently and naturally, understand implied meaning, and use English flexibly for work and study. Mistakes are rare and small.
+**B2 · Upper-intermediate.** You follow longer talks and films, join discussions with native speakers without much stress, and write clear, detailed texts. This is the level most employers mean by "good English". The matching exam is [Cambridge B2 First](https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/).
 
-**C2 · Near-native.** You understand almost everything and can express fine shades of meaning. Few learners need this level.
+**C1 · Advanced.** You express yourself fluently and naturally, understand implied meaning, and use English flexibly for work and study. Mistakes are rare and small, and you can follow university-level courses. The matching exam is [Cambridge C1 Advanced](https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/).
+
+C2 is the ceiling of the scale: near-native mastery that few learners need. Cambridge's top exam is [C2 Proficiency](https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/).
 
 ## A quick self-check
 
