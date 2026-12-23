@@ -361,3 +361,9 @@ html:not(#z):not(#z) body .newpills:not(.one) a.np-xmas::after{width:84px;right:
   html body .grid .tile:not(.hasimg){min-height:60px!important;font-size:16px!important;padding:8px 10px;overflow-wrap:anywhere;hyphens:auto}
   html body .grid .tilepic{height:96px}
 }
+
+/* 23 Dec 2026 (pass 2): phones: text not under 11.5 px, bigger tap area for the small report links */
+@media (max-width:560px){
+  html body .badge{font-size:11.5px!important}
+  html body .list .ex .ex-k,html body .ex-k{font-size:12px!important}
+}
