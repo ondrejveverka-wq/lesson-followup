@@ -21,21 +21,72 @@ Open the [free level test](../practice/level.html). It asks grammar and vocabula
 
 It is a quick guide, not an exam. It does not test speaking or listening, so use it together with the self-check below.
 
-## What each English level means
+## One problem, five levels
 
-The levels come from the CEFR, the European scale for languages. You can read the official descriptions on the [Council of Europe CEFR page](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) and see how the levels match exams on [Cambridge English's CEFR page](https://www.cambridgeenglish.org/exams-and-tests/cefr/).
+Level descriptions can sound abstract, so here is one real situation. Last week I was in Vienna and there was a mistake with our booking: somebody else was in our room, because they had been given wrong information. Someone had to call the owner, ask what happened and understand what was going on. This is how each level handles it.
 
-**A1 · Beginner.** You understand and use very basic phrases, such as introducing yourself, saying where you live and asking "How much is this?" You need people to speak slowly and clearly. Cambridge starts its adult exams at A2, so A1 is best checked with the free test above and the [Council of Europe descriptions](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions).
+The official wording comes from the Council of Europe's [CEFR global scale](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale). The exam links go to [Cambridge English](https://www.cambridgeenglish.org/exams-and-tests/cefr/), which shows how its exams match each level.
 
-**A2 · Elementary.** You handle simple everyday situations: shopping, ordering food, asking for directions and talking about your family and your day. You can write short, simple messages. The matching exam is [Cambridge A2 Key](https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/).
+## A1: "I am here, you are here"
 
-**B1 · Intermediate.** You deal with most situations when travelling and talk about experiences, plans and opinions. You understand the main points of clear speech on familiar topics. Many adults feel "I can speak, but I make mistakes" here. The matching exam is [Cambridge B1 Preliminary](https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/).
+At A1 you can speak, with mistakes, about the moment you are in: who you are, where you are, what you see. You could not go to a party and chat with people, and you could not sort out the Vienna problem. You would just point at the room and ask for help.
 
-**B2 · Upper-intermediate.** You follow longer talks and films, join discussions with native speakers without much stress, and write clear, detailed texts. This is the level most employers mean by "good English". The matching exam is [Cambridge B2 First](https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/).
+- *"Room, my room. Man in room. Help, please."*
+- *"My name is Petr. I am here with my wife."*
 
-**C1 · Advanced.** You express yourself fluently and naturally, understand implied meaning, and use English flexibly for work and study. Mistakes are rare and small, and you can follow university-level courses. The matching exam is [Cambridge C1 Advanced](https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/).
+> **Official wording:** "Can understand and use familiar everyday expressions and very basic phrases aimed at the satisfaction of needs of a concrete type. Can introduce him/herself and others and can ask and answer questions about personal details such as where he/she lives, people he/she knows and things he/she has. Can interact in a simple way provided the other person talks slowly and clearly and is prepared to help."
 
-C2 is the ceiling of the scale: near-native mastery that few learners need. Cambridge's top exam is [C2 Proficiency](https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/).
+Cambridge's adult exams start at A2, so the best A1 check is the free test above.
+
+## A2: you can say what happened
+
+At A2 you can probably tell the owner roughly what happened, but you will not talk without mistakes. And once the owner starts answering back, you will probably need somebody else to take over.
+
+- *"Somebody is in our room. We booked this room. Can you come, please?"*
+- *"Yesterday I wrote an email. They said the room is free."*
+
+> **Official wording:** "Can understand sentences and frequently used expressions related to areas of most immediate relevance (e.g. very basic personal and family information, shopping, local geography, employment). Can communicate in simple and routine tasks requiring a simple and direct exchange of information on familiar and routine matters. Can describe in simple terms aspects of his/her background, immediate environment and matters in areas of immediate need."
+
+The matching exam is [Cambridge A2 Key](https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/).
+
+## B1: you struggle, but you get through
+
+This is where you start to really handle the situation. At B1 you can call the owner, ask what happened and understand what is going on. It is hard work, you search for words, and you miss some of what is said, but you get to the end of the call.
+
+- *"We booked this room for two nights, but another guest is in it. Could you tell me what happened?"*
+- *"I don't understand. Can you say it again, more slowly, please?"*
+
+> **Official wording:** "Can understand the main points of clear standard input on familiar matters regularly encountered in work, school, leisure, etc. Can deal with most situations likely to arise whilst travelling in an area where the language is spoken. Can produce simple connected text on topics which are familiar or of personal interest. Can describe experiences and events, dreams, hopes & ambitions and briefly give reasons and explanations for opinions and plans."
+
+The matching exam is [Cambridge B1 Preliminary](https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/).
+
+## B2: you deal with it really well
+
+At B2 you do not even have to think about it. You are the one who picks up the phone and calls the person, and you discuss the problem and push for a solution.
+
+- *"I booked through your website and I have a confirmation email. Could you check your system, please?"*
+- *"I'd like us to find a solution this evening, because we've been travelling all day."*
+
+> **Official wording:** "Can understand the main ideas of complex text on both concrete and abstract topics, including technical discussions in his/her field of specialisation. Can interact with a degree of fluency and spontaneity that makes regular interaction with native speakers quite possible without strain for either party. Can produce clear, detailed text on a wide range of subjects and explain a viewpoint on a topical issue giving the advantages and disadvantages of various options."
+
+The matching exam is [Cambridge B2 First](https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/).
+
+## C1: you can convince the owner
+
+At C1 this situation is too easy. If the owner starts arguing, you can form arguments and ideas and calmly talk it out, so that in the end you get what you need. You hear the accent and know whether the other person is a native speaker. And you get there by going to the edge of what you already know: every step up means pushing past your current level.
+
+- *"I understand it wasn't your mistake, but we were given the wrong information. I'd rather we settle this now than argue about whose fault it is. What can you offer us?"*
+- *"Had the system shown the room was taken, we wouldn't have travelled this far."*
+
+> **Official wording:** "Can understand a wide range of demanding, longer texts, and recognise implicit meaning. Can express him/herself fluently and spontaneously without much obvious searching for expressions. Can use language flexibly and effectively for social, academic and professional purposes. Can produce clear, well-structured, detailed text on complex subjects, showing controlled use of organisational patterns, connectors and cohesive devices."
+
+The matching exam is [Cambridge C1 Advanced](https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/).
+
+## From B1 to C1: you start to think in English
+
+Between B1 and C1 something changes: you start to think in the language. You may still search for a word, but you stop translating everything you hear and everything you say into your own language first. That is the real sign that you are moving up.
+
+C2 is the ceiling of the scale, near-native mastery that few learners need. The official wording is on the [CEFR page](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale) and Cambridge's top exam is [C2 Proficiency](https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/).
 
 ## A quick self-check
 
