@@ -462,6 +462,79 @@ Object.assign(TOPIC_FAQ, {
     ['What tense follows a superlative?', 'Often the present perfect: That was the best film I have ever seen.'],
   ], mistakes: ['She is more tall than me. → She is taller than me.', 'He is more better. → He is better.', 'The most tallest boy. → The tallest boy.', 'The biggest city of the world. → The biggest city in the world.'], links: [['Articles', 'articles'], ['Present perfect', 'present perfect']] },
 });
+
+const stp = (h, body) => `<h3 class="lfcz">${h}</h3>${body.map((x) => czs(x)).join('')}`;
+const TOPIC_STEPS = {
+  'Present simple': [
+    ['Jak se tvo\u0159\u00ed oznamovac\u00ed v\u011bta', ['Pro v\u011bt\u0161inu sloves existuje jen jeden tvar: ten, kter\u00fd najde\u0161 ve slovn\u00edku (bez to). I work, you work, we work, they work.', 'Jen u he, she, it se p\u0159id\u00e1v\u00e1 -s: she works. Po s, sh, ch, x, o se p\u0159id\u00e1 -es (watches, goes). Souhl\u00e1ska + y se m\u011bn\u00ed na -ies (study \u2192 studies). Nepravideln\u00e9 je have \u2192 has.']],
+    ['Ot\u00e1zka: pot\u0159ebujeme pomocn\u00e9 sloveso do / does', ['U slovesa be ot\u00e1zku tvo\u0159\u00edme p\u0159ehozen\u00edm (Are you a student?). U ostatn\u00edch sloves to nejde. P\u0159id\u00e1me do (I, you, we, they) nebo does (he, she, it) a v\u00fdznamov\u00e9 sloveso z\u016fstane v z\u00e1kladn\u00edm tvaru: Do you live in Brno? Does she live in Brno?', 'Pozor: -s je u does, tak\u017ee u v\u00fdznamov\u00e9ho slovesa u\u017e nen\u00ed. \u0160patn\u011b: Does she lives?']],
+    ['Z\u00e1por: don\u2019t / doesn\u2019t', ['Stejn\u00fd princip. I don\u2019t like coffee. She doesn\u2019t like coffee. Za doesn\u2019t je opet z\u00e1kladn\u00ed tvar slovesa.']],
+    ['Kr\u00e1tk\u00e1 odpov\u011b\u010f', ['Opakujeme jen pomocn\u00e9 sloveso: Do you work here? Yes, I do. / No, I don\u2019t. Does he work here? Yes, he does. / No, he doesn\u2019t.']],
+    ['Kdy ho pou\u017eijeme', ['Opakovan\u00e9 \u010dinnosti a zvyky (I get up at six). Trval\u00e9 situace (She lives in Prague). V\u0161eobecn\u00e9 pravdy (Water boils at 100 degrees). Pl\u00e1ny podle jízdn\u00edho \u0159\u00e1du (The train leaves at 8:15).', 'Nap\u0159\u00edklad s always, usually, often, sometimes, never, every day.']],
+    ['Pozor na staveb\u00e1 slovesa', ['Slovesa jako know, like, love, want, need, understand se skoro nepou\u017e\u00edvaj\u00ed v pr\u016fb\u011bhov\u00e9m \u010dase. \u0158ekneme I know, ne I am knowing.']],
+  ],
+  'Present continuous': [
+    ['Kdy ho pou\u017eijeme', ['Pr\u00e1v\u011b te\u010f, v moment\u011b mluven\u00ed: I\u2019m cooking. Kolem te\u010fka, \u010dinnost trv\u00e1, i kdy\u017e ji zrovna ned\u011bl\u00e1\u0161: I\u2019m reading a good book this week. Zm\u011bny, kter\u00e9 prob\u00edhaj\u00ed: It\u2019s getting colder. A domluven\u00e9 pl\u00e1ny na budoucnost: We\u2019re meeting at six.']],
+    ['Jak se to li\u0161\u00ed od present simple', ['Present simple \u0159\u00edk\u00e1, co d\u011bl\u00e1\u0161 obvykle (I drink tea). Present continuous \u0159\u00edk\u00e1, co d\u011bl\u00e1\u0161 te\u010f nebo tento t\u00fdden (I\u2019m drinking coffee today). Ot\u00e1zka: Are you working? Z\u00e1por: She isn\u2019t working.']],
+  ],
+  'Present perfect': [
+    ['Kdy ho pou\u017eijeme', ['Zku\u0161enost bez ur\u010den\u00e9ho \u010dasu: I have been to Italy. V\u00fdsledek, kter\u00fd je vid\u011bt te\u010f: I\u2019ve lost my keys. \u010cinnost, kter\u00e1 trv\u00e1 a\u017e do te\u010f, s for a since: I\u2019ve lived here for ten years.']],
+    ['Nepou\u017e\u00edvej ho s dokon\u010den\u00fdm \u010dasem', ['Kdy\u017e \u0159ekne\u0161 yesterday, last week nebo in 2019, pou\u017eij past simple: I saw him yesterday. Ne: I have seen him yesterday.']],
+  ],
+  'Past simple': [
+    ['Jak se tvo\u0159\u00ed', ['Pravideln\u00e1 slovesa maj\u00ed -ed (worked), nepravideln\u00e1 maj\u00ed vlastn\u00ed tvar (went, saw, had). Tvar je stejn\u00fd pro v\u0161echny osoby.', 'Ot\u00e1zka a z\u00e1por: did / didn\u2019t + z\u00e1kladn\u00ed tvar. Did you go? I didn\u2019t go. Po did u\u017e nikdy ned\u00e1v\u00e1me -ed ani druh\u00fd tvar.']],
+    ['Kdy ho pou\u017eijeme', ['D\u011bj, kter\u00fd je u\u017e ukon\u010den\u00fd a \u0159ekneme nebo m\u00e1me na mysli kdy: yesterday, last year, two days ago, in 2019.']],
+  ],
+  'Past perfect': [
+    ['Kdy ho pou\u017eijeme', ['Kdy\u017e vypr\u00e1v\u00edme o minulosti a chceme \u0159\u00edct, co se stalo je\u0161t\u011b d\u0159\u00edv. Nejd\u0159\u00edv odjel vlak, pak jsme p\u0159i\u0161li: When we arrived, the train had left.', 'Je-li po\u0159ad\u00ed jasn\u00e9 z p\u0159\u00edb\u011bhu, sta\u010d\u00ed \u010dasto past simple.']],
+  ],
+  'Future forms': [
+    ['Kterou formu vybrat', ['Will: rozhodnu se pr\u00e1v\u011b te\u010f, nab\u00eddka, slib, p\u0159edpov\u011b\u010f (I\u2019ll help you). Going to: u\u017e to m\u00e1m v pl\u00e1nu nebo vid\u00edm, \u017ee se to stane (It\u2019s going to rain). Present continuous: domluven\u00fd term\u00edn (I\u2019m seeing the dentist at five). Present simple: j\u00edzdn\u00ed \u0159\u00e1d (The film starts at eight).', 'Po if, when, as soon as pou\u017eij present simple, ne will: If it rains, we will stay home.']],
+  ],
+};
+Object.assign(TOPIC_STEPS, {
+  'Conditionals': [
+    ['Co je podmínková věta', ['Má dvě části: podmínku (if + ...) a následek (hlavní věta). If it rains, we will stay home. Pořadí můžeme otočit: We will stay home if it rains. Čárku dáváme jen když začíná if.']],
+    ['Který typ vybrat', ['Obecná pravda: if + přítomný, přítomný (If you heat ice, it melts).', 'Reálná možnost v budoucnu: if + přítomný, will (If it rains, we will stay home).', 'Nereálné nebo nepravděpodobné teď: if + minulý, would (If I had more time, I would learn Italian).', 'Nereálná minulost: if + předminulý, would have + příčestí (If I had known, I would have called).']],
+    ['Největší pasti', ['Do části s if nedáváme will ani would. Po if a when mluvíme o budoucnosti přítomným časem.', 'If I were you … je běžné pro radu (v mluvené řeči i If I was you).']],
+  ],
+  'Passive voice': [
+    ['Kdy trpný rod použijeme', ['Když nevíme, kdo to udělal, nebo to není důležité: My bike was stolen. Hlavní je, co se stalo s předmětem, ne kdo jednal.']],
+    ['Jak se tvoří', ['1) Předmět činné věty se stane podmětem. 2) Dáme sloveso be ve správném čase. 3) Přidáme příčestí minulé (cleaned, built, stolen).', 'Činně: Somebody built this house in 1981. Trpně: This house was built in 1981. Chceš-li uvést, kdo to udělal, použij by: … by my grandfather.']],
+    ['Čas se pozná jen podle be', ['Příčestí zůstává stejné, mění se jen be: is cleaned, was cleaned, has been cleaned, will be cleaned, is being cleaned.']],
+  ],
+  'Modal verbs': [
+    ['Společná pravidla', ['Za can, could, should, must, might, would následuje základní tvar slovesa, bez to a bez -s: She can swim.', 'Otázku tvoříme přehozením (Can she swim?), zápor přidáním not (She can’t swim). Pomocné do není potřeba.']],
+    ['Dvě slovesa, která si Češi pletou', ['mustn’t = nesmíš (zákaz). don’t have to = nemusíš (není to nutné). Jsou to úplně jiné významy.', 'must = musím (můj názor, psaná pravidla), have to = musím (daná povinnost, fakt). V minulosti vždy had to.']],
+    ['Odhady a minulost', ['Odhad si jistý: must be (He must be tired). Nemožné: can’t be. Možné: might be.', 'Minulost: must have done, can’t have done, might have done. Výčitka: should have done (měl jsi, ale neudělal).']],
+  ],
+  'Articles': [
+    ['Proč je člen těžký', ['Čeština členy nemá, proto se je musíme naučit jako pravidlo: ptáme se, jestli posluchač ví, o které věci mluvíme.']],
+    ['Tři otázky na každé podstatné jméno', ['1) Je to počitatelné podstatné jméno v jednotném čísle? Pak potřebuje a / an nebo the.', '2) Ví posluchač, o které konkrétní věci mluvím? Ano = the (Can you close the door?). Ne, jeden z mnoha = a / an (I need a pen).', '3) Mluvím obecně o množném čísle nebo o látce? Pak žádný člen (I like music. Dogs are friendly).']],
+    ['a nebo an', ['Rozhoduje výslovnost, ne písmeno: a book, an apple, an hour, a university.']],
+  ],
+  'Prepositions': [
+    ['Čas: tři předložky', ['at = přesný čas (at six), on = den a datum (on Monday), in = delší období (in May, in 2019, in winter).', 'Před next, last, this, every se předložka nedává: next Friday.']],
+    ['Místo: tři předložky', ['at = bod (at the bus stop), in = prostor (in a room, in Brno), on = povrch (on the wall, on the table).']],
+    ['Neprekládej slovo od slova', ['České „na“ může být on, at i in. Předložky se učíme jako dvojice a celé fráze: interested in, good at, depend on.']],
+  ],
+  'Reported speech': [
+    ['K čemu slouží', ['Říkáme, co někdo jiný řekl: Paul said that he was ill. That můžeme vynechat.']],
+    ['Posun o krok zpět', ['am / is → was, are → were, do / does → did, have / has → had, will → would, can → could. Minulý čas může zůstat, nebo přejde do předminulého.', 'Je-li to stále pravda, smíme použít i přítomný čas (Paul said his job is boring). Minulý čas je ale vždy bezpečný.']],
+    ['Otázky a rozkazy', ['Otázka má slovosled oznamovací věty, bez do / does: She asked where I lived. Ano / ne otázka: if. Rozkaz: told me to … / told me not to …']],
+    ['Say × tell', ['Když řekneš komu, použij told: She told me … Bez komu: She said …']],
+  ],
+  'Relative clauses': [
+    ['K čemu slouží', ['Říkají, který člověk nebo která věc to je: The woman who lives next door is a doctor. Po češtině: „ta paní, která bydlí vedle“.']],
+    ['Které slovo vybrat', ['who = o lidech, which = o věcech, that = o obojím, whose = čí / jehož, where = kde.']],
+    ['Kdy slovo vynechat', ['Když who / which / that nahrazuje předmět, můžeme ho vynechat: The keys you lost are here. U podmětu ho vynechat nejde: The woman who lives next door.', 'Nepřidávej další zájmeno: the keys that you lost (ne … lost them).']],
+  ],
+  'Comparatives and superlatives': [
+    ['Dva způsoby tvoření', ['Krátká slova: -er a -est (cheap, cheaper, the cheapest). Dlouhá slova: more a most (expensive, more expensive, the most expensive).', 'Slova na -y: -ier, -iest (easy, easier, the easiest).']],
+    ['Nepravidelná', ['good, better, the best. bad, worse, the worst. far, further, the furthest.']],
+    ['Než, nejvíc a předložky', ['Po komparativu následuje than (taller than me). Před superlativem the (the tallest). Řeka nejdelší ve světě: in the world, ale nejhezčí den roku: of the year.']],
+  ],
+});
 const WS_MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/worksheets/manifest.json'), 'utf8')); } catch (e) { return {}; } })();
 const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
 const wsFile = (n) => (WS_MAN[n] ? `assets/worksheets/${WS_MAN[n].file}` : `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`);
@@ -480,7 +553,10 @@ for (const H of HUBS) {
   const byL = LEVELS.map((L) => [L, H.keys.filter((k) => EX[k].level === L).sort((a, b) => plain(EX[a].title).localeCompare(plain(EX[b].title)))]).filter((g) => g[1].length);
   const rest = H.keys.filter((k) => !LEVELS.includes(EX[k].level));
   if (rest.length) byL.push(['Mixed levels', rest]);
-  const sections = byL.map(([L, ks]) => `<h2>${esc(L)}${LEVEL_NAME[L] ? ' <small>' + LEVEL_NAME[L] + '</small>' : ''}</h2><ul>${ks.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n');
+  const sectionsL = byL.map(([L, ks]) => `<h2>${esc(L)}${LEVEL_NAME[L] ? ' <small>' + LEVEL_NAME[L] + '</small>' : ''}</h2><ul>${ks.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n');
+  const mins = (k) => Math.max(2, Math.round(((EX[k].items || []).length || 8) * 0.4));
+  const byT = Object.keys(TYPES).map((t) => [t, H.keys.filter((k) => EX[k].type === t).sort((a, b) => LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level) || plain(EX[a].title).localeCompare(plain(EX[b].title)))]).filter((g) => g[1].length);
+  const sectionsT = byT.map(([t, ks]) => `<h2>${esc(TYPES[t])}</h2><ul>${ks.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span><b>${esc(EX[k].level)}</b> \u00b7 about ${mins(k)} min. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n');
   const topicName = H.name.replace(/ exercises$/, '');
   const relatedT = TOPIC_SECTIONS.flatMap((g) => g[2]).filter((n) => n !== topicName && topicFile(n)).slice(0, 40);
   const first = [...H.keys].sort((a, b) => LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level))[0];
@@ -494,6 +570,7 @@ for (const H of HUBS) {
     + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, ${wsLvl(topicName)}, made from the exercises on this page (no answers). <a class="wspdf" href="../${wsFile(topicName).replace('.png', '.pdf')}" download><b>Download the free PDF worksheet</b></a> (A4, print it), or <a href="../${wsFile(topicName)}" download>get the picture</a>. Or practise the same sentences online below.${czs('Pracovní list v PDF ke stažení zdarma. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
   const pickTry = (() => { const out = [], seen = new Set(); const pref = ['A1', 'A2', 'B1', 'B2']; for (const L of pref) { const ks = H.keys.filter((k) => EX[k].level === L && ['gap', 'quiz', 'circle', 'write'].includes(EX[k].type) && !seen.has(EX[k].type + L)); if (ks.length) { const k = ks[0]; seen.add(EX[k].type + L); out.push(k); } } if (out.length < 3) for (const k of H.keys) { if (out.length >= 4) break; if (!out.includes(k) && ['gap', 'quiz', 'circle', 'write', 'order', 'sort', 'match'].includes(EX[k].type)) out.push(k); } return out.slice(0, 4); })();
   const tryHtml = tens && pickTry.length >= 3 ? `<div class="tmore ttry"><h2>Try it now</h2>${czs('Vyzkoušej si to')}<p>${pickTry.map((k) => `<a href="e/${k}.html">${esc(plain(EX[k].title))}</a> (${EX[k].level})`).join(' \u00b7 ')}</p></div>` : '';
+  const stepsHtml = tens && TOPIC_STEPS[topicName] ? `<div class="tmore tsteps">${TOPIC_STEPS[topicName].map((x) => stp(x[0], x[1])).join('')}</div>` : '';
   const FQ = tens && TOPIC_FAQ[topicName];
   const faqHtml = FQ ? `<div class="tmore tfaq"><h2>Common questions</h2>${czs('Časté otázky')}${FQ.q.map((x) => `<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>`).join('')}${FQ.mistakes && !M ? `<h3>Common mistakes</h3><ul>${FQ.mistakes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p><b>Compare:</b> ${FQ.links.map((l) => topicFile(l[0]) ? `<a href="${topicFile(l[0])}">${esc(l[0])}</a>` : '').filter(Boolean).join(' \u00b7 ')}</p></div>` : '';
   const hubTitle = tens && TOPIC_CHART[topicName] ? `${topicName} \u2013 cvi\u010den\u00ed (${czN.toLowerCase()}) \u00b7 rules, chart, worksheet \u00b7 Lesson Follow Up` : tens ? `${topicName} (${czN}): rules and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
@@ -502,10 +579,10 @@ for (const H of HUBS) {
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: hubTitle, desc: hubDesc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${esc(hubH1)}</h1>
-${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}${chartHtml}${tryHtml}${faqHtml}
+${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}${chartHtml}${stepsHtml}${tryHtml}${faqHtml}
 <p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. Teachers can send any exercise to students as a link or a QR code.</p>
 ${czs(`${H.keys.length} interaktivních cvičení, zdarma, bez přihlášení, funguje na telefonu. Vytvořil Ondřej Veverka, učitel angličtiny, ze svých vlastních lekcí.`)}
-${sections}
+${tens ? sectionsT : sectionsL}
 <p>Other topics: ${relatedT.map((n) => `<a href="${topicFile(n)}">${esc(n)}</a>`).join(' · ')}</p>
 <p>By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')} · <a href="all.html">everything</a></p></main>`);
   W(`practice/${H.file}`, page); keepH.add(H.file);
