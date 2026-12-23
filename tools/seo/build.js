@@ -58,24 +58,10 @@ function itemsOf(e) {
   return out.slice(0, 14);
 }
 
-/* the answers, in plain text, for exercise types where the data holds them (23 Dec 2026) */
-function answersOf(e) {
-  const out = [], add = (s) => { s = plain(s); if (s) out.push(s); }, first = (a) => (Array.isArray(a) ? a[0] : a);
-  switch (e.type) {
-    case 'quiz': (e.items || []).forEach((i) => { if (i.options && i.answer != null && i.options[i.answer] != null) add(`${plain(i.q)} \u2192 ${plain(i.options[i.answer])}`); }); break;
-    case 'gap': (e.items || []).forEach((i) => { if (typeof i !== 'string' && i.answer != null) add(plain(i.text).replace(/___/g, first(i.answer))); }); break;
-    case 'circle': (e.items || []).forEach((i) => { const m = i && i.text && i.text.match(/^([\s\S]*?)\{([^}]*)\}([\s\S]*)$/); if (m) add(m[1] + m[2].split('|')[0] + m[3]); }); break;
-    case 'order': (e.items || []).forEach((i) => add(i.text)); break;
-    case 'write': (e.items || []).forEach((i) => { if (i.answer) add(`${plain(i.prompt || i.text || '')} \u2192 ${first(i.answer)}`); }); break;
-    case 'match': (e.pairs || []).forEach((p) => add(p[0] + ' = ' + p[1])); break;
-    case 'sort': (e.categories || []).forEach((c) => add(c.name + ': ' + (c.items || []).map(plain).join(', '))); break;
-  }
-  return out.slice(0, 30);
-}
 const lvl = (e) => (LEVELS.includes(e.level) ? e.level : e.level || '');
 function exTitle(e, k) {
   const t = plain(e.title), topic = k ? TOPIC[k] : '', pre = topic && GRAMMAR_TOPICS.has(topic) && !t.toLowerCase().includes(topic.toLowerCase()) ? topic + ': ' : '';
-  const core = `${pre}${t} \u00b7 ${lvl(e)} English ${TYPES[e.type].toLowerCase()} exercise${answersOf(e).length ? ' with answers' : ''}`;
+  const core = `${pre}${t} \u00b7 ${lvl(e)} English ${TYPES[e.type].toLowerCase()} exercise`;
   return core.length <= 62 ? core + ' \u00b7 Lesson Follow Up' : core;
 }
 function exDesc(e) {
@@ -174,7 +160,7 @@ for (const k of slugs) {
     { '@type': 'LearningResource', '@id': url + '#exercise', name: plain(e.title), headline: title, description: desc, url, image: ogImg(e.type),
       learningResourceType: e.type === 'quiz' ? 'Quiz' : e.type === 'story' ? 'Reading' : 'Exercise', interactivityType: 'active', educationalLevel: e.level ? 'CEFR ' + e.level : undefined,
       educationalAlignment: e.level ? { '@type': 'AlignmentObject', alignmentType: 'educationalLevel', educationalFramework: 'CEFR', targetName: e.level } : undefined,
-      teaches: TOPIC[k] || (e.pack ? plain(e.pack) : plain(e.title)), about: { '@type': 'Thing', name: TOPIC[k] ? 'English ' + TOPIC[k].toLowerCase() : 'English as a foreign language' }, educationalUse: ['practice', 'self-assessment'], timeRequired: 'PT10M', keywords: [e.pack, ...(e.tags || []), TYPES[e.type], 'English ' + e.level].filter(Boolean).map(plain).join(', '),
+      teaches: TOPIC[k] || (e.pack ? plain(e.pack) : plain(e.title)), about: { '@type': 'Thing', name: TOPIC[k] ? 'English ' + TOPIC[k].toLowerCase() : 'English as a foreign language' }, educationalUse: 'practice', timeRequired: 'PT10M', keywords: [e.pack, ...(e.tags || []), TYPES[e.type], 'English ' + e.level].filter(Boolean).map(plain).join(', '),
       audience: [{ '@type': 'EducationalAudience', educationalRole: 'student', audienceType: 'Adult learners of English' }, { '@type': 'EducationalAudience', educationalRole: 'teacher', audienceType: 'English teachers looking for ready exercises' }],
       inLanguage: 'en', isAccessibleForFree: true, isFamilyFriendly: true, author: AUTHOR, publisher: PUB, isPartOf: { '@type': 'WebSite', name: 'Lesson Follow Up', url: SITE + '/' } },
     crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', SITE + '/practice/all.html'], ...(topicFile(TOPIC[k]) ? [[TOPIC[k] + ' exercises', SITE + '/practice/' + topicFile(TOPIC[k])]] : []), [plain(e.title), url]]),
@@ -190,11 +176,11 @@ ${items.length ? `<ul>${items.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` :
 ${related.length ? `<p>More on this topic: ${related.map((x) => `<a href="e/${x}.html">${esc(plain(EX[x].title))}</a>`).join(' · ')}</p>` : ''}
 </article></div>`;
 
-  const ans = answersOf(e), rule = e.rule && e.rule.en ? [].concat(e.rule.en).map(plain).join(' ') : (TOPIC_INTRO[TOPIC[k]] || '');
+  const rule = e.rule && e.rule.en ? [].concat(e.rule.en).map(plain).join(' ') : (TOPIC_INTRO[TOPIC[k]] || '');
   const hubLinks = [topicFile(TOPIC[k]) && `<a href="${topicFile(TOPIC[k])}">${esc(TOPIC[k])} exercises</a>`, levelFile(e.level) && `<a href="${levelFile(e.level)}">${esc(e.level)} English exercises</a>`, typeFile(e.type) && `<a href="${typeFile(e.type)}">${esc(TYPES[e.type])} exercises</a>`, '<a href="all.html">All exercises</a>'].filter(Boolean);
   const more = `<section class="wrap seo-more" aria-label="About this exercise"><nav aria-label="Breadcrumb"><a href="index.html">Practice</a> \u203a ${topicFile(TOPIC[k]) ? `<a href="${topicFile(TOPIC[k])}">${esc(TOPIC[k])}</a> \u203a ` : ''}${esc(plain(e.title))}</nav>
 <h2>${esc(TOPIC[k] && GRAMMAR_TOPICS.has(TOPIC[k]) ? TOPIC[k] + ' exercise' : 'About this exercise')}: ${esc(plain(e.title))}</h2>
-<p>${esc(lvl(e))}${LEVEL_NAME[e.level] ? ' (' + LEVEL_NAME[e.level] + ')' : ''} · ${esc(TYPES[e.type].toLowerCase())}. ${esc(plain(e.description))} Free, no login, works on a phone. Teachers: share the link with your students or show the QR code in class.</p>${rule ? `\n<p><b>The rule in short.</b> ${esc(rule)}</p>` : ''}${ans.length ? `\n<details><summary>Answer key (for teachers and self-checking)</summary><ol>${ans.map((a) => `<li>${esc(a)}</li>`).join('')}</ol></details>` : ''}
+<p>${esc(lvl(e))}${LEVEL_NAME[e.level] ? ' (' + LEVEL_NAME[e.level] + ')' : ''} · ${esc(TYPES[e.type].toLowerCase())}. ${esc(plain(e.description))} Free, no login, works on a phone. Teachers: share the link with your students or show the QR code in class.</p>${rule ? `\n<p><b>The rule in short.</b> ${esc(rule)}</p>` : ''}
 <p>More: ${hubLinks.join(' · ')}</p>${related.length ? `\n<p>Related: ${related.map((x) => `<a href="e/${x}.html">${esc(plain(EX[x].title))} (${esc(EX[x].level || '')})</a>`).join(' · ')}</p>` : ''}</section>`;
   let h = playTpl
     .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN}\n<base href="../">\n${NOFLASH}`)
@@ -277,8 +263,8 @@ LEVELS.forEach((L) => { const ks = slugs.filter((k) => EX[k].level === L); if (k
   title: `${ks.length} free ${L} English exercises (${LEVEL_NAME[L]}) · Lesson Follow Up`, desc: `${ks.length} free interactive ${L} (${LEVEL_NAME[L]}) English exercises for adults: grammar, vocabulary, listening and speaking. No login, works on a phone.` }); });
 Object.keys(TYPES).forEach((t) => { const ks = slugs.filter((k) => EX[k].type === t); if (ks.length >= 5) HUBS.push({ file: `type-${slugify(TYPES[t])}.html`, h1: `Free English exercises: ${TYPES[t].toLowerCase()}`, name: `${TYPES[t]} exercises`, keys: ks,
   title: `${ks.length} free English ${TYPES[t].toLowerCase()} exercises, A1 to C1 · Lesson Follow Up`, desc: `${ks.length} free interactive English ${TYPES[t].toLowerCase()} exercises for adult learners, A1 to C1. No login, works on a phone.` }); });
-Object.keys(topicGroups).forEach((p) => { const ks = topicGroups[p], f = topicFile(p), g = GRAMMAR_TOPICS.has(p); if (f) HUBS.push({ file: f, h1: g ? `${p} exercises with answers` : `Free English exercises: ${p}`, name: `${p} exercises`, keys: ks, intro: TOPIC_INTRO[p] || '',
-  title: g ? `${p} exercises with answers: ${ks.length} free, A1 to C1 \u00b7 Lesson Follow Up` : `${p}: ${ks.length} free English exercises \u00b7 Lesson Follow Up`, desc: g ? `${ks.length} free ${p.toLowerCase()} exercises for learners and teachers, with answers and a short rule. No login, works on a phone.` : `${ks.length} free interactive English exercises on ${p}, for adult learners. No login, works on a phone.` }); });
+Object.keys(topicGroups).forEach((p) => { const ks = topicGroups[p], f = topicFile(p), g = GRAMMAR_TOPICS.has(p); if (f) HUBS.push({ file: f, h1: g ? `${p} exercises` : `Free English exercises: ${p}`, name: `${p} exercises`, keys: ks, intro: TOPIC_INTRO[p] || '',
+  title: g ? `${p} exercises: ${ks.length} free, A1 to C1 \u00b7 Lesson Follow Up` : `${p}: ${ks.length} free English exercises \u00b7 Lesson Follow Up`, desc: g ? `${ks.length} free ${p.toLowerCase()} exercises for learners and teachers, with a short rule. No login, works on a phone.` : `${ks.length} free interactive English exercises on ${p}, for adult learners. No login, works on a phone.` }); });
 const browse = `<p class="jump">Browse by: ${LEVELS.filter((L) => HUBS.some((h) => h.file === 'level-' + L.toLowerCase() + '.html')).map((L) => `<a href="level-${L.toLowerCase()}.html">${L} exercises</a>`).join('')}${HUBS.filter((h) => /^type-/.test(h.file)).map((h) => `<a href="${h.file}">${esc(h.name)}</a>`).join('')}</p>`;
 W('practice/all.html', allPage.replace('<p class="jump">', browse + '\n<p class="jump">'));
 const keepH = new Set();
