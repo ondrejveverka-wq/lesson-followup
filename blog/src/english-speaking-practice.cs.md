@@ -51,11 +51,19 @@ Pravidlo tedy není „chyby nikdy nevadí“. Je to: **nečekejte na dokonalost
 
 Tady je ještě jeden nápad a vím, že ho spousta lidí nesnáší. Přesto si myslím, že je to jeden z nejlepších způsobů, jak mluvení procvičovat. Zapněte **hlasový režim** AI aplikace (Claude, ChatGPT nebo Gemini) a prostě mluvte. Mluví téměř určitě vaším jazykem a plynule anglicky. Povídejte si o náhodných věcech, které se vám staly, o nápadu, který chcete říct, nebo ji požádejte, ať mluví pomaleji. Nikdy se neunaví a nikdy ji nezajímají vaše chyby.
 
-Jak hlasový režim zapnout, podle oficiálních nápověd:
+Jak hlasový režim zapnout, podle oficiálních nápověd. Na mém tabletu je to kulaté tlačítko na pravém konci lišty pro zprávy, na obrázcích označené žlutým kroužkem:
 
-- **Claude:** otevřete aplikaci Claude, v textovém poli klepněte na ikonu hlasového režimu (vlnka zvuku vedle mikrofonu), vyberte hlas a začněte mluvit. Na webu klikněte na symbol vlnky v pravém dolním rohu chatu. ([nápověda Claude](https://support.claude.com/en/articles/11101966-use-voice-mode))
-- **ChatGPT:** v aplikaci ChatGPT klepněte na **Voice** a začněte mluvit. ([nápověda OpenAI](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt))
-- **Gemini:** otevřete aplikaci Gemini v telefonu a dole klepněte na **Live** (nebo přejeďte doleva). Gemini Live není ve webové aplikaci. ([nápověda Gemini](https://support.google.com/gemini/answer/15274899?hl=en&co=GENIE.Platform%3DAndroid))
+**Claude:** otevřete aplikaci Claude, v textovém poli klepněte na ikonu hlasového režimu (vlnka zvuku vedle mikrofonu), vyberte hlas a začněte mluvit. Na webu klikněte na symbol vlnky v pravém dolním rohu chatu. ([nápověda Claude](https://support.claude.com/en/articles/11101966-use-voice-mode))
+
+![Lišta pro zprávy v aplikaci Claude s kulatým tlačítkem hlasového režimu označeným žlutým kroužkem, vpravo od mikrofonu](img/claude-app-voice-mode-button-in-message-bar.png)
+
+**ChatGPT:** v aplikaci ChatGPT klepněte na tlačítko hlasu a začněte mluvit. ([nápověda OpenAI](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt))
+
+![Lišta pro zprávy v aplikaci ChatGPT s kulatým modrým tlačítkem hlasu označeným žlutým kroužkem, vpravo od mikrofonu](img/chatgpt-app-voice-button-in-message-bar.png)
+
+**Gemini:** otevřete aplikaci Gemini a klepněte na tlačítko hlasu (Live) na pravém konci lišty pro zprávy. Gemini Live není ve webové aplikaci. ([nápověda Gemini](https://support.google.com/gemini/answer/15274899?hl=en&co=GENIE.Platform%3DAndroid))
+
+![Lišta pro zprávy v aplikaci Gemini s kulatým tlačítkem Live označeným žlutým kroužkem, vpravo od mikrofonu](img/gemini-app-live-voice-button-in-message-bar.png)
 
 Aplikace občas mění tlačítka, takže když je nenajdete, podívejte se do nápovědy. Hlasové konverzace se mohou počítat do limitů vašeho tarifu.
 
