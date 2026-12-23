@@ -1,0 +1,109 @@
+/* Blog pictures (23 Dec 2026). Run from the repo root:  node tools/blog/images.js
+   Draws the 1200x630 pictures used by the blog articles (also their share pictures) with Playwright into blog/img/.
+   File names say what is in the picture, because Google Images reads them. Edit the cards below and run again. */
+'use strict';
+const fs = require('fs'), path = require('path');
+const { chromium } = require('playwright');
+const OUT = path.resolve(__dirname, '../../blog/img');
+const CSS = `
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;background:#FBF5E6;color:#0E1A33;font:400 26px/1.35 'DM Sans',sans-serif;padding:44px 56px;position:relative;overflow:hidden}
+h1{font:700 50px/1.1 Gelasio,Georgia,serif;margin-bottom:6px}
+.sub{font-size:24px;color:#5B5446;margin-bottom:22px}
+.brand{position:absolute;left:56px;bottom:26px;font:700 22px Gelasio,serif;color:#0E1A33}
+.brand i{font:400 20px 'DM Sans';color:#5B5446;font-style:normal;margin-left:10px}
+.pill{display:inline-block;background:#F5C842;border-radius:999px;padding:2px 16px;font-weight:700}
+.navy{background:#0E1A33;color:#F2E6CA}
+`;
+const cards = {
+  'english-levels-a1-to-c2-staircase-chart': `
+<h1>What is my English level?</h1><div class="sub">Five steps on the CEFR scale. The sixth, C2, is the ceiling.</div>
+<style>.st{position:absolute;left:56px;right:56px;bottom:74px;display:flex;gap:12px;align-items:flex-end}
+.st div{flex:1;border-radius:14px 14px 0 0;padding:14px 14px;font-size:21px;line-height:1.25}
+.st b{display:block;font:700 40px Gelasio,serif;margin-bottom:4px}
+.c2{border:3px dashed #0E1A33;background:none;color:#0E1A33}</style>
+<div class="st">
+<div style="height:150px;background:#F4EBD6"><b>A1</b>Introduce yourself</div>
+<div style="height:200px;background:#F5C842"><b>A2</b>Simple everyday talk</div>
+<div style="height:250px;background:#E2B42F"><b>B1</b>Handle most travel situations</div>
+<div style="height:300px;background:#16264A;color:#F2E6CA"><b>B2</b>Deal with problems without strain</div>
+<div style="height:350px;background:#0E1A33;color:#F2E6CA"><b>C1</b>Argue and convince</div>
+<div class="c2" style="height:390px"><b>C2</b>Near-native: the ceiling</div></div>
+<div class="brand">Lesson Follow Up<i>free English level test</i></div>`,
+  'hotel-problem-english-levels-a1-to-c1-example-sentences': `
+<h1>One hotel problem, five levels</h1><div class="sub">Somebody is in your room. What can you say?</div>
+<style>.r{display:flex;align-items:center;gap:16px;margin-bottom:20px}.r .pill{width:64px;text-align:center;flex:none}
+.r span.t{background:#fff;border:2px solid rgba(14,26,51,.18);border-radius:16px;padding:9px 20px;font-size:28px}</style>
+<div class="r"><span class="pill">A1</span><span class="t">“I am in my room. Please help me.”</span></div>
+<div class="r"><span class="pill">A2</span><span class="t">“Somebody is in our room. Can you come, please?”</span></div>
+<div class="r"><span class="pill">B1</span><span class="t">“Could you tell me what happened?”</span></div>
+<div class="r"><span class="pill">B2</span><span class="t">“Could you check your system, please?”</span></div>
+<div class="r"><span class="pill navy">C1</span><span class="t">“I'd rather we settle this now than argue about whose fault it is.”</span></div>
+<div class="brand">Lesson Follow Up<i>lessonfollowup.com</i></div>`,
+  'present-perfect-timeline-arrow-vs-past-simple-point': `
+<h1>Present perfect: past, but no time</h1><div class="sub">No time given: an arrow back from now. Time given: a point on the line.</div>
+<style>.lane{position:relative;height:190px;margin-bottom:6px}.lane .say{font:700 31px Gelasio,serif;position:absolute;left:0;top:0}
+.lane svg{position:absolute;left:0;top:50px}.tag{font:700 20px 'DM Sans';position:absolute}.pp{background:#F5C842;border-radius:999px;padding:2px 14px;font-size:19px;font-weight:700;margin-left:12px;vertical-align:middle}.ps{background:#0E1A33;color:#F2E6CA;border-radius:999px;padding:2px 14px;font-size:19px;font-weight:700;margin-left:12px;vertical-align:middle}</style>
+<div class="lane"><div class="say">“I have been to Italy.”<span class="pp">present perfect</span></div>
+<svg width="1088" height="120" viewBox="0 0 1088 120"><line x1="20" y1="70" x2="1060" y2="70" stroke="#0E1A33" stroke-width="5"/><circle cx="1040" cy="70" r="13" fill="#0E1A33"/>
+<text x="1040" y="112" text-anchor="middle" font-family="DM Sans" font-weight="700" font-size="22" fill="#0E1A33">now</text>
+<path d="M1010 40 C 800 -5, 450 -5, 200 40" fill="none" stroke="#E2B42F" stroke-width="9" stroke-linecap="round"/><path d="M215 18 L 190 44 L 226 50" fill="none" stroke="#E2B42F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="30" text-anchor="middle" font-family="DM Sans" font-size="22" fill="#5B5446">somewhere in here, I'm not saying when</text></svg></div>
+<div class="lane"><div class="say">“I was in Italy a year and a half ago.”<span class="ps">past simple</span></div>
+<svg width="1088" height="120" viewBox="0 0 1088 120"><line x1="20" y1="70" x2="1060" y2="70" stroke="#0E1A33" stroke-width="5"/><circle cx="1040" cy="70" r="13" fill="#0E1A33"/>
+<text x="1040" y="112" text-anchor="middle" font-family="DM Sans" font-weight="700" font-size="22" fill="#0E1A33">now</text>
+<circle cx="640" cy="70" r="15" fill="#F5C842" stroke="#0E1A33" stroke-width="4"/>
+<text x="640" y="112" text-anchor="middle" font-family="DM Sans" font-weight="700" font-size="22" fill="#0E1A33">1.5 years ago: draw the point here</text></svg></div>
+<div class="brand">Lesson Follow Up<i>free exercise: past simple or present perfect?</i></div>`,
+  'english-listening-practice-chess-videos-to-films-ladder': `
+<h1>English listening practice: my ladder</h1><div class="sub">Start with something you love. English is just the vehicle.</div>
+<style>.st{position:absolute;border-radius:18px;padding:16px 24px}.st b{font:700 30px Gelasio,serif;display:block}.st span{font-size:23px}</style>
+<div class="st" style="left:56px;top:190px;width:330px;height:190px;background:#F5C842"><b>1. Chess videos</b><span>20 minutes, once or twice a day. I wanted chess, not English.</span></div>
+<div class="st" style="left:420px;top:150px;width:330px;height:230px;background:#FBF5E6;border:4px solid #0E1A33"><b>2. Films and series</b><span>English subtitles on, a topic I already know.</span></div>
+<div class="st navy" style="left:784px;top:110px;width:360px;height:270px"><b style="color:#F5C842">3. No translating</b><span>One day you notice you stopped thinking about English.</span></div>
+<svg width="1100" height="40" style="position:absolute;left:56px;top:380px"><path d="M10 20 L1070 20" stroke="#0E1A33" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/><path d="M1050 6 L1078 20 L1050 34" fill="none" stroke="#0E1A33" stroke-width="5" stroke-linecap="round"/></svg>
+<div class="sub" style="position:absolute;left:56px;top:440px">It feels like doing nothing for a long time. Then it feels like a miracle.</div>
+<div class="brand">Lesson Follow Up<i>free listening exercises: lessonfollowup.com/practice</i></div>`,
+  'english-speaking-practice-imperfect-english-solves-problem': `
+<h1>English speaking practice: say it anyway</h1><div class="sub">Nobody is marking your grammar. People want to know what you need.</div>
+<style>.sp{position:absolute;top:150px;width:520px;height:300px;border-radius:20px;padding:22px 28px}.sp h3{font:700 30px Gelasio,serif;margin-bottom:10px}.sp p{font-size:26px;margin:7px 0}.tick{font:700 56px Gelasio,serif;position:absolute;right:26px;top:14px}</style>
+<div class="sp" style="left:56px;border:4px dashed #5B5446"><h3>Perfect English, silence</h3><p>“I will wait until my grammar is better.”</p><p>The problem stays a problem.</p><div class="tick" style="color:#5B5446">✗</div></div>
+<div class="sp navy" style="left:620px"><h3 style="color:#F5C842">Imperfect English, said</h3><p>“This is heavy. I need help, please.”</p><p>They understand. The problem is solved.</p><div class="tick" style="color:#F5C842">✓</div></div>
+<div class="sub" style="position:absolute;left:56px;top:480px">Freeze? Breathe in, then say what you want.</div>
+<div class="brand">Lesson Follow Up<i>free speaking exercises: lessonfollowup.com/practice</i></div>`,
+  'do-vs-make-collocations-cheat-sheet': `
+<h1>Do or make?</h1><div class="sub">Make creates something. Do is a task or an activity.</div>
+<style>.col{display:flex;gap:22px}.box{flex:1;border-radius:18px;padding:20px 26px;height:360px}.box h2{font:700 38px Gelasio,serif;margin-bottom:8px}.box li{list-style:none;font-size:27px;margin:6px 0}</style>
+<div class="col"><div class="box" style="background:#F5C842"><h2>do</h2><ul><li>do your homework</li><li>do the dishes</li><li>do a favour</li><li>do the shopping</li><li>do your best</li></ul></div>
+<div class="box navy"><h2 style="color:#F2E6CA">make</h2><ul><li>make a mistake</li><li>make a decision</li><li>make a phone call</li><li>make dinner</li><li>make progress</li></ul></div></div>
+<div class="brand">Lesson Follow Up<i>take a photo, not make a photo</i></div>`,
+  'formal-email-in-english-template-example': `
+<h1>How to write a formal email</h1><div class="sub">Subject, greeting, reason, request, closing.</div>
+<style>.mail{background:#fff;border:2px solid rgba(14,26,51,.18);border-radius:18px;padding:10px 24px;width:100%}
+.l{display:flex;justify-content:space-between;align-items:center;font-size:26px;padding:9px 0;border-bottom:1px solid rgba(14,26,51,.1)}.l:last-child{border:0}
+.tag{font-weight:700;font-size:21px;background:#F5C842;border-radius:999px;padding:2px 16px;flex:none;margin-left:20px}</style>
+<div class="mail"><div class="l"><span><b>Subject:</b> Question about your January course</span><span class="tag">1 subject</span></div>
+<div class="l"><span>Dear Ms Jones,</span><span class="tag">2 greeting</span></div>
+<div class="l"><span>I am writing to ask about your evening English course.</span><span class="tag">3 reason</span></div>
+<div class="l"><span>Could you please tell me the price?</span><span class="tag">4 request</span></div>
+<div class="l"><span>I look forward to hearing from you. Kind regards, Petr Novák</span><span class="tag">5 closing</span></div></div>
+<div class="brand">Lesson Follow Up<i>free exercise: emails and phone calls</i></div>`,
+  'czech-speakers-common-english-mistakes-chart': `
+<h1>Mistakes Czech speakers make</h1><div class="sub">Each one comes from translating Czech word for word.</div>
+<style>.g{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}.m{background:#fff;border:2px solid rgba(14,26,51,.18);border-radius:14px;padding:10px 18px;font-size:24px}
+.x{color:#B3261E;text-decoration:line-through}.ok{font-weight:700}</style>
+<div class="g"><div class="m"><span class="x">I am agree</span><br><span class="ok">I agree</span></div><div class="m"><span class="x">I have 30 years</span><br><span class="ok">I am 30</span></div>
+<div class="m"><span class="x">I have seen him yesterday</span><br><span class="ok">I saw him yesterday</span></div><div class="m"><span class="x">Many informations</span><br><span class="ok">A lot of information</span></div>
+<div class="m"><span class="x">It depends of</span><br><span class="ok">It depends on</span></div><div class="m"><span class="x">I made a photo</span><br><span class="ok">I took a photo</span></div></div>
+<div class="brand">Lesson Follow Up<i>free exercise: find the right sentence</i></div>`,
+};
+(async () => {
+  fs.mkdirSync(OUT, { recursive: true });
+  const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1200, height: 630 } });
+  for (const [name, html] of Object.entries(cards)) {
+    await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Gelasio:wght@500;700&display=swap" rel="stylesheet"><style>${CSS}</style></head><body>${html}</body></html>`);
+    await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
+    await p.screenshot({ path: path.join(OUT, name + '.png') }); console.log(name);
+  }
+  await b.close();
+})();

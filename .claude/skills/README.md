@@ -18,3 +18,6 @@ Its skills are namespaced, e.g. `/ecc:seo`. To turn it off, set `"ecc@ecc": fals
 ## Updating
 Emil skills: re-copy the folders from the upstream repo. ECC updates itself as a plugin.
 Licences are in `_licenses/`.
+
+## Blog
+`blog-post`: how to write a blog article (his ideas first, Rank Math checklist, human voice). Added 23 Dec 2026.
