@@ -96,7 +96,7 @@
     var nav = document.createElement('nav'); nav.className = 'lf-menu'; nav.setAttribute('aria-label', 'Site menu'); nav.setAttribute('translate', 'no');
     nav.innerHTML = items.map(function (i) { return '<a href="' + i[2] + '"' + (i[0] === cur ? ' aria-current="page"' : '') + '>' + (i[0] === 'how' ? '<span class="lf-f">How the website works</span><span class="lf-s">How it works</span>' : esc(i[1])) + '<small class="lfcz">' + CZL[i[0]] + '</small></a>'; }).join('') + '<button type="button" class="lf-czb" aria-label="Czech help" title="Czech help: show Czech translations"><img src="' + R + 'assets/icons/czech.svg" alt="" width="20" height="20"></button>';
     var cb = nav.querySelector('.lf-czb'); var paintCb = function () { cb.setAttribute('aria-pressed', czOn() ? 'true' : 'false'); }; paintCb();
-    cb.onclick = function () { try { localStorage.setItem('lf-cz', czOn() ? '0' : '1'); } catch (e) {} document.documentElement.classList.toggle('cz-on', czOn()); paintCb(); };
+    cb.onclick = function () { var pb = document.getElementById('czbtn'); if (pb) { pb.click(); paintCb(); return; } try { localStorage.setItem('lf-cz', czOn() ? '0' : '1'); } catch (e) {} document.documentElement.classList.toggle('cz-on', czOn()); paintCb(); };
     var st = document.createElement('style');
     st.textContent = '.lf-menu{position:sticky;top:0;z-index:70;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;padding:9px 12px;background:#FBF3DD;border-bottom:1.5px solid rgba(201,164,92,.5);font:600 15px "DM Sans",Inter,system-ui,sans-serif}' +
       '.lf-menu a,.lf-menu a:visited{color:#0E1A33;text-decoration:none;padding:6px 15px;border-radius:999px;border:1.5px solid transparent}.lf-menu a:hover{background:rgba(245,200,66,.2)}' +
