@@ -17,6 +17,15 @@
     });
     return best;
   }
+  function build(ex) {
+    var all = {}, seen = [];
+    (function walk(v, key) {
+      if (typeof v === "string") { if (!/^(img|audio|icon|icons|type|level|area|pack)$/.test(key || "") && !/\.(svg|jpg|png|m4a|mp3)$/.test(v)) seen.push(v); }
+      else if (v && typeof v === "object") Object.keys(v).forEach(function (kk) { if (kk !== "icons") walk(v[kk], kk); });
+    })(ex.items || ex.pairs || ex.categories || ex.cards || ex.questions || ex.lines || ex, "");
+    seen.forEach(function (txt) { RX.forEach(function (r) { if (r[0].test(txt)) all[r[1]] = (all[r[1]] || 0) + 1; }); });
+    return Object.keys(all).sort(function (a, b) { return all[b] - all[a]; }).slice(0, 5);
+  }
   /* hand-picked icons where the title words would mislead */
   var OVR = {"intro-order":"tw/1f44b.svg","compound-adj-b2-gap":"tw/1f9e9.svg"};
   var E = window.EXERCISES || {};
@@ -31,14 +40,13 @@
       if (f) { counts[f] = (counts[f] || 0) + 1; if (!it.img && /^(quiz|gap|circle|write|order)$/.test(ex.type)) it.img = f; }
     });
     /* a strip of up to 5 topic pictures, for exercises whose items have no picture (matching, sorting, wheel…) */
+    /* 23 Dec 2026: worked out the first time ex.icons is read (it scanned every exercise's text on every page load, ~1 s on a phone) */
     if (!ex.icons) {
-      var all = {}, seen = [];
-      (function walk(v, key) {
-        if (typeof v === "string") { if (!/^(img|audio|icon|type|level|area|pack)$/.test(key || "") && !/\.(svg|jpg|png|m4a|mp3)$/.test(v)) seen.push(v); }
-        else if (v && typeof v === "object") Object.keys(v).forEach(function (kk) { walk(v[kk], kk); });
-      })(ex.items || ex.pairs || ex.categories || ex.cards || ex.questions || ex.lines || ex, "");
-      seen.forEach(function (txt) { RX.forEach(function (r) { if (r[0].test(txt)) all[r[1]] = (all[r[1]] || 0) + 1; }); });
-      ex.icons = Object.keys(all).sort(function (a, b) { return all[b] - all[a]; }).slice(0, 5);
+      (function (ex) {
+        var made = null;
+        Object.defineProperty(ex, "icons", { configurable: true, enumerable: true,
+          get: function () { if (!made) made = build(ex); return made; }, set: function (v) { made = v; } });
+      })(ex);
     }
     if (!ex.icon) {
       var t = OVR[k] || find([ex.title, ex.pack, ex.topic].join(" . "));
