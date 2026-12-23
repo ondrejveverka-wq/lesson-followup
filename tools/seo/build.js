@@ -143,6 +143,14 @@ const TOPIC_INTRO = {
   'Question tags': 'A question tag is a short question at the end of a sentence to check or agree. A positive sentence gets a negative tag and the other way round: You like coffee, don\u2019t you? She isn\u2019t here, is she?',
 };
 
+/* extra teaching text for the biggest topics: examples, signal words and the mistakes Czech speakers make (real, well-known ones) */
+const TOPIC_MORE = {
+  'Present perfect': { signals: 'Words that often go with it: ever, never, already, yet, just, since, for, so far, recently.', examples: ['I have never been to Scotland.', 'She has lived in Brno since 2019.', 'Have you finished yet?'], czech: ['Czech speakers often say \u201CI live here since 2019\u201D. In English we need the present perfect: I have lived here since 2019.', 'Do not use it with a finished time: \u201CI have seen him yesterday\u201D is wrong. Say: I saw him yesterday.'], vs: 'Past simple or present perfect? Ask: is the time finished and named (yesterday, in 2019)? Use the past simple. Is the time not named, or does it still go on to now? Use the present perfect.' },
+  'Present simple': { signals: 'Words that often go with it: always, usually, often, sometimes, never, every day, on Mondays.', examples: ['I work in Brno.', 'She doesn\u2019t drink coffee.', 'Does he live here?'], czech: ['Do not forget the -s with he / she / it: \u201CShe work here\u201D is wrong, say She works here.', 'Questions need do / does: \u201CYou like coffee?\u201D is only spoken English, in writing say Do you like coffee?'] },
+  'Past simple': { signals: 'Words that often go with it: yesterday, last week, in 2019, two days ago, when I was a child.', examples: ['We visited Prague last year.', 'I didn\u2019t see him.', 'Did you go to the party?'], czech: ['After did / didn\u2019t the verb goes back to the base form: \u201CDid you went?\u201D is wrong, say Did you go?', 'Learn the common irregular verbs in groups (go\u2013went, see\u2013saw, buy\u2013bought).'] },
+  'Conditionals': { signals: 'Check the tense in the if-part first: present = zero or first, past = second, past perfect = third.', examples: ['If you heat ice, it melts. (zero)', 'If it rains, we will stay at home. (first)', 'If I had more time, I would learn Italian. (second)', 'If I had known, I would have called. (third)'], czech: ['Do not put will after if: \u201CIf it will rain\u201D is wrong, say If it rains.', 'In the second conditional we say If I were / If I was, not \u201CIf I would be\u201D.'] },
+};
+
 /* ---------- 1. one page per exercise ---------- */
 /* The page carries plain text for Google and AI search; the app replaces it once its scripts have loaded.
    Hide that text from the first paint when JavaScript runs, so visitors never see it flash (10 Dec 2026).
@@ -267,6 +275,12 @@ Object.keys(topicGroups).forEach((p) => { const ks = topicGroups[p], f = topicFi
   title: g ? `${p} exercises: ${ks.length} free, A1 to C1 \u00b7 Lesson Follow Up` : `${p}: ${ks.length} free English exercises \u00b7 Lesson Follow Up`, desc: g ? `${ks.length} free ${p.toLowerCase()} exercises for learners and teachers, with a short rule. No login, works on a phone.` : `${ks.length} free interactive English exercises on ${p}, for adult learners. No login, works on a phone.` }); });
 const browse = `<p class="jump">Browse by: ${LEVELS.filter((L) => HUBS.some((h) => h.file === 'level-' + L.toLowerCase() + '.html')).map((L) => `<a href="level-${L.toLowerCase()}.html">${L} exercises</a>`).join('')}${HUBS.filter((h) => /^type-/.test(h.file)).map((h) => `<a href="${h.file}">${esc(h.name)}</a>`).join('')}</p>`;
 W('practice/all.html', allPage.replace('<p class="jump">', browse + '\n<p class="jump">'));
+
+const TOPIC_SECTIONS = [
+  ['Tenses', 'Present, past and future: how to form them and when to use them.', ['Present simple', 'Present continuous', 'Present perfect', 'Present perfect continuous', 'Past simple', 'Past perfect', 'Future forms']],
+  ['Grammar', 'The rules that make sentences correct.', ['Conditionals', 'Passive voice', 'Modal verbs', 'Articles', 'Prepositions', 'Reported speech', 'Relative clauses', 'Comparatives and superlatives', 'Question tags']],
+  ['Words and phrases', 'Vocabulary that sounds natural.', ['Phrasal verbs', 'Linking words', 'Idioms', 'Collocations', 'Business English']],
+];
 const keepH = new Set();
 for (const H of HUBS) {
   const url = `${SITE}/practice/${H.file}`;
@@ -274,19 +288,76 @@ for (const H of HUBS) {
     { '@type': 'CollectionPage', name: H.h1, description: H.desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
       mainEntity: { '@type': 'ItemList', numberOfItems: H.keys.length, itemListElement: H.keys.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/e/${k}.html`, name: plain(EX[k].title) })) } },
     crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', allUrl], [H.name, url]]) ] };
-  const sorted = [...H.keys].sort((a, b) => (LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level)) || plain(EX[a].title).localeCompare(plain(EX[b].title)));
+  const M = TOPIC_MORE[H.name.replace(/ exercises$/, '')] || null;
+  const byL = LEVELS.map((L) => [L, H.keys.filter((k) => EX[k].level === L).sort((a, b) => plain(EX[a].title).localeCompare(plain(EX[b].title)))]).filter((g) => g[1].length);
+  const rest = H.keys.filter((k) => !LEVELS.includes(EX[k].level));
+  if (rest.length) byL.push(['Mixed levels', rest]);
+  const sections = byL.map(([L, ks]) => `<h2>${esc(L)}${LEVEL_NAME[L] ? ' <small>' + LEVEL_NAME[L] + '</small>' : ''}</h2><ul>${ks.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n');
+  const topicName = H.name.replace(/ exercises$/, '');
+  const relatedT = TOPIC_SECTIONS.flatMap((g) => g[2]).filter((n) => n !== topicName && topicFile(n)).slice(0, 40);
+  const first = [...H.keys].sort((a, b) => LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level))[0];
+  const moreHtml = M ? `<div class="tmore"><h2>Examples</h2><ul>${M.examples.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p>${esc(M.signals)}</p>${M.vs ? `<p>${esc(M.vs)}</p>` : ''}<h2>Mistakes Czech speakers often make</h2><ul>${M.czech.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
   const page = allPage
-    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: H.title, desc: H.desc, url, image: SITE + '/assets/og-practice.png', ld }))
-    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="all.html">All exercises</a></p><h1>${esc(H.h1)}</h1>
-${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}<p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. Teachers can send any exercise to students as a link or a QR code.</p>
-<ul>${sorted.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(EX[k].level)} · ${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>
-<p>More: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')} · <a href="all.html">everything</a></p></main>`);
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: H.title, desc: H.desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${esc(H.h1)}</h1>
+${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}
+<p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. Teachers can send any exercise to students as a link or a QR code.</p>
+${sections}
+<p>Other topics: ${relatedT.map((n) => `<a href="${topicFile(n)}">${esc(n)}</a>`).join(' · ')}</p>
+<p>By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')} · <a href="all.html">everything</a></p></main>`);
   W(`practice/${H.file}`, page); keepH.add(H.file);
+}
+
+/* ---------- 3c. practice/topics.html: the page behind the "Topics" pill ---------- */
+{
+  const used = new Set(TOPIC_SECTIONS.flatMap((g) => g[2]));
+  const others = Object.keys(topicGroups).filter((n) => !used.has(n) && topicFile(n)).sort((a, b) => a.localeCompare(b));
+  const card = (n) => { const ks = topicGroups[n], ls = LEVELS.filter((L) => ks.some((k) => EX[k].level === L)); const intro = (TOPIC_INTRO[n] || '').split(/(?<=\.)\s/)[0];
+    return `<li class="tcard"><a href="${topicFile(n)}"><b>${esc(n)}</b><span class="tn">${ks.length} exercises${ls.length ? ' \u00b7 ' + ls[0] + (ls.length > 1 ? '\u2013' + ls[ls.length - 1] : '') : ''}</span>${intro ? `<span class="td">${esc(cut(intro, 110))}</span>` : ''}</a></li>`; };
+  const secs = TOPIC_SECTIONS.map(([t, d, ns]) => [t, d, ns.filter(topicFile)]).filter((g) => g[2].length);
+  if (others.length) secs.push(['Themes and situations', 'Practise English for real situations: travel, work, health, shopping and more.', others]);
+  const url = SITE + '/practice/topics.html', title = 'English grammar and topics: tenses, conditionals, passive and more \u00b7 Lesson Follow Up';
+  const desc = `Pick a topic and practise: present perfect, past simple, conditionals, passive voice and ${Object.keys(topicGroups).length - 5} more topics, with free interactive exercises from A1 to C1.`;
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', name: 'English grammar and topics', description: desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
+    mainEntity: { '@type': 'ItemList', itemListElement: secs.flatMap((g) => g[2]).map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/${topicFile(n)}`, name: n + ' exercises' })) } }, crumbs([['Practice', SITE + '/practice/index.html'], ['Topics', url]])] };
+  const page = allPage
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n<style>.tgrid{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.tgrid .tcard{margin:0}.tgrid a{display:flex;flex-direction:column;gap:3px;height:100%;padding:14px 16px;border-radius:14px;border:1.5px solid rgba(201,164,92,.55);text-decoration:none;color:inherit;background:rgba(255,255,255,.5)}html.ecb-night .tgrid a{background:rgba(255,255,255,.05)}.tgrid a:hover{border-color:#F5C842;transform:translateY(-1px)}.tgrid b{font:700 17px Gelasio,Georgia,serif}.tgrid .tn{font-size:12.5px;opacity:.7}.tgrid .td{font-size:13.5px;opacity:.85;line-height:1.4}.allex .lead{font-size:17px;max-width:640px}</style>' }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="all.html">All exercises</a></p><h1>Topics: tenses, grammar and words</h1>
+<p class="lead">Pick a topic and practise it with short interactive exercises. Each topic page starts with the rule in a few sentences, then lists the exercises by level, A1 to C1. Free, no login.</p>
+${secs.map(([t, d, ns]) => `<h2>${esc(t)}</h2><p>${esc(d)}</p><ul class="tgrid">${ns.map(card).join('')}</ul>`).join('\n')}
+<p>By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')}</p></main>`);
+  W('practice/topics.html', page);
+}
+
+/* ---------- 3d. practice/how-it-works.html: what the site does, for students and teachers (23 Dec 2026) ---------- */
+{
+  const url = SITE + '/practice/how-it-works.html', title = 'How Lesson Follow Up works: free English exercises for students and teachers', desc = `Free interactive English exercises from A1 to C1, with Czech help, a level test and a coffee card for your streak. Teachers send exercises as links or QR codes and give homework. No login for students.`;
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'How Lesson Follow Up works', description: desc, url, inLanguage: 'en', author: AUTHOR, publisher: PUB }, crumbs([['Practice', SITE + '/practice/index.html'], ['How the website works', url]])] };
+  const page = allPage
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">Topics</a></p><h1>How the website works</h1>
+<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${slugs.length} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).</p>
+<h2>For students</h2>
+<ul><li><b>No login, no ads.</b> Open an exercise and play. It works on a phone.</li>
+<li><b>Find something to practise.</b> Use <a href="topics.html">Topics</a> (tenses, grammar, words), search by level or type, or press "Pick an exercise for me".</li>
+<li><b>Not sure of your level?</b> The level test gives you an A1 to C1 result in a few minutes.</li>
+<li><b>Czech help.</b> Switch it on and many exercises show Czech under the English.</li>
+<li><b>Keep going.</b> Your coffee card and streak are saved in your browser. "My words" brings saved words back at the right time, and "Review mistakes" lets you try the exercises you got wrong again.</li></ul>
+<h2>For teachers</h2>
+<ul><li><b>Send an exercise.</b> Every exercise has its own link and a QR code you can show in class. "Present" shows it large on a projector.</li>
+<li><b>Give homework.</b> With a free teacher login you choose exercises, send one link to a student or a class, and see who did it, when, and which questions went wrong.</li>
+<li><b>Play together.</b> Quiz Live is a class game: students join with a code on their phones and compete on a leaderboard.</li>
+<li><b>Make your own.</b> You can create an activity or a whole lesson.</li></ul>
+<h2>Is it really free?</h2>
+<p>Yes. The exercises are free to use for learning and teaching, please do not resell them. The site counts visits anonymously and uses no tracking cookies; see the <a href="../privacy.html">privacy policy</a>.</p>
+<h2>Questions or a mistake in an exercise?</h2>
+<p>Write to <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a>.</p></main>`);
+  W('practice/how-it-works.html', page);
 }
 for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|topic)-.*\.html$/.test(f) && !keepH.has(f)) fs.unlinkSync(path.join(ROOT, 'practice', f));
 
 /* ---------- 4. sitemap.xml ---------- */
-const fixed = ['practice/index.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
+const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
 const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
@@ -303,6 +374,7 @@ Good to know:
 
 ## Start here
 - [Practice: all exercises and digital lessons](${SITE}/practice/index.html): search by topic, level or type.
+- [Topics: tenses, grammar and words](${SITE}/practice/topics.html): pick a topic, each page starts with the rule.
 - [All ${slugs.length} exercises as one list](${SITE}/practice/all.html): by level and topic.
 - [Digital lessons](${SITE}/digital/index.html): ${DIG.length} whole interactive lessons for a projector, a shared screen or a tablet.
 
