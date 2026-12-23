@@ -34,56 +34,53 @@ Good to know:
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 16 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 9 exercises.
-- [Where Are My Keys? exercises](https://lessonfollowup.com/practice/topic-where-are-my-keys.html): 5 exercises.
+- [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 13 exercises.
+- [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 15 exercises.
+- [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 8 exercises.
+- [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 15 exercises.
+- [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 10 exercises.
+- [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 23 exercises.
 - [Family Trees exercises](https://lessonfollowup.com/practice/topic-family-trees.html): 4 exercises.
+- [Present simple exercises](https://lessonfollowup.com/practice/topic-present-simple.html): 39 exercises.
 - [Countries & Nationalities exercises](https://lessonfollowup.com/practice/topic-countries-nationalities.html): 5 exercises.
 - [Describe the Job exercises](https://lessonfollowup.com/practice/topic-describe-the-job.html): 6 exercises.
-- [Body Parts & Injuries exercises](https://lessonfollowup.com/practice/topic-body-parts-injuries.html): 6 exercises.
-- [Present Perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 7 exercises.
-- [Modals in the Past exercises](https://lessonfollowup.com/practice/topic-modals-in-the-past.html): 4 exercises.
-- [Comparing Adjectives exercises](https://lessonfollowup.com/practice/topic-comparing-adjectives.html): 4 exercises.
-- [Passive to Active exercises](https://lessonfollowup.com/practice/topic-passive-to-active.html): 4 exercises.
+- [Body Parts & Injuries exercises](https://lessonfollowup.com/practice/topic-body-parts-injuries.html): 5 exercises.
+- [Future forms exercises](https://lessonfollowup.com/practice/topic-future-forms.html): 20 exercises.
+- [Modal verbs exercises](https://lessonfollowup.com/practice/topic-modal-verbs.html): 19 exercises.
+- [Past perfect exercises](https://lessonfollowup.com/practice/topic-past-perfect.html): 4 exercises.
+- [Comparatives and superlatives exercises](https://lessonfollowup.com/practice/topic-comparatives-and-superlatives.html): 10 exercises.
+- [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 11 exercises.
 - [City vs Countryside exercises](https://lessonfollowup.com/practice/topic-city-vs-countryside.html): 5 exercises.
+- [Reported speech exercises](https://lessonfollowup.com/practice/topic-reported-speech.html): 5 exercises.
 - [Dispatch Desk exercises](https://lessonfollowup.com/practice/topic-dispatch-desk.html): 5 exercises.
-- [English Games exercises](https://lessonfollowup.com/practice/topic-english-games.html): 4 exercises.
 - [Art Crime Files (True Crime) exercises](https://lessonfollowup.com/practice/topic-art-crime-files-true-crime.html): 8 exercises.
-- [The Overlooked Story of America exercises](https://lessonfollowup.com/practice/topic-the-overlooked-story-of-america.html): 10 exercises.
-- [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 12 exercises.
-- [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 4 exercises.
-- [Conditionals (0, 1, 2, 3) exercises](https://lessonfollowup.com/practice/topic-conditionals-0-1-2-3.html): 5 exercises.
-- [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 4 exercises.
-- [Past simple and past continuous exercises](https://lessonfollowup.com/practice/topic-past-simple-and-past-continuous.html): 5 exercises.
-- [Future: will and going to exercises](https://lessonfollowup.com/practice/topic-future-will-and-going-to.html): 4 exercises.
+- [The Overlooked Story of America exercises](https://lessonfollowup.com/practice/topic-the-overlooked-story-of-america.html): 9 exercises.
+- [Articles exercises](https://lessonfollowup.com/practice/topic-articles.html): 9 exercises.
+- [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 34 exercises.
 - [C1 Speaking: Linking & Interaction exercises](https://lessonfollowup.com/practice/topic-c1-speaking-linking-interaction.html): 4 exercises.
 - [Picture Practice exercises](https://lessonfollowup.com/practice/topic-picture-practice.html): 11 exercises.
 - [Rooms, things and furniture exercises](https://lessonfollowup.com/practice/topic-rooms-things-and-furniture.html): 4 exercises.
-- [Wedding exercises](https://lessonfollowup.com/practice/topic-wedding.html): 5 exercises.
+- [Wedding exercises](https://lessonfollowup.com/practice/topic-wedding.html): 4 exercises.
 - [Telling the time exercises](https://lessonfollowup.com/practice/topic-telling-the-time.html): 4 exercises.
 - [Shopping exercises](https://lessonfollowup.com/practice/topic-shopping.html): 7 exercises.
 - [Word formation exercises](https://lessonfollowup.com/practice/topic-word-formation.html): 6 exercises.
-- [Modal verbs: can, might, should, would exercises](https://lessonfollowup.com/practice/topic-modal-verbs-can-might-should-would.html): 4 exercises.
-- [Conjunctions: and, but, so, because exercises](https://lessonfollowup.com/practice/topic-conjunctions-and-but-so-because.html): 5 exercises.
 - [The UK and British English exercises](https://lessonfollowup.com/practice/topic-the-uk-and-british-english.html): 4 exercises.
 - [Hotel stay exercises](https://lessonfollowup.com/practice/topic-hotel-stay.html): 6 exercises.
-- [A trip to Budapest exercises](https://lessonfollowup.com/practice/topic-a-trip-to-budapest.html): 5 exercises.
-- [A2 level check exercises](https://lessonfollowup.com/practice/topic-a2-level-check.html): 4 exercises.
-- [Yes, but only if… exercises](https://lessonfollowup.com/practice/topic-yes-but-only-if.html): 4 exercises.
+- [Present continuous exercises](https://lessonfollowup.com/practice/topic-present-continuous.html): 7 exercises.
+- [Relative clauses exercises](https://lessonfollowup.com/practice/topic-relative-clauses.html): 5 exercises.
+- [Collocations exercises](https://lessonfollowup.com/practice/topic-collocations.html): 5 exercises.
 - [Speaking prompts exercises](https://lessonfollowup.com/practice/topic-speaking-prompts.html): 7 exercises.
-- [Past simple: regular and irregular exercises](https://lessonfollowup.com/practice/topic-past-simple-regular-and-irregular.html): 4 exercises.
-- [be or do? I’m not / I don’t exercises](https://lessonfollowup.com/practice/topic-be-or-do-i-m-not-i-don-t.html): 4 exercises.
+- [Business English exercises](https://lessonfollowup.com/practice/topic-business-english.html): 19 exercises.
 - [Listening: true stories exercises](https://lessonfollowup.com/practice/topic-listening-true-stories.html): 8 exercises.
 - [Spelling and numbers exercises](https://lessonfollowup.com/practice/topic-spelling-and-numbers.html): 13 exercises.
 - [Rankings: first, second, third exercises](https://lessonfollowup.com/practice/topic-rankings-first-second-third.html): 7 exercises.
 - [Christmas toast: say a few words exercises](https://lessonfollowup.com/practice/topic-christmas-toast-say-a-few-words.html): 9 exercises.
 - [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 8 exercises.
 - [Cooking: verbs and recipes exercises](https://lessonfollowup.com/practice/topic-cooking-verbs-and-recipes.html): 4 exercises.
-- [Made for you: live cams and linking words exercises](https://lessonfollowup.com/practice/topic-made-for-you-live-cams-and-linking-words.html): 4 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 4 exercises.
-- [Linking words: contrast and AI exercises](https://lessonfollowup.com/practice/topic-linking-words-contrast-and-ai.html): 11 exercises.
 - [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 9 exercises.
 - [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 6 exercises.
 - [At the doctor and in hospital exercises](https://lessonfollowup.com/practice/topic-at-the-doctor-and-in-hospital.html): 6 exercises.
-- [Present simple: do, does, -s exercises](https://lessonfollowup.com/practice/topic-present-simple-do-does-s.html): 20 exercises.
 
 ## Digital lessons
 - [Beyond Christmas: Four Mystery Holidays: Winter traditions, belief and one big question.](https://lessonfollowup.com/digital/l/beyond-christmas.html): B1+-B2. Ten festive words, a mystery listening about Hanukkah, Diwali, Eid al-Fitr and Japanese New Year, a short reading for each, and a discussion: should people who are not Christian celebrate Christmas? Czech help is off until you switch it on.
