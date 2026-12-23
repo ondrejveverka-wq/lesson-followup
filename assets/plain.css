@@ -307,7 +307,7 @@ html:not(#z):not(#z) body .newpills:not(.one) a.np-xmas::after{width:84px;right:
   html body .list .ex .ex-d{font-size:13px!important;line-height:1.35!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   html body .list .ex .tags{display:none!important}
   html body .list .ex>.lfl{display:flex!important;flex:none!important;width:100%!important;gap:4px!important;flex-wrap:wrap;margin-top:auto}
-  html body .list .ex .lfl .lfl-b{padding:5px 8px!important;font-size:12px!important}
+  html body .list .ex .lfl .lfl-b{padding:8px 11px!important;font-size:12px!important;min-height:36px;min-width:38px}
   html body .list .ex .lfl .lfl-t{display:none}
   html body .list .ex .lfl .lfl-n:not([hidden]){display:inline}
 }
@@ -353,4 +353,11 @@ html:not(#z):not(#z) body .newpills:not(.one) a.np-xmas::after{width:84px;right:
   html:not(#z):not(#z) body a.np .np-t i{font-size:12px!important;margin-left:4px!important;white-space:nowrap}
   html:not(#z):not(#z) body a.np .np-cup{width:26px!important;height:26px!important}
   html:not(#z):not(#z) body a.np .np-t small,html:not(#z):not(#z) body a.np .np-s{display:none!important}
+}
+
+/* 23 Dec 2026: phones: tile grids (matching, memory) in two columns and lower, so a pair fits one screen */
+@media (max-width:560px){
+  html body .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+  html body .grid .tile:not(.hasimg){min-height:60px!important;font-size:16px!important;padding:8px 10px;overflow-wrap:anywhere;hyphens:auto}
+  html body .grid .tilepic{height:96px}
 }
