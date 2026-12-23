@@ -24,7 +24,7 @@ Open the [free level test](../practice/level.html). It asks grammar and vocabula
 
 It is a quick guide, not an exam. It does not test speaking or listening, so use it together with the self-check below.
 
-## What your English level test result means
+## What your English level test says about you
 
 Level descriptions can sound abstract, so here is one real situation. Last week I was in Vienna and there was a mistake with our booking: somebody else was in our room, because they had been given wrong information. Someone had to call the owner, ask what happened and understand what was going on. This is how each level handles it.
 

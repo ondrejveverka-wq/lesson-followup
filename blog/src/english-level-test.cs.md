@@ -20,7 +20,7 @@ Otevřete [bezplatný test úrovně angličtiny](../practice/level.html). Ptá s
 
 Je to rychlý orientační ukazatel, ne zkouška. Netestuje mluvení ani poslech, proto ho doplňte krátkým sebehodnocením níže.
 
-## Co znamená výsledek testu úrovně angličtiny
+## Co o vás říká test úrovně angličtiny
 
 Popisy úrovní znějí abstraktně, proto jedna skutečná situace. Minulý týden jsem byl ve Vídni a s naší rezervací byla chyba: v našem pokoji byl někdo jiný, protože dostal špatné informace. Někdo musel zavolat majiteli, zeptat se, co se stalo, a pochopit, co se děje. Takhle si s tím poradí jednotlivé úrovně.
 
