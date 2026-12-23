@@ -77,7 +77,7 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
       ${parts}
       <div class="foot"><span>Practise online, free: lessonfollowup.com/${S.url}</span><span>© Ondřej Veverka</span></div>`;
     const pg = await b.newPage({ viewport: { width: 1240, height: 1754 } }); await pg.setContent(html); await pg.waitForTimeout(300);
-    await pg.screenshot({ path: path.join(ROOT, 'assets', 'worksheets', S.file) }); await pg.close(); MAN[S.title] = { file: S.file, level: S.level.replace('–', ' to ') }; console.log(S.file, g.length, 'gaps', ch.length, 'choices', S.level);
+    await pg.screenshot({ path: path.join(ROOT, 'assets', 'worksheets', S.file) }); await pg.pdf({ path: path.join(ROOT, 'assets', 'worksheets', S.file.replace('.png', '.pdf')), width: '1240px', height: '1754px', printBackground: true, pageRanges: '1' }); await pg.close(); MAN[S.title] = { file: S.file, level: S.level.replace('–', ' to ') }; console.log(S.file, g.length, 'gaps', ch.length, 'choices', S.level);
   }
   await b.close();
   fs.writeFileSync(path.join(ROOT, 'assets', 'worksheets', 'manifest.json'), JSON.stringify(MAN, null, 1));
