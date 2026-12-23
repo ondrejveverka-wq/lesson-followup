@@ -308,24 +308,62 @@ ${sections}
   W(`practice/${H.file}`, page); keepH.add(H.file);
 }
 
-/* ---------- 3c. practice/topics.html: the page behind the "Topics" pill ---------- */
+/* ---------- 3c. practice/topics.html: the page behind the "Topics" pill. A calm index, like the contents page of a grammar book (23 Dec 2026) ---------- */
+const TOPICS_CSS = `<style>
+html body[data-sec] main.tp{max-width:900px;margin:0 auto;padding:34px 16px 70px}
+.tp .tpback,.tp .tpback:visited{font-size:14px;font-weight:600;color:#8A6A2C;text-decoration:none}
+html:not(.zz) body[data-sec] main.tp h1{font:700 clamp(36px,6vw,56px)/1.05 Gelasio,Georgia,serif;margin:14px 0 10px}
+.tp .lead{font-size:17px;line-height:1.55;max-width:600px;margin:0;opacity:.85}
+.tp-find{margin:22px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+html:not(.zz) body[data-sec] main.tp .tp-find input{flex:1 1 260px;max-width:380px;font:500 16px DM Sans,Inter,sans-serif;padding:10px 4px;border:0!important;border-bottom:2px solid #C9A45C!important;border-radius:0!important;background:transparent!important;color:inherit!important;outline:none;box-shadow:none}
+html:not(.zz) body[data-sec] main.tp .tp-find input:focus{border-bottom-color:#E2B42F!important}
+.tp-find span{font-size:14px;opacity:.65}
+.tp-sec{margin:44px 0 0}
+.tp-sec h2{font:700 27px/1.15 Gelasio,Georgia,serif;margin:0;padding-bottom:8px;border-bottom:2px solid #0E1A33}
+.tp-sec>p{margin:8px 0 0;opacity:.75;font-size:15px}
+.tp-sub{display:block;margin:22px 0 2px;font:700 13px DM Sans,Inter,sans-serif;color:#8A6A2C;letter-spacing:.01em}
+.tp-sub::before{content:"\\25CF";margin-right:8px;color:#F5C842;font-size:10px;vertical-align:1px}
+.idx{list-style:none;padding:0;margin:6px 0 0;column-count:2;column-gap:44px}
+.idx li{break-inside:avoid;margin:0;padding:9px 0 10px;border-bottom:1px solid #E2D6BC}
+.idx a,.idx a:visited{display:flex;align-items:baseline;gap:8px;color:inherit;text-decoration:none}
+.idx .nm{font:700 18px/1.25 Gelasio,Georgia,serif}
+.idx .ld{flex:1;border-bottom:1.5px dotted #C9A45C;transform:translateY(-4px);min-width:16px}
+.idx .mt{font:500 13px DM Sans,Inter,sans-serif;color:#8A6A2C;white-space:nowrap;font-variant-numeric:tabular-nums}
+.idx .ds{display:block;margin:3px 0 0;font-size:13.5px;line-height:1.45;opacity:.72}
+.idx a:hover .nm{text-decoration:underline;text-decoration-color:#F5C842;text-decoration-thickness:3px;text-underline-offset:3px}
+.idx li:hover{background:linear-gradient(90deg,rgba(245,200,66,.12),transparent)}
+.tp-none{display:none;margin:26px 0;font-size:16px}
+.tp-by{margin-top:44px;padding-top:16px;border-top:1px solid #E2D6BC}.tp-by a{margin-right:14px;font-weight:700}
+html.ecb-night body[data-sec] .idx .nm{color:#F2E6CA!important}html.ecb-night .tp-sec h2{border-bottom-color:#F2E6CA}html.ecb-night .idx li,html.ecb-night .tp-by{border-color:#2C3F68}html.ecb-night .idx .mt,html.ecb-night .tp-sub,html.ecb-night .tp .tpback{color:#E2B42F!important}
+@media (max-width:640px){.idx{column-count:1}.tp-sec h2{font-size:24px}}
+</style>`;
 {
   const used = new Set(TOPIC_SECTIONS.flatMap((g) => g[2]));
   const others = Object.keys(topicGroups).filter((n) => !used.has(n) && topicFile(n)).sort((a, b) => a.localeCompare(b));
-  const card = (n) => { const ks = topicGroups[n], ls = LEVELS.filter((L) => ks.some((k) => EX[k].level === L)); const intro = (TOPIC_INTRO[n] || '').split(/(?<=\.)\s/)[0];
-    return `<li class="tcard"><a href="${topicFile(n)}"><b>${esc(n)}</b><span class="tn">${ks.length} exercises${ls.length ? ' \u00b7 ' + ls[0] + (ls.length > 1 ? '\u2013' + ls[ls.length - 1] : '') : ''}</span>${intro ? `<span class="td">${esc(cut(intro, 110))}</span>` : ''}</a></li>`; };
-  const secs = TOPIC_SECTIONS.map(([t, d, ns]) => [t, d, ns.filter(topicFile)]).filter((g) => g[2].length);
-  if (others.length) secs.push(['Themes and situations', 'Practise English for real situations: travel, work, health, shopping and more.', others]);
+  const row = (n) => { const ks = topicGroups[n], ls = LEVELS.filter((L) => ks.some((k) => EX[k].level === L)); const full = (TOPIC_INTRO[n] || ''), first = full.split(/(?<=\.)\s/)[0], intro = first.length < 60 ? full : first;
+    return `<li data-n="${esc(n.toLowerCase())}"><a href="${topicFile(n)}"><span class="nm">${esc(n)}</span><span class="ld"></span><span class="mt">${ks.length} exercises${ls.length ? ' \u00b7 ' + ls[0] + (ls.length > 1 ? '\u2013' + ls[ls.length - 1] : '') : ''}</span></a>${intro ? `<span class="ds">${esc(cut(intro, 130))}</span>` : ''}</li>`; };
+  const TENSE_SUBS = [['Now', ['Present simple', 'Present continuous']], ['Past and now together', ['Present perfect', 'Present perfect continuous']], ['The past', ['Past simple', 'Past perfect']], ['The future', ['Future forms']]];
+  const sec = (t, d, inner) => `<section class="tp-sec"><h2>${esc(t)}</h2><p>${esc(d)}</p>${inner}</section>`;
+  const list = (ns) => `<ul class="idx">${ns.filter(topicFile).map(row).join('')}</ul>`;
+  const g2 = TOPIC_SECTIONS[1], g3 = TOPIC_SECTIONS[2];
+  const secs = [sec('Tenses', 'Present, past and future: how to form them and when to use them.', TENSE_SUBS.map(([l, ns]) => ns.some(topicFile) ? `<span class="tp-sub">${esc(l)}</span>${list(ns)}` : '').join('')),
+    sec(g2[0], g2[1], list(g2[2])), sec(g3[0], g3[1], list(g3[2]))];
+  if (others.length) secs.push(sec('Themes and situations', 'Practise English for real situations: travel, work, health, shopping and more.', list(others)));
+  const total = Object.keys(topicGroups).filter(topicFile).length;
   const url = SITE + '/practice/topics.html', title = 'English grammar and topics: tenses, conditionals, passive and more \u00b7 Lesson Follow Up';
-  const desc = `Pick a topic and practise: present perfect, past simple, conditionals, passive voice and ${Object.keys(topicGroups).length - 5} more topics, with free interactive exercises from A1 to C1.`;
+  const desc = `Pick a topic and practise: present perfect, past simple, conditionals, passive voice and ${total - 4} more topics, with free interactive exercises from A1 to C1.`;
+  const allT = [...TENSE_SUBS.flatMap((x) => x[1]), ...g2[2], ...g3[2], ...others].filter(topicFile);
   const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', name: 'English grammar and topics', description: desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
-    mainEntity: { '@type': 'ItemList', itemListElement: secs.flatMap((g) => g[2]).map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/${topicFile(n)}`, name: n + ' exercises' })) } }, crumbs([['Practice', SITE + '/practice/index.html'], ['Topics', url]])] };
+    mainEntity: { '@type': 'ItemList', itemListElement: allT.map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/${topicFile(n)}`, name: n + ' exercises' })) } }, crumbs([['Practice', SITE + '/practice/index.html'], ['Topics', url]])] };
+  const script = `<script>(function(){var q=document.getElementById('tpq'),n=document.getElementById('tpn');if(!q)return;q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),c=0;document.querySelectorAll('.idx li').forEach(function(e){var m=!v||e.getAttribute('data-n').indexOf(v)>=0;e.style.display=m?'':'none';if(m)c++});document.querySelectorAll('.tp-sec').forEach(function(s){var any=[].some.call(s.querySelectorAll('.idx li'),function(e){return e.style.display!=='none'});s.style.display=any?'':'none'});n.style.display=c?'none':'block'})})()</script>`;
   const page = allPage
-    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n<style>.tgrid{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.tgrid .tcard{margin:0}.tgrid a{display:flex;flex-direction:column;gap:3px;height:100%;padding:14px 16px;border-radius:14px;border:1.5px solid rgba(201,164,92,.55);text-decoration:none;color:inherit;background:rgba(255,255,255,.5)}html.ecb-night .tgrid a{background:rgba(255,255,255,.05)}.tgrid a:hover{border-color:#F5C842;transform:translateY(-1px)}.tgrid b{font:700 17px Gelasio,Georgia,serif}.tgrid .tn{font-size:12.5px;opacity:.7}.tgrid .td{font-size:13.5px;opacity:.85;line-height:1.4}.allex .lead{font-size:17px;max-width:640px}</style>' }))
-    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="all.html">All exercises</a></p><h1>Topics: tenses, grammar and words</h1>
-<p class="lead">Pick a topic and practise it with short interactive exercises. Each topic page starts with the rule in a few sentences, then lists the exercises by level, A1 to C1. Free, no login.</p>
-${secs.map(([t, d, ns]) => `<h2>${esc(t)}</h2><p>${esc(d)}</p><ul class="tgrid">${ns.map(card).join('')}</ul>`).join('\n')}
-<p>By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')}</p></main>`);
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n' + TOPICS_CSS }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><h1>Topics</h1>
+<p class="lead">Tenses, grammar and words. Each topic page starts with the rule in a few sentences, then lists short exercises by level, A1 to C1. Free, no login.</p>
+<div class="tp-find"><input id="tpq" type="search" placeholder="Find a topic, e.g. present perfect" aria-label="Find a topic" autocomplete="off"><span>${total} topics</span></div>
+<p class="tp-none" id="tpn">No topic with that name. Try \u201Cpast\u201D or \u201Cphrasal\u201D, or <a href="all.html">see all exercises</a>.</p>
+${secs.join('\n')}
+<p class="tp-by">By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join('')}<a href="all.html">All exercises</a></p>${script}</main>`);
   W('practice/topics.html', page);
 }
 
