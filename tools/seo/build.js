@@ -380,6 +380,36 @@ Object.assign(TOPIC_FAQ, {
     ['What about after if and when?', 'After if, when, as soon as, before use the present simple, not will: If it rains, we will stay home.'],
   ], mistakes: ['If it will rain, we stay home. \u2192 If it rains, we will stay home.', 'I will to go. \u2192 I will go.', 'I go to the cinema tomorrow. \u2192 I\u2019m going to the cinema tomorrow.'], links: [['Present continuous', 'present continuous'], ['Present simple', 'present simple']] },
 });
+
+const stp = (h, body) => `<h3 class="lfcz">${h}</h3>${body.map((x) => czs(x)).join('')}`;
+const TOPIC_STEPS = {
+  'Present simple': [
+    ['Jak se tvo\u0159\u00ed oznamovac\u00ed v\u011bta', ['Pro v\u011bt\u0161inu sloves existuje jen jeden tvar: ten, kter\u00fd najde\u0161 ve slovn\u00edku (bez to). I work, you work, we work, they work.', 'Jen u he, she, it se p\u0159id\u00e1v\u00e1 -s: she works. Po s, sh, ch, x, o se p\u0159id\u00e1 -es (watches, goes). Souhl\u00e1ska + y se m\u011bn\u00ed na -ies (study \u2192 studies). Nepravideln\u00e9 je have \u2192 has.']],
+    ['Ot\u00e1zka: pot\u0159ebujeme pomocn\u00e9 sloveso do / does', ['U slovesa be ot\u00e1zku tvo\u0159\u00edme p\u0159ehozen\u00edm (Are you a student?). U ostatn\u00edch sloves to nejde. P\u0159id\u00e1me do (I, you, we, they) nebo does (he, she, it) a v\u00fdznamov\u00e9 sloveso z\u016fstane v z\u00e1kladn\u00edm tvaru: Do you live in Brno? Does she live in Brno?', 'Pozor: -s je u does, tak\u017ee u v\u00fdznamov\u00e9ho slovesa u\u017e nen\u00ed. \u0160patn\u011b: Does she lives?']],
+    ['Z\u00e1por: don\u2019t / doesn\u2019t', ['Stejn\u00fd princip. I don\u2019t like coffee. She doesn\u2019t like coffee. Za doesn\u2019t je opet z\u00e1kladn\u00ed tvar slovesa.']],
+    ['Kr\u00e1tk\u00e1 odpov\u011b\u010f', ['Opakujeme jen pomocn\u00e9 sloveso: Do you work here? Yes, I do. / No, I don\u2019t. Does he work here? Yes, he does. / No, he doesn\u2019t.']],
+    ['Kdy ho pou\u017eijeme', ['Opakovan\u00e9 \u010dinnosti a zvyky (I get up at six). Trval\u00e9 situace (She lives in Prague). V\u0161eobecn\u00e9 pravdy (Water boils at 100 degrees). Pl\u00e1ny podle jízdn\u00edho \u0159\u00e1du (The train leaves at 8:15).', 'Nap\u0159\u00edklad s always, usually, often, sometimes, never, every day.']],
+    ['Pozor na staveb\u00e1 slovesa', ['Slovesa jako know, like, love, want, need, understand se skoro nepou\u017e\u00edvaj\u00ed v pr\u016fb\u011bhov\u00e9m \u010dase. \u0158ekneme I know, ne I am knowing.']],
+  ],
+  'Present continuous': [
+    ['Kdy ho pou\u017eijeme', ['Pr\u00e1v\u011b te\u010f, v moment\u011b mluven\u00ed: I\u2019m cooking. Kolem te\u010fka, \u010dinnost trv\u00e1, i kdy\u017e ji zrovna ned\u011bl\u00e1\u0161: I\u2019m reading a good book this week. Zm\u011bny, kter\u00e9 prob\u00edhaj\u00ed: It\u2019s getting colder. A domluven\u00e9 pl\u00e1ny na budoucnost: We\u2019re meeting at six.']],
+    ['Jak se to li\u0161\u00ed od present simple', ['Present simple \u0159\u00edk\u00e1, co d\u011bl\u00e1\u0161 obvykle (I drink tea). Present continuous \u0159\u00edk\u00e1, co d\u011bl\u00e1\u0161 te\u010f nebo tento t\u00fdden (I\u2019m drinking coffee today). Ot\u00e1zka: Are you working? Z\u00e1por: She isn\u2019t working.']],
+  ],
+  'Present perfect': [
+    ['Kdy ho pou\u017eijeme', ['Zku\u0161enost bez ur\u010den\u00e9ho \u010dasu: I have been to Italy. V\u00fdsledek, kter\u00fd je vid\u011bt te\u010f: I\u2019ve lost my keys. \u010cinnost, kter\u00e1 trv\u00e1 a\u017e do te\u010f, s for a since: I\u2019ve lived here for ten years.']],
+    ['Nepou\u017e\u00edvej ho s dokon\u010den\u00fdm \u010dasem', ['Kdy\u017e \u0159ekne\u0161 yesterday, last week nebo in 2019, pou\u017eij past simple: I saw him yesterday. Ne: I have seen him yesterday.']],
+  ],
+  'Past simple': [
+    ['Jak se tvo\u0159\u00ed', ['Pravideln\u00e1 slovesa maj\u00ed -ed (worked), nepravideln\u00e1 maj\u00ed vlastn\u00ed tvar (went, saw, had). Tvar je stejn\u00fd pro v\u0161echny osoby.', 'Ot\u00e1zka a z\u00e1por: did / didn\u2019t + z\u00e1kladn\u00ed tvar. Did you go? I didn\u2019t go. Po did u\u017e nikdy ned\u00e1v\u00e1me -ed ani druh\u00fd tvar.']],
+    ['Kdy ho pou\u017eijeme', ['D\u011bj, kter\u00fd je u\u017e ukon\u010den\u00fd a \u0159ekneme nebo m\u00e1me na mysli kdy: yesterday, last year, two days ago, in 2019.']],
+  ],
+  'Past perfect': [
+    ['Kdy ho pou\u017eijeme', ['Kdy\u017e vypr\u00e1v\u00edme o minulosti a chceme \u0159\u00edct, co se stalo je\u0161t\u011b d\u0159\u00edv. Nejd\u0159\u00edv odjel vlak, pak jsme p\u0159i\u0161li: When we arrived, the train had left.', 'Je-li po\u0159ad\u00ed jasn\u00e9 z p\u0159\u00edb\u011bhu, sta\u010d\u00ed \u010dasto past simple.']],
+  ],
+  'Future forms': [
+    ['Kterou formu vybrat', ['Will: rozhodnu se pr\u00e1v\u011b te\u010f, nab\u00eddka, slib, p\u0159edpov\u011b\u010f (I\u2019ll help you). Going to: u\u017e to m\u00e1m v pl\u00e1nu nebo vid\u00edm, \u017ee se to stane (It\u2019s going to rain). Present continuous: domluven\u00fd term\u00edn (I\u2019m seeing the dentist at five). Present simple: j\u00edzdn\u00ed \u0159\u00e1d (The film starts at eight).', 'Po if, when, as soon as pou\u017eij present simple, ne will: If it rains, we will stay home.']],
+  ],
+};
 const WS_MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/worksheets/manifest.json'), 'utf8')); } catch (e) { return {}; } })();
 const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
 const wsFile = (n) => (WS_MAN[n] ? `assets/worksheets/${WS_MAN[n].file}` : `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`);
@@ -412,6 +442,7 @@ for (const H of HUBS) {
     + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, ${wsLvl(topicName)}, made from the exercises on this page (no answers). <a class="wspdf" href="../${wsFile(topicName).replace('.png', '.pdf')}" download><b>Download the free PDF worksheet</b></a> (A4, print it), or <a href="../${wsFile(topicName)}" download>get the picture</a>. Or practise the same sentences online below.${czs('Pracovní list v PDF ke stažení zdarma. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
   const pickTry = (() => { const out = [], seen = new Set(); const pref = ['A1', 'A2', 'B1', 'B2']; for (const L of pref) { const ks = H.keys.filter((k) => EX[k].level === L && ['gap', 'quiz', 'circle', 'write'].includes(EX[k].type) && !seen.has(EX[k].type + L)); if (ks.length) { const k = ks[0]; seen.add(EX[k].type + L); out.push(k); } } return out.slice(0, 4); })();
   const tryHtml = tens && pickTry.length >= 3 ? `<div class="tmore ttry"><h2>Try it now</h2>${czs('Vyzkoušej si to')}<p>${pickTry.map((k) => `<a href="e/${k}.html">${esc(plain(EX[k].title))}</a> (${EX[k].level})`).join(' \u00b7 ')}</p></div>` : '';
+  const stepsHtml = tens && TOPIC_STEPS[topicName] ? `<div class="tmore tsteps">${TOPIC_STEPS[topicName].map((x) => stp(x[0], x[1])).join('')}</div>` : '';
   const FQ = tens && TOPIC_FAQ[topicName];
   const faqHtml = FQ ? `<div class="tmore tfaq"><h2>Common questions</h2>${czs('Časté otázky')}${FQ.q.map((x) => `<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>`).join('')}${FQ.mistakes && !M ? `<h3>Common mistakes</h3><ul>${FQ.mistakes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p><b>Compare:</b> ${FQ.links.map((l) => topicFile(l[0]) ? `<a href="${topicFile(l[0])}">${esc(l[0])}</a>` : '').filter(Boolean).join(' \u00b7 ')}</p></div>` : '';
   const hubTitle = tens && TOPIC_CHART[topicName] ? `${topicName} \u2013 cvi\u010den\u00ed (${czN.toLowerCase()}) \u00b7 rules, chart, worksheet \u00b7 Lesson Follow Up` : tens ? `${topicName} (${czN}): rules and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
@@ -420,7 +451,7 @@ for (const H of HUBS) {
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: hubTitle, desc: hubDesc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${esc(hubH1)}</h1>
-${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}${chartHtml}${tryHtml}${faqHtml}
+${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}${chartHtml}${stepsHtml}${tryHtml}${faqHtml}
 <p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. Teachers can send any exercise to students as a link or a QR code.</p>
 ${czs(`${H.keys.length} interaktivních cvičení, zdarma, bez přihlášení, funguje na telefonu. Vytvořil Ondřej Veverka, učitel angličtiny, ze svých vlastních lekcí.`)}
 ${sections}
