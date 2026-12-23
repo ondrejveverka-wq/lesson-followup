@@ -29,6 +29,7 @@ function promptBox(lines) {
     prompts.map((q) => '<div class="pp"><h3>' + esc(q.t) + '</h3><pre data-t="' + esc(q.x) + '"></pre><button type="button" class="pcopy">Copy prompt</button></div>').join('') + '</div>';
 }
 const PBJS = `<script>(function(){document.querySelectorAll('.pb').forEach(function(b){var ins=b.querySelectorAll('input'),pres=b.querySelectorAll('pre');function paint(){pres.forEach(function(p){var t=p.getAttribute('data-t');ins.forEach(function(i){t=t.split('{'+i.getAttribute('data-k')+'}').join(i.value.trim()||'[...]')});p.textContent=t})}ins.forEach(function(i){i.addEventListener('input',paint)});b.querySelectorAll('.pcopy').forEach(function(c){c.onclick=function(){var t=c.parentNode.querySelector('pre').textContent,done=function(){var o=c.textContent;c.textContent='Copied';setTimeout(function(){c.textContent=o},1500)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){})}else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){}a.remove()}}});paint()})})()</script>`;
+function pngSize(rel) { try { const b = fs.readFileSync(path.join(ROOT, 'blog', rel)); return [b.readUInt32BE(16), b.readUInt32BE(20)]; } catch (e) { return [1200, 630]; } }
 function md(src) {
   const out = []; let list = [], para = [], box = null, pb = null;
   const push = (h) => (box ? box : out).push(h);
@@ -42,7 +43,7 @@ function md(src) {
     if (l === ':::' && box) { flush(); out.push('<aside class="czech"><b>Czech trap</b>' + box.join('') + '</aside>'); box = null; continue; }
     if (!l.trim()) { flush(); continue; }
     let m;
-    if ((m = l.match(/^!\[([^\]]*)\]\(([^)]+)\)$/))) { flush(); push('<figure><img src="' + esc(m[2]) + '" alt="' + esc(m[1]) + '" width="1200" height="630" loading="lazy"><figcaption>' + esc(m[1]) + '</figcaption></figure>'); }
+    if ((m = l.match(/^!\[([^\]]*)\]\(([^)]+)\)$/))) { flush(); const dim = pngSize(m[2]); push('<figure><img src="' + esc(m[2]) + '" alt="' + esc(m[1]) + '" width="' + dim[0] + '" height="' + dim[1] + '" loading="lazy"><figcaption>' + esc(m[1]) + '</figcaption></figure>'); }
     else if ((m = l.match(/^## (.+)/))) { flush(); push('<h2 id="' + m[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '">' + inline(m[1]) + '</h2>'); }
     else if ((m = l.match(/^- (.+)/))) { if (para.length) flush(); list.push(m[1]); }
     else if ((m = l.match(/^> (.+)/))) { flush(); push('<blockquote>' + inline(m[1]) + '</blockquote>'); }

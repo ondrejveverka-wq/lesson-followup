@@ -55,11 +55,19 @@ So the rule is not "mistakes never matter". It is: **don't wait for perfect, and
 
 Here is one more idea, and I know many people hate it. I still think it is one of the best ways to practise. Turn on the **voice mode** of an AI app (Claude, ChatGPT or Gemini) and just talk. They speak your native language almost certainly, and they speak English fluently. Talk about random things that happened to you, or about an idea you want to say, or ask it to speak more slowly. It never gets tired, and it never cares about your mistakes.
 
-How to switch voice mode on, from the official help pages:
+How to switch voice mode on, from the official help pages. On my tablet it is the round button at the right end of the message bar, marked with a yellow ring in the pictures:
 
-- **Claude:** open the Claude app, tap the voice mode icon (a sound wave next to the microphone) in the text box, choose a voice and start speaking. On the web, click the sound wave symbol in the lower right corner of the chat. ([Claude Help Center](https://support.claude.com/en/articles/11101966-use-voice-mode))
-- **ChatGPT:** in the ChatGPT app, tap **Voice** and start talking. ([OpenAI Help Center](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt))
-- **Gemini:** open the Gemini app on your phone and tap **Live** at the bottom (or swipe left). Gemini Live is not in the web app. ([Gemini Help](https://support.google.com/gemini/answer/15274899?hl=en&co=GENIE.Platform%3DAndroid))
+**Claude:** open the Claude app, tap the voice mode icon (a sound wave next to the microphone) in the text box, choose a voice and start speaking. On the web, click the sound wave symbol in the lower right corner of the chat. ([Claude Help Center](https://support.claude.com/en/articles/11101966-use-voice-mode))
+
+![Claude app message bar with the round voice mode button marked with a yellow ring, to the right of the microphone](img/claude-app-voice-mode-button-in-message-bar.png)
+
+**ChatGPT:** in the ChatGPT app, tap the voice button and start talking. ([OpenAI Help Center](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt))
+
+![ChatGPT app message bar with the round blue voice button marked with a yellow ring, to the right of the microphone](img/chatgpt-app-voice-button-in-message-bar.png)
+
+**Gemini:** open the Gemini app and tap the voice (Live) button at the right end of the message bar. Gemini Live is not in the web app. ([Gemini Help](https://support.google.com/gemini/answer/15274899?hl=en&co=GENIE.Platform%3DAndroid))
+
+![Gemini app message bar with the round Live voice button marked with a yellow ring, to the right of the microphone](img/gemini-app-live-voice-button-in-message-bar.png)
 
 Apps change their buttons from time to time, so if you can't find it, check the help page. Voice conversations can count towards your plan's usage limits.
 
