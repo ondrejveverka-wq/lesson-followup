@@ -81,7 +81,7 @@
       'html body .topswitch a[data-logo]::before{display:none!important}' +
       'html body .topswitch a[data-logo] b{font:700 clamp(22px,4.2vw,32px)/1.1 "Gelasio",Georgia,serif!important;color:#F2E6CA!important;letter-spacing:0!important}html body .topswitch a[data-logo] b em{color:#F5C842!important;font-style:italic}' +
       'html body .topswitch a[data-logo]:hover{background:rgba(245,200,66,.1)!important}html body .topswitch a[data-logo]:hover b{text-decoration:none!important}' +
-      '@media (max-width:700px){html body .topswitch a[data-logo]{padding:4px 8px!important;gap:9px!important}html body .topswitch a[data-logo] svg{width:34px;height:34px}html body .topswitch a[data-logo] b{font-size:15px!important;max-width:115px;white-space:normal!important}html body .topswitch a[data-logo]{flex:0 0 auto!important}html body .topswitch a[data-logo] b{flex:none}}';
+      '@media (max-width:700px){html body .topswitch{padding-left:56px!important;padding-right:56px!important;justify-content:center!important}html body .topswitch a[data-logo] b{max-width:none!important}html body .topswitch a[data-logo]{margin-left:auto!important;margin-right:auto!important}html body .topswitch a[data-logo]{padding:4px 8px!important;gap:9px!important}html body .topswitch a[data-logo] svg{width:34px;height:34px}html body .topswitch a[data-logo] b{font-size:15px!important;max-width:115px;white-space:normal!important}html body .topswitch a[data-logo]{flex:0 0 auto!important}html body .topswitch a[data-logo] b{flex:none}}';
     document.head.append(st);
   }
 
