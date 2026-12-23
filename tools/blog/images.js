@@ -64,6 +64,13 @@ const cards = {
 <svg width="1100" height="40" style="position:absolute;left:56px;top:380px"><path d="M10 20 L1070 20" stroke="#0E1A33" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/><path d="M1050 6 L1078 20 L1050 34" fill="none" stroke="#0E1A33" stroke-width="5" stroke-linecap="round"/></svg>
 <div class="sub" style="position:absolute;left:56px;top:440px">It feels like doing nothing for a long time. Then it feels like a miracle.</div>
 <div class="brand">Lesson Follow Up<i>free listening exercises: lessonfollowup.com/practice</i></div>`,
+  'english-speaking-practice-imperfect-english-solves-problem': `
+<h1>English speaking practice: say it anyway</h1><div class="sub">Nobody is marking your grammar. People want to know what you need.</div>
+<style>.sp{position:absolute;top:150px;width:520px;height:300px;border-radius:20px;padding:22px 28px}.sp h3{font:700 30px Gelasio,serif;margin-bottom:10px}.sp p{font-size:26px;margin:7px 0}.tick{font:700 56px Gelasio,serif;position:absolute;right:26px;top:14px}</style>
+<div class="sp" style="left:56px;border:4px dashed #5B5446"><h3>Perfect English, silence</h3><p>“I will wait until my grammar is better.”</p><p>The problem stays a problem.</p><div class="tick" style="color:#5B5446">✗</div></div>
+<div class="sp navy" style="left:620px"><h3 style="color:#F5C842">Imperfect English, said</h3><p>“This is heavy. I need help, please.”</p><p>They understand. The problem is solved.</p><div class="tick" style="color:#F5C842">✓</div></div>
+<div class="sub" style="position:absolute;left:56px;top:480px">Freeze? Breathe in, then say what you want.</div>
+<div class="brand">Lesson Follow Up<i>free speaking exercises: lessonfollowup.com/practice</i></div>`,
   'do-vs-make-collocations-cheat-sheet': `
 <h1>Do or make?</h1><div class="sub">Make creates something. Do is a task or an activity.</div>
 <style>.col{display:flex;gap:22px}.box{flex:1;border-radius:18px;padding:20px 26px;height:360px}.box h2{font:700 38px Gelasio,serif;margin-bottom:8px}.box li{list-style:none;font-size:27px;margin:6px 0}</style>
