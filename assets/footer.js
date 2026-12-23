@@ -55,7 +55,7 @@
     '@media (max-width:700px){html body a.lf-acct{top:9px;left:10px;height:36px;padding:0 11px;font-size:13px;gap:6px;max-width:calc(100vw - 164px)}html body .topswitch{justify-content:flex-end!important;padding-right:56px!important}}' +
     '@media (max-width:520px){html body a.lf-acct{width:36px;padding:0!important;justify-content:center;gap:0!important}html body a.lf-acct span{display:none}html body .topswitch{padding-right:56px!important}}' +
     'body.present a.lf-acct,body.lfpresent a.lf-acct{display:none!important}@media print{a.lf-acct{display:none!important}}' +
-    '@media (max-width:700px){html body .ecb-mode{top:9px!important;bottom:auto!important;left:auto!important;right:10px!important;width:36px!important;height:36px!important;font-size:17px!important;box-shadow:none!important}}';
+    '@media (max-width:700px){html body .ecb-mode{top:9px!important;bottom:auto!important;left:auto!important;right:10px!important;width:36px!important;height:36px!important;font-size:17px!important;box-shadow:none!important}html body.is-play{position:relative}html body.is-play a.lf-acct,html body.is-play .ecb-mode{position:absolute!important}}';
   /* private visit counts, cookie-free (assets/stats.js, 9 Dec 2026) */
   if (!window.lfStat) { var gs = document.createElement('script'); gs.src = R + 'assets/stats.js?v=2'; gs.async = true; document.head.append(gs); }
   /* "Teacher login" chip, or the teacher's first name once signed in (the sign-in is kept in this browser by assets/teacher.js).
@@ -137,10 +137,10 @@
     var st = document.createElement('style');
     st.textContent = '.lfok{position:fixed;left:0;right:0;bottom:0;z-index:80;display:flex;gap:12px;align-items:center;justify-content:center;background:#0E1A33;color:#F2E6CA;border-top:1px solid #2C3F69;padding:7px 12px;font:13px/1.35 "DM Sans",Inter,system-ui,sans-serif;animation:lfokin .4s ease both;transition:opacity .5s}' +
       '.lfok.out{opacity:0}.lfok p{margin:0}.lfok a,.lfok a:visited{color:#F5C842!important;text-decoration:underline}.lfok button{flex:none;border:0;border-radius:8px;background:transparent;color:#F2E6CA;font:700 13px "DM Sans",Inter,sans-serif;padding:4px 10px;cursor:pointer;border:1px solid #2C3F69}' +
-      '@keyframes lfokin{from{opacity:0}}@media print{.lfok{display:none}}';
+      '@media (max-width:560px){.lfok-x{display:none}.lfok{padding:4px 12px;font-size:12.5px}.lfok button{padding:6px 12px}}@keyframes lfokin{from{opacity:0}}@media print{.lfok{display:none}}';
     document.head.append(st);
     var b = document.createElement('div'); b.className = 'lfok'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'About cookies'); b.setAttribute('translate', 'no');
-    b.innerHTML = '<p>No cookies, no ads, no personal data. Visits are counted anonymously. <a href="' + R + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
+    b.innerHTML = '<p>No cookies, no ads, no personal data.<span class="lfok-x"> Visits are counted anonymously.</span> <a href="' + R + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
     /* one slim line; it also fades away by itself after 8 seconds and is then remembered as seen (22 Dec 2026) */
     function done() { try { localStorage.setItem('lf-ok2', '1'); } catch (e) {} b.classList.add('out'); setTimeout(function () { b.remove(); }, 500); }
     b.querySelector('button').onclick = done; setTimeout(done, 8000);
