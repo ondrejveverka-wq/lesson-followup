@@ -428,9 +428,36 @@ body.dig .road{top:calc(var(--tsh,62px) + 24px)}
 .oddw.bad{background:var(--badbg);color:var(--bad);border-bottom-color:var(--bad)}
 
 /* lessons with okButtons: the answer buttons (Check, Show answers, Try again) stay green, everything else keeps the lesson colour */
-html body.dig.okbtns .brow .lbtn,html.ecb-night body.dig.okbtns .brow .lbtn{background:var(--ok)!important;border-color:var(--ok)!important;color:#fff!important;box-shadow:0 3px 0 rgba(0,0,0,.25)}
-html.ecb-night body.dig.okbtns .brow .lbtn{color:#0B1A12!important}
+html body.dig.okbtns .brow .lbtn:not(.opt):not(.chip):not(.oddw),html.ecb-night body.dig.okbtns .brow .lbtn:not(.opt):not(.chip):not(.oddw){background:var(--ok)!important;border-color:var(--ok)!important;color:#fff!important;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+html.ecb-night body.dig.okbtns .brow .lbtn:not(.opt):not(.chip):not(.oddw){color:#0B1A12!important}
 
 /* 23 Dec 2026: phones: vocabulary table scrolls instead of poking out of the card */
 @media (max-width:560px){.vocab{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.vocab th,.vocab td{padding:6px 7px;font-size:13px}.vocab td:last-child{white-space:nowrap}}
 @media (max-width:560px){.flag{padding:10px 6px;margin-bottom:-10px;font-size:12.5px}.lvl{font-size:12px}}
+
+/* 23 Dec 2026 (late): digital lessons on phones. Header stacked, vocab as cards, tables not letter-by-letter, floating QR off the text, lesson list 2 per row. */
+@media (max-width:600px){
+  .lhead.lhero{padding:16px 16px 14px;border-radius:16px}
+  .lt{flex-direction:column;align-items:flex-start;gap:10px}
+  .lt img{width:72px}
+  .lhead.lhero h1,.lhead h1{font-size:26px;line-height:1.15}
+  .lhead .sub{font-size:16px;line-height:1.35}
+  .lhead .meta{gap:6px}.lhead .meta span{font-size:12px;padding:4px 10px}
+  #lesson table:not(.dgrid){table-layout:auto;font-size:14px}
+  #lesson th,#lesson td{overflow-wrap:break-word;word-break:normal;hyphens:manual}
+  #lesson table.vocab{display:block;width:100%;table-layout:auto}
+  #lesson table.vocab thead{display:none}
+  #lesson table.vocab tbody{display:grid;gap:8px}
+  #lesson table.vocab tr{display:grid;gap:3px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card,#fff)}
+  #lesson table.vocab td{display:block;border:0;padding:0;font-size:15px;line-height:1.35}
+  #lesson table.vocab td:first-child{font-size:18px}
+  #lesson table.vocab td.cz{opacity:.8}
+  .lfqr-btn{display:none!important}
+  #dlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #dlist .dcard{grid-template-columns:1fr;gap:6px;padding:10px;border-radius:14px}
+  #dlist .dcard img{max-width:none;width:100%;border-radius:8px}
+  #dlist .dcard h2{font-size:17px;line-height:1.2;margin:4px 0}
+  #dlist .dcard p{font-size:13px;line-height:1.35;margin:0 0 6px}
+  #dlist .dcard .meta span{font-size:11px;padding:2px 7px}
+  #dlist .dcard div>p:nth-of-type(3),#dlist .dcard .lbtn{display:none}
+}
