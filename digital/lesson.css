@@ -433,3 +433,4 @@ html.ecb-night body.dig.okbtns .brow .lbtn{color:#0B1A12!important}
 
 /* 23 Dec 2026: phones: vocabulary table scrolls instead of poking out of the card */
 @media (max-width:560px){.vocab{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.vocab th,.vocab td{padding:6px 7px;font-size:13px}.vocab td:last-child{white-space:nowrap}}
+@media (max-width:560px){.flag{padding:10px 6px;margin-bottom:-10px;font-size:12.5px}.lvl{font-size:12px}}
