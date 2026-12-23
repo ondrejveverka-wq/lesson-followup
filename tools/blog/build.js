@@ -102,6 +102,10 @@ function view(p, lang, mins, rel) {
   const faqHtml = p.faq.length ? `<h2>${t.faqH}</h2>${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${inline(a)}</p></details>`).join('')}` : '';
   const tryHtml = p.tryit.length ? `<section class="try"><h2>${t.tryH}</h2><p>${t.tryP}</p><ul>${p.tryit.map(([x, u, d]) => `<li><a class="btn" href="${esc(u)}">${esc(x)}</a><span>${esc(d || '')}</span></li>`).join('')}</ul></section>` : '';
   const heads = [...html.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)];
+  const tnames = String(p.topics || (posts.find((x) => x.slug === p.slug) || {}).topics || '').split(',').map((x) => x.trim()).filter(Boolean);
+  const slugT = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  const tlinks = tnames.filter((n) => fs.existsSync(path.join(ROOT, 'practice', `topic-${slugT(n)}.html`)));
+  const topicsHtml = tlinks.length ? `<section class="try"><h2>${lang === 'cs' ? 'Související témata' : 'Related topics'}</h2><ul>${tlinks.map((n) => `<li><a class="btn" href="../practice/topic-${slugT(n)}.html">${esc(n)}</a><span>${lang === 'cs' ? 'pravidlo, tabulka a všechna cvičení' : 'the rule and all the exercises'}</span></li>`).join('')}</ul></section>` : '';
   const toc = heads.length >= 4 ? `<nav class="toc" aria-label="${lang === 'cs' ? 'Obsah' : 'Contents'}"><b>${lang === 'cs' ? 'V tomto článku' : 'In this article'}</b><ol>${heads.map((x) => `<li><a href="#${x[1]}">${x[2]}</a></li>`).join('')}</ol></nav>` : '';
   const fig = p.image ? `<figure class="pic"><img src="${esc(p.image)}" alt="${esc(p.imagealt || p.title)}" width="1200" height="630" fetchpriority="high"><figcaption>${esc(p.imagealt || '')}</figcaption></figure>` : '';
   return `<h1>${esc(p.title)}</h1>
@@ -111,6 +115,7 @@ ${fig}
 ${toc}
 ${html}
 ${tryHtml}
+${topicsHtml}
 ${faqHtml}
 <section class="about">${t.about}</section>`;
 }

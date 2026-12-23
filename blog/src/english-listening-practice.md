@@ -1,5 +1,6 @@
 ---
 title: English Listening Practice: 5 Ways to Understand More
+topics: Listening: everyday situations, Listening: true stories
 keyword: english listening practice
 desc: English listening practice that works: why films and series help even when you understand little, how to pick what to watch, and free listening exercises with transcripts.
 level: all levels
