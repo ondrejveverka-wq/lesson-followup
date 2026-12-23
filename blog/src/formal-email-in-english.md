@@ -1,6 +1,9 @@
 ---
 title: How to write a formal email in English
 desc: A simple structure, ready phrases and mistakes to avoid for formal and business emails in English, with a template and a free exercise.
+keyword: formal email in english
+image: img/formal-email-in-english-template-example.png
+imagealt: Formal email in English: an example with subject, greeting, reason, request and closing
 level: B1-B2 writing
 date: 2026-12-23
 lead: A good formal email has five parts: **subject, greeting, reason, details, closing**. Keep sentences short, be polite, and say what you want in the first two lines.

@@ -1,6 +1,9 @@
 ---
 title: 12 mistakes Czech speakers make in English, and why
 desc: The 12 most common English mistakes made by Czech speakers, with the Czech reason behind each one, the correct sentence and a free exercise.
+keyword: czech speakers english mistakes
+image: img/czech-speakers-common-english-mistakes-chart.png
+imagealt: Common English mistakes Czech speakers make, with the correct sentence next to each
 level: A2-B2 mistakes
 date: 2026-12-23
 lead: Most mistakes are not random. They come from translating Czech word for word. Once you see the Czech pattern behind a mistake, it is much easier to stop making it.

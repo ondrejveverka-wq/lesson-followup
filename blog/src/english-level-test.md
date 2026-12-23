@@ -1,18 +1,21 @@
 ---
-title: English level test: find your level (A1 to C1) in 5 minutes
-desc: Take a free English level test and learn what A1, A2, B1, B2 and C1 mean in real life. No sign-up. Includes a self-check and what to practise next.
+title: English Level Test: Find Your Level (A1 to C1) in 5 Minutes
+keyword: english level test
+desc: Take a free English level test in 5 minutes and learn what A1, A2, B1, B2 and C1 mean in real life, with official CEFR wording and a hotel example.
 level: Level test
 date: 2026-12-23
-lead: Your English level is one of five main steps: **A1, A2, B1, B2, C1**. The free test below adjusts its questions to you and tells you your level in about 5 minutes. No sign-up, no email.
+image: img/english-levels-a1-to-c2-staircase-chart.png
+imagealt: English level test: the CEFR levels A1, A2, B1, B2, C1 and C2 shown as a staircase
+lead: A good **English level test** tells you where you stand in about 5 minutes. Your level is one of five main steps, **A1, A2, B1, B2 and C1**, and the free test below adjusts its questions to you. No sign-up, no email.
 tryit: Take the free English level test | ../practice/level.html | grammar and vocabulary, adapts to your answers
 tryit: See all exercises for your level | ../practice/all.html | A1 to C1, free
-faq: What is my English level? || Take a level test, then match the result to the CEFR scale: A1 beginner, A2 elementary, B1 intermediate, B2 upper-intermediate, C1 advanced, C2 near-native. The free test on this page gives you A1 to C1 in about 5 minutes.
+faq: What is my English level? || Take an English level test, then match the result to the CEFR scale: A1 beginner, A2 elementary, B1 intermediate, B2 upper-intermediate, C1 advanced, C2 near-native. The free test on this page gives you A1 to C1 in about 5 minutes.
 faq: How accurate is an online English level test? || A short online test is a good guide, not an exam. It checks grammar and vocabulary but not speaking. Tap "I don't know" instead of guessing, because guessing makes the result too high. A teacher can confirm the level in a short conversation.
 faq: What English level do I need for work? || B1 is enough for simple tasks and travel. B2 is what most employers mean by "good English" for meetings, e-mails and calls. C1 is for people who use English as a working language every day.
 faq: How long does it take to move up one level? || Roughly 100 to 200 hours of study and practice for each step, depending on the person. Learners who practise a little every day progress faster than those who study for long sessions once a week.
 faq: What do A1, A2, B1, B2, C1 and C2 mean? || They are the six levels of the CEFR (Common European Framework of Reference), the European scale for languages. A1 and A2 are basic users, B1 and B2 are independent users, C1 and C2 are proficient users.
 ---
-## How to take the test
+## How to take the English level test
 
 Open the [free level test](../practice/level.html). It asks grammar and vocabulary questions and changes the difficulty as you go. If a question is too hard, the next ones get easier. Two tips for an honest result:
 
@@ -21,13 +24,15 @@ Open the [free level test](../practice/level.html). It asks grammar and vocabula
 
 It is a quick guide, not an exam. It does not test speaking or listening, so use it together with the self-check below.
 
-## One problem, five levels
+## What your English level test result means
 
 Level descriptions can sound abstract, so here is one real situation. Last week I was in Vienna and there was a mistake with our booking: somebody else was in our room, because they had been given wrong information. Someone had to call the owner, ask what happened and understand what was going on. This is how each level handles it.
 
+![The same hotel problem at each English level: example sentences from A1 to C1](img/hotel-problem-english-levels-a1-to-c1-example-sentences.png)
+
 The official wording comes from the Council of Europe's [CEFR global scale](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale). The exam links go to [Cambridge English](https://www.cambridgeenglish.org/exams-and-tests/cefr/), which shows how its exams match each level.
 
-## A1: "I am here, you are here"
+## A1 English level: "I am here, you are here"
 
 At A1 you can speak, with mistakes, about the moment you are in: who you are, where you are, what you see. You could not go to a party and chat with people, and you could not sort out the Vienna problem. You would just point at the room and ask for help.
 
@@ -38,7 +43,7 @@ At A1 you can speak, with mistakes, about the moment you are in: who you are, wh
 
 Cambridge's adult exams start at A2, so the best A1 check is the free test above.
 
-## A2: you can say what happened
+## A2 English level: you can say what happened
 
 At A2 you can probably tell the owner roughly what happened, but you will not talk without mistakes. And once the owner starts answering back, you will probably need somebody else to take over.
 
@@ -49,7 +54,7 @@ At A2 you can probably tell the owner roughly what happened, but you will not ta
 
 The matching exam is [Cambridge A2 Key](https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/).
 
-## B1: you struggle, but you get through
+## B1 English level: you struggle, but you get through
 
 This is where you start to really handle the situation. At B1 you can call the owner, ask what happened and understand what is going on. It is hard work, you search for words, and you miss some of what is said, but you get to the end of the call.
 
@@ -60,7 +65,7 @@ This is where you start to really handle the situation. At B1 you can call the o
 
 The matching exam is [Cambridge B1 Preliminary](https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/).
 
-## B2: you deal with it really well
+## B2 English level: you deal with it really well
 
 At B2 you do not even have to think about it. You are the one who picks up the phone and calls the person, and you discuss the problem and push for a solution.
 
@@ -71,7 +76,7 @@ At B2 you do not even have to think about it. You are the one who picks up the p
 
 The matching exam is [Cambridge B2 First](https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/).
 
-## C1: you can convince the owner
+## C1 English level: you can convince the owner
 
 At C1 this situation is too easy. If the owner starts arguing, you can form arguments and ideas and calmly talk it out, so that in the end you get what you need. You hear the accent and know whether the other person is a native speaker. And you get there by going to the edge of what you already know: every step up means pushing past your current level.
 
@@ -88,7 +93,7 @@ Between B1 and C1 something changes: you start to think in the language. You may
 
 C2 is the ceiling of the scale, near-native mastery that few learners need. The official wording is on the [CEFR page](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale) and Cambridge's top exam is [C2 Proficiency](https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/).
 
-## A quick self-check
+## A quick self-check before the English level test
 
 Say yes or no:
 
@@ -101,7 +106,7 @@ Say yes or no:
 Czech learners are often **stronger in reading than in speaking**. You may understand B2 texts and still speak at B1. When you choose what to practise, look at your *weakest* skill, not your best one.
 :::
 
-## What to practise after the test
+## What to practise after your English level test
 
 - **A1-A2:** present simple, past simple, everyday vocabulary. Try the [A1 exercises](../practice/all.html#a1) and [A2 exercises](../practice/all.html#a2).
 - **B1:** tenses (past simple or present perfect), conditionals, phrasal verbs. See [past simple or present perfect](present-perfect-vs-past-simple.html).

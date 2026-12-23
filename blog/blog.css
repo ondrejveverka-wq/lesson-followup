@@ -32,3 +32,13 @@ details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointe
 .card h2{font-size:21px;margin:.4em 0 .3em}.card p{font-size:16px;color:var(--ink2);margin:0 0 .8em}.tag{background:var(--yellow);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}.go{font-weight:700;font-size:15px}
 .foot{background:var(--ink);color:#C9BFA8;font-size:15px;padding:26px 0}.foot a{color:#F2E6CA}.foot p{margin:.3em 0}
 @media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+/* pictures, Czech help (23 Dec 2026) */
+figure{margin:1.6em 0}figure img{display:block;width:100%;height:auto;border-radius:14px;border:1.5px solid var(--line)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.card img{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:12px}
+.cs{display:none}html.cz-on .cs{display:block}html.cz-on .en{display:none}
+.czbtn{display:inline-flex;align-items:center;gap:8px;float:right;margin-top:-4px;background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px;font:700 15px 'DM Sans',sans-serif;cursor:pointer}
+.czbtn:hover{background:var(--yellow)}.czbtn[aria-pressed=true]{background:var(--yellow)}
+.toc{margin:1.4em 0;padding:14px 20px;background:#fff;border:1.5px solid var(--line);border-radius:12px;font-size:16px}
+.toc b{display:block;margin-bottom:4px}.toc ol{margin:0;padding-left:1.3em}.toc li{margin:.15em 0}
+h2[id]{scroll-margin-top:16px}
