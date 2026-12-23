@@ -14,15 +14,15 @@ const HAVE = "(?:have|has|'ve|’ve|'s|’s|haven't|hasn't|haven’t|hasn’t)";
 const SETS = [
   { slug: 'present-simple', title: 'Present simple', cz: 'Přítomný čas prostý', rule: 'I / you / we / they work. He / she / it works. Questions and negatives: do / does + the base verb.', legacy: true,
     file: 'present-simple-worksheet-a1-a2.png', url: 'practice/topic-present-simple.html' },
-  { slug: 'present-continuous', title: 'Present continuous', cz: 'Přítomný čas průběhový', rule: 'am / is / are + verb-ing: I am working. She is working. Use it for now and around now.', url: 'practice/topic-present-continuous.html',
+  { slug: 'present-continuous', skip: /new bridge|being repaired|My car ___/i, title: 'Present continuous', cz: 'Přítomný čas průběhový', rule: 'am / is / are + verb-ing: I am working. She is working. Use it for now and around now.', url: 'practice/topic-present-continuous.html',
     re: new RegExp('^' + AUX + '\\s+(not\\s+)?(?!going\\b)\\w+ing\\b', 'i'), not: /\b(was|were|yesterday|last|ago|will|tomorrow|next|have|has|been|August|September|July|June|May|Saturday|Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|tonight|going to)\b/i },
-  { slug: 'present-perfect', title: 'Present perfect', cz: 'Předpřítomný čas', rule: 'have / has + past participle: I have seen it. She has finished. Use it for experience and results, with ever, never, just, already, yet, for, since.', url: 'practice/topic-present-perfect.html',
+  { slug: 'present-perfect', skip: /tickets ___|meeting ___|^I ___ two sisters|drive on the right|every year\. A mechanic|My dad ___|a big garden|work at weekends|my eyes|You look tired/i, title: 'Present perfect', cz: 'Předpřítomný čas', rule: 'have / has + past participle: I have seen it. She has finished. Use it for experience and results, with ever, never, just, already, yet, for, since.', url: 'practice/topic-present-perfect.html',
     re: new RegExp('^' + HAVE + '\\s+(not\\s+|never\\s+|already\\s+|just\\s+|ever\\s+)?(?!been\\s+\\w+ing)\\w+', 'i'), not: /\b(yesterday|ago|last (week|year|night|month)|in (19|20)\d\d|when I was)\b/i },
-  { slug: 'past-simple', title: 'Past simple', cz: 'Minulý čas prostý', rule: 'Regular verbs: verb + -ed (worked). Irregular verbs change (went, saw, had). Questions and negatives: did / didn’t + the base verb.', url: 'practice/topic-past-simple.html',
+  { slug: 'past-simple', skip: /sightseeing|If only|will also be|will be ___/i, title: 'Past simple', cz: 'Minulý čas prostý', rule: 'Regular verbs: verb + -ed (worked). Irregular verbs change (went, saw, had). Questions and negatives: did / didn’t + the base verb.', url: 'practice/topic-past-simple.html',
     re: /^(\w+ed|went|saw|had|did|came|took|made|got|bought|ate|gave|found|told|wrote|met|ran|left|spent|woke|sat|read|began|knew|thought|wore|drove|was|were|slept|lost|paid)$/i, not: /\b(have|has|had|been|when|while|was|were|having|is|are|am)\b/i },
   { slug: 'past-perfect', title: 'Past perfect', cz: 'Předminulý čas', rule: 'had + past participle: the earlier of two past actions. When I arrived, the film had already started.', url: 'practice/topic-past-perfect.html',
     re: /^(had|hadn't|hadn’t)\s+(already\s+|never\s+|just\s+)?(?!to\b|better\b|been\s+\w+ing)\w+$/i, not: /xxxx/ },
-  { slug: 'future-forms', title: 'Future forms', cz: 'Budoucí časy a vyjádření budoucnosti', rule: 'will for decisions, offers and predictions. Be going to for plans and what we can see. Present continuous for fixed arrangements.', url: 'practice/topic-future-forms.html',
+  { slug: 'future-forms', skip: /have\) a baby|Tomorrow I ___|Next summer we/i, title: 'Future forms', cz: 'Budoucí časy a vyjádření budoucnosti', rule: 'will for decisions, offers and predictions. Be going to for plans and what we can see. Present continuous for fixed arrangements.', url: 'practice/topic-future-forms.html',
     re: new RegExp("^(will|'ll|’ll|won't|won’t|" + AUX + "\\s+(not\\s+)?going to)\\s+\\w+", 'i'), not: /xxxx/ },
   { slug: 'conditionals', skip: /If only|I wish|wish I|wishes|You can watch TV|\(I failed\)|I'll call you|Wash your hands|had ___ hurry|He was tired/i, title: 'Conditionals', cz: 'Podmínkové věty', topic: /conditional|if alternatives|wish, if only|unless/i, gapHead: 'Write the correct form of the verb in brackets.', rule: 'If + present, will (real future). If + past, would (unreal now). If + had + past participle, would have + past participle (unreal past). We do not use would in the if-part.', url: 'practice/topic-conditionals.html' },
   { slug: 'passive-voice', skip: /new hospital|known ___|believed to|said that|is ___ that|past perfect|\) \u2192|→|^A hotel|^More information/i, title: 'Passive voice', cz: 'Trpný rod', topic: /passive|is said that/i, exclude: /passive to active/i, rule: 'be + past participle: This house was built in 1981. Use it when we do not know who did it or it is not important. Add by + the doer if you need it.', url: 'practice/topic-passive-voice.html' },
@@ -41,6 +41,7 @@ function collect(S) {
     if (!LV.includes(e.level) || e.level === 'C1') continue;
     if (S.topic && !((S.topic.test(e.pack || '') || S.topic.test(plain(e.title))) && !(S.exclude && (S.exclude.test(e.pack || '') || S.exclude.test(plain(e.title)))))) continue;
     for (const i of e.items || []) {
+      if (S.skip && S.skip.test(i.text || i.q || '')) continue;
       if (S.topic) {
         if (S.skip && S.skip.test(i.text || i.q || '')) continue;
         if (e.type === 'gap' && i.text && /___/.test(i.text)) gaps.push({ t: i.text, l: e.level });

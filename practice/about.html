@@ -29,7 +29,7 @@
 <main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="how-it-works.html">How the website works</a></p><h1>Contact</h1><span class="lfcz">Kontakt</span>
 <h2>Ondřej Veverka</h2>
 <p>English teacher. I offer English classes.</p><span class="lfcz">Učitel angličtiny. Nabízím lekce angličtiny.</span>
-<p class="about-btns"><a class="about-btn" href="tel:+420736490782">Call me</a> <a class="about-btn" href="#classes">About classes</a> <a class="about-btn" href="mailto:onrejveverka@gmail.com?subject=Question%20about%20Lesson%20Follow%20Up">Ask a question</a> <a class="about-btn" href="mailto:onrejveverka@gmail.com?subject=Mistake%20in%20an%20exercise">Report a mistake in an exercise</a> <a class="about-btn" href="mailto:onrejveverka@gmail.com?subject=Lesson%20pack">Ask about a lesson pack</a></p><span class="lfcz">Zavolat · O lekcích · Položit dotaz · Nahlásit chybu v cvičení · Zeptat se na balíček lekcí</span>
+<p class="about-btns"><a class="about-btn" href="tel:+420736490782">Call me</a> <a class="about-btn" href="#classes">About classes</a> <a class="about-btn" href="mailto:onrejveverka@gmail.com?subject=Question%20about%20Lesson%20Follow%20Up">Ask a question</a> <a class="about-btn" href="mailto:onrejveverka@gmail.com?subject=Mistake%20in%20an%20exercise">Report a mistake in an exercise</a> <a class="about-btn" href="mailto:onrejveverka@gmail.com?subject=Lesson%20pack">Ask about a lesson pack</a></p><span class="lfcz">Zavolat · O lekcích · Položit dotaz · Nahlásit chybu ve cvičení · Zeptat se na balíček lekcí</span>
 
 <div id="classes" class="cls-box" hidden>
 <h2>About classes</h2><span class="lfcz">O lekcích</span>
@@ -48,7 +48,7 @@
 <label>Phone (optional)<input name="phone" type="tel" maxlength="30" autocomplete="tel"></label>
 <label>Your message (your level, goals, best times)<textarea name="message" required rows="4" maxlength="1500"></textarea></label>
 <button type="submit" class="about-btn">Send</button> <span id="clsmsg" role="status"></span>
-</form><span class="lfcz">Jméno, e-mail, telefon (nepovinně) a zpráva: napište nám, jakou máte úroveň, cíle a kdy se vám hodí. Odpovím e-mailem.</span>
+</form><span class="lfcz">Jméno, e-mail, telefon (nepovinně) a zpráva: napište mi, jakou máte úroveň, cíle a kdy se vám hodí. Odpovím e-mailem.</span>
 <p class="cls-note">Your message goes to my e-mail only. I use your address just to reply. See <a href="../privacy.html">privacy</a>.</p>
 <script>(function(){var f=document.getElementById('clsform');if(!f)return;var m=document.getElementById('clsmsg');f.addEventListener('submit',function(e){e.preventDefault();if(f.botcheck.checked)return;var b=f.querySelector('button');b.disabled=true;m.textContent='Sending...';var d={access_key:'076182cf-8546-4cfe-be8f-e8f8f6f88a89',subject:'English classes: '+f.name.value,from_name:'Lesson Follow Up website',name:f.name.value,email:f.email.value,phone:f.phone.value,message:f.message.value,botcheck:''};fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){if(j&&j.success){m.textContent='Thank you, I will write back soon. / Děkuji, brzy se ozvu.';f.reset()}else{throw 0}}).catch(function(){m.textContent='Sending failed. Please e-mail onrejveverka@gmail.com or call +420 736 490 782.';b.disabled=false});});})();</script>
 </div>
