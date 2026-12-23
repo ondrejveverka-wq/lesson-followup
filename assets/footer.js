@@ -108,9 +108,10 @@
   /* 23 Dec 2026: the "Exercises" menu link jumps to #browse; the page above it is still loading and growing, so the browser lands too high and then it shifts. Scroll again as the page settles, until the person scrolls themselves. */
   function settle() {
     if (location.hash !== '#browse') return;
-    var stop = false, go = function () { var e = document.getElementById('browse'); if (e && !stop) e.scrollIntoView(); };
-    ['wheel', 'touchmove', 'keydown', 'mousedown'].forEach(function (ev) { window.addEventListener(ev, function () { stop = true; }, { passive: true, once: true }); });
-    [300, 900, 1800, 3200, 4500].forEach(function (ms) { setTimeout(go, ms); });
+    var stop = false, go = function () { var e = document.getElementById('browse'); if (e && !stop) window.scrollTo({ top: Math.max(0, e.getBoundingClientRect().top + window.pageYOffset - 64), behavior: 'instant' }); };
+    ['wheel', 'touchstart', 'touchmove', 'pointerdown', 'scroll', 'keydown', 'mousedown'].forEach(function (ev) { window.addEventListener(ev, function () { if (ev === 'scroll' && !armed) return; stop = true; }, { passive: true, once: true }); });
+    var armed = false; setTimeout(function () { armed = true; }, 1200);
+    [300, 900, 1800, 3200].forEach(function (ms) { setTimeout(go, ms); });
   }
   settle();
   function put() {
