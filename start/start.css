@@ -77,3 +77,23 @@ p.lead{font-size:26px;line-height:1.4;margin:22px 0 0;color:var(--muted)}
 #ui button:focus-visible,#ui a:focus-visible{outline:2px solid var(--yellow)}
 #ui .sep{width:1px;height:18px;background:rgba(255,255,255,.2)}
 @media (prefers-reduced-motion:reduce){[data-a]{transition:none}.cur .opt.right,.cur .tick,.steam path,.mess i,.fill{animation:none!important;transition:none!important}.cur .opt.right{background:var(--ly)}.tick{opacity:1;transform:none}.fill{transform:scaleY(1)}h1 em::after,h2 em::after{transition:none}}
+
+/* accurate mockups (23 Dec): match the real quiz page and the real Quiz Live board */
+.scr .q{text-align:center;font-size:24px;margin:34px 0 18px}
+.opt{text-align:center;background:#F3EBD6;border-color:#E5D9B8;font-weight:600}
+.czsw{font:600 12px 'DM Sans';border:1px solid #D9CCA6;border-radius:8px;padding:6px 9px;display:inline-block;background:#fff}
+.prog{position:absolute;left:0;right:0;bottom:26px;text-align:center;font-size:13px;color:var(--muted)}
+.czh{text-align:center;min-height:18px}
+.tick{bottom:48px;right:50%;transform:translateX(50%) scale(.6)}
+.cur .tick{animation:tick2 5s 1s forwards}
+@keyframes tick2{0%,14%{opacity:0;transform:translateX(50%) scale(.6)}24%,100%{opacity:1;transform:translateX(50%) scale(1)}}
+.bh{display:flex;justify-content:space-between;font:700 14px 'DM Sans';letter-spacing:.1em;text-transform:uppercase;color:var(--ly);margin-bottom:10px}
+.bt{font-size:28px;color:var(--yellow)}
+.bq{font-family:'Gelasio',serif;font-size:30px;font-weight:700;margin:6px 0 14px}
+.bo{background:#16305c;border:1px solid #2F4F82;border-radius:12px;padding:10px 14px;margin:8px 0;font-size:20px;font-weight:700}
+.bo i{font:700 15px 'Gelasio',serif;font-style:normal;display:inline-block;width:28px;height:28px;line-height:26px;text-align:center;border:1.5px solid var(--yellow);border-radius:50%;color:var(--yellow);margin-right:10px}
+.board .row{font-size:20px;margin:8px 0}.board .row b{min-width:110px}
+.board .row .bar{height:18px}
+.tr.th{font:700 14px 'DM Sans';letter-spacing:.08em;text-transform:uppercase;color:var(--brown)}
+.st,.st.y,.st.n{background:none;padding:5px 0}.st.y{color:var(--ok)}.st.n{color:#B3382C}
+@media (prefers-reduced-motion:reduce){.cur .tick{animation:none!important;transform:translateX(50%)}}
