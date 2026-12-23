@@ -9,7 +9,7 @@
   var MAIL = 'onrejveverka@gmail.com';
   var cols = [
     ['Practice', [['All exercises', 'practice/index.html'], ['Whole digital lessons', 'digital/index.html'], ['Playlist for one goal', 'practice/playlist.html'], ['Blog: learn English', 'blog/index.html'], ['Create an activity', 'practice/create.html?kind=activity']]],
-    ['Exercises by topic', [['Present perfect', 'practice/topic-present-perfect.html'], ['Present simple', 'practice/topic-present-simple.html'], ['Past simple', 'practice/topic-past-simple.html'], ['Conditionals', 'practice/topic-conditionals.html'], ['Passive voice', 'practice/topic-passive-voice.html'], ['Modal verbs', 'practice/topic-modal-verbs.html'], ['All levels A1 to C1', 'practice/all.html']]],
+    ['Exercises by topic', [['Present perfect', 'practice/topic-present-perfect.html'], ['Present simple', 'practice/topic-present-simple.html'], ['Past simple', 'practice/topic-past-simple.html'], ['Conditionals', 'practice/topic-conditionals.html'], ['Passive voice', 'practice/topic-passive-voice.html'], ['Modal verbs', 'practice/topic-modal-verbs.html'], ['All topics', 'practice/topics.html'], ['All levels A1 to C1', 'practice/all.html']]],
     ['For teachers', [['Shop on Etsy', 'https://www.etsy.com/shop/ESLCoffeeBreak']]],
     ['Contact', [['E-mail me', 'mailto:' + MAIL], ['Ask about a lesson pack', 'mailto:' + MAIL + '?subject=Lesson%20pack'], ['Report a mistake in an exercise', 'mailto:' + MAIL + '?subject=Mistake%20in%20an%20exercise']]],
     ['This website', [['Support it (50 CZK)', 'practice/index.html#support'], ['Teacher login', 'teacher.html'], ['Privacy policy', 'privacy.html'], ['Terms', 'terms.html']]]
