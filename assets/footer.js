@@ -86,8 +86,8 @@
     var ts = document.querySelector('.topswitch'), path = location.pathname;
     if (!ts || document.querySelector('.lf-menu') || document.body.classList.contains('is-play')) return;
     if (/\/practice\/(e\/|play\.html)|\/digital\/(l\/|lesson\.html)/.test(path)) return;
-    var cur = /\/blog\//.test(path) ? 'blog' : /\/practice\/all\.html$/.test(path) ? 'ex' : /how-it-works/.test(path) ? 'how' : /\/practice\/(topics|topic-[^\/]*)\.html$/.test(path) ? 'topics' : /\/practice\/(index\.html)?$|\/digital\/index\.html$/.test(path) ? 'home' : '';
-    var items = [['ex', 'Exercises', R + 'practice/all.html'], ['topics', 'Topics', R + 'practice/topics.html'], ['home', 'Home', R + 'practice/index.html'], ['blog', 'Blog', R + 'blog/index.html'], ['how', 'How the website works', R + 'practice/how-it-works.html'], ['contact', 'Contact', 'mailto:' + MAIL]];
+    var cur = /\/practice\/about\.html$/.test(path) ? 'contact' : /\/blog\//.test(path) ? 'blog' : /\/practice\/all\.html$/.test(path) ? 'ex' : /how-it-works/.test(path) ? 'how' : /\/practice\/(topics|topic-[^\/]*)\.html$/.test(path) ? 'topics' : /\/practice\/(index\.html)?$|\/digital\/index\.html$/.test(path) ? 'home' : '';
+    var items = [['ex', 'Exercises', R + 'practice/all.html'], ['topics', 'Topics', R + 'practice/topics.html'], ['home', 'Home', R + 'practice/index.html'], ['blog', 'Blog', R + 'blog/index.html'], ['how', 'How the website works', R + 'practice/how-it-works.html'], ['contact', 'Contact', R + 'practice/about.html']];
     var nav = document.createElement('nav'); nav.className = 'lf-menu'; nav.setAttribute('aria-label', 'Site menu'); nav.setAttribute('translate', 'no');
     nav.innerHTML = items.map(function (i) { return '<a href="' + i[2] + '"' + (i[0] === cur ? ' aria-current="page"' : '') + '>' + (i[0] === 'how' ? '<span class="lf-f">How the website works</span><span class="lf-s">How it works</span>' : esc(i[1])) + '</a>'; }).join('');
     var st = document.createElement('style');

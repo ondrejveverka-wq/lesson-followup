@@ -83,7 +83,7 @@ function page({ title, desc, url, robots, ld, body, image }) {
 <script type="application/ld+json">${json(ld)}</script>
 </head><body>
 <header class="top"><div class="in"><a class="brand" href="../practice/index.html">Lesson Follow Up</a><nav><a href="index.html">Blog</a><a href="../practice/index.html">Practice</a><a class="pill" href="../practice/level.html">Find your level</a></nav></div></header>
-<nav class="lfm" aria-label="Site menu"><a href="../practice/all.html">Exercises</a><a href="../practice/topics.html">Topics</a><a href="../practice/index.html">Home</a><a href="index.html" aria-current="page">Blog</a><a href="../practice/how-it-works.html"><span class="f">How the website works</span><span class="s">How it works</span></a><a href="mailto:onrejveverka@gmail.com">Contact</a></nav>
+<nav class="lfm" aria-label="Site menu"><a href="../practice/all.html">Exercises</a><a href="../practice/topics.html">Topics</a><a href="../practice/index.html">Home</a><a href="index.html" aria-current="page">Blog</a><a href="../practice/how-it-works.html"><span class="f">How the website works</span><span class="s">How it works</span></a><a href="../practice/about.html">Contact</a></nav>
 ${body}
 <footer class="foot"><div class="in"><p><b>Lesson Follow Up</b> · free English exercises and lessons for adult learners, A1 to C1. Made by Ondřej Veverka, an English teacher.</p><p><a href="../practice/index.html">Practice</a> · <a href="../practice/all.html">All exercises</a> · <a href="../digital/index.html">Digital lessons</a> · <a href="../privacy.html">Privacy</a> · <a href="mailto:onrejveverka@gmail.com">Contact</a></p></div></footer>
 </body></html>`;
