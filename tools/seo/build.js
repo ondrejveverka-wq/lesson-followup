@@ -36,6 +36,9 @@ vm.runInContext('(function(window){' + R('digital/catalog.js') + '\n})(window)',
 const DIG = (dctx.window.DIGITAL || []).filter((x) => /^[a-z0-9-]+$/.test(x.slug) && fs.existsSync(path.join(ROOT, 'digital/lessons', x.slug + '.js')));
 for (const x of DIG) { try { vm.runInContext('(function(window){' + R('digital/lessons/' + x.slug + '.js') + '\n})(window)', dctx); } catch (e) { /* lesson file that needs a browser: catalog data is enough */ } }
 const LES = dctx.window.LESSONS || {};
+/* exercises that live inside digital lessons: the Practice header counts them too (715 catalog + these = the number visitors see) */
+try { vm.runInContext('(function(window){' + R('digital/activities.js') + '\n})(window)', dctx); } catch (e) { /* counted as 0 */ }
+const N_LESSON_EX = (dctx.window.LESSON_ACTIVITIES || []).length;
 
 /* ---------- exercise text that can be read without scripts ---------- */
 function itemsOf(e) {
@@ -430,33 +433,62 @@ ${secs.join('\n')}
 
 /* ---------- 3d. practice/how-it-works.html: what the site does, for students and teachers (23 Dec 2026) ---------- */
 {
+  const TOPIC_COUNT = [...keepH].filter((f) => /^topic-/.test(f)).length;
   const url = SITE + '/practice/how-it-works.html', title = 'How Lesson Follow Up works: free English exercises for students and teachers', desc = `Free interactive English exercises from A1 to C1, with Czech help, a level test and a coffee card for your streak. Teachers send exercises as links or QR codes and give homework. No login for students.`;
   const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'How Lesson Follow Up works', description: desc, url, inLanguage: 'en', author: AUTHOR, publisher: PUB }, crumbs([['Practice', SITE + '/practice/index.html'], ['How the website works', url]])] };
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">Topics</a></p><h1>How the website works</h1>
-<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${slugs.length} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).</p>
+<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${slugs.length + N_LESSON_EX} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).</p>
+<h2>Take the tour</h2>
+<div class="tour"><iframe src="../start/index.html?lang=en" title="Animated tour of Lesson Follow Up: 14 slides" loading="lazy" allow="fullscreen"></iframe></div>
+<p class="tourn">14 slides, in English or Czech: everything the site offers for students and teachers. Use the arrows or tap to move on. <a href="../start/index.html">Open it full page</a>.</p>
+<style>.tour{margin:14px 0 6px;border-radius:14px;overflow:hidden;background:#0B1426;aspect-ratio:16/9;box-shadow:0 14px 36px -18px rgba(14,26,51,.6)}.tour iframe{display:block;width:100%;height:100%;border:0}.tourn{font-size:14px;opacity:.75}@media (max-width:640px){.tour{aspect-ratio:3/4.4}}</style>
 <h2>For students</h2>
-<ul><li><b>No login, no ads.</b> Open an exercise and play. It works on a phone.</li>
-<li><b>Find something to practise.</b> Use <a href="topics.html">Topics</a> (tenses, grammar, words), search by level or type, or press "Pick an exercise for me".</li>
-<li><b>Not sure of your level?</b> The level test gives you an A1 to C1 result in a few minutes.</li>
-<li><b>Czech help.</b> Switch it on and many exercises show Czech under the English.</li>
-<li><b>Keep going.</b> Your coffee card and streak are saved in your browser. "My words" brings saved words back at the right time, and "Review mistakes" lets you try the exercises you got wrong again.</li></ul>
+<ul><li><b>No login, no ads.</b> Open an exercise and play. It works on a phone, and there is a dark mode for the evening.</li>
+<li><b>${slugs.length + N_LESSON_EX} exercises in 15 kinds.</b> Multiple choice, gap fill, matching, sorting, word order, choose the form, write the sentence, conversation, speaking, listening, listen and write, flip cards, memory game, spin the wheel and reading. Everyday and business English, A1 to C1, including hospital English.</li>
+<li><b>Find something to practise.</b> Use <a href="topics.html">Topics</a> (tenses, grammar, words, ${TOPIC_COUNT} topic pages that start with the rule), search by level or type, or press "Pick an exercise for me".</li>
+<li><b>Not sure of your level?</b> <a href="level.html">Find your level</a> is a short test that adapts to you: if the questions are too hard, the next ones get easier. Quick or accurate, with an "I don't know" button, and an A1 to C1 result.</li>
+<li><b>Whole digital lessons.</b> ${DIG.length} <a href="../digital/index.html">lessons</a> that look like the PDF, but you click, drag, listen and play, alone on a phone or on a projector.</li>
+<li><b>Short stories, listening, spelling, speaking.</b> In the stories you tap a word to see its meaning and can save it. Listening has real voices from A1 to C1, "Listen and write" trains spelling, numbers and licence plates by ear, and speaking exercises ask questions to answer out loud.</li>
+<li><b>Czech help.</b> Switch it on and many exercises show Czech under the English. Not every sentence has a translation yet.</li>
+<li><b>Keep going.</b> A coffee card gives you one bean for every exercise you finish with at least half right, and the coffee cups show your streak. Both are saved in your browser, not in an account. "My words" brings saved words back at the right time, and "Review mistakes" lets you try the exercises you got wrong again.</li>
+<li><b>Read.</b> The <a href="../blog/index.html">blog</a> gives short answers to questions students ask, each with free exercises.</li></ul>
 <h2>For teachers</h2>
-<ul><li><b>Send an exercise.</b> Every exercise has its own link and a QR code you can show in class. "Present" shows it large on a projector.</li>
-<li><b>Give homework.</b> With a free teacher login you choose exercises, send one link to a student or a class, and see who did it, when, and which questions went wrong.</li>
-<li><b>Play together.</b> Quiz Live is a class game: students join with a code on their phones and compete on a leaderboard.</li>
-<li><b>Make your own.</b> You can create an activity or a whole lesson.</li></ul>
+<ul><li><b>Send an exercise.</b> Every exercise has its own link and a QR code you can show in class. "Present" shows it large on a projector. You can also print a worksheet.</li>
+<li><b>Playlist for one goal.</b> On the <a href="playlist.html">goal playlist</a> page you type what a student needs (a mistake you hear, a trip, an exam), tick the exercises that fit and send one link. The student does them one after another.</li>
+<li><b>Give homework.</b> With a free teacher login (Google) you keep a list of students and groups, give homework in a few clicks, and see who did it, when, and which questions went wrong, with a history for every student. You can export to Excel, and results can also come to your e-mail.</li>
+<li><b>Play together.</b> Quiz Live is a class game: students join with a code or QR on their phones and answer against the clock, with a leaderboard. There is also a race where everyone goes at their own pace.</li>
+<li><b>Share a whole lesson.</b> In every digital lesson, "Share with students" gives a link that sends you the results. Printable lesson packs are in the <a href="https://www.etsy.com/shop/ESLCoffeeBreak" rel="noopener">Etsy shop</a>.</li>
+<li><b>Made for you.</b> If an exercise you need is missing, <a href="create.html">tell me the problem</a> and I will make an activity or a whole lesson for you.</li></ul>
 <h2>Is it really free?</h2>
 <p>Yes. The exercises are free to use for learning and teaching, please do not resell them. The site counts visits anonymously and uses no tracking cookies; see the <a href="../privacy.html">privacy policy</a>.</p>
 <h2>Questions or a mistake in an exercise?</h2>
 <p>Write to <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a>.</p></main>`);
-  W('practice/how-it-works.html', page);
+  W('practice/how-it-works.html', page.replace('frame-src ', "frame-src 'self' "));
+}
+/* ---------- 3e. practice/about.html: about the teacher + contact (23 Dec 2026). Only facts already on the site; his own lines are still missing ---------- */
+{
+  const url = SITE + '/practice/about.html', title = 'About Ondřej Veverka and how to contact him · Lesson Follow Up', desc = 'Lesson Follow Up is made by Ondřej Veverka, an English teacher, from the lessons he teaches every week. Write to him with a question, a mistake you found or a lesson pack idea.';
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'About Ondřej Veverka', description: desc, url, inLanguage: 'en', author: AUTHOR, publisher: PUB, mainEntity: AUTHOR }, crumbs([['Practice', SITE + '/practice/index.html'], ['About and contact', url]])] };
+  const M = 'mailto:onrejveverka@gmail.com';
+  const page = allPage
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="how-it-works.html">How the website works</a></p><h1>About me</h1>
+<p>Hello, I am <b>Ondřej Veverka</b>, an English teacher. I make Lesson Follow Up from the lessons I teach every week, so the exercises are the ones my own students practise. There are ${slugs.length} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced), and they are free.</p>
+<h2>Write to me</h2>
+<p>Pick what fits:</p>
+<p class="about-btns"><a class="about-btn" href="${M}?subject=Question%20about%20Lesson%20Follow%20Up">Ask a question</a> <a class="about-btn" href="${M}?subject=Mistake%20in%20an%20exercise">Report a mistake in an exercise</a> <a class="about-btn" href="${M}?subject=Lesson%20pack">Ask about a lesson pack</a></p>
+<p>Or write directly to <a href="${M}">onrejveverka@gmail.com</a>.</p>
+<h2>More</h2>
+<p><a href="how-it-works.html">How the website works</a> · <a href="topics.html">Topics</a> · <a href="../privacy.html">Privacy</a></p></main>`)
+    .replace('</head>', '<style>.about-btns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}html:not(.zz) body[data-sec] main .about-btn,html:not(.zz) body[data-sec] main .about-btn:visited{display:inline-block;padding:10px 18px;border-radius:999px;background:#F5C842;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;font-weight:700;text-decoration:none;border:1.5px solid #D9B968}.about-todo{padding:14px 16px;border:1.5px dashed #C9A45C;border-radius:14px;color:#8a6d2f;background:rgba(245,200,66,.12)}</style></head>');
+  W('practice/about.html', page);
 }
 for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|topic)-.*\.html$/.test(f) && !keepH.has(f)) fs.unlinkSync(path.join(ROOT, 'practice', f));
 
 /* ---------- 4. sitemap.xml ---------- */
-const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
+const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/about.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
 const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
