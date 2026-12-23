@@ -368,10 +368,28 @@ ${secs.map(([t, d, ns]) => `<h2>${esc(t)}</h2><p>${esc(d)}</p><ul class="tgrid">
 <p>Write to <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a>.</p></main>`);
   W('practice/how-it-works.html', page.replace('frame-src ', "frame-src 'self' "));
 }
+/* ---------- 3e. practice/about.html: about the teacher + contact (23 Dec 2026). Only facts already on the site; his own lines are still missing ---------- */
+{
+  const url = SITE + '/practice/about.html', title = 'About Ondřej Veverka and how to contact him · Lesson Follow Up', desc = 'Lesson Follow Up is made by Ondřej Veverka, an English teacher, from the lessons he teaches every week. Write to him with a question, a mistake you found or a lesson pack idea.';
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'About Ondřej Veverka', description: desc, url, inLanguage: 'en', author: AUTHOR, publisher: PUB, mainEntity: AUTHOR }, crumbs([['Practice', SITE + '/practice/index.html'], ['About and contact', url]])] };
+  const M = 'mailto:onrejveverka@gmail.com';
+  const page = allPage
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="how-it-works.html">How the website works</a></p><h1>About me</h1>
+<p>Hello, I am <b>Ondřej Veverka</b>, an English teacher. I make Lesson Follow Up from the lessons I teach every week, so the exercises are the ones my own students practise. There are ${slugs.length} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced), and they are free.</p>
+<h2>Write to me</h2>
+<p>Pick what fits:</p>
+<p class="about-btns"><a class="about-btn" href="${M}?subject=Question%20about%20Lesson%20Follow%20Up">Ask a question</a> <a class="about-btn" href="${M}?subject=Mistake%20in%20an%20exercise">Report a mistake in an exercise</a> <a class="about-btn" href="${M}?subject=Lesson%20pack">Ask about a lesson pack</a></p>
+<p>Or write directly to <a href="${M}">onrejveverka@gmail.com</a>.</p>
+<h2>More</h2>
+<p><a href="how-it-works.html">How the website works</a> · <a href="topics.html">Topics</a> · <a href="../privacy.html">Privacy</a></p></main>`)
+    .replace('</head>', '<style>.about-btns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}html:not(.zz) body[data-sec] main .about-btn,html:not(.zz) body[data-sec] main .about-btn:visited{display:inline-block;padding:10px 18px;border-radius:999px;background:#F5C842;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;font-weight:700;text-decoration:none;border:1.5px solid #D9B968}.about-todo{padding:14px 16px;border:1.5px dashed #C9A45C;border-radius:14px;color:#8a6d2f;background:rgba(245,200,66,.12)}</style></head>');
+  W('practice/about.html', page);
+}
 for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|topic)-.*\.html$/.test(f) && !keepH.has(f)) fs.unlinkSync(path.join(ROOT, 'practice', f));
 
 /* ---------- 4. sitemap.xml ---------- */
-const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
+const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/about.html', 'practice/all.html', 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
 const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
