@@ -79,7 +79,7 @@ h1{font-size:clamp(28px,5vw,46px);margin:0 0 6px;letter-spacing:-.5px}
 .fin p{color:var(--muted);font-size:20px;margin:0 0 22px}
 .fin .row{justify-content:center;margin:0}
 @keyframes pop{from{transform:scale(.6);opacity:0}}
-.confetti{position:fixed;top:-30px;font-size:28px;animation:fall linear forwards;z-index:10;pointer-events:none}
+.confetti{position:fixed;top:-30px;width:10px;height:14px;animation:fall linear forwards;z-index:10;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
 
 /* wheel */
@@ -414,3 +414,5 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 
 .reopen{position:fixed;right:16px;bottom:16px;z-index:8;box-shadow:0 6px 18px rgba(0,0,0,.2)}
 .fin{cursor:pointer}.fin .box{cursor:default}
+
+.fin .bigicon{display:block;margin:0 auto 6px}

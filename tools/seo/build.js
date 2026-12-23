@@ -44,12 +44,13 @@ const N_LESSON_EX = (dctx.window.LESSON_ACTIVITIES || []).length;
 function itemsOf(e) {
   const out = [], add = (s) => { s = plain(s); if (s) out.push(s); };
   switch (e.type) {
-    case 'match': case 'memory': (e.pairs || []).forEach((p) => add(p[0] + ' – ' + p[1])); break;
+    /* no answer keys in the page text (24 Dec 2026): the two sides of a match and the words of a sort are listed apart and in A-Z order, never paired */
+    case 'match': case 'memory': add('Words: ' + (e.pairs || []).map((p) => plain(p[0])).sort((x, y) => x.localeCompare(y)).join(', ')); add('Meanings: ' + (e.pairs || []).map((p) => plain(p[1])).sort((x, y) => x.localeCompare(y)).join(', ')); break;
     case 'flip': (e.cards || []).forEach((c) => add(c[0])); break;
     case 'quiz': (e.items || []).forEach((i) => add(i.q + (i.options ? ' (' + i.options.map(plain).join(' / ') + ')' : ''))); break;
     case 'gap': case 'circle': (e.items || []).forEach((i) => add(typeof i === 'string' ? i : i.text)); break;
     case 'wheel': (e.items || []).forEach((i) => add(typeof i === 'string' ? i : i.text || i.q)); break;
-    case 'sort': (e.categories || []).forEach((c) => add(c.name + ': ' + (c.items || []).map(plain).join(', '))); break;
+    case 'sort': add('Boxes: ' + (e.categories || []).map((c) => plain(c.name)).join(' / ')); add('Words to sort: ' + (e.categories || []).flatMap((c) => c.items || []).map(plain).sort((x, y) => x.localeCompare(y)).join(', ')); break;
     case 'write': (e.items || []).forEach((i) => add((i.sign ? i.sign + ' ' : '') + (i.prompt || i.text || ''))); break;
     case 'speak': (e.prompts || []).forEach((p) => add(Array.isArray(p) ? p[0] : p)); break;
     case 'dialogue': (e.lines || []).forEach((l) => add(l[0] + ': ' + l[1])); break;

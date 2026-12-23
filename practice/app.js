@@ -707,7 +707,7 @@ function listenAgain(ex, au) {
   const lines = ex.lines || [];
   const norm = (t) => t.toLowerCase().replace(/[^a-z0-9' ]/g, '').trim();
   const spread = (arr, n) => { if (arr.length <= n) return arr.slice(); const out = []; for (let k = 0; k < n; k++) out.push(arr[Math.round(k * (arr.length - 1) / (n - 1))]); return out; };
-  const task = (icon, title, intro) => { const d = el('details', 'lagtask'); d.append(el('summary', '', icon + ' ' + title)); d.append(el('p', 'meta', intro)); wrap.append(d); return d; };
+  const task = (icon, title, intro) => { const d = el('details', 'lagtask'); d.append(el('summary', '', title)); d.append(el('p', 'meta', intro)); wrap.append(d); return d; };
   wrap.append(el('p', 'rulehd', 'Listen again: more to do'));
   /* 2nd listening: fill the gaps */
   const vocab = (ex.words || []).map((w) => norm(w[0]));
@@ -722,7 +722,7 @@ function listenAgain(ex, au) {
   });
   const gaps = spread(cand, 8);
   if (gaps.length >= 4) {
-    const d = task('🎧', '2nd listening: fill the gaps', 'Listen a second time. Type the missing word in each sentence.');
+    const d = task('', '2nd listening: fill the gaps', 'Listen a second time. Type the missing word in each sentence.');
     const rows = [];
     gaps.forEach((g, k) => {
       const i = g.t.indexOf(g.pick);
@@ -743,7 +743,7 @@ function listenAgain(ex, au) {
   if (spk.length >= 2 && spk.length <= 4) {
     const qs = spread(lines.filter(([w, t]) => t.length >= 30 && t.length <= 130), 6);
     if (qs.length >= 4) {
-      const d = task('🎧', '3rd listening: who said it?', 'Listen a third time. Who says each sentence?');
+      const d = task('', '3rd listening: who said it?', 'Listen a third time. Who says each sentence?');
       qs.forEach(([who, t]) => {
         const r = el('div', 'lwho'); r.append(el('p', 'lqq', '“' + t + '”'));
         const o = el('div', 'lopts');
@@ -755,7 +755,7 @@ function listenAgain(ex, au) {
   /* 3rd listening: put the story in order */
   const ord = spread(lines.map((l, n) => ({ n, t: l[1] })).filter((x) => x.t.length >= 28 && x.t.length <= 140), 5);
   if (ord.length === 5) {
-    const d = task('🎧', '3rd listening: put it in order', 'Listen a third time. Number the five sentences 1 to 5 in the order you hear them.');
+    const d = task('', '3rd listening: put it in order', 'Listen a third time. Number the five sentences 1 to 5 in the order you hear them.');
     const sels = [];
     shuffle(ord.slice()).forEach((x) => {
       const r = el('div', 'lmrow'); const sel = el('select', 'fsel'); sel.append(new Option('…', ''));
@@ -769,7 +769,7 @@ function listenAgain(ex, au) {
   }
   /* 3rd listening: retell it */
   const kw = (ex.words || []).slice(0, 6).map((w) => w[0]);
-  const d4 = task('🗣️', 'After the 3rd listening: say it in your own words', 'Close the text. Tell the story or the main ideas to your teacher or a partner in 5 sentences' + (kw.length ? ', using these words: ' + kw.join(' · ') : '') + '.');
+  const d4 = task('', 'After the 3rd listening: say it in your own words', 'Close the text. Tell the story or the main ideas to your teacher or a partner in 5 sentences' + (kw.length ? ', using these words: ' + kw.join(' · ') : '') + '.');
   d4.append(el('p', 'meta', 'Then: Which part surprised you? Would you do the same?'));
   return wrap;
 }
@@ -1511,9 +1511,9 @@ const RUNNERS = {
 
 /* ---------- confetti ---------- */
 function confetti() {
-  const bits = ['🎉', '⭐', '✨', '🎊', '🍀'];
+  const bits = ['#F5C842', '#2F7D4F', '#C4521F', '#3B6FD4', '#E58FA7'];
   for (let i = 0; i < 40; i++) {
-    const c = el('span', 'confetti', bits[i % bits.length]);
+    const c = el('span', 'confetti'); c.style.background = bits[i % bits.length]; if (i % 3 === 0) c.style.borderRadius = '50%';
     c.style.left = Math.random() * 100 + 'vw';
     c.style.animationDuration = 2 + Math.random() * 2 + 's';
     c.style.animationDelay = Math.random() * 0.6 + 's';
@@ -1642,7 +1642,19 @@ function startPlayer() {
   if (ex.ai) ps.append(el('p', 'rule-en', 'A first draft made by AI, just for you. Your teacher will check it.'));
   const how = howtoLine(ex);
   if (how) ps.append(how);
-  if (ex.instructions) ps.append(el('p', 'meta', ex.instructions));
+  if (ex.instructions) {
+    /* 24 Dec 2026: leave out sentences the "How to play" box already says, and keyboard tips on a phone */
+    const W = (t) => new Set(String(t).toLowerCase().replace(/[^a-z\s]/g, ' ').split(/\s+/).filter((w) => w.length > 3));
+    const hw = how && HOWTO[ex.type] ? W(HOWTO[ex.type][0]) : new Set();
+    const touch = window.matchMedia && matchMedia('(pointer:coarse)').matches;
+    const keep = ex.instructions.split(/(?<=[.!?])\s+/).filter((sn) => {
+      if (touch && /press space|arrow keys|keyboard/i.test(sn)) return false;
+      const w = W(sn); if (!w.size || !hw.size) return true;
+      let c = 0; w.forEach((x) => { if (hw.has(x)) c++; });
+      return c / w.size < 0.6;
+    });
+    if (keep.length) ps.append(el('p', 'meta', keep.join(' ')));
+  }
   if (hwCode) TCH.opened(hwCode);
   /* class link: the student picks their name from the teacher's list (remembered in this browser); hwWho = {sid, name} or null */
   let hwWho = null;
@@ -1686,7 +1698,7 @@ function startPlayer() {
       }
       const o = el('div', 'fin');
       const box = el('div', 'box');
-      box.append(el('p', 'big', great ? '🎉' : '👍'), el('h2', '', great ? 'Great job!' : 'Nice try!'));
+      box.append(Object.assign(el('img', 'bigicon'), { src: '../assets/icons/' + (great ? 'cup' : 'like') + '.svg', alt: '', width: 64, height: 64 }), el('h2', '', great ? 'Great job!' : 'Nice try!'));
       if (sc) {
         const st = el('div', 'stats');
         const stat = (v, l) => { const d = el('div', 'stat'); d.append(el('b', '', v), el('span', '', l)); return d; };
