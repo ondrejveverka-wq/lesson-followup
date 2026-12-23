@@ -773,7 +773,8 @@ ${secs.join('\n')}
 <p>English teacher. I offer English classes.</p>${czs('Učitel angličtiny. Nabízím lekce angličtiny.')}
 <p class="about-btns"><a class="about-btn" href="tel:+420736490782">Call me</a> <a class="about-btn" href="#classes">About classes</a> <a class="about-btn" href="${M}?subject=Question%20about%20Lesson%20Follow%20Up">Ask a question</a> <a class="about-btn" href="${M}?subject=Mistake%20in%20an%20exercise">Report a mistake in an exercise</a> <a class="about-btn" href="${M}?subject=Lesson%20pack">Ask about a lesson pack</a></p>${czs('Zavolat \u00b7 O lekc\u00edch · Položit dotaz · Nahlásit chybu v cvičení · Zeptat se na balíček lekcí')}
 
-<h2 id="classes">About classes</h2>${czs('O lekc\u00edch')}
+<div id="classes" class="cls-box" hidden>
+<h2>About classes</h2>${czs('O lekc\u00edch')}
 <ul class="cls-list">
 <li><b>Price:</b> 400 CZK for one hour.${czs('Cena: 400 K\u010d za hodinu.')}</li>
 <li><b>Time:</b> up to discussion, we find what suits you.${czs('Term\u00edn: dohodou, p\u0159izp\u016fsob\u00edme se v\u00e1m.')}</li>
@@ -792,6 +793,8 @@ ${secs.join('\n')}
 </form>${czs('Jm\u00e9no, e-mail, telefon (nepovinn\u011b) a zpr\u00e1va: napi\u0161te n\u00e1m, jakou m\u00e1te \u00farove\u0148, c\u00edle a kdy se v\u00e1m hod\u00ed. Odpov\u00edm e-mailem.')}
 <p class="cls-note">Your message goes to my e-mail only. I use your address just to reply. See <a href="../privacy.html">privacy</a>.</p>
 <script>(function(){var f=document.getElementById('clsform');if(!f)return;var m=document.getElementById('clsmsg');f.addEventListener('submit',function(e){e.preventDefault();if(f.botcheck.checked)return;var b=f.querySelector('button');b.disabled=true;m.textContent='Sending...';var d={access_key:'076182cf-8546-4cfe-be8f-e8f8f6f88a89',subject:'English classes: '+f.name.value,from_name:'Lesson Follow Up website',name:f.name.value,email:f.email.value,phone:f.phone.value,message:f.message.value,botcheck:''};fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){if(j&&j.success){m.textContent='Thank you, I will write back soon. / D\u011bkuji, brzy se ozvu.';f.reset()}else{throw 0}}).catch(function(){m.textContent='Sending failed. Please e-mail onrejveverka@gmail.com or call +420 736 490 782.';b.disabled=false});});})();</script>
+</div>
+<script>(function(){var b=document.getElementById('classes'),l=document.querySelector('a[href="#classes"]');if(!b)return;function open(){b.hidden=false;b.scrollIntoView({behavior:'smooth',block:'start'})}if(l)l.addEventListener('click',function(e){e.preventDefault();if(b.hidden)open();else b.hidden=true});if(location.hash==='#classes')open()})();</script>
 <p><b>Phone:</b> <a href="tel:+420736490782">+420 736 490 782</a>${czs('Telefon')}</p>
 <p><b>E-mail:</b> <a href="${M}">onrejveverka@gmail.com</a></p>
 <p><a href="how-it-works.html">How the website works</a> · <a href="topics.html">Topics</a> · <a href="../privacy.html">Privacy</a></p></main>`)
