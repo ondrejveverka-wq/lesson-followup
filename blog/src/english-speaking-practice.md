@@ -51,6 +51,30 @@ When you freeze, here is what helps me:
 
 So the rule is not "mistakes never matter". It is: **don't wait for perfect, and if someone looks confused, say it again in simpler words.** Bad grammar can be fixed later. Silence can't.
 
+## English speaking practice with AI voice mode
+
+Here is one more idea, and I know many people hate it. I still think it is one of the best ways to practise. Turn on the **voice mode** of an AI app (Claude, ChatGPT or Gemini) and just talk. They speak your native language almost certainly, and they speak English fluently. Talk about random things that happened to you, or about an idea you want to say, or ask it to speak more slowly. It never gets tired, and it never cares about your mistakes.
+
+How to switch voice mode on, from the official help pages:
+
+- **Claude:** open the Claude app, tap the voice mode icon (a sound wave next to the microphone) in the text box, choose a voice and start speaking. On the web, click the sound wave symbol in the lower right corner of the chat. ([Claude Help Center](https://support.claude.com/en/articles/11101966-use-voice-mode))
+- **ChatGPT:** in the ChatGPT app, tap **Voice** and start talking. ([OpenAI Help Center](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt))
+- **Gemini:** open the Gemini app on your phone and tap **Live** at the bottom (or swipe left). Gemini Live is not in the web app. ([Gemini Help](https://support.google.com/gemini/answer/15274899?hl=en&co=GENIE.Platform%3DAndroid))
+
+Apps change their buttons from time to time, so if you can't find it, check the help page. Voice conversations can count towards your plan's usage limits.
+
+Type your level and a topic below, copy a prompt, paste it into the app (type it, then switch on voice mode) and start talking:
+
+::: prompts
+field: level | Your English level (A1, A2, B1, B2 or C1) | A2
+field: topic | Topic or situation (for example: my weekend, ordering food, a job interview) | my weekend
+field: stop | A word that ends the practice (not "stop", it may interrupt the AI) | practice over
+prompt: Prompt 1: a free conversation, then the mistakes || Hi! I am a student of English and my level is {level}. Please have a spoken conversation with me about: {topic}. Speak slowly and clearly, with words and sentences that fit my level. Keep asking me questions, one at a time, and I will keep answering. Do not correct me while we talk. If I get stuck, you can explain a word briefly in Czech. When I say "{stop}", look back at our whole conversation, list all the mistakes I made, and give me suggestions for how to improve.
+prompt: Prompt 2: a role-play, then the mistakes || Hi! I am a student of English and my level is {level}. Let's practise a real situation: {topic}. You play the other person and I play myself. Speak slowly and keep to my level. Stay in the role and keep the conversation going with questions. Do not correct me during the role-play. When I say "{stop}", step out of the role, list all the mistakes I made, and show me better ways to say those things.
+:::
+
+A small tip from me as a teacher: if you say "stop" in the middle of a voice chat, the AI may think you want it to stop talking. That is why the box above lets you choose another word.
+
 ## Free English speaking practice for every level
 
 You don't need a partner to start English speaking practice. Say the answers out loud, in full sentences. On this site, the speaking exercises give you the questions:

@@ -47,6 +47,30 @@ Když zamrznete, mně pomáhá tohle:
 
 Pravidlo tedy není „chyby nikdy nevadí“. Je to: **nečekejte na dokonalost, a když se někdo tváří zmateně, řekněte to znovu jednoduššími slovy.** Špatnou gramatiku lze opravit později. Mlčení ne.
 
+## Mluvení anglicky s AI ve hlasovém režimu
+
+Tady je ještě jeden nápad a vím, že ho spousta lidí nesnáší. Přesto si myslím, že je to jeden z nejlepších způsobů, jak mluvení procvičovat. Zapněte **hlasový režim** AI aplikace (Claude, ChatGPT nebo Gemini) a prostě mluvte. Mluví téměř určitě vaším jazykem a plynule anglicky. Povídejte si o náhodných věcech, které se vám staly, o nápadu, který chcete říct, nebo ji požádejte, ať mluví pomaleji. Nikdy se neunaví a nikdy ji nezajímají vaše chyby.
+
+Jak hlasový režim zapnout, podle oficiálních nápověd:
+
+- **Claude:** otevřete aplikaci Claude, v textovém poli klepněte na ikonu hlasového režimu (vlnka zvuku vedle mikrofonu), vyberte hlas a začněte mluvit. Na webu klikněte na symbol vlnky v pravém dolním rohu chatu. ([nápověda Claude](https://support.claude.com/en/articles/11101966-use-voice-mode))
+- **ChatGPT:** v aplikaci ChatGPT klepněte na **Voice** a začněte mluvit. ([nápověda OpenAI](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt))
+- **Gemini:** otevřete aplikaci Gemini v telefonu a dole klepněte na **Live** (nebo přejeďte doleva). Gemini Live není ve webové aplikaci. ([nápověda Gemini](https://support.google.com/gemini/answer/15274899?hl=en&co=GENIE.Platform%3DAndroid))
+
+Aplikace občas mění tlačítka, takže když je nenajdete, podívejte se do nápovědy. Hlasové konverzace se mohou počítat do limitů vašeho tarifu.
+
+Napište níže svou úroveň a téma, zkopírujte prompt, vložte ho do aplikace (napište ho, pak zapněte hlasový režim) a začněte mluvit. Prompty jsou anglicky, aby vám AI odpovídala anglicky:
+
+::: prompts
+field: level | Vaše úroveň angličtiny (A1, A2, B1, B2 nebo C1) | A2
+field: topic | Téma nebo situace (například: můj víkend, objednávání jídla, pracovní pohovor) | my weekend
+field: stop | Slovo, kterým cvičení ukončíte (ne „stop“, může AI přerušit) | practice over
+prompt: Prompt 1: volná konverzace, pak chyby || Hi! I am a student of English and my level is {level}. Please have a spoken conversation with me about: {topic}. Speak slowly and clearly, with words and sentences that fit my level. Keep asking me questions, one at a time, and I will keep answering. Do not correct me while we talk. If I get stuck, you can explain a word briefly in Czech. When I say "{stop}", look back at our whole conversation, list all the mistakes I made, and give me suggestions for how to improve.
+prompt: Prompt 2: hraní role, pak chyby || Hi! I am a student of English and my level is {level}. Let's practise a real situation: {topic}. You play the other person and I play myself. Speak slowly and keep to my level. Stay in the role and keep the conversation going with questions. Do not correct me during the role-play. When I say "{stop}", step out of the role, list all the mistakes I made, and show me better ways to say those things.
+:::
+
+Malá rada od učitele: když uprostřed hlasového chatu řeknete „stop“, AI si může myslet, že má přestat mluvit. Proto si v rámečku výše můžete zvolit jiné slovo.
+
 ## Bezplatné procvičování mluvení anglicky pro každou úroveň
 
 Na začátek nepotřebujete partnera. Říkejte odpovědi nahlas, celými větami. Na tomto webu vám cvičení na mluvení dají otázky:

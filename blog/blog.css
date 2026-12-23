@@ -42,3 +42,8 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 .toc{margin:1.4em 0;padding:14px 20px;background:#fff;border:1.5px solid var(--line);border-radius:12px;font-size:16px}
 .toc b{display:block;margin-bottom:4px}.toc ol{margin:0;padding-left:1.3em}.toc li{margin:.15em 0}
 h2[id]{scroll-margin-top:16px}
+
+.pb{margin:1.4em 0;padding:16px 18px;background:var(--paper2);border:2px solid var(--yellow-d);border-radius:12px}
+.pb label{display:block;font-weight:700;font-size:15px;margin:0 0 12px}.pb input{display:block;width:100%;margin-top:5px;padding:10px 12px;font:inherit;font-weight:400;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink)}
+.pp{margin-top:14px;padding-top:6px;border-top:1px dashed var(--yellow-d)}.pp h3{margin:8px 0}.pp pre{white-space:pre-wrap;word-wrap:break-word;margin:0 0 10px;padding:12px 14px;background:#fff;border:1px solid #d9cfb4;border-radius:8px;font:15px/1.5 'DM Sans',sans-serif}
+.pcopy{background:var(--yellow);border:2px solid var(--ink);border-radius:999px;padding:8px 18px;font:700 15px 'DM Sans',sans-serif;color:var(--ink);cursor:pointer}.pcopy:hover{background:var(--yellow-d)}
