@@ -10,7 +10,7 @@
         ['After the lesson, the <em>follow-up</em> starts.', 'The students go home. How much will they still remember next week?', 'Lesson Follow Up for teachers'],
         ['Photocopies. WhatsApp. <em>Forgotten.</em>', 'Homework that is slow to prepare and hard to check.', 'The problem'],
         ['One <em>link</em>. They practise on the phone.', 'Pick an exercise, send the link. No login, no app. Czech help can be switched on.', 'How it works'],
-        ['Hundreds of exercises, <em>ready</em> to send.', 'Levels A1 to C1: grammar, vocabulary, listening, spelling, short stories, plus business and hospital English.', 'The library'],
+        ['Over a thousand exercises, <em>ready</em> to send.', 'Levels A1 to C1: grammar, vocabulary, listening, spelling, short stories, plus business and hospital English.', 'The library'],
         ['Play it together: <em>Quiz Live</em>.', 'Show a QR code in class. Everyone joins on their phone and answers against the clock.', 'In the classroom'],
         ['See who did it, and <em>what</em> went wrong.', 'Give homework to a student and see done or not done, with the date. Open the history to see mistakes per exercise.', 'Your dashboard'],
         ['Try one exercise. <em>It is free.</em>', 'Free, no login. Made by an English teacher from his own lessons.', 'Start now']
@@ -19,7 +19,7 @@
         ['After the lesson, <em>practise</em> what you learned.', 'A few minutes with your coffee is enough.', 'Lesson Follow Up for students'],
         ['Without practice, new words <em>fade</em>.', 'A few minutes of practice after the lesson helps them stay.', 'The problem'],
         ['Open the <em>link</em>. Answer on your phone.', 'No login, no app. Switch on Czech help when you need it.', 'How it works'],
-        ['Hundreds of exercises at <em>your</em> level.', 'A1 to C1: grammar, vocabulary, listening, spelling, short stories, plus business and hospital English.', 'The library'],
+        ['Over a thousand exercises at <em>your</em> level.', 'A1 to C1: grammar, vocabulary, listening, spelling, short stories, plus business and hospital English.', 'The library'],
         ['Join the class game: <em>Quiz Live</em>.', 'Scan the QR code your teacher shows and answer against the clock.', 'In the classroom'],
         ['Fill your <em>coffee card</em>.', 'One bean for every exercise you finish. Keep your streak and review your mistakes.', 'Your progress'],
         ['Try one exercise. <em>It is free.</em>', 'Scan, or type the address.', 'Start now']
@@ -32,7 +32,7 @@
         ['Po hodině začíná <em>procvičování</em>.', 'Studenti odejdou domů. Kolik si budou pamatovat příští týden?', 'Lesson Follow Up pro učitele'],
         ['Xeroxy. WhatsApp. <em>Zapomenuto.</em>', 'Domácí úkol, který se těžko chystá a ještě hůř kontroluje.', 'Problém'],
         ['Jeden <em>odkaz</em>. Procvičují v mobilu.', 'Vyberete cvičení, pošlete odkaz. Bez přihlášení, bez aplikace. Českou nápovědu si zapnete.', 'Jak to funguje'],
-        ['Stovky cvičení <em>připravených</em> k poslání.', 'Úrovně A1 až C1: gramatika, slovní zásoba, poslech, pravopis, krátké příběhy, k tomu business a nemocniční angličtina.', 'Knihovna'],
+        ['Přes tisíc cvičení <em>připravených</em> k poslání.', 'Úrovně A1 až C1: gramatika, slovní zásoba, poslech, pravopis, krátké příběhy, k tomu business a nemocniční angličtina.', 'Knihovna'],
         ['Zahrajte si to společně: <em>Quiz Live</em>.', 'Ukažte ve třídě QR kód. Všichni se připojí z mobilu a odpovídají na čas.', 'Ve třídě'],
         ['Uvidíte, kdo to udělal a <em>v čem</em> chyboval.', 'Zadejte úkol studentovi a uvidíte hotovo / nehotovo s datem. V historii najdete chyby u každého cvičení.', 'Váš přehled'],
         ['Zkuste jedno cvičení. <em>Je zdarma.</em>', 'Zdarma, bez přihlášení. Vytvořil učitel angličtiny ze svých vlastních hodin.', 'Začněte hned']
@@ -41,7 +41,7 @@
         ['Po hodině si to <em>procvičte</em>.', 'Stačí pár minut s kávou.', 'Lesson Follow Up pro studenty'],
         ['Bez procvičování nová slovíčka <em>mizí</em>.', 'Pár minut cvičení po hodině pomůže, aby zůstala.', 'Problém'],
         ['Otevřete <em>odkaz</em>. Odpovídejte v mobilu.', 'Bez přihlášení, bez aplikace. Českou nápovědu si zapnete, když ji potřebujete.', 'Jak to funguje'],
-        ['Stovky cvičení na <em>vaší</em> úrovni.', 'A1 až C1: gramatika, slovní zásoba, poslech, pravopis, krátké příběhy, k tomu business a nemocniční angličtina.', 'Knihovna'],
+        ['Přes tisíc cvičení na <em>vaší</em> úrovni.', 'A1 až C1: gramatika, slovní zásoba, poslech, pravopis, krátké příběhy, k tomu business a nemocniční angličtina.', 'Knihovna'],
         ['Připojte se ke hře: <em>Quiz Live</em>.', 'Naskenujte QR kód, který ukáže učitel, a odpovídejte na čas.', 'Ve třídě'],
         ['Naplňte svou <em>kávovou kartičku</em>.', 'Jedno zrnko za každé dokončené cvičení. Držte sérii a opakujte své chyby.', 'Váš pokrok'],
         ['Zkuste jedno cvičení. <em>Je zdarma.</em>', 'Naskenujte, nebo napište adresu.', 'Začněte hned']
@@ -59,7 +59,7 @@
     function () { return CUP; },
     function () { return '<div class="mess" data-a style="--d:.3"><i></i><i></i><i></i><div class="bubble">“…?”</div></div>'; },
     phone,
-    function () { return '<div data-a style="--d:.3"><div class="big" id="cnt" data-to="715">0</div><div style="font-size:30px;font-family:Gelasio,serif">' + U[7] + '</div><div class="pills"><span class="pill">A1</span><span class="pill">A2</span><span class="pill">B1</span><span class="pill">B2</span><span class="pill">C1</span><span class="pill">🎧</span><span class="pill">✍️</span><span class="pill">💼</span></div></div>'; },
+    function () { return '<div data-a style="--d:.3"><div class="big" id="cnt" data-to="1020">0</div><div style="font-size:30px;font-family:Gelasio,serif">' + U[7] + ' · 45 ' + (lang === 'cz' ? 'celých lekcí' : 'whole lessons') + '</div><div class="pills"><span class="pill">A1</span><span class="pill">A2</span><span class="pill">B1</span><span class="pill">B2</span><span class="pill">C1</span><span class="pill">🎧</span><span class="pill">✍️</span><span class="pill">💼</span></div></div>'; },
     function () { var n = [['Anna', 92], ['Tomáš', 78], ['Eva', 61], ['Jakub', 44]]; return '<div class="board" data-a style="--d:.3"><div class="bh"><span>Quiz Live</span><span class="bt">10 s</span></div><div class="bq">She ___ here since 2019.</div><div class="bo"><i>A</i> has lived</div><div class="bo"><i>B</i> lived</div>' + n.map(function (r, i) { return '<div class="row"><b>' + (i + 1) + '. ' + r[0] + '</b><div class="bar" style="--w:' + r[1] * 1.9 + 'px;--d:' + (.8 + i * .25) + '"></div></div>'; }).join('') + '</div>'; },
     function () {
       if (who === 'students') { var c = ''; for (var i = 0; i < 8; i++) c += '<svg width="84" height="84" viewBox="0 0 100 100" style="opacity:' + (i < 5 ? 1 : .28) + '"><ellipse cx="50" cy="50" rx="30" ry="40" transform="rotate(35 50 50)" fill="' + (i < 5 ? '#6B4423' : '#E5D9B8') + '" stroke="#0E1A33" stroke-width="5"/><path d="M36 74C50 56 50 44 64 26" fill="none" stroke="' + (i < 5 ? '#F5C842' : '#fff') + '" stroke-width="5" stroke-linecap="round"/></svg>'; return '<div class="tbl" data-a style="--d:.3;text-align:center;padding:30px"><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px">' + c + '</div></div>'; }
@@ -78,8 +78,8 @@
   var slides = [].slice.call(stage.querySelectorAll('.slide')), cur = -1;
   var qrEl = document.getElementById('qr');
   if (qrEl && typeof qrcode === 'function') { var qr = qrcode(0, 'M'); qr.addData('https://lessonfollowup.com/practice/index.html?ref=slides-' + who); qr.make(); qrEl.innerHTML = qr.createSvgTag({ cellSize: 8, margin: 0, scalable: true }); }
-  /* the number on slide 4 is the real count: read it from the catalog, 715 is only the fallback */
-  var total = 715; try { fetch('../practice/catalog.json').then(function (r) { return r.json(); }).then(function (d) { if (d && d.length) total = d.length; }).catch(function () {}); } catch (e) {}
+  /* Same number as the Practice page header ("1020 exercises · 45 lessons", 23 Dec 2026). It counts the catalog (715) plus the exercises inside digital lessons, which catalog.json does not list, so update this by hand when the Practice number changes. */
+  var total = 1020;
   function count(el) { var to = total, t0 = performance.now(); (function f(t) { var p = Math.min(1, (t - t0) / 1800); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(f); })(t0); }
   function go(n) {
     n = Math.max(0, Math.min(slides.length - 1, n)); if (n === cur) return;
