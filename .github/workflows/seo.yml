@@ -4,7 +4,7 @@ name: SEO pages
 on:
   push:
     branches: [main]
-    paths: ['practice/**', 'digital/**', 'tools/seo/**', '!practice/e/**', '!digital/l/**']
+    paths: ['practice/**', 'digital/**', 'tools/seo/**', 'blog/src/**', 'tools/blog/**', '!practice/e/**', '!digital/l/**']
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,9 +17,10 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - run: node tools/seo/build.js
+      - run: node tools/blog/build.js
       - name: Commit if anything changed
         run: |
-          git add -A practice/e digital/l practice/all.html practice/level-*.html practice/type-*.html practice/topic-*.html practice/catalog.json sitemap.xml llms.txt
+          git add -A practice/e digital/l practice/all.html practice/level-*.html practice/type-*.html practice/topic-*.html practice/catalog.json sitemap.xml llms.txt blog
           if git diff --cached --quiet; then echo "Nothing to update"; exit 0; fi
           git config user.name "seo-build"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update exercise pages, sitemap and llms.txt"
