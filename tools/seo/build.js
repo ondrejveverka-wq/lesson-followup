@@ -769,11 +769,31 @@ ${secs.join('\n')}
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="how-it-works.html">How the website works</a></p><h1>Contact</h1>${czs('Kontakt')}
 <h2>Ondřej Veverka</h2>
 <p>English teacher. I offer English classes.</p>${czs('Učitel angličtiny. Nabízím lekce angličtiny.')}
-<p class="about-btns"><a class="about-btn" href="tel:+420736490782">Call me</a> <a class="about-btn" href="${M}?subject=English%20classes">Ask about classes</a> <a class="about-btn" href="${M}?subject=Question%20about%20Lesson%20Follow%20Up">Ask a question</a> <a class="about-btn" href="${M}?subject=Mistake%20in%20an%20exercise">Report a mistake in an exercise</a> <a class="about-btn" href="${M}?subject=Lesson%20pack">Ask about a lesson pack</a></p>${czs('Zavolat \u00b7 Zeptat se na lekce · Položit dotaz · Nahlásit chybu v cvičení · Zeptat se na balíček lekcí')}
+<p class="about-btns"><a class="about-btn" href="tel:+420736490782">Call me</a> <a class="about-btn" href="#classes">About classes</a> <a class="about-btn" href="${M}?subject=Question%20about%20Lesson%20Follow%20Up">Ask a question</a> <a class="about-btn" href="${M}?subject=Mistake%20in%20an%20exercise">Report a mistake in an exercise</a> <a class="about-btn" href="${M}?subject=Lesson%20pack">Ask about a lesson pack</a></p>${czs('Zavolat \u00b7 O lekc\u00edch · Položit dotaz · Nahlásit chybu v cvičení · Zeptat se na balíček lekcí')}
+
+<h2 id="classes">About classes</h2>${czs('O lekc\u00edch')}
+<ul class="cls-list">
+<li><b>Price:</b> 400 CZK for one hour.${czs('Cena: 400 K\u010d za hodinu.')}</li>
+<li><b>Time:</b> up to discussion, we find what suits you.${czs('Term\u00edn: dohodou, p\u0159izp\u016fsob\u00edme se v\u00e1m.')}</li>
+<li><b>Regular feedback</b> on how you are doing.${czs('Pravideln\u00e1 zp\u011btn\u00e1 vazba.')}</li>
+<li><b>Regular follow-up</b> after every class.${czs('Pravideln\u00fd follow-up po lekc\u00edch.')}</li>
+<li><b>Unlimited access to this website</b>, all exercises and lessons.${czs('Neomezen\u00fd p\u0159\u00edstup na tento web.')}</li>
+</ul>
+<h3>Ask about classes</h3>${czs('Napi\u0161te mi')}
+<form id="clsform" class="cls-form" autocomplete="on">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+<label>Your e-mail<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+<label>Phone (optional)<input name="phone" type="tel" maxlength="30" autocomplete="tel"></label>
+<label>Your message (your level, goals, best times)<textarea name="message" required rows="4" maxlength="1500"></textarea></label>
+<button type="submit" class="about-btn">Send</button> <span id="clsmsg" role="status"></span>
+</form>${czs('Jm\u00e9no, e-mail, telefon (nepovinn\u011b) a zpr\u00e1va: napi\u0161te n\u00e1m, jakou m\u00e1te \u00farove\u0148, c\u00edle a kdy se v\u00e1m hod\u00ed. Odpov\u00edm e-mailem.')}
+<p class="cls-note">Your message goes to my e-mail only. I use your address just to reply. See <a href="../privacy.html">privacy</a>.</p>
+<script>(function(){var f=document.getElementById('clsform');if(!f)return;var m=document.getElementById('clsmsg');f.addEventListener('submit',function(e){e.preventDefault();if(f.botcheck.checked)return;var b=f.querySelector('button');b.disabled=true;m.textContent='Sending...';var d={access_key:'076182cf-8546-4cfe-be8f-e8f8f6f88a89',subject:'English classes: '+f.name.value,from_name:'Lesson Follow Up website',name:f.name.value,email:f.email.value,phone:f.phone.value,message:f.message.value,botcheck:''};fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){if(j&&j.success){m.textContent='Thank you, I will write back soon. / D\u011bkuji, brzy se ozvu.';f.reset()}else{throw 0}}).catch(function(){m.textContent='Sending failed. Please e-mail onrejveverka@gmail.com or call +420 736 490 782.';b.disabled=false});});})();</script>
 <p><b>Phone:</b> <a href="tel:+420736490782">+420 736 490 782</a>${czs('Telefon')}</p>
 <p><b>E-mail:</b> <a href="${M}">onrejveverka@gmail.com</a></p>
 <p><a href="how-it-works.html">How the website works</a> · <a href="topics.html">Topics</a> · <a href="../privacy.html">Privacy</a></p></main>`)
-    .replace('</head>', '<style>.about-btns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}html:not(.zz) body[data-sec] main .about-btn,html:not(.zz) body[data-sec] main .about-btn:visited{display:inline-block;padding:10px 18px;border-radius:999px;background:#F5C842;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;font-weight:700;text-decoration:none;border:1.5px solid #D9B968}.about-todo{padding:14px 16px;border:1.5px dashed #C9A45C;border-radius:14px;color:#8a6d2f;background:rgba(245,200,66,.12)}</style></head>');
+    .replace('</head>', '<style>.cls-list{padding-left:20px;line-height:1.7}.cls-form{display:grid;gap:12px;max-width:520px;margin:12px 0;position:relative}.cls-form label{display:grid;gap:4px;font-weight:600}.cls-form input,.cls-form textarea{font:inherit;padding:10px 12px;border:1.5px solid #D9B968;border-radius:12px;background:#FFFDF6;color:#0E1A33}.cls-note{font-size:14px}.about-btns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}html:not(.zz) body[data-sec] main .about-btn,html:not(.zz) body[data-sec] main .about-btn:visited{display:inline-block;padding:10px 18px;border-radius:999px;background:#F5C842;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;font-weight:700;text-decoration:none;border:1.5px solid #D9B968}.about-todo{padding:14px 16px;border:1.5px dashed #C9A45C;border-radius:14px;color:#8a6d2f;background:rgba(245,200,66,.12)}</style></head>');
   W('practice/about.html', page);
 }
 for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|topic)-.*\.html$/.test(f) && !keepH.has(f)) fs.unlinkSync(path.join(ROOT, 'practice', f));
