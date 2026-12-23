@@ -87,7 +87,7 @@ Někde mezi B1 a C1 začnete v jazyce myslet. Pořád můžete hledat slovo, ale
 ## Co procvičovat po testu úrovně angličtiny
 
 - **A1-A2:** přítomný prostý čas, minulý prostý čas, každodenní slovní zásoba. Zkuste [cvičení A1](../practice/all.html#a1) a [cvičení A2](../practice/all.html#a2).
-- **B1:** [past simple, nebo present perfect](present-perfect-vs-past-simple.html), podmínky, frázová slovesa.
-- **B2-C1:** spojovací výrazy, kolokace, [formální e-maily](formal-email-in-english.html).
+- **B1:** past simple, nebo present perfect, podmínky, frázová slovesa.
+- **B2-C1:** spojovací výrazy, kolokace, formální e-maily.
 
 Učitelé mohou odkaz na test poslat novému studentovi před první hodinou jako bezplatný pětiminutový zařazovací test a pak úroveň potvrdit krátkým rozhovorem. Více: [Lesson Follow Up pro učitele](../practice/index.html).

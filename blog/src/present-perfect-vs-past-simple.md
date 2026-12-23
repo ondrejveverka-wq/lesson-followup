@@ -4,6 +4,7 @@ desc: Use the past simple for a finished time and the present perfect when the t
 keyword: present perfect vs past simple
 image: img/present-perfect-vs-past-simple-timeline.png
 imagealt: Present perfect vs past simple: finished time uses past simple, unfinished time or a result now uses present perfect
+draft: true
 level: B1 grammar
 date: 2026-12-23
 lead: Use the **past simple** when the time is finished ("I saw him yesterday"). Use the **present perfect** when the time is not finished or the result matters now ("I've seen him today", "I've lost my keys").

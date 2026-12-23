@@ -98,6 +98,7 @@ ${faqHtml}
 <section class="about">${t.about}</section>`;
 }
 for (const p of posts) {
+  if (p.draft === 'true') { const f = path.join(ROOT, `blog/${p.slug}.html`); if (fs.existsSync(f)) fs.unlinkSync(f); continue; } /* drafts are not built at all */
   const url = `${SITE}/blog/${p.slug}.html`, mins = Math.max(2, Math.round(words(md(p.body)) / 200)), cs = CS[p.slug];
   const rel = live.filter((x) => x.slug !== p.slug).slice(0, 3);
   const img = p.image ? `${SITE}/blog/${p.image}` : undefined;

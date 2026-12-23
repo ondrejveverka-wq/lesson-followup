@@ -4,6 +4,7 @@ desc: When to use do and when to use make in English, with the most common collo
 keyword: do vs make
 image: img/do-vs-make-collocations-cheat-sheet.png
 imagealt: Do vs make: common collocations such as do homework, make a mistake, make a decision
+draft: true
 level: A2-B1 vocabulary
 date: 2026-12-23
 lead: There is no perfect rule, so learn the phrases. But a rule of thumb gets you about 80 % of the way. **Make** creates or produces something new. **Do** is for tasks, work and activities.

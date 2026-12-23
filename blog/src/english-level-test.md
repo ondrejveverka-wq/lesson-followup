@@ -91,7 +91,7 @@ Czech learners are often **stronger in reading than in speaking**. You may under
 ## What to practise after your English level test
 
 - **A1-A2:** present simple, past simple, everyday vocabulary. Try the [A1 exercises](../practice/all.html#a1) and [A2 exercises](../practice/all.html#a2).
-- **B1:** [past simple or present perfect](present-perfect-vs-past-simple.html), conditionals, phrasal verbs.
-- **B2-C1:** linking words, collocations, [formal emails](formal-email-in-english.html).
+- **B1:** past simple or present perfect, conditionals, phrasal verbs.
+- **B2-C1:** linking words, collocations, formal emails.
 
 Teachers can send the test link to a new student before the first lesson as a free five-minute placement check, and then confirm the level in a short chat. More: [Lesson Follow Up for teachers](../practice/index.html).
