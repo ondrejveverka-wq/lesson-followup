@@ -78,7 +78,7 @@ function page({ title, desc, url, robots, ld, body, image }) {
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Gelasio:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="blog.css?v=8">
+<link rel="stylesheet" href="blog.css?v=9">
 <script>try{if(localStorage.getItem('lf-cz')==='1')document.documentElement.classList.add('cz-on')}catch(e){}</script>
 <script type="application/ld+json">${json(ld)}</script>
 </head><body>
