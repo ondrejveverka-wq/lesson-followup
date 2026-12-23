@@ -55,6 +55,15 @@ const cards = {
 <circle cx="640" cy="70" r="15" fill="#F5C842" stroke="#0E1A33" stroke-width="4"/>
 <text x="640" y="112" text-anchor="middle" font-family="DM Sans" font-weight="700" font-size="22" fill="#0E1A33">1.5 years ago: draw the point here</text></svg></div>
 <div class="brand">Lesson Follow Up<i>free exercise: past simple or present perfect?</i></div>`,
+  'english-listening-practice-chess-videos-to-films-ladder': `
+<h1>English listening practice: my ladder</h1><div class="sub">Start with something you love. English is just the vehicle.</div>
+<style>.st{position:absolute;border-radius:18px;padding:16px 24px}.st b{font:700 30px Gelasio,serif;display:block}.st span{font-size:23px}</style>
+<div class="st" style="left:56px;top:190px;width:330px;height:190px;background:#F5C842"><b>1. Chess videos</b><span>20 minutes, once or twice a day. I wanted chess, not English.</span></div>
+<div class="st" style="left:420px;top:150px;width:330px;height:230px;background:#FBF5E6;border:4px solid #0E1A33"><b>2. Films and series</b><span>English subtitles on, a topic I already know.</span></div>
+<div class="st navy" style="left:784px;top:110px;width:360px;height:270px"><b style="color:#F5C842">3. No translating</b><span>One day you notice you stopped thinking about English.</span></div>
+<svg width="1100" height="40" style="position:absolute;left:56px;top:380px"><path d="M10 20 L1070 20" stroke="#0E1A33" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/><path d="M1050 6 L1078 20 L1050 34" fill="none" stroke="#0E1A33" stroke-width="5" stroke-linecap="round"/></svg>
+<div class="sub" style="position:absolute;left:56px;top:440px">It feels like doing nothing for a long time. Then it feels like a miracle.</div>
+<div class="brand">Lesson Follow Up<i>free listening exercises: lessonfollowup.com/practice</i></div>`,
   'do-vs-make-collocations-cheat-sheet': `
 <h1>Do or make?</h1><div class="sub">Make creates something. Do is a task or an activity.</div>
 <style>.col{display:flex;gap:22px}.box{flex:1;border-radius:18px;padding:20px 26px;height:360px}.box h2{font:700 38px Gelasio,serif;margin-bottom:8px}.box li{list-style:none;font-size:27px;margin:6px 0}</style>
