@@ -284,6 +284,29 @@ const TOPIC_SECTIONS = [
   ['Grammar', 'The rules that make sentences correct.', ['Conditionals', 'Passive voice', 'Modal verbs', 'Articles', 'Prepositions', 'Reported speech', 'Relative clauses', 'Comparatives and superlatives', 'Question tags']],
   ['Words and phrases', 'Vocabulary that sounds natural.', ['Phrasal verbs', 'Linking words', 'Idioms', 'Collocations', 'Business English']],
 ];
+
+/* Czech help for the static pages (23 Dec 2026): shown only when the Czech help switch is on (class cz-on, see assets/footer.js). */
+const czs = (t) => `<span class="lfcz">${t}</span>`;
+const CZ_NAME = { 'Present simple': 'P\u0159\u00edtomn\u00fd \u010das prost\u00fd', 'Present continuous': 'P\u0159\u00edtomn\u00fd \u010das pr\u016fb\u011bhov\u00fd', 'Present perfect': 'P\u0159edp\u0159\u00edtomn\u00fd \u010das', 'Present perfect continuous': 'P\u0159edp\u0159\u00edtomn\u00fd \u010das pr\u016fb\u011bhov\u00fd', 'Past simple': 'Minul\u00fd \u010das prost\u00fd', 'Past perfect': 'P\u0159edminul\u00fd \u010das', 'Future forms': 'Budouc\u00ed \u010dasy', 'Conditionals': 'Podm\u00ednkov\u00e9 v\u011bty', 'Passive voice': 'Trpn\u00fd rod', 'Modal verbs': 'Mod\u00e1ln\u00ed slovesa', 'Articles': '\u010clen (a / an / the)', 'Prepositions': 'P\u0159edlo\u017eky', 'Reported speech': 'Nep\u0159\u00edm\u00e1 \u0159e\u010d', 'Relative clauses': 'Vzta\u017en\u00e9 v\u011bty', 'Comparatives and superlatives': 'St\u0159\u00eddov\u00e1n\u00ed p\u0159\u00eddavn\u00fdch jmen', 'Question tags': 'Dovětkové otázky (question tags)', 'Phrasal verbs': 'Fr\u00e1zov\u00e1 slovesa', 'Linking words': 'Spojovac\u00ed v\u00fdrazy', 'Idioms': 'Idiomy', 'Collocations': 'Slovn\u00ed spojen\u00ed (kolokace)', 'Business English': 'Obchodn\u00ed angli\u010dtina' };
+const CZ_INTRO = {
+  'Present perfect': 'P\u0159edp\u0159\u00edtomn\u00fd \u010das (have / has + minul\u00e9 p\u0159\u00ed\u010dest\u00ed) spojuje minulost se sou\u010dasnost\u00ed. Pou\u017e\u00edv\u00e1me ho pro \u017eivotn\u00ed zku\u0161enost (I have been to Italy), pro d\u011bj, kter\u00fd za\u010dal v minulosti a trv\u00e1 (I have lived here for ten years), a pro dokon\u010den\u00e9 d\u011bje s v\u00fdsledkem te\u010f (I have lost my keys). S p\u0159esn\u00fdm minul\u00fdm \u010dasem, jako yesterday nebo in 2019, ho nepou\u017e\u00edv\u00e1me: tam pat\u0159\u00ed minul\u00fd \u010das prost\u00fd.',
+  'Present perfect continuous': 'P\u0159edp\u0159\u00edtomn\u00fd \u010das pr\u016fb\u011bhov\u00fd (have / has been + -ing) popisuje \u010dinnost, kter\u00e1 za\u010dala v minulosti a st\u00e1le trv\u00e1 nebo pr\u00e1v\u011b skon\u010dila, a zd\u016fraz\u0148uje, jak dlouho: I have been waiting for an hour.',
+  'Past perfect': 'P\u0159edminul\u00fd \u010das (had + minul\u00e9 p\u0159\u00ed\u010dest\u00ed) popisuje d\u011bj, kter\u00fd se stal p\u0159ed jin\u00fdm okam\u017eikem v minulosti: When I arrived, the film had already started.',
+  'Past simple': 'Minul\u00fd \u010das prost\u00fd popisuje ukon\u010den\u00e9 d\u011bje v ukon\u010den\u00e9m \u010dase: I visited Prague last year. Pravideln\u00e1 slovesa maj\u00ed koncovku -ed (worked), nepravideln\u00e1 se m\u011bn\u00ed (went, saw, had). Ot\u00e1zky a z\u00e1pory tvo\u0159\u00edme s did / didn\u2019t + z\u00e1kladn\u00ed tvar: Did you see it? I didn\u2019t go.',
+  'Present simple': 'P\u0159\u00edtomn\u00fd \u010das prost\u00fd je pro zvyky, rutinu a obecn\u00e9 pravdy: I work in Brno. She works in Brno. U he / she / it p\u0159id\u00e1v\u00e1me -s, ot\u00e1zky a z\u00e1pory tvo\u0159\u00edme s do / does: Does she work here? He doesn\u2019t work here.',
+  'Present continuous': 'P\u0159\u00edtomn\u00fd \u010das pr\u016fb\u011bhov\u00fd (am / is / are + -ing) popisuje, co se d\u011bje te\u010f nebo kolem te\u010f, a pevn\u00e9 pl\u00e1ny: I am reading. We are meeting at six.',
+  'Conditionals': 'Podm\u00ednkov\u00e9 v\u011bty maj\u00ed if. Nult\u00fd typ: if + p\u0159\u00edtomn\u00fd, p\u0159\u00edtomn\u00fd (obecn\u00e9 pravdy). Prvn\u00ed: if + p\u0159\u00edtomn\u00fd, will (re\u00e1ln\u00e1 budoucnost). Druh\u00fd: if + minul\u00fd, would (nere\u00e1ln\u00e9 te\u010f). T\u0159et\u00ed: if + p\u0159edminul\u00fd, would have (nere\u00e1ln\u00e1 minulost).',
+  'Passive voice': 'Trpn\u00fd rod (be + minul\u00e9 p\u0159\u00ed\u010dest\u00ed) d\u00e1v\u00e1 na prvn\u00ed m\u00edsto d\u011bj nebo p\u0159edm\u011bt: The window was broken. Pou\u017e\u00edv\u00e1me ho, kdy\u017e nev\u00edme, kdo d\u011bj ud\u011blal, nebo to nen\u00ed d\u016fle\u017eit\u00e9.',
+  'Modal verbs': 'Mod\u00e1ln\u00ed slovesa (can, could, should, must, might, would) maj\u00ed za sebou z\u00e1kladn\u00ed tvar slovesa a nep\u0159id\u00e1vaj\u00ed -s: She can swim. You should rest. Vyjad\u0159uj\u00ed schopnost, radu, povinnost, svolen\u00ed a mo\u017enost.',
+  'Future forms': 'Will pou\u017eijeme pro rozhodnut\u00ed v okam\u017eiku mluven\u00ed a pro p\u0159edpov\u011bdi, going to pro pl\u00e1ny a pro v\u011bci, o kter\u00fdch vid\u00edme, \u017ee se stanou, a p\u0159\u00edtomn\u00fd \u010das pr\u016fb\u011bhov\u00fd pro domluven\u00e9 term\u00edny.',
+  'Articles': 'A / an pou\u017eijeme pro jeden z mnoha nebo p\u0159i prvn\u00ed zm\u00ednce, the kdy\u017e oba v\u00edme, o kter\u00e9m je \u0159e\u010d, a \u017e\u00e1dn\u00fd \u010dlen p\u0159i obecn\u00e9m mno\u017en\u00e9m \u010d\u00edsle a u nepo\u010d\u00edtateln\u00fdch podstatn\u00fdch jmen: I like music.',
+  'Prepositions': 'P\u0159edlo\u017eky ur\u010duj\u00ed \u010das, m\u00edsto a sm\u011br. \u010cas: at (at six), on (on Monday), in (in May, in 2019). M\u00edsto: at bod, in prostor, on povrch.',
+  'Reported speech': 'V nep\u0159\u00edm\u00e9 \u0159e\u010di se \u010das obvykle posune o krok zp\u011bt: \u201CI am tired\u201D se zm\u011bn\u00ed na She said she was tired. M\u011bn\u00ed se i z\u00e1jmena a \u010dasov\u00e9 v\u00fdrazy (today na that day).',
+  'Relative clauses': 'Vzta\u017en\u00e9 v\u011bty p\u0159id\u00e1vaj\u00ed informaci o podstatn\u00e9m jm\u00e9n\u011b: who pro lidi, which pro v\u011bci, that pro obojí, where pro m\u00edsta, whose pro vlastnictví. The man who lives next door is a doctor.',
+  'Comparatives and superlatives': 'Kr\u00e1tk\u00e1 p\u0159\u00eddavn\u00e1 jm\u00e9na p\u0159id\u00e1vaj\u00ed -er / -est (taller, the tallest), del\u0161\u00ed pou\u017e\u00edvaj\u00ed more / the most (more interesting, the most interesting). Nepravideln\u00e1: good, better, the best.',
+  'Question tags': 'Dov\u011btkov\u00e1 ot\u00e1zka je kr\u00e1tk\u00e1 ot\u00e1zka na konci v\u011bty, kter\u00e1 si ov\u011b\u0159uje nebo souhlas\u00ed. Kladn\u00e1 v\u011bta dostane z\u00e1pornou dov\u011btku a naopak: You like coffee, don\u2019t you? She isn\u2019t here, is she?',
+};
+const CZ_SEC = { 'Tenses': 'P\u0159\u00edtomn\u00fd, minul\u00fd a budouc\u00ed \u010das: jak se tvo\u0159\u00ed a kdy se pou\u017e\u00edvaj\u00ed. Ka\u017ed\u00fd obr\u00e1zek ukazuje, kdy se d\u011bj odehr\u00e1v\u00e1, s \u201Ete\u010f\u201C uprost\u0159ed.', 'Grammar': 'Pravidla, d\u00edky kter\u00fdm jsou v\u011bty spr\u00e1vn\u011b.', 'Words and phrases': 'Slovn\u00ed z\u00e1soba, kter\u00e1 zn\u00ed p\u0159irozen\u011b.', 'Themes and situations': 'Procvi\u010dte angli\u010dtinu na skute\u010dn\u00fdch situac\u00edch: cestov\u00e1n\u00ed, pr\u00e1ce, zdrav\u00ed, n\u00e1kupy a dal\u0161\u00ed.' };
 const keepH = new Set();
 for (const H of HUBS) {
   const url = `${SITE}/practice/${H.file}`;
@@ -303,8 +326,9 @@ for (const H of HUBS) {
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: H.title, desc: H.desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${esc(H.h1)}</h1>
-${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}
+${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}
 <p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. Teachers can send any exercise to students as a link or a QR code.</p>
+${czs(`${H.keys.length} interaktivních cvičení, zdarma, bez přihlášení, funguje na telefonu. Vytvořil Ondřej Veverka, učitel angličtiny, ze svých vlastních lekcí.`)}
 ${sections}
 <p>Other topics: ${relatedT.map((n) => `<a href="${topicFile(n)}">${esc(n)}</a>`).join(' · ')}</p>
 <p>By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')} · <a href="all.html">everything</a></p></main>`);
@@ -405,9 +429,9 @@ html.ecb-night body[data-sec] .gal .nm{color:#F2E6CA!important}html.ecb-night bo
   const used = new Set(TOPIC_SECTIONS.flatMap((g) => g[2]));
   const others = Object.keys(topicGroups).filter((n) => !used.has(n) && topicFile(n)).sort((a, b) => a.localeCompare(b));
   const item = (kind) => (n) => { const ks = topicGroups[n], ls = LEVELS.filter((L) => ks.some((k) => EX[k].level === L)); const full = (TOPIC_INTRO[n] || ''), first = full.split(/(?<=\.)\s/)[0], intro = first.length < 60 ? full : first;
-    return `<li data-n="${esc(n.toLowerCase())}"><a href="${topicFile(n)}"><span class="pic">${galArt(n, kind)}<span class="badge">${ks.length} exercises${ls.length ? ' \u00b7 ' + ls[0] + (ls.length > 1 ? '\u2013' + ls[ls.length - 1] : '') : ''}</span></span><span class="cap"><span class="nm">${esc(n)}</span>${intro ? `<span class="ds">${esc(cut(intro, 100))}</span>` : ''}</span></a></li>`; };
+    return `<li data-n="${esc(n.toLowerCase())}"><a href="${topicFile(n)}"><span class="pic">${galArt(n, kind)}<span class="badge">${ks.length} exercises${ls.length ? ' \u00b7 ' + ls[0] + (ls.length > 1 ? '\u2013' + ls[ls.length - 1] : '') : ''}</span></span><span class="cap"><span class="nm">${esc(n)}</span>${CZ_NAME[n] ? czs(esc(CZ_NAME[n])) : ''}${intro ? `<span class="ds">${esc(cut(intro, 100))}</span>` : ''}</span></a></li>`; };
   const TENSE_SUBS = [['Now', ['Present simple', 'Present continuous']], ['Past and now together', ['Present perfect', 'Present perfect continuous']], ['The past', ['Past simple', 'Past perfect']], ['The future', ['Future forms']]];
-  const sec = (t, d, inner) => `<section class="tp-sec"><h2>${esc(t)}</h2><p>${esc(d)}</p>${inner}</section>`;
+  const sec = (t, d, inner) => `<section class="tp-sec"><h2>${esc(t)}</h2><p>${esc(d)}</p>${CZ_SEC[t] ? `<p class="lfcz">${esc(CZ_SEC[t])}</p>` : ''}${inner}</section>`;
   const gal = (ns, kind) => `<ul class="gal">${ns.filter(topicFile).map(item(kind)).join('')}</ul>`;
   const g2 = TOPIC_SECTIONS[1], g3 = TOPIC_SECTIONS[2];
   const secs = [sec('Tenses', 'Each picture shows when it happens, with now in the middle.', gal(TENSE_SUBS.flatMap((x) => x[1]), 'tense')),
@@ -424,6 +448,7 @@ html.ecb-night body[data-sec] .gal .nm{color:#F2E6CA!important}html.ecb-night bo
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n' + TOPICS_CSS }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><h1>Topics</h1>
 <p class="lead">Tenses, grammar and words. Each topic page starts with the rule in a few sentences, then lists short exercises by level, A1 to C1. Free, no login.</p>
+${czs('Časy, gramatika a slovíčka. Každá stránka tématu začíná pravidlem v pár větách a pak řadí krátká cvičení podle úrovně A1 až C1. Zdarma, bez přihlášení.')}
 <div class="tp-find"><input id="tpq" type="search" placeholder="Find a topic, e.g. present perfect" aria-label="Find a topic" autocomplete="off"><span>${total} topics</span></div>
 <p class="tp-none" id="tpn">No topic with that name. Try \u201Cpast\u201D or \u201Cphrasal\u201D, or <a href="all.html">see all exercises</a>.</p>
 ${secs.join('\n')}
@@ -469,18 +494,16 @@ ${secs.join('\n')}
 }
 /* ---------- 3e. practice/about.html: about the teacher + contact (23 Dec 2026). Only facts already on the site; his own lines are still missing ---------- */
 {
-  const url = SITE + '/practice/about.html', title = 'About Ondřej Veverka and how to contact him · Lesson Follow Up', desc = 'Lesson Follow Up is made by Ondřej Veverka, an English teacher, from the lessons he teaches every week. Write to him with a question, a mistake you found or a lesson pack idea.';
-  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'About Ondřej Veverka', description: desc, url, inLanguage: 'en', author: AUTHOR, publisher: PUB, mainEntity: AUTHOR }, crumbs([['Practice', SITE + '/practice/index.html'], ['About and contact', url]])] };
+  const url = SITE + '/practice/about.html', title = 'Contact Ondřej Veverka, English teacher · Lesson Follow Up', desc = 'Contact Ondřej Veverka, an English teacher who offers English classes and makes Lesson Follow Up. Ask about classes, send a question or report a mistake.';
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'Contact Ondřej Veverka', description: desc, url, inLanguage: 'en', author: AUTHOR, publisher: PUB, mainEntity: AUTHOR }, crumbs([['Practice', SITE + '/practice/index.html'], ['About and contact', url]])] };
   const M = 'mailto:onrejveverka@gmail.com';
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
-    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="how-it-works.html">How the website works</a></p><h1>About me</h1>
-<p>Hello, I am <b>Ondřej Veverka</b>, an English teacher. I make Lesson Follow Up from the lessons I teach every week, so the exercises are the ones my own students practise. There are ${slugs.length} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced), and they are free.</p>
-<h2>Write to me</h2>
-<p>Pick what fits:</p>
-<p class="about-btns"><a class="about-btn" href="${M}?subject=Question%20about%20Lesson%20Follow%20Up">Ask a question</a> <a class="about-btn" href="${M}?subject=Mistake%20in%20an%20exercise">Report a mistake in an exercise</a> <a class="about-btn" href="${M}?subject=Lesson%20pack">Ask about a lesson pack</a></p>
-<p>Or write directly to <a href="${M}">onrejveverka@gmail.com</a>.</p>
-<h2>More</h2>
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="how-it-works.html">How the website works</a></p><h1>Contact</h1>${czs('Kontakt')}
+<h2>Ondřej Veverka</h2>
+<p>English teacher. I offer English classes.</p>${czs('Učitel angličtiny. Nabízím lekce angličtiny.')}
+<p class="about-btns"><a class="about-btn" href="${M}?subject=English%20classes">Ask about classes</a> <a class="about-btn" href="${M}?subject=Question%20about%20Lesson%20Follow%20Up">Ask a question</a> <a class="about-btn" href="${M}?subject=Mistake%20in%20an%20exercise">Report a mistake in an exercise</a> <a class="about-btn" href="${M}?subject=Lesson%20pack">Ask about a lesson pack</a></p>${czs('Zeptat se na lekce · Položit dotaz · Nahlásit chybu v cvičení · Zeptat se na balíček lekcí')}
+<p><b>E-mail:</b> <a href="${M}">onrejveverka@gmail.com</a></p>
 <p><a href="how-it-works.html">How the website works</a> · <a href="topics.html">Topics</a> · <a href="../privacy.html">Privacy</a></p></main>`)
     .replace('</head>', '<style>.about-btns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}html:not(.zz) body[data-sec] main .about-btn,html:not(.zz) body[data-sec] main .about-btn:visited{display:inline-block;padding:10px 18px;border-radius:999px;background:#F5C842;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;font-weight:700;text-decoration:none;border:1.5px solid #D9B968}.about-todo{padding:14px 16px;border:1.5px dashed #C9A45C;border-radius:14px;color:#8a6d2f;background:rgba(245,200,66,.12)}</style></head>');
   W('practice/about.html', page);
