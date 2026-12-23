@@ -363,7 +363,6 @@ ${secs.map(([t, d, ns]) => `<h2>${esc(t)}</h2><p>${esc(d)}</p><ul class="tgrid">
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="how-it-works.html">How the website works</a></p><h1>About me</h1>
 <p>Hello, I am <b>Ondřej Veverka</b>, an English teacher. I make Lesson Follow Up from the lessons I teach every week, so the exercises are the ones my own students practise. There are ${slugs.length} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced), and they are free.</p>
-<p class="about-todo" data-todo="about-me">[More about me goes here: a few lines in my own words, and a photo if I want one.]</p>
 <h2>Write to me</h2>
 <p>Pick what fits:</p>
 <p class="about-btns"><a class="about-btn" href="${M}?subject=Question%20about%20Lesson%20Follow%20Up">Ask a question</a> <a class="about-btn" href="${M}?subject=Mistake%20in%20an%20exercise">Report a mistake in an exercise</a> <a class="about-btn" href="${M}?subject=Lesson%20pack">Ask about a lesson pack</a></p>
