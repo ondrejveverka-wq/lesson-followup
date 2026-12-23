@@ -325,11 +325,68 @@ const TOPIC_FAQ = {
     ['Present simple or present continuous?', 'Present simple is for habits and facts (I drink coffee every day). Present continuous is for now (I am drinking coffee now). Czech: zvyk a fakta = present simple, pr\u00e1v\u011b te\u010f = present continuous.'],
   ], links: [['Present continuous', 'present continuous'], ['Past simple', 'past simple']] },
 };
-const wsFile = (n) => `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`;
+const tbl = (th, rows) => `<div class="pschart"><table><thead><tr>${th.map((x) => `<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr><th>${r[0]}</th>${r.slice(1).map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const FORM3 = ['', 'Affirmative (+)', 'Negative (\u2212)', 'Question (?)'];
+Object.assign(TOPIC_CHART, {
+  'Present continuous': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvo\u0159\u00ed')}
+${tbl(FORM3, [['I', 'I <b>am working</b>.', 'I <b>am not working</b>.', '<b>Am</b> I <b>working</b>?'], ['he / she / it', 'She <b>is working</b>.', 'She <b>isn\u2019t working</b>.', '<b>Is</b> she <b>working</b>?'], ['you / we / they', 'They <b>are working</b>.', 'They <b>aren\u2019t working</b>.', '<b>Are</b> they <b>working</b>?']])}
+<p><b>Spelling of -ing:</b> most verbs add <b>-ing</b> (work \u2192 working). Drop the silent -e (make \u2192 making). Double the last letter after one vowel (run \u2192 running, sit \u2192 sitting). -ie becomes -ying (lie \u2192 lying).</p>
+${czs('Pravopis -ing: v\u011bt\u0161ina sloves p\u0159id\u00e1 -ing (working). N\u011bm\u00e9 -e vypust\u00edme (making). Po kr\u00e1tk\u00e9 samohl\u00e1sce zdvoj\u00edme souhl\u00e1sku (running). -ie se m\u011bn\u00ed na -ying (lying).')}
+<p><b>Time words:</b> now, at the moment, today, this week, Look!, Listen!</p>`,
+  'Present perfect': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvo\u0159\u00ed')}
+${tbl(FORM3, [['I / you / we / they', 'I <b>have worked</b>.', 'I <b>haven\u2019t worked</b>.', '<b>Have</b> you <b>worked</b>?'], ['he / she / it', 'She <b>has worked</b>.', 'She <b>hasn\u2019t worked</b>.', '<b>Has</b> she <b>worked</b>?']])}
+<p><b>Past participle:</b> regular verbs add <b>-ed</b> (worked). Irregular verbs change: go \u2192 gone, see \u2192 seen, do \u2192 done, be \u2192 been, write \u2192 written.</p>
+${czs('Minul\u00e9 p\u0159\u00ed\u010dest\u00ed: pravideln\u00e1 slovesa maj\u00ed -ed (worked), nepravideln\u00e1 se m\u011bn\u00ed (gone, seen, done, been, written).')}
+<p><b>Time words:</b> ever, never, just, already, yet, for, since, so far, recently.</p>`,
+  'Past simple': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvo\u0159\u00ed')}
+${tbl(FORM3, [['all persons (regular verbs)', 'I <b>worked</b>.', 'I <b>didn\u2019t work</b>.', '<b>Did</b> you <b>work</b>?'], ['I / he / she / it (to be)', 'I <b>was</b> late.', 'I <b>wasn\u2019t</b> late.', '<b>Was</b> he late?'], ['you / we / they (to be)', 'We <b>were</b> late.', 'We <b>weren\u2019t</b> late.', '<b>Were</b> you late?']])}
+<p><b>Spelling of -ed:</b> most verbs add <b>-ed</b> (worked). After -e add <b>-d</b> (liked). Consonant + y becomes <b>-ied</b> (study \u2192 studied). Double the last letter after one vowel (stop \u2192 stopped). Irregular verbs change: go \u2192 went, see \u2192 saw, have \u2192 had.</p>
+${czs('Pravopis -ed: v\u011bt\u0161ina sloves p\u0159id\u00e1 -ed (worked), po -e jen -d (liked), souhl\u00e1ska + y m\u011bn\u00edme na -ied (studied), zdvojen\u00ed (stopped). Nepravideln\u00e1: went, saw, had. Po did u\u017e je z\u00e1kladn\u00ed tvar!')}
+<p><b>Time words:</b> yesterday, last week, two days ago, in 2019, when I was a child.</p>`,
+  'Past perfect': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvo\u0159\u00ed')}
+${tbl(FORM3, [['all persons', 'I <b>had worked</b>.', 'I <b>hadn\u2019t worked</b>.', '<b>Had</b> you <b>worked</b>?']])}
+<p><b>Use it</b> for the earlier of two past actions: <i>When I arrived, the film had already started.</i> (First the film started, then I arrived.)</p>
+${czs('Pou\u017eit\u00ed: d\u011bj, kter\u00fd se stal d\u0159\u00edv ne\u017e jin\u00fd minul\u00fd d\u011bj. Nejd\u0159\u00edv za\u010dal film, pak jsem p\u0159i\u0161el.')}
+<p><b>Time words:</b> already, just, never, by the time, before, after, when.</p>`,
+  'Future forms': `<h2>Chart: which form to use</h2>${czs('Tabulka: kterou formu pou\u017e\u00edt')}
+${tbl(['Form', 'Use', 'Example'], [['<b>will</b> + base verb', 'decisions now, predictions, offers, promises', 'I\u2019ll help you. It will be cold tomorrow.'], ['<b>be going to</b> + base verb', 'plans, and things we can see are about to happen', 'I\u2019m going to study tonight. Look at the clouds! It\u2019s going to rain.'], ['<b>present continuous</b>', 'fixed arrangements with a time or place', 'We\u2019re meeting Eva at six.'], ['<b>present simple</b>', 'timetables and schedules', 'The train leaves at 8:15.']])}
+<p><b>Negative and question:</b> I <b>won\u2019t</b> go. <b>Will</b> you come? \u2013 I\u2019m <b>not going to</b> go. <b>Are</b> you <b>going to</b> come?</p>
+${czs('Z\u00e1porn\u00e9 a ot\u00e1zka: won\u2019t / Will you ...? \u2013 I\u2019m not going to ... / Are you going to ...? Will = rozhodnut\u00ed te\u010f a p\u0159edpov\u011bdi, going to = pl\u00e1n, present continuous = domluven\u00fd term\u00edn.')}
+<p><b>Time words:</b> tomorrow, next week, soon, tonight, in two days, at the weekend.</p>`,
+});
+Object.assign(TOPIC_FAQ, {
+  'Present continuous': { q: [
+    ['Which verbs do not take -ing?', 'State verbs: know, like, love, want, need, understand, believe. We say I know, not I am knowing. Czech: slovesa stavu nemaj\u00ed -ing.'],
+    ['Present continuous or present simple?', 'Now or around now: I am working today. Habits and facts: I work in Brno. Czech: pr\u00e1v\u011b te\u010f = continuous, zvyk = simple.'],
+    ['Can it be about the future?', 'Yes, for fixed arrangements: We are meeting at six. Czech: domluven\u00fd term\u00edn.'],
+  ], mistakes: ['I am knowing the answer. \u2192 I know the answer.', 'I am agree. \u2192 I agree.', 'I am working here since May. \u2192 I have been working here since May.'], links: [['Present simple', 'present simple']] },
+  'Present perfect': { q: [
+    ['Present perfect or past simple?', 'With a finished time (yesterday, in 2019, last week) use the past simple. Without a finished time, or with ever, never, just, already, yet, use the present perfect. Czech: ur\u010dit\u00fd minul\u00fd \u010das = past simple.'],
+    ['For or since?', 'For + a length of time (for ten years). Since + a starting point (since 2015). Czech: for = jak dlouho, since = od kdy.'],
+    ['Been or gone?', 'She has been to Rome = she went and came back. She has gone to Rome = she is there now.'],
+  ], mistakes: ['I have seen him yesterday. \u2192 I saw him yesterday.', 'I live here since 2015. \u2192 I have lived here since 2015.', 'Did you ever go to London? \u2192 Have you ever been to London?'], links: [['Past simple', 'past simple']] },
+  'Past simple': { q: [
+    ['How do I make a question or a negative?', 'Use did / didn\u2019t + the base verb: Did you see it? I didn\u2019t go. Czech: po did je z\u00e1kladn\u00ed tvar slovesa, ne -ed.'],
+    ['Regular or irregular?', 'Regular verbs end in -ed (worked). Irregular verbs have their own form: go \u2192 went, see \u2192 saw, have \u2192 had. Learn the common ones.'],
+    ['Past simple or present perfect?', 'Finished time (yesterday, in 2019) = past simple. Life experience without a time (I have been to Italy) = present perfect.'],
+  ], mistakes: ['Did you went there? \u2192 Did you go there?', 'I didn\u2019t saw him. \u2192 I didn\u2019t see him.', 'Yesterday I have been at home. \u2192 Yesterday I was at home.'], links: [['Present perfect', 'present perfect'], ['Past perfect', 'past perfect']] },
+  'Past perfect': { q: [
+    ['Past perfect or past simple?', 'Use the past perfect for the earlier action only when the order matters: When I arrived, the film had started. If the order is clear from the story, the past simple is enough.'],
+    ['Do I need it with before and after?', 'Not always. After I finished, I left is fine. The past perfect helps when the order is not obvious.'],
+  ], mistakes: ['When I arrived, the film already started. \u2192 ... had already started.', 'I had went home. \u2192 I had gone home.'], links: [['Past simple', 'past simple'], ['Present perfect', 'present perfect']] },
+  'Future forms': { q: [
+    ['Will or going to?', 'Will for a decision at the moment of speaking, an offer or a prediction: I\u2019ll help you. Going to for a plan you already have, or when you can see it is about to happen: I\u2019m going to study tonight.'],
+    ['Which form for arrangements?', 'The present continuous: We are meeting at six. Czech: domluven\u00fd term\u00edn.'],
+    ['What about after if and when?', 'After if, when, as soon as, before use the present simple, not will: If it rains, we will stay home.'],
+  ], mistakes: ['If it will rain, we stay home. \u2192 If it rains, we will stay home.', 'I will to go. \u2192 I will go.', 'I go to the cinema tomorrow. \u2192 I\u2019m going to the cinema tomorrow.'], links: [['Present continuous', 'present continuous'], ['Present simple', 'present simple']] },
+});
+const WS_MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/worksheets/manifest.json'), 'utf8')); } catch (e) { return {}; } })();
+const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
+const wsFile = (n) => (WS_MAN[n] ? `assets/worksheets/${WS_MAN[n].file}` : `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`);
 const WS_IMAGES = {};
 const keepH = new Set();
 const WS_LD = {};
-HUBS.forEach((H) => { const tn = H.name.replace(/ exercises$/, ''); if (CZ_NAME[tn] && GRAMMAR_TOPICS.has(tn) && fs.existsSync(path.join(ROOT, wsFile(tn)))) { const u = `${SITE}/${wsFile(tn)}`; WS_LD[H.file] = { '@type': 'ImageObject', contentUrl: u, url: u, name: `${tn} worksheet, A1 to A2 (${CZ_NAME[tn]})`, description: `${tn} worksheet for A1 to A2: gap-fill sentences with the verb in brackets, made from the exercises on Lesson Follow Up. No answers on the picture.`, encodingFormat: 'image/png', width: 1240, height: 1754, creator: AUTHOR, creditText: 'Ond\u0159ej Veverka, Lesson Follow Up' }; } });
+HUBS.forEach((H) => { const tn = H.name.replace(/ exercises$/, ''); if (CZ_NAME[tn] && GRAMMAR_TOPICS.has(tn) && fs.existsSync(path.join(ROOT, wsFile(tn)))) { const u = `${SITE}/${wsFile(tn)}`; WS_LD[H.file] = { '@type': 'ImageObject', contentUrl: u, url: u, name: `${tn} worksheet, ${wsLvl(tn)} (${CZ_NAME[tn]})`, description: `${tn} worksheet for ${wsLvl(tn)}: sentences to complete, made from the exercises on Lesson Follow Up. No answers on the picture.`, encodingFormat: 'image/png', width: 1240, height: 1754, creator: AUTHOR, creditText: 'Ond\u0159ej Veverka, Lesson Follow Up' }; } });
 for (const H of HUBS) {
   const url = `${SITE}/practice/${H.file}`;
   const ld = { '@context': 'https://schema.org', '@graph': [
@@ -348,13 +405,13 @@ for (const H of HUBS) {
   const moreHtml = M ? `<div class="tmore"><h2>Examples</h2><ul>${M.examples.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p>${esc(M.signals)}</p>${M.vs ? `<p>${esc(M.vs)}</p>` : ''}<h2>Mistakes Czech speakers often make</h2><ul>${M.czech.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
   const czN = CZ_NAME[topicName], tens = czN && GRAMMAR_TOPICS.has(topicName);
   const wsPath = path.join(ROOT, wsFile(topicName)), hasWs = tens && fs.existsSync(wsPath);
-  const wsAlt = `${topicName} worksheet for A1 to A2: gap-fill sentences with the verb in brackets (${czN}), from Lesson Follow Up`;
+  const wsAlt = `${topicName} worksheet for ${wsLvl(topicName)}: sentences to complete (${czN}), from Lesson Follow Up`;
   const wsUrl = `${SITE}/${wsFile(topicName)}`;
-  if (hasWs) WS_IMAGES[H.file] = { loc: wsUrl, title: `${topicName} worksheet, A1 to A2 (${czN})`, caption: wsAlt };
+  if (hasWs) WS_IMAGES[H.file] = { loc: wsUrl, title: `${topicName} worksheet, ${wsLvl(topicName)} (${czN})`, caption: wsAlt };
   const chartHtml = (tens && TOPIC_CHART[topicName] ? `<div class="tmore tchart"><style>.pschart{overflow-x:auto}.pschart table{border-collapse:collapse;width:100%;font-size:16px}.pschart th,.pschart td{border:1.5px solid #D9B968;padding:8px 10px;text-align:left}.pschart thead th{background:rgba(245,200,66,.35)}.pschart tbody th{background:rgba(201,164,92,.16);font-weight:700}.wsheet{margin:18px 0}.wsheet img{width:min(100%,520px);height:auto;border:1.5px solid #D9B968;border-radius:10px;box-shadow:0 12px 28px -18px rgba(14,26,51,.55)}.wsheet figcaption{margin-top:8px;font-size:15px}</style>${TOPIC_CHART[topicName]}</div>` : '')
-    + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, A1 to A2, made from the exercises on this page (no answers). <a href="../${wsFile(topicName)}" download>Download the picture</a>, open it and print it (Ctrl or Cmd + P), or practise the same sentences online below.${czs('Pracovní list ke stažení. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
+    + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, ${wsLvl(topicName)}, made from the exercises on this page (no answers). <a href="../${wsFile(topicName)}" download>Download the picture</a>, open it and print it (Ctrl or Cmd + P), or practise the same sentences online below.${czs('Pracovní list ke stažení. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
   const FQ = tens && TOPIC_FAQ[topicName];
-  const faqHtml = FQ ? `<div class="tmore tfaq"><h2>Common questions</h2>${czs('Časté otázky')}${FQ.q.map((x) => `<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>`).join('')}<p><b>Compare:</b> ${FQ.links.map((l) => topicFile(l[0]) ? `<a href="${topicFile(l[0])}">${esc(l[0])}</a>` : '').filter(Boolean).join(' \u00b7 ')}</p></div>` : '';
+  const faqHtml = FQ ? `<div class="tmore tfaq"><h2>Common questions</h2>${czs('Časté otázky')}${FQ.q.map((x) => `<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>`).join('')}${FQ.mistakes && !M ? `<h3>Common mistakes</h3><ul>${FQ.mistakes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p><b>Compare:</b> ${FQ.links.map((l) => topicFile(l[0]) ? `<a href="${topicFile(l[0])}">${esc(l[0])}</a>` : '').filter(Boolean).join(' \u00b7 ')}</p></div>` : '';
   const hubTitle = tens && TOPIC_CHART[topicName] ? `${topicName} \u2013 cvi\u010den\u00ed (${czN.toLowerCase()}) \u00b7 rules, chart, worksheet \u00b7 Lesson Follow Up` : tens ? `${topicName} (${czN}): rules and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
   const hubH1 = tens ? `${H.h1} (${czN})` : H.h1;
   const hubDesc = tens ? `${topicName} (${czN}): the rule, ${TOPIC_CHART[topicName] ? 'a chart, ' : ''}${hasWs ? 'a free worksheet picture and ' : ''}${H.keys.length} interactive exercises from A1 to C1, with Czech help. Free, no login.` : H.desc;
