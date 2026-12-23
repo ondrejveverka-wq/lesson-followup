@@ -57,7 +57,7 @@
     }],
     [1, t('Start now', 'Začněte hned'), t('Try one exercise. <em>It is free.</em>', 'Zkuste jedno cvičení. <em>Je zdarma.</em>'), t('Scan the code or type the address.', 'Naskenujte kód nebo napište adresu.'), function () { return '<div data-a style="--d:.3"><div class="qrbox" id="qr"></div><div class="url">lessonfollowup.com</div></div>'; }]
   ];
-  var UI = [t('Prev', 'Zpět'), t('Next', 'Dál'), t('Auto-play', 'Automaticky'), t('Full screen', 'Celá obrazovka')];
+  var UI = [t('Previous slide', 'Předchozí snímek'), t('Next slide', 'Další snímek'), t('Play slides automatically', 'Spustit automatické přehrávání'), t('Full screen', 'Celá obrazovka'), t('Pause', 'Pozastavit')];
   var stage = document.getElementById('stage');
   S.forEach(function (s, i) {
     var el = document.createElement('section');
@@ -76,12 +76,13 @@
     n = Math.max(0, Math.min(slides.length - 1, n)); if (n === cur) return;
     if (cur >= 0) slides[cur].classList.remove('cur');
     cur = n; slides[n].classList.add('cur');
-    document.querySelector('#bar i').style.width = ((n + 1) / slides.length * 100) + '%';
+    [].forEach.call(document.querySelectorAll('#bar button'), function (d, k) { d.classList.toggle('done', k <= n); d.classList.toggle('now', k === n); d.setAttribute('aria-current', k === n ? 'step' : 'false'); });
+    var ct = document.getElementById('ct'); if (ct) ct.textContent = (n + 1) + ' / ' + slides.length;
     var c = slides[n].querySelector('#cnt'); if (c) count(c);
     history.replaceState(null, '', '#' + (n + 1));
     if (timer) { clearTimeout(timer); timer = null; } if (auto && n < slides.length - 1) timer = setTimeout(function () { go(cur + 1); }, sec);
   }
-  function setAuto(v) { auto = v; document.getElementById('auto').classList.toggle('on', v); if (timer) clearTimeout(timer); if (v) timer = setTimeout(function () { go(cur + 1); }, 1500); }
+  function setAuto(v) { auto = v; var ab = document.getElementById('auto'); ab.classList.toggle('on', v); ab.innerHTML = v ? '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>' : '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg>'; ab.setAttribute('aria-label', v ? UI[4] : UI[2]); ab.title = ab.getAttribute('aria-label'); if (timer) clearTimeout(timer); if (v) timer = setTimeout(function () { go(cur + 1); }, 1500); }
   /* narrow or tall windows (a phone, or the frame on the How it works page) get a portrait layout */
   function fit() { var pt = innerWidth < innerHeight * 0.85, W = pt ? 640 : 1280, H = pt ? Math.min(1500, Math.max(900, Math.round(640 * innerHeight / innerWidth))) : 720; stage.classList.toggle('pt', pt); stage.style.width = W + 'px'; stage.style.height = H + 'px'; stage.style.transform = 'translate(-50%,-50%) scale(' + Math.min(innerWidth / W, innerHeight / H) + ')'; }
   function fs() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen && document.documentElement.requestFullscreen(); }
@@ -94,16 +95,18 @@
     else if (e.key === 'Home') go(0); else if (e.key === 'End') go(slides.length - 1);
   });
   var tx = null; addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
-  addEventListener('touchend', function (e) { if (tx === null) return; var d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 40) go(cur + (d < 0 ? 1 : -1)); else if (!e.target.closest('#ui')) go(cur + 1); tx = null; });
+  addEventListener('touchend', function (e) { if (tx === null) return; var d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 40) go(cur + (d < 0 ? 1 : -1)); tx = null; });
   addEventListener('click', function (e) { if (e.target.closest('#ui') || 'ontouchstart' in window) return; go(cur + 1); });
   var ui = document.getElementById('ui');
-  ui.innerHTML = '<button id="prev">‹ ' + UI[0] + '</button><button id="next">' + UI[1] + ' ›</button><span class="sep"></span><button id="auto">▶ ' + UI[2] + '</button><button id="fs">⛶ ' + UI[3] + '</button><span class="sep"></span><a href="?lang=' + (L ? 'en' : 'cz') + '">' + (L ? 'EN' : 'CZ') + '</a>';
+  ui.innerHTML = '<button id="prev" aria-label="' + UI[0] + '" title="' + UI[0] + '"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4l-8 8 8 8"/></svg></button><button id="auto" aria-label="' + UI[2] + '" title="' + UI[2] + '"></button><button id="next" aria-label="' + UI[1] + '" title="' + UI[1] + '"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4l8 8-8 8"/></svg></button><span id="ct" aria-live="polite">1 / ' + slides.length + '</span><a href="?lang=' + (L ? 'en' : 'cz') + '" aria-label="' + (L ? 'English' : 'Česky') + '">' + (L ? 'EN' : 'CZ') + '</a><button id="fs" aria-label="' + UI[3] + '" title="' + UI[3] + '">⛶</button>';
+  var bar = document.getElementById('bar');
+  slides.forEach(function (_, k) { var d = document.createElement('button'); d.type = 'button'; d.setAttribute('aria-label', (k + 1) + ' / ' + slides.length); d.onclick = function (e) { e.stopPropagation(); go(k); }; bar.appendChild(d); });
   document.getElementById('prev').onclick = function (e) { e.stopPropagation(); go(cur - 1); };
   document.getElementById('next').onclick = function (e) { e.stopPropagation(); go(cur + 1); };
   document.getElementById('auto').onclick = function (e) { e.stopPropagation(); setAuto(!auto); };
   document.getElementById('fs').onclick = function (e) { e.stopPropagation(); fs(); };
   var hid; addEventListener('mousemove', function () { ui.classList.remove('hide'); clearTimeout(hid); hid = setTimeout(function () { ui.classList.add('hide'); }, 2500); });
   document.documentElement.lang = L ? 'cs' : 'en';
-  if (auto) document.getElementById('auto').classList.add('on');
+  setAuto(auto);
   go((parseInt(location.hash.slice(1), 10) || 1) - 1);
 })();
