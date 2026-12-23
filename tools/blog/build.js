@@ -17,12 +17,27 @@ const nice = (d, lang) => { const [y, m, x] = d.split('-').map(Number); return l
 function inline(s) {
   return esc(s).replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>');
 }
+/* ::: prompts block: "field: key | label | default" lines become text inputs, "prompt: title || text with {key}" lines become copyable prompts that update as the reader types */
+function promptBox(lines) {
+  const fields = [], prompts = [];
+  for (const l of lines) {
+    let m;
+    if ((m = l.match(/^field:\s*(\w+)\s*\|\s*(.+?)\s*\|\s*(.*)$/))) fields.push({ k: m[1], label: m[2], val: m[3] });
+    else if ((m = l.match(/^prompt:\s*(.+?)\s*\|\|\s*(.+)$/))) prompts.push({ t: m[1], x: m[2] });
+  }
+  return '<div class="pb">' + fields.map((f) => '<label>' + esc(f.label) + '<input type="text" data-k="' + f.k + '" value="' + esc(f.val) + '" autocomplete="off"></label>').join('') +
+    prompts.map((q) => '<div class="pp"><h3>' + esc(q.t) + '</h3><pre data-t="' + esc(q.x) + '"></pre><button type="button" class="pcopy">Copy prompt</button></div>').join('') + '</div>';
+}
+const PBJS = `<script>(function(){document.querySelectorAll('.pb').forEach(function(b){var ins=b.querySelectorAll('input'),pres=b.querySelectorAll('pre');function paint(){pres.forEach(function(p){var t=p.getAttribute('data-t');ins.forEach(function(i){t=t.split('{'+i.getAttribute('data-k')+'}').join(i.value.trim()||'[...]')});p.textContent=t})}ins.forEach(function(i){i.addEventListener('input',paint)});b.querySelectorAll('.pcopy').forEach(function(c){c.onclick=function(){var t=c.parentNode.querySelector('pre').textContent,done=function(){var o=c.textContent;c.textContent='Copied';setTimeout(function(){c.textContent=o},1500)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){})}else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){}a.remove()}}});paint()})})()</script>`;
 function md(src) {
-  const out = []; let list = [], para = [], box = null;
+  const out = []; let list = [], para = [], box = null, pb = null;
   const push = (h) => (box ? box : out).push(h);
   const flush = () => { if (para.length) { push('<p>' + inline(para.join(' ')) + '</p>'); para = []; } if (list.length) { push('<ul>' + list.map((x) => '<li>' + inline(x) + '</li>').join('') + '</ul>'); list = []; } };
   for (const raw of src.split('\n')) {
     const l = raw.trimEnd();
+    if (/^:::\s*prompts/.test(l)) { flush(); pb = []; continue; }
+    if (l === ':::' && pb) { out.push(promptBox(pb)); pb = null; continue; }
+    if (pb) { if (l.trim()) pb.push(l.trim()); continue; }
     if (/^:::\s*czech/.test(l)) { flush(); box = []; continue; }
     if (l === ':::' && box) { flush(); out.push('<aside class="czech"><b>Czech trap</b>' + box.join('') + '</aside>'); box = null; continue; }
     if (!l.trim()) { flush(); continue; }
@@ -62,7 +77,7 @@ function page({ title, desc, url, robots, ld, body, image }) {
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Gelasio:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="blog.css?v=2">
+<link rel="stylesheet" href="blog.css?v=3">
 <script>try{if(localStorage.getItem('lf-cz')==='1')document.documentElement.classList.add('cz-on')}catch(e){}</script>
 <script type="application/ld+json">${json(ld)}</script>
 </head><body>
@@ -114,7 +129,7 @@ for (const p of posts) {
 <div class="en">${view(p, 'en', mins, rel)}</div>
 ${cs ? `<div class="cs" lang="cs">${view(Object.assign({}, cs, { date: p.date, updated: p.updated, image: p.image, imagealt: cs.imagealt || p.imagealt }), 'cs', mins, rel)}</div>` : ''}
 ${rel.length ? `<section class="more"><h2>More to read</h2><ul>${rel.map((x) => `<li><a href="${x.slug}.html">${esc(x.title)}</a></li>`).join('')}</ul></section>` : ''}
-</article></main>${czjs}`;
+</article></main>${czjs}${/:::\s*prompts/.test(p.body) ? PBJS : ''}`;
   fs.writeFileSync(path.join(ROOT, `blog/${p.slug}.html`), page({ title: p.title + ' · Lesson Follow Up', desc: p.desc, url, robots: p.draft === 'true' ? 'noindex, nofollow' : 'index, follow, max-image-preview:large', ld, body, image: img }));
 }
 /* a small checklist like Rank Math's, printed on every build: keyword in title start, description, URL, first 10 % of text, a subheading, picture text; length, density, links, contents, pictures */
