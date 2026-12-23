@@ -318,6 +318,13 @@ const TOPIC_CHART = {
 ${czs('Pravopis koncovky -s: v\u011bt\u0161ina sloves p\u0159id\u00e1 -s (works). Po -s, -sh, -ch, -x, -o p\u0159id\u00e1me -es (watches, goes). Souhl\u00e1ska + y m\u011bn\u00edme na -ies (study \u2192 studies).')}
 <p><b>Time words:</b> always, usually, often, sometimes, never, every day, on Mondays, in the morning.</p>`,
 };
+const TOPIC_FAQ = {
+  'Present simple': { q: [
+    ['When do we add -s in the present simple?', 'Only with he, she and it: she works, he plays, it rains. With I, you, we and they the verb stays the same. Czech: -s p\u0159id\u00e1v\u00e1me jen u he, she, it.'],
+    ['How do I make a question or a negative?', 'Use do / does + the base verb, and no -s on the verb: Does she work here? She doesn\u2019t work here. Czech: po does u\u017e -s nep\u0159id\u00e1v\u00e1me.'],
+    ['Present simple or present continuous?', 'Present simple is for habits and facts (I drink coffee every day). Present continuous is for now (I am drinking coffee now). Czech: zvyk a fakta = present simple, pr\u00e1v\u011b te\u010f = present continuous.'],
+  ], links: [['Present continuous', 'present continuous'], ['Past simple', 'past simple']] },
+};
 const wsFile = (n) => `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`;
 const WS_IMAGES = {};
 const keepH = new Set();
@@ -345,14 +352,16 @@ for (const H of HUBS) {
   const wsUrl = `${SITE}/${wsFile(topicName)}`;
   if (hasWs) WS_IMAGES[H.file] = { loc: wsUrl, title: `${topicName} worksheet, A1 to A2 (${czN})`, caption: wsAlt };
   const chartHtml = (tens && TOPIC_CHART[topicName] ? `<div class="tmore tchart"><style>.pschart{overflow-x:auto}.pschart table{border-collapse:collapse;width:100%;font-size:16px}.pschart th,.pschart td{border:1.5px solid #D9B968;padding:8px 10px;text-align:left}.pschart thead th{background:rgba(245,200,66,.35)}.pschart tbody th{background:rgba(201,164,92,.16);font-weight:700}.wsheet{margin:18px 0}.wsheet img{width:min(100%,520px);height:auto;border:1.5px solid #D9B968;border-radius:10px;box-shadow:0 12px 28px -18px rgba(14,26,51,.55)}.wsheet figcaption{margin-top:8px;font-size:15px}</style>${TOPIC_CHART[topicName]}</div>` : '')
-    + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, A1 to A2, made from the exercises on this page (no answers). <a href="../${wsFile(topicName)}" download>Download the picture</a> or practise the same sentences online below.${czs('Pracovní list ke stažení. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
-  const hubTitle = tens ? `${topicName} (${czN}): rules${TOPIC_CHART[topicName] ? ', chart' : ''} and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
+    + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, A1 to A2, made from the exercises on this page (no answers). <a href="../${wsFile(topicName)}" download>Download the picture</a>, open it and print it (Ctrl or Cmd + P), or practise the same sentences online below.${czs('Pracovní list ke stažení. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
+  const FQ = tens && TOPIC_FAQ[topicName];
+  const faqHtml = FQ ? `<div class="tmore tfaq"><h2>Common questions</h2>${czs('Časté otázky')}${FQ.q.map((x) => `<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>`).join('')}<p><b>Compare:</b> ${FQ.links.map((l) => topicFile(l[0]) ? `<a href="${topicFile(l[0])}">${esc(l[0])}</a>` : '').filter(Boolean).join(' \u00b7 ')}</p></div>` : '';
+  const hubTitle = tens && TOPIC_CHART[topicName] ? `${topicName} \u2013 cvi\u010den\u00ed (${czN.toLowerCase()}) \u00b7 rules, chart, worksheet \u00b7 Lesson Follow Up` : tens ? `${topicName} (${czN}): rules and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
   const hubH1 = tens ? `${H.h1} (${czN})` : H.h1;
   const hubDesc = tens ? `${topicName} (${czN}): the rule, ${TOPIC_CHART[topicName] ? 'a chart, ' : ''}${hasWs ? 'a free worksheet picture and ' : ''}${H.keys.length} interactive exercises from A1 to C1, with Czech help. Free, no login.` : H.desc;
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: hubTitle, desc: hubDesc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${esc(hubH1)}</h1>
-${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}${chartHtml}
+${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : ''}${moreHtml}${chartHtml}${faqHtml}
 <p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. Teachers can send any exercise to students as a link or a QR code.</p>
 ${czs(`${H.keys.length} interaktivních cvičení, zdarma, bez přihlášení, funguje na telefonu. Vytvořil Ondřej Veverka, učitel angličtiny, ze svých vlastních lekcí.`)}
 ${sections}
