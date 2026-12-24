@@ -11,30 +11,30 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 925 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 951 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 201 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 311 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 260 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 156 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 319 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 269 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 165 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 49 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 215 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 193 exercises.
-- [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 168 exercises.
-- [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 85 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 218 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 196 exercises.
+- [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
+- [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
 - [Sorting exercises](https://lessonfollowup.com/practice/type-sorting.html): 55 exercises.
-- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 28 exercises.
+- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 31 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
-- [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 17 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 47 exercises.
+- [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 50 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 49 exercises.
-- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 20 exercises.
-- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 16 exercises.
+- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 23 exercises.
+- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 19 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
-- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 9 exercises.
+- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 12 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 17 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 17 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 10 exercises.
@@ -103,6 +103,7 @@ Good to know:
 - [Is the truck ready? exercises](https://lessonfollowup.com/practice/topic-is-the-truck-ready.html): 8 exercises.
 - [What's happening right now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html): 13 exercises.
 - [Advanced grammar exercises](https://lessonfollowup.com/practice/topic-advanced-grammar.html): 4 exercises.
+- [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
 ## Digital lessons
 - [Beyond Christmas: Four Mystery Holidays: Winter traditions, belief and one big question.](https://lessonfollowup.com/digital/l/beyond-christmas.html): B1+-B2. Ten festive words, a mystery listening about Hanukkah, Diwali, Eid al-Fitr and Japanese New Year, a short reading for each, and a discussion: should people who are not Christian celebrate Christmas? Czech help is off until you switch it on.
@@ -666,6 +667,14 @@ Good to know:
 - [In the middle of something](https://lessonfollowup.com/practice/e/pastcont-interrupted-quiz.html): Multiple choice, Past continuous. Past continuous for the longer action, past simple for the short one.
 - [You are a teacher, aren’t you?](https://lessonfollowup.com/practice/e/tags-a2-quiz.html): Multiple choice, Question tags. A positive sentence gets a negative tag, a negative sentence a positive tag.
 - [Question tags: write the tag](https://lessonfollowup.com/practice/e/tags-a2-gap.html): Gap fill, Question tags. Write only the tag, for example: isn't it
+- [Accounting words: what do they mean?](https://lessonfollowup.com/practice/e/acc-words-a2-quiz.html): Multiple choice, Accounting and finance. Money in, money out. Choose the best word.
+- [Accounting words: match the meaning](https://lessonfollowup.com/practice/e/acc-words-a2-match.html): Matching, Accounting and finance. Match each word with its meaning.
+- [Invoices: fill the gap](https://lessonfollowup.com/practice/e/acc-invoice-a2-gap.html): Gap fill, Accounting and finance. Write one word.
+- [At the accountant’s office: a new client](https://lessonfollowup.com/practice/e/acc-office-a2-dialogue.html): Conversation, Accounting and finance. Mr Dvořák has a small shop. He asks an accountant for help. A is the accountant, B is Mr Dvořák.
+- [Build the sentence: money at work](https://lessonfollowup.com/practice/e/acc-sentences-a2-order.html): Word order, Accounting and finance. Put the words in order.
+- [Money words: choose the right form](https://lessonfollowup.com/practice/e/acc-mistakes-a2-circle.html): Choose the right form, Accounting and finance. Tap the right form.
+- [The shoebox](https://lessonfollowup.com/practice/e/story-shoebox-a2.html): Reading, Accounting and finance. Eva has a small business. All her papers are in a shoebox. Then the tax office writes to her.
+- [A day with an accountant](https://lessonfollowup.com/practice/e/listen-accountant-day-a2.html): Listening, Accounting and finance. Hana is an accountant. She tells us about a normal day in her office.
 
 ## Exercises B1 (intermediate)
 - [Phrasal verbs](https://lessonfollowup.com/practice/e/phrasal-verbs.html): Matching. Match each phrasal verb with its meaning.
@@ -928,6 +937,15 @@ Good to know:
 - [Been doing or done?](https://lessonfollowup.com/practice/e/ppc-or-simple-quiz.html): Multiple choice, Present perfect continuous. The activity (continuous) or the result and the number (simple)?
 - [Common mistakes: since and for](https://lessonfollowup.com/practice/e/ppc-mistakes-circle.html): Choose the right form, Present perfect continuous. Choose the right form. A mistake many Czech speakers make.
 - [Common mistakes: was doing](https://lessonfollowup.com/practice/e/pastcont-mistakes-circle.html): Choose the right form, Past continuous. Choose the right form. A mistake many Czech speakers make.
+- [Financial statements and key terms](https://lessonfollowup.com/practice/e/acc-reports-b1-quiz.html): Multiple choice, Accounting and finance. Choose the best word.
+- [A month in the accounts department](https://lessonfollowup.com/practice/e/acc-monthly-b1-gap.html): Gap fill, Accounting and finance. Write one word.
+- [Accounting terms: match the meaning](https://lessonfollowup.com/practice/e/acc-terms-b1-match.html): Matching, Accounting and finance. Match each term with its meaning.
+- [Month-end: two colleagues check the numbers](https://lessonfollowup.com/practice/e/acc-closing-b1-dialogue.html): Conversation, Accounting and finance. Jana and Petr work in the accounts department. It is the last day of the month. A is Jana, B is Petr.
+- [Build the sentence: reports and deadlines](https://lessonfollowup.com/practice/e/acc-sentences-b1-order.html): Word order, Accounting and finance. Put the words in order.
+- [Accounting English: typical Czech mistakes](https://lessonfollowup.com/practice/e/acc-mistakes-b1-circle.html): Choose the right form, Accounting and finance. Tap the right form.
+- [Say it: money at work](https://lessonfollowup.com/practice/e/acc-speak-b1.html): Speaking, Accounting and finance. You work with invoices and payments. Say it clearly and politely.
+- [The wrong number](https://lessonfollowup.com/practice/e/story-wrong-number-b1.html): Reading, Accounting and finance. Martin finds an odd payment in the books on the last day of the quarter. One small number changes his week.
+- [Year-end at the finance department](https://lessonfollowup.com/practice/e/listen-year-end-b1.html): Listening, Accounting and finance. Daniel talks about the busiest time of the year for a finance team and what he has learnt from it.
 
 ## Exercises B2 (upper-intermediate)
 - [Everyday idioms](https://lessonfollowup.com/practice/e/everyday-idioms.html): Matching. Match the idiom with what it means.
@@ -1086,6 +1104,15 @@ Good to know:
 - [although, despite, however, in spite of](https://lessonfollowup.com/practice/e/b2-linking-quiz.html): Multiple choice, Linking words. Contrast words and their grammar.
 - [Spot and fix the error](https://lessonfollowup.com/practice/e/b2-spot-the-error.html): Write the sentence, Mixed grammar. Each sentence has one mistake.
 - [Let’s … shall we? Don’t … will you?](https://lessonfollowup.com/practice/e/tags-special-quiz.html): Multiple choice, Question tags. The special cases of question tags.
+- [Accounting concepts: choose the best answer](https://lessonfollowup.com/practice/e/acc-concepts-b2-quiz.html): Multiple choice, Accounting and finance. Choose the best word or phrase.
+- [Reporting and audit: fill the gap](https://lessonfollowup.com/practice/e/acc-reporting-b2-gap.html): Gap fill, Accounting and finance. Write one word.
+- [Advanced accounting terms: match the definition](https://lessonfollowup.com/practice/e/acc-terms-b2-match.html): Matching, Accounting and finance. Match each term with its meaning.
+- [The auditor asks questions](https://lessonfollowup.com/practice/e/acc-audit-b2-dialogue.html): Conversation, Accounting and finance. An auditor visits a company and talks to the finance manager. A is the auditor, B is the finance manager.
+- [Build the sentence: reports and controls](https://lessonfollowup.com/practice/e/acc-sentences-b2-order.html): Word order, Accounting and finance. Put the words in order.
+- [Accounting English: false friends and traps](https://lessonfollowup.com/practice/e/acc-mistakes-b2-circle.html): Choose the right form, Accounting and finance. Tap the right form.
+- [Accounting phrases in use](https://lessonfollowup.com/practice/e/acc-phrases-b2-flip.html): Flip cards, Accounting and finance. Read the phrase, say it in your own words, then flip the card.
+- [Profitable, and broke](https://lessonfollowup.com/practice/e/story-cash-b2.html): Reading, Accounting and finance. Lucie’s small factory had its best year ever. In March, it almost closed. How can a profitable company run out of money?
+- [My first audit](https://lessonfollowup.com/practice/e/listen-audit-b2.html): Listening, Accounting and finance. A young auditor talks about his first week checking the accounts of a family firm, and what surprised him.
 
 ## Exercises C1 (advanced)
 - [C1 linking phrases](https://lessonfollowup.com/practice/e/c1-link-quiz.html): Multiple choice, C1 Speaking: Linking & Interaction. Choose the most natural C1 phrase.
