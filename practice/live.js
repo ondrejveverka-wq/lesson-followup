@@ -174,7 +174,7 @@
     if (!reveal) { var s = h('b', 'lv-sec', ''); s.id = 'sec'; head.append(s); }
     app.append(head);
     if (!reveal) { var tm = h('div', 'lv-timer'), f = h('i'); f.id = 'fill'; tm.append(f); app.append(tm); }
-    var qr = h('div', 'lv-qrow'); qr.append(h('p', 'lv-q', st.q.q));
+    var qr = h('div', 'lv-qrow'); { var qp = h('p', 'lv-q', st.q.q), qz = UI.cz(st.q.q); if (qz) qp.append(qz); qr.append(qp); }
     if (st.q.img) { var im = h('img', 'lv-pic'); im.src = st.q.img; im.alt = ''; qr.append(im); }
     app.append(qr);
     if (!reveal && st.startsIn > 0) stopCount = UI.countdown(st.startsIn, document.body);
@@ -184,7 +184,7 @@
     st.q.options.forEach(function (t, i) {
       var d = h('div', 'lv-o');
       if (reveal) { d.style.setProperty('--p', (tot ? Math.round(100 * (st.counts[i] || 0) / tot) : 0) + '%'); d.append(h('span', 'lv-bar2')); }
-      d.append(h('span', 'lv-l', LETTERS[i]), h('span', 'lv-t', t));
+      { var ts = h('span', 'lv-t', t), tz = UI.cz(t); if (tz) ts.append(tz); d.append(h('span', 'lv-l', LETTERS[i]), ts); }
       if (reveal) { d.classList.add(i === st.correct ? 'right' : 'dim'); d.append(h('span', 'lv-n', String((st.counts || [])[i] || 0))); }
       o.append(d);
     });

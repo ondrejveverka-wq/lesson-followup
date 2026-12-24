@@ -225,3 +225,13 @@ html.lf-night body{min-height:100vh}
 .lv-o.wrong{border-color:var(--bad);background:rgba(192,57,43,.22);animation:lvshake .35s}
 @keyframes lvshake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 @media (prefers-reduced-motion:reduce){.lv-o.wrong{animation:none}}
+
+/* Czech help under questions and answers (24 Dec 2026) */
+.lv-cz{display:none;font:italic 400 .8rem/1.3 "DM Sans",system-ui,sans-serif;letter-spacing:0;margin-top:.25rem;opacity:.85}
+html.cz-on .lv-cz{display:block}
+.lv-q .lv-cz{font-size:.55em;margin-top:.4rem}
+.lv-czb{display:inline-flex;align-items:center;gap:6px;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:inherit;border-radius:999px;padding:5px 10px;font:600 13px/1 "DM Sans",system-ui,sans-serif;cursor:pointer}
+.lv-czb[aria-pressed="true"]{background:rgba(245,200,66,.55);border-color:#F5C842;color:#0E1A33}
+.lv-czb{white-space:nowrap;min-height:36px;flex:none}
+@media(max-width:520px){.lv-czb span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.lv-czb{padding:6px 9px}}
+@media(max-width:520px){.lv-bar .l,.lv-bar .r{min-width:0}.lv-bar{padding:10px 12px}.lv-czb{position:relative}.lv-bar .mk{font-size:17px}}

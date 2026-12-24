@@ -471,3 +471,8 @@ html.dark .czline,html[data-theme=dark] .czline{color:#e6c97a}
 .ecb-mode{background-repeat:no-repeat;background-position:center;background-size:22px}
 .ecb-mode.to-light{background-image:url("/assets/icons/sun.svg")}.ecb-mode.to-dark{background-image:url("/assets/icons/moon.svg")}
 .ch-drop{background:no-repeat center/contain}
+
+/* Czech help in the level test (24 Dec 2026) */
+.lvcz{font:italic 400 15px/1.35 'DM Sans',system-ui,sans-serif;color:#7a5a1a;margin:-6px 0 14px}
+html:not(.cz-on) .lvcz{display:none!important}
+html.ecb-night .lvcz{color:#e6c97a}

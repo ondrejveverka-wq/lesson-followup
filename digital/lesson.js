@@ -139,6 +139,10 @@
     if (b.cz) sec.append(el("p", "instr cz czi", b.cz));
     if (b.example) sec.append(el("p", "ex", "<b>Example:</b> " + b.example));
   }
+  /* Czech help (24 Dec 2026): a Czech line under a sentence when practice/cz-tr*.js knows it. Uses the lesson's own .cz class, so the lesson's Czech help switch shows and hides it. */
+  function czT(t) { var c = window.CZ_TR && t && window.CZ_TR[String(t).replace(/<[^>]+>/g, "")]; return c || ""; }
+  function czP(t) { var c = czT(t); return c ? el("p", "cz czs", esc(c)) : null; }
+  function czS(host, t) { var c = czT(t); if (c) host.append(el("small", "cz czs", esc(c))); }
   function toolbar(btns) { var r = el("div", "brow"); btns.forEach(function (x) { if (x) r.append(x); }); return r; }
   function ic(n) { return '<span class="dic dic-' + n + '"></span>'; }
   function button(label, cls, fn) { var b = el("button", "lbtn " + (cls || ""), label); b.type = "button"; b.onclick = fn; return b; }
@@ -158,7 +162,7 @@
   R.grammar = function (b, sec) { sec.classList.add("gbox"); sec.append(el("div", "prose", b.html)); };
   R.discuss = function (b, sec) {
     if (b.intro) sec.append(el("p", "", esc(b.intro)));
-    var ol = el("ol", "talk"); (b.questions || []).forEach(function (q) { ol.append(el("li", "", esc(q))); }); if (ol.children.length) sec.append(ol);
+    var ol = el("ol", "talk"); (b.questions || []).forEach(function (q) { var li = el("li", "", esc(q)); czS(li, q); ol.append(li); }); if (ol.children.length) sec.append(ol);
     if (b.timer) {
       var left = b.timer, iv = null;
       var c = el("div", "counter"), num = el("span", "n", fmt(left));
@@ -253,7 +257,7 @@
     function mistakes() { return Object.keys(wrong).sort(function (a, c) { return a - c; }).map(function (k) { return wrong[k]; }); }
     b.items.forEach(function (it, n) {
       var li = el("li", "item");
-      if (shownQ(it)) li.append(el("p", "q", esc(it.q).replace("___", '<span class="blank">___</span>')));
+      if (shownQ(it)) { li.append(el("p", "q", esc(it.q).replace("___", '<span class="blank">___</span>'))); var cq = czP(it.q); if (cq) li.append(cq); }
       var opts = el("div", "opts" + (it.o.some(function (o) { return o.length > 30; }) ? " long" : ""));
       shuffle(it.o.map(function (o, i) { return { o: o, i: i }; })).forEach(function (x) {
         var btn = button(esc(x.o), "opt", function () {
@@ -268,6 +272,7 @@
           var f = follow(it.f); if (f) li.append(f);
           report(id, right, b.items.length, mistakes(), done === b.items.length);
         });
+        czS(btn, x.o);
         btn.dataset.i = x.i; if (x.i === it.a) btn.classList.add("isright"); opts.append(btn);
       });
       li.append(opts); ol.append(li);
@@ -300,7 +305,7 @@
     ANS[id] = function () { return b.items.map(function (it, n) { return st.v[n] && st.v[n].trim() ? (n + 1) + ". " + plain(it.q) + "\n      → " + st.v[n].trim() : null; }).filter(Boolean); };
     b.items.forEach(function (it, n) {
       var li = el("li", "item");
-      li.append(el("p", "q", esc(it.q)));
+      li.append(el("p", "q", esc(it.q))); { var cw = czP(it.q); if (cw) li.append(cw); }
       var ta = el("textarea", "ans"); ta.rows = 2; ta.setAttribute("aria-label", "Your answer"); ta.placeholder = "Write your sentence…"; ta.spellcheck = false;
       ta.addEventListener("input", function () { st.v[n] = ta.value; save(); });
       li.append(ta);
@@ -459,6 +464,7 @@
         if (c.parentNode.classList.contains("zone")) { place(c, null); return; }
         pick(c);
       });
+      czS(c, x.t);
       c.dataset.c = x.c; c.dataset.i = x.i; dragChip(c, "i" + x.i); pool.append(c); chips[x.i] = c;
     });
     zones.forEach(function (z) {
@@ -600,7 +606,7 @@
     var fns = [];
     b.items.forEach(function (it, n) {
       var row = el("div", "tfi");
-      row.innerHTML = (it.img ? '<img src="' + esc(img(it.img)) + '" alt="" loading="lazy">' : "<span></span>") + '<div><p class="st">' + esc(it.s) + "</p></div>";
+      row.innerHTML = (it.img ? '<img src="' + esc(img(it.img)) + '" alt="" loading="lazy">' : "<span></span>") + '<div><p class="st">' + esc(it.s) + "</p>" + (czT(it.s) ? '<p class="cz czs">' + esc(czT(it.s)) + "</p>" : "") + "</div>";
       var body = row.lastChild, res = el("div", "res");
       function answer(v) {
         if (row.classList.contains("answered")) return;
@@ -651,7 +657,7 @@
       var sel = el("select"); sel.setAttribute("aria-label", it.q);
       sel.innerHTML = '<option value="">choose…</option>' + b.options.map(function (o, i) { return '<option value="' + i + '">' + esc(o) + "</option>"; }).join("");
       sel.onchange = function () { st.s[n] = sel.value; save(); sel.classList.remove("ok", "bad"); };
-      li.append(el("span", "lab", esc(it.q) + " → ")); li.append(sel); li.append(el("span", "mkey", "✓ " + esc(b.options[it.a])));
+      { var lab = el("span", "lab", esc(it.q) + " → "); czS(lab, it.q.replace(/^\d+\.\s*/, "")); li.append(lab); } li.append(sel); li.append(el("span", "mkey", "✓ " + esc(b.options[it.a])));
       ol.append(li); sels.push(sel);
     });
     sec.append(ol);

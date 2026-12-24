@@ -112,14 +112,14 @@
     if (st.me.leftNow) { app.append(h('div', 'lv-warn', 'You left the game page during this question: −' + st.penaltyPoints + ' points. Your teacher can see it. Please stay on this page.')); warned = st.qi; }
     app.append(h('div', 'lv-head', null)); app.lastChild.append(h('span', 'lv-lab', 'Question ' + (st.qi + 1) + ' of ' + st.n));
     var tm = h('div', 'lv-timer'), f = h('i'); f.id = 'fill'; tm.append(f); app.append(tm);
-    var qr = h('div', 'lv-qrow'); qr.append(h('p', 'lv-q', st.q.q));
+    var qr = h('div', 'lv-qrow'); { var qp = h('p', 'lv-q', st.q.q), qz = UI.cz(st.q.q); if (qz) qp.append(qz); qr.append(qp); }
     if (st.q.img) { var im = h('img', 'lv-pic'); im.src = st.q.img; im.alt = ''; qr.append(im); }
     app.append(qr);
     startAt = Date.now() + (st.startsIn || 0);
     if (st.startsIn > 0 && !st.me.answered) stopCount = UI.countdown(st.startsIn, document.body);
     var o = h('div', 'lv-opts');
     st.q.options.forEach(function (t, i) {
-      var b = h('button', 'lv-o'); b.type = 'button'; b.append(h('span', 'lv-l', LETTERS[i]), h('span', 'lv-t', t));
+      var b = h('button', 'lv-o'); b.type = 'button'; { var ts = h('span', 'lv-t', t), tz = UI.cz(t); if (tz) ts.append(tz); b.append(h('span', 'lv-l', LETTERS[i]), ts); }
       if (st.me.answered) { b.disabled = true; if (st.me.choice === i) b.classList.add('mine'); else b.classList.add('dim'); }
       b.onclick = function () {
         if (sending || st.me.answered || Date.now() < startAt - 30) return; sending = true;
@@ -152,7 +152,7 @@
     if (m.leftNow) { app.append(h('div', 'lv-warn', 'You left the game page during this question: −' + st.penaltyPoints + ' points. Your teacher can see it. Please stay on this page.')); warned = qn; }
     var hd = h('div', 'lv-head'); hd.append(h('span', 'lv-lab', 'Question ' + (qn + 1) + ' of ' + st.n)); app.append(hd);
     var tm = h('div', 'lv-timer'), f = h('i'); f.id = 'fill'; tm.append(f); app.append(tm);
-    var qr = h('div', 'lv-qrow'); qr.append(h('p', 'lv-q', m.q.q));
+    var qr = h('div', 'lv-qrow'); { var qp = h('p', 'lv-q', m.q.q), qz = UI.cz(m.q.q); if (qz) qp.append(qz); qr.append(qp); }
     if (m.q.img) { var im = h('img', 'lv-pic'); im.src = m.q.img; im.alt = ''; qr.append(im); }
     app.append(qr);
     startAt = Date.now() + (m.startsIn || 0);
@@ -172,7 +172,7 @@
       }, function () { sending = false; holdUntil = 0; st = null; tick(); });
     }
     m.q.options.forEach(function (t, i) {
-      var b = h('button', 'lv-o'); b.type = 'button'; b.append(h('span', 'lv-l', LETTERS[i]), h('span', 'lv-t', t));
+      var b = h('button', 'lv-o'); b.type = 'button'; { var ts = h('span', 'lv-t', t), tz = UI.cz(t); if (tz) ts.append(tz); b.append(h('span', 'lv-l', LETTERS[i]), ts); }
       b.onclick = function () { if (Date.now() < startAt - 30) return; send(i, b); };
       o.append(b);
     });
