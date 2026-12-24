@@ -389,3 +389,8 @@ html:not(#z):not(#z) body.is-play .playstage.started .howto,html:not(#z):not(#z)
   html:not(#z):not(#z) body.is-play .playstage .howto{padding:8px 10px;font-size:14px;line-height:1.35}
   html:not(#z):not(#z) body.is-play .playstage .card .opts .opt{padding-top:10px;padding-bottom:10px;min-height:0}
 }
+
+/* 24 Dec 2026: phones: smaller wheel so the SPIN button is on the first screen */
+@media (max-width:560px){html body .wheelwrap{width:min(270px,66vw)}}
+/* 24 Dec 2026: wheel never taller than the screen leaves room for: SPIN stays visible on laptops */
+@media (min-width:561px){html body .wheelwrap{width:min(460px,86vw,max(240px,calc(100vh - 470px)))}}
