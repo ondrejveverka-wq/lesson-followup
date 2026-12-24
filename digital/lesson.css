@@ -500,3 +500,9 @@ html.ecb-night body.dig.okbtns .brow .lbtn:not(.opt):not(.chip):not(.oddw){color
 .dic-key{background-image:url("../assets/icons/key.svg")}
 .flagimg{width:28px;height:28px;display:block}
 .dic-rabbit{background-image:url("../assets/icons/rabbit.svg")}
+
+/* Czech help under sentences, options and chips (24 Dec 2026) */
+.cz.czs{display:block;font-style:italic;font-size:.86em;line-height:1.3;margin:2px 0 4px;color:#7a5a2c}
+.opt .cz.czs,.chip .cz.czs{font-size:.78em;margin:2px 0 0;color:inherit;opacity:.85}
+.nocz .cz.czs{display:none}
+html.ecb-night .cz.czs,.lesson-night .cz.czs{color:#e6c97a}
