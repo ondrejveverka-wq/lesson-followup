@@ -2233,6 +2233,6 @@ function startIndex() {
   tw.href = 'https://github.com/jdecked/twemoji';
   tw.target = '_blank';
   tw.rel = 'noopener';
-  credit.append(tw, ' (CC-BY 4.0), redrawn in our own colours.');
+  credit.append(tw, ' (CC-BY 4.0), redrawn by us in our own style.');
   list.after(credit);
 }
