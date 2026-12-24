@@ -27,6 +27,8 @@ The B1 Preliminary is the Cambridge exam for the middle of the CEFR scale: you c
 
 There are two versions, **B1 Preliminary** and **B1 Preliminary for Schools**. [Cambridge says](https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/format/) the format is the same for both, on paper or on a computer. The only difference is the topics: the Schools version uses school, hobbies and family, the standard one may also use work and travel.
 
+> The formats below are the same for both the digital and paper-based exams. (Cambridge English, B1 Preliminary exam format)
+
 ## The exam at a glance
 
 Four papers, each worth 25 % of the final result:

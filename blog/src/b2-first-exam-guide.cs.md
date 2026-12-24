@@ -22,6 +22,8 @@ B2 First je zkouška Cambridge pro úroveň B2: rozumíte hlavním myšlenkám s
 
 Existují dvě verze, **B2 First** a **B2 First for Schools**. [Podle Cambridge](https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/) je formát stejný na papíře i na počítači. Verze for Schools používá témata bližší teenagerům a ve Writingu přidává povídku. Report je jen ve standardní verzi.
 
+> Students choose one question from a choice of four. (Cambridge English, formát zkoušky B2 First, Writing, část 2; volný překlad: studenti vyberou jednu otázku ze čtyř)
+
 ## Zkouška přehledně
 
 - **Reading and Use of English:** 1 hodina 15 minut, 7 částí, 52 otázek. **40 %** výsledku.

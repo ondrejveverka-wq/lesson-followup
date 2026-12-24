@@ -22,6 +22,8 @@ B1 Preliminary je zkouška Cambridge pro střed škály CEFR: zvládnete větši
 
 Existují dvě verze, **B1 Preliminary** a **B1 Preliminary for Schools**. [Podle Cambridge](https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/format/) je formát stejný pro obě, na papíře i na počítači. Liší se jen témata: verze for Schools používá školu, koníčky a rodinu, standardní může použít i práci a cestování.
 
+> The formats below are the same for both the digital and paper-based exams. (Cambridge English, formát zkoušky B1 Preliminary; volný překlad: formáty jsou stejné pro digitální i papírovou zkoušku)
+
 ## Zkouška přehledně
 
 Čtyři části, každá tvoří 25 % výsledku:
