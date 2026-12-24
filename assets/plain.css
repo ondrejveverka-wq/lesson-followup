@@ -435,3 +435,13 @@ html:not(#z):not(#z) body .sign.pos{background-image:url("/assets/icons/sign-pos
 html body .filters .fwrap{display:grid;gap:12px}
 @media (max-width:640px){html body .filters:not(.fopen) .fwrap{display:none}}
 html:not(#z):not(#z) body .ic-rabbit::before{background-image:url("/assets/icons/rabbit.svg")}
+
+/* Find your level banner (24 Dec 2026): coffee brown + gold, small level steps with a star */
+html:not(#z):not(#z) body a.np-level{--npe:#2A160B;position:relative;overflow:hidden;min-height:72px;background:radial-gradient(360px 130px at 6% 0,rgba(245,200,66,.30),transparent 70%),radial-gradient(420px 140px at 96% 120%,rgba(201,164,92,.35),transparent 70%),linear-gradient(100deg,#2A160B 0%,#5A3A22 52%,#2A160B 100%);box-shadow:0 4px 0 var(--npe),0 14px 30px -14px rgba(90,58,34,.8)}
+html:not(#z):not(#z) body a.np-level::after{content:"";position:absolute;top:0;bottom:0;left:-30%;width:22%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.2),transparent);transform:skewX(-20deg);animation:npshine 6s ease-in-out 2.5s infinite;pointer-events:none}
+html:not(#z):not(#z) body a.np-level .np-lvl{flex:none;width:52px;height:42px;margin:0 -2px 0 -6px}
+html:not(#z):not(#z) body a.np-level .np-t{font-size:19px}
+html:not(#z):not(#z) body a.np-level .np-new{box-shadow:0 0 0 3px rgba(245,200,66,.25),0 0 18px rgba(245,200,66,.55)}
+html:not(#z):not(#z) body .newpills.one.first{margin:12px 0 0}
+@media (max-width:560px){html:not(#z):not(#z) body a.np-level .np-lvl{width:42px;height:34px}html:not(#z):not(#z) body a.np-level .np-t{font-size:17px}}
+@media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body a.np-level::after{animation:none;display:none}}
