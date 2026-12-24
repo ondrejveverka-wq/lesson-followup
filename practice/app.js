@@ -1721,10 +1721,24 @@ function startPlayer() {
       again.onclick = () => location.reload();
       const all = el('a', 'btn ghost backbtn', '← All exercises');
       all.href = 'index.html';
-      /* one main action: the next exercise (random, same level if possible) */
-      const pool = Object.keys(window.EXERCISES).filter((k) => k !== slug && !/^ai-/.test(k));
-      const same = pool.filter((k) => window.EXERCISES[k].level === ex.level);
-      const nextId = (same.length ? same : pool)[Math.floor(Math.random() * (same.length ? same : pool).length)];
+      /* one main action: the next exercise. Same level first, then the same point (shared tags), same topic (pack) and same area; a different type is a small bonus so it is not the same game again. Never a wheel or a whole lesson. */
+      const EX = window.EXERCISES, isLvl = (t) => /^[abc][12](\/[abc][12])?$/i.test(String(t).trim()), myTags = new Set((ex.tags || []).filter((t) => !isLvl(t)).map((t) => String(t).toLowerCase()));
+      const canFinish = (e) => e.type !== 'wheel' && e.type !== 'lesson' && (e.type !== 'lessonex' || FIN_LESSON_KINDS.test(e.kind));
+      const pool = Object.keys(EX).filter((k) => k !== slug && !/^ai-/.test(k) && canFinish(EX[k]));
+      const score = (k) => {
+        const e = EX[k];
+        let n = 0;
+        (e.tags || []).forEach((t) => { if (!isLvl(t) && myTags.has(String(t).toLowerCase())) n += 3; });
+        if (ex.pack && e.pack === ex.pack) n += 4;
+        if (ex.area && e.area === ex.area) n += 2;
+        if (e.type !== ex.type) n += 1;
+        return n;
+      };
+      const sameLevel = pool.filter((k) => EX[k].level === ex.level);
+      const from = sameLevel.length ? sameLevel : pool;
+      const best = from.reduce((m, k) => Math.max(m, score(k)), 0);
+      const top = from.filter((k) => score(k) >= best - 1);
+      const nextId = top[Math.floor(Math.random() * top.length)];
       const nextB = el('a', 'btn go finnext', 'Next exercise →');
       nextB.href = 'e/' + encodeURIComponent(nextId) + '.html';
       const row2 = el('div', 'row finlinks');
