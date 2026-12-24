@@ -11,17 +11,17 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 916 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 925 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 201 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 307 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 256 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 155 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 311 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 260 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 156 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 49 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 211 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 190 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 215 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 193 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 168 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 85 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -29,7 +29,7 @@ Good to know:
 - [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 28 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 17 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 45 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 47 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 49 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 20 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 16 exercises.
@@ -40,7 +40,7 @@ Good to know:
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 10 exercises.
 - [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 16 exercises.
 - [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 11 exercises.
-- [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 30 exercises.
+- [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 25 exercises.
 - [Family Trees exercises](https://lessonfollowup.com/practice/topic-family-trees.html): 4 exercises.
 - [Present simple exercises](https://lessonfollowup.com/practice/topic-present-simple.html): 45 exercises.
 - [Countries & Nationalities exercises](https://lessonfollowup.com/practice/topic-countries-nationalities.html): 5 exercises.
@@ -59,12 +59,14 @@ Good to know:
 - [Dispatch Desk exercises](https://lessonfollowup.com/practice/topic-dispatch-desk.html): 5 exercises.
 - [The Fear Ladder exercises](https://lessonfollowup.com/practice/topic-the-fear-ladder.html): 7 exercises.
 - [Art Crime Files (True Crime) exercises](https://lessonfollowup.com/practice/topic-art-crime-files-true-crime.html): 8 exercises.
-- [The Overlooked Story of America exercises](https://lessonfollowup.com/practice/topic-the-overlooked-story-of-america.html): 17 exercises.
+- [Past continuous exercises](https://lessonfollowup.com/practice/topic-past-continuous.html): 10 exercises.
+- [The Overlooked Story of America exercises](https://lessonfollowup.com/practice/topic-the-overlooked-story-of-america.html): 15 exercises.
 - [Vacation Series exercises](https://lessonfollowup.com/practice/topic-vacation-series.html): 11 exercises.
 - [Articles exercises](https://lessonfollowup.com/practice/topic-articles.html): 11 exercises.
 - [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 45 exercises.
 - [C1 Speaking: Linking & Interaction exercises](https://lessonfollowup.com/practice/topic-c1-speaking-linking-interaction.html): 4 exercises.
 - [Picture Practice exercises](https://lessonfollowup.com/practice/topic-picture-practice.html): 11 exercises.
+- [Present perfect continuous exercises](https://lessonfollowup.com/practice/topic-present-perfect-continuous.html): 6 exercises.
 - [Rooms, things and furniture exercises](https://lessonfollowup.com/practice/topic-rooms-things-and-furniture.html): 4 exercises.
 - [Wedding exercises](https://lessonfollowup.com/practice/topic-wedding.html): 4 exercises.
 - [Telling the time exercises](https://lessonfollowup.com/practice/topic-telling-the-time.html): 4 exercises.
@@ -74,6 +76,7 @@ Good to know:
 - [Hotel stay exercises](https://lessonfollowup.com/practice/topic-hotel-stay.html): 6 exercises.
 - [Present continuous exercises](https://lessonfollowup.com/practice/topic-present-continuous.html): 7 exercises.
 - [Relative clauses exercises](https://lessonfollowup.com/practice/topic-relative-clauses.html): 6 exercises.
+- [Question tags exercises](https://lessonfollowup.com/practice/topic-question-tags.html): 6 exercises.
 - [Collocations exercises](https://lessonfollowup.com/practice/topic-collocations.html): 9 exercises.
 - [Speaking prompts exercises](https://lessonfollowup.com/practice/topic-speaking-prompts.html): 7 exercises.
 - [Business English exercises](https://lessonfollowup.com/practice/topic-business-english.html): 21 exercises.
@@ -659,6 +662,10 @@ Good to know:
 - [Common mistake 18: Past simple: did + base verb · fix it](https://lessonfollowup.com/practice/e/mistake-18-fix.html): Write the sentence, Common mistakes: Past simple: did + base verb. Each sentence has the typical mistake. Write it correctly.
 - [Common mistake 19: Comparatives: more bigger, than, as · choose](https://lessonfollowup.com/practice/e/mistake-19-choose.html): Choose the right form, Common mistakes: Comparatives: more bigger, than, as. Choose the right form. A mistake many Czech speakers make.
 - [Common mistake 19: Comparatives: more bigger, than, as · fix it](https://lessonfollowup.com/practice/e/mistake-19-fix.html): Write the sentence, Common mistakes: Comparatives: more bigger, than, as. Each sentence has the typical mistake. Write it correctly.
+- [was / were + -ing: fill the gap](https://lessonfollowup.com/practice/e/pastcont-form-gap.html): Gap fill, Past continuous. Write the past continuous of the verb in brackets.
+- [In the middle of something](https://lessonfollowup.com/practice/e/pastcont-interrupted-quiz.html): Multiple choice, Past continuous. Past continuous for the longer action, past simple for the short one.
+- [You are a teacher, aren’t you?](https://lessonfollowup.com/practice/e/tags-a2-quiz.html): Multiple choice, Question tags. A positive sentence gets a negative tag, a negative sentence a positive tag.
+- [Question tags: write the tag](https://lessonfollowup.com/practice/e/tags-a2-gap.html): Gap fill, Question tags. Write only the tag, for example: isn't it
 
 ## Exercises B1 (intermediate)
 - [Phrasal verbs](https://lessonfollowup.com/practice/e/phrasal-verbs.html): Matching. Match each phrasal verb with its meaning.
@@ -917,6 +924,10 @@ Good to know:
 - [Common mistake 15: if: no will in the if-part · fix it](https://lessonfollowup.com/practice/e/mistake-15-fix.html): Write the sentence, Common mistakes: if: no will in the if-part. Each sentence has the typical mistake. Write it correctly.
 - [Common mistake 16: False friends: actually, eventually, sympathetic · choose](https://lessonfollowup.com/practice/e/mistake-16-choose.html): Choose the right form, Common mistakes: False friends: actually, eventually, sympathetic. Choose the right form. A mistake many Czech speakers make.
 - [Common mistake 16: False friends: actually, eventually, sympathetic · fix it](https://lessonfollowup.com/practice/e/mistake-16-fix.html): Write the sentence, Common mistakes: False friends: actually, eventually, sympathetic. Each sentence has the typical mistake. Write it correctly.
+- [How long have you been …? Fill the gap](https://lessonfollowup.com/practice/e/ppc-how-long-gap.html): Gap fill, Present perfect continuous. Write the missing part of have / has been + -ing.
+- [Been doing or done?](https://lessonfollowup.com/practice/e/ppc-or-simple-quiz.html): Multiple choice, Present perfect continuous. The activity (continuous) or the result and the number (simple)?
+- [Common mistakes: since and for](https://lessonfollowup.com/practice/e/ppc-mistakes-circle.html): Choose the right form, Present perfect continuous. Choose the right form. A mistake many Czech speakers make.
+- [Common mistakes: was doing](https://lessonfollowup.com/practice/e/pastcont-mistakes-circle.html): Choose the right form, Past continuous. Choose the right form. A mistake many Czech speakers make.
 
 ## Exercises B2 (upper-intermediate)
 - [Everyday idioms](https://lessonfollowup.com/practice/e/everyday-idioms.html): Matching. Match the idiom with what it means.
@@ -1074,6 +1085,7 @@ Good to know:
 - [Everyday idioms](https://lessonfollowup.com/practice/e/b2-idioms-match.html): Matching, Idioms. Match the idiom with its meaning.
 - [although, despite, however, in spite of](https://lessonfollowup.com/practice/e/b2-linking-quiz.html): Multiple choice, Linking words. Contrast words and their grammar.
 - [Spot and fix the error](https://lessonfollowup.com/practice/e/b2-spot-the-error.html): Write the sentence, Mixed grammar. Each sentence has one mistake.
+- [Let’s … shall we? Don’t … will you?](https://lessonfollowup.com/practice/e/tags-special-quiz.html): Multiple choice, Question tags. The special cases of question tags.
 
 ## Exercises C1 (advanced)
 - [C1 linking phrases](https://lessonfollowup.com/practice/e/c1-link-quiz.html): Multiple choice, C1 Speaking: Linking & Interaction. Choose the most natural C1 phrase.

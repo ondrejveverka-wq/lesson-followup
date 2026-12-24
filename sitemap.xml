@@ -22,6 +22,9 @@
   <url><loc>https://lessonfollowup.com/practice/worksheet-relative-clauses.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-comparatives-and-superlatives.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-articles.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/worksheet-present-perfect-continuous.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/worksheet-past-continuous.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/worksheet-question-tags.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/index.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/level-a1.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/level-a2.html</loc></url>
@@ -67,12 +70,14 @@
   <url><loc>https://lessonfollowup.com/practice/topic-dispatch-desk.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-the-fear-ladder.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-art-crime-files-true-crime.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-past-continuous.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/past-continuous-worksheet.png</image:loc><image:title>Past continuous worksheet, A2 to B2 (Minulý čas průběhový)</image:title><image:caption>Past continuous worksheet for A2 to B2: sentences to complete (Minulý čas průběhový), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-the-overlooked-story-of-america.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-vacation-series.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-articles.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/articles-worksheet.png</image:loc><image:title>Articles worksheet, A1 to B2 (Člen (a / an / the))</image:title><image:caption>Articles worksheet for A1 to B2: sentences to complete (Člen (a / an / the)), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-linking-words.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-c1-speaking-linking-interaction.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-picture-practice.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-present-perfect-continuous.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/present-perfect-continuous-worksheet.png</image:loc><image:title>Present perfect continuous worksheet, B1 (Předpřítomný čas průběhový)</image:title><image:caption>Present perfect continuous worksheet for B1: sentences to complete (Předpřítomný čas průběhový), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-rooms-things-and-furniture.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-wedding.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-telling-the-time.html</loc></url>
@@ -82,6 +87,7 @@
   <url><loc>https://lessonfollowup.com/practice/topic-hotel-stay.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-present-continuous.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/present-continuous-worksheet.png</image:loc><image:title>Present continuous worksheet, A2 to B1 (Přítomný čas průběhový)</image:title><image:caption>Present continuous worksheet for A2 to B1: sentences to complete (Přítomný čas průběhový), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-relative-clauses.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/relative-clauses-worksheet.png</image:loc><image:title>Relative clauses worksheet, A2 to B2 (Vztažné věty)</image:title><image:caption>Relative clauses worksheet for A2 to B2: sentences to complete (Vztažné věty), from Lesson Follow Up</image:caption></image:image></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-question-tags.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/question-tags-worksheet.png</image:loc><image:title>Question tags worksheet, A2 to B2 (Dovětkové otázky (question tags))</image:title><image:caption>Question tags worksheet for A2 to B2: sentences to complete (Dovětkové otázky (question tags)), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-collocations.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-speaking-prompts.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-business-english.html</loc></url>
@@ -1298,6 +1304,15 @@
   <url><loc>https://lessonfollowup.com/practice/e/c1-verb-noun-gap.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/c1-error-hunt.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/c1-business-negotiation.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ppc-how-long-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ppc-or-simple-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ppc-mistakes-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pastcont-form-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pastcont-interrupted-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pastcont-mistakes-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/tags-a2-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/tags-a2-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/tags-special-quiz.html</loc></url>
   <url><loc>https://lessonfollowup.com/blog/index.html</loc></url>
   <url><loc>https://lessonfollowup.com/blog/b2-first-exam-guide.html</loc></url>
   <url><loc>https://lessonfollowup.com/blog/b1-preliminary-exam-guide.html</loc></url>

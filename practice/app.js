@@ -2232,11 +2232,6 @@ function startIndex() {
   pa.href = 'https://pixabay.com';
   pa.target = '_blank';
   pa.rel = 'noopener';
-  credit.append(pa, ' (free to use under the Pixabay Content License). Icons: ');
-  const tw = el('a', '', 'Twemoji');
-  tw.href = 'https://github.com/jdecked/twemoji';
-  tw.target = '_blank';
-  tw.rel = 'noopener';
-  credit.append(tw, ' (CC-BY 4.0), redrawn in our own colours.');
+  credit.append(pa, ' (free to use under the Pixabay Content License). Icons: drawn by Lesson Follow Up.');
   list.after(credit);
 }
