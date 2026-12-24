@@ -320,7 +320,7 @@ html:not(#z):not(#z) body .newpills:not(.one) a.np-xmas::after{width:84px;right:
   html body .filters .ftoggle{display:inline-flex;align-items:center;margin:10px 0 4px;padding:9px 18px;border-radius:999px;border:1.5px solid #D9B968;background:#FBF3DD;color:#0E1A33;font:700 15px "DM Sans",Inter,system-ui,sans-serif;cursor:pointer}
   html body .filters .ftoggle[aria-expanded="true"]{background:rgba(245,200,66,.45)}
   html body .filters .fwrap{display:none}
-  html body .filters.fopen .fwrap{display:block}
+  html body .filters.fopen .fwrap{display:grid}
   html.ecb-night body .filters .ftoggle{background:#101C36;color:#F2E6CA;border-color:#8A7236}
 }
 
@@ -430,3 +430,7 @@ html:not(#z):not(#z) body .ic-back5::before,html:not(#z):not(#z) body .ic-eye::b
 html:not(#z):not(#z) body .czline:not(:empty)::before,html:not(#z):not(#z) body .vc:not(:empty)::before,html:not(#z):not(#z) body .czsw::before{content:"";display:inline-block;width:1.15em;height:1.15em;margin:-.15em .4em -.2em 0;vertical-align:middle;background:url("/assets/icons/czech.svg") no-repeat center/contain}
 html:not(#z):not(#z) body .sign{display:inline-block;width:1.5em;height:1.5em;margin:-.2em .1em -.2em 0;vertical-align:middle;background:no-repeat center/contain;font-size:1em}
 html:not(#z):not(#z) body .sign.pos{background-image:url("/assets/icons/sign-pos.svg")}html:not(#z):not(#z) body .sign.neg{background-image:url("/assets/icons/sign-neg.svg")}html:not(#z):not(#z) body .sign.que{background-image:url("/assets/icons/sign-que.svg")}
+
+/* 24 Dec 2026: filter rows touched (the .fwrap wrapper had no gap) */
+html body .filters .fwrap{display:grid;gap:12px}
+@media (max-width:640px){html body .filters:not(.fopen) .fwrap{display:none}}
