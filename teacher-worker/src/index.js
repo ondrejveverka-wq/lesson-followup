@@ -263,6 +263,23 @@ async function route(req, env) {
     return json(req, env, { active: !!s.active, teacher: firstName(s.name), title: s.title, group, students, student });
   }
 
+  /* a student's own page: only their homework (given to them or to their group) and what they have done. The long random token in the link is the only key; no account. */
+  m = p.match(/^\/my\/([a-z0-9]{20})$/);
+  if (m && M === "GET") {
+    const ip = req.headers.get("CF-Connecting-IP") || "?";
+    if (await bump(env, "myp:" + ip + ":" + minute(), 120) > cap(env, "MY_PER_ADDRESS_MINUTE", 60)) return fail(req, env, 429, "Too many requests. Wait a minute.");
+    let st;
+    try { st = await env.DB.prepare("SELECT s.id, s.name, s.group_id, s.teacher_id, t.name AS t_name FROM students s JOIN teachers t ON t.id = s.teacher_id WHERE s.token = ?1").bind(m[1]).first(); }
+    catch (e) { return fail(req, env, 404, "This link is not valid."); } /* migration 012 not run yet */
+    if (!st) return fail(req, env, 404, "This link is not valid.");
+    const g = st.group_id ? await env.DB.prepare("SELECT id, name FROM groups WHERE id = ?1").bind(st.group_id).first() : null;
+    const sh = ((await env.DB.prepare("SELECT code, title, url, created_at FROM shares WHERE teacher_id = ?1 AND active = 1 AND (student_id = ?2 OR (student_id IS NULL AND group_id = ?3)) ORDER BY created_at DESC LIMIT 60").bind(st.teacher_id, st.id, st.group_id || "-").all()).results) || [];
+    const rr = ((await env.DB.prepare("SELECT code, right_n, total, at FROM results WHERE student_id = ?1").bind(st.id).all()).results) || [];
+    const done = new Map(rr.map((x) => [x.code, x]));
+    return json(req, env, { teacher: firstName(st.t_name), student: { id: st.id, name: st.name }, group: g ? { id: g.id, name: g.name } : null,
+      items: sh.map((x) => { const d = done.get(x.code); return { code: x.code, title: x.title, url: x.url, given: x.created_at, done: d ? { right: d.right_n, total: d.total, at: d.at } : null }; }) });
+  }
+
   m = p.match(/^\/h\/([a-z0-9]{8})\/open$/);
   if (m && M === "POST") {
     const ip = req.headers.get("CF-Connecting-IP") || "?";
@@ -504,6 +521,18 @@ async function route(req, env) {
       : env.DB.prepare("INSERT INTO students (id, teacher_id, group_id, name, created_at, nick, note) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)").bind(ids[i], me.id, gid, n, now(), names.length === 1 ? nick : "", names.length === 1 ? note : ""));
     try { await env.DB.batch(mk(!!email)); } catch (e) { if (!email) throw e; return fail(req, env, 503, "E-mail addresses are not ready yet. Try again in a few minutes."); } /* migration 011 */
     return json(req, env, { added: names.length, id: names.length === 1 ? ids[0] : undefined });
+  }
+  m = p.match(/^\/students\/([a-z0-9]{10})\/link$/);
+  if (m && M === "POST") {
+    const b = await body(req);
+    const cur = await env.DB.prepare("SELECT id FROM students WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id).first();
+    if (!cur) return fail(req, env, 404, "Student not found.");
+    try {
+      let row = await env.DB.prepare("SELECT token FROM students WHERE id = ?1").bind(m[1]).first();
+      let token = row && row.token;
+      if (!token || b.reset) { token = randomCode(20); await env.DB.prepare("UPDATE students SET token = ?3 WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id, token).run(); }
+      return json(req, env, { token });
+    } catch (e) { return fail(req, env, 503, "Student pages are not ready yet. Try again in a few minutes."); } /* migration 012 */
   }
   m = p.match(/^\/students\/([a-z0-9]{10})$/);
   if (m && M === "POST") {

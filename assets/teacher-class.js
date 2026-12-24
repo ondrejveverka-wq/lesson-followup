@@ -295,7 +295,7 @@
       if (!hw.length) cell = '<span class="fine">nothing this week</span>';
       h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + (r.email ? '<small>' + esc(r.email) + '</small>' : '') + '</td>' +
         '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s pnote" data-id="' + r.id + '" style="cursor:text" title="Click to edit the note">' + (r.note ? esc(r.note.slice(0, 80)) : '<span class="fine">+ note</span>') + '</td>' +
-        '<td>' + cell + '</td><td class="hide-s"><b>' + r.done + '</b> ' + (r.done === 1 ? 'exercise' : 'exercises') + (r.last_at ? '<small>last: ' + ago(r.last_at) + '</small>' : '') + '</td><td><button class="tbtn gh phist" type="button" style="padding:5px 12px;font-size:14px">History</button></td></tr>';
+        '<td>' + cell + '</td><td class="hide-s"><b>' + r.done + '</b> ' + (r.done === 1 ? 'exercise' : 'exercises') + (r.last_at ? '<small>last: ' + ago(r.last_at) + '</small>' : '') + '</td><td><button class="tbtn gh phist" type="button" style="padding:5px 12px;font-size:14px">History</button>' + (waiting(r) ? ' <button class="tbtn gh prem" type="button" data-id="' + r.id + '" style="padding:5px 12px;font-size:14px">Remind</button>' : '') + '</td></tr>';
     });
     h += '</tbody></table></div>' + (rows.length > 500 ? '<p class="fine">Showing 500. Search to narrow it.</p>' : '');
     h += '<p class="fine" style="margin-top:14px">Results are kept for 90 days and then deleted; students and notes stay until you delete them. Mode: private · <a href="#" id="p-sw">switch to school (beta)</a></p>';
@@ -318,7 +318,7 @@
     var r = pv.d.students.filter(function (x) { return x.id === pv.modal; })[0];
     if (!r) { pv.modal = ''; return ''; }
     var h = '<div class="pmodal" id="pm-bg" role="dialog" aria-modal="true" aria-label="' + esc(r.name) + '"><div class="pbox">';
-    h += '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">' + esc(r.name) + '</h2><div class="fine">' + esc([r.nick, pgName(r.group_id)].filter(Boolean).join(' · ')) + '</div></div><button class="tbtn gh" id="pm-x" type="button" aria-label="Close">✕</button></div><div class="row" style="margin:10px 0 0"><button class="tbtn go" id="pm-give" type="button">Give homework</button></div>';
+    h += '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">' + esc(r.name) + '</h2><div class="fine">' + esc([r.nick, pgName(r.group_id)].filter(Boolean).join(' · ')) + '</div></div><button class="tbtn gh" id="pm-x" type="button" aria-label="Close">✕</button></div><div class="row" style="margin:10px 0 0"><button class="tbtn go" id="pm-give" type="button">Give homework</button><button class="tbtn gh" id="pm-remind" type="button">Remind about homework</button></div>';
     h += '<h3 class="plab" style="margin:14px 0 4px">History: homework and mistakes</h3><div id="pm-hist" class="fine" style="font-size:15px">Loading the history…</div>';
     h += '<details style="margin-top:16px;border-top:2px solid #E6DDC3;padding-top:8px"><summary class="plab" style="cursor:pointer">Edit, merge or delete this student</summary><div class="row" style="gap:8px;flex-wrap:wrap;margin-top:8px"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname"><input class="tin e-g" type="text" list="p-gl" value="' + esc(pgName(r.group_id)) + '" placeholder="Group" maxlength="60" aria-label="Group"><input class="tin e-e" type="email" value="' + esc(r.email || '') + '" placeholder="E-mail (optional)" maxlength="254" aria-label="E-mail (optional)"></div>' + groupOptions() +
       '<textarea class="tin e-o" rows="3" style="width:100%;box-sizing:border-box;margin-top:8px" placeholder="Note" maxlength="500" aria-label="Note">' + esc(r.note || '') + '</textarea>' +
@@ -356,6 +356,70 @@
       }).join('');
     }).catch(function (e) { var el = $('pm-hist'); if (el) el.textContent = 'The history could not be loaded' + (e && e.message ? ': ' + e.message : '') + '. Close this and open it again.'; });
   }
+  /* =====================================================================
+     REMIND: a private page for one student (their own homework, done and not done) and a message with its link.
+     The site sends nothing; the teacher sends it from Gmail / the mail app, or copies it.
+     ===================================================================== */
+  var rm = null;
+  var RLANG = {
+    cz: { subject: 'Cvičení na doma', hi: 'Ahoj,', missing: 'ještě ti chybí tato cvičení na doma:', alldone: 'všechna cvičení na doma už máš hotová, super!', page: 'Všechno najdeš na své stránce (je jen tvoje, nikomu ji neposílej):', bye: 'Díky!' },
+    en: { subject: 'Homework', hi: 'Hi,', missing: 'you still have this homework to do:', alldone: 'you have done all your homework, well done!', page: 'You will find everything on your own page (only yours, please do not share it):', bye: 'Thanks,' }
+  };
+  function remindOpen(id) {
+    var st = pv.d.students.filter(function (x) { return x.id === id; })[0]; if (!st) return;
+    var nm = ''; try { nm = ((T.session() || {}).teacher || {}).name || ''; } catch (e) {}
+    var lang = 'cz'; try { lang = localStorage.getItem('lf-hwlang') || 'cz'; } catch (e) {}
+    rm = { st: st, lang: lang, teacher: nm.split(' ')[0] || '', missing: [], link: '', msgEdited: false, msg: '', busy: true, status: 'Getting the student page…' };
+    pv.modal = ''; privDraw(); document.addEventListener('keydown', remindKey); remindDraw();
+    Promise.all([api('/students/' + id + '/results'), api('/students/' + id + '/link', { method: 'POST', body: {} })]).then(function (a) {
+      var done = {}; a[0].results.forEach(function (x) { done[x.code] = 1; });
+      rm.missing = (a[0].given || []).filter(function (g) { return !done[g.code]; }).map(function (g) { return g.title; });
+      var base = location.href.replace(/[#?].*$/, '').replace(/[^/]*$/, '');
+      rm.link = base + 'homework.html?t=' + a[1].token; rm.busy = false; rm.status = ''; remindDraw();
+    }).catch(function (e) { rm.busy = false; rm.status = (e && e.message) || 'Something went wrong.'; remindDraw(); });
+  }
+  function remindKey(e) { if (e.key === 'Escape') remindClose(); }
+  function remindClose() { rm = null; document.removeEventListener('keydown', remindKey); var ov = $('rm-bg'); if (ov) ov.remove(); }
+  function remindBody() {
+    var L = RLANG[rm.lang], l = [L.hi, ''];
+    if (rm.missing.length) { l.push(L.missing); rm.missing.slice(0, 8).forEach(function (t) { l.push('- ' + t); }); } else l.push(L.alldone);
+    l.push('', L.page, rm.link || '[link]', '', L.bye, rm.teacher);
+    return l.join('\n').replace(/\n+$/, '');
+  }
+  function remindDraw() {
+    if (!rm) return;
+    var ov = $('rm-bg'); if (!ov) { ov = document.createElement('div'); ov.id = 'rm-bg'; ov.className = 'pmodal'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); (document.querySelector('.tch') || document.body).append(ov); }
+    if (!rm.msgEdited) rm.msg = remindBody();
+    var dis = rm.busy || !rm.link ? ' disabled' : '';
+    var h = '<div class="pbox" style="width:min(640px,100%)"><div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">Remind ' + esc(rm.st.name) + '</h2><div class="fine">A link to their own page (only their homework). You send it yourself.</div></div><button class="tbtn gh" id="rm-x" type="button" aria-label="Close">✕</button></div>';
+    h += '<div class="fine" style="margin-top:10px">' + (rm.st.email ? 'To: ' + esc(rm.st.email) : 'No e-mail saved for this student (add one in Edit, or type it in the mail).') + '</div>';
+    h += '<h3 class="plab" style="margin:14px 0 4px">Message <select id="rm-lang" class="tsel" style="padding:3px 8px" aria-label="Language"><option value="cz"' + (rm.lang === 'cz' ? ' selected' : '') + '>Čeština</option><option value="en"' + (rm.lang === 'en' ? ' selected' : '') + '>English</option></select></h3>';
+    h += '<textarea id="rm-msg" class="tin" rows="10" style="width:100%;box-sizing:border-box" aria-label="Message">' + esc(rm.msg) + '</textarea>';
+    h += '<div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap"><button class="tbtn go" id="rm-gmail" type="button"' + dis + '>Open in Gmail</button><button class="tbtn gh" id="rm-app" type="button"' + dis + '>Open in mail app</button><button class="tbtn gh" id="rm-copy" type="button"' + dis + '>Copy message</button><a class="tbtn gh" id="rm-view" href="' + esc(rm.link || '#') + '" target="_blank" rel="noopener"' + (rm.link ? '' : ' style="display:none"') + '>See their page ↗</a></div>';
+    h += '<p class="fine" style="min-height:1.4em">' + esc(rm.status) + '</p></div>';
+    ov.innerHTML = h;
+    ov.onclick = function (e) { if (e.target === ov) remindClose(); };
+    $('rm-x').onclick = remindClose;
+    $('rm-lang').onchange = function () { rm.lang = this.value; try { localStorage.setItem('lf-hwlang', rm.lang); } catch (e) {} rm.msgEdited = false; remindDraw(); };
+    $('rm-msg').oninput = function () { rm.msg = this.value; rm.msgEdited = true; };
+    ['gmail', 'app', 'copy'].forEach(function (k) { $('rm-' + k).onclick = function () { remindSend(k); }; });
+  }
+  function remindSend(how) {
+    if (!rm || !rm.link) return;
+    var text = rm.msg, subj = RLANG[rm.lang].subject, to = rm.st.email || '';
+    var done = function (t) { rm.status = t; remindDraw(); };
+    if (how === 'copy') {
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done('Copied. Paste it into your mail or chat.'); }, function () { done('Could not copy. Select the message and copy it yourself.'); });
+      else done('Could not copy. Select the message and copy it yourself.');
+      return;
+    }
+    var url = how === 'gmail' ? 'https://mail.google.com/mail/?view=cm&fs=1' + (to ? '&to=' + encodeURIComponent(to) : '') + '&su=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(text)
+      : 'mailto:' + encodeURIComponent(to).replace(/%40/g, '@') + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(text);
+    if (url.length > 7000) { done('This message is too long for a mail link. Use Copy message.'); return; }
+    if (how === 'gmail') window.open(url, '_blank'); else location.href = url;
+    done('Opened. ' + (to ? 'Check the address and send it.' : 'Type the address in the To box and send it.'));
+  }
+
   /* =====================================================================
      GIVE HOMEWORK: pick exercises, choose one student or the whole group, and the message opens in Gmail or the mail app (or is copied).
      The site sends nothing and keeps no e-mail addresses: the teacher adds the recipient in the mail.
@@ -507,12 +571,14 @@
       api('/students', { method: 'POST', body: { names: v, groupName: $('a-g').value } }).then(function () { pv.adding = false; return privOpen(); }).catch(function (e) { $('a-err').textContent = e.message; });
     });
     app.querySelectorAll('.exl').forEach(function (a) { a.onclick = function (e) { e.stopPropagation(); }; });
-    app.querySelectorAll('.prow').forEach(function (tr) { tr.onclick = function (e) { if (e.target.closest && e.target.closest('a')) return; pv.modal = tr.dataset.id; privDraw(); var b = $('pm-x'); if (b) b.focus(); loadHist(); }; });
+    app.querySelectorAll('.prem').forEach(function (b) { b.onclick = function (e) { e.stopPropagation(); remindOpen(b.dataset.id); }; });
+    app.querySelectorAll('.prow').forEach(function (tr) { tr.onclick = function (e) { if (e.target.closest && (e.target.closest('a') || e.target.closest('.prem'))) return; pv.modal = tr.dataset.id; privDraw(); var b = $('pm-x'); if (b) b.focus(); loadHist(); }; });
     /* pop-up */
     if (pv.modal) {
       var bg = $('pm-bg'); if (bg) { bg.onclick = function (e) { if (e.target === bg) closeModal(); }; bg.onkeydown = function (e) { if (e.key === 'Escape') closeModal(); }; }
       on('pm-x', closeModal);
       on('pm-give', function () { giveOpen({ student: pv.modal }); });
+      on('pm-remind', function () { remindOpen(pv.modal); });
       on('pm-save', function () {
         var box = $('pm-bg');
         api('/students/' + pv.modal, { method: 'POST', body: { name: box.querySelector('.e-n').value, nick: box.querySelector('.e-k').value, groupName: box.querySelector('.e-g').value, note: box.querySelector('.e-o').value, email: box.querySelector('.e-e').value } }).then(function () { pv.modal = ''; return privOpen(); }).catch(function (e) { alert(e.message); });

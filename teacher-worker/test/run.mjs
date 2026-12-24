@@ -183,6 +183,13 @@ try {
   r = await call("/students/" + tom, { method: "POST", token: tok, body: { email: "not an address" } }); assert.equal(r.status, 400);
   r = await call("/overview", { token: tok }); assert.equal(r.data.students.find((s) => s.id === tom).email, "tom@example.com");
   r = await call("/h/" + pc); assert.ok(!JSON.stringify(r.data).includes("tom@example.com")); ok("a student e-mail is saved cleaned, checked, and never shown on a homework link");
+  r = await call("/students/" + tom + "/link", { method: "POST", token: tok2, body: {} }); assert.equal(r.status, 404);
+  r = await call("/students/" + tom + "/link", { method: "POST", token: tok, body: {} }); assert.equal(r.status, 200); const ptok = r.data.token; assert.match(ptok, /^[a-z0-9]{20}$/);
+  r = await call("/students/" + tom + "/link", { method: "POST", token: tok, body: {} }); assert.equal(r.data.token, ptok);
+  r = await call("/my/" + ptok); assert.equal(r.status, 200); assert.equal(r.data.student.name, "Tomáš Novotný"); const mine = r.data.items.map((x) => x.title);
+  assert.ok(mine.includes("Personal") && mine.includes("Playlist: parts")); assert.ok(!mine.includes("Personal for Jana")); assert.ok(r.data.items.find((x) => x.title === "Playlist: parts").done); assert.ok(!JSON.stringify(r.data).includes("lenka"));
+  r = await call("/my/" + "a".repeat(20)); assert.equal(r.status, 404);
+  r = await call("/students/" + tom + "/link", { method: "POST", token: tok, body: { reset: true } }); assert.notEqual(r.data.token, ptok); r = await call("/my/" + ptok); assert.equal(r.status, 404); ok("a student has a private page: only their own homework, a new link replaces the old one");
   r = await call("/overview", { token: tok2 }); assert.equal(r.data.students.length, 0); ok("another teacher sees none of it");
   r = await call("/shares/" + code, { method: "POST", token: tok2, body: { active: false } }); assert.equal(r.status, 404); ok("another teacher cannot switch my link off");
   r = await call("/shares/" + code, { method: "POST", token: tok, body: { active: false } }); assert.equal(r.data.share.active, false);
