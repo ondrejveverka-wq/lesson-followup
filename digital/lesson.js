@@ -130,7 +130,7 @@
   }
   function extras(sec, b) {
     if (b.teacher) sec.append(el("p", "tonly tnote", "<b>Teacher:</b> " + b.teacher));
-    if (b.key) sec.append(el("div", "tonly tnote key", "🔑 <b>Answers (teacher):</b> " + b.key));
+    if (b.key) sec.append(el("div", "tonly tnote key", ic("key") + "<b>Answers (teacher):</b> " + b.key));
   }
   /* explanations: hidden until the student has checked the exercise; always shown in teacher mode */
   function whyBox(sec, b) { if (b.why) sec.append(el("p", "why", "<b>Why?</b> " + b.why)); }
@@ -146,9 +146,9 @@
   function again(sec, b, id) { var x = button("↺ Try again", "light again", function () { rebuild(x.closest(".blk") || sec, b, id); }); x.title = "Empty this exercise and do it again"; return x; }
   /* a Show / Hide button: click once to show, click again to hide */
   function showHide(label, onShow, onHide) {
-    var on = false, x = button("👁 Show " + label, "light", function () { on = !on; x.innerHTML = (on ? "🙈 Hide " : "👁 Show ") + label; x.setAttribute("aria-pressed", on); (on ? onShow : onHide)(); });
+    var on = false, x = button(ic("eye") + "Show " + label, "light", function () { on = !on; x.innerHTML = (on ? ic("eyeoff") + "Hide " : ic("eye") + "Show ") + label; x.setAttribute("aria-pressed", on); (on ? onShow : onHide)(); });
     x.setAttribute("aria-pressed", "false");
-    x.off = function () { if (on) { on = false; x.innerHTML = "👁 Show " + label; x.setAttribute("aria-pressed", "false"); } };
+    x.off = function () { if (on) { on = false; x.innerHTML = ic("eye") + "Show " + label; x.setAttribute("aria-pressed", "false"); } };
     return x;
   }
 
@@ -169,7 +169,7 @@
         go.innerHTML = "❚❚ Pause";
         iv = setInterval(function () { left--; num.textContent = fmt(left); if (left <= 0) { clearInterval(iv); iv = null; num.textContent = "Time!"; go.innerHTML = "▶ Again"; c.classList.add("bump"); } }, 1000);
       });
-      c.append(el("span", "", "⏱"), num, go, button("Reset", "light", function () { clearInterval(iv); iv = null; left = b.timer; num.textContent = fmt(left); go.innerHTML = "▶ Start " + b.timer + " s"; }));
+      c.append(el("span", "dic dic-clock"), num, go, button("Reset", "light", function () { clearInterval(iv); iv = null; left = b.timer; num.textContent = fmt(left); go.innerHTML = "▶ Start " + b.timer + " s"; }));
       sec.append(c);
     }
   };
@@ -677,8 +677,8 @@
     if (b.audio) {
       var au = el("audio"); au.controls = true; au.preload = "none"; au.src = img(b.audio); au.style.width = "100%";
       var pl = el("div", "player");
-      var sl = button("🐢 Slow", "light", function () { au.playbackRate = au.playbackRate < 1 ? 1 : 0.85; sl.innerHTML = au.playbackRate < 1 ? "🐇 Normal speed" : "🐢 Slow"; });
-      var stx = button("📄 Show the text", "light", function () { var on = sec.classList.toggle("show"); stx.innerHTML = on ? "📄 Hide the text" : "📄 Show the text"; });
+      var sl = button(ic("turtle") + "Slow", "light", function () { au.playbackRate = au.playbackRate < 1 ? 1 : 0.85; sl.innerHTML = au.playbackRate < 1 ? ic("speed") + "Normal speed" : ic("turtle") + "Slow"; });
+      var stx = button(ic("doc") + "Show the text", "light", function () { var on = sec.classList.toggle("show"); stx.innerHTML = on ? ic("doc") + "Hide the text" : ic("doc") + "Show the text"; });
       au.addEventListener("ratechange", function () {});
       au.addEventListener("play", function () { sec.classList.add("playing"); });
       au.addEventListener("pause", function () { sec.classList.remove("playing"); });
@@ -694,8 +694,8 @@
     if (b.tts && !b._ttsFailed) {
       var ta = el("audio"); ta.controls = true; ta.preload = "metadata"; ta.src = img(b.tts); ta.style.width = "100%";
       var tp = el("div", "player");
-      var tsl = button("🐢 Slow", "light", function () { ta.playbackRate = ta.playbackRate < 1 ? 1 : 0.8; tsl.innerHTML = ta.playbackRate < 1 ? "🐇 Normal speed" : "🐢 Slow"; });
-      var tst = button("📄 Show the text", "light", function () { var on = sec.classList.toggle("show"); tst.innerHTML = on ? "📄 Hide the text" : "📄 Show the text"; });
+      var tsl = button(ic("turtle") + "Slow", "light", function () { ta.playbackRate = ta.playbackRate < 1 ? 1 : 0.8; tsl.innerHTML = ta.playbackRate < 1 ? ic("speed") + "Normal speed" : ic("turtle") + "Slow"; });
+      var tst = button(ic("doc") + "Show the text", "light", function () { var on = sec.classList.toggle("show"); tst.innerHTML = on ? ic("doc") + "Hide the text" : ic("doc") + "Show the text"; });
       ta.addEventListener("play", function () { sec.classList.add("playing"); });
       ta.addEventListener("pause", function () { sec.classList.remove("playing"); });
       ta.addEventListener("ended", function () { sec.classList.remove("playing"); });
@@ -737,9 +737,9 @@
       if (playing) { stop(); return; }
       playing = true; sec.classList.add("playing"); playBtn.innerHTML = "■ Stop"; speechSynthesis.cancel(); say();
     });
-    var slow = button("🐢 Slow", "light", function () { rate = rate > 0.8 ? 0.72 : 0.92; slow.innerHTML = rate < 0.8 ? "🐇 Normal speed" : "🐢 Slow"; if (playing) { speechSynthesis.cancel(); playing = true; say(); } });
+    var slow = button(ic("turtle") + "Slow", "light", function () { rate = rate > 0.8 ? 0.72 : 0.92; slow.innerHTML = rate < 0.8 ? ic("speed") + "Normal speed" : ic("turtle") + "Slow"; if (playing) { speechSynthesis.cancel(); playing = true; say(); } });
     var again = button("⟲ From the start", "light", function () { idx = 0; if (playing) { speechSynthesis.cancel(); say(); } });
-    var showT = button("📄 Show the text", "light", function () { var on = sec.classList.toggle("show"); showT.innerHTML = on ? "📄 Hide the text" : "📄 Show the text"; });
+    var showT = button(ic("doc") + "Show the text", "light", function () { var on = sec.classList.toggle("show"); showT.innerHTML = on ? ic("doc") + "Hide the text" : ic("doc") + "Show the text"; });
     if (can) { player.append(playBtn, bars, slow, again, showT); }
     else { player.append(el("span", "", "This browser can't read aloud. Read the text instead.")); sec.classList.add("show"); }
     sec.append(player); sec.append(script);
@@ -834,7 +834,7 @@
     sec.append(d);
   }
   function reportLink(sec, b) {
-    var a = el("a", "flag", "🐞 Flag bug · Report a problem");
+    var a = el("a", "flag", "Flag bug · Report a problem");
     var subj = "Problem in a digital lesson: " + L.title;
     a.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent("Lesson: " + L.title + "\nPart: " + b.title + "\nLink: " + lessonLink() + "\n\nWhat is wrong:\n");
     a.title = "Found a bug or a mistake? Tell Ondřej";
@@ -881,7 +881,7 @@
     extras(sec, b);
     var restore = (R[b.type] || R.text)(b, sec, id, st);
     if (b.board) {
-      var bx = el("details", "boardbox"); bx.open = true; bx.innerHTML = "<summary>📋 The board</summary><div class=\"prose\">" + b.board + "</div>";
+      var bx = el("details", "boardbox"); bx.open = true; bx.innerHTML = "<summary>" + ic("board") + "The board</summary><div class=\"prose\">" + b.board + "</div>";
       var last = [].filter.call(sec.children, function (c) { return /(^| )(instr|ex)( |$)/.test(c.className); }).pop();
       if (last) last.after(bx); else sec.children[0].after(bx);
     }
@@ -902,9 +902,9 @@
   }
   function shareOne(id) {
     var w = el("div", "one-share");
-    var b = button("🔗 Copy a link to just this exercise", "light small", function () {
+    var b = button(ic("link") + "Copy a link to just this exercise", "light small", function () {
       var link = oneLink(id);
-      function ok() { b.textContent = "✓ Link copied. Paste it to your student."; setTimeout(function () { b.textContent = "🔗 Copy a link to just this exercise"; }, 3000); }
+      function ok() { b.textContent = "✓ Link copied. Paste it to your student."; setTimeout(function () { b.innerHTML = ic("link") + "Copy a link to just this exercise"; }, 3000); }
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(link).then(ok, function () { prompt("Copy this link:", link); });
       else prompt("Copy this link:", link);
     });
@@ -929,7 +929,7 @@
   }
   if (T) {
     var hi = el("div", "hello");
-    hi.innerHTML = "<p><b>👋 Your teacher" + (T.name ? ", " + esc(T.name) + "," : "") + " sent you this lesson.</b> Do the exercises, and at the end write your surname and press <b>Send to my teacher</b>.</p>";
+    hi.innerHTML = "<p><b>Your teacher" + (T.name ? ", " + esc(T.name) + "," : "") + " sent you this lesson.</b> Do the exercises, and at the end write your surname and press <b>Send to my teacher</b>.</p>";
     root.append(hi);
   }
 
@@ -990,7 +990,7 @@
       if (/^(choose|write|story|sort|whoami|truefalse|match)$/.test(b.type)) nEx++;
       main.append(build(b, id));
       if (!T && !new URLSearchParams(location.search).get("only") && /^(choose|write|story|sort|whoami|truefalse|match|listen)$/.test(b.type)) {
-        var sd = el("details", "blksend"); sd.append(el("summary", "", "📨 Send this exercise to your teacher"));
+        var sd = el("details", "blksend"); sd.append(el("summary", "", ic("send") + "Send this exercise to your teacher"));
         sd.addEventListener("toggle", function (sdd) { return function () { if (sdd.open && !sdd.querySelector(".sendbox")) sdd.append(sendBox(id)); }; }(sd));
         main.append(sd);
       }
@@ -1004,16 +1004,16 @@
   fin.append(nameField(T ? "Your surname" : "Your surname (optional)"));
   var pre = el("pre", "result");
   fin.append(pre);
-  var copyBtn = button("📋 Copy my result", "light", function () {
+  var copyBtn = button(ic("board") + "Copy my result", "light", function () {
     var txt = resultText();
-    function done() { copyBtn.textContent = "✓ Copied"; setTimeout(function () { copyBtn.textContent = "📋 Copy my result"; }, 2500); }
+    function done() { copyBtn.textContent = "✓ Copied"; setTimeout(function () { copyBtn.innerHTML = ic("board") + "Copy my result"; }, 2500); }
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () { selectPre(); });
     else selectPre();
   });
   function selectPre() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); copyBtn.textContent = "Press Ctrl+C / Cmd+C"; }
   var mailA, gmailA;
   if (T) {
-    mailA = el("a", "lbtn", "📨 Send by e-mail");
+    mailA = el("a", "lbtn", ic("send") + "Send by e-mail");
     gmailA = el("a", "lbtn light", "Send with Gmail"); gmailA.target = "_blank"; gmailA.rel = "noopener";
     fin.append(toolbar([mailA, gmailA, copyBtn]));
     fin.append(el("p", "small", "This opens your e-mail with the result already written. Nothing is sent until you press Send there. No e-mail on this device? Press <b>Copy my result</b> and paste it into a message to your teacher."));
@@ -1021,7 +1021,7 @@
     fin.append(sendBox(null));
     fin.append(toolbar([copyBtn, button(ic("print") + "Print or save as PDF", "light", function () { window.print(); })]));
   }
-  var keep = el("p", "keep", "💾 Your answers and notes are saved <b>in this browser on this device only</b>. On another phone or computer you start again. ");
+  var keep = el("p", "keep", "Your answers and notes are saved <b>in this browser on this device only</b>. On another phone or computer you start again. ");
   keep.append(button("Start the lesson again", "small light", function () {
     if (!confirm("Delete all your answers and notes in this lesson?")) return;
     store(KEY, null); S = { v: 1, name: "", secs: 0, b: {} }; clearTimeout(saveTimer);
@@ -1034,18 +1034,18 @@
   /* Send straight to Ondřej's inbox (Web3Forms: no login, the key is public by design) */
   function sendBox(only) {
     var w = el("div", "sendbox");
-    w.append(el("h3", "", "📨 Send it to Ondřej"));
+    w.append(el("h3", "", ic("send") + "Send it to Ondřej"));
     if (only) w.append(nameField(CLASS ? "Your surname (optional)" : "Your surname"));
     var msg = el("textarea", "sendmsg"); msg.rows = 2; msg.placeholder = "A message for Ondřej (optional)"; msg.setAttribute("aria-label", "Message");
     var out = el("p", "sendout", "");
-    var go = button("📨 Send", "", function () {
+    var go = button(ic("send") + "Send", "", function () {
       if (!CLASS && (!S.name || !S.name.trim())) { out.className = "sendout bad"; out.textContent = "Please write your surname first."; var n = w.querySelector(".namef input") || document.querySelector(".namef input"); if (n) n.focus(); return; }
       var txt = resultText(only) + (msg.value.trim() ? "\n\nMessage:\n" + msg.value.trim() : "");
       go.disabled = true; out.className = "sendout"; out.textContent = "Sending…";
       fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({ access_key: SEND_KEY, subject: "Answers" + (CLASS ? " [" + CLASS + "]" : "") + ": " + ((S.name || "").trim() || "(no name)") + " · " + (only ? titles[only] + " · " : "") + L.title, from_name: "Lesson Follow-up", name: (S.name || "").trim() || "A student", message: txt }) })
         .then(function (r) { return r.json(); })
-        .then(function (j) { if (!j.success) throw new Error(j.message || "error"); out.className = "sendout ok"; out.textContent = "✓ Sent. Ondřej has your answers. Thank you!"; go.textContent = "📨 Send again"; go.disabled = false; })
+        .then(function (j) { if (!j.success) throw new Error(j.message || "error"); out.className = "sendout ok"; out.textContent = "✓ Sent. Ondřej has your answers. Thank you!"; go.innerHTML = ic("send") + "Send again"; go.disabled = false; })
         .catch(function () {
           go.disabled = false; out.className = "sendout bad";
           out.innerHTML = "It didn't send (no internet?). Try again, or <a href=\"mailto:" + EMAIL + "?subject=" + encodeURIComponent("Answers: " + L.title) + "&body=" + encodeURIComponent(txt) + "\">send it by e-mail</a>.";

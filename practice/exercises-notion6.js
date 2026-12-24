@@ -23,8 +23,8 @@ Object.assign(window.EXERCISES, {
     description: "Who says it?",
     instructions: "Who says it: the guest or the receptionist?",
     categories: [
-      { name: "Guest 🧳", items: ["Excuse me, I have a problem with my room.", "Can I have a different room, please?", "Can someone fix it, please?", "I need a new key, please."] },
-      { name: "Receptionist 🛎️", items: ["I'm sorry to hear that. Let me check.", "What room number are you in?", "Please wait a moment.", "Is there anything else you need?"] },
+      { name: "Guest", items: ["Excuse me, I have a problem with my room.", "Can I have a different room, please?", "Can someone fix it, please?", "I need a new key, please."] },
+      { name: "Receptionist", items: ["I'm sorry to hear that. Let me check.", "What room number are you in?", "Please wait a moment.", "Is there anything else you need?"] },
     ],
   },
   "hotel-problems-wheel": {
@@ -33,9 +33,9 @@ Object.assign(window.EXERCISES, {
     description: "Spin a problem. The guest explains politely, the receptionist apologises and offers a solution. Then switch roles.",
     instructions: "Spin a problem. The guest explains politely, the receptionist apologises and offers a solution. Then switch roles.",
     items: [
-      "❄️ The air conditioning is broken.", "🚿 There are no towels.", "🔊 The room is very noisy at night.", "🚽 The toilet doesn't flush.",
-      "🔑 You lost your room key.", "🧹 The room is not clean.", "⏰ The wake-up call didn't happen.", "🕷️ There is a spider in the room!",
-      "🌡️ It's too hot in the room.", "💵 You were charged for something you didn't use.", "🛏️ The bed is very uncomfortable.", "🛗 The lift isn't working.",
+      "The air conditioning is broken.", "There are no towels.", "The room is very noisy at night.", "The toilet doesn't flush.",
+      "You lost your room key.", "The room is not clean.", "The wake-up call didn't happen.", "There is a spider in the room!",
+      "It's too hot in the room.", "You were charged for something you didn't use.", "The bed is very uncomfortable.", "The lift isn't working.",
     ],
   },
 
@@ -105,7 +105,7 @@ Object.assign(window.EXERCISES, {
     title: "Plan the trip: cheap or comfortable?",
     description: "Student A wants cheap and simple, Student B wants comfortable and expensive. Spin and agree.",
     instructions: "Student A wants cheap and simple (hostel, bus, picnic). Student B wants comfortable (hotel, plane, restaurants). Spin, discuss and agree.",
-    items: ["🏨 Where will you stay?", "🚆 How will you get there?", "📅 What will you do?", "🍽 Where will you eat?", "💰 How much will you spend?", "⏰ How long will you stay?", "👩‍👩‍👦 Who books what?"],
+    items: ["Where will you stay?", "How will you get there?", "What will you do?", "Where will you eat?", "How much will you spend?", "How long will you stay?", "Who books what?"],
   },
 
   /* ===== PROM AND GRADUATION (A2-B1) ===== */

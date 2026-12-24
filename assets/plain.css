@@ -394,3 +394,39 @@ html:not(#z):not(#z) body.is-play .playstage.started .howto,html:not(#z):not(#z)
 @media (max-width:560px){html body .wheelwrap{width:min(270px,66vw)}}
 /* 24 Dec 2026: wheel never taller than the screen leaves room for: SPIN stays visible on laptops */
 @media (min-width:561px){html body .wheelwrap{width:min(460px,86vw,max(240px,calc(100vh - 470px)))}}
+
+/* 24 Dec 2026: own icons instead of emoji (no emoji anywhere: node tools/check-emoji.js) */
+html:not(#z):not(#z) body .ic-key::before{background-image:url("/assets/icons/key.svg")}
+html:not(#z):not(#z) body .ic-eye::before{background-image:url("/assets/icons/eye.svg")}
+html:not(#z):not(#z) body .ic-eyeoff::before{background-image:url("/assets/icons/eyeoff.svg")}
+html:not(#z):not(#z) body .ic-turtle::before{background-image:url("/assets/icons/turtle.svg")}
+html:not(#z):not(#z) body .ic-speed::before{background-image:url("/assets/icons/speed.svg")}
+html:not(#z):not(#z) body .ic-link::before{background-image:url("/assets/icons/link.svg")}
+html:not(#z):not(#z) body .ic-board::before{background-image:url("/assets/icons/board.svg")}
+html:not(#z):not(#z) body .ic-warn::before{background-image:url("/assets/icons/warn.svg")}
+html:not(#z):not(#z) body .ic-film::before{background-image:url("/assets/icons/film.svg")}
+html:not(#z):not(#z) body .ic-sun::before{background-image:url("/assets/icons/sun.svg")}
+html:not(#z):not(#z) body .ic-moon::before{background-image:url("/assets/icons/moon.svg")}
+html:not(#z):not(#z) body .ic-flame::before{background-image:url("/assets/icons/flame.svg")}
+html:not(#z):not(#z) body .ic-back5::before{background-image:url("/assets/icons/back5.svg")}
+html:not(#z):not(#z) body .ic-mic::before{background-image:url("/assets/icons/mic.svg")}
+html:not(#z):not(#z) body .ic-star::before{background-image:url("/assets/icons/star.svg")}
+html:not(#z):not(#z) body .ic-sparkle::before{background-image:url("/assets/icons/sparkle.svg")}
+html:not(#z):not(#z) body .ic-bean::before{background-image:url("/assets/icons/bean.svg")}
+html:not(#z):not(#z) body .ic-cookie::before{background-image:url("/assets/icons/cookie.svg")}
+html:not(#z):not(#z) body .ic-sign-pos::before{background-image:url("/assets/icons/sign-pos.svg")}
+html:not(#z):not(#z) body .ic-sign-neg::before{background-image:url("/assets/icons/sign-neg.svg")}
+html:not(#z):not(#z) body .ic-sign-que::before{background-image:url("/assets/icons/sign-que.svg")}
+html:not(#z):not(#z) body .ic-flag-us::before{background-image:url("/assets/icons/flag-us.svg")}
+html:not(#z):not(#z) body .ic-flag-gb::before{background-image:url("/assets/icons/flag-gb.svg")}
+html:not(#z):not(#z) body .ic-flag-jp::before{background-image:url("/assets/icons/flag-jp.svg")}
+html:not(#z):not(#z) body .ic-flag-ch::before{background-image:url("/assets/icons/flag-ch.svg")}
+html:not(#z):not(#z) body .ic-flag-es::before{background-image:url("/assets/icons/flag-es.svg")}
+html:not(#z):not(#z) body .ic-flag-fr::before{background-image:url("/assets/icons/flag-fr.svg")}
+html:not(#z):not(#z) body .ic-flag-it::before{background-image:url("/assets/icons/flag-it.svg")}
+html:not(#z):not(#z) body .ic-flag-mx::before{background-image:url("/assets/icons/flag-mx.svg")}
+html:not(#z):not(#z) body .ic-flag-tr::before{background-image:url("/assets/icons/flag-tr.svg")}
+html:not(#z):not(#z) body .ic-back5::before,html:not(#z):not(#z) body .ic-eye::before,html:not(#z):not(#z) body .ic-link::before{width:1.2em;height:1.2em}
+html:not(#z):not(#z) body .czline:not(:empty)::before,html:not(#z):not(#z) body .vc:not(:empty)::before,html:not(#z):not(#z) body .czsw::before{content:"";display:inline-block;width:1.15em;height:1.15em;margin:-.15em .4em -.2em 0;vertical-align:middle;background:url("/assets/icons/czech.svg") no-repeat center/contain}
+html:not(#z):not(#z) body .sign{display:inline-block;width:1.5em;height:1.5em;margin:-.2em .1em -.2em 0;vertical-align:middle;background:no-repeat center/contain;font-size:1em}
+html:not(#z):not(#z) body .sign.pos{background-image:url("/assets/icons/sign-pos.svg")}html:not(#z):not(#z) body .sign.neg{background-image:url("/assets/icons/sign-neg.svg")}html:not(#z):not(#z) body .sign.que{background-image:url("/assets/icons/sign-que.svg")}

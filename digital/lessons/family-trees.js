@@ -5,7 +5,7 @@
   function row(items) { return "<div class=\"frow\">" + items.join("") + "</div>"; }
   function tree(rows) { return "<div class=\"ftree\">" + rows.join("<div class=\"fline\"></div>") + "</div>"; }
   function slip(start, qa) {
-    return "<div class=\"dyk\"><b>Speaking slip</b>👉 Start like this: \"" + start + "\"<ul>" + qa.map(function (x) { return "<li>" + x[0] + " → <i>\"" + x[1] + "\"</i></li>"; }).join("") + "</ul></div>";
+    return "<div class=\"dyk\"><b>Speaking slip</b>Start like this: \"" + start + "\"<ul>" + qa.map(function (x) { return "<li>" + x[0] + " → <i>\"" + x[1] + "\"</i></li>"; }).join("") + "</ul></div>";
   }
   var HHT = ["his", "her", "their"];
   function gaps(title, items) {

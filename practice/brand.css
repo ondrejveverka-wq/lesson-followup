@@ -278,7 +278,7 @@ body[data-sec="practice"] .chip.dragging{opacity:.35}
 body[data-sec="practice"] .bucket.dragover{border-color:#F5C842!important;border-style:solid!important;background:color-mix(in srgb,#F5C842 14%,transparent)!important}
 html:not(.zz) body[data-sec="practice"] .bucket .chip.ok{background:#22A05A!important;border-color:#22A05A!important;color:#fff!important}
 html:not(.zz) body[data-sec="practice"] .pool .chip.bad{background:#D9472B!important;border-color:#D9472B!important;color:#fff!important;animation:shake .4s}
-/* 9 Dec: the speaking question (🗣️) was white on white with only a curved left border showing, which looked like a stray "(" */
+/* 9 Dec: the speaking question () was white on white with only a curved left border showing, which looked like a stray "(" */
 html:not(.zz) body[data-sec="practice"]:not(.dig) .askq{background:color-mix(in srgb,#F5C842 16%,transparent)!important;border:0!important;border-left:4px solid #F5C842!important;border-radius:4px 12px 12px 4px!important;color:var(--cream)!important;text-align:left;padding:10px 14px!important}
 /* Flip cards: visible way to flip and to finish (9 Dec 2026) */
 .fliptip{text-align:center;margin:14px 0 6px;opacity:.75;font-size:15px}
@@ -466,3 +466,8 @@ html.dark .czline,html[data-theme=dark] .czline{color:#e6c97a}
 /* Czech help under tiles, chips, listening options, dialogue lines (22 Dec 2026) */
 .tile .czline.czopt,.chip .czline.czopt,.lopt .czline.czopt,.face .czline.czopt{display:block;margin:.15rem 0 0;font:italic 400 .75rem/1.2 "DM Sans",system-ui,sans-serif;opacity:.85}
 .czline.czdl{display:block;margin-top:.15rem;font:italic 400 .85rem/1.3 "DM Sans",system-ui,sans-serif}
+
+/* 24 Dec 2026: day/night button and falling cups use own icons */
+.ecb-mode{background-repeat:no-repeat;background-position:center;background-size:22px}
+.ecb-mode.to-light{background-image:url("/assets/icons/sun.svg")}.ecb-mode.to-dark{background-image:url("/assets/icons/moon.svg")}
+.ch-drop{background:no-repeat center/contain}

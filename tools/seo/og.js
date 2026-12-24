@@ -2,6 +2,8 @@
    Same look as assets/og-practice.png. Run once after changing a type: node tools/seo/og.js [type…]  (needs Playwright) */
 const { chromium } = require('playwright');
 const path = require('path');
+const fs = require('fs');
+const IC = (n) => 'data:image/svg+xml;base64,' + fs.readFileSync(path.join(__dirname, '../../assets/icons', n + '.svg')).toString('base64');
 const T = {
   quiz: ['Multiple choice', 'Choose the right answer.', { q: 'She ____ here since 2019.', opts: ['lived', 'has lived ✓', 'lives'], ok: 1 }],
   gap: ['Gap fill', 'Type the missing word.', { q: 'Can I pay by ____?', type: 'card' }],
@@ -13,7 +15,7 @@ const T = {
   memory: ['Memory game', 'Turn two cards. Find the pair.', { mem: ['big', '?', 'small', '?', '?', 'cheap'] }],
   speak: ['Speaking', 'Answer out loud.', { q: 'What do you do in the evening?', note: 'I usually… · Sometimes I…' }],
   circle: ['Choose the right form', 'Tap the right word.', { q: 'My parents', opts: ['is', 'are ✓', 'am'], ok: 1, after: 'teachers.' }],
-  write: ['Write the sentence', 'From a cue to a whole sentence.', { q: '➖  I / hungry', type: "I'm not hungry." }],
+  write: ['Write the sentence', 'From a cue to a whole sentence.', { q: '−  I / hungry', type: "I'm not hungry." }],
   dialogue: ['Conversation', 'Fill in the dialogue, then read it out loud.', { lines: [['A', 'Is it really taller in summer?'], ['B', 'Yes, it ____ !']] }],
   listen: ['Listening', 'Listen to a true story, then answer.', { listen: 'The dog at the station' }],
   story: ['Short story', 'Read a story. Tap the words you don’t know.', { story: ['On the twentieth of December, my dad came home with a ', 'fish', ' in a plastic bag.'] }],
@@ -29,8 +31,8 @@ function card(name, d) {
   else if (d.wheel) inner = `<div class="wheel"><div class="w"></div><p class="q sm">${esc(d.wheel)}</p></div>`;
   else if (d.sort) inner = d.sort.map(([h, w]) => `<div class="box"><b>${esc(h)}</b><span>${esc(w)}</span></div>`).join('');
   else if (d.chips) inner = `<div class="chips">${d.chips.map((c, i) => `<span class="${i < 4 ? 'on' : ''}">${esc(c)}</span>`).join('')}</div>`;
-  else if (d.mem) inner = `<div class="mem">${d.mem.map((c) => `<span class="${c === '?' ? 'back' : ''}">${esc(c === '?' ? '☕' : c)}</span>`).join('')}</div>`;
-  else if (d.note) inner = `<p class="q">${esc(d.q)}</p><div class="opt typed">🎙  ${esc(d.note)}</div>`;
+  else if (d.mem) inner = `<div class="mem">${d.mem.map((c) => `<span class="${c === '?' ? 'back' : ''}">${c === '?' ? `<img src="${IC('cup')}" width="44" height="44" alt="">` : esc(c)}</span>`).join('')}</div>`;
+  else if (d.note) inner = `<p class="q">${esc(d.q)}</p><div class="opt typed"><img src="${IC('mic')}" width="26" height="26" alt="" style="vertical-align:middle;margin-right:8px">${esc(d.note)}</div>`;
   else if (d.lines) inner = d.lines.map(([s, l]) => `<div class="line"><b>${s}</b><span>${esc(l)}</span></div>`).join('');
   else if (d.story) inner = `<p class="q" style="font-family:Gelasio,serif;font-weight:400;line-height:1.6">${esc(d.story[0])}<span style="background:#F5C842;border-radius:4px;padding:0 3px">${esc(d.story[1])}</span>${esc(d.story[2])}</p><div class="opt"><b>fish</b> · an animal that lives in water <i style="opacity:.6">· I give up</i></div>`;
   else if (d.listen) inner = `<div class="play"><span>▶</span><div class="bar"><i></i></div></div><p class="q sm">${esc(d.listen)}</p>`;
@@ -55,7 +57,7 @@ const html = (k) => { const [name, sub, d] = T[k]; return `<!doctype html><html>
 .mem{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.mem span{height:90px;border-radius:12px;background:#F2E6CA;color:#0E1A33;display:grid;place-items:center;font:700 24px Gelasio,serif}.mem .back{background:#0A1428;border:2px solid rgba(242,230,202,.25);font-size:30px}
 .line{display:flex;gap:12px;align-items:baseline;margin:6px 0 14px}.line b{background:#F5C842;color:#0E1A33;border-radius:50%;width:36px;height:36px;flex:none;display:grid;place-items:center;font:700 18px 'DM Sans'}.line span{font:600 24px/1.3 'DM Sans'}
 .play{display:flex;align-items:center;gap:16px}.play span{width:72px;height:72px;border-radius:50%;background:#F5C842;color:#0E1A33;display:grid;place-items:center;font-size:30px}.bar{flex:1;height:10px;border-radius:9px;background:rgba(242,230,202,.2)}.bar i{display:block;width:40%;height:100%;border-radius:9px;background:#F5C842}
-</style></head><body><div class="l"><div class="logo"><span class="cup">☕</span><span>Lesson <i>Follow</i> Up</span></div>
+</style></head><body><div class="l"><div class="logo"><span class="cup"><img src="${IC('cup')}" width="34" height="34" alt=""></span><span>Lesson <i>Follow</i> Up</span></div>
 <p class="eb">FREE · NO LOGIN · A1 TO C1</p><h1>${k === 'all' ? 'All the <em>exercises</em>' : esc(name)}</h1><p class="sub">${k === 'all' ? 'Free English exercises by level and topic.' : 'Free English exercise. ' + esc(sub)}</p></div>
 ${card(name, d)}<p class="foot"><b>lessonfollowup.com</b> · exercises from real lessons</p></body></html>`; };
 (async () => {

@@ -16,7 +16,7 @@
   function modeButton() {
     if (document.querySelector('.ecb-mode')) return;
     var b = document.createElement('button'); b.type = 'button'; b.className = 'ecb-mode';
-    var paint = function () { var n = H.classList.contains('ecb-night'); b.textContent = n ? '☀' : '☾'; b.title = n ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', n ? 'Switch to light mode' : 'Switch to dark mode'); b.setAttribute('aria-pressed', n); };
+    var paint = function () { var n = H.classList.contains('ecb-night'); b.textContent = ''; b.classList.toggle('to-light', n); b.classList.toggle('to-dark', !n); b.title = n ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', n ? 'Switch to light mode' : 'Switch to dark mode'); b.setAttribute('aria-pressed', n); };
     b.onclick = function () { var n = !H.classList.contains('ecb-night'); H.classList.toggle('ecb-night', n); try { localStorage.setItem('lf-theme', n ? 'dark' : 'light'); } catch (e) {} paint(); };
     paint(); document.body.append(b);
   }
@@ -24,7 +24,7 @@
   try { new MutationObserver(function () { if (H.classList.contains('lf-dark')) H.classList.remove('lf-dark'); }).observe(H, { attributes: true, attributeFilter: ['class'] }); } catch (e) {}
 
   /* ---------- Czech help: hidden by default, one switch for everything Czech ---------- */
-  var CZ = /[ěščřžýůťďňĚŠČŘŽÝŮŤĎŇ]|🇨🇿|\b(je|jsem|jsou|není|nebo|když|protože|tvrdě|skoro)\b/;
+  var CZ = /[ěščřžýůťďňĚŠČŘŽÝŮŤĎŇ]|\b(je|jsem|jsou|není|nebo|když|protože|tvrdě|skoro)\b/;
   function czOn() { return S.get('lf-cz', '0') === '1'; }
   function applyCz() { document.documentElement.classList.toggle('cz-on', czOn()); }
   applyCz();
@@ -89,13 +89,13 @@
     var old = document.querySelector('.cheers'); if (old) old.remove();
     var ov = mk('div', 'cheers'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', '8 coffees!');
     var rain = mk('div', 'ch-rain'); rain.setAttribute('aria-hidden', 'true');
-    var bits = ['☕', '☕', '☕', '🥐', '✨', '⭐', '🍪'];
+    var bits = ['cup', 'cup', 'cup', 'bean', 'sparkle', 'star', 'cookie'];
     for (var i = 0; i < 46; i++) {
-      var d = mk('span', 'ch-drop', bits[i % bits.length]);
+      var d = mk('span', 'ch-drop'); d.style.backgroundImage = 'url(/assets/icons/' + bits[i % bits.length] + '.svg)';
       d.style.left = (Math.random() * 100) + '%';
       d.style.animationDelay = (Math.random() * 2.2) + 's';
       d.style.animationDuration = (2.6 + Math.random() * 2.4) + 's';
-      d.style.fontSize = (18 + Math.random() * 26) + 'px';
+      d.style.width = d.style.height = (20 + Math.random() * 26) + 'px';
       d.style.setProperty('--r', ((Math.random() * 720) - 360) + 'deg');
       rain.append(d);
     }
@@ -115,7 +115,7 @@
     } else {
       bx.append(mk('h2', '', 'You finished 8 coffees!'),
         mk('p', 'ch-sub', (cards > 1 ? 'That is coffee card number ' + cards + '. ' : '') + 'Eight exercises done. Your coffee break is complete. Have a real one, then tell someone.'));
-      var msg = 'Hey, I finished 8 coffees of English on Lesson Follow Up ☕☕☕☕☕☕☕☕ Let\'s go! ' + link;
+      var msg = 'Hey, I finished 8 coffees of English on Lesson Follow Up (8 of 8). Let\'s go! ' + link;
       var sh = mk('div', 'ch-share');
       if (navigator.share) { var ns = mk('button', 'btn go', 'Send it'); ns.type = 'button'; ns.onclick = function () { navigator.share({ title: '8 coffees!', text: 'Hey, I finished 8 coffees of English. Let\'s go!', url: link }).catch(function () {}); }; sh.append(ns); }
       var wa = mk('a', 'btn ' + (navigator.share ? 'ghost' : 'go'), 'WhatsApp'); wa.href = 'https://wa.me/?text=' + encodeURIComponent(msg); wa.target = '_blank'; wa.rel = 'noopener';
@@ -125,9 +125,9 @@
       sh.append(wa, em, cp);
       var ed = mk('div', 'ch-mail'); ed.hidden = true;
       var to = mk('input'); to.type = 'email'; to.placeholder = 'Their e-mail (optional)'; to.setAttribute('aria-label', 'Their e-mail');
-      var tx = mk('textarea'); tx.rows = 4; tx.value = 'Hey,\n\nI just finished 8 coffees of English on Lesson Follow Up ☕ (8 exercises, one coffee each). Let\'s go, try it too:\n' + link + '\n';
+      var tx = mk('textarea'); tx.rows = 4; tx.value = 'Hey,\n\nI just finished 8 coffees of English on Lesson Follow Up (8 exercises, one coffee each). Let\'s go, try it too:\n' + link + '\n';
       var sd = mk('a', 'btn go', 'Open in my e-mail →');
-      var upd = function () { sd.href = 'mailto:' + encodeURIComponent(to.value.trim()).replace(/%40/g, '@') + '?subject=' + encodeURIComponent('I finished 8 coffees! ☕') + '&body=' + encodeURIComponent(tx.value); };
+      var upd = function () { sd.href = 'mailto:' + encodeURIComponent(to.value.trim()).replace(/%40/g, '@') + '?subject=' + encodeURIComponent('I finished 8 coffees!') + '&body=' + encodeURIComponent(tx.value); };
       to.oninput = upd; tx.oninput = upd; upd();
       ed.append(to, tx, sd);
       em.onclick = function () { ed.hidden = !ed.hidden; if (!ed.hidden) tx.focus(); };
@@ -221,7 +221,7 @@
     /* card 1: streak */
     var c = mk('div', 'progcard');
     c.append(mk('h3', 'pg-h', 'Your streak'));
-    c.append(mk('p', 'pg-big', s ? s + (s === 1 ? ' day' : ' days') + ' in a row' + (s >= 3 ? ' 🔥' : '') : 'Not started yet'));
+    c.append(mk('p', 'pg-big', s ? s + (s === 1 ? ' day' : ' days') + ' in a row' + '' : 'Not started yet'));
     c.append(mk('p', 'pg-sub', !s ? 'Finish one exercise today to start. You get a coffee for every day you practise.' : todayDone ? 'Nice, today is done. Come back tomorrow.' : 'Do one exercise today to keep it going.'));
     var row = mk('div', 'pg-cups'), names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
     for (var i = 6; i >= 0; i--) {

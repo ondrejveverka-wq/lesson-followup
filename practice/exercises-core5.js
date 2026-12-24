@@ -1,5 +1,5 @@
 /* be or do? (A1–A2) and Business English (B1–C1). All sentences written for this site. Added 5 Dec 2026.
-   tags: extra words for search and the chips on each card. 'business' puts an exercise under 💼 Business. */
+   tags: extra words for search and the chips on each card. 'business' puts an exercise under Business. */
 (function () {
 const G = 'grammar', V = 'vocab';
 const BEDO = ['be', 'do / does', 'be vs do', 'negatives', 'questions', 'Czech mistakes'];

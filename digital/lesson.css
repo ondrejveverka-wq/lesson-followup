@@ -463,3 +463,39 @@ html.ecb-night body.dig.okbtns .brow .lbtn:not(.opt):not(.chip):not(.oddw){color
 }
 
 @media(max-width:600px){.prose table,.gbox table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}.prose td,.prose th,.gbox td,.gbox th{min-width:70px}}
+
+/* 24 Dec 2026: own icons instead of emoji */
+.dic-key{background-image:url("../assets/icons/key.svg")}
+.dic-eye{background-image:url("../assets/icons/eye.svg")}
+.dic-eyeoff{background-image:url("../assets/icons/eyeoff.svg")}
+.dic-turtle{background-image:url("../assets/icons/turtle.svg")}
+.dic-speed{background-image:url("../assets/icons/speed.svg")}
+.dic-link{background-image:url("../assets/icons/link.svg")}
+.dic-board{background-image:url("../assets/icons/board.svg")}
+.dic-warn{background-image:url("../assets/icons/warn.svg")}
+.dic-film{background-image:url("../assets/icons/film.svg")}
+.dic-sun{background-image:url("../assets/icons/sun.svg")}
+.dic-moon{background-image:url("../assets/icons/moon.svg")}
+.dic-flame{background-image:url("../assets/icons/flame.svg")}
+.dic-back5{background-image:url("../assets/icons/back5.svg")}
+.dic-mic{background-image:url("../assets/icons/mic.svg")}
+.dic-star{background-image:url("../assets/icons/star.svg")}
+.dic-sparkle{background-image:url("../assets/icons/sparkle.svg")}
+.dic-bean{background-image:url("../assets/icons/bean.svg")}
+.dic-cookie{background-image:url("../assets/icons/cookie.svg")}
+.dic-sign-pos{background-image:url("../assets/icons/sign-pos.svg")}
+.dic-sign-neg{background-image:url("../assets/icons/sign-neg.svg")}
+.dic-sign-que{background-image:url("../assets/icons/sign-que.svg")}
+.dic-flag-us{background-image:url("../assets/icons/flag-us.svg")}
+.dic-flag-gb{background-image:url("../assets/icons/flag-gb.svg")}
+.dic-flag-jp{background-image:url("../assets/icons/flag-jp.svg")}
+.dic-flag-ch{background-image:url("../assets/icons/flag-ch.svg")}
+.dic-flag-es{background-image:url("../assets/icons/flag-es.svg")}
+.dic-flag-fr{background-image:url("../assets/icons/flag-fr.svg")}
+.dic-flag-it{background-image:url("../assets/icons/flag-it.svg")}
+.dic-flag-mx{background-image:url("../assets/icons/flag-mx.svg")}
+.dic-flag-tr{background-image:url("../assets/icons/flag-tr.svg")}
+.dic-clock{background-image:url("../assets/icons/clock.svg")}
+.dic-doc{background-image:url("../assets/icons/doc.svg")}
+.dic-key{background-image:url("../assets/icons/key.svg")}
+.flagimg{width:28px;height:28px;display:block}

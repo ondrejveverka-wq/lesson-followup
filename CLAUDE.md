@@ -12,3 +12,4 @@
 - Long text pages (lessons, topics, blog) are broken into visual cards or sections, not one wall of text. Lists of cards (exercises, lessons, topics) are two per row on phones.
 - Tap targets at least 36 px, text at least 12 px, form fields 16 px (so iPhone does not zoom).
 - Testing: serve the repo locally (`python3 -m http.server`), use Playwright with an iPhone viewport, stub web3forms and GoatCounter so no real e-mail is sent. Never send real e-mails from tests.
+- No emoji anywhere (text, buttons, titles, share texts, exercise content, lessons, blog, generated pages): they feel cheap. Use the own icon set in `assets/icons` (draw a new SVG there when missing; picture icons in `practice/img/tw` are recoloured into our palette). `node tools/check-emoji.js` fails on any emoji and runs at the end of `node tools/seo/build.js`. Plain typographic marks (→ ✓ ✗ ★) are fine.

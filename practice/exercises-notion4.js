@@ -9,10 +9,10 @@ Object.assign(window.EXERCISES, {
     title: "American or British?",
     description: "Match the American word with the British word.",
     pairs: [
-      ["cookie 🇺🇸", "biscuit 🇬🇧"], ["apartment 🇺🇸", "flat 🇬🇧"], ["elevator 🇺🇸", "lift 🇬🇧"],
-      ["trash can 🇺🇸", "bin 🇬🇧"], ["soccer 🇺🇸", "football 🇬🇧"], ["candy 🇺🇸", "sweets 🇬🇧"],
-      ["vacation 🇺🇸", "holiday 🇬🇧"], ["truck 🇺🇸", "lorry 🇬🇧"], ["pants 🇺🇸", "trousers 🇬🇧"],
-      ["drugstore 🇺🇸", "chemist 🇬🇧"],
+      ["cookie (US)", "biscuit (UK)"], ["apartment (US)", "flat (UK)"], ["elevator (US)", "lift (UK)"],
+      ["trash can (US)", "bin (UK)"], ["soccer (US)", "football (UK)"], ["candy (US)", "sweets (UK)"],
+      ["vacation (US)", "holiday (UK)"], ["truck (US)", "lorry (UK)"], ["pants (US)", "trousers (UK)"],
+      ["drugstore (US)", "chemist (UK)"],
     ],
   },
   "us-uk-memory": {
@@ -137,8 +137,8 @@ Object.assign(window.EXERCISES, {
     title: "Peter's hotel or Anna's hotel?",
     description: "Peter's stay in Egypt was awful. Anna's was amazing. Sort what they said.",
     categories: [
-      { name: "Peter 😞", items: ["They didn't have my reservation.", "There weren't any towels.", "The air conditioning was broken.", "The walls were so thin.", "There was a nightclub next to the hotel."] },
-      { name: "Anna 😊", items: ["They gave me fresh towels every day.", "The staff were super friendly.", "I could see the ocean.", "I had a private balcony.", "My room was very quiet."] },
+      { name: "Peter", items: ["They didn't have my reservation.", "There weren't any towels.", "The air conditioning was broken.", "The walls were so thin.", "There was a nightclub next to the hotel."] },
+      { name: "Anna", items: ["They gave me fresh towels every day.", "The staff were super friendly.", "I could see the ocean.", "I had a private balcony.", "My room was very quiet."] },
     ],
   },
   "hotel-quiz": {
