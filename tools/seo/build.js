@@ -248,8 +248,40 @@ ${parts.map((p) => `<h2>${esc(p.label)}</h2>${p.blocks.length ? `<ul>${p.blocks.
   W(`digital/l/${x.slug}.html`, h); keepL.add(x.slug + '.html');
 }
 
+/* ---------- 2b. one page per scored exercise inside a digital lesson (24 Dec 2026): digital/e/<lesson>-<id>.html ---------- */
+const keepDE = new Set();
+fs.mkdirSync(path.join(ROOT, 'digital/e'), { recursive: true });
+for (const a of (dctx.window.LESSON_ACTIVITIES || []).filter((a) => FIN_KINDS.test(a.k))) {
+  const x = DIG.find((d) => d.slug === a.l); if (!x) continue;
+  const file = `${a.l}-${a.id}.html`, url = `${SITE}/digital/e/${file}`;
+  const kind = { 'Choose': 'multiple choice', 'Write': 'gap fill and writing', 'Story gaps': 'story gap fill', 'Sorting': 'sorting', 'Matching': 'matching', 'True or false': 'true or false', 'Who am I?': 'guessing game' }[a.k];
+  const lvl = a.lv || plain(x.level);
+  const title = `${plain(x.title)}: ${plain(a.t)} (free ${kind} exercise, ${lvl}) · Lesson Follow Up`;
+  const desc = cut(`${plain(a.d) || plain(a.t)} Free interactive English ${kind} exercise for adults (${lvl}), from the lesson "${plain(x.title)}". No login, works on a phone.`, 220);
+  const image = SITE + '/digital/' + String(x.cover).replace(/^\.?\//, '');
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'LearningResource', '@id': url + '#ex', name: plain(a.t), description: desc, url, image, learningResourceType: 'Exercise', interactivityType: 'active', educationalLevel: 'CEFR ' + lvl, inLanguage: 'en', isAccessibleForFree: true, isPartOf: { '@type': 'LearningResource', name: plain(x.title), url: `${SITE}/digital/l/${x.slug}.html` }, author: AUTHOR, publisher: PUB },
+    crumbs([['Practice', SITE + '/practice/index.html'], ['Digital lessons', SITE + '/digital/index.html'], [plain(x.title), `${SITE}/digital/l/${x.slug}.html`], [plain(a.t), url]]),
+  ] };
+  const body = `<main id="lesson" class="wrapl"><article class="seo-static">
+<p><a href="index.html">Digital lessons</a> · <a href="l/${x.slug}.html">${esc(plain(x.title))}</a></p>
+<h1>${esc(plain(a.t))}</h1>
+<p><b>${esc(lvl)}</b> · ${esc(kind)}</p>
+${plain(a.d) ? `<p>${esc(plain(a.d))}</p>` : ''}
+<p>A free interactive English exercise for adults by Ondřej Veverka, an English teacher, from the lesson "${esc(plain(x.title))}". This page needs JavaScript to play.</p>
+</article></main>`;
+  let h = lessonTpl
+    .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN.replace('practice/play.html', 'digital/lesson.html')}\n<base href="../">\n${NOFLASH}`)
+    .replace(/<meta name="robots"[^>]*>\n?/, '')
+    .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image, ld }))
+    .replace(/<main id="lesson" class="wrapl">[\s\S]*?<\/main>/, body)
+    .replace('<script>window.DL_V=', `<script>window.DL_SLUG=${json(x.slug)};window.DL_ONLY=${json(a.id)};document.getElementById('lesson').innerHTML='';window.DL_V=`);
+  h = h.replace(/(<meta name="description"[^>]*>)([\s\S]*?)<meta name="description"[^>]*>\n?/, '$1$2');
+  W(`digital/e/${file}`, h); keepDE.add(file);
+}
+
 /* remove pages of exercises or lessons that no longer exist */
-for (const [dir, keep] of [['practice/e', keepE], ['digital/l', keepL]]) for (const f of fs.readdirSync(path.join(ROOT, dir))) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(ROOT, dir, f));
+for (const [dir, keep] of [['practice/e', keepE], ['digital/l', keepL], ['digital/e', keepDE]]) for (const f of fs.readdirSync(path.join(ROOT, dir))) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(ROOT, dir, f));
 
 /* ---------- 3. practice/all.html: every exercise as a plain list ---------- */
 const groups = LEVELS.map((L) => [L, slugs.filter((k) => EX[k].level === L)]).filter((g) => g[1].length);
@@ -882,7 +914,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|t
 
 /* ---------- 4. sitemap.xml ---------- */
 const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/about.html', 'practice/all.html', 'practice/worksheets.html', 'practice/quiz-live.html', ...WSP.map((w) => 'practice/' + w.file), 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
-const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
+const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...[...keepDE].map((f) => `digital/e/${f}`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.map((u) => { const wi = WS_IMAGES[u.replace(/^practice\//, '')]; return wi ? `  <url><loc>${SITE}/${u}</loc><image:image><image:loc>${wi.loc}</image:loc><image:title>${esc(wi.title)}</image:title><image:caption>${esc(wi.caption)}</image:caption></image:image></url>` : `  <url><loc>${SITE}/${u}</loc></url>`; }).join('\n')}\n</urlset>\n`);
 
 /* ---------- 5. llms.txt: a plain map of the site for AI assistants (llmstxt.org) ---------- */

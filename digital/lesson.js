@@ -53,7 +53,7 @@
   }
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
 
-  document.title = L.title + " · Digital lesson · Lesson Follow Up";
+  if (!window.DL_ONLY) document.title = L.title + " · Digital lesson · Lesson Follow Up"; /* own exercise pages keep the title the build gave them */
 
   /* ---------- the lesson's own design (colours and fonts from its PDF) ---------- */
   var TH = L.theme || {};
@@ -1176,17 +1176,21 @@
   restoring = false;
   refreshResult();
 
-  /* ?only=<id>: show just that exercise */
-  var ONLY = new URLSearchParams(location.search).get("only");
+  /* ?only=<id> (or the own page digital/e/<slug>-<id>.html, window.DL_ONLY): show just that exercise.
+     Nothing else above or around it; the lesson link and the rest live in a closed "About this exercise" fold below (rule 24 Dec 2026). */
+  var ONLY = new URLSearchParams(location.search).get("only") || window.DL_ONLY || "";
   var oneBlk = ONLY && document.getElementById(ONLY);
   if (oneBlk && oneBlk.classList.contains("blk")) {
     document.body.classList.add("only1"); oneBlk.classList.add("the1");
-    var full = new URL(location.href); full.searchParams.delete("only");
-    var note = el("p", "only1-note", "You are doing <b>one exercise</b> from this lesson. <a href=\"" + esc(full.href) + "\">Open the whole lesson ›</a>");
-    oneBlk.parentNode.insertBefore(note, oneBlk);
-    [].forEach.call(document.querySelectorAll(".lbar .lbtn"), function (x) { if (/Teacher notes|Share with students/.test(x.textContent)) x.style.display = "none"; });
+    var full = new URL(lessonLink()); 
+    var note = el("details", "only1-note");
+    note.append(el("summary", "", "About this exercise"));
+    note.append(el("p", "", "This exercise is part of the lesson <b>" + esc(L.title) + "</b>" + (L.sub ? " (" + esc(L.sub) + ")" : "") + ". <a href=\"" + esc(full.href) + "\">Open the whole lesson ›</a> · <a href=\"" + esc(new URL("digital/index.html", document.baseURI.replace(/digital\/.*$/, "")).href) + "\">All digital lessons</a> · <a href=\"" + esc(new URL("practice/index.html", document.baseURI.replace(/digital\/.*$/, "")).href) + "\">More exercises</a>"));
+    [].forEach.call(document.querySelectorAll(".lbar .tg, .lbar .pdfbox"), function (x) { if (!/Czech/.test(x.textContent)) x.style.display = "none"; });
     document.body.classList.remove("teacher");
-    if (!T) { var ob = el("section", "blk the1 onesend"); ob.append(sendBox(ONLY)); oneBlk.parentNode.insertBefore(ob, oneBlk.nextSibling); }
+    var after = oneBlk;
+    if (!T) { var ob = el("section", "blk the1 onesend"); ob.append(sendBox(ONLY)); oneBlk.parentNode.insertBefore(ob, oneBlk.nextSibling); after = ob; }
+    after.parentNode.insertBefore(note, after.nextSibling);
   }
 
   /* highlight the step you are on */
