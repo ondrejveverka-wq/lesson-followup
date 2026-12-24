@@ -38,7 +38,14 @@ for (const x of DIG) { try { vm.runInContext('(function(window){' + R('digital/l
 const LES = dctx.window.LESSONS || {};
 /* exercises that live inside digital lessons: the Practice header counts them too (715 catalog + these = the number visitors see) */
 try { vm.runInContext('(function(window){' + R('digital/activities.js') + '\n})(window)', dctx); } catch (e) { /* counted as 0 */ }
-const N_LESSON_EX = (dctx.window.LESSON_ACTIVITIES || []).length;
+const N_LESSON_EX = (dctx.window.LESSON_ACTIVITIES || []).length; // sections inside lessons: counted nowhere as "exercises"
+/* THE exercise count shown everywhere (24 Dec 2026): standalone exercises a student can play to the end and get a result for. = standalone exercises (not spin-the-wheel talk prompts) + the scored exercises inside digital lessons (not speaking, word lists, cards). */
+const N_STAND = slugs.filter((k) => EX[k].type !== 'wheel').length;
+/* parts of digital lessons that are scored on their own (typed or tapped answers, a result at the end); speaking, word lists, cards and listening-only parts are not. They open alone with ?only=. */
+const FIN_KINDS = /^(Choose|Write|Story gaps|Sorting|Matching|True or false|Who am I\?)$/;
+const N_LESSON_FIN = (dctx.window.LESSON_ACTIVITIES || []).filter((a) => FIN_KINDS.test(a.k)).length;
+const N_FINISH = N_STAND + N_LESSON_FIN;
+W('practice/count.json', JSON.stringify({ exercises: N_FINISH, lessons: DIG.length }));
 
 /* ---------- exercise text that can be read without scripts ---------- */
 function itemsOf(e) {
@@ -241,8 +248,40 @@ ${parts.map((p) => `<h2>${esc(p.label)}</h2>${p.blocks.length ? `<ul>${p.blocks.
   W(`digital/l/${x.slug}.html`, h); keepL.add(x.slug + '.html');
 }
 
+/* ---------- 2b. one page per scored exercise inside a digital lesson (24 Dec 2026): digital/e/<lesson>-<id>.html ---------- */
+const keepDE = new Set();
+fs.mkdirSync(path.join(ROOT, 'digital/e'), { recursive: true });
+for (const a of (dctx.window.LESSON_ACTIVITIES || []).filter((a) => FIN_KINDS.test(a.k))) {
+  const x = DIG.find((d) => d.slug === a.l); if (!x) continue;
+  const file = `${a.l}-${a.id}.html`, url = `${SITE}/digital/e/${file}`;
+  const kind = { 'Choose': 'multiple choice', 'Write': 'gap fill and writing', 'Story gaps': 'story gap fill', 'Sorting': 'sorting', 'Matching': 'matching', 'True or false': 'true or false', 'Who am I?': 'guessing game' }[a.k];
+  const lvl = a.lv || plain(x.level);
+  const title = `${plain(x.title)}: ${plain(a.t)} (free ${kind} exercise, ${lvl}) · Lesson Follow Up`;
+  const desc = cut(`${plain(a.d) || plain(a.t)} Free interactive English ${kind} exercise for adults (${lvl}), from the lesson "${plain(x.title)}". No login, works on a phone.`, 220);
+  const image = SITE + '/digital/' + String(x.cover).replace(/^\.?\//, '');
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'LearningResource', '@id': url + '#ex', name: plain(a.t), description: desc, url, image, learningResourceType: 'Exercise', interactivityType: 'active', educationalLevel: 'CEFR ' + lvl, inLanguage: 'en', isAccessibleForFree: true, isPartOf: { '@type': 'LearningResource', name: plain(x.title), url: `${SITE}/digital/l/${x.slug}.html` }, author: AUTHOR, publisher: PUB },
+    crumbs([['Practice', SITE + '/practice/index.html'], ['Digital lessons', SITE + '/digital/index.html'], [plain(x.title), `${SITE}/digital/l/${x.slug}.html`], [plain(a.t), url]]),
+  ] };
+  const body = `<main id="lesson" class="wrapl"><article class="seo-static">
+<p><a href="index.html">Digital lessons</a> · <a href="l/${x.slug}.html">${esc(plain(x.title))}</a></p>
+<h1>${esc(plain(a.t))}</h1>
+<p><b>${esc(lvl)}</b> · ${esc(kind)}</p>
+${plain(a.d) ? `<p>${esc(plain(a.d))}</p>` : ''}
+<p>A free interactive English exercise for adults by Ondřej Veverka, an English teacher, from the lesson "${esc(plain(x.title))}". This page needs JavaScript to play.</p>
+</article></main>`;
+  let h = lessonTpl
+    .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN.replace('practice/play.html', 'digital/lesson.html')}\n<base href="../">\n${NOFLASH}`)
+    .replace(/<meta name="robots"[^>]*>\n?/, '')
+    .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image, ld }))
+    .replace(/<main id="lesson" class="wrapl">[\s\S]*?<\/main>/, body)
+    .replace('<script>window.DL_V=', `<script>window.DL_SLUG=${json(x.slug)};window.DL_ONLY=${json(a.id)};document.getElementById('lesson').innerHTML='';window.DL_V=`);
+  h = h.replace(/(<meta name="description"[^>]*>)([\s\S]*?)<meta name="description"[^>]*>\n?/, '$1$2');
+  W(`digital/e/${file}`, h); keepDE.add(file);
+}
+
 /* remove pages of exercises or lessons that no longer exist */
-for (const [dir, keep] of [['practice/e', keepE], ['digital/l', keepL]]) for (const f of fs.readdirSync(path.join(ROOT, dir))) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(ROOT, dir, f));
+for (const [dir, keep] of [['practice/e', keepE], ['digital/l', keepL], ['digital/e', keepDE]]) for (const f of fs.readdirSync(path.join(ROOT, dir))) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(ROOT, dir, f));
 
 /* ---------- 3. practice/all.html: every exercise as a plain list ---------- */
 const groups = LEVELS.map((L) => [L, slugs.filter((k) => EX[k].level === L)]).filter((g) => g[1].length);
@@ -252,8 +291,8 @@ const listHtml = groups.map(([L, ks]) => {
   return `<section id="${L.toLowerCase().replace(/\s+/g, '-')}"><h2>${esc(L)}${LEVEL_NAME[L] ? ' · ' + LEVEL_NAME[L] : ''} <small>${ks.length} exercises</small></h2>\n` +
     Object.keys(packs).sort((a, b) => a.localeCompare(b)).map((p) => `<h3>${esc(p)}</h3><ul>${packs[p].map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n') + '</section>';
 }).join('\n');
-const allUrl = SITE + '/practice/all.html', allTitle = `All ${slugs.length} free English exercises, A1 to C1 · Lesson Follow Up`;
-const allDesc = `Every interactive English exercise on Lesson Follow Up in one list: ${slugs.length} free grammar, vocabulary, speaking and listening exercises for adult learners from A1 to C1. No login.`;
+const allUrl = SITE + '/practice/all.html', allTitle = `All ${N_STAND} free English exercises, A1 to C1 · Lesson Follow Up`;
+const allDesc = `Every interactive English exercise on Lesson Follow Up in one list: ${N_STAND} free grammar, vocabulary, speaking and listening exercises for adult learners from A1 to C1. No login.`;
 const allLd = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'CollectionPage', name: allTitle, description: allDesc, url: allUrl, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
     mainEntity: { '@type': 'ItemList', numberOfItems: slugs.length, itemListElement: slugs.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/e/${k}.html`, name: plain(EX[k].title) })) } },
@@ -266,7 +305,7 @@ const allPage = playTpl
     extra: '\n<style>.allex{max-width:900px;margin:0 auto;padding:10px 0 60px}.allex h1{font:700 clamp(28px,4vw,40px)/1.15 Gelasio,Georgia,serif;margin:18px 0 8px}.allex h2{font:700 26px/1.2 Gelasio,Georgia,serif;margin:34px 0 4px}.allex h2 small{font:500 14px DM Sans,Inter,sans-serif;opacity:.7}.allex h3{font:700 13px DM Sans,Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:18px 0 6px;opacity:.8}.allex ul{margin:0;padding-left:18px}.allex li{margin:4px 0;line-height:1.45}.allex li span{opacity:.75;font-size:.92em}.allex .jump a{margin-right:12px;font-weight:700}</style>' }))
   .replace('<body data-sec="practice" class="is-play">', '<body data-sec="practice">')
   .replace('<div class="wrap" id="app"></div>', `<main class="wrap allex"><p><a href="index.html">← Practice</a></p><h1>All free English exercises</h1>
-<p>${slugs.length} interactive exercises for adult learners, by level and topic. Each one is free, needs no login and works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. There are also <a href="../digital/index.html">${DIG.length} whole digital lessons</a>.</p>
+<p>${N_STAND} interactive exercises (plus a few speaking wheels) for adult learners, by level and topic. Each one is free, needs no login and works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. There are also <a href="../digital/index.html">${DIG.length} whole digital lessons</a> with ${N_LESSON_FIN} more scored exercises inside them.</p>
 <p class="jump">${groups.map(([L]) => `<a href="#${L.toLowerCase().replace(/\s+/g, '-')}">${esc(L)}</a>`).join('')}</p>
 ${listHtml}</main>`)
   .replace(/<script src="(exercises|vocab|app|story)[^"]*"><\/script>\n?/g, '').replace(/<script src="\.\.\/assets\/qr[^"]*"><\/script>/g, '').replace('<script>startPlayer()</script>\n', '');
@@ -738,7 +777,7 @@ ${secs.join('\n')}
   const url = SITE + '/practice/how-it-works.html', title = 'How Lesson Follow Up works: free English exercises for students and teachers', desc = `Free interactive English exercises from A1 to C1, with Czech help, a level test and a coffee card for your streak. Teachers send exercises as links or QR codes and give homework. No login for students.`;
   const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'How Lesson Follow Up works', description: desc, url, inLanguage: 'en', author: AUTHOR, publisher: PUB }, crumbs([['Practice', SITE + '/practice/index.html'], ['How the website works', url]])] };
   const hcard = (ic, title, csTitle, text, csText, href) => `<${href ? 'a href="' + href + '"' : 'div'} class="hc"><img class="hci" src="../assets/icons/${ic}.svg" alt="" width="40" height="40"><h3>${title}<span class="cs">${csTitle}</span></h3><p>${text}<span class="cs">${csText}</span></p></${href ? 'a' : 'div'}>`;
-  const N_EX = slugs.length;
+  const N_EX = N_FINISH;
   const studentCards = [
     hcard('cup', 'No login, no ads', 'Bez přihlášení a reklam', 'Open and play. Works on a phone. Dark mode for the evening.', 'Otevřete a hrajte. Funguje v mobilu. Večer tmavý režim.'),
     hcard('quiz', `${N_EX} exercises`, `${N_EX} cvičení`, '15 kinds, A1 to C1, everyday and business English.', '15 druhů, A1 až C1, běžná i business angličtina.', 'index.html'),
@@ -764,7 +803,7 @@ ${secs.join('\n')}
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">Topics</a></p><h1>How the website works<span class="cs">Jak web funguje</span></h1><button type="button" class="czbtn" id="czbtn" aria-pressed="false">Czech help: <b>off</b></button>
-<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${slugs.length} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).<span class="cs">Lesson Follow Up je bezplatný web s krátkými cvičeními z angličtiny a celými digitálními lekcemi. Vytvořil ho <b>Ondřej Veverka</b>, učitel angličtiny, z hodin, které učí každý týden. Je tu ${slugs.length} cvičení a ${DIG.length} digitálních lekcí od A1 (začátečník) po C1 (pokročilý).</span></p>
+<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${N_FINISH} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).<span class="cs">Lesson Follow Up je bezplatný web s krátkými cvičeními z angličtiny a celými digitálními lekcemi. Vytvořil ho <b>Ondřej Veverka</b>, učitel angličtiny, z hodin, které učí každý týden. Je tu ${N_FINISH} cvičení a ${DIG.length} digitálních lekcí od A1 (začátečník) po C1 (pokročilý).</span></p>
 <h2>Take the tour<span class="cs">Projděte si prohlídku</span></h2>
 <div class="tour"><iframe src="../start/index.html?lang=en" title="Animated tour of Lesson Follow Up" loading="lazy" allow="fullscreen"></iframe></div>
 <p class="tourn">A short tour in English or Czech: everything the site offers for students and teachers. Use the big arrows, the play button or swipe. <a href="../start/index.html">Open it full page</a>.<span class="cs">Krátká prohlídka v angličtině nebo češtině: vše, co web nabízí studentům a učitelům. Použijte velké šipky, tlačítko přehrát, nebo přejeďte prstem. <a href="../start/index.html?lang=cz">Otevřít na celou stránku</a>.</span></p>
@@ -875,7 +914,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|t
 
 /* ---------- 4. sitemap.xml ---------- */
 const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/about.html', 'practice/all.html', 'practice/worksheets.html', 'practice/quiz-live.html', ...WSP.map((w) => 'practice/' + w.file), 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
-const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
+const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...[...keepDE].map((f) => `digital/e/${f}`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.map((u) => { const wi = WS_IMAGES[u.replace(/^practice\//, '')]; return wi ? `  <url><loc>${SITE}/${u}</loc><image:image><image:loc>${wi.loc}</image:loc><image:title>${esc(wi.title)}</image:title><image:caption>${esc(wi.caption)}</image:caption></image:image></url>` : `  <url><loc>${SITE}/${u}</loc></url>`; }).join('\n')}\n</urlset>\n`);
 
 /* ---------- 5. llms.txt: a plain map of the site for AI assistants (llmstxt.org) ---------- */
@@ -892,7 +931,7 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](${SITE}/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](${SITE}/practice/topics.html): pick a topic, each page starts with the rule.
-- [All ${slugs.length} exercises as one list](${SITE}/practice/all.html): by level and topic.
+- [All ${N_STAND} exercises as one list](${SITE}/practice/all.html): by level and topic.
 - [Digital lessons](${SITE}/digital/index.html): ${DIG.length} whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Exercises by level, type and topic

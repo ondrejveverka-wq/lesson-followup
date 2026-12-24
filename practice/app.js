@@ -2057,6 +2057,8 @@ const SEARCH_SKIP = new Set(['vs', 'vs.', 'versus', 'v', 'or', 'and', 'x', 'comp
 /* Older packs, sorted for the topic menu (new packs carry their own area). */
 const GRAMMAR_PACKS = ['Short Answers', 'Present Perfect', 'Modals in the Past', 'Comparing Adjectives', 'Past, Present, Future', 'Conditionals (0, 1, 2, 3)', 'Reported speech', 'Passive voice', 'Past simple and past continuous', 'Future: will and going to', 'Articles', 'Much, many, some, any', 'Adverbs of frequency', 'Gerund or infinitive', 'Possessives and pronouns', 'Wish, if only, had better', 'Questions and question words', 'GET: change of state', 'Future continuous & future perfect', 'Present perfect continuous', 'Present tenses for the future', 'Reflexive pronouns: myself, yourself', 'If alternatives: unless, in case…', 'Participle clauses (přechodníky)', 'Modal verbs: can, might, should, would', 'Conjunctions: and, but, so, because', 'This, that, these, those', 'Linking words', 'Prepositions', 'He / She / It', 'Word formation'];
 const VOCAB_PACKS = ['Countries & Nationalities', 'Describe the Job', 'Body Parts & Injuries', 'Phrasal verbs', 'Everyday phrasal verbs', 'Rooms, things and furniture', 'Telling the time', 'Shopping', 'Homophones and rhymes', 'Names & Spelling', 'Picture Practice', 'Wedding', 'Travel situations', 'Hotel stay', 'The UK and British English', 'Describing a home'];
+/* parts of digital lessons that are scored on their own: they have their own page digital/e/ and count as exercises (24 Dec 2026) */
+const FIN_LESSON_KINDS = /^(Choose|Write|Story gaps|Sorting|Matching|True or false|Who am I\?)$/;
 function startIndex() {
   const list = $('#list');
   const filters = $('#filters');
@@ -2068,7 +2070,7 @@ function startIndex() {
     return ['la:' + a.l + ':' + a.id, {
       type: 'lessonex', kind: a.k, level: a.lv, title: a.t, description: a.d, words: a.w, area: 'other',
       pack: d ? d.title : a.l, from: d ? d.title : a.l, color: d && d.color,
-      href: '../digital/lesson.html?l=' + encodeURIComponent(a.l) + '&only=' + a.id,
+      href: FIN_LESSON_KINDS.test(a.k) ? '../digital/e/' + a.l + '-' + a.id + '.html' : '../digital/lesson.html?l=' + encodeURIComponent(a.l) + '&only=' + a.id,
     }];
   }));
   let level = 'all', biz = 'all', type = 'all', pack = 'all', query = '', limit = 20;
@@ -2158,7 +2160,9 @@ function startIndex() {
       mw.append(el('p', 'morec', `You've seen ${limit} of ${shown.length}`), mb);
       list.after(mw);
     }
-    const nl = shown.filter(([, e]) => e.type === 'lesson').length, ne = shown.length - nl;
+    const nl = shown.filter(([, e]) => e.type === 'lesson').length;
+    /* "exercises" = ones you can finish: not wheels (talk prompts) and not speaking/word-list parts inside lessons (24 Dec 2026); if the filter shows only those, count them */
+    const nfin = shown.filter(([, e]) => e.type !== 'lesson' && e.type !== 'wheel' && (e.type !== 'lessonex' || FIN_LESSON_KINDS.test(e.kind))).length, ne = nfin || shown.length - nl;
     count.textContent = [ne || !nl ? `${ne} ${ne === 1 ? 'exercise' : 'exercises'}` : '', nl ? `${nl} ${nl === 1 ? 'lesson' : 'lessons'}` : ''].filter(Boolean).join(' · ');
   };
   const srow = el('div', 'searchrow');
