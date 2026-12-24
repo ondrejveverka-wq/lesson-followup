@@ -107,3 +107,7 @@ ALTER TABLE results ADD COLUMN parts TEXT NOT NULL DEFAULT '{}';
 
 -- 22 Dec 2026 (migration 011): optional student e-mail, only for the teacher
 ALTER TABLE students ADD COLUMN email TEXT NOT NULL DEFAULT '';
+
+-- 24 Dec 2026 (migration 012): a private page per student
+ALTER TABLE students ADD COLUMN token TEXT NOT NULL DEFAULT '';
+CREATE INDEX IF NOT EXISTS students_token ON students(token);
