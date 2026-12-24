@@ -290,10 +290,10 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 /* link to one exercise (4 Dec 2026) */
 .one-share{margin-top:14px;padding-top:10px;border-top:1px dashed var(--line);display:flex;justify-content:flex-end}
 .one-share .lbtn{font-size:13px;padding:7px 12px}
-.only1 .blk:not(.the1),.only1 .lmain>.part,.only1 .toc,.only1 .lhead .summary{display:none!important}
+.only1 .blk:not(.the1),.only1 .lmain>.part,.only1 .toc,.only1 .lhead,.only1 .morerow,.only1 .likerow,.only1 .keep,.only1 .back,.only1 .blksend{display:none!important}
 .only1 .llayout{grid-template-columns:1fr!important}
 .only1 .the1 .one-share{display:none}
-.only1-note{background:var(--soft2);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 14px;font-size:16px}
+.only1-note{background:var(--soft2);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:14px 0;font-size:16px}.only1-note summary{cursor:pointer;font-weight:600;min-height:36px;display:flex;align-items:center}.only1 .lbar{margin-top:8px}
 @media print{.one-share,.only1-note{display:none!important}}
 /* Present mode (4 Dec 2026): the student version, big, for a projector or shared screen */
 .present .topswitch,.present .toc,.present .one-share,.present .lhead .summary,.present .back,.present footer,.present .bundle{display:none!important}
