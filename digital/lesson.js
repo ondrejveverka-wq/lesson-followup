@@ -677,7 +677,7 @@
     if (b.audio) {
       var au = el("audio"); au.controls = true; au.preload = "none"; au.src = img(b.audio); au.style.width = "100%";
       var pl = el("div", "player");
-      var sl = button(ic("turtle") + "Slow", "light", function () { au.playbackRate = au.playbackRate < 1 ? 1 : 0.85; sl.innerHTML = au.playbackRate < 1 ? ic("speed") + "Normal speed" : ic("turtle") + "Slow"; });
+      var sl = button(ic("turtle") + "Slow", "light", function () { au.playbackRate = au.playbackRate < 1 ? 1 : 0.85; sl.innerHTML = au.playbackRate < 1 ? ic("rabbit") + "Normal speed" : ic("turtle") + "Slow"; });
       var stx = button(ic("doc") + "Show the text", "light", function () { var on = sec.classList.toggle("show"); stx.innerHTML = on ? ic("doc") + "Hide the text" : ic("doc") + "Show the text"; });
       au.addEventListener("ratechange", function () {});
       au.addEventListener("play", function () { sec.classList.add("playing"); });
@@ -694,7 +694,7 @@
     if (b.tts && !b._ttsFailed) {
       var ta = el("audio"); ta.controls = true; ta.preload = "metadata"; ta.src = img(b.tts); ta.style.width = "100%";
       var tp = el("div", "player");
-      var tsl = button(ic("turtle") + "Slow", "light", function () { ta.playbackRate = ta.playbackRate < 1 ? 1 : 0.8; tsl.innerHTML = ta.playbackRate < 1 ? ic("speed") + "Normal speed" : ic("turtle") + "Slow"; });
+      var tsl = button(ic("turtle") + "Slow", "light", function () { ta.playbackRate = ta.playbackRate < 1 ? 1 : 0.8; tsl.innerHTML = ta.playbackRate < 1 ? ic("rabbit") + "Normal speed" : ic("turtle") + "Slow"; });
       var tst = button(ic("doc") + "Show the text", "light", function () { var on = sec.classList.toggle("show"); tst.innerHTML = on ? ic("doc") + "Hide the text" : ic("doc") + "Show the text"; });
       ta.addEventListener("play", function () { sec.classList.add("playing"); });
       ta.addEventListener("pause", function () { sec.classList.remove("playing"); });
@@ -737,7 +737,7 @@
       if (playing) { stop(); return; }
       playing = true; sec.classList.add("playing"); playBtn.innerHTML = "■ Stop"; speechSynthesis.cancel(); say();
     });
-    var slow = button(ic("turtle") + "Slow", "light", function () { rate = rate > 0.8 ? 0.72 : 0.92; slow.innerHTML = rate < 0.8 ? ic("speed") + "Normal speed" : ic("turtle") + "Slow"; if (playing) { speechSynthesis.cancel(); playing = true; say(); } });
+    var slow = button(ic("turtle") + "Slow", "light", function () { rate = rate > 0.8 ? 0.72 : 0.92; slow.innerHTML = rate < 0.8 ? ic("rabbit") + "Normal speed" : ic("turtle") + "Slow"; if (playing) { speechSynthesis.cancel(); playing = true; say(); } });
     var again = button("⟲ From the start", "light", function () { idx = 0; if (playing) { speechSynthesis.cancel(); say(); } });
     var showT = button(ic("doc") + "Show the text", "light", function () { var on = sec.classList.toggle("show"); showT.innerHTML = on ? ic("doc") + "Hide the text" : ic("doc") + "Show the text"; });
     if (can) { player.append(playBtn, bars, slow, again, showT); }
