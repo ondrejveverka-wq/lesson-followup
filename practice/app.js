@@ -531,8 +531,8 @@ function runListen(ex, stage, h) {
   const pl = el('div', 'lplayer');
   const back = el('button', 'btn ghost ic ic-back5', '5 s');
   back.onclick = () => { au.currentTime = Math.max(0, au.currentTime - 5); };
-  const slow = el('button', 'btn ghost', 'Slower');
-  slow.onclick = () => { const s = au.playbackRate < 1; au.playbackRate = s ? 1 : 0.85; slow.textContent = s ? 'Slower' : 'Normal speed'; };
+  const slow = el('button', 'btn ghost ic ic-turtle', 'Slower');
+  slow.onclick = () => { const s = au.playbackRate < 1; au.playbackRate = s ? 1 : 0.85; slow.textContent = s ? 'Slower' : 'Normal speed'; slow.className = 'btn ghost ic ' + (s ? 'ic-turtle' : 'ic-rabbit'); };
   pl.append(au, back, slow);
   const missing = el('p', 'hint', '');
   au.addEventListener('error', () => { missing.textContent = 'The recording is coming soon. For now, read the text below and answer.'; tbox.hidden = false; tbtn.style.display = 'none'; });
@@ -1384,7 +1384,7 @@ function runSpell(ex, stage, h) {
     const play = el('button', 'btn go splplay');
     play.type = 'button';
     play.innerHTML = '<span class="splico" aria-hidden="true"></span><span>Listen</span>';
-    const slowb = el('button', 'btn ghost', slow ? 'Normal speed' : 'Slower');
+    const slowb = el('button', 'btn ghost ic ' + (slow ? 'ic-rabbit' : 'ic-turtle'), slow ? 'Normal speed' : 'Slower');
     slowb.type = 'button';
     const voiceb = el('button', 'btn ghost splvoice', 'Change voice');
     voiceb.type = 'button';
@@ -1403,7 +1403,7 @@ function runSpell(ex, stage, h) {
       const f = ins.find((x) => !x.disabled); if (f && !('ontouchstart' in window)) f.focus();
     };
     play.onclick = speak;
-    slowb.onclick = () => { slow = !slow; slowb.textContent = slow ? 'Normal speed' : 'Slower'; speak(); };
+    slowb.onclick = () => { slow = !slow; slowb.textContent = slow ? 'Normal speed' : 'Slower'; slowb.className = 'btn ghost ic ' + (slow ? 'ic-rabbit' : 'ic-turtle'); speak(); };
     voiceb.onclick = () => { if (useRec && !recFailed) REC.next(); else SPEAK.next(); showV(); speak(); };
     if (useRec && it.rec) voiceb.style.display = 'none'; /* recorded sentences: each call has its own speaker */
     if (useRec) REC.preload(seq());
