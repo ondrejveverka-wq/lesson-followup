@@ -11,59 +11,58 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 663 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 916 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Exercises by level, type and topic
-- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 317 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 386 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 336 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 159 exercises.
-- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 50 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 281 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 232 exercises.
-- [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 187 exercises.
+- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 201 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 307 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 256 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 155 exercises.
+- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 49 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 211 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 190 exercises.
+- [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 168 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 85 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
-- [Sorting exercises](https://lessonfollowup.com/practice/type-sorting.html): 68 exercises.
+- [Sorting exercises](https://lessonfollowup.com/practice/type-sorting.html): 55 exercises.
 - [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 28 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 17 exercises.
 - [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 45 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 185 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 49 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 20 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 16 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 9 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 17 exercises.
-- [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 20 exercises.
+- [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 17 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 10 exercises.
-- [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 17 exercises.
+- [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 16 exercises.
 - [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 11 exercises.
-- [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 35 exercises.
-- [Family Trees exercises](https://lessonfollowup.com/practice/topic-family-trees.html): 6 exercises.
-- [Present simple exercises](https://lessonfollowup.com/practice/topic-present-simple.html): 55 exercises.
-- [Who Is Mr. Fox? exercises](https://lessonfollowup.com/practice/topic-who-is-mr-fox.html): 7 exercises.
+- [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 30 exercises.
+- [Family Trees exercises](https://lessonfollowup.com/practice/topic-family-trees.html): 4 exercises.
+- [Present simple exercises](https://lessonfollowup.com/practice/topic-present-simple.html): 45 exercises.
 - [Countries & Nationalities exercises](https://lessonfollowup.com/practice/topic-countries-nationalities.html): 5 exercises.
-- [Describe the Job exercises](https://lessonfollowup.com/practice/topic-describe-the-job.html): 13 exercises.
+- [Describe the Job exercises](https://lessonfollowup.com/practice/topic-describe-the-job.html): 9 exercises.
 - [Body Parts & Injuries exercises](https://lessonfollowup.com/practice/topic-body-parts-injuries.html): 5 exercises.
-- [Future forms exercises](https://lessonfollowup.com/practice/topic-future-forms.html): 24 exercises.
-- [Modal verbs exercises](https://lessonfollowup.com/practice/topic-modal-verbs.html): 24 exercises.
+- [Future forms exercises](https://lessonfollowup.com/practice/topic-future-forms.html): 20 exercises.
+- [Modal verbs exercises](https://lessonfollowup.com/practice/topic-modal-verbs.html): 22 exercises.
 - [Past perfect exercises](https://lessonfollowup.com/practice/topic-past-perfect.html): 4 exercises.
-- [Planet Earth, You Are a Crew exercises](https://lessonfollowup.com/practice/topic-planet-earth-you-are-a-crew.html): 5 exercises.
+- [Planet Earth, You Are a Crew exercises](https://lessonfollowup.com/practice/topic-planet-earth-you-are-a-crew.html): 4 exercises.
 - [Comparatives and superlatives exercises](https://lessonfollowup.com/practice/topic-comparatives-and-superlatives.html): 12 exercises.
-- [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 14 exercises.
+- [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 12 exercises.
 - [City vs Countryside exercises](https://lessonfollowup.com/practice/topic-city-vs-countryside.html): 5 exercises.
-- [The Great Classroom Debate exercises](https://lessonfollowup.com/practice/topic-the-great-classroom-debate.html): 30 exercises.
-- [The Animal Clock exercises](https://lessonfollowup.com/practice/topic-the-animal-clock.html): 16 exercises.
-- [Reported speech exercises](https://lessonfollowup.com/practice/topic-reported-speech.html): 7 exercises.
+- [The Great Classroom Debate exercises](https://lessonfollowup.com/practice/topic-the-great-classroom-debate.html): 20 exercises.
+- [The Animal Clock exercises](https://lessonfollowup.com/practice/topic-the-animal-clock.html): 11 exercises.
+- [Reported speech exercises](https://lessonfollowup.com/practice/topic-reported-speech.html): 6 exercises.
 - [Dispatch Desk exercises](https://lessonfollowup.com/practice/topic-dispatch-desk.html): 5 exercises.
-- [The Fear Ladder exercises](https://lessonfollowup.com/practice/topic-the-fear-ladder.html): 20 exercises.
+- [The Fear Ladder exercises](https://lessonfollowup.com/practice/topic-the-fear-ladder.html): 7 exercises.
 - [Art Crime Files (True Crime) exercises](https://lessonfollowup.com/practice/topic-art-crime-files-true-crime.html): 8 exercises.
-- [The Overlooked Story of America exercises](https://lessonfollowup.com/practice/topic-the-overlooked-story-of-america.html): 21 exercises.
-- [Vacation Series exercises](https://lessonfollowup.com/practice/topic-vacation-series.html): 29 exercises.
+- [The Overlooked Story of America exercises](https://lessonfollowup.com/practice/topic-the-overlooked-story-of-america.html): 17 exercises.
+- [Vacation Series exercises](https://lessonfollowup.com/practice/topic-vacation-series.html): 11 exercises.
 - [Articles exercises](https://lessonfollowup.com/practice/topic-articles.html): 11 exercises.
-- [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 80 exercises.
+- [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 45 exercises.
 - [C1 Speaking: Linking & Interaction exercises](https://lessonfollowup.com/practice/topic-c1-speaking-linking-interaction.html): 4 exercises.
 - [Picture Practice exercises](https://lessonfollowup.com/practice/topic-picture-practice.html): 11 exercises.
 - [Rooms, things and furniture exercises](https://lessonfollowup.com/practice/topic-rooms-things-and-furniture.html): 4 exercises.
@@ -88,26 +87,18 @@ Good to know:
 - [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 9 exercises.
 - [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 6 exercises.
 - [At the doctor and in hospital exercises](https://lessonfollowup.com/practice/topic-at-the-doctor-and-in-hospital.html): 6 exercises.
-- [Apple vs the EU exercises](https://lessonfollowup.com/practice/topic-apple-vs-the-eu.html): 6 exercises.
-- [Keep it going: Birthday party exercises](https://lessonfollowup.com/practice/topic-keep-it-going-birthday-party.html): 8 exercises.
-- [Keep it going: School eco project exercises](https://lessonfollowup.com/practice/topic-keep-it-going-school-eco-project.html): 8 exercises.
-- [Beyond Christmas (Starter): Four Mystery Holidays exercises](https://lessonfollowup.com/practice/topic-beyond-christmas-starter-four-mystery-holidays.html): 16 exercises.
-- [Beyond Christmas: Four Mystery Holidays exercises](https://lessonfollowup.com/practice/topic-beyond-christmas-four-mystery-holidays.html): 23 exercises.
-- [Compare It! 1 · Two things exercises](https://lessonfollowup.com/practice/topic-compare-it-1-two-things.html): 5 exercises.
-- [Compare It! 2 · Three or more exercises](https://lessonfollowup.com/practice/topic-compare-it-2-three-or-more.html): 6 exercises.
-- [Compare It! 3 · Special words exercises](https://lessonfollowup.com/practice/topic-compare-it-3-special-words.html): 5 exercises.
-- [Does she drive trucks? exercises](https://lessonfollowup.com/practice/topic-does-she-drive-trucks.html): 21 exercises.
-- [Solve it by phone exercises](https://lessonfollowup.com/practice/topic-solve-it-by-phone.html): 8 exercises.
-- [How often? (late, delayed, cancelled) exercises](https://lessonfollowup.com/practice/topic-how-often-late-delayed-cancelled.html): 17 exercises.
-- [How often? exercises](https://lessonfollowup.com/practice/topic-how-often.html): 14 exercises.
-- [Can you send it today? exercises](https://lessonfollowup.com/practice/topic-can-you-send-it-today.html): 8 exercises.
-- [What's happening now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-now.html): 15 exercises.
-- [Is the truck ready? exercises](https://lessonfollowup.com/practice/topic-is-the-truck-ready.html): 23 exercises.
-- [Giving Feedback exercises](https://lessonfollowup.com/practice/topic-giving-feedback.html): 4 exercises.
-- [Is It Worth It? Giving opinions exercises](https://lessonfollowup.com/practice/topic-is-it-worth-it-giving-opinions.html): 4 exercises.
-- [Are the Apps to Blame? exercises](https://lessonfollowup.com/practice/topic-are-the-apps-to-blame.html): 7 exercises.
-- [What's happening right now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html): 31 exercises.
-- [Students: logistics exercises](https://lessonfollowup.com/practice/topic-students-logistics.html): 4 exercises.
+- [Apple vs the EU exercises](https://lessonfollowup.com/practice/topic-apple-vs-the-eu.html): 4 exercises.
+- [Keep it going: Birthday party exercises](https://lessonfollowup.com/practice/topic-keep-it-going-birthday-party.html): 5 exercises.
+- [Keep it going: School eco project exercises](https://lessonfollowup.com/practice/topic-keep-it-going-school-eco-project.html): 5 exercises.
+- [Beyond Christmas (Starter): Four Mystery Holidays exercises](https://lessonfollowup.com/practice/topic-beyond-christmas-starter-four-mystery-holidays.html): 11 exercises.
+- [Beyond Christmas: Four Mystery Holidays exercises](https://lessonfollowup.com/practice/topic-beyond-christmas-four-mystery-holidays.html): 16 exercises.
+- [Does she drive trucks? exercises](https://lessonfollowup.com/practice/topic-does-she-drive-trucks.html): 7 exercises.
+- [Solve it by phone exercises](https://lessonfollowup.com/practice/topic-solve-it-by-phone.html): 5 exercises.
+- [How often? (late, delayed, cancelled) exercises](https://lessonfollowup.com/practice/topic-how-often-late-delayed-cancelled.html): 8 exercises.
+- [How often? exercises](https://lessonfollowup.com/practice/topic-how-often.html): 6 exercises.
+- [What's happening now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-now.html): 4 exercises.
+- [Is the truck ready? exercises](https://lessonfollowup.com/practice/topic-is-the-truck-ready.html): 8 exercises.
+- [What's happening right now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html): 13 exercises.
 - [Advanced grammar exercises](https://lessonfollowup.com/practice/topic-advanced-grammar.html): 4 exercises.
 
 ## Digital lessons
@@ -280,195 +271,79 @@ Good to know:
 - [do or does?](https://lessonfollowup.com/practice/e/ps-sort-do-does.html): Sorting, Present simple: do, does, -s. Put each word in the right box. Which ones take does?
 - [-s, -es or -ies?](https://lessonfollowup.com/practice/e/ps-sort-endings.html): Sorting, Present simple: do, does, -s. How does the verb change after he, she or it?
 - [Question and short answer](https://lessonfollowup.com/practice/e/ps-shortanswers-match.html): Matching, Present simple: do, does, -s. Match each question with the right short answer.
-- [Words: Beyond Christmas (Starter) · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-flip-44.html): Flip cards, Beyond Christmas (Starter): Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas (Starter) · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-45.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each word with its meaning.
-- [Words in sentences: Beyond Christmas (Starter) · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-gap-46.html): Gap fill, Beyond Christmas (Starter): Four Mystery Holidays. Type the missing word.
-- [Odd one out · Beyond Christmas (Starter)](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-quiz-47.html): Multiple choice, Beyond Christmas (Starter): Four Mystery Holidays. In each row, one word is different. Find it and say why. Example: cake · sweets · candle · chicken → candle (cake, sweets and chicken are food; a candle is not).
-- [Fill in the gaps · Beyond Christmas (Starter)](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-gap-48.html): Gap fill, Beyond Christmas (Starter): Four Mystery Holidays. Fill the gaps with words from the box.
-- [Choose the correct word · Beyond Christmas (Starter)](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-quiz-49.html): Multiple choice, Beyond Christmas (Starter): Four Mystery Holidays. Try first. The explanation is under the exercises. Example: People light / lights candles → light.
-- [Complete the sentences · Beyond Christmas (Starter)](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-gap-50.html): Gap fill, Beyond Christmas (Starter): Four Mystery Holidays. Fill the gaps with words from the box.
-- [Which holiday is which? · Beyond Christmas (Starter)](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-51.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each description to a holiday. Write one word that helped you for each.
-- [Words: Beyond Christmas (Starter) · Words for text A](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-flip-52.html): Flip cards, Beyond Christmas (Starter): Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas (Starter) · Words for text A](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-53.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each word with its meaning.
-- [Words: Beyond Christmas (Starter) · Words for text B](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-flip-54.html): Flip cards, Beyond Christmas (Starter): Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas (Starter) · Words for text B](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-55.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each word with its meaning.
-- [Words: Beyond Christmas (Starter) · Words for text C](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-flip-56.html): Flip cards, Beyond Christmas (Starter): Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas (Starter) · Words for text C](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-57.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each word with its meaning.
-- [Words: Beyond Christmas (Starter) · Words for text D](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-flip-58.html): Flip cards, Beyond Christmas (Starter): Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas (Starter) · Words for text D](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-59.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each word with its meaning.
-- [Words: Be or Do? · Action words · Ten new words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-flip-115.html): Flip cards, Be or Do?. Flip the cards: English → Czech.
-- [Meanings: Be or Do? · Action words · Ten new words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-match-116.html): Matching, Be or Do?. Match each word with its meaning.
-- [Words in sentences: Be or Do? · Action words · Ten new words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-gap-117.html): Gap fill, Be or Do?. Type the missing word.
-- [Match · Be or Do?](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-match-118.html): Matching, Be or Do?. Cover the words box. Match English and Czech.
-- [Is, Are, Am or Do? · Be or Do?](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-quiz-119.html): Multiple choice, Be or Do?. Choose the first word of the question. Look: is there an action word?
-- [Be or Do — fast · Be or Do?](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-sort-120.html): Sorting, Be or Do?. Say only the word after the subject: is it a Be word or a Do word? Then sort it.
-- [Short answers · Be or Do?](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-write-121.html): Write the sentence, Be or Do?. Use the boards. Say the short answer, then write it. (Yes) or (No) tells you the answer. Example: Is Truck 3 on time? (Yes) → Yes, it is.
-- [isn't, aren't or don't? · Be or Do?](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-write-122.html): Write the sentence, Be or Do?. Write isn't, aren't or don't. After don't, the action word stays as it is: We don't receive. (not "don't to receive")
-- [Mix and fix · Big mix · Be or Do?](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-gap-123.html): Gap fill, Be or Do?. Fill the gaps with words from the box.
-- [Find the mistake · Be or Do?](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-write-124.html): Write the sentence, Be or Do?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Two are right.
-- [Phone call · Key words to questions · Be or Do?](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-write-125.html): Write the sentence, Be or Do?. You get only key words. Make the question. Then call your teacher and ask. Card 1: you are a customer calling Toyota service. Card 2: you are the dispatcher calling the Parts Centre.
-- [Words: Be or Do? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-flip-126.html): Flip cards, Be or Do?. Flip the cards: English → Czech.
-- [Meanings: Be or Do? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-match-127.html): Matching, Be or Do?. Match each word with its meaning.
-- [Words in sentences: Be or Do? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-gap-128.html): Gap fill, Be or Do?. Type the missing word.
-- [Grammar · Be or Do?](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-write-129.html): Write the sentence, Be or Do?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Words: Does she drive trucks? · Words · The words of the boards](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-flip-130.html): Flip cards, Does she drive trucks?. Flip the cards: English → Czech.
-- [Meanings: Does she drive trucks? · Words · The words of the boards](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-match-131.html): Matching, Does she drive trucks?. Match each word with its meaning.
-- [Words in sentences: Does she drive trucks? · Words · The words of the boards](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-gap-132.html): Gap fill, Does she drive trucks?. Type the missing word.
-- [Match · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-match-133.html): Matching, Does she drive trucks?. Cover the words box. Match English and Czech.
-- [He, she, it · Write the right form · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-write-134.html): Write the sentence, Does she drive trucks?. Write the word in brackets in the right form. Example: Petra ___ (drive) trucks. → drives
-- [isn't, aren't, am not, don't or doesn't? · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-quiz-135.html): Multiple choice, Does she drive trucks?. Choose the right negative. After doesn't / don't there is no -s and no "to": She doesn't work.
-- [Questions · Am, Is, Are, Do or Does? · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-quiz-136.html): Multiple choice, Does she drive trucks?. Choose the first word. Say it, then choose.
-- [Short answers · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-write-137.html): Write the sentence, Does she drive trucks?. Use the boards. Say the short answer, then write it. (Yes) or (No) tells you the answer. Example: Does Petra drive trucks? (Yes) → Yes, she does.
-- [Mix and fix · Correct me · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-write-138.html): Write the sentence, Does she drive trucks?. Each sentence about the boards is wrong. Say No + the true sentence. Then write it. Example: Petra answers the phone. → No, she doesn't. She drives trucks.
-- [Find the mistake · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-write-139.html): Write the sentence, Does she drive trucks?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Two are right.
-- [Phone calls · Key words to questions · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-write-140.html): Write the sentence, Does she drive trucks?. Make the question from the key words. Then call your teacher. Card 1: you are a customer calling Toyota Pardubice (Board A). Card 2: you are the dispatcher at Toyota calling Eva at Euro Trans (Board B).
-- [Words: Does she drive trucks? · Bonus · The Box at Gate 3 · Words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-flip-141.html): Flip cards, Does she drive trucks?. Flip the cards: English → Czech.
-- [Meanings: Does she drive trucks? · Bonus · The Box at Gate 3 · Words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-match-142.html): Matching, Does she drive trucks?. Match each word with its meaning.
-- [Words in sentences: Does she drive trucks? · Bonus · The Box at Gate 3 · Words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-gap-143.html): Gap fill, Does she drive trucks?. Type the missing word.
-- [Answer · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-write-144.html): Write the sentence, Does she drive trucks?. Answer with a short answer: Yes, she does. / No, it isn't…
-- [Questions · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-write-145.html): Write the sentence, Does she drive trucks?. Answer the questions. Short answers are OK: At 22:00.
-- [Make it true · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-write-146.html): Write the sentence, Does she drive trucks?. The sentence is wrong. Write the negative and the true sentence. Example: Petra likes Halloween. → She doesn't like Halloween.
-- [Words: Does she drive trucks? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-flip-147.html): Flip cards, Does she drive trucks?. Flip the cards: English → Czech.
-- [Meanings: Does she drive trucks? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-match-148.html): Matching, Does she drive trucks?. Match each word with its meaning.
-- [Words in sentences: Does she drive trucks? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-gap-149.html): Gap fill, Does she drive trucks?. Type the missing word.
-- [Grammar · Does she drive trucks?](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-write-150.html): Write the sentence, Does she drive trucks?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Words: Solve it by phone · Words and phone phrases](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-flip-151.html): Flip cards, Solve it by phone. Flip the cards: English → Czech.
-- [Meanings: Solve it by phone · Words and phone phrases](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-match-152.html): Matching, Solve it by phone. Match each word with its meaning.
-- [Words in sentences: Solve it by phone · Words and phone phrases](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-gap-153.html): Gap fill, Solve it by phone. Type the missing word.
-- [Make the question · Solve it by phone](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-write-154.html): Write the sentence, Solve it by phone. Make the question from the key words. Say it, then write it. Example: what time / the service / open on Monday → What time does the service open on Monday?
-- [Typical mistakes in these calls · Solve it by phone](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-write-155.html): Write the sentence, Solve it by phone. Correct the sentence. Say it, then write it.
-- [Words: Solve it by phone · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-flip-156.html): Flip cards, Solve it by phone. Flip the cards: English → Czech.
-- [Meanings: Solve it by phone · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-match-157.html): Matching, Solve it by phone. Match each word with its meaning.
-- [Grammar · Solve it by phone](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-write-158.html): Write the sentence, Solve it by phone. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Words: How often? (late, delayed, · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-flip-159.html): Flip cards, How often? (late, delayed, cancelled). Flip the cards: English → Czech.
-- [Meanings: How often? (late, delayed, · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-match-160.html): Matching, How often? (late, delayed, cancelled). Match each word with its meaning.
-- [Words in sentences: How often? (late, delayed, · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-gap-161.html): Gap fill, How often? (late, delayed, cancelled). Type the missing word.
-- [Match · How often? (late, delayed,](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-match-162.html): Matching, How often? (late, delayed, cancelled). Cover the words box. Match English and Czech.
-- [Words: How often? (late, delayed, · Status words · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-flip-163.html): Flip cards, How often? (late, delayed, cancelled). Flip the cards: English → Czech.
-- [Meanings: How often? (late, delayed, · Status words · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-match-164.html): Matching, How often? (late, delayed, cancelled). Match each word with its meaning.
-- [Words in sentences: How often? (late, delayed, · Status words · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-gap-165.html): Gap fill, How often? (late, delayed, cancelled). Type the missing word.
-- [Drills · Put the word in · How often? (late, delayed,](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-write-166.html): Write the sentence, How often? (late, delayed, cancelled). Say the sentence with the word in brackets. Then write it. Example: Truck 6 is on time. (always) → Truck 6 is always on time.
-- [never, doesn't, don't or isn't? · How often? (late, delayed,](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-quiz-167.html): Multiple choice, How often? (late, delayed, cancelled). Use Board B and Board A. Choose the right negative. With -s on the verb (calls) → never. Without -s (call) → doesn't / don't.
-- [Questions · How often + the first word · How often? (late, delayed,](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-quiz-168.html): Multiple choice, How often? (late, delayed, cancelled). Choose the first word after How often: is, are, do or does. Action word → do / does. No action word → is / are.
-- [Mix and fix · Big mix · How often? (late, delayed,](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-gap-169.html): Gap fill, How often? (late, delayed, cancelled). Fill the gaps with words from the box.
-- [Find the mistake · How often? (late, delayed,](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-write-170.html): Write the sentence, How often? (late, delayed, cancelled). Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Correct me · How often? (late, delayed,](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-write-171.html): Write the sentence, How often? (late, delayed, cancelled). Each sentence about the boards is wrong. Say No + the true sentence. Then write it. Example: Petra writes a report every day. → No, she doesn't. She never writes a report.
-- [Words: How often? (late, delayed, · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-flip-172.html): Flip cards, How often? (late, delayed, cancelled). Flip the cards: English → Czech.
-- [Meanings: How often? (late, delayed, · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-match-173.html): Matching, How often? (late, delayed, cancelled). Match each word with its meaning.
-- [Words in sentences: How often? (late, delayed, · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-gap-174.html): Gap fill, How often? (late, delayed, cancelled). Type the missing word.
-- [Grammar · How often? (late, delayed,](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-write-175.html): Write the sentence, How often? (late, delayed, cancelled). Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Words: How often? · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-flip-176.html): Flip cards, How often?. Flip the cards: English → Czech.
-- [Meanings: How often? · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-match-177.html): Matching, How often?. Match each word with its meaning.
-- [Words in sentences: How often? · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-gap-178.html): Gap fill, How often?. Type the missing word.
-- [Match · How often?](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-match-179.html): Matching, How often?. Cover the words box. Match English and Czech.
-- [Drills · Put the word in · How often?](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-write-180.html): Write the sentence, How often?. Say the sentence with the word in brackets. Then write it. Example: Truck 6 is on time. (always) → Truck 6 is always on time.
-- [How often + the first word · How often?](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-quiz-181.html): Multiple choice, How often?. Choose the first word after How often: is, are, do or does. Action word → do / does. No action word → is / are.
-- [Mix and fix · Big mix · How often?](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-gap-182.html): Gap fill, How often?. Fill the gaps with words from the box.
-- [Find the mistake · How often?](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-write-183.html): Write the sentence, How often?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Correct me · How often?](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-write-184.html): Write the sentence, How often?. Each sentence about the boards is wrong. Say No + the true sentence with the right frequency. Then write it. Example: Petra writes a report every day. → No, she doesn't. She never writes a report.
-- [Phone call · Questions and plan · How often?](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-write-185.html): Write the sentence, How often?. Before the call: three questions. Then the plan. Example plan: I use Truck 17. It is never late. Truck 19 is often late.
-- [Words: How often? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-flip-186.html): Flip cards, How often?. Flip the cards: English → Czech.
-- [Meanings: How often? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-match-187.html): Matching, How often?. Match each word with its meaning.
-- [Words in sentences: How often? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-gap-188.html): Gap fill, How often?. Type the missing word.
-- [Grammar · How often?](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-write-189.html): Write the sentence, How often?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Words: Can you send it today? · Words · can, can't and help](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-flip-190.html): Flip cards, Can you send it today?. Flip the cards: English → Czech.
-- [Meanings: Can you send it today? · Words · can, can't and help](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-match-191.html): Matching, Can you send it today?. Match each word with its meaning.
-- [Words in sentences: Can you send it today? · Words · can, can't and help](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-gap-192.html): Gap fill, Can you send it today?. Type the missing word.
-- [Match · Can you send it today?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-match-193.html): Matching, Can you send it today?. Cover the words box. Match English and Czech.
-- [The drills · Make it can · Can you send it today?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-write-194.html): Write the sentence, Can you send it today?. Make the sentence with can or can't. Say it, then write it. Example: Radek fixes trucks. → Radek can fix trucks.
-- [Can, Is, Does or Do? · Can you send it today?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-quiz-195.html): Multiple choice, Can you send it today?. Choose the first word. Team card → Can. Right now (-ing, free, broken) → Is / Are. Every day → Do / Does.
-- [Can you…, please? · Can you send it today?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-write-196.html): Write the sentence, Can you send it today?. Make the request. Then ask your teacher and write the answer. Example: send / a truck today → Can you send a truck today, please?
-- [Mix and fix · Big mix · Can you send it today?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-gap-197.html): Gap fill, Can you send it today?. Fill the gaps with words from the box.
-- [Find the mistake · Can you send it today?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-write-198.html): Write the sentence, Can you send it today?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Correct me · Can you send it today?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-write-199.html): Write the sentence, Can you send it today?. Each sentence about the boards is wrong. Say No + the true sentence. Then write it. Example: Petra can drive a forklift. → No, she can't. Marek, Tomáš and Radek can.
-- [Grammar · Can you send it today?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-write-200.html): Write the sentence, Can you send it today?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Be or do? · am, is, are, don't or doesn't? · What's happening now?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-quiz-201.html): Multiple choice, What's happening now?. Choose the right word. One question decides it: is there an action word? (No) means the sentence is negative.
-- [Is, Are, Am, Do or Does? · What's happening now?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-quiz-202.html): Multiple choice, What's happening now?. Choose the first word of the question. Then say the short answer: the first word comes back.
-- [Words: What's happening now? · Words · Right now](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-flip-203.html): Flip cards, What's happening now?. Flip the cards: English → Czech.
-- [Meanings: What's happening now? · Words · Right now](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-match-204.html): Matching, What's happening now?. Match each word with its meaning.
-- [Words in sentences: What's happening now? · Words · Right now](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-gap-205.html): Gap fill, What's happening now?. Type the missing word.
-- [Match · What's happening now?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-match-206.html): Matching, What's happening now?. Cover the words box. Match English and Czech.
-- [Drills · Make the -ing word · What's happening now?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-write-207.html): Write the sentence, What's happening now?. Write the -ing word. Example: wait → waiting
-- [Not right now · What's happening now?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-write-208.html): Write the sentence, What's happening now?. Make the sentence negative. Then write the true sentence from the board. Example: Petra / drive to Kolín → Petra isn't driving to Kolín. She's waiting at the weighbridge.
-- [What is he doing? · What's happening now?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-write-209.html): Write the sentence, What's happening now?. Make the question from the key words. Order: question word + is / are + person + -ing. Example: what / Radek / do → What is Radek doing?
-- [Mix and fix · Every day or right now? · What's happening now?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-gap-210.html): Gap fill, What's happening now?. Fill the gaps with words from the box.
-- [Find the mistake · What's happening now?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-write-211.html): Write the sentence, What's happening now?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Correct me · What's happening now?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-write-212.html): Write the sentence, What's happening now?. Each sentence about the board is wrong. Say No + the true sentence. Then write it. Example: Radek is sleeping. → No, he isn't. He's fixing Truck 11.
-- [Words: What's happening now? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-flip-213.html): Flip cards, What's happening now?. Flip the cards: English → Czech.
-- [Meanings: What's happening now? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-match-214.html): Matching, What's happening now?. Match each word with its meaning.
-- [Words in sentences: What's happening now? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-gap-215.html): Gap fill, What's happening now?. Type the missing word.
-- [Grammar · What's happening now?](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-write-216.html): Write the sentence, What's happening now?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Words: Is the truck ready? · The words · Board words](https://lessonfollowup.com/practice/e/l-dispatch-desk-flip-217.html): Flip cards, Is the truck ready?. Flip the cards: English → Czech.
-- [Meanings: Is the truck ready? · The words · Board words](https://lessonfollowup.com/practice/e/l-dispatch-desk-match-218.html): Matching, Is the truck ready?. Match each word with its meaning.
-- [Words in sentences: Is the truck ready? · The words · Board words](https://lessonfollowup.com/practice/e/l-dispatch-desk-gap-219.html): Gap fill, Is the truck ready?. Type the missing word.
-- [Match · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-match-220.html): Matching, Is the truck ready?. Cover the words box. Match English and Czech.
-- [Make it short · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-221.html): Write the sentence, Is the truck ready?. Say the short sentence. Then write it. Example: He is the driver. → He's the driver.
-- [Negative short forms · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-222.html): Write the sentence, Is the truck ready?. Make it negative and short. Say it, then write it. Example: He is not the manager. → He isn't the manager.
-- [Answer · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-223.html): Write the sentence, Is the truck ready?. Answer with a short answer. After No, add the true sentence.
-- [Ask the question · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-224.html): Write the sentence, Is the truck ready?. Make the question. Ask your teacher. Then write it. Example: truck / late → Is the truck late?
-- [Fix it · Find the mistake · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-225.html): Write the sentence, Is the truck ready?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Two are right.
-- [Correct me · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-226.html): Write the sentence, Is the truck ready?. Each sentence about Board 1 is wrong. Say No + the true sentence. Then write it.
-- [Which letter? · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-quiz-227.html): Multiple choice, Is the truck ready?. Choose the letter you heard.
-- [Four mistakes · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-228.html): Write the sentence, Is the truck ready?. Say each mistake: "It isn't … . It's … ." Then write it.
-- [Words: Is the truck ready? · Take the call · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-flip-229.html): Flip cards, Is the truck ready?. Flip the cards: English → Czech.
-- [Meanings: Is the truck ready? · Take the call · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-match-230.html): Matching, Is the truck ready?. Match each word with its meaning.
-- [Words in sentences: Is the truck ready? · Take the call · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-gap-231.html): Gap fill, Is the truck ready?. Type the missing word.
-- [Correct me · Is the truck ready? (2)](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-232.html): Write the sentence, Is the truck ready?. Is it right? If not, correct it: "No, it isn't. It's …"
-- [Words: Is the truck ready? · The week board · New places, new people](https://lessonfollowup.com/practice/e/l-dispatch-desk-flip-233.html): Flip cards, Is the truck ready?. Flip the cards: English → Czech.
-- [Meanings: Is the truck ready? · The week board · New places, new people](https://lessonfollowup.com/practice/e/l-dispatch-desk-match-234.html): Matching, Is the truck ready?. Match each word with its meaning.
-- [Words in sentences: Is the truck ready? · The week board · New places, new people](https://lessonfollowup.com/practice/e/l-dispatch-desk-gap-235.html): Gap fill, Is the truck ready?. Type the missing word.
-- [Questions · Short answers · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-236.html): Write the sentence, Is the truck ready?. Answer with a short answer. After No, add the true sentence. Example: Is Truck 4 on time? → Yes, it is.
-- [Long answers · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-237.html): Write the sentence, Is the truck ready?. Find the row, then answer in a full sentence. Days: on Monday. Times: at 9:30. Example: Where is Truck 4 on Monday? → It's at the warehouse.
-- [Find the mistake · Facts · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-238.html): Write the sentence, Is the truck ready?. Right or wrong? If it's wrong, write the true sentence. If it's right, write "right". Two are right.
-- [Grammar · Is the truck ready?](https://lessonfollowup.com/practice/e/l-dispatch-desk-write-239.html): Write the sentence, Is the truck ready?. Right or wrong? If it's wrong, write the correct sentence. If it's right, write "right". Three are right.
-- [Man or woman? · Family Trees](https://lessonfollowup.com/practice/e/l-family-trees-quiz-247.html): Multiple choice, Family Trees. Who decides? The owner. Choose.
-- [Tvoje rodina · Your family · Family Trees](https://lessonfollowup.com/practice/e/l-family-trees-write-248.html): Write the sentence, Family Trees. Stejná pravidla, jenom o tobě. Vyplň a pak to řekni nahlas: "This is my brother. His name is Petr."
-- [Words: What's happening right now? · Words · what can you see?](https://lessonfollowup.com/practice/e/l-live-cameras-flip-360.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
-- [Meanings: What's happening right now? · Words · what can you see?](https://lessonfollowup.com/practice/e/l-live-cameras-match-361.html): Matching, What's happening right now?. Match each word with its meaning.
-- [Words in sentences: What's happening right now? · Words · what can you see?](https://lessonfollowup.com/practice/e/l-live-cameras-gap-362.html): Gap fill, What's happening right now?. Type the missing word.
-- [Yes, I can or No, I can't? · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-quiz-363.html): Multiple choice, What's happening right now?. Choose the right short answer.
-- [Words: What's happening right now? · Words · Camera Boss](https://lessonfollowup.com/practice/e/l-live-cameras-flip-364.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
-- [Meanings: What's happening right now? · Words · Camera Boss](https://lessonfollowup.com/practice/e/l-live-cameras-match-365.html): Matching, What's happening right now?. Match each word with its meaning.
-- [Words in sentences: What's happening right now? · Words · Camera Boss](https://lessonfollowup.com/practice/e/l-live-cameras-gap-366.html): Gap fill, What's happening right now?. Type the missing word.
-- [Match the orders · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-match-367.html): Matching, What's happening right now?. Match the English order with the Czech.
-- [Words: What's happening right now? · Words · it is happening now](https://lessonfollowup.com/practice/e/l-live-cameras-flip-368.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
-- [Meanings: What's happening right now? · Words · it is happening now](https://lessonfollowup.com/practice/e/l-live-cameras-match-369.html): Matching, What's happening right now?. Match each word with its meaning.
-- [is or are? · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-quiz-370.html): Multiple choice, What's happening right now?. Choose is or are.
-- [Fill · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-write-371.html): Write the sentence, What's happening right now?. Write is or are and the verb with -ing.
-- [Sort the spelling · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-sort-372.html): Sorting, What's happening right now?. How do you write the -ing word? Drag each verb into a column, or tap it and then tap a column.
-- [Words: What's happening right now? · Words · true or false?](https://lessonfollowup.com/practice/e/l-live-cameras-flip-373.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
-- [Meanings: What's happening right now? · Words · true or false?](https://lessonfollowup.com/practice/e/l-live-cameras-match-374.html): Matching, What's happening right now?. Match each word with its meaning.
-- [Words in sentences: What's happening right now? · Words · true or false?](https://lessonfollowup.com/practice/e/l-live-cameras-gap-375.html): Gap fill, What's happening right now?. Type the missing word.
-- [Make it negative · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-write-376.html): Write the sentence, What's happening right now?. Make the sentence negative.
-- [Fix it · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-write-377.html): Write the sentence, What's happening right now?. Say what is true. Use He's, She's, They're or It's.
-- [What are you doing? · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-match-378.html): Matching, What's happening right now?. Match the English with the Czech.
-- [am, is or are? · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-quiz-379.html): Multiple choice, What's happening right now?. Choose am, is or are.
-- [Make a question · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-write-380.html): Write the sentence, What's happening right now?. Make a question.
-- [What, who or where? · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-quiz-381.html): Multiple choice, What's happening right now?. Use the scene. Choose the question word.
-- [Words: What's happening right now? · Words · around the world](https://lessonfollowup.com/practice/e/l-live-cameras-flip-382.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
-- [Meanings: What's happening right now? · Words · around the world](https://lessonfollowup.com/practice/e/l-live-cameras-match-383.html): Matching, What's happening right now?. Match each word with its meaning.
-- [Words in sentences: What's happening right now? · Words · around the world](https://lessonfollowup.com/practice/e/l-live-cameras-gap-384.html): Gap fill, What's happening right now?. Type the missing word.
-- [Where is she going? · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-gap-385.html): Gap fill, What's happening right now?. Fill the gaps with words from the box.
-- [Words: What's happening right now? · Words · now or every day?](https://lessonfollowup.com/practice/e/l-live-cameras-flip-386.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
-- [Meanings: What's happening right now? · Words · now or every day?](https://lessonfollowup.com/practice/e/l-live-cameras-match-387.html): Matching, What's happening right now?. Match each word with its meaning.
-- [Words in sentences: What's happening right now? · Words · now or every day?](https://lessonfollowup.com/practice/e/l-live-cameras-gap-388.html): Gap fill, What's happening right now?. Type the missing word.
-- [Now or every day? · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-sort-389.html): Sorting, What's happening right now?. Is it happening now, or every day / every year? Drag each sentence into a column, or tap it and then tap a column.
-- [Choose the right form · What's happening right now?](https://lessonfollowup.com/practice/e/l-live-cameras-quiz-390.html): Multiple choice, What's happening right now?. Now or every day? Choose.
-- [The intern's report · Who Is Mr. Fox?](https://lessonfollowup.com/practice/e/l-mr-fox-write-393.html): Write the sentence, Who Is Mr. Fox?. The detective agency has a new intern. His report has five mistakes. Correct them.
-- [Question bank · what did the witnesses say? · Who Is Mr. Fox?](https://lessonfollowup.com/practice/e/l-mr-fox-match-394.html): Matching, Who Is Mr. Fox?. Ask the questions. Then match each question with the answer.
-- [What do we know? · Who Is Mr. Fox?](https://lessonfollowup.com/practice/e/l-mr-fox-write-395.html): Write the sentence, Who Is Mr. Fox?. Write four sentences about Mr. Fox. At least two must be negative (He doesn't …). Then write your guess: what is his job?
-- [Answer in full sentences · Who Is Mr. Fox?](https://lessonfollowup.com/practice/e/l-mr-fox-write-396.html): Write the sentence, Who Is Mr. Fox?. Use short answers and one more sentence.
-- [Correct the errors · Who Is Mr. Fox?](https://lessonfollowup.com/practice/e/l-mr-fox-write-397.html): Write the sentence, Who Is Mr. Fox?. These are sentences from today's lesson. What's wrong?
-- [Ask the question · Students](https://lessonfollowup.com/practice/e/l-students-logistics-write-411.html): Write the sentence, Students: logistics. Make a question with is or are from the two words. Say it, then write it.
-- [Make it short · Students](https://lessonfollowup.com/practice/e/l-students-logistics-write-412.html): Write the sentence, Students: logistics. Write the short form.
-- [Make it negative and short · Students](https://lessonfollowup.com/practice/e/l-students-logistics-write-413.html): Write the sentence, Students: logistics. Make it negative and short.
-- [Short answers · Students](https://lessonfollowup.com/practice/e/l-students-logistics-write-414.html): Write the sentence, Students: logistics. Answer with a short answer. ✔ = yes, ✘ = no. You are the dispatcher.
-- [Words: Where Are My Keys? · Small things](https://lessonfollowup.com/practice/e/l-where-are-my-keys-flip-453.html): Flip cards, Where Are My Keys?. Flip the cards: English → Czech.
-- [Meanings: Where Are My Keys? · Small things](https://lessonfollowup.com/practice/e/l-where-are-my-keys-match-454.html): Matching, Where Are My Keys?. Match each word with its meaning.
-- [Words in sentences: Where Are My Keys? · Small things](https://lessonfollowup.com/practice/e/l-where-are-my-keys-gap-455.html): Gap fill, Where Are My Keys?. Type the missing word.
-- [Fix the form · Where Are My Keys?](https://lessonfollowup.com/practice/e/l-where-are-my-keys-write-456.html): Write the sentence, Where Are My Keys?. Write the correct form. Some are already correct: copy them.
-- [Word scramble · Where Are My Keys?](https://lessonfollowup.com/practice/e/l-where-are-my-keys-write-457.html): Write the sentence, Where Are My Keys?. Unscramble each word. Write a/an with a singular word. (s) = singular, (p) = plural.
-- [this, that, these or those? · Where Are My Keys?](https://lessonfollowup.com/practice/e/l-where-are-my-keys-quiz-458.html): Multiple choice, Where Are My Keys?. Choose the word that fits.
+- [Words: Beyond Christmas (Starter) · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-flip-24.html): Flip cards, Beyond Christmas (Starter): Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas (Starter) · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-25.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each word with its meaning.
+- [Words in sentences: Beyond Christmas (Starter) · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-gap-26.html): Gap fill, Beyond Christmas (Starter): Four Mystery Holidays. Type the missing word.
+- [Words: Beyond Christmas (Starter) · Words for text A](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-flip-27.html): Flip cards, Beyond Christmas (Starter): Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas (Starter) · Words for text A](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-28.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each word with its meaning.
+- [Words: Beyond Christmas (Starter) · Words for text B](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-flip-29.html): Flip cards, Beyond Christmas (Starter): Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas (Starter) · Words for text B](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-30.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each word with its meaning.
+- [Words: Beyond Christmas (Starter) · Words for text C](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-flip-31.html): Flip cards, Beyond Christmas (Starter): Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas (Starter) · Words for text C](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-32.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each word with its meaning.
+- [Words: Beyond Christmas (Starter) · Words for text D](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-flip-33.html): Flip cards, Beyond Christmas (Starter): Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas (Starter) · Words for text D](https://lessonfollowup.com/practice/e/l-beyond-christmas-starter-match-34.html): Matching, Beyond Christmas (Starter): Four Mystery Holidays. Match each word with its meaning.
+- [Words: Be or Do? · Action words · Ten new words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-flip-56.html): Flip cards, Be or Do?. Flip the cards: English → Czech.
+- [Meanings: Be or Do? · Action words · Ten new words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-match-57.html): Matching, Be or Do?. Match each word with its meaning.
+- [Words in sentences: Be or Do? · Action words · Ten new words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-gap-58.html): Gap fill, Be or Do?. Type the missing word.
+- [Words: Be or Do? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-flip-59.html): Flip cards, Be or Do?. Flip the cards: English → Czech.
+- [Meanings: Be or Do? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-match-60.html): Matching, Be or Do?. Match each word with its meaning.
+- [Words in sentences: Be or Do? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-2-gap-61.html): Gap fill, Be or Do?. Type the missing word.
+- [Words: Does she drive trucks? · Words · The words of the boards](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-flip-62.html): Flip cards, Does she drive trucks?. Flip the cards: English → Czech.
+- [Meanings: Does she drive trucks? · Words · The words of the boards](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-match-63.html): Matching, Does she drive trucks?. Match each word with its meaning.
+- [Words: Does she drive trucks? · Bonus · The Box at Gate 3 · Words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-flip-64.html): Flip cards, Does she drive trucks?. Flip the cards: English → Czech.
+- [Meanings: Does she drive trucks? · Bonus · The Box at Gate 3 · Words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-match-65.html): Matching, Does she drive trucks?. Match each word with its meaning.
+- [Words in sentences: Does she drive trucks? · Bonus · The Box at Gate 3 · Words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-gap-66.html): Gap fill, Does she drive trucks?. Type the missing word.
+- [Words: Does she drive trucks? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-flip-67.html): Flip cards, Does she drive trucks?. Flip the cards: English → Czech.
+- [Meanings: Does she drive trucks? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-3-match-68.html): Matching, Does she drive trucks?. Match each word with its meaning.
+- [Words: Solve it by phone · Words and phone phrases](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-flip-69.html): Flip cards, Solve it by phone. Flip the cards: English → Czech.
+- [Meanings: Solve it by phone · Words and phone phrases](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-match-70.html): Matching, Solve it by phone. Match each word with its meaning.
+- [Words in sentences: Solve it by phone · Words and phone phrases](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-gap-71.html): Gap fill, Solve it by phone. Type the missing word.
+- [Words: Solve it by phone · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-flip-72.html): Flip cards, Solve it by phone. Flip the cards: English → Czech.
+- [Meanings: Solve it by phone · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-4-match-73.html): Matching, Solve it by phone. Match each word with its meaning.
+- [Words: How often? (late, delayed, · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-flip-74.html): Flip cards, How often? (late, delayed, cancelled). Flip the cards: English → Czech.
+- [Meanings: How often? (late, delayed, · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-match-75.html): Matching, How often? (late, delayed, cancelled). Match each word with its meaning.
+- [Words in sentences: How often? (late, delayed, · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-gap-76.html): Gap fill, How often? (late, delayed, cancelled). Type the missing word.
+- [Words: How often? (late, delayed, · Status words · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-flip-77.html): Flip cards, How often? (late, delayed, cancelled). Flip the cards: English → Czech.
+- [Meanings: How often? (late, delayed, · Status words · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-match-78.html): Matching, How often? (late, delayed, cancelled). Match each word with its meaning.
+- [Words: How often? (late, delayed, · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-flip-79.html): Flip cards, How often? (late, delayed, cancelled). Flip the cards: English → Czech.
+- [Meanings: How often? (late, delayed, · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-match-80.html): Matching, How often? (late, delayed, cancelled). Match each word with its meaning.
+- [Words in sentences: How often? (late, delayed, · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-2-gap-81.html): Gap fill, How often? (late, delayed, cancelled). Type the missing word.
+- [Words: How often? · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-flip-82.html): Flip cards, How often?. Flip the cards: English → Czech.
+- [Meanings: How often? · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-match-83.html): Matching, How often?. Match each word with its meaning.
+- [Words in sentences: How often? · Words · How often](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-gap-84.html): Gap fill, How often?. Type the missing word.
+- [Words: How often? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-flip-85.html): Flip cards, How often?. Flip the cards: English → Czech.
+- [Meanings: How often? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-match-86.html): Matching, How often?. Match each word with its meaning.
+- [Words in sentences: How often? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-5-gap-87.html): Gap fill, How often?. Type the missing word.
+- [Words: Can you send it today? · Words · can, can't and help](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-flip-88.html): Flip cards, Can you send it today?. Flip the cards: English → Czech.
+- [Meanings: Can you send it today? · Words · can, can't and help](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-match-89.html): Matching, Can you send it today?. Match each word with its meaning.
+- [Words in sentences: Can you send it today? · Words · can, can't and help](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-2-gap-90.html): Gap fill, Can you send it today?. Type the missing word.
+- [Words: What's happening now? · Words · Right now](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-flip-91.html): Flip cards, What's happening now?. Flip the cards: English → Czech.
+- [Meanings: What's happening now? · Words · Right now](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-match-92.html): Matching, What's happening now?. Match each word with its meaning.
+- [Words: What's happening now? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-flip-93.html): Flip cards, What's happening now?. Flip the cards: English → Czech.
+- [Meanings: What's happening now? · The week board · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-6-match-94.html): Matching, What's happening now?. Match each word with its meaning.
+- [Words: Is the truck ready? · The words · Board words](https://lessonfollowup.com/practice/e/l-dispatch-desk-flip-95.html): Flip cards, Is the truck ready?. Flip the cards: English → Czech.
+- [Meanings: Is the truck ready? · The words · Board words](https://lessonfollowup.com/practice/e/l-dispatch-desk-match-96.html): Matching, Is the truck ready?. Match each word with its meaning.
+- [Words in sentences: Is the truck ready? · The words · Board words](https://lessonfollowup.com/practice/e/l-dispatch-desk-gap-97.html): Gap fill, Is the truck ready?. Type the missing word.
+- [Words: Is the truck ready? · Take the call · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-flip-98.html): Flip cards, Is the truck ready?. Flip the cards: English → Czech.
+- [Meanings: Is the truck ready? · Take the call · New words](https://lessonfollowup.com/practice/e/l-dispatch-desk-match-99.html): Matching, Is the truck ready?. Match each word with its meaning.
+- [Words: Is the truck ready? · The week board · New places, new people](https://lessonfollowup.com/practice/e/l-dispatch-desk-flip-100.html): Flip cards, Is the truck ready?. Flip the cards: English → Czech.
+- [Meanings: Is the truck ready? · The week board · New places, new people](https://lessonfollowup.com/practice/e/l-dispatch-desk-match-101.html): Matching, Is the truck ready?. Match each word with its meaning.
+- [Words in sentences: Is the truck ready? · The week board · New places, new people](https://lessonfollowup.com/practice/e/l-dispatch-desk-gap-102.html): Gap fill, Is the truck ready?. Type the missing word.
+- [Words: What's happening right now? · Words · what can you see?](https://lessonfollowup.com/practice/e/l-live-cameras-flip-145.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
+- [Meanings: What's happening right now? · Words · what can you see?](https://lessonfollowup.com/practice/e/l-live-cameras-match-146.html): Matching, What's happening right now?. Match each word with its meaning.
+- [Words in sentences: What's happening right now? · Words · what can you see?](https://lessonfollowup.com/practice/e/l-live-cameras-gap-147.html): Gap fill, What's happening right now?. Type the missing word.
+- [Words: What's happening right now? · Words · Camera Boss](https://lessonfollowup.com/practice/e/l-live-cameras-flip-148.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
+- [Meanings: What's happening right now? · Words · Camera Boss](https://lessonfollowup.com/practice/e/l-live-cameras-match-149.html): Matching, What's happening right now?. Match each word with its meaning.
+- [Words: What's happening right now? · Words · it is happening now](https://lessonfollowup.com/practice/e/l-live-cameras-flip-150.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
+- [Meanings: What's happening right now? · Words · it is happening now](https://lessonfollowup.com/practice/e/l-live-cameras-match-151.html): Matching, What's happening right now?. Match each word with its meaning.
+- [Words: What's happening right now? · Words · true or false?](https://lessonfollowup.com/practice/e/l-live-cameras-flip-152.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
+- [Meanings: What's happening right now? · Words · true or false?](https://lessonfollowup.com/practice/e/l-live-cameras-match-153.html): Matching, What's happening right now?. Match each word with its meaning.
+- [Words: What's happening right now? · Words · around the world](https://lessonfollowup.com/practice/e/l-live-cameras-flip-154.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
+- [Meanings: What's happening right now? · Words · around the world](https://lessonfollowup.com/practice/e/l-live-cameras-match-155.html): Matching, What's happening right now?. Match each word with its meaning.
+- [Words: What's happening right now? · Words · now or every day?](https://lessonfollowup.com/practice/e/l-live-cameras-flip-156.html): Flip cards, What's happening right now?. Flip the cards: English → Czech.
+- [Meanings: What's happening right now? · Words · now or every day?](https://lessonfollowup.com/practice/e/l-live-cameras-match-157.html): Matching, What's happening right now?. Match each word with its meaning.
+- [Words: Where Are My Keys? · Small things](https://lessonfollowup.com/practice/e/l-where-are-my-keys-flip-177.html): Flip cards, Where Are My Keys?. Flip the cards: English → Czech.
+- [Meanings: Where Are My Keys? · Small things](https://lessonfollowup.com/practice/e/l-where-are-my-keys-match-178.html): Matching, Where Are My Keys?. Match each word with its meaning.
 - [Common mistake 1: Age and feelings: I am 20, I am hungry · choose](https://lessonfollowup.com/practice/e/mistake-01-choose.html): Choose the right form, Common mistakes: Age and feelings: I am 20, I am hungry. Choose the right form. A mistake many Czech speakers make.
 - [Common mistake 1: Age and feelings: I am 20, I am hungry · fix it](https://lessonfollowup.com/practice/e/mistake-01-fix.html): Write the sentence, Common mistakes: Age and feelings: I am 20, I am hungry. Each sentence has the typical mistake. Write it correctly.
 - [Common mistake 2: He works, she doesn't work: the -s · choose](https://lessonfollowup.com/practice/e/mistake-02-choose.html): Choose the right form, Common mistakes: He works, she doesn't work: the -s. Choose the right form. A mistake many Czech speakers make.
@@ -716,129 +591,50 @@ Good to know:
 - [Meanings: The Animal Clock · Words for the warm-up](https://lessonfollowup.com/practice/e/l-animal-clock-match-2.html): Matching, The Animal Clock. Match each word with its meaning.
 - [Words: The Animal Clock · Words for the story](https://lessonfollowup.com/practice/e/l-animal-clock-flip-3.html): Flip cards, The Animal Clock. Flip the cards: English → Czech.
 - [Meanings: The Animal Clock · Words for the story](https://lessonfollowup.com/practice/e/l-animal-clock-match-4.html): Matching, The Animal Clock. Match each word with its meaning.
-- [Sentences with a normal verb · The Animal Clock](https://lessonfollowup.com/practice/e/l-animal-clock-write-5.html): Write the sentence, The Animal Clock. Put the word in the right place. Say it, then write it.
-- [Sentences with am / is / are · The Animal Clock](https://lessonfollowup.com/practice/e/l-animal-clock-write-6.html): Write the sentence, The Animal Clock. Put the word in the right place. Say it, then write it.
-- [Right or wrong? · The Animal Clock](https://lessonfollowup.com/practice/e/l-animal-clock-write-7.html): Write the sentence, The Animal Clock. If the sentence is right, write OK. If it is wrong, write it again correctly.
-- [Words: The Animal Clock · Words for](https://lessonfollowup.com/practice/e/l-animal-clock-flip-8.html): Flip cards, The Animal Clock. Flip the cards: English → Czech.
-- [Meanings: The Animal Clock · Words for](https://lessonfollowup.com/practice/e/l-animal-clock-match-9.html): Matching, The Animal Clock. Match each word with its meaning.
-- [Every, once, twice · The Animal Clock](https://lessonfollowup.com/practice/e/l-animal-clock-gap-10.html): Gap fill, The Animal Clock. Fill the gaps with words from the box.
-- [Write the question · The Animal Clock](https://lessonfollowup.com/practice/e/l-animal-clock-write-11.html): Write the sentence, The Animal Clock. Write the question. Start with How often…?
-- [Words: The Animal Clock · Words for the games](https://lessonfollowup.com/practice/e/l-animal-clock-flip-12.html): Flip cards, The Animal Clock. Flip the cards: English → Czech.
-- [Meanings: The Animal Clock · Words for the games](https://lessonfollowup.com/practice/e/l-animal-clock-match-13.html): Matching, The Animal Clock. Match each word with its meaning.
-- [Words in sentences: The Animal Clock · Words for the games](https://lessonfollowup.com/practice/e/l-animal-clock-gap-14.html): Gap fill, The Animal Clock. Type the missing word.
-- [Words: Body Parts, Injuries and Past · Body parts](https://lessonfollowup.com/practice/e/l-body-parts-flip-83.html): Flip cards, Body Parts, Injuries and Past Simple. Flip the cards: English → Czech.
-- [Meanings: Body Parts, Injuries and Past · Body parts](https://lessonfollowup.com/practice/e/l-body-parts-match-84.html): Matching, Body Parts, Injuries and Past Simple. Match each word with its meaning.
-- [Words in sentences: Body Parts, Injuries and Past · Body parts](https://lessonfollowup.com/practice/e/l-body-parts-gap-85.html): Gap fill, Body Parts, Injuries and Past Simple. Type the missing word.
-- [Words: Body Parts, Injuries and Past · Injury words](https://lessonfollowup.com/practice/e/l-body-parts-flip-86.html): Flip cards, Body Parts, Injuries and Past Simple. Flip the cards: English → Czech.
-- [Meanings: Body Parts, Injuries and Past · Injury words](https://lessonfollowup.com/practice/e/l-body-parts-match-87.html): Matching, Body Parts, Injuries and Past Simple. Match each word with its meaning.
-- [Words in sentences: Body Parts, Injuries and Past · Injury words](https://lessonfollowup.com/practice/e/l-body-parts-gap-88.html): Gap fill, Body Parts, Injuries and Past Simple. Type the missing word.
-- [Spot the mistake · Body Parts, Injuries and Past](https://lessonfollowup.com/practice/e/l-body-parts-quiz-89.html): Multiple choice, Body Parts, Injuries and Past Simple. Is the sentence correct, or is the his / her wrong?
-- [Complete the sentence · Body Parts, Injuries and Past](https://lessonfollowup.com/practice/e/l-body-parts-quiz-90.html): Multiple choice, Body Parts, Injuries and Past Simple. Choose the word that fits.
-- [The verbs · Body Parts, Injuries and Past](https://lessonfollowup.com/practice/e/l-body-parts-write-91.html): Write the sentence, Body Parts, Injuries and Past Simple. Write the past simple. Careful: two verbs do not change.
-- [What happened first? (Anna) · Body Parts, Injuries and Past](https://lessonfollowup.com/practice/e/l-body-parts-write-92.html): Write the sentence, Body Parts, Injuries and Past Simple. Write the number for each sentence, in the order of the story.
-- [Choose the preposition · Paired Comparisons](https://lessonfollowup.com/practice/e/l-city-vs-countryside-quiz-94.html): Multiple choice, Paired Comparisons: City vs. countryside. Choose the word that fits.
-- [Make comparisons · Paired Comparisons](https://lessonfollowup.com/practice/e/l-city-vs-countryside-write-95.html): Write the sentence, Paired Comparisons: City vs. countryside. Write a sentence with the comparative and than. Say it first.
-- [First or second conditional? · Paired Comparisons](https://lessonfollowup.com/practice/e/l-city-vs-countryside-quiz-96.html): Multiple choice, Paired Comparisons: City vs. countryside. Choose the correct ending. Think: real and likely, or imagined?
-- [Look and notice · Compare It! 1 · Two things](https://lessonfollowup.com/practice/e/l-compare-it-1-write-97.html): Write the sentence, Compare It! 1 · Two things. Write the plain adjective (bigger → big). Clap it: how many beats?
-- [Sort the word cards · Compare It! 1 · Two things](https://lessonfollowup.com/practice/e/l-compare-it-1-sort-98.html): Sorting, Compare It! 1 · Two things. Where does each word belong? Use Exercise 1 to help. Then say its comparative.
-- [Build the sentence · Compare It! 1 · Two things](https://lessonfollowup.com/practice/e/l-compare-it-1-write-99.html): Write the sentence, Compare It! 1 · Two things. Write a full sentence: [first thing] is … than [second thing]. Not true for you? Swap the two things (the grammar is checked, not the facts).
-- [Fix it · Compare It! 1 · Two things](https://lessonfollowup.com/practice/e/l-compare-it-1-write-100.html): Write the sentence, Compare It! 1 · Two things. Eight sentences have a mistake. Two are correct: copy them. Rewrite the wrong ones.
-- [Prove it (Czech → English) · Compare It! 1 · Two things](https://lessonfollowup.com/practice/e/l-compare-it-1-write-101.html): Write the sentence, Compare It! 1 · Two things. Translate into English. You need than in every sentence.
-- [Recall (Lesson 1) · Compare It! 2 · Three or more](https://lessonfollowup.com/practice/e/l-compare-it-2-write-102.html): Write the sentence, Compare It! 2 · Three or more. Write the comparative. You did these last lesson. Try without notes.
-- [Look and notice · Compare It! 2 · Three or more](https://lessonfollowup.com/practice/e/l-compare-it-2-write-103.html): Write the sentence, Compare It! 2 · Three or more. Write the plain adjective (biggest → big). Circle the, and notice in or of.
-- [in or of? · Compare It! 2 · Three or more](https://lessonfollowup.com/practice/e/l-compare-it-2-sort-104.html): Sorting, Compare It! 2 · Three or more. Read each phrase after 'Flat B is the biggest …'. Which little word fits: in or of?
-- [Build the sentence · Compare It! 2 · Three or more](https://lessonfollowup.com/practice/e/l-compare-it-2-write-105.html): Write the sentence, Compare It! 2 · Three or more. Write a full sentence: [thing] is the … in / of … Not true for you? Say what is true.
-- [Fix it · Compare It! 2 · Three or more](https://lessonfollowup.com/practice/e/l-compare-it-2-write-106.html): Write the sentence, Compare It! 2 · Three or more. Eight sentences have a mistake. Two are correct: copy them. Rewrite the wrong ones.
-- [Prove it (Czech → English) · Compare It! 2 · Three or more](https://lessonfollowup.com/practice/e/l-compare-it-2-write-107.html): Write the sentence, Compare It! 2 · Three or more. Translate into English. Use every rule you know.
-- [Recall (Lessons 1 and 2) · Compare It! 3 · Special words](https://lessonfollowup.com/practice/e/l-compare-it-3-write-108.html): Write the sentence, Compare It! 3 · Special words. Write the comparative or the superlative. No notes.
-- [Choose · Compare It! 3 · Special words](https://lessonfollowup.com/practice/e/l-compare-it-3-quiz-109.html): Multiple choice, Compare It! 3 · Special words. Choose the correct form.
-- [Build the sentence · Compare It! 3 · Special words](https://lessonfollowup.com/practice/e/l-compare-it-3-write-110.html): Write the sentence, Compare It! 3 · Special words. Write a full sentence. Two things → … than …. Three or more → the … in / of … Not true for you? Say what is true.
-- [Fix it · Compare It! 3 · Special words](https://lessonfollowup.com/practice/e/l-compare-it-3-write-111.html): Write the sentence, Compare It! 3 · Special words. Eight sentences have a mistake. Two are correct: copy them. Rewrite the wrong ones.
-- [Prove it (Czech → English) · Compare It! 3 · Special words](https://lessonfollowup.com/practice/e/l-compare-it-3-write-112.html): Write the sentence, Compare It! 3 · Special words. Translate into English. Use every rule you know.
-- [Nationality or country? · Countries, Nationalities and](https://lessonfollowup.com/practice/e/l-countries-nationalities-write-113.html): Write the sentence, Countries, Nationalities and the verb BE. Write the other way to say it.
-- [Is, are or am? · Countries, Nationalities and](https://lessonfollowup.com/practice/e/l-countries-nationalities-quiz-114.html): Multiple choice, Countries, Nationalities and the verb BE. Choose the correct form of BE.
-- [Words: English Games · Game vocabulary: the words you need to argue…](https://lessonfollowup.com/practice/e/l-english-games-flip-240.html): Flip cards, English Games. Flip the cards: English → Czech.
-- [Meanings: English Games · Game vocabulary: the words you need to argue…](https://lessonfollowup.com/practice/e/l-english-games-match-241.html): Matching, English Games. Match each word with its meaning.
-- [Words in sentences: English Games · Game vocabulary: the words you need to argue…](https://lessonfollowup.com/practice/e/l-english-games-gap-242.html): Gap fill, English Games. Type the missing word.
-- [Say the letter · English Games](https://lessonfollowup.com/practice/e/l-english-games-match-243.html): Matching, English Games. Match each letter to how we say it.
-- [Spell the word aloud, then write it · English Games](https://lessonfollowup.com/practice/e/l-english-games-write-244.html): Write the sentence, English Games. Say the letters out loud in English. Then write the word.
-- [Is, does, was or did? · English Games](https://lessonfollowup.com/practice/e/l-english-games-quiz-245.html): Multiple choice, English Games. Choose the right word for the question or the short answer.
-- [Ask the question · English Games](https://lessonfollowup.com/practice/e/l-english-games-write-246.html): Write the sentence, English Games. Write the yes / no question. Alive → present simple. Dead → past simple.
-- [Words: Giving Feedback · The phrase bank: ten phrases in four](https://lessonfollowup.com/practice/e/l-giving-feedback-flip-266.html): Flip cards, Giving Feedback. Flip the cards: English → Czech.
-- [Meanings: Giving Feedback · The phrase bank: ten phrases in four](https://lessonfollowup.com/practice/e/l-giving-feedback-match-267.html): Matching, Giving Feedback. Match each word with its meaning.
-- [Make it kinder · Giving Feedback](https://lessonfollowup.com/practice/e/l-giving-feedback-quiz-268.html): Multiple choice, Giving Feedback. Choose the kinder way to say it.
-- [Which phrase? · Giving Feedback](https://lessonfollowup.com/practice/e/l-giving-feedback-quiz-269.html): Multiple choice, Giving Feedback. Choose the phrase that fits the job in brackets.
-- [Say it like a polite adult · The Great Classroom Debate](https://lessonfollowup.com/practice/e/l-great-classroom-debate-quiz-270.html): Multiple choice, The Great Classroom Debate. Choose the polite phrase from the toolkit.
-- [Words: The Great Classroom Debate · Key words](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-271.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-272.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Key words: simple meaning → word · The Great Classroom Debate](https://lessonfollowup.com/practice/e/l-great-classroom-debate-quiz-273.html): Multiple choice, The Great Classroom Debate. Choose the word that matches the simple meaning.
-- [Words: The Great Classroom Debate · Key words (2)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-274.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (2)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-275.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Key words: simple meaning → word · The Great Classroom Debate (2)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-quiz-276.html): Multiple choice, The Great Classroom Debate. Choose the word that matches the simple meaning.
-- [Words: The Great Classroom Debate · Key words (3)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-277.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (3)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-278.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Key words: simple meaning → word · The Great Classroom Debate (3)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-quiz-279.html): Multiple choice, The Great Classroom Debate. Choose the word that matches the simple meaning.
-- [Words: The Great Classroom Debate · Key words (4)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-280.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (4)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-281.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Key words: simple meaning → word · The Great Classroom Debate (4)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-quiz-282.html): Multiple choice, The Great Classroom Debate. Choose the word that matches the simple meaning.
-- [Words: The Great Classroom Debate · Key words (5)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-283.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (5)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-284.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Key words: simple meaning → word · The Great Classroom Debate (5)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-quiz-285.html): Multiple choice, The Great Classroom Debate. Choose the word that matches the simple meaning.
-- [Words: The Great Classroom Debate · Key words (6)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-286.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (6)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-287.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Key words: simple meaning → word · The Great Classroom Debate (6)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-quiz-288.html): Multiple choice, The Great Classroom Debate. Choose the word that matches the simple meaning.
-- [Words: The Great Classroom Debate · Key words (7)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-289.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (7)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-290.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Key words: simple meaning → word · The Great Classroom Debate (7)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-quiz-291.html): Multiple choice, The Great Classroom Debate. Choose the word that matches the simple meaning.
-- [Words: The Great Classroom Debate · Key words (8)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-292.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (8)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-293.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Key words: simple meaning → word · The Great Classroom Debate (8)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-quiz-294.html): Multiple choice, The Great Classroom Debate. Choose the word that matches the simple meaning.
-- [Words: The Great Classroom Debate · Key words (9)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-295.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (9)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-296.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Key words: simple meaning → word · The Great Classroom Debate (9)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-quiz-297.html): Multiple choice, The Great Classroom Debate. Choose the word that matches the simple meaning.
-- [Quick Recap 1 · Statements 1–5 · Is It Worth It? Giving opinions](https://lessonfollowup.com/practice/e/l-is-it-worth-it-gap-298.html): Gap fill, Is It Worth It? Giving opinions. Fill the gaps with words from the box.
-- [Quick Recap 2 · Statements 6–10 · Is It Worth It? Giving opinions](https://lessonfollowup.com/practice/e/l-is-it-worth-it-gap-299.html): Gap fill, Is It Worth It? Giving opinions. Fill the gaps with words from the box.
-- [Quick Recap 3 · Statements 11–15 · Is It Worth It? Giving opinions](https://lessonfollowup.com/practice/e/l-is-it-worth-it-gap-300.html): Gap fill, Is It Worth It? Giving opinions. Fill the gaps with words from the box.
-- [Quick Recap 4 · Statements 16–20 · Is It Worth It? Giving opinions](https://lessonfollowup.com/practice/e/l-is-it-worth-it-gap-301.html): Gap fill, Is It Worth It? Giving opinions. Fill the gaps with words from the box.
-- [Words: Describe the Job · The 12 jobs: the harder ones](https://lessonfollowup.com/practice/e/l-jobs-a2-flip-302.html): Flip cards, Describe the Job. Flip the cards: English → Czech.
-- [Meanings: Describe the Job · The 12 jobs: the harder ones](https://lessonfollowup.com/practice/e/l-jobs-a2-match-303.html): Matching, Describe the Job. Match each word with its meaning.
-- [Words in sentences: Describe the Job · The 12 jobs: the harder ones](https://lessonfollowup.com/practice/e/l-jobs-a2-gap-304.html): Gap fill, Describe the Job. Type the missing word.
-- [Place, skill, adjective or condition? · Describe the Job](https://lessonfollowup.com/practice/e/l-jobs-a2-sort-305.html): Sorting, Describe the Job. Sort the word cards into four groups. Think about what each word tells you about a job.
-- [Match the job to the card words · Describe the Job](https://lessonfollowup.com/practice/e/l-jobs-a2-write-306.html): Write the sentence, Describe the Job. Choose 2 or 3 card words for each job and write a short sentence. Model: nurse → hospital, uniform, night shifts.
-- [as, in, at or for? · Describe the Job](https://lessonfollowup.com/practice/e/l-jobs-a2-quiz-307.html): Multiple choice, Describe the Job. Choose the right word. Item 3 has two correct answers: choose the one that shows both.
-- [Describe the job with the skeleton · Describe the Job](https://lessonfollowup.com/practice/e/l-jobs-a2-write-308.html): Write the sentence, Describe the Job. Use the skeleton to write one sentence for each starter.
-- [Describe it · Passive to Active](https://lessonfollowup.com/practice/e/l-passive-to-active-gap-398.html): Gap fill, Passive to Active. Fill the gaps with words from the box.
-- [Safe word, stronger word · Passive to Active](https://lessonfollowup.com/practice/e/l-passive-to-active-match-399.html): Matching, Passive to Active. Match each safe word with a stronger word.
-- [h a hint · Past, Present, Future](https://lessonfollowup.com/practice/e/l-past-present-future-write-400.html): Write the sentence, Past, Present, Future. Write the whole sentence with the correct form of the verb. The hint tells you which tense.
-- [Once upon a time … · Past, Present, Future](https://lessonfollowup.com/practice/e/l-past-present-future-write-401.html): Write the sentence, Past, Present, Future. Anna's story jumps between every day, yesterday and tomorrow. Write each whole sentence with the correct verb forms.
-- [Make the question · Past, Present, Future](https://lessonfollowup.com/practice/e/l-past-present-future-write-402.html): Write the sentence, Past, Present, Future. Here is the answer. Write a question that gets this answer.
-- [Make it negative · Past, Present, Future](https://lessonfollowup.com/practice/e/l-past-present-future-write-403.html): Write the sentence, Past, Present, Future. Rewrite each sentence in the negative.
-- [Words: Vacation Series · The words (12 things)](https://lessonfollowup.com/practice/e/l-vacation-series-flip-427.html): Flip cards, Vacation Series. Flip the cards: English → Czech.
-- [Meanings: Vacation Series · The words (12 things)](https://lessonfollowup.com/practice/e/l-vacation-series-match-428.html): Matching, Vacation Series. Match each word with its meaning.
-- [Words in sentences: Vacation Series · The words (12 things)](https://lessonfollowup.com/practice/e/l-vacation-series-gap-429.html): Gap fill, Vacation Series. Type the missing word.
-- [It's a … / They're … · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-quiz-430.html): Multiple choice, Vacation Series. Choose the right beginning.
-- [Near me or far from me? · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-sort-431.html): Sorting, Vacation Series. Where is the thing: near you or far from you?
-- [Add one word · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-write-432.html): Write the sentence, Vacation Series. Write a sentence with This, That, These or Those. Add the word in brackets.
-- [What's missing? · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-quiz-433.html): Multiple choice, Vacation Series. Choose the correct sentence.
-- [Words: Vacation Series · .2 · The words](https://lessonfollowup.com/practice/e/l-vacation-series-flip-434.html): Flip cards, Vacation Series. Flip the cards: English → Czech.
-- [Meanings: Vacation Series · .2 · The words](https://lessonfollowup.com/practice/e/l-vacation-series-match-435.html): Matching, Vacation Series. Match each word with its meaning.
-- [Words in sentences: Vacation Series · .2 · The words](https://lessonfollowup.com/practice/e/l-vacation-series-gap-436.html): Gap fill, Vacation Series. Type the missing word.
-- [Match the problem and the sentence · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-match-437.html): Matching, Vacation Series. Match each problem to the sentence a person would say.
-- [The same question, said another way · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-match-438.html): Matching, Vacation Series. The doctor asks the same question with different words. Match them.
-- [Answer for Tereza · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-write-439.html): Write the sentence, Vacation Series. Answer the doctor for your daughter. Remember the -s.
-- [Words: Vacation Series · .1 · The words](https://lessonfollowup.com/practice/e/l-vacation-series-flip-440.html): Flip cards, Vacation Series. Flip the cards: English → Czech.
-- [Meanings: Vacation Series · .1 · The words](https://lessonfollowup.com/practice/e/l-vacation-series-match-441.html): Matching, Vacation Series. Match each word with its meaning.
-- [Words in sentences: Vacation Series · .1 · The words](https://lessonfollowup.com/practice/e/l-vacation-series-gap-442.html): Gap fill, Vacation Series. Type the missing word.
-- [Take off, take out or put in? · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-quiz-443.html): Multiple choice, Vacation Series. Choose the right instruction.
-- [Say the whole instruction · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-write-444.html): Write the sentence, Vacation Series. Your teacher says one word. You say the whole instruction. Then write it.
-- [The same thing, another way · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-match-445.html): Matching, Vacation Series. The officer says the same thing in another way. Match them.
-- [What do you say? · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-quiz-446.html): Multiple choice, Vacation Series. Choose what you say.
-- [Words: Vacation Series · .2 · The words (2)](https://lessonfollowup.com/practice/e/l-vacation-series-flip-447.html): Flip cards, Vacation Series. Flip the cards: English → Czech.
-- [Meanings: Vacation Series · .2 · The words (2)](https://lessonfollowup.com/practice/e/l-vacation-series-match-448.html): Matching, Vacation Series. Match each word with its meaning.
-- [Words in sentences: Vacation Series · .2 · The words (2)](https://lessonfollowup.com/practice/e/l-vacation-series-gap-449.html): Gap fill, Vacation Series. Type the missing word.
-- [When do you say it? · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-sort-450.html): Sorting, Vacation Series. Put every phrase in the right place.
-- [is or are? · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-quiz-451.html): Multiple choice, Vacation Series. Choose is or are.
-- [a or no a? · Vacation Series](https://lessonfollowup.com/practice/e/l-vacation-series-quiz-452.html): Multiple choice, Vacation Series. Choose a, an or no a.
+- [Words: The Animal Clock · Words for](https://lessonfollowup.com/practice/e/l-animal-clock-flip-5.html): Flip cards, The Animal Clock. Flip the cards: English → Czech.
+- [Meanings: The Animal Clock · Words for](https://lessonfollowup.com/practice/e/l-animal-clock-match-6.html): Matching, The Animal Clock. Match each word with its meaning.
+- [Words: The Animal Clock · Words for the games](https://lessonfollowup.com/practice/e/l-animal-clock-flip-7.html): Flip cards, The Animal Clock. Flip the cards: English → Czech.
+- [Meanings: The Animal Clock · Words for the games](https://lessonfollowup.com/practice/e/l-animal-clock-match-8.html): Matching, The Animal Clock. Match each word with its meaning.
+- [Words in sentences: The Animal Clock · Words for the games](https://lessonfollowup.com/practice/e/l-animal-clock-gap-9.html): Gap fill, The Animal Clock. Type the missing word.
+- [Words: Body Parts, Injuries and Past · Body parts](https://lessonfollowup.com/practice/e/l-body-parts-flip-51.html): Flip cards, Body Parts, Injuries and Past Simple. Flip the cards: English → Czech.
+- [Meanings: Body Parts, Injuries and Past · Body parts](https://lessonfollowup.com/practice/e/l-body-parts-match-52.html): Matching, Body Parts, Injuries and Past Simple. Match each word with its meaning.
+- [Words: Body Parts, Injuries and Past · Injury words](https://lessonfollowup.com/practice/e/l-body-parts-flip-53.html): Flip cards, Body Parts, Injuries and Past Simple. Flip the cards: English → Czech.
+- [Meanings: Body Parts, Injuries and Past · Injury words](https://lessonfollowup.com/practice/e/l-body-parts-match-54.html): Matching, Body Parts, Injuries and Past Simple. Match each word with its meaning.
+- [Words in sentences: Body Parts, Injuries and Past · Injury words](https://lessonfollowup.com/practice/e/l-body-parts-gap-55.html): Gap fill, Body Parts, Injuries and Past Simple. Type the missing word.
+- [Words: English Games · Game vocabulary: the words you need to argue…](https://lessonfollowup.com/practice/e/l-english-games-flip-103.html): Flip cards, English Games. Flip the cards: English → Czech.
+- [Meanings: English Games · Game vocabulary: the words you need to argue…](https://lessonfollowup.com/practice/e/l-english-games-match-104.html): Matching, English Games. Match each word with its meaning.
+- [Words in sentences: English Games · Game vocabulary: the words you need to argue…](https://lessonfollowup.com/practice/e/l-english-games-gap-105.html): Gap fill, English Games. Type the missing word.
+- [Words: Giving Feedback · The phrase bank: ten phrases in four](https://lessonfollowup.com/practice/e/l-giving-feedback-flip-110.html): Flip cards, Giving Feedback. Flip the cards: English → Czech.
+- [Meanings: Giving Feedback · The phrase bank: ten phrases in four](https://lessonfollowup.com/practice/e/l-giving-feedback-match-111.html): Matching, Giving Feedback. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-112.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-113.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (2)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-114.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (2)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-115.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (3)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-116.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (3)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-117.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (4)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-118.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (4)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-119.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (5)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-120.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (5)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-121.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (6)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-122.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (6)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-123.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (7)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-124.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (7)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-125.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (8)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-126.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (8)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-127.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (9)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-128.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (9)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-129.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: Describe the Job · The 12 jobs: the harder ones](https://lessonfollowup.com/practice/e/l-jobs-a2-flip-130.html): Flip cards, Describe the Job. Flip the cards: English → Czech.
+- [Meanings: Describe the Job · The 12 jobs: the harder ones](https://lessonfollowup.com/practice/e/l-jobs-a2-match-131.html): Matching, Describe the Job. Match each word with its meaning.
+- [Words in sentences: Describe the Job · The 12 jobs: the harder ones](https://lessonfollowup.com/practice/e/l-jobs-a2-gap-132.html): Gap fill, Describe the Job. Type the missing word.
+- [Words: Vacation Series · The words (12 things)](https://lessonfollowup.com/practice/e/l-vacation-series-flip-169.html): Flip cards, Vacation Series. Flip the cards: English → Czech.
+- [Meanings: Vacation Series · The words (12 things)](https://lessonfollowup.com/practice/e/l-vacation-series-match-170.html): Matching, Vacation Series. Match each word with its meaning.
+- [Words: Vacation Series · .2 · The words](https://lessonfollowup.com/practice/e/l-vacation-series-flip-171.html): Flip cards, Vacation Series. Flip the cards: English → Czech.
+- [Meanings: Vacation Series · .2 · The words](https://lessonfollowup.com/practice/e/l-vacation-series-match-172.html): Matching, Vacation Series. Match each word with its meaning.
+- [Words: Vacation Series · .1 · The words](https://lessonfollowup.com/practice/e/l-vacation-series-flip-173.html): Flip cards, Vacation Series. Flip the cards: English → Czech.
+- [Meanings: Vacation Series · .1 · The words](https://lessonfollowup.com/practice/e/l-vacation-series-match-174.html): Matching, Vacation Series. Match each word with its meaning.
+- [Words: Vacation Series · .2 · The words (2)](https://lessonfollowup.com/practice/e/l-vacation-series-flip-175.html): Flip cards, Vacation Series. Flip the cards: English → Czech.
+- [Meanings: Vacation Series · .2 · The words (2)](https://lessonfollowup.com/practice/e/l-vacation-series-match-176.html): Matching, Vacation Series. Match each word with its meaning.
 - [Common mistake 3: for or since: I have lived here for 5 years · choose](https://lessonfollowup.com/practice/e/mistake-03-choose.html): Choose the right form, Common mistakes: for or since: I have lived here for 5 years. Choose the right form. A mistake many Czech speakers make.
 - [Common mistake 3: for or since: I have lived here for 5 years · fix it](https://lessonfollowup.com/practice/e/mistake-03-fix.html): Write the sentence, Common mistakes: for or since: I have lived here for 5 years. Each sentence has the typical mistake. Write it correctly.
 - [Common mistake 4: much, many, a lot of · choose](https://lessonfollowup.com/practice/e/mistake-04-choose.html): Choose the right form, Common mistakes: much, many, a lot of. Choose the right form. A mistake many Czech speakers make.
@@ -1062,135 +858,55 @@ Good to know:
 - [Business situations: what do you say?](https://lessonfollowup.com/practice/e/business-smalltalk-speak.html): Speaking, Business English: everyday situations. Typical moments at work. Say it, then check a possible answer.
 - [Present simple: harder questions](https://lessonfollowup.com/practice/e/ps-b1-quiz.html): Multiple choice, Present simple: do, does, -s. Subject questions, frequency words and more.
 - [Present simple: all forms](https://lessonfollowup.com/practice/e/ps-b1-gap.html): Gap fill, Present simple: do, does, -s. Write the verb in the right form, positive, negative or question.
-- [Words: Apple vs the EU · words](https://lessonfollowup.com/practice/e/l-apple-vs-eu-flip-15.html): Flip cards, Apple vs the EU. Flip the cards: English → Czech.
-- [Words: Apple vs the EU · words (2)](https://lessonfollowup.com/practice/e/l-apple-vs-eu-flip-16.html): Flip cards, Apple vs the EU. Flip the cards: English → Czech.
-- [Meanings: Apple vs the EU · words](https://lessonfollowup.com/practice/e/l-apple-vs-eu-match-17.html): Matching, Apple vs the EU. Match each word with its meaning.
-- [Words in sentences: Apple vs the EU · words](https://lessonfollowup.com/practice/e/l-apple-vs-eu-gap-18.html): Gap fill, Apple vs the EU. Type the missing word.
-- [Spot the reporting verb · Apple vs the EU](https://lessonfollowup.com/practice/e/l-apple-vs-eu-quiz-19.html): Multiple choice, Apple vs the EU. Which word is the reporting verb?
-- [Convert to reported speech · Apple vs the EU](https://lessonfollowup.com/practice/e/l-apple-vs-eu-write-20.html): Write the sentence, Apple vs the EU. Write the sentence in reported speech. Check the tense of the reporting verb first.
-- [Choose the correct tense · Apple vs the EU](https://lessonfollowup.com/practice/e/l-apple-vs-eu-quiz-21.html): Multiple choice, Apple vs the EU. Both gaps must be right.
-- [Words · The Empty Frames](https://lessonfollowup.com/practice/e/l-art-crime-2-quiz-22.html): Multiple choice, The Empty Frames. Choose the correct meaning.
-- [Which verb? · The Empty Frames](https://lessonfollowup.com/practice/e/l-art-crime-2-gap-23.html): Gap fill, The Empty Frames. Fill the gaps with words from the box.
-- [Rewrite the sentence with must have / might… · The Empty Frames](https://lessonfollowup.com/practice/e/l-art-crime-2-write-24.html): Write the sentence, The Empty Frames. Rewrite the sentence with must have / might have / could have / can't have + past participle.
-- [Words · The Vermeer in the Salt Mine](https://lessonfollowup.com/practice/e/l-art-crime-quiz-25.html): Multiple choice, The Vermeer in the Salt Mine. Choose the correct meaning.
-- [Which verb? · The Vermeer in the Salt Mine](https://lessonfollowup.com/practice/e/l-art-crime-gap-26.html): Gap fill, The Vermeer in the Salt Mine. Fill the gaps with words from the box.
-- [Rewrite the sentence with must have / might… · The Vermeer in the Salt Mine](https://lessonfollowup.com/practice/e/l-art-crime-write-27.html): Write the sentence, The Vermeer in the Salt Mine. Rewrite the sentence with must have / might have / could have / can't have + past participle.
-- [Words: Keep it going · Words for this](https://lessonfollowup.com/practice/e/l-b1-birthday-flip-28.html): Flip cards, Keep it going: Birthday party. Flip the cards: English → Czech.
-- [Meanings: Keep it going · Words for this](https://lessonfollowup.com/practice/e/l-b1-birthday-match-29.html): Matching, Keep it going: Birthday party. Match each word with its meaning.
-- [Words in sentences: Keep it going · Words for this](https://lessonfollowup.com/practice/e/l-b1-birthday-gap-30.html): Gap fill, Keep it going: Birthday party. Type the missing word.
-- [For or against? · Keep it going](https://lessonfollowup.com/practice/e/l-b1-birthday-match-31.html): Matching, Keep it going: Birthday party. Match each idea with a good reason against it. Use it in Task B: That's true, but …
-- [Words: Keep it going · Words for this part](https://lessonfollowup.com/practice/e/l-b1-birthday-flip-32.html): Flip cards, Keep it going: Birthday party. Flip the cards: English → Czech.
-- [Meanings: Keep it going · Words for this part](https://lessonfollowup.com/practice/e/l-b1-birthday-match-33.html): Matching, Keep it going: Birthday party. Match each word with its meaning.
-- [Words in sentences: Keep it going · Words for this part](https://lessonfollowup.com/practice/e/l-b1-birthday-gap-34.html): Gap fill, Keep it going: Birthday party. Type the missing word.
-- [Try it · Keep it going](https://lessonfollowup.com/practice/e/l-b1-birthday-gap-35.html): Gap fill, Keep it going: Birthday party. Fill the gaps with words from the box.
-- [Words: Keep it going · Words for this (2)](https://lessonfollowup.com/practice/e/l-b1-eco-flip-36.html): Flip cards, Keep it going: School eco project. Flip the cards: English → Czech.
-- [Meanings: Keep it going · Words for this (2)](https://lessonfollowup.com/practice/e/l-b1-eco-match-37.html): Matching, Keep it going: School eco project. Match each word with its meaning.
-- [Words in sentences: Keep it going · Words for this (2)](https://lessonfollowup.com/practice/e/l-b1-eco-gap-38.html): Gap fill, Keep it going: School eco project. Type the missing word.
-- [For or against? · Keep it going (2)](https://lessonfollowup.com/practice/e/l-b1-eco-match-39.html): Matching, Keep it going: School eco project. Match each idea with a good reason against it. Use it in Task B: That's true, but …
-- [Words: Keep it going · Words for this part (2)](https://lessonfollowup.com/practice/e/l-b1-eco-flip-40.html): Flip cards, Keep it going: School eco project. Flip the cards: English → Czech.
-- [Meanings: Keep it going · Words for this part (2)](https://lessonfollowup.com/practice/e/l-b1-eco-match-41.html): Matching, Keep it going: School eco project. Match each word with its meaning.
-- [Words in sentences: Keep it going · Words for this part (2)](https://lessonfollowup.com/practice/e/l-b1-eco-gap-42.html): Gap fill, Keep it going: School eco project. Type the missing word.
-- [Try it · Keep it going (2)](https://lessonfollowup.com/practice/e/l-b1-eco-gap-43.html): Gap fill, Keep it going: School eco project. Fill the gaps with words from the box.
-- [Words: Beyond Christmas · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-60.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-61.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
-- [Words in sentences: Beyond Christmas · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-gap-62.html): Gap fill, Beyond Christmas: Four Mystery Holidays. Type the missing word.
-- [Odd one out · Beyond Christmas](https://lessonfollowup.com/practice/e/l-beyond-christmas-quiz-63.html): Multiple choice, Beyond Christmas: Four Mystery Holidays. In each row, one word does not belong. Find it, then say why.
-- [Fill in the gaps · Beyond Christmas](https://lessonfollowup.com/practice/e/l-beyond-christmas-gap-64.html): Gap fill, Beyond Christmas: Four Mystery Holidays. Fill the gaps with words from the box.
-- [Words: Beyond Christmas · Before you listen · Support words](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-65.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas · Before you listen · Support words](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-66.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
-- [Which holiday is which? · Beyond Christmas](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-67.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each description to a holiday. Write one clue that helped you for each.
-- [Questions about holiday A · Beyond Christmas](https://lessonfollowup.com/practice/e/l-beyond-christmas-write-68.html): Write the sentence, Beyond Christmas: Four Mystery Holidays. Answer in a short sentence. Then check with the model answer.
-- [Questions about holiday B · Beyond Christmas](https://lessonfollowup.com/practice/e/l-beyond-christmas-write-69.html): Write the sentence, Beyond Christmas: Four Mystery Holidays. Answer in a short sentence. Then check with the model answer.
-- [Questions about holiday C · Beyond Christmas](https://lessonfollowup.com/practice/e/l-beyond-christmas-write-70.html): Write the sentence, Beyond Christmas: Four Mystery Holidays. Answer in a short sentence. Then check with the model answer.
-- [Questions about holiday D · Beyond Christmas](https://lessonfollowup.com/practice/e/l-beyond-christmas-write-71.html): Write the sentence, Beyond Christmas: Four Mystery Holidays. Answer in a short sentence. Then check with the model answer.
-- [Words: Beyond Christmas · Words for text A](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-72.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas · Words for text A](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-73.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
-- [Words: Beyond Christmas · Words for text B](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-74.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas · Words for text B](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-75.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
-- [Words: Beyond Christmas · Words for text C](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-76.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas · Words for text C](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-77.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
-- [Words: Beyond Christmas · Words for text D](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-78.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas · Words for text D](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-79.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
-- [Words: Beyond Christmas · Words for the discussion](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-80.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
-- [Meanings: Beyond Christmas · Words for the discussion](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-81.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
-- [Words in sentences: Beyond Christmas · Words for the discussion](https://lessonfollowup.com/practice/e/l-beyond-christmas-gap-82.html): Gap fill, Beyond Christmas: Four Mystery Holidays. Type the missing word.
-- [Choose the correct word · The Fear Ladder](https://lessonfollowup.com/practice/e/l-fear-ladder-quiz-249.html): Multiple choice, The Fear Ladder. Choose the correct word.
-- [Say it again · The Fear Ladder](https://lessonfollowup.com/practice/e/l-fear-ladder-write-250.html): Write the sentence, The Fear Ladder. Write the sentence again with the key word. Keep the meaning. Do not change the key word.
-- [Choose the best meaning · The Fear Ladder](https://lessonfollowup.com/practice/e/l-fear-ladder-quiz-251.html): Multiple choice, The Fear Ladder. Choose the best meaning.
-- [Say it again · The Fear Ladder (2)](https://lessonfollowup.com/practice/e/l-fear-ladder-write-252.html): Write the sentence, The Fear Ladder. Write the sentence again with the key word. Keep the meaning. Do not change the key word.
-- [Choose the best meaning · The Fear Ladder (2)](https://lessonfollowup.com/practice/e/l-fear-ladder-quiz-253.html): Multiple choice, The Fear Ladder. Choose the best meaning.
-- [Say it again · The Fear Ladder (3)](https://lessonfollowup.com/practice/e/l-fear-ladder-write-254.html): Write the sentence, The Fear Ladder. Write the sentence again with the key word. Keep the meaning. Do not change the key word.
-- [Choose the best meaning · The Fear Ladder (3)](https://lessonfollowup.com/practice/e/l-fear-ladder-quiz-255.html): Multiple choice, The Fear Ladder. Choose the best meaning.
-- [Say it again · The Fear Ladder (4)](https://lessonfollowup.com/practice/e/l-fear-ladder-write-256.html): Write the sentence, The Fear Ladder. Write the sentence again with the key word. Keep the meaning. Do not change the key word.
-- [Words: The Fear Ladder · Words for Part 4](https://lessonfollowup.com/practice/e/l-fear-ladder-flip-257.html): Flip cards, The Fear Ladder. Flip the cards: English → Czech.
-- [Meanings: The Fear Ladder · Words for Part 4](https://lessonfollowup.com/practice/e/l-fear-ladder-match-258.html): Matching, The Fear Ladder. Match each word with its meaning.
-- [Choose the best meaning · The Fear Ladder (4)](https://lessonfollowup.com/practice/e/l-fear-ladder-quiz-259.html): Multiple choice, The Fear Ladder. Choose the best meaning.
-- [Say it again · The Fear Ladder (5)](https://lessonfollowup.com/practice/e/l-fear-ladder-write-260.html): Write the sentence, The Fear Ladder. Write the sentence again with the key word. Keep the meaning. Do not change the key word.
-- [Words: The Fear Ladder · Words for Part 5](https://lessonfollowup.com/practice/e/l-fear-ladder-flip-261.html): Flip cards, The Fear Ladder. Flip the cards: English → Czech.
-- [Meanings: The Fear Ladder · Words for Part 5](https://lessonfollowup.com/practice/e/l-fear-ladder-match-262.html): Matching, The Fear Ladder. Match each word with its meaning.
-- [Choose the best meaning · The Fear Ladder (5)](https://lessonfollowup.com/practice/e/l-fear-ladder-quiz-263.html): Multiple choice, The Fear Ladder. Choose the best meaning.
-- [Say it again · The Fear Ladder (6)](https://lessonfollowup.com/practice/e/l-fear-ladder-write-264.html): Write the sentence, The Fear Ladder. Write the sentence again with the key word. Keep the meaning. Do not change the key word.
-- [Closing the ladder · The Fear Ladder](https://lessonfollowup.com/practice/e/l-fear-ladder-sort-265.html): Sorting, The Fear Ladder. Sort the words: how I feel, what causes it, or an extra rung. Then put each column in order, from a little scared to very scared, and tell your teacher why: "I think … is stronger than … because …". There is no perfect answer.
-- [Comprehension · Are the Apps to Blame?](https://lessonfollowup.com/practice/e/l-lawsuit-write-309.html): Write the sentence, Are the Apps to Blame?. Answer these.
-- [Words: Are the Apps to Blame? · Vocabulary · Law & lawsuits](https://lessonfollowup.com/practice/e/l-lawsuit-flip-310.html): Flip cards, Are the Apps to Blame?. Flip the cards: English → Czech.
-- [Meanings: Are the Apps to Blame? · Vocabulary · Law & lawsuits](https://lessonfollowup.com/practice/e/l-lawsuit-match-311.html): Matching, Are the Apps to Blame?. Match each word with its meaning.
-- [Words in sentences: Are the Apps to Blame? · Vocabulary · Law & lawsuits](https://lessonfollowup.com/practice/e/l-lawsuit-gap-312.html): Gap fill, Are the Apps to Blame?. Type the missing word.
-- [Vocabulary check · Are the Apps to Blame?](https://lessonfollowup.com/practice/e/l-lawsuit-gap-313.html): Gap fill, Are the Apps to Blame?. Fill the gaps with words from the box.
-- [Word transformation · Are the Apps to Blame?](https://lessonfollowup.com/practice/e/l-lawsuit-write-314.html): Write the sentence, Are the Apps to Blame?. Change the word in CAPITALS so it fits the sentence.
-- [Fix the mistake · Are the Apps to Blame?](https://lessonfollowup.com/practice/e/l-lawsuit-write-315.html): Write the sentence, Are the Apps to Blame?. Correct each sentence.
-- [Optional: words from Parts 1 and 2 · Linking Words](https://lessonfollowup.com/practice/e/l-linking-addition-gap-316.html): Gap fill, Linking Words: Addition. Fill the gaps with words from the box.
-- [Words: Linking Words · Robot word bank](https://lessonfollowup.com/practice/e/l-linking-addition-flip-317.html): Flip cards, Linking Words: Addition. Flip the cards: English → Czech.
-- [Meanings: Linking Words · Robot word bank](https://lessonfollowup.com/practice/e/l-linking-addition-match-318.html): Matching, Linking Words: Addition. Match each word with its meaning.
-- [Words in sentences: Linking Words · Robot word bank](https://lessonfollowup.com/practice/e/l-linking-addition-gap-319.html): Gap fill, Linking Words: Addition. Type the missing word.
-- [Choose the word · Linking Words](https://lessonfollowup.com/practice/e/l-linking-addition-quiz-320.html): Multiple choice, Linking Words: Addition. Choose the word that fits.
-- [Fix the sentence · Linking Words](https://lessonfollowup.com/practice/e/l-linking-addition-write-321.html): Write the sentence, Linking Words: Addition. Each sentence has a mistake in the position of the linking word. Say it correctly, then write it.
-- [Add the word · Linking Words](https://lessonfollowup.com/practice/e/l-linking-addition-write-322.html): Write the sentence, Linking Words: Addition. Add the word in brackets to the second sentence, in the right place. Write only the second sentence.
-- [Spot · Linking Words](https://lessonfollowup.com/practice/e/l-linking-addition-quiz-323.html): Multiple choice, Linking Words: Addition. Which sentence is correct?
-- [Fill · Linking Words](https://lessonfollowup.com/practice/e/l-linking-addition-gap-324.html): Gap fill, Linking Words: Addition. Fill the gaps with words from the box.
-- [Cut and change · Linking Words](https://lessonfollowup.com/practice/e/l-linking-addition-write-325.html): Write the sentence, Linking Words: Addition. Join the two sentences with the word in brackets. Start your sentence with that word. Use the 3-step trick.
-- [Rewrite · Linking Words](https://lessonfollowup.com/practice/e/l-linking-addition-write-326.html): Write the sentence, Linking Words: Addition. Rewrite the two sentences as one, with the word in brackets. No first words this time. Check who the -ing is about.
-- [Sort · Linking Words](https://lessonfollowup.com/practice/e/l-linking-addition-sort-327.html): Sorting, Linking Words: Addition. Formal (an email to a boss) or spoken (a chat with a friend)? Drag each sentence into a column, or tap it and then tap a column.
-- [Join · Linking Words](https://lessonfollowup.com/practice/e/l-linking-addition-write-328.html): Write the sentence, Linking Words: Addition. Write the two sentences as two sentences, with the word in brackets at the start of the second one. Mind the punctuation.
-- [Spot · Linking Words (2)](https://lessonfollowup.com/practice/e/l-linking-addition-quiz-329.html): Multiple choice, Linking Words: Addition. Which sentence is correct?
-- [Join · Linking Words (2)](https://lessonfollowup.com/practice/e/l-linking-addition-write-330.html): Write the sentence, Linking Words: Addition. Join the two sentences with not only … but also.
-- [Rewrite · Linking Words (2)](https://lessonfollowup.com/practice/e/l-linking-addition-write-331.html): Write the sentence, Linking Words: Addition. Rewrite the sentence with not only … but also. Keep the meaning.
-- [Words: Linking Words · AI word bank](https://lessonfollowup.com/practice/e/l-linking-contrast-flip-332.html): Flip cards, Linking Words: Contrast. Flip the cards: English → Czech.
-- [Meanings: Linking Words · AI word bank](https://lessonfollowup.com/practice/e/l-linking-contrast-match-333.html): Matching, Linking Words: Contrast. Match each word with its meaning.
-- [Words in sentences: Linking Words · AI word bank](https://lessonfollowup.com/practice/e/l-linking-contrast-gap-334.html): Gap fill, Linking Words: Contrast. Type the missing word.
-- [Choose the word · Linking Words (2)](https://lessonfollowup.com/practice/e/l-linking-contrast-quiz-335.html): Multiple choice, Linking Words: Contrast. Choose the word that fits.
-- [Fix the sentence · Linking Words (2)](https://lessonfollowup.com/practice/e/l-linking-contrast-write-336.html): Write the sentence, Linking Words: Contrast. Each sentence has a mistake in the linking word or the punctuation. Say it correctly, then write it.
-- [Spot · Linking Words (3)](https://lessonfollowup.com/practice/e/l-linking-contrast-quiz-337.html): Multiple choice, Linking Words: Contrast. Which sentence is correct?
-- [Join · Linking Words (3)](https://lessonfollowup.com/practice/e/l-linking-contrast-write-338.html): Write the sentence, Linking Words: Contrast. Join the two sentences with even though. Put it at the start or in the middle.
-- [Spot · Linking Words (4)](https://lessonfollowup.com/practice/e/l-linking-contrast-quiz-339.html): Multiple choice, Linking Words: Contrast. Which sentence is correct?
-- [Cut and change · Linking Words (2)](https://lessonfollowup.com/practice/e/l-linking-contrast-write-340.html): Write the sentence, Linking Words: Contrast. Rewrite with despite or in spite of. The first words are given.
-- [Rewrite · Linking Words (3)](https://lessonfollowup.com/practice/e/l-linking-contrast-write-341.html): Write the sentence, Linking Words: Contrast. Rewrite with the word in brackets. No first words this time. Check who the -ing is about.
-- [Sort · Linking Words (2)](https://lessonfollowup.com/practice/e/l-linking-contrast-sort-342.html): Sorting, Linking Words: Contrast. Two different things, or one thing with two sides? Drag each pair into a column, or tap it and then tap a column.
-- [Join · Linking Words (4)](https://lessonfollowup.com/practice/e/l-linking-contrast-write-343.html): Write the sentence, Linking Words: Contrast. Join the two sentences with the word in brackets. Mind the punctuation.
-- [Optional: words from Part 1 · Linking Words](https://lessonfollowup.com/practice/e/l-linking-reason-gap-344.html): Gap fill, Linking Words: Reason and Result. Fill the gaps with words from the box.
-- [Words: Linking Words · AI word bank (2)](https://lessonfollowup.com/practice/e/l-linking-reason-flip-345.html): Flip cards, Linking Words: Reason and Result. Flip the cards: English → Czech.
-- [Meanings: Linking Words · AI word bank (2)](https://lessonfollowup.com/practice/e/l-linking-reason-match-346.html): Matching, Linking Words: Reason and Result. Match each word with its meaning.
-- [Words in sentences: Linking Words · AI word bank (2)](https://lessonfollowup.com/practice/e/l-linking-reason-gap-347.html): Gap fill, Linking Words: Reason and Result. Type the missing word.
-- [Choose the word · Linking Words (3)](https://lessonfollowup.com/practice/e/l-linking-reason-quiz-348.html): Multiple choice, Linking Words: Reason and Result. Choose the word that fits.
-- [Fix the sentence · Linking Words (3)](https://lessonfollowup.com/practice/e/l-linking-reason-write-349.html): Write the sentence, Linking Words: Reason and Result. Each sentence has a mistake in the linking word or the punctuation. Say it correctly, then write it.
-- [Sort · Linking Words (3)](https://lessonfollowup.com/practice/e/l-linking-reason-sort-350.html): Sorting, Linking Words: Reason and Result. Does since or as give a reason or a time? Drag each sentence into a column, or tap it and then tap a column.
-- [Join · Linking Words (5)](https://lessonfollowup.com/practice/e/l-linking-reason-write-351.html): Write the sentence, Linking Words: Reason and Result. Join the two sentences with since or as. Put the reason first.
-- [Spot · Linking Words (5)](https://lessonfollowup.com/practice/e/l-linking-reason-quiz-352.html): Multiple choice, Linking Words: Reason and Result. Which sentence is correct?
-- [Cut and change · Linking Words (3)](https://lessonfollowup.com/practice/e/l-linking-reason-write-353.html): Write the sentence, Linking Words: Reason and Result. Rewrite the sentence with the word given. Use the 3-step trick.
-- [Rewrite · Linking Words (4)](https://lessonfollowup.com/practice/e/l-linking-reason-write-354.html): Write the sentence, Linking Words: Reason and Result. Rewrite with the word in brackets. No first words this time. Check who the -ing is about.
-- [Spot · Linking Words (6)](https://lessonfollowup.com/practice/e/l-linking-reason-quiz-355.html): Multiple choice, Linking Words: Reason and Result. Which sentence is correct?
-- [Fill · Linking Words (2)](https://lessonfollowup.com/practice/e/l-linking-reason-gap-356.html): Gap fill, Linking Words: Reason and Result. Fill the gaps with words from the box.
-- [Join · Linking Words (6)](https://lessonfollowup.com/practice/e/l-linking-reason-write-357.html): Write the sentence, Linking Words: Reason and Result. Join the two sentences with the word in brackets. Mind the punctuation.
-- [Spot · Linking Words (7)](https://lessonfollowup.com/practice/e/l-linking-reason-quiz-358.html): Multiple choice, Linking Words: Reason and Result. Which sentence is correct?
-- [Join · Linking Words (7)](https://lessonfollowup.com/practice/e/l-linking-reason-write-359.html): Write the sentence, Linking Words: Reason and Result. Join the sentences with so … that or such … that.
-- [) Doplň správné spojení (1 možnost) · Modal verbs + have](https://lessonfollowup.com/practice/e/l-modals-have-write-391.html): Write the sentence, Modal verbs + have. Vyber: should have / shouldn't have / must have / can't have / could have / might have + sloveso v 3. tvaru.
-- [) Přepiš věty na "modal + have + V3" · Modal verbs + have](https://lessonfollowup.com/practice/e/l-modals-have-write-392.html): Write the sentence, Modal verbs + have. Přepiš větu podle nápovědy ve větě.
-- [Words: Planet Earth, You Are a Crew · Mission vocabulary](https://lessonfollowup.com/practice/e/l-planet-earth-flip-404.html): Flip cards, Planet Earth, You Are a Crew. Flip the cards: English → Czech.
-- [Meanings: Planet Earth, You Are a Crew · Mission vocabulary](https://lessonfollowup.com/practice/e/l-planet-earth-match-405.html): Matching, Planet Earth, You Are a Crew. Match each word with its meaning.
-- [Words in sentences: Planet Earth, You Are a Crew · Mission vocabulary](https://lessonfollowup.com/practice/e/l-planet-earth-gap-406.html): Gap fill, Planet Earth, You Are a Crew. Type the missing word.
-- [Does it need had? · Planet Earth, You Are a Crew](https://lessonfollowup.com/practice/e/l-planet-earth-quiz-407.html): Multiple choice, Planet Earth, You Are a Crew. Some of these need past perfect. In the others the had is doing nothing. Choose.
-- [Choose the correct form · Present Perfect](https://lessonfollowup.com/practice/e/l-present-perfect-quiz-408.html): Multiple choice, Present Perfect: the no-time tense. Present perfect or past simple? Choose.
-- [Is it OK? · Present Perfect](https://lessonfollowup.com/practice/e/l-present-perfect-quiz-409.html): Multiple choice, Present Perfect: the no-time tense. Is the sentence correct, or does it need to change? Some are already correct!
-- [Put the verb in the correct form · Present Perfect](https://lessonfollowup.com/practice/e/l-present-perfect-write-410.html): Write the sentence, Present Perfect: the no-time tense. Write present perfect or past simple. Write the full short answer.
+- [Words: Apple vs the EU · words](https://lessonfollowup.com/practice/e/l-apple-vs-eu-flip-10.html): Flip cards, Apple vs the EU. Flip the cards: English → Czech.
+- [Words: Apple vs the EU · words (2)](https://lessonfollowup.com/practice/e/l-apple-vs-eu-flip-11.html): Flip cards, Apple vs the EU. Flip the cards: English → Czech.
+- [Meanings: Apple vs the EU · words](https://lessonfollowup.com/practice/e/l-apple-vs-eu-match-12.html): Matching, Apple vs the EU. Match each word with its meaning.
+- [Words in sentences: Apple vs the EU · words](https://lessonfollowup.com/practice/e/l-apple-vs-eu-gap-13.html): Gap fill, Apple vs the EU. Type the missing word.
+- [Words: Keep it going · Words for this](https://lessonfollowup.com/practice/e/l-b1-birthday-flip-14.html): Flip cards, Keep it going: Birthday party. Flip the cards: English → Czech.
+- [Meanings: Keep it going · Words for this](https://lessonfollowup.com/practice/e/l-b1-birthday-match-15.html): Matching, Keep it going: Birthday party. Match each word with its meaning.
+- [Words in sentences: Keep it going · Words for this](https://lessonfollowup.com/practice/e/l-b1-birthday-gap-16.html): Gap fill, Keep it going: Birthday party. Type the missing word.
+- [Words: Keep it going · Words for this part](https://lessonfollowup.com/practice/e/l-b1-birthday-flip-17.html): Flip cards, Keep it going: Birthday party. Flip the cards: English → Czech.
+- [Meanings: Keep it going · Words for this part](https://lessonfollowup.com/practice/e/l-b1-birthday-match-18.html): Matching, Keep it going: Birthday party. Match each word with its meaning.
+- [Words: Keep it going · Words for this (2)](https://lessonfollowup.com/practice/e/l-b1-eco-flip-19.html): Flip cards, Keep it going: School eco project. Flip the cards: English → Czech.
+- [Meanings: Keep it going · Words for this (2)](https://lessonfollowup.com/practice/e/l-b1-eco-match-20.html): Matching, Keep it going: School eco project. Match each word with its meaning.
+- [Words in sentences: Keep it going · Words for this (2)](https://lessonfollowup.com/practice/e/l-b1-eco-gap-21.html): Gap fill, Keep it going: School eco project. Type the missing word.
+- [Words: Keep it going · Words for this part (2)](https://lessonfollowup.com/practice/e/l-b1-eco-flip-22.html): Flip cards, Keep it going: School eco project. Flip the cards: English → Czech.
+- [Meanings: Keep it going · Words for this part (2)](https://lessonfollowup.com/practice/e/l-b1-eco-match-23.html): Matching, Keep it going: School eco project. Match each word with its meaning.
+- [Words: Beyond Christmas · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-35.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-36.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
+- [Words in sentences: Beyond Christmas · The words](https://lessonfollowup.com/practice/e/l-beyond-christmas-gap-37.html): Gap fill, Beyond Christmas: Four Mystery Holidays. Type the missing word.
+- [Words: Beyond Christmas · Before you listen · Support words](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-38.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas · Before you listen · Support words](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-39.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
+- [Words: Beyond Christmas · Words for text A](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-40.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas · Words for text A](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-41.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
+- [Words: Beyond Christmas · Words for text B](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-42.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas · Words for text B](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-43.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
+- [Words: Beyond Christmas · Words for text C](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-44.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas · Words for text C](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-45.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
+- [Words: Beyond Christmas · Words for text D](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-46.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas · Words for text D](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-47.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
+- [Words: Beyond Christmas · Words for the discussion](https://lessonfollowup.com/practice/e/l-beyond-christmas-flip-48.html): Flip cards, Beyond Christmas: Four Mystery Holidays. Flip the cards: English → Czech.
+- [Meanings: Beyond Christmas · Words for the discussion](https://lessonfollowup.com/practice/e/l-beyond-christmas-match-49.html): Matching, Beyond Christmas: Four Mystery Holidays. Match each word with its meaning.
+- [Words in sentences: Beyond Christmas · Words for the discussion](https://lessonfollowup.com/practice/e/l-beyond-christmas-gap-50.html): Gap fill, Beyond Christmas: Four Mystery Holidays. Type the missing word.
+- [Words: The Fear Ladder · Words for Part 4](https://lessonfollowup.com/practice/e/l-fear-ladder-flip-106.html): Flip cards, The Fear Ladder. Flip the cards: English → Czech.
+- [Meanings: The Fear Ladder · Words for Part 4](https://lessonfollowup.com/practice/e/l-fear-ladder-match-107.html): Matching, The Fear Ladder. Match each word with its meaning.
+- [Words: The Fear Ladder · Words for Part 5](https://lessonfollowup.com/practice/e/l-fear-ladder-flip-108.html): Flip cards, The Fear Ladder. Flip the cards: English → Czech.
+- [Meanings: The Fear Ladder · Words for Part 5](https://lessonfollowup.com/practice/e/l-fear-ladder-match-109.html): Matching, The Fear Ladder. Match each word with its meaning.
+- [Words: Are the Apps to Blame? · Vocabulary · Law & lawsuits](https://lessonfollowup.com/practice/e/l-lawsuit-flip-133.html): Flip cards, Are the Apps to Blame?. Flip the cards: English → Czech.
+- [Meanings: Are the Apps to Blame? · Vocabulary · Law & lawsuits](https://lessonfollowup.com/practice/e/l-lawsuit-match-134.html): Matching, Are the Apps to Blame?. Match each word with its meaning.
+- [Words in sentences: Are the Apps to Blame? · Vocabulary · Law & lawsuits](https://lessonfollowup.com/practice/e/l-lawsuit-gap-135.html): Gap fill, Are the Apps to Blame?. Type the missing word.
+- [Words: Linking Words · Robot word bank](https://lessonfollowup.com/practice/e/l-linking-addition-flip-136.html): Flip cards, Linking Words: Addition. Flip the cards: English → Czech.
+- [Meanings: Linking Words · Robot word bank](https://lessonfollowup.com/practice/e/l-linking-addition-match-137.html): Matching, Linking Words: Addition. Match each word with its meaning.
+- [Words in sentences: Linking Words · Robot word bank](https://lessonfollowup.com/practice/e/l-linking-addition-gap-138.html): Gap fill, Linking Words: Addition. Type the missing word.
+- [Words: Linking Words · AI word bank](https://lessonfollowup.com/practice/e/l-linking-contrast-flip-139.html): Flip cards, Linking Words: Contrast. Flip the cards: English → Czech.
+- [Meanings: Linking Words · AI word bank](https://lessonfollowup.com/practice/e/l-linking-contrast-match-140.html): Matching, Linking Words: Contrast. Match each word with its meaning.
+- [Words in sentences: Linking Words · AI word bank](https://lessonfollowup.com/practice/e/l-linking-contrast-gap-141.html): Gap fill, Linking Words: Contrast. Type the missing word.
+- [Words: Linking Words · AI word bank (2)](https://lessonfollowup.com/practice/e/l-linking-reason-flip-142.html): Flip cards, Linking Words: Reason and Result. Flip the cards: English → Czech.
+- [Meanings: Linking Words · AI word bank (2)](https://lessonfollowup.com/practice/e/l-linking-reason-match-143.html): Matching, Linking Words: Reason and Result. Match each word with its meaning.
+- [Words in sentences: Linking Words · AI word bank (2)](https://lessonfollowup.com/practice/e/l-linking-reason-gap-144.html): Gap fill, Linking Words: Reason and Result. Type the missing word.
+- [Words: Planet Earth, You Are a Crew · Mission vocabulary](https://lessonfollowup.com/practice/e/l-planet-earth-flip-158.html): Flip cards, Planet Earth, You Are a Crew. Flip the cards: English → Czech.
+- [Meanings: Planet Earth, You Are a Crew · Mission vocabulary](https://lessonfollowup.com/practice/e/l-planet-earth-match-159.html): Matching, Planet Earth, You Are a Crew. Match each word with its meaning.
+- [Words in sentences: Planet Earth, You Are a Crew · Mission vocabulary](https://lessonfollowup.com/practice/e/l-planet-earth-gap-160.html): Gap fill, Planet Earth, You Are a Crew. Type the missing word.
 - [Common mistake 12: Indirect questions: Do you know where it is? · choose](https://lessonfollowup.com/practice/e/mistake-12-choose.html): Choose the right form, Common mistakes: Indirect questions: Do you know where it is?. Choose the right form. A mistake many Czech speakers make.
 - [Common mistake 12: Indirect questions: Do you know where it is? · fix it](https://lessonfollowup.com/practice/e/mistake-12-fix.html): Write the sentence, Common mistakes: Indirect questions: Do you know where it is?. Each sentence has the typical mistake. Write it correctly.
 - [Common mistake 13: bored or boring? interested or interesting? · choose](https://lessonfollowup.com/practice/e/mistake-13-choose.html): Choose the right form, Common mistakes: bored or boring? interested or interesting?. Choose the right form. A mistake many Czech speakers make.
@@ -1330,18 +1046,14 @@ Good to know:
 - [The best man’s speech](https://lessonfollowup.com/practice/e/story-the-speech-b2.html): Reading, Short stories. Daniel has to give a speech at his brother’s wedding. He and his brother have not spoken for six years.
 - [What my sister taught me](https://lessonfollowup.com/practice/e/listen-brothers-b2.html): Listening, Listening: everyday situations. A woman talks about growing up with an older sister, and how their relationship changed.
 - [Negotiating a price](https://lessonfollowup.com/practice/e/business-negotiation-dialogue.html): Conversation, Business English: negotiation. A buyer and a supplier discuss a price for 500 chairs. A is the buyer, B is the supplier.
-- [Words: The Overlooked Story of America · Key people and terms](https://lessonfollowup.com/practice/e/l-usa-history-flip-415.html): Flip cards, The Overlooked Story of America. Flip the cards: English → Czech.
-- [Meanings: The Overlooked Story of America · Key people and terms](https://lessonfollowup.com/practice/e/l-usa-history-match-416.html): Matching, The Overlooked Story of America. Match each word with its meaning.
-- [Grammar hunt · The Overlooked Story of America](https://lessonfollowup.com/practice/e/l-usa-history-sort-417.html): Sorting, The Overlooked Story of America. These sentences are from the stories. Is it used to (a habit or state that changed) or past continuous (what was happening at that moment)? Drag each one into a column, or tap it and then tap a column.
-- [Words: The Overlooked Story of America · Key words from the story](https://lessonfollowup.com/practice/e/l-usa-history-flip-418.html): Flip cards, The Overlooked Story of America. Flip the cards: English → Czech.
-- [Meanings: The Overlooked Story of America · Key words from the story](https://lessonfollowup.com/practice/e/l-usa-history-match-419.html): Matching, The Overlooked Story of America. Match each word with its meaning.
-- [Words in sentences: The Overlooked Story of America · Key words from the story](https://lessonfollowup.com/practice/e/l-usa-history-gap-420.html): Gap fill, The Overlooked Story of America. Type the missing word.
-- [Words: The Overlooked Story of America · Vocabulary for curious minds](https://lessonfollowup.com/practice/e/l-usa-history-flip-421.html): Flip cards, The Overlooked Story of America. Flip the cards: English → Czech.
-- [Meanings: The Overlooked Story of America · Vocabulary for curious minds](https://lessonfollowup.com/practice/e/l-usa-history-match-422.html): Matching, The Overlooked Story of America. Match each word with its meaning.
-- [Words in sentences: The Overlooked Story of America · Vocabulary for curious minds](https://lessonfollowup.com/practice/e/l-usa-history-gap-423.html): Gap fill, The Overlooked Story of America. Type the missing word.
-- [Homework · Multiple choice · The Overlooked Story of America](https://lessonfollowup.com/practice/e/l-usa-history-quiz-424.html): Multiple choice, The Overlooked Story of America. Choose the best word or phrase.
-- [Past continuous only · The Overlooked Story of America](https://lessonfollowup.com/practice/e/l-usa-history-write-425.html): Write the sentence, The Overlooked Story of America. Write the past continuous of the verb in brackets. What was happening at that exact moment?
-- [Used to or past continuous? · The Overlooked Story of America](https://lessonfollowup.com/practice/e/l-usa-history-write-426.html): Write the sentence, The Overlooked Story of America. A habit or state from the past (used to) or an action in progress at one moment (past continuous)? Write the part in [BRACKETS].
+- [Words: The Overlooked Story of America · Key people and terms](https://lessonfollowup.com/practice/e/l-usa-history-flip-161.html): Flip cards, The Overlooked Story of America. Flip the cards: English → Czech.
+- [Meanings: The Overlooked Story of America · Key people and terms](https://lessonfollowup.com/practice/e/l-usa-history-match-162.html): Matching, The Overlooked Story of America. Match each word with its meaning.
+- [Words: The Overlooked Story of America · Key words from the story](https://lessonfollowup.com/practice/e/l-usa-history-flip-163.html): Flip cards, The Overlooked Story of America. Flip the cards: English → Czech.
+- [Meanings: The Overlooked Story of America · Key words from the story](https://lessonfollowup.com/practice/e/l-usa-history-match-164.html): Matching, The Overlooked Story of America. Match each word with its meaning.
+- [Words in sentences: The Overlooked Story of America · Key words from the story](https://lessonfollowup.com/practice/e/l-usa-history-gap-165.html): Gap fill, The Overlooked Story of America. Type the missing word.
+- [Words: The Overlooked Story of America · Vocabulary for curious minds](https://lessonfollowup.com/practice/e/l-usa-history-flip-166.html): Flip cards, The Overlooked Story of America. Flip the cards: English → Czech.
+- [Meanings: The Overlooked Story of America · Vocabulary for curious minds](https://lessonfollowup.com/practice/e/l-usa-history-match-167.html): Matching, The Overlooked Story of America. Match each word with its meaning.
+- [Words in sentences: The Overlooked Story of America · Vocabulary for curious minds](https://lessonfollowup.com/practice/e/l-usa-history-gap-168.html): Gap fill, The Overlooked Story of America. Type the missing word.
 - [Strong, heavy or high?](https://lessonfollowup.com/practice/e/b2-collocations-strong-heavy.html): Multiple choice, Collocations. Which adjective goes with the noun?
 - [make, take, have or give?](https://lessonfollowup.com/practice/e/b2-collocations-make-take.html): Gap fill, Collocations. The verb that goes with the noun.
 - [Phrasal verbs at work](https://lessonfollowup.com/practice/e/b2-phrasal-work.html): Matching, Phrasal verbs. Match the phrasal verb with its meaning.
@@ -1398,7 +1110,6 @@ Good to know:
 - [Business words: stakeholder, bottleneck, streamline](https://lessonfollowup.com/practice/e/biz-vocab-match-c1.html): Matching, Business English: words and collocations. Words from reports, meetings and LinkedIn.
 - [The war Australia lost to birds](https://lessonfollowup.com/practice/e/listen-emu-c1.html): Listening, Listening: true stories. In 1932 the Australian army sent soldiers with machine guns to fight emus. It did not go to plan.
 - [Never have I … : inversion](https://lessonfollowup.com/practice/e/inversion-quiz-c1.html): Multiple choice, Inversion and cleft sentences. After a negative word at the start, the verb comes before the subject.
-- [Look closer · C1 Speaking](https://lessonfollowup.com/practice/e/l-c1-see-the-difference-write-93.html): Write the sentence, C1 Speaking: See the difference?. Look only at what Anna does after Tom speaks.
 - [Inversion for emphasis](https://lessonfollowup.com/practice/e/c1-inversion.html): Write the sentence, Advanced grammar. Start with the negative word.
 - [Inversion: choose the right order](https://lessonfollowup.com/practice/e/c1-inversion-quiz.html): Multiple choice, Advanced grammar. After a negative opening, the verb goes first.
 - [Cleft sentences: What I need is…](https://lessonfollowup.com/practice/e/c1-cleft-sentences.html): Write the sentence, Advanced grammar. Give the sentence more emphasis.
