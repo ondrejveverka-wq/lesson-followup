@@ -54,5 +54,17 @@
  "Articles": {
   "file": "articles-worksheet.png",
   "level": "A1 to B2"
+ },
+ "Present perfect continuous": {
+  "file": "present-perfect-continuous-worksheet.png",
+  "level": "B1"
+ },
+ "Past continuous": {
+  "file": "past-continuous-worksheet.png",
+  "level": "A2 to B2"
+ },
+ "Question tags": {
+  "file": "question-tags-worksheet.png",
+  "level": "A2 to B2"
  }
 }

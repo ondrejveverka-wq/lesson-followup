@@ -38,7 +38,14 @@ for (const x of DIG) { try { vm.runInContext('(function(window){' + R('digital/l
 const LES = dctx.window.LESSONS || {};
 /* exercises that live inside digital lessons: the Practice header counts them too (715 catalog + these = the number visitors see) */
 try { vm.runInContext('(function(window){' + R('digital/activities.js') + '\n})(window)', dctx); } catch (e) { /* counted as 0 */ }
-const N_LESSON_EX = (dctx.window.LESSON_ACTIVITIES || []).length;
+const N_LESSON_EX = (dctx.window.LESSON_ACTIVITIES || []).length; // sections inside lessons: counted nowhere as "exercises"
+/* THE exercise count shown everywhere (24 Dec 2026): standalone exercises a student can play to the end and get a result for. = standalone exercises (not spin-the-wheel talk prompts) + the scored exercises inside digital lessons (not speaking, word lists, cards). */
+const N_STAND = slugs.filter((k) => EX[k].type !== 'wheel').length;
+/* parts of digital lessons that are scored on their own (typed or tapped answers, a result at the end); speaking, word lists, cards and listening-only parts are not. They open alone with ?only=. */
+const FIN_KINDS = /^(Choose|Write|Story gaps|Sorting|Matching|True or false|Who am I\?)$/;
+const N_LESSON_FIN = (dctx.window.LESSON_ACTIVITIES || []).filter((a) => FIN_KINDS.test(a.k)).length;
+const N_FINISH = N_STAND + N_LESSON_FIN;
+W('practice/count.json', JSON.stringify({ exercises: N_FINISH, lessons: DIG.length }));
 
 /* ---------- exercise text that can be read without scripts ---------- */
 function itemsOf(e) {
@@ -96,6 +103,7 @@ const TOPICS = [
   ['Present perfect continuous', /present perfect continuous/i],
   ['Present perfect', /present perfect|have you ever|just, already, yet|for or since|^pp-/i],
   ['Past perfect', /past perfect/i],
+  ['Past continuous', /past continuous/i],
   ['Past simple', /past simple|was, were|was \/ were|regular and irregular|^step by step: was/i],
   ['Present continuous', /present continuous/i],
   ['Present simple', /present simple|do, does|he \/ she \/ it|be or do|adverbs of frequency/i],
@@ -133,6 +141,7 @@ const typeFile = (t) => (slugs.filter((k) => EX[k].type === t).length >= 5 ? `ty
 const TOPIC_INTRO = {
   'Present perfect': 'The present perfect (have / has + past participle) links the past to now. We use it for life experience (I have been to Italy), for something that started in the past and continues (I have lived here for ten years) and for finished actions with a result now (I have lost my keys). We do not use it with a finished time such as yesterday or in 2019: there we use the past simple.',
   'Present perfect continuous': 'The present perfect continuous (have / has been + -ing) shows an activity that started in the past and is still going on or has just stopped, and it stresses how long: I have been waiting for an hour.',
+  'Past continuous': 'The past continuous (was / were + -ing) describes an action that was in progress at a moment in the past, or a longer background action interrupted by a shorter one: I was cooking when the phone rang.',
   'Past perfect': 'The past perfect (had + past participle) shows an action that happened before another moment in the past: when I arrived, the film had already started.',
   'Past simple': 'The past simple describes finished actions at a finished time: I visited Prague last year. Regular verbs end in -ed (worked); irregular verbs change (went, saw, had). Questions and negatives use did / didn\u2019t + the base verb: Did you see it? I didn\u2019t go.',
   'Present simple': 'The present simple is for habits, routines and facts: I work in Brno. She works in Brno. With he / she / it the verb takes -s, and questions and negatives use do / does: Does she work here? He doesn\u2019t work here.',
@@ -241,8 +250,40 @@ ${parts.map((p) => `<h2>${esc(p.label)}</h2>${p.blocks.length ? `<ul>${p.blocks.
   W(`digital/l/${x.slug}.html`, h); keepL.add(x.slug + '.html');
 }
 
+/* ---------- 2b. one page per scored exercise inside a digital lesson (24 Dec 2026): digital/e/<lesson>-<id>.html ---------- */
+const keepDE = new Set();
+fs.mkdirSync(path.join(ROOT, 'digital/e'), { recursive: true });
+for (const a of (dctx.window.LESSON_ACTIVITIES || []).filter((a) => FIN_KINDS.test(a.k))) {
+  const x = DIG.find((d) => d.slug === a.l); if (!x) continue;
+  const file = `${a.l}-${a.id}.html`, url = `${SITE}/digital/e/${file}`;
+  const kind = { 'Choose': 'multiple choice', 'Write': 'gap fill and writing', 'Story gaps': 'story gap fill', 'Sorting': 'sorting', 'Matching': 'matching', 'True or false': 'true or false', 'Who am I?': 'guessing game' }[a.k];
+  const lvl = a.lv || plain(x.level);
+  const title = `${plain(x.title)}: ${plain(a.t)} (free ${kind} exercise, ${lvl}) · Lesson Follow Up`;
+  const desc = cut(`${plain(a.d) || plain(a.t)} Free interactive English ${kind} exercise for adults (${lvl}), from the lesson "${plain(x.title)}". No login, works on a phone.`, 220);
+  const image = SITE + '/digital/' + String(x.cover).replace(/^\.?\//, '');
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'LearningResource', '@id': url + '#ex', name: plain(a.t), description: desc, url, image, learningResourceType: 'Exercise', interactivityType: 'active', educationalLevel: 'CEFR ' + lvl, inLanguage: 'en', isAccessibleForFree: true, isPartOf: { '@type': 'LearningResource', name: plain(x.title), url: `${SITE}/digital/l/${x.slug}.html` }, author: AUTHOR, publisher: PUB },
+    crumbs([['Practice', SITE + '/practice/index.html'], ['Digital lessons', SITE + '/digital/index.html'], [plain(x.title), `${SITE}/digital/l/${x.slug}.html`], [plain(a.t), url]]),
+  ] };
+  const body = `<main id="lesson" class="wrapl"><article class="seo-static">
+<p><a href="index.html">Digital lessons</a> · <a href="l/${x.slug}.html">${esc(plain(x.title))}</a></p>
+<h1>${esc(plain(a.t))}</h1>
+<p><b>${esc(lvl)}</b> · ${esc(kind)}</p>
+${plain(a.d) ? `<p>${esc(plain(a.d))}</p>` : ''}
+<p>A free interactive English exercise for adults by Ondřej Veverka, an English teacher, from the lesson "${esc(plain(x.title))}". This page needs JavaScript to play.</p>
+</article></main>`;
+  let h = lessonTpl
+    .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${GEN.replace('practice/play.html', 'digital/lesson.html')}\n<base href="../">\n${NOFLASH}`)
+    .replace(/<meta name="robots"[^>]*>\n?/, '')
+    .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image, ld }))
+    .replace(/<main id="lesson" class="wrapl">[\s\S]*?<\/main>/, body)
+    .replace('<script>window.DL_V=', `<script>window.DL_SLUG=${json(x.slug)};window.DL_ONLY=${json(a.id)};document.getElementById('lesson').innerHTML='';window.DL_V=`);
+  h = h.replace(/(<meta name="description"[^>]*>)([\s\S]*?)<meta name="description"[^>]*>\n?/, '$1$2');
+  W(`digital/e/${file}`, h); keepDE.add(file);
+}
+
 /* remove pages of exercises or lessons that no longer exist */
-for (const [dir, keep] of [['practice/e', keepE], ['digital/l', keepL]]) for (const f of fs.readdirSync(path.join(ROOT, dir))) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(ROOT, dir, f));
+for (const [dir, keep] of [['practice/e', keepE], ['digital/l', keepL], ['digital/e', keepDE]]) for (const f of fs.readdirSync(path.join(ROOT, dir))) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(ROOT, dir, f));
 
 /* ---------- 3. practice/all.html: every exercise as a plain list ---------- */
 const groups = LEVELS.map((L) => [L, slugs.filter((k) => EX[k].level === L)]).filter((g) => g[1].length);
@@ -252,8 +293,8 @@ const listHtml = groups.map(([L, ks]) => {
   return `<section id="${L.toLowerCase().replace(/\s+/g, '-')}"><h2>${esc(L)}${LEVEL_NAME[L] ? ' · ' + LEVEL_NAME[L] : ''} <small>${ks.length} exercises</small></h2>\n` +
     Object.keys(packs).sort((a, b) => a.localeCompare(b)).map((p) => `<h3>${esc(p)}</h3><ul>${packs[p].map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n') + '</section>';
 }).join('\n');
-const allUrl = SITE + '/practice/all.html', allTitle = `All ${slugs.length} free English exercises, A1 to C1 · Lesson Follow Up`;
-const allDesc = `Every interactive English exercise on Lesson Follow Up in one list: ${slugs.length} free grammar, vocabulary, speaking and listening exercises for adult learners from A1 to C1. No login.`;
+const allUrl = SITE + '/practice/all.html', allTitle = `All ${N_STAND} free English exercises, A1 to C1 · Lesson Follow Up`;
+const allDesc = `Every interactive English exercise on Lesson Follow Up in one list: ${N_STAND} free grammar, vocabulary, speaking and listening exercises for adult learners from A1 to C1. No login.`;
 const allLd = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'CollectionPage', name: allTitle, description: allDesc, url: allUrl, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
     mainEntity: { '@type': 'ItemList', numberOfItems: slugs.length, itemListElement: slugs.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/e/${k}.html`, name: plain(EX[k].title) })) } },
@@ -266,7 +307,7 @@ const allPage = playTpl
     extra: '\n<style>.allex{max-width:900px;margin:0 auto;padding:10px 0 60px}.allex h1{font:700 clamp(28px,4vw,40px)/1.15 Gelasio,Georgia,serif;margin:18px 0 8px}.allex h2{font:700 26px/1.2 Gelasio,Georgia,serif;margin:34px 0 4px}.allex h2 small{font:500 14px DM Sans,Inter,sans-serif;opacity:.7}.allex h3{font:700 13px DM Sans,Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:18px 0 6px;opacity:.8}.allex ul{margin:0;padding-left:18px}.allex li{margin:4px 0;line-height:1.45}.allex li span{opacity:.75;font-size:.92em}.allex .jump a{margin-right:12px;font-weight:700}</style>' }))
   .replace('<body data-sec="practice" class="is-play">', '<body data-sec="practice">')
   .replace('<div class="wrap" id="app"></div>', `<main class="wrap allex"><p><a href="index.html">← Practice</a></p><h1>All free English exercises</h1>
-<p>${slugs.length} interactive exercises for adult learners, by level and topic. Each one is free, needs no login and works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. There are also <a href="../digital/index.html">${DIG.length} whole digital lessons</a>.</p>
+<p>${N_STAND} interactive exercises (plus a few speaking wheels) for adult learners, by level and topic. Each one is free, needs no login and works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. There are also <a href="../digital/index.html">${DIG.length} whole digital lessons</a> with ${N_LESSON_FIN} more scored exercises inside them.</p>
 <p class="jump">${groups.map(([L]) => `<a href="#${L.toLowerCase().replace(/\s+/g, '-')}">${esc(L)}</a>`).join('')}</p>
 ${listHtml}</main>`)
   .replace(/<script src="(exercises|vocab|app|story)[^"]*"><\/script>\n?/g, '').replace(/<script src="\.\.\/assets\/qr[^"]*"><\/script>/g, '').replace('<script>startPlayer()</script>\n', '');
@@ -283,15 +324,16 @@ const browse = `<p class="jump">Browse by: ${LEVELS.filter((L) => HUBS.some((h) 
 W('practice/all.html', allPage.replace('<p class="jump">', browse + '\n<p class="jump">'));
 
 const TOPIC_SECTIONS = [
-  ['Tenses', 'Present, past and future: how to form them and when to use them.', ['Present simple', 'Present continuous', 'Present perfect', 'Present perfect continuous', 'Past simple', 'Past perfect', 'Future forms']],
+  ['Tenses', 'Present, past and future: how to form them and when to use them.', ['Present simple', 'Present continuous', 'Present perfect', 'Present perfect continuous', 'Past simple', 'Past continuous', 'Past perfect', 'Future forms']],
   ['Grammar', 'The rules that make sentences correct.', ['Conditionals', 'Passive voice', 'Modal verbs', 'Articles', 'Prepositions', 'Reported speech', 'Relative clauses', 'Comparatives and superlatives', 'Question tags']],
   ['Words and phrases', 'Vocabulary that sounds natural.', ['Phrasal verbs', 'Linking words', 'Idioms', 'Collocations', 'Business English']],
 ];
 
 /* Czech help for the static pages (23 Dec 2026): shown only when the Czech help switch is on (class cz-on, see assets/footer.js). */
 const czs = (t) => `<span class="lfcz">${t}</span>`;
-const CZ_NAME = { "Art Crime Files (True Crime)": "Kriminální případy z uměleckého světa", "At the doctor and in hospital": "U lékaře a v nemocnici", "B1 Preliminary: exam practice": "B1 Preliminary: příprava na zkoušku", "Body Parts & Injuries": "Části těla a zranění", "C1 Speaking: Linking & Interaction": "C1 mluvení: spojování a interakce", "Christmas toast: say a few words": "Vánoční přípitek: pár slov", "City vs Countryside": "Město a venkov", "Cooking: verbs and recipes": "Vaření: slovesa a recepty", "Countries & Nationalities": "Země a národnosti", "Describe the Job": "Popište práci", "Dispatch Desk": "Dispatch Desk (pracovní angličtina)", "Family Trees": "Rodinné stromy", "Hotel stay": "Pobyt v hotelu", "Listening: everyday situations": "Poslech: každodenní situace", "Listening: true stories": "Poslech: skutečné příběhy", "Picture Practice": "Cvičení s obrázky", "Rankings: first, second, third": "Pořadí: první, druhý, třetí", "Rooms, things and furniture": "Pokoje, věci a nábytek", "Shopping": "Nakupování", "Short stories": "Krátké příběhy", "Small talk: start, keep going, finish": "Small talk: začít, pokračovat, skončit", "Speaking prompts": "Náměty k mluvení", "Spelling and numbers": "Hláskování a čísla", "Telling the time": "Čas na hodinách", "The Overlooked Story of America": "Přehlížený příběh Ameriky", "The UK and British English": "Velká Británie a britská angličtina", "Wedding": "Svatba", "Word formation": "Tvoření slov", 'Present simple': 'P\u0159\u00edtomn\u00fd \u010das prost\u00fd', 'Present continuous': 'P\u0159\u00edtomn\u00fd \u010das pr\u016fb\u011bhov\u00fd', 'Present perfect': 'P\u0159edp\u0159\u00edtomn\u00fd \u010das', 'Present perfect continuous': 'P\u0159edp\u0159\u00edtomn\u00fd \u010das pr\u016fb\u011bhov\u00fd', 'Past simple': 'Minul\u00fd \u010das prost\u00fd', 'Past perfect': 'P\u0159edminul\u00fd \u010das', 'Future forms': 'Budouc\u00ed \u010dasy', 'Conditionals': 'Podm\u00ednkov\u00e9 v\u011bty', 'Passive voice': 'Trpn\u00fd rod', 'Modal verbs': 'Mod\u00e1ln\u00ed slovesa', 'Articles': '\u010clen (a / an / the)', 'Prepositions': 'P\u0159edlo\u017eky', 'Reported speech': 'Nep\u0159\u00edm\u00e1 \u0159e\u010d', 'Relative clauses': 'Vzta\u017en\u00e9 v\u011bty', 'Comparatives and superlatives': 'Stup\u0148ov\u00e1n\u00ed p\u0159\u00eddavn\u00fdch jmen', 'Question tags': 'Dovětkové otázky (question tags)', 'Phrasal verbs': 'Fr\u00e1zov\u00e1 slovesa', 'Linking words': 'Spojovac\u00ed v\u00fdrazy', 'Idioms': 'Idiomy', 'Collocations': 'Slovn\u00ed spojen\u00ed (kolokace)', 'Business English': 'Obchodn\u00ed angli\u010dtina' };
+const CZ_NAME = { "Art Crime Files (True Crime)": "Kriminální případy z uměleckého světa", "At the doctor and in hospital": "U lékaře a v nemocnici", "B1 Preliminary: exam practice": "B1 Preliminary: příprava na zkoušku", "Body Parts & Injuries": "Části těla a zranění", "C1 Speaking: Linking & Interaction": "C1 mluvení: spojování a interakce", "Christmas toast: say a few words": "Vánoční přípitek: pár slov", "City vs Countryside": "Město a venkov", "Cooking: verbs and recipes": "Vaření: slovesa a recepty", "Countries & Nationalities": "Země a národnosti", "Describe the Job": "Popište práci", "Dispatch Desk": "Dispatch Desk (pracovní angličtina)", "Family Trees": "Rodinné stromy", "Hotel stay": "Pobyt v hotelu", "Listening: everyday situations": "Poslech: každodenní situace", "Listening: true stories": "Poslech: skutečné příběhy", "Picture Practice": "Cvičení s obrázky", "Rankings: first, second, third": "Pořadí: první, druhý, třetí", "Rooms, things and furniture": "Pokoje, věci a nábytek", "Shopping": "Nakupování", "Short stories": "Krátké příběhy", "Small talk: start, keep going, finish": "Small talk: začít, pokračovat, skončit", "Speaking prompts": "Náměty k mluvení", "Spelling and numbers": "Hláskování a čísla", "Telling the time": "Čas na hodinách", "The Overlooked Story of America": "Přehlížený příběh Ameriky", "The UK and British English": "Velká Británie a britská angličtina", "Wedding": "Svatba", "Word formation": "Tvoření slov", 'Present simple': 'P\u0159\u00edtomn\u00fd \u010das prost\u00fd', 'Present continuous': 'P\u0159\u00edtomn\u00fd \u010das pr\u016fb\u011bhov\u00fd', 'Present perfect': 'P\u0159edp\u0159\u00edtomn\u00fd \u010das', 'Present perfect continuous': 'P\u0159edp\u0159\u00edtomn\u00fd \u010das pr\u016fb\u011bhov\u00fd', 'Past simple': 'Minul\u00fd \u010das prost\u00fd', 'Past continuous': 'Minul\u00fd \u010das pr\u016fb\u011bhov\u00fd', 'Past perfect': 'P\u0159edminul\u00fd \u010das', 'Future forms': 'Budouc\u00ed \u010dasy', 'Conditionals': 'Podm\u00ednkov\u00e9 v\u011bty', 'Passive voice': 'Trpn\u00fd rod', 'Modal verbs': 'Mod\u00e1ln\u00ed slovesa', 'Articles': '\u010clen (a / an / the)', 'Prepositions': 'P\u0159edlo\u017eky', 'Reported speech': 'Nep\u0159\u00edm\u00e1 \u0159e\u010d', 'Relative clauses': 'Vzta\u017en\u00e9 v\u011bty', 'Comparatives and superlatives': 'Stup\u0148ov\u00e1n\u00ed p\u0159\u00eddavn\u00fdch jmen', 'Question tags': 'Dovětkové otázky (question tags)', 'Phrasal verbs': 'Fr\u00e1zov\u00e1 slovesa', 'Linking words': 'Spojovac\u00ed v\u00fdrazy', 'Idioms': 'Idiomy', 'Collocations': 'Slovn\u00ed spojen\u00ed (kolokace)', 'Business English': 'Obchodn\u00ed angli\u010dtina' };
 const CZ_INTRO = {
+  'Past continuous': 'Minul\u00fd \u010das pr\u016fb\u011bhov\u00fd (was / were + -ing) popisuje d\u011bj, kter\u00fd v n\u011bjak\u00fd okam\u017eik v minulosti prob\u00edhal, nebo del\u0161\u00ed d\u011bj, kter\u00fd p\u0159eru\u0161il krat\u0161\u00ed: I was cooking when the phone rang.',
   'Present perfect': 'P\u0159edp\u0159\u00edtomn\u00fd \u010das (have / has + minul\u00e9 p\u0159\u00ed\u010dest\u00ed) spojuje minulost se sou\u010dasnost\u00ed. Pou\u017e\u00edv\u00e1me ho pro \u017eivotn\u00ed zku\u0161enost (I have been to Italy), pro d\u011bj, kter\u00fd za\u010dal v minulosti a trv\u00e1 (I have lived here for ten years), a pro dokon\u010den\u00e9 d\u011bje s v\u00fdsledkem te\u010f (I have lost my keys). S konkr\u00e9tn\u00edm \u010dasov\u00fdm \u00fadajem v minulosti, jako yesterday nebo in 2019, ho nepou\u017e\u00edv\u00e1me: tam pat\u0159\u00ed minul\u00fd \u010das prost\u00fd.',
   'Present perfect continuous': 'P\u0159edp\u0159\u00edtomn\u00fd \u010das pr\u016fb\u011bhov\u00fd (have / has been + -ing) popisuje \u010dinnost, kter\u00e1 za\u010dala v minulosti a st\u00e1le trv\u00e1 nebo pr\u00e1v\u011b skon\u010dila, a zd\u016fraz\u0148uje, jak dlouho: I have been waiting for an hour.',
   'Past perfect': 'P\u0159edminul\u00fd \u010das (had + minul\u00e9 p\u0159\u00ed\u010dest\u00ed) popisuje d\u011bj, kter\u00fd se stal p\u0159ed jin\u00fdm okam\u017eikem v minulosti: When I arrived, the film had already started.',
@@ -555,6 +597,64 @@ const CZ_FAQ = {
   'Relative clauses': [['Who, which, nebo that?', 'Who pro lidi, which pro věci, that pro obojí (u věcí je that obvyklejší). Which se o lidech nepoužívá.'], ['Kdy ho mohu vynechat?', 'Když who / which / that nahrazuje předmět vedlejší věty: the woman I wanted to see, the keys you lost. Nikdy u podmětu: the woman who lives next door.'], ['Whose, nebo who’s?', 'Znějí stejně. Whose vyjadřuje přináležení: a friend whose sister plays in a band. Who’s je who is nebo who has.']],
   'Comparatives and superlatives': [['More, nebo -er?', 'Krátká slova (jedna slabika) a mnohá dvouslabičná na -y mají -er: cheaper, easier. Delší slova mají more: more expensive. Nikdy obojí: ne „more cheaper“.'], ['In, nebo of po superlativu?', 'In u míst a skupin (the best in the world, the youngest in the class), of u času (the happiest day of my life).'], ['Jaký čas následuje po superlativu?', 'Často present perfect: That was the best film I have ever seen.']],
 };
+/* Present perfect continuous, past continuous and question tags (24 Dec 2026): same layout as the other grammar pages. Murphy units 6, 9-10, 52 checked. */
+Object.assign(TOPIC_CHART, {
+  'Past continuous': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvoří')}
+${tbl(FORM3, [['I / he / she / it', 'I <b>was working</b>.', 'I <b>wasn\u2019t working</b>.', '<b>Was</b> she <b>working</b>?'], ['you / we / they', 'We <b>were working</b>.', 'We <b>weren\u2019t working</b>.', '<b>Were</b> you <b>working</b>?']])}
+<p><b>Use it</b> for an action that was in progress at a certain time in the past, and for the longer action that a shorter one interrupted: <i>I was walking home when I met Dan.</i> (First I was walking, then I met him.) Compare: <i>We walked home after the party.</i> (the whole walk, finished.)</p>
+${czs('Použití: děj, který v určitou chvíli v minulosti probíhal, a delší děj, který přerušil kratší: I was walking home when I met Dan. Šel jsem domů (probíhalo) a potkal jsem Dana (krátký děj, past simple).')}
+<p><b>Time words:</b> at eight o\u2019clock last night, this time last year, while, when, all morning. Verbs like know and want are not used in the continuous: I <b>knew</b> the answer (not “I was knowing”).</p>`,
+  'Present perfect continuous': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvoří')}
+${tbl(FORM3, [['I / you / we / they', 'I <b>have been working</b>.', 'I <b>haven\u2019t been working</b>.', '<b>Have</b> you <b>been working</b>?'], ['he / she / it', 'She <b>has been working</b>.', 'She <b>hasn\u2019t been working</b>.', '<b>Has</b> she <b>been working</b>?']])}
+<p><b>Two main uses:</b> 1) an activity that has just stopped, and you can see the result: <i>Why are you out of breath? Have you been running?</i> 2) an activity that started in the past and is still going on, with how long, for and since: <i>It has been raining for two hours.</i></p>
+${czs('Dvě hlavní použití: 1) činnost, která právě skončila a je vidět výsledek (Have you been running?), 2) činnost, která začala v minulosti a stále trvá, s how long, for, since (It has been raining for two hours).')}
+<p><b>Activity or result?</b> Continuous stresses the activity (I have been reading all day). Simple stresses the result or the number (I have read three chapters). Verbs like know and want stay simple: I <b>have known</b> her for ten years.</p>
+<p><b>Time words:</b> how long, for, since, all day, recently, lately.</p>`,
+  'Question tags': `<h2>Chart: how to make a question tag</h2>${czs('Tabulka: jak se tvoří dovětková otázka')}
+${tbl(['Sentence', 'Tag', 'Example'], [['positive', '<b>negative</b> tag', 'Kate will be here soon, <b>won\u2019t she</b>?'], ['negative', '<b>positive</b> tag', 'Kate won\u2019t be late, <b>will she</b>?'], ['present simple', 'do / does', 'Karen plays the piano, <b>doesn\u2019t she</b>?'], ['past simple', 'did', 'You didn\u2019t lock the door, <b>did you</b>?'], ['be, have, modal', 'the same verb', 'He has finished, <b>hasn\u2019t he</b>? You can swim, <b>can\u2019t you</b>?']])}
+<p><b>Special cases:</b> Let\u2019s go for a walk, <b>shall we</b>? Don\u2019t be late, <b>will you</b>? I\u2019m right, <b>aren\u2019t I</b>?</p>
+${czs('Zvláštní případy: Let’s → shall we, Don’t → will you, I’m → aren’t I. Pravidlo: kladná věta dostane záporný dovětek, záporná kladný. Dovětek používá stejné pomocné sloveso (u přítomného a minulého prostého do / does / did).')}
+<p><b>Voice:</b> if the voice goes down, you expect the listener to agree (It\u2019s a nice day, isn\u2019t it?). If it goes up, it is a real question (You haven\u2019t seen Kate, have you?).</p>`,
+});
+Object.assign(TOPIC_FAQ, {
+  'Past continuous': { q: [
+    ['Past simple or past continuous?', 'Past continuous for the action that was in progress, past simple for the short action or the next action: I was cooking when the phone rang. Past simple alone shows one thing after another: I stopped and we talked.'],
+    ['When or while?', 'While usually goes with the longer action (while we were having dinner), when with the moment something happened (when the phone rang). Both are common.'],
+    ['Which verbs have no -ing here?', 'State verbs such as know, want, like and understand: We were good friends. We knew each other well (not “were knowing”).'],
+  ], mistakes: ['I was read a book. → I was reading a book.', 'What you were doing? → What were you doing?', 'She was knowing the answer. → She knew the answer.'], links: [['Past simple', 'past simple'], ['Present continuous', 'present continuous']] },
+  'Present perfect continuous': { q: [
+    ['Continuous or simple?', 'Continuous shows the activity and how long: I have been reading all day. Simple shows the result or how many: I have read three chapters.'],
+    ['Which verbs cannot be continuous?', 'State verbs such as know, like, want, believe: I have known her for ten years (not “have been knowing”).'],
+    ['How long?', 'Ask How long have you been learning English? and answer with for (for two years) or since (since 2023).'],
+  ], mistakes: ['I am living here since 2015. → I have been living here since 2015.', 'How long do you learn English? → How long have you been learning English?', 'I have been knowing her for years. → I have known her for years.'], links: [['Present perfect', 'present perfect'], ['Present continuous', 'present continuous']] },
+  'Question tags': { q: [
+    ['Which tag do I use?', 'Positive sentence, negative tag; negative sentence, positive tag. The tag repeats the auxiliary verb (be, have, can). With the present and past simple use do / does / did.'],
+    ['What about let\u2019s, don\u2019t and I\u2019m?', 'Let\u2019s go, shall we? Don\u2019t forget, will you? I\u2019m right, aren\u2019t I?'],
+    ['How do I answer a negative question?', 'Yes means the positive and no means the negative: You\u2019re not going out, are you? Yes (I am going out). No (I am not).'],
+  ], mistakes: ['You like coffee, isn\u2019t it? → You like coffee, don\u2019t you?', 'She isn\u2019t here, isn\u2019t she? → She isn\u2019t here, is she?', 'I\u2019m late, amn\u2019t I? → I\u2019m late, aren\u2019t I?'], links: [['Present simple', 'present simple'], ['Past simple', 'past simple']] },
+});
+Object.assign(CZ_FAQ, {
+  'Past continuous': [['Past simple, nebo past continuous?', 'Past continuous pro děj, který probíhal, past simple pro krátký děj nebo další děj: I was cooking when the phone rang. Samotné past simple ukazuje jedno po druhém: I stopped and we talked.'], ['When, nebo while?', 'While obvykle patří k delšímu ději (while we were having dinner), when k okamžiku, kdy se něco stalo (when the phone rang). Obojí je běžné.'], ['Která slovesa tu nemají -ing?', 'Slovesa stavu, například know, want, like, understand: We were good friends. We knew each other well (ne „were knowing“).']],
+  'Present perfect continuous': [['Průběhový, nebo prostý tvar?', 'Průběhový ukazuje činnost a jak dlouho: I have been reading all day. Prostý ukazuje výsledek nebo počet: I have read three chapters.'], ['Která slovesa nemohou být průběhová?', 'Slovesa stavu, například know, like, want, believe: I have known her for ten years (ne „have been knowing“).'], ['Jak dlouho?', 'Zeptej se How long have you been learning English? a odpověz s for (for two years) nebo since (since 2023).']],
+  'Question tags': [['Který dovětek použiji?', 'Kladná věta má záporný dovětek, záporná věta kladný. Dovětek opakuje pomocné sloveso (be, have, can). U přítomného a minulého prostého použij do / does / did.'], ['A co let’s, don’t a I’m?', 'Let’s go, shall we? Don’t forget, will you? I’m right, aren’t I?'], ['Jak odpovím na zápornou otázku?', 'Yes znamená kladně, no záporně: You’re not going out, are you? Yes (jdu ven). No (nejdu).']],
+});
+Object.assign(TOPIC_STEPS, {
+  'Past continuous': [
+    ['Jak se tvoří', ['Was / were + sloveso s -ing: I was working, we were working. Zápor: wasn’t / weren’t. Otázka přehozením: Was she working?']],
+    ['Kdy ho použijeme', ['Děj, který v určité chvíli v minulosti probíhal: What were you doing at ten o’clock last night? Dlouhý děj, který přerušil kratší: I was walking home when I met Dan.']],
+    ['Past continuous × past simple', ['Probíhá, nebyl dokončený = past continuous (We were walking home). Celý, dokončený děj = past simple (We walked home after the party). Slovesa stavu (know, want) nejsou průběhová.']],
+  ],
+  'Present perfect continuous': [
+    ['Kdy ho použijeme', ['Činnost, která právě skončila a je vidět výsledek: Your eyes are red. Have you been crying? Činnost, která začala v minulosti a stále trvá: I have been learning English for two years.']],
+    ['Jak se tvoří', ['Have / has been + sloveso s -ing: I have been waiting, she has been waiting. Zápor: haven’t / hasn’t been waiting. Otázka: Have you been waiting?']],
+    ['Činnost nebo výsledek', ['Chceme zdůraznit činnost a její délku = průběhový tvar (I have been reading all day). Chceme výsledek nebo počet = prostý tvar (I have read three chapters).']],
+  ],
+  'Question tags': [
+    ['K čemu slouží', ['Krátká otázka na konci věty. Chceme ověřit informaci nebo si říct o souhlas. Česky „že ano?“, „že ne?“, „viď?“.']],
+    ['Jak se tvoří', ['Kladná věta, záporný dovětek: You like coffee, don’t you? Záporná věta, kladný dovětek: She isn’t here, is she? Dovětek opakuje pomocné sloveso. U present simple je to do / does, u past simple did.']],
+    ['Zvláštní případy a hlas', ['Let’s … shall we? Don’t … will you? I’m … aren’t I? Klesá-li hlas, čekáme souhlas. Stoupá-li, ptáme se doopravdy.']],
+  ],
+});
 const WS_MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/worksheets/manifest.json'), 'utf8')); } catch (e) { return {}; } })();
 const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
 const wsFile = (n) => (WS_MAN[n] ? `assets/worksheets/${WS_MAN[n].file}` : `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`);
@@ -619,6 +719,7 @@ const TOPIC_GLYPH = {
   'Present perfect': `<circle cx="18" cy="18" r="9"/><path d="M13.5 18.5l3.2 3.2 5.8-6.4" stroke="${Y}"/>`,
   'Present perfect continuous': `<path d="M12 9h12M12 27h12M13.5 9v3c0 3.5 4.5 4 4.5 6s-4.5 2.5-4.5 6v3M22.5 9v3c0 3.5-4.5 4-4.5 6s4.5 2.5 4.5 6v3"/><circle cx="18" cy="23.5" r="1.8" fill="${Y}" stroke="none"/>`,
   'Past simple': `<path d="M20 12l-8 6 8 6zM28 12l-8 6 8 6z" fill="#fff"/><path d="M9 11v14" stroke="${Y}"/>`,
+  'Past continuous': `<rect x="8" y="21" width="20" height="6" rx="3" fill="${Y}" stroke="none"/><path d="M18 9v9"/>`,
   'Past perfect': `<path d="M12 16h9a5 5 0 0 1 0 10h-5"/><path d="M16 11l-5 5 5 5" stroke="${Y}"/>`,
   'Future forms': `<path d="M9 21h13M17 15l6 6-6 6" transform="translate(0 -3)"/><circle cx="26" cy="10" r="2.6" fill="${Y}" stroke="none"/>`,
   'Conditionals': `<circle cx="12" cy="11" r="2.6"/><circle cx="12" cy="25" r="2.6"/><circle cx="25" cy="14" r="2.6" stroke="${Y}"/><path d="M12 13.6v8.8M12 20c0-4 6-3 10-4.5"/>`,
@@ -658,6 +759,7 @@ const TENSE_ART = {
   'Present perfect': TL(`${dot(70)}<path d="M76 80C100 50 130 50 150 80" stroke="${Y}" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M141 72l9 9 3-12" stroke="${Y}" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${dot(150, Y)}`),
   'Present perfect continuous': TL(`<rect x="70" y="95" width="80" height="18" rx="9" fill="${Y}"/><rect x="70" y="95" width="30" height="18" rx="9" fill="#fff" opacity=".35"/>${dot(150, Y)}`),
   'Past simple': TL(`${dot(80, Y)}<circle cx="80" cy="104" r="16" fill="none" stroke="${Y}" stroke-width="2.5" stroke-opacity=".5"/>`),
+  'Past continuous': TL(`<rect x="60" y="95" width="70" height="18" rx="9" fill="${Y}"/><path d="M95 60v28" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>${dot(95, '#fff')}`),
   'Past perfect': TL(`${dot(52)}${dot(106, Y)}<path d="M62 80C70 56 92 56 100 80" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-opacity=".8"/><path d="M92 74l9 8 4-11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8"/>`),
   'Future forms': TL(`<path d="M160 104h46" stroke="${Y}" stroke-width="3.5" stroke-dasharray="2 9" stroke-linecap="round"/>${dot(230, Y)}`),
 };
@@ -706,7 +808,7 @@ html.ecb-night body[data-sec] .gal .nm{color:#F2E6CA!important}html.ecb-night bo
   const others = Object.keys(topicGroups).filter((n) => !used.has(n) && topicFile(n)).sort((a, b) => a.localeCompare(b));
   const item = (kind) => (n) => { const ks = topicGroups[n], ls = LEVELS.filter((L) => ks.some((k) => EX[k].level === L)); const full = (TOPIC_INTRO[n] || ''), first = full.split(/(?<=\.)\s/)[0], intro = first.length < 60 ? full : first;
     return `<li data-n="${esc(n.toLowerCase())}"><a href="${topicFile(n)}"><span class="pic">${galArt(n, kind)}<span class="badge">${ks.length} exercises${ls.length ? ' \u00b7 ' + ls[0] + (ls.length > 1 ? '\u2013' + ls[ls.length - 1] : '') : ''}</span></span><span class="cap"><span class="nm">${esc(n)}</span>${CZ_NAME[n] ? czs(esc(CZ_NAME[n])) : ''}${intro ? `<span class="ds">${esc(cut(intro, 100))}</span>` : ''}</span></a></li>`; };
-  const TENSE_SUBS = [['Now', ['Present simple', 'Present continuous']], ['Past and now together', ['Present perfect', 'Present perfect continuous']], ['The past', ['Past simple', 'Past perfect']], ['The future', ['Future forms']]];
+  const TENSE_SUBS = [['Now', ['Present simple', 'Present continuous']], ['Past and now together', ['Present perfect', 'Present perfect continuous']], ['The past', ['Past simple', 'Past continuous', 'Past perfect']], ['The future', ['Future forms']]];
   const sec = (t, d, inner) => `<section class="tp-sec"><h2>${esc(t)}</h2><p>${esc(d)}</p>${CZ_SEC[t] ? `<p class="lfcz">${esc(CZ_SEC[t])}</p>` : ''}${inner}</section>`;
   const gal = (ns, kind) => `<ul class="gal">${ns.filter(topicFile).map(item(kind)).join('')}</ul>`;
   const g2 = TOPIC_SECTIONS[1], g3 = TOPIC_SECTIONS[2];
@@ -738,7 +840,7 @@ ${secs.join('\n')}
   const url = SITE + '/practice/how-it-works.html', title = 'How Lesson Follow Up works: free English exercises for students and teachers', desc = `Free interactive English exercises from A1 to C1, with Czech help, a level test and a coffee card for your streak. Teachers send exercises as links or QR codes and give homework. No login for students.`;
   const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'How Lesson Follow Up works', description: desc, url, inLanguage: 'en', author: AUTHOR, publisher: PUB }, crumbs([['Practice', SITE + '/practice/index.html'], ['How the website works', url]])] };
   const hcard = (ic, title, csTitle, text, csText, href) => `<${href ? 'a href="' + href + '"' : 'div'} class="hc"><img class="hci" src="../assets/icons/${ic}.svg" alt="" width="40" height="40"><h3>${title}<span class="cs">${csTitle}</span></h3><p>${text}<span class="cs">${csText}</span></p></${href ? 'a' : 'div'}>`;
-  const N_EX = slugs.length + N_LESSON_EX;
+  const N_EX = N_FINISH;
   const studentCards = [
     hcard('cup', 'No login, no ads', 'Bez přihlášení a reklam', 'Open and play. Works on a phone. Dark mode for the evening.', 'Otevřete a hrajte. Funguje v mobilu. Večer tmavý režim.'),
     hcard('quiz', `${N_EX} exercises`, `${N_EX} cvičení`, '15 kinds, A1 to C1, everyday and business English.', '15 druhů, A1 až C1, běžná i business angličtina.', 'index.html'),
@@ -764,7 +866,7 @@ ${secs.join('\n')}
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">Topics</a></p><h1>How the website works<span class="cs">Jak web funguje</span></h1><button type="button" class="czbtn" id="czbtn" aria-pressed="false">Czech help: <b>off</b></button>
-<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${slugs.length + N_LESSON_EX} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).<span class="cs">Lesson Follow Up je bezplatný web s krátkými cvičeními z angličtiny a celými digitálními lekcemi. Vytvořil ho <b>Ondřej Veverka</b>, učitel angličtiny, z hodin, které učí každý týden. Je tu ${slugs.length + N_LESSON_EX} cvičení a ${DIG.length} digitálních lekcí od A1 (začátečník) po C1 (pokročilý).</span></p>
+<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${N_FINISH} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).<span class="cs">Lesson Follow Up je bezplatný web s krátkými cvičeními z angličtiny a celými digitálními lekcemi. Vytvořil ho <b>Ondřej Veverka</b>, učitel angličtiny, z hodin, které učí každý týden. Je tu ${N_FINISH} cvičení a ${DIG.length} digitálních lekcí od A1 (začátečník) po C1 (pokročilý).</span></p>
 <h2>Take the tour<span class="cs">Projděte si prohlídku</span></h2>
 <div class="tour"><iframe src="../start/index.html?lang=en" title="Animated tour of Lesson Follow Up" loading="lazy" allow="fullscreen"></iframe></div>
 <p class="tourn">A short tour in English or Czech: everything the site offers for students and teachers. Use the big arrows, the play button or swipe. <a href="../start/index.html">Open it full page</a>.<span class="cs">Krátká prohlídka v angličtině nebo češtině: vše, co web nabízí studentům a učitelům. Použijte velké šipky, tlačítko přehrát, nebo přejeďte prstem. <a href="../start/index.html?lang=cz">Otevřít na celou stránku</a>.</span></p>
@@ -875,7 +977,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|t
 
 /* ---------- 4. sitemap.xml ---------- */
 const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/about.html', 'practice/all.html', 'practice/worksheets.html', 'practice/quiz-live.html', ...WSP.map((w) => 'practice/' + w.file), 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
-const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...slugs.map((k) => `practice/e/${k}.html`)];
+const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...[...keepDE].map((f) => `digital/e/${f}`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.map((u) => { const wi = WS_IMAGES[u.replace(/^practice\//, '')]; return wi ? `  <url><loc>${SITE}/${u}</loc><image:image><image:loc>${wi.loc}</image:loc><image:title>${esc(wi.title)}</image:title><image:caption>${esc(wi.caption)}</image:caption></image:image></url>` : `  <url><loc>${SITE}/${u}</loc></url>`; }).join('\n')}\n</urlset>\n`);
 
 /* ---------- 5. llms.txt: a plain map of the site for AI assistants (llmstxt.org) ---------- */
@@ -892,7 +994,7 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](${SITE}/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](${SITE}/practice/topics.html): pick a topic, each page starts with the rule.
-- [All ${slugs.length} exercises as one list](${SITE}/practice/all.html): by level and topic.
+- [All ${N_STAND} exercises as one list](${SITE}/practice/all.html): by level and topic.
 - [Digital lessons](${SITE}/digital/index.html): ${DIG.length} whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Exercises by level, type and topic
