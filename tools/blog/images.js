@@ -96,6 +96,18 @@ const cards = {
 <div class="m"><span class="x">I have seen him yesterday</span><br><span class="ok">I saw him yesterday</span></div><div class="m"><span class="x">Many informations</span><br><span class="ok">A lot of information</span></div>
 <div class="m"><span class="x">It depends of</span><br><span class="ok">It depends on</span></div><div class="m"><span class="x">I made a photo</span><br><span class="ok">I took a photo</span></div></div>
 <div class="brand">Lesson Follow Up<i>free exercise: find the right sentence</i></div>`,
+  'b1-preliminary-exam-4-papers-reading-writing-listening-speaking': `
+<h1>B1 Preliminary: 4 papers</h1><div class="sub">Each paper is 25 % of your result. 140 points = B1 certificate.</div>
+<style>.pp{display:flex;align-items:center;gap:20px;margin-bottom:16px}.nm{width:300px;flex:none}.nm b{font:700 32px Gelasio,serif;display:block;line-height:1.1}.nm span{font-size:22px;color:#5B5446}
+.bar{border-radius:14px;padding:12px 20px;font-size:23px;font-weight:700;min-height:62px;display:flex;align-items:center}</style>
+<div class="pp"><div class="nm"><b>Reading</b><span>45 min</span></div><div class="bar" style="width:100%;background:#F5C842;color:#0E1A33">6 parts, 32 questions</div></div><div class="pp"><div class="nm"><b>Writing</b><span>45 min</span></div><div class="bar" style="width:100%;background:#E2B42F;color:#0E1A33">email + article or story, about 100 words</div></div><div class="pp"><div class="nm"><b>Listening</b><span>about 30 min</span></div><div class="bar" style="width:75%;background:#16264A;color:#F2E6CA">4 parts, 25 questions, heard twice</div></div><div class="pp"><div class="nm"><b>Speaking</b><span>10 to 12 min</span></div><div class="bar" style="width:50%;background:#0E1A33;color:#F2E6CA">4 parts, in a pair</div></div>
+<div class="brand">Lesson Follow Up<i>free B1 exercises: lessonfollowup.com/practice</i></div>`,
+  'b2-first-exam-4-papers-reading-use-of-english-writing-listening-speaking': `
+<h1>B2 First: 4 papers</h1><div class="sub">Grammar sits inside the biggest paper. 160 points = B2 certificate.</div>
+<style>.pp{display:flex;align-items:center;gap:20px;margin-bottom:16px}.nm{width:300px;flex:none}.nm b{font:700 32px Gelasio,serif;display:block;line-height:1.1}.nm span{font-size:22px;color:#5B5446}
+.bar{border-radius:14px;padding:12px 20px;font-size:23px;font-weight:700;min-height:62px;display:flex;align-items:center}</style>
+<div class="pp"><div class="nm"><b>Reading and Use of English</b><span>1 h 15 min, 40 %</span></div><div class="bar" style="width:100%;background:#F5C842;color:#0E1A33">7 parts, 52 questions</div></div><div class="pp"><div class="nm"><b>Writing</b><span>1 h 20 min, 20 %</span></div><div class="bar" style="width:100%;background:#E2B42F;color:#0E1A33">essay + one choice, 140 to 190 words</div></div><div class="pp"><div class="nm"><b>Listening</b><span>about 40 min, 20 %</span></div><div class="bar" style="width:65%;background:#16264A;color:#F2E6CA">4 parts, 30 questions</div></div><div class="pp"><div class="nm"><b>Speaking</b><span>14 min, 20 %</span></div><div class="bar" style="width:40%;background:#0E1A33;color:#F2E6CA">4 parts, in a pair</div></div>
+<div class="brand">Lesson Follow Up<i>free B2 exercises: lessonfollowup.com/practice</i></div>`,
 };
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
