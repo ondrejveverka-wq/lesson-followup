@@ -17,6 +17,10 @@ faq: What is the pass mark for B1 Preliminary? || Cambridge gives each paper a s
 faq: How long is the B1 Preliminary exam? || Reading is 45 minutes, Writing 45 minutes, Listening about 30 minutes (including 6 minutes to copy your answers on paper) and Speaking 10 to 12 minutes for a pair. Together that is about two hours and a quarter.
 faq: How many words do I write in the B1 Preliminary? || About 100 words in each of the two Writing tasks. My advice is 80 to 120. Under 80 is too short, and over 120 only gives you more chances to make mistakes.
 ---
+## Two versions: standard and Schools
+
+> **Read this first:** there are two versions of this exam, **B1 Preliminary** (the standard one, for adults and everyone else) and **B1 Preliminary for Schools** (made for school-age students). They are the same level and the same certificate level (B1), and the same four papers, times and scoring. Only the topics differ. This guide is true for both, and I point out the one difference where it matters.
+
 ## What is the B1 Preliminary?
 
 The B1 Preliminary is the Cambridge exam for the middle of the CEFR scale: you can handle most everyday situations, understand the main points of clear texts and talk about familiar topics. If you are not sure that is you, start with the [free English level test](english-level-test.html). Many people still call the B1 Preliminary by its old name, **PET**.

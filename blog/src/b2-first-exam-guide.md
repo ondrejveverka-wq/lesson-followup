@@ -17,6 +17,10 @@ faq: What score do I need to pass B2 First? || You need 160 on the Cambridge sca
 faq: How long is the B2 First exam? || Reading and Use of English takes 1 hour 15 minutes, Writing 1 hour 20 minutes, Listening about 40 minutes and Speaking 14 minutes for a pair, which is about three and a half hours in total.
 faq: How many words do I write in B2 First? || 140 to 190 words in each of the two Writing tasks. Write inside this range: shorter is not enough, and much longer gives you more room for mistakes.
 ---
+## Two versions: standard and Schools
+
+> **Read this first:** there are two versions of this exam, **B2 First** (the standard one, for adults and everyone else) and **B2 First for Schools** (made for school-age students). They are the same level, with the same four papers, times and scoring. The topics differ, and so do two Writing options: a story is only in the Schools version and a report is only in the standard one. This guide is true for both.
+
 ## What is the B2 First?
 
 The B2 First is the Cambridge exam for level B2: you can follow the main ideas of complex texts, talk with native speakers without strain and write clear text on many topics. It used to be called **First Certificate in English (FCE)**, and many teachers and students still say FCE. If you are not sure you are at B2 yet, take the [free English level test](english-level-test.html) first.

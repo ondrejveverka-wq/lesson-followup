@@ -12,6 +12,10 @@ faq: Kolik bodů potřebuju na úspěšné složení B2 First? || Na certifikát
 faq: Jak dlouho trvá zkouška B2 First? || Reading and Use of English 1 hodina 15 minut, Writing 1 hodina 20 minut, Listening asi 40 minut a Speaking 14 minut pro dvojici, dohromady asi tři a půl hodiny.
 faq: Kolik slov píšu ve zkoušce B2 First? || 140 až 190 slov v každém ze dvou úkolů Writingu. Pište uvnitř tohoto rozmezí: kratší nestačí a hodně delší vám dává víc prostoru udělat chybu.
 ---
+## Dvě verze: standardní a Schools
+
+> **Přečtěte si to nejdřív:** tato zkouška má dvě verze, **B2 First** (standardní, pro dospělé a všechny ostatní) a **B2 First for Schools** (vytvořená pro školní věk). Mají stejnou úroveň, stejné čtyři části, časy i hodnocení. Liší se témata a také dvě možnosti ve Writingu: povídka je jen ve verzi Schools a report jen ve standardní. Tento průvodce platí pro obě.
+
 ## Co je B2 First?
 
 B2 First je zkouška Cambridge pro úroveň B2: rozumíte hlavním myšlenkám složitých textů, domluvíte se s rodilými mluvčími bez námahy a napíšete jasný text na mnoho témat. Dříve se jmenovala **First Certificate in English (FCE)** a spousta učitelů i studentů jí tak říká dodnes. Pokud nevíte, jestli už jste na B2, udělejte si nejdřív [bezplatný test úrovně angličtiny](english-level-test.html).

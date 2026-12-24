@@ -12,6 +12,10 @@ faq: Jaká je hranice pro úspěšné složení B1 Preliminary? || Cambridge dá
 faq: Jak dlouho trvá zkouška B1 Preliminary? || Reading 45 minut, Writing 45 minut, Listening asi 30 minut (včetně 6 minut na přepsání odpovědí na papíře) a Speaking 10 až 12 minut pro dvojici. Dohromady zhruba dvě a čtvrt hodiny.
 faq: Kolik slov píšu ve Writingu B1 Preliminary? || Asi 100 slov v každém ze dvou úkolů. Moje rada je 80 až 120. Pod 80 je málo a nad 120 jen přidáváte možnosti udělat chybu.
 ---
+## Dvě verze: standardní a Schools
+
+> **Přečtěte si to nejdřív:** tato zkouška má dvě verze, **B1 Preliminary** (standardní, pro dospělé a všechny ostatní) a **B1 Preliminary for Schools** (vytvořená pro školní věk). Mají stejnou úroveň (B1), stejné čtyři části, stejné časy i hodnocení. Liší se jen témata. Tento průvodce platí pro obě a rozdíl uvádím tam, kde na něm záleží.
+
 ## Co je B1 Preliminary?
 
 B1 Preliminary je zkouška Cambridge pro střed škály CEFR: zvládnete většinu běžných situací, rozumíte hlavním myšlenkám jasných textů a umíte mluvit o známých tématech. Pokud nevíte, jestli jste to vy, začněte [bezplatným testem úrovně angličtiny](english-level-test.html). Hodně lidí zkoušce pořád říká starým jménem **PET**.
