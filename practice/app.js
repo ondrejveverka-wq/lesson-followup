@@ -1913,12 +1913,24 @@ function startPlayer() {
       /* click outside the box (or press Escape) closes it; a small button brings the result back */
       const reopen = el('button', 'btn ghost reopen', 'Show my result');
       reopen.type = 'button';
-      const closeFin = () => { o.remove(); document.removeEventListener('keydown', onKey); if (!document.querySelector('.reopen')) document.body.append(reopen); };
+      const closeFin = () => {
+        o.remove(); document.removeEventListener('keydown', onKey); if (!document.querySelector('.reopen')) document.body.append(reopen);
+        /* never leave an empty page behind the result: if the exercise area is empty, show a small end card */
+        if (stage.offsetHeight < 60 && !stage.querySelector('.endcard')) {
+          const ec = el('div', 'card endcard');
+          ec.append(el('h2', '', 'Finished'));
+          if (sc) ec.append(el('p', 'q', `${sc.right} / ${sc.total} right`));
+          const r = el('div', 'row');
+          const sh = el('button', 'btn go', 'Show my result'); sh.type = 'button'; sh.onclick = () => reopen.click();
+          const ag = el('button', 'btn ghost', 'Try again'); ag.type = 'button'; ag.onclick = () => location.reload();
+          r.append(sh, ag); ec.append(r); stage.append(ec); reopen.style.display = 'none';
+        }
+      };
       const onKey = (e) => { if (e.key === 'Escape') closeFin(); };
       o.addEventListener('click', (e) => { if (e.target === o) closeFin(); });
       x.onclick = closeFin;
       document.addEventListener('keydown', onKey);
-      reopen.onclick = () => { reopen.remove(); document.body.append(o); document.addEventListener('keydown', onKey); };
+      reopen.onclick = () => { reopen.remove(); reopen.style.display = ''; document.body.append(o); document.addEventListener('keydown', onKey); };
     },
   };
   const started = Date.now();
