@@ -39,8 +39,12 @@ const LES = dctx.window.LESSONS || {};
 /* exercises that live inside digital lessons: the Practice header counts them too (715 catalog + these = the number visitors see) */
 try { vm.runInContext('(function(window){' + R('digital/activities.js') + '\n})(window)', dctx); } catch (e) { /* counted as 0 */ }
 const N_LESSON_EX = (dctx.window.LESSON_ACTIVITIES || []).length; // sections inside lessons: counted nowhere as "exercises"
-/* THE exercise count shown everywhere (24 Dec 2026): standalone exercises a student can play to the end and get a result for. Spin-the-wheel (talk prompts, nothing to finish) and the parts inside digital lessons are not counted. */
-const N_FINISH = slugs.filter((k) => EX[k].type !== 'wheel').length;
+/* THE exercise count shown everywhere (24 Dec 2026): standalone exercises a student can play to the end and get a result for. = standalone exercises (not spin-the-wheel talk prompts) + the scored exercises inside digital lessons (not speaking, word lists, cards). */
+const N_STAND = slugs.filter((k) => EX[k].type !== 'wheel').length;
+/* parts of digital lessons that are scored on their own (typed or tapped answers, a result at the end); speaking, word lists, cards and listening-only parts are not. They open alone with ?only=. */
+const FIN_KINDS = /^(Choose|Write|Story gaps|Sorting|Matching|True or false|Who am I\?)$/;
+const N_LESSON_FIN = (dctx.window.LESSON_ACTIVITIES || []).filter((a) => FIN_KINDS.test(a.k)).length;
+const N_FINISH = N_STAND + N_LESSON_FIN;
 W('practice/count.json', JSON.stringify({ exercises: N_FINISH, lessons: DIG.length }));
 
 /* ---------- exercise text that can be read without scripts ---------- */
@@ -255,8 +259,8 @@ const listHtml = groups.map(([L, ks]) => {
   return `<section id="${L.toLowerCase().replace(/\s+/g, '-')}"><h2>${esc(L)}${LEVEL_NAME[L] ? ' · ' + LEVEL_NAME[L] : ''} <small>${ks.length} exercises</small></h2>\n` +
     Object.keys(packs).sort((a, b) => a.localeCompare(b)).map((p) => `<h3>${esc(p)}</h3><ul>${packs[p].map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> <span>${esc(TYPES[EX[k].type])}. ${esc(plain(EX[k].description))}</span></li>`).join('')}</ul>`).join('\n') + '</section>';
 }).join('\n');
-const allUrl = SITE + '/practice/all.html', allTitle = `All ${N_FINISH} free English exercises, A1 to C1 · Lesson Follow Up`;
-const allDesc = `Every interactive English exercise on Lesson Follow Up in one list: ${N_FINISH} free grammar, vocabulary, speaking and listening exercises for adult learners from A1 to C1. No login.`;
+const allUrl = SITE + '/practice/all.html', allTitle = `All ${N_STAND} free English exercises, A1 to C1 · Lesson Follow Up`;
+const allDesc = `Every interactive English exercise on Lesson Follow Up in one list: ${N_STAND} free grammar, vocabulary, speaking and listening exercises for adult learners from A1 to C1. No login.`;
 const allLd = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'CollectionPage', name: allTitle, description: allDesc, url: allUrl, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
     mainEntity: { '@type': 'ItemList', numberOfItems: slugs.length, itemListElement: slugs.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/e/${k}.html`, name: plain(EX[k].title) })) } },
@@ -269,7 +273,7 @@ const allPage = playTpl
     extra: '\n<style>.allex{max-width:900px;margin:0 auto;padding:10px 0 60px}.allex h1{font:700 clamp(28px,4vw,40px)/1.15 Gelasio,Georgia,serif;margin:18px 0 8px}.allex h2{font:700 26px/1.2 Gelasio,Georgia,serif;margin:34px 0 4px}.allex h2 small{font:500 14px DM Sans,Inter,sans-serif;opacity:.7}.allex h3{font:700 13px DM Sans,Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:18px 0 6px;opacity:.8}.allex ul{margin:0;padding-left:18px}.allex li{margin:4px 0;line-height:1.45}.allex li span{opacity:.75;font-size:.92em}.allex .jump a{margin-right:12px;font-weight:700}</style>' }))
   .replace('<body data-sec="practice" class="is-play">', '<body data-sec="practice">')
   .replace('<div class="wrap" id="app"></div>', `<main class="wrap allex"><p><a href="index.html">← Practice</a></p><h1>All free English exercises</h1>
-<p>${N_FINISH} interactive exercises (plus a few speaking wheels) for adult learners, by level and topic. Each one is free, needs no login and works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. There are also <a href="../digital/index.html">${DIG.length} whole digital lessons</a>.</p>
+<p>${N_STAND} interactive exercises (plus a few speaking wheels) for adult learners, by level and topic. Each one is free, needs no login and works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. There are also <a href="../digital/index.html">${DIG.length} whole digital lessons</a> with ${N_LESSON_FIN} more scored exercises inside them.</p>
 <p class="jump">${groups.map(([L]) => `<a href="#${L.toLowerCase().replace(/\s+/g, '-')}">${esc(L)}</a>`).join('')}</p>
 ${listHtml}</main>`)
   .replace(/<script src="(exercises|vocab|app|story)[^"]*"><\/script>\n?/g, '').replace(/<script src="\.\.\/assets\/qr[^"]*"><\/script>/g, '').replace('<script>startPlayer()</script>\n', '');
@@ -895,7 +899,7 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](${SITE}/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](${SITE}/practice/topics.html): pick a topic, each page starts with the rule.
-- [All ${N_FINISH} exercises as one list](${SITE}/practice/all.html): by level and topic.
+- [All ${N_STAND} exercises as one list](${SITE}/practice/all.html): by level and topic.
 - [Digital lessons](${SITE}/digital/index.html): ${DIG.length} whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Exercises by level, type and topic

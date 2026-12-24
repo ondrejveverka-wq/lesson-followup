@@ -2159,8 +2159,8 @@ function startIndex() {
       list.after(mw);
     }
     const nl = shown.filter(([, e]) => e.type === 'lesson').length;
-    /* "exercises" = ones you can finish: not wheels (talk prompts) and not parts inside lessons (24 Dec 2026); if the filter shows only those, count them */
-    const nfin = shown.filter(([, e]) => e.type !== 'lesson' && e.type !== 'wheel' && e.type !== 'lessonex').length, ne = nfin || shown.length - nl;
+    /* "exercises" = ones you can finish: not wheels (talk prompts) and not speaking/word-list parts inside lessons (24 Dec 2026); if the filter shows only those, count them */
+    const nfin = shown.filter(([, e]) => e.type !== 'lesson' && e.type !== 'wheel' && (e.type !== 'lessonex' || /^(Choose|Write|Story gaps|Sorting|Matching|True or false|Who am I\?)$/.test(e.kind))).length, ne = nfin || shown.length - nl;
     count.textContent = [ne || !nl ? `${ne} ${ne === 1 ? 'exercise' : 'exercises'}` : '', nl ? `${nl} ${nl === 1 ? 'lesson' : 'lessons'}` : ''].filter(Boolean).join(' · ');
   };
   const srow = el('div', 'searchrow');
