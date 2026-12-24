@@ -69,8 +69,9 @@
   var slides = [].slice.call(stage.querySelectorAll('.slide')), cur = -1;
   var qrEl = document.getElementById('qr');
   if (qrEl && typeof qrcode === 'function') { var qr = qrcode(0, 'M'); qr.addData('https://lessonfollowup.com/practice/index.html?ref=slides'); qr.make(); qrEl.innerHTML = qr.createSvgTag({ cellSize: 8, margin: 0, scalable: true }); }
-  /* Same number as the Practice page header ("1020 exercises · 45 lessons", 23 Dec 2026). It counts the catalog (715) plus the exercises inside digital lessons, which catalog.json does not list, so update this by hand when the Practice number changes. */
-  var total = 1020;
+  /* Same number as the Practice header: exercises a student can finish (wheels and lesson parts not counted). Read from practice/count.json (made by tools/seo/build.js); the number below is only the fallback. */
+  var total = 663;
+  fetch('../practice/count.json').then(function (r) { return r.json(); }).then(function (j) { if (j && j.exercises) total = j.exercises; }).catch(function () {});
   function count(el) { var to = total, t0 = performance.now(); (function f(now) { var p = Math.min(1, (now - t0) / 1800); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(f); })(t0); }
   function go(n) {
     n = Math.max(0, Math.min(slides.length - 1, n)); if (n === cur) return;

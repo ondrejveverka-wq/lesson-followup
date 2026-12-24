@@ -2158,7 +2158,9 @@ function startIndex() {
       mw.append(el('p', 'morec', `You've seen ${limit} of ${shown.length}`), mb);
       list.after(mw);
     }
-    const nl = shown.filter(([, e]) => e.type === 'lesson').length, ne = shown.length - nl;
+    const nl = shown.filter(([, e]) => e.type === 'lesson').length;
+    /* "exercises" = ones you can finish: not wheels (talk prompts) and not parts inside lessons (24 Dec 2026); if the filter shows only those, count them */
+    const nfin = shown.filter(([, e]) => e.type !== 'lesson' && e.type !== 'wheel' && e.type !== 'lessonex').length, ne = nfin || shown.length - nl;
     count.textContent = [ne || !nl ? `${ne} ${ne === 1 ? 'exercise' : 'exercises'}` : '', nl ? `${nl} ${nl === 1 ? 'lesson' : 'lessons'}` : ''].filter(Boolean).join(' · ');
   };
   const srow = el('div', 'searchrow');
