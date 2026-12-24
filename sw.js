@@ -2,7 +2,7 @@
    Pages (html): always asked fresh from the server (revalidated), so a deploy shows at once, not after the 10-minute browser cache.
    Scripts, styles, icons and fonts whose address carries ?v=: network first (the browser's own 10-minute cache still applies); a copy is kept and used only when the network is slow (3 s) or offline.
    Audio, the teacher server and everything else go straight to the network. Bump CACHE to throw the old copies away. */
-var CACHE = 'ecb-static-33';
+var CACHE = 'ecb-static-34';
 self.addEventListener('install', function () { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); })); }).then(function () { return self.clients.claim(); }));
