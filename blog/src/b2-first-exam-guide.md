@@ -27,6 +27,8 @@ The B2 First is the Cambridge exam for level B2: you can follow the main ideas o
 
 There are two versions, **B2 First** and **B2 First for Schools**. [Cambridge says](https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/) the formats are the same on paper and on a computer. The Schools version uses topics closer to teenagers and adds a story as a Writing option. The report is only in the standard version.
 
+> Students choose one question from a choice of four. (Cambridge English, B2 First exam format, Writing Part 2)
+
 ## The exam at a glance
 
 - **Reading and Use of English:** 1 hour 15 minutes, 7 parts, 52 questions. **40 %** of the result.
