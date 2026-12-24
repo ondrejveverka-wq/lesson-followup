@@ -85,6 +85,8 @@
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   var st, ls, lq, lplays;
   function lbl(i) { return i < 0 ? 'Starting out' : ORDER[i]; }
+  /* Czech help (24 Dec 2026): the Czech line under a question, shown only when the switch is on (.lvcz is hidden otherwise) */
+  function czq(t) { var c = window.CZ_TR && window.CZ_TR[t]; if (c) { var p = el('p', 'lvcz', c); p.lang = 'cs'; root.append(p); } }
   function bar(frac) { var b = el('div', 'lvbar'), i = el('i'); i.style.width = Math.min(95, Math.round(frac * 100)) + '%'; b.append(i); return b; }
 
   function chooser() {
@@ -114,7 +116,7 @@
     root.innerHTML = '';
     root.append(el('p', 'sub', 'Question ' + (st.asked + 1) + ' · ' + (c.kind === 'g' ? 'Grammar' : 'Vocabulary')));
     root.append(bar(st.asked / st.cfg.total));
-    root.append(el('h2', 'serif', it.q));
+    root.append(el('h2', 'serif', it.q)); czq(it.q);
     if (it.t === 'mc') {
       var opts = el('div', 'lvopts');
       shuffle([it.ans].concat(it.wrong)).forEach(function (o) {
@@ -161,7 +163,7 @@
       var play = el('button', 'btn go', lplays ? 'Listen again (last time)' : '▶ Play the recording'); play.type = 'button';
       play.onclick = function () { if (lplays >= 2) return; lplays++; playListening(L, play); play.textContent = lplays >= 2 ? 'Played twice' : 'Listen again (last time)'; if (lplays >= 2) play.disabled = true; };
       var wrap = el('div', 'lvbtns'); wrap.append(play); root.append(el('p', '', 'Listen to the short recording, then answer the 2 questions. You can play it twice.'), wrap);
-      var q = item.q[lq]; root.append(el('h2', 'serif', q.q));
+      var q = item.q[lq]; root.append(el('h2', 'serif', q.q)); czq(q.q);
       var opts = el('div', 'lvopts');
       shuffle([q.ans].concat(q.wrong)).forEach(function (o) {
         var b = el('button', 'lvopt', o); b.type = 'button';
