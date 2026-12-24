@@ -251,23 +251,47 @@ ${parts.map((p) => `<h2>${esc(p.label)}</h2>${p.blocks.length ? `<ul>${p.blocks.
 }
 
 /* ---------- 2b. one page per scored exercise inside a digital lesson (24 Dec 2026): digital/e/<lesson>-<id>.html ---------- */
+/* readable name for a lesson exercise (generated from its source, never typed by hand): "Exercise 4" alone says nothing in a search result */
+const exName = (a) => {
+  const t = plain(a.t).replace(/\s+/g, ' ').trim();
+  const rest = t.replace(/(^|\s·\s)(Exercise|Take-home)\s*\d*[A-Z]?\s*(?:[:·]\s*|$)/gi, '$1').replace(/^[\s·:]+|[\s·:]+$/g, '').trim();
+  const partOnly = /^Part \d+$/i.test(rest);
+  if (rest.length >= 4 && !partOnly && !/^(Exercise|Take-home)\s*\d*[A-Z]?$/i.test(rest)) return rest;
+  const d = plain(a.d).replace(/\s+/g, ' ').trim();
+  let w = plain(a.w || '').replace(/\s+/g, ' ');
+  const at = w.indexOf(t); if (at >= 0) w = w.slice(at + t.length).trim();
+  w = w.replace(/^(Easy|Medium|Hard|Difficult)\s+/, '');
+  if (d && w.startsWith(d)) w = w.slice(d.length).trim();
+  const clip = (x, n) => (x.length <= n ? x : x.slice(0, n).replace(/\s+\S*$/, '') + '…');
+  const lead = clip(d.replace(/\s*\.\s*$/, '').split(/(?<=[.?!])\s+/)[0].replace(/\.$/, ''), 55);
+  const item = clip(w.replace(/^\d+\s*[·.)]?\s*/, ''), 40);
+  const pre = /^take-home/i.test(t) ? 'Take-home' : '';
+  const body = lead && item && lead.length < 38 ? `${lead}: ${item}` : (lead || item || t);
+  if (partOnly) return `${lead || body} (${rest})`;
+  return clip(pre && !body.toLowerCase().startsWith('take') ? `${pre}: ${body}` : body, 90);
+};
+
+const nameCount = {};
+for (const a of (dctx.window.LESSON_ACTIVITIES || []).filter((a) => FIN_KINDS.test(a.k))) { const k = a.l + '|' + exName(a); nameCount[k] = (nameCount[k] || 0) + 1; }
+const exNameU = (a) => { const n = exName(a); if (nameCount[a.l + '|' + n] < 2) return n; const num = plain(a.t).match(/(?:Exercise|Take-home)\s*(\d+[A-Z]?)/i); return num ? `${n} (exercise ${num[1]})` : `${n} (${a.id.replace('b', 'part ')})`; };
 const keepDE = new Set();
 fs.mkdirSync(path.join(ROOT, 'digital/e'), { recursive: true });
 for (const a of (dctx.window.LESSON_ACTIVITIES || []).filter((a) => FIN_KINDS.test(a.k))) {
   const x = DIG.find((d) => d.slug === a.l); if (!x) continue;
   const file = `${a.l}-${a.id}.html`, url = `${SITE}/digital/e/${file}`;
+  const nm = exNameU(a);
   const kind = { 'Choose': 'multiple choice', 'Write': 'gap fill and writing', 'Story gaps': 'story gap fill', 'Sorting': 'sorting', 'Matching': 'matching', 'True or false': 'true or false', 'Who am I?': 'guessing game' }[a.k];
   const lvl = a.lv || plain(x.level);
-  const title = `${plain(x.title)}: ${plain(a.t)} (free ${kind} exercise, ${lvl}) · Lesson Follow Up`;
-  const desc = cut(`${plain(a.d) || plain(a.t)} Free interactive English ${kind} exercise for adults (${lvl}), from the lesson "${plain(x.title)}". No login, works on a phone.`, 220);
+  const title = `${plain(x.title)}: ${nm} (free ${kind} exercise, ${lvl}) · Lesson Follow Up`;
+  const desc = cut(`${plain(a.d) || nm} Free interactive English ${kind} exercise for adults (${lvl}), from the lesson "${plain(x.title)}". No login, works on a phone.`, 220);
   const image = SITE + '/digital/' + String(x.cover).replace(/^\.?\//, '');
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'LearningResource', '@id': url + '#ex', name: plain(a.t), description: desc, url, image, learningResourceType: 'Exercise', interactivityType: 'active', educationalLevel: 'CEFR ' + lvl, inLanguage: 'en', isAccessibleForFree: true, isPartOf: { '@type': 'LearningResource', name: plain(x.title), url: `${SITE}/digital/l/${x.slug}.html` }, author: AUTHOR, publisher: PUB },
-    crumbs([['Practice', SITE + '/practice/index.html'], ['Digital lessons', SITE + '/digital/index.html'], [plain(x.title), `${SITE}/digital/l/${x.slug}.html`], [plain(a.t), url]]),
+    { '@type': 'LearningResource', '@id': url + '#ex', name: nm, description: desc, url, image, learningResourceType: 'Exercise', interactivityType: 'active', educationalLevel: 'CEFR ' + lvl, inLanguage: 'en', isAccessibleForFree: true, isPartOf: { '@type': 'LearningResource', name: plain(x.title), url: `${SITE}/digital/l/${x.slug}.html` }, author: AUTHOR, publisher: PUB },
+    crumbs([['Practice', SITE + '/practice/index.html'], ['Digital lessons', SITE + '/digital/index.html'], [plain(x.title), `${SITE}/digital/l/${x.slug}.html`], [nm, url]]),
   ] };
   const body = `<main id="lesson" class="wrapl"><article class="seo-static">
 <p><a href="index.html">Digital lessons</a> · <a href="l/${x.slug}.html">${esc(plain(x.title))}</a></p>
-<h1>${esc(plain(a.t))}</h1>
+<h1>${esc(nm)}</h1>
 <p><b>${esc(lvl)}</b> · ${esc(kind)}</p>
 ${plain(a.d) ? `<p>${esc(plain(a.d))}</p>` : ''}
 <p>A free interactive English exercise for adults by Ondřej Veverka, an English teacher, from the lesson "${esc(plain(x.title))}". This page needs JavaScript to play.</p>
