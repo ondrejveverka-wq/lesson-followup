@@ -72,5 +72,17 @@ window.LFLive = (function () {
     var iv = setInterval(function () { var n = Math.ceil((end - Date.now()) / 1000); if (n <= 0) { clearInterval(iv); o.remove(); return; } if (n !== last) { last = n; o.innerHTML = '<b>' + n + '</b>'; } }, 80);
     return function () { clearInterval(iv); o.remove(); };
   }
-  return { cup: cup, setLevel: setLevel, mark: mark, confetti: confetti, ambient: ambient, countUp: countUp, countdown: countdown, calm: calm };
+  /* Czech help (24 Dec 2026): same switch and key (lf-cz) as the rest of the site; Czech lines come from CZ_TR (cz-tr*.js) when the sentence is known */
+  function czOn() { try { return localStorage.getItem('lf-cz') === '1'; } catch (e) { return false; } }
+  document.documentElement.classList.toggle('cz-on', czOn());
+  function cz(t) { var c = window.CZ_TR && window.CZ_TR[t]; if (!c) return null; var e = document.createElement('small'); e.className = 'lv-cz'; e.textContent = c; e.lang = 'cs'; return e; }
+  function czSwitch(host) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'lv-czb';
+    var paint = function () { b.setAttribute('aria-pressed', czOn() ? 'true' : 'false'); b.innerHTML = '<img src="../assets/icons/czech.svg" alt="" width="20" height="20"><span>Czech help</span>'; b.title = 'Show or hide the Czech translations'; };
+    b.onclick = function () { try { localStorage.setItem('lf-cz', czOn() ? '0' : '1'); } catch (e) {} document.documentElement.classList.toggle('cz-on', czOn()); paint(); };
+    paint(); host.append(b); return b;
+  }
+  function mountCz() { var r = document.querySelector('.lv-bar .r'); if (r && !r.querySelector('.lv-czb')) czSwitch(r); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mountCz); else mountCz();
+  return { cz: cz, czSwitch: czSwitch, cup: cup, setLevel: setLevel, mark: mark, confetti: confetti, ambient: ambient, countUp: countUp, countdown: countdown, calm: calm };
 })();
