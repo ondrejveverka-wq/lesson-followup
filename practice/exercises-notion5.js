@@ -172,7 +172,7 @@ Object.assign(window.EXERCISES, {
     title: "Plan the party: decide together",
     description: "Spin and agree with your group. Use: I think we should… / Maybe we could… / Let's agree on…",
     instructions: "Spin and agree with your group. Use: I think we should… / Maybe we could… / Let's agree on…",
-    items: ["Date and time 🗓️", "Place 🏠", "Guests 👨‍👩‍👧", "Food and drinks 🍕", "Music 🎶", "Budget 💰", "A theme?", "A small gift 🎁"],
+    items: ["Date and time", "Place", "Guests", "Food and drinks", "Music", "Budget", "A theme?", "A small gift"],
   },
   "party-problems-wheel": {
     type: "wheel", level: "B1", pack: "Plan a party",

@@ -83,18 +83,18 @@ window.LESSONS["lawsuit"] = {
         { q: "She said that she is addicted.", a: ["She said that she was addicted."] }] }
   ]},
   { label: "Debate", blocks: [
-    { type: "discuss", title: "🟢 Starter", teacher: "Run it as a structured debate if you want more structure: opinions split into camps (parents / company / individual). Model answers are in the Answer Key.", questions: [
+    { type: "discuss", title: "Starter", teacher: "Run it as a structured debate if you want more structure: opinions split into camps (parents / company / individual). Model answers are in the Answer Key.", questions: [
       "How much time do you spend on your phone each day, and how do you feel about that number? Which app is the hardest for you to put down?",
       "Have you ever tried to use your phone less? What happened? What made it easy or difficult?",
       "Do you think social media can change how people feel about themselves? Have you noticed this in your own life?"] },
-    { type: "discuss", title: "🟡 Main", questions: [
+    { type: "discuss", title: "Main", questions: [
       "Who is more responsible for social media addiction: the companies or the users? Why? Does the person's age change your answer?",
       "The woman received about $6 million. Is that fair? Too much? Not enough? If you were on the jury, how would you decide the amount?",
       "Apps use infinite scroll and notifications to keep you online longer. Should that be allowed, or should there be rules? What is the first rule you would make?"] },
-    { type: "discuss", title: "🔴 Deeper", questions: [
+    { type: "discuss", title: "Deeper", questions: [
       "Some people compare this case to old lawsuits against tobacco companies. Is that a fair comparison? Where does the comparison stop working?",
       "Should children under 16 be banned from social media? What are the pros and cons? Who should enforce it: parents, the companies, or governments?"] },
-    { type: "video", title: "🎬 Video · BBC News", youtube: "71eVV1pT6VM",
+    { type: "video", title: "Video · BBC News", youtube: "71eVV1pT6VM",
       instr: "A real news report, fast and unscripted. You don't need every word: catch the big picture and each side's argument.", cz: "Skutečná zpráva, rychlá. Nemusíš rozumět každému slovu, jde o celkový obraz a argumenty obou stran.",
       teacher: "Answers: 1 $6 million in total ($3m compensatory, $3m punitive); Meta 70% liable, Google 30%. 2 Check before class whether the plaintiff appears on camera; she has only been identified by her initials. 3 The apps were designed to be addictive, the companies knew and didn't warn users, and it caused her real harm from childhood. 4 Meta: teen mental health is \"profoundly complex\"; Google: the case \"misunderstands YouTube\". Both plan to appeal." },
     { type: "write", title: "Watch and answer", level: "Medium", instr: "Answer the questions about the video.", cz: "Odpověz na otázky k videu.",
@@ -103,7 +103,7 @@ window.LESSONS["lawsuit"] = {
         { q: "Can we see the victim herself at any point in the video? What effect does that have on how you react?", a: ["No, I don't think so. It makes her feel less real to me."] },
         { q: "What is the woman's argument: why should she get the money, and why should the companies pay?", a: ["The apps were designed to be addictive, the companies knew it, and it harmed her as a child."] },
         { q: "What is the companies' argument: why do they say they should not have to pay?", a: ["Teen mental health is complex and can't be blamed on one app; YouTube is not really social media."] }] },
-    { type: "text", title: "⚖ Why this case matters",
+    { type: "text", title: "Why this case matters",
       html: "<ul><li>It is a <b>landmark</b> case: the first time a jury has held these companies responsible for how their apps are designed, not only for their content.</li><li>It could affect more than two hundred similar lawsuits already moving through the courts in the US.</li><li>Experts compare it to earlier lawsuits against tobacco and opioid companies.</li></ul>" },
     { type: "practice", title: "More practice", items: [["lawsuit-match", "Court and addiction words", "Match · B2"], ["lawsuit-quiz", "Court language", "Quiz · B2"], ["lawsuit-gap", "Lawsuit: fill the gap", "Gap fill · B2"], ["debate-quiz", "Debate phrases", "Quiz · B2"], ["debate-wheel", "Debate wheel", "Speaking · B2"]] }
   ]}

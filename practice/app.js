@@ -110,7 +110,7 @@ const TYPES = {
 
 const CARD_ICON = { quiz: 'quiz', gap: 'gap', match: 'match', flip: 'flip', wheel: 'wheel', sort: 'sort', order: 'order', memory: 'memory', speak: 'speak', circle: 'circle', write: 'write', dialogue: 'speak', listen: 'listen', spell: 'abc', story: 'book', lessonex: 'doc', lesson: 'tablet' };
 /* Czech help (22 Dec 2026 preview): window.CZ_TR (cz-tr.js) maps an English question/sentence/option to its Czech; shown only when the Czech help switch is on (.czline is hidden otherwise, see brand.css) */
-const czLine = (t) => { const c = window.CZ_TR && window.CZ_TR[t]; return c ? el('p', 'czline', '🇨🇿 ' + c) : null; };
+const czLine = (t) => { const c = window.CZ_TR && window.CZ_TR[t]; return c ? el('p', 'czline', c) : null; };
 const czAdd = (card, t) => { const l = czLine(t); if (l) card.append(l); };
 const czSub = (b, t) => { const c = window.CZ_TR && window.CZ_TR[t]; if (c) b.append(el('span', 'czline czopt', c)); };
 const tx = (t) => (String(t).startsWith('img:') ? '(picture)' : String(t));
@@ -385,7 +385,7 @@ const sentNorm = (t, exact) => {
 };
 function runWrite(ex, stage, h) {
   const items = ex.shuffle === false ? ex.items : shuffle(ex.items);
-  const SIGN = { '+': ['➕', 'positive', 'pos'], '-': ['➖', 'negative', 'neg'], '?': ['❓', 'question', 'que'] };
+  const SIGN = { '+': ['', 'positive', 'pos'], '-': ['', 'negative', 'neg'], '?': ['', 'question', 'que'] };
   steps(items, h, (s, t) => `${s} / ${t} right first time.`, (n, st) => {
     stage.innerHTML = '';
     const it = items[n];
@@ -474,7 +474,7 @@ function runDialogue(ex, stage, h) {
       gaps.push(g);
       p.append(inp);
     });
-    { const c = window.CZ_TR && window.CZ_TR[text]; if (c) p.append(el('span', 'czline czdl', '🇨🇿 ' + c)); }
+    { const c = window.CZ_TR && window.CZ_TR[text]; if (c) p.append(el('span', 'czline czdl', c)); }
     line.append(p);
     card.append(line);
   });
@@ -529,7 +529,7 @@ function runListen(ex, stage, h) {
   const au = el('audio');
   au.controls = true; au.preload = 'metadata'; au.src = ex.audio;
   const pl = el('div', 'lplayer');
-  const back = el('button', 'btn ghost', '⏪ 5 s');
+  const back = el('button', 'btn ghost ic ic-back5', '5 s');
   back.onclick = () => { au.currentTime = Math.max(0, au.currentTime - 5); };
   const slow = el('button', 'btn ghost', 'Slower');
   slow.onclick = () => { const s = au.playbackRate < 1; au.playbackRate = s ? 1 : 0.85; slow.textContent = s ? 'Slower' : 'Normal speed'; };
@@ -821,7 +821,7 @@ function runFlip(ex, stage, h) {
     const [a, b, note] = cards[n];
     setTimeout(() => {
       setContent(front, a, 'facepic');
-      { const c = window.CZ_TR && window.CZ_TR[a]; if (c) front.append(el('span', 'czline czflip', '🇨🇿 ' + c)); }
+      { const c = window.CZ_TR && window.CZ_TR[a]; if (c) front.append(el('span', 'czline czflip', c)); }
       setContent(back, b, 'facepic');
       czSub(back, b);
       front.classList.toggle('hasimg', a.startsWith('img:'));
@@ -878,7 +878,7 @@ function runSpeak(ex, stage, h) {
     spic.hidden = !it.img;
     if (it.img) spic.src = picSrc(it.img);
     q.textContent = it.q;
-    { const c = window.CZ_TR && window.CZ_TR[it.q]; qcz.textContent = c ? '🇨🇿 ' + c : ''; qcz.hidden = !c; }
+    { const c = window.CZ_TR && window.CZ_TR[it.q]; qcz.textContent = c || ''; qcz.hidden = !c; }
     ans.textContent = ''; ans.hidden = true; help.textContent = ''; help.hidden = true;
     hint.hidden = !it.help; reveal.textContent = 'Show a possible answer'; hint.textContent = 'Need ideas?';
     nextb.textContent = n === items.length - 1 ? 'Finish ✓' : 'Next →';
@@ -966,7 +966,7 @@ function runWheel(ex, stage, h) {
       const seg = 360 / items.length;
       const idx = Math.floor((((360 - (rot % 360)) % 360)) / seg) % items.length;
       result.textContent = items[idx];
-      { const c = window.CZ_TR && window.CZ_TR[items[idx]]; rescz.textContent = c ? '🇨🇿 ' + c : ''; }
+      { const c = window.CZ_TR && window.CZ_TR[items[idx]]; rescz.textContent = c || ''; }
       if (remove.checked) pending = idx;
       h.progress(picked(), all.length);
       spinning = false;
@@ -1105,7 +1105,7 @@ function runOrder(ex, stage, h) {
     const card = el('div', 'card');
     doneBefore(card, st.before);
     if (it.img) card.append(Object.assign(el('img', 'pic'), { src: picSrc(it.img), alt: '' }));
-    card.append(el('p', 'hint', it.hint ? `🇨🇿 ${it.hint}` : 'Put the words in the right order.'));
+    card.append(el('p', it.hint ? 'hint czline' : 'hint', it.hint || 'Put the words in the right order.'));
     if (!it.hint) czAdd(card, it.text);
     const ans = el('div', 'slots answer');
     const pool = el('div', 'slots');
@@ -1957,7 +1957,7 @@ function vocabBox(ex) {
   rows.forEach((r) => {
     const d = el('div', 'vrow');
     d.append(el('b', 'vw', r[0]), el('span', 'vm', r[1]), el('i', 'vx', r[2]));
-    if (cz && r[3]) d.append(el('span', 'vc', '🇨🇿 ' + r[3]));
+    if (cz && r[3]) d.append(el('span', 'vc', r[3]));
     tbl.append(d);
   });
   btn.onclick = () => { tbl.hidden = !tbl.hidden; btn.textContent = tbl.hidden ? 'Show words' : 'Hide words'; btn.setAttribute('aria-expanded', String(!tbl.hidden)); };
@@ -2237,6 +2237,6 @@ function startIndex() {
   tw.href = 'https://github.com/jdecked/twemoji';
   tw.target = '_blank';
   tw.rel = 'noopener';
-  credit.append(tw, ' (CC-BY 4.0).');
+  credit.append(tw, ' (CC-BY 4.0), redrawn in our own colours.');
   list.after(credit);
 }

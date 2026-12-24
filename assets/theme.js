@@ -86,7 +86,7 @@
     if (dark) pageColour(); else pageColourOff();
     var b = document.querySelector('.lf-theme');
     if (b) {
-      b.innerHTML = '<i class="lf-emo" aria-hidden="true">' + (dark ? '☀️' : '🌙') + '</i>';
+      b.innerHTML = '<i class="lf-emo" aria-hidden="true" style="display:inline-block;width:1.2em;height:1.2em;vertical-align:middle;background:url(/assets/icons/' + (dark ? 'sun' : 'moon') + '.svg) center/contain no-repeat"></i>';
       b.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
       b.title = dark ? 'Light mode' : 'Dark mode';
       b.setAttribute('aria-pressed', dark ? 'true' : 'false');

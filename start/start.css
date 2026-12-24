@@ -143,3 +143,4 @@ img.ic{width:34px;height:34px;flex:none}
 .pt .card .ic{width:32px;height:32px}.pt .chip{font-size:15px}
 .pt .cards{grid-template-columns:1fr;gap:8px;max-width:520px}.pt .card{grid-template-columns:40px 1fr;padding:10px 16px}.pt .card b{font-size:22px}.pt .card span{font-size:16px}.pt .chip{font-size:17px}
 .pt .card,.pt .lcard{text-align:left}
+.czsw::before{content:"";display:inline-block;width:1.15em;height:1.15em;margin:-.15em .4em -.2em 0;vertical-align:middle;background:url("/assets/icons/czech.svg") no-repeat center/contain}

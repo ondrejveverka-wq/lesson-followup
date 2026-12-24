@@ -463,7 +463,7 @@ more('cooking-speak', [
 more('steps-there-3', [
   ['A', '{Is there} (be) a statue of Kafka too?'],
   ['B', 'Yes, {there is}. It’s a giant metal head, and it turns round and round!'],
-  ['A', 'Wow. {There aren’t|There are not} (be, ➖) any statues like that in my town.'],
+  ['A', 'Wow. {There aren’t|There are not} (be, −) any statues like that in my town.'],
 ]);
 more('steps-compare-3', [
   ['A', 'And is Everest {more dangerous} (dangerous) than Mauna Kea?'],

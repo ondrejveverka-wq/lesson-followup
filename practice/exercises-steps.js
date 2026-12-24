@@ -1,6 +1,6 @@
 /* Step by step grammar (A1–B1). Each topic is one small thing, in three steps that get harder:
    Step 1 · Choose (circle the right form) → Step 2 · Write (whole sentences from a cue) → Step 3 · Conversation (a short true story).
-   The rule shows after the student has tried (English + Czech). 🗣️ = a speaking question.
+   The rule shows after the student has tried (English + Czech). = a speaking question.
    Order of topics after a typical beginner–elementary course; every sentence written for this site. Added 6 Dec 2026. */
 (function () {
 const G = 'grammar';
@@ -12,7 +12,7 @@ function pack(id, level, pack, tags, rule, s1, s2, s3) {
   ADD[id + '-2'] = ex({ type: 'write', level, pack, tags, rule, title: 'Step 2 · Write: ' + s2.title, description: s2.description, instructions: s2.instructions, items: s2.items, exact: s2.exact });
   ADD[id + '-3'] = ex({ type: 'dialogue', level, pack, tags, rule, title: 'Step 3 · Conversation: ' + s3.title, description: s3.description, instructions: s3.instructions || 'Write the missing words. The verb in brackets helps. Then read it out loud with a partner.', lines: s3.lines, ask: s3.ask });
 }
-const W = '➕ = positive, ➖ = negative, ❓ = question. ';
+const W = '+ = positive, − = negative, ? = question. ';
 
 /* 1 · verb be */
 pack('steps-be', 'A1', 'Step by step: verb be (am / is / are)', ['be'],
@@ -28,7 +28,7 @@ pack('steps-be', 'A1', 'Step by step: verb be (am / is / are)', ['be'],
     { text: 'Where {is|are|am} your phone?' },
     { text: '{Is|Are|Am} your sister older than you?', ask: 'Have you got brothers or sisters? Are they older or younger?' },
   ] },
-  { title: '➕ ➖ ❓ sentences with be', description: 'From a cue to a whole sentence.', instructions: W + 'Example: ➖ I / tired → I’m not tired.', items: [
+  { title: '+ − ? sentences with be', description: 'From a cue to a whole sentence.', instructions: W + 'Example: − I / tired → I’m not tired.', items: [
     { sign: '+', prompt: 'she / a doctor', answer: ["She's a doctor.", 'She is a doctor.'] },
     { sign: '-', prompt: 'I / hungry', answer: ["I'm not hungry.", 'I am not hungry.'] },
     { sign: '?', prompt: 'you / from Prague', answer: ['Are you from Prague?'] },
@@ -44,7 +44,7 @@ pack('steps-be', 'A1', 'Step by step: verb be (am / is / are)', ['be'],
     ['A', 'Yes, it {is}! The metal {is} (be) hot, so it grows about fifteen centimetres.'],
     ['B', 'That’s crazy. {Are} (be) you sure?'],
     ['A', 'Yes, I {am}. {I’m|I am} (be) an engineer, remember?'],
-    ['B', 'Ha! {You aren’t|You are not|You’re not} (be, ➖) an engineer, you’re a chef!'],
+    ['B', 'Ha! {You aren’t|You are not|You’re not} (be, −) an engineer, you’re a chef!'],
   ], ask: 'Tell your partner one surprising fact you know.' });
 
 /* 2 · present simple I / you / we / they */
@@ -61,7 +61,7 @@ pack('steps-ps1', 'A1', 'Step by step: present simple I / you / we / they', ['pr
     { text: 'My friends and I {play|plays|are play} football on Fridays.' },
     { text: 'What time {do|are|does} you get up?', ask: 'What time do you get up on Monday? And on Sunday?' },
   ] },
-  { title: '➕ ➖ ❓ in the present simple', description: 'From a cue to a whole sentence.', instructions: W + 'Example: ➖ I / like tea → I don’t like tea.', items: [
+  { title: '+ − ? in the present simple', description: 'From a cue to a whole sentence.', instructions: W + 'Example: − I / like tea → I don’t like tea.', items: [
     { sign: '+', prompt: 'I / drink coffee every day', answer: ['I drink coffee every day.'] },
     { sign: '-', prompt: 'we / have a car', answer: ["We don't have a car.", 'We do not have a car.'] },
     { sign: '?', prompt: 'you / like cooking', answer: ['Do you like cooking?'], ask: 'Do you like cooking? What do you cook?' },
@@ -72,7 +72,7 @@ pack('steps-ps1', 'A1', 'Step by step: present simple I / you / we / they', ['pr
     { sign: '-', prompt: 'I / understand this word', answer: ["I don't understand this word.", 'I do not understand this word.'] },
   ] },
   { title: 'No tips in Japan', description: 'Why a waiter ran after a tourist.', lines: [
-    ['A', 'In Japan, people {don’t|do not} (tip, ➖) in restaurants.'],
+    ['A', 'In Japan, people {don’t|do not} (tip, −) in restaurants.'],
     ['B', 'Really? {Do} you (know) why?'],
     ['A', 'They {think} (think) good service is normal. A tip is strange for them.'],
     ['B', 'So what {do} you (do) at the end?'],
@@ -110,7 +110,7 @@ pack('steps-ps2', 'A1', 'Step by step: present simple he / she / it', ['present 
     ['A', '{Does} it (like) her?'],
     ['B', 'Yes! It {opens} (open) its box and {takes} (take) the food from her hand.'],
     ['A', 'Cool. Is it true that an octopus {has} (have) three hearts?'],
-    ['B', 'Yes, and its blood {is} (be) blue. My sister {doesn’t|does not} (get, ➖) bored at work!'],
+    ['B', 'Yes, and its blood {is} (be) blue. My sister {doesn’t|does not} (get, −) bored at work!'],
   ], ask: 'Tell your partner about someone’s job. What does he or she do every day?' });
 
 /* 4 · can / can't */
@@ -127,7 +127,7 @@ pack('steps-can', 'A1', 'Step by step: can / can’t', ['modal verbs', 'can'],
     { text: 'We {can’t|can’t to|don’t can} come tonight, sorry.' },
     { text: 'My cat {can|cans|can to} open the fridge!' },
   ] },
-  { title: '➕ ➖ ❓ with can', description: 'From a cue to a whole sentence.', instructions: W + 'Example: ➖ I / ski → I can’t ski.', items: [
+  { title: '+ − ? with can', description: 'From a cue to a whole sentence.', instructions: W + 'Example: − I / ski → I can’t ski.', items: [
     { sign: '+', prompt: 'my son / read', answer: ['My son can read.'] },
     { sign: '-', prompt: 'I / sing', answer: ["I can't sing.", 'I cannot sing.', 'I can not sing.'], ask: 'Can you sing? Do you sing in the car?' },
     { sign: '?', prompt: 'you / ride a horse', answer: ['Can you ride a horse?'] },
@@ -142,8 +142,8 @@ pack('steps-can', 'A1', 'Step by step: can / can’t', ['modal verbs', 'can'],
     ['B', 'No, they {can’t|cannot}, but they {can} (swim) really fast.'],
     ['A', 'And elephants? {Can} they (jump)?'],
     ['B', 'No, they {can’t|cannot}. They are too heavy.'],
-    ['A', 'Here’s a strange one. Cats {can’t|cannot} (taste, ➖) sweet things.'],
-    ['B', 'Really? So my cat {can’t|cannot} (love, ➖) my cake. It just {loves} (love) me!'],
+    ['A', 'Here’s a strange one. Cats {can’t|cannot} (taste, −) sweet things.'],
+    ['B', 'Really? So my cat {can’t|cannot} (love, −) my cake. It just {loves} (love) me!'],
   ], ask: 'What can your pet (or a friend’s pet) do?' });
 
 /* 5 · present continuous */
@@ -160,7 +160,7 @@ pack('steps-pc', 'A1', 'Step by step: present continuous (I’m doing)', ['prese
     { text: 'We {’re having|have|having} lunch. Can I call you back?' },
     { text: 'Why {are you laughing|you are laughing|do you laughing}?' },
   ] },
-  { title: 'What’s happening now?', description: 'From a cue to a whole sentence.', instructions: W + 'Example: ➕ I / cook → I’m cooking.', items: [
+  { title: 'What’s happening now?', description: 'From a cue to a whole sentence.', instructions: W + 'Example: + I / cook → I’m cooking.', items: [
     { sign: '+', prompt: 'she / talk on the phone', answer: ["She's talking on the phone.", 'She is talking on the phone.'] },
     { sign: '-', prompt: 'I / feel well today', answer: ["I'm not feeling well today.", 'I am not feeling well today.'] },
     { sign: '?', prompt: 'you / wait for the bus', answer: ['Are you waiting for the bus?'] },
@@ -193,7 +193,7 @@ pack('steps-waswere', 'A2', 'Step by step: was / were', ['be', 'past simple', 'w
     { text: 'We {weren’t|wasn’t|didn’t} hungry, so we didn’t eat.' },
     { text: '{Was|Were|Did} the hotel nice?', ask: 'What was the best hotel you stayed in?' },
   ] },
-  { title: '➕ ➖ ❓ with was / were', description: 'From a cue to a whole sentence.', instructions: W + 'Example: ➖ the test / difficult → The test wasn’t difficult.', items: [
+  { title: '+ − ? with was / were', description: 'From a cue to a whole sentence.', instructions: W + 'Example: − the test / difficult → The test wasn’t difficult.', items: [
     { sign: '+', prompt: 'I / very tired yesterday', answer: ['I was very tired yesterday.'] },
     { sign: '?', prompt: 'you / at the party', answer: ['Were you at the party?'] },
     { sign: '-', prompt: 'the shops / open', answer: ["The shops weren't open.", 'The shops were not open.'] },
@@ -226,7 +226,7 @@ pack('steps-past', 'A2', 'Step by step: past simple', ['past simple'],
     { text: 'He {bought|buyed|buy} a new bike yesterday.' },
     { text: 'They {didn’t come|didn’t came|don’t came} to the meeting.' },
   ] },
-  { title: '➕ ➖ ❓ in the past', description: 'From a cue to a whole sentence.', instructions: W + 'Example: ➖ I / sleep well → I didn’t sleep well.', items: [
+  { title: '+ − ? in the past', description: 'From a cue to a whole sentence.', instructions: W + 'Example: − I / sleep well → I didn’t sleep well.', items: [
     { sign: '+', prompt: 'I / meet an old friend yesterday', answer: ['I met an old friend yesterday.'] },
     { sign: '-', prompt: 'she / take the train', answer: ["She didn't take the train.", 'She did not take the train.'] },
     { sign: '?', prompt: 'you / watch the film', answer: ['Did you watch the film?'] },
@@ -240,14 +240,14 @@ pack('steps-past', 'A2', 'Step by step: past simple', ['past simple'],
     ['A', 'Who {invented} (invent) the sandwich?'],
     ['B', 'People say it {was} (be) an English lord, the Earl of Sandwich.'],
     ['A', 'Why {did} he (make) it?'],
-    ['B', 'He {loved} (love) card games. He {didn’t|did not} (want, ➖) to stop playing.'],
+    ['B', 'He {loved} (love) card games. He {didn’t|did not} (want, −) to stop playing.'],
     ['A', 'So what {did} he (do)?'],
     ['B', 'He {asked} (ask) for meat between two pieces of bread. His friends {said} (say), "The same as Sandwich!"'],
   ], ask: 'What did you have for lunch yesterday? Was it good?' });
 
 /* 8 · there is / there are */
 pack('steps-there', 'A2', 'Step by step: there is / there are, some / any', ['there is / are', 'quantifiers'],
-  { en: ['there is (there’s) + one thing · there are + more things.', '➕ some: there are some chairs. ➖ and ❓ any: there aren’t any chairs. Are there any chairs?'],
+  { en: ['there is (there’s) + one thing · there are + more things.', '+ some: there are some chairs. − and ? any: there aren’t any chairs. Are there any chairs?'],
     cz: ['there is / there are = je, jsou, nachází se.', 'some v kladné větě, any v záporu a v otázce.'] },
   { title: 'is or are? some or any?', description: 'There’s a park. Are there any shops?', items: [
     { text: 'There {is|are|have} a big park near my flat.', ask: 'What is there near your home?' },
@@ -259,7 +259,7 @@ pack('steps-there', 'A2', 'Step by step: there is / there are, some / any', ['th
     { text: 'There {isn’t|aren’t|not} a cinema in my town.' },
     { text: 'Are there {any|some|a} questions?' },
   ] },
-  { title: '➕ ➖ ❓ with there is / are', description: 'From a cue to a whole sentence.', instructions: W + 'Use a / an, some or any. Example: ➕ trees / the garden → There are some trees in the garden.', items: [
+  { title: '+ − ? with there is / are', description: 'From a cue to a whole sentence.', instructions: W + 'Use a / an, some or any. Example: + trees / the garden → There are some trees in the garden.', items: [
     { sign: '+', prompt: 'a supermarket / my street', answer: ["There's a supermarket in my street.", 'There is a supermarket in my street.', "There's a supermarket on my street.", 'There is a supermarket on my street.'] },
     { sign: '-', prompt: 'shops / the village', answer: ["There aren't any shops in the village.", 'There are not any shops in the village.'] },
     { sign: '?', prompt: 'a bank / near here', answer: ['Is there a bank near here?'] },
@@ -325,7 +325,7 @@ pack('steps-goingto', 'A2', 'Step by step: be going to', ['future', 'going to'],
     { text: 'Careful! You’re going to {fall|falling|fell}!' },
     { text: 'He {’s going to|going|is go to} be a dad in June!' },
   ] },
-  { title: 'Plans and predictions', description: 'From a cue to a whole sentence.', instructions: W + 'Example: ➕ I / buy a new phone → I’m going to buy a new phone.', items: [
+  { title: 'Plans and predictions', description: 'From a cue to a whole sentence.', instructions: W + 'Example: + I / buy a new phone → I’m going to buy a new phone.', items: [
     { sign: '+', prompt: 'we / paint the kitchen', answer: ["We're going to paint the kitchen.", 'We are going to paint the kitchen.'] },
     { sign: '-', prompt: 'I / eat sweets this month', answer: ["I'm not going to eat sweets this month.", 'I am not going to eat sweets this month.'] },
     { sign: '?', prompt: 'you / watch the final', answer: ['Are you going to watch the final?'] },
@@ -341,7 +341,7 @@ pack('steps-goingto', 'A2', 'Step by step: be going to', ['future', 'going to'],
     ['A', 'Where {are} you going to (stay)?'],
     ['B', 'In a small cabin. {We’re going|We are going} to hike every day.'],
     ['A', 'When are you going to {sleep}? In summer the sun doesn’t go down there!'],
-    ['B', 'I know! {We aren’t going|We are not going|We’re not going} (go, ➖) to need a torch.'],
+    ['B', 'I know! {We aren’t going|We are not going|We’re not going} (go, −) to need a torch.'],
   ], ask: 'Where are you going to go on your next holiday?' });
 
 /* 11 · present perfect: ever / never */
@@ -358,7 +358,7 @@ pack('steps-pp', 'A2', 'Step by step: present perfect (Have you ever…?)', ['pr
     { text: 'They’ve {lived|live|living} here all their lives.' },
     { text: 'Have you {ever|never|yet} met a famous person?', ask: 'Have you ever met a famous person? Who?' },
   ] },
-  { title: 'Life experiences', description: 'From a cue to a whole sentence.', instructions: W + 'Use contractions where you can. Example: ➖ I / see a whale → I’ve never seen a whale. / I haven’t seen a whale.', items: [
+  { title: 'Life experiences', description: 'From a cue to a whole sentence.', instructions: W + 'Use contractions where you can. Example: − I / see a whale → I’ve never seen a whale. / I haven’t seen a whale.', items: [
     { sign: '?', prompt: 'you / ever / ride a camel', answer: ['Have you ever ridden a camel?'] },
     { sign: '+', prompt: 'I / be to Spain three times', answer: ["I've been to Spain three times.", 'I have been to Spain three times.'] },
     { sign: '-', prompt: 'she / never / drive a car', answer: ["She's never driven a car.", 'She has never driven a car.'] },
