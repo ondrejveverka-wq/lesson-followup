@@ -222,9 +222,9 @@ const ADD = {
     items: [
       { text: '___ the delay, the agent found me a seat.', answer: ['despite', 'in spite of'], hint: 'the delay = a noun' },
       { text: '___ the chatbot sounded very sure, the answer was wrong.', answer: ['although', 'even though', 'though'] },
-      { text: '___ using three apps, he still got lost.', answer: ['despite', 'in spite of'], explain: '🗣️ Your turn: Have you ever got lost even with a GPS? What happened?' },
+      { text: '___ using three apps, he still got lost.', answer: ['despite', 'in spite of'], explain: 'Your turn: Have you ever got lost even with a GPS? What happened?' },
       { text: '___ the fact that the answer looked perfect, I checked it.', answer: ['despite', 'in spite of'], explain: 'Only despite / in spite of can take “the fact that”.' },
-      { text: '___ its mistakes, I still rely on the chatbot.', answer: ['despite', 'in spite of'], explain: '🗣️ Your turn: Which tool do you still use, despite its mistakes?' },
+      { text: '___ its mistakes, I still rely on the chatbot.', answer: ['despite', 'in spite of'], explain: 'Your turn: Which tool do you still use, despite its mistakes?' },
       { text: 'I rely on the chatbot ___ I don’t trust it fully.', answer: ['although', 'even though', 'though'] },
       { text: '___ the high price, many people buy this chatbot.', answer: ['despite', 'in spite of'] },
       { text: '___ the rain, the agent found a taxi.', answer: ['despite', 'in spite of'] },
@@ -260,7 +260,7 @@ const ADD = {
       { q: 'AI saves time. ___, it can make us lazy.', options: ['On the other hand', 'Whereas'], answer: 0, explain: 'One thing (AI), two sides.' },
       { q: 'Human translators are slow, ___ translation apps are instant.', options: ['whereas', 'on the other hand'], answer: 0 },
       { img: 'tw/1f5fa.svg', q: 'A GPS is easy to use. ___, it can send you the wrong way.', options: ['On the other hand', 'Whereas'], answer: 0 },
-      { q: 'In my family, my dad trusts AI, ___ my mum never uses it.', options: ['whereas', 'on the other hand'], answer: 0, explain: '🗣️ Your turn: Who in your family trusts technology, and who doesn’t?' },
+      { q: 'In my family, my dad trusts AI, ___ my mum never uses it.', options: ['whereas', 'on the other hand'], answer: 0, explain: 'Your turn: Who in your family trusts technology, and who doesn’t?' },
       { q: 'Chatbots write fast. ___, they invent facts.', options: ['On the other hand', 'Whereas'], answer: 0 },
       { q: 'Paper maps never run out of battery, ___ a GPS shows live traffic.', options: ['whereas', 'on the other hand'], answer: 0 },
       { q: 'Voice assistants understand simple commands well. ___, they often misunderstand long questions.', options: ['On the other hand', 'Whereas'], answer: 0, explain: 'One thing, two sides.' },
@@ -370,7 +370,7 @@ const ADD = {
   'usa-usedto-write': {
     type: 'write', level: 'B2', pack: USA, area: G, tags: TU.concat(['used to']),
     title: 'Then and now: rewrite with used to or didn’t use to',
-    description: 'What has changed in America? ➕ = positive answer, ➖ = negative answer.',
+    description: 'What has changed in America? + = positive answer, − = negative answer.',
     instructions: 'Read the situation. Write the sentence with used to or didn’t use to.',
     items: [
       { sign: '-', prompt: 'In 1800, people walked or rode horses everywhere. Nobody had seen an aeroplane.', start: 'Americans', answer: ['Americans didn’t use to travel by plane.', 'Americans did not use to travel by plane.', 'Americans didn’t use to fly.'] },
@@ -393,7 +393,7 @@ const ADD = {
       { text: '4 April 1968. When he was shot, Martin Luther King ___ (stand) on the balcony of the Lorraine Motel.', answer: 'was standing' },
       { img: 'tw/1f3b7.svg', text: 'The 1920s, New York City. Every night, jazz musicians ___ (play) in clubs from Harlem all the way downtown.', answer: 'were playing' },
       { img: 'tw/1f4c8.svg', text: 'October 1929. When Wall Street collapsed, many people ___ (still / celebrate) the economic boom.', answer: ['were still celebrating', 'still were celebrating'] },
-      { text: '11 September 2001. What ___ (you / do) when you first heard the news?', answer: 'were you doing', explain: '🗣️ Your turn: And you? What were you doing that day?' },
+      { text: '11 September 2001. What ___ (you / do) when you first heard the news?', answer: 'were you doing', explain: 'Your turn: And you? What were you doing that day?' },
       { img: 'tw/1f5e3.svg', text: '28 August 1963. When King delivered his famous speech, the crowd ___ (listen) in complete silence.', answer: ['was listening', 'were listening'] },
       { img: 'tw/1f5f3.svg', text: '4 November 2008. When Obama was announced as the winner, millions of Americans ___ (watch) from their living rooms.', answer: 'were watching' },
       { img: 'tw/2708.svg', text: '7 December 1941. When the Japanese planes arrived at Pearl Harbor, many sailors ___ (sleep). Others were eating breakfast.', answer: 'were sleeping' },

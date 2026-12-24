@@ -77,10 +77,10 @@ Object.assign(window.EXERCISES, {
     description: "Sort the words into four topics.",
     instructions: "Put each word into the right topic.",
     categories: [
-      { name: "Illness 🤒", items: ["fever", "cough", "sore throat", "headache", "flu"] },
-      { name: "Films 🎬", items: ["plot", "villain", "special effects", "horror", "scene"] },
-      { name: "Directions 🧭", items: ["turn left", "go straight on", "across", "behind", "next to"] },
-      { name: "Work 💼", items: ["salary", "deadline", "overtime", "shift", "manager"] },
+      { name: "Illness", items: ["fever", "cough", "sore throat", "headache", "flu"] },
+      { name: "Films", items: ["plot", "villain", "special effects", "horror", "scene"] },
+      { name: "Directions", items: ["turn left", "go straight on", "across", "behind", "next to"] },
+      { name: "Work", items: ["salary", "deadline", "overtime", "shift", "manager"] },
     ],
   },
 

@@ -11,7 +11,7 @@
     st.textContent = '.lf-theme{display:none!important}.ecb-mode{position:fixed;top:10px;right:14px;z-index:60;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:#16264A;color:#F5C842;font-size:19px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;box-shadow:0 4px 14px rgba(0,0,0,.25)}.ecb-mode:hover{transform:scale(1.08)}.ecb-mode:focus-visible{outline:3px solid #F5C842;outline-offset:2px}@media (max-width:700px){.ecb-mode{top:auto;bottom:16px;left:16px;right:auto;width:40px;height:40px}}@media print{.ecb-mode{display:none!important}}';
     document.head.append(st);
     var b = document.createElement('button'); b.type = 'button'; b.className = 'ecb-mode';
-    var paint = function () { var n = H.classList.contains('ecb-night'); b.textContent = n ? '☀' : '☾'; b.title = n ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', n ? 'Switch to light mode' : 'Switch to dark mode'); b.setAttribute('aria-pressed', n); };
+    var paint = function () { var n = H.classList.contains('ecb-night'); b.textContent = ''; b.classList.toggle('to-light', n); b.classList.toggle('to-dark', !n); b.title = n ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', n ? 'Switch to light mode' : 'Switch to dark mode'); b.setAttribute('aria-pressed', n); };
     b.onclick = function () { var n = !H.classList.contains('ecb-night'); H.classList.toggle('ecb-night', n); try { localStorage.setItem('lf-theme', n ? 'dark' : 'light'); } catch (e) {} paint(); };
     paint(); document.body.append(b);
   }

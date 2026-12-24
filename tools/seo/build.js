@@ -909,3 +909,6 @@ ${groups.map(([L, ks]) => `## Exercises ${L}${LEVEL_NAME[L] ? ' (' + LEVEL_NAME[
 `;
 W('llms.txt', llms);
 console.log(`exercise pages ${slugs.length}, lesson pages ${DIG.length}, sitemap urls ${urls.length}`);
+
+/* no emoji anywhere (24 Dec 2026): the build fails when one sneaks in, see tools/check-emoji.js */
+if (require('child_process').spawnSync(process.execPath, [path.join(ROOT, 'tools/check-emoji.js')], { stdio: 'inherit' }).status) process.exitCode = 1;

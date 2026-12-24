@@ -193,8 +193,8 @@ Object.assign(window.EXERCISES, {
     title: "Would you rent it?",
     description: "Is the word good news or bad news for a flat?",
     categories: [
-      { name: "Good news 👍", items: ["spacious", "well-maintained", "fully equipped", "renovated", "snug"] },
-      { name: "Bad news 👎", items: ["run-down", "cramped", "damp", "shabby"] },
+      { name: "Good news", items: ["spacious", "well-maintained", "fully equipped", "renovated", "snug"] },
+      { name: "Bad news", items: ["run-down", "cramped", "damp", "shabby"] },
     ],
   },
 });

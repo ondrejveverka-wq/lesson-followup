@@ -109,15 +109,15 @@
         const cb = h('input'); cb.type = 'checkbox'; cb.value = x.id; cb.checked = i < 6;
         const t = h('span', 'pltx');
         t.append(h('b', '', x.e.title), h('small', '', `${x.e.level || ''} · ${TYPE_NAME[x.e.type] || x.e.type} · ${x.e.pack || ''}`));
-        const pv = h('button', 'pltry plpv', '👁 Preview'); pv.type = 'button'; pv.onclick = () => preview(x.id);
+        const pv = h('button', 'pltry plpv ic ic-eye', 'Preview'); pv.type = 'button'; pv.onclick = () => preview(x.id);
         const try_ = h('a', 'pltry', 'Try ↗'); try_.href = 'play.html?e=' + encodeURIComponent(x.id); try_.target = '_blank'; try_.rel = 'noopener';
         lab.append(cb, t); li.append(lab, pv, try_); ol.append(li);
       });
       res.append(ol);
-      const mk = h('button', 'btn go', '🔗 Make the link');
+      const mk = h('button', 'btn go ic ic-link', 'Make the link');
       mk.onclick = () => {
         const ids = [...ol.querySelectorAll('input:checked')].map((c) => c.value);
-        if (!ids.length) { mk.textContent = 'Tick at least one exercise'; setTimeout(() => (mk.textContent = '🔗 Make the link'), 1600); return; }
+        if (!ids.length) { mk.textContent = 'Tick at least one exercise'; setTimeout(() => (mk.textContent = 'Make the link'), 1600); return; }
         const url = base + '?p=' + ids.map(encodeURIComponent).join(',') + '&t=' + encodeURIComponent(v.slice(0, 80));
         const show = (u, note) => {
           out.hidden = false;
@@ -133,7 +133,7 @@
           TCH.createShare({ kind: 'playlist', title: 'Playlist: ' + v.slice(0, 80), url })
             .then((j) => show(url + '&h=' + j.share.code, 'Students\' results from this link come to your e-mail. <a href="' + TCH.pageUrl + '">Your homework links</a>'))
             .catch((e) => show(url, 'This link works, but results will not come to you: ' + e.message.replace(/[<>&]/g, '')))
-            .then(() => { mk.disabled = false; mk.textContent = '🔗 Make the link'; });
+            .then(() => { mk.disabled = false; mk.textContent = 'Make the link'; });
         } else show(url);
       };
       res.append(mk);
