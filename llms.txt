@@ -667,14 +667,14 @@ Good to know:
 - [In the middle of something](https://lessonfollowup.com/practice/e/pastcont-interrupted-quiz.html): Multiple choice, Past continuous. Past continuous for the longer action, past simple for the short one.
 - [You are a teacher, aren’t you?](https://lessonfollowup.com/practice/e/tags-a2-quiz.html): Multiple choice, Question tags. A positive sentence gets a negative tag, a negative sentence a positive tag.
 - [Question tags: write the tag](https://lessonfollowup.com/practice/e/tags-a2-gap.html): Gap fill, Question tags. Write only the tag, for example: isn't it
-- [Accounting words: what do they mean?](https://lessonfollowup.com/practice/e/acc-words-a2-quiz.html): Multiple choice, Accounting and finance. Money in, money out. Choose the best word.
-- [Accounting words: match the meaning](https://lessonfollowup.com/practice/e/acc-words-a2-match.html): Matching, Accounting and finance. Match each word with its meaning.
-- [Invoices: fill the gap](https://lessonfollowup.com/practice/e/acc-invoice-a2-gap.html): Gap fill, Accounting and finance. Write one word.
-- [At the accountant’s office: a new client](https://lessonfollowup.com/practice/e/acc-office-a2-dialogue.html): Conversation, Accounting and finance. Mr Dvořák has a small shop. He asks an accountant for help. A is the accountant, B is Mr Dvořák.
-- [Build the sentence: money at work](https://lessonfollowup.com/practice/e/acc-sentences-a2-order.html): Word order, Accounting and finance. Put the words in order.
-- [Money words: choose the right form](https://lessonfollowup.com/practice/e/acc-mistakes-a2-circle.html): Choose the right form, Accounting and finance. Tap the right form.
-- [The shoebox](https://lessonfollowup.com/practice/e/story-shoebox-a2.html): Reading, Accounting and finance. Eva has a small business. All her papers are in a shoebox. Then the tax office writes to her.
-- [A day with an accountant](https://lessonfollowup.com/practice/e/listen-accountant-day-a2.html): Listening, Accounting and finance. Hana is an accountant. She tells us about a normal day in her office.
+- [Your first accounting lessons: what do the words mean?](https://lessonfollowup.com/practice/e/acc-words-a2-quiz.html): Multiple choice, Accounting and finance. Words from the first weeks of an accounting course. Choose the best answer.
+- [First-year accounting words: match the meaning](https://lessonfollowup.com/practice/e/acc-words-a2-match.html): Matching, Accounting and finance. Match each word with its meaning.
+- [Studying accounting: fill the gap](https://lessonfollowup.com/practice/e/acc-study-a2-gap.html): Gap fill, Accounting and finance. Write one word.
+- [Before the exam: debit and credit](https://lessonfollowup.com/practice/e/acc-exam-a2-dialogue.html): Conversation, Accounting and finance. Jana and Tomáš study accounting. The exam is tomorrow. A is Jana, B is Tomáš.
+- [Build the sentence: a student’s week](https://lessonfollowup.com/practice/e/acc-sentences-a2-order.html): Word order, Accounting and finance. Put the words in order.
+- [Student English: choose the right form](https://lessonfollowup.com/practice/e/acc-mistakes-a2-circle.html): Choose the right form, Accounting and finance. Tap the right form.
+- [The trial balance that did not balance](https://lessonfollowup.com/practice/e/story-trial-balance-a2.html): Reading, Accounting and finance. Petra studies accounting. In her first exam, the numbers do not agree. She has twenty minutes to find the mistake.
+- [My first week at accounting school](https://lessonfollowup.com/practice/e/listen-first-week-a2.html): Listening, Accounting and finance. Hana started to study accounting at university. She tells us about her first week.
 
 ## Exercises B1 (intermediate)
 - [Phrasal verbs](https://lessonfollowup.com/practice/e/phrasal-verbs.html): Matching. Match each phrasal verb with its meaning.
@@ -938,14 +938,14 @@ Good to know:
 - [Common mistakes: since and for](https://lessonfollowup.com/practice/e/ppc-mistakes-circle.html): Choose the right form, Present perfect continuous. Choose the right form. A mistake many Czech speakers make.
 - [Common mistakes: was doing](https://lessonfollowup.com/practice/e/pastcont-mistakes-circle.html): Choose the right form, Past continuous. Choose the right form. A mistake many Czech speakers make.
 - [Financial statements and key terms](https://lessonfollowup.com/practice/e/acc-reports-b1-quiz.html): Multiple choice, Accounting and finance. Choose the best word.
-- [A month in the accounts department](https://lessonfollowup.com/practice/e/acc-monthly-b1-gap.html): Gap fill, Accounting and finance. Write one word.
 - [Accounting terms: match the meaning](https://lessonfollowup.com/practice/e/acc-terms-b1-match.html): Matching, Accounting and finance. Match each term with its meaning.
-- [Month-end: two colleagues check the numbers](https://lessonfollowup.com/practice/e/acc-closing-b1-dialogue.html): Conversation, Accounting and finance. Jana and Petr work in the accounts department. It is the last day of the month. A is Jana, B is Petr.
-- [Build the sentence: reports and deadlines](https://lessonfollowup.com/practice/e/acc-sentences-b1-order.html): Word order, Accounting and finance. Put the words in order.
 - [Accounting English: typical Czech mistakes](https://lessonfollowup.com/practice/e/acc-mistakes-b1-circle.html): Choose the right form, Accounting and finance. Tap the right form.
-- [Say it: money at work](https://lessonfollowup.com/practice/e/acc-speak-b1.html): Speaking, Accounting and finance. You work with invoices and payments. Say it clearly and politely.
-- [The wrong number](https://lessonfollowup.com/practice/e/story-wrong-number-b1.html): Reading, Accounting and finance. Martin finds an odd payment in the books on the last day of the quarter. One small number changes his week.
-- [Year-end at the finance department](https://lessonfollowup.com/practice/e/listen-year-end-b1.html): Listening, Accounting and finance. Daniel talks about the busiest time of the year for a finance team and what he has learnt from it.
+- [Double-entry bookkeeping: fill the gap](https://lessonfollowup.com/practice/e/acc-doubleentry-b1-gap.html): Gap fill, Accounting and finance. Write one word.
+- [In the seminar: a journal entry](https://lessonfollowup.com/practice/e/acc-seminar-b1-dialogue.html): Conversation, Accounting and finance. The tutor asks Anna to record a transaction in front of the class. A is the tutor, B is Anna.
+- [Build the sentence: assignments and exams](https://lessonfollowup.com/practice/e/acc-sentences-b1-order.html): Word order, Accounting and finance. Put the words in order.
+- [Say it: an accounting student’s day](https://lessonfollowup.com/practice/e/acc-speak-b1.html): Speaking, Accounting and finance. You are a student of accounting. Say it clearly and politely.
+- [The invoice that was paid twice](https://lessonfollowup.com/practice/e/story-internship-b1.html): Reading, Accounting and finance. Martin studies accounting and starts an internship in a small firm. In week one, a bank statement does not match the books.
+- [How I prepare for an accounting exam](https://lessonfollowup.com/practice/e/listen-exam-prep-b1.html): Listening, Accounting and finance. Daniel is in his third year of accounting. He gives advice on how to prepare for exams.
 
 ## Exercises B2 (upper-intermediate)
 - [Everyday idioms](https://lessonfollowup.com/practice/e/everyday-idioms.html): Matching. Match the idiom with what it means.
@@ -1107,12 +1107,12 @@ Good to know:
 - [Accounting concepts: choose the best answer](https://lessonfollowup.com/practice/e/acc-concepts-b2-quiz.html): Multiple choice, Accounting and finance. Choose the best word or phrase.
 - [Reporting and audit: fill the gap](https://lessonfollowup.com/practice/e/acc-reporting-b2-gap.html): Gap fill, Accounting and finance. Write one word.
 - [Advanced accounting terms: match the definition](https://lessonfollowup.com/practice/e/acc-terms-b2-match.html): Matching, Accounting and finance. Match each term with its meaning.
-- [The auditor asks questions](https://lessonfollowup.com/practice/e/acc-audit-b2-dialogue.html): Conversation, Accounting and finance. An auditor visits a company and talks to the finance manager. A is the auditor, B is the finance manager.
 - [Build the sentence: reports and controls](https://lessonfollowup.com/practice/e/acc-sentences-b2-order.html): Word order, Accounting and finance. Put the words in order.
 - [Accounting English: false friends and traps](https://lessonfollowup.com/practice/e/acc-mistakes-b2-circle.html): Choose the right form, Accounting and finance. Tap the right form.
 - [Accounting phrases in use](https://lessonfollowup.com/practice/e/acc-phrases-b2-flip.html): Flip cards, Accounting and finance. Read the phrase, say it in your own words, then flip the card.
-- [Profitable, and broke](https://lessonfollowup.com/practice/e/story-cash-b2.html): Reading, Accounting and finance. Lucie’s small factory had its best year ever. In March, it almost closed. How can a profitable company run out of money?
-- [My first audit](https://lessonfollowup.com/practice/e/listen-audit-b2.html): Listening, Accounting and finance. A young auditor talks about his first week checking the accounts of a family firm, and what surprised him.
+- [The oral exam: accruals and depreciation](https://lessonfollowup.com/practice/e/acc-oral-b2-dialogue.html): Conversation, Accounting and finance. A student answers the examiner’s questions. A is the examiner, B is the student.
+- [Profitable, and broke](https://lessonfollowup.com/practice/e/story-cash-b2.html): Reading, Accounting and finance. A case study, as you might read in a lecture: Lucie’s small factory had its best year ever. In March, it almost closed. How can a profitable company run out of money?
+- [A lecture: why double entry still matters](https://lessonfollowup.com/practice/e/listen-lecture-b2.html): Listening, Accounting and finance. A short extract from a first-year lecture: why accountants still use a system that is more than five hundred years old.
 
 ## Exercises C1 (advanced)
 - [C1 linking phrases](https://lessonfollowup.com/practice/e/c1-link-quiz.html): Multiple choice, C1 Speaking: Linking & Interaction. Choose the most natural C1 phrase.

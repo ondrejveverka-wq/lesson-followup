@@ -2,11 +2,13 @@
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../..');
-const { PACK, TERMS, X, STORIES, LISTEN } = require('./source.js');
+const S = require('./source.js'), ST = require('./student.js');
+const { PACK, TERMS } = S, X = S.X.concat(ST.X), STORIES = ST.STORIES, LISTEN = ST.LISTEN;
 const out = {}, cz = {};
 const addCz = (k, v) => { if (k && v) cz[k] = v; };
 const opts = (o) => o.forEach((x) => { if (TERMS[x]) cz[x] = TERMS[x]; });
 const DEF = {
+  'something a company owns that has value': 'něco, co firma vlastní a má to hodnotu', 'money a company owes': 'peníze, které firma dluží', 'money that comes in': 'peníze, které přicházejí', 'money that goes out': 'peníze, které odcházejí', 'what is left when you take the expenses from the income': 'co zbyde, když od příjmů odečtete výdaje', 'the book with all the accounts of a company': 'kniha se všemi účty firmy',
   'a bill you send to a customer': 'účet, který posíláte zákazníkovi', 'proof that you paid': 'doklad o zaplacení', 'money you get from your job every month': 'peníze, které dostáváte za práci každý měsíc',
   'a lower price': 'nižší cena', 'the last day to do something': 'poslední den, kdy něco musíte udělat', 'a plan for how much money you will spend': 'plán, kolik peněz utratíte',
   'the total amount of sales in a period': 'celková částka tržeb za období', 'before tax and other costs are taken off': 'před odečtením daní a dalších nákladů', 'after tax and other costs are taken off': 'po odečtení daní a dalších nákladů',
@@ -15,7 +17,7 @@ const DEF = {
   'money or a duty that a company owes': 'peníze nebo povinnost, které firma dluží', 'a regular business cost that is not linked to one product, such as rent': 'pravidelný provozní náklad nespojený s jedním výrobkem, např. nájem',
   'the records that show how a figure was reached': 'záznamy, které ukazují, jak se k číslu došlo', 'removing a debt from the books because it will not be paid': 'odstranění dluhu z účetnictví, protože nebude zaplacen', 'not able to pay debts when they are due': 'neschopný platit dluhy, když jsou splatné',
 };
-const WORDS = { 'turnover': 'obrat', 'gross': 'hrubý', 'net': 'čistý', 'payroll': 'mzdy', 'refund': 'vrácení peněz', 'ledger': 'hlavní kniha', 'accrual': 'časové rozlišení', 'depreciation': 'odpisy', 'liability': 'závazek, pasivum', 'overhead': 'režijní náklady', 'audit trail': 'auditní stopa', 'write-off': 'odpis (pohledávky)', 'insolvent': 'platebně neschopný', 'budget': 'rozpočet', 'deadline': 'termín', 'salary': 'plat', 'discount': 'sleva', 'invoice': 'faktura', 'receipt': 'účtenka', 'VAT': 'DPH' };
+const WORDS = { 'asset': 'majetek, aktivum', 'liability': 'závazek, pasivum', 'income': 'příjem, výnos', 'expense': 'náklad, výdaj', 'profit': 'zisk',  'turnover': 'obrat', 'gross': 'hrubý', 'net': 'čistý', 'payroll': 'mzdy', 'refund': 'vrácení peněz', 'ledger': 'hlavní kniha', 'accrual': 'časové rozlišení', 'depreciation': 'odpisy', 'liability': 'závazek, pasivum', 'overhead': 'režijní náklady', 'audit trail': 'auditní stopa', 'write-off': 'odpis (pohledávky)', 'insolvent': 'platebně neschopný', 'budget': 'rozpočet', 'deadline': 'termín', 'salary': 'plat', 'discount': 'sleva', 'invoice': 'faktura', 'receipt': 'účtenka', 'VAT': 'DPH' };
 Object.assign(TERMS, WORDS);
 for (const e of X) {
   const { id, type, level, pack, area, tags, title, description } = e; const o = { type, level, pack, area, tags, title, description };
