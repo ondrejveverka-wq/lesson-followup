@@ -2130,7 +2130,7 @@ function startIndex() {
   /* three layers to search: name and tags (best), description, then the sentences inside */
   const hay = new Map(entries.map(([slug, ex]) => [slug, [
     fold([ex.title, ex.pack, ex._tags.join(' '), ex.topic, ex.from].join(' · ')),
-    fold([ex.description, ex.instructions, TYPES[ex.type], ex.kind, ex.words, ex.level].join(' · ')),
+    fold([ex.description, ex.instructions, TYPES[ex.type], ex.kind, ex.type === 'drill' ? 'missing letters add letters complete the word spelling listen and write type translate flashcards vocabulary drill' : '', ex.words, ex.level].join(' · ')),
     fold([JSON.stringify(ex.prompts || ''), JSON.stringify(ex.items || ex.pairs || ex.cards || ex.categories || '').replace(/img:[^"]*/g, '')].join(' ')),
   ]]));
   const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -2171,10 +2171,16 @@ function startIndex() {
         /* 22 Dec 2026 card: own type icon on a tile, one quiet kind-and-level line, Like/Dislike + plays below */
         const ic = el('span', 'ex-ic'); ic.setAttribute('aria-hidden', 'true');
         ic.append(Object.assign(el('img'), { src: '../assets/icons/' + (CARD_ICON[ex.type] || 'doc') + '.svg', alt: '', width: 32, height: 32, loading: 'lazy' }));
+        if (window.lfArt) { const art = el('div', 'ex-art t-' + ex.type); art.setAttribute('aria-hidden', 'true'); art.innerHTML = window.lfArt(ex.type, ex.kind); a.prepend(art); a.classList.add('hasart'); }
         const body = el('div', 'ex-b');
         const lvl = ex.level ? (ex.lvl || ex.level) : '';
         body.append(el('p', 'ex-k', (ex.type === 'lessonex' ? 'From a lesson · ' + ex.kind : TYPES[ex.type]) + (lvl ? ' · ' + lvl : '')), el('h2', '', ex.title), el('p', 'ex-d', ex.description || ''));
-        if (ex.from) body.append(el('p', 'packtag', 'In the lesson: ' + ex.from));
+        if (ex.type === 'drill') {
+          /* what you will do, shown as small icon pills (his ask 25 Dec: understand at a glance) */
+          const ts = el('div', 'tasks'); ts.setAttribute('aria-label', 'Tasks inside');
+          [['quiz', 'Pick'], ['gap', 'Missing letters'], ['listen', 'Listen'], ['write', 'Type']].forEach(([i, t]) => { const c = el('span', 'task'); c.append(Object.assign(el('img'), { src: '../assets/icons/' + i + '.svg', alt: '', width: 16, height: 16, loading: 'lazy' })); if (i === 'gap') { c.append(el('span', 'pre', 'Missing '), 'letters'); c.setAttribute('aria-label', 'Missing letters'); } else c.append(t); ts.append(c); });
+          body.append(ts);
+        } else if (ex.from) body.append(el('p', 'packtag', 'In the lesson: ' + ex.from));
         else if (ex.pack) body.append(el('p', 'packtag', ex.pack));
         if (ex.topic) body.append(el('p', 'packtag', 'Whole digital lesson · ' + ex.topic));
         const tg = [ex.area === 'grammar' ? 'grammar' : ex.area === 'vocab' ? 'vocabulary' : null].concat(ex._tags).filter(Boolean);

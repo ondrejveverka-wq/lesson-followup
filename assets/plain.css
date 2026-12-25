@@ -490,3 +490,26 @@ html body .filters .jt{min-height:36px;padding:6px 12px;border-radius:10px;borde
 html body .filters .sk.zero,html body .filters .lvrow .fbtn.zero{opacity:.45}
 html.ecb-night body .filters .achip,html.ecb-night body .filters .jt{background:#101C36;color:#F2E6CA;border-color:#8A7236}
 html.ecb-night body .filters .achip.clear{background:transparent}
+html body .ex .tasks{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 2px}
+html body .ex .task{display:inline-flex;align-items:center;gap:5px;min-height:26px;padding:3px 9px;border-radius:999px;background:rgba(245,200,66,.28);color:inherit;font:700 12px "DM Sans",Inter,system-ui,sans-serif}
+html body .ex .task img{width:16px;height:16px}
+/* 25 Dec 2026: card pictures (practice/card-art.js): each type has its own drawing and tint, so you see what you will do */
+html body .list .ex.hasart .ex-ic{display:none}
+html body .list .ex .ex-art{align-self:stretch;margin:-12px -12px 4px;border-radius:12px 12px 0 0;background:var(--ta,#F4ECDB);overflow:hidden;line-height:0}
+html body .list .ex .ex-art .cart{display:block;width:100%;height:auto;max-height:84px}
+@media (min-width:641px){html body .list .ex .ex-art{margin:-16px -16px 6px}html body .list .ex .ex-art .cart{max-height:100px}}
+.cart .p{fill:#fff}.cart .i{fill:#22345E}.cart .y{fill:#F5C842}.cart .g{fill:#C9CED8}
+.cart .s{fill:none;stroke-linecap:round;stroke-linejoin:round}.cart .s.i{stroke:#22345E}.cart .s.y{stroke:#E0A91B}.cart .s.g{stroke:#9AA3B5}
+.ex-art.t-quiz{--ta:#FBE7B8}.ex-art.t-gap{--ta:#DCEBF7}.ex-art.t-match{--ta:#E3F0DC}.ex-art.t-flip{--ta:#F6DDE3}.ex-art.t-wheel{--ta:#F7E4C8}.ex-art.t-sort{--ta:#E5E0F5}.ex-art.t-order{--ta:#D9F0EC}.ex-art.t-memory{--ta:#F3E0F0}.ex-art.t-speak{--ta:#FBE0D2}.ex-art.t-circle{--ta:#F7EBC4}.ex-art.t-write{--ta:#E7EDF7}.ex-art.t-dialogue{--ta:#FBE0D2}.ex-art.t-listen,.ex-art.t-spell{--ta:#D7E8F5}.ex-art.t-drill{--ta:#F5DFC0}.ex-art.t-story{--ta:#E9DFCB}.ex-art.t-lessonex,.ex-art.t-lesson{--ta:#EAE4D6}
+html.ecb-night body .list .ex .ex-art{background:#1B2B4F}
+html.ecb-night .cart .p{fill:#2E4272}
+html.ecb-night .cart .i{fill:#F2E6CA}html.ecb-night .cart .g{fill:#55648A}html.ecb-night .cart .s.i{stroke:#F2E6CA}html.ecb-night .cart .s.g{stroke:#6F7EA3}
+html body .list .ex.hasart .ex-ic{display:none!important}
+html body .list .ex .ex-art{flex:none;width:calc(100% + 24px);border-radius:17px 17px 0 0}
+@media (min-width:641px){html body .list .ex .ex-art{width:calc(100% + 32px)}}
+html body .list .ex .ex-art .cart{height:84px;max-height:none}
+@media (min-width:641px){html body .list .ex .ex-art .cart{height:100px;max-height:none}}
+.cart .bl{fill:#fff;stroke:#E0A91B;stroke-width:3;stroke-dasharray:5 4}
+html.ecb-night .cart .bl{fill:#2E4272}
+@media (max-width:640px){html body .ex .tasks{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:100%}html body .ex .task{font-size:12px;padding:3px 6px;min-width:0;white-space:nowrap}}
+@media (max-width:640px){html body .ex .task .pre{display:none}}
