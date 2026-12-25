@@ -1626,8 +1626,10 @@ function startPlayer() {
   /* 22 Dec 2026 (focus layout): the pills (back, Czech help, start again, share, QR, present, like) sit ABOVE the exercise; the page opens scrolled to the exercise, so scrolling up shows them and scrolling down shows the footer */
   /* 25 Dec 2026: B1 and higher get "I don't know the words": opens the Word Drill with the words of this exercise */
   let dkb = el('span');
-  if (/^(B1|B2|C1|C2)/.test(ex.level || '') && !['spell', 'speak', 'wheel', 'drill'].includes(ex.type) && !hwCode && !ex.ai && !ex.mine) {
-    dkb = el('button', 'btn ghost ic ic-unsure'); dkb.innerHTML = '<span class="lbl">I don\'t know the words</span>'; dkb.setAttribute('aria-label', 'I don\'t know the words');
+  const vocabType = ['match', 'flip', 'memory'].includes(ex.type), hard = /^(B1|B2|C1|C2)/.test(ex.level || '');
+  if ((hard || vocabType) && !['spell', 'speak', 'wheel', 'drill'].includes(ex.type) && !hwCode && !ex.ai && !ex.mine) {
+    const lab = vocabType ? 'Drill these words' : 'I don\'t know the words';
+    dkb = el('button', 'btn ghost ic ic-unsure'); dkb.innerHTML = '<span class="lbl">' + lab + '</span>'; dkb.setAttribute('aria-label', lab);
     dkb.onclick = () => { location.href = new URL('drill.html?e=' + encodeURIComponent(slug), document.baseURI).href; };
     dkb.title = 'Practise the words of this exercise first, in a short Word Drill';
   }

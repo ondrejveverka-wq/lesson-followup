@@ -124,8 +124,18 @@
      step 0 (recognise): en>cz pick | listen>cz pick
      step 1 (recall):    cz>en pick | spelling pick (which spelling is right)
      step 2 (produce):   cz>en type | missing letters | listen and write */
-  var CAN_SPEAK = !!(window.speechSynthesis && window.SpeechSynthesisUtterance);
-  function speak(t) { try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; u.rate = 0.85; speechSynthesis.speak(u); } catch (e) {} }
+  var CAN_SPEAK = true;
+  /* recorded voice (practice/audio/words/<slug>.mp3, made with tools/audio/build_words.py); the browser voice only if the recording is missing */
+  var VOICE = null;
+  function wslug(w) { return String(w).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+  function speakBrowser(t) { try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; u.rate = 0.85; speechSynthesis.speak(u); } catch (e) {} }
+  function speak(t) {
+    try {
+      if (VOICE) VOICE.pause(); VOICE = new Audio(new URL('audio/words/' + wslug(t) + '.mp3', document.baseURI.replace(/\/e\/[^\/]*$/, '/')).href);
+      VOICE.onerror = function () { speakBrowser(t); };
+      var pr = VOICE.play(); if (pr && pr.catch) pr.catch(function () { if (VOICE && VOICE.error) speakBrowser(t); });
+    } catch (e) { speakBrowser(t); }
+  }
   var VARS = [['pick-cz', 'pick-cz'].concat(CAN_SPEAK ? ['listen-cz'] : []), ['pick-en', 'spell-pick'], ['type'].concat(['gaps', 'gaps'], CAN_SPEAK ? ['listen-type'] : [])];
   function misspell(w) {
     var out = {}, L = w.split(''), tries = 0, v = 'aeiou';
