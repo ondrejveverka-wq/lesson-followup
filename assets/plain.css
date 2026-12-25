@@ -445,3 +445,16 @@ html:not(#z):not(#z) body a.np-level .np-new{box-shadow:0 0 0 3px rgba(245,200,6
 html:not(#z):not(#z) body .newpills.one.first{margin:12px 0 0}
 @media (max-width:560px){html:not(#z):not(#z) body a.np-level .np-lvl{width:42px;height:34px}html:not(#z):not(#z) body a.np-level .np-t{font-size:17px}}
 @media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body a.np-level::after{animation:none;display:none}}
+
+/* 25 Dec 2026: four main skill choices, finer filters behind "More filters" on every screen */
+html body .filters .skills{display:grid;grid-template-columns:repeat(5,auto);gap:8px;margin:10px 0 4px;justify-content:start}
+html body .filters .sk{min-height:40px;padding:8px 16px;border-radius:999px;border:1.5px solid #D9B968;background:#FBF3DD;color:#0E1A33;font:700 15px "DM Sans",Inter,system-ui,sans-serif;cursor:pointer}
+html body .filters .sk.on{background:#F5C842;border-color:#C99A1E}
+html.ecb-night body .filters .sk{background:#101C36;color:#F2E6CA;border-color:#8A7236}
+html.ecb-night body .filters .sk.on{background:#F5C842;color:#0E1A33}
+html body .filters .ftoggle{display:inline-flex;justify-self:start;align-self:start;width:max-content;align-items:center;min-height:40px;margin:6px 0 4px;padding:8px 16px;border-radius:999px;border:1.5px dashed #D9B968;background:transparent;color:#0E1A33;font:700 14px "DM Sans",Inter,system-ui,sans-serif;cursor:pointer}
+html body .filters .ftoggle::after{content:"";width:7px;height:7px;margin-left:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+html body .filters .ftoggle[aria-expanded="true"]::after{transform:rotate(-135deg) translateY(-2px)}
+html.ecb-night body .filters .ftoggle{color:#F2E6CA;border-color:#8A7236}
+html body .filters:not(.fopen) .fwrap{display:none}
+@media (max-width:640px){html body .filters .skills{grid-template-columns:repeat(2,1fr)}html body .filters .sk:first-child{grid-column:1/-1}}
