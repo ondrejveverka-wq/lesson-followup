@@ -2264,18 +2264,17 @@ function startIndex() {
     filters.append(row);
   }
   /* 25 Dec 2026: four big choices always visible, the other filters fold behind one "More filters" button on every screen */
-  { const rows = [...filters.querySelectorAll('.frow')]; const wrap = el('div', 'fwrap'); rows.forEach((r) => wrap.append(r)); filters.append(wrap);
+  { const allRows = [...filters.querySelectorAll('.frow')]; const lvRow = allRows[0]; lvRow.classList.add('lvrow'); lvRow.setAttribute('role', 'group'); lvRow.setAttribute('aria-label', 'Level'); const rows = allRows.slice(1); const wrap = el('div', 'fwrap'); rows.forEach((r) => wrap.append(r)); filters.append(wrap);
     const sk = el('div', 'skills'); sk.setAttribute('role', 'group'); sk.setAttribute('aria-label', 'What do you want to practise?');
     [['all', 'All'], ['vocab', 'Vocabulary'], ['listen', 'Listening'], ['grammar', 'Grammar'], ['read', 'Reading']].forEach(([k, label]) => {
       const b = el('button', 'sk' + (k === 'all' ? ' on' : ''), label); b.type = 'button';
       b.onclick = () => { skill = k; sk.querySelectorAll('.sk').forEach((x) => x.classList.toggle('on', x === b)); render(); };
       sk.append(b);
     });
-    const tg = el('button', 'ftoggle', 'More filters'); tg.type = 'button'; tg.setAttribute('aria-expanded', 'false'); srow.after(sk); sk.after(tg);
+    const tg = el('button', 'ftoggle', 'More filters'); tg.type = 'button'; tg.setAttribute('aria-expanded', 'false'); srow.after(sk); sk.after(lvRow); lvRow.after(tg);
     const upd = () => { const n = rows.filter((r) => { const on = r.querySelector('.fbtn.on'); const sl = r.querySelector('select'); return sl ? sl.value !== 'all' : on && on !== r.querySelector('.fbtn'); }).length; tg.textContent = 'More filters' + (n ? ' (' + n + ')' : ''); };
     tg.onclick = () => { const o = filters.classList.toggle('fopen'); tg.setAttribute('aria-expanded', o); };
-    filters.addEventListener('click', upd); filters.addEventListener('change', upd); upd();
-    if (level !== 'all') { filters.classList.add('fopen'); tg.setAttribute('aria-expanded', 'true'); } }
+    filters.addEventListener('click', upd); filters.addEventListener('change', upd); upd(); }
   render();
   const credit = el('p', 'credit');
   credit.append('Photos: ');
