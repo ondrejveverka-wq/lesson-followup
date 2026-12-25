@@ -2130,7 +2130,7 @@ function startIndex() {
   /* three layers to search: name and tags (best), description, then the sentences inside */
   const hay = new Map(entries.map(([slug, ex]) => [slug, [
     fold([ex.title, ex.pack, ex._tags.join(' '), ex.topic, ex.from].join(' · ')),
-    fold([ex.description, ex.instructions, TYPES[ex.type], ex.kind, ex.words, ex.level].join(' · ')),
+    fold([ex.description, ex.instructions, TYPES[ex.type], ex.kind, ex.type === 'drill' ? 'missing letters add letters complete the word spelling listen and write type translate flashcards vocabulary drill' : '', ex.words, ex.level].join(' · ')),
     fold([JSON.stringify(ex.prompts || ''), JSON.stringify(ex.items || ex.pairs || ex.cards || ex.categories || '').replace(/img:[^"]*/g, '')].join(' ')),
   ]]));
   const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -2154,7 +2154,12 @@ function startIndex() {
     document.querySelectorAll('.morewrap').forEach((m) => m.remove());
     const plain = query.split(/[\s\/,;+&]+/).filter((w) => w && !SEARCH_SKIP.has(w));
     const words = plain.map(finder), raw = plain.slice().sort().join(' ');
-    const pool = entries.filter(([, ex]) => (type === 'all' || ex.type === type || (type === 'listen' && (ex.type === 'spell' || (ex.type === 'lessonex' && /listen/i.test(ex.kind || ''))))) && (level === 'all' || ex.level === level) && (biz === 'all' || (biz === 'biz' ? busy(ex) : !busy(ex))) && (pack === 'all' || ex.pack === pack) && (skill === 'all' || SKILLS[skill](ex)));
+    const pass = (ex, skip) => (type === 'all' || ex.type === type || (type === 'listen' && (ex.type === 'spell' || (ex.type === 'lessonex' && /listen/i.test(ex.kind || ''))))) && (skip === 'level' || level === 'all' || ex.level === level) && (biz === 'all' || (biz === 'biz' ? busy(ex) : !busy(ex))) && (pack === 'all' || ex.pack === pack) && (skip === 'skill' || skill === 'all' || SKILLS[skill](ex));
+    const pool = entries.filter(([, ex]) => pass(ex));
+    /* 25 Dec 2026: numbers on the big choices follow the search and the other filters, so you see where the exercises are before you tap */
+    const hits = (skip) => entries.filter(([slug, ex]) => pass(ex, skip) && scoreOf(slug, ex, words, raw, false) > 0);
+    if (window.lfCounts) window.lfCounts(hits('skill'), hits('level'));
+    if (window.lfChips) window.lfChips(plain);
     const rank = (any) => pool.map(([slug, ex], i) => [slug, ex, scoreOf(slug, ex, words, raw, any), i]).filter((x) => x[2] > 0).sort((x, y) => y[2] - x[2] || x[3] - y[3]);
     let shown = rank(false), near = false;
     if (!shown.length && words.length > 1) { shown = rank(true).slice(0, 40); near = shown.length > 0; }
@@ -2166,10 +2171,16 @@ function startIndex() {
         /* 22 Dec 2026 card: own type icon on a tile, one quiet kind-and-level line, Like/Dislike + plays below */
         const ic = el('span', 'ex-ic'); ic.setAttribute('aria-hidden', 'true');
         ic.append(Object.assign(el('img'), { src: '../assets/icons/' + (CARD_ICON[ex.type] || 'doc') + '.svg', alt: '', width: 32, height: 32, loading: 'lazy' }));
+        if (window.lfArt) { const art = el('div', 'ex-art t-' + ex.type); art.setAttribute('aria-hidden', 'true'); art.innerHTML = window.lfArt(ex.type, ex.kind); a.prepend(art); a.classList.add('hasart'); }
         const body = el('div', 'ex-b');
         const lvl = ex.level ? (ex.lvl || ex.level) : '';
         body.append(el('p', 'ex-k', (ex.type === 'lessonex' ? 'From a lesson · ' + ex.kind : TYPES[ex.type]) + (lvl ? ' · ' + lvl : '')), el('h2', '', ex.title), el('p', 'ex-d', ex.description || ''));
-        if (ex.from) body.append(el('p', 'packtag', 'In the lesson: ' + ex.from));
+        if (ex.type === 'drill') {
+          /* what you will do, shown as small icon pills (his ask 25 Dec: understand at a glance) */
+          const ts = el('div', 'tasks'); ts.setAttribute('aria-label', 'Tasks inside');
+          [['quiz', 'Pick'], ['gap', 'Missing letters'], ['listen', 'Listen'], ['write', 'Type']].forEach(([i, t]) => { const c = el('span', 'task'); c.append(Object.assign(el('img'), { src: '../assets/icons/' + i + '.svg', alt: '', width: 16, height: 16, loading: 'lazy' })); if (i === 'gap') { c.append(el('span', 'pre', 'Missing '), 'letters'); c.setAttribute('aria-label', 'Missing letters'); } else c.append(t); ts.append(c); });
+          body.append(ts);
+        } else if (ex.from) body.append(el('p', 'packtag', 'In the lesson: ' + ex.from));
         else if (ex.pack) body.append(el('p', 'packtag', ex.pack));
         if (ex.topic) body.append(el('p', 'packtag', 'Whole digital lesson · ' + ex.topic));
         const tg = [ex.area === 'grammar' ? 'grammar' : ex.area === 'vocab' ? 'vocabulary' : null].concat(ex._tags).filter(Boolean);
@@ -2274,7 +2285,53 @@ function startIndex() {
     const tg = el('button', 'ftoggle', 'More filters'); tg.type = 'button'; tg.setAttribute('aria-expanded', 'false'); srow.after(sk); sk.after(lvRow); lvRow.after(tg);
     const upd = () => { const n = rows.filter((r) => { const on = r.querySelector('.fbtn.on'); const sl = r.querySelector('select'); return sl ? sl.value !== 'all' : on && on !== r.querySelector('.fbtn'); }).length; tg.textContent = 'More filters' + (n ? ' (' + n + ')' : ''); };
     tg.onclick = () => { const o = filters.classList.toggle('fopen'); tg.setAttribute('aria-expanded', o); };
-    filters.addEventListener('click', upd); filters.addEventListener('change', upd); upd(); }
+    filters.addEventListener('click', upd); filters.addEventListener('change', upd); upd();
+    const skBtn = {}; [...sk.children].forEach((b, i) => { skBtn[['all', 'vocab', 'listen', 'grammar', 'read'][i]] = b; });
+    const names = { all: 'All', vocab: 'Vocabulary', listen: 'Listening', grammar: 'Grammar', read: 'Reading' };
+    window.lfCounts = (bySkill, byLevel) => {
+      Object.keys(skBtn).forEach((k) => { const n = k === 'all' ? bySkill.length : bySkill.filter(([, ex]) => SKILLS[k](ex)).length; skBtn[k].textContent = names[k] + ' ' + n; skBtn[k].classList.toggle('zero', !n && k !== skill); });
+      [...lvRow.querySelectorAll('.fbtn')].slice(1).forEach((b) => { const n = byLevel.filter(([, ex]) => ex.level === b.textContent).length; b.classList.toggle('zero', !n && level !== b.textContent); b.title = n + ' ' + (n === 1 ? 'exercise' : 'exercises'); });
+    };
+    /* what is switched on, each one removable, plus one Clear all */
+    const chips = el('div', 'achips'); chips.setAttribute('aria-label', 'Active filters'); sk.before(chips);
+    const setBtn = (row, label) => row.querySelectorAll('.fbtn').forEach((x) => x.classList.toggle('on', x.textContent === label));
+    const reset = {
+      query: () => { search.value = ''; query = ''; },
+      skill: () => { skill = 'all'; sk.querySelectorAll('.sk').forEach((x) => x.classList.toggle('on', x === skBtn.all)); },
+      level: () => { level = 'all'; setBtn(lvRow, 'All'); },
+      biz: () => { biz = 'all'; setBtn(rows.find((r) => /English/.test(r.textContent)) || lvRow, 'Both'); },
+      type: () => { type = 'all'; setBtn(rows.find((r) => /^Type/.test(r.textContent)) || lvRow, 'All'); },
+      pack: () => { pack = 'all'; const sl = filters.querySelector('select.fsel'); if (sl) sl.value = 'all'; },
+    };
+    window.lfChips = () => {
+      chips.innerHTML = '';
+      const on = [];
+      if (query) on.push(['query', '\u201C' + search.value.trim() + '\u201D']);
+      if (skill !== 'all') on.push(['skill', names[skill]]);
+      if (level !== 'all') on.push(['level', level]);
+      if (biz !== 'all') on.push(['biz', biz === 'biz' ? 'Business' : 'Everyday']);
+      if (type !== 'all') on.push(['type', TYPES[type] || type]);
+      if (pack !== 'all') on.push(['pack', pack]);
+      chips.hidden = !on.length;
+      on.forEach(([k, label]) => { const b = el('button', 'achip', label); b.type = 'button'; b.setAttribute('aria-label', 'Remove filter: ' + label); b.onclick = () => { reset[k](); upd(); render(); }; chips.append(b); });
+      if (on.length > 1) { const c = el('button', 'achip clear', 'Clear all'); c.type = 'button'; c.onclick = () => { Object.values(reset).forEach((f) => f()); upd(); render(); }; chips.append(c); }
+      try { const u = new URLSearchParams(); if (query) u.set('q', search.value.trim()); if (skill !== 'all') u.set('skill', skill); if (level !== 'all') u.set('level', level); history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : '') + location.hash); } catch (e) {}
+    };
+    /* "Jump to": while you type, the topics whose name fits, with how many exercises each has */
+    const jump = el('div', 'jumpto'); jump.hidden = true; srow.after(jump);
+    const packN = {}; entries.forEach(([, ex]) => { if (ex.pack) packN[ex.pack] = (packN[ex.pack] || 0) + 1; });
+    search.addEventListener('input', () => {
+      jump.innerHTML = ''; const q = fold(search.value.trim());
+      const hit = q.length < 2 ? [] : Object.keys(packN).filter((p) => fold(p).includes(q) && p !== pack).sort((a, b) => packN[b] - packN[a]).slice(0, 6);
+      jump.hidden = !hit.length; if (!hit.length) return;
+      jump.append(el('span', 'jt-l', 'Jump to a topic:'));
+      hit.forEach((p) => { const b = el('button', 'jt', p + ' \u00B7 ' + packN[p]); b.type = 'button'; b.onclick = () => { pack = p; const sl = filters.querySelector('select.fsel'); if (sl) sl.value = p; reset.query(); jump.hidden = true; upd(); render(); }; jump.append(b); });
+    });
+  }
+  /* come back to the same search: ?q=, ?skill=, ?level= (the level test already uses ?level=) */
+  { const u = new URLSearchParams(location.search), q0 = u.get('q'), s0 = u.get('skill');
+    if (s0 && SKILLS[s0]) { skill = s0; const i = ['all', 'vocab', 'listen', 'grammar', 'read'].indexOf(s0); const bs = filters.querySelectorAll('.sk'); bs.forEach((x, j) => x.classList.toggle('on', j === i)); }
+    if (q0) { search.value = q0; query = fold(q0.trim()); } }
   render();
   const credit = el('p', 'credit');
   credit.append('Photos: ');
