@@ -2116,7 +2116,11 @@ function startIndex() {
       href: FIN_LESSON_KINDS.test(a.k) ? '../digital/e/' + a.l + '-' + a.id + '.html' : '../digital/lesson.html?l=' + encodeURIComponent(a.l) + '&only=' + a.id,
     }];
   }));
-  let level = 'all', biz = 'all', type = 'all', pack = 'all', query = '', limit = 20;
+  let level = 'all', biz = 'all', type = 'all', pack = 'all', skill = 'all', query = '', limit = 20;
+  /* four main choices (25 Dec 2026): vocabulary, listening, grammar, reading; the finer filters fold behind "More filters" */
+  const isListen = (ex) => ex.type === 'listen' || ex.type === 'spell' || (ex.type === 'lessonex' && /listen/i.test(ex.kind || ''));
+  const areaOfEx = (ex) => ex.area || (GRAMMAR_PACKS.includes(ex.pack) ? 'grammar' : VOCAB_PACKS.includes(ex.pack) ? 'vocab' : 'other');
+  const SKILLS = { vocab: (ex) => !isListen(ex) && ex.type !== 'story' && areaOfEx(ex) === 'vocab', listen: isListen, grammar: (ex) => !isListen(ex) && ex.type !== 'story' && areaOfEx(ex) === 'grammar', read: (ex) => ex.type === 'story' };
   const PRINTABLE = { quiz: 1, gap: 1, match: 1, order: 1, sort: 1 };
   let mistakeSet = new Set(); try { mistakeSet = new Set(JSON.parse(localStorage.getItem('lf-mistakes') || '[]')); } catch (e) {}
   const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘']/g, '');
@@ -2148,7 +2152,7 @@ function startIndex() {
     document.querySelectorAll('.morewrap').forEach((m) => m.remove());
     const plain = query.split(/[\s\/,;+&]+/).filter((w) => w && !SEARCH_SKIP.has(w));
     const words = plain.map(finder), raw = plain.slice().sort().join(' ');
-    const pool = entries.filter(([, ex]) => (type === 'all' || ex.type === type || (type === 'listen' && (ex.type === 'spell' || (ex.type === 'lessonex' && /listen/i.test(ex.kind || ''))))) && (level === 'all' || ex.level === level) && (biz === 'all' || (biz === 'biz' ? busy(ex) : !busy(ex))) && (pack === 'all' || ex.pack === pack));
+    const pool = entries.filter(([, ex]) => (type === 'all' || ex.type === type || (type === 'listen' && (ex.type === 'spell' || (ex.type === 'lessonex' && /listen/i.test(ex.kind || ''))))) && (level === 'all' || ex.level === level) && (biz === 'all' || (biz === 'biz' ? busy(ex) : !busy(ex))) && (pack === 'all' || ex.pack === pack) && (skill === 'all' || SKILLS[skill](ex)));
     const rank = (any) => pool.map(([slug, ex], i) => [slug, ex, scoreOf(slug, ex, words, raw, any), i]).filter((x) => x[2] > 0).sort((x, y) => y[2] - x[2] || x[3] - y[3]);
     let shown = rank(false), near = false;
     if (!shown.length && words.length > 1) { shown = rank(true).slice(0, 40); near = shown.length > 0; }
@@ -2257,12 +2261,19 @@ function startIndex() {
     row.append(sel);
     filters.append(row);
   }
-  /* 23 Dec 2026: on phones the four filter rows are far too long, so they fold behind one "Filters" button (CSS shows the button only on small screens). */
+  /* 25 Dec 2026: four big choices always visible, the other filters fold behind one "More filters" button on every screen */
   { const rows = [...filters.querySelectorAll('.frow')]; const wrap = el('div', 'fwrap'); rows.forEach((r) => wrap.append(r)); filters.append(wrap);
-    const tg = el('button', 'ftoggle', 'Filters'); tg.type = 'button'; tg.setAttribute('aria-expanded', 'false'); srow.after(tg);
-    const upd = () => { const n = rows.filter((r) => { const on = r.querySelector('.fbtn.on'); const sl = r.querySelector('select'); return sl ? sl.value !== 'all' : on && on !== r.querySelector('.fbtn'); }).length; tg.textContent = 'Filters' + (n ? ' (' + n + ')' : ''); };
+    const sk = el('div', 'skills'); sk.setAttribute('role', 'group'); sk.setAttribute('aria-label', 'What do you want to practise?');
+    [['all', 'All'], ['vocab', 'Vocabulary'], ['listen', 'Listening'], ['grammar', 'Grammar'], ['read', 'Reading']].forEach(([k, label]) => {
+      const b = el('button', 'sk' + (k === 'all' ? ' on' : ''), label); b.type = 'button';
+      b.onclick = () => { skill = k; sk.querySelectorAll('.sk').forEach((x) => x.classList.toggle('on', x === b)); render(); };
+      sk.append(b);
+    });
+    const tg = el('button', 'ftoggle', 'More filters'); tg.type = 'button'; tg.setAttribute('aria-expanded', 'false'); srow.after(sk); sk.after(tg);
+    const upd = () => { const n = rows.filter((r) => { const on = r.querySelector('.fbtn.on'); const sl = r.querySelector('select'); return sl ? sl.value !== 'all' : on && on !== r.querySelector('.fbtn'); }).length; tg.textContent = 'More filters' + (n ? ' (' + n + ')' : ''); };
     tg.onclick = () => { const o = filters.classList.toggle('fopen'); tg.setAttribute('aria-expanded', o); };
-    filters.addEventListener('click', upd); filters.addEventListener('change', upd); upd(); }
+    filters.addEventListener('click', upd); filters.addEventListener('change', upd); upd();
+    if (level !== 'all') { filters.classList.add('fopen'); tg.setAttribute('aria-expanded', 'true'); } }
   render();
   const credit = el('p', 'credit');
   credit.append('Photos: ');
