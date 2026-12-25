@@ -446,3 +446,15 @@ html:not(#z):not(#z) body a.np-level .np-new{box-shadow:0 0 0 3px rgba(245,200,6
 html:not(#z):not(#z) body .newpills.one.first{margin:12px 0 0}
 @media (max-width:560px){html:not(#z):not(#z) body a.np-level .np-lvl{width:42px;height:34px}html:not(#z):not(#z) body a.np-level .np-t{font-size:17px}}
 @media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body a.np-level::after{animation:none;display:none}}
+
+/* 25 Dec 2026: top of the phone home page: banners no longer touch (the 4px bottom edge needs air), room before the headline,
+   menu row fades at the edges so a cut-off tab looks like "scroll me", not like a bug. */
+@media (max-width:560px){
+  html:not(#z):not(#z) body .wrap>.newpills{gap:10px!important;margin:0 0 10px!important}
+  html:not(#z):not(#z) body .wrap>.newpills.one.first{margin-top:14px!important}
+  html:not(#z):not(#z) body .wrap>.newpills:last-of-type{margin-bottom:30px!important}
+  html:not(#z):not(#z) body .wrap>.newpills+.bhero{margin-top:0!important}
+}
+@media (max-width:560px){
+  html:not(#z):not(#z) body .lf-menu .lf-row{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22px,#000 calc(100% - 22px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 22px,#000 calc(100% - 22px),transparent 100%)}
+}
