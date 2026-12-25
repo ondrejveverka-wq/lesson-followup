@@ -459,3 +459,11 @@ html body .filters .ftoggle[aria-expanded="true"]::after{transform:rotate(-135de
 html.ecb-night body .filters .ftoggle{color:#F2E6CA;border-color:#8A7236}
 html body .filters:not(.fopen) .fwrap{display:none}
 @media (max-width:640px){html body .filters .skills{grid-template-columns:repeat(2,1fr)}html body .filters .sk:first-child{grid-column:1/-1}}
+
+/* 25 Dec 2026 (2): level always visible, one compact row under the four skills */
+html body .filters .lvrow{display:flex;align-items:center;gap:8px;margin:4px 0}
+html body .filters .lvrow .flabel{flex:none;font-size:13px}
+html body .filters .lvrow .fbtns{display:flex;flex-wrap:nowrap;gap:6px;min-width:0}
+html body .filters .lvrow .fbtn{flex:1 1 0;min-height:36px;padding:6px 10px;text-align:center}
+@media (max-width:640px){html body .filters .skills{gap:6px}html body .filters .sk{min-height:38px;padding:6px 12px}html body .filters .lvrow .fbtns{flex:1}}
+@media (max-width:640px){html body .filters .lvrow .flabel{display:none}html body .filters .lvrow .fbtn{padding:6px 4px;min-width:0}html body .filters .lvrow{overflow:hidden}}
