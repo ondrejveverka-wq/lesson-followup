@@ -12,6 +12,8 @@
   /* Anonymous usage counts: window.lfUse(key, "open" | "done"). Once per browser tab per key (so reloads do not inflate). */
   function lfUseHeaders() { var h = { "Content-Type": "application/json" }; try { var s = JSON.parse(localStorage.getItem("lf-teacher") || "null"); if (s && s.token) h.Authorization = "Bearer " + s.token; } catch (e) {} return h; }
   window.lfUse = function (key, t) {
+    /* recently used shelf (25 Dec 2026): the last 24 exercises opened in this browser */
+    if (t === "open" && /^ex-/.test(key)) { try { var rc = JSON.parse(localStorage.getItem("lf-recent") || "[]").filter(function (x) { return x !== key; }); rc.unshift(key); localStorage.setItem("lf-recent", JSON.stringify(rc.slice(0, 24))); } catch (e) {} }
     if (!LIVE) return;
     try { var sk = "lf-use-" + t + "-" + key; if (sessionStorage.getItem(sk)) return; sessionStorage.setItem(sk, "1"); } catch (e) {}
     try { fetch(API + "/use", { method: "POST", headers: lfUseHeaders(), body: JSON.stringify({ k: key, t: t }), keepalive: true }).catch(function () {}); } catch (e) {}
@@ -2118,7 +2120,7 @@ function startIndex() {
       href: FIN_LESSON_KINDS.test(a.k) ? '../digital/e/' + a.l + '-' + a.id + '.html' : '../digital/lesson.html?l=' + encodeURIComponent(a.l) + '&only=' + a.id,
     }];
   }));
-  let level = 'all', biz = 'all', type = 'all', pack = 'all', skill = 'all', query = '', limit = 20;
+  let level = 'all', biz = 'all', type = 'all', pack = 'all', skill = 'all', shelf = 'all', query = '', limit = 20;
   /* four main choices (25 Dec 2026): vocabulary, listening, grammar, reading; the finer filters fold behind "More filters" */
   const isListen = (ex) => ex.type === 'listen' || ex.type === 'spell' || (ex.type === 'lessonex' && /listen/i.test(ex.kind || ''));
   const areaOfEx = (ex) => ex.area || (GRAMMAR_PACKS.includes(ex.pack) ? 'grammar' : VOCAB_PACKS.includes(ex.pack) ? 'vocab' : 'other');
@@ -2126,7 +2128,7 @@ function startIndex() {
   const PRINTABLE = { quiz: 1, gap: 1, match: 1, order: 1, sort: 1 };
   let mistakeSet = new Set(); try { mistakeSet = new Set(JSON.parse(localStorage.getItem('lf-mistakes') || '[]')); } catch (e) {}
   const fold = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘']/g, '');
-  entries.forEach(([, ex]) => { ex._tags = tagsOf(ex); });
+  entries.forEach(([slug, ex]) => { ex._tags = tagsOf(ex); ex._slug = slug; });
   /* three layers to search: name and tags (best), description, then the sentences inside */
   const hay = new Map(entries.map(([slug, ex]) => [slug, [
     fold([ex.title, ex.pack, ex._tags.join(' '), ex.topic, ex.from].join(' · ')),
@@ -2147,22 +2149,41 @@ function startIndex() {
     if (raw && fold(ex.pack || '').includes(fold(query))) sc += 20;
     return all || any ? sc : 0;
   };
+
+  /* shelf: what you starred (Like) and what you opened lately, both from this browser */
+  const likeKey = (slug, ex) => (ex.type === 'lesson' ? 'lesson-' : 'ex-') + slug;
+  const starred = () => { const o = new Set(); entries.forEach(([slug, ex]) => { try { if (localStorage.getItem('lf-like-' + likeKey(slug, ex)) === 'like') o.add(slug); } catch (e) {} }); return o; };
+  const recents = () => { try { return JSON.parse(localStorage.getItem('lf-recent') || '[]').map((k) => String(k).replace(/^ex-/, '')); } catch (e) { return []; } };
+  /* smarter search: Czech words, level words ("beginner"), and typos */
+  const CZQ = { 'minuly cas': 'past simple', 'minuly': 'past', 'pritomny': 'present', 'budouci': 'future', 'predpritomny': 'present perfect', 'predminuly': 'past perfect', 'clen': 'articles', 'cleny': 'articles', 'podminkove': 'conditionals', 'podminka': 'conditionals', 'trpny': 'passive', 'predlozky': 'prepositions', 'predlozka': 'prepositions', 'nepravidelna': 'irregular', 'frazova': 'phrasal', 'frazove': 'phrasal', 'slovesa': 'verbs', 'sloveso': 'verbs', 'slovicka': 'vocabulary', 'slovni zasoba': 'vocabulary', 'gramatika': 'grammar', 'poslech': 'listening', 'cteni': 'story', 'psani': 'write', 'mluveni': 'speaking', 'chybejici pismena': 'missing letters', 'doplnit': 'gap', 'doplnovacka': 'gap', 'spojovani': 'matching', 'razeni': 'order', 'obchodni': 'business', 'prace': 'work', 'cestovani': 'travel', 'jidlo': 'food', 'rodina': 'family', 'nakupovani': 'shopping', 'zdravi': 'health', 'nemocnice': 'hospital', 'ucetnictvi': 'accounting', 'pocasi': 'weather', 'barvy': 'colours', 'cisla': 'numbers', 'cas': 'time', 'otazky': 'questions', 'zaporne': 'negative', 'modalni': 'modal', 'porovnavani': 'comparatives', 'vztazne': 'relative', 'nepima rec': 'reported speech', 'zakladni': 'a1', 'zacatecnik': 'a1', 'pokrocily': 'c1' };
+  const LVW = { beginner: 'A1', elementary: 'A2', 'pre-intermediate': 'A2', preintermediate: 'A2', intermediate: 'B1', 'upper-intermediate': 'B2', upperintermediate: 'B2', advanced: 'C1', zacatecnik: 'A1', pokrocily: 'C1' };
+  const czx = (q) => { let t = ' ' + fold(q) + ' '; let hit = false; Object.keys(CZQ).sort((a, b) => b.length - a.length).forEach((k) => { if (t.includes(' ' + k + ' ') || (k.length > 5 && t.includes(' ' + k))) { t = t.replace(new RegExp(' ' + esc(k) + '[a-z]* '), ' ' + CZQ[k] + ' '); hit = true; } }); return hit ? t.trim() : q; };
+  let vocabSet = null;
+  const dl = (a, b) => { const m = a.length, n = b.length, d = []; for (let i = 0; i <= m; i++) { d[i] = [i]; } for (let j = 1; j <= n; j++) d[0][j] = j; for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) { d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1); } return d[m][n]; };
+  const fixTypo = (w) => { if (w.length < 4) return w; if (!vocabSet) { vocabSet = new Set(); [...hay.values()].forEach((h) => h[0].split(/[^a-z]+/).forEach((x) => x.length > 3 && vocabSet.add(x))); } if (vocabSet.has(w)) return w; let best = w, bd = w.length > 6 ? 3 : 2; vocabSet.forEach((v) => { if (Math.abs(v.length - w.length) < 2) { const d = dl(w, v); if (d < bd) { bd = d; best = v; } } }); return best; };
   const busy = (ex) => ex._tags.includes('business');
   const render = (more) => {
     if (!more) limit = 20;
     list.innerHTML = '';
     document.querySelectorAll('.morewrap').forEach((m) => m.remove());
-    const plain = query.split(/[\s\/,;+&]+/).filter((w) => w && !SEARCH_SKIP.has(w));
-    const words = plain.map(finder), raw = plain.slice().sort().join(' ');
-    const pass = (ex, skip) => (type === 'all' || ex.type === type || (type === 'listen' && (ex.type === 'spell' || (ex.type === 'lessonex' && /listen/i.test(ex.kind || ''))))) && (skip === 'level' || level === 'all' || ex.level === level) && (biz === 'all' || (biz === 'biz' ? busy(ex) : !busy(ex))) && (pack === 'all' || ex.pack === pack) && (skip === 'skill' || skill === 'all' || SKILLS[skill](ex));
+    let plain = czx(query).split(/[\s\/,;+&]+/).filter((w) => w && !SEARCH_SKIP.has(w));
+    /* level words: "beginner", "b1" narrow the level instead of being searched as text */
+    let qLevel = null; plain = plain.filter((w) => { const l = /^[abc][12]$/.test(w) ? w.toUpperCase() : LVW[w]; if (l) { qLevel = l; return false; } return true; });
+    const stars = shelf === 'star' ? starred() : null, rec = shelf === 'recent' ? recents() : null;
+    let words = plain.map(finder), raw = plain.slice().sort().join(' ');
+    const pass = (ex, skip) => (type === 'all' || ex.type === type || (type === 'listen' && (ex.type === 'spell' || (ex.type === 'lessonex' && /listen/i.test(ex.kind || ''))))) && (skip === 'level' || ((level === 'all' || ex.level === level) && (!qLevel || ex.level === qLevel))) && (!stars || stars.has(ex._slug)) && (!rec || rec.includes(ex._slug)) && (biz === 'all' || (biz === 'biz' ? busy(ex) : !busy(ex))) && (pack === 'all' || ex.pack === pack) && (skip === 'skill' || skill === 'all' || SKILLS[skill](ex));
     const pool = entries.filter(([, ex]) => pass(ex));
     /* 25 Dec 2026: numbers on the big choices follow the search and the other filters, so you see where the exercises are before you tap */
     const hits = (skip) => entries.filter(([slug, ex]) => pass(ex, skip) && scoreOf(slug, ex, words, raw, false) > 0);
     if (window.lfCounts) window.lfCounts(hits('skill'), hits('level'));
     if (window.lfChips) window.lfChips(plain);
     const rank = (any) => pool.map(([slug, ex], i) => [slug, ex, scoreOf(slug, ex, words, raw, any), i]).filter((x) => x[2] > 0).sort((x, y) => y[2] - x[2] || x[3] - y[3]);
-    let shown = rank(false), near = false;
+    let shown = rank(false), near = false, fixed = '';
+    /* nothing found: try the words with their typos mended */
+    if (!shown.length && plain.length) { const mended = plain.map((w) => fixTypo(w)); if (mended.join(' ') !== plain.join(' ')) { const w2 = mended.map(finder), r2 = mended.slice().sort().join(' '); const s2 = pool.map(([slug, ex], i) => [slug, ex, scoreOf(slug, ex, w2, r2, false), i]).filter((x) => x[2] > 0).sort((x, y) => y[2] - x[2] || x[3] - y[3]); if (s2.length) { shown = s2; fixed = mended.join(' '); } } }
+    if (rec) shown.sort((x, y) => rec.indexOf(x[0]) - rec.indexOf(y[0]));
     if (!shown.length && words.length > 1) { shown = rank(true).slice(0, 40); near = shown.length > 0; }
+    if (fixed) list.append(el('p', 'sub near', 'Showing results for \u201C' + fixed + '\u201D.'));
     if (near) list.append(el('p', 'sub near', 'Nothing has all of those words. These come closest:'));
     shown.slice(0, limit).forEach(([slug, ex]) => {
         const a = el('a', 'ex' + (ex.type === 'lesson' ? ' t-lessoncard' : ex.type === 'lessonex' ? ' t-lessonex' : ''));
@@ -2286,6 +2307,17 @@ function startIndex() {
     const upd = () => { const n = rows.filter((r) => { const on = r.querySelector('.fbtn.on'); const sl = r.querySelector('select'); return sl ? sl.value !== 'all' : on && on !== r.querySelector('.fbtn'); }).length; tg.textContent = 'More filters' + (n ? ' (' + n + ')' : ''); };
     tg.onclick = () => { const o = filters.classList.toggle('fopen'); tg.setAttribute('aria-expanded', o); };
     filters.addEventListener('click', upd); filters.addEventListener('change', upd); upd();
+    /* my shelf: stars (Like) and recent, one compact row */
+    const sh = el('div', 'shelf'); sh.setAttribute('role', 'group'); sh.setAttribute('aria-label', 'My shelf');
+    const shB = {};
+    [['star', 'Starred', 'like'], ['recent', 'Recent', 'clock']].forEach(([k, label, ic]) => {
+      const b = el('button', 'shb'); b.type = 'button'; b.append(Object.assign(el('img'), { src: '../assets/icons/' + ic + '.svg', alt: '', width: 18, height: 18 }), el('span', 'shl', label), el('span', 'shn', '0'));
+      b.onclick = () => { shelf = shelf === k ? 'all' : k; refreshShelf(); render(); };
+      shB[k] = b; sh.append(b);
+    });
+    const refreshShelf = () => { const n = { star: starred().size, recent: recents().filter((x) => entries.some(([s]) => s === x)).length }; Object.keys(shB).forEach((k) => { shB[k].querySelector('.shn').textContent = n[k]; shB[k].classList.toggle('on', shelf === k); shB[k].classList.toggle('zero', !n[k] && shelf !== k); shB[k].setAttribute('aria-pressed', shelf === k); }); };
+    lvRow.after(sh); tg.before(sh); refreshShelf();
+    window.addEventListener('pageshow', refreshShelf);
     const skBtn = {}; [...sk.children].forEach((b, i) => { skBtn[['all', 'vocab', 'listen', 'grammar', 'read'][i]] = b; });
     const names = { all: 'All', vocab: 'Vocabulary', listen: 'Listening', grammar: 'Grammar', read: 'Reading' };
     window.lfCounts = (bySkill, byLevel) => {
@@ -2301,12 +2333,14 @@ function startIndex() {
       level: () => { level = 'all'; setBtn(lvRow, 'All'); },
       biz: () => { biz = 'all'; setBtn(rows.find((r) => /English/.test(r.textContent)) || lvRow, 'Both'); },
       type: () => { type = 'all'; setBtn(rows.find((r) => /^Type/.test(r.textContent)) || lvRow, 'All'); },
+      shelf: () => { shelf = 'all'; refreshShelf(); },
       pack: () => { pack = 'all'; const sl = filters.querySelector('select.fsel'); if (sl) sl.value = 'all'; },
     };
     window.lfChips = () => {
       chips.innerHTML = '';
       const on = [];
       if (query) on.push(['query', '\u201C' + search.value.trim() + '\u201D']);
+      if (shelf !== 'all') on.push(['shelf', shelf === 'star' ? 'Starred' : 'Recent']);
       if (skill !== 'all') on.push(['skill', names[skill]]);
       if (level !== 'all') on.push(['level', level]);
       if (biz !== 'all') on.push(['biz', biz === 'biz' ? 'Business' : 'Everyday']);
@@ -2315,7 +2349,7 @@ function startIndex() {
       chips.hidden = !on.length;
       on.forEach(([k, label]) => { const b = el('button', 'achip', label); b.type = 'button'; b.setAttribute('aria-label', 'Remove filter: ' + label); b.onclick = () => { reset[k](); upd(); render(); }; chips.append(b); });
       if (on.length > 1) { const c = el('button', 'achip clear', 'Clear all'); c.type = 'button'; c.onclick = () => { Object.values(reset).forEach((f) => f()); upd(); render(); }; chips.append(c); }
-      try { const u = new URLSearchParams(); if (query) u.set('q', search.value.trim()); if (skill !== 'all') u.set('skill', skill); if (level !== 'all') u.set('level', level); history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : '') + location.hash); } catch (e) {}
+      try { const u = new URLSearchParams(); if (query) u.set('q', search.value.trim()); if (skill !== 'all') u.set('skill', skill); if (shelf !== 'all') u.set('shelf', shelf); if (level !== 'all') u.set('level', level); history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : '') + location.hash); } catch (e) {}
     };
     /* "Jump to": while you type, the topics whose name fits, with how many exercises each has */
     const jump = el('div', 'jumpto'); jump.hidden = true; srow.after(jump);
@@ -2331,6 +2365,7 @@ function startIndex() {
   /* come back to the same search: ?q=, ?skill=, ?level= (the level test already uses ?level=) */
   { const u = new URLSearchParams(location.search), q0 = u.get('q'), s0 = u.get('skill');
     if (s0 && SKILLS[s0]) { skill = s0; const i = ['all', 'vocab', 'listen', 'grammar', 'read'].indexOf(s0); const bs = filters.querySelectorAll('.sk'); bs.forEach((x, j) => x.classList.toggle('on', j === i)); }
+    if (u.get('shelf') === 'star' || u.get('shelf') === 'recent') { shelf = u.get('shelf'); }
     if (q0) { search.value = q0; query = fold(q0.trim()); } }
   render();
   const credit = el('p', 'credit');

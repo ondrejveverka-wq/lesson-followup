@@ -29,6 +29,6 @@
   window.lfArt = function (type, kind) {
     var k = type === 'lessonex' && /listen/i.test(kind || '') ? 'listen' : type === 'lessonex' && /match/i.test(kind || '') ? 'match' : type === 'lessonex' && /choose|true/i.test(kind || '') ? 'quiz' : type === 'lessonex' && /gap|write|story/i.test(kind || '') ? 'gap' : type === 'lessonex' && /sort/i.test(kind || '') ? 'sort' : type;
     var a = ART[k] || ART.lessonex;
-    return '<svg class="cart" viewBox="0 0 160 72" aria-hidden="true" focusable="false">' + a + '</svg>';
+    return '<svg class="cart" viewBox="0 0 160 96" aria-hidden="true" focusable="false"><g transform="translate(-12 6.5) scale(1.15)">' + a + '</g></svg>';
   };
 })();
