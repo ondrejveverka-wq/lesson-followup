@@ -103,12 +103,13 @@ const TYPES = {
   dialogue: 'Conversation',
   listen: 'Listening',
   spell: 'Listen and write',
+  drill: 'Word Drill',
   story: 'Reading',
   lessonex: 'From a lesson',
   lesson: 'Whole lesson',
 };
 
-const CARD_ICON = { quiz: 'quiz', gap: 'gap', match: 'match', flip: 'flip', wheel: 'wheel', sort: 'sort', order: 'order', memory: 'memory', speak: 'speak', circle: 'circle', write: 'write', dialogue: 'speak', listen: 'listen', spell: 'abc', story: 'book', lessonex: 'doc', lesson: 'tablet' };
+const CARD_ICON = { quiz: 'quiz', gap: 'gap', match: 'match', flip: 'flip', wheel: 'wheel', sort: 'sort', order: 'order', memory: 'memory', speak: 'speak', circle: 'circle', write: 'write', dialogue: 'speak', listen: 'listen', spell: 'abc', drill: 'flip', story: 'book', lessonex: 'doc', lesson: 'tablet' };
 /* Czech help (22 Dec 2026 preview): window.CZ_TR (cz-tr.js) maps an English question/sentence/option to its Czech; shown only when the Czech help switch is on (.czline is hidden otherwise, see brand.css) */
 const czLine = (t) => { const c = window.CZ_TR && window.CZ_TR[t]; return c ? el('p', 'czline', c) : null; };
 const czAdd = (card, t) => { const l = czLine(t); if (l) card.append(l); };
@@ -1504,9 +1505,17 @@ function runSpell(ex, stage, h) {
   });
 }
 
+/* Word Drill as a normal exercise (25 Dec 2026): the engine is practice/drill.js (window.lfDrill), the words sit in ex.words */
+function runDrill(ex, stage, h) {
+  if (!window.lfDrill) { stage.append(el('p', 'meta', 'The Word Drill could not load. Reload the page.')); return; }
+  const host = el('div', 'dlhost'); stage.append(host);
+  h.progress(0, 10);
+  window.lfDrill.mount(host, { words: ex.words, set: ex.set, level: ex.level, onFinish: (r) => h.finish(`${r.right} of ${r.total} words with no mistake.`, r.right >= r.total * 0.7, r) });
+}
+
 const RUNNERS = {
   match: runMatch, quiz: runQuiz, gap: runGap, flip: runFlip, circle: runCircle, write: runWrite, dialogue: runDialogue, listen: runListen,
-  wheel: runWheel, sort: runSort, order: runOrder, memory: runMemory, speak: runSpeak, spell: runSpell,
+  wheel: runWheel, sort: runSort, order: runOrder, memory: runMemory, speak: runSpeak, spell: runSpell, drill: runDrill,
 };
 
 /* ---------- confetti ---------- */
@@ -1536,6 +1545,7 @@ const HOWTO = {
   wheel: ['Spin the wheel and talk about what it stops on, alone or with a partner.', 'Roztoč kolo a mluv o tom, na čem se zastaví, sám/sama nebo ve dvojici.'],
   sort: ['Drag each word into the right box, or tap the word and then the box.', 'Přetáhni každé slovo do správného rámečku, nebo klepni na slovo a pak na rámeček.'],
   order: ['Tap the words in the right order to build the sentence.', 'Klepej na slova ve správném pořadí, aby vznikla věta.'],
+  drill: ['Ten words a round. Pick the translation, pick the right spelling, then write the word. A wrong answer sends the word back.', 'Deset slov v kole. Vyber překlad, vyber správný pravopis a pak slovo napiš. Špatná odpověď slovo vrátí zpět.'],
   spell: ['Press Listen. Write the letters or numbers you hear, then press Check. You can listen again, slower, or with another voice.', 'Stiskni Listen. Napiš písmena nebo čísla, která slyšíš, a stiskni Check. Můžeš si to pustit znovu, pomaleji nebo jiným hlasem.'],
   memory: ['Turn over two cards at a time and find the pairs that belong together.', 'Otáčej vždy dvě karty a najdi dvojice, které k sobě patří.'],
   story: ['Read the story. Tap any word you don’t know: you get the meaning in English. At the end, answer the questions and tell your teacher what you think.', 'Přečti si příběh. Klepni na slovo, které neznáš: uvidíš jeho význam v angličtině. Na konci odpověz na otázky a napiš učiteli, co si o příběhu myslíš.'],
@@ -1614,7 +1624,14 @@ function startPlayer() {
     shb.onclick = () => TCH.shareDialog({ kind: 'exercise', title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), url: new URL('e/' + encodeURIComponent(slug) + '.html', document.baseURI).href });
   }
   /* 22 Dec 2026 (focus layout): the pills (back, Czech help, start again, share, QR, present, like) sit ABOVE the exercise; the page opens scrolled to the exercise, so scrolling up shows them and scrolling down shows the footer */
-  top.append(back, el('span', 'spacer'), czb, redo, shb, qrb, pres);
+  /* 25 Dec 2026: B1 and higher get "I don't know the words": opens the Word Drill with the words of this exercise */
+  let dkb = el('span');
+  if (/^(B1|B2|C1|C2)/.test(ex.level || '') && !['spell', 'speak', 'wheel', 'drill'].includes(ex.type) && !hwCode && !ex.ai && !ex.mine) {
+    dkb = el('button', 'btn ghost ic ic-unsure'); dkb.innerHTML = '<span class="lbl">I don\'t know the words</span>'; dkb.setAttribute('aria-label', 'I don\'t know the words');
+    dkb.onclick = () => { location.href = new URL('drill.html?e=' + encodeURIComponent(slug), document.baseURI).href; };
+    dkb.title = 'Practise the words of this exercise first, in a short Word Drill';
+  }
+  top.append(back, el('span', 'spacer'), czb, dkb, redo, shb, qrb, pres);
   if (window.lfLike) top.append(window.lfLike('ex-' + slug, ex.title));
   const bar = el('div', 'bar');
   const fill = el('i');

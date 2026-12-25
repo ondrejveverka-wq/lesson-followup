@@ -45,6 +45,7 @@
   <url><loc>https://lessonfollowup.com/practice/type-conversation.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/type-listening.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/type-listen-and-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/type-word-drill.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/type-reading.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-phrasal-verbs.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-present-perfect.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/present-perfect-worksheet.png</image:loc><image:title>Present perfect worksheet, A2 to B2 (Předpřítomný čas)</image:title><image:caption>Present perfect worksheet for A2 to B2: sentences to complete (Předpřítomný čas), from Lesson Follow Up</image:caption></image:image></url>
@@ -93,6 +94,8 @@
   <url><loc>https://lessonfollowup.com/practice/topic-business-english.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-listening-true-stories.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-spelling-and-numbers.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-word-drill.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-accounting.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-rankings-first-second-third.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-christmas-toast-say-a-few-words.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html</loc></url>
@@ -114,7 +117,6 @@
   <url><loc>https://lessonfollowup.com/practice/topic-is-the-truck-ready.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-advanced-grammar.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/topic-accounting.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/l/beyond-christmas.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/l/beyond-christmas-starter.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/l/animal-clock.html</loc></url>
@@ -892,6 +894,32 @@
   <url><loc>https://lessonfollowup.com/practice/e/spell-calls-licence-plates.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/spell-calls-phone-numbers.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/spell-calls-tracking.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-phrasal-verbs.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-describe-the-job.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-dispatch-desk.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-describing-a-home.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-the-uk-and-british-english.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-phrasal-verbs-for-work-and-life-b2.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-formal-or-informal.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-b1-preliminary-exam-practice.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-cooking-verbs-and-recipes.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-extreme-adjectives-freezing-starving-huge.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-the-overlooked-story-of-america.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-the-animal-clock.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-beyond-christmas-starter-four-mystery-holidays.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-beyond-christmas-four-mystery-holidays.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-body-parts-injuries-and-past-simple.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-be-or-do.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-does-she-drive-trucks.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-solve-it-by-phone.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-how-often-late-delayed-cancelled.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-what-s-happening-now.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-is-the-truck-ready.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-the-fear-ladder.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-the-great-classroom-debate.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-what-s-happening-right-now.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-vacation-series.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-accounting-and-finance.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/rank-ordinals-match.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/rank-ordinals-gap.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/rank-race-quiz.html</loc></url>

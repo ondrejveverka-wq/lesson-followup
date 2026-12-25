@@ -161,6 +161,7 @@ html.ecb-night:not(#z) body[data-sec="tool"] .mock :is(.hdr,.doc th){color:#C9BF
 html.ecb-night:not(#z) body[data-sec="tool"] .mock .hdr b{color:#F2E6CA!important}
 html:not(#z):not(#z) body .ic-quiz::before{background-image:url("/assets/icons/quiz.svg")}
 html:not(#z):not(#z) body .ic-flip::before{background-image:url("/assets/icons/flip.svg")}
+html:not(#z):not(#z) body .ic-unsure::before{background-image:url("/assets/icons/unsure.svg")}
 html:not(#z):not(#z) body .ic-print::before{background-image:url("/assets/icons/print.svg")}
 
 /* ===== 22 Dec 2026 fresh-eyes pass: slim Christmas strip, text links under the hero, new exercise cards, "More" menu on the exercise page ===== */

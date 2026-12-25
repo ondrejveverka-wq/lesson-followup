@@ -24,7 +24,7 @@ const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx
   const missing = ex(playTpl).filter((f) => f !== 'exercises-icons.js' && !idx.has(f)); if (missing.length) throw new Error('practice/index.html does not load: ' + missing.join(', ')); }
 for (const s of [...playTpl.matchAll(/<script src="(exercises[^"?]*\.js)/g)].map((m) => m[1])) vm.runInContext('(function(window){' + R('practice/' + s) + '\n})(window)', ctx);
 const EX = ctx.window.EXERCISES;
-const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', flip: 'Flip cards', wheel: 'Spin the wheel', sort: 'Sorting', order: 'Word order', memory: 'Memory game', speak: 'Speaking', circle: 'Choose the right form', write: 'Write the sentence', dialogue: 'Conversation', listen: 'Listening', spell: 'Listen and write', story: 'Reading' };
+const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', flip: 'Flip cards', wheel: 'Spin the wheel', sort: 'Sorting', order: 'Word order', memory: 'Memory game', speak: 'Speaking', circle: 'Choose the right form', write: 'Write the sentence', dialogue: 'Conversation', listen: 'Listening', spell: 'Listen and write', drill: 'Word drill', story: 'Reading' };
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const LEVEL_NAME = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper-intermediate', C1: 'advanced' };
 const slugs = Object.keys(EX).filter((k) => /^[a-z0-9-]+$/.test(k) && !/^ai-/.test(k) && TYPES[EX[k].type]);
@@ -63,6 +63,7 @@ function itemsOf(e) {
     case 'dialogue': (e.lines || []).forEach((l) => add(l[0] + ': ' + l[1])); break;
     case 'listen': if (e.before) add(e.before); break;
     case 'spell': if (e.instructions) add(e.instructions); (e.examples || []).forEach((x) => add('Example: ' + x)); ((e.gen && e.gen.frames) || []).slice(0, 6).forEach((f) => add(f.replace(/\{code\}/g, '…').replace(/\{name\}/g, '…'))); break;
+    case 'drill': add('Words: ' + (e.words || []).map((p) => plain(p[0])).sort((x, y) => x.localeCompare(y)).join(', ')); break;
     case 'order': (e.items || []).forEach((i) => { if (i.hint) add('Czech: ' + i.hint); }); break;
     case 'story': if (e.before) add('Before you read: ' + e.before); ((e.pages || [])[0] || []).forEach((p) => add(p.replace(/[\[\]]/g, ''))); return out.slice(0, 40);
   }
@@ -699,7 +700,7 @@ for (const H of HUBS) {
   const byL = LEVELS.map((L) => [L, H.keys.filter((k) => EX[k].level === L).sort((a, b) => plain(EX[a].title).localeCompare(plain(EX[b].title)))]).filter((g) => g[1].length);
   const rest = H.keys.filter((k) => !LEVELS.includes(EX[k].level));
   if (rest.length) byL.push(['Mixed levels', rest]);
-  const ICON_OF = { quiz: 'quiz', gap: 'gap', match: 'match', flip: 'flip', wheel: 'wheel', sort: 'sort', order: 'order', memory: 'memory', speak: 'speak', circle: 'circle', write: 'write', dialogue: 'speak', listen: 'listen', spell: 'abc', story: 'book', lessonex: 'doc', lesson: 'tablet' };
+  const ICON_OF = { quiz: 'quiz', gap: 'gap', match: 'match', flip: 'flip', wheel: 'wheel', sort: 'sort', order: 'order', memory: 'memory', speak: 'speak', circle: 'circle', write: 'write', dialogue: 'speak', listen: 'listen', spell: 'abc', drill: 'flip', story: 'book', lessonex: 'doc', lesson: 'tablet' };
   const CARD_CSS = '<style>html:not(#z):not(#z) body main .xg{list-style:none;padding:0;margin:10px 0 26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}html:not(#z):not(#z) body main .xc{display:flex;flex-direction:column;gap:8px;height:100%;padding:14px;border:1.5px solid #D9B968;border-radius:16px;background:#FFFDF6;color:#0E1A33!important;text-decoration:none!important;box-shadow:0 6px 0 -2px rgba(201,164,92,.35);transition:transform .12s}html:not(#z):not(#z) body main .xc:hover{transform:translateY(-2px)}.xc .xi{width:44px;height:44px;border-radius:12px;opacity:1!important;background:#0E1A33;display:flex;align-items:center;justify-content:center}.xc .xi img{width:26px;height:26px}.xc b{font:700 17px/1.25 Georgia,serif}.xc .xp{display:flex;gap:6px;flex-wrap:wrap}.xc .xp i{font:600 13px/1 "DM Sans",system-ui,sans-serif;font-style:normal;padding:5px 10px;border-radius:99px;background:#F3E7C6;border:1px solid #D9B968}.xc .xp i:first-child{background:#0E1A33;color:#F5C842;border-color:#0E1A33}.xc small{font-size:14px;line-height:1.35;color:#5b4a36;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}@media (max-width:820px){html:not(#z):not(#z) body main .xg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}html:not(#z):not(#z) body main .xc{padding:11px}.xc b{font-size:15px}.xc small{-webkit-line-clamp:2;font-size:13px}}</style>';
   const mins = (k) => Math.max(2, Math.round(((EX[k].items || []).length || 8) * 0.4));
   const xcard = (k) => `<li><a class="xc" href="e/${k}.html"><span class="xi"><img src="../assets/icons/${ICON_OF[EX[k].type] || 'doc'}.svg" alt="" width="26" height="26"></span><b>${esc(plain(EX[k].title))}</b><span class="xp"><i>${esc(EX[k].level)}</i><i>${mins(k)} min</i></span><small>${esc(plain(EX[k].description))}</small></a></li>`;
