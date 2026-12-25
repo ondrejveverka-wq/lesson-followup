@@ -41,7 +41,7 @@
   function home() {
     state = null; root.innerHTML = '';
     var all = pool(), st = setStats(all);
-    root.append(el('p', 'sub', 'Short rounds of 10 words. Every word goes up three steps: pick the Czech, pick the English, then type it. Words you get right come back later and later, until you know them.'));
+    root.append(el('p', 'sub', 'Short rounds of 10 words. Every word goes up three steps with different tasks: pick or hear the translation, pick the English or the right spelling, then write it or fill in the missing letters. Words you get right come back later and later, until you know them.'));
     var chips = el('div', 'dl-chips'); chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', 'Level');
     [''].concat(LEVELS).forEach(function (l) {
       var b = el('button', 'dl-chip' + (l === level ? ' on' : ''), l || 'All levels'); b.type = 'button'; b.setAttribute('aria-pressed', l === level);
@@ -94,14 +94,51 @@
     if (item.step < 3) { var pos = ok ? 3 + Math.floor(Math.random() * 3) : 2 + Math.floor(Math.random() * 2); state.queue.splice(Math.min(pos, state.queue.length), 0, item); }
     else { var p = prog[item.w.k] || { n: 0, t: 0 }; p.n = item.miss ? Math.max(1, (p.n || 1) - 1) : Math.min((p.n || 0) + 1, MAXB); p.t = Date.now() + INT[p.n] * 864e5; prog[item.w.k] = p; save(); }
   }
+  /* ---- exercise types (variants) ----
+     step 0 (recognise): en>cz pick | listen>cz pick
+     step 1 (recall):    cz>en pick | spelling pick (which spelling is right)
+     step 2 (produce):   cz>en type | missing letters | listen and write */
+  var CAN_SPEAK = !!(window.speechSynthesis && window.SpeechSynthesisUtterance);
+  function speak(t) { try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; u.rate = 0.85; speechSynthesis.speak(u); } catch (e) {} }
+  var VARS = [['pick-cz', 'pick-cz'].concat(CAN_SPEAK ? ['listen-cz'] : []), ['pick-en', 'spell-pick'], ['type'].concat(['gaps', 'gaps'], CAN_SPEAK ? ['listen-type'] : [])];
+  function misspell(w) {
+    var out = {}, L = w.split(''), tries = 0, v = 'aeiou';
+    function add(x) { if (x && x !== w && x.toLowerCase() !== w.toLowerCase()) out[x] = 1; }
+    while (Object.keys(out).length < 6 && tries++ < 40) {
+      var c = L.slice(), i = Math.floor(Math.random() * c.length), m = Math.floor(Math.random() * 4);
+      if (m === 0 && i < c.length - 1 && c[i] !== c[i + 1] && /[a-z]/i.test(c[i] + c[i + 1])) { var t = c[i]; c[i] = c[i + 1]; c[i + 1] = t; }
+      else if (m === 1 && /[a-z]/i.test(c[i])) c.splice(i, 0, c[i]);
+      else if (m === 2 && c.length > 4 && /[a-z]/i.test(c[i])) c.splice(i, 1);
+      else if (m === 3 && v.indexOf(c[i].toLowerCase()) > -1) c[i] = v.charAt(Math.floor(Math.random() * 5));
+      else continue;
+      add(c.join(''));
+    }
+    return shuffle(Object.keys(out)).slice(0, 3);
+  }
+  function gapsOf(w) {
+    var idx = [], out = w.split('');
+    out.forEach(function (c, i) { if (/[a-z]/i.test(c) && i > 0) idx.push(i); });
+    shuffle(idx).slice(0, Math.max(1, Math.round(idx.length * 0.45))).forEach(function (i) { out[i] = '_'; });
+    return out.map(function (c) { return c === ' ' ? '  ' : c; }).join(' ');
+  }
+  var norm = function (s) { return key(s).replace(/[’']/g, "'").replace(/^(to|a|an|the)\s+/, '').replace(/\s+/g, ' '); };
+
   function next() {
     root.innerHTML = '';
     if (!state.queue.length) return finish();
     var item = state.queue.shift(), w = item.w, st = item.step, box = el('div', 'dl-q');
+    var kinds = VARS[st], kind = kinds[Math.floor(Math.random() * kinds.length)];
     root.append(bar(), box);
-    var lab = el('p', 'dl-step', st === 0 ? 'Pick the Czech' : st === 1 ? 'Pick the English' : 'Type the English'); box.append(lab);
-    var prompt = el('div', 'dl-prompt'); prompt.append(el('b', '', st === 0 ? w.w : w.cz)); if (st === 0) { /* meaning stays hidden: the drill is about the translation */ } else if (st === 2 && w.d) prompt.append(el('small', '', w.d));
-    if (st === 0) prompt.lastChild.lang = 'en'; else if (st < 2) prompt.lastChild.lang = 'cs'; else prompt.firstChild.lang = 'cs';
+    var labels = { 'pick-cz': 'Pick the Czech', 'listen-cz': 'Listen, pick the Czech', 'pick-en': 'Pick the English', 'spell-pick': 'Which spelling is right?', type: 'Type the English', gaps: 'Fill in the missing letters', 'listen-type': 'Listen and write' };
+    box.append(el('p', 'dl-step', labels[kind]));
+    var prompt = el('div', 'dl-prompt'), pb;
+    if (kind === 'pick-cz') { pb = el('b', '', w.w); pb.lang = 'en'; prompt.append(pb); }
+    else if (kind === 'listen-cz' || kind === 'listen-type') {
+      var sp = el('button', 'dl-speak', 'Play the word'); sp.type = 'button'; sp.onclick = function () { speak(w.w); }; prompt.append(sp);
+      setTimeout(function () { speak(w.w); }, 250);
+    } else { pb = el('b', '', w.cz); pb.lang = 'cs'; prompt.append(pb); }
+    if (kind === 'gaps') { var g = el('p', 'dl-gaps', gapsOf(w.w)); g.lang = 'en'; prompt.append(g); }
+    if (kind === 'type' && w.d) prompt.append(el('small', '', w.d));
     box.append(prompt);
     var fb = el('div', 'dl-fb'); fb.setAttribute('aria-live', 'polite');
     var cont = el('button', 'btn go dl-next', 'Continue'); cont.type = 'button'; cont.hidden = true;
@@ -112,28 +149,30 @@
       cont.hidden = false; cont.onclick = function () { cont.onclick = null; next(); };
       try { cont.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
     }
-    if (st < 2) {
-      var field = st === 0 ? 'cz' : 'w', opts = options(item, field), list = el('div', 'dl-opts'), locked = false;
+    if (kind === 'pick-cz' || kind === 'listen-cz' || kind === 'pick-en' || kind === 'spell-pick') {
+      var opts, label, correct;
+      if (kind === 'spell-pick') { correct = w.w; opts = shuffle(misspell(w.w).concat([w.w])).map(function (t) { return { k: t === w.w ? w.k : 'x' + t, t: t }; }); }
+      else { var field = (kind === 'pick-en') ? 'w' : 'cz'; correct = w[field]; opts = options(item, field).map(function (o) { return { k: o.k, t: o[field] }; }); }
+      var list = el('div', 'dl-opts'), locked = false, lang = (kind === 'pick-en' || kind === 'spell-pick') ? 'en' : 'cs';
       opts.forEach(function (o, i) {
-        var b = el('button', 'dl-opt'); b.type = 'button'; b.append(el('span', 'dl-k', String(i + 1)), el('span', 'dl-t', o[field])); if (st === 1) b.lang = 'en'; else b.lang = 'cs';
+        var b = el('button', 'dl-opt'); b.type = 'button'; b.lang = lang; b.append(el('span', 'dl-k', String(i + 1)), el('span', 'dl-t', o.t));
         b.onclick = function () {
           if (locked) return; locked = true; var ok = o.k === w.k;
           b.classList.add(ok ? 'ok' : 'no'); if (!ok) [].forEach.call(list.children, function (c, j) { if (opts[j].k === w.k) c.classList.add('ok'); });
-          [].forEach.call(list.children, function (c) { c.disabled = true; }); reveal(ok, w[field]);
+          [].forEach.call(list.children, function (c) { c.disabled = true; }); reveal(ok, correct);
         };
         list.append(b);
       });
       box.append(list, fb, cont);
-      box.onkeydown = null; state.key = function (e) { var n = +e.key; if (n >= 1 && n <= opts.length && !locked) list.children[n - 1].click(); else if (e.key === 'Enter' && !cont.hidden) cont.click(); };
+      state.key = function (e) { var n = +e.key; if (n >= 1 && n <= opts.length && !locked) list.children[n - 1].click(); else if (e.key === 'Enter' && !cont.hidden) cont.click(); };
     } else {
-      var f = el('form', 'dl-type'), inp = el('input'), sb = el('button', 'btn go', 'Check'); inp.type = 'text'; inp.autocomplete = 'off'; inp.autocapitalize = 'off'; inp.spellcheck = false; inp.setAttribute('aria-label', 'English word'); inp.placeholder = w.w.charAt(0) + '…'; inp.lang = 'en'; sb.type = 'submit';
+      var f = el('form', 'dl-type'), inp = el('input'), sb = el('button', 'btn go', 'Check'); inp.type = 'text'; inp.autocomplete = 'off'; inp.autocapitalize = 'off'; inp.spellcheck = false; inp.setAttribute('aria-label', 'English word'); inp.placeholder = kind === 'gaps' ? 'The whole word' : w.w.charAt(0) + '…'; inp.lang = 'en'; sb.type = 'submit';
       f.onsubmit = function (e) {
         e.preventDefault(); if (inp.disabled) return;
-        var norm = function (s) { return key(s).replace(/[’']/g, "'").replace(/^(to|a|an|the)\s+/, '').replace(/\s+/g, ' '); };
         var ok = norm(inp.value) === norm(w.w); inp.disabled = true; sb.hidden = true; inp.classList.add(ok ? 'ok' : 'no'); reveal(ok, w.w);
       };
       f.append(inp, sb); box.append(f, fb, cont); state.key = function (e) { if (e.key === 'Enter' && !cont.hidden) { e.preventDefault(); cont.click(); } };
-      setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) {} }, 50);
+      if (kind !== 'listen-type') setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) {} }, 50);
     }
   }
   document.addEventListener('keydown', function (e) { if (state && state.key && !/INPUT/.test((e.target || {}).tagName || '')) state.key(e); });
