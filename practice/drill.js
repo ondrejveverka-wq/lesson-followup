@@ -3,7 +3,8 @@
    English -> pick the Czech, Czech -> pick the English, Czech -> type the English. A wrong answer sends the word one step back.
    A word that goes through a round without a mistake climbs a bean level (1, 3, 7, 21 days); 4 beans = learned. All saved in this browser (lf-drill). */
 (function () {
-  var root = document.getElementById('dlapp'); if (!root) return;
+  function boot(root, opts) {
+  opts = opts || {};
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function ls(k, d) { try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
   function put(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
@@ -33,12 +34,33 @@
   function save() { put('lf-drill', prog); }
 
   /* ---- start screen ---- */
+  var homeShown = false;
   var level = ls('lf-drill-level', ''), state = null;
+  var qs = new URLSearchParams(location.search), fromEx = qs.get('e') && EX[qs.get('e')] ? qs.get('e') : '';
+  /* words of one exercise: bank words that appear in its text, plus the rest of its own set */
+  function exWords(slug) {
+    var x = EX[slug], txt = JSON.stringify(x).toLowerCase(), set = x.pack || '', out = [];
+    bank.forEach(function (b) {
+      if (b.w.length < 4 && b.set !== set) return;
+      var re = new RegExp('(^|[^a-z])' + b.k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '([^a-z]|$)');
+      if (re.test(txt) || (set && b.set === set)) out.push(b);
+    });
+    return out;
+  }
   function pool(set) { return bank.filter(function (b) { return (!level || b.lv === level) && (!set || b.set === set); }); }
   function beans(n, big) { var s = el('span', 'dl-beans' + (big ? ' big' : '')); for (var i = 0; i < MAXB; i++) s.append(el('i', i < n ? 'on' : '')); s.setAttribute('aria-label', n + ' of ' + MAXB + ' beans'); return s; }
   function setStats(words) { var l = 0, d = 0; words.forEach(function (w) { if (lvl(w.k) >= MAXB) l++; if (lvl(w.k) > 0 && due(w.k)) d++; }); return { learned: l, due: d }; }
 
+  function exHome() {
+    var x = EX[fromEx], ws = exWords(fromEx); state = null; root.innerHTML = '';
+    var back = el('a', 'btn ghost backbtn', '\u2190 Back to the exercise'); back.href = 'e/' + encodeURIComponent(fromEx) + '.html'; root.append(back);
+    root.append(el('p', 'sub', 'Words from "' + x.title + '"' + (ws.length ? ' (' + ws.length + ')' : '')));
+    if (ws.length < 5) { root.append(el('p', '', 'This exercise has too few words with a Czech translation for a drill. You can drill words from other sets.')); var a = el('a', 'btn go', 'Open Word Drill'); a.href = 'drill.html'; root.append(a); return; }
+    var go = el('button', 'btn go dl-go', 'Start a round'); go.type = 'button'; go.onclick = function () { start(ws); }; root.append(go);
+    var ul = el('ul', 'dl-list'); ws.slice(0, 40).forEach(function (b) { var li = el('li'), d = el('div'); d.append(el('b', '', b.w), el('small', '', b.cz)); li.append(d, beans(lvl(b.k))); ul.append(li); }); root.append(ul);
+  }
   function home() {
+    if (fromEx && !state && !homeShown) { homeShown = true; return exHome(); }
     state = null; root.innerHTML = '';
     var all = pool(), st = setStats(all);
     root.append(el('p', 'sub', 'Short rounds of 10 words. Every word goes up three steps with different tasks: pick or hear the translation, pick the English or the right spelling, then write it or fill in the missing letters. Words you get right come back later and later, until you know them.'));
@@ -78,16 +100,20 @@
     next();
   }
   function options(item, field) {
-    var others = shuffle(bank.filter(function (b) { return b.k !== item.w.k && b[field] !== item.w[field] && (b.lv === item.w.lv || Math.abs(b.w.length - item.w.w.length) < 6); }));
+    var n = item.w[field].split(' ').length, len = item.w[field].length;
+    var base = bank.filter(function (b) { return b.k !== item.w.k && b[field] !== item.w[field]; });
+    var near = base.filter(function (b) { var m = b[field].split(' ').length; return m === n && Math.abs(b[field].length - len) <= Math.max(4, len * 0.5) && (b.lv === item.w.lv || !item.w.lv); });
+    var far = base.filter(function (b) { return b[field].split(' ').length === n; });
     var seenT = {}, out = [];
-    others.forEach(function (o) { if (out.length < 3 && !seenT[o[field].toLowerCase()]) { seenT[o[field].toLowerCase()] = 1; out.push(o); } });
+    shuffle(near).concat(shuffle(far), shuffle(base)).forEach(function (o) { if (out.length < 3 && !seenT[o[field].toLowerCase()]) { seenT[o[field].toLowerCase()] = 1; out.push(o); } });
     return shuffle(out.concat([item.w]));
   }
   function bar() {
     var done = state.items.filter(function (i) { return i.step >= 3; }).length, b = el('div', 'dl-bar'), f = el('i'); f.style.width = Math.round(100 * (state.items.reduce(function (a, i) { return a + Math.min(i.step, 3); }, 0)) / (3 * state.total)) + '%';
     b.append(f); b.setAttribute('role', 'progressbar'); b.setAttribute('aria-valuenow', done); b.setAttribute('aria-valuemax', state.total); b.setAttribute('aria-label', done + ' of ' + state.total + ' words done');
-    var top = el('div', 'dl-top'); var q = el('a', 'dl-quit', 'Stop'); q.href = '#'; q.onclick = function (e) { e.preventDefault(); home(); };
-    top.append(b, q); return top;
+    var top = el('div', 'dl-top'); top.append(b);
+    if (!opts.words) { var q = el('a', 'dl-quit', 'Stop'); q.href = '#'; q.onclick = function (e) { e.preventDefault(); home(); }; top.append(q); }
+    return top;
   }
   function advance(item, ok, tap) {
     if (ok) item.step++; else { item.miss = true; state.wrong++; item.step = Math.max(0, item.step - 1); }
@@ -179,12 +205,16 @@
 
   function finish() {
     var s = state, clean = s.items.filter(function (i) { return !i.miss; }).length; state = null; root.innerHTML = '';
+    if (opts.onFinish) { opts.onFinish({ right: clean, total: s.total, wrong: s.total - clean }); return; }
     if (window.lfProgress) window.lfProgress.done('drill', { total: s.total, wrong: 0 });
     var box = el('div', 'dl-end'); box.append(el('h2', '', clean === s.total ? 'Clean round.' : 'Round done.'), el('p', 'sub', clean + ' of ' + s.total + ' words with no mistake. ' + (s.total - clean ? 'The others come back sooner.' : 'They come back later and later.')));
     var ul = el('ul', 'dl-list'); s.items.forEach(function (i) { var li = el('li'), d = el('div'); d.append(el('b', '', i.w.w), el('small', '', i.w.cz)); li.append(d, beans(lvl(i.w.k))); ul.append(li); });
     var again = el('button', 'btn go', 'Another round'); again.type = 'button'; again.onclick = function () { start(s.pool); };
-    var back = el('button', 'rvbtn', 'All sets'); back.type = 'button'; back.onclick = home;
+    var back = el('button', 'rvbtn', 'All sets'); back.type = 'button'; back.onclick = function () { if (fromEx) { homeShown = false; } home(); };
     var row = el('div', 'dl-endrow'); row.append(again, back); box.append(ul, row); root.append(box);
   }
-  home();
+  if (opts.words) start(opts.words.map(function (x) { return { w: x[0], k: key(x[0]), cz: x[1], d: x[2] || '', set: opts.set || '', lv: opts.level || '' }; })); else home();
+  }
+  window.lfDrill = { mount: boot };
+  var r0 = document.getElementById('dlapp'); if (r0) boot(r0, {});
 })();

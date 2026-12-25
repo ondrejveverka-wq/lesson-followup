@@ -4,22 +4,22 @@
 
 Good to know:
 - Every exercise has its own page and link, which a teacher can send to a student or show as a QR code in class.
-- Exercise types: Multiple choice, Gap fill, Matching, Flip cards, Spin the wheel, Sorting, Word order, Memory game, Speaking, Choose the right form, Write the sentence, Conversation, Listening, Listen and write, Reading.
+- Exercise types: Multiple choice, Gap fill, Matching, Flip cards, Spin the wheel, Sorting, Word order, Memory game, Speaking, Choose the right form, Write the sentence, Conversation, Listening, Listen and write, Word drill, Reading.
 - Levels: A1 beginner, A2 elementary, B1 intermediate, B2 upper-intermediate, C1 advanced. Many exercises focus on mistakes Czech speakers often make.
 - Free to use for learning and teaching. Please do not resell the materials.
 
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 951 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 977 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Exercises by level, type and topic
-- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 201 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 319 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 269 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 165 exercises.
-- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 49 exercises.
+- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 209 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 326 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 273 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 170 exercises.
+- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 51 exercises.
 - [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 218 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 196 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
@@ -34,15 +34,16 @@ Good to know:
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 23 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 19 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
+- [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 26 exercises.
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 12 exercises.
-- [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 17 exercises.
+- [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 19 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 17 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 10 exercises.
 - [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 16 exercises.
 - [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 11 exercises.
-- [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 25 exercises.
+- [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 26 exercises.
 - [Family Trees exercises](https://lessonfollowup.com/practice/topic-family-trees.html): 4 exercises.
-- [Present simple exercises](https://lessonfollowup.com/practice/topic-present-simple.html): 45 exercises.
+- [Present simple exercises](https://lessonfollowup.com/practice/topic-present-simple.html): 46 exercises.
 - [Countries & Nationalities exercises](https://lessonfollowup.com/practice/topic-countries-nationalities.html): 5 exercises.
 - [Describe the Job exercises](https://lessonfollowup.com/practice/topic-describe-the-job.html): 9 exercises.
 - [Body Parts & Injuries exercises](https://lessonfollowup.com/practice/topic-body-parts-injuries.html): 5 exercises.
@@ -82,6 +83,8 @@ Good to know:
 - [Business English exercises](https://lessonfollowup.com/practice/topic-business-english.html): 21 exercises.
 - [Listening: true stories exercises](https://lessonfollowup.com/practice/topic-listening-true-stories.html): 8 exercises.
 - [Spelling and numbers exercises](https://lessonfollowup.com/practice/topic-spelling-and-numbers.html): 13 exercises.
+- [Word Drill exercises](https://lessonfollowup.com/practice/topic-word-drill.html): 21 exercises.
+- [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 27 exercises.
 - [Rankings: first, second, third exercises](https://lessonfollowup.com/practice/topic-rankings-first-second-third.html): 7 exercises.
 - [Christmas toast: say a few words exercises](https://lessonfollowup.com/practice/topic-christmas-toast-say-a-few-words.html): 9 exercises.
 - [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 8 exercises.
@@ -103,7 +106,6 @@ Good to know:
 - [Is the truck ready? exercises](https://lessonfollowup.com/practice/topic-is-the-truck-ready.html): 8 exercises.
 - [What's happening right now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html): 13 exercises.
 - [Advanced grammar exercises](https://lessonfollowup.com/practice/topic-advanced-grammar.html): 4 exercises.
-- [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
 ## Digital lessons
 - [Beyond Christmas: Four Mystery Holidays: Winter traditions, belief and one big question.](https://lessonfollowup.com/digital/l/beyond-christmas.html): B1+-B2. Ten festive words, a mystery listening about Hanukkah, Diwali, Eid al-Fitr and Japanese New Year, a short reading for each, and a discussion: should people who are not Christian celebrate Christmas? Czech help is off until you switch it on.
@@ -260,6 +262,14 @@ Good to know:
 - [Level 2: new orders today (H12, C18, 3J)](https://lessonfollowup.com/practice/e/spell-codes-orders.html): Listen and write, Spelling and numbers. At work in logistics: new orders arrived today. Listen to the short order codes and write them.
 - [Level 2: in the warehouse (shelf B7)](https://lessonfollowup.com/practice/e/spell-codes-warehouse.html): Listen and write, Spelling and numbers. Logistics English: where is it in the warehouse? Listen to the shelf and gate codes and write them.
 - [Level 2: spell the name (on the phone)](https://lessonfollowup.com/practice/e/spell-names-booking.html): Listen and write, Spelling and numbers. Someone says their surname and spells it, like on the phone at a hotel or an office. Write the name.
+- [Word Drill: Beyond Christmas (Starter): Four Mystery Holidays](https://lessonfollowup.com/practice/e/drill-beyond-christmas-starter-four-mystery-holidays.html): Word drill, Word Drill. 27 words from "Beyond Christmas (Starter): Four Mystery Holidays". Short rounds with different tasks until the words stick.
+- [Word Drill: Be or Do?](https://lessonfollowup.com/practice/e/drill-be-or-do.html): Word drill, Word Drill. 16 words from "Be or Do?". Short rounds with different tasks until the words stick.
+- [Word Drill: Does she drive trucks?](https://lessonfollowup.com/practice/e/drill-does-she-drive-trucks.html): Word drill, Word Drill. 23 words from "Does she drive trucks?". Short rounds with different tasks until the words stick.
+- [Word Drill: Solve it by phone](https://lessonfollowup.com/practice/e/drill-solve-it-by-phone.html): Word drill, Word Drill. 12 words from "Solve it by phone". Short rounds with different tasks until the words stick.
+- [Word Drill: How often? (late, delayed, cancelled)](https://lessonfollowup.com/practice/e/drill-how-often-late-delayed-cancelled.html): Word drill, Word Drill. 23 words from "How often? (late, delayed, cancelled)". Short rounds with different tasks until the words stick.
+- [Word Drill: What's happening now?](https://lessonfollowup.com/practice/e/drill-what-s-happening-now.html): Word drill, Word Drill. 14 words from "What's happening now?". Short rounds with different tasks until the words stick.
+- [Word Drill: Is the truck ready?](https://lessonfollowup.com/practice/e/drill-is-the-truck-ready.html): Word drill, Word Drill. 19 words from "Is the truck ready?". Short rounds with different tasks until the words stick.
+- [Word Drill: What's happening right now?](https://lessonfollowup.com/practice/e/drill-what-s-happening-right-now.html): Word drill, Word Drill. 30 words from "What's happening right now?". Short rounds with different tasks until the words stick.
 - [At the café: what is it? (photos)](https://lessonfollowup.com/practice/e/photo-cafe-menu.html): Multiple choice, Food and drink. Look at the photo and choose the right word from the menu.
 - [Clothes in photos](https://lessonfollowup.com/practice/e/photo-clothes.html): Flip cards, Clothes. Look at the photo, say the word, then flip the card.
 - [The cat at my door](https://lessonfollowup.com/practice/e/story-the-cat-at-my-door-a1.html): Reading, Short stories. Every morning a grey cat waits at Jana’s door. She gives it milk. Then she meets the cat’s real family.
@@ -547,6 +557,13 @@ Good to know:
 - [Level 3: licence plates (a phone call)](https://lessonfollowup.com/practice/e/spell-calls-licence-plates.html): Listen and write, Spelling and numbers. Drivers call the warehouse and say their licence plate, like H12 C1893. Listen and write the whole plate.
 - [Level 3: phone numbers (call me back)](https://lessonfollowup.com/practice/e/spell-calls-phone-numbers.html): Listen and write, Spelling and numbers. Colleagues and customers leave their phone numbers. Listen to the call and write the number.
 - [Level 3: tracking numbers (where is my parcel?)](https://lessonfollowup.com/practice/e/spell-calls-tracking.html): Listen and write, Spelling and numbers. Customers call about their parcels and read the long tracking number. Listen and write it.
+- [Word Drill: Describe the Job](https://lessonfollowup.com/practice/e/drill-describe-the-job.html): Word drill, Word Drill. 13 words from "Describe the Job". Short rounds with different tasks until the words stick.
+- [Word Drill: The UK and British English](https://lessonfollowup.com/practice/e/drill-the-uk-and-british-english.html): Word drill, Word Drill. 10 words from "The UK and British English". Short rounds with different tasks until the words stick.
+- [Word Drill: Cooking: verbs and recipes](https://lessonfollowup.com/practice/e/drill-cooking-verbs-and-recipes.html): Word drill, Word Drill. 10 words from "Cooking: verbs and recipes". Short rounds with different tasks until the words stick.
+- [Word Drill: The Animal Clock](https://lessonfollowup.com/practice/e/drill-the-animal-clock.html): Word drill, Word Drill. 25 words from "The Animal Clock". Short rounds with different tasks until the words stick.
+- [Word Drill: Body Parts, Injuries and Past Simple](https://lessonfollowup.com/practice/e/drill-body-parts-injuries-and-past-simple.html): Word drill, Word Drill. 14 words from "Body Parts, Injuries and Past Simple". Short rounds with different tasks until the words stick.
+- [Word Drill: The Great Classroom Debate](https://lessonfollowup.com/practice/e/drill-the-great-classroom-debate.html): Word drill, Word Drill. 38 words from "The Great Classroom Debate". Short rounds with different tasks until the words stick.
+- [Word Drill: Vacation Series](https://lessonfollowup.com/practice/e/drill-vacation-series.html): Word drill, Word Drill. 25 words from "Vacation Series". Short rounds with different tasks until the words stick.
 - [Numbers in order: 1st, 2nd, 3rd…](https://lessonfollowup.com/practice/e/rank-ordinals-match.html): Matching, Rankings: first, second, third. Match the short form with the word.
 - [First, second, third: complete the sentence](https://lessonfollowup.com/practice/e/rank-ordinals-gap.html): Gap fill, Rankings: first, second, third. Write the number in words.
 - [Favourite films: read the list](https://lessonfollowup.com/practice/e/rank-films-quiz.html): Multiple choice, Rankings: first, second, third. A made-up list of the top films. Find the right number.
@@ -817,6 +834,10 @@ Good to know:
 - [Step 3 · Conversation: The national animal](https://lessonfollowup.com/practice/e/steps-pp-past-3.html): Conversation, Step by step: present perfect or past simple. Scotland chose a very strange animal.
 - [The man who sold the Eiffel Tower](https://lessonfollowup.com/practice/e/listen-eiffel-b1.html): Listening, Listening: true stories. In 1925 a con man sold the Eiffel Tower. Then he tried to sell it again.
 - [Where are our chairs?](https://lessonfollowup.com/practice/e/listen-delivery-b1.html): Listening, Listening: business English. Mark calls a supplier about a late delivery. The reason is very small, and very funny.
+- [Word Drill: Dispatch Desk](https://lessonfollowup.com/practice/e/drill-dispatch-desk.html): Word drill, Word Drill. 15 words from "Dispatch Desk". Short rounds with different tasks until the words stick.
+- [Word Drill: Extreme adjectives: freezing, starving, huge](https://lessonfollowup.com/practice/e/drill-extreme-adjectives-freezing-starving-huge.html): Word drill, Word Drill. 19 words from "Extreme adjectives: freezing, starving, huge". Short rounds with different tasks until the words stick.
+- [Word Drill: Beyond Christmas: Four Mystery Holidays](https://lessonfollowup.com/practice/e/drill-beyond-christmas-four-mystery-holidays.html): Word drill, Word Drill. 38 words from "Beyond Christmas: Four Mystery Holidays". Short rounds with different tasks until the words stick.
+- [Word Drill: The Fear Ladder](https://lessonfollowup.com/practice/e/drill-the-fear-ladder.html): Word drill, Word Drill. 11 words from "The Fear Ladder". Short rounds with different tasks until the words stick.
 - [Who is fourth? Race and team ranking](https://lessonfollowup.com/practice/e/rank-race-quiz.html): Multiple choice, Rankings: first, second, third. Read the results. One rider can be fourth while his team is third.
 - [Your favourite thing: who is number one?](https://lessonfollowup.com/practice/e/rank-speak.html): Speaking, Rankings: first, second, third. Talk about your favourite sport, film or series and the ranking in it.
 - [Spin: your top three](https://lessonfollowup.com/practice/e/rank-wheel.html): Spin the wheel, Rankings: first, second, third. Spin the wheel and talk for one minute about your own ranking.
@@ -1032,6 +1053,11 @@ Good to know:
 - [Czech false friends at work: actual, control, provision](https://lessonfollowup.com/practice/e/biz-false-friends-b2.html): Multiple choice, Business English: words and collocations. aktuální is not actual, kontrolovat is not control, provize is not provision.
 - [The summer people couldn’t stop dancing](https://lessonfollowup.com/practice/e/listen-dancing-b2.html): Listening, Listening: true stories. Strasbourg, 1518: hundreds of people danced for weeks – and the doctors prescribed more dancing.
 - [Friday is the worst day to launch](https://lessonfollowup.com/practice/e/listen-launch-b2.html): Listening, Listening: business English. Two colleagues look at the data and change the date of a product launch.
+- [Word Drill: Describing a home](https://lessonfollowup.com/practice/e/drill-describing-a-home.html): Word drill, Word Drill. 10 words from "Describing a home". Short rounds with different tasks until the words stick.
+- [Word Drill: Phrasal verbs for work and life (B2)](https://lessonfollowup.com/practice/e/drill-phrasal-verbs-for-work-and-life-b2.html): Word drill, Word Drill. 14 words from "Phrasal verbs for work and life (B2)". Short rounds with different tasks until the words stick.
+- [Word Drill: B1 Preliminary: exam practice](https://lessonfollowup.com/practice/e/drill-b1-preliminary-exam-practice.html): Word drill, Word Drill. 13 words from "B1 Preliminary: exam practice". Short rounds with different tasks until the words stick.
+- [Word Drill: The Overlooked Story of America](https://lessonfollowup.com/practice/e/drill-the-overlooked-story-of-america.html): Word drill, Word Drill. 20 words from "The Overlooked Story of America". Short rounds with different tasks until the words stick.
+- [Word Drill: Accounting and finance](https://lessonfollowup.com/practice/e/drill-accounting-and-finance.html): Word drill, Word Drill. 15 words from "Accounting and finance". Short rounds with different tasks until the words stick.
 - [Hard word → easy phrase: deteriorate → get worse](https://lessonfollowup.com/practice/e/b1-simple-words-match-2.html): Matching, B1 Preliminary: exam practice. Many long Latin words have a short English phrase. Match them.
 - [I was going to call you…](https://lessonfollowup.com/practice/e/future-past-quiz.html): Multiple choice, Future in the past: was going to, would. Plans and predictions that were in the future then.
 - [It was supposed to be funny](https://lessonfollowup.com/practice/e/future-past-gap.html): Gap fill, Future in the past: was going to, would. One word in each gap: about, due, would, were, on…
@@ -1148,6 +1174,8 @@ Good to know:
 - [Negotiating: provided that, meet halfway, common ground](https://lessonfollowup.com/practice/e/biz-negotiation-c1.html): Multiple choice, Business English: negotiating. Make offers, set conditions and say no politely.
 - [Business words: stakeholder, bottleneck, streamline](https://lessonfollowup.com/practice/e/biz-vocab-match-c1.html): Matching, Business English: words and collocations. Words from reports, meetings and LinkedIn.
 - [The war Australia lost to birds](https://lessonfollowup.com/practice/e/listen-emu-c1.html): Listening, Listening: true stories. In 1932 the Australian army sent soldiers with machine guns to fight emus. It did not go to plan.
+- [Word Drill: Phrasal verbs](https://lessonfollowup.com/practice/e/drill-phrasal-verbs.html): Word drill, Word Drill. 17 words from "Phrasal verbs". Short rounds with different tasks until the words stick.
+- [Word Drill: Formal or informal?](https://lessonfollowup.com/practice/e/drill-formal-or-informal.html): Word drill, Word Drill. 19 words from "Formal or informal?". Short rounds with different tasks until the words stick.
 - [Never have I … : inversion](https://lessonfollowup.com/practice/e/inversion-quiz-c1.html): Multiple choice, Inversion and cleft sentences. After a negative word at the start, the verb comes before the subject.
 - [Inversion for emphasis](https://lessonfollowup.com/practice/e/c1-inversion.html): Write the sentence, Advanced grammar. Start with the negative word.
 - [Inversion: choose the right order](https://lessonfollowup.com/practice/e/c1-inversion-quiz.html): Multiple choice, Advanced grammar. After a negative opening, the verb goes first.
