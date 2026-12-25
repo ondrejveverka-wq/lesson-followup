@@ -17,3 +17,12 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', button); else button();
 })();
+
+/* 25 Dec 2026: the phone's status bar follows dark mode (theme-color), so no light strip above the navy page. */
+(function () {
+  var H = document.documentElement, M = document.querySelector('meta[name="theme-color"]');
+  if (!M) { M = document.createElement('meta'); M.name = 'theme-color'; document.head.appendChild(M); }
+  if (!M.getAttribute('data-day')) M.setAttribute('data-day', M.content || '');
+  var sync = function () { M.content = H.classList.contains('ecb-night') ? '#0E1A33' : M.getAttribute('data-day'); };
+  sync(); try { new MutationObserver(sync).observe(H, { attributes: true, attributeFilter: ['class'] }); } catch (e) {}
+})();
