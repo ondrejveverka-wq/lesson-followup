@@ -12,6 +12,8 @@
   /* Anonymous usage counts: window.lfUse(key, "open" | "done"). Once per browser tab per key (so reloads do not inflate). */
   function lfUseHeaders() { var h = { "Content-Type": "application/json" }; try { var s = JSON.parse(localStorage.getItem("lf-teacher") || "null"); if (s && s.token) h.Authorization = "Bearer " + s.token; } catch (e) {} return h; }
   window.lfUse = function (key, t) {
+    /* recently used shelf (25 Dec 2026): the last 24 exercises opened in this browser */
+    if (t === "open" && /^ex-/.test(key)) { try { var rc = JSON.parse(localStorage.getItem("lf-recent") || "[]").filter(function (x) { return x !== key; }); rc.unshift(key); localStorage.setItem("lf-recent", JSON.stringify(rc.slice(0, 24))); } catch (e) {} }
     if (!LIVE) return;
     try { var sk = "lf-use-" + t + "-" + key; if (sessionStorage.getItem(sk)) return; sessionStorage.setItem(sk, "1"); } catch (e) {}
     try { fetch(API + "/use", { method: "POST", headers: lfUseHeaders(), body: JSON.stringify({ k: key, t: t }), keepalive: true }).catch(function () {}); } catch (e) {}

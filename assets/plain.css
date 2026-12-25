@@ -513,3 +513,29 @@ html body .list .ex .ex-art .cart{height:84px;max-height:none}
 html.ecb-night .cart .bl{fill:#2E4272}
 @media (max-width:640px){html body .ex .tasks{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:100%}html body .ex .task{font-size:12px;padding:3px 6px;min-width:0;white-space:nowrap}}
 @media (max-width:640px){html body .ex .task .pre{display:none}}
+/* dark mode keeps a tint per type (25 Dec 2026) */
+html.ecb-night body .list .ex .ex-art{background:var(--tn,#1B2B4F)}
+.ex-art.t-quiz{--tn:#3A3320}.ex-art.t-gap{--tn:#1D3550}.ex-art.t-match{--tn:#1F3B35}.ex-art.t-flip{--tn:#3C2740}.ex-art.t-wheel{--tn:#3F3120}.ex-art.t-sort{--tn:#2C2A52}.ex-art.t-order{--tn:#1B3D42}.ex-art.t-memory{--tn:#432A45}.ex-art.t-speak,.ex-art.t-dialogue{--tn:#43291F}.ex-art.t-circle{--tn:#3B3A1E}.ex-art.t-write{--tn:#25345A}.ex-art.t-listen,.ex-art.t-spell{--tn:#173A55}.ex-art.t-drill{--tn:#43301B}.ex-art.t-story{--tn:#3A3324}.ex-art.t-lessonex,.ex-art.t-lesson{--tn:#2F3550}
+/* shelf row */
+html body .filters .shelf{display:flex;gap:8px;margin:6px 0 2px;flex-wrap:wrap}
+html body .filters .shb{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid #D9B968;background:#FBF3DD;color:#0E1A33;font:700 15px "DM Sans",Inter,system-ui,sans-serif;cursor:pointer}
+html body .filters .shb img{width:18px;height:18px}
+html body .filters .shb .shn{min-width:20px;padding:0 6px;border-radius:999px;background:rgba(14,26,51,.12);font-size:13px;text-align:center}
+html body .filters .shb.on{background:#F5C842;border-color:#C99A1E}
+html body .filters .shb.zero{opacity:.5}
+html.ecb-night body .filters .shb{background:#101C36;color:#F2E6CA;border-color:#8A7236}
+html.ecb-night body .filters .shb.on{background:#F5C842;color:#0E1A33}
+html.ecb-night body .filters .shb .shn{background:rgba(242,230,202,.18)}
+html.ecb-night body .filters .shb.on .shn{background:rgba(14,26,51,.18)}
+
+/* 25 Dec 2026, bolder pictures: saturated colour per type (day and night), sticker outlines, taller */
+html body .list .ex .ex-art{background:var(--ta)!important}
+html.ecb-night body .list .ex .ex-art{background:color-mix(in srgb,var(--ta) 74%,#0E1A33)!important}
+html body .list .ex .ex-art .cart{height:104px}
+@media (min-width:641px){html body .list .ex .ex-art .cart{height:136px}}
+.cart .p,.cart .y,.cart .bl{stroke:#0E1A33;stroke-width:1.6}
+.cart .p{fill:#fff}.cart .y{fill:#FFD23F}.cart .i{fill:#1E2F5C}.cart .g{fill:rgba(255,255,255,.75)}
+.cart .bl{fill:#fff;stroke:#0E1A33;stroke-dasharray:4 3}
+.cart .s.i{stroke:#1E2F5C;stroke-width:3.2}.cart .s.y{stroke:#FFE27A}.cart .s.g{stroke:#fff}
+html.ecb-night .cart .p{fill:#fff}html.ecb-night .cart .i{fill:#1E2F5C}html.ecb-night .cart .g{fill:rgba(255,255,255,.75)}html.ecb-night .cart .s.i{stroke:#1E2F5C}html.ecb-night .cart .s.g{stroke:#fff}html.ecb-night .cart .bl{fill:#fff}
+.ex-art.t-quiz{--ta:#FFB938}.ex-art.t-gap{--ta:#4FB3F2}.ex-art.t-match{--ta:#5CCB8A}.ex-art.t-flip{--ta:#F77FA8}.ex-art.t-wheel{--ta:#FF8F4D}.ex-art.t-sort{--ta:#9C86F7}.ex-art.t-order{--ta:#2EC4B6}.ex-art.t-memory{--ta:#E36FC4}.ex-art.t-speak{--ta:#FF7461}.ex-art.t-dialogue{--ta:#FF9A7A}.ex-art.t-circle{--ta:#E9C92E}.ex-art.t-write{--ta:#7C9CF2}.ex-art.t-listen{--ta:#3AA0E0}.ex-art.t-spell{--ta:#22B8CF}.ex-art.t-drill{--ta:#F29A1F}.ex-art.t-story{--ta:#C79B6D}.ex-art.t-lessonex{--ta:#A9B5C9}.ex-art.t-lesson{--ta:#CDBE94}
