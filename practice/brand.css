@@ -558,6 +558,12 @@ html.ecb-night .lvcz{color:#e6c97a}
 @media (prefers-reduced-motion:reduce){.bd-out,.bd-in,.bd-cur.tap::after{animation:none!important}}
 .acc-teach{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:14px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px}
 .acc-who{grid-template-columns:repeat(2,minmax(0,1fr))}.acc-who .acc-tn{font-size:22px}.acc-who .acc-tile{padding:18px 16px}@media (min-width:821px){.acc-who{max-width:640px}}
+
+/* gentle log-in suggestion on the finish screen (26 Dec 2026) */
+.lf-nudge{margin:14px 0 0;padding:12px 14px;border-radius:14px;border:1px dashed var(--nv-line,#E2D6BC);text-align:left;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.lf-nudge-t{margin:0;font-size:14px;line-height:1.4;opacity:.85}
+.lf-nudge .pg-acct{margin:0;padding:0;border:0}.lf-nudge .pg-acct>p{display:none}
+.lf-nudge-x{min-height:36px;padding:6px 14px;border:0;background:transparent;color:inherit;font:600 14px 'DM Sans',Inter,sans-serif;text-decoration:underline;opacity:.75;cursor:pointer}
 /* coffee card next to the taller streak card: spread title, beans and text over the full height instead of leaving the bottom empty */
 @media (min-width:821px){#stampslot .stampcard{display:flex;flex-direction:column;justify-content:space-between}}
 .dl-search{margin:0 0 14px}.dl-search input{width:100%;box-sizing:border-box;min-height:50px;padding:0 18px;border-radius:999px;border:1.5px solid var(--nv-line,#E2D6BC);background:var(--nv-800,#fff);color:inherit;font:600 16px 'DM Sans',Inter,sans-serif}

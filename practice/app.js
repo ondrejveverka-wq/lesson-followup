@@ -1810,6 +1810,19 @@ function startPlayer() {
       }
       if (window.lfLike) box.append(window.lfLike('ex-' + slug, ex.title)); /* Like / Dislike also on the finish screen (22 Dec 2026) */
       box.append(row, row2);
+      /* Gentle, dismissible log-in suggestion after the very first finished exercise (26 Dec 2026). Never in a homework flow, never again once dismissed or signed in. Sits below the buttons so Next stays where it is. */
+      try {
+        const L = window.lfSync, firstDay = (JSON.parse(localStorage.getItem('lf-days') || '[]') || []).length <= 1;
+        if (L && L.mount && !L.signedIn() && !hwCode && !autoCode && firstDay && !localStorage.getItem('lf-nudge')) {
+          const nd = el('div', 'lf-nudge');
+          const nt = el('p', 'lf-nudge-t', 'Keep your streak safe. Log in free to save it, with your words and mistakes, on every device. Optional.');
+          const nh = el('div', '');
+          const nx = el('button', 'lf-nudge-x', 'Not now'); nx.type = 'button';
+          nx.onclick = () => { try { localStorage.setItem('lf-nudge', '1'); } catch (e) {} nd.remove(); };
+          nd.append(nt, nh, nx); box.append(nd); L.mount(nh);
+          if (!nh.childNodes.length) nd.remove();
+        }
+      } catch (e) {}
       if (sc) {
         const mlist = () => (missed.length ? '\n\nMistakes:\n' + missed.slice(0, 60).map((m, i) => `${i + 1}. ${m}`).join('\n') + (missed.length > 60 ? `\n… and ${missed.length - 60} more` : '') : (sc.wrong && ex.type === 'memory' ? '\n\n(Memory game: wrong tries are not listed.)' : ''));
         const scoreText = (name) => [`Name: ${name || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`, `Code: ${autoCode}`].join('\n') + mlist() + rep();
@@ -2322,7 +2335,8 @@ function startIndex() {
     const skBtn = {}; [...sk.children].forEach((b, i) => { skBtn[['all', 'vocab', 'listen', 'grammar', 'read'][i]] = b; });
     const names = { all: 'All', vocab: 'Vocabulary', listen: 'Listening', grammar: 'Grammar', read: 'Reading' };
     window.lfCounts = (bySkill, byLevel) => {
-      Object.keys(skBtn).forEach((k) => { const n = k === 'all' ? bySkill.length : bySkill.filter(([, ex]) => SKILLS[k](ex)).length; skBtn[k].textContent = names[k] + ' ' + n; skBtn[k].classList.toggle('zero', !n && k !== skill); });
+      const fin = bySkill.filter(([, ex]) => ex.type !== 'lesson' && ex.type !== 'wheel' && (ex.type !== 'lessonex' || FIN_LESSON_KINDS.test(ex.kind))); /* same count as the line under the search: only exercises you can finish (26 Dec 2026) */
+      Object.keys(skBtn).forEach((k) => { const n = k === 'all' ? fin.length : fin.filter(([, ex]) => SKILLS[k](ex)).length; skBtn[k].textContent = names[k] + ' ' + n; skBtn[k].classList.toggle('zero', !n && k !== skill); });
       [...lvRow.querySelectorAll('.fbtn')].slice(1).forEach((b) => { const n = byLevel.filter(([, ex]) => ex.level === b.textContent).length; b.classList.toggle('zero', !n && level !== b.textContent); b.title = n + ' ' + (n === 1 ? 'exercise' : 'exercises'); });
     };
     /* what is switched on, each one removable, plus one Clear all */
