@@ -1047,7 +1047,8 @@ function runSort(ex, stage, h) {
     };
     pool.append(b);
   });
-  stage.append(pool, buckets);
+  /* 26 Dec 2026: on phones the boxes come first, so a word and its box are on screen together */
+  if (window.matchMedia && matchMedia('(max-width:560px)').matches) stage.append(buckets, pool); else stage.append(pool, buckets);
   /* drag and drop (mouse and touch); tapping still works */
   let drag = null;
   const overBucket = (x, y) => { const t = document.elementFromPoint(x, y); return t && t.closest ? t.closest('.bucket') : null; };
@@ -2287,7 +2288,9 @@ function startIndex() {
   const levels = [...new Set(entries.map(([, e]) => e.level).filter(Boolean))].sort();
   const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t)).sort((a, b) => TYPES[a].localeCompare(TYPES[b])); /* A to Z, his ask 10 Dec */
   group('Level', levels, {}, (v) => (level = v));
-  { const ql = new URLSearchParams(location.search).get('level'); /* from the level test: index.html?level=B1 */
+  { const qp = new URLSearchParams(location.search); let ql = qp.get('level'); /* from the level test: index.html?level=B1 */
+    /* 26 Dec 2026: a student who took the level test opens the list at that level; "All" is one tap away. Not when a link already chose something. */
+    if (!ql && !qp.get('q') && !qp.get('skill') && !qp.get('pack')) { try { ql = localStorage.getItem('lf-level') || ''; } catch (e) { ql = ''; } }
     if (ql && levels.includes(ql)) { level = ql; const fr = filters.querySelector('.frow'); if (fr) fr.querySelectorAll('.fbtn').forEach((x) => x.classList.toggle('on', x.textContent === ql)); } }
   /* Business is its own switch, so it combines with a level (A1 + Business) */
   if (entries.some(([, e]) => busy(e))) group('English', ['everyday', 'biz'], { everyday: 'Everyday', biz: 'Business' }, (v) => (biz = v), 'Both');

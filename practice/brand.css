@@ -568,3 +568,11 @@ html.ecb-night .lvcz{color:#e6c97a}
 @media (min-width:821px){#stampslot .stampcard{display:flex;flex-direction:column;justify-content:space-between}}
 .dl-search{margin:0 0 14px}.dl-search input{width:100%;box-sizing:border-box;min-height:50px;padding:0 18px;border-radius:999px;border:1.5px solid var(--nv-line,#E2D6BC);background:var(--nv-800,#fff);color:inherit;font:600 16px 'DM Sans',Inter,sans-serif}
 .dl-foundgo{width:100%;min-height:48px;margin:0 0 14px}
+
+/* 26 Dec 2026: sorting on phones. The boxes come first (app.js) and sit two side by side and short, so a word and its box are on screen together. */
+@media (max-width:560px){
+  body[data-sec="practice"] .buckets{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+  body[data-sec="practice"] .bucket{min-height:120px;padding:10px 8px}
+  body[data-sec="practice"] .bucket h3{font-size:20px;margin:0 0 6px}
+  body[data-sec="practice"] .pool{margin-bottom:0;margin-top:4px}
+}
