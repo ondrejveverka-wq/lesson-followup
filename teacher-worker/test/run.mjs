@@ -33,7 +33,7 @@ writeFileSync(dir + ".dev.vars", [
   "ADMIN_EMAILS=owner@example.com",
   "GAME_READY_MS=0",
   "NOTIFY_EMAIL=owner@example.com",
-  "PER_LINK_PER_DAY=3",
+  "PER_LINK_PER_DAY=4",
   "PER_DEVICE_PER_MINUTE=50",
   "COPIES_PER_DEVICE_MINUTE=50",
 ].join("\n") + "\n");
@@ -83,7 +83,7 @@ try {
   r = await call("/h/" + code, { origin: "https://lessonfollowup.com" }); assert.deepEqual(r.data, { active: true, teacher: "Jana", title: "Past simple", group: null, students: null, student: null }); ok("student page sees the teacher's first name only");
   r = await call("/h/zzzzzzzz"); assert.equal(r.status, 404); ok("unknown link is 404");
 
-  r = await call("/send", { method: "POST", body: { code, name: "Petr\nBcc: x@y.z", subject: "Score: Past simple 8/10", message: "Name: Petr\nScore: 8 / 10\n\nMistakes:\n1. I goed → I went" } });
+  r = await call("/send", { method: "POST", body: { code, name: "Petr\nBcc: x@y.z", subject: "Score: Past simple 8/10", message: "Name: Petr\nScore: 8 / 10", score: { right: 8, total: 10 }, mistakes: ["I goed → I went"] } });
   assert.equal(r.status, 200, JSON.stringify(r.data)); assert.equal(r.data.teacher, "Jana");
   let all = outbox();
   const owner1 = all.filter((m) => m.to_addr === "owner@example.com"); assert.equal(owner1.length, 1); assert.match(owner1[0].subject, /New teacher.*Jana/); assert.match(owner1[0].body, /jana@example\.com/);
@@ -93,6 +93,12 @@ try {
   assert.match(mails[0].body, /I goed → I went/); assert.match(mails[0].body, /3\.B Tuesday/);
   ok("student result is e-mailed to that teacher only, with the mistake report");
 
+  /* fixed e-mail text: the subject comes from the server, links typed by a student are removed */
+  r = await call("/send", { method: "POST", body: { code, name: "Eve", subject: "URGENT: log in at evil.com", message: "x", note: "Please click https://evil.example/login or visit pay-now.com today" } });
+  assert.equal(r.status, 200); mails = outbox().filter((m) => m.to_addr === "jana@example.com"); const evil = mails[mails.length - 1];
+  assert.ok(!/URGENT|evil|pay-now/.test(evil.subject + evil.body), "no client subject, no links"); assert.match(evil.body, /\[link removed\]/); assert.match(evil.subject, /^Homework result: Past simple · Eve$/);
+  ok("e-mail text is built by the server; the browser's subject is ignored and typed links are removed");
+
   r = await call("/send", { method: "POST", body: { code, name: "A", message: "Score: 6 / 10", subject: "Homework: x", copyTo: "Kid@Example.com", score: { right: 6, total: 10 } } });
   assert.equal(r.status, 200); assert.equal(r.data.copied, true);
   let kid = outbox().filter((m) => m.to_addr === "kid@example.com"); assert.equal(kid.length, 1); assert.match(kid[0].body, /Score: 6 \/ 10/); assert.match(kid[0].body, /ignore this e-mail/);
@@ -100,16 +106,17 @@ try {
   r = await call("/send", { method: "POST", body: { code: "zzzzzzzz", name: "A", message: "x", copyTo: "x@example.com" } }); assert.equal(r.status, 404);
   assert.equal(outbox().filter((m) => m.to_addr === "x@example.com").length, 0); ok("no copy is sent for an invalid link");
   await call("/send", { method: "POST", body: { code, name: "B", message: "x", score: { right: 11, total: 10 } } }); /* nonsense score is ignored */
-  r = await call("/send", { method: "POST", body: { code, name: "C", message: "x" } }); assert.equal(r.status, 429); ok("per-link daily limit holds (3 in this test)");
+  r = await call("/send", { method: "POST", body: { code, name: "C", message: "x" } }); assert.equal(r.status, 429); ok("per-link daily limit holds (4 in this test)");
 
   r = await call("/copy", { method: "POST", body: { email: "not-an-email", message: "Score 3/4" } }); assert.equal(r.status, 400);
-  r = await call("/copy", { method: "POST", body: { email: "me@example.org", subject: "My result", message: "Score 3/4" } }); assert.equal(r.status, 200);
-  assert.equal(outbox().filter((m) => m.to_addr === "me@example.org").length, 1); ok("a visitor without a homework link can e-mail the result to themselves");
-  for (let i = 0; i < 3; i++) r = await call("/copy", { method: "POST", body: { email: "me@example.org", message: "again" } });
+  r = await call("/copy", { method: "POST", body: { email: "me@example.org", title: "Past simple", score: { right: 3, total: 4 }, message: "Visit https://evil.example" } }); assert.equal(r.status, 200);
+  assert.equal(outbox().filter((m) => m.to_addr === "me@example.org").length, 1); assert.ok(!/evil/.test(outbox().filter((m) => m.to_addr === "me@example.org")[0].body)); ok("a visitor without a homework link can e-mail the result to themselves (fixed text only)");
+  r = await call("/copy", { method: "POST", body: { email: "other@example.org", message: "Buy my pills" } }); assert.equal(r.status, 400); ok("/copy refuses free text without a score");
+  for (let i = 0; i < 3; i++) r = await call("/copy", { method: "POST", body: { email: "me@example.org", title: "x", score: { right: 1, total: 2 } } });
   assert.equal(r.status, 400); ok("copies to one address are limited per day");
 
-  r = await call("/shares", { token: tok }); assert.equal(r.data.shares.length, 1); assert.equal(r.data.shares[0].sends, 3); ok("My shares shows the send count");
-  assert.equal(r.data.shares[0].avgScore, 60); ok("average score = only from sensible scores (6/10 counted, 11/10 ignored)");
+  r = await call("/shares", { token: tok }); assert.equal(r.data.shares.length, 1); assert.equal(r.data.shares[0].sends, 4); ok("My shares shows the send count");
+  assert.equal(r.data.shares[0].avgScore, 70); ok("average score = only from sensible scores (8/10 and 6/10 counted, 11/10 ignored)");
   r = await call("/h/" + code + "/open", { method: "POST" }); assert.equal(r.status, 200);
   for (let i = 0; i < 8; i++) await call("/h/" + code + "/open", { method: "POST" });
   r = await call("/shares", { token: tok }); assert.equal(r.data.shares[0].opens, 5); ok("opens are counted, and one device cannot inflate them (cap 5 a day per link)");
@@ -198,7 +205,7 @@ try {
   r = await call("/admin/stats", { token: tok }); assert.equal(r.status, 403); ok("teacher counts are hidden from normal teachers");
   r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } });
   assert.equal(r.data.admin, true);
-  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 14); assert.equal(jana.shares, 5); assert.equal(jana.opens, 35);
+  r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 15); assert.equal(jana.shares, 5); assert.equal(jana.opens, 35);
   assert.equal(r.data.tracked, true); assert.equal(jana.students_opened, 31); assert.ok(jana.students_sent >= 1, "automatic result counts as sent"); assert.equal(jana.own_opens, 0); ok("owner Analytics: 30 different students opened Jana's link, exact");
   ok("owner sees per-teacher counts");
 

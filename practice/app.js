@@ -1860,7 +1860,7 @@ function startPlayer() {
             try { localStorage.setItem('lf-name', name); } catch (e) {}
             hSent = true; hb.disabled = true; ho.textContent = 'Sending…';
             const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep() + (hm.value.trim() ? '\n\nMessage:\n' + hm.value.trim() : '');
-            TCH.send({ code: hwCode, name, subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs, ex: plq ? slug : undefined, exTitle: plq ? ex.title : undefined, sid: (hwWho && hwWho.sid && hwWho.name === name) ? hwWho.sid : undefined, copyTo: mine || undefined })
+            TCH.send({ code: hwCode, name, title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), note: hm.value.trim(), link: location.href.split('#')[0], subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs, ex: plq ? slug : undefined, exTitle: plq ? ex.title : undefined, sid: (hwWho && hwWho.sid && hwWho.name === name) ? hwWho.sid : undefined, copyTo: mine || undefined })
               .then((j) => { ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + (mine ? (j.copied ? ' and to you' : ' (your copy did not send: ' + (j.copyError || 'try again') + ')') : '') + '. Thank you!'; hb.textContent = '✓ Sent'; })
               .catch((e) => { hSent = false; hb.disabled = false; ho.textContent = e.message || "It didn't send. Check your internet and try again."; });
           };
@@ -1927,7 +1927,7 @@ function startPlayer() {
             const nmv = cn.value.trim();
             const txt = [`Name: ${nmv || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep();
             cb.disabled = true; co.textContent = 'Sending…';
-            window.lfTeacher.copy({ email: v, subject: `Your result: ${ex.title} ${sc.right}/${sc.total}`, message: txt })
+            window.lfTeacher.copy({ email: v, name: nmv, title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs, link: location.href.split('#')[0] })
               .then(() => { co.textContent = '✓ Sent to ' + v + '. Check your inbox (and spam).'; cb.textContent = '✓ Sent'; })
               .catch((e) => { cb.disabled = false; co.textContent = e.message || "It didn't send. Try again."; });
           };
