@@ -556,3 +556,7 @@ html.ecb-night .lvcz{color:#e6c97a}
 .bd-cur.tap::after{animation:bdripple .55s ease-out}
 @keyframes bdripple{from{opacity:.9;transform:scale(.3)}to{opacity:0;transform:scale(2.2)}}
 @media (prefers-reduced-motion:reduce){.bd-out,.bd-in,.bd-cur.tap::after{animation:none!important}}
+.acc-teach{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:14px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.acc-who{grid-template-columns:repeat(2,minmax(0,1fr))}.acc-who .acc-tn{font-size:22px}.acc-who .acc-tile{padding:18px 16px}@media (min-width:821px){.acc-who{max-width:640px}}
+.dl-search{margin:0 0 14px}.dl-search input{width:100%;box-sizing:border-box;min-height:50px;padding:0 18px;border-radius:999px;border:1.5px solid var(--nv-line,#E2D6BC);background:var(--nv-800,#fff);color:inherit;font:600 16px 'DM Sans',Inter,sans-serif}
+.dl-foundgo{width:100%;min-height:48px;margin:0 0 14px}
