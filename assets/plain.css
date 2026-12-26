@@ -539,3 +539,9 @@ html body .list .ex .ex-art .cart{height:104px}
 .cart .s.i{stroke:#1E2F5C;stroke-width:3.2}.cart .s.y{stroke:#FFE27A}.cart .s.g{stroke:#fff}
 html.ecb-night .cart .p{fill:#fff}html.ecb-night .cart .i{fill:#1E2F5C}html.ecb-night .cart .g{fill:rgba(255,255,255,.75)}html.ecb-night .cart .s.i{stroke:#1E2F5C}html.ecb-night .cart .s.g{stroke:#fff}html.ecb-night .cart .bl{fill:#fff}
 .ex-art.t-quiz{--ta:#FFB938}.ex-art.t-gap{--ta:#4FB3F2}.ex-art.t-match{--ta:#5CCB8A}.ex-art.t-flip{--ta:#F77FA8}.ex-art.t-wheel{--ta:#FF8F4D}.ex-art.t-sort{--ta:#9C86F7}.ex-art.t-order{--ta:#2EC4B6}.ex-art.t-memory{--ta:#E36FC4}.ex-art.t-speak{--ta:#FF7461}.ex-art.t-dialogue{--ta:#FF9A7A}.ex-art.t-circle{--ta:#E9C92E}.ex-art.t-write{--ta:#7C9CF2}.ex-art.t-listen{--ta:#3AA0E0}.ex-art.t-spell{--ta:#22B8CF}.ex-art.t-drill{--ta:#F29A1F}.ex-art.t-story{--ta:#C79B6D}.ex-art.t-lessonex{--ta:#A9B5C9}.ex-art.t-lesson{--ta:#CDBE94}
+
+/* Homework banner for students (26 Dec 2026): purple, glow, a clipboard with a tick and a slow shine */
+html:not(#z):not(#z) body a.np-purple{--npe:#2A1049;position:relative;overflow:hidden;min-height:72px;background:radial-gradient(360px 130px at 6% 0,rgba(245,200,66,.30),transparent 70%),radial-gradient(420px 140px at 96% 120%,rgba(190,110,230,.40),transparent 70%),linear-gradient(100deg,#3E1A66 0%,#7A2E8E 52%,#3E1A66 100%);box-shadow:0 4px 0 var(--npe),0 14px 30px -14px rgba(122,46,142,.8)}
+html:not(#z):not(#z) body a.np-purple::after{content:"";position:absolute;top:0;bottom:0;left:-30%;width:22%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.2),transparent);transform:skewX(-20deg);animation:npshine 6s ease-in-out 2s infinite;pointer-events:none}
+html:not(#z):not(#z) body a.np-purple .np-pad{flex:none;width:44px;height:44px;margin:0 -2px 0 -6px}
+@media (prefers-reduced-motion:reduce){html:not(#z):not(#z) body a.np-purple::after{animation:none}}

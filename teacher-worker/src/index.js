@@ -264,6 +264,20 @@ async function route(req, env) {
     return json(req, env, { active: !!s.active, teacher: firstName(s.name), title: s.title, group, students, student });
   }
 
+  /* homework given to a whole class (no names, no results): the browser remembers the class id after the student picked their name, so the Homework banner works without an account */
+  m = p.match(/^\/class\/([a-z0-9]{10})\/homework$/);
+  if (m && M === "GET") {
+    const ip = req.headers.get("CF-Connecting-IP") || "?";
+    if (await bump(env, "clsp:" + ip + ":" + minute(), 120) > cap(env, "CLASS_PER_ADDRESS_MINUTE", 120)) return fail(req, env, 429, "Too many requests. Wait a minute.");
+    let g, sh;
+    try {
+      g = await env.DB.prepare("SELECT g.id, g.name, t.name AS t_name FROM groups g JOIN teachers t ON t.id = g.teacher_id WHERE g.id = ?1").bind(m[1]).first();
+      if (!g) return fail(req, env, 404, "Class not found.");
+      sh = ((await env.DB.prepare("SELECT code, title, url, created_at FROM shares WHERE group_id = ?1 AND student_id IS NULL AND active = 1 AND created_at > ?2 ORDER BY created_at DESC LIMIT 20").bind(m[1], now() - 45 * DAY).all()).results) || [];
+    } catch (e) { return fail(req, env, 404, "Class not found."); }
+    return json(req, env, { teacher: firstName(g.t_name), group: { id: g.id, name: g.name }, items: sh.map((x) => ({ code: x.code, title: x.title, url: x.url, given: x.created_at })) });
+  }
+
   /* a student's own page: only their homework (given to them or to their group) and what they have done. The long random token in the link is the only key; no account. */
   m = p.match(/^\/my\/([a-z0-9]{20})$/);
   if (m && M === "GET") {

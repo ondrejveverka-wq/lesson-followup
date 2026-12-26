@@ -6,7 +6,7 @@
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
   /* progress.js: asks the browser to keep the data, counts days, optional account sync (26 Dec 2026) */
-  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=4', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
+  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=6', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
   var mk = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
   /* Practice is already dark: the site-wide dark-mode filter would invert it to a pale, unreadable page (9 Dec fix). */
@@ -192,6 +192,7 @@
     }
   };
   window.lfProgress = {
+    streak: function () { return streakNow(); }, days: function () { return daysDone(); }, cup: function (on, today, i) { return CUP(on, today, i); },
     opened: function (slug) { S.set('lf-last', JSON.stringify({ s: slug, t: Date.now() })); },
     done: function (slug, sc) {
       var l = jget('lf-last', null); if (l && l.s === slug) S.set('lf-last', '');
@@ -202,7 +203,7 @@
       var m = jget('lf-mistakes', []).filter(function (x) { return x !== slug; });
       if (sc && sc.total && sc.wrong > 0) m.unshift(slug);
       S.set('lf-mistakes', JSON.stringify(m.slice(0, 30)));
-      if (window.lfSync) { window.lfSync.changed(); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
+      if (window.lfSync) { if (window.lfSync.doneLog) window.lfSync.doneLog(slug); window.lfSync.changed(); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
     }
   };
   /* hand-drawn coffee cup for the streak (own drawing): yellow two-tone cup on a saucer, rising steam, coffee that sloshes a little */
@@ -240,6 +241,7 @@
     }
     c.append(row);
     var acc = mk('div', 'pg-acct'); c.append(acc); if (window.lfSync) window.lfSync.mount(acc);
+    var mp = mk('a', 'pg-go', 'My progress and homework \u203A'); mp.href = 'account.html'; c.append(mp);
     wrap.append(c);
     /* card 2: the exercise I opened and did not finish */
     if (l) {
@@ -277,10 +279,32 @@
     });
   }
 
+
+  /* "Homework from your teacher" banner (26 Dec 2026): shows only when the student has homework to do. Works without an account:
+     the browser remembers the student's personal link (lf-my) or the class they picked their name in (lf-who-*). */
+  function whenSync(f) { if (window.lfSync && window.lfSync.homework) f(); else document.addEventListener('lfsync-ready', f, { once: true }); }
+  function hwBanner() {
+    var first = document.querySelector('.wrap > .newpills'); if (!first) return;
+    var slot = mk('div', 'newpills one hwslot'); first.parentNode.insertBefore(slot, first);
+    function paint() {
+      window.lfSync.homework().then(function (items) {
+        var left = items.filter(function (x) { return !x.done; }).length; slot.textContent = '';
+        if (!items.length) return;
+        var a = mk('a', 'np np-purple'); a.href = 'account.html#homework';
+        a.setAttribute('aria-label', 'Homework from your teacher: ' + (left ? left + ' to do' : 'all done'));
+        a.innerHTML = '<svg class="np-pad" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="12" y="8" width="40" height="50" rx="6" fill="#F2E6CA"/><rect x="24" y="4" width="16" height="10" rx="4" fill="#C9A45C"/><path d="M20 28l5 5 9-10M20 44h24" stroke="#5B2A86" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+        a.append(mk('span', 'np-new', 'For you'));
+        var t = mk('span', 'np-t', 'Your homework '); t.append(mk('i', '', left ? left + (left === 1 ? ' task left' : ' tasks left') : 'all done, well done'));
+        a.append(t, mk('span', 'np-go', '\u203A')); a.lastChild.setAttribute('aria-hidden', 'true'); slot.append(a);
+      }).catch(function () {});
+    }
+    paint(); document.addEventListener('lf-hw-changed', paint);
+  }
+
   /* ---------- index page: intro, demo, surprise, card ---------- */
   window.lfIndex = function () {
     var cardSlot = document.getElementById('stampslot');
-    helperPills();
+    helperPills(); whenSync(hwBanner);
     if (cardSlot) { var cd = card(stamps(), false); cardSlot.append(cd); var pb = progressBox(); if (pb) cardSlot.append(pb); }
     softReveal();
     var ids = Object.keys(window.EXERCISES || {}).filter(function (k) { return !/^ai-/.test(k); });
