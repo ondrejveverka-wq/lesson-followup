@@ -1,0 +1,129 @@
+ps-he-gap|0|He, she, it: add -s to the verb. Work becomes works.|On, ona, ono: ke slovesu přidej -s. Work se změní na works.
+ps-he-gap|1|With I, you, we, they the verb stays the same. No -s.|S I, you, we, they se sloveso nemění. Bez -s.
+ps-he-gap|2|After go, add -es: he goes.|Po go přidej -es: he goes.
+ps-he-gap|3|Verbs ending in -ch add -es: watches.|Slovesa končící na -ch berou -es: watches.
+ps-he-gap|4|A consonant + y becomes -ies: study, studies.|Souhláska + y se mění na -ies: study, studies.
+ps-he-gap|5|We goes with I, you, they: no -s. We live.|We patří k I, you, they: bez -s. We live.
+ps-he-gap|6|The shop is it, so the verb gets -s: opens.|The shop je it, takže sloveso dostane -s: opens.
+ps-he-gap|7|Have is irregular: he has, not he haves.|Have je nepravidelné: he has, ne he haves.
+ps-he-gap|8|My parents means they, so no -s: live.|My parents je they, takže bez -s: live.
+ps-he-gap|9|Our dog is it, so add -s: sleeps.|Our dog je it, takže přidej -s: sleeps.
+ps-dodoes-quiz|0|With you we use do in questions: Do you like...?|S you se v otázce používá do: Do you like...?
+ps-dodoes-quiz|1|With she we use does: Does she work...? The verb stays work.|S she se používá does: Does she work...? Sloveso zůstává work.
+ps-dodoes-quiz|2|With he we make a negative with doesn't + the base verb.|S he se záporná věta tvoří doesn't + základní tvar slovesa.
+ps-dodoes-quiz|4|They takes do, not does. The verb after it stays the same.|They se pojí s do, ne does. Sloveso za ním se nemění.
+ps-dodoes-quiz|5|With I the negative is don't: I don't understand.|S I je záporná forma don't: I don't understand.
+ps-dodoes-quiz|6|The film is it, so use does: What time does the film start?|The film je it, proto does: What time does the film start?
+ps-dodoes-quiz|7|My son is he, so the negative is doesn't.|My son je he, proto záporné doesn't.
+ps-dodoes-quiz|8|After doesn't use the base verb: doesn't have, not doesn't has.|Po doesn't následuje základní tvar: doesn't have, ne doesn't has.
+ps-dodoes-quiz|9|A short answer repeats the helper verb: Yes, I do.|Krátká odpověď opakuje pomocné sloveso: Yes, I do.
+superlative-gap|0|The superlative of a short adjective is the + -est: the highest.|Superlativ krátkého přídavného jména je the + -est: the highest.
+superlative-gap|1|A long adjective uses the most + adjective: the most interesting.|Dlouhé přídavné jméno tvoří superlativ the most + přídavné jméno: the most interesting.
+superlative-gap|2|Than means comparing two things: use the -er form, younger.|Than znamená porovnání dvou věcí: tvar na -er, younger.
+superlative-gap|3|Hot doubles the t before -est: the hottest.|Hot zdvojí t před -est: the hottest.
+superlative-gap|4|Comfortable is long, so use more + adjective + than.|Comfortable je dlouhé, proto more + přídavné jméno + than.
+superlative-gap|5|Good is irregular: good, better, the best.|Good je nepravidelné: good, better, the best.
+be-do-quiz-a1|4|Use is to describe where she is from. No other verb follows.|Is použij, když říkáš, odkud je. Žádné jiné sloveso nenásleduje.
+be-do-quiz-a1|5|Live is a verb, so the negative needs doesn't: She doesn't live.|Live je sloveso, proto záporka potřebuje doesn't: She doesn't live.
+be-do-quiz-a1|6|Work is a verb, so the question needs does: Where does he work?|Work je sloveso, proto otázka potřebuje does: Where does he work?
+be-do-quiz-a1|7|No other verb here, so use is: Where is he?|Tady není jiné sloveso, použij is: Where is he?
+be-do-quiz-a1|8|Hungry is an adjective, so use the verb be: aren't.|Hungry je přídavné jméno, proto sloveso be: aren't.
+be-do-quiz-a1|9|Have is a verb, so the negative needs don't: We don't have.|Have je sloveso, proto záporka potřebuje don't: We don't have.
+be-do-quiz-a1|10|Expensive is an adjective, so the question starts with is.|Expensive je přídavné jméno, proto otázka začíná is.
+be-do-quiz-a1|11|Cost is a verb, so the question starts with does.|Cost je sloveso, proto otázka začíná does.
+be-do-gap-a1|0|Use be (am) with a noun: I'm not a teacher.|S podstatným jménem použij be (am): I'm not a teacher.
+be-do-gap-a1|1|Like is a verb, so the negative is doesn't like.|Like je sloveso, záporka je doesn't like.
+be-do-gap-a1|2|Married is an adjective, so the question uses is.|Married je přídavné jméno, otázka používá is.
+be-do-gap-a1|3|Speak is a verb, so the question uses does.|Speak je sloveso, otázka používá does.
+be-do-gap-a1|4|At home is a place, so use be: we aren't.|At home je místo, proto be: we aren't.
+be-do-gap-a1|5|Eat is a verb, so the negative uses don't.|Eat je sloveso, záporka používá don't.
+be-do-gap-a1|7|Do is the helper verb in a question with a normal verb: What do you do?|Do je pomocné sloveso v otázce s běžným slovesem: What do you do?
+be-do-gap-a1|8|Cold is an adjective, so use is.|Cold je přídavné jméno, proto is.
+be-do-gap-a1|9|Work is a verb, so the negative is doesn't work.|Work je sloveso, záporka je doesn't work.
+be-do-past-quiz-a2|0|Past of be (I): I was. The negative is wasn't.|Minulý čas be (I): I was. Záporka je wasn't.
+be-do-past-quiz-a2|1|Go is a normal verb, so the past negative is didn't + base verb.|Go je běžné sloveso, proto minulá záporka je didn't + základní tvar.
+be-do-past-quiz-a2|2|Happy is an adjective, so the past question uses were.|Happy je přídavné jméno, proto minulá otázka používá were.
+be-do-past-quiz-a2|3|See is a normal verb, so the past question starts with Did.|See je běžné sloveso, proto minulá otázka začíná Did.
+be-do-past-quiz-a2|5|Buy is a normal verb, so use did: What did you buy?|Buy je běžné sloveso, proto did: What did you buy?
+be-do-past-quiz-a2|6|Where you were is a place, so use were, not did.|Místo se vyjadřuje slovesem be, tedy were, ne did.
+be-do-past-quiz-a2|7|Rain is a normal verb, so the past negative is didn't rain.|Rain je běžné sloveso, minulá záporka je didn't rain.
+be-do-past-quiz-a2|8|Sunny is an adjective, so use be: it wasn't sunny.|Sunny je přídavné jméno, proto be: it wasn't sunny.
+comparatives-quiz|0|Heavy changes to heavier: y becomes -ier before than.|Heavy se změní na heavier: y přejde na -ier před than.
+comparatives-quiz|1|Boring is long, so the superlative is the most boring.|Boring je dlouhé, superlativ je the most boring.
+comparatives-quiz|2|Good is irregular: better, not gooder.|Good je nepravidelné: better, ne gooder.
+comparatives-quiz|4|Short adjective + the + -est: the shortest.|Krátké přídavné jméno + the + -est: the shortest.
+comparatives-quiz|5|Bad is irregular: worse, the worst.|Bad je nepravidelné: worse, the worst.
+pic-food-gap|0|In questions and negatives use any: Is there any milk?|V otázkách a záporech použij any: Is there any milk?
+pic-food-gap|1|In positive sentences use some: some eggs.|V kladných větách použij some: some eggs.
+pic-food-gap|2|In negatives use any: There isn't any bread.|V záporu použij any: There isn't any bread.
+pic-food-gap|3|A positive sentence needs some: some apples.|Kladná věta potřebuje some: some apples.
+pic-food-gap|4|Questions normally use any: Do you have any cheese?|Otázky obvykle používají any: Do you have any cheese?
+pic-food-gap|5|An offer uses some, even in a question: Would you like some coffee?|Nabídka používá some i v otázce: Would you like some coffee?
+ps-dont-doesnt-quiz|3|With I the negative is don't, and have stays have.|S I je záporka don't a have zůstává have.
+ps-third-s-gap|0|My brother is he, so add -s: works.|My brother je he, přidej -s: works.
+ps-third-s-gap|1|Verbs ending in -ch add -es: watches.|Slovesa na -ch berou -es: watches.
+ps-third-s-gap|2|A consonant + y becomes -ies: studies.|Souhláska + y se mění na -ies: studies.
+ps-third-s-gap|3|Have is irregular: has.|Have je nepravidelné: has.
+ps-third-s-gap|4|After go add -es: goes.|Po go přidej -es: goes.
+ps-third-s-gap|5|The train is it, so add -s: leaves.|The train je it, přidej -s: leaves.
+ps-third-s-gap|6|Verbs ending in -x add -es: fixes.|Slovesa na -x berou -es: fixes.
+ps-third-s-gap|7|It also takes -s: rains.|It také bere -s: rains.
+ps-mistakes-quiz|1|After doesn't use the base verb: know, not knows.|Po doesn't následuje základní tvar: know, ne knows.
+ps-mistakes-quiz|4|With I the negative is don't. Doesn't is for he, she, it.|S I je záporka don't. Doesn't je pro he, she, it.
+ps-mistakes-quiz|5|After does the verb has no -s: does the film start.|Po does sloveso nemá -s: does the film start.
+ps-mistakes-quiz|6|With you the question starts with Do, and any fits a question.|S you začíná otázka Do a v otázce se hodí any.
+ps-mistakes-quiz|7|My boss is he, so the verb needs -s: hates.|My boss je he, takže sloveso potřebuje -s: hates.
+ps-negative-gap|0|Negative with he: doesn't + base verb: doesn't eat.|Záporka s he: doesn't + základní tvar: doesn't eat.
+ps-negative-gap|1|We takes don't: don't work.|We bere don't: don't work.
+ps-negative-gap|2|My sister is she, so doesn't like.|My sister je she, proto doesn't like.
+ps-negative-gap|3|With I use don't + base verb.|S I použij don't + základní tvar.
+ps-negative-gap|4|The shop is it, so doesn't sell.|The shop je it, proto doesn't sell.
+ps-negative-gap|5|My parents means they, so don't speak.|My parents je they, proto don't speak.
+ps-negative-gap|6|She takes doesn't + have. Hasn't got also works.|She bere doesn't + have. Hasn't got také funguje.
+ps-question-gap|0|With you the question starts with do.|S you začíná otázka do.
+ps-question-gap|1|My mother is she, so use does.|My mother je she, proto does.
+ps-question-gap|2|A student is a noun, so use be: Are you a student?|Student je podstatné jméno, proto be: Are you a student?
+ps-question-gap|3|With he use does.|S he použij does.
+ps-question-gap|4|My parents means they, so use do.|My parents je they, proto do.
+ps-question-gap|5|A teacher is a noun, so use is.|Teacher je podstatné jméno, proto is.
+ps-question-gap|6|Your brother is he, so use does.|Your brother je he, proto does.
+ps-question-gap|7|These shoes means they, so use do.|These shoes je they, proto do.
+ps-short-answer-gap|0|Repeat the helper verb from the question, negative: No, I don't.|Zopakuj pomocné sloveso z otázky, záporně: No, I don't.
+ps-short-answer-gap|1|Repeat does: Yes, he does.|Zopakuj does: Yes, he does.
+ps-short-answer-gap|2|Repeat do: Yes, they do.|Zopakuj do: Yes, they do.
+ps-short-answer-gap|3|Repeat does, negative: No, she doesn't.|Zopakuj does, záporně: No, she doesn't.
+ps-short-answer-gap|4|Hungry goes with be, so the answer is Yes, I am.|Hungry se pojí s be, odpověď je Yes, I am.
+ps-short-answer-gap|5|Be question, so answer with is: No, he isn't.|Otázka s be, proto odpověz is: No, he isn't.
+ps-b1-quiz|1|Does goes with this word (it): What does this word mean?|Does patří k this word (it): What does this word mean?
+ps-b1-quiz|3|How often + you takes do: How often do you check?|How often + you bere do: How often do you check?
+ps-b1-quiz|4|My brother is he, so tends needs -s.|My brother je he, proto tends potřebuje -s.
+ps-b1-quiz|6|With I the negative is don't.|S I je záporka don't.
+ps-b1-quiz|7|Do you know...? is a polite indirect question with do.|Do you know...? je zdvořilá nepřímá otázka s do.
+ps-b1-gap|0|With she/he: doesn't + base verb.|S she/he: doesn't + základní tvar.
+ps-b1-gap|1|Your colleagues means they, so use do.|Your colleagues je they, proto do.
+ps-b1-gap|2|Who is the subject here, so the verb takes -s: cleans.|Who je tady podmět, proto sloveso bere -s: cleans.
+ps-b1-gap|3|Never goes before the verb, and he needs -s: never answers.|Never stojí před slovesem a he potřebuje -s: never answers.
+ps-b1-gap|4|A ticket is it, so use does.|A ticket je it, proto does.
+ps-b1-gap|5|My boss is he, so use has.|My boss je he, proto has.
+ps-b1-gap|6|They takes don't. Usually goes before the main verb.|They bere don't. Usually stojí před hlavním slovesem.
+much-many-quiz|0|Water is uncountable, so use much.|Water je nepočitatelné, proto much.
+much-many-quiz|1|Apples can be counted, so use many.|Apples se dají počítat, proto many.
+much-many-quiz|2|A negative sentence uses any: I don't have any money.|Záporná věta používá any: I don't have any money.
+much-many-quiz|3|Positive sentences use some: some eggs.|Kladné věty používají some: some eggs.
+much-many-quiz|4|Questions use any: Is there any milk?|Otázky používají any: Is there any milk?
+much-many-quiz|5|A lot of is a fixed phrase: a lot of friends.|A lot of je ustálené spojení: a lot of friends.
+much-many-gap|0|People can be counted, so use many.|People se dají počítat, proto many.
+much-many-gap|1|Time is uncountable, so use much.|Time je nepočitatelné, proto much.
+much-many-gap|2|An offer or request uses some: some coffee.|Nabídka nebo prosba používá some: some coffee.
+much-many-gap|3|A negative sentence uses any.|Záporná věta používá any.
+much-many-gap|4|Meat is uncountable, so use much in a negative.|Meat je nepočitatelné, proto much v záporu.
+comp-gap|0|A short adjective + -er + than: faster.|Krátké přídavné jméno + -er + than: faster.
+comp-gap|1|A long adjective: more + adjective + than.|Dlouhé přídavné jméno: more + přídavné jméno + than.
+comp-gap|2|With the, use the superlative: the highest.|S the použij superlativ: the highest.
+comp-gap|3|Good is irregular: better.|Good je nepravidelné: better.
+comp-gap|4|Equal comparison: as tall as.|Rovnost: as tall as.
+comp-quiz|0|Heavy: change y to i, add -er: heavier.|Heavy: y změň na i a přidej -er: heavier.
+comp-quiz|1|Good is irregular: the best.|Good je nepravidelné: the best.
+comp-quiz|2|Intelligent is long, so more intelligent.|Intelligent je dlouhé, proto more intelligent.
+comp-quiz|3|Not as big as means smaller.|Not as big as znamená menší.
+comp-quiz|4|Fast does not change: faster.|Fast se nemění: faster.

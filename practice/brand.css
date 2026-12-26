@@ -453,6 +453,7 @@ html.ecb-night .tag-review{color:#F5C842!important}
 
 /* Czech help translations under questions / sentences / options (22 Dec 2026) */
 .czline{margin:.25rem 0 .6rem;font-size:.92rem;color:#7a5a1a;font-style:italic}
+.hint .czline{display:block;margin:.3rem 0 0}
 .opt .czline.czopt{display:block;margin:.1rem 0 0;font-size:.8rem;font-style:italic;opacity:.8}
 html.dark .czline,html[data-theme=dark] .czline{color:#e6c97a}
 
@@ -542,30 +543,37 @@ html.ecb-night .lvcz{color:#e6c97a}
 .accwrap .pg-cups{flex-wrap:nowrap;gap:4px}.accwrap .pg-cup{flex:1 1 0;min-width:0;width:auto;max-width:56px}.accwrap .pg-cup svg{width:100%;max-width:44px;height:auto}
 .accwrap .acc-signin .pg-acct{margin-top:10px}.accwrap .acc-signin .pg-acct>p{display:none}
 
-/* ---------- 26 Dec 2026: livelier home demo (pointer, slide between questions, pop / shake answers, wipe-in headline) ---------- */
-.bd-body{overflow:hidden}
-.bd-out{animation:bdout .24s ease-in forwards}
-.bd-in{animation:bdin .42s cubic-bezier(.2,.8,.2,1) both}
-.bd-in .bd-opt{animation:bdopt .45s cubic-bezier(.2,.9,.3,1.2) both}
-.bd-in .bd-opt:nth-child(2){animation-delay:.07s}.bd-in .bd-opt:nth-child(3){animation-delay:.14s}.bd-in .bd-opt:nth-child(4){animation-delay:.21s}
-@keyframes bdout{to{opacity:0;transform:translateX(-22px)}}
-@keyframes bdin{from{opacity:0;transform:translateX(22px)}}
-@keyframes bdopt{from{opacity:0;transform:translateY(10px)}}
-.bd-opt.ok{animation:bdpop .5s cubic-bezier(.3,1.5,.5,1)}
-@keyframes bdpop{0%{transform:scale(.97)}55%{transform:scale(1.035)}100%{transform:none}}
-.bd-opt.bad{border-style:solid;border-color:#E0623F;background:rgba(224,98,63,.18);animation:bdshake .4s ease-in-out}
-@keyframes bdshake{20%{transform:translateX(-6px)}45%{transform:translateX(5px)}70%{transform:translateX(-3px)}100%{transform:none}}
-/* a real pointer instead of a plain dot, with a ripple when it taps */
-.bd-cur{width:30px;height:30px;margin:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 3l14 8-6 1.8L9.6 19z' fill='%23fff' stroke='%230E1A33' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat 0 0/contain;box-shadow:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.4))}
-.bd-cur::after{content:"";position:absolute;left:-6px;top:-6px;width:18px;height:18px;border-radius:50%;border:2px solid #F5C842;opacity:0}
-.bd-cur.tap{animation:bdcurtap .45s}
+/* ---------- 26 Dec 2026: calmer home demo (pointer with tap ripple, soft fade between questions) ---------- */
+.bd-out{animation:bdout .22s ease-in forwards}
+.bd-in{animation:bdin .4s ease-out both}
+@keyframes bdout{to{opacity:0}}
+@keyframes bdin{from{opacity:0;transform:translateY(8px)}}
+.bd-opt.bad{border-style:solid;border-color:#E0623F;background:rgba(224,98,63,.22)}
+/* a real pointer: hidden until it has somewhere to go, fades out between questions */
+.bd-cur{width:28px;height:28px;margin:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 3l14 8-6 1.8L9.6 19z' fill='%23fff' stroke='%230E1A33' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat 0 0/contain;box-shadow:none;opacity:0!important;transition:transform .9s cubic-bezier(.4,.1,.2,1),opacity .25s}
+.bd-cur.on{opacity:1!important}
+.bd-cur::after{content:"";position:absolute;left:-7px;top:-7px;width:18px;height:18px;border-radius:50%;border:2px solid #F5C842;opacity:0}
+.bd-cur.tap{animation:none}
 .bd-cur.tap::after{animation:bdripple .55s ease-out}
-@keyframes bdcurtap{40%{scale:.82}}
-@keyframes bdripple{from{opacity:.9;scale:.3}to{opacity:0;scale:2.4}}
-.bd-bar i{transition:width 1.2s cubic-bezier(.3,.7,.3,1)}
-/* headline: "with your coffee." comes into focus (fade + soften, works across a line break) */
-body[data-sec="practice"] .bhero h1 em{animation:bhfocus .9s ease-out .3s both}
-@keyframes bhfocus{from{opacity:0;filter:blur(8px)}to{opacity:1;filter:none}}
-@media (prefers-reduced-motion:reduce){.bd-out,.bd-in,.bd-in .bd-opt,.bd-opt.ok,.bd-opt.bad,.bd-cur.tap,.bd-cur.tap::after,body[data-sec="practice"] .bhero h1 em{animation:none!important}}
+@keyframes bdripple{from{opacity:.9;transform:scale(.3)}to{opacity:0;transform:scale(2.2)}}
+@media (prefers-reduced-motion:reduce){.bd-out,.bd-in,.bd-cur.tap::after{animation:none!important}}
 .acc-teach{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:14px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px}
 .acc-who{grid-template-columns:repeat(2,minmax(0,1fr))}.acc-who .acc-tn{font-size:22px}.acc-who .acc-tile{padding:18px 16px}@media (min-width:821px){.acc-who{max-width:640px}}
+
+/* gentle log-in suggestion on the finish screen (26 Dec 2026) */
+.lf-nudge{margin:14px 0 0;padding:12px 14px;border-radius:14px;border:1px dashed var(--nv-line,#E2D6BC);text-align:left;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.lf-nudge-t{margin:0;font-size:14px;line-height:1.4;opacity:.85}
+.lf-nudge .pg-acct{margin:0;padding:0;border:0}.lf-nudge .pg-acct>p{display:none}
+.lf-nudge-x{min-height:36px;padding:6px 14px;border:0;background:transparent;color:inherit;font:600 14px 'DM Sans',Inter,sans-serif;text-decoration:underline;opacity:.75;cursor:pointer}
+/* coffee card next to the taller streak card: spread title, beans and text over the full height instead of leaving the bottom empty */
+@media (min-width:821px){#stampslot .stampcard{display:flex;flex-direction:column;justify-content:space-between}}
+.dl-search{margin:0 0 14px}.dl-search input{width:100%;box-sizing:border-box;min-height:50px;padding:0 18px;border-radius:999px;border:1.5px solid var(--nv-line,#E2D6BC);background:var(--nv-800,#fff);color:inherit;font:600 16px 'DM Sans',Inter,sans-serif}
+.dl-foundgo{width:100%;min-height:48px;margin:0 0 14px}
+
+/* 26 Dec 2026: sorting on phones. The boxes come first (app.js) and sit two side by side and short, so a word and its box are on screen together. */
+@media (max-width:560px){
+  body[data-sec="practice"] .buckets{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+  body[data-sec="practice"] .bucket{min-height:120px;padding:10px 8px}
+  body[data-sec="practice"] .bucket h3{font-size:20px;margin:0 0 6px}
+  body[data-sec="practice"] .pool{margin-bottom:0;margin-top:4px}
+}

@@ -114,6 +114,14 @@ const TYPES = {
 const CARD_ICON = { quiz: 'quiz', gap: 'gap', match: 'match', flip: 'flip', wheel: 'wheel', sort: 'sort', order: 'order', memory: 'memory', speak: 'speak', circle: 'circle', write: 'write', dialogue: 'speak', listen: 'listen', spell: 'abc', drill: 'flip', story: 'book', lessonex: 'doc', lesson: 'tablet' };
 /* Czech help (22 Dec 2026 preview): window.CZ_TR (cz-tr.js) maps an English question/sentence/option to its Czech; shown only when the Czech help switch is on (.czline is hidden otherwise, see brand.css) */
 const czLine = (t) => { const c = window.CZ_TR && window.CZ_TR[t]; return c ? el('p', 'czline', c) : null; };
+/* Why-explanations (26 Dec 2026): an item's `explain` (own, or from window.EXPLAIN via applyWhy) shown with its Czech line */
+const setHint = (p, text, czKey) => { p.textContent = text || ''; const c = czKey && window.CZ_TR && window.CZ_TR[czKey]; if (c) p.append(el('span', 'czline', c)); };
+const whyEl = (txt) => { const p = el('p', 'hint'); setHint(p, txt, txt); return p; };
+function applyWhy(slug, ex) {
+  const W = window.EXPLAIN && window.EXPLAIN[slug]; if (!W || !ex.items) return;
+  window.CZ_TR = window.CZ_TR || {};
+  W.forEach(([i, en, cz]) => { const it = ex.items[i]; if (it && !it.explain) { it.explain = en; if (cz) window.CZ_TR[en] = cz; } });
+}
 const czAdd = (card, t) => { const l = czLine(t); if (l) card.append(l); };
 const czSub = (b, t) => { const c = window.CZ_TR && window.CZ_TR[t]; if (c) b.append(el('span', 'czline czopt', c)); };
 const tx = (t) => (String(t).startsWith('img:') ? '(picture)' : String(t));
@@ -250,7 +258,7 @@ function runQuiz(ex, stage, h) {
         st.record(right, right ? null : `${tx(it.q)} · You: ${tx(o)} · Right: ${tx(it.options[it.answer])}`);
         b.classList.add(right ? 'ok' : 'bad');
         if (!right) opts.children[order.findIndex((x) => x.i === it.answer)].classList.add('ok');
-        if (it.explain) card.insertBefore(el('p', 'hint', it.explain), navr);
+        if (it.explain) card.insertBefore(whyEl(it.explain), navr);
         const next = el('div', 'row');
         const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
         nb.onclick = st.next;
@@ -314,18 +322,19 @@ function runGap(ex, stage, h) {
       if (locked || !inp.value.trim()) return;
       if (answers.some((a) => norm(a) === norm(inp.value))) {
         inp.classList.remove('bad'); inp.classList.add('ok'); inp.disabled = true;
-        hint.textContent = it.explain || '✓';
+        setHint(hint, it.explain || '✓', it.explain);
         done(wrong === 0);
       } else {
         wrong++; tried.push(inp.value.trim());
         inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
         if (wrong >= 2) reveal.style.display = '';
+        if (it.explain) setHint(hint, 'Not quite. ' + it.explain, it.explain);
         inp.select();
       }
     };
     reveal.onclick = () => {
       inp.value = answers[0]; inp.disabled = true; inp.classList.add('ok');
-      hint.textContent = it.explain || '';
+      setHint(hint, it.explain || '', it.explain);
       done(false);
     };
     inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); if (!locked) check.click(); else row.querySelector('.go') && row.querySelector('.go').click(); } });
@@ -357,7 +366,7 @@ function runCircle(ex, stage, h) {
         st.record(ok, ok ? null : `${m[1]}[${o}]${m[3]} · Right: ${right}`.replace(/\s+/g, ' ').trim());
         box.querySelectorAll('button').forEach((x) => { x.disabled = true; if (x.textContent === right) x.classList.add('ok'); });
         if (!ok) b.classList.add('bad');
-        if (it.explain) card.insertBefore(el('p', 'hint', it.explain), navr);
+        if (it.explain) card.insertBefore(whyEl(it.explain), navr);
         if (it.ask) card.insertBefore(el('p', 'askq', '' + it.ask), navr);
         const row = el('div', 'row');
         const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
@@ -433,18 +442,18 @@ function runWrite(ex, stage, h) {
       if (answers.some((a) => sentNorm(a, ex.exact) === v)) {
         inp.classList.remove('bad'); inp.classList.add('ok'); inp.disabled = true;
         const shownOther = sentNorm(answers[0], true) !== sentNorm(inp.value, true);
-        hint.textContent = (it.explain ? it.explain + ' ' : '') + (shownOther ? `✓ Also right: ${answers[0]}` : '✓');
+        setHint(hint, (it.explain ? it.explain + ' ' : '') + (shownOther ? `✓ Also right: ${answers[0]}` : '✓'), it.explain);
         done(wrong === 0);
       } else {
         wrong++; tried.push(inp.value.trim());
         inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
         if (wrong >= 2) reveal.style.display = '';
-        if (wrong === 1 && it.hint == null) hint.textContent = 'Not quite. Check the verb form and the word order.';
+        if (wrong === 1 && it.hint == null) { if (it.explain) setHint(hint, 'Not quite. ' + it.explain, it.explain); else hint.textContent = 'Not quite. Check the verb form and the word order.'; }
       }
     };
     reveal.onclick = () => {
       inp.value = answers[0]; inp.disabled = true; inp.classList.add('ok');
-      hint.textContent = it.explain || '';
+      setHint(hint, it.explain || '', it.explain);
       done(false);
     };
     inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); if (!locked) check.click(); else row.querySelector('.go') && row.querySelector('.go').click(); } });
@@ -1047,7 +1056,8 @@ function runSort(ex, stage, h) {
     };
     pool.append(b);
   });
-  stage.append(pool, buckets);
+  /* 26 Dec 2026: on phones the boxes come first, so a word and its box are on screen together */
+  if (window.matchMedia && matchMedia('(max-width:560px)').matches) stage.append(buckets, pool); else stage.append(pool, buckets);
   /* drag and drop (mouse and touch); tapping still works */
   let drag = null;
   const overBucket = (x, y) => { const t = document.elementFromPoint(x, y); return t && t.closest ? t.closest('.bucket') : null; };
@@ -1581,6 +1591,7 @@ function startPlayer() {
     try { const d = JSON.parse(localStorage.getItem('lf-' + slug) || 'null'); if (d && RUNNERS[d.type]) window.EXERCISES[slug] = d; } catch (e) {}
   }
   let ex = window.EXERCISES && window.EXERCISES[slug];
+  if (ex) applyWhy(slug, ex);
   const root = $('#app');
   if (!ex) {
     root.append(el('h1', '', 'Exercise not found'));
@@ -1810,6 +1821,19 @@ function startPlayer() {
       }
       if (window.lfLike) box.append(window.lfLike('ex-' + slug, ex.title)); /* Like / Dislike also on the finish screen (22 Dec 2026) */
       box.append(row, row2);
+      /* Gentle, dismissible log-in suggestion after the very first finished exercise (26 Dec 2026). Never in a homework flow, never again once dismissed or signed in. Sits below the buttons so Next stays where it is. */
+      try {
+        const L = window.lfSync, firstDay = (JSON.parse(localStorage.getItem('lf-days') || '[]') || []).length <= 1;
+        if (L && L.mount && !L.signedIn() && !hwCode && !autoCode && firstDay && !localStorage.getItem('lf-nudge')) {
+          const nd = el('div', 'lf-nudge');
+          const nt = el('p', 'lf-nudge-t', 'Keep your streak safe. Log in free to save it, with your words and mistakes, on every device. Optional.');
+          const nh = el('div', '');
+          const nx = el('button', 'lf-nudge-x', 'Not now'); nx.type = 'button';
+          nx.onclick = () => { try { localStorage.setItem('lf-nudge', '1'); } catch (e) {} nd.remove(); };
+          nd.append(nt, nh, nx); box.append(nd); L.mount(nh);
+          if (!nh.childNodes.length) nd.remove();
+        }
+      } catch (e) {}
       if (sc) {
         const mlist = () => (missed.length ? '\n\nMistakes:\n' + missed.slice(0, 60).map((m, i) => `${i + 1}. ${m}`).join('\n') + (missed.length > 60 ? `\n… and ${missed.length - 60} more` : '') : (sc.wrong && ex.type === 'memory' ? '\n\n(Memory game: wrong tries are not listed.)' : ''));
         const scoreText = (name) => [`Name: ${name || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`, `Code: ${autoCode}`].join('\n') + mlist() + rep();
@@ -1837,7 +1861,7 @@ function startPlayer() {
             try { localStorage.setItem('lf-name', name); } catch (e) {}
             hSent = true; hb.disabled = true; ho.textContent = 'Sending…';
             const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep() + (hm.value.trim() ? '\n\nMessage:\n' + hm.value.trim() : '');
-            TCH.send({ code: hwCode, name, subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs, ex: plq ? slug : undefined, exTitle: plq ? ex.title : undefined, sid: (hwWho && hwWho.sid && hwWho.name === name) ? hwWho.sid : undefined, copyTo: mine || undefined })
+            TCH.send({ code: hwCode, name, title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), note: hm.value.trim(), link: location.href.split('#')[0], subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs, ex: plq ? slug : undefined, exTitle: plq ? ex.title : undefined, sid: (hwWho && hwWho.sid && hwWho.name === name) ? hwWho.sid : undefined, copyTo: mine || undefined })
               .then((j) => { ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + (mine ? (j.copied ? ' and to you' : ' (your copy did not send: ' + (j.copyError || 'try again') + ')') : '') + '. Thank you!'; hb.textContent = '✓ Sent'; })
               .catch((e) => { hSent = false; hb.disabled = false; ho.textContent = e.message || "It didn't send. Check your internet and try again."; });
           };
@@ -1904,7 +1928,7 @@ function startPlayer() {
             const nmv = cn.value.trim();
             const txt = [`Name: ${nmv || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep();
             cb.disabled = true; co.textContent = 'Sending…';
-            window.lfTeacher.copy({ email: v, subject: `Your result: ${ex.title} ${sc.right}/${sc.total}`, message: txt })
+            window.lfTeacher.copy({ email: v, name: nmv, title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs, link: location.href.split('#')[0] })
               .then(() => { co.textContent = '✓ Sent to ' + v + '. Check your inbox (and spam).'; cb.textContent = '✓ Sent'; })
               .catch((e) => { cb.disabled = false; co.textContent = e.message || "It didn't send. Try again."; });
           };
@@ -2274,7 +2298,9 @@ function startIndex() {
   const levels = [...new Set(entries.map(([, e]) => e.level).filter(Boolean))].sort();
   const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t)).sort((a, b) => TYPES[a].localeCompare(TYPES[b])); /* A to Z, his ask 10 Dec */
   group('Level', levels, {}, (v) => (level = v));
-  { const ql = new URLSearchParams(location.search).get('level'); /* from the level test: index.html?level=B1 */
+  { const qp = new URLSearchParams(location.search); let ql = qp.get('level'); /* from the level test: index.html?level=B1 */
+    /* 26 Dec 2026: a student who took the level test opens the list at that level; "All" is one tap away. Not when a link already chose something. */
+    if (!ql && !qp.get('q') && !qp.get('skill') && !qp.get('pack')) { try { ql = localStorage.getItem('lf-level') || ''; } catch (e) { ql = ''; } }
     if (ql && levels.includes(ql)) { level = ql; const fr = filters.querySelector('.frow'); if (fr) fr.querySelectorAll('.fbtn').forEach((x) => x.classList.toggle('on', x.textContent === ql)); } }
   /* Business is its own switch, so it combines with a level (A1 + Business) */
   if (entries.some(([, e]) => busy(e))) group('English', ['everyday', 'biz'], { everyday: 'Everyday', biz: 'Business' }, (v) => (biz = v), 'Both');
@@ -2322,7 +2348,8 @@ function startIndex() {
     const skBtn = {}; [...sk.children].forEach((b, i) => { skBtn[['all', 'vocab', 'listen', 'grammar', 'read'][i]] = b; });
     const names = { all: 'All', vocab: 'Vocabulary', listen: 'Listening', grammar: 'Grammar', read: 'Reading' };
     window.lfCounts = (bySkill, byLevel) => {
-      Object.keys(skBtn).forEach((k) => { const n = k === 'all' ? bySkill.length : bySkill.filter(([, ex]) => SKILLS[k](ex)).length; skBtn[k].textContent = names[k] + ' ' + n; skBtn[k].classList.toggle('zero', !n && k !== skill); });
+      const fin = bySkill.filter(([, ex]) => ex.type !== 'lesson' && ex.type !== 'wheel' && (ex.type !== 'lessonex' || FIN_LESSON_KINDS.test(ex.kind))); /* same count as the line under the search: only exercises you can finish (26 Dec 2026) */
+      Object.keys(skBtn).forEach((k) => { const n = k === 'all' ? fin.length : fin.filter(([, ex]) => SKILLS[k](ex)).length; skBtn[k].textContent = names[k] + ' ' + n; skBtn[k].classList.toggle('zero', !n && k !== skill); });
       [...lvRow.querySelectorAll('.fbtn')].slice(1).forEach((b) => { const n = byLevel.filter(([, ex]) => ex.level === b.textContent).length; b.classList.toggle('zero', !n && level !== b.textContent); b.title = n + ' ' + (n === 1 ? 'exercise' : 'exercises'); });
     };
     /* what is switched on, each one removable, plus one Clear all */
