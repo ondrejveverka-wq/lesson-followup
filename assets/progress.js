@@ -9,7 +9,7 @@
   var API = 'https://lessonfollowup-teachers.onrejveverka.workers.dev';
   var CID = '701113500359-lded3a92gejerjufnkca3mlcr4b5af7h.apps.googleusercontent.com';
   var KEY = 'lf-learner';
-  var ACCOUNTS = false; /* switch to true once the server has migration 013 (teacher-worker/migrations/013-learners.sql) and is deployed */
+  var ACCOUNTS = true; /* switch to true once the server has migration 013 (teacher-worker/migrations/013-learners.sql) and is deployed */
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function jget(k, d) { try { var v = JSON.parse(get(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
