@@ -240,7 +240,8 @@
       row.append(cup);
     }
     c.append(row);
-    var mp = mk('a', 'pg-go', 'My progress and homework \u203A'); mp.href = 'account.html'; c.append(mp);
+    var tchr = false; try { var tj = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); tchr = !!(tj && tj.token); } catch (e) {}
+    var mp = mk('a', 'pg-go', tchr ? 'My progress \u203A' : 'My progress and homework \u203A'); mp.href = 'account.html'; c.append(mp);
     wrap.append(c);
     /* card 2: the exercise I opened and did not finish */
     if (l) {
