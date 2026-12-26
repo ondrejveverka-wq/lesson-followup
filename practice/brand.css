@@ -575,3 +575,5 @@ body[data-sec="practice"] .bhero h1 em{animation:bhfocus .9s ease-out .3s both}
 .lf-nudge-t{margin:0;font-size:14px;line-height:1.4;opacity:.85}
 .lf-nudge .pg-acct{margin:0;padding:0;border:0}.lf-nudge .pg-acct>p{display:none}
 .lf-nudge-x{min-height:36px;padding:6px 14px;border:0;background:transparent;color:inherit;font:600 14px 'DM Sans',Inter,sans-serif;text-decoration:underline;opacity:.75;cursor:pointer}
+.dl-search{margin:0 0 14px}.dl-search input{width:100%;box-sizing:border-box;min-height:50px;padding:0 18px;border-radius:999px;border:1.5px solid var(--nv-line,#E2D6BC);background:var(--nv-800,#fff);color:inherit;font:600 16px 'DM Sans',Inter,sans-serif}
+.dl-foundgo{width:100%;min-height:48px;margin:0 0 14px}
