@@ -35,6 +35,19 @@
 
   /* ---- start screen ---- */
   var homeShown = false;
+  var query = '';
+  function fold(t) { return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  /* forgiving match: part of a word, or one typo in a longer word */
+  function like(hay, t) {
+    if (hay.indexOf(t) > -1) return true;
+    if (t.length < 4) return false;
+    return hay.split(/[^a-z0-9]+/).some(function (w) {
+      if (Math.abs(w.length - t.length) > 1 || w.length < 3) return false;
+      var i = 0, j = 0, d = 0;
+      while (i < w.length && j < t.length) { if (w[i] === t[j]) { i++; j++; continue; } if (++d > 1) return false; if (w.length > t.length) i++; else if (w.length < t.length) j++; else { i++; j++; } }
+      return d + (w.length - i) + (t.length - j) <= 1;
+    });
+  }
   var level = ls('lf-drill-level', ''), state = null;
   var qs = new URLSearchParams(location.search), fromEx = qs.get('e') && EX[qs.get('e')] ? qs.get('e') : '';
   /* words of one exercise: bank words that appear in its text, plus the rest of its own set */
@@ -79,15 +92,30 @@
     var names = Object.keys(sets).filter(function (n) { return sets[n].length >= 5; }).sort(function (a, b) { return sets[b].length - sets[a].length; });
     if (my.length >= 5 && !level) { sets['My words'] = my; names.unshift('My words'); }
     root.append(el('h2', 'dl-h', 'Or drill one set'));
-    var grid = el('div', 'dl-grid');
-    names.forEach(function (n) {
-      var w = sets[n], s = setStats(w), best = w.length ? Math.round(w.reduce(function (a, x) { return a + Math.min(lvl(x.k), MAXB); }, 0) / w.length) : 0;
-      var c = el('button', 'dl-set'); c.type = 'button';
-      c.append(el('b', '', n), el('small', '', w.length + ' words' + (s.learned ? ' · ' + s.learned + ' learned' : '')), beans(best));
-      c.onclick = function () { start(w); }; grid.append(c);
-    });
-    root.append(grid);
-    if (!names.length) root.append(el('p', 'sub', 'No sets at this level yet. Try another level.'));
+    var srow = el('div', 'dl-search'), sin = el('input'); sin.type = 'search'; sin.placeholder = 'Search a set or a word: hotel, jídlo, spacius…'; sin.autocomplete = 'off'; sin.setAttribute('aria-label', 'Search the word sets'); sin.value = query; srow.append(sin); root.append(srow);
+    var found = el('div', 'dl-found'), grid = el('div', 'dl-grid'), none = el('p', 'sub');
+    root.append(found, grid, none);
+    function paint() {
+      grid.innerHTML = ''; found.innerHTML = ''; none.textContent = '';
+      var q = fold(sin.value.trim()), shown = names, hits = [];
+      query = sin.value;
+      if (q) {
+        var qs = q.split(/\s+/).filter(Boolean);
+        var wordHits = pool().concat(my).filter(function (b) { return qs.every(function (t) { return like(b.k, t) || like(fold(b.cz), t); }); });
+        shown = names.filter(function (n) { var nf = fold(n); return qs.every(function (t) { return like(nf, t); }) || sets[n].some(function (b) { return wordHits.indexOf(b) > -1; }); });
+        hits = wordHits;
+      }
+      if (q && hits.length >= 5) { var fb = el('button', 'btn go dl-foundgo', 'Drill the ' + hits.length + ' words matching \u201C' + sin.value.trim() + '\u201D'); fb.type = 'button'; fb.onclick = function () { start(hits); }; found.append(fb); }
+      shown.forEach(function (n) {
+        var w = sets[n], s = setStats(w), best = w.length ? Math.round(w.reduce(function (a, x) { return a + Math.min(lvl(x.k), MAXB); }, 0) / w.length) : 0;
+        var c = el('button', 'dl-set'); c.type = 'button';
+        c.append(el('b', '', n), el('small', '', w.length + ' words' + (s.learned ? ' \u00b7 ' + s.learned + ' learned' : '')), beans(best));
+        c.onclick = function () { start(w); }; grid.append(c);
+      });
+      if (!shown.length) none.textContent = q ? 'Nothing found. Try another word, in English or Czech.' : 'No sets at this level yet. Try another level.';
+    }
+    sin.oninput = paint; paint();
+    return;
   }
 
   /* ---- a round ---- */
