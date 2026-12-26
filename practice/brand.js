@@ -339,6 +339,7 @@
                    : [['move', a], ['tap', a, 'ok'], ['note'], ['wait'], ['next']];
       k = 0;
     }
+    var body0 = demo.querySelector('.bd-body');
     function step() {
       var os = opts.children, cur_ = demo.querySelector('.bd-cur'), s2 = seq[k] || ['next'];
       if (s2[0] === 'move' && os[s2[1]]) { [].forEach.call(os, function (o) { o.classList.remove('hl'); }); os[s2[1]].classList.add('hl'); if (cur_) cur_.style.transform = 'translate(' + (os[s2[1]].offsetLeft + os[s2[1]].offsetWidth * 0.7) + 'px,' + (os[s2[1]].offsetTop + os[s2[1]].offsetHeight * 0.55) + 'px)'; }
@@ -346,7 +347,13 @@
       if (s2[0] === 'note' && cur.it.explain) { note.textContent = cur.it.explain; note.classList.toggle('czh', CZ.test(cur.it.explain)); }
       k++;
       bar.style.width = Math.min(100, (k / seq.length) * 100) + '%';
-      if (s2[0] === 'next') { i++; show(); plan(); bar.style.width = '0%'; }
+      if (s2[0] === 'next') {
+        bar.style.width = '0%';
+        if (reduce) { i++; show(); plan(); return; }
+        /* slide the finished question out, the next one in; options arrive one after another */
+        body0.classList.remove('bd-in'); body0.classList.add('bd-out');
+        setTimeout(function () { i++; show(); plan(); body0.classList.remove('bd-out'); void body0.offsetWidth; body0.classList.add('bd-in'); }, 240);
+      }
     }
     /* keep the panel the height of its tallest question so the page beside it never jumps */
     var body = demo.querySelector('.bd-body');
