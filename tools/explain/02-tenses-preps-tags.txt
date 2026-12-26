@@ -1,0 +1,143 @@
+past-gap|0|Get is irregular: get, got.|Get je nepravidelné: get, got.
+past-gap|1|Have is irregular: had.|Have je nepravidelné: had.
+past-gap|2|Regular verbs add -ed in the past: visited.|Pravidelná slovesa přidávají v minulosti -ed: visited.
+past-gap|3|Go is irregular: went.|Go je nepravidelné: went.
+past-gap|4|Regular verb + -ed: started.|Pravidelné sloveso + -ed: started.
+past-gap|5|Make is irregular: made.|Make je nepravidelné: made.
+past-gap|6|Regular verb + -ed: watched.|Pravidelné sloveso + -ed: watched.
+past-gap|7|A past negative is didn't + base verb: didn't like.|Minulá záporka je didn't + základní tvar: didn't like.
+past-gap|8|Meet is irregular: met.|Meet je nepravidelné: met.
+past-gap|9|Regular verb + -ed: talked.|Pravidelné sloveso + -ed: talked.
+past-gap|10|Tell is irregular: told.|Tell je nepravidelné: told.
+past-gap|11|Go is irregular: went.|Go je nepravidelné: went.
+past-spelling-gap|0|Short word, one vowel, one consonant: double the last letter. stopped.|Krátké slovo s jednou samohláskou a souhláskou zdvojí poslední písmeno: stopped.
+past-spelling-gap|1|Consonant + y becomes -ied: studied.|Souhláska + y se mění na -ied: studied.
+past-spelling-gap|2|Vowel + y just adds -ed: played.|Samohláska + y jen přidá -ed: played.
+past-spelling-gap|3|The verb ends in -e, so add only -d: lived.|Sloveso končí na -e, přidej jen -d: lived.
+past-spelling-gap|4|One vowel + one consonant: double the n. planned.|Jedna samohláska + jedna souhláska: zdvoj n. planned.
+past-spelling-gap|5|Consonant + y becomes -ied: tried.|Souhláska + y se mění na -ied: tried.
+past-spelling-gap|6|British English doubles the l: travelled. American: traveled.|Britská angličtina zdvojuje l: travelled. Americká: traveled.
+past-spelling-gap|7|Vowel + y just adds -ed: enjoyed.|Samohláska + y jen přidá -ed: enjoyed.
+past-spelling-gap|8|Ends in -e, so add -d: decided.|Končí na -e, přidej -d: decided.
+past-spelling-gap|9|One vowel + one consonant: double the t. chatted.|Jedna samohláska + jedna souhláska: zdvoj t. chatted.
+past-quiz|1|The past negative is didn't + base verb: didn't go.|Minulá záporka je didn't + základní tvar: didn't go.
+past-quiz|2|A past question starts with did: Where did you go?|Minulá otázka začíná did: Where did you go?
+past-quiz|3|After didn't use the base verb: call, not called.|Po didn't následuje základní tvar: call, ne called.
+past-quiz|4|A past question needs did + base verb: What did you do?|Minulá otázka potřebuje did + základní tvar: What did you do?
+past-quiz|6|Repeat the helper verb: No, they didn't.|Zopakuj pomocné sloveso: No, they didn't.
+past-quiz|7|Past question: When did he arrive? The verb stays arrive.|Minulá otázka: When did he arrive? Sloveso zůstává arrive.
+tags-quiz|0|Positive sentence, negative tag. Verb be: aren't you?|Kladná věta, záporný tag. Sloveso be: aren't you?
+tags-quiz|1|Positive sentence, negative tag. Likes needs does: doesn't she?|Kladná věta, záporný tag. Likes vyžaduje does: doesn't she?
+tags-quiz|2|Negative sentence, positive tag. Past needs did: did they?|Záporná věta, kladný tag. Minulý čas vyžaduje did: did they?
+tags-quiz|3|Positive sentence, negative tag. Repeat the modal: can't you?|Kladná věta, záporný tag. Zopakuj modální sloveso: can't you?
+tags-quiz|4|Negative sentence, positive tag: is it?|Záporná věta, kladný tag: is it?
+tags-quiz|5|Positive sentence, negative tag. Repeat has: hasn't he?|Kladná věta, záporný tag. Zopakuj has: hasn't he?
+tags-quiz|7|After Let's the tag is always shall we?|Po Let's je tag vždy shall we?
+tags-gap|0|Positive sentence, negative tag: isn't it?|Kladná věta, záporný tag: isn't it?
+tags-gap|1|Positive present simple: don't you?|Kladný přítomný prostý: don't you?
+tags-gap|2|Positive past simple: didn't we?|Kladný minulý prostý: didn't we?
+tags-gap|3|Negative sentence, positive tag: will you?|Záporná věta, kladný tag: will you?
+tags-gap|4|They've = they have, so the tag is haven't they?|They've = they have, tag je haven't they?
+tags-gap|5|Negative sentence, positive tag: was she?|Záporná věta, kladný tag: was she?
+tags-a2-quiz|0|Positive sentence, negative tag: aren't you?|Kladná věta, záporný tag: aren't you?
+tags-a2-quiz|1|Negative sentence, positive tag. Doesn't smoke needs does he?|Záporná věta, kladný tag. Doesn't smoke vyžaduje does he?
+tags-a2-quiz|2|Positive present simple with they: don't they?|Kladný přítomný prostý s they: don't they?
+tags-a2-quiz|3|Negative sentence, positive tag: can she?|Záporná věta, kladný tag: can she?
+tags-a2-quiz|4|Positive sentence with were: weren't we?|Kladná věta s were: weren't we?
+tags-a2-quiz|5|Positive sentence with will: won't he?|Kladná věta s will: won't he?
+tags-a2-gap|0|Positive present simple with you: don't you?|Kladný přítomný prostý s you: don't you?
+tags-a2-gap|1|Negative sentence, positive tag: is she?|Záporná věta, kladný tag: is she?
+tags-a2-gap|2|Negative past simple: did they?|Záporný minulý prostý: did they?
+tags-a2-gap|3|He's = he is, so isn't he?|He's = he is, takže isn't he?
+tags-a2-gap|4|Positive sentence with can: can't we?|Kladná věta s can: can't we?
+tags-a2-gap|5|Positive sentence with was: wasn't it?|Kladná věta s was: wasn't it?
+tags-special-quiz|0|After Let's use shall we?|Po Let's použij shall we?
+tags-special-quiz|1|After an order (imperative) the tag is will you?|Po rozkazu je tag will you?
+tags-special-quiz|2|After I'm the tag is aren't I? It is a special case.|Po I'm je tag aren't I? Je to zvláštní případ.
+tags-special-quiz|3|A negative request takes a positive tag: could you?|Záporná prosba bere kladný tag: could you?
+tags-special-quiz|4|With there, repeat there in the tag: wasn't there?|S there zopakuj there v tagu: wasn't there?
+tags-special-quiz|5|Positive sentence with should: shouldn't she?|Kladná věta s should: shouldn't she?
+third-conditional-gap|0|Third conditional: if + had + past participle, would have + past participle.|Třetí podmínka: if + had + příčestí, would have + příčestí.
+third-conditional-gap|1|The if part needs had + past participle: had left.|Část s if potřebuje had + příčestí: had left.
+third-conditional-gap|2|The result part needs would have + past participle: would have come.|Výsledná část potřebuje would have + příčestí: would have come.
+third-conditional-gap|3|The if part needs had + past participle: had listened.|Část s if potřebuje had + příčestí: had listened.
+third-conditional-gap|4|Could have + past participle means would have been able to: could have helped.|Could have + příčestí znamená mohl bych: could have helped.
+third-conditional-gap|5|Result part: would have + past participle: would have moved.|Výsledná část: would have + příčestí: would have moved.
+third-conditional-gap|6|Negative result: wouldn't have + past participle: wouldn't have got.|Záporný výsledek: wouldn't have + příčestí: wouldn't have got.
+third-conditional-gap|7|Negative if part: hadn't + past participle: hadn't rained.|Záporná část s if: hadn't + příčestí: hadn't rained.
+third-conditional-quiz|0|The third conditional is about the past that did not happen.|Třetí podmínka je o minulosti, která se nestala.
+third-conditional-quiz|1|Had left means they did not leave earlier, so they were late.|Had left znamená, že neodešli dřív, a tak přišli pozdě.
+third-conditional-quiz|2|Had known means I did not know, so I did not come.|Had known znamená, že jsem nevěděl, a tak jsem nepřišel.
+third-conditional-quiz|3|A negative in the if part means the opposite really happened: you helped.|Záporka v části s if znamená, že se stalo opak: pomohl jsi.
+have-you-ever-gap|0|Present perfect needs the past participle. Fly: flown.|Předpřítomný čas potřebuje příčestí. Fly: flown.
+have-you-ever-gap|1|Eat: ate, eaten.|Eat: ate, eaten.
+have-you-ever-gap|2|Lose: lost, lost.|Lose: lost, lost.
+have-you-ever-gap|3|Meet: met, met.|Meet: met, met.
+have-you-ever-gap|4|Forget: forgot, forgotten.|Forget: forgot, forgotten.
+have-you-ever-gap|5|See: saw, seen.|See: saw, seen.
+have-you-ever-gap|6|Take: took, taken.|Take: took, taken.
+have-you-ever-gap|7|Sleep: slept, slept.|Sleep: slept, slept.
+have-you-ever-gap|8|Break: broke, broken.|Break: broke, broken.
+have-you-ever-gap|9|Drive: drove, driven.|Drive: drove, driven.
+have-you-ever-gap|10|Read keeps its spelling in the participle, but it sounds like red.|Read má příčestí psané stejně, ale čte se jako red.
+have-you-ever-gap|11|Regular verb: help, helped, helped.|Pravidelné sloveso: help, helped, helped.
+pp-for-since|0|Since goes with a starting point in time: since 2018.|Since se pojí s počátkem v čase: since 2018.
+pp-for-since|1|For goes with a length of time: for three years.|For se pojí s délkou času: for three years.
+pp-for-since|2|Ages is a length of time, so use for.|Ages je délka času, proto for.
+pp-for-since|3|Monday is a starting point, so use since.|Monday je počátek, proto since.
+pp-for-since|4|2015 is a starting point, so use since.|2015 je počátek, proto since.
+pp-for-since|5|A long time is a length, so use for.|A long time je délka, proto for.
+pp-correct-or-not|1|Just goes well with the present perfect: has just left.|Just se hodí k předpřítomnému času: has just left.
+pp-correct-or-not|3|Yet in a question takes the present perfect.|Yet v otázce bere předpřítomný čas.
+pp-correct-or-not|4|Since + a starting point takes the present perfect: has lived.|Since + počátek bere předpřítomný čas: has lived.
+prep-time-quiz|0|At goes with clock times: at 5 o'clock.|At se pojí s hodinou: at 5 o'clock.
+prep-time-quiz|1|In goes with months: in June.|In se pojí s měsíci: in June.
+prep-time-quiz|2|On goes with days: on Monday.|On se pojí s dny: on Monday.
+prep-time-quiz|3|On goes with a special day: on New Year's Eve.|On se pojí s konkrétním dnem: on New Year's Eve.
+prep-time-quiz|4|In goes with years: in 1998.|In se pojí s roky: in 1998.
+prep-time-quiz|5|At night is a fixed phrase.|At night je ustálené spojení.
+prep-place-quiz|0|On means on the surface: on the table.|On znamená na povrchu: on the table.
+prep-place-quiz|1|In goes with towns and cities: in Brno.|In se pojí s městy: in Brno.
+prep-place-quiz|2|At goes with a point or a stop: at the bus stop.|At se pojí s bodem nebo zastávkou: at the bus stop.
+prep-place-quiz|3|Under means below something.|Under znamená pod něčím.
+prep-place-quiz|4|Between is for two things on each side.|Between je pro dvě věci po stranách.
+prep-place-quiz|5|At work is a fixed phrase.|At work je ustálené spojení.
+prep-gap|0|At goes with clock times.|At se pojí s hodinou.
+prep-gap|1|In goes with months.|In se pojí s měsíci.
+prep-gap|2|On goes with days.|On se pojí s dny.
+prep-gap|3|Interested is followed by in: interested in.|Za interested následuje in: interested in.
+prep-gap|4|Good is followed by at: good at.|Za good následuje at: good at.
+prep-gap|5|Afraid is followed by of: afraid of.|Za afraid následuje of: afraid of.
+prep-gap|6|Wait is followed by for: wait for.|Za wait následuje for: wait for.
+prep-dependent-gap|0|Agree with a person: agree with.|Souhlasit s osobou: agree with.
+prep-dependent-gap|1|Depend always takes on: depends on.|Depend vždy bere on: depends on.
+prep-dependent-gap|2|Look for means search: looking for.|Look for znamená hledat: looking for.
+prep-dependent-gap|3|Apologise for something: apologised for.|Omluvit se za něco: apologised for.
+prep-dependent-gap|4|Think about changing: about + -ing.|Přemýšlet o změně: about + -ing.
+prep-dependent-gap|5|Listen to: always with to.|Listen to: vždy s to.
+cond-quiz|4|In the second conditional use were for all persons: If I were you.|Ve druhé podmínce se používá were pro všechny osoby: If I were you.
+cond-gap|0|Zero conditional: if + present, present. It is always true.|Nultá podmínka: if + přítomný čas, přítomný čas. Platí vždy.
+cond-gap|1|First conditional: if + present, will + verb.|První podmínka: if + přítomný čas, will + sloveso.
+cond-gap|2|Second conditional: if + past simple, would + verb: won.|Druhá podmínka: if + minulý čas, would + sloveso: won.
+cond-gap|3|Second conditional result: would + base verb.|Výsledek druhé podmínky: would + základní tvar.
+cond-gap|4|Third conditional: if + had + participle, would have + participle.|Třetí podmínka: if + had + příčestí, would have + příčestí.
+cond-gap|5|Third conditional result: would have + past participle.|Výsledek třetí podmínky: would have + příčestí.
+pp-basic-quiz|0|Present perfect: have + past participle. Twice this year is not finished yet.|Předpřítomný čas: have + příčestí. Twice this year ještě neskončil.
+pp-basic-quiz|1|Yet goes with the present perfect: hasn't finished.|Yet se pojí s předpřítomným časem: hasn't finished.
+pp-basic-quiz|2|Ever goes after have/has in a question: Have you ever eaten?|Ever stojí v otázce za have/has: Have you ever eaten?
+pp-basic-quiz|3|Since goes with a starting point: since 2015.|Since se pojí s počátkem: since 2015.
+pp-basic-quiz|4|For goes with a length of time: five years.|For se pojí s délkou času: five years.
+pp-basic-quiz|5|The loss matters now, so use the present perfect: have lost.|Ztráta je důležitá teď, proto předpřítomný čas: have lost.
+pp-basic-gap|0|Present perfect: have + past participle. We do not say when.|Předpřítomný čas: have + příčestí. Neříkáme kdy.
+pp-basic-gap|1|Never goes between has and the participle: has never tried.|Never stojí mezi has a příčestím: has never tried.
+pp-basic-gap|2|Ten years is a length of time, so use for.|Ten years je délka času, proto for.
+pp-basic-gap|3|2010 is a starting point, so use since.|2010 je počátek, proto since.
+pp-basic-gap|4|Question with you: Have you ever...?|Otázka s you: Have you ever...?
+pp-basic-gap|5|Just goes between has and the participle: has just left.|Just stojí mezi has a příčestím: has just left.
+b2-prepositions-adjectives|0|Good at: after good we use at.|Good at: za good následuje at.
+b2-prepositions-adjectives|1|Interested in: after interested we use in.|Interested in: za interested následuje in.
+b2-prepositions-adjectives|2|Proud of: after proud we use of.|Proud of: za proud následuje of.
+b2-prepositions-adjectives|3|Afraid of: after afraid we use of.|Afraid of: za afraid následuje of.
+b2-prepositions-adjectives|4|Jealous of: after jealous we use of.|Jealous of: za jealous následuje of.
+b2-prepositions-adjectives|5|Fed up with: a fixed phrase.|Fed up with: ustálené spojení.
+b2-prepositions-adjectives|6|Responsible for: after responsible we use for.|Responsible for: za responsible následuje for.
