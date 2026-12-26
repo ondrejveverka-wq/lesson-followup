@@ -60,6 +60,12 @@
     app.append(c);
   }
 
+  /* Quiz Live counts for the streak: the first answer of the day (26 Dec 2026) */
+  var counted = false;
+  function countDay() {
+    if (counted) return; counted = true;
+    try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=2'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
+  }
   function stopAll() { clearInterval(poll); clearInterval(timer); st = null; }
   function run() { st = null; clearInterval(poll); poll = setInterval(tick, 2000); tick(); }
   function tick() {
@@ -124,7 +130,7 @@
       b.onclick = function () {
         if (sending || st.me.answered || Date.now() < startAt - 30) return; sending = true;
         o.querySelectorAll('button').forEach(function (x) { x.disabled = true; if (x !== b) x.classList.add('dim'); }); b.classList.add('mine');
-        api('/games/' + code + '/answer', { method: 'POST', body: { pid: pid, q: st.qi, choice: i } }).catch(function () {}).then(function () { sending = false; tick(); });
+        (countDay(), api('/games/' + code + '/answer', { method: 'POST', body: { pid: pid, q: st.qi, choice: i } })).catch(function () {}).then(function () { sending = false; tick(); });
       };
       o.append(b);
     });
@@ -161,7 +167,7 @@
     function send(choice, b) {
       if (sending) return; sending = true;
       o.querySelectorAll('button').forEach(function (x) { x.disabled = true; if (x !== b) x.classList.add('dim'); }); if (b) b.classList.add('mine');
-      api('/games/' + code + '/answer', { method: 'POST', body: { pid: pid, q: qn, choice: choice } }).then(function (r) {
+      countDay(); api('/games/' + code + '/answer', { method: 'POST', body: { pid: pid, q: qn, choice: choice } }).then(function (r) {
         var btns = o.querySelectorAll('button');
         btns.forEach(function (x, j) { x.classList.remove('dim', 'mine'); if (j === r.correct) x.classList.add('right'); else if (j === choice) x.classList.add('wrong'); else x.classList.add('dim'); });
         streak = r.right ? streak + 1 : 0;

@@ -22,7 +22,10 @@ export function cleanData(d) {
   const days = (Array.isArray(d.days) ? d.days : []).filter((x) => /^\d{4}-\d{2}-\d{2}$/.test(x)).slice(-400);
   const words = (Array.isArray(d.words) ? d.words : []).slice(0, 300).map((w) => ({ w: str(w && w.w, 80), d: str(w && w.d, 300), cz: str(w && w.cz, 120), f: str(w && w.f, 80), n: Math.max(0, Math.min(9, Number(w && w.n) | 0)), t: Number(w && w.t) || 0 })).filter((w) => w.w);
   const mistakes = (Array.isArray(d.mistakes) ? d.mistakes : []).filter((x) => /^[a-z0-9-]{1,80}$/.test(x)).slice(0, 30);
-  return { days, words, mistakes };
+  /* which name on a teacher's class list this student is (per class), so a new device does not ask again; and the typed name */
+  const who = {}; const src = d.who && typeof d.who === "object" ? d.who : {};
+  for (const k of Object.keys(src).slice(0, 40)) { const v = src[k]; if (/^[a-z0-9]{6,16}$/.test(k) && v && /^[a-z0-9]{6,16}$/.test(String(v.sid || ""))) who[k] = { sid: String(v.sid), name: str(v.name, 60) }; }
+  return { days, words, mistakes, who, name: str(d.name, 60) };
 }
 
 export async function handleLearners(req, env, p, M, h) {

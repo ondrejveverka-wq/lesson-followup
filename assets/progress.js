@@ -47,12 +47,14 @@
       });
     });
   }
-  function local() { return { days: days(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []) }; }
+  function whoAll() { var o = {}; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k.indexOf('lf-who-') === 0) { var v = JSON.parse(localStorage.getItem(k) || 'null'); if (v && v.sid) o[k.slice(7)] = { sid: v.sid, name: v.name || '' }; } } } catch (e) {} return o; }
+  function local() { return { days: days(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '' }; }
   function merge(a, b) {
     var w = {}, add = function (x) { var k = String(x.w || '').trim().toLowerCase(); if (!k) return; var o = w[k]; if (!o || (x.n || 0) > (o.n || 0) || ((x.n || 0) === (o.n || 0) && (x.t || 0) > (o.t || 0))) w[k] = x; };
     (a.words || []).forEach(add); (b.words || []).forEach(add);
     var ms = []; (a.mistakes || []).concat(b.mistakes || []).forEach(function (x) { if (ms.indexOf(x) < 0) ms.push(x); });
-    return { days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30) };
+    var who = {}; [b.who || {}, a.who || {}].forEach(function (o) { Object.keys(o).forEach(function (k) { who[k] = o[k]; }); }); /* this device wins */
+    return { days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '' };
   }
   var busy = false, timer = 0;
   function sync() {
@@ -60,7 +62,9 @@
     busy = true;
     return api('/learner/data').then(function (r) {
       var mine = local(), m = merge(mine, r.data || {});
-      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(mine.days)) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length;
+      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(mine.days)) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length;
+      Object.keys(m.who).forEach(function (g) { if (!get('lf-who-' + g)) set('lf-who-' + g, JSON.stringify(m.who[g])); });
+      if (m.name && !get('lf-name')) set('lf-name', m.name);
       set('lf-days', JSON.stringify(m.days)); set('lf-words', JSON.stringify(m.words)); set('lf-mistakes', JSON.stringify(m.mistakes));
       var s = jget('lf-streak', { n: 0, last: '' }), n = run(m.days);
       if (n > s.n || !s.last) { s.n = n; s.last = m.days[m.days.length - 1] || ''; set('lf-streak', JSON.stringify(s)); }
