@@ -1,6 +1,15 @@
 /* One footer for every page (9 Dec 2026): columns of links and contacts, like a real site's footer.
    Replaces the page's own <footer> if it has one. Links are relative to the site root, worked out from this script's address. */
 (function () {
+  /* Who is signed in? One shared check (26 Dec 2026). Rule from Ondrej: suggest an account only to someone who has none. A signed-in teacher is never
+     asked to make a student account, and a signed-in student is never asked again. Use window.lfWho.suggestAccount() before showing any log-in suggestion. */
+  window.lfWho = (function () {
+    function tok(k) { try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return !!(v && v.token); } catch (e) { return false; } }
+    var w = { teacher: function () { return tok('lf-teacher'); }, student: function () { return tok('lf-learner'); } };
+    w.any = function () { return w.teacher() || w.student(); };
+    w.suggestAccount = function () { return !w.any(); };
+    return w;
+  })();
   var me = document.currentScript && document.currentScript.getAttribute('src') || 'assets/footer.js';
   var R = me.replace(/assets\/footer\.js.*$/, '');
   /* 14 Dec 2026: the "For teachers" section (lesson plans, follow-up tool) is hidden from menus for now. Its pages still work if you know the address.

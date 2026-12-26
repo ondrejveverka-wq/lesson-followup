@@ -1824,7 +1824,7 @@ function startPlayer() {
       /* Gentle, dismissible log-in suggestion after the very first finished exercise (26 Dec 2026). Never in a homework flow, never again once dismissed or signed in. Sits below the buttons so Next stays where it is. */
       try {
         const L = window.lfSync, firstDay = (JSON.parse(localStorage.getItem('lf-days') || '[]') || []).length <= 1;
-        if (L && L.mount && !L.signedIn() && !(JSON.parse(localStorage.getItem('lf-teacher') || 'null') || {}).token && !hwCode && !autoCode && firstDay && !localStorage.getItem('lf-nudge')) {
+        if (L && L.mount && !L.signedIn() && (!window.lfWho || window.lfWho.suggestAccount()) && !hwCode && !autoCode && firstDay && !localStorage.getItem('lf-nudge')) {
           const nd = el('div', 'lf-nudge');
           const nt = el('p', 'lf-nudge-t', 'Keep your streak safe. Log in free to save it, with your words and mistakes, on every device. Optional.');
           const nh = el('div', '');
