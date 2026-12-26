@@ -5,6 +5,8 @@
     get: function (k, d) { try { var v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
+  /* progress.js: asks the browser to keep the data, counts days, optional account sync (26 Dec 2026) */
+  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=1', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
   var mk = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
   /* Practice is already dark: the site-wide dark-mode filter would invert it to a pale, unreadable page (9 Dec fix). */
@@ -150,9 +152,12 @@
   function jget(k, d) { try { var v = JSON.parse(S.get(k, '') || 'null'); return v == null ? d : v; } catch (e) { return d; } }
   function dkey(t) { var d = new Date(t); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function streakNow() {
-    var s = jget('lf-streak', null); if (!s || !s.last) return 0;
-    var gap = Math.round((new Date(dkey(Date.now())) - new Date(s.last)) / 864e5);
-    return gap <= 1 ? s.n : 0; /* today or yesterday keeps it alive */
+    var s = jget('lf-streak', null), old = 0;
+    if (s && s.last) { var gap = Math.round((new Date(dkey(Date.now())) - new Date(s.last)) / 864e5); old = gap <= 1 ? s.n : 0; } /* today or yesterday keeps it alive */
+    /* also counted from the days themselves (they come from every device after sign-in, and lessons add days too) */
+    var o = {}, t = Date.now(), n = 0; daysDone().forEach(function (x) { o[x] = 1; });
+    if (!o[dkey(t)]) t -= 864e5; while (o[dkey(t)]) { n++; t -= 864e5; }
+    return Math.max(old, n);
   }
   /* days I practised (last 21), for the coffee cups. Older browsers only have the streak: rebuild the days from it. */
   function daysDone() {
@@ -165,7 +170,7 @@
   /* My words: saved words, shown again after 1, 3, 7, 21, 45 days (this browser only). */
   var INT = [1, 3, 7, 21, 45];
   function wget() { var a = jget('lf-words', []); return Array.isArray(a) ? a : []; }
-  function wsave(a) { S.set('lf-words', JSON.stringify(a.slice(0, 300))); }
+  function wsave(a) { S.set('lf-words', JSON.stringify(a.slice(0, 300))); if (window.lfSync) window.lfSync.changed(); }
   function wkey(w) { return String(w || '').trim().toLowerCase(); }
   function startOfToday() { return new Date(dkey(Date.now()) + 'T00:00:00').getTime(); }
   function nextStep(x, g) { return g === 'again' ? 0 : Math.min((x.n || 0) + (g === 'easy' ? 2 : 1), INT.length - 1); }
@@ -192,10 +197,11 @@
       var l = jget('lf-last', null); if (l && l.s === slug) S.set('lf-last', '');
       var today = dkey(Date.now()), s = jget('lf-streak', null) || { n: 0, last: '' };
       if (s.last !== today) { s.n = streakNow() ? s.n + 1 : 1; s.last = today; S.set('lf-streak', JSON.stringify(s)); }
-      var ds = daysDone(); if (ds.indexOf(today) < 0) { ds.push(today); S.set('lf-days', JSON.stringify(ds.slice(-21))); }
+      var ds = daysDone(); if (ds.indexOf(today) < 0) { ds.push(today); S.set('lf-days', JSON.stringify(ds.slice(-400))); }
       var m = jget('lf-mistakes', []).filter(function (x) { return x !== slug; });
       if (sc && sc.total && sc.wrong > 0) m.unshift(slug);
       S.set('lf-mistakes', JSON.stringify(m.slice(0, 30)));
+      if (window.lfSync) { window.lfSync.changed(); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
     }
   };
   /* hand-drawn coffee cup for the streak (own drawing): yellow two-tone cup on a saucer, rising steam, coffee that sloshes a little */
@@ -231,7 +237,9 @@
       cup.setAttribute('aria-label', names[new Date(t).getDay()] + (on ? ': practised' : ': not yet'));
       row.append(cup);
     }
-    c.append(row); wrap.append(c);
+    c.append(row);
+    var acc = mk('div', 'pg-acct'); c.append(acc); if (window.lfSync) window.lfSync.mount(acc);
+    wrap.append(c);
     /* card 2: the exercise I opened and did not finish */
     if (l) {
       var u = mk('div', 'progcard'); u.append(mk('h3', 'pg-h', 'Not finished'));
