@@ -66,10 +66,10 @@
     if (['h', 's', 't', 'pl', 'p'].some(function (k) { return q.has(k); })) return;
     var name = ''; try { var t = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); if (t && t.token && t.teacher) name = String(t.teacher.name || t.teacher.email || '').trim().split(/\s+/)[0]; } catch (e) {}
     var kid = ''; if (!name) { try { var lk = JSON.parse(localStorage.getItem('lf-learner') || 'null'); if (lk && lk.token) kid = String(lk.name || '').trim().split(/\s+/)[0] || 'My progress'; } catch (e) {} }
-    var a = document.createElement('a'); a.className = 'lf-acct' + (name || kid ? ' on' : ''); a.href = R + (kid ? 'practice/account.html' : 'teacher.html'); a.setAttribute('translate', 'no');
-    a.title = kid ? 'Your progress and homework' : name ? 'Your teacher account' : 'Teachers: sign in to share homework and get the results';
+    var a = document.createElement('a'); a.className = 'lf-acct' + (name || kid ? ' on' : ''); a.href = R + (name ? 'teacher.html' : kid ? 'practice/account.html' : 'practice/login.html'); a.setAttribute('translate', 'no');
+    a.title = kid ? 'Your progress and homework' : name ? 'Your teacher account' : 'Log in as a student or a teacher'; a.setAttribute('aria-label', a.title);
     a.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-6.5 8-6.5s7 2 8 6.5"/></svg><span></span>';
-    a.lastChild.textContent = name || kid || 'Teacher login';
+    a.lastChild.textContent = name || kid || 'Log in';
     document.body.append(a);
   }
   /* 22 Dec 2026: the top bar's only tab is now a big coffee-cup logo + "Lesson Follow Up" that leads to the home page (was "Practice"). */

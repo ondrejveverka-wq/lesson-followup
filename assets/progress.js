@@ -92,7 +92,7 @@
       box.append(out, del);
     } else {
       box.append(el('p', 'pg-acct-t', 'Keep your streak, words and mistakes safe on every device. Free, optional.'));
-      var b = el('button', 'pg-acct-b pg-acct-go', 'Save my progress'); b.type = 'button';
+      var b = el('button', 'pg-acct-b pg-acct-go', 'Log in with Google'); b.type = 'button';
       var slot = el('div', 'pg-acct-g');
       b.onclick = function () { b.disabled = true; b.textContent = 'Loading...'; gsi(function (ok) { if (!ok) { b.disabled = false; b.textContent = 'Could not load Google. Try again'; return; } b.remove(); button(slot); }); };
       box.append(b, slot);
