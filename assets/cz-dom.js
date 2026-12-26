@@ -150,7 +150,7 @@
     (function w(e, covered) {
       if (e.nodeType !== 1 || skipped(e)) return;
       var done = covered;
-      if (!covered && hasDirectText(e)) { var t = ownText(e); if (t && /[A-Za-z]/.test(t)) { if (lookup(t)) done = true; else out.push(t); } }
+      if (!covered && hasDirectText(e)) { var t = ownText(e); if (t && /[A-Za-z]/.test(t)) { if (lookup(t) || hasCzechNext(e) || e.querySelector(':scope > .cz, :scope > .czs, :scope > .czline') || (e.nextElementSibling && /(^| )(cz|czs|czline)( |$)/.test(e.nextElementSibling.className))) done = true; else out.push(t); } }
       for (var c = e.firstElementChild; c; c = c.nextElementSibling) w(c, done && !isCtrl(c));
     })(document.body, false);
     [].forEach.call(document.querySelectorAll('input[placeholder],textarea[placeholder]'), function (i) { var p = i.getAttribute('data-lfph') || i.getAttribute('placeholder'); if (p && /[A-Za-z]/.test(p) && !lookup(norm(p))) out.push(p); });
