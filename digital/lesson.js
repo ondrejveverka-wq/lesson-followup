@@ -9,7 +9,7 @@
   var CLASS = (new URLSearchParams(location.search).get("s") || "").trim(); if (!/^[a-z0-9]{6}$/.test(CLASS)) CLASS = "";
   var params = new URLSearchParams(location.search);
   var slug = params.get("l") || window.DL_SLUG || ""; /* DL_SLUG: the lesson's own page digital/l/<slug>.html (tools/seo/build.js) */
-  try { var ps = document.createElement("script"); ps.src = new URL("../assets/progress.js?v=2", document.currentScript ? document.currentScript.src : location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
+  try { var ps = document.createElement("script"); ps.src = new URL("../assets/progress.js?v=4", document.currentScript ? document.currentScript.src : location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
   if (slug && window.lfUse) window.lfUse("lesson-" + slug, "open"); /* anonymous play count */
   if (!/^[a-z0-9-]+$/.test(slug)) { location.replace("index.html"); return; }
   window.LESSONS = window.LESSONS || {};

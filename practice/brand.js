@@ -6,7 +6,7 @@
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
   /* progress.js: asks the browser to keep the data, counts days, optional account sync (26 Dec 2026) */
-  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=2', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
+  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=4', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
   var mk = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
   /* Practice is already dark: the site-wide dark-mode filter would invert it to a pale, unreadable page (9 Dec fix). */
@@ -196,8 +196,9 @@
     done: function (slug, sc) {
       var l = jget('lf-last', null); if (l && l.s === slug) S.set('lf-last', '');
       var today = dkey(Date.now()), s = jget('lf-streak', null) || { n: 0, last: '' };
-      if (s.last !== today) { s.n = streakNow() ? s.n + 1 : 1; s.last = today; S.set('lf-streak', JSON.stringify(s)); }
-      var ds = daysDone(); if (ds.indexOf(today) < 0) { ds.push(today); S.set('lf-days', JSON.stringify(ds.slice(-400))); }
+      var ds = daysDone(); /* read BEFORE the streak is updated: it rebuilds missing days from the streak, and would then already contain today and never save it (26 Dec 2026 fix) */
+      if (s.last !== today) { var sn = streakNow(); s.n = sn ? sn + 1 : 1; s.last = today; S.set('lf-streak', JSON.stringify(s)); }
+      if (ds.indexOf(today) < 0) { ds.push(today); S.set('lf-days', JSON.stringify(ds.slice(-400))); }
       var m = jget('lf-mistakes', []).filter(function (x) { return x !== slug; });
       if (sc && sc.total && sc.wrong > 0) m.unshift(slug);
       S.set('lf-mistakes', JSON.stringify(m.slice(0, 30)));

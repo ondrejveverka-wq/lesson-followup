@@ -9,6 +9,7 @@
   var API = 'https://lessonfollowup-teachers.onrejveverka.workers.dev';
   var CID = '701113500359-lded3a92gejerjufnkca3mlcr4b5af7h.apps.googleusercontent.com';
   var KEY = 'lf-learner';
+  var ACCOUNTS = false; /* switch to true once the server has migration 013 (teacher-worker/migrations/013-learners.sql) and is deployed */
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function jget(k, d) { try { var v = JSON.parse(get(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
@@ -28,7 +29,8 @@
     var today = dkey(Date.now()), ds = days();
     if (ds.indexOf(today) < 0) {
       ds.push(today); set('lf-days', JSON.stringify(uniq(ds).slice(-400)));
-      var s = jget('lf-streak', { n: 0, last: '' }); s.n = run(ds); s.last = today; set('lf-streak', JSON.stringify(s));
+      var s = jget('lf-streak', { n: 0, last: '' }), gap = s.last ? Math.round((new Date(today) - new Date(s.last)) / 864e5) : 99;
+      s.n = Math.max(run(ds), gap <= 1 ? s.n + 1 : 1); s.last = today; set('lf-streak', JSON.stringify(s)); /* never lowers an older streak that is longer than the days kept */
     }
     persist(); changed();
   }
@@ -71,7 +73,7 @@
       return api('/learner/data', { method: 'PUT', body: { data: m } }).then(function () { return changedLocal; });
     }).catch(function () { return false; }).then(function (ch) { busy = false; return ch; });
   }
-  function changed() { if (!acct()) return; clearTimeout(timer); timer = setTimeout(sync, 2500); }
+  function changed() { if (!ACCOUNTS || !acct()) return; clearTimeout(timer); timer = setTimeout(sync, 2500); }
 
   /* ---------- sign-in box ---------- */
   var boxes = [];
@@ -108,13 +110,13 @@
     } });
     google.accounts.id.renderButton(slot, { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill' });
   }
-  function mount(host) { if (!host || host.__lf) return; host.__lf = 1; host.classList.add('pg-acct'); boxes.push(host); paint(host); }
+  function mount(host) { if (!ACCOUNTS || !host || host.__lf) return; host.__lf = 1; host.classList.add('pg-acct'); boxes.push(host); paint(host); }
 
   window.lfSync = { tick: tick, changed: changed, mount: mount, sync: sync, signedIn: function () { return !!acct(); } };
   persist();
   function boot() {
     [].slice.call(document.querySelectorAll('.pg-acct')).forEach(mount);
-    if (acct()) {
+    if (ACCOUNTS && acct()) {
       var last = +get('lf-synced') || 0;
       if (Date.now() - last > 60000) { set('lf-synced', String(Date.now())); sync().then(function (ch) { if (ch && document.querySelector('.progrow, .rvbox')) location.reload(); }); }
     }

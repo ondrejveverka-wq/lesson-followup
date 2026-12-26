@@ -64,7 +64,7 @@
   var counted = false;
   function countDay() {
     if (counted) return; counted = true;
-    try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=2'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
+    try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=4'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
   }
   function stopAll() { clearInterval(poll); clearInterval(timer); st = null; }
   function run() { st = null; clearInterval(poll); poll = setInterval(tick, 2000); tick(); }
