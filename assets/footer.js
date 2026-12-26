@@ -16,7 +16,7 @@
     ['Exercises by topic', [['Present perfect', 'practice/topic-present-perfect.html'], ['Present simple', 'practice/topic-present-simple.html'], ['Past simple', 'practice/topic-past-simple.html'], ['Conditionals', 'practice/topic-conditionals.html'], ['Passive voice', 'practice/topic-passive-voice.html'], ['Modal verbs', 'practice/topic-modal-verbs.html'], ['All topics', 'practice/topics.html'], ['Free worksheets (PDF)', 'practice/worksheets.html'], ['Quiz Live for teachers', 'practice/quiz-live.html'], ['All levels A1 to C1', 'practice/all.html']]],
     ['For teachers', [['Shop on Etsy', 'https://www.etsy.com/shop/ESLCoffeeBreak']]],
     ['Contact', [['Contact and English classes', 'practice/about.html'], ['E-mail me', 'mailto:' + MAIL], ['Ask about a lesson pack', 'mailto:' + MAIL + '?subject=Lesson%20pack'], ['Report a mistake in an exercise', 'mailto:' + MAIL + '?subject=Mistake%20in%20an%20exercise']]],
-    ['This website', [['Support it (50 CZK)', 'practice/index.html#support'], ['Teacher login', 'teacher.html'], ['Privacy policy', 'privacy.html'], ['Terms', 'terms.html']]]
+    ['This website', [['Support it (50 CZK)', 'practice/index.html#support'], ['My progress', 'practice/account.html'], ['Teacher login', 'teacher.html'], ['Privacy policy', 'privacy.html'], ['Terms', 'terms.html']]]
   ];
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var href = function (h) { return /^(https?:|mailto:)/.test(h) ? h : R + h; };
@@ -65,10 +65,11 @@
     var q = new URLSearchParams(location.search);
     if (['h', 's', 't', 'pl', 'p'].some(function (k) { return q.has(k); })) return;
     var name = ''; try { var t = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); if (t && t.token && t.teacher) name = String(t.teacher.name || t.teacher.email || '').trim().split(/\s+/)[0]; } catch (e) {}
-    var a = document.createElement('a'); a.className = 'lf-acct' + (name ? ' on' : ''); a.href = R + 'teacher.html'; a.setAttribute('translate', 'no');
-    a.title = name ? 'Your teacher account' : 'Teachers: sign in to share homework and get the results';
+    var kid = ''; if (!name) { try { var lk = JSON.parse(localStorage.getItem('lf-learner') || 'null'); if (lk && lk.token) kid = String(lk.name || '').trim().split(/\s+/)[0] || 'My progress'; } catch (e) {} }
+    var a = document.createElement('a'); a.className = 'lf-acct' + (name || kid ? ' on' : ''); a.href = R + (kid ? 'practice/account.html' : 'teacher.html'); a.setAttribute('translate', 'no');
+    a.title = kid ? 'Your progress and homework' : name ? 'Your teacher account' : 'Teachers: sign in to share homework and get the results';
     a.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-6.5 8-6.5s7 2 8 6.5"/></svg><span></span>';
-    a.lastChild.textContent = name || 'Teacher login';
+    a.lastChild.textContent = name || kid || 'Teacher login';
     document.body.append(a);
   }
   /* 22 Dec 2026: the top bar's only tab is now a big coffee-cup logo + "Lesson Follow Up" that leads to the home page (was "Practice"). */

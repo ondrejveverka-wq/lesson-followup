@@ -15,6 +15,7 @@
   function jget(k, d) { try { var v = JSON.parse(get(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
   function dkey(t) { var d = new Date(t); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function uniq(a) { var o = {}; a.forEach(function (x) { o[x] = 1; }); return Object.keys(o).sort(); }
+  function keep(a) { var o = {}, r = []; a.forEach(function (x) { if (!o[x]) { o[x] = 1; r.push(x); } }); return r; }
   function days() { var d = jget('lf-days', []); return Array.isArray(d) ? d : []; }
   function run(ds) { /* consecutive days ending today or yesterday */
     var o = {}; ds.forEach(function (x) { o[x] = 1; });
@@ -50,13 +51,13 @@
     });
   }
   function whoAll() { var o = {}; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k.indexOf('lf-who-') === 0) { var v = JSON.parse(localStorage.getItem(k) || 'null'); if (v && v.sid) o[k.slice(7)] = { sid: v.sid, name: v.name || '' }; } } } catch (e) {} return o; }
-  function local() { return { days: days(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '' }; }
+  function local() { return { days: days(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '', done: jget('lf-done', []), my: get('lf-my') || '' }; }
   function merge(a, b) {
     var w = {}, add = function (x) { var k = String(x.w || '').trim().toLowerCase(); if (!k) return; var o = w[k]; if (!o || (x.n || 0) > (o.n || 0) || ((x.n || 0) === (o.n || 0) && (x.t || 0) > (o.t || 0))) w[k] = x; };
     (a.words || []).forEach(add); (b.words || []).forEach(add);
     var ms = []; (a.mistakes || []).concat(b.mistakes || []).forEach(function (x) { if (ms.indexOf(x) < 0) ms.push(x); });
     var who = {}; [b.who || {}, a.who || {}].forEach(function (o) { Object.keys(o).forEach(function (k) { who[k] = o[k]; }); }); /* this device wins */
-    return { days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '' };
+    return { days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '', done: keep((a.done || []).concat(b.done || [])).slice(-600), my: a.my || b.my || '' };
   }
   var busy = false, timer = 0;
   function sync() {
@@ -64,9 +65,11 @@
     busy = true;
     return api('/learner/data').then(function (r) {
       var mine = local(), m = merge(mine, r.data || {});
-      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(mine.days)) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length;
+      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(mine.days)) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length || m.done.length !== (mine.done || []).length;
       Object.keys(m.who).forEach(function (g) { if (!get('lf-who-' + g)) set('lf-who-' + g, JSON.stringify(m.who[g])); });
       if (m.name && !get('lf-name')) set('lf-name', m.name);
+      if (m.my && !get('lf-my')) set('lf-my', m.my);
+      set('lf-done', JSON.stringify(m.done));
       set('lf-days', JSON.stringify(m.days)); set('lf-words', JSON.stringify(m.words)); set('lf-mistakes', JSON.stringify(m.mistakes));
       var s = jget('lf-streak', { n: 0, last: '' }), n = run(m.days);
       if (n > s.n || !s.last) { s.n = n; s.last = m.days[m.days.length - 1] || ''; set('lf-streak', JSON.stringify(s)); }
@@ -112,7 +115,32 @@
   }
   function mount(host) { if (!ACCOUNTS || !host || host.__lf) return; host.__lf = 1; host.classList.add('pg-acct'); boxes.push(host); paint(host); }
 
-  window.lfSync = { tick: tick, changed: changed, mount: mount, sync: sync, signedIn: function () { return !!acct(); } };
+  /* ---------- homework from the teacher (no account needed) ----------
+     Sources: the student's own page (lf-my token, saved when they open their personal link) and the classes they picked their name in (lf-who-<class>).
+     "Done" for class homework is remembered in this browser (lf-hwdone) when the student finishes the link. */
+  function hwDone(code, sc) { var m = jget('lf-hwdone', {}); m[code] = { r: sc && sc.right != null ? sc.right : 0, t: sc && sc.total || 0, at: Date.now() }; var k = Object.keys(m); if (k.length > 80) { k.sort(function (a, b) { return m[a].at - m[b].at; }); k.slice(0, k.length - 80).forEach(function (x) { delete m[x]; }); } set('lf-hwdone', JSON.stringify(m)); try { sessionStorage.removeItem('lf-hw-cache'); } catch (e) {} changedHw(); }
+  function changedHw() { try { document.dispatchEvent(new CustomEvent('lf-hw-changed')); } catch (e) {} }
+  function homework(force) {
+    var c = null; try { c = JSON.parse(sessionStorage.getItem('lf-hw-cache') || 'null'); } catch (e) {}
+    if (!force && c && Date.now() - c.t < 300000) return Promise.resolve(c.items);
+    var jobs = [], seen = {}, local = jget('lf-hwdone', {}), tok = get('lf-my') || '';
+    if (/^[a-z0-9]{20}$/.test(tok)) jobs.push(fetch(API + '/my/' + tok).then(function (r) { return r.ok ? r.json() : { items: [] }; }).then(function (j) { return (j.items || []).map(function (x) { return { code: x.code, title: x.title, url: x.url, given: x.given, done: x.done ? { right: x.done.right, total: x.done.total, at: x.done.at } : null }; }); }).catch(function () { return []; }));
+    whoGroups().forEach(function (g) { jobs.push(fetch(API + '/class/' + g + '/homework').then(function (r) { return r.ok ? r.json() : { items: [] }; }).then(function (j) { return (j.items || []).map(function (x) { var d = local[x.code]; return { code: x.code, title: x.title, url: x.url, given: x.given, done: d ? { right: d.r, total: d.t, at: d.at } : null }; }); }).catch(function () { return []; })); });
+    return Promise.all(jobs).then(function (lists) {
+      var out = []; lists.forEach(function (l) { l.forEach(function (x) { if (seen[x.code]) { if (!seen[x.code].done && x.done) seen[x.code].done = x.done; return; } seen[x.code] = x; out.push(x); }); });
+      out.forEach(function (x) { if (!x.done && local[x.code]) x.done = { right: local[x.code].r, total: local[x.code].t, at: local[x.code].at }; });
+      out.sort(function (a, b) { return b.given - a.given; });
+      try { sessionStorage.setItem('lf-hw-cache', JSON.stringify({ t: Date.now(), items: out })); } catch (e) {}
+      return out;
+    });
+  }
+  function whoGroups() { var o = []; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k.indexOf('lf-who-') === 0 && /^[a-z0-9]{10}$/.test(k.slice(7))) o.push(k.slice(7)); } } catch (e) {} return o; }
+  function hwLink(it) { try { var u = new URL(it.url, location.href); if (!/^https:\/\/(www\.)?lessonfollowup\.com$|^http:\/\/localhost/.test(u.origin)) return '#'; u.searchParams.set('h', it.code); return u.href; } catch (e) { return '#'; } }
+  /* a finished exercise: kept as "slug|day" for the chart by level (no answers) */
+  function doneLog(slug) { var d = jget('lf-done', []), k = slug + '|' + dkey(Date.now()); if (d.indexOf(k) < 0) { d.push(k); set('lf-done', JSON.stringify(d.slice(-600))); changed(); } }
+
+  window.lfSync = { homework: homework, hwDone: hwDone, hwLink: hwLink, doneLog: doneLog, learner: acct, tick: tick, changed: changed, mount: mount, sync: sync, signedIn: function () { return !!acct(); } };
+  try { document.dispatchEvent(new CustomEvent('lfsync-ready')); } catch (e) {}
   persist();
   function boot() {
     [].slice.call(document.querySelectorAll('.pg-acct')).forEach(mount);

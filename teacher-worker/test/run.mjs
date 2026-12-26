@@ -262,15 +262,21 @@ try {
 
   r = await call("/me", { origin: "https://evil.example" }); assert.equal(r.cors, null); ok("other websites get no CORS permission");
 
+  /* class homework for students without an account (26 Dec 2026) */
+  { const t2 = (await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "777", email: "class@example.com", name: "Klara" }) } })).data.token;
+    const gr = await call("/groups", { method: "POST", token: t2, body: { name: "3.B" } });
+    const gid = gr.data && (gr.data.group ? gr.data.group.id : gr.data.id);
+    r = await call("/class/" + gid + "/homework"); assert.equal(r.status, 200, JSON.stringify(r.data)); assert.equal(r.data.group.name, "3.B"); assert.deepEqual(r.data.items, []);
+    r = await call("/class/zzzzzzzzzz/homework"); assert.equal(r.status, 404); ok("class homework list needs a real class id and shows only titles"); }
   /* student accounts (26 Dec 2026) */
   r = await call("/learner/data"); assert.equal(r.status, 401); ok("student data needs a sign-in");
   r = await call("/learner/auth", { method: "POST", body: { credential: idToken({ sub: "900", email: "Kid@Example.com", name: "Eva" }) } });
   assert.equal(r.status, 200, JSON.stringify(r.data)); const ltok = r.data.token;
   r = await call("/me", { token: ltok }); assert.equal(r.status, 401); ok("a student token does not work on teacher routes");
-  r = await call("/learner/data", { method: "PUT", token: ltok, body: { data: { days: ["2026-12-25", "bad", "2026-12-26"], words: [{ w: "kettle<b>", n: 2, t: 5 }, { w: "" }], mistakes: ["past-simple", "../x"], evil: 1, name: "Eva K", who: { abcdefghij: { sid: "klmnopqrst", name: "Eva K" }, "../x": { sid: "bad" } } } } });
+  r = await call("/learner/data", { method: "PUT", token: ltok, body: { data: { days: ["2026-12-25", "bad", "2026-12-26"], words: [{ w: "kettle<b>", n: 2, t: 5 }, { w: "" }], mistakes: ["past-simple", "../x"], done: ["past-simple|2026-12-25", "bad|x"], my: "abcdefghij0123456789", evil: 1, name: "Eva K", who: { abcdefghij: { sid: "klmnopqrst", name: "Eva K" }, "../x": { sid: "bad" } } } } });
   assert.equal(r.status, 200, JSON.stringify(r.data));
   r = await call("/learner/data", { token: ltok });
-  assert.deepEqual(r.data.data.days, ["2026-12-25", "2026-12-26"]); assert.equal(r.data.data.words.length, 1); assert.equal(r.data.data.words[0].w, "kettleb"); assert.deepEqual(r.data.data.mistakes, ["past-simple"]); assert.equal(r.data.data.evil, undefined); assert.deepEqual(r.data.data.who, { abcdefghij: { sid: "klmnopqrst", name: "Eva K" } }); assert.equal(r.data.data.name, "Eva K");
+  assert.deepEqual(r.data.data.days, ["2026-12-25", "2026-12-26"]); assert.equal(r.data.data.words.length, 1); assert.equal(r.data.data.words[0].w, "kettleb"); assert.deepEqual(r.data.data.mistakes, ["past-simple"]); assert.equal(r.data.data.evil, undefined); assert.deepEqual(r.data.data.who, { abcdefghij: { sid: "klmnopqrst", name: "Eva K" } }); assert.equal(r.data.data.name, "Eva K"); assert.deepEqual(r.data.data.done, ["past-simple|2026-12-25"]); assert.equal(r.data.data.my, "abcdefghij0123456789");
   ok("student progress is saved and cleaned (bad days, markup, odd slugs dropped)");
   r = await call("/learner/me", { method: "DELETE", token: ltok }); assert.equal(r.status, 200);
   r = await call("/learner/data", { token: ltok }); assert.equal(r.status, 401); ok("student can delete the account");

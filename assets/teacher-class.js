@@ -227,7 +227,37 @@
   var WEEK = 7 * 86400;
 
   function privOpen() {
-    return api('/overview').then(function (d) { pv.d = d; privDraw(); }).catch(function (e) { $('classapp').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; });
+    return api('/overview').then(function (d) { pv.d = d; privDraw(); drawLevels(); }).catch(function (e) { $('classapp').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; });
+  }
+
+  /* Levels of the homework given (26 Dec 2026): a small chart under the student table. Level comes from practice/catalog.json by exercise name. */
+  var lv = { range: 'month', group: '', shares: null };
+  function drawLevels() {
+    var host = $('levelsbox'); if (!host) { host = document.createElement('div'); host.id = 'levelsbox'; $('classapp').after(host); }
+    function paint() {
+      loadCatalog().then(function (cat) {
+        var by = {}; cat.forEach(function (x) { by[x.i] = x.l; });
+        var LV = ['A1', 'A2', 'B1', 'B2', 'C1'], n = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0 }, from = lv.range === 'week' ? Date.now() / 1000 - 7 * 86400 : lv.range === 'month' ? Date.now() / 1000 - 30 * 86400 : 0;
+        (lv.shares || []).forEach(function (s) {
+          if (from && s.created < from) return; if (lv.group && s.group !== lv.group) return;
+          var m = String(s.url || '').match(/\/practice\/e\/([^\/?#]+)\.html/) || String(s.url || '').match(/[?&]e=([a-z0-9-]+)/), l = m && by[decodeURIComponent(m[1])], k = l && String(l).match(/^(A1|A2|B1|B2|C1)/); if (k) n[k[1]]++;
+        });
+        var mx = Math.max.apply(null, LV.map(function (l) { return n[l]; }).concat([1])), tot = LV.reduce(function (a, l) { return a + n[l]; }, 0), top = LV.reduce(function (a, l) { return n[l] > n[a] ? l : a; }, 'A1');
+        var h = '<div class="pcard" style="padding:16px 18px"><div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="margin:0;font:700 19px Gelasio,Georgia,serif">Levels of the homework you gave</h3><div class="row" style="gap:6px">';
+        [['Week', 'week'], ['Month', 'month'], ['All', 'all']].forEach(function (x) { h += '<button type="button" class="tbtn ' + (lv.range === x[1] ? 'go' : 'gh') + '" data-r="' + x[1] + '" style="min-height:36px;padding:0 14px">' + x[0] + '</button>'; });
+        h += '</div></div>';
+        if (pv.d && pv.d.groups && pv.d.groups.length) { h += '<label class="plab" style="margin-top:8px;display:block;max-width:220px">Group<select id="lv-g" class="tsel"><option value="">All students</option>'; pv.d.groups.forEach(function (g) { h += '<option value="' + g.id + '"' + (lv.group === g.id ? ' selected' : '') + '>' + esc(g.name) + '</option>'; }); h += '</select></label>'; }
+        h += '<p class="fine" style="margin:8px 0">' + (tot ? '<b>' + tot + '</b> exercises given ' + (lv.range === 'week' ? 'this week' : lv.range === 'month' ? 'this month' : 'in total') + '. The yellow bar is the level you give most.' : 'No exercises given in this time yet.') + '</p>';
+        h += '<div style="display:flex;align-items:flex-end;justify-content:space-around;gap:10px;height:150px;border-bottom:2px solid #0E1A33;padding:0 6px" role="img" aria-label="' + LV.map(function (l) { return l + ': ' + n[l]; }).join(', ') + '">';
+        LV.forEach(function (l) { h += '<div style="flex:1;max-width:72px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;position:relative"><b style="font-size:14px">' + n[l] + '</b><div style="width:100%;height:' + Math.max(3, Math.round(n[l] / mx * 100)) + 'px;border-radius:10px 10px 0 0;border:1.5px solid #0E1A33;border-bottom:0;background:' + (tot && l === top ? '#F7C948' : '#FBE7A6') + '"></div><span style="position:absolute;bottom:-26px;font-size:13px;font-weight:700;color:#55607A">' + l + '</span></div>'; });
+        h += '</div><div style="height:30px"></div></div>';
+        host.innerHTML = '<div style="margin-top:14px">' + h + '</div>';
+        [].forEach.call(host.querySelectorAll('[data-r]'), function (b) { b.onclick = function () { lv.range = b.getAttribute('data-r'); paint(); }; });
+        var gsel = $('lv-g'); if (gsel) gsel.onchange = function () { lv.group = gsel.value; paint(); };
+      }).catch(function () {});
+    }
+    if (lv.shares) return paint();
+    api('/shares').then(function (j) { lv.shares = j.shares || []; paint(); }).catch(function () {});
   }
   function pgName(id) { var g = pv.d.groups.filter(function (x) { return x.id === id; })[0]; return g ? g.name : ''; }
   function plain(x) { try { return String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { return String(x || '').toLowerCase(); } }
