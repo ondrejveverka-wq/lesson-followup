@@ -21,6 +21,7 @@ import { verifyGoogleIdToken } from "./google.js";
 import { handleGames, forgetOldGames } from "./games.js";
 import { handleLearners, forgetOldLearnerSessions } from "./learners.js";
 
+let LIKES = { at: 0, out: null }; /* /likes totals, remembered for 30 s */
 const DAY = 86400;
 const SESSION_DAYS = 30;
 const CODE_RE = /^[a-z0-9]{8}$/;
@@ -204,12 +205,15 @@ async function route(req, env) {
 
   /* likes and dislikes on exercises and lessons (public counts, one vote per browser id) */
   if (p === "/likes" && M === "GET") {
+    /* the totals are kept in this worker's memory for 30 seconds: every page asks for them, and they would otherwise read the whole table each time */
+    if (LIKES.out && Date.now() - LIKES.at < 30000) { const res = json(req, env, LIKES.out); res.headers.set("Cache-Control", "public, max-age=30"); return res; }
     const r = await env.DB.prepare("SELECT k, SUM(v = 1) AS l, SUM(v = -1) AS d FROM likes GROUP BY k").all();
     const out = {}; for (const x of r.results || []) out[x.k] = { l: x.l || 0, d: x.d || 0, u: 0, f: 0 };
     try { /* u = opened, f = finished (table "usage"; skipped quietly if the migration has not been run yet) */
       const u = await env.DB.prepare("SELECT k, opens, done FROM usage").all();
       for (const x of u.results || []) { const o = out[x.k] = out[x.k] || { l: 0, d: 0, u: 0, f: 0 }; o.u = x.opens || 0; o.f = x.done || 0; }
     } catch (e) { /* no usage table yet */ }
+    LIKES = { at: Date.now(), out };
     const res = json(req, env, out); res.headers.set("Cache-Control", "public, max-age=30"); return res;
   }
   if (p === "/likes" && M === "POST") {
