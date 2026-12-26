@@ -13,7 +13,7 @@
   /* 26 Dec 2026: Czech help for every text that is not an exercise sentence (menus, buttons, tables, teacher page...). Loaded only when the switch is on. */
   function loadCz() {
     if (window.LF_CZ_LOADING) return; window.LF_CZ_LOADING = 1;
-    ['cz-ui-common.js?v=2', 'cz-ui-teacher.js?v=3', 'cz-ui-catalog.js?v=1', 'cz-dom.js?v=5'].forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
+    ['cz-ui-common.js?v=2', 'cz-ui-teacher.js?v=4', 'cz-ui-catalog.js?v=1', 'cz-dom.js?v=5'].forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
   }
   if (czOn()) loadCz();
   new MutationObserver(function () { if (document.documentElement.classList.contains('cz-on')) loadCz(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
