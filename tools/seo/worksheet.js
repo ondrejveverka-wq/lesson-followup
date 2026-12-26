@@ -36,6 +36,20 @@ const SETS = [
   { slug: 'past-continuous', skip: /Before 1776|August 1945|keys on Monday|the answer, so|living in Texas|see\) a film|first ___|walk\) past|look\) straight|cowboys|show ___|Britain|Before TV|owl was sitting/i, gapHead: 'Write the correct form of the verb in brackets.', title: 'Past continuous', cz: 'Minulý čas průběhový', topic: /past continuous/i, rule: 'was / were + verb-ing: I was cooking when the phone rang. Use it for an action in progress at a moment in the past, often interrupted by a shorter action in past simple.', url: 'practice/topic-past-continuous.html' },
   { slug: 'question-tags', gapHead: 'Write the correct question tag.', title: 'Question tags', cz: 'Dovětkové otázky', topic: /question tags/i, rule: 'Positive sentence + negative tag: You like tea, don’t you? Negative sentence + positive tag: She isn’t here, is she? The tag uses the same auxiliary as the sentence (do / does / did if there is none).', url: 'practice/topic-question-tags.html' },
 ];
+
+// 26 Dec 2026: Ondrej's review of the picked sentences. skip = drop (other tense, off the page's rule, ambiguous), add = hand-written replacements.
+const g = (t, l) => ({ t, l }), q = (t, o, l) => ({ t, o, l, c: o[0] });
+const FIX = {
+  'present-continuous': { skip: /This week I ___/, add: { gaps: [g('Why are you wearing a coat? Because it ___ (rain).', 'A2')], choices: [] } },
+  'present-perfect': { skip: /At the airport you|He has finished, ___|We ___ to Vienna twice|I ___ the book\. You can have it now|How many emails ___ today/, add: { gaps: [g('We ___ (be) to Vienna twice this year.', 'A2'), g('I ___ (never / eat) sushi.', 'A2')], choices: [q('I ___ the book, so I know the end.', ['have read', 'read yesterday', 'am reading'], 'B1')] } },
+  'past-simple': { skip: /through the town|We ___ to the park together|He ___ me a funny story|She ___ born in 1990|I ___ the exam! I got|At noon yesterday it/, add: { gaps: [g('Last summer they ___ (march) through the town in a big parade.', 'A2'), g('On Saturday we ___ to the park together. (go)', 'A2'), g('Last night he ___ me a funny story. (tell)', 'A2')], choices: [q('She ___ born in Brno in 1990.', ['was', 'is', 'has been'], 'A2'), q('I ___ the exam yesterday.', ['passed', 'pass', 'have passed'], 'B1')] } },
+  'past-perfect': { skip: /If only I|If I ___ \(listen\)/, add: { gaps: [g('I was cold because I ___ (leave) my coat at home.', 'B1'), g('She ___ (never / see) snow before, so she was very excited.', 'B1')], choices: [] } },
+  'future-forms': { skip: /By Friday|Don't come at 7|By June he|This time tomorrow|If it rains|Next Sunday she ___ a cake|We ___ \(fly\) to Rome/, add: { gaps: [g('Look at those clouds! It ___ (rain).', 'A2'), g("I'm tired. I ___ (go) to bed early tonight.", 'A2')], choices: [q('Here are our tickets. We ___ to Rome next Saturday.', ['are flying', 'fly', 'flew'], 'A2'), q("Next Sunday she ___ a cake for my birthday. She has already bought the eggs.", ['is going to bake', 'bakes', 'baked'], 'A2'), q('We have no milk. — I ___ and buy some.', ["'ll go", 'am going', 'go'], 'B1')] } },
+  'present-perfect-continuous': { skip: /We ___ \(not \/ sleep\)|I ___ English for two years|I ___ the book/, add: { gaps: [g('They ___ (not / answer) my calls this week.', 'B1')], choices: [q('I ___ English since 2022.', ['have been learning', 'learn', 'am learning'], 'B1')] } },
+  'past-continuous': { skip: /At eight o’clock last night I|The elephant was drinking|At noon yesterday it/, add: { gaps: [g('At eight o’clock last night I ___ (watch) a film.', 'A2')], choices: [q('At noon yesterday it ___.', ['was raining', 'rained', 'is raining'], 'A2')] } },
+};
+for (const S of SETS) { const F = FIX[S.slug]; if (!F) continue; S.skip = new RegExp((S.skip ? S.skip.source + '|' : '') + F.skip.source, 'i'); S.add = F.add; }
+const KEEP = JSON.parse(fs.readFileSync(path.join(__dirname, 'worksheet-keep.json'), 'utf8')); // the sentences Ondrej reviewed on 26 Dec; only these (plus S.add) are used for those sets
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const hash = (str) => [...str].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 function collect(S) {
@@ -58,6 +72,7 @@ function collect(S) {
       }
     }
   }
+  if (S.add) { const K = new Set(KEEP[S.slug] || []); for (const arr of [gaps, choices]) for (let i = arr.length - 1; i >= 0; i--) if (!K.has(arr[i].t)) arr.splice(i, 1); gaps.push(...S.add.gaps); choices.push(...S.add.choices); }
   const byL = (a, b) => LV.indexOf(a.l) - LV.indexOf(b.l);
   const uniq = (arr) => arr.filter((x, i) => arr.findIndex((y) => y.t === x.t) === i);
   return { gaps: uniq(gaps).sort(byL), choices: uniq(choices).sort(byL) };
