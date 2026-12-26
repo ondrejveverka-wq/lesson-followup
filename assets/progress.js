@@ -116,7 +116,7 @@
     } });
     google.accounts.id.renderButton(slot, { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill' });
   }
-  function mount(host) { if (!ACCOUNTS || !host || host.__lf) return; host.__lf = 1; host.classList.add('pg-acct'); boxes.push(host); paint(host); }
+  function mount(host) { if (!ACCOUNTS || !host || host.__lf) return; if (!acct() && window.lfWho && !window.lfWho.suggestAccount()) return; /* a signed-in teacher is not offered a student account */ host.__lf = 1; host.classList.add('pg-acct'); boxes.push(host); paint(host); }
 
   /* ---------- homework from the teacher (no account needed) ----------
      Sources: the student's own page (lf-my token, saved when they open their personal link) and the classes they picked their name in (lf-who-<class>).
