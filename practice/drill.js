@@ -76,17 +76,19 @@
     if (fromEx && !state && !homeShown) { homeShown = true; return exHome(); }
     state = null; root.innerHTML = '';
     var all = pool(), st = setStats(all);
-    root.append(el('p', 'sub', 'Short rounds of 10 words. Every word goes up three steps with different tasks: pick or hear the translation, pick the English or the right spelling, then write it or fill in the missing letters. Words you get right come back later and later, until you know them.'));
+    var hero = el('div', 'dl-hero'), ht = el('div', 'dl-hero-t');
+    ht.append(el('b', '', 'Learn words that stick'), el('p', '', 'Rounds of 10 words. Every word is checked three ways, and comes back until you know it.'));
+    var stp = el('ol', 'dl-steps'); ['Pick or listen', 'Spell it right', 'Write it'].forEach(function (x) { stp.append(el('li', '', x)); }); ht.append(stp);
     var chips = el('div', 'dl-chips'); chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', 'Level');
     [''].concat(LEVELS).forEach(function (l) {
       var b = el('button', 'dl-chip' + (l === level ? ' on' : ''), l || 'All levels'); b.type = 'button'; b.setAttribute('aria-pressed', l === level);
       b.onclick = function () { level = l; put('lf-drill-level', l); home(); }; chips.append(b);
-    }); root.append(chips);
+    });
     var main = el('div', 'dl-main');
-    var t = el('div'); t.append(el('b', '', 'Today\u2019s round'), el('small', '', st.due ? st.due + ' to repeat · ' + (all.length - st.learned) + ' still to learn' : all.length + ' words · ' + st.learned + ' learned'));
+    var t = el('div'); t.append(el('b', '', 'Today\u2019s round'), el('small', '', st.due ? st.due + ' to repeat \u00b7 ' + (all.length - st.learned) + ' still to learn' : all.length + ' words \u00b7 ' + st.learned + ' learned'));
     var go = el('button', 'btn go dl-go', 'Start a round'); go.type = 'button'; go.onclick = function () { start(all); };
     if (all.length < 5) { go.disabled = true; t.append(el('small', '', 'Not enough words at this level yet.')); }
-    main.append(t, go); root.append(main);
+    main.append(t, go); hero.append(ht, chips, main); root.append(hero);
     var my = mine();
     var sets = {}; pool().forEach(function (b) { (sets[b.set] = sets[b.set] || []).push(b); });
     var names = Object.keys(sets).filter(function (n) { return sets[n].length >= 5; }).sort(function (a, b) { return sets[b].length - sets[a].length; });
@@ -106,10 +108,11 @@
         hits = wordHits;
       }
       if (q && hits.length >= 5) { var fb = el('button', 'btn go dl-foundgo', 'Drill the ' + hits.length + ' words matching \u201C' + sin.value.trim() + '\u201D'); fb.type = 'button'; fb.onclick = function () { start(hits); }; found.append(fb); }
-      shown.forEach(function (n) {
+      shown.forEach(function (n, ix) {
         var w = sets[n], s = setStats(w), best = w.length ? Math.round(w.reduce(function (a, x) { return a + Math.min(lvl(x.k), MAXB); }, 0) / w.length) : 0;
         var c = el('button', 'dl-set'); c.type = 'button';
-        c.append(el('b', '', n), el('small', '', w.length + ' words' + (s.learned ? ' \u00b7 ' + s.learned + ' learned' : '')), beans(best));
+        var band = el('span', 'dl-band c' + (n.length + ix) % 5); band.append(el('i', '', 'Aa'), el('em', '', String(w.length))); band.setAttribute('aria-hidden', 'true');
+        var bd = el('span', 'dl-body'); bd.append(el('b', '', n), el('small', '', w.length + ' words' + (s.learned ? ' \u00b7 ' + s.learned + ' learned' : '')), beans(best)); c.append(band, bd);
         c.onclick = function () { start(w); }; grid.append(c);
       });
       if (!shown.length) none.textContent = q ? 'Nothing found. Try another word, in English or Czech.' : 'No sets at this level yet. Try another level.';
