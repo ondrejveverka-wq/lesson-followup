@@ -1,0 +1,197 @@
+plurals-gap|0|Most nouns just add -s: books.|Většina podstatných jmen přidává -s: books.
+plurals-gap|1|Nouns ending in -s add -es: buses.|Podstatná jména na -s berou -es: buses.
+plurals-gap|2|Consonant + y becomes -ies: babies.|Souhláska + y se mění na -ies: babies.
+plurals-gap|3|Vowel + y just adds -s: days.|Samohláska + y jen přidá -s: days.
+plurals-gap|4|Knife becomes knives: f changes to v.|Knife se mění na knives: f na v.
+plurals-gap|5|Child is irregular: children.|Child je nepravidelné: children.
+plurals-gap|6|Person is irregular: people.|Person je nepravidelné: people.
+plurals-gap|7|Man is irregular: men.|Man je nepravidelné: men.
+plurals-gap|8|Tooth is irregular: teeth.|Tooth je nepravidelné: teeth.
+plurals-gap|9|Nouns ending in -ch add -es: watches.|Podstatná jména na -ch berou -es: watches.
+plurals-gap|10|Foot is irregular: feet.|Foot je nepravidelné: feet.
+plurals-gap|11|Tomato adds -es: tomatoes.|Tomato bere -es: tomatoes.
+dep-prep-gap|0|Good is followed by at.|Za good následuje at.
+dep-prep-gap|1|Interested is followed by in.|Za interested následuje in.
+dep-prep-gap|2|Depend always takes on.|Depend vždy bere on.
+dep-prep-gap|3|Afraid is followed by of.|Za afraid následuje of.
+dep-prep-gap|4|Married is followed by to: married to.|Za married následuje to: married to.
+dep-prep-gap|5|Wait is followed by for.|Za wait následuje for.
+dep-prep-gap|6|Listen is always followed by to.|Za listen vždy následuje to.
+dep-prep-gap|7|Agree with a person: agree with.|Souhlasit s osobou: agree with.
+dep-prep-gap|8|Think about: about is the usual preposition here.|Think about: about je tady obvyklá předložka.
+dep-prep-gap|9|Look forward to: to is part of the phrase.|Look forward to: to je součástí spojení.
+dep-prep-gap|10|Thank you for: thank is followed by for.|Thank you for: za thank následuje for.
+dep-prep-gap|11|Different is followed by from.|Za different následuje from.
+dep-prep-gap|12|Tired of means fed up with: tired of waiting.|Tired of znamená mít dost: tired of waiting.
+dep-prep-gap|13|Belong is followed by to.|Za belong následuje to.
+ing-to-b2-quiz|7|Regret + -ing means being sorry about the past: regret spending.|Regret + -ing znamená litovat minulosti: regret spending.
+ing-to-b2-quiz|9|Forget + -ing is about a memory of the past: never forget seeing.|Forget + -ing je o vzpomínce: never forget seeing.
+ing-to-b2-gap|0|After the preposition of use -ing: thinking of looking.|Po předložce of použij -ing: thinking of looking.
+ing-to-b2-gap|1|Refuse is followed by to + verb.|Za refuse následuje to + sloveso.
+ing-to-b2-gap|2|Would you mind is followed by -ing.|Za would you mind následuje -ing.
+ing-to-b2-gap|3|Afford is followed by to + verb.|Za afford následuje to + sloveso.
+ing-to-b2-gap|4|Admit is followed by -ing.|Za admit následuje -ing.
+ing-to-b2-gap|5|Persuade somebody to + verb.|Persuade somebody to + sloveso.
+ing-to-b2-gap|6|Be used to is followed by -ing.|Za be used to následuje -ing.
+ing-to-b2-gap|7|It's no use is followed by -ing.|Za it's no use následuje -ing.
+ing-to-b2-gap|8|Seem is followed by to + verb.|Za seem následuje to + sloveso.
+ing-to-b2-gap|9|Avoid is followed by -ing.|Za avoid následuje -ing.
+future-past-quiz|0|Was going to shows a plan in the past that did not happen.|Was going to ukazuje plán v minulosti, který se nestal.
+future-past-quiz|4|Would describes the future seen from a past moment.|Would popisuje budoucnost z pohledu minulosti.
+future-past-quiz|6|After promised (past) we use would: he promised he would.|Po promised (minulost) použijeme would: he promised he would.
+future-past-quiz|7|Believed is past, so the future becomes would reach.|Believed je minulost, budoucnost se mění na would reach.
+future-past-gap|0|About to + verb means very soon: she was about to get on.|About to + sloveso znamená za chvíli: she was about to get on.
+future-past-gap|1|Due to means scheduled: due to start.|Due to znamená naplánováno: due to start.
+future-past-gap|2|Would shows a prediction in the past: I knew you would like it.|Would ukazuje předpověď v minulosti: I knew you would like it.
+future-past-gap|3|Plural subject in the past: they were going to.|Množné číslo v minulosti: they were going to.
+future-past-gap|4|Future seen from the past: nobody guessed he would become.|Budoucnost z minulosti: nobody guessed he would become.
+future-past-gap|5|I with the past takes was: I was going to.|I v minulosti bere was: I was going to.
+future-past-gap|6|Supposed to means expected: supposed to be.|Supposed to znamená očekávalo se: supposed to be.
+future-past-gap|7|Said is past, so will changes to would.|Said je minulost, will se mění na would.
+future-past-gap|8|On the point of + -ing means about to.|On the point of + -ing znamená těsně před.
+ps-pc-quiz|1|A permanent job or fact: present simple.|Trvalá práce nebo fakt: přítomný prostý.
+ps-pc-quiz|2|A habit (every morning): present simple.|Zvyk (každé ráno): přítomný prostý.
+ps-pc-quiz|3|Happening right now: present continuous.|Děje se právě teď: přítomný průběhový.
+ps-pc-quiz|4|Usually shows a routine: present simple.|Usually ukazuje rutinu: přítomný prostý.
+ps-pc-quiz|7|Now means present continuous: What are you doing?|Now znamená přítomný průběhový: What are you doing?
+ps-pc-quiz|8|A general question about taste: present simple with do.|Obecná otázka na vkus: přítomný prostý s do.
+ps-pc-quiz|9|At the moment means present continuous.|At the moment znamená přítomný průběhový.
+ps-pc-gap|0|A fact about where he lives: present simple, he lives.|Fakt o bydlišti: přítomný prostý, he lives.
+ps-pc-gap|1|Happening now: am talking.|Děje se teď: am talking.
+ps-pc-gap|2|Never shows a habit: present simple, she eats.|Never ukazuje zvyk: přítomný prostý, she eats.
+ps-pc-gap|3|Happening now, so present continuous: are laughing.|Děje se teď, proto průběhový: are laughing.
+ps-pc-gap|4|Now: present continuous negative: isn't raining.|Teď: záporný průběhový: isn't raining.
+ps-pc-gap|5|How often asks about a habit: do you go.|How often se ptá na zvyk: do you go.
+ps-pc-gap|6|A timetable uses present simple: leaves.|Jízdní řád používá přítomný prostý: leaves.
+ps-pc-gap|7|This month shows a temporary activity: am reading.|This month ukazuje dočasnou činnost: am reading.
+relative-quiz|0|Who is for people: the man who fixed.|Who je pro lidi: the man who fixed.
+relative-quiz|1|Where is for places: the hotel where we stayed.|Where je pro místa: the hotel where we stayed.
+relative-quiz|2|Which is for things: the phone which you gave me.|Which je pro věci: the phone which you gave me.
+relative-quiz|3|Whose shows possession: whose car.|Whose ukazuje vlastnictví: whose car.
+relative-quiz|4|That can replace which for things.|That může nahradit which u věcí.
+relative-quiz|5|Where is for places: the city where I was born.|Where je pro místa: the city where I was born.
+relative-quiz|6|Who is for people: a person who looks after.|Who je pro lidi: a person who looks after.
+relative-gap|0|Someone is a person, so who or that.|Someone je osoba, proto who nebo that.
+relative-gap|1|A thing: which or that.|Věc: which nebo that.
+relative-gap|2|A place: where.|Místo: where.
+relative-gap|3|Whose shows that the parents belong to the child.|Whose ukazuje, že rodiče patří dítěti.
+relative-gap|4|A doctor is a person: who or that.|Doctor je osoba: who nebo that.
+relative-gap|5|A place: where.|Místo: where.
+relative-gap|6|Something is a thing: which or that.|Something je věc: which nebo that.
+mixed-cond-quiz|0|Past condition, present result: if + had studied, would be.|Minulá podmínka, přítomný výsledek: if + had studied, would be.
+mixed-cond-quiz|1|Present condition, past result: if + were, would have bought.|Přítomná podmínka, minulý výsledek: if + were, would have bought.
+mixed-cond-quiz|2|Past condition, present result: hadn't missed, would be here.|Minulá podmínka, přítomný výsledek: hadn't missed, would be here.
+mixed-cond-quiz|3|Present condition, past result: weren't, would have come.|Přítomná podmínka, minulý výsledek: weren't, would have come.
+mixed-cond-quiz|4|Past condition, present result: had slept, wouldn't be tired.|Minulá podmínka, přítomný výsledek: had slept, wouldn't be tired.
+mixed-cond-quiz|5|Present condition, past result: spoke, would have got.|Přítomná podmínka, minulý výsledek: spoke, would have got.
+mixed-cond-quiz|6|Past condition, present result: had booked, would have somewhere.|Minulá podmínka, přítomný výsledek: had booked, would have somewhere.
+mixed-cond-quiz|7|Present condition, past result: weren't shy, would have spoken.|Přítomná podmínka, minulý výsledek: weren't shy, would have spoken.
+mixed-cond-gap|0|Past if + present result: would live now.|Minulé if + přítomný výsledek: would live now.
+mixed-cond-gap|1|A general quality now: weren't so lazy.|Obecná vlastnost teď: weren't so lazy.
+mixed-cond-gap|2|Past if + present result: wouldn't be stuck now.|Minulé if + přítomný výsledek: wouldn't be stuck now.
+mixed-cond-gap|3|A present state in the if part: spoke French.|Přítomný stav v části s if: spoke French.
+mixed-cond-gap|4|Past if + present result: would be different today.|Minulé if + přítomný výsledek: would be different today.
+mixed-cond-gap|5|Last year is past, so had won.|Last year je minulost, proto had won.
+mixed-cond-gap|6|Present if + past result: wouldn't have missed.|Přítomné if + minulý výsledek: wouldn't have missed.
+mixed-cond-gap|7|This morning is past, so hadn't rained.|This morning je minulost, proto hadn't rained.
+reported-q-gap|0|In reported questions the tense moves back: lived, and no do.|V nepřímé otázce se čas posune zpět: lived, bez do.
+reported-q-gap|1|A yes/no question becomes if or whether.|Otázka ano/ne se mění na if nebo whether.
+reported-q-gap|2|Word order is like a statement: what time it was.|Slovosled je jako ve větě oznamovací: what time it was.
+reported-q-gap|3|Present perfect moves back to past perfect: had finished.|Předpřítomný čas se posune na předminulý: had finished.
+reported-q-gap|4|Can moves back to could.|Can se posune na could.
+reported-q-gap|5|Past simple moves back to past perfect: had left.|Minulý prostý se posune na předminulý: had left.
+ppc-how-long-gap|0|How long + present perfect continuous: have you been learning.|How long + předpřítomný průběhový: have you been learning.
+ppc-how-long-gap|1|Has been + -ing: has been waiting.|Has been + -ing: has been waiting.
+ppc-how-long-gap|2|A recent activity with a visible result: have been working.|Nedávná činnost s viditelným výsledkem: have been working.
+ppc-how-long-gap|3|Since the morning: has been snowing.|Od rána: has been snowing.
+ppc-how-long-gap|4|Negative: haven't been sleeping.|Záporně: haven't been sleeping.
+ppc-how-long-gap|5|Since + a starting point: has been playing.|Since + počátek: has been playing.
+ppc-or-simple-quiz|0|A question about recent activity: What have you been doing?|Otázka na nedávnou činnost: What have you been doing?
+ppc-or-simple-quiz|1|A number (six) shows a result, so present perfect simple.|Počet (six) ukazuje výsledek, proto předpřítomný prostý.
+ppc-or-simple-quiz|2|For two hours and still working: present perfect continuous.|For two hours a stále pracuje: předpřítomný průběhový.
+ppc-or-simple-quiz|3|The book is finished, so present perfect simple.|Kniha je dočtená, proto předpřítomný prostý.
+ppc-or-simple-quiz|4|Wet ground is the visible result of rain: has been raining.|Mokrá zem je viditelný výsledek deště: has been raining.
+ppc-or-simple-quiz|5|How many asks about the result: have you written.|How many se ptá na výsledek: have you written.
+pp-continuous-quiz|4|Since 3 o'clock: have been playing.|Od tří hodin: have been playing.
+pp-continuous-gap|0|The kitchen smells now because of cooking: has been cooking.|Kuchyň voní teď kvůli vaření: has been cooking.
+pp-continuous-gap|1|For a week: have been working.|Po dobu týdne: have been working.
+pp-continuous-gap|2|All day: has been watching.|Celý den: has been watching.
+pp-continuous-gap|3|Since 9 o'clock: have been waiting.|Od devíti: have been waiting.
+pp-continuous-gap|4|All week: has been raining.|Celý týden: has been raining.
+pp-continuous-gap|5|Since 2019: has been living or has lived.|Od roku 2019: has been living nebo has lived.
+pp-continuous-gap|6|Negative: haven't been feeling.|Záporně: haven't been feeling.
+pp-continuous-gap|7|Red eyes show she was crying recently: have been crying.|Červené oči ukazují nedávný pláč: have been crying.
+reflexive-quiz|0|I did it to myself, so use myself.|Udělal jsem to sobě, proto myself.
+reflexive-quiz|1|Julia is she, so herself.|Julia je she, proto herself.
+reflexive-quiz|2|By ourselves means without help.|By ourselves znamená bez pomoci.
+reflexive-quiz|3|Peter is he, so himself.|Peter je he, proto himself.
+reflexive-quiz|5|I is the subject and the object: myself.|I je podmět i předmět: myself.
+reflexive-quiz|6|By themselves means without help.|By themselves znamená bez pomoci.
+reflexive-gap|0|Subject and object are the same: myself.|Podmět a předmět jsou stejné: myself.
+reflexive-gap|1|Emma did it alone: herself.|Emma to udělala sama: herself.
+reflexive-gap|2|Enjoy yourself: we enjoyed ourselves.|Enjoy yourself: we enjoyed ourselves.
+reflexive-gap|3|You is the person: yourself.|You je ta osoba: yourself.
+reflexive-gap|4|For a thing use itself.|U věci použij itself.
+reflexive-gap|5|By themselves means without help.|By themselves znamená bez pomoci.
+reflexive-gap|6|He did it alone: himself.|Udělal to sám: himself.
+reflexive-gap|7|For many people use yourselves.|Pro více lidí použij yourselves.
+zoo-mistakes-gap|0|A short action that interrupts: past simple, saw.|Krátký děj, který přeruší: minulý prostý, saw.
+zoo-mistakes-gap|1|A longer action in progress: past continuous, were playing.|Delší probíhající děj: minulý průběhový, were playing.
+zoo-mistakes-gap|2|A short interrupting action: shouted.|Krátký přerušující děj: shouted.
+zoo-mistakes-gap|3|The longer action: was running.|Delší děj: was running.
+zoo-mistakes-gap|4|While + a longer action: were walking.|While + delší děj: were walking.
+zoo-mistakes-gap|5|Was the giraffe + -ing: eating.|Was the giraffe + -ing: eating.
+zoo-mistakes-gap|6|The show began: a short event, past simple.|Představení začalo: krátká událost, minulý prostý.
+zoo-mistakes-gap|7|While + a longer action: was sleeping.|While + delší děj: was sleeping.
+zoo-mistakes-gap|8|A short event: jumped.|Krátká událost: jumped.
+zoo-mistakes-gap|9|A short event: looked.|Krátká událost: looked.
+zoo-mistakes-gap|10|A short event: entered.|Krátká událost: entered.
+modals-quiz|4|Might shows a possibility: we might go.|Might ukazuje možnost: we might go.
+modals-quiz|6|If I were you, I would... is the pattern for advice.|If I were you, I would... je vzorec pro radu.
+modals-quiz|7|Should gives advice.|Should dává radu.
+modals-quiz|8|Might not have heard: a possible reason in the past.|Might not have heard: možný důvod v minulosti.
+modals-quiz|9|Might shows a possibility.|Might ukazuje možnost.
+modals-gap|0|Can or could offers help.|Can nebo could nabízí pomoc.
+modals-gap|1|Might shows a possibility: he might be working.|Might ukazuje možnost: he might be working.
+modals-gap|2|Should gives advice.|Should dává radu.
+modals-gap|3|Can shows ability.|Can ukazuje schopnost.
+modals-gap|4|Should gives advice.|Should dává radu.
+modals-gap|5|Would shows an imagined result.|Would ukazuje představovaný výsledek.
+modals-gap|6|Would you like is a polite offer.|Would you like je zdvořilá nabídka.
+modals-gap|7|Must not is a rule or a ban.|Must not je pravidlo nebo zákaz.
+conjunctions-quiz|4|If introduces a condition.|If uvádí podmínku.
+conjunctions-quiz|8|Because gives the reason, before the reason.|Because uvádí důvod a stojí před ním.
+conjunctions-quiz|9|So gives the result, after the reason.|So uvádí výsledek a stojí za důvodem.
+conjunctions-b1-quiz|0|When shows time. After when use the present for the future.|When ukazuje čas. Po when se pro budoucnost používá přítomný čas.
+conjunctions-b1-quiz|1|Until means up to that moment.|Until znamená až do té chvíle.
+conjunctions-b1-quiz|3|If introduces a condition.|If uvádí podmínku.
+conjunctions-b1-quiz|4|But shows contrast.|But ukazuje kontrast.
+conjunctions-b1-quiz|5|So shows the result.|So ukazuje výsledek.
+conjunctions-b1-quiz|6|Before shows what comes first.|Before ukazuje, co je první.
+conjunctions-b2-quiz|1|Although shows a surprising contrast.|Although ukazuje překvapivý kontrast.
+conjunctions-b2-quiz|2|When shows time: when everyone arrives.|When ukazuje čas: when everyone arrives.
+conjunctions-b2-quiz|4|So shows the result.|So ukazuje výsledek.
+conjunctions-b2-quiz|5|Provided that means only if.|Provided that znamená jen když.
+conjunctions-b2-quiz|6|On the other hand introduces the opposite view.|On the other hand uvádí opačný pohled.
+conjunctions-b2-quiz|7|In case means to be safe in case of a problem.|In case znamená pro jistotu.
+conjunctions-b2-quiz|9|Whereas compares two different things.|Whereas porovnává dvě různé věci.
+rs-quiz|0|In reported speech the tense moves back: am becomes was.|V nepřímé řeči se čas posune zpět: am se změní na was.
+rs-quiz|1|Past simple moves to past perfect, and yesterday becomes the day before.|Minulý prostý se posune na předminulý a yesterday se změní na the day before.
+rs-quiz|2|A reported question uses statement order: where I lived.|Nepřímá otázka má slovosled oznamovací věty: where I lived.
+rs-quiz|3|A command becomes told + object + to + verb.|Rozkaz se změní na told + předmět + to + sloveso.
+rs-quiz|4|A negative command becomes told + object + not to + verb.|Záporný rozkaz se změní na told + předmět + not to + sloveso.
+pastcont-quiz|0|Long action in progress: was watching. The short one interrupts it.|Delší probíhající děj: was watching. Krátký ho přeruší.
+pastcont-quiz|1|A short finished action: past simple, opened.|Krátký dokončený děj: minulý prostý, opened.
+pastcont-quiz|2|While goes with the longer action: were walking.|While patří k delšímu ději: were walking.
+pastcont-quiz|3|A question about an action in progress: were you doing.|Otázka na probíhající děj: were you doing.
+pastcont-quiz|4|A finished action at a point in time: lost.|Dokončený děj v čase: lost.
+pastcont-gap|0|The cooking was in progress when she arrived: was cooking.|Vaření probíhalo, když přišla: was cooking.
+pastcont-gap|1|A longer action interrupted by rain: were playing.|Delší děj přerušený deštěm: were playing.
+pastcont-gap|2|Last year is a finished time: broke.|Last year je ukončený čas: broke.
+pastcont-gap|3|While + a longer action: was reading.|While + delší děj: was reading.
+pastcont-gap|4|Last Friday is a finished time: saw.|Last Friday je ukončený čas: saw.
+rs-gap|0|Reported speech moves back: am becomes was.|Nepřímá řeč se posouvá zpět: am se mění na was.
+rs-gap|1|Will changes to would.|Will se mění na would.
+rs-gap|2|Present perfect moves to past perfect: had seen.|Předpřítomný čas se posouvá na předminulý: had seen.
+rs-gap|3|A yes/no question uses if.|Otázka ano/ne používá if.
+rs-gap|4|A negative command: told me not to go.|Záporný rozkaz: told me not to go.

@@ -67,7 +67,7 @@
     try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=9'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
   }
   function stopAll() { clearInterval(poll); clearInterval(timer); st = null; }
-  function run() { st = null; clearInterval(poll); poll = setInterval(tick, 2000); tick(); }
+  function run() { st = null; clearInterval(poll); poll = setInterval(function () { if (!document.hidden) tick(); }, 2500); tick(); }
   function tick() {
     api('/games/' + code + '?pid=' + encodeURIComponent(pid)).then(function (s) {
       var prev = st; st = s; deadline = Date.now() + (s.mode === 'race' && s.me ? s.me.left || 0 : s.left || 0);

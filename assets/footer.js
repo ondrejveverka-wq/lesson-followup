@@ -25,6 +25,8 @@
     ['Contact', [['Contact and English classes', 'practice/about.html'], ['E-mail me', 'mailto:' + MAIL], ['Ask about a lesson pack', 'mailto:' + MAIL + '?subject=Lesson%20pack'], ['Report a mistake in an exercise', 'mailto:' + MAIL + '?subject=Mistake%20in%20an%20exercise']]],
     ['This website', [['Support it (50 CZK)', 'practice/index.html#support'], ['My progress', 'practice/account.html'], ['For teachers', 'practice/teachers.html'], ['Teacher login', 'teacher.html'], ['Privacy policy', 'privacy.html'], ['Terms', 'terms.html']]]
   ];
+  /* a signed-in teacher sees the teacher's links, not the student ones (26 Dec 2026) */
+  try { var tj = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); if (tj && tj.token) cols.forEach(function (c) { c[1].forEach(function (l) { if (l[0] === 'My progress') { l[0] = 'My students'; l[1] = 'teacher.html'; } else if (l[0] === 'Teacher login') { l[0] = 'My teacher account'; } }); }); } catch (e) {}
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var href = function (h) { return /^(https?:|mailto:)/.test(h) ? h : R + h; };
   var html = '<div class="lff-in"><div class="lff-brand"><a class="lff-logo" href="' + R + 'practice/index.html">' +
