@@ -2,7 +2,8 @@
    Keys: arrows, space, F full screen, A auto-play. Visuals copy the real pages (quiz, Quiz Live, student table, level test). */
 (function () {
   var q = new URLSearchParams(location.search);
-  var lang = q.get('lang') === 'cz' ? 'cz' : 'en', L = lang === 'cz' ? 1 : 0;
+  var czHelp = false; try { czHelp = localStorage.getItem('lf-cz') === '1'; } catch (e) {} /* Czech help on: the tour is shown in Czech */
+  var lang = (q.get('lang') === 'cz' || czHelp) ? 'cz' : 'en', L = lang === 'cz' ? 1 : 0;
   var auto = q.get('auto') === '1', sec = 6500, timer = null;
   function t(a, b) { return L ? b : a; }
   function ic(n) { return '<img class="ic" src="../assets/icons/' + n + '.svg" alt="">'; }
