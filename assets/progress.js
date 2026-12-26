@@ -51,13 +51,17 @@
     });
   }
   function whoAll() { var o = {}; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k.indexOf('lf-who-') === 0) { var v = JSON.parse(localStorage.getItem(k) || 'null'); if (v && v.sid) o[k.slice(7)] = { sid: v.sid, name: v.name || '' }; } } } catch (e) {} return o; }
-  function local() { return { days: days(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '', done: jget('lf-done', []), my: get('lf-my') || '' }; }
+  /* Word Drill progress travels compactly: word -> [beans, due day] */
+  function drillOut() { var o = {}, d = jget('lf-drill', {}); Object.keys(d).slice(0, 1200).forEach(function (k) { if (d[k] && d[k].n) o[k] = [d[k].n, Math.floor((d[k].t || 0) / 864e5)]; }); return o; }
+  function drillIn(o) { var d = {}; Object.keys(o || {}).forEach(function (k) { var v = o[k]; if (Array.isArray(v)) d[k] = { n: v[0], t: v[1] * 864e5 }; }); return d; }
+  function local() { return { drill: drillOut(), days: days(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '', done: jget('lf-done', []), my: get('lf-my') || '' }; }
   function merge(a, b) {
     var w = {}, add = function (x) { var k = String(x.w || '').trim().toLowerCase(); if (!k) return; var o = w[k]; if (!o || (x.n || 0) > (o.n || 0) || ((x.n || 0) === (o.n || 0) && (x.t || 0) > (o.t || 0))) w[k] = x; };
     (a.words || []).forEach(add); (b.words || []).forEach(add);
     var ms = []; (a.mistakes || []).concat(b.mistakes || []).forEach(function (x) { if (ms.indexOf(x) < 0) ms.push(x); });
+    var dr = {}, da = a.drill || {}, db = b.drill || {}; Object.keys(da).concat(Object.keys(db)).forEach(function (k) { var x = da[k], y = db[k]; dr[k] = !x ? y : !y ? x : (x[0] > y[0] || (x[0] === y[0] && x[1] >= y[1])) ? x : y; });
     var who = {}; [b.who || {}, a.who || {}].forEach(function (o) { Object.keys(o).forEach(function (k) { who[k] = o[k]; }); }); /* this device wins */
-    return { days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '', done: keep((a.done || []).concat(b.done || [])).slice(-600), my: a.my || b.my || '' };
+    return { drill: dr, days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '', done: keep((a.done || []).concat(b.done || [])).slice(-600), my: a.my || b.my || '' };
   }
   var busy = false, timer = 0;
   function sync() {
@@ -65,11 +69,11 @@
     busy = true;
     return api('/learner/data').then(function (r) {
       var mine = local(), m = merge(mine, r.data || {});
-      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(mine.days)) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length || m.done.length !== (mine.done || []).length;
+      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(mine.days)) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length || m.done.length !== (mine.done || []).length || Object.keys(m.drill).length !== Object.keys(mine.drill).length;
       Object.keys(m.who).forEach(function (g) { if (!get('lf-who-' + g)) set('lf-who-' + g, JSON.stringify(m.who[g])); });
       if (m.name && !get('lf-name')) set('lf-name', m.name);
       if (m.my && !get('lf-my')) set('lf-my', m.my);
-      set('lf-done', JSON.stringify(m.done));
+      set('lf-done', JSON.stringify(m.done)); var di = drillIn(m.drill), dl = jget('lf-drill', {}); Object.keys(di).forEach(function (k) { if (!dl[k] || dl[k].n < di[k].n || (dl[k].n === di[k].n && dl[k].t < di[k].t)) dl[k] = di[k]; }); set('lf-drill', JSON.stringify(dl));
       set('lf-days', JSON.stringify(m.days)); set('lf-words', JSON.stringify(m.words)); set('lf-mistakes', JSON.stringify(m.mistakes));
       var s = jget('lf-streak', { n: 0, last: '' }), n = run(m.days);
       if (n > s.n || !s.last) { s.n = n; s.last = m.days[m.days.length - 1] || ''; set('lf-streak', JSON.stringify(s)); }

@@ -41,7 +41,7 @@
 #sec-ls .dl-card{flex:0 1 220px}
 .ex.t-lessoncard{border-left:6px solid var(--c,#1F5FD6)}
 </style>
-<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=6"><script src="../assets/theme.js?v=17"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=55"><script src="brand.js?v=34"></script><script src="../assets/footer.js?v=52" defer></script><link rel="stylesheet" href="../assets/plain.css?v=51"><link rel="stylesheet" href="story.css?v=1">
+<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=6"><script src="../assets/theme.js?v=17"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=55"><script src="brand.js?v=35"></script><script src="../assets/footer.js?v=52" defer></script><link rel="stylesheet" href="../assets/plain.css?v=51"><link rel="stylesheet" href="story.css?v=1">
 </head>
 <body data-sec="practice">
 <script>window.lfIntro&&lfIntro();</script>
@@ -77,12 +77,16 @@
   <div class="ptabs" id="browse" role="tablist" aria-label="Exercises, whole lessons or Word Drill">
     <button type="button" role="tab" id="tab-ex" aria-selected="true">Exercises</button>
     <button type="button" role="tab" id="tab-ls" aria-selected="false">Whole lessons</button>
-    <button type="button" role="tab" id="tab-dr" aria-selected="false" onclick="location.href='drill.html'">Word Drill</button>
+    <button type="button" role="tab" id="tab-dr" aria-selected="false">Word Drill</button>
   </div>
   <section class="dsec" id="sec-ls" aria-labelledby="dlh" hidden>
     <div class="dsec-h"><h2 id="dlh" class="exh">Whole lessons</h2><a href="../digital/index.html">Open the big list ›</a></div>
     <div class="filters" id="lfilters"></div>
     <div class="drow" id="drow"></div>
+  </section>
+  <section class="dsec" id="sec-dr" aria-label="Word Drill" hidden>
+    <div class="dsec-h"><h2 class="exh">Word Drill</h2></div>
+    <div id="dlhost"></div>
   </section>
   <div id="sec-ex">
   <h2 class="exh">Exercises</h2>
@@ -160,9 +164,16 @@ cnt.textContent=sh.length+(sh.length===1?" lesson":" lessons");
 if(!sh.length){var p=document.createElement("p");p.className="sub";p.textContent="No lesson matches. Try another word or level.";r.append(p)}}
 draw()})();});</script>
 <script>document.addEventListener("DOMContentLoaded",function(){(function(){var te=document.getElementById("tab-ex"),tl=document.getElementById("tab-ls"),ex=document.getElementById("sec-ex"),ls=document.getElementById("sec-ls");
-function show(w){var l=w==="lessons";ex.hidden=l;ls.hidden=!l;te.setAttribute("aria-selected",!l);tl.setAttribute("aria-selected",l);try{history.replaceState(null,"",l?"#lessons":location.pathname+location.search)}catch(e){}}
-te.onclick=function(){show("exercises")};document.querySelectorAll('a[href="#browse"]').forEach(function(b){b.addEventListener("click",function(){show("exercises")})});tl.onclick=function(){show("lessons")};
-if(location.hash==="#lessons")show("lessons");})();});</script>
+var td=document.getElementById("tab-dr"),dr=document.getElementById("sec-dr"),drLoad=null,drMounted=false;
+function loadDrill(){if(drLoad)return drLoad;var f=["cz-tr.js?v=7","cz-tr-new.js?v=1","cz-tr-lifted.js?v=1","cz-tr-upper.js?v=1","cz-tr-grammar.js?v=1","cz-tr-accounting.js?v=2","cz-tr-opts.js?v=1","drill.js?v=8"];
+drLoad=Promise.all(f.map(function(u){return new Promise(function(ok,no){var s=document.createElement("script");s.src=u;s.async=false;s.onload=ok;s.onerror=no;document.head.append(s)})}));drLoad.catch(function(){drLoad=null});return drLoad}
+function show(w){var l=w==="lessons",d=w==="drill";ex.hidden=l||d;ls.hidden=!l;dr.hidden=!d;te.setAttribute("aria-selected",!l&&!d);tl.setAttribute("aria-selected",l);td.setAttribute("aria-selected",d);
+if(d&&!drMounted){var h=document.getElementById("dlhost");h.textContent="Loading the words…";loadDrill().then(function(){if(drMounted)return;drMounted=true;h.textContent="";window.lfDrill.mount(h,{})}).catch(function(){h.textContent="The Word Drill could not load. Reload the page."})}
+try{history.replaceState(null,"",l?"#lessons":d?"#drill":location.pathname+location.search)}catch(e){}}
+["pointerenter","focus","touchstart"].forEach(function(ev){td.addEventListener(ev,function(){loadDrill()},{once:true,passive:true})});
+if("requestIdleCallback"in window)requestIdleCallback(function(){loadDrill()},{timeout:6000});
+td.onclick=function(){show("drill")};te.onclick=function(){show("exercises")};document.querySelectorAll('a[href="#browse"]').forEach(function(b){b.addEventListener("click",function(){show("exercises")})});tl.onclick=function(){show("lessons")};
+if(location.hash==="#lessons")show("lessons");else if(location.hash==="#drill")show("drill");})();});</script>
 <script src="../assets/motion.js?v=4" defer></script>
 </body>
 </html>
