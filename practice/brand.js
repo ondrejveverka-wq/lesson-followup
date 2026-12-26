@@ -245,7 +245,7 @@
     wrap.append(c);
     /* card 2: the exercise I opened and did not finish */
     if (l) {
-      var u = mk('div', 'progcard'); u.append(mk('h3', 'pg-h', 'Not finished'));
+      var u = mk('div', 'progcard pg-nf'); u.append(mk('h3', 'pg-h', 'Not finished'));
       u.append(mk('p', 'pg-sub', 'You started this exercise but did not finish it:'));
       u.append(mk('p', 'pg-big pg-title', ex[l.s].title));
       var a = mk('a', 'pg-go', 'Finish it ›'); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; u.append(a); wrap.append(u);
