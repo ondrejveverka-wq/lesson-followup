@@ -114,6 +114,14 @@ const TYPES = {
 const CARD_ICON = { quiz: 'quiz', gap: 'gap', match: 'match', flip: 'flip', wheel: 'wheel', sort: 'sort', order: 'order', memory: 'memory', speak: 'speak', circle: 'circle', write: 'write', dialogue: 'speak', listen: 'listen', spell: 'abc', drill: 'flip', story: 'book', lessonex: 'doc', lesson: 'tablet' };
 /* Czech help (22 Dec 2026 preview): window.CZ_TR (cz-tr.js) maps an English question/sentence/option to its Czech; shown only when the Czech help switch is on (.czline is hidden otherwise, see brand.css) */
 const czLine = (t) => { const c = window.CZ_TR && window.CZ_TR[t]; return c ? el('p', 'czline', c) : null; };
+/* Why-explanations (26 Dec 2026): an item's `explain` (own, or from window.EXPLAIN via applyWhy) shown with its Czech line */
+const setHint = (p, text, czKey) => { p.textContent = text || ''; const c = czKey && window.CZ_TR && window.CZ_TR[czKey]; if (c) p.append(el('span', 'czline', c)); };
+const whyEl = (txt) => { const p = el('p', 'hint'); setHint(p, txt, txt); return p; };
+function applyWhy(slug, ex) {
+  const W = window.EXPLAIN && window.EXPLAIN[slug]; if (!W || !ex.items) return;
+  window.CZ_TR = window.CZ_TR || {};
+  W.forEach(([i, en, cz]) => { const it = ex.items[i]; if (it && !it.explain) { it.explain = en; if (cz) window.CZ_TR[en] = cz; } });
+}
 const czAdd = (card, t) => { const l = czLine(t); if (l) card.append(l); };
 const czSub = (b, t) => { const c = window.CZ_TR && window.CZ_TR[t]; if (c) b.append(el('span', 'czline czopt', c)); };
 const tx = (t) => (String(t).startsWith('img:') ? '(picture)' : String(t));
@@ -250,7 +258,7 @@ function runQuiz(ex, stage, h) {
         st.record(right, right ? null : `${tx(it.q)} · You: ${tx(o)} · Right: ${tx(it.options[it.answer])}`);
         b.classList.add(right ? 'ok' : 'bad');
         if (!right) opts.children[order.findIndex((x) => x.i === it.answer)].classList.add('ok');
-        if (it.explain) card.insertBefore(el('p', 'hint', it.explain), navr);
+        if (it.explain) card.insertBefore(whyEl(it.explain), navr);
         const next = el('div', 'row');
         const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
         nb.onclick = st.next;
@@ -314,18 +322,19 @@ function runGap(ex, stage, h) {
       if (locked || !inp.value.trim()) return;
       if (answers.some((a) => norm(a) === norm(inp.value))) {
         inp.classList.remove('bad'); inp.classList.add('ok'); inp.disabled = true;
-        hint.textContent = it.explain || '✓';
+        setHint(hint, it.explain || '✓', it.explain);
         done(wrong === 0);
       } else {
         wrong++; tried.push(inp.value.trim());
         inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
         if (wrong >= 2) reveal.style.display = '';
+        if (it.explain) setHint(hint, 'Not quite. ' + it.explain, it.explain);
         inp.select();
       }
     };
     reveal.onclick = () => {
       inp.value = answers[0]; inp.disabled = true; inp.classList.add('ok');
-      hint.textContent = it.explain || '';
+      setHint(hint, it.explain || '', it.explain);
       done(false);
     };
     inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); if (!locked) check.click(); else row.querySelector('.go') && row.querySelector('.go').click(); } });
@@ -357,7 +366,7 @@ function runCircle(ex, stage, h) {
         st.record(ok, ok ? null : `${m[1]}[${o}]${m[3]} · Right: ${right}`.replace(/\s+/g, ' ').trim());
         box.querySelectorAll('button').forEach((x) => { x.disabled = true; if (x.textContent === right) x.classList.add('ok'); });
         if (!ok) b.classList.add('bad');
-        if (it.explain) card.insertBefore(el('p', 'hint', it.explain), navr);
+        if (it.explain) card.insertBefore(whyEl(it.explain), navr);
         if (it.ask) card.insertBefore(el('p', 'askq', '' + it.ask), navr);
         const row = el('div', 'row');
         const nb = el('button', 'btn go', st.last ? 'Finish' : 'Next →');
@@ -433,18 +442,18 @@ function runWrite(ex, stage, h) {
       if (answers.some((a) => sentNorm(a, ex.exact) === v)) {
         inp.classList.remove('bad'); inp.classList.add('ok'); inp.disabled = true;
         const shownOther = sentNorm(answers[0], true) !== sentNorm(inp.value, true);
-        hint.textContent = (it.explain ? it.explain + ' ' : '') + (shownOther ? `✓ Also right: ${answers[0]}` : '✓');
+        setHint(hint, (it.explain ? it.explain + ' ' : '') + (shownOther ? `✓ Also right: ${answers[0]}` : '✓'), it.explain);
         done(wrong === 0);
       } else {
         wrong++; tried.push(inp.value.trim());
         inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
         if (wrong >= 2) reveal.style.display = '';
-        if (wrong === 1 && it.hint == null) hint.textContent = 'Not quite. Check the verb form and the word order.';
+        if (wrong === 1 && it.hint == null) { if (it.explain) setHint(hint, 'Not quite. ' + it.explain, it.explain); else hint.textContent = 'Not quite. Check the verb form and the word order.'; }
       }
     };
     reveal.onclick = () => {
       inp.value = answers[0]; inp.disabled = true; inp.classList.add('ok');
-      hint.textContent = it.explain || '';
+      setHint(hint, it.explain || '', it.explain);
       done(false);
     };
     inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); if (!locked) check.click(); else row.querySelector('.go') && row.querySelector('.go').click(); } });
@@ -1582,6 +1591,7 @@ function startPlayer() {
     try { const d = JSON.parse(localStorage.getItem('lf-' + slug) || 'null'); if (d && RUNNERS[d.type]) window.EXERCISES[slug] = d; } catch (e) {}
   }
   let ex = window.EXERCISES && window.EXERCISES[slug];
+  if (ex) applyWhy(slug, ex);
   const root = $('#app');
   if (!ex) {
     root.append(el('h1', '', 'Exercise not found'));
@@ -1851,7 +1861,7 @@ function startPlayer() {
             try { localStorage.setItem('lf-name', name); } catch (e) {}
             hSent = true; hb.disabled = true; ho.textContent = 'Sending…';
             const txt = [`Name: ${name}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep() + (hm.value.trim() ? '\n\nMessage:\n' + hm.value.trim() : '');
-            TCH.send({ code: hwCode, name, subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs, ex: plq ? slug : undefined, exTitle: plq ? ex.title : undefined, sid: (hwWho && hwWho.sid && hwWho.name === name) ? hwWho.sid : undefined, copyTo: mine || undefined })
+            TCH.send({ code: hwCode, name, title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), note: hm.value.trim(), link: location.href.split('#')[0], subject: `Homework: ${ex.title} ${sc.right}/${sc.total}`, message: txt, score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs, ex: plq ? slug : undefined, exTitle: plq ? ex.title : undefined, sid: (hwWho && hwWho.sid && hwWho.name === name) ? hwWho.sid : undefined, copyTo: mine || undefined })
               .then((j) => { ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + (mine ? (j.copied ? ' and to you' : ' (your copy did not send: ' + (j.copyError || 'try again') + ')') : '') + '. Thank you!'; hb.textContent = '✓ Sent'; })
               .catch((e) => { hSent = false; hb.disabled = false; ho.textContent = e.message || "It didn't send. Check your internet and try again."; });
           };
@@ -1918,7 +1928,7 @@ function startPlayer() {
             const nmv = cn.value.trim();
             const txt = [`Name: ${nmv || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`].join('\n') + mlist() + rep();
             cb.disabled = true; co.textContent = 'Sending…';
-            window.lfTeacher.copy({ email: v, subject: `Your result: ${ex.title} ${sc.right}/${sc.total}`, message: txt })
+            window.lfTeacher.copy({ email: v, name: nmv, title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), score: { right: sc.right, total: sc.total }, mistakes: missed.slice(0, 60), secs, link: location.href.split('#')[0] })
               .then(() => { co.textContent = '✓ Sent to ' + v + '. Check your inbox (and spam).'; cb.textContent = '✓ Sent'; })
               .catch((e) => { cb.disabled = false; co.textContent = e.message || "It didn't send. Try again."; });
           };
