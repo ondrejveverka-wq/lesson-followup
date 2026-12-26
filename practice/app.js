@@ -294,7 +294,7 @@ function runGap(ex, stage, h) {
     inp.spellcheck = false;
     inp.style.width = Math.max(6, Math.max(...answers.map((a) => a.length)) + 2) + 'ch';
     q.append(pre, inp, post);
-    const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : '');
+    const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : ''); if (it.hint && CZ_TR[it.hint]) hint.append(el('span', 'czline', CZ_TR[it.hint]));
     card.append(q);
     czAdd(card, it.text);
     card.append(hint);
@@ -413,7 +413,7 @@ function runWrite(ex, stage, h) {
     const inp = el('input', 'writein');
     Object.assign(inp, { autocomplete: 'off', autocapitalize: 'sentences', spellcheck: false, placeholder: it.start ? it.start + ' …' : 'Write the whole sentence…' });
     if (it.start) inp.value = it.start + ' ';
-    const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : '');
+    const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : ''); if (it.hint && CZ_TR[it.hint]) hint.append(el('span', 'czline', CZ_TR[it.hint]));
     card.append(inp, hint);
     const row = el('div', 'row');
     const check = el('button', 'btn', 'Check');
