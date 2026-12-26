@@ -241,7 +241,7 @@
     }
     c.append(row);
     var tchr = false; try { var tj = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); tchr = !!(tj && tj.token); } catch (e) {}
-    var mp = mk('a', 'pg-go', tchr ? 'My progress \u203A' : 'My progress and homework \u203A'); mp.href = 'account.html'; c.append(mp);
+    var mp = mk('a', 'pg-go', tchr ? 'My students \u203A' : 'My progress and homework \u203A'); mp.href = tchr ? '../teacher.html' : 'account.html'; c.append(mp); /* a signed-in teacher gets the teacher's page, not the student account (26 Dec 2026) */
     wrap.append(c);
     /* card 2: the exercise I opened and did not finish */
     if (l) {
