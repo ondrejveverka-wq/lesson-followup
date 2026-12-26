@@ -92,10 +92,9 @@
       box.append(out, del);
     } else {
       box.append(el('p', 'pg-acct-t', 'Keep your streak, words and mistakes safe on every device. Free, optional.'));
-      var b = el('button', 'pg-acct-b pg-acct-go', 'Log in with Google'); b.type = 'button';
-      var slot = el('div', 'pg-acct-g');
-      b.onclick = function () { b.disabled = true; b.textContent = 'Loading...'; gsi(function (ok) { if (!ok) { b.disabled = false; b.textContent = 'Could not load Google. Try again'; return; } b.remove(); button(slot); }); };
-      box.append(b, slot);
+      var slot = el('div', 'pg-acct-g'); box.append(slot);
+      var load = function () { gsi(function (ok) { if (ok) return button(slot); var r = el('button', 'pg-acct-b', 'Could not load Google. Try again'); r.type = 'button'; r.onclick = function () { r.remove(); load(); }; slot.append(r); }); };
+      load(); /* the standard Google button, same as on the teacher page */
     }
   }
   function paintAll() { boxes.forEach(paint); }
