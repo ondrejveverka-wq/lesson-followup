@@ -16,7 +16,10 @@
     var h = document.getElementById('acch');
     if (l && l.name) { h.textContent = ''; h.append('Hello, ', el('em', '', l.name.split(' ')[0] + '.')); }
   }
+  function teacher() { try { var t = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); return t && t.token ? String((t.teacher && (t.teacher.name || t.teacher.email)) || 'teacher').trim().split(/\s+/)[0] : ''; } catch (e) { return ''; } }
   function signin() {
+    var tn = teacher();
+    if (tn) { var tc = card('acc-signin', 'Signed in as a teacher'); tc.append(el('p', 'pg-sub', 'Hello ' + tn + '. This page shows the progress saved in this browser. Your homework and results are on the teacher page.')); var ta = el('a', 'pg-go', 'Open the teacher page \u203A'); ta.href = '../teacher.html'; tc.append(ta); root.append(tc); return; }
     var c = card('acc-signin', 'Log in');
     c.append(el('p', 'pg-sub', 'Your streak, saved words and mistakes follow you to every device. Free and optional. The site works without it.'), cz('', 'Série, slovíčka a chyby tě budou následovat na každé zařízení. Zdarma a nepovinně.'));
     var box = el('div', 'pg-acct'); c.append(box); var tl = el('a', 'acc-teach', 'Are you a teacher? Teacher login \u203A'); tl.href = '../teacher.html'; c.append(tl); root.append(c);
