@@ -10,7 +10,7 @@
    Only the progress blob is stored (days practised, saved words, mistake slugs). No results, no answers. */
 import { verifyGoogleIdToken } from "./google.js";
 
-const DAY = 86400, SESSION_DAYS = 90, MAX_BYTES = 60000;
+const DAY = 86400, SESSION_DAYS = 90, MAX_BYTES = 120000;
 
 const hex = (b) => [...b].map((x) => x.toString(16).padStart(2, "0")).join("");
 const sha256 = async (s) => hex(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s))));
@@ -26,7 +26,10 @@ export function cleanData(d) {
   const who = {}; const src = d.who && typeof d.who === "object" ? d.who : {};
   for (const k of Object.keys(src).slice(0, 40)) { const v = src[k]; if (/^[a-z0-9]{6,16}$/.test(k) && v && /^[a-z0-9]{6,16}$/.test(String(v.sid || ""))) who[k] = { sid: String(v.sid), name: str(v.name, 60) }; }
   const done = (Array.isArray(d.done) ? d.done : []).filter((x) => /^[a-z0-9-]{1,80}\|\d{4}-\d{2}-\d{2}$/.test(x)).slice(-600);
-  return { days, words, mistakes, who, name: str(d.name, 60), done, my: /^[a-z0-9]{20}$/.test(String(d.my || "")) ? String(d.my) : "" };
+  /* Word Drill progress: word -> [beans 1-4, due day (days since 1970)]; at most 1200 words */
+  const drill = {}; const ds = d.drill && typeof d.drill === "object" && !Array.isArray(d.drill) ? d.drill : {};
+  for (const k of Object.keys(ds).slice(0, 1200)) { const v = ds[k]; if (/^[a-z0-9' -]{1,40}$/.test(k) && Array.isArray(v)) drill[k] = [Math.max(0, Math.min(4, Number(v[0]) | 0)), Math.max(0, Math.min(99999, Number(v[1]) | 0))]; }
+  return { days, words, mistakes, who, drill, name: str(d.name, 60), done, my: /^[a-z0-9]{20}$/.test(String(d.my || "")) ? String(d.my) : "" };
 }
 
 export async function handleLearners(req, env, p, M, h) {

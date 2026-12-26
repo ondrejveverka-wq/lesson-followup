@@ -31,7 +31,7 @@
   var prog = ls('lf-drill', {});
   function lvl(k) { return (prog[k] && prog[k].n) || 0; }
   function due(k) { return !prog[k] || prog[k].t <= Date.now(); }
-  function save() { put('lf-drill', prog); }
+  function save() { put('lf-drill', prog); if (window.lfSync && window.lfSync.changed) window.lfSync.changed(); }
 
   /* ---- start screen ---- */
   var homeShown = false;
