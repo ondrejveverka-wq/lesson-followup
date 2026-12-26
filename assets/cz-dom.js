@@ -16,7 +16,7 @@
     'html.cz-on .lfz.lfc{flex:0 0 100%;width:100%;text-decoration:none;text-align:inherit;text-transform:none}html.cz-on .lfz.lfcol{flex:none;width:auto}' +
     'html.cz-on button>.lfz,html.cz-on a.tbtn>.lfz{opacity:.8;font-size:.72em}html.cz-on .tbtn:has(>.lfz){flex-direction:column;justify-content:center;align-items:center;text-align:center}' +
     'html.cz-on th>.lfz,html.cz-on thead .lfz{color:inherit;opacity:.8}html.cz-on .lfz.lfb{display:block;margin:2px 0 8px}html.cz-on h1>.lfz{font-size:min(.42em,24px);font-weight:500;margin-top:6px}html.cz-on h2>.lfz,html.cz-on h3>.lfz{font-size:.6em;font-weight:500;margin-top:2px}' +
-    'html.ecb-night.cz-on .lfz,html.cz-on.ecb-night .lfz{color:#d9b968}';
+    'html.cz-on body a.np .lfz{color:#fff!important;-webkit-text-fill-color:#fff;opacity:.9;margin:1px 0 0;font-size:12px;font-style:normal;font-weight:500;line-height:1.25}html.ecb-night.cz-on .lfz,html.cz-on.ecb-night .lfz{color:#d9b968}';
   document.head.appendChild(st);
 
   var exact = null, tpls = null, built = 0;
@@ -83,10 +83,15 @@
   }
   function skipped(e) {
     for (var p = e; p && p.nodeType === 1; p = p.parentNode) {
-      if (SKIP.test(p.tagName) || p.classList.contains('cz-skip') || p.classList.contains('lf-menu') || p.classList.contains('lfz') || (p.getAttribute('translate') === 'no' && p !== root)) return true;
-      if (p.classList.contains('czline') || p.classList.contains('cz') || p.classList.contains('lfcz') || p.classList.contains('np')) return true;
+      if (SKIP.test(p.tagName) || p.classList.contains('cz-skip') || p.classList.contains('lf-menu') || p.classList.contains('lfm') || p.classList.contains('lfz') || (p.getAttribute('translate') === 'no' && p !== root)) return true;
+      if (p.classList.contains('czline') || p.classList.contains('cz') || p.classList.contains('lfcz') || p.classList.contains('np-new') || p.classList.contains('np-go')) return true;
     }
     return false;
+  }
+  /* the page already has its own Czech line right after this text (older pages): do not add a second one */
+  function hasCzechNext(e) {
+    var n = e.nextElementSibling; if (!n || n.classList.contains('lfz')) return false;
+    var t = n.textContent || ''; return /[áčďéěíňóřšťúůýž]/i.test(t) && t.length < (e.textContent || '').length * 2 + 80;
   }
   var busy = false;
   function put(e, cz, src) {
@@ -115,7 +120,7 @@
       var t = ownText(e);
       if (t && /[A-Za-z]/.test(t)) {
         var cz = lookup(t);
-        if (cz) { put(e, cz, t); done = !INLINE.test(e.tagName) || true; }
+        if (cz) { if (!hasCzechNext(e)) put(e, cz, t); done = true; }
       }
     }
     for (var c = e.firstElementChild; c; c = c.nextElementSibling) walk(c, isCtrl(c) ? false : done);
