@@ -569,3 +569,5 @@ body[data-sec="practice"] .bhero h1 em{animation:bhfocus .9s ease-out .3s both}
 @media (prefers-reduced-motion:reduce){.bd-out,.bd-in,.bd-in .bd-opt,.bd-opt.ok,.bd-opt.bad,.bd-cur.tap,.bd-cur.tap::after,body[data-sec="practice"] .bhero h1 em{animation:none!important}}
 .acc-teach{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:14px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px}
 .acc-who{grid-template-columns:repeat(2,minmax(0,1fr))}.acc-who .acc-tn{font-size:22px}.acc-who .acc-tile{padding:18px 16px}@media (min-width:821px){.acc-who{max-width:640px}}
+/* coffee card next to the taller streak card: spread title, beans and text over the full height instead of leaving the bottom empty */
+@media (min-width:821px){#stampslot .stampcard{display:flex;flex-direction:column;justify-content:space-between}}
