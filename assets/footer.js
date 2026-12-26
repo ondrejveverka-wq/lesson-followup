@@ -10,6 +10,13 @@
   /* 23 Dec 2026: Czech help switch for the static pages. Same key as the exercises (lf-cz). Text marked .lfcz shows only when it is on. */
   function czOn() { try { return localStorage.getItem('lf-cz') === '1'; } catch (e) { return false; } }
   document.documentElement.classList.toggle('cz-on', czOn());
+  /* 26 Dec 2026: Czech help for every text that is not an exercise sentence (menus, buttons, tables, teacher page...). Loaded only when the switch is on. */
+  function loadCz() {
+    if (window.LF_CZ_LOADING) return; window.LF_CZ_LOADING = 1;
+    ['cz-ui-common.js?v=2', 'cz-ui-teacher.js?v=3', 'cz-ui-catalog.js?v=1', 'cz-dom.js?v=5'].forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
+  }
+  if (czOn()) loadCz();
+  new MutationObserver(function () { if (document.documentElement.classList.contains('cz-on')) loadCz(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   (function () { var c = document.createElement('style'); c.textContent = '.lfcz{display:none}html.cz-on .lfcz{display:block;color:#7a5a2c;font-size:.93em;margin:2px 0 8px}html.cz-on li>.lfcz{margin-top:3px}html.ecb-night.cz-on .lfcz,html.cz-on.ecb-night .lfcz{color:#d9b968}'; document.head.append(c); })();
   var cols = [
     ['Practice', [['All exercises', 'practice/index.html'], ['Whole digital lessons', 'digital/index.html'], ['Playlist for one goal', 'practice/playlist.html'], ['Blog: learn English', 'blog/index.html'], ['Create an activity', 'practice/create.html?kind=activity']]],
