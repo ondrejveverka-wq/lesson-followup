@@ -25,7 +25,8 @@ export function cleanData(d) {
   /* which name on a teacher's class list this student is (per class), so a new device does not ask again; and the typed name */
   const who = {}; const src = d.who && typeof d.who === "object" ? d.who : {};
   for (const k of Object.keys(src).slice(0, 40)) { const v = src[k]; if (/^[a-z0-9]{6,16}$/.test(k) && v && /^[a-z0-9]{6,16}$/.test(String(v.sid || ""))) who[k] = { sid: String(v.sid), name: str(v.name, 60) }; }
-  return { days, words, mistakes, who, name: str(d.name, 60) };
+  const done = (Array.isArray(d.done) ? d.done : []).filter((x) => /^[a-z0-9-]{1,80}\|\d{4}-\d{2}-\d{2}$/.test(x)).slice(-600);
+  return { days, words, mistakes, who, name: str(d.name, 60), done, my: /^[a-z0-9]{20}$/.test(String(d.my || "")) ? String(d.my) : "" };
 }
 
 export async function handleLearners(req, env, p, M, h) {

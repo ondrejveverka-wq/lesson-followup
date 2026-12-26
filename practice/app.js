@@ -1707,6 +1707,7 @@ function startPlayer() {
     finish: (msg, great, sc) => {
       if (great) confetti();
       if (window.lfProgress) window.lfProgress.done(slug, sc);
+      if (hwCode && !new URLSearchParams(location.search).get('pl') && window.lfSync && window.lfSync.hwDone) window.lfSync.hwDone(hwCode, sc ? { right: sc.right, total: sc.total } : null);
       if (window.lfUse) window.lfUse('ex-' + slug, 'done');
       if (window.lfStat) window.lfStat('done/' + slug, 'Finished: ' + ex.title); /* private stats: who finished, not just opened (assets/stats.js) */
       const secs = Math.round((Date.now() - started) / 1000);
