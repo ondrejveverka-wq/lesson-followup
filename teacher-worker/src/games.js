@@ -22,6 +22,13 @@ const total = (p) => Math.max(0, p.score - p.penalty);
 const rankOf = (a, b) => total(b) - total(a) || b.correct - a.correct || a.ms - b.ms || a.joined_at - b.joined_at;
 const rid = (n) => [...crypto.getRandomValues(new Uint8Array(n))].map((x) => "abcdefghjkmnpqrstuvwxyz23456789"[x % 31]).join("");
 
+/* Phones and the board poll the state every 2 to 3 seconds. To keep the database quiet, the room row, the player list and the answer count
+   are remembered for a moment in this worker's memory (a student's OWN row and answer are always read fresh, so nobody sees a stale "not answered").
+   Any change made through this worker forgets the copy at once; another copy of the worker can be at most SNAP_MS behind. */
+const SNAP = new Map();
+const SNAP_MS = 800;
+const forgetSnap = (code) => SNAP.delete(code);
+
 export async function handleGames(req, env, p, M, h) {
   if (p !== "/games" && !p.startsWith("/games/")) return null;
   const { json, fail, body, bump, signedIn, now, cap } = h;
@@ -51,7 +58,11 @@ export async function handleGames(req, env, p, M, h) {
     return json(req, env, { code: c });
   }
   if (!/^\d{5}$/.test(code || "")) return fail(req, env, 404, "No game with that code.");
-  const g = await env.DB.prepare("SELECT * FROM games WHERE code = ?1").bind(code).first();
+  const isState = !act && M === "GET";
+  let snap = isState ? SNAP.get(code) : null;
+  if (snap && Date.now() - snap.at > SNAP_MS) snap = null;
+  if (!isState) forgetSnap(code); /* every write below changes the room */
+  const g = snap ? snap.g : await env.DB.prepare("SELECT * FROM games WHERE code = ?1").bind(code).first();
   if (!g || g.created_at < now() - 86400) return fail(req, env, 404, "No game with that code. Check the number on the board.");
   const qs = JSON.parse(g.qs), key = JSON.parse(g.key);
   const race = g.mode === "race";
@@ -61,11 +72,23 @@ export async function handleGames(req, env, p, M, h) {
     const pid = clean(new URL(req.url).searchParams.get("pid"), 20);
     let host = false;
     if ((req.headers.get("Authorization") || "").startsWith("Bearer ")) { const me = await signedIn(req, env); host = !!me && me.id === g.teacher_id; }
-    const players = (await env.DB.prepare("SELECT pid, name, score, correct, ms, leaves, penalty, lq, joined_at, pq, pstart FROM gplayers WHERE code = ?1").bind(code).all()).results || [];
-    players.sort(rankOf);
     const cur = !race && g.qi >= 0 && g.qi < g.n ? g.qi : -1;
-    let answers = [];
-    if (cur >= 0) answers = (await env.DB.prepare("SELECT pid, choice, ok, pts FROM ganswers WHERE code = ?1 AND q = ?2").bind(code, cur).all()).results || [];
+    let players, answers;
+    if (snap) { players = snap.players; answers = snap.answers; }
+    else {
+      players = (await env.DB.prepare("SELECT pid, name, score, correct, ms, leaves, penalty, lq, joined_at, pq, pstart FROM gplayers WHERE code = ?1").bind(code).all()).results || [];
+      players.sort(rankOf);
+      answers = cur >= 0 ? (await env.DB.prepare("SELECT pid, choice, ok, pts FROM ganswers WHERE code = ?1 AND q = ?2").bind(code, cur).all()).results || [] : [];
+      if (SNAP.size > 300) SNAP.clear();
+      SNAP.set(code, { at: Date.now(), g, players, answers });
+    }
+    /* a student's own answer is always read fresh; the teacher's board reads all answers fresh too (one board, so it costs little) */
+    if (host && cur >= 0 && snap) answers = (await env.DB.prepare("SELECT pid, choice, ok, pts FROM ganswers WHERE code = ?1 AND q = ?2").bind(code, cur).all()).results || [];
+    let mine = null;
+    if (pid && !host && snap) {
+      mine = await env.DB.prepare("SELECT pid, name, score, correct, ms, leaves, penalty, lq, joined_at, pq, pstart FROM gplayers WHERE code = ?1 AND pid = ?2").bind(code, pid).first();
+      if (cur >= 0 && mine) { const a = await env.DB.prepare("SELECT pid, choice, ok, pts FROM ganswers WHERE code = ?1 AND q = ?2 AND pid = ?3").bind(code, cur, pid).first(); answers = answers.filter((x) => x.pid !== pid); if (a) answers = answers.concat([a]); }
+    }
     const answered = new Set(answers.map((a) => a.pid));
     const reveal = g.state === "reveal" || g.state === "end";
     const row = (x, i) => ({ rank: i + 1, name: x.name, total: total(x), correct: x.correct, leaves: x.leaves, penalty: x.penalty, ...(race ? { at: Math.min(x.pq, g.n) } : {}), ...(host ? { pid: x.pid, answered: answered.has(x.pid), left: race ? x.lq === x.pq && x.pq < g.n : x.lq === cur && cur >= 0 } : {}) });
@@ -87,7 +110,7 @@ export async function handleGames(req, env, p, M, h) {
     if (pid) {
       const i = players.findIndex((x) => x.pid === pid);
       if (i >= 0) {
-        const m = players[i], a = answers.find((x) => x.pid === pid);
+        const m = mine || players[i], a = answers.find((x) => x.pid === pid);
         out.me = { name: m.name, rank: i + 1, total: total(m), leaves: m.leaves, penalty: m.penalty, leftNow: cur >= 0 && m.lq === cur, answered: !!a, choice: a ? a.choice : null, ok: a ? !!a.ok : null, pts: a ? a.pts : 0 };
         if (race) {
           /* own pace: this student's own question, own clock */

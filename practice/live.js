@@ -84,7 +84,7 @@
   }
 
   /* ---------- polling ---------- */
-  function begin() { clearInterval(poll); poll = setInterval(tick, 1500); tick(); }
+  function begin() { clearInterval(poll); poll = setInterval(tick, 2000); tick(); }
   function tick() {
     if (!game || busy) return;
     call('/games/' + game.code).then(function (s) {
