@@ -1,0 +1,187 @@
+collocations-c1-quiz|0|Heavy rain is a fixed pair. Strong rain sounds wrong.|Heavy rain je ustálená dvojice. Strong rain zní špatně.
+collocations-c1-quiz|1|Highly unlikely is a fixed pair.|Highly unlikely je ustálená dvojice.
+collocations-c1-quiz|2|A fierce debate is a fixed pair.|Fierce debate je ustálená dvojice.
+collocations-c1-quiz|3|We attract attention, we do not take it.|Přitahujeme pozornost: attract attention.
+collocations-c1-quiz|4|Fully aware is a fixed pair.|Fully aware je ustálená dvojice.
+collocations-c1-quiz|5|We make a profit.|Říkáme make a profit.
+collocations-c1-quiz|6|We make a mistake, not do a mistake.|Říkáme make a mistake, ne do a mistake.
+collocations-c1-quiz|7|We strike a balance.|Říkáme strike a balance.
+collocations-c1-quiz|8|A pure coincidence is a fixed pair.|Pure coincidence je ustálená dvojice.
+collocations-c1-quiz|9|A complete failure is a fixed pair.|Complete failure je ustálená dvojice.
+word-formation-b2-gap|0|Decide becomes the noun decision.|Decide se mění na podstatné jméno decision.
+word-formation-b2-gap|1|Help + -ful makes the adjective helpful.|Help + -ful dává přídavné jméno helpful.
+word-formation-b2-gap|2|After more we need a noun: information.|Po more potřebujeme podstatné jméno: information.
+word-formation-b2-gap|3|Danger + -ous makes the adjective dangerous.|Danger + -ous dává přídavné jméno dangerous.
+word-formation-b2-gap|4|Construct + -ion makes the noun construction.|Construct + -ion dává podstatné jméno construction.
+word-formation-b2-gap|5|Un- gives the opposite: unsuitable.|Předpona un- dává opak: unsuitable.
+word-formation-b2-gap|6|Patient becomes the noun patience.|Patient se mění na podstatné jméno patience.
+word-formation-b2-gap|7|An adverb ends in -ly: emotionally.|Příslovce končí na -ly: emotionally.
+word-formation-b2-gap|8|Distant becomes the noun distance.|Distant se mění na podstatné jméno distance.
+word-formation-b2-gap|9|Short becomes the noun shortage.|Short se mění na podstatné jméno shortage.
+intensifiers-c1-quiz|0|Bitterly disappointed is a fixed pair.|Bitterly disappointed je ustálená dvojice.
+intensifiers-c1-quiz|1|Utterly goes with strong words like ridiculous.|Utterly se pojí se silnými slovy jako ridiculous.
+intensifiers-c1-quiz|2|Deeply moved is a fixed pair.|Deeply moved je ustálená dvojice.
+intensifiers-c1-quiz|3|Highly recommended is a fixed pair.|Highly recommended je ustálená dvojice.
+intensifiers-c1-quiz|4|Fully aware is a fixed pair.|Fully aware je ustálená dvojice.
+intensifiers-c1-quiz|5|Painfully slow is a fixed pair.|Painfully slow je ustálená dvojice.
+intensifiers-c1-quiz|6|Strongly advise is a fixed pair.|Strongly advise je ustálená dvojice.
+intensifiers-c1-quiz|7|Sorely missed is a fixed pair.|Sorely missed je ustálená dvojice.
+intensifiers-c1-quiz|8|Highly unlikely is a fixed pair.|Highly unlikely je ustálená dvojice.
+intensifiers-c1-quiz|9|Deeply divided is a fixed pair.|Deeply divided je ustálená dvojice.
+word-formation-c1-gap|0|Fail becomes the noun failure.|Fail se mění na podstatné jméno failure.
+word-formation-c1-gap|1|Refuse becomes the noun refusal.|Refuse se mění na podstatné jméno refusal.
+word-formation-c1-gap|2|Aware becomes the noun awareness.|Aware se mění na podstatné jméno awareness.
+word-formation-c1-gap|3|Practical + im- makes impractical. Before p we use im-.|Practical + im- dává impractical. Před p se používá im-.
+word-formation-c1-gap|4|Generous becomes the noun generosity.|Generous se mění na podstatné jméno generosity.
+word-formation-c1-gap|5|Close becomes the noun closure.|Close se mění na podstatné jméno closure.
+word-formation-c1-gap|6|Signify becomes the adjective significant.|Signify se mění na přídavné jméno significant.
+word-formation-c1-gap|7|Simple + -ify makes the verb simplify.|Simple + -ify dává sloveso simplify.
+word-formation-c1-gap|8|Bear + -able, then un-, then -ly: unbearably.|Bear + -able, un- a -ly: unbearably.
+word-formation-c1-gap|9|Diverge becomes the noun divergence.|Diverge se mění na podstatné jméno divergence.
+lwai-b1-punct|0|However starts a new sentence, so use a full stop before it and a comma after.|However začíná novou větu: před ním tečka a za ním čárka.
+lwai-b1-punct|5|However starts a new sentence, so use a full stop before it and a comma after.|However začíná novou větu: před ním tečka a za ním čárka.
+lwai-b1-punct|6|However starts a new sentence, so use a full stop before it and a comma after.|However začíná novou větu: před ním tečka a za ním čárka.
+lwai-b2-which|2|Even though is followed by a full clause: I gave it all the details.|Even though je následováno celou větou: I gave it all the details.
+lwai-b2-which|3|Even though + a full clause.|Even though + celá věta.
+lwai-b2-which|7|Despite + -ing, without of.|Despite + -ing, bez of.
+lwai-b2-which|8|In spite of the fact that + a full clause.|In spite of the fact that + celá věta.
+lwai-b2-gap|0|Despite or in spite of is followed by a noun: the delay.|Despite nebo in spite of se pojí s podstatným jménem: the delay.
+lwai-b2-gap|1|A full clause follows, so use although or even though.|Následuje celá věta, proto although nebo even though.
+lwai-b2-gap|5|A full clause follows, so use although.|Následuje celá věta, proto although.
+lwai-b2-gap|6|Despite is followed by a noun: the high price.|Despite se pojí s podstatným jménem: the high price.
+lwai-b2-gap|7|Despite is followed by a noun: the rain.|Despite se pojí s podstatným jménem: the rain.
+lwai-b2-gap|8|A full clause follows, so use although.|Následuje celá věta, proto although.
+lwai-b2-gap|9|Despite + -ing: despite being tired.|Despite + -ing: despite being tired.
+lwai-b2-gap|10|A full clause follows, so use although.|Následuje celá věta, proto although.
+lwai-b2-whereas|2|Whereas compares two different things in one sentence.|Whereas porovnává dvě různé věci v jedné větě.
+lwai-b2-whereas|3|On the other hand starts a new sentence with the opposite view.|On the other hand začíná novou větu s opačným názorem.
+lwai-b2-whereas|5|On the other hand starts a new sentence with the opposite view.|On the other hand začíná novou větu s opačným názorem.
+lwai-b2-whereas|6|Whereas compares two different things in one sentence.|Whereas porovnává dvě různé věci v jedné větě.
+lwai-b2-whereas|9|On the other hand starts a new sentence with the opposite view.|On the other hand začíná novou větu s opačným názorem.
+word-formation-gap|0|Danger + -ous makes the adjective dangerous.|Danger + -ous dává přídavné jméno dangerous.
+word-formation-gap|1|Speak needs an adverb: politely.|Ke speak patří příslovce: politely.
+word-formation-gap|2|Help + -ful makes the adjective helpful.|Help + -ful dává přídavné jméno helpful.
+word-formation-gap|3|Runs needs an adverb: quickly.|Ke runs patří příslovce: quickly.
+word-formation-gap|4|After a big we need a noun: decision.|Po a big je potřeba podstatné jméno: decision.
+word-formation-gap|5|Smiled needs an adverb: happily. Y becomes i before -ly.|Ke smiled patří příslovce: happily. Y se před -ly mění na i.
+word-formation-gap|6|Bore + -ing describes the thing: boring.|Bore + -ing popisuje věc: boring.
+word-formation-gap|7|Strength + -en makes the verb strengthen.|Strength + -en dává sloveso strengthen.
+word-formation-gap|8|Care + -less means without care: careless.|Care + -less znamená bez péče: careless.
+word-formation-gap|9|Poison + -ous makes the adjective poisonous.|Poison + -ous dává přídavné jméno poisonous.
+negative-prefix-quiz|3|Honest takes dis-: dishonest.|Honest bere dis-: dishonest.
+negative-prefix-quiz|4|Happy takes un-: unhappy.|Happy bere un-: unhappy.
+negative-prefix-quiz|5|Responsible takes ir-: irresponsible.|Responsible bere ir-: irresponsible.
+negative-prefix-quiz|6|Accurate takes in-: inaccurate.|Accurate bere in-: inaccurate.
+negative-prefix-quiz|7|Patient takes im-: impatient (before p).|Patient bere im-: impatient (před p).
+adverb-twins-quiz|3|Closely means carefully. Close means near.|Closely znamená pozorně. Close znamená blízko.
+adverb-twins-quiz|4|Deeply means very much. Deep means far down.|Deeply znamená hluboce. Deep znamená hluboký.
+adverb-twins-quiz|5|Hardly means almost not. Hard means with effort.|Hardly znamená skoro ne. Hard znamená usilovně.
+make-verbs-gap|0|Simple + -ify makes the verb simplify.|Simple + -ify dává sloveso simplify.
+make-verbs-gap|1|Un- + pack reverses it: unpack.|Un- + pack to vrací zpět: unpack.
+make-verbs-gap|2|En- + large makes enlarge.|En- + large dává enlarge.
+make-verbs-gap|3|Priority + -ise makes prioritise.|Priority + -ise dává prioritise.
+make-verbs-gap|4|En- + sure makes ensure.|En- + sure dává ensure.
+make-verbs-gap|5|Note + -ify makes notify.|Note + -ify dává notify.
+make-verbs-gap|6|Re- means again: rewrite.|Re- znamená znovu: rewrite.
+make-verbs-gap|7|Wide + -en makes the verb widen.|Wide + -en dává sloveso widen.
+linking-quiz|3|However shows contrast after a full stop.|However ukazuje kontrast po tečce.
+linking-quiz|5|As soon as means at the moment when.|As soon as znamená ve chvíli, kdy.
+linking-quiz|7|While compares two things.|While porovnává dvě věci.
+linking-gap|0|So gives the result.|So uvádí výsledek.
+linking-gap|1|Because gives the reason.|Because uvádí důvod.
+linking-gap|2|Although shows an unexpected contrast.|Although ukazuje nečekaný kontrast.
+linking-gap|3|Unless means if not.|Unless znamená pokud ne.
+linking-gap|4|However starts a new sentence with a contrast.|However začíná novou větu s kontrastem.
+linking-gap|5|Despite is followed by a noun: the rain.|Despite se pojí s podstatným jménem: the rain.
+linking-gap|6|While means at the same time.|While znamená ve stejnou dobu.
+linking-contrast-quiz|0|However starts a new sentence with a contrast.|However začíná novou větu s kontrastem.
+linking-contrast-quiz|1|Although is followed by a full clause.|Although se pojí s celou větou.
+linking-contrast-quiz|3|Whereas compares two different people.|Whereas porovnává dvě různé osoby.
+linking-contrast-quiz|4|However needs a full stop before it and a comma after.|However potřebuje před sebou tečku a za sebou čárku.
+linking-contrast-quiz|5|Although + a full clause, then a comma.|Although + celá věta, potom čárka.
+linking-contrast-gap|0|Although is followed by a full clause.|Although se pojí s celou větou.
+linking-contrast-gap|1|However or but shows contrast.|However nebo but ukazuje kontrast.
+linking-contrast-gap|2|Despite is followed by a noun: the bad reviews.|Despite se pojí s podstatným jménem: the bad reviews.
+linking-contrast-gap|3|Whereas or while compares two people.|Whereas nebo while porovnává dvě osoby.
+linking-contrast-gap|4|Though at the end of a sentence means however.|Though na konci věty znamená však.
+linking-reason-quiz|2|Therefore shows the result of the reason.|Therefore ukazuje výsledek důvodu.
+linking-reason-quiz|3|Owing to is followed by a noun: the delay.|Owing to se pojí s podstatným jménem: the delay.
+linking-reason-quiz|4|So gives the result, in the middle of a sentence.|So uvádí výsledek uprostřed věty.
+linking-reason-quiz|5|Due to is followed by a noun: heavy traffic.|Due to se pojí s podstatným jménem: heavy traffic.
+linking-reason-gap|0|Because of, due to or owing to is followed by a noun.|Because of, due to nebo owing to se pojí s podstatným jménem.
+linking-reason-gap|1|So gives the result.|So uvádí výsledek.
+linking-reason-gap|2|As a result starts a new sentence with the result.|As a result začíná novou větu s výsledkem.
+linking-reason-gap|3|Because, since or as is followed by a full clause.|Because, since nebo as se pojí s celou větou.
+linking-reason-gap|4|Thanks to means because of something good.|Thanks to znamená kvůli něčemu dobrému.
+linking-addition-quiz|0|Moreover adds a point in formal writing.|Moreover přidává bod ve formálním textu.
+linking-addition-quiz|1|Besides adds a point in informal speech.|Besides přidává bod v neformální řeči.
+linking-addition-quiz|2|Also goes before the main verb.|Also stojí před hlavním slovesem.
+linking-addition-quiz|3|Also goes before the adjective here.|Also stojí tady před přídavným jménem.
+linking-addition-quiz|4|Furthermore is formal.|Furthermore je formální.
+linking-addition-gap|0|Moreover, furthermore, also and besides add a point.|Moreover, furthermore, also a besides přidávají bod.
+linking-addition-gap|1|Too or as well goes at the end.|Too nebo as well stojí na konci.
+linking-addition-gap|2|Not only ... but also is a pair.|Not only ... but also je dvojice.
+linking-addition-gap|3|In addition to is followed by a noun.|In addition to se pojí s podstatným jménem.
+linking-addition-gap|4|Besides adds another reason.|Besides přidává další důvod.
+c1-link-quiz|0|To some extent means partly.|To some extent znamená částečně.
+c1-link-quiz|1|That said introduces a contrast.|That said uvádí kontrast.
+c1-link-quiz|2|I see your point, but... is a polite way to disagree.|I see your point, but... je zdvořilý nesouhlas.
+c1-link-quiz|3|Building on that develops your partner's idea.|Building on that rozvíjí myšlenku partnera.
+c1-link-quiz|4|So are we agreed on...? closes a discussion.|So are we agreed on...? uzavírá diskusi.
+c1-link-quiz|5|Even so shows a surprising contrast.|Even so ukazuje překvapivý kontrast.
+c1-link-quiz|6|Provided that means only if.|Provided that znamená jen když.
+c1-link-quiz|7|In spite of is followed by a noun.|In spite of se pojí s podstatným jménem.
+c1-link-gap|0|Whereas or while compares two things.|Whereas nebo while porovnává dvě věci.
+c1-link-gap|1|I see your point is a fixed phrase.|I see your point je ustálená fráze.
+c1-link-gap|2|To some extent is a fixed phrase.|To some extent je ustálená fráze.
+c1-link-gap|3|Hand in hand is a fixed phrase.|Hand in hand je ustálená fráze.
+c1-link-gap|4|Only an advantage if: a condition.|Only an advantage if: podmínka.
+c1-link-gap|5|All things considered is a fixed phrase.|All things considered je ustálená fráze.
+c1-link-gap|6|At the end of the day is a fixed phrase.|At the end of the day je ustálená fráze.
+b2-collocations-strong-heavy|3|Heavy traffic is a fixed pair.|Heavy traffic je ustálená dvojice.
+b2-collocations-strong-heavy|4|Strong coffee is a fixed pair.|Strong coffee je ustálená dvojice.
+b2-collocations-strong-heavy|5|A heavy smoker is a fixed pair.|Heavy smoker je ustálená dvojice.
+b2-collocations-strong-heavy|6|Strong opinions is a fixed pair.|Strong opinions je ustálená dvojice.
+b2-collocations-strong-heavy|7|Strong competition is a fixed pair.|Strong competition je ustálená dvojice.
+b2-collocations-make-take|0|Give or lend a hand means to help.|Give nebo lend a hand znamená pomoci.
+b2-collocations-make-take|1|We make a decision.|Říkáme make a decision.
+b2-collocations-make-take|2|We take a break.|Říkáme take a break.
+b2-collocations-make-take|3|We make an impression.|Říkáme make an impression.
+b2-collocations-make-take|4|We have or take a look.|Říkáme have nebo take a look.
+b2-collocations-make-take|5|We take advantage of something.|Říkáme take advantage of.
+b2-collocations-make-take|6|We give or make a speech.|Říkáme give nebo make a speech.
+b2-collocations-make-take|7|We take care of someone.|Říkáme take care of.
+b2-word-formation|0|Solve becomes the noun solution.|Solve se mění na podstatné jméno solution.
+b2-word-formation|1|An adverb ends in -ally here: enthusiastically.|Příslovce končí tady na -ally: enthusiastically.
+b2-word-formation|2|Before decision we need an adjective: wise.|Před decision je potřeba přídavné jméno: wise.
+b2-word-formation|3|Create becomes the noun creativity.|Create se mění na podstatné jméno creativity.
+b2-word-formation|4|Succeed becomes the noun success.|Succeed se mění na podstatné jméno success.
+b2-word-formation|5|Before clean we need an adverb: absolutely.|Před clean je potřeba příslovce: absolutely.
+b2-word-formation|6|Pollute becomes the noun pollution.|Pollute se mění na podstatné jméno pollution.
+b2-word-formation|7|Stress + -ful makes the adjective stressful.|Stress + -ful dává přídavné jméno stressful.
+b2-linking-quiz|0|Although is followed by a full clause.|Although se pojí s celou větou.
+b2-linking-quiz|1|Despite is followed by a noun.|Despite se pojí s podstatným jménem.
+b2-linking-quiz|2|However starts a new sentence with a contrast.|However začíná novou větu s kontrastem.
+b2-linking-quiz|3|Despite + -ing.|Despite + -ing.
+b2-linking-quiz|4|In spite of + -ing.|In spite of + -ing.
+b2-linking-quiz|5|Whereas compares two different people.|Whereas porovnává dvě různé osoby.
+b2-linking-quiz|6|Despite the fact that + a full clause.|Despite the fact that + celá věta.
+b2-linking-quiz|7|However starts a new sentence with a contrast.|However začíná novou větu s kontrastem.
+c1-verb-noun-gap|0|Come into effect means start to apply.|Come into effect znamená začít platit.
+c1-verb-noun-gap|1|We take action.|Říkáme take action.
+c1-verb-noun-gap|2|Shed light on is a fixed phrase.|Shed light on je ustálená fráze.
+c1-verb-noun-gap|3|Play a role is a fixed phrase.|Play a role je ustálená fráze.
+c1-verb-noun-gap|4|We make or take a decision.|Říkáme make nebo take a decision.
+c1-verb-noun-gap|5|A firm makes or suffers a loss.|Firma make nebo suffer a loss.
+c1-verb-noun-gap|6|Under consideration is a fixed phrase.|Under consideration je ustálená fráze.
+c1-verb-noun-gap|7|Come to a halt is a fixed phrase.|Come to a halt je ustálená fráze.
+collocations-quiz|0|We make a decision.|Říkáme make a decision.
+collocations-quiz|1|We make a mistake.|Říkáme make a mistake.
+collocations-quiz|2|We pay attention.|Říkáme pay attention.
+collocations-quiz|3|We take a risk.|Říkáme take a risk.
+collocations-quiz|4|Heavy rain is a fixed pair.|Heavy rain je ustálená dvojice.
+collocations-quiz|5|Strong coffee is a fixed pair.|Strong coffee je ustálená dvojice.
+collocations-quiz|6|We keep a promise.|Říkáme keep a promise.
+collocations-quiz|7|We spend time.|Říkáme spend time.
+collocations-quiz|8|Highly recommended is a fixed pair.|Highly recommended je ustálená dvojice.
+collocations-quiz|9|We make an effort.|Říkáme make an effort.
