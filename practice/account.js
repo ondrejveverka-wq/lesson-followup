@@ -17,9 +17,9 @@
     if (l && l.name) { h.textContent = ''; h.append('Hello, ', el('em', '', l.name.split(' ')[0] + '.')); }
   }
   function signin() {
-    var c = card('acc-signin', 'Keep your progress safe');
+    var c = card('acc-signin', 'Log in');
     c.append(el('p', 'pg-sub', 'Your streak, saved words and mistakes follow you to every device. Free and optional. The site works without it.'), cz('', 'Série, slovíčka a chyby tě budou následovat na každé zařízení. Zdarma a nepovinně.'));
-    var box = el('div', 'pg-acct'); c.append(box); root.append(c);
+    var box = el('div', 'pg-acct'); c.append(box); var tl = el('a', 'acc-teach', 'Are you a teacher? Teacher login \u203A'); tl.href = '../teacher.html'; c.append(tl); root.append(c);
     var go = function () { window.lfSync && window.lfSync.mount(box); };
     if (window.lfSync) go(); else document.addEventListener('lfsync-ready', go, { once: true });
   }

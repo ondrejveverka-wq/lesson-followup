@@ -6,7 +6,7 @@
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
   /* progress.js: asks the browser to keep the data, counts days, optional account sync (26 Dec 2026) */
-  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=7', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
+  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=8', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
   var mk = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
   /* Practice is already dark: the site-wide dark-mode filter would invert it to a pale, unreadable page (9 Dec fix). */
@@ -240,7 +240,6 @@
       row.append(cup);
     }
     c.append(row);
-    var acc = mk('div', 'pg-acct'); c.append(acc); if (window.lfSync) window.lfSync.mount(acc);
     var mp = mk('a', 'pg-go', 'My progress and homework \u203A'); mp.href = 'account.html'; c.append(mp);
     wrap.append(c);
     /* card 2: the exercise I opened and did not finish */
