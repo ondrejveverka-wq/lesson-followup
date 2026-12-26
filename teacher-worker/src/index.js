@@ -160,16 +160,37 @@ async function sendMail(env, to, subject, text) {
   if (!r.ok) throw new Error("E-mail service said " + r.status + ": " + (await r.text()).slice(0, 200));
 }
 
-/* optional copy of a result for the student: fixed wrapper, hard limits per address, device and day */
+/* Result e-mails are built HERE from a fixed template (names, numbers, mistakes), never from text the browser wrote, and links are removed
+   from anything a person typed. So nobody can use the send buttons to mail their own message from our address (phishing, spam). */
+const noLinks = (s) => String(s || "").replace(/(https?:\/\/|www\.)\S+/gi, "[link removed]").replace(/\b[a-z0-9-]+(\.[a-z0-9-]+)*\.(com|cz|org|net|io|ru|info|biz|xyz|top|shop|site|online)\b(\/\S*)?/gi, "[link removed]");
 const EMAIL_RE = /^[^\s@,;<>]{1,64}@[^\s@,;<>]{1,190}\.[^\s@,;<>]{2,}$/;
-async function sendCopy(env, req, to, subject, message) {
+const mmss = (n) => { n = Math.max(0, Math.round(Number(n) || 0)); return n >= 60 ? Math.floor(n / 60) + " min " + (n % 60) + " s" : n + " s"; };
+function resultLines(env, o) {
+  const L = [];
+  if (o.name) L.push("Name: " + noLinks(oneLine(o.name, 60)));
+  L.push("Exercise: " + noLinks(oneLine(o.title, 150) || "Exercise"));
+  if (o.score) { L.push("Score: " + o.score.right + " / " + o.score.total); L.push("Mistakes: " + (o.score.total - o.score.right)); }
+  if (o.secs > 0) L.push("Time: " + mmss(o.secs));
+  L.push("Date: " + new Date().toISOString().slice(0, 16).replace("T", " ") + " UTC");
+  if (o.link && urlAllowed(env, o.link)) L.push("Exercise link: " + o.link);
+  const ms = cleanMistakes(o.mistakes).map((m) => noLinks(m));
+  let t = L.join("\n");
+  if (ms.length) t += "\n\nMistakes:\n" + ms.map((m, i) => (i + 1) + ". " + m).join("\n");
+  const note = noLinks(clean(o.note, 1500)).trim();
+  if (note) t += "\n\n" + (o.noteLabel || "Message") + ":\n" + note;
+  return t;
+}
+const goodScore = (sc) => { const r = sc && Number(sc.right), t = sc && Number(sc.total); return Number.isFinite(r) && Number.isFinite(t) && t >= 1 && t <= 1000 && r >= 0 && r <= t ? { right: r, total: t } : null; };
+
+/* optional copy of a result for the student: fixed wrapper and fixed text, hard limits per address, device and day */
+async function sendCopy(env, req, to, o) {
   const addr = String(to || "").trim().toLowerCase();
   if (!EMAIL_RE.test(addr) || addr.length > 254) return { ok: false, error: "Please type a full e-mail address." };
   if (await bump(env, "cpto:" + addr + ":" + today(), 2 * DAY) > cap(env, "COPIES_PER_ADDRESS_DAY", 3)) return { ok: false, error: "That address has already had a few copies today." };
   if (await bump(env, "cpall:" + today(), 2 * DAY) > cap(env, "COPIES_DAILY_CAP", 30)) return { ok: false, error: "Too many copies were sent today. Try again tomorrow." };
-  const text = "Here is your result from lessonfollowup.com, as you asked.\n\n" + clean(message, 6000) +
+  const text = "Here is your result from lessonfollowup.com, as you asked.\n\n" + resultLines(env, { ...o, note: "" }) +
     "\n\n----\nSomeone typed your address on lessonfollowup.com to get this copy. If it was not you, ignore this e-mail; nothing else will be sent.";
-  try { await sendMail(env, addr, oneLine(subject, 150) || "Your result", text); } catch (e) { console.log("copy failed", e.message); return { ok: false, error: "The copy didn't send. Try again in a moment." }; }
+  try { await sendMail(env, addr, "Your result: " + (oneLine(o.title, 100) || "exercise") + (o.score ? " " + o.score.right + "/" + o.score.total : ""), text); } catch (e) { console.log("copy failed", e.message); return { ok: false, error: "The copy didn't send. Try again in a moment." }; }
   return { ok: true };
 }
 
@@ -337,8 +358,10 @@ async function route(req, env) {
     const b = await body(req);
     const code = String(b.code || "");
     if (!CODE_RE.test(code)) return fail(req, env, 400, "This homework link is not valid.");
-    const message = clean(b.message, 20000);
-    if (!message) return fail(req, env, 400, "Nothing to send.");
+    const sc = goodScore(b.score);
+    /* the text a student typed (or, from an old page, the whole old message): links removed, shown under "Message" */
+    const note = noLinks(clean("note" in b ? b.note : b.message, "note" in b ? 600 : 1500)).trim();
+    if (!note && !sc) return fail(req, env, 400, "Nothing to send.");
     const ip = req.headers.get("CF-Connecting-IP") || "?";
     if (await bump(env, "ipm:" + ip + ":" + minute(), 120) > cap(env, "PER_DEVICE_PER_MINUTE", 5)) return fail(req, env, 429, "Too many sends. Wait a minute and try again.");
     if (await bump(env, "ipd:" + ip + ":" + today(), 2 * DAY) > cap(env, "PER_DEVICE_PER_DAY", 40)) return fail(req, env, 429, "Too many sends from this device today.");
@@ -346,47 +369,53 @@ async function route(req, env) {
     if (!s) return fail(req, env, 404, "This homework link is not valid.");
     if (!s.active) return fail(req, env, 410, "Your teacher has switched this homework link off.");
     if (await bump(env, "code:" + code + ":" + today(), 2 * DAY) > cap(env, "PER_LINK_PER_DAY", 60)) return fail(req, env, 429, "This homework link has had too many results today. Try again tomorrow.");
-    if (await bump(env, "all:" + today(), 2 * DAY) > cap(env, "DAILY_CAP", 100)) return fail(req, env, 503, "The site has sent too many results today. Try again tomorrow, or show your result to your teacher.");
 
-    const name = oneLine(b.name, 60) || "A student";
-    const subject = oneLine(b.subject, 150) || ("Homework result: " + s.title);
-    const label = s.label ? " (" + s.label + ")" : "";
-    const site = origins(env)[0] || "https://lessonfollowup.com";
-    const text = message +
-      "\n\n----\nHomework link: " + s.title + label +
-      "\nYou get this e-mail because you shared this homework on lessonfollowup.com. The student typed the name above; it is not checked." +
-      "\nSee your links or switch this one off: " + site + "/teacher.html";
-    /* the teacher can switch result e-mails off (migration 009): the result is then only on the dashboard. A result that cannot be saved there is still e-mailed. */
+    const name = noLinks(oneLine(b.name, 60)) || "A student";
+    const named = !!(b.sid || (b.name && oneLine(b.name, 60)));
+    /* the teacher can switch result e-mails off (migration 009): the result is then only on the dashboard */
     let mailOn = true;
-    if (b.sid || (b.name && oneLine(b.name, 60))) { try { const tr = await env.DB.prepare("SELECT results_email FROM teachers WHERE id = ?1").bind(s.teacher_id).first(); if (tr && tr.results_email === 0) mailOn = false; } catch (e) { /* migration 009 not run yet */ } }
+    if (named) { try { const tr = await env.DB.prepare("SELECT results_email FROM teachers WHERE id = ?1").bind(s.teacher_id).first(); if (tr && tr.results_email === 0) mailOn = false; } catch (e) { /* migration 009 not run yet */ } }
+
+    /* 1. save the result on the dashboard FIRST, so it is never lost when the e-mail cannot go out */
+    let saved = false;
+    try { if (named) saved = !!(await saveResult(env, s, { sid: b.sid, name: b.name, right: sc ? sc.right : NaN, total: sc ? sc.total : NaN, mistakes: b.mistakes, secs: b.secs, ex: b.ex, exTitle: b.exTitle })); } catch (e) { console.log("save result failed", e.message); }
+
+    /* 2. e-mail the teacher. Each teacher has their own daily e-mail budget, so one busy link or class cannot use up everybody's share of the free e-mail limit.
+          Over budget or a mail problem is not an error for the student when the result is on the dashboard. */
+    let mailed = false;
     if (mailOn) {
-      try { await sendMail(env, s.t_email, subject + " · " + name, text); }
-      catch (e) { console.log("send failed", e.message); return fail(req, env, 502, "It didn't send. Try again in a moment."); }
+      const mine = await bump(env, "tmail:" + s.teacher_id + ":" + today(), 2 * DAY);
+      if (mine <= cap(env, "TEACHER_MAILS_PER_DAY", 40) && (await bump(env, "all:" + today(), 2 * DAY)) <= cap(env, "DAILY_CAP", 100)) {
+        const label = s.label ? " (" + s.label + ")" : "";
+        const site = origins(env)[0] || "https://lessonfollowup.com";
+        const subject = "Homework result: " + oneLine(s.title, 90) + (sc ? " " + sc.right + "/" + sc.total : "") + " · " + name;
+        const text = "Homework: " + s.title + label + "\n" + resultLines(env, { name, title: b.exTitle || b.title || s.title, score: sc, secs: Number(b.secs) || 0, mistakes: b.mistakes, note, noteLabel: "Message from the student", link: String(b.link || "") }) +
+          "\n\n----\nYou get this e-mail because you shared this homework on lessonfollowup.com. The student typed the name above; it is not checked." +
+          "\nSee your links or switch this one off: " + site + "/teacher.html";
+        try { await sendMail(env, s.t_email, subject, text); mailed = true; } catch (e) { console.log("send failed", e.message); }
+      }
     }
-    /* the score only counts when it is a sensible pair of numbers; nothing else about the result is kept */
-    const sc = b.score && typeof b.score === "object" ? b.score : null;
-    const right = sc ? Number(sc.right) : NaN, total = sc ? Number(sc.total) : NaN;
-    const hasScore = Number.isFinite(right) && Number.isFinite(total) && total >= 1 && total <= 1000 && right >= 0 && right <= total;
+    if (!saved && !mailed && mailOn) return fail(req, env, 502, "It didn't send. Try again in a moment."); /* the result is nowhere: the student must try again */
+
     await env.DB.prepare("UPDATE shares SET sends = sends + 1, last_send_at = ?2, score_n = score_n + ?3, score_sum = score_sum + ?4 WHERE code = ?1")
-      .bind(code, now(), hasScore ? 1 : 0, hasScore ? right / total : 0).run();
-    try { if (b.sid || (b.name && oneLine(b.name, 60))) await saveResult(env, s, { sid: b.sid, name: b.name, right, total, mistakes: b.mistakes, secs: b.secs, ex: b.ex, exTitle: b.exTitle }); } catch (e) { console.log("save result failed", e.message); }
+      .bind(code, now(), sc ? 1 : 0, sc ? sc.right / sc.total : 0).run();
     if (DID_RE.test(String(b.did || ""))) try {
       await env.DB.prepare("INSERT INTO link_devices (code, did, opened_at, sent) VALUES (?1, ?2, ?3, 1) ON CONFLICT(code, did) DO UPDATE SET sent = 1").bind(code, String(b.did), now()).run();
     } catch (e) { /* migration 005 not run yet */ }
     let copied = false, copyError = "";
-    if (b.copyTo) { const c = await sendCopy(env, req, b.copyTo, subject, message); copied = c.ok; copyError = c.ok ? "" : c.error; }
-    return json(req, env, { ok: true, teacher: firstName(s.t_name), copied, copyError });
+    if (b.copyTo) { const c = await sendCopy(env, req, b.copyTo, { name: b.name, title: b.exTitle || b.title || s.title, score: sc, secs: Number(b.secs) || 0, mistakes: b.mistakes, link: String(b.link || "") }); copied = c.ok; copyError = c.ok ? "" : c.error; }
+    return json(req, env, { ok: true, teacher: firstName(s.t_name), copied, copyError, mailed, saved });
   }
 
   /* a visitor with no homework link asks for a copy of their own result */
   if (p === "/copy" && M === "POST") {
     const b = await body(req);
-    const message = clean(b.message, 6000);
-    if (!message) return fail(req, env, 400, "Nothing to send.");
+    const sc = goodScore(b.score), title = noLinks(oneLine(b.title, 150));
+    if (!sc || !title) return fail(req, env, 400, "Nothing to send.");
     const ip = req.headers.get("CF-Connecting-IP") || "?";
     if (await bump(env, "cpm:" + ip + ":" + minute(), 120) > cap(env, "COPIES_PER_DEVICE_MINUTE", 3)) return fail(req, env, 429, "Too many tries. Wait a minute.");
     if (await bump(env, "cpd:" + ip + ":" + today(), 2 * DAY) > cap(env, "COPIES_PER_DEVICE_DAY", 6)) return fail(req, env, 429, "Too many copies from this device today.");
-    const c = await sendCopy(env, req, b.email, b.subject, message);
+    const c = await sendCopy(env, req, b.email, { name: b.name, title, score: sc, secs: Number(b.secs) || 0, mistakes: b.mistakes, link: String(b.link || "") });
     return c.ok ? json(req, env, { ok: true }) : fail(req, env, 400, c.error);
   }
 
