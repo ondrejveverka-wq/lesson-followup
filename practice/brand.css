@@ -569,3 +569,5 @@ body[data-sec="practice"] .bhero h1 em{animation:bhfocus .9s ease-out .3s both}
 @media (prefers-reduced-motion:reduce){.bd-out,.bd-in,.bd-in .bd-opt,.bd-opt.ok,.bd-opt.bad,.bd-cur.tap,.bd-cur.tap::after,body[data-sec="practice"] .bhero h1 em{animation:none!important}}
 .acc-teach{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:14px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px}
 .acc-who{grid-template-columns:repeat(2,minmax(0,1fr))}.acc-who .acc-tn{font-size:22px}.acc-who .acc-tile{padding:18px 16px}@media (min-width:821px){.acc-who{max-width:640px}}
+.dl-search{margin:0 0 14px}.dl-search input{width:100%;box-sizing:border-box;min-height:50px;padding:0 18px;border-radius:999px;border:1.5px solid var(--nv-line,#E2D6BC);background:var(--nv-800,#fff);color:inherit;font:600 16px 'DM Sans',Inter,sans-serif}
+.dl-foundgo{width:100%;min-height:48px;margin:0 0 14px}
