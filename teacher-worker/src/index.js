@@ -19,6 +19,7 @@
    Results are not stored. Limits stop the send button being used for spam. */
 import { verifyGoogleIdToken } from "./google.js";
 import { handleGames, forgetOldGames } from "./games.js";
+import { handleLearners, forgetOldLearnerSessions } from "./learners.js";
 
 const DAY = 86400;
 const SESSION_DAYS = 30;
@@ -32,7 +33,7 @@ const minute = () => Math.floor(Date.now() / 60000);
 function origins(env) { return String(env.ALLOWED_ORIGINS || "").split(",").map((s) => s.trim()).filter(Boolean); }
 function cors(req, env) {
   const o = req.headers.get("Origin") || "";
-  const h = { "Access-Control-Allow-Methods": "GET,POST,DELETE,OPTIONS", "Access-Control-Allow-Headers": "Content-Type,Authorization", "Access-Control-Max-Age": "86400", Vary: "Origin" };
+  const h = { "Access-Control-Allow-Methods": "GET,POST,PUT,DELETE,OPTIONS", "Access-Control-Allow-Headers": "Content-Type,Authorization", "Access-Control-Max-Age": "86400", Vary: "Origin" };
   if (origins(env).includes(o)) h["Access-Control-Allow-Origin"] = o;
   return h;
 }
@@ -376,6 +377,7 @@ async function route(req, env) {
   }
 
   /* Quiz Live (class game): students need no sign-in, the teacher does (checked inside) */
+  { const lr = await handleLearners(req, env, p, M, { json, fail, body, bump, now }); if (lr) return lr; }
   { const gr = await handleGames(req, env, p, M, { json, fail, body, bump, signedIn, now, cap }); if (gr) return gr; }
 
   /* everything below needs a signed-in teacher */
@@ -680,6 +682,7 @@ export default {
       env.DB.prepare("DELETE FROM counters WHERE exp < ?1").bind(now()),
       env.DB.prepare("DELETE FROM sessions WHERE expires_at < ?1").bind(now()),
       ...forgetOldGames(env, now()),
+      ...forgetOldLearnerSessions(env, now()),
       /* students' results are kept 90 days, then forgotten (the names stay on the teacher's list until they delete them) */
       env.DB.prepare("DELETE FROM results WHERE at < ?1").bind(now() - cap(env, "RESULT_DAYS", 90) * DAY),
     ]);

@@ -134,7 +134,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
       var key = 'lf-who-' + j.group.id, saved = null;
       try { saved = forget ? null : JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) {}
       if (saved && j.students.some(function (s) { return s.id === saved.sid; })) return { sid: saved.sid, name: saved.name, group: j.group };
-      return picker(j).then(function (w) { try { if (w.sid) localStorage.setItem(key, JSON.stringify({ sid: w.sid, name: w.name })); if (w.name) localStorage.setItem('lf-name', w.name); } catch (e) {} return w; });
+      return picker(j).then(function (w) { try { if (w.sid) localStorage.setItem(key, JSON.stringify({ sid: w.sid, name: w.name })); if (w.name) localStorage.setItem('lf-name', w.name); } catch (e) {} if (window.lfSync) window.lfSync.changed(); return w; });
     }).catch(function () { return null; }));
   };
   /* "Not you?": forget the remembered name for that class and ask again */
