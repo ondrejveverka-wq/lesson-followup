@@ -176,7 +176,41 @@ const TOPIC_MORE = {
 const NOFLASH = '<script>document.documentElement.classList.add(\'seo-js\')</script><style>.seo-js .seo-static{display:none}</style>';
 const SEOMORE_CSS = '\n<style>.seo-more{max-width:760px;margin:10px auto 40px;padding:0 16px;line-height:1.55;font-size:15px}.seo-more nav{font-size:13px;opacity:.75;margin-bottom:8px}.seo-more h2{font:700 20px/1.25 Gelasio,Georgia,serif;margin:10px 0}.seo-more details{margin:10px 0}.seo-more .seo-fold>summary{font:600 14px DM Sans,system-ui,sans-serif;opacity:.7;list-style:none;text-align:center;padding:8px}.seo-more .seo-fold>summary::-webkit-details-marker{display:none}.seo-more summary{cursor:pointer;font-weight:700}.seo-more ol{padding-left:20px}.seo-more a{text-decoration:underline}</style>';
 const GEN = '<!-- Made by tools/seo/build.js from practice/play.html. Do not edit: change play.html or the exercise, then run the build. -->';
-if (!/<div class="wrap" id="app"><\/div>/.test(playTpl) || !/<script>startPlayer\(\)<\/script>/.test(playTpl)) throw new Error('play.html changed shape: update tools/seo/build.js');
+if (!/<div class="wrap" id="app"><\/div>/.test(playTpl) || !/<script src="start\.js[^"]*" defer><\/script>/.test(playTpl)) throw new Error('play.html changed shape: update tools/seo/build.js');
+/* ---------- each exercise page carries only its own data (27 Dec 2026) ----------
+   A page used to load every exercise and every Czech sentence of the site (~60 files, 2.5 MB of text) to show one exercise. Now the build writes the
+   exercise, its Czech lines, its vocabulary box, its recordings and the candidates for "Next exercise" into the page itself, and leaves those files out.
+   play.html (playlists, own exercises) and the pages of Reading and Word drill, which look through all exercises, still load everything. */
+const FULL_TYPES = new Set(['story', 'drill']);
+const dataCtx = { window: ctx.window }; vm.createContext(dataCtx);
+for (const m of playTpl.matchAll(/<script src="((?:cz-tr|vocab|photos|spell-audio)[^"?]*\.js)/g)) vm.runInContext(R('practice/' + m[1]), dataCtx);
+const D = ctx.window;
+/* the same choice as "next exercise" in app.js: same level first, then shared tags, pack, area and another type; the page picks one of these at random */
+function nextFor(k) {
+  const ex = EX[k], isLvl = (t) => /^[abc][12](\/[abc][12])?$/i.test(String(t).trim()), my = new Set((ex.tags || []).filter((t) => !isLvl(t)).map((t) => String(t).toLowerCase()));
+  const pool = slugs.filter((x) => x !== k && EX[x].type !== 'wheel'), same = pool.filter((x) => EX[x].level === ex.level), from = same.length ? same : pool;
+  const score = (x) => { const e = EX[x]; let n = 0; (e.tags || []).forEach((t) => { if (!isLvl(t) && my.has(String(t).toLowerCase())) n += 3; }); if (ex.pack && e.pack === ex.pack) n += 4; if (ex.area && e.area === ex.area) n += 2; if (e.type !== ex.type) n += 1; return n; };
+  const sc = new Map(from.map((x) => [x, score(x)])), best = Math.max(0, ...sc.values()), top = from.filter((x) => sc.get(x) >= best - 1), step = Math.max(1, top.length / 12);
+  const out = []; for (let i = 0; i < top.length && out.length < 12; i += step) out.push(top[Math.floor(i)]);
+  return out;
+}
+const ownCache = {};
+function ownData(k) {
+  if (k in ownCache) return ownCache[k];
+  const ex = EX[k]; if (FULL_TYPES.has(ex.type)) return (ownCache[k] = '');
+  const cz = {}, why = (D.EXPLAIN || {})[k], add = (t) => { if (D.CZ_TR[t]) cz[t] = D.CZ_TR[t]; };
+  (function walk(v) { if (typeof v === 'string') add(v); else if (v && typeof v === 'object') Object.values(v).forEach(walk); })(ex);
+  const base = (k.match(/^(.+)-(\d+)$/) || [])[1], fam = slugs.filter((x) => [k, base].some((b) => b && (x === b || (x.startsWith(b + '-') && /^\d+$/.test(x.slice(b.length + 1))))));
+  const ph = D.lfPhoto(ex, false), rec = D.SPELL_AUDIO && D.SPELL_AUDIO.items[k];
+  let s = `window.EXERCISES={${json(k)}:${json(ex)}};window.CZ_TR=${json(cz)};window.EX_NEXT=${json({ n: nextFor(k), v: fam })};`;
+  if (why) s += `window.EXPLAIN={${json(k)}:${json(why)}};`;
+  if (ex.pack && D.VOCAB[ex.pack]) s += `window.VOCAB={${json(ex.pack)}:${json(D.VOCAB[ex.pack])}};`;
+  if (ex.type === 'spell') s += `window.SPELL_AUDIO=${json({ ...D.SPELL_AUDIO, items: rec ? { [k]: rec } : {} })};`; /* also without own sentences: the letters and numbers are recorded clips */
+  if (ph) s += `window.lfPhoto=function(){return ${json(ph)}};`;
+  return (ownCache[k] = s);
+}
+const DATA_TAG = /<script src="(?:exercises|cz-tr|vocab|photos|spell-audio|drill|story)[^"]*" defer><\/script>\n?/g;
+const slim = (h) => h.replace(DATA_TAG, '').replace(/<link rel="stylesheet" href="story\.css[^"]*">/, '');
 const byPack = {};
 slugs.forEach((k) => { const p = EX[k].pack; if (p) (byPack[p] = byPack[p] || []).push(k); });
 const keepE = new Set();
@@ -213,7 +247,8 @@ ${related.length ? `<p>More on this topic: ${related.map((x) => `<a href="e/${x}
     .replace(/<meta name="robots"[^>]*>\n?/, '')
     .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image: ogImg(e.type), ld, extra: SEOMORE_CSS }))
     .replace('<div class="wrap" id="app"></div>', body + '\n' + more)
-    .replace('<script>startPlayer()</script>', `<script>window.EX_SLUG=${json(k)};document.getElementById('app').innerHTML='';startPlayer()</script>`);
+    .replace(/<script src=/, () => `<script>window.EX_SLUG=${json(k)};${ownData(k)}</script>\n<script src=`); /* the first script tag in the page: before every other script */
+  if (ownData(k)) h = slim(h);
   W(`practice/e/${k}.html`, h); keepE.add(k + '.html');
 }
 
@@ -337,7 +372,7 @@ const allPage = playTpl
 <p>${N_STAND} interactive exercises (plus a few speaking wheels) for adult learners, by level and topic. Each one is free, needs no login and works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. There are also <a href="../digital/index.html">${DIG.length} whole digital lessons</a> with ${N_LESSON_FIN} more scored exercises inside them.</p>
 <p class="jump">${groups.map(([L]) => `<a href="#${L.toLowerCase().replace(/\s+/g, '-')}">${esc(L)}</a>`).join('')}</p>
 ${listHtml}</main>`)
-  .replace(/<script src="(exercises|vocab|app|story)[^"]*"><\/script>\n?/g, '').replace(/<script src="\.\.\/assets\/qr[^"]*"><\/script>/g, '').replace('<script>startPlayer()</script>\n', '');
+  .replace(DATA_TAG, '').replace(/<script src="(app|start)\.js[^"]*" defer><\/script>\n?/g, '').replace(/<script src="\.\.\/assets\/(qr|qrcode|teacher)\.js[^"]*" defer><\/script>\n?/g, ''); /* list pages: no player scripts at all */
 
 /* ---------- 3b. hub pages: one page per level, per exercise type and per topic, for searches like "A2 gap fill exercises" ---------- */
 const HUBS = [];

@@ -1,11 +1,13 @@
 # Rules for working on this site (lessonfollowup.com)
 
-- Generated pages (practice/e, digital/l, hubs, sitemap, llms.txt, blog/) come from `node tools/seo/build.js` then `node tools/blog/build.js`. Never edit them by hand.
+- Generated pages (practice/e, digital/l, hubs, sitemap, llms.txt, blog/) come from `node tools/seo/build.js`, then `node tools/blog/build.js`, then `node tools/stamp.js`. Never edit them by hand. GitHub does all three after every merge (seo.yml), so in a conflict take main's copy of generated files.
+- Speed: an exercise page (practice/e) carries only its own data and loads scripts with `defer`; `build.js` (`ownData`, `slim`) puts it there. A new kind of data that the player needs (like `EXPLAIN`, `VOCAB`, `SPELL_AUDIO`) must be added to `ownData`, never as one more script with all exercises on every page.
+- Before a PR: `node tools/check-site.js` (dead links, broken scripts, unfinished exercises) and `node tools/smoke.js` (plays one exercise of every kind at the three sizes; `--shots=folder` saves pictures). GitHub runs both on every PR (site-checks.yml).
 - Exercise and lesson pages show only the exercise. After the first answer, "How to play" and the example fold away (class `started` on `.playstage`). Anything else on the page (breadcrumb, SEO text, links) lives in the closed "About this exercise" fold below. This is done in shared code (practice/app.js, assets/plain.css), so new exercises follow it. Do not add new text above or around an exercise.
 - On phones the Next / Finish button must be visible right after answering, above the browser's bottom bar (app.js scrolls it into view). Check every exercise type at 390 px width.
 - Topic pages: Czech name, rule, chart, 3 or more exercise links in the text, free PDF worksheet with a "Download for free" button, grammar checked against a reference book (never copy it), links to related topics and blog articles.
 - Cards in 2 columns on phones. Banners are slim and fancy (gradient). No emoji, use the own icon set (assets/icons).
-- Czech help on every page. Bump `?v=` of changed assets and the service worker cache name in sw.js.
+- Czech help on every page. Never bump `?v=` or the cache name in sw.js by hand: `node tools/stamp.js` does it from the content of each file.
 - Students use the site mostly on phones, teachers on computers: every change must be right at 390 px (iPhone), 820 px (tablet) and 1280 px (computer). Check all three with screenshots before merging; a phone-only change must not disturb the desktop layout.
 - Answer choices look neutral until the student answers (no pre-coloured "right" button, no green/red before the tap).
 - Nothing floats over text, the menu or the Next button on phones (round buttons, QR, cookie bar scroll away or sit in free space). Words never break letter by letter (no `overflow-wrap:anywhere` on text, shorten or resize instead).

@@ -48,7 +48,7 @@ body[data-sec="practice"]:not(.dig) .bd-go{font-weight:700;color:var(--ly)!impor
 /* ---------- coffee stamp card ---------- */
 .stampcard{background:var(--nv-800);border:1px solid var(--nv-line);border-radius:20px;padding:18px 20px;margin:0 0 26px;display:flex;flex-direction:column;gap:12px;max-width:560px;color:var(--cream)}
 .fin .stampcard{margin:16px auto 0;text-align:left}
-.sc-head{display:flex;justify-content:space-between;align-items:baseline}.sc-head b{font:700 19px 'Gelasio',Georgia,serif}
+.sc-head{display:flex;justify-content:space-between;align-items:baseline}.sc-head b{font:700 19px 'Gelasio',Georgia,serif}.sc-head small{flex-basis:100%}
 .sc-n{font-family:'DM Sans',system-ui,sans-serif;color:var(--lfgold)}
 .sc-row{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
 .sc-dot{display:block;aspect-ratio:1/1;perspective:200px;transform:rotate(var(--tilt,0deg))}

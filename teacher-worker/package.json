@@ -6,7 +6,8 @@
     "dev": "wrangler dev --local --port 8787",
     "deploy": "wrangler deploy",
     "db:init": "wrangler d1 execute lessonfollowup-teachers --remote --file=schema.sql",
-    "test": "node test/run.mjs"
+    "db:migrate": "wrangler d1 migrations apply lessonfollowup-teachers --remote",
+    "test": "node test/migrations.mjs && node test/run.mjs"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"

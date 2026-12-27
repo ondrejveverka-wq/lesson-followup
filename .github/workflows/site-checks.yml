@@ -1,0 +1,22 @@
+# Runs on every pull request: builds the site the way it will go live and looks for dead links, broken scripts and unfinished exercises
+# (tools/check-site.js), then opens one exercise of every kind in a real browser at phone, tablet and computer size (tools/smoke.js).
+name: Site checks
+on:
+  pull_request:
+    paths-ignore: ['teacher-worker/**', 'ai-worker/**', '*.md']
+permissions:
+  contents: read
+concurrency: { group: 'site-checks-${{ github.ref }}', cancel-in-progress: true }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node tools/seo/build.js && node tools/blog/build.js && node tools/stamp.js
+      - run: node tools/check-site.js
+      - name: Get the browser
+        run: npm install --no-save --no-package-lock --prefix "$RUNNER_TEMP/pw" playwright@1.63.0 && "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node tools/smoke.js

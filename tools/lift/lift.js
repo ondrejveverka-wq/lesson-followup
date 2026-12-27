@@ -17,6 +17,15 @@ const NEEDS = /listen|watch|video|picture|photo|image|look at|above|read the|art
 const out = {}, seen = new Set();
 const slugify = (s) => plain(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 const clean = (t, instr) => { let c = plain(t).replace(/\b(Exercise|Step|Station|Task|Level)\s*\w{0,3}\s*[·:\-–]?\s*/gi, '').replace(/^[·:\-–\s]+/, '').replace(/[★]/g, '').replace(/^\d+(\.\d+)?[a-z]?\s*[·:\-–]?\s*/i, '').replace(/^[A-Z]\s*[·:]\s*/, '').trim(); if (c.length < 4) c = plain(instr).split(/[.?!]/)[0]; return c.length > 50 ? c.slice(0, 48).replace(/\s+\S*$/, '') + '…' : c; };
+/* some lesson tables have a note in the meaning column ("extra rung", "always plural"): fine in the lesson, nonsense as a matching exercise.
+   These words get a real meaning here (27 Dec 2026); a new note without one is reported. */
+const NOTE = /^((extra|top) rung.*|always plural|no 'a'|uncountable|plural)$/i;
+const MEANING = {
+  eerie: 'strange and quiet in a frightening way', dread: 'a strong fear of something that is going to happen', petrified: 'so afraid that you cannot move', 'spine-chilling': 'very frightening (a story or a film)',
+  unnerving: 'making you feel nervous and less sure of yourself', harrowing: 'very shocking, sad and hard to forget', evidence: 'facts or things that show something is true', claim: 'to say that something is true, without showing it',
+  sentenced: 'given a punishment by a judge', manslaughter: 'killing a person without planning to', sinister: 'making you feel that something bad or evil will happen',
+  sunglasses: 'dark glasses you wear when the sun is strong', 'flip-flops': 'light open shoes for the beach', painkillers: 'medicine you take when something hurts', sunscreen: 'cream that protects your skin from the sun', 'insect repellent': 'something you put on your skin to keep mosquitoes away',
+};
 let n = 0; const used = {}; const CZ = {};
 const short = (t) => { let c = plain(t).split(/[:–]/)[0].trim(); if (c.length > 34) c = c.slice(0, 34).replace(/\s+\S*$/, '').replace(/\s+(of|the|a|an|and|to|in|you|is|it|for)$/i, ''); return c; };
 const lvl = (x) => { const m = String(x || '').match(/A[01]|A2|B1|B2|C1/); return !m ? 'B1' : m[0] === 'A0' ? 'A1' : m[0]; };
@@ -52,8 +61,9 @@ for (const [slug, lesson] of Object.entries(L)) {
       for (const l of lines) { const ms = [...l.matchAll(/\{(\d+)\}/g)]; if (ms.length !== 1) continue; const a = b.answers[ms[0][1]]; if (!a) continue; items.push({ text: plain(l.replace(/^\d+\.\s*/, '').replace(/\{\d+\}/, '___')), answer: a.map(plain) }); }
       if (items.length >= 4) { const box = b.box.map(plain).join(' · '); add(slug, lesson, b, 'gap', { title: head, description: 'Fill the gaps with words from the box.', instructions: 'Use the words in the box. Type the missing words.', items, body: { type: 'gap', items: items.map((i) => Object.assign({}, i, { hint: 'Box: ' + box })) } }); }
     } else if (b.type === 'vocab' && (b.rows || []).length >= 4) {
-      const rows = b.rows.filter((r) => r[0] && r[1]), vt = short(lesson.title) + ' · ' + (clean(b.title, '') || 'words');
-      const cz = rows.filter((r) => r[3]); rows.forEach((r) => { if (r[3]) { const c = plain(r[3]).replace(/[★]/g, '').trim(); CZ[plain(r[0]).replace(/[★]/g, '').trim()] = c; CZ[plain(r[1])] = c; } });
+      const rows = b.rows.filter((r) => r[0] && r[1]).map((r) => (MEANING[plain(r[0])] && NOTE.test(plain(r[1])) ? [r[0], MEANING[plain(r[0])], ...r.slice(2)] : r)), vt = short(lesson.title) + ' · ' + (clean(b.title, '') || 'words');
+      { const x = rows.filter((r) => NOTE.test(plain(r[1])) && plain(r[1]).length <= 70).map((r) => plain(r[0])); if (rows.length >= 4 && x.length) console.log('NOTE instead of a meaning in', slug, x.join(', ')); }
+      const cz = rows.filter((r) => r[3]); rows.forEach((r) => { if (r[3]) { const c = plain(r[3]).replace(/[★]/g, '').trim(); CZ[plain(r[0]).replace(/[★]/g, '').trim()] = c; if (!NOTE.test(plain(r[1]))) CZ[plain(r[1])] = c; } });
       if (cz.length >= 4) add(slug, lesson, b, 'flip', { area: 'vocab', title: 'Words: ' + vt, description: 'Flip the cards: English → Czech.', instructions: 'Click the card to flip it. Try to remember the Czech word first.', cards: cz.map((r) => [plain(r[0]), plain(r[3])]), body: { type: 'flip', cards: cz.map((r) => [plain(r[0]), plain(r[3])]) } });
       const pairs = rows.filter((r) => plain(r[1]).length <= 70).slice(0, 8).map((r) => [plain(r[0]), plain(r[1])]);
       if (pairs.length >= 4) add(slug, lesson, b, 'match', { area: 'vocab', title: 'Meanings: ' + vt, description: 'Match each word with its meaning.', instructions: 'Tap a word, then tap its meaning.', pairs, body: { type: 'match', pairs } });

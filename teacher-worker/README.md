@@ -52,12 +52,14 @@ Push, then do the loop yourself: sign in on lessonfollowup.com/teacher.html, sha
 open the link on your phone, finish it, press Send, and check the e-mail.
 
 ## Updating a live database
-After pulling a newer version that changes the tables, run the matching file once:
-`npx wrangler d1 execute lessonfollowup-teachers --remote --file=migrations/002-stats.sql` (adds opens and average score), then `npx wrangler deploy`.
+Every change to the tables is a numbered file in `migrations/`, and the same change goes into `schema.sql` (a new database starts from that one; add the file name to the list at its end).
+`npm run db:migrate` runs the files the live database has not had yet, in order, and remembers them. Then `npx wrangler deploy`.
+The live database got files 002 to 013 by hand, so tell it that once, before the first `db:migrate`:
+`npx wrangler d1 execute lessonfollowup-teachers --remote --file=migrations-already-run.sql`.
+`npm test` checks that a new and an updated database end up the same.
 
 ## Dashboard (classes, students, results)
-Migrations `005-analytics.sql` (exact counts for the owner), `006-dashboard.sql` (mode, classes, students, results) and `007-private.sql` (nickname, note, links for one student), run in order
-with `npx wrangler d1 execute lessonfollowup-teachers --remote --file=migrations/00N-....sql`, then `npx wrangler deploy`.
+Migrations `005-analytics.sql` (exact counts for the owner), `006-dashboard.sql` (mode, classes, students, results) and `007-private.sql` (nickname, note, links for one student).
 Teacher side: `GET/POST /groups`, `GET/POST /students`, `POST /students/<id>/merge`, `GET /students/<id>/results`, `GET /board?code=` (school), `GET /overview?code=` (private mode: the big table).
 Student side: `GET /h/<code>` returns the class list (ids and names only), `POST /report` saves a picked student's result without e-mail,
 `POST /send` also saves it (typed names are matched ignoring capitals or added). UI: `assets/teacher-class.js`; picker: `assets/teacher.js`.
@@ -70,5 +72,5 @@ A button there copies the e-mail addresses of teachers who ticked "news". You al
 
 ## Test locally
 `npm test` starts the server on this computer with a fake Google key and a local database,
-and checks 26 things (sign-in, forged tokens, sharing, sending, limits, switch off, delete).
+and checks the main paths (sign-in, forged tokens, sharing, sending, limits, switch off, delete).
 No e-mails are sent: they go to a local `outbox` table.

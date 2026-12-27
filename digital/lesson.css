@@ -506,3 +506,5 @@ html.ecb-night body.dig.okbtns .brow .lbtn:not(.opt):not(.chip):not(.oddw){color
 .opt .cz.czs,.chip .cz.czs{font-size:.78em;margin:2px 0 0;color:inherit;opacity:.85}
 .nocz .cz.czs{display:none}
 html.ecb-night .cz.czs,.lesson-night .cz.czs{color:#e6c97a}
+/* 27 Dec 2026: keeps its height while the lesson loads, so the footer does not jump down */
+#lesson{min-height:100vh}

@@ -46,7 +46,11 @@ function json(req, env, data, status = 200) {
   return new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer", ...cors(req, env) } });
 }
 const fail = (req, env, status, error) => json(req, env, { error }, status);
-async function body(req) { if (Number(req.headers.get("Content-Length") || 0) > 200000) return {}; /* nothing the site sends is bigger than the 120 KB student data */ try { const b = await req.json(); return b && typeof b === "object" ? b : {}; } catch { return {}; } }
+const BODY_MAX = 200000; /* nothing the site sends is bigger than the 120 KB student data */
+async function body(req) {
+  if (Number(req.headers.get("Content-Length") || 0) > BODY_MAX) return {};
+  try { const t = await req.text(); if (t.length > BODY_MAX) return {}; const b = JSON.parse(t); return b && typeof b === "object" ? b : {}; } catch { return {}; }
+}
 const clean = (s, max) => String(s == null ? "" : s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "").trim().slice(0, max);
 const oneLine = (s, max) => clean(s, max).replace(/[\r\n]+/g, " ");
 
@@ -231,6 +235,7 @@ async function route(req, env) {
     const k = oneLine(b.k, 120), vid = oneLine(b.vid, 40), v = b.v === 1 ? 1 : b.v === -1 ? -1 : 0;
     if (!/^[a-z0-9._-]+$/i.test(k) || vid.length < 8 || !v) return fail(req, env, 400, "Bad vote");
     if (await bump(env, "like:" + (req.headers.get("CF-Connecting-IP") || "?") + ":" + minute(), 120) > 30) return fail(req, env, 429, "Too many votes. Wait a minute.");
+    if (await bump(env, "liked:" + (req.headers.get("CF-Connecting-IP") || "?") + ":" + today(), 2 * DAY) > cap(env, "VOTES_PER_ADDRESS_DAY", 300)) return fail(req, env, 429, "Too many votes from this network today.");
     await env.DB.prepare("INSERT INTO likes (k, vid, v, at) VALUES (?1, ?2, ?3, ?4) ON CONFLICT(k, vid) DO UPDATE SET v = ?3, at = ?4").bind(k, vid, v, now()).run();
     return json(req, env, { ok: true });
   }
@@ -241,7 +246,12 @@ async function route(req, env) {
     const k = oneLine(b.k, 120), t = b.t === "done" ? "done" : b.t === "open" ? "opens" : "";
     if (!/^[a-z0-9._-]+$/i.test(k) || !t) return fail(req, env, 400, "Bad count");
     if (await bump(env, "use:" + (req.headers.get("CF-Connecting-IP") || "?") + ":" + minute(), 120) > 60) return fail(req, env, 429, "Too many. Wait a minute.");
-    await env.DB.prepare("INSERT INTO usage (k, opens, done) VALUES (?1, ?2, ?3) ON CONFLICT(k) DO UPDATE SET " + t + " = " + t + " + 1").bind(k, t === "opens" ? 1 : 0, t === "done" ? 1 : 0).run();
+    const up = await env.DB.prepare("UPDATE usage SET " + t + " = " + t + " + 1 WHERE k = ?1").bind(k).run();
+    if (!up.meta || up.meta.changes !== 1) {
+      /* a name never seen before: a new exercise, or somebody sending invented names. A few hundred new names a day is plenty; without this limit the list that every page downloads could be filled with rubbish. */
+      if (await bump(env, "usenew:" + today(), 2 * DAY) > cap(env, "NEW_NAMES_PER_DAY", 400)) return json(req, env, { ok: true });
+      await env.DB.prepare("INSERT INTO usage (k, opens, done) VALUES (?1, ?2, ?3) ON CONFLICT(k) DO UPDATE SET " + t + " = " + t + " + 1").bind(k, t === "opens" ? 1 : 0, t === "done" ? 1 : 0).run();
+    }
     /* when a signed-in teacher is the one practising, count it for them too (only the owner sees this) */
     if (req.headers.get("Authorization")) {
       const tc = await signedIn(req, env);
