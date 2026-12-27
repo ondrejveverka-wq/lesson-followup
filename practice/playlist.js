@@ -1,7 +1,7 @@
 /* Goal playlists (idea 1). Teacher mode: type a goal, the page suggests exercises from easy to hard,
    tick the ones you want and copy one link. Student mode (?p=id,id,…): the exercises in order, with ticks for the ones done. */
 (function () {
-  const EX = window.EXERCISES || {};
+  let EX = {};
   const $ = (s) => document.querySelector(s);
   const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const LV = { A0: 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
@@ -110,7 +110,7 @@
         const t = h('span', 'pltx');
         t.append(h('b', '', x.e.title), h('small', '', `${x.e.level || ''} · ${TYPE_NAME[x.e.type] || x.e.type} · ${x.e.pack || ''}`));
         const pv = h('button', 'pltry plpv ic ic-eye', 'Preview'); pv.type = 'button'; pv.onclick = () => preview(x.id);
-        const try_ = h('a', 'pltry', 'Try ↗'); try_.href = 'play.html?e=' + encodeURIComponent(x.id); try_.target = '_blank'; try_.rel = 'noopener';
+        const try_ = h('a', 'pltry', 'Try ↗'); try_.href = 'e/' + encodeURIComponent(x.id) + '.html'; try_.target = '_blank'; try_.rel = 'noopener';
         lab.append(cb, t); li.append(lab, pv, try_); ol.append(li);
       });
       res.append(ol);
@@ -165,7 +165,9 @@
         const e = EX[id];
         const li = h('li', 'plstep' + (done[id] ? ' done' : ''));
         const a = h('a');
-        a.href = 'play.html?e=' + encodeURIComponent(id) + '&pl=' + encodeURIComponent(location.search.slice(1));
+        /* the exercise's own page is much lighter than play.html (27 Dec 2026); only ids that exist go into the list it gets */
+        const keep = new URLSearchParams(location.search); keep.set('p', ids.join(','));
+        a.href = (/^ai-/.test(id) ? 'play.html?e=' + encodeURIComponent(id) + '&pl=' : 'e/' + encodeURIComponent(id) + '.html?pl=') + encodeURIComponent(keep.toString());
         a.append(h('span', 'plno', done[id] ? '✓' : String(i + 1)), h('b', '', e.title), h('small', '', `${TYPE_NAME[e.type] || e.type} · ${e.level || ''}`));
         li.append(a); ol.append(li);
       });
@@ -176,5 +178,16 @@
     window.addEventListener('pageshow', () => { try { done = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) {} paint(); });
   }
 
-  if (listParam) student(); else teacher();
+  /* every exercise with all its data, in the order of the page's list */
+  const loadAll = () => Promise.all([...$('#exdata').content.querySelectorAll('script')].map((t) => new Promise((ok, no) => {
+    const s = h('script'); s.async = false; s.src = t.getAttribute('src'); s.onload = ok; s.onerror = no; document.body.append(s);
+  }))).then(() => { EX = window.EXERCISES || {}; });
+  /* a student's list needs only titles, kinds and levels: the small catalog.json has them (27 Dec 2026) */
+  const loadTitles = () => fetch('catalog.json').then((r) => r.json()).then((list) => {
+    list.forEach((x) => { EX[x.i] = { title: x.t, type: x.y, level: x.l }; });
+    if (!listParam.split(',').every((id) => EX[decodeURIComponent(id)])) throw new Error('an exercise newer than the list');
+  });
+  const failed = () => { $('.wrap').append(h('p', 'sub', 'The exercises did not load. Check your internet and open the page again.')); };
+  if (listParam) loadTitles().catch(loadAll).then(student).catch(failed);
+  else { $('#teacher').hidden = false; const go = $('#go'); go.disabled = true; loadAll().then(() => { go.disabled = false; teacher(); }).catch(failed); }
 })();

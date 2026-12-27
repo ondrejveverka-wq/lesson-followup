@@ -16,10 +16,10 @@ function b64urlToBytes(s) {
 }
 const b64urlJson = (s) => JSON.parse(new TextDecoder().decode(b64urlToBytes(s)));
 
-async function googleKeys(env) {
+async function googleKeys(env, fresh) {
   /* Local tests only: DEV_JWKS holds a test key set, so no call to Google is needed. */
   if (env.DEV_JWKS) return JSON.parse(atob(env.DEV_JWKS)).keys; /* base64 of {"keys":[...]} */
-  if (cache.keys && Date.now() - cache.at < 3600_000) return cache.keys;
+  if (cache.keys && Date.now() - cache.at < (fresh ? 60_000 : 3600_000)) return cache.keys; /* fresh: at most one extra download a minute */
   const r = await fetch(CERTS_URL);
   if (!r.ok) throw new Error("Could not load Google keys");
   cache = { at: Date.now(), keys: (await r.json()).keys };
@@ -34,8 +34,8 @@ export async function verifyGoogleIdToken(token, env, now = Math.floor(Date.now(
   const claims = b64urlJson(parts[1]);
   if (header.alg !== "RS256") throw new Error("Bad algorithm");
 
-  const keys = await googleKeys(env);
-  const jwk = keys.find((k) => k.kid === header.kid);
+  let jwk = (await googleKeys(env)).find((k) => k.kid === header.kid);
+  if (!jwk) jwk = (await googleKeys(env, true)).find((k) => k.kid === header.kid); /* Google has just changed its keys: ask again instead of refusing sign-ins for up to an hour */
   if (!jwk) throw new Error("Unknown key");
   const key = await crypto.subtle.importKey(
     "jwk", { kty: jwk.kty, n: jwk.n, e: jwk.e, alg: "RS256", ext: true },

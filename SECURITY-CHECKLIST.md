@@ -5,7 +5,7 @@ Do these yourself, in this order. Nothing here can be done by Claude, because it
 ## Once, today (about 20 minutes)
 1. **Turn on 2-step login with an authenticator app or passkey** for: GitHub, Cloudflare, Google (onrejveverka@gmail.com), Resend, GoatCounter, Web3Forms, and your domain registrar. Google and GitHub first: they control everything else.
 2. **Save the recovery codes** from each one on paper or in a password manager that is NOT only on the Mac (1Password / Bitwarden / iCloud Keychain with a recovery contact).
-3. **Cloudflare**: My Profile > API Tokens. Delete any old token you do not recognise. Create one token from the "Edit Cloudflare Workers" template and add it in GitHub > repo Settings > Secrets and variables > Actions as `CLOUDFLARE_API_TOKEN`. After that the teacher server deploys from GitHub on its own.
+3. **Cloudflare**: My Profile > API Tokens. Delete any old token you do not recognise. Create one token from the "Edit Cloudflare Workers" template, add the permission Account > D1 > Edit to it, and save it in GitHub > repo Settings > Secrets and variables > Actions as `CLOUDFLARE_API_TOKEN`. Before the first run, once: `npx wrangler d1 execute lessonfollowup-teachers --remote --file=migrations-already-run.sql` in teacher-worker. After that the teacher server and its database changes go live from GitHub on their own.
 4. **GitHub**: Settings > Branches: protect `main` (require a pull request). Settings > Code security: turn on secret scanning and push protection.
 5. **Delete the leftover copy** of the worker in your Kinball Cloudflare account (a59f95a5...).
 
@@ -19,7 +19,7 @@ Do these yourself, in this order. Nothing here can be done by Claude, because it
 
 ## What is NOT only on the Mac any more
 - The website code: on GitHub.
-- The teacher database: on Cloudflare D1. It has built-in 30-day Time Travel restore (`wrangler d1 time-travel restore`).
+- The teacher database: on Cloudflare D1. It can go back in time by 7 days on the free plan, 30 days on the paid one (`wrangler d1 time-travel restore`).
 - The secret keys: inside Cloudflare, not in any file.
 - Your own folder RAMPAGE/website is in iCloud, so it is copied too. Check iCloud is on.
 

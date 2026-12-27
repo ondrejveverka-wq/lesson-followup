@@ -4974,27 +4974,27 @@ const ADD = {
   "pairs": [
    [
     "eerie",
-    "extra rung"
+    "strange and quiet in a frightening way"
    ],
    [
     "dread",
-    "extra rung"
+    "a strong fear of something that is going to happen"
    ],
    [
     "petrified",
-    "extra rung"
+    "so afraid that you cannot move"
    ],
    [
     "spine-chilling",
-    "extra rung"
+    "very frightening (a story or a film)"
    ],
    [
     "unnerving",
-    "top rung (optional)"
+    "making you feel nervous and less sure of yourself"
    ],
    [
     "harrowing",
-    "top rung (optional)"
+    "very shocking, sad and hard to forget"
    ]
   ]
  },
@@ -5046,23 +5046,23 @@ const ADD = {
   "pairs": [
    [
     "evidence",
-    "extra rung"
+    "facts or things that show something is true"
    ],
    [
     "claim",
-    "extra rung"
+    "to say that something is true, without showing it"
    ],
    [
     "sentenced",
-    "extra rung"
+    "given a punishment by a judge"
    ],
    [
     "manslaughter",
-    "extra rung"
+    "killing a person without planning to"
    ],
    [
     "sinister",
-    "top rung (optional)"
+    "making you feel that something bad or evil will happen"
    ]
   ]
  },
@@ -7776,23 +7776,23 @@ const ADD = {
   "pairs": [
    [
     "sunglasses",
-    "always plural"
+    "dark glasses you wear when the sun is strong"
    ],
    [
     "flip-flops",
-    "always plural"
+    "light open shoes for the beach"
    ],
    [
     "painkillers",
-    "always plural"
+    "medicine you take when something hurts"
    ],
    [
     "sunscreen",
-    "no 'a'"
+    "cream that protects your skin from the sun"
    ],
    [
     "insect repellent",
-    "no 'a'"
+    "something you put on your skin to keep mosquitoes away"
    ]
   ]
  },

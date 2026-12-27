@@ -294,7 +294,7 @@ function runGap(ex, stage, h) {
     inp.spellcheck = false;
     inp.style.width = Math.max(6, Math.max(...answers.map((a) => a.length)) + 2) + 'ch';
     q.append(pre, inp, post);
-    const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : ''); if (it.hint && CZ_TR[it.hint]) hint.append(el('span', 'czline', CZ_TR[it.hint]));
+    const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : ''); if (it.hint && window.CZ_TR && CZ_TR[it.hint]) hint.append(el('span', 'czline', CZ_TR[it.hint]));
     card.append(q);
     czAdd(card, it.text);
     card.append(hint);
@@ -413,7 +413,7 @@ function runWrite(ex, stage, h) {
     const inp = el('input', 'writein');
     Object.assign(inp, { autocomplete: 'off', autocapitalize: 'sentences', spellcheck: false, placeholder: it.start ? it.start + ' …' : 'Write the whole sentence…' });
     if (it.start) inp.value = it.start + ' ';
-    const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : ''); if (it.hint && CZ_TR[it.hint]) hint.append(el('span', 'czline', CZ_TR[it.hint]));
+    const hint = el('p', 'hint', it.hint ? `Hint: ${it.hint}` : ''); if (it.hint && window.CZ_TR && CZ_TR[it.hint]) hint.append(el('span', 'czline', CZ_TR[it.hint]));
     card.append(inp, hint);
     const row = el('div', 'row');
     const check = el('button', 'btn', 'Check');
@@ -1584,6 +1584,8 @@ function howtoLine(ex) {
 }
 
 /* ---------- player page ---------- */
+/* one step of a playlist: the exercise's own (light) page; an exercise made in this browser (ai-…) has none and opens in play.html */
+const lfStepUrl = (id, pl) => (/^ai-/.test(id) ? 'play.html?e=' + encodeURIComponent(id) + '&pl=' : 'e/' + encodeURIComponent(id) + '.html?pl=') + encodeURIComponent(pl);
 function startPlayer() {
   const slug = new URLSearchParams(location.search).get('e') || window.EX_SLUG; /* EX_SLUG: the exercise's own page practice/e/<slug>.html (tools/seo/build.js) */
   if (slug && !/^ai-/.test(slug) && window.lfUse) window.lfUse('ex-' + slug, 'open'); /* anonymous play count */
@@ -1656,7 +1658,7 @@ function startPlayer() {
   root.append(top, ps);
   ps.append(title);
   /* 23 Dec 2026: once the first answer is given, How to play and the example fold away; a new Next / Finish button is scrolled into view above the phone's bottom bar */
-  ps.addEventListener('click', (ev) => { if (ev.target.closest && ev.target.closest('.card') && !ev.target.closest('.top')) ps.classList.add('started'); });
+  ps.addEventListener('click', (ev) => { if (ev.target.closest && (ev.target.closest('.card') || (ev.target.closest('button') && stage.contains(ev.target))) && !ev.target.closest('.top')) ps.classList.add('started'); });
   /* 27 Dec 2026: tell screen readers the result. Right and wrong were only shown by colour; this hidden live region says "Correct" or "Not quite" once per answer (all types add the class ok or bad; a wrong tap also reveals the right one, so any bad means "Not quite") */
   const live = el('p'); live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite');
   live.style.cssText = 'position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap';
@@ -1783,6 +1785,8 @@ function startPlayer() {
       const all = el('a', 'btn ghost backbtn', '← All exercises');
       all.href = 'index.html';
       /* one main action: the next exercise. Same level first, then the same point (shared tags), same topic (pack) and same area; a different type is a small bonus so it is not the same game again. Never a wheel or a whole lesson. */
+      /* a page made by tools/seo/build.js holds only its own exercise: EX_NEXT = { n: candidates for the next one, v: other volumes of this one } */
+      const NX = window.EX_NEXT, has = (k) => (NX ? NX.v.includes(k) : !!window.EXERCISES[k]);
       const EX = window.EXERCISES, isLvl = (t) => /^[abc][12](\/[abc][12])?$/i.test(String(t).trim()), myTags = new Set((ex.tags || []).filter((t) => !isLvl(t)).map((t) => String(t).toLowerCase()));
       const canFinish = (e) => e.type !== 'wheel' && e.type !== 'lesson' && (e.type !== 'lessonex' || FIN_LESSON_KINDS.test(e.kind));
       const pool = Object.keys(EX).filter((k) => k !== slug && !/^ai-/.test(k) && canFinish(EX[k]));
@@ -1799,7 +1803,7 @@ function startPlayer() {
       const from = sameLevel.length ? sameLevel : pool;
       const best = from.reduce((m, k) => Math.max(m, score(k)), 0);
       const top = from.filter((k) => score(k) >= best - 1);
-      const nextId = top[Math.floor(Math.random() * top.length)];
+      const cand = NX ? NX.n : top, nextId = cand[Math.floor(Math.random() * cand.length)];
       const nextB = el('a', 'btn go finnext', 'Next exercise →');
       nextB.href = 'e/' + encodeURIComponent(nextId) + '.html';
       const row2 = el('div', 'row finlinks');
@@ -1810,14 +1814,14 @@ function startPlayer() {
         const mk = 'lf-more-' + slug;
         /* on a Volume N page (slug-N whose base exists) ask for Volume N+1 (test 10 Dec) */
         const vm = slug.match(/^(.+)-(\d+)$/);
-        const isVol = !!(vm && window.EXERCISES[vm[1]] && +vm[2] >= 2);
+        const isVol = !!(vm && has(vm[1]) && +vm[2] >= 2);
         const vN = isVol ? +vm[2] + 1 : 2;
         const v2 = (isVol ? vm[1] : slug) + '-' + vN;
-        if (window.EXERCISES[v2]) {
+        if (has(v2)) {
           const go = el('a', 'btn go', `More like this: Volume ${vN} →`); go.href = 'e/' + encodeURIComponent(v2) + '.html'; nextB.remove(); row.append(go);
         }
         const more = el('button', 'btn ghost', `More like this (Volume ${vN})`);
-        if (window.EXERCISES[v2] || ex.ai || ex.mine) more.hidden = true;
+        if (has(v2) || ex.ai || ex.mine) more.hidden = true;
         const note = el('p', 'rule-en', '');
         const thanks = () => { more.hidden = true; note.textContent = `I am working on Volume ${vN} of this exercise, just for you.`; };
         let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
@@ -1835,15 +1839,15 @@ function startPlayer() {
       }
       const pl = new URLSearchParams(location.search).get('pl');
       if (pl) {
-        const ids = (new URLSearchParams(pl).get('p') || '').split(',').map(decodeURIComponent).filter((id) => window.EXERCISES[id]); /* same list as playlist.js, so the done-ticks share one key */
+        const ids = (new URLSearchParams(pl).get('p') || '').split(',').map(decodeURIComponent).filter((id) => NX || window.EXERCISES[id]); /* same list as playlist.js, so the done-ticks share one key */
         const i = ids.indexOf(slug);
         /* tick this step as done when it is finished, not when it is opened (test 10 Dec) */
         if (i > -1) try { const k = plKey(ids); const d = JSON.parse(localStorage.getItem(k) || '{}'); d[slug] = 1; localStorage.setItem(k, JSON.stringify(d)); } catch (e) {}
         all.textContent = '← Back to the playlist'; all.href = 'playlist.html?' + pl;
-        if (i > -1 && i < ids.length - 1 && window.EXERCISES[ids[i + 1]]) {
+        if (i > -1 && i < ids.length - 1) {
           nextB.remove();
           const nx = el('a', 'btn go', 'Next in your playlist →');
-          nx.href = 'play.html?e=' + encodeURIComponent(ids[i + 1]) + '&pl=' + encodeURIComponent(pl);
+          nx.href = lfStepUrl(ids[i + 1], pl);
           row.append(nx);
         }
       }

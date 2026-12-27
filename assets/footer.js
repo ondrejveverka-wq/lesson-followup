@@ -22,11 +22,11 @@
   /* 26 Dec 2026: Czech help for every text that is not an exercise sentence (menus, buttons, tables, teacher page...). Loaded only when the switch is on. */
   function loadCz() {
     if (window.LF_CZ_LOADING) return; window.LF_CZ_LOADING = 1;
-    ['cz-ui-common.js?v=5', 'cz-ui-teacher.js?v=5', 'cz-ui-catalog.js?v=1', 'cz-ui-prose.js?v=2'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=1'] : []).concat(['cz-dom.js?v=9']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
+    ['cz-ui-common.js?v=72c62ae8', 'cz-ui-teacher.js?v=a3f53069', 'cz-ui-catalog.js?v=b9b9da4a', 'cz-ui-prose.js?v=120ba094'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=8c2a5eb7'] : []).concat(['cz-dom.js?v=a9a3533a']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
   }
   if (czOn()) loadCz();
   /* a homework result that could not be sent (no signal) waits in this browser: teacher.js sends it, so load it on any page the student opens next */
-  try { if (/^\[\{/.test(localStorage.getItem('lf-pending') || '')) window.addEventListener('load', function () { if (window.lfTeacher) return; var x = document.createElement('script'); x.src = R + 'assets/teacher.js?v=8'; document.head.append(x); }); } catch (e) {}
+  try { if (/^\[\{/.test(localStorage.getItem('lf-pending') || '')) window.addEventListener('load', function () { if (window.lfTeacher) return; var x = document.createElement('script'); x.src = R + 'assets/teacher.js?v=63325fcf'; document.head.append(x); }); } catch (e) {}
   new MutationObserver(function () { if (document.documentElement.classList.contains('cz-on')) loadCz(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   (function () { var c = document.createElement('style'); c.textContent = '.lfcz{display:none}html.cz-on .lfcz{display:block;color:#7a5a2c;font-size:.93em;margin:2px 0 8px}html.cz-on li>.lfcz{margin-top:3px}html.ecb-night.cz-on .lfcz,html.cz-on.ecb-night .lfcz{color:#d9b968}'; document.head.append(c); })();
   var cols = [
@@ -77,7 +77,7 @@
     'body.present a.lf-acct,body.lfpresent a.lf-acct{display:none!important}@media print{a.lf-acct{display:none!important}}' +
     '@media (max-width:700px){html body .ecb-mode{top:9px!important;bottom:auto!important;left:auto!important;right:10px!important;width:36px!important;height:36px!important;font-size:17px!important;box-shadow:none!important}html body.is-play{position:relative}html body.is-play a.lf-acct,html body.is-play .ecb-mode{position:absolute!important}}';
   /* private visit counts, cookie-free (assets/stats.js, 9 Dec 2026) */
-  if (!window.lfStat) { var gs = document.createElement('script'); gs.src = R + 'assets/stats.js?v=2'; gs.async = true; document.head.append(gs); }
+  if (!window.lfStat) { var gs = document.createElement('script'); gs.src = R + 'assets/stats.js?v=9fad8222'; gs.async = true; document.head.append(gs); }
   /* "Teacher login" chip, or the teacher's first name once signed in (the sign-in is kept in this browser by assets/teacher.js).
      Hidden on links a student gets from a teacher (?h= ?s= ?t= ?pl= ?p=), because students need no account. */
   function chip() {

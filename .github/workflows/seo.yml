@@ -1,10 +1,10 @@
-# Rebuilds the exercise and lesson pages, all.html, sitemap.xml and llms.txt after every push (tools/seo/build.js),
-# so a new exercise gets its own findable page without anyone running anything.
+# Rebuilds everything that is generated after every push to main: the exercise and lesson pages, lists, sitemap.xml, llms.txt and blog
+# (tools/seo/build.js, tools/blog/build.js) and the version stamps "?v=" (tools/stamp.js). Nobody has to run anything by hand.
 name: SEO pages
 on:
   push:
     branches: [main]
-    paths: ['practice/**', 'digital/**', 'tools/seo/**', 'blog/src/**', 'tools/blog/**', '!practice/e/**', '!digital/l/**']
+    paths: ['practice/**', 'digital/**', 'assets/**', 'blog/**', 'start/**', '*.html', '*.js', 'tools/seo/**', 'tools/blog/**', 'tools/stamp.js', '.github/workflows/seo.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,16 +12,21 @@ concurrency: { group: seo-pages, cancel-in-progress: true }
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: node tools/seo/build.js
-      - run: node tools/blog/build.js
-      - name: Commit if anything changed
+      - name: Build, check, save
         run: |
-          git add -A practice/e digital/l practice/all.html practice/topics.html practice/how-it-works.html practice/about.html practice/level-*.html practice/type-*.html practice/topic-*.html practice/catalog.json sitemap.xml llms.txt blog
-          if git diff --cached --quiet; then echo "Nothing to update"; exit 0; fi
           git config user.name "seo-build"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update exercise pages, sitemap and llms.txt"
-          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done; exit 1
+          # If main moved while this was building, start again from the new main: merging generated files only makes conflicts.
+          for i in 1 2 3 4; do
+            node tools/seo/build.js && node tools/blog/build.js && node tools/stamp.js && node tools/check-site.js || exit 1
+            git add -A
+            if git diff --cached --quiet; then echo "Nothing to update"; exit 0; fi
+            git commit -q -m "Update exercise pages, sitemap and llms.txt"
+            git push origin HEAD:main && exit 0
+            sleep 5; git fetch origin main && git reset --hard origin/main
+          done
+          exit 1

@@ -603,3 +603,5 @@ html:not(#z):not(#z) body a.np-level .np-go{animation:npglow 2.6s ease-in-out in
 html:not(#z):not(#z) body a.np-level .lv-long{display:none}
 @media (min-width:821px){html:not(#z):not(#z) body a.np-level .lv-long{display:inline}}
 @media (max-width:560px){html:not(#z):not(#z) body a.np-level{min-height:76px}html:not(#z):not(#z) body a.np-level .np-t{font-size:21px}html:not(#z):not(#z) body a.np-level .np-lvl{width:46px;height:38px}}
+/* 27 Dec 2026: the exercise area keeps its height while the exercise loads, so the footer does not jump down */
+body.is-play #app,#dlapp,#acc{min-height:100vh}
