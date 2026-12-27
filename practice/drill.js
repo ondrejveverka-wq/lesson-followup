@@ -154,7 +154,7 @@
   function advance(item, ok, tap) {
     if (ok) item.step++; else { item.miss = true; state.wrong++; item.step = Math.max(0, item.step - 1); }
     if (item.step < 3) { var pos = ok ? 3 + Math.floor(Math.random() * 3) : 2 + Math.floor(Math.random() * 2); state.queue.splice(Math.min(pos, state.queue.length), 0, item); }
-    else { var p = prog[item.w.k] || { n: 0, t: 0 }; p.n = item.miss ? Math.max(1, (p.n || 1) - 1) : Math.min((p.n || 0) + 1, MAXB); p.t = Date.now() + INT[p.n] * 864e5; prog[item.w.k] = p; save(); }
+    else { var p = prog[item.w.k] || { n: 0, t: 0 }; p.n = item.miss ? Math.max(1, (p.n || 1) - 1) : Math.min((p.n || 0) + 1, MAXB); p.t = Date.now() + INT[p.n] * 864e5; p.u = Math.floor(Date.now() / 1000); prog[item.w.k] = p; save(); }
   }
   /* ---- exercise types (variants) ----
      step 0 (recognise): en>cz pick | listen>cz pick

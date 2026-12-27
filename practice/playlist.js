@@ -154,7 +154,8 @@
     $('#student').hidden = false;
     const t = params.get('t');
     $('#ptitle').textContent = t ? 'Your practice: ' + t : 'Your practice';
-    const key = 'lf-pl-' + ids.join(',');
+    const hwc = /^[a-z0-9]{8}$/.test(params.get('h') || '') ? params.get('h') : '';
+    const key = 'lf-pl-' + ids.join(',') + (hwc ? '|' + hwc : ''); /* same key as plKey in app.js */
     let done = {};
     try { done = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) {}
     const ol = $('#steps');

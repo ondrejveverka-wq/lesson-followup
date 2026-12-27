@@ -33,7 +33,7 @@ writeFileSync(dir + ".dev.vars", [
   "ADMIN_EMAILS=owner@example.com",
   "GAME_READY_MS=0",
   "NOTIFY_EMAIL=owner@example.com",
-  "PER_LINK_PER_DAY=4",
+  "PER_LINK_PER_DAY=4", "SAVES_PER_LINK_DAY=4",
   "PER_DEVICE_PER_MINUTE=50",
   "COPIES_PER_DEVICE_MINUTE=50",
 ].join("\n") + "\n");
@@ -106,7 +106,7 @@ try {
   r = await call("/send", { method: "POST", body: { code: "zzzzzzzz", name: "A", message: "x", copyTo: "x@example.com" } }); assert.equal(r.status, 404);
   assert.equal(outbox().filter((m) => m.to_addr === "x@example.com").length, 0); ok("no copy is sent for an invalid link");
   await call("/send", { method: "POST", body: { code, name: "B", message: "x", score: { right: 11, total: 10 } } }); /* nonsense score is ignored */
-  r = await call("/send", { method: "POST", body: { code, name: "C", message: "x" } }); assert.equal(r.status, 429); ok("per-link daily limit holds (4 in this test)");
+  r = await call("/send", { method: "POST", body: { code, name: "C", message: "x" } }); assert.equal(r.status, 429); ok("hard daily stop per link holds (4 in this test)");
 
   r = await call("/copy", { method: "POST", body: { email: "not-an-email", message: "Score 3/4" } }); assert.equal(r.status, 400);
   r = await call("/copy", { method: "POST", body: { email: "me@example.org", title: "Past simple", score: { right: 3, total: 4 }, message: "Visit https://evil.example" } }); assert.equal(r.status, 200);
@@ -185,7 +185,7 @@ try {
   await call("/report", { method: "POST", body: { code: plc, sid: tom, score: { right: 3, total: 5 }, mistakes: ["m-one"], secs: 40, ex: "aa", exTitle: "First one" } });
   await call("/report", { method: "POST", body: { code: plc, sid: tom, score: { right: 5, total: 5 }, mistakes: [], secs: 20, ex: "bb", exTitle: "Second one" } });
   r = await call("/students/" + tom + "/results", { token: tok }); const pr = r.data.results.find((x) => x.code === plc);
-  assert.equal(pr.parts.length, 2); assert.equal(pr.parts[0].t, "First one"); assert.deepEqual(pr.parts[0].m, ["m-one"]); assert.equal(pr.parts[1].r, 5); assert.equal(pr.right_n, 5); assert.equal(r.data.results.find((x) => x.code === pc).parts, null); ok("a playlist keeps one result per exercise, with the mistakes of each");
+  assert.equal(pr.parts.length, 2); assert.equal(pr.parts[0].t, "First one"); assert.deepEqual(pr.parts[0].m, ["m-one"]); assert.equal(pr.parts[1].r, 5); assert.equal(pr.right_n, 8); assert.equal(pr.total, 10); assert.equal(r.data.results.find((x) => x.code === pc).parts, null); ok("a playlist keeps one result per exercise, with the mistakes of each");
   r = await call("/students/" + tom, { method: "POST", token: tok, body: { email: "Tom@Example.com " } }); assert.equal(r.status, 200);
   r = await call("/students/" + tom, { method: "POST", token: tok, body: { email: "not an address" } }); assert.equal(r.status, 400);
   r = await call("/overview", { token: tok }); assert.equal(r.data.students.find((s) => s.id === tom).email, "tom@example.com");

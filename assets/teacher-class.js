@@ -33,9 +33,9 @@
     var m = (ev.detail && ev.detail.mode) || null;
     setMode(m);
     if (early && early === m) { early = null; return; } /* already loading this */
-    early = null; if ($('tab-c')) $('tab-c').click();
+    early = null; if ($('tab-c')) $('tab-c').click(); /* never skip the load above: when the account answer came before it, the page used to stay on Loading… for ever (27 Dec 2026) */
   });
-  try { var s0 = T.session(); if (s0 && s0.teacher && s0.teacher.mode) { early = s0.teacher.mode; setMode(early); setTimeout(function () { if (early) open(); }, 0); } } catch (e) { /* no saved session */ }
+  try { var s0 = T.session(); if (s0 && s0.teacher && s0.teacher.mode) { early = s0.teacher.mode; setMode(early); setTimeout(open, 0); } } catch (e) { /* no saved session */ }
 
   /* ---------- loading ---------- */
   function loadAll() {
@@ -62,6 +62,11 @@
   function agoP(t) { if (!t) return ''; var m = Math.floor((Date.now() / 1000 - t) / 60); return m < 1 ? 'just now' : m < 60 ? m + (m === 1 ? ' minute ago' : ' minutes ago') : m < 1440 ? Math.floor(m / 60) + (m < 120 ? ' hour ago' : ' hours ago') : ago(t); }
   function ago(t) { if (!t) return ''; var d = Math.floor((Date.now() / 1000 - t) / 86400); return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d + ' days ago'; }
   function mmss(s) { return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+  /* a result in words. have/need = exercises done of a homework with several (server from 27 Dec 2026); total 0 = done, but the exercise has no score (speaking, wheel) */
+  function partly(s) { return !!s && s.need > 1 && s.have < s.need; }
+  function resText(s, r, t) { return partly(s) ? s.have + ' of ' + s.need + ' done' : t ? r + '/' + t : 'done'; }
+  /* after adding a list: tell what happened with names that were already there */
+  function addedText(j) { return j.already ? (j.added ? j.added + ' added. ' : 'Nobody new was added. ') + j.already + ' already on the list.' : ''; }
   function groupName(id) { var g = st.groups.filter(function (x) { return x.id === id; })[0]; return g ? g.name : ''; }
 
   function draw() {
@@ -109,16 +114,17 @@
   function board() {
     var b = st.board; if (!b) return '<p class="fine">Loading…</p>';
     var school = st.mode === 'school';
-    var rows = b.rows.slice().sort(function (a, c) { return (a.done - c.done) || a.name.localeCompare(c.name); });
+    var rows = b.rows.slice().sort(function (a, c) { return (a.done - c.done) || ((a.started ? 1 : 0) - (c.started ? 1 : 0)) || a.name.localeCompare(c.name, 'cs'); });
     var h = '<p class="hello" style="margin:10px 0 4px"><b>' + b.done + '</b> of <b>' + b.total + '</b> did it' + (b.share.avgScore != null ? ' · average ' + b.share.avgScore + '%' : '') + '</p>';
-    if (!b.group) h += '<p class="fine">This link has no class, so you only see students who sent a result. Choose a class in the share dialog to also see who did <i>not</i> do it.</p>';
+    if (b.old) h += '<p class="fine">This homework is older than 90 days. Its results are deleted, so "not yet" does not mean the student did not do it.</p>';
+    if (!b.group && !b.share.student) h += '<p class="fine">This link has no class, so you only see students who sent a result. Choose a class in the share dialog to also see who did <i>not</i> do it.</p>';
     h += '<table><thead><tr><th>Name</th><th>Done</th><th class="num">Score</th><th class="num hide-s">Time</th><th class="hide-s">When</th></tr></thead><tbody>';
     rows.forEach(function (r) {
       var open = st.openStudent === r.id;
       h += '<tr class="brow" data-sid="' + r.id + '" style="cursor:pointer"><td>' + esc(r.name) + (r.outside ? '<small>not in this class</small>' : '') + '</td>' +
-        '<td>' + (r.done ? '<b style="color:#1d7a3c">✓</b>' + (r.attempts > 1 ? ' <small style="display:inline">(' + r.attempts + ' tries)</small>' : '') : '<b style="color:#B3261E">✗ not yet</b>') + '</td>' +
-        '<td class="num">' + (r.done ? r.right + '/' + r.total : '') + '</td><td class="num hide-s">' + (r.done ? mmss(r.secs) : '') + '</td><td class="hide-s">' + (r.done ? ago(r.at) : '') + '</td></tr>';
-      if (open && r.done) h += '<tr><td colspan="5"><small style="display:block">Mistakes:</small>' + (r.mistakes.length ? '<ol style="margin:4px 0 0 18px;padding:0">' + r.mistakes.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ol>' : 'none listed') + '</td></tr>';
+        '<td>' + (r.done ? '<b style="color:#1d7a3c">✓</b>' + (r.attempts > 1 ? ' <small style="display:inline">(' + r.attempts + ' tries)</small>' : '') : r.started ? '<b style="color:#8a5a00">' + r.have + ' of ' + r.need + '</b>' : '<b style="color:#B3261E">✗ not yet</b>') + '</td>' +
+        '<td class="num">' + ((r.done || r.started) && r.total ? r.right + '/' + r.total : '') + '</td><td class="num hide-s">' + (r.done || r.started ? mmss(r.secs) : '') + '</td><td class="hide-s">' + (r.done || r.started ? ago(r.at) : '') + '</td></tr>';
+      if (open && (r.done || r.started)) h += '<tr><td colspan="5"><small style="display:block">Mistakes:</small>' + (r.mistakes.length ? '<ol style="margin:4px 0 0 18px;padding:0">' + r.mistakes.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ol>' : 'none listed') + '</td></tr>';
     });
     h += '</tbody></table>';
     h += '<div class="row" style="margin-top:10px"><button class="tbtn gh" id="copymiss" type="button">Copy names of who did not do it</button><button class="tbtn gh" id="csv" type="button">Download as spreadsheet (CSV)</button></div>';
@@ -143,7 +149,7 @@
         '<td class="num">' + s.done + '</td><td class="hide-s">' + ago(s.last_at) + '</td><td class="num"><a href="#" class="sedit" data-sid="' + s.id + '">Edit</a></td></tr>';
       if (st.detail && st.detail.student.id === s.id) {
         h += '<tr><td colspan="5">' + (st.detail.results.length ? st.detail.results.map(function (r) {
-          return '<div style="margin:0 0 8px"><b>' + esc(r.title) + '</b> · ' + r.right_n + '/' + r.total + ' · ' + ago(r.at) + (r.mistakes.length ? '<small style="display:block">Mistakes: ' + r.mistakes.map(esc).join(' · ') + '</small>' : '') + '</div>';
+          return '<div style="margin:0 0 8px"><b>' + esc(r.title) + '</b> · ' + resText(r, r.right_n, r.total) + ' · ' + ago(r.at) + (r.mistakes.length ? '<small style="display:block">Mistakes: ' + r.mistakes.map(esc).join(' · ') + '</small>' : '') + '</div>';
         }).join('') : '<small>No results in the last 90 days.</small>') + '</td></tr>';
       }
     });
@@ -163,7 +169,7 @@
     on('addn', function () {
       var v = $('names').value; if (!v.trim()) { $('names').focus(); return; }
       $('addn').disabled = true;
-      api('/students', { method: 'POST', body: { names: v, group: st.group || undefined } }).then(function () { return loadAll(); }).then(draw).catch(function (e) { $('addn').disabled = false; $('adderr').textContent = e.message; });
+      api('/students', { method: 'POST', body: { names: v, group: st.group || undefined } }).then(function (j) { return loadAll().then(function () { draw(); var m = addedText(j); if (m) { var d = $('names').closest('details'); if (d) d.open = true; $('adderr').textContent = m; } }); }).catch(function (e) { $('addn').disabled = false; $('adderr').textContent = e.message; });
     });
     var sq = $('sq'); if (sq) sq.oninput = function () { st.q = sq.value; var pos = sq.selectionStart; draw(); var n = $('sq'); n.focus(); n.setSelectionRange(pos, pos); };
     app.querySelectorAll('.brow').forEach(function (tr) { tr.onclick = function () { st.openStudent = st.openStudent === tr.dataset.sid ? '' : tr.dataset.sid; draw(); }; });
@@ -212,7 +218,7 @@
     var b = st.board; if (!b) return;
     var q = function (x) { return '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"'; };
     var lines = [['Name', 'Done', 'Right', 'Total', 'Percent', 'Seconds', 'Tries', 'Date'].map(q).join(',')];
-    b.rows.forEach(function (r) { lines.push([r.name, r.done ? 'yes' : 'no', r.right, r.total, r.done ? Math.round(100 * r.right / r.total) : '', r.secs, r.attempts || '', r.at ? new Date(r.at * 1000).toISOString().slice(0, 10) : ''].map(q).join(',')); });
+    b.rows.forEach(function (r) { lines.push([r.name, r.done ? 'yes' : r.started ? r.have + ' of ' + r.need : 'no', r.right, r.total, r.total ? Math.round(100 * r.right / r.total) : '', r.secs, r.attempts || '', r.at ? new Date(r.at * 1000).toISOString().slice(0, 10) : ''].map(q).join(',')); });
     var blob = new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
     var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'homework-' + (b.share.code || 'results') + '.csv';
     document.body.append(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
@@ -240,7 +246,8 @@
         var LV = ['A1', 'A2', 'B1', 'B2', 'C1'], n = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0 }, from = lv.range === 'week' ? Date.now() / 1000 - 7 * 86400 : lv.range === 'month' ? Date.now() / 1000 - 30 * 86400 : 0;
         (lv.shares || []).forEach(function (s) {
           if (from && s.created < from) return; if (lv.group && s.group !== lv.group) return;
-          var m = String(s.url || '').match(/\/practice\/e\/([^\/?#]+)\.html/) || String(s.url || '').match(/[?&]e=([a-z0-9-]+)/), l = m && by[decodeURIComponent(m[1])], k = l && String(l).match(/^(A1|A2|B1|B2|C1)/); if (k) n[k[1]]++;
+          var m = String(s.url || '').match(/\/practice\/e\/([^\/?#]+)\.html/) || String(s.url || '').match(/[?&]e=([a-z0-9-]+)/), pl = String(s.url || '').match(/playlist\.html\?(?:[^#]*&)?p=([^&#]+)/);
+          (m ? [m[1]] : pl ? pl[1].split(/,|%2C/i) : []).forEach(function (id) { var l = by[decodeURIComponent(id)], k = l && String(l).match(/^(A1|A2|B1|B2|C1)/); if (k) n[k[1]]++; });
         });
         var mx = Math.max.apply(null, LV.map(function (l) { return n[l]; }).concat([1])), tot = LV.reduce(function (a, l) { return a + n[l]; }, 0), top = LV.reduce(function (a, l) { return n[l] > n[a] ? l : a; }, 'A1');
         var h = '<div class="pcard" style="padding:16px 18px"><div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="margin:0;font:700 19px Gelasio,Georgia,serif">Levels of the homework you gave</h3><div class="row" style="gap:6px">';
@@ -268,7 +275,7 @@
     pv.d.cols.forEach(function (c) {
       if (c.created < since) return;
       var x = r.cells[c.code]; if (!x || !x.assigned) return;
-      out.push({ title: c.title, url: c.url, code: c.code, done: !!x.status, status: x.status });
+      out.push({ title: c.title, url: c.url, code: c.code, done: !!x.status && !partly(x.status), part: partly(x.status), status: x.status });
     });
     return out;
   }
@@ -286,10 +293,10 @@
       return plain(r.name + ' ' + (r.nick || '') + ' ' + pgName(r.group_id) + ' ' + (r.note || '')).indexOf(q) >= 0;
     });
     var cmp = {
-      name: function (a, b) { return a.name.localeCompare(b.name); },
-      waiting: function (a, b) { return waiting(b) - waiting(a) || a.name.localeCompare(b.name); },
-      done: function (a, b) { return b.done - a.done || a.name.localeCompare(b.name); },
-      group: function (a, b) { return pgName(a.group_id).localeCompare(pgName(b.group_id)) || a.name.localeCompare(b.name); },
+      name: function (a, b) { return a.name.localeCompare(b.name, 'cs'); },
+      waiting: function (a, b) { return waiting(b) - waiting(a) || a.name.localeCompare(b.name, 'cs'); },
+      done: function (a, b) { return b.done - a.done || a.name.localeCompare(b.name, 'cs'); },
+      group: function (a, b) { return pgName(a.group_id).localeCompare(pgName(b.group_id), 'cs') || a.name.localeCompare(b.name, 'cs'); },
       last: function (a, b) { return (b.last_at || 0) - (a.last_at || 0); }
     }[pv.sort] || null;
     if (cmp) rows.sort(cmp);
@@ -314,14 +321,14 @@
     h += '<label class="plab" style="width:135px">Show<select id="p-f" class="tsel"><option value="all">Everyone</option><option value="waiting"' + (pv.filt === 'waiting' ? ' selected' : '') + '>Homework not done</option><option value="done"' + (pv.filt === 'done' ? ' selected' : '') + '>Homework done</option><option value="none"' + (pv.filt === 'none' ? ' selected' : '') + '>Nothing given this week</option></select></label>';
     h += '<label class="plab" style="width:175px">Sort by<select id="p-s" class="tsel">' + [['name', 'Name A–Z'], ['waiting', 'Most homework waiting'], ['done', 'Most exercises done'], ['group', 'Group'], ['last', 'Last active']].map(function (o) { return '<option value="' + o[0] + '"' + (pv.sort === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>';
     h += '<span class="fine" style="white-space:nowrap">' + rows.length + ' students</span>';
-    h += (pv.group && pv.group !== 'none' ? '<button class="tbtn go" id="p-giveg" type="button">Give homework to ' + esc(pgName(pv.group)) + '</button>' : '') + '<button class="tbtn gh" id="p-csv" type="button">Export to Excel</button><button class="tbtn go" id="p-add" type="button">+ Add student</button></div>';
+    h += (pv.group && pv.group !== 'none' ? '<button class="tbtn go" id="p-giveg" type="button">Give homework to ' + esc(pgName(pv.group)) + '</button><button class="tbtn gh" id="p-gren" type="button">Rename group</button><button class="tbtn gh" id="p-gdel" type="button">Remove group</button>' : '') + '<button class="tbtn gh" id="p-csv" type="button">Export to Excel</button><button class="tbtn go" id="p-add" type="button">+ Add student</button></div>';
     if (pv.adding) h += privAddForm();
     if (!d.cols.length) h += '<p class="fine" style="margin-top:10px">No homework yet. Open an exercise, press <b>Share as homework</b> and choose a student or a group.</p>';
     h += '<div class="pcard"><table class="ptab"><thead><tr><th>Name</th><th class="hide-s">Group</th><th class="hide-s">Note <small style="display:inline;font-weight:400">(click to edit)</small></th><th>Homework for this week</th><th class="hide-s">Done exercises</th><th>History</th></tr></thead><tbody>';
     if (!rows.length) h += '<tr><td colspan="5" class="fine">No student matches.</td></tr>';
     rows.slice(0, 500).forEach(function (r) {
       var hw = weekHw(r), cell = '';
-      hw.forEach(function (x) { cell += '<div style="display:flex;gap:6px;align-items:baseline"><span aria-hidden="true" style="color:' + (x.done ? '#1d7a3c' : '#B3261E') + '">●</span><span>' + exLink(x.url, x.title) + ' · <b>' + (x.done ? 'done ' + x.status.right + '/' + x.status.total : 'not yet') + '</b>' + (x.done ? ' <small style="display:inline">' + agoP(x.status.at) + '</small>' : '') + '</span></div>'; });
+      hw.forEach(function (x) { cell += '<div style="display:flex;gap:6px;align-items:baseline"><span aria-hidden="true" style="color:' + (x.done ? '#1d7a3c' : x.part ? '#C98A00' : '#B3261E') + '">●</span><span>' + exLink(x.url, x.title) + ' · <b>' + (x.done ? 'done' + (x.status.total ? ' ' + x.status.right + '/' + x.status.total : '') : x.part ? x.status.have + ' of ' + x.status.need + ' done' : 'not yet') + '</b>' + (x.status ? ' <small style="display:inline">' + agoP(x.status.at) + '</small>' : '') + '</span></div>'; });
       if (!hw.length) cell = '<span class="fine">nothing this week</span>';
       h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + (r.email ? '<small>' + esc(r.email) + '</small>' : '') + '</td>' +
         '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s pnote" data-id="' + r.id + '" style="cursor:text" title="Click to edit the note">' + (r.note ? esc(r.note.slice(0, 80)) : '<span class="fine">+ note</span>') + '</td>' +
@@ -353,7 +360,7 @@
     h += '<details style="margin-top:16px;border-top:2px solid #E6DDC3;padding-top:8px"><summary class="plab" style="cursor:pointer">Edit, merge or delete this student</summary><div class="row" style="gap:8px;flex-wrap:wrap;margin-top:8px"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname"><input class="tin e-g" type="text" list="p-gl" value="' + esc(pgName(r.group_id)) + '" placeholder="Group" maxlength="60" aria-label="Group"><input class="tin e-e" type="email" value="' + esc(r.email || '') + '" placeholder="E-mail (optional)" maxlength="254" aria-label="E-mail (optional)"></div>' + groupOptions() +
       '<textarea class="tin e-o" rows="3" style="width:100%;box-sizing:border-box;margin-top:8px" placeholder="Note" maxlength="500" aria-label="Note">' + esc(r.note || '') + '</textarea>' +
       '<div class="row" style="margin-top:8px"><button class="tbtn go" id="pm-save" type="button">Save</button><button class="tbtn gh" id="pm-del" type="button">Delete student</button></div>' +
-      '<details style="margin-top:8px"><summary class="fine">Same person twice? Merge</summary><div class="row" style="gap:8px;margin-top:6px"><select class="tsel e-m">' + pv.d.students.filter(function (x) { return x.id !== r.id; }).map(function (x) { return '<option value="' + x.id + '">' + esc(x.name) + '</option>'; }).join('') + '</select><button class="tbtn gh" id="pm-merge" type="button">Merge into this one</button></div><p class="fine">The student you choose is removed; their results move to ' + esc(r.name) + '.</p></details>';
+      '<details style="margin-top:8px"><summary class="fine">Same person twice? Merge</summary><div class="row" style="gap:8px;margin-top:6px"><select class="tsel e-m">' + pv.d.students.filter(function (x) { return x.id !== r.id; }).map(function (x) { return '<option value="' + x.id + '">' + esc(x.name + (x.group_id ? ' (' + pgName(x.group_id) + ')' : '')) + '</option>'; }).join('') + '</select><button class="tbtn gh" id="pm-merge" type="button">Merge into this one</button></div><p class="fine">The student you choose is removed; their results and homework links move to ' + esc(r.name) + '.</p></details>';
     return h + '</details></div></div>';
   }
   function loadHist() {
@@ -366,7 +373,7 @@
       j.results.forEach(function (x) { if (!seen[x.code]) items.push({ at: x.at, g: { code: x.code, title: x.title, url: x.url, created_at: 0 }, r: x }); });
       items.sort(function (a, b) { return ((b.g.created_at || b.at) - (a.g.created_at || a.at)); });
       if (!items.length) { el.textContent = 'No homework given to this student yet.'; return; }
-      var nDone = items.filter(function (it) { return it.r; }).length;
+      var nDone = items.filter(function (it) { return it.r && !partly(it.r); }).length;
       var sum = '<div style="margin-bottom:6px"><b>' + items.length + '</b> given · <b style="color:#1d7a3c">' + nDone + '</b> done · <b style="color:#B3261E">' + (items.length - nDone) + '</b> not done</div>';
       el.innerHTML = sum + items.map(function (it) {
         var x = it.r, g = it.g, when = function (t) { return new Date(t * 1000).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); };
@@ -375,13 +382,13 @@
         if (x.parts && x.parts.length) {
           /* playlist: one block per exercise the student finished */
           var cnt = 0; try { cnt = (new URL(g.url, location.href).searchParams.get('p') || '').split(',').filter(Boolean).length; } catch (e) {}
-          return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b>' + x.parts.length + (cnt ? ' of ' + cnt : '') + ' exercises done</b></div><small>last ' + when(x.at) + ' · ' + agoP(x.at) + (g.created_at ? ' · given ' + ago(g.created_at) : '') + '</small>' +
+          return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b>' + x.parts.length + (cnt ? ' of ' + cnt : '') + ' exercises done' + (x.total ? ' · ' + x.right_n + '/' + x.total : '') + '</b></div><small>last ' + when(x.at) + ' · ' + agoP(x.at) + (g.created_at ? ' · given ' + ago(g.created_at) : '') + '</small>' +
             x.parts.map(function (q) {
               var r = { right_n: q.r, total: q.n, mistakes: q.m || [] };
-              return '<div style="margin:6px 0 0 10px;padding-left:10px;border-left:3px solid #F5C842"><div class="row" style="justify-content:space-between"><span>' + exLink(new URL('practice/play.html?e=' + encodeURIComponent(q.ex), location.href).href, q.t) + '</span><b style="color:' + (q.r === q.n ? '#1d7a3c' : '#0E1A33') + '">' + q.r + '/' + q.n + '</b></div><small>' + when(q.at) + (q.s ? ' · ' + Math.round(q.s / 60 * 10) / 10 + ' min' : '') + '</small>' + mist(r) + '</div>';
+              return '<div style="margin:6px 0 0 10px;padding-left:10px;border-left:3px solid #F5C842"><div class="row" style="justify-content:space-between"><span>' + exLink(new URL('practice/play.html?e=' + encodeURIComponent(q.ex), location.href).href, q.t) + '</span><b style="color:' + (q.r === q.n ? '#1d7a3c' : '#0E1A33') + '">' + (q.n ? q.r + '/' + q.n : 'done') + '</b></div><small>' + when(q.at) + (q.s ? ' · ' + Math.round(q.s / 60 * 10) / 10 + ' min' : '') + '</small>' + mist(r) + '</div>';
             }).join('') + '</div>';
         }
-        return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b style="color:' + (x.right_n === x.total ? '#1d7a3c' : '#0E1A33') + '">' + x.right_n + '/' + x.total + '</b></div><small>done ' + when(x.at) + ' · ' + agoP(x.at) + (g.created_at ? ' · given ' + ago(g.created_at) : '') + (x.secs ? ' · ' + Math.round(x.secs / 60 * 10) / 10 + ' min' : '') + '</small>' +
+        return '<div style="padding:8px 0;border-top:1px solid #E6DDC3"><div class="row" style="justify-content:space-between"><span>' + exLink(g.url, g.title) + '</span><b style="color:' + (x.right_n === x.total ? '#1d7a3c' : '#0E1A33') + '">' + (x.total ? x.right_n + '/' + x.total : 'done') + '</b></div><small>done ' + when(x.at) + ' · ' + agoP(x.at) + (g.created_at ? ' · given ' + ago(g.created_at) : '') + (x.secs ? ' · ' + Math.round(x.secs / 60 * 10) / 10 + ' min' : '') + '</small>' +
           mist(x) + '</div>';
       }).join('');
     }).catch(function (e) { var el = $('pm-hist'); if (el) el.textContent = 'The history could not be loaded' + (e && e.message ? ': ' + e.message : '') + '. Close this and open it again.'; });
@@ -402,7 +409,7 @@
     rm = { st: st, lang: lang, teacher: nm.split(' ')[0] || '', missing: [], link: '', msgEdited: false, msg: '', busy: true, status: 'Getting the student page…' };
     pv.modal = ''; privDraw(); document.addEventListener('keydown', remindKey); remindDraw();
     Promise.all([api('/students/' + id + '/results'), api('/students/' + id + '/link', { method: 'POST', body: {} })]).then(function (a) {
-      var done = {}; a[0].results.forEach(function (x) { done[x.code] = 1; });
+      var done = {}; a[0].results.forEach(function (x) { if (!partly(x)) done[x.code] = 1; });
       rm.missing = (a[0].given || []).filter(function (g) { return !done[g.code]; }).map(function (g) { return g.title; });
       var base = location.href.replace(/[#?].*$/, '').replace(/[^/]*$/, '');
       rm.link = base + 'homework.html?t=' + a[1].token; rm.busy = false; rm.status = ''; remindDraw();
@@ -549,16 +556,19 @@
     var L = LANG[gv.lang], base = location.href.replace(/[#?].*$/, '').replace(/[^/]*$/, ''), ids = gv.picks.map(function (x) { return x.i; });
     var o = gv.picks.length === 1
       ? { kind: 'exercise', title: gv.picks[0].t, url: base + 'practice/play.html?e=' + encodeURIComponent(ids[0]) }
-      : { kind: 'playlist', title: 'Playlist: ' + L.pl, url: base + 'practice/playlist.html?p=' + ids.map(encodeURIComponent).join(',') + '&t=' + encodeURIComponent(L.pl) };
+      : { kind: 'playlist', title: gv.picks.map(function (x) { return x.t; }).join(' + ').slice(0, 150), url: base + 'practice/playlist.html?p=' + ids.map(encodeURIComponent).join(',') + '&t=' + encodeURIComponent(L.pl) };
     o.label = '';
     if (gv.target === 'student' && gv.st) o.student = gv.st.id; else if (gv.gid) o.group = gv.gid; else { gv.status = 'Choose who it is for.'; giveDraw(); return; }
     var win = null; if (how === 'gmail') { try { win = window.open('', '_blank'); } catch (e) {} } /* opened now, filled after the link exists, so the browser does not block it */
     gv.busy = true; gv.status = 'Making the link…'; var msg = gv.msg;
     try { localStorage.setItem('lf-mailpref', how); } catch (e) {}
-    T.createShare(o).then(function (j) {
+    /* pressing a second button (Gmail, then Copy) sends the same link again, it does not give the homework twice */
+    var key = [o.url, o.student || '', o.group || ''].join('|');
+    (gv.made && gv.made.key === key ? Promise.resolve(gv.made.j) : T.createShare(o)).then(function (j) {
+      gv.made = { key: key, j: j };
       var rc = giveMail(), u = new URL(o.url); u.searchParams.set('h', j.share.code);
       var text = msg.indexOf('[link]') >= 0 ? msg.replace('[link]', u.href) : msg + '\n' + u.href, subj = L.subject;
-      gv.busy = false; privOpen();
+      gv.busy = false; lv.shares = null; /* the chart of levels reads the links again */ privOpen();
       var done = function (t) { gv.status = t; giveDraw(); };
       if (how === 'copy') {
         if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done('Copied. Paste it into your mail or chat. The link is saved, so results will show up here.'); }, function () { done('Could not copy. Select the message and copy it yourself.'); });
@@ -598,7 +608,7 @@
     });
     on('a-many', function () {
       var v = $('a-list').value; if (!v.trim()) return;
-      api('/students', { method: 'POST', body: { names: v, groupName: $('a-g').value } }).then(function () { pv.adding = false; return privOpen(); }).catch(function (e) { $('a-err').textContent = e.message; });
+      api('/students', { method: 'POST', body: { names: v, groupName: $('a-g').value } }).then(function (j) { var m = addedText(j); if (j.added) pv.adding = false; return j.added ? privOpen().then(function () { if (m) alert(m); }) : ($('a-err').textContent = m); }).catch(function (e) { $('a-err').textContent = e.message; });
     });
     app.querySelectorAll('.exl').forEach(function (a) { a.onclick = function (e) { e.stopPropagation(); }; });
     app.querySelectorAll('.prem').forEach(function (b) { b.onclick = function (e) { e.stopPropagation(); remindOpen(b.dataset.id); }; });
@@ -622,12 +632,17 @@
         api('/students/' + other + '/merge', { method: 'POST', body: { into: pv.modal } }).then(function () { pv.modal = ''; return privOpen(); }).catch(function (e) { alert(e.message); });
       });
     }
+    on('p-gren', function () { var n = prompt('New name', pgName(pv.group)); if (n && n.trim()) api('/groups/' + pv.group, { method: 'POST', body: { name: n } }).then(privOpen).catch(function (e) { alert(e.message); }); });
+    on('p-gdel', function () {
+      var b = $('p-gdel'); if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Really? The students stay, links given to the group stop working'; return; }
+      api('/groups/' + pv.group, { method: 'POST', body: { remove: true } }).then(function () { pv.group = ''; return privOpen(); }).catch(function (e) { b.textContent = e.message; });
+    });
     on('p-giveg', function () { giveOpen({ group: pv.group }); });
     on('p-csv', function () {
       var qv = function (x) { return '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"'; };
       var lines = [['Name', 'Nickname', 'E-mail', 'Group', 'Note', 'Homework this week', 'Exercises done', 'Last active'].map(qv).join(',')];
       privRows().forEach(function (r) {
-        var hw = weekHw(r).map(function (x) { return x.title + ': ' + (x.done ? 'done ' + x.status.right + '/' + x.status.total : 'not yet'); }).join('; ');
+        var hw = weekHw(r).map(function (x) { return x.title + ': ' + (x.done ? 'done' + (x.status.total ? ' ' + x.status.right + '/' + x.status.total : '') : x.part ? x.status.have + ' of ' + x.status.need + ' done' : 'not yet'); }).join('; ');
         lines.push([r.name, r.nick, r.email || '', pgName(r.group_id), r.note, hw, r.done, r.last_at ? new Date(r.last_at * 1000).toISOString().slice(0, 10) : ''].map(qv).join(','));
       });
       var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' })); a.download = 'students.csv';

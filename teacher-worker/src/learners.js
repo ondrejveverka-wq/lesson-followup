@@ -15,12 +15,17 @@ const DAY = 86400, SESSION_DAYS = 90, MAX_BYTES = 120000;
 const hex = (b) => [...b].map((x) => x.toString(16).padStart(2, "0")).join("");
 const sha256 = async (s) => hex(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s))));
 
+/* u = when it last changed (unix seconds) */
+const stampBy = (max) => (v) => { const n = Math.floor(Number(v) || 0); return n > 0 ? Math.min(n, max) : 0; };
+const GONE_MAX = 400;
+
 /* keeps only the fields we expect, with sane sizes */
-export function cleanData(d) {
+export function cleanData(d, now = 4102444800) { /* now: nothing may come from the future, or a phone with a wrong clock would win for ever */
+  const stamp = stampBy(now);
   d = d && typeof d === "object" ? d : {};
   const str = (s, n) => String(s == null ? "" : s).replace(/[\u0000-\u001F\u007F<>]/g, "").slice(0, n);
   const days = (Array.isArray(d.days) ? d.days : []).filter((x) => /^\d{4}-\d{2}-\d{2}$/.test(x)).slice(-400);
-  const words = (Array.isArray(d.words) ? d.words : []).slice(0, 300).map((w) => ({ w: str(w && w.w, 80), d: str(w && w.d, 300), cz: str(w && w.cz, 120), f: str(w && w.f, 80), n: Math.max(0, Math.min(9, Number(w && w.n) | 0)), t: Number(w && w.t) || 0 })).filter((w) => w.w);
+  const words = (Array.isArray(d.words) ? d.words : []).slice(0, 300).map((w) => ({ w: str(w && w.w, 80), d: str(w && w.d, 300), cz: str(w && w.cz, 120), f: str(w && w.f, 80), n: Math.max(0, Math.min(9, Number(w && w.n) | 0)), t: Number(w && w.t) || 0, ...(stamp(w && w.u) ? { u: stamp(w.u) } : {}) })).filter((w) => w.w);
   const mistakes = (Array.isArray(d.mistakes) ? d.mistakes : []).filter((x) => /^[a-z0-9-]{1,80}$/.test(x)).slice(0, 30);
   /* which name on a teacher's class list this student is (per class), so a new device does not ask again; and the typed name */
   const who = {}; const src = d.who && typeof d.who === "object" ? d.who : {};
@@ -28,17 +33,25 @@ export function cleanData(d) {
   const done = (Array.isArray(d.done) ? d.done : []).filter((x) => /^[a-z0-9-]{1,80}\|\d{4}-\d{2}-\d{2}$/.test(x)).slice(-600);
   /* Word Drill progress: word -> [beans 1-4, due day (days since 1970)]; at most 1200 words */
   const drill = {}; const ds = d.drill && typeof d.drill === "object" && !Array.isArray(d.drill) ? d.drill : {};
-  for (const k of Object.keys(ds).slice(0, 1200)) { const v = ds[k]; if (/^[a-z0-9' -]{1,40}$/.test(k) && Array.isArray(v)) drill[k] = [Math.max(0, Math.min(4, Number(v[0]) | 0)), Math.max(0, Math.min(99999, Number(v[1]) | 0))]; }
-  return { days, words, mistakes, who, drill, name: str(d.name, 60), done, my: /^[a-z0-9]{20}$/.test(String(d.my || "")) ? String(d.my) : "" };
+  for (const k of Object.keys(ds).slice(0, 1200)) { const v = ds[k]; if (/^[a-z0-9' -]{1,40}$/.test(k) && Array.isArray(v)) drill[k] = [Math.max(0, Math.min(4, Number(v[0]) | 0)), Math.max(0, Math.min(99999, Number(v[1]) | 0)), ...(stamp(v[2]) ? [stamp(v[2])] : [])]; }
+  /* what the student removed on purpose: "w:word" or "m:exercise" -> [when, 0 = removed / 1 = added again]. Without it a removed word comes back from the other device. */
+  const gone = {}; const gs = d.gone && typeof d.gone === "object" && !Array.isArray(d.gone) ? d.gone : {};
+  for (const k of Object.keys(gs)) { const v = gs[k]; if (/^[wm]:.{1,80}$/.test(k) && !/[<>]/.test(k) && Array.isArray(v) && stamp(v[0])) gone[k] = [stamp(v[0]), v[1] ? 1 : 0]; }
+  return { days, words, mistakes, who, drill, gone: newestGone(gone), name: str(d.name, 60), done, my: /^[a-z0-9]{20}$/.test(String(d.my || "")) ? String(d.my) : "" };
 }
 
-/* A second device that saves before it has downloaded must not wipe what the first one saved: the server keeps the union (the browser already merges this way, so nothing is lost that was meant to stay). */
+function newestGone(g) { const k = Object.keys(g); if (k.length <= GONE_MAX) return g; const o = {}; k.sort((a, b) => g[b][0] - g[a][0]).slice(0, GONE_MAX).forEach((x) => (o[x] = g[x])); return o; }
+
+/* A second device that saves before it has downloaded must not wipe what the first one saved, so the server puts both together (the browser does the same in assets/progress.js, keep them alike).
+   For one word the LATER change wins (also when it went down: "Again"); without a time (older data) the higher step wins. What was removed on purpose stays removed. */
 export function mergeData(a, b) {
-  const w = new Map(); for (const x of [...a.words, ...b.words]) { const k = String(x.w || "").trim().toLowerCase(); if (!k) continue; const o = w.get(k); if (!o || (x.n || 0) > (o.n || 0)) w.set(k, x); }
-  const drill = { ...a.drill }; for (const k of Object.keys(b.drill || {})) { const x = drill[k], y = b.drill[k]; drill[k] = !x || y[0] > x[0] || (y[0] === x[0] && y[1] >= x[1]) ? y : x; }
+  const gone = { ...(a.gone || {}) }; for (const k of Object.keys(b.gone || {})) if (!gone[k] || b.gone[k][0] >= gone[k][0]) gone[k] = b.gone[k];
+  const kept = (k) => !gone[k] || gone[k][1] === 1;
+  const w = new Map(); for (const x of [...a.words, ...b.words]) { const k = String(x.w || "").trim().toLowerCase(); if (!k || !kept("w:" + k)) continue; const o = w.get(k); if (!o || ((x.u || 0) !== (o.u || 0) ? (x.u || 0) > (o.u || 0) : (x.n || 0) > (o.n || 0))) w.set(k, x); }
+  const drill = { ...a.drill }; for (const k of Object.keys(b.drill || {})) { const x = drill[k], y = b.drill[k]; drill[k] = !x || ((x[2] || 0) !== (y[2] || 0) ? (y[2] || 0) > (x[2] || 0) : y[0] > x[0] || (y[0] === x[0] && y[1] >= x[1])) ? y : x; }
   return {
-    days: [...new Set([...a.days, ...b.days])].sort().slice(-400), words: [...w.values()].slice(0, 300), mistakes: [...new Set([...b.mistakes, ...a.mistakes])].slice(0, 30),
-    who: { ...a.who, ...b.who }, drill, name: b.name || a.name, done: [...new Set([...a.done, ...b.done])].slice(-600), my: b.my || a.my,
+    days: [...new Set([...a.days, ...b.days])].sort().slice(-400), words: [...w.values()].slice(0, 300), mistakes: [...new Set([...b.mistakes, ...a.mistakes])].filter((x) => kept("m:" + x)).slice(0, 30),
+    who: { ...a.who, ...b.who }, drill, gone: newestGone(gone), name: b.name || a.name, done: [...new Set([...a.done, ...b.done])].slice(-600), my: b.my || a.my,
   };
 }
 
@@ -60,8 +73,10 @@ export async function handleLearners(req, env, p, M, h) {
 
   const m = (req.headers.get("Authorization") || "").match(/^Bearer ([a-f0-9]{64})$/);
   const hash = m ? await sha256(m[1]) : "";
-  const me = m ? await env.DB.prepare("SELECT l.* FROM learner_sessions s JOIN learners l ON l.id = s.learner_id WHERE s.token_hash = ?1 AND s.expires_at > ?2").bind(hash, t).first() : null;
+  const me = m ? await env.DB.prepare("SELECT l.*, s.expires_at AS session_expires FROM learner_sessions s JOIN learners l ON l.id = s.learner_id WHERE s.token_hash = ?1 AND s.expires_at > ?2").bind(hash, t).first() : null;
   if (!me) return fail(req, env, 401, "Please sign in.");
+  /* whoever keeps practising stays signed in: a session more than half used is renewed */
+  if (me.session_expires < t + (SESSION_DAYS / 2) * DAY) await env.DB.prepare("UPDATE learner_sessions SET expires_at = ?1 WHERE token_hash = ?2").bind(t + SESSION_DAYS * DAY, hash).run();
 
   if (p === "/learner/me" && M === "GET") return json(req, env, { learner: { name: me.name, email: me.email } });
   if (p === "/learner/me" && M === "DELETE") {
@@ -75,7 +90,7 @@ export async function handleLearners(req, env, p, M, h) {
     if (await bump(env, "ldata:" + me.id + ":" + Math.floor(now() / 60), 120) > 30) return fail(req, env, 429, "Too many saves. Wait a minute.");
     const b = await body(req);
     let old = {}; try { old = cleanData(JSON.parse(me.data || "{}")); } catch { old = {}; }
-    const s = JSON.stringify(mergeData(old, cleanData(b.data)));
+    const s = JSON.stringify(mergeData(old, cleanData(b.data, t)));
     if (s.length > MAX_BYTES) return fail(req, env, 413, "Too much data.");
     await env.DB.prepare("UPDATE learners SET data = ?1, data_at = ?2 WHERE id = ?3").bind(s, t, me.id).run();
     return json(req, env, { ok: true });

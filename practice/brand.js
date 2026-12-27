@@ -6,7 +6,7 @@
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
   /* progress.js: asks the browser to keep the data, counts days, optional account sync (26 Dec 2026) */
-  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=94b7bdd8', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
+  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=9666df85', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
   var mk = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
   /* Practice is already dark: the site-wide dark-mode filter would invert it to a pale, unreadable page (9 Dec fix). */
@@ -30,8 +30,13 @@
   function czOn() { return S.get('lf-cz', '0') === '1'; }
   function applyCz() { document.documentElement.classList.toggle('cz-on', czOn()); }
   applyCz();
+  /* the line is Czech only when its own words are: a Czech translation inside it (.czline) does not count, and lines with people's names (a homework for Šárka) are never hidden */
+  function enOf(n) {
+    if (!n.querySelector('.czline,.lfz')) return n.textContent || '';
+    var c = n.cloneNode(true); c.querySelectorAll('.czline,.lfz').forEach(function (x) { x.remove(); }); return c.textContent || '';
+  }
   function markCz(root) {
-    (root || document).querySelectorAll('.hint,.meta,.rule-en,.sub').forEach(function (n) { n.classList.toggle('czh', CZ.test(n.textContent || '')); });
+    (root || document).querySelectorAll('.hint,.meta,.rule-en,.sub').forEach(function (n) { n.classList.toggle('czh', !n.matches('.hwnote,#hwnote,.hwsaved,.cz-skip') && CZ.test(enOf(n))); });
   }
   window.lfCzButton = function () {
     var b = mk('button', 'btn ghost czbtn'); b.type = 'button';
@@ -171,6 +176,9 @@
   var INT = [1, 3, 7, 21, 45];
   function wget() { var a = jget('lf-words', []); return Array.isArray(a) ? a : []; }
   function wsave(a) { S.set('lf-words', JSON.stringify(a.slice(0, 300))); if (window.lfSync) window.lfSync.changed(); }
+  /* what was removed on purpose (0) or added again (1), so another device does not bring it back at the next sync (assets/progress.js, server learners.js) */
+  function nowS() { return Math.floor(Date.now() / 1000); }
+  function gone(k, on) { var g = jget('lf-gone', {}) || {}; if (on && !g[k]) return; g[k] = [nowS(), on]; var ks = Object.keys(g); if (ks.length > 400) { ks.sort(function (a, b) { return g[a][0] - g[b][0]; }); ks.slice(0, ks.length - 400).forEach(function (x) { delete g[x]; }); } S.set('lf-gone', JSON.stringify(g)); }
   function wkey(w) { return String(w || '').trim().toLowerCase(); }
   function startOfToday() { return new Date(dkey(Date.now()) + 'T00:00:00').getTime(); }
   function nextStep(x, g) { return g === 'again' ? 0 : Math.min((x.n || 0) + (g === 'easy' ? 2 : 1), INT.length - 1); }
@@ -181,14 +189,14 @@
       w = String(w || '').trim(); if (!w) return false;
       var a = wget(), i = a.findIndex(function (x) { return wkey(x.w) === wkey(w); });
       if (i > -1) { if (!a[i].d && d) { a[i].d = d; wsave(a); } return false; }
-      a.unshift({ w: w, d: d || '', cz: cz || '', f: from || '', n: 0, t: Date.now() }); wsave(a); return true;
+      a.unshift({ w: w, d: d || '', cz: cz || '', f: from || '', n: 0, t: Date.now(), u: nowS() }); gone('w:' + wkey(w), 1); wsave(a); return true;
     },
-    remove: function (w) { wsave(wget().filter(function (x) { return wkey(x.w) !== wkey(w); })); },
+    remove: function (w) { gone('w:' + wkey(w), 0); wsave(wget().filter(function (x) { return wkey(x.w) !== wkey(w); })); },
     due: function () { var now = Date.now(); return wget().filter(function (x) { return x.t <= now; }); },
     days: function (x, g) { return INT[nextStep(x, g)]; },
     grade: function (w, g) {
       var a = wget(), x = a.find(function (y) { return wkey(y.w) === wkey(w); }); if (!x) return;
-      x.n = nextStep(x, g); x.t = startOfToday() + INT[x.n] * 864e5; wsave(a);
+      x.n = nextStep(x, g); x.t = startOfToday() + INT[x.n] * 864e5; x.u = nowS(); wsave(a);
     }
   };
   window.lfProgress = {
@@ -201,7 +209,7 @@
       if (s.last !== today) { var sn = streakNow(); s.n = sn ? sn + 1 : 1; s.last = today; S.set('lf-streak', JSON.stringify(s)); }
       if (ds.indexOf(today) < 0) { ds.push(today); S.set('lf-days', JSON.stringify(ds.slice(-400))); }
       var m = jget('lf-mistakes', []).filter(function (x) { return x !== slug; });
-      if (sc && sc.total && sc.wrong > 0) m.unshift(slug);
+      if (sc && sc.total && sc.wrong > 0) { m.unshift(slug); gone('m:' + slug, 1); } else gone('m:' + slug, 0);
       S.set('lf-mistakes', JSON.stringify(m.slice(0, 30)));
       if (window.lfSync) { if (window.lfSync.doneLog) window.lfSync.doneLog(slug); window.lfSync.changed(); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
     }
