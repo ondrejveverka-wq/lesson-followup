@@ -325,7 +325,7 @@
       if (!hw.length) cell = '<span class="fine">nothing this week</span>';
       h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + (r.email ? '<small>' + esc(r.email) + '</small>' : '') + '</td>' +
         '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s pnote" data-id="' + r.id + '" style="cursor:text" title="Click to edit the note">' + (r.note ? esc(r.note.slice(0, 80)) : '<span class="fine">+ note</span>') + '</td>' +
-        '<td>' + cell + '</td><td class="hide-s"><b>' + r.done + '</b> ' + (r.done === 1 ? 'exercise' : 'exercises') + (r.last_at ? '<small>last: ' + ago(r.last_at) + '</small>' : '') + '</td><td><button class="tbtn gh phist" type="button" style="padding:5px 12px;font-size:14px">History</button>' + (waiting(r) ? ' <button class="tbtn gh prem" type="button" data-id="' + r.id + '" style="padding:5px 12px;font-size:14px">Remind</button>' : '') + '</td></tr>';
+        '<td>' + cell + '</td><td class="hide-s"><b>' + r.done + '</b> ' + (r.done === 1 ? 'exercise' : 'exercises') + (r.last_at ? '<small>last: ' + ago(r.last_at) + '</small>' : '') + '</td><td><div class="pact"><button class="tbtn gh phist" type="button">History</button>' + (waiting(r) ? '<button class="tbtn gh prem" type="button" data-id="' + r.id + '">Remind</button>' : '') + '</div></td></tr>';
     });
     h += '</tbody></table></div>' + (rows.length > 500 ? '<p class="fine">Showing 500. Search to narrow it.</p>' : '');
     h += '<p class="fine" style="margin-top:14px">Results are kept for 90 days and then deleted; students and notes stay until you delete them. Mode: private · <a href="#" id="p-sw">switch to school (beta)</a></p>';
