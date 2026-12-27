@@ -43,6 +43,12 @@ const step = () => {
     const t = open.firstChild.textContent, mate = ex.pairs.flatMap(([a, c]) => [[a, c], [c, a]]).filter(([a]) => a === t).map(([, c]) => c);
     const b = shut.find((c) => mate.includes(window.seen_.get(c))) || shut.find((c) => !window.seen_.has(c)) || shut[0]; b.click(); window.seen_.set(b, b.firstChild.textContent); return 'tap';
   }
+  if (ex.type === 'match' && Math.random() < 0.8) { /* a wrong pair now and then */
+    const left = btns.filter((b) => b.matches('.tile:not(.done)')), one = left.find((b) => b.matches('.sel'));
+    if (left.length && !one) return click(left[0]);
+    const t = one && one.firstChild.textContent, mate = ex.pairs.flatMap(([a, c]) => [[a, c], [c, a]]).filter(([a]) => a === t).map(([, c]) => c);
+    const b = one && left.find((x) => x !== one && mate.includes(x.firstChild.textContent)); if (b) return click(b);
+  }
   if (ex.type === 'sort') {
     const chip = btns.find((b) => b._c && !b.classList.contains('placed')); if (!chip) return 'nothing';
     if (!chip.classList.contains('sel')) chip.click();
@@ -83,7 +89,7 @@ const step = () => {
         const wide = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (wide > 1) bad(`page is ${wide} px wider than the screen`);
         if (await p.evaluate(() => EXERCISES[EX_SLUG].type) === 'wheel') { await p.locator('.playstage button.big').click(); await p.waitForTimeout(500); await p.close(); continue; } /* a wheel has no end */
         const t0 = Date.now(); let low = 0, last = '', shot = false, dead = 0;
-        for (let i = 0; Date.now() - t0 < 20000 && last !== 'finished' && dead < 60; i++) {
+        for (let i = 0; Date.now() - t0 < 40000 && last !== 'finished' && dead < 60; i++) {
           last = await p.evaluate(step); if (last === 'low') low++; dead = last === 'nothing' ? dead + 1 : 0;
           await p.waitForTimeout(last === 'nothing' ? 100 : 35);
           if (shots && !shot && i >= 1) { shot = true; await p.waitForTimeout(300); await p.screenshot({ path: `${shots}/${size}-${k}-2.png` }); }
