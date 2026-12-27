@@ -7,7 +7,7 @@
      PUT    /learner/data    {data}              -> {ok}   (the browser merges before it sends; the server keeps what it gets)
      DELETE /learner/me                          -> {ok}   deletes the account and its data
      POST   /learner/logout                      -> {ok}
-   Only the progress blob is stored (days practised, saved words, mistake slugs). No results, no answers. */
+   Only the progress blob is stored (days practised, saved words, mistake slugs, level). No results, no answers. */
 import { verifyGoogleIdToken } from "./google.js";
 
 const DAY = 86400, SESSION_DAYS = 90, MAX_BYTES = 120000;
@@ -37,7 +37,9 @@ export function cleanData(d, now = 4102444800) { /* now: nothing may come from t
   /* what the student removed on purpose: "w:word" or "m:exercise" -> [when, 0 = removed / 1 = added again]. Without it a removed word comes back from the other device. */
   const gone = {}; const gs = d.gone && typeof d.gone === "object" && !Array.isArray(d.gone) ? d.gone : {};
   for (const k of Object.keys(gs)) { const v = gs[k]; if (/^[wm]:.{1,80}$/.test(k) && !/[<>]/.test(k) && Array.isArray(v) && stamp(v[0])) gone[k] = [stamp(v[0]), v[1] ? 1 : 0]; }
-  return { days, words, mistakes, who, drill, gone: newestGone(gone), name: str(d.name, 60), done, my: /^[a-z0-9]{20}$/.test(String(d.my || "")) ? String(d.my) : "" };
+  return { days, words, mistakes, who, drill, gone: newestGone(gone), name: str(d.name, 60), done, my: /^[a-z0-9]{20}$/.test(String(d.my || "")) ? String(d.my) : "",
+    /* the level from the level test: [level, when] */
+    level: Array.isArray(d.level) && /^(A1|A2|B1|B2|C1)$/.test(d.level[0]) && stamp(d.level[1]) ? [d.level[0], stamp(d.level[1])] : null };
 }
 
 function newestGone(g) { const k = Object.keys(g); if (k.length <= GONE_MAX) return g; const o = {}; k.sort((a, b) => g[b][0] - g[a][0]).slice(0, GONE_MAX).forEach((x) => (o[x] = g[x])); return o; }
@@ -52,6 +54,7 @@ export function mergeData(a, b) {
   return {
     days: [...new Set([...a.days, ...b.days])].sort().slice(-400), words: [...w.values()].slice(0, 300), mistakes: [...new Set([...b.mistakes, ...a.mistakes])].filter((x) => kept("m:" + x)).slice(0, 30),
     who: { ...a.who, ...b.who }, drill, gone: newestGone(gone), name: b.name || a.name, done: [...new Set([...a.done, ...b.done])].slice(-600), my: b.my || a.my,
+    level: !a.level ? b.level || null : !b.level ? a.level : b.level[1] >= a.level[1] ? b.level : a.level,
   };
 }
 

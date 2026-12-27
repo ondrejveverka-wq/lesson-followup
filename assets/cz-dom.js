@@ -12,10 +12,10 @@
   function on() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
   var root = document.documentElement;
   var st = document.createElement('style');
-  st.textContent = '.lfz{display:none}html.cz-on .lfz{display:block;color:#7a5a2c;font:500 max(12px,.82em)/1.3 "DM Sans",Inter,system-ui,sans-serif;margin:2px 0 0;letter-spacing:0;text-transform:none;white-space:normal;text-align:inherit}' +
+  st.textContent = '.lfz{display:none}html.cz-on .lfz{display:block;color:#6d4f22;font:500 max(12px,.82em)/1.3 "DM Sans",Inter,system-ui,sans-serif;margin:2px 0 0;letter-spacing:0;text-transform:none;white-space:normal;text-align:inherit}' +
     'html.cz-on .lfz.lfc{flex:0 0 100%;width:100%;text-decoration:none;text-align:inherit;text-transform:none}html.cz-on .lfz.lfcol{flex:none;width:auto}' +
-    'html.cz-on button>.lfz,html.cz-on a.tbtn>.lfz{opacity:.8;font-size:.72em}html.cz-on .tbtn:has(>.lfz){flex-direction:column;justify-content:center;align-items:center;text-align:center}' +
-    'html.cz-on th>.lfz,html.cz-on thead .lfz{color:inherit;opacity:.8}html.cz-on .lfz.lfb{display:block;margin:2px 0 8px}html.cz-on h1>.lfz{font-size:min(.42em,24px);font-weight:500;margin-top:6px}html.cz-on h2>.lfz,html.cz-on h3>.lfz{font-size:.6em;font-weight:500;margin-top:2px}' +
+    'html.cz-on button>.lfz,html.cz-on a.tbtn>.lfz,html.cz-on a.btn>.lfz,html.cz-on [role=button]>.lfz{color:inherit!important;-webkit-text-fill-color:inherit!important;opacity:.85;font-size:max(12px,.72em)}html.cz-on .tbtn:has(>.lfz),html.cz-on a.btn:has(>.lfz):not(:has(>.lbl)){flex-direction:column;flex-wrap:nowrap!important;justify-content:center;align-items:center;text-align:center}html.cz-on .tbtn>.lfz,html.cz-on a.btn:not(:has(>.lbl))>.lfz{flex:none!important}' +
+    'html.cz-on th>.lfz,html.cz-on thead .lfz{color:inherit;opacity:.8}html.cz-on .lfz.lfb{display:block;margin:2px 0 8px}html.cz-on h1>.lfz{font-size:clamp(14px,.42em,24px);font-weight:500;margin-top:6px}html.cz-on h2>.lfz,html.cz-on h3>.lfz{font-size:max(12px,.6em);font-weight:500;margin-top:2px}' +
     'html.cz-on body a.np .lfz{color:#fff!important;-webkit-text-fill-color:#fff;opacity:.9;margin:1px 0 0;font-size:12px;font-style:normal;font-weight:500;line-height:1.25}html.ecb-night.cz-on .lfz,html.cz-on.ecb-night .lfz{color:#d9b968}';
   document.head.appendChild(st);
 
@@ -52,7 +52,7 @@
   var INLINE = /^(A|B|STRONG|I|EM|SPAN|SMALL|U|MARK|ABBR|SUP|SUB|TIME|BDI|S)$/;
   var CTRL = /^(BUTTON|SELECT|INPUT|TEXTAREA|LABEL)$/;
   /* text that belongs to element e itself: its own text nodes and the text of inline children that are not controls */
-  function isCtrl(n) { return CTRL.test(n.tagName) || n.classList.contains('tbtn') || n.getAttribute('role') === 'button'; }
+  function isCtrl(n) { return CTRL.test(n.tagName) || n.classList.contains('tbtn') || n.classList.contains('btn') || n.getAttribute('role') === 'button'; }
   function ownText(e) {
     var out = '';
     for (var n = e.firstChild; n; n = n.nextSibling) {
@@ -65,14 +65,26 @@
     }
     return norm(out);
   }
+  /* a box that only holds other blocks plus a small span or link is not a sentence: each part gets its own Czech (27 Dec 2026) */
+  function isBox(e) {
+    var block = false;
+    for (var n = e.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === 3 && /[A-Za-z]/.test(n.nodeValue)) return false;
+      if (n.nodeType === 1 && /^(DIV|P|H1|H2|H3|H4|UL|OL|TABLE|SECTION|DETAILS|FORM|FIGURE|HEADER|NAV)$/.test(n.tagName)) block = true;
+    }
+    return block;
+  }
   /* a link, bold word or span inside a sentence belongs to the sentence: the sentence gets the Czech, not the word */
   function proseInline(e) {
     if (!INLINE.test(e.tagName) || isCtrl(e) && e.tagName !== 'A') return false;
     var p = e.parentNode; if (!p || p.nodeType !== 1) return false;
     if (e.tagName === 'A' && e.classList.length && /(^| )(hp|ic|tbtn|btn|np|ibtn|go|ghost)( |$)/.test(e.className)) return false;
     var d = getComputedStyle(p).display;
-    if (/flex|grid/.test(d)) return false;
-    return p.tagName !== 'TD' && p.tagName !== 'TH' ? true : false;
+    if (/flex|grid/.test(d) || isBox(p)) return false;
+    if (p.tagName !== 'TD' && p.tagName !== 'TH') return true;
+    /* a bold word inside a sentence in a table ("I <b>work</b>") is not a label of its own */
+    for (var n = p.firstChild; n; n = n.nextSibling) if (n.nodeType === 3 && /[A-Za-z]/.test(n.nodeValue)) return true;
+    return false;
   }
   function hasDirectText(e) {
     for (var n = e.firstChild; n; n = n.nextSibling) {
@@ -101,7 +113,7 @@
     var inFlex = /flex|grid/.test(getComputedStyle(e.parentNode || e).display);
     var kind = (e.tagName === 'A' || e.tagName === 'BUTTON' || isCtrl(e) || INLINE.test(e.tagName)) ? ' lfc' : ' lfb';
     if (e.tagName === 'LABEL' || e.tagName === 'SUMMARY') kind = '';
-    s.className = 'lfz' + kind;
+    s.className = 'lfz' + kind; s.lang = 'cs';
     s.setAttribute('data-src', src); s.setAttribute('translate', 'no');
     s.textContent = cz;
     var cs = getComputedStyle(e);
@@ -116,7 +128,7 @@
   function walk(e, covered) {
     if (e.nodeType !== 1 || skipped(e)) return;
     var done = covered;
-    if (!covered && hasDirectText(e) && !proseInline(e)) {
+    if (!covered && hasDirectText(e) && !isBox(e) && !proseInline(e)) {
       var t = ownText(e);
       if (t && /[A-Za-z]/.test(t)) {
         var cz = lookup(t);

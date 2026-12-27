@@ -49,7 +49,8 @@
       return d + (w.length - i) + (t.length - j) <= 1;
     });
   }
-  var level = ls('lf-drill-level', ''), state = null;
+  var level = ls('lf-drill-level', null), state = null;
+  if (level == null) { level = ''; try { var tested = localStorage.getItem('lf-level') || ''; if (LEVELS.indexOf(tested) > -1) level = tested; } catch (e) {} } /* the level test chose a level: start with its words */
   var qs = new URLSearchParams(location.search), fromEx = qs.get('e') && EX[qs.get('e')] ? qs.get('e') : '';
   /* words of one exercise: bank words that appear in its text, plus the rest of its own set */
   function exWords(slug) {
@@ -215,7 +216,7 @@
     var fb = el('div', 'dl-fb'); fb.setAttribute('aria-live', 'polite');
     var cont = el('button', 'btn go dl-next', 'Continue'); cont.type = 'button'; cont.hidden = true;
     function reveal(ok, answerText) {
-      fb.textContent = ok ? 'Right.' : 'Not quite. The answer is "' + answerText + '".'; fb.className = 'dl-fb ' + (ok ? 'ok' : 'no');
+      fb.textContent = ok ? 'Right.' : 'Not quite. The answer is "' + answerText + '".' + (kind === 'listen-cz' ? ' You heard: ' + w.w + '.' : ''); fb.className = 'dl-fb ' + (ok ? 'ok' : 'no');
       advance(item, ok);
       if (ok) setTimeout(function () { if (state && !cont.hidden) cont.click(); }, 650);
       cont.hidden = false; cont.onclick = function () { cont.onclick = null; next(); };

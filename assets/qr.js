@@ -5,11 +5,11 @@
   /* the QR link carries ?ref=qr, so the private stats show visits from QR codes separately (assets/stats.js) */
   function url() { var u = new URL(location.href); u.hash = ''; if (!u.searchParams.get('ref')) u.searchParams.set('ref', 'qr'); return u.href; }
   function shown() { var u = new URL(url()); u.searchParams.delete('ref'); return u.href.replace(/^https?:\/\//, ''); }
-  function close(o) { o.remove(); document.removeEventListener('keydown', o._k); }
+  function close(o) { o.remove(); if (o._from && o._from.focus) o._from.focus({ preventScroll: true }); document.removeEventListener('keydown', o._k); }
   window.lfShowQR = function () {
     if (typeof qrcode !== 'function') return;
     var q = qrcode(0, 'M'); q.addData(url()); q.make();
-    var o = document.createElement('div'); o.className = 'lfqr'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'QR code for this exercise');
+    var o = document.createElement('div'); o.className = 'lfqr'; o._from = document.activeElement; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'QR code for this exercise');
     var b = document.createElement('div'); b.className = 'lfqr-box';
     var h = document.createElement('p'); h.className = 'lfqr-h'; h.textContent = 'Scan to open this on your phone';
     var img = document.createElement('div'); img.className = 'lfqr-img'; img.innerHTML = q.createSvgTag({ cellSize: 8, margin: 2, scalable: true });

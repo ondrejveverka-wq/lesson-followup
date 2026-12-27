@@ -51,7 +51,7 @@ body[data-sec="practice"]:not(.dig) .btn.ghost,body[data-sec="practice"]:not(.di
 body[data-sec="practice"]:not(.dig) .bar{background:var(--nv-700)!important;box-shadow:none}
 body[data-sec="practice"]:not(.dig) .bar i{background:var(--ly)!important}
 body[data-sec="practice"]:not(.dig) :is(.pill,.packtag,.lvl,.badge){background:rgba(255,233,138,.14)!important;color:var(--ly)!important}
-body[data-sec="practice"]:not(.dig) :is(.sub,.meta,.hint,.eyebrow,.stepno,.lex,.lcz,small){color:var(--nv-muted)!important}
+body[data-sec="practice"]:not(.dig) :is(.sub,.meta,.hint,.eyebrow,.stepno,.lex,.lcz,small:not(.lfz)){color:var(--nv-muted)!important}
 body[data-sec="practice"]:not(.dig) .eyebrow{background:rgba(255,233,138,.1)!important;border-color:rgba(255,233,138,.25)!important;color:var(--gold)!important}
 body[data-sec="practice"]:not(.dig) .workex{background:rgba(255,233,138,.06)!important;border:1px dashed rgba(255,233,138,.3)!important}
 body[data-sec="practice"]:not(.dig) .workans{background:rgba(255,233,138,.18)!important;color:var(--ly)!important}

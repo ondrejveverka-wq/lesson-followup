@@ -105,7 +105,7 @@ window.LF_AI_URL = '';
     var k = kind();
     $('#h').innerHTML = k === 'lesson' ? 'Create a <em>lesson.</em>' : 'Create an <em>activity.</em>';
     $('#send').textContent = k === 'lesson' ? 'Send my lesson request' : 'Send my activity request';
-    document.title = (k === 'lesson' ? 'Create a lesson' : 'Create an activity') + ' | Practice | Lesson Follow-up';
+    document.title = (k === 'lesson' ? 'Create a lesson' : 'Create an activity') + ' | Practice | Lesson Follow Up';
   }
   if (q.get('kind') === 'lesson') document.querySelector('input[value=lesson]').checked = true;
   document.querySelectorAll('input[name=kind]').forEach(function (r) { r.onchange = function () { setHead(); history.replaceState(null, '', '?kind=' + kind()); }; });
@@ -116,7 +116,7 @@ window.LF_AI_URL = '';
     var un = JSON.parse(localStorage.getItem('lf-unsent-request') || 'null');
     if (un && un.msg) fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: 'Create ' + (un.k === 'lesson' ? 'a lesson' : 'an activity') + ': ' + (un.topic || un.subject) + ' (' + un.lvl + ') · AI draft made · sent late',
-        from_name: 'Lesson Follow-up', name: un.name || 'Someone on Practice', message: un.msg + '\n\nThe student already got this AI draft:\n' + JSON.stringify(un.ex, null, 1), replyto: un.email || undefined }) })
+        from_name: 'Lesson Follow Up', name: un.name || 'Someone on Practice', message: un.msg + '\n\nThe student already got this AI draft:\n' + JSON.stringify(un.ex, null, 1), replyto: un.email || undefined }) })
       .then(function (r) { return r.json(); }).then(function (j) { if (j.success) localStorage.removeItem('lf-unsent-request'); }).catch(function () {});
   } catch (e0) {}
   document.querySelectorAll('.chips button').forEach(function (b) { b.onclick = function () { $('#problem').value = b.dataset.p; $('#problem').focus(); }; });
@@ -147,7 +147,7 @@ window.LF_AI_URL = '';
     function mail(ex) {
       var body = { access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89',
         subject: 'Create ' + (k === 'lesson' ? 'a lesson' : 'an activity') + ': ' + (topic || problem.slice(0, 50)) + ' (' + lvl + ')' + (ex ? ' · AI draft made' : ''),
-        from_name: 'Lesson Follow-up', name: name || 'Someone on Practice',
+        from_name: 'Lesson Follow Up', name: name || 'Someone on Practice',
         message: msg + (ex ? '\n\nThe student already got this AI draft (check it, then publish a checked version):\n' + JSON.stringify(ex, null, 1) : '') };
       if (email) body.replyto = email;
       return fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })

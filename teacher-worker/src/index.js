@@ -745,9 +745,9 @@ async function route(req, env) {
     if (!st) return fail(req, env, 404, "Student not found.");
     const q1 = "SELECT r.code, s.kind, s.title, s.label, s.url, r.right_n, r.total, r.wrong, r.mistakes, r.secs, r.attempts, r.at#P FROM results r JOIN shares s ON s.code = r.code WHERE r.student_id = ?1 AND s.teacher_id = ?2 ORDER BY r.at DESC LIMIT 200";
     let r; try { r = await env.DB.prepare(q1.replace("#P", ", r.parts")).bind(st.id, me.id).all(); } catch (e) { r = await env.DB.prepare(q1.replace("#P", "")).bind(st.id, me.id).all(); } /* parts = migration 010 */
-    const gv0 = await env.DB.prepare("SELECT code, title, url, created_at, student_id, group_id FROM shares WHERE teacher_id = ?1 AND (student_id = ?2 OR (student_id IS NULL AND group_id = ?3) OR code IN (SELECT code FROM results WHERE student_id = ?2)) ORDER BY created_at DESC LIMIT 120").bind(me.id, st.id, st.group_id || "-").all();
+    const gv0 = await env.DB.prepare("SELECT code, title, url, created_at, student_id, group_id, active FROM shares WHERE teacher_id = ?1 AND (student_id = ?2 OR (student_id IS NULL AND group_id = ?3) OR code IN (SELECT code FROM results WHERE student_id = ?2)) ORDER BY created_at DESC LIMIT 120").bind(me.id, st.id, st.group_id || "-").all();
     const didCodes = new Set(((await env.DB.prepare("SELECT code FROM results WHERE student_id = ?1").bind(st.id).all()).results || []).map((x) => x.code));
-    const gv = { results: (gv0.results || []).filter((x) => didCodes.has(x.code) || (x.created_at >= oldest(env) && (x.student_id || inGroupAt(st, x)))).slice(0, 100) };
+    const gv = { results: (gv0.results || []).filter((x) => didCodes.has(x.code) || (x.active && x.created_at >= oldest(env) && (x.student_id || inGroupAt(st, x)))).slice(0, 100) };
     return json(req, env, { student: st, given: gv.results || [], results: (r.results || []).map((x) => { const o = readParts(x.parts), q = progressOf(x, x); const parts = Object.keys(o).length ? Object.keys(o).map((k) => ({ ex: k, ...o[k] })).sort((a, b) => a.at - b.at) : null; const { parts: _p, ...rest } = x; return { ...rest, right_n: q.right, total: q.total, wrong: q.total - q.right, have: q.have, need: q.need, mistakes: safeList(x.mistakes), parts }; }) });
   }
 
@@ -778,14 +778,23 @@ async function route(req, env) {
       const rr = ((await env.DB.prepare("SELECT * FROM results WHERE code IN (SELECT value FROM json_each(?1))").bind(JSON.stringify(cols.map((c) => c.code))).all()).results) || [];
       for (const x of rr) cres.set(x.code + "|" + x.student_id, x);
     }
-    const given = (c, x) => (c.student_id ? c.student_id === x.id : c.group_id ? c.group_id === x.group_id && inGroupAt(x, c) : false);
+    const given = (c, x) => !!c.active && (c.student_id ? c.student_id === x.id : c.group_id ? c.group_id === x.group_id && inGroupAt(x, c) : false);
     const stat = (c, r) => { const q = progressOf(c, r); return { right: q.right, total: q.total, at: r.at, have: q.have, need: q.need }; };
+    /* owes = homework of the last 90 days (results are kept that long) this student has not finished, so the filter "Homework not done" also finds older ones */
+    const kept = shs.filter((c) => c.active && c.created_at >= now() - 90 * DAY && (c.student_id || c.group_id)), fin = new Set(), byG = new Map(), byS = new Map();
+    for (const c of kept) { const m2 = c.student_id ? byS : byG, k = c.student_id || c.group_id; if (!m2.has(k)) m2.set(k, []); m2.get(k).push(c); }
+    if (kept.length) {
+      const byCode = new Map(kept.map((c) => [c.code, c]));
+      const rr = ((await env.DB.prepare("SELECT * FROM results WHERE code IN (SELECT value FROM json_each(?1))").bind(JSON.stringify(kept.map((c) => c.code))).all()).results) || [];
+      for (const x of rr) if (progressOf(byCode.get(x.code), x).all) fin.add(x.code + "|" + x.student_id);
+    }
+    const owes = (x) => (byS.get(x.id) || []).concat(byG.get(x.group_id) || []).filter((c) => given(c, x) && !fin.has(c.code + "|" + x.id)).length;
     const rows = studs.map((x) => {
       const r = res.get(x.id);
       const assigned = !!sh && given(sh, x);
       const cells = {};
       for (const c of cols) { const q = cres.get(c.code + "|" + x.id), g = given(c, x); if (q || g) cells[c.code] = { assigned: g, status: q ? stat(c, q) : null }; } /* only what this student has something to do with */
-      return { ...x, assigned, done: x.done, cells, status: r ? { ...stat(sh, r), secs: r.secs, attempts: r.attempts, mistakes: safeList(r.mistakes) } : null };
+      return { ...x, assigned, done: x.done, owes: owes(x), cells, status: r ? { ...stat(sh, r), secs: r.secs, attempts: r.attempts, mistakes: safeList(r.mistakes) } : null };
     });
     return json(req, env, { students: rows, groups, shares: shs.map((x) => publicShare(x)), cols: cols.map((x) => publicShare(x)), share: sh ? publicShare(sh) : null, missed });
   }

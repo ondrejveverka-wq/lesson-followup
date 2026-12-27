@@ -86,7 +86,18 @@
   var st, ls, lq, lplays;
   function lbl(i) { return i < 0 ? 'Starting out' : ORDER[i]; }
   /* Czech help (24 Dec 2026): the Czech line under a question, shown only when the switch is on (.lvcz is hidden otherwise) */
-  function czq(t) { var c = window.CZ_TR && window.CZ_TR[t]; if (c) { var p = el('p', 'lvcz', c); p.lang = 'cs'; root.append(p); } }
+  function czq(t) { var c = window.CZ_TR && window.CZ_TR[t], p = el('p', 'lvcz', c || ''); p.lang = 'cs'; p.hidden = !c; p.setAttribute('data-q', t); root.append(p); }
+  /* the Czech sentences (half a megabyte) load only when Czech help is on; a question already on the screen gets its line when they arrive (27 Dec 2026) */
+  var czAsked = false;
+  function czLoad() {
+    if (czAsked || !document.documentElement.classList.contains('cz-on')) return; czAsked = true;
+    ['cz-tr.js?v=16a669bd', 'cz-tr-lifted.js?v=3271ec18', 'cz-tr-upper.js?v=6664c721', 'cz-tr-grammar.js?v=be252808', 'cz-tr-opts.js?v=a6cb7971'].forEach(function (f) {
+      var x = document.createElement('script'); x.src = f; x.async = false;
+      x.onload = function () { [].forEach.call(root.querySelectorAll('.lvcz[data-q]'), function (p) { var c = window.CZ_TR && window.CZ_TR[p.getAttribute('data-q')]; if (c) { p.textContent = c; p.hidden = false; } }); };
+      document.head.append(x);
+    });
+  }
+  czLoad(); new MutationObserver(czLoad).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   function bar(frac) { var b = el('div', 'lvbar'), i = el('i'); i.style.width = Math.min(95, Math.round(frac * 100)) + '%'; b.append(i); return b; }
 
   function chooser() {
@@ -186,7 +197,7 @@
     var g = skillIdx(st, 'g'), v = skillIdx(st, 'v'), l = ls ? lIdx(ls) : null;
     var res = { overall: lvl, grammar: lbl(g), vocabulary: lbl(v), listening: ls ? lbl(l) : '', mode: st.mode, date: new Date().toISOString().slice(0, 10) };
     try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=9666df85'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
-    try { localStorage.setItem('lf-level', lvl); localStorage.setItem('lf-level-detail', JSON.stringify(res)); } catch (e) {}
+    try { localStorage.setItem('lf-level', lvl); localStorage.setItem('lf-level-at', String(Math.floor(Date.now() / 1000))); localStorage.setItem('lf-level-detail', JSON.stringify(res)); } catch (e) {}
     root.innerHTML = ''; root.classList.add('lvres');
     root.append(el('p', 'sub', 'Your result'));
     var h = el('h2', 'serif'); h.append(beginner ? "You're at the start: " : "You're around "); h.append(el('em', '', lvl)); root.append(h);

@@ -26,6 +26,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
     if (opt.auth !== false && s && s.token) h.Authorization = 'Bearer ' + s.token;
     if (opt.body) h['Content-Type'] = 'application/json';
     return fetch(C.api.replace(/\/+$/, '') + path, { method: opt.method || 'GET', headers: h, body: opt.body ? JSON.stringify(opt.body) : undefined })
+      .catch(function () { throw new Error('No connection. Check your internet and try again.'); })
       .then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (j) {
           if (r.status === 401 && opt.auth !== false) save(null); /* signed out elsewhere or expired */
@@ -37,16 +38,18 @@ window.LF_TEACHER = window.LF_TEACHER || {
 
   /* homework code of this page: ?h=, or inside a playlist link (?pl=...&h=) */
   function hwCode() {
-    var q = new URLSearchParams(location.search);
-    var c = q.get('h') || '';
-    if (!c && q.get('pl')) c = new URLSearchParams(q.get('pl')).get('h') || '';
+    var c = rawCode().toLowerCase().replace(/[^a-z0-9]+$/, ''); /* a full stop or bracket that stuck to the link in a message does no harm */
     return CODE_RE.test(c) ? c : '';
   }
+  function rawCode() { var q = new URLSearchParams(location.search), c = q.get('h') || ''; if (!c && q.get('pl')) c = new URLSearchParams(q.get('pl')).get('h') || ''; return c; }
+  /* the link says it is homework, but its code was cut off */
+  function hwBroken() { return !hwCode() && (!!rawCode() || /[?&]h=?$/.test(location.search)); }
 
   var T = window.lfTeacher = {
     on: !!(C.api && C.googleClientId),
     api: api,
     hwCode: hwCode,
+    hwBroken: hwBroken,
     session: load,
     signedIn: function () { var s = load(); return !!(s && s.token); },
     saveSession: save,
@@ -90,6 +93,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
   /* ---------- student side: "Who are you?" (class links) and the automatic result ---------- */
   /* a class link (?h=) gives the class list; the student taps their name once and this browser remembers it for that class.
      No account, no cookie: the choice sits in localStorage. Resolves to {sid, name, group} or null (no list: the student types a name on Send). */
+  function plain(x) { x = String(x || '').trim().replace(/\s+/g, ' ').toLowerCase(); try { return x.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { return x; } }
   function picker(info) {
     return new Promise(function (resolve) {
       if (!document.getElementById('lfsh-css')) { var st = el('style'); st.id = 'lfsh-css'; st.textContent = css; document.head.append(st); }
@@ -99,7 +103,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
       var q = el('input'); q.type = 'text'; q.placeholder = 'Search your name'; q.setAttribute('aria-label', 'Search your name'); q.autocomplete = 'off'; q.maxLength = 60;
       var ul = el('ul', 'pk'); var free = el('div');
       box.append(q, ul, free);
-      function norm(x) { try { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { return x.toLowerCase(); } }
+      var norm = plain;
       function done(w) { ov.remove(); resolve(w); }
       function draw() {
         var t = norm(q.value.trim()); ul.innerHTML = '';
@@ -135,7 +139,9 @@ window.LF_TEACHER = window.LF_TEACHER || {
       var key = 'lf-who-' + j.group.id, saved = null;
       try { saved = forget ? null : JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) {}
       if (saved && j.students.some(function (s) { return s.id === saved.sid; })) return { sid: saved.sid, name: saved.name, group: j.group };
-      return picker(j).then(function (w) { try { if (w.sid) localStorage.setItem(key, JSON.stringify({ sid: w.sid, name: w.name })); if (w.name) localStorage.setItem('lf-name', w.name); } catch (e) {} if (window.lfSync) window.lfSync.changed(); return w; });
+      /* a name typed by hand is remembered too; once the teacher's list has it, it becomes that student */
+      if (saved && !saved.sid && saved.name) { var me = j.students.filter(function (s) { return plain(s.name) === plain(saved.name); }); return { sid: me.length === 1 ? me[0].id : null, name: saved.name, group: j.group }; }
+      return picker(j).then(function (w) { try { localStorage.setItem(key, JSON.stringify({ sid: w.sid || null, name: w.name })); if (w.name) localStorage.setItem('lf-name', w.name); } catch (e) {} if (window.lfSync) window.lfSync.changed(); return w; });
     }).catch(function () { return null; }));
   };
   /* "Not you?": forget the remembered name for that class and ask again */
@@ -159,15 +165,25 @@ window.LF_TEACHER = window.LF_TEACHER || {
   function same(a, b) { return a.code === b.code && (a.ex || '') === (b.ex || ''); }
   function queue(o) { setPend(pend().filter(function (x) { return !same(x, o); }).concat([o])); }
   function unqueue(o) { setPend(pend().filter(function (x) { return !same(x, o); })); }
-  function flush() { var a = pend(); if (!a.length || navigator.onLine === false) return; var o = a[0]; api('/report', { method: 'POST', auth: false, body: o }).then(function () { unqueue(o); flush(); }).catch(function (e) { if (!again(e)) { unqueue(o); flush(); } }); }
+  function flush() { var a = pend(); if (!a.length || navigator.onLine === false) return; var o = a[0]; api('/report', { method: 'POST', auth: false, body: o }).then(function () { unqueue(o); if (o.code === hwCode()) window.dispatchEvent(new Event('lf-sent')); flush(); }).catch(function (e) { if (!again(e)) { unqueue(o); flush(); } }); }
   setTimeout(flush, 1500); window.addEventListener('online', flush);
+
+  /* pop-ups keep the keyboard: Tab goes round inside the top one, not over the page behind it */
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Tab') return;
+    var all = document.querySelectorAll('.pmodal,.lfsh,.lfqr,.fin'), m = all[all.length - 1]; if (!m) return;
+    var f = [].filter.call(m.querySelectorAll('a[href],button,input,select,textarea,summary'), function (x) { return !x.disabled && x.offsetParent; }); if (!f.length) return;
+    var a = document.activeElement, first = f[0], last = f[f.length - 1];
+    if (!m.contains(a) || (e.shiftKey ? a === first : a === last)) { e.preventDefault(); (e.shiftKey && m.contains(a) ? last : first).focus(); }
+  });
 
   /* o = {kind, title, url (without ?h=), label?} */
   T.shareDialog = function (o) {
     if (!document.getElementById('lfsh-css')) { var s = el('style'); s.id = 'lfsh-css'; s.textContent = css; document.head.append(s); }
     var ov = el('div', 'lfsh'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Share as homework');
     var box = el('div', 'lfsh-box'); ov.append(box);
-    var close = function () { ov.remove(); document.removeEventListener('keydown', key); };
+    var from = document.activeElement;
+    var close = function () { ov.remove(); document.removeEventListener('keydown', key); if (from && from.focus) from.focus({ preventScroll: true }); };
     var key = function (e) { if (e.key === 'Escape') close(); };
     document.addEventListener('keydown', key);
     ov.onclick = function (e) { if (e.target === ov) close(); };
@@ -189,11 +205,8 @@ window.LF_TEACHER = window.LF_TEACHER || {
     var ck = 'lf-hwc:' + o.url, cached = null;
     try { cached = JSON.parse(sessionStorage.getItem(ck) || 'null'); } catch (e) {}
     if (cached && (cached.group || cached.student)) cached = null; /* that link already belongs to somebody: the next student or class gets a new one, or the first would lose their homework */
-    var lastG = ''; try { lastG = localStorage.getItem('lf-last-group') || ''; } catch (e) {}
-    var made = cached ? Promise.resolve({ share: cached }) : api('/groups').catch(function () { return { groups: [] }; }).then(function (g) {
-      var okG = g.groups.some(function (x) { return x.id === lastG; });
-      return T.createShare({ kind: o.kind || 'exercise', title: o.title, url: o.url, label: '', group: okG ? lastG : undefined });
-    });
+    /* opening this window gives the homework to nobody: the teacher chooses who it is for (27 Dec 2026; it used to go to the last group at once) */
+    var made = cached ? Promise.resolve({ share: cached }) : T.createShare({ kind: o.kind || 'exercise', title: o.title, url: o.url, label: '' });
     made.then(function (j) {
       var link = '', given = false; /* given = the teacher has copied or shared this link */
       var remember = function () { try { sessionStorage.setItem(ck, JSON.stringify({ code: j.share.code, label: j.share.label || '', group: j.share.group || null, student: j.share.student || null })); } catch (e) {} var u = new URL(o.url); u.searchParams.set('h', j.share.code); link = u.href; };
@@ -209,11 +222,11 @@ window.LF_TEACHER = window.LF_TEACHER || {
         var groups = r[0].groups, studs = r[1].students;
         if (!groups.length && !studs.length) return;
         var sel = el('select'); sel.setAttribute('aria-label', 'Who is this homework for');
-        sel.append(new Option('Anyone with the link (they type their name)', ''));
+        sel.append(new Option('Not chosen: anyone with the link', ''));
         if (groups.length) { var og = el('optgroup'); og.label = 'A group or class'; groups.forEach(function (x) { og.append(new Option(x.name + ' (' + x.n + ')', 'g:' + x.id)); }); sel.append(og); }
         if (studs.length) { var os = el('optgroup'); os.label = 'One student'; studs.forEach(function (x) { os.append(new Option(x.name + (x.nick ? ' (' + x.nick + ')' : ''), 's:' + x.id)); }); sel.append(os); }
-        sel.value = j.share.student ? 's:' + j.share.student : j.share.group ? 'g:' + j.share.group : (!cached && groups.some(function (x) { return x.id === lastG; }) ? 'g:' + lastG : '');
-        var note = el('p', 'sm', '');
+        sel.value = '';
+        var note = el('p', 'sm', 'Choose a group or a student, so you can also see who did not do it.');
         sel.onchange = function () {
           note.textContent = 'Saving…';
           var v = sel.value, body = v.slice(0, 2) === 's:' ? { student: v.slice(2) } : { group: v.slice(2) || null };
@@ -221,8 +234,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
           var fresh = given && (j.share.group || j.share.student);
           var saving = fresh ? T.createShare({ kind: o.kind || 'exercise', title: o.title, url: o.url, label: '', group: body.group || undefined, student: body.student }) : api('/shares/' + j.share.code, { method: 'POST', body: body });
           saving.then(function (r) {
-            j.share = r.share; given = false; remember(); li.value = link; drawQr();
-            try { if (v.slice(0, 2) === 'g:') localStorage.setItem('lf-last-group', v.slice(2)); else localStorage.removeItem('lf-last-group'); } catch (e) {}
+            j.share = r.share; given = false; remember(); li.value = link; drawQr(); if (typeof qo !== 'undefined' && qo) { qb.hidden = true; qo.textContent = 'Show QR code'; }
             note.textContent = (fresh ? 'This is a new link. Copy it again. ' : '') + (!v ? 'Students type their name.' : v.slice(0, 2) === 's:' ? 'This link is for one student. They do not need to pick a name, and you will see if they did it.' : 'Students open the link and pick their name from this group.');
           }).catch(function (e) { note.textContent = e.message || 'Could not save.'; });
         };
@@ -230,8 +242,9 @@ window.LF_TEACHER = window.LF_TEACHER || {
         li.before(wrap);
       }).catch(function () {});
       var qb = el('div', 'qr'); var drawQr = function () { if (typeof qrcode !== 'function') return; var q = qrcode(0, 'M'); q.addData(link); q.make(); qb.innerHTML = q.createSvgTag({ cellSize: 6, margin: 2, scalable: true }); };
-      if (typeof qrcode === 'function') { drawQr(); box.append(qb); }
-      box.append(el('p', 'sm', 'Send the link or show the QR code. When a student finishes and presses Send, the result comes to your e-mail. See your links and switch them off on <a href="' + T.pageUrl + '">your teacher page</a>.'));
+      /* the QR code opens on a press: once a class could scan it, the link is theirs, and another class gets a new one */
+      if (typeof qrcode === 'function') { drawQr(); qb.hidden = true; var qo = el('button', 'gh', 'Show QR code'); qo.type = 'button'; qo.onclick = function () { given = true; qb.hidden = !qb.hidden; qo.textContent = qb.hidden ? 'Show QR code' : 'Hide QR code'; if (!qb.hidden) qb.scrollIntoView({ block: 'nearest' }); }; r2.insertBefore(qo, x); box.append(qb); }
+      box.append(el('p', 'sm', 'When a student finishes, you see the result in <a href="' + T.pageUrl + '">My students</a>, and by e-mail if you have that on.'));
       cp.focus();
     }).catch(function (e) {
       if (e.status === 401) { st.textContent = 'Please sign in again.'; setTimeout(function () { close(); T.shareDialog(o); }, 900); return; }
