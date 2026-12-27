@@ -117,7 +117,10 @@ CREATE TABLE IF NOT EXISTS learners (id TEXT PRIMARY KEY, email TEXT NOT NULL, n
 CREATE TABLE IF NOT EXISTS learner_sessions (token_hash TEXT PRIMARY KEY, learner_id TEXT NOT NULL, expires_at INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS learner_sessions_l ON learner_sessions(learner_id);
 
--- migration 014
+-- migration 015
 CREATE INDEX IF NOT EXISTS shares_group ON shares(group_id, created_at);
 CREATE INDEX IF NOT EXISTS shares_student ON shares(student_id);
 CREATE INDEX IF NOT EXISTS students_group ON students(group_id);
+
+-- 27 Dec 2026 (migration 014): when a student joined their class
+ALTER TABLE students ADD COLUMN group_at INTEGER;
