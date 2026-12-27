@@ -79,6 +79,13 @@ const step = () => {
     const x = await b.newContext({ viewport: { width, height }, isMobile: width < 1000, hasTouch: width < 1000, serviceWorkers: 'block' });
     await x.addInitScript(() => { localStorage.setItem('lf-cz', '1'); localStorage.setItem('lf-ok2', '1'); });
     await x.route((u) => u.origin !== base, (r) => r.abort());
+    /* the Word Drill page on its own: a round must show its first question (it was blank until 27 Dec 2026) */
+    if (!only.length) {
+      const p = await x.newPage();
+      try { await p.goto(`${base}/practice/drill.html`); await p.locator('#dlapp button', { hasText: /start a round/i }).first().click(); await p.waitForTimeout(400); if (!(await p.locator('#dlapp button:visible').count())) problems.push(`${size}  drill.html: a round shows an empty page`); }
+      catch (e) { problems.push(`${size}  drill.html: ${e.message.split('\n')[0]}`); }
+      await p.close();
+    }
     for (const k of list) {
       const p = await x.newPage(), bad = (m) => problems.push(`${size}  ${k}: ${m}`);
       p.on('pageerror', (e) => bad('script error: ' + e.message)); p.on('dialog', (d) => d.dismiss());
@@ -87,6 +94,7 @@ const step = () => {
         await p.goto(`${base}/practice/e/${k}.html`); await p.waitForSelector('.playstage', { timeout: 8000 }); await p.waitForTimeout(250);
         if (shots) await p.screenshot({ path: `${shots}/${size}-${k}-1.png` });
         const wide = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (wide > 1) bad(`page is ${wide} px wider than the screen`);
+        const up = await p.evaluate(() => Math.round(document.querySelector('.playstage').getBoundingClientRect().top)); if (up < -20) bad(`opens ${-up} px too low, the start of the exercise is above the screen`);
         if (await p.evaluate(() => EXERCISES[EX_SLUG].type) === 'wheel') { await p.locator('.playstage button.big').click(); await p.waitForTimeout(500); await p.close(); continue; } /* a wheel has no end */
         const t0 = Date.now(); let low = 0, last = '', shot = false, dead = 0;
         for (let i = 0; Date.now() - t0 < 40000 && last !== 'finished' && dead < 60; i++) {
