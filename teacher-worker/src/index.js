@@ -42,7 +42,7 @@ function json(req, env, data, status = 200) {
   return new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer", ...cors(req, env) } });
 }
 const fail = (req, env, status, error) => json(req, env, { error }, status);
-async function body(req) { try { const b = await req.json(); return b && typeof b === "object" ? b : {}; } catch { return {}; } }
+async function body(req) { if (Number(req.headers.get("Content-Length") || 0) > 200000) return {}; /* nothing the site sends is bigger than the 120 KB student data */ try { const b = await req.json(); return b && typeof b === "object" ? b : {}; } catch { return {}; } }
 const clean = (s, max) => String(s == null ? "" : s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "").trim().slice(0, max);
 const oneLine = (s, max) => clean(s, max).replace(/[\r\n]+/g, " ");
 

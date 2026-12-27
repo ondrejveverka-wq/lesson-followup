@@ -32,3 +32,7 @@ PER_DEVICE_PER_DAY = "40"
 SHARES_PER_DAY = "200"
 OPENS_PER_DEVICE_PER_LINK_DAY = "5"
 # The e-mail key is NOT here. Set it with:  npx wrangler secret put RESEND_API_KEY
+
+# Keep the worker logs (errors, failed e-mails) so a problem can be looked at afterwards.
+[observability]
+enabled = true

@@ -116,3 +116,8 @@ CREATE INDEX IF NOT EXISTS students_token ON students(token);
 CREATE TABLE IF NOT EXISTS learners (id TEXT PRIMARY KEY, email TEXT NOT NULL, name TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL, last_login_at INTEGER NOT NULL, data TEXT NOT NULL DEFAULT '{}', data_at INTEGER NOT NULL DEFAULT 0);
 CREATE TABLE IF NOT EXISTS learner_sessions (token_hash TEXT PRIMARY KEY, learner_id TEXT NOT NULL, expires_at INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS learner_sessions_l ON learner_sessions(learner_id);
+
+-- migration 014
+CREATE INDEX IF NOT EXISTS shares_group ON shares(group_id, created_at);
+CREATE INDEX IF NOT EXISTS shares_student ON shares(student_id);
+CREATE INDEX IF NOT EXISTS students_group ON students(group_id);
