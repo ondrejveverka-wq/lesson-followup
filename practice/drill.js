@@ -21,9 +21,10 @@
     var set = x.pack || x.title.replace(/^Meanings: /, '').split(' · ')[0];
     x.pairs.forEach(function (p) {
       var w = p[0], k = key(w), cz = CZ[w]; if (!good(w) || !cz || seen[k] || /^\s*$/.test(cz) || cz === w) return;
-      seen[k] = 1; bank.push({ w: w, k: k, cz: cz, d: p[1], set: set, lv: x.level || '' });
+      seen[k] = 1; var bw = { w: w, k: k, cz: cz, d: p[1], set: set, src: set, lv: x.level || '' }; bw.set = window.lfDrillTopic ? window.lfDrillTopic(bw) : set; bank.push(bw);
     });
   });
+  (window.DRILL_EXTRA || []).forEach(function (t) { t[2].forEach(function (p) { var k = key(p[0]); if (seen[k]) return; seen[k] = 1; bank.push({ w: p[0], k: k, cz: p[1], d: p[2] || '', set: t[0], src: t[0], lv: t[1] }); }); });
   function mine() {
     var a = (window.lfWords && window.lfWords.all()) || [];
     return a.filter(function (x) { return x.w && (x.cz || CZ[x.w]); }).map(function (x) { return { w: x.w, k: key(x.w), cz: x.cz || CZ[x.w], d: x.d || '', set: 'My words', lv: '' }; });
@@ -54,9 +55,9 @@
   function exWords(slug) {
     var x = EX[slug], txt = JSON.stringify(x).toLowerCase(), set = x.pack || '', out = [];
     bank.forEach(function (b) {
-      if (b.w.length < 4 && b.set !== set) return;
+      if (b.w.length < 4 && b.src !== set) return;
       var re = new RegExp('(^|[^a-z])' + b.k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '([^a-z]|$)');
-      if (re.test(txt) || (set && b.set === set)) out.push(b);
+      if (re.test(txt) || (set && b.src === set)) out.push(b);
     });
     return out;
   }
@@ -64,7 +65,10 @@
   function beans(n, big) { var s = el('span', 'dl-beans' + (big ? ' big' : '')); for (var i = 0; i < MAXB; i++) s.append(el('i', i < n ? 'on' : '')); s.setAttribute('aria-label', n + ' of ' + MAXB + ' beans'); return s; }
   function setStats(words) { var l = 0, d = 0; words.forEach(function (w) { if (lvl(w.k) >= MAXB) l++; if (lvl(w.k) > 0 && due(w.k)) d++; }); return { learned: l, due: d }; }
 
+  /* while a round runs the page shows only the round (menu, tabs, footer, QR hidden by CSS html.dl-focus) */
+  function focus(on) { if (opts.words) return; document.documentElement.classList.toggle('dl-focus', !!on); try { window.scrollTo(0, 0); } catch (e) {} }
   function exHome() {
+    focus(false);
     var x = EX[fromEx], ws = exWords(fromEx); state = null; root.innerHTML = '';
     var back = el('a', 'btn ghost backbtn', '\u2190 Back to the exercise'); back.href = 'e/' + encodeURIComponent(fromEx) + '.html'; root.append(back);
     root.append(el('p', 'sub', 'Words from "' + x.title + '"' + (ws.length ? ' (' + ws.length + ')' : '')));
@@ -74,7 +78,7 @@
   }
   function home() {
     if (fromEx && !state && !homeShown) { homeShown = true; return exHome(); }
-    state = null; root.innerHTML = '';
+    focus(false); state = null; root.innerHTML = '';
     var all = pool(), st = setStats(all);
     var hero = el('div', 'dl-hero'), ht = el('div', 'dl-hero-t');
     ht.append(el('b', '', 'Learn words that stick'), el('p', '', 'Rounds of 10 words. Every word is checked three ways, and comes back until you know it.'));
@@ -126,6 +130,7 @@
     var dueW = shuffle(words.filter(function (w) { return lvl(w.k) > 0 && due(w.k); })), fresh = shuffle(words.filter(function (w) { return !lvl(w.k); })), rest = shuffle(words.filter(function (w) { return lvl(w.k) > 0 && !due(w.k) && lvl(w.k) < MAXB; }));
     var pick = dueW.concat(fresh, rest).slice(0, ROUND);
     if (pick.length < 5) pick = shuffle(words).slice(0, ROUND);
+    focus(true);
     state = { items: pick.map(function (w) { return { w: w, step: 0, miss: false }; }), queue: [], pool: words, n: 0, wrong: 0, total: pick.length };
     state.queue = shuffle(state.items.slice());
     next();

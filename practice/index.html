@@ -41,7 +41,7 @@
 #sec-ls .dl-card{flex:0 1 220px}
 .ex.t-lessoncard{border-left:6px solid var(--c,#1F5FD6)}
 </style>
-<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=6"><script src="../assets/theme.js?v=17"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=58"><script src="brand.js?v=38"></script><script src="../assets/footer.js?v=59" defer></script><link rel="stylesheet" href="../assets/plain.css?v=53"><link rel="stylesheet" href="story.css?v=1">
+<link rel="stylesheet" href="../assets/modern-base.css?v=7"><link rel="stylesheet" href="../assets/modern.css?v=9"><link rel="stylesheet" href="../assets/zones.css?v=6"><script src="../assets/theme.js?v=17"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=61"><script src="brand.js?v=38"></script><script src="../assets/footer.js?v=59" defer></script><link rel="stylesheet" href="../assets/plain.css?v=53"><link rel="stylesheet" href="story.css?v=1">
 </head>
 <body data-sec="practice">
 <script>window.lfIntro&&lfIntro();</script>
@@ -171,7 +171,7 @@ if(!sh.length){var p=document.createElement("p");p.className="sub";p.textContent
 draw()})();});</script>
 <script>document.addEventListener("DOMContentLoaded",function(){(function(){var te=document.getElementById("tab-ex"),tl=document.getElementById("tab-ls"),ex=document.getElementById("sec-ex"),ls=document.getElementById("sec-ls");
 var td=document.getElementById("tab-dr"),dr=document.getElementById("sec-dr"),drLoad=null,drMounted=false;
-function loadDrill(){if(drLoad)return drLoad;var f=["cz-tr.js?v=7","cz-tr-new.js?v=1","cz-tr-lifted.js?v=1","cz-tr-upper.js?v=1","cz-tr-grammar.js?v=1","cz-tr-accounting.js?v=2","cz-tr-opts.js?v=1","drill.js?v=9"];
+function loadDrill(){if(drLoad)return drLoad;var f=["cz-tr.js?v=7","cz-tr-new.js?v=1","cz-tr-lifted.js?v=1","cz-tr-upper.js?v=1","cz-tr-grammar.js?v=1","cz-tr-accounting.js?v=2","cz-tr-opts.js?v=1","drill-topics.js?v=1","drill-words.js?v=1","drill.js?v=10"];
 drLoad=Promise.all(f.map(function(u){return new Promise(function(ok,no){var s=document.createElement("script");s.src=u;s.async=false;s.onload=ok;s.onerror=no;document.head.append(s)})}));drLoad.catch(function(){drLoad=null});return drLoad}
 function show(w){var l=w==="lessons",d=w==="drill";ex.hidden=l||d;ls.hidden=!l;dr.hidden=!d;te.setAttribute("aria-selected",!l&&!d);tl.setAttribute("aria-selected",l);td.setAttribute("aria-selected",d);
 if(d&&!drMounted){var h=document.getElementById("dlhost");h.textContent="Loading the words…";loadDrill().then(function(){if(drMounted)return;drMounted=true;h.textContent="";window.lfDrill.mount(h,{})}).catch(function(){h.textContent="The Word Drill could not load. Reload the page."})}
