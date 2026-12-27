@@ -84,7 +84,8 @@
         items.forEach(function (it) {
           var r = el('div', 'acc-hwr'), t = el('div', 'acc-hwt'); t.append(el('b', '', it.title), el('small', '', 'given ' + when(it.given)));
           r.append(t);
-          if (it.done) r.append(el('span', 'acc-ok', 'Done ' + it.done.right + '/' + it.done.total));
+          if (it.done) r.append(el('span', 'acc-ok', it.done.total ? 'Done ' + it.done.right + '/' + it.done.total : 'Done'));
+          else if (it.part) r.append(el('span', 'acc-ok', it.part.have + ' of ' + it.part.need + ' done'));
           var a = el('a', 'acc-go' + (it.done ? ' alt' : ''), it.done ? 'Again' : 'Start'); a.href = window.lfSync.hwLink(it); r.append(a); box.append(r);
         });
       });
