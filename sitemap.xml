@@ -96,7 +96,6 @@
   <url><loc>https://lessonfollowup.com/practice/topic-listening-true-stories.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-spelling-and-numbers.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-word-drill.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/topic-accounting.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-rankings-first-second-third.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-christmas-toast-say-a-few-words.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html</loc></url>
@@ -118,6 +117,7 @@
   <url><loc>https://lessonfollowup.com/practice/topic-is-the-truck-ready.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-advanced-grammar.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-accounting.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/l/beyond-christmas.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/l/beyond-christmas-starter.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/l/animal-clock.html</loc></url>
@@ -896,31 +896,33 @@
   <url><loc>https://lessonfollowup.com/practice/e/spell-calls-phone-numbers.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/spell-calls-tracking.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/drill-phrasal-verbs.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-describe-the-job.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-dispatch-desk.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-describing-a-home.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-the-uk-and-british-english.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-phrasal-verbs-for-work-and-life-b2.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-formal-or-informal.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-b1-preliminary-exam-practice.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-cooking-verbs-and-recipes.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-extreme-adjectives-freezing-starving-huge.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-the-overlooked-story-of-america.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-the-animal-clock.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-beyond-christmas-starter-four-mystery-holidays.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-beyond-christmas-four-mystery-holidays.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-body-parts-injuries-and-past-simple.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-be-or-do.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-does-she-drive-trucks.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-solve-it-by-phone.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-how-often-late-delayed-cancelled.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-what-s-happening-now.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-is-the-truck-ready.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-the-fear-ladder.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-the-great-classroom-debate.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-what-s-happening-right-now.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-vacation-series.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/e/drill-accounting-and-finance.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-travel-and-hotels.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-idioms.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-countries-and-culture.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-work-and-jobs.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-health-and-hospital.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-transport-and-delivery.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-politics-and-elections.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-everyday-words.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-food-and-drinks.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-crime-and-law.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-linking-words.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-feelings-and-personality.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-family-and-relationships.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-clothes-and-shopping.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-home-and-house.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-formal-and-informal.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-news-and-media.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-weather.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-money-and-accounting.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-environment-and-nature.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-adjectives.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-animals-and-nature.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-holidays-and-parties.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-school-and-study.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-halloween.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-opinions.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/drill-hobbies-and-free-time.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/rank-ordinals-match.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/rank-ordinals-gap.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/rank-race-quiz.html</loc></url>

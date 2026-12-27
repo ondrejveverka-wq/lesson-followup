@@ -7,18 +7,21 @@ const html = fs.readFileSync(P('review.html'), 'utf8');
 const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx);
 for (const m of html.matchAll(/<script src="(exercises[^"?]*\.js)/g)) if (!/exercises-drills/.test(m[1])) vm.runInContext('(function(window){' + fs.readFileSync(P(m[1]), 'utf8') + '\n})(window)', ctx);
 for (const f of ['cz-tr.js', 'cz-tr-new.js', 'cz-tr-lifted.js', 'cz-tr-upper.js', 'cz-tr-grammar.js', 'cz-tr-accounting.js', 'cz-tr-opts.js']) vm.runInContext('(function(window){' + fs.readFileSync(P(f), 'utf8') + '\n})(window)', ctx);
-const EX = ctx.window.EXERCISES, CZ = ctx.window.CZ_TR;
+for (const f of ['drill-topics.js', 'drill-words.js']) vm.runInContext('(function(window){' + fs.readFileSync(P(f), 'utf8') + '\n})(window)', ctx);
+const EX = ctx.window.EXERCISES, CZ = ctx.window.CZ_TR, TOPIC = ctx.window.lfDrillTopic;
 const good = (w) => w && w.length >= 3 && w.length <= 28 && !/[.?!:;]$/.test(w) && w.split(' ').length <= 4 && !/^img:/.test(w);
 const seen = {}, sets = {};
 for (const slug of Object.keys(EX)) {
   const x = EX[slug]; if (x.type !== 'match' || !x.pairs) continue;
-  const set = x.pack || x.title.replace(/^Meanings: /, '').split(' · ')[0];
+  const src = x.pack || x.title.replace(/^Meanings: /, '').split(' · ')[0];
   for (const [w, d] of x.pairs) {
     const k = w.trim().toLowerCase(), cz = CZ[w];
     if (!good(w) || !cz || seen[k] || cz === w || /[…]|\.\.\./.test(cz)) continue;
-    seen[k] = 1; (sets[set] = sets[set] || { lv: {}, words: [] }); sets[set].words.push([w, cz, d]); sets[set].lv[x.level] = (sets[set].lv[x.level] || 0) + 1;
+    seen[k] = 1; const set = TOPIC({ w, d, set: src });
+    (sets[set] = sets[set] || { lv: {}, words: [] }); sets[set].words.push([w, cz, d]); sets[set].lv[x.level] = (sets[set].lv[x.level] || 0) + 1;
   }
 }
+for (const [topic, level, words] of ctx.window.DRILL_EXTRA || []) for (const [w, cz, d] of words) { const k = w.toLowerCase(); if (seen[k]) continue; seen[k] = 1; (sets[topic] = sets[topic] || { lv: {}, words: [] }); sets[topic].words.push([w, cz, d || '']); sets[topic].lv[level] = (sets[topic].lv[level] || 0) + 1; }
 const slugify = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const out = {};
 for (const [set, o] of Object.entries(sets)) {

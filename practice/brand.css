@@ -608,3 +608,20 @@ html.ecb-night .lvcz{color:#e6c97a}
 @media (max-width:560px){.dl-hero{padding:20px 16px 16px;border-radius:18px}.dl-hero-t b{font-size:24px}.dl-hero-t p{font-size:15px}.dl-band{height:54px;padding:6px 12px}.dl-band i{font-size:28px}.dl-body{padding:10px 12px 12px}.dl-body b{font-size:15px}.dl-hero::before{width:56px;height:56px;right:10px}.dl-hero::after{display:none}}
 body[data-sec="practice"] .dl-hero .dl-main small{color:#D8CDB4!important;opacity:1}
 @media (max-width:560px){.dl-hero::before{right:6px;top:6px;width:40px;height:40px;opacity:.12}}
+
+/* Word Drill: while a round runs only the round is shown (27 Dec 2026) */
+html.dl-focus body>*:not(.wrap){display:none!important}
+html.dl-focus .wrap>*:not(:has(#dlhost,#dlapp)){display:none!important}
+html.dl-focus #sec-dr>.dsec-h{display:none}
+html.dl-focus #dlhost,html.dl-focus #dlapp{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;max-width:760px;margin:0 auto;padding:16px 0;box-sizing:border-box}
+html.dl-focus .wrap{padding-top:0;padding-bottom:0}
+html.dl-focus footer,html.dl-focus .lff,html.dl-focus .lfok,html.dl-focus .m-top,html.dl-focus .lf-theme,html.dl-focus .lf-menu,html.dl-focus .topswitch{display:none!important}
+/* same rule with the weight needed to beat plain.css and footer.js (27 Dec 2026) */
+html:not(#z):not(#z).dl-focus body>*:not(.wrap):not(script):not(style),
+html:not(#z):not(#z).dl-focus body .wrap>*:not(:has(#dlhost,#dlapp)):not(#dlhost):not(#dlapp),
+html:not(#z):not(#z).dl-focus body .wrap #sec-dr>.dsec-h,
+html:not(#z):not(#z).dl-focus body footer,
+html:not(#z):not(#z).dl-focus body .lff,
+html:not(#z):not(#z).dl-focus body .lfok,
+html:not(#z):not(#z).dl-focus body .m-top,
+html:not(#z):not(#z).dl-focus body .lf-theme{display:none!important}
