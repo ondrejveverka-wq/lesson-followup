@@ -15,6 +15,7 @@
 
   function showOut() {
     $('in').hidden = true; $('out').hidden = false;
+    var ac = document.querySelector('a.lf-acct'); if (ac) { ac.classList.remove('on'); ac.lastChild.textContent = 'Log in'; } /* session ended: the top-left button must not still show the name */
     var s = document.createElement('script');
     s.src = 'https://accounts.google.com/gsi/client'; s.async = true;
     s.onload = function () {
