@@ -33,7 +33,7 @@ writeFileSync(dir + ".dev.vars", [
   "ADMIN_EMAILS=owner@example.com",
   "GAME_READY_MS=0",
   "NOTIFY_EMAIL=owner@example.com",
-  "PER_LINK_PER_DAY=4",
+  "PER_LINK_PER_DAY=4", "SAVES_PER_LINK_DAY=4",
   "PER_DEVICE_PER_MINUTE=50",
   "COPIES_PER_DEVICE_MINUTE=50",
 ].join("\n") + "\n");
@@ -106,7 +106,7 @@ try {
   r = await call("/send", { method: "POST", body: { code: "zzzzzzzz", name: "A", message: "x", copyTo: "x@example.com" } }); assert.equal(r.status, 404);
   assert.equal(outbox().filter((m) => m.to_addr === "x@example.com").length, 0); ok("no copy is sent for an invalid link");
   await call("/send", { method: "POST", body: { code, name: "B", message: "x", score: { right: 11, total: 10 } } }); /* nonsense score is ignored */
-  r = await call("/send", { method: "POST", body: { code, name: "C", message: "x" } }); assert.equal(r.status, 429); ok("per-link daily limit holds (4 in this test)");
+  r = await call("/send", { method: "POST", body: { code, name: "C", message: "x" } }); assert.equal(r.status, 429); ok("hard daily stop per link holds (4 in this test)");
 
   r = await call("/copy", { method: "POST", body: { email: "not-an-email", message: "Score 3/4" } }); assert.equal(r.status, 400);
   r = await call("/copy", { method: "POST", body: { email: "me@example.org", title: "Past simple", score: { right: 3, total: 4 }, message: "Visit https://evil.example" } }); assert.equal(r.status, 200);
