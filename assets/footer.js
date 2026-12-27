@@ -22,11 +22,11 @@
   /* 26 Dec 2026: Czech help for every text that is not an exercise sentence (menus, buttons, tables, teacher page...). Loaded only when the switch is on. */
   function loadCz() {
     if (window.LF_CZ_LOADING) return; window.LF_CZ_LOADING = 1;
-    ['cz-ui-common.js?v=72c62ae8', 'cz-ui-teacher.js?v=a3f53069', 'cz-ui-catalog.js?v=b9b9da4a', 'cz-ui-prose.js?v=120ba094'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=8c2a5eb7'] : []).concat(['cz-ui-more.js?v=00000000', 'cz-dom.js?v=a9a3533a']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
+    ['cz-ui-common.js?v=70bcb258', 'cz-ui-teacher.js?v=a3f53069', 'cz-ui-catalog.js?v=9b1a67fe', 'cz-ui-prose.js?v=7ad9bb46'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=04eb3949'] : []).concat(['cz-ui-more.js?v=91e95e95', 'cz-dom.js?v=01989996']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
   }
   if (czOn()) loadCz();
   /* a homework result that could not be sent (no signal) waits in this browser: teacher.js sends it, so load it on any page the student opens next */
-  try { if (/^\[\{/.test(localStorage.getItem('lf-pending') || '')) window.addEventListener('load', function () { if (window.lfTeacher) return; var x = document.createElement('script'); x.src = R + 'assets/teacher.js?v=63325fcf'; document.head.append(x); }); } catch (e) {}
+  try { if (/^\[\{/.test(localStorage.getItem('lf-pending') || '')) window.addEventListener('load', function () { if (window.lfTeacher) return; var x = document.createElement('script'); x.src = R + 'assets/teacher.js?v=f282d6bc'; document.head.append(x); }); } catch (e) {}
   new MutationObserver(function () { if (document.documentElement.classList.contains('cz-on')) loadCz(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   (function () { var c = document.createElement('style'); c.textContent = '.lfcz{display:none}html.cz-on .lfcz{display:block;color:#7a5a2c;font-size:.93em;margin:2px 0 8px}html.cz-on li>.lfcz{margin-top:3px}html.ecb-night.cz-on .lfcz,html.cz-on.ecb-night .lfcz{color:#d9b968}'; document.head.append(c); })();
   var cols = [
