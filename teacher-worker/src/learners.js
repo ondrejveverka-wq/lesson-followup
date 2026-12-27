@@ -32,6 +32,16 @@ export function cleanData(d) {
   return { days, words, mistakes, who, drill, name: str(d.name, 60), done, my: /^[a-z0-9]{20}$/.test(String(d.my || "")) ? String(d.my) : "" };
 }
 
+/* A second device that saves before it has downloaded must not wipe what the first one saved: the server keeps the union (the browser already merges this way, so nothing is lost that was meant to stay). */
+export function mergeData(a, b) {
+  const w = new Map(); for (const x of [...a.words, ...b.words]) { const k = String(x.w || "").trim().toLowerCase(); if (!k) continue; const o = w.get(k); if (!o || (x.n || 0) > (o.n || 0)) w.set(k, x); }
+  const drill = { ...a.drill }; for (const k of Object.keys(b.drill || {})) { const x = drill[k], y = b.drill[k]; drill[k] = !x || y[0] > x[0] || (y[0] === x[0] && y[1] >= x[1]) ? y : x; }
+  return {
+    days: [...new Set([...a.days, ...b.days])].sort().slice(-400), words: [...w.values()].slice(0, 300), mistakes: [...new Set([...b.mistakes, ...a.mistakes])].slice(0, 30),
+    who: { ...a.who, ...b.who }, drill, name: b.name || a.name, done: [...new Set([...a.done, ...b.done])].slice(-600), my: b.my || a.my,
+  };
+}
+
 export async function handleLearners(req, env, p, M, h) {
   if (!p.startsWith("/learner/")) return null;
   const { json, fail, body, bump, now } = h;
@@ -39,7 +49,7 @@ export async function handleLearners(req, env, p, M, h) {
 
   if (p === "/learner/auth" && M === "POST") {
     const b = await body(req);
-    if (await bump(env, "llogin:" + (req.headers.get("CF-Connecting-IP") || "?") + ":" + Math.floor(Date.now() / 60000), 120) > 10) return fail(req, env, 429, "Too many tries. Wait a minute.");
+    if (await bump(env, "llogin:" + (req.headers.get("CF-Connecting-IP") || "?") + ":" + Math.floor(now() / 60), 120) > 10) return fail(req, env, 429, "Too many tries. Wait a minute.");
     let g; try { g = await verifyGoogleIdToken(b.credential, env); } catch (e) { return fail(req, env, 401, "Google sign-in did not work: " + e.message); }
     await env.DB.prepare("INSERT INTO learners (id, email, name, created_at, last_login_at) VALUES (?1, ?2, ?3, ?4, ?4) ON CONFLICT(id) DO UPDATE SET email = ?2, name = ?3, last_login_at = ?4")
       .bind(g.id, g.email, String(g.name || "").slice(0, 80), t).run();
@@ -62,9 +72,10 @@ export async function handleLearners(req, env, p, M, h) {
   if (p === "/learner/logout" && M === "POST") { await env.DB.prepare("DELETE FROM learner_sessions WHERE token_hash = ?1").bind(hash).run(); return json(req, env, { ok: true }); }
   if (p === "/learner/data" && M === "GET") { let d = {}; try { d = JSON.parse(me.data || "{}"); } catch { d = {}; } return json(req, env, { data: cleanData(d) }); }
   if (p === "/learner/data" && M === "PUT") {
-    if (await bump(env, "ldata:" + me.id + ":" + Math.floor(Date.now() / 60000), 120) > 30) return fail(req, env, 429, "Too many saves. Wait a minute.");
+    if (await bump(env, "ldata:" + me.id + ":" + Math.floor(now() / 60), 120) > 30) return fail(req, env, 429, "Too many saves. Wait a minute.");
     const b = await body(req);
-    const s = JSON.stringify(cleanData(b.data));
+    let old = {}; try { old = cleanData(JSON.parse(me.data || "{}")); } catch { old = {}; }
+    const s = JSON.stringify(mergeData(old, cleanData(b.data)));
     if (s.length > MAX_BYTES) return fail(req, env, 413, "Too much data.");
     await env.DB.prepare("UPDATE learners SET data = ?1, data_at = ?2 WHERE id = ?3").bind(s, t, me.id).run();
     return json(req, env, { ok: true });
