@@ -143,7 +143,10 @@ window.LF_TEACHER = window.LF_TEACHER || {
   /* the finished exercise goes to the dashboard by itself (only for a student who picked a name; no e-mail) */
   T.report = function (o) {
     try { if (!o.did && T.did) o.did = T.did(); } catch (e) { /* no storage */ }
-    return api('/report', { method: 'POST', auth: false, body: o }).catch(function (e) {
+    return api('/report', { method: 'POST', auth: false, body: o }).then(function (j) {
+      if (!o.score && !(j && j.saved)) { var e = new Error('This exercise has no score. Press Send below to tell your teacher you did it.'); e.status = 400; throw e; } /* a server older than 27 Dec 2026 answers "ok" but does not keep it: never say "saved" then */
+      return j;
+    }).catch(function (e) {
       if (!again(e)) throw e;
       queue(o); e.message = 'No connection right now. Your result is kept on this device and goes to your teacher by itself the next time you open this site.'; e.queued = true; throw e;
     });

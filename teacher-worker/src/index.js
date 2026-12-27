@@ -415,7 +415,7 @@ async function route(req, env) {
     if (DID_RE.test(String(b.did || ""))) try {
       await env.DB.prepare("INSERT INTO link_devices (code, did, opened_at, sent) VALUES (?1, ?2, ?3, 1) ON CONFLICT(code, did) DO UPDATE SET sent = 1").bind(code, String(b.did), now()).run();
     } catch (e) { /* migration 005 not run yet */ }
-    return json(req, env, { ok: true, name: st.name });
+    return json(req, env, { ok: true, name: st.name, saved: true });
   }
 
   if (p === "/send" && M === "POST") {
