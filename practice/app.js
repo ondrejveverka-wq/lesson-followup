@@ -1657,6 +1657,22 @@ function startPlayer() {
   ps.append(title);
   /* 23 Dec 2026: once the first answer is given, How to play and the example fold away; a new Next / Finish button is scrolled into view above the phone's bottom bar */
   ps.addEventListener('click', (ev) => { if (ev.target.closest && ev.target.closest('.card') && !ev.target.closest('.top')) ps.classList.add('started'); });
+  /* 27 Dec 2026: tell screen readers the result. Right and wrong were only shown by colour; this hidden live region says "Correct" or "Not quite" once per answer (all types add the class ok or bad; a wrong tap also reveals the right one, so any bad means "Not quite") */
+  const live = el('p'); live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite');
+  live.style.cssText = 'position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap';
+  ps.append(live);
+  let liveT = 0, liveOk = 0, liveBad = 0;
+  new MutationObserver((list) => {
+    for (const m of list) {
+      if (m.target === live || m.type !== 'attributes') continue;
+      const was = (m.oldValue || '').split(/\s+/), now = m.target.classList;
+      if (now.contains('ok') && !was.includes('ok')) liveOk++;
+      if (now.contains('bad') && !was.includes('bad')) liveBad++;
+    }
+    if (!liveOk && !liveBad) return;
+    clearTimeout(liveT);
+    liveT = setTimeout(() => { live.textContent = liveBad ? 'Not quite.' : 'Correct.'; liveOk = liveBad = 0; }, 200);
+  }).observe(ps, { attributes: true, attributeFilter: ['class'], attributeOldValue: true, subtree: true });
   let lastNext = null;
   new MutationObserver(() => {
     const nb = [...ps.querySelectorAll('button')].find((x) => /^(Next|Finish|Check)\b/.test(x.textContent.trim()) && x.offsetParent);
