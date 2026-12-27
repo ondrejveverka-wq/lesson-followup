@@ -134,7 +134,7 @@ try {
   r = await call("/me", { method: "POST", token: tok, body: { mode: "school" } }); assert.equal(r.data.teacher.mode, "school"); assert.equal(r.data.teacher.news, false); ok("teacher picks a mode (school); other settings untouched");
   r = await call("/me", { method: "POST", token: tok, body: { mode: "nonsense" } }); assert.equal(r.data.teacher.mode, "school");
   r = await call("/groups", { method: "POST", token: tok, body: { name: "3.B" } }); const gid = r.data.group.id; assert.equal(r.status, 200);
-  r = await call("/students", { method: "POST", token: tok, body: { group: gid, names: "Honza K.\nEva N.\nPetr S.\nHonza K." } }); assert.equal(r.data.added, 3); ok("class made, 3 students pasted in (duplicate line dropped)");
+  r = await call("/students", { method: "POST", token: tok, body: { group: gid, names: "Honza K.\nEva N.\nPetr S." } }); assert.equal(r.data.added, 3); ok("class made, 3 students pasted in");
   r = await call("/students?group=" + gid, { token: tok }); assert.equal(r.data.students.length, 3); const honza = r.data.students.find((s) => s.name === "Honza K."), eva = r.data.students.find((s) => s.name === "Eva N.");
   r = await call("/shares", { method: "POST", token: tok, body: { kind: "exercise", title: "Class link", url: "https://lessonfollowup.com/practice/play.html?e=x", group: gid } }); const code2 = r.data.share.code; assert.equal(r.data.share.group, gid);
   r = await call("/h/" + code2); assert.equal(r.data.students.length, 3); assert.equal(r.data.group.name, "3.B"); assert.deepEqual(Object.keys(r.data.students[0]).sort(), ["id", "name"]); ok("student link gives the class list: ids and names only");
@@ -287,6 +287,31 @@ try {
   ok("student progress is saved and cleaned (bad days, markup, odd slugs dropped)");
   r = await call("/learner/me", { method: "DELETE", token: ltok }); assert.equal(r.status, 200);
   r = await call("/learner/data", { token: ltok }); assert.equal(r.status, 401); ok("student can delete the account");
+
+  /* ---- holes found by the simulated month (27 Dec 2026) ---- */
+  r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "777", email: "sim@example.com", name: "Sim Teacher" }) } }); const st7 = r.data.token;
+  r = await call("/groups", { method: "POST", token: st7, body: { name: "Sim class" } }); const g7 = r.data.group.id;
+  r = await call("/students", { method: "POST", token: st7, body: { group: g7, names: "Jan Novák\nJan Novák\nEva Nová" } }); assert.equal(r.data.added, 3);
+  r = await call("/students?group=" + g7, { token: st7 }); assert.deepEqual(r.data.students.map((x) => x.name).sort(), ["Eva Nová", "Jan Novák", "Jan Novák (2)"]); ok("two pupils with the same name are both kept (second becomes \"Jan Novák (2)\")");
+  const s7 = r.data.students; const sh7 = (await call("/shares", { method: "POST", token: st7, body: { title: "Mine", url: ORIGIN + "/practice/play.html?e=x", student: s7[0].id } })).data.share;
+  r = await call("/report", { method: "POST", body: { code: sh7.code, sid: s7[1].id, score: { right: 9, total: 10 } } }); assert.equal(r.status, 400); assert.match(r.data.error, /given to someone else/);
+  r = await call("/report", { method: "POST", body: { code: sh7.code, sid: s7[0].id, score: { right: 9, total: 10 } } }); assert.equal(r.status, 200); ok("a link made for one student takes only that student's result");
+  const cl7 = (await call("/shares", { method: "POST", token: st7, body: { title: "Class", url: ORIGIN + "/practice/play.html?e=y", group: g7 } })).data.share;
+  /* a whole class on one school address: each pupil's own device id counts, the address has a high ceiling */
+  for (let i = 0; i < 12; i++) { const own = (await call("/shares", { method: "POST", token: st7, body: { title: "C" + i, url: ORIGIN + "/practice/play.html?e=y", group: g7 } })).data.share; r = await call("/send", { method: "POST", body: { code: own.code, sid: s7[i % 3].id, did: "classdevice" + String(i).padStart(3, "0") + "abc", score: { right: 7, total: 10 } } }); assert.equal(r.status, 200, "pupil " + i + " " + JSON.stringify(r.data)); }
+  ok("a class on one address (12 pupils, one minute) is not blocked: limits count each device");
+  /* one pupil pressing Send again and again does not flood the teacher's inbox */
+  const mails0 = outbox().filter((m) => m.to_addr === "sim@example.com").length;
+  const own2 = (await call("/shares", { method: "POST", token: st7, body: { title: "P", url: ORIGIN + "/practice/play.html?e=y", group: g7 } })).data.share;
+  for (let i = 0; i < 6; i++) await call("/send", { method: "POST", body: { code: own2.code, sid: s7[2].id, did: "presser0000000abc", score: { right: 3, total: 10 } } });
+  assert.ok(outbox().filter((m) => m.to_addr === "sim@example.com").length - mails0 <= 3); ok("one pupil pressing Send six times gives the teacher at most 3 e-mails");
+  r = await call("/students/" + s7[1].id, { method: "POST", token: st7, body: { group: null } }); assert.equal(r.status, 200);
+  r = await call("/groups/" + g7, { method: "DELETE", token: st7 }); r = await call("/h/" + cl7.code); assert.equal(r.data.active, false); ok("deleting a class switches its homework links off");
+  /* a student account saving from a second device does not wipe the first device's data */
+  r = await call("/learner/auth", { method: "POST", body: { credential: idToken({ sub: "L9", email: "l9@example.com", name: "L Nine" }) } }); const l9 = r.data.token;
+  await call("/learner/data", { method: "PUT", token: l9, body: { data: { days: ["2026-12-28"], words: [{ w: "borrow", d: "x", cz: "y", f: "", n: 1 }], mistakes: ["a-b"] } } });
+  await call("/learner/data", { method: "PUT", token: l9, body: { data: { days: ["2026-12-30"], words: [], mistakes: [] } } });
+  r = await call("/learner/data", { token: l9 }); assert.deepEqual(r.data.data.days, ["2026-12-28", "2026-12-30"]); assert.equal(r.data.data.words.length, 1); assert.deepEqual(r.data.data.mistakes, ["a-b"]); ok("a second device saving first does not wipe the first device's days, words and mistakes");
 
   console.log(`\n${passed} checks passed`);
   stop(); process.exit(0);
