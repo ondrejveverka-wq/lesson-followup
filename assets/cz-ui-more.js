@@ -1,12 +1,16 @@
 /* Czech for texts added or found missing in the user experience audit (27 Dec 2026). Loaded last, so a line here wins over an older one.
    Students are addressed "ty", teachers "vy". */
 (window.LF_CZ_D = window.LF_CZ_D || []).push({
+"Next exercise →": "Další cvičení →",
+"← All exercises": "← Všechna cvičení",
+"Your coffee card": "Tvoje kávová karta",
+"Keep your streak safe. Log in free to save it, with your words and mistakes, on every device. Optional.": "Nepřijdi o svou sérii. Přihlas se zdarma a měj ji, slovíčka i chyby na každém zařízení. Nepovinné.",
 "Great job!": "Skvělá práce!",
 "Nice try!": "Dobrý pokus!",
-"{n}/{n} score": "{n}/{n} skóre",
-"{n} mistakes": "chyb: {n}",
-"{n} mistake": "{n} chyba",
-"{n}:{n} time": "čas {n}:{n}",
+"{n}/{n} score": "skóre",
+"{n} mistakes": "chyby",
+"{n} mistake": "chyba",
+"{n}:{n} time": "čas",
 "↺ Try again": "↺ Zkusit znovu",
 "Try again": "Zkusit znovu",
 "More like this (Volume {n})": "Chci další podobné (díl {n})",
