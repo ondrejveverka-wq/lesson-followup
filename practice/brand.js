@@ -262,7 +262,7 @@
       if (n) a.append(mk('span', 'hp-n', String(n)));
       row.append(a);
     }
-    pill('level.html', 'quiz', lv ? 'Level test (' + lv + ')' : 'Find your level', 0, 'A short test: which level are you?');
+    var lb = document.querySelector('#lvlban .np-t'); if (lb && lv) lb.innerHTML = 'Your level: ' + lv + ' <i>test again</i>';
     pill('review.html#words', 'flip', 'My words', due, 'Words you saved from stories, shown again at the right time');
     pill('drill.html', 'bean', 'Word Drill', 0, 'Short rounds that drill words until they stick');
     pill('review.html#mistakes', 'restart', 'Review mistakes', m.length, 'Practise again the exercises where you made mistakes');
