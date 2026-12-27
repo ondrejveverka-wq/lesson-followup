@@ -5,7 +5,7 @@
   var T = window.lfTeacher;
   if (!T) return;
   var $ = function (id) { return document.getElementById(id); };
-  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var api = T.api;
 
   var st = { mode: null, groups: [], shares: [], students: [], group: '', share: '', q: '', board: null, openStudent: '', detail: null, busy: '' };

@@ -81,7 +81,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
     '.lfsh select{font:inherit;padding:10px 12px;border:1.5px solid #c9c2b0;border-radius:10px;background:#fff;color:#0E1A33;max-width:100%}' +
     '@media print{.lfsh{display:none!important}}';
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function copy(text, btn) {
     var done = function () { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = t; }, 1500); };
     if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {}); else done();
