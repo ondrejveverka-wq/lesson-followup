@@ -1675,11 +1675,14 @@ function startPlayer() {
     clearTimeout(liveT);
     liveT = setTimeout(() => { live.textContent = liveBad ? 'Not quite.' : 'Correct.'; liveOk = liveBad = 0; }, 200);
   }).observe(ps, { attributes: true, attributeFilter: ['class'], attributeOldValue: true, subtree: true });
-  let lastNext = null;
+  /* 27 Dec 2026: only after the student has done something (long exercises used to open at their bottom), and "Check" / "Next page" never push the start of the exercise off the screen */
+  let lastNext = null, acted = false;
+  ['pointerdown', 'click', 'keydown'].forEach((t) => ps.addEventListener(t, () => { acted = true; }, true));
   new MutationObserver(() => {
+    if (!acted) return;
     const nb = [...ps.querySelectorAll('button')].find((x) => /^(Next|Finish|Check)\b/.test(x.textContent.trim()) && x.offsetParent);
     if (!nb || nb === lastNext) return; lastNext = nb;
-    requestAnimationFrame(() => { const r = nb.getBoundingClientRect(), lim = window.innerHeight - 110; if (r.bottom > lim) window.scrollBy({ top: r.bottom - lim, behavior: 'auto' }); });
+    requestAnimationFrame(() => { const r = nb.getBoundingClientRect(), lim = window.innerHeight - 110; if (r.bottom <= lim) return; const early = /^(Check|Next page)/.test(nb.textContent.trim()), room = stage.getBoundingClientRect().top - 12; const by = early ? Math.min(r.bottom - lim, room) : r.bottom - lim; if (by > 0) window.scrollBy({ top: by, behavior: 'auto' }); });
   }).observe(ps, { childList: true, subtree: true });
   /* topic photo banner, only when the exercise has no photos of its own */
   const ownPics = /"img:|"img"\s*:/.test(JSON.stringify([ex.items, ex.pairs, ex.cards, ex.prompts, ex.categories]));
