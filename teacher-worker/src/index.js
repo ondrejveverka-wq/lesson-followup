@@ -78,6 +78,9 @@ function cleanEmail(v) { const e = String(v == null ? "" : v).trim().toLowerCase
 function cleanMistakes(a) { return (Array.isArray(a) ? a : []).slice(0, MISTAKE_MAX).map((x) => oneLine(x, 160)).filter(Boolean); }
 /* names are compared without capitals and, second, without accents: "Šárka", "ŠÁRKA" and "Sarka" (typed on a phone) are one person. SQLite's LOWER() knows only a-z, so it is done here. */
 const low = (x) => String(x || "").normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim();
+/* Czech alphabet order (Č after C, Š after S); the database would put Řehoř and Šárka after Z */
+const csOrder = new Intl.Collator("cs", { sensitivity: "base", numeric: true });
+const byName = (list) => (list || []).sort((a, b) => csOrder.compare(a.name, b.name));
 const plain = (x) => low(x).normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 /* works out which of the teacher's students a result belongs to: a picked id, else the typed name (or added as a new student) */
 async function findStudent(env, teacherId, groupId, sid, name) {
@@ -327,7 +330,7 @@ async function route(req, env) {
       try {
         const g = await env.DB.prepare("SELECT name FROM groups WHERE id = ?1").bind(s.group_id).first();
         group = { id: s.group_id, name: g ? g.name : "" };
-        students = ((await env.DB.prepare("SELECT id, name FROM students WHERE group_id = ?1 ORDER BY name COLLATE NOCASE LIMIT 300").bind(s.group_id).all()).results) || [];
+        students = byName((await env.DB.prepare("SELECT id, name FROM students WHERE group_id = ?1 LIMIT 1600").bind(s.group_id).all()).results);
       } catch (e) { /* tables not there yet */ }
     }
     let student = null;
@@ -632,7 +635,7 @@ async function route(req, env) {
     const st = env.DB.prepare("SELECT s.id, s.name, s.nick, s.note, s.group_id, (SELECT COUNT(*) FROM results r WHERE r.student_id = s.id) AS done, (SELECT MAX(at) FROM results r WHERE r.student_id = s.id) AS last_at " +
       "FROM students s WHERE s.teacher_id = ?1" + q + " ORDER BY s.name COLLATE NOCASE LIMIT 1600");
     const r = await (g && g !== "none" ? st.bind(me.id, g) : st.bind(me.id)).all();
-    return json(req, env, { students: r.results || [] });
+    return json(req, env, { students: byName(r.results) });
   }
   if (p === "/students" && M === "POST") {
     const b = await body(req);
@@ -735,7 +738,7 @@ async function route(req, env) {
     const gv0 = await env.DB.prepare("SELECT code, title, url, created_at, student_id, group_id FROM shares WHERE teacher_id = ?1 AND (student_id = ?2 OR (student_id IS NULL AND group_id = ?3) OR code IN (SELECT code FROM results WHERE student_id = ?2)) ORDER BY created_at DESC LIMIT 120").bind(me.id, st.id, st.group_id || "-").all();
     const didCodes = new Set(((await env.DB.prepare("SELECT code FROM results WHERE student_id = ?1").bind(st.id).all()).results || []).map((x) => x.code));
     const gv = { results: (gv0.results || []).filter((x) => didCodes.has(x.code) || (x.created_at >= oldest(env) && (x.student_id || inGroupAt(st, x)))).slice(0, 100) };
-    return json(req, env, { student: st, given: gv.results || [], results: (r.results || []).map((x) => { const o = readParts(x.parts), q = progressOf(x, x); const parts = Object.keys(o).length ? Object.keys(o).map((k) => ({ ex: k, ...o[k] })).sort((a, b) => a.at - b.at) : null; const { parts: _p, ...rest } = x; return { ...rest, have: q.have, need: q.need, mistakes: safeList(x.mistakes), parts }; }) });
+    return json(req, env, { student: st, given: gv.results || [], results: (r.results || []).map((x) => { const o = readParts(x.parts), q = progressOf(x, x); const parts = Object.keys(o).length ? Object.keys(o).map((k) => ({ ex: k, ...o[k] })).sort((a, b) => a.at - b.at) : null; const { parts: _p, ...rest } = x; return { ...rest, right_n: q.right, total: q.total, wrong: q.total - q.right, have: q.have, need: q.need, mistakes: safeList(x.mistakes), parts }; }) });
   }
 
   /* ---- private mode: one big table. Every student with note and group, and for one homework link who got it, who did it, who did not ---- */
@@ -747,7 +750,8 @@ async function route(req, env) {
     let studs; /* email = migration 011, group_at = migration 014 */
     try { studs = ((await env.DB.prepare(sq.replace("#E", ", s.email, s.group_at")).bind(me.id).all()).results) || []; }
     catch (e) { try { studs = ((await env.DB.prepare(sq.replace("#E", ", s.email")).bind(me.id).all()).results) || []; } catch (e2) { studs = ((await env.DB.prepare(sq.replace("#E", "")).bind(me.id).all()).results) || []; } }
-    const groups = ((await env.DB.prepare("SELECT g.id, g.name, (SELECT COUNT(*) FROM students x WHERE x.group_id = g.id) AS n FROM groups g WHERE g.teacher_id = ?1 ORDER BY g.name COLLATE NOCASE").bind(me.id).all()).results) || [];
+    byName(studs);
+    const groups = byName((await env.DB.prepare("SELECT g.id, g.name, (SELECT COUNT(*) FROM students x WHERE x.group_id = g.id) AS n FROM groups g WHERE g.teacher_id = ?1").bind(me.id).all()).results);
     let res = new Map(), missed = [];
     if (sh) {
       const rr = ((await env.DB.prepare("SELECT * FROM results WHERE code = ?1").bind(sh.code).all()).results) || [];

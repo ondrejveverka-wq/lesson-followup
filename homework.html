@@ -14,7 +14,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=12"><link rel="stylesheet" href="assets/modern-base.css?v=7"><link rel="stylesheet" href="assets/modern.css?v=9"><link rel="stylesheet" href="assets/zones.css?v=6"><script src="assets/theme.js?v=17"></script><script src="assets/footer.js?v=60" defer></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500;1,700&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/brand-day.css?v=8"><script src="assets/mode.js?v=4"></script><style>
+<link rel="stylesheet" href="assets/style.css?v=12"><link rel="stylesheet" href="assets/modern-base.css?v=7"><link rel="stylesheet" href="assets/modern.css?v=9"><link rel="stylesheet" href="assets/zones.css?v=6"><script src="assets/theme.js?v=17"></script><script src="assets/footer.js?v=61" defer></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500;1,700&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/brand-day.css?v=8"><script src="assets/mode.js?v=4"></script><style>
 .tch .tbox{background:#fff;border:1px solid #E4DCC6;border-radius:16px;padding:20px 22px;margin:22px 0}
 .tch .tbox.warn{border-color:#D9472B}
 .tch .tsteps{display:block;margin:0 0 16px;padding-left:22px;line-height:1.6;font-size:16px}.tch .tsteps li{margin:6px 0}
@@ -70,8 +70,8 @@ html.ecb-night .hw .hwc{text-align:left;background:#16223F;border-color:#2A3A60}
   function link(it) { try { var u = new URL(it.url, location.href); if (!/^(https:\/\/(www\.)?lessonfollowup\.com|http:\/\/localhost)/.test(u.origin)) return '#'; u.searchParams.set('h', it.code); return u.href; } catch (e) { return '#'; } }
   function card(it, done) {
     var h = '<div class="hwc"><div><b class="t">' + esc(it.title) + '</b><small>given ' + when(it.given) + '</small>' +
-      (done ? '<small class="ok">Done ' + it.done.right + '/' + it.done.total + ' · ' + when(it.done.at) + '</small>' : '<small class="no">Not done yet</small>') + '</div>' +
-      '<a class="go" href="' + esc(link(it)) + '">' + (done ? 'Do it again' : 'Start') + '</a></div>';
+      (done ? '<small class="ok">Done ' + (it.done.total ? it.done.right + '/' + it.done.total : '') + ' · ' + when(it.done.at) + '</small>' : '<small class="no">' + (it.part ? it.part.have + ' of ' + it.part.need + ' exercises done' : 'Not done yet') + '</small>') + '</div>' +
+      '<a class="go" href="' + esc(link(it)) + '">' + (done ? 'Do it again' : it.part ? 'Continue' : 'Start') + '</a></div>';
     return h;
   }
   if (!/^[a-z0-9]{20}$/.test(tok)) { $('msg').textContent = 'This link is not complete. Ask your teacher for a new one.'; return; }

@@ -185,7 +185,7 @@
     var m = levelIdx(st), o = overall(st, ls), lvl = ORDER[Math.max(o, 0)], beginner = o < 0;
     var g = skillIdx(st, 'g'), v = skillIdx(st, 'v'), l = ls ? lIdx(ls) : null;
     var res = { overall: lvl, grammar: lbl(g), vocabulary: lbl(v), listening: ls ? lbl(l) : '', mode: st.mode, date: new Date().toISOString().slice(0, 10) };
-    try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=10'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
+    try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=11'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
     try { localStorage.setItem('lf-level', lvl); localStorage.setItem('lf-level-detail', JSON.stringify(res)); } catch (e) {}
     root.innerHTML = ''; root.classList.add('lvres');
     root.append(el('p', 'sub', 'Your result'));
@@ -203,24 +203,32 @@
   function sendBox(res) {
     var saved = ''; try { saved = localStorage.getItem('lf-name') || ''; } catch (e) {}
     var box = el('div', 'send sendme hwsend'), hd = el('p', 'sendhd', 'Send your result to your teacher'); box.append(hd);
-    TCH.shareInfo(hw).then(function (j) { if (j.teacher) hd.textContent = 'Send your result to your teacher, ' + j.teacher; if (!j.active) { out.textContent = 'Your teacher has switched this link off, so it cannot send.'; b.disabled = true; } }).catch(function () {});
+    TCH.shareInfo(hw).then(function (j) { if (j.teacher && !auto) hd.textContent = 'Send your result to your teacher, ' + j.teacher; if (!j.active) { out.textContent = 'Your teacher has switched this link off, so it cannot send.'; b.disabled = true; } }).catch(function () {});
     var n = el('input'); Object.assign(n, { type: 'text', placeholder: 'Your name', autocomplete: 'name', maxLength: 60 }); n.value = saved;
     var out = el('p', 'senderr', ''), b = el('button', 'btn go', 'Send'), done = false;
+    var who = null, saving = Promise.resolve(), auto = false;
+    var right = st.answers.filter(function (a) { return a.ok; }).length;
+    var line = 'Level test (' + st.mode + '): ' + res.overall + '. Grammar ' + res.grammar + ', vocabulary ' + res.vocabulary + (res.listening ? ', listening ' + res.listening : '');
+    var wrong = st.answers.filter(function (a) { return !a.ok; }).slice(0, 40).map(function (a) { return '[' + ORDER[a.level] + ' ' + (a.kind === 'g' ? 'grammar' : a.kind === 'v' ? 'vocabulary' : 'listening') + '] ' + a.it.q + ' Answer: ' + (a.given || "(didn't know)") + ' · Correct: ' + (a.it.ans || a.it.ok[0]); });
+    var pack = function (o) { return Object.assign({ code: hw, score: { right: right, total: st.answers.length }, done: true, mistakes: [line].concat(wrong) }, o); }; /* the level is the first line, so it is on the dashboard too, not only in the e-mail */
+    if (TCH.who) saving = TCH.who(hw).then(function (w) {
+      who = w; if (w && w.mine) { box.textContent = 'This is your own homework link. You are only trying it out: nothing is saved.'; return; }
+      if (window.lfSync && window.lfSync.hwDone) window.lfSync.hwDone(hw, null);
+      if (!w || !w.sid) return; n.value = w.name;
+      return TCH.report(pack({ sid: w.sid })).then(function () { auto = true; hd.textContent = '✓ Your result is saved for your teacher.'; n.hidden = true; b.hidden = true; }).catch(function (e) { out.textContent = e.message; });
+    });
     b.onclick = function () {
       if (done) return; var name = n.value.trim();
       if (!name) { out.textContent = 'Please write your name first, so your teacher knows who you are.'; n.focus(); return; }
       try { localStorage.setItem('lf-name', name); } catch (e) {}
       done = true; b.disabled = true; out.textContent = 'Sending…';
-      var wrong = st.answers.filter(function (a) { return !a.ok; }).slice(0, 40).map(function (a, i) { return (i + 1) + '. [' + ORDER[a.level] + ' ' + (a.kind === 'g' ? 'grammar' : a.kind === 'v' ? 'vocabulary' : 'listening') + '] ' + a.it.q + ' Answer: ' + (a.given || "(didn't know)") + ' · Correct: ' + (a.it.ans || a.it.ok[0]); });
-      var right = st.answers.filter(function (a) { return a.ok; }).length;
-      var msg = ['Name: ' + name, 'Level test (' + st.mode + '): ' + res.overall, 'Grammar: ' + res.grammar, 'Vocabulary: ' + res.vocabulary].concat(res.listening ? ['Listening: ' + res.listening] : []).concat(['Date: ' + new Date().toLocaleString()]).join('\n') + (wrong.length ? '\n\nMistakes:\n' + wrong.join('\n') : '');
-      TCH.send({ code: hw, name: name, subject: 'Level test ' + res.overall + ': ' + name, message: msg, score: { right: right, total: st.answers.length } })
+      saving.then(function () { return TCH.send(pack({ name: name, sid: who && who.sid && who.name === name ? who.sid : undefined, note: line, title: 'Level test' })); })
         .then(function (j) { out.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + '. Thank you!'; b.textContent = '✓ Sent'; })
         .catch(function (e) { done = false; b.disabled = false; out.textContent = (e && e.message) || "It didn't send. Check your internet and try again."; });
     };
     var rw = el('div', 'row'); rw.append(b); box.append(n, out, rw); root.append(box);
   }
-  if (TCH && hw) TCH.opened(hw);
+  if (TCH && hw) { TCH.opened(hw); if (TCH.who) TCH.who(hw); /* a class link asks for the name first */ }
   var qm = new URLSearchParams(location.search).get('m');
   if (qm === 'quick' || qm === 'medium' || qm === 'accurate') begin(qm); else chooser();
 })();
