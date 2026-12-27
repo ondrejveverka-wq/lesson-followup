@@ -237,8 +237,8 @@
     /* card 1: streak */
     var c = mk('div', 'progcard');
     c.append(mk('h3', 'pg-h', 'Your streak'));
-    c.append(mk('p', 'pg-big', s ? s + (s === 1 ? ' day' : ' days') + ' in a row' + '' : 'Not started yet'));
-    c.append(mk('p', 'pg-sub', !s ? 'Finish one exercise today to start. You get a coffee for every day you practise.' : todayDone ? 'Nice, today is done. Come back tomorrow.' : 'Do one exercise today to keep it going.'));
+    c.append(mk('p', 'pg-big', s ? s + (s === 1 ? ' day' : ' days') + ' in a row' + '' : done.length ? 'Welcome back' : 'Not started yet'));
+    c.append(mk('p', 'pg-sub', !s && done.length ? 'You have practised on ' + done.length + (done.length === 1 ? ' day' : ' days') + ' so far. One exercise today starts a new row of coffees.' : !s ? 'Finish one exercise today to start. You get a coffee for every day you practise.' : todayDone ? 'Nice, today is done. Come back tomorrow.' : 'Do one exercise today to keep it going.'));
     var row = mk('div', 'pg-cups'), names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
     for (var i = 6; i >= 0; i--) {
       var t = Date.now() - i * 864e5, k = dkey(t), on = done.indexOf(k) > -1;
@@ -250,13 +250,13 @@
     c.append(row);
     var tchr = false; try { var tj = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); tchr = !!(tj && tj.token); } catch (e) {}
     var mp = mk('a', 'pg-go', tchr ? 'My students \u203A' : 'My progress and homework \u203A'); mp.href = tchr ? '../teacher.html' : 'account.html'; c.append(mp); /* a signed-in teacher gets the teacher's page, not the student account (26 Dec 2026) */
-    wrap.append(c);
+    if (!l) wrap.append(c);
     /* card 2: the exercise I opened and did not finish */
     if (l) {
       var u = mk('div', 'progcard pg-nf'); u.append(mk('h3', 'pg-h', 'Not finished'));
       u.append(mk('p', 'pg-sub', 'You started this exercise but did not finish it:'));
       u.append(mk('p', 'pg-big pg-title', ex[l.s].title));
-      var a = mk('a', 'pg-go', 'Finish it ›'); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; u.append(a); wrap.append(u);
+      var a = mk('a', 'pg-go', 'Finish it ›'); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; u.append(a); wrap.append(u, c); /* the unfinished exercise first: it is the one thing to tap */
     }
     return wrap;
   }
@@ -312,8 +312,10 @@
   /* ---------- index page: intro, demo, surprise, card ---------- */
   window.lfIndex = function () {
     var cardSlot = document.getElementById('stampslot');
+    /* somebody who has practised here before sees "Not finished" and the streak first, the introduction after them (27 Dec 2026) */
+    if (cardSlot && daysDone().length) { var hero = document.querySelector('.bhero'), rowEl = cardSlot.closest('.bh-row'); if (hero && rowEl) { hero.parentNode.insertBefore(rowEl, hero); document.documentElement.classList.add('lf-back'); } }
     helperPills(); whenSync(hwBanner);
-    if (cardSlot) { var cd = card(stamps(), false); cardSlot.append(cd); var pb = progressBox(); if (pb) cardSlot.append(pb); }
+    if (cardSlot) { var cd = card(stamps(), false), pb = progressBox(); if (daysDone().length) cardSlot.append(pb, cd); else cardSlot.append(cd, pb); }
     softReveal();
     var ids = Object.keys(window.EXERCISES || {}).filter(function (k) { return !/^ai-/.test(k); });
     var sur = document.getElementById('surprise');

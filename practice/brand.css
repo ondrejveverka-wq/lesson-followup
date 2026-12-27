@@ -455,7 +455,7 @@ html.ecb-night .tag-review{color:#F5C842!important}
 .czline{margin:.25rem 0 .6rem;font-size:.92rem;color:#7a5a1a;font-style:italic}
 .hint .czline{display:block;margin:.3rem 0 0}
 .opt .czline.czopt{display:block;margin:.1rem 0 0;font-size:.8rem;font-style:italic;opacity:.8}
-html.dark .czline,html[data-theme=dark] .czline{color:#e6c97a}
+html.dark .czline,html[data-theme=dark] .czline,html.ecb-night .czline{color:#e6c97a}
 
 /* 22 Dec 2026: streak mugs as big as the beans (the cup drawing has air around it, so the svg is wider than its column) */
 .progrow .pg-cup svg,.pg-cup svg{width:100%;max-width:none;height:auto;margin:0 0 2px}
@@ -624,3 +624,24 @@ html:not(#z):not(#z).dl-focus body .lff,
 html:not(#z):not(#z).dl-focus body .lfok,
 html:not(#z):not(#z).dl-focus body .m-top,
 html:not(#z):not(#z).dl-focus body .lf-theme{display:none!important}
+
+/* 27 Dec 2026, user experience audit */
+.sharebtn .shs{display:none}
+@media (max-width:560px){body.is-play .top .sharebtn .shs{display:inline}}
+.bkt{font:inherit;color:inherit;background:none;border:0;padding:4px 10px;min-height:36px;cursor:pointer;border-radius:10px;letter-spacing:inherit}
+.hwwait{opacity:.45}
+.hwnote .hwagain{display:block;margin-top:6px;font-weight:700}
+.hwnote.hwbad{background:#FDE7E3;color:#7A1C10;border:1.5px solid #D9534A;border-radius:12px;padding:12px 14px;font-weight:600}
+.fin .hwsaved{margin:12px 0 0;padding:10px 14px;border-radius:12px;background:#E3F4E8;color:#14532D;font-weight:700}
+.fin .hwsaved:empty{display:none}
+.fin .hwsaved.wait{background:#FFF1C9;color:#5C4300}
+.fin .hwend{margin:12px 0 0;font-weight:600}
+.fin h2:focus,.playstage .q:focus{outline:none}
+/* right and wrong also by a sign, not only by colour */
+.opt.ok::after,.circ.ok::after,.lopt.ok::after{content:" \2713";font-weight:700}
+.opt.bad::after,.circ.bad::after,.lopt.bad::after{content:" \2717";font-weight:700}
+.gapin,.writein{max-width:100%;box-sizing:border-box}
+
+#plgo{display:inline-flex;align-items:center;margin:18px 0 8px;text-decoration:none}
+.hwmore{text-align:left;margin:4px 0}.hwmore>summary{cursor:pointer;font-weight:600;font-size:14px;padding:9px 2px;min-height:36px}.hwsend.need{margin:0 0 14px!important}
+.hwsend [hidden]{display:none!important}

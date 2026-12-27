@@ -605,3 +605,15 @@ html:not(#z):not(#z) body a.np-level .lv-long{display:none}
 @media (max-width:560px){html:not(#z):not(#z) body a.np-level{min-height:76px}html:not(#z):not(#z) body a.np-level .np-t{font-size:21px}html:not(#z):not(#z) body a.np-level .np-lvl{width:46px;height:38px}}
 /* 27 Dec 2026: the exercise area keeps its height while the exercise loads, so the footer does not jump down */
 body.is-play #app,#dlapp,#acc{min-height:100vh}
+
+/* 27 Dec 2026, user experience audit: while you search on a phone, the results come first (the level row stays, the four choices become one row you can swipe) */
+@media (max-width:640px){
+html body .filters.searching .shelf,html body .filters.searching .ftoggle,html body .filters.searching:not(.fopen) .fwrap{display:none!important}
+html body .filters.searching .skills{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:6px -4px 2px;padding:2px 4px 6px;-webkit-overflow-scrolling:touch}
+html body .filters.searching .sk{flex:none;white-space:nowrap}
+html body .filters.searching .jumpto{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}html body .filters.searching .jumpto>*{flex:none;white-space:nowrap}
+}
+.list>.near,.list>.nores{grid-column:1/-1;width:100%}
+.nores-l{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 0}
+.pschart{-webkit-overflow-scrolling:touch}
+@media (max-width:480px){.pschart table{font-size:14px!important}.pschart th,.pschart td{padding:6px 6px!important}}

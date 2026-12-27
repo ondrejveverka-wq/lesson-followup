@@ -190,6 +190,22 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
 
+  /* A script of the page that did not arrive (bad signal) used to leave an empty page or "This exercise is not here". Say what happened and offer to load it again (27 Dec 2026).
+     Extras that the page works without (counting, likes, QR, motion) do not count. */
+  var lost = false;
+  window.addEventListener('error', function (e) {
+    var t = e.target; if (!t || t === window || t.nodeName !== 'SCRIPT' || !t.src || t.src.indexOf(location.origin) !== 0 || /\/(stats|gc-count|likes|qr|qrcode|motion|reviews|progress|mode|footer|cz-[^\/]*)\.js/.test(t.src)) return;
+    window.lfLost = true; if (lost) return; lost = true;
+    var show = function () {
+      var d = document.createElement('div'); d.className = 'lf-lost lf-keep'; d.setAttribute('role', 'alert');
+      d.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:200;background:#0E1A33;color:#F2E6CA;padding:14px 16px;font:15px/1.4 "DM Sans",Inter,system-ui,sans-serif;display:flex;gap:10px 14px;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center';
+      d.innerHTML = '<span>The page did not load completely. Your connection may be weak.<br><span lang="cs" style="font-size:13px;opacity:.85">Stránka se nenačetla celá. Možná máš slabý signál.</span></span>';
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = 'Try again'; b.style.cssText = 'font:700 15px "DM Sans",Inter,system-ui,sans-serif;border:0;border-radius:12px;background:#F5C842;color:#0E1A33;padding:11px 18px;min-height:44px;cursor:pointer';
+      b.onclick = function () { location.reload(); }; d.appendChild(b); document.body.appendChild(d);
+    };
+    if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+  }, true);
+
   /* the same choice in other open tabs */
   window.addEventListener('storage', function (e) { if (e.key === KEY) apply(e.newValue === 'dark'); });
 })();

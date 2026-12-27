@@ -64,7 +64,7 @@
 const $ = (s, r = document) => r.querySelector(s);
 const el = (tag, cls, text) => {
   const e = document.createElement(tag);
-  if (cls) e.className = cls;
+  if (cls) { e.className = cls; if (/(^| )(czline|howto-cz)( |$)/.test(cls)) e.lang = 'cs'; } /* a screen reader reads it in Czech */
   if (text != null) e.textContent = text;
   return e;
 };
@@ -124,11 +124,15 @@ function applyWhy(slug, ex) {
 }
 const czAdd = (card, t) => { const l = czLine(t); if (l) card.append(l); };
 const czSub = (b, t) => { const c = window.CZ_TR && window.CZ_TR[t]; if (c) b.append(el('span', 'czline czopt', c)); };
+/* 27 Dec 2026: Czech help must not solve the task: no Czech on a pair whose other half is Czech, and only once when both halves have the same Czech */
+const isCz = (t) => /[ěščřžýůťďň]/i.test(t) || (/[áíéúó]/i.test(t) && !/caf[ée]|fianc/i.test(t));
+const givesAway = (a, b) => isCz(a) || isCz(b) || [[a, b], [b, a]].some(([x, y]) => { const c = window.CZ_TR && window.CZ_TR[x]; return c && norm(c) === norm(String(y)); });
+const sameCz = (a, b) => { const T = window.CZ_TR || {}; return !!T[a] && !!T[b] && T[a] === T[b]; };
 const tx = (t) => (String(t).startsWith('img:') ? '(picture)' : String(t));
 
 /* ---------- MATCHING: tap two tiles that belong together ---------- */
 function runMatch(ex, stage, h) {
-  const cards = shuffle(ex.pairs.flatMap(([a, b], i) => [{ t: a, i }, { t: b, i }]));
+  const cards = shuffle(ex.pairs.flatMap(([a, b], i) => [{ t: a, i, cz: !givesAway(a, b) }, { t: b, i, cz: !givesAway(a, b) && !sameCz(a, b) }]));
   const grid = el('div', 'grid');
   let sel = null, found = 0, tries = 0;
   const missed = new Set(); /* pairs that had a wrong try: they don't count as right (test 10 Dec) */
@@ -136,7 +140,7 @@ function runMatch(ex, stage, h) {
   cards.forEach((c) => {
     const b = el('button', 'tile');
     setContent(b, c.t, 'tilepic');
-    czSub(b, c.t);
+    if (c.cz) czSub(b, c.t);
     if (c.t.startsWith('img:')) b.classList.add('hasimg');
     b.onclick = () => {
       if (b.classList.contains('done')) return;
@@ -234,6 +238,8 @@ function helpBtn(it, nav) {
   };
   return b;
 }
+/* Space / Enter on a focused button or link belongs to that button, not to the page's shortcut (27 Dec 2026) */
+const onControl = (e, own) => { const c = e.target.closest && e.target.closest('button,a,summary,select,textarea,input'); return !!c && !(own && own.contains(c)); };
 const doneBefore = (card, r) => { if (r) card.append(el('p', 'donebefore', r.ok ? '✓ You did this one right. Do it again, or press Skip.' : 'You did this one before. Try it again, or press Skip.')); };
 
 /* ---------- QUIZ: one question at a time ---------- */
@@ -290,6 +296,7 @@ function runGap(ex, stage, h) {
     const q = el('p', 'q');
     const inp = el('input', 'gapin');
     inp.autocomplete = 'off';
+    inp.setAttribute('aria-label', 'Missing word');
     inp.autocapitalize = 'off';
     inp.spellcheck = false;
     inp.style.width = Math.max(6, Math.max(...answers.map((a) => a.length)) + 2) + 'ch';
@@ -319,7 +326,8 @@ function runGap(ex, stage, h) {
       nb.focus();
     };
     check.onclick = () => {
-      if (locked || !inp.value.trim()) return;
+      if (locked) return;
+      if (!inp.value.trim()) { hint.textContent = (it.hint ? 'Hint: ' + it.hint + ' · ' : '') + 'Type the missing word first.'; inp.focus(); return; }
       if (answers.some((a) => norm(a) === norm(inp.value))) {
         inp.classList.remove('bad'); inp.classList.add('ok'); inp.disabled = true;
         setHint(hint, it.explain || '✓', it.explain);
@@ -547,8 +555,13 @@ function runListen(ex, stage, h) {
   slow.onclick = () => { const s = au.playbackRate < 1; au.playbackRate = s ? 1 : 0.85; slow.textContent = s ? 'Slower' : 'Normal speed'; slow.className = 'btn ghost ic ' + (s ? 'ic-turtle' : 'ic-rabbit'); };
   pl.append(au, back, slow);
   const missing = el('p', 'hint', '');
-  au.addEventListener('error', () => { missing.textContent = 'The recording is coming soon. For now, read the text below and answer.'; tbox.hidden = false; tbtn.style.display = 'none'; });
-  card.append(pl, missing);
+  /* 27 Dec 2026: say when the recording is loading, and offer another try when the connection dropped (it used to say "coming soon") */
+  const retry = el('button', 'btn ghost', 'Try again'); retry.type = 'button'; retry.hidden = true;
+  retry.onclick = () => { retry.hidden = true; missing.textContent = 'Loading the recording…'; au.load(); const p = au.play(); if (p) p.catch(() => {}); };
+  au.addEventListener('error', () => { missing.textContent = 'The recording did not load. Check your internet and try again, or read the text below.'; retry.hidden = false; });
+  au.addEventListener('waiting', () => { missing.textContent = 'Loading the recording…'; });
+  ['playing', 'canplay', 'pause'].forEach((t) => au.addEventListener(t, () => { if (retry.hidden) missing.textContent = ''; }));
+  card.append(pl, missing, retry);
   card.append(el('p', 'meta', 'Listen and answer. You can listen as many times as you like.'));
   /* vocabulary bank (open it before you listen) + a hidden "match the word to its definition" task */
   if (ex.words && ex.words.length) {
@@ -825,6 +838,7 @@ function runFlip(ex, stage, h) {
     const on = flip.classList.contains('on');
     show.hidden = on;
     judge.hidden = !on;
+    front.setAttribute('aria-hidden', on ? 'true' : 'false'); back.setAttribute('aria-hidden', on ? 'false' : 'true'); /* a screen reader must not read the answer early */
     show.textContent = 'Show the word';
     nextb.textContent = n === cards.length - 1 ? 'Finish ✓' : 'Next →';
   };
@@ -833,7 +847,7 @@ function runFlip(ex, stage, h) {
     const [a, b, note] = cards[n];
     setTimeout(() => {
       setContent(front, a, 'facepic');
-      { const c = window.CZ_TR && window.CZ_TR[a]; if (c) front.append(el('span', 'czline czflip', c)); }
+      { const c = window.CZ_TR && window.CZ_TR[a]; if (c && !givesAway(a, b)) front.append(el('span', 'czline czflip', c)); }
       setContent(back, b, 'facepic');
       czSub(back, b);
       front.classList.toggle('hasimg', a.startsWith('img:'));
@@ -857,7 +871,7 @@ function runFlip(ex, stage, h) {
     if (e.target.tagName === 'INPUT' || document.querySelector('.fin')) return;
     if (e.key === 'ArrowRight') nextb.click();
     if (e.key === 'ArrowLeft' && !prev.disabled) prev.click();
-    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggle(); }
+    if ((e.key === ' ' || e.key === 'Enter') && !onControl(e, flip)) { e.preventDefault(); toggle(); }
   });
   stage.append(wrap, tip, show, judge, nav);
   paint();
@@ -906,7 +920,7 @@ function runSpeak(ex, stage, h) {
     if (e.target.tagName === 'INPUT') return;
     if (e.key === 'ArrowRight') nextb.click();
     if (e.key === 'ArrowLeft') prev.click();
-    if (e.key === ' ') { e.preventDefault(); reveal.click(); }
+    if (e.key === ' ' && !onControl(e)) { e.preventDefault(); reveal.click(); }
   });
   stage.append(card, nav);
   paint();
@@ -993,6 +1007,14 @@ function runWheel(ex, stage, h) {
   remove.onchange = () => {
     if (!remove.checked && pending != null) pending = null;
   };
+  /* 27 Dec 2026: a wheel has no end, so as homework it could never be finished: after three spins the student can say so */
+  if (h.homework) {
+    let spins = 0;
+    const fin = el('button', 'btn ghost', "I'm done"); fin.type = 'button'; fin.hidden = true;
+    fin.onclick = () => h.finish('Well done for speaking!', true);
+    spin.addEventListener('click', () => { spins++; if (spins >= 3) fin.hidden = false; });
+    row.append(fin);
+  }
   draw();
   h.progress(0, all.length);
   stage.append(wrap, result, rescz, row);
@@ -1014,11 +1036,16 @@ function runSort(ex, stage, h) {
   ex.categories.forEach((cat, ci) => {
     const b = el('div', 'bucket');
     b.style.setProperty('--c', ['#8A6200', '#1F5FD6', '#2B5EA6', '#9A7400'][ci % 4]);
-    b.append(el('h3', '', cat.name));
+    /* the box name is a real button, so the task works with a keyboard and a screen reader too */
+    const hd = el('h3'), hb = el('button', 'bkt', cat.name); hb.type = 'button'; hb.setAttribute('aria-label', 'Put the word in: ' + cat.name);
+    hd.append(hb); b.append(hd);
     const list = el('div', 'blist');
     b.append(list);
     b.onclick = () => {
       if (!sel) return;
+      const keys = document.activeElement === hb;
+      sel.b.setAttribute('aria-pressed', 'false');
+      if (keys) setTimeout(() => { const nx = pool.querySelector('.chip:not(.placed)'); if (nx) nx.focus(); }, 0);
       if (sel.c.ci === ci) {
         list.append(sel.b);
         sel.b.classList.remove('sel');
@@ -1049,11 +1076,12 @@ function runSort(ex, stage, h) {
     b._c = c;
     b.onclick = () => {
       if (b.classList.contains('placed') || b.dataset.nodrag) return;
-      if (sel) sel.b.classList.remove('sel');
+      if (sel) { sel.b.classList.remove('sel'); sel.b.setAttribute('aria-pressed', 'false'); }
       if (sel && sel.b === b) { sel = null; return; }
       sel = { c, b };
-      b.classList.add('sel');
+      b.classList.add('sel'); b.setAttribute('aria-pressed', 'true');
     };
+    b.setAttribute('aria-pressed', 'false');
     pool.append(b);
   });
   /* 26 Dec 2026: on phones the boxes come first, so a word and its box are on screen together */
@@ -1172,16 +1200,16 @@ function runOrder(ex, stage, h) {
 
 /* ---------- MEMORY: turn two cards, find the pairs ---------- */
 function runMemory(ex, stage, h) {
-  const cards = shuffle(ex.pairs.flatMap(([a, b], i) => [{ t: a, i }, { t: b, i }]));
+  const cards = shuffle(ex.pairs.flatMap(([a, b], i) => [{ t: a, i, cz: !givesAway(a, b) }, { t: b, i, cz: !givesAway(a, b) && !sameCz(a, b) }]));
   const grid = el('div', 'grid mem');
   let open = [], found = 0, tries = 0, lock = false;
   h.progress(0, ex.pairs.length);
-  cards.forEach((c) => {
-    const b = el('button', 'tile memcard', '?');
+  cards.forEach((c, no) => {
+    const b = el('button', 'tile memcard', '?'), down = 'Card ' + (no + 1) + ', face down'; b.setAttribute('aria-label', down); b._down = down;
     b.onclick = () => {
       if (lock || b.classList.contains('up') || b.classList.contains('done')) return;
-      setContent(b, c.t, 'tilepic');
-      czSub(b, c.t);
+      setContent(b, c.t, 'tilepic'); b.removeAttribute('aria-label');
+      if (c.cz) czSub(b, c.t);
       b.classList.toggle('hasimg', c.t.startsWith('img:'));
       b.classList.add('up');
       open.push({ c, b });
@@ -1197,7 +1225,7 @@ function runMemory(ex, stage, h) {
       } else {
         lock = true;
         setTimeout(() => {
-          [x.b, y.b].forEach((e) => { e.classList.remove('up', 'hasimg'); e.textContent = '?'; });
+          [x.b, y.b].forEach((e) => { e.classList.remove('up', 'hasimg'); e.textContent = '?'; e.setAttribute('aria-label', e._down); });
           lock = false;
         }, 1000);
       }
@@ -1547,9 +1575,9 @@ function confetti() {
 /* ---------- HOW TO PLAY: one short line per exercise type, Czech behind the flag (10 Dec 2026, a student did not know what to do) ---------- */
 const HOWTO = {
   quiz: ['Read the question and tap the answer you think is right. You see at once if it is correct.', 'Přečti si otázku a klepni na odpověď, která je podle tebe správná. Hned uvidíš, jestli je to dobře.'],
-  gap: ['Type the missing word in the gap and press Check.', 'Napiš chybějící slovo do mezery a stiskni Check.'],
+  gap: ['Type the missing word in the gap and press Check.', 'Napiš chybějící slovo do mezery a stiskni Check (Zkontrolovat).'],
   circle: ['In each sentence, tap the right one of the two forms.', 'V každé větě klepni na ten správný ze dvou tvarů.'],
-  write: ['Write the whole sentence from the words you see, then press Check.', 'Napiš celou větu ze slov, která vidíš, a stiskni Check.'],
+  write: ['Write the whole sentence from the words you see, then press Check.', 'Napiš celou větu ze slov, která vidíš, a stiskni Check (Zkontrolovat).'],
   dialogue: ['Read the conversation and type the missing words in the gaps.', 'Přečti si rozhovor a doplň do mezer chybějící slova.'],
   listen: ['Press play and listen, then answer the questions. You can listen again.', 'Pusť si nahrávku, poslouchej a odpověz na otázky. Můžeš si ji pustit znovu.'],
   flip: ['Look at the word and try to remember what it means. Tap the card to turn it over, then say if you knew it.', 'Podívej se na slovo a zkus si vybavit, co znamená. Klepnutím kartu otočíš, pak řekni, jestli jsi ho znal(a).'],
@@ -1557,8 +1585,8 @@ const HOWTO = {
   wheel: ['Spin the wheel and talk about what it stops on, alone or with a partner.', 'Roztoč kolo a mluv o tom, na čem se zastaví, sám/sama nebo ve dvojici.'],
   sort: ['Drag each word into the right box, or tap the word and then the box.', 'Přetáhni každé slovo do správného rámečku, nebo klepni na slovo a pak na rámeček.'],
   order: ['Tap the words in the right order to build the sentence.', 'Klepej na slova ve správném pořadí, aby vznikla věta.'],
-  drill: ['Ten words a round. Pick the translation, pick the right spelling, then write the word. A wrong answer sends the word back.', 'Deset slov v kole. Vyber překlad, vyber správný pravopis a pak slovo napiš. Špatná odpověď slovo vrátí zpět.'],
-  spell: ['Press Listen. Write the letters or numbers you hear, then press Check. You can listen again, slower, or with another voice.', 'Stiskni Listen. Napiš písmena nebo čísla, která slyšíš, a stiskni Check. Můžeš si to pustit znovu, pomaleji nebo jiným hlasem.'],
+  drill: ['Ten words a round. Pick the translation, pick the right spelling, then write the word. A wrong answer sends the word back.', 'Deset slov v kole. Vyber překlad, vyber správný pravopis a pak slovo napiš. Když odpovíš špatně, slovo se vrátí.'],
+  spell: ['Press Listen. Write the letters or numbers you hear, then press Check. You can listen again, slower, or with another voice.', 'Stiskni Listen (Poslouchej). Napiš písmena nebo čísla, která slyšíš, a stiskni Check (Zkontrolovat). Můžeš si to pustit znovu, pomaleji nebo jiným hlasem.'],
   memory: ['Turn over two cards at a time and find the pairs that belong together.', 'Otáčej vždy dvě karty a najdi dvojice, které k sobě patří.'],
   story: ['Read the story. Tap any word you don’t know: you get the meaning in English. At the end, answer the questions and tell your teacher what you think.', 'Přečti si příběh. Klepni na slovo, které neznáš: uvidíš jeho význam v angličtině. Na konci odpověz na otázky a napiš učiteli, co si o příběhu myslíš.'],
   match: ['Tap a tile, then tap the tile that goes with it. Find all the pairs.', 'Klepni na kartičku a pak na tu, která k ní patří. Najdi všechny dvojice.'],
@@ -1596,17 +1624,21 @@ function startPlayer() {
   if (ex) applyWhy(slug, ex);
   const root = $('#app');
   if (!ex) {
-    root.append(el('h1', '', 'Exercise not found'));
-    const a = el('a', '', '← All exercises');
-    a.href = 'index.html';
-    root.append(a);
+    if (window.lfLost) { root.append(el('h1', '', 'The exercise did not load'), el('p', 'meta', 'Your connection may be weak. Try again.')); return; } /* the message at the top (assets/theme.js) has the button */
+    root.append(el('h1', '', 'This exercise is not here'), el('p', 'meta', 'The address may be old or not complete. If your teacher sent it, ask them to send it again.'));
+    const r = el('div', 'row');
+    [['btn go', 'Find an exercise', 'index.html#browse'], ['btn ghost', 'Topics', 'topics.html']].forEach(([c, t, u]) => { const a = el('a', c, t); a.href = u; r.append(a); });
+    root.append(r);
     return;
   }
   document.title = ex.title;
+  /* 27 Dec 2026: "All exercises" returns to the same place in the list when the student came from there, not to the top of the home page */
+  const toList = (e) => { let r = null; try { r = document.referrer && new URL(document.referrer); } catch (x) {} if (r && r.origin === location.origin && /\/practice\/(index\.html)?$/.test(r.pathname) && history.length > 1) { e.preventDefault(); history.back(); } };
   const top = el('div', 'top');
   const plq = new URLSearchParams(location.search).get('pl');
   const back = el('a', 'btn ghost backbtn'); back.innerHTML = '← <span class="lbl">' + (plq ? 'Playlist' : 'All exercises') + '</span>';
-  back.href = plq ? 'playlist.html?' + plq : 'index.html';
+  back.href = plq ? 'playlist.html?' + plq : 'index.html#browse';
+  if (!plq) back.onclick = toList;
   back.title = plq ? 'Back to the playlist' : 'Back to all exercises';
   const title = el('h1', 'title', ex.title);
   if (ex.icon && !(/tw\/1f1[e-f]/.test(ex.icon) && !/countr|nationalit|capital|flag|europe|world|czech|brit|engl|ameri|usa|fran|german|ital|spanish|spain|japan|polish|slovak|travel|abroad/i.test(ex.title))) title.prepend(Object.assign(el('img', 'hero-ic'), { src: picSrc(ex.icon), alt: '' }));
@@ -1634,7 +1666,7 @@ function startPlayer() {
   const hwCode = TCH ? TCH.hwCode() : '';
   let shb = el('span');
   if (TCH && TCH.signedIn() && !hwCode && !ex.ai && !ex.mine && !/^ai-/.test(slug)) {
-    shb = el('button', 'btn ghost sharebtn'); shb.innerHTML = 'Share<span class="lbl"> as homework</span>';
+    shb = el('button', 'btn ghost sharebtn'); shb.innerHTML = '<span class="lbl">Share as homework</span><span class="shs">Homework</span>'; shb.setAttribute('aria-label', 'Share as homework');
     shb.title = 'Make a homework link and QR code. Students\' results come to your e-mail.';
     shb.onclick = () => TCH.shareDialog({ kind: 'exercise', title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), url: new URL('e/' + encodeURIComponent(slug) + '.html', document.baseURI).href });
   }
@@ -1658,24 +1690,28 @@ function startPlayer() {
   root.append(top, ps);
   ps.append(title);
   /* 23 Dec 2026: once the first answer is given, How to play and the example fold away; a new Next / Finish button is scrolled into view above the phone's bottom bar */
-  ps.addEventListener('click', (ev) => { if (ev.target.closest && (ev.target.closest('.card') || (ev.target.closest('button') && stage.contains(ev.target))) && !ev.target.closest('.top')) ps.classList.add('started'); });
+  ps.addEventListener('click', (ev) => { if (ev.target.closest && (ev.target.closest('.card') || (ev.target.closest('button') && stage.contains(ev.target))) && !ev.target.closest('.top')) { if (!ps.classList.contains('started') && window.lfProgress) window.lfProgress.opened(slug); /* only an exercise somebody began is "not finished" */ ps.classList.add('started'); } });
   /* 27 Dec 2026: tell screen readers the result. Right and wrong were only shown by colour; this hidden live region says "Correct" or "Not quite" once per answer (all types add the class ok or bad; a wrong tap also reveals the right one, so any bad means "Not quite") */
   const live = el('p'); live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite');
   live.style.cssText = 'position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap';
   ps.append(live);
-  let liveT = 0, liveOk = 0, liveBad = 0;
-  new MutationObserver((list) => {
+  let liveT = 0, liveOk = 0, liveBad = 0, liveRight = '';
+  if (ex.type !== 'drill') new MutationObserver((list) => { /* Word Drill announces its answers itself */
     for (const m of list) {
       if (m.target === live || m.type !== 'attributes') continue;
       const was = (m.oldValue || '').split(/\s+/), now = m.target.classList;
       if (now.contains('ok') && !was.includes('ok')) liveOk++;
       if (now.contains('bad') && !was.includes('bad')) liveBad++;
+      if (now.contains('ok') && !was.includes('ok') && m.target.matches('.opt,.circ')) { const c = m.target.cloneNode(true); c.querySelectorAll('.czline,.lfz').forEach((x) => x.remove()); liveRight = c.textContent.trim(); }
     }
     if (!liveOk && !liveBad) return;
     clearTimeout(liveT);
-    liveT = setTimeout(() => { live.textContent = liveBad ? 'Not quite.' : 'Correct.'; liveOk = liveBad = 0; }, 200);
+    liveT = setTimeout(() => { const w = [...stage.querySelectorAll('.card .hint')].find((x) => x.offsetParent && x.textContent.trim()), c = w && w.cloneNode(true); if (c) c.querySelectorAll('.czline,.lfz').forEach((x) => x.remove());
+      live.textContent = (liveBad ? 'Not quite.' + (liveRight ? ' The right answer is: ' + liveRight + '.' : '') : 'Correct.') + (c ? ' ' + c.textContent.trim() : ''); liveOk = liveBad = 0; liveRight = ''; }, 200);
   }).observe(ps, { attributes: true, attributeFilter: ['class'], attributeOldValue: true, subtree: true });
   /* 27 Dec 2026: only after the student has done something (long exercises used to open at their bottom), and "Check" / "Next page" never push the start of the exercise off the screen */
+  /* after Next the new question gets the focus, so a screen reader reads it and the keyboard does not start from the top */
+  ps.addEventListener('click', (ev) => { if (ev.target.closest && ev.target.closest('.btn.go,.stepnav .btn')) setTimeout(() => { const q = stage.querySelector('.card .q'); if (q && (document.activeElement === document.body || !document.activeElement)) { q.tabIndex = -1; q.focus({ preventScroll: true }); } }, 0); });
   let lastNext = null, acted = false;
   ['pointerdown', 'click', 'keydown'].forEach((t) => ps.addEventListener(t, () => { acted = true; }, true));
   new MutationObserver(() => {
@@ -1709,14 +1745,22 @@ function startPlayer() {
     if (keep.length) ps.append(el('p', 'meta', keep.join(' ')));
   }
   if (hwCode) TCH.opened(hwCode);
+  /* a homework link that lost its end in a message: say so, and never offer the score to somebody else */
+  let hwBad = !!(TCH && TCH.hwBroken && TCH.hwBroken());
+  const badNote = () => { hwBad = true; const n = hwNote || el('p', 'meta hwnote'); n.classList.add('hwbad'); n.textContent = 'This homework link is not complete, so your teacher will not get the result. Ask your teacher to send it again.'; if (!hwNote) ps.append(n); };
   /* class link: the student picks their name from the teacher's list (remembered in this browser); hwWho = {sid, name} or null */
   let hwWho = null;
   const whoOf = (c) => (TCH && TCH.who ? TCH.who(c) : Promise.resolve(null)); /* an older cached teacher.js has no class list: then students just type their name */
   const hwNote = hwCode ? el('p', 'meta hwnote', 'Homework from your teacher. When you finish, write your name and press Send: your result is shared with your teacher.') : null;
+  if (hwBad) badNote();
   if (hwCode) {
     ps.append(hwNote);
+    TCH.shareInfo(hwCode).catch((e) => { if (e.status === 404) badNote(); });
+    /* wait for the class list for a moment, so "Who are you?" does not drop over an exercise that has already begun */
+    if (TCH.who) { stage.classList.add('hwwait'); stage.inert = true; const go = () => { stage.classList.remove('hwwait'); stage.inert = false; }; whoOf(hwCode).then(go); setTimeout(go, 4000); }
     whoOf(hwCode).then((w) => {
       hwWho = w;
+      if (hwBad) return;
       if (w && w.mine) {
         hwNote.textContent = 'This is your own homework link. You are only trying it out: nothing is saved.';
       } else if (w && w.sid && w.personal) {
@@ -1725,7 +1769,10 @@ function startPlayer() {
         hwNote.textContent = 'Homework from your teacher. You are ' + w.name + '. When you finish, your result is shared with your teacher. ';
         const nm = el('a', '', 'Not you?'); nm.href = '#'; nm.onclick = (e) => { e.preventDefault(); TCH.notMe(hwCode).then((w2) => { hwWho = w2; hwNote.textContent = w2 && w2.name ? 'Homework from your teacher. You are ' + w2.name + '.' : 'Homework from your teacher.'; }); };
         hwNote.append(nm);
+      } else if (w && w.name) {
+        hwNote.textContent = 'Homework from your teacher. You are ' + w.name + '. When you finish, your result is shared with your teacher.';
       }
+      try { const d = (JSON.parse(localStorage.getItem('lf-hwdone') || '{}') || {})[hwCode]; if (d && !plq && !(w && w.mine)) hwNote.append(el('span', 'hwagain', '✓ You did this on ' + new Date(d.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' }) + (d.t ? ' (' + d.r + '/' + d.t + ')' : '') + '. You can do it again.')); } catch (e) { /* no storage */ }
     });
   }
   ps.append(bar, stage);
@@ -1739,6 +1786,7 @@ function startPlayer() {
   const autoCode = /^[a-z0-9]{6}$/.test(sTok) ? sTok : '';
   let autoSent = false;
   const helpers = {
+    homework: !!hwCode,
     miss: (t) => { missed.push(t); },
     progress: (n, total) => (fill.style.width = (total ? (n / total) * 100 : 0) + '%'),
     finish: (msg, great, sc) => {
@@ -1748,16 +1796,20 @@ function startPlayer() {
       if (window.lfStat) window.lfStat('done/' + slug, 'Finished: ' + ex.title); /* private stats: who finished, not just opened (assets/stats.js) */
       const secs = Math.round((Date.now() - started) / 1000);
       const time = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;
-      let savedNote = null, autoSaved = false, saving = Promise.resolve();
+      let savedNote = null, hwEnd = null, autoSaved = false, saving = Promise.resolve();
       if (hwCode) {
         /* picked from the class list: the result reaches the teacher's dashboard by itself (no e-mail, nothing to press). An exercise without a score (speaking, wheel) is reported as done. */
-        savedNote = el('p', 'meta hwsaved', '');
+        savedNote = el('p', 'meta hwsaved', ''); savedNote.setAttribute('role', 'status');
+        window.addEventListener('lf-sent', () => { savedNote.textContent = '✓ Your result is saved for your teacher.'; savedNote.classList.remove('wait'); });
         saving = whoOf(hwCode).then((w) => {
           if (w && w.mine) { savedNote.textContent = 'You are trying your own homework link. Nothing was saved.'; return null; }
           /* the "Your homework" banner: a playlist is done when every exercise in it is done */
           if (window.lfSync && window.lfSync.hwDone && (!plq || playlistDone())) window.lfSync.hwDone(hwCode, sc && !plq ? { right: sc.right, total: sc.total } : null);
-          if (!(w && w.sid && TCH.report)) return null;
+          if (!(w && (w.sid || w.name) && TCH.report)) { savedNote.textContent = 'Not sent yet. Write your name and press Send.'; savedNote.classList.add('wait'); return null; }
           savedNote.textContent = 'Saving your result for your teacher…';
+          /* a typed name (not on the class list) used to be lost unless the student pressed Send */
+          if (!w.sid) return TCH.send({ code: hwCode, name: w.name, title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), note: '', link: location.href.split('#')[0], done: true, score: sc ? { right: sc.right, total: sc.total } : undefined, mistakes: missed.slice(0, 60), secs, ex: plq ? slug : undefined, exTitle: plq ? ex.title : undefined })
+            .then(() => { autoSaved = true; savedNote.textContent = '✓ Your result is saved for your teacher.'; }).catch(() => { savedNote.textContent = 'It did not save. Press Send below.'; savedNote.classList.add('wait'); });
           return TCH.report({ code: hwCode, sid: w.sid, score: sc ? { right: sc.right, total: sc.total } : undefined, done: true, mistakes: missed.slice(0, 60), secs, ex: plq ? slug : undefined, exTitle: plq ? ex.title : undefined })
             .then(() => { autoSaved = true; savedNote.textContent = '✓ Your result is saved for your teacher.'; }).catch((e) => { savedNote.textContent = (e && e.message) || 'It did not save. Press Send below.'; });
         });
@@ -1772,6 +1824,7 @@ function startPlayer() {
         box.append(st);
       }
       if (!sc) box.append(el('p', '', msg));
+      if (savedNote) box.append(savedNote); /* "did my teacher get it?" is the first thing a student wants to know */
       if (sc && sc.box) box.append(sc.box); /* story: words you didn't know + practice (story.js) */
       const rep = () => (sc && sc.report ? '\n\n' + sc.report() : '');
       if (ex.rule) {
@@ -1786,7 +1839,7 @@ function startPlayer() {
       const again = el('button', 'btn ghost', '↺ Try again');
       again.onclick = () => location.reload();
       const all = el('a', 'btn ghost backbtn', '← All exercises');
-      all.href = 'index.html';
+      all.href = 'index.html#browse'; all.onclick = toList;
       /* one main action: the next exercise. Same level first, then the same point (shared tags), same topic (pack) and same area; a different type is a small bonus so it is not the same game again. Never a wheel or a whole lesson. */
       /* a page made by tools/seo/build.js holds only its own exercise: EX_NEXT = { n: candidates for the next one, v: other volumes of this one } */
       const NX = window.EX_NEXT, has = (k) => (NX ? NX.v.includes(k) : !!window.EXERCISES[k]);
@@ -1824,7 +1877,7 @@ function startPlayer() {
           const go = el('a', 'btn go', `More like this: Volume ${vN} →`); go.href = 'e/' + encodeURIComponent(v2) + '.html'; nextB.remove(); row.append(go);
         }
         const more = el('button', 'btn ghost', `More like this (Volume ${vN})`);
-        if (has(v2) || ex.ai || ex.mine) more.hidden = true;
+        if (has(v2) || ex.ai || ex.mine || hwCode) more.hidden = true;
         const note = el('p', 'rule-en', '');
         const thanks = () => { more.hidden = true; note.textContent = `I am working on Volume ${vN} of this exercise, just for you.`; };
         let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
@@ -1846,13 +1899,24 @@ function startPlayer() {
         const i = ids.indexOf(slug);
         /* tick this step as done when it is finished, not when it is opened (test 10 Dec) */
         if (i > -1) try { const k = plKey(ids); const d = JSON.parse(localStorage.getItem(k) || '{}'); d[slug] = 1; localStorage.setItem(k, JSON.stringify(d)); } catch (e) {}
-        all.textContent = '← Back to the playlist'; all.href = 'playlist.html?' + pl;
+        all.textContent = '← Back to the playlist'; all.href = 'playlist.html?' + pl; all.onclick = null;
         if (i > -1 && i < ids.length - 1) {
           nextB.remove();
           const nx = el('a', 'btn go', 'Next in your playlist →');
           nx.href = lfStepUrl(ids[i + 1], pl);
           row.append(nx);
         }
+      }
+      /* 27 Dec 2026: homework has an end. The last (or only) exercise says so, and an exercise from outside the homework is only a quiet offer */
+      if (hwCode && nextB.parentNode) {
+        const all3 = !plq || playlistDone();
+        hwEnd = el('p', 'hwend', all3 ? 'Your homework is finished. You can close this page.' : 'There is still something left in this homework.'); box.append(hwEnd);
+        nextB.textContent = 'Practise something else →'; nextB.className = 'btn ghost finnext';
+        let my = ''; try { my = localStorage.getItem('lf-my') || ''; } catch (e) {}
+        let main = null;
+        if (!all3) { all.textContent = 'Back to the homework →'; all.className = 'btn go'; main = all; nextB.hidden = true; }
+        else if (/^[a-z0-9]{20}$/.test(my) && hwWho && hwWho.personal) { main = el('a', 'btn go', 'My homework →'); main.href = '../homework.html?t=' + my; }
+        if (main) row.prepend(main);
       }
       if (window.lfLike) box.append(window.lfLike('ex-' + slug, ex.title)); /* Like / Dislike also on the finish screen (22 Dec 2026) */
       box.append(row, row2);
@@ -1879,11 +1943,11 @@ function startPlayer() {
           let saved = ''; try { saved = localStorage.getItem('lf-name') || ''; } catch (e) {}
           const hw = el('div', 'send sendme hwsend');
           const hd = el('p', 'sendhd', 'Send your result to your teacher');
-          hw.append(savedNote || el('span'), hd);
-          TCH.shareInfo(hwCode).then((j) => { if (j.mine) { [hd, hn, hm, he, ho, hr].forEach((n) => n.remove()); return; } const to = j.teacher ? ', ' + j.teacher : ''; hd.textContent = 'Send your result to your teacher' + to; saving.then(() => { if (autoSaved) { hd.textContent = 'Write a message to your teacher' + to + ' (only if you want to)'; hn.hidden = true; } }); if (!j.active) { ho.textContent = 'Your teacher has switched this homework link off, so it cannot send.'; hb.disabled = true; } }).catch(() => {});
+          hw.append(hd);
+          TCH.shareInfo(hwCode).then((j) => { if (j.mine) { [hd, hn, hmore, ho, hr].forEach((n) => n.remove()); return; } const to = j.teacher ? ', ' + j.teacher : ''; hd.textContent = 'Send your result to your teacher' + to; saving.then(() => { if (autoSaved) { hd.hidden = true; hms.textContent = 'Write a message to your teacher' + to + ' (optional)'; hn.hidden = true; hmore.append(hr); } }); if (!j.active) { ho.textContent = 'Your teacher has switched this homework link off, so it cannot send.'; hb.disabled = true; } }).catch(() => {});
           const hn = el('input'); Object.assign(hn, { type: 'text', placeholder: 'Your name', autocomplete: 'name', maxLength: 60 }); hn.value = (hwWho && hwWho.name) || saved;
-          const hm = el('input'); Object.assign(hm, { type: 'text', placeholder: 'A message for your teacher (optional)', maxLength: 500 });
-          const he = el('input'); Object.assign(he, { type: 'email', placeholder: 'Your e-mail, to get a copy yourself (optional)', autocomplete: 'email', maxLength: 120 });
+          const hm = el('input'); Object.assign(hm, { type: 'text', placeholder: 'A message for your teacher', maxLength: 500 });
+          const he = el('input'); Object.assign(he, { type: 'email', placeholder: 'Your e-mail, for a copy', autocomplete: 'email', maxLength: 120 });
           const ho = el('p', 'senderr', '');
           const hb = el('button', 'btn go', 'Send');
           let hSent = false;
@@ -1897,12 +1961,15 @@ function startPlayer() {
             hSent = true; hb.disabled = true; ho.textContent = 'Sending…';
             /* first let the automatic save finish, so one try is never counted twice (saved) */
             saving.then(() => TCH.send({ code: hwCode, name, title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), note: hm.value.trim(), link: location.href.split('#')[0], done: true, saved: autoSaved, score: sc ? { right: sc.right, total: sc.total } : undefined, mistakes: missed.slice(0, 60), secs, ex: plq ? slug : undefined, exTitle: plq ? ex.title : undefined, sid: (hwWho && hwWho.sid && (autoSaved || hwWho.name === name)) ? hwWho.sid : undefined, copyTo: mine || undefined }))
-              .then((j) => { if (j.noteLost) { hSent = false; hb.disabled = false; ho.textContent = 'Your result is saved, but your message could not be sent today. Please tell your teacher yourself.'; return; } ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + (mine ? (j.copied ? ' and to you' : ' (your copy did not send: ' + (j.copyError || 'try again') + ')') : '') + '. Thank you!'; hb.textContent = '✓ Sent'; })
+              .then((j) => { if (j.noteLost) { hSent = false; hb.disabled = false; ho.textContent = 'Your result is saved, but your message could not be sent today. Please tell your teacher yourself.'; return; } ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + (mine ? (j.copied ? ' and to you' : ' (your copy did not send: ' + (j.copyError || 'try again') + ')') : '') + '. Thank you!'; if (savedNote) { savedNote.textContent = ho.textContent; savedNote.classList.remove('wait'); hw.hidden = true; if (hwEnd) hwEnd.hidden = false; } hb.textContent = '✓ Sent'; })
               .catch((e) => { hSent = false; hb.disabled = false; ho.textContent = e.message || "It didn't send. Check your internet and try again."; });
           };
           const hr = el('div', 'row'); hr.append(hb);
-          hw.append(hn, hm, he, ho, hr);
+          const hmore = el('details', 'hwmore'), hms = el('summary', '', 'Add a message or get a copy (optional)'); hmore.append(hms, hm, he);
+          hw.append(hn, hmore, ho, hr);
           box.append(hw);
+          /* the name is still missing: that is the one thing left to do, so it stands right under the score and nothing says "finished" yet */
+          saving.then(() => { if (autoSaved || !savedNote || !savedNote.classList.contains('wait')) return; savedNote.after(hw); hw.classList.add('need'); if (hwEnd) hwEnd.hidden = true; });
         } else if (autoCode) {
           /* homework link: the student decides; one press sends score, mistakes and the class code. The name is optional. */
           const subj = `Score [${autoCode}]: ${ex.title} ${sc.right}/${sc.total}`;
@@ -1923,7 +1990,7 @@ function startPlayer() {
           const ar = el('div', 'row'); ar.append(ab);
           am.append(an, ao, ar);
           box.append(am);
-        } else {
+        } else if (!hwBad) {
         /* one click: straight to Ondřej's inbox (Web3Forms, no login; the key is public by design) */
         const me = el('details', 'send sendme');
         me.append(el('summary', '', ex.type === 'story' ? 'Send my answers and words to Ondřej' : 'Send my score to Ondřej'));
@@ -1971,7 +2038,7 @@ function startPlayer() {
           cp.append(cn, ce, co, cr);
           box.append(cp);
         }
-        if (sc) {
+        if (sc && !hwCode && !hwBad) {
         const send = el('details', 'send');
         send.append(el('summary', '', 'Send it to another teacher'));
         const nm = el('input'); Object.assign(nm, { type: 'text', placeholder: 'Your surname', autocomplete: 'name' });
@@ -2007,11 +2074,18 @@ function startPlayer() {
       box.prepend(x);
       o.append(box);
       document.body.append(o);
+      /* a real dialog: the keyboard and the screen reader start at the result, and the page behind is asleep while it is open */
+      const h2 = box.querySelector('h2'); h2.id = 'fin-h'; h2.tabIndex = -1;
+      box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-labelledby', 'fin-h');
+      let asleep = [];
+      const sleep = () => { asleep = [...document.body.children].filter((x) => x !== o && !x.inert && !/^(SCRIPT|STYLE)$/.test(x.tagName) && !x.matches('.lfok')); asleep.forEach((x) => { x.inert = true; }); h2.focus({ preventScroll: true }); };
+      const wake = () => { asleep.forEach((x) => { x.inert = false; }); asleep = []; };
+      sleep();
       /* click outside the box (or press Escape) closes it; a small button brings the result back */
       const reopen = el('button', 'btn ghost reopen', 'Show my result');
       reopen.type = 'button';
       const closeFin = () => {
-        o.remove(); document.removeEventListener('keydown', onKey); if (!document.querySelector('.reopen')) document.body.append(reopen);
+        o.remove(); wake(); document.removeEventListener('keydown', onKey); if (!document.querySelector('.reopen')) document.body.append(reopen); reopen.focus({ preventScroll: true });
         /* never leave an empty page behind the result: if the exercise area is empty, show a small end card */
         if (stage.offsetHeight < 60 && !stage.querySelector('.endcard')) {
           const ec = el('div', 'card endcard');
@@ -2027,11 +2101,10 @@ function startPlayer() {
       o.addEventListener('click', (e) => { if (e.target === o) closeFin(); });
       x.onclick = closeFin;
       document.addEventListener('keydown', onKey);
-      reopen.onclick = () => { reopen.remove(); reopen.style.display = ''; document.body.append(o); document.addEventListener('keydown', onKey); };
+      reopen.onclick = () => { reopen.remove(); reopen.style.display = ''; document.body.append(o); sleep(); document.addEventListener('keydown', onKey); };
     },
   };
   const started = Date.now();
-  if (window.lfProgress) window.lfProgress.opened(slug);
   const vb = vocabBox(ex);
   if (vb) ps.insertBefore(vb, bar);
   if (!bph && !(ex.items || []).some((i) => i.img)) {
@@ -2043,7 +2116,8 @@ function startPlayer() {
   RUNNERS[ex.type](ex, stage, helpers);
   /* focus layout: open scrolled to the exercise (header + pills are just above), unless the person already scrolled */
   try { history.scrollRestoration = 'manual'; } catch (e) {}
-  const toStage = () => { if (!location.hash) window.scrollTo(0, ps.getBoundingClientRect().top + window.scrollY); };
+  const teacherBar = shb.classList && shb.classList.contains('sharebtn'); /* a signed-in teacher came for "Share as homework": the page opens at the top, where the button is */
+  const toStage = () => { if (!location.hash && !teacherBar) window.scrollTo(0, ps.getBoundingClientRect().top + window.scrollY); };
   toStage();
   window.addEventListener('load', () => { if (window.scrollY < 40 || Math.abs(window.scrollY - (ps.getBoundingClientRect().top + window.scrollY)) < 120) toStage(); }, { once: true });
   /* present mode: only the exercise stays; a small round button (and Esc) brings the rest back */
@@ -2217,13 +2291,16 @@ function startIndex() {
   const starred = () => { const o = new Set(); entries.forEach(([slug, ex]) => { try { if (localStorage.getItem('lf-like-' + likeKey(slug, ex)) === 'like') o.add(slug); } catch (e) {} }); return o; };
   const recents = () => { try { return JSON.parse(localStorage.getItem('lf-recent') || '[]').map((k) => String(k).replace(/^ex-/, '')); } catch (e) { return []; } };
   /* smarter search: Czech words, level words ("beginner"), and typos */
-  const CZQ = { 'minuly cas': 'past simple', 'minuly': 'past', 'pritomny': 'present', 'budouci': 'future', 'predpritomny': 'present perfect', 'predminuly': 'past perfect', 'clen': 'articles', 'cleny': 'articles', 'podminkove': 'conditionals', 'podminka': 'conditionals', 'trpny': 'passive', 'predlozky': 'prepositions', 'predlozka': 'prepositions', 'nepravidelna': 'irregular', 'frazova': 'phrasal', 'frazove': 'phrasal', 'slovesa': 'verbs', 'sloveso': 'verbs', 'slovicka': 'vocabulary', 'slovni zasoba': 'vocabulary', 'gramatika': 'grammar', 'poslech': 'listening', 'cteni': 'story', 'psani': 'write', 'mluveni': 'speaking', 'chybejici pismena': 'missing letters', 'doplnit': 'gap', 'doplnovacka': 'gap', 'spojovani': 'matching', 'razeni': 'order', 'obchodni': 'business', 'prace': 'work', 'cestovani': 'travel', 'jidlo': 'food', 'rodina': 'family', 'nakupovani': 'shopping', 'zdravi': 'health', 'nemocnice': 'hospital', 'ucetnictvi': 'accounting', 'pocasi': 'weather', 'barvy': 'colours', 'cisla': 'numbers', 'cas': 'time', 'otazky': 'questions', 'zaporne': 'negative', 'modalni': 'modal', 'porovnavani': 'comparatives', 'vztazne': 'relative', 'nepima rec': 'reported speech', 'zakladni': 'a1', 'zacatecnik': 'a1', 'pokrocily': 'c1' };
+  const CZQ = { 'trpny rod': 'passive', 'maturita': 'exam', 'maturitni': 'exam', 'slovosled': 'word order', 'tazaci dovetky': 'question tags', 'neprima rec': 'reported speech', 'minuly cas': 'past simple', 'minuly': 'past', 'pritomny': 'present', 'budouci': 'future', 'predpritomny': 'present perfect', 'predminuly': 'past perfect', 'clen': 'articles', 'cleny': 'articles', 'podminkove': 'conditionals', 'podminka': 'conditionals', 'trpny': 'passive', 'predlozky': 'prepositions', 'predlozka': 'prepositions', 'nepravidelna': 'irregular', 'frazova': 'phrasal', 'frazove': 'phrasal', 'slovesa': 'verbs', 'sloveso': 'verbs', 'slovicka': 'vocabulary', 'slovni zasoba': 'vocabulary', 'gramatika': 'grammar', 'poslech': 'listening', 'cteni': 'story', 'psani': 'write', 'mluveni': 'speaking', 'chybejici pismena': 'missing letters', 'doplnit': 'gap', 'doplnovacka': 'gap', 'spojovani': 'matching', 'razeni': 'order', 'obchodni': 'business', 'prace': 'work', 'cestovani': 'travel', 'jidlo': 'food', 'rodina': 'family', 'nakupovani': 'shopping', 'zdravi': 'health', 'nemocnice': 'hospital', 'ucetnictvi': 'accounting', 'pocasi': 'weather', 'barvy': 'colours', 'cisla': 'numbers', 'cas': 'time', 'otazky': 'questions', 'zaporne': 'negative', 'modalni': 'modal', 'porovnavani': 'comparatives', 'vztazne': 'relative', 'nepima rec': 'reported speech', 'zakladni': 'a1', 'zacatecnik': 'a1', 'pokrocily': 'c1' };
   const LVW = { beginner: 'A1', elementary: 'A2', 'pre-intermediate': 'A2', preintermediate: 'A2', intermediate: 'B1', 'upper-intermediate': 'B2', upperintermediate: 'B2', advanced: 'C1', zacatecnik: 'A1', pokrocily: 'C1' };
   const czx = (q) => { let t = ' ' + fold(q) + ' '; let hit = false; Object.keys(CZQ).sort((a, b) => b.length - a.length).forEach((k) => { if (t.includes(' ' + k + ' ') || (k.length > 5 && t.includes(' ' + k))) { t = t.replace(new RegExp(' ' + esc(k) + '[a-z]* '), ' ' + CZQ[k] + ' '); hit = true; } }); return hit ? t.trim() : q; };
   let vocabSet = null;
   const dl = (a, b) => { const m = a.length, n = b.length, d = []; for (let i = 0; i <= m; i++) { d[i] = [i]; } for (let j = 1; j <= n; j++) d[0][j] = j; for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) { d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1); } return d[m][n]; };
   const fixTypo = (w) => { if (w.length < 4) return w; if (!vocabSet) { vocabSet = new Set(); [...hay.values()].forEach((h) => h[0].split(/[^a-z]+/).forEach((x) => x.length > 3 && vocabSet.add(x))); } if (vocabSet.has(w)) return w; let best = w, bd = w.length > 6 ? 3 : 2; vocabSet.forEach((v) => { if (Math.abs(v.length - w.length) < 2) { const d = dl(w, v); if (d < bd) { bd = d; best = v; } } }); return best; };
   const busy = (ex) => ex._tags.includes('business');
+  /* back from an exercise: the same number of cards and the same place in the list (27 Dec 2026) */
+  const keepList = () => { try { sessionStorage.setItem('lf-list', JSON.stringify({ q: location.search, n: limit, y: Math.round(scrollY) })); } catch (e) {} };
+  window.addEventListener('pagehide', keepList);
   const render = (more) => {
     if (!more) limit = 20;
     list.innerHTML = '';
@@ -2235,14 +2312,18 @@ function startIndex() {
     let words = plain.map(finder), raw = plain.slice().sort().join(' ');
     const pass = (ex, skip) => (type === 'all' || ex.type === type || (type === 'listen' && (ex.type === 'spell' || (ex.type === 'lessonex' && /listen/i.test(ex.kind || ''))))) && (skip === 'level' || ((level === 'all' || ex.level === level) && (!qLevel || ex.level === qLevel))) && (!stars || stars.has(ex._slug)) && (!rec || rec.includes(ex._slug)) && (biz === 'all' || (biz === 'biz' ? busy(ex) : !busy(ex))) && (pack === 'all' || ex.pack === pack) && (skip === 'skill' || skill === 'all' || SKILLS[skill](ex));
     const pool = entries.filter(([, ex]) => pass(ex));
+    /* a typo is mended first (27 Dec 2026), so the numbers on the big choices count what the list below really shows */
+    let fixed = '';
+    if (plain.length && !entries.some(([slug, ex]) => scoreOf(slug, ex, words, raw, false) > 0)) {
+      const mended = plain.map((w) => fixTypo(w));
+      if (mended.join(' ') !== plain.join(' ')) { const w2 = mended.map(finder), r2 = mended.slice().sort().join(' '); if (entries.some(([slug, ex]) => scoreOf(slug, ex, w2, r2, false) > 0)) { words = w2; raw = r2; fixed = mended.join(' '); } }
+    }
     /* 25 Dec 2026: numbers on the big choices follow the search and the other filters, so you see where the exercises are before you tap */
     const hits = (skip) => entries.filter(([slug, ex]) => pass(ex, skip) && scoreOf(slug, ex, words, raw, false) > 0);
     if (window.lfCounts) window.lfCounts(hits('skill'), hits('level'));
     if (window.lfChips) window.lfChips(plain);
     const rank = (any) => pool.map(([slug, ex], i) => [slug, ex, scoreOf(slug, ex, words, raw, any), i]).filter((x) => x[2] > 0).sort((x, y) => y[2] - x[2] || x[3] - y[3]);
-    let shown = rank(false), near = false, fixed = '';
-    /* nothing found: try the words with their typos mended */
-    if (!shown.length && plain.length) { const mended = plain.map((w) => fixTypo(w)); if (mended.join(' ') !== plain.join(' ')) { const w2 = mended.map(finder), r2 = mended.slice().sort().join(' '); const s2 = pool.map(([slug, ex], i) => [slug, ex, scoreOf(slug, ex, w2, r2, false), i]).filter((x) => x[2] > 0).sort((x, y) => y[2] - x[2] || x[3] - y[3]); if (s2.length) { shown = s2; fixed = mended.join(' '); } } }
+    let shown = rank(false), near = false;
     if (rec) shown.sort((x, y) => rec.indexOf(x[0]) - rec.indexOf(y[0]));
     if (!shown.length && words.length > 1) { shown = rank(true).slice(0, 40); near = shown.length > 0; }
     if (fixed) list.append(el('p', 'sub near', 'Showing results for \u201C' + fixed + '\u201D.'));
@@ -2273,7 +2354,7 @@ function startIndex() {
             const b = el('button', 'tag' + (t === 'business' ? ' biz' : ''), (t === 'business' ? 'business' : t));
             b.type = 'button';
             b.title = 'Show all exercises about ' + t;
-            b.onclick = (e) => { e.preventDefault(); e.stopPropagation(); search.value = t; query = fold(t); render(); search.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
+            b.onclick = (e) => { e.preventDefault(); e.stopPropagation(); search.value = t; query = fold(t); filters.classList.add('searching'); render(); search.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
             tw.append(b);
           });
           body.append(tw);
@@ -2293,13 +2374,19 @@ function startIndex() {
         } else a.append(ic, body);
         list.append(a);
       });
-    if (!shown.length) list.append(el('p', 'sub', 'No exercise matches. Try another word, or clear the filters.'));
+    if (!shown.length) {
+      const no = el('div', 'nores');
+      no.append(el('p', 'sub', shelf === 'star' && !starred().size ? 'Nothing starred yet. Tap Like on an exercise and it waits for you here.' : shelf === 'recent' && !recents().length ? 'Nothing here yet. Exercises you open will show up here.' : 'No exercise matches. Try another word, or clear the filters.'));
+      const go = el('p', 'nores-l');
+      [['all.html', 'All topics'], ['level.html', 'Find your level']].forEach(([h, t]) => { const a = el('a', 'btn ghost', t); a.href = h; go.append(a); });
+      no.append(go); list.append(no);
+    }
     if (shown.length > limit) {
       const left = shown.length - limit;
       const mw = el('div', 'morewrap');
       const mb = el('button', 'btn moreb', `Show ${Math.min(20, left)} more`);
       mb.type = 'button';
-      mb.onclick = () => { const y = scrollY; limit += 20; render(true); scrollTo(0, y); };
+      mb.onclick = () => { const y = scrollY; limit += 20; render(true); scrollTo(0, y); keepList(); };
       mw.append(el('p', 'morec', `You've seen ${limit} of ${shown.length}`), mb);
       list.after(mw);
     }
@@ -2313,7 +2400,7 @@ function startIndex() {
   Object.assign(search, { type: 'search', placeholder: 'Search: be vs do, past simple, phrasal verbs, business…', autocomplete: 'off' });
   search.setAttribute('aria-label', 'Search the exercises');
   const count = el('span', 'count');
-  search.oninput = () => { query = fold(search.value.trim()); render(); };
+  search.oninput = () => { query = fold(search.value.trim()); filters.classList.toggle('searching', !!query); render(); };
   srow.append(search, count);
   filters.append(srow);
   const group = (label, values, names, set, allName) => {
@@ -2334,10 +2421,12 @@ function startIndex() {
   };
   const levels = [...new Set(entries.map(([, e]) => e.level).filter(Boolean))].sort();
   const types = Object.keys(TYPES).filter((t) => entries.some(([, e]) => e.type === t)).sort((a, b) => TYPES[a].localeCompare(TYPES[b])); /* A to Z, his ask 10 Dec */
-  group('Level', levels, {}, (v) => (level = v));
+  let autoLv = false; /* the level came from the level test, the visitor did not tap it here */
+  group('Level', levels, {}, (v) => { level = v; autoLv = false; });
   { const qp = new URLSearchParams(location.search); let ql = qp.get('level'); /* from the level test: index.html?level=B1 */
     /* 26 Dec 2026: a student who took the level test opens the list at that level; "All" is one tap away. Not when a link already chose something. */
-    if (!ql && !qp.get('q') && !qp.get('skill') && !qp.get('pack')) { try { ql = localStorage.getItem('lf-level') || ''; } catch (e) { ql = ''; } }
+    if (!ql && !qp.get('q') && !qp.get('skill') && !qp.get('pack')) { try { ql = localStorage.getItem('lf-level') || ''; } catch (e) { ql = ''; } autoLv = !!ql; }
+    if (autoLv && qp.get('shelf')) { ql = ''; autoLv = false; }
     if (ql && levels.includes(ql)) { level = ql; const fr = filters.querySelector('.frow'); if (fr) fr.querySelectorAll('.fbtn').forEach((x) => x.classList.toggle('on', x.textContent === ql)); } }
   /* Business is its own switch, so it combines with a level (A1 + Business) */
   if (entries.some(([, e]) => busy(e))) group('English', ['everyday', 'biz'], { everyday: 'Everyday', biz: 'Business' }, (v) => (biz = v), 'Both');
@@ -2376,7 +2465,7 @@ function startIndex() {
     const shB = {};
     [['star', 'Starred', 'like'], ['recent', 'Recent', 'clock']].forEach(([k, label, ic]) => {
       const b = el('button', 'shb'); b.type = 'button'; b.append(Object.assign(el('img'), { src: '../assets/icons/' + ic + '.svg', alt: '', width: 18, height: 18 }), el('span', 'shl', label), el('span', 'shn', '0'));
-      b.onclick = () => { shelf = shelf === k ? 'all' : k; refreshShelf(); render(); };
+      b.onclick = () => { shelf = shelf === k ? 'all' : k; if (shelf !== 'all' && autoLv) { autoLv = false; reset.level(); upd(); } refreshShelf(); render(); };
       shB[k] = b; sh.append(b);
     });
     const refreshShelf = () => { const n = { star: starred().size, recent: recents().filter((x) => entries.some(([s]) => s === x)).length }; Object.keys(shB).forEach((k) => { shB[k].querySelector('.shn').textContent = n[k]; shB[k].classList.toggle('on', shelf === k); shB[k].classList.toggle('zero', !n[k] && shelf !== k); shB[k].setAttribute('aria-pressed', shelf === k); }); };
@@ -2393,7 +2482,7 @@ function startIndex() {
     const chips = el('div', 'achips'); chips.setAttribute('aria-label', 'Active filters'); sk.before(chips);
     const setBtn = (row, label) => row.querySelectorAll('.fbtn').forEach((x) => x.classList.toggle('on', x.textContent === label));
     const reset = {
-      query: () => { search.value = ''; query = ''; },
+      query: () => { search.value = ''; query = ''; filters.classList.remove('searching'); },
       skill: () => { skill = 'all'; sk.querySelectorAll('.sk').forEach((x) => x.classList.toggle('on', x === skBtn.all)); },
       level: () => { level = 'all'; setBtn(lvRow, 'All'); },
       biz: () => { biz = 'all'; setBtn(rows.find((r) => /English/.test(r.textContent)) || lvRow, 'Both'); },
@@ -2432,7 +2521,9 @@ function startIndex() {
     if (s0 && SKILLS[s0]) { skill = s0; const i = ['all', 'vocab', 'listen', 'grammar', 'read'].indexOf(s0); const bs = filters.querySelectorAll('.sk'); bs.forEach((x, j) => x.classList.toggle('on', j === i)); }
     if (u.get('shelf') === 'star' || u.get('shelf') === 'recent') { shelf = u.get('shelf'); }
     if (q0) { search.value = q0; query = fold(q0.trim()); } }
-  render();
+  let back = null; try { const nav = performance.getEntriesByType('navigation')[0]; back = nav && nav.type === 'back_forward' ? JSON.parse(sessionStorage.getItem('lf-list') || 'null') : null; } catch (e) {}
+  if (back && back.q === location.search && back.n > 0) { limit = back.n; render(true); if (back.y) requestAnimationFrame(() => scrollTo(0, back.y)); } else render();
+  filters.classList.toggle('searching', !!query);
   const credit = el('p', 'credit');
   credit.append('Photos: ');
   const ua = el('a', '', 'Unsplash');

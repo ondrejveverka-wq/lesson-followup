@@ -22,7 +22,7 @@
   /* 26 Dec 2026: Czech help for every text that is not an exercise sentence (menus, buttons, tables, teacher page...). Loaded only when the switch is on. */
   function loadCz() {
     if (window.LF_CZ_LOADING) return; window.LF_CZ_LOADING = 1;
-    ['cz-ui-common.js?v=72c62ae8', 'cz-ui-teacher.js?v=a3f53069', 'cz-ui-catalog.js?v=b9b9da4a', 'cz-ui-prose.js?v=120ba094'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=8c2a5eb7'] : []).concat(['cz-dom.js?v=a9a3533a']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
+    ['cz-ui-common.js?v=72c62ae8', 'cz-ui-teacher.js?v=a3f53069', 'cz-ui-catalog.js?v=b9b9da4a', 'cz-ui-prose.js?v=120ba094'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=8c2a5eb7'] : []).concat(['cz-ui-more.js?v=00000000', 'cz-dom.js?v=a9a3533a']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
   }
   if (czOn()) loadCz();
   /* a homework result that could not be sent (no signal) waits in this browser: teacher.js sends it, so load it on any page the student opens next */
@@ -162,7 +162,7 @@
       '@media (max-width:560px){.lfok-x{display:none}.lfok{padding:4px 12px;font-size:12.5px}.lfok button{padding:6px 12px}}@keyframes lfokin{from{opacity:0}}@media print{.lfok{display:none}}';
     document.head.append(st);
     var b = document.createElement('div'); b.className = 'lfok'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'About cookies'); b.setAttribute('translate', 'no');
-    b.innerHTML = '<p>No cookies, no ads, no personal data.<span class="lfok-x"> Visits are counted anonymously.</span> <a href="' + R + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
+    b.innerHTML = '<p>No ads, no tracking cookies.<span class="lfok-x"> Visits are counted anonymously.</span> <a href="' + R + 'privacy.html">Privacy</a></p><button type="button">OK</button>';
     /* one slim line; it also fades away by itself after 8 seconds and is then remembered as seen (22 Dec 2026) */
     function done() { try { localStorage.setItem('lf-ok2', '1'); } catch (e) {} b.classList.add('out'); setTimeout(function () { b.remove(); }, 500); }
     b.querySelector('button').onclick = done; setTimeout(done, 8000);

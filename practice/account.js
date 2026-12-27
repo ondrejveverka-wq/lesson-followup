@@ -21,15 +21,15 @@
     var tn = teacher();
     if (tn) { var tc = card('acc-signin', 'Signed in as a teacher'); tc.append(el('p', 'pg-sub', 'Hello ' + tn + '. This page shows the progress saved in this browser. Your homework and results are on the teacher page.')); var ta = el('a', 'pg-go', 'Open the teacher page \u203A'); ta.href = '../teacher.html'; tc.append(ta); root.append(tc); return; }
     var c = card('acc-signin', 'Log in');
-    c.append(el('p', 'pg-sub', 'Your streak, saved words and mistakes follow you to every device. Free and optional. The site works without it.'), cz('', 'Série, slovíčka a chyby tě budou následovat na každé zařízení. Zdarma a nepovinně.'));
+    c.append(el('p', 'pg-sub', 'Your streak, saved words and mistakes follow you to every device. Free and optional. The site works without it.'), cz('', 'Sérii, slovíčka i chyby najdeš na každém svém zařízení. Je to zdarma a nepovinné.'));
     var box = el('div', 'pg-acct'); c.append(box); var tl = el('a', 'acc-teach', 'Are you a teacher? Teacher login \u203A'); tl.href = '../teacher.html'; c.append(tl); root.append(c);
     var go = function () { window.lfSync && window.lfSync.mount(box); };
     if (window.lfSync) go(); else document.addEventListener('lfsync-ready', go, { once: true });
   }
   function streak() {
     var s = P.streak(), done = P.days(), c = card('', 'Your streak'), today = dkey(Date.now());
-    c.append(el('p', 'pg-big', s ? s + (s === 1 ? ' day' : ' days') + ' in a row' : 'Not started yet'));
-    c.append(el('p', 'pg-sub', !s ? 'Finish one exercise today to start.' : done.indexOf(today) > -1 ? 'Nice, today is done. Come back tomorrow.' : 'Do one exercise today to keep it going.'));
+    c.append(el('p', 'pg-big', s ? s + (s === 1 ? ' day' : ' days') + ' in a row' : done.length ? 'Welcome back' : 'Not started yet'));
+    c.append(el('p', 'pg-sub', !s && done.length ? 'You have practised on ' + done.length + (done.length === 1 ? ' day' : ' days') + ' so far. One exercise today starts a new row of coffees.' : !s ? 'Finish one exercise today to start.' : done.indexOf(today) > -1 ? 'Nice, today is done. Come back tomorrow.' : 'Do one exercise today to keep it going.'));
     var row = el('div', 'pg-cups'), names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
     for (var i = 6; i >= 0; i--) {
       var t = Date.now() - i * 864e5, on = done.indexOf(dkey(t)) > -1, cup = el('span', 'pg-cup' + (on ? ' on' : '') + (i === 0 ? ' today' : ''));
@@ -102,7 +102,7 @@
     b.onclick = function () { try { localStorage.setItem('lf-cz', on() ? '0' : '1'); } catch (e) {} document.documentElement.classList.toggle('cz-on', on()); paint(); };
     row.append(b); c.append(row);
     var l = window.lfSync && window.lfSync.learner && window.lfSync.learner();
-    if (l) { var s2 = el('div', 'acc-set'); var t2 = el('div', 'acc-st'); t2.append(el('b', '', 'Saved to your account'), el('small', '', 'Only days, saved words and names of finished exercises are stored. No answers.')); s2.append(t2); c.append(s2); var m = el('div', 'pg-acct'); c.append(m); window.lfSync.mount(m); }
+    if (l) { var s2 = el('div', 'acc-set'); var t2 = el('div', 'acc-st'); t2.append(el('b', '', 'Saved to your account'), el('small', '', 'Only days, saved words, your level and names of finished exercises are stored. No answers.')); s2.append(t2); c.append(s2); var m = el('div', 'pg-acct'); c.append(m); window.lfSync.mount(m); }
     return c;
   }
   function build() {

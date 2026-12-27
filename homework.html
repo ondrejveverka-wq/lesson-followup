@@ -42,6 +42,7 @@ html.ecb-night .m-top{background:#F5C842;color:#0E1A33}
 .hw .go{background:#F5C842;color:#0E1A33;font:700 16px "DM Sans",Inter,sans-serif;border-radius:12px;padding:12px 18px;min-height:46px;display:inline-flex;align-items:center;text-decoration:none}
 .hw .ok{color:#1d7a3c;font-weight:700}.hw .no{color:#B3261E;font-weight:700}.hw h2{font:700 22px/1.25 Gelasio,Georgia,serif;margin:26px 0 4px}.hw .fine{font-size:14px;color:#55607A}
 html.ecb-night .hw .hwc{text-align:left;background:#16223F;border-color:#2A3A60}html.ecb-night .hw .hwc small,html.ecb-night .hw .fine{color:#B8C2D9}html.ecb-night .hw .ok{color:#7FD99A}html.ecb-night .hw .no{color:#FF8E86}
+.hw .hcz{font:600 14px "DM Sans",Inter,sans-serif;border:1.5px solid #D9B968;background:transparent;color:inherit;border-radius:999px;padding:8px 14px;min-height:38px;cursor:pointer}.hw .hcz[aria-pressed="true"]{background:#F5C842;color:#0E1A33}
 .hw a.t2{color:inherit;text-decoration:none}
 </style>
 </head>
@@ -51,7 +52,8 @@ html.ecb-night .hw .hwc{text-align:left;background:#16223F;border-color:#2A3A60}
   <div class="wrap hw" style="max-width:680px">
     <p class="eyebrow">My homework</p>
     <h1 class="h-sec" id="hi" style="font-size:clamp(28px,6vw,40px)">Your homework</h1>
-    <p id="msg" class="fine">Loading…</p>
+    <p id="msg" class="fine" role="status">Loading…</p>
+    <button type="button" id="hcz" class="hcz" aria-pressed="false" lang="cs">Nápověda česky</button>
     <div id="todo"></div>
     <div id="donebox"></div>
     <p class="fine" style="margin-top:26px">This page is only for you. Please do not share its link. Nothing else is stored about you than your name and your results (kept 90 days). <a href="privacy.html">Privacy</a></p>
@@ -71,7 +73,7 @@ html.ecb-night .hw .hwc{text-align:left;background:#16223F;border-color:#2A3A60}
   function card(it, done) {
     var h = '<div class="hwc"><div><b class="t">' + esc(it.title) + '</b><small>given ' + when(it.given) + '</small>' +
       (done ? '<small class="ok">Done ' + (it.done.total ? it.done.right + '/' + it.done.total : '') + ' · ' + when(it.done.at) + '</small>' : '<small class="no">' + (it.part ? it.part.have + ' of ' + it.part.need + ' exercises done' : 'Not done yet') + '</small>') + '</div>' +
-      '<a class="go" href="' + esc(link(it)) + '">' + (done ? 'Do it again' : it.part ? 'Continue' : 'Start') + '</a></div>';
+      '<a class="go tbtn" href="' + esc(link(it)) + '">' + (done ? 'Do it again' : it.part ? 'Continue' : 'Start') + '</a></div>';
     return h;
   }
   if (!/^[a-z0-9]{20}$/.test(tok)) { $('msg').textContent = 'This link is not complete. Ask your teacher for a new one.'; return; }
@@ -83,8 +85,10 @@ html.ecb-night .hw .hwc{text-align:left;background:#16223F;border-color:#2A3A60}
     $('msg').textContent = j.items.length ? (todo.length ? 'You have ' + todo.length + ' to do from ' + j.teacher + '.' : 'Everything is done. Well done!') : 'Nothing to do right now.';
     $('todo').innerHTML = todo.map(function (x) { return card(x, false); }).join('');
     if (dn.length) $('donebox').innerHTML = '<h2>Done</h2>' + dn.map(function (x) { return card(x, true); }).join('');
-  }).catch(function (e) { $('msg').textContent = e.message || 'It did not load. Try again.'; });
+  }).catch(function (e) { var net = !e.message || /fetch|network|load failed/i.test(e.message); $('msg').textContent = net ? 'Your homework did not load. Check your internet and try again. ' : e.message + ' ';
+    if (net) { var b = document.createElement('button'); b.type = 'button'; b.className = 'go'; b.style.border = '0'; b.textContent = 'Try again'; b.onclick = function () { location.reload(); }; $('msg').append(document.createElement('br'), b); } });
 })();
 </script>
+<script>(function(){var b=document.getElementById("hcz"),r=document.documentElement,on=function(){try{return localStorage.getItem("lf-cz")==="1"}catch(e){return false}},p=function(){r.classList.toggle("cz-on",on());b.setAttribute("aria-pressed",on())};p();b.onclick=function(){try{localStorage.setItem("lf-cz",on()?"0":"1")}catch(e){}p()}})();</script>
 <script src="assets/motion.js?v=4ad78e59"></script>
 </body></html>

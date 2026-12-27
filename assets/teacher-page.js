@@ -66,25 +66,26 @@
   }
 
   function loadShares() {
-    T.api('/shares').then(function (j) {
-      var box = $('shares');
+    var nm = function (j, k) { var m = {}; (j[k] || []).forEach(function (x) { m[x.id] = x.name; }); return m; };
+    Promise.all([T.api('/shares'), T.api('/groups').catch(function () { return {}; }), T.api('/students').catch(function () { return {}; })]).then(function (all) {
+      var j = all[0], G = nm(all[1], 'groups'), S = nm(all[2], 'students'), box = $('shares');
       if (!j.shares.length) { $('totals').innerHTML = ''; $('sharesnote').hidden = true; box.innerHTML = '<p class="fine">No homework links yet. Open an exercise and press <b>Share as homework</b>.</p>'; return; }
       var opens = 0, sends = 0;
       j.shares.forEach(function (s) { opens += s.opens; sends += s.sends; });
       var scored = j.shares.filter(function (s) { return s.avgScore != null; });
       var avg = scored.length ? Math.round(scored.reduce(function (a, s) { return a + s.avgScore * s.sends; }, 0) / scored.reduce(function (a, s) { return a + s.sends; }, 0)) : null;
-      $('totals').innerHTML = '<div class="tot"><div><b>' + j.shares.length + '</b><span>links shared</span></div><div><b>' + opens + '</b><span>opened</span></div><div><b>' + sends + '</b><span>results sent to you</span></div><div><b>' + (avg == null ? '–' : avg + '%') + '</b><span>average score</span></div></div>';
+      $('totals').innerHTML = '<div class="tot"><div><b>' + j.shares.length + '</b><span>links shared</span></div><div><b>' + opens + '</b><span>opened</span></div><div><b>' + sends + '</b><span>results</span></div><div><b>' + (avg == null ? '–' : avg + '%') + '</b><span>average score</span></div></div>';
       $('sharesnote').hidden = false;
       var rows = j.shares.map(function (s) {
         var link = s.url + (s.url.indexOf('?') < 0 ? '?' : '&') + 'h=' + s.code;
         var last = Math.max(s.lastSend || 0, s.lastOpen || 0);
         return '<tr class="' + (s.active ? '' : 'off') + '"><td><a href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' +
-          '<small>' + esc(s.label || (s.kind === 'playlist' ? 'Playlist' : '')) + (s.active ? '' : ' · switched off') + (last ? (s.label ? ' · ' : '') + 'last used ' + day(last) : '') + '</small></td>' +
-          '<td class="hide-s">' + day(s.created) + '</td><td class="num">' + s.opens + '</td><td class="num">' + s.sends + '</td><td class="num">' + (s.avgScore == null ? '–' : s.avgScore + '%') + '</td>' +
-          '<td><button class="mini" data-copy="' + esc(link) + '" type="button">Copy link</button>' +
-          '<button class="mini" data-code="' + s.code + '" data-on="' + (s.active ? 0 : 1) + '" type="button">' + (s.active ? 'Switch off' : 'Switch on') + '</button></td></tr>';
+          '<small><b>' + (s.student ? 'for ' + esc(S[s.student] || 'a student') : s.group ? 'for ' + esc(G[s.group] || 'a group') : 'anyone with the link') + '</b>' + [s.label ? esc(s.label) : '', 'given ' + day(s.created), last ? 'last used ' + day(last) : 'not opened yet', s.active ? '' : 'switched off'].filter(Boolean).map(function (x) { return ' · ' + x; }).join('') + '</small></td>' +
+          '<td class="num hide-s">' + s.opens + '</td><td class="num">' + s.sends + '</td><td class="num hide-s">' + (s.avgScore == null ? '–' : s.avgScore + '%') + '</td>' +
+          '<td class="lact"><button class="mini" data-copy="' + esc(link) + '" type="button">Copy link</button>' +
+          '<button class="mini" data-code="' + s.code + '" data-on="' + (s.active ? 0 : 1) + '" type="button">' + (s.active ? 'Take back' : 'Give again') + '</button></td></tr>';
       }).join('');
-      box.innerHTML = '<table><thead><tr><th>Exercise</th><th class="hide-s">Shared</th><th class="num">Opened</th><th class="num">Results</th><th class="num">Avg score</th><th></th></tr></thead><tbody>' + rows + '</tbody></table>';
+      box.innerHTML = '<table><thead><tr><th>Homework</th><th class="num hide-s">Opened</th><th class="num">Results</th><th class="num hide-s">Avg score</th><th><span class="vh">Actions</span></th></tr></thead><tbody>' + rows + '</tbody></table>';
     }).catch(function (e) { $('shares').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; if (e.status === 401) showOut(); });
   }
 
@@ -94,6 +95,7 @@
       var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy link'; }, 1500); };
       if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(done, function () {}); else done();
     } else if (b.dataset.code) {
+      if (b.dataset.on === '0' && b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Take back? Press again'; setTimeout(function () { if (b.isConnected && !b.disabled) { b.dataset.sure = ''; b.textContent = 'Take back'; } }, 5000); return; }
       b.disabled = true;
       T.api('/shares/' + b.dataset.code, { method: 'POST', body: { active: b.dataset.on === '1' } }).then(loadShares).catch(function (e) { b.disabled = false; b.textContent = e.message; });
     }

@@ -154,11 +154,19 @@
     $('#student').hidden = false;
     const t = params.get('t');
     $('#ptitle').textContent = t ? 'Your practice: ' + t : 'Your practice';
-    const hwc = /^[a-z0-9]{8}$/.test(params.get('h') || '') ? params.get('h') : '';
+    const TCH = window.lfTeacher && window.lfTeacher.on ? window.lfTeacher : null;
+    const hwc = TCH ? TCH.hwCode() : /^[a-z0-9]{8}$/.test(params.get('h') || '') ? params.get('h') : '';
+    /* 27 Dec 2026: a homework list says whose homework it is; a link that lost its end says that instead */
+    const broken = () => { const p = h('p', 'hwnote hwbad', 'This homework link is not complete, so your teacher will not get the result. Ask your teacher to send it again.'); $('#steps').before(p); };
+    if (hwc && TCH) {
+      $('#ptitle').textContent = 'Your homework';
+      TCH.shareInfo(hwc).then((j) => { if (j.teacher) $('#ptitle').textContent = 'Homework from ' + j.teacher; }).catch((e) => { if (e.status === 404) broken(); });
+    } else if (TCH && TCH.hwBroken && TCH.hwBroken()) broken();
     const key = 'lf-pl-' + ids.join(',') + (hwc ? '|' + hwc : ''); /* same key as plKey in app.js */
     let done = {};
     try { done = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) {}
     const ol = $('#steps');
+    if (hwc) $('#pkind').textContent = 'Homework';
     const paint = () => {
       ol.innerHTML = '';
       ids.forEach((id, i) => {
@@ -171,8 +179,10 @@
         a.append(h('span', 'plno', done[id] ? '✓' : String(i + 1)), h('b', '', e.title), h('small', '', `${TYPE_NAME[e.type] || e.type} · ${e.level || ''}`));
         li.append(a); ol.append(li);
       });
-      const n = ids.filter((id) => done[id]).length;
+      const n = ids.filter((id) => done[id]).length, left = ids.findIndex((id) => !done[id]);
       $('#pcount').textContent = `${n} of ${ids.length} done`;
+      let go = $('#plgo'); if (!go) { go = h('a', 'btn go'); go.id = 'plgo'; ol.after(go); }
+      go.hidden = left < 0; if (left > -1) { go.textContent = n ? 'Continue →' : 'Start →'; go.href = ol.children[left].querySelector('a').href; }
     };
     paint();
     window.addEventListener('pageshow', () => { try { done = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) {} paint(); });

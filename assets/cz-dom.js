@@ -12,10 +12,10 @@
   function on() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
   var root = document.documentElement;
   var st = document.createElement('style');
-  st.textContent = '.lfz{display:none}html.cz-on .lfz{display:block;color:#7a5a2c;font:500 max(12px,.82em)/1.3 "DM Sans",Inter,system-ui,sans-serif;margin:2px 0 0;letter-spacing:0;text-transform:none;white-space:normal;text-align:inherit}' +
+  st.textContent = '.lfz{display:none}html.cz-on .lfz{display:block;color:#6d4f22;font:500 max(12px,.82em)/1.3 "DM Sans",Inter,system-ui,sans-serif;margin:2px 0 0;letter-spacing:0;text-transform:none;white-space:normal;text-align:inherit}' +
     'html.cz-on .lfz.lfc{flex:0 0 100%;width:100%;text-decoration:none;text-align:inherit;text-transform:none}html.cz-on .lfz.lfcol{flex:none;width:auto}' +
-    'html.cz-on button>.lfz,html.cz-on a.tbtn>.lfz{opacity:.8;font-size:.72em}html.cz-on .tbtn:has(>.lfz){flex-direction:column;justify-content:center;align-items:center;text-align:center}' +
-    'html.cz-on th>.lfz,html.cz-on thead .lfz{color:inherit;opacity:.8}html.cz-on .lfz.lfb{display:block;margin:2px 0 8px}html.cz-on h1>.lfz{font-size:min(.42em,24px);font-weight:500;margin-top:6px}html.cz-on h2>.lfz,html.cz-on h3>.lfz{font-size:.6em;font-weight:500;margin-top:2px}' +
+    'html.cz-on button>.lfz,html.cz-on a.tbtn>.lfz,html.cz-on a.btn>.lfz,html.cz-on [role=button]>.lfz{color:inherit!important;-webkit-text-fill-color:currentColor!important;opacity:.85;font-size:max(12px,.72em)}html.cz-on .tbtn:has(>.lfz){flex-direction:column;justify-content:center;align-items:center;text-align:center}' +
+    'html.cz-on th>.lfz,html.cz-on thead .lfz{color:inherit;opacity:.8}html.cz-on .lfz.lfb{display:block;margin:2px 0 8px}html.cz-on h1>.lfz{font-size:clamp(14px,.42em,24px);font-weight:500;margin-top:6px}html.cz-on h2>.lfz,html.cz-on h3>.lfz{font-size:max(12px,.6em);font-weight:500;margin-top:2px}' +
     'html.cz-on body a.np .lfz{color:#fff!important;-webkit-text-fill-color:#fff;opacity:.9;margin:1px 0 0;font-size:12px;font-style:normal;font-weight:500;line-height:1.25}html.ecb-night.cz-on .lfz,html.cz-on.ecb-night .lfz{color:#d9b968}';
   document.head.appendChild(st);
 
@@ -72,7 +72,10 @@
     if (e.tagName === 'A' && e.classList.length && /(^| )(hp|ic|tbtn|btn|np|ibtn|go|ghost)( |$)/.test(e.className)) return false;
     var d = getComputedStyle(p).display;
     if (/flex|grid/.test(d)) return false;
-    return p.tagName !== 'TD' && p.tagName !== 'TH' ? true : false;
+    if (p.tagName !== 'TD' && p.tagName !== 'TH') return true;
+    /* a bold word inside a sentence in a table ("I <b>work</b>") is not a label of its own */
+    for (var n = p.firstChild; n; n = n.nextSibling) if (n.nodeType === 3 && /[A-Za-z]/.test(n.nodeValue)) return true;
+    return false;
   }
   function hasDirectText(e) {
     for (var n = e.firstChild; n; n = n.nextSibling) {
@@ -101,7 +104,7 @@
     var inFlex = /flex|grid/.test(getComputedStyle(e.parentNode || e).display);
     var kind = (e.tagName === 'A' || e.tagName === 'BUTTON' || isCtrl(e) || INLINE.test(e.tagName)) ? ' lfc' : ' lfb';
     if (e.tagName === 'LABEL' || e.tagName === 'SUMMARY') kind = '';
-    s.className = 'lfz' + kind;
+    s.className = 'lfz' + kind; s.lang = 'cs';
     s.setAttribute('data-src', src); s.setAttribute('translate', 'no');
     s.textContent = cz;
     var cs = getComputedStyle(e);

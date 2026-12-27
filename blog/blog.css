@@ -8,7 +8,7 @@ a{color:var(--ink);text-decoration-color:var(--yellow-d);text-decoration-thickne
 .top a{color:#F2E6CA;text-decoration:none}.top a:hover{background:none;color:#fff}
 .brand{font:700 20px/1 Gelasio,Georgia,serif}.top nav{display:flex;gap:18px;align-items:center;font-size:15px}
 .top .pill{background:var(--yellow);color:var(--ink);padding:8px 14px;border-radius:999px;font-weight:700}.top .pill:hover{background:var(--yellow-d);color:var(--ink)}
-@media(max-width:560px){.top nav a:not(.pill){display:none}}
+@media(max-width:560px){.top nav a:not(.pill){display:none}.top .in{padding-left:56px;padding-right:14px}.brand{font-size:16px;white-space:nowrap}.top .pill{font-size:13px;padding:8px 12px;white-space:nowrap}.top .pill .lfz{display:none!important}}
 .post{max-width:700px;margin:0 auto;padding:36px 20px 60px}
 .crumb{font-size:14px;color:var(--muted);margin:0 0 8px;text-transform:uppercase;letter-spacing:.06em}.crumb a{color:var(--muted)}
 h1{font:700 clamp(30px,5vw,44px)/1.15 Gelasio,Georgia,serif;margin:0 0 10px}

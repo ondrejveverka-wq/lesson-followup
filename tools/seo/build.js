@@ -17,7 +17,7 @@ const AUTHOR = { '@type': 'Person', name: 'Ondřej Veverka', jobTitle: 'English 
 const PUB = { '@type': 'Organization', name: 'Lesson Follow Up', url: SITE + '/' };
 
 /* ---------- load the data the same way the pages do ---------- */
-const playTpl = R('practice/play.html');
+const playTpl = R('practice/play.html').replace(/<script data-play-only>[\s\S]*?<\/script>\n/, '');
 const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx);
 /* the Practice list (index.html) must load the same exercise files as the player, or its count goes stale (18 Dec 2026: stuck at 963) */
 { const ex = (h) => [...h.matchAll(/<script src="(exercises[^"?]*\.js)/g)].map((m) => m[1]); const idx = new Set(ex(R('practice/index.html')));
@@ -189,7 +189,7 @@ const D = ctx.window;
 function nextFor(k) {
   const ex = EX[k], isLvl = (t) => /^[abc][12](\/[abc][12])?$/i.test(String(t).trim()), my = new Set((ex.tags || []).filter((t) => !isLvl(t)).map((t) => String(t).toLowerCase()));
   const pool = slugs.filter((x) => x !== k && EX[x].type !== 'wheel'), same = pool.filter((x) => EX[x].level === ex.level), from = same.length ? same : pool;
-  const score = (x) => { const e = EX[x]; let n = 0; (e.tags || []).forEach((t) => { if (!isLvl(t) && my.has(String(t).toLowerCase())) n += 3; }); if (ex.pack && e.pack === ex.pack) n += 4; if (ex.area && e.area === ex.area) n += 2; if (e.type !== ex.type) n += 1; return n; };
+  const score = (x) => { const e = EX[x]; let n = 0; (e.tags || []).forEach((t) => { if (!isLvl(t) && my.has(String(t).toLowerCase())) n += 3; }); if (ex.pack && e.pack === ex.pack) n += 4; if (TOPIC[k] && TOPIC[x] === TOPIC[k]) n += 6; if (ex.area && e.area === ex.area) n += 2; if (e.type !== ex.type) n += 1; return n; };
   const sc = new Map(from.map((x) => [x, score(x)])), best = Math.max(0, ...sc.values()), top = from.filter((x) => sc.get(x) >= best - 1), step = Math.max(1, top.length / 12);
   const out = []; for (let i = 0; i < top.length && out.length < 12; i += step) out.push(top[Math.floor(i)]);
   return out;
@@ -963,7 +963,7 @@ ${secs.join('\n')}
 <li><b>Time:</b> up to discussion, we find what suits you.${czs('Term\u00edn: dohodou, p\u0159izp\u016fsob\u00edme se v\u00e1m.')}</li>
 <li><b>Regular feedback</b> on how you are doing.${czs('Pravideln\u00e1 zp\u011btn\u00e1 vazba.')}</li>
 <li><b>Regular follow-up</b> after every class.${czs('Pravideln\u00fd follow-up po lekc\u00edch.')}</li>
-<li><b>Unlimited access to this website</b>, all exercises and lessons.${czs('Neomezen\u00fd p\u0159\u00edstup na tento web.')}</li>
+<li><b>Homework between lessons</b> from this website, chosen for you.${czs('Dom\u00e1c\u00ed \u00fakoly mezi hodinami z tohoto webu, vybran\u00e9 pro tebe.')}</li>
 </ul>
 <h3>Ask about classes</h3>${czs('Napi\u0161te mi')}
 <form id="clsform" class="cls-form" autocomplete="on">
@@ -1018,7 +1018,7 @@ if (WSP.length) mkPage({ file: 'worksheets.html', title: 'Free English grammar w
   const tc = (ic, t, ct, x, cx, href) => `<${href ? 'a href="' + href + '"' : 'div'} class="tc"><img class="tci" src="../assets/icons/${ic}.svg" alt="" width="40" height="40"><h3>${t}</h3><p>${x}</p>${czs(ct + '. ' + cx)}</${href ? 'a' : 'div'}>`;
   const cards = [
     tc('share', 'Send it in seconds', 'Poslat za pár vteřin', 'Every exercise has a link and a QR code. Press Share as homework and send the link in a message.', 'Každé cvičení má odkaz a QR kód. Stiskněte Share as homework a pošlete odkaz zprávou.'),
-    tc('teacher', 'See who did it', 'Kdo to udělal', 'Your students and groups, who did the homework and when, and the mistakes per exercise. Excel export.', 'Vaši studenti a skupiny, kdo úkol udělal a kdy, a chyby u každého cvičení. Export do Excelu.', '../teacher.html'),
+    tc('teacher', 'See who did it', 'Kdo to udělal', 'After you sign in: your students and groups, who did the homework and when, and the mistakes per exercise. Excel export.', 'Po přihlášení: vaši studenti a skupiny, kdo úkol udělal a kdy, a chyby u každého cvičení. Export do Excelu.', '../teacher.html'),
     tc('dice', 'Quiz Live', 'Quiz Live', 'A class game on the students\u2019 phones, with a leaderboard. Or everyone at their own pace.', 'Třídní hra na telefonech studentů s žebříčkem. Nebo každý svým tempem.', 'quiz-live.html'),
     tc('playlist', 'Playlist for a goal', 'Playlist k cíli', 'Type what a student needs, tick exercises, send one link.', 'Napište, co student potřebuje, zaškrtněte cvičení, pošlete jeden odkaz.', 'playlist.html'),
     tc('present', 'On the board or on paper', 'Na tabuli nebo na papíře', 'Present an exercise on the projector, or print it.', 'Cvičení můžete promítnout, nebo vytisknout.'),

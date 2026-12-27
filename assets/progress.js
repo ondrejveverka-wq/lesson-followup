@@ -54,7 +54,9 @@
   /* Word Drill progress travels compactly: word -> [beans, due day] */
   function drillOut() { var o = {}, d = jget('lf-drill', {}); Object.keys(d).slice(0, 1200).forEach(function (k) { if (d[k] && d[k].n) o[k] = [d[k].n, Math.floor((d[k].t || 0) / 864e5)].concat(d[k].u ? [d[k].u] : []); }); return o; }
   function drillIn(o) { var d = {}; Object.keys(o || {}).forEach(function (k) { var v = o[k]; if (Array.isArray(v)) { d[k] = { n: v[0], t: v[1] * 864e5 }; if (v[2]) d[k].u = v[2]; } }); return d; }
-  function local() { return { drill: drillOut(), days: days(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '', done: jget('lf-done', []), gone: jget('lf-gone', {}) || {}, my: get('lf-my') || '' }; }
+  function local() { return { drill: drillOut(), days: days(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '', done: jget('lf-done', []), gone: jget('lf-gone', {}) || {}, my: get('lf-my') || '', level: levelOut() }; }
+  function levelOut() { var l = get('lf-level') || ''; return /^(A1|A2|B1|B2|C1)$/.test(l) ? [l, +get('lf-level-at') || 1] : null; } /* the level from the level test; the later test wins */
+  function laterLevel(a, b) { return !a ? b || null : !b ? a : b[1] > a[1] ? b : a; }
   /* same rules as mergeData on the server (teacher-worker/src/learners.js): the later change of a word wins, and what was removed on purpose stays removed */
   function merge(a, b) {
     var gone = {}; [a.gone || {}, b.gone || {}].forEach(function (g) { Object.keys(g).forEach(function (k) { if (!gone[k] || g[k][0] > gone[k][0]) gone[k] = g[k]; }); });
@@ -64,7 +66,7 @@
     var ms = []; (a.mistakes || []).concat(b.mistakes || []).forEach(function (x) { if (ms.indexOf(x) < 0 && kept('m:' + x)) ms.push(x); });
     var dr = {}, da = a.drill || {}, db = b.drill || {}; Object.keys(da).concat(Object.keys(db)).forEach(function (k) { var x = da[k], y = db[k]; dr[k] = !x ? y : !y ? x : (x[2] || 0) !== (y[2] || 0) ? ((x[2] || 0) > (y[2] || 0) ? x : y) : (x[0] > y[0] || (x[0] === y[0] && x[1] >= y[1])) ? x : y; });
     var who = {}; [b.who || {}, a.who || {}].forEach(function (o) { Object.keys(o).forEach(function (k) { who[k] = o[k]; }); }); /* this device wins */
-    return { gone: gone, drill: dr, days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '', done: keep((a.done || []).concat(b.done || [])).slice(-600), my: a.my || b.my || '' };
+    return { gone: gone, drill: dr, days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '', done: keep((a.done || []).concat(b.done || [])).slice(-600), my: a.my || b.my || '', level: laterLevel(a.level, b.level) };
   }
   var busy = false, timer = 0, more = false, lastOk = false;
   function sync() {
@@ -73,7 +75,8 @@
     busy = true; lastOk = false;
     return api('/learner/data').then(function (r) {
       var mine = local(), m = merge(mine, r.data || {});
-      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(mine.days)) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length || m.done.length !== (mine.done || []).length || Object.keys(m.drill).length !== Object.keys(mine.drill).length;
+      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(mine.days)) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length || m.done.length !== (mine.done || []).length || Object.keys(m.drill).length !== Object.keys(mine.drill).length || (m.level || [])[0] !== (mine.level || [])[0];
+      if (m.level) { set('lf-level', m.level[0]); set('lf-level-at', String(m.level[1])); }
       Object.keys(m.who).forEach(function (g) { if (!get('lf-who-' + g)) set('lf-who-' + g, JSON.stringify(m.who[g])); });
       if (m.name && !get('lf-name')) set('lf-name', m.name);
       if (m.my && !get('lf-my')) set('lf-my', m.my);
@@ -87,7 +90,7 @@
   function changed() { if (!ACCOUNTS || !acct()) return; clearTimeout(timer); timer = setTimeout(sync, 2500); }
 
   /* One computer, two students (a school PC): the first one's words, streak and name on the class list must not flow into the second one's account. */
-  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-synced', 'lf-owner'];
+  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-owner'];
   function forget() { try { MINE.forEach(function (k) { localStorage.removeItem(k); }); Object.keys(localStorage).forEach(function (k) { if (k.indexOf('lf-who-') === 0 || k.indexOf('lf-pl-') === 0) localStorage.removeItem(k); }); sessionStorage.removeItem('lf-hw-cache'); } catch (e) {} }
   function idOf(email) { var h = 5381; String(email || '').toLowerCase().split('').forEach(function (c) { h = ((h * 33) ^ c.charCodeAt(0)) >>> 0; }); return h.toString(36); } /* not the address itself */
 
@@ -125,7 +128,7 @@
       api('/learner/auth', { method: 'POST', body: { credential: r.credential } }).then(function (j) {
         var id = idOf(j.learner && j.learner.email), was = get('lf-owner'); if (was && was !== id) forget(); set('lf-owner', id);
         set(KEY, JSON.stringify({ token: j.token, name: (j.learner && j.learner.name) || '' }));
-        paintAll(); return sync().then(function (ch) { if (ch) location.reload(); });
+        paintAll(); return sync().then(function (ch) { if (ch || /\/(account|login|index)?(\.html)?$/.test(location.pathname)) location.reload(); }); /* the progress pages are drawn again with the account's data */
       }).catch(function (e) { slot.textContent = e.message; });
     } });
     google.accounts.id.renderButton(slot, { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill' });

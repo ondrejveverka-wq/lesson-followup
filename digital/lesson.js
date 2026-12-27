@@ -954,7 +954,9 @@
   if (!T) bar.append(toggle(ic("teacher") + "Teacher notes", "teacher", "dl-teacher", false));
   /* a lesson can start with Czech help OFF (czDefault: false); it then keeps its own setting, so other lessons' choice doesn't turn it on */
   var czOff = L.czDefault === false;
-  bar.append(toggle(ic("czech") + "Czech help", "nocz", czOff ? "dl-cz-off" : "dl-cz", !czOff, true, czOff));
+  /* who switched Czech help on or off for the whole site gets the same in a lesson, until they change it here (27 Dec 2026) */
+  var czSite = null; try { czSite = localStorage.getItem("lf-cz"); } catch (e) {}
+  bar.append(toggle(ic("czech") + "Czech help", "nocz", czOff ? "dl-cz-off" : "dl-cz", czSite === "1" ? true : czSite === "0" ? false : !czOff, true, czOff));
   bar.append(toggle(ic("search") + "Bigger text", "big", "dl-big", false));
   if (T && document.documentElement.requestFullscreen) bar.append(button("⛶ Full screen", "tg", function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); }));
   bar.append(button(ic("print") + "Print", "tg", function () { window.print(); }));
@@ -1152,7 +1154,7 @@
         '<p class="err" hidden>Please type a valid e-mail.</p>' +
         '<div class="brow"><button type="button" class="lbtn mk">Make the link</button></div>' +
         '<div class="out" hidden><input class="link" readonly aria-label="Student link"><div class="brow"><button type="button" class="lbtn cp">Copy link</button><a class="lbtn light tryit" target="_blank" rel="noopener">Open it as a student</a></div></div>' +
-        '<p class="small">Your e-mail is inside the link in scrambled form, not encrypted. Send the link only to your students. Nothing is stored on our side: there are no accounts.</p></form>';
+        '<p class="small">Your e-mail is inside the link in scrambled form, not encrypted. Send the link only to your students. Nothing is stored on our side.</p></form>';
       document.body.append(dlg);
       var f = dlg.querySelector("form"), out = dlg.querySelector(".out"), link = dlg.querySelector(".link"), err = dlg.querySelector(".err");
       var saved = {}; try { saved = JSON.parse(store("dl-teacher-me") || "{}"); } catch (e) {}
