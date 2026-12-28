@@ -61,7 +61,7 @@ Třetí tvar pravidelného slovesa končí na **-ed** (*worked, finished*). Nepr
 
 ## Ještě jeden případ: začalo to v minulosti a trvá to
 
-Moje myšlenka „neříkám kdy“ nepokrývá všechno. Present perfect se používá i pro situaci, která začala v minulosti a **trvá teď**: *I've lived here for five years. I've lived here since 2020.* Tady čas říkáte, ale situace pořád trvá, takže past simple by bylo špatně („I lived here since 2020“ znamená něco jiného). Použijte **for** s délkou času a **since** s počátkem. Procvičte si to ve cvičení [for or since?](../practice/e/pp-for-since.html)
+Moje myšlenka „neříkám kdy“ nepokrývá všechno. Present perfect se používá i pro situaci, která začala v minulosti a **trvá teď**: *I've lived here for five years. I've lived here since 2020.* Tady čas říkáte, ale situace pořád trvá, takže past simple by bylo špatně („I lived here since 2020“ se neříká). A „I lived here for five years“ znamená, že už tam nebydlím. Použijte **for** s délkou času a **since** s počátkem. Procvičte si to ve cvičení [for or since?](../practice/e/pp-for-since.html)
 
 [Stránka o present perfect na British Council](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect) uvádí stejná dvě použití: něco, co začalo v minulosti a trvá do přítomnosti, a naše zkušenost až do přítomnosti.
 
