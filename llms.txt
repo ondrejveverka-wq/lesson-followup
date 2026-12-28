@@ -40,12 +40,15 @@ Good to know:
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 17 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 11 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 11 exercises.
+- [Make or do exercises](https://lessonfollowup.com/practice/topic-make-or-do.html): 5 exercises.
 - [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 16 exercises.
-- [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 11 exercises.
+- [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 10 exercises.
 - [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 25 exercises.
+- [Questions exercises](https://lessonfollowup.com/practice/topic-questions.html): 8 exercises.
 - [Family Trees exercises](https://lessonfollowup.com/practice/topic-family-trees.html): 4 exercises.
 - [Present simple exercises](https://lessonfollowup.com/practice/topic-present-simple.html): 44 exercises.
 - [Countries & Nationalities exercises](https://lessonfollowup.com/practice/topic-countries-nationalities.html): 5 exercises.
+- [The verb be exercises](https://lessonfollowup.com/practice/topic-the-verb-be.html): 8 exercises.
 - [Describe the Job exercises](https://lessonfollowup.com/practice/topic-describe-the-job.html): 9 exercises.
 - [Body Parts & Injuries exercises](https://lessonfollowup.com/practice/topic-body-parts-injuries.html): 5 exercises.
 - [Future forms exercises](https://lessonfollowup.com/practice/topic-future-forms.html): 20 exercises.
@@ -68,6 +71,7 @@ Good to know:
 - [Vacation Series exercises](https://lessonfollowup.com/practice/topic-vacation-series.html): 11 exercises.
 - [Articles exercises](https://lessonfollowup.com/practice/topic-articles.html): 11 exercises.
 - [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 46 exercises.
+- [Verbs with -ing or to exercises](https://lessonfollowup.com/practice/topic-verbs-with-ing-or-to.html): 7 exercises.
 - [C1 Speaking: Linking & Interaction exercises](https://lessonfollowup.com/practice/topic-c1-speaking-linking-interaction.html): 4 exercises.
 - [Picture Practice exercises](https://lessonfollowup.com/practice/topic-picture-practice.html): 11 exercises.
 - [Present perfect continuous exercises](https://lessonfollowup.com/practice/topic-present-perfect-continuous.html): 6 exercises.
@@ -78,12 +82,16 @@ Good to know:
 - [Word formation exercises](https://lessonfollowup.com/practice/topic-word-formation.html): 16 exercises.
 - [The UK and British English exercises](https://lessonfollowup.com/practice/topic-the-uk-and-british-english.html): 4 exercises.
 - [Hotel stay exercises](https://lessonfollowup.com/practice/topic-hotel-stay.html): 6 exercises.
+- [Polite questions exercises](https://lessonfollowup.com/practice/topic-polite-questions.html): 6 exercises.
 - [Present continuous exercises](https://lessonfollowup.com/practice/topic-present-continuous.html): 7 exercises.
 - [Relative clauses exercises](https://lessonfollowup.com/practice/topic-relative-clauses.html): 6 exercises.
 - [So, such, too, enough exercises](https://lessonfollowup.com/practice/topic-so-such-too-enough.html): 4 exercises.
 - [Question tags exercises](https://lessonfollowup.com/practice/topic-question-tags.html): 6 exercises.
+- [There is, there are exercises](https://lessonfollowup.com/practice/topic-there-is-there-are.html): 4 exercises.
 - [Collocations exercises](https://lessonfollowup.com/practice/topic-collocations.html): 9 exercises.
 - [Speaking prompts exercises](https://lessonfollowup.com/practice/topic-speaking-prompts.html): 7 exercises.
+- [Say, tell, speak, talk exercises](https://lessonfollowup.com/practice/topic-say-tell-speak-talk.html): 4 exercises.
+- [False friends exercises](https://lessonfollowup.com/practice/topic-false-friends.html): 4 exercises.
 - [Business English exercises](https://lessonfollowup.com/practice/topic-business-english.html): 21 exercises.
 - [Listening: true stories exercises](https://lessonfollowup.com/practice/topic-listening-true-stories.html): 8 exercises.
 - [Word Drill exercises](https://lessonfollowup.com/practice/topic-word-drill.html): 25 exercises.
