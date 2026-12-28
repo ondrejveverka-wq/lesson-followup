@@ -1,0 +1,151 @@
+story-fish-in-the-bath-a2|0|Mum asks where it is going to live, and Dad says: "In the bath."|Máma se ptá, kde bude bydlet, a táta říká: „In the bath.“ Ve vaně.
+story-fish-in-the-bath-a2|1|Tomáš says: "You can't eat something with a name."|Tomáš říká, že něco se jménem nemůžeš sníst.
+story-fish-in-the-bath-a2|2|The bath was full, so "we washed in the kitchen sink".|Vana byla obsazená, tak se myli v kuchyňském dřezu.
+story-fish-in-the-bath-a2|3|Dad says: "I can't do it," because the fish looked at him. He had the hammer.|Táta říká, že to nedokáže, protože se na něj ryba podívala. Kladivo měl.
+story-fish-in-the-bath-a2|4|First Dad, then Mum, and then "everybody looked at Grandma".|Nejdřív táta, pak máma a nakonec se všichni podívali na babičku.
+story-fish-in-the-bath-a2|5|Dad put the bucket in the river and "Pepík swam away".|Táta dal kbelík do řeky a Pepík odplaval.
+story-fish-in-the-bath-a2|6|The story says: "There were other families with buckets. I didn't know that."|V příběhu byly u řeky další rodiny s kbelíky. To nevěděla.
+story-fish-in-the-bath-a2|7|Grandma had "four packets of fish fillets" in the freezer.|Babička měla v mrazáku čtyři balíčky rybího filé.
+story-fish-in-the-bath-a2|g0|Come is irregular: come, came.|Come je nepravidelné: come, came.
+story-fish-in-the-bath-a2|g1|Give is irregular: give, gave.|Give je nepravidelné: give, gave.
+story-fish-in-the-bath-a2|g2|Grow is irregular: grow, grew. Grown needs have.|Grow je nepravidelné: grow, grew. Grown potřebuje have.
+story-fish-in-the-bath-a2|g3|Consonant + y becomes -ied: carried.|Souhláska + y se mění na -ied: carried.
+story-fish-in-the-bath-a2|g4|Buy, bought. Brought is the past of bring.|Buy, bought. Brought je minulý tvar od bring.
+story-fish-in-the-bath-a2|g5|A past negative with a verb: didn't know.|Zápor v minulosti se slovesem: didn't know.
+story-sixteen-minutes-b1|0|They "thought they were calling somewhere near Manchester".|Mysleli si, že volají někam blízko Manchesteru.
+story-sixteen-minutes-b1|1|There was going to be a team leader job, "and he wanted it".|Měla se uvolnit pozice vedoucího týmu a on ji chtěl.
+story-sixteen-minutes-b1|2|His wife died and his son lived in Australia. He didn't need to give the reading every week.|Žena mu zemřela a syn žil v Austrálii. Odečet nemusel hlásit každý týden.
+story-sixteen-minutes-b1|3|Petra says he is at six minutes twelve. The company wants under six.|Petra říká, že má průměr 6:12. Firma chce pod šest minut.
+story-sixteen-minutes-b1|4|He read about "a Minister for Loneliness".|Četl o ministrovi pro osamělost: Minister for Loneliness.
+story-sixteen-minutes-b1|5|Lukáš said: "I can't talk for long on this phone any more."|Lukáš řekl, že už po telefonu nemůže mluvit dlouho.
+story-sixteen-minutes-b1|6|At the post office he "bought a postcard of Brno".|Na poště koupil pohled Brna.
+story-sixteen-minutes-b1|7|The story says: "Radka got it, and she was good at it."|V příběhu místo dostala Radka.
+story-sixteen-minutes-b1|8|The end says: "On the tram home, he called his grandma."|Konec říká, že z tramvaje zavolal babičce.
+story-sixteen-minutes-b1|g0|He was in the middle of eating when the phone rang: was + -ing.|Zrovna jedl, když zazvonil telefon: was + -ing.
+story-sixteen-minutes-b1|g1|A short action in the middle of a longer one: past simple.|Krátký děj uprostřed delšího: minulý čas prostý.
+story-sixteen-minutes-b1|g2|The cooking was in progress when he read it out: was cooking.|Zrovna vařila, když jí to četl: was cooking.
+story-sixteen-minutes-b1|g3|In 2019 is a finished time: past simple.|In 2019 je uzavřený čas: minulý čas prostý.
+story-sixteen-minutes-b1|g4|He is retired now, so it is finished: past simple.|Dnes je v důchodu, je to tedy uzavřené: minulý čas prostý.
+story-sixteen-minutes-b1|g5|He was already on the seat when he called: was sitting.|Už seděl, když volal: was sitting.
+story-the-cat-at-my-door-a1|0|The story says: "Every morning at seven o'clock, there is a cat at my door."|V příběhu je kočka u dveří každé ráno v sedm.
+story-the-cat-at-my-door-a1|1|The story says: "On Monday, I give the cat a little fish."|V příběhu jí v pondělí dá malou rybu.
+story-the-cat-at-my-door-a1|2|Jana says: "I call the cat Mourek." Felix and Max are the names from the neighbours.|Jana jí říká Mourek. Felix a Max jsou jména od sousedů.
+story-the-cat-at-my-door-a1|3|Mrs Nováková says: "His name is Felix."|Paní Nováková říká, že se jmenuje Felix.
+story-the-cat-at-my-door-a1|4|The story says: "Mr Kolář… is also looking for his cat."|V příběhu svou kočku hledá i pan Kolář.
+story-the-cat-at-my-door-a1|5|The end says: "there are three grey cats".|Na konci jsou tam tři šedé kočky.
+story-the-cat-at-my-door-a1|g0|I + basic verb, with no -s.|I + základní tvar, bez -s.
+story-the-cat-at-my-door-a1|g1|The cat = it: verb + -s.|The cat = it: sloveso + -s.
+story-the-cat-at-my-door-a1|g2|Have is a verb and I takes do not.|Have je sloveso a k I patří do not.
+story-the-cat-at-my-door-a1|g3|She takes has.|K she patří has.
+story-the-cat-at-my-door-a1|g4|You takes do in a question.|K you patří v otázce do.
+story-the-cat-at-my-door-a1|g5|Big and grey are adjectives, so use be. He takes is.|Big a grey jsou přídavná jména, proto be. K he patří is.
+story-the-coat-from-the-market-a2|0|The woman said: "Three hundred crowns."|Žena řekla tři sta korun.
+story-the-coat-from-the-market-a2|1|The story says: "In the left pocket there was a small piece of paper."|V příběhu byl papírek v levé kapse.
+story-the-coat-from-the-market-a2|2|The story says: "She put the note on the fridge." She called on Sunday.|V příběhu dala vzkaz na lednici. Volala až v neděli.
+story-the-coat-from-the-market-a2|3|Jitka says: "Pavel was my husband."|Jitka říká, že Pavel byl její manžel.
+story-the-coat-from-the-market-a2|4|Jitka says: "I wrote that note in 1998." Last month she gave the coat away.|Jitka říká, že vzkaz napsala v roce 1998. Minulý měsíc dala pryč kabát.
+story-the-coat-from-the-market-a2|5|Jitka says: "He left it on a chair and I gave it away."|Jitka říká, že ho nechal na židli a ona ho dala pryč.
+story-the-coat-from-the-market-a2|6|Jitka says Lucie can keep the coat, "but I want the note back".|Jitka říká, že kabát si může nechat, ale vzkaz chce zpátky.
+story-the-coat-from-the-market-a2|g0|Go is irregular: go, went.|Go je nepravidelné: go, went.
+story-the-coat-from-the-market-a2|g1|See is irregular: see, saw.|See je nepravidelné: see, saw.
+story-the-coat-from-the-market-a2|g2|Write, wrote. Written needs have.|Write, wrote. Written potřebuje have.
+story-the-coat-from-the-market-a2|g3|A past negative with a verb: didn't call.|Zápor v minulosti se slovesem: didn't call.
+story-the-coat-from-the-market-a2|g4|Give is irregular: give, gave.|Give je nepravidelné: give, gave.
+story-the-coat-from-the-market-a2|g5|A past question with a verb: did.|Otázka v minulosti se slovesem: did.
+story-stuck-in-the-lift-b1|0|The interview was at ten, "and it was ten past".|Pohovor byl v deset a bylo už deset hodin deset.
+story-stuck-in-the-lift-b1|1|She "sounded like someone who was making a list". She was not worried.|Zněla, jako když si dělá seznam. Neměla strach.
+story-stuck-in-the-lift-b1|2|He told her "because there was nothing else to do".|Řekl jí to, protože nebylo co jiného dělat.
+story-stuck-in-the-lift-b1|3|He says: "Missing deadlines."|Říká „missing deadlines“: nestíhat termíny.
+story-stuck-in-the-lift-b1|4|Forty minutes and "another twenty minutes" = an hour.|Čtyřicet minut a dalších dvacet = hodina.
+story-stuck-in-the-lift-b1|5|She says: "My name is Dana Horáková." The interview was with Mrs Horáková.|Říká, že je Dana Horáková. S ní měl mít pohovor.
+story-stuck-in-the-lift-b1|6|She told him: "Try to be on time."|Řekla mu, ať se snaží přijít včas.
+story-stuck-in-the-lift-b1|g0|She was already there when he came in: was standing.|Už tam stála, když přišel: was standing.
+story-stuck-in-the-lift-b1|g1|For six seconds, then it stopped: a finished action.|Šest vteřin a pak se zastavil: ukončený děj.
+story-stuck-in-the-lift-b1|g2|As if she was in the middle of it: was making.|Jako by to právě dělala: was making.
+story-stuck-in-the-lift-b1|g3|Nothing = one thing: was.|Nothing = jednotné číslo: was.
+story-stuck-in-the-lift-b1|g4|Martin = he, and when he ran is past: was.|Martin = he a when he ran je minulost: was.
+story-stuck-in-the-lift-b1|g5|A short action. The firemen were already there.|Krátký děj. Hasiči tam už stáli.
+story-five-stars-b2|0|Radek says: "We've had maybe two hundred customers this week." 41 reviews are too many.|Radek říká, že měli asi dvě stě hostů. 41 recenzí je na to moc.
+story-five-stars-b2|1|It praised the garden terrace, but "the restaurant did not have a garden terrace".|Chválila zahradní terasu, ale restaurace žádnou neměla.
+story-five-stars-b2|2|By midnight she found "three other restaurants" with the same kind of reviews.|Do půlnoci našla další tři restaurace se stejnými recenzemi.
+story-five-stars-b2|3|He opened a restaurant two streets away and said he would "take care of" a competitor.|Otevřel restauraci o dvě ulice dál a říkal, že si s konkurencí poradí.
+story-five-stars-b2|4|She says: "If too many reviews are fake, the site sometimes removes the whole page."|Říká, že při mnoha falešných recenzích web někdy smaže celou stránku.
+story-five-stars-b2|5|The agency "had a typo in its list". The client was in Pardubice.|Agentura měla v seznamu překlep. Klient byl z Pardubic.
+story-five-stars-b2|6|Forty were gone and "the last one remained". She never found out who wrote it.|Čtyřicet zmizelo a jedna zůstala. Nikdy nezjistila, kdo ji napsal.
+story-five-stars-b2|g0|Said is past, so have moves back to had.|Said je minulost, proto se have posouvá na had.
+story-five-stars-b2|g1|Said is past, so will moves back to would.|Said je minulost, proto se will posouvá na would.
+story-five-stars-b2|g2|If + past simple (found), so would + basic verb.|If + minulý čas prostý (found), proto would + základní tvar.
+story-five-stars-b2|g3|Could have stopped is about the past, so if + had + past participle.|Could have stopped mluví o minulosti, proto if + had + příčestí.
+story-five-stars-b2|g4|Up to a point in the past (March): had + past participle.|Až do bodu v minulosti (March): had + příčestí.
+story-five-stars-b2|g5|A general fact: if + present, present.|Obecný fakt: if + přítomný čas, přítomný čas.
+story-soup-for-her-parents-a1|0|The story says: "Her mother and father come to my flat for dinner." Her = Lucie's.|V příběhu přijdou její rodiče. Her = Lucie.
+story-soup-for-her-parents-a1|1|Tomáš says: "I can cook one thing: tomato soup."|Tomáš umí uvařit jednu věc: rajskou polévku.
+story-soup-for-her-parents-a1|2|The story says: "I cut the onion and it makes me cry."|V příběhu krájí cibuli a pláče z ní.
+story-soup-for-her-parents-a1|3|She says: "This soup is delicious."|Říká, že polévka je výborná: delicious.
+story-soup-for-her-parents-a1|4|The story says: "We eat three bowls of soup each."|V příběhu sní každý tři talíře.
+story-soup-for-her-parents-a1|5|Lucie says: "There is a big piece of cheese in the fridge."|Lucie říká, že v lednici je velký kus sýra.
+story-soup-for-her-parents-a1|g0|Onion starts with a vowel sound: an.|Onion začíná samohláskou: an.
+story-soup-for-her-parents-a1|g1|One + singular noun, with no a.|One + jednotné číslo, bez a.
+story-soup-for-her-parents-a1|g2|No + noun. Not needs a verb with do.|No + podstatné jméno. Not by potřebovalo do a sloveso.
+story-soup-for-her-parents-a1|g3|In a question use any. Soup can't be counted, so no a.|V otázce je any. Soup se nepočítá, proto ne a.
+story-soup-for-her-parents-a1|g4|Tomatoes = plural, so some. A and an are for one.|Tomatoes = množné číslo, proto some. A a an jsou pro jeden kus.
+story-soup-for-her-parents-a1|g5|No second dish = singular: is.|No second dish = jednotné číslo: is.
+story-flat-seven-a2|0|The advert says 12,000. The other flats cost 20,000.|V inzerátu je 12 000. Ostatní byty stály 20 000.
+story-flat-seven-a2|1|She lived in a small town and "travelled for two hours every day".|Bydlela v malém městě a denně cestovala dvě hodiny.
+story-flat-seven-a2|2|He says there is no problem, "but he did not look at her".|Říká, že problém není, ale nepodíval se na ni.
+story-flat-seven-a2|3|The story says: "Petra heard music. It was a piano."|V příběhu slyšela hudbu. Byl to klavír.
+story-flat-seven-a2|4|The old woman at the door says: "Now I play his songs on the piano."|Stará paní ve dveřích říká, že teď hraje písničky svého manžela.
+story-flat-seven-a2|5|Petra says: "Can I sit with you?"|Petra se ptá, jestli si k ní může sednout.
+story-flat-seven-a2|g0|Lived tells you it is past: worked.|Lived napovídá, že jde o minulost: worked.
+story-flat-seven-a2|g1|A regular past form: need + -ed.|Pravidelný minulý tvar: need + -ed.
+story-flat-seven-a2|g2|On Thursday, in a past story: signed. Has signed doesn't go with a finished time.|On Thursday v příběhu z minulosti: signed. Has signed se s uzavřeným časem nepojí.
+story-flat-seven-a2|g3|A regular past form: play + -ed.|Pravidelný minulý tvar: play + -ed.
+story-flat-seven-a2|g4|A past negative with a verb: did not know.|Zápor v minulosti se slovesem: did not know.
+story-flat-seven-a2|g5|Go is irregular: go, went.|Go je nepravidelné: go, went.
+story-the-speech-b2|0|The second line says: "Please be my best man."|Druhý řádek říká: „Please be my best man.“ Ať mu jde za svědka.
+story-the-speech-b2|1|The quarrel was "over their father's house and over a few words".|Hádka byla o otcův dům a o pár slov.
+story-the-speech-b2|2|Martin says: "I wanted to say," and then: "Never mind."|Martin začne „I wanted to say“ a pak řekne „never mind“.
+story-the-speech-b2|3|He looked at them "and put them back in his pocket".|Podíval se na ně a vrátil je do kapsy.
+story-the-speech-b2|4|He "walked round the table and held his brother so hard". Embrace = hug.|Obešel stůl a pevně bratra objal. Embrace = obejmout.
+story-the-speech-b2|5|Martin tore up six letters, and Daniel threw away his speeches.|Martin roztrhal šest dopisů a Daniel vyhodil své projevy.
+story-the-speech-b2|g0|Before that moment in the past: had + past participle.|Před tím okamžikem v minulosti: had + příčestí.
+story-the-speech-b2|g1|Told is past, so will moves back to would.|Told je minulost, proto se will posouvá na would.
+story-the-speech-b2|g2|If + past simple (said), so would + basic verb.|If + minulý čas prostý (said), proto would + základní tvar.
+story-the-speech-b2|g3|He wrote the letters before he told the story: had written.|Dopisy psal dřív, než o nich mluvil: had written.
+story-the-speech-b2|g4|Told and yesterday are past: wanted.|Told a yesterday jsou minulost: wanted.
+story-the-speech-b2|g5|A real possibility: if + present.|Skutečná možnost: if + přítomný čas.
+story-trial-balance-a2|0|The story says: "She must make a trial balance from twenty transactions."|V příběhu musí sestavit předvahu z dvaceti transakcí.
+story-trial-balance-a2|1|First she adds up the debits: 540,000. The credits are 450,000.|Nejdřív sečte debity: 540 000. Kredity jsou 450 000.
+story-trial-balance-a2|2|540,000 minus 450,000 = 90,000.|540 000 minus 450 000 = 90 000.
+story-trial-balance-a2|3|She remembers: "If the difference is divisible by nine, two digits are often in the wrong order."|Vzpomene si, že rozdíl dělitelný devíti často znamená prohozené číslice.
+story-trial-balance-a2|4|The story says: "She wrote 45,000, but the correct number was 54,000."|V příběhu napsala 45 000 místo 54 000.
+story-trial-balance-a2|5|Dr Havel says: "Most students never find that one."|Dr. Havel říká, že většina studentů tuhle chybu nenajde.
+story-trial-balance-a2|g0|Yesterday is past: had.|Yesterday je minulost: had.
+story-trial-balance-a2|g1|A past story: add + -ed.|Příběh v minulosti: add + -ed.
+story-trial-balance-a2|g2|The totals = they, in the past: were.|The totals = they, v minulosti: were.
+story-trial-balance-a2|g3|A past negative: did + not + basic verb.|Zápor v minulosti: did + not + základní tvar.
+story-trial-balance-a2|g4|Find is irregular: find, found.|Find je nepravidelné: find, found.
+story-trial-balance-a2|g5|A past story: hand + -ed, and in stays after it.|Příběh v minulosti: hand + -ed a in zůstává za ním.
+story-internship-b1|0|Mrs Dušková says: "Reconcile the bank statement for October."|Paní Dušková chce odsouhlasit bankovní výpis za říjen.
+story-internship-b1|1|He had done them "many times, but only with examples from a textbook".|Dělal je mnohokrát, ale jen na příkladech z učebnice.
+story-internship-b1|2|It was "in the bank twice, but only once in the books".|V bance byla dvakrát, ale v účetnictví jen jednou.
+story-internship-b1|3|The supplier sent a reminder "and somebody had paid it without checking".|Dodavatel poslal upomínku a někdo ji zaplatil bez kontroly.
+story-internship-b1|4|She says: "Please call the supplier and ask for a refund."|Říká, ať zavolá dodavateli a požádá o vrácení peněz.
+story-internship-b1|5|He learnt that they "are not the same thing".|Zjistil, že to není totéž.
+story-internship-b1|g0|University came before the internship: had done.|Univerzita byla před stáží: had done.
+story-internship-b1|g1|By Wednesday = it was finished before that day: had matched.|By Wednesday = hotovo před tím dnem: had matched.
+story-internship-b1|g2|Paid before he found it, and by somebody: had been + past participle.|Zaplacená dřív, než to zjistil, a někým: had been + příčestí.
+story-internship-b1|g3|It happened before Martin checked: had paid.|Stalo se to dřív, než to Martin kontroloval: had paid.
+story-internship-b1|g4|Only three days up to that moment in the past: had been.|Jen tři dny do toho okamžiku v minulosti: had been.
+story-internship-b1|g5|Already, before he arrived: had sent.|Už předtím, než přišel: had sent.
+story-cash-b2|0|In January she got the figures: "the profit was higher than she had dared to hope".|V lednu dostala čísla: zisk byl vyšší, než doufala.
+story-cash-b2|1|The story says: "By March, she could not pay the electricity bill."|V příběhu v březnu neměla na účet za elektřinu.
+story-cash-b2|2|Marek says: "Your big customers pay after ninety days."|Marek říká, že velcí zákazníci platí až po devadesáti dnech.
+story-cash-b2|3|The story says: "First, Marek wrote to every customer with an overdue invoice."|V příběhu Marek nejdřív napsal zákazníkům s fakturou po splatnosti.
+story-cash-b2|4|The terms changed "from thirty days to sixty".|Splatnost se změnila ze třiceti dnů na šedesát.
+story-cash-b2|5|Profit was high, but the bank was empty. Only cash pays the bills.|Zisk byl vysoký, ale účet prázdný. Účty zaplatí jen skutečné peníze.
+story-cash-b2|g0,g1|Would have is about the past, so if + had + past participle.|Would have mluví o minulosti, proto if + had + příčestí.
+story-cash-b2|g2|If she had checked, so would not have + past participle.|If she had checked, proto would not have + příčestí.
+story-cash-b2|g3|Earlier = in the past: I wish + had + past participle.|Earlier = v minulosti: I wish + had + příčestí.
+story-cash-b2|g4|A past action with a result now: if + had not + past participle.|Děj v minulosti s následkem teď: if + had not + příčestí.
+story-cash-b2|g5|A real situation: if + present, never will.|Skutečná situace: if + přítomný čas, ne will.
