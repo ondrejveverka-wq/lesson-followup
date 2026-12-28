@@ -1,0 +1,56 @@
+topic: Keep it going: School eco project
+title: Save the planet, or at least the school canteen
+lead: Everybody has an opinion about plastic. The trick is to say it with a reason and then ask the other person. Here are the words, the reasons and the questions. ~ Názor na plasty má každý. Jde o to říct ho s důvodem a pak se zeptat druhého. Tady máš slova, důvody i otázky.
+ws: opinion + because + question: I think we should recycle more, because we throw away a lot. Do you agree?
+wg: We should recycle ___ we throw away too much. | because | A2
+wg: It’s cheap, ___ everybody can join. | so | A2
+wg: ___ it’s a small change, it helps. | Although | B1
+wg: Let’s turn ___ the lights when we leave. | off | A2
+wg: There is a lot of ___ on the street. (rubbish) | litter | B1
+wg: You can use this bottle many times. It’s ___. | reusable | B1
+wg: We want to ___ waste. (make it less) | reduce | B1
+wg: Too much food is thrown ___. | away | B1
+wg: Small things can make a ___. | difference | B1
+wg: We must protect the ___. | environment | B1
+wsskip: .*
+cz: Udrž rozhovor: ekologický projekt
+see: Keep it going: Birthday party; The Great Classroom Debate; B1 Preliminary: exam practice
+src: Cambridge English, Cambridge Dictionary, Cambridge Grammar
+## Reduce, reuse, recycle || Omezit, znovu použít, recyklovat
+| Word | At school
+| **reduce** ~ omezit | Take only the food you will eat. ~ Vezmi si jen tolik jídla, kolik sníš.
+| **reuse** ~ použít znovu | Bring a bottle and fill it again. ~ Přines si láhev a znovu ji naplň.
+| **recycle** ~ recyklovat | Put the paper in the right bin. ~ Vyhoď papír do správného koše.
+The order matters. The best rubbish is the rubbish you never make. ~ Na pořadí záleží. Nejlepší odpad je ten, který vůbec nevznikne.
+Learn [[l-b1-eco-match-20|waste, litter and environment]], then [[l-b1-eco-match-23|pollution, reusable and save energy]], and [[l-b1-eco-gap-21|write them in sentences]]. ~ Nauč se odpad a životní prostředí, pak znečištění a šetření energií a použij je ve větách.
+## Waste, litter or rubbish? || Waste, litter, nebo rubbish?
+| Word | Meaning
+| **rubbish** (British), **trash** or **garbage** (American) | things you throw away ~ odpadky
+| **litter** | rubbish that people leave on the street or in nature ~ pohozené odpadky
+| **waste** | a more official word, also for food, water or time ~ odpad, plýtvání
+## Four little words that carry a reason || Čtyři slůvka, která nesou důvod
+| Word | Example
+| **because** ~ protože | Let’s start with paper, **because** we use a lot of it.
+| **so** ~ takže | It costs nothing, **so** everybody can do it.
+| **but** ~ ale | A garden is nice, **but** who will water it in July?
+| **although** ~ přestože | **Although** it takes time, it’s worth it.
+## Plan the project || Naplánuj projekt
+| Idea | For | Against
+| **a clean-up day** ~ úklidový den | It’s free. | People may not come on Saturday.
+| **a school garden** ~ školní zahrada | We can eat the vegetables. | Summer holidays.
+| **no plastic bottles** ~ žádné plastové láhve | Less waste every day. | Everybody needs a bottle.
+| **lights off** ~ zhasínání | It’s the easiest one. | People forget.
+> Nela: I think we should start a garden, because we could use the vegetables in the canteen. ~ Myslím, že bychom měli založit zahradu, protože bychom zeleninu mohli použít v jídelně.
+> Oskar: That’s true, but who will look after it in summer? ~ To je pravda, ale kdo se o ni bude starat v létě?
+> Nela: Good question. So what about a clean-up day? ~ Dobrá otázka. A co tedy úklidový den?
+> Oskar: It’s cheap, and everybody can help. Do you think people will come? ~ Je to levné a může pomoct každý. Myslíš, že lidé přijdou?
+> Nela: If there is cake, yes. ~ Když bude koláč, tak ano.
+## When there are no pictures || Když nemáš obrázky
+Sometimes nobody gives you ideas. Think of three places, the classroom, the canteen and the way to school, and you have three projects in ten seconds. ~ Někdy ti nikdo nápady nedá. Vzpomeň si na tři místa, třídu, jídelnu a cestu do školy, a za deset vteřin máš tři projekty.
+! We must save the nature. → We must protect nature. ~ Nature ve významu příroda je bez the.
+! Throw it to the trash. → Throw it in the bin. ~ Do koše = in the bin.
+! It makes the difference. → It makes a difference. ~ Ustálené spojení: make a difference.
+! Although it is hard, but we can do it. → Although it is hard, we can do it. ~ Buď although, nebo but. Ne obojí.
+? What is the difference between nature and environment? || Nature is trees, animals and the sea. The environment is the air, water and land around us that we can damage. ~ Jaký je rozdíl mezi nature a environment? || Nature jsou stromy, zvířata, moře. Environment je vzduch, voda a země kolem nás, které můžeme poškodit.
+? Is economic the same as ecological? || No. Economic is about money, ecological is about nature. For everyday things say eco-friendly or green. ~ Je economic totéž co ecological? || Ne. Economic je o penězích, ecological o přírodě. O běžných věcech se říká eco-friendly nebo green.
+? How do I say “třídit odpad”? || Sort your rubbish, or simply recycle. ~ Jak se řekne „třídit odpad“? || Sort your rubbish, nebo prostě recycle.

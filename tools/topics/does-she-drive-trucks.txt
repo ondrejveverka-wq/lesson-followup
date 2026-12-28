@@ -1,0 +1,51 @@
+topic: Does she drive trucks?
+title: One small -s that everybody forgets
+lead: Petra drives trucks. Marek loads them. Jan answers the phone. Tell people what your colleagues do, and put the -s where it belongs. ~ Petra řídí kamiony. Marek je nakládá. Jan zvedá telefony. Řekni, co dělají tvoji kolegové, a dej -s tam, kam patří.
+ws: he / she / it works. There is only one -s: She works. She doesn’t work. Does she work?
+wg: Petra ___ (drive) trucks. | drives | A1
+wg: Jan ___ (answer) the phone. | answers | A1
+wg: She ___ (go) to the office every day. | goes | A1
+wg: He ___ (finish) at four o’clock. | finishes | A1
+wg: ___ she drive trucks? | Does | A1
+wg: ___ they work on Saturday? | Do | A1
+wg: Marek ___ write e-mails. He loads trucks. (–) | doesn’t | A1
+wg: Does the showroom ___ (open) at eight? | open | A1
+wg: The drivers ___ (start) at six. | start | A1
+wg: Does he work here? Yes, he ___. | does | A1
+wsskip: .*
+cz: Otázky v přítomném čase
+see: Present simple; How often?; Describe the Job
+src: Cambridge Grammar, British Council LearnEnglish
+## Follow the -s || Sleduj písmenko -s
+| | He, she, it | I, you, we, they
+| **Yes** ~ ano | She drive**s**. | They drive.
+| **No** ~ ne | She doe**s**n’t drive. | They don’t drive.
+| **Question** ~ otázka | Doe**s** she drive? | Do they drive?
+Count it: one -s in every sentence with he, she or it. When does takes it, the verb loses it. ~ Počítej: v každé větě s he, she, it je -s jednou. Když si ho vezme does, sloveso ho ztratí.
+Some verbs take -es: go → goes, finish → finishes, watch → watches. And one changes: have → has. ~ Některá slovesa mají -es. A jedno se mění úplně: have → has.
+## What do people do at work? || Co lidé v práci dělají?
+| Person | Every day
+| **a receptionist** ~ recepční | answers the phone ~ zvedá telefon
+| **a train driver** ~ strojvedoucí | drives a train ~ řídí vlak
+| **a security guard** ~ člen ostrahy | works at night ~ pracuje v noci
+| **a mechanic** ~ mechanik | repairs cars ~ opravuje auta
+Learn the words with [[l-dispatch-desk-3-match-63|start, finish, open and answer]], then meet [[l-dispatch-desk-3-match-68|the people of the week board]]. ~ Nauč se slova začít, skončit, otevřít a zvednout telefon a pak poznej lidi z týdenní tabule.
+## Is it open, or does it open? || Je otevřeno, nebo otevírá?
+| Question | It asks about
+| **Is** the showroom open? | now ~ Je teď otevřeno?
+| **Does** the showroom open at eight? | the opening time ~ Otevírá v osm?
+The first open is an adjective, the second is a verb. Both questions are useful on the phone. ~ První open je přídavné jméno, druhé sloveso. Po telefonu se hodí obě otázky.
+> Anna: What does Petra do? ~ Co dělá Petra?
+> Jan: She drives trucks. ~ Řídí kamiony.
+> Anna: Does she work at night? ~ Pracuje v noci?
+> Jan: No, she doesn’t. She starts at six and finishes at two. ~ Ne. Začíná v šest a končí ve dvě.
+> Anna: And Marek? ~ A Marek?
+> Jan: He doesn’t drive. He loads the trucks. ~ Neřídí. Nakládá kamiony.
+Want a story? Learn [[l-dispatch-desk-3-match-65|the words for The Box at Gate 3]] and [[l-dispatch-desk-3-gap-66|use them in the dark warehouse]]. ~ Chceš příběh? Nauč se slova k tajemné krabici u brány 3 a použij je v tmavém skladu.
+! She drive trucks. → She drives trucks. ~ U she je potřeba -s.
+! Does she drives? → Does she drive? ~ -s už je v does.
+! She doesn’t works here. → She doesn’t work here. ~ Po doesn’t je sloveso bez -s.
+! What does Petra? → What does Petra do? ~ První does tvoří otázku, druhé do znamená „dělat“.
+? Is there an -s with names? || Yes. Petra = she, the showroom = it, so: Petra works, the showroom opens. ~ Je -s i u jmen? || Ano. Petra = she, the showroom = it: Petra works, the showroom opens.
+? Why “the drivers start” without -s on the verb? || Because drivers = they. The -s in drivers means more than one person. ~ Proč je „the drivers start“ bez -s u slovesa? || Protože drivers = they. To -s ve slově drivers znamená množné číslo.
+? Can I use this for the future? || For timetables, yes: The train leaves at six tomorrow. ~ Můžu tím mluvit o budoucnosti? || U jízdních řádů a rozvrhů ano: The train leaves at six tomorrow.

@@ -1,0 +1,54 @@
+topic: How often?
+title: Always, usually, never: say how often and put it in the right place
+lead: You know the words. The hard part is where they go. There are only two rules, and you can learn them before your coffee gets cold. ~ Slova znáš. Těžší je, kam je dát. Pravidla jsou jen dvě a naučíš se je, než ti vystydne káva.
+ws: Before the verb: I always walk. After be: I am always late. Long phrases go to the end: I swim twice a week.
+wg: 7 of 7 days: I ___ have breakfast. | always | A1
+wg: 0 of 7 days: I ___ drink coffee. I hate it. | never | A1
+wg: How ___ do you go to the gym? | often | A1
+wg: I swim twice ___ week. | a | A1
+wg: On Tuesday and Friday = ___ a week. | twice | A1
+wg: Only on Sunday = ___ a week. | once | A1
+wg: Three ___ a week, I go running. | times | A1
+wg: We ___ (be) usually at home on Sunday. | are | A1
+wg: He never ___ (eat) meat. | eats | A1
+wg: I go to work ___ day, Monday to Friday. | every | A1
+wsskip: .*
+cz: Jak často?
+see: Present simple; The Animal Clock; How often? (late, delayed, cancelled)
+src: Cambridge Grammar, British Council LearnEnglish
+## From always to never || Od vždy po nikdy
+| Word | Days in a week
+| **always** ~ vždycky | ●●●●●●●
+| **usually** ~ obvykle | ●●●●●●○
+| **often** ~ často | ●●●●●○○
+| **sometimes** ~ někdy | ●●○○○○○
+| **rarely** ~ zřídka | ●○○○○○○
+| **never** ~ nikdy | ○○○○○○○
+The dots are a rough picture. Nobody counts in real life. ~ Tečky jsou jen přibližné. Ve skutečnosti to nikdo nepočítá.
+Learn them with [[l-dispatch-desk-5-match-83|always, usually, often]]. ~ Nauč se je v první aktivitě.
+## Rule 1: before the verb, after be || Pravidlo 1: před sloveso, za be
+| | Example
+| **Normal verb** ~ běžné sloveso | I **always** walk to work. ~ Do práce vždycky chodím pěšky.
+| **am, is, are** | I am **always** hungry. ~ Mám pořád hlad.
+| **Question** ~ otázka | Do you **often** cook? ~ Vaříš často?
+| **don’t, doesn’t** | He doesn’t **usually** work here. ~ Obvykle tu nepracuje.
+## Rule 2: long phrases go to the end || Pravidlo 2: delší výrazy na konec
+| Phrase | Example
+| **every day** ~ každý den | I read every day.
+| **once a week** ~ jednou týdně | She calls her mum once a week.
+| **twice a month** ~ dvakrát měsíčně | We eat out twice a month.
+| **three times a year** ~ třikrát ročně | He flies three times a year.
+Once and twice are special. From three, use a number and times. ~ Once a twice jsou zvláštní. Od trojky použij číslo a times.
+Write them in [[l-dispatch-desk-5-gap-84|sentences about trucks and people]], then learn [[l-dispatch-desk-5-match-86|the places on the week board]] and [[l-dispatch-desk-5-gap-87|say who goes where]]. ~ Doplň je do vět o kamionech a lidech, nauč se místa na tabuli a řekni, kdo kam jezdí.
+> Tom: How often do you exercise? ~ Jak často cvičíš?
+> Klára: Twice a week. I usually swim on Tuesdays and Fridays. ~ Dvakrát týdně. V úterý a v pátek obvykle plavu.
+> Tom: And do you ever run? ~ A běháš někdy?
+> Klára: Never. I’m always tired after ten metres. ~ Nikdy. Po deseti metrech jsem vždycky unavená.
+> Tom: I run every day. To the bus. ~ Já běhám každý den. Na autobus.
+! I go always to work by bus. → I always go to work by bus. ~ Always patří před sloveso.
+! I never don’t eat meat. → I never eat meat. ~ V angličtině stačí jeden zápor.
+! I am here two times a week. → I am here twice a week. ~ Two times je srozumitelné, ale běžnější je twice.
+! How often you cook? → How often do you cook? ~ V otázce nezapomeň na do.
+? Can sometimes go first? || Yes: Sometimes I work at home. Usually can go first too. Always and never normally stay in the middle. ~ Může být sometimes na začátku? || Ano: Sometimes I work at home. Na začátku může být i usually. Always a never obvykle zůstávají uprostřed.
+? What does “hardly ever” mean? || Almost never. I hardly ever watch TV. ~ Co znamená „hardly ever“? || Skoro nikdy.
+? Is it every day or everyday? || Two words for how often: I run every day. One word is an adjective: everyday clothes. ~ Píše se every day, nebo everyday? || Jak často = dvě slova: I run every day. Jedno slovo je přídavné jméno: everyday clothes, běžné oblečení.

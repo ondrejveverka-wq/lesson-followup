@@ -1,0 +1,48 @@
+topic: The Overlooked Story of America
+title: Four moments, and the parts the films leave out
+lead: You know the flag, the Moon and the burgers. Here are a few things that usually get one line in the schoolbook, and the grammar that helps you tell them. ~ Vlajku, Měsíc a burgery znáš. Tady je pár věcí, které mívají v učebnici jeden řádek, a gramatika, se kterou je umíš vyprávět.
+ws: used to + verb: true in the past, not now. was / were + -ing: in the middle of something when another thing happened.
+wg: People ___ to write letters. Now they text. | used | B1
+wg: She didn’t ___ to like coffee. | use | B1
+wg: ___ you use to live in the city? | Did | B1
+wg: While I ___ (walk) home, it started to rain. | was walking | B1
+wg: They ___ (watch) TV when the lights went out. | were watching | B1
+wg: The war ended ___ 1865. | in | A2
+wg: Slavery was ___ (end by law) in 1865. | abolished | B2
+wg: The Declaration was written ___ Thomas Jefferson. | by | B1
+wg: Nobody noticed it. It was ___. | overlooked | B2
+wg: All men are created ___. | equal | B1
+wsskip: .*
+see: Used to; Past continuous; Countries & Nationalities
+src: US National Archives: signing the Declaration, US National Archives: 13th Amendment, History: Montgomery bus boycott, JSTOR Daily: the American Dream
+## 1776: the Fourth of July is not the whole story || 1776: Čtvrtý červenec není celý příběh
+Congress accepted the Declaration of Independence on 4 July. Most of the men signed it almost a month later, on 2 August. The date at the top of the paper won. ~ Kongres přijal Deklaraci nezávislosti 4. července. Většina mužů ji podepsala skoro o měsíc později, 2. srpna. Vyhrálo datum v záhlaví.
+Thomas Jefferson wrote that all men are created equal. During his life he owned more than 600 enslaved people. Both facts are true, and historians have to live with both. ~ Thomas Jefferson napsal, že všichni lidé jsou si rovni. Během života vlastnil přes 600 zotročených lidí. Platí obojí.
+## 1861 to 1865: one war, two documents || 1861 až 1865: jedna válka, dva dokumenty
+| Year | What it did
+| **1863** | President Lincoln’s Emancipation Proclamation declared people free, but only in the areas that were fighting against the Union. ~ Prohlášení za svobodné platilo jen v oblastech, které bojovaly proti Unii.
+| **1865** | The 13th Amendment ended slavery in the whole country, except as a punishment for a crime. ~ Třináctý dodatek ukončil otroctví v celé zemi, s výjimkou trestu za zločin.
+## 1955: a seat on a bus || 1955: sedadlo v autobuse
+In Montgomery, Alabama, Rosa Parks was going home from work when the driver told her to give up her seat. She said no. She was arrested, and Black citizens stopped using the city’s buses for more than a year. ~ Rosa Parksová jela z práce, když jí řidič řekl, ať uvolní místo. Odmítla. Zatkli ji a černošští obyvatelé města pak přes rok nejezdili autobusem.
+## 1931: how the American Dream got famous || 1931: jak se proslavil americký sen
+The idea is old, but the phrase became famous thanks to a 1931 book by the historian James Truslow Adams, in the middle of the Great Depression. He meant more than money: a life in which everyone has a chance. ~ Myšlenka je stará, výraz ale proslavila kniha historika Jamese Truslowa Adamse z roku 1931, z doby velké hospodářské krize. Nešlo mu jen o peníze, ale o život, ve kterém má šanci každý.
+Check what you know: [[usa-story-quiz|the four moments quiz]] and [[usa-terms-match|people and terms]]. Then meet [[usa-words-quiz|overlooked, subtle and other words]] from the story. ~ Ověř si, co víš: kvíz, lidé a pojmy a slova z příběhu.
+## Used to: true then, not now || Used to: tehdy ano, teď ne
+| | Example
+| **Yes** ~ ano | The flag **used to have** 13 stars. ~ Vlajka mívala 13 hvězd.
+| **No** ~ ne | It **didn’t use to have** 50. ~ Nemívala jich 50.
+| **Question** ~ otázka | **Did** you **use to** learn about it at school? ~ Učili jste se o tom ve škole?
+Practise with [[usa-usedto-mistakes|the typical mistakes]], then [[usa-usedto-write|rewrite then and now]] and [[usa-gap|fill in the past]]. ~ Procvič si typické chyby, přepiš „tehdy a teď“ a doplň minulé časy.
+> Lucie: Did you use to learn American history at school? ~ Učili jste se ve škole americké dějiny?
+> Martin: A little. One lesson: Columbus, cowboys, the Moon. ~ Trochu. Jedna hodina: Kolumbus, kovbojové, Měsíc.
+> Lucie: Did you know that they signed the Declaration in August? ~ Věděl jsi, že Deklaraci podepsali v srpnu?
+> Martin: You’re joking. So what are they celebrating in July? ~ Děláš si legraci. Tak co slaví v červenci?
+> Lucie: The day they agreed on the text. ~ Den, kdy se shodli na textu.
+Your turn: [[usa-speak|talk about America then and now]]. ~ Teď ty: mluv o Americe tehdy a teď.
+! I was used to live in Prague. → I used to live in Prague. ~ Bydlíval jsem = I used to live, bez was.
+! I didn’t used to smoke. → I didn’t use to smoke. ~ Po didn’t je use bez -d.
+! In the year 1776 was signed the Declaration. → The Declaration was signed in 1776. ~ Nejdřív co, pak co se s tím stalo.
+! The history about Rosa Parks → The story of Rosa Parks ~ Příběh = story. History jsou dějiny.
+? America or the USA? || In everyday English people often say America for the USA. The Americas means both continents, North and South. ~ America, nebo the USA? || V běžné angličtině se pro USA často říká America. The Americas jsou oba kontinenty.
+? How do you say 1776? || Seventeen seventy-six. For 2026 say twenty twenty-six. ~ Jak se čte 1776? || Seventeen seventy-six. Rok 2026 je twenty twenty-six.
+? What is the difference between used to and be used to? || I used to drive = I did it in the past. I’m used to driving = it is normal for me. ~ Jaký je rozdíl mezi used to a be used to? || I used to drive = dřív jsem řídíval/a. I’m used to driving = jsem na to zvyklý/á.

@@ -14,7 +14,7 @@ wg: The train left twenty seconds ___, not late. | early | A1
 wg: He ___ away with the money. | ran | B1
 wsskip: .*
 see: Short stories; Listening: everyday situations; Past simple
-src: Cambridge Dictionary, Britannica, British Council LearnEnglish
+src: Cambridge Dictionary, British Council LearnEnglish
 ## Pick a story || Vyber si příběh
 | Level | Where and when | Listen
 | **A1** | Japan, on a railway | [[listen-train-a1|Sorry, the train was early!]]

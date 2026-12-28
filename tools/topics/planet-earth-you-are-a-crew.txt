@@ -1,0 +1,51 @@
+topic: Planet Earth, You Are a Crew
+title: To the Moon and back, and what had happened before
+lead: More than fifty years after the last walk on the Moon, four people flew around it again. To tell that story you need one tense that looks back from the past. ~ Víc než padesát let po poslední procházce po Měsíci ho znovu obletěli čtyři lidé. K vyprávění potřebuješ jeden čas, který se dívá z minulosti ještě dál zpátky.
+ws: had + past participle = the earlier of two past events. When we arrived, the film had started. (First the film, then we.)
+wg: When I got there, the train ___ already left. | had | B1
+wg: She had never ___ (see) the sea before. | seen | B1
+wg: Before the launch, the crew ___ (train) for years. | had trained | B1
+wg: By the time we arrived, they ___ (eat) everything. | had eaten | B2
+wg: I realised I had ___ (forget) my keys. | forgotten | B1
+wg: The people who fly the spaceship are the ___. | crew | B1
+wg: We watched the ___ of the rocket on TV. (start) | launch | B1
+wg: They flew ___ the Moon and came home. | around | B1
+wg: Nobody had ever been so far ___ Earth. | from | B1
+wg: He was tired because he hadn’t ___ (sleep). | slept | B1
+wsskip: .*
+cz: Planeta Země a její posádka
+see: Past perfect; Past simple; Listening: true stories
+src: NASA: Artemis II record, NASA, British Council LearnEnglish
+## Four flights || Čtyři lety
+| Mission | What happened
+| **Apollo 8**, December 1968 | Three men flew around the Moon. Nobody had ever left the Earth’s orbit before. ~ Tři muži obletěli Měsíc. Nikdo předtím neopustil oběžnou dráhu Země.
+| **Apollo 11**, July 1969 | Neil Armstrong and Buzz Aldrin walked on the Moon. ~ Neil Armstrong a Buzz Aldrin se prošli po Měsíci.
+| **Apollo 12**, November 1969 | Lightning hit the rocket 36 seconds after the launch, and the crew still landed on the Moon. ~ Do rakety 36 sekund po startu uhodil blesk, a posádka přesto na Měsíci přistála.
+| **Artemis II**, April 2026 | Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen flew around the Moon and came home after nine days. ~ Čtyři astronauti obletěli Měsíc a po devíti dnech se vrátili.
+On the way the Artemis crew flew more than 406,000 kilometres from the Earth. Nobody had ever been so far away. The old record had belonged to Apollo 13 since 1970. ~ Posádka Artemis se dostala přes 406 000 kilometrů od Země. Nikdo předtím nebyl tak daleko. Starý rekord držela od roku 1970 posádka Apolla 13.
+## The switch nobody knew || Vypínač, který nikdo neznal
+When lightning hit Apollo 12, the numbers on the screens stopped making sense. A young engineer, John Aaron, knew what to do, because he **had seen** the same strange picture once before, in a test. He told the crew to move one small switch, and the data came back. ~ Když do Apolla 12 uhodil blesk, čísla na obrazovkách přestala dávat smysl. Mladý inženýr John Aaron věděl, co dělat, protože stejný podivný obraz už jednou viděl při testu. Řekl posádce, ať přepne jeden malý vypínač, a data se vrátila.
+First he saw the test. Later lightning hit the rocket. The earlier event gets **had**. ~ Nejdřív viděl test. Později uhodil blesk. Dřívější událost dostane had.
+## Had: the step back || Had: krok zpátky
+| First ~ dřív | Then ~ potom | One sentence
+| The train left. | I arrived. | When I arrived, the train **had left**. ~ Když jsem přišel/přišla, vlak už odjel.
+| They trained. | They flew. | They **had trained** for years before they flew. ~ Než letěli, roky trénovali.
+| I forgot my key. | I realised it. | I realised I **had forgotten** my key. ~ Uvědomil/a jsem si, že nemám klíč.
+Is there only one event? Then use the past simple. Had needs a second point in the past. ~ Je tam jen jedna událost? Pak stačí minulý čas prostý. Had potřebuje druhý bod v minulosti.
+Decide [[pastperfect-first|what happened first]], then [[pastperfect-gap|write the forms]]. ~ Rozhodni, co se stalo dřív, a pak doplň tvary.
+## Mission words || Slova pro misi
+Crew, launch, orbit, descent: learn them [[l-planet-earth-match-159|with their meanings]] and use them [[l-planet-earth-gap-160|in sentences about the Moon]]. ~ Posádka, start, oběžná dráha, sestup: nauč se je s významem a použij ve větách o Měsíci.
+> Ben: Did you watch the launch? ~ Díval ses na start?
+> Filip: I tried. When I turned the TV on, it had already started. ~ Snažil jsem se. Když jsem pustil televizi, už to začalo.
+> Ben: Why were you so late? ~ Proč ses tak opozdil?
+> Filip: I’d forgotten about the time difference. ~ Zapomněl jsem na časový posun.
+> Ben: They fly to the Moon and you can’t find the right hour. ~ Oni letí na Měsíc a ty nenajdeš správnou hodinu.
+## One planet, one crew || Jedna planeta, jedna posádka
+A crew is a group of people who need each other. That is the idea behind the name of the lesson: we all travel on the same ship. ~ Posádka je skupina lidí, kteří se navzájem potřebují. Odtud je název lekce: všichni cestujeme na stejné lodi.
+! Yesterday I had gone to the shop. → Yesterday I went to the shop. ~ Jen jedna událost, had není potřeba.
+! When I arrived, the train left already. → When I arrived, the train had already left. ~ Vlak odjel dřív, proto had left.
+! They had flew. → They had flown. ~ Po had je příčestí: flown.
+! The crew flied to the Moon. → The crew flew to the Moon. ~ fly, flew, flown.
+? Do I need had with before and after? || Often not. The word already shows the order: After they landed, they called home. ~ Potřebuju had po before a after? || Často ne. Pořadí ukazuje samo slovo: After they landed, they called home.
+? Do I write Earth or the earth? || As a planet, often Earth with a capital letter. For the ground or our world, “the earth” is common too. ~ Píše se Earth, nebo the earth? || Jako planeta často Earth s velkým písmenem. Pro půdu nebo náš svět je běžné i „the earth“.
+? Crew is or crew are? || In British English both are possible. American English prefers is. ~ Crew is, nebo crew are? || V britské angličtině jde obojí. Americká dává přednost is.

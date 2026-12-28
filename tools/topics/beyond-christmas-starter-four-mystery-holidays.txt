@@ -1,0 +1,59 @@
+topic: Beyond Christmas (Starter): Four Mystery Holidays
+title: Easy words for a big party
+lead: Candles, cakes, songs and lights. With twenty small words you can talk about Christmas at home and about three other countries’ parties too. ~ Svíčky, dorty, písničky a světýlka. S dvaceti malými slovy popíšeš Vánoce doma i oslavy jinde na světě.
+ws: We have a tree. We light candles. We eat fish. We give presents. We sing songs. In December, on 24 December, at night.
+wg: We ___ a Christmas tree at home. | have | A1
+wg: She lights a ___. It has a small fire on top. | candle | A1
+wg: I get a ___ from my mum. | present | A1
+wg: The ___ is on top of the tree. | star | A1
+wg: We sing a Christmas ___. | song | A1
+wg: They ___ (eat) pancakes. | eat | A1
+wg: Christmas is ___ December. | in | A1
+wg: Christmas Eve is ___ 24 December. | on | A1
+wg: Children ___ (get) money in Japan. | get | A1
+wg: The lights ___ yellow and red. | are | A1
+wsskip: .*
+cz: Čtyři svátky (pro začátečníky)
+see: Beyond Christmas: Four Mystery Holidays; Christmas toast: say a few words; Present simple
+src: Jewish Museum Berlin: Hanukkah, National Geographic: Diwali, History: Eid al-Fitr, Japan Travel: New Year
+## Christmas at home || Vánoce doma
+| Say | Czech
+| We have a **tree**. | Máme stromeček.
+| We light a **candle**. | Zapálíme svíčku.
+| We eat fish and **sweets**. | Jíme rybu a cukroví.
+| We sing a **song**. | Zpíváme písničku.
+| I get a **present**. | Dostanu dárek.
+Learn the words in [[l-beyond-christmas-starter-match-25|the first game]], then put them [[l-beyond-christmas-starter-gap-26|into sentences]]. ~ Nauč se slova v první hře, pak je dej do vět.
+## Four parties. Which country? || Čtyři oslavy. Která země?
+Read and guess. The answers are below. ~ Čti a hádej. Odpovědi jsou níž.
+| | What people do
+| **A** | They light candles for eight nights. They eat pancakes. The children play with a **spinning top**. ~ káča
+| **B** | They clean the house. They light many small **lamps**. The floor is very **colourful**. ~ lampičky, barevný
+| **C** | For one **month** they don’t eat in the day. Then they **pray**, wear nice clothes and eat sweets. ~ měsíc, modlit se
+| **D** | At night a big **bell** rings 108 times. Children get money in an **envelope**. ~ zvon, obálka
+Learn the words for your party: [[l-beyond-christmas-starter-match-28|A]], [[l-beyond-christmas-starter-match-30|B]], [[l-beyond-christmas-starter-match-32|C]] or [[l-beyond-christmas-starter-match-34|D]]. ~ Nauč se slova ke své oslavě.
+**Answers:** A is Hanukkah, a Jewish holiday. B is Diwali, from India. C is Eid al-Fitr, a Muslim holiday. D is New Year in Japan. ~ A je chanuka, židovský svátek. B je díválí z Indie. C je íd al-fitr, muslimský svátek. D je Nový rok v Japonsku.
+## In, on, at || In, on, at
+| Word | Use it with
+| **in** | December, winter ~ měsíc, období
+| **on** | 24 December, Friday ~ konkrétní den
+| **at** | Christmas, night, eight o’clock ~ svátky, noc, hodina
+> Mia: Do you have a tree? ~ Máte stromeček?
+> Tomáš: Yes, we do. It has yellow lights. ~ Ano. Má žlutá světýlka.
+> Mia: What do you eat? ~ Co jíte?
+> Tomáš: Fish and potato salad. And you? ~ Rybu a bramborový salát. A vy?
+> Mia: Pancakes! We light candles for eight nights. ~ Placky! Osm večerů zapalujeme svíčky.
+## Your turn || Teď ty
+Finish four sentences and you have a small talk. ~ Dokonči čtyři věty a máš malé povídání.
+| Say | Czech
+| My favourite holiday is … | Můj oblíbený svátek je …
+| It is in … | Je v …
+| We eat … | Jíme …
+| I like it because … | Mám ho rád/a, protože …
+! We give a tree at home. → We have a tree at home. ~ Mít stromeček = have a tree.
+! On Christmas we eat fish. → At Christmas we eat fish. ~ O Vánocích = at Christmas.
+! I become a present. → I get a present. ~ Dostat = get. Become znamená stát se.
+! She sing a song. → She sings a song. ~ U she je potřeba -s.
+? How do I say Štědrý den? || Christmas Eve. 25 December is Christmas Day. ~ Jak se řekne Štědrý den? || Christmas Eve. 25. prosinec je Christmas Day.
+? How do I say Ježíšek? || In the Czech Republic, baby Jesus brings the presents. In Britain and America it is Father Christmas or Santa Claus. ~ Jak se řekne Ježíšek? || V Česku nosí dárky „baby Jesus“. V Británii a Americe je to Father Christmas nebo Santa Claus.
+? Present or gift? || Both are right. Present is more common in Britain, gift sounds a little more formal. ~ Present, nebo gift? || Obojí je správně. V Británii je častější present, gift zní trochu formálněji.
