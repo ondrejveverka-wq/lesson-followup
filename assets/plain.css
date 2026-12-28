@@ -148,7 +148,6 @@ html:not(#z):not(#z) body[data-sec="practice"] .nav .btn{padding:10px 14px;min-w
 }
 /* "Example" label: readable grey in light mode (was 3.1:1) */
 html:not(#z):not(#z) body .workhd{color:#5F6474}
-html.ecb-night:not(#z) body .workhd{color:#AEB7CC}
 /* dark mode: listening "Vocabulary bank" was blue on navy */
 html.ecb-night:not(#z) body .lbank summary{color:#F5C842}
 html.ecb-night:not(#z) body .lbank :is(.lex,.lcz){color:#B9C2D6}
@@ -633,3 +632,15 @@ html body .filters.searching .jumpto{flex-wrap:nowrap;overflow-x:auto;padding-bo
   html.bigtext:not(#z):not(#z):not(#z) body .topswitch a[data-logo]{padding:4px 0!important}
   html.bigtext:not(#z):not(#z):not(#z) body .topswitch a[data-logo] b{font-size:15px!important;white-space:normal!important;text-align:center}
 }
+/* 29 Dec 2026, dark mode: cards on How it works, For teachers and Worksheets stayed white with cream text on them */
+html.ecb-night:not(#z):not(#z) body :is(.hc,.tc,.sp-grid a){background:#16264A;border-color:#2C3F68;color:#F2E6CA!important}
+html.ecb-night:not(#z):not(#z) body :is(a.hc,a.tc,.sp-grid a):hover{border-color:#F5C842}
+html.ecb-night:not(#z):not(#z) body :is(.hc,.tc) :is(h3,p){color:#F2E6CA;opacity:1}
+html.ecb-night:not(#z):not(#z) body :is(.hc,.tc) p{color:#C9D0E0}
+html.ecb-night:not(#z):not(#z) body .sp-grid a span{color:#C9D0E0!important}
+html.ecb-night:not(#z):not(#z) body :is(.hci,.tci){box-sizing:border-box;width:48px;height:48px;padding:6px;border-radius:12px;background:#FBF3DD} /* the icons have navy lines: they need a light tile */
+html.ecb-night.cz-on:not(#z):not(#z) body .cs{color:#D9B968}
+html.ecb-night:not(#z):not(#z) body .czbtn[aria-pressed="false"]{background:#16264A!important;color:#F2E6CA!important;border-color:#8A7236}
+html.ecb-night:not(#z):not(#z) body .workhd{color:#AEB7CC}
+html.ecb-night:not(#z):not(#z) body #sec-ls .dl-card .lfl-b{color:#C9BFA8}
+html.ecb-night:not(#z):not(#z) body.dig .lfl-b:not([aria-pressed="true"]){background:#16264A;border-color:#2C3F68;color:#F2E6CA}
