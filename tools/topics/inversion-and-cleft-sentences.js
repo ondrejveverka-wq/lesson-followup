@@ -18,6 +18,15 @@ ${plainTbl(['Normal', 'With inversion'], [
 <p>After <b>not until, only when, only after</b> the inversion comes in the second part, not right after the first words: Only when I read it again <b>did I understand</b>.</p>${czs('Po not until, only when, only after je inverze až ve druhé části věty: Only when I read it again did I understand.')}
 <h2>No sooner … than, hardly … when</h2>${czs('No sooner … than, hardly … when (sotva)')}
 <p>Two things happen one right after the other. The first one is usually in the past perfect: <b>No sooner had we sat down than</b> the lights went out. <b>Hardly had we sat down when</b> the lights went out.</p>${czs('Dvě věci těsně po sobě, první je obvykle v předminulém čase. No sooner má than, hardly má when: Sotva jsme si sedli, zhaslo světlo.')}
+<h2>Fronting: place first</h2>${czs('Předsunutí: nejdřív místo')}
+<p>In stories and descriptions a place can open the sentence. With verbs such as stand, lie, hang, come and go, the noun then moves behind the verb, without do or did. The same happens after <b>so</b> and <b>such</b>.</p>${czs('V příbězích a popisech může větu otevřít místo. U sloves jako stand, lie, hang, come a go se pak podstatné jméno přesune za sloveso, bez do a did. Totéž platí po so a such.')}
+${plainTbl(['Normal', 'With fronting'], [
+    ['An old oak stands behind the church.', 'Behind the church <b>stands an old oak</b>.'],
+    ['The taxi is coming.', 'Here <b>comes the taxi</b>.'],
+    ['The noise was so loud that we left.', '<b>So loud was the noise</b> that we left.'],
+    ['The invoice is attached.', '<b>Attached is the invoice.</b>'],
+  ])}
+<p>With a pronoun the order stays normal: Here <b>it comes</b>.</p>${czs('Se zájmenem zůstává pořádek normální: Here it comes.')}
 <h2>Conditionals without if</h2>${czs('Podmínkové věty bez if')}
 ${plainTbl(['With if', 'Without if'], [
     ['If you should need help, call me.', '<b>Should you need</b> help, call me.'],

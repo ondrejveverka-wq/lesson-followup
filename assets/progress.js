@@ -125,7 +125,7 @@
   }
 
   /* One computer, two students (a school PC): the first one's words, streak and name on the class list must not flow into the second one's account. */
-  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-unsaved', 'lf-owner', 'lf-road-off', 'lf-road-mail'];
+  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-unsaved', 'lf-owner', 'lf-road-off', 'lf-road-mail', 'lf-prac', 'lf-prac-on'];
   function forget() { try { MINE.forEach(function (k) { localStorage.removeItem(k); }); Object.keys(localStorage).forEach(function (k) { if (k.indexOf('lf-who-') === 0 || k.indexOf('lf-pl-') === 0) localStorage.removeItem(k); }); sessionStorage.removeItem('lf-hw-cache'); } catch (e) {} }
   function idOf(email) { var h = 5381; String(email || '').toLowerCase().split('').forEach(function (c) { h = ((h * 33) ^ c.charCodeAt(0)) >>> 0; }); return h.toString(36); } /* not the address itself */
 
@@ -195,7 +195,33 @@
   /* a finished exercise: kept as "slug|day" for the chart by level (no answers) */
   function doneLog(slug) { var d = jget('lf-done', []), k = slug + '|' + dkey(Date.now()); if (d.indexOf(k) < 0) { d.push(k); set('lf-done', JSON.stringify(trimDone(d))); changed(); } }
 
-  window.lfSync = { homework: homework, hwDone: hwDone, hwLink: hwLink, doneLog: doneLog, learner: acct, tick: tick, changed: changed, mount: mount, sync: sync, signedIn: function () { return !!acct(); } };
+  /* Exercises finished WITHOUT a homework link also reach the teacher (29 Dec 2026): only the name of the exercise and the day.
+     Only when this browser knows which student it is (a homework link, the class list or the personal page), or when the student presses Send and typed a name.
+     They wait in lf-prac until the server has them, so no signal means nothing is lost. */
+  function whoIds() { var w = whoAll(), o = []; Object.keys(w).forEach(function (k) { if (o.indexOf(w[k].sid) < 0) o.push(w[k].sid); }); return o.slice(0, 5); }
+  function myTok() { var t = get('lf-my') || ''; return /^[a-z0-9]{20}$/.test(t) ? t : ''; }
+  function known() { return !!(whoIds().length || myTok()); }
+  function pracList() { var a = jget('lf-prac', []); return Array.isArray(a) ? a : []; }
+  function setPrac(a) { try { if (a.length) set('lf-prac', JSON.stringify(a.slice(-200))); else localStorage.removeItem('lf-prac'); } catch (e) {} }
+  function practised(slug, name) {
+    if ((jget('lf-teacher', null) || {}).token) return; /* a teacher trying exercises is not a student */
+    var it = { ex: slug, day: dkey(Date.now()) };
+    if (known()) { if (name) return; /* already counted when it was finished */ it.sids = whoIds(); it.my = myTok(); } else if (name) it.name = String(name).slice(0, 60); else return;
+    var a = pracList(), k = JSON.stringify(it); if (!a.some(function (x) { return JSON.stringify(x) === k; })) { a.push(it); setPrac(a); }
+    sendPrac();
+  }
+  var pracBusy = false;
+  function sendPrac() {
+    var a = pracList().slice(0, 50); if (!a.length || pracBusy || navigator.onLine === false) return; pracBusy = true;
+    fetch(API + '/practice', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: a }), keepalive: true }).then(function (r) {
+      pracBusy = false; if (!r.ok && r.status !== 400) return; /* busy, or a server that does not know this yet: keep them for later */
+      var sent = a.map(function (x) { return JSON.stringify(x); }), left = pracList().filter(function (x) { return sent.indexOf(JSON.stringify(x)) < 0; }); setPrac(left); if (left.length) sendPrac();
+      return r.json().then(function (j) { if (j && 'counted' in j) set('lf-prac-on', j.counted ? '1' : ''); });
+    }).catch(function () { pracBusy = false; });
+  }
+  window.addEventListener('online', sendPrac); setTimeout(sendPrac, 2000);
+
+  window.lfSync = { practised: practised, teacherSees: function () { return known() && get('lf-prac-on') === '1'; }, homework: homework, hwDone: hwDone, hwLink: hwLink, doneLog: doneLog, learner: acct, tick: tick, changed: changed, mount: mount, sync: sync, signedIn: function () { return !!acct(); } };
   try { document.dispatchEvent(new CustomEvent('lfsync-ready')); } catch (e) {}
   persist();
   function boot() {

@@ -134,6 +134,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
     if (!forget && whoCache[code]) return whoCache[code];
     return (whoCache[code] = T.shareInfo(code).then(function (j) {
       if (j.mine) return { mine: true }; /* the teacher tries their own link: nobody is asked for a name and nothing is saved */
+      if (j.active && j.student) try { localStorage.setItem('lf-who-personal', JSON.stringify({ sid: j.student.id, name: j.student.name })); if (window.lfSync) window.lfSync.changed(); } catch (e) {} /* so that exercises they do on their own count for them too (progress.js, practised) */
       if (j.active && j.student) return { sid: j.student.id, name: j.student.name, personal: true }; /* a link made for one student: no list */
       if (!j.active || !j.group || !j.students || !j.students.length) return null;
       var key = 'lf-who-' + j.group.id, saved = null;
@@ -145,7 +146,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
     }).catch(function () { return null; }));
   };
   /* "Not you?": forget the remembered name for that class and ask again */
-  T.notMe = function (code) { try { localStorage.removeItem('lf-hwdone'); sessionStorage.removeItem('lf-hw-cache'); } catch (e) {} /* the ticks belong to the other person */ return T.shareInfo(code).then(function (j) { try { if (j.group) localStorage.removeItem('lf-who-' + j.group.id); } catch (e) {} return T.who(code, true); }); };
+  T.notMe = function (code) { try { localStorage.removeItem('lf-hwdone'); localStorage.removeItem('lf-prac'); localStorage.removeItem('lf-prac-on'); localStorage.removeItem('lf-who-personal'); localStorage.removeItem('lf-my'); sessionStorage.removeItem('lf-hw-cache'); } catch (e) {} /* the ticks belong to the other person */ return T.shareInfo(code).then(function (j) { try { if (j.group) localStorage.removeItem('lf-who-' + j.group.id); } catch (e) {} return T.who(code, true); }); };
   /* the finished exercise goes to the dashboard by itself (only for a student who picked a name; no e-mail) */
   T.report = function (o) {
     try { if (!o.did && T.did) o.did = T.did(); } catch (e) { /* no storage */ }
