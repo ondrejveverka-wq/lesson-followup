@@ -752,25 +752,26 @@ Object.assign(TOPIC_CHART, {
 <tr><th>5</th><td>15 fif<b>teen</b></td><td>50 <b>fif</b>ty</td></tr>
 <tr><th>8</th><td>18 eigh<b>teen</b></td><td>80 <b>eigh</b>ty</td></tr>
 <tr><th>9</th><td>19 nine<b>teen</b></td><td>90 <b>nine</b>ty</td></tr></tbody></table></div>
-<p><b>Tens first:</b> 21 is twenty-one, with a hyphen. 105 is one hundred and five.</p>${czs('Nejdřív desítky: 21 je twenty-one, píše se se spojovníkem. 105 je one hundred and five.')}
-<p><b>Phone numbers:</b> say them one by one. 0 is “oh” or “zero”, and 55 is “double five”.</p>${czs('Telefonní čísla říkej po jedné číslici. 0 je „oh“ nebo „zero“, 55 je „double five“.')}`,
+<p>Before another word the stress of a -teen number can move to the front: <b>thir</b>teen people. Then listen for the clear “n” at the end.</p>${czs('Před dalším slovem se přízvuk u -teen může posunout na začátek: THIRteen people. Pak poslouchej jasné „n“ na konci.')}
+<p><b>Tens first:</b> 21 is twenty-one, with a hyphen. 105 is one hundred and five (in America often without “and”).</p>${czs('Nejdřív desítky: 21 je twenty-one, píše se se spojovníkem. 105 je one hundred and five, v Americe často bez „and“.')}
+<p><b>Phone numbers:</b> say them one by one. 0 is “oh” or “zero”. In Britain 55 is usually “double five”, in America “five five”.</p>${czs('Telefonní čísla říkej po jedné číslici. 0 je „oh“ nebo „zero“. 55 je v Británii většinou „double five“, v Americe „five five“.')}`,
 });
 Object.assign(CZ_INTRO, { 'Spelling and numbers': 'Hláskovat jméno nebo pochopit číslo do telefonu patří k prvním věcem, které v angličtině potřebuješ. Tady najdeš abecedu po skupinách, rozdíl mezi 13 a 30 a cvičení na poslech.' });
 Object.assign(TOPIC_FAQ, {
   'Spelling and numbers': { q: [
     ['Which letters do Czech speakers mix up?', 'E and I: the letter E sounds like “ee” and the letter I sounds like “eye”. Also A and E, G and J, and V and W.'],
-    ['How do I hear the difference between 13 and 30?', 'Listen to the end. Thirteen ends long and strong: thir-TEEN. Thirty starts strong and ends short: THIR-ty. If you are not sure, ask: “One three or three zero?”'],
+    ['How do I hear the difference between 13 and 30?', 'Listen to the end. Thirteen ends in a long “ee” and a clear “n”: thir-TEEN. Thirty ends short, with no “n”: THIR-ty. If you are not sure, ask: “One three or three zero?”'],
     ['How do I spell my name on the phone?', 'Say the letters slowly in twos or threes. Use a word for a difficult letter: “B as in Berlin”. For two same letters say “double”: Anna is A, double N, A.'],
   ], mistakes: ['fourty → forty', 'fiveteen → fifteen', 'ninty → ninety', 'twenty and one → twenty-one', 'two hundreds people → two hundred people'], links: [['Telling the time', 'time'], ['Countries & Nationalities', 'countries']] },
 });
 Object.assign(CZ_FAQ, {
-  'Spelling and numbers': [['Která písmena si Češi pletou?', 'E a I: písmeno E se čte „í“ a písmeno I se čte „aj“. Také A a E, G a J, V a W.'], ['Jak uslyším rozdíl mezi 13 a 30?', 'Poslouchej konec. Thirteen končí dlouze a silně: thir-TEEN. Thirty má silný začátek a krátký konec: THIR-ty. Když si nejsi jistý/jistá, zeptej se: “One three or three zero?”'], ['Jak vyhláskuji jméno do telefonu?', 'Říkej písmena pomalu po dvou nebo po třech. U těžkého písmena přidej slovo: “B as in Berlin”. Dvě stejná písmena jsou “double”: Anna je A, double N, A.']],
+  'Spelling and numbers': [['Která písmena si Češi pletou?', 'E a I: písmeno E se čte „í“ a písmeno I se čte „aj“. Také A a E, G a J, V a W.'], ['Jak uslyším rozdíl mezi 13 a 30?', 'Poslouchej konec. Thirteen končí dlouhým „í“ a jasným „n“: thir-TEEN. Thirty končí krátce, bez „n“: THIR-ty. Když si nejsi jistý/jistá, zeptej se: “One three or three zero?”'], ['Jak vyhláskuji jméno do telefonu?', 'Říkej písmena pomalu po dvou nebo po třech. U těžkého písmena přidej slovo: “B as in Berlin”. Dvě stejná písmena jsou “double”: Anna je A, double N, A.']],
 });
 Object.assign(TOPIC_STEPS, {
   'Spelling and numbers': [
     ['Abeceda', ['Největší past je E a I. Písmeno E se čte „í“, písmeno I se čte „aj“. A je „ej“.', 'G je „dží“ a J je „džej“. V je krátké „ví“, W je dlouhé „dablju“. H je „ejč“ a R je „ár“.']],
     ['Čísla 13 až 19 a desítky', ['-teen je dlouhé a má přízvuk: fifteen (15). -ty je krátké a přízvuk je na začátku: fifty (50).', 'Pozor na pravopis: forty je bez u, fifteen a fifty mají f, twelve je 12 a twenty je 20.']],
-    ['Větší čísla', ['Nejdřív desítky, pak jednotky: 47 je forty-seven. Po hundred říkáme and: 230 je two hundred and thirty.', 'Po čísle nemá hundred ani thousand koncovku -s: three hundred, five thousand.']],
+    ['Větší čísla', ['Nejdřív desítky, pak jednotky: 47 je forty-seven. Po hundred říkáme v Británii and: 230 je two hundred and thirty. V Americe se and často vynechává.', 'Po čísle nemá hundred ani thousand koncovku -s: three hundred, five thousand. Bez čísla ji má: hundreds of people.']],
   ],
 });
 for (const n of new Set([...EXPLAINED, ...Object.keys(TOPIC_CHART)])) if (!EXPLAINED.has(n) || !TOPIC_CHART[n]) throw new Error('EXPLAINED and TOPIC_CHART do not agree: ' + n);
