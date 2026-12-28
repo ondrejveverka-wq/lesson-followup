@@ -1,0 +1,48 @@
+topic: Cooking: verbs and recipes
+title: Read any recipe with ten verbs
+lead: “Vařit” is one word in Czech. In English you choose: cook, boil, make? Once you know the difference, and about ten kitchen verbs, you can read almost any recipe. ~ „Vařit“ je v češtině jedno slovo. V angličtině si vybíráš: cook, boil, nebo make? Když znáš rozdíl a k tomu asi deset sloves, přečteš skoro každý recept.
+ws: cook = prepare food with heat. boil = in very hot water. make = the result: make dinner, make coffee.
+see: Shopping; Picture Practice; Articles
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries
+## Cook, boil or make? || Cook, boil, nebo make?
+| Verb | Use it for | Example
+| **cook** ~ vařit (obecně), připravovat teplé jídlo | preparing food with heat, any way | My brother cooks every Sunday.
+| **boil** ~ vařit ve vodě, vřít | in very hot water, 100 °C | Boil the eggs for eight minutes.
+| **make** ~ udělat, uvařit | food or a drink as the result | I’ll make dinner. She made some tea.
+You make coffee and tea, you don’t cook them. You also make a salad, because there is no heat. ~ Kávu a čaj „make“, ne „cook“. Taky salát „make“, protože ho nezahříváš.
+## The heat: how is it cooked? || Teplo: jak se to připravuje?
+| Verb | Where | Typical food
+| **boil** ~ vařit | in boiling water | pasta, potatoes
+| **fry** ~ smažit | in hot oil or butter, in a pan | eggs, schnitzel
+| **bake** ~ péct (těsto) | in the oven, dry heat | bread, cakes
+| **roast** ~ péct (maso, zeleninu) | in the oven, usually with some fat | chicken, potatoes
+| **grill** ~ grilovat | under or over strong heat | sausages, fish
+| **steam** ~ vařit v páře | over boiling water | vegetables, dumplings
+British people grill food under the hot part of the cooker. In America that is **broil**, and “grill” is usually outside, over a fire. ~ Britové grilují pod horkou spirálou v troubě. V Americe je to broil a „grill“ je většinou venku nad ohněm.
+Say it in your own words: [[cooking-speak|Talk about cooking]]. ~ Mluv o vaření vlastními slovy.
+## The hands: what do you do first? || Ruce: co uděláš nejdřív?
+| Verb | What you do
+| **peel** ~ oloupat | take off the skin
+| **chop** ~ nakrájet, nasekat | cut into pieces
+| **slice** ~ nakrájet na plátky | cut into thin, flat pieces
+| **grate** ~ nastrouhat | make small pieces of cheese or carrot on a grater
+| **stir** ~ míchat | move a spoon round and round
+| **mix** ~ smíchat | put things together so they become one
+| **pour** ~ nalít | make a liquid move out of a jug or bottle
+| **melt** ~ rozpustit | make butter or chocolate soft and liquid
+See them in photos: [[photo-cooking|Cooking verbs in photos]]. ~ Podívej se na slovesa na fotkách.
+## How a recipe talks || Jak mluví recept
+A recipe gives orders, so it uses the verb with nothing in front of it: **Peel** the potatoes. **Don’t burn** the butter. The order comes from small words. ~ Recept dává pokyny, proto začíná rovnou slovesem: Peel the potatoes. Don’t burn the butter. Pořadí ukazují krátká slova.
+> First, peel and slice the potatoes. ~ Nejdřív brambory oloupej a nakrájej na plátky.
+> Then fry the onion until it is soft. ~ Potom smaž cibuli, dokud nezměkne.
+> Add the potatoes and stir. ~ Přidej brambory a zamíchej.
+> Finally, bake everything for forty minutes. ~ Nakonec všechno peč čtyřicet minut.
+After **until** and **when** use the present, not will: Cook it until it **is** soft. ~ Po until a when dej přítomný čas, ne will.
+Now you: [[cooking-verbs-gap|In the kitchen, fill the gap]]. ~ Teď ty.
+! I cook a coffee. → I make coffee. ~ Kávu a čaj „děláš“: make.
+! My mother is a good cooker. → My mother is a good cook. ~ Cook je kuchař/ka. Cooker je v Británii sporák.
+! Give salt in the soup. → Put some salt in the soup. / Add some salt. ~ „Dej“ je tady put nebo add.
+! I like baked chicken with a skin crispy. → I like roast chicken with crispy skin. ~ Pečené kuře je roast chicken a přídavné jméno stojí před podstatným.
+? What is the difference between bake and roast? || Both happen in the oven. We bake bread, cakes and pastry. We roast meat and vegetables, usually with oil or fat. Baked potatoes are an exception: they are whole and in their skin. ~ Jaký je rozdíl mezi bake a roast? || Obojí je v troubě. „Bake“ je chleba, koláče a těsto. „Roast“ je maso a zelenina, většinou na tuku. Výjimka: „baked potatoes“ jsou celé brambory ve slupce.
+? Is it chef or cook? || A chef is a trained professional, usually the head of a restaurant kitchen. A cook is anyone who cooks, at home or at work. ~ Je to chef, nebo cook? || „Chef“ je profesionál, většinou vedoucí kuchyně v restauraci. „Cook“ je každý, kdo vaří, doma i v práci.
+? How do I say “svíčková” in English? || There is no English word, so describe it: beef in a creamy vegetable sauce with bread dumplings. ~ Jak řeknu anglicky „svíčková“? || Anglické slovo neexistuje, tak ji popiš: beef in a creamy vegetable sauce with bread dumplings.

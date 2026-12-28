@@ -1,0 +1,49 @@
+topic: Body Parts & Injuries
+title: From head to toe, and what can go wrong
+lead: “Leg” and “foot” are two words in English. So are “hand” and “arm”. Czech often uses one word for both, and that is where the mistakes start. Learn the body in four groups and the injuries that go with them. ~ „Leg“ a „foot“ jsou v angličtině dvě slova, stejně jako „hand“ a „arm“. Čeština má často jen nohu a ruku, a tady vznikají chyby. Nauč se tělo po čtyřech skupinách a k tomu zranění.
+ws: Say whose body part it is: I broke my arm. She sprained her ankle. One foot, two feet; one tooth, two teeth.
+wg: You put a shoe on your ___. | foot | A1
+wg: People have ten fingers and ten ___. | toes | A2
+wg: My ___ hurts when I bend my leg. | knee | A2
+wg: I wear my watch on my left ___. | wrist | A2
+wg: She ___ her hand on the hot oven. | burnt | A2
+see: At the doctor and in hospital; Past simple; Vacation Series
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries, NHS
+## Two words where Czech has one || Dvě slova tam, kde má čeština jedno
+| English | Which part
+| **arm** ~ ruka, paže | from the shoulder to the hand
+| **hand** ~ ruka (od zápěstí dolů) | the part with the fingers
+| **leg** ~ noha | from the hip to the foot
+| **foot**, two **feet** ~ noha, chodidlo | the part you put in a shoe
+| **finger** ~ prst na ruce | on your hand
+| **toe** ~ prst na noze | on your foot
+We say that people have ten fingers, or eight fingers and two **thumbs**. ~ Říká se deset prstů, nebo osm prstů a dva palce (thumb).
+Easy start: [[pic-body-match|Body parts in pictures]]. ~ Lehký začátek s obrázky.
+## Joints and the parts around them || Klouby a co je kolem nich
+These are the parts people hurt most in sport. ~ Tyhle části si lidé při sportu zraní nejčastěji.
+| Upper body | Lower body
+| **neck** ~ krk | **hip** ~ kyčel, bok
+| **shoulder** ~ rameno | **knee** ~ koleno
+| **elbow** ~ loket | **ankle** ~ kotník
+| **wrist** ~ zápěstí | **heel** ~ pata
+Listen for silent letters: **k**nee, **w**rist, thum**b**. You write them, but you don’t say them. The “ch” in stoma**ch** and a**ch**e is a “k”. ~ Pozor na němá písmena: v knee neslyšíš k, ve wrist neslyšíš w, v thumb neslyšíš b. V slovech stomach a ache se „ch“ čte jako „k“.
+Test yourself: [[body-flip|Body parts, flip cards]]. ~ Vyzkoušej se na kartičkách.
+## What happened? || Co se stalo?
+English likes a verb here, usually in the past simple: I **cut** my finger. ~ Angličtina tu má ráda sloveso, většinou v minulém čase: Řízl/a jsem se do prstu.
+| Verb | Noun | Example
+| **cut** ~ říznout se | a cut | I cut my finger with a knife.
+| **burn** ~ spálit se | a burn | She burnt her hand on the oven.
+| **break** ~ zlomit si | a break, a fracture | He broke his arm.
+| **sprain, twist** ~ vyvrtnout si | a sprain | I sprained my ankle.
+| **bruise** ~ narazit si, mít modřinu | a bruise | I bruised my knee.
+A **fracture** is the medical word for a broken bone. It is not something smaller than a break: a fracture and a break are the same thing. ~ Fracture je odborné slovo pro zlomeninu. Není to nic menšího než „break“, je to totéž.
+Check the words: [[injuries-match|Injury words]]. ~ Procvič si slova o zraněních.
+## My arm, not the arm || My arm, ne the arm
+In Czech you say “zlomil jsem si ruku”. English says whose arm it is: I broke **my** arm. She hurt **her** back. There is no “si” in the sentence, the word my / her / his does that job. ~ Česky řekneš „zlomil jsem si ruku“. Angličtina řekne, čí ruka to je: I broke my arm. Slovíčko „si“ se nepřekládá, jeho práci dělá my / her / his.
+! I broke me the leg. → I broke my leg. ~ „Si“ nepřekládej, řekni my.
+! My foots hurt. → My feet hurt. ~ foot, dvě feet. Stejně tooth, teeth.
+! I have a broken finger on my foot. → I have a broken toe. ~ Prst na noze je toe.
+! It pains me here. → It hurts here. ~ „Bolí to“ je it hurts.
+? What is the difference between hurt, injury and wound? || “Hurt” is the everyday verb: My leg hurts, I hurt my leg. An “injury” is damage to the body, for example from sport or an accident. A “wound” is usually a cut or hole in the skin, often from a weapon. ~ Jaký je rozdíl mezi hurt, injury a wound? || „Hurt“ je běžné sloveso: My leg hurts, I hurt my leg. „Injury“ je zranění, třeba ze sportu nebo z nehody. „Wound“ je většinou otevřená rána, často od zbraně.
+? Is it “burnt” or “burned”? || Both are correct. “Burnt” is more common in British English and “burned” in American English. ~ Je správně „burnt“, nebo „burned“? || Obojí. „Burnt“ je častější v britské, „burned“ v americké angličtině.
+? How do I say “naražený” or “oteklý”? || A knee with a dark mark is “bruised”. A knee that is bigger than normal is “swollen”: My ankle is swollen. ~ Jak řeknu „naražený“ nebo „oteklý“? || Koleno s modřinou je „bruised“. Oteklé je „swollen“: My ankle is swollen.

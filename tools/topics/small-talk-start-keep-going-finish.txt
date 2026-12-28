@@ -1,0 +1,56 @@
+topic: Small talk: start, keep going, finish
+cardname: Small talk
+title: Start it, keep it going, leave politely
+lead: “How was your weekend?” “Good.” And silence. Small talk is not about clever ideas. It is a game of passing the ball: answer, add one detail, ask back. ~ „How was your weekend?“ „Good.“ A ticho. Small talk není o chytrých myšlenkách. Je to přihrávka: odpověz, přidej jeden detail, zeptej se zpátky.
+ws: Answer, add one detail, ask back: Good, thanks. We went hiking. How about you?
+wg: How ___ your weekend? | was | A2
+wg: So how do you ___ Petra? | know | A2
+wg: I’m sorry to ___ that. | hear | A2
+wg: What was the film ___? | like | B1
+wg: It’s busy today, ___ it? | isn’t | B1
+wg: “I’m moving to Olomouc.” “___ you? When?” | Are | B1
+wg: ___, I should get back to work. | Anyway | B1
+wg: It was really nice ___ to you. | talking | A2
+wg: Do you have any ___ for the summer? | plans | A2
+wg: Can I ___ you a drink? | get | A2
+see: Speaking prompts; Business English; Question tags
+src: Cambridge Dictionary, British Council LearnEnglish
+## Answer, add, ask || Odpověz, přidej, zeptej se
+| Step | Example
+| **1 Answer** ~ Odpověz | Good, thanks.
+| **2 Add one detail** ~ Přidej detail | We went hiking near Beroun and got completely wet.
+| **3 Ask back** ~ Zeptej se zpátky | How about you? Did you go anywhere?
+The detail is the important part. It gives the other person something to ask about: hiking, Beroun, the rain. ~ Nejdůležitější je detail. Dává druhému něco, na co se může zeptat: výlet, Beroun, déšť.
+Choose the answers that work: [[small-talk-quiz-b1|Keep the conversation going]]. ~ Vyber odpovědi, které fungují.
+## Start || Začni
+Talk about something you both can see or know: the place, the weather, the coffee, the event. ~ Mluv o něčem, co oba vidíte nebo znáte: místo, počasí, káva, akce.
+| Where | What you can say
+| **at work** ~ v práci | Morning! How was your weekend?
+| **at a party** ~ na večírku | So how do you know Petra?
+| **at a conference** ~ na konferenci | Is this your first time here?
+| **in a queue** ~ ve frontě | It’s busy today, isn’t it?
+Safe topics are travel, food, weekends, films, sport and the weather. With people you don’t know, be careful with money, religion, politics, age and health. ~ Bezpečná témata: cestování, jídlo, víkend, filmy, sport, počasí. U cizích lidí opatrně s penězi, náboženstvím, politikou, věkem a zdravím.
+Which answer fits? [[small-talk-match-a2|What do you say back?]] ~ Která odpověď se hodí?
+## Keep going || Pokračuj
+Show that you are listening. One or two words are enough. ~ Dej najevo, že posloucháš. Stačí jedno dvě slova.
+| They say | You react
+| **good news** ~ dobrá zpráva | That’s great! / Lucky you!
+| **bad news** ~ špatná zpráva | Oh no. / I’m sorry to hear that.
+| **a surprise** ~ něco překvapivého | Really? / No way!
+| **something interesting** ~ zajímavost | How did that happen? / What was it like?
+Open questions begin with **what, how, where, why**. “What was it like?” gets a story. “Was it good?” gets a yes. ~ Otevřené otázky začínají what, how, where, why. Na „What was it like?“ dostaneš příběh, na „Was it good?“ jen ano.
+A short echo question works too: “I’m moving to Olomouc.” “**Are you?**” Use the same auxiliary verb the other person used. ~ Funguje i krátká ozvěna: „I’m moving to Olomouc.“ „Are you?“ (Vážně?) Vezmi pomocné sloveso z věty druhého.
+## Finish || Skonči
+Give a reason, say something nice, go. ~ Řekni důvod, něco milého a jdi.
+> You: Anyway, I should get back to work. ~ No nic, měl/a bych zpátky do práce.
+> Sam: Of course. ~ Jasně.
+> You: It was really nice talking to you. See you on Thursday! ~ Moc hezky se mi s tebou povídalo. Uvidíme se ve čtvrtek!
+**Anyway** at the start tells people that the conversation is ending. They will not be offended. ~ „Anyway“ na začátku dává najevo, že rozhovor končí. Nikdo se neurazí.
+Put it together: [[small-talk-dialogue-b1|At the coffee machine]]. ~ Dej to dohromady v dialogu.
+! How do you do? Good, thanks. → How are you? Good, thanks. ~ How do you do? je staromódní pozdrav při seznámení a neodpovídá se na něj „good“.
+! What do you do? I’m drinking coffee. → What do you do? I’m a nurse. ~ What do you do? = čím jsi. Co zrovna děláš je What are you doing?
+! I am here first time. → It’s my first time here. ~ Poprvé tady: It’s my first time here.
+! I have to go already. → I’d better get going. / I have to go now. ~ „Už musím jít“: already sem nepatří.
+? Does “How are you?” want a real answer? || From a stranger or a colleague in the corridor, usually not. “Good, thanks. You?” is perfect. A friend who stops and waits wants to know more. ~ Chce „How are you?“ opravdovou odpověď? || Od cizího člověka nebo kolegy na chodbě většinou ne. Stačí „Good, thanks. You?“ Kamarád, který se zastaví a čeká, chce vědět víc.
+? What if I don’t understand something? || Say so: “Sorry, I didn’t catch that.” It is normal, native speakers say it all the time. ~ Co když něčemu nerozumím? || Řekni to: „Sorry, I didn’t catch that.“ Je to normální, rodilí mluvčí to říkají pořád.
+? What if I can’t think of anything to say? || Ask about the last thing you heard. If somebody says “We were in Brno”, ask “Do you know Brno well?” You don’t need a new topic. ~ Co když mě nic nenapadá? || Zeptej se na poslední věc, kterou jsi slyšel/a. Když někdo řekne „We were in Brno“, zeptej se „Do you know Brno well?“ Nové téma nepotřebuješ.

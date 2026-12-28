@@ -142,5 +142,45 @@
  "Wishes": {
   "file": "wishes-worksheet.png",
   "level": "B1 to C1"
+ },
+ "Body Parts & Injuries": {
+  "file": "body-parts-injuries-worksheet.png",
+  "level": "A1 to A2"
+ },
+ "Business English": {
+  "file": "business-english-worksheet.png",
+  "level": "B1 to C1"
+ },
+ "Collocations": {
+  "file": "collocations-worksheet.png",
+  "level": "B2 to C1"
+ },
+ "Cooking: verbs and recipes": {
+  "file": "cooking-verbs-and-recipes-worksheet.png",
+  "level": "A2"
+ },
+ "Hotel stay": {
+  "file": "hotel-stay-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Idioms": {
+  "file": "idioms-worksheet.png",
+  "level": "B1 to C1"
+ },
+ "Shopping": {
+  "file": "shopping-worksheet.png",
+  "level": "A1 to B1"
+ },
+ "Small talk: start, keep going, finish": {
+  "file": "small-talk-start-keep-going-finish-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Telling the time": {
+  "file": "telling-the-time-worksheet.png",
+  "level": "A1"
+ },
+ "At the doctor and in hospital": {
+  "file": "at-the-doctor-and-in-hospital-worksheet.png",
+  "level": "A1 to B1"
  }
 }

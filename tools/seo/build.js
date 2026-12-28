@@ -127,7 +127,10 @@ const TOPICS = [
   ['Spelling and numbers', /^spelling and numbers|numbers and prices|names & spelling/i],
 ];
 /* 28 Dec 2026: one file per topic article, tools/topics/NAME.js (see README.md there). The files are merged into the lists below. */
-const ARTICLES = fs.readdirSync(path.join(__dirname, '..', 'topics')).filter((f) => f.endsWith('.js')).sort().map((f) => require(path.join(__dirname, '..', 'topics', f)));
+const TDIR = path.join(__dirname, '..', 'topics'), TEXT = require(path.join(TDIR, '_text.js'));
+const ARTICLES = fs.readdirSync(TDIR).filter((f) => /^[^_].*\.(js|txt)$/.test(f)).sort().map((f) => (f.endsWith('.txt') ? TEXT.parse(fs.readFileSync(path.join(TDIR, f), 'utf8'), f, EX) : require(path.join(TDIR, f))));
+const { SHELVES, GLYPHS } = require(path.join(TDIR, '_shelves.js'));
+const ART = {}; for (const A of ARTICLES) { if (ART[A.name]) throw new Error('tools/topics: two articles for ' + A.name); ART[A.name] = A; }
 const OWN_TOPIC = {}, ALSO_TOPIC = {};
 for (const A of [...ARTICLES].reverse()) {
   if (!TOPICS.some((t) => t[0] === A.name) && (A.match || A.ids)) TOPICS.unshift([A.name, A.match || /(?!)/]);
@@ -457,7 +460,7 @@ W('practice/all.html', allPage.replace('<p class="jump">', browse + '\n<p class=
 const TOPIC_SECTIONS = [
   ['Tenses', 'Present, past and future: how to form them and when to use them.', ['Present simple', 'Present continuous', 'Present perfect', 'Present perfect continuous', 'Past simple', 'Past continuous', 'Past perfect', 'Future forms']],
   ['Grammar', 'The rules that make sentences correct.', ['Conditionals', 'Passive voice', 'Modal verbs', 'Articles', 'Prepositions', 'Reported speech', 'Relative clauses', 'Comparatives and superlatives', 'Question tags']],
-  ['Words and phrases', 'Vocabulary that sounds natural.', ['Phrasal verbs', 'Linking words', 'Idioms', 'Collocations', 'Business English', 'Accounting']],
+  ['Words and phrases', 'Vocabulary that sounds natural.', ['Phrasal verbs', 'Linking words', 'Idioms', 'Collocations']],
 ];
 
 /* Czech help for the static pages (23 Dec 2026): shown only when the Czech help switch is on (class cz-on, see assets/footer.js). */
@@ -879,6 +882,7 @@ Object.assign(TOPIC_STEPS, {
   ],
 });
 for (const A of ARTICLES) {
+  if (A.text) { A.cz = A.cz || CZ_NAME[A.name]; for (const n of A.see) if (!topicFile(n)) throw new Error(`tools/topics, ${A.name}: "see" names a topic without a page: ${n}`); }
   if (!topicFile(A.name)) throw new Error(`tools/topics, ${A.name}: fewer than 4 exercises, so there is no page`);
   for (const f of ['name', 'cz', 'intro', 'czIntro', 'chart', 'faq']) if (!A[f] || !A[f].length) throw new Error(`tools/topics, ${A.name}: "${f}" is missing`);
   for (const x of A.faq) if (x.length !== 4) throw new Error(`tools/topics, ${A.name}: every question needs English and Czech: ${x[0]}`);
@@ -899,7 +903,8 @@ const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
 const wsFile = (n) => (WS_MAN[n] ? `assets/worksheets/${WS_MAN[n].file}` : `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`);
 const WS_IMAGES = {};
 const keepH = new Set();
-const WS_LD = {};
+const WS_LD = {}, READ = {};
+const WS_CSS = `<style>.wsheet{margin:18px 0}html:not(#z):not(#z) body a.wsbtn{display:inline-block;background:#F5C842!important;color:#0E1A33!important;font-weight:700;font-size:18px;padding:12px 24px;border-radius:999px;border:2px solid #0E1A33;text-decoration:none!important;box-shadow:0 4px 0 #0E1A33}html:not(#z):not(#z) body a.wsbtn:hover{transform:translateY(1px);box-shadow:0 3px 0 #0E1A33}.wsbtn-row{margin:14px 0 6px}.wsheet img{width:min(100%,520px);height:auto;border:1.5px solid #D9B968;border-radius:10px;box-shadow:0 12px 28px -18px rgba(14,26,51,.55)}.wsheet figcaption{margin-top:8px;font-size:15px}</style>`;
 HUBS.forEach((H) => { const tn = H.name.replace(/ exercises$/, ''); if (CZ_NAME[tn] && (GRAMMAR_TOPICS.has(tn) || TOPIC_CHART[tn]) && fs.existsSync(path.join(ROOT, wsFile(tn)))) { const u = `${SITE}/${wsFile(tn)}`; WS_LD[H.file] = { '@type': 'ImageObject', contentUrl: u, url: u, name: `${tn} worksheet, ${wsLvl(tn)} (${CZ_NAME[tn]})`, description: `${tn} worksheet for ${wsLvl(tn)}: sentences to complete, made from the exercises on Lesson Follow Up. No answers on the picture.`, encodingFormat: 'image/png', width: 1240, height: 1754, creator: AUTHOR, creditText: 'Ond\u0159ej Veverka, Lesson Follow Up' }; } });
 { const odd = Object.keys(topicGroups).filter((n) => topicFile(n) && EXPLAINED.has(n) !== !!TOPIC_CHART[n]); if (odd.length) throw new Error('EXPLAINED and TOPIC_CHART differ: ' + odd.join(', ')); } /* the end screen promises an explanation only where there is one */
 for (const H of HUBS) {
@@ -908,6 +913,7 @@ for (const H of HUBS) {
     { '@type': 'CollectionPage', name: H.h1, description: H.desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
       mainEntity: { '@type': 'ItemList', numberOfItems: H.keys.length, itemListElement: H.keys.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/e/${k}.html`, name: plain(EX[k].title) })) } },
     crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', allUrl], [H.name, url]]),
+    ...(ART[H.name.replace(/ exercises$/, '')] && ART[H.name.replace(/ exercises$/, '')].text ? [((A) => ({ '@type': 'Article', headline: `${A.name}: ${A.title}`, description: A.intro, url, inLanguage: 'en', isAccessibleForFree: true, author: PUB, publisher: PUB, citation: A.src.map((x) => x[1]) }))(ART[H.name.replace(/ exercises$/, '')])] : []),
     ...(WS_LD[H.file] ? [WS_LD[H.file]] : []) ] };
   const M = TOPIC_MORE[H.name.replace(/ exercises$/, '')] || null;
   const byL = LEVELS.map((L) => [L, H.keys.filter((k) => EX[k].level === L).sort((a, b) => plain(EX[a].title).localeCompare(plain(EX[b].title)))]).filter((g) => g[1].length);
@@ -921,7 +927,7 @@ for (const H of HUBS) {
   const byT = Object.keys(TYPES).map((t) => [t, H.keys.filter((k) => EX[k].type === t).sort((a, b) => LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level) || plain(EX[a].title).localeCompare(plain(EX[b].title)))]).filter((g) => g[1].length);
   const sectionsT = CARD_CSS + byT.map(([t, ks]) => `<h2>${esc(TYPES[t])}</h2><ul class="xg">${ks.map(xcard).join('')}</ul>`).join('\n');
   const topicName = H.name.replace(/ exercises$/, '');
-  const relatedT = TOPIC_SECTIONS.flatMap((g) => g[2]).filter((n) => n !== topicName && topicFile(n)).slice(0, 40);
+  const relatedT = ([...TOPIC_SECTIONS.map((g) => g[2]), ...SHELVES.map((x) => x[4])].find((ns) => ns.includes(topicName)) || TOPIC_SECTIONS.flatMap((g) => g[2])).filter((n) => n !== topicName && topicFile(n)); /* the same shelf of the library */
   const first = [...H.keys].sort((a, b) => LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level))[0];
   const moreHtml = M ? `<div class="tmore"><h2>Examples</h2>${czs('Příklady')}<ul>${M.examples.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p>${esc(M.signals)}</p>${M.vs ? `<p>${esc(M.vs)}</p>` : ''}<h2>Mistakes Czech speakers often make</h2>${czs('Chyby, které Češi často dělají')}<ul>${M.czech.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
   const czN = CZ_NAME[topicName], tens = czN && (GRAMMAR_TOPICS.has(topicName) || !!TOPIC_CHART[topicName]); /* tens: a page with its own explanation */
@@ -929,8 +935,9 @@ for (const H of HUBS) {
   const wsAlt = `${topicName} worksheet for ${wsLvl(topicName)}: sentences to complete (${czN}), from Lesson Follow Up`;
   const wsUrl = `${SITE}/${wsFile(topicName)}`;
   if (hasWs) WS_IMAGES[H.file] = { loc: wsUrl, title: `${topicName} worksheet, ${wsLvl(topicName)} (${czN})`, caption: wsAlt };
-  const chartHtml = (tens && TOPIC_CHART[topicName] ? `<div class="tmore tchart" id="rule"><style>.tchart{scroll-margin-top:84px}.pschart{overflow-x:auto}.pschart tbody.plainrow th{font-weight:400;background:none}.pschart table{border-collapse:collapse;width:100%;font-size:16px}.pschart th,.pschart td{border:1.5px solid #D9B968;padding:8px 10px;text-align:left}.pschart thead th{background:rgba(245,200,66,.35)}.pschart tbody th{background:rgba(201,164,92,.16);font-weight:700}.wsheet{margin:18px 0}html:not(#z):not(#z) body a.wsbtn{display:inline-block;background:#F5C842!important;color:#0E1A33!important;font-weight:700;font-size:18px;padding:12px 24px;border-radius:999px;border:2px solid #0E1A33;text-decoration:none!important;box-shadow:0 4px 0 #0E1A33}html:not(#z):not(#z) body a.wsbtn:hover{transform:translateY(1px);box-shadow:0 3px 0 #0E1A33}.wsbtn-row{margin:14px 0 6px}.wsheet img{width:min(100%,520px);height:auto;border:1.5px solid #D9B968;border-radius:10px;box-shadow:0 12px 28px -18px rgba(14,26,51,.55)}.wsheet figcaption{margin-top:8px;font-size:15px}</style>${TOPIC_CHART[topicName]}</div>` : '')
-    + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><p class="wsbtn-row"><a class="wsbtn" href="../${wsFile(topicName).replace('.png', '.pdf')}" download>Download for free (PDF)</a>${czs('Stáhnout zdarma')} <a href="worksheet-${slugify(topicName)}.html">About this worksheet</a></p><p class="wshint" style="font-size:14px;margin:0 0 8px">iPhone: the share sheet opens, choose Save to Files. If the PDF opens instead, tap Share, then Save to Files.${czs('iPhone: otevře se nab\u00eddka sd\u00edlen\u00ed, vyber Ulo\u017eit do Soubor\u016f. Kdy\u017e se otev\u0159e PDF, klepni na Sd\u00edlet a Ulo\u017eit do Soubor\u016f.')}</p><script>(function(){var a=document.currentScript.parentNode.querySelector('a.wsbtn');if(!a||!window.fetch||!navigator.canShare)return;a.addEventListener('click',function(e){e.preventDefault();var u=a.href,n=u.split('/').pop();fetch(u).then(function(r){return r.blob()}).then(function(b){var f=new File([b],n,{type:'application/pdf'});if(navigator.canShare({files:[f]})){return navigator.share({files:[f],title:n}).catch(function(err){if(err&&err.name==='AbortError')return;location.href=u})}location.href=u}).catch(function(){location.href=u})})})();</script><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, ${wsLvl(topicName)}, made from the exercises on this page (no answers). <a class="wspdf" href="../${wsFile(topicName).replace('.png', '.pdf')}" download><b>Download the free PDF worksheet</b></a> (A4, print it), or <a href="../${wsFile(topicName)}" download>get the picture</a>. Or practise the same sentences online on this page.${czs('Pracovní list v PDF ke stažení zdarma. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
+  const T = (ART[topicName] || {}).text ? ART[topicName] : null; /* an article written as text (tools/topics/NAME.txt): own sections, contents, sources */
+  const chartHtml = (T ? `<div class="art" id="rule"><nav class="art-toc" aria-label="In this article"><b>In this article</b>${czs('V tomhle článku')}<ol>${T.toc.map(([id, e, x]) => `<li><a href="#${id}">${esc(e)}</a>${czs(esc(x))}</li>`).join('')}</ol></nav>${WS_CSS}${TOPIC_CHART[topicName]}</div>` : tens && TOPIC_CHART[topicName] ? `<div class="tmore tchart" id="rule"><style>.tchart{scroll-margin-top:84px}.pschart{overflow-x:auto}.pschart tbody.plainrow th{font-weight:400;background:none}.pschart table{border-collapse:collapse;width:100%;font-size:16px}.pschart th,.pschart td{border:1.5px solid #D9B968;padding:8px 10px;text-align:left}.pschart thead th{background:rgba(245,200,66,.35)}.pschart tbody th{background:rgba(201,164,92,.16);font-weight:700}.wsheet{margin:18px 0}html:not(#z):not(#z) body a.wsbtn{display:inline-block;background:#F5C842!important;color:#0E1A33!important;font-weight:700;font-size:18px;padding:12px 24px;border-radius:999px;border:2px solid #0E1A33;text-decoration:none!important;box-shadow:0 4px 0 #0E1A33}html:not(#z):not(#z) body a.wsbtn:hover{transform:translateY(1px);box-shadow:0 3px 0 #0E1A33}.wsbtn-row{margin:14px 0 6px}.wsheet img{width:min(100%,520px);height:auto;border:1.5px solid #D9B968;border-radius:10px;box-shadow:0 12px 28px -18px rgba(14,26,51,.55)}.wsheet figcaption{margin-top:8px;font-size:15px}</style>${TOPIC_CHART[topicName]}</div>` : '')
+    + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><p class="wsbtn-row"><a class="wsbtn" href="../${wsFile(topicName).replace('.png', '.pdf')}" download>Download for free (PDF)</a>${czs('Stáhnout zdarma')} <a href="worksheet-${slugify(topicName)}.html">About this worksheet</a></p><p class="wshint" style="font-size:14px;margin:0 0 8px">iPhone: the share sheet opens, choose Save to Files. If the PDF opens instead, tap Share, then Save to Files.${czs('iPhone: otevře se nab\u00eddka sd\u00edlen\u00ed, vyber Ulo\u017eit do Soubor\u016f. Kdy\u017e se otev\u0159e PDF, klepni na Sd\u00edlet a Ulo\u017eit do Soubor\u016f.')}</p><script>(function(){var a=document.currentScript.parentNode.querySelector('a.wsbtn');if(!a||!window.fetch||!navigator.canShare)return;a.addEventListener('click',function(e){e.preventDefault();var u=a.href,n=u.split('/').pop();fetch(u).then(function(r){return r.blob()}).then(function(b){var f=new File([b],n,{type:'application/pdf'});if(navigator.canShare({files:[f]})){return navigator.share({files:[f],title:n}).catch(function(err){if(err&&err.name==='AbortError')return;location.href=u})}location.href=u}).catch(function(){location.href=u})})})();</script><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, ${wsLvl(topicName)}, ${T ? 'one A4 page' : 'made from the exercises on this page'} (no answers). <a class="wspdf" href="../${wsFile(topicName).replace('.png', '.pdf')}" download><b>Download the free PDF worksheet</b></a> (A4, print it), or <a href="../${wsFile(topicName)}" download>get the picture</a>. Or practise online on this page.${czs('Pracovní list v PDF ke stažení zdarma. Jedna strana A4, bez řešení.')}</figcaption></figure>` : '');
   const pickTry = (() => { const out = [], seen = new Set(); const pref = ['A1', 'A2', 'B1', 'B2']; for (const L of pref) { const ks = H.keys.filter((k) => EX[k].level === L && ['gap', 'quiz', 'circle', 'write'].includes(EX[k].type) && !seen.has(EX[k].type + L)); if (ks.length) { const k = ks[0]; seen.add(EX[k].type + L); out.push(k); } } if (out.length < 3) for (const k of H.keys) { if (out.length >= 4) break; if (!out.includes(k) && ['gap', 'quiz', 'circle', 'write', 'order', 'sort', 'match', 'spell'].includes(EX[k].type)) out.push(k); } return out.slice(0, 4); })();
   const tryHtml = tens && pickTry.length >= 3 ? `<div class="tmore ttry"><h2>Try it now</h2>${czs('Vyzkoušej si to')}<p>${pickTry.map((k) => `<a href="e/${k}.html">${esc(plain(EX[k].title))}</a> (${EX[k].level})`).join(' \u00b7 ')}</p></div>` : '';
   const P4 = topicFile(topicName) === H.file ? topicPath(topicName) : null, more4 = P4 ? H.keys.length - P4.length : 0, explained = !!(P4 && EXPLAINED.has(topicName));
@@ -944,18 +951,26 @@ for (const H of HUBS) {
   const contHtml = explained ? `<div class="tmore pthnext"><h2>Ready to try it?</h2>${czs('Chceš si to vyzkoušet?')}<p><a class="go" href="e/${P4[0]}.html" data-next>Do exercise 1 of ${P4.length}</a></p></div>` : '';
   const stepsHtml = tens && TOPIC_STEPS[topicName] ? `<div class="tmore tsteps"><h2 lang="cs">Vysv\u011btlen\u00ed \u010desky</h2>${TOPIC_STEPS[topicName].map((x) => stp(x[0], x[1])).join('')}</div>` : '';
   const FQ = tens && TOPIC_FAQ[topicName];
-  const faqHtml = FQ ? `<div class="tmore tfaq"><h2>Common questions</h2>${czs('Časté otázky')}${FQ.q.map((x, qi) => `<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>${CZ_FAQ[topicName] && CZ_FAQ[topicName][qi] ? czs(`<b>${esc(CZ_FAQ[topicName][qi][0])}</b> ${esc(CZ_FAQ[topicName][qi][1])}`) : ''}`).join('')}${FQ.mistakes && !M ? `<h3>Common mistakes</h3>${czs('Časté chyby')}<ul>${FQ.mistakes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p><b>Compare:</b> ${FQ.links.map((l) => topicFile(l[0]) ? `<a href="${topicFile(l[0])}">${esc(l[0])}</a>` : '').filter(Boolean).join(' \u00b7 ')}</p></div>` : '';
-  const hubTitle = tens && TOPIC_CHART[topicName] ? `${topicName} \u2013 cvi\u010den\u00ed (${czN.toLowerCase()}) \u00b7 rules, chart, worksheet \u00b7 Lesson Follow Up` : tens ? `${topicName} (${czN}): rules and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
-  const hubH1 = tens ? `${H.h1} (${czN})` : H.h1;
-  const hubDesc = tens ? `${topicName} (${czN}): the rule, ${TOPIC_CHART[topicName] ? 'a chart, ' : ''}${hasWs ? 'a free worksheet picture and ' : ''}${H.keys.length} interactive exercises from A1 to C1, with Czech help. Free, no login.` : H.desc;
+  const faqHtml = FQ ? `<div class="tmore tfaq"><h2>Common questions</h2>${czs('Časté otázky')}${FQ.q.map((x, qi) => `<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>${CZ_FAQ[topicName] && CZ_FAQ[topicName][qi] ? czs(`<b>${esc(CZ_FAQ[topicName][qi][0])}</b> ${esc(CZ_FAQ[topicName][qi][1])}`) : ''}`).join('')}${FQ.mistakes && FQ.mistakes.length && !M ? `<h3>Common mistakes</h3>${czs('Časté chyby')}<ul>${FQ.mistakes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${T ? '' : `<p><b>Compare:</b> ${FQ.links.map((l) => topicFile(l[0]) ? `<a href="${topicFile(l[0])}">${esc(l[0])}</a>` : '').filter(Boolean).join(' \u00b7 ')}</p>`}</div>` : '';
+  /* reading time, sources and the next two articles: every page with an explanation (28 Dec 2026) */
+  const words = explained ? plain(String(TOPIC_CHART[topicName] + (TOPIC_OWN[topicName] || '') + (FQ ? FQ.q.flat().join(' ') : '')).replace(/<style>[\s\S]*?<\/style>|<span class="lfcz"[^>]*>[\s\S]*?<\/span>/g, ' ').replace(/</g, ' <')).split(/\s+/).length : 0;
+  const readMin = Math.max(2, Math.round(words / 130)); /* learners read slower than the usual 200 words a minute */
+  if (explained) READ[topicName] = readMin;
+  const lv = LEVELS.filter((L) => H.keys.some((k) => EX[k].level === L)), lvText = lv.length > 1 ? `${lv[0]} to ${lv[lv.length - 1]}` : lv[0];
+  const byHtml = explained ? `<p class="art-by"><a href="#rule"><b>${readMin} min read</b></a><span>${H.keys.length} exercises</span><span>${lvText}</span></p>` : '';
+  const srcHtml = T ? `<p class="art-src"><b>Facts checked in:</b> ${T.src.map(([n, u]) => `<a href="${u}" rel="noopener" target="_blank">${esc(n)}</a>`).join(', ')}. Found a mistake? <a href="about.html">Tell me</a>.</p>` : '';
+  const nextHtml = explained ? `<!--read-next:${topicName}-->` : '';
+  const hubTitle = T ? `${topicName} (${czN.toLowerCase()}): ${T.title} \u00b7 Lesson Follow Up` : tens && TOPIC_CHART[topicName] ? `${topicName} \u2013 cvi\u010den\u00ed (${czN.toLowerCase()}) \u00b7 rules, chart, worksheet \u00b7 Lesson Follow Up` : tens ? `${topicName} (${czN}): rules and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
+  const hubH1 = T ? `${topicName} (${czN})` : tens ? `${H.h1} (${czN})` : H.h1;
+  const hubDesc = T ? cut(T.intro, 158) : tens ? `${topicName} (${czN}): the rule, ${TOPIC_CHART[topicName] ? 'a chart, ' : ''}${hasWs ? 'a free worksheet picture and ' : ''}${H.keys.length} interactive exercises from A1 to C1, with Czech help. Free, no login.` : H.desc;
   const page = allPage
-    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: hubTitle, desc: hubDesc, url, image: SITE + (fs.existsSync(path.join(ROOT, 'assets/og', H.file.replace('.html', '.png'))) ? '/assets/og/' + H.file.replace('.html', '.png') : '/assets/og-practice.png'), ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33!important;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' }))
-    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${esc(hubH1)}</h1>
-${roadHtml}${H.intro ? `<p>${esc(H.intro)}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${pathHtml || (first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : '')}${RG ? '<script src="road.js" defer></script>' : ''}${explained ? '<div id="explain"></div>' : ''}${tens && TOPIC_OWN[topicName] ? `<div class="tmore town">${TOPIC_OWN[topicName]}</div>` : ''}${moreHtml}${chartHtml}${stepsHtml}${contHtml || (P4 ? '' : tryHtml)}${faqHtml}${blogFor(topicName).length ? `<div class="tmore tblog"><h2>From the blog</h2><ul>${blogFor(topicName).map((b) => `<li><a href="../blog/${b.slug}.html">${esc(b.title)}</a></li>`).join('')}</ul></div>` : ''}
+    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: hubTitle, desc: hubDesc, url, image: SITE + (fs.existsSync(path.join(ROOT, 'assets/og', H.file.replace('.html', '.png'))) ? '/assets/og/' + H.file.replace('.html', '.png') : '/assets/og-practice.png'), ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33!important;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' + (explained ? '\n<link rel="stylesheet" href="article.css?v=0">' : '') }))
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${T ? `${esc(topicName)}<small class="art-cz">${esc(czN)}</small>` : esc(hubH1)}</h1>${T ? `<p class="art-tag">${esc(T.title)}</p>` : ''}${byHtml}
+${roadHtml}${H.intro || TOPIC_INTRO[topicName] ? `<p>${esc(H.intro || TOPIC_INTRO[topicName])}</p>\n` : ''}${CZ_INTRO[topicName] ? `<p class="lfcz">${esc(CZ_INTRO[topicName])}</p>\n` : ''}${pathHtml || (first ? `<p><a class="go" href="e/${first}.html">Start with: ${esc(plain(EX[first].title))} (${esc(EX[first].level)})</a></p>\n` : '')}${RG ? '<script src="road.js" defer></script>' : ''}${explained ? '<div id="explain"></div>' : ''}${tens && TOPIC_OWN[topicName] ? `<div class="tmore town">${TOPIC_OWN[topicName]}</div>` : ''}${moreHtml}${chartHtml}${stepsHtml}${contHtml || (P4 ? '' : tryHtml)}${faqHtml}${srcHtml}${nextHtml}${blogFor(topicName).length ? `<div class="tmore tblog"><h2>From the blog</h2><ul>${blogFor(topicName).map((b) => `<li><a href="../blog/${b.slug}.html">${esc(b.title)}</a></li>`).join('')}</ul></div>` : ''}
 <p>${H.keys.length} interactive exercises, free, no login, works on a phone. Made by Ondřej Veverka, an English teacher, from his own lessons. Teachers can send any exercise to students as a link or a QR code.</p>
 ${czs(`${H.keys.length} interaktivních cvičení, zdarma, bez přihlášení, funguje na telefonu. Vytvořil Ondřej Veverka, učitel angličtiny, ze svých vlastních lekcí.`)}
 ${P4 ? '' : tens ? sectionsT : CARD_CSS + sectionsL}
-<p>Other topics: ${relatedT.map((n) => `<a href="${topicFile(n)}">${esc(n)}</a>`).join(' · ')}</p>
+<p>More on this shelf: ${relatedT.map((n) => `<a href="${topicFile(n)}">${esc(n)}</a>`).join(' · ')} · <a href="topics.html"><b>the whole library</b></a></p>
 <p>By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join(' · ')} · <a href="all.html">everything</a></p></main>`);
   W(`practice/${H.file}`, page); keepH.add(H.file);
 }
@@ -987,6 +1002,7 @@ const TOPIC_GLYPH = {
   'Accounting': `<rect x="10" y="8" width="16" height="20" rx="2.5"/><path d="M14 14h8M14 18h8M14 22h4"/><rect x="18" y="20.5" width="4" height="3" rx="1" fill="${Y}" stroke="none"/>`,
   'Business English': `<rect x="9" y="14" width="18" height="12" rx="2.5"/><path d="M14 14v-2.5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2V14M9 20h18"/><rect x="16" y="18.5" width="4" height="3" rx="1" fill="${Y}" stroke="none"/>`,
 };
+Object.assign(TOPIC_GLYPH, GLYPHS);
 for (const A of ARTICLES) if (A.glyph) TOPIC_GLYPH[A.name] = typeof A.glyph === 'function' ? A.glyph(Y) : A.glyph;
 const THEME_ICONS = [
   [/doctor|hospital|body|health/i, `<path d="M15 9h6v6h6v6h-6v6h-6v-6H9v-6h6z" fill="${Y}" stroke="none"/>`],
@@ -1014,7 +1030,7 @@ const TENSE_ART = {
   'Past perfect': TL(`${dot(52)}${dot(106, Y)}<path d="M62 80C70 56 92 56 100 80" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-opacity=".8"/><path d="M92 74l9 8 4-11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8"/>`),
   'Future forms': TL(`<path d="M160 104h46" stroke="${Y}" stroke-width="3.5" stroke-dasharray="2 9" stroke-linecap="round"/>${dot(230, Y)}`),
 };
-const GAL_BG = { tense: ['#0E1A33', '#2A4B8F'], gram: ['#16264A', '#4B4A9C'], words: ['#2B2230', '#B5674A'], theme: ['#2B1F1A', '#8A5A3B'] };
+const GAL_BG = { tense: ['#0E1A33', '#2A4B8F'], gram: ['#16264A', '#4B4A9C'], words: ['#2B2230', '#B5674A'], theme: ['#2B1F1A', '#8A5A3B'], ...Object.fromEntries(SHELVES.map((x) => [x[0], x[5]])) };
 const glyphFor = (n) => { if (TOPIC_GLYPH[n]) return TOPIC_GLYPH[n]; for (const [re, g] of THEME_ICONS) if (re.test(n)) return g; return `<path d="M10 14h14l-1.5 11a3 3 0 0 1-3 2.5h-5a3 3 0 0 1-3-2.5zM24 16h2a3 3 0 0 1 0 6h-3" fill="#C9A45C" stroke="#C9A45C"/><path d="M14 11c-1-2 1-3 0-5M19 11c-1-2 1-3 0-5" stroke="${Y}"/>`; };
 const galArt = (n, kind) => {
   const [c1, c2] = GAL_BG[kind];
@@ -1022,6 +1038,13 @@ const galArt = (n, kind) => {
   const id = 'g' + slugify(n);
   return `<svg class="gart" viewBox="0 0 300 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect width="300" height="180" fill="url(#${id})"/><circle cx="270" cy="20" r="70" fill="#fff" opacity=".06"/><circle cx="20" cy="170" r="55" fill="${Y}" opacity=".07"/>${art}</svg>`;
 };
+
+/* "Read next" at the end of an article: two pictures, the same ones as in the library */
+const kindOf = (n) => (TENSE_ART[n] ? 'tense' : GRAMMAR_TOPICS.has(n) ? 'gram' : TOPIC_SECTIONS[2][2].includes(n) ? 'words' : (SHELVES.find((x) => x[4].includes(n)) || ['theme'])[0]);
+for (const n of Object.keys(READ)) {
+  const f = 'practice/' + topicFile(n), h = R(f), see = [...((ART[n] || {}).see || []), ...((TOPIC_FAQ[n] || { links: [] }).links || []).map((l) => l[0]), ...TOPIC_SECTIONS.flatMap((g) => g[2])].filter((x, i, a) => x !== n && READ[x] && a.indexOf(x) === i).slice(0, 2);
+  W(f, h.replace(/<!--read-next:[^>]*-->/, see.length ? `<section class="art-next"><h2>Read next</h2>${czs('Čti dál')}<ul>${see.map((x) => `<li><a href="${topicFile(x)}"><span class="pic">${galArt(x, kindOf(x))}</span><b>${esc(x)}</b>${CZ_NAME[x] ? czs(esc(CZ_NAME[x])) : ''}<small>${READ[x]} min read</small></a></li>`).join('')}</ul></section>` : ''));
+}
 
 const TOPICS_CSS = `<style>
 html body[data-sec] main.tp{max-width:1120px;margin:0 auto;padding:34px 18px 90px}
@@ -1042,44 +1065,56 @@ html:not(.zz) body[data-sec] main.tp .tp-find input{flex:1 1 260px;max-width:380
 .gal .pic{position:relative;overflow:hidden;border-radius:22px;aspect-ratio:5/3;box-shadow:0 16px 30px -22px rgba(14,26,51,.7);transition:transform .35s cubic-bezier(.2,.8,.3,1),box-shadow .35s}
 .gart{display:block;width:100%;height:100%;transition:transform .5s cubic-bezier(.2,.8,.3,1)}
 html:not(.zz) body[data-sec] main.tp .gal .pic .badge{color:#F5C842!important;-webkit-text-fill-color:#F5C842!important;background:rgba(14,26,51,.72)!important}.gal .badge{position:absolute;left:12px;bottom:12px;font:700 12px DM Sans,Inter,sans-serif;padding:4px 11px;border-radius:999px;background:rgba(14,26,51,.72);color:#F5C842;backdrop-filter:blur(4px)}
-.gal .cap{padding:14px 4px 0}
+.gal .cap{display:block;margin:0;text-align:left;font:inherit;color:inherit;padding:14px 4px 0}
 .gal .nm{display:block;font:700 22px/1.2 Gelasio,Georgia,serif}
 .gal .ds{display:block;margin:6px 0 0;font-size:14.5px;line-height:1.5;opacity:.75;max-width:34ch}
 .gal a:hover .pic{transform:translateY(-4px);box-shadow:0 26px 36px -24px rgba(14,26,51,.8)}
 .gal a:hover .gart{transform:scale(1.05)}
 .gal a:hover .nm{text-decoration:underline;text-decoration-color:#F5C842;text-decoration-thickness:3px;text-underline-offset:4px}
+html:not(.zz) body[data-sec] main.tp .tp-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+html:not(.zz) body[data-sec] main.tp .tp-nav a{display:inline-flex;flex-direction:column;justify-content:center;min-height:40px;padding:6px 14px;border:1.5px solid #C9A45C;border-radius:999px;font:600 15px/1.2 DM Sans,Inter,sans-serif;color:inherit!important;text-decoration:none!important}
+.tp-nav .lfcz{margin:0!important;font-size:12px!important}
+.tp-picks{margin:34px 0 0;padding:20px 22px;border-radius:22px;background:linear-gradient(120deg,#0E1A33,#2A4B8F);color:#fff}
+html:not(.zz) body[data-sec] main.tp .tp-picks h2{font:700 24px/1.2 Gelasio,Georgia,serif;margin:0;color:#fff!important;-webkit-text-fill-color:#fff}
+html:not(.zz) body[data-sec] main.tp .tp-picks .lfcz{color:#F5D98A!important;-webkit-text-fill-color:#F5D98A}
+.tp-picks ul{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.tp-picks li{margin:0}
+html:not(.zz) body[data-sec] main.tp .tp-picks a{display:block;padding:12px 0;border-top:1px solid rgba(255,255,255,.22);color:#fff!important;text-decoration:none!important}
+.tp-picks b{display:block;font:700 19px/1.3 Gelasio,Georgia,serif;color:#fff}.tp-picks small{display:block;margin-top:4px;font-size:14px;color:#F5C842}
+html:not(.zz) body[data-sec] main.tp .tp-picks :is(b){-webkit-text-fill-color:#fff}html:not(.zz) body[data-sec] main.tp .tp-picks small{-webkit-text-fill-color:#F5C842}
+.tp-sec{scroll-margin-top:80px}.gal .mt{display:block;margin-top:6px;font-size:13.5px;opacity:.7}
 .tp-none{display:none;margin:26px 0;font-size:16px}
 .tp-by{margin-top:70px;padding-top:18px;border-top:1px solid #E2D6BC}.tp-by a{margin-right:14px;font-weight:700}
 html.ecb-night body[data-sec] .gal .nm{color:#F2E6CA!important}html.ecb-night body[data-sec] .gal .ds{color:#D6DEEF!important}html.ecb-night .tp-by{border-color:#2C3F68}html.ecb-night .tp-sub,html.ecb-night .tp .tpback{color:#E2B42F!important}
-@media (max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.tp-sec{margin-top:44px}.gal .pic{border-radius:16px}.gal .nm{font-size:16px}.gal .ds{display:none}.gal .cap{padding:10px 2px 0}html:not(.zz) body[data-sec] main.tp .gal .pic .badge{left:8px;top:8px;bottom:auto;font-size:10px!important;padding:3px 8px}}
+@media (max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.tp-sec{margin-top:44px}.gal .pic{border-radius:16px}.gal .nm{font-size:16px}.gal .ds{display:none}.gal .ds.tt{display:block;font-size:14px;line-height:1.35}.gal .mt{font-size:13px}.tp-sec{scroll-margin-top:70px}.tp-picks{padding:16px 16px 8px;margin-top:26px}.tp-picks ul{grid-template-columns:1fr}.tp-picks b{font-size:17px}.gal .cap{padding:10px 2px 0}html:not(.zz) body[data-sec] main.tp .gal .pic .badge{left:8px;top:8px;bottom:auto;font-size:10px!important;padding:3px 8px}}
 @media (prefers-reduced-motion:reduce){.gal .pic,.gart{transition:none}}
 </style>`;
 {
-  const used = new Set(TOPIC_SECTIONS.flatMap((g) => g[2]));
-  const others = Object.keys(topicGroups).filter((n) => !used.has(n) && topicFile(n)).sort((a, b) => a.localeCompare(b));
-  const item = (kind) => (n) => { const ks = topicGroups[n], ls = LEVELS.filter((L) => ks.some((k) => EX[k].level === L)); const full = (TOPIC_INTRO[n] || ''), first = full.split(/(?<=\.)\s/)[0], intro = first.length < 60 ? full : first;
-    return `<li data-n="${esc(n.toLowerCase())}"><a href="${topicFile(n)}"><span class="pic">${galArt(n, kind)}<span class="badge">${ks.length} exercises${ls.length ? ' \u00b7 ' + ls[0] + (ls.length > 1 ? '\u2013' + ls[ls.length - 1] : '') : ''}</span></span><span class="cap"><span class="nm">${esc(n)}</span>${CZ_NAME[n] ? czs(esc(CZ_NAME[n])) : ''}${intro ? `<span class="ds">${esc(cut(intro, 100))}</span>` : ''}</span></a></li>`; };
-  const TENSE_SUBS = [['Now', ['Present simple', 'Present continuous']], ['Past and now together', ['Present perfect', 'Present perfect continuous']], ['The past', ['Past simple', 'Past continuous', 'Past perfect']], ['The future', ['Future forms']]];
-  const sec = (t, d, inner) => `<section class="tp-sec"><h2>${esc(t)}</h2><p>${esc(d)}</p>${CZ_SEC[t] ? `<p class="lfcz">${esc(CZ_SEC[t])}</p>` : ''}${inner}</section>`;
-  const gal = (ns, kind) => `<ul class="gal">${ns.filter(topicFile).map(item(kind)).join('')}</ul>`;
-  const g2 = TOPIC_SECTIONS[1], g3 = TOPIC_SECTIONS[2];
-  const secs = [sec('Tenses', 'Each picture shows when it happens, with now in the middle.', gal(TENSE_SUBS.flatMap((x) => x[1]), 'tense')),
-    sec(g2[0], g2[1], gal(g2[2], 'gram')), sec(g3[0], g3[1], gal(g3[2], 'words'))];
-  if (others.length) secs.push(sec('Themes and situations', 'Practise English for real situations: travel, work, health, shopping and more.', gal(others, 'theme')));
-  const total = Object.keys(topicGroups).filter(topicFile).length;
-  const url = SITE + '/practice/topics.html', title = 'English grammar and topics: tenses, conditionals, passive and more \u00b7 Lesson Follow Up';
-  const desc = `Pick a topic and practise: present perfect, past simple, conditionals, passive voice and ${total - 4} more topics, with free interactive exercises from A1 to C1.`;
-  const allT = [...TENSE_SUBS.flatMap((x) => x[1]), ...g2[2], ...g3[2], ...others].filter(topicFile);
-  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', name: 'English grammar and topics', description: desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
-    mainEntity: { '@type': 'ItemList', itemListElement: allT.map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/${topicFile(n)}`, name: n + ' exercises' })) } }, crumbs([['Practice', SITE + '/practice/index.html'], ['Topics', url]])] };
-  const script = `<script>(function(){var q=document.getElementById('tpq'),n=document.getElementById('tpn');if(!q)return;q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),c=0;document.querySelectorAll('.gal li').forEach(function(e){var m=!v||e.getAttribute('data-n').indexOf(v)>=0;e.style.display=m?'':'none';if(m)c++});document.querySelectorAll('.tp-sec').forEach(function(s){var any=[].some.call(s.querySelectorAll('.gal li'),function(e){return e.style.display!=='none'});s.style.display=any?'':'none'});n.style.display=c?'none':'block'})})();(function(){/* roads: a mark on the topics somebody is learning or has completed (practice/road.js) */try{var o={};JSON.parse(localStorage.getItem('lf-done')||'[]').forEach(function(x){var m=String(x).match(/^road-(.+)-(start|done)\\|/);if(m)o[m[1]]=o[m[1]]==='done'?'done':m[2]});Object.keys(o).forEach(function(k){var a=document.querySelector('.gal a[href="topic-'+k+'.html"]');if(!a)return;var b=document.createElement('span'),d=o[k]==='done';b.className='rdmark'+(d?' ok':'');b.textContent=d?'Completed \u2713':'On your road';a.querySelector('.pic').appendChild(b);if(!d)a.href+='#road'})}catch(e){}})()</script>`;
+  /* the library: one shelf per theme, every book with its question, reading time and number of exercises */
+  const known = new Set([...TOPIC_SECTIONS.flatMap((g) => g[2]), ...SHELVES.flatMap((x) => x[4])]);
+  const others = Object.keys(topicGroups).filter((n) => !known.has(n) && topicFile(n)).sort((a, b) => a.localeCompare(b));
+  const lvls = (n) => { const ls = LEVELS.filter((L) => topicGroups[n].some((k) => EX[k].level === L)); return ls.length > 1 ? `${ls[0]}\u2013${ls[ls.length - 1]}` : ls[0] || ''; };
+  const line = (n) => { if ((ART[n] || {}).title) return ART[n].title; const full = TOPIC_INTRO[n] || '', first = full.split(/(?<=\.)\s/)[0]; return cut(first.length < 60 ? full : first, 100); };
+  const item = (n) => `<li data-n="${esc([n, CZ_NAME[n] || '', (ART[n] || {}).title || ''].join(' ').toLowerCase())}"><a href="${topicFile(n)}"><span class="pic">${galArt(n, kindOf(n))}${lvls(n) ? `<span class="badge">${lvls(n)}</span>` : ''}</span><span class="cap"><span class="nm">${esc(n)}</span>${CZ_NAME[n] ? czs(esc(CZ_NAME[n])) : ''}${line(n) ? `<span class="ds${(ART[n] || {}).title ? ' tt' : ''}">${esc(line(n))}</span>` : ''}<span class="mt">${READ[n] ? `${READ[n]} min read \u00b7 ` : ''}${topicGroups[n].length} exercises</span></span></a></li>`;
+  /* a topic with an article comes before one that has only exercises */
+  const gal = (ns) => `<ul class="gal">${[...ns.filter((n) => topicFile(n) && READ[n]), ...ns.filter((n) => topicFile(n) && !READ[n])].map(item).join('')}</ul>`;
+  const all = [...TOPIC_SECTIONS.map((g) => [g[0], g[0] === 'Tenses' ? 'Časy' : g[0] === 'Grammar' ? 'Gramatika' : 'Slova a fráze', g[0] === 'Tenses' ? 'Each picture shows when it happens, with now in the middle.' : g[1], CZ_SEC[g[0]] || '', g[2]]), ...SHELVES, ...(others.length ? [['More practice', 'Další cvičení', 'Lesson themes with exercises.', 'Témata lekcí se cvičeními.', others]] : [])].filter((x) => x[4].some(topicFile));
+  const secs = all.map(([t, ct, d, cd, ns]) => `<section class="tp-sec" id="${slugify(t)}"><h2 class="cz-skip">${esc(t)}</h2>${czs(esc(ct))}<p>${esc(d)}</p>${cd ? `<p class="lfcz">${esc(cd)}</p>` : ''}${gal(ns)}</section>`);
+  const allT = all.flatMap((x) => x[4]).filter(topicFile), nArt = allT.filter((n) => READ[n]).length;
+  const PICKS = ['Telling the time', 'Idioms', 'Present perfect', 'Collocations'].filter((n) => READ[n]);
+  const url = SITE + '/practice/topics.html', title = `English library: ${nArt} grammar and vocabulary articles with exercises \u00b7 Lesson Follow Up`;
+  const desc = `${nArt} short articles on English grammar, words and everyday situations, each with free interactive exercises, A1 to C1. With Czech help. No login.`;
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', name: 'English library', description: desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
+    mainEntity: { '@type': 'ItemList', itemListElement: allT.map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/${topicFile(n)}`, name: n })) } }, crumbs([['Practice', SITE + '/practice/index.html'], ['Library', url]])] };
+  const script = `<script>(function(){var q=document.getElementById('tpq'),n=document.getElementById('tpn');if(!q)return;q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),c=0;document.querySelectorAll('.gal li').forEach(function(e){var m=!v||e.getAttribute('data-n').indexOf(v)>=0;e.style.display=m?'':'none';if(m)c++});document.querySelectorAll('.tp-sec').forEach(function(s){var any=[].some.call(s.querySelectorAll('.gal li'),function(e){return e.style.display!=='none'});s.style.display=any?'':'none'});document.querySelectorAll('.tp-hide').forEach(function(s){s.style.display=v?'none':''});n.style.display=c?'none':'block'})})();(function(){/* roads: a mark on the topics somebody is learning or has completed (practice/road.js) */try{var o={};JSON.parse(localStorage.getItem('lf-done')||'[]').forEach(function(x){var m=String(x).match(/^road-(.+)-(start|done)\\|/);if(m)o[m[1]]=o[m[1]]==='done'?'done':m[2]});Object.keys(o).forEach(function(k){var a=document.querySelector('.gal a[href="topic-'+k+'.html"]');if(!a)return;var b=document.createElement('span'),d=o[k]==='done';b.className='rdmark'+(d?' ok':'');b.textContent=d?'Completed \u2713':'On your road';a.querySelector('.pic').appendChild(b);if(!d)a.href+='#road'})}catch(e){}})()</script>`;
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n' + TOPICS_CSS }))
-    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><h1>Topics</h1>
-<p class="lead">Tenses, grammar and words. Each topic page starts with the rule in a few sentences, then lists short exercises by level, A1 to C1. Free, no login.</p>
-${czs('Časy, gramatika a slovíčka. Každá stránka tématu začíná pravidlem v pár větách a pak řadí krátká cvičení podle úrovně A1 až C1. Zdarma, bez přihlášení.')}
-<div class="tp-find"><input id="tpq" type="search" placeholder="Find a topic, e.g. present perfect" aria-label="Find a topic" autocomplete="off"><span>${total} topics</span></div>
-<p class="tp-none" id="tpn">No topic with that name. Try \u201Cpast\u201D or \u201Cphrasal\u201D, or <a href="all.html">see all exercises</a>.</p>
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><h1>The library</h1>${czs('Knihovna')}
+<p class="lead">${nArt} short articles about English: grammar, words and real situations. Read one in a few minutes, then try the exercises that go with it.</p>
+${czs(`${nArt} krátkých článků o angličtině: gramatika, slovíčka a skutečné situace. Jeden přečteš za pár minut a pak si zkusíš cvičení, která k němu patří.`)}
+<div class="tp-find"><input id="tpq" type="search" placeholder="Find a topic, e.g. hotel or past" aria-label="Find a topic" autocomplete="off"></div>
+<nav class="tp-nav tp-hide" aria-label="Shelves">${all.map((x) => `<a href="#${slugify(x[0])}">${esc(x[0])}${czs(esc(x[1]))}</a>`).join('')}</nav>
+${PICKS.length > 2 ? `<section class="tp-picks tp-hide"><h2>Read one now</h2>${czs('Přečti si hned jeden')}<ul>${PICKS.map((n) => `<li><a href="${topicFile(n)}"><b>${esc((ART[n] || {}).title || 'When do I say \u201cI have been\u201d and when \u201cI was\u201d?')}</b><small>${esc(n)} \u00b7 ${READ[n]} min</small></a></li>`).join('')}</ul></section>` : ''}
+<p class="tp-none" id="tpn">No topic with that name. Try \u201Cpast\u201D or \u201Chotel\u201D, or <a href="all.html">see all exercises</a>.</p>
 ${secs.join('\n')}
 <p class="tp-by">By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join('')}<a href="all.html">All exercises</a></p>${script}</main>`);
   W('practice/topics.html', page);
@@ -1194,8 +1229,8 @@ for (const [name, info] of Object.entries(WS_MAN)) {
 ${czs('Pracovn\u00ed list ke sta\u017een\u00ed a vyti\u0161t\u011bn\u00ed zdarma. Bez \u0159e\u0161en\u00ed, studenti si odpov\u011bdi zkontroluj\u00ed ve cvi\u010den\u00edch n\u00ed\u017ee.')}
 <p><a class="wsbtn" href="${pdf}" download>Download for free (PDF)</a>${czs('St\u00e1hnout zdarma')}</p>
 <figure class="sp-fig"><a href="${png}"><img src="${png}" width="620" height="877" alt="${esc(name)} worksheet for ${esc(lvl)}: sentences to complete, from Lesson Follow Up"></a></figure>
-<h2>How to use it</h2><ol class="sp-steps"><li>Print the PDF on A4, or show it on the board.</li><li>Students complete part A (write the verb form) and part B (circle the right answer).</li><li>They check online with the exercises below. Free, no login, works on a phone.</li></ol>
-${pick.length ? `<h2>Practise the same grammar online</h2><ul>${pick.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> (${esc(EX[k].level)})</li>`).join('')}</ul>` : ''}
+<h2>How to use it</h2><ol class="sp-steps"><li>Print the PDF on A4, or show it on the board.</li><li>Students complete ${(ART[name] || {}).text ? 'the sentences with the words from the box, then circle the right answers' : 'part A (write the verb form) and part B (circle the right answer)'}.</li><li>They check online with the exercises below. Free, no login, works on a phone.</li></ol>
+${pick.length ? `<h2>Practise online</h2><ul>${pick.map((k) => `<li><a href="e/${k}.html">${esc(plain(EX[k].title))}</a> (${esc(EX[k].level)})</li>`).join('')}</ul>` : ''}
 <p>More: <a href="${hub}">all ${esc(name)} exercises and the rule</a> \u00b7 <a href="worksheets.html">other worksheets</a> \u00b7 <a href="topics.html">all topics</a></p>`;
   mkPage({ file, title: `${name} worksheet PDF \u00b7 free printable \u00b7 Lesson Follow Up`, desc: `Free printable ${name.toLowerCase()} worksheet (${lvl}), PDF for A4. Gap-fill and circle-the-answer sentences, no answers on the sheet, plus free online exercises to check.`, body, image: `${SITE}/assets/worksheets/${info.file}` });
   WSP.push({ name, file, png, lvl });

@@ -46,6 +46,21 @@ for (const f of fs.readdirSync(path.join(__dirname, '..', 'topics')).filter((x) 
   SETS.push({ slug, title: A.name, cz: A.cz, gapHead: W.gapHead, rule: W.rule, url: `practice/topic-${slug}.html`, fixed: { gaps: (W.gaps || []).map(([t, l]) => ({ t, l })), choices: (W.choices || []).map(([t, o, l]) => ({ t, o, l, c: o[0] })) } });
 }
 
+// 28 Dec 2026: articles written as text (tools/topics/NAME.txt): sentences come from the exercises of the topic, with the missing words in a box
+const PACKS = { 'Idioms': /idioms/i, 'Collocations': /collocations/i, 'Business English': /business english|negotiat/i, 'Accounting': /accounting and finance/i };
+for (const f of fs.readdirSync(path.join(__dirname, '..', 'topics')).filter((x) => /^[^_].*\.txt$/.test(x)).sort()) {
+  const A = require(path.join(__dirname, '..', 'topics', '_text.js')).parse(R('tools/topics/' + f), f, EX); if (!A._ws) throw new Error(f + ': "ws:" (the Remember box of the worksheet) is missing');
+  const slug = A.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''), re = PACKS[A.name], cz = A.cz || (R('tools/seo/build.js').match(new RegExp('(["\'])' + A.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\1: (["\'])(.*?)\\2')) || [])[3];
+  const skip = A._wsskip ? new RegExp(A._wsskip, 'i') : /(?!)/, gaps = [], choices = [], pairs = [], ok = (t) => !/img:|<|^\s*$/.test(t) && !skip.test(t);
+  for (const e of Object.values(EX)) {
+    if (!(re ? re.test(e.pack || '') || re.test(plain(e.title)) : plain(e.pack) === A.name) || !/^[ABC][12]$/.test(e.level)) continue;
+    if (e.type === 'gap') for (const i of e.items || []) { const a = [].concat(i.answer)[0] || '', t = i.text || ''; if (ok(t) && (t.match(/___/g) || []).length === 1 && t.length < 88 && a && !/\(/.test(t)) gaps.push({ t, l: e.level, a }); }
+    if (e.type === 'quiz') for (const i of e.items || []) { const o = i.options || []; if (!i.img && ok(i.q || '') && (i.q.match(/___/g) || []).length === 1 && i.q.length < 88 && o.join('').length < 56 && ok(o.join(' ') || ' ')) choices.push({ t: i.q, o, l: e.level, c: o[i.answer] }); }
+    if (e.type === 'match') for (const [w, m] of e.pairs || []) if (ok(w) && ok(m) && w.length < 28 && m.length < 70 && !/[.?!]$/.test(m) && !/[.?!,]$/.test(w)) pairs.push({ t: `___ = ${m}`, l: e.level, a: w });
+  }
+  SETS.push({ slug, title: A.name, cz: JSON.parse('"' + cz.replace(/"/g, '\\"') + '"'), rule: A._ws, url: `practice/topic-${slug}.html`, bank: true, fixed: { hand: A.wg.map(([t, a, l]) => ({ t, a, l })), gaps, choices, pairs } });
+}
+
 // 26 Dec 2026: Ondrej's review of the picked sentences. skip = drop (other tense, off the page's rule, ambiguous), add = hand-written replacements.
 const g = (t, l) => ({ t, l }), q = (t, o, l) => ({ t, o, l, c: o[0] });
 const FIX = {
@@ -63,6 +78,12 @@ const KEEP = JSON.parse(fs.readFileSync(path.join(__dirname, 'worksheet-keep.jso
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const hash = (str) => [...str].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 function collect(S) {
+  if (S.bank) { /* one use of every answer; sentences first, then word = meaning until there are seven */
+    const one = (arr, key) => arr.filter((x, i) => arr.findIndex((y) => String(y[key]).toLowerCase() === String(x[key]).toLowerCase()) === i), sp = (arr, n) => arr.length <= n ? arr : Array.from({ length: n }, (_, i) => arr[Math.floor(i * arr.length / n)]);
+    const choices = sp(one(S.fixed.choices, 't'), 5), n = 12 - choices.length, hand = S.fixed.hand.slice(0, n), gaps = [...hand, ...sp(one(S.fixed.gaps, 'a').filter((x) => !hand.some((y) => y.a.toLowerCase() === x.a.toLowerCase())), n - hand.length)];
+    if (gaps.length < n) gaps.push(...sp(one(S.fixed.pairs, 'a').filter((p) => !gaps.some((x) => x.a.toLowerCase() === p.a.toLowerCase())), n - gaps.length));
+    return { gaps, choices };
+  }
   if (S.fixed) return S.fixed;
   const gaps = [], choices = [];
   for (const [k, e] of Object.entries(EX)) {
@@ -97,14 +118,14 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
     if (S.legacy) { MAN[S.title] = { file: S.file, level: 'A1 to A2' }; continue; }
     const { gaps, choices } = collect(S);
     const spread = (arr, n) => arr.length <= n ? arr : Array.from({ length: n }, (_, i) => arr[Math.floor(i * arr.length / n)]);
-    const nG = Math.min(gaps.length, choices.length ? 7 : 12), g = spread(gaps, nG), ch = spread(choices, Math.min(choices.length, 12 - g.length));
-    const used = [...g, ...ch]; if (process.env.SHOW) { console.log('==', S.slug); g.forEach((x) => console.log(' G', x.l, x.t)); ch.forEach((x) => console.log(' Q', x.l, x.t, '|', x.o.join('/'), '=>', x.c)); } if (used.length < 8) { console.log('TOO FEW', S.title, used.length); continue; }
+    const nG = S.bank ? gaps.length : Math.min(gaps.length, choices.length ? 7 : 12), g = spread(gaps, nG), ch = spread(choices, Math.min(choices.length, 12 - g.length));
+    const used = [...g, ...ch]; if (process.env.SHOW) { console.log('==', S.slug); g.forEach((x) => console.log(' G', x.l, x.t)); ch.forEach((x) => console.log(' Q', x.l, x.t, '|', x.o.join('/'), '=>', x.c)); } if (used.length < (S.bank ? 6 : 8)) { console.log('TOO FEW', S.title, used.length); continue; }
     const ls = used.map((x) => LV.indexOf(x.l)); S.levelLabel = LV[Math.min(...ls)] === LV[Math.max(...ls)] ? LV[Math.min(...ls)] : LV[Math.min(...ls)] + '–' + LV[Math.max(...ls)];
     S.file = S.slug + '-worksheet.png'; S.level = S.levelLabel;
     let n = 0;
     const gapRows = g.map((x) => `<li><span class="n">${++n}</span><span>${esc(x.t).replace(/___/g, '<u></u>')}</span></li>`).join('');
     const chRows = ch.map((x) => { const o = x.o.slice(); const r = hash(x.t) % o.length; const rot = o.slice(r).concat(o.slice(0, r)); return `<li><span class="n">${++n}</span><span>${esc(x.t).replace(/___/g, '<u class="s"></u>')}<br><i>${rot.map((z) => esc(z)).join('  /  ')}</i></span></li>`; }).join('');
-    const parts = (g.length ? `<h2>${ch.length ? 'A · ' : ''}${esc(S.gapHead || 'Write the correct form of the verb in brackets.')}</h2><ol>${gapRows}</ol>` : '') + (ch.length ? `<h2 style="margin-top:22px">${g.length ? 'B · ' : ''}Circle the correct answer.</h2><ol>${chRows}</ol>` : '');
+    const parts = (g.length ? `<h2>${ch.length ? 'A · ' : ''}${esc(S.bank ? 'Write the words from the box.' : S.gapHead || 'Write the correct form of the verb in brackets.')}</h2>${S.bank ? `<p class="bank">${g.map((x) => x.a).sort((a, b) => a.localeCompare(b, 'en')).map(esc).join(' &nbsp;·&nbsp; ')}</p>` : ''}<ol>${gapRows}</ol>` : '') + (ch.length ? `<h2 style="margin-top:22px">${g.length ? 'B · ' : ''}Circle the correct answer.</h2><ol>${chRows}</ol>` : '');
     const html = `<!doctype html><meta charset="utf-8"><style>
       *{box-sizing:border-box}body{margin:0;width:1240px;height:1754px;background:#FBF5E6;color:#0E1A33;font:28px/1.35 "DM Sans",Inter,Arial,sans-serif;padding:84px 96px;position:relative}
       .top{display:flex;justify-content:space-between;align-items:center;font:700 26px Georgia,serif;color:#6B4A31}.top b{color:#C9A45C;font-style:italic}
@@ -113,9 +134,10 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
       .box{background:#F3E7C6;border:2px solid #D9B968;border-radius:18px;padding:18px 26px;margin:20px 0 30px;font-size:26px}
       .name{display:flex;gap:40px;font-size:24px;color:#6B4A31;margin-bottom:26px}.name span{flex:1;border-bottom:2px solid #C9A45C;padding-bottom:2px}
       h2{font-size:28px;margin:0 0 14px}ol{list-style:none;padding:0;margin:0}li i{font-size:25px;color:#6B4A31;font-style:normal;font-weight:600}li{display:flex;gap:18px;padding:10px 0;border-bottom:1.5px dashed #D9C79A}
+      .bank{margin:0 0 8px;font-weight:700;font-size:25px;border:2px dashed #C9A45C;border-radius:14px;padding:12px 18px}${S.bank ? 'h1{font-size:62px;margin-top:30px}li{padding:7px 0}.box{margin:14px 0 20px;padding:14px 24px}h2{margin-bottom:8px}.name{margin-bottom:18px}' : ''}
       .n{flex:none;width:44px;height:44px;border-radius:50%;background:#0E1A33;color:#F5C842;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:24px}
       u.s{width:70px}u{display:inline-block;width:190px;border-bottom:3px solid #0E1A33;text-decoration:none;margin:0 4px}
-      .foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;font-size:21px;color:#6B4A31;border-top:2px solid #D9B968;padding-top:18px}</style>
+      .foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;font-size:20px;white-space:nowrap;color:#6B4A31;border-top:2px solid #D9B968;padding-top:18px}</style>
       <div class="top"><span>Lesson <b>Follow</b> Up</span><span>Free English worksheet</span></div>
       <h1>${esc(S.title)}<span class="lv">${S.level.replace('-','–')}</span></h1><p class="cz">${esc(S.cz)}</p>
       <div class="box"><b>Remember:</b> ${esc(S.rule)}</div>
@@ -123,6 +145,7 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
       ${parts}
       <div class="foot"><span>Practise online, free: lessonfollowup.com/${S.url}</span><span>© Ondřej Veverka</span></div>`;
     const pg = await b.newPage({ viewport: { width: 1240, height: 1754 } }); await pg.setContent(html); await pg.waitForTimeout(300);
+    if (S.bank) { /* the last sentences go when the page is too full; the box follows */ await pg.evaluate(() => { const foot = document.querySelector('.foot'), ols = () => [...document.querySelectorAll('ol')]; while (ols().at(-1).getBoundingClientRect().bottom > foot.getBoundingClientRect().top - 12) ols().at(-1).lastElementChild.remove(); }); }
     await pg.screenshot({ path: path.join(ROOT, 'assets', 'worksheets', S.file) }); await pg.pdf({ path: path.join(ROOT, 'assets', 'worksheets', S.file.replace('.png', '.pdf')), width: '1240px', height: '1754px', printBackground: true, pageRanges: '1' }); await pg.close(); MAN[S.title] = { file: S.file, level: S.level.replace('–', ' to ') }; console.log(S.file, g.length, 'gaps', ch.length, 'choices', S.level);
   }
   await b.close();

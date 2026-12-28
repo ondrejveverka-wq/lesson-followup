@@ -26,3 +26,27 @@ Facts are checked in two rounds against different sources (a grammar book, then 
 After a change: `ONLY=used-to node tools/seo/worksheet.js`, then the three builds in CLAUDE.md.
 
 `chart` also gets `plainTbl`: the same table, but the first column is an example, not a bold label.
+## Articles as plain text (`NAME.txt`)
+
+Topics that are not grammar are written as plain text. `_text.js` turns them into the page; the build stops when a link is wrong or fewer than three exercises are linked. English comes first, Czech after ` ~ ` (in headings and questions after ` || `).
+
+```
+topic: Shopping                       the topic exactly as in the exercises
+title: From “just looking” to …       the line under the name, also shown in the library
+lead: English intro. ~ Český úvod.
+ws: The Remember box of the worksheet.
+wg: I’m just ___, thanks. | looking | A2     own sentence for the worksheet (any number)
+wsskip: word|word                     worksheet items to leave out
+see: Hotel stay; Spelling and numbers  Read next (semicolons)
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries     where the facts were checked (list in _text.js)
+
+## Heading || Nadpis
+A paragraph with **bold** and [[exercise-slug|a link to an exercise]]. ~ Česky.
+| Head | Head                         a table, first row is the head
+| cell ~ česky | cell
+> Waiter: Are you ready to order? ~ Máte vybráno?      a conversation
+! wrong → right ~ proč                a typical mistake
+? Question? || Answer. ~ Otázka? || Odpověď.
+```
+
+`_shelves.js` puts every topic on a shelf of the library (`practice/topics.html`) and draws its picture. Look: `practice/article.css`.
