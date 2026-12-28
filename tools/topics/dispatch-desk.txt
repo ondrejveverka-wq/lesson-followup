@@ -43,6 +43,6 @@ Now try [[dispatch-quiz|the right phrase for the situation]] and [[dispatch-gap|
 ! I call because of the shipment. → I’m calling about the shipment. ~ Volám právě teď, proto I’m calling. A „kvůli“ je tady about.
 ! We load now the pallets. → We are loading the pallets now. ~ Děje se to teď a now patří na konec.
 ! The goods is ready. → The goods are ready. ~ Goods je v angličtině množné číslo.
-? Is it a truck or a lorry? || Both. Truck is American and is common in international business, lorry is British. ~ Je to truck, nebo lorry? || Obojí. Truck je americky a běžně se používá v mezinárodním obchodě, lorry je britsky.
+? Is it a truck or a lorry? || Both. Lorry is British. Truck is the usual word in America, and you will hear it in Britain too. ~ Je to truck, nebo lorry? || Obojí. Lorry je britsky. Truck je běžné v Americe, ale uslyšíš ho i v Británii.
 ? What is the difference between shipment and delivery? || A shipment is the goods that travel. A delivery is the moment they arrive, or the goods that arrive. ~ Jaký je rozdíl mezi shipment a delivery? || Shipment je zboží, které někam jede. Delivery je doručení, nebo zboží, které dorazilo.
 ? What does ETA mean? || Estimated time of arrival: the time when you expect the truck. ~ Co znamená ETA? || Odhadovaný čas příjezdu.
