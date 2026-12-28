@@ -22,11 +22,11 @@
   /* 26 Dec 2026: Czech help for every text that is not an exercise sentence (menus, buttons, tables, teacher page...). Loaded only when the switch is on. */
   function loadCz() {
     if (window.LF_CZ_LOADING) return; window.LF_CZ_LOADING = 1;
-    ['cz-ui-common.js?v=e327463b', 'cz-ui-teacher.js?v=a3f53069', 'cz-ui-catalog.js?v=c25a17f1', 'cz-ui-roads.js?v=26ac83cf', 'cz-ui-prose.js?v=7ad9bb46'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=b4fd34ec'] : []).concat(/\/(tool-)?(privacy|terms)\.html$/.test(location.pathname) ? ['cz-ui-legal.js?v=45ad9d3d'] : []).concat(['cz-ui-more.js?v=f425e0d1', 'cz-dom.js?v=5042daea']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
+    ['cz-ui-common.js?v=26fed579', 'cz-ui-teacher.js?v=2d1718ee', 'cz-ui-catalog.js?v=c25a17f1', 'cz-ui-roads.js?v=26ac83cf', 'cz-ui-prose.js?v=7ad9bb46'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=b4fd34ec'] : []).concat(/\/(tool-)?(privacy|terms)\.html$/.test(location.pathname) ? ['cz-ui-legal.js?v=9e2c8087'] : []).concat(['cz-ui-more.js?v=05c039c6', 'cz-dom.js?v=5042daea']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
   }
   if (czOn()) loadCz();
   /* a homework result that could not be sent (no signal) waits in this browser: teacher.js sends it, so load it on any page the student opens next */
-  try { if (/^\[\{/.test(localStorage.getItem('lf-pending') || '')) window.addEventListener('load', function () { if (window.lfTeacher) return; var x = document.createElement('script'); x.src = R + 'assets/teacher.js?v=f282d6bc'; document.head.append(x); }); } catch (e) {}
+  try { if (/^\[\{/.test(localStorage.getItem('lf-pending') || '')) window.addEventListener('load', function () { if (window.lfTeacher) return; var x = document.createElement('script'); x.src = R + 'assets/teacher.js?v=df9375b1'; document.head.append(x); }); } catch (e) {}
   new MutationObserver(function () { if (document.documentElement.classList.contains('cz-on')) loadCz(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   (function () { var c = document.createElement('style'); c.textContent = '.lfcz{display:none}html.cz-on .lfcz{display:block;color:#7a5a2c;font-size:.93em;margin:2px 0 8px}html.cz-on li>.lfcz{margin-top:3px}html.ecb-night.cz-on .lfcz,html.cz-on.ecb-night .lfcz{color:#d9b968}'; document.head.append(c); })();
   var cols = [

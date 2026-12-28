@@ -2,6 +2,8 @@
    Without an account: days practised, saved words and mistakes live in this browser. This file asks the browser to keep them
    (navigator.storage.persist) and counts lessons, the level test and games too, so the streak does not drop on a day you did practise.
    With a free Google sign-in (student account): the same data is also kept on the server and merged on every device.
+   A signed-in teacher's own practice is kept the same way (29 Dec 2026), without the student parts (class name, homework page).
+   Test: node tools/streak-test.mjs
    Only days, saved words and mistake names are stored, no answers. Window API: lfSync.tick(), lfSync.changed(), lfSync.mount(el). */
 (function () {
   'use strict';
@@ -14,6 +16,7 @@
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function jget(k, d) { try { var v = JSON.parse(get(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
   function dkey(t) { var d = new Date(t); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function noon() { return new Date().setHours(12, 0, 0, 0); } /* days are counted back from noon: from just after midnight a 23-hour day (summer time) would be skipped */
   function uniq(a) { var o = {}; a.forEach(function (x) { o[x] = 1; }); return Object.keys(o).sort(); }
   function keep(a) { var o = {}, r = []; a.forEach(function (x) { if (!o[x]) { o[x] = 1; r.push(x); } }); return r; }
   /* the newest 600; the marks of the learning roads (practice/road.js) always stay */
@@ -21,7 +24,7 @@
   function days() { var d = jget('lf-days', []); return Array.isArray(d) ? d : []; }
   function run(ds) { /* consecutive days ending today or yesterday */
     var o = {}; ds.forEach(function (x) { o[x] = 1; });
-    var t = Date.now(), n = 0; if (!o[dkey(t)]) t -= 864e5;
+    var t = noon(), n = 0; if (!o[dkey(t)]) t -= 864e5;
     while (o[dkey(t)]) { n++; t -= 864e5; }
     return n;
   }
@@ -33,20 +36,27 @@
     if (ds.indexOf(today) < 0) {
       ds.push(today); set('lf-days', JSON.stringify(uniq(ds).slice(-400)));
       var s = jget('lf-streak', { n: 0, last: '' }), gap = s.last ? Math.round((new Date(today) - new Date(s.last)) / 864e5) : 99;
-      s.n = Math.max(run(ds), gap <= 1 ? s.n + 1 : 1); s.last = today; set('lf-streak', JSON.stringify(s)); /* never lowers an older streak that is longer than the days kept */
+      s.n = Math.max(run(ds), gap === 0 ? s.n : gap === 1 ? s.n + 1 : 1); s.last = today; set('lf-streak', JSON.stringify(s)); /* never lowers an older streak that is longer than the days kept */
     }
     persist(); changed();
   }
 
   /* ---------- account ---------- */
   function acct() { return jget(KEY, null); }
+  /* whose account the progress is saved to: the student's, or else the signed-in teacher's (same Google id, same place on the server) */
+  function who() {
+    var a = acct(); if (a && a.token) return a;
+    var t = jget('lf-teacher', null); if (!t || !t.token || !t.teacher || !t.teacher.email) return null;
+    var id = idOf(t.teacher.email), was = get('lf-owner');
+    return was && was !== id ? null : { token: t.token, teacher: id }; /* somebody else's progress in this browser stays out of the teacher's account */
+  }
   function api(path, o) {
-    o = o || {}; var a = acct(), h = {};
+    o = o || {}; var a = who(), h = {};
     if (a && a.token) h.Authorization = 'Bearer ' + a.token;
     if (o.body) h['Content-Type'] = 'application/json';
-    return fetch(API + path, { method: o.method || 'GET', headers: h, body: o.body ? JSON.stringify(o.body) : undefined }).then(function (r) {
+    return fetch(API + path, { method: o.method || 'GET', headers: h, body: o.body ? JSON.stringify(o.body) : undefined, keepalive: !!o.keepalive }).then(function (r) {
       return r.json().catch(function () { return {}; }).then(function (j) {
-        if (r.status === 401 && a) { try { localStorage.removeItem(KEY); } catch (e) {} paintAll(); }
+        if (r.status === 401 && a && !a.teacher) { try { localStorage.removeItem(KEY); } catch (e) {} paintAll(); }
         if (!r.ok) throw new Error(j.error || 'Something went wrong.');
         return j;
       });
@@ -56,7 +66,14 @@
   /* Word Drill progress travels compactly: word -> [beans, due day] */
   function drillOut() { var o = {}, d = jget('lf-drill', {}); Object.keys(d).slice(0, 1200).forEach(function (k) { if (d[k] && d[k].n) o[k] = [d[k].n, Math.floor((d[k].t || 0) / 864e5)].concat(d[k].u ? [d[k].u] : []); }); return o; }
   function drillIn(o) { var d = {}; Object.keys(o || {}).forEach(function (k) { var v = o[k]; if (Array.isArray(v)) { d[k] = { n: v[0], t: v[1] * 864e5 }; if (v[2]) d[k].u = v[2]; } }); return d; }
-  function local() { return { drill: drillOut(), days: days(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '', done: jget('lf-done', []), gone: jget('lf-gone', {}) || {}, my: get('lf-my') || '', level: levelOut() }; }
+  /* the days, with those that only the streak number remembers (browsers used before 26 Dec 2026 did not keep every day) */
+  function allDays() {
+    var ds = days(), s = jget('lf-streak', null); if (!s || !/^\d{4}-\d\d-\d\d$/.test(s.last || '')) return ds;
+    var t = new Date(s.last + 'T12:00:00').getTime(), add = []; for (var i = 0; i < Math.min(s.n || 0, 400); i++) add.push(dkey(t - i * 864e5));
+    return uniq(ds.concat(add)).slice(-400);
+  }
+  function local() { var o = mine(), w = who(); if (w && w.teacher) { o.who = {}; o.my = ''; o.name = ''; } return o; } /* a teacher is not a student of a class */
+  function mine() { return { drill: drillOut(), days: allDays(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '', done: jget('lf-done', []), gone: jget('lf-gone', {}) || {}, my: get('lf-my') || '', level: levelOut() }; }
   function levelOut() { var l = get('lf-level') || ''; return /^(A1|A2|B1|B2|C1)$/.test(l) ? [l, +get('lf-level-at') || 1] : null; } /* the level from the level test; the later test wins */
   function laterLevel(a, b) { return !a ? b || null : !b ? a : b[1] > a[1] ? b : a; }
   /* same rules as mergeData on the server (teacher-worker/src/learners.js): the later change of a word wins, and what was removed on purpose stays removed */
@@ -72,12 +89,13 @@
   }
   var busy = false, timer = 0, more = false, lastOk = false;
   function sync() {
-    if (!acct()) return Promise.resolve(false);
+    var me = who(); if (!me) return Promise.resolve(false);
     if (busy) { more = true; return Promise.resolve(false); } /* something changed while a save was running: save once more after it */
-    busy = true; lastOk = false;
+    busy = true; lastOk = false; clearTimeout(timer); var mark = get('lf-unsaved');
     return api('/learner/data').then(function (r) {
       var mine = local(), m = merge(mine, r.data || {});
-      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(mine.days)) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length || m.done.length !== (mine.done || []).length || Object.keys(m.drill).length !== Object.keys(mine.drill).length || (m.level || [])[0] !== (mine.level || [])[0];
+      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(days())) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length || m.done.length !== (mine.done || []).length || Object.keys(m.drill).length !== Object.keys(mine.drill).length || (m.level || [])[0] !== (mine.level || [])[0];
+      if (me.teacher) { set('lf-owner', me.teacher); m.who = {}; m.my = ''; m.name = ''; }
       if (m.level) { set('lf-level', m.level[0]); set('lf-level-at', String(m.level[1])); }
       Object.keys(m.who).forEach(function (g) { if (!get('lf-who-' + g)) set('lf-who-' + g, JSON.stringify(m.who[g])); });
       if (m.name && !get('lf-name')) set('lf-name', m.name);
@@ -86,13 +104,28 @@
       set('lf-days', JSON.stringify(m.days)); set('lf-words', JSON.stringify(m.words)); set('lf-mistakes', JSON.stringify(m.mistakes));
       var s = jget('lf-streak', { n: 0, last: '' }), n = run(m.days);
       if (n > s.n || !s.last) { s.n = n; s.last = m.days[m.days.length - 1] || ''; set('lf-streak', JSON.stringify(s)); }
-      return api('/learner/data', { method: 'PUT', body: { data: m } }).then(function () { lastOk = true; return changedLocal; });
+      return api('/learner/data', { method: 'PUT', body: { data: m } }).then(function () { lastOk = true; if (get('lf-unsaved') === mark) drop('lf-unsaved'); return changedLocal; });
     }).catch(function () { return false; }).then(function (ch) { busy = false; if (more) { more = false; changed(); } return ch; });
   }
-  function changed() { if (!ACCOUNTS || !acct()) return; clearTimeout(timer); timer = setTimeout(sync, 2500); }
+  function drop(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  /* lf-unsaved stays until the server has it, so a page closed too early or a lost connection is made good on the next page */
+  function changed() { if (!ACCOUNTS || !who()) return; set('lf-unsaved', Date.now() + '-' + Math.random()); clearTimeout(timer); timer = setTimeout(sync, 2500); }
+  /* the page is being left: send what is not saved yet, now (the server puts it together with the rest) */
+  function flush() { if (!ACCOUNTS || !get('lf-unsaved') || !who()) return; var mark = get('lf-unsaved'); api('/learner/data', { method: 'PUT', body: { data: local() }, keepalive: true }).then(function () { if (get('lf-unsaved') === mark) drop('lf-unsaved'); }).catch(function () {}); }
+  /* opening or coming back to a page: get what the other devices have saved */
+  function refresh(ev) {
+    var shows = document.querySelector('.progrow, #acc'); /* a page that shows the streak asks again after 5 seconds, the others after a minute */
+    if (!ACCOUNTS || !who() || (Date.now() - (+get('lf-synced') || 0) < (shows ? 5000 : 60000) && !get('lf-unsaved'))) return;
+    set('lf-synced', String(Date.now()));
+    sync().then(function (ch) {
+      if (!ch || !document.querySelector(ev ? '.progrow, #acc' : '.progrow, #acc, .rvbox')) return; /* asked now, because the streak card may have been drawn meanwhile */ /* never in the middle of a review */
+      try { if (Date.now() - (+sessionStorage.getItem('lf-redrawn') || 0) < 60000) return document.dispatchEvent(new CustomEvent('lf-progress')); sessionStorage.setItem('lf-redrawn', String(Date.now())); } catch (e) { return; }
+      location.reload();
+    });
+  }
 
   /* One computer, two students (a school PC): the first one's words, streak and name on the class list must not flow into the second one's account. */
-  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-owner', 'lf-road-off', 'lf-road-mail'];
+  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-unsaved', 'lf-owner', 'lf-road-off', 'lf-road-mail', 'lf-prac', 'lf-prac-on'];
   function forget() { try { MINE.forEach(function (k) { localStorage.removeItem(k); }); Object.keys(localStorage).forEach(function (k) { if (k.indexOf('lf-who-') === 0 || k.indexOf('lf-pl-') === 0) localStorage.removeItem(k); }); sessionStorage.removeItem('lf-hw-cache'); } catch (e) {} }
   function idOf(email) { var h = 5381; String(email || '').toLowerCase().split('').forEach(function (c) { h = ((h * 33) ^ c.charCodeAt(0)) >>> 0; }); return h.toString(36); } /* not the address itself */
 
@@ -130,8 +163,8 @@
       api('/learner/auth', { method: 'POST', body: { credential: r.credential } }).then(function (j) {
         var id = idOf(j.learner && j.learner.email), was = get('lf-owner'); if (was && was !== id) forget(); set('lf-owner', id);
         set(KEY, JSON.stringify({ token: j.token, name: (j.learner && j.learner.name) || '' }));
-        paintAll(); try { document.dispatchEvent(new CustomEvent('lf-signed-in')); } catch (e) {}
-        return sync().then(function (ch) { if (ch || /\/(account|login|index)?(\.html)?$/.test(location.pathname)) location.reload(); }); /* the progress pages are drawn again with the account's data */
+        paintAll(); var stay = false; try { stay = !document.dispatchEvent(new CustomEvent('lf-signed-in', { cancelable: true })); } catch (e) {} /* whoever cancels it (account-pop.js) keeps the page as it is */
+        return sync().then(function (ch) { if (stay) return; if (ch || /\/(account|login|index)?(\.html)?$/.test(location.pathname)) location.reload(); }); /* the progress pages are drawn again with the account's data */
       }).catch(function (e) { slot.textContent = e.message; });
     } });
     google.accounts.id.renderButton(slot, { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill' });
@@ -162,15 +195,41 @@
   /* a finished exercise: kept as "slug|day" for the chart by level (no answers) */
   function doneLog(slug) { var d = jget('lf-done', []), k = slug + '|' + dkey(Date.now()); if (d.indexOf(k) < 0) { d.push(k); set('lf-done', JSON.stringify(trimDone(d))); changed(); } }
 
-  window.lfSync = { homework: homework, hwDone: hwDone, hwLink: hwLink, doneLog: doneLog, learner: acct, tick: tick, changed: changed, mount: mount, sync: sync, signedIn: function () { return !!acct(); } };
+  /* Exercises finished WITHOUT a homework link also reach the teacher (29 Dec 2026): only the name of the exercise and the day.
+     Only when this browser knows which student it is (a homework link, the class list or the personal page), or when the student presses Send and typed a name.
+     They wait in lf-prac until the server has them, so no signal means nothing is lost. */
+  function whoIds() { var w = whoAll(), o = []; Object.keys(w).forEach(function (k) { if (o.indexOf(w[k].sid) < 0) o.push(w[k].sid); }); return o.slice(0, 5); }
+  function myTok() { var t = get('lf-my') || ''; return /^[a-z0-9]{20}$/.test(t) ? t : ''; }
+  function known() { return !!(whoIds().length || myTok()); }
+  function pracList() { var a = jget('lf-prac', []); return Array.isArray(a) ? a : []; }
+  function setPrac(a) { try { if (a.length) set('lf-prac', JSON.stringify(a.slice(-200))); else localStorage.removeItem('lf-prac'); } catch (e) {} }
+  function practised(slug, name) {
+    if ((jget('lf-teacher', null) || {}).token) return; /* a teacher trying exercises is not a student */
+    var it = { ex: slug, day: dkey(Date.now()) };
+    if (known()) { if (name) return; /* already counted when it was finished */ it.sids = whoIds(); it.my = myTok(); } else if (name) it.name = String(name).slice(0, 60); else return;
+    var a = pracList(), k = JSON.stringify(it); if (!a.some(function (x) { return JSON.stringify(x) === k; })) { a.push(it); setPrac(a); }
+    sendPrac();
+  }
+  var pracBusy = false;
+  function sendPrac() {
+    var a = pracList().slice(0, 50); if (!a.length || pracBusy || navigator.onLine === false) return; pracBusy = true;
+    fetch(API + '/practice', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: a }), keepalive: true }).then(function (r) {
+      pracBusy = false; if (!r.ok && r.status !== 400) return; /* busy, or a server that does not know this yet: keep them for later */
+      var sent = a.map(function (x) { return JSON.stringify(x); }), left = pracList().filter(function (x) { return sent.indexOf(JSON.stringify(x)) < 0; }); setPrac(left); if (left.length) sendPrac();
+      return r.json().then(function (j) { if (j && 'counted' in j) set('lf-prac-on', j.counted ? '1' : ''); });
+    }).catch(function () { pracBusy = false; });
+  }
+  window.addEventListener('online', sendPrac); setTimeout(sendPrac, 2000);
+
+  window.lfSync = { practised: practised, teacherSees: function () { return known() && get('lf-prac-on') === '1'; }, homework: homework, hwDone: hwDone, hwLink: hwLink, doneLog: doneLog, learner: acct, tick: tick, changed: changed, mount: mount, sync: sync, signedIn: function () { return !!acct(); } };
   try { document.dispatchEvent(new CustomEvent('lfsync-ready')); } catch (e) {}
   persist();
   function boot() {
     [].slice.call(document.querySelectorAll('.pg-acct')).forEach(mount);
-    if (ACCOUNTS && acct()) {
-      var last = +get('lf-synced') || 0;
-      if (Date.now() - last > 60000) { set('lf-synced', String(Date.now())); sync().then(function (ch) { if (ch && document.querySelector('.progrow, .rvbox')) location.reload(); }); }
-    }
+    refresh();
   }
+  window.addEventListener('pagehide', flush);
+  window.addEventListener('online', refresh);
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') flush(); else refresh(true); });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
