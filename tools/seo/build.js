@@ -1233,6 +1233,10 @@ ${czs('Postup: p\u0159ihlaste se jako u\u010ditel, vyberte kv\u00edz (cvi\u010de
   mkPage({ file: 'share.html', title: 'Share kit (private) \u00b7 Lesson Follow Up', desc: 'Private page with tagged share links and draft texts.', body, noindex: true });
 }
 for (const f of fs.readdirSync(path.join(ROOT, 'practice'))) if (/^(level|type|topic)-.*\.html$/.test(f) && !keepH.has(f)) fs.unlinkSync(path.join(ROOT, 'practice', f));
+/* Topic pages that got a new name: the old address leads to the new one. */
+for (const [from, to] of [['topic-advanced-grammar.html', 'topic-inversion-and-cleft-sentences.html']]) if (!keepH.has(from) && keepH.has(to)) W('practice/' + from, `<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>This page has moved \u00b7 Lesson Follow Up</title><meta name="robots" content="noindex"><link rel="canonical" href="https://lessonfollowup.com/practice/${to}"><meta http-equiv="refresh" content="0; url=${to}"></head><body><p>This page has moved: <a href="${to}">go to the new page</a>.</p></body></html>
+`);
 
 /* ---------- 4. sitemap.xml ---------- */
 const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/about.html', 'practice/all.html', 'practice/worksheets.html', 'practice/quiz-live.html', 'practice/teachers.html', ...WSP.map((w) => 'practice/' + w.file), 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));

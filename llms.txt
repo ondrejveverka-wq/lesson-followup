@@ -41,7 +41,7 @@ Good to know:
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 11 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 11 exercises.
 - [Make or do exercises](https://lessonfollowup.com/practice/topic-make-or-do.html): 5 exercises.
-- [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 16 exercises.
+- [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 14 exercises.
 - [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 10 exercises.
 - [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 25 exercises.
 - [Questions exercises](https://lessonfollowup.com/practice/topic-questions.html): 8 exercises.
@@ -72,6 +72,7 @@ Good to know:
 - [Articles exercises](https://lessonfollowup.com/practice/topic-articles.html): 11 exercises.
 - [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 46 exercises.
 - [Verbs with -ing or to exercises](https://lessonfollowup.com/practice/topic-verbs-with-ing-or-to.html): 7 exercises.
+- [Wishes exercises](https://lessonfollowup.com/practice/topic-wishes.html): 4 exercises.
 - [C1 Speaking: Linking & Interaction exercises](https://lessonfollowup.com/practice/topic-c1-speaking-linking-interaction.html): 4 exercises.
 - [Picture Practice exercises](https://lessonfollowup.com/practice/topic-picture-practice.html): 11 exercises.
 - [Present perfect continuous exercises](https://lessonfollowup.com/practice/topic-present-perfect-continuous.html): 6 exercises.
@@ -88,10 +89,13 @@ Good to know:
 - [So, such, too, enough exercises](https://lessonfollowup.com/practice/topic-so-such-too-enough.html): 4 exercises.
 - [Question tags exercises](https://lessonfollowup.com/practice/topic-question-tags.html): 6 exercises.
 - [There is, there are exercises](https://lessonfollowup.com/practice/topic-there-is-there-are.html): 4 exercises.
+- [Have something done exercises](https://lessonfollowup.com/practice/topic-have-something-done.html): 4 exercises.
+- [Used to exercises](https://lessonfollowup.com/practice/topic-used-to.html): 4 exercises.
 - [Collocations exercises](https://lessonfollowup.com/practice/topic-collocations.html): 9 exercises.
 - [Speaking prompts exercises](https://lessonfollowup.com/practice/topic-speaking-prompts.html): 7 exercises.
 - [Say, tell, speak, talk exercises](https://lessonfollowup.com/practice/topic-say-tell-speak-talk.html): 4 exercises.
 - [False friends exercises](https://lessonfollowup.com/practice/topic-false-friends.html): 4 exercises.
+- [Inversion and cleft sentences exercises](https://lessonfollowup.com/practice/topic-inversion-and-cleft-sentences.html): 7 exercises.
 - [Business English exercises](https://lessonfollowup.com/practice/topic-business-english.html): 21 exercises.
 - [Listening: true stories exercises](https://lessonfollowup.com/practice/topic-listening-true-stories.html): 8 exercises.
 - [Word Drill exercises](https://lessonfollowup.com/practice/topic-word-drill.html): 25 exercises.
@@ -115,7 +119,6 @@ Good to know:
 - [What's happening now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-now.html): 4 exercises.
 - [Is the truck ready? exercises](https://lessonfollowup.com/practice/topic-is-the-truck-ready.html): 8 exercises.
 - [What's happening right now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html): 13 exercises.
-- [Advanced grammar exercises](https://lessonfollowup.com/practice/topic-advanced-grammar.html): 4 exercises.
 - [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
 ## Digital lessons

@@ -400,9 +400,9 @@ const ADD = {
     description: 'Past forms that talk about now: it’s time, as if, if only, suppose, suggest that…',
     items: [
       { q: "It's high time we ___ home.", options: ['went', 'go', 'will go'], answer: 0, explain: "It's (high) time + past simple." },
-      { q: 'The doctor suggested that he ___ less salt.', options: ['eat', 'will eat', 'ate'], answer: 0, explain: 'suggest / insist / recommend that + base form (formal).' },
+      { q: 'The doctor suggested that he ___ less salt.', options: ['eat', 'to eat', 'eating'], answer: 0, explain: 'suggest / insist / recommend that + base form (formal).' },
       { q: 'He talks as if he ___ the boss.', options: ['were', 'is being', 'will be'], answer: 0 },
-      { q: 'It is essential that every student ___ the form.', options: ['sign', 'signed', 'will sign'], answer: 0 },
+      { q: 'It is essential that every student ___ the form.', options: ['sign', 'to sign', 'signing'], answer: 0 },
       { q: 'If only I ___ more time!', options: ['had', 'have', 'will have'], answer: 0 },
       { q: 'I wish you ___ stop interrupting me.', options: ['would', 'will', 'did'], answer: 0, explain: 'wish + would = this annoys me.' },
       { q: 'I wish I ___ to the party. Everyone says it was great.', options: ['had gone', 'went', 'would go'], answer: 0 },
