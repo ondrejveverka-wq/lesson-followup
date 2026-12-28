@@ -9,7 +9,22 @@
    ROAD_MAILS in wrangler.toml switches everything off (anything but "1"). */
 const DAY = 86400;
 /* only these topics, so nobody can put their own words into an e-mail. The key is the name in the page address: topic-<key>.html */
-export const ROAD_TOPICS = { "past-simple": "Past simple" };
+export const ROAD_TOPICS = {
+  "past-simple": "Past simple",
+  "present-simple": "Present simple",
+  "the-verb-be": "The verb be",
+  "present-perfect": "Present perfect",
+  "past-continuous": "Past continuous",
+  "future-forms": "Future forms",
+  "modal-verbs": "Modal verbs",
+  "conditionals": "Conditionals",
+  "passive-voice": "Passive voice",
+  "articles": "Articles",
+  "prepositions": "Prepositions",
+  "comparatives-and-superlatives": "Comparatives and superlatives",
+  "much-many-some-any": "Much, many, some, any",
+  "linking-words": "Linking words",
+};
 const STOP_PAGE = "/stop.html?t=";
 const hex = (b) => [...b].map((x) => x.toString(16).padStart(2, "0")).join("");
 const sha256 = async (s) => hex(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s))));
@@ -62,11 +77,11 @@ export async function handleRoads(req, env, p, M, h) {
 }
 
 function letter(site, r) {
-  const name = ROAD_TOPICS[r.topic], first = r.step === 0, low = name.toLowerCase();
+  const name = ROAD_TOPICS[r.topic], first = r.step === 0;
   const link = `${site}/practice/topic-${r.topic}.html?road=${first ? 3 : 4}&m=${r.id}`;
   return { subject: first ? `${name}: two short exercises for today` : `${name}: the last two exercises`,
-    text: `Hello,\n\n${first ? `you learned the ${low} on Lesson Follow Up a few days ago. Two short exercises are ready for you. They help you remember it.` : `two more short exercises are ready for you. After them the topic ${low} is completed.`}\n\n${link}\n\n` +
-      `Dobrý den,\n\n${first ? `před pár dny jste se na Lesson Follow Up učili ${low}. Čekají na vás dvě krátká cvičení, díky kterým si to líp zapamatujete.` : `čekají na vás další dvě krátká cvičení. Po nich máte téma ${low} hotové.`} Odkaz je nahoře.\n\nOndřej Veverka\nlessonfollowup.com\n\n----\n` +
+    text: `Hello,\n\n${first ? `a few days ago you started the topic "${name}" on Lesson Follow Up. Two short exercises are ready for you. They help you remember it.` : `two more short exercises are ready for you. After them the topic "${name}" is completed.`}\n\n${link}\n\n` +
+      `Dobrý den,\n\n${first ? `před pár dny jste na Lesson Follow Up začali téma „${name}“. Čekají na vás dvě krátká cvičení, díky kterým si to líp zapamatujete.` : `čekají na vás další dvě krátká cvičení. Po nich máte téma „${name}“ hotové.`} Odkaz je nahoře.\n\nOndřej Veverka\nlessonfollowup.com\n\n----\n` +
       `You get this e-mail because you asked for it on the page. ${first ? "One more comes in three days, then nothing else." : "This is the last one."}\nStop these e-mails / Zrušit tyto e-maily: ${site}${STOP_PAGE}${r.id}` };
 }
 
