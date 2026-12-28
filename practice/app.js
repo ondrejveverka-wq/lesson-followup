@@ -498,7 +498,7 @@ function runDialogue(ex, stage, h) {
   const gaps = [];
   ex.lines.forEach(([who, text]) => {
     const line = el('div', 'dline');
-    line.append(el('span', 'who who-' + String(who).toLowerCase().replace(/[^a-z]/g, ''), who));
+    line.append(el('span', (String(who).length > 2 ? 'who who-long who-' : 'who who-') + String(who).toLowerCase().replace(/[^a-z]/g, ''), who));
     const p = el('p', 'dtext');
     text.split(/(\{[^}]*\})/).forEach((part) => {
       const m = part.match(/^\{([^}]*)\}$/);
