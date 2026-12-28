@@ -127,6 +127,36 @@ const ADD = {
       { q: 'Eva should see a doctor, ___?', options: ["shouldn't she", "doesn't she", "won't she"], answer: 0 },
     ],
   },
+  'too-enough-gap': {
+    type: 'gap', level: 'A2', pack: 'too, enough, so, such',
+    title: 'too, enough, too much, too many: fill the gap',
+    description: 'Write too, enough, too much or too many.',
+    items: [
+      { text: 'This jacket is ___ small for me. Do you have a bigger one?', answer: ['too', 'much too', 'far too'] },
+      { text: "I can't buy the bike. I don't have ___ money.", answer: ['enough'] },
+      { text: "There are ___ chairs in this room. We can't move.", answer: ['too many'] },
+      { text: "She isn't tall ___ to reach the top shelf.", answer: ['enough'] },
+      { text: "I can't sleep. There is ___ noise outside.", answer: ['too much'] },
+      { text: 'Slow down! You are driving ___ fast.', answer: ['too', 'much too', 'far too'] },
+      { text: 'Is the soup warm ___, or should I heat it up?', answer: ['enough'] },
+      { text: "It's ___ late to call her now. She is asleep.", answer: ['too', 'much too', 'far too'] },
+    ],
+  },
+  'say-tell-gap': {
+    type: 'gap', level: 'A2', pack: 'say or tell',
+    title: 'say or tell? Write the right form',
+    description: 'Write say, says, said, tell, tells or told.',
+    items: [
+      { text: 'She ___ me her name, but I forgot it.', answer: ['told'] },
+      { text: 'What did he ___? I didn\u2019t hear it.', answer: ['say'] },
+      { text: 'Grandma always ___ us funny stories at Christmas.', answer: ['tells', 'told'] },
+      { text: 'Please ___ hello to your parents for me.', answer: ['say'] },
+      { text: 'My boss ___ to me, \u201cGood job!\u201d', answer: ['said'] },
+      { text: 'Can you ___ me the time, please?', answer: ['tell'] },
+      { text: 'He walked out and didn\u2019t ___ goodbye.', answer: ['say'] },
+      { text: 'Are you ___ the truth? (-ing)', answer: ['telling'] },
+    ],
+  },
 };
 Object.keys(ADD).forEach((k) => { ADD[k].area = 'grammar'; });
 Object.assign(window.EXERCISES, ADD);
