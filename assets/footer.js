@@ -22,7 +22,7 @@
   /* 26 Dec 2026: Czech help for every text that is not an exercise sentence (menus, buttons, tables, teacher page...). Loaded only when the switch is on. */
   function loadCz() {
     if (window.LF_CZ_LOADING) return; window.LF_CZ_LOADING = 1;
-    ['cz-ui-common.js?v=26fed579', 'cz-ui-teacher.js?v=2d1718ee', 'cz-ui-catalog.js?v=9be1b07c', 'cz-ui-roads.js?v=a590ad69', 'cz-ui-prose.js?v=7ad9bb46'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=b4fd34ec'] : []).concat(/\/(tool-)?(privacy|terms)\.html$/.test(location.pathname) ? ['cz-ui-legal.js?v=45ad9d3d'] : []).concat(['cz-ui-more.js?v=05c039c6', 'cz-dom.js?v=5042daea']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
+    ['cz-ui-common.js?v=26fed579', 'cz-ui-teacher.js?v=2d1718ee', 'cz-ui-catalog.js?v=9be1b07c', 'cz-ui-roads.js?v=a590ad69', 'cz-ui-prose.js?v=7ad9bb46'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=b4fd34ec'] : []).concat(/\/(tool-)?(privacy|terms)\.html$/.test(location.pathname) ? ['cz-ui-legal.js?v=9e2c8087'] : []).concat(['cz-ui-more.js?v=05c039c6', 'cz-dom.js?v=5042daea']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
   }
   if (czOn()) loadCz();
   /* a homework result that could not be sent (no signal) waits in this browser: teacher.js sends it, so load it on any page the student opens next */

@@ -196,7 +196,7 @@
     var m = levelIdx(st), o = overall(st, ls), lvl = ORDER[Math.max(o, 0)], beginner = o < 0;
     var g = skillIdx(st, 'g'), v = skillIdx(st, 'v'), l = ls ? lIdx(ls) : null;
     var res = { overall: lvl, grammar: lbl(g), vocabulary: lbl(v), listening: ls ? lbl(l) : '', mode: st.mode, date: new Date().toISOString().slice(0, 10) };
-    try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=d5fa5903'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
+    try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=d8bf68ed'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
     try { localStorage.setItem('lf-level', lvl); localStorage.setItem('lf-level-at', String(Math.floor(Date.now() / 1000))); localStorage.setItem('lf-level-detail', JSON.stringify(res)); } catch (e) {}
     root.innerHTML = ''; root.classList.add('lvres');
     root.append(el('p', 'sub', 'Your result'));
