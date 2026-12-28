@@ -1,4 +1,4 @@
-/* Paired Comparisons (A2-C1). Design: navy and gold, like its PDF.
+/* Paired Comparisons (B1-B2). Design: navy and gold, like its PDF.
    Source: RAMPAGE/00 English lesson plans/City_vs_Countryside/Paired-Comparisons_Student-Book.pdf (Dec 2026).
    Pictures: each topic's two photos from the Student Book, joined side by side (pair-N.jpg). Images only, no PDFs. */
 window.LESSONS = window.LESSONS || {};
@@ -9,7 +9,7 @@ window.LESSONS = window.LESSONS || {};
 window.LESSONS["city-vs-countryside"] = {
   title: "Paired Comparisons: City vs. countryside",
   sub: "13 pairs of pictures. Say which you prefer, and why.",
-  level: "A2-C1", topic: "Speaking + grammar · comparing", minutes: "15 per topic",
+  level: "B1-B2", topic: "Speaking + grammar · comparing", minutes: "15 per topic",
   summary: "Thirteen pairs of photos, from city vs. countryside to rules vs. freedom. Look, choose, and build your own sentences. Part 1 (A2-B1): prepositions and comparatives. Part 2 (B1-B2): first and second conditional. Part 3 (B2-C1): whereas and hedging (it depends on…). Pick two or three topics per lesson.",
   cover: "cover.jpg", heroImg: "cover.jpg", pdf: null,
   theme: {

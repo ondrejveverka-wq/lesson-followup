@@ -3,7 +3,7 @@ window.LESSONS = window.LESSONS || {};
 window.LESSONS["giving-feedback"] = {
  "title": "Giving Feedback",
  "sub": "How to say what you really think, and still sound kind.",
- "level": "A2-B2",
+ "level": "B1-B2",
  "topic": "Vocabulary + speaking · feedback phrases",
  "minutes": "60",
  "summary": "Ten phrases in four steps: notice what works, pivot, suggest a change, close with appreciation. Dialogue gap-fill, three real situations and a live exchange.",

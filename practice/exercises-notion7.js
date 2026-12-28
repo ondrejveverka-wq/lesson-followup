@@ -28,8 +28,8 @@ Object.assign(window.EXERCISES, {
   },
   "a2-test-2a": {
     type: "quiz", level: "A2", pack: "A2 level check",
-    title: "A1 to B1 test: part 1",
-    description: "Fifteen questions from A1 to B1. How far can you go?",
+    title: "Level check, part 1 (A1 to A2)",
+    description: "Fifteen questions, from easy to harder. How far can you go?",
     instructions: "Choose the correct answer. Only one is correct.",
     items: [
       { q: "She ___ to school every day.", options: ["go", "goes", "going"], answer: 1 },
@@ -51,7 +51,7 @@ Object.assign(window.EXERCISES, {
   },
   "a2-test-2b": {
     type: "quiz", level: "B1", pack: "A2 level check",
-    title: "A1 to B1 test: part 2",
+    title: "Level check, part 2 (A2 to B1)",
     description: "The harder half. Good luck!",
     instructions: "Choose the correct answer. Only one is correct.",
     items: [
