@@ -1,0 +1,50 @@
+topic: Rooms, things and furniture
+title: Walk through your home in English
+lead: You see these things every day, so they are the easiest words to practise. Go from room to room and name what you see, then say where it is. ~ Tyhle věci vidíš každý den, proto se nejlíp procvičují. Jdi z pokoje do pokoje, pojmenuj, co vidíš, a pak řekni, kde to je.
+ws: There is a lamp on the desk. There are two chairs. Furniture has no plural: a piece of furniture.
+wg: There ___ two armchairs in the living room. | are | A1
+wg: The picture is ___ the wall. | on | A1
+wg: The lamp is ___ the corner. | in | A2
+wg: That sofa is my favourite ___ of furniture. | piece | B1
+wg: I’m tired. Let’s go ___. | home | A1
+see: Hotel stay; Family Trees; City vs Countryside
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries, Cambridge Grammar
+## Room by room || Pokoj po pokoji
+| Room | What you find there
+| **kitchen** ~ kuchyň | a fridge, an oven, a sink, a dishwasher
+| **living room** ~ obývák | a sofa, an armchair, a bookcase, a rug
+| **bedroom** ~ ložnice | a bed, a pillow, a blanket, a wardrobe
+| **bathroom** ~ koupelna | a shower, a bath, a mirror, a towel
+| **hall** ~ předsíň, chodba | a coat hook, a shoe rack, a mirror
+Try it: [[house-sort|Which room?]]. ~ Zkus si to.
+## Where is it? || Kde to je?
+| Word | Example
+| **on** ~ na | The lamp is on the table. The picture is on the wall.
+| **in** ~ v | The socks are in the drawer. The chair is in the corner.
+| **under** ~ pod | The cat is under the bed.
+| **next to** ~ vedle | The bin is next to the door.
+| **between** ~ mezi | The table is between the two windows.
+| **opposite** ~ naproti | The sofa is opposite the TV.
+When you describe a room, start with **there is** or **there are**: There is a big window. There are three shelves. ~ Popis pokoje začni slovy there is nebo there are.
+## One Czech word, two English words || Jedno české slovo, dvě anglická
+| Czech | English
+| **skříň** | a wardrobe is for clothes, a cupboard is for plates, food and other things
+| **koberec** | a carpet usually covers the whole floor, a rug covers only a part of it
+| **dům, domov** | a house is the building, home is the place where you live
+| **prádlo** | laundry or washing is what you wash, underwear is what you wear under your clothes
+Learn the harder ones: [[house-flip|House words]]. ~ Nauč se ty těžší.
+## Jobs around the house || Domácí práce
+| Say it like this | Czech
+| make the bed | ustlat postel
+| do the washing-up (UK), do the dishes | umýt nádobí
+| do the laundry, do the washing | vyprat
+| vacuum the carpet, in Britain also hoover it | vysát koberec
+| take out the rubbish (UK), take out the trash (US) | vynést odpadky
+Which machine helps you? [[house-match|What do you use it for?]] ~ Který přístroj ti pomůže?
+! We have new furnitures. → We have new furniture. ~ Furniture nemá množné číslo. Jeden kus je a piece of furniture.
+! I go to home. → I go home. ~ Před home po slovesech pohybu není to.
+! On the picture is a kitchen. → There is a kitchen in the picture. ~ Na obrázku je in the picture a věta začíná There is.
+! In my room is a big bed. → There is a big bed in my room. ~ „Je tam“ začíná There is.
+? What is the difference between a flat and an apartment? || They mean the same. “Flat” is British, “apartment” is American, but you can hear “apartment” in Britain too, often for expensive or holiday flats. ~ Jaký je rozdíl mezi flat a apartment? || Znamenají totéž. Flat je britské, apartment americké. V Británii se apartment používá hlavně pro dražší nebo prázdninové byty.
+? Do I say “at home” or “in home”? || At home. For the building you can say “in the house”. ~ Říká se „at home“, nebo „in home“? || At home. O budově můžeš říct „in the house“.
+? What is a closet? || In American English it is a place for clothes, often built into the wall. British people usually say “wardrobe”, which is a piece of furniture. ~ Co je to closet? || V americké angličtině prostor na oblečení, často vestavěný. Britové většinou říkají wardrobe, a to je samostatná skříň.

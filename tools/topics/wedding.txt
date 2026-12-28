@@ -1,0 +1,54 @@
+topic: Wedding
+title: Get married, be married, marry: say it right
+lead: Czech makes a difference between vdát se and oženit se. English doesn’t. It makes a different difference: between the big day and the life after it. ~ Čeština rozlišuje vdát se a oženit se. Angličtina ne. Zato rozlišuje mezi velkým dnem a životem po něm.
+ws: They got married in May (the event). They are married (the state). She married Tom, without to or with.
+wg: They got ___ in June. | married | A2
+wg: She is married ___ a doctor. | to | A2
+wg: The man on his wedding day is the ___. | groom | A2
+wg: After the wedding they went on their ___. | honeymoon | A2
+wg: He asked her to marry him. He ___ to her. | proposed | B1
+see: Family Trees; Christmas toast: say a few words; Phrasal verbs
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries, Cambridge Grammar
+## Three ways to say it || Tři způsoby
+| You say | It means | Example
+| **get married** ~ vdát se, oženit se | the event | We got married last summer.
+| **be married** ~ být vdaná, ženatý | the state | We have been married for ten years.
+| **marry someone** ~ vzít si někoho | with a person, no preposition | She married Tom. He married a teacher.
+With “get married” and “be married” the person comes after **to**: She is married **to** Tom. ~ Po get married a be married je osoba s předložkou to: She is married to Tom.
+A **wedding** is the day. A **marriage** is the life together: The wedding was short, but the marriage was long. ~ Wedding je svatba, marriage je manželství.
+## The day, step by step || Svatební den krok za krokem
+| Moment | What happens
+| **the proposal** ~ žádost o ruku | One person asks: Will you marry me?
+| **the engagement** ~ zasnoubení | They are engaged. She may wear an engagement ring.
+| **the ceremony** ~ obřad | The bride and groom make their vows and exchange rings.
+| **the reception** ~ svatební hostina | Everybody eats, drinks, dances and listens to speeches.
+| **the honeymoon** ~ líbánky | The couple go on holiday together.
+Check the words: [[wedding-quiz|Wedding words]]. ~ Zkontroluj si slova.
+## Who is who || Kdo je kdo
+| Person | Role
+| **the bride** ~ nevěsta | the woman who is getting married
+| **the groom** ~ ženich | the man who is getting married
+| **the best man** ~ ženichův svědek | helps the groom, often looks after the rings and gives a speech
+| **the bridesmaids** ~ družičky | friends or sisters who help the bride
+| **the guests** ~ hosté | everybody else
+In Czech and English: [[wedding-match|Match the wedding words]]. ~ Česky a anglicky.
+## The little word get || Slůvko get
+**Get** often means “become”. That is why it is everywhere at a wedding. ~ Get často znamená „stát se“. Proto je na svatbě všude.
+| Phrase | Czech
+| get engaged | zasnoubit se
+| get nervous | znervóznět
+| get ready | připravit se
+| get lost | ztratit se
+| get divorced | rozvést se
+Practise it: [[wedding-get-gap|The right form of get]]. ~ Procvič si to.
+> Lucie: I heard you’re getting married! ~ Slyšela jsem, že se vdáváš!
+> Eva: Yes, in September. We’re so excited. ~ Ano, v září. Moc se těšíme.
+> Lucie: Congratulations! How many guests are you inviting? ~ Gratuluju! Kolik zvete hostů?
+> Eva: Only thirty. We want a small wedding. ~ Jen třicet. Chceme malou svatbu.
+! She married with Tom. → She married Tom. ~ Po marry není předložka.
+! He is married with Jana. → He is married to Jana. ~ Married to + osoba.
+! They have married since 2010. → They have been married since 2010. ~ Stav, který trvá: have been married.
+! Congratulations to your wedding! → Congratulations on your wedding! ~ Gratulujeme k = congratulations on.
+? When does the bride become a wife? || On the wedding day she is the bride. After it she is his wife. The groom becomes her husband. ~ Kdy se z bride stane wife? || V den svatby je bride (nevěsta), potom wife (manželka). Z ženicha (groom) je husband.
+? What is a hen night? || A party for the bride and her friends before the wedding. The groom has a stag night. Americans say bachelorette party and bachelor party. ~ Co je hen night? || Rozlučka se svobodou pro nevěstu. Ženich má stag night. V Americe bachelorette party a bachelor party.
+? Does “engaged” have another meaning? || Yes. A phone or a toilet can be engaged in British English, which means somebody is using it. ~ Má „engaged“ i jiný význam? || Ano. V britské angličtině může být engaged telefon nebo záchod, tedy obsazený.

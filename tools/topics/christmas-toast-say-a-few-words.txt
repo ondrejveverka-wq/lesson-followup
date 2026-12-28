@@ -1,0 +1,52 @@
+topic: Christmas toast: say a few words
+title: A toast in six sentences
+lead: Somebody taps a glass, the room goes quiet and everybody looks at you. You need six sentences, and you can prepare all of them today. ~ Někdo ťukne do skleničky, místnost ztichne a všichni se dívají na tebe. Potřebuješ šest vět a všechny si můžeš připravit už dnes.
+ws: Good evening, everyone. Welcome to our party. Thank you for coming. I would like to say a few words. Please raise your glasses.
+wg: Welcome ___ our Christmas party! | to | A2
+wg: Thank you for ___ tonight. | coming | A2
+wg: I would like to say a few ___. | words | A2
+wg: Please ___ your glasses. | raise | A2
+wg: I wish you all a ___ Christmas. | merry | A2
+see: Business English; Small talk: start, keep going, finish; Beyond Christmas: Four Mystery Holidays
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries, Cambridge Grammar
+## Six small jobs || Šest malých úkolů
+| Move | Say this
+| **1 Greet** ~ pozdrav | Good evening, everyone! Can I have your attention, please?
+| **2 Welcome** ~ přivítej | Welcome to our Christmas party.
+| **3 Guests** ~ zmiň hosty | A special welcome to our colleagues from the Netherlands.
+| **4 Look back and thank** ~ ohlédni se a poděkuj | It was a busy year. Thank you for your hard work.
+| **5 Invite** ~ pozvi k zábavě | Please relax and enjoy the evening.
+| **6 Toast** ~ připij | Please raise your glasses. To a great new year! Cheers!
+Put them in order: [[toast-moves-sort-a2|The six moves of a toast]]. ~ Seřaď je.
+## Three phrases do most of the work || Tři fráze odvedou většinu práce
+| Phrase | After it | Example
+| **welcome to** ~ vítejte na, v | a place or an event | Welcome to Brno. Welcome to our party.
+| **thank you for** ~ děkuji za | a noun or a verb with -ing | Thank you for your help. Thank you for coming.
+| **I would like to** ~ rád/a bych | the basic verb | I would like to thank our team.
+“I would like to say a few words” sounds calm and polite. “I want to say something” sounds as if there is a problem. ~ „I would like to say a few words“ zní klidně a zdvořile. „I want to say something“ zní, jako by se něco stalo.
+Build the sentences: [[toast-would-like-write-a2|I would like to…]] ~ Poskládej věty.
+## Wish or hope? || Wish, nebo hope?
+| Pattern | Example
+| **wish + person + noun** ~ přát někomu něco | I wish you a merry Christmas.
+| **hope + sentence** ~ doufat, že | I hope you have a great evening.
+Don’t say “I wish you have a great evening”. For good wishes, wish takes a noun and hope takes a whole sentence. ~ Neříkej „I wish you have…“. Když někomu něco přeješ, po wish je podstatné jméno a po hope celá věta.
+## Any other occasion || Jakákoli jiná příležitost
+| Occasion | Last line
+| **a birthday** ~ narozeniny | To Karel! Happy birthday!
+| **a promotion** ~ povýšení | To Jana and her new job!
+| **a goodbye** ~ rozloučení | We will miss you. To new beginnings!
+| **a wedding** ~ svatba | To the bride and groom!
+Which party is it? [[toast-occasions-sort-b1|Christmas, promotion, birthday, goodbye]]. ~ Která oslava to je?
+## How to say it || Jak to říct
+Learn the first and the last sentence by heart. In the middle you can look at your notes. ~ První a poslední větu se nauč nazpaměť. Uprostřed se můžeš podívat do poznámek.
+Stop for a second after every sentence. A slow toast sounds more confident than a fast one. ~ Po každé větě udělej krátkou pauzu. Pomalý přípitek zní jistěji než rychlý.
+Don’t start with “Sorry for my English”. Nobody asked, and now everybody listens for mistakes. ~ Nezačínej „Sorry for my English“. Nikdo se neptal a teď budou všichni poslouchat chyby.
+Practise aloud: [[toast-speak-a2|Say it out loud]]. ~ Trénuj nahlas.
+! Welcome on our party! → Welcome to our party! ~ Vítejte na = welcome to.
+! Thank you that you came. → Thank you for coming. ~ Po thank you for je -ing.
+! I would like thank our guests. → I would like to thank our guests. ~ Would like to + sloveso.
+! I wish you happy Christmas. → I wish you a happy Christmas. ~ Před přáním je člen a.
+! We did a lot of good job. → We did a lot of good work. / We did a good job. ~ Work se nepočítá, job ano.
+? Is it “Merry Christmas” or “Happy Christmas”? || Both are correct. “Merry Christmas” is known everywhere, “Happy Christmas” is mostly British. For the new year say “Happy New Year”. ~ Je to „Merry Christmas“, nebo „Happy Christmas“? || Obojí je správně. Merry Christmas znají všude, Happy Christmas je hlavně britské. K novému roku řekni „Happy New Year“.
+? How do I propose a toast? || Say “I’d like to propose a toast to…” and the name, or simply “To Karel!” Then everybody repeats the name or says “Cheers!” ~ Jak pronést přípitek? || Řekni „I’d like to propose a toast to…“ a jméno, nebo jen „To Karel!“ Ostatní jméno zopakují, nebo řeknou „Cheers!“
+? How long should it be? || Six short sentences take less than a minute, and that is enough. ~ Jak má být dlouhý? || Šest krátkých vět trvá necelou minutu a to stačí.

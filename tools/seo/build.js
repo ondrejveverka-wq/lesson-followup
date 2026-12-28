@@ -1040,7 +1040,7 @@ const galArt = (n, kind) => {
 };
 
 /* "Read next" at the end of an article: two pictures, the same ones as in the library */
-const kindOf = (n) => (TENSE_ART[n] ? 'tense' : GRAMMAR_TOPICS.has(n) ? 'gram' : TOPIC_SECTIONS[2][2].includes(n) ? 'words' : (SHELVES.find((x) => x[4].includes(n)) || ['theme'])[0]);
+const kindOf = (n) => (TENSE_ART[n] ? 'tense' : TOPIC_SECTIONS[2][2].includes(n) ? 'words' : GRAMMAR_TOPICS.has(n) ? 'gram' : (SHELVES.find((x) => x[4].includes(n)) || ['theme'])[0]);
 for (const n of Object.keys(READ)) {
   const f = 'practice/' + topicFile(n), h = R(f), see = [...((ART[n] || {}).see || []), ...((TOPIC_FAQ[n] || { links: [] }).links || []).map((l) => l[0]), ...TOPIC_SECTIONS.flatMap((g) => g[2])].filter((x, i, a) => x !== n && READ[x] && a.indexOf(x) === i).slice(0, 2);
   W(f, h.replace(/<!--read-next:[^>]*-->/, see.length ? `<section class="art-next"><h2>Read next</h2>${czs('Čti dál')}<ul>${see.map((x) => `<li><a href="${topicFile(x)}"><span class="pic">${galArt(x, kindOf(x))}</span><b>${esc(x)}</b>${CZ_NAME[x] ? czs(esc(CZ_NAME[x])) : ''}<small>${READ[x]} min read</small></a></li>`).join('')}</ul></section>` : ''));
@@ -1062,7 +1062,7 @@ html:not(.zz) body[data-sec] main.tp .tp-find input{flex:1 1 260px;max-width:380
 .gal{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:34px 28px}
 .gal li{margin:0}
 .gal a,.gal a:visited{display:block;color:inherit;text-decoration:none;height:100%}
-.gal .pic{position:relative;overflow:hidden;border-radius:22px;aspect-ratio:5/3;box-shadow:0 16px 30px -22px rgba(14,26,51,.7);transition:transform .35s cubic-bezier(.2,.8,.3,1),box-shadow .35s}
+.gal a .pic{margin:0!important}.gal .pic{position:relative;overflow:hidden;border-radius:22px;aspect-ratio:5/3;box-shadow:0 16px 30px -22px rgba(14,26,51,.7);transition:transform .35s cubic-bezier(.2,.8,.3,1),box-shadow .35s}
 .gart{display:block;width:100%;height:100%;transition:transform .5s cubic-bezier(.2,.8,.3,1)}
 html:not(.zz) body[data-sec] main.tp .gal .pic .badge{color:#F5C842!important;-webkit-text-fill-color:#F5C842!important;background:rgba(14,26,51,.72)!important}.gal .badge{position:absolute;left:12px;bottom:12px;font:700 12px DM Sans,Inter,sans-serif;padding:4px 11px;border-radius:999px;background:rgba(14,26,51,.72);color:#F5C842;backdrop-filter:blur(4px)}
 .gal .cap{display:block;margin:0;text-align:left;font:inherit;color:inherit;padding:14px 4px 0}

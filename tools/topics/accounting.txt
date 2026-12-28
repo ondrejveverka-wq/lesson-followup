@@ -1,0 +1,57 @@
+topic: Accounting
+title: Debit is on the left, and other words you need first
+lead: Accounting has its own English, and most of it you already know from your own language. Learn the four big groups, the names of the reports and a few traps, and you can follow a lecture or a meeting. ~ Účetnictví má vlastní angličtinu a většinu z ní už znáš z češtiny. Nauč se čtyři velké skupiny, názvy výkazů a pár pastí a přednášku i poradu zvládneš sledovat.
+ws: Assets = what the company owns. Liabilities = what it owes. Income comes in, expenses go out. What is left is the profit.
+wg: Cash, cars and buildings are ___. | assets | A2
+wg: A bank loan is a ___. | liability | B1
+wg: Debit is on the left and ___ is on the right. | credit | A2
+wg: Income minus expenses is the ___. | profit | A2
+wg: Please pay the ___ within fourteen days. | invoice | B1
+wg: The price is 1,000 crowns ___ VAT. | plus | B1
+cz: Účetnictví
+see: Business English; Describe the Job; Spelling and numbers
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries, Britannica
+## Four big groups || Čtyři velké skupiny
+| Word | Simple meaning | Example
+| **asset** ~ aktivum, majetek | something the company owns | cash, a van, a building
+| **liability** ~ závazek, dluh | something the company owes | a loan, an unpaid bill
+| **income** ~ výnos, příjem | money it earns | sales, interest
+| **expense** ~ náklad, výdaj | what it costs to run the company | rent, wages, electricity
+Income minus expenses is the **profit**. If the expenses are bigger, the company makes a **loss**. ~ Výnosy minus náklady je zisk (profit). Když jsou náklady větší, firma je ve ztrátě: makes a loss.
+Start with the easy words: [[acc-words-a2-match|First-year accounting words]]. ~ Začni lehčími slovy.
+## The story of one payment || Příběh jedné platby
+A small company buys a desk for 5,000 crowns in cash. Watch where the payment goes. ~ Malá firma koupí stůl za 5 000 korun v hotovosti. Sleduj, kam platba putuje.
+| Step | What happens
+| **1 The document** ~ doklad | The shop gives you a receipt or an invoice.
+| **2 The journal** ~ deník | You record the payment with its date.
+| **3 The ledger** ~ hlavní kniha | You post it to two accounts: furniture and cash.
+| **4 The trial balance** ~ předvaha | You check that total debits equal total credits.
+| **5 The reports** ~ výkazy | The figures go into the financial statements.
+Every transaction is written twice, once as a **debit** (left) and once as a **credit** (right). That is why it is called **double-entry** bookkeeping. ~ Každá transakce se zapíše dvakrát: jednou na stranu debit (Má dáti, vlevo) a jednou na stranu credit (Dal, vpravo). Proto podvojné účetnictví, double-entry bookkeeping.
+Fill in the steps: [[acc-doubleentry-b1-gap|Double-entry bookkeeping]]. ~ Doplň si jednotlivé kroky.
+## Which report is it? || Který výkaz to je?
+| Report | The question it answers
+| **balance sheet** ~ rozvaha | What does the company own and owe on this day?
+| **income statement**, in Britain also **profit and loss account** ~ výkaz zisku a ztráty | Did it make a profit this year?
+| **cash flow statement** ~ výkaz o peněžních tocích | Where did the cash come from and where did it go?
+A company can make a profit and still have no cash, because customers pay late. Read the story: [[story-cash-b2|Profitable, and broke]]. ~ Firma může být v zisku a přitom nemít hotovost, protože zákazníci platí pozdě. Přečti si o tom příběh.
+Then test the terms: [[acc-reports-b1-quiz|Financial statements and key terms]]. ~ Potom si pojmy vyzkoušej.
+## Words that trick Czech speakers || Slova, která Čechy zmatou
+| Czech | English | Be careful
+| **provize** | commission | A provision is money set aside for a future cost (rezerva).
+| **miliarda** | a billion | A trillion is the Czech „bilion“.
+| **obrat** | turnover | In America usually sales or revenue.
+| **DPH** | VAT | America has sales tax instead.
+| **daňové přiznání** | a tax return | You file it or submit it.
+Numbers look different too. English has a comma where Czech has a space, and a point where Czech has a comma: 1 250,50 is **1,250.50**. ~ I čísla se píšou jinak. Kde máme mezeru, má angličtina čárku, a kde máme čárku, má tečku.
+> Anna: The invoice says 12,500. Is that with VAT? ~ Na faktuře je 12 500. Je to s DPH?
+> Petr: No, that’s excluding VAT. With VAT it’s 15,125. ~ Ne, to je bez DPH. S DPH je to 15 125.
+> Anna: And when is it due? ~ A kdy je splatná?
+> Petr: Within fourteen days. ~ Do čtrnácti dnů.
+! The company did a loss. → The company made a loss. ~ Zisk i ztráta: make a profit, make a loss.
+! I study an accounting. → I study accounting. ~ Názvy oborů jsou bez členu.
+! She works on the accounts department. → She works in the accounts department. ~ V oddělení je in.
+! The invoice is payable to Friday. → The invoice is payable by Friday. ~ Termín „do pátku“ je by Friday.
+? What is the difference between bookkeeping and accounting? || Bookkeeping is recording every transaction. Accounting is wider: it also means checking the figures, preparing reports and explaining what they say. ~ Jaký je rozdíl mezi bookkeeping a accounting? || Bookkeeping je zapisování jednotlivých transakcí. Accounting je širší: patří k němu i kontrola čísel, příprava výkazů a jejich vysvětlení.
+? What do “in the red” and “in the black” mean? || A company in the red owes money or is losing it. A company in the black has money and no debt on its account. ~ Co znamená „in the red“ a „in the black“? || In the red = v mínusu, v červených číslech. In the black = v plusu.
+? Is “cook the books” about cooking? || No. It means to change the figures in the accounts in a dishonest way. ~ Má „cook the books“ něco společného s vařením? || Ne. Znamená to falšovat účetnictví.

@@ -1,0 +1,56 @@
+topic: Vacation Series
+title: Pack, fly, get sunburnt, haggle: a holiday in English
+lead: One holiday, four places where you will need to speak: at home over an open suitcase, at the airport, at the pharmacy and at the market. ~ Jedna dovolená a čtyři místa, kde budeš muset mluvit: doma nad otevřeným kufrem, na letišti, v lékárně a na trhu.
+ws: We went on holiday. We went sightseeing. We went to the beach. Luggage has no plural.
+wg: We went ___ holiday in July. | on | A2
+wg: Can I take this bag as hand ___? | luggage | A2
+wg: You need your passport and your boarding ___. | pass | A2
+wg: Do I have to take ___ my shoes? | off | A2
+wg: I have a headache. I need some ___. | painkillers | A2
+wg: That’s too much. Can you give me a ___? | discount | A2
+cz: Dovolená
+see: Hotel stay; Shopping; Countries & Nationalities
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries, NHS
+## 1 Pack || 1 Zabal si
+| Take it | Because
+| **sunscreen** ~ opalovací krém | it protects your skin from the sun
+| **insect repellent** ~ repelent | it keeps mosquitoes away
+| **painkillers** ~ léky proti bolesti | they help when your head hurts
+| **flip-flops** ~ žabky | they are light and good for the beach
+Learn the words: [[l-vacation-series-match-170|What goes in the suitcase]]. ~ Nauč se slova.
+## 2 At the airport || 2 Na letišti
+> Officer: Any liquids or electronics in your bag? ~ Máte v tašce tekutiny nebo elektroniku?
+> You: Yes, a laptop. Do I have to take it out? ~ Ano, notebook. Musím ho vyndat?
+> Officer: Yes, please. Put it in the tray. And take off your belt. ~ Ano, prosím. Dejte ho do přepravky. A sundejte si opasek.
+> You: And my shoes? ~ A boty?
+> Officer: No, that’s fine. You can walk through now. ~ Ne, to je v pořádku. Můžete projít.
+You **take off** a belt and you **take out** a laptop. The plane also **takes off**. ~ Opasek si sundáš (take off), notebook vyndáš (take out). A letadlo vzlétne: takes off.
+Airport words: [[l-vacation-series-match-174|From the boarding pass to the gate]]. ~ Slova z letiště.
+## 3 At the pharmacy || 3 V lékárně
+| Problem | You say
+| **sunburn** ~ spálení od slunce | I’m sunburnt. Do you have anything for it?
+| **an insect bite** ~ štípnutí | I have an insect bite and it itches.
+| **a headache** ~ bolest hlavy | Can I have something for a headache, please?
+| **feeling sick** ~ je ti špatně | I feel sick and I threw up last night.
+In the EU you can call **112** for an ambulance, the police or the fire service. The call is free. ~ V celé EU funguje linka 112 na záchranku, policii i hasiče. Hovor je zdarma.
+Match the problems: [[l-vacation-series-match-172|Sunburn, a tick, a fever]]. ~ Spoj si zdravotní potíže.
+## 4 At the market || 4 Na trhu
+> You: How much is this hat? ~ Kolik stojí ten klobouk?
+> Vendor: Twenty euros. ~ Dvacet eur.
+> You: Hmm, that’s too much for me. Would you take fifteen? ~ Hm, to je na mě moc. Vzal/a byste patnáct?
+> Vendor: Seventeen, and it’s yours. ~ Sedmnáct a je váš.
+> You: OK, I’ll take it. ~ Dobře, vezmu si ho.
+To talk about the price until it is lower is **to haggle**. It is normal at some markets and strange in a supermarket. ~ Smlouvat se řekne haggle. Na některých trzích je to normální, v supermarketu divné.
+## Travel, trip or journey? || Travel, trip, nebo journey?
+| Word | Use | Example
+| **travel** ~ cestovat | mostly a verb | I love travelling.
+| **trip** ~ výlet, cesta | there and back, with the time you spend there | We had a great trip to Rome.
+| **journey** ~ cesta (přesun) | getting from one place to another | The journey took six hours.
+After the holiday, tell the story: [[vacation-gap|Holiday: fill the gap]]. ~ Po dovolené o ní vyprávěj.
+! I have two luggages. → I have two bags. / I have a lot of luggage. ~ Luggage nemá množné číslo.
+! We were in the vacation in Croatia. → We were on holiday in Croatia. ~ Na dovolené = on holiday (UK), on vacation (US).
+! How was your travel? → How was your trip? / How was your journey? ~ Po podstatném jménu travel se tu neptáme.
+! We made a trip to the mountains. → We went on a trip to the mountains. ~ Na výlet „jdeš“: go on a trip.
+? Is it holiday or vacation? || Holiday is British and vacation is American. In America a holiday is a special day such as Thanksgiving. ~ Je to holiday, nebo vacation? || Dovolená je holiday v britské a vacation v americké angličtině. V Americe je holiday svátek, třeba Den díkůvzdání.
+? What is the difference between baggage and luggage? || They mean the same, and neither has a plural. Say “a bag” or “a suitcase” when you want to count. ~ Jaký je rozdíl mezi baggage a luggage? || Znamenají totéž a ani jedno nemá množné číslo. Když chceš počítat, řekni a bag nebo a suitcase.
+? Do I say “I was in Italy” or “I’ve been to Italy”? || “I was in Italy last summer” when you say the time. “I’ve been to Italy” when you only mean some time in your life. ~ Říká se „I was in Italy“, nebo „I’ve been to Italy“? || „I was in Italy last summer“, když řekneš kdy. „I’ve been to Italy“, když myslíš jen „někdy v životě“.

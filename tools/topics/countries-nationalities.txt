@@ -1,0 +1,45 @@
+topic: Countries & Nationalities
+title: From France to French: countries, people and languages
+lead: France, French. Spain, Spanish. Switzerland, Swiss. There is no single rule, but there are four endings that cover most countries. ~ France, French. Spain, Spanish. Switzerland, Swiss. Jedno pravidlo neexistuje, ale čtyři koncovky pokryjí většinu zemí.
+ws: Capital letters for countries, people and languages: She’s from Spain. She’s Spanish. She speaks Spanish.
+wg: He is from Poland. He is ___. | Polish | A2
+wg: They live in ___ Netherlands. | the | A2
+wg: Where are you ___? | from | A1
+wg: She is from Portugal. She speaks ___. | Portuguese | A2
+wg: People from the Netherlands are ___. | Dutch | B1
+see: The UK and British English; Vacation Series; Family Trees
+src: Cambridge Dictionary, Cambridge Grammar, Britannica
+## Four endings || Čtyři koncovky
+| Ending | Examples
+| **-an, -ian** | Mexico, Mexican; Italy, Italian; Brazil, Brazilian; Germany, German
+| **-ish** | Spain, Spanish; Poland, Polish; Turkey, Turkish; Ireland, Irish
+| **-ese** | Japan, Japanese; China, Chinese; Portugal, Portuguese; Vietnam, Vietnamese
+| **a short word** ~ krátké slovo | France, French; Greece, Greek; Switzerland, Swiss; the Czech Republic, Czech
+Learn each country as a pair. Sort them here: [[nationalities-sort|Nationality endings]]. ~ Uč se zemi a národnost jako dvojici. Roztřiď si je.
+## Country, adjective, language || Země, přídavné jméno, jazyk
+| You talk about | You say
+| **the country** ~ země | I’m from the Czech Republic. / I’m from Czechia.
+| **the nationality** ~ národnost | I’m Czech.
+| **the language** ~ jazyk | I speak Czech.
+Both names of our country are official: the Czech Republic is the long name and Czechia is the short one. Use **the** only with the long name. ~ Oba názvy jsou oficiální: the Czech Republic je dlouhý, Czechia krátký. The patří jen k dlouhému.
+The language is not always the same as the nationality. In Switzerland people speak German, French, Italian and Romansh. In Brazil they speak Portuguese. In Austria they speak German. ~ Jazyk se vždy nejmenuje jako národnost. Ve Švýcarsku se mluví německy, francouzsky, italsky a rétorománsky, v Brazílii portugalsky, v Rakousku německy.
+Then match them: [[nationalities-match|Country and nationality]]. ~ Teď je spoj.
+## When does a country need “the”? || Kdy má země člen the?
+| Use the | Examples
+| **a plural name** ~ množné číslo | the Netherlands, the Philippines
+| **Republic, Kingdom, States** | the Czech Republic, the United Kingdom, the United States
+| **no the** ~ bez členu | France, Italy, Germany, Czechia
+## Meeting people || Seznámení
+> Marta: Where are you from? ~ Odkud jste?
+> Luis: I’m from Mexico. And you? ~ Jsem z Mexika. A vy?
+> Marta: I’m Czech, but I live in Austria. ~ Jsem Češka, ale žiju v Rakousku.
+> Luis: Oh, so do you speak German? ~ Aha, takže mluvíte německy?
+> Marta: Yes, a little. ~ Ano, trochu.
+Test yourself: [[countries-quiz|Countries and nationalities]]. ~ Vyzkoušej se.
+! I am from Czech. → I’m from Czechia. / I’m from the Czech Republic. / I’m Czech. ~ Czech je přídavné jméno nebo jazyk, ne země.
+! She is spanish. → She is Spanish. ~ Národnosti a jazyky mají vždy velké písmeno.
+! He is from Netherlands. → He is from the Netherlands. ~ Tady člen nesmí chybět.
+! I speak english good. → I speak English well. ~ English s velkým E a sloveso popisuje well.
+? What do I call one person from Spain or Poland? || Some countries have a special noun: a Spaniard, a Pole, a Dane, a Swede, a Turk. The adjective always works: “She’s Spanish”, “He’s Polish”. ~ Jak se řekne jeden člověk ze Španělska nebo z Polska? || Některé země mají zvláštní slovo: a Spaniard, a Pole, a Dane, a Swede, a Turk. Přídavné jméno funguje vždy: She’s Spanish, He’s Polish.
+? Can I say “a Chinese”? || Better not. Dictionaries list it, but many people find it impolite. Say “a Chinese man”, “a Chinese woman” or “She’s Chinese”. ~ Můžu říct „a Chinese“? || Raději ne. Ve slovnících je, ale spousta lidí to vnímá jako nezdvořilé. Řekni „a Chinese man“, „a Chinese woman“ nebo „She’s Chinese“.
+? Is Holland the same as the Netherlands? || People often use it that way, but Holland is really only one part of the country, in the west. The country is the Netherlands, and the people and the language are Dutch. ~ Je Holland totéž co the Netherlands? || Často se to tak používá, ale Holland je ve skutečnosti jen část země na západě. Země je the Netherlands, lidé i jazyk jsou Dutch.
