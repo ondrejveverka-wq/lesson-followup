@@ -498,7 +498,7 @@ function runDialogue(ex, stage, h) {
   const gaps = [];
   ex.lines.forEach(([who, text]) => {
     const line = el('div', 'dline');
-    line.append(el('span', 'who who-' + String(who).toLowerCase().replace(/[^a-z]/g, ''), who));
+    line.append(el('span', (String(who).length > 2 ? 'who who-long who-' : 'who who-') + String(who).toLowerCase().replace(/[^a-z]/g, ''), who));
     const p = el('p', 'dtext');
     text.split(/(\{[^}]*\})/).forEach((part) => {
       const m = part.match(/^\{([^}]*)\}$/);
@@ -1846,11 +1846,12 @@ function startPlayer() {
     finish: (msg, great, sc) => {
       if (great) confetti();
       if (window.lfProgress) window.lfProgress.done(slug, sc);
+      if (!hwCode && window.lfSync && window.lfSync.practised) window.lfSync.practised(slug); /* homework goes to the teacher by itself below */
       if (window.lfUse) window.lfUse('ex-' + slug, 'done');
       if (window.lfStat) window.lfStat('done/' + slug, 'Finished: ' + ex.title); /* private stats: who finished, not just opened (assets/stats.js) */
       const secs = Math.round((Date.now() - started) / 1000);
       const time = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;
-      let savedNote = null, hwEnd = null, autoSaved = false, saving = Promise.resolve();
+      let offer = () => {}, savedNote = null, hwEnd = null, autoSaved = false, saving = Promise.resolve();
       if (hwCode) {
         /* picked from the class list: the result reaches the teacher's dashboard by itself (no e-mail, nothing to press). An exercise without a score (speaking, wheel) is reported as done. */
         savedNote = el('p', 'meta hwsaved', ''); savedNote.setAttribute('role', 'status');
@@ -1988,19 +1989,25 @@ function startPlayer() {
       }
       if (window.lfLike) box.append(window.lfLike('ex-' + slug, ex.title)); /* Like / Dislike also on the finish screen (22 Dec 2026) */
       box.append(row, row2);
-      /* Gentle, dismissible log-in suggestion after the very first finished exercise (26 Dec 2026). Never in a homework flow, never again once dismissed or signed in. Sits below the buttons so Next stays where it is. */
+      /* 29 Dec 2026: the free account pop-up (account-pop.js), in place of the small log-in box. From the second finished exercise, when they go on; in a homework only when all of it is done and saved.
+         Never for somebody signed in (student or teacher); after it was shown it stays away for two weeks. */
       try {
-        const L = window.lfSync, firstDay = (JSON.parse(localStorage.getItem('lf-days') || '[]') || []).length <= 1;
-        if (L && L.mount && !L.signedIn() && (!window.lfWho || window.lfWho.suggestAccount()) && !hwCode && !autoCode && firstDay && !localStorage.getItem('lf-nudge')) {
-          const nd = el('div', 'lf-nudge');
-          const nt = el('p', 'lf-nudge-t', 'Keep your streak safe. Log in free to save it, with your words and mistakes, on every device. Optional.');
-          const nh = el('div', '');
-          const nx = el('button', 'lf-nudge-x', 'Not now'); nx.type = 'button';
-          nx.onclick = () => { try { localStorage.setItem('lf-nudge', '1'); } catch (e) {} nd.remove(); };
-          nd.append(nt, nh, nx); box.append(nd); L.mount(nh);
-          if (!nh.childNodes.length) nd.remove();
+        const late = Date.now() - (+localStorage.getItem('lf-acct-pop') || 0) > 14 * 864e5, count = (JSON.parse(localStorage.getItem('lf-done') || '[]') || []).filter((x) => !/^road-/.test(x)).length;
+        const whole = !plq || playlistDone();
+        if (late && whole && window.lfWho && window.lfWho.suggestAccount() && (hwCode || count >= 2)) {
+          const js = el('script'); js.src = 'account-pop.js?v=e37aa35d'; document.head.append(js);
+          const may = () => window.lfAccountPop && window.lfSync && (!hwCode || autoSaved) && (!autoCode || autoSent);
+          let shown = false;
+          row.addEventListener('click', (e) => {
+            const a = e.target.closest('a[href]');
+            if (!a || shown || a.target === '_blank' || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || !may()) return;
+            e.preventDefault(); shown = true; window.lfAccountPop(() => { location.href = a.href; });
+          });
+          /* a finished homework often ends here, without another tap: first they read that it is saved, then the pop-up opens (not while they write a message) */
+          offer = () => setTimeout(() => { if (shown || !may() || /^(INPUT|TEXTAREA)$/.test((document.activeElement || {}).tagName || '')) return; shown = true; window.lfAccountPop(); }, 3000);
+          if (hwCode) saving.then(offer);
         }
-      } catch (e) {}
+      } catch (e) { /* no storage: nothing to offer */ }
       if (sc || hwCode) {
         const mlist = () => (missed.length ? '\n\nMistakes:\n' + missed.slice(0, 60).map((m, i) => `${i + 1}. ${m}`).join('\n') + (missed.length > 60 ? `\n… and ${missed.length - 60} more` : '') : (sc && sc.wrong && ex.type === 'memory' ? '\n\n(Memory game: wrong tries are not listed.)' : ''));
         const scoreText = (name) => [`Name: ${name || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`, `Code: ${autoCode}`].join('\n') + mlist() + rep();
@@ -2029,7 +2036,7 @@ function startPlayer() {
             hSent = true; hb.disabled = true; ho.textContent = 'Sending…';
             /* first let the automatic save finish, so one try is never counted twice (saved) */
             saving.then(() => TCH.send({ code: hwCode, name, title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), note: hm.value.trim(), link: location.href.split('#')[0], done: true, saved: autoSaved, score: sc ? { right: sc.right, total: sc.total } : undefined, mistakes: missed.slice(0, 60), secs, ex: plq ? slug : undefined, exTitle: plq ? ex.title : undefined, sid: (hwWho && hwWho.sid && (autoSaved || hwWho.name === name)) ? hwWho.sid : undefined, copyTo: mine || undefined }))
-              .then((j) => { if (j.noteLost) { hSent = false; hb.disabled = false; ho.textContent = 'Your result is saved, but your message could not be sent today. Please tell your teacher yourself.'; return; } ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + (mine ? (j.copied ? ' and to you' : ' (your copy did not send: ' + (j.copyError || 'try again') + ')') : '') + '. Thank you!'; if (savedNote) { savedNote.textContent = ho.textContent; savedNote.classList.remove('wait'); hw.hidden = true; if (hwEnd) hwEnd.hidden = false; } hb.textContent = '✓ Sent'; })
+              .then((j) => { if (j.noteLost) { hSent = false; hb.disabled = false; ho.textContent = 'Your result is saved, but your message could not be sent today. Please tell your teacher yourself.'; return; } ho.textContent = '✓ Sent to ' + (j.teacher || 'your teacher') + (mine ? (j.copied ? ' and to you' : ' (your copy did not send: ' + (j.copyError || 'try again') + ')') : '') + '. Thank you!'; if (savedNote) { savedNote.textContent = ho.textContent; savedNote.classList.remove('wait'); hw.hidden = true; if (hwEnd) hwEnd.hidden = false; } autoSaved = true; offer(); hb.textContent = '✓ Sent'; })
               .catch((e) => { hSent = false; hb.disabled = false; ho.textContent = e.message || "It didn't send. Check your internet and try again."; });
           };
           const hr = el('div', 'row'); hr.append(hb);
@@ -2052,7 +2059,7 @@ function startPlayer() {
             const name = an.value.trim();
             if (name) try { localStorage.setItem('lf-name', name); } catch (e) {}
             autoSent = true; ab.disabled = true; ao.textContent = 'Sending…';
-            post(subj, name, scoreText(name)).then(() => { ao.textContent = '✓ Sent. Thank you!'; ab.textContent = '✓ Sent'; })
+            post(subj, name, scoreText(name)).then(() => { if (name && window.lfSync && window.lfSync.practised) window.lfSync.practised(slug, name); ao.textContent = '✓ Sent. Thank you!'; ab.textContent = '✓ Sent'; })
               .catch(() => { autoSent = false; ab.disabled = false; ao.textContent = "It didn't send. Check your internet and try again."; });
           };
           const ar = el('div', 'row'); ar.append(ab);
@@ -2076,7 +2083,7 @@ function startPlayer() {
           mb.disabled = true; mo.textContent = 'Sending…';
           fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Score: ${name} · ${ex.title} ${sc.right}/${sc.total}`, from_name: 'Lesson Follow-up', name, message: txt }) })
-            .then((r) => r.json()).then((j) => { if (!j.success) throw 0; mo.textContent = '✓ Sent. Thank you!'; mb.disabled = false; mb.textContent = 'Send again'; })
+            .then((r) => r.json()).then((j) => { if (!j.success) throw 0; if (window.lfSync && window.lfSync.practised) window.lfSync.practised(slug, name); mo.textContent = '✓ Sent. Thank you!'; mb.disabled = false; mb.textContent = 'Send again'; })
             .catch(() => { mb.disabled = false; mo.textContent = "It didn't send. Check your internet and try again."; });
         };
         const r1 = el('div', 'row'); r1.append(mb);

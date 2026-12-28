@@ -1,0 +1,77 @@
+topic: C1 Advanced: exam practice
+cz: C1 Advanced: příprava na zkoušku
+title: Eight parts, ninety minutes, no panic
+lead: C1 Advanced (many people still call it CAE) is not only about big words. A lot of points hide in the small ones. Here is the whole exam on one page, then the tasks where practice helps most. ~ C1 Advanced (hodně lidí mu pořád říká CAE) není jen o velkých slovech. Spousta bodů se schovává v těch malých. Tady je celá zkouška na jedné stránce a potom úlohy, u kterých trénink pomáhá nejvíc.
+ws: Key word transformations: three to six words, don’t change the key word, and count a short form (isn’t) as two words.
+wg: On no ___ should you open this door. | account | C1
+wg: She takes no ___ of what I say. | notice | C1
+wg: The show was called ___ because of the rain. | off | C1
+wg: In ___ of the rain, we went out. | spite | C1
+wg: He is ___ to be very rich. (= people say it) | said | C1
+wg: I’d rather you ___ (not / smoke) here. | didn’t smoke | C1
+wg: The new version ___ up to our expectations. | lived | C1
+wg: His ___ (KNOW) of history is amazing. | knowledge | C1
+wg: The story was completely ___ (CONVINCE). Nobody believed it. | unconvincing | C1
+wg: No sooner had I sat down ___ the phone rang. | than | C1
+wsskip: .*
+see: Inversion and cleft sentences; Word formation; Diplomatic English
+src: Cambridge English, Oxford Learner’s Dictionaries, British Council LearnEnglish
+## The four papers || Čtyři části
+| Paper | Time | What you do
+| **Reading and Use of English** ~ čtení a gramatika se slovní zásobou | 1 hour 30 minutes | 8 parts, 56 questions
+| **Writing** ~ psaní | 1 hour 30 minutes | an essay, then one more text you choose, 220 to 260 words each
+| **Listening** ~ poslech | about 40 minutes | 4 parts, 30 questions, you hear everything twice
+| **Speaking** ~ mluvení | 15 minutes for a pair | 4 parts, with another candidate
+You need 180 points on the Cambridge English Scale for grade C and 200 for grade A. Check the official page before your exam, because details can change. ~ Na známku C potřebuješ 180 bodů Cambridge English Scale, na A 200. Před zkouškou se podívej na oficiální stránku, detaily se můžou změnit.
+## Use of English: what is in the first four parts || Use of English: co je v prvních čtyřech částech
+| Part | Task | What it really tests
+| **1** | choose the word, 8 gaps | which words go together
+| **2** | write one word, 8 gaps | small grammar words: of, which, unless
+| **3** | change the word, 8 gaps | endings and prefixes
+| **4** | rewrite the sentence, 6 sentences | the same meaning in different grammar
+A wrong answer costs nothing, so never leave a gap empty. ~ Špatná odpověď tě nic nestojí, proto nikdy nenechávej mezeru prázdnou.
+## Part 1: look at the neighbours || Část 1: podívej se na sousedy
+All four words mean nearly the same. Don’t ask which one is best on its own. Ask which one its neighbours want: **attract** interest, **take** no notice **of**, live **up to** expectations. ~ Všechna čtyři slova znamenají skoro totéž. Neptej se, které je nejlepší samo o sobě. Ptej se, které chtějí jeho sousedé.
+Try it: [[cae-choice-quiz|Part 1: which word really fits?]] ~ Zkus to.
+## Part 2: read past the gap || Část 2: čti až za mezeru
+Decide first what kind of word is missing. ~ Nejdřív urči, jaký druh slova chybí.
+| Missing | Example
+| **a helping verb** ~ pomocné sloveso | How long **have** you been waiting?
+| **a preposition or particle** ~ předložka nebo částice | We ran **out** of milk.
+| **a linking word** ~ spojka | Don’t go **unless** you want to.
+| **an empty subject** ~ prázdný podmět | **There** is no time. **It** is late.
+Practise with a night baker: [[cae-open-cloze-dialogue|Part 2: one word in each gap]]. ~ Procvič si to s noční pekařkou.
+## Part 3: ask three questions || Část 3: polož si tři otázky
+| Question | Example
+| **Noun, verb, adjective or adverb?** ~ Jaký slovní druh? | his ___ (KNOW) → knowledge
+| **Positive or negative?** ~ Kladné, nebo záporné? | Nobody believed it: unconvincing
+| **One or more?** ~ Jedno, nebo víc? | three ___ (WEAK) → weaknesses
+The negative prefix is the one people forget. The grammar looks right, only the meaning is the opposite. ~ Na zápornou předponu se zapomíná nejčastěji. Gramaticky je to v pořádku, jen význam je opačný.
+Practise: [[cae-word-formation-dialogue|Part 3: change the word]]. ~ Procvič si to.
+## Part 4: three to six words || Část 4: tři až šest slov
+The second sentence must mean the same, and you must use the key word exactly as it is. Each sentence can bring two points, so half an answer is still worth writing. ~ Druhá věta musí znamenat totéž a klíčové slovo musíš použít přesně tak, jak je. Za každou větu můžeš mít dva body, proto se vyplatí napsat i půlku odpovědi.
+| Key word | It usually asks for
+| **WISH, RATHER** | a past form: I wish I had…, I’d rather you didn’t…
+| **SOONER, LITTLE, NO** | inversion: No sooner had I…, Little did I…
+| **SAID, THOUGHT** | He is said to…
+| **SPITE, DUE** | a noun instead of a verb: in spite of the rain, due to illness
+| **HAVING** | somebody does it for you: having the flat painted
+Two rounds: [[cae-keyword-1-gap|key word, set 1]] and [[cae-keyword-2-gap|key word, set 2]]. ~ Dvě kola.
+## Writing and Speaking || Psaní a mluvení
+In the essay you choose two of three points and say which one matters more, with a reason. Write to a reader who has never seen the task. ~ V eseji si vybereš dva ze tří bodů a řekneš, který je důležitější a proč. Piš čtenáři, který zadání nikdy neviděl.
+| Speaking part | What happens
+| **1** | short questions about you
+| **2** | one minute alone, comparing pictures
+| **3** | a task you solve together
+| **4** | a discussion about the same topic
+> You: They both show people waiting, but only the man in the first picture seems to enjoy it. ~ Na obou fotkách lidé čekají, ale jen muž na první fotce si to zřejmě užívá.
+> Partner: He might have finished work early. ~ Možná skončil dřív v práci.
+> You: Or he has nobody to hurry home to. What do you think? ~ Nebo nemá za kým spěchat domů. Co myslíš ty?
+Don’t describe the pictures. Compare them and guess: he might be, he must have, it looks as if. ~ Fotky nepopisuj. Porovnávej a odhaduj.
+! Although of the rain, we went out. → In spite of the rain, we went out. ~ Although + věta, in spite of + podstatné jméno.
+! No sooner I had sat down than the phone rang. → No sooner had I sat down than the phone rang. ~ Po no sooner je slovosled jako v otázce.
+! It depends of the weather. → It depends on the weather. ~ Depend on. Předložky jsou v části 2 pořád dokola.
+! He made a big progress. → He made great progress. ~ Progress je nepočitatelné, proto bez a.
+? What happens if I don’t reach 180 points? || If you get between 160 and 179, you still receive a certificate, but it says B2. ~ Co když nedosáhnu na 180 bodů? || Když máš 160 až 179, certifikát stejně dostaneš, ale bude na něm B2.
+? Does “isn’t” count as one word in Part 4? || No, short forms count as two words: is + not. The exception is “can’t”, because “cannot” is one word. ~ Počítá se „isn’t“ v části 4 jako jedno slovo? || Ne, stažené tvary se počítají jako dvě slova: is + not. Výjimkou je „can’t“, protože „cannot“ je jedno slovo.
+? Can I use American spelling? || Yes, but stay with one style in the whole text. Don’t write “colour” in one line and “favorite” in the next. ~ Můžu psát americkým pravopisem? || Ano, ale drž se v celém textu jednoho. Nepiš na jednom řádku „colour“ a na dalším „favorite“.

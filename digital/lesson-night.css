@@ -54,3 +54,5 @@ html.ecb-night body.dig img{filter:brightness(.92)}
 html.ecb-night body.dig .likerow .lbtn.lk:not([aria-pressed="true"]){background:var(--card)!important;color:var(--ink)!important;border-color:var(--line)!important}
 html.ecb-night body.dig .likerow .lbtn.lk[aria-pressed="true"]{background:var(--gold)!important;color:#14110A!important}
 html.ecb-night body.dig .lfl-b{background:var(--card)!important;color:var(--ink)!important;border-color:var(--line)!important}
+/* 29 Dec 2026: the "saved in this browser" note stayed light with light text */
+html.ecb-night body.dig .keep{background:var(--card);color:var(--ink)}

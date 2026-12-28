@@ -4,6 +4,8 @@
    Exercise:  # name | type | level | topic | title | Czech title | instruction, then one line per question:
      quiz    question | right | wrong | wrong | Czech | reason | Czech reason
      gap     text with ___ | answer; answer | Czech | reason | Czech reason       (write: the same, with the sentence to change first)
+     quiz with four options: one more field, the wrong ones after the right one
+     dialogue  Name: text with {answer/answer} | Czech | reason | Czech reason   (one gap in a line; a line without a gap has only the Czech; - as Name = no name)
      circle  text with {right/wrong/wrong} | Czech | reason | Czech reason        order: the sentence | Czech | reason | Czech reason
    Listening: # name | level | topic | title | Czech title | description, then before:, Name/voice: text, ? question (as quiz), w word | meaning | example | Czech, ask: */
 'use strict';
@@ -14,15 +16,21 @@ const die = (m) => { throw new Error('tools/roads: ' + m); };
 const cut = (l, n) => { const p = l.split(/\s*\|\s+|\s+\|\s*/).map((x) => x.trim()); if (p.length !== n || p.some((x) => !x)) die(`${n} fields expected, ${p.length} found: ${l}`); return p; };
 const tr = (en, cs) => { if (cz[en] && cz[en] !== cs) die('two Czech lines for: ' + en); cz[en] = cs; };
 const forms = (s) => s.split(/\s*;\s*/).flatMap((x) => (x.includes('’') ? [x, x.replace(/’/g, "'")] : [x])).filter((x, i, a) => a.indexOf(x) === i);
+const AREA = { 'Diplomatic English': 'vocab' }; /* a topic that is not grammar */
 let k = '', e = null;
 for (const l of read('exercises')) {
   if (!l.trim()) continue;
   if (l.startsWith('# ')) {
     const [name, type, level, topic, title, czTitle, ins] = cut(l.slice(2), 7); k = name; if (out[k]) die('twice: ' + k);
-    e = out[k] = { type, level, pack: topic, area: 'grammar', tags: ['grammar', topic.toLowerCase()], title, description: ins, instructions: ins, items: [] }; titles[title] = czTitle; continue;
+    e = out[k] = { type, level, pack: topic, area: AREA[topic] || 'grammar', tags: [AREA[topic] || 'grammar', topic.toLowerCase()], title, description: ins, instructions: ins, ...(type === 'dialogue' ? { lines: [], n: 0 } : { items: [] }) }; titles[title] = czTitle; continue;
   }
-  const i = e.items.length; let it, c, w, v;
-  if (e.type === 'quiz') { const p = cut(l, 7); it = { q: p[0], options: p.slice(1, 4), answer: 0 }; [c, w, v] = p.slice(4); tr(p[0], c); }
+  const i = (e.items || []).length; let it, c, w, v;
+  if (e.type === 'dialogue') {
+    const gap = /\{[^}]+\}/.test(l), p = cut(l, gap ? 4 : 2), m = p[0].match(/^([^:]{1,20}): (.+)$/); if (!m || (p[0].match(/\{/g) || []).length > 1) die('a line of a conversation is Name: text, with one gap: ' + l);
+    const t = m[2].replace(/\{([^}]+)\}/, (_, a) => '{' + a.split('/').flatMap((x) => forms(x)).join('|') + '}');
+    e.lines.push([m[1], t]); tr(t, p[1]); if (gap) why.push([k, 'd' + e.n++, p[2], p[3]].join('|')); continue;
+  }
+  if (e.type === 'quiz') { const n = l.split(' | ').length === 8 ? 8 : 7, p = cut(l, n); it = { q: p[0], options: p.slice(1, n - 3), answer: 0 }; [c, w, v] = p.slice(n - 3); tr(p[0], c); }
   else if (e.type === 'gap') { const p = cut(l, 5); it = { text: p[0], answer: forms(p[1]) }; [c, w, v] = p.slice(2); tr(p[0], c); }
   else if (e.type === 'write') { const p = cut(l, 5); it = { prompt: p[0], answer: forms(p[1]) }; [c, w, v] = p.slice(2); tr(p[0], c); }
   else if (e.type === 'circle') { const p = cut(l, 4); it = { text: p[0].replace(/\{([^}]+)\}/, (m, o) => '{' + o.split('/').join('|') + '}') }; if (!/\{[^|}]+\|/.test(it.text)) die('no choice in ' + l); [c, w, v] = p.slice(1); tr(it.text, c); }
@@ -42,6 +50,7 @@ for (const l of read('listenings')) {
   else if ((m = l.match(/^(\S+)\/([fm]\d): (.+)$/))) { if (!e.speakers.includes(m[1])) e.speakers.push(m[1]); e.lines.push([m[1], m[3]]); scripts[k].push([m[2], m[3]]); }
   else die('what is this: ' + l);
 }
+for (const x of Object.values(out)) delete x.n;
 /* a quoted piece in a reason of a listening must be in the recording, word for word */
 const flat = (s) => s.toLowerCase().replace(/[^a-z0-9’' ]+/g, ' ').replace(/['’]/g, '').replace(/\s+/g, ' ').trim();
 for (const x of why) { const [n, , w] = x.split('|'); if (out[n].type !== 'listen') continue; const all = flat(out[n].lines.map((y) => y[1]).join(' ')); for (const q of w.matchAll(/“([^”]+)”/g)) if (!/^Would you mind/.test(q[1]) && !all.includes(flat(q[1]))) die(`${n}: not in the recording: ${q[1]}`); }

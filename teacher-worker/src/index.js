@@ -105,6 +105,16 @@ async function findStudent(env, teacherId, groupId, sid, name) {
   if (groupId) await markJoined(env, id);
   return { id, name: n };
 }
+/* the site owner's student with exactly this name (one person only), never a new one */
+async function ownerTeachers(env) {
+  const mails = String(env.ADMIN_EMAILS || "").toLowerCase().split(",").map((s) => s.trim()).filter(Boolean);
+  return (((await env.DB.prepare("SELECT id FROM teachers WHERE email IN (SELECT value FROM json_each(?1))").bind(JSON.stringify(mails)).all()).results) || []).map((x) => x.id);
+}
+async function ownerStudent(env, name) {
+  const all = ((await env.DB.prepare("SELECT id, name FROM students WHERE teacher_id IN (SELECT value FROM json_each(?1))").bind(JSON.stringify(await ownerTeachers(env))).all()).results) || [];
+  const hit = all.filter((x) => plain(x.name) === plain(name));
+  return hit.length === 1 ? hit[0].id : null;
+}
 /* a group typed by name: found ignoring capitals, or made (max 100) */
 async function groupByName(env, teacherId, name) {
   const n = oneLine(name, 60);
@@ -430,6 +440,38 @@ async function route(req, env) {
     return json(req, env, { ok: true, name: st.name, saved: true });
   }
 
+  /* An exercise finished WITHOUT a homework link, so that the teacher sees everything a student did (29 Dec 2026).
+     items: [{ex, day, sids: [ids this browser knows], my: token of the personal page}] or {ex, day, name} when a student pressed "Send my score to Ondřej" and the browser does not know who they are.
+     A typed name always gets the same answer, so nobody can use it to find out which names are on a list.
+     Only for the site owner's own students until PRACTICE_ALL = "1" (wrangler.toml): the privacy page promises other teachers an e-mail before a change like this. */
+  if (p === "/practice" && M === "POST") {
+    const ip = req.headers.get("CF-Connecting-IP") || "?";
+    if (await bump(env, "prac:" + ip + ":" + minute(), 120) > cap(env, "PRACTICE_PER_ADDRESS_MINUTE", 120)) return fail(req, env, 429, "Too many. Wait a minute.");
+    const b = await body(req), t = now(), iso = (x) => new Date(x * 1000).toISOString().slice(0, 10);
+    const items = (Array.isArray(b.items) ? b.items : []).slice(0, 50).filter((x) => x && /^[a-z0-9-]{1,80}$/.test(String(x.ex || "")) && /^\d{4}-\d{2}-\d{2}$/.test(String(x.day || "")) && x.day <= iso(t + DAY) && x.day >= iso(t - 60 * DAY) && Number.isFinite(Date.parse(x.day)));
+    if (!items.length) return fail(req, env, 400, "Not valid.");
+    const who = new Map(), rows = [];
+    for (const x of items) {
+      const sids = (Array.isArray(x.sids) ? x.sids : []).map(String).filter((s) => /^[a-z0-9]{10}$/.test(s)).slice(0, 5);
+      const my = /^[a-z0-9]{20}$/.test(String(x.my || "")) ? String(x.my) : "";
+      const name = !sids.length && !my ? oneLine(x.name, 60) : "";
+      const k = JSON.stringify([sids, my, name]);
+      if (!who.has(k)) {
+        const ids = new Set(sids);
+        if (my) { const s = await env.DB.prepare("SELECT id FROM students WHERE token = ?1").bind(my).first(); if (s) ids.add(s.id); }
+        if (name) { const s = await ownerStudent(env, name); if (s) ids.add(s); }
+        who.set(k, [...ids]);
+      }
+      for (const id of who.get(k)) rows.push([id, x.ex, x.day, Math.min(t, Date.parse(x.day + "T12:00:00Z") / 1000)]);
+    }
+    /* only for a student who exists, and at most 100 a day for one student */
+    const mine = await ownerTeachers(env), open = String(env.PRACTICE_ALL || "") === "1" ? 1 : 0;
+    const known = rows.length ? new Set((((await env.DB.prepare("SELECT id FROM students WHERE id IN (SELECT value FROM json_each(?1)) AND (?2 = 1 OR teacher_id IN (SELECT value FROM json_each(?3)))").bind(JSON.stringify([...new Set(rows.map((r) => r[0]))]), open, JSON.stringify(mine)).all()).results) || []).map((x) => x.id)) : new Set();
+    const good = rows.filter((r) => known.has(r[0]));
+    if (good.length) await env.DB.batch(good.slice(0, 250).map((r) => env.DB.prepare("INSERT OR IGNORE INTO practice (student_id, ex, day, at) SELECT ?1, ?2, ?3, ?4 WHERE (SELECT COUNT(*) FROM practice WHERE student_id = ?1 AND day = ?3) < 100").bind(...r)));
+    return json(req, env, { ok: true, ...(items.some((x) => !x.name) ? { counted: good.length > 0 } : {}) }); /* counted: the student page then says that the teacher sees it */
+  }
+
   if (p === "/send" && M === "POST") {
     const b = await body(req);
     const code = String(b.code || "");
@@ -510,7 +552,7 @@ async function route(req, env) {
   }
 
   /* Quiz Live (class game): students need no sign-in, the teacher does (checked inside) */
-  { const lr = await handleLearners(req, env, p, M, { json, fail, body, bump, now }); if (lr) return lr; }
+  { const lr = await handleLearners(req, env, p, M, { json, fail, body, bump, now, signedIn }); if (lr) return lr; }
   { const rr = await handleRoads(req, env, p, M, { json, fail, body, bump, now, EMAIL_RE }); if (rr) return rr; }
   { const gr = await handleGames(req, env, p, M, { json, fail, body, bump, signedIn, now, cap }); if (gr) return gr; }
 
@@ -536,12 +578,14 @@ async function route(req, env) {
   if (p === "/me" && M === "DELETE") {
     await env.DB.batch([
       env.DB.prepare("DELETE FROM results WHERE code IN (SELECT code FROM shares WHERE teacher_id = ?1)").bind(me.id),
+      env.DB.prepare("DELETE FROM practice WHERE student_id IN (SELECT id FROM students WHERE teacher_id = ?1)").bind(me.id),
       env.DB.prepare("DELETE FROM students WHERE teacher_id = ?1").bind(me.id),
       env.DB.prepare("DELETE FROM groups WHERE teacher_id = ?1").bind(me.id),
       env.DB.prepare("DELETE FROM link_devices WHERE code IN (SELECT code FROM shares WHERE teacher_id = ?1)").bind(me.id),
       env.DB.prepare("DELETE FROM teacher_use WHERE teacher_id = ?1").bind(me.id),
       env.DB.prepare("DELETE FROM shares WHERE teacher_id = ?1").bind(me.id),
       env.DB.prepare("DELETE FROM sessions WHERE teacher_id = ?1").bind(me.id),
+      env.DB.prepare("DELETE FROM learners WHERE id = ?1 AND NOT EXISTS (SELECT 1 FROM learner_sessions WHERE learner_id = ?1)").bind(me.id), /* the teacher's own practice; a separate student account stays */
       env.DB.prepare("DELETE FROM teachers WHERE id = ?1").bind(me.id),
     ]);
     return json(req, env, { ok: true });
@@ -634,6 +678,7 @@ async function route(req, env) {
     await env.DB.batch([
       env.DB.prepare("UPDATE shares SET student_id = NULL, active = 0 WHERE student_id IN (SELECT id FROM students WHERE group_id = ?1)").bind(g.id), /* links made for one of its students */
       env.DB.prepare("DELETE FROM results WHERE student_id IN (SELECT id FROM students WHERE group_id = ?1)").bind(g.id),
+      env.DB.prepare("DELETE FROM practice WHERE student_id IN (SELECT id FROM students WHERE group_id = ?1)").bind(g.id),
       env.DB.prepare("DELETE FROM students WHERE group_id = ?1").bind(g.id),
       env.DB.prepare("UPDATE shares SET group_id = NULL, active = 0 WHERE group_id = ?1").bind(g.id), /* its links are switched off, not turned into open links */
       env.DB.prepare("DELETE FROM groups WHERE id = ?1").bind(g.id),
@@ -715,6 +760,7 @@ async function route(req, env) {
     await env.DB.batch([
       env.DB.prepare("DELETE FROM results WHERE student_id = ?1 AND student_id IN (SELECT id FROM students WHERE teacher_id = ?2)").bind(m[1], me.id),
       env.DB.prepare("UPDATE shares SET student_id = NULL, active = 0 WHERE student_id = ?1 AND teacher_id = ?2").bind(m[1], me.id), /* links made only for them are switched off, not turned into open links */
+      env.DB.prepare("DELETE FROM practice WHERE student_id = ?1 AND student_id IN (SELECT id FROM students WHERE teacher_id = ?2)").bind(m[1], me.id),
       env.DB.prepare("DELETE FROM students WHERE id = ?1 AND teacher_id = ?2").bind(m[1], me.id),
     ]);
     return json(req, env, { ok: true });
@@ -736,6 +782,8 @@ async function route(req, env) {
       env.DB.prepare("DELETE FROM results WHERE student_id = ?2 AND EXISTS (SELECT 1 FROM results r WHERE r.code = results.code AND r.student_id = ?1 AND r.at > results.at)").bind(a.id, z.id),
       env.DB.prepare("DELETE FROM results WHERE student_id = ?1 AND code IN (SELECT code FROM results WHERE student_id = ?2)").bind(a.id, z.id),
       env.DB.prepare("UPDATE results SET student_id = ?2 WHERE student_id = ?1").bind(a.id, z.id),
+      env.DB.prepare("UPDATE OR IGNORE practice SET student_id = ?2 WHERE student_id = ?1").bind(a.id, z.id),
+      env.DB.prepare("DELETE FROM practice WHERE student_id = ?1").bind(a.id),
       env.DB.prepare("UPDATE shares SET student_id = ?2 WHERE student_id = ?1 AND teacher_id = ?3").bind(a.id, z.id, me.id), /* links they already have keep working */
       env.DB.prepare("DELETE FROM students WHERE id = ?1").bind(a.id),
       ...keep.map(([k, v]) => env.DB.prepare("UPDATE students SET " + k + " = ?2 WHERE id = ?1").bind(z.id, v)),
@@ -751,7 +799,8 @@ async function route(req, env) {
     const gv0 = await env.DB.prepare("SELECT code, title, url, created_at, student_id, group_id, active FROM shares WHERE teacher_id = ?1 AND (student_id = ?2 OR (student_id IS NULL AND group_id = ?3) OR code IN (SELECT code FROM results WHERE student_id = ?2)) ORDER BY created_at DESC LIMIT 120").bind(me.id, st.id, st.group_id || "-").all();
     const didCodes = new Set(((await env.DB.prepare("SELECT code FROM results WHERE student_id = ?1").bind(st.id).all()).results || []).map((x) => x.code));
     const gv = { results: (gv0.results || []).filter((x) => didCodes.has(x.code) || (x.active && x.created_at >= oldest(env) && (x.student_id || inGroupAt(st, x)))).slice(0, 100) };
-    return json(req, env, { student: st, given: gv.results || [], results: (r.results || []).map((x) => { const o = readParts(x.parts), q = progressOf(x, x); const parts = Object.keys(o).length ? Object.keys(o).map((k) => ({ ex: k, ...o[k] })).sort((a, b) => a.at - b.at) : null; const { parts: _p, ...rest } = x; return { ...rest, right_n: q.right, total: q.total, wrong: q.total - q.right, have: q.have, need: q.need, mistakes: safeList(x.mistakes), parts }; }) });
+    let own = []; try { own = ((await env.DB.prepare("SELECT ex, day FROM practice WHERE student_id = ?1 ORDER BY day DESC, at DESC, ex LIMIT 500").bind(st.id).all()).results) || []; } catch (e) { /* migration 017 not run yet */ }
+    return json(req, env, { student: st, own, given: gv.results || [], results: (r.results || []).map((x) => { const o = readParts(x.parts), q = progressOf(x, x); const parts = Object.keys(o).length ? Object.keys(o).map((k) => ({ ex: k, ...o[k] })).sort((a, b) => a.at - b.at) : null; const { parts: _p, ...rest } = x; return { ...rest, right_n: q.right, total: q.total, wrong: q.total - q.right, have: q.have, need: q.need, mistakes: safeList(x.mistakes), parts }; }) });
   }
 
   /* ---- private mode: one big table. Every student with note and group, and for one homework link who got it, who did it, who did not ---- */
@@ -792,12 +841,18 @@ async function route(req, env) {
       for (const x of rr) if (progressOf(byCode.get(x.code), x).all) fin.add(x.code + "|" + x.student_id);
     }
     const owes = (x) => (byS.get(x.id) || []).concat(byG.get(x.group_id) || []).filter((c) => given(c, x) && !fin.has(c.code + "|" + x.id)).length;
+    /* every exercise a student finished in the last 90 days: ex = all, exWeek = the last 7 days, own = without a homework link. A playlist counts each exercise in it. */
+    const count = new Map(), add = (id, at, own, n = 1) => { const c = count.get(id) || { ex: 0, exWeek: 0, own: 0, last: 0 }; c.ex += n; if (at >= weekAgo) c.exWeek += n; if (own) c.own += n; c.last = Math.max(c.last, at); count.set(id, c); };
+    for (const x of ((await env.DB.prepare("SELECT r.* FROM results r JOIN students s ON s.id = r.student_id WHERE s.teacher_id = ?1").bind(me.id).all()).results) || []) { const q = Object.values(readParts(x.parts)); if (q.length) q.forEach((k) => add(x.student_id, k.at || x.at, false)); else add(x.student_id, x.at, false); }
+    try {
+      for (const x of ((await env.DB.prepare("SELECT p.student_id, COUNT(*) AS n, SUM(p.at >= ?2) AS w, MAX(p.at) AS last FROM practice p JOIN students s ON s.id = p.student_id WHERE s.teacher_id = ?1 GROUP BY p.student_id").bind(me.id, weekAgo).all()).results) || []) { add(x.student_id, 0, true, x.n); const c = count.get(x.student_id); c.exWeek += x.w || 0; c.last = Math.max(c.last, x.last || 0); }
+    } catch (e) { /* migration 017 not run yet */ }
     const rows = studs.map((x) => {
-      const r = res.get(x.id);
+      const r = res.get(x.id), c = count.get(x.id) || { ex: 0, exWeek: 0, own: 0, last: 0 };
       const assigned = !!sh && given(sh, x);
       const cells = {};
       for (const c of cols) { const q = cres.get(c.code + "|" + x.id), g = given(c, x); if (q || g) cells[c.code] = { assigned: g, status: q ? stat(c, q) : null }; } /* only what this student has something to do with */
-      return { ...x, assigned, done: x.done, owes: owes(x), cells, status: r ? { ...stat(sh, r), secs: r.secs, attempts: r.attempts, mistakes: safeList(r.mistakes) } : null };
+      return { ...x, assigned, done: x.done, ex: c.ex, exWeek: c.exWeek, own: c.own, last_at: c.last || x.last_at, owes: owes(x), cells, status: r ? { ...stat(sh, r), secs: r.secs, attempts: r.attempts, mistakes: safeList(r.mistakes) } : null };
     });
     return json(req, env, { students: rows, groups, shares: shs.map((x) => publicShare(x)), cols: cols.map((x) => publicShare(x)), share: sh ? publicShare(sh) : null, missed });
   }
@@ -872,6 +927,7 @@ export default {
       ...forgetRoadMails(env, now()),
       /* students' results are kept 90 days, then forgotten (the names stay on the teacher's list until they delete them) */
       env.DB.prepare("DELETE FROM results WHERE at < ?1").bind(now() - cap(env, "RESULT_DAYS", 90) * DAY),
+      env.DB.prepare("DELETE FROM practice WHERE at < ?1").bind(now() - cap(env, "RESULT_DAYS", 90) * DAY),
     ]);
   },
 };

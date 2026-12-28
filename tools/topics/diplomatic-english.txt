@@ -1,0 +1,70 @@
+topic: Diplomatic English
+cz: Diplomatická angličtina
+title: Say no without losing a friend
+lead: Your English is good, your grammar is fine, and still an e-mail comes back cold. Usually it is not a mistake. It is the tone. Here is how to disagree, refuse and complain so that people still like you. ~ Angličtinu umíš, gramatika sedí, a přesto přijde studená odpověď. Většinou to není chyba, je to tón. Tady najdeš, jak nesouhlasit, odmítnout a stěžovat si tak, aby tě lidé měli pořád rádi.
+ws: Something kind first, then the bad news. I’m afraid = bohužel. The past form (I was wondering) makes a request softer, it doesn’t talk about the past.
+wg: I’m ___ we can’t come on Friday. | afraid | C1
+wg: Would you ___ closing the window? | mind | C1
+wg: I was ___ if you could help me with this text. | wondering | C1
+wg: There ___ to be a mistake in the bill. | seems | C1
+wg: I see your ___, but we don’t have the money. | point | C1
+wg: We ___ to inform you that the course is full. | regret | C1
+wg: We ___ your patience. (= thank you for it) | appreciate | C1
+wg: We are sorry for any ___ this may have caused. | inconvenience | C1
+wg: Please don’t ___ to contact me. | hesitate | C1
+wg: With all due ___, I don’t agree. | respect | C1
+wsskip: .*
+see: Hedging and impersonal passives; Business English; C1 Speaking: Linking & Interaction
+src: Oxford Learner’s Dictionaries, British Council LearnEnglish
+## Four ways to make a sentence softer || Čtyři způsoby, jak větu zjemnit
+| What you do | Direct | Diplomatic
+| **Add a warning** ~ předem připrav | We can’t do it. | I’m afraid we can’t do it.
+| **Use a past form** ~ použij minulý tvar | I want to ask you something. | I wanted to ask you something.
+| **Say it is small** ~ zmenši to | There is a problem. | There seems to be a small problem.
+| **Turn it into a question** ~ udělej z toho otázku | Make it shorter. | Could we make it a little shorter?
+One of them is enough for most situations. If you use all four in one sentence, people will wonder what terrible thing has happened. ~ Na většinu situací stačí jeden. Když je dáš do jedné věty všechny čtyři, lidé se leknou, co hrozného se stalo.
+Start here: [[dip-soften-quiz|How would a diplomat say it?]] ~ Začni tady.
+## The past that is not past || Minulý čas, který není minulý
+**I was wondering if you could help me** is about now, not about yesterday. The past form takes one step back and leaves the other person space to say no. ~ „I was wondering if you could help me“ mluví o teď, ne o včerejšku. Minulý tvar udělá krok zpátky a druhému nechá prostor odmítnout.
+| Strength | Request
+| **direct** ~ přímé | Can you check this?
+| **polite** ~ zdvořilé | Could you check this, please?
+| **softer** ~ jemnější | Would you mind checking this?
+| **very soft** ~ velmi jemné | I was wondering if you could check this.
+After **would you mind** comes a verb with -ing: Would you mind waiting? If you talk about yourself, use if + past: Would you mind if I opened the window? ~ Po „would you mind“ je sloveso s -ing. Když mluvíš o sobě, použij if + minulý čas.
+Build some: [[dip-build-order|Build the polite sentence]]. ~ Pár si jich slož.
+## Disagree, but keep the person || Nesouhlas, ale nezaútoč
+First show that you have listened, then say what you think. The small word **but** does the turning. ~ Nejdřív ukaž, že jsi poslouchal, potom řekni svůj názor. Otočí to malé slovo „but“.
+> Petr: We should move the whole office to the new building in July. ~ Měli bychom v červenci přestěhovat celou kancelář do nové budovy.
+> Hana: I see where you’re coming from, but July may be difficult. Half of us are on holiday. ~ Chápu, jak to myslíš, ale červenec může být problém. Půlka z nás je na dovolené.
+> Petr: We could ask people to come back for two days. ~ Můžeme lidi poprosit, ať na dva dny přijedou.
+> Hana: We could. I’m just not sure they would still be talking to us in August. ~ To můžeme. Jen si nejsem jistá, že by s námi v srpnu ještě mluvili.
+| Phrase | What it does
+| **I see your point, but…** | You understand the argument and don’t accept it.
+| **I’m not sure I agree.** | A clear no in soft clothes.
+| **Let’s agree to disagree.** | You end the argument and stay friends.
+| **With all due respect, …** | Careful! After it, people expect a strong disagreement.
+Fill them in: [[dip-phrase-gap|Polite phrases: write the missing word]]. ~ Doplň je.
+## Bad news in an e-mail || Špatná zpráva v mailu
+| Step | Sentence
+| **1 Thank** ~ poděkuj | Thank you for your interest in the course.
+| **2 The news** ~ zpráva | Unfortunately, we are unable to offer you a place this time.
+| **3 The reason** ~ důvod | We had only twelve places and more than a hundred applications.
+| **4 A way on** ~ co dál | We would be happy to put you on the list for spring.
+Don’t hide the news in the fourth paragraph. Kind and clear can live in the same e-mail. ~ Neschovávej zprávu až do čtvrtého odstavce. Laskavost a jasnost se do jednoho mailu vejdou.
+Practise the words: [[dip-bad-news-circle|Give bad news kindly]]. ~ Procvič si slovíčka.
+## Read between the lines || Čti mezi řádky
+It works the other way round too. When someone is very polite, the message may be stronger than the words. The tone of voice and the situation decide, so take this table as a hint, not as a dictionary. ~ Platí to i obráceně. Když je někdo velmi zdvořilý, může být zpráva silnější než slova. Rozhoduje tón a situace, proto ber tabulku jako nápovědu, ne jako slovník.
+| They say | They may mean
+| **That’s an interesting idea.** | I’m not going to say yes.
+| **I’ll bear it in mind.** | Don’t wait for my call.
+| **It’s not quite what we wanted.** | We don’t want it.
+| **You might want to check page 3.** | There is a mistake on page 3.
+Can you hear it? [[dip-meaning-quiz|What do they really mean?]] Then try [[dip-landlord-dialogue|a difficult call with the landlord]]. ~ Slyšíš to? Potom zkus těžký hovor s majitelem bytu.
+! I want that you send me the file. → I’d like you to send me the file. ~ Want a would like: osoba + to + sloveso, nikdy that.
+! You must send it today. → Could you send it today, please? ~ České „musíte“ zní v angličtině jako rozkaz.
+! I don’t agree with you, it’s nonsense. → I’m not sure I agree. ~ Nesouhlas s názorem, neurážej člověka.
+! Would you mind to wait? → Would you mind waiting? ~ Would you mind + -ing.
+? Isn’t it dishonest to be so careful? || No, as long as the message stays. “I’m afraid we can’t offer you the job” is still a no. It becomes a problem when nobody can find the no. ~ Není taková opatrnost neupřímná? || Ne, pokud zpráva zůstane. „I’m afraid we can’t offer you the job“ je pořád ne. Problém nastane, když to ne nikdo nenajde.
+? How do I answer “Would you mind opening the door?” || If you are happy to do it, say “Not at all” or “Of course not”. The question means “Is it a problem for you?”, so “yes” would mean that it is. ~ Jak odpovím na „Would you mind opening the door?“ || Když to rád uděláš, řekni „Not at all“ nebo „Of course not“. Otázka znamená „Vadí ti to?“, takže „yes“ by znamenalo, že vadí.
+? Can I use these phrases with friends? || Some of them. “I see your point” and “Would you mind…?” work everywhere. “We regret to inform you” belongs in formal letters only. ~ Můžu tyhle fráze používat i s kamarády? || Některé ano. „I see your point“ a „Would you mind…?“ fungují všude. „We regret to inform you“ patří jen do formálních dopisů.

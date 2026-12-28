@@ -91,7 +91,7 @@
   var czAsked = false;
   function czLoad() {
     if (czAsked || !document.documentElement.classList.contains('cz-on')) return; czAsked = true;
-    ['cz-tr.js?v=ce51c3d6', 'cz-tr-lifted.js?v=3271ec18', 'cz-tr-upper.js?v=49711c24', 'cz-tr-grammar.js?v=46371d34', 'cz-tr-opts.js?v=a6cb7971'].forEach(function (f) {
+    ['cz-tr.js?v=ce51c3d6', 'cz-tr-lifted.js?v=3271ec18', 'cz-tr-upper.js?v=ad13d065', 'cz-tr-grammar.js?v=46371d34', 'cz-tr-opts.js?v=a6cb7971'].forEach(function (f) {
       var x = document.createElement('script'); x.src = f; x.async = false;
       x.onload = function () { [].forEach.call(root.querySelectorAll('.lvcz[data-q]'), function (p) { var c = window.CZ_TR && window.CZ_TR[p.getAttribute('data-q')]; if (c) { p.textContent = c; p.hidden = false; } }); };
       document.head.append(x);
@@ -196,7 +196,7 @@
     var m = levelIdx(st), o = overall(st, ls), lvl = ORDER[Math.max(o, 0)], beginner = o < 0;
     var g = skillIdx(st, 'g'), v = skillIdx(st, 'v'), l = ls ? lIdx(ls) : null;
     var res = { overall: lvl, grammar: lbl(g), vocabulary: lbl(v), listening: ls ? lbl(l) : '', mode: st.mode, date: new Date().toISOString().slice(0, 10) };
-    try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=89a58e44'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
+    try { var ps = document.createElement('script'); ps.src = '../assets/progress.js?v=d8bf68ed'; ps.onload = function () { window.lfSync && window.lfSync.tick(); }; document.head.append(ps); } catch (e) {}
     try { localStorage.setItem('lf-level', lvl); localStorage.setItem('lf-level-at', String(Math.floor(Date.now() / 1000))); localStorage.setItem('lf-level-detail', JSON.stringify(res)); } catch (e) {}
     root.innerHTML = ''; root.classList.add('lvres');
     root.append(el('p', 'sub', 'Your result'));

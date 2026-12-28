@@ -1164,6 +1164,1940 @@ const ADD = {
    }
   ]
  },
+ "pcl-form-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Participle clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "participle clauses"
+  ],
+  "title": "Not knowing, having missed, written",
+  "description": "Tap the right form.",
+  "instructions": "Tap the right form.",
+  "items": [
+   {
+    "text": "{Not knowing|Not know|Don’t knowing} anyone at the party, I stood next to the food."
+   },
+   {
+    "text": "{Having missed|Have missed|Missed} the last train, we slept at the station."
+   },
+   {
+    "text": "{Written|Writing|Having written} in 1920, the letter was never sent."
+   },
+   {
+    "text": "{Surrounded|Surrounding|Having surrounded} by photographers, the actor couldn’t get to his car."
+   },
+   {
+    "text": "She left the office without {saying|say|said} a word."
+   },
+   {
+    "text": "On {opening|open|opened} the box, he burst out laughing."
+   },
+   {
+    "text": "{Having been|Have been|Been} warned twice, he finally put on a helmet."
+   }
+  ]
+ },
+ "pcl-reduced-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Participle clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "participle clauses"
+  ],
+  "title": "The man sitting by the window",
+  "description": "Write the -ing form or the past participle.",
+  "instructions": "Write the -ing form or the past participle.",
+  "items": [
+   {
+    "text": "The woman ___ (sit) by the window is my dentist.",
+    "answer": [
+     "sitting"
+    ]
+   },
+   {
+    "text": "Most of the people ___ (invite) to the wedding came by train.",
+    "answer": [
+     "invited"
+    ]
+   },
+   {
+    "text": "The road ___ (lead) to the castle is closed.",
+    "answer": [
+     "leading"
+    ]
+   },
+   {
+    "text": "Any luggage ___ (leave) on the platform will be removed.",
+    "answer": [
+     "left"
+    ]
+   },
+   {
+    "text": "We are looking for someone ___ (speak) fluent German.",
+    "answer": [
+     "speaking"
+    ]
+   },
+   {
+    "text": "The paintings ___ (steal) in 1990 have never been found.",
+    "answer": [
+     "stolen"
+    ]
+   },
+   {
+    "text": "There were hundreds of fans ___ (wait) outside the hotel.",
+    "answer": [
+     "waiting"
+    ]
+   }
+  ]
+ },
+ "pcl-dangling-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Participle clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "participle clauses"
+  ],
+  "title": "Walking home, who saw the fox?",
+  "description": "The first part must belong to the first person or thing in the second part.",
+  "instructions": "The first part must belong to the first person or thing in the second part.",
+  "items": [
+   {
+    "q": "Walking home last night, ___.",
+    "options": [
+     "I saw a fox",
+     "a fox ran past me",
+     "there was a fox"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Having finished the exam, ___.",
+    "options": [
+     "she handed in her paper",
+     "her paper was handed in",
+     "it was time to go"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Built on a hill, ___.",
+    "options": [
+     "the hotel has a wonderful view",
+     "you can see the sea from the hotel",
+     "the view is wonderful"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Not having a map, ___.",
+    "options": [
+     "we soon got lost",
+     "the streets confused us",
+     "it was hard to find the way"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Worried about the noise, ___.",
+    "options": [
+     "Eva called the landlord",
+     "the landlord got a call from Eva",
+     "a call was made to the landlord"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "After reading the contract twice, ___.",
+    "options": [
+     "he refused to sign it",
+     "it was still unclear",
+     "the price seemed too high"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Used correctly, ___.",
+    "options": [
+     "this tool can save you hours",
+     "you can save hours with this tool",
+     "hours can be saved"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pcl-join-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "Participle clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "participle clauses"
+  ],
+  "title": "Join them: start with -ing or having",
+  "description": "Join the two sentences. Start with the word in brackets.",
+  "instructions": "Join the two sentences. Start with the word in brackets.",
+  "items": [
+   {
+    "prompt": "I didn’t want to wake her, so I took off my shoes. (Not)",
+    "answer": [
+     "Not wanting to wake her, I took off my shoes."
+    ]
+   },
+   {
+    "prompt": "He lost his keys, so he had to climb in through the window. (Having)",
+    "answer": [
+     "Having lost his keys, he had to climb in through the window."
+    ]
+   },
+   {
+    "prompt": "The bridge was built in 1357. It still carries thousands of people a day. (Built)",
+    "answer": [
+     "Built in 1357, the bridge still carries thousands of people a day."
+    ]
+   },
+   {
+    "prompt": "She felt ill, so she left work at noon. (Feeling)",
+    "answer": [
+     "Feeling ill, she left work at noon."
+    ]
+   },
+   {
+    "prompt": "We had already eaten, so we only ordered coffee. (Having)",
+    "answer": [
+     "Having already eaten, we only ordered coffee.",
+     "Having eaten already, we only ordered coffee."
+    ]
+   },
+   {
+    "prompt": "He was criticised by everyone, so he resigned. (Criticised)",
+    "answer": [
+     "Criticised by everyone, he resigned."
+    ]
+   },
+   {
+    "prompt": "I don’t speak Polish, so I needed an interpreter. (Not)",
+    "answer": [
+     "Not speaking Polish, I needed an interpreter."
+    ]
+   }
+  ]
+ },
+ "pcl-build-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Participle clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "participle clauses"
+  ],
+  "title": "Build a participle clause",
+  "description": "Put the words in order. The comma shows where the first part ends.",
+  "instructions": "Put the words in order. The comma shows where the first part ends.",
+  "items": [
+   {
+    "text": "Having read the reviews, we chose another restaurant.",
+    "hint": "Když jsme si přečetli recenze, vybrali jsme jinou restauraci."
+   },
+   {
+    "text": "Not knowing the answer, he changed the subject.",
+    "hint": "Protože neznal odpověď, změnil téma."
+   },
+   {
+    "text": "Asked about the money, the minister left the room.",
+    "hint": "Když se ministra zeptali na peníze, odešel z místnosti."
+   },
+   {
+    "text": "The storm hit the coast, destroying dozens of houses.",
+    "hint": "Bouře zasáhla pobřeží a zničila desítky domů."
+   },
+   {
+    "text": "All students wishing to apply should see me.",
+    "hint": "Všichni studenti, kteří se chtějí přihlásit, ať za mnou přijdou."
+   },
+   {
+    "text": "Compared with last year, prices are much higher.",
+    "hint": "V porovnání s loňskem jsou ceny mnohem vyšší."
+   }
+  ]
+ },
+ "subj-form-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "I suggest he be told",
+  "description": "Tap the form that fits formal English.",
+  "instructions": "Tap the form that fits formal English.",
+  "items": [
+   {
+    "text": "The doctor insisted that she {stay|to stay|staying} in bed."
+   },
+   {
+    "text": "It is essential that the water {be|to be|being} clean."
+   },
+   {
+    "text": "They demanded that the shop {return|returning|to return} their money."
+   },
+   {
+    "text": "I recommend that he {not sign|not to sign|not signing} anything today."
+   },
+   {
+    "text": "We propose that the meeting {be moved|be move|to be moved} to Friday."
+   },
+   {
+    "text": "It is vital that no one {touch|touching|to touch} the evidence."
+   },
+   {
+    "text": "The board requested that the report {be rewritten|rewriting|to be rewritten} by Monday."
+   }
+  ]
+ },
+ "subj-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "It is vital that he… Write the verb",
+  "description": "Write the verb without should. Use the base form.",
+  "instructions": "Write the verb without should. Use the base form.",
+  "items": [
+   {
+    "text": "The lawyer advised that he ___ (say) nothing.",
+    "answer": [
+     "say"
+    ]
+   },
+   {
+    "text": "It is important that the patient ___ (drink) enough water.",
+    "answer": [
+     "drink"
+    ]
+   },
+   {
+    "text": "The neighbours insisted that the dog ___ (be) kept on a lead.",
+    "answer": [
+     "be"
+    ]
+   },
+   {
+    "text": "My boss suggested that I ___ (take) a few days off.",
+    "answer": [
+     "take"
+    ]
+   },
+   {
+    "text": "The rules require that every visitor ___ (wear) a badge.",
+    "answer": [
+     "wear"
+    ]
+   },
+   {
+    "text": "She asked that her name not ___ (be) mentioned.",
+    "answer": [
+     "be"
+    ]
+   },
+   {
+    "text": "It was crucial that the letter ___ (arrive) before the hearing.",
+    "answer": [
+     "arrive"
+    ]
+   }
+  ]
+ },
+ "report-pattern-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "urge him to go or suggest going?",
+  "description": "Every reporting verb has its own pattern. Choose the one that works.",
+  "instructions": "Every reporting verb has its own pattern. Choose the one that works.",
+  "items": [
+   {
+    "q": "My friends urged me ___ the job.",
+    "options": [
+     "to take",
+     "taking",
+     "that I take"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He denied ___ the window.",
+    "options": [
+     "breaking",
+     "to break",
+     "him break"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She suggested ___ a taxi.",
+    "options": [
+     "taking",
+     "us to take",
+     "to take"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They accused him ___ about his age.",
+    "options": [
+     "of lying",
+     "for lying",
+     "to lie"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The company refused ___ the damage.",
+    "options": [
+     "to pay for",
+     "paying for",
+     "that it pay for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He apologised ___ my name.",
+    "options": [
+     "for forgetting",
+     "to forget",
+     "of forgetting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The police warned us ___ the lake.",
+    "options": [
+     "not to swim in",
+     "to not swimming in",
+     "don’t swim in"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "report-verbs-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "Say it with one strong verb",
+  "description": "Report the sentence. Use the verb in brackets in the past.",
+  "instructions": "Report the sentence. Use the verb in brackets in the past.",
+  "items": [
+   {
+    "prompt": "“I didn’t take the money,” he said. (deny)",
+    "answer": [
+     "He denied taking the money.",
+     "He denied having taken the money.",
+     "He denied that he had taken the money.",
+     "He denied he had taken the money.",
+     "He denied that he took the money."
+    ]
+   },
+   {
+    "prompt": "“I’ll carry your bags,” she said to me. (offer)",
+    "answer": [
+     "She offered to carry my bags."
+    ]
+   },
+   {
+    "prompt": "“You should see a lawyer,” Petr told her. (advise)",
+    "answer": [
+     "Petr advised her to see a lawyer."
+    ]
+   },
+   {
+    "prompt": "“Don’t forget to lock the door,” Mum told me. (remind)",
+    "answer": [
+     "Mum reminded me to lock the door."
+    ]
+   },
+   {
+    "prompt": "“Well done! You passed the exam,” they told him. (congratulate)",
+    "answer": [
+     "They congratulated him on passing the exam.",
+     "They congratulated him on having passed the exam."
+    ]
+   },
+   {
+    "prompt": "“I’m sorry I was late,” he said. (apologise)",
+    "answer": [
+     "He apologised for being late.",
+     "He apologised for having been late.",
+     "He apologized for being late."
+    ]
+   },
+   {
+    "prompt": "“You must pay today!” they told us. (insist)",
+    "answer": [
+     "They insisted that we pay that day.",
+     "They insisted that we pay today.",
+     "They insisted that we paid that day.",
+     "They insisted on us paying that day.",
+     "They insisted on our paying that day.",
+     "They insisted that we should pay that day."
+    ]
+   }
+  ]
+ },
+ "ell-to-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Ellipsis and substitution",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "ellipsis and substitution"
+  ],
+  "title": "I’d love to, but I can’t",
+  "description": "Finish the short sentence with one word.",
+  "instructions": "Finish the short sentence with one word.",
+  "items": [
+   {
+    "text": "“Would you like to come with us?” “I’d love ___.”",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "I hadn’t noticed the mistake, but my sister ___.",
+    "answer": [
+     "had",
+     "did"
+    ]
+   },
+   {
+    "text": "She works harder than I ___.",
+    "answer": [
+     "do",
+     "did",
+     "can"
+    ]
+   },
+   {
+    "text": "You don’t have to help me if you don’t want ___.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "He said he would pay me back, but he never ___.",
+    "answer": [
+     "did",
+     "has"
+    ]
+   },
+   {
+    "text": "“Has the parcel arrived?” “It should ___ by now.”",
+    "answer": [
+     "have"
+    ]
+   },
+   {
+    "text": "“Are you going to tell her?” “I suppose I’ll have ___.”",
+    "answer": [
+     "to"
+    ]
+   }
+  ]
+ },
+ "ell-one-such-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Ellipsis and substitution",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "ellipsis and substitution"
+  ],
+  "title": "one, those, such, do so",
+  "description": "Choose the word that saves you from repeating.",
+  "instructions": "Choose the word that saves you from repeating.",
+  "items": [
+   {
+    "q": "Our prices are lower than ___ of our competitors.",
+    "options": [
+     "those",
+     "them",
+     "that"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Employees who wish to leave early may ___, but they must tell their manager.",
+    "options": [
+     "do so",
+     "so do",
+     "do such"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The climate here is similar to ___ of northern Italy.",
+    "options": [
+     "that",
+     "this",
+     "those"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He asked for a refund, but ___ requests are rarely accepted.",
+    "options": [
+     "such",
+     "so",
+     "those of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "These glasses are dirty. Could we have some clean ___?",
+    "options": [
+     "ones",
+     "one",
+     "them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Will there be a strike?” “It appears ___.”",
+    "options": [
+     "so",
+     "it",
+     "that"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ who arrive late will not be let in.",
+    "options": [
+     "Those",
+     "These",
+     "Them"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ell-cut-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "Ellipsis and substitution",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "ellipsis and substitution"
+  ],
+  "title": "Cut the words you don’t need",
+  "description": "Write the sentence again without the words in brackets.",
+  "instructions": "Write the sentence again without the words in brackets.",
+  "items": [
+   {
+    "prompt": "We had dinner and (we) went to bed.",
+    "answer": [
+     "We had dinner and went to bed."
+    ]
+   },
+   {
+    "prompt": "She can speak Italian and (she can) read Greek.",
+    "answer": [
+     "She can speak Italian and read Greek."
+    ]
+   },
+   {
+    "prompt": "(Have you) Got a minute?",
+    "answer": [
+     "Got a minute?"
+    ]
+   },
+   {
+    "prompt": "(It) Doesn’t matter.",
+    "answer": [
+     "Doesn’t matter.",
+     "Doesn't matter."
+    ]
+   },
+   {
+    "prompt": "I asked him to stay, but he didn’t want to (stay).",
+    "answer": [
+     "I asked him to stay, but he didn’t want to.",
+     "I asked him to stay, but he didn't want to."
+    ]
+   },
+   {
+    "prompt": "Some guests ate meat and others (ate) fish.",
+    "answer": [
+     "Some guests ate meat and others fish."
+    ]
+   },
+   {
+    "prompt": "If (it is) necessary, call me at home.",
+    "answer": [
+     "If necessary, call me at home."
+    ]
+   }
+  ]
+ },
+ "ell-formal-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Ellipsis and substitution",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "ellipsis and substitution"
+  ],
+  "title": "Can you leave it out?",
+  "description": "Tap the only version that is correct.",
+  "instructions": "Tap the only version that is correct.",
+  "items": [
+   {
+    "text": "We always wash our hands before {we eat|eat|we eating}."
+   },
+   {
+    "text": "“Is Jana coming?” “I’m afraid {not|no|don’t}.”"
+   },
+   {
+    "text": "I’ve never been to Iceland, but I’d like {to|so|do}."
+   },
+   {
+    "text": "“I can’t stand this song.” “{Neither can I|So can’t I|Neither I can}.”"
+   },
+   {
+    "text": "She was asked to resign and {did so|did it so|so she does} the next day."
+   },
+   {
+    "text": "Is the flight delayed? If {so|yes|it}, we’ll have time for a coffee."
+   },
+   {
+    "text": "My flat is bigger than {my brother’s|my brother|the my brother’s one}."
+   }
+  ]
+ },
+ "ell-build-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Ellipsis and substitution",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "ellipsis and substitution"
+  ],
+  "title": "Short but complete",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "I wanted to help, but I wasn’t able to.",
+    "hint": "Chtěl jsem pomoct, ale nemohl jsem."
+   },
+   {
+    "text": "Their results were better than those of last year.",
+    "hint": "Jejich výsledky byly lepší než ty loňské."
+   },
+   {
+    "text": "He promised to call and actually did so.",
+    "hint": "Slíbil, že zavolá, a opravdu to udělal."
+   },
+   {
+    "text": "Those who need more time should ask for it.",
+    "hint": "Kdo potřebuje víc času, ať si o něj řekne."
+   },
+   {
+    "text": "I have never seen such a mess before.",
+    "hint": "Takový nepořádek jsem ještě neviděl."
+   }
+  ]
+ },
+ "nom-noun-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Nominalisation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "nominalisation"
+  ],
+  "title": "decide → a decision",
+  "description": "Make a noun from the word in brackets.",
+  "instructions": "Make a noun from the word in brackets.",
+  "items": [
+   {
+    "text": "They have finally reached a ___ (decide).",
+    "answer": [
+     "decision"
+    ]
+   },
+   {
+    "text": "His ___ (refuse) to answer surprised everyone.",
+    "answer": [
+     "refusal"
+    ]
+   },
+   {
+    "text": "We are waiting for the ___ (approve) of the budget.",
+    "answer": [
+     "approval"
+    ]
+   },
+   {
+    "text": "There has been a sharp ___ (grow) in online sales.",
+    "answer": [
+     "growth"
+    ]
+   },
+   {
+    "text": "The ___ (fail) of the engine caused the accident.",
+    "answer": [
+     "failure"
+    ]
+   },
+   {
+    "text": "Nobody doubts her ___ (able) to lead the team.",
+    "answer": [
+     "ability"
+    ]
+   },
+   {
+    "text": "The ___ (analyse) of the data took three months.",
+    "answer": [
+     "analysis"
+    ]
+   }
+  ]
+ },
+ "nom-prep-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Nominalisation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "nominalisation"
+  ],
+  "title": "an increase in, a reason for",
+  "description": "Nouns bring their own preposition. Choose it.",
+  "instructions": "Nouns bring their own preposition. Choose it.",
+  "items": [
+   {
+    "q": "There has been an increase ___ the number of complaints.",
+    "options": [
+     "in",
+     "of",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the reason ___ the delay?",
+    "options": [
+     "for",
+     "of",
+     "to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lack ___ sleep affects your memory.",
+    "options": [
+     "of",
+     "in",
+     "for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The new law had little effect ___ prices.",
+    "options": [
+     "on",
+     "to",
+     "in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We need a solution ___ this problem.",
+    "options": [
+     "to",
+     "of",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is growing demand ___ electric cars.",
+    "options": [
+     "for",
+     "after",
+     "of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The report led to a change ___ policy.",
+    "options": [
+     "in",
+     "at",
+     "to"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "nom-rewrite-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "Nominalisation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "nominalisation"
+  ],
+  "title": "From a verb to a noun",
+  "description": "Finish the formal sentence. Write the whole sentence.",
+  "instructions": "Finish the formal sentence. Write the whole sentence.",
+  "items": [
+   {
+    "prompt": "They decided to close the school, and it shocked the town. → The decision …",
+    "answer": [
+     "The decision to close the school shocked the town."
+    ]
+   },
+   {
+    "prompt": "The company expanded rapidly, and it created many jobs. → The company’s rapid …",
+    "answer": [
+     "The company’s rapid expansion created many jobs.",
+     "The company's rapid expansion created many jobs."
+    ]
+   },
+   {
+    "prompt": "He refused to apologise, and it made things worse. → His …",
+    "answer": [
+     "His refusal to apologise made things worse.",
+     "His refusal to apologize made things worse."
+    ]
+   },
+   {
+    "prompt": "The train arrived late, and it caused problems. → The late …",
+    "answer": [
+     "The late arrival of the train caused problems."
+    ]
+   },
+   {
+    "prompt": "Prices rose, and it surprised the experts. → The rise …",
+    "answer": [
+     "The rise in prices surprised the experts."
+    ]
+   },
+   {
+    "prompt": "They failed to act, and it cost them millions. → Their …",
+    "answer": [
+     "Their failure to act cost them millions."
+    ]
+   },
+   {
+    "prompt": "She was absent, and nobody noticed it. → Nobody noticed her …",
+    "answer": [
+     "Nobody noticed her absence."
+    ]
+   }
+  ]
+ },
+ "nom-verb-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Nominalisation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "nominalisation"
+  ],
+  "title": "reach a decision, conduct research",
+  "description": "Formal nouns need a verb. Tap the one that goes with them.",
+  "instructions": "Formal nouns need a verb. Tap the one that goes with them.",
+  "items": [
+   {
+    "text": "The university is {conducting|making|giving} research into sleep."
+   },
+   {
+    "text": "After six hours they {reached|arrived|came} an agreement."
+   },
+   {
+    "text": "The minister {gave|did|said} an explanation for the delay."
+   },
+   {
+    "text": "We need to {make|do|have} an improvement in customer service."
+   },
+   {
+    "text": "The police {carried out|carried on|carried off} a search of the house."
+   },
+   {
+    "text": "The new rules {came into|came to|went in} effect in May."
+   },
+   {
+    "text": "You should {take|make|do} these risks into account."
+   }
+  ]
+ },
+ "nom-build-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Nominalisation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "nominalisation"
+  ],
+  "title": "Build the formal sentence",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "The closure of the factory led to protests.",
+    "hint": "Uzavření továrny vedlo k protestům."
+   },
+   {
+    "text": "His lack of experience was a serious problem.",
+    "hint": "Jeho nedostatek zkušeností byl vážný problém."
+   },
+   {
+    "text": "There has been a steady improvement in air quality.",
+    "hint": "Kvalita ovzduší se stále zlepšuje."
+   },
+   {
+    "text": "The introduction of the euro took several years.",
+    "hint": "Zavedení eura trvalo několik let."
+   },
+   {
+    "text": "Their attempt to save the bank failed.",
+    "hint": "Jejich pokus zachránit banku selhal."
+   }
+  ]
+ },
+ "hedge-passive-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "Hedging and impersonal passives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hedging and impersonal passives"
+  ],
+  "title": "He is believed to live abroad",
+  "description": "Rewrite the sentence. Start with the words in brackets.",
+  "instructions": "Rewrite the sentence. Start with the words in brackets.",
+  "items": [
+   {
+    "prompt": "People believe that he lives abroad. (He is)",
+    "answer": [
+     "He is believed to live abroad."
+    ]
+   },
+   {
+    "prompt": "People say that the castle is haunted. (The castle)",
+    "answer": [
+     "The castle is said to be haunted."
+    ]
+   },
+   {
+    "prompt": "Experts think that the painting was stolen. (The painting)",
+    "answer": [
+     "The painting is thought to have been stolen."
+    ]
+   },
+   {
+    "prompt": "Everybody expects that prices will rise. (Prices)",
+    "answer": [
+     "Prices are expected to rise."
+    ]
+   },
+   {
+    "prompt": "Reports say that the company is losing money. (The company)",
+    "answer": [
+     "The company is reported to be losing money.",
+     "The company is said to be losing money."
+    ]
+   },
+   {
+    "prompt": "People know that she has helped many artists. (She)",
+    "answer": [
+     "She is known to have helped many artists."
+    ]
+   },
+   {
+    "prompt": "They estimate that the repairs will cost a million. (It)",
+    "answer": [
+     "It is estimated that the repairs will cost a million."
+    ]
+   }
+  ]
+ },
+ "hedge-infinitive-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Hedging and impersonal passives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hedging and impersonal passives"
+  ],
+  "title": "said to be, to be doing or to have been?",
+  "description": "Look at the time. Then tap the right form.",
+  "instructions": "Look at the time. Then tap the right form.",
+  "items": [
+   {
+    "text": "The king is thought {to have died|to die|dying} of poison in 1290."
+   },
+   {
+    "text": "She is said {to be|to have|being} one of the best surgeons in Europe."
+   },
+   {
+    "text": "The two sides are believed {to be talking|to talking|be talking} at this very moment."
+   },
+   {
+    "text": "{It is|There is|He is} widely accepted that sleep improves memory."
+   },
+   {
+    "text": "The fire is reported {to have started|to started|to have start} in the kitchen."
+   },
+   {
+    "text": "There {are thought|is thought|thought} to be thousands of victims."
+   },
+   {
+    "text": "He was alleged {to have taken|that he took|taking} bribes."
+   }
+  ]
+ },
+ "hedge-word-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Hedging and impersonal passives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hedging and impersonal passives"
+  ],
+  "title": "One small word makes it careful",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "It would ___ that nobody checked the figures. (a verb: seem to be true)",
+    "answer": [
+     "appear",
+     "seem"
+    ]
+   },
+   {
+    "text": "The method works well, at least to some ___.",
+    "answer": [
+     "extent",
+     "degree"
+    ]
+   },
+   {
+    "text": "Children ___ to learn faster than adults. (a verb: usually do)",
+    "answer": [
+     "tend"
+    ]
+   },
+   {
+    "text": "As far as I ___, the shop is still open. (it is true if my information is right)",
+    "answer": [
+     "know",
+     "understand"
+    ]
+   },
+   {
+    "text": "The results ___ that the drug is safe. (a careful verb, not “prove”)",
+    "answer": [
+     "suggest",
+     "indicate",
+     "imply"
+    ]
+   },
+   {
+    "text": "Mistakes are ___ to happen. (certain)",
+    "answer": [
+     "bound",
+     "sure",
+     "certain",
+     "going"
+    ]
+   },
+   {
+    "text": "He is, in all ___, the oldest player in the league. (very probably)",
+    "answer": [
+     "likelihood",
+     "probability"
+    ]
+   }
+  ]
+ },
+ "hedge-soften-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Hedging and impersonal passives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hedging and impersonal passives"
+  ],
+  "title": "Which claim is careful?",
+  "description": "A reviewer says your sentence is too strong. Choose the careful version.",
+  "instructions": "A reviewer says your sentence is too strong. Choose the careful version.",
+  "items": [
+   {
+    "q": "“Coffee prevents headaches.”",
+    "options": [
+     "Coffee may help to prevent some headaches.",
+     "Coffee always prevents headaches.",
+     "Coffee will definitely stop headaches."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The plan failed because of the weather.”",
+    "options": [
+     "The weather was arguably one of the reasons why the plan failed.",
+     "The weather clearly ruined the plan.",
+     "Only the weather was to blame."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Young people don’t read.”",
+    "options": [
+     "Young people seem to read less than they used to.",
+     "Young people never read anything.",
+     "No young person reads any more."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“This proves that we were right.”",
+    "options": [
+     "This would seem to support our view.",
+     "This proves it beyond doubt.",
+     "This obviously means we were right."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Everybody hates the new office.”",
+    "options": [
+     "The new office has not been particularly popular.",
+     "Absolutely everybody hates the new office.",
+     "The new office is a total disaster."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You are wrong about the price.”",
+    "options": [
+     "I’m not entirely sure the price is right.",
+     "You are completely wrong about the price.",
+     "The price is wrong, and that’s that."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Tourism destroys cities.”",
+    "options": [
+     "In some cases, tourism can harm cities.",
+     "Tourism destroys every city.",
+     "Tourism is always bad for cities."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "hedge-build-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Hedging and impersonal passives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hedging and impersonal passives"
+  ],
+  "title": "Build the careful sentence",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "It is widely believed that exercise improves sleep.",
+    "hint": "Všeobecně se věří, že pohyb zlepšuje spánek."
+   },
+   {
+    "text": "The suspect is thought to have left the country.",
+    "hint": "Podezřelý prý opustil zemi."
+   },
+   {
+    "text": "There appears to be a problem with the figures.",
+    "hint": "Zdá se, že s čísly je nějaký problém."
+   },
+   {
+    "text": "This is not necessarily the best solution.",
+    "hint": "Tohle nemusí být nutně nejlepší řešení."
+   },
+   {
+    "text": "The new law is likely to cause confusion.",
+    "hint": "Nový zákon nejspíš způsobí zmatek."
+   }
+  ]
+ },
+ "advcond-time-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Advanced conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "advanced conditionals"
+  ],
+  "title": "Then or now? Mixed conditionals",
+  "description": "Ask when each half happens. Then tap the right form.",
+  "instructions": "Ask when each half happens. Then tap the right form.",
+  "items": [
+   {
+    "text": "If I had studied medicine, I {would be|would have been|will be} a doctor now."
+   },
+   {
+    "text": "If she weren’t so shy, she {would have spoken|would speak|had spoken} to him at the party last night."
+   },
+   {
+    "text": "If you {hadn’t eaten|didn’t eat|wouldn’t have eaten} so much last night, you wouldn’t feel sick now."
+   },
+   {
+    "text": "If he {spoke|speaks|would speak} better English, he would have got the job last week."
+   },
+   {
+    "text": "We {wouldn’t be|wouldn’t have been|won’t be} lost now if you had charged your phone."
+   },
+   {
+    "text": "If I {weren’t|am not|wouldn’t be} afraid of flying, I would have gone to Japan with them last year."
+   },
+   {
+    "text": "If they had bought that house in 2010, they {would be|had been|were} rich today."
+   }
+  ]
+ },
+ "advcond-inversion-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "Advanced conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "advanced conditionals"
+  ],
+  "title": "Say it without if",
+  "description": "Rewrite the sentence. Start with the word in brackets.",
+  "instructions": "Rewrite the sentence. Start with the word in brackets.",
+  "items": [
+   {
+    "prompt": "If I had known the truth, I would have told you. (Had)",
+    "answer": [
+     "Had I known the truth, I would have told you."
+    ]
+   },
+   {
+    "prompt": "If you need any help, please call us. (Should)",
+    "answer": [
+     "Should you need any help, please call us."
+    ]
+   },
+   {
+    "prompt": "If the plan failed, we would lose everything. (Were)",
+    "answer": [
+     "Were the plan to fail, we would lose everything."
+    ]
+   },
+   {
+    "prompt": "If I were in your position, I would accept. (Were)",
+    "answer": [
+     "Were I in your position, I would accept."
+    ]
+   },
+   {
+    "prompt": "If they hadn’t helped us, we would have failed. (Had)",
+    "answer": [
+     "Had they not helped us, we would have failed."
+    ]
+   },
+   {
+    "prompt": "If the goods arrive damaged, contact us at once. (Should)",
+    "answer": [
+     "Should the goods arrive damaged, contact us at once."
+    ]
+   },
+   {
+    "prompt": "If it hadn’t been for the rain, we would have won. (Had)",
+    "answer": [
+     "Had it not been for the rain, we would have won."
+    ]
+   }
+  ]
+ },
+ "advcond-suppose-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Advanced conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "advanced conditionals"
+  ],
+  "title": "if only, suppose, would rather, it’s time",
+  "description": "The time is now, but the verb goes one step back.",
+  "instructions": "The time is now, but the verb goes one step back.",
+  "items": [
+   {
+    "q": "If only I ___ how to fix it!",
+    "options": [
+     "knew",
+     "know",
+     "would know"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Suppose you ___ your job tomorrow. What would you do?",
+    "options": [
+     "lost",
+     "had lost",
+     "will have lost"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’d rather you ___ here.",
+    "options": [
+     "didn’t smoke",
+     "don’t smoking",
+     "not smoke"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s high time somebody ___ him the truth.",
+    "options": [
+     "told",
+     "will tell",
+     "has told"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If only we ___ the earlier train! We would be there by now.",
+    "options": [
+     "had caught",
+     "catch",
+     "would catch"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She looks as if she ___ a ghost. Of course she hasn’t.",
+    "options": [
+     "had seen",
+     "sees",
+     "would see"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’d rather you ___ me before you sold the car.",
+    "options": [
+     "had asked",
+     "have asked",
+     "ask"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "advcond-other-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Advanced conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "advanced conditionals"
+  ],
+  "title": "but for, provided, otherwise",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "But ___ your help, I would never have finished. (without)",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "You can borrow the car, ___ that you bring it back tonight. (only if)",
+    "answer": [
+     "provided",
+     "providing"
+    ]
+   },
+   {
+    "text": "Take a taxi, ___ you’ll miss your flight. (if you don’t)",
+    "answer": [
+     "otherwise",
+     "or",
+     "else"
+    ]
+   },
+   {
+    "text": "I won’t say a word ___ they ask me directly. (if they don’t)",
+    "answer": [
+     "unless"
+    ]
+   },
+   {
+    "text": "___ if you apologise, she won’t forgive you. (it makes no difference)",
+    "answer": [
+     "Even"
+    ]
+   },
+   {
+    "text": "Take some cash in ___ they don’t accept cards.",
+    "answer": [
+     "case"
+    ]
+   },
+   {
+    "text": "Were it not ___ the traffic, this would be a perfect place to live.",
+    "answer": [
+     "for"
+    ]
+   }
+  ]
+ },
+ "advcond-build-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Advanced conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "advanced conditionals"
+  ],
+  "title": "Build an advanced conditional",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "Had they asked me, I would have said yes.",
+    "hint": "Kdyby se mě zeptali, řekl bych ano."
+   },
+   {
+    "text": "Should you change your mind, let me know.",
+    "hint": "Kdybyste si to rozmysleli, dejte mi vědět."
+   },
+   {
+    "text": "If only I had listened to my parents.",
+    "hint": "Kéž bych byl poslechl rodiče."
+   },
+   {
+    "text": "Supposing it rains, where will we go?",
+    "hint": "Dejme tomu, že bude pršet. Kam půjdeme?"
+   },
+   {
+    "text": "I would rather you paid in cash.",
+    "hint": "Byl bych radši, kdybyste zaplatili hotově."
+   }
+  ]
+ },
+ "conc-word-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Concession and contrast",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "concession and contrast"
+  ],
+  "title": "much as, albeit, for all",
+  "description": "Choose the word that fits the grammar after the gap.",
+  "instructions": "Choose the word that fits the grammar after the gap.",
+  "items": [
+   {
+    "q": "___ I admire her work, I wouldn’t want to be her assistant.",
+    "options": [
+     "Much as",
+     "Despite",
+     "However"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The trip was useful, ___ exhausting.",
+    "options": [
+     "albeit",
+     "despite",
+     "whereas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ all his money, he is a lonely man.",
+    "options": [
+     "For",
+     "Although",
+     "Much"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The evidence is weak. ___, the case will go to court.",
+    "options": [
+     "Nevertheless",
+     "Although",
+     "Much as"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ the fact that nobody liked it, the film made millions.",
+    "options": [
+     "Despite",
+     "Even though",
+     "However"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ivan loves crowds, ___ his wife can’t stand them.",
+    "options": [
+     "whereas",
+     "despite",
+     "nevertheless"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ll go to the concert ___ I have to go alone.",
+    "options": [
+     "even if",
+     "even",
+     "despite"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "conc-notso-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Concession and contrast",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "concession and contrast"
+  ],
+  "title": "not so much angry as sad",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "She wasn’t so much angry ___ disappointed.",
+    "answer": [
+     "as"
+    ]
+   },
+   {
+    "text": "It’s not so ___ a hobby as a way of life.",
+    "answer": [
+     "much"
+    ]
+   },
+   {
+    "text": "Expensive ___ it was, we bought it.",
+    "answer": [
+     "as",
+     "though"
+    ]
+   },
+   {
+    "text": "However hard I ___ (try), I can’t remember her name.",
+    "answer": [
+     "try",
+     "tried"
+    ]
+   },
+   {
+    "text": "He may be rich, ___ he isn’t happy.",
+    "answer": [
+     "but",
+     "yet"
+    ]
+   },
+   {
+    "text": "In ___ of all our efforts, the shop had to close.",
+    "answer": [
+     "spite"
+    ]
+   },
+   {
+    "text": "The food was good. The service, on the other ___, was awful.",
+    "answer": [
+     "hand"
+    ]
+   }
+  ]
+ },
+ "conc-rewrite-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "Concession and contrast",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "concession and contrast"
+  ],
+  "title": "Rewrite it with a stronger word",
+  "description": "Rewrite the sentence. Start with the words in brackets.",
+  "instructions": "Rewrite the sentence. Start with the words in brackets.",
+  "items": [
+   {
+    "prompt": "Although I like him a lot, I can’t work with him. (Much as)",
+    "answer": [
+     "Much as I like him, I can’t work with him.",
+     "Much as I like him, I can't work with him."
+    ]
+   },
+   {
+    "prompt": "Although she is young, she has a lot of experience. (Young)",
+    "answer": [
+     "Young as she is, she has a lot of experience.",
+     "Young though she is, she has a lot of experience."
+    ]
+   },
+   {
+    "prompt": "Although he was ill, he finished the race. (Despite)",
+    "answer": [
+     "Despite being ill, he finished the race.",
+     "Despite his illness, he finished the race.",
+     "Despite the fact that he was ill, he finished the race."
+    ]
+   },
+   {
+    "prompt": "It doesn’t matter how fast you run, you won’t catch him. (However)",
+    "answer": [
+     "However fast you run, you won’t catch him.",
+     "However fast you run, you won't catch him."
+    ]
+   },
+   {
+    "prompt": "Although it rained, we enjoyed the trip. (In spite of)",
+    "answer": [
+     "In spite of the rain, we enjoyed the trip.",
+     "In spite of the fact that it rained, we enjoyed the trip."
+    ]
+   },
+   {
+    "prompt": "He is lazy rather than stupid. (He is not so much)",
+    "answer": [
+     "He is not so much stupid as lazy."
+    ]
+   },
+   {
+    "prompt": "Although the flat is small, it has everything. (Small)",
+    "answer": [
+     "Small as it is, the flat has everything.",
+     "Small though it is, the flat has everything.",
+     "Small as the flat is, it has everything.",
+     "Small though the flat is, it has everything."
+    ]
+   }
+  ]
+ },
+ "conc-formal-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Concession and contrast",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "concession and contrast"
+  ],
+  "title": "One clause or two?",
+  "description": "Look at the punctuation and at what comes next. Then tap.",
+  "instructions": "Look at the punctuation and at what comes next. Then tap.",
+  "items": [
+   {
+    "text": "{Although|However|Nevertheless} the results were poor, nobody lost their job."
+   },
+   {
+    "text": "The results were poor. {However|Although|Whereas}, nobody lost their job."
+   },
+   {
+    "text": "{Despite|Whereas|However} having no map, they found the village."
+   },
+   {
+    "text": "I made some mistakes. I passed, {though|although|even though}."
+   },
+   {
+    "text": "{Whatever|However|Whoever} you say, I won’t change my mind."
+   },
+   {
+    "text": "{However|Whatever|Much} tired he is, he always answers the phone."
+   },
+   {
+    "text": "The hotel is lovely, {albeit|although it|despite} a little noisy."
+   }
+  ]
+ },
+ "conc-build-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Concession and contrast",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "concession and contrast"
+  ],
+  "title": "Build the contrast",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "Much as I love Prague, I couldn’t live there.",
+    "hint": "Jakkoli Prahu miluju, žít bych tam nemohl."
+   },
+   {
+    "text": "Strange as it may sound, I enjoy Mondays.",
+    "hint": "Ať to zní sebedivněji, pondělky mám rád."
+   },
+   {
+    "text": "However careful you are, accidents still happen.",
+    "hint": "Ať jsi sebeopatrnější, nehody se stávají."
+   },
+   {
+    "text": "It was not so much a holiday as a survival course.",
+    "hint": "Nebyla to ani tak dovolená jako spíš kurz přežití."
+   },
+   {
+    "text": "For all its faults, it is a charming city.",
+    "hint": "Přes všechny své chyby je to okouzlující město."
+   }
+  ]
+ },
+ "inv-fronting-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Inversion and cleft sentences",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "inversion and cleft sentences"
+  ],
+  "title": "In the corner stood a piano: fronting",
+  "description": "Something other than the subject starts the sentence. Which order is right?",
+  "instructions": "Something other than the subject starts the sentence. Which order is right?",
+  "items": [
+   {
+    "q": "In the corner ___ with two broken keys.",
+    "options": [
+     "stood a piano",
+     "did stand a piano",
+     "a piano did"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "So loud ___ that nobody heard the phone.",
+    "options": [
+     "was the music",
+     "the music was",
+     "did the music be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Here ___! Run!",
+    "options": [
+     "comes the bus",
+     "does the bus come",
+     "comes it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The door opened and in ___.",
+    "options": [
+     "he came",
+     "came he",
+     "did he come"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Attached ___ of the contract.",
+    "options": [
+     "is a copy",
+     "a copy is",
+     "does a copy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Such ___ that people started crying.",
+    "options": [
+     "was her voice",
+     "her voice was",
+     "did her voice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At the top of the hill ___.",
+    "options": [
+     "stands a small chapel",
+     "does stand a small chapel",
+     "a small chapel does"
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "make-do-home-circle": {
   "type": "circle",
   "level": "A2",
@@ -3766,6 +5700,711 @@ const ADD = {
     ],
     "answer": 0
    }
+  ]
+ },
+ "dip-soften-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "How would a diplomat say it?",
+  "description": "You think the first sentence. Choose what you should say at work.",
+  "instructions": "You think the first sentence. Choose what you should say at work.",
+  "items": [
+   {
+    "q": "“This is wrong.”",
+    "options": [
+     "I’m not sure this is quite right.",
+     "This is wrong, sorry.",
+     "You must correct this."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I don’t want to come.”",
+    "options": [
+     "I’d love to, but I’m afraid I can’t make it.",
+     "I don’t want to, thank you.",
+     "No, I won’t come."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Your report is too long.”",
+    "options": [
+     "Could we make the report a little shorter?",
+     "Your report is a bit too long, isn’t it?",
+     "Why is your report so long?"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You didn’t send the file.”",
+    "options": [
+     "I don’t seem to have received the file.",
+     "You forgot to send the file.",
+     "You haven’t sent me the file yet."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“That’s a bad idea.”",
+    "options": [
+     "I can see why you suggest it, but I have a few doubts.",
+     "It’s quite a bad idea, I think.",
+     "Nobody will like this idea."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“It’s too expensive.”",
+    "options": [
+     "It’s slightly more than we were hoping to pay.",
+     "The price is too much.",
+     "You ask too much money."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m busy. Go away.”",
+    "options": [
+     "Would you mind if we talked about this later?",
+     "I have no time for you now.",
+     "Can’t you see I’m working?"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dip-phrase-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "Polite phrases: write the missing word",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "With all due ___, I don’t think that is true. (a noun: you value the person)",
+    "answer": [
+     "respect"
+    ]
+   },
+   {
+    "text": "I see where you’re ___ from, but the numbers say something else.",
+    "answer": [
+     "coming"
+    ]
+   },
+   {
+    "text": "I’m ___ we can’t offer you the job this time. (a word for bad news)",
+    "answer": [
+     "afraid",
+     "sorry"
+    ]
+   },
+   {
+    "text": "Would you ___ closing the door?",
+    "answer": [
+     "mind"
+    ]
+   },
+   {
+    "text": "Perhaps we could ___ to disagree on this one.",
+    "answer": [
+     "agree"
+    ]
+   },
+   {
+    "text": "I was ___ if you could look at my text.",
+    "answer": [
+     "wondering"
+    ]
+   },
+   {
+    "text": "Could I just make a small ___? (you have an idea)",
+    "answer": [
+     "suggestion",
+     "point",
+     "comment",
+     "proposal"
+    ]
+   }
+  ]
+ },
+ "dip-bad-news-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "Give bad news kindly",
+  "description": "Tap the word that fits a polite e-mail.",
+  "instructions": "Tap the word that fits a polite e-mail.",
+  "items": [
+   {
+    "text": "{Unfortunately|Badly|Pitily}, we are unable to refund your ticket."
+   },
+   {
+    "text": "We {regret|are regretting|pity} to inform you that the course is full."
+   },
+   {
+    "text": "I {appreciate|thank|am grateful} your patience while we look into this."
+   },
+   {
+    "text": "There {seems to be|is seeming|seems being} a small problem with your payment."
+   },
+   {
+    "text": "We would be {grateful|thankful for|appreciated} if you could reply by Friday."
+   },
+   {
+    "text": "I’m sorry for any {inconvenience|uncomfort|disagreeable} this may have caused."
+   },
+   {
+    "text": "Please don’t {hesitate|doubt|wait for} to contact me."
+   }
+  ]
+ },
+ "dip-meaning-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "What do they really mean?",
+  "description": "The words are nice. Read between the lines and choose the likely meaning.",
+  "instructions": "The words are nice. Read between the lines and choose the likely meaning.",
+  "items": [
+   {
+    "q": "Your boss: “That’s a very brave idea.”",
+    "options": [
+     "It sounds risky.",
+     "It’s the best idea of the year.",
+     "You are a hero."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A colleague: “I’ll bear it in mind.”",
+    "options": [
+     "Don’t expect much.",
+     "I’ll do it today.",
+     "I have already done it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A client: “It’s not quite what we were looking for.”",
+    "options": [
+     "We don’t want it.",
+     "We nearly bought it.",
+     "We didn’t look for it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A friend about your singing: “Well, that was different.”",
+    "options": [
+     "I didn’t like it much.",
+     "It was the best song tonight.",
+     "You changed the words."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your neighbour: “I hope we weren’t too loud last night.”",
+    "options": [
+     "Did the noise bother you?",
+     "We were quiet, weren’t we?",
+     "You were too loud."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A teacher in a school report: “Adam is a very sociable boy.”",
+    "options": [
+     "He talks in class.",
+     "He has no friends.",
+     "He is the best student."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A British friend: “The weather could be worse.”",
+    "options": [
+     "The weather is all right.",
+     "The weather is terrible.",
+     "It will get worse."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dip-build-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "Build the polite sentence",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "I’m afraid I have to disagree with you.",
+    "hint": "Bohužel s vámi musím nesouhlasit."
+   },
+   {
+    "text": "I was hoping you could give me some advice.",
+    "hint": "Doufal jsem, že byste mi mohl poradit."
+   },
+   {
+    "text": "Would you mind if I opened the window?",
+    "hint": "Vadilo by vám, kdybych otevřel okno?"
+   },
+   {
+    "text": "Perhaps we should look at some other options.",
+    "hint": "Možná bychom se měli podívat na jiné možnosti."
+   },
+   {
+    "text": "I may have misunderstood what you said.",
+    "hint": "Možná jsem špatně pochopil, co jste říkal."
+   },
+   {
+    "text": "It might be better to wait until Monday.",
+    "hint": "Možná by bylo lepší počkat do pondělí."
+   }
+  ]
+ },
+ "dip-landlord-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "A difficult call with the landlord",
+  "description": "Klára rents a flat. She wants something, but she stays polite. Write one word in each gap.",
+  "instructions": "Klára rents a flat. She wants something, but she stays polite. Write one word in each gap.",
+  "lines": [
+   [
+    "Klára",
+    "Good morning, Mr Reed. I’m sorry to {bother|disturb|trouble} you. Is this a good time?"
+   ],
+   [
+    "Mr Reed",
+    "I’ve got five minutes. What’s the matter?"
+   ],
+   [
+    "Klára",
+    "There {seems|appears} to be a problem with the heating again."
+   ],
+   [
+    "Mr Reed",
+    "Again? I had it repaired in October."
+   ],
+   [
+    "Klára",
+    "You did, and I really {appreciate|appreciated} that. But it has been cold since Sunday."
+   ],
+   [
+    "Mr Reed",
+    "Well, I can’t come before the weekend."
+   ],
+   [
+    "Klára",
+    "I understand you’re busy. I was {wondering|hoping} if you could send somebody sooner."
+   ],
+   [
+    "Mr Reed",
+    "Plumbers cost a fortune in January."
+   ],
+   [
+    "Klára",
+    "I see your {point}, but I have a small child here, and it is fourteen degrees."
+   ],
+   [
+    "Mr Reed",
+    "Fourteen? You should have said so. I’ll ring somebody now."
+   ],
+   [
+    "Klára",
+    "Thank you. I’d be very {grateful|thankful}."
+   ]
+  ]
+ },
+ "cae-choice-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Part 1: which word really fits?",
+  "description": "All four words are similar. Only one goes with the words around the gap.",
+  "instructions": "All four words are similar. Only one goes with the words around the gap.",
+  "items": [
+   {
+    "q": "The new museum has ___ a lot of interest.",
+    "options": [
+     "attracted",
+     "pulled",
+     "dragged",
+     "invited"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She has a ___ knowledge of French wine.",
+    "options": [
+     "thorough",
+     "heavy",
+     "strict",
+     "tight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The meeting was called ___ because of the storm.",
+    "options": [
+     "off",
+     "out",
+     "away",
+     "down"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He took no ___ of my advice.",
+    "options": [
+     "notice",
+     "attention",
+     "care",
+     "interest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On no ___ should you leave the children alone.",
+    "options": [
+     "account",
+     "reason",
+     "condition",
+     "way"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The town ___ on tourism for most of its income.",
+    "options": [
+     "relies",
+     "counts up",
+     "hangs",
+     "leans at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Her first novel was a huge success, but the second one failed to ___ up to expectations.",
+    "options": [
+     "live",
+     "come",
+     "go",
+     "reach"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "cae-keyword-1-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Part 4: use the key word (1)",
+  "description": "Write three to six words. Use the word in capitals and don’t change it.",
+  "instructions": "Write three to six words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "It was wrong of you to open my letters. (SHOULD) → You ___ my letters.",
+    "answer": [
+     "should not have opened",
+     "shouldn’t have opened",
+     "shouldn't have opened",
+     "should never have opened"
+    ]
+   },
+   {
+    "text": "I regret selling the car. (WISH) → I ___ the car.",
+    "answer": [
+     "wish I had not sold",
+     "wish I hadn’t sold",
+     "wish I hadn't sold",
+     "wish I’d not sold",
+     "wish I'd not sold",
+     "wish that I had not sold",
+     "wish that I hadn’t sold",
+     "wish that I hadn't sold",
+     "wish I had never sold"
+    ]
+   },
+   {
+    "text": "We started late because the speaker was ill. (DUE) → We started late ___ illness.",
+    "answer": [
+     "due to the speaker’s",
+     "due to the speaker's"
+    ]
+   },
+   {
+    "text": "Nobody told me about the change. (INFORMED) → I ___ about the change.",
+    "answer": [
+     "was not informed",
+     "wasn’t informed",
+     "wasn't informed",
+     "was never informed",
+     "have not been informed",
+     "haven’t been informed",
+     "haven't been informed",
+     "had not been informed",
+     "hadn’t been informed",
+     "hadn't been informed"
+    ]
+   },
+   {
+    "text": "As soon as I sat down, the phone rang. (SOONER) → No ___ the phone rang.",
+    "answer": [
+     "sooner had I sat down than"
+    ]
+   },
+   {
+    "text": "He probably won’t win. (UNLIKELY) → He ___ win.",
+    "answer": [
+     "is unlikely to",
+     "’s unlikely to",
+     "'s unlikely to",
+     "is very unlikely to",
+     "is most unlikely to"
+    ]
+   },
+   {
+    "text": "I would prefer you not to smoke in here. (RATHER) → I ___ smoke in here.",
+    "answer": [
+     "would rather you did not",
+     "would rather you didn’t",
+     "would rather you didn't",
+     "’d rather you didn’t",
+     "'d rather you didn't",
+     "’d rather you did not",
+     "'d rather you did not",
+     "would rather that you didn’t",
+     "would rather that you didn't",
+     "would rather that you did not"
+    ]
+   }
+  ]
+ },
+ "cae-keyword-2-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Part 4: use the key word (2)",
+  "description": "Write three to six words. Use the word in capitals and don’t change it.",
+  "instructions": "Write three to six words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "People say that the actor owns three castles. (SAID) → The actor ___ three castles.",
+    "answer": [
+     "is said to own"
+    ]
+   },
+   {
+    "text": "“I didn’t break it,” said Tom. (DENIED) → Tom ___ it.",
+    "answer": [
+     "denied breaking",
+     "denied having broken",
+     "denied that he had broken",
+     "denied that he broke",
+     "denied he had broken"
+    ]
+   },
+   {
+    "text": "Although it was raining, they went for a walk. (SPITE) → They went for a walk ___ rain.",
+    "answer": [
+     "in spite of the"
+    ]
+   },
+   {
+    "text": "If you hadn’t helped me, I would have failed. (BUT) → I would have failed ___ help.",
+    "answer": [
+     "but for your"
+    ]
+   },
+   {
+    "text": "It’s possible that she missed the bus. (MAY) → She ___ the bus.",
+    "answer": [
+     "may have missed",
+     "may well have missed"
+    ]
+   },
+   {
+    "text": "They are going to paint our flat next week. (HAVING) → We ___ next week.",
+    "answer": [
+     "are having our flat painted",
+     "’re having our flat painted",
+     "'re having our flat painted",
+     "are having the flat painted",
+     "will be having our flat painted"
+    ]
+   },
+   {
+    "text": "I didn’t realise the job was so hard. (LITTLE) → ___ how hard the job was.",
+    "answer": [
+     "Little did I realise",
+     "Little did I know",
+     "Little did I realize"
+    ]
+   }
+  ]
+ },
+ "cae-open-cloze-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Part 2: one word in each gap",
+  "description": "A radio interview with a night baker. Write one word in each gap. The words are small, but they hold the sentence together.",
+  "instructions": "A radio interview with a night baker. Write one word in each gap. The words are small, but they hold the sentence together.",
+  "lines": [
+   [
+    "Host",
+    "Lenka, you start work at midnight. How long {have} you been doing that?"
+   ],
+   [
+    "Lenka",
+    "For eleven years. {At} first I hated it, and I cried in the car on my way home."
+   ],
+   [
+    "Host",
+    "So what made {you} stay?"
+   ],
+   [
+    "Lenka",
+    "The silence. {There} is nobody on the streets, apart from me and the foxes."
+   ],
+   [
+    "Lenka",
+    "By the time the town wakes {up}, my work is done."
+   ],
+   [
+    "Host",
+    "Do you ever feel that you are missing {out} on normal life?"
+   ],
+   [
+    "Lenka",
+    "Not {as|so} much as you might think. I see my children more than most parents do."
+   ],
+   [
+    "Lenka",
+    "The only thing I can’t get used {to} is Christmas. We bake for three days without a break."
+   ],
+   [
+    "Host",
+    "And {what} would you say to a young person who wants to try it?"
+   ],
+   [
+    "Lenka",
+    "Buy good shoes, and don’t do it {unless} you really love bread."
+   ]
+  ]
+ },
+ "cae-word-formation-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Part 3: change the word",
+  "description": "Two colleagues talk after a job interview. Change the word in capitals so that it fits the gap.",
+  "instructions": "Two colleagues talk after a job interview. Change the word in capitals so that it fits the gap.",
+  "lines": [
+   [
+    "Marta",
+    "So, what did you think of the last candidate? He had a very {impressive} CV. (IMPRESS)"
+   ],
+   [
+    "Oliver",
+    "The CV, yes. But his {knowledge} of our market was close to zero. (KNOW)"
+   ],
+   [
+    "Marta",
+    "I found him a little {arrogant}, to be honest. (ARROGANCE)"
+   ],
+   [
+    "Oliver",
+    "And his answer about the last job was completely {unconvincing}. (CONVINCE)"
+   ],
+   [
+    "Marta",
+    "The woman before him was the opposite. Shy, but {surprisingly} well prepared. (SURPRISE)"
+   ],
+   [
+    "Oliver",
+    "Yes, and I liked her {honesty}. She simply said, “I don’t know, but I can find out.” (HONEST)"
+   ],
+   [
+    "Marta",
+    "Her lack of experience is a {weakness}, of course. (WEAK)"
+   ],
+   [
+    "Oliver",
+    "We can teach her that. You can’t teach {reliability}. (RELY)"
+   ],
+   [
+    "Marta",
+    "So we have made our {choice}? (CHOOSE)"
+   ],
+   [
+    "Oliver",
+    "I think so. It was {undoubtedly} the easiest decision this year. (DOUBT)"
+   ]
   ]
  },
  "listen-interview-a2": {
