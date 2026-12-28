@@ -74,3 +74,7 @@ A button there copies the e-mail addresses of teachers who ticked "news". You al
 `npm test` starts the server on this computer with a fake Google key and a local database,
 and checks the main paths (sign-in, forged tokens, sharing, sending, limits, switch off, delete).
 No e-mails are sent: they go to a local `outbox` table.
+
+## The two e-mails of a learning road
+`src/roads.js`, migration `016-road-mails.sql`, second cron (06:30 UTC). A learner who finished the first day of a topic (`practice/road.js`) can ask for two e-mails. `ROAD_MAILS = "0"` in `wrangler.toml` switches them off.
+A topic with a road (`tools/seo/roads.js`) needs its name in `ROAD_TOPICS` too, then a deploy. Test: `node test/roads.mjs`.

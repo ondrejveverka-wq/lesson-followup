@@ -47,6 +47,47 @@
     s.on = s.p3 ? s.o3 : s.o2;
     return s;
   }
+  /* ---------- the two e-mails (teacher-worker/src/roads.js) ---------- */
+  var API = 'https://lessonfollowup-teachers.onrejveverka.workers.dev';
+  function mailTok(v) { var o = get('lf-road-mail', {}) || {}; if (v === undefined) return o[R.s] || ''; if (v) o[R.s] = v; else delete o[R.s]; try { localStorage.setItem('lf-road-mail', JSON.stringify(o)); } catch (e) { /* no storage */ } return v; }
+  function post(where, body, auth) {
+    var h = { 'Content-Type': 'application/json' }; if (auth && auth.token) h.Authorization = 'Bearer ' + auth.token;
+    return fetch(API + where, { method: 'POST', headers: h, body: JSON.stringify(body) }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.error || 'It did not work. Try again.'); return j; }); });
+  }
+  /* the server follows the road: the second e-mail waits for the day the last part opens, and a finished topic gets none */
+  function tell(s) {
+    var t = mailTok(); if (!t || t.length !== 32) return;
+    if (s.done) post('/road/stop', { t: t, done: 1 }).then(function () { mailTok(''); }).catch(function () {});
+    else if (s.p3 && s.at === 'wait') post('/road/move', { t: t, on: s.o3 }).catch(function () {});
+  }
+  /* the link in an e-mail (?road=3 or 4, m = its code) also works on another device, where this browser knows nothing: the earlier parts count as done */
+  function fromMail() {
+    var q = new URLSearchParams(location.search), n = +q.get('road'), m = q.get('m') || '', today = key(Date.now());
+    if (n !== 3 && n !== 4) return;
+    if (/^[a-f0-9]{32}$/.test(m)) mailTok(m);
+    setOff(false);
+    if (!state().p2) { var ago = plus(today, n === 3 ? -GAP[0] : -GAP[0] - GAP[1]); mark('start', ago); mark('read', ago); mark('p2', ago); if (n === 4) mark('p3', plus(today, -GAP[1])); }
+    try { history.replaceState(null, '', location.pathname + '#road'); } catch (e) { /* the address stays */ }
+    setTimeout(function () { box.scrollIntoView(); }, 0);
+  }
+  function mailForm(s) {
+    var f = el('form', 'rdmail'), L = window.lfSync && window.lfSync.learner && window.lfSync.learner(), i = null, msg = el('p', 'rdtip'), b;
+    msg.setAttribute('role', 'status');
+    var ok = function () { f.replaceChildren(both('p', 'rdok', 'You will get an e-mail on ' + sayDay(s.on)[0] + '.', 'E-mail ti přijde ' + sayDay(s.on)[1])); };
+    if (mailTok()) { ok(); return f; }
+    f.noValidate = true;
+    f.append(both('p', 'rdm', 'Do you want an e-mail when they open?', 'Chceš e-mail, až se otevřou?'));
+    if (!L) { i = el('input'); i.type = 'email'; i.autocomplete = 'email'; i.maxLength = 120; i.placeholder = 'Your e-mail'; i.setAttribute('aria-label', 'Your e-mail'); f.append(i); }
+    b = both('button', 'rdgo', 'Send me the exercises', 'Pošlete mi cvičení'); b.type = 'submit';
+    f.append(b, both('p', 'rdfine', 'Two e-mails, then nothing more. You can stop them with one click.', 'Dva e-maily a pak už nic. Zrušit je můžeš jedním kliknutím.'), msg);
+    f.onsubmit = function (e) {
+      e.preventDefault(); var v = i ? i.value.trim() : '';
+      if (i && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { msg.textContent = 'Please type a full e-mail address.'; i.focus(); return; }
+      b.disabled = true; msg.textContent = '';
+      post('/road/mails', { topic: R.s, on: s.on, email: v || undefined }, L).then(function (j) { mailTok(j.t || 'yes'); ok(); }).catch(function (x) { b.disabled = false; msg.textContent = /fetch|network|load failed/i.test(x.message) ? 'No connection. Check your internet and try again.' : x.message; });
+    };
+    return f;
+  }
   /* another road that somebody without an account has started and not finished */
   function running() {
     var D = days(), no = off(), out = '';
@@ -122,6 +163,7 @@
     else if (s.at === 'wait') {
       w = sayDay(s.on);
       c.append(s.p3 ? both('p', 'rdk', 'First repeat done', 'První opakování máš hotové') : both('p', 'rdk', 'Done for today', 'Pro dnešek hotovo'), both('h3', '', 'Come back on ' + w[0], 'Vrať se ' + w[1]), both('p', 'rdm', 'Two short exercises wait for you here. Repeating on a later day helps you remember.', 'Budou tu na tebe čekat dvě krátká cvičení. Když si to zopakuješ jindy, líp si to zapamatuješ.'));
+      if (!s.p3) c.append(mailForm(s));
       var a = el('div', 'rdacct'); c.append(a); account(a, both('p', 'rdm', 'Do you want to find this road on your other devices too? Log in with Google. It is free.', 'Chceš cestu najít i na dalších zařízeních? Přihlas se přes Google. Je to zdarma.'));
       var l = el('a', 'rdalt', 'Choose another topic'); l.href = 'topics.html'; c.append(l);
     } else { w = sayDay(s.done); c.append(both('p', 'rdk', 'Finished on ' + w[0], 'Dokončeno ' + w[1]), both('h3', '', 'Topic completed', 'Téma máš hotové'), both('p', 'rdm', 'You have finished ' + R.t + ': ' + NUM11 + ' exercises and the explanation, on three different days.', 'Máš za sebou ' + NUM11 + ' cvičení i vysvětlení, ve třech různých dnech.'), button('Choose a new topic', 'topics.html')); }
@@ -186,7 +228,7 @@
   };
   document.addEventListener('lf-signed-in', function () { var g = box.querySelector('.rdgate'); if (g) start.querySelector('.rdbtn').click(); else paint(); });
   try { localStorage.setItem('lf-t', '1'); localStorage.removeItem('lf-t'); } catch (e) { return; } /* a browser that keeps nothing cannot keep a road: the box stays hidden */
-  box.hidden = false; paint(); watch();
+  box.hidden = false; fromMail(); paint(); tell(state()); watch();
   if (location.hash === '#road') box.scrollIntoView();
   addEventListener('pageshow', function (e) { if (e.persisted) paint(); });
 })();
