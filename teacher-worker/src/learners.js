@@ -7,6 +7,7 @@
      PUT    /learner/data    {data}              -> {ok}   (the browser merges before it sends; the server keeps what it gets)
      DELETE /learner/me                          -> {ok}   deletes the account and its data
      POST   /learner/logout                      -> {ok}
+   A signed-in teacher's token also works on /learner/data only: their own practice is kept under the same Google id, without the student parts.
    Only the progress blob is stored (days practised, saved words, mistake slugs, level). No results, no answers. */
 import { verifyGoogleIdToken } from "./google.js";
 
@@ -62,7 +63,7 @@ export function mergeData(a, b) {
 
 export async function handleLearners(req, env, p, M, h) {
   if (!p.startsWith("/learner/")) return null;
-  const { json, fail, body, bump, now } = h;
+  const { json, fail, body, bump, now, signedIn } = h;
   const t = now();
 
   if (p === "/learner/auth" && M === "POST") {
@@ -78,10 +79,15 @@ export async function handleLearners(req, env, p, M, h) {
 
   const m = (req.headers.get("Authorization") || "").match(/^Bearer ([a-f0-9]{64})$/);
   const hash = m ? await sha256(m[1]) : "";
-  const me = m ? await env.DB.prepare("SELECT l.*, s.expires_at AS session_expires FROM learner_sessions s JOIN learners l ON l.id = s.learner_id WHERE s.token_hash = ?1 AND s.expires_at > ?2").bind(hash, t).first() : null;
+  let me = m ? await env.DB.prepare("SELECT l.*, s.expires_at AS session_expires FROM learner_sessions s JOIN learners l ON l.id = s.learner_id WHERE s.token_hash = ?1 AND s.expires_at > ?2").bind(hash, t).first() : null;
+  /* a teacher's own practice (29 Dec 2026): the row is made at the first save */
+  let teacher = null;
+  if (!me && m && p === "/learner/data" && (teacher = await signedIn(req, env))) {
+    me = (await env.DB.prepare("SELECT * FROM learners WHERE id = ?1").bind(teacher.id).first()) || { id: teacher.id, data: "{}" };
+  }
   if (!me) return fail(req, env, 401, "Please sign in.");
   /* whoever keeps practising stays signed in: a session more than half used is renewed */
-  if (me.session_expires < t + (SESSION_DAYS / 2) * DAY) await env.DB.prepare("UPDATE learner_sessions SET expires_at = ?1 WHERE token_hash = ?2").bind(t + SESSION_DAYS * DAY, hash).run();
+  if (!teacher && me.session_expires < t + (SESSION_DAYS / 2) * DAY) await env.DB.prepare("UPDATE learner_sessions SET expires_at = ?1 WHERE token_hash = ?2").bind(t + SESSION_DAYS * DAY, hash).run();
 
   if (p === "/learner/me" && M === "GET") return json(req, env, { learner: { name: me.name, email: me.email } });
   if (p === "/learner/me" && M === "DELETE") {
@@ -96,8 +102,11 @@ export async function handleLearners(req, env, p, M, h) {
     if (await bump(env, "ldata:" + me.id + ":" + Math.floor(now() / 60), 120) > 30) return fail(req, env, 429, "Too many saves. Wait a minute.");
     const b = await body(req);
     let old = {}; try { old = cleanData(JSON.parse(me.data || "{}")); } catch { old = {}; }
-    const s = JSON.stringify(mergeData(old, cleanData(b.data, t)));
+    const add = cleanData(b.data, t);
+    if (teacher) { add.who = {}; add.my = ""; add.name = ""; }
+    const s = JSON.stringify(mergeData(old, add));
     if (s.length > MAX_BYTES) return fail(req, env, 413, "Too much data.");
+    if (teacher) await env.DB.prepare("INSERT OR IGNORE INTO learners (id, email, name, created_at, last_login_at) VALUES (?1, ?2, ?3, ?4, ?4)").bind(teacher.id, teacher.email, teacher.name || "", t).run();
     await env.DB.prepare("UPDATE learners SET data = ?1, data_at = ?2 WHERE id = ?3").bind(s, t, me.id).run();
     return json(req, env, { ok: true });
   }

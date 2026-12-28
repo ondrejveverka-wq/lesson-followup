@@ -44,8 +44,8 @@ let log = ""; srv.stdout.on("data", (d) => (log += d)); srv.stderr.on("data", (d
 const stop = () => { try { process.kill(-srv.pid, "SIGTERM"); } catch {} }; /* the whole group, so the local server does not keep running */
 process.on("exit", stop);
 
-async function call(path, { method = "GET", token, body, origin = ORIGIN } = {}) {
-  const h = { Origin: origin };
+async function call(path, { method = "GET", token, body, origin = ORIGIN, ip } = {}) {
+  const h = { Origin: origin }; if (ip) h["CF-Connecting-IP"] = ip; /* sign-ins are limited per minute and address */
   if (token) h.Authorization = "Bearer " + token;
   if (body) h["Content-Type"] = "application/json";
   const r = await fetch(BASE + path, { method, headers: h, body: body ? JSON.stringify(body) : undefined });
@@ -335,6 +335,18 @@ try {
   r = await call("/students/" + pia + "/results", { token: ownerTok }); assert.equal(r.data.own.length, 5); assert.equal(r.data.own.at(-1).day, Dold); ok("the personal page also tells who it is; the history lists the exercises, newest first");
   r = await call("/students/" + pia + "/merge", { method: "POST", token: ownerTok, body: { into: dan } }); assert.equal(r.status, 200); assert.equal((await see(ownerTok, dan)).own, 105);
   r = await call("/students/" + dan, { method: "DELETE", token: ownerTok }); r = JSON.parse(wr(["d1", "execute", "lessonfollowup-teachers", "--local", "--json", "--command", "SELECT COUNT(*) AS n FROM practice"]))[0].results[0].n; assert.equal(r, 0); ok("merging moves the counted exercises, deleting a student deletes them");
+
+  /* a teacher's own practice follows the teacher to every device (29 Dec 2026) */
+  { const auth = async () => (await call("/auth/google", { method: "POST", ip: "10.9.9.9", body: { credential: idToken({ sub: "T5", email: "t5@example.com", name: "T Five" }) } })).data.token, pc = await auth(), phone = await auth();
+    r = await call("/learner/data", { token: pc }); assert.equal(r.status, 200); assert.deepEqual(r.data.data.days, []);
+    r = await call("/learner/data", { method: "PUT", token: pc, body: { data: { days: ["2026-12-28"], my: "abcdefghij0123456789", who: { abcdefghij: { sid: "klmnopqrst", name: "Eva" } } } } }); assert.equal(r.status, 200, JSON.stringify(r.data));
+    r = await call("/learner/data", { method: "PUT", token: phone, body: { data: { days: ["2026-12-29"] } } }); assert.equal(r.status, 200);
+    r = await call("/learner/data", { token: pc }); assert.deepEqual(r.data.data.days, ["2026-12-28", "2026-12-29"]); assert.equal(r.data.data.my, ""); assert.deepEqual(r.data.data.who, {});
+    r = await call("/learner/me", { method: "DELETE", token: pc }); assert.equal(r.status, 401); ok("a teacher's streak joins up from two devices, without student parts, and the teacher token opens nothing else of a student account");
+    const kid = (await call("/learner/auth", { method: "POST", body: { credential: idToken({ sub: "T5", email: "t5@example.com", name: "T Five" }) } })).data.token;
+    r = await call("/learner/data", { token: kid }); assert.deepEqual(r.data.data.days, ["2026-12-28", "2026-12-29"]); ok("the same Google account signed in as a student has the same streak");
+    await call("/learner/logout", { method: "POST", token: kid }); await call("/me", { method: "DELETE", token: pc });
+    const back = await auth(); r = await call("/learner/data", { token: back }); assert.deepEqual(r.data.data.days, []); ok("deleting the teacher account deletes the teacher's own practice too"); }
 
   console.log(`\n${passed} checks passed`);
   stop(); process.exit(0);

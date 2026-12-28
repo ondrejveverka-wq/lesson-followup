@@ -156,11 +156,12 @@
   /* ---------- progress: streak, continue where you left off, review my mistakes (19 Dec 2026) ---------- */
   function jget(k, d) { try { var v = JSON.parse(S.get(k, '') || 'null'); return v == null ? d : v; } catch (e) { return d; } }
   function dkey(t) { var d = new Date(t); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function noon() { return new Date().setHours(12, 0, 0, 0); } /* counted back from noon, so the short day of summer time is never skipped (29 Dec 2026) */
   function streakNow() {
     var s = jget('lf-streak', null), old = 0;
     if (s && s.last) { var gap = Math.round((new Date(dkey(Date.now())) - new Date(s.last)) / 864e5); old = gap <= 1 ? s.n : 0; } /* today or yesterday keeps it alive */
     /* also counted from the days themselves (they come from every device after sign-in, and lessons add days too) */
-    var o = {}, t = Date.now(), n = 0; daysDone().forEach(function (x) { o[x] = 1; });
+    var o = {}, t = noon(), n = 0; daysDone().forEach(function (x) { o[x] = 1; });
     if (!o[dkey(t)]) t -= 864e5; while (o[dkey(t)]) { n++; t -= 864e5; }
     return Math.max(old, n);
   }
@@ -241,7 +242,7 @@
     c.append(mk('p', 'pg-sub', !s && done.length ? 'You have practised on ' + done.length + (done.length === 1 ? ' day' : ' days') + ' so far. One exercise today starts a new row of coffees.' : !s ? 'Finish one exercise today to start. You get a coffee for every day you practise.' : todayDone ? 'Nice, today is done. Come back tomorrow.' : 'Do one exercise today to keep it going.'));
     var row = mk('div', 'pg-cups'), names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
     for (var i = 6; i >= 0; i--) {
-      var t = Date.now() - i * 864e5, k = dkey(t), on = done.indexOf(k) > -1;
+      var t = noon() - i * 864e5, k = dkey(t), on = done.indexOf(k) > -1;
       var cup = mk('span', 'pg-cup' + (on ? ' on' : '') + (i === 0 ? ' today' : '')); cup.innerHTML = CUP(on, i === 0, i);
       cup.append(mk('small', '', i === 0 ? 'Today' : names[new Date(t).getDay()]));
       cup.setAttribute('aria-label', names[new Date(t).getDay()] + (on ? ': practised' : ': not yet'));
@@ -314,6 +315,10 @@
     var cardSlot = document.getElementById('stampslot');
     helperPills(); whenSync(hwBanner);
     if (cardSlot) cardSlot.append(card(stamps(), false), progressBox()); /* below the introduction: coffee card, streak, then Not finished (Ondrej's choice, 28 Dec 2026) */
+    /* back from an exercise, or the page was left open overnight: the browser shows the old page from memory, so draw the streak again */
+    var sig = function () { return [dkey(Date.now()), S.get('lf-days', ''), S.get('lf-streak', ''), S.get('lf-last', '')].join('|'); }, drawn = sig();
+    var again = function () { var o = document.querySelector('.progrow'), s = sig(); if (!o || s === drawn) return; drawn = s; o.replaceWith(progressBox()); };
+    window.addEventListener('pageshow', again); document.addEventListener('lf-progress', again); document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') again(); });
     softReveal();
     var ids = Object.keys(window.EXERCISES || {}).filter(function (k) { return !/^ai-/.test(k); });
     var sur = document.getElementById('surprise');
