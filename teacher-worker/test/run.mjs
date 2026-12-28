@@ -203,7 +203,7 @@ try {
   r = await call("/send", { method: "POST", body: { code, name: "D", message: "x" } }); assert.equal(r.status, 410); ok("switched-off link stops sending");
 
   r = await call("/admin/stats", { token: tok }); assert.equal(r.status, 403); ok("teacher counts are hidden from normal teachers");
-  r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } });
+  r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } }); const ownerTok = r.data.token;
   assert.equal(r.data.admin, true);
   r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 15); assert.equal(jana.shares, 5); assert.equal(jana.opens, 35);
   assert.equal(r.data.tracked, true); assert.equal(jana.students_opened, 31); assert.ok(jana.students_sent >= 1, "automatic result counts as sent"); assert.equal(jana.own_opens, 0); ok("owner Analytics: 30 different students opened Jana's link, exact");
@@ -314,8 +314,7 @@ try {
   r = await call("/learner/data", { token: l9 }); assert.deepEqual(r.data.data.days, ["2026-12-28", "2026-12-30"]); assert.equal(r.data.data.words.length, 1); assert.deepEqual(r.data.data.mistakes, ["a-b"]); ok("a second device saving first does not wipe the first device's days, words and mistakes");
 
   /* exercises done without a homework link are counted for the teacher */
-  const other = (await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "888", email: "pract@example.com", name: "Other" }) } })).data.token;
-  const ownerTok = (await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } })).data.token; assert.ok(ownerTok);
+  const other = st7; /* no new sign-ins here: they are limited per minute */
   const D0 = new Date().toISOString().slice(0, 10), Dold = new Date(Date.now() - 20 * 864e5).toISOString().slice(0, 10);
   const add1 = async (t, name) => (await call("/students", { method: "POST", token: t, body: { name } })).data.id;
   const pia = await add1(ownerTok, "Pia Žižková"), dan = await add1(ownerTok, "Dan"), foreign = await add1(other, "Foreign Pupil");
