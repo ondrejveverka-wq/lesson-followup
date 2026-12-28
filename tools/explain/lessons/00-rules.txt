@@ -1,0 +1,92 @@
+@short|The apostrophe takes the place of the missing letter: I am → I'm, you are → you're, he is → he's.|Apostrof stojí místo vynechaného písmene: I am → I'm, you are → you're, he is → he's.
+@negI|“I am not” has one short form only: I'm not. The form “amn't” doesn't exist.|„I am not“ má jen jeden krátký tvar: I'm not. Tvar „amn't“ neexistuje.
+@negBe|Is not → isn't, are not → aren't. The apostrophe stands for the missing o.|Is not → isn't, are not → aren't. Apostrof stojí místo vynechaného o.
+@is|One person or one thing (he, she, it) takes is.|Jedna osoba nebo věc (he, she, it) má is.
+@are|Two or more people or things (we, they) take are.|Dvě a více osob nebo věcí (we, they) mají are.
+@you|You always goes with are, even when you talk to one person.|You má vždy are, i když mluvíš s jedním člověkem.
+@am|I always goes with am.|I má vždy am.
+@saBe|A short answer repeats am, is or are. After yes it is never shortened: Yes, he is, not “Yes, he's”.|Krátká odpověď opakuje am, is nebo are. Po yes se nikdy nezkracuje: Yes, he is, ne „Yes, he's“.
+@saNo|The question has is or are, so the short answer has isn't or aren't. Then you say what is true.|V otázce je is nebo are, v krátké odpovědi proto isn't nebo aren't. Potom řekneš, jak to je.
+@saDo|The question starts with do or does, so the short answer ends with do or does too, not with the main verb.|Otázka začíná do nebo does, takže i krátká odpověď končí do nebo does, ne hlavním slovesem.
+@saDont|The question starts with do or does, so the short answer has don't or doesn't.|Otázka začíná do nebo does, takže krátká odpověď má don't nebo doesn't.
+@saCan|A question with can gets an answer with can or can't, never with do or does.|Na otázku s can odpovídáš can nebo can't, nikdy do nebo does.
+@qBe|In a question, am, is or are moves in front of the person or thing. No do or does is needed.|V otázce jde am, is nebo are před osobu nebo věc. Do ani does nepotřebuješ.
+@qAre|More than one thing: the question starts with Are, and then come the people or things.|Víc než jedna věc: otázka začíná Are a pak následují osoby nebo věci.
+@noAct|There is no action verb here, only a state or a place, so you need am, is or are.|Není tu žádné dějové sloveso, jen stav nebo místo, proto potřebuješ am, is nebo are.
+@qDo|There is an action verb and the subject is I, you, we or they, so the question starts with Do.|Je tu dějové sloveso a podmět je I, you, we nebo they, otázka proto začíná Do.
+@qDoes|There is an action verb and the subject is he, she or it, so the question starts with Does. The verb then has no -s.|Je tu dějové sloveso a podmět je he, she nebo it, otázka proto začíná Does. Sloveso pak nemá -s.
+@s|He, she or it: the verb gets -s in the present simple.|U he, she, it má sloveso v přítomném čase prostém -s.
+@doesBase|Does and doesn't already carry the -s, so the main verb has none.|Does a doesn't už -s mají v sobě, hlavní sloveso je proto bez -s.
+@doesnt|He, she or it + an action verb: the negative is doesn't + the verb without -s.|He, she, it + dějové sloveso: zápor je doesn't + sloveso bez -s.
+@dont|I, you, we or they + an action verb: the negative is don't + the verb.|I, you, we, they + dějové sloveso: zápor je don't + sloveso.
+@trueDo|Two steps: say no with don't or doesn't + the plain verb, then give the true sentence.|Dva kroky: řekni ne pomocí don't nebo doesn't + základní tvar, pak přidej pravdivou větu.
+@trueBe|Two steps: say no with isn't or aren't, then give the true sentence with is or are.|Dva kroky: řekni ne pomocí isn't nebo aren't, pak přidej pravdivou větu s is nebo are.
+@fv|Always, usually, often, sometimes, hardly ever and never go before the main verb.|Always, usually, often, sometimes, hardly ever a never stojí před hlavním slovesem.
+@fb|After am, is or are comes the frequency word: is always, are often.|Slovo pro četnost stojí až za am, is, are: is always, are often.
+@fe|Longer time phrases (every day, once a week, three times a week) go at the end of the sentence.|Delší údaje o četnosti (every day, once a week, three times a week) patří na konec věty.
+@never|Never already means “not at any time”, so don't or doesn't can't stand next to it.|Never už je záporné, takže vedle něj nemůže být don't ani doesn't.
+@every|“How often” is two words: every day. Everyday as one word is an adjective: everyday clothes.|Když říkáš, jak často, píšeš every day zvlášť. Everyday dohromady je přídavné jméno: everyday clothes.
+@twice|Two times has its own word, twice, and then comes a, not in: twice a week.|„Dvakrát“ má vlastní slovo twice a po něm následuje a, ne in: twice a week.
+@times|From three up, use times with -s: three times, twelve times.|Od tří výš říkáme times s -s: three times, twelve times.
+@hoBe|How often + is or are when there is no action verb: How often is it late?|How often + is nebo are, když ve větě není dějové sloveso: How often is it late?
+@hoDo|How often + do or does + who + the plain verb. The answer you ask about disappears from the question.|How often + do nebo does + kdo + základní tvar slovesa. Údaj, na který se ptáš, v otázce už není.
+@who|Who is the subject here, so there is no do or does, and the verb gets -s: Who works here?|Who je tady podmět, proto bez do a does a sloveso má -s: Who works here?
+@whDoes|Question word + does + who or what + the verb without -s.|Tázací slovo + does + kdo nebo co + sloveso bez -s.
+@whDo|Question word + do + who or what + the verb.|Tázací slovo + do + kdo nebo co + sloveso.
+@whBe|The question word comes first, then is or are, and only then the person or thing.|Tázací slovo je první, pak is nebo are, a teprve potom osoba nebo věc.
+@itThey|One thing is it, more things are they. English can't leave this word out.|Jedna věc je it, více věcí they. V angličtině toto slovo nejde vynechat.
+@pcN|It isn't happening now: isn't, aren't or I'm not + the verb with -ing.|Teď se to neděje: isn't, aren't nebo I'm not + sloveso s -ing.
+@pcQ|The verb has -ing, so the question starts with is or are, not with do or does.|Sloveso má -ing, proto otázka začíná is nebo are, ne do nebo does.
+@pcWh|Question word + is or are + who + the verb with -ing.|Tázací slovo + is nebo are + kdo + sloveso s -ing.
+@pcOne|One person or thing: is + the verb with -ing.|Jedna osoba nebo věc: is + sloveso s -ing.
+@can|After can there is never -s, never to and never -ing: he can drive.|Po can nikdy není -s, to ani -ing: he can drive.
+@cant|The negative of can is can't + the plain verb. No don't or doesn't.|Zápor can je can't + základní tvar slovesa. Žádné don't ani doesn't.
+@qCan|Can makes the question itself: Can + who + the plain verb. No do or does.|Can tvoří otázku samo: Can + kdo + základní tvar slovesa. Bez do a does.
+@plsCan|A polite request: Can you + the plain verb …, please?|Zdvořilá prosba: Can you + základní tvar slovesa …, please?
+@howCan|How many + the things you count + can + who + the plain verb.|How many + to, co počítáš, + can + kdo + základní tvar slovesa.
+@er|A short adjective gets -er, and before the second thing comes than.|Krátké přídavné jméno dostane -er a před druhou věcí stojí than.
+@more|A long adjective doesn't change. Put more in front of it and than after it.|Dlouhé přídavné jméno se nemění. Dáš před něj more a za něj than.
+@dbl|One short vowel and one consonant at the end: the consonant doubles (big → bigger, hot → hottest).|Na konci jedna krátká samohláska a jedna souhláska: souhláska se zdvojí (big → bigger, hot → hottest).
+@y|A consonant + y at the end: y changes to i (easy → easier, busy → busiest).|Souhláska + y na konci: y se mění na i (easy → easier, busy → busiest).
+@est|A short adjective: the + adjective + -est.|Krátké přídavné jméno: the + přídavné jméno + -est.
+@most|A long adjective: the most + the adjective, which doesn't change.|Dlouhé přídavné jméno: the most + přídavné jméno, které se nemění.
+@one|Use only one of them: -er or more, -est or most. Never both together.|Použij jen jedno: -er nebo more, -est nebo most. Nikdy obojí najednou.
+@than|Compared with something, English uses than, not as or nothing.|Při srovnání má angličtina than, ne as, a nejde ho vynechat.
+@the|One thing beats all the others, so the superlative needs the.|Jedna věc překoná všechny ostatní, proto je u třetího stupně the.
+@in|After a superlative, a place or a group like family or class takes in, not of.|Po třetím stupni má místo nebo skupina (family, class) předložku in, ne of.
+@of|After a superlative, a number, all or the things themselves take of: of the three, of all.|Po třetím stupni mají počet, all nebo samotné věci předložku of: of the three, of all.
+@good|Good is irregular: good, better, the best.|Good se stupňuje nepravidelně: good, better, the best.
+@bad|Bad is irregular: bad, worse, the worst.|Bad se stupňuje nepravidelně: bad, worse, the worst.
+@far|Far is irregular: far, further, the furthest.|Far se stupňuje nepravidelně: far, further, the furthest.
+@many|Many and much are irregular: more, the most.|Many a much se stupňují nepravidelně: more, the most.
+@okSame|This sentence was right. You just write it again.|Tahle věta byla správně. Jen ji opíšeš.
+@notice|Notice is for a small thing you see, hear or feel.|Notice říkáš u drobnosti, které si všimneš: vidíš ji, slyšíš nebo cítíš.
+@suspect|Suspect means you think something is true, but you have no proof.|Suspect znamená, že si něco myslíš, ale nemáš důkaz.
+@findout|Find out means you learn a fact: from a person, a text or a computer.|Find out znamená dozvědět se fakt: od člověka, z textu nebo z počítače.
+@discover|Discover means you find something new or hidden that was already there.|Discover znamená najít něco nového nebo skrytého, co už existovalo.
+@realise|Realise means you suddenly understand something.|Realise znamená, že ti něco najednou dojde.
+@must|“I'm sure it happened” = must have + the third form of the verb.|„Jsem si jistý, že se to stalo“ = must have + třetí tvar slovesa.
+@might|“Maybe it happened” = might have + the third form of the verb.|„Možná se to stalo“ = might have + třetí tvar slovesa.
+@canth|“It's impossible that it happened” = can't have + the third form. Mustn't have isn't used for this.|„Není možné, že se to stalo“ = can't have + třetí tvar. Mustn't have se takhle nepoužívá.
+@should|It was a good idea, but it didn't happen: should have + the third form.|Byl to dobrý nápad, ale nestalo se to: should have + třetí tvar.
+@shouldnt|It happened and you're sorry about it: shouldn't have + the third form.|Stalo se to a lituješ toho: shouldn't have + třetí tvar.
+@his|It belongs to a man or a boy: his. The word after it (wife, sister) doesn't change that.|Patří to muži nebo klukovi: his. Slovo za ním (wife, sister) na tom nic nemění.
+@her|It belongs to a woman or a girl: her. The word after it (husband, father) doesn't change that.|Patří to ženě nebo holce: her. Slovo za ním (husband, father) na tom nic nemění.
+@their|It belongs to two or more people: their.|Patří to dvěma nebo více lidem: their.
+@pp|Two past events: the earlier one takes had + the third form of the verb.|Dvě minulé události: ta dřívější má had + třetí tvar slovesa.
+@noHad|There is no second past event to be earlier than, so the past simple is enough.|Není tu druhá minulá událost, před kterou by se to stalo, takže stačí minulý čas prostý.
+@wont|The negative of will is won't + the plain verb.|Zápor will je won't + základní tvar slovesa.
+@second|An unreal idea about now: if + past simple, would + the plain verb.|Neskutečná představa o přítomnosti: if + minulý čas prostý, would + základní tvar slovesa.
+@if2|This is the if part of an unreal idea, so the verb is in the past simple. Would doesn't go here.|Tohle je část s if u neskutečné představy, proto minulý čas prostý. Would sem nepatří.
+@would|This is the result of an unreal idea: would + the plain verb.|Tohle je výsledek neskutečné představy: would + základní tvar slovesa.
+@if1|If + present simple: the result is really possible, so it takes will.|If + přítomný čas prostý: výsledek je reálný, proto will.
+@so|So goes before an adjective or an adverb with no noun after it: so slow, so quickly.|So stojí před přídavným jménem nebo příslovcem bez podstatného jména: so slow, so quickly.
+@such|Such goes before an adjective + a noun. With one countable thing, a or an comes after such: such a good idea.|Such stojí před přídavným a podstatným jménem. U jedné počitatelné věci je za such ještě a nebo an: such a good idea.
+@ing|After besides, as well as and in addition to, the verb takes -ing.|Po besides, as well as a in addition to má sloveso -ing.
+@noBack|The reporting verb is in the present, so the tense inside stays the same.|Uvozovací sloveso je v přítomném čase, proto čas uvnitř zůstává stejný.
+@feel|Words with -ed (and scared) say how a person feels.|Slova s -ed (a scared) říkají, jak se člověk cítí.
+@cause|Words with -ing (and scary) describe the thing that gives you the feeling.|Slova s -ing (a scary) popisují věc, která ten pocit vyvolává.
+@a|One thing you can count needs a, or an before a vowel sound.|Jedna počitatelná věc potřebuje a, nebo an před samohláskou ve výslovnosti.
+@fcountry|After from comes the name of the country. The nationality goes straight after am, is or are.|Po from následuje název země. Národnost stojí hned za am, is, are.
+@nation|Without from you need the nationality word (an adjective), always with a capital letter.|Bez from potřebuješ národnost (přídavné jméno), vždy s velkým písmenem.
+@afull|A good turn does three things: it reacts, adds an idea and gives your partner something to answer.|Dobrá replika dělá tři věci: zareaguje, přidá nápad a dá partnerovi na co odpovědět.

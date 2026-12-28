@@ -136,6 +136,11 @@ h2.part::after{content:"";flex:1;height:2px;background:var(--line)}
 .tnote{background:#F1ECFB;border-left:4px solid #7A5CC2;border-radius:0 8px 8px 0;padding:8px 12px;font-size:14px;margin:8px 0}
 .why{display:none;background:#E5F4EA;border-left:4px solid var(--ok);border-radius:0 8px 8px 0;padding:8px 12px;font-size:15px;margin:10px 0 4px;animation:rise .4s var(--pop) both}
 .blk.checked .why,.teacher .why{display:block}
+/* one reason after one mistake (tools/explain/lessons) */
+.why1{background:#FFF6E0;border-left:4px solid #E0A82E;border-radius:0 8px 8px 0;padding:8px 12px;font-size:15px;line-height:1.45;margin:8px 0 0;animation:rise .4s var(--pop) both}
+.why1 p{margin:0}
+.why1 p+p{margin-top:8px}
+html.ecb-night .why1,.lesson-night .why1{background:#2B2617;color:#F3EAD3;border-left-color:#F2CF6B}
 
 /* big text (projector) */
 .big .wrapl{max-width:1400px}

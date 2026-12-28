@@ -45,7 +45,7 @@ window.LESSONS["is-it-worth-it"] = {
      "a bargain"
     ],
     "lines": true,
-    "text": "Example: Honestly, I'd rather walk.\n{1}, I don't like waking up early.\nFive euros for that bag is {2}!\nThis old phone is {3} now, it doesn't even turn on.\n{4}, I think weekends should be longer.\nOne hour of sleep isn't {5}.",
+    "text": "Example: Honestly, I'd rather walk.\n{1}, I don't like waking up early.\nFive euros for that bag is {2}!\nThis old phone is {3} now, it doesn't even turn on.\n{4}, weekends should be longer.\nOne hour of sleep isn't {5}.",
     "answers": {
      "1": [
       "personally"
@@ -146,19 +146,21 @@ window.LESSONS["is-it-worth-it"] = {
      "the point of doing"
     ],
     "lines": true,
-    "text": "What's {1} extra work if nobody notices?\n{2}, social media isn't always a bad thing.\nIt's not {3} staying angry about small things.\n{4} most people care more about money than happiness.\nComplaining without acting is completely {5}.",
+    "text": "What's {1} extra work if nobody notices?\n{2}, social media isn't always a bad thing.\nIf nobody ever reads it, the report isn't {3}.\n{4}, most people care more about money than happiness.\nComplaining without acting is completely {5}.",
     "answers": {
      "1": [
       "the point of doing"
      ],
      "2": [
-      "i reckon"
+      "i reckon",
+      "from my point of view"
      ],
      "3": [
       "worth doing"
      ],
      "4": [
-      "from my point of view"
+      "from my point of view",
+      "i reckon"
      ],
      "5": [
       "pointless"
@@ -197,19 +199,23 @@ window.LESSONS["is-it-worth-it"] = {
     "text": "{1}, the weather here is great this time of year.\nLearning a new skill is always {2}.\nDoes it really {3} what other people think?\n{4}, this city has changed a lot in the last few years.\nVolunteering your time can be incredibly {5}.",
     "answers": {
      "1": [
-      "as far as i'm concerned"
+      "as far as i'm concerned",
+      "if you ask me"
      ],
      "2": [
-      "worthwhile"
+      "worthwhile",
+      "valuable"
      ],
      "3": [
       "matter"
      ],
      "4": [
-      "if you ask me"
+      "if you ask me",
+      "as far as i'm concerned"
      ],
      "5": [
-      "valuable"
+      "valuable",
+      "worthwhile"
      ]
     }
    },

@@ -1,0 +1,214 @@
+# animal-clock
+1.2|0|The story says: “Why does she eat so often? Because her body works very, very fast.”|V příběhu je: „Why does she eat so often? Because her body works very, very fast.“
+1.5|0|Usually stands before wakes up, the main verb.|Usually stojí před wakes up, hlavním slovesem.
+1.5|1|Always stands after is.|Always stojí za is.
+1.5|2|“Every ten to fifteen minutes” is a long phrase, and long phrases go last.|„Every ten to fifteen minutes“ je delší údaj a ty patří na konec.
+2.0|3|Never goes before the verb, and it is already negative: no don't.|Never stojí před slovesem a už je záporné: žádné don't.
+2.0|*|@fv
+2.1|*|@fb
+2.4|1|1,500 eggs is the work of one day: she never stops in the season.|1 500 vajíček je práce na jeden den: v sezoně klade pořád.
+2.4|2|A young iguana grows fast, so the time is short, but it's weeks, not days.|Mladý leguán roste rychle, doba je proto krátká, ale jde o týdny, ne dny.
+2.4|3|Only one egg, in one season of the year: once a year.|Jen jedno vejce, v jednom období roku: once a year.
+2.4|4|“Once or …” goes on with the next number: twice.|„Once or …“ pokračuje dalším číslem: twice.
+2.4|5|“And then it dies”: it can happen only one time.|„And then it dies“: může se to stát jen jednou.
+2.4|6|A woodpecker hits the tree again and again, so the number is very high.|Datel buší do stromu pořád dokola, číslo je proto velmi vysoké.
+2.4|7|“All day long” shows that there are only minutes between meals.|„All day long“ ukazuje, že mezi jídly jsou jen minuty.
+2.4|8|A camel can live without water for a long time: only once in many days.|Velbloud vydrží dlouho bez vody: pije jen jednou za mnoho dní.
+2.4|9|A Czech president has a term of five years.|Volební období českého prezidenta je pět let.
+2.4|10|The summer Games were in 2020 (held in 2021), 2024, and then comes 2028: four years apart.|Letní hry byly 2020 (konaly se 2021), 2024 a další jsou 2028: po čtyřech letech.
+3.2|3|True: one half of the brain sleeps while the other half watches and breathes.|Pravda: jedna půlka mozku spí a druhá hlídá a dýchá.
+3.2|6|True: they lose the old skin and hair on land, all at once, every year.|Pravda: starou kůži a srst shazují na souši, najednou, každý rok.
+# body-parts
+0.5|0|Tom is a man, so it's his arm, not her arm.|Tom je muž, proto his arm, ne her arm.
+0.5|1,3|This one is correct. Anna and Lucie are women: her.|Tohle je správně. Anna a Lucie jsou ženy: her.
+0.5|2|Petr is a man, so it's his knee.|Petr je muž, proto his knee.
+0.5|4|This one is correct. David is a man: his.|Tohle je správně. David je muž: his.
+0.5|5|Marie is a woman, so it's her back.|Marie je žena, proto her back.
+0.6|0|A sore throat hurts when you talk or swallow. It isn't an injury like a cut.|Sore throat bolí při mluvení nebo polykání. Není to zranění jako cut.
+0.6|1|She fell on ice: the skin changes colour, so it's a bruise, not a burn.|Upadla na ledě: kůže změní barvu, je to modřina, ne popálenina.
+0.6|2|Tired eyes that hurt are sore eyes.|Unavené oči, které bolí, jsou sore eyes.
+0.6|3|Too much cake hurts in your stomach: stomach ache.|Z příliš velkého množství dortu bolí břicho: stomach ache.
+0.6|4|The clue is “a bad tooth”.|Napovídá „a bad tooth“.
+0.6|5|A cast goes on a broken bone.|Sádra se dává na zlomenou kost.
+1.1|0,1|Hurt and cut never change: the past looks the same.|Hurt a cut se nemění: minulý čas vypadá stejně.
+1.1|2,3,4|An irregular verb: you have to learn the past form by heart.|Nepravidelné sloveso: minulý tvar se musíš naučit zpaměti.
+1.1|5|Burn has two past forms: burnt and burned. British English often uses burnt.|Burn má dva minulé tvary: burnt a burned. V britské angličtině je časté burnt.
+1.1|7|A regular verb that ends in -e: just add -d.|Pravidelné sloveso na -e: jen přidáš -d.
+1.1|*|A regular verb: add -ed.|Pravidelné sloveso: přidáš -ed.
+1.2|1|You sprain an ankle or a wrist: the joint hurts, but no bone is broken.|Vymknout (sprain) si můžeš kotník nebo zápěstí: bolí kloub, kost zlomená není.
+1.2|2|You twist your back or your ankle when you turn it badly.|Back nebo ankle si twist, když se špatně otočíš.
+1.2|3|A fall from a bike and an arm: a bone breaks. Break → broke.|Pád z kola a ruka: praskne kost. Break → broke.
+1.2|4|You hit a table and the skin goes blue: bruise.|Narazíš do stolu a kůže zmodrá: bruise.
+1.2|5|“To the hospital by taxi” needs a verb of movement: go → went.|„To the hospital by taxi“ potřebuje sloveso pohybu: go → went.
+1.2|6|A knife cuts. The past form is the same.|Nůž řeže. Minulý tvar je stejný.
+1.2|7|“On the stairs” shows what happened first: fall → fell.|„On the stairs“ ukazuje, co se stalo nejdřív: fall → fell.
+1.2|8|Her neck gave her pain: hurt, the same in the past.|Bolel ji krk: hurt, v minulém čase stejné.
+1.2|9|A hot pan burns the skin.|Horká pánev popálí kůži.
+# compare-it-1
+0.2|0|Bigger without -er has only one g.|Bigger bez -er má jen jedno g.
+0.2|5|In noisier the i was a y before: noisy.|V noisier bylo místo i původně y: noisy.
+0.2|2,4,7|More isn't part of the word. The adjective stays the same.|More není součást slova. Přídavné jméno zůstává stejné.
+0.2|*|Take away -er and you have the adjective.|Odeber -er a máš přídavné jméno.
+0.3|c0|One syllable, or two syllables ending in -y: these take -er.|Jedna slabika, nebo dvě slabiky zakončené na -y: přidáš -er.
+0.3|c1|Longer adjectives, and those ending in -ing or -ed (boring, crowded), take more.|Delší přídavná jména a ta na -ing a -ed (boring, crowded) mají more.
+0.5|0,2,7|@er
+0.5|4,8|@dbl
+0.5|5,10|@y
+0.5|*|@more
+0.6|0|Small is short, so it takes -er, not more.|Small je krátké, proto -er, ne more.
+0.6|1|Than is missing. English always needs it here.|Chybí than. Angličtina ho tady vždy potřebuje.
+0.6|2,8|@one
+0.6|3|Expensive is long, so it takes more, not -er.|Expensive je dlouhé, proto more, ne -er.
+0.6|4,7|@okSame
+0.6|5|@than
+0.6|6|@dbl
+0.6|9|@y
+0.8|0,4,5|@more
+0.8|1|Than + me, as in natural spoken English. The formal version is than I am.|Than + me, tak se to běžně říká. Formálnější je than I am.
+0.8|2|@dbl
+0.8|3|@y
+# compare-it-2
+0.2|1,3|@er
+0.2|0,6|@dbl
+0.2|4|@y
+0.2|*|@more
+0.3|0|Biggest without -est has only one g.|Biggest bez -est má jen jedno g.
+0.3|5|In noisiest the i was a y before: noisy.|V noisiest bylo místo i původně y: noisy.
+0.3|2,4,7|Most isn't part of the word. The adjective stays the same.|Most není součást slova. Přídavné jméno zůstává stejné.
+0.3|*|Take away -est and you have the adjective.|Odeber -est a máš přídavné jméno.
+0.4|c0|A place or a group you belong to (the city, my family, the class) takes in.|Místo nebo skupina, do které patříš (the city, my family, the class), má in.
+0.4|c1|A number, all or the people and things you compare take of.|Počet, all nebo lidé a věci, které porovnáváš, mají of.
+0.6|0,2,8|@est
+0.6|4,5|@dbl
+0.6|6,9,11|@y
+0.6|*|@most
+0.7|0|Cheap is short, so it takes -est, not most.|Cheap je krátké, proto -est, ne most.
+0.7|1,8|@the
+0.7|2,9|@one
+0.7|3|@in
+0.7|4,7|@okSame
+0.7|5|@y
+0.7|6|@of
+0.9|0|A short adjective: the + -est. Then in + the place.|Krátké přídavné jméno: the + -est. Pak in + místo.
+0.9|1|Big doubles the g, and a country takes in, not of.|Big zdvojí g a země má in, ne of.
+0.9|2|After the superlative, a number of people takes of: of the three children.|Po třetím stupni má počet lidí of: of the three children.
+0.9|3|A long adjective: the most. All takes of.|Dlouhé přídavné jméno: the most. All má of.
+0.9|4|A long adjective: the most. A place takes in.|Dlouhé přídavné jméno: the most. Místo má in.
+0.9|5|Two flats: cheaper than. One against all: the cheapest.|Dva byty: cheaper than. Jeden proti všem: the cheapest.
+# compare-it-3
+0.2|0|Than shows two things are compared, and cheap is short: -er.|Than ukazuje, že porovnáváš dvě věci, a cheap je krátké: -er.
+0.2|1,3|“The … of the three” is one against all: -est.|„The … of the three“ je jeden proti všem: -est.
+0.2|2|Than shows two things are compared, and expensive is long: more.|Than ukazuje, že porovnáváš dvě věci, a expensive je dlouhé: more.
+0.2|4|Than + a short adjective, and big doubles the g.|Than + krátké přídavné jméno a big zdvojí g.
+0.2|5|“The … in the town” is one against all, and the y changes to i.|„The … in the town“ je jeden proti všem a y se mění na i.
+0.2|6|Than + a word that already ends in -e: just add -r.|Than + slovo, které už končí na -e: přidáš jen -r.
+0.2|7|“The … in the city” is one against all, and the word is long: most.|„The … in the city“ je jeden proti všem a slovo je dlouhé: most.
+0.3|0|A short adjective: -er and the -est.|Krátké přídavné jméno: -er a the -est.
+0.3|1|@good
+0.3|2|@dbl
+0.3|3,7,11|A long adjective: more and the most. The word itself doesn't change.|Dlouhé přídavné jméno: more a the most. Samotné slovo se nemění.
+0.3|4|@bad
+0.3|5,10|@y
+0.3|6|@far
+0.3|8|It already ends in -e, so you add only -r and -st.|Už končí na -e, přidáš proto jen -r a -st.
+0.3|9|@many
+0.6|0,3,8|@good
+0.6|1,6|@bad
+0.6|2,9|@far
+0.6|4|@more
+0.6|5,10|@many
+0.6|7|@y
+0.6|11|@dbl
+0.7|0|@good
+0.7|1|Better is already the comparative, so more can't stand in front of it.|Better už je druhý stupeň, more před ním proto být nemůže.
+0.7|2|@than
+0.7|3|@in
+0.7|4,8|@okSame
+0.7|5|Best is already the superlative, so most can't stand in front of it.|Best už je třetí stupeň, most před ním proto být nemůže.
+0.7|6|Worse compares two things. One against all the others is the worst.|Worse porovnává dvě věci. Jeden proti všem ostatním je the worst.
+0.7|7|@the
+0.7|9|@of
+0.9|0|@good
+0.9|1|@bad
+0.9|2|@far
+0.9|3|Good → the best, and a class takes in.|Good → the best a u třídy je in.
+0.9|4|@many
+0.9|5|Far → the furthest, and all takes of.|Far → the furthest a u all je of.
+# jobs-a2
+0.7|c0|You can go there or be there: it's a place.|Dá se tam jít nebo tam být: je to místo.
+0.7|c1|It's a verb, something you can do.|Je to sloveso, něco, co umíš dělat.
+0.7|c2|You can say “My job is …” with it: it describes the job.|Dá se říct „My job is …“: slovo popisuje práci.
+0.7|c3|It tells you what comes with the job: hours, money, clothes, people.|Říká, co k práci patří: hodiny, peníze, oblečení, lidé.
+0.8|3|A teacher is one person, and after -ch the ending is -es: teaches.|A teacher je jedna osoba a po -ch je koncovka -es: teaches.
+0.8|*|A nurse, a chef … is he or she, so the verb gets -s: works, wears.|A nurse, a chef … je he nebo she, sloveso proto dostane -s: works, wears.
+1.3|0|As + a + the job: work as a nurse.|As + a + povolání: work as a nurse.
+1.3|1|In + a room or a building: work in a hospital.|In + místnost nebo budova: work in a hospital.
+1.3|2|Have to + the plain verb. Fast isn't a verb, so you need be: have to be fast.|Have to + základní tvar slovesa. Fast není sloveso, potřebuješ proto be: have to be fast.
+1.3|3|I don't + the plain verb: I don't work, I don't wear.|I don't + základní tvar slovesa: I don't work, I don't wear.
+1.3|4|My job is + an adjective, without a: My job is stressful.|My job is + přídavné jméno bez a: My job is stressful.
+1.3|5|A uniform, not an uniform: the word starts with the sound “j”.|A uniform, ne an uniform: slovo začíná zvukem „j“.
+# vacation-series
+0.4|c0|This (one) and these (more) are for things near you.|This (jedna) a these (víc) jsou pro věci blízko tebe.
+0.4|c1|That (one) and those (more) are for things far from you.|That (jedna) a those (víc) jsou pro věci daleko od tebe.
+0.5|0|Near you, one hat: this is. The word after a(n) is now old, so it's an old hat.|Blízko, jeden klobouk: this is. Za členem je teď old, proto an old hat.
+0.5|1|Far from you, one thing: that's a …|Daleko, jedna věc: that's a …
+0.5|2|Near you, and sunglasses are plural: these are, without a.|Blízko a sunglasses jsou množné číslo: these are, bez a.
+0.5|3|Far from you, one thing: that's a …|Daleko, jedna věc: that's a …
+0.5|4|Near you, one thing: this is a …|Blízko, jedna věc: this is a …
+0.5|5|Far from you, and flip-flops are plural: those are, without a.|Daleko a flip-flops jsou množné číslo: those are, bez a.
+0.8|0|@a
+0.8|1|Sunglasses are plural, so there is no a.|Sunglasses jsou množné číslo, proto bez a.
+0.8|2|You can't count sunscreen, so there is no a.|Sunscreen se nedá počítat, proto bez a.
+0.8|3|One thing in your hand, near you: this.|Jedna věc v ruce, blízko: this.
+0.8|4|More things over there: those.|Víc věcí tamhle: those.
+0.8|5|Two parts or a packet of many: these words always have -s.|Dvě části nebo balení s mnoha kusy: tahle slova mají vždy -s.
+1.7|0|An illness takes have: I have a headache.|U nemoci je have: I have a headache.
+1.7|1|The subject is it, so hurt gets -s: It hurts here.|Podmět je it, hurt proto dostane -s: It hurts here.
+1.7|2,5|For age and height English uses be: I'm forty, I'm 178 centimetres.|U věku a výšky má angličtina be: I'm forty, I'm 178 centimetres.
+1.7|3|A city takes in: in Brno.|U města je in: in Brno.
+1.7|4|You say the date with the and of: the fourteenth of March.|Datum čteš s the a of: the fourteenth of March.
+1.9|0,2,3|She takes the verb with -s: feels, needs, weighs.|U she má sloveso -s: feels, needs, weighs.
+1.9|1|The question has does, so the short answer has does. Then have changes to has.|V otázce je does, v krátké odpovědi taky. A have se pak mění na has.
+1.9|4|Born takes was in the past: she was born. A city takes in.|Born má v minulosti was: she was born. U města je in.
+1.9|5|For height English uses be: she is 122 centimetres.|U výšky má angličtina be: she is 122 centimetres.
+1.11|0|My head hurts = I have a headache, one word.|My head hurts = I have a headache, jedno slovo.
+1.11|1|All day in the sun makes the skin red and hot: sunburn, without a.|Celý den na slunci: kůže je červená a pálí. Sunburn je tu bez a.
+1.11|2|The finger is bleeding, so something sharp was there: cut, the same in the past.|Prst krvácí, bylo tam tedy něco ostrého: cut, v minulém čase stejné.
+1.11|3|Pain + killers: pills that stop the pain.|Pain + killers: prášky, které zastaví bolest.
+1.11|4|Tall is the adjective, height is the noun.|Tall je přídavné jméno, height podstatné jméno.
+1.11|5|Old is the adjective, age is the noun.|Old je přídavné jméno, age podstatné jméno.
+1.11|6|Weigh is the verb, weight is the noun.|Weigh je sloveso, weight podstatné jméno.
+1.11|8|He + have changes to has.|He + have se mění na has.
+1.11|*|She and it take the verb with -s.|U she a it má sloveso -s.
+2.4|0,3,6|You wear it, so it comes off your body: take off.|Máš to na sobě, sundáváš to z těla: take off.
+2.4|1,4|It is inside your bag, so it comes out: take out.|Je to v tašce, vyndáváš to ven: take out.
+2.4|2,5|Something goes into the tray: put … in.|Něco jde do přepravky: put … in.
+2.4|7|The officer wants to look inside, so the bag has to be open.|Úředník se chce podívat dovnitř, taška proto musí být otevřená.
+2.5|c0|First comes the check of your passport and the things you wear.|Nejdřív kontrola pasu a věcí, které máš na sobě.
+2.5|c1|Then you prepare your things for the machine.|Potom připravíš věci pro skener.
+2.5|c2|Last, you go through and take your things back.|Nakonec projdeš a vezmeš si věci zpátky.
+2.7|0|When you give something to somebody, you say “Here you are”.|Když někomu něco podáváš, řekneš „Here you are“.
+2.7|1|You have none, so you say no and nothing.|Nemáš žádné, řekneš tedy no a nothing.
+2.7|2|You have one thing only: just means “jenom”.|Máš jen jednu věc: just znamená „jenom“.
+2.7|3|Where asks for a place, so the answer has in.|Where se ptá na místo, v odpovědi je proto in.
+2.7|5|You have one, so the honest answer is yes.|Jednu máš, po pravdě tedy řekneš yes.
+2.9|0|You wear a belt, so it comes off your body: take off.|Opasek máš na sobě, sundáváš ho: take off.
+2.9|1|The laptop is inside your bag, so it comes out: take out.|Laptop je v tašce, vyndáváš ho: take out.
+2.9|2|It goes into the tray: put … in.|Jde do přepravky: put … in.
+2.9|3|You carry it on your back: back + pack.|Nosíš ho na zádech: back + pack.
+2.9|4|Security counts creams as liquids, sunscreen too.|Na letišti se krémy berou jako tekutiny, opalovací taky.
+2.9|5|You board a plane with it: board + ing + pass.|S ní nastupuješ do letadla (board): boarding pass.
+2.9|6|You get your things back from the tray: collect.|Bereš si věci zpátky z přepravky: collect.
+3.4|0|You hear: “How much are these sunglasses?” “Four hundred.”|Slyšíš: „How much are these sunglasses?“ „Four hundred.“
+3.4|1|You hear the customer: “I'll give you three hundred.”|Slyšíš zákazníka: „I'll give you three hundred.“
+3.4|2|You hear: “Three hundred and twenty, and that's my last price.”|Slyšíš: „Three hundred and twenty, and that's my last price.“
+3.4|3|The last line is: “OK, deal!”|Poslední věta je: „OK, deal!“
+3.5|c0|You don't know the price yet, so you ask: How much …?|Cenu ještě neznáš, ptáš se proto: How much …?
+3.5|c1|The price is too high, so you say it or ask for less.|Cena je moc vysoká, řekneš to nebo chceš slevu.
+3.5|c2|You say your last price, yes or no, and it's over.|Řekneš poslední cenu, ano nebo ne, a je hotovo.
+3.10|0|One hat: How much is this …?|Jeden klobouk: How much is this …?
+3.10|1|Sunglasses are always plural: How much are these …?|Sunglasses jsou vždy množné číslo: How much are these …?
+3.10|2|Can you + the plain verb is a polite request, and it's a discount.|Can you + základní tvar je zdvořilá prosba a říká se a discount.
+3.10|3|You offer it at this moment, so it's I'll + the plain verb.|Nabízíš to právě teď, proto I'll + základní tvar slovesa.
+3.10|4|The price is too high and you say no to it: pushing back.|Cena je moc vysoká a ty ji odmítáš: pushing back.
+3.10|5|Both people agree and it's over: closing.|Oba souhlasí a je hotovo: closing.
