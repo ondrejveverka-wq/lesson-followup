@@ -1,6 +1,7 @@
 /* The learning road of a topic page (28 Dec 2026). Which exercises are on it: tools/seo/roads.js. The box #road is written by tools/seo/build.js.
    It starts only when somebody presses "Start learning". Points: 4 exercises, the explanation (read = scrolled to its end), 3 exercises, 2 exercises two days later, 2 exercises three days after those.
    Where someone is on the road is kept as dated marks among the finished exercises (lf-done: "road-past-simple-start|2026-12-28", also -read, -p2, -p3, -done), so it follows an account to other devices by itself.
+   His rule: the explanation counts only after the exercises before it. Reading it earlier is fine, but does not tick the point.
    p2 = the first day is finished, p3 = the first later visit is finished, done = the topic is completed.
    His rule: one road at a time needs no account. A second one at the same time does (free). A road counts as running only until its first day (p2) is finished. */
 (function () {
@@ -42,6 +43,7 @@
     s.g[2] = R.g[2].map(function (x) { return !!s.p3 || !!(s.o2 && first(x.k, s.o2)); });
     s.g[3] = R.g[3].map(function (x) { return !!s.done || !!(s.o3 && first(x.k, s.o3)); });
     var full = function (i) { return s.g[i].every(Boolean); };
+    if (!full(0)) s.read = '';
     /* the step: 0-3 = an exercise of that part, 'read', 'wait' (until the day s.on), 'done' */
     s.at = s.done ? 'done' : !full(0) ? 0 : !s.read ? 'read' : !s.p2 ? 1 : !s.p3 ? (today < s.o2 ? 'wait' : 2) : today < s.o3 ? 'wait' : 3;
     s.on = s.p3 ? s.o3 : s.o2;
@@ -181,7 +183,8 @@
     if (!end) return;
     var mine = end.querySelector('.rdend'); if (mine) mine.remove();
     [].forEach.call(end.children, function (e) { e.hidden = on && s.at !== 0; });
-    if (!on || s.at === 0) { if (on) { var a = end.querySelector('[data-next]'), j = s.g[0].indexOf(false); if (a) { a.href = link(0, R.g[0][j], s); a.textContent = 'Do exercise ' + (j + 1) + ' of ' + R.g[0].length; } } return; }
+    if (!on || s.at === 0) { if (on) { var a = end.querySelector('[data-next]'), j = s.g[0].indexOf(false); if (a) { a.href = link(0, R.g[0][j], s); a.textContent = 'Do exercise ' + (j + 1) + ' of ' + R.g[0].length; }
+      mine = el('div', 'rdend'); mine.append(both('p', 'rdm', 'On your road the explanation counts after the first ' + R.g[0].length + ' exercises. Finish them, then read it again.', 'Na tvojí cestě se vysvětlení počítá až po prvních ' + R.g[0].length + ' cvičeních. Dodělej je a pak si ho přečti znovu.')); end.append(mine); } return; }
     mine = el('div', 'rdend');
     if (s.at === 1) { var k = s.g[1].indexOf(false); mine.append(both('h2', '', 'You have read it. Three more exercises are open.', 'Máš přečteno. Otevřela se ti další tři cvičení.'), button(k ? 'Next exercise' : 'Start with the first one', link(1, R.g[1][k], s))); }
     else mine.append(both('h2', '', 'That is the whole explanation', 'To je celé vysvětlení'), button('Back to the road', '#road'));
@@ -192,7 +195,7 @@
     addEventListener('scroll', function () { moved = true; }, { passive: true, once: true });
     var io = new IntersectionObserver(function (e) {
       if (!e.some(function (x) { return x.isIntersecting; }) || !moved) return;
-      var s = state(); if (!s.start || off()[R.s] || s.read) return;
+      var s = state(); if (s.at !== 'read' || !s.start || off()[R.s]) return;
       mark('read'); paint();
     }, { threshold: 0.4 });
     io.observe(end);
