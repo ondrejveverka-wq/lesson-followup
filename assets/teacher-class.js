@@ -154,7 +154,7 @@
     var h = '<table><thead><tr><th>Name</th>' + (st.group ? '' : '<th class="hide-s">Group</th>') + '<th class="num">Done</th><th class="hide-s">Last</th><th></th></tr></thead><tbody>';
     list.slice(0, 400).forEach(function (s) {
       h += '<tr><td><a href="#" class="sname" data-sid="' + s.id + '">' + esc(s.name) + '</a></td>' + (st.group ? '' : '<td class="hide-s">' + esc(groupName(s.group_id)) + '</td>') +
-        '<td class="num">' + s.done + '</td><td class="hide-s">' + ago(s.last_at) + '</td><td class="num"><button class="mini sedit" data-sid="' + s.id + '" type="button">History, edit</button></td></tr>';
+        '<td class="num">' + exTotal(s) + (s.exWeek ? '<small>' + s.exWeek + ' this week</small>' : '') + '</td><td class="hide-s">' + ago(s.last_at) + '</td><td class="num"><button class="mini sedit" data-sid="' + s.id + '" type="button">History, edit</button></td></tr>';
     });
     return h + '</tbody></table>' + (list.length > 400 ? '<p class="fine">Showing 400. Search to narrow it.</p>' : '');
   }
@@ -269,6 +269,16 @@
   function waiting(r) { return typeof r.owes === 'number' ? r.owes : weekHw(r).filter(function (h) { return !h.done; }).length; }
   function older(r) { return Math.max(0, waiting(r) - weekHw(r).filter(function (h) { return !h.done; }).length); }
 
+  /* every exercise finished in the last 90 days, homework and own practice together (server from 29 Dec 2026; an older one only knows homework results) */
+  function exTotal(r) { return typeof r.ex === 'number' ? r.ex : r.done; }
+  function exCount(r) {
+    var n = exTotal(r), l = [];
+    if (r.exWeek) l.push(r.exWeek + ' this week');
+    if (r.own) l.push(r.own + ' without homework');
+    if (r.last_at) l.push('last: ' + ago(r.last_at));
+    return '<div><b>' + n + '</b> ' + (n === 1 ? 'exercise' : 'exercises') + '</div>' + l.map(function (x) { return '<div class="exs">' + x + '</div>'; }).join(''); /* one block each, so the Czech help translates every line */
+  }
+
   function privRows() {
     var q = plain(pv.q.trim());
     var rows = pv.d.students.filter(function (r) {
@@ -282,7 +292,7 @@
     var cmp = {
       name: function (a, b) { return a.name.localeCompare(b.name, 'cs'); },
       waiting: function (a, b) { return waiting(b) - waiting(a) || a.name.localeCompare(b.name, 'cs'); },
-      done: function (a, b) { return b.done - a.done || a.name.localeCompare(b.name, 'cs'); },
+      done: function (a, b) { return exTotal(b) - exTotal(a) || a.name.localeCompare(b.name, 'cs'); },
       group: function (a, b) { return pgName(a.group_id).localeCompare(pgName(b.group_id), 'cs') || a.name.localeCompare(b.name, 'cs'); },
       last: function (a, b) { return (b.last_at || 0) - (a.last_at || 0); }
     }[pv.sort] || null;
@@ -311,7 +321,7 @@
     h += (pv.group && pv.group !== 'none' ? '<button class="tbtn go" id="p-giveg" type="button">Give homework to ' + esc(pgName(pv.group)) + '</button><button class="tbtn gh" id="p-gren" type="button">Rename group</button><button class="tbtn gh" id="p-gdel" type="button">Remove group</button>' : '') + '<button class="tbtn gh" id="p-csv" type="button">Export to Excel</button><button class="tbtn go" id="p-add" type="button">+ Add student</button></div>';
     if (pv.adding) h += privAddForm();
     if (!d.cols.length) h += '<p class="fine" style="margin-top:10px">No homework yet. Press <b>Give homework</b> next to a student, or open any exercise and press <b>Share as homework</b>.</p>';
-    h += '<div class="pcard"><table class="ptab"><thead><tr><th>Name</th><th class="hide-s">Group</th><th class="hide-s">Note <small style="display:inline;font-weight:400">(click to edit)</small></th><th>Homework for this week</th><th class="hide-s">Done exercises</th><th><span class="vh">Actions</span></th></tr></thead><tbody>';
+    h += '<div class="pcard"><table class="ptab"><thead><tr><th>Name</th><th class="hide-s">Group</th><th class="hide-s">Note <small style="display:inline;font-weight:400">(click to edit)</small></th><th>Homework for this week</th><th class="hide-s">Exercises done</th><th><span class="vh">Actions</span></th></tr></thead><tbody>';
     if (!rows.length) h += '<tr><td colspan="5" class="fine">No student matches.</td></tr>';
     rows.slice(0, 500).forEach(function (r) {
       var hw = weekHw(r), cell = '';
@@ -320,7 +330,7 @@
       if (older(r)) cell += '<div style="margin-top:4px"><b style="color:#B3261E" class="owes">+ ' + older(r) + ' older not done</b></div>';
       h += '<tr class="prow" data-id="' + r.id + '" style="cursor:pointer"><td><b>' + esc(r.name) + '</b>' + (r.nick ? '<small>' + esc(r.nick) + '</small>' : '') + (r.email ? '<small>' + esc(r.email) + '</small>' : '') + '</td>' +
         '<td class="hide-s">' + esc(pgName(r.group_id)) + '</td><td class="hide-s pnote" data-id="' + r.id + '" style="cursor:text" title="Click to edit the note">' + (r.note ? esc(r.note.slice(0, 80)) : '<span class="fine">+ note</span>') + '</td>' +
-        '<td>' + cell + '</td><td class="hide-s"><b>' + r.done + '</b> ' + (r.done === 1 ? 'exercise' : 'exercises') + (r.last_at ? '<small>last: ' + ago(r.last_at) + '</small>' : '') + '</td><td><div class="pact"><button class="tbtn go pgive" type="button" data-id="' + r.id + '">Give homework</button><button class="tbtn gh phist" type="button">History</button>' + (waiting(r) ? '<button class="tbtn gh prem" type="button" data-id="' + r.id + '">Remind</button>' : '') + '</div></td></tr>';
+        '<td>' + cell + '<div class="only-s exn">' + exCount(r) + '</div></td><td class="hide-s exn">' + exCount(r) + '</td><td><div class="pact"><button class="tbtn go pgive" type="button" data-id="' + r.id + '">Give homework</button><button class="tbtn gh phist" type="button">History</button>' + (waiting(r) ? '<button class="tbtn gh prem" type="button" data-id="' + r.id + '">Remind</button>' : '') + '</div></td></tr>';
     });
     h += '</tbody></table></div>' + (rows.length > 500 ? '<p class="fine">Showing 500. Search to narrow it.</p>' : '');
     h += '<p class="fine" style="margin-top:14px">Results are kept for 90 days and then deleted; students and notes stay until you delete them. Mode: private · <a href="#" id="p-sw">switch to school classes</a></p>';
@@ -352,12 +362,25 @@
     if (!r) { pv.modal = ''; return ''; }
     var h = '<div class="pmodal" id="pm-bg" role="dialog" aria-modal="true" aria-label="' + esc(r.name) + '"><div class="pbox">';
     h += '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px">' + esc(r.name) + '</h2><div class="fine">' + esc([r.nick, pgName(r.group_id)].filter(Boolean).join(' · ')) + '</div></div><button class="tbtn gh" id="pm-x" type="button" aria-label="Close">✕</button></div><div class="row" style="margin:10px 0 0"><button class="tbtn go" id="pm-give" type="button">Give homework</button><button class="tbtn gh" id="pm-remind" type="button">Remind about homework</button></div>';
-    h += '<h3 class="plab" style="margin:14px 0 4px">History: homework and mistakes</h3><div id="pm-hist" class="fine" style="font-size:15px">Loading the history…</div>';
+    h += '<h3 class="plab" style="margin:14px 0 4px">History: homework and mistakes</h3><div id="pm-hist" class="fine" style="font-size:15px">Loading the history…</div><div id="pm-own"></div>';
     h += '<details style="margin-top:16px;border-top:2px solid #E6DDC3;padding-top:8px"><summary class="plab" style="cursor:pointer">Edit, move, merge or delete this student</summary><div class="row" style="gap:8px;flex-wrap:wrap;margin-top:8px"><input class="tin e-n" type="text" value="' + esc(r.name) + '" maxlength="60" aria-label="Name"><input class="tin e-k" type="text" value="' + esc(r.nick || '') + '" placeholder="Nickname" maxlength="60" aria-label="Nickname">' + groupField('e-g', '', pgName(r.group_id)) + '<input class="tin e-e" type="email" value="' + esc(r.email || '') + '" placeholder="E-mail (optional)" maxlength="254" aria-label="E-mail (optional)"></div>' +
       '<textarea class="tin e-o" rows="3" style="width:100%;box-sizing:border-box;margin-top:8px" placeholder="Note" maxlength="500" aria-label="Note">' + esc(r.note || '') + '</textarea>' +
       '<div class="row" style="margin-top:8px"><button class="tbtn go" id="pm-save" type="button">Save</button><button class="tbtn gh" id="pm-del" type="button">Delete student</button></div>' +
       '<details style="margin-top:8px"><summary class="fine">Same person twice? Merge</summary><div class="row" style="gap:8px;margin-top:6px"><select class="tsel e-m">' + pv.d.students.filter(function (x) { return x.id !== r.id; }).map(function (x) { return '<option value="' + x.id + '">' + esc(x.name + (x.group_id ? ' (' + pgName(x.group_id) + ')' : '')) + '</option>'; }).join('') + '</select><button class="tbtn gh" id="pm-merge" type="button">Merge into this one</button></div><p class="fine">The student you choose is removed; their results and homework links move to ' + esc(r.name) + '.</p></details>';
     return h + '</details></div></div>';
+  }
+  /* what the student did without homework: names and days only */
+  function ownList(own) {
+    var box = $('pm-own'), id = pv.modal; if (!box || !own.length) return;
+    var draw = function (cat) {
+      if (pv.modal !== id || !$('pm-own')) return;
+      var by = {}; cat.forEach(function (x) { by[x.i] = x; });
+      $('pm-own').innerHTML = '<details class="ownx"><summary><b>' + own.length + (own.length === 1 ? ' exercise' : ' exercises') + ' without homework</b></summary><ul>' + own.map(function (o) {
+        var x = by[o.ex], d = new Date(o.day + 'T12:00:00');
+        return '<li>' + exLink(new URL('practice/e/' + encodeURIComponent(o.ex) + '.html', location.href).href, x ? x.t + (x.l ? ' (' + x.l + ')' : '') : o.ex.replace(/-/g, ' ')) + ' <small>' + d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) + '</small></li>';
+      }).join('') + '</ul></details>';
+    };
+    loadCatalog().then(draw).catch(function () { draw([]); });
   }
   function loadHist() {
     var id = pv.modal; if (!id) return;
@@ -368,6 +391,7 @@
       (j.given || []).forEach(function (g) { seen[g.code] = 1; items.push({ at: (byCode[g.code] ? byCode[g.code].at : g.created_at), g: g, r: byCode[g.code] || null }); });
       j.results.forEach(function (x) { if (!seen[x.code]) items.push({ at: x.at, g: { code: x.code, title: x.title, url: x.url, created_at: 0 }, r: x }); });
       items.sort(function (a, b) { return ((b.g.created_at || b.at) - (a.g.created_at || a.at)); });
+      ownList(j.own || []);
       if (!items.length) { el.textContent = 'No homework given to this student yet.'; return; }
       var nDone = items.filter(function (it) { return it.r && !partly(it.r); }).length;
       var sum = '<div style="margin-bottom:6px"><b>' + items.length + '</b> given · <b style="color:#1d7a3c">' + nDone + '</b> done · <b style="color:#B3261E">' + (items.length - nDone) + '</b> not done</div>';
@@ -665,10 +689,10 @@
     on('p-giveg', function () { giveOpen({ group: pv.group }); });
     on('p-csv', function () {
       var qv = function (x) { return '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"'; };
-      var lines = [['Name', 'Nickname', 'E-mail', 'Group', 'Note', 'Homework this week', 'Exercises done', 'Last active'].map(qv).join(',')];
+      var lines = [['Name', 'Nickname', 'E-mail', 'Group', 'Note', 'Homework this week', 'Exercises done', 'Of that last 7 days', 'Of that without homework', 'Last active'].map(qv).join(',')];
       privRows().forEach(function (r) {
         var hw = weekHw(r).map(function (x) { return x.title + ': ' + (x.done ? 'done' + (x.status.total ? ' ' + x.status.right + '/' + x.status.total : '') : x.part ? x.status.have + ' of ' + x.status.need + ' done' : 'not yet'); }).join('; ');
-        lines.push([r.name, r.nick, r.email || '', pgName(r.group_id), r.note, hw, r.done, r.last_at ? new Date(r.last_at * 1000).toISOString().slice(0, 10) : ''].map(qv).join(','));
+        lines.push([r.name, r.nick, r.email || '', pgName(r.group_id), r.note, hw, exTotal(r), r.exWeek || 0, r.own || 0, r.last_at ? new Date(r.last_at * 1000).toISOString().slice(0, 10) : ''].map(qv).join(','));
       });
       var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' })); a.download = 'students.csv';
       document.body.append(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);

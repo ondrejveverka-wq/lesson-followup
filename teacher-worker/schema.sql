@@ -130,7 +130,11 @@ CREATE TABLE IF NOT EXISTS road_mails (id TEXT PRIMARY KEY, email TEXT NOT NULL,
 CREATE INDEX IF NOT EXISTS road_mails_day ON road_mails(step, day);
 CREATE TABLE IF NOT EXISTS road_stops (hash TEXT PRIMARY KEY, at INTEGER NOT NULL);
 
+-- 29 Dec 2026 (migration 017): exercises finished without a homework link
+CREATE TABLE IF NOT EXISTS practice (student_id TEXT NOT NULL, ex TEXT NOT NULL, day TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (student_id, ex, day));
+CREATE INDEX IF NOT EXISTS practice_at ON practice(at);
+
 -- This file already contains every migration below, so "wrangler d1 migrations apply" has nothing to do on a new database.
 -- New migration = new file in migrations/, the same change in this file, and its name in this list (npm test checks it).
 CREATE TABLE IF NOT EXISTS d1_migrations (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT UNIQUE, applied_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL);
-INSERT OR IGNORE INTO d1_migrations (name) VALUES ('002-stats.sql'), ('003-likes.sql'), ('004-usage.sql'), ('005-analytics.sql'), ('006-dashboard.sql'), ('007-private.sql'), ('008-games.sql'), ('009-result-mail.sql'), ('010-result-parts.sql'), ('011-game-race.sql'), ('011-student-email.sql'), ('012-student-page.sql'), ('013-learners.sql'), ('014-group-since.sql'), ('015-indexes.sql'), ('016-road-mails.sql');
+INSERT OR IGNORE INTO d1_migrations (name) VALUES ('002-stats.sql'), ('003-likes.sql'), ('004-usage.sql'), ('005-analytics.sql'), ('006-dashboard.sql'), ('007-private.sql'), ('008-games.sql'), ('009-result-mail.sql'), ('010-result-parts.sql'), ('011-game-race.sql'), ('011-student-email.sql'), ('012-student-page.sql'), ('013-learners.sql'), ('014-group-since.sql'), ('015-indexes.sql'), ('016-road-mails.sql'), ('017-practice.sql');
