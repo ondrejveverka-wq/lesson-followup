@@ -1,0 +1,347 @@
+# dispatch-desk-5
+0.4|1|Count on Board A: on time 4 days of 5. Four days = usually.|Spočítej na tabuli A: včas 4 dny z 5. Čtyři dny = usually.
+0.4|2|Count on Board A: on time 0 days of 5. Zero days = never.|Spočítej na tabuli A: včas 0 dní z 5. Nula dní = never.
+0.4|3|Count on Board A: late 3 days of 5. Three days = often.|Spočítej na tabuli A: pozdě 3 dny z 5. Tři dny = often.
+0.4|4|Count on Board A: late 1 day of 5. One or two days = sometimes.|Spočítej na tabuli A: pozdě 1 den z 5. Jeden až dva dny = sometimes.
+0.4|5|Count on Board A: late 0 days of 5. Zero days = never.|Spočítej na tabuli A: pozdě 0 dní z 5. Nula dní = never.
+0.4|6|Count on Board A: late all 5 days. Five days = always.|Spočítej na tabuli A: pozdě všech 5 dní. Pět dní = always.
+0.4|7|Count on Board A: on time 3 days of 5. Three days = often.|Spočítej na tabuli A: včas 3 dny z 5. Tři dny = often.
+0.4|8|Count on Board A: on time 2 days of 5. One or two days = sometimes.|Spočítej na tabuli A: včas 2 dny z 5. Jeden až dva dny = sometimes.
+0.6|0,4,7|@fv
+0.6|2,5|@fb
+0.6|*|@fe
+0.7|0|The verb is calls, with -s. After doesn't there is no -s, so only never fits.|Sloveso je calls, s -s. Po doesn't -s není, sedí proto jen never.
+0.7|1,4,6|The verb has no -s and the subject is he or she, so the negative is doesn't.|Sloveso je bez -s a podmět je he nebo she, zápor je proto doesn't.
+0.7|2|Is is already there, so you need the frequency word: is never on time.|Is už ve větě je, potřebuješ tedy slovo pro četnost: is never on time.
+0.7|3|Petra and Marek are they, and write is an action: don't.|Petra a Marek jsou they a write je činnost: don't.
+0.7|5|Late is a state, not an action, and it's one truck: isn't.|Late je stav, ne činnost, a jde o jeden kamion: isn't.
+0.8|0,4|Late and on time are states, and it's one truck: is.|Late a on time jsou stavy a jde o jeden kamion: is.
+0.8|1,6|There is an action verb and one person (he): does.|Je tu dějové sloveso a jedna osoba (he): does.
+0.8|2,3|There is an action verb with they or you: do.|Je tu dějové sloveso s they nebo you: do.
+0.8|5,7|No action verb, and there are more people or things: are.|Není tu dějové sloveso a jde o víc osob nebo věcí: are.
+0.9|0,1,3,4|@saDont
+0.9|2,5,7|@saNo
+0.9|*|@saDo
+0.10|0,1,5,6|He or she: the verb has -s, and the time phrase goes at the end.|He nebo she: sloveso má -s a údaj o četnosti jde na konec.
+0.10|2|@fv
+0.10|*|@fb
+0.11|1|Board B: Petra checks the tyres 5 days of 5. Five days = always.|Tabule B: Petra kontroluje pneumatiky 5 dní z 5. Pět dní = always.
+0.11|2|Board B: write a report, Marek 1. One day = once a week, at the end of the sentence.|Tabule B: write a report, Marek 1. Jeden den = once a week, na konci věty.
+0.11|3|Board A: Truck 15 is on time 0 days. Zero days = never.|Tabule A: Truck 15 je včas 0 dní. Nula dní = never.
+0.11|4|Wash is an action and Marek is he, so after How often comes does.|Wash je činnost a Marek je he, po How often proto následuje does.
+0.11|5|Board B: call the dispatcher, Marek 0. The verb calls keeps its -s, so never fits.|Tabule B: call the dispatcher, Marek 0. Sloveso calls má -s, sedí proto never.
+0.11|6|Board B: call the dispatcher, Petra 2. Two days = twice a week.|Tabule B: call the dispatcher, Petra 2. Dva dny = twice a week.
+0.11|7|The verb write has no -s, so the negative after she is doesn't.|Sloveso write je bez -s, zápor po she je proto doesn't.
+0.11|8|Board A: Truck 8 is on time 4 days. Four days = usually.|Tabule A: Truck 8 je včas 4 dny. Čtyři dny = usually.
+0.11|9|Board A: Truck 10 is late 2 days. One or two days = sometimes.|Tabule A: Truck 10 má zpoždění 2 dny. Jeden až dva dny = sometimes.
+0.11|10|Board B: fuel the truck, Petra 3. Three days = three times a week.|Tabule B: fuel the truck, Petra 3. Tři dny = three times a week.
+0.11|11|Board A: Truck 11 is late 3 days. Three days = often.|Tabule A: Truck 11 má zpoždění 3 dny. Tři dny = often.
+0.11|12|Board B: fuel the truck, Marek 5. Five days = every day, at the end of the sentence.|Tabule B: fuel the truck, Marek 5. Pět dní = every day, na konci věty.
+0.12|0|@fv
+0.12|1|@fb
+0.12|2|@never
+0.12|3|@every
+0.12|4|This one is right: never goes before calls, and calls keeps its -s.|Tohle je správně: never stojí před calls a calls si nechává -s.
+0.12|5|Call is an action, so after How often you need does, and call has no -s.|Call je činnost, po How often proto potřebuješ does a call je bez -s.
+0.12|6|@doesBase
+0.12|7|This one is right: never goes after is.|Tohle je správně: never stojí za is.
+0.12|8|@twice
+0.12|9|This one is right: late is a state, so How often is …|Tohle je správně: late je stav, proto How often is …
+0.12|10|The question starts with is, so the answer is Yes, it is.|Otázka začíná is, odpověď je proto Yes, it is.
+0.13|0|Board A: Truck 6 is late 0 days. The sentence has is: No, it isn't.|Tabule A: Truck 6 má zpoždění 0 dní. Ve větě je is: No, it isn't.
+0.13|1|Board B: call the dispatcher, Marek 0. An action verb, so: No, he doesn't.|Tabule B: call the dispatcher, Marek 0. Je tu dějové sloveso, proto: No, he doesn't.
+0.13|2|Board A: Truck 15 is on time 0 days. Zero days = never.|Tabule A: Truck 15 je včas 0 dní. Nula dní = never.
+0.13|3|Board B: wash the truck, Petra 1. One day = once a week.|Tabule B: wash the truck, Petra 1. Jeden den = once a week.
+0.13|4|Board B: check the tyres, Marek 2. Two days = twice a week.|Tabule B: check the tyres, Marek 2. Dva dny = twice a week.
+0.13|5|“You” is about you, so you answer with I: No, I don't.|„You“ je o tobě, odpovídáš proto s I: No, I don't.
+0.15|0,1,2|@hoBe
+0.15|3|@fb
+1.2|0,4|@saDont
+1.2|1|@saBe
+1.2|3|@saNo
+1.2|5|Two trucks are they, so the answer is Yes, they do.|Dva kamiony jsou they, odpověď je proto Yes, they do.
+1.2|*|@saDo
+1.3|3|Which truck asks about the subject, so the name of the truck is enough.|Which truck se ptá na podmět, stačí proto název kamionu.
+1.3|5|Often goes before the verb: It often goes … The other time phrases go at the end.|Often stojí před slovesem: It often goes … Ostatní údaje o četnosti jdou na konec.
+1.3|2|A clock time takes at, and the truck is it: arrives.|U hodin je at a kamion je it: arrives.
+1.3|*|The question has does, but the full answer doesn't: It + the verb with -s.|V otázce je does, ale celá odpověď ho nemá: It + sloveso s -s.
+1.4|1,2,7|@whDoes
+1.4|3,5|@hoBe
+1.4|6|@whDo
+1.4|*|@hoDo
+1.5|1|This one is right. The board says “empty” for Truck 10.|Tohle je správně. Na tabuli má Truck 10 „empty“.
+1.5|3|This one is right. The board says “twice a week” for Truck 15.|Tohle je správně. Na tabuli má Truck 15 „twice a week“.
+1.5|4|Full is a state, so the negative is isn't. The board says “checked”.|Full je stav, zápor je proto isn't. Na tabuli je „checked“.
+1.5|*|@trueDo
+1.6|0|@fv
+1.6|1|@never
+1.6|2|Go is an action, so after How often you need does, and go has no -es.|Go je činnost, po How often proto potřebuješ does a go je bez -es.
+1.6|3|This one is right: often goes after is.|Tohle je správně: often stojí za is.
+1.6|4|@every
+1.6|5|This one is right: a place, not an action, so How often is …|Tohle je správně: jde o místo, ne činnost, proto How often is …
+1.6|6|The question starts with is, so the answer is Yes, it is.|Otázka začíná is, odpověď je proto Yes, it is.
+1.6|7|@twice
+1.6|8|@doesBase
+1.6|9|This one is right: sometimes goes after is.|Tohle je správně: sometimes stojí za is.
+1.10|0|Always, usually, often, sometimes, never go before the verb, once a week goes at the end.|Always, usually, often, sometimes, never stojí před slovesem, once a week jde na konec.
+# dispatch-desk-5-2
+0.4|0,5|The real time is after the plan: late.|Skutečný čas je po plánu: late.
+0.4|1,6|The real time is before the plan: early.|Skutečný čas je před plánem: early.
+0.4|2,7|It doesn't come at all: cancelled. Delayed means it comes, only later.|Vůbec nepřijede: cancelled. Delayed znamená, že přijede, jen později.
+0.4|3|It waits and has a new, later time: delayed.|Čeká a má nový, pozdější čas: delayed.
+0.4|4|The plan and the real time are the same: on time.|Plán a skutečný čas jsou stejné: on time.
+0.6|1|Count on Board A: on time 4 days of 5. Four days = usually.|Spočítej na tabuli A: včas 4 dny z 5. Čtyři dny = usually.
+0.6|2|Count on Board A: late 0 days of 5. Zero days = never.|Spočítej na tabuli A: pozdě 0 dní z 5. Nula dní = never.
+0.6|3|Count on Board A: late 3 days of 5. Three days = often.|Spočítej na tabuli A: pozdě 3 dny z 5. Tři dny = often.
+0.6|4|Count on Board A: late 1 day of 5. One or two days = sometimes.|Spočítej na tabuli A: pozdě 1 den z 5. Jeden až dva dny = sometimes.
+0.6|5|Count on Board A: delayed 2 days of 5. One or two days = sometimes.|Spočítej na tabuli A: delayed 2 dny z 5. Jeden až dva dny = sometimes.
+0.6|6|Count on Board A: delayed 4 days of 5. Four days = usually.|Spočítej na tabuli A: delayed 4 dny z 5. Čtyři dny = usually.
+0.6|7|Count on Board A: cancelled 3 days of 5. Three days = often.|Spočítej na tabuli A: cancelled 3 dny z 5. Tři dny = often.
+0.6|8|Count on Board A: on time 0 days of 5. Zero days = never.|Spočítej na tabuli A: včas 0 dní z 5. Nula dní = never.
+0.6|9|Count on Board A: on time 3 days of 5. Three days = often.|Spočítej na tabuli A: včas 3 dny z 5. Tři dny = often.
+0.6|10|Count on Board A: on time 2 days of 5. One or two days = sometimes.|Spočítej na tabuli A: včas 2 dny z 5. Jeden až dva dny = sometimes.
+0.8|0,2,5|@fb
+0.8|4|@fv
+0.8|*|@fe
+0.9|0|@twice
+0.9|1,2,3,6|@times
+0.9|4|Zero = never, and it goes before the verb.|Nula = never a stojí před slovesem.
+0.9|5|Five working days of five = every day, two words.|Pět pracovních dní z pěti = every day, dvě slova.
+0.9|7|One time has its own word, once: once a week.|„Jednou“ má vlastní slovo once: once a week.
+0.10|0|The verb is calls, with -s. After doesn't there is no -s, so only never fits.|Sloveso je calls, s -s. Po doesn't -s není, sedí proto jen never.
+0.10|1,4,6|The verb has no -s and the subject is he or she, so the negative is doesn't.|Sloveso je bez -s a podmět je he nebo she, zápor je proto doesn't.
+0.10|2|Is is already there, so you need the frequency word: is never cancelled.|Is už ve větě je, potřebuješ tedy slovo pro četnost: is never cancelled.
+0.10|3|Petra and Marek are they, and write is an action: don't.|Petra a Marek jsou they a write je činnost: don't.
+0.10|5,7|Late and cancelled are states, not actions, and it's one thing: isn't.|Late a cancelled jsou stavy, ne činnosti, a jde o jednu věc: isn't.
+0.11|0,4|Late and delayed are states, and it's one thing: is.|Late a delayed jsou stavy a jde o jednu věc: is.
+0.11|1,6|There is an action verb and one person (he): does.|Je tu dějové sloveso a jedna osoba (he): does.
+0.11|2,3|There is an action verb with they or you: do.|Je tu dějové sloveso s they nebo you: do.
+0.11|5,7|No action verb, and there are more people or things: are.|Není tu dějové sloveso a jde o víc osob nebo věcí: are.
+0.12|0,1,4|@saDont
+0.12|2,5,7,8|@saNo
+0.12|*|@saDo
+0.13|0,1,7,8|He or she: the verb has -s, and the time phrase goes at the end.|He nebo she: sloveso má -s a údaj o četnosti jde na konec.
+0.13|2|@fv
+0.13|*|@fb
+0.14|1|Board B: check the tyres, Petra 5. Five days = every day, at the end of the sentence.|Tabule B: check the tyres, Petra 5. Pět dní = every day, na konci věty.
+0.14|2|Board B: call the dispatcher, Petra 12. That is twelve times a week.|Tabule B: call the dispatcher, Petra 12. To je twelve times a week.
+0.14|3|Board A: Container 21 is on time 0 days. Zero days = never.|Tabule A: Container 21 je včas 0 dní. Nula dní = never.
+0.14|4|Wash is an action and Marek is he, so after How often comes does.|Wash je činnost a Marek je he, po How often proto následuje does.
+0.14|5|Board B: call the dispatcher, Marek 0. The verb calls keeps its -s, so never fits.|Tabule B: call the dispatcher, Marek 0. Sloveso calls má -s, sedí proto never.
+0.14|6|Board B: fuel the truck, Petra 3. That is three times a week.|Tabule B: fuel the truck, Petra 3. To je three times a week.
+0.14|7|The verb write has no -s, so the negative after she is doesn't.|Sloveso write je bez -s, zápor po she je proto doesn't.
+0.14|8|Board A: Truck 8 is on time 4 days. Four days = usually.|Tabule A: Truck 8 je včas 4 dny. Čtyři dny = usually.
+0.14|9|Board A: Truck 8 is late 1 day. One or two days = sometimes.|Tabule A: Truck 8 má zpoždění 1 den. Jeden až dva dny = sometimes.
+0.14|10|Board B: check the tyres, Marek 2. Two times = twice a week.|Tabule B: check the tyres, Marek 2. Dvakrát = twice a week.
+0.14|11|Board A: Truck 11 is late 3 days. Three days = often.|Tabule A: Truck 11 má zpoždění 3 dny. Tři dny = often.
+0.14|12|Board A: Truck 6 is on time all 5 days. Five days = always.|Tabule A: Truck 6 je včas všech 5 dní. Pět dní = always.
+0.15|0|@fv
+0.15|1|@fb
+0.15|2|@never
+0.15|3|@every
+0.15|4|This one is right: never goes before calls, and calls keeps its -s.|Tohle je správně: never stojí před calls a calls si nechává -s.
+0.15|5|Call is an action, so after How often you need does, and call has no -s.|Call je činnost, po How often proto potřebuješ does a call je bez -s.
+0.15|6|@doesBase
+0.15|7|This one is right: never goes after is.|Tohle je správně: never stojí za is.
+0.15|8|@times
+0.15|9|@twice
+0.15|10|This one is right: late is a state, so How often is …|Tohle je správně: late je stav, proto How often is …
+0.15|11|The question starts with is, so the answer is Yes, it is.|Otázka začíná is, odpověď je proto Yes, it is.
+0.16|0|Board A: Truck 6 is late 0 days. The sentence has is: No, it isn't.|Tabule A: Truck 6 má zpoždění 0 dní. Ve větě je is: No, it isn't.
+0.16|1|Board B: call the dispatcher, Marek 0. An action verb, so: No, he doesn't.|Tabule B: call the dispatcher, Marek 0. Je tu dějové sloveso, proto: No, he doesn't.
+0.16|2|Board A: Container 21 is delayed 4 days and cancelled 1 day, so it's never on time.|Tabule A: Container 21 je 4 dny delayed a 1 den cancelled, včas tedy není nikdy.
+0.16|3|Board B: call the dispatcher, Petra 12. That is twelve times a week.|Tabule B: call the dispatcher, Petra 12. To je twelve times a week.
+0.16|4|Board A: Truck 15 is cancelled 3 days. Three days = often.|Tabule A: Truck 15 je cancelled 3 dny. Tři dny = often.
+0.16|5|Board B: check the tyres, Marek 2. Two times = twice a week.|Tabule B: check the tyres, Marek 2. Dvakrát = twice a week.
+0.16|6|“You” is about you, so you answer with I: No, I don't.|„You“ je o tobě, odpovídáš proto s I: No, I don't.
+0.18|0,1|@hoBe
+0.18|2|@fb
+1.2|0,4|@saDont
+1.2|2,7|@saDo
+1.2|6|Two trucks are they, so the answer is Yes, they do.|Dva kamiony jsou they, odpověď je proto Yes, they do.
+1.2|*|@saNo
+1.3|3|Which truck asks about the subject, so the name of the truck is enough.|Which truck se ptá na podmět, stačí proto název kamionu.
+1.3|6|Often goes before the verb: It often goes … The other time phrases go at the end.|Often stojí před slovesem: It often goes … Ostatní údaje o četnosti jdou na konec.
+1.3|2,5|A clock time takes at, and one truck or train is it: arrives.|U hodin je at a jeden kamion nebo vlak je it: arrives.
+1.3|*|The question has does, but the full answer doesn't: It + the verb with -s.|V otázce je does, ale celá odpověď ho nemá: It + sloveso s -s.
+1.4|1,2|@whDoes
+1.4|3,6|@hoBe
+1.4|*|@hoDo
+1.5|1|This one is right. The board says “empty” for Truck 10.|Tohle je správně. Na tabuli má Truck 10 „empty“.
+1.5|3|This one is right. The board says “twice a week” for Truck 17.|Tohle je správně. Na tabuli má Truck 17 „twice a week“.
+1.5|2|The board says “delayed”: the train comes, only later. Cancelled means it doesn't come.|Na tabuli je „delayed“: vlak přijede, jen později. Cancelled znamená, že nepřijede.
+1.5|5|The board says “cancelled”: the truck doesn't come. Early means before the plan.|Na tabuli je „cancelled“: kamion nepřijede. Early znamená před plánem.
+1.5|*|@trueDo
+1.6|0|@fv
+1.6|1|@never
+1.6|2|Go is an action, so after How often you need does, and go has no -es.|Go je činnost, po How often proto potřebuješ does a go je bez -es.
+1.6|3|This one is right: often goes after is.|Tohle je správně: often stojí za is.
+1.6|4|After is you need the word for the state: delayed, with -ed. A delay is a noun.|Po is potřebuješ slovo pro stav: delayed, s -ed. Delay je podstatné jméno „zpoždění“.
+1.6|5|This one is right: delayed is a state, so How often is …|Tohle je správně: delayed je stav, proto How often is …
+1.6|6|The question starts with is, so the answer is Yes, it is.|Otázka začíná is, odpověď je proto Yes, it is.
+1.6|7|@times
+1.6|8|@doesBase
+1.6|9|This one is right: often goes after is.|Tohle je správně: often stojí za is.
+1.10|0|Always, usually, often, sometimes, never go before the verb, once a week goes at the end.|Always, usually, often, sometimes, never stojí před slovesem, once a week jde na konec.
+# dispatch-desk-6
+0.1|0|@am
+0.1|1,8|@doesnt
+0.1|2|A place, and two people: are.|Jde o místo a dva lidi: are.
+0.1|3,7|Ready and in the office are not actions. One person: isn't, two people: aren't.|Ready a in the office nejsou činnosti. Jedna osoba: isn't, dva lidé: aren't.
+0.1|4,9|@dont
+0.1|5|Delayed is a state, and it's one container: is.|Delayed je stav a jde o jeden kontejner: is.
+0.1|6|Late is a state, and it's one truck: isn't.|Late je stav a jde o jeden kamion: isn't.
+0.2|0,2,8|@qDoes
+0.2|4,7|@qDo
+0.2|*|@noAct
+0.6|0,2,4,6,8|The plain verb with -s (checks, drives) is for what people do every day.|Sloveso s -s bez is (checks, drives) říká, co lidé dělají každý den.
+0.6|*|Is or are + the verb with -ing is for what is happening right now.|Is nebo are + sloveso s -ing říká, co se děje právě teď.
+0.8|1,3,6|The verb ends in -e: the e goes away before -ing (drive → driving).|Sloveso končí na -e: před -ing e zmizí (drive → driving).
+0.8|4|One short vowel and one consonant at the end: the consonant doubles, sitting.|Na konci jedna krátká samohláska a jedna souhláska: souhláska se zdvojí, sitting.
+0.8|2|Two vowels before the p, so nothing doubles: sleeping.|Před p jsou dvě samohlásky, nic se proto nezdvojuje: sleeping.
+0.8|0|The x never doubles: fixing.|Písmeno x se nikdy nezdvojuje: fixing.
+0.8|*|Nothing changes here. Just add -ing.|Tady se nic nemění, jen přidáš -ing.
+0.9|3|Ivan and Olga are two people: are + the verb with -ing.|Ivan a Olga jsou dva lidé: are + sloveso s -ing.
+0.9|8|I takes am: I'm + the verb with -ing.|I má am: I'm + sloveso s -ing.
+0.9|*|@pcOne
+0.10|*|@pcN
+0.11|0,2,9|@qDoes
+0.11|4,7|@qDo
+0.11|*|@pcQ
+0.12|1,6|@saDo
+0.12|4|@saDont
+0.12|3,8|@saBe
+0.12|9|Are you …? is a question to you: Yes, I am.|Are you …? je otázka na tebe: Yes, I am.
+0.12|*|@saNo
+0.13|*|@pcWh
+0.14|*|@saCan
+0.15|1,3,5|“Right now”, “Look!” and “At the moment” mean it is happening now: is + -ing.|„Right now“, „Look!“ a „At the moment“ znamenají, že se to děje teď: is + -ing.
+0.15|2|“At night” is his normal work, every night: he takes the verb with -s.|„At night“ je jeho běžná práce, každou noc: u he má sloveso -s.
+0.15|4|Usually is about every day, so it's the present simple, and he takes -s.|Usually mluví o tom, co je běžné, proto přítomný čas prostý a u he -s.
+0.15|6|“Every day” = present simple, and Anna is she: the verb with -s.|„Every day“ = přítomný čas prostý a Anna je she: sloveso s -s.
+0.15|7|“Every day” = present simple. Two people are they, so no -s.|„Every day“ = přítomný čas prostý. Dva lidé jsou they, proto bez -s.
+0.15|8|“Right now” with two people: are + the verb with -ing.|„Right now“ a dva lidé: are + sloveso s -ing.
+0.15|9|“Now” in the negative: isn't + the verb with -ing.|„Now“ v záporu: isn't + sloveso s -ing.
+0.15|10|It goes on with the same “now”: is + the verb with -ing.|Mluvíme pořád o tomtéž „now“: is + sloveso s -ing.
+0.15|11|“Every day” in a question about he: it starts with Does.|„Every day“ v otázce na he: začíná Does.
+0.15|12|@doesBase
+0.15|13|“Right now” in a question about one person: it starts with Is.|„Right now“ v otázce na jednu osobu: začíná Is.
+0.15|14|After Is … right now comes the verb with -ing.|Po Is … right now následuje sloveso s -ing.
+0.15|15|“Twelve times a week” is a routine: she takes the verb with -s.|„Twelve times a week“ je pravidelné: u she má sloveso -s.
+0.16|0|Fixing alone isn't enough. The -ing form needs is in front of it.|Samotné fixing nestačí. Tvar s -ing potřebuje před sebou is.
+0.16|1|“At night” is a routine: drives, without is. Is and drives can't stand together.|„At night“ je pravidelné: drives bez is. Is a drives vedle sebe být nemohou.
+0.16|2|“Look!” means it is happening now, so: is + -ing.|„Look!“ znamená, že se to děje teď, proto: is + -ing.
+0.16|3|This one is right: is + the verb with -ing.|Tohle je správně: is + sloveso s -ing.
+0.16|4|@pcQ
+0.16|5|“Every day” is a routine, so it's the present simple with -s.|„Every day“ je pravidelné, proto přítomný čas prostý s -s.
+0.16|6|Ivan and Olga are two people, so the verb is are.|Ivan a Olga jsou dva lidé, sloveso je proto are.
+0.16|7|The question starts with is, so the answer is Yes, he is.|Otázka začíná is, odpověď je proto Yes, he is.
+0.16|8|This one is right: isn't + -ing with “right now”.|Tohle je správně: isn't + -ing s „right now“.
+0.16|9|Move ends in -e, and the e goes away before -ing: moving.|Move končí na -e a e před -ing zmizí: moving.
+0.16|10|Doing has -ing, so the question needs is, not does.|Doing má -ing, otázka proto potřebuje is, ne does.
+0.16|11|This one is right: “every day” + do + they + the plain verb.|Tohle je správně: „every day“ + do + they + základní tvar slovesa.
+0.17|0,3,5|@trueDo
+0.17|6|The sentence is about you, so you answer with I: No, I'm not.|Věta je o tobě, odpovídáš proto s I: No, I'm not.
+0.17|*|The sentence has is, so the short answer is No, he isn't or No, she isn't. Then is + -ing.|Ve větě je is, krátká odpověď je proto No, he isn't nebo No, she isn't. Pak is + -ing.
+0.19|0|@whBe
+0.19|1|You + right now: What are you + the verb with -ing.|You + právě teď: What are you + sloveso s -ing.
+0.19|2|Usually takes the present simple, right now takes is + -ing.|U usually je přítomný čas prostý, u right now is + -ing.
+1.2|0,3|@saDo
+1.2|5,7|@saBe
+1.2|*|@saNo
+1.3|0,3|Every day: the question has does, the answer has the verb with -s.|Every day: v otázce je does, v odpovědi sloveso s -s.
+1.3|1|The question has is, and a place answers where: It's at …|V otázce je is a na where odpovídá místo: It's at …
+1.3|4|Two people are they: They're + the verb with -ing.|Dva lidé jsou they: They're + sloveso s -ing.
+1.3|5|Who is the subject, so the answer starts with the person.|Who je podmět, odpověď proto začíná osobou.
+1.3|*|The question has is + -ing, and so does the answer: She's or he's + -ing.|V otázce je is + -ing, v odpovědi taky: She's nebo he's + -ing.
+1.4|0,6|@whDoes
+1.4|*|@pcWh
+1.5|1|This one is right. The board says Forklift 2 is broken.|Tohle je správně. Na tabuli je Forklift 2 broken.
+1.5|2|This one is right: is + the verb with -ing, and the board agrees.|Tohle je správně: is + sloveso s -ing a na tabuli to sedí.
+1.5|4,0|One person: isn't + -ing, then the true sentence with is + -ing.|Jedna osoba: isn't + -ing, pak pravdivá věta s is + -ing.
+1.5|3|Two people: aren't + -ing, then the true sentence with are + -ing.|Dva lidé: aren't + -ing, pak pravdivá věta s are + -ing.
+1.5|5|“Every day” + he: doesn't + the plain verb, then the verb with -s.|„Every day“ + he: doesn't + základní tvar, pak sloveso s -s.
+1.6|0|Painting alone isn't enough. The -ing form needs is in front of it.|Samotné painting nestačí. Tvar s -ing potřebuje před sebou is.
+1.6|1|“Every day” is a routine: drives, without is.|„Every day“ je pravidelné: drives, bez is.
+1.6|2|The question starts with is, so the answer is Yes, it is.|Otázka začíná is, odpověď je proto Yes, it is.
+1.6|3|This one is right: two people, are + -ing.|Tohle je správně: dva lidé, are + -ing.
+1.6|4|Doing has -ing, so the question needs is, not does.|Doing má -ing, otázka proto potřebuje is, ne does.
+1.6|5|This one is right: one person, is + -ing.|Tohle je správně: jedna osoba, is + -ing.
+1.6|6|@pcQ
+1.6|7|“Every day” is a routine: he takes the verb with -s, without is.|„Every day“ je pravidelné: u he má sloveso -s a is tam není.
+1.6|8|This one is right: isn't + the verb with -ing.|Tohle je správně: isn't + sloveso s -ing.
+1.6|9|Anna and Klára are two people, so the verb is are.|Anna a Klára jsou dvě osoby, sloveso je proto are.
+1.10|0|Every day takes the present simple, right now takes am, is or are + -ing.|U every day je přítomný čas prostý, u right now am, is nebo are + -ing.
+# dispatch-desk-6-2
+0.4|0|Board A, drive a forklift: Petra No. No = can't.|Tabule A, drive a forklift: Petra No. No = can't.
+0.4|1|Board A, speak German: Petra Yes. Yes = can.|Tabule A, speak German: Petra Yes. Yes = can.
+0.4|2|Board A, drive a truck: Tomáš No. No = can't.|Tabule A, drive a truck: Tomáš No. No = can't.
+0.4|3|Board A, work on Saturday: Marek Yes. Yes = can.|Tabule A, work on Saturday: Marek Yes. Yes = can.
+0.4|4|Board A, fix a truck: Anna No. No = can't.|Tabule A, fix a truck: Anna No. No = can't.
+0.4|5|Board A, drive a forklift: Radek Yes. Yes = can.|Tabule A, drive a forklift: Radek Yes. Yes = can.
+0.4|6|Board A, speak German: Marek No. No = can't.|Tabule A, speak German: Marek No. No = can't.
+0.4|7|Board A, work on Saturday: Anna Yes. Yes = can.|Tabule A, work on Saturday: Anna Yes. Yes = can.
+0.6|4,7|@cant
+0.6|*|@can
+0.7|*|@saCan
+0.8|0,4|@pcQ
+0.8|1|“Every day” + an action + he: Does.|„Every day“ + činnost + he: Does.
+0.8|2,5,7|The question is about what somebody knows how to do: Can + the plain verb.|Otázka je na to, co někdo umí: Can + základní tvar slovesa.
+0.8|3,8|Free and broken are states, not actions: Is.|Free a broken jsou stavy, ne činnosti: Is.
+0.8|6,9|Every day or every week + an action + they or you: Do.|Every day nebo every week + činnost + they nebo you: Do.
+0.9|3,4,7|@saCan
+0.9|*|Can't in the answer, and the reason is happening now: is + -ing, or a state like broken.|V odpovědi can't a důvod se děje teď: is + -ing nebo stav jako broken.
+0.10|*|@plsCan
+0.11|1|Board A, fix a truck: Radek Yes. Yes = can.|Tabule A, fix a truck: Radek Yes. Yes = can.
+0.11|2|Board A, drive a forklift: Petra No. No = can't.|Tabule A, drive a forklift: Petra No. No = can't.
+0.11|3|The answer is “Yes, she can”, so the question starts with Can.|Odpověď je „Yes, she can“, otázka proto začíná Can.
+0.11|4|Loading has -ing, so it needs is.|Loading má -ing, potřebuje proto is.
+0.11|5|He's sleeping, so he isn't able to help: can't.|Spí, takže nemůže pomoct: can't.
+0.11|6|Broken is a state, and it's one forklift: is.|Broken je stav a jde o jeden vysokozdvižný vozík: is.
+0.11|7|Free is a state, and Anna is one person: is.|Free je stav a Anna je jedna osoba: is.
+0.11|8|Board B says Forklift 2 is broken, so using it isn't possible: can't.|Na tabuli B je Forklift 2 broken, použít ho tedy nejde: can't.
+0.11|9|He's fixing a truck, so he has no time. Free is a state: isn't.|Opravuje kamion, takže nemá čas. Free je stav: isn't.
+0.11|10|“Every day” and the answer “he does” show that the question starts with Does.|„Every day“ a odpověď „he does“ ukazují, že otázka začíná Does.
+0.12|0|Can never gets -s, also with he and she.|Can nikdy nedostane -s, ani u he a she.
+0.12|1|After can the verb has no -s: can drive.|Po can je sloveso bez -s: can drive.
+0.12|2|After can there is no to: can speak.|Po can není to: can speak.
+0.12|3|@qCan
+0.12|4|This one is right: can't + the plain verb.|Tohle je správně: can't + základní tvar slovesa.
+0.12|5|@saCan
+0.12|6|This one is right: Can you + the plain verb, please?|Tohle je správně: Can you + základní tvar slovesa, please?
+0.12|7|A request is a question, so can comes first: Can you …?|Prosba je otázka, can proto stojí na začátku: Can you …?
+0.12|8|This one is right: can't, and then the reason with am + -ing.|Tohle je správně: can't a potom důvod s am + -ing.
+0.12|9|After can comes the plain verb, not the -ing form.|Po can následuje základní tvar slovesa, ne tvar s -ing.
+0.13|2,5,6|The sentence says can't, but it's possible: the true answer has can.|Ve větě je can't, ale jde to: v pravdivé odpovědi je can.
+0.13|*|The sentence says can, but it isn't possible: No + can't, and then what is true.|Ve větě je can, ale nejde to: No + can't a potom to, co je pravda.
+0.15|0|@plsCan
+0.15|1|What time + can + it + the plain verb. No does.|What time + can + it + základní tvar slovesa. Bez does.
+0.15|2|Can and can't are followed by the plain verb, and a clock time takes at.|Po can a can't je základní tvar slovesa a u hodin je at.
+1.2|*|@saCan
+1.3|1,3|@qCan
+1.3|5|You ask about tomorrow, so the question word is when, then can.|Ptáš se na tomorrow, tázací slovo je proto when a pak can.
+1.3|*|@howCan
+1.4|1,3|This one is right: can + the plain verb, and the board agrees.|Tohle je správně: can + základní tvar slovesa a na tabuli to sedí.
+1.4|*|@cant
+1.5|0|Can never gets -s, also with he and she.|Can nikdy nedostane -s, ani u he a she.
+1.5|1|After can the verb has no -s: can drive.|Po can je sloveso bez -s: can drive.
+1.5|2|@saCan
+1.5|3|This one is right: can't + the plain verb.|Tohle je správně: can't + základní tvar slovesa.
+1.5|4|@qCan
+1.5|5|This one is right: What + can + who + the plain verb.|Tohle je správně: What + can + kdo + základní tvar slovesa.
+1.5|6|After can there is no to: can work.|Po can není to: can work.
+1.5|7|@howCan
+1.5|8|This one is right: Can you + the plain verb, please?|Tohle je správně: Can you + základní tvar slovesa, please?
+1.5|9|After can comes the plain verb, not the -ing form.|Po can následuje základní tvar slovesa, ne tvar s -ing.
+1.9|0|After can and can't comes the plain verb: no -s, no to.|Po can a can't následuje základní tvar slovesa: bez -s a bez to.
+# students-logistics
+0.0|3|@qAre
+0.0|*|@qBe
+0.2|*|@short
+0.3|0|@negI
+0.3|*|@negBe
+0.4|3|Are you …? is a question to you: Yes, I am.|Are you …? je otázka na tebe: Yes, I am.
+0.4|5|The question is about the other person, so you answer with you: No, you aren't.|Ptá se někdo sám na sebe, odpovídáš proto s you: No, you aren't.
+0.4|6|With I the short negative is I'm not.|U I je krátký zápor I'm not.
+0.4|4|The question is about we, so the answer has we too: we aren't.|Otázka je o nás (we), v odpovědi je proto taky we: we aren't.
+0.4|*|@saBe

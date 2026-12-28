@@ -9,14 +9,18 @@
   var CLASS = (new URLSearchParams(location.search).get("s") || "").trim(); if (!/^[a-z0-9]{6}$/.test(CLASS)) CLASS = "";
   var params = new URLSearchParams(location.search);
   var slug = params.get("l") || window.DL_SLUG || ""; /* DL_SLUG: the lesson's own page digital/l/<slug>.html (tools/seo/build.js) */
-  try { var ps = document.createElement("script"); ps.src = new URL("../assets/progress.js?v=69a25b6c", document.currentScript ? document.currentScript.src : location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
+  try { var ps = document.createElement("script"); ps.src = new URL("../assets/progress.js?v=abed46bc", document.currentScript ? document.currentScript.src : location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
   if (slug && window.lfUse) window.lfUse("lesson-" + slug, "open"); /* anonymous play count */
   if (!/^[a-z0-9-]+$/.test(slug)) { location.replace("index.html"); return; }
   window.LESSONS = window.LESSONS || {};
   if (window.LESSONS[slug]) start();
   else {
+    /* one-line reasons after a mistake, only this lesson's (tools/explain/lessons, built by tools/explain-build.js). async = false keeps it before the lesson file; the lesson works without it. */
+    var wy = document.createElement("script");
+    wy.src = "lessons/why/" + slug + ".js?v=" + (window.DL_V || 1); wy.async = false;
+    document.head.appendChild(wy);
     var sc = document.createElement("script");
-    sc.src = "lessons/" + slug + ".js?v=" + (window.DL_V || 1);
+    sc.src = "lessons/" + slug + ".js?v=" + (window.DL_V || 1); sc.async = false;
     sc.onload = function () { if (window.LESSONS[slug]) start(); else location.replace("index.html"); };
     sc.onerror = function () { location.replace("index.html"); };
     document.head.appendChild(sc);
@@ -35,6 +39,11 @@
       if (/\bboards?\b/i.test((x.instr || "") + " " + (x.intro || ""))) x.board = html;
     });
   });
+  /* reasons go to their block before anything else touches the parts: { place: [English, Czech] } */
+  var WHYS = (window.LESSON_WHY || {})[slug] || {};
+  L.parts.forEach(function (p, i) { p.blocks.forEach(function (b, j) {
+    (WHYS[i + "." + j] || []).forEach(function (w) { b.reasons = b.reasons || {}; [].concat(w[0]).forEach(function (k) { b.reasons[k] = [w[1], w[2]]; }); });
+  }); });
   var IMG = "lessons/" + slug + "/";
   function img(src) { return /^(https?:|\.\.\/|\/)/.test(src) ? src : IMG + src; }
 
@@ -136,6 +145,21 @@
   }
   /* explanations: hidden until the student has checked the exercise; always shown in teacher mode */
   function whyBox(sec, b) { if (b.why) sec.append(el("p", "why", "<b>Why?</b> " + b.why)); }
+  /* one reason under one question, only after a mistake */
+  function reason(b, k) {
+    var w = b.reasons && b.reasons[k]; if (!w) return null;
+    var p = el("p", "why1", "<b>Why?</b> " + esc(w[0])); p.append(el("small", "cz czs", esc(w[1]))); return p;
+  }
+  /* exercises with one Check button: the reasons of the wrong places together, a shared reason only once. names = { place: what to call it } */
+  function reasonList(b, names) {
+    if (!b.reasons) return null;
+    var by = {}, order = [];
+    Object.keys(names).forEach(function (k) { var w = b.reasons[k]; if (!w) return; if (!by[w[0]]) { by[w[0]] = { w: w, n: [] }; order.push(w[0]); } by[w[0]].n.push(names[k]); });
+    if (!order.length) return null;
+    var box = el("div", "why1");
+    order.forEach(function (t) { var x = by[t], p = el("p", "", "<b>" + esc(x.n.join(", ")) + ":</b> " + esc(x.w[0])); p.append(el("small", "cz czs", esc(x.w[1]))); box.append(p); });
+    return box;
+  }
   function instr(sec, b) {
     if (b.instr) sec.append(el("p", "instr", b.instr));
     if (b.cz) sec.append(el("p", "instr cz czi", b.cz));
@@ -271,6 +295,7 @@
           btn.classList.add(ok ? "ok" : "bad");
           [].forEach.call(opts.children, function (c) { c.disabled = true; if (+c.dataset.i === it.a) c.classList.add("ok"); });
           var q = li.querySelector(".blank"); if (q) { q.textContent = it.o[it.a]; q.classList.add("filled"); }
+          var y = ok ? null : reason(b, n); if (y) li.append(y);
           var f = follow(it.f); if (f) li.append(f);
           report(id, right, b.items.length, mistakes(), done === b.items.length);
         });
@@ -323,16 +348,17 @@
         res.innerHTML = ""; if (show) show.off();
         var exact = v && it.a.some(function (a) { return norm(a) === norm(v); });
         var models = el("p", "models", "<b>" + (it.a.length > 1 ? "Model answers" : "Model answer") + ":</b> " + it.a.map(esc).join(" <span class=\"or\">or</span> "));
-        var q = null;
+        var q = null, why = !exact && v ? reason(b, n) : null;
         if (exact) { res.append(el("p", "verdict ok", "✓ Correct")); mark(1); }
         else {
           res.append(models);
           if (v) {
             q = el("p", "self", "Compare. Did you get it right? ");
-            q.append(button("Yes ✓", "small", function () { mark(1, q); }));
+            q.append(button("Yes ✓", "small", function () { mark(1, q); if (why) why.remove(); }));
             q.append(button("Not yet", "small light", function () { mark(0, q); }));
             res.append(q);
           }
+          if (why) res.append(why);
         }
         var f = follow(it.f); if (f && !li.querySelector(".follow")) li.append(f);
         sec.classList.add("checked");
@@ -384,12 +410,12 @@
     var box = el("div", "wbox", "");
     box.setAttribute("aria-label", "Word box");
     mixBox(b.box || [], b.answers ? Object.keys(b.answers).sort(function (x, y) { return x - y; }).map(function (k) { return [].concat(b.answers[k])[0]; }) : null).forEach(function (w) { var c = button(esc(w), "chip", function () { pick(c); }); c.dataset.w = w; dragChip(c, w); box.append(c); });
-    sec.append(box);
+    var wrap = el("div", "swrap"); sec.append(wrap); wrap.append(box); /* the sticky word box stays over the text only, never over the results below */
     var text = el("div", "story" + (b.lines ? " lines" : ""));
-    if (b.heading) sec.append(el("h3", "sh", esc(b.heading)));
+    if (b.heading) wrap.append(el("h3", "sh", esc(b.heading)));
     var html = esc(b.text).replace(/\{(\d+)\}/g, function (m, k) { return '<button type="button" class="gap" data-k="' + k + '" aria-label="Gap ' + k + '"><small>' + k + '</small><span class="gv"></span></button>'; });
     text.innerHTML = b.lines ? html.split("\n").map(function (l) { return "<p>" + l + "</p>"; }).join("") : "<p>" + html + "</p>";
-    sec.append(text);
+    wrap.append(text);
     var gaps = [].slice.call(text.querySelectorAll(".gap"));
     function startOfSentence(g) {
       var prev = g.previousSibling;
@@ -416,14 +442,16 @@
     });
     var out = el("div", "res");
     var check = button("Check", "", function () {
-      var r = 0, ms = []; out.innerHTML = "";
+      var r = 0, ms = [], bad = {}; out.innerHTML = "";
       gaps.forEach(function (g) {
         var k = g.dataset.k, v = norm(g.dataset.v || ""), ok = v && b.answers[k].some(function (a) { return norm(a) === v; });
         g.classList.toggle("ok", !!ok); g.classList.toggle("bad", !ok); if (ok) r++;
-        else ms.push("Gap " + k + ". You: " + (g.dataset.v || "(empty)") + " · Right: " + b.answers[k].join(" / "));
+        else if (g.dataset.v) bad[k] = "Gap " + k;
+        if (!ok) ms.push("Gap " + k + ". You: " + (g.dataset.v || "(empty)") + " · Right: " + b.answers[k].join(" / "));
       });
       st.ch = 1; save();
       out.append(el("p", "verdict " + (r === gaps.length ? "ok" : ""), r + " of " + gaps.length + " right" + (r === gaps.length ? " ✓" : ". Fix the red ones and check again.")));
+      var y = reasonList(b, bad); if (y) out.append(y);
       if (b.follow) Object.keys(b.follow).forEach(function (k) { out.append(follow("After gap " + k + ": " + b.follow[k])); });
       if (st.shown) ms.push("(Show answers was used.)");
       report(id, r, gaps.length, ms);
@@ -477,11 +505,12 @@
     sec.append(pool); sec.append(cols);
     var out = el("div", "res");
     var check = button("Check", "", function () {
-      var r = 0, placed = 0, ms = [];
-      zones.forEach(function (z) { [].forEach.call(z.querySelectorAll(".chip"), function (c) { placed++; var ok = c.dataset.c === z.dataset.c; c.classList.toggle("ok", ok); c.classList.toggle("bad", !ok); if (ok) r++; else ms.push(b.items[c.dataset.i][0] + " → belongs in: " + b.cols[c.dataset.c]); }); });
+      var r = 0, placed = 0, ms = [], bad = {};
+      zones.forEach(function (z) { [].forEach.call(z.querySelectorAll(".chip"), function (c) { placed++; var ok = c.dataset.c === z.dataset.c; c.classList.toggle("ok", ok); c.classList.toggle("bad", !ok); if (ok) r++; else bad["c" + c.dataset.c] = b.cols[c.dataset.c]; if (!ok) ms.push(b.items[c.dataset.i][0] + " → belongs in: " + b.cols[c.dataset.c]); }); });
       if (placed < b.items.length) ms.push((b.items.length - placed) + " not placed");
       st.ch = 1; save();
       out.innerHTML = ""; out.append(el("p", "verdict " + (r === b.items.length ? "ok" : ""), r + " of " + b.items.length + " right" + (placed < b.items.length ? " (" + (b.items.length - placed) + " not placed yet)" : "")));
+      var y = reasonList(b, bad); if (y) out.append(y);
       report(id, r, b.items.length, ms);
     });
     var key = el("div", "res anskey");
@@ -633,6 +662,7 @@
           });
           oddBox.append(line); res.append(oddBox);
         }
+        var y = ok || it.why ? null : reason(b, n); if (y) res.append(y);
         var f = follow(it.ask); if (f) res.append(f);
         report(id, r, b.items.length, ms.slice(), done === b.items.length);
       }
