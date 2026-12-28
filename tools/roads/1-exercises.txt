@@ -1,0 +1,162 @@
+# tags-replies-quiz | quiz | A2 | Question tags | Which tag? be, do, can, have | Který dovětek? be, do, can, have | Look at the first verb, then choose the tag.
+Your brother lives in Olomouc, ___? | doesn’t he | isn’t he | don’t he | Tvůj bratr bydlí v Olomouci, že? | Lives is the present simple, so the tag borrows does.| Lives je přítomný čas prostý, dovětek si proto bere does.
+You can drive, ___? | can’t you | don’t you | aren’t you | Umíš řídit, že? | The sentence has can, so the tag repeats can. | Ve větě je can, dovětek ho zopakuje.
+We aren’t late, ___? | are we | aren’t we | do we | Nejdeme pozdě, že ne? | A negative sentence gets a positive tag. | Po záporné větě je dovětek kladný.
+The shop closed at six, ___? | didn’t it | doesn’t it | wasn’t it | Obchod zavřel v šest, že? | Closed is the past simple, so the tag needs did. | Closed je minulý čas prostý, dovětek proto potřebuje did.
+Eva hasn’t called yet, ___? | has she | did she | hasn’t she | Eva ještě nevolala, že ne? | Hasn’t is negative, so the tag is the same verb without not. | Hasn’t je zápor, dovětek je stejné sloveso bez not.
+These seats are free, ___? | aren’t they | isn’t it | don’t they | Tahle místa jsou volná, že? | Seats is plural, so the tag uses they. | Seats je množné číslo, v dovětku proto bude they.
+# tags-fix-write | write | B1 | Question tags | Fix the question tag | Oprav dovětek | One word in the tag is wrong. Write the whole sentence correctly.
+You work here, isn’t it? | You work here, don’t you? | Pracuješ tady, že? | English has no single tag for everything. It follows the verb and the person: you work. | Angličtina nemá jeden dovětek na všechno. Řídí se slovesem a osobou: you work.
+She can’t swim, can’t she? | She can’t swim, can she? | Neumí plavat, že ne? | After a negative sentence the tag is positive. | Po záporné větě je dovětek kladný.
+They were at home, didn’t they? | They were at home, weren’t they? | Byli doma, že? | Were makes its own tag. Did is only for other verbs in the past. | Were si tvoří dovětek samo. Did je jen pro ostatní slovesa v minulosti.
+Tom has finished, doesn’t he? | Tom has finished, hasn’t he? | Tom už skončil, že? | Here has is a helping verb (has finished), so the tag uses has. | Has je tu pomocné sloveso (has finished), dovětek proto použije has.
+You didn’t tell him, did not you? | You didn’t tell him, did you? | Neřekl jsi mu to, že ne? | Didn’t is already negative, so the tag has no not. | Didn’t už je zápor, v dovětku proto not není.
+Your parents live in Brno, don’t your parents? | Your parents live in Brno, don’t they? | Tvoji rodiče bydlí v Brně, že? | A tag always ends with a pronoun, never with a noun. | Dovětek končí vždycky zájmenem, nikdy podstatným jménem.
+# tags-build-order | order | B1 | Question tags | Build the sentence and its tag | Slož větu i s dovětkem | Put the words in order. The tag comes last.
+You haven’t seen my glasses, have you? | Neviděl jsi moje brýle, že ne? | The tag stands at the very end, after a comma. | Dovětek stojí úplně na konci, za čárkou.
+It was a long day, wasn’t it? | Byl to dlouhý den, že? | Sentence first, short question second. | Nejdřív věta, potom krátká otázka.
+She doesn’t eat meat, does she? | Nejí maso, že ne? | In a tag the helping verb stands before the pronoun. | V dovětku stojí pomocné sloveso před zájmenem.
+We should book a table, shouldn’t we? | Měli bychom zarezervovat stůl, že? | Should in the sentence means shouldn’t in the tag. | Když je ve větě should, v dovětku je shouldn’t.
+They will be here soon, won’t they? | Brzy tu budou, že? | The negative of will is won’t. | Zápor od will je won’t.
+# pc-now-gap | gap | A2 | Present continuous | What are they doing? Fill the gap | Co právě dělají? Doplň | Write am, is or are and the verb with -ing.
+Be quiet, please. The baby ___ (sleep). | is sleeping; ’s sleeping | Buď prosím potichu. Miminko spí. | It is happening at this moment, and the baby is one person: is. | Děje se to právě teď a miminko je jedna osoba: is.
+I can’t talk now. I ___ (drive). | am driving; ’m driving | Teď nemůžu mluvit. Řídím. | With I we use am. Drive loses its -e before -ing. | S I se pojí am. Drive ztrácí před -ing koncové -e.
+Look! Those men ___ (run) after the tram. | are running | Podívej! Ti muži běží za tramvají. | Men is plural: are. Run doubles the n. | Men je množné číslo: are. Run zdvojuje n.
+We ___ (stay) with my aunt this week. | are staying; ’re staying | Tento týden bydlíme u tety. | It is temporary, only this week. | Je to dočasné, jen tento týden.
+Why are you ___ (laugh)? | laughing | Proč se směješ? | Are is already there, before you. The verb only needs -ing. | Are už ve větě je, stojí před you. Sloveso potřebuje jen -ing.
+She ___ (not / work) today. It’s her day off. | isn’t working; is not working; ’s not working | Dnes nepracuje. Má volno. | The negative is isn’t + -ing, without don’t or doesn’t. | Zápor je isn’t + -ing, bez don’t a doesn’t.
+# pc-mistakes-circle | circle | A2 | Present continuous | Now or every day? | Teď, nebo každý den? | Tap the right form. Look for the time words.
+Listen! Somebody {is singing/sings/singing} in the garden. | Poslouchej! Na zahradě někdo zpívá. | Listen! tells you it is happening now. | Listen! prozrazuje, že se to děje teď.
+I usually {walk/am walking/walking} to work. | Do práce obvykle chodím pěšky. | Usually shows a habit, not this moment. | Usually znamená zvyk, ne tuhle chvíli.
+What {are you doing/do you do/you are doing} on Saturday evening? Do you want to come? | Co děláš v sobotu večer? Nechceš přijít? | The question is about a plan for Saturday. | Otázka je na plán na sobotu.
+I {need/am needing/needing} a new phone. | Potřebuju nový telefon. | Need is a state verb, so it normally has no -ing form. | Need je stavové sloveso, -ing se u něj běžně nepoužívá.
+It {isn’t raining/doesn’t rain/not raining} now, so let’s go. | Teď neprší, tak pojďme. | Now asks for the continuous. | Now si říká o průběhový čas.
+My sister {is learning/learns/learning} to drive at the moment. | Sestra se teď učí řídit. | At the moment means around now, not always. | At the moment znamená v téhle době, ne pořád.
+# rs-say-tell-circle | circle | B1 | Reported speech | He said or he told me? | He said, nebo he told me? | Tap the right word.
+She {told/said/spoke} me that the lift was broken. | Řekla mi, že výtah nefunguje. | Me comes straight after the gap. Only one of these verbs takes a person like that. | Hned za mezerou je me. Osobu takhle přímo bere jen jedno z těch sloves.
+He {said/told/asked} that he was busy. | Řekl, že nemá čas. | No person follows, only that. | Nenásleduje osoba, jen that.
+They {asked/said/told} if we needed help. | Zeptali se, jestli potřebujeme pomoc. | If shows that the original was a yes / no question. | If prozrazuje, že šlo o otázku na ano / ne.
+I {told/said/talked} the driver that I was in a hurry. | Řekl jsem řidiči, že spěchám. | The driver is the person who hears it. | The driver je ten, komu to říkám.
+Petr {said/told/asked} to me that he was sorry. | Petr mi řekl, že ho to mrzí. | To me needs a verb that does not take the person directly. | Před to me musí být sloveso, které nebere osobu přímo.
+The doctor {told/said/spoke} her to rest. | Doktor jí řekl, ať odpočívá. | An order: verb + person + to rest. | Pokyn: sloveso + osoba + to rest.
+# rs-orders-gap | gap | B1 | Reported speech | She told me to wait: orders and requests | She told me to wait: příkazy a prosby | Write to or not to and the verb.
+“Wait here.” → She told me ___ here. | to wait | „Počkej tady.“ → Řekla mi, ať tam počkám. | A reported order is told + person + to + verb. | Příkaz převádíme jako told + osoba + to + sloveso.
+“Don’t touch it.” → He told us ___ it. | not to touch | „Nesahejte na to.“ → Řekl nám, ať na to nesaháme. | In a negative order not comes before to. | V záporném příkazu stojí not před to.
+“Please help me.” → She asked me ___ her. | to help | „Pomoz mi, prosím.“ → Poprosila mě, abych jí pomohl. | A request is asked + person + to + verb. | Prosbu převádíme jako asked + osoba + to + sloveso.
+“Don’t be late.” → Dad told me ___ late. | not to be | „Nechoď pozdě.“ → Táta mi řekl, ať nechodím pozdě. | Not goes before to, and be stays in the base form. | Not stojí před to a be zůstává v základním tvaru.
+“Open the window, please.” → He asked her ___ the window. | to open | „Otevři prosím okno.“ → Požádal ji, aby otevřela okno. | After asked + person we use to + verb, not that. | Po asked + osoba následuje to + sloveso, ne that.
+“Don’t worry.” → The nurse told him ___. | not to worry | „Nebojte se.“ → Sestra mu řekla, ať se nebojí. | Don’t turns into not to. | Z don’t se stane not to.
+# rs-time-words-quiz | quiz | B2 | Reported speech | Tomorrow or the next day? | Zítra, nebo druhý den? | Somebody reports the words weeks later. What changes?
+“I’ll call you tomorrow.” Weeks later: He said he would call me ___. | the next day | tomorrow | yesterday | „Zítra ti zavolám.“ Po týdnech: Řekl, že mi zavolá… | Weeks later, tomorrow would be a different day. | Po týdnech by tomorrow znamenalo jiný den.
+“I saw her yesterday.” Weeks later: He said he had seen her ___. | the day before | yesterday | the next day | „Viděl jsem ji včera.“ Po týdnech: Řekl, že ji viděl… | He means one day before he spoke. | Myslí tím den předtím, než to řekl.
+“We’re leaving today.” Weeks later: They said they were leaving ___. | that day | today | this day | „Dnes odjíždíme.“ Po týdnech: Řekli, že odjíždějí… | Today is over, so we point back at it with that. | Dnešek už minul, proto na něj ukážeme pomocí that.
+“I live here.” Said in Rome, reported in Brno: She said she lived ___. | there | here | where | „Bydlím tady.“ Řečeno v Římě, převyprávěno v Brně. | The speaker is now in another place. | Mluvčí je teď na jiném místě.
+“I can’t swim.” → He said he ___ swim. | couldn’t | can’t to | not could | „Neumím plavat.“ → Řekl, že neumí plavat. | One step back: can changes to its past form. | O krok zpátky: can se změní na svůj minulý tvar.
+“I have lost my key.” → She said she ___ her key. | had lost | has losing | did lost | „Ztratila jsem klíč.“ → Řekla, že ztratila klíč. | The present perfect moves back to the past perfect. | Předpřítomný čas se posune na předminulý.
+# rs-questions-order | order | B2 | Reported speech | Build the reported question | Slož nepřímou otázku | Put the words in order. It is not a real question any more.
+She asked me where I had parked the car. | Zeptala se mě, kde jsem zaparkoval auto. | After the question word the order is the same as in a normal sentence. | Za tázacím slovem je pořádek slov jako v běžné větě.
+He wanted to know if the museum was open. | Chtěl vědět, jestli je muzeum otevřené. | A yes / no question starts with if when we report it. | Otázka na ano / ne začíná v převyprávění slovem if.
+They asked us what time the train left. | Zeptali se nás, v kolik jede vlak. | There is no did in a reported question. | V nepřímé otázce není did.
+I asked him why he was so angry. | Zeptal jsem se ho, proč je tak naštvaný. | The person comes before the verb: he was. | Osoba stojí před slovesem: he was.
+The teacher asked whose bag it was. | Učitelka se zeptala, čí je to taška. | Was moves to the end, after it. | Was se přesune na konec, za it.
+# ppc-form-write | write | B1 | Present perfect continuous | Make it have been + -ing | Udělej z toho have been + -ing | Join the two sentences. Start with the person and use for or since.
+I started to wait an hour ago. I am still waiting. (for) | I have been waiting for an hour.; I’ve been waiting for an hour. | Začal jsem čekat před hodinou. Pořád čekám. | The activity still goes on: have been + -ing. An hour is a length of time. | Děj pořád trvá: have been + -ing. An hour je délka.
+She started to learn Spanish in March. She still learns it. (since) | She has been learning Spanish since March.; She’s been learning Spanish since March. | Španělsky se začala učit v březnu. Pořád se učí. | March is the starting point. | March je začátek děje.
+It started to rain this morning. It is still raining. (since) | It has been raining since this morning.; It’s been raining since this morning. | Pršet začalo dnes ráno. Pořád prší. | It takes has: has been + -ing. | It se pojí s has: has been + -ing.
+We started to live here ten years ago. We still live here. (for) | We have been living here for ten years.; We’ve been living here for ten years.; We have lived here for ten years.; We’ve lived here for ten years. | Bydlet jsme tu začali před deseti lety. Pořád tu bydlíme. | Ten years is a length of time, not a starting point. | Ten years je délka, ne začátek.
+He started to play the drums at six o’clock. He is still playing. (since) | He has been playing the drums since six o’clock.; He’s been playing the drums since six o’clock. | V šest hodin začal hrát na bicí. Pořád hraje. | Six o’clock is the moment when it began. | Six o’clock je chvíle, kdy to začalo.
+# ppc-questions-order | order | B1 | Present perfect continuous | How long? Build the question | Jak dlouho? Slož otázku | Put the words in order.
+How long have you been waiting? | Jak dlouho čekáš? | Have goes before you, been stays after it. | Have stojí před you, been zůstává za ním.
+What have you been doing all day? | Co jsi celý den dělal? | The question word comes first, then have. | Nejdřív tázací slovo, pak have.
+Has it been snowing since last night? | Sněží od včerejšího večera? | Without a question word the question starts with has. | Bez tázacího slova začíná otázka slovem has.
+How long has she been working here? | Jak dlouho tu pracuje? | She takes has, not have. | She se pojí s has, ne s have.
+I haven’t been feeling well this week. | Tento týden se necítím dobře. | Not joins have; been and -ing stay the same. | Not se spojí s have, been a -ing se nemění.
+# ppc-evidence-quiz | quiz | B1 | Present perfect continuous | Why are you so dirty? | Proč jsi tak špinavý? | You can see the result now. What has been going on?
+Your eyes are red. ___? | Have you been crying | Do you cry | Have you cry | Máš červené oči. Plakala jsi? | We see the result of an activity that has just stopped. | Vidíme výsledek děje, který právě skončil.
+I’m covered in paint because I ___ the fence. | have been painting | paint | am painted | Jsem celý od barvy, protože jsem natíral plot. | The paint on you is the trace of the activity. | Barva na tobě je stopa té činnosti.
+Sorry I’m late. ___ long? | Have you been waiting | Have you waiting | Do you wait | Promiň, že jdu pozdě. Čekáš dlouho? | The waiting began earlier and lasted until now. | Čekání začalo dřív a trvalo až doteď.
+He ___ too much lately. He should take a holiday. | has been working | had worked | is worked | Poslední dobou moc pracuje. Měl by si vzít dovolenou. | Lately means in the last days or weeks, up to now. | Lately znamená v posledních dnech či týdnech až doteď.
+She ___ all three books. You can have them back. | has read | has been reading | is reading | Přečetla všechny tři knihy. Můžeš si je vzít zpátky. | The reading is finished and only the result matters. | Čtení je hotové a jde jen o výsledek.
+I ___ this song for years. It’s my favourite. | have known | have been knowing | am knowing | Tuhle písničku znám roky. Je moje nejoblíbenější. | Know is a state verb, so no -ing. | Know je stavové sloveso, proto bez -ing.
+# ppc-mixed-circle | circle | B1 | Present perfect continuous | for, since or ago? | for, since, nebo ago? | Tap the right word or form.
+I’ve been studying {since/for/ago} nine o’clock. | Učím se od devíti. | Nine o’clock is the start. | Nine o’clock je začátek.
+We’ve been talking {for/since/ago} two hours. | Povídáme si dvě hodiny. | Two hours is how long it lasts. | Two hours říká, jak dlouho to trvá.
+He started this job two years {ago/for/since}. | V téhle práci začal před dvěma lety. | Started is the past simple, and we count back from today. | Started je minulý čas prostý a počítáme zpátky od dneška.
+They {have been building/are building/build} that bridge since 2024. | Ten most stavějí od roku 2024. | Since 2024 links the past with now. | Since 2024 spojuje minulost s dneškem.
+How long {have you been cooking/are you cooking/do you cook}? It smells great! | Jak dlouho už vaříš? Krásně to voní! | How long asks about the time from the start until now. | How long se ptá na dobu od začátku doteď.
+She has been running every morning {since/for/ago} her birthday. | Od svých narozenin každé ráno běhá. | Her birthday is a point in time. | Her birthday je bod v čase.
+# polite-could-gap | gap | A2 | Polite questions | Could you, may I, would you mind | Could you, may I, would you mind | Write one word.
+Could you ___ me the way to the station, please? (say how to get there) | tell; show | Můžete mi prosím říct, jak se dostanu na nádraží? | After could you comes the base verb, without to. | Po could you následuje základní tvar bez to.
+Would you mind ___ the window? (open) | opening | Nevadilo by vám otevřít okno? | Would you mind is followed by the -ing form. | Po would you mind následuje tvar s -ing.
+___ I have the bill, please? (C…) | Could; Can | Můžu dostat účet, prosím? | You ask for something for yourself: … I have. | Žádáš o něco pro sebe: … I have.
+Would you ___ some more tea? (an offer) | like | Dáte si ještě čaj? | We offer things with would you …, not with do you want. | Nabízíme pomocí would you …, ne do you want.
+I’d like ___ a room for two nights, please. (book) | to book | Chtěl bych rezervovat pokoj na dvě noci. | Would like is followed by to + verb. | Po would like následuje to + sloveso.
+Excuse me, is anybody ___ here? (sit) | sitting | Promiňte, sedí tu někdo? | You ask about this moment: is + -ing. | Ptáš se na tuhle chvíli: is + -ing.
+# indirect-fix-write | write | B1 | Polite questions | Make the question polite | Udělej z otázky zdvořilou | Start with the words in brackets.
+Where is the bank? (Do you know …) | Do you know where the bank is? | Kde je banka? | After the polite start the verb moves behind the noun. | Po zdvořilém začátku se sloveso přesune za podstatné jméno.
+What time does it start? (Could you tell me …) | Could you tell me what time it starts? | V kolik to začíná? | Does disappears, and the -s comes back to the verb. | Does zmizí a -s se vrátí ke slovesu.
+Is this seat free? (Do you know if …) | Do you know if this seat is free? | Je tohle místo volné? | A yes / no question needs if and normal word order. | Otázka na ano / ne potřebuje if a běžný pořádek slov.
+How much does it cost? (Can you tell me …) | Can you tell me how much it costs? | Kolik to stojí? | No does inside a polite question. | Uvnitř zdvořilé otázky není does.
+Where did you buy it? (Can I ask …) | Can I ask where you bought it? | Kde jsi to koupil? | Did disappears and the verb goes into the past. | Did zmizí a sloveso jde do minulého času.
+Who is that woman? (Do you know …) | Do you know who that woman is? | Kdo je ta žena? | The question ends with the verb be. | Otázka končí slovesem být.
+# polite-replies-quiz | quiz | B1 | Polite questions | What do you answer? | Co odpovíš? | Choose the natural answer.
+Would you mind waiting a moment? (You are happy to wait.) | No, not at all. | Yes, I would. | Yes, please. | Nevadilo by vám chvíli počkat? | Mind means “be bothered”, so no is the friendly answer. | Mind znamená „vadit“, vstřícná odpověď je proto no.
+Could I borrow your pen? | Sure, here you are. | Yes, you could. | Not at all. | Můžu si půjčit tvoje pero? | A request needs an action, not a grammar answer. | Na prosbu odpovídáme činem, ne gramatikou.
+Would you like some cake? (You don’t want any.) | No, thank you. | No, I don’t like. | I don’t want it. | Dáš si dort? | We refuse an offer with thanks. | Nabídku odmítáme s poděkováním.
+Do you know what time it is? | It’s ten past four. | Yes, I know what. | Yes, it is. | Nevíš, kolik je hodin? | The person wants the time, not a yes. | Ten člověk chce slyšet čas, ne ano.
+May I come in? | Of course. Please do. | Yes, you will. | Never mind. | Smím dál? | You give permission. | Dáváš svolení.
+Could you tell me where the lift is? | I’m afraid I don’t know. | I’m afraid of the lift. | No, I couldn’t. | Můžete mi říct, kde je výtah? | I’m afraid makes bad news softer. | I’m afraid zjemní nepříjemnou odpověď.
+# polite-choose-circle | circle | B1 | Polite questions | Which word order? | Jaký pořádek slov? | Tap the right words.
+Could you tell me where {the toilets are/are the toilets/do the toilets}? | Můžete mi říct, kde jsou toalety? | The real question is could you tell me. The rest is a normal sentence. | Skutečná otázka je could you tell me. Zbytek je běžná věta.
+Do you know {if/does/what} the shop is open on Sunday? | Nevíte, jestli je ten obchod v neděli otevřený? | The answer inside is yes or no. | Vnitřní odpověď je ano, nebo ne.
+Can you tell me how {I get/do I get/get I} to the airport? | Můžete mi říct, jak se dostanu na letiště? | No do after a polite start. | Po zdvořilém začátku není do.
+I wonder where {she works/does she work/she work}. | Zajímalo by mě, kde pracuje. | The -s stays on the verb. | Koncovka -s zůstává na slovesu.
+Would you mind {moving/to move/move} your bag? | Nevadilo by vám posunout tu tašku? | Mind is followed by -ing. | Po mind následuje -ing.
+Do you know what {this word means/does this word mean/means this word}? | Víš, co znamená tohle slovo? | First the noun, then the verb with -s. | Nejdřív podstatné jméno, pak sloveso s -s.
+# ing-to-meaning-quiz | quiz | B1 | Verbs with -ing or to | After a preposition, after an adjective | Po předložce, po přídavném jméně | Choose the right form.
+Thank you for ___ me yesterday. | helping | to help | help | Děkuju, že jsi mi včera pomohl. | For is a preposition, and a verb after a preposition ends in -ing. | For je předložka a sloveso po předložce končí na -ing.
+It’s hard ___ early in winter. | to get up | get up | got up | V zimě je těžké brzy vstávat. | It is + adjective is followed by to. | Po it is + přídavné jméno následuje to.
+She’s good at ___ stories. | telling | to tell | tell | Umí dobře vyprávět. | Good at ends with a preposition. | Good at končí předložkou.
+He left without ___ goodbye. | saying | to say | say | Odešel bez rozloučení. | Without is a preposition too. | I without je předložka.
+I was happy ___ you there. | to see | see | saw | Měl jsem radost, že jsem tě tam viděl. | Happy, sad, surprised and similar adjectives take to. | Po happy, sad, surprised a podobných slovech následuje to.
+I went to the shop ___ some milk. | to buy | for buy | for to buy | Šel jsem do obchodu koupit mléko. | It says why you went. For purpose use to + verb. | Říká, proč jsi šel. Účel vyjadřuje to + sloveso.
+# ing-to-build-order | order | B1 | Verbs with -ing or to | Build the sentence: -ing or to | Slož větu: -ing, nebo to | Put the words in order.
+I’m looking forward to meeting your family. | Těším se, až poznám tvoji rodinu. | Here to is a preposition, so -ing follows. | To je tady předložka, proto následuje -ing.
+She decided not to buy the car. | Rozhodla se to auto nekoupit. | Not stands before to. | Not stojí před to.
+We enjoy cooking for our friends. | Rádi vaříme pro kamarády. | Enjoy is followed by -ing. | Po enjoy následuje -ing.
+He promised to call me every day. | Slíbil, že mi bude každý den volat. | Promise is followed by to. | Po promise následuje to.
+Would you mind closing the door? | Nevadilo by ti zavřít dveře? | Mind is followed by -ing. | Po mind následuje -ing.
+# ing-to-person-circle | circle | B1 | Verbs with -ing or to | I want you to come | Chci, abys přišel | Czech uses “abys”. What does English use?
+I want {you to help/that you help/you help} me. | Chci, abys mi pomohl. | After want we use person + to, never that. | Po want následuje osoba + to, nikdy that.
+My parents let me {stay/to stay/staying} up late. | Rodiče mě nechali dlouho vzhůru. | Let + person + verb has no to. | Let + osoba + sloveso je bez to.
+She asked {me to wait/me that I wait/me wait}. | Poprosila mě, abych počkal. | Ask somebody is followed by to. | Po ask somebody následuje to.
+That film made me {cry/to cry/crying}. | Ten film mě rozplakal. | Make + person + verb has no to. | Make + osoba + sloveso je bez to.
+The doctor told him {to drink/drink/drinking} more water. | Doktor mu řekl, ať víc pije. | An order: tell + person + to. | Pokyn: tell + osoba + to.
+Would you like {us to bring/that we bring/us bring} something? | Chceš, abychom něco přinesli? | Would like works the same way as want. | Would like funguje stejně jako want.
+# collocations-weather-circle | circle | B2 | Collocations | Heavy traffic, strong wind | Hustý provoz, silný vítr | Tap the word that goes with the noun.
+There was {heavy/strong/big} traffic on the motorway. | Na dálnici byl hustý provoz. | Rain, snow and traffic share the same adjective. | Déšť, sníh i provoz mají stejné přídavné jméno.
+A {strong/heavy/thick} wind broke two trees. | Silný vítr zlomil dva stromy. | Wind goes with the word we use for a person with big muscles. | Vítr má stejné slovo jako člověk s velkými svaly.
+I need to {catch/take/hold} up on some sleep. | Potřebuju dohnat spánek. | The phrase with up on means to do what you missed. | Spojení s up on znamená dohnat, co ti uteklo.
+He {broke/won/cut} the world record. | Překonal světový rekord. | You do the same to a promise or a window. | Totéž můžeš udělat se slibem nebo s oknem.
+She {paid/said/made} me a lovely compliment. | Složila mi krásnou poklonu. | We do the same with attention and a visit. | Stejné sloveso mají attention a visit.
+We have to {meet/catch/touch} the deadline. | Musíme stihnout termín. | The same verb goes with needs and expectations. | Stejné sloveso se pojí s needs a expectations.
+# inversion-fix-write | write | C1 | Inversion and cleft sentences | Rewrite with inversion | Přepiš s inverzí | Start with the words in brackets.
+I have never seen such a mess. (Never …) | Never have I seen such a mess. | Nikdy jsem neviděl takový nepořádek. | Never at the start puts the helping verb before the person. | Never na začátku posune pomocné sloveso před osobu.
+We rarely eat out. (Rarely …) | Rarely do we eat out. | Málokdy chodíme jíst ven. | There is no helping verb, so do has to appear. | Pomocné sloveso chybí, musí se proto objevit do.
+She not only sings but also writes songs. (Not only …) | Not only does she sing, but she also writes songs.; Not only does she sing but she also writes songs. | Nejen že zpívá, ale také píše písničky. | Does takes the -s, so sing has none. | Does si bere -s, sing ho proto nemá.
+I understood the joke only later. (Only later …) | Only later did I understand the joke. | Až později jsem ten vtip pochopil. | Did carries the past, so the verb is in the base form. | Minulost nese did, sloveso je proto v základním tvaru.
+You must not open this door under any circumstances. (Under no circumstances …) | Under no circumstances must you open this door. | Za žádných okolností nesmíte tyto dveře otevřít. | No is already in the phrase, so must stays positive. | Zápor už je ve frázi, must proto zůstává kladné.
+# cleft-choose-circle | circle | C1 | Inversion and cleft sentences | It was … who, what I need is … | It was … who, what I need is … | Tap the right words.
+It was Karel {who/which/what} found the mistake. | Tu chybu našel Karel. | Karel is a person. | Karel je osoba.
+{What/That/Which} I love about Prague is the river. | Na Praze miluju řeku. | The word means “the thing that”. | To slovo znamená „to, co“.
+It was in Brno {that/which/what} they met. | Potkali se v Brně. | After a place or time in the middle we use the general linking word. | Po místě nebo čase uprostřed se používá obecné spojovací slovo.
+All I want {is/are/be} a quiet weekend. | Chci jen klidný víkend. | All here means “the only thing”, so it is singular. | All tu znamená „jediné, co“, je proto v jednotném čísle.
+What he did {was/were/has} sell the house. | Udělal to, že prodal dům. | Did is past, so the second verb agrees with it. | Did je minulost a druhé sloveso se jí přizpůsobí.
+It wasn’t until midnight {that/when/then} we got home. | Domů jsme se dostali až o půlnoci. | It wasn’t until … always continues with the same word as It was in Brno … | It wasn’t until … pokračuje stejným slovem jako It was in Brno …
+# inversion-hardly-quiz | quiz | C1 | Inversion and cleft sentences | Hardly had I sat down when … | Sotva jsem si sedl… | Choose the right ending or beginning.
+Hardly had I sat down ___ the phone rang. | when | than | that | Sotva jsem si sedl, zazvonil telefon. | Hardly goes with when, no sooner goes with than. | Hardly se pojí s when, no sooner s than.
+No sooner had we arrived ___ it began to rain. | than | when | that | Jen co jsme dorazili, začalo pršet. | Sooner is a comparative, so it needs the word for comparing. | Sooner je druhý stupeň, potřebuje proto srovnávací slovo.
+___ had they left when we heard a crash. | Hardly | No sooner | Not until | Sotva odešli, uslyšeli jsme ránu. | When in the second part tells you which one it is. | Správné slovo prozradí when v druhé části.
+Not until the lights went out ___ how late it was. | did we notice | we noticed | we did notice | Až když zhasla světla, všimli jsme si, jak je pozdě. | The inversion comes in the second part, after the whole time phrase. | Inverze přichází až v druhé části, za celým časovým údajem.
+So loud ___ that nobody could sleep. | was the music | the music was | did the music | Hudba byla tak hlasitá, že nikdo nemohl spát. | So + adjective at the start turns the verb be around. | So + přídavné jméno na začátku otočí sloveso být.
+Little ___ what was waiting for her. | did she know | she knew | she did know | Vůbec netušila, co ji čeká. | Little here means “not at all” and works like never. | Little tu znamená „vůbec ne“ a chová se jako never.

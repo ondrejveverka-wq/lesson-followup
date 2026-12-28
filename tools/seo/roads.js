@@ -15,66 +15,105 @@ module.exports = {
   'Present simple': {
     after: ['ps-he-gap', 'ps-order', 'listen-restaurant-a1'],
     later: [['ps-dodoes-quiz', 'steps-ps1-2'], ['ps-negative-gap', 'steps-ps2-3']],
-    mail: true,
   },
   'The verb be': {
     after: ['be-order', 'steps-be-2', 'listen-train-a1'],
     later: [['steps-be-3', 'mistake-20-fix'], ['ps-be-or-do-circle', 'ps-sort-be-or-do']],
-    mail: true,
   },
   'Present perfect': {
     after: ['pp-basic-gap', 'pp-for-since', 'listen-viewing-b1'],
     later: [['just-yet-gap', 'steps-pp-2'], ['past-or-perfect', 'steps-pp-past-2']],
-    mail: true,
   },
   'Past continuous': {
     after: ['zoo-mistakes-gap', 'pastcont-mistakes-circle', 'listen-dancing-b2'],
     later: [['zoo-actions-match', 'usa-pastcont-gap'], ['usa-mixed-gap', 'usa-quiz']],
-    mail: true,
   },
   'Future forms': {
     after: ['steps-goingto-3', 'present-for-future-quiz', 'listen-delivery-b1'],
     later: [['ppf-gap', 'present-for-future-gap'], ['future-continuous-quiz', 'ppf-order']],
-    mail: true,
   },
   'Modal verbs': {
     after: ['modals-meaning-sort', 'have-to-quiz', 'listen-hotel-a2'],
     later: [['modals-quiz', 'kinball-quiz'], ['modals-gap', 'deduction-quiz-b1']],
-    mail: true,
   },
   'Conditionals': {
     after: ['conjunctions-b1-quiz', 'third-conditional-gap', 'listen-launch-b2'],
     later: [['if-alternatives-quiz', 'third-conditional-quiz'], ['b2-mixed-conditionals', 'if-alternatives-match']],
-    mail: true,
   },
   'Passive voice': {
     after: ['passive-gap', 'passive-order', 'listen-four-day-week-b2'],
     later: [['budapest-passive-gap', 'passive-b2-gap'], ['reporting-passive-gap', 'b2-reporting-passive']],
-    mail: true,
   },
   'Articles': {
     after: ['articles-gap', 'mistake-06-choose', 'listen-eiffel-b1'],
     later: [['articles-gap-b1', 'mistake-06-fix'], ['articles-quiz-b1', 'articles-b2-quiz']],
-    mail: true,
   },
   'Prepositions': {
     after: ['prep-time-quiz', 'prep-place-quiz', 'listen-pharmacy-a1'],
     later: [['prepositions-gap', 'dep-prep-gap'], ['prep-dependent-gap', 'b2-prepositions-adjectives']],
-    mail: true,
   },
   'Comparatives and superlatives': {
     after: ['comp-gap', 'steps-compare-2', 'listen-shopping-a2'],
     later: [['superlative-gap', 'mistake-19-fix'], ['compare-sup-quiz', 'steps-compare-3']],
-    mail: true,
   },
   'Much, many, some, any': {
     after: ['few-little-quiz', 'mistake-04-choose', 'listen-toast-a2'],
     later: [['mistake-04-fix', 'mistake-05-choose'], ['mistake-05-fix', 'both-either-quiz']],
-    mail: true,
   },
   'Linking words': {
     after: ['linking-quiz', 'linking-gap', 'listen-shortest-war-b1'],
     later: [['linking-contrast-quiz', 'linking-order'], ['linking-contrast-gap', 'linking-reason-quiz']],
-    mail: true,
+  },
+  'Questions': {
+    after: ['question-order', 'past-questions-gap', 'listen-interview-a2'],
+    later: [['mistake-11-choose', 'mistake-11-fix'], ['ps-question-gap', 'ps-question-order2']],
+  },
+  'Pronouns and possessives': {
+    after: ['pron-quiz', 'pron-gap', 'listen-whose-bag-a1'],
+    later: [['this-that-quiz', 'reflexive-quiz'], ['reflexive-gap', 'reflexive-match']],
+  },
+  'Word formation': {
+    after: ['mistake-13-choose', 'word-formation-gap', 'listen-inventor-b1'],
+    later: [['negative-prefix-quiz', 'mistake-13-fix'], ['word-formation-b2-gap', 'make-verbs-gap']],
+  },
+  'Phrasal verbs': {
+    after: ['pv-gap', 'pv-relationships-match', 'listen-monday-b1'],
+    later: [['pv-relationships-gap', 'phrasal-b2-match'], ['phrasal-b2-gap', 'b2-phrasal-quiz']],
+  },
+  'Idioms': {
+    after: ['idioms-b2-match', 'idioms-money-time-b2', 'listen-party-b2'],
+    later: [['idioms-money-time-quiz-b2', 'everyday-idioms'], ['c1-idioms', 'idioms-c1-match']],
+  },
+  'Question tags': {
+    after: ['tags-gap', 'tags-build-order', 'listen-neighbours-b1'],
+    later: [['tags-fix-write', 'ps-short-answer-gap'], ['question-tags-b2-quiz', 'tags-special-quiz']],
+  },
+  'Present continuous': {
+    after: ['pc-now-gap', 'pc-mistakes-circle', 'listen-airport-a2'],
+    later: [['ps-pc-gap', 'state-verbs-sort'], ['action-state-sort', 'future-forms-quiz-b2']],
+  },
+  'Reported speech': {
+    after: ['rs-time-words-quiz', 'rs-gap', 'listen-gossip-b2'],
+    later: [['rs-questions-order', 'rs-quiz'], ['reported-q-gap', 'b2-reported-questions']],
+  },
+  'Present perfect continuous': {
+    after: ['ppc-evidence-quiz', 'ppc-questions-order', 'listen-delay-b1'],
+    later: [['ppc-mixed-circle', 'ppc-form-write'], ['ppc-how-long-gap', 'ppc-or-simple-quiz']],
+  },
+  'Polite questions': {
+    after: ['polite-choose-circle', 'polite-replies-quiz', 'listen-lost-tourist-b1'],
+    later: [['indirect-q-order', 'mistake-12-choose'], ['indirect-fix-write', 'mistake-12-fix']],
+  },
+  'Verbs with -ing or to': {
+    after: ['mistake-14-choose', 'ing-to-meaning-quiz', 'listen-hobby-b1'],
+    later: [['mistake-14-fix', 'ing-to-b2-quiz'], ['ing-to-b2-gap', 'verb-patterns-c1-gap']],
+  },
+  'Collocations': {
+    after: ['collocations-quiz', 'crime-gap-b2', 'listen-storm-b2'],
+    later: [['collocations-c1-quiz', 'c1-collocations-match'], ['c1-verb-noun-gap', 'intensifiers-c1-quiz']],
+  },
+  'Inversion and cleft sentences': {
+    after: ['inversion-gap-c1', 'c1-cleft-sentences', 'listen-museum-c1'],
+    later: [['inversion-fix-write', 'inversion-quiz-c1'], ['inversion-hardly-quiz', 'c1-inversion']],
   },
 };

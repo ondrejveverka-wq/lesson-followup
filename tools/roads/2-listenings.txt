@@ -1,0 +1,368 @@
+# listen-interview-a2 | A2 | Questions | An interview in a café | Pohovor v kavárně | Nela wants a summer job in a café. The manager asks her some questions.
+before: What questions do people ask you at a job interview?
+Martin/m1: Hello, Nela. Come in and sit down. Did you find us easily?
+Nela/f1: Yes, thank you. The café is next to my bus stop.
+Martin/m1: Great. So, why do you want to work here?
+Nela/f1: I like coffee, and I like talking to people.
+Martin/m1: Good answer. Have you got any experience?
+Nela/f1: Yes. Last summer I worked in an ice cream shop.
+Martin/m1: How long did you work there?
+Nela/f1: Two months. It was hard, but it was fun.
+Martin/m1: What languages do you speak?
+Nela/f1: Czech, English and a little German.
+Martin/m1: When can you start?
+Nela/f1: On the first of July. Can I ask you something too?
+Martin/m1: Of course. What would you like to know?
+Nela/f1: How many days a week do I work? And who makes the coffee?
+Martin/m1: Four days a week. And you make the coffee! Don’t worry, my sister teaches everybody.
+Nela/f1: How long does it take to learn?
+Martin/m1: One day for the coffee. One week for the milk!
+? How did Nela get to the café? | Her bus stop is next to it. | She came by car. | Martin met her at the station. | Jak se Nela dostala do kavárny? | You hear: “The café is next to my bus stop.” | Uslyšíš, že kavárna je vedle její zastávky.
+? Where did she work last summer? | in an ice cream shop | in a café | in a school | Kde pracovala loni v létě? | You hear: “Last summer I worked in an ice cream shop.” | Uslyšíš „in an ice cream shop“.
+? How long did she work there? | two months | two weeks | two years | Jak dlouho tam pracovala? | Martin asks: “How long did you work there?” She says: “Two months.” | Na otázku „How long“ odpoví „Two months“.
+? How many languages does she speak? | three | two | four | Kolika jazyky mluví? | You hear: “Czech, English and a little German.” | Uslyšíš tři jazyky, i když němčinu jen trochu.
+? When can she start? | on 1 July | on 1 June | next Monday | Kdy může nastoupit? | You hear: “On the first of July.” | Uslyšíš „On the first of July“.
+? Who teaches people to make the coffee? | Martin’s sister | Martin | nobody | Kdo učí lidi dělat kávu? | You hear: “My sister teaches everybody.” | Uslyšíš, že to všechny učí jeho sestra.
+w experience | what you know because you did it before | She has experience with children. | zkušenost
+w find something easily | without a problem | I found the house easily. | snadno něco najít
+w a little | not much | I speak a little Spanish. | trochu
+w start | begin a job or a lesson | I start on Monday. | začít, nastoupit
+w Don’t worry | you do not need to be afraid | Don’t worry, it’s easy. | Neboj se
+ask: Ask a friend three questions about his or her job. Start with why, how long and when.
+
+# listen-whose-bag-a1 | A1 | Pronouns and possessives | Whose bag is this? | Čí je to taška? | Two friends find a bag on a train. Whose is it?
+before: What do you have in your bag today?
+Ema/f1: Look, David. There is a bag under this seat. Is it yours?
+David/m1: No, it isn’t mine. My bag is here. Is it hers? That woman at the door?
+Ema/f1: Excuse me! Is this your bag?
+Woman/f2: No, it isn’t. Mine is blue. But I saw two men with it.
+David/m1: Let’s look inside. There is a phone, a red hat and two sandwiches.
+Ema/f1: There is a photo too. Look at them! A man, his wife and their dog.
+David/m1: I know him! He is our teacher, Mr Novák!
+Ema/f1: You’re right. That is him, and that is his dog, Rex.
+David/m1: The phone is ringing. Hello? Mr Novák? Yes, we have your bag. It is with us, on the train.
+Ema/f1: What does he say?
+David/m1: He says thank you. We can give it to him at school tomorrow.
+Ema/f1: And the sandwiches?
+David/m1: He says they are ours now!
+? Where is the bag? | under a seat | at the door | on a seat | Kde je taška? | You hear: “There is a bag under this seat.” | Uslyšíš „under this seat“.
+? What colour is the woman’s bag? | blue | red | black | Jakou barvu má taška té ženy? | The woman says: “Mine is blue.” Mine = my bag. | Žena říká „Mine is blue“. Mine = moje taška.
+? What is in the bag? | a phone, a hat and sandwiches | a phone, a book and keys | a hat, a dog and a photo | Co je v tašce? | You hear: “a phone, a red hat and two sandwiches”. | Uslyšíš telefon, červenou čepici a dva sendviče.
+? Who is in the photo? | a man, his wife and their dog | a man and his sister | David and his dog | Kdo je na fotce? | You hear: “A man, his wife and their dog.” | Uslyšíš „his wife and their dog“.
+? Whose bag is it? | the teacher’s | David’s | the woman’s | Čí je ta taška? | David says: “He is our teacher, Mr Novák!” | David říká, že je to jejich učitel.
+? Who can eat the sandwiches? | David and Ema | Mr Novák | Rex | Kdo může sníst ty sendviče? | You hear: “They are ours now!” Ours = David’s and Ema’s. | Uslyšíš „they are ours now“. Ours = Davidovy a Eminy.
+w seat | a place where you sit | This seat is free. | sedadlo
+w inside | in something | Look inside the box. | uvnitř, dovnitř
+w wife | the woman a man is married to | His wife is a doctor. | manželka
+w The phone is ringing. | somebody is calling | The phone is ringing. Can you answer it? | Zvoní telefon.
+w whose | of which person | Whose pen is this? | čí
+ask: Take three things from your bag. Say whose they are: “This is my … It’s mine.”
+
+# listen-inventor-b1 | B1 | Word formation | A useful mistake | Užitečná chyba | The microwave oven began with a chocolate bar in a scientist’s pocket.
+before: Do you know anything that was invented by accident?
+Olga/f2: Today on Small Discoveries: a mistake that changed our kitchens.
+Olga/f2: The story begins in America in 1945. Percy Spencer was an engineer. He had left school very early, and most of his knowledge came from books that he read at night. But he was unusually curious.
+Olga/f2: One day he was standing next to a powerful machine that was used for radar. Suddenly he had a strange feeling. The chocolate bar in his pocket was melting. It was messy, but it was also interesting.
+Olga/f2: Other people had probably noticed something similar. Spencer was the one who started asking questions. He put some corn next to the machine, and it turned into popcorn. The next experiment was less successful. An egg exploded, and a colleague got it in the face.
+Olga/f2: The first microwave oven was sold soon after the war. It was as tall as a fridge, extremely heavy and very expensive, so it was useless for a normal family. The development of a smaller oven took about twenty years.
+Olga/f2: Today it is hard to imagine a kitchen without one. So the next time you make a silly mistake, look at it carefully. It could be a discovery.
+? What was Percy Spencer’s job? | He was an engineer. | He was a cook. | He was a teacher. | Jaké měl Percy Spencer povolání? | You hear: “Percy Spencer was an engineer.” | Uslyšíš slovo engineer, inženýr.
+? Where did most of his knowledge come from? | from books | from university | from his father | Odkud měl většinu znalostí? | You hear: “most of his knowledge came from books that he read at night”. | Uslyšíš, že znalosti měl z knih, které četl po nocích.
+? What happened to the chocolate? | It melted. | It exploded. | He ate it. | Co se stalo s čokoládou? | You hear: “The chocolate bar in his pocket was melting.” | Uslyšíš, že se mu čokoláda v kapse rozpouštěla.
+? Which experiment went wrong? | the one with the egg | the one with the corn | the one with the milk | Který pokus se nepovedl? | You hear: “An egg exploded.” The popcorn worked. | Uslyšíš, že vybuchlo vejce. Popcorn se povedl.
+? What was the first microwave oven like? | big, heavy and expensive | small and cheap | light but expensive | Jaká byla první mikrovlnná trouba? | You hear: “as tall as a fridge, extremely heavy and very expensive”. | Uslyšíš, že byla vysoká jako lednice, těžká a drahá.
+? How long did it take to make a smaller one? | about twenty years | about two years | about five years | Jak dlouho trvalo vyrobit menší? | You hear: “The development of a smaller oven took about twenty years.” | Uslyšíš „about twenty years“.
+w discovery | something found for the first time (discover → discovery) | It was an important discovery. | objev
+w knowledge | what you know (know → knowledge) | Her knowledge of history is great. | znalosti
+w powerful | very strong (power → powerful) | It’s a powerful engine. | silný, výkonný
+w useless | with no use (use → useless) | A broken umbrella is useless. | k ničemu
+w development | the work that makes something better (develop → development) | The development took years. | vývoj
+w carefully | with attention (careful → carefully) | Read the text carefully. | pečlivě
+ask: Tell a friend about a mistake that ended well.
+
+# listen-monday-b1 | B1 | Phrasal verbs | The worst Monday | Nejhorší pondělí | Everything goes wrong for Adam on Monday, but one thing works out.
+before: What do you do when your day starts badly?
+Klára/f1: You look terrible, Adam. What happened?
+Adam/m1: Monday happened. First, my alarm didn’t go off, so I got up at half past eight.
+Klára/f1: Oh no. And the meeting was at nine!
+Adam/m1: Exactly. I put on the first shirt I found and ran to the car. And then the car broke down in the middle of the bridge.
+Klára/f1: You’re joking.
+Adam/m1: I wish I was. I had to call the office and ask them to put off the meeting.
+Klára/f1: What did your boss say?
+Adam/m1: She said, “Calm down and find out when the next tram goes.” So I got on the tram, and guess what? I had left my laptop in the car.
+Klára/f1: So you went back?
+Adam/m1: Yes. I ran back, picked it up, and at half past ten I finally turned up at the office. I was completely wet, because it had started to rain.
+Klára/f1: And the meeting?
+Adam/m1: Well, that’s the funny part. The client was stuck on the same bridge, behind my car! He turned up five minutes after me.
+Klára/f1: So nobody was angry.
+Adam/m1: No. We both apologised, we got on really well, and in the end he signed the contract.
+Klára/f1: So don’t give up on Mondays.
+Adam/m1: I won’t. But I’m going to throw away that alarm clock.
+? Why did Adam get up late? | His alarm didn’t ring. | He forgot about the meeting. | He was ill. | Proč Adam vstal pozdě? | You hear: “my alarm didn’t go off”. Go off = ring. | Uslyšíš „my alarm didn’t go off“. Go off = zazvonit.
+? Where did the car stop working? | on a bridge | outside his house | at the office | Kde se auto porouchalo? | You hear: “the car broke down in the middle of the bridge”. | Uslyšíš, že se auto porouchalo uprostřed mostu.
+? What did he ask the office to do? | have the meeting later | cancel the meeting | start without him | O co požádal kancelář? | You hear: “ask them to put off the meeting”. Put off = move to a later time. | Uslyšíš „put off the meeting“. Put off = odložit.
+? What did he forget in the car? | his laptop | his shirt | his phone | Co zapomněl v autě? | You hear: “I had left my laptop in the car.” | Uslyšíš, že nechal v autě notebook.
+? Why wasn’t the client angry? | He was late too. | He likes Mondays. | He didn’t have a car. | Proč se klient nezlobil? | You hear: “He turned up five minutes after me.” | Uslyšíš, že klient dorazil pět minut po Adamovi.
+? What does Adam want to do with the alarm clock? | put it in the bin | give it to Klára | repair it | Co chce Adam udělat s budíkem? | You hear: “I’m going to throw away that alarm clock.” | Uslyšíš „throw away“, vyhodit.
+w go off | ring (about an alarm) | My alarm goes off at six. | zazvonit (budík)
+w break down | stop working (about a car or a machine) | The bus broke down. | porouchat se
+w put off | move to a later time | We put off the trip. | odložit
+w turn up | arrive | He turned up late. | dorazit, objevit se
+w find out | get information | Find out when it opens. | zjistit
+w get on (with somebody) | have a good relationship | I get on with my boss. | vycházet s někým
+ask: Tell the story of your worst Monday. Use at least three phrasal verbs.
+
+# listen-party-b2 | B2 | Idioms | Who let the cat out of the bag? | Kdo to vykecal? | Two friends plan a surprise party, and one of them can’t keep a secret.
+before: Has anybody ever organised a surprise for you?
+Tereza/f1: So, is everything ready for Filip’s surprise party on Saturday?
+Jakub/m1: Almost. The food was a piece of cake. My mum is making it. But the band costs an arm and a leg.
+Tereza/f1: How much?
+Jakub/m1: Twenty thousand for two hours.
+Tereza/f1: No way. My cousin plays the guitar. He’ll do it for a pizza.
+Jakub/m1: Great, that kills two birds with one stone. We save money, and your cousin gets to meet Lucie at last.
+Tereza/f1: Is Filip still in the dark?
+Jakub/m1: Well, that’s what I wanted to talk about. Yesterday he asked me why I needed forty chairs.
+Tereza/f1: Jakub! You didn’t let the cat out of the bag, did you?
+Jakub/m1: No! I said it was for my grandmother’s birthday.
+Tereza/f1: Your grandmother has forty friends?
+Jakub/m1: That’s what he asked! So I told him she was very popular in her village.
+Tereza/f1: And he believed that?
+Jakub/m1: He said he was over the moon for her, and he wants to come and say happy birthday.
+Tereza/f1: To your grandmother. On Saturday.
+Jakub/m1: Yes. At seven o’clock. In the same restaurant.
+Tereza/f1: Wait a minute. So he’ll walk in by himself, with flowers, and he still doesn’t know a thing?
+Jakub/m1: Exactly.
+Tereza/f1: Jakub, once in a blue moon you’re a genius.
+? What was easy to organise? | the food | the music | the chairs | Co bylo snadné zařídit? | You hear: “The food was a piece of cake.” A piece of cake = very easy. | Uslyšíš „a piece of cake“, tedy hračka.
+? Why don’t they want the band? | It is too expensive. | It is too loud. | It isn’t free on Saturday. | Proč nechtějí tu kapelu? | You hear: “The band costs an arm and a leg.” | Uslyšíš, že kapela stojí „an arm and a leg“, tedy majlant.
+? What two things does the cousin solve? | They save money and he meets Lucie. | He cooks and he plays. | He brings chairs and a guitar. | Které dvě věci bratranec vyřeší? | You hear: “We save money, and your cousin gets to meet Lucie at last.” | Uslyšíš, že ušetří a bratranec se konečně potká s Lucií.
+? What did Filip ask about? | the forty chairs | the restaurant | the pizza | Na co se Filip ptal? | You hear: “he asked me why I needed forty chairs”. | Uslyšíš, že se ptal na čtyřicet židlí.
+? What does Filip think will happen on Saturday? | a birthday party for Jakub’s grandmother | his own party | a concert | Co si Filip myslí, že v sobotu bude? | Jakub told him the chairs were for his grandmother’s birthday. | Jakub mu řekl, že židle jsou na babiččiny narozeniny.
+? What does Tereza say about Jakub at the end? | He is clever, but not very often. | He is always clever. | He can’t keep a secret. | Co říká Tereza nakonec o Jakubovi? | Once in a blue moon = very rarely. | Once in a blue moon = jednou za uherský rok.
+w a piece of cake | something very easy | The test was a piece of cake. | hračka, brnkačka
+w cost an arm and a leg | be very expensive | The repair cost an arm and a leg. | stát majlant
+w kill two birds with one stone | do two things with one action | I walked to work and killed two birds with one stone. | zabít dvě mouchy jednou ranou
+w in the dark | without the information that others have | They kept us in the dark. | v nevědomosti
+w let the cat out of the bag | tell a secret by mistake | Who let the cat out of the bag? | prozradit tajemství
+w over the moon | very happy | She was over the moon about the job. | v sedmém nebi
+w once in a blue moon | very rarely | We go out once in a blue moon. | jednou za uherský rok
+ask: Which of these idioms has a similar one in your language? Which one is completely different?
+
+# listen-storm-b2 | B2 | Collocations | Stuck on the motorway | Uvízlí na dálnici | A radio reporter talks to a driver who spent a night on the motorway.
+before: What is the longest time you have ever spent in a car?
+Reporter/f2: Good morning. Heavy snow caused chaos on the motorway last night. With me is Roman Beneš, who spent eleven hours in his car. Roman, did you get any sleep?
+Roman/m1: Not a minute. There was a strong wind, and it was freezing.
+Reporter/f2: Didn’t you see the weather forecast?
+Roman/m1: I did, but I didn’t pay attention to it. That was a big mistake. I took a risk, and I paid the price.
+Reporter/f2: So what happened?
+Roman/m1: There was heavy traffic, so we were going slowly. Then a lorry blocked both lanes, and everything stopped.
+Reporter/f2: What did people do?
+Roman/m1: At first everybody lost their temper. But after an hour people started having conversations. A woman made tea for everyone, and somebody told jokes to keep us awake.
+Reporter/f2: That sounds almost pleasant.
+Roman/m1: It was, in a strange way. I even made friends with the family in the next car. We’re having dinner next week.
+Reporter/f2: And did you miss anything important?
+Roman/m1: My flight! I was supposed to catch a plane at six. But I made a decision this morning. No more winter holidays by plane. We’re doing some skiing here instead.
+Reporter/f2: Do you have any advice for other drivers?
+Roman/m1: Keep a blanket in the car, and make sure you have enough petrol. And take the forecast seriously!
+? What caused the problem? | snow and a lorry across the road | a broken bridge | thick fog | Co problém způsobilo? | You hear: “Heavy snow caused chaos” and “a lorry blocked both lanes”. | Uslyšíš o hustém sněžení a o kamionu přes oba pruhy.
+? Did Roman know the forecast? | Yes, but he ignored it. | No, he hadn’t seen it. | Yes, and he was ready. | Znal Roman předpověď? | You hear: “I did, but I didn’t pay attention to it.” | Uslyšíš, že předpověď viděl, ale nevěnoval jí pozornost.
+? How did people feel at first? | angry | bored | calm | Jak se lidé cítili nejdřív? | You hear: “At first everybody lost their temper.” | Uslyšíš „lost their temper“, tedy rozčílili se.
+? What did a woman do? | She made tea. | She told jokes. | She called the police. | Co udělala jedna žena? | You hear: “A woman made tea for everyone.” | Uslyšíš, že jedna žena všem uvařila čaj.
+? What did Roman miss? | his flight | his train | a dinner | Co Roman nestihl? | You hear: “My flight! I was supposed to catch a plane at six.” | Uslyšíš, že nestihl letadlo.
+? What did he decide? | to go skiing in his own country | to buy a bigger car | to fly in the summer only once | Jak se rozhodl? | You hear: “We’re doing some skiing here instead.” | Uslyšíš, že místo toho budou lyžovat tady.
+w pay attention to | listen or look carefully | Pay attention to the signs. | věnovat pozornost
+w take a risk | do something that may end badly | Don’t take risks on ice. | riskovat
+w heavy traffic | a lot of cars on the road | We were late because of heavy traffic. | hustý provoz
+w lose your temper | get angry suddenly | He lost his temper and shouted. | rozčílit se
+w make a decision | decide | We have to make a decision today. | rozhodnout se
+w take something seriously | treat it as important | Take his advice seriously. | brát něco vážně
+ask: Tell a friend about a journey that went wrong. Use heavy, miss and make.
+
+# listen-hobby-b1 | B1 | Verbs with -ing or to | The man who stopped scrolling | Muž, který přestal scrollovat | Honza decided to spend one month without social media.
+before: How much time do you spend on your phone every day? Would you like to spend less?
+Honza/m1: In January I decided to stop using social media for a month. I wanted to see what would happen.
+Honza/m1: The first week was awful. I kept picking up my phone without thinking. I missed reading the news in bed, and I couldn’t stand waiting for the tram with nothing to do.
+Honza/m1: In the second week I started looking around. I noticed people. One morning I offered to help an old man with his shopping, and he began to tell me about his life. He used to build violins.
+Honza/m1: He invited me to visit his workshop. I agreed to go, and I enjoyed listening to him so much that I forgot to have lunch.
+Honza/m1: Now I go there every Saturday. He is teaching me to repair old instruments. I’m not very good at it yet, but I don’t mind making mistakes. He says he made his first good violin after eleven bad ones.
+Honza/m1: The month ended a long time ago. I tried going back to social media, but I got bored after ten minutes. I would rather finish my first violin. I hope to play it one day, but first I need to learn to play!
+? What did Honza decide in January? | to stop using social media | to buy a new phone | to learn German | Co se Honza v lednu rozhodl udělat? | You hear: “I decided to stop using social media for a month.” | Uslyšíš, že se rozhodl měsíc nepoužívat sociální sítě.
+? What did he miss? | reading the news in bed | talking to friends | watching films | Co mu chybělo? | You hear: “I missed reading the news in bed.” | Uslyšíš, že mu chybělo čtení zpráv v posteli.
+? How did he meet the old man? | He helped him with his shopping. | They sat together on the tram. | They live in the same house. | Jak se se starým pánem seznámil? | You hear: “I offered to help an old man with his shopping.” | Uslyšíš, že mu nabídl pomoc s nákupem.
+? What did the old man use to make? | violins | shoes | clocks | Co ten pán kdysi vyráběl? | You hear: “He used to build violins.” | Uslyšíš, že stavěl housle.
+? Why did Honza forget to have lunch? | He enjoyed listening so much. | He was ill. | He was looking for his phone. | Proč Honza zapomněl na oběd? | You hear: “I enjoyed listening to him so much that I forgot to have lunch.” | Uslyšíš, že ho poslouchání moc bavilo.
+? What happened when he went back to social media? | He got bored. | He stayed for hours. | He lost his password. | Co se stalo, když se k sociálním sítím vrátil? | You hear: “I got bored after ten minutes.” | Uslyšíš, že ho to po deseti minutách omrzelo.
+w decide to do | choose after thinking | I decided to walk. | rozhodnout se něco udělat
+w keep doing | do again and again | He keeps calling me. | pořád něco dělat
+w can’t stand doing | hate | I can’t stand waiting. | nesnášet
+w offer to do | say that you will help | She offered to drive. | nabídnout
+w don’t mind doing | it is not a problem for me | I don’t mind walking. | nevadí mi
+ask: What would you like to stop doing for a month? What would you do instead?
+
+# listen-museum-c1 | C1 | Inversion and cleft sentences | The night the painting vanished | Noc, kdy zmizel obraz | A museum guide tells a story about a missing painting. The story is made up.
+before: Would you like to spend a night alone in a museum? Why?
+Guide/f2: Good evening, and welcome to our night tour. The painting in front of you is called The Red Door, and rarely does a day pass without somebody asking me about it. What most visitors want to know is how it disappeared.
+Guide/f2: It was a cold night in November. Hardly had the last visitor left when the lights went out. The guard assumed it was the storm. Only later did he realise that the rest of the street was still lit.
+Guide/f2: When the lights came back, the frame was empty. Not only was the painting gone, but the frame was still hanging perfectly straight. Never had the police seen such a tidy burglary.
+Guide/f2: For three weeks they questioned everybody. What puzzled them was the alarm. At no time that evening did it ring. It must have been somebody who knew the building, they thought.
+Guide/f2: And then it was the cleaner who solved the mystery. What she had noticed was a smell of fresh paint in the basement. There, behind the old heating, stood The Red Door, safe and dry.
+Guide/f2: It turned out that the director himself had taken it down. The wall was damp, and he had been afraid for the painting. The next morning he flew to Canada for his holiday, and in the hurry he forgot to tell anybody. Not until he came home and opened a newspaper did he find out that he was a thief.
+? What do most visitors ask about? | how the painting disappeared | who painted it | how much it costs | Na co se návštěvníci nejčastěji ptají? | You hear: “What most visitors want to know is how it disappeared.” | Uslyšíš, že většina chce vědět, jak zmizel.
+? What did the guard understand only later? | that the other buildings had light | that the storm was over | that a visitor was still inside | Co hlídač pochopil až později? | You hear: “Only later did he realise that the rest of the street was still lit.” | Uslyšíš, že zbytek ulice měl světlo.
+? What was unusual about the burglary? | Everything was so tidy. | A window was broken. | The frame was gone too. | Co bylo na té krádeži zvláštní? | You hear: “Never had the police seen such a tidy burglary.” | Uslyšíš, že policie nikdy neviděla tak úhlednou krádež.
+? What confused the police? | The alarm did not ring. | The alarm rang twice. | The guard was asleep. | Co policii zmátlo? | You hear: “What puzzled them was the alarm. At no time that evening did it ring.” | Uslyšíš, že alarm celý večer nezazvonil.
+? Who found the painting? | the cleaner | the guard | the police | Kdo obraz našel? | You hear: “it was the cleaner who solved the mystery”. | Uslyšíš, že záhadu vyřešila uklízečka.
+? Why had the director moved it? | The wall was damp. | He wanted to sell it. | He wanted to paint it again. | Proč ho ředitel přesunul? | You hear: “The wall was damp, and he had been afraid for the painting.” | Uslyšíš, že zeď byla vlhká a bál se o obraz.
+w vanish | disappear suddenly | My keys have vanished. | zmizet
+w burglary | the crime of stealing from a building | There was a burglary next door. | vloupání
+w puzzle | confuse (as a verb) | Her answer puzzled me. | zmást, vrtat hlavou
+w damp | a little wet in an unpleasant way | The basement is damp. | vlhký
+w It turned out that … | in the end we learned that … | It turned out that he was right. | Ukázalo se, že…
+ask: Tell the story again in five sentences. Start one with “What …” and one with “Only later …”.
+
+# listen-neighbours-b1 | B1 | Question tags | You’re new here, aren’t you? | Vy jste tu noví, že? | Two neighbours meet by the lift for the first time.
+before: What do you say when you meet a new neighbour?
+Hana/f2: Good morning! You’re new here, aren’t you?
+Marek/m1: Yes, we moved in on Friday. I’m Marek, from the third floor.
+Hana/f2: Nice to meet you. I’m Hana. You’ve got a dog, haven’t you? I heard him last night.
+Marek/m1: Oh, I’m sorry. He wasn’t too loud, was he?
+Hana/f2: Not at all. I love dogs. He isn’t a puppy, is he?
+Marek/m1: No, he’s eleven. He just doesn’t like the lift.
+Hana/f2: Nobody likes this lift. It’s terribly slow, isn’t it?
+Marek/m1: It is! We carried the sofa up the stairs in the end.
+Hana/f2: You didn’t do it alone, did you?
+Marek/m1: No, my brother helped me. You haven’t seen a blue box, have you? We’ve lost one.
+Hana/f2: A blue box with plates in it? It’s in my kitchen! Somebody left it at my door. It was yours, was it?
+Marek/m1: That’s ours! My wife will be so happy.
+Hana/f2: Come and get it. You’ll have a coffee with me, won’t you?
+Marek/m1: I’d love to. You haven’t got any biscuits, have you? I haven’t had breakfast.
+Hana/f2: Biscuits? I baked a cake for my new neighbours yesterday. That’s you, isn’t it?
+? When did Marek move in? | on Friday | yesterday | a month ago | Kdy se Marek nastěhoval? | You hear: “We moved in on Friday.” | Uslyšíš „on Friday“.
+? How does Hana know about the dog? | She heard him. | She saw him in the lift. | Marek told her. | Jak Hana ví o psovi? | You hear: “I heard him last night.” | Uslyšíš, že ho v noci slyšela.
+? How old is the dog? | eleven | one | seven | Kolik je psovi let? | You hear: “No, he’s eleven.” | Uslyšíš „he’s eleven“.
+? How did the sofa get to the third floor? | up the stairs | in the lift | It is still outside. | Jak se pohovka dostala do třetího patra? | You hear: “We carried the sofa up the stairs in the end.” | Uslyšíš, že ji nakonec vynesli po schodech.
+? Where is the blue box? | in Hana’s kitchen | in the lift | at Marek’s door | Kde je modrá krabice? | You hear: “It’s in my kitchen!” | Hana říká, že ji má v kuchyni.
+? What has Hana got for Marek? | a cake | biscuits | new plates | Co má Hana pro Marka? | You hear: “I baked a cake for my new neighbours yesterday.” | Uslyšíš, že včera upekla dort pro nové sousedy.
+w move in | start living in a new home | We moved in last week. | nastěhovat se
+w neighbour | a person who lives near you | My neighbour has two cats. | soused
+w puppy | a very young dog | The puppy sleeps a lot. | štěně
+w loud | with a lot of noise | The music is too loud. | hlasitý
+w in the end | finally, after some problems | In the end we took a taxi. | nakonec
+ask: You meet a new neighbour. Say three things you think you know about them, with a question tag.
+
+# listen-airport-a2 | A2 | Present continuous | What are you doing at the airport? | Co děláš na letišti? | Two sisters talk on the phone. One of them is not where she should be.
+before: What are you doing right now? What are the people around you doing?
+Eliška/f1: Hi, Bára! Where are you? We are waiting for you at the restaurant.
+Bára/f2: Hi! I’m standing at the airport.
+Eliška/f1: At the airport? What are you doing there?
+Bára/f2: I’m looking for Dad. His plane is landing right now.
+Eliška/f1: Dad? But Dad is sitting next to me. He’s eating soup!
+Bára/f2: What? That’s not possible. Is he wearing his brown hat?
+Eliška/f1: Yes, he is. And he’s laughing at you.
+Bára/f2: But he’s coming back from Italy today!
+Eliška/f1: No, he’s flying to Italy next Tuesday. Today we’re celebrating Mum’s birthday. Everybody is here.
+Bára/f2: Oh no. I’ve got the wrong day. And it’s snowing here, and all the taxis are leaving.
+Eliška/f1: Don’t worry. Uncle Petr is putting on his coat. He’s coming for you.
+Bára/f2: Thank you! What are you doing now?
+Eliška/f1: We’re ordering a big cake. But we aren’t cutting it without you.
+? Where is Bára? | at the airport | at a restaurant | at home | Kde je Bára? | You hear: “I’m standing at the airport.” | Uslyšíš „I’m standing at the airport“.
+? What is Dad doing? | eating soup | waiting for a plane | driving a car | Co dělá táta? | You hear: “He’s eating soup!” | Uslyšíš, že jí polévku.
+? When is Dad flying to Italy? | next Tuesday | today | tomorrow | Kdy letí táta do Itálie? | You hear: “he’s flying to Italy next Tuesday”. Here the present continuous is a plan. | Uslyšíš „next Tuesday“. Přítomný průběhový tu znamená plán.
+? What is the family celebrating? | Mum’s birthday | Dad’s holiday | Bára’s new job | Co rodina slaví? | You hear: “we’re celebrating Mum’s birthday”. | Uslyšíš, že slaví maminčiny narozeniny.
+? What is the weather like at the airport? | It is snowing. | It is raining. | It is sunny. | Jaké je na letišti počasí? | You hear: “it’s snowing here”. | Uslyšíš, že tam sněží.
+? Who is coming for Bára? | Uncle Petr | Dad | a taxi driver | Kdo pro Báru jede? | You hear: “Uncle Petr is putting on his coat. He’s coming for you.” | Uslyšíš, že pro ni jede strýc Petr.
+w land | come down to the ground (about a plane) | The plane is landing. | přistávat
+w wear | have clothes on your body | She is wearing a red coat. | mít na sobě
+w celebrate | do something nice for a special day | We are celebrating my birthday. | slavit
+w put on | start wearing | Put on your coat. | obléknout si
+w order | ask for food in a restaurant | We are ordering pizza. | objednávat
+ask: Call a friend. Say where you are, what you are doing and what you can see.
+
+# listen-gossip-b2 | B2 | Reported speech | What did he really say? | Co doopravdy řekl? | A message goes through three people in an office and comes out different.
+before: Did you ever play a game where you whisper a message to the next person? What happened to it?
+Radka/f1: Have you heard about Viktor? Simona told me that he was leaving the company.
+Tomáš/m1: Viktor? That’s strange. He told me yesterday that he loved working here.
+Radka/f1: Well, Simona said he had found a job in Vienna, and that he would be gone by the end of the month.
+Tomáš/m1: Did she hear it from him?
+Radka/f1: No, she said Pavel had told her in the kitchen.
+Tomáš/m1: Let’s ask Viktor. He’s over there. Viktor! Radka says you’re moving to Vienna.
+Viktor/m2: To Vienna? No! Who told you that?
+Radka/f1: Simona. She said Pavel had told her.
+Viktor/m2: Oh, I see. Pavel asked me what I was doing at the weekend. I said I was going to Vienna to buy a chair.
+Tomáš/m1: A chair?
+Viktor/m2: Yes, for my office at home. I told him that my old one was broken, and that I couldn’t sit on it any longer.
+Radka/f1: So you’re not leaving us?
+Viktor/m2: Of course not. But it’s funny. An hour ago the boss came to my desk. She asked me if I was happy here, and she offered me more money.
+Tomáš/m1: And what did you say?
+Viktor/m2: I said I would think about it.
+Radka/f1: Viktor! Please ask Pavel to say something about me too.
+? What did Simona tell Radka? | that Viktor was leaving | that Viktor was ill | that Viktor was the new boss | Co řekla Simona Radce? | You hear: “Simona told me that he was leaving the company.” | Uslyšíš, že Viktor prý odchází z firmy.
+? What had Viktor told Tomáš the day before? | that he loved his job | that he needed a holiday | that he hated the kitchen | Co řekl Viktor den předtím Tomášovi? | You hear: “He told me yesterday that he loved working here.” | Uslyšíš, že ho tu práce moc baví.
+? What did Pavel ask Viktor? | what he was doing at the weekend | where he lived | if he was happy | Na co se Pavel Viktora ptal? | You hear: “Pavel asked me what I was doing at the weekend.” | Uslyšíš, že se ptal na plány na víkend.
+? Why is Viktor going to Vienna? | to buy a chair | to start a job | to visit a friend | Proč jede Viktor do Vídně? | You hear: “I said I was going to Vienna to buy a chair.” | Uslyšíš, že si jede koupit židli.
+? What did the boss do? | She offered him more money. | She asked him to leave. | She bought him a chair. | Co udělala šéfová? | You hear: “She asked me if I was happy here, and she offered me more money.” | Uslyšíš, že mu nabídla víc peněz.
+? What does Radka want? | the same rumour about her | a trip to Vienna | a new desk | Co chce Radka? | You hear: “Please ask Pavel to say something about me too.” | Uslyšíš, že chce, aby Pavel řekl něco i o ní.
+w company | a business | She works for a small company. | firma
+w by the end of the month | not later than the last day of the month | Finish it by the end of the month. | do konce měsíce
+w not any longer | not now, but before yes | I can’t wait any longer. | už ne
+w offer | say you will give something | They offered me a job. | nabídnout
+w rumour | a story that people repeat, but it may not be true | It’s only a rumour. | fáma, drb
+ask: What did your boss, teacher or friend tell you this week? Report two sentences and one question.
+
+# listen-delay-b1 | B1 | Present perfect continuous | The parcel | Balík | Zdeněk has been waiting for a parcel for three days.
+before: Do you often order things online? What was the last thing you waited for?
+Operator/f2: Good afternoon, Fast Parcels. How can I help you?
+Zdeněk/m2: Hello. I’ve been waiting for a parcel since Monday. It’s Thursday today.
+Operator/f2: I’m sorry. Have you been checking the messages on your phone?
+Zdeněk/m2: Yes, I have. It has been saying “Your driver is near you” for three days!
+Operator/f2: That’s strange. Let me look. Have you been at home all the time?
+Zdeněk/m2: All the time! I haven’t left the house. I’ve been working from the kitchen, because I can see the street from there. I’ve been drinking coffee and looking out of the window.
+Operator/f2: I see. The driver says he has been ringing your bell every morning.
+Zdeněk/m2: My bell? Nobody has been ringing my bell. Wait a moment.
+Zdeněk/m2: Hello? You won’t believe this. My son has been playing with the bell. He has taken the battery out for his toy train.
+Operator/f2: So the driver has been standing at your door?
+Zdeněk/m2: It looks like it. How long has he been doing this job?
+Operator/f2: For twenty years. He says you make very nice coffee. He has been watching you through the window.
+? Since when has Zdeněk been waiting? | since Monday | since Thursday | since last week | Od kdy Zdeněk čeká? | You hear: “I’ve been waiting for a parcel since Monday.” | Uslyšíš „since Monday“.
+? What has the phone been saying? | that the driver is near | that the parcel is lost | that nobody is at home | Co telefon pořád hlásí? | You hear: “It has been saying ‘Your driver is near you’ for three days!” | Uslyšíš, že řidič je prý blízko.
+? Where has Zdeněk been working? | in the kitchen | in the office | in the garden | Kde Zdeněk pracuje? | You hear: “I’ve been working from the kitchen.” | Uslyšíš, že pracuje z kuchyně.
+? What has the driver been doing every morning? | ringing the bell | calling Zdeněk | leaving a letter | Co dělá řidič každé ráno? | You hear: “he has been ringing your bell every morning”. | Uslyšíš, že každé ráno zvoní.
+? Why didn’t Zdeněk hear anything? | The bell had no battery. | He was asleep. | The music was loud. | Proč Zdeněk nic neslyšel? | You hear: “He has taken the battery out for his toy train.” | Uslyšíš, že syn vyndal baterii do vláčku.
+? How long has the driver been doing his job? | for twenty years | for three days | for two years | Jak dlouho dělá řidič tuhle práci? | You hear: “For twenty years.” | Uslyšíš „For twenty years“.
+w parcel | a thing in a box that comes by post | A parcel came for you. | balík
+w check | look if something is new or right | Check your messages. | zkontrolovat
+w bell | a button at the door that makes a sound | Ring the bell, please. | zvonek
+w battery | it gives power to a toy or a phone | The battery is empty. | baterie
+w It looks like it. | probably yes | “Is he asleep?” “It looks like it.” | Vypadá to tak.
+ask: What have you been doing this week? Say three things that are still going on.
+
+# listen-lost-tourist-b1 | B1 | Polite questions | Could you tell me where I am? | Můžete mi říct, kde to jsem? | A tourist asks a woman in Prague for help.
+before: How do you ask a stranger for help in English?
+Tourist/m1: Excuse me, could you help me, please?
+Woman/f1: Of course. What do you need?
+Tourist/m1: Could you tell me where the castle is?
+Woman/f1: It’s up there, on the hill, behind you. You can’t miss it.
+Tourist/m1: Oh! I see. And do you know how long it takes to walk there?
+Woman/f1: About half an hour. Or you can take tram number twenty-two.
+Tourist/m1: Great. Can I ask where I can buy a ticket?
+Woman/f1: On the tram. You just need a card.
+Tourist/m1: Do you know if they take cash?
+Woman/f1: No, I’m afraid they don’t. Only cards.
+Tourist/m1: That’s a problem. I left my card at the hotel. Would you mind telling me how to get to Hotel Astra?
+Woman/f1: Not at all. Do you know what street it’s on?
+Tourist/m1: I’m afraid I don’t. I only know that there is a green door and a small bakery next to it.
+Woman/f1: A green door and a bakery? Turn around, please.
+Tourist/m1: Oh. I’m standing in front of it, aren’t I?
+Woman/f1: You are. And could you tell me something now? What do they have for breakfast there? I’ve always wanted to know.
+? Where is the castle? | on the hill | next to the hotel | on the other side of the river | Kde je hrad? | You hear: “It’s up there, on the hill, behind you.” | Uslyšíš, že je nahoře na kopci.
+? How long does the walk take? | about half an hour | about an hour | ten minutes | Jak dlouho to trvá pěšky? | You hear: “About half an hour.” | Uslyšíš „About half an hour“.
+? How can you pay on the tram? | only by card | only in cash | by card or in cash | Jak se dá v tramvaji platit? | He asks about cash. She says: “No, I’m afraid they don’t. Only cards.” | Na hotovost odpoví: ne, bohužel, jen kartou.
+? Where is his card? | at the hotel | in his pocket | on the tram | Kde má svou kartu? | You hear: “I left my card at the hotel.” | Uslyšíš, že ji nechal v hotelu.
+? What does he remember about the hotel? | a green door and a bakery | the name of the street | the number of the house | Co si o hotelu pamatuje? | You hear: “there is a green door and a small bakery next to it”. | Uslyšíš o zelených dveřích a malé pekárně.
+? Where are they standing? | in front of the hotel | in front of the castle | at the tram stop | Kde právě stojí? | You hear: “I’m standing in front of it, aren’t I?” “You are.” | Uslyšíš, že stojí přímo před hotelem.
+w You can’t miss it. | it is very easy to see | The church is big, you can’t miss it. | Nemůžete to minout.
+w cash | coins and paper money | I haven’t got any cash. | hotovost
+w I’m afraid … | a polite way to give bad news | I’m afraid we’re closed. | Bohužel…
+w Not at all. | a friendly answer to “Would you mind …?” | “Would you mind helping me?” “Not at all.” | Vůbec ne. Rád(a).
+w turn around | move so that you look the other way | Turn around and smile! | otočit se
+ask: You are a tourist in your own town. Ask three polite questions: Could you tell me …? Do you know if …? Would you mind …?

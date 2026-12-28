@@ -1,0 +1,56 @@
+/* Exercises and listenings written for the learning roads of the smaller grammar topics (28 Dec 2026).
+   Source: 1-exercises.txt and 2-listenings.txt here (edit only those). Run:  node tools/roads/build.js  then node tools/explain-build.js and the three builds in CLAUDE.md.
+   Writes practice/exercises-roads.js, practice/cz-tr-roads.js (Czech under the sentences) and tools/explain/16-roads.txt (the one-line reasons).
+   Exercise:  # name | type | level | topic | title | Czech title | instruction, then one line per question:
+     quiz    question | right | wrong | wrong | Czech | reason | Czech reason
+     gap     text with ___ | answer; answer | Czech | reason | Czech reason       (write: the same, with the sentence to change first)
+     circle  text with {right/wrong/wrong} | Czech | reason | Czech reason        order: the sentence | Czech | reason | Czech reason
+   Listening: # name | level | topic | title | Czech title | description, then before:, Name/voice: text, ? question (as quiz), w word | meaning | example | Czech, ask: */
+'use strict';
+const fs = require('fs'), path = require('path');
+const ROOT = path.resolve(__dirname, '../..'), read = (f) => fs.readFileSync(path.join(__dirname, f), 'utf8').split('\n');
+const out = {}, cz = {}, why = [], titles = {}, scripts = {};
+const die = (m) => { throw new Error('tools/roads: ' + m); };
+const cut = (l, n) => { const p = l.split(/\s*\|\s+|\s+\|\s*/).map((x) => x.trim()); if (p.length !== n || p.some((x) => !x)) die(`${n} fields expected, ${p.length} found: ${l}`); return p; };
+const tr = (en, cs) => { if (cz[en] && cz[en] !== cs) die('two Czech lines for: ' + en); cz[en] = cs; };
+const forms = (s) => s.split(/\s*;\s*/).flatMap((x) => (x.includes('’') ? [x, x.replace(/’/g, "'")] : [x])).filter((x, i, a) => a.indexOf(x) === i);
+let k = '', e = null;
+for (const l of read('1-exercises.txt')) {
+  if (!l.trim()) continue;
+  if (l.startsWith('# ')) {
+    const [name, type, level, topic, title, czTitle, ins] = cut(l.slice(2), 7); k = name; if (out[k]) die('twice: ' + k);
+    e = out[k] = { type, level, pack: topic, area: 'grammar', tags: ['grammar', topic.toLowerCase()], title, description: ins, instructions: ins, items: [] }; titles[title] = czTitle; continue;
+  }
+  const i = e.items.length; let it, c, w, v;
+  if (e.type === 'quiz') { const p = cut(l, 7); it = { q: p[0], options: p.slice(1, 4), answer: 0 }; [c, w, v] = p.slice(4); tr(p[0], c); }
+  else if (e.type === 'gap') { const p = cut(l, 5); it = { text: p[0], answer: forms(p[1]) }; [c, w, v] = p.slice(2); tr(p[0], c); }
+  else if (e.type === 'write') { const p = cut(l, 5); it = { prompt: p[0], answer: forms(p[1]) }; [c, w, v] = p.slice(2); tr(p[0], c); }
+  else if (e.type === 'circle') { const p = cut(l, 4); it = { text: p[0].replace(/\{([^}]+)\}/, (m, o) => '{' + o.split('/').join('|') + '}') }; if (!/\{[^|}]+\|/.test(it.text)) die('no choice in ' + l); [c, w, v] = p.slice(1); tr(it.text, c); }
+  else if (e.type === 'order') { const p = cut(l, 4); const [t, ...alt] = p[0].split(/\s*;\s*/); it = { text: t, ...(alt.length ? { alt } : {}), hint: p[1] }; [c, w, v] = p.slice(1); }
+  else die('type ' + e.type);
+  e.items.push(it); why.push([k, i, w, v].join('|'));
+}
+for (const l of read('2-listenings.txt')) {
+  if (!l.trim()) continue;
+  let m;
+  if (l.startsWith('# ')) {
+    const [name, level, topic, title, czTitle, desc] = cut(l.slice(2), 6); k = name; if (out[k]) die('twice: ' + k);
+    e = out[k] = { type: 'listen', level, pack: 'Listening: everyday situations', area: 'other', tags: ['listening', topic.toLowerCase()], title, description: desc, audio: `audio/${k}.mp3`, before: '', speakers: [], lines: [], items: [], words: [], ask: '' }; titles[title] = czTitle; scripts[k] = [];
+  } else if ((m = l.match(/^(before|ask): (.+)$/))) e[m[1]] = m[2];
+  else if (l.startsWith('? ')) { const p = cut(l.slice(2), 7); why.push([k, e.items.length, p[5], p[6]].join('|')); e.items.push({ q: p[0], options: p.slice(1, 4), answer: 0 }); tr(p[0], p[4]); }
+  else if (l.startsWith('w ')) e.words.push(cut(l.slice(2), 4));
+  else if ((m = l.match(/^(\S+)\/([fm]\d): (.+)$/))) { if (!e.speakers.includes(m[1])) e.speakers.push(m[1]); e.lines.push([m[1], m[3]]); scripts[k].push([m[2], m[3]]); }
+  else die('what is this: ' + l);
+}
+/* a quoted piece in a reason of a listening must be in the recording, word for word */
+const flat = (s) => s.toLowerCase().replace(/[^a-z0-9’' ]+/g, ' ').replace(/['’]/g, '').replace(/\s+/g, ' ').trim();
+for (const x of why) { const [n, , w] = x.split('|'); if (out[n].type !== 'listen') continue; const all = flat(out[n].lines.map((y) => y[1]).join(' ')); for (const q of w.matchAll(/“([^”]+)”/g)) if (!/^Would you mind/.test(q[1]) && !all.includes(flat(q[1]))) die(`${n}: not in the recording: ${q[1]}`); }
+module.exports = { scripts };
+if (require.main === module) {
+  const W = (f, s) => fs.writeFileSync(path.join(ROOT, f), s);
+  W('practice/exercises-roads.js', '/* GENERATED by tools/roads/build.js from the text files next to it. Do not edit by hand. */\n(function () {\nconst ADD = ' + JSON.stringify(out, null, 1) + ';\nObject.assign(window.EXERCISES, ADD);\n})();\n');
+  W('practice/cz-tr-roads.js', '/* GENERATED by tools/roads/build.js. Czech lines of its exercises. Loads after the other cz-tr files and adds to them. */\nwindow.CZ_TR = Object.assign(window.CZ_TR || {}, ' + JSON.stringify(cz, null, 1) + ');\n');
+  W('tools/explain/16-roads.txt', why.join('\n') + '\n');
+  W('assets/cz-ui-roads.js', '/* GENERATED by tools/roads/build.js: Czech titles of its exercises */\n(window.LF_CZ_D = window.LF_CZ_D || []).push(' + JSON.stringify(titles) + ');\n');
+  console.log(Object.keys(out).length, 'exercises,', why.length, 'reasons,', Object.keys(cz).length, 'Czech lines');
+}
