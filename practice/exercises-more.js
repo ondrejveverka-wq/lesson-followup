@@ -228,7 +228,7 @@ more('articles-gap', [
 ]);
 more('much-many-gap', [
   { text: 'How ___ sisters has your mum got?', answer: ['many'] },
-  { text: "Sorry, there aren't ___ tickets left for tonight.", answer: ['any'] },
+  { text: "Sorry, there aren't ___ tickets left for tonight.", answer: ['any', 'many'] },
   { text: "I'm thirsty. Can you buy ___ juice, please?", answer: ['some'] },
 ]);
 more('freq-gap', [

@@ -72,6 +72,24 @@
     });
     var top = el('div', 'acc-top'); top.append(c.firstChild, seg); c.append(top, body); paint(); return c;
   }
+  /* the learning roads (practice/road.js): only for somebody who has started one */
+  function roads() {
+    var o = {}; ls('lf-done', []).forEach(function (x) { var m = String(x).match(/^road-(.+)-(start|read|p2|p3|done)\|(.+)$/); if (m) { o[m[1]] = o[m[1]] || {}; if (!o[m[1]][m[2]] || m[3] < o[m[1]][m[2]]) o[m[1]][m[2]] = m[3]; } });
+    var ks = Object.keys(o).filter(function (k) { return o[k].start; }); if (!ks.length) return null;
+    var c = card('', 'My topics'), box = el('div', 'acc-hw'); c.append(box);
+    ks.forEach(function (k) {
+      var s = o[k], name = k.replace(/-/g, ' '), from = s.p3 || s.p2, open = from ? new Date(from + 'T12:00:00').getTime() + (s.p3 ? 3 : 2) * 864e5 : 0, now = !open || dkey(open) <= dkey(Date.now()), d = new Date(open);
+      var r = el('div', 'acc-hwr'), t = el('div', 'acc-hwt'), day = d.getDate() + '. ' + (d.getMonth() + 1) + '.';
+      t.append(el('b', '', name.charAt(0).toUpperCase() + name.slice(1)));
+      if (s.done) t.append(el('small', '', 'Topic completed'), cz('', 'Téma máš hotové'));
+      else if (!open) t.append(el('small', '', 'You are on the road'), cz('', 'Jsi na cestě'));
+      else if (now) t.append(el('small', '', 'Two short exercises are ready'), cz('', 'Čekají na tebe dvě krátká cvičení'));
+      else t.append(el('small', '', 'Two short exercises open on ' + d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })), cz('', 'Dvě krátká cvičení se otevřou ' + day));
+      r.append(t); if (s.done) r.append(el('span', 'acc-ok', 'Completed'));
+      var a = el('a', 'acc-go' + (s.done || !now ? ' alt' : ''), s.done || !now ? 'Open' : 'Continue'); a.href = 'topic-' + k + '.html#road'; r.append(a); box.append(r);
+    });
+    return c;
+  }
   function homework() {
     var c = card('', 'Homework from your teacher'); c.id = 'homework'; var box = el('div', 'acc-hw'); c.append(box);
     function paint() {
@@ -109,6 +127,7 @@
     root.textContent = ''; head();
     if (!(window.lfSync && window.lfSync.signedIn())) signin();
     root.append(streak()); var u = unfinished(); if (u) root.append(u);
+    var rd = roads(); if (rd) root.append(rd);
     root.append(tiles(), chart(), homework(), settings());
     if (location.hash === '#homework') setTimeout(function () { var h = document.getElementById('homework'); h && h.scrollIntoView(); }, 300);
   }

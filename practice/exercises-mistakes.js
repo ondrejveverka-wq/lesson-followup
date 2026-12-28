@@ -430,8 +430,7 @@ const ADD = {
    {
     "prompt": "She drinks many coffee.",
     "answer": [
-     "She drinks a lot of coffee.",
-     "She drinks much coffee."
+     "She drinks a lot of coffee."
     ]
    },
    {

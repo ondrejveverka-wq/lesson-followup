@@ -25,6 +25,7 @@ module.exports = {
 Facts are checked in two rounds against different sources (a grammar book, then Cambridge, Oxford or the British Council). Own wording only.
 After a change: `ONLY=used-to node tools/seo/worksheet.js`, then the three builds in CLAUDE.md.
 
+`chart` also gets `plainTbl`: the same table, but the first column is an example, not a bold label.
 ## Articles as plain text (`NAME.txt`)
 
 Topics that are not grammar are written as plain text. `_text.js` turns them into the page; the build stops when a link is wrong or fewer than three exercises are linked. English comes first, Czech after ` ~ ` (in headings and questions after ` || `).
