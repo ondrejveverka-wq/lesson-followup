@@ -87,6 +87,16 @@ for (const u of urls) {
   if (c && c[1] !== u) say(`sitemap address ${u} says its real address is ${c[1]}`);
 }
 
+/* 5. levels: one level or two neighbours ("B1", "A2-B1"), never "A1-C1" */
+{
+  const { LEVELS, isWide } = require('./seo/levels.js'), wide = (what, l) => { if (isWide(l)) say(`${what}: the level "${l}" is too wide, give one level or two neighbours`); };
+  for (const [k, e] of Object.entries(EX)) { if (e.level && !LEVELS.includes(e.level)) say(`exercise ${k}: the level "${e.level}" is not one of ${LEVELS.join(', ')}`); wide('exercise ' + k, e.title); }
+  for (const m of read(path.join(ROOT, 'digital/catalog.js')).matchAll(/slug: "([^"]+)".*?level: "([^"]+)"/g)) wide('digital lesson ' + m[1], m[2]);
+  for (const m of fs.readdirSync(path.join(ROOT, 'digital/lessons')).filter((f) => f.endsWith('.js'))) { const l = read(path.join(ROOT, 'digital/lessons', m)).match(/^\s*"?level"?: ?"([^"]+)"/m); if (l) wide('digital/lessons/' + m, l[1]); }
+  for (const [k, v] of Object.entries(JSON.parse(read(path.join(ROOT, 'assets/worksheets/manifest.json'))))) wide('worksheet ' + k, v.level);
+  for (const [k, v] of Object.entries(JSON.parse(read(path.join(ROOT, 'tools/seo/topic-levels.json'))))) wide('topic ' + k, v.length > 1 ? v[0] + '-' + v[v.length - 1] : v[0]);
+}
+
 bad.forEach((b) => console.log('PROBLEM', b));
 console.log(`${files.filter((x) => x.endsWith('.html')).length} pages, ${links} links, ${js.length} scripts, ${Object.keys(EX).length} exercises, ${urls.length} sitemap addresses: ${bad.length ? bad.length + ' problems' : 'all fine'}`);
 process.exit(bad.length ? 1 : 0);

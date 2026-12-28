@@ -12,6 +12,7 @@ wg: Nobody knows ___ they danced. | why | A2
 wg: Is it a ___ story, or did you make it up? | true | A2
 wg: The train left twenty seconds ___, not late. | early | A1
 wg: He ___ away with the money. | ran | B1
+wg: The plan was good, but something went ___. | wrong | B1
 wsskip: .*
 see: Short stories; Listening: everyday situations; Past simple
 src: Cambridge Dictionary, British Council LearnEnglish

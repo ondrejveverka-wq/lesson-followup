@@ -26,6 +26,7 @@ for (const s of [...playTpl.matchAll(/<script src="(exercises[^"?]*\.js)/g)].map
 const EX = ctx.window.EXERCISES;
 const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', flip: 'Flip cards', wheel: 'Spin the wheel', sort: 'Sorting', order: 'Word order', memory: 'Memory game', speak: 'Speaking', circle: 'Choose the right form', write: 'Write the sentence', dialogue: 'Conversation', listen: 'Listening', spell: 'Listen and write', drill: 'Word drill', story: 'Reading' };
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+const { band } = require('./levels.js'); /* one level or two neighbours for a topic, never A1 to C1 */
 const LEVEL_NAME = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper-intermediate', C1: 'advanced' };
 const slugs = Object.keys(EX).filter((k) => /^[a-z0-9-]+$/.test(k) && !/^ai-/.test(k) && TYPES[EX[k].type]);
 /* a small list for the teacher page ("Give homework": search, filter, preview): id, title, level, type, pack, short description */
@@ -154,7 +155,7 @@ const levelFile = (L) => (LEVELS.includes(L) ? `level-${L.toLowerCase()}.html` :
 const typeFile = (t) => (slugs.filter((k) => EX[k].type === t).length >= 5 ? `type-${slugify(TYPES[t])}.html` : '');
 /* a short plain-English rule for the main grammar topics: shown on the exercise page and the topic page, and the sentence a search engine or chatbot can quote */
 const TOPIC_INTRO = {
-  'Accounting': 'English for students of accounting, from A2 to B2: the words of the first lectures (assets, liabilities, debit, credit, journal, ledger), double-entry bookkeeping, trial balance, financial statements, accruals and depreciation, plus study situations such as seminars, assignments, oral exams and an internship. The pack has gap fills, multiple choice, matching, dialogues, short stories to read and listening exercises with questions.',
+  'Accounting': 'English for students of accounting: the words of the first lectures (assets, liabilities, debit, credit, journal, ledger), double-entry bookkeeping, trial balance, financial statements, accruals and depreciation, plus study situations such as seminars, assignments, oral exams and an internship. The pack has gap fills, multiple choice, matching, dialogues, short stories to read and listening exercises with questions.',
   'Present perfect': 'The present perfect (have / has + past participle) links the past to now. We use it for life experience (I have been to Italy), for something that started in the past and continues (I have lived here for ten years) and for finished actions with a result now (I have lost my keys). We do not use it with a finished time such as yesterday or in 2019: there we use the past simple.',
   'Present perfect continuous': 'The present perfect continuous (have / has been + -ing) shows an activity that started in the past and is still going on or has just stopped, and it stresses how long: I have been waiting for an hour.',
   'Past continuous': 'The past continuous (was / were + -ing) describes an action that was in progress at a moment in the past, or a longer background action interrupted by a shorter one: I was cooking when the phone rang.',
@@ -449,12 +450,17 @@ ${listHtml}</main>`)
 
 /* ---------- 3b. hub pages: one page per level, per exercise type and per topic, for searches like "A2 gap fill exercises" ---------- */
 const HUBS = [];
+/* the levels of a topic: set by hand, or the level of its digital lesson, or worked out from its exercises */
+const TOPIC_BAND = { 'B1 Preliminary: exam practice': ['B1'], 'Passive voice': ['B1', 'B2'], 'The Overlooked Story of America': ['B1', 'B2'], 'How often? (late, delayed, cancelled)': ['A1', 'A2'], 'Present perfect continuous': ['B1'] };
+const bandArr = (p) => { if (TOPIC_BAND[p]) return TOPIC_BAND[p]; const L = DIG.find((x) => plain(x.title) === p), m = L && String(L.level).match(/[ABC][12]/g); return m || band(topicGroups[p].map((k) => EX[k].level)); };
+const bandOf = (p, sep) => bandArr(p).join(sep || ' to ');
+W('tools/seo/topic-levels.json', JSON.stringify(Object.fromEntries(Object.keys(topicGroups).filter(topicFile).sort().map((p) => [p, bandArr(p)]).filter((x) => x[1].length)), null, 0).replace(/\],/g, '],\n') + '\n'); /* worksheet.js takes the levels from here */
 LEVELS.forEach((L) => { const ks = slugs.filter((k) => EX[k].level === L); if (ks.length >= 3) HUBS.push({ file: `level-${L.toLowerCase()}.html`, h1: `Free ${L} English exercises (${LEVEL_NAME[L]})`, name: `${L} English exercises`, keys: ks,
   title: `${ks.length} free ${L} English exercises (${LEVEL_NAME[L]}) · Lesson Follow Up`, desc: `${ks.length} free interactive ${L} (${LEVEL_NAME[L]}) English exercises for adults: grammar, vocabulary, listening and speaking. No login, works on a phone.` }); });
 Object.keys(TYPES).forEach((t) => { const ks = slugs.filter((k) => EX[k].type === t); if (ks.length >= 5) HUBS.push({ file: `type-${slugify(TYPES[t])}.html`, h1: `Free English exercises: ${TYPES[t].toLowerCase()}`, name: `${TYPES[t]} exercises`, keys: ks,
-  title: `${ks.length} free English ${TYPES[t].toLowerCase()} exercises, A1 to C1 · Lesson Follow Up`, desc: `${ks.length} free interactive English ${TYPES[t].toLowerCase()} exercises for adult learners, A1 to C1. No login, works on a phone.` }); });
+  title: `${ks.length} free English ${TYPES[t].toLowerCase()} exercises · Lesson Follow Up`, desc: `${ks.length} free interactive English ${TYPES[t].toLowerCase()} exercises for adult learners, sorted by level. No login, works on a phone.` }); });
 Object.keys(topicGroups).forEach((p) => { const ks = topicGroups[p], f = topicFile(p), g = GRAMMAR_TOPICS.has(p); if (f) HUBS.push({ file: f, h1: g ? `${p} exercises` : `Free English exercises: ${p}`, name: `${p} exercises`, keys: ks, intro: TOPIC_INTRO[p] || '',
-  title: g ? `${p} exercises: ${ks.length} free, A1 to C1 \u00b7 Lesson Follow Up` : `${p}: ${ks.length} free English exercises \u00b7 Lesson Follow Up`, desc: g ? `${ks.length} free ${p.toLowerCase()} exercises for learners and teachers, with a short rule. No login, works on a phone.` : `${ks.length} free interactive English exercises on ${p}, for adult learners. No login, works on a phone.` }); });
+  title: g ? `${p} exercises: ${ks.length} free, ${bandOf(p)} \u00b7 Lesson Follow Up` : `${p}: ${ks.length} free English exercises \u00b7 Lesson Follow Up`, desc: g ? `${ks.length} free ${p.toLowerCase()} exercises for learners and teachers, with a short rule. No login, works on a phone.` : `${ks.length} free interactive English exercises on ${p}, for adult learners. No login, works on a phone.` }); });
 const browse = `<p class="jump">Browse by: ${LEVELS.filter((L) => HUBS.some((h) => h.file === 'level-' + L.toLowerCase() + '.html')).map((L) => `<a href="level-${L.toLowerCase()}.html">${L} exercises</a>`).join('')}${HUBS.filter((h) => /^type-/.test(h.file)).map((h) => `<a href="${h.file}">${esc(h.name)}</a>`).join('')}</p>`;
 W('practice/all.html', allPage.replace('<p class="jump">', browse + '\n<p class="jump">'));
 
@@ -957,13 +963,13 @@ for (const H of HUBS) {
   const words = explained ? plain(String(TOPIC_CHART[topicName] + (TOPIC_OWN[topicName] || '') + (FQ ? FQ.q.flat().join(' ') : '')).replace(/<style>[\s\S]*?<\/style>|<span class="lfcz"[^>]*>[\s\S]*?<\/span>/g, ' ').replace(/</g, ' <')).split(/\s+/).length : 0;
   const readMin = Math.max(2, Math.round(words / 130)); /* learners read slower than the usual 200 words a minute */
   if (explained) READ[topicName] = readMin;
-  const lv = LEVELS.filter((L) => H.keys.some((k) => EX[k].level === L)), lvText = lv.length > 1 ? `${lv[0]} to ${lv[lv.length - 1]}` : lv[0];
+  const lvText = topicGroups[topicName] ? bandOf(topicName) : '';
   const byHtml = explained ? `<p class="art-by"><a href="#rule"><b>${readMin} min read</b></a><span>${H.keys.length} exercises</span><span>${lvText}</span></p>` : '';
   const srcHtml = T ? `<p class="art-src"><b>Look it up yourself:</b> ${T.src.map(([n, u]) => `<a href="${u}" rel="noopener" target="_blank">${esc(n)}</a>`).join(', ')}. Found a mistake? <a href="about.html">Tell me</a>.</p>` : '';
   const nextHtml = explained ? `<!--read-next:${topicName}-->` : '';
   const hubTitle = T ? `${topicName} (${czN.toLowerCase()}): ${T.title} \u00b7 Lesson Follow Up` : tens && TOPIC_CHART[topicName] ? `${topicName} \u2013 cvi\u010den\u00ed (${czN.toLowerCase()}) \u00b7 rules, chart, worksheet \u00b7 Lesson Follow Up` : tens ? `${topicName} (${czN}): rules and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
   const hubH1 = T ? `${topicName} (${czN})` : tens ? `${H.h1} (${czN})` : H.h1;
-  const hubDesc = T ? cut(T.intro, 158) : tens ? `${topicName} (${czN}): the rule, ${TOPIC_CHART[topicName] ? 'a chart, ' : ''}${hasWs ? 'a free worksheet picture and ' : ''}${H.keys.length} interactive exercises from A1 to C1, with Czech help. Free, no login.` : H.desc;
+  const hubDesc = T ? cut(T.intro, 158) : tens ? `${topicName} (${czN}): the rule, ${TOPIC_CHART[topicName] ? 'a chart, ' : ''}${hasWs ? 'a free worksheet picture and ' : ''}${H.keys.length} interactive exercises, ${bandOf(topicName)}, with Czech help. Free, no login.` : H.desc;
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: hubTitle, desc: hubDesc, url, image: SITE + (fs.existsSync(path.join(ROOT, 'assets/og', H.file.replace('.html', '.png'))) ? '/assets/og/' + H.file.replace('.html', '.png') : '/assets/og-practice.png'), ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33!important;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' + (explained ? '\n<link rel="stylesheet" href="article.css?v=0">' : '') }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${T ? `${esc(topicName)}<small class="art-cz">${esc(czN)}</small>` : esc(hubH1)}</h1>${T ? `<p class="art-tag">${esc(T.title)}</p>` : ''}${byHtml}
@@ -1123,7 +1129,7 @@ html:not(.zz) body[data-sec] main.tp .tp-nav{flex-wrap:nowrap;overflow-x:auto;ma
   /* the library: one shelf per theme, every book with its question, reading time and number of exercises */
   const known = new Set([...TOPIC_SECTIONS.flatMap((g) => g[2]), ...SHELVES.flatMap((x) => x[4])]);
   const others = Object.keys(topicGroups).filter((n) => !known.has(n) && topicFile(n)).sort((a, b) => a.localeCompare(b));
-  const lvls = (n) => { const ls = LEVELS.filter((L) => topicGroups[n].some((k) => EX[k].level === L)); return ls.length > 1 ? `${ls[0]}\u2013${ls[ls.length - 1]}` : ls[0] || ''; };
+  const lvls = (n) => bandOf(n, '\u2013');
   const line = (n) => { if ((ART[n] || {}).title) return ART[n].title; const full = TOPIC_INTRO[n] || '', first = full.split(/(?<=\.)\s/)[0]; return cut(first.length < 60 ? full : first, 100); };
   const item = (n) => `<li data-n="${esc([n, CZ_NAME[n] || '', (ART[n] || {}).title || ''].join(' ').toLowerCase())}"><a href="${topicFile(n)}"><span class="pic">${galArt(n, kindOf(n))}${lvls(n) ? `<span class="badge">${lvls(n)}</span>` : ''}</span><span class="cap"><span class="nm">${esc(n)}</span>${CZ_NAME[n] ? czs(esc(CZ_NAME[n])) : ''}${line(n) ? `<span class="ds${(ART[n] || {}).title ? ' tt' : ''}">${esc(line(n))}</span>` : ''}<span class="mt">${READ[n] ? `${READ[n]} min read \u00b7 ` : ''}${topicGroups[n].length} exercises</span></span></a></li>`;
   /* a topic with an article comes before one that has only exercises */
@@ -1178,7 +1184,7 @@ ${secs.join('\n')}
     hcard('search', `${TOPIC_COUNT} topics`, `${TOPIC_COUNT} témat`, 'Each page starts with the rule. Or press "Pick an exercise for me".', 'Každá stránka začíná pravidlem. Nebo stiskněte „Pick an exercise for me“.', 'topics.html'),
     hcard('circle', 'Find your level', 'Zjistěte úroveň', 'A short test that adapts to you. Quick or accurate, A1 to C1.', 'Krátký test, který se vám přizpůsobí. Rychlý nebo přesný, A1 až C1.', 'level.html'),
     hcard('tablet', `${DIG.length} whole lessons`, `${DIG.length} celých lekcí`, 'Look like the PDF, but you click, drag and listen.', 'Vypadají jako PDF, ale klikáte, přetahujete a posloucháte.', '../digital/index.html'),
-    hcard('book', 'Stories and listening', 'Příběhy a poslech', 'Tap a word to see its meaning. Real voices, A1 to C1.', 'Klepněte na slovo a uvidíte význam. Skutečné hlasy, A1 až C1.'),
+    hcard('book', 'Stories and listening', 'Příběhy a poslech', 'Tap a word to see its meaning. Real voices, easy to hard.', 'Klepněte na slovo a uvidíte význam. Skutečné hlasy, od lehkých po těžké.'),
     hcard('abc', 'Spelling and speaking', 'Pravopis a mluvení', 'Write what you hear: words, numbers, licence plates. Answer out loud.', 'Pište, co slyšíte: slova, čísla, SPZ. Odpovídejte nahlas.'),
     hcard('czech', 'Czech help', 'Česká nápověda', 'Czech under the English, on or off. Not every sentence yet.', 'Česky pod angličtinou, zapnete nebo vypnete. Zatím ne každá věta.'),
     hcard('stamp', 'Coffee card and streak', 'Kávová kartička a série', 'A bean for every exercise you finish. Saved in your browser.', 'Zrnko za každé dokončené cvičení. Ukládá se v prohlížeči.'),

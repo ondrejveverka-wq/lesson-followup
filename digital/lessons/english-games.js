@@ -3,7 +3,7 @@ window.LESSONS = window.LESSONS || {};
 window.LESSONS["english-games"] = {
  "title": "English Games",
  "sub": "Four no-prep games: Categories, Hangman, Famous Person, Two Truths One Lie.",
- "level": "A2-B2",
+ "level": "A2-B1",
  "topic": "Speaking + vocabulary · games",
  "minutes": "5-30 per game",
  "summary": "Four classic games set up properly for an English lesson: rules in English, scoring, level sets, spelling aloud, is / does / did questions and game vocabulary.",

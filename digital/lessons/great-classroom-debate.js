@@ -3,7 +3,7 @@ window.LESSONS = window.LESSONS || {};
 window.LESSONS["great-classroom-debate"] = {
  "title": "The Great Classroom Debate",
  "sub": "Defend a side. Answer a real opponent. English only.",
- "level": "A2-B2",
+ "level": "B1-B2",
  "topic": "Speaking · debate · polite disagreement",
  "minutes": "one topic per lesson",
  "summary": "Nine polarising topics, from zoos to homework. Learn the polite-disagreement toolkit, defend a side, answer a real opponent with 'react, then add' and close to an exact time.",

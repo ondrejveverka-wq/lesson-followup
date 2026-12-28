@@ -12,6 +12,8 @@ wg: The heating in my room doesn’t ___. | work | A2
 wg: Did you say fifteen ___ fifty? | or | A1
 wg: Would you like anything to ___? Water, please. | drink | A1
 wg: Can I have the ___, please? We’d like to pay. | bill | A2
+wg: I’m looking ___ a blue jacket. | for | A2
+wg: We are sorry for the ___. The train will be 20 minutes late. | delay | B1
 wsskip: .*
 see: At the doctor and in hospital; Hotel stay; Shopping
 src: Cambridge Dictionary, British Council LearnEnglish
