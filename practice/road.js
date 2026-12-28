@@ -163,7 +163,7 @@
     else if (s.at === 'wait') {
       w = sayDay(s.on);
       c.append(s.p3 ? both('p', 'rdk', 'First repeat done', 'První opakování máš hotové') : both('p', 'rdk', 'Done for today', 'Pro dnešek hotovo'), both('h3', '', 'Come back on ' + w[0], 'Vrať se ' + w[1]), both('p', 'rdm', 'Two short exercises wait for you here. Repeating on a later day helps you remember.', 'Budou tu na tebe čekat dvě krátká cvičení. Když si to zopakuješ jindy, líp si to zapamatuješ.'));
-      if (!s.p3) c.append(mailForm(s));
+      if (!s.p3 && R.mail) c.append(mailForm(s));
       var a = el('div', 'rdacct'); c.append(a); account(a, both('p', 'rdm', 'Do you want to find this road on your other devices too? Log in with Google. It is free.', 'Chceš cestu najít i na dalších zařízeních? Přihlas se přes Google. Je to zdarma.'));
       var l = el('a', 'rdalt', 'Choose another topic'); l.href = 'topics.html'; c.append(l);
     } else { w = sayDay(s.done); c.append(both('p', 'rdk', 'Finished on ' + w[0], 'Dokončeno ' + w[1]), both('h3', '', 'Topic completed', 'Téma máš hotové'), both('p', 'rdm', 'You have finished ' + R.t + ': ' + NUM11 + ' exercises and the explanation, on three different days.', 'Máš za sebou ' + NUM11 + ' cvičení i vysvětlení, ve třech různých dnech.'), button('Choose a new topic', 'topics.html')); }
