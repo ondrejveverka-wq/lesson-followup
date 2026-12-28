@@ -1,0 +1,337 @@
+# beyond-christmas
+1.2|1|The clues are “pine branches” and “on her front door”: it's a ring of leaves for a door.|Napovídá „pine branches“ a „on her front door“: je to kruh z větviček na dveře.
+1.2|2|The clue is “a little door … every morning in December”: it counts the days to Christmas.|Napovídá „a little door … every morning in December“: odpočítává dny do Vánoc.
+1.2|3|The clue is “baby Jesus, Mary and Joseph”: small figures that show his birth.|Napovídá „baby Jesus, Mary and Joseph“: figurky, které ukazují jeho narození.
+1.2|4|You sing it, and it's a Christmas song.|Zpívá se a je to vánoční píseň.
+1.2|5|You put them around the tree before it gets dark, so they give light.|Dávají se na stromek, než se setmí, takže svítí.
+1.2|6|You build a house from it and put icing on it: it's a cake with spices.|Staví se z něj domeček a zdobí se polevou: je to pečivo s kořením.
+1.2|7|Santa leaves small presents in it. It looks like a big sock.|Santa do ní dává drobné dárky. Vypadá jako velká ponožka.
+1.2|8|The sentence says it: a drink made from milk, eggs and sugar. The word starts with egg.|Věta to říká: nápoj z mléka, vajec a cukru. Slovo začíná egg.
+1.3|1|A wreath is a ring of branches, and a front door is its usual place.|Wreath je kruh z větviček a na vstupní dveře patří.
+1.3|2|That is how an advent calendar works: one little door for each day.|Tak adventní kalendář funguje: jedno okénko na každý den.
+1.3|6|It's an old custom: two people under the mistletoe kiss.|Je to starý zvyk: dva lidé pod jmelím se políbí.
+1.3|8|Fairy lights are small electric lights on a string, made for a tree.|Fairy lights jsou malá elektrická světýlka na šňůře, přesně na stromek.
+2.5|0|You hear: “It lasts eight nights”.|Slyšíš: „It lasts eight nights“.
+2.5|1|You hear: “a small group of fighters won back their temple in Jerusalem”.|Slyšíš: „a small group of fighters won back their temple in Jerusalem“.
+2.5|2|You hear: “They found oil for just one day, but the lamp kept burning for eight.”|Slyšíš: „They found oil for just one day, but the lamp kept burning for eight.“
+2.5|3|You hear: “They eat food fried in oil, like potato pancakes and jelly doughnuts”.|Slyšíš: „They eat food fried in oil, like potato pancakes and jelly doughnuts“.
+2.7|0|You hear: “This festival lasts five days, usually in October or November.”|Slyšíš: „This festival lasts five days, usually in October or November.“
+2.7|1|You hear: “to welcome Lakshmi, the goddess of wealth”.|Slyšíš: „to welcome Lakshmi, the goddess of wealth“.
+2.7|2|You hear: “colourful patterns on the floor with coloured powder or rice flour”.|Slyšíš: „colourful patterns on the floor with coloured powder or rice flour“.
+2.7|3|You hear: “it remembers Prince Rama coming home” and “Sikhs and Jains celebrate it too”.|Slyšíš: „it remembers Prince Rama coming home“ a „Sikhs and Jains celebrate it too“.
+2.9|0|You hear: “For one whole month” and “between sunrise and sunset”.|Slyšíš: „For one whole month“ a „between sunrise and sunset“.
+2.9|1|You hear: “someone searches the sky for the new moon. If it appears, the fast is over”.|Slyšíš: „someone searches the sky for the new moon. If it appears, the fast is over“.
+2.9|2|You hear: “must give food or money to people in need, so that everyone can celebrate”.|Slyšíš: „must give food or money to people in need, so that everyone can celebrate“.
+2.9|3|You hear: “nicknamed the Sugar Feast” and “a short phrase that means “blessed festival””.|Slyšíš: „nicknamed the Sugar Feast“ a „a short phrase that means “blessed festival”“.
+2.11|0|You hear: “only about one person in a hundred is Christian”.|Slyšíš: „only about one person in a hundred is Christian“.
+2.11|1|You hear: “one hundred and eight times, once for each human desire that can cause suffering”.|Slyšíš: „one hundred and eight times, once for each human desire that can cause suffering“.
+2.11|2|You hear: “children receive money in decorated envelopes”.|Slyšíš: „children receive money in decorated envelopes“.
+2.11|3|You hear: “it's a date night, with strawberry cake and fried chicken”.|Slyšíš: „it's a date night, with strawberry cake and fried chicken“.
+# art-crime
+0.2|0|You hear: “Hermann Göring was a German politician.”|Slyšíš: „Hermann Göring was a German politician.“
+0.2|1|You hear: “Johannes Vermeer was a Dutch painter from the town of Delft.”|Slyšíš: „Johannes Vermeer was a Dutch painter from the town of Delft.“
+0.2|2|You hear: “Han van Meegeren was a famous Dutch painter, well known in the twentieth century.”|Slyšíš: „Han van Meegeren was a famous Dutch painter, well known in the twentieth century.“
+0.2|3|You hear: “Austria is a country in the middle of Europe.”|Slyšíš: „Austria is a country in the middle of Europe.“
+0.2|4|You hear: “Rotterdam is a big port city, famous for its harbour.”|Slyšíš: „Rotterdam is a big port city, famous for its harbour.“
+0.2|5|You hear: “The Netherlands is a country in Europe, famous for its painters.”|Slyšíš: „The Netherlands is a country in Europe, famous for its painters.“
+0.3|0|A mine is a place under the ground: a coal mine, a gold mine, a salt mine.|Mine je důl, místo pod zemí: a coal mine, a gold mine, a salt mine.
+0.3|1|Dutch is the adjective for the Netherlands. The German word Deutsch looks similar but means German.|Dutch je přídavné jméno k Nizozemsku. Německé Deutsch vypadá podobně, ale znamená německý.
+0.3|2|Think of pirates and gold: a treasure is worth a lot.|Mysli na piráty a zlato: poklad má velkou cenu.
+0.3|3|Authority is official power, and the authorities are the people who have it.|Authority je úřední moc a the authorities jsou lidé, kteří ji mají: úřady.
+0.3|4|A traitor turns against their own country. It's stronger than a liar.|Traitor se obrátí proti vlastní zemi: zrádce. Je to silnější slovo než lhář.
+0.3|5|To forge means to make a false copy of a painting, a document or money.|Forge znamená padělat: obraz, dokument nebo peníze.
+0.3|6|Revenge comes after somebody hurts you: you want to hurt them back.|Pomsta přichází, když ti někdo ublíží: chceš mu to vrátit.
+0.3|7|A fake is the opposite of the real thing: a fake passport, a fake Vermeer.|Fake je opak pravé věci: a fake passport, a fake Vermeer.
+0.5|0|@notice
+0.5|1|@suspect
+0.5|2|@findout
+0.5|3|@discover
+0.5|4|@realise
+0.8|0|You hear: “Allied soldiers discover a huge collection of hidden art.”|Slyšíš: „Allied soldiers discover a huge collection of hidden art.“
+0.8|1|You hear: “they notice that this painting isn't on it”.|Slyšíš: „they notice that this painting isn't on it“.
+0.8|2|You hear: “from the banker, they find out who sold it”.|Slyšíš: „from the banker, they find out who sold it“.
+0.10|0|You hear: “The Dutch authorities suspect Van Meegeren of helping the enemy.”|Slyšíš: „The Dutch authorities suspect Van Meegeren of helping the enemy.“
+0.12|0|You hear: “in the paint, the scientists discover Bakelite”.|Slyšíš: „in the paint, the scientists discover Bakelite“.
+0.12|1|You hear: “The scientists also noticed a problem with the cracks.”|Slyšíš: „The scientists also noticed a problem with the cracks.“
+0.14|0|You hear: “In the end, everyone realises the truth”.|Slyšíš: „In the end, everyone realises the truth“.
+0.18|1|@discover
+0.18|2,6|@notice
+0.18|3,7|@findout
+0.18|4,8|@suspect
+0.18|5|@realise
+1.4|0,3,5|@must
+1.4|2,6|@canth
+1.4|*|@might
+2.0|1|@notice
+2.0|2|“But I couldn't prove it” is the clue. Suspect means you have no proof.|Napovídá „but I couldn't prove it“. Suspect znamená, že nemáš důkaz.
+2.0|3|“From a friend” is the clue: you learn a fact from somebody.|Napovídá „from a friend“: fakt se od někoho dozvíš.
+2.0|4,6|@discover
+2.0|5|@realise
+2.0|7|You look at the app and see it (notice) or suddenly understand it (realise). Both fit.|Podíváš se do aplikace a všimneš si toho (notice), nebo ti to dojde (realise). Sedí obojí.
+2.0|8|@findout
+2.2|0|After must have comes the third form: see, saw, seen.|Po must have následuje třetí tvar: see, saw, seen.
+2.2|1|This one is right: can't have + the third form, known.|Tohle je správně: can't have + třetí tvar, known.
+2.2|2|@canth
+2.2|3|After might it's always have, never has, also with he.|Po might je vždy have, nikdy has, i u he.
+2.2|4|This one is right: could have + the third form, paid.|Tohle je správně: could have + třetí tvar, paid.
+2.2|5|After must it's have, not had. The past is in been.|Po must je have, ne had. Minulost je schovaná v been.
+# art-crime-2
+0.2|0|You hear: “Isabella Stewart Gardner was an American art collector.”|Slyšíš: „Isabella Stewart Gardner was an American art collector.“
+0.2|1|You hear: “Rembrandt was a Dutch painter from the city of Leiden.”|Slyšíš: „Rembrandt was a Dutch painter from the city of Leiden.“
+0.2|2|You hear: “Édouard Manet was a French painter from Paris.”|Slyšíš: „Édouard Manet was a French painter from Paris.“
+0.2|3|You hear: “Boston is an old city on the east coast of America.”|Slyšíš: „Boston is an old city on the east coast of America.“
+0.2|4|You hear: “Philadelphia is a big city in the state of Pennsylvania.”|Slyšíš: „Philadelphia is a big city in the state of Pennsylvania.“
+0.2|5|You hear: “The FBI is a national police agency in the United States.”|Slyšíš: „The FBI is a national police agency in the United States.“
+0.3|0|To guard means to protect, and a guard is the person who does it.|Guard jako sloveso znamená hlídat a a guard je člověk, který to dělá.
+0.3|1|Let = allow. Somebody is outside, and you say yes, come in.|Let = dovolit. Někdo je venku a ty mu dovolíš vejít.
+0.3|2|Hand + cuffs: the police put them on your wrists so you can't use your hands.|Hand + cuffs: policie ti je dá na zápěstí, abys nemohl hýbat rukama.
+0.3|3|Base means the bottom. A basement is below the ground floor.|Base znamená spodek. Basement je pod přízemím: sklep, suterén.
+0.3|4|In the story, the thieves tie the guards up with tape, so the guards can't move.|V příběhu zloději hlídače svážou páskou, takže se nemohou hýbat.
+0.3|5|The picture sits inside the frame. In the museum, the empty frames still hang on the walls.|Obraz je uvnitř rámu. V muzeu dodnes visí prázdné rámy.
+0.3|6|The museum pays a reward for help: today it's ten million dollars.|Muzeum platí za pomoc odměnu: dnes je to deset milionů dolarů.
+0.3|7|A gang is always a group of people, and here they are criminals.|Gang je vždy skupina lidí a tady jde o zločince.
+0.5|0|@notice
+0.5|1|@suspect
+0.5|2|@findout
+0.5|3|@discover
+0.5|4|@realise
+0.8|0|You hear: “the night guard notices two police officers outside”.|Slyšíš: „the night guard notices two police officers outside“.
+0.8|1|You hear: “We suspect you of a crime.”|Slyšíš: „We suspect you of a crime.“
+0.8|2|You hear: “At that moment, the guards realise the truth.”|Slyšíš: „At that moment, the guards realise the truth.“
+0.10|0|You hear: “In the basement, the police discover the two night guards.”|Slyšíš: „In the basement, the police discover the two night guards.“
+0.12|0|You hear: “the investigators find out exactly where the thieves went, and when”.|Slyšíš: „the investigators find out exactly where the thieves went, and when“.
+0.12|1|You hear: “the investigators notice something very strange”.|Slyšíš: „the investigators notice something very strange“.
+0.14|0|You hear: “The FBI suspects men from a Boston criminal gang.”|Slyšíš: „The FBI suspects men from a Boston criminal gang.“
+0.18|1,6|@notice
+0.18|2|The pattern is suspect somebody of something: you think they did it.|Vazba je suspect somebody of something: podezírat někoho z něčeho.
+0.18|3|@realise
+0.18|4|@discover
+0.18|5,7|@findout
+0.18|8|The new guard sees that nobody opens (notice) or understands that something happened (realise). Both fit.|Nový hlídač vidí, že nikdo neotvírá (notice), nebo pochopí, že se něco stalo (realise). Sedí obojí.
+1.4|0,3,5|@must
+1.4|2,6|@canth
+1.4|*|@might
+2.0|1|@notice
+2.0|2|“But I couldn't prove it” is the clue. Suspect means you have no proof.|Napovídá „but I couldn't prove it“. Suspect znamená, že nemáš důkaz.
+2.0|3|“From a friend” is the clue: you learn a fact from somebody.|Napovídá „from a friend“: fakt se od někoho dozvíš.
+2.0|4,6|@discover
+2.0|5|@realise
+2.0|7|You look at the app and see it (notice) or suddenly understand it (realise). Both fit.|Podíváš se do aplikace a všimneš si toho (notice), nebo ti to dojde (realise). Sedí obojí.
+2.0|8|@findout
+2.2|0|After must have comes the third form: see, saw, seen.|Po must have následuje třetí tvar: see, saw, seen.
+2.2|1|This one is right: can't have + the third form, known.|Tohle je správně: can't have + třetí tvar, known.
+2.2|2|@canth
+2.2|3|After might it's always have, never has.|Po might je vždy have, nikdy has.
+2.2|4|This one is right: could have + the third form, helped.|Tohle je správně: could have + třetí tvar, helped.
+2.2|5|After must it's have, not had. The past is in been.|Po must je have, ne had. Minulost je schovaná v been.
+# fear-ladder
+0.3|0,3|@cause
+0.3|1,2|@feel
+0.3|4|Afraid goes with of, not from: afraid of spiders.|Afraid má předložku of, ne from: afraid of spiders.
+0.3|5|After great you need a noun, and fear is the noun. Afraid is an adjective.|Po great potřebuješ podstatné jméno a to je fear. Afraid je přídavné jméno.
+0.4|0,6|Fear is a noun: have a fear of something.|Fear je podstatné jméno: have a fear of something.
+0.4|1|The film was the cause. The feeling is yours, so: I was scared by it.|Film byl příčina. Pocit je tvůj, proto: I was scared by it.
+0.4|2|Here terrify is a verb: the dog did something to the children.|Terrify je tady sloveso: pes děti vyděsil.
+0.4|3|Very frightened = terrified, without very.|Very frightened = terrified, už bez very.
+0.4|4|The person who feels it comes first, and then afraid of.|První je člověk, který se bojí, a pak afraid of.
+0.4|5|The story is the cause, so it's scary, not scared.|Příběh je příčina, proto scary, ne scared.
+0.6|0|You hear: “But in Britain, many people think the opposite. For them, a black cat brings good luck.”|Slyšíš: „But in Britain, many people think the opposite. For them, a black cat brings good luck.“
+0.8|0|The recording says: “A superstition is a belief that something brings good luck or bad luck.”|V nahrávce je: „A superstition is a belief that something brings good luck or bad luck.“
+0.8|1|Be afraid of something = to feel fear of it. It isn't “to dislike”.|Be afraid of something = mít z toho strach. Neznamená to „nemít rád“.
+0.8|2|Luck is štěstí, and bad turns it round. Anger is a different word.|Luck je štěstí a bad ho obrátí. Zlost je anger.
+0.8|3|Avoid means you keep away from something on purpose.|Avoid znamená něčemu se záměrně vyhnout.
+0.8|4|Believe in something = you think it exists.|Believe in something = myslíš si, že to existuje.
+0.8|5|A curse is bad magic that makes bad things happen to you.|Curse je zlé kouzlo, kvůli kterému se ti dějí špatné věci.
+0.9|1|This is about the United States: there the black cat is a bad sign.|Jde o Spojené státy: tam je černá kočka špatné znamení.
+0.9|2|“They turn around and walk the other way”: they feel fear. And of comes after it.|„They turn around and walk the other way“: mají strach. A za slovem je of.
+0.9|3|Here it's about Britain, where people think the opposite.|Tady jde o Británii, kde si lidé myslí opak.
+0.9|4|A broken mirror is a bad sign, so seven years of something bad.|Rozbité zrcadlo je špatné znamení, tedy sedm let něčeho špatného.
+0.9|5|Bad luck for seven years is like bad magic on you.|Sedm let smůly je jako zlé kouzlo.
+0.9|6|A superstition is a belief, and the verb is believe in.|Superstition je víra v něco a sloveso je believe in.
+0.10|0|A verb as the subject takes -ing: walking … brings.|Sloveso jako podmět má -ing: walking … brings.
+0.10|1|After of the verb takes -ing: afraid of breaking.|Po of má sloveso -ing: afraid of breaking.
+0.10|2|A believer is a person: be a believer in something.|A believer je člověk: be a believer in something.
+0.10|3|After avoid the verb takes -ing, not to: avoid walking.|Po avoid má sloveso -ing, ne to: avoid walking.
+0.10|4|Be considered + an adjective: other people think so.|Be considered + přídavné jméno: myslí si to ostatní lidé.
+0.10|5|Be supposed to = people say so. Then comes the plain verb.|Be supposed to = prý, lidé to říkají. Pak je základní tvar slovesa.
+0.11|c0|You can check it: you can ask people what they think or what they say.|Dá se to ověřit: můžeš se lidí zeptat, co si myslí nebo co říkají.
+0.11|c1|A mirror can't change your life. It's only a belief.|Zrcadlo tvůj život nezmění. Je to jen pověra.
+0.11|c2|The recording says about the triangle: “Nobody knows if this is true.”|V nahrávce je o trojúhelníku: „Nobody knows if this is true.“
+0.13|0|You hear: “historians have two main ideas”.|Slyšíš: „historians have two main ideas“.
+0.15|0|A costume is what you wear to look like somebody or something else.|Costume si oblékneš, abys vypadal jako někdo nebo něco jiného.
+0.15|1|The recording says that children “put on a costume and go from house to house”.|V nahrávce je, že děti „put on a costume and go from house to house“.
+0.15|2|The recording says: “carved a face in a turnip and put a candle inside”. In America it was a pumpkin.|V nahrávce je: „carved a face in a turnip and put a candle inside“. V Americe to byla dýně.
+0.15|3|Haunted means that people say ghosts are there.|Haunted znamená, že tam podle lidí straší.
+0.15|4|Spooky = strange and a bit frightening, like a place with ghosts.|Spooky = zvláštní a trochu strašidelné, jako místo s duchy.
+0.15|5|Harvest is the time when people bring in the crops from the fields.|Harvest je čas, kdy lidé sklízejí úrodu z polí.
+0.16|1|It's a time of the year on the farm, and Samhain comes after it.|Je to období na poli a Samhain přichází na jeho konci.
+0.16|2|People went from door to door and asked for cakes, like children today.|Lidé chodili od dveří ke dveřím a prosili o koláčky, jako dnes děti.
+0.16|3|The verb is wore, so it's something you put on.|Sloveso je wore, je to tedy něco, co si oblékneš.
+0.16|4|A face in a pumpkin with a candle inside has its own name.|Obličej v dýni se svíčkou uvnitř má vlastní jméno.
+0.16|5|“For fun” and visit: it's a place full of pretend ghosts.|„For fun“ a visit: je to místo plné falešných duchů.
+0.16|6|You need an adjective before night, one that means “a little scary”.|Před night potřebuješ přídavné jméno s významem „trochu strašidelný“.
+0.17|0|When points to the time: the night when children …|When ukazuje na čas: the night when children …
+0.17|1|The lanterns are first now, so the verb is passive: were made from.|Na začátku jsou teď lucerny, sloveso je proto v trpném rodě: were made from.
+0.17|2|Such + adjective + noun: such popular places that …|Such + přídavné jméno + podstatné jméno: such popular places that …
+0.17|3|After something comes the adjective: something spooky about it.|Po something následuje přídavné jméno: something spooky about it.
+0.17|4|End is a noun here: at the end of the harvest. In the end means “nakonec”.|End je tady podstatné jméno: at the end of the harvest. In the end znamená „nakonec“.
+0.18|c0|A date and a printed text can be checked.|Datum a vytištěný text se dají ověřit.
+0.18|c1|The recording says about Stingy Jack: “But it is only a story.”|V nahrávce je o Stingy Jackovi: „But it is only a story.“
+0.18|c2|The recording says: “Nobody knows for sure, but historians have two main ideas.”|V nahrávce je: „Nobody knows for sure, but historians have two main ideas.“
+1.1|0|You hear: “a young patient with a cold, empty stare”.|Slyšíš: „a young patient with a cold, empty stare“.
+1.1|1|You hear: “he saw an old man outside his window. The man stared at him”.|Slyšíš: „he saw an old man outside his window. The man stared at him“.
+1.1|2|You hear: “The producer was inspired by the success of Halloween”.|Slyšíš: „The producer was inspired by the success of Halloween“.
+1.3|0|A mask covers your face. A hat goes on your head.|Mask zakrývá obličej. Klobouk je hat.
+1.3|1|Creepy means it gives you an uncomfortable, frightened feeling.|Creepy znamená, že ti to nahání nepříjemný strach.
+1.3|2|Goosebumps are the small bumps on your skin when you are cold or afraid.|Goosebumps jsou pupínky na kůži, když je ti zima nebo se bojíš.
+1.3|3|A nightmare happens at night, when you sleep. It's a dream, only a very bad one.|Nightmare se ti zdá v noci. Je to sen, jen hodně špatný.
+1.3|4|Terrified is the strong word: very, very frightened.|Terrified je silné slovo: hodně vyděšený.
+1.3|5|“Inspired by” shows where the idea came from: the news story was first.|„Inspired by“ ukazuje, odkud nápad přišel: nejdřív byla zpráva.
+1.4|1|He wears it, it's white, and nobody sees his face.|Má to na sobě, je to bílé a zakrývá mu to obličej.
+1.4|2|Find + thing + adjective: he thought the stare was strange and frightening.|Find + věc + přídavné jméno: pohled mu připadal divný a děsivý.
+1.4|3|The killer waits in their sleep, so they are very, very afraid. Of comes after it.|Vrah na ně čeká ve spánku, mají proto velký strach. Za slovem je of.
+1.4|4|“Was … real life”: the idea came from it, and the gap needs by too.|„Was … real life“: nápad přišel odtud a do mezery patří i by.
+1.4|5|The idea gives them to people: it's what your skin does when you're afraid.|Nápad je v lidech vyvolává: je to reakce kůže na strach.
+1.4|6|“In the middle of a …” and he was asleep: a very bad dream.|„In the middle of a …“ a spal: velmi zlý sen.
+1.4|7|“Is not … a real event”: the film doesn't come from one. The gap needs on too.|„Is not … a real event“: film z ničeho skutečného nevychází. Do mezery patří i on.
+1.5|0|To + the plain verb says why: to hide his face.|To + základní tvar slovesa říká proč: to hide his face.
+1.5|1|Too + adjective + for me + to: the not is hidden in too.|Too + přídavné jméno + for me + to: zápor je schovaný v too.
+1.5|2|The phrase is give somebody goosebumps, and it has no a.|Vazba je give somebody goosebumps, bez a.
+1.5|3|Find + thing + adjective, without is: I find it strange.|Find + věc + přídavné jméno, bez is: I find it strange.
+1.5|4|Be inspired by something: the person comes first.|Be inspired by something: první je člověk.
+1.5|5|Be based on something, never “based of”.|Be based on something, nikdy „based of“.
+1.6|c0|There is a film crew, a study or a number behind it: you can check it.|Stojí za tím filmový štáb, studie nebo číslo: dá se to ověřit.
+1.6|c1|A date can't bring bad luck. It's only a belief.|Datum smůlu přinést nemůže. Je to jen pověra.
+1.6|c2|The recording says: “Nobody knows for sure where this idea comes from.”|V nahrávce je: „Nobody knows for sure where this idea comes from.“
+1.8|0|You hear: “The tent had been cut open, from the inside.”|Slyšíš: „The tent had been cut open, from the inside.“
+1.8|1|You hear: “Some of the people were wearing only socks.”|Slyšíš: „Some of the people were wearing only socks.“
+1.8|2|You hear: “Two of the hikers were lying there, almost without clothes.”|Slyšíš: „Two of the hikers were lying there, almost without clothes.“
+1.10|0|Party here means a group of people with one job, not a birthday.|Party je tady skupina lidí s jedním úkolem, ne oslava.
+1.10|1|A mystery is something nobody can explain. It isn't history.|Mystery je něco, co nikdo neumí vysvětlit. Není to history.
+1.10|2|Explain = say why something happened.|Explain = říct, proč se něco stalo.
+1.10|3|Eerie = strange and frightening, and silence means no sound at all.|Eerie = zvláštní a děsivé, a silence znamená, že není slyšet nic.
+1.10|4|Dread is the heavy fear of something bad that will come.|Dread je tíživý strach z něčeho zlého, co přijde.
+1.10|5|Petrified: you are so frightened that you can't move, like a stone.|Petrified: máš takový strach, že se nemůžeš hnout, jako kámen.
+1.11|1|The families are afraid of what will come. It's a noun, after growing.|Rodiny se bojí toho, co přijde. Po growing je podstatné jméno.
+1.11|2|This party looks for people who are lost.|Tahle skupina hledá ztracené lidi.
+1.11|3|You need an adjective for a silence that frightens you.|Potřebuješ přídavné jméno pro ticho, které nahání strach.
+1.11|4|“Have tried to …” needs a verb: say why it happened.|„Have tried to …“ potřebuje sloveso: říct, proč se to stalo.
+1.11|5|Something made them run, so they were extremely frightened.|Něco je donutilo utéct, byli tedy strašně vyděšení.
+1.11|6|Nobody can explain it for sure, so this is what we call it.|Nikdo to s jistotou nevysvětlí, tak se tomu říká právě takhle.
+1.11|7|“The most … detail” needs an adjective: it makes you uneasy.|„The most … detail“ potřebuje přídavné jméno: něco, co tě znepokojí.
+1.12|0|Too + adjective + to: they couldn't move. No not is needed.|Too + přídavné jméno + to: nemohli se hnout. Další zápor nepotřebuješ.
+1.12|1|People who look for somebody are a search party, and the verb is went.|Lidé, kteří někoho hledají, jsou a search party a sloveso je went.
+1.12|2|It is a mystery + why + the normal word order: why they left, not why did they leave.|It is a mystery + why + běžný slovosled: why they left, ne why did they leave.
+1.12|3|Dread is a noun, so you need with: they waited with dread.|Dread je podstatné jméno, potřebuješ proto with: they waited with dread.
+1.12|4|An avalanche explains something: one thing, so the verb has -s.|An avalanche explains something: jedna věc, sloveso má proto -s.
+1.12|5|Such + a + adjective + noun: such a spine-chilling story.|Such + a + přídavné jméno + podstatné jméno: such a spine-chilling story.
+1.13|c0|The searchers saw it or officials said it: you can check it.|Viděli to pátrači nebo to řekli úředníci: dá se to ověřit.
+1.13|c2|The scientists said the avalanche could explain “some of the injuries”, not everything.|Vědci řekli, že lavina může vysvětlit „some of the injuries“, ne všechno.
+1.15|0|You hear: “Johnson was not guilty because he was possessed”.|Slyšíš: „Johnson was not guilty because he was possessed“.
+1.15|1|You hear: “But the judge refused” and “So the jury never heard that idea”.|Slyšíš: „But the judge refused“ a „So the jury never heard that idea“.
+1.17|0|A trial is in court, with a judge and often a jury.|Trial se koná u soudu, je tam soudce a často porota.
+1.17|1|The judge leads the trial. The person who defends you is a lawyer.|Judge vede soud. Kdo tě hájí, je lawyer.
+1.17|2|Guilty means the person did it. Not guilty is the opposite.|Guilty znamená, že to ten člověk udělal. Opak je not guilty.
+1.17|3|Possessed: people believe a demon controls the person. Ill is something else.|Possessed: lidé věří, že člověka ovládá démon. Nemocný je ill.
+1.17|4|Evidence is what shows that something is true. A witness is a person.|Evidence je to, co ukazuje pravdu: důkazy. Svědek je witness.
+1.17|5|Claim = say that something is true, often without proof. It isn't hope.|Claim = tvrdit, často bez důkazu. Doufat je hope.
+1.18|1|“… by a demon” is the clue: the demon controls him.|Napovídá „… by a demon“: démon ho ovládá.
+1.18|2|She said it was true, but she had no proof.|Řekla, že je to pravda, ale důkaz neměla.
+1.18|3|A lawyer speaks there for his client: it happens in court.|Právník tam mluví za svého klienta: odehrává se to u soudu.
+1.18|4|One person in court can refuse such an idea.|U soudu může takový návrh odmítnout jeden člověk.
+1.18|5|Nothing showed that it was true, and after no comes a noun.|Nic neukazovalo, že je to pravda, a po no je podstatné jméno.
+1.18|6|“Found Johnson … of manslaughter”: the jury decides that he did it.|„Found Johnson … of manslaughter“: porota rozhodne, že to udělal.
+1.18|7|You need an adjective for a story that feels dark and evil.|Potřebuješ přídavné jméno pro příběh, který působí temně a zle.
+1.19|0|Passive: the boy comes first, then was possessed by.|Trpný rod: první je chlapec, pak was possessed by.
+1.19|1|Because of + a noun phrase: a lack of evidence.|Because of + podstatné jméno: a lack of evidence.
+1.19|2|Find somebody guilty in the passive: he was found guilty by the jury.|Find somebody guilty v trpném rodě: he was found guilty by the jury.
+1.19|3|Claim is a noun here, and the phrase is make a claim that.|Claim je tady podstatné jméno a vazba je make a claim that.
+1.19|4|Be sentenced to + the number of years.|Be sentenced to + počet let.
+1.19|5|After something comes the adjective: something sinister about it.|Po something následuje přídavné jméno: something sinister about it.
+1.20|c0|It happened in court or in the news: you can check it.|Stalo se to u soudu nebo v novinách: dá se to ověřit.
+1.20|c1|The recording says: “The court never accepted it.” It's what some people claim.|V nahrávce je: „The court never accepted it.“ Jen to někteří lidé tvrdí.
+1.22|c0|You can say “I am …” with it: it's a feeling.|Dá se říct „I am …“: je to pocit.
+1.22|c1|You can say “The house is …” with it: it gives you the feeling.|Dá se říct „The house is …“: vyvolává to pocit.
+1.22|c2|These are stronger or darker words for things that upset you.|Tohle jsou silnější nebo temnější slova pro věci, které tě rozruší.
+# lawsuit
+0.2|0|The text says: “two of the biggest technology companies on Earth: Meta … and Google”.|V textu je: „two of the biggest technology companies on Earth: Meta … and Google“.
+0.2|1|The text says: “as a child she had become addicted to their apps”.|V textu je: „as a child she had become addicted to their apps“.
+0.2|2|The text says: “It found the companies liable” and “about $6 million in damages”.|V textu je: „It found the companies liable“ a „about $6 million in damages“.
+0.2|3|The text says: “Some experts compare it to the old lawsuits against tobacco companies”.|V textu je: „Some experts compare it to the old lawsuits against tobacco companies“.
+0.5|1|“Decided to …” needs a verb: take a company to court.|„Decided to …“ potřebuje sloveso: dát firmu k soudu.
+0.5|2|It takes place in a city and lasts weeks: a judge and a jury are there.|Koná se ve městě a trvá týdny: je u toho soudce a porota.
+0.5|3|The clue is for: somebody is … for the harm.|Napovídá for: někdo je … for the harm.
+0.5|4|“Designed to be …” needs an adjective: you can't stop using the app.|„Designed to be …“ potřebuje přídavné jméno: aplikaci nejde přestat používat.
+0.5|5|It's money a court orders you to pay for harm. In this meaning it's always plural.|Jsou to peníze, které musíš podle soudu zaplatit za škodu. V tomhle významu vždy množné číslo.
+0.5|6|This person speaks for her in court.|Tenhle člověk za ni mluví u soudu.
+0.5|7|After the discussion, the jury says guilty or not guilty: that is what they reach.|Po poradě porota řekne vinen, nebo nevinen: k tomu dospěje.
+0.5|8|They don't agree with the decision and ask a higher court: … against.|S rozhodnutím nesouhlasí a obrátí se na vyšší soud: … against.
+1.1|0|“A clear …” needs a noun. Responsible → responsibility.|„A clear …“ potřebuje podstatné jméno. Responsible → responsibility.
+1.1|1|“Is … to young users” needs an adjective. Harm → harmful.|„Is … to young users“ potřebuje přídavné jméno. Harm → harmful.
+1.1|2|“Not enough …” needs a noun. Prove is the verb, proof is the noun.|„Not enough …“ potřebuje podstatné jméno. Prove je sloveso, proof podstatné jméno.
+1.1|3|“An …” needs a noun for the problem. An addict is a person, addiction is the problem.|„An …“ potřebuje podstatné jméno pro problém. An addict je člověk, addiction je závislost.
+1.1|4|“Sense of …” needs a noun. Guilty is the adjective, guilt is the noun.|„Sense of …“ potřebuje podstatné jméno. Guilty je přídavné jméno, guilt podstatné.
+1.1|5|The meaning is negative, and words in r- take ir-: irresponsible.|Význam je záporný a slova na r- mají předponu ir-: irresponsible.
+1.3|*|@second
+1.4|0|Sue takes the person or company directly, without against.|Po sue je hned osoba nebo firma, bez against.
+1.4|1|Responsible goes with for, not of.|Responsible má předložku for, ne of.
+1.4|2|After must comes the plain verb, without to.|Po must je základní tvar slovesa bez to.
+1.4|3|The fixed phrase is find somebody guilty.|Ustálená vazba je find somebody guilty.
+1.4|4|Said is in the past, so is moves one step back to was.|Said je v minulém čase, is se proto posune zpět na was.
+# modals-have
+0.1|0|Must have = I'm sure it happened.|Must have = jsem si jistý, že se to stalo.
+0.1|1|Can't have = I'm sure it didn't happen.|Can't have = jsem si jistý, že se to nestalo.
+0.1|2|Might have = maybe it happened, maybe not.|Might have = možná se to stalo, možná ne.
+1.0|0|@shouldnt
+1.0|3,8|@canth
+1.0|4|@might
+1.0|6|@should
+1.0|2|She left an hour ago, so you are sure: must have + the third form. Should have (I expect so) is possible too.|Odjela před hodinou, jsi si proto jistý: must have + třetí tvar. Možné je i should have (předpokládám).
+1.0|*|@must
+1.2|0,1,7,10|@shouldnt
+1.2|2,5|@must
+1.2|3,6|@canth
+1.2|4,9|@might
+1.2|8|@should
+1.2|11|He had the chance and didn't use it: could have + the third form.|Měl možnost a nevyužil ji: could have + třetí tvar.
+# passive-to-active
+0.3|1|A thing for + the verb with -ing says what it's for.|A thing for + sloveso s -ing říká, k čemu to je.
+0.3|2|“But smaller” shows that you compare two similar things.|„But smaller“ ukazuje, že porovnáváš dvě podobné věci.
+0.3|3|The place … you keep the car: a place takes where.|The place … you keep the car: u místa je where.
+0.3|4|Cheap is the other side of expensive, and the pattern is the … of.|Cheap je opak expensive a vazba je the … of.
+0.3|5|You describe a person and “who lives” comes after it.|Popisuješ člověka a za mezerou je „who lives“.
+0.3|6|A … of list: not exactly a list, but close to it.|A … of list: ne přesně seznam, ale něco podobného.
+0.3|7|A machine … to join papers: you say what people do with it.|A machine … to join papers: říkáš, k čemu se používá.
+0.3|8|You describe a thing, and you don't know its name.|Popisuješ věc a neznáš její název.
+1.5|0,1|After if there is no will. Both parts are in the present, because it's always true.|Po if není will. Obě části jsou v přítomném čase, protože to platí vždy.
+1.5|2|After if there is no will: the water is not hot enough.|Po if není will: the water is not hot enough.
+1.9|*|Because + a whole sentence (they can change). Because of takes only a noun: because of the colour.|Because + celá věta (they can change). Because of má za sebou jen podstatné jméno: because of the colour.
+1.13|*|The verb is wait for somebody or something. In Czech it's “čekat na”.|Sloveso je wait for somebody nebo something, česky „čekat na“. For nejde vynechat.
+# usa-history
+0.4|c0|Used to + the plain verb: a habit or a state that is over now.|Used to + základní tvar slovesa: zvyk nebo stav, který už neplatí.
+0.4|c1|Was or were + -ing: it was in progress at that moment.|Was nebo were + -ing: v tu chvíli to právě probíhalo.
+0.6|1|The sentence explains it after the colon: “forgotten or simply not noticed”.|Věta to vysvětluje za dvojtečkou: „forgotten or simply not noticed“.
+0.6|2|It's the name of a belief: work hard and you can succeed.|Je to název přesvědčení: tvrdě pracuj a uspěješ.
+0.6|3|“Some are proud, some are worried”: these are feelings about America.|„Some are proud, some are worried“: jde o pocity k Americe.
+0.6|4|“Wanted to …” needs a verb. They wanted no surprise: make sure something happens.|„Wanted to …“ potřebuje sloveso. Chtěli mít jistotu: make sure.
+0.6|5|After the colon you read “small and hard to see”.|Za dvojtečkou čteš „small and hard to see“.
+0.6|6|“Quite …” needs an adjective: it makes you smile, because you expected heroes.|„Quite …“ potřebuje přídavné jméno: pousměješ se, protože jsi čekal hrdiny.
+0.6|7|They owned it back home: land and houses.|Doma to vlastnili: pozemky a domy.
+0.6|8|“It … one bit to remember” = it's a good idea to remember it.|„It … one bit to remember“ = nebylo by na škodu si to připomenout.
+0.6|9|After in the verb takes -ing, and the meaning is “deciding”.|Po in má sloveso -ing a význam je „rozhodování, určování“.
+0.6|10|“Still shapes America today”: the effect hasn't stopped.|„Still shapes America today“: vliv pořád trvá.
+0.6|11|They signed the Declaration of Independence in 1776, so they started the country.|V roce 1776 podepsali Deklaraci nezávislosti, založili tedy zemi.
+0.6|12|“Feel great …” needs a noun, and they are happy about their independence.|„Feel great …“ potřebuje podstatné jméno a na nezávislost jsou hrdí.
+0.6|13|After could not have comes the third form, and the meaning is “known before”.|Po could not have je třetí tvar a význam je „vědět předem“.
+1.5|0|After the colon you read “forgotten or simply not noticed”.|Za dvojtečkou čteš „forgotten or simply not noticed“.
+1.5|1|After the colon you read “small and hard to notice”.|Za dvojtečkou čteš „small and hard to notice“.
+1.5|2|Make sure + a sentence: they wanted no surprise with taxes.|Make sure + věta: chtěli mít jistotu, že je nezdaní nespravedlivě.
+1.5|3|You expected heroes and find businessmen: that makes you smile.|Čekáš hrdiny a najdeš obchodníky: to tě pobaví.
+1.5|4|“Still shapes America today”: the effect hasn't stopped.|„Still shapes America today“: vliv pořád trvá.
+1.5|5|After couldn't have comes the third form: they didn't know it before it happened.|Po couldn't have je třetí tvar: nevěděli to předem.
+1.5|6|Determining = deciding. Foreseeing means you see the future before it comes.|Determining = určovat, rozhodovat. Foreseeing znamená předvídat.
+1.5|7|Feel pride in something: you are happy about it.|Feel pride in something: být na něco hrdý.
+2.2|0,1,5|One person or one group (the crowd): was + the verb with -ing.|Jedna osoba nebo jedna skupina (the crowd): was + sloveso s -ing.
+2.2|2,3,6|More people: were + the verb with -ing.|Víc lidí: were + sloveso s -ing.
+2.2|4|In a question, were goes before you: What were you doing …?|V otázce jde were před you: What were you doing …?
+2.2|7|More people: were + -ing. The second verb doesn't need its own were.|Víc lidí: were + -ing. Druhé sloveso už vlastní were nepotřebuje.
