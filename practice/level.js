@@ -91,7 +91,7 @@
   var czAsked = false;
   function czLoad() {
     if (czAsked || !document.documentElement.classList.contains('cz-on')) return; czAsked = true;
-    ['cz-tr.js?v=7ce6f241', 'cz-tr-lifted.js?v=3271ec18', 'cz-tr-upper.js?v=49711c24', 'cz-tr-grammar.js?v=c1cdc926', 'cz-tr-opts.js?v=a6cb7971'].forEach(function (f) {
+    ['cz-tr.js?v=ce51c3d6', 'cz-tr-lifted.js?v=3271ec18', 'cz-tr-upper.js?v=49711c24', 'cz-tr-grammar.js?v=c1cdc926', 'cz-tr-opts.js?v=a6cb7971'].forEach(function (f) {
       var x = document.createElement('script'); x.src = f; x.async = false;
       x.onload = function () { [].forEach.call(root.querySelectorAll('.lvcz[data-q]'), function (p) { var c = window.CZ_TR && window.CZ_TR[p.getAttribute('data-q')]; if (c) { p.textContent = c; p.hidden = false; } }); };
       document.head.append(x);
