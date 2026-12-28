@@ -1,0 +1,52 @@
+topic: Listening: everyday situations
+title: You don’t have to hear every word
+lead: At the pharmacy nobody speaks like a textbook. People are quick, they swallow words, and somebody is making coffee behind you. The good news: you need only three or four words to know what to do. ~ V lékárně nikdo nemluví jako učebnice. Lidé mluví rychle, polykají slova a někdo za tebou dělá kávu. Dobrá zpráva: stačí ti tři nebo čtyři slova, abys věděl/a, co dělat.
+ws: Before you listen: where are they, who speaks, what do they want? Listen for names, numbers and “not”.
+wg: Sorry, could you speak more ___? | slowly | A2
+wg: Could you ___ that, please? I didn’t hear you. | repeat | A2
+wg: Take one tablet ___ a day. | twice | A2
+wg: Are you ready to ___? I’ll have the soup. | order | A2
+wg: Can I ___ it on? I’m a medium. | try | A2
+wg: The rent is 15,000 a month, bills ___. | included | B1
+wg: The heating in my room doesn’t ___. | work | A2
+wg: Did you say fifteen ___ fifty? | or | A1
+wg: Would you like anything to ___? Water, please. | drink | A1
+wg: Can I have the ___, please? We’d like to pay. | bill | A2
+wsskip: .*
+see: At the doctor and in hospital; Hotel stay; Shopping
+src: Cambridge Dictionary, British Council LearnEnglish
+## Three questions before you press play || Tři otázky, než zmáčkneš play
+| Question | Why it helps
+| **Where are they?** ~ kde jsou | In a restaurant you can expect “menu”, “bill” and “ready to order”.
+| **Who speaks?** ~ kdo mluví | A waiter asks other questions than a friend.
+| **What do they want?** ~ co chtějí | A problem usually comes with a question: Could you…?
+Your brain fills the holes when it knows the situation. That is why the title is part of the exercise. ~ Když mozek zná situaci, díry si doplní. Proto je i nadpis součást cvičení.
+Start easy: [[listen-pharmacy-a1|At the pharmacy]] or [[listen-restaurant-a1|Lunch at a restaurant]]. ~ Začni zlehka.
+## Listen for these small words || Poslouchej tahle malá slova
+| Word | Why
+| **not, n’t** ~ ne | one small sound turns the sentence around: I can go, I can’t go
+| **but** ~ ale | the important thing comes after it
+| **numbers** ~ čísla | fifteen or fifty? The stress helps: fifTEEN, FIFty
+| **times and days** ~ časy a dny | half past, by Friday, not before ten
+## Why it sounds so fast || Proč to zní tak rychle
+People join words. “What do you want” becomes something like “whaddaya want” and “a cup of tea” sounds like “a cuppa tea”. You know all the words, only not in this form. ~ Lidé slova spojují. Všechna ta slova znáš, jen ne v téhle podobě.
+| You read | You may hear
+| going to | gonna
+| want to | wanna
+| did you | didja
+| a cup of | a cuppa
+Understand these forms, but write the long ones. ~ Těmhle tvarům rozuměj, ale piš ty dlouhé.
+## A plan for three listens || Plán na tři poslechy
+**First:** no text, only the main idea. **Second:** answer the questions. **Third:** read along and find the places you missed. ~ Poprvé bez textu, jen hlavní myšlenka. Podruhé odpověz na otázky. Potřetí čti s nahrávkou a najdi místa, která ti utekla.
+> Assistant: That’ll be fourteen fifty, please. ~ Bude to čtrnáct padesát, prosím.
+> You: Sorry, fourteen or forty? ~ Promiňte, čtrnáct, nebo čtyřicet?
+> Assistant: Fourteen. One four. ~ Čtrnáct. Jedna čtyři.
+> You: Thank you. ~ Děkuji.
+Now two longer ones: [[listen-shopping-a2|The wrong size]] and [[listen-viewing-b1|Looking for a flat]]. ~ Teď dva delší.
+! Can you repeat me, please? → Can you repeat that, please? ~ Zopakovat to = repeat that.
+! I didn’t heard you. → I didn’t hear you. ~ Po didn’t je základní tvar.
+! I listen music. → I listen to music. ~ Poslouchat něco = listen to.
+! Speak slowlier, please. → Speak more slowly, please. ~ Druhý stupeň příslovce slowly je more slowly.
+? What is the difference between hear and listen? || To hear just happens: I heard a noise. To listen is something you do on purpose: I’m listening to the radio. ~ Jaký je rozdíl mezi hear a listen? || Hear se prostě stane: slyšel jsem zvuk. Listen děláš schválně: poslouchám rádio.
+? Should I use subtitles? || Yes, English ones, for the second viewing. Try the first time without them. Czech subtitles help you with the story, but you mostly read Czech. ~ Mám si zapnout titulky? || Ano, anglické a až napodruhé. Poprvé to zkus bez nich. České titulky pomůžou s příběhem, ale většinou jen čteš česky.
+? What do I say when I understand nothing? || “Sorry, I didn’t catch that. Could you say it more slowly?” Everybody says it, native speakers too. ~ Co říct, když ničemu nerozumím? || „Sorry, I didn’t catch that. Could you say it more slowly?“ Říkají to všichni, i rodilí mluvčí.

@@ -1,0 +1,54 @@
+topic: The Fear Ladder
+title: Scared, scary, scared stiff
+lead: How afraid are you, from one to five? English has a word for every step, from a little nervous to so frightened that you can’t move. ~ Jak moc se bojíš, od jedné do pěti? Angličtina má slovo pro každou příčku, od lehké nervozity po strach, při kterém se nemůžeš hnout.
+ws: I am scared (the feeling). It is scary (the thing). afraid of, scared of, terrified of.
+wg: The film was really ___. I couldn’t sleep. | scary | A2
+wg: I’m afraid ___ spiders. | of | A2
+wg: He was scared ___. He couldn’t move. | stiff | B2
+wg: It gave me ___ bumps. | goose | B2
+wg: She felt ___ (terrify) in the dark. | terrified | B1
+cz: Žebříček strachu
+see: The Animal Clock; Short stories; Word formation
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries
+## The ladder || Žebřík
+| Step | Word | Example
+| **1** | nervous, a bit worried ~ nervózní | I’m a bit nervous about the exam.
+| **2** | scared, afraid ~ mít strach | I’m scared of the dark.
+| **3** | frightened ~ vyděšený | The loud noise left us frightened.
+| **4** | terrified ~ k smrti vyděšený | She was terrified of the dog.
+| **5** | petrified ~ ztuhlý strachy | He stood there, petrified.
+Steps two and three are close, and people mix them freely. **Petrified** comes from a word for stone: you are so afraid that you cannot move. ~ Druhá a třetí příčka jsou si blízko a lidé je volně zaměňují. Petrified pochází ze slova pro kámen: bojíš se tak, že zkameníš.
+Climb it: [[fear-gap|Fear words: fill the gap]]. ~ Vylez po něm.
+## The person or the thing? || Člověk, nebo věc?
+| The person feels it: -ed | The thing causes it: -ing
+| I was frightened. | The storm was frightening.
+| She was terrified. | The ride was terrifying.
+| We were shocked. | The news was shocking.
+| I’m scared. | The film is scary. (not “scaring”)
+“I am scary” is a real sentence. It means that children run away from you. ~ „I am scary“ je správná věta. Znamená ale, že před tebou utíkají děti.
+Which one? [[fear-quiz|scared or scary?]] ~ Které je to?
+## Afraid is special || Afraid je zvláštní
+You can say “a frightened child” or “a scared child”, but not “an afraid child”. **Afraid** comes after the verb: The child was afraid. ~ Můžeš říct a frightened child i a scared child, ale ne an afraid child. Afraid stojí za slovesem: The child was afraid.
+| Pattern | Example
+| **afraid of + thing** | afraid of spiders
+| **afraid of + -ing** | afraid of flying
+| **afraid to + verb** | afraid to open the door
+| **I’m afraid…** ~ bohužel | I’m afraid we’re closed.
+> Jana: Are you coming on the big wheel? ~ Jdeš s námi na ruské kolo?
+> Marek: No way. I’m terrified of heights. ~ Ani náhodou. Mám hrůzu z výšek.
+> Jana: Come on, it’s not that scary! ~ No tak, není to tak strašné!
+> Marek: You go. I’ll hold your coffee. ~ Jdi ty. Já ti podržím kávu.
+## What your body says || Co na to tvoje tělo
+| Phrase | Czech
+| My hair stood on end. | Vstávaly mi vlasy hrůzou.
+| I was shaking like a leaf. | Třásl/a jsem se jako osika.
+| My heart was in my mouth. | Měl/a jsem srdce až v krku.
+| I got goose bumps. | Naskočila mi husí kůže.
+Darker words for ghost stories and crime: [[l-fear-ladder-match-107|eerie, dread, spine-chilling]]. ~ Temnější slova do duchařských a kriminálních příběhů.
+! I am scary of dogs. → I am scared of dogs. ~ Já se bojím = I’m scared. Pes je scary.
+! I have fear of spiders. → I’m afraid of spiders. ~ Mít strach = be afraid.
+! I am afraid from the dark. → I’m afraid of the dark. ~ Bát se čeho = afraid of.
+! I fear myself. → I’m scared. ~ „Bojím se“ nepřekládej s myself. I fear myself = bojím se sebe.
+? Are “scared” and “afraid” the same? || Almost. Scared is a little more informal and it can stand before a noun. Afraid can’t, and it is also used for polite bad news: I’m afraid so. ~ Jsou „scared“ a „afraid“ totéž? || Skoro. Scared je o něco hovorovější a může stát před podstatným jménem. Afraid ne, a navíc se používá pro zdvořilé „bohužel“: I’m afraid so.
+? What is a phobia? || A very strong fear of something that is not really dangerous most of the time. For example, arachnophobia is the fear of spiders. ~ Co je phobia? || Velmi silný strach z něčeho, co většinou není opravdu nebezpečné. Arachnophobia je třeba strach z pavouků.
+? How do I say “to scare somebody”? || Scare or frighten: You scared me! If a person waits behind a door for fun, he “makes you jump”. ~ Jak se řekne „vyděsit někoho“? || Scare nebo frighten: You scared me! Když na tebe někdo pro legraci vybafne, „makes you jump“.

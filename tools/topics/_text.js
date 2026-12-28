@@ -16,7 +16,7 @@ function parse(text, file, EX) {
   const traps = [], out = []; let table = null, talk = null, open = false;
   const flush = () => {
     if (table) { const [h, ...rows] = table, head = h.some(Boolean);
-      out.push(`<div class="art-t"><table class="c${h.length}">${head ? `<thead><tr>${h.map((c) => `<th>${two(c)[0] ? inline(two(c)[0]) : ''}${cz(two(c)[1])}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => { if (r.length !== h.length) fail(`table row with ${r.length} cells, not ${h.length}: ${r.join(' | ')}`); return `<tr>${r.map((c, i) => { const [e, x] = two(c), t = i ? 'td' : 'th'; return `<${t}>${inline(e)}${cz(x)}</${t}>`; }).join('')}</tr>`; }).join('')}</tbody></table></div>`); table = null; }
+      out.push(`<div class="art-t"><table class="c${h.length}">${head ? `<thead><tr>${h.map((c) => `<th>${two(c)[0] ? inline(two(c)[0]) : ''}${cz(two(c)[1])}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => { if (r.length !== h.length) fail(`table row with ${r.length} cells, not ${h.length}: ${r.join(' | ')}`); return `<tr>${r.map((c, i) => { const [e, x] = two(c), t = i ? 'td' : 'th'; return `<${t}${x ? ' class="cz-skip"' : ''}>${inline(e)}${cz(x)}</${t}>`; }).join('')}</tr>`; }).join('')}</tbody></table></div>`); table = null; }
     if (talk) { const who = [...new Set(talk.map((l) => l[0]))]; out.push(`<div class="art-talk">${talk.map(([w, e, x]) => `<p class="${who.indexOf(w) % 2 ? 'b' : 'a'}">${w ? `<small>${esc(w)}</small>` : ''}${inline(e)}${cz(x)}</p>`).join('')}</div>`); talk = null; }
   };
   for (const raw of text.split('\n')) {

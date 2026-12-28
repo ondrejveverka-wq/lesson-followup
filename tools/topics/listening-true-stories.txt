@@ -1,0 +1,55 @@
+topic: Listening: true stories
+title: A war shorter than breakfast, and other things that really happened
+lead: A man sold the Eiffel Tower. A dog waited at a station for almost ten years. An army lost to birds. These things are true, and you can hear about them in ten minutes. ~ Muž prodal Eiffelovku. Pes čekal na nádraží skoro deset let. Armáda prohrála s ptáky. Je to pravda a za deset minut si o tom můžeš poslechnout.
+ws: A story in the past: first, then, after that, in the end. When? Where? Who? What went wrong?
+wg: The dog ___ (wait) at the station every day. | waited | A2
+wg: He ___ (sell) the tower to a rich man. | sold | B1
+wg: The war lasted ___ than an hour. | less | B1
+wg: It didn’t go according ___ plan. | to | B1
+wg: In the ___, the birds won. | end | A2
+wg: It ___ (happen) in Strasbourg in 1518. | happened | A2
+wg: Nobody knows ___ they danced. | why | A2
+wg: Is it a ___ story, or did you make it up? | true | A2
+wg: The train left twenty seconds ___, not late. | early | A1
+wg: He ___ away with the money. | ran | B1
+wsskip: .*
+see: Short stories; Listening: everyday situations; Past simple
+src: Cambridge Dictionary, Britannica, British Council LearnEnglish
+## Pick a story || Vyber si příběh
+| Level | Where and when | Listen
+| **A1** | Japan, on a railway | [[listen-train-a1|Sorry, the train was early!]]
+| **A2** | Tokyo, 1925 | [[listen-hachiko-a2|The dog at the station]]
+| **B1** | Paris, 1925 | [[listen-eiffel-b1|The man who sold the Eiffel Tower]]
+| **B1** | Zanzibar, 1896 | [[listen-shortest-war-b1|The shortest war in history]]
+| **B2** | Strasbourg, 1518 | [[listen-dancing-b2|The summer people couldn’t stop dancing]]
+| **B2** | Iceland, 2015 to 2019 | [[listen-four-day-week-b2|What happened when Iceland tried a shorter week]]
+| **C1** | Australia, 1932 | [[listen-emu-c1|The war Australia lost to birds]]
+## Is it really true? || Je to opravdu pravda?
+| Story | The facts
+| **Hachikō** | His owner, Professor Ueno, died in May 1925. The dog kept coming to Shibuya Station until his own death in March 1935.
+| **The shortest war** ~ nejkratší válka | Britain and Zanzibar fought on 27 August 1896. It is usually said to have lasted about 38 minutes.
+| **The Eiffel Tower** ~ Eiffelova věž | Victor Lustig pretended to be an official and “sold” the tower for scrap metal.
+Old stories often grow. When you read that something was “the first”, “the longest” or “the only” one, check a second source. ~ Staré příběhy rády rostou. Když čteš, že něco bylo první, nejdelší nebo jediné, ověř si to ještě jinde.
+## Words that carry a story || Slova, která nesou příběh
+| Word | Czech
+| at first | zpočátku
+| suddenly | najednou
+| after that | potom
+| meanwhile | mezitím
+| in the end | nakonec
+| it turned out that | ukázalo se, že
+Listen for them. Each one tells you that something is going to change. ~ Poslouchej je. Každé oznamuje, že se něco změní.
+## Tell it to somebody || Vyprávěj to někomu
+After listening, tell the story in four sentences: who, where, what went wrong, how it ended. This is the best test of whether you understood. ~ Po poslechu příběh převyprávěj čtyřmi větami: kdo, kde, co se pokazilo, jak to skončilo. Nejlíp tak zjistíš, jestli jsi rozuměl/a.
+> Petra: Did you know that a man once sold the Eiffel Tower? ~ Věděl jsi, že jeden muž kdysi prodal Eiffelovku?
+> David: You’re joking. How did he do it? ~ Děláš si legraci. Jak to udělal?
+> Petra: He said the city wanted to pull it down and sell the metal. ~ Řekl, že ji město chce zbourat a prodat železo.
+> David: And somebody believed him? ~ A někdo mu věřil?
+> Petra: Yes. And then he tried it again. ~ Ano. A pak to zkusil znovu.
+! It happened before 100 years. → It happened 100 years ago. ~ Před sto lety = 100 years ago.
+! On the end he died. → In the end he died. ~ Nakonec = in the end.
+! The dog waited him. → The dog waited for him. ~ Čekat na někoho = wait for.
+! It is a truth story. → It is a true story. ~ True je přídavné jméno, truth je pravda.
+? What is the difference between story and history? || History is the past of the world and the school subject. A story is what you tell, true or invented. ~ Jaký je rozdíl mezi story a history? || History jsou dějiny a školní předmět. Story je příběh, který vyprávíš, pravdivý i vymyšlený.
+? What does “according to plan” mean? || As you planned it. If something doesn’t go according to plan, there is a surprise. ~ Co znamená „according to plan“? || Podle plánu. Když něco „doesn’t go according to plan“, čeká tě překvapení.
+? Can I listen to a story above my level? || Yes, if you know the topic. Read the short description first, listen for the main idea and don’t worry about the details. ~ Můžu poslouchat příběh nad svou úrovní? || Ano, když znáš téma. Nejdřív si přečti krátký popis, poslouchej hlavní myšlenku a detaily neřeš.

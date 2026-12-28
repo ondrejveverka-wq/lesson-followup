@@ -1,0 +1,50 @@
+topic: The Animal Clock
+title: How often does a snake change its skin? Always, usually, hardly ever
+lead: Animals live by strange timetables. Some sleep most of the day, some almost never sit still. They are perfect for practising the words that say how often. ~ Zvířata mají zvláštní rozvrh. Některá většinu dne prospí, jiná se skoro nezastaví. Výborně se na nich trénují slova, která říkají, jak často.
+ws: always, usually, often, sometimes, hardly ever, never. Before the verb, after be: She often sleeps. She is often tired.
+wg: He is ___ late. He comes on time every day. | never | A2
+wg: How ___ do you feed the cat? Twice a day. | often | A2
+wg: We go there ___ a year, in July. | once | A2
+wg: She ___ ever eats meat. Maybe once a year. | hardly | B1
+wg: I brush my teeth three ___ a day. | times | A2
+cz: Zvířecí hodiny
+see: How often?; Present simple; Picture Practice
+src: Cambridge Dictionary, Cambridge Grammar, British Council LearnEnglish
+## From always to never || Od always po never
+| Word | Roughly | Example
+| **always** ~ vždy | 100% | My cat is always hungry.
+| **usually** ~ obvykle | 80–90% | Owls usually hunt at night.
+| **often** ~ často | 60–70% | Cats often sleep in the afternoon.
+| **sometimes** ~ někdy | 30–50% | Dogs sometimes dream, too.
+| **hardly ever** ~ téměř nikdy | 5% | A koala hardly ever hurries.
+| **never** ~ nikdy | 0% | Penguins never fly.
+The percentages are only a help. Nobody counts them. ~ Procenta jsou jen pomůcka. Nikdo je nepočítá.
+Try them: [[animal-clock-quiz|Frequency words]]. ~ Zkus si je.
+## Where does the word go? || Kam to slovo patří?
+| Sentence | Place | Example
+| **normal verb** ~ běžné sloveso | before it | The cat **often sleeps** here.
+| **be** ~ sloveso být | after it | The cat **is often** hungry.
+| **two verbs** ~ dvě slovesa | after the first | You **can always** hear them.
+**Never** and **hardly ever** are already negative, so there is no “don’t”: Penguins never fly. ~ Never a hardly ever už zápor obsahují, proto bez don’t.
+## Once, twice, three times || Jednou, dvakrát, třikrát
+| How often | You say
+| 1× | once a day
+| 2× | twice a week
+| 3× | three times a year
+| every second time ~ obden, ob týden | every other day, every other week
+These longer expressions go at the end of the sentence: A snake sheds its skin **several times a year**. ~ Tyhle delší výrazy patří na konec věty.
+> Teacher: How often do people blink? ~ Jak často lidé mrkají?
+> Pupil: Once a minute? ~ Jednou za minutu?
+> Teacher: Much more often. Fifteen to twenty times a minute. ~ Mnohem častěji. Patnáctkrát až dvacetkrát za minutu.
+> Pupil: Now I can’t stop thinking about it! ~ Teď na to musím pořád myslet!
+Check the words in sentences: [[l-animal-clock-gap-9|Camels, chameleons and people]]. ~ Ověř si slova ve větách.
+## The fastest heart || Nejrychlejší srdce
+A hummingbird is one of the smallest birds in the world. When it is active, its heart can beat about 1,200 times a minute. An athlete’s heart beats about 150 times a minute during exercise. ~ Kolibřík patří k nejmenším ptákům na světě. Když je aktivní, může jeho srdce tlouct asi 1 200krát za minutu. Srdce sportovce při výkonu tluče asi 150krát.
+Learn the words for its story: [[l-animal-clock-match-4|nectar, wing, nest]]. ~ Nauč se slova k jeho příběhu.
+! She always is hungry. → She is always hungry. ~ Po slovese be.
+! I don’t never eat fish. → I never eat fish. ~ V angličtině stačí jeden zápor.
+! I go there two times in a week. → I go there twice a week. ~ Dvakrát týdně = twice a week, bez in.
+! How many times do you feed it? (you mean “jak často”) → How often do you feed it? ~ Jak často = how often.
+? What is the difference between hardly and hard? || Hardly means almost not: I hardly slept. Hard as an adverb means with a lot of effort: I worked hard. ~ Jaký je rozdíl mezi hardly a hard? || Hardly = skoro ne: I hardly slept (skoro jsem nespal/a). Hard = tvrdě: I worked hard.
+? Can “sometimes” start a sentence? || Yes. Sometimes, usually and often can go first: “Sometimes she sings.” Always and never normally can’t. ~ Může „sometimes“ začínat větu? || Ano. Sometimes, usually i often můžou stát na začátku: Sometimes she sings. Always a never běžně ne.
+? Is it “its skin” or “it’s skin”? || Its skin. “It’s” is short for “it is” or “it has”. ~ Je to „its skin“, nebo „it’s skin“? || Its skin. „It’s“ je zkratka za it is nebo it has.

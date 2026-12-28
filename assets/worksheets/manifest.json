@@ -230,5 +230,45 @@
  "Speaking prompts": {
   "file": "speaking-prompts-worksheet.png",
   "level": "A2 to B1"
+ },
+ "B1 Preliminary: exam practice": {
+  "file": "b1-preliminary-exam-practice-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "C1 Speaking: Linking & Interaction": {
+  "file": "c1-speaking-linking-interaction-worksheet.png",
+  "level": "C1"
+ },
+ "Listening: everyday situations": {
+  "file": "listening-everyday-situations-worksheet.png",
+  "level": "A1 to B1"
+ },
+ "Listening: true stories": {
+  "file": "listening-true-stories-worksheet.png",
+  "level": "A1 to B1"
+ },
+ "Picture Practice": {
+  "file": "picture-practice-worksheet.png",
+  "level": "A1"
+ },
+ "Short stories": {
+  "file": "short-stories-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "The Animal Clock": {
+  "file": "the-animal-clock-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "The Fear Ladder": {
+  "file": "the-fear-ladder-worksheet.png",
+  "level": "A2 to B2"
+ },
+ "The Great Classroom Debate": {
+  "file": "the-great-classroom-debate-worksheet.png",
+  "level": "A2 to B2"
+ },
+ "Word Drill": {
+  "file": "word-drill-worksheet.png",
+  "level": "A1 to B1"
  }
 }
