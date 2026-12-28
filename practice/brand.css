@@ -647,3 +647,34 @@ html:not(#z):not(#z).dl-focus body .lf-theme{display:none!important}
 #plgo{display:inline-flex;align-items:center;margin:18px 0 8px;text-decoration:none}
 .hwmore{text-align:left;margin:4px 0}.hwmore>summary{cursor:pointer;font-weight:600;font-size:14px;padding:9px 2px;min-height:36px}.hwsend.need{margin:0 0 14px!important}
 .hwsend [hidden]{display:none!important}
+
+/* The path of four on a topic page and its end screen (28 Dec 2026) */
+.pth{background:#FFFDF6;border:1.5px solid #D9B968;border-radius:18px;padding:18px 18px 16px;margin:18px 0 26px;box-shadow:0 5px 0 rgba(201,164,92,.35);color:#0E1A33}
+.pth>h2{margin:0!important;font-size:22px}
+.pth .pths{margin:4px 0 10px;font-size:15px}
+.pth ol{list-style:none;margin:0;padding:0}
+.pth ol,.pth ol li{margin:0;opacity:1!important}
+html:not(#z):not(#z) body .pth ol a{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px;border-top:1px solid #EFE3C6;text-decoration:none!important;color:#0E1A33!important}
+.pth .n{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;background:#F2E6CA}
+.pth .t{flex:1;min-width:0;font-weight:700;font-size:16px;line-height:1.25}
+.pth .t small{display:block;font-weight:500;font-size:13px;color:#5B4A36;margin-top:2px}
+.pth .g{display:none;font-weight:700;font-size:15px;background:#F5C842;border-radius:999px;padding:8px 16px}
+.pth .done .n{background:#1F7A4D;color:#fff}
+.pth .now .g{display:block}
+.pth .now .n{background:#F5C842}
+html:not(#z):not(#z) body .pth ol .now a{background:rgba(245,200,66,.22);border-radius:12px}
+.pth .pthall{margin:12px 0 4px;padding:12px 14px;border-radius:12px;background:#E3F4E8;color:#14532D}
+.pth .pthmore summary{margin-top:10px;padding:12px;border:1.5px dashed #C9A45C;border-radius:12px;font-weight:700;font-size:15px;text-align:center;cursor:pointer;list-style:none}
+.pth .pthmore summary::-webkit-details-marker{display:none}
+.pth .pthmore[open] summary{margin-bottom:14px}
+#explain{scroll-margin-top:84px}
+.fin .pathsay{margin:4px 0 12px;text-align:center}
+.fin .pathsay p{margin:4px 0 0!important}
+.fin .pathdots{display:flex;gap:6px;justify-content:center;margin:0 0 6px}
+.fin .pathdots i{width:34px;height:7px;border-radius:9px;background:rgba(201,164,92,.35)}
+.fin .pathdots i.on{background:#1F7A4D}
+body[data-sec="practice"]:not(.dig) .fin .pathrow .btn{flex:1 1 100%;justify-content:center;min-height:48px;font-size:17px!important;text-decoration:none!important}
+/* the path card stays light in dark mode, so its text stays dark */
+html:not(#z):not(#z) body .pth :is(h2,summary,.pths){color:#0E1A33!important;-webkit-text-fill-color:#0E1A33}
+html:not(#z):not(#z) body .pth :is(small,.lfcz,h2 small){color:#5B4A36!important;-webkit-text-fill-color:#5B4A36}
+html:not(#z):not(#z) body .pth .pthall .lfcz{color:#14532D!important;-webkit-text-fill-color:#14532D}
