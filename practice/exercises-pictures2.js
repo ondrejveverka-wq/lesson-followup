@@ -802,7 +802,7 @@ Object.assign(window.EXERCISES, {
    {
     "img": "tw/1f95b.svg",
     "text": "Is there ___ milk in the fridge?",
-    "answer": "any"
+    "answer": ["any", "some"]
    },
    {
     "img": "tw/1f95a.svg",
@@ -822,7 +822,7 @@ Object.assign(window.EXERCISES, {
    {
     "img": "tw/1f9c0.svg",
     "text": "Do you have ___ cheese?",
-    "answer": "any"
+    "answer": ["any", "some"]
    },
    {
     "img": "tw/2615.svg",
