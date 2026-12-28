@@ -126,10 +126,19 @@ const TOPICS = [
   ['Collocations', /collocations/i],
   ['Spelling and numbers', /^spelling and numbers|numbers and prices|names & spelling/i],
 ];
+/* 28 Dec 2026: one file per topic article, tools/topics/NAME.js (see README.md there). The files are merged into the lists below. */
+const ARTICLES = fs.readdirSync(path.join(__dirname, '..', 'topics')).filter((f) => f.endsWith('.js')).sort().map((f) => require(path.join(__dirname, '..', 'topics', f)));
+const OWN_TOPIC = {}, ALSO_TOPIC = {};
+for (const A of [...ARTICLES].reverse()) {
+  if (!TOPICS.some((t) => t[0] === A.name) && (A.match || A.ids)) TOPICS.unshift([A.name, A.match || /(?!)/]);
+  for (const k of A.ids || []) { if (!EX[k]) throw new Error(`tools/topics, ${A.name}: no exercise ${k}`); if (OWN_TOPIC[k]) throw new Error(`tools/topics: ${k} is in ${A.name} and ${OWN_TOPIC[k]}`); OWN_TOPIC[k] = A.name; }
+  for (const k of A.also || []) { if (!EX[k]) throw new Error(`tools/topics, ${A.name}: no exercise ${k}`); ALSO_TOPIC[k] = A.name; }
+}
 /* the ones that read badly as a topic in Google, or are a story or game rather than a topic: no hub page, no topic prefix */
 const NOHUB = /yes, but only|where are my keys|english games|made for you|a2 level check|students logistics|just a minute/i;
-const GRAMMAR_TOPICS = new Set(TOPICS.map((t) => t[0]).filter((n) => !/^(Business English|Accounting|Idioms|Collocations|Phrasal verbs|Linking words|Spelling and numbers)$/.test(n)));
-const topicOf = (k) => { const e = EX[k], text = [e.pack || '', plain(e.title), k.startsWith('pp-') ? 'pp-' : ''].join(' ');
+const GRAMMAR_TOPICS = new Set(TOPICS.map((t) => t[0]).filter((n) => !/^(Business English|Accounting|Idioms|Collocations|Phrasal verbs|Linking words|Spelling and numbers)$/.test(n) && !ARTICLES.some((A) => A.name === n && !A.grammar)));
+for (const A of ARTICLES) if (A.grammar) GRAMMAR_TOPICS.add(A.name);
+const topicOf = (k) => { if (OWN_TOPIC[k]) return OWN_TOPIC[k]; const e = EX[k], text = [e.pack || '', plain(e.title), k.startsWith('pp-') ? 'pp-' : ''].join(' ');
   for (const [n, re] of TOPICS) if (re.test(e.pack || '') || re.test(plain(e.title)) || (n === 'Present perfect' && k.startsWith('pp-'))) return n;
   return e.pack && !NOHUB.test(e.pack) ? plain(e.pack) : ''; };
 const TOPIC = {}; slugs.forEach((k) => { TOPIC[k] = topicOf(k); });
@@ -231,10 +240,10 @@ const family = (k) => { const base = (k.match(/^(.+)-(\d+)$/) || [])[1]; return 
 const nextData = (k) => `window.EX_NEXT=${json({ ...nextFor(k), v: family(k) })};${pathData(k)}`;
 const ownCache = {};
 /* 28 Dec 2026 (his wish): the result card points to the page that explains the topic. Only pages with a real explanation: topic pages with a chart, and blog articles that teach the skill. */
-const EXPLAINED = new Set(['Present simple', 'Present continuous', 'Present perfect', 'Present perfect continuous', 'Past simple', 'Past continuous', 'Past perfect', 'Future forms', 'Conditionals', 'Passive voice', 'Modal verbs', 'Articles', 'Prepositions', 'Reported speech', 'Relative clauses', 'Comparatives and superlatives', 'Question tags', 'Spelling and numbers']);
+const EXPLAINED = new Set(['Present simple', 'Present continuous', 'Present perfect', 'Present perfect continuous', 'Past simple', 'Past continuous', 'Past perfect', 'Future forms', 'Conditionals', 'Passive voice', 'Modal verbs', 'Articles', 'Prepositions', 'Reported speech', 'Relative clauses', 'Comparatives and superlatives', 'Question tags', 'Spelling and numbers', ...ARTICLES.map((A) => A.name)]);
 const TOPIC_ALSO = [[/if: no will in the if-part/i, 'Conditionals'], [/he works, she doesn.t work/i, 'Present simple'], [/verbs with the wrong preposition/i, 'Prepositions']];
 function topicLink(k) {
-  const e = EX[k], also = TOPIC_ALSO.find(([re]) => re.test(e.pack || '')), n = also ? also[1] : TOPIC[k];
+  const e = EX[k], also = TOPIC_ALSO.find(([re]) => re.test(e.pack || '')), n = ALSO_TOPIC[k] || (also ? also[1] : TOPIC[k]);
   if (EXPLAINED.has(n) && topicFile(n)) return { n, t: 'See the rule and examples', c: 'Pravidlo a příklady, i česky', u: topicFile(n) + '#rule' };
   const post = (slug, name) => (fs.existsSync(path.join(ROOT, 'blog', slug + '.html')) ? { n: name, t: 'Read the article', c: 'Přečti si článek', u: `../blog/${slug}.html` } : null);
   if (e.type === 'listen') return post('english-listening-practice', 'How to understand spoken English');
@@ -854,6 +863,19 @@ Object.assign(TOPIC_STEPS, {
     ['Větší čísla', ['Nejdřív desítky, pak jednotky: 47 je forty-seven. Po hundred říkáme v Británii and: 230 je two hundred and thirty. V Americe se and často vynechává.', 'Po čísle nemá hundred ani thousand koncovku -s: three hundred, five thousand. Bez čísla ji má: hundreds of people.']],
   ],
 });
+for (const A of ARTICLES) {
+  if (!topicFile(A.name)) throw new Error(`tools/topics, ${A.name}: fewer than 4 exercises, so there is no page`);
+  for (const f of ['name', 'cz', 'intro', 'czIntro', 'chart', 'faq']) if (!A[f] || !A[f].length) throw new Error(`tools/topics, ${A.name}: "${f}" is missing`);
+  for (const x of A.faq) if (x.length !== 4) throw new Error(`tools/topics, ${A.name}: every question needs English and Czech: ${x[0]}`);
+  TOPIC_CHART[A.name] = typeof A.chart === 'function' ? A.chart({ czs, tbl }) : A.chart;
+  CZ_NAME[A.name] = A.cz; TOPIC_INTRO[A.name] = A.intro; CZ_INTRO[A.name] = A.czIntro;
+  if (A.steps) TOPIC_STEPS[A.name] = A.steps;
+  TOPIC_FAQ[A.name] = { q: A.faq.map((x) => [x[0], x[1]]), mistakes: A.mistakes, links: (A.links || []).map((n) => [].concat(n)) };
+  CZ_FAQ[A.name] = A.faq.map((x) => [x[2], x[3]]);
+  const S = TOPIC_SECTIONS.find((g) => g[0] === A.section);
+  if (A.section && !S) throw new Error(`tools/topics, ${A.name}: no section ${A.section}`);
+  if (S && !S[2].includes(A.name)) S[2].push(A.name);
+}
 for (const n of new Set([...EXPLAINED, ...Object.keys(TOPIC_CHART)])) if (!EXPLAINED.has(n) || !TOPIC_CHART[n]) throw new Error('EXPLAINED and TOPIC_CHART do not agree: ' + n);
 const WS_MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/worksheets/manifest.json'), 'utf8')); } catch (e) { return {}; } })();
 const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
@@ -861,7 +883,7 @@ const wsFile = (n) => (WS_MAN[n] ? `assets/worksheets/${WS_MAN[n].file}` : `asse
 const WS_IMAGES = {};
 const keepH = new Set();
 const WS_LD = {};
-HUBS.forEach((H) => { const tn = H.name.replace(/ exercises$/, ''); if (CZ_NAME[tn] && GRAMMAR_TOPICS.has(tn) && fs.existsSync(path.join(ROOT, wsFile(tn)))) { const u = `${SITE}/${wsFile(tn)}`; WS_LD[H.file] = { '@type': 'ImageObject', contentUrl: u, url: u, name: `${tn} worksheet, ${wsLvl(tn)} (${CZ_NAME[tn]})`, description: `${tn} worksheet for ${wsLvl(tn)}: sentences to complete, made from the exercises on Lesson Follow Up. No answers on the picture.`, encodingFormat: 'image/png', width: 1240, height: 1754, creator: AUTHOR, creditText: 'Ond\u0159ej Veverka, Lesson Follow Up' }; } });
+HUBS.forEach((H) => { const tn = H.name.replace(/ exercises$/, ''); if (CZ_NAME[tn] && (GRAMMAR_TOPICS.has(tn) || TOPIC_CHART[tn]) && fs.existsSync(path.join(ROOT, wsFile(tn)))) { const u = `${SITE}/${wsFile(tn)}`; WS_LD[H.file] = { '@type': 'ImageObject', contentUrl: u, url: u, name: `${tn} worksheet, ${wsLvl(tn)} (${CZ_NAME[tn]})`, description: `${tn} worksheet for ${wsLvl(tn)}: sentences to complete, made from the exercises on Lesson Follow Up. No answers on the picture.`, encodingFormat: 'image/png', width: 1240, height: 1754, creator: AUTHOR, creditText: 'Ond\u0159ej Veverka, Lesson Follow Up' }; } });
 { const odd = Object.keys(topicGroups).filter((n) => topicFile(n) && EXPLAINED.has(n) !== !!TOPIC_CHART[n]); if (odd.length) throw new Error('EXPLAINED and TOPIC_CHART differ: ' + odd.join(', ')); } /* the end screen promises an explanation only where there is one */
 for (const H of HUBS) {
   const url = `${SITE}/practice/${H.file}`;
@@ -945,6 +967,7 @@ const TOPIC_GLYPH = {
   'Accounting': `<rect x="10" y="8" width="16" height="20" rx="2.5"/><path d="M14 14h8M14 18h8M14 22h4"/><rect x="18" y="20.5" width="4" height="3" rx="1" fill="${Y}" stroke="none"/>`,
   'Business English': `<rect x="9" y="14" width="18" height="12" rx="2.5"/><path d="M14 14v-2.5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2V14M9 20h18"/><rect x="16" y="18.5" width="4" height="3" rx="1" fill="${Y}" stroke="none"/>`,
 };
+for (const A of ARTICLES) if (A.glyph) TOPIC_GLYPH[A.name] = typeof A.glyph === 'function' ? A.glyph(Y) : A.glyph;
 const THEME_ICONS = [
   [/doctor|hospital|body|health/i, `<path d="M15 9h6v6h6v6h-6v6h-6v-6H9v-6h6z" fill="${Y}" stroke="none"/>`],
   [/wedding|party|\bprom\b|prom and|christmas|toast/i, `<path d="M18 27s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12z" fill="${Y}" stroke="${Y}"/>`],

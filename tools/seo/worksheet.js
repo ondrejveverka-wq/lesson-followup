@@ -38,6 +38,14 @@ const SETS = [
   { slug: 'spelling-and-numbers', gapHead: 'Write the numbers in words, and the words in digits.', title: 'Spelling and numbers', cz: 'Hláskování a čísla', topic: /(?!)/, rule: '-teen is long and strong: fifteen (15). -ty is short: fifty (50). Tens come first: twenty-one (21). The letter E sounds like “ee” and the letter I sounds like “eye”.', url: 'practice/topic-spelling-and-numbers.html' },
 ];
 
+// 28 Dec 2026: topic articles in tools/topics/NAME.js bring their own hand-written sentences
+for (const f of fs.readdirSync(path.join(__dirname, '..', 'topics')).filter((x) => x.endsWith('.js')).sort()) {
+  const A = require(path.join(__dirname, '..', 'topics', f)), W = A.worksheet; if (!W) continue;
+  const slug = A.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  for (const x of [...(W.gaps || []), ...(W.choices || [])]) if (!/___/.test(x[0]) || !/^[ABC][12]$/.test(x[x.length - 1])) throw new Error(`${f}: ${x[0]}`);
+  SETS.push({ slug, title: A.name, cz: A.cz, gapHead: W.gapHead, rule: W.rule, url: `practice/topic-${slug}.html`, fixed: { gaps: (W.gaps || []).map(([t, l]) => ({ t, l })), choices: (W.choices || []).map(([t, o, l]) => ({ t, o, l, c: o[0] })) } });
+}
+
 // 26 Dec 2026: Ondrej's review of the picked sentences. skip = drop (other tense, off the page's rule, ambiguous), add = hand-written replacements.
 const g = (t, l) => ({ t, l }), q = (t, o, l) => ({ t, o, l, c: o[0] });
 const FIX = {
@@ -55,6 +63,7 @@ const KEEP = JSON.parse(fs.readFileSync(path.join(__dirname, 'worksheet-keep.jso
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const hash = (str) => [...str].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 function collect(S) {
+  if (S.fixed) return S.fixed;
   const gaps = [], choices = [];
   for (const [k, e] of Object.entries(EX)) {
     if (!LV.includes(e.level) || e.level === 'C1') continue;
