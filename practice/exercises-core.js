@@ -419,7 +419,7 @@ const ADD = {
       { q: 'In the Czech Republic, you ___ drive on the right.', options: ['have to', "don't have to"], answer: 0 },
       { q: "It's free. You ___ pay.", options: ["mustn't", "don't have to"], answer: 1 },
       { q: "You ___ tell anybody. It's a secret!", options: ["mustn't", "don't have to"], answer: 0 },
-      { q: '___ you wear a uniform at work?', options: ['Do you have to', 'Have you to', 'Must you to'], answer: 0 },
+      { q: '___ wear a uniform at work?', options: ['Do you have to', 'Have you to', 'Must you to'], answer: 0 },
       { q: "She ___ work at weekends. She's a nurse.", options: ['has to', 'have to', 'must to'], answer: 0 },
       { q: 'Yesterday I ___ stay late at work.', options: ['must', 'had to', 'have to'], answer: 1, explain: 'must has no past. Use had to.' },
     ],

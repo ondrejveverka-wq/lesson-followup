@@ -373,7 +373,7 @@ const ADD = {
     "text": "I don't have {much|many|a lot} time."
    },
    {
-    "text": "She has {a lot of|much|many} friends."
+    "text": "She has {a lot of|much|a lot} friends."
    },
    {
     "text": "How {much|many|lot} is it?"
@@ -388,7 +388,7 @@ const ADD = {
     "text": "Not {many|much|a lot} students were late."
    },
    {
-    "text": "How {many|much|lot} sugar do you take?"
+    "text": "How {much|many|lot} sugar do you take?"
    }
   ]
  },
@@ -816,7 +816,7 @@ const ADD = {
     "text": "She {made|did} a mistake."
    },
    {
-    "text": "Can you {do|make} me a coffee?"
+    "text": "Can you {make|do} me a coffee?"
    },
    {
     "text": "We have to {make|do} a decision."
@@ -1047,7 +1047,7 @@ const ADD = {
     "text": "Don't forget to {take|bring} your umbrella when you leave."
    },
    {
-    "text": "He {borrowed|lent} me his car."
+    "text": "He {lent|borrowed} me his car."
    },
    {
     "text": "Who {taught|learned} you to cook?"

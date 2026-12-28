@@ -1,9 +1,9 @@
 be-gap|0|I always goes with am.|K I patří vždy am.
-be-gap|1|She is: he, she, it take is.|She is: he, she, it berou is.
-be-gap|2|We takes are: we are not.|We bere are: we are not.
-be-gap|3|In a question the verb comes first: Are you...?|V otázce je sloveso na prvním místě: Are you...?
-be-gap|4|He takes is: Where is he from?|He bere is: Where is he from?
-be-gap|5|They takes are.|They bere are.
+be-gap|1|My sister = she, and he, she, it take is.|My sister = she a k he, she, it patří is.
+be-gap|2|We, you and they take are.|K we, you a they patří are.
+be-gap|3|The coffee = it, so use is.|The coffee = it, proto is.
+be-gap|4|Tom and Anna = they, so use are.|Tom and Anna = they, proto are.
+be-gap|5|It takes is.|K it patří is.
 l-dispatch-desk-2-gap-58|0|A routine with we: simple present, send.|Rutina s we: přítomný prostý, send.
 l-dispatch-desk-2-gap-58|1|Receive parts means to get them.|Receive parts znamená dostávat díly.
 l-dispatch-desk-2-gap-58|2|Trucks arrive means they come to a place.|Trucks arrive znamená, že přijíždějí.
@@ -19,7 +19,7 @@ l-dispatch-desk-2-gap-61|4|We sign papers with our name.|Papíry podepisujeme jm
 l-dispatch-desk-5-gap-84|0|Always means 100% of the time.|Always znamená 100 % případů.
 l-dispatch-desk-5-gap-84|1|Usually means most of the time.|Usually znamená většinou.
 l-dispatch-desk-5-gap-84|2|Often means many times.|Often znamená často.
-l-dispatch-desk-5-gap-84|3|Sometimes means not often.|Sometimes znamená občas.
+l-dispatch-desk-5-gap-84|3|Sometimes means on some days, but not on most days.|Sometimes znamená občas, některé dny.
 l-dispatch-desk-5-gap-84|4|Never means 0% of the time.|Never znamená 0 % případů.
 l-dispatch-desk-5-gap-84|5|Every day means once each day.|Every day znamená jednou denně.
 l-dispatch-desk-5-gap-84|6|Once a week means one time in seven days.|Once a week znamená jednou za týden.
@@ -38,9 +38,9 @@ present-for-future-gap|0|A personal arrangement: present continuous.|Osobní dom
 present-for-future-gap|1|A film schedule: present simple.|Program kina: přítomný prostý.
 present-for-future-gap|2|A plan with friends: present continuous.|Plán s přáteli: přítomný průběhový.
 present-for-future-gap|3|An arrangement with a time: present continuous.|Domluva s časem: přítomný průběhový.
-present-for-future-gap|4|Both fit: a fixed opening date or an arrangement.|Obojí sedí: pevné datum otevření nebo domluva.
+present-for-future-gap|4|An opening date is like a timetable: present simple.|Datum otevření je jako jízdní řád: přítomný čas prostý.
 present-for-future-gap|5|A booked trip: present continuous.|Zamluvený výlet: přítomný průběhový.
-present-for-future-gap|6|A team match: arranged or scheduled, both work.|Zápas týmu: domluvený nebo rozvrh, obojí funguje.
+present-for-future-gap|6|The match is already arranged: present continuous.|Zápas je už domluvený: přítomný čas průběhový.
 present-for-future-gap|7|A flight is a timetable: present simple.|Let je jízdní řád: přítomný prostý.
 wedding-quiz|0|The bride is the woman getting married.|Bride je žena, která se vdává.
 wedding-quiz|1|A honeymoon is the holiday after the wedding.|Honeymoon je dovolená po svatbě.
@@ -96,8 +96,8 @@ budapest-story-gap|9|After will use the base form: forget.|Po will následuje z�
 budapest-story-quiz|0|The story says the writer explored the streets alone.|V příběhu autor procházel ulice sám.
 budapest-story-quiz|1|The café was next to the Danube.|Kavárna byla u Dunaje.
 budapest-story-quiz|2|The café was quiet and not full of tourists.|Kavárna byla klidná a bez davů turistů.
-budapest-story-quiz|3|The writer's wallet was gone, so he could not pay.|Autorovi zmizela peněženka, a tak nemohl zaplatit.
-budapest-story-quiz|4|His friends came to help in the end.|Nakonec mu přátelé přišli na pomoc.
+budapest-story-quiz|3|The story says the wallet was gone, so there was no money for the cake.|V příběhu zmizela peněženka, a tak nebyly peníze na dort.
+budapest-story-quiz|4|The story ends with it: the friends came and paid the bill.|Tak příběh končí: přátelé přišli a zaplatili účet.
 budapest-story-quiz|5|Stolen means ukradený.|Stolen znamená ukradený.
 budapest-passive-gap|0|Passive: will be + past participle: organised.|Trpný rod: will be + příčestí: organised.
 budapest-passive-gap|1|Is + past participle: booked.|Is + příčestí: booked.
@@ -107,18 +107,18 @@ budapest-passive-gap|4|Will be + past participle: offered.|Will be + příčest�
 budapest-passive-gap|5|Hold is irregular: held.|Hold je nepravidelné: held.
 budapest-passive-gap|6|Give is irregular: given.|Give je nepravidelné: given.
 budapest-passive-gap|7|Ask is regular: asked.|Ask je pravidelné: asked.
-keys-a-an|1|Eraser starts with a vowel sound, so use an.|Eraser začíná samohláskou, proto an.
-keys-a-an|2|Wallet starts with a consonant sound, so use a.|Wallet začíná souhláskou, proto a.
-keys-a-an|3|Pen starts with a consonant sound, so use a.|Pen začíná souhláskou, proto a.
-keys-a-an|5|Apple starts with a vowel sound, so use an.|Apple začíná samohláskou, proto an.
-keys-a-an|6|Key starts with a consonant sound, so use a.|Key začíná souhláskou, proto a.
-keys-a-an|7|Phone starts with a consonant sound, so use a.|Phone začíná souhláskou, proto a.
+keys-a-an|1|Phone starts with the sound f, a consonant, so use a.|Phone začíná hláskou f, souhláskou, proto a.
+keys-a-an|2|Eraser starts with a vowel sound, so use an.|Eraser začíná samohláskou, proto an.
+keys-a-an|3|Wallet starts with a consonant sound, so use a.|Wallet začíná souhláskou, proto a.
+keys-a-an|5|Pen starts with a consonant sound, so use a.|Pen začíná souhláskou, proto a.
+keys-a-an|6|Apple starts with a vowel sound, so use an.|Apple začíná samohláskou, proto an.
+keys-a-an|7|Key starts with a consonant sound, so use a.|Key začíná souhláskou, proto a.
 keys-this-that|0|One thing near you: this.|Jedna věc blízko: this.
 keys-this-that|1|Two or more things far away: those.|Více věcí daleko: those.
 keys-this-that|2|One thing far away: that.|Jedna věc daleko: that.
-keys-this-that|3|Many things near you: these.|Více věcí blízko: these.
+keys-this-that|3|More than one thing near you: these.|Více věcí blízko: these.
 keys-this-that|4|One thing near you: this.|Jedna věc blízko: this.
-keys-this-that|5|Many things far away: those.|Více věcí daleko: those.
+keys-this-that|5|More than one thing far away: those.|Více věcí daleko: those.
 short-answers-quiz|0|Repeat the helper verb: Yes, I do.|Zopakuj pomocné sloveso: Yes, I do.
 short-answers-quiz|1|Repeat the be verb: Yes, she is.|Zopakuj sloveso be: Yes, she is.
 short-answers-quiz|2|Repeat does, negative: No, he doesn't.|Zopakuj does záporně: No, he doesn't.

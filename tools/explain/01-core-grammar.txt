@@ -17,12 +17,12 @@ ps-dodoes-quiz|6|The film is it, so use does: What time does the film start?|The
 ps-dodoes-quiz|7|My son is he, so the negative is doesn't.|My son je he, proto záporné doesn't.
 ps-dodoes-quiz|8|After doesn't use the base verb: doesn't have, not doesn't has.|Po doesn't následuje základní tvar: doesn't have, ne doesn't has.
 ps-dodoes-quiz|9|A short answer repeats the helper verb: Yes, I do.|Krátká odpověď opakuje pomocné sloveso: Yes, I do.
-superlative-gap|0|The superlative of a short adjective is the + -est: the highest.|Superlativ krátkého přídavného jména je the + -est: the highest.
-superlative-gap|1|A long adjective uses the most + adjective: the most interesting.|Dlouhé přídavné jméno tvoří superlativ the most + přídavné jméno: the most interesting.
-superlative-gap|2|Than means comparing two things: use the -er form, younger.|Than znamená porovnání dvou věcí: tvar na -er, younger.
-superlative-gap|3|Hot doubles the t before -est: the hottest.|Hot zdvojí t před -est: the hottest.
-superlative-gap|4|Comfortable is long, so use more + adjective + than.|Comfortable je dlouhé, proto more + přídavné jméno + than.
-superlative-gap|5|Good is irregular: good, better, the best.|Good je nepravidelné: good, better, the best.
+superlative-gap|0|A short adjective takes the + -est: the highest.|Krátké přídavné jméno má the + -est: the highest.
+superlative-gap|1|Good is irregular: good, better, the best.|Good je nepravidelné: good, better, the best.
+superlative-gap|2|Expensive is long, so use the most: the most expensive.|Expensive je dlouhé, proto the most: the most expensive.
+superlative-gap|3|Cold is short, so add -est: the coldest.|Cold je krátké, proto -est: the coldest.
+superlative-gap|4|Bad is irregular: bad, worse, the worst.|Bad je nepravidelné: bad, worse, the worst.
+superlative-gap|5|Funny ends in -y, so y changes to -iest: the funniest.|Funny končí na -y, proto se y mění na -iest: the funniest.
 be-do-quiz-a1|4|Use is to describe where she is from. No other verb follows.|Is použij, když říkáš, odkud je. Žádné jiné sloveso nenásleduje.
 be-do-quiz-a1|5|Live is a verb, so the negative needs doesn't: She doesn't live.|Live je sloveso, proto záporka potřebuje doesn't: She doesn't live.
 be-do-quiz-a1|6|Work is a verb, so the question needs does: Where does he work?|Work je sloveso, proto otázka potřebuje does: Where does he work?
@@ -35,7 +35,7 @@ be-do-gap-a1|0|Use be (am) with a noun: I'm not a teacher.|S podstatným jménem
 be-do-gap-a1|1|Like is a verb, so the negative is doesn't like.|Like je sloveso, záporka je doesn't like.
 be-do-gap-a1|2|Married is an adjective, so the question uses is.|Married je přídavné jméno, otázka používá is.
 be-do-gap-a1|3|Speak is a verb, so the question uses does.|Speak je sloveso, otázka používá does.
-be-do-gap-a1|4|At home is a place, so use be: we aren't.|At home je místo, proto be: we aren't.
+be-do-gap-a1|4|There is no other verb, only a place, so use be: we aren't.|Není tu jiné sloveso, jen místo, proto be: we aren't.
 be-do-gap-a1|5|Eat is a verb, so the negative uses don't.|Eat je sloveso, záporka používá don't.
 be-do-gap-a1|7|Do is the helper verb in a question with a normal verb: What do you do?|Do je pomocné sloveso v otázce s běžným slovesem: What do you do?
 be-do-gap-a1|8|Cold is an adjective, so use is.|Cold je přídavné jméno, proto is.

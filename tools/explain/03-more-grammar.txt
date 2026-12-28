@@ -118,9 +118,9 @@ pp-continuous-gap|1|For a week: have been working.|Po dobu týdne: have been wor
 pp-continuous-gap|2|All day: has been watching.|Celý den: has been watching.
 pp-continuous-gap|3|Since 9 o'clock: have been waiting.|Od devíti: have been waiting.
 pp-continuous-gap|4|All week: has been raining.|Celý týden: has been raining.
-pp-continuous-gap|5|Since 2019: has been living or has lived.|Od roku 2019: has been living nebo has lived.
+pp-continuous-gap|5|It began in 2019 and still goes on: have been + -ing.|Začalo to v roce 2019 a pořád trvá: have been + -ing.
 pp-continuous-gap|6|Negative: haven't been feeling.|Záporně: haven't been feeling.
-pp-continuous-gap|7|Red eyes show she was crying recently: have been crying.|Červené oči ukazují nedávný pláč: have been crying.
+pp-continuous-gap|7|Red eyes are the result of crying a moment ago: have been crying.|Červené oči jsou následek nedávného pláče: have been crying.
 reflexive-quiz|0|I did it to myself, so use myself.|Udělal jsem to sobě, proto myself.
 reflexive-quiz|1|Julia is she, so herself.|Julia je she, proto herself.
 reflexive-quiz|2|By ourselves means without help.|By ourselves znamená bez pomoci.
@@ -151,17 +151,17 @@ modals-quiz|6|If I were you, I would... is the pattern for advice.|If I were you
 modals-quiz|7|Should gives advice.|Should dává radu.
 modals-quiz|8|Might not have heard: a possible reason in the past.|Might not have heard: možný důvod v minulosti.
 modals-quiz|9|Might shows a possibility.|Might ukazuje možnost.
-modals-gap|0|Can or could offers help.|Can nebo could nabízí pomoc.
+modals-gap|0|You offer help: I can help you.|Nabízíš pomoc: I can help you.
 modals-gap|1|Might shows a possibility: he might be working.|Might ukazuje možnost: he might be working.
 modals-gap|2|Should gives advice.|Should dává radu.
 modals-gap|3|Can shows ability.|Can ukazuje schopnost.
 modals-gap|4|Should gives advice.|Should dává radu.
 modals-gap|5|Would shows an imagined result.|Would ukazuje představovaný výsledek.
 modals-gap|6|Would you like is a polite offer.|Would you like je zdvořilá nabídka.
-modals-gap|7|Must not is a rule or a ban.|Must not je pravidlo nebo zákaz.
+modals-gap|7|It's against the rules, so it is not allowed: may not.|Je to proti pravidlům, tedy není to dovoleno: may not.
 conjunctions-quiz|4|If introduces a condition.|If uvádí podmínku.
-conjunctions-quiz|8|Because gives the reason, before the reason.|Because uvádí důvod a stojí před ním.
-conjunctions-quiz|9|So gives the result, after the reason.|So uvádí výsledek a stojí za důvodem.
+conjunctions-quiz|8|Because comes before the reason: I didn't sleep well.|Because stojí před důvodem: I didn't sleep well.
+conjunctions-quiz|9|So comes before the result: I'm tired.|So stojí před následkem: I'm tired.
 conjunctions-b1-quiz|0|When shows time. After when use the present for the future.|When ukazuje čas. Po when se pro budoucnost používá přítomný čas.
 conjunctions-b1-quiz|1|Until means up to that moment.|Until znamená až do té chvíle.
 conjunctions-b1-quiz|3|If introduces a condition.|If uvádí podmínku.

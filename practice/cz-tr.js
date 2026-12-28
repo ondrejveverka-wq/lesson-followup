@@ -439,7 +439,7 @@ window.CZ_TR = {
 "In the Czech Republic, you ___ drive on the right.": "V České republice ___ jezdit vpravo.",
 "It's free. You ___ pay.": "Je to zdarma. ___ platit.",
 "You ___ tell anybody. It's a secret!": "___ to nikomu říkat. Je to tajemství!",
-"___ you wear a uniform at work?": "___ nosit v práci uniformu?",
+"___ wear a uniform at work?": "___ nosit v práci uniformu?",
 "She ___ work at weekends. She's a nurse.": "O víkendech ___ pracovat. Je zdravotní sestra.",
 "Yesterday I ___ stay late at work.": "Včera jsem ___ zůstat dlouho v práci.",
 "Is Petr here? – No, he hasn't arrived ___.": "Je tady Petr? – Ne, ___ nepřišel.",
