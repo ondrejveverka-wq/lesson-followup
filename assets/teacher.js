@@ -172,7 +172,7 @@ window.LF_TEACHER = window.LF_TEACHER || {
   /* pop-ups keep the keyboard: Tab goes round inside the top one, not over the page behind it */
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Tab') return;
-    var all = document.querySelectorAll('.pmodal,.lfsh,.lfqr,.fin'), m = all[all.length - 1]; if (!m) return;
+    var all = document.querySelectorAll('.pmodal,.lfsh,.lfqr,.fin,.acpop'), m = all[all.length - 1]; if (!m) return;
     var f = [].filter.call(m.querySelectorAll('a[href],button,input,select,textarea,summary'), function (x) { return !x.disabled && x.offsetParent; }); if (!f.length) return;
     var a = document.activeElement, first = f[0], last = f[f.length - 1];
     if (!m.contains(a) || (e.shiftKey ? a === first : a === last)) { e.preventDefault(); (e.shiftKey && m.contains(a) ? last : first).focus(); }

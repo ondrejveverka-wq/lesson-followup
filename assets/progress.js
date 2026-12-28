@@ -163,8 +163,8 @@
       api('/learner/auth', { method: 'POST', body: { credential: r.credential } }).then(function (j) {
         var id = idOf(j.learner && j.learner.email), was = get('lf-owner'); if (was && was !== id) forget(); set('lf-owner', id);
         set(KEY, JSON.stringify({ token: j.token, name: (j.learner && j.learner.name) || '' }));
-        paintAll(); try { document.dispatchEvent(new CustomEvent('lf-signed-in')); } catch (e) {}
-        return sync().then(function (ch) { if (ch || /\/(account|login|index)?(\.html)?$/.test(location.pathname)) location.reload(); }); /* the progress pages are drawn again with the account's data */
+        paintAll(); var stay = false; try { stay = !document.dispatchEvent(new CustomEvent('lf-signed-in', { cancelable: true })); } catch (e) {} /* whoever cancels it (account-pop.js) keeps the page as it is */
+        return sync().then(function (ch) { if (stay) return; if (ch || /\/(account|login|index)?(\.html)?$/.test(location.pathname)) location.reload(); }); /* the progress pages are drawn again with the account's data */
       }).catch(function (e) { slot.textContent = e.message; });
     } });
     google.accounts.id.renderButton(slot, { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill' });
