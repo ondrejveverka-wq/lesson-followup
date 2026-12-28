@@ -637,6 +637,7 @@ html:not(#z):not(#z).dl-focus body .lf-theme{display:none!important}
 .fin .hwsaved:empty{display:none}
 .fin .hwsaved.wait{background:#FFF1C9;color:#5C4300}
 .fin .hwend{margin:12px 0 0;font-weight:600}
+.fin .finlinks a.btn{display:inline-flex;align-items:center;justify-content:center}
 .fin h2:focus,.playstage .q:focus{outline:none}
 /* right and wrong also by a sign, not only by colour */
 .opt.ok::after,.circ.ok::after,.lopt.ok::after{content:" \2713";font-weight:700}
