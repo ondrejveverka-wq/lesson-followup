@@ -9,9 +9,9 @@ binding = "DB"
 database_name = "lessonfollowup-teachers"
 database_id = "aafd660c-e25e-48f3-9e74-0619001dc7cc"
 
-# Once a day: delete old rate-limit counters and expired sign-ins.
+# 03:17 UTC: delete old rate-limit counters and expired sign-ins. 06:30 UTC (7:30 or 8:30 in Prague): the e-mails of the learning roads.
 [triggers]
-crons = ["17 3 * * *"]
+crons = ["17 3 * * *", "30 6 * * *"]
 
 [vars]
 # Pages that may call this server, and that teachers may share. The first one is used in e-mail links.
@@ -30,6 +30,11 @@ PER_LINK_PER_DAY = "60"
 PER_DEVICE_PER_MINUTE = "5"
 PER_DEVICE_PER_DAY = "40"
 SHARES_PER_DAY = "200"
+# The two e-mails of a learning road (src/roads.js). ROAD_MAILS = "0" switches them off. ROAD_CRON must be the same as the second cron above. SELF_URL is this server, for the one-click unsubscribe of mail apps.
+ROAD_MAILS = "1"
+ROAD_CRON = "30 6 * * *"
+ROAD_MAILS_PER_DAY = "40"
+SELF_URL = "https://lessonfollowup-teachers.onrejveverka.workers.dev"
 OPENS_PER_DEVICE_PER_LINK_DAY = "5"
 # The e-mail key is NOT here. Set it with:  npx wrangler secret put RESEND_API_KEY
 
