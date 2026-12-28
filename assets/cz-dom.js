@@ -20,7 +20,8 @@
   document.head.appendChild(st);
 
   var exact = null, tpls = null, built = 0;
-  function norm(s) { return String(s).replace(/\s+/g, ' ').trim(); }
+  /* no space before a full stop or comma: a link or bold word at the end of a sentence would leave one (28 Dec 2026) */
+  function norm(s) { return String(s).replace(/\s+/g, ' ').replace(/ ([.,;:!?)])/g, '$1').replace(/\( /g, '(').trim(); }
   function esc(s) { return s.replace(/[.*+?^$()|[\]\\]/g, '\\$&'); }
   function build() {
     var list = window.LF_CZ_D || [];
@@ -103,7 +104,7 @@
   /* the page already has its own Czech line right after this text (older pages): do not add a second one */
   function hasCzechNext(e) {
     var n = e.nextElementSibling; if (!n || n.classList.contains('lfz')) return false;
-    var t = n.textContent || ''; return /[áčďéěíňóřšťúůýž]/i.test(t) && t.length < (e.textContent || '').length * 2 + 80;
+    var t = (n.textContent || '').replace(/Ondřej( Veverka)?/g, ''); return /[áčďéěíňóřšťúůýž]/i.test(t) && t.length < (e.textContent || '').length * 2 + 80;
   }
   var busy = false;
   function put(e, cz, src) {
