@@ -122,7 +122,7 @@ cond-gap|2|Second conditional: if + past simple, would + verb: won.|Druhá podm�
 cond-gap|3|Second conditional result: would + base verb.|Výsledek druhé podmínky: would + základní tvar.
 cond-gap|4|Third conditional: if + had + participle, would have + participle.|Třetí podmínka: if + had + příčestí, would have + příčestí.
 cond-gap|5|Third conditional result: would have + past participle.|Výsledek třetí podmínky: would have + příčestí.
-pp-basic-quiz|0|Present perfect: have + past participle. Twice this year is not finished yet.|Předpřítomný čas: have + příčestí. Twice this year ještě neskončil.
+pp-basic-quiz|0|This year is not over yet, so use the present perfect: have been.|Tento rok ještě neskončil, proto předpřítomný čas: have been.
 pp-basic-quiz|1|Yet goes with the present perfect: hasn't finished.|Yet se pojí s předpřítomným časem: hasn't finished.
 pp-basic-quiz|2|Ever goes after have/has in a question: Have you ever eaten?|Ever stojí v otázce za have/has: Have you ever eaten?
 pp-basic-quiz|3|Since goes with a starting point: since 2015.|Since se pojí s počátkem: since 2015.

@@ -62,7 +62,7 @@ Object.assign(window.EXERCISES, {
     type: "quiz", level: "A2", pack: "A trip to Budapest",
     title: "Lost in Budapest: what happened?",
     description: "Questions about the story.",
-    instructions: "Last summer I went to Budapest. I got lost, found a quiet café by the Danube and ordered cake and coffee. When I stood up, my wallet was gone. The waiter was angry. My friends came and paid the bill.",
+    instructions: "Last summer I went to Budapest. I explored the streets alone and got lost. Then I found a quiet café by the Danube and ordered cake and coffee. When I stood up, my wallet was gone. The waiter was angry. My friends came and paid the bill.",
     items: [
       { q: "Why did the writer get lost?", options: ["The writer explored the streets alone.", "The writer took the wrong bus.", "The writer's phone died."], answer: 0 },
       { q: "Where was the café?", options: ["Next to the hotel", "Next to the Danube", "At the station"], answer: 1 },

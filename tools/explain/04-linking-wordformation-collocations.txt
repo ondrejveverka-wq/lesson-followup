@@ -152,7 +152,7 @@ b2-collocations-make-take|5|We take advantage of something.|Říkáme take advan
 b2-collocations-make-take|6|We give or make a speech.|Říkáme give nebo make a speech.
 b2-collocations-make-take|7|We take care of someone.|Říkáme take care of.
 b2-word-formation|0|Solve becomes the noun solution.|Solve se mění na podstatné jméno solution.
-b2-word-formation|1|An adverb ends in -ally here: enthusiastically.|Příslovce končí tady na -ally: enthusiastically.
+b2-word-formation|1|How did she speak? Use an adverb, adjective + -ally: enthusiastically.|Jak mluvila? Potřebujeme příslovce, přídavné jméno + -ally: enthusiastically.
 b2-word-formation|2|Before decision we need an adjective: wise.|Před decision je potřeba přídavné jméno: wise.
 b2-word-formation|3|Create becomes the noun creativity.|Create se mění na podstatné jméno creativity.
 b2-word-formation|4|Succeed becomes the noun success.|Succeed se mění na podstatné jméno success.

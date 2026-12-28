@@ -57,7 +57,7 @@ add('b2-reporting-passive', { type: 'write', level: 'B2', pack: 'Passive voice',
   { prompt: 'People say that he is very rich. → He…', answer: ['He is said to be very rich.'] },
   { prompt: 'People believe that the house is 300 years old. → The house…', answer: ['The house is believed to be 300 years old.'] },
   { prompt: 'People know that she speaks five languages. → She…', answer: ['She is known to speak five languages.'] },
-  { prompt: 'They say that the weather will get worse. → The weather…', answer: ['The weather is said to get worse.', 'The weather is said to be getting worse.'] },
+  { prompt: 'They expect that the weather will get worse. → The weather…', answer: ['The weather is expected to get worse.'] },
   { prompt: 'People think that he left the country. → He…', answer: ['He is thought to have left the country.'] },
   { prompt: 'Everybody expects that the prices will rise. → The prices…', answer: ['The prices are expected to rise.'] }] });
 add('b2-word-formation', { type: 'gap', level: 'B2', pack: 'Word formation', area: 'vocab', title: 'Word formation: noun, adjective, adverb', description: 'Change the word in capitals.', instructions: 'Write the correct form of the word in brackets.', items: [

@@ -55,7 +55,7 @@ window.CZ_TR = Object.assign(window.CZ_TR || {}, {
  "People say that he is very rich. → He…": "Lidé říkají, že je velmi bohatý. → Je…",
  "People believe that the house is 300 years old. → The house…": "Lidé věří, že ten dům je 300 let starý. → Ten dům…",
  "People know that she speaks five languages. → She…": "Lidé vědí, že mluví pěti jazyky. → Ona…",
- "They say that the weather will get worse. → The weather…": "Říká se, že počasí bude horší. → Počasí…",
+ "They expect that the weather will get worse. → The weather…": "Očekává se, že počasí bude horší. → Počasí…",
  "People think that he left the country. → He…": "Lidé si myslí, že odjel ze země. → On…",
  "Everybody expects that the prices will rise. → The prices…": "Všichni očekávají, že ceny porostou. → Ceny…",
  "We need a quick ___ to this problem. (SOLVE)": "Potřebujeme rychlé ___ tohoto problému. (SOLVE)",

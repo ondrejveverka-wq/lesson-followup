@@ -1,0 +1,525 @@
+steps-be-1|0|I always goes with am.|K I patří vždy am.
+steps-be-1|1|My parents = they, so are.|My parents = they, proto are.
+steps-be-1|2|It takes is.|It má is.
+steps-be-1|3|In a question the verb comes first, and you takes are.|V otázce je sloveso první a you má are.
+steps-be-1|4|We takes are: we aren't.|We má are: we aren't.
+steps-be-1|5|My brother = he: isn't. Not alone is not enough, you need the verb.|My brother = he: isn't. Samotné not nestačí, chybí sloveso.
+steps-be-1|6|Your phone = one thing: is.|Your phone = jedna věc: is.
+steps-be-1|7|Your sister = she: Is, at the start of the question.|Your sister = she: Is, na začátku otázky.
+steps-be-2|0|She + is, and a job needs a: a doctor.|She + is a povolání potřebuje a: a doctor.
+steps-be-2|1|I am not = I'm not. English says I am hungry, not I have hunger.|I am not = I'm not. Anglicky I am hungry, ne I have hunger.
+steps-be-2|2|In a question the verb comes first: Are you.|V otázce je sloveso první: Are you.
+steps-be-2|3|They + are + not = they aren't.|They + are + not = they aren't.
+steps-be-2|4|In a question the verb comes first: Is it.|V otázce je sloveso první: Is it.
+steps-be-2|5|We + are = we're.|We + are = we're.
+steps-be-2|6|Question word, then the verb. Keys are plural: are.|Tázací slovo, pak sloveso. Keys je množné číslo: are.
+steps-be-2|7|My car = it: isn't.|My car = it: isn't.
+steps-ps1-1|0,3|I, you, we, they take don't. Doesn't is for he, she, it.|I, you, we, they mají don't. Doesn't je pro he, she, it.
+steps-ps1-1|1|Work is an action, so the question needs Do. You takes do.|Work je činnost, otázka potřebuje Do. You má do.
+steps-ps1-1|2|We + basic verb, with no -s.|We + základní tvar, bez -s.
+steps-ps1-1|4,7|The question needs do, and you takes do, not does.|Otázka potřebuje do a you má do, ne does.
+steps-ps1-1|5|Do you …? No, I don't. The answer repeats the helper.|Do you …? No, I don't. Odpověď opakuje pomocné sloveso.
+steps-ps1-1|6|My friends and I = we, so no -s.|My friends and I = we, proto bez -s.
+steps-ps1-2|0,5|I, you, we, they + basic verb, with no -s.|I, you, we, they + základní tvar, bez -s.
+steps-ps1-2|1,3,7|I, we, they + don't + basic verb.|I, we, they + don't + základní tvar.
+steps-ps1-2|2|Do + you + basic verb.|Do + you + základní tvar.
+steps-ps1-2|4,6|Question word + do + you + verb.|Tázací slovo + do + you + sloveso.
+steps-ps2-1|0,4|He, she, it: the verb takes -s.|He, she, it: sloveso má -s.
+steps-ps2-1|1|He + doesn't + basic verb.|He + doesn't + základní tvar.
+steps-ps2-1|2|Your dad = he, so Does.|Your dad = he, proto Does.
+steps-ps2-1|3|After -ch the ending is -es: watches.|Po -ch je koncovka -es: watches.
+steps-ps2-1|5|Have is special: he has.|Have je výjimka: he has.
+steps-ps2-1|6|Does already has the -s, so the verb stays basic: live.|-s už má does, sloveso zůstává v základním tvaru: live.
+steps-ps2-1|7|After -o the ending is -es: goes.|Po -o je koncovka -es: goes.
+steps-ps2-2|0|My brother = he: go + es = goes.|My brother = he: go + es = goes.
+steps-ps2-2|1|She has, never she haves.|She has, nikdy she haves.
+steps-ps2-2|2,5|He doesn't + basic verb. The -s is already in doesn't.|He doesn't + základní tvar. -s už je v doesn't.
+steps-ps2-2|3,7|She takes does, and the verb stays basic.|She má does a sloveso zůstává v základním tvaru.
+steps-ps2-2|4|Consonant + y changes to -ies: studies.|Souhláska + y se mění na -ies: studies.
+steps-ps2-2|6|After -ch the ending is -es: watches.|Po -ch je koncovka -es: watches.
+steps-can-1|0,3|After can comes the basic verb: no to and no -s.|Po can je základní tvar: bez to a bez -s.
+steps-can-1|1|The negative is can't, never don't can.|Zápor je can't, nikdy don't can.
+steps-can-1|2,5|In a question can comes first. No do.|V otázce je can první. Bez do.
+steps-can-1|4|Can you …? Yes, I can. The answer repeats can.|Can you …? Yes, I can. Odpověď opakuje can.
+steps-can-1|6|Can't + verb, without to.|Can't + sloveso, bez to.
+steps-can-1|7|Can never takes -s.|Can nikdy nemá -s.
+steps-can-2|0,5|Can + basic verb. No -s and no to.|Can + základní tvar. Bez -s a bez to.
+steps-can-2|1,3,7|Can't + basic verb, without to.|Can't + základní tvar, bez to.
+steps-can-2|2,4,6|In a question can stands before the person. No do.|V otázce je can před osobou. Bez do.
+steps-pc-1|0|Right now: is + verb + -ing. You need both parts.|Právě teď: is + sloveso + -ing. Obě části jsou nutné.
+steps-pc-1|1,7|In a question are comes before you.|V otázce je are před you.
+steps-pc-1|2|The negative is I'm not + -ing. No don't here.|Zápor je I'm not + -ing. Bez don't.
+steps-pc-1|3|Are + -ing, and sit doubles the t: sitting.|Are + -ing a sit zdvojí t: sitting.
+steps-pc-1|4|Look! = it is happening now: is snowing.|Look! = děje se to teď: is snowing.
+steps-pc-1|5|In a question is comes before she. No does with -ing.|V otázce je is před she. S -ing není does.
+steps-pc-1|6|Call you back = we are eating right now: are having.|Call you back = právě jíme: are having.
+steps-pc-2|0,3|Am, is, are + verb + -ing.|Am, is, are + sloveso + -ing.
+steps-pc-2|1,4|Not goes after am or is: I'm not, it isn't.|Not je za am nebo is: I'm not, it isn't.
+steps-pc-2|2|Are you + -ing.|Are you + -ing.
+steps-pc-2|5,7|Question word + is or are + person + -ing.|Tázací slovo + is nebo are + osoba + -ing.
+steps-pc-2|6|The children = they: are. Swim doubles the m: swimming.|The children = they: are. Swim zdvojí m: swimming.
+steps-waswere-1|0|Yesterday is past, and I takes was.|Yesterday je minulost a I má was.
+steps-waswere-1|1|My parents = they: were.|My parents = they: were.
+steps-waswere-1|2,4|You always takes were, and there is no did with be.|You má vždy were a u be není did.
+steps-waswere-1|3|The film = it: wasn't.|The film = it: wasn't.
+steps-waswere-1|5|Last weekend is past, and it takes was.|Last weekend je minulost a it má was.
+steps-waswere-1|6|We takes were: weren't.|We má were: weren't.
+steps-waswere-1|7|The hotel = it: Was, at the start of the question.|The hotel = it: Was, na začátku otázky.
+steps-waswere-2|0|I takes was.|I má was.
+steps-waswere-2|1,3|Were stands before you. No did with be.|Were stojí před you. U be není did.
+steps-waswere-2|2|The shops = they: weren't.|The shops = they: weren't.
+steps-waswere-2|4,7|One person or thing: wasn't.|Jedna osoba nebo věc: wasn't.
+steps-waswere-2|5|We takes were.|We má were.
+steps-waswere-2|6|The food = it, and the verb comes first: Was.|The food = it a sloveso je první: Was.
+steps-past-1|0|Go is irregular: went.|Go je nepravidelné: went.
+steps-past-1|1,7|Didn't + basic verb. The past is already in did.|Didn't + základní tvar. Minulost už je v did.
+steps-past-1|2|Did + you + basic verb: have.|Did + you + základní tvar: have.
+steps-past-1|3|Consonant + y changes to -ied: studied.|Souhláska + y se mění na -ied: studied.
+steps-past-1|4|Got off is past too. Stop doubles the p: stopped.|Got off je také minulost. Stop zdvojí p: stopped.
+steps-past-1|5|Did stands before you, and the verb stays basic: get.|Did je před you a sloveso je v základním tvaru: get.
+steps-past-1|6|Buy is irregular: bought.|Buy je nepravidelné: bought.
+steps-past-2|0|Meet is irregular: met.|Meet je nepravidelné: met.
+steps-past-2|1,5|Didn't + basic verb. The past is already in did.|Didn't + základní tvar. Minulost už je v did.
+steps-past-2|2|Did + you + basic verb.|Did + you + základní tvar.
+steps-past-2|3|Eat is irregular: ate.|Eat je nepravidelné: ate.
+steps-past-2|4,7|Question word + did + you + basic verb.|Tázací slovo + did + you + základní tvar.
+steps-past-2|6|Write is irregular: wrote.|Write je nepravidelné: wrote.
+steps-there-1|0|One park: there is.|Jeden park: there is.
+steps-there-1|1|Two bathrooms: there are.|Dvě koupelny: there are.
+steps-there-1|2|Restaurants are plural, and in a question are comes first.|Restaurants je množné číslo a v otázce je are první.
+steps-there-1|3|After not use any.|Po záporu je any.
+steps-there-1|4|A positive sentence and more than one: some.|Kladná věta a víc než jeden: some.
+steps-there-1|5|One lift, and in a question is comes first.|Jeden výtah a v otázce je is první.
+steps-there-1|6|One cinema: there isn't.|Jedno kino: there isn't.
+steps-there-1|7|In most questions use any.|Ve většině otázek je any.
+steps-there-2|0|One supermarket: there's a.|Jeden supermarket: there's a.
+steps-there-2|1|Shops, plural and negative: there aren't any.|Obchody, množné číslo a zápor: there aren't any.
+steps-there-2|2|One bank: Is there a.|Jedna banka: Is there a.
+steps-there-2|3|Pictures, plural and positive: there are some.|Obrázky, množné číslo a klad: there are some.
+steps-there-2|4,7|Plural in a question: Are there any.|Množné číslo v otázce: Are there any.
+steps-there-2|5|One TV, negative: there isn't a.|Jedna televize, zápor: there isn't a.
+steps-there-2|6|One castle, and old starts with a vowel: there's an.|Jeden hrad a old začíná samohláskou: there's an.
+steps-compare-1|0|Small is short: smaller. Than = two things.|Small je krátké: smaller. Than = dvě věci.
+steps-compare-1|1|One hotel out of all in town, and a long word: the most expensive.|Jeden hotel ze všech ve městě a dlouhé slovo: the most expensive.
+steps-compare-1|2|Hot is short and doubles the t: hotter.|Hot je krátké a zdvojí t: hotter.
+steps-compare-1|3|Good, better, the best. One out of the team.|Good, better, the best. Jedna z celého týmu.
+steps-compare-1|4|Comfortable is long: more comfortable than.|Comfortable je dlouhé: more comfortable than.
+steps-compare-1|5|Good is irregular: better.|Good je nepravidelné: better.
+steps-compare-1|6|Bad, worse, the worst. One day out of your life.|Bad, worse, the worst. Jeden den z celého života.
+steps-compare-1|7|After a comparative comes than. Then means potom.|Po 2. stupni je than. Then znamená potom.
+steps-compare-2|0,2|A short word takes -er + than.|Krátké slovo má -er + than.
+steps-compare-2|1|Easy ends in -y: easier than.|Easy končí na -y: easier than.
+steps-compare-2|3|Expensive is long: more expensive than.|Expensive je dlouhé: more expensive than.
+steps-compare-2|4,7|One out of all: the + -est.|Jeden ze všech: the + -est.
+steps-compare-2|5|Good, better, the best.|Good, better, the best.
+steps-compare-2|6|Good is irregular: better than.|Good je nepravidelné: better than.
+steps-goingto-1|0,7|You need am, is or are before going to.|Před going to musí být am, is nebo are.
+steps-goingto-1|1,5|In a question are comes before the person. No do.|V otázce je are před osobou. Bez do.
+steps-goingto-1|2|The negative is isn't going to, not doesn't.|Zápor je isn't going to, ne doesn't.
+steps-goingto-1|3,4,6|After going to comes the basic verb.|Po going to je základní tvar slovesa.
+steps-goingto-2|0,3,6|Am, is, are + going to + basic verb.|Am, is, are + going to + základní tvar.
+steps-goingto-2|1,5|Not goes after am, is, are: I'm not, they aren't.|Not je za am, is, are: I'm not, they aren't.
+steps-goingto-2|2|Are + you + going to + verb.|Are + you + going to + sloveso.
+steps-goingto-2|4,7|Question word + is or are + person + going to.|Tázací slovo + is nebo are + osoba + going to.
+steps-pp-1|0|Your whole life up to now: have + never + past participle. Only one negative.|Celý život až dosud: have + never + příčestí minulé. Jen jeden zápor.
+steps-pp-1|1|Ever = in your whole life: have + been.|Ever = za celý život: have + been.
+steps-pp-1|2|She takes has, and the third form is written.|She má has a třetí tvar je written.
+steps-pp-1|3|Not yet, and we takes have: haven't finished.|Not yet a we má have: haven't finished.
+steps-pp-1|4|My dad = he: has.|My dad = he: has.
+steps-pp-1|5|Have you …? Yes, I have. The answer repeats the helper.|Have you …? Yes, I have. Odpověď opakuje pomocné sloveso.
+steps-pp-1|6|After have comes the past participle: lived.|Po have je příčestí minulé: lived.
+steps-pp-1|7|In a question about your life use ever. Never is negative.|V otázce o životních zkušenostech je ever. Never je zápor.
+steps-pp-2|0|Have you ever + past participle: ride, rode, ridden.|Have you ever + příčestí minulé: ride, rode, ridden.
+steps-pp-2|1|Three times in your life up to now: have been.|Třikrát za život dosud: have been.
+steps-pp-2|2|She has never + driven. Never is already negative.|She has never + driven. Never už zápor je.
+steps-pp-2|3|He takes has: Has he ever.|He má has: Has he ever.
+steps-pp-2|4|Before = some time up to now: have met.|Before = někdy předtím až dosud: have met.
+steps-pp-2|5|Have + never + past participle, with no second not.|Have + never + příčestí minulé, bez druhého not.
+steps-pp-2|6|Lose, lost, lost: Have you ever lost.|Lose, lost, lost: Have you ever lost.
+steps-pp-2|7|My parents = they: have. See, saw, seen.|My parents = they: have. See, saw, seen.
+steps-pp-past-1|0|In 2018 says when, so past simple.|In 2018 říká kdy, proto minulý prostý čas.
+steps-pp-past-1|1|Ever = in your life, no exact time: have + seen.|Ever = za život, bez přesného času: have + seen.
+steps-pp-past-1|2|She can't find them now, the result matters: has lost.|Nemůže je najít teď, jde o výsledek: has lost.
+steps-pp-past-1|3|When asks for the exact time: past simple with did.|When se ptá na přesný čas: minulý čas s did.
+steps-pp-past-1|4|Many times up to now, no exact time: have been.|Mnohokrát až dosud, bez přesného času: have been.
+steps-pp-past-1|5|Last winter says when, so past simple.|Last winter říká kdy, proto minulý prostý čas.
+steps-pp-past-1|6|Not yet = up to now: haven't seen.|Not yet = až dosud: haven't seen.
+steps-pp-past-1|7|Two years ago says when, so past simple: went.|Two years ago říká kdy, proto minulý čas: went.
+steps-pp-past-2|0,2,4,6|Ever = in your life, no exact time: Have you ever + past participle.|Ever = za život, bez přesného času: Have you ever + příčestí minulé.
+steps-pp-past-2|1,3,5|Now you ask about that one time: did + basic verb.|Teď se ptáte na tu jednu událost: did + základní tvar.
+steps-pp-past-2|7|One finished event, and be makes questions without did: was it.|Jedna ukončená událost a be tvoří otázku bez did: was it.
+toast-would-like-write-a2|0,1,2,3,4,5,6|Would like + to + verb. More polite than I want.|Would like + to + sloveso. Zdvořilejší než I want.
+toast-thank-for-write-a2|0,2,4|Thank you for + noun.|Thank you for + podstatné jméno.
+toast-thank-for-write-a2|3,5,6,7|After for the verb has -ing.|Po for má sloveso -ing.
+toast-quiz-a2|3|After would like use to + verb.|Po would like je to + sloveso.
+toast-quiz-a2|4|Thank you always goes with for.|Thank you se pojí vždy s for.
+b1-adj-prep-quiz|1|The pair is interested in.|Pojí se interested in.
+b1-adj-prep-quiz|2|The pair is keen on.|Pojí se keen on.
+b1-adj-prep-quiz|3|The pair is proud of.|Pojí se proud of.
+b1-adj-prep-quiz|4|The pair is concentrate on.|Pojí se concentrate on.
+b1-adj-prep-quiz|5|Apply for a job, apply to a company.|Apply for a job, ale apply to a company.
+b1-adj-prep-quiz|6|The pair is rely on.|Pojí se rely on.
+b1-adj-prep-quiz|8|A person is familiar with a thing.|Člověk je familiar with něco.
+b1-adj-prep-quiz|9|The pair is belong to.|Pojí se belong to.
+purpose-circle|0,4,5,7,10|To + verb says why somebody does it. No for before the verb.|To + sloveso říká, proč to někdo dělá. Před slovesem není for.
+purpose-circle|1,3,8|A subject and a verb follow, so use so that.|Následuje podmět a sloveso, proto so that.
+purpose-circle|2|What a thing is used for: for + -ing.|K čemu věc slouží: for + -ing.
+purpose-circle|6|In order to + verb = to + verb, only more formal.|In order to + sloveso = to + sloveso, jen formálnější.
+purpose-circle|9|The negative purpose is so as not to + verb.|Záporný účel je so as not to + sloveso.
+purpose-write|0,1|The same person does both, so to + verb is enough.|Obojí dělá stejná osoba, proto stačí to + sloveso.
+purpose-write|2,4,5|So that needs a subject and a verb: so that the baby could.|So that chce podmět a sloveso: so that the baby could.
+purpose-write|3|He wants to avoid it: so as not to + verb.|Chce se tomu vyhnout: so as not to + sloveso.
+purpose-write|6|In order to + basic verb.|In order to + základní tvar.
+purpose-write|7|What the app is used for: for + -ing.|K čemu aplikace slouží: for + -ing.
+articles-b2-quiz|4|He was there as a prisoner, that is what prison is for: no article.|Byl tam jako vězeň, k tomu vězení slouží: bez členu.
+articles-b2-quiz|7|Play + musical instrument: the.|Play + hudební nástroj: the.
+articles-b2-quiz|9|The kids are there to learn, that is what school is for: no article.|Děti se tam učí, k tomu škola slouží: bez členu.
+articles-b2-quiz|10|Mountain ranges in the plural take the: the Alps.|Pohoří v množném čísle mají the: the Alps.
+mfy-livecam-quiz-b2|4|The second sentence is the result of the first: As a result.|Druhá věta je výsledek první: As a result.
+mfy-livecam-quiz-b2|7|Thus = because of this. Whereas and nonetheless show contrast.|Thus = a díky tomu. Whereas a nonetheless vyjadřují kontrast.
+mfy-livecam-gap-b2|0|Two parts in one sentence, and the second is a surprise: even though.|Dvě části v jedné větě, druhá překvapí: even though.
+mfy-livecam-gap-b2|1|After a full stop and before a comma: nevertheless = but still.|Po tečce a před čárkou: nevertheless = přesto.
+mfy-livecam-gap-b2|2|The purpose, with a subject and can after it: so that.|Účel a za ním podmět a can: so that.
+mfy-livecam-gap-b2|3|A result after a full stop: consequently.|Výsledek po tečce: consequently.
+mfy-livecam-gap-b2|4|A noun follows (the time difference): owing to or due to.|Následuje podstatné jméno (the time difference): owing to nebo due to.
+mfy-livecam-gap-b2|5|Two different facts side by side: whereas.|Dvě odlišné skutečnosti vedle sebe: whereas.
+mfy-livecam-gap-b2|6|Unless already means if not, so you need no second not.|Unless už znamená pokud ne, druhý zápor nepotřebuje.
+mfy-livecam-gap-b2|7|Before -ing use despite or in spite of.|Před -ing je despite nebo in spite of.
+mfy-livecam-gap-b2|8|You add one more fact after a full stop: moreover.|Po tečce přidáváte další fakt: moreover.
+mfy-livecam-gap-b2|9|Provided that = only if.|Provided that = pod podmínkou, že.
+mfy-livecam-write-b2|0,1|Even though and although + subject + verb. No but in the other part.|Even though a although + podmět + sloveso. V druhé části už není but.
+mfy-livecam-write-b2|2|In spite of + -ing. The person or thing comes in the other part.|In spite of + -ing. Podmět je až v druhé části.
+mfy-livecam-write-b2|3|Whereas joins two different facts, after a comma.|Whereas spojí dvě odlišné skutečnosti, po čárce.
+mfy-livecam-write-b2|4|As a result starts a new sentence and has a comma after it.|As a result začíná novou větu a je za ním čárka.
+mfy-livecam-write-b2|5|Owing to + noun: its infrared light, no verb.|Owing to + podstatné jméno: its infrared light, bez slovesa.
+mfy-livecam-write-b2|6|After provided that use the present: your connection is.|Po provided that je přítomný čas: your connection is.
+mfy-livecam-write-b2|7|Moreover starts a new sentence and has a comma after it.|Moreover začíná novou větu a je za ním čárka.
+past-perfect-cont-quiz-b2|3|It went on all night before you saw the wet ground: had been + -ing.|Pršelo celou noc, než jste viděli mokrou zem: had been + -ing.
+past-perfect-cont-quiz-b2|5|Since 6 a.m. up to that moment = a long action before: had been + -ing.|Since 6 a.m. až do té chvíle = dlouhý předchozí děj: had been + -ing.
+past-perfect-cont-quiz-b2|6|How long + before you moved: had you been + -ing.|How long + before you moved: had you been + -ing.
+inversion-quiz-c1|0|Never at the start: helper before the subject, have I seen.|Never na začátku: pomocné sloveso před podmětem, have I seen.
+inversion-quiz-c1|1|Not only at the start turns the order. The second part is past (forgot), so was he.|Not only na začátku obrátí slovosled. Forgot ukazuje na minulost: was he.
+inversion-quiz-c1|3|Under no circumstances + should you: helper before the subject.|Under no circumstances + should you: pomocné sloveso před podmětem.
+inversion-quiz-c1|4|Little at the start needs a helper: did she know.|Little na začátku chce pomocné sloveso: did she know.
+inversion-quiz-c1|5|Only after … at the start: the main part turns, did I realise.|Only after … na začátku: hlavní část se obrátí, did I realise.
+inversion-quiz-c1|7|Rarely at the start, present: do I watch.|Rarely na začátku, přítomnost: do I watch.
+vermeer-modals-circle|0|Sure it is not true: can't have.|Jistě to není pravda: can't have.
+vermeer-modals-circle|1|Only possible: might have.|Jen možné: might have.
+vermeer-modals-circle|2|Sure it is true: must have.|Jistě to je pravda: must have.
+vermeer-modals-circle|5,6,7,8|Modal verb + have + past participle. Have never changes to has or had.|Modální sloveso + have + příčestí minulé. Have se nemění na has ani had.
+vermeer-modals-write|0,3,5|I'm sure it is true = must have + past participle.|I'm sure, že ano = must have + příčestí minulé.
+vermeer-modals-write|1,4,6|Maybe, perhaps, possible = might have + past participle.|Maybe, perhaps, possible = might have + příčestí minulé.
+vermeer-modals-write|2|It's impossible = can't have + past participle.|It's impossible = can't have + příčestí minulé.
+lwai-b1-circle|0,2,6|After a full stop and before a comma: However. Although joins two parts in one sentence.|Po tečce a před čárkou: However. Although spojuje dvě části v jedné větě.
+lwai-b1-circle|1|One sentence with two parts: Although + subject + verb.|Jedna věta se dvěma částmi: Although + podmět + sloveso.
+lwai-b1-circle|7|At the end of a sentence use though, never although.|Na konci věty je though, nikdy although.
+lwai-b1-story|0,5|One sentence with two parts, and the start is Although + subject + verb.|Jedna věta se dvěma částmi, na začátku Although + podmět + sloveso.
+lwai-b1-write|0,2,5|Although + subject + verb, comma, second part. No but.|Although + podmět + sloveso, čárka, druhá část. Bez but.
+lwai-b1-write|1|But stands in the middle, after a comma.|But stojí uprostřed, po čárce.
+lwai-b1-write|3|Though in the middle works like although.|Though uprostřed funguje jako although.
+lwai-b1-write|4|However starts a new sentence and has a comma after it.|However začíná novou větu a je za ním čárka.
+lwai-b1-write|6|Though can stand at the very end, after a comma.|Though může stát úplně na konci, po čárce.
+lwai-b2-write|0|Despite + noun: the long prompt, no verb.|Despite + podstatné jméno: the long prompt, bez slovesa.
+lwai-b2-write|1,2,3,4,7|Despite and in spite of + -ing. The subject comes in the second part.|Despite a in spite of + -ing. Podmět je až v druhé části.
+lwai-b2-write|6|After the fact that you can use a whole sentence.|Po the fact that může být celá věta.
+lwai-b2-write|8|Two different subjects, so in spite of the fact that + sentence.|Dva různé podměty, proto in spite of the fact that + věta.
+lwai-b2-priya|5|Subject + verb follow (she won't), so although. Despite can't do that.|Následuje podmět a sloveso (she won't), proto although. Despite to neumí.
+usa-usedto-mistakes|0,4|A past habit or state: used to + verb, with no was and with -d.|Minulý zvyk nebo stav: used to + sloveso, bez was a s -d.
+usa-usedto-mistakes|3|After did the -d disappears: Did people use to.|Po did -d mizí: Did people use to.
+usa-usedto-write|0,1,2|It wasn't true in the past, but it is now: didn't use to, without -d.|Dřív to neplatilo, teď ano: didn't use to, bez -d.
+usa-usedto-write|3,4,5,6|It was true in the past and it isn't now: used to + verb.|Dřív to platilo, teď ne: used to + sloveso.
+usa-pastcont-gap|2|It describes the scene as if you were there: were + -ing.|Popisuje scénu, jako bychom tam byli: were + -ing.
+usa-pastcont-gap|0,3,5,6,7|In progress at that exact moment: was or were + -ing.|V té chvíli to právě probíhalo: was nebo were + -ing.
+usa-pastcont-gap|1|The shot is the short action, standing was in progress: was + -ing.|Výstřel je krátký děj, stání probíhalo: was + -ing.
+usa-mixed-gap|0,2,4,6,8|Before … = a long time that is over now: used to + verb.|Before … = dlouhá doba, která už skončila: used to + sloveso.
+usa-mixed-gap|1,3,5,7,9|One exact moment, and the action was in progress: was or were + -ing.|Jeden přesný okamžik a děj právě probíhal: was nebo were + -ing.
+ps-do-does-circle|0|Play is an action, so Do. You takes do.|Play je činnost, proto Do. You má do.
+ps-do-does-circle|1|Play is an action, and your brother = he: Does.|Play je činnost a your brother = he: Does.
+ps-do-does-circle|2|There is no action verb (from Spain), so be: Are.|Není tu činnost (from Spain), proto be: Are.
+ps-do-does-circle|3|Work is an action, and he takes does.|Work je činnost a he má does.
+ps-do-does-circle|4|There is no action verb (a doctor), so be: Is.|Není tu činnost (a doctor), proto be: Is.
+ps-do-does-circle|5|Get up is an action, and you takes do.|Get up je činnost a you má do.
+ps-do-does-circle|6|Stop is an action, and the bus = it: Does.|Stop je činnost a the bus = it: Does.
+ps-do-does-circle|7|Happy is an adjective, not an action, so be: Are.|Happy je přídavné jméno, ne činnost, proto be: Are.
+ps-be-or-do-circle|0|Work is an action, and you takes Do.|Work je činnost a you má Do.
+ps-be-or-do-circle|1,5|Work and like are verbs, and he or she takes doesn't.|Work a like jsou slovesa a he nebo she má doesn't.
+ps-be-or-do-circle|2|A nice person: no action verb, so be: Is.|A nice person: žádná činnost, proto be: Is.
+ps-be-or-do-circle|3|Tired is an adjective, so be: am not.|Tired je přídavné jméno, proto be: am not.
+ps-be-or-do-circle|4|Late is an adjective, so be: Are.|Late je přídavné jméno, proto be: Are.
+ps-be-or-do-circle|6|Go is an action, and this bus = it: Does.|Go je činnost a this bus = it: Does.
+ps-be-or-do-circle|7|Have is a verb here, and we takes don't.|Have je tu sloveso a we má don't.
+ps-write-negatives|0,2,4,6|He, she, it + doesn't + basic verb, with no -s.|He, she, it + doesn't + základní tvar, bez -s.
+ps-write-negatives|1,3,5|I, we, they + don't + basic verb.|I, we, they + don't + základní tvar.
+ps-write-questions|0,2|Do + person + basic verb.|Do + osoba + základní tvar.
+ps-write-questions|1|She takes Does, and the verb has no -s.|She má Does a sloveso je bez -s.
+ps-write-questions|3,4|Question word + does + he or it + basic verb.|Tázací slovo + does + he nebo it + základní tvar.
+ps-write-questions|5|Tired is an adjective, so Are you, not Do you.|Tired je přídavné jméno, proto Are you, ne Do you.
+ps-write-questions|6|How often + do + you + verb.|How often + do + you + sloveso.
+mistake-01-choose|0,3,7|Age goes with be in English, not with have.|Věk se v angličtině pojí s be, ne s have.
+mistake-01-choose|1,2,4,6|Hungry, cold, afraid, tired are adjectives, so be, not have.|Hungry, cold, afraid, tired jsou přídavná jména, proto be, ne have.
+mistake-01-choose|5|After are you need the adjective: thirsty. Thirst is the noun.|Po are je přídavné jméno: thirsty. Thirst je podstatné jméno.
+mistake-01-fix|0,3|Age goes with be: I am 30. Years alone is wrong, only years old.|Věk se pojí s be: I am 30. Samotné years je chyba, jen years old.
+mistake-01-fix|1,2,4,5|Feelings are adjectives in English: be + hungry, cold, thirsty, afraid.|Pocity jsou v angličtině přídavná jména: be + hungry, cold, thirsty, afraid.
+mistake-02-choose|0,3,5|He, she, it: the verb takes -s or -es.|He, she, it: sloveso má -s nebo -es.
+mistake-02-choose|1,6|He or she + doesn't + basic verb.|He nebo she + doesn't + základní tvar.
+mistake-02-choose|2|Your mum = she, so Does.|Your mum = she, proto Does.
+mistake-02-choose|4|Does already has the -s, so live stays basic.|-s už má does, proto live zůstává v základním tvaru.
+mistake-02-choose|7|Tom = he: has.|Tom = he: has.
+mistake-02-fix|0,4|He, she, it take doesn't, not don't.|He, she, it mají doesn't, ne don't.
+mistake-02-fix|1,3|Only one -s: it is already in does, so the verb has none.|Jen jedno -s: už je v does, sloveso ho nemá.
+mistake-02-fix|2|My brother = he: works, with -s.|My brother = he: works, s -s.
+mistake-02-fix|5|She has, not she have.|She has, ne she have.
+mistake-03-choose|0,7|It started in the past and is still true: have + past participle.|Začalo to v minulosti a platí to dál: have + příčestí minulé.
+mistake-03-choose|1,5|Since + the starting point.|Since + bod, kdy to začalo.
+mistake-03-choose|2,6|For + how long.|For + jak dlouho.
+mistake-03-choose|3|Since Monday = from then until now: haven't seen.|Since Monday = od té doby až dosud: haven't seen.
+mistake-03-choose|4|How long up to now: have you studied.|Jak dlouho až dosud: have you studied.
+mistake-03-fix|0,3,4,5|Since = from then until now, so have + past participle, not the present.|Since = od té doby až dosud, proto have + příčestí minulé, ne přítomný čas.
+mistake-03-fix|1|For ten years up to now: has been.|For ten years až dosud: has been.
+mistake-03-fix|2|Czech od = since here, and since needs have + past participle.|České od je tu since a since chce have + příčestí minulé.
+mistake-04-choose|0,6|You can count people and students: many.|Lidi a studenty spočítáme: many.
+mistake-04-choose|1,4|You can't count time or milk: much.|Čas ani mléko nepočítáme: much.
+mistake-04-choose|2|A noun follows, so a lot of. Many friends is also correct.|Následuje podstatné jméno, proto a lot of. Správně je i many friends.
+mistake-04-choose|5|You can't count work, and in a positive sentence we say a lot of.|Work nepočítáme a v kladné větě říkáme a lot of.
+mistake-04-choose|3|The price is always How much.|Na cenu se ptáme vždy How much.
+mistake-04-choose|7|You can't count sugar: much.|Cukr nepočítáme: much.
+mistake-04-fix|0|You can count friends, so not much: a lot of, or many.|Přátele spočítáme, proto ne much: a lot of nebo many.
+mistake-04-fix|2|You can't count coffee, so not many. In a positive sentence: a lot of.|Coffee nepočítáme, proto ne many. V kladné větě: a lot of.
+mistake-04-fix|4|Much is unusual in a positive sentence: a lot of.|V kladné větě se much skoro nepoužívá: a lot of.
+mistake-04-fix|1|You can count people: many.|Lidi spočítáme: many.
+mistake-04-fix|3|You can't count money itself, only coins: much money.|Slovo money je nepočitatelné: much money.
+mistake-04-fix|5|You can't count water: much.|Vodu nepočítáme: much.
+mistake-05-choose|0,1,3,4,5|This word is uncountable: no -s and no a.|Toto slovo je nepočitatelné: bez -s a bez a.
+mistake-05-choose|2|News looks plural but is singular: is.|News vypadá jako množné číslo, ale je jednotné: is.
+mistake-05-choose|6|The weather = it: is.|The weather = it: is.
+mistake-05-choose|7|A piece of + advice. Advice is the noun, advise is the verb.|A piece of + advice. Advice je podstatné jméno, advise sloveso.
+mistake-05-fix|0,4,5|Information, furniture, homework never take -s.|Information, furniture, homework nikdy nemají -s.
+mistake-05-fix|1|Advice is uncountable, so no a.|Advice je nepočitatelné, proto bez a.
+mistake-05-fix|2|News is singular: is.|News je jednotné číslo: is.
+mistake-05-fix|3|You can't count luggage, but you can count bags.|Luggage nepočítáme, bags ano.
+mistake-06-choose|0|First time we hear about it: a. The second time: the.|Mluvíme o něm poprvé: a. Podruhé: the.
+mistake-06-choose|1|Go to work is a fixed phrase, no article.|Go to work je ustálené spojení, bez členu.
+mistake-06-choose|2|A job needs a.|Povolání potřebuje a.
+mistake-06-choose|3,6|Music and life in general: no article.|Hudba a život obecně: bez členu.
+mistake-06-choose|4|We both know which door: the.|Oba víme, které dveře: the.
+mistake-06-choose|5|At home is a fixed phrase, no article.|At home je ustálené spojení, bez členu.
+mistake-06-choose|7|Umbrella starts with a vowel sound: an.|Umbrella začíná samohláskou: an.
+mistake-06-fix|0,3|Go to work, be in bed: fixed phrases with no article.|Go to work, be in bed: ustálená spojení bez členu.
+mistake-06-fix|1|A job needs a: a doctor.|Povolání potřebuje a: a doctor.
+mistake-06-fix|2|Coffee in general: no article.|Káva obecně: bez členu.
+mistake-06-fix|4|The second time we know which idea: the.|Podruhé už víme, který nápad: the.
+mistake-06-fix|5|The salt on this table, we both know which: the.|Sůl na tomto stole, oba víme která: the.
+mistake-07-choose|0|Discuss already means talk about, so no about.|Discuss už znamená mluvit o, proto bez about.
+mistake-07-choose|1|Listen to + what you hear.|Listen to + to, co posloucháte.
+mistake-07-choose|2|Married to, not with as in Czech.|Married to, ne with jako v češtině.
+mistake-07-choose|3|Wait for + person or thing.|Wait for + osoba nebo věc.
+mistake-07-choose|4|Depend always goes with on.|Depend se pojí vždy s on.
+mistake-07-choose|5|Look for = try to find.|Look for = hledat.
+mistake-07-choose|6|Call + person, with no to.|Call + osoba, bez to.
+mistake-07-choose|7|Afraid always goes with of.|Afraid se pojí vždy s of.
+mistake-07-fix|0|Discuss + thing, with no about.|Discuss + věc, bez about.
+mistake-07-fix|1|Listen to + thing.|Listen to + věc.
+mistake-07-fix|2|Married to + person.|Married to + osoba.
+mistake-07-fix|3|Depend on, not from as in Czech.|Depend on, ne from jako v češtině.
+mistake-07-fix|4|Wait for + thing or person.|Wait for + věc nebo osoba.
+mistake-07-fix|5|Answer + question, with no to.|Answer + question, bez to.
+mistake-08-choose|0,4,6|Do goes with work and duties: homework, the dishes, your best.|Do patří k práci a povinnostem: homework, the dishes, your best.
+mistake-08-choose|1,3,5,7|Make goes with a result: a mistake, a decision, friends, money.|Make patří k výsledku: a mistake, a decision, friends, money.
+mistake-08-choose|2|You produce something new: make coffee.|Vzniká něco nového: make coffee.
+mistake-08-fix|0,3|Housework and homework are duties: do.|Domácí práce a úkoly jsou povinnosti: do.
+mistake-08-fix|1|The phrase is make a mistake.|Spojení je make a mistake.
+mistake-08-fix|2|The phrase is take a break (or have a break).|Spojení je take a break (nebo have a break).
+mistake-08-fix|4|The phrase is make a phone call.|Spojení je make a phone call.
+mistake-08-fix|5|Sport is an activity: do sport.|Sport je činnost: do sport.
+mistake-09-choose|0,4,7|Tell + person: told me, tell anyone.|Tell + osoba: told me, tell anyone.
+mistake-09-choose|1|Say hello. No person follows.|Say hello. Osoba nenásleduje.
+mistake-09-choose|2|You speak a language.|S jazykem se pojí speak.
+mistake-09-choose|3|Talk = have a conversation, and for an hour shows it took time.|Talk = povídat si, for an hour ukazuje, jak dlouho.
+mistake-09-choose|5|No person before that: said.|Před that není osoba: said.
+mistake-09-choose|6|Speak to someone is formal, for a manager or an office. Say needs words after it.|Speak to someone je formální, třeba s vedoucím. Po say musí být slova.
+mistake-09-fix|0,5|Tell + person, with no to: tell me.|Tell + osoba, bez to: tell me.
+mistake-09-fix|1|No person after it, so said.|Nenásleduje osoba, proto said.
+mistake-09-fix|2|You speak a language.|S jazykem se pojí speak.
+mistake-09-fix|3|A person follows (me): tell me the time.|Následuje osoba (me): tell me the time.
+mistake-09-fix|4|You tell a joke, a story, the truth, a lie.|Tell se pojí s a joke, a story, the truth, a lie.
+mistake-10-choose|0|You take it for some time: borrow. Lend = give it.|Vy si věc berete: borrow (půjčit si). Lend = půjčit někomu.
+mistake-10-choose|1,6|The other person gives it: lend + me.|Druhý vám věc dává: lend + me.
+mistake-10-choose|2,7|Teach = help others learn.|Teach = učit někoho jiného.
+mistake-10-choose|3|I am the student: learn.|Učím se já sám: learn.
+mistake-10-choose|4|Here, to me: bring.|Sem, ke mně: bring.
+mistake-10-choose|5|Away from here, when you leave: take.|Pryč odsud, když odcházíte: take.
+mistake-10-fix|0|The other person gives it to me: lend me.|Druhý ji dává mně: lend me.
+mistake-10-fix|1|I get the money from him: borrow from.|Peníze dostávám od něj: borrow from.
+mistake-10-fix|2|She helps children learn: teach.|Učí někoho jiného: teach.
+mistake-10-fix|3|I am the student: learn.|Učím se já: learn.
+mistake-10-fix|4|Away from here: take.|Pryč odsud: take.
+mistake-10-fix|5|Here, to me: bring.|Sem, ke mně: bring.
+mistake-11-choose|0,1,2,5,6|Question word + do, does or did + person + basic verb.|Tázací slovo + do, does nebo did + osoba + základní tvar.
+mistake-11-choose|3|Late is an adjective, so be, and be comes before you.|Late je přídavné jméno, proto be, a to stojí před you.
+mistake-11-choose|4|A yes/no question starts with Do.|Otázka ano/ne začíná Do.
+mistake-11-choose|7|Will comes before the person: will they.|Will stojí před osobou: will they.
+mistake-11-fix|0|What + do + you + want. The helper do is missing.|What + do + you + want. Chybí pomocné do.
+mistake-11-fix|1,3,5|Does takes the -s, so the main verb loses it.|-s přechází na does, hlavní sloveso ho ztrácí.
+mistake-11-fix|2|A question needs Do at the start, not only a higher voice.|Otázka potřebuje na začátku Do, nestačí jen tón hlasu.
+mistake-11-fix|4|With be just turn the order: are you.|U be stačí obrátit pořadí: are you.
+mistake-12-choose|0,4|After Do you know the subject comes before the verb: the bank is.|Po Do you know je podmět před slovesem: the bank is.
+mistake-12-choose|1,2,3,5,6,7|Inside the bigger sentence there is no do, does or did.|Uvnitř delší věty už není do, does ani did.
+mistake-12-fix|0,4,5|Inside the bigger sentence: subject first, then is.|Uvnitř delší věty: nejdřív podmět, pak is.
+mistake-12-fix|1,2|No does inside, so the main verb takes the -s: means, starts.|Uvnitř není does, -s má proto hlavní sloveso: means, starts.
+mistake-12-fix|3|No did inside, so the main verb is past: went.|Uvnitř není did, minulost má proto hlavní sloveso: went.
+mistake-13-choose|0,2,4,6|A person feels it: -ed.|Člověk to cítí: -ed.
+mistake-13-choose|1,3,5,7|The thing causes the feeling: -ing.|Věc ten pocit způsobuje: -ing.
+mistake-13-fix|0|I feel it, so bored. I am boring = other people find me dull.|Cítím to já, proto bored. I am boring = jsem nudný člověk.
+mistake-13-fix|1,4|The lesson and the book cause the feeling: -ing.|Lekce a kniha ten pocit způsobují: -ing.
+mistake-13-fix|2,3,5|A person feels it: -ed.|Člověk to cítí: -ed.
+mistake-14-choose|0,4,5,7|Enjoy, suggest, finish, mind + -ing.|Enjoy, suggest, finish, mind + -ing.
+mistake-14-choose|1,3|Want and decide + to + verb.|Want a decide + to + sloveso.
+mistake-14-choose|2|Look forward to: to is a preposition, so -ing.|Look forward to: to je předložka, proto -ing.
+mistake-14-choose|6|After a preposition (at) use -ing.|Po předložce (at) je -ing.
+mistake-14-fix|0,2,4|Enjoy, suggest and avoid + -ing, never to.|Enjoy, suggest a avoid + -ing, nikdy to.
+mistake-14-fix|1|Look forward to: to is a preposition, so -ing.|Look forward to: to je předložka, proto -ing.
+mistake-14-fix|3|Want + to + verb.|Want + to + sloveso.
+mistake-14-fix|5|After a preposition (in) use -ing.|Po předložce (in) je -ing.
+mistake-15-choose|0,3,6|After if use the present. Will stays in the other part.|Po if je přítomný čas. Will patří do druhé části.
+mistake-15-choose|1,5|After when and as soon as use the present, not will.|Po when a as soon as je přítomný čas, ne will.
+mistake-15-choose|2,7|Unreal now: if + past form, would in the other part.|Neskutečné teď: if + minulý tvar, would v druhé části.
+mistake-15-choose|4|If I were you is the fixed form for advice.|If I were you je ustálený tvar pro radu.
+mistake-15-fix|0,3|After if use the present, not will.|Po if je přítomný čas, ne will.
+mistake-15-fix|1,4|After when and as soon as use the present, not will.|Po when a as soon as je přítomný čas, ne will.
+mistake-15-fix|2,5|Would never stands after if here: if + past form.|Would tu po if nestojí: if + minulý tvar.
+mistake-16-choose|0|Currently = right now. Actually = in fact.|Currently = aktuálně, teď. Actually = vlastně.
+mistake-16-choose|1|Eventually = in the end, after some time.|Eventually = nakonec, po nějaké době.
+mistake-16-choose|2|Sympatický = nice. Sympathetic = soucitný.|Sympatický = nice. Sympathetic = soucitný.
+mistake-16-choose|3|Sensitive = feels things strongly. Sensible = reasonable.|Sensitive = citlivý. Sensible = rozumný.
+mistake-16-choose|4|Pension = money for retired people.|Pension = důchod.
+mistake-16-choose|5|Actually = in fact. Currently = right now.|Actually = vlastně. Currently = aktuálně, teď.
+mistake-16-choose|6|Sensible = reasonable. Sensitive = feels things strongly.|Sensible = rozumný. Sensitive = citlivý.
+mistake-16-choose|7|Possibly = maybe. Eventually = in the end.|Possibly = možná, případně. Eventually = nakonec.
+mistake-16-fix|0|Aktuální = current. Actual = real.|Aktuální = current. Actual = skutečný.
+mistake-16-fix|1|Eventuálně = maybe. Eventually = in the end.|Eventuálně = maybe. Eventually = nakonec.
+mistake-16-fix|2|Sympatický = nice. Sympathetic = soucitný.|Sympatický = nice. Sympathetic = soucitný.
+mistake-16-fix|3|Penzion = guesthouse. Pension = důchod.|Penzion = guesthouse. Pension = důchod.
+mistake-16-fix|4|She cries, so she is sensitive. Sensible = reasonable.|Pláče, je tedy citlivá: sensitive. Sensible = rozumný.
+mistake-16-fix|5|In the end = eventually. Actually = in fact.|Nakonec = eventually. Actually = vlastně.
+mistake-17-choose|0,3,4,6,7|One negative is enough: not + any, anything, anyone, anywhere.|Stačí jeden zápor: not + any, anything, anyone, anywhere.
+mistake-17-choose|1,2|Nobody and never are already negative, so the verb stays positive.|Nobody a never už zápor jsou, sloveso zůstává kladné.
+mistake-17-choose|5|The verb is positive (have), so nothing makes the negative.|Sloveso je kladné (have), zápor proto nese nothing.
+mistake-17-fix|0,3,4,5|After not say any-: anything, anyone, any, anywhere.|Po not je any-: anything, anyone, any, anywhere.
+mistake-17-fix|1,2|Nobody and never are the negative, so the verb is positive.|Zápor jsou už nobody a never, sloveso je proto kladné.
+mistake-18-choose|0,1,2,4,6,7|After did and didn't use the basic verb. The past is already in did.|Po did a didn't je základní tvar. Minulost už je v did.
+mistake-18-choose|3|Last year is past, so didn't.|Last year je minulost, proto didn't.
+mistake-18-choose|5|No did here, so the verb itself is past: went.|Není tu did, minulost má proto samo sloveso: went.
+mistake-18-fix|0,1,2,3,4,5|Only one past: it is in did, so the verb goes back to its basic form.|Jen jedna minulost: ta je v did, sloveso se vrací do základního tvaru.
+mistake-19-choose|0,4|Short words take -er. Never more and -er together.|Krátká slova mají -er. Nikdy more a -er dohromady.
+mistake-19-choose|1|Expensive is long: more expensive.|Expensive je dlouhé: more expensive.
+mistake-19-choose|2|After -er use than.|Po -er je than.
+mistake-19-choose|3|The same = as … as.|Stejný = as … as.
+mistake-19-choose|5|Good is irregular: better.|Good je nepravidelné: better.
+mistake-19-choose|6|Bad is irregular: worse.|Bad je nepravidelné: worse.
+mistake-19-choose|7|Cheap is short: the cheapest.|Cheap je krátké: the cheapest.
+mistake-19-fix|0,3|Fast and tall are short: -er, the -est, not more or most.|Fast a tall jsou krátká: -er, the -est, ne more ani most.
+mistake-19-fix|1|Use -er or more, never both.|Buď -er, nebo more, nikdy obojí.
+mistake-19-fix|2|After a comparative use than, not that.|Po 2. stupni je than, ne that.
+mistake-19-fix|4|Good is irregular: better.|Good je nepravidelné: better.
+mistake-19-fix|5|Stejně … jako = as … as.|Stejně … jako = as … as.
+mistake-20-choose|0,3|Weather sentences need it: It is raining.|Věty o počasí potřebují it: It is raining.
+mistake-20-choose|1,5|Time and distance need it.|Čas a vzdálenost potřebují it.
+mistake-20-choose|2,4,6|Something exists or is somewhere: there is, there are.|Něco někde je: there is, there are.
+mistake-20-choose|7|Easy to learn is a description, so it is. The subject can't be empty.|Easy to learn je popis, proto it is. Podmět nesmí chybět.
+mistake-20-fix|0,2,4|English needs a subject: it for weather and time.|Angličtina potřebuje podmět: it pro počasí a čas.
+mistake-20-fix|1|A problem exists: there is.|Nějaký problém tu je: there is.
+mistake-20-fix|3|Three eggs are somewhere: there are.|Tři vejce někde jsou: there are.
+mistake-20-fix|5|It is possible, and the question turns it: Is it possible.|It is possible, v otázce obráceně: Is it possible.
+b2-mixed-conditionals|2|The past changes now: had left, and now takes would + verb.|Minulost ovlivňuje přítomnost: had left, k now patří would + sloveso.
+b2-mixed-conditionals|3|The result was yesterday: would have + past participle.|Výsledek byl včera: would have + příčestí minulé.
+b2-mixed-conditionals|4|He speaks English in general, not only once: past simple, didn't speak.|Anglicky umí obecně, ne jen jednou: minulý prostý čas, didn't speak.
+b2-mixed-conditionals|5|Today is now, so could + verb.|Today je přítomnost, proto could + sloveso.
+b2-mixed-conditionals|6,7|The if-part is about the past: had + past participle. The result is now.|Část s if je o minulosti: had + příčestí minulé. Výsledek je teď.
+b2-wish-if-only|0,6|A wish about now: past simple.|Přání o přítomnosti: minulý prostý čas.
+b2-wish-if-only|1,5,7|A wish about the past: had + past participle.|Přání o minulosti: had + příčestí minulé.
+b2-wish-if-only|2|You want the rain to change: would + verb.|Chcete, aby se to změnilo: would + sloveso.
+b2-wish-if-only|3|She isn't tall now, so past form: were (or was).|Vysoká teď není, proto minulý tvar: were (nebo was).
+b2-wish-if-only|4|Somebody's annoying habit: wouldn't + verb.|Něčí nepříjemný zvyk: wouldn't + sloveso.
+b2-reporting-passive|0,1|They say it about now: is said to be, is believed to be.|Říkají to o přítomnosti: is said to be, is believed to be.
+b2-reporting-passive|2|Is known + to + verb. The -s disappears after to.|Is known + to + sloveso. Po to -s mizí.
+b2-reporting-passive|3,5|About the future: to + basic verb, no will.|O budoucnosti: to + základní tvar, bez will.
+b2-reporting-passive|4|He left earlier: to have + past participle.|Odjel už dřív: to have + příčestí minulé.
+b2-reported-questions|0,2|Normal word order without do or does, and the verb goes one step back.|Běžný slovosled bez do a does a sloveso jde o krok zpět.
+b2-reported-questions|1|A yes/no question: if + subject + was.|Otázka ano/ne: if + podmět + was.
+b2-reported-questions|3|A yes/no question: if, and have seen becomes had seen.|Otázka ano/ne: if a z have seen je had seen.
+b2-reported-questions|4|No did, and left becomes had left.|Bez did a minulost jde na had left.
+b2-reported-questions|5|A yes/no question: if, and can becomes could.|Otázka ano/ne: if a z can je could.
+b2-relative-clauses|0|A person does it: who.|Dělá to osoba: who.
+b2-relative-clauses|1|A thing: which.|Věc: which.
+b2-relative-clauses|2,6|The son or the engine belongs to it: whose, also for things.|Syn nebo motor k němu patří: whose, i u věcí.
+b2-relative-clauses|3|I was born there: where.|Narodil jsem se tam: where.
+b2-relative-clauses|5|After a comma use which for a thing, never that.|Po čárce je u věci which, nikdy that.
+b2-relative-clauses|7|After everything, something, nothing use that, never what.|Po everything, something, nothing je that, nikdy what.
+b2-used-to-get-used-to|0|A past habit: used to + verb, with no be.|Minulý zvyk: used to + sloveso, bez be.
+b2-used-to-get-used-to|1|It's normal for me = be used to + -ing.|Je to pro mě normální = be used to + -ing.
+b2-used-to-get-used-to|2|It became normal step by step: get used to.|Postupně jsem si zvykl: get used to.
+b2-used-to-get-used-to|3,6|After did and didn't: use to, without -d.|Po did a didn't: use to, bez -d.
+b2-used-to-get-used-to|5,7|After get used to use -ing, because to is a preposition here.|Po get used to je -ing, protože to je tu předložka.
+b2-spot-the-error|0|Last year says when, so past simple: went.|Last year říká kdy, proto minulý prostý čas: went.
+b2-spot-the-error|1|Suggest never takes person + to. Say suggest that I take, or suggest taking.|Po suggest není osoba + to. Správně suggest that I take nebo suggest taking.
+b2-spot-the-error|2|After if use the present, not will.|Po if je přítomný čas, ne will.
+b2-spot-the-error|3|Since March up to now: has been + -ing.|Since March až dosud: has been + -ing.
+b2-spot-the-error|4|The police is always plural: are.|The police je vždy množné číslo: are.
+b2-spot-the-error|5|Agree is a verb, so no am: I agree.|Agree je sloveso, proto bez am: I agree.
+b2-spot-the-error|6|Despite + -ing, not a whole sentence.|Despite + -ing, ne celá věta.
+b2-spot-the-error|7|Reported questions have normal word order: where the bank was.|Nepřímá otázka má běžný slovosled: where the bank was.
+c1-inversion|0|Never at the start: have I seen.|Never na začátku: have I seen.
+c1-inversion|1|Not only + did she sing: the helper did carries the past.|Not only + did she sing: minulost nese pomocné did.
+c1-inversion|2|Hardly + had we arrived + when.|Hardly + had we arrived + when.
+c1-inversion|3|Rarely + does he speak: the -s moves to does.|Rarely + does he speak: -s přechází na does.
+c1-inversion|4|Under no circumstances + must you. The not disappears.|Under no circumstances + must you. Not zmizí.
+c1-inversion|5|Only later + did I realise.|Only later + did I realise.
+c1-inversion|6|Should moves to the front and if disappears.|Should jde na začátek a if zmizí.
+c1-inversion|7|Had moves to the front and if disappears.|Had jde na začátek a if zmizí.
+c1-inversion-quiz|0|Seldom at the start: do we eat.|Seldom na začátku: do we eat.
+c1-inversion-quiz|1|Not until midnight + did he leave.|Not until midnight + did he leave.
+c1-inversion-quiz|2|No sooner + had she sat down + than. When belongs to hardly.|No sooner + had she sat down + than. When patří k hardly.
+c1-inversion-quiz|3|Little at the start needs the helper did: did they know.|Little na začátku chce pomocné did: did they know.
+c1-inversion-quiz|4|At no time + was the money: verb before the subject.|At no time + was the money: sloveso před podmětem.
+c1-inversion-quiz|5|Only then + did I understand.|Only then + did I understand.
+c1-cleft-sentences|0,2|What … is one thing, so is, then the important part.|What … je jedna věc, proto is, a pak to důležité.
+c1-cleft-sentences|1|It was + person + who.|It was + osoba + who.
+c1-cleft-sentences|3|The sentence is in the past, so was.|Věta je v minulosti, proto was.
+c1-cleft-sentences|4|It was + place + that. In stays before Rome.|It was + místo + that. Před Rome zůstává in.
+c1-cleft-sentences|5|All we want is = we want only this.|All we want is = chceme jen tohle.
+c1-participle-clauses|0|She heard it and called right away, the same person: -ing.|Uslyšela to a hned zavolala, stejná osoba: -ing.
+c1-participle-clauses|4|She felt tired at that time, the same person: -ing.|Cítila se unavená, stejná osoba, stejná doba: -ing.
+c1-participle-clauses|1|The noise disturbed him, so passive meaning: past participle.|Hluk vyrušil jeho, trpný význam: příčestí minulé.
+c1-participle-clauses|2|First he finished, then he left: having + past participle.|Nejdřív dokončil, pak odešel: having + příčestí minulé.
+c1-participle-clauses|3|The man who was sitting = the man sitting.|The man who was sitting = the man sitting.
+c1-participle-clauses|5|Somebody built the bridge, passive meaning: Built.|Most někdo postavil, trpný význam: Built.
+c1-discourse-markers|0|The start of a speech: First of all.|Začátek projevu: First of all.
+c1-discourse-markers|1|You add a second bad thing: What is more.|Přidáváte další nepříjemnost: What is more.
+c1-discourse-markers|2|Two things at the same time: Meanwhile.|Dvě věci ve stejnou dobu: Meanwhile.
+c1-discourse-markers|3|Despite that = nevertheless.|Přesto = nevertheless.
+c1-discourse-markers|4|Good first, then a weak point: That said.|Nejdřív klad, pak slabina: That said.
+c1-discourse-markers|5|The final opinion: All in all.|Závěrečné shrnutí: All in all.
+c1-error-hunt|0|Not only at the start turns the order: was he.|Not only na začátku obrátí slovosled: was he.
+c1-error-hunt|1|The results belong to the research: whose.|Výsledky patří k výzkumu: whose.
+c1-error-hunt|2|Hardly at the start turns the order: had he.|Hardly na začátku obrátí slovosled: had he.
+c1-error-hunt|3|The number of … is singular. A number of … is plural.|The number of … je jednotné číslo. A number of … množné.
+c1-error-hunt|4|Look forward to + -ing.|Look forward to + -ing.
+c1-error-hunt|5|Would rather + another person + past form.|Would rather + jiná osoba + minulý tvar.
+c1-error-hunt|6|After had use the past participle: known.|Po had je příčestí minulé: known.
+c1-error-hunt|7|It is high time + past form: we left.|It is high time + minulý tvar: we left.
+ppc-mistakes-circle|0,1,2,4|It started in the past and still goes on: have been + -ing.|Začalo to v minulosti a trvá to dál: have been + -ing.
+ppc-mistakes-circle|3|All day and still raining: has been + -ing.|Celý den a pořád prší: has been + -ing.
+ppc-mistakes-circle|5|Know is a state, not an action, so no -ing: have known.|Know je stav, ne činnost, proto bez -ing: have known.
+pastcont-form-gap|0|I takes was, and at eight the cooking was in progress.|I má was a v osm vaření právě probíhalo.
+pastcont-form-gap|1|They takes were: weren't + -ing.|They má were: weren't + -ing.
+pastcont-form-gap|2|After were use -ing: doing.|Po were je -ing: doing.
+pastcont-form-gap|3|In progress when I came in: was + -ing.|Probíhalo to, když jsem vešel: was + -ing.
+pastcont-form-gap|4|We takes were, and the game was in progress.|We má were a hra právě probíhala.
+pastcont-form-gap|5|All morning = it went on: was + -ing.|All morning = trvalo to: was + -ing.
+pastcont-interrupted-quiz|0,1,3|The long action was in progress when the short one happened: was or were + -ing.|Dlouhý děj probíhal, když přišel krátký: was nebo were + -ing.
+pastcont-interrupted-quiz|2|Seeing him is one short moment: past simple.|Zahlédnout ho je jeden okamžik: minulý prostý čas.
+pastcont-mistakes-circle|0,3|In progress when something short happened: was or were + -ing.|Probíhalo to, když se stalo něco krátkého: was nebo were + -ing.
+pastcont-mistakes-circle|1|Weren't + -ing. Not goes after were.|Weren't + -ing. Not je až za were.
+pastcont-mistakes-circle|2|In a question were comes before you.|V otázce je were před you.
+pastcont-mistakes-circle|4|He takes was: was + -ing.|He má was: was + -ing.
+pastcont-mistakes-circle|5|Know is a state, so no -ing: knew.|Know je stav, proto bez -ing: knew.

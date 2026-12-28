@@ -124,10 +124,11 @@ const TOPICS = [
   ['Business English', /business english|negotiat/i],
   ['Idioms', /idioms/i],
   ['Collocations', /collocations/i],
+  ['Spelling and numbers', /^spelling and numbers|numbers and prices|names & spelling/i],
 ];
 /* the ones that read badly as a topic in Google, or are a story or game rather than a topic: no hub page, no topic prefix */
 const NOHUB = /yes, but only|where are my keys|english games|made for you|a2 level check|students logistics|just a minute/i;
-const GRAMMAR_TOPICS = new Set(TOPICS.map((t) => t[0]).filter((n) => !/^(Business English|Accounting|Idioms|Collocations|Phrasal verbs|Linking words)$/.test(n)));
+const GRAMMAR_TOPICS = new Set(TOPICS.map((t) => t[0]).filter((n) => !/^(Business English|Accounting|Idioms|Collocations|Phrasal verbs|Linking words|Spelling and numbers)$/.test(n)));
 const topicOf = (k) => { const e = EX[k], text = [e.pack || '', plain(e.title), k.startsWith('pp-') ? 'pp-' : ''].join(' ');
   for (const [n, re] of TOPICS) if (re.test(e.pack || '') || re.test(plain(e.title)) || (n === 'Present perfect' && k.startsWith('pp-'))) return n;
   return e.pack && !NOHUB.test(e.pack) ? plain(e.pack) : ''; };
@@ -183,7 +184,7 @@ if (!/<div class="wrap" id="app"><\/div>/.test(playTpl) || !/<script src="start\
    play.html (playlists, own exercises) and the pages of Reading and Word drill, which look through all exercises, still load everything. */
 const FULL_TYPES = new Set(['story', 'drill']);
 const dataCtx = { window: ctx.window }; vm.createContext(dataCtx);
-for (const m of playTpl.matchAll(/<script src="((?:cz-tr|vocab|photos|spell-audio)[^"?]*\.js)/g)) vm.runInContext(R('practice/' + m[1]), dataCtx);
+for (const m of playTpl.matchAll(/<script src="((?:cz-tr|vocab|photos|spell-audio|explain)[^"?]*\.js)/g)) vm.runInContext(R('practice/' + m[1]), dataCtx);
 const D = ctx.window;
 /* "Next exercise" (28 Dec 2026): the page carries an ordered list and app.js opens the first one the learner has not finished yet, so nobody is sent in circles.
    n = the same topic: the exercise's own level first, then one level up. r = when the topic is finished, something similar at the same level.
@@ -217,6 +218,18 @@ function nextFor(k) {
 const family = (k) => { const base = (k.match(/^(.+)-(\d+)$/) || [])[1]; return slugs.filter((x) => [k, base].some((b) => b && (x === b || (x.startsWith(b + '-') && /^\d+$/.test(x.slice(b.length + 1)))))); };
 const nextData = (k) => `window.EX_NEXT=${json({ ...nextFor(k), v: family(k) })};`;
 const ownCache = {};
+/* 28 Dec 2026 (his wish): the result card points to the page that explains the topic. Only pages with a real explanation: topic pages with a chart, and blog articles that teach the skill. */
+const EXPLAINED = new Set(['Present simple', 'Present continuous', 'Present perfect', 'Present perfect continuous', 'Past simple', 'Past continuous', 'Past perfect', 'Future forms', 'Conditionals', 'Passive voice', 'Modal verbs', 'Articles', 'Prepositions', 'Reported speech', 'Relative clauses', 'Comparatives and superlatives', 'Question tags', 'Spelling and numbers']);
+const TOPIC_ALSO = [[/if: no will in the if-part/i, 'Conditionals'], [/he works, she doesn.t work/i, 'Present simple'], [/verbs with the wrong preposition/i, 'Prepositions']];
+function topicLink(k) {
+  const e = EX[k], also = TOPIC_ALSO.find(([re]) => re.test(e.pack || '')), n = also ? also[1] : TOPIC[k];
+  if (EXPLAINED.has(n) && topicFile(n)) return { n, t: 'See the rule and examples', c: 'Pravidlo a příklady, i česky', u: topicFile(n) + '#rule' };
+  const post = (slug, name) => (fs.existsSync(path.join(ROOT, 'blog', slug + '.html')) ? { n: name, t: 'Read the article', c: 'Přečti si článek', u: `../blog/${slug}.html` } : null);
+  if (e.type === 'listen') return post('english-listening-practice', 'How to understand spoken English');
+  if (/^B1 Preliminary/.test(e.pack || '')) return post('b1-preliminary-exam-guide', 'B1 Preliminary exam: how it works');
+  return null;
+}
+const topicTag = (k) => { const t = topicLink(k); return t ? `window.EX_TOPIC=${json(t)};` : ''; };
 function ownData(k) {
   if (k in ownCache) return ownCache[k];
   const ex = EX[k]; if (FULL_TYPES.has(ex.type)) return (ownCache[k] = '');
@@ -225,12 +238,13 @@ function ownData(k) {
   const ph = D.lfPhoto(ex, false), rec = D.SPELL_AUDIO && D.SPELL_AUDIO.items[k];
   let s = `window.EXERCISES={${json(k)}:${json(ex)}};window.CZ_TR=${json(cz)};${nextData(k)}`;
   if (why) s += `window.EXPLAIN={${json(k)}:${json(why)}};`;
+  s += topicTag(k);
   if (ex.pack && D.VOCAB[ex.pack]) s += `window.VOCAB={${json(ex.pack)}:${json(D.VOCAB[ex.pack])}};`;
   if (ex.type === 'spell') s += `window.SPELL_AUDIO=${json({ ...D.SPELL_AUDIO, items: rec ? { [k]: rec } : {} })};`; /* also without own sentences: the letters and numbers are recorded clips */
   if (ph) s += `window.lfPhoto=function(){return ${json(ph)}};`;
   return (ownCache[k] = s);
 }
-const DATA_TAG = /<script src="(?:exercises|cz-tr|vocab|photos|spell-audio|drill|story)[^"]*" defer><\/script>\n?/g;
+const DATA_TAG = /<script src="(?:exercises|cz-tr|vocab|photos|spell-audio|explain|drill|story)[^"]*" defer><\/script>\n?/g;
 const slim = (h) => h.replace(DATA_TAG, '').replace(/<link rel="stylesheet" href="story\.css[^"]*">/, '');
 const byPack = {};
 slugs.forEach((k) => { const p = EX[k].pack; if (p) (byPack[p] = byPack[p] || []).push(k); });
@@ -270,6 +284,7 @@ ${related.length ? `<p>More on this topic: ${related.map((x) => `<a href="e/${x}
     .replace('<div class="wrap" id="app"></div>', body + '\n' + more)
     .replace(/<script src=/, () => `<script>window.EX_SLUG=${json(k)};${ownData(k) || nextData(k)}</script>\n<script src=`); /* the first script tag in the page: before every other script */
   if (ownData(k)) h = slim(h);
+  else h = h.replace(/<script src="explain\.js[^"]*" defer><\/script>\n?/, '').replace('</head>', () => { const why = (D.EXPLAIN || {})[k]; return `${why ? `<script>window.EXPLAIN={${json(k)}:${json(why)}};</script>` : ''}</head>`; }); /* stories: only their own reasons */
   W(`practice/e/${k}.html`, h); keepE.add(k + '.html');
 }
 
@@ -764,6 +779,49 @@ Object.assign(TOPIC_STEPS, {
     ['Zvláštní případy a hlas', ['Let’s … shall we? Don’t … will you? I’m … aren’t I? Klesá-li hlas, čekáme souhlas. Stoupá-li, ptáme se doopravdy.']],
   ],
 });
+/* 28 Dec 2026: numbers and the alphabet (his example: a student who makes mistakes there should get an article) */
+Object.assign(TOPIC_CHART, {
+  'Spelling and numbers': `<h2>The alphabet: letters that sound alike</h2>${czs('Abeceda: písmena, která znějí podobně')}
+<p>Learn the letters in groups with the same vowel sound. It is quicker than A to Z.</p>${czs('Uč se písmena po skupinách se stejnou samohláskou. Je to rychlejší než od A do Z.')}
+<div class="pschart"><table><thead><tr><th>Sounds like</th><th>Letters</th><th>Czech ear</th></tr></thead><tbody>
+<tr><th>play</th><td><b>A H J K</b></td><td>ej, ejč, džej, kej</td></tr>
+<tr><th>see</th><td><b>B C D E G P T V</b></td><td>bí, sí, dí, í, dží, pí, tí, ví</td></tr>
+<tr><th>ten</th><td><b>F L M N S X Z</b></td><td>ef, el, em, en, es, eks, zed</td></tr>
+<tr><th>my</th><td><b>I Y</b></td><td>aj, vaj</td></tr>
+<tr><th>you</th><td><b>Q U W</b></td><td>kjú, jú, dablju</td></tr>
+<tr><th>go</th><td><b>O</b></td><td>ou</td></tr>
+<tr><th>car</th><td><b>R</b></td><td>ár</td></tr></tbody></table></div>
+<p><b>Z</b> is “zed” in Britain and “zee” in America.</p>${czs('Z se v Británii čte „zed“, v Americe „zí“.')}
+<h2>Numbers: 13 or 30?</h2>${czs('Čísla: 13, nebo 30?')}
+<div class="pschart"><table><thead><tr><th></th><th>-teen: long and strong</th><th>-ty: short and weak</th></tr></thead><tbody>
+<tr><th>3</th><td>13 thir<b>teen</b></td><td>30 <b>thir</b>ty</td></tr>
+<tr><th>4</th><td>14 four<b>teen</b></td><td>40 <b>for</b>ty (no u)</td></tr>
+<tr><th>5</th><td>15 fif<b>teen</b></td><td>50 <b>fif</b>ty</td></tr>
+<tr><th>8</th><td>18 eigh<b>teen</b></td><td>80 <b>eigh</b>ty</td></tr>
+<tr><th>9</th><td>19 nine<b>teen</b></td><td>90 <b>nine</b>ty</td></tr></tbody></table></div>
+<p>Before another word the stress of a -teen number can move to the front: <b>thir</b>teen people. Then listen for the clear “n” at the end.</p>${czs('Před dalším slovem se přízvuk u -teen může posunout na začátek: THIRteen people. Pak poslouchej jasné „n“ na konci.')}
+<p><b>Tens first:</b> 21 is twenty-one, with a hyphen. 105 is one hundred and five (in America often without “and”).</p>${czs('Nejdřív desítky: 21 je twenty-one, píše se se spojovníkem. 105 je one hundred and five, v Americe často bez „and“.')}
+<p><b>Phone numbers:</b> say them one by one. 0 is “oh” or “zero”. In Britain 55 is usually “double five”, in America “five five”.</p>${czs('Telefonní čísla říkej po jedné číslici. 0 je „oh“ nebo „zero“. 55 je v Británii většinou „double five“, v Americe „five five“.')}`,
+});
+Object.assign(CZ_INTRO, { 'Spelling and numbers': 'Hláskovat jméno nebo pochopit číslo do telefonu patří k prvním věcem, které v angličtině potřebuješ. Tady najdeš abecedu po skupinách, rozdíl mezi 13 a 30 a cvičení na poslech.' });
+Object.assign(TOPIC_FAQ, {
+  'Spelling and numbers': { q: [
+    ['Which letters do Czech speakers mix up?', 'E and I: the letter E sounds like “ee” and the letter I sounds like “eye”. Also A and E, G and J, and V and W.'],
+    ['How do I hear the difference between 13 and 30?', 'Listen to the end. Thirteen ends in a long “ee” and a clear “n”: thir-TEEN. Thirty ends short, with no “n”: THIR-ty. If you are not sure, ask: “One three or three zero?”'],
+    ['How do I spell my name on the phone?', 'Say the letters slowly in twos or threes. Use a word for a difficult letter: “B as in Berlin”. For two same letters say “double”: Anna is A, double N, A.'],
+  ], mistakes: ['fourty → forty', 'fiveteen → fifteen', 'ninty → ninety', 'twenty and one → twenty-one', 'two hundreds people → two hundred people'], links: [['Telling the time', 'time'], ['Countries & Nationalities', 'countries']] },
+});
+Object.assign(CZ_FAQ, {
+  'Spelling and numbers': [['Která písmena si Češi pletou?', 'E a I: písmeno E se čte „í“ a písmeno I se čte „aj“. Také A a E, G a J, V a W.'], ['Jak uslyším rozdíl mezi 13 a 30?', 'Poslouchej konec. Thirteen končí dlouhým „í“ a jasným „n“: thir-TEEN. Thirty končí krátce, bez „n“: THIR-ty. Když si nejsi jistý/jistá, zeptej se: “One three or three zero?”'], ['Jak vyhláskuji jméno do telefonu?', 'Říkej písmena pomalu po dvou nebo po třech. U těžkého písmena přidej slovo: “B as in Berlin”. Dvě stejná písmena jsou “double”: Anna je A, double N, A.']],
+});
+Object.assign(TOPIC_STEPS, {
+  'Spelling and numbers': [
+    ['Abeceda', ['Největší past je E a I. Písmeno E se čte „í“, písmeno I se čte „aj“. A je „ej“.', 'G je „dží“ a J je „džej“. V je krátké „ví“, W je dlouhé „dablju“. H je „ejč“ a R je „ár“.']],
+    ['Čísla 13 až 19 a desítky', ['-teen je dlouhé a má přízvuk: fifteen (15). -ty je krátké a přízvuk je na začátku: fifty (50).', 'Pozor na pravopis: forty je bez u, fifteen a fifty mají f, twelve je 12 a twenty je 20.']],
+    ['Větší čísla', ['Nejdřív desítky, pak jednotky: 47 je forty-seven. Po hundred říkáme v Británii and: 230 je two hundred and thirty. V Americe se and často vynechává.', 'Po čísle nemá hundred ani thousand koncovku -s: three hundred, five thousand. Bez čísla ji má: hundreds of people.']],
+  ],
+});
+for (const n of new Set([...EXPLAINED, ...Object.keys(TOPIC_CHART)])) if (!EXPLAINED.has(n) || !TOPIC_CHART[n]) throw new Error('EXPLAINED and TOPIC_CHART do not agree: ' + n);
 const WS_MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/worksheets/manifest.json'), 'utf8')); } catch (e) { return {}; } })();
 const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
 const wsFile = (n) => (WS_MAN[n] ? `assets/worksheets/${WS_MAN[n].file}` : `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`);
@@ -793,14 +851,14 @@ for (const H of HUBS) {
   const relatedT = TOPIC_SECTIONS.flatMap((g) => g[2]).filter((n) => n !== topicName && topicFile(n)).slice(0, 40);
   const first = [...H.keys].sort((a, b) => LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level))[0];
   const moreHtml = M ? `<div class="tmore"><h2>Examples</h2>${czs('Příklady')}<ul>${M.examples.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p>${esc(M.signals)}</p>${M.vs ? `<p>${esc(M.vs)}</p>` : ''}<h2>Mistakes Czech speakers often make</h2>${czs('Chyby, které Češi často dělají')}<ul>${M.czech.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
-  const czN = CZ_NAME[topicName], tens = czN && GRAMMAR_TOPICS.has(topicName);
+  const czN = CZ_NAME[topicName], tens = czN && (GRAMMAR_TOPICS.has(topicName) || !!TOPIC_CHART[topicName]); /* tens: a page with its own explanation */
   const wsPath = path.join(ROOT, wsFile(topicName)), hasWs = tens && fs.existsSync(wsPath);
   const wsAlt = `${topicName} worksheet for ${wsLvl(topicName)}: sentences to complete (${czN}), from Lesson Follow Up`;
   const wsUrl = `${SITE}/${wsFile(topicName)}`;
   if (hasWs) WS_IMAGES[H.file] = { loc: wsUrl, title: `${topicName} worksheet, ${wsLvl(topicName)} (${czN})`, caption: wsAlt };
-  const chartHtml = (tens && TOPIC_CHART[topicName] ? `<div class="tmore tchart"><style>.pschart{overflow-x:auto}.pschart table{border-collapse:collapse;width:100%;font-size:16px}.pschart th,.pschart td{border:1.5px solid #D9B968;padding:8px 10px;text-align:left}.pschart thead th{background:rgba(245,200,66,.35)}.pschart tbody th{background:rgba(201,164,92,.16);font-weight:700}.wsheet{margin:18px 0}html:not(#z):not(#z) body a.wsbtn{display:inline-block;background:#F5C842!important;color:#0E1A33!important;font-weight:700;font-size:18px;padding:12px 24px;border-radius:999px;border:2px solid #0E1A33;text-decoration:none!important;box-shadow:0 4px 0 #0E1A33}html:not(#z):not(#z) body a.wsbtn:hover{transform:translateY(1px);box-shadow:0 3px 0 #0E1A33}.wsbtn-row{margin:14px 0 6px}.wsheet img{width:min(100%,520px);height:auto;border:1.5px solid #D9B968;border-radius:10px;box-shadow:0 12px 28px -18px rgba(14,26,51,.55)}.wsheet figcaption{margin-top:8px;font-size:15px}</style>${TOPIC_CHART[topicName]}</div>` : '')
+  const chartHtml = (tens && TOPIC_CHART[topicName] ? `<div class="tmore tchart" id="rule"><style>.tchart{scroll-margin-top:84px}.pschart{overflow-x:auto}.pschart table{border-collapse:collapse;width:100%;font-size:16px}.pschart th,.pschart td{border:1.5px solid #D9B968;padding:8px 10px;text-align:left}.pschart thead th{background:rgba(245,200,66,.35)}.pschart tbody th{background:rgba(201,164,92,.16);font-weight:700}.wsheet{margin:18px 0}html:not(#z):not(#z) body a.wsbtn{display:inline-block;background:#F5C842!important;color:#0E1A33!important;font-weight:700;font-size:18px;padding:12px 24px;border-radius:999px;border:2px solid #0E1A33;text-decoration:none!important;box-shadow:0 4px 0 #0E1A33}html:not(#z):not(#z) body a.wsbtn:hover{transform:translateY(1px);box-shadow:0 3px 0 #0E1A33}.wsbtn-row{margin:14px 0 6px}.wsheet img{width:min(100%,520px);height:auto;border:1.5px solid #D9B968;border-radius:10px;box-shadow:0 12px 28px -18px rgba(14,26,51,.55)}.wsheet figcaption{margin-top:8px;font-size:15px}</style>${TOPIC_CHART[topicName]}</div>` : '')
     + (hasWs ? `<figure class="wsheet"><a href="../${wsFile(topicName)}"><img src="../${wsFile(topicName)}" width="620" height="877" loading="lazy" alt="${esc(wsAlt)}"></a><p class="wsbtn-row"><a class="wsbtn" href="../${wsFile(topicName).replace('.png', '.pdf')}" download>Download for free (PDF)</a>${czs('Stáhnout zdarma')} <a href="worksheet-${slugify(topicName)}.html">About this worksheet</a></p><p class="wshint" style="font-size:14px;margin:0 0 8px">iPhone: the share sheet opens, choose Save to Files. If the PDF opens instead, tap Share, then Save to Files.${czs('iPhone: otevře se nab\u00eddka sd\u00edlen\u00ed, vyber Ulo\u017eit do Soubor\u016f. Kdy\u017e se otev\u0159e PDF, klepni na Sd\u00edlet a Ulo\u017eit do Soubor\u016f.')}</p><script>(function(){var a=document.currentScript.parentNode.querySelector('a.wsbtn');if(!a||!window.fetch||!navigator.canShare)return;a.addEventListener('click',function(e){e.preventDefault();var u=a.href,n=u.split('/').pop();fetch(u).then(function(r){return r.blob()}).then(function(b){var f=new File([b],n,{type:'application/pdf'});if(navigator.canShare({files:[f]})){return navigator.share({files:[f],title:n}).catch(function(err){if(err&&err.name==='AbortError')return;location.href=u})}location.href=u}).catch(function(){location.href=u})})})();</script><figcaption><b>Free worksheet picture:</b> ${esc(topicName)}, ${wsLvl(topicName)}, made from the exercises on this page (no answers). <a class="wspdf" href="../${wsFile(topicName).replace('.png', '.pdf')}" download><b>Download the free PDF worksheet</b></a> (A4, print it), or <a href="../${wsFile(topicName)}" download>get the picture</a>. Or practise the same sentences online below.${czs('Pracovní list v PDF ke stažení zdarma. Věty jsou z cvičení na této stránce, bez řešení.')}</figcaption></figure>` : '');
-  const pickTry = (() => { const out = [], seen = new Set(); const pref = ['A1', 'A2', 'B1', 'B2']; for (const L of pref) { const ks = H.keys.filter((k) => EX[k].level === L && ['gap', 'quiz', 'circle', 'write'].includes(EX[k].type) && !seen.has(EX[k].type + L)); if (ks.length) { const k = ks[0]; seen.add(EX[k].type + L); out.push(k); } } if (out.length < 3) for (const k of H.keys) { if (out.length >= 4) break; if (!out.includes(k) && ['gap', 'quiz', 'circle', 'write', 'order', 'sort', 'match'].includes(EX[k].type)) out.push(k); } return out.slice(0, 4); })();
+  const pickTry = (() => { const out = [], seen = new Set(); const pref = ['A1', 'A2', 'B1', 'B2']; for (const L of pref) { const ks = H.keys.filter((k) => EX[k].level === L && ['gap', 'quiz', 'circle', 'write'].includes(EX[k].type) && !seen.has(EX[k].type + L)); if (ks.length) { const k = ks[0]; seen.add(EX[k].type + L); out.push(k); } } if (out.length < 3) for (const k of H.keys) { if (out.length >= 4) break; if (!out.includes(k) && ['gap', 'quiz', 'circle', 'write', 'order', 'sort', 'match', 'spell'].includes(EX[k].type)) out.push(k); } return out.slice(0, 4); })();
   const tryHtml = tens && pickTry.length >= 3 ? `<div class="tmore ttry"><h2>Try it now</h2>${czs('Vyzkoušej si to')}<p>${pickTry.map((k) => `<a href="e/${k}.html">${esc(plain(EX[k].title))}</a> (${EX[k].level})`).join(' \u00b7 ')}</p></div>` : '';
   const stepsHtml = tens && TOPIC_STEPS[topicName] ? `<div class="tmore tsteps"><h2 lang="cs">Vysv\u011btlen\u00ed \u010desky</h2>${TOPIC_STEPS[topicName].map((x) => stp(x[0], x[1])).join('')}</div>` : '';
   const FQ = tens && TOPIC_FAQ[topicName];
