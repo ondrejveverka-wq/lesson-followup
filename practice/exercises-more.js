@@ -373,7 +373,7 @@ more('pta-quiz', [
   { q: 'It\'s an animal that says "moo".', options: ['cow', 'sheep', 'horse'], answer: 0 },
 ]);
 more('rs-quiz', [
-  { q: '"I\'ll call you tomorrow," she said.', options: ['She said she will call me tomorrow.', 'She said she would call me the next day.', 'She said she would call me yesterday.'], answer: 1 },
+  { q: '"I\'ll call you tomorrow," she said.', options: ['She said me she would call me the next day.', 'She said she would call me the next day.', 'She said she would call me yesterday.'], answer: 1 },
   { q: '"Are you ready?" he asked.', options: ['He asked was I ready.', 'He asked if was I ready.', 'He asked if I was ready.'], answer: 2 },
   { q: '"We have finished," they said.', options: ['They said they had finished.', 'They said they finished have.', 'They said we had finished.'], answer: 0 },
 ]);

@@ -36,9 +36,9 @@ Object.assign(window.EXERCISES, {
     title: "Reported speech",
     description: "Choose the correct reported form.",
     items: [
-      { q: "\"I'm tired,\" she said. → She said she ___ tired.", options: ["is", "was", "were"], answer: 1 },
+      { q: "\"I'm tired,\" she said. → She said she ___ tired.", options: ["am", "was", "were"], answer: 1 },
       { q: "\"We will launch it next year,\" he said. → He said they ___ launch it the following year.", options: ["will", "would", "are going to"], answer: 1 },
-      { q: "\"I have finished,\" she said. → She said she ___ finished.", options: ["has", "had", "have"], answer: 1 },
+      { q: "\"I have finished,\" she said. → She said she ___ finished.", options: ["having", "had", "have"], answer: 1 },
       { q: "\"Do you like it?\" he asked. → He asked me ___ I liked it.", options: ["that", "if", "what"], answer: 1 },
       { q: "\"I'll help you,\" he said. → He ___ to help me.", options: ["promised", "denied", "warned"], answer: 0 },
       { q: "\"Don't touch it!\" she said. → She ___ me not to touch it.", options: ["told", "said", "spoke"], answer: 0 },
