@@ -1846,6 +1846,7 @@ function startPlayer() {
     finish: (msg, great, sc) => {
       if (great) confetti();
       if (window.lfProgress) window.lfProgress.done(slug, sc);
+      if (!hwCode && window.lfSync && window.lfSync.practised) window.lfSync.practised(slug); /* homework goes to the teacher by itself below */
       if (window.lfUse) window.lfUse('ex-' + slug, 'done');
       if (window.lfStat) window.lfStat('done/' + slug, 'Finished: ' + ex.title); /* private stats: who finished, not just opened (assets/stats.js) */
       const secs = Math.round((Date.now() - started) / 1000);
@@ -2052,7 +2053,7 @@ function startPlayer() {
             const name = an.value.trim();
             if (name) try { localStorage.setItem('lf-name', name); } catch (e) {}
             autoSent = true; ab.disabled = true; ao.textContent = 'Sending…';
-            post(subj, name, scoreText(name)).then(() => { ao.textContent = '✓ Sent. Thank you!'; ab.textContent = '✓ Sent'; })
+            post(subj, name, scoreText(name)).then(() => { if (name && window.lfSync && window.lfSync.practised) window.lfSync.practised(slug, name); ao.textContent = '✓ Sent. Thank you!'; ab.textContent = '✓ Sent'; })
               .catch(() => { autoSent = false; ab.disabled = false; ao.textContent = "It didn't send. Check your internet and try again."; });
           };
           const ar = el('div', 'row'); ar.append(ab);
@@ -2076,7 +2077,7 @@ function startPlayer() {
           mb.disabled = true; mo.textContent = 'Sending…';
           fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Score: ${name} · ${ex.title} ${sc.right}/${sc.total}`, from_name: 'Lesson Follow-up', name, message: txt }) })
-            .then((r) => r.json()).then((j) => { if (!j.success) throw 0; mo.textContent = '✓ Sent. Thank you!'; mb.disabled = false; mb.textContent = 'Send again'; })
+            .then((r) => r.json()).then((j) => { if (!j.success) throw 0; if (window.lfSync && window.lfSync.practised) window.lfSync.practised(slug, name); mo.textContent = '✓ Sent. Thank you!'; mb.disabled = false; mb.textContent = 'Send again'; })
             .catch(() => { mb.disabled = false; mo.textContent = "It didn't send. Check your internet and try again."; });
         };
         const r1 = el('div', 'row'); r1.append(mb);

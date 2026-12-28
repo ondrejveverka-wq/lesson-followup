@@ -313,6 +313,30 @@ try {
   await call("/learner/data", { method: "PUT", token: l9, body: { data: { days: ["2026-12-30"], words: [], mistakes: [] } } });
   r = await call("/learner/data", { token: l9 }); assert.deepEqual(r.data.data.days, ["2026-12-28", "2026-12-30"]); assert.equal(r.data.data.words.length, 1); assert.deepEqual(r.data.data.mistakes, ["a-b"]); ok("a second device saving first does not wipe the first device's days, words and mistakes");
 
+  /* exercises done without a homework link are counted for the teacher */
+  const other = (await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "888", email: "pract@example.com", name: "Other" }) } })).data.token;
+  const ownerTok = (await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } })).data.token; assert.ok(ownerTok);
+  const D0 = new Date().toISOString().slice(0, 10), Dold = new Date(Date.now() - 20 * 864e5).toISOString().slice(0, 10);
+  const add1 = async (t, name) => (await call("/students", { method: "POST", token: t, body: { name } })).data.id;
+  const pia = await add1(ownerTok, "Pia Žižková"), dan = await add1(ownerTok, "Dan"), foreign = await add1(other, "Foreign Pupil");
+  const see = async (t, id) => (await call("/overview", { token: t })).data.students.find((x) => x.id === id);
+  const prac = (items) => call("/practice", { method: "POST", body: { items } });
+  r = await prac([{ ex: "aa", day: D0, sids: [pia] }, { ex: "aa", day: D0, sids: [pia] }, { ex: "bb", day: D0, sids: [pia] }, { ex: "aa", day: Dold, sids: [pia] }]); assert.equal(r.status, 200); assert.equal(r.data.counted, true);
+  r = await see(ownerTok, pia); assert.deepEqual([r.ex, r.exWeek, r.own], [3, 2, 3]); assert.ok(r.last_at); ok("exercises without homework are counted: once per exercise and day, this week apart");
+  r = await call("/shares", { method: "POST", token: ownerTok, body: { kind: "playlist", title: "P", url: "https://lessonfollowup.com/practice/playlist.html?p=aa,bb,cc", student: pia } }); const pcode = r.data.share.code;
+  for (const ex of ["aa", "bb"]) await call("/report", { method: "POST", body: { code: pcode, sid: pia, score: { right: 1, total: 2 }, ex, exTitle: ex } });
+  r = await see(ownerTok, pia); assert.deepEqual([r.ex, r.exWeek, r.own], [5, 4, 3]); ok("each exercise of a playlist counts, together with own practice");
+  r = await prac([{ ex: "cc", day: D0, name: "pia zizkova" }]); assert.equal(r.status, 200); assert.ok(!("counted" in r.data));
+  r = await prac([{ ex: "cc", day: D0, name: "Nobody Here" }]); assert.deepEqual(r.data, { ok: true });
+  r = await see(ownerTok, pia); assert.equal(r.own, 4); r = await call("/students", { token: ownerTok }); assert.ok(!r.data.students.some((x) => x.name === "Nobody Here")); ok("a typed name finds the owner's student, tells nothing about who is on the list and adds nobody");
+  r = await prac([{ ex: "aa", day: D0, sids: [foreign] }]); assert.equal(r.data.counted, false); assert.equal((await see(other, foreign)).own, 0); ok("students of other teachers are not counted yet");
+  assert.equal((await prac([{ ex: "../x", day: D0, sids: [pia] }, { ex: "aa", day: "2020-01-01", sids: [pia] }, { ex: "aa", day: "2099-01-01", sids: [pia] }])).status, 400); ok("wrong names and days are refused");
+  for (let i = 0; i < 3; i++) await prac(Array.from({ length: 50 }, (_, k) => ({ ex: "many-" + i + "-" + k, day: D0, sids: [dan] }))); assert.equal((await see(ownerTok, dan)).own, 100); ok("at most 100 a day for one student");
+  await prac([{ ex: "aa", day: D0, sids: [dan] }]); r = await call("/students/" + pia + "/link", { method: "POST", token: ownerTok, body: {} }); r = await prac([{ ex: "dd", day: D0, my: r.data.token }]); assert.equal(r.data.counted, true);
+  r = await call("/students/" + pia + "/results", { token: ownerTok }); assert.equal(r.data.own.length, 5); assert.equal(r.data.own.at(-1).day, Dold); ok("the personal page also tells who it is; the history lists the exercises, newest first");
+  r = await call("/students/" + pia + "/merge", { method: "POST", token: ownerTok, body: { into: dan } }); assert.equal(r.status, 200); assert.equal((await see(ownerTok, dan)).own, 105);
+  r = await call("/students/" + dan, { method: "DELETE", token: ownerTok }); r = JSON.parse(wr(["d1", "execute", "lessonfollowup-teachers", "--local", "--json", "--command", "SELECT COUNT(*) AS n FROM practice"]))[0].results[0].n; assert.equal(r, 0); ok("merging moves the counted exercises, deleting a student deletes them");
+
   console.log(`\n${passed} checks passed`);
   stop(); process.exit(0);
 } catch (e) {

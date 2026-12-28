@@ -52,16 +52,18 @@
     return g;
   }
   function chart() {
-    var c = card('', 'Exercises by level'), range = 'month', LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
+    var c = card('', 'Exercises you finished'), range = 'month', LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
     var seg = el('div', 'acc-seg'), body = el('div', 'acc-chart');
     function counts() {
-      var from = range === 'week' ? Date.now() - 7 * 864e5 : range === 'month' ? Date.now() - 30 * 864e5 : 0, n = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0 };
-      ls('lf-done', []).forEach(function (k) { var p = k.split('|'), ex = EX[p[0]], m = ex && String(ex.level || '').match(/^(A1|A2|B1|B2|C1)/); if (!m) return; if (from && new Date(p[1] + 'T12:00:00').getTime() < from) return; n[m[1]]++; });
+      var from = range === 'week' ? Date.now() - 7 * 864e5 : range === 'month' ? Date.now() - 30 * 864e5 : 0, n = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, all: 0 };
+      ls('lf-done', []).forEach(function (k) { var p = k.split('|'), ex = EX[p[0]], m = ex && String(ex.level || '').match(/^(A1|A2|B1|B2|C1)/); if (!ex) return; if (from && new Date(p[1] + 'T12:00:00').getTime() < from) return; n.all++; if (m) n[m[1]]++; });
       return n;
     }
     function paint() {
-      body.textContent = ''; var n = counts(), mx = Math.max.apply(null, LV.map(function (l) { return n[l]; }).concat([1])), tot = LV.reduce(function (a, l) { return a + n[l]; }, 0), top = LV.reduce(function (a, l) { return n[l] > n[a] ? l : a; }, 'A1');
-      body.append(el('p', 'pg-sub', tot ? tot + ' finished ' + (range === 'week' ? 'this week' : range === 'month' ? 'this month' : 'in total') + '. Updates every time you finish one.' : 'Finish an exercise and your levels appear here.'));
+      body.textContent = ''; var n = counts(), all = n.all, mx = Math.max.apply(null, LV.map(function (l) { return n[l]; }).concat([1])), tot = LV.reduce(function (a, l) { return a + n[l]; }, 0), top = LV.reduce(function (a, l) { return n[l] > n[a] ? l : a; }, 'A1');
+      if (all) body.append(el('p', 'pg-big', all + (all === 1 ? ' exercise' : ' exercises')));
+      body.append(el('p', 'pg-sub', all ? 'Finished ' + (range === 'week' ? 'this week' : range === 'month' ? 'this month' : 'in total') + '. Homework and your own practice both count.' : 'Finish an exercise and it is counted here.'), cz('', all ? 'Počítají se domácí úkoly i to, co si procvičíš navíc.' : 'Dokonči cvičení a započítá se tady.'));
+      if (window.lfSync && window.lfSync.teacherSees && window.lfSync.teacherSees()) body.append(el('p', 'pg-sub', 'Your teacher also sees which exercises you finish, not your answers.'), cz('', 'Učitel také vidí, která cvičení dokončíš, ne tvoje odpovědi.'));
       var bars = el('div', 'acc-bars'); bars.setAttribute('role', 'img'); bars.setAttribute('aria-label', LV.map(function (l) { return l + ': ' + n[l]; }).join(', '));
       LV.forEach(function (l) { var col = el('div', 'acc-col' + (tot && l === top ? ' top' : '')); col.append(el('span', 'acc-v', String(n[l]))); var b = el('div', 'acc-bar'); b.style.height = Math.max(3, Math.round(n[l] / mx * 100)) + 'px'; col.append(b, el('span', 'acc-l', l)); bars.append(col); });
       body.append(bars);
