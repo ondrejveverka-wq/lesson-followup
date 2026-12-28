@@ -4,6 +4,8 @@ import { spawn, execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { createRequire } from "node:module";
+import { ROAD_TOPICS } from "../src/roads.js";
 import assert from "node:assert/strict";
 const dir = new URL("..", import.meta.url).pathname, box = mkdtempSync(join(tmpdir(), "lf-road-")), PORT = 8791, BASE = "http://127.0.0.1:" + PORT, SITE = "https://lessonfollowup.com";
 const wr = (...a) => execFileSync("npx", ["wrangler", ...a], { cwd: dir, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
@@ -23,6 +25,9 @@ const mails = (to) => sql("SELECT * FROM outbox WHERE to_addr = '" + to + "' ORD
 try {
   for (let i = 0; ; i++) { try { await fetch(BASE + "/"); break; } catch { if (i > 60) throw new Error("server did not start"); await new Promise((r) => setTimeout(r, 500)); } }
   let r = await post("/road/mails", { topic: "buy-now", on: "2026-12-30", email: "a@example.com" }); assert.equal(r.status, 400);
+  { const src = createRequire(import.meta.url)("../../tools/seo/roads.js"), slug = (x) => x.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    for (const [name, road] of Object.entries(src)) if (road.mail) assert.equal(ROAD_TOPICS[slug(name)], name, name + " offers e-mails on the page, but the server does not know it"); }
+  ok("the server knows every topic whose road offers e-mails");
   r = await post("/road/mails", { topic: "past-simple", on: "2027-06-30", email: "a@example.com" }); assert.equal(r.status, 400);
   r = await post("/road/mails", { topic: "past-simple", on: "2026-12-30", email: "not an address" }); assert.equal(r.status, 400); ok("only our topics, a near day and a real address");
   r = await post("/road/mails", { topic: "past-simple", on: "2026-12-30", email: "Eva@Example.com" }); assert.equal(r.status, 200); const eva = r.data.t; assert.match(eva, /^[a-f0-9]{32}$/);

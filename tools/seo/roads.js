@@ -64,4 +64,56 @@ module.exports = {
     after: ['linking-quiz', 'linking-gap', 'listen-shortest-war-b1'],
     later: [['linking-contrast-quiz', 'linking-order'], ['linking-contrast-gap', 'linking-reason-quiz']],
   },
+  'Questions': {
+    after: ['question-order', 'past-questions-gap', 'listen-interview-a2'],
+    later: [['mistake-11-choose', 'mistake-11-fix'], ['ps-question-gap', 'ps-question-order2']],
+  },
+  'Pronouns and possessives': {
+    after: ['pron-quiz', 'pron-gap', 'listen-whose-bag-a1'],
+    later: [['this-that-quiz', 'reflexive-quiz'], ['reflexive-gap', 'reflexive-match']],
+  },
+  'Word formation': {
+    after: ['mistake-13-choose', 'word-formation-gap', 'listen-inventor-b1'],
+    later: [['negative-prefix-quiz', 'mistake-13-fix'], ['word-formation-b2-gap', 'make-verbs-gap']],
+  },
+  'Phrasal verbs': {
+    after: ['pv-gap', 'pv-relationships-match', 'listen-monday-b1'],
+    later: [['pv-relationships-gap', 'phrasal-b2-match'], ['phrasal-b2-gap', 'b2-phrasal-quiz']],
+  },
+  'Idioms': {
+    after: ['idioms-b2-match', 'idioms-money-time-b2', 'listen-party-b2'],
+    later: [['idioms-money-time-quiz-b2', 'everyday-idioms'], ['c1-idioms', 'idioms-c1-match']],
+  },
+  'Question tags': {
+    after: ['tags-gap', 'tags-build-order', 'listen-neighbours-b1'],
+    later: [['tags-fix-write', 'ps-short-answer-gap'], ['question-tags-b2-quiz', 'tags-special-quiz']],
+  },
+  'Present continuous': {
+    after: ['pc-now-gap', 'pc-mistakes-circle', 'listen-airport-a2'],
+    later: [['ps-pc-gap', 'state-verbs-sort'], ['action-state-sort', 'future-forms-quiz-b2']],
+  },
+  'Reported speech': {
+    after: ['rs-time-words-quiz', 'rs-gap', 'listen-gossip-b2'],
+    later: [['rs-questions-order', 'rs-quiz'], ['reported-q-gap', 'b2-reported-questions']],
+  },
+  'Present perfect continuous': {
+    after: ['ppc-evidence-quiz', 'ppc-questions-order', 'listen-delay-b1'],
+    later: [['ppc-mixed-circle', 'ppc-form-write'], ['ppc-how-long-gap', 'ppc-or-simple-quiz']],
+  },
+  'Polite questions': {
+    after: ['polite-choose-circle', 'polite-replies-quiz', 'listen-lost-tourist-b1'],
+    later: [['indirect-q-order', 'mistake-12-choose'], ['indirect-fix-write', 'mistake-12-fix']],
+  },
+  'Verbs with -ing or to': {
+    after: ['mistake-14-choose', 'ing-to-meaning-quiz', 'listen-hobby-b1'],
+    later: [['mistake-14-fix', 'ing-to-b2-quiz'], ['ing-to-b2-gap', 'verb-patterns-c1-gap']],
+  },
+  'Collocations': {
+    after: ['collocations-quiz', 'crime-gap-b2', 'listen-storm-b2'],
+    later: [['collocations-c1-quiz', 'c1-collocations-match'], ['c1-verb-noun-gap', 'intensifiers-c1-quiz']],
+  },
+  'Inversion and cleft sentences': {
+    after: ['inversion-gap-c1', 'c1-cleft-sentences', 'listen-museum-c1'],
+    later: [['inversion-fix-write', 'inversion-quiz-c1'], ['inversion-hardly-quiz', 'c1-inversion']],
+  },
 };

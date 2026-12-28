@@ -1,0 +1,216 @@
+tags-replies-quiz|0|Lives is the present simple, so the tag borrows does.|Lives je přítomný čas prostý, dovětek si proto bere does.
+tags-replies-quiz|1|The sentence has can, so the tag repeats can.|Ve větě je can, dovětek ho zopakuje.
+tags-replies-quiz|2|A negative sentence gets a positive tag.|Po záporné větě je dovětek kladný.
+tags-replies-quiz|3|Closed is the past simple, so the tag needs did.|Closed je minulý čas prostý, dovětek proto potřebuje did.
+tags-replies-quiz|4|Hasn’t is negative, so the tag is the same verb without not.|Hasn’t je zápor, dovětek je stejné sloveso bez not.
+tags-replies-quiz|5|Seats is plural, so the tag uses they.|Seats je množné číslo, v dovětku proto bude they.
+tags-fix-write|0|English has no single tag for everything. It follows the verb and the person: you work.|Angličtina nemá jeden dovětek na všechno. Řídí se slovesem a osobou: you work.
+tags-fix-write|1|After a negative sentence the tag is positive.|Po záporné větě je dovětek kladný.
+tags-fix-write|2|Were makes its own tag. Did is only for other verbs in the past.|Were si tvoří dovětek samo. Did je jen pro ostatní slovesa v minulosti.
+tags-fix-write|3|Here has is a helping verb (has finished), so the tag uses has.|Has je tu pomocné sloveso (has finished), dovětek proto použije has.
+tags-fix-write|4|Didn’t is already negative, so the tag has no not.|Didn’t už je zápor, v dovětku proto not není.
+tags-fix-write|5|A tag always ends with a pronoun, never with a noun.|Dovětek končí vždycky zájmenem, nikdy podstatným jménem.
+tags-build-order|0|The tag stands at the very end, after a comma.|Dovětek stojí úplně na konci, za čárkou.
+tags-build-order|1|Sentence first, short question second.|Nejdřív věta, potom krátká otázka.
+tags-build-order|2|In a tag the helping verb stands before the pronoun.|V dovětku stojí pomocné sloveso před zájmenem.
+tags-build-order|3|Should in the sentence means shouldn’t in the tag.|Když je ve větě should, v dovětku je shouldn’t.
+tags-build-order|4|The negative of will is won’t.|Zápor od will je won’t.
+pc-now-gap|0|It is happening at this moment, and the baby is one person: is.|Děje se to právě teď a miminko je jedna osoba: is.
+pc-now-gap|1|With I we use am. Drive loses its -e before -ing.|S I se pojí am. Drive ztrácí před -ing koncové -e.
+pc-now-gap|2|Men is plural: are. Run doubles the n.|Men je množné číslo: are. Run zdvojuje n.
+pc-now-gap|3|It is temporary, only this week.|Je to dočasné, jen tento týden.
+pc-now-gap|4|Are is already there, before you. The verb only needs -ing.|Are už ve větě je, stojí před you. Sloveso potřebuje jen -ing.
+pc-now-gap|5|The negative is isn’t + -ing, without don’t or doesn’t.|Zápor je isn’t + -ing, bez don’t a doesn’t.
+pc-mistakes-circle|0|Listen! tells you it is happening now.|Listen! prozrazuje, že se to děje teď.
+pc-mistakes-circle|1|Usually shows a habit, not this moment.|Usually znamená zvyk, ne tuhle chvíli.
+pc-mistakes-circle|2|The question is about a plan for Saturday.|Otázka je na plán na sobotu.
+pc-mistakes-circle|3|Need is a state verb, so it normally has no -ing form.|Need je stavové sloveso, -ing se u něj běžně nepoužívá.
+pc-mistakes-circle|4|Now asks for the continuous.|Now si říká o průběhový čas.
+pc-mistakes-circle|5|At the moment means around now, not always.|At the moment znamená v téhle době, ne pořád.
+rs-say-tell-circle|0|Me comes straight after the gap. Only one of these verbs takes a person like that.|Hned za mezerou je me. Osobu takhle přímo bere jen jedno z těch sloves.
+rs-say-tell-circle|1|No person follows, only that.|Nenásleduje osoba, jen that.
+rs-say-tell-circle|2|If shows that the original was a yes / no question.|If prozrazuje, že šlo o otázku na ano / ne.
+rs-say-tell-circle|3|The driver is the person who hears it.|The driver je ten, komu to říkám.
+rs-say-tell-circle|4|To me needs a verb that does not take the person directly.|Před to me musí být sloveso, které nebere osobu přímo.
+rs-say-tell-circle|5|An order: verb + person + to rest.|Pokyn: sloveso + osoba + to rest.
+rs-orders-gap|0|A reported order is told + person + to + verb.|Příkaz převádíme jako told + osoba + to + sloveso.
+rs-orders-gap|1|In a negative order not comes before to.|V záporném příkazu stojí not před to.
+rs-orders-gap|2|A request is asked + person + to + verb.|Prosbu převádíme jako asked + osoba + to + sloveso.
+rs-orders-gap|3|Not goes before to, and be stays in the base form.|Not stojí před to a be zůstává v základním tvaru.
+rs-orders-gap|4|After asked + person we use to + verb, not that.|Po asked + osoba následuje to + sloveso, ne that.
+rs-orders-gap|5|Don’t turns into not to.|Z don’t se stane not to.
+rs-time-words-quiz|0|Weeks later, tomorrow would be a different day.|Po týdnech by tomorrow znamenalo jiný den.
+rs-time-words-quiz|1|He means one day before he spoke.|Myslí tím den předtím, než to řekl.
+rs-time-words-quiz|2|Today is over, so we point back at it with that.|Dnešek už minul, proto na něj ukážeme pomocí that.
+rs-time-words-quiz|3|The speaker is now in another place.|Mluvčí je teď na jiném místě.
+rs-time-words-quiz|4|One step back: can changes to its past form.|O krok zpátky: can se změní na svůj minulý tvar.
+rs-time-words-quiz|5|The present perfect moves back to the past perfect.|Předpřítomný čas se posune na předminulý.
+rs-questions-order|0|After the question word the order is the same as in a normal sentence.|Za tázacím slovem je pořádek slov jako v běžné větě.
+rs-questions-order|1|A yes / no question starts with if when we report it.|Otázka na ano / ne začíná v převyprávění slovem if.
+rs-questions-order|2|There is no did in a reported question.|V nepřímé otázce není did.
+rs-questions-order|3|The person comes before the verb: he was.|Osoba stojí před slovesem: he was.
+rs-questions-order|4|Was moves to the end, after it.|Was se přesune na konec, za it.
+ppc-form-write|0|The activity still goes on: have been + -ing. An hour is a length of time.|Děj pořád trvá: have been + -ing. An hour je délka.
+ppc-form-write|1|March is the starting point.|March je začátek děje.
+ppc-form-write|2|It takes has: has been + -ing.|It se pojí s has: has been + -ing.
+ppc-form-write|3|Ten years is a length of time, not a starting point.|Ten years je délka, ne začátek.
+ppc-form-write|4|Six o’clock is the moment when it began.|Six o’clock je chvíle, kdy to začalo.
+ppc-questions-order|0|Have goes before you, been stays after it.|Have stojí před you, been zůstává za ním.
+ppc-questions-order|1|The question word comes first, then have.|Nejdřív tázací slovo, pak have.
+ppc-questions-order|2|Without a question word the question starts with has.|Bez tázacího slova začíná otázka slovem has.
+ppc-questions-order|3|She takes has, not have.|She se pojí s has, ne s have.
+ppc-questions-order|4|Not joins have; been and -ing stay the same.|Not se spojí s have, been a -ing se nemění.
+ppc-evidence-quiz|0|We see the result of an activity that has just stopped.|Vidíme výsledek děje, který právě skončil.
+ppc-evidence-quiz|1|The paint on you is the trace of the activity.|Barva na tobě je stopa té činnosti.
+ppc-evidence-quiz|2|The waiting began earlier and lasted until now.|Čekání začalo dřív a trvalo až doteď.
+ppc-evidence-quiz|3|Lately means in the last days or weeks, up to now.|Lately znamená v posledních dnech či týdnech až doteď.
+ppc-evidence-quiz|4|The reading is finished and only the result matters.|Čtení je hotové a jde jen o výsledek.
+ppc-evidence-quiz|5|Know is a state verb, so no -ing.|Know je stavové sloveso, proto bez -ing.
+ppc-mixed-circle|0|Nine o’clock is the start.|Nine o’clock je začátek.
+ppc-mixed-circle|1|Two hours is how long it lasts.|Two hours říká, jak dlouho to trvá.
+ppc-mixed-circle|2|Started is the past simple, and we count back from today.|Started je minulý čas prostý a počítáme zpátky od dneška.
+ppc-mixed-circle|3|Since 2024 links the past with now.|Since 2024 spojuje minulost s dneškem.
+ppc-mixed-circle|4|How long asks about the time from the start until now.|How long se ptá na dobu od začátku doteď.
+ppc-mixed-circle|5|Her birthday is a point in time.|Her birthday je bod v čase.
+polite-could-gap|0|After could you comes the base verb, without to.|Po could you následuje základní tvar bez to.
+polite-could-gap|1|Would you mind is followed by the -ing form.|Po would you mind následuje tvar s -ing.
+polite-could-gap|2|You ask for something for yourself: … I have.|Žádáš o něco pro sebe: … I have.
+polite-could-gap|3|We offer things with would you …, not with do you want.|Nabízíme pomocí would you …, ne do you want.
+polite-could-gap|4|Would like is followed by to + verb.|Po would like následuje to + sloveso.
+polite-could-gap|5|You ask about this moment: is + -ing.|Ptáš se na tuhle chvíli: is + -ing.
+indirect-fix-write|0|After the polite start the verb moves behind the noun.|Po zdvořilém začátku se sloveso přesune za podstatné jméno.
+indirect-fix-write|1|Does disappears, and the -s comes back to the verb.|Does zmizí a -s se vrátí ke slovesu.
+indirect-fix-write|2|A yes / no question needs if and normal word order.|Otázka na ano / ne potřebuje if a běžný pořádek slov.
+indirect-fix-write|3|No does inside a polite question.|Uvnitř zdvořilé otázky není does.
+indirect-fix-write|4|Did disappears and the verb goes into the past.|Did zmizí a sloveso jde do minulého času.
+indirect-fix-write|5|The question ends with the verb be.|Otázka končí slovesem být.
+polite-replies-quiz|0|Mind means “be bothered”, so no is the friendly answer.|Mind znamená „vadit“, vstřícná odpověď je proto no.
+polite-replies-quiz|1|A request needs an action, not a grammar answer.|Na prosbu odpovídáme činem, ne gramatikou.
+polite-replies-quiz|2|We refuse an offer with thanks.|Nabídku odmítáme s poděkováním.
+polite-replies-quiz|3|The person wants the time, not a yes.|Ten člověk chce slyšet čas, ne ano.
+polite-replies-quiz|4|You give permission.|Dáváš svolení.
+polite-replies-quiz|5|I’m afraid makes bad news softer.|I’m afraid zjemní nepříjemnou odpověď.
+polite-choose-circle|0|The real question is could you tell me. The rest is a normal sentence.|Skutečná otázka je could you tell me. Zbytek je běžná věta.
+polite-choose-circle|1|The answer inside is yes or no.|Vnitřní odpověď je ano, nebo ne.
+polite-choose-circle|2|No do after a polite start.|Po zdvořilém začátku není do.
+polite-choose-circle|3|The -s stays on the verb.|Koncovka -s zůstává na slovesu.
+polite-choose-circle|4|Mind is followed by -ing.|Po mind následuje -ing.
+polite-choose-circle|5|First the noun, then the verb with -s.|Nejdřív podstatné jméno, pak sloveso s -s.
+ing-to-meaning-quiz|0|For is a preposition, and a verb after a preposition ends in -ing.|For je předložka a sloveso po předložce končí na -ing.
+ing-to-meaning-quiz|1|It is + adjective is followed by to.|Po it is + přídavné jméno následuje to.
+ing-to-meaning-quiz|2|Good at ends with a preposition.|Good at končí předložkou.
+ing-to-meaning-quiz|3|Without is a preposition too.|I without je předložka.
+ing-to-meaning-quiz|4|Happy, sad, surprised and similar adjectives take to.|Po happy, sad, surprised a podobných slovech následuje to.
+ing-to-meaning-quiz|5|It says why you went. For purpose use to + verb.|Říká, proč jsi šel. Účel vyjadřuje to + sloveso.
+ing-to-build-order|0|Here to is a preposition, so -ing follows.|To je tady předložka, proto následuje -ing.
+ing-to-build-order|1|Not stands before to.|Not stojí před to.
+ing-to-build-order|2|Enjoy is followed by -ing.|Po enjoy následuje -ing.
+ing-to-build-order|3|Promise is followed by to.|Po promise následuje to.
+ing-to-build-order|4|Mind is followed by -ing.|Po mind následuje -ing.
+ing-to-person-circle|0|After want we use person + to, never that.|Po want následuje osoba + to, nikdy that.
+ing-to-person-circle|1|Let + person + verb has no to.|Let + osoba + sloveso je bez to.
+ing-to-person-circle|2|Ask somebody is followed by to.|Po ask somebody následuje to.
+ing-to-person-circle|3|Make + person + verb has no to.|Make + osoba + sloveso je bez to.
+ing-to-person-circle|4|An order: tell + person + to.|Pokyn: tell + osoba + to.
+ing-to-person-circle|5|Would like works the same way as want.|Would like funguje stejně jako want.
+collocations-weather-circle|0|Rain, snow and traffic share the same adjective.|Déšť, sníh i provoz mají stejné přídavné jméno.
+collocations-weather-circle|1|Wind goes with the word we use for a person with big muscles.|Vítr má stejné slovo jako člověk s velkými svaly.
+collocations-weather-circle|2|The phrase with up on means to do what you missed.|Spojení s up on znamená dohnat, co ti uteklo.
+collocations-weather-circle|3|You do the same to a promise or a window.|Totéž můžeš udělat se slibem nebo s oknem.
+collocations-weather-circle|4|We do the same with attention and a visit.|Stejné sloveso mají attention a visit.
+collocations-weather-circle|5|The same verb goes with needs and expectations.|Stejné sloveso se pojí s needs a expectations.
+inversion-fix-write|0|Never at the start puts the helping verb before the person.|Never na začátku posune pomocné sloveso před osobu.
+inversion-fix-write|1|There is no helping verb, so do has to appear.|Pomocné sloveso chybí, musí se proto objevit do.
+inversion-fix-write|2|Does takes the -s, so sing has none.|Does si bere -s, sing ho proto nemá.
+inversion-fix-write|3|Did carries the past, so the verb is in the base form.|Minulost nese did, sloveso je proto v základním tvaru.
+inversion-fix-write|4|No is already in the phrase, so must stays positive.|Zápor už je ve frázi, must proto zůstává kladné.
+cleft-choose-circle|0|Karel is a person.|Karel je osoba.
+cleft-choose-circle|1|The word means “the thing that”.|To slovo znamená „to, co“.
+cleft-choose-circle|2|After a place or time in the middle we use the general linking word.|Po místě nebo čase uprostřed se používá obecné spojovací slovo.
+cleft-choose-circle|3|All here means “the only thing”, so it is singular.|All tu znamená „jediné, co“, je proto v jednotném čísle.
+cleft-choose-circle|4|Did is past, so the second verb agrees with it.|Did je minulost a druhé sloveso se jí přizpůsobí.
+cleft-choose-circle|5|It wasn’t until … always continues with the same word as It was in Brno …|It wasn’t until … pokračuje stejným slovem jako It was in Brno …
+inversion-hardly-quiz|0|Hardly goes with when, no sooner goes with than.|Hardly se pojí s when, no sooner s than.
+inversion-hardly-quiz|1|Sooner is a comparative, so it needs the word for comparing.|Sooner je druhý stupeň, potřebuje proto srovnávací slovo.
+inversion-hardly-quiz|2|When in the second part tells you which one it is.|Správné slovo prozradí when v druhé části.
+inversion-hardly-quiz|3|The inversion comes in the second part, after the whole time phrase.|Inverze přichází až v druhé části, za celým časovým údajem.
+inversion-hardly-quiz|4|So + adjective at the start turns the verb be around.|So + přídavné jméno na začátku otočí sloveso být.
+inversion-hardly-quiz|5|Little here means “not at all” and works like never.|Little tu znamená „vůbec ne“ a chová se jako never.
+listen-interview-a2|0|You hear: “The café is next to my bus stop.”|Uslyšíš, že kavárna je vedle její zastávky.
+listen-interview-a2|1|You hear: “Last summer I worked in an ice cream shop.”|Uslyšíš „in an ice cream shop“.
+listen-interview-a2|2|Martin asks: “How long did you work there?” She says: “Two months.”|Na otázku „How long“ odpoví „Two months“.
+listen-interview-a2|3|You hear: “Czech, English and a little German.”|Uslyšíš tři jazyky, i když němčinu jen trochu.
+listen-interview-a2|4|You hear: “On the first of July.”|Uslyšíš „On the first of July“.
+listen-interview-a2|5|You hear: “My sister teaches everybody.”|Uslyšíš, že to všechny učí jeho sestra.
+listen-whose-bag-a1|0|You hear: “There is a bag under this seat.”|Uslyšíš „under this seat“.
+listen-whose-bag-a1|1|The woman says: “Mine is blue.” Mine = my bag.|Žena říká „Mine is blue“. Mine = moje taška.
+listen-whose-bag-a1|2|You hear: “a phone, a red hat and two sandwiches”.|Uslyšíš telefon, červenou čepici a dva sendviče.
+listen-whose-bag-a1|3|You hear: “A man, his wife and their dog.”|Uslyšíš „his wife and their dog“.
+listen-whose-bag-a1|4|David says: “He is our teacher, Mr Novák!”|David říká, že je to jejich učitel.
+listen-whose-bag-a1|5|You hear: “They are ours now!” Ours = David’s and Ema’s.|Uslyšíš „they are ours now“. Ours = Davidovy a Eminy.
+listen-inventor-b1|0|You hear: “Percy Spencer was an engineer.”|Uslyšíš slovo engineer, inženýr.
+listen-inventor-b1|1|You hear: “most of his knowledge came from books that he read at night”.|Uslyšíš, že znalosti měl z knih, které četl po nocích.
+listen-inventor-b1|2|You hear: “The chocolate bar in his pocket was melting.”|Uslyšíš, že se mu čokoláda v kapse rozpouštěla.
+listen-inventor-b1|3|You hear: “An egg exploded.” The popcorn worked.|Uslyšíš, že vybuchlo vejce. Popcorn se povedl.
+listen-inventor-b1|4|You hear: “as tall as a fridge, extremely heavy and very expensive”.|Uslyšíš, že byla vysoká jako lednice, těžká a drahá.
+listen-inventor-b1|5|You hear: “The development of a smaller oven took about twenty years.”|Uslyšíš „about twenty years“.
+listen-monday-b1|0|You hear: “my alarm didn’t go off”. Go off = ring.|Uslyšíš „my alarm didn’t go off“. Go off = zazvonit.
+listen-monday-b1|1|You hear: “the car broke down in the middle of the bridge”.|Uslyšíš, že se auto porouchalo uprostřed mostu.
+listen-monday-b1|2|You hear: “ask them to put off the meeting”. Put off = move to a later time.|Uslyšíš „put off the meeting“. Put off = odložit.
+listen-monday-b1|3|You hear: “I had left my laptop in the car.”|Uslyšíš, že nechal v autě notebook.
+listen-monday-b1|4|You hear: “He turned up five minutes after me.”|Uslyšíš, že klient dorazil pět minut po Adamovi.
+listen-monday-b1|5|You hear: “I’m going to throw away that alarm clock.”|Uslyšíš „throw away“, vyhodit.
+listen-party-b2|0|You hear: “The food was a piece of cake.” A piece of cake = very easy.|Uslyšíš „a piece of cake“, tedy hračka.
+listen-party-b2|1|You hear: “The band costs an arm and a leg.”|Uslyšíš, že kapela stojí „an arm and a leg“, tedy majlant.
+listen-party-b2|2|You hear: “We save money, and your cousin gets to meet Lucie at last.”|Uslyšíš, že ušetří a bratranec se konečně potká s Lucií.
+listen-party-b2|3|You hear: “he asked me why I needed forty chairs”.|Uslyšíš, že se ptal na čtyřicet židlí.
+listen-party-b2|4|Jakub told him the chairs were for his grandmother’s birthday.|Jakub mu řekl, že židle jsou na babiččiny narozeniny.
+listen-party-b2|5|Once in a blue moon = very rarely.|Once in a blue moon = jednou za uherský rok.
+listen-storm-b2|0|You hear: “Heavy snow caused chaos” and “a lorry blocked both lanes”.|Uslyšíš o hustém sněžení a o kamionu přes oba pruhy.
+listen-storm-b2|1|You hear: “I did, but I didn’t pay attention to it.”|Uslyšíš, že předpověď viděl, ale nevěnoval jí pozornost.
+listen-storm-b2|2|You hear: “At first everybody lost their temper.”|Uslyšíš „lost their temper“, tedy rozčílili se.
+listen-storm-b2|3|You hear: “A woman made tea for everyone.”|Uslyšíš, že jedna žena všem uvařila čaj.
+listen-storm-b2|4|You hear: “My flight! I was supposed to catch a plane at six.”|Uslyšíš, že nestihl letadlo.
+listen-storm-b2|5|You hear: “We’re doing some skiing here instead.”|Uslyšíš, že místo toho budou lyžovat tady.
+listen-hobby-b1|0|You hear: “I decided to stop using social media for a month.”|Uslyšíš, že se rozhodl měsíc nepoužívat sociální sítě.
+listen-hobby-b1|1|You hear: “I missed reading the news in bed.”|Uslyšíš, že mu chybělo čtení zpráv v posteli.
+listen-hobby-b1|2|You hear: “I offered to help an old man with his shopping.”|Uslyšíš, že mu nabídl pomoc s nákupem.
+listen-hobby-b1|3|You hear: “He used to build violins.”|Uslyšíš, že stavěl housle.
+listen-hobby-b1|4|You hear: “I enjoyed listening to him so much that I forgot to have lunch.”|Uslyšíš, že ho poslouchání moc bavilo.
+listen-hobby-b1|5|You hear: “I got bored after ten minutes.”|Uslyšíš, že ho to po deseti minutách omrzelo.
+listen-museum-c1|0|You hear: “What most visitors want to know is how it disappeared.”|Uslyšíš, že většina chce vědět, jak zmizel.
+listen-museum-c1|1|You hear: “Only later did he realise that the rest of the street was still lit.”|Uslyšíš, že zbytek ulice měl světlo.
+listen-museum-c1|2|You hear: “Never had the police seen such a tidy burglary.”|Uslyšíš, že policie nikdy neviděla tak úhlednou krádež.
+listen-museum-c1|3|You hear: “What puzzled them was the alarm. At no time that evening did it ring.”|Uslyšíš, že alarm celý večer nezazvonil.
+listen-museum-c1|4|You hear: “it was the cleaner who solved the mystery”.|Uslyšíš, že záhadu vyřešila uklízečka.
+listen-museum-c1|5|You hear: “The wall was damp, and he had been afraid for the painting.”|Uslyšíš, že zeď byla vlhká a bál se o obraz.
+listen-neighbours-b1|0|You hear: “We moved in on Friday.”|Uslyšíš „on Friday“.
+listen-neighbours-b1|1|You hear: “I heard him last night.”|Uslyšíš, že ho v noci slyšela.
+listen-neighbours-b1|2|You hear: “No, he’s eleven.”|Uslyšíš „he’s eleven“.
+listen-neighbours-b1|3|You hear: “We carried the sofa up the stairs in the end.”|Uslyšíš, že ji nakonec vynesli po schodech.
+listen-neighbours-b1|4|You hear: “It’s in my kitchen!”|Hana říká, že ji má v kuchyni.
+listen-neighbours-b1|5|You hear: “I baked a cake for my new neighbours yesterday.”|Uslyšíš, že včera upekla dort pro nové sousedy.
+listen-airport-a2|0|You hear: “I’m standing at the airport.”|Uslyšíš „I’m standing at the airport“.
+listen-airport-a2|1|You hear: “He’s eating soup!”|Uslyšíš, že jí polévku.
+listen-airport-a2|2|You hear: “he’s flying to Italy next Tuesday”. Here the present continuous is a plan.|Uslyšíš „next Tuesday“. Přítomný průběhový tu znamená plán.
+listen-airport-a2|3|You hear: “we’re celebrating Mum’s birthday”.|Uslyšíš, že slaví maminčiny narozeniny.
+listen-airport-a2|4|You hear: “it’s snowing here”.|Uslyšíš, že tam sněží.
+listen-airport-a2|5|You hear: “Uncle Petr is putting on his coat. He’s coming for you.”|Uslyšíš, že pro ni jede strýc Petr.
+listen-gossip-b2|0|You hear: “Simona told me that he was leaving the company.”|Uslyšíš, že Viktor prý odchází z firmy.
+listen-gossip-b2|1|You hear: “He told me yesterday that he loved working here.”|Uslyšíš, že ho tu práce moc baví.
+listen-gossip-b2|2|You hear: “Pavel asked me what I was doing at the weekend.”|Uslyšíš, že se ptal na plány na víkend.
+listen-gossip-b2|3|You hear: “I said I was going to Vienna to buy a chair.”|Uslyšíš, že si jede koupit židli.
+listen-gossip-b2|4|You hear: “She asked me if I was happy here, and she offered me more money.”|Uslyšíš, že mu nabídla víc peněz.
+listen-gossip-b2|5|You hear: “Please ask Pavel to say something about me too.”|Uslyšíš, že chce, aby Pavel řekl něco i o ní.
+listen-delay-b1|0|You hear: “I’ve been waiting for a parcel since Monday.”|Uslyšíš „since Monday“.
+listen-delay-b1|1|You hear: “It has been saying ‘Your driver is near you’ for three days!”|Uslyšíš, že řidič je prý blízko.
+listen-delay-b1|2|You hear: “I’ve been working from the kitchen.”|Uslyšíš, že pracuje z kuchyně.
+listen-delay-b1|3|You hear: “he has been ringing your bell every morning”.|Uslyšíš, že každé ráno zvoní.
+listen-delay-b1|4|You hear: “He has taken the battery out for his toy train.”|Uslyšíš, že syn vyndal baterii do vláčku.
+listen-delay-b1|5|You hear: “For twenty years.”|Uslyšíš „For twenty years“.
+listen-lost-tourist-b1|0|You hear: “It’s up there, on the hill, behind you.”|Uslyšíš, že je nahoře na kopci.
+listen-lost-tourist-b1|1|You hear: “About half an hour.”|Uslyšíš „About half an hour“.
+listen-lost-tourist-b1|2|He asks about cash. She says: “No, I’m afraid they don’t. Only cards.”|Na hotovost odpoví: ne, bohužel, jen kartou.
+listen-lost-tourist-b1|3|You hear: “I left my card at the hotel.”|Uslyšíš, že ji nechal v hotelu.
+listen-lost-tourist-b1|4|You hear: “there is a green door and a small bakery next to it”.|Uslyšíš o zelených dveřích a malé pekárně.
+listen-lost-tourist-b1|5|You hear: “I’m standing in front of it, aren’t I?” “You are.”|Uslyšíš, že stojí přímo před hotelem.
