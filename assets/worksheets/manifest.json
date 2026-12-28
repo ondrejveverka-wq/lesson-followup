@@ -334,5 +334,33 @@
  "What's happening right now?": {
   "file": "what-s-happening-right-now-worksheet.png",
   "level": "A1 to A2"
+ },
+ "Advanced conditionals": {
+  "file": "advanced-conditionals-worksheet.png",
+  "level": "B2 to C1"
+ },
+ "Concession and contrast": {
+  "file": "concession-and-contrast-worksheet.png",
+  "level": "B2 to C1"
+ },
+ "Ellipsis and substitution": {
+  "file": "ellipsis-and-substitution-worksheet.png",
+  "level": "B2 to C1"
+ },
+ "Hedging and impersonal passives": {
+  "file": "hedging-and-impersonal-passives-worksheet.png",
+  "level": "B2 to C1"
+ },
+ "Nominalisation": {
+  "file": "nominalisation-worksheet.png",
+  "level": "B2 to C1"
+ },
+ "Participle clauses": {
+  "file": "participle-clauses-worksheet.png",
+  "level": "B2 to C1"
+ },
+ "Subjunctive and reporting verbs": {
+  "file": "subjunctive-and-reporting-verbs-worksheet.png",
+  "level": "B2 to C1"
  }
 }
