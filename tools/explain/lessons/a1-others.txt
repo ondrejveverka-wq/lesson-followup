@@ -1,0 +1,163 @@
+# beyond-christmas-starter
+1.2|1|It stands in the living room at Christmas, and you put lights on it.|Stojí o Vánocích v obýváku a věší se na něj světýlka.
+1.2|2|You get it from somebody: it's a thing people give.|Od někoho to dostaneš: je to věc, kterou lidé dávají.
+1.2|3|It sits on top of the tree, and you also see it in the sky at night.|Je na špičce stromku a vidíš ji i v noci na obloze.
+1.2|4|The verb is sing, and what you sing is a song.|Sloveso je sing a zpívá se píseň.
+1.2|5|You light it with fire, and it gives light at night.|Zapaluje se ohněm a v noci svítí.
+1.2|6|It goes with chocolate: small, sugary things children eat.|Patří k čokoládě: malé sladké věci, které děti jedí.
+1.3|1|You can eat a cake, and there is often one at a party.|Dort se dá jíst a na oslavě často bývá.
+1.3|2|You can send a card by post.|Přání se dá poslat poštou.
+1.3|5|Christmas trees have lights on them.|Na vánočním stromku světýlka bývají.
+2.0|*|More than one person (families, children, we, they, people): the verb has no -s.|Víc než jeden člověk (families, children, we, they, people): sloveso nemá -s.
+2.1|1|What you do with a candle is light it.|Svíčku zapaluješ: light.
+2.1|2|Sweets are food, so you need the verb for food.|Sladkosti jsou jídlo, potřebuješ proto sloveso pro jídlo.
+2.1|3|“Presents to children”: something goes from one person to another.|„Presents to children“: něco jde od jednoho člověka k druhému.
+2.1|4|The noun is songs, so the verb is sing.|Podstatné jméno je songs, sloveso je proto sing.
+2.1|5|The house is dirty first and then it isn't: clean.|Dům je nejdřív špinavý a pak už ne: clean.
+3.4|0|You hear: “It is eight nights long.”|Slyšíš: „It is eight nights long.“
+3.4|1|You hear: “Children play with a spinning top.”|Slyšíš: „Children play with a spinning top.“
+3.4|2|You hear: “They eat potato pancakes.”|Slyšíš: „They eat potato pancakes.“
+3.6|0|You hear: “It is five days long.”|Slyšíš: „It is five days long.“
+3.6|1|You hear: “It is in India.”|Slyšíš: „It is in India.“
+3.6|2|You hear: “They put small lamps in the windows and doors.”|Slyšíš: „They put small lamps in the windows and doors.“
+3.8|0|You hear: “for one month, people do not eat or drink in the day”.|Slyšíš: „for one month, people do not eat or drink in the day“.
+3.8|1|You hear: “They pray, put on new clothes, visit their family”.|Slyšíš: „They pray, put on new clothes, visit their family“.
+3.8|2|You hear: “eat a lot of sweets”.|Slyšíš: „eat a lot of sweets“.
+3.10|0|You hear: “a bell rings one hundred and eight times”.|Slyšíš: „a bell rings one hundred and eight times“.
+3.10|1|You hear: “Children get money in an envelope.”|Slyšíš: „Children get money in an envelope.“
+3.10|2|You hear: “on the twenty-fourth of December, many people eat chicken and cake”.|Slyšíš: „on the twenty-fourth of December, many people eat chicken and cake“.
+4.3|0|The text says: “the lamp burned for eight days”.|V textu je: „the lamp burned for eight days“.
+4.3|3|The text says: “The prize is chocolate coins.”|V textu je: „The prize is chocolate coins.“
+4.7|2|The text says: “put small lamps in windows and doors”.|V textu je: „put small lamps in windows and doors“.
+4.7|3|The text says: “They make colourful pictures on the floor.”|V textu je: „They make colourful pictures on the floor.“
+4.11|0|The text says: “Eid starts when the month ends.”|V textu je: „Eid starts when the month ends.“
+4.11|1|The text says: “They give food or money to poor people”.|V textu je: „They give food or money to poor people“.
+4.15|1|The text says: “Japan has a big family holiday on 1 January. It is called Oshogatsu.”|V textu je: „Japan has a big family holiday on 1 January. It is called Oshogatsu.“
+4.15|2|The text says: “Children get money in a small envelope.”|V textu je: „Children get money in a small envelope.“
+# family-trees
+0.3|0|Homer is talking about his wife, and Homer is a man: his. The word wife doesn't change that.|Homer mluví o své ženě a Homer je muž: his. Slovo wife na tom nic nemění.
+0.3|1|Marge is a woman, so it's her husband. The word husband doesn't change that.|Marge je žena, proto her husband. Slovo husband na tom nic nemění.
+0.3|2|Bart belongs to two people, Homer and Marge: their son.|Bart patří ke dvěma lidem, Homerovi a Marge: their son.
+0.3|3|Lisa is a girl, so it's her brother.|Lisa je holka, proto her brother.
+0.3|4|Bart is a boy, so it's his sister.|Bart je kluk, proto his sister.
+0.3|5|The 's shows whose. Homer has the 's, so it's the wife of Homer.|Koncovka 's říká čí. Je u Homera, jde tedy o Homerovu manželku.
+1.1|0|@his
+1.1|1|@her
+1.1|2|@their
+1.3|0,1|@his
+1.3|2|@their
+1.5|0|@his
+1.5|1|@her
+1.5|2|Two children born on the same day to the same mother are twins.|Dvě děti narozené ve stejný den stejné mámě jsou dvojčata: twins.
+1.7|0|@her
+1.7|*|@his
+1.9|0|@his
+1.9|1|@her
+1.9|2|@their
+1.11|0|@his
+1.11|*|@her
+1.13|0|@her
+1.13|1|@his
+1.13|2|@their
+2.0|0,1,3|Whose name? The person gets 's: my father's name.|Čí jméno? K osobě přidáš 's: my father's name.
+2.0|2|One brother has no -s, two sisters have -s.|One brother je bez -s, two sisters má -s.
+2.0|4|A brother or father: his name. A sister or mother: her name.|Bratr nebo táta: his name. Sestra nebo máma: her name.
+# live-cameras
+0.2|6|After can comes the plain verb, and people is already plural: ten people.|Po can je základní tvar slovesa a people už je množné číslo: ten people.
+0.2|*|I can see + a + the thing. One thing you can count needs a.|I can see + a + věc. Jedna počitatelná věc potřebuje a.
+0.3|6|Can never gets -s, and the short answer repeats it: she can.|Can nikdy nedostane -s a krátká odpověď ho opakuje: she can.
+0.3|*|@saCan
+0.9|2|Telling somebody not to do something: Don't + the plain verb.|Když někomu něco zakazuješ: Don't + základní tvar slovesa.
+0.9|*|An order starts with the verb. There is no you in front of it.|Rozkaz začíná slovesem. You před ním není.
+1.1|0|Women is plural (one woman, two women), so the verb is are.|Women je množné číslo (one woman, two women), sloveso je proto are.
+1.1|2|People is plural in English, so the verb is are.|People je v angličtině množné číslo, sloveso je proto are.
+1.1|4|@are
+1.1|*|@is
+1.2|0|One person: is + -ing. Carry keeps its y: carrying.|Jedna osoba: is + -ing. Carry si nechává y: carrying.
+1.2|1|People is plural: are + the verb with -ing.|People je množné číslo: are + sloveso s -ing.
+1.2|2|One person: is + -ing. Drive loses its e: driving.|Jedna osoba: is + -ing. Drive ztratí e: driving.
+1.2|3|Children is plural: are + -ing. Run doubles the n: running.|Children je množné číslo: are + -ing. Run zdvojí n: running.
+1.2|4|One person: is + -ing. Sit doubles the t: sitting.|Jedna osoba: is + -ing. Sit zdvojí t: sitting.
+1.2|5|They: are + the verb with -ing.|They: are + sloveso s -ing.
+1.4|1|Two people: are + the verb with -ing.|Dva lidé: are + sloveso s -ing.
+1.4|*|@pcOne
+1.7|1,3|Children and they are plural, so the negative is aren't.|Children a they jsou množné číslo, zápor je proto aren't.
+1.7|*|One person or one animal: the negative is isn't.|Jedna osoba nebo jedno zvíře: zápor je isn't.
+1.8|0|The woman is she: She's = she is.|The woman je she: She's = she is.
+1.8|1,3|Children and people are they: They're = they are.|Children a people jsou they: They're = they are.
+1.8|2|The dog here is it: It's = it is.|The dog je tady it: It's = it is.
+1.12|0|@you
+1.12|1,3|@is
+1.12|2,5|@are
+1.12|4|@am
+2.1|2,4|They and people are plural, so the question starts with Are.|They a people jsou množné číslo, otázka proto začíná Are.
+2.1|*|In the question, is moves in front of the person: Is she …?|V otázce jde is před osobu: Is she …?
+2.3|0|The scene says: “A man is waiting for a bus.” He isn't driving.|V textu je: „A man is waiting for a bus.“ Neřídí.
+2.3|1|The scene says: “Two children are running.” They aren't walking.|V textu je: „Two children are running.“ Nejdou, běží.
+2.3|2|The scene says: “A dog is sleeping under a tree.”|V textu je: „A dog is sleeping under a tree.“
+2.3|3|The scene says: “The shop is opening.” That is the opposite of closing.|V textu je: „The shop is opening.“ To je opak closing.
+2.3|4|The scene says: “A taxi is waiting.”|V textu je: „A taxi is waiting.“
+2.4|0|The answer is a person, so you ask who.|Odpověď je osoba, ptáš se proto who.
+2.4|1,4|The answer is a place, so you ask where.|Odpověď je místo, ptáš se proto where.
+2.4|2,3|The answer is an action, so you ask what … doing.|Odpověď je činnost, ptáš se proto what … doing.
+2.5|0|Who is the subject, so is comes right after it: Who is …?|Who je podmět, is proto stojí hned za ním: Who is …?
+2.5|1|Question word + is + the thing + the verb with -ing.|Tázací slovo + is + věc + sloveso s -ing.
+2.5|2|Is + who + the verb with -ing. In questions we say anyone, not someone.|Is + kdo + sloveso s -ing. V otázkách říkáme anyone, ne someone.
+2.9|1|A suitcase means a journey, so think of trains.|Kufr znamená cestu, mysli tedy na vlaky.
+2.9|2|It's hot and there is the sea: people lie on the sand there.|Je horko a je tam moře: lidé tam leží na písku.
+2.9|3|The bag is empty now. She wants to put food in it.|Taška je teď prázdná. Chce do ní dát nákup.
+2.9|4|A man and his dog together outside: go for a walk.|Pán se psem spolu venku: go for a walk.
+2.12|c0|Am, is or are + -ing: it is happening now.|Am, is nebo are + -ing: děje se to teď.
+2.12|c1|The plain verb or the verb with -s: it happens again and again.|Základní tvar nebo sloveso s -s: děje se to opakovaně.
+2.13|0|“Every Sunday” is a routine: the present simple.|„Every Sunday“ je pravidelné: přítomný čas prostý.
+2.13|1|“Now” means at this moment: are + -ing.|„Now“ znamená v tuto chvíli: are + -ing.
+2.13|2|“In December” here means every year: the present simple.|„In December“ tu znamená každý rok: přítomný čas prostý.
+2.13|3|It is 24 December today, so it's happening now: am + -ing.|Dnes je 24. prosince, děje se to tedy teď: am + -ing.
+2.13|4|“Right now” means at this moment: is + -ing.|„Right now“ znamená v tuto chvíli: is + -ing.
+2.13|5,7|“Listen!” and “Look!” show that it is happening now: am, is or are + -ing.|„Listen!“ a „Look!“ ukazují, že se to děje teď: am, is nebo are + -ing.
+2.13|6|“Every day” is a routine: the present simple with -s.|„Every day“ je pravidelné: přítomný čas prostý s -s.
+# countries-nationalities
+0.3|0,2,4|@nation
+0.3|6|After from you need the country. The USA takes the.|Po from potřebuješ zemi. The USA má člen the.
+0.3|*|@fcountry
+0.4|0|@am
+0.4|3|Japanese people are many people, so the verb is are.|Japanese people je víc lidí, sloveso je proto are.
+0.4|6|Two countries: the verb is are.|Dvě země: sloveso je are.
+0.4|7|@you
+0.4|*|One country is it, so the verb is is.|Jedna země je it, sloveso je proto is.
+# where-are-my-keys
+0.3|0|Umbrella starts with a vowel sound, so it takes an.|Umbrella začíná samohláskou, proto an.
+0.3|1|After -ch the plural is -es: watches.|Po -ch je v množném čísle -es: watches.
+0.3|3|Consonant + y: the y changes to -ies in the plural.|Souhláska + y: v množném čísle se y mění na -ies.
+0.3|4|Most words in -o that are short forms (photo, video) take only -s.|Zkrácená slova na -o (photo, video) mají jen -s.
+0.3|6|Key starts with the sound k, a consonant, so it takes a.|Key začíná zvukem k, souhláskou, proto a.
+0.3|7|After -s and -se you hear an extra syllable: purse, purses.|Po -s a -se slyšíš slabiku navíc: purse, purses.
+0.3|*|This one is right already. You just write it again.|Tohle už je správně. Jen to opíšeš.
+0.4|0|(p) = plural. After -ch the ending is -es.|(p) = množné číslo. Po -ch je koncovka -es.
+0.4|1,5|(s) = one thing, so it needs a.|(s) = jedna věc, potřebuje proto a.
+0.4|2|(p) = plural. Purse + s.|(p) = množné číslo. Purse + s.
+0.4|3|(s) = one thing. It starts with a vowel sound, so it needs an.|(s) = jedna věc. Začíná samohláskou, proto an.
+0.4|4|(p) = plural. The y changes to -ies.|(p) = množné číslo. Y se mění na -ies.
+0.4|6|(p) = plural. Vowel + y: just add -s.|(p) = množné číslo. Samohláska + y: jen přidáš -s.
+1.1|0,6|One thing, near you: this.|Jedna věc blízko tebe: this.
+1.1|1,5|One thing, far from you: that.|Jedna věc daleko od tebe: that.
+1.1|2,4|More things, near you: these.|Víc věcí blízko tebe: these.
+1.1|3|Far from you, and glasses are always plural: those.|Daleko od tebe a glasses jsou vždy množné číslo: those.
+1.1|7|More things, far from you: those.|Víc věcí daleko od tebe: those.
+# mr-fox
+0.4|0|The story says: “There is a new neighbour on Elm Street.” A street takes on.|V příběhu je: „There is a new neighbour on Elm Street.“ U ulice je on.
+0.4|1|The story says: “He doesn't talk to the neighbours.”|V příběhu je: „He doesn't talk to the neighbours.“
+0.4|2|After “I think” the word order stays the same, and a job needs a.|Po „I think“ se slovosled nemění a povolání potřebuje a.
+0.7|4|He takes the verb with -s: he plays. A job needs a.|U he má sloveso -s: he plays. Povolání potřebuje a.
+0.7|*|He takes the verb with -s. After doesn't the -s is gone.|U he má sloveso -s. Po doesn't už -s není.
+1.1|1,2,5,8,9,11|In the negative, he takes doesn't + the plain verb without -s.|V záporu má he doesn't + základní tvar slovesa bez -s.
+1.1|4|He + go: the ending is -es.|He + go: koncovka je -es.
+1.1|*|@s
+1.2|0|She says: “he doesn't go to work in the morning like everyone else”.|Říká: „he doesn't go to work in the morning like everyone else“.
+1.2|1|She says: “He doesn't have a car, so he walks everywhere.”|Říká: „He doesn't have a car, so he walks everywhere.“
+1.2|2|She says: “He doesn't have any children or pets. He lives alone.”|Říká: „He doesn't have any children or pets. He lives alone.“
+1.2|3|She says: “He doesn't smile a lot, but he always says 'Good evening' to me.”|Říká: „He doesn't smile a lot, but he always says 'Good evening' to me.“
+1.5|0|He takes the verb with -s: works.|U he má sloveso -s: works.
+1.5|1|@doesBase
+1.5|2|What time + does + he + the plain verb.|What time + does + he + základní tvar slovesa.
+1.5|3|Have is the main verb here, so the question starts with Does, not Is.|Have je tady hlavní sloveso, otázka proto začíná Does, ne Is.

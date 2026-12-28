@@ -44,3 +44,48 @@ if (process.argv.includes('--missing')) for (const k in E) {
   const m = all.filter((a) => has(e, a) === 1 && !seen.has(k + '|' + a)); if (m.length) console.log('MISSING', k, m.join(','));
 }
 if (bad) process.exit(1);
+
+/* Digital lessons: tools/explain/lessons/*.txt → digital/lessons/why/<lesson>.js, one small file for each lesson, so a lesson page loads only its own reasons (read by reason() in digital/lesson.js).
+   A line "# lesson" starts a lesson, then: part.block|places|English|Czech. Places: item numbers from 0; the gap number for a story; c0, c1 … = a box of a sorting exercise; * = every place of the block without its own line.
+   A rule used many times is written once in 00-rules.txt as @name|English|Czech and called with part.block|places|@name. --missing also lists the lesson questions that have no reason. */
+const vmL = vm.createContext({ console, document: {} }); vmL.window = vmL;
+vm.runInContext(fs.readFileSync(path.join(root, 'digital/catalog.js'), 'utf8'), vmL);
+const LD = path.join(root, 'digital/lessons'), WD = path.join(LD, 'why'), slugs = vmL.DIGITAL.map((x) => x.slug);
+for (const s of slugs) vm.runInContext(fs.readFileSync(path.join(LD, s + '.js'), 'utf8'), vmL, { filename: s });
+const LDIR = path.join(dir, 'lessons'), rules = {}, L = {}, used = new Set(); let ln = 0, lbad = 0;
+const placesOf = (b) => (b.type === 'story' ? Object.keys(b.answers) : b.type === 'sort' ? b.cols.map((_, i) => 'c' + i) : /^(choose|write|truefalse)$/.test(b.type) ? b.items.map((_, i) => String(i)) : []);
+for (const f of fs.readdirSync(LDIR).filter((f) => f.endsWith('.txt')).sort()) {
+  let slug = null;
+  fs.readFileSync(path.join(LDIR, f), 'utf8').split('\n').forEach((line, i) => {
+    if (!line.trim()) return;
+    const err = (m) => { console.error('lessons/' + f + ':' + (i + 1), m, line.slice(0, 80)); lbad++; };
+    if (line[0] === '#') { slug = line.slice(1).trim(); if (!slugs.includes(slug)) err('no lesson'); L[slug] = L[slug] || {}; return; }
+    const c = line.split('|');
+    if (line[0] === '@') { if (c.length !== 3 || rules[c[0]]) err('bad rule'); rules[c[0]] = [c[1].trim(), c[2].trim()]; return; }
+    const [at, pl, a, z] = c, [p, b] = at.split('.'), block = slug && vmL.LESSONS[slug].parts[p] && vmL.LESSONS[slug].parts[p].blocks[b];
+    if (!block) return err('no block');
+    const t = a[0] === '@' ? rules[a] : [a.trim(), (z || '').trim()];
+    if (!t || !t[0] || !t[1] || c.length !== (a[0] === '@' ? 3 : 4)) return err('missing text or rule');
+    if (a[0] === '@') used.add(a);
+    const all = placesOf(block), m = L[slug][at] = L[slug][at] || { own: {}, star: null };
+    if (pl === '*') { if (m.star) err('twice: *'); m.star = t; return; }
+    for (const k of pl.split(',')) { if (!all.includes(k)) err('no place ' + k); else if (m.own[k]) err('twice: ' + k); else m.own[k] = t; }
+  });
+}
+Object.keys(rules).forEach((r) => { if (!used.has(r)) console.error('rule never used', r); });
+fs.mkdirSync(WD, { recursive: true });
+for (const s of slugs) {
+  const res = {};
+  vmL.LESSONS[s].parts.forEach((p, i) => p.blocks.forEach((b, j) => {
+    const m = (L[s] || {})[i + '.' + j], all = placesOf(b), by = new Map();
+    for (const k of all) {
+      const w = m && (m.own[k] || m.star), it = b.items && b.items[k];
+      if (w) { const key = w.join('|'); if (!by.has(key)) by.set(key, [[], w[0], w[1]]); by.get(key)[0].push(k); ln++; }
+      else if (process.argv.includes('--missing') && !b.why && !(it && (it.f || it.why || it.ask))) console.log('MISSING lesson', s, i + '.' + j, k, b.title);
+    }
+    if (by.size) res[i + '.' + j] = [...by.values()];
+  }));
+  fs.writeFileSync(path.join(WD, s + '.js'), '/* Made by tools/explain-build.js from tools/explain/lessons. Do not edit. */\n(window.LESSON_WHY = window.LESSON_WHY || {})[' + JSON.stringify(s) + '] = ' + JSON.stringify(res) + ';\n');
+}
+console.log(ln, 'reasons in the digital lessons', lbad ? lbad + ' problems' : '');
+if (lbad) process.exit(1);
