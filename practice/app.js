@@ -1995,7 +1995,7 @@ function startPlayer() {
         const late = Date.now() - (+localStorage.getItem('lf-acct-pop') || 0) > 14 * 864e5, count = (JSON.parse(localStorage.getItem('lf-done') || '[]') || []).filter((x) => !/^road-/.test(x)).length;
         const whole = !plq || playlistDone();
         if (late && whole && window.lfWho && window.lfWho.suggestAccount() && (hwCode || count >= 2)) {
-          const js = el('script'); js.src = 'account-pop.js?v=935d76cf'; document.head.append(js);
+          const js = el('script'); js.src = 'account-pop.js?v=e37aa35d'; document.head.append(js);
           const may = () => window.lfAccountPop && window.lfSync && (!hwCode || autoSaved) && (!autoCode || autoSent);
           let shown = false;
           row.addEventListener('click', (e) => {
