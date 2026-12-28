@@ -1,0 +1,16 @@
+too-enough-gap|0|Too small = smaller than you need. Too stands before the adjective.|Too small = menší, než potřebuješ. Too stojí před přídavným jménem.
+too-enough-gap|1|Enough goes before a noun: enough money.|Enough stojí před podstatným jménem: enough money.
+too-enough-gap|2|You can count chairs, so too many.|Židle spočítáš, proto too many.
+too-enough-gap|3|Enough goes after an adjective: tall enough.|Enough stojí za přídavným jménem: tall enough.
+too-enough-gap|4|You can't count noise, so too much.|Hluk nespočítáš, proto too much.
+too-enough-gap|5|Before an adverb use only too: too fast.|Před příslovcem je jen too: too fast.
+too-enough-gap|6|Enough goes after an adjective: warm enough.|Enough stojí za přídavným jménem: warm enough.
+too-enough-gap|7|Too + adjective + to = it is not a good idea or not possible.|Too + přídavné jméno + to = už to nejde nebo to není dobrý nápad.
+say-tell-gap|0|A person follows (me), so told.|Následuje osoba (me), proto told.
+say-tell-gap|1|No person follows, so say. After did use the base form.|Nenásleduje osoba, proto say. Po did je základní tvar.
+say-tell-gap|2|A person follows (us), and we tell stories.|Následuje osoba (us) a příběhy se vyprávějí: tell stories.
+say-tell-gap|3|Hello and goodbye go with say.|K hello a goodbye patří say.
+say-tell-gap|4|Before to + person use said: said to me.|Před to + osoba je said: said to me.
+say-tell-gap|5|A person follows (me), so tell.|Následuje osoba (me), proto tell.
+say-tell-gap|6|Hello and goodbye go with say.|K hello a goodbye patří say.
+say-tell-gap|7|Fixed phrase: tell the truth.|Ustálené spojení: tell the truth.
