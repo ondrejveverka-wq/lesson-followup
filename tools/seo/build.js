@@ -179,30 +179,51 @@ const GEN = '<!-- Made by tools/seo/build.js from practice/play.html. Do not edi
 if (!/<div class="wrap" id="app"><\/div>/.test(playTpl) || !/<script src="start\.js[^"]*" defer><\/script>/.test(playTpl)) throw new Error('play.html changed shape: update tools/seo/build.js');
 /* ---------- each exercise page carries only its own data (27 Dec 2026) ----------
    A page used to load every exercise and every Czech sentence of the site (~60 files, 2.5 MB of text) to show one exercise. Now the build writes the
-   exercise, its Czech lines, its vocabulary box, its recordings and the candidates for "Next exercise" into the page itself, and leaves those files out.
+   exercise, its Czech lines, its vocabulary box, its recordings and the list for "Next exercise" into the page itself, and leaves those files out.
    play.html (playlists, own exercises) and the pages of Reading and Word drill, which look through all exercises, still load everything. */
 const FULL_TYPES = new Set(['story', 'drill']);
 const dataCtx = { window: ctx.window }; vm.createContext(dataCtx);
 for (const m of playTpl.matchAll(/<script src="((?:cz-tr|vocab|photos|spell-audio)[^"?]*\.js)/g)) vm.runInContext(R('practice/' + m[1]), dataCtx);
 const D = ctx.window;
-/* the same choice as "next exercise" in app.js: same level first, then shared tags, pack, area and another type; the page picks one of these at random */
+/* "Next exercise" (28 Dec 2026): the page carries an ordered list and app.js opens the first one the learner has not finished yet, so nobody is sent in circles.
+   n = the same topic: the exercise's own level first, then one level up. r = when the topic is finished, something similar at the same level.
+   Order inside a level: easy kinds first (cards, matching, choosing), then typing and building, one of each kind in turn, so it is never ten quizzes in a row. */
+const EASY = ['flip', 'match', 'memory', 'sort', 'quiz', 'circle', 'listen', 'dialogue', 'gap', 'spell', 'order', 'write', 'story', 'drill', 'speak'];
+const NEXT_MIN = 24, TENSE = /^(present|past|future)/i; /* after a tense, another tense is the most similar thing */
+const byNumber = (a, b) => a.localeCompare(b, 'en', { numeric: true });
+function pathOf(ks) {
+  const kinds = {}; ks.slice().sort(byNumber).forEach((k) => (kinds[EX[k].type] = kinds[EX[k].type] || []).push(k));
+  const rows = Object.keys(kinds).sort((a, b) => EASY.indexOf(a) - EASY.indexOf(b)).map((t) => kinds[t]), mixed = [];
+  while (rows.some((r) => r.length)) rows.forEach((r) => { if (r.length) mixed.push(r.shift()); });
+  /* a numbered series (…-1, …-2, …-3) keeps its order, whatever kinds its parts are */
+  const base = (k) => (k.match(/^(.+)-\d+$/) || [])[1] || k, series = {}; mixed.forEach((k) => (series[base(k)] = series[base(k)] || []).push(k));
+  Object.values(series).forEach((x) => x.sort(byNumber));
+  return mixed.map((k) => series[base(k)].shift());
+}
+const topicOrPack = (k) => TOPIC[k] || (EX[k].pack ? plain(EX[k].pack) : '');
 function nextFor(k) {
   const ex = EX[k], isLvl = (t) => /^[abc][12](\/[abc][12])?$/i.test(String(t).trim()), my = new Set((ex.tags || []).filter((t) => !isLvl(t)).map((t) => String(t).toLowerCase()));
-  const pool = slugs.filter((x) => x !== k && EX[x].type !== 'wheel'), same = pool.filter((x) => EX[x].level === ex.level), from = same.length ? same : pool;
-  const score = (x) => { const e = EX[x]; let n = 0; (e.tags || []).forEach((t) => { if (!isLvl(t) && my.has(String(t).toLowerCase())) n += 3; }); if (ex.pack && e.pack === ex.pack) n += 4; if (TOPIC[k] && TOPIC[x] === TOPIC[k]) n += 6; if (ex.area && e.area === ex.area) n += 2; if (e.type !== ex.type) n += 1; return n; };
-  const sc = new Map(from.map((x) => [x, score(x)])), best = Math.max(0, ...sc.values()), top = from.filter((x) => sc.get(x) >= best - 1), step = Math.max(1, top.length / 12);
-  const out = []; for (let i = 0; i < top.length && out.length < 12; i += step) out.push(top[Math.floor(i)]);
-  return out;
+  const pool = slugs.filter((x) => EX[x].type !== 'wheel'), T = topicOrPack(k), group = T ? pool.filter((x) => topicOrPack(x) === T) : [];
+  const up = LEVELS[LEVELS.indexOf(ex.level) + 1], at = (L) => { const ks = group.filter((x) => EX[x].level === L), words = (x) => GRAMMAR_TOPICS.has(T) && /^(Words|Meanings)\b.*:/.test(EX[x].title); return [...pathOf(ks.filter((x) => !words(x))), ...pathOf(ks.filter(words))]; }, /* word cards of a lesson that also has the grammar come after the grammar */
+    higher = LEVELS.includes(ex.level) && up ? at(up) : [];
+  const n = [...at(ex.level), ...higher].filter((x) => x !== k), inTopic = new Set(n);
+  const score = (x) => { const e = EX[x]; let v = 0; (e.tags || []).forEach((t) => { if (!isLvl(t) && my.has(String(t).toLowerCase())) v += 3; }); if (ex.pack && e.pack === ex.pack) v += 4; if (ex.area && e.area === ex.area) v += 2; if (GRAMMAR_TOPICS.has(TOPIC[k]) && GRAMMAR_TOPICS.has(TOPIC[x])) v += TENSE.test(TOPIC[k]) === TENSE.test(TOPIC[x]) ? 5 : 3; if (e.type !== ex.type) v += 1; return v; };
+  const same = pool.filter((x) => x !== k && !inTopic.has(x) && EX[x].level === ex.level), sc = new Map(same.map((x) => [x, score(x)]));
+  /* the best NEXT_MIN by likeness; equal ones start at a place that depends on this exercise, so all pages do not lead to the same few */
+  const from = Math.max(0, slugs.indexOf(k)), pos = new Map(same.map((x) => [x, (slugs.indexOf(x) - from + slugs.length) % slugs.length]));
+  const r = same.sort((a, b) => sc.get(b) - sc.get(a) || pos.get(a) - pos.get(b)).slice(0, NEXT_MIN);
+  return { n, r, t: TOPIC[k] && n.length >= 2 ? TOPIC[k] : '', l: ex.level ? ex.level + (higher.length ? ' and ' + up : '') : '' };
 }
+const family = (k) => { const base = (k.match(/^(.+)-(\d+)$/) || [])[1]; return slugs.filter((x) => [k, base].some((b) => b && (x === b || (x.startsWith(b + '-') && /^\d+$/.test(x.slice(b.length + 1)))))); };
+const nextData = (k) => `window.EX_NEXT=${json({ ...nextFor(k), v: family(k) })};`;
 const ownCache = {};
 function ownData(k) {
   if (k in ownCache) return ownCache[k];
   const ex = EX[k]; if (FULL_TYPES.has(ex.type)) return (ownCache[k] = '');
   const cz = {}, why = (D.EXPLAIN || {})[k], add = (t) => { if (D.CZ_TR[t]) cz[t] = D.CZ_TR[t]; };
   (function walk(v) { if (typeof v === 'string') add(v); else if (v && typeof v === 'object') Object.values(v).forEach(walk); })(ex);
-  const base = (k.match(/^(.+)-(\d+)$/) || [])[1], fam = slugs.filter((x) => [k, base].some((b) => b && (x === b || (x.startsWith(b + '-') && /^\d+$/.test(x.slice(b.length + 1))))));
   const ph = D.lfPhoto(ex, false), rec = D.SPELL_AUDIO && D.SPELL_AUDIO.items[k];
-  let s = `window.EXERCISES={${json(k)}:${json(ex)}};window.CZ_TR=${json(cz)};window.EX_NEXT=${json({ n: nextFor(k), v: fam })};`;
+  let s = `window.EXERCISES={${json(k)}:${json(ex)}};window.CZ_TR=${json(cz)};${nextData(k)}`;
   if (why) s += `window.EXPLAIN={${json(k)}:${json(why)}};`;
   if (ex.pack && D.VOCAB[ex.pack]) s += `window.VOCAB={${json(ex.pack)}:${json(D.VOCAB[ex.pack])}};`;
   if (ex.type === 'spell') s += `window.SPELL_AUDIO=${json({ ...D.SPELL_AUDIO, items: rec ? { [k]: rec } : {} })};`; /* also without own sentences: the letters and numbers are recorded clips */
@@ -247,7 +268,7 @@ ${related.length ? `<p>More on this topic: ${related.map((x) => `<a href="e/${x}
     .replace(/<meta name="robots"[^>]*>\n?/, '')
     .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image: ogImg(e.type), ld, extra: SEOMORE_CSS }))
     .replace('<div class="wrap" id="app"></div>', body + '\n' + more)
-    .replace(/<script src=/, () => `<script>window.EX_SLUG=${json(k)};${ownData(k)}</script>\n<script src=`); /* the first script tag in the page: before every other script */
+    .replace(/<script src=/, () => `<script>window.EX_SLUG=${json(k)};${ownData(k) || nextData(k)}</script>\n<script src=`); /* the first script tag in the page: before every other script */
   if (ownData(k)) h = slim(h);
   W(`practice/e/${k}.html`, h); keepE.add(k + '.html');
 }
