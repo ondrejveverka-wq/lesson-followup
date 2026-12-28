@@ -1,0 +1,49 @@
+topic: Hotel stay
+title: Check in, complain politely, check out
+lead: The shower is cold, the neighbours are loud and your towel is missing. In English you can be very clear about a problem and still sound polite. It takes three sentences. ~ Sprcha je studená, sousedi hluční a chybí ti ručník. V angličtině můžeš problém říct úplně jasně a znít přitom slušně. Stačí tři věty.
+ws: Complain in three sentences: I’m afraid there’s a problem with my room. The shower doesn’t work. Could you send someone, please?
+wg: I have a ___ in the name of Novák. | reservation | A2
+wg: Is ___ included in the price? | breakfast | A2
+wg: I’m ___ there’s a problem with my room. | afraid | A2
+wg: The shower doesn’t ___. | work | A2
+wg: We’d like a ___ room with two single beds. | twin | B1
+wg: Could I have a wake-up ___ at seven, please? | call | A2
+wg: What time do we have to check ___? | out | A2
+see: Vacation Series; Shopping; Small talk: start, keep going, finish
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries
+## At reception || Na recepci
+> Receptionist: Good evening. How can I help you? ~ Dobrý večer. Jak vám mohu pomoci?
+> You: Hello. I have a reservation in the name of Novák. ~ Dobrý den. Mám rezervaci na jméno Novák.
+> Receptionist: Could you spell that, please? ~ Můžete to vyhláskovat?
+> You: Yes. N, O, V, A, K. ~ Ano. N, O, V, A, K.
+> Receptionist: Thank you. You’re in room 212, on the second floor. ~ Děkuji. Máte pokoj 212 ve druhém patře.
+In Britain the floor at street level is the **ground floor**, and the **first floor** is one level up, the same as in Czech. In America the floor at street level is usually the **first floor**. ~ V Británii je patro na úrovni ulice ground floor (přízemí) a first floor je o patro výš, stejně jako u nás. V Americe je first floor většinou to na úrovni ulice.
+Learn the words you need here: [[hotel-match|Hotel words]]. ~ Nauč se slova, která tu potřebuješ.
+## Ask before you book || Zeptej se, než si pokoj rezervuješ
+| You want to know | You ask
+| **breakfast** ~ snídaně | Is breakfast included?
+| **time to arrive** ~ příjezd | What time can we check in?
+| **time to leave** ~ odjezd | What time do we have to check out?
+| **a room with a view** ~ pokoj s výhledem | Do you have a room with a view of the sea?
+A **double** room has one big bed. A **twin** room has two single beds. If you travel with a friend, this one word is important. ~ Double je pokoj s manželskou postelí, twin má dvě samostatné postele. Když jedeš s kamarádem, na tom jednom slově záleží.
+Listen to a guest with a problem: [[listen-hotel-a2|There is a problem with my room]]. ~ Poslechni si hosta, který má problém.
+## Complain in three sentences || Stížnost ve třech větách
+| Sentence | Example
+| **1 Open politely** ~ Slušně začni | Excuse me, I’m afraid there’s a problem with my room.
+| **2 Say the fact** ~ Řekni, co se děje | The shower doesn’t work. / There aren’t any towels.
+| **3 Ask for help** ~ Požádej o řešení | Could you send someone to fix it, please?
+“I’m afraid” does not mean that you are scared here. It is a polite way to give bad news. ~ „I’m afraid“ tady neznamená, že se bojíš. Je to zdvořilé „bohužel“.
+Match problems with answers: [[hotel-problems-match|Problem and solution]]. ~ Spoj problém s odpovědí recepčního.
+## There is, there was || There is, there was
+To say what is in the room, use **there is / there are**. After the holiday, tell the story with **there was / there were**. ~ Co v pokoji je, řekneš pomocí there is / there are. Po dovolené vyprávíš s there was / there were.
+| | One thing | More things
+| **Now** ~ teď | There is a spider in the shower. | There are two beds.
+| **Then** ~ tehdy | There was a nightclub next door. | There were no towels.
+Say **some** when you offer something: Would you like some fresh towels? In a normal question or negative sentence use **any**: There aren’t any towels. ~ Když něco nabízíš, řekni some: Would you like some fresh towels? V běžné otázce a záporu je any: There aren’t any towels.
+! In the room isn’t a towel. → There isn’t a towel in the room. ~ Větu začni There is / There isn’t.
+! The shower doesn’t function. → The shower doesn’t work. ~ O věcech říkáme běžně work.
+! I have reserved a room on the name Novák. → I have a reservation in the name of Novák. ~ „Na jméno“ je in the name of, případně under the name.
+! Can I have a wake up at seven? → Can I have a wake-up call at seven? ~ Buzení telefonem je wake-up call.
+? What is the difference between a reservation and a booking? || For a hotel they mean the same. “Booking” is more common in British English, “reservation” in American English. Both are understood everywhere. ~ Jaký je rozdíl mezi reservation a booking? || U hotelu znamenají totéž. „Booking“ je běžnější v britské, „reservation“ v americké angličtině. Rozumí se obojímu.
+? Can I say “I want to complain”? || You can, but it sounds strong. “I’m afraid there’s a problem” usually gets you help faster. For something serious say “I’d like to make a complaint”. ~ Můžu říct „I want to complain“? || Můžeš, ale zní to ostře. Většinou pomůže spíš „I’m afraid there’s a problem“. U vážné věci řekni „I’d like to make a complaint“.
+? What does “en suite” mean? || The bathroom belongs to your room and you don’t share it. “A shared bathroom” means that other guests use it too. ~ Co znamená „en suite“? || Koupelna patří k tvému pokoji a s nikým ji nesdílíš. „Shared bathroom“ je společná.

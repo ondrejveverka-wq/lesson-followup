@@ -1,0 +1,49 @@
+topic: Shopping
+title: From “just looking” to “I’d like a refund”
+lead: Most conversations in a shop follow the same five steps: you look, you ask, you try, you pay, and sometimes you come back. Learn one or two sentences for each step and you can shop anywhere. ~ Většina rozhovorů v obchodě má pět stejných kroků: díváš se, ptáš se, zkoušíš, platíš a někdy se vracíš. Nauč se ke každému jednu nebo dvě věty a nakoupíš kdekoliv.
+ws: fit = the right size. suit = it looks good on you. match = two things look good together. Keep the receipt if you want a refund.
+wg: I’m just ___, thanks. | looking | A2
+wg: Can I ___ this jacket on, please? | try | A2
+wg: These jeans don’t ___. They’re too small. | fit | A2
+wg: That colour really ___ you. You look great. | suits | B1
+wg: It doesn’t work, so I’d like a ___. I want my money back. | refund | A2
+wg: Can I pay by ___? | card | A1
+wg: Where are the changing ___? | rooms | A2
+see: Vacation Series; Spelling and numbers; Hotel stay
+wsskip: zkušební|bigger
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries
+## Five steps in a shop || Pět kroků v obchodě
+| Step | You say
+| **1 Look** ~ Dívám se | I’m just looking, thanks.
+| **2 Ask** ~ Ptám se | Excuse me, do you have this in a medium?
+| **3 Try** ~ Zkouším | Can I try this on? Where are the changing rooms?
+| **4 Pay** ~ Platím | I’ll take it. Can I pay by card?
+| **5 Bring back** ~ Vracím | I’d like to return this. Here’s my receipt.
+Build these sentences yourself: [[shopping-order|In the clothes shop]]. ~ Poskládej si věty zákazníka.
+## Fit, suit or match? || Fit, suit, nebo match?
+All three can be “sedí” or “hodí se” in Czech, but they answer different questions. ~ Česky je to často jen „sedí“ nebo „hodí se“, ale každé slovo odpovídá na jinou otázku.
+| Verb | The question | Example
+| **fit** ~ sedět velikostí | Is the size right? | These jeans don’t fit. They’re too tight.
+| **suit** ~ slušet | Does it look good on you? | That colour really suits you.
+| **match, go with** ~ ladit s | Do the two things look good together? | The scarf matches my coat.
+Listen: [[listen-shopping-a2|The wrong size]]. ~ Poslechni si příběh o špatné velikosti.
+## Sale or for sale? || Sale, nebo for sale?
+**For sale** means that you can buy it: The house is for sale. **On sale** has two meanings. It can mean “you can buy it in shops now”, and especially in America it means “at a lower price”. A British shop also puts up a sign: **Sale**. ~ For sale znamená „na prodej“. On sale má dva významy: „je k dostání“ a hlavně v Americe „ve slevě“. V britském obchodě uvidíš i ceduli Sale (výprodej).
+| Word | Meaning
+| **a discount** ~ sleva | an amount taken off the price: a 20% discount
+| **a bargain** ~ výhodná koupě | something you got for a very good price
+| **a refund** ~ vrácení peněz | they give you the money back
+| **an exchange** ~ výměna | they give you another size or thing
+## Receipt, recipe, bill || Účtenka, recept, účet
+A **receipt** is the paper that shows you have paid. The “p” is silent: say “ri-SEET”. A **recipe** (“RES-i-pee”) tells you how to cook something. A **bill** is what you must pay, for example in a British restaurant. Americans ask for the **check** there. ~ Receipt je účtenka, „p“ se nečte: „risít“. Recipe je recept na vaření, čte se „resipi“. Bill je účet k zaplacení, třeba v britské restauraci. V Americe tam chtějí „the check“.
+Czech traps, all in one place: [[shopping-traps-quiz|Czech traps in the shop]]. ~ České pasti na jednom místě.
+> Shop assistant: Do you have the receipt? ~ Máte účtenku?
+> You: Yes, here you are. It’s too small. Could I have a refund, please? ~ Ano, prosím. Je to malé. Mohu dostat zpátky peníze?
+> Shop assistant: Of course. Did you pay by card? ~ Samozřejmě. Platil/a jste kartou?
+! How much costs this shirt? → How much does this shirt cost? / How much is this shirt? ~ V otázce potřebuješ does, nebo řekni prostě How much is…
+! I want to try it. → I want to try it on. ~ Oblečení si zkoušíš: try on.
+! Someone robbed my wallet. → Someone stole my wallet. ~ Steal = ukrást věc. Rob = okrást člověka nebo banku.
+! It’s too much expensive. → It’s too expensive. ~ Před přídavným jménem jen too.
+? Is it “pay by card” or “pay with a card”? || Both are used. In Britain “pay by card” is very common, and for money we say “pay in cash” or “pay cash”. ~ Říká se „pay by card“, nebo „pay with a card“? || Používá se obojí. V Británii je velmi běžné „pay by card“ a o hotovosti „pay in cash“ nebo „pay cash“.
+? Is it rude to say “I want this one”? || It is direct. “I’d like this one, please” or “Can I have this one, please?” sounds friendlier. ~ Je „I want this one“ neslušné? || Je to dost přímé. „I’d like this one, please“ nebo „Can I have this one, please?“ zní příjemněji.
+? Why are jeans “they”? || Trousers, jeans, shorts and glasses are always plural in English: These jeans are nice. To count them, say “a pair of jeans”. ~ Proč jsou džíny „they“? || Trousers, jeans, shorts a glasses jsou v angličtině vždy v množném čísle, stejně jako česky kalhoty. Kusy počítáš pomocí „a pair of jeans“.

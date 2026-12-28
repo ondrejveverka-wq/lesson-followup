@@ -1,0 +1,57 @@
+topic: Business English
+title: E-mails, calls and meetings that sound professional
+lead: You don’t need difficult words at work. You need about forty ready phrases for e-mails, calls and meetings, and you need to know which ones sound too direct. ~ V práci nepotřebuješ těžká slova. Potřebuješ asi čtyřicet hotových frází do mailů, telefonátů a schůzek a vědět, které znějí moc přímo.
+ws: Could you send me …, please? I look forward to hearing from you. This is Jana Nováková. By Friday = on Friday or earlier.
+see: Small talk: start, keep going, finish; Accounting; Collocations
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries, British Council LearnEnglish
+## An e-mail has five parts || Mail má pět částí
+| Part | Neutral | More formal
+| **Greeting** ~ Oslovení | Hi Anna, / Hello Mark, | Dear Ms Clark,
+| **Why you write** ~ Proč píšeš | I’m writing about the order. | I am writing with regard to your order.
+| **The request** ~ O co žádáš | Could you send me the file? | I would be grateful if you could send me the file.
+| **The next step** ~ Co dál | Let me know if you have questions. | Please do not hesitate to contact me.
+| **The end** ~ Závěr | Best regards, / Thanks, | Kind regards, / Yours sincerely,
+Two traditional British rules for formal letters: **Dear Sir or Madam** ends with **Yours faithfully**, and **Dear Ms Clark** ends with **Yours sincerely**. In most e-mails “Kind regards” or “Best regards” is enough. ~ Dvě tradiční britská pravidla pro formální dopis: Dear Sir or Madam končí Yours faithfully, Dear Ms Clark končí Yours sincerely. Ve většině mailů stačí Kind regards nebo Best regards.
+After **look forward to** use a noun or -ing: I look forward to **hearing** from you. The “to” here is a preposition. ~ Po look forward to následuje podstatné jméno nebo -ing: I look forward to hearing from you. To „to“ je předložka, ne začátek infinitivu.
+Write one: [[biz-email-gap-b2|Write a professional e-mail]]. ~ Zkus si jeden doplnit.
+## On the phone || Po telefonu
+| You want to | You say
+| **say who you are** ~ představit se | Hello, this is Jana Nováková from Czech Trade.
+| **ask for a person** ~ chtít někoho k telefonu | Could I speak to Mr Brown, please?
+| **ask who it is** ~ zeptat se, kdo volá | Who’s calling, please?
+| **wait** ~ požádat o strpení | Could you hold on a moment, please?
+| **connect** ~ přepojit | I’ll put you through.
+| **leave a message** ~ nechat vzkaz | Could you ask him to call me back?
+| **check** ~ ujistit se | Sorry, could you say that again more slowly?
+On the phone say **this is**, not “I am”: “Hello, **this is** Jana.” ~ Po telefonu říkej this is, ne „I am“.
+## In a meeting || Na schůzce
+> Chair: OK, everyone is here. Shall we get started? ~ Tak jsme tu všichni. Začneme?
+> Petr: Sorry, can I come in here? ~ Promiňte, můžu do toho vstoupit?
+> Chair: Of course, go ahead. ~ Jistě, prosím.
+> Petr: I see your point, but I’m not sure we have the budget for that. ~ Chápu, ale nejsem si jistý, že na to máme rozpočet.
+> Chair: Good point. Let’s come back to it later and move on. ~ To je pravda. Vraťme se k tomu později a pojďme dál.
+Two words cause trouble. The **agenda** is the list of points, written before the meeting. The **minutes** are the notes of what people said and decided, written during it. ~ Dvě slova dělají potíže. Agenda je program schůzky, píše se předem. Minutes je zápis z ní.
+Practise: [[biz-meetings-quiz-b1|Meeting language]]. ~ Procvič si fráze ze schůzky.
+## Make it softer || Zjemni to
+Direct English can sound angry in an e-mail. Three small changes help: a question, a **could**, and “I’m afraid” before bad news. ~ Příliš přímá angličtina zní v mailu naštvaně. Pomůžou tři drobnosti: otázka, could a „I’m afraid“ před špatnou zprávou.
+| Too direct | Better
+| Send me the report. | **Could you** send me the report, please?
+| You are wrong. | **I’m not sure** that’s right.
+| We can’t do it. | **I’m afraid** we can’t do it this week.
+| I need it today. | **Would it be possible** to have it today?
+## False friends at work || Zrádná slova v práci
+| Czech | It is not | It is
+| **aktuální** | actual | current, up to date
+| **eventuálně** | eventually | possibly, if necessary
+| **kontrolovat** | control | check
+| **provize** | provision | commission
+| **konkurence** | concurrence | competition, competitors
+**Actual** means “skutečný” and **eventually** means “nakonec”. Both exist, so nobody will notice the mistake. They will just understand something else. ~ Actual znamená skutečný a eventually znamená nakonec. Obě slova existují, takže si chyby nikdo nevšimne. Jen pochopí něco jiného.
+Try them: [[biz-false-friends-b2|Czech false friends at work]]. ~ Vyzkoušej si je.
+! I look forward to hear from you. → I look forward to hearing from you. ~ Po look forward to je -ing.
+! Please, send me the informations. → Please send me the information. ~ Information nemá množné číslo a po please na začátku věty není čárka.
+! I am agree. → I agree. ~ Agree je sloveso, nepotřebuje am.
+! Until Friday I will send it. → I will send it by Friday. ~ „Do pátku“ jako termín je by, until je „až do“.
+? Can I start an e-mail with “Hi”? || Yes, to people you know and in most offices today. For a first e-mail to a company, a bank or a public office, “Dear Mr / Ms + surname” is the safer choice. ~ Můžu začít mail „Hi“? || Ano, lidem, které znáš, a dnes i ve většině firem. Do první zprávy firmě, bance nebo úřadu je jistější „Dear Mr / Ms + příjmení“.
+? Should I write Mrs, Miss or Ms? || Use “Ms” if you don’t know what she prefers. It does not say whether a woman is married. ~ Mám psát Mrs, Miss, nebo Ms? || Když nevíš, co dotyčná preferuje, napiš „Ms“. Neříká nic o tom, jestli je vdaná.
+? What is the difference between “by Friday” and “until Friday”? || “By Friday” is a deadline: on Friday or earlier. “Until Friday” means something continues up to Friday: I’m on holiday until Friday. ~ Jaký je rozdíl mezi „by Friday“ a „until Friday“? || „By Friday“ je termín: v pátek nebo dřív. „Until Friday“ znamená, že něco až do pátku trvá: I’m on holiday until Friday.

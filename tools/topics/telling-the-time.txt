@@ -1,0 +1,48 @@
+topic: Telling the time
+title: Half past six is not “půl šesté”
+lead: This is the most expensive mistake a Czech can make with a clock. “Half past six” is 6:30, but “půl šesté” is 5:30. One hour is enough to miss a train. ~ Tohle je nejdražší chyba, kterou Čech s hodinami udělá. „Half past six“ je 6:30, ale „půl šesté“ je 5:30. Hodina stačí, aby ti ujel vlak.
+ws: past = after the hour: 6:10 ten past six. to = before the next hour: 6:50 ten to seven. half past six = 6:30.
+wg: The film starts ___ eight o’clock. | at | A1
+wg: My train leaves ___ Friday morning. | on | A1
+wg: I drink coffee ___ the morning. | in | A1
+wg: It’s 6:50. It’s ten ___ seven. | to | A1
+wg: It’s 6:20. It’s twenty ___ six. | past | A1
+wg: It’s 5:30. It’s ___ past five. | half | A1
+see: Spelling and numbers; Prepositions; Present simple
+src: Cambridge Dictionary, British Council LearnEnglish, Oxford Learner’s Dictionaries
+## English looks back, Czech looks forward || Angličtina se dívá zpátky, čeština dopředu
+English names the hour that has **passed**. Czech names the hour that is **coming**. ~ Angličtina říká hodinu, která už uplynula. Čeština tu, která přijde.
+| Clock | English | Czech
+| 5:15 | quarter **past five** | čtvrt na šest
+| 5:30 | half **past five** | půl šesté
+| 5:45 | quarter **to six** | tři čtvrtě na šest
+At 5:45 the two languages agree: both are on the way to six. ~ V 5:45 se oba jazyky shodnou: oba míří k šesté.
+## The right side and the left side || Pravá a levá půlka hodin
+Draw a line from 12 down to 6. On the right side of the clock say **past**. On the left side say **to** and the next hour. ~ Představ si čáru od dvanáctky dolů k šestce. Na pravé straně hodin říkej past, na levé to a další hodinu.
+| Right side: past | Left side: to
+| 6:05 five past six | 6:35 twenty-five to seven
+| 6:10 ten past six | 6:40 twenty to seven
+| 6:20 twenty past six | 6:50 ten to seven
+| 6:25 twenty-five past six | 6:55 five to seven
+If the number does not end in 0 or 5, add the word **minutes**: 6:03 is three **minutes** past six. ~ Když číslo nekončí na 0 nebo 5, přidej minutes: 6:03 je three minutes past six.
+Americans often say **after** for past: ten after six. Too hard? Read the numbers. 6:40 is also “six forty”, and everybody understands it. ~ Američané často místo past řeknou after: ten after six. Moc těžké? Přečti čísla. 6:40 je taky „six forty“ a každý ti bude rozumět.
+Practise with a clock: [[time-quiz|What time is it?]]. ~ Procvič si to s hodinami.
+Then match them: [[time-match|Clock and words]]. ~ Potom spoj hodiny se slovy.
+## 14:00 is two o’clock || 14:00 je two o’clock
+In conversation English uses twelve hours. If it isn’t clear, add **in the morning**, **in the afternoon**, **in the evening** or **at night**. In writing use **a.m.** (midnight to noon) and **p.m.** (noon to midnight). ~ V běžné řeči má angličtina jen dvanáct hodin. Když to není jasné, přidej in the morning, in the afternoon, in the evening nebo at night. Písemně a.m. (od půlnoci do poledne) a p.m. (od poledne do půlnoci).
+You will see 14:00 in timetables and at airports, but people still say “two o’clock”. Say **o’clock** only for whole hours, never “half past two o’clock” and never with a.m. or p.m. ~ 14:00 uvidíš v jízdních řádech a na letišti, ale lidé řeknou „two o’clock“. O’clock patří jen k celým hodinám, nikdy „half past two o’clock“ a nikdy s a.m. nebo p.m.
+Easy practice: [[day-words-sort|Parts of the day]]. ~ Lehké procvičení částí dne.
+## At, on, in || At, on, in
+| Word | Use it with | Example
+| **at** ~ v (hodinu) | a clock time | The film starts at eight.
+| **on** ~ v (den) | a day or a date | See you on Friday.
+| **in** ~ v (měsíci, části dne) | a part of the day, a month, a year | I work in the morning.
+One exception: **at** night. ~ Jedna výjimka: at night.
+To ask, say “What time is it?” or “What’s the time?” To a stranger: “Excuse me, do you have the time?” ~ Zeptej se „What time is it?“ nebo „What’s the time?“ Cizího člověka: „Excuse me, do you have the time?“
+! It is half six (you mean 5:30). → It is half past five. ~ Angličtina počítá hodinu, která uplynula.
+! The train goes in nine o’clock. → The train leaves at nine o’clock. ~ S hodinou je vždy at.
+! It’s fifteen o’clock. → It’s three o’clock. / It’s three in the afternoon. ~ O’clock jen s čísly 1 až 12.
+! How much is the time? → What time is it? ~ „Kolik je hodin“ se nepřekládá doslova.
+? What does “half six” mean? || In informal British English “half six” means half past six, 6:30. For a Czech ear it is a trap, so ask: “Do you mean six thirty?” ~ Co znamená „half six“? || V hovorové britské angličtině je to half past six, tedy 6:30. Pro české ucho je to past, takže se zeptej: „Do you mean six thirty?“
+? Is it noon or midnight, 12 a.m. or 12 p.m.? || Usually 12 p.m. means noon and 12 a.m. means midnight, but many people are not sure. “Noon” and “midnight” are always clear. ~ Je 12 a.m. poledne, nebo půlnoc? || Většinou je 12 p.m. poledne a 12 a.m. půlnoc, ale spousta lidí si není jistá. „Noon“ a „midnight“ jsou vždycky jasné.
+? What is the difference between “in time” and “on time”? || “On time” means at the planned moment: The train left on time. “In time” means early enough: We arrived in time to buy a coffee. ~ Jaký je rozdíl mezi „in time“ a „on time“? || „On time“ je přesně podle plánu. „In time“ je včas, s rezervou: We arrived in time to buy a coffee.

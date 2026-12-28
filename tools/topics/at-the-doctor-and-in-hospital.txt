@@ -1,0 +1,54 @@
+topic: At the doctor and in hospital
+title: Say what is wrong, understand what the doctor says
+lead: You feel ill and the doctor speaks English. You need three things: say what hurts, say how long it has hurt, and understand what to do next. Here are the sentences for all three. ~ Je ti špatně a lékař mluví anglicky. Potřebuješ tři věci: říct, co tě bolí, říct, jak dlouho, a porozumět, co máš dělat dál. Tady jsou věty pro všechno tři.
+ws: I have a headache. My knee hurts. I have a pain in my chest. How long? I’ve had it for two weeks / since Monday.
+wg: Are you ___ to any medicine? | allergic | A2
+wg: The doctor wrote me a ___ for antibiotics. | prescription | B1
+wg: Take one tablet ___ a day, in the morning and in the evening. | twice | A2
+wg: My back ___ when I sit for a long time. | hurts | A1
+wg: I’ve had this cough ___ two weeks. | for | A2
+wg: Take a deep ___, please. | breath | B1
+wg: I have a pain in my ___. It hurts when I breathe. | chest | A2
+see: Body Parts & Injuries; Present perfect; Vacation Series
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries, NHS
+## Say what hurts || Jak říct, co tě bolí
+There are three simple patterns. Learn one example of each and change the body part. ~ Existují tři jednoduché vzorce. Nauč se od každého jeden příklad a měň část těla.
+| Pattern | Examples
+| **I have a …** ~ Bolí mě… / mám… | I have a headache. I have a sore throat. I have a temperature.
+| **My … hurts** ~ Bolí mě… | My knee hurts. My ears hurt.
+| **I have a pain in my …** ~ Mám bolest v… | I have a pain in my chest. I have a pain in my left side.
+Five common words end in **-ache**: headache, toothache, earache, stomach ache and backache. Always say **a** headache. With toothache and earache you will also hear no “a” in Britain: “I’ve got toothache.” For other parts say “My arm hurts”, not “I have an armache”. ~ Na -ache končí pět běžných slov: headache (hlava), toothache (zub), earache (ucho), stomach ache (břicho), backache (záda). Před headache dej vždycky „a“. U toothache a earache Britové člen často vynechají: „I’ve got toothache.“ U ostatních částí těla řekni „My arm hurts“, ne „armache“.
+The doctor may ask what kind of pain it is. A **sharp** pain is strong and sudden. A **dull** ache is not strong, but it does not go away. ~ Lékař se může zeptat, jaká ta bolest je. Sharp je ostrá a náhlá. Dull je tupá: není silná, ale nepřestává.
+Practise it: [[hospital-dialogue-a1|At the doctor’s: I do not feel well]]. ~ Vyzkoušej si to v dialogu.
+## Say how long || Jak říct, jak dlouho
+The doctor will ask: “How long have you had it?” It started in the past and you still have it, so English uses the present perfect. ~ Lékař se zeptá: „How long have you had it?“ Začalo to v minulosti a pořád to máš, proto angličtina používá předpřítomný čas. V češtině je tam přítomný čas: „Jak dlouho to máte?“
+| Word | When | Example
+| **for** ~ jak dlouho | a length of time | I’ve had this cough **for** two weeks.
+| **since** ~ od kdy | the moment it started | I’ve had this cough **since** Monday.
+If you say when it happened, use the past simple: “I fell down the stairs an hour ago.” ~ Když říkáš, kdy se to stalo, použij minulý čas: „Před hodinou jsem spadl ze schodů.“
+Say it aloud: [[hospital-speak-b1|Say what is wrong]]. ~ Řekni to nahlas.
+## Questions you will hear || Otázky, které uslyšíš
+| The doctor says | It means
+| **What seems to be the problem?** ~ Co vás trápí? | Tell me why you came.
+| **Are you allergic to anything?** ~ Máte na něco alergii? | Medicine, food, anything.
+| **Are you taking any medication?** ~ Berete nějaké léky? | Tell the doctor everything you take, also vitamins.
+| **Any other symptoms?** ~ Nějaké další příznaky? | A cough? A rash? Are you dizzy?
+| **Take a deep breath.** ~ Zhluboka se nadechněte. | Breathe in slowly.
+| **I’ll write you a prescription.** ~ Napíšu vám recept. | You take it to the pharmacy.
+Then try the harder dialogue: [[hospital-dialogue-b1|Describing your symptoms]]. ~ Potom zkus těžší dialog.
+## Understand the medicine || Jak rozumět lékům
+“Take one tablet twice a day after meals” means one in the morning and one in the evening, for example, and always after food. **Once** is one time, **twice** is two times, then we say **three times** a day. ~ „Take one tablet twice a day after meals“ znamená třeba jednu ráno a jednu večer, vždy po jídle. Once je jednou, twice dvakrát, pak už three times a day.
+> Pharmacist: Take two tablets three times a day. ~ Berte dvě tablety třikrát denně.
+> You: Sorry, could you repeat that? Two tablets, three times a day? ~ Promiňte, můžete to zopakovat? Dvě tablety třikrát denně?
+> Pharmacist: That’s right. No more than six a day. ~ Přesně tak. Ne víc než šest denně.
+Always repeat the number back. It is not rude, and it is the safest thing you can do. ~ Číslo vždycky zopakuj. Není to neslušné a je to nejbezpečnější.
+Listen to a real situation: [[listen-pharmacy-a1|At the pharmacy]]. ~ Poslechni si rozhovor v lékárně.
+## In an emergency || Když jde o život
+Say what happened first, then the place. “My friend can’t breathe. We are at the main station.” In the whole European Union the number is **112**. In the UK it is **999**, and 112 works there too. ~ Nejdřív řekni, co se stalo, a potom kde. V celé Evropské unii platí číslo 112. V Británii je to 999 a funguje tam i 112.
+! I have pain of head. → I have a headache. ~ „Bolest hlavy“ je jedno slovo a má před sebou „a“.
+! I am ill since Monday. → I’ve been ill since Monday. ~ Od pondělí a pořád: předpřítomný čas.
+! The doctor gave me a recipe. → The doctor gave me a prescription. ~ Recipe je recept na vaření. Na léky je prescription.
+! I take medicaments. → I take medicine. / I’m on medication. ~ Lék je medicine nebo medication, ne medicament.
+? Do I say “ill” or “sick”? || Both are fine. In Britain, “ill” is the usual word for having an illness, and “I feel sick” often means that you may vomit. In America, “sick” is the normal word for “ill”. ~ Mám říkat „ill“, nebo „sick“? || Můžeš obojí. V Británii je běžné „ill“ a „I feel sick“ často znamená, že je ti na zvracení. V Americe je běžné „sick“.
+? What is the difference between a surgery and a hospital? || In Britain, a doctor’s surgery is the place where you see your local doctor (GP). “Surgery” without “a” also means an operation. A hospital is the big building with wards and beds. ~ Jaký je rozdíl mezi „surgery“ a „hospital“? || V Británii je „surgery“ ordinace praktického lékaře (GP). „Surgery“ bez členu znamená i operaci. „Hospital“ je nemocnice.
+? Is it “in hospital” or “in the hospital”? || In British English a patient is “in hospital”. A visitor is “at the hospital” or “in the hospital”. Americans say “in the hospital” for patients too. ~ Říká se „in hospital“, nebo „in the hospital“? || V britské angličtině je pacient „in hospital“ a návštěva „at the hospital“ nebo „in the hospital“. Američané říkají „in the hospital“ i o pacientovi.
