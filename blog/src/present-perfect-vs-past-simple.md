@@ -66,7 +66,7 @@ The third form of a regular verb ends in **-ed** (*worked, finished*). Irregular
 
 ## One more case: it started in the past and goes on
 
-My "not saying when" idea doesn't cover everything. The present perfect is also used for a situation that started in the past and **continues now**: *I've lived here for five years. I've lived here since 2020.* Here you do say a time, but the situation is still going on, so the past simple would be wrong ("I lived here since 2020" means something else). Use **for** with a length of time and **since** with a starting point. Practise it with [for or since?](../practice/e/pp-for-since.html)
+My "not saying when" idea doesn't cover everything. The present perfect is also used for a situation that started in the past and **continues now**: *I've lived here for five years. I've lived here since 2020.* Here you do say a time, but the situation is still going on, so the past simple would be wrong: we don't say "I lived here since 2020". And "I lived here for five years" means that I don't live here any more. Use **for** with a length of time and **since** with a starting point. Practise it with [for or since?](../practice/e/pp-for-since.html)
 
 The British Council's [present perfect page](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect) gives the same two uses: something that started in the past and continues in the present, and our experience up to the present.
 
