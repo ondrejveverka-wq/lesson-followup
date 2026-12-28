@@ -32,8 +32,6 @@
 "{n}:{n} time": "čas",
 "↺ Try again": "↺ Zkusit znovu",
 "Try again": "Zkusit znovu",
-"More like this (Volume {n})": "Chci další podobné (díl {n})",
-"More like this: Volume {n} →": "Další podobné: díl {n} →",
 "Not now": "Teď ne",
 "Send my score to Ondřej": "Poslat moje skóre Ondřejovi",
 "Send my answers and words to Ondřej": "Poslat moje odpovědi a slovíčka Ondřejovi",

@@ -1925,34 +1925,12 @@ function startPlayer() {
       const row2 = el('div', 'row finlinks');
       row.append(nextB);
       row2.append(again, all);
-      /* "More like this": asks Ondřej (his inbox) to make a Volume 2 of this exercise */
+      /* a next volume that exists (slug-2, slug-3) and is not finished yet comes first as the next exercise */
       {
-        const mk = 'lf-more-' + slug;
-        /* on a Volume N page (slug-N whose base exists) ask for Volume N+1 (test 10 Dec) */
         const vm = slug.match(/^(.+)-(\d+)$/);
         const isVol = !!(vm && has(vm[1]) && +vm[2] >= 2);
-        const vN = isVol ? +vm[2] + 1 : 2;
-        const v2 = (isVol ? vm[1] : slug) + '-' + vN;
-        const v2New = has(v2) && !(v2 in doneOn); /* a volume finished before is not offered again as the main button */
-        if (v2New) {
-          const go = el('a', 'btn go', `More like this: Volume ${vN} →`); go.href = 'e/' + encodeURIComponent(v2) + '.html'; nextB.remove(); row.append(go);
-        }
-        const more = el('button', 'btn ghost', `More like this (Volume ${vN})`);
-        if (has(v2) || ex.ai || ex.mine || hwCode) more.hidden = true;
-        const note = el('p', 'rule-en', '');
-        const thanks = () => { more.hidden = true; note.textContent = `I am working on Volume ${vN} of this exercise, just for you.`; };
-        let asked = false; try { asked = !!localStorage.getItem(mk); } catch (e) {}
-        if (asked) thanks();
-        more.onclick = () => {
-          try { const typed = [...document.querySelectorAll('.fin input[autocomplete="name"]')].map((i) => i.value.trim()).find(Boolean); if (typed) localStorage.setItem('lf-name', typed); } catch (e) {}
-          try { if (!localStorage.getItem('lf-name')) { const nm = (prompt('Your surname? (so your teacher knows who wants more)') || '').trim(); if (nm) localStorage.setItem('lf-name', nm); } } catch (e) {}
-          more.disabled = true; more.textContent = 'Asking…';
-          fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-            body: JSON.stringify({ access_key: '076182cf-8546-4cfe-be8f-e8f8f6f88a89', subject: `Volume ${vN} wanted: ${ex.title}`, from_name: 'Lesson Follow-up', name: (() => { try { return localStorage.getItem('lf-name') || 'A student'; } catch (e) { return 'A student'; } })(), message: `A student liked this exercise and wants more.\nStudent: ${(() => { try { return localStorage.getItem('lf-name') || '(no name given)'; } catch (e) { return '(no name given)'; } })()}\nExercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}\nLink: ${location.href.split('#')[0]}\nDate: ${new Date().toLocaleString()}` }) })
-            .then((r) => r.json()).then((j) => { if (!j.success) throw 0; try { localStorage.setItem(mk, '1'); } catch (e) {} thanks(); })
-            .catch(() => { more.disabled = false; more.textContent = `More like this (Volume ${vN})`; note.textContent = "It didn't send. Check your internet and try again."; });
-        };
-        row2.append(more); box.append(note);
+        const v2 = (isVol ? vm[1] : slug) + '-' + (isVol ? +vm[2] + 1 : 2);
+        if (has(v2) && !(v2 in doneOn)) nextB.href = 'e/' + encodeURIComponent(v2) + '.html';
       }
       const pl = new URLSearchParams(location.search).get('pl');
       if (pl) {
