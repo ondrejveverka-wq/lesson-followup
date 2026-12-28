@@ -1840,26 +1840,24 @@ function startPlayer() {
       again.onclick = () => location.reload();
       const all = el('a', 'btn ghost backbtn', '← All exercises');
       all.href = 'index.html#browse'; all.onclick = toList;
-      /* one main action: the next exercise. Same level first, then the same point (shared tags), same topic (pack) and same area; a different type is a small bonus so it is not the same game again. Never a wheel or a whole lesson. */
-      /* a page made by tools/seo/build.js holds only its own exercise: EX_NEXT = { n: candidates for the next one, v: other volumes of this one } */
+      /* one main action: the next exercise. It stays in the topic, easiest first, and skips what was finished before (28 Dec 2026: it used to go in circles).
+         A page made by tools/seo/build.js brings its own list: EX_NEXT = { n: the topic in order, r: similar ones for when the topic is finished, t: topic, l: levels, v: other volumes of this one }.
+         play.html has every exercise and makes the list here: same level, most alike first. Never a wheel or a whole lesson. */
       const NX = window.EX_NEXT, has = (k) => (NX ? NX.v.includes(k) : !!window.EXERCISES[k]);
-      const EX = window.EXERCISES, isLvl = (t) => /^[abc][12](\/[abc][12])?$/i.test(String(t).trim()), myTags = new Set((ex.tags || []).filter((t) => !isLvl(t)).map((t) => String(t).toLowerCase()));
-      const canFinish = (e) => e.type !== 'wheel' && e.type !== 'lesson' && (e.type !== 'lessonex' || FIN_LESSON_KINDS.test(e.kind));
-      const pool = Object.keys(EX).filter((k) => k !== slug && !/^ai-/.test(k) && canFinish(EX[k]));
-      const score = (k) => {
-        const e = EX[k];
-        let n = 0;
-        (e.tags || []).forEach((t) => { if (!isLvl(t) && myTags.has(String(t).toLowerCase())) n += 3; });
-        if (ex.pack && e.pack === ex.pack) n += 4;
-        if (ex.area && e.area === ex.area) n += 2;
-        if (e.type !== ex.type) n += 1;
-        return n;
+      const likeThis = () => {
+        const EX = window.EXERCISES, isLvl = (t) => /^[abc][12](\/[abc][12])?$/i.test(String(t).trim()), myTags = new Set((ex.tags || []).filter((t) => !isLvl(t)).map((t) => String(t).toLowerCase()));
+        const canFinish = (e) => e.type !== 'wheel' && e.type !== 'lesson' && (e.type !== 'lessonex' || FIN_LESSON_KINDS.test(e.kind));
+        const pool = Object.keys(EX).filter((k) => k !== slug && !/^ai-/.test(k) && canFinish(EX[k])), sameLevel = pool.filter((k) => EX[k].level === ex.level);
+        const score = (e) => (e.tags || []).filter((t) => !isLvl(t) && myTags.has(String(t).toLowerCase())).length * 3 + (ex.pack && e.pack === ex.pack ? 4 : 0) + (ex.area && e.area === ex.area ? 2 : 0) + (e.type !== ex.type ? 1 : 0);
+        return (sameLevel.length ? sameLevel : pool).map((k) => [k, score(EX[k])]).sort((a, b) => b[1] - a[1]).map((x) => x[0]);
       };
-      const sameLevel = pool.filter((k) => EX[k].level === ex.level);
-      const from = sameLevel.length ? sameLevel : pool;
-      const best = from.reduce((m, k) => Math.max(m, score(k)), 0);
-      const top = from.filter((k) => score(k) >= best - 1);
-      const cand = NX ? NX.n : top, nextId = cand[Math.floor(Math.random() * cand.length)];
+      /* finished before: slug -> the last day (lf-done, written in lfProgress.done just above) */
+      const doneOn = {}; try { (JSON.parse(localStorage.getItem('lf-done') || '[]') || []).forEach((x) => { const [k, d] = String(x).split('|'); if (!(doneOn[k] > d)) doneOn[k] = d || ''; }); } catch (e) { /* no storage */ }
+      const inTopic = NX ? NX.n : [], alike = NX ? NX.r : likeThis(), every = inTopic.concat(alike), fresh = (l) => l.find((k) => !(k in doneOn));
+      const topicNext = fresh(inTopic), longAgo = () => every.slice().sort((a, b) => (doneOn[a] < doneOn[b] ? -1 : doneOn[a] > doneOn[b] ? 1 : 0))[0];
+      /* a browser that keeps nothing cannot say what is finished: then any of the list, so two exercises do not send you back and forth */
+      const nextId = slug in doneOn ? topicNext || fresh(alike) || longAgo() : every[Math.floor(Math.random() * every.length)];
+      const topicOver = !!(NX && NX.t && slug in doneOn && !topicNext);
       const nextB = el('a', 'btn go finnext', 'Next exercise →');
       nextB.href = 'e/' + encodeURIComponent(nextId) + '.html';
       const row2 = el('div', 'row finlinks');
@@ -1873,7 +1871,8 @@ function startPlayer() {
         const isVol = !!(vm && has(vm[1]) && +vm[2] >= 2);
         const vN = isVol ? +vm[2] + 1 : 2;
         const v2 = (isVol ? vm[1] : slug) + '-' + vN;
-        if (has(v2)) {
+        const v2New = has(v2) && !(v2 in doneOn); /* a volume finished before is not offered again as the main button */
+        if (v2New) {
           const go = el('a', 'btn go', `More like this: Volume ${vN} →`); go.href = 'e/' + encodeURIComponent(v2) + '.html'; nextB.remove(); row.append(go);
         }
         const more = el('button', 'btn ghost', `More like this (Volume ${vN})`);
@@ -1906,6 +1905,12 @@ function startPlayer() {
           nx.href = lfStepUrl(ids[i + 1], pl);
           row.append(nx);
         }
+      }
+      /* the topic is finished: say so, and what the button opens now */
+      if (topicOver && !hwCode && !plq && nextB.parentNode) {
+        const over = el('p', 'hwend topicend', `You have finished ${NX.t}${NX.l ? ' (' + NX.l + ')' : ''}. Next comes something similar, or choose a new topic.`);
+        const tp = el('a', 'btn ghost', 'New topic'); tp.href = 'topics.html';
+        box.append(over); row2.prepend(tp);
       }
       /* 27 Dec 2026: homework has an end. The last (or only) exercise says so, and an exercise from outside the homework is only a quiet offer */
       if (hwCode && nextB.parentNode) {

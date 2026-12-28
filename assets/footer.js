@@ -22,7 +22,7 @@
   /* 26 Dec 2026: Czech help for every text that is not an exercise sentence (menus, buttons, tables, teacher page...). Loaded only when the switch is on. */
   function loadCz() {
     if (window.LF_CZ_LOADING) return; window.LF_CZ_LOADING = 1;
-    ['cz-ui-common.js?v=70bcb258', 'cz-ui-teacher.js?v=a3f53069', 'cz-ui-catalog.js?v=9b1a67fe', 'cz-ui-prose.js?v=7ad9bb46'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=04eb3949'] : []).concat(['cz-ui-more.js?v=91e95e95', 'cz-dom.js?v=fcf1dab0']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
+    ['cz-ui-common.js?v=70bcb258', 'cz-ui-teacher.js?v=a3f53069', 'cz-ui-catalog.js?v=9b1a67fe', 'cz-ui-prose.js?v=7ad9bb46'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=04eb3949'] : []).concat(['cz-ui-more.js?v=eae6ad71', 'cz-dom.js?v=fcf1dab0']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
   }
   if (czOn()) loadCz();
   /* a homework result that could not be sent (no signal) waits in this browser: teacher.js sends it, so load it on any page the student opens next */
