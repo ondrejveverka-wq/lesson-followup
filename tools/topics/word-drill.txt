@@ -12,6 +12,8 @@ wg: I ___ up the word in a dictionary. | looked | A2
 wg: “Big” and “large” have almost the ___ meaning. | same | A2
 wg: “Hot” is the ___ of “cold”. | opposite | A2
 wg: How do you ___ “thorough”? The “gh” is silent. | pronounce | B1
+wg: I read in English to ___ new words. | learn | A2
+wg: The word is on the tip of my ___! | tongue | B1
 wsskip: .*
 cz: Dril slovíček
 see: Collocations; Idioms; Short stories

@@ -5067,7 +5067,7 @@ const ADD = {
   ]
  },
  "l-giving-feedback-flip-110": {
-  "level": "A2",
+  "level": "B1",
   "pack": "Giving Feedback",
   "area": "vocab",
   "tags": [
@@ -5121,7 +5121,7 @@ const ADD = {
   ]
  },
  "l-giving-feedback-match-111": {
-  "level": "A2",
+  "level": "B1",
   "pack": "Giving Feedback",
   "area": "vocab",
   "tags": [
@@ -5167,7 +5167,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-flip-112": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5201,7 +5201,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-match-113": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5235,7 +5235,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-flip-114": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5269,7 +5269,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-match-115": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5303,7 +5303,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-flip-116": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5337,7 +5337,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-match-117": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5371,7 +5371,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-flip-118": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5405,7 +5405,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-match-119": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5439,7 +5439,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-flip-120": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5473,7 +5473,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-match-121": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5507,7 +5507,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-flip-122": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5541,7 +5541,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-match-123": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5575,7 +5575,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-flip-124": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5609,7 +5609,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-match-125": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5643,7 +5643,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-flip-126": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5677,7 +5677,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-match-127": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5711,7 +5711,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-flip-128": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
@@ -5745,7 +5745,7 @@ const ADD = {
   ]
  },
  "l-great-classroom-debate-match-129": {
-  "level": "A2",
+  "level": "B1",
   "pack": "The Great Classroom Debate",
   "area": "vocab",
   "tags": [
