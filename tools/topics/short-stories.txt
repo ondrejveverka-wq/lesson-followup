@@ -25,6 +25,9 @@ src: Cambridge Dictionary, British Council LearnEnglish
 | **B1** | [[story-sixteen-minutes-b1|Sixteen minutes]] | Every call is timed. Then an old man rings.
 | **B2** | [[story-five-stars-b2|Five stars]] | Perfect reviews from people who never ate there.
 | **B2** | [[story-the-speech-b2|The best man’s speech]] | Two brothers, six years of silence, one wedding.
+| **C1** | [[story-the-reference-c1|The reference]] | A perfect letter about an awful colleague. A year later, he has it in his hands.
+| **C1** | [[story-the-patient-fish-c1|The patient fish]] | A translator made up a proverb. Or did he?
+| **C1** | [[story-dear-customer-c1|Dear Customer]] | An angry letter about the 6.52 train, and the answer.
 If you have to stop in almost every line, take an easier story. If you never stop, take a harder one. ~ Když se musíš zastavit skoro na každém řádku, vezmi si lehčí příběh. Když se nezastavíš vůbec, zkus těžší.
 ## Read it twice || Čti to dvakrát
 | Reading | What you do

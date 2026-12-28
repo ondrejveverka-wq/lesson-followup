@@ -5702,6 +5702,711 @@ const ADD = {
    }
   ]
  },
+ "dip-soften-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "How would a diplomat say it?",
+  "description": "You think the first sentence. Choose what you should say at work.",
+  "instructions": "You think the first sentence. Choose what you should say at work.",
+  "items": [
+   {
+    "q": "“This is wrong.”",
+    "options": [
+     "I’m not sure this is quite right.",
+     "This is wrong, sorry.",
+     "You must correct this."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I don’t want to come.”",
+    "options": [
+     "I’d love to, but I’m afraid I can’t make it.",
+     "I don’t want to, thank you.",
+     "No, I won’t come."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Your report is too long.”",
+    "options": [
+     "Could we make the report a little shorter?",
+     "Your report is a bit too long, isn’t it?",
+     "Why is your report so long?"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You didn’t send the file.”",
+    "options": [
+     "I don’t seem to have received the file.",
+     "You forgot to send the file.",
+     "You haven’t sent me the file yet."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“That’s a bad idea.”",
+    "options": [
+     "I can see why you suggest it, but I have a few doubts.",
+     "It’s quite a bad idea, I think.",
+     "Nobody will like this idea."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“It’s too expensive.”",
+    "options": [
+     "It’s slightly more than we were hoping to pay.",
+     "The price is too much.",
+     "You ask too much money."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m busy. Go away.”",
+    "options": [
+     "Would you mind if we talked about this later?",
+     "I have no time for you now.",
+     "Can’t you see I’m working?"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dip-phrase-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "Polite phrases: write the missing word",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "With all due ___, I don’t think that is true. (a noun: you value the person)",
+    "answer": [
+     "respect"
+    ]
+   },
+   {
+    "text": "I see where you’re ___ from, but the numbers say something else.",
+    "answer": [
+     "coming"
+    ]
+   },
+   {
+    "text": "I’m ___ we can’t offer you the job this time. (a word for bad news)",
+    "answer": [
+     "afraid",
+     "sorry"
+    ]
+   },
+   {
+    "text": "Would you ___ closing the door?",
+    "answer": [
+     "mind"
+    ]
+   },
+   {
+    "text": "Perhaps we could ___ to disagree on this one.",
+    "answer": [
+     "agree"
+    ]
+   },
+   {
+    "text": "I was ___ if you could look at my text.",
+    "answer": [
+     "wondering"
+    ]
+   },
+   {
+    "text": "Could I just make a small ___? (you have an idea)",
+    "answer": [
+     "suggestion",
+     "point",
+     "comment",
+     "proposal"
+    ]
+   }
+  ]
+ },
+ "dip-bad-news-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "Give bad news kindly",
+  "description": "Tap the word that fits a polite e-mail.",
+  "instructions": "Tap the word that fits a polite e-mail.",
+  "items": [
+   {
+    "text": "{Unfortunately|Badly|Pitily}, we are unable to refund your ticket."
+   },
+   {
+    "text": "We {regret|are regretting|pity} to inform you that the course is full."
+   },
+   {
+    "text": "I {appreciate|thank|am grateful} your patience while we look into this."
+   },
+   {
+    "text": "There {seems to be|is seeming|seems being} a small problem with your payment."
+   },
+   {
+    "text": "We would be {grateful|thankful for|appreciated} if you could reply by Friday."
+   },
+   {
+    "text": "I’m sorry for any {inconvenience|uncomfort|disagreeable} this may have caused."
+   },
+   {
+    "text": "Please don’t {hesitate|doubt|wait for} to contact me."
+   }
+  ]
+ },
+ "dip-meaning-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "What do they really mean?",
+  "description": "The words are nice. Read between the lines and choose the likely meaning.",
+  "instructions": "The words are nice. Read between the lines and choose the likely meaning.",
+  "items": [
+   {
+    "q": "Your boss: “That’s a very brave idea.”",
+    "options": [
+     "It sounds risky.",
+     "It’s the best idea of the year.",
+     "You are a hero."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A colleague: “I’ll bear it in mind.”",
+    "options": [
+     "Don’t expect much.",
+     "I’ll do it today.",
+     "I have already done it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A client: “It’s not quite what we were looking for.”",
+    "options": [
+     "We don’t want it.",
+     "We nearly bought it.",
+     "We didn’t look for it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A friend about your singing: “Well, that was different.”",
+    "options": [
+     "I didn’t like it much.",
+     "It was the best song tonight.",
+     "You changed the words."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your neighbour: “I hope we weren’t too loud last night.”",
+    "options": [
+     "Did the noise bother you?",
+     "We were quiet, weren’t we?",
+     "You were too loud."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A teacher in a school report: “Adam is a very sociable boy.”",
+    "options": [
+     "He talks in class.",
+     "He has no friends.",
+     "He is the best student."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A British friend: “The weather could be worse.”",
+    "options": [
+     "The weather is all right.",
+     "The weather is terrible.",
+     "It will get worse."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dip-build-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "Build the polite sentence",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "I’m afraid I have to disagree with you.",
+    "hint": "Bohužel s vámi musím nesouhlasit."
+   },
+   {
+    "text": "I was hoping you could give me some advice.",
+    "hint": "Doufal jsem, že byste mi mohl poradit."
+   },
+   {
+    "text": "Would you mind if I opened the window?",
+    "hint": "Vadilo by vám, kdybych otevřel okno?"
+   },
+   {
+    "text": "Perhaps we should look at some other options.",
+    "hint": "Možná bychom se měli podívat na jiné možnosti."
+   },
+   {
+    "text": "I may have misunderstood what you said.",
+    "hint": "Možná jsem špatně pochopil, co jste říkal."
+   },
+   {
+    "text": "It might be better to wait until Monday.",
+    "hint": "Možná by bylo lepší počkat do pondělí."
+   }
+  ]
+ },
+ "dip-landlord-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "A difficult call with the landlord",
+  "description": "Klára rents a flat. She wants something, but she stays polite. Write one word in each gap.",
+  "instructions": "Klára rents a flat. She wants something, but she stays polite. Write one word in each gap.",
+  "lines": [
+   [
+    "Klára",
+    "Good morning, Mr Reed. I’m sorry to {bother|disturb|trouble} you. Is this a good time?"
+   ],
+   [
+    "Mr Reed",
+    "I’ve got five minutes. What’s the matter?"
+   ],
+   [
+    "Klára",
+    "There {seems|appears} to be a problem with the heating again."
+   ],
+   [
+    "Mr Reed",
+    "Again? I had it repaired in October."
+   ],
+   [
+    "Klára",
+    "You did, and I really {appreciate|appreciated} that. But it has been cold since Sunday."
+   ],
+   [
+    "Mr Reed",
+    "Well, I can’t come before the weekend."
+   ],
+   [
+    "Klára",
+    "I understand you’re busy. I was {wondering|hoping} if you could send somebody sooner."
+   ],
+   [
+    "Mr Reed",
+    "Plumbers cost a fortune in January."
+   ],
+   [
+    "Klára",
+    "I see your {point}, but I have a small child here, and it is fourteen degrees."
+   ],
+   [
+    "Mr Reed",
+    "Fourteen? You should have said so. I’ll ring somebody now."
+   ],
+   [
+    "Klára",
+    "Thank you. I’d be very {grateful|thankful}."
+   ]
+  ]
+ },
+ "cae-choice-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Part 1: which word really fits?",
+  "description": "All four words are similar. Only one goes with the words around the gap.",
+  "instructions": "All four words are similar. Only one goes with the words around the gap.",
+  "items": [
+   {
+    "q": "The new museum has ___ a lot of interest.",
+    "options": [
+     "attracted",
+     "pulled",
+     "dragged",
+     "invited"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She has a ___ knowledge of French wine.",
+    "options": [
+     "thorough",
+     "heavy",
+     "strict",
+     "tight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The meeting was called ___ because of the storm.",
+    "options": [
+     "off",
+     "out",
+     "away",
+     "down"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He took no ___ of my advice.",
+    "options": [
+     "notice",
+     "attention",
+     "care",
+     "interest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On no ___ should you leave the children alone.",
+    "options": [
+     "account",
+     "reason",
+     "condition",
+     "way"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The town ___ on tourism for most of its income.",
+    "options": [
+     "relies",
+     "counts up",
+     "hangs",
+     "leans at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Her first novel was a huge success, but the second one failed to ___ up to expectations.",
+    "options": [
+     "live",
+     "come",
+     "go",
+     "reach"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "cae-keyword-1-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Part 4: use the key word (1)",
+  "description": "Write three to six words. Use the word in capitals and don’t change it.",
+  "instructions": "Write three to six words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "It was wrong of you to open my letters. (SHOULD) → You ___ my letters.",
+    "answer": [
+     "should not have opened",
+     "shouldn’t have opened",
+     "shouldn't have opened",
+     "should never have opened"
+    ]
+   },
+   {
+    "text": "I regret selling the car. (WISH) → I ___ the car.",
+    "answer": [
+     "wish I had not sold",
+     "wish I hadn’t sold",
+     "wish I hadn't sold",
+     "wish I’d not sold",
+     "wish I'd not sold",
+     "wish that I had not sold",
+     "wish that I hadn’t sold",
+     "wish that I hadn't sold",
+     "wish I had never sold"
+    ]
+   },
+   {
+    "text": "We started late because the speaker was ill. (DUE) → We started late ___ illness.",
+    "answer": [
+     "due to the speaker’s",
+     "due to the speaker's"
+    ]
+   },
+   {
+    "text": "Nobody told me about the change. (INFORMED) → I ___ about the change.",
+    "answer": [
+     "was not informed",
+     "wasn’t informed",
+     "wasn't informed",
+     "was never informed",
+     "have not been informed",
+     "haven’t been informed",
+     "haven't been informed",
+     "had not been informed",
+     "hadn’t been informed",
+     "hadn't been informed"
+    ]
+   },
+   {
+    "text": "As soon as I sat down, the phone rang. (SOONER) → No ___ the phone rang.",
+    "answer": [
+     "sooner had I sat down than"
+    ]
+   },
+   {
+    "text": "He probably won’t win. (UNLIKELY) → He ___ win.",
+    "answer": [
+     "is unlikely to",
+     "’s unlikely to",
+     "'s unlikely to",
+     "is very unlikely to",
+     "is most unlikely to"
+    ]
+   },
+   {
+    "text": "I would prefer you not to smoke in here. (RATHER) → I ___ smoke in here.",
+    "answer": [
+     "would rather you did not",
+     "would rather you didn’t",
+     "would rather you didn't",
+     "’d rather you didn’t",
+     "'d rather you didn't",
+     "’d rather you did not",
+     "'d rather you did not",
+     "would rather that you didn’t",
+     "would rather that you didn't",
+     "would rather that you did not"
+    ]
+   }
+  ]
+ },
+ "cae-keyword-2-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Part 4: use the key word (2)",
+  "description": "Write three to six words. Use the word in capitals and don’t change it.",
+  "instructions": "Write three to six words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "People say that the actor owns three castles. (SAID) → The actor ___ three castles.",
+    "answer": [
+     "is said to own"
+    ]
+   },
+   {
+    "text": "“I didn’t break it,” said Tom. (DENIED) → Tom ___ it.",
+    "answer": [
+     "denied breaking",
+     "denied having broken",
+     "denied that he had broken",
+     "denied that he broke",
+     "denied he had broken"
+    ]
+   },
+   {
+    "text": "Although it was raining, they went for a walk. (SPITE) → They went for a walk ___ rain.",
+    "answer": [
+     "in spite of the"
+    ]
+   },
+   {
+    "text": "If you hadn’t helped me, I would have failed. (BUT) → I would have failed ___ help.",
+    "answer": [
+     "but for your"
+    ]
+   },
+   {
+    "text": "It’s possible that she missed the bus. (MAY) → She ___ the bus.",
+    "answer": [
+     "may have missed",
+     "may well have missed"
+    ]
+   },
+   {
+    "text": "They are going to paint our flat next week. (HAVING) → We ___ next week.",
+    "answer": [
+     "are having our flat painted",
+     "’re having our flat painted",
+     "'re having our flat painted",
+     "are having the flat painted",
+     "will be having our flat painted"
+    ]
+   },
+   {
+    "text": "I didn’t realise the job was so hard. (LITTLE) → ___ how hard the job was.",
+    "answer": [
+     "Little did I realise",
+     "Little did I know",
+     "Little did I realize"
+    ]
+   }
+  ]
+ },
+ "cae-open-cloze-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Part 2: one word in each gap",
+  "description": "A radio interview with a night baker. Write one word in each gap. The words are small, but they hold the sentence together.",
+  "instructions": "A radio interview with a night baker. Write one word in each gap. The words are small, but they hold the sentence together.",
+  "lines": [
+   [
+    "Host",
+    "Lenka, you start work at midnight. How long {have} you been doing that?"
+   ],
+   [
+    "Lenka",
+    "For eleven years. {At} first I hated it, and I cried in the car on my way home."
+   ],
+   [
+    "Host",
+    "So what made {you} stay?"
+   ],
+   [
+    "Lenka",
+    "The silence. {There} is nobody on the streets, apart from me and the foxes."
+   ],
+   [
+    "Lenka",
+    "By the time the town wakes {up}, my work is done."
+   ],
+   [
+    "Host",
+    "Do you ever feel that you are missing {out} on normal life?"
+   ],
+   [
+    "Lenka",
+    "Not {as|so} much as you might think. I see my children more than most parents do."
+   ],
+   [
+    "Lenka",
+    "The only thing I can’t get used {to} is Christmas. We bake for three days without a break."
+   ],
+   [
+    "Host",
+    "And {what} would you say to a young person who wants to try it?"
+   ],
+   [
+    "Lenka",
+    "Buy good shoes, and don’t do it {unless} you really love bread."
+   ]
+  ]
+ },
+ "cae-word-formation-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Part 3: change the word",
+  "description": "Two colleagues talk after a job interview. Change the word in capitals so that it fits the gap.",
+  "instructions": "Two colleagues talk after a job interview. Change the word in capitals so that it fits the gap.",
+  "lines": [
+   [
+    "Marta",
+    "So, what did you think of the last candidate? He had a very {impressive} CV. (IMPRESS)"
+   ],
+   [
+    "Oliver",
+    "The CV, yes. But his {knowledge} of our market was close to zero. (KNOW)"
+   ],
+   [
+    "Marta",
+    "I found him a little {arrogant}, to be honest. (ARROGANCE)"
+   ],
+   [
+    "Oliver",
+    "And his answer about the last job was completely {unconvincing}. (CONVINCE)"
+   ],
+   [
+    "Marta",
+    "The woman before him was the opposite. Shy, but {surprisingly} well prepared. (SURPRISE)"
+   ],
+   [
+    "Oliver",
+    "Yes, and I liked her {honesty}. She simply said, “I don’t know, but I can find out.” (HONEST)"
+   ],
+   [
+    "Marta",
+    "Her lack of experience is a {weakness}, of course. (WEAK)"
+   ],
+   [
+    "Oliver",
+    "We can teach her that. You can’t teach {reliability}. (RELY)"
+   ],
+   [
+    "Marta",
+    "So we have made our {choice}? (CHOOSE)"
+   ],
+   [
+    "Oliver",
+    "I think so. It was {undoubtedly} the easiest decision this year. (DOUBT)"
+   ]
+  ]
+ },
  "listen-interview-a2": {
   "type": "listen",
   "level": "A2",

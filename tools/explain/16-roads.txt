@@ -662,6 +662,87 @@ ff-meaning-b2-quiz|1|A person with sympathy feels sorry for you.|Kdo má sympath
 ff-meaning-b2-quiz|2|Actual is the opposite of planned or expected.|Actual je opak plánovaného nebo očekávaného.
 ff-meaning-b2-quiz|3|In English the word is quite an insult: weak, useless.|V angličtině je to slovo dost urážlivé: slabý, ubohý.
 ff-meaning-b2-quiz|4|As a noun it is a long book, but here it describes way.|Jako podstatné jméno je to román, ale tady popisuje way.
+dip-soften-quiz|0|I’m not sure and quite make the same message softer.|I’m not sure a quite zjemní totéž sdělení.
+dip-soften-quiz|1|A polite no has two parts: something kind and then I’m afraid.|Zdvořilé ne má dvě části: něco milého a potom I’m afraid.
+dip-soften-quiz|2|We makes it a common job, and the question leaves space.|We z toho dělá společný úkol a otázka nechává prostor.
+dip-soften-quiz|3|The sentence is about me, not about you, so nobody is blamed.|Věta je o mně, ne o tobě, a nikoho neobviňuje.
+dip-soften-quiz|4|First show that you understand, then name your doubts.|Nejdřív ukaž, že rozumíš, pak řekni pochybnosti.
+dip-soften-quiz|5|Slightly and were hoping put distance between you and the complaint.|Slightly a were hoping vytvoří odstup od stížnosti.
+dip-soften-quiz|6|Would you mind if + past form is a very soft request.|Would you mind if + minulý tvar je velmi jemná prosba.
+dip-phrase-gap|0|A fixed phrase before you disagree. Careful, it sounds rather strong.|Ustálená fráze před nesouhlasem. Pozor, zní dost důrazně.
+dip-phrase-gap|1|The whole phrase means “I understand your opinion”.|Celá fráze znamená „chápu tvůj názor“.
+dip-phrase-gap|2|It has nothing to do with fear. It prepares people for bad news.|Se strachem to nemá nic společného, jen připraví na špatnou zprávu.
+dip-phrase-gap|3|After this verb comes -ing, and the polite answer is “Not at all”.|Po tomhle slovese je -ing a zdvořilá odpověď zní „Not at all“.
+dip-phrase-gap|4|A friendly way to end an argument. The two verbs are opposites.|Přátelský konec hádky. Obě slovesa jsou protiklady.
+dip-phrase-gap|5|The past continuous makes the request less direct.|Minulý průběhový čas prosbu oslabí.
+dip-phrase-gap|6|A polite way to enter a discussion: small and just make it modest.|Zdvořilý vstup do diskuse: small a just dodají skromnost.
+dip-bad-news-circle|0|This is the usual word for bad news in business letters.|V obchodních dopisech je tohle na špatnou zprávu obvyklé slovo.
+dip-bad-news-circle|1|A formal verb + to inform you. It has no -ing form here.|Formální sloveso + to inform you. Tvar na -ing tu nemá.
+dip-bad-news-circle|2|The object follows directly, without for.|Předmět následuje přímo, bez for.
+dip-bad-news-circle|3|Seem + to + verb. You don’t say whose fault it is.|Seem + to + sloveso. Neříkáš, čí je to chyba.
+dip-bad-news-circle|4|The standard line is We would be … if you could.|Obvyklá formulace je We would be … if you could.
+dip-bad-news-circle|5|A fixed phrase. A noun is needed after any.|Ustálená fráze. Po any musí být podstatné jméno.
+dip-bad-news-circle|6|The classic last line of a formal e-mail.|Klasická poslední věta formálního mailu.
+dip-meaning-quiz|0|Brave about a plan is often a warning.|Brave o plánu bývá varování.
+dip-meaning-quiz|1|There is no promise and no date in the sentence.|Ve větě není slib ani termín.
+dip-meaning-quiz|2|Not quite is a soft no.|Not quite je jemné ne.
+dip-meaning-quiz|3|Your friend names no good point, only that it was unusual.|Kamarád nepochválí nic konkrétního, jen že to bylo neobvyklé.
+dip-meaning-quiz|4|It is an indirect question with an apology inside.|Je to nepřímá otázka a v ní omluva.
+dip-meaning-quiz|5|In a report a weak point is often dressed as a strong one.|Slabina bývá v hodnocení převlečená za přednost.
+dip-meaning-quiz|6|A negative-sounding sentence that is in fact mildly positive.|Věta zní záporně, ale ve skutečnosti je mírně pochvalná.
+dip-build-order|0|I’m afraid opens the sentence and softens everything after it.|I’m afraid otevírá větu a zjemní vše, co následuje.
+dip-build-order|1|The past form was hoping is about now, only softer.|Minulý tvar was hoping mluví o teď, jen jemněji.
+dip-build-order|2|After would you mind if comes a past form.|Po would you mind if je minulý tvar.
+dip-build-order|3|Perhaps comes first and turns an order into an idea.|Perhaps je první a z příkazu dělá nápad.
+dip-build-order|4|May have + past participle: you take the blame yourself.|May have + příčestí minulé: vinu bereš na sebe.
+dip-build-order|5|It might be better to is the gentle version of let’s not do it now.|It might be better to je jemná verze „teď to nedělejme“.
+dip-landlord-dialogue|d0|You apologise for taking the other person’s time.|Omlouváš se, že druhého zdržuješ.
+dip-landlord-dialogue|d1|A careful verb before to be. She doesn’t blame anybody.|Opatrné sloveso před to be. Klára nikoho neobviňuje.
+dip-landlord-dialogue|d2|She thanks him before she goes on. The verb has no for after it.|Než pokračuje, poděkuje. Po slovese není for.
+dip-landlord-dialogue|d3|A past continuous form makes a request softer. If comes next.|Minulý průběhový tvar prosbu zjemní. Následuje if.
+dip-landlord-dialogue|d4|The phrase means “I understand your argument”.|Fráze znamená „chápu tvůj argument“.
+dip-landlord-dialogue|d5|An adjective after I’d be, not a verb.|Po I’d be je přídavné jméno, ne sloveso.
+cae-choice-quiz|0|Interest and attention go with this verb.|S interest a attention se pojí právě tohle sloveso.
+cae-choice-quiz|1|It means deep and complete. The others describe weight, rules or space.|Znamená hluboký a úplný. Ostatní popisují váhu, pravidla nebo prostor.
+cae-choice-quiz|2|Call + this particle means cancel.|Call + tahle částice znamená zrušit.
+cae-choice-quiz|3|We pay attention, but we take … of something.|Říkáme pay attention, ale take … of something.
+cae-choice-quiz|4|On no … should you: a fixed formal phrase with question order.|On no … should you: ustálená formální fráze se slovosledem otázky.
+cae-choice-quiz|5|The only one that takes on and means depend.|Jediné, které se pojí s on a znamená záviset.
+cae-choice-quiz|6|… up to expectations means to be as good as people hoped.|… up to expectations znamená být tak dobrý, jak lidé čekali.
+cae-keyword-1-gap|0|Criticism of the past: should + not + have + past participle.|Výčitka o minulosti: should + not + have + příčestí minulé.
+cae-keyword-1-gap|1|A regret about the past: this verb + the past perfect.|Lítost nad minulostí: tohle sloveso + předminulý čas.
+cae-keyword-1-gap|2|The key word is followed by to and a noun, so ill becomes illness.|Za klíčovým slovem je to a podstatné jméno, z ill je proto illness.
+cae-keyword-1-gap|3|I is the subject now, so the sentence turns passive.|Podmětem je teď I, věta tedy přejde do trpného rodu.
+cae-keyword-1-gap|4|No + key word turns the order round, and the second half starts with than.|No + klíčové slovo obrátí slovosled a druhá půlka začíná than.
+cae-keyword-1-gap|5|Be + key word + to + verb. The word itself is already negative.|Be + klíčové slovo + to + sloveso. Slovo samo už je záporné.
+cae-keyword-1-gap|6|Would + key word + another person needs a past form.|Would + klíčové slovo + jiná osoba potřebuje minulý tvar.
+cae-keyword-2-gap|0|The person is the subject: is + key word + to + verb.|Podmětem je osoba: is + klíčové slovo + to + sloveso.
+cae-keyword-2-gap|1|The key word is followed by -ing or that, and not disappears.|Za klíčovým slovem je -ing nebo that a not zmizí.
+cae-keyword-2-gap|2|In + key word + of, then a noun.|In + klíčové slovo + of, potom podstatné jméno.
+cae-keyword-2-gap|3|Key word + for + noun means “if it hadn’t been for”.|Klíčové slovo + for + podstatné jméno znamená „nebýt“.
+cae-keyword-2-gap|4|A guess about the past: key word + have + past participle.|Odhad o minulosti: klíčové slovo + have + příčestí minulé.
+cae-keyword-2-gap|5|Somebody does it for us: have + thing + past participle.|Někdo to dělá pro nás: have + věc + příčestí minulé.
+cae-keyword-2-gap|6|The key word starts the sentence, so the order is as in a question.|Klíčové slovo začíná větu, slovosled je proto jako v otázce.
+cae-open-cloze-dialogue|d0|How long … been doing: the present perfect continuous needs one more helper.|How long … been doing: předpřítomnému průběhovému času chybí pomocné sloveso.
+cae-open-cloze-dialogue|d1|The phrase means “in the beginning”.|Celá fráze znamená „zpočátku“.
+cae-open-cloze-dialogue|d2|Make + person + verb. The host is talking to Lenka.|Make + osoba + sloveso. Moderátor mluví s Lenkou.
+cae-open-cloze-dialogue|d3|The sentence says that somebody exists or not, so it needs an empty subject.|Věta říká, že někdo je nebo není, a potřebuje prázdný podmět.
+cae-open-cloze-dialogue|d4|A phrasal verb: the opposite of fall asleep.|Frázové sloveso, opak k fall asleep.
+cae-open-cloze-dialogue|d5|Miss + this particle + on means not to get something good that others have.|Miss + tahle částice + on znamená přijít o něco dobrého, co mají ostatní.
+cae-open-cloze-dialogue|d6|A negative comparison: not … much as.|Záporné srovnání: not … much as.
+cae-open-cloze-dialogue|d7|Get used always brings this preposition.|Get used se vždycky pojí s touhle předložkou.
+cae-open-cloze-dialogue|d8|A question about words: the object of say is missing.|Otázka na obsah: chybí předmět slovesa say.
+cae-open-cloze-dialogue|d9|One word that means “if you don’t”.|Jedno slovo, které znamená „pokud ne“.
+cae-word-formation-dialogue|d0|An adjective before a noun. The ending is -ive.|Přídavné jméno před podstatným, koncovka je -ive.
+cae-word-formation-dialogue|d1|After his we need a noun, and this one ends in -ledge.|Po his patří podstatné jméno, tohle končí na -ledge.
+cae-word-formation-dialogue|d2|The noun ends in -ance, the adjective in -ant.|Podstatné jméno končí na -ance, přídavné na -ant.
+cae-word-formation-dialogue|d3|Two changes: -ing at the end and a negative prefix, because Oliver is criticising.|Dvě změny: -ing na konci a záporná předpona, protože Oliver kritizuje.
+cae-word-formation-dialogue|d4|It describes well prepared, so it must be an adverb.|Popisuje well prepared, musí to tedy být příslovce.
+cae-word-formation-dialogue|d5|After her we need a noun, and it ends in -y.|Po her patří podstatné jméno, končí na -y.
+cae-word-formation-dialogue|d6|A noun after a. Many short adjectives take -ness.|Po a je podstatné jméno. Krátká přídavná jména často berou -ness.
+cae-word-formation-dialogue|d7|From the verb to the adjective in -able, and from there to a noun in -ability.|Ze slovesa přídavné jméno na -able a z něj podstatné na -ability.
+cae-word-formation-dialogue|d8|An irregular noun with one o.|Nepravidelné podstatné jméno s jedním o.
+cae-word-formation-dialogue|d9|An adverb for the whole sentence, with un- at the start and -edly at the end.|Příslovce k celé větě, na začátku un- a na konci -edly.
 listen-interview-a2|0|You hear: “The café is next to my bus stop.”|Uslyšíš, že kavárna je vedle její zastávky.
 listen-interview-a2|1|You hear: “Last summer I worked in an ice cream shop.”|Uslyšíš „in an ice cream shop“.
 listen-interview-a2|2|Martin asks: “How long did you work there?” She says: “Two months.”|Na otázku „How long“ odpoví „Two months“.

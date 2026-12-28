@@ -308,6 +308,7 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .dlg .dline{display:flex;gap:12px;align-items:flex-start;margin:0 0 14px}
 .dlg .who{flex:0 0 auto;font-weight:900;font-size:15px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#1F3864;color:#fff;margin-top:4px}
 .dlg .who-b{background:#1F5FD6}
+.dlg .who-long{width:auto;height:28px;min-width:34px;padding:0 9px;border-radius:14px;font-size:12px;white-space:nowrap} /* a whole name instead of one letter */
 .dlg .dtext{margin:0;font-size:clamp(17px,2.4vw,22px);font-weight:600;line-height:2}
 .dlg .gapin{font-size:.95em;margin:0 4px}
 .gapin.bad{color:var(--bad);border-color:var(--bad)}

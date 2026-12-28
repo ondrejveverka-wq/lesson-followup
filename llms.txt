@@ -11,7 +11,7 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1120 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1134 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Exercises by level, type and topic
@@ -19,23 +19,23 @@ Good to know:
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 330 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 353 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 194 exercises.
-- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 90 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 245 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 218 exercises.
+- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 104 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 248 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 221 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
 - [Sorting exercises](https://lessonfollowup.com/practice/type-sorting.html): 55 exercises.
-- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 50 exercises.
+- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 51 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 80 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 81 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 70 exercises.
-- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 23 exercises.
+- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 26 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 41 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
-- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 12 exercises.
+- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 15 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 18 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 17 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 11 exercises.
@@ -109,7 +109,7 @@ Good to know:
 - [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 8 exercises.
 - [Cooking: verbs and recipes exercises](https://lessonfollowup.com/practice/topic-cooking-verbs-and-recipes.html): 4 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 4 exercises.
-- [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 9 exercises.
+- [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 12 exercises.
 - [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 28 exercises.
 - [At the doctor and in hospital exercises](https://lessonfollowup.com/practice/topic-at-the-doctor-and-in-hospital.html): 6 exercises.
 - [Apple vs the EU exercises](https://lessonfollowup.com/practice/topic-apple-vs-the-eu.html): 4 exercises.
@@ -126,6 +126,8 @@ Good to know:
 - [What's happening right now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html): 13 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 4 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 5 exercises.
+- [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 6 exercises.
+- [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 5 exercises.
 - [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
 ## Digital lessons
@@ -1302,6 +1304,9 @@ Good to know:
 - [Idioms](https://lessonfollowup.com/practice/e/drill-idioms.html): Word drill, Word Drill. 25 words, four kinds of task.
 - [Formal and informal](https://lessonfollowup.com/practice/e/drill-formal-and-informal.html): Word drill, Word Drill. 27 words, four kinds of task.
 - [Never have I … : inversion](https://lessonfollowup.com/practice/e/inversion-quiz-c1.html): Multiple choice, Inversion and cleft sentences. After a negative word at the start, the verb comes before the subject.
+- [The reference](https://lessonfollowup.com/practice/e/story-the-reference-c1.html): Reading, Short stories. Alena wants to get rid of a colleague, so she writes him a very careful letter. A year later, he is the one reading hers.
+- [The patient fish](https://lessonfollowup.com/practice/e/story-the-patient-fish-c1.html): Reading, Short stories. Thirty years ago, a tired translator made up a proverb. Now a young editor cannot find it in any dictionary.
+- [Dear Customer](https://lessonfollowup.com/practice/e/story-dear-customer-c1.html): Reading, Short stories. A passenger writes an angry, funny letter about a late train. Somebody at the railway writes back.
 - [Inversion for emphasis](https://lessonfollowup.com/practice/e/c1-inversion.html): Write the sentence, Advanced grammar. Start with the negative word.
 - [Inversion: choose the right order](https://lessonfollowup.com/practice/e/c1-inversion-quiz.html): Multiple choice, Advanced grammar. After a negative opening, the verb goes first.
 - [Cleft sentences: What I need is…](https://lessonfollowup.com/practice/e/c1-cleft-sentences.html): Write the sentence, Advanced grammar. Give the sentence more emphasis.
@@ -1355,6 +1360,17 @@ Good to know:
 - [One clause or two?](https://lessonfollowup.com/practice/e/conc-formal-circle.html): Choose the right form, Concession and contrast. Look at the punctuation and at what comes next. Then tap.
 - [Build the contrast](https://lessonfollowup.com/practice/e/conc-build-order.html): Word order, Concession and contrast. Put the words in order.
 - [In the corner stood a piano: fronting](https://lessonfollowup.com/practice/e/inv-fronting-quiz.html): Multiple choice, Inversion and cleft sentences. Something other than the subject starts the sentence. Which order is right?
+- [How would a diplomat say it?](https://lessonfollowup.com/practice/e/dip-soften-quiz.html): Multiple choice, Diplomatic English. You think the first sentence. Choose what you should say at work.
+- [Polite phrases: write the missing word](https://lessonfollowup.com/practice/e/dip-phrase-gap.html): Gap fill, Diplomatic English. Write one word.
+- [Give bad news kindly](https://lessonfollowup.com/practice/e/dip-bad-news-circle.html): Choose the right form, Diplomatic English. Tap the word that fits a polite e-mail.
+- [What do they really mean?](https://lessonfollowup.com/practice/e/dip-meaning-quiz.html): Multiple choice, Diplomatic English. The words are nice. Read between the lines and choose the likely meaning.
+- [Build the polite sentence](https://lessonfollowup.com/practice/e/dip-build-order.html): Word order, Diplomatic English. Put the words in order.
+- [A difficult call with the landlord](https://lessonfollowup.com/practice/e/dip-landlord-dialogue.html): Conversation, Diplomatic English. Klára rents a flat. She wants something, but she stays polite. Write one word in each gap.
+- [Part 1: which word really fits?](https://lessonfollowup.com/practice/e/cae-choice-quiz.html): Multiple choice, C1 Advanced: exam practice. All four words are similar. Only one goes with the words around the gap.
+- [Part 4: use the key word (1)](https://lessonfollowup.com/practice/e/cae-keyword-1-gap.html): Gap fill, C1 Advanced: exam practice. Write three to six words. Use the word in capitals and don’t change it.
+- [Part 4: use the key word (2)](https://lessonfollowup.com/practice/e/cae-keyword-2-gap.html): Gap fill, C1 Advanced: exam practice. Write three to six words. Use the word in capitals and don’t change it.
+- [Part 2: one word in each gap](https://lessonfollowup.com/practice/e/cae-open-cloze-dialogue.html): Conversation, C1 Advanced: exam practice. A radio interview with a night baker. Write one word in each gap. The words are small, but they hold the sentence together.
+- [Part 3: change the word](https://lessonfollowup.com/practice/e/cae-word-formation-dialogue.html): Conversation, C1 Advanced: exam practice. Two colleagues talk after a job interview. Change the word in capitals so that it fits the gap.
 - [The night the painting vanished](https://lessonfollowup.com/practice/e/listen-museum-c1.html): Listening, Listening: everyday situations. A museum guide tells a story about a missing painting. The story is made up.
 
 ## Blog
