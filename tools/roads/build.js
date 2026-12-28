@@ -1,5 +1,5 @@
 /* Exercises and listenings written for the learning roads of the smaller grammar topics (28 Dec 2026).
-   Source: 1-exercises.txt and 2-listenings.txt here (edit only those). Run:  node tools/roads/build.js  then node tools/explain-build.js and the three builds in CLAUDE.md.
+   Source: the files …-exercises.txt and …-listenings.txt here (edit only those). Run:  node tools/roads/build.js  then node tools/explain-build.js and the three builds in CLAUDE.md.
    Writes practice/exercises-roads.js, practice/cz-tr-roads.js (Czech under the sentences) and tools/explain/16-roads.txt (the one-line reasons).
    Exercise:  # name | type | level | topic | title | Czech title | instruction, then one line per question:
      quiz    question | right | wrong | wrong | Czech | reason | Czech reason
@@ -8,14 +8,14 @@
    Listening: # name | level | topic | title | Czech title | description, then before:, Name/voice: text, ? question (as quiz), w word | meaning | example | Czech, ask: */
 'use strict';
 const fs = require('fs'), path = require('path');
-const ROOT = path.resolve(__dirname, '../..'), read = (f) => fs.readFileSync(path.join(__dirname, f), 'utf8').split('\n');
+const ROOT = path.resolve(__dirname, '../..'), read = (kind) => fs.readdirSync(__dirname).filter((f) => f.endsWith(kind + '.txt')).sort().flatMap((f) => fs.readFileSync(path.join(__dirname, f), 'utf8').split('\n'));
 const out = {}, cz = {}, why = [], titles = {}, scripts = {};
 const die = (m) => { throw new Error('tools/roads: ' + m); };
 const cut = (l, n) => { const p = l.split(/\s*\|\s+|\s+\|\s*/).map((x) => x.trim()); if (p.length !== n || p.some((x) => !x)) die(`${n} fields expected, ${p.length} found: ${l}`); return p; };
 const tr = (en, cs) => { if (cz[en] && cz[en] !== cs) die('two Czech lines for: ' + en); cz[en] = cs; };
 const forms = (s) => s.split(/\s*;\s*/).flatMap((x) => (x.includes('’') ? [x, x.replace(/’/g, "'")] : [x])).filter((x, i, a) => a.indexOf(x) === i);
 let k = '', e = null;
-for (const l of read('1-exercises.txt')) {
+for (const l of read('exercises')) {
   if (!l.trim()) continue;
   if (l.startsWith('# ')) {
     const [name, type, level, topic, title, czTitle, ins] = cut(l.slice(2), 7); k = name; if (out[k]) die('twice: ' + k);
@@ -30,7 +30,7 @@ for (const l of read('1-exercises.txt')) {
   else die('type ' + e.type);
   e.items.push(it); why.push([k, i, w, v].join('|'));
 }
-for (const l of read('2-listenings.txt')) {
+for (const l of read('listenings')) {
   if (!l.trim()) continue;
   let m;
   if (l.startsWith('# ')) {

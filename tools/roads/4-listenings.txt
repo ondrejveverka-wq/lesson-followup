@@ -1,0 +1,259 @@
+# listen-mess-a2 | A2 | Make or do | Mum is coming home | Máma se vrací domů | Two brothers have one hour to clean the flat.
+before: Who does the housework in your home?
+Dan/m1: Lukas, wake up! Mum is coming home in an hour!
+Lukas/m2: What? I thought she was coming tomorrow.
+Dan/m1: No, today! Look at this place. We have to do the washing-up, do the shopping and make the beds.
+Lukas/m2: OK, OK. Let’s make a plan. I’ll do the shopping.
+Dan/m1: No, you always do that! You do the washing-up. I’ll go to the shop.
+Lukas/m2: Fine. But who made this mess in the kitchen?
+Dan/m1: You did! You made pancakes at midnight.
+Lukas/m2: Oh yes. They were good. Did you do the washing?
+Dan/m1: I did it on Monday, but I made a mistake. Mum’s white shirt is pink now.
+Lukas/m2: Oh no. We should do something nice for her. Let’s make a cake!
+Dan/m1: A cake? In one hour? Can you make a cake?
+Lukas/m2: No. But I can make a phone call. Hello, is that the bakery?
+? When is Mum coming home? | in an hour | tomorrow | at midnight | Kdy se máma vrátí? | You hear: “Mum is coming home in an hour!” | Uslyšíš „in an hour“.
+? Who does the washing-up? | Lukas | Dan | Mum | Kdo umyje nádobí? | Dan says to Lukas: “You do the washing-up.” | Dan říká Lukasovi, ať umyje nádobí.
+? What did Lukas make at midnight? | pancakes | a cake | a plan | Co dělal Lukas o půlnoci? | You hear: “You made pancakes at midnight.” | Uslyšíš, že dělal palačinky.
+? What happened to the white shirt? | It is pink now. | It is lost. | It is still wet. | Co se stalo s bílou košilí? | You hear: “Mum’s white shirt is pink now.” | Uslyšíš, že je teď růžová.
+? How will they get a cake? | from a bakery | They will bake it. | from the neighbour | Jak seženou dort? | You hear: “Hello, is that the bakery?” | Uslyšíš, že Lukas volá do pekárny.
+w do the washing-up | wash plates, cups and pans | I do the washing-up after dinner. | umýt nádobí
+w make a mess | make a place dirty or untidy | The children made a mess. | udělat nepořádek
+w make a mistake | do something wrong | I made a mistake in the test. | udělat chybu
+w make a phone call | call somebody | I need to make a phone call. | zavolat si, vyřídit telefonát
+w bakery | a shop with bread and cakes | The bakery opens at six. | pekárna
+ask: What do you do at home, and what do you make? Say three sentences with do and three with make.
+
+# listen-wedding-photo-b1 | B1 | Relative clauses | Who is who in the photo? | Kdo je kdo na fotce? | Alice shows a wedding photo to a friend.
+before: Think of a family photo. Who is in it?
+Oliver/m1: Is this the photo that was in the newspaper?
+Alice/f1: Yes! It’s from my cousin’s wedding. The woman who is standing in the middle is my cousin Emma.
+Oliver/m1: And the man whose tie is on fire?
+Alice/f1: That’s her husband, Ben. That is the moment when the candle fell over.
+Oliver/m1: Oh no! Was he all right?
+Alice/f1: Yes. The boy who is holding the orange juice saved him. Look at the next photo.
+Oliver/m1: He threw juice at the groom?
+Alice/f1: He did. He’s the boy whose picture they put on the front page.
+Oliver/m1: And who is the lady who is laughing so much?
+Alice/f1: That’s my grandmother. She’s the one who gave them the candle.
+Oliver/m1: Where was the wedding?
+Alice/f1: In the hotel where Emma and Ben first met. They both worked there. He was a cook who burned everything.
+Oliver/m1: So nothing has changed!
+? Who is Emma? | Alice’s cousin | Alice’s sister | Alice’s grandmother | Kdo je Emma? | You hear: “The woman who is standing in the middle is my cousin Emma.” | Uslyšíš „my cousin Emma“.
+? What was wrong with Ben’s tie? | It was on fire. | It was wet with wine. | It was too long. | Co se stalo s Benovou kravatou? | You hear: “the man whose tie is on fire”. | Uslyšíš, že mu hořela kravata.
+? Who helped Ben? | a boy with orange juice | Emma | the cook | Kdo Benovi pomohl? | You hear: “The boy who is holding the orange juice saved him.” | Uslyšíš, že ho zachránil chlapec s pomerančovým džusem.
+? What did the grandmother give them? | the candle | the photo | the tie | Co jim dala babička? | You hear: “She’s the one who gave them the candle.” | Uslyšíš, že jim dala tu svíčku.
+? Why did they choose that hotel? | They met there. | It was cheap. | Alice works there. | Proč si vybrali ten hotel? | You hear: “In the hotel where Emma and Ben first met.” | Uslyšíš, že se tam poprvé potkali.
+w cousin | a child of your aunt or uncle | My cousin lives in Ostrava. | bratranec, sestřenice
+w be on fire | burn | The house was on fire. | hořet
+w candle | it gives light when you burn it | We lit a candle. | svíčka
+w groom | the man who is getting married | The groom was nervous. | ženich
+w front page | the first page of a newspaper | The story was on the front page. | titulní strana
+ask: Describe three people from a photo on your phone. Use who, whose and where.
+
+# listen-camping-b1 | B1 | So, such, too, enough | Never again in a tent | Už nikdy ve stanu | Petra tells a friend about her camping holiday.
+before: Do you prefer a tent or a hotel? Why?
+Mark/m1: So, how was camping?
+Petra/f1: Terrible. It was such a small tent that my feet were outside all night.
+Mark/m1: Wasn’t it big enough for two people?
+Petra/f1: It was big enough for two cats. And it was so cold that I slept in my coat.
+Mark/m1: But the place was nice, wasn’t it?
+Petra/f1: The lake was beautiful, but the water was too cold to swim. And there were too many mosquitoes and not enough showers.
+Mark/m1: How many showers were there?
+Petra/f1: One. For sixty people. The queue was so long that I took a book with me.
+Mark/m1: Did you at least eat well?
+Petra/f1: We had enough food, but on the first night a fox came. It was such a clever fox that it opened the box.
+Mark/m1: You’re joking!
+Petra/f1: No! It took the sausages and left the salad.
+Mark/m1: So you’re not going again.
+Petra/f1: Well, the evenings were so quiet, and I’ve never seen such bright stars. Maybe next year. But with a bigger tent.
+? What was wrong with the tent? | It was too small. | It was too heavy. | It was too old. | Co bylo špatně se stanem? | You hear: “It was such a small tent that my feet were outside all night.” | Uslyšíš, že byl tak malý, že jí nohy trčely ven.
+? What did she wear at night? | her coat | two jumpers | a hat | V čem spala? | You hear: “it was so cold that I slept in my coat”. | Uslyšíš, že spala v kabátě.
+? Why didn’t she swim? | The water was too cold. | There was no lake. | She couldn’t swim. | Proč neplavala? | You hear: “the water was too cold to swim”. | Uslyšíš, že voda byla moc studená.
+? What did she do in the queue? | She read. | She sang. | She slept. | Co dělala ve frontě? | You hear: “The queue was so long that I took a book with me.” | Uslyšíš, že si vzala knihu.
+? What did the fox leave? | the salad | the sausages | everything | Co tam liška nechala? | You hear: “It took the sausages and left the salad.” | Uslyšíš, že vzala párky a nechala salát.
+? Will she go camping again? | Perhaps. | Never. | Yes, next week. | Pojede ještě někdy stanovat? | You hear: “Maybe next year. But with a bigger tent.” | Uslyšíš „Maybe next year“.
+w tent | a small house of cloth for camping | We slept in a tent. | stan
+w mosquito | a small insect that bites | A mosquito bit me. | komár
+w queue | a line of people who are waiting | There was a long queue. | fronta
+w sausage | meat in the shape of a tube | We grilled sausages. | párek, klobása
+w bright | full of light | The stars were bright. | jasný, zářivý
+ask: Tell a friend about a holiday that went wrong. Use so … that and such … that.
+
+# listen-village-b2 | B2 | Wishes | I wish we had never moved | Kéž bychom se nikdy nestěhovali | Two years ago Ivan and Lenka left the city for a small village.
+before: Would you rather live in a city or in a village?
+Lenka/f2: Ivan, the internet has stopped again. I wish we lived in a normal place.
+Ivan/m2: You wanted a garden, remember?
+Lenka/f2: I wanted a garden. I didn’t want a cockerel next door. I wish he would sleep until seven, just once.
+Ivan/m2: I wish I had asked more questions before we bought the house.
+Lenka/f2: Such as?
+Ivan/m2: Such as, “Is there a bus on Sundays?”
+Lenka/f2: And if only you hadn’t sold the second car!
+Ivan/m2: I know. I wish I hadn’t. But think of the good things. The air, the forest, the neighbours.
+Lenka/f2: The neighbours are lovely, that’s true. Mrs Bartos brought us eggs again this morning.
+Ivan/m2: From the family of your friend, the cockerel.
+Lenka/f2: Very funny. Honestly, do you wish we had stayed in the city?
+Ivan/m2: No. I only wish the shop stayed open after five.
+Lenka/f2: Me too. And I wish I could drive a tractor.
+Ivan/m2: A tractor? Why?
+Lenka/f2: Then I could go to work even in the snow!
+? What doesn’t work at the beginning? | the internet | the car | the water | Co na začátku nefunguje? | You hear: “the internet has stopped again”. | Uslyšíš, že zase nejde internet.
+? What wakes Lenka up? | a cockerel | a tractor | a bus | Co Lenku budí? | You hear: “I wish he would sleep until seven, just once.” She means the cockerel next door. | Přeje si, aby kohout od sousedů aspoň jednou spal do sedmi.
+? What does Ivan regret? | He didn’t ask enough questions. | He bought a second car. | He didn’t buy a bigger garden. | Čeho Ivan lituje? | You hear: “I wish I had asked more questions before we bought the house.” | Uslyšíš, že se měl před koupí víc ptát.
+? What did they do with the second car? | They sold it. | They gave it to a neighbour. | They use it on Sundays. | Co udělali s druhým autem? | You hear: “if only you hadn’t sold the second car!” So he sold it. | Uslyšíš „if only you hadn’t sold…“, takže ho prodal.
+? Does Ivan want to go back to the city? | No, he doesn’t. | Yes, at once. | Only for the winter. | Chce se Ivan vrátit do města? | She asks if he wishes they had stayed. He says: “No.” | Na otázku, jestli lituje, že nezůstali, odpoví „No“.
+? Why would Lenka like to drive a tractor? | to get to work in the snow | to work in the garden | to frighten the cockerel | Proč by Lenka chtěla řídit traktor? | You hear: “Then I could go to work even in the snow!” | Uslyšíš, že by se dostala do práce i ve sněhu.
+w cockerel | a young male chicken; it wakes you up in the morning | The cockerel starts at five. | kohout
+w next door | in the house beside yours | Who lives next door? | vedle, u sousedů
+w regret | feel sorry about something you did | I regret selling the car. | litovat
+w honestly | saying what you really think | Honestly, I don’t know. | upřímně
+w stay open | not close | The shop stays open until ten. | mít otevřeno
+ask: Say three wishes: one about now, one about the past, and one about a neighbour.
+
+# listen-new-flat-a2 | A2 | There is, there are | Is there a kitchen? | Je tam kuchyň? | Simon calls about a flat, but something is strange.
+before: What is there in your favourite room?
+Agent/f2: Good morning, City Flats.
+Simon/m1: Hello. I’m calling about the flat in River Street. How many rooms are there?
+Agent/f2: There are two rooms and a bathroom.
+Simon/m1: Is there a kitchen?
+Agent/f2: There isn’t a kitchen, but there is a cooker in the hall.
+Simon/m1: In the hall? OK. Is there a lift?
+Agent/f2: No, there isn’t. But there are only five floors.
+Simon/m1: I see. Are there any shops near the flat?
+Agent/f2: Yes, there are lots of shops. And there’s a big park behind the house.
+Simon/m1: That sounds good. Is there any furniture?
+Agent/f2: There’s a bed, a table and one chair. There were two chairs, but there was a small accident.
+Simon/m1: What kind of accident?
+Agent/f2: Well, there is a hole in the floor. But don’t worry. There’s a carpet on it!
+? How many rooms are there? | two | three | five | Kolik je tam pokojů? | You hear: “There are two rooms and a bathroom.” | Uslyšíš „two rooms and a bathroom“.
+? Where is the cooker? | in the hall | in the kitchen | in the bathroom | Kde je sporák? | You hear: “there is a cooker in the hall”. | Uslyšíš, že sporák je v předsíni.
+? What is behind the house? | a park | a shop | a river | Co je za domem? | You hear: “there’s a big park behind the house”. | Uslyšíš, že za domem je velký park.
+? How many chairs are there now? | one | two | none | Kolik je tam teď židlí? | You hear: “There’s a bed, a table and one chair.” Before, there were two. | Uslyšíš „one chair“. Dřív byly dvě.
+? What is under the carpet? | a hole | a chair | a door | Co je pod kobercem? | You hear: “there is a hole in the floor” and “There’s a carpet on it!” | Uslyšíš, že je v podlaze díra a na ní koberec.
+w cooker | you cook on it | The cooker is new. | sporák
+w hall | the first room behind the front door | Leave your shoes in the hall. | předsíň
+w furniture | beds, tables, chairs… | There isn’t much furniture. | nábytek
+w accident | something bad that happens by chance | There was an accident. | nehoda
+w carpet | it covers the floor | There is a red carpet in the room. | koberec
+ask: You want to rent a flat. Ask four questions with Is there …? or Are there …?
+
+# listen-renovation-b1 | B1 | Have something done | The new bathroom | Nová koupelna | Michal is having his flat renovated, and it takes longer than he thought.
+before: Do you do repairs at home yourself, or do you have them done?
+Julie/f1: Michal! You look tired. How is the flat?
+Michal/m1: Don’t ask. We’re having the bathroom done. We’ve been washing in the kitchen for a month.
+Julie/f1: A month? I had my bathroom done in a week!
+Michal/m1: Lucky you. First we had the old tiles taken off. Then the plumber broke a pipe, so the neighbours had their ceiling painted. We paid for it.
+Julie/f1: Oh dear. Did you have the pipe repaired?
+Michal/m1: Yes, the same day. But then we had the wrong bath delivered. It was pink.
+Julie/f1: Pink isn’t so bad.
+Michal/m1: It was a bath for dogs, Julie.
+Julie/f1: No! So what did you do?
+Michal/m1: We had it taken back. The right one is coming on Thursday.
+Julie/f1: And then you’re finished?
+Michal/m1: Almost. I’m going to put up the mirror myself.
+Julie/f1: Are you sure? The last time you did something yourself, you had your hand bandaged.
+Michal/m1: That’s true. OK. I’ll have it put up.
+? Where does Michal’s family wash now? | in the kitchen | at the neighbours’ | at Julie’s | Kde se Michalova rodina teď myje? | You hear: “We’ve been washing in the kitchen for a month.” | Uslyšíš, že se měsíc myjí v kuchyni.
+? How long did Julie’s bathroom take? | a week | a month | a day | Jak dlouho trvala koupelna u Julie? | You hear: “I had my bathroom done in a week!” | Uslyšíš „in a week“.
+? Why did the neighbours need their ceiling painted? | A pipe broke. | There was a fire. | They wanted a new colour. | Proč potřebovali sousedé vymalovat strop? | You hear: “the plumber broke a pipe, so the neighbours had their ceiling painted”. | Uslyšíš, že instalatér prorazil trubku.
+? What was wrong with the bath? | It was for dogs. | It was broken. | It was too expensive. | Co bylo špatně s tou vanou? | You hear: “It was a bath for dogs, Julie.” | Uslyšíš, že to byla vana pro psy.
+? Who will put up the mirror? | somebody else | Michal | Julie | Kdo pověsí zrcadlo? | You hear: “I’ll have it put up.” That means another person does it. | Uslyšíš „I’ll have it put up“, takže to udělá někdo jiný.
+w tile | a flat square piece on a bathroom wall | The tiles are white. | dlaždice, obkládačka
+w plumber | a person who repairs pipes and baths | We called a plumber. | instalatér
+w pipe | water runs through it | The pipe is broken. | trubka
+w ceiling | the top of a room, above your head | The ceiling is high. | strop
+w put up | fix something on a wall | Can you put up this picture? | pověsit
+w bandage | cover a cut or a wound with cloth | The nurse bandaged my hand. | obvázat
+ask: What do you have done, and what do you do yourself? Talk about your hair, your car and your flat.
+
+# listen-grandma-b1 | B1 | Used to | When Grandma was ten | Když bylo babičce deset | Vojta asks his grandmother about her childhood.
+before: What did you do as a child that you don’t do now?
+Vojta/m1: Grandma, what did you use to do without a phone?
+Grandma/f2: We used to go out! We used to play by the river until it was dark.
+Vojta/m1: And how did your mum call you home?
+Grandma/f2: She used to open the window and shout. The whole village used to hear her.
+Vojta/m1: Did you use to have a car?
+Grandma/f2: No, we didn’t. My father used to go to work on a horse. I wasn’t used to cars at all. The first time I sat in one, I was sick.
+Vojta/m1: What about school?
+Grandma/f2: I used to walk there, four kilometres each way. In winter we used to go on skis.
+Vojta/m1: On skis? That’s cool!
+Grandma/f2: It was cold, not cool. But I got used to it.
+Vojta/m1: Do you miss it?
+Grandma/f2: Some things. People used to visit each other without calling first. I still can’t get used to waiting for an answer to a message.
+Vojta/m1: But you answer in one second, Grandma!
+Grandma/f2: Of course. I’m used to it now. Quick, give me the phone. It’s my turn in the game.
+? Where did the children play? | by the river | in the school | in the forest | Kde si děti hrály? | You hear: “We used to play by the river until it was dark.” | Uslyšíš „by the river“.
+? How did Grandma’s mother call her? | She shouted from the window. | She rang a bell. | She sent her brother. | Jak babičku volala její maminka? | You hear: “She used to open the window and shout.” | Uslyšíš, že otevřela okno a křičela.
+? How did her father get to work? | on a horse | by car | on skis | Jak se její tatínek dostával do práce? | You hear: “My father used to go to work on a horse.” | Uslyšíš, že jezdil na koni.
+? What happened in her first car ride? | She felt sick. | She fell asleep. | She drove the car. | Co se stalo, když jela poprvé autem? | You hear: “The first time I sat in one, I was sick.” | Uslyšíš, že jí bylo špatně.
+? How did she go to school in winter? | on skis | on a horse | by bus | Jak chodila v zimě do školy? | You hear: “In winter we used to go on skis.” | Uslyšíš, že jezdili na lyžích.
+? What does Grandma want at the end? | to play a game on the phone | to call a friend | to go for a walk | Co chce babička na konci? | You hear: “It’s my turn in the game.” | Uslyšíš, že je ve hře na řadě.
+w village | a place smaller than a town | We live in a village. | vesnice
+w shout | say something very loudly | Don’t shout at me. | křičet
+w each way | there and back again | It’s an hour each way. | tam i zpátky (každým směrem)
+w be sick | bring food up from your stomach | I was sick on the boat. | zvracet
+w It’s my turn. | now I can play | Wait, it’s my turn. | Jsem na řadě.
+ask: Ask an older person three questions with “Did you use to …?” What did you find out?
+
+# listen-secret-recipe-b1 | B1 | Say, tell, speak, talk | The secret recipe | Tajný recept | Everybody wants to know what is in Aunt Vera’s soup.
+before: Is there a family recipe that only one person knows?
+Klara/f1: This soup is wonderful, Aunt Vera. Tell me what’s in it!
+Vera/f2: I can’t tell you. It’s a secret.
+Klara/f1: Mum says you told her once.
+Vera/f2: I told her a story. I said there was chocolate in it.
+Klara/f1: Chocolate? In soup?
+Vera/f2: You see? She talked about it for a week. She even spoke to a cook on the radio.
+Klara/f1: So it isn’t true?
+Vera/f2: Of course not. I don’t like telling lies, but your mother can’t keep a secret.
+Klara/f1: I can! I won’t say a word. I promise.
+Vera/f2: Hm. Your uncle said the same thing in 1998, and then he told the whole pub.
+Klara/f1: What did he tell them?
+Vera/f2: He said the secret was a carrot from my garden. The next morning all my carrots were gone.
+Klara/f1: Poor you! So nobody knows the truth?
+Vera/f2: Come here. Speak quietly. I’ll tell you, but you mustn’t say anything to anybody.
+Klara/f1: I’m listening.
+Vera/f2: I buy it in a shop.
+? What did Vera say to Klara’s mother? | that there was chocolate in the soup | that there was a carrot in it | that she bought it | Co Vera řekla Klářině mamince? | You hear: “I said there was chocolate in it.” | Uslyšíš, že jí řekla o čokoládě.
+? Who did the mother speak to? | a cook on the radio | her brother | people in a pub | S kým maminka mluvila? | You hear: “She even spoke to a cook on the radio.” | Uslyšíš, že mluvila s kuchařem v rádiu.
+? Why doesn’t Vera tell people? | They can’t keep a secret. | She has forgotten it. | It is in another language. | Proč to Vera lidem neřekne? | You hear: “your mother can’t keep a secret”. | Uslyšíš, že maminka neumí udržet tajemství.
+? What happened to the carrots? | People took them. | A rabbit ate them. | They froze. | Co se stalo s mrkvemi? | You hear: “The next morning all my carrots were gone.” | Uslyšíš, že druhý den ráno byly pryč.
+? What is the secret? | The soup is from a shop. | There is a carrot in it. | There is no secret soup. | Jaké je to tajemství? | You hear: “I buy it in a shop.” | Uslyšíš, že polévku kupuje v obchodě.
+w keep a secret | not tell anybody | Can you keep a secret? | udržet tajemství
+w tell a lie | say something that isn’t true | He told a lie. | zalhat
+w not say a word | say nothing | She didn’t say a word. | neříct ani slovo
+w quietly | with little noise | Speak quietly, please. | potichu
+w promise | say that you will really do it | I promise to help. | slíbit
+ask: Tell a friend a small secret, true or not. Can he or she tell the difference?
+
+# listen-chef-b1 | B1 | False friends | My sympathetic chef | Můj „sympatický šéf“ | A Czech man in London mixes up some words, with funny results.
+before: Which English word looks Czech but means something else?
+Beth/f1: How is your new job in the bank, Radek?
+Radek/m1: Great! My chef is very sympathetic.
+Beth/f1: There’s a chef in your bank? Do you have a restaurant there?
+Radek/m1: No, I mean the woman who leads our team.
+Beth/f1: Ah, your boss! And why was she sympathetic? Did something bad happen to you?
+Radek/m1: No, nothing. She’s just nice.
+Beth/f1: Then she’s nice, or friendly. Sympathetic is when you’re sad and somebody understands you.
+Radek/m1: Oh. That’s why she looked so surprised. I told her, “You are my sympathetic chef.”
+Beth/f1: I hope she laughed!
+Radek/m1: She did, eventually. I mean, perhaps she did. I don’t know.
+Beth/f1: Eventually means in the end, Radek. Did she laugh or not?
+Radek/m1: In the end, yes, she did! And now she controls me every day.
+Beth/f1: She controls you? That sounds terrible!
+Radek/m1: No, no. She looks at my work and says if it’s good.
+Beth/f1: She checks your work. Good. Now you’re safe.
+Radek/m1: Thank you. One more question. In the shop I asked for bread without preservatives. Was that right?
+Beth/f1: Yes! That one was perfect.
+? Where does Radek work? | in a bank | in a restaurant | in a shop | Kde Radek pracuje? | You hear: “How is your new job in the bank, Radek?” | Uslyšíš, že má novou práci v bance.
+? Who did he call “my chef”? | his boss | a cook | his friend Beth | O kom řekl „my chef“? | You hear: “I mean the woman who leads our team.” | Uslyšíš, že myslí ženu, která vede jejich tým.
+? What does sympathetic mean? | She understands you when you are sad. | She is nice and funny. | She is good-looking. | Co znamená sympathetic? | You hear: “Sympathetic is when you’re sad and somebody understands you.” | Uslyšíš, že sympathetic je člověk, který má pochopení, když je ti smutno.
+? Did the boss laugh? | Yes, in the end. | No, she was angry. | He doesn’t remember. | Zasmála se šéfová? | You hear: “In the end, yes, she did!” | Uslyšíš, že nakonec ano.
+? What does the boss do every day? | She checks his work. | She cooks for him. | She drives him home. | Co dělá šéfová každý den? | You hear: “She checks your work.” | Uslyšíš, že kontroluje jeho práci.
+? Which word did Radek use well? | preservatives | controls | chef | Které slovo použil Radek správně? | He asked for bread without preservatives, and Beth says: “That one was perfect.” | Chtěl chleba bez konzervantů a Beth řekne „That one was perfect“.
+w chef | a professional cook | The chef came out of the kitchen. | šéfkuchař
+w boss | the person who leads you at work | My boss is on holiday. | šéf
+w sympathetic | kind to somebody who has a problem | She was sympathetic when I was ill. | soucitný, chápavý
+w eventually | in the end, after some time | We eventually found it. | nakonec
+w check | look if something is right | Check your answers. | zkontrolovat
+w preservative | it keeps food fresh for longer | This bread has no preservatives. | konzervant
+ask: Explain three false friends to a friend. Say what people think and what the word really means.

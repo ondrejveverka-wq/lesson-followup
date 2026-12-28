@@ -1164,6 +1164,2610 @@ const ADD = {
    }
   ]
  },
+ "make-do-home-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Make or do",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "make or do"
+  ],
+  "title": "At home: make or do?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "I {make|do|doing} my bed every morning."
+   },
+   {
+    "text": "Who {does|makes|make} the washing-up in your family?"
+   },
+   {
+    "text": "Please don’t {make|do|making} so much noise."
+   },
+   {
+    "text": "We {do|make|makes} the shopping on Fridays."
+   },
+   {
+    "text": "Dad is {making|doing|make} dinner."
+   }
+  ]
+ },
+ "make-do-phrases-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Make or do",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "make or do"
+  ],
+  "title": "Phrases with make and do",
+  "description": "Choose the phrase that fits.",
+  "instructions": "Choose the phrase that fits.",
+  "items": [
+   {
+    "q": "I can’t decide. You have to ___.",
+    "options": [
+     "make a decision",
+     "do a decision",
+     "make a decide"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Could you ___ and close the window?",
+    "options": [
+     "do me a favour",
+     "make me a favour",
+     "do me a favourite"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Everybody ___ sometimes. Try again.",
+    "options": [
+     "makes mistakes",
+     "does mistakes",
+     "makes mistaken"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Just ___. Nobody is perfect.",
+    "options": [
+     "do your best",
+     "make your best",
+     "do your better"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She ___ by selling old books.",
+    "options": [
+     "makes money",
+     "does money",
+     "makes a money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Smoking ___ to your lungs.",
+    "options": [
+     "does harm",
+     "makes harm",
+     "does harmful"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "make-do-work-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Make or do",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "make or do"
+  ],
+  "title": "At work: the right form of make or do",
+  "description": "Write make or do in the right form.",
+  "instructions": "Write make or do in the right form.",
+  "items": [
+   {
+    "text": "We ___ a lot of business with Austria last year.",
+    "answer": [
+     "did"
+    ]
+   },
+   {
+    "text": "Have you ___ the phone call yet?",
+    "answer": [
+     "made"
+    ]
+   },
+   {
+    "text": "He is ___ research on bees.",
+    "answer": [
+     "doing"
+    ]
+   },
+   {
+    "text": "The company ___ a big profit in 2025.",
+    "answer": [
+     "made"
+    ]
+   },
+   {
+    "text": "Please ___ sure that the door is locked.",
+    "answer": [
+     "make"
+    ]
+   },
+   {
+    "text": "They ___ nothing all afternoon. They just sat there.",
+    "answer": [
+     "did"
+    ]
+   }
+  ]
+ },
+ "make-do-build-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Make or do",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "make or do"
+  ],
+  "title": "Build sentences with make and do",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "Have you done your homework yet?",
+    "hint": "Už sis udělal domácí úkol?"
+   },
+   {
+    "text": "We made friends with our new neighbours.",
+    "hint": "Spřátelili jsme se s novými sousedy."
+   },
+   {
+    "text": "I have to do the ironing tonight.",
+    "alt": [
+     "Tonight I have to do the ironing."
+    ],
+    "hint": "Dnes večer musím žehlit."
+   },
+   {
+    "text": "She made me an interesting offer.",
+    "hint": "Dala mi zajímavou nabídku."
+   },
+   {
+    "text": "What are you doing with that knife?",
+    "hint": "Co to děláš s tím nožem?"
+   }
+  ]
+ },
+ "make-do-odd-circle": {
+  "type": "circle",
+  "level": "B2",
+  "pack": "Make or do",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "make or do"
+  ],
+  "title": "Harder phrases: make or do?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "This medicine will {do|make|give} you good."
+   },
+   {
+    "text": "Don’t {make|do|play} fun of him."
+   },
+   {
+    "text": "I can’t {make|do|get} sense of these instructions."
+   },
+   {
+    "text": "I’m nearly finished. I just need to {do|make|work} my hair."
+   },
+   {
+    "text": "Let’s {make|do|build} the most of the sunny weather."
+   }
+  ]
+ },
+ "pperf-form-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Past perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect"
+  ],
+  "title": "What happened first?",
+  "description": "Tap the right form.",
+  "instructions": "Tap the right form.",
+  "items": [
+   {
+    "text": "When we got to the cinema, the film {had started|has started|was start}."
+   },
+   {
+    "text": "I couldn’t pay because I {had left|have left|leaving} my card at home."
+   },
+   {
+    "text": "She wasn’t hungry. She {had already eaten|has already eaten|already eating}."
+   },
+   {
+    "text": "The street was white because it {had snowed|has snowed|snows} all night."
+   },
+   {
+    "text": "He {had never flown|has never flown|never fly} before that trip."
+   }
+  ]
+ },
+ "pperf-first-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Past perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect"
+  ],
+  "title": "Two actions: which came first?",
+  "description": "Read the sentence and choose what is true.",
+  "instructions": "Read the sentence and choose what is true.",
+  "items": [
+   {
+    "q": "When I came home, Dad had cooked dinner.",
+    "options": [
+     "The dinner was ready.",
+     "Dad started to cook when I came.",
+     "I cooked the dinner."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When I came home, Dad cooked dinner.",
+    "options": [
+     "Dad started to cook after I came.",
+     "The dinner was ready.",
+     "Dad was asleep."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The train had left when we arrived.",
+    "options": [
+     "We missed the train.",
+     "We caught the train.",
+     "The train was late."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She was tired because she had driven all day.",
+    "options": [
+     "First she drove.",
+     "First she was tired.",
+     "She was driving and sleeping."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They had known each other for years before they got married.",
+    "options": [
+     "They were friends or partners for a long time first.",
+     "They met at their wedding.",
+     "They got married twice."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pperf-gap-b1": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Past perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect"
+  ],
+  "title": "Write had and the third form",
+  "description": "Use the verb in brackets.",
+  "instructions": "Use the verb in brackets.",
+  "items": [
+   {
+    "text": "We were late, and all the good seats ___ (go).",
+    "answer": [
+     "had gone",
+     "’d gone",
+     "'d gone"
+    ]
+   },
+   {
+    "text": "I recognised her because I ___ (see) her photo.",
+    "answer": [
+     "had seen",
+     "’d seen",
+     "'d seen"
+    ]
+   },
+   {
+    "text": "He was nervous. He ___ (never / speak) in public before.",
+    "answer": [
+     "had never spoken",
+     "’d never spoken",
+     "'d never spoken"
+    ]
+   },
+   {
+    "text": "The kitchen was a mess because the children ___ (make) pancakes.",
+    "answer": [
+     "had made",
+     "had been making"
+    ]
+   },
+   {
+    "text": "___ you been to Rome before that summer?",
+    "answer": [
+     "Had"
+    ]
+   }
+  ]
+ },
+ "pperf-join-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "Past perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect"
+  ],
+  "title": "Join the two sentences",
+  "description": "Use the past perfect for the action that happened first.",
+  "instructions": "Use the past perfect for the action that happened first.",
+  "items": [
+   {
+    "prompt": "The rain stopped. Then we went out. (We went out after …)",
+    "answer": [
+     "We went out after the rain had stopped.",
+     "We went out after the rain stopped."
+    ]
+   },
+   {
+    "prompt": "I lost my ticket. I couldn’t get in. (I couldn’t get in because …)",
+    "answer": [
+     "I couldn’t get in because I had lost my ticket.",
+     "I couldn't get in because I had lost my ticket.",
+     "I couldn’t get in because I’d lost my ticket.",
+     "I couldn't get in because I'd lost my ticket."
+    ]
+   },
+   {
+    "prompt": "They ate everything. Then I arrived. (When I arrived, …)",
+    "answer": [
+     "When I arrived, they had eaten everything.",
+     "When I arrived they had eaten everything.",
+     "When I arrived, they’d eaten everything.",
+     "When I arrived, they'd eaten everything.",
+     "When I arrived, they had already eaten everything."
+    ]
+   },
+   {
+    "prompt": "She read the book. Then she saw the film. (Before she saw the film, …)",
+    "answer": [
+     "Before she saw the film, she had read the book.",
+     "Before she saw the film she had read the book.",
+     "Before she saw the film, she’d read the book.",
+     "Before she saw the film, she'd read the book.",
+     "Before she saw the film, she read the book."
+    ]
+   },
+   {
+    "prompt": "We didn’t book a table. We had to wait. (We had to wait because …)",
+    "answer": [
+     "We had to wait because we hadn’t booked a table.",
+     "We had to wait because we hadn't booked a table.",
+     "We had to wait because we had not booked a table."
+    ]
+   }
+  ]
+ },
+ "pperf-mistakes-circle": {
+  "type": "circle",
+  "level": "B2",
+  "pack": "Past perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect"
+  ],
+  "title": "Do I need had here?",
+  "description": "Tap the right form.",
+  "instructions": "Tap the right form.",
+  "items": [
+   {
+    "text": "By the time I woke up, my flight {had left|has left|leaves}."
+   },
+   {
+    "text": "I {met|had met|have met} Jana yesterday and we had a coffee."
+   },
+   {
+    "text": "He said that he {had never been|has never been|never was being} so happy in his life until that day."
+   },
+   {
+    "text": "We {had only just sat|have only just sat|only just sitting} down when the waiter came."
+   },
+   {
+    "text": "How many countries {had she visited|has she visited|she had visited} before she turned twenty?"
+   }
+  ]
+ },
+ "rel-people-things-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Relative clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "relative clauses"
+  ],
+  "title": "who for people, which for things",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "The man {who|which|what} lives next door is a pilot."
+   },
+   {
+    "text": "This is the bus {which|who|where} goes to the zoo."
+   },
+   {
+    "text": "I know a girl {who|which|whose} speaks five languages."
+   },
+   {
+    "text": "Where is the key {that|what|who} opens this door?"
+   },
+   {
+    "text": "The people {who|which|what} work here are friendly."
+   }
+  ]
+ },
+ "rel-leave-out-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Relative clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "relative clauses"
+  ],
+  "title": "Can I leave it out?",
+  "description": "Which sentence is correct?",
+  "instructions": "Which sentence is correct?",
+  "items": [
+   {
+    "q": "Which sentence is correct? (the film)",
+    "options": [
+     "The film we saw was too long.",
+     "The film what we saw was too long.",
+     "The film who we saw was too long."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which sentence is correct? (the woman)",
+    "options": [
+     "The woman who called you is my boss.",
+     "The woman called you is my boss.",
+     "The woman which called you is my boss."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which sentence is correct? (the shoes)",
+    "options": [
+     "The shoes I bought are too small.",
+     "The shoes I bought them are too small.",
+     "The shoes what I bought are too small."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which sentence is correct? (the dog)",
+    "options": [
+     "This is the dog that bit me.",
+     "This is the dog bit me.",
+     "This is the dog what bit me."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which sentence is correct? (the friend)",
+    "options": [
+     "The friend I talked to is a lawyer.",
+     "The friend I talked is a lawyer.",
+     "The friend I talked to him is a lawyer."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "rel-join-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Relative clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "relative clauses"
+  ],
+  "title": "Make one sentence",
+  "description": "Join the sentences with who, which, where or whose. Do not use that.",
+  "instructions": "Join the sentences with who, which, where or whose. Do not use that.",
+  "items": [
+   {
+    "prompt": "I have a friend. She collects maps.",
+    "answer": [
+     "I have a friend who collects maps."
+    ]
+   },
+   {
+    "prompt": "This is the hotel. We stayed there.",
+    "answer": [
+     "This is the hotel where we stayed.",
+     "This is the hotel which we stayed in.",
+     "This is the hotel which we stayed at."
+    ]
+   },
+   {
+    "prompt": "I met a man. His son plays for Sparta.",
+    "answer": [
+     "I met a man whose son plays for Sparta."
+    ]
+   },
+   {
+    "prompt": "She has a car. It uses very little petrol.",
+    "answer": [
+     "She has a car which uses very little petrol."
+    ]
+   },
+   {
+    "prompt": "That’s the teacher. She helped me.",
+    "answer": [
+     "That’s the teacher who helped me.",
+     "That's the teacher who helped me.",
+     "That is the teacher who helped me."
+    ]
+   }
+  ]
+ },
+ "rel-commas-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Relative clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "relative clauses"
+  ],
+  "title": "With commas or without?",
+  "description": "Think: is it extra information?",
+  "instructions": "Think: is it extra information?",
+  "items": [
+   {
+    "q": "My mother, ___ is sixty, runs marathons.",
+    "options": [
+     "who",
+     "that",
+     "which"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He was late again, ___ made everybody angry.",
+    "options": [
+     "which",
+     "what",
+     "that"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which sentence says that I have only one brother?",
+    "options": [
+     "My brother, who lives in Oslo, is a cook.",
+     "My brother who lives in Oslo is a cook.",
+     "My brothers who live in Oslo are cooks."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Prague Castle, ___ we visited on Monday, was full of people.",
+    "options": [
+     "which",
+     "that",
+     "where"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The students, all of ___ passed, had a party.",
+    "options": [
+     "whom",
+     "who",
+     "them"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "rel-build-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Relative clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "relative clauses"
+  ],
+  "title": "Build sentences with who, which and where",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "This is the café where we first met.",
+    "alt": [
+     "This is the café where we met first."
+    ],
+    "hint": "Tohle je kavárna, kde jsme se poprvé potkali."
+   },
+   {
+    "text": "Do you know anybody who can fix a bike?",
+    "hint": "Znáš někoho, kdo umí opravit kolo?"
+   },
+   {
+    "text": "The book which I ordered has not arrived.",
+    "hint": "Kniha, kterou jsem objednal, nedorazila."
+   },
+   {
+    "text": "That is the boy whose bike was stolen.",
+    "hint": "To je ten kluk, kterému ukradli kolo."
+   },
+   {
+    "text": "I like people who make me laugh.",
+    "hint": "Mám rád lidi, kteří mě rozesmějí."
+   }
+  ]
+ },
+ "so-such-a-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "So, such, too, enough",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "so, such, too, enough"
+  ],
+  "title": "so nice, such a nice day",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "It was {such a|so|so a} good film!"
+   },
+   {
+    "text": "The film was {so|such|such a} good!"
+   },
+   {
+    "text": "They are {such|such a|so} nice people."
+   },
+   {
+    "text": "He speaks {so|such|such a} fast."
+   },
+   {
+    "text": "We had {such|such a|so} bad weather in July."
+   }
+  ]
+ },
+ "too-very-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "So, such, too, enough",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "so, such, too, enough"
+  ],
+  "title": "too or very?",
+  "description": "Too means there is a problem.",
+  "instructions": "Too means there is a problem.",
+  "items": [
+   {
+    "q": "The soup is ___ hot. I can’t eat it.",
+    "options": [
+     "too",
+     "very much",
+     "enough"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This coffee is ___ good. Thank you!",
+    "options": [
+     "very",
+     "enough",
+     "too much"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There are ___ people in here. Let’s go.",
+    "options": [
+     "too many",
+     "too much",
+     "too"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You put ___ salt in it.",
+    "options": [
+     "too much",
+     "too many",
+     "too"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m ___ tired to cook.",
+    "options": [
+     "too",
+     "very",
+     "enough"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "enough-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "So, such, too, enough",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "so, such, too, enough"
+  ],
+  "title": "Where does enough go?",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "She is old enough to drive.",
+    "hint": "Je dost stará na to, aby řídila."
+   },
+   {
+    "text": "We don’t have enough chairs for everybody.",
+    "hint": "Nemáme dost židlí pro všechny."
+   },
+   {
+    "text": "You are not running fast enough.",
+    "hint": "Neběžíš dost rychle."
+   },
+   {
+    "text": "This box is too heavy for me to carry.",
+    "hint": "Tahle krabice je na mě moc těžká, neunesu ji."
+   },
+   {
+    "text": "Is the water warm enough to swim?",
+    "hint": "Je voda dost teplá na koupání?"
+   }
+  ]
+ },
+ "so-that-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "So, such, too, enough",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "so, such, too, enough"
+  ],
+  "title": "so … that, such … that",
+  "description": "Write so, such, too or enough.",
+  "instructions": "Write so, such, too or enough.",
+  "items": [
+   {
+    "text": "It was ___ cold that the lake froze.",
+    "answer": [
+     "so"
+    ]
+   },
+   {
+    "text": "It was ___ a cold night that the lake froze.",
+    "answer": [
+     "such"
+    ]
+   },
+   {
+    "text": "He isn’t tall ___ to reach the shelf.",
+    "answer": [
+     "enough"
+    ]
+   },
+   {
+    "text": "The box was ___ heavy to lift.",
+    "answer": [
+     "too"
+    ]
+   },
+   {
+    "text": "There were ___ many people that we couldn’t see anything.",
+    "answer": [
+     "so"
+    ]
+   }
+  ]
+ },
+ "too-enough-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "So, such, too, enough",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "so, such, too, enough"
+  ],
+  "title": "Say it with enough or too",
+  "description": "Keep the meaning. Start with the words in brackets.",
+  "instructions": "Keep the meaning. Start with the words in brackets.",
+  "items": [
+   {
+    "prompt": "He is too young to vote. (He isn’t old …)",
+    "answer": [
+     "He isn’t old enough to vote.",
+     "He isn't old enough to vote.",
+     "He isn’t old enough.",
+     "He isn't old enough."
+    ]
+   },
+   {
+    "prompt": "The room isn’t big enough. (The room is too …)",
+    "answer": [
+     "The room is too small."
+    ]
+   },
+   {
+    "prompt": "The tea is too hot to drink. (The tea isn’t cool …)",
+    "answer": [
+     "The tea isn’t cool enough to drink.",
+     "The tea isn't cool enough to drink."
+    ]
+   },
+   {
+    "prompt": "This bag isn’t strong enough. (This bag is too …)",
+    "answer": [
+     "This bag is too weak."
+    ]
+   },
+   {
+    "prompt": "I’m too tired to go out. (I’m so tired that I …)",
+    "answer": [
+     "I’m so tired that I can’t go out.",
+     "I'm so tired that I can't go out.",
+     "I’m so tired that I cannot go out.",
+     "I'm so tired that I cannot go out."
+    ]
+   }
+  ]
+ },
+ "so-such-mix-circle": {
+  "type": "circle",
+  "level": "B2",
+  "pack": "So, such, too, enough",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "so, such, too, enough"
+  ],
+  "title": "so much, so few, such a lot",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I have {so much|so many|such} work this week."
+   },
+   {
+    "text": "There were {so few|so little|such few} guests that we went home early."
+   },
+   {
+    "text": "We had {such a lot of|so a lot of|so lot of} fun."
+   },
+   {
+    "text": "It isn’t {warm enough|enough warm|too enough warm} to eat outside."
+   },
+   {
+    "text": "That was {far too|so too|enough too} expensive."
+   }
+  ]
+ },
+ "wish-now-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Wishes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "wishes"
+  ],
+  "title": "I wish I had more time",
+  "description": "A wish about now takes a past form.",
+  "instructions": "A wish about now takes a past form.",
+  "items": [
+   {
+    "text": "I wish I {had|have|having} more time."
+   },
+   {
+    "text": "I wish it {wasn’t|isn’t|not} so cold today."
+   },
+   {
+    "text": "She wishes she {could|can|will} play the piano."
+   },
+   {
+    "text": "I wish you {lived|live|living} nearer."
+   },
+   {
+    "text": "We wish we {knew|know|known} the answer."
+   }
+  ]
+ },
+ "wish-past-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Wishes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "wishes"
+  ],
+  "title": "I wish I had listened",
+  "description": "A regret about the past: had + third form.",
+  "instructions": "A regret about the past: had + third form.",
+  "items": [
+   {
+    "text": "I failed the test. I wish I ___ (study) harder.",
+    "answer": [
+     "had studied",
+     "’d studied",
+     "'d studied"
+    ]
+   },
+   {
+    "text": "I wish I ___ (not / say) that. She was very upset.",
+    "answer": [
+     "hadn’t said",
+     "hadn't said",
+     "had not said"
+    ]
+   },
+   {
+    "text": "He wishes he ___ (buy) the house when it was cheap.",
+    "answer": [
+     "had bought",
+     "’d bought",
+     "'d bought"
+    ]
+   },
+   {
+    "text": "If only we ___ (leave) earlier! We missed the start.",
+    "answer": [
+     "had left",
+     "’d left",
+     "'d left"
+    ]
+   },
+   {
+    "text": "I wish you ___ (tell) me before the party.",
+    "answer": [
+     "had told",
+     "’d told",
+     "'d told"
+    ]
+   }
+  ]
+ },
+ "wish-would-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Wishes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "wishes"
+  ],
+  "title": "I wish you would stop",
+  "description": "Would is for annoying habits of other people and things.",
+  "instructions": "Would is for annoying habits of other people and things.",
+  "items": [
+   {
+    "q": "I wish it ___. We want to go out.",
+    "options": [
+     "would stop raining",
+     "will stop raining",
+     "stops raining"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I wish you ___ your dirty cups on my desk.",
+    "options": [
+     "wouldn’t leave",
+     "don’t leave",
+     "won’t leave"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I wish I ___ taller.",
+    "options": [
+     "were",
+     "would be",
+     "am"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She wishes her neighbours ___ so loud.",
+    "options": [
+     "weren’t",
+     "aren’t",
+     "won’t be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I hope you ___ a good trip tomorrow.",
+    "options": [
+     "have",
+     "had",
+     "would have"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wish-rewrite-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "Wishes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "wishes"
+  ],
+  "title": "Turn the fact into a wish",
+  "description": "Start with I wish.",
+  "instructions": "Start with I wish.",
+  "items": [
+   {
+    "prompt": "I don’t have a garden.",
+    "answer": [
+     "I wish I had a garden."
+    ]
+   },
+   {
+    "prompt": "I can’t sing.",
+    "answer": [
+     "I wish I could sing."
+    ]
+   },
+   {
+    "prompt": "I ate too much.",
+    "answer": [
+     "I wish I hadn’t eaten so much.",
+     "I wish I hadn't eaten so much.",
+     "I wish I had not eaten so much.",
+     "I wish I hadn’t eaten too much.",
+     "I wish I hadn't eaten too much.",
+     "I wish I had not eaten too much."
+    ]
+   },
+   {
+    "prompt": "I didn’t bring an umbrella.",
+    "answer": [
+     "I wish I had brought an umbrella.",
+     "I wish I’d brought an umbrella.",
+     "I wish I'd brought an umbrella."
+    ]
+   },
+   {
+    "prompt": "I have to work tomorrow.",
+    "answer": [
+     "I wish I didn’t have to work tomorrow.",
+     "I wish I didn't have to work tomorrow.",
+     "I wish I did not have to work tomorrow."
+    ]
+   }
+  ]
+ },
+ "wish-build-order": {
+  "type": "order",
+  "level": "B2",
+  "pack": "Wishes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "wishes"
+  ],
+  "title": "Build the wish",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "I wish I had taken your advice.",
+    "hint": "Kéž bych byl dal na tvoji radu."
+   },
+   {
+    "text": "If only I could remember her name!",
+    "hint": "Kdybych si jen vzpomněl na její jméno!"
+   },
+   {
+    "text": "He wishes he didn’t have so many meetings.",
+    "hint": "Přál by si nemít tolik schůzek."
+   },
+   {
+    "text": "You had better call her tonight.",
+    "hint": "Měl bys jí dnes večer raději zavolat."
+   },
+   {
+    "text": "It’s time we went home.",
+    "hint": "Je čas jít domů."
+   }
+  ]
+ },
+ "wish-hope-circle": {
+  "type": "circle",
+  "level": "B2",
+  "pack": "Wishes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "wishes"
+  ],
+  "title": "wish or hope?",
+  "description": "Hope is for things that are possible.",
+  "instructions": "Hope is for things that are possible.",
+  "items": [
+   {
+    "text": "I {hope|wish|hoping} you feel better soon."
+   },
+   {
+    "text": "I {wish|hope|want} I were on holiday now."
+   },
+   {
+    "text": "I {hope|wish|want} you have a great birthday."
+   },
+   {
+    "text": "I {wish|hope|like} I had known earlier."
+   },
+   {
+    "text": "They {wished|hoped|wanted} us a safe journey."
+   }
+  ]
+ },
+ "there-it-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "There is, there are",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "there is, there are"
+  ],
+  "title": "there is or it is?",
+  "description": "There is something new. Then we talk about it.",
+  "instructions": "There is something new. Then we talk about it.",
+  "items": [
+   {
+    "text": "{There is|It is|They are} a letter for you."
+   },
+   {
+    "text": "Look at this letter. {It is|There is|There are} from Italy."
+   },
+   {
+    "text": "{There are|They are|It is} three cafés in our street."
+   },
+   {
+    "text": "I like those cafés. {They are|There are|There is} cheap."
+   },
+   {
+    "text": "{Is there|Is it|Are there} a bank near here?"
+   }
+  ]
+ },
+ "there-answers-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "There is, there are",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "there is, there are"
+  ],
+  "title": "Short answers: Yes, there is",
+  "description": "Choose the right answer.",
+  "instructions": "Choose the right answer.",
+  "items": [
+   {
+    "q": "Is there a lift in this hotel?",
+    "options": [
+     "Yes, there is.",
+     "Yes, it is.",
+     "Yes, there’s."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Are there any eggs in the fridge?",
+    "options": [
+     "No, there aren’t.",
+     "No, they aren’t.",
+     "No, there isn’t."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is there any milk?",
+    "options": [
+     "Yes, there is.",
+     "Yes, there are.",
+     "Yes, it has."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Were there many people at the concert?",
+    "options": [
+     "Yes, there were.",
+     "Yes, there was.",
+     "Yes, they was."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many chairs are there?",
+    "options": [
+     "There are six.",
+     "They are six.",
+     "There is six."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "there-past-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "There is, there are",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "there is, there are"
+  ],
+  "title": "There was, there were, there will be",
+  "description": "Write was, were or will be.",
+  "instructions": "Write was, were or will be.",
+  "items": [
+   {
+    "text": "There ___ a cinema here when I was young.",
+    "answer": [
+     "was"
+    ]
+   },
+   {
+    "text": "There ___ two accidents on this road last week.",
+    "answer": [
+     "were"
+    ]
+   },
+   {
+    "text": "There ___ a party next Friday.",
+    "answer": [
+     "will be",
+     "’ll be",
+     "'ll be",
+     "is"
+    ]
+   },
+   {
+    "text": "There ___ no snow last winter.",
+    "answer": [
+     "was"
+    ]
+   },
+   {
+    "text": "There ___ a lot of children in the park yesterday.",
+    "answer": [
+     "were"
+    ]
+   }
+  ]
+ },
+ "there-order": {
+  "type": "order",
+  "level": "A2",
+  "pack": "There is, there are",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "there is, there are"
+  ],
+  "title": "Build sentences with there",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "There is a cat on the roof.",
+    "alt": [
+     "On the roof there is a cat."
+    ],
+    "hint": "Na střeše je kočka."
+   },
+   {
+    "text": "Are there any good restaurants near here?",
+    "hint": "Jsou tady poblízku nějaké dobré restaurace?"
+   },
+   {
+    "text": "There isn’t any bread left.",
+    "hint": "Už nezbyl žádný chleba."
+   },
+   {
+    "text": "How many rooms are there in your flat?",
+    "hint": "Kolik pokojů je ve vašem bytě?"
+   },
+   {
+    "text": "There were no taxis at the station.",
+    "alt": [
+     "At the station there were no taxis."
+    ],
+    "hint": "Na nádraží nebyly žádné taxíky."
+   }
+  ]
+ },
+ "there-fix-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "There is, there are",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "there is, there are"
+  ],
+  "title": "Fix the sentence",
+  "description": "There is one mistake. Write the whole sentence.",
+  "instructions": "There is one mistake. Write the whole sentence.",
+  "items": [
+   {
+    "prompt": "On the table is a book. (Start with There …)",
+    "answer": [
+     "There is a book on the table.",
+     "There’s a book on the table.",
+     "There's a book on the table."
+    ]
+   },
+   {
+    "prompt": "There is five people in the car.",
+    "answer": [
+     "There are five people in the car."
+    ]
+   },
+   {
+    "prompt": "There are a problem.",
+    "answer": [
+     "There is a problem.",
+     "There’s a problem.",
+     "There's a problem."
+    ]
+   },
+   {
+    "prompt": "It is a lot of traffic today.",
+    "answer": [
+     "There is a lot of traffic today.",
+     "There’s a lot of traffic today.",
+     "There's a lot of traffic today."
+    ]
+   },
+   {
+    "prompt": "Is there any shops here?",
+    "answer": [
+     "Are there any shops here?"
+    ]
+   }
+  ]
+ },
+ "there-some-any-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "There is, there are",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "there is, there are"
+  ],
+  "title": "There isn’t any, there are some",
+  "description": "Write a, some, any or no.",
+  "instructions": "Write a, some, any or no.",
+  "items": [
+   {
+    "text": "There aren’t ___ biscuits left.",
+    "answer": [
+     "any"
+    ]
+   },
+   {
+    "text": "There is ___ milk in the fridge. You can have it.",
+    "answer": [
+     "some"
+    ]
+   },
+   {
+    "text": "Is there ___ post office in this village?",
+    "answer": [
+     "a"
+    ]
+   },
+   {
+    "text": "There is ___ hot water. The shower is cold!",
+    "answer": [
+     "no"
+    ]
+   },
+   {
+    "text": "Are there ___ questions?",
+    "answer": [
+     "any"
+    ]
+   }
+  ]
+ },
+ "cause-who-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Have something done",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have something done"
+  ],
+  "title": "Who did it?",
+  "description": "Read the sentence. Who does the work?",
+  "instructions": "Read the sentence. Who does the work?",
+  "items": [
+   {
+    "q": "I had my car washed.",
+    "options": [
+     "Somebody else washed it.",
+     "I washed it.",
+     "Nobody washed it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I had washed my car.",
+    "options": [
+     "I washed it.",
+     "Somebody else washed it.",
+     "My car washed me."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She is having her kitchen painted.",
+    "options": [
+     "Painters are working there.",
+     "She is painting it.",
+     "It was painted last year."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He cuts his own hair.",
+    "options": [
+     "He does it himself.",
+     "A hairdresser does it.",
+     "He has long hair."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We’re going to have the roof repaired.",
+    "options": [
+     "A company will come and do it.",
+     "We will climb up and do it.",
+     "The roof is new."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "cause-form-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Have something done",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have something done"
+  ],
+  "title": "The right form",
+  "description": "Tap the right form.",
+  "instructions": "Tap the right form.",
+  "items": [
+   {
+    "text": "I need to have my eyes {tested|test|testing}."
+   },
+   {
+    "text": "We {had|did|were} our photo taken at the wedding."
+   },
+   {
+    "text": "Where do you {have|has|having} your hair cut?"
+   },
+   {
+    "text": "She had her phone {repaired|to repair|repairing} in town."
+   },
+   {
+    "text": "He {didn’t have|hadn’t|not had} his suit cleaned in time."
+   }
+  ]
+ },
+ "cause-order-b1": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Have something done",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have something done"
+  ],
+  "title": "Build it: have + thing + done",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "I have my teeth checked twice a year.",
+    "alt": [
+     "Twice a year I have my teeth checked."
+    ],
+    "hint": "Dvakrát ročně si nechávám zkontrolovat zuby."
+   },
+   {
+    "text": "Did you have the car repaired?",
+    "hint": "Nechal sis opravit auto?"
+   },
+   {
+    "text": "We are having a new kitchen put in.",
+    "hint": "Necháváme si udělat novou kuchyň."
+   },
+   {
+    "text": "She wants to have her ears pierced.",
+    "hint": "Chce si nechat propíchnout uši."
+   },
+   {
+    "text": "You should have that tooth looked at.",
+    "hint": "Měl by sis nechat na ten zub podívat."
+   }
+  ]
+ },
+ "cause-tenses-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Have something done",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have something done"
+  ],
+  "title": "have, had, having, has had",
+  "description": "Write have in the right form.",
+  "instructions": "Write have in the right form.",
+  "items": [
+   {
+    "text": "We ___ our windows cleaned every spring.",
+    "answer": [
+     "have",
+     "get"
+    ]
+   },
+   {
+    "text": "Yesterday I ___ my passport photo taken.",
+    "answer": [
+     "had",
+     "got"
+    ]
+   },
+   {
+    "text": "They are ___ their garden redesigned at the moment.",
+    "answer": [
+     "having",
+     "getting"
+    ]
+   },
+   {
+    "text": "I will ___ the report translated by Monday.",
+    "answer": [
+     "have",
+     "get"
+    ]
+   },
+   {
+    "text": "She has just ___ her nails done.",
+    "answer": [
+     "had",
+     "got",
+     "gotten"
+    ]
+   }
+  ]
+ },
+ "cause-rewrite-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "Have something done",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have something done"
+  ],
+  "title": "Somebody did it for me",
+  "description": "Write the sentence with have. Do not say who did it.",
+  "instructions": "Write the sentence with have. Do not say who did it.",
+  "items": [
+   {
+    "prompt": "A mechanic checked my car. (I …)",
+    "answer": [
+     "I had my car checked."
+    ]
+   },
+   {
+    "prompt": "Somebody is painting our house. (We …)",
+    "answer": [
+     "We are having our house painted.",
+     "We’re having our house painted.",
+     "We're having our house painted."
+    ]
+   },
+   {
+    "prompt": "A baker will make her wedding cake. (She …)",
+    "answer": [
+     "She will have her wedding cake made.",
+     "She’ll have her wedding cake made.",
+     "She'll have her wedding cake made."
+    ]
+   },
+   {
+    "prompt": "The dentist takes out his tooth tomorrow. (He is going to …)",
+    "answer": [
+     "He is going to have his tooth taken out.",
+     "He’s going to have his tooth taken out.",
+     "He's going to have his tooth taken out.",
+     "He is going to have his tooth taken out tomorrow.",
+     "He’s going to have his tooth taken out tomorrow.",
+     "He's going to have his tooth taken out tomorrow."
+    ]
+   },
+   {
+    "prompt": "Someone delivers our food every Friday. (We …)",
+    "answer": [
+     "We have our food delivered every Friday.",
+     "We have our food delivered."
+    ]
+   }
+  ]
+ },
+ "cause-bad-luck-circle": {
+  "type": "circle",
+  "level": "B2",
+  "pack": "Have something done",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have something done"
+  ],
+  "title": "Bad luck: I had my bike stolen",
+  "description": "The same structure also tells about bad things that happened to us.",
+  "instructions": "The same structure also tells about bad things that happened to us.",
+  "items": [
+   {
+    "text": "He had his wallet {stolen|steal|stealing} on the tram."
+   },
+   {
+    "text": "We {had|have|were} our flight cancelled last night."
+   },
+   {
+    "text": "She got her finger {caught|catch|catching} in the door."
+   },
+   {
+    "text": "Which one is about bad luck? I had {my car damaged|my car repaired|my car washed}."
+   },
+   {
+    "text": "I must {get|make|do} my watch fixed."
+   }
+  ]
+ },
+ "used-form-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "used to"
+  ],
+  "title": "used to or use to?",
+  "description": "Tap the right form.",
+  "instructions": "Tap the right form.",
+  "items": [
+   {
+    "text": "I {used to|use to|am used to} play the violin when I was ten."
+   },
+   {
+    "text": "Did you {use to|used to|using to} have long hair?"
+   },
+   {
+    "text": "We {didn’t use to|didn’t used to|don’t used to} have a car."
+   },
+   {
+    "text": "There {used to be|used to being|use to be} a lake here."
+   },
+   {
+    "text": "She {used to be|is used to be|used to is} very shy."
+   }
+  ]
+ },
+ "used-questions-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "used to"
+  ],
+  "title": "Build sentences about the past",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "Where did you use to live?",
+    "hint": "Kde jsi dřív bydlel?"
+   },
+   {
+    "text": "My dad used to smoke.",
+    "hint": "Táta dřív kouřil."
+   },
+   {
+    "text": "I didn’t use to like olives.",
+    "hint": "Dřív jsem neměl rád olivy."
+   },
+   {
+    "text": "Did there use to be a shop here?",
+    "hint": "Býval tu obchod?"
+   },
+   {
+    "text": "We used to go skiing every winter.",
+    "alt": [
+     "Every winter we used to go skiing."
+    ],
+    "hint": "Každou zimu jsme jezdili lyžovat."
+   }
+  ]
+ },
+ "used-now-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "used to"
+  ],
+  "title": "It was different before",
+  "description": "Write one sentence with used to or didn’t use to.",
+  "instructions": "Write one sentence with used to or didn’t use to.",
+  "items": [
+   {
+    "prompt": "I lived in Plzeň, but now I don’t. (I …)",
+    "answer": [
+     "I used to live in Plzeň.",
+     "I used to live in Plzen."
+    ]
+   },
+   {
+    "prompt": "She doesn’t drink coffee now, but before she did. (She …)",
+    "answer": [
+     "She used to drink coffee."
+    ]
+   },
+   {
+    "prompt": "He cooks now, but before he didn’t. (He …)",
+    "answer": [
+     "He didn’t use to cook.",
+     "He didn't use to cook.",
+     "He did not use to cook.",
+     "He never used to cook."
+    ]
+   },
+   {
+    "prompt": "There was a school here, but now there isn’t. (There …)",
+    "answer": [
+     "There used to be a school here."
+    ]
+   },
+   {
+    "prompt": "Did you have a dog when you were small? (Did you use …)",
+    "answer": [
+     "Did you use to have a dog when you were small?",
+     "Did you use to have a dog?"
+    ]
+   }
+  ]
+ },
+ "used-be-get-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "used to"
+  ],
+  "title": "I’m used to it: write the form",
+  "description": "Be used to and get used to are followed by -ing.",
+  "instructions": "Be used to and get used to are followed by -ing.",
+  "items": [
+   {
+    "text": "I’m used to ___ (get up) at five. It’s easy for me.",
+    "answer": [
+     "getting up"
+    ]
+   },
+   {
+    "text": "I used to ___ (get up) at five. Now I sleep until seven.",
+    "answer": [
+     "get up"
+    ]
+   },
+   {
+    "text": "She can’t get used to ___ (work) at night.",
+    "answer": [
+     "working"
+    ]
+   },
+   {
+    "text": "We’re not used to ___ (eat) so late.",
+    "answer": [
+     "eating"
+    ]
+   },
+   {
+    "text": "You’ll soon get used to ___ (drive) on the left.",
+    "answer": [
+     "driving"
+    ]
+   }
+  ]
+ },
+ "used-meaning-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "used to"
+  ],
+  "title": "What does it mean?",
+  "description": "Read the sentence and choose the meaning.",
+  "instructions": "Read the sentence and choose the meaning.",
+  "items": [
+   {
+    "q": "I used to have a motorbike.",
+    "options": [
+     "I don’t have one now.",
+     "I ride it every day.",
+     "I want to buy one."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m used to noise.",
+    "options": [
+     "Noise is normal for me.",
+     "It was noisy in the past.",
+     "I use noise at work."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom is getting used to his new job.",
+    "options": [
+     "It is slowly becoming normal.",
+     "He has left the job.",
+     "He has done it for years and is bored."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This knife is used to cut bread.",
+    "options": [
+     "It is a knife for bread.",
+     "It cut bread in the past.",
+     "The knife likes bread."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We didn’t use to talk much.",
+    "options": [
+     "We talk more now.",
+     "We never talk now.",
+     "We talked a lot before."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "used-or-past-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "used to"
+  ],
+  "title": "A habit or one event?",
+  "description": "Used to is for repeated habits and long situations, not for one event.",
+  "instructions": "Used to is for repeated habits and long situations, not for one event.",
+  "items": [
+   {
+    "text": "I {went|used to go|use to go} to Paris once, in 2019."
+   },
+   {
+    "text": "We {used to visit|visit|are visiting} our grandma every Sunday when we were kids."
+   },
+   {
+    "text": "He {broke|used to break|use to break} his arm last week."
+   },
+   {
+    "text": "People {used to write|are used to write|write} letters before there were phones."
+   },
+   {
+    "text": "I {lived|used to live|use to live} in Spain for three years."
+   }
+  ]
+ },
+ "used-fix-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "Used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "used to"
+  ],
+  "title": "Fix the mistake",
+  "description": "There is one mistake. Write the whole sentence.",
+  "instructions": "There is one mistake. Write the whole sentence.",
+  "items": [
+   {
+    "prompt": "I am used to get up early.",
+    "answer": [
+     "I am used to getting up early.",
+     "I’m used to getting up early.",
+     "I'm used to getting up early."
+    ]
+   },
+   {
+    "prompt": "Did she used to work here?",
+    "answer": [
+     "Did she use to work here?"
+    ]
+   },
+   {
+    "prompt": "I use to swim every day when I was at school.",
+    "answer": [
+     "I used to swim every day when I was at school."
+    ]
+   },
+   {
+    "prompt": "She can’t get used to live alone.",
+    "answer": [
+     "She can’t get used to living alone.",
+     "She can't get used to living alone.",
+     "She cannot get used to living alone."
+    ]
+   },
+   {
+    "prompt": "He is used to be a teacher, but now he drives a taxi.",
+    "answer": [
+     "He used to be a teacher, but now he drives a taxi."
+    ]
+   }
+  ]
+ },
+ "say-tell-person-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Say, tell, speak, talk",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "say, tell, speak, talk"
+  ],
+  "title": "Is there a person?",
+  "description": "After tell there is a person. After say there isn’t.",
+  "instructions": "After tell there is a person. After say there isn’t.",
+  "items": [
+   {
+    "q": "Please ___ me your name.",
+    "options": [
+     "tell",
+     "say",
+     "speak"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did he ___?",
+    "options": [
+     "say",
+     "tell",
+     "talk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She ___ us a funny story.",
+    "options": [
+     "told",
+     "said",
+     "spoke"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can I ___ to Mr Novák, please?",
+    "options": [
+     "speak",
+     "say",
+     "tell"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He ___ that the shop was closed.",
+    "options": [
+     "said",
+     "told",
+     "talked"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "say-tell-phrases-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Say, tell, speak, talk",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "say, tell, speak, talk"
+  ],
+  "title": "Phrases: say, tell, speak or talk?",
+  "description": "Write the right word.",
+  "instructions": "Write the right word.",
+  "items": [
+   {
+    "text": "You must always ___ the truth.",
+    "answer": [
+     "tell"
+    ]
+   },
+   {
+    "text": "Don’t forget to ___ thank you.",
+    "answer": [
+     "say"
+    ]
+   },
+   {
+    "text": "How many languages can you ___?",
+    "answer": [
+     "speak"
+    ]
+   },
+   {
+    "text": "We need to ___ about your holiday plans.",
+    "answer": [
+     "talk",
+     "speak"
+    ]
+   },
+   {
+    "text": "Can your son ___ the time yet?",
+    "answer": [
+     "tell"
+    ]
+   }
+  ]
+ },
+ "say-tell-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Say, tell, speak, talk",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "say, tell, speak, talk"
+  ],
+  "title": "Build sentences with say, tell, speak and talk",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "Can you tell me the way?",
+    "hint": "Můžeš mi říct cestu?"
+   },
+   {
+    "text": "She said something to her brother.",
+    "hint": "Něco řekla bratrovi."
+   },
+   {
+    "text": "He never talks about his work.",
+    "hint": "Nikdy nemluví o své práci."
+   },
+   {
+    "text": "Nobody told us about the change.",
+    "hint": "Nikdo nám o té změně neřekl."
+   },
+   {
+    "text": "Could you speak more slowly, please?",
+    "hint": "Mohl byste mluvit pomaleji, prosím?"
+   }
+  ]
+ },
+ "say-tell-fix-b1-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Say, tell, speak, talk",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "say, tell, speak, talk"
+  ],
+  "title": "Fix the verb",
+  "description": "One verb is wrong. Change only that verb.",
+  "instructions": "One verb is wrong. Change only that verb.",
+  "items": [
+   {
+    "prompt": "He said me a secret.",
+    "answer": [
+     "He told me a secret."
+    ]
+   },
+   {
+    "prompt": "She told that she was tired.",
+    "answer": [
+     "She said that she was tired."
+    ]
+   },
+   {
+    "prompt": "Do you talk Spanish?",
+    "answer": [
+     "Do you speak Spanish?"
+    ]
+   },
+   {
+    "prompt": "He speaks lies all the time.",
+    "answer": [
+     "He tells lies all the time."
+    ]
+   },
+   {
+    "prompt": "Say hello to your sister and say her about the party.",
+    "answer": [
+     "Say hello to your sister and tell her about the party."
+    ]
+   }
+  ]
+ },
+ "say-tell-order-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Say, tell, speak, talk",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "say, tell, speak, talk"
+  ],
+  "title": "tell somebody to do something",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "The teacher {told us|said us|told to us} to open our books."
+   },
+   {
+    "text": "Mum {told me not|said me not|told me don’t} to touch it."
+   },
+   {
+    "text": "What did you {say to|tell to|say} her?"
+   },
+   {
+    "text": "They {talked|said|told} for hours."
+   },
+   {
+    "text": "It {says|tells|speaks} here that dogs are not allowed."
+   }
+  ]
+ },
+ "say-tell-quiz-b2": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Say, tell, speak, talk",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "say, tell, speak, talk"
+  ],
+  "title": "Useful phrases for work",
+  "description": "Choose the word that completes the phrase.",
+  "instructions": "Choose the word that completes the phrase.",
+  "items": [
+   {
+    "q": "Generally ___, the project went well.",
+    "options": [
+     "speaking",
+     "telling",
+     "saying"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I can’t ___ the difference between these two.",
+    "options": [
+     "tell",
+     "say",
+     "talk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Needless to ___, we were very happy.",
+    "options": [
+     "say",
+     "tell",
+     "speak"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Let’s ___ business.",
+    "options": [
+     "talk",
+     "tell",
+     "say"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is going to ___ at the conference?",
+    "options": [
+     "speak",
+     "tell",
+     "say"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ff-people-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "False friends",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "false friends"
+  ],
+  "title": "People: sympathetic is not sympatický",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "Our new boss is very {nice|sympathetic|symphonic}. She tells great jokes."
+   },
+   {
+    "text": "My {boss|chef|chief cook} gave me a day off from the office."
+   },
+   {
+    "text": "She is very {self-confident|self-conscious|self-service}. She loves speaking in public."
+   },
+   {
+    "text": "He is a {high-school|gymnasium|gymnastic} student."
+   },
+   {
+    "text": "Be {brave|bravo|brief}! The injection won’t hurt."
+   }
+  ]
+ },
+ "ff-things-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "False friends",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "false friends"
+  ],
+  "title": "Things: preservative, pasta, fabric",
+  "description": "What does the English word mean?",
+  "instructions": "What does the English word mean?",
+  "items": [
+   {
+    "q": "There are no preservatives in this jam.",
+    "options": [
+     "It has nothing that keeps it fresh for longer.",
+     "It has no fruit in it.",
+     "It has no sugar in it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We’re having pasta tonight.",
+    "options": [
+     "spaghetti, for example",
+     "toothpaste, for example",
+     "a sandwich spread, for example"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This fabric is very soft.",
+    "options": [
+     "the material of clothes",
+     "a building with machines",
+     "a kind of bread"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Do you have the recipe?",
+    "options": [
+     "the instructions for a dish",
+     "the paper from the doctor",
+     "the paper from the shop"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He lost his concept of time.",
+    "options": [
+     "his idea of time",
+     "a plan on paper",
+     "his watch"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ff-say-right-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "False friends",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "false friends"
+  ],
+  "title": "Say it in English",
+  "description": "Write the English word. The first letter helps.",
+  "instructions": "Write the English word. The first letter helps.",
+  "items": [
+   {
+    "text": "He is a doctor, but his ___ job is teaching. (c…)",
+    "answer": [
+     "current"
+    ]
+   },
+   {
+    "text": "You might need it. Take it with you just in ___. (c…)",
+    "answer": [
+     "case"
+    ]
+   },
+   {
+    "text": "My uncle works in a car ___. (f…)",
+    "answer": [
+     "factory"
+    ]
+   },
+   {
+    "text": "The lesson was very ___. I nearly fell asleep. (b…)",
+    "answer": [
+     "boring"
+    ]
+   },
+   {
+    "text": "Can I have the ___, please? I want to return the shoes. (r…)",
+    "answer": [
+     "receipt"
+    ]
+   }
+  ]
+ },
+ "ff-actually-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "False friends",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "false friends"
+  ],
+  "title": "actually, eventually, sensible",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "I actually live in Brno.",
+    "alt": [
+     "Actually I live in Brno.",
+     "I live in Brno actually."
+    ],
+    "hint": "Já vlastně bydlím v Brně."
+   },
+   {
+    "text": "We eventually found the hotel.",
+    "alt": [
+     "Eventually we found the hotel.",
+     "We found the hotel eventually."
+    ],
+    "hint": "Nakonec jsme ten hotel našli."
+   },
+   {
+    "text": "That is a very sensible idea.",
+    "hint": "To je velmi rozumný nápad."
+   },
+   {
+    "text": "She controls the whole company.",
+    "hint": "Řídí celou firmu."
+   },
+   {
+    "text": "My sister is a chef in a hotel.",
+    "hint": "Sestra je šéfkuchařka v hotelu."
+   }
+  ]
+ },
+ "ff-swap-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "False friends",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "false friends"
+  ],
+  "title": "Change the wrong word",
+  "description": "One word is a false friend. Write the whole sentence with the right word.",
+  "instructions": "One word is a false friend. Write the whole sentence with the right word.",
+  "items": [
+   {
+    "prompt": "Please control your answers before you leave.",
+    "answer": [
+     "Please check your answers before you leave."
+    ]
+   },
+   {
+    "prompt": "I bought it in a warehouse in the city centre.",
+    "answer": [
+     "I bought it in a department store in the city centre."
+    ]
+   },
+   {
+    "prompt": "My skin is very sensible to the sun.",
+    "answer": [
+     "My skin is very sensitive to the sun."
+    ]
+   },
+   {
+    "prompt": "I need a recipe from my doctor.",
+    "answer": [
+     "I need a prescription from my doctor."
+    ]
+   },
+   {
+    "prompt": "We visited the gymnasium where my dad studied Latin.",
+    "answer": [
+     "We visited the grammar school where my dad studied Latin.",
+     "We visited the high school where my dad studied Latin.",
+     "We visited the secondary school where my dad studied Latin."
+    ]
+   }
+  ]
+ },
+ "ff-meaning-b2-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "False friends",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "false friends"
+  ],
+  "title": "What is really true?",
+  "description": "Read carefully. The words are not what they look like.",
+  "instructions": "Read carefully. The words are not what they look like.",
+  "items": [
+   {
+    "q": "Eventually, Eva came.",
+    "options": [
+     "She came, after a long time.",
+     "Maybe she came.",
+     "She came at once."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr was very sympathetic when I lost my job.",
+    "options": [
+     "He understood how I felt.",
+     "He was good-looking.",
+     "He laughed at me."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The actual price was higher.",
+    "options": [
+     "The real price was higher.",
+     "Today’s price was higher.",
+     "The price was fair."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She made a pathetic excuse.",
+    "options": [
+     "It was a very weak excuse.",
+     "It was a very emotional excuse.",
+     "It was a clever excuse."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He works in a novel way.",
+    "options": [
+     "His way of working is new.",
+     "He writes long books at work.",
+     "He works like in the old days."
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "listen-interview-a2": {
   "type": "listen",
   "level": "A2",
@@ -3285,6 +5889,1466 @@ const ADD = {
    ]
   ],
   "ask": "You are a tourist in your own town. Ask three polite questions: Could you tell me …? Do you know if …? Would you mind …?"
+ },
+ "listen-mess-a2": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "make or do"
+  ],
+  "title": "Mum is coming home",
+  "description": "Two brothers have one hour to clean the flat.",
+  "audio": "audio/listen-mess-a2.mp3",
+  "before": "Who does the housework in your home?",
+  "speakers": [
+   "Dan",
+   "Lukas"
+  ],
+  "lines": [
+   [
+    "Dan",
+    "Lukas, wake up! Mum is coming home in an hour!"
+   ],
+   [
+    "Lukas",
+    "What? I thought she was coming tomorrow."
+   ],
+   [
+    "Dan",
+    "No, today! Look at this place. We have to do the washing-up, do the shopping and make the beds."
+   ],
+   [
+    "Lukas",
+    "OK, OK. Let’s make a plan. I’ll do the shopping."
+   ],
+   [
+    "Dan",
+    "No, you always do that! You do the washing-up. I’ll go to the shop."
+   ],
+   [
+    "Lukas",
+    "Fine. But who made this mess in the kitchen?"
+   ],
+   [
+    "Dan",
+    "You did! You made pancakes at midnight."
+   ],
+   [
+    "Lukas",
+    "Oh yes. They were good. Did you do the washing?"
+   ],
+   [
+    "Dan",
+    "I did it on Monday, but I made a mistake. Mum’s white shirt is pink now."
+   ],
+   [
+    "Lukas",
+    "Oh no. We should do something nice for her. Let’s make a cake!"
+   ],
+   [
+    "Dan",
+    "A cake? In one hour? Can you make a cake?"
+   ],
+   [
+    "Lukas",
+    "No. But I can make a phone call. Hello, is that the bakery?"
+   ]
+  ],
+  "items": [
+   {
+    "q": "When is Mum coming home?",
+    "options": [
+     "in an hour",
+     "tomorrow",
+     "at midnight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who does the washing-up?",
+    "options": [
+     "Lukas",
+     "Dan",
+     "Mum"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Lukas make at midnight?",
+    "options": [
+     "pancakes",
+     "a cake",
+     "a plan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to the white shirt?",
+    "options": [
+     "It is pink now.",
+     "It is lost.",
+     "It is still wet."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How will they get a cake?",
+    "options": [
+     "from a bakery",
+     "They will bake it.",
+     "from the neighbour"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "do the washing-up",
+    "wash plates, cups and pans",
+    "I do the washing-up after dinner.",
+    "umýt nádobí"
+   ],
+   [
+    "make a mess",
+    "make a place dirty or untidy",
+    "The children made a mess.",
+    "udělat nepořádek"
+   ],
+   [
+    "make a mistake",
+    "do something wrong",
+    "I made a mistake in the test.",
+    "udělat chybu"
+   ],
+   [
+    "make a phone call",
+    "call somebody",
+    "I need to make a phone call.",
+    "zavolat si, vyřídit telefonát"
+   ],
+   [
+    "bakery",
+    "a shop with bread and cakes",
+    "The bakery opens at six.",
+    "pekárna"
+   ]
+  ],
+  "ask": "What do you do at home, and what do you make? Say three sentences with do and three with make."
+ },
+ "listen-wedding-photo-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "relative clauses"
+  ],
+  "title": "Who is who in the photo?",
+  "description": "Alice shows a wedding photo to a friend.",
+  "audio": "audio/listen-wedding-photo-b1.mp3",
+  "before": "Think of a family photo. Who is in it?",
+  "speakers": [
+   "Oliver",
+   "Alice"
+  ],
+  "lines": [
+   [
+    "Oliver",
+    "Is this the photo that was in the newspaper?"
+   ],
+   [
+    "Alice",
+    "Yes! It’s from my cousin’s wedding. The woman who is standing in the middle is my cousin Emma."
+   ],
+   [
+    "Oliver",
+    "And the man whose tie is on fire?"
+   ],
+   [
+    "Alice",
+    "That’s her husband, Ben. That is the moment when the candle fell over."
+   ],
+   [
+    "Oliver",
+    "Oh no! Was he all right?"
+   ],
+   [
+    "Alice",
+    "Yes. The boy who is holding the orange juice saved him. Look at the next photo."
+   ],
+   [
+    "Oliver",
+    "He threw juice at the groom?"
+   ],
+   [
+    "Alice",
+    "He did. He’s the boy whose picture they put on the front page."
+   ],
+   [
+    "Oliver",
+    "And who is the lady who is laughing so much?"
+   ],
+   [
+    "Alice",
+    "That’s my grandmother. She’s the one who gave them the candle."
+   ],
+   [
+    "Oliver",
+    "Where was the wedding?"
+   ],
+   [
+    "Alice",
+    "In the hotel where Emma and Ben first met. They both worked there. He was a cook who burned everything."
+   ],
+   [
+    "Oliver",
+    "So nothing has changed!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "Who is Emma?",
+    "options": [
+     "Alice’s cousin",
+     "Alice’s sister",
+     "Alice’s grandmother"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was wrong with Ben’s tie?",
+    "options": [
+     "It was on fire.",
+     "It was wet with wine.",
+     "It was too long."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who helped Ben?",
+    "options": [
+     "a boy with orange juice",
+     "Emma",
+     "the cook"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the grandmother give them?",
+    "options": [
+     "the candle",
+     "the photo",
+     "the tie"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did they choose that hotel?",
+    "options": [
+     "They met there.",
+     "It was cheap.",
+     "Alice works there."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "cousin",
+    "a child of your aunt or uncle",
+    "My cousin lives in Ostrava.",
+    "bratranec, sestřenice"
+   ],
+   [
+    "be on fire",
+    "burn",
+    "The house was on fire.",
+    "hořet"
+   ],
+   [
+    "candle",
+    "it gives light when you burn it",
+    "We lit a candle.",
+    "svíčka"
+   ],
+   [
+    "groom",
+    "the man who is getting married",
+    "The groom was nervous.",
+    "ženich"
+   ],
+   [
+    "front page",
+    "the first page of a newspaper",
+    "The story was on the front page.",
+    "titulní strana"
+   ]
+  ],
+  "ask": "Describe three people from a photo on your phone. Use who, whose and where."
+ },
+ "listen-camping-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "so, such, too, enough"
+  ],
+  "title": "Never again in a tent",
+  "description": "Petra tells a friend about her camping holiday.",
+  "audio": "audio/listen-camping-b1.mp3",
+  "before": "Do you prefer a tent or a hotel? Why?",
+  "speakers": [
+   "Mark",
+   "Petra"
+  ],
+  "lines": [
+   [
+    "Mark",
+    "So, how was camping?"
+   ],
+   [
+    "Petra",
+    "Terrible. It was such a small tent that my feet were outside all night."
+   ],
+   [
+    "Mark",
+    "Wasn’t it big enough for two people?"
+   ],
+   [
+    "Petra",
+    "It was big enough for two cats. And it was so cold that I slept in my coat."
+   ],
+   [
+    "Mark",
+    "But the place was nice, wasn’t it?"
+   ],
+   [
+    "Petra",
+    "The lake was beautiful, but the water was too cold to swim. And there were too many mosquitoes and not enough showers."
+   ],
+   [
+    "Mark",
+    "How many showers were there?"
+   ],
+   [
+    "Petra",
+    "One. For sixty people. The queue was so long that I took a book with me."
+   ],
+   [
+    "Mark",
+    "Did you at least eat well?"
+   ],
+   [
+    "Petra",
+    "We had enough food, but on the first night a fox came. It was such a clever fox that it opened the box."
+   ],
+   [
+    "Mark",
+    "You’re joking!"
+   ],
+   [
+    "Petra",
+    "No! It took the sausages and left the salad."
+   ],
+   [
+    "Mark",
+    "So you’re not going again."
+   ],
+   [
+    "Petra",
+    "Well, the evenings were so quiet, and I’ve never seen such bright stars. Maybe next year. But with a bigger tent."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What was wrong with the tent?",
+    "options": [
+     "It was too small.",
+     "It was too heavy.",
+     "It was too old."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did she wear at night?",
+    "options": [
+     "her coat",
+     "two jumpers",
+     "a hat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why didn’t she swim?",
+    "options": [
+     "The water was too cold.",
+     "There was no lake.",
+     "She couldn’t swim."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did she do in the queue?",
+    "options": [
+     "She read.",
+     "She sang.",
+     "She slept."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the fox leave?",
+    "options": [
+     "the salad",
+     "the sausages",
+     "everything"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Will she go camping again?",
+    "options": [
+     "Perhaps.",
+     "Never.",
+     "Yes, next week."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "tent",
+    "a small house of cloth for camping",
+    "We slept in a tent.",
+    "stan"
+   ],
+   [
+    "mosquito",
+    "a small insect that bites",
+    "A mosquito bit me.",
+    "komár"
+   ],
+   [
+    "queue",
+    "a line of people who are waiting",
+    "There was a long queue.",
+    "fronta"
+   ],
+   [
+    "sausage",
+    "meat in the shape of a tube",
+    "We grilled sausages.",
+    "párek, klobása"
+   ],
+   [
+    "bright",
+    "full of light",
+    "The stars were bright.",
+    "jasný, zářivý"
+   ]
+  ],
+  "ask": "Tell a friend about a holiday that went wrong. Use so … that and such … that."
+ },
+ "listen-village-b2": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "wishes"
+  ],
+  "title": "I wish we had never moved",
+  "description": "Two years ago Ivan and Lenka left the city for a small village.",
+  "audio": "audio/listen-village-b2.mp3",
+  "before": "Would you rather live in a city or in a village?",
+  "speakers": [
+   "Lenka",
+   "Ivan"
+  ],
+  "lines": [
+   [
+    "Lenka",
+    "Ivan, the internet has stopped again. I wish we lived in a normal place."
+   ],
+   [
+    "Ivan",
+    "You wanted a garden, remember?"
+   ],
+   [
+    "Lenka",
+    "I wanted a garden. I didn’t want a cockerel next door. I wish he would sleep until seven, just once."
+   ],
+   [
+    "Ivan",
+    "I wish I had asked more questions before we bought the house."
+   ],
+   [
+    "Lenka",
+    "Such as?"
+   ],
+   [
+    "Ivan",
+    "Such as, “Is there a bus on Sundays?”"
+   ],
+   [
+    "Lenka",
+    "And if only you hadn’t sold the second car!"
+   ],
+   [
+    "Ivan",
+    "I know. I wish I hadn’t. But think of the good things. The air, the forest, the neighbours."
+   ],
+   [
+    "Lenka",
+    "The neighbours are lovely, that’s true. Mrs Bartos brought us eggs again this morning."
+   ],
+   [
+    "Ivan",
+    "From the family of your friend, the cockerel."
+   ],
+   [
+    "Lenka",
+    "Very funny. Honestly, do you wish we had stayed in the city?"
+   ],
+   [
+    "Ivan",
+    "No. I only wish the shop stayed open after five."
+   ],
+   [
+    "Lenka",
+    "Me too. And I wish I could drive a tractor."
+   ],
+   [
+    "Ivan",
+    "A tractor? Why?"
+   ],
+   [
+    "Lenka",
+    "Then I could go to work even in the snow!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "What doesn’t work at the beginning?",
+    "options": [
+     "the internet",
+     "the car",
+     "the water"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What wakes Lenka up?",
+    "options": [
+     "a cockerel",
+     "a tractor",
+     "a bus"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Ivan regret?",
+    "options": [
+     "He didn’t ask enough questions.",
+     "He bought a second car.",
+     "He didn’t buy a bigger garden."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did they do with the second car?",
+    "options": [
+     "They sold it.",
+     "They gave it to a neighbour.",
+     "They use it on Sundays."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Does Ivan want to go back to the city?",
+    "options": [
+     "No, he doesn’t.",
+     "Yes, at once.",
+     "Only for the winter."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why would Lenka like to drive a tractor?",
+    "options": [
+     "to get to work in the snow",
+     "to work in the garden",
+     "to frighten the cockerel"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "cockerel",
+    "a young male chicken; it wakes you up in the morning",
+    "The cockerel starts at five.",
+    "kohout"
+   ],
+   [
+    "next door",
+    "in the house beside yours",
+    "Who lives next door?",
+    "vedle, u sousedů"
+   ],
+   [
+    "regret",
+    "feel sorry about something you did",
+    "I regret selling the car.",
+    "litovat"
+   ],
+   [
+    "honestly",
+    "saying what you really think",
+    "Honestly, I don’t know.",
+    "upřímně"
+   ],
+   [
+    "stay open",
+    "not close",
+    "The shop stays open until ten.",
+    "mít otevřeno"
+   ]
+  ],
+  "ask": "Say three wishes: one about now, one about the past, and one about a neighbour."
+ },
+ "listen-new-flat-a2": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "there is, there are"
+  ],
+  "title": "Is there a kitchen?",
+  "description": "Simon calls about a flat, but something is strange.",
+  "audio": "audio/listen-new-flat-a2.mp3",
+  "before": "What is there in your favourite room?",
+  "speakers": [
+   "Agent",
+   "Simon"
+  ],
+  "lines": [
+   [
+    "Agent",
+    "Good morning, City Flats."
+   ],
+   [
+    "Simon",
+    "Hello. I’m calling about the flat in River Street. How many rooms are there?"
+   ],
+   [
+    "Agent",
+    "There are two rooms and a bathroom."
+   ],
+   [
+    "Simon",
+    "Is there a kitchen?"
+   ],
+   [
+    "Agent",
+    "There isn’t a kitchen, but there is a cooker in the hall."
+   ],
+   [
+    "Simon",
+    "In the hall? OK. Is there a lift?"
+   ],
+   [
+    "Agent",
+    "No, there isn’t. But there are only five floors."
+   ],
+   [
+    "Simon",
+    "I see. Are there any shops near the flat?"
+   ],
+   [
+    "Agent",
+    "Yes, there are lots of shops. And there’s a big park behind the house."
+   ],
+   [
+    "Simon",
+    "That sounds good. Is there any furniture?"
+   ],
+   [
+    "Agent",
+    "There’s a bed, a table and one chair. There were two chairs, but there was a small accident."
+   ],
+   [
+    "Simon",
+    "What kind of accident?"
+   ],
+   [
+    "Agent",
+    "Well, there is a hole in the floor. But don’t worry. There’s a carpet on it!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "How many rooms are there?",
+    "options": [
+     "two",
+     "three",
+     "five"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where is the cooker?",
+    "options": [
+     "in the hall",
+     "in the kitchen",
+     "in the bathroom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is behind the house?",
+    "options": [
+     "a park",
+     "a shop",
+     "a river"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many chairs are there now?",
+    "options": [
+     "one",
+     "two",
+     "none"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is under the carpet?",
+    "options": [
+     "a hole",
+     "a chair",
+     "a door"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "cooker",
+    "you cook on it",
+    "The cooker is new.",
+    "sporák"
+   ],
+   [
+    "hall",
+    "the first room behind the front door",
+    "Leave your shoes in the hall.",
+    "předsíň"
+   ],
+   [
+    "furniture",
+    "beds, tables, chairs…",
+    "There isn’t much furniture.",
+    "nábytek"
+   ],
+   [
+    "accident",
+    "something bad that happens by chance",
+    "There was an accident.",
+    "nehoda"
+   ],
+   [
+    "carpet",
+    "it covers the floor",
+    "There is a red carpet in the room.",
+    "koberec"
+   ]
+  ],
+  "ask": "You want to rent a flat. Ask four questions with Is there …? or Are there …?"
+ },
+ "listen-renovation-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "have something done"
+  ],
+  "title": "The new bathroom",
+  "description": "Michal is having his flat renovated, and it takes longer than he thought.",
+  "audio": "audio/listen-renovation-b1.mp3",
+  "before": "Do you do repairs at home yourself, or do you have them done?",
+  "speakers": [
+   "Julie",
+   "Michal"
+  ],
+  "lines": [
+   [
+    "Julie",
+    "Michal! You look tired. How is the flat?"
+   ],
+   [
+    "Michal",
+    "Don’t ask. We’re having the bathroom done. We’ve been washing in the kitchen for a month."
+   ],
+   [
+    "Julie",
+    "A month? I had my bathroom done in a week!"
+   ],
+   [
+    "Michal",
+    "Lucky you. First we had the old tiles taken off. Then the plumber broke a pipe, so the neighbours had their ceiling painted. We paid for it."
+   ],
+   [
+    "Julie",
+    "Oh dear. Did you have the pipe repaired?"
+   ],
+   [
+    "Michal",
+    "Yes, the same day. But then we had the wrong bath delivered. It was pink."
+   ],
+   [
+    "Julie",
+    "Pink isn’t so bad."
+   ],
+   [
+    "Michal",
+    "It was a bath for dogs, Julie."
+   ],
+   [
+    "Julie",
+    "No! So what did you do?"
+   ],
+   [
+    "Michal",
+    "We had it taken back. The right one is coming on Thursday."
+   ],
+   [
+    "Julie",
+    "And then you’re finished?"
+   ],
+   [
+    "Michal",
+    "Almost. I’m going to put up the mirror myself."
+   ],
+   [
+    "Julie",
+    "Are you sure? The last time you did something yourself, you had your hand bandaged."
+   ],
+   [
+    "Michal",
+    "That’s true. OK. I’ll have it put up."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Where does Michal’s family wash now?",
+    "options": [
+     "in the kitchen",
+     "at the neighbours’",
+     "at Julie’s"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long did Julie’s bathroom take?",
+    "options": [
+     "a week",
+     "a month",
+     "a day"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the neighbours need their ceiling painted?",
+    "options": [
+     "A pipe broke.",
+     "There was a fire.",
+     "They wanted a new colour."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was wrong with the bath?",
+    "options": [
+     "It was for dogs.",
+     "It was broken.",
+     "It was too expensive."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who will put up the mirror?",
+    "options": [
+     "somebody else",
+     "Michal",
+     "Julie"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "tile",
+    "a flat square piece on a bathroom wall",
+    "The tiles are white.",
+    "dlaždice, obkládačka"
+   ],
+   [
+    "plumber",
+    "a person who repairs pipes and baths",
+    "We called a plumber.",
+    "instalatér"
+   ],
+   [
+    "pipe",
+    "water runs through it",
+    "The pipe is broken.",
+    "trubka"
+   ],
+   [
+    "ceiling",
+    "the top of a room, above your head",
+    "The ceiling is high.",
+    "strop"
+   ],
+   [
+    "put up",
+    "fix something on a wall",
+    "Can you put up this picture?",
+    "pověsit"
+   ],
+   [
+    "bandage",
+    "cover a cut or a wound with cloth",
+    "The nurse bandaged my hand.",
+    "obvázat"
+   ]
+  ],
+  "ask": "What do you have done, and what do you do yourself? Talk about your hair, your car and your flat."
+ },
+ "listen-grandma-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "used to"
+  ],
+  "title": "When Grandma was ten",
+  "description": "Vojta asks his grandmother about her childhood.",
+  "audio": "audio/listen-grandma-b1.mp3",
+  "before": "What did you do as a child that you don’t do now?",
+  "speakers": [
+   "Vojta",
+   "Grandma"
+  ],
+  "lines": [
+   [
+    "Vojta",
+    "Grandma, what did you use to do without a phone?"
+   ],
+   [
+    "Grandma",
+    "We used to go out! We used to play by the river until it was dark."
+   ],
+   [
+    "Vojta",
+    "And how did your mum call you home?"
+   ],
+   [
+    "Grandma",
+    "She used to open the window and shout. The whole village used to hear her."
+   ],
+   [
+    "Vojta",
+    "Did you use to have a car?"
+   ],
+   [
+    "Grandma",
+    "No, we didn’t. My father used to go to work on a horse. I wasn’t used to cars at all. The first time I sat in one, I was sick."
+   ],
+   [
+    "Vojta",
+    "What about school?"
+   ],
+   [
+    "Grandma",
+    "I used to walk there, four kilometres each way. In winter we used to go on skis."
+   ],
+   [
+    "Vojta",
+    "On skis? That’s cool!"
+   ],
+   [
+    "Grandma",
+    "It was cold, not cool. But I got used to it."
+   ],
+   [
+    "Vojta",
+    "Do you miss it?"
+   ],
+   [
+    "Grandma",
+    "Some things. People used to visit each other without calling first. I still can’t get used to waiting for an answer to a message."
+   ],
+   [
+    "Vojta",
+    "But you answer in one second, Grandma!"
+   ],
+   [
+    "Grandma",
+    "Of course. I’m used to it now. Quick, give me the phone. It’s my turn in the game."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Where did the children play?",
+    "options": [
+     "by the river",
+     "in the school",
+     "in the forest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Grandma’s mother call her?",
+    "options": [
+     "She shouted from the window.",
+     "She rang a bell.",
+     "She sent her brother."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did her father get to work?",
+    "options": [
+     "on a horse",
+     "by car",
+     "on skis"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened in her first car ride?",
+    "options": [
+     "She felt sick.",
+     "She fell asleep.",
+     "She drove the car."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did she go to school in winter?",
+    "options": [
+     "on skis",
+     "on a horse",
+     "by bus"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Grandma want at the end?",
+    "options": [
+     "to play a game on the phone",
+     "to call a friend",
+     "to go for a walk"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "village",
+    "a place smaller than a town",
+    "We live in a village.",
+    "vesnice"
+   ],
+   [
+    "shout",
+    "say something very loudly",
+    "Don’t shout at me.",
+    "křičet"
+   ],
+   [
+    "each way",
+    "there and back again",
+    "It’s an hour each way.",
+    "tam i zpátky (každým směrem)"
+   ],
+   [
+    "be sick",
+    "bring food up from your stomach",
+    "I was sick on the boat.",
+    "zvracet"
+   ],
+   [
+    "It’s my turn.",
+    "now I can play",
+    "Wait, it’s my turn.",
+    "Jsem na řadě."
+   ]
+  ],
+  "ask": "Ask an older person three questions with “Did you use to …?” What did you find out?"
+ },
+ "listen-secret-recipe-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "say, tell, speak, talk"
+  ],
+  "title": "The secret recipe",
+  "description": "Everybody wants to know what is in Aunt Vera’s soup.",
+  "audio": "audio/listen-secret-recipe-b1.mp3",
+  "before": "Is there a family recipe that only one person knows?",
+  "speakers": [
+   "Klara",
+   "Vera"
+  ],
+  "lines": [
+   [
+    "Klara",
+    "This soup is wonderful, Aunt Vera. Tell me what’s in it!"
+   ],
+   [
+    "Vera",
+    "I can’t tell you. It’s a secret."
+   ],
+   [
+    "Klara",
+    "Mum says you told her once."
+   ],
+   [
+    "Vera",
+    "I told her a story. I said there was chocolate in it."
+   ],
+   [
+    "Klara",
+    "Chocolate? In soup?"
+   ],
+   [
+    "Vera",
+    "You see? She talked about it for a week. She even spoke to a cook on the radio."
+   ],
+   [
+    "Klara",
+    "So it isn’t true?"
+   ],
+   [
+    "Vera",
+    "Of course not. I don’t like telling lies, but your mother can’t keep a secret."
+   ],
+   [
+    "Klara",
+    "I can! I won’t say a word. I promise."
+   ],
+   [
+    "Vera",
+    "Hm. Your uncle said the same thing in 1998, and then he told the whole pub."
+   ],
+   [
+    "Klara",
+    "What did he tell them?"
+   ],
+   [
+    "Vera",
+    "He said the secret was a carrot from my garden. The next morning all my carrots were gone."
+   ],
+   [
+    "Klara",
+    "Poor you! So nobody knows the truth?"
+   ],
+   [
+    "Vera",
+    "Come here. Speak quietly. I’ll tell you, but you mustn’t say anything to anybody."
+   ],
+   [
+    "Klara",
+    "I’m listening."
+   ],
+   [
+    "Vera",
+    "I buy it in a shop."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What did Vera say to Klara’s mother?",
+    "options": [
+     "that there was chocolate in the soup",
+     "that there was a carrot in it",
+     "that she bought it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who did the mother speak to?",
+    "options": [
+     "a cook on the radio",
+     "her brother",
+     "people in a pub"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why doesn’t Vera tell people?",
+    "options": [
+     "They can’t keep a secret.",
+     "She has forgotten it.",
+     "It is in another language."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to the carrots?",
+    "options": [
+     "People took them.",
+     "A rabbit ate them.",
+     "They froze."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the secret?",
+    "options": [
+     "The soup is from a shop.",
+     "There is a carrot in it.",
+     "There is no secret soup."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "keep a secret",
+    "not tell anybody",
+    "Can you keep a secret?",
+    "udržet tajemství"
+   ],
+   [
+    "tell a lie",
+    "say something that isn’t true",
+    "He told a lie.",
+    "zalhat"
+   ],
+   [
+    "not say a word",
+    "say nothing",
+    "She didn’t say a word.",
+    "neříct ani slovo"
+   ],
+   [
+    "quietly",
+    "with little noise",
+    "Speak quietly, please.",
+    "potichu"
+   ],
+   [
+    "promise",
+    "say that you will really do it",
+    "I promise to help.",
+    "slíbit"
+   ]
+  ],
+  "ask": "Tell a friend a small secret, true or not. Can he or she tell the difference?"
+ },
+ "listen-chef-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "false friends"
+  ],
+  "title": "My sympathetic chef",
+  "description": "A Czech man in London mixes up some words, with funny results.",
+  "audio": "audio/listen-chef-b1.mp3",
+  "before": "Which English word looks Czech but means something else?",
+  "speakers": [
+   "Beth",
+   "Radek"
+  ],
+  "lines": [
+   [
+    "Beth",
+    "How is your new job in the bank, Radek?"
+   ],
+   [
+    "Radek",
+    "Great! My chef is very sympathetic."
+   ],
+   [
+    "Beth",
+    "There’s a chef in your bank? Do you have a restaurant there?"
+   ],
+   [
+    "Radek",
+    "No, I mean the woman who leads our team."
+   ],
+   [
+    "Beth",
+    "Ah, your boss! And why was she sympathetic? Did something bad happen to you?"
+   ],
+   [
+    "Radek",
+    "No, nothing. She’s just nice."
+   ],
+   [
+    "Beth",
+    "Then she’s nice, or friendly. Sympathetic is when you’re sad and somebody understands you."
+   ],
+   [
+    "Radek",
+    "Oh. That’s why she looked so surprised. I told her, “You are my sympathetic chef.”"
+   ],
+   [
+    "Beth",
+    "I hope she laughed!"
+   ],
+   [
+    "Radek",
+    "She did, eventually. I mean, perhaps she did. I don’t know."
+   ],
+   [
+    "Beth",
+    "Eventually means in the end, Radek. Did she laugh or not?"
+   ],
+   [
+    "Radek",
+    "In the end, yes, she did! And now she controls me every day."
+   ],
+   [
+    "Beth",
+    "She controls you? That sounds terrible!"
+   ],
+   [
+    "Radek",
+    "No, no. She looks at my work and says if it’s good."
+   ],
+   [
+    "Beth",
+    "She checks your work. Good. Now you’re safe."
+   ],
+   [
+    "Radek",
+    "Thank you. One more question. In the shop I asked for bread without preservatives. Was that right?"
+   ],
+   [
+    "Beth",
+    "Yes! That one was perfect."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Where does Radek work?",
+    "options": [
+     "in a bank",
+     "in a restaurant",
+     "in a shop"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who did he call “my chef”?",
+    "options": [
+     "his boss",
+     "a cook",
+     "his friend Beth"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does sympathetic mean?",
+    "options": [
+     "She understands you when you are sad.",
+     "She is nice and funny.",
+     "She is good-looking."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did the boss laugh?",
+    "options": [
+     "Yes, in the end.",
+     "No, she was angry.",
+     "He doesn’t remember."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the boss do every day?",
+    "options": [
+     "She checks his work.",
+     "She cooks for him.",
+     "She drives him home."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which word did Radek use well?",
+    "options": [
+     "preservatives",
+     "controls",
+     "chef"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "chef",
+    "a professional cook",
+    "The chef came out of the kitchen.",
+    "šéfkuchař"
+   ],
+   [
+    "boss",
+    "the person who leads you at work",
+    "My boss is on holiday.",
+    "šéf"
+   ],
+   [
+    "sympathetic",
+    "kind to somebody who has a problem",
+    "She was sympathetic when I was ill.",
+    "soucitný, chápavý"
+   ],
+   [
+    "eventually",
+    "in the end, after some time",
+    "We eventually found it.",
+    "nakonec"
+   ],
+   [
+    "check",
+    "look if something is right",
+    "Check your answers.",
+    "zkontrolovat"
+   ],
+   [
+    "preservative",
+    "it keeps food fresh for longer",
+    "This bread has no preservatives.",
+    "konzervant"
+   ]
+  ],
+  "ask": "Explain three false friends to a friend. Say what people think and what the word really means."
  }
 };
 Object.assign(window.EXERCISES, ADD);
