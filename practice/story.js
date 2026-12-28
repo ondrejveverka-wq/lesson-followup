@@ -319,7 +319,7 @@
         if (!p) return;
         const btn = li.querySelector('.lopt.sel');
         if (p.i === it.answer) { li.classList.add('done'); btn.classList.add('ok'); li.querySelectorAll('.lopt').forEach((x) => (x.disabled = true)); ok++; }
-        else { btn.classList.remove('sel'); btn.classList.add('bad'); if (!b.firstWrong.has(n)) { b.firstWrong.add(n); h.miss(`${b.kind === 'grammar' ? 'Grammar: ' : ''}${it.q} · You: ${p.o} · Right: ${it.options[it.answer]}`); } b.picks[n] = null; }
+        else { btn.classList.remove('sel'); btn.classList.add('bad'); liWhy(li, it); if (!b.firstWrong.has(n)) { b.firstWrong.add(n); h.miss(`${b.kind === 'grammar' ? 'Grammar: ' : ''}${it.q} · You: ${p.o} · Right: ${it.options[it.answer]}`); } b.picks[n] = null; }
       }));
       h.progress(pages.length + ok / total, pages.length + 1);
       if (doneAll()) { out.textContent = '✓ All right!'; ready(); return; }
@@ -331,7 +331,7 @@
             const li = b.ol.children[n];
             if (li.classList.contains('done')) return;
             if (!b.firstWrong.has(n)) { b.firstWrong.add(n); h.miss(`${b.kind === 'grammar' ? 'Grammar: ' : ''}${it.q} · (no answer) · Right: ${it.options[it.answer]}`); }
-            li.classList.add('done');
+            li.classList.add('done'); liWhy(li, it);
             li.querySelectorAll('.lopt').forEach((x) => { x.disabled = true; x.classList.remove('sel'); if (+x.dataset.i === it.answer) x.classList.add('ok'); });
           }));
           out.textContent = 'Here are the answers.';

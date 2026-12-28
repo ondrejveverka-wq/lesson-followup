@@ -117,11 +117,22 @@ const czLine = (t) => { const c = window.CZ_TR && window.CZ_TR[t]; return c ? el
 /* Why-explanations (26 Dec 2026): an item's `explain` (own, or from window.EXPLAIN via applyWhy) shown with its Czech line */
 const setHint = (p, text, czKey) => { p.textContent = text || ''; const c = czKey && window.CZ_TR && window.CZ_TR[czKey]; if (c) p.append(el('span', 'czline', c)); };
 const whyEl = (txt) => { const p = el('p', 'hint'); setHint(p, txt, txt); return p; };
+/* 28 Dec 2026: every exercise type gives a reason. Place of a line: number = item, g1 = grammar item of a story, d1 = gap of a conversation, c1 = box of a sorting exercise, * = the whole exercise (matching) */
 function applyWhy(slug, ex) {
-  const W = window.EXPLAIN && window.EXPLAIN[slug]; if (!W || !ex.items) return;
+  const W = window.EXPLAIN && window.EXPLAIN[slug]; if (!W) return;
   window.CZ_TR = window.CZ_TR || {};
-  W.forEach(([i, en, cz]) => { const it = ex.items[i]; if (it && !it.explain) { it.explain = en; if (cz) window.CZ_TR[en] = cz; } });
+  W.forEach(([at, en, cz]) => {
+    if (cz) window.CZ_TR[en] = cz;
+    [].concat(at).forEach((i) => {
+      const k = String(i)[0], n = Number(String(i).slice(1));
+      if (k === '*') ex.why = en;
+      else if (k === 'd' || k === 'c') (ex.whys = ex.whys || {})[i] = en;
+      else { const it = k === 'g' ? ex.grammar && ex.grammar.items[n] : (ex.items || [])[i]; if (it && !it.explain) it.explain = en; }
+    });
+  });
 }
+/* the reason under one question of a list (listening, story); it stays when the question is fixed */
+const liWhy = (li, it) => { if (it.explain && !li.querySelector('.liwhy')) { const p = whyEl(it.explain); p.classList.add('liwhy'); li.append(p); } };
 const czAdd = (card, t) => { const l = czLine(t); if (l) card.append(l); };
 const czSub = (b, t) => { const c = window.CZ_TR && window.CZ_TR[t]; if (c) b.append(el('span', 'czline czopt', c)); };
 /* 27 Dec 2026: Czech help must not solve the task: no Czech on a pair whose other half is Czech, and only once when both halves have the same Czech */
@@ -136,6 +147,13 @@ function runMatch(ex, stage, h) {
   const grid = el('div', 'grid');
   let sel = null, found = 0, tries = 0;
   const missed = new Set(); /* pairs that had a wrong try: they don't count as right (test 10 Dec) */
+  const why = el('p', 'hint tilewhy'); why.setAttribute('role', 'status');
+  /* the reason for a wrong pair: the rule of the exercise, else what the first card goes with (words have no rule, only a meaning) */
+  const wrongPair = (t, i) => {
+    if (ex.why) { setHint(why, 'Not quite. ' + ex.why, ex.why); return; }
+    const other = ex.pairs[i].find((x) => x !== t) || '', pic = (x) => String(x).startsWith('img:');
+    why.textContent = pic(other) ? 'Not quite. Look at the pictures again.' : pic(t) ? `Not quite. The picture shows: ${tx(other)}` : `Not quite. "${tx(t)}" goes with "${tx(other)}".`;
+  };
   h.progress(0, ex.pairs.length);
   cards.forEach((c) => {
     const b = el('button', 'tile');
@@ -153,12 +171,14 @@ function runMatch(ex, stage, h) {
         first.b.classList.remove('sel');
         first.b.classList.add('done');
         b.classList.add('done');
+        why.textContent = '';
         found++;
         h.progress(found, ex.pairs.length);
         if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found + 2, { right: ex.pairs.length - missed.size, total: ex.pairs.length, wrong: tries - found });
       } else {
         missed.add(first.c.i); missed.add(c.i);
         h.miss(`"${tx(first.c.t)}" + "${tx(c.t)}" is not a pair. Right: "${tx(first.c.t)}" = "${tx(ex.pairs[first.c.i].find((x) => x !== first.c.t))}"`);
+        wrongPair(first.c.t, first.c.i);
         first.b.classList.remove('sel');
         [first.b, b].forEach((x) => {
           x.classList.add('shake');
@@ -168,7 +188,7 @@ function runMatch(ex, stage, h) {
     };
     grid.append(b);
   });
-  stage.append(grid);
+  stage.append(why, grid);
 }
 
 /* ---------- STEPS: one sentence at a time, with Back ----------
@@ -456,7 +476,7 @@ function runWrite(ex, stage, h) {
         wrong++; tried.push(inp.value.trim());
         inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
         if (wrong >= 2) reveal.style.display = '';
-        if (wrong === 1 && it.hint == null) { if (it.explain) setHint(hint, 'Not quite. ' + it.explain, it.explain); else hint.textContent = 'Not quite. Check the verb form and the word order.'; }
+        if (it.explain) setHint(hint, 'Not quite. ' + it.explain, it.explain); else if (wrong === 1 && it.hint == null) hint.textContent = 'Not quite. Check the verb form and the word order.';
       }
     };
     reveal.onclick = () => {
@@ -488,7 +508,7 @@ function runDialogue(ex, stage, h) {
       Object.assign(inp, { autocomplete: 'off', autocapitalize: 'off', spellcheck: false });
       inp.style.width = Math.max(5, Math.max(...ans.map((a) => a.length)) + 2) + 'ch';
       inp.setAttribute('aria-label', `Gap ${gaps.length + 1}`);
-      const g = { inp, ans, bad: 0, line: `${who}: ${text.replace(/\{[^}]*\}/g, '___')}` };
+      const g = { inp, ans, bad: 0, line: `${who}: ${text.replace(/\{[^}]*\}/g, '___')}`, box: p, why: ex.whys && ex.whys['d' + gaps.length] };
       inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); const nx = gaps[gaps.indexOf(g) + 1]; if (nx && !nx.inp.disabled) nx.inp.focus(); else check.click(); } });
       inp.addEventListener('input', () => inp.classList.remove('bad'));
       gaps.push(g);
@@ -525,7 +545,7 @@ function runDialogue(ex, stage, h) {
       if (g.inp.disabled) { right++; return; }
       const v = g.inp.value.trim();
       if (g.ans.some((a) => sentNorm(a) === sentNorm(v) && v)) { g.inp.classList.add('ok'); g.inp.disabled = true; right++; }
-      else if (v) { g.bad++; (g.tried = g.tried || []).push(v); g.inp.classList.remove('bad'); void g.inp.offsetWidth; g.inp.classList.add('bad'); }
+      else if (v) { g.bad++; (g.tried = g.tried || []).push(v); g.inp.classList.remove('bad'); void g.inp.offsetWidth; g.inp.classList.add('bad'); if (g.why && !g.shown) { g.shown = true; const w = whyEl(g.why); w.classList.add('liwhy'); g.box.after(w); } }
     });
     h.progress(right, gaps.length);
     if (right === gaps.length) { out.textContent = '✓ All right!'; finish(); return; }
@@ -698,7 +718,7 @@ function runListen(ex, stage, h) {
       if (!p) return;
       const btn = li.querySelector('.lopt.sel');
       if (p.i === it.answer) { li.classList.add('done'); btn.classList.add('ok'); li.querySelectorAll('.lopt').forEach((x) => (x.disabled = true)); right++; }
-      else { btn.classList.remove('sel'); btn.classList.add('bad'); if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · You: ${p.o} · Right: ${it.options[it.answer]}`); } picks[n] = null; }
+      else { btn.classList.remove('sel'); btn.classList.add('bad'); liWhy(li, it); if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · You: ${p.o} · Right: ${it.options[it.answer]}`); } picks[n] = null; }
     });
     h.progress(right, ex.items.length);
     extra.hidden = false;
@@ -708,7 +728,7 @@ function runListen(ex, stage, h) {
     if (checks >= 2 && !row.querySelector('.reveal')) {
       const rv = el('button', 'btn ghost reveal', 'Show answers');
       rv.onclick = () => {
-        ex.items.forEach((it, n) => { const li = qs.children[n]; if (li.classList.contains('done')) return; if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · (no answer) · Right: ${it.options[it.answer]}`); } li.classList.add('done'); li.querySelectorAll('.lopt').forEach((x) => { x.disabled = true; x.classList.remove('sel'); if (+x.dataset.i === it.answer) x.classList.add('ok'); }); });
+        ex.items.forEach((it, n) => { const li = qs.children[n]; if (li.classList.contains('done')) return; if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · (no answer) · Right: ${it.options[it.answer]}`); } li.classList.add('done'); liWhy(li, it); li.querySelectorAll('.lopt').forEach((x) => { x.disabled = true; x.classList.remove('sel'); if (+x.dataset.i === it.answer) x.classList.add('ok'); }); });
         out.textContent = 'Here are the answers. Read the text and listen once more.';
         tbox.hidden = false; tbtn.textContent = 'Hide the text';
         finish();
@@ -1028,6 +1048,7 @@ function runSort(ex, stage, h) {
   const missed = new Set(); /* words that went into a wrong box first: not right (test 10 Dec) */
   h.progress(0, total);
   const pool = el('div', 'pool');
+  const why = el('p', 'hint tilewhy'); why.setAttribute('role', 'status');
   const buckets = el('div', 'buckets');
   const shakeEl = (x) => {
     x.classList.add('shake');
@@ -1050,12 +1071,14 @@ function runSort(ex, stage, h) {
         list.append(sel.b);
         sel.b.classList.remove('sel');
         sel.b.classList.add('placed', 'ok');
+        why.textContent = '';
         sel = null;
         placed++;
         h.progress(placed, total);
         if (placed === total) h.finish(`${total} sorted, ${mistakes} mistake${mistakes === 1 ? '' : 's'}.`, mistakes <= 2, { right: total - missed.size, total, wrong: mistakes });
       } else {
         mistakes++;
+        { const w = ex.whys && ex.whys['c' + ci]; if (w) setHint(why, `Not quite. ${cat.name}: ${w}`, w); else why.textContent = `Not quite. "${tx(sel.c.t)}" does not go in "${cat.name}".`; } /* the rule of the box that was tapped: it does not give the right box away */
         missed.add(sel.c);
         h.miss(`"${tx(sel.c.t)}" put in "${cat.name}" · Right: "${ex.categories[sel.c.ci].name}"`);
         shakeEl(b);
@@ -1085,7 +1108,7 @@ function runSort(ex, stage, h) {
     pool.append(b);
   });
   /* 26 Dec 2026: on phones the boxes come first, so a word and its box are on screen together */
-  if (window.matchMedia && matchMedia('(max-width:560px)').matches) stage.append(buckets, pool); else stage.append(pool, buckets);
+  if (window.matchMedia && matchMedia('(max-width:560px)').matches) stage.append(buckets, why, pool); else stage.append(pool, why, buckets);
   /* drag and drop (mouse and touch); tapping still works */
   let drag = null;
   const overBucket = (x, y) => { const t = document.elementFromPoint(x, y); return t && t.closest ? t.closest('.bucket') : null; };
@@ -1161,7 +1184,8 @@ function runOrder(ex, stage, h) {
     reveal.style.display = 'none';
     row.append(check, reveal);
     const navr = st.nav();
-    card.append(ans, pool, row, navr);
+    const why = el('p', 'hint tilewhy');
+    card.append(ans, pool, why, row, navr);
     let wrong = 0;
     const tried = [];
     const done = (ok) => {
@@ -1185,6 +1209,7 @@ function runOrder(ex, stage, h) {
       } else {
         wrong++; tried.push(got || '(empty)');
         shakeOnce(ans);
+        if (it.explain) setHint(why, 'Not quite. ' + it.explain, it.explain);
         if (wrong >= 2) reveal.style.display = '';
       }
     };
@@ -1192,6 +1217,7 @@ function runOrder(ex, stage, h) {
       [...pool.children, ...ans.children].forEach((x) => x.remove());
       words.forEach((w) => { const b = el('button', 'word ok', w); b.disabled = true; ans.append(b); });
       ans.classList.add('ok');
+      if (it.explain) setHint(why, it.explain, it.explain);
       done(false);
     };
     stage.append(card);
@@ -1406,6 +1432,33 @@ function spellRecRound(g, slug, rec, n) {
   }));
 }
 
+/* Listen and write (28 Dec 2026): the reason comes from the first wrong letter or number itself */
+const LETTER_WHY = {
+  A: ['A sounds like "ay" in play.', 'A se čte „ej“.'], B: ['B sounds like "bee", with the voice on. P has no voice.', 'B se čte „bí“, zněle. P je neznělé.'], C: ['C sounds like "see".', 'C se čte „sí“.'],
+  D: ['D sounds like "dee", with the voice on. T has no voice.', 'D se čte „dí“, zněle. T je neznělé.'], E: ['E sounds like "ee" in see. The letter I sounds like "eye".', 'E se čte „í“. Písmeno I se čte „aj“.'], F: ['F starts with a vowel: "eff". The same in S: "ess".', 'F se čte „ef“, S se čte „es“.'],
+  G: ['G sounds like "jee". J sounds like "jay".', 'G se čte „dží“, J se čte „džej“.'], H: ['H sounds like "aitch".', 'H se čte „ejč“.'], I: ['I sounds like "eye". The letter E sounds like "ee".', 'I se čte „aj“. Písmeno E se čte „í“.'],
+  J: ['J sounds like "jay" and rhymes with K. G sounds like "jee".', 'J se čte „džej“, G se čte „dží“.'], K: ['K sounds like "kay". Q sounds like "cue".', 'K se čte „kej“, Q se čte „kjú“.'], L: ['L sounds like "ell".', 'L se čte „el“.'],
+  M: ['M sounds like "em": the lips close. In N they stay open.', 'M: rty se zavřou. U N zůstanou otevřené.'], N: ['N sounds like "en": the lips stay open. In M they close.', 'N: rty zůstanou otevřené. U M se zavřou.'], O: ['O sounds like "oh".', 'O se čte „ou“.'],
+  P: ['P sounds like "pee", with no voice. B has the voice on.', 'P se čte „pí“, nezněle. B je znělé.'], Q: ['Q sounds like "cue". K sounds like "kay".', 'Q se čte „kjú“, K se čte „kej“.'], R: ['R sounds like "ar" in car.', 'R se čte „ár“.'],
+  S: ['S starts with a vowel: "ess". C sounds like "see".', 'S se čte „es“, C se čte „sí“.'], T: ['T sounds like "tee", with no voice. D has the voice on.', 'T se čte „tí“, nezněle. D je znělé.'], U: ['U sounds like "you".', 'U se čte „jú“.'],
+  V: ['V sounds like "vee", with one sound. W is long: "double you".', 'V se čte „ví“, W se čte „dablju“.'], W: ['W sounds like "double you". V sounds like "vee".', 'W se čte „dablju“, V se čte „ví“.'], X: ['X sounds like "ex".', 'X se čte „eks“.'],
+  Y: ['Y sounds like "why". I sounds like "eye".', 'Y se čte „vaj“, I se čte „aj“.'], Z: ['Z is "zed" in Britain and "zee" in America.', 'Z se čte britsky „zed“, americky „zí“.'],
+};
+function spellWhy(got, want) {
+  const g = got.join(''), w = want.join('');
+  let i = 0; while (i < w.length && g[i] === w[i]) i++;
+  if (/^\d+$/.test(w)) {
+    const bad = want.map((x, n) => [got[n] || '', x]).find(([a, b]) => a !== b) || ['', ''], a = +bad[0], b = +bad[1];
+    if (b >= 13 && b <= 19) return ['The end is long and strong: -TEEN. So it is 13 to 19.', 'Konec je dlouhý a přízvučný: -TEEN. Je to tedy 13 až 19.'];
+    if (b >= 30 && b < 100 && b % 10 === 0) return ['The end is short: -ty. The first part is strong, so it is 30, 40, 50…', 'Konec je krátký: -ty. Přízvuk je na začátku, takže 30, 40, 50…'];
+    if (b > 20 && b < 100 && a === (b % 10) * 10 + Math.floor(b / 10)) return ['English says the tens first: twenty-one is 21.', 'Angličtina říká nejdřív desítky: twenty-one je 21.'];
+    if (bad[1].length > 3) return ['Long numbers are read one by one. "Oh" is 0 and "double five" is 55.', 'Dlouhá čísla se čtou po jedné číslici. „Oh“ je 0 a „double five“ je 55.'];
+    if (b > 20 && b < 100) return ['Listen for two parts: first the tens (twenty, thirty), then the last number.', 'Poslouchej dvě části: nejdřív desítky (twenty, thirty), pak jednotky.'];
+    return ['Listen to the start and the end of the word: three and thirteen start the same.', 'Poslouchej začátek i konec slova: three a thirteen začínají podobně.'];
+  }
+  if (/[0-9]/.test(w[i] || '')) return ['Numbers with -teen (15) end long. Numbers with -ty (50) end short.', 'Čísla s -teen (15) mají dlouhý konec, čísla s -ty (50) krátký.'];
+  return LETTER_WHY[w[i]] || null;
+}
 function runSpell(ex, stage, h) {
   const g = ex.gen;
   const slug = Object.keys(window.EXERCISES || {}).find((k) => window.EXERCISES[k] === ex);
@@ -1524,6 +1577,7 @@ function runSpell(ex, stage, h) {
       if (empty && !ins.some((x) => x.classList.contains('bad'))) { hint.textContent = 'Write something in every box.'; const e1 = ins.find((x) => !x.disabled && !x.value.trim()); if (e1) e1.focus(); return; }
       wrong++; tried.push(typed.join(', '));
       hint.textContent = wrong === 1 ? 'Not yet. Listen again and fix the red one.' : 'Listen again, slower. Or show the answer.';
+      if (!empty) { const w = spellWhy(ins.map((x) => spellNorm(x.value)), it.answers); if (w) { hint.textContent = 'Not yet. ' + w[0]; hint.append(el('span', 'czline', w[1])); } }
       if (wrong >= 2) reveal.style.display = '';
       const first = ins.find((x) => !x.disabled); if (first) first.select();
     };
@@ -1833,6 +1887,14 @@ function startPlayer() {
         [].concat(ex.rule.en || []).forEach((t) => r.append(el('p', 'rule-en', t)));
         [].concat(ex.rule.cz || []).forEach((t) => r.append(el('p', 'rule-cz', t)));
         box.append(r);
+      }
+      /* 28 Dec 2026: point to the page that explains this topic (EX_TOPIC from tools/seo/build.js). A new tab, so the result and the Send box stay open */
+      if (window.EX_TOPIC && !(sc && sc.wrong === 0)) {
+        const T = window.EX_TOPIC, a = el('a', 'topiclink', ''), b = el('span', '');
+        b.append(el('b', '', T.n), el('small', '', T.t), el('small', 'czline', T.c));
+        a.append(Object.assign(el('img'), { src: '../assets/icons/book.svg', alt: '', width: 28, height: 28 }), b, el('span', 'tlarrow', '→'));
+        a.href = T.u; a.target = '_blank'; a.rel = 'noopener';
+        box.append(a);
       }
       if (ex.ai && ex.ask) box.append(el('p', 'askq', '' + ex.ask));
       const row = el('div', 'row');
