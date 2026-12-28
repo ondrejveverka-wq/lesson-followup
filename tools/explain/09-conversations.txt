@@ -1,0 +1,168 @@
+steps-be-3|d0|It takes is: It is = It's.|K it patří is: It is = It's.
+steps-be-3|d1|In a question the verb comes first, and it takes is.|V otázce je sloveso první a k it patří is.
+steps-be-3|d2|A short answer repeats the verb: Yes, it is. Never Yes, it's.|Krátká odpověď opakuje sloveso: Yes, it is. Nikdy Yes, it's.
+steps-be-3|d3|The metal = it: is.|The metal = it: is.
+steps-be-3|d4|You takes are, and in a question are comes first.|K you patří are a v otázce stojí na začátku.
+steps-be-3|d5|A short answer: Yes, I am. Never Yes, I'm.|Krátká odpověď: Yes, I am. Nikdy Yes, I'm.
+steps-be-3|d6|I takes am: I am = I'm.|K I patří am: I am = I'm.
+steps-be-3|d7|The minus means negative. You + are + not = you aren't.|Minus znamená zápor. You + are + not = you aren't.
+steps-ps1-3|d0|The minus means negative. People = they: don't.|Minus znamená zápor. People = they: don't.
+steps-ps1-3|d1|You takes do, and in a question do comes first.|K you patří do a v otázce stojí na začátku.
+steps-ps1-3|d2|They + basic verb, with no -s.|They + základní tvar, bez -s.
+steps-ps1-3|d3|What + do + you + do: the first do makes the question.|What + do + you + do: první do tvoří otázku.
+steps-ps1-3|d4|You + basic verb, with no -s.|You + základní tvar, bez -s.
+steps-ps1-3|d5|Some tourists = they: basic verb, with no -s.|Some tourists = they: základní tvar, bez -s.
+steps-ps1-3|d6|The waiter = he or she, so the verb has -s: runs.|The waiter = on nebo ona, proto má sloveso -s: runs.
+steps-ps2-3|d0|Your sister = she: the question needs does.|Your sister = she: otázka potřebuje does.
+steps-ps2-3|d1,d2|She = verb + -s.|She = sloveso + -s.
+steps-ps2-3|d3|It (the octopus) takes does in a question.|K it (the octopus) patří v otázce does.
+steps-ps2-3|d4,d5|It = verb + -s.|It = sloveso + -s.
+steps-ps2-3|d6|An octopus = it. Have changes to has.|An octopus = it. Have se mění na has.
+steps-ps2-3|d7|Its blood = it: is.|Its blood = it: is.
+steps-ps2-3|d8|The minus means negative. My sister = she: doesn't, then the basic verb.|Minus znamená zápor. My sister = she: doesn't, pak základní tvar.
+steps-can-3|d0,d3|A question with can: can comes first, and there is no do.|Otázka s can: can stojí na začátku a do se nepoužije.
+steps-can-3|d1,d4|The answer is No, so can't.|Odpověď je No, proto can't.
+steps-can-3|d2|But shows the opposite: they can swim. Can is the same for everybody.|But ukazuje opak: they can swim. Can je pro všechny osoby stejné.
+steps-can-3|d5,d6|The minus means negative: can't + basic verb.|Minus znamená zápor: can't + základní tvar.
+steps-can-3|d7|Here it is not ability but a fact. It = verb + -s.|Tady nejde o schopnost, ale o fakt. It = sloveso + -s.
+steps-pc-3|d0|You takes are: What are you doing?|K you patří are: What are you doing?
+steps-pc-3|d1|Happening now: I am + -ing.|Děje se teď: I am + -ing.
+steps-pc-3|d2|It takes is: Where is it flying?|K it patří is: Where is it flying?
+steps-pc-3|d3|Look! It is happening now: is + -ing. Come loses its e: coming.|Look! Děje se to teď: is + -ing. Come ztrácí e: coming.
+steps-pc-3|d4|Happening now: it is + -ing. Move loses its e: moving.|Děje se teď: it is + -ing. Move ztrácí e: moving.
+steps-pc-3|d5|The astronauts = they: are + -ing. Have loses its e: having.|The astronauts = they: are + -ing. Have ztrácí e: having.
+steps-waswere-3|d0|At the weekend is past here, and you takes were.|At the weekend je tu minulost a k you patří were.
+steps-waswere-3|d1|I takes was.|K I patří was.
+steps-waswere-3|d2,d3|It takes was.|K it patří was.
+steps-waswere-3|d4|The colleges = they: were.|The colleges = they: were.
+steps-waswere-3|d5|Many tourists = more than one: Were there …?|Many tourists = víc než jeden: Were there …?
+steps-waswere-3|d6|A short answer repeats the verb from the question: were.|Krátká odpověď opakuje sloveso z otázky: were.
+steps-waswere-3|d7|Our guide = one person: was.|Our guide = jedna osoba: was.
+steps-past-3|d0|Who is the subject, so there is no did: Who invented …?|Who je podmět, proto bez did: Who invented …?
+steps-past-3|d1|It takes was in the past.|K it patří v minulosti was.
+steps-past-3|d2|A past question: did + subject + basic verb.|Otázka v minulosti: did + podmět + základní tvar.
+steps-past-3|d3|A regular past form. Love ends in -e, so add only -d.|Pravidelný minulý tvar. Love končí na -e, proto jen -d.
+steps-past-3|d4|The minus means negative: didn't + basic verb for everybody.|Minus znamená zápor: didn't + základní tvar pro všechny osoby.
+steps-past-3|d5|A past question needs did: What did he do?|Otázka v minulosti potřebuje did: What did he do?
+steps-past-3|d6|A regular past form: ask + -ed.|Pravidelný minulý tvar: ask + -ed.
+steps-past-3|d7|Say is irregular: said.|Say je nepravidelné: said.
+steps-there-3|d0|One man, so There is.|Jeden muž, proto There is.
+steps-there-3|d1|Some statues = more than one, so There are.|Some statues = víc než jedna, proto There are.
+steps-there-3|d2|A net = one thing, and they say he has none: There isn't.|A net = jedna věc a žádná tam není: There isn't.
+steps-there-3|d3|Statues = more than one: Are there any …?|Statues = víc než jedna: Are there any …?
+steps-there-3|d4|A short answer repeats the verb: Yes, there are.|Krátká odpověď opakuje sloveso: Yes, there are.
+steps-there-3|d5|A statue = one thing: Is there a …?|A statue = jedna věc: Is there a …?
+steps-there-3|d6|A short answer: Yes, there is. Never Yes, there's.|Krátká odpověď: Yes, there is. Nikdy Yes, there's.
+steps-there-3|d7|The minus means negative. Any statues = plural: There aren't.|Minus znamená zápor. Any statues = množné číslo: There aren't.
+steps-compare-3|d0|In the world = compared with all: the + -est.|In the world = srovnání se všemi: the + -est.
+steps-compare-3|d1|Than compares two things: tall + -er.|Than srovnává dvě věci: tall + -er.
+steps-compare-3|d2|Than compares two things: low + -er.|Than srovnává dvě věci: low + -er.
+steps-compare-3|d3|It is compared with Everest: big, with a double g: bigger.|Srovnává se s Everestem: big se zdvojeným g: bigger.
+steps-compare-3|d4|The top one of all I know. A long word takes the most.|Ze všech, které znám, na prvním místě. Dlouhé slovo má the most.
+steps-compare-3|d5|Than compares two things. A long word takes more.|Than srovnává dvě věci. Dlouhé slovo má more.
+steps-compare-3|d6|Much + comparative. Easy: y changes to -ier.|Much + druhý stupeň. Easy: y se mění na -ier.
+steps-compare-3|d7|Good is irregular: good, better, the best.|Good je nepravidelné: good, better, the best.
+steps-goingto-3|d0|You takes are: are you going to …?|K you patří are: are you going to …?
+steps-goingto-3|d1|A plan: we are + going to.|Plán: we are + going to.
+steps-goingto-3|d2|You takes are, before the subject in a question.|K you patří are, v otázce před podmětem.
+steps-goingto-3|d3|A plan: we are + going to + basic verb.|Plán: we are + going to + základní tvar.
+steps-goingto-3|d4|The sun doesn't go down, so the question is about sleep. After going to use the basic verb.|Slunce nezapadá, otázka je tedy na spánek. Po going to je základní tvar.
+steps-goingto-3|d5|The minus means negative: we aren't going to.|Minus znamená zápor: we aren't going to.
+steps-pp-3|d0|Have you ever + past participle. Hear is irregular: heard.|Have you ever + příčestí. Hear je nepravidelné: heard.
+steps-pp-3|d1|A short answer repeats have: No, I haven't.|Krátká odpověď opakuje have: No, I haven't.
+steps-pp-3|d2|We don't say when: have + past participle. Read looks the same in the past.|Neříkáme kdy: have + příčestí. Read se v minulosti píše stejně.
+steps-pp-3|d3|All my life = up to now: have + eaten.|All my life = až dodnes: have + eaten.
+steps-pp-3|d4|Ever = at any time in your life: Have you ever tried …?|Ever = kdykoli v životě: Have you ever tried …?
+steps-pp-3|d5|I've never + past participle: see, saw, seen.|I've never + příčestí: see, saw, seen.
+steps-pp-past-3|d0|Ever = at any time in your life: Have you ever been …?|Ever = kdykoli v životě: Have you ever been …?
+steps-pp-past-3|d1|A short answer repeats have: Yes, I have. Never Yes, I've.|Krátká odpověď opakuje have: Yes, I have. Nikdy Yes, I've.
+steps-pp-past-3|d2|Two years ago = a finished time: past simple, went.|Two years ago = uzavřený čas: minulý čas prostý, went.
+steps-pp-past-3|d3|It is about that trip two years ago: did.|Jde o cestu před dvěma lety: did.
+steps-pp-past-3|d4|Still about that trip: past simple. They takes were.|Pořád o té cestě: minulý čas prostý. K they patří were.
+steps-pp-past-3|d5|He asks because of now (is he drunk?), with no past time: have you drunk.|Ptá se kvůli tomu, co je teď, bez času v minulosti: have you drunk.
+steps-pp-past-3|d6|For hundreds of years, and it still is: has been.|Už stovky let a pořád to platí: has been.
+travel-problems-dialogue|d0|Baggage reclaim is the airport hall where you pick up your bags.|Baggage reclaim je hala na letišti, kde si vyzvedneš kufry.
+travel-problems-dialogue|d1|A baggage tag is the sticker they put on your bag at check-in.|Baggage tag je štítek, který dají na kufr při odbavení.
+travel-problems-dialogue|d2|You show your boarding pass to get on the plane.|Boarding pass (palubní vstupenku) ukazuješ při nástupu do letadla.
+travel-problems-dialogue|d3|The bag stayed in Lisbon because it went on the wrong flight.|Kufr nedorazil, protože ho dali na špatný let: flight.
+travel-problems-dialogue|d4|Claim for something = ask officially for money you should get.|Claim for something = úředně žádat o peníze, na které máš nárok.
+travel-problems-dialogue|d5|A receipt is the paper from the shop that shows what you paid.|Receipt je účtenka z obchodu, ukazuje, kolik jsi zaplatil.
+travel-problems-dialogue|d6|Deliver = bring something to somebody's address.|Deliver = doručit něco na adresu.
+small-talk-dialogue-b1|d0|Saturday and Sunday together are the weekend.|Sobota a neděle dohromady jsou weekend.
+small-talk-dialogue-b1|d1|Have you been there? = have you visited it? Be, been.|Have you been there? = navštívil jsi to? Be, been.
+small-talk-dialogue-b1|d2|Worth it = good enough for the money or time.|Worth it = stojí za ty peníze nebo čas.
+small-talk-dialogue-b1|d3|What about you? gives the same question back.|What about you? vrací stejnou otázku zpátky.
+small-talk-dialogue-b1|d4|Spend time + -ing: spent the whole Sunday painting.|Spend time + -ing: spent the whole Sunday painting.
+small-talk-dialogue-b1|d5|Go for something = choose it. After did use the basic verb.|Go for something = vybrat si to. Po did je základní tvar.
+small-talk-dialogue-b1|d6|I should let you go is a polite way to end a chat.|I should let you go je zdvořilé ukončení rozhovoru.
+hospital-dialogue-a1|d0|The doctor asks what is wrong: What is the problem?|Lékař se ptá, co se děje: What is the problem?
+hospital-dialogue-a1|d1|A sore throat = your throat hurts.|A sore throat = bolí tě v krku.
+hospital-dialogue-a1|d2|How long? The answer is a time, and two needs a plural: days.|How long? Odpověď je čas a po two je množné číslo: days.
+hospital-dialogue-a1|d3|A cold often comes with a cough. The word needs a, so it is one thing.|K nachlazení často patří kašel: a cough.
+hospital-dialogue-a1|d4|The question starts with Do you, so the answer is Yes, I do.|Otázka začíná Do you, proto odpověď Yes, I do.
+hospital-dialogue-a1|d5|And joins two instructions: take the tablets and drink water.|And spojuje dvě rady: take the tablets a drink water.
+hospital-dialogue-a2|d0|How can I help you? is the usual first question to a patient.|How can I help you? je obvyklá první otázka.
+hospital-dialogue-a2|d1|The leg hurts a lot, and after cannot comes the basic verb: walk.|Noha hodně bolí a po cannot je základní tvar: walk.
+hospital-dialogue-a2|d2|Past time + ago: an hour ago.|Minulý čas + ago: an hour ago (před hodinou).
+hospital-dialogue-a2|d3|English says I was born.|Anglicky se říká I was born (narodil jsem se).
+hospital-dialogue-a2|d4|He is allergic to penicillin, so the nurse asked about allergies. Any + plural.|Je alergický na penicilin, otázka byla tedy na alergie. Any + množné číslo.
+hospital-dialogue-a2|d5|You wait in the waiting room.|Čeká se v čekárně: waiting room.
+hospital-dialogue-a2|d6|The answer is about twenty minutes. Have to + basic verb: wait.|Odpověď je asi dvacet minut. Have to + základní tvar: wait.
+hospital-dialogue-b1|d0|What seems to be the problem? is what doctors often say first.|What seems to be the problem? je typická první věta lékaře.
+hospital-dialogue-b1|d1|In the + part of the day: in the evening.|In the + část dne: in the evening.
+hospital-dialogue-b1|d2|Dull is the opposite of sharp pain. The answer repeats it: a dull ache.|Dull (tupá) je opak ostré bolesti. Odpověď to opakuje: a dull ache.
+hospital-dialogue-b1|d3|Dizzy = you feel that the room is moving.|Dizzy = točí se ti hlava, jako by se místnost hýbala.
+hospital-dialogue-b1|d4|He takes painkillers, so the question is about medication.|Bere léky proti bolesti, otázka je tedy na léky: medication.
+hospital-dialogue-b1|d5|But they do not really … = the pain stays, they don't help.|But they do not really … = bolest trvá, nepomáhají: help.
+hospital-dialogue-b1|d6|The answer says five hours of sleep.|Odpověď zní five hours of sleep.
+hospital-dialogue-b1|d7|Ten hours at a screen and little sleep: stress. A lot of stress, no plural.|Deset hodin u obrazovky a málo spánku: stress. A lot of stress, bez množného čísla.
+hospital-dialogue-b1|d8|Take a break = stop for a short time. Regular breaks, plural.|Take a break = dát si pauzu. Regular breaks, množné číslo.
+hospital-dialogue-b1|d9|Let us + basic verb: check first, decide later.|Let us + základní tvar: nejdřív ověřit, pak rozhodnout.
+business-phone-dialogue|d0|How can I help you? is the usual greeting in a company.|How can I help you? je obvyklé uvítání ve firmě.
+business-phone-dialogue|d1|On the phone: Could I speak to + name?|Do telefonu: Could I speak to + jméno?
+business-phone-dialogue|d2|He is not free, so she offers to take a message.|Nemá čas, proto nabídne, že vyřídí vzkaz: take a message.
+business-phone-dialogue|d3|Call back = return the call.|Call back = zavolat zpátky.
+business-phone-dialogue|d4|The answer is a phone number.|Odpověď je telefonní číslo: phone number.
+business-phone-dialogue|d5|She says the number again, so she repeats it.|Říká číslo znovu, tedy ho opakuje: repeat.
+business-negotiation-dialogue|d0|Higher than we expected = we thought it would be lower.|Higher than we expected = čekali jsme nižší cenu.
+business-negotiation-dialogue|d1|Good quality describes how well something is made.|Good quality popisuje, jak dobře je něco vyrobené.
+business-negotiation-dialogue|d2|If + present: if we order 500 chairs.|If + přítomný čas: if we order 500 chairs.
+business-negotiation-dialogue|d3|Ten per cent off the price is a discount.|Deset procent z ceny dolů je discount (sleva).
+business-negotiation-dialogue|d4|Would that be possible? is a polite way to ask for something.|Would that be possible? je zdvořilá prosba.
+business-negotiation-dialogue|d5|The best I can offer = I can't go lower.|The best I can offer = víc už nabídnout nemůžu.
+business-negotiation-dialogue|d6|For + a length of time, and two needs a plural: years.|For + délka času a po two množné číslo: years.
+business-negotiation-dialogue|d7|Be willing to + basic verb. Agree to something.|Be willing to + základní tvar. Agree to something (souhlasit s něčím).
+business-negotiation-dialogue|d8|Put something in writing = write it down officially.|Put something in writing = dát něco písemně.
+business-negotiation-dialogue|d9|They sign it, so it is a contract.|Podepisuje se to, je to tedy contract (smlouva).
+ps-first-day-dialogue|d0|You takes do, and in a question do comes first.|K you patří do a v otázce stojí na začátku.
+ps-first-day-dialogue|d1|The question starts with Do you, so the answer is Yes, I do.|Otázka začíná Do you, proto odpověď Yes, I do.
+ps-first-day-dialogue|d2|You say your name with be: I am.|Jméno se říká pomocí be: I am.
+ps-first-day-dialogue|d3|The boss = he or she, so does.|The boss = on nebo ona, proto does.
+ps-first-day-dialogue|d4|Not yet, so the answer is negative: she doesn't have.|Not yet, odpověď je tedy záporná: she doesn't have.
+ps-first-day-dialogue|d5|Where you are now: I am at the table.|Kde právě jsi: I am at the table.
+ps-first-day-dialogue|d6|You takes do in a question.|K you patří v otázce do.
+ps-first-day-dialogue|d7|The question starts with Do you, so I do.|Otázka začíná Do you, proto I do.
+ps-first-day-dialogue|d8|My boss = he or she. Only tea, so negative: doesn't.|My boss = on nebo ona. Jen čaj, proto zápor: doesn't.
+acc-exam-a2-dialogue|d0|The title says it: they are getting ready for an exam.|Napovídá název: připravují se na zkoušku (exam).
+acc-exam-a2-dialogue|d1|Debit and credit always go together: the two sides of an account.|Debit a credit patří k sobě: dvě strany účtu (má dáti a dal).
+acc-exam-a2-dialogue|d2|Credit is on the right, so debit is on the left.|Credit je vpravo, debit je tedy vlevo: left.
+acc-exam-a2-dialogue|d3|An account has two sides: the debit side and the credit side.|Účet má dvě strany: debit side a credit side.
+acc-exam-a2-dialogue|d4|The cash goes down, because the company pays. It takes -s.|Peněz ubývá, protože firma platí. Osoba it, proto -s: pays.
+acc-exam-a2-dialogue|d5|An asset going down (cash) goes on the credit side.|Úbytek aktiva (peněz) se píše na stranu credit.
+acc-exam-a2-dialogue|d6|We study = both of us: together.|Can we study = my oba: together (společně).
+acc-seminar-b1-dialogue|d0|On credit = you buy now and pay later. The company has not paid yet.|On credit = koupíš teď, zaplatíš později. Firma ještě nezaplatila.
+acc-seminar-b1-dialogue|d1|A journal entry uses at least two accounts, so plural.|Účetní zápis má aspoň dva účty, proto množné číslo.
+acc-seminar-b1-dialogue|d2|Furniture the company uses for years is a fixed asset.|Nábytek, který firma používá roky, je fixed asset (dlouhodobý majetek).
+acc-seminar-b1-dialogue|d3|The company now has more furniture, so the asset increases. It takes -s.|Firma má víc nábytku, aktivum tedy roste: increases, s -s.
+acc-seminar-b1-dialogue|d4|Money the company owes to suppliers: accounts payable.|Peníze, které firma dluží dodavatelům: accounts payable.
+acc-seminar-b1-dialogue|d5|You pay an invoice. The company = it, so pays.|Fakturu platíš. The company = it, proto pays.
+acc-seminar-b1-dialogue|d6|Money leaves the company, so cash goes on the credit side.|Peníze odcházejí z firmy, proto cash na straně credit.
+acc-seminar-b1-dialogue|d7|Total debits and total credits must be the same: equal.|Součet obou stran se musí rovnat: equal.
+acc-oral-b2-dialogue|d0|The other method is accrual accounting. The next answer names it.|Druhá metoda je accrual accounting. Jmenuje ji hned další odpověď.
+acc-oral-b2-dialogue|d1|Cash accounting looks at when the cash moves.|Cash accounting sleduje, kdy se pohnou peníze (cash).
+acc-oral-b2-dialogue|d2|Accrual accounting records income and costs when they occur, paid or not.|Accrual accounting účtuje výnosy a náklady, když vzniknou (occur), i nezaplacené.
+acc-oral-b2-dialogue|d3|Performance = how well the company is doing.|Performance = jak se firmě daří.
+acc-oral-b2-dialogue|d4|The goods were delivered in December, so the revenue belongs there.|Zboží bylo dodáno v prosinci, proto tam patří výnos: revenue.
+acc-oral-b2-dialogue|d5|Depreciate = spread the cost of an asset over the years it is used.|Depreciate = odepisovat, rozložit cenu majetku na roky používání.
+acc-oral-b2-dialogue|d6|Depreciation is a cost in the income statement: an expense.|Odpis je ve výsledovce náklad: an expense.
+acc-oral-b2-dialogue|d7|Carrying value = the value of the asset on the balance sheet.|Carrying value = účetní hodnota majetku v rozvaze.

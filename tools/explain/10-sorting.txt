@@ -1,0 +1,154 @@
+countable-uncountable|c0|You can say one, two, three of them: one egg, two eggs.|Dá se počítat po kusech: one egg, two eggs.
+countable-uncountable|c1|No a/an and no plural: some advice, not two advices.|Bez a/an a bez množného čísla: some advice, ne two advices.
+food-sort|c0|You can count the pieces: one potato, two potatoes.|Dá se počítat po kusech: one potato, two potatoes.
+food-sort|c1|You take some of it, not one or two: some rice, some bread.|Bere se trochu, ne jeden nebo dva: some rice, some bread.
+regular-irregular|c0|The past ends in -ed: walk, walked.|Minulý čas končí na -ed: walk, walked.
+regular-irregular|c1|The past has its own form, without -ed: go, went.|Minulý čas má vlastní tvar, bez -ed: go, went.
+formal-informal|c0|Long, full phrases for people you don't know well.|Delší, plné fráze pro lidi, které dobře neznáš.
+formal-informal|c1|Short, relaxed phrases for friends.|Krátké, uvolněné fráze pro přátele.
+keys-plurals|c0|Most words just add -s: book, books.|Většina slov přidá jen -s: book, books.
+keys-plurals|c1|After -s, -x, -ch, -sh add -es: box, boxes.|Po -s, -x, -ch, -sh přidej -es: box, boxes.
+keys-plurals|c2|Consonant + y changes to -ies: city, cities.|Souhláska + y se mění na -ies: city, cities.
+keys-plurals|c3|The whole word changes, with no -s: man, men.|Mění se celé slovo, bez -s: man, men.
+nationalities-sort|c0|The nationality ends in -an or -ian: Italian.|Národnost končí na -an nebo -ian: Italian.
+nationalities-sort|c1|The nationality ends in -ish: Spanish.|Národnost končí na -ish: Spanish.
+nationalities-sort|c2|The nationality ends in -ese: Japanese.|Národnost končí na -ese: Japanese.
+jobs-sort|c0|These people work in the street, on the road or on a building site.|Tito lidé pracují venku, na cestách nebo na stavbě.
+jobs-sort|c1|These people work at a desk, mostly with a computer.|Tito lidé pracují u stolu, většinou s počítačem.
+jobs-sort|c2|These people make, bring or sell food and things.|Tito lidé připravují, nosí nebo prodávají jídlo a zboží.
+pp-forms-sort|c0|Both forms are the same: buy, bought, bought.|Oba tvary jsou stejné: buy, bought, bought.
+pp-forms-sort|c1|The two forms are different: go, went, gone.|Tvary se liší: go, went, gone.
+modal-past-sort|c0|Must, can't, might + have: you were not there, you only guess.|Must, can't, might + have: nebyl jsi u toho, jen odhaduješ.
+modal-past-sort|c1|Should or shouldn't + have: you think it was a mistake.|Should nebo shouldn't + have: myslíš, že to byla chyba.
+comparatives-sort|c0|Short words add -er and -est: tall, taller, the tallest.|Krátká slova přidají -er a -est: tall, taller, the tallest.
+comparatives-sort|c1|Longer words take more and the most: more expensive.|Delší slova mají more a the most: more expensive.
+comparatives-sort|c2|They have their own forms: good, better, the best.|Mají vlastní tvary: good, better, the best.
+city-country-sort|c0|Things you find where many people live close together.|Věci tam, kde žije mnoho lidí blízko sebe.
+city-country-sort|c1|Things you find near nature, away from the crowds.|Věci blízko přírody, daleko od davů.
+linking-sort|c0|Something is surprising or different: like but.|Něco je překvapivé nebo jiné: jako ale.
+linking-sort|c1|It answers why: like because.|Odpovídá na otázku proč: jako protože.
+linking-sort|c2|It says what happened because of it: like so.|Říká, co z toho vyplynulo: jako takže.
+linking-sort|c3|It adds one more point: like and.|Přidává další bod: jako a.
+pic-city-country-sort|c0|Things from streets with many people and buildings.|Věci z ulic, kde je hodně lidí a budov.
+pic-city-country-sort|c1|Things from farms, fields and nature.|Věci z farmy, polí a přírody.
+action-state-sort|c0|You can see somebody doing it: She is cooking.|Je vidět, že to někdo dělá: She is cooking.
+action-state-sort|c1|A thought, a feeling or having something: I know, not I am knowing.|Myšlenka, pocit nebo vlastnictví: I know, ne I am knowing.
+for-since-sort|c0|For + how long it takes: for two hours.|For + jak dlouho: for two hours.
+for-since-sort|c1|Since + when it started: since Monday.|Since + kdy to začalo: since Monday.
+rhymes-sort|c0|Listen to the end, not the spelling: light, kite.|Poslouchej konec, ne pravopis: light, kite.
+rhymes-sort|c1|The end sounds like the name of the letter A: play, grey.|Konec zní jako název písmene A: play, grey.
+rhymes-sort|c2|The end sounds like old: cold, told.|Konec zní jako old: cold, told.
+rhymes-sort|c3|The end sounds like car: star, guitar.|Konec zní jako car: star, guitar.
+house-sort|c0|Here you cook and keep food.|Tady se vaří a je tu jídlo.
+house-sort|c1|Here you wash.|Tady se myjeme.
+house-sort|c2|Here you sit, relax and watch TV.|Tady se sedí, odpočívá a kouká na televizi.
+house-sort|c3|Here you sleep and keep your clothes.|Tady se spí a je tu oblečení.
+day-words-sort|c0|The first part of the day, from sunrise to noon.|První část dne, od východu slunce do poledne.
+day-words-sort|c1|From twelve o'clock to about five or six.|Od dvanácti asi do pěti nebo šesti.
+day-words-sort|c2|From the end of the afternoon until the next morning.|Od konce odpoledne až do rána.
+shopping-sort|c0|Things you eat or cook with.|Věci k jídlu a na vaření.
+shopping-sort|c1|Things you wear.|Věci, které si oblékáš nebo obouváš.
+shopping-sort|c2|Things that work with electricity.|Věci na elektřinu.
+adjective-endings-sort|c0|Usually full of it: hopeful = full of hope.|Většinou plný něčeho: hopeful = plný naděje.
+adjective-endings-sort|c1|Without it: homeless = without a home.|Bez něčeho: homeless = bez domova.
+adjective-endings-sort|c2|From a noun: danger, dangerous.|Z podstatného jména: danger, dangerous.
+adjective-endings-sort|c3|Usually from a verb: act, active.|Většinou ze slovesa: act, active.
+modals-meaning-sort|c0|You know how to do it, or you are able to: can, could.|Umíš to nebo jsi toho schopný: can, could.
+modals-meaning-sort|c1|Maybe it will happen, maybe not: may, might.|Možná se to stane, možná ne: may, might.
+modals-meaning-sort|c2|You say what is a good idea: should.|Říkáš, co je dobrý nápad: should.
+modals-meaning-sort|c3|Only if something else were true: would.|Jen kdyby platilo něco jiného: would.
+home-adjectives-sort|c0|The word makes you want to live there.|Slovo, po kterém tam chceš bydlet.
+home-adjectives-sort|c1|The word tells you about a problem.|Slovo, které mluví o problému.
+this-that-sort|c0|One thing, and it is near you.|Jedna věc a je blízko.
+this-that-sort|c1|One thing, and it is far from you.|Jedna věc a je daleko.
+this-that-sort|c2|More than one, and they are near you.|Víc věcí a jsou blízko.
+this-that-sort|c3|More than one, and they are far from you.|Víc věcí a jsou daleko.
+hotel-sort|c0|Peter had a bad stay: everything here is a problem.|Peter měl špatný pobyt: samé problémy.
+hotel-sort|c1|Anna had a great stay: everything here is nice.|Anna měla skvělý pobyt: samé hezké věci.
+speaking-phrases-sort|c0|You don't answer yet, you get a moment to think.|Ještě neodpovídáš, získáváš chvilku na rozmyšlenou.
+speaking-phrases-sort|c1|You give an answer, but you show you are not sure.|Odpovídáš, ale dáváš najevo, že si nejsi jistý.
+speaking-phrases-sort|c2|You think the same.|Myslíš si totéž.
+speaking-phrases-sort|c3|You think something different, but you say it gently.|Myslíš si něco jiného, ale říkáš to jemně.
+hotel-roles-sort|c0|The guest has a problem and asks for help.|Host má problém a žádá o pomoc.
+hotel-roles-sort|c1|The receptionist asks questions and offers help.|Recepční se ptá a nabízí pomoc.
+trip-planning-sort|c0|A question: you want to hear what the others think.|Otázka: chceš slyšet názor ostatních.
+trip-planning-sort|c1|A new idea for the group: How about, Why don't we, We could.|Nový nápad pro skupinu: How about, Why don't we, We could.
+trip-planning-sort|c2|You say yes to the idea.|Říkáš nápadu ano.
+trip-planning-sort|c3|You don't like the idea.|Nápad se ti nelíbí.
+exam-vocab-sort|c0|How your body feels when you are not well.|Co cítíš, když jsi nemocný.
+exam-vocab-sort|c1|Words for talking about a film.|Slova, kterými se mluví o filmu.
+exam-vocab-sort|c2|Words that help you find the way.|Slova, která ti ukážou cestu.
+exam-vocab-sort|c3|Words about your job, pay and time at work.|Slova o práci, platu a pracovní době.
+state-verbs-sort|c0|A thought, a feeling or having something: I need, not I am needing.|Myšlenka, pocit nebo vlastnictví: I need, ne I am needing.
+state-verbs-sort|c1|You can see somebody doing it: He is running.|Je vidět, že to někdo dělá: He is running.
+passive-sort|c0|The subject does the action: Someone stole my bike.|Podmět něco dělá: Someone stole my bike.
+passive-sort|c1|Be + past participle. Something happens to the subject: My bike was stolen.|Be + příčestí. S podmětem se něco děje: My bike was stolen.
+clothes-sort|c0|You wear these when it is hot.|Nosí se, když je horko.
+clothes-sort|c1|You wear these when it is cold.|Nosí se, když je zima.
+transport-sort|c0|You can stand or walk inside, or you sit on top of it: a bus, a bike.|Dá se v něm stát nebo chodit, nebo se na něm sedí: a bus, a bike.
+transport-sort|c1|Small, and you sit down right away: a car, a taxi.|Malé, hned si sedáš: a car, a taxi.
+sport-sort|c0|Games, most with a ball, and music: play tennis, play the guitar.|Hry, často s míčem, a hudba: play tennis, play the guitar.
+sport-sort|c1|The word ends in -ing: go swimming.|Slovo končí na -ing: go swimming.
+sport-sort|c2|Exercise and fighting sports, without a ball: do yoga, do karate.|Cvičení a bojové sporty, bez míče: do yoga, do karate.
+a-an-sort|c0|The word starts with a consonant sound. University starts with the sound yu.|Slovo začíná souhláskou ve výslovnosti. University začíná jako „ju“.
+a-an-sort|c1|The word starts with a vowel sound. In hour and honest you don't say the h.|Slovo začíná samohláskou ve výslovnosti. V hour a honest se h nečte.
+time-prep-sort|c0|At + clock time, night, the weekend and holidays like Christmas.|At + hodina, night, the weekend a svátky jako Christmas.
+time-prep-sort|c1|On + a day or a date, also with a part of the day: on Friday evening.|On + den nebo datum, i s částí dne: on Friday evening.
+time-prep-sort|c2|In + a longer time: month, season, year, the morning.|In + delší doba: měsíc, roční období, rok, the morning.
+days-months-order|c0|There are seven, and in English they all end in -day.|Je jich sedm a anglicky všechny končí na -day.
+days-months-order|c1|There are twelve of them in a year.|Je jich dvanáct v roce.
+make-do-sort|c0|Often you create something new: a cake, noise, a plan.|Často vzniká něco nového: a cake, noise, a plan.
+make-do-sort|c1|Work, study and activities: homework, the dishes, sport.|Práce, učení a činnosti: homework, the dishes, sport.
+collocations-sort-b1|c0|We take a photo, a taxi, a break.|Říká se take a photo, take a taxi, take a break.
+collocations-sort-b1|c1|We have a shower, fun, a party.|Říká se have a shower, have fun, have a party.
+collocations-sort-b1|c2|You get it: catch a cold, the bus, a fish. Things catch fire.|Chytíš to: catch a cold, the bus, a fish. Něco začne hořet: catch fire.
+collocations-sort-b1|c3|You are too late, not there, or sad without somebody.|Něco nestihneš, nejsi tam, nebo ti někdo chybí.
+appearance-sort|c0|It describes the hair on the head, or no hair.|Popisuje vlasy na hlavě, nebo že žádné nejsou.
+appearance-sort|c1|It describes the whole person: height and weight.|Popisuje celou postavu: výšku a váhu.
+appearance-sort|c2|You see it on somebody's face.|Je to vidět na obličeji.
+crime-sort-b2|c0|What somebody did against the law.|Co někdo udělal proti zákonu.
+crime-sort-b2|c1|Somebody: a criminal, or a person in court.|Někdo: pachatel nebo člověk u soudu.
+crime-sort-b2|c2|What the court can give you for a crime.|Co může za trestný čin uložit soud.
+be-do-sort-a1|c0|No verb follows, only an adjective, a place, an age or a job: I'm not tired.|Nenásleduje sloveso, jen vlastnost, místo, věk nebo povolání: I'm not tired.
+be-do-sort-a1|c1|Another verb follows: work, like, live, play.|Následuje další sloveso: work, like, live, play.
+biz-words-sort-b2|c0|Words about what a company earns, pays or plans to spend.|Slova o tom, co firma vydělá, zaplatí nebo plánuje utratit.
+biz-words-sort-b2|c1|It is somebody you work with or for.|Je to někdo, s kým nebo pro koho pracuješ.
+biz-words-sort-b2|c2|What you need before, during and after a meeting.|Co patří k poradě: před ní, při ní i po ní.
+toast-moves-sort-a2|c0|You say hello and ask people to listen.|Pozdravíš a poprosíš o pozornost.
+toast-moves-sort-a2|c1|You say you are glad they came, and what the event is.|Řekneš, že jsi rád, že přišli, a co se slaví.
+toast-moves-sort-a2|c2|You speak to visitors who travelled here.|Mluvíš k hostům, kteří přijeli.
+toast-moves-sort-a2|c3|You talk about the past year and say thank you.|Mluvíš o uplynulém roce a děkuješ.
+toast-moves-sort-a2|c4|You tell people to enjoy the evening.|Vyzveš lidi, ať si večer užijí.
+toast-moves-sort-a2|c5|Last move: glasses up and drink to something.|Poslední krok: zvednout sklenice a připít si.
+toast-occasions-sort-b1|c0|Look for the end of the year: Christmas, new year, a break.|Hledej konec roku: Christmas, new year, a break.
+toast-occasions-sort-b1|c1|Look for a new position at work and success.|Hledej novou pozici v práci a úspěch.
+toast-occasions-sort-b1|c2|It is about one person and the year ahead of them.|Je to o jednom člověku a o jeho dalším roce.
+toast-occasions-sort-b1|c3|Somebody is leaving: without him, stay in touch.|Někdo odchází: without him, stay in touch.
+b1-fixed-phrases-sort|c0|Learn them whole: at least (aspoň), at once (hned), at first (zpočátku).|Uč se je celé: at least (aspoň), at once (hned), at first (zpočátku).
+b1-fixed-phrases-sort|c1|How something happens or is done: by mistake, by hand.|Jak se něco stane nebo dělá: by mistake (omylem), by hand (ručně).
+b1-fixed-phrases-sort|c2|Learn them whole: in fact (vlastně), in advance (předem), in half (napůl).|Uč se je celé: in fact (vlastně), in advance (předem), in half (napůl).
+b1-fixed-phrases-sort|c3|Learn them whole: on purpose (schválně), on foot (pěšky), on fire (v plamenech).|Uč se je celé: on purpose (schválně), on foot (pěšky), on fire (v plamenech).
+b1-verb-patterns-sort|c0|These verbs take to + verb. Many look to the future: decide to go.|Po těchto slovesech je to + sloveso. Často míří do budoucna: decide to go.
+b1-verb-patterns-sort|c1|These verbs take -ing: enjoy going, avoid going.|Po těchto slovesech je -ing: enjoy going, avoid going.
+articles-b2-sort|c0|Seas, rivers, deserts, groups of islands or mountains, and names with Kingdom or Republic.|Moře, řeky, pouště, skupiny ostrovů, pohoří a názvy s Kingdom nebo Republic.
+articles-b2-sort|c1|One mountain, one lake, cities, continents, most streets, bridges and airports.|Jedna hora, jedno jezero, města, světadíly, většina ulic, mostů a letišť.
+trends-sort|c0|After it the number is higher than before.|Číslo je potom vyšší než předtím.
+trends-sort|c1|After it the number is lower than before.|Číslo je potom nižší než předtím.
+trends-sort|c2|The number stays where it is.|Číslo zůstává tam, kde je.
+ps-sort-do-does|c0|Do goes with I, you, we, they and with more than one person.|Do patří k I, you, we, they a k více lidem.
+ps-sort-do-does|c1|Does goes with he, she, it and with one person or thing.|Does patří k he, she, it a k jedné osobě nebo věci.
+ps-sort-endings|c0|Most verbs just add -s. Vowel + y stays: play, plays.|Většina sloves přidá jen -s. Samohláska + y zůstává: play, plays.
+ps-sort-endings|c1|After -ch, -sh, -s, -x and -o add -es: watch, watches.|Po -ch, -sh, -s, -x a -o přidej -es: watch, watches.
+ps-sort-endings|c2|Consonant + y changes to -ies: study, studies.|Souhláska + y se mění na -ies: study, studies.
+ps-sort-be-or-do|c0|No verb in the sentence, only an adjective, a place or a noun.|Ve větě není sloveso, jen vlastnost, místo nebo podstatné jméno.
+ps-sort-be-or-do|c1|There is another verb: work, like, live, sell, speak.|Je tu další sloveso: work, like, live, sell, speak.
+b2-register-sort|c0|Full, careful phrases for a letter or a serious email.|Plné, pečlivé fráze do dopisu nebo vážného e-mailu.
+b2-register-sort|c1|Short and relaxed, often with words left out: Got to go.|Krátké a uvolněné, často s vynechanými slovy: Got to go.
+b2-email-phrases|c0|It starts the email: a greeting, thanks, or why you write.|Začíná e-mail: pozdrav, poděkování nebo důvod.
+b2-email-phrases|c1|A polite question: could you, would it be possible.|Zdvořilá prosba: could you, would it be possible.
+b2-email-phrases|c2|It ends the email: what comes next, or goodbye.|Uzavírá e-mail: co bude dál, nebo rozloučení.
+c1-hedging|c0|May, seems, tend to, some people: you leave room for doubt.|May, seems, tend to, some people: necháváš prostor pro pochybnost.
+c1-hedging|c1|Proves, definitely, clearly, everybody: no room for doubt.|Proves, definitely, clearly, everybody: žádný prostor pro pochybnost.
+c1-prefixes-sort|c0|These adjectives take un-: unusual, unfair, unclear, unaware.|Tato přídavná jména mají un-: unusual, unfair, unclear, unaware.
+c1-prefixes-sort|c1|In- becomes im- before p: impossible, impatient, but indirect, informal.|In- se před p mění na im-: impossible, impatient, ale indirect, informal.
+c1-prefixes-sort|c2|Dis- is common with verbs: disagree, disappear. Also dishonest.|Dis- bývá u sloves: disagree, disappear. Také dishonest.
