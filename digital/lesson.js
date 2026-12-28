@@ -879,26 +879,6 @@
     sec.append(a);
   }
 
-  /* "More like this": asks Ondřej (his inbox) to make a Volume 2 of this exercise */
-  function who() { var n = (S.name || "").trim(); if (n) return n; try { return localStorage.getItem("lf-name") || "A student"; } catch (e) { return "A student"; } }
-  function sendNote(subject, message) {
-    return fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ access_key: "076182cf-8546-4cfe-be8f-e8f8f6f88a89", subject: subject, from_name: "Lesson Follow-up", name: who(), message: message }) })
-      .then(function (r) { return r.json(); }).then(function (j) { if (!j.success) throw 0; });
-  }
-  /* "More like this": ONCE, at the top of the whole lesson. Asks Ondřej (his inbox) for a Volume 2 */
-  function moreLikeLesson() {
-    var mk = "lf-more-" + slug, row = el("div", "morerow"), btn = button(ic("more") + "More like this (Volume 2)", "light", function () {
-      try { if (!(S.name || "").trim() && !localStorage.getItem("lf-name")) { var nm = (prompt("Your surname? (so your teacher knows who wants Volume 2)") || "").trim(); if (nm) localStorage.setItem("lf-name", nm); } } catch (e) {}
-      btn.disabled = true; btn.innerHTML = "Asking…";
-      sendNote("Volume 2 wanted: " + L.title, "A student liked this lesson and wants more.\nStudent: " + who() + "\nLesson: " + L.title + "\nLink: " + lessonLink() + "\nDate: " + new Date().toLocaleString())
-        .then(function () { try { localStorage.setItem(mk, "1"); } catch (e) {} thanks(); })
-        .catch(function () { btn.disabled = false; btn.innerHTML = ic("more") + "More like this (Volume 2)"; msg.textContent = "It didn't send. Check your internet and try again."; });
-    }), msg = el("span", "small", "");
-    function thanks() { btn.hidden = true; msg.textContent = "The team is working on Volume 2 of this lesson, just for you."; }
-    try { if (localStorage.getItem(mk)) thanks(); } catch (e) {}
-    row.append(btn, msg); return row;
-  }
   /* like / dislike on every activity, with public counts (assets/likes.js) */
   function likeBtns(sec, b, id) { if (window.lfLike) { var row = el("div", "likerow"); row.append(window.lfLike("l-" + slug + "-" + id, b.title)); sec.append(row); } }
 
@@ -1016,7 +996,6 @@
   if (T) bar.append(button(ic("send") + "Send to my teacher", "tg send", function () { document.getElementById("finish").scrollIntoView({ behavior: "smooth" }); }));
   else bar.append(button(ic("share") + "Share with students", "tg", openShare));
   root.append(bar);
-  if (!T) root.append(moreLikeLesson());
 
   var layout = el("div", "llayout");
   var toc = el("nav", "toc"); toc.setAttribute("aria-label", "Lesson steps");

@@ -295,7 +295,7 @@ html.ecb-night .why1,.lesson-night .why1{background:#2B2617;color:#F3EAD3;border
 /* link to one exercise (4 Dec 2026) */
 .one-share{margin-top:14px;padding-top:10px;border-top:1px dashed var(--line);display:flex;justify-content:flex-end}
 .one-share .lbtn{font-size:13px;padding:7px 12px}
-.only1 .blk:not(.the1),.only1 .lmain>.part,.only1 .toc,.only1 .lhead,.only1 .morerow,.only1 .likerow,.only1 .keep,.only1 .back,.only1 .blksend{display:none!important}
+.only1 .blk:not(.the1),.only1 .lmain>.part,.only1 .toc,.only1 .lhead,.only1 .likerow,.only1 .keep,.only1 .back,.only1 .blksend{display:none!important}
 .only1 .llayout{grid-template-columns:1fr!important}
 .only1 .the1 .one-share{display:none}
 .only1-note{background:var(--soft2);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:14px 0;font-size:16px}.only1-note summary{cursor:pointer;font-weight:600;min-height:36px;display:flex;align-items:center}.only1 .lbar{margin-top:8px}
@@ -349,7 +349,6 @@ table.dgrid td.g-mine textarea{width:100%;border:1px solid var(--line);border-ra
 
 .boardbox{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:6px 12px 2px;margin:8px 0 12px}.boardbox>.prose{max-height:42vh;overflow:auto}.boardbox summary{cursor:pointer;font-weight:700;font-size:14px;padding:4px 0}.boardbox .prose h4{margin:10px 0 2px;font-size:14px}
 
-.morerow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 0}
 
 /* print: no hint text inside the empty fields; they print as plain writing lines */
 @media print{input::placeholder,textarea::placeholder{color:transparent!important;opacity:0!important}input[type=text],input:not([type]),textarea{border:0!important;border-bottom:1px solid #555!important;background:transparent!important;box-shadow:none!important;border-radius:0!important}}
@@ -398,7 +397,6 @@ html.lf-dark .lbtn.tg[aria-pressed="true"]{color:#fff}
 .dic-present{background-image:url("../assets/icons/present.svg")}
 .dic-like{background-image:url("../assets/icons/like.svg")}
 .dic-dislike{background-image:url("../assets/icons/dislike.svg")}
-.dic-more{background-image:url("../assets/icons/more.svg")}
 
 /* the bar was see-through, so exercise text showed behind it while scrolling: now solid, with a soft shadow, and one tidy row of pills */
 .lbar{background:var(--page);backdrop-filter:none;box-shadow:0 6px 16px -8px rgba(27,42,71,.35);margin-left:0;margin-right:0}
@@ -406,10 +404,9 @@ html.lf-dark .lbtn.tg[aria-pressed="true"]{color:#fff}
 .likerow{display:flex;gap:8px;margin:10px 0 0}
 .lbtn.lk[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#111}
 html.lf-dark .lbtn.lk[aria-pressed="true"]{color:#111}
-.lmain+.morerow,.morerow{margin:6px 0 4px}
 /* print: only what you can read, fill in or do on paper */
 @media print{
- .morerow,.likerow,.tonly,.blksend,.road,.wbox,.one-share,.bimg.big+.x{display:none!important}
+ .likerow,.tonly,.blksend,.road,.wbox,.one-share,.bimg.big+.x{display:none!important}
  .blk .lbtn:not(.opt):not(.chip),.blk .player,.blk .bars,.blk audio,.t-video,.t-link,.t-survey{display:none!important}
  .listen .script{display:block!important;opacity:1!important;height:auto!important;max-height:none!important}
  .blk{border:1px solid #bbb}
