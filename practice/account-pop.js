@@ -16,9 +16,9 @@
     var d = el('dialog', 'acpop'), top = el('div', 'acpop-top'), body = el('div', 'acpop-in'), h = el('h2', '', 'Don\u2019t lose your progress');
     h.id = 'acpop-h'; h.tabIndex = -1; d.setAttribute('aria-labelledby', 'acpop-h');
     var x = el('button', 'acpop-x', '\u00d7'); x.type = 'button'; x.setAttribute('aria-label', 'Close');
-    top.append(icon('cup', 52), h, el('p', 'acpop-free', 'A free account keeps it safe.'), x);
+    top.append(icon('cup', 52), h, el('p', 'acpop-free', 'A free account keeps it safe on every device.'), x);
     var ul = el('ul', 'acpop-l');
-    [['book', 'Your saved words stay with you.'], ['restart', 'Your mistakes wait for you to repeat them.'], ['key', 'Phone or computer, your progress is the same.']].forEach(function (r) {
+    [['flame', 'Your streak is the same on your phone and computer.'], ['book', 'Your saved words stay with you.'], ['restart', 'Your mistakes wait for you to repeat them.']].forEach(function (r) {
       var li = el('li'); li.append(icon(r[0], 24), el('div', '', r[1])); /* a div, so the Czech line goes under the text */ ul.append(li);
     });
     var g = el('div', 'acpop-g'), no = el('button', 'acpop-no', 'Not now'); no.type = 'button';
