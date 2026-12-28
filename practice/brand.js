@@ -315,7 +315,7 @@
     /* somebody who has practised here before sees "Not finished" and the streak first, the introduction after them (27 Dec 2026) */
     if (cardSlot && daysDone().length) { var hero = document.querySelector('.bhero'), rowEl = cardSlot.closest('.bh-row'); if (hero && rowEl) { hero.parentNode.insertBefore(rowEl, hero); document.documentElement.classList.add('lf-back'); } }
     helperPills(); whenSync(hwBanner);
-    if (cardSlot) { var cd = card(stamps(), false), pb = progressBox(); if (daysDone().length) cardSlot.append(pb, cd); else cardSlot.append(cd, pb); }
+    if (cardSlot) { var cd = card(stamps(), false), pb = progressBox(); if (daysDone().length || pb.querySelector('.pg-nf')) cardSlot.append(pb, cd); else cardSlot.append(cd, pb); }
     softReveal();
     var ids = Object.keys(window.EXERCISES || {}).filter(function (k) { return !/^ai-/.test(k); });
     var sur = document.getElementById('surprise');
