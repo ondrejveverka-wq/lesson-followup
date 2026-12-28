@@ -122,5 +122,25 @@
  "Verbs with -ing or to": {
   "file": "verbs-with-ing-or-to-worksheet.png",
   "level": "A2 to B2"
+ },
+ "Have something done": {
+  "file": "have-something-done-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Inversion and cleft sentences": {
+  "file": "inversion-and-cleft-sentences-worksheet.png",
+  "level": "C1"
+ },
+ "Phrasal verbs": {
+  "file": "phrasal-verbs-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Used to": {
+  "file": "used-to-worksheet.png",
+  "level": "A2 to B2"
+ },
+ "Wishes": {
+  "file": "wishes-worksheet.png",
+  "level": "B1 to C1"
  }
 }

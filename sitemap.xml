@@ -40,6 +40,11 @@
   <url><loc>https://lessonfollowup.com/practice/worksheet-the-verb-be.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-there-is-there-are.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-verbs-with-ing-or-to.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/worksheet-have-something-done.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/worksheet-inversion-and-cleft-sentences.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/worksheet-phrasal-verbs.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/worksheet-used-to.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/worksheet-wishes.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/index.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/level-a1.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/level-a2.html</loc></url>
@@ -62,7 +67,7 @@
   <url><loc>https://lessonfollowup.com/practice/type-listen-and-write.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/type-word-drill.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/type-reading.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/topic-phrasal-verbs.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-phrasal-verbs.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/phrasal-verbs-worksheet.png</image:loc><image:title>Phrasal verbs worksheet, A2 to B1 (Frázová slovesa)</image:title><image:caption>Phrasal verbs worksheet for A2 to B1: sentences to complete (Frázová slovesa), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-present-perfect.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/present-perfect-worksheet.png</image:loc><image:title>Present perfect worksheet, A2 to B2 (Předpřítomný čas)</image:title><image:caption>Present perfect worksheet for A2 to B2: sentences to complete (Předpřítomný čas), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-much-many-some-any.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/much-many-some-any-worksheet.png</image:loc><image:title>Much, many, some, any worksheet, A1 to B1 (Množství: much, many, some, any)</image:title><image:caption>Much, many, some, any worksheet for A1 to B1: sentences to complete (Množství: much, many, some, any), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-idioms.html</loc></url>
@@ -98,6 +103,7 @@
   <url><loc>https://lessonfollowup.com/practice/topic-articles.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/articles-worksheet.png</image:loc><image:title>Articles worksheet, A1 to B2 (Člen (a / an / the))</image:title><image:caption>Articles worksheet for A1 to B2: sentences to complete (Člen (a / an / the)), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-linking-words.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/linking-words-worksheet.png</image:loc><image:title>Linking words worksheet, B1 to B2 (Spojovací výrazy)</image:title><image:caption>Linking words worksheet for B1 to B2: sentences to complete (Spojovací výrazy), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-verbs-with-ing-or-to.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/verbs-with-ing-or-to-worksheet.png</image:loc><image:title>Verbs with -ing or to worksheet, A2 to B2 (Sloveso + -ing, nebo to)</image:title><image:caption>Verbs with -ing or to worksheet for A2 to B2: sentences to complete (Sloveso + -ing, nebo to), from Lesson Follow Up</image:caption></image:image></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-wishes.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/wishes-worksheet.png</image:loc><image:title>Wishes worksheet, B1 to C1 (Přací věty: I wish, if only)</image:title><image:caption>Wishes worksheet for B1 to C1: sentences to complete (Přací věty: I wish, if only), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-c1-speaking-linking-interaction.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-picture-practice.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-present-perfect-continuous.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/present-perfect-continuous-worksheet.png</image:loc><image:title>Present perfect continuous worksheet, B1 (Předpřítomný čas průběhový)</image:title><image:caption>Present perfect continuous worksheet for B1: sentences to complete (Předpřítomný čas průběhový), from Lesson Follow Up</image:caption></image:image></url>
@@ -114,10 +120,13 @@
   <url><loc>https://lessonfollowup.com/practice/topic-so-such-too-enough.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/so-such-too-enough-worksheet.png</image:loc><image:title>So, such, too, enough worksheet, A2 to B1 (So, such, too, enough (tak, takový, příliš, dost))</image:title><image:caption>So, such, too, enough worksheet for A2 to B1: sentences to complete (So, such, too, enough (tak, takový, příliš, dost)), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-question-tags.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/question-tags-worksheet.png</image:loc><image:title>Question tags worksheet, A2 to B2 (Dovětkové otázky (question tags))</image:title><image:caption>Question tags worksheet for A2 to B2: sentences to complete (Dovětkové otázky (question tags)), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-there-is-there-are.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/there-is-there-are-worksheet.png</image:loc><image:title>There is, there are worksheet, A1 to A2 (Vazba there is / there are (je, jsou))</image:title><image:caption>There is, there are worksheet for A1 to A2: sentences to complete (Vazba there is / there are (je, jsou)), from Lesson Follow Up</image:caption></image:image></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-have-something-done.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/have-something-done-worksheet.png</image:loc><image:title>Have something done worksheet, B1 to B2 (Nechat si něco udělat)</image:title><image:caption>Have something done worksheet for B1 to B2: sentences to complete (Nechat si něco udělat), from Lesson Follow Up</image:caption></image:image></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-used-to.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/used-to-worksheet.png</image:loc><image:title>Used to worksheet, A2 to B2 (Used to, be used to, get used to)</image:title><image:caption>Used to worksheet for A2 to B2: sentences to complete (Used to, be used to, get used to), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-collocations.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-speaking-prompts.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-say-tell-speak-talk.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/say-tell-speak-talk-worksheet.png</image:loc><image:title>Say, tell, speak, talk worksheet, A2 to B1 (Říct, povědět, mluvit: say, tell, speak, talk)</image:title><image:caption>Say, tell, speak, talk worksheet for A2 to B1: sentences to complete (Říct, povědět, mluvit: say, tell, speak, talk), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-false-friends.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/false-friends-worksheet.png</image:loc><image:title>False friends worksheet, B1 to B2 (Zrádná slova v angličtině)</image:title><image:caption>False friends worksheet for B1 to B2: sentences to complete (Zrádná slova v angličtině), from Lesson Follow Up</image:caption></image:image></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-inversion-and-cleft-sentences.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/inversion-and-cleft-sentences-worksheet.png</image:loc><image:title>Inversion and cleft sentences worksheet, C1 (Zdůraznění: inverze a vytýkací vazby)</image:title><image:caption>Inversion and cleft sentences worksheet for C1: sentences to complete (Zdůraznění: inverze a vytýkací vazby), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-business-english.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-listening-true-stories.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-word-drill.html</loc></url>
@@ -141,7 +150,6 @@
   <url><loc>https://lessonfollowup.com/practice/topic-what-s-happening-now.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-is-the-truck-ready.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html</loc></url>
-  <url><loc>https://lessonfollowup.com/practice/topic-advanced-grammar.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/topic-accounting.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/l/beyond-christmas.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/l/beyond-christmas-starter.html</loc></url>
