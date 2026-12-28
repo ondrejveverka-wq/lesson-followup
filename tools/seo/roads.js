@@ -13,54 +13,67 @@ module.exports = {
     mail: true,
   },
   'Present simple': {
+    mail: true,
     after: ['ps-he-gap', 'ps-order', 'listen-restaurant-a1'],
     later: [['ps-dodoes-quiz', 'steps-ps1-2'], ['ps-negative-gap', 'steps-ps2-3']],
   },
   'The verb be': {
+    mail: true,
     after: ['be-order', 'steps-be-2', 'listen-train-a1'],
     later: [['steps-be-3', 'mistake-20-fix'], ['ps-be-or-do-circle', 'ps-sort-be-or-do']],
   },
   'Present perfect': {
+    mail: true,
     after: ['pp-basic-gap', 'pp-for-since', 'listen-viewing-b1'],
     later: [['just-yet-gap', 'steps-pp-2'], ['past-or-perfect', 'steps-pp-past-2']],
   },
   'Past continuous': {
+    mail: true,
     after: ['zoo-mistakes-gap', 'pastcont-mistakes-circle', 'listen-dancing-b2'],
     later: [['zoo-actions-match', 'usa-pastcont-gap'], ['usa-mixed-gap', 'usa-quiz']],
   },
   'Future forms': {
+    mail: true,
     after: ['steps-goingto-3', 'present-for-future-quiz', 'listen-delivery-b1'],
     later: [['ppf-gap', 'present-for-future-gap'], ['future-continuous-quiz', 'ppf-order']],
   },
   'Modal verbs': {
+    mail: true,
     after: ['modals-meaning-sort', 'have-to-quiz', 'listen-hotel-a2'],
     later: [['modals-quiz', 'kinball-quiz'], ['modals-gap', 'deduction-quiz-b1']],
   },
   'Conditionals': {
+    mail: true,
     after: ['conjunctions-b1-quiz', 'third-conditional-gap', 'listen-launch-b2'],
     later: [['if-alternatives-quiz', 'third-conditional-quiz'], ['b2-mixed-conditionals', 'if-alternatives-match']],
   },
   'Passive voice': {
+    mail: true,
     after: ['passive-gap', 'passive-order', 'listen-four-day-week-b2'],
     later: [['budapest-passive-gap', 'passive-b2-gap'], ['reporting-passive-gap', 'b2-reporting-passive']],
   },
   'Articles': {
+    mail: true,
     after: ['articles-gap', 'mistake-06-choose', 'listen-eiffel-b1'],
     later: [['articles-gap-b1', 'mistake-06-fix'], ['articles-quiz-b1', 'articles-b2-quiz']],
   },
   'Prepositions': {
+    mail: true,
     after: ['prep-time-quiz', 'prep-place-quiz', 'listen-pharmacy-a1'],
     later: [['prepositions-gap', 'dep-prep-gap'], ['prep-dependent-gap', 'b2-prepositions-adjectives']],
   },
   'Comparatives and superlatives': {
+    mail: true,
     after: ['comp-gap', 'steps-compare-2', 'listen-shopping-a2'],
     later: [['superlative-gap', 'mistake-19-fix'], ['compare-sup-quiz', 'steps-compare-3']],
   },
   'Much, many, some, any': {
+    mail: true,
     after: ['few-little-quiz', 'mistake-04-choose', 'listen-toast-a2'],
     later: [['mistake-04-fix', 'mistake-05-choose'], ['mistake-05-fix', 'both-either-quiz']],
   },
   'Linking words': {
+    mail: true,
     after: ['linking-quiz', 'linking-gap', 'listen-shortest-war-b1'],
     later: [['linking-contrast-quiz', 'linking-order'], ['linking-contrast-gap', 'linking-reason-quiz']],
   },
