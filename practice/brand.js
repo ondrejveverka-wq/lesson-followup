@@ -250,13 +250,13 @@
     c.append(row);
     var tchr = false; try { var tj = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); tchr = !!(tj && tj.token); } catch (e) {}
     var mp = mk('a', 'pg-go', tchr ? 'My students \u203A' : 'My progress and homework \u203A'); mp.href = tchr ? '../teacher.html' : 'account.html'; c.append(mp); /* a signed-in teacher gets the teacher's page, not the student account (26 Dec 2026) */
-    if (!l) wrap.append(c);
+    wrap.append(c);
     /* card 2: the exercise I opened and did not finish */
     if (l) {
       var u = mk('div', 'progcard pg-nf'); u.append(mk('h3', 'pg-h', 'Not finished'));
       u.append(mk('p', 'pg-sub', 'You started this exercise but did not finish it:'));
       u.append(mk('p', 'pg-big pg-title', ex[l.s].title));
-      var a = mk('a', 'pg-go', 'Finish it ›'); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; u.append(a); wrap.append(u, c); /* the unfinished exercise first: it is the one thing to tap */
+      var a = mk('a', 'pg-go', 'Finish it ›'); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; u.append(a); wrap.append(u);
     }
     return wrap;
   }
@@ -312,10 +312,8 @@
   /* ---------- index page: intro, demo, surprise, card ---------- */
   window.lfIndex = function () {
     var cardSlot = document.getElementById('stampslot');
-    /* somebody who has practised here before sees "Not finished" and the streak first, the introduction after them (27 Dec 2026) */
-    if (cardSlot && daysDone().length) { var hero = document.querySelector('.bhero'), rowEl = cardSlot.closest('.bh-row'); if (hero && rowEl) { hero.parentNode.insertBefore(rowEl, hero); document.documentElement.classList.add('lf-back'); } }
     helperPills(); whenSync(hwBanner);
-    if (cardSlot) { var cd = card(stamps(), false), pb = progressBox(); if (daysDone().length || pb.querySelector('.pg-nf')) cardSlot.append(pb, cd); else cardSlot.append(cd, pb); }
+    if (cardSlot) cardSlot.append(card(stamps(), false), progressBox()); /* below the introduction: coffee card, streak, then Not finished (Ondrej's choice, 28 Dec 2026) */
     softReveal();
     var ids = Object.keys(window.EXERCISES || {}).filter(function (k) { return !/^ai-/.test(k); });
     var sur = document.getElementById('surprise');
