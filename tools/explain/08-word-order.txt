@@ -1,0 +1,209 @@
+word-order|0|Subject + has + past participle. The time (since 2019) goes to the end.|Podmět + has + příčestí. Čas (since 2019) stojí na konci.
+word-order|1|After Could you tell me …, use normal word order: where the station is.|Po Could you tell me … je pořádek slov jako v oznamovací větě: where the station is.
+word-order|2|Never goes between have and the past participle: have never been.|Never stojí mezi have a příčestím: have never been.
+word-order|3|Question: question words + does + subject + basic verb.|Otázka: tázací výraz + does + podmět + základní tvar slovesa.
+word-order|4|Subject + didn't + basic verb + object. Yesterday goes to the end.|Podmět + didn't + základní tvar + předmět. Yesterday stojí na konci.
+word-order|5|How long + have + subject + been + -ing.|How long + have + podmět + been + -ing.
+word-order|6|After I'm not sure, use normal word order: the train leaves.|Po I'm not sure je pořádek slov jako v oznamovací větě: the train leaves.
+word-order|7|Usually goes before the main verb. Place comes before time.|Usually stojí před hlavním slovesem. Místo je před časem.
+question-order|0|Question word + did + subject + basic verb: Where did you go …?|Tázací slovo + did + podmět + základní tvar: Where did you go …?
+question-order|1|How long + have + subject + past participle.|How long + have + podmět + příčestí.
+question-order|2|After Do you know …, use normal word order: what time it is.|Po Do you know … je pořádek slov jako v oznamovací větě: what time it is.
+question-order|3|What + are + subject + -ing. The time goes to the end.|What + are + podmět + -ing. Čas stojí na konci.
+question-order|4|Have + subject + ever + past participle.|Have + podmět + ever + příčestí.
+question-order|5|Talk to somebody: the little word to stays after the verb.|Talk to somebody: slůvko to zůstává za slovesem.
+question-order|6|Why + didn't + subject + basic verb. The time goes to the end.|Why + didn't + podmět + základní tvar. Čas stojí na konci.
+question-order|7|How often stays together at the start, then do + subject + verb.|How often stojí spolu na začátku, pak do + podmět + sloveso.
+past-simple-order|0|Subject + past verb + object, then the place at the end.|Podmět + minulý tvar + předmět, místo až na konci.
+past-simple-order|1|Subject + didn't + basic verb + object.|Podmět + didn't + základní tvar + předmět.
+past-simple-order|2|Did + subject + basic verb. The time goes to the end.|Did + podmět + základní tvar. Čas stojí na konci.
+past-simple-order|3|Subject + past verb + object. The time (last month) goes to the end.|Podmět + minulý tvar + předmět. Čas (last month) stojí na konci.
+past-simple-order|4|Because starts the reason, then subject + verb: because it rained.|Because uvádí důvod, pak podmět + sloveso: because it rained.
+past-simple-order|5|After the verb: where (to Vienna), how (by train), when (last weekend).|Po slovese: kam (to Vienna), čím (by train), kdy (last weekend).
+past-simple-order|6|Where + did + subject + basic verb + object.|Where + did + podmět + základní tvar + předmět.
+past-simple-order|7|How (well) goes before when (last night).|Jak (well) stojí před kdy (last night).
+fox-questions-order|0|Question word + does + subject + basic verb.|Tázací slovo + does + podmět + základní tvar slovesa.
+fox-questions-order|1,7|A yes/no question: does + subject + basic verb.|Zjišťovací otázka: does + podmět + základní tvar slovesa.
+fox-questions-order|2|What time stays together, then does + subject + basic verb.|What time stojí spolu, pak does + podmět + základní tvar.
+fox-questions-order|3|Why + doesn't + subject + basic verb. Speak to somebody.|Why + doesn't + podmět + základní tvar. Speak to somebody (mluvit s někým).
+fox-questions-order|4|How + does + subject + verb. Pay for something: for stays before the thing.|How + does + podmět + sloveso. Pay for something: for stojí před věcí.
+fox-questions-order|5|Live with somebody: with stays at the end of the question.|Live with somebody: with zůstává na konci otázky.
+fox-questions-order|6|The first does makes the question, the second word do is the action.|První does tvoří otázku, druhé do je samotná činnost (dělat).
+doctor-order|0|What is the subject here, so the verb comes right after it: What seems …|What je tu podmět, proto hned za ním stojí sloveso: What seems …
+doctor-order|1|Fall off something: off goes right after the verb. The time goes to the end.|Fall off something: off stojí hned za slovesem. Čas je na konci.
+doctor-order|2|Question first (Does it hurt), then when + normal word order.|Nejdřív otázka (Does it hurt), pak when + běžný pořádek slov.
+doctor-order|3|Should + basic verb, then how long (for a few days).|Should + základní tvar, pak jak dlouho (for a few days).
+doctor-order|4|Advice starts with the verb: Take. How often goes to the end.|Pokyn začíná slovesem: Take. Jak často stojí na konci.
+doctor-order|5|How long + have + subject + past participle + object.|How long + have + podmět + příčestí + předmět.
+doctor-order|6|A/an goes before the adjective, and the adjective before the noun: a terrible headache.|Člen a stojí před přídavným jménem a to před podstatným: a terrible headache.
+doctor-order|7|Can + subject + verb + person + thing: give me something.|Can + podmět + sloveso + osoba + věc: give me something.
+ppf-order|0|Every evening = a habit, so present simple: he cooks.|Every evening = zvyk, proto přítomný čas prostý: he cooks.
+ppf-order|1|Last night = finished past: we watched.|Last night = uzavřená minulost: we watched.
+ppf-order|2|Next month = a plan: am going to + basic verb.|Next month = plán: am going to + základní tvar.
+ppf-order|3|A question about Friday, which is over: Did + subject + basic verb.|Otázka na pátek, který už skončil: Did + podmět + základní tvar.
+ppf-order|4|Subject + doesn't + basic verb + object.|Podmět + doesn't + základní tvar + předmět.
+ppf-order|5|Tomorrow = a plan: are going to + basic verb.|Tomorrow = plán: are going to + základní tvar.
+ppf-order|6|A habit with she: walks. The time (every morning) goes to the end.|Zvyk, osoba she: walks. Čas (every morning) stojí na konci.
+ppf-order|7|Go out stays together. Because starts the reason.|Go out stojí spolu. Because uvádí důvod.
+modal-past-order|0|Must have + past participle: you are sure it happened.|Must have + příčestí: jsi si jistý, že se to stalo.
+modal-past-order|1|Shouldn't have + past participle: it was a mistake to do it.|Shouldn't have + příčestí: byla chyba to udělat.
+modal-past-order|2|Can't have + past participle: you are sure it did not happen.|Can't have + příčestí: jsi si jistý, že se to nestalo.
+modal-past-order|3|Should have + past participle: it was a good idea, but we didn't do it.|Should have + příčestí: byl to dobrý nápad, ale neudělali jsme to.
+modal-past-order|4|Might have + past participle: maybe it happened.|Might have + příčestí: možná se to stalo.
+modal-past-order|5|Could have + past participle, then if + had + past participle.|Could have + příčestí, pak if + had + příčestí.
+modal-past-order|6|Can't have + past participle. Yet goes to the end.|Can't have + příčestí. Yet stojí na konci.
+modal-past-order|7|Must have been + very + adjective. The time goes to the end.|Must have been + very + přídavné jméno. Čas stojí na konci.
+pastperfect-order|0|The meeting finished first, then we arrived. The earlier action takes had finished.|Schůzka skončila dřív, než jsme přišli. Dřívější děj má had finished.
+pastperfect-order|1|First she lost the keys (had lost), then she realised.|Nejdřív klíče ztratila (had lost), pak si to uvědomila.
+pastperfect-order|2|Subject + hadn't + past participle. How long goes to the end.|Podmět + hadn't + příčestí. Jak dlouho stojí na konci.
+pastperfect-order|3|Question: Had + subject + past participle.|Otázka: Had + podmět + příčestí.
+pastperfect-order|4|Already goes between had and the past participle: had already left.|Already stojí mezi had a příčestím: had already left.
+pastperfect-order|5|Never goes between had and the past participle: had never flown.|Never stojí mezi had a příčestím: had never flown.
+pastperfect-order|6|The reason came earlier: because he hadn't called.|Důvod přišel dřív: because he hadn't called.
+pastperfect-order|7|How long + had + subject + past participle, then before + past simple.|How long + had + podmět + příčestí, pak before + minulý čas prostý.
+games-famous-order|0|Alive is an adjective, so the question starts with is, not does.|Alive je přídavné jméno, proto otázka začíná is, ne does.
+games-famous-order|1|A singer is a noun, so ask with is.|A singer je podstatné jméno, proto se ptáme pomocí is.
+games-famous-order|2,6|There is an action verb, so does + subject + basic verb.|Je tu sloveso děje, proto does + podmět + základní tvar.
+games-famous-order|3|A past question with an action: did + subject + basic verb.|Otázka na minulý děj: did + podmět + základní tvar.
+games-famous-order|4|Famous for something. Famous is an adjective, so ask with is.|Famous for something. Famous je přídavné jméno, proto is.
+games-famous-order|5|English says be born, and the past is was: Was he born …?|Anglicky je to be born, v minulosti was: Was he born …?
+games-famous-order|7|Older is an adjective, so ask with is. Then than.|Older je přídavné jméno, proto is. Pak than.
+linking-order|0|Although + subject + verb, then a comma and the surprising part.|Although + podmět + sloveso, pak čárka a překvapivá část.
+linking-order|1|First the result, then because + the reason.|Nejdřív výsledek, pak because + důvod.
+linking-order|2|However starts the second sentence and has a comma after it.|However začíná druhou větu a je za ním čárka.
+linking-order|3|Unless = if not. After unless comes subject + verb: unless you come.|Unless = pokud ne. Po unless je podmět + sloveso: unless you come.
+linking-order|4|First the reason, then so + the result.|Nejdřív důvod, pak so + následek.
+linking-order|5|But joins two opposite ideas: first the good one, then the problem.|But spojuje dvě protikladné myšlenky: nejdřív to dobré, pak problém.
+linking-order|6|First the result, then because + the reason.|Nejdřív výsledek, pak because + důvod.
+linking-order|7|Even though + subject + verb, then a comma and the surprising part.|Even though + podmět + sloveso, pak čárka a překvapivá část.
+cond-order|0|A real future possibility: if + present, then will.|Skutečná možnost v budoucnu: if + přítomný čas, pak will.
+cond-order|1|Imagined, not true now: if I were, then would.|Jen představa, ne skutečnost: if I were, pak would.
+cond-order|2|About the past that didn't happen: if + had called, then would have answered.|Minulost, která se nestala: if + had called, pak would have answered.
+cond-order|3|Always true: present simple in both parts.|Platí vždy: přítomný čas prostý v obou částech.
+cond-order|4|Imagined now: if + past simple, then would.|Představa o přítomnosti: if + minulý čas prostý, pak would.
+cond-order|5|Question first: What would you do, then if + past simple.|Nejdřív otázka: What would you do, pak if + minulý čas prostý.
+cond-order|6|A real possibility: if + present (don't leave), then will.|Skutečná možnost: if + přítomný čas (don't leave), pak will.
+cond-order|7|The past that didn't happen: if + had studied, then would have passed.|Minulost, která se nestala: if + had studied, pak would have passed.
+passive-order|0|Passive: was + past participle, then by + who did it.|Trpný rod: was + příčestí, pak by + kdo to udělal.
+passive-order|1|A general fact: is + past participle, then where.|Obecný fakt: is + příčestí, pak kde.
+passive-order|2,5|Future passive: will be + past participle. The time goes to the end.|Budoucí trpný rod: will be + příčestí. Čas stojí na konci.
+passive-order|3,6|Past passive: was + past participle. The time goes to the end.|Minulý trpný rod: was + příčestí. Čas stojí na konci.
+passive-order|4|A general fact: is + past participle, then where it is grown.|Obecný fakt: is + příčestí, pak kde se pěstuje.
+passive-order|7|Question: are + subject + past participle. How often goes to the end.|Otázka: are + podmět + příčestí. Jak často stojí na konci.
+logistics-order|0,1,2,6|In a question is comes first, then the subject.|V otázce je is na prvním místě, pak podmět.
+logistics-order|3|Can + subject + basic verb. Please goes to the end.|Can + podmět + základní tvar. Please stojí na konci.
+logistics-order|4,7|Question word + is + subject.|Tázací slovo + is + podmět.
+logistics-order|5|A statement: subject + are + place.|Oznamovací věta: podmět + are + místo.
+shopping-order|0|Try on + this: this goes in the middle, try this on.|Try on + this: this stojí uprostřed, try this on.
+shopping-order|1|Do + subject + have + object, then in size M.|Do + podmět + have + předmět, pak in size M.
+shopping-order|2|Can + subject + basic verb. We pay by card.|Can + podmět + základní tvar. Říká se pay by card.
+shopping-order|3|I'd like to + basic verb, then the second part with here's.|I'd like to + základní tvar, pak druhá část s here's.
+shopping-order|4|Look for something, and the adjective goes before the noun: cheap jeans.|Look for something a přídavné jméno před podstatným: cheap jeans.
+shopping-order|5|How much + is + the thing.|How much + is + věc.
+shopping-order|6|Too goes before the adjective, for me after it: too small for me.|Too stojí před přídavným jménem, for me za ním: too small for me.
+shopping-order|7|Where + are + subject (more than one room).|Where + are + podmět (místností je víc).
+intro-order|0|Hello first, then my name is + your name.|Nejdřív Hello, pak my name is + tvoje jméno.
+intro-order|1|Come from + a place: subject + verb + from Brno.|Come from + místo: podmět + sloveso + from Brno.
+intro-order|2|Work as + an + job.|Work as + an + povolání.
+intro-order|3|A fixed phrase, always in this order: Nice to meet you.|Ustálená fráze, vždy v tomto pořadí: Nice to meet you.
+intro-order|4|Subject + play + the + instrument. When goes to the end.|Podmět + play + the + nástroj. Kdy stojí na konci.
+intro-order|5|This is + who the person is, then the name.|This is + kdo to je, pak jméno.
+party-order|0|How about + -ing: How about having …|How about + -ing: How about having …
+party-order|1|First the good side, then but + the problem.|Nejdřív klad, pak but + problém.
+party-order|2|What about + a thing or a place is a short suggestion.|What about + věc nebo místo je krátký návrh.
+party-order|3|A suggestion: we could + basic verb.|Návrh: we could + základní tvar.
+party-order|4|I think + subject + should + basic verb.|I think + podmět + should + základní tvar.
+party-order|5|Completely goes before the verb agree.|Completely stojí před slovesem agree.
+story-ladder-order|0|Set the scene: when, then subject + was + place.|Uveď situaci: kdy, pak podmět + was + místo.
+story-ladder-order|1|Want to + basic verb: wanted to finish.|Want to + základní tvar: wanted to finish.
+story-ladder-order|2|But starts the problem. Stop + -ing: stopped working.|But uvádí problém. Stop + -ing: stopped working.
+story-ladder-order|3|Try to + basic verb, then where.|Try to + základní tvar, pak kde.
+story-ladder-order|4|Hand something in: it goes in the middle. On time goes to the end.|Hand something in: it stojí uprostřed. On time je na konci.
+story-ladder-order|5|Next time = future: will + basic verb. When goes to the end.|Next time = budoucnost: will + základní tvar. Kdy stojí na konci.
+indirect-q-order|0|After Could you tell me, use normal word order: where the bank is, not where is.|Po Could you tell me je běžný pořádek slov: where the bank is, ne where is.
+indirect-q-order|1|After Do you know there is no does: what time it starts.|Po Do you know už není does: what time it starts.
+indirect-q-order|2|After Can you tell me there is no does: how much it costs.|Po Can you tell me už není does: how much it costs.
+indirect-q-order|3|I wonder if + subject + verb. It is not a question, so she is.|I wonder if + podmět + sloveso. Není to otázka, proto she is.
+indirect-q-order|4|After Do you know there is no does: where he lives.|Po Do you know už není does: where he lives.
+indirect-q-order|5|After Could you tell me there is no does: when the shop opens.|Po Could you tell me už není does: when the shop opens.
+routine-order|0|Subject + wake up + at + time.|Podmět + wake up + at + čas.
+routine-order|1|Then starts the sentence. English says have a shower.|Then začíná větu. Anglicky se říká have a shower.
+routine-order|2|Usually goes before the main verb: I usually have.|Usually stojí před hlavním slovesem: I usually have.
+routine-order|3|Where comes first, then how: to work by tram.|Nejdřív kam, pak čím: to work by tram.
+routine-order|4|Get home has no to. The time goes to the end.|Get home je bez to. Čas stojí na konci.
+routine-order|5|Subject + have + lunch, then the time.|Podmět + have + lunch, pak čas.
+routine-order|6|In the evening can start the sentence. Then subject + verb.|In the evening může větu začínat. Pak podmět + sloveso.
+routine-order|7|Go to bed has no the. The time goes to the end.|Go to bed je bez the. Čas stojí na konci.
+be-order|0|Where + are + you, and from stays at the end.|Where + are + you a from zůstává na konci.
+be-order|1|Subject (My name) + is + the name.|Podmět (My name) + is + jméno.
+be-order|2|In a question is comes first: Is your flat …?|V otázce je is první: Is your flat …?
+be-order|3|Subject + aren't + very + adjective.|Podmět + aren't + very + přídavné jméno.
+be-order|4|How old + is + subject. English asks about age with be.|How old + is + podmět. Na věk se anglicky ptáme pomocí be.
+be-order|5|It + isn't + the thing.|It + isn't + věc.
+ps-order|0|The first do makes the question, the second do is the action.|První do tvoří otázku, druhé do je činnost (dělat).
+ps-order|1|Your sister = she: Where + does + subject + basic verb.|Your sister = she: Where + does + podmět + základní tvar.
+ps-order|2|Do + subject + have + any + plural noun.|Do + podmět + have + any + množné číslo.
+ps-order|3|What time stays together, then do + subject + verb.|What time stojí spolu, pak do + podmět + sloveso.
+ps-order|4|How often stays together, then does + subject + go swimming.|How often stojí spolu, pak does + podmět + go swimming.
+ps-order|5|Subject + doesn't + basic verb + object.|Podmět + doesn't + základní tvar + předmět.
+ps-order|6|Why + do + subject + want to + basic verb.|Why + do + podmět + want to + základní tvar.
+inversion-order-c1|0|Never at the start turns the order around: have I felt.|Never na začátku obrátí pořádek slov: have I felt.
+inversion-order-c1|1|Not only at the start: is it. After but the order is normal: it is also.|Not only na začátku: is it. Po but je pořádek běžný: it is also.
+inversion-order-c1|2|Rarely at the start needs do before the subject: do we eat.|Rarely na začátku vyžaduje do před podmětem: do we eat.
+inversion-order-c1|3|Had I known = If I had known. Had moves to the start.|Had I known = If I had known. Had jde na začátek.
+inversion-order-c1|4|Under no circumstances at the start: should you sign.|Under no circumstances na začátku: should you sign.
+inversion-order-c1|5|Only then at the start needs did before the subject.|Only then na začátku vyžaduje did před podmětem.
+inversion-order-c1|6|Hardly had + subject + past participle, then when.|Hardly had + podmět + příčestí, pak when.
+inversion-order-c1|7|Little at the start: did she know. It means she didn't know at all.|Little na začátku: did she know. Znamená, že vůbec netušila.
+causative-b2-order|0|Somebody did it for me: had + the thing + past participle.|Někdo to udělal za mě: had + věc + příčestí.
+causative-b2-order|1|Is having + the thing + past participle: her nails done.|Is having + věc + příčestí: her nails done.
+causative-b2-order|2|Get + the thing + past participle: get the roof repaired.|Get + věc + příčestí: get the roof repaired.
+causative-b2-order|3|Do makes the question, then have + the thing + past participle.|Do tvoří otázku, pak have + věc + příčestí.
+causative-b2-order|4|Got + the thing + past participle: his passport renewed.|Got + věc + příčestí: his passport renewed.
+causative-b2-order|5|Should get + the thing + past participle: your eyes tested.|Should get + věc + příčestí: your eyes tested.
+the-more-b2-order|0|The + comparative + subject + verb, twice.|The + druhý stupeň + podmět + sloveso, dvakrát.
+the-more-b2-order|1|The sooner + subject + verb, then only the better.|The sooner + podmět + sloveso, pak už jen the better.
+the-more-b2-order|2,3,4|The + comparative + subject + verb in both halves.|The + druhý stupeň + podmět + sloveso v obou polovinách.
+the-more-b2-order|5|The + comparative + noun in both halves, with no verb.|The + druhý stupeň + podstatné jméno v obou polovinách, bez slovesa.
+formal-conditionals-c1-order|0|Should you have = If you have. Should moves to the start.|Should you have = If you have. Should jde na začátek.
+formal-conditionals-c1-order|1|Were I you = If I were you. Were moves to the start.|Were I you = If I were you. Were jde na začátek.
+formal-conditionals-c1-order|2|Had it not been for = If it hadn't been for. Not goes after it.|Had it not been for = If it hadn't been for. Not stojí až za it.
+formal-conditionals-c1-order|3|Should + subject + basic verb = if something goes wrong.|Should + podmět + základní tvar = kdyby se něco pokazilo.
+formal-conditionals-c1-order|4|Had we left = If we had left. Then would have + past participle.|Had we left = If we had left. Pak would have + příčestí.
+formal-conditionals-c1-order|5|Were it not for = If it weren't for. Not goes after it.|Were it not for = If it weren't for. Not stojí až za it.
+formal-conditionals-c1-order|6|Should + subject + basic verb: the price rise, with no -s.|Should + podmět + základní tvar: the price rise, bez -s.
+formal-conditionals-c1-order|7|Had they listened = If they had listened. Then would have + past participle.|Had they listened = If they had listened. Pak would have + příčestí.
+biz-phone-order-b1|0|Could + I + basic verb: Could I speak to …|Could + I + základní tvar: Could I speak to …
+biz-phone-order-b1|1|I'm afraid makes bad news polite. Then the normal sentence.|I'm afraid zjemní špatnou zprávu. Pak běžná věta.
+biz-phone-order-b1|2|English says take a message. Can + I + basic verb.|Anglicky se říká take a message. Can + I + základní tvar.
+biz-phone-order-b1|3|Ask somebody to do something: ask him to call.|Ask somebody to do something: ask him to call.
+biz-phone-order-b1|4|Who is the subject, so 's calling comes right after it.|Who je podmět, proto hned za ním stojí 's calling.
+biz-phone-order-b1|5|Put somebody through: you goes in the middle.|Put somebody through (přepojit): you stojí uprostřed.
+ps-question-order|0,2|Do + subject + basic verb, then the place.|Do + podmět + základní tvar, pak místo.
+ps-question-order|1,3|Does + subject + basic verb, then the thing.|Does + podmět + základní tvar, pak předmět.
+ps-question-order|4|Where + do + subject + basic verb.|Where + do + podmět + základní tvar.
+ps-question-order|5|Does makes the question, do is the action.|Does tvoří otázku, do je činnost (dělat).
+ps-question-order2|0|Your sister = she: Where + does + subject + basic verb.|Your sister = she: Where + does + podmět + základní tvar.
+ps-question-order2|1|What time stays together, then do + subject + verb.|What time stojí spolu, pak do + podmět + sloveso.
+ps-question-order2|2|How often stays together, then does + subject + verb.|How often stojí spolu, pak does + podmět + sloveso.
+ps-question-order2|3|Usually goes between the subject and the main verb: they usually eat.|Usually stojí mezi podmětem a hlavním slovesem: they usually eat.
+ps-question-order2|4|Why + does + subject + basic verb + object.|Why + does + podmět + základní tvar + předmět.
+ps-question-order2|5|Which + noun stay together: Which bus, then do + subject + verb.|Which + podstatné jméno stojí spolu: Which bus, pak do + podmět + sloveso.
+acc-sentences-b2-order|0|Future passive: will be + past participle, then by + who.|Budoucí trpný rod: will be + příčestí, pak by + kdo.
+acc-sentences-b2-order|1|Had we known = If we had known. Then would have + past participle.|Had we known = If we had known. Pak would have + příčestí.
+acc-sentences-b2-order|2|When it is recorded: first the right moment, then not + the wrong one.|Kdy se účtuje: nejdřív správný okamžik, pak not + ten špatný.
+acc-sentences-b2-order|3|Despite + noun, then a comma and the surprising result.|Despite + podstatné jméno, pak čárka a překvapivý výsledek.
+acc-sentences-b2-order|4|Have to be + past participle, then before + subject + verb.|Have to be + příčestí, pak before + podmět + sloveso.
+acc-sentences-b2-order|5|Not only at the start needs did before the subject: did costs rise.|Not only na začátku vyžaduje did před podmětem: did costs rise.
+acc-sentences-a2-order|0|Subject + verb + object. How often goes to the end.|Podmět + sloveso + předmět. Jak často stojí na konci.
+acc-sentences-a2-order|1|Subject + have + object. The time goes to the end.|Podmět + have + předmět. Čas stojí na konci.
+acc-sentences-a2-order|2|The teacher = he or she, so the verb has -s: explains.|The teacher = on nebo ona, proto má sloveso -s: explains.
+acc-sentences-a2-order|3|Do + subject + basic verb + object.|Do + podmět + základní tvar + předmět.
+acc-sentences-a2-order|4|Subject + verb + object. Where goes to the end.|Podmět + sloveso + předmět. Kam stojí na konci.
+acc-sentences-a2-order|5|Subject + is + adjective, then but + the good side.|Podmět + is + přídavné jméno, pak but + klad.
+acc-sentences-b1-order|0|The first part shows something, that starts what it shows.|První část něco ukazuje, that uvádí, co ukazuje.
+acc-sentences-b1-order|1|If + present, then the rule: you have to + basic verb.|If + přítomný čas, pak pravidlo: you have to + základní tvar.
+acc-sentences-b1-order|2|Have to + hand in + object. The deadline goes to the end.|Have to + hand in + předmět. Termín stojí na konci.
+acc-sentences-b1-order|3|Has been + -ing + object, then for + how long.|Has been + -ing + předmět, pak for + jak dlouho.
+acc-sentences-b1-order|4|Ask somebody to do something: asked us to prepare.|Ask somebody to do something: asked us to prepare.
+acc-sentences-b1-order|5|Has not + past participle + object. Yet goes to the end.|Has not + příčestí + předmět. Yet stojí na konci.
