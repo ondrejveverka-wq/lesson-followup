@@ -1,0 +1,52 @@
+topic: Is the truck ready?
+title: Your first day at the dispatch desk: is, are, isn’t, aren’t
+lead: You can run a whole warehouse with two little words. Where is the truck? Are the parcels ready? Is Mr Novák in a meeting? ~ Se dvěma malými slovy zvládneš celý sklad. Kde je kamion? Jsou balíky připravené? Je pan Novák na schůzce?
+ws: One thing = is. More things = are. In a question, is or are goes first: Is the truck ready? Are the parcels ready?
+wg: The truck ___ at gate 3. | is | A1
+wg: The parcels ___ in the warehouse. | are | A1
+wg: ___ the driver here? Yes, he is. | Is | A1
+wg: ___ the pallets ready? Yes, they are. | Are | A1
+wg: Ms Hart is ___ the office. | in | A1
+wg: The container is ___ the port. | at | A1
+wg: Is the shipment here? No, it ___. | isn’t | A1
+wg: Are the papers ready? No, they ___. | aren’t | A1
+wg: Where ___ the invoice? | is | A1
+wg: Mr Novák is in ___ meeting. | a | A1
+wsskip: .*
+cz: Je kamion připravený?
+see: Does she drive trucks?; The verb be; Dispatch Desk
+src: Cambridge Dictionary, Cambridge Grammar
+## Is or are? || Is, nebo are?
+| One | More than one
+| The truck **is** ready. ~ Kamion je připravený. | The trucks **are** ready. ~ Kamiony jsou připravené.
+| The parcel **isn’t** here. ~ Balík tu není. | The parcels **aren’t** here. ~ Balíky tu nejsou.
+| **Is** the driver late? ~ Má řidič zpoždění? | **Are** the drivers late? ~ Mají řidiči zpoždění?
+To ask, change the order: the truck **is** → **is** the truck? You don’t need any other word. ~ Pro otázku jen prohoď pořadí. Žádné další slovo není potřeba.
+## Where is it? || Kde to je?
+| Place | Say
+| **the warehouse** ~ sklad | It’s **in** the warehouse.
+| **the office** ~ kancelář | She’s **in** the office.
+| **gate 3** ~ brána 3 | The driver is **at** gate 3.
+| **the port** ~ přístav | The container is **at** the port.
+| **the truck** ~ kamion | The parcels are **in** the truck.
+In = inside. At = the place on the map where something is. ~ In = uvnitř. At = místo, bod na mapě.
+Learn the words first: [[l-dispatch-desk-match-96|things and people on the board]] and [[l-dispatch-desk-match-101|the port, the train and customs]]. Then put them [[l-dispatch-desk-gap-97|into sentences]]. ~ Nejdřív slova: věci a lidé na tabuli, pak přístav, vlak a celnice. Potom je dej do vět.
+> Boss: Is the truck ready? ~ Je kamion připravený?
+> You: Yes, it is. It’s at gate 3. ~ Ano. Je u brány 3.
+> Boss: And the parcels? Are they in the truck? ~ A balíky? Jsou v kamionu?
+> You: No, they aren’t. They’re in the warehouse. ~ Ne, nejsou. Jsou ve skladu.
+> Boss: Where’s the driver? ~ Kde je řidič?
+> You: He’s in the office. ~ Je v kanceláři.
+## Say the good news and the bad news || Řekni dobrou i špatnou zprávu
+| Good ~ dobrá | Bad ~ špatná
+| It’s ready. ~ Je to připravené. | It isn’t ready. ~ Není to připravené.
+| It’s delivered. ~ Je to doručené. | It’s delayed. ~ Má to zpoždění.
+| It’s OK. ~ Je to v pořádku. | It’s damaged. ~ Je to poškozené.
+Practise these words with [[l-dispatch-desk-match-99|the phone call words]]. ~ Procvič si je na slovíčkách z telefonátu.
+! Is ready the truck? → Is the truck ready? ~ Po is jde nejdřív kdo nebo co.
+! The parcels is here. → The parcels are here. ~ Víc balíků = are.
+! Mr Novák is on meeting. → Mr Novák is in a meeting. ~ Na schůzce = in a meeting.
+! Yes, he’s. → Yes, he is. ~ Krátká odpověď ano se nestahuje.
+? Do I say Mr Novák or the Mr Novák? || Just Mr Novák, with no “the”. ~ Říká se Mr Novák, nebo the Mr Novák? || Jen Mr Novák, bez „the“.
+? What is the difference between Ms, Mrs and Miss? || Mrs is a married woman, Miss is an unmarried one. Ms says nothing about marriage, so it is the safe choice at work. ~ Jaký je rozdíl mezi Ms, Mrs a Miss? || Mrs je vdaná, Miss svobodná. Ms o manželství nic neříká, a proto je v práci nejjistější.
+? Is “it isn’t” the same as “it’s not”? || Yes. Both are correct and common. ~ Je „it isn’t“ totéž jako „it’s not“? || Ano, obojí je správně a běžné.

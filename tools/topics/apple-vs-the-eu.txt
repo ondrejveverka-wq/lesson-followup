@@ -1,0 +1,57 @@
+topic: Apple vs the EU
+title: Your phone, their rules: how to report an argument
+lead: Apple says one thing, Brussels says another, and your phone is in the middle. Learn the words for rules and technology, and how to pass on what each side said without taking sides. ~ Apple říká jedno, Brusel druhé a tvůj telefon je uprostřed. Nauč se slova o pravidlech a technice a jak předat, co kdo řekl, a nikomu nestranit.
+ws: says that + the same tense. said that + one step back: “We can’t” → they said they couldn’t. “We will” → they said they would.
+wg: The company said that it ___ (can) not launch the feature. | could | B1
+wg: They ___ us that they were working on it. | told | B1
+wg: She ___ that prices would go up. | said | B1
+wg: The new law does not ___ new features. (say no to) | prohibit | B2
+wg: Companies have to ___ the rules. | follow | B1
+wg: They asked to be exempt ___ the rule. | from | B2
+wg: The company will ___ the new phone in September. | launch | B1
+wg: An official rule is a ___. | regulation | B2
+wg: Users are worried ___ their privacy. | about | B1
+wg: They said they ___ (will) decide later. | would | B1
+wsskip: .*
+cz: Apple proti EU
+see: Reported speech; Business English; The Great Classroom Debate
+src: Apple Newsroom, European Commission: Digital Markets Act, British Council: reported speech
+## What is it about? || O co jde?
+The **Digital Markets Act** is an EU law for the biggest technology companies. The law calls them **gatekeepers**, because they decide who gets through the gate to millions of users. They have to give smaller companies a fair chance. ~ Akt o digitálních trzích je zákon EU pro největší technologické firmy. Říká jim gatekeepers, strážci brány, protože rozhodují, kdo se dostane k milionům uživatelů. Menším firmám musí dát férovou šanci.
+In June 2026 Apple announced that its new assistant, Siri AI, would not come to iPhones and iPads in the EU with iOS 27. In the middle of December 2026 there was still no date. ~ V červnu 2026 Apple oznámil, že nový asistent Siri AI nepřijde s iOS 27 na iPhony a iPady v EU. V polovině prosince 2026 stále neexistoval žádný termín.
+## Two sides || Dvě strany
+| Who | What they said
+| **Apple** | It said that the law would force it to give other assistants deep access to private data, and that this was dangerous. ~ Zákon by ho prý nutil dát cizím asistentům hluboký přístup k soukromým datům, a to je nebezpečné.
+| **The European Commission** ~ Evropská komise | It said that the law did not stop anyone from launching new products, and that the decision was Apple’s. ~ Zákon prý nikomu nebrání uvádět nové produkty a rozhodl se tak sám Apple.
+Notice that the table does not say who is right. That is what good reporting does. ~ Všimni si, že tabulka neříká, kdo má pravdu. Tak má dobrá zpráva vypadat.
+## Words for rules and technology || Slova o pravidlech a technice
+| Word | Czech
+| a regulation | nařízení
+| a restriction | omezení
+| to prohibit | zakázat
+| an obligation | povinnost
+| exempt from | osvobozený od
+| to launch | uvést na trh
+| a feature | funkce
+| privacy | soukromí
+Learn them [[l-apple-vs-eu-match-12|with their meanings]], [[l-apple-vs-eu-gap-13|in sentences]] or on [[l-apple-vs-eu-flip-11|cards]]. ~ Nauč se je s významem, ve větách nebo na kartičkách.
+## Choose the verb, choose the tone || Sloveso udává tón
+| Verb | What it tells the reader
+| **say** ~ říct | neutral, always safe ~ neutrální, vždy bezpečné
+| **claim** ~ tvrdit | maybe it isn’t true ~ možná to není pravda
+| **argue** ~ argumentovat | they give reasons ~ uvádějí důvody
+| **admit** ~ přiznat | they didn’t want to say it ~ nechtělo se jim to říct
+| **warn** ~ varovat | something bad may happen ~ může se stát něco zlého
+> Iva: Have you read about the new Siri? ~ Četl jsi o nové Siri?
+> Karel: Yes. Apple said it wouldn’t come to Europe yet. ~ Ano. Apple řekl, že do Evropy zatím nepřijde.
+> Iva: Why not? ~ Proč ne?
+> Karel: They told journalists it was about privacy. The EU says it’s about fair competition. ~ Novinářům řekli, že jde o soukromí. EU říká, že jde o férovou soutěž.
+> Iva: And who do you believe? ~ A komu věříš ty?
+> Karel: I’d like to hear both sides first. ~ Nejdřív chci slyšet obě strany.
+! They said us that … → They told us that … ~ Komu = told us. Bez osoby = said.
+! He said that he can’t come yesterday. → He said that he couldn’t come yesterday. ~ Po said se čas obvykle posouvá.
+! The EU have forbidden to use it. → The EU has banned it. ~ Forbid potřebuje osobu. O úřadech se hodí ban.
+! a new Apple’s phone → a new Apple phone ~ Značka před výrobkem je bez ’s.
+? Do I always change the tense after “said”? || No. When it is still true, you can keep it: She said she lives in Brno. ~ Musím po „said“ vždy posunout čas? || Ne. Když to pořád platí, můžeš ho nechat: She said she lives in Brno.
+? Is news singular? || Yes: The news is good. One piece of it is a piece of news. ~ Je news jednotné číslo? || Ano: The news is good. Jedna zpráva je a piece of news.
+? What is a spokesperson? || The person who speaks to journalists for a company or an office. ~ Kdo je spokesperson? || Mluvčí, člověk, který za firmu nebo úřad mluví s novináři.

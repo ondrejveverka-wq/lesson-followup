@@ -270,5 +270,69 @@
  "Word Drill": {
   "file": "word-drill-worksheet.png",
   "level": "A1 to B1"
+ },
+ "Apple vs the EU": {
+  "file": "apple-vs-the-eu-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Art Crime Files (True Crime)": {
+  "file": "art-crime-files-true-crime-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Beyond Christmas: Four Mystery Holidays": {
+  "file": "beyond-christmas-four-mystery-holidays-worksheet.png",
+  "level": "A2 to B2"
+ },
+ "Beyond Christmas (Starter): Four Mystery Holidays": {
+  "file": "beyond-christmas-starter-four-mystery-holidays-worksheet.png",
+  "level": "A1"
+ },
+ "Dispatch Desk": {
+  "file": "dispatch-desk-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Does she drive trucks?": {
+  "file": "does-she-drive-trucks-worksheet.png",
+  "level": "A1"
+ },
+ "How often? (late, delayed, cancelled)": {
+  "file": "how-often-late-delayed-cancelled-worksheet.png",
+  "level": "A1 to B1"
+ },
+ "How often?": {
+  "file": "how-often-worksheet.png",
+  "level": "A1"
+ },
+ "Is the truck ready?": {
+  "file": "is-the-truck-ready-worksheet.png",
+  "level": "A1"
+ },
+ "Keep it going: Birthday party": {
+  "file": "keep-it-going-birthday-party-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Keep it going: School eco project": {
+  "file": "keep-it-going-school-eco-project-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Planet Earth, You Are a Crew": {
+  "file": "planet-earth-you-are-a-crew-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Solve it by phone": {
+  "file": "solve-it-by-phone-worksheet.png",
+  "level": "A1 to A2"
+ },
+ "The Overlooked Story of America": {
+  "file": "the-overlooked-story-of-america-worksheet.png",
+  "level": "A2 to B2"
+ },
+ "What's happening now?": {
+  "file": "what-s-happening-now-worksheet.png",
+  "level": "A1 to A2"
+ },
+ "What's happening right now?": {
+  "file": "what-s-happening-right-now-worksheet.png",
+  "level": "A1 to A2"
  }
 }

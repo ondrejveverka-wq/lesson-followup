@@ -959,7 +959,7 @@ for (const H of HUBS) {
   if (explained) READ[topicName] = readMin;
   const lv = LEVELS.filter((L) => H.keys.some((k) => EX[k].level === L)), lvText = lv.length > 1 ? `${lv[0]} to ${lv[lv.length - 1]}` : lv[0];
   const byHtml = explained ? `<p class="art-by"><a href="#rule"><b>${readMin} min read</b></a><span>${H.keys.length} exercises</span><span>${lvText}</span></p>` : '';
-  const srcHtml = T ? `<p class="art-src"><b>Facts checked in:</b> ${T.src.map(([n, u]) => `<a href="${u}" rel="noopener" target="_blank">${esc(n)}</a>`).join(', ')}. Found a mistake? <a href="about.html">Tell me</a>.</p>` : '';
+  const srcHtml = T ? `<p class="art-src"><b>Look it up yourself:</b> ${T.src.map(([n, u]) => `<a href="${u}" rel="noopener" target="_blank">${esc(n)}</a>`).join(', ')}. Found a mistake? <a href="about.html">Tell me</a>.</p>` : '';
   const nextHtml = explained ? `<!--read-next:${topicName}-->` : '';
   const hubTitle = T ? `${topicName} (${czN.toLowerCase()}): ${T.title} \u00b7 Lesson Follow Up` : tens && TOPIC_CHART[topicName] ? `${topicName} \u2013 cvi\u010den\u00ed (${czN.toLowerCase()}) \u00b7 rules, chart, worksheet \u00b7 Lesson Follow Up` : tens ? `${topicName} (${czN}): rules and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
   const hubH1 = T ? `${topicName} (${czN})` : tens ? `${H.h1} (${czN})` : H.h1;

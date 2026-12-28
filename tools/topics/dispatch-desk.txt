@@ -1,0 +1,48 @@
+topic: Dispatch Desk
+title: The truck is stuck. Who do you call, and what do you say?
+lead: A pallet, an invoice, a driver in traffic and a customer who wants an answer now. These are the words that move goods, and the sentences that calm people down. ~ Paleta, faktura, řidič v koloně a zákazník, který chce odpověď hned. Tady jsou slova, která hýbou zbožím, a věty, které uklidní lidi.
+ws: load = nakládat, unload = vykládat. The truck is late. It will arrive late. Never lately (that means recently).
+wg: The truck is stuck in ___. | traffic | A2
+wg: We need to ___ the truck before it leaves. | load | A2
+wg: At the customer’s warehouse, they ___ the truck. | unload | A2
+wg: Please send me the ___, so that we can pay. | invoice | B1
+wg: The truck will arrive an hour ___. | late | A2
+wg: I’m calling ___ the shipment from Brno. | about | A2
+wg: I’m sorry ___ the delay. | for | A2
+wg: Could you ___ the delivery time, please? | confirm | B1
+wg: The shipment is expected ___ arrive on Monday. | to | B1
+wg: The driver uses a ___ to move heavy pallets. | forklift | B1
+wsskip: .*
+see: Solve it by phone; Is the truck ready?; Business English
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries
+## The road of one box || Cesta jedné krabice
+Follow one box and you meet almost every word you need. ~ Sleduj jednu krabici a potkáš skoro všechna slova, která potřebuješ.
+| Step | What happens
+| **1 Order** ~ objednávka | The customer orders goods from a **supplier**. ~ dodavatel
+| **2 Load** ~ naložit | A **forklift** puts the **pallets** on the truck at the **loading bay**. ~ vysokozdvižný vozík, palety, nakládací rampa
+| **3 Dispatch** ~ odeslat | The **shipment** leaves the **warehouse**. ~ zásilka, sklad
+| **4 Customs** ~ celnice | Outside the EU, officers check the goods and the papers. ~ Mimo EU se kontroluje zboží i papíry.
+| **5 Unload** ~ vyložit | The customer checks everything and signs the **delivery note**. ~ dodací list
+| **6 Pay** ~ zaplatit | The supplier sends an **invoice**. ~ faktura
+Learn them with [[dispatch-match|six basic words]], then [[dispatch-match-2|ten more from the warehouse]]. Prefer pictures? Here are [[pic-transport-match|transport and papers in pictures]]. ~ Začni šesti základními slovy, pak přidej deset dalších ze skladu. Máš radši obrázky? Zkus dopravu a papíry v obrázcích.
+## Delivery note or invoice? || Dodací list, nebo faktura?
+A **delivery note** travels with the goods and says what is in the boxes. An **invoice** says how much you have to pay. ~ Dodací list jede se zbožím a říká, co je v krabicích. Faktura říká, kolik máš zaplatit.
+## Three sentences that calm people down || Tři věty, které uklidní
+| Do this | Say this
+| **Say sorry once** ~ jednou se omluv | I’m sorry for the delay. ~ Omlouvám se za zpoždění.
+| **Say why** ~ řekni proč | The truck is stuck in traffic near Brno. ~ Kamion stojí v koloně u Brna.
+| **Give a new time** ~ dej nový čas | It should arrive by three o’clock. ~ Měl by dorazit do tří.
+The third sentence matters most. People can plan with a late truck. They can’t plan with “soon”. ~ Nejdůležitější je ta třetí. Se zpožděným kamionem se dá plánovat, se slovem „brzy“ ne.
+> Customer: Good morning. I’m calling about order 218. It isn’t here. ~ Dobré ráno, volám kvůli objednávce 218. Není tady.
+> Dispatcher: I’m sorry about that. Let me check. The driver is stuck in traffic. ~ To mě mrzí. Podívám se. Řidič stojí v koloně.
+> Customer: So when will it arrive? ~ Takže kdy dorazí?
+> Dispatcher: By three o’clock. I’ll call you if anything changes. ~ Do tří. Kdyby se něco změnilo, zavolám.
+> Customer: Thank you. That helps. ~ Děkuju, to mi pomůže.
+Now try [[dispatch-quiz|the right phrase for the situation]] and [[dispatch-gap|calls and e-mails with gaps]]. ~ Teď zkus vybrat správnou větu a doplnit telefonáty a maily.
+! The truck will arrive lately. → The truck will arrive late. ~ Lately znamená „v poslední době“.
+! I call because of the shipment. → I’m calling about the shipment. ~ Volám právě teď, proto I’m calling. A „kvůli“ je tady about.
+! We load now the pallets. → We are loading the pallets now. ~ Děje se to teď a now patří na konec.
+! The goods is ready. → The goods are ready. ~ Goods je v angličtině množné číslo.
+? Is it a truck or a lorry? || Both. Truck is American and is common in international business, lorry is British. ~ Je to truck, nebo lorry? || Obojí. Truck je americky a běžně se používá v mezinárodním obchodě, lorry je britsky.
+? What is the difference between shipment and delivery? || A shipment is the goods that travel. A delivery is the moment they arrive, or the goods that arrive. ~ Jaký je rozdíl mezi shipment a delivery? || Shipment je zboží, které někam jede. Delivery je doručení, nebo zboží, které dorazilo.
+? What does ETA mean? || Estimated time of arrival: the time when you expect the truck. ~ Co znamená ETA? || Odhadovaný čas příjezdu.

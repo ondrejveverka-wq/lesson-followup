@@ -1,0 +1,51 @@
+topic: Beyond Christmas: Four Mystery Holidays
+title: Oil, lamps, a new moon and 108 bells
+lead: Four holidays, four cultures. All of them are about family, food and light, and none of them is Christmas. Can you talk about somebody else’s holiday with respect? ~ Čtyři svátky, čtyři kultury. Všechny jsou o rodině, jídle a světle a žádný z nich nejsou Vánoce. Umíš mluvit o cizím svátku s respektem?
+ws: celebrate a holiday, observe a tradition, light a candle. It falls in October. It marks the end of Ramadan. It dates back to …
+wg: Muslims ___ during Ramadan: no food or drink in the day. | fast | B1
+wg: Families ___ (light) one more candle every night. | light | B1
+wg: Diwali usually ___ in October or November. | falls | B1
+wg: The festival ___ for five days. | lasts | B1
+wg: Eid al-Fitr marks the ___ of Ramadan. | end | B1
+wg: It’s a family ___ to bake cookies together. | tradition | A2
+wg: Some people say Christmas is too ___: only shops and money. | commercialised | B2
+wg: Children receive money ___ decorated envelopes. | in | B1
+wg: People ___ each other with “Eid Mubarak”. | greet | B1
+wg: He isn’t religious. He celebrates a ___ Christmas. | secular | B2
+wsskip: .*
+cz: Čtyři svátky za hranicemi Vánoc
+see: Beyond Christmas (Starter): Four Mystery Holidays; Christmas toast: say a few words; Countries & Nationalities
+src: Jewish Museum Berlin: Hanukkah, National Geographic: Diwali, History: Eid al-Fitr, Japan Travel: New Year
+## Four holidays in one minute || Čtyři svátky za minutu
+| Holiday | When | What people do
+| **Hanukkah** (Jewish) ~ chanuka | eight nights in November or December ~ osm nocí v listopadu nebo prosinci | They light one more candle each night and eat food fried in oil. ~ Každý večer zapálí o svíčku víc a jedí jídla smažená na oleji.
+| **Diwali** (Hindu, also Sikh and Jain) ~ díválí | five days in October or November ~ pět dní v říjnu nebo listopadu | They clean the house, light small lamps and share sweets. ~ Uklidí dům, zapálí lampičky a dělí se o sladkosti.
+| **Eid al-Fitr** (Muslim) ~ íd al-fitr | after Ramadan, each year about eleven days earlier ~ po ramadánu, každý rok asi o jedenáct dní dřív | They pray together, give to the poor, visit family and eat sweets. ~ Společně se modlí, dávají chudým, navštíví rodinu a jedí sladkosti.
+| **New Year in Japan** ~ japonský Nový rok | 31 December to the first days of January | They listen to temple bells, visit a shrine and eat special food. ~ Poslouchají chrámové zvony, navštíví svatyni a jedí sváteční jídlo.
+## The stories behind them || Příběhy za nimi
+**Hanukkah** remembers how a small group of Jewish rebels won back the Temple in Jerusalem in the second century BC. The Talmud says that there was oil for one day and the lamp burned for eight. ~ Chanuka připomíná, jak ve 2. století př. n. l. malá skupina židovských povstalců získala zpět Chrám v Jeruzalémě. Podle Talmudu měli olej na jeden den, ale lampa hořela osm.
+**Diwali** has many stories. In northern India people remember Prince Rama, who came home after fourteen years. Sikhs remember the day Guru Hargobind was freed from prison. ~ Díválí má mnoho příběhů. Na severu Indie se vzpomíná na prince Rámu, který se vrátil domů po čtrnácti letech. Sikhové si připomínají propuštění gurua Hargobinda z vězení.
+**Eid al-Fitr** means the festival of breaking the fast. The Islamic year follows the Moon, so the date moves through the seasons. ~ Íd al-fitr znamená svátek přerušení půstu. Islámský rok se řídí Měsícem, proto se datum stěhuje ročními obdobími.
+**In Japan**, Buddhist temples ring their bells 108 times on New Year’s Eve, once for every human desire that brings trouble. ~ V Japonsku na Silvestra buddhistické chrámy zvoní 108krát, jednou za každou lidskou touhu, která přináší trápení.
+Learn the words for each holiday: [[l-beyond-christmas-match-41|Hanukkah]], [[l-beyond-christmas-match-43|Diwali]], [[l-beyond-christmas-match-45|Eid]] and [[l-beyond-christmas-match-47|New Year in Japan]]. ~ Nauč se slova ke každému svátku zvlášť.
+## And the Christmas words || A vánoční slova
+A wreath on the door, tinsel on the tree, a kiss under the mistletoe. Start with [[l-beyond-christmas-match-36|ten festive words]] and use them [[l-beyond-christmas-gap-37|in sentences]]. ~ Věnec na dveřích, řetěz na stromečku, polibek pod jmelím. Začni svátečními slovy a použij je ve větách.
+## How to ask politely || Jak se slušně zeptat
+| Better not | Try this
+| Why don’t you have Christmas? | What’s the biggest holiday in your family? ~ Jaký je u vás doma největší svátek?
+| That’s strange. | I didn’t know that. What does it mean? ~ To jsem nevěděl/a. Co to znamená?
+| Do you all do that? | Does your family do it too? ~ Dělá to i vaše rodina?
+> Anna: What’s the biggest holiday in your family? ~ Jaký je u vás největší svátek?
+> Samir: Eid. We get up early, pray and then eat all day. ~ Íd. Vstaneme brzy, pomodlíme se a pak celý den jíme.
+> Anna: Is it always on the same day? ~ Je vždycky ve stejný den?
+> Samir: No, it moves. It depends on the Moon. ~ Ne, posouvá se. Záleží na Měsíci.
+> Anna: So you might have it at Christmas one year. ~ Takže ho jednou můžete mít o Vánocích.
+> Samir: Yes. That will be a very long dinner. ~ Ano. To bude hodně dlouhá večeře.
+For a longer talk, learn [[l-beyond-christmas-match-49|words for the discussion]] and [[l-beyond-christmas-gap-50|try them out]]. ~ Na delší debatu se nauč slova do diskuse a vyzkoušej je.
+! We celebrate Christmas in 24 December. → We celebrate Christmas on 24 December. ~ U konkrétního dne je on.
+! We give us presents. → We give each other presents. ~ Dávat si navzájem = give each other.
+! They hold a fast. → They fast. ~ „Držet půst“ je v angličtině jedno sloveso.
+! We make Christmas at home. → We spend Christmas at home. ~ Trávit svátky = spend.
+? What is the difference between holiday, festival and celebration? || A holiday is a special day, often without work. A festival is a public or religious event, sometimes several days. A celebration is any happy event, a birthday too. ~ Jaký je rozdíl mezi holiday, festival a celebration? || Holiday je svátek, často bez práce. Festival je veřejná nebo náboženská slavnost, někdy i na několik dní. Celebration je jakákoli oslava, i narozeniny.
+? Can I say “Happy Holidays”? || Yes. It is common in the USA in December when you don’t know what the other person celebrates. ~ Můžu říct „Happy Holidays“? || Ano. V USA se to v prosinci běžně říká, když nevíš, co druhý slaví.
+? How do you spell Hanukkah? || Hanukkah is the most common spelling, but Chanukah is also right. The word comes from Hebrew. ~ Jak se píše Hanukkah? || Nejčastěji Hanukkah, správně je ale i Chanukah. Slovo pochází z hebrejštiny.

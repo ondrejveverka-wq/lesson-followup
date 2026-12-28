@@ -1,0 +1,55 @@
+topic: Solve it by phone
+title: Two questions, one call, problem solved
+lead: The line stops at twelve and the parts aren’t here. You don’t need perfect English. You need two good questions and one sentence for when you don’t understand. ~ Linka se ve dvanáct zastaví a díly tu nejsou. Nepotřebuješ dokonalou angličtinu. Stačí dvě dobré otázky a jedna věta pro chvíli, kdy nerozumíš.
+ws: What time = v kolik. Which = který. Who = kdo. What time does the truck arrive? but: Who drives the truck?
+wg: What ___ does the truck arrive? At ten. | time | A1
+wg: ___ gate is open? Gate 1 or gate 2? | Which | A1
+wg: ___ drives truck 6? Marek. | Who | A1
+wg: What time ___ the warehouse close? | does | A1
+wg: Can you ___ that, please? I didn’t hear you. | repeat | A2
+wg: Can you ___ it, please? N, O, V, A, K. | spell | A1
+wg: Hello, ___ is Eva from the factory. | this | A1
+wg: ___ on, please. I’ll check. | Hold | A2
+wg: So that’s gate 2 ___ ten o’clock. Thank you. | at | A1
+wg: Which gate does the driver ___ (use)? | use | A1
+wsskip: .*
+cz: Vyřeš to po telefonu
+see: Dispatch Desk; Questions; Spelling and numbers
+src: Cambridge Dictionary, Cambridge Grammar
+## Before you call: what don’t you know? || Než zavoláš: co nevíš?
+Read the message and look for the holes. Write one question for each hole. ~ Přečti si zprávu a najdi v ní díry. Pro každou napiš jednu otázku.
+| You don’t know | Ask
+| **the time** ~ čas | **What time** does the truck arrive? ~ V kolik kamion přijede?
+| **one of several** ~ který z několika | **Which** gate does the driver use? ~ Kterou bránu řidič používá?
+| **the person** ~ osobu | **Who** drives truck 6? ~ Kdo řídí kamion 6?
+| **the place** ~ místo | **Where** are the parts? ~ Kde jsou ty díly?
+Look at **Who drives**. When you ask about the person who does it, there is no do or does. ~ Všimni si Who drives. Když se ptáš, kdo to dělá, nepotřebuješ do ani does.
+## The call in five steps || Hovor v pěti krocích
+| Step | Say this
+| **1 Say who you are** | Hello, this is Eva from the factory. ~ Dobrý den, tady Eva z továrny.
+| **2 Say why** | I’m calling about the brake parts. ~ Volám kvůli brzdovým dílům.
+| **3 Ask** | What time does the truck arrive? ~ V kolik kamion přijede?
+| **4 Repeat the answer** | So that’s ten o’clock at gate 2. ~ Takže v deset u brány 2.
+| **5 Finish** | Thank you for your help. Goodbye. ~ Děkuju za pomoc. Na shledanou.
+Step 4 is the one people skip. It takes three seconds and it saves the day when you heard fifteen and they said fifty. ~ Krok 4 lidé vynechávají. Trvá tři vteřiny a zachrání tě, když slyšíš patnáct a oni řekli padesát.
+Get ready with [[l-dispatch-desk-4-match-70|factory and phone words]], [[l-dispatch-desk-4-gap-71|short sentences about the problem]] and [[l-dispatch-desk-4-match-73|the parts of a car]]. ~ Připrav se: slova z továrny a telefonu, krátké věty o problému a díly auta.
+## When you don’t understand || Když nerozumíš
+| Say | Czech
+| Sorry, can you repeat that, please? | Promiňte, můžete to zopakovat?
+| Can you speak more slowly, please? | Můžete mluvit pomaleji?
+| Can you spell that, please? | Můžete to vyhláskovat?
+| Hold on, please. I’ll write it down. | Moment, prosím, zapíšu si to.
+> Eva: Hello, this is Eva from the factory. What time does the truck arrive? ~ Dobrý den, tady Eva z továrny. V kolik přijede kamion?
+> Jan: At ten fifteen. ~ V deset patnáct.
+> Eva: Sorry, ten fifteen or ten fifty? ~ Promiňte, deset patnáct, nebo deset padesát?
+> Jan: Ten fifteen. One, five. ~ Deset patnáct. Jedna, pět.
+> Eva: Thank you. And which gate? Gate 1 is closed today. ~ Děkuju. A která brána? Jednička je dnes zavřená.
+> Jan: Gate 2, then. ~ Tak brána 2.
+> Eva: Great. Ten fifteen at gate 2. Thank you! ~ Výborně. Deset patnáct u brány 2. Děkuju!
+! Here is Eva from the factory. → This is Eva from the factory. ~ „Tady Eva“ po telefonu = This is Eva.
+! Who does drive the truck? → Who drives the truck? ~ Na podmět se ptáme bez does.
+! What time the truck arrives? → What time does the truck arrive? ~ Tady je does nutné.
+! Repeat it! → Can you repeat that, please? ~ Rozkaz zní po telefonu ostře.
+? Which or what? || Use which when there are only a few possible answers: gate 1 or gate 2. Use what when anything is possible. ~ Which, nebo what? || Which, když je na výběr jen z několika možností: brána 1, nebo 2. What, když může být odpověď jakákoli.
+? How do I read phone numbers? || One digit at a time. For 0 say “oh” or “zero”. ~ Jak číst telefonní čísla? || Po jedné číslici. Nulu čti „oh“ nebo „zero“.
+? What if I forget a word on the phone? || Describe it: “the parts that stop the car” instead of “brakes”. It works. ~ Co když mi po telefonu vypadne slovo? || Popiš ho: místo „brakes“ řekni „the parts that stop the car“. Funguje to.

@@ -1,0 +1,53 @@
+topic: Art Crime Files (True Crime)
+title: The man who had to prove he was a criminal
+lead: In 1945 a painter was arrested for selling a national treasure to the Nazis. His defence was the strangest in the history of art: “It’s a fake. I painted it myself.” ~ V roce 1945 zatkli malíře za to, že prodal nacistům národní poklad. Hájil se tak podivně jako nikdo v dějinách umění: „Je to padělek. Namaloval jsem ho sám.“
+ws: must have + past participle: I’m sure it happened. might have: maybe. can’t have: I’m sure it didn’t happen.
+wg: The door was locked from inside. He ___ have come that way. (impossible) | can’t | B2
+wg: Her coat is gone. She ___ have left. (I’m sure) | must | B2
+wg: I’m not sure. He ___ have taken a taxi. (maybe) | might | B2
+wg: Somebody ___ (steal) the painting last night. | stole | B1
+wg: The thieves ___ the bank and ran away. | robbed | B1
+wg: A person who saw the crime is a ___. | witness | B1
+wg: It isn’t real. It’s a ___. | fake | B1
+wg: The police found new ___ in the case. | evidence | B2
+wg: The police ___ out who did it. | found | B1
+wg: He was sentenced ___ one year in prison. | to | B2
+wsskip: .*
+see: Modal verbs; Listening: true stories; Passive voice
+src: Essential Vermeer: Han van Meegeren, Wikipedia: Han van Meegeren, British Council: deductions about the past
+## The case || Případ
+| When | What happened
+| **1937** | An old and famous expert, Abraham Bredius, looks at an unknown painting and calls it a masterpiece by Vermeer. A museum in Rotterdam gets it. ~ Slavný znalec prohlásí neznámý obraz za Vermeerovo mistrovské dílo. Získá ho muzeum v Rotterdamu.
+| **1943** | Another “Vermeer” goes to Hermann Göring, one of the most powerful Nazis. ~ Další „Vermeer“ končí u Hermanna Göringa, jednoho z nejmocnějších nacistů.
+| **May 1945** | Soldiers find the painting in Austria. The trail leads to the painter and dealer **Han van Meegeren**, and he is arrested. ~ Vojáci obraz najdou v Rakousku. Stopa vede k malíři a obchodníkovi Hanu van Meegerenovi a ten je zatčen.
+| **Summer to winter 1945** | Nobody believes that he made it himself, so he paints one more “old master” while witnesses watch. ~ Nikdo nevěří, že ho namaloval on. Před svědky proto namaluje další „starý obraz“.
+| **1947** | The court sends him to prison for one year, for forgery and fraud. He dies in December, before he can serve it. ~ Soud ho pošle na rok do vězení za padělání a podvod. V prosinci zemře, než si trest odpyká.
+How did they know he was telling the truth? Chemists found a modern plastic resin in the paint. In the 17th century nobody had it. ~ Jak zjistili, že mluví pravdu? Chemici našli v barvě moderní umělou pryskyřici. V 17. století ji nikdo neměl.
+How much do you remember? Learn [[vermeer-words-match|eight words from the case]] and try [[vermeer-story-quiz|the story quiz]]. ~ Kolik si pamatuješ? Nauč se osm slov z případu a zkus kvíz.
+## Hero or criminal? || Hrdina, nebo zločinec?
+Many people laughed with him: he had tricked Göring. But he had also tricked museums and buyers at home and made a fortune, and a book with his signed dedication to Hitler was found in Berlin. There is no easy answer, and that is why it is such a good story [[vermeer-speak|to talk about]]. ~ Mnozí se s ním smáli: podvedl Göringa. Podvedl ale i muzea a kupce doma, vydělal jmění a v Berlíně se našla kniha s jeho podepsaným věnováním Hitlerovi. Snadná odpověď neexistuje, a proto se o tom tak dobře mluví.
+## Think like a detective || Mysli jako detektiv
+| How sure? | Say
+| **100 % yes** ~ jistě ano | He **must have** used old canvases. ~ Musel použít stará plátna.
+| **maybe** ~ možná | The expert **might have** had doubts. ~ Znalec možná pochyboval.
+| **100 % no** ~ jistě ne | He **can’t have** painted it in one day. ~ Nemohl to namalovat za jeden den.
+Then comes the past participle: used, had, painted. The opposite of must have is can’t have. ~ Pak následuje příčestí minulé. Opakem must have je can’t have.
+Follow the clues in [[crime-quiz|Who did it?]], choose in [[vermeer-modals-circle|How sure are you?]] and then [[vermeer-modals-write|write your own version]]. ~ Sleduj stopy, vybírej a pak piš.
+## Steal or rob? || Steal, nebo rob?
+| Verb | What follows
+| **steal** ~ ukrást | the thing: They stole a painting.
+| **rob** ~ okrást, vyloupit | the person or the place: They robbed a museum.
+| **break into** ~ vloupat se | the building: They broke into the house.
+More words for a police report are in [[crime-gap|Crime: fill the gap]], and [[vermeer-discovery-circle|noticed, suspected, realised]] shows how a secret comes out. ~ Další slova pro policejní zprávu a slovesa, která ukazují, jak se tajemství odhalí.
+> Inspector: The window was locked. He can’t have come that way. ~ Okno bylo zamčené. Tudy přijít nemohl.
+> Sergeant: Then he must have had a key. ~ Pak musel mít klíč.
+> Inspector: Or somebody might have opened the door for him. ~ Nebo mu mohl někdo otevřít.
+> Sergeant: The cleaner? ~ Uklízeč?
+> Inspector: He was in hospital all week. It can’t have been him. ~ Byl celý týden v nemocnici. On to být nemohl.
+! They stole the bank. → They robbed the bank. ~ Banku nikdo neodnesl, jen ji vyloupil.
+! He mustn’t have done it. → He can’t have done it. ~ Když si jsi jistý/á, že ne, řekni can’t have.
+! She must have went. → She must have gone. ~ Po have je příčestí: gone.
+! The police is here. → The police are here. ~ Police je množné číslo.
+? Can I say “could have”? || Yes. He could have taken it means nearly the same as might have. ~ Můžu říct „could have“? || Ano. He could have taken it znamená skoro totéž co might have.
+? What is the difference between a fake and a copy? || A copy can be honest: everybody knows it is a copy. A fake is made to trick people. ~ Jaký je rozdíl mezi fake a copy? || Kopie může být poctivá, všichni vědí, že je to kopie. Fake má lidi oklamat.
+? Is evidence countable? || No. Say some evidence or a piece of evidence, not an evidence. ~ Je evidence počitatelné? || Ne. Říká se some evidence nebo a piece of evidence.

@@ -1,0 +1,52 @@
+topic: Keep it going: Birthday party
+title: Plan a party in English without running out of things to say
+lead: “I think pizza.” “Yes.” Silence. If you know this moment, read on. You will learn two moves that keep any conversation alive, in a real kitchen or in the B1 exam. ~ „Myslím, že pizza.“ „Jo.“ Ticho. Jestli tu chvíli znáš, čti dál. Naučíš se dva tahy, které udrží každý rozhovor, doma v kuchyni i u zkoušky B1.
+ws: Every turn: react + suggest + ask. Good idea, but it might rain. What about a party at home? What do you think?
+wg: What ___ a picnic in the park? | about | A2
+wg: Why ___ we invite his cousins? | don’t | A2
+wg: Shall we ___ (go) bowling? | go | A2
+wg: How about ___ (make) a cake? | making | B1
+wg: What do you ___? Is it a good idea? | think | A2
+wg: We can’t ___ a restaurant. It’s too expensive. | afford | B1
+wg: That’s true, ___ it might rain. | but | A2
+wg: We put ___ on the walls: balloons and stars. | decorations | B1
+wg: Don’t tell her. It’s a ___ party! | surprise | A2
+wg: Let’s ___ (buy) her a book. | buy | A2
+wsskip: .*
+cz: Udrž rozhovor: narozeninová oslava
+see: Keep it going: School eco project; B1 Preliminary: exam practice; Small talk: start, keep going, finish
+src: Cambridge English, Cambridge Dictionary, Cambridge Grammar
+## Two moves: suggest and ask || Dva tahy: navrhni a zeptej se
+| Suggest ~ navrhni | Ask ~ zeptej se
+| What about a picnic? ~ Co třeba piknik? | What do you think? ~ Co myslíš?
+| Why don’t we invite his friends? ~ Proč nepozveme jeho kamarády? | Would she like that? ~ Líbilo by se jí to?
+| We could make a cake. ~ Mohli bychom upéct dort. | Which one do you prefer? ~ Čemu dáváš přednost?
+| Shall we do it at home? ~ Uděláme to doma? | Do you agree? ~ Souhlasíš?
+Use one from each column in every turn. Your partner always has something to answer. ~ V každé replice použij jednu věc z každého sloupce. Partner pak má vždycky na co odpovědět.
+## After the suggestion: which form? || Jaký tvar po návrhu?
+| Start | Then
+| Let’s · Shall we · We could · Why don’t we | **make** a cake
+| What about · How about | **making** a cake, or just **a cake**
+## Say no nicely || Řekni ne hezky
+| Instead of “No.” | Czech
+| Good idea, but it might be expensive. | Dobrý nápad, ale může to být drahé.
+| That’s true, but what if it rains? | To je pravda, ale co když bude pršet?
+| I’m not sure. Not everybody can swim. | Nevím. Ne každý umí plavat.
+Always give a reason. A reason is one more sentence, and one more chance for your partner. ~ Vždycky přidej důvod. Důvod je věta navíc a další příležitost pro partnera.
+> Ema: Why don’t we have a picnic in the park? ~ Co kdybychom udělali piknik v parku?
+> Dan: Nice, but it might rain. What about a party at home? ~ To je hezké, ale může pršet. Co oslava doma?
+> Ema: We could do that. How many guests can we invite? ~ To bychom mohli. Kolik hostů můžeme pozvat?
+> Dan: Ten, I think. Shall we make the food or order it? ~ Myslím, že deset. Připravíme jídlo, nebo ho objednáme?
+> Ema: Let’s make it. We can’t afford a restaurant. And who will buy the balloons? ~ Připravíme. Restauraci si nemůžeme dovolit. A kdo koupí balonky?
+> Dan: I will. But don’t tell her anything! ~ Já. Ale nic jí neříkej!
+## Words for a party || Slova pro oslavu
+Learn [[l-b1-birthday-match-15|guest, afford and decorations]], use them [[l-b1-birthday-gap-16|in four sentences]] and add [[l-b1-birthday-match-18|words for traditions]] for the talk about your own family. ~ Nauč se host, dovolit si a výzdoba, použij je ve větách a přidej slova o tradicích.
+## In the B1 exam || U zkoušky B1
+In Part 3 of the speaking test you and a partner look at a few ideas and choose one together. The examiners listen to how you talk to each other. Which idea wins is not important, so don’t choose in the first ten seconds. ~ Ve třetí části mluvení máš s partnerem několik nápadů a společně jeden vyberete. Zkoušející sledují, jak spolu mluvíte. Který nápad vyhraje, není důležité, tak nevybírej v prvních deseti vteřinách.
+! What about to go bowling? → What about going bowling? ~ Po about je -ing.
+! I propose you a picnic. → What about a picnic? ~ Propose zní úředně a „propose you“ se neříká.
+! She has 8 years. → She is eight. ~ Věk je v angličtině se slovesem be.
+! I agree with it, and you? → I agree. What about you? ~ „A ty?“ = What about you?
+? What is the difference between shall we and should we? || Shall we …? is a suggestion: Shall we dance? Should we …? asks if it is the right thing to do. ~ Jaký je rozdíl mezi shall we a should we? || Shall we …? je návrh: Shall we dance? Should we …? se ptá, jestli je to správné.
+? How do I win a few seconds to think? || Say “Let me think” or repeat the idea: “A picnic… that could work.” ~ Jak získat pár vteřin na přemýšlení? || Řekni „Let me think“ nebo zopakuj nápad: „A picnic… that could work.“
+? What if my partner says almost nothing? || Ask questions with which, who or how many. They are hard to answer with yes. ~ Co když partner skoro nemluví? || Ptej se which, who nebo how many. Na to se nedá odpovědět jen „ano“.

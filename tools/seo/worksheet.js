@@ -137,7 +137,7 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
       .bank{margin:0 0 8px;font-weight:700;font-size:25px;border:2px dashed #C9A45C;border-radius:14px;padding:12px 18px}${S.bank ? 'h1{font-size:62px;margin-top:30px}li{padding:7px 0}.box{margin:14px 0 20px;padding:14px 24px}h2{margin-bottom:8px}.name{margin-bottom:18px}' : ''}
       .n{flex:none;width:44px;height:44px;border-radius:50%;background:#0E1A33;color:#F5C842;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:24px}
       u.s{width:70px}u{display:inline-block;width:190px;border-bottom:3px solid #0E1A33;text-decoration:none;margin:0 4px}
-      .foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;font-size:20px;white-space:nowrap;color:#6B4A31;border-top:2px solid #D9B968;padding-top:18px}</style>
+      .foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;gap:24px;font-size:${S.url.length > 48 ? 18 : 20}px;white-space:nowrap;color:#6B4A31;border-top:2px solid #D9B968;padding-top:18px}</style>
       <div class="top"><span>Lesson <b>Follow</b> Up</span><span>Free English worksheet</span></div>
       <h1>${esc(S.title)}<span class="lv">${S.level.replace('-','–')}</span></h1><p class="cz">${esc(S.cz)}</p>
       <div class="box"><b>Remember:</b> ${esc(S.rule)}</div>

@@ -1,0 +1,57 @@
+topic: How often? (late, delayed, cancelled)
+title: Late, delayed or cancelled? Read the board like a professional
+lead: Four words on a board decide your morning. One of them means wait, another one means go home. ~ Čtyři slova na tabuli rozhodnou o tvém ránu. Jedno znamená počkej, jiné jeď domů.
+ws: on time = včas. late = pozdě. delayed = má zpoždění, čeká se. cancelled = zrušeno, vůbec nepojede.
+wg: The plan says 8:00 and it’s here at 8:00. It’s on ___. | time | A1
+wg: The plan says 8:00 and it’s here at 8:20. It’s ___. | late | A1
+wg: The plan says 8:00 and it’s here at 7:45. It’s ___. | early | A1
+wg: There is no truck today. It is ___. | cancelled | A2
+wg: Truck 8 is delayed ___ two hours. | by | B1
+wg: Truck 6 is ___ late. It’s on time every day. | never | A1
+wg: Marek washes the truck ___ a week, on Friday. | once | A1
+wg: Petra goes there on Monday and Thursday: ___ a week. | twice | A1
+wg: The tank is ___. Go to the fuel station. | empty | A1
+wg: The tank is ___. You can go now. | full | A1
+wsskip: .*
+cz: Jak často? (zpoždění v dopravě)
+see: How often?; Dispatch Desk; Telling the time
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries
+## Five words on the board || Pět slov na tabuli
+| Word | Plan and reality
+| **early** ~ dřív | Plan 8:00, here at 7:45.
+| **on time** ~ včas, přesně | Plan 8:00, here at 8:00.
+| **late** ~ pozdě | Plan 8:00, here at 8:20.
+| **delayed** ~ zpožděný | Plan 8:00, still not here. It will come later. ~ Ještě tu není, přijede později.
+| **cancelled** ~ zrušený | It isn’t coming at all. ~ Nepřijede vůbec.
+Late and delayed are close. On a board, delayed tells you that something is holding the truck up and there will be a new time. ~ Late a delayed jsou si blízko. Na tabuli ti delayed říká, že něco kamion zdrželo a bude nový čas.
+Practise with [[l-dispatch-desk-5-2-match-78|the status words]]. ~ Procvič si slova z tabule.
+## How bad is it? || Jak je to zlé?
+| Say | Czech
+| It’s ten minutes late. | Má deset minut zpoždění.
+| It’s delayed by two hours. | Je zpožděný o dvě hodiny.
+| It’s delayed until four. | Je odložený do čtyř.
+| It’s been cancelled. | Je zrušený.
+## How often does it happen? || Jak často se to stává?
+One late truck is bad luck. A truck that is late every Monday is a problem, so say how often. ~ Jeden pozdní kamion je smůla. Kamion, který se opozdí každé pondělí, je problém. Řekni proto, jak často.
+| On the board | Say
+| 5 of 5 days late | Truck 8 is **always** late.
+| 4 of 5 | Truck 8 is **usually** late.
+| 3 of 5 | It’s **often** late.
+| 1 of 5 | It’s **sometimes** late.
+| 0 of 5 | Truck 6 is **never** late.
+Match them in [[l-dispatch-desk-5-2-match-75|how often]], then [[l-dispatch-desk-5-2-gap-76|write reports about the trucks]]. ~ Spoj slova, pak piš hlášení o kamionech.
+## Places a truck goes to || Kam kamion jezdí
+Every truck needs the **fuel station**, the **car wash** and the **weighbridge**, a big scale that shows how heavy it is. Learn them in [[l-dispatch-desk-5-2-match-80|places in the yard]] and [[l-dispatch-desk-5-2-gap-81|the week board]]. ~ Každý kamion potřebuje čerpací stanici, myčku a mostní váhu. Nauč se místa na dvoře a na týdenní tabuli.
+> Boss: Where’s truck 8? ~ Kde je osmička?
+> Petra: It’s delayed. The new time is ten thirty. ~ Má zpoždění. Nový čas je půl jedenácté.
+> Boss: Again? How often is it late? ~ Zase? Jak často jezdí pozdě?
+> Petra: Usually on Mondays. The road is full. ~ Většinou v pondělí. Silnice je plná.
+> Boss: And truck 11? ~ A jedenáctka?
+> Petra: Cancelled. The driver is ill. ~ Zrušená. Řidič je nemocný.
+! The truck has late. → The truck is late. ~ „Má zpoždění“ = is late.
+! It is late ten minutes. → It is ten minutes late. ~ Čas patří před late.
+! It comes on time never. → It is never on time. ~ Never patří za is.
+! The truck is not coming, it cancelled. → The truck is not coming, it is cancelled. ~ Kamion sám nic neruší, proto is cancelled. (Americky se píše canceled.)
+? What is the difference between on time and in time? || On time = exactly as planned. In time = early enough, before it is too late: We arrived in time for lunch. ~ Jaký je rozdíl mezi on time a in time? || On time = přesně podle plánu. In time = dost brzy, než bude pozdě: We arrived in time for lunch.
+? Can a person be delayed? || Yes: Sorry, I was delayed. It sounds more formal than “I’m late”. ~ Může být delayed i člověk? || Ano: Sorry, I was delayed. Zní to formálněji než „I’m late“.
+? What does “running late” mean? || You are not there yet and you know you won’t be on time. Good for a quick message: I’m running late. ~ Co znamená „running late“? || Ještě tam nejsi a víš, že to nestihneš včas. Hodí se do rychlé zprávy.
