@@ -26,6 +26,7 @@ for (const s of [...playTpl.matchAll(/<script src="(exercises[^"?]*\.js)/g)].map
 const EX = ctx.window.EXERCISES;
 const TYPES = { quiz: 'Multiple choice', gap: 'Gap fill', match: 'Matching', flip: 'Flip cards', wheel: 'Spin the wheel', sort: 'Sorting', order: 'Word order', memory: 'Memory game', speak: 'Speaking', circle: 'Choose the right form', write: 'Write the sentence', dialogue: 'Conversation', listen: 'Listening', spell: 'Listen and write', drill: 'Word drill', story: 'Reading' };
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+const { band } = require('./levels.js'); /* one level or two neighbours for a topic, never A1 to C1 */
 const LEVEL_NAME = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper-intermediate', C1: 'advanced' };
 const slugs = Object.keys(EX).filter((k) => /^[a-z0-9-]+$/.test(k) && !/^ai-/.test(k) && TYPES[EX[k].type]);
 /* a small list for the teacher page ("Give homework": search, filter, preview): id, title, level, type, pack, short description */
@@ -154,7 +155,7 @@ const levelFile = (L) => (LEVELS.includes(L) ? `level-${L.toLowerCase()}.html` :
 const typeFile = (t) => (slugs.filter((k) => EX[k].type === t).length >= 5 ? `type-${slugify(TYPES[t])}.html` : '');
 /* a short plain-English rule for the main grammar topics: shown on the exercise page and the topic page, and the sentence a search engine or chatbot can quote */
 const TOPIC_INTRO = {
-  'Accounting': 'English for students of accounting, from A2 to B2: the words of the first lectures (assets, liabilities, debit, credit, journal, ledger), double-entry bookkeeping, trial balance, financial statements, accruals and depreciation, plus study situations such as seminars, assignments, oral exams and an internship. The pack has gap fills, multiple choice, matching, dialogues, short stories to read and listening exercises with questions.',
+  'Accounting': 'English for students of accounting: the words of the first lectures (assets, liabilities, debit, credit, journal, ledger), double-entry bookkeeping, trial balance, financial statements, accruals and depreciation, plus study situations such as seminars, assignments, oral exams and an internship. The pack has gap fills, multiple choice, matching, dialogues, short stories to read and listening exercises with questions.',
   'Present perfect': 'The present perfect (have / has + past participle) links the past to now. We use it for life experience (I have been to Italy), for something that started in the past and continues (I have lived here for ten years) and for finished actions with a result now (I have lost my keys). We do not use it with a finished time such as yesterday or in 2019: there we use the past simple.',
   'Present perfect continuous': 'The present perfect continuous (have / has been + -ing) shows an activity that started in the past and is still going on or has just stopped, and it stresses how long: I have been waiting for an hour.',
   'Past continuous': 'The past continuous (was / were + -ing) describes an action that was in progress at a moment in the past, or a longer background action interrupted by a shorter one: I was cooking when the phone rang.',
@@ -449,12 +450,17 @@ ${listHtml}</main>`)
 
 /* ---------- 3b. hub pages: one page per level, per exercise type and per topic, for searches like "A2 gap fill exercises" ---------- */
 const HUBS = [];
+/* the levels of a topic: set by hand, or the level of its digital lesson, or worked out from its exercises */
+const TOPIC_BAND = { 'B1 Preliminary: exam practice': ['B1'], 'Passive voice': ['B1', 'B2'], 'The Overlooked Story of America': ['B1', 'B2'], 'How often? (late, delayed, cancelled)': ['A1', 'A2'], 'Present perfect continuous': ['B1'] };
+const bandArr = (p) => { if (TOPIC_BAND[p]) return TOPIC_BAND[p]; const L = DIG.find((x) => plain(x.title) === p), m = L && String(L.level).match(/[ABC][12]/g); return m || band(topicGroups[p].map((k) => EX[k].level)); };
+const bandOf = (p, sep) => bandArr(p).join(sep || ' to ');
+W('tools/seo/topic-levels.json', JSON.stringify(Object.fromEntries(Object.keys(topicGroups).filter(topicFile).sort().map((p) => [p, bandArr(p)]).filter((x) => x[1].length)), null, 0).replace(/\],/g, '],\n') + '\n'); /* worksheet.js takes the levels from here */
 LEVELS.forEach((L) => { const ks = slugs.filter((k) => EX[k].level === L); if (ks.length >= 3) HUBS.push({ file: `level-${L.toLowerCase()}.html`, h1: `Free ${L} English exercises (${LEVEL_NAME[L]})`, name: `${L} English exercises`, keys: ks,
   title: `${ks.length} free ${L} English exercises (${LEVEL_NAME[L]}) · Lesson Follow Up`, desc: `${ks.length} free interactive ${L} (${LEVEL_NAME[L]}) English exercises for adults: grammar, vocabulary, listening and speaking. No login, works on a phone.` }); });
 Object.keys(TYPES).forEach((t) => { const ks = slugs.filter((k) => EX[k].type === t); if (ks.length >= 5) HUBS.push({ file: `type-${slugify(TYPES[t])}.html`, h1: `Free English exercises: ${TYPES[t].toLowerCase()}`, name: `${TYPES[t]} exercises`, keys: ks,
-  title: `${ks.length} free English ${TYPES[t].toLowerCase()} exercises, A1 to C1 · Lesson Follow Up`, desc: `${ks.length} free interactive English ${TYPES[t].toLowerCase()} exercises for adult learners, A1 to C1. No login, works on a phone.` }); });
+  title: `${ks.length} free English ${TYPES[t].toLowerCase()} exercises · Lesson Follow Up`, desc: `${ks.length} free interactive English ${TYPES[t].toLowerCase()} exercises for adult learners, sorted by level. No login, works on a phone.` }); });
 Object.keys(topicGroups).forEach((p) => { const ks = topicGroups[p], f = topicFile(p), g = GRAMMAR_TOPICS.has(p); if (f) HUBS.push({ file: f, h1: g ? `${p} exercises` : `Free English exercises: ${p}`, name: `${p} exercises`, keys: ks, intro: TOPIC_INTRO[p] || '',
-  title: g ? `${p} exercises: ${ks.length} free, A1 to C1 \u00b7 Lesson Follow Up` : `${p}: ${ks.length} free English exercises \u00b7 Lesson Follow Up`, desc: g ? `${ks.length} free ${p.toLowerCase()} exercises for learners and teachers, with a short rule. No login, works on a phone.` : `${ks.length} free interactive English exercises on ${p}, for adult learners. No login, works on a phone.` }); });
+  title: g ? `${p} exercises: ${ks.length} free, ${bandOf(p)} \u00b7 Lesson Follow Up` : `${p}: ${ks.length} free English exercises \u00b7 Lesson Follow Up`, desc: g ? `${ks.length} free ${p.toLowerCase()} exercises for learners and teachers, with a short rule. No login, works on a phone.` : `${ks.length} free interactive English exercises on ${p}, for adult learners. No login, works on a phone.` }); });
 const browse = `<p class="jump">Browse by: ${LEVELS.filter((L) => HUBS.some((h) => h.file === 'level-' + L.toLowerCase() + '.html')).map((L) => `<a href="level-${L.toLowerCase()}.html">${L} exercises</a>`).join('')}${HUBS.filter((h) => /^type-/.test(h.file)).map((h) => `<a href="${h.file}">${esc(h.name)}</a>`).join('')}</p>`;
 W('practice/all.html', allPage.replace('<p class="jump">', browse + '\n<p class="jump">'));
 
@@ -957,13 +963,13 @@ for (const H of HUBS) {
   const words = explained ? plain(String(TOPIC_CHART[topicName] + (TOPIC_OWN[topicName] || '') + (FQ ? FQ.q.flat().join(' ') : '')).replace(/<style>[\s\S]*?<\/style>|<span class="lfcz"[^>]*>[\s\S]*?<\/span>/g, ' ').replace(/</g, ' <')).split(/\s+/).length : 0;
   const readMin = Math.max(2, Math.round(words / 130)); /* learners read slower than the usual 200 words a minute */
   if (explained) READ[topicName] = readMin;
-  const lv = LEVELS.filter((L) => H.keys.some((k) => EX[k].level === L)), lvText = lv.length > 1 ? `${lv[0]} to ${lv[lv.length - 1]}` : lv[0];
+  const lvText = topicGroups[topicName] ? bandOf(topicName) : '';
   const byHtml = explained ? `<p class="art-by"><a href="#rule"><b>${readMin} min read</b></a><span>${H.keys.length} exercises</span><span>${lvText}</span></p>` : '';
   const srcHtml = T ? `<p class="art-src"><b>Look it up yourself:</b> ${T.src.map(([n, u]) => `<a href="${u}" rel="noopener" target="_blank">${esc(n)}</a>`).join(', ')}. Found a mistake? <a href="about.html">Tell me</a>.</p>` : '';
   const nextHtml = explained ? `<!--read-next:${topicName}-->` : '';
   const hubTitle = T ? `${topicName} (${czN.toLowerCase()}): ${T.title} \u00b7 Lesson Follow Up` : tens && TOPIC_CHART[topicName] ? `${topicName} \u2013 cvi\u010den\u00ed (${czN.toLowerCase()}) \u00b7 rules, chart, worksheet \u00b7 Lesson Follow Up` : tens ? `${topicName} (${czN}): rules and ${H.keys.length} exercises \u00b7 Lesson Follow Up` : H.title;
   const hubH1 = T ? `${topicName} (${czN})` : tens ? `${H.h1} (${czN})` : H.h1;
-  const hubDesc = T ? cut(T.intro, 158) : tens ? `${topicName} (${czN}): the rule, ${TOPIC_CHART[topicName] ? 'a chart, ' : ''}${hasWs ? 'a free worksheet picture and ' : ''}${H.keys.length} interactive exercises from A1 to C1, with Czech help. Free, no login.` : H.desc;
+  const hubDesc = T ? cut(T.intro, 158) : tens ? `${topicName} (${czN}): the rule, ${TOPIC_CHART[topicName] ? 'a chart, ' : ''}${hasWs ? 'a free worksheet picture and ' : ''}${H.keys.length} interactive exercises, ${bandOf(topicName)}, with Czech help. Free, no login.` : H.desc;
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title: hubTitle, desc: hubDesc, url, image: SITE + (fs.existsSync(path.join(ROOT, 'assets/og', H.file.replace('.html', '.png'))) ? '/assets/og/' + H.file.replace('.html', '.png') : '/assets/og-practice.png'), ld, extra: '\n<style>.allex .tmore{background:rgba(201,164,92,.14);border-radius:14px;padding:6px 20px 14px;margin:18px 0}.allex .tmore h2{font-size:20px;margin:16px 0 4px}.allex .go{display:inline-block;background:#F5C842;color:#0E1A33!important;font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;margin:8px 0}</style>' + (explained ? '\n<link rel="stylesheet" href="article.css?v=0">' : '') }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">All topics</a> · <a href="all.html">All exercises</a></p><h1>${T ? `${esc(topicName)}<small class="art-cz">${esc(czN)}</small>` : esc(hubH1)}</h1>${T ? `<p class="art-tag">${esc(T.title)}</p>` : ''}${byHtml}
@@ -1055,6 +1061,33 @@ html:not(.zz) body[data-sec] main.tp h1{font:700 clamp(38px,6vw,64px)/1.04 Gelas
 .tp-find{margin:24px 0 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 html:not(.zz) body[data-sec] main.tp .tp-find input{flex:1 1 260px;max-width:380px;font:500 16px DM Sans,Inter,sans-serif;padding:10px 4px;border:0!important;border-bottom:2px solid #C9A45C!important;border-radius:0!important;background:transparent!important;color:inherit!important;outline:none;box-shadow:none}
 .tp-find span{font-size:14px;opacity:.65}
+/* top of the page (29 Dec 2026): a dark panel with the title, the search and five books, one per level */
+.lib{position:relative;overflow:hidden;margin:14px 0 0;padding:44px 44px 0;border-radius:28px;background:radial-gradient(120% 90% at 88% 0,rgba(245,200,66,.2),transparent 55%),linear-gradient(125deg,#0E1A33,#1C3263 55%,#2A4B8F);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 56px;align-items:end}
+.lib-t{align-self:center;padding:0 0 44px}
+html:not(#z):not(#z) body[data-sec] main.tp .lib h1{margin:0 0 12px;color:#fff!important;-webkit-text-fill-color:#fff}
+html:not(#z):not(#z) body[data-sec] main.tp .lib :is(.lead,.lib-q,.lib-n){color:#fff!important;-webkit-text-fill-color:#fff}
+.lib .lead{font-size:18px;max-width:30em;opacity:.92}
+html:not(#z):not(#z) body[data-sec] main.tp .lib .lfcz{color:#F5D98A!important;-webkit-text-fill-color:#F5D98A}
+.lib .tp-find{margin:22px 0 0;position:relative}
+.lib .tp-find svg{position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;pointer-events:none}
+html:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input{flex:1 1 100%;max-width:440px;min-width:0;height:50px;padding:0 16px 0 46px;border:0!important;border-radius:999px!important;background:#fff!important;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;font:500 16px "DM Sans",Inter,sans-serif}
+html:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input::placeholder{color:#5A6478;-webkit-text-fill-color:#5A6478;opacity:1}
+html:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input:focus-visible{outline:3px solid #F5C842;outline-offset:2px}
+.lib-q{margin:0;font:700 20px/1.2 Gelasio,Georgia,serif}
+.lib-s{display:flex;align-items:flex-end;gap:7px;padding:0 10px;border-bottom:10px solid #8A5A3B}
+.lib-s{border-radius:0 0 4px 4px;box-sizing:border-box;min-height:234px}
+html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{appearance:none;flex:0 0 58px;width:58px;min-width:0;--h:var(--d);height:var(--h);margin:0;padding:12px 0 0;border:0!important;border-radius:5px 5px 0 0!important;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--t)!important;-webkit-text-fill-color:var(--t);background:linear-gradient(90deg,rgba(0,0,0,.2),transparent 16%,rgba(255,255,255,.16) 30%,transparent 46%,transparent 84%,rgba(0,0,0,.16)),var(--c)!important;box-shadow:none!important;transition:height .28s cubic-bezier(.2,.8,.3,1),filter .2s}
+html:not(#z):not(#z) body[data-sec] main.tp button.lib-b b{font:700 21px/1 Gelasio,Georgia,serif;color:inherit;-webkit-text-fill-color:inherit;padding:0 0 9px;border-bottom:2px solid currentColor}
+html:not(#z):not(#z) body[data-sec] main.tp button.lib-b i{writing-mode:vertical-rl;transform:rotate(180deg);font:600 13px/1 "DM Sans",Inter,sans-serif;color:inherit;-webkit-text-fill-color:inherit;white-space:nowrap}
+@media (hover:hover){html:not(#z):not(#z) body[data-sec] main.tp button.lib-b:hover{height:calc(var(--h) + 8px)}}
+html:not(#z):not(#z) body[data-sec] main.tp button.lib-b:focus-visible{outline:3px solid #F5C842;outline-offset:3px}
+html:not(#z):not(#z) body[data-sec] main.tp .lib-s.on button.lib-b{filter:brightness(.68) saturate(.85)}
+html:not(#z):not(#z) body[data-sec] main.tp .lib-s.on button.lib-b[aria-pressed=true]{filter:none;height:calc(var(--h) + 18px)}
+.lib-s{overflow:visible}.lib-cup{flex:none;width:62px;height:62px;margin:0 0 -3px 6px}
+.lib-n{min-height:64px;display:flex;align-items:center;flex-wrap:wrap;gap:2px 16px;font:500 15px/1.35 "DM Sans",Inter,sans-serif}
+html:not(#z):not(#z) body[data-sec] main.tp .lib-n :is(a,button){appearance:none;display:inline-flex;align-items:center;min-height:40px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;font:700 15px/1.3 "DM Sans",Inter,sans-serif;color:#F5C842!important;-webkit-text-fill-color:#F5C842;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.lib-n .lfcz{flex:1 1 100%;margin:-6px 0 14px!important}.lib-n>span[hidden]{display:none}.lib-n>span{display:contents}
+html.ecb-night .lib{box-shadow:0 0 0 1px #2C3F68}
 .tp-sec{margin:64px 0 0}
 .tp-sec h2{font:700 clamp(28px,4vw,38px)/1.1 Gelasio,Georgia,serif;margin:0}
 .tp-sec>p{margin:8px 0 0;opacity:.75;font-size:16px}
@@ -1075,25 +1108,28 @@ html:not(.zz) body[data-sec] main.tp .gal .pic .badge{color:#F5C842!important;-w
 html:not(.zz) body[data-sec] main.tp .tp-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
 html:not(.zz) body[data-sec] main.tp .tp-nav a{display:inline-flex;flex-direction:column;justify-content:center;min-height:40px;padding:6px 14px;border:1.5px solid #C9A45C;border-radius:999px;font:600 15px/1.2 DM Sans,Inter,sans-serif;color:inherit!important;text-decoration:none!important}
 .tp-nav .lfcz{margin:0!important;font-size:12px!important}
-.tp-picks{margin:34px 0 0;padding:20px 22px;border-radius:22px;background:linear-gradient(120deg,#0E1A33,#2A4B8F);color:#fff}
-html:not(.zz) body[data-sec] main.tp .tp-picks h2{font:700 24px/1.2 Gelasio,Georgia,serif;margin:0;color:#fff!important;-webkit-text-fill-color:#fff}
-html:not(.zz) body[data-sec] main.tp .tp-picks .lfcz{color:#F5D98A!important;-webkit-text-fill-color:#F5D98A}
+.tp-picks{margin:40px 0 0}
+html:not(.zz) body[data-sec] main.tp .tp-picks h2{font:700 24px/1.2 Gelasio,Georgia,serif;margin:0}
 .tp-picks ul{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.tp-picks li{margin:0}
-html:not(.zz) body[data-sec] main.tp .tp-picks a{display:block;padding:12px 0;border-top:1px solid rgba(255,255,255,.22);color:#fff!important;text-decoration:none!important}
-.tp-picks b{display:block;font:700 19px/1.3 Gelasio,Georgia,serif;color:#fff}.tp-picks small{display:block;margin-top:4px;font-size:14px;color:#F5C842}
-html:not(.zz) body[data-sec] main.tp .tp-picks :is(b){-webkit-text-fill-color:#fff}html:not(.zz) body[data-sec] main.tp .tp-picks small{-webkit-text-fill-color:#F5C842}
+html:not(.zz) body[data-sec] main.tp .tp-picks a{display:block;padding:12px 0;border-top:1px solid #D9C79C;color:inherit!important;text-decoration:none!important}
+.tp-picks b{display:block;font:700 19px/1.3 Gelasio,Georgia,serif}.tp-picks small{display:block;margin-top:4px;font-size:14px;opacity:.75}
+html.ecb-night body[data-sec] main.tp .tp-picks a{border-color:#2C3F68}
 .tp-sec{scroll-margin-top:80px}.gal .mt{display:block;margin-top:6px;font-size:13.5px;opacity:.7}
 .tp-none{display:none;margin:26px 0;font-size:16px}
 .tp-by{margin-top:70px;padding-top:18px;border-top:1px solid #E2D6BC}.tp-by a{margin-right:14px;font-weight:700}
 html.ecb-night body[data-sec] .gal .nm{color:#F2E6CA!important}html.ecb-night body[data-sec] .gal .ds{color:#D6DEEF!important}html.ecb-night .tp-by{border-color:#2C3F68}html.ecb-night .tp-sub,html.ecb-night .tp .tpback{color:#E2B42F!important}
-@media (max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.tp-sec{margin-top:44px}.gal .pic{border-radius:16px}.gal .nm{font-size:16px}.gal .ds{display:none}.gal .ds.tt{display:block;font-size:14px;line-height:1.35}.gal .mt{font-size:13px}.tp-sec{scroll-margin-top:70px}.tp-picks{padding:16px 16px 8px;margin-top:26px}.tp-picks ul{grid-template-columns:1fr}.tp-picks b{font-size:17px}.gal .cap{padding:10px 2px 0}html:not(.zz) body[data-sec] main.tp .gal .pic .badge{left:8px;top:8px;bottom:auto;font-size:10px!important;padding:3px 8px}}
-@media (prefers-reduced-motion:reduce){.gal .pic,.gart{transition:none}}
+@media (max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.tp-sec{margin-top:44px}.gal .pic{border-radius:16px}.gal .nm{font-size:16px}.gal .ds{display:none}.gal .ds.tt{display:block;font-size:14px;line-height:1.35}.gal .mt{font-size:13px}.tp-sec{scroll-margin-top:70px}.tp-picks{margin-top:30px}.tp-picks ul{grid-template-columns:1fr}.tp-picks b{font-size:17px}.gal .cap{padding:10px 2px 0}html:not(.zz) body[data-sec] main.tp .gal .pic .badge{left:8px;top:8px;bottom:auto;font-size:10px!important;padding:3px 8px}}
+@media (max-width:980px){.lib{padding:34px 30px 0;gap:0 28px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{flex-basis:50px;width:50px}}
+@media (max-width:740px){.lib{grid-template-columns:minmax(0,1fr)}.lib-t{padding:0 0 22px}}
+@media (max-width:640px){html:not(.zz) body[data-sec] main.tp{padding-top:18px}.lib{margin-top:8px;padding:24px 18px 0;border-radius:22px}.lib-r{justify-self:stretch}.lib .lead{font-size:16px;line-height:1.45}.lib .tp-find{margin-top:16px}.lib-q{font-size:18px}.lib-s{min-height:220px;gap:5px;padding:0 6px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{flex:1 1 0;width:auto;--h:var(--p);padding-top:10px;gap:8px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b b{font-size:18px;padding-bottom:7px}.lib-cup{width:44px;height:44px;margin-left:2px}
+html:not(.zz) body[data-sec] main.tp .tp-nav{flex-wrap:nowrap;overflow-x:auto;margin:18px -18px 0;padding:2px 18px 6px;scrollbar-width:none}.tp-nav::-webkit-scrollbar{display:none}html:not(.zz) body[data-sec] main.tp .tp-nav a{flex:none;white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){.gal .pic,.gart,button.lib-b{transition:none!important}}
 </style>`;
 {
   /* the library: one shelf per theme, every book with its question, reading time and number of exercises */
   const known = new Set([...TOPIC_SECTIONS.flatMap((g) => g[2]), ...SHELVES.flatMap((x) => x[4])]);
   const others = Object.keys(topicGroups).filter((n) => !known.has(n) && topicFile(n)).sort((a, b) => a.localeCompare(b));
-  const lvls = (n) => { const ls = LEVELS.filter((L) => topicGroups[n].some((k) => EX[k].level === L)); return ls.length > 1 ? `${ls[0]}\u2013${ls[ls.length - 1]}` : ls[0] || ''; };
+  const lvls = (n) => bandOf(n, '\u2013');
   const line = (n) => { if ((ART[n] || {}).title) return ART[n].title; const full = TOPIC_INTRO[n] || '', first = full.split(/(?<=\.)\s/)[0]; return cut(first.length < 60 ? full : first, 100); };
   const item = (n) => `<li data-n="${esc([n, CZ_NAME[n] || '', (ART[n] || {}).title || ''].join(' ').toLowerCase())}"><a href="${topicFile(n)}"><span class="pic">${galArt(n, kindOf(n))}${lvls(n) ? `<span class="badge">${lvls(n)}</span>` : ''}</span><span class="cap"><span class="nm">${esc(n)}</span>${CZ_NAME[n] ? czs(esc(CZ_NAME[n])) : ''}${line(n) ? `<span class="ds${(ART[n] || {}).title ? ' tt' : ''}">${esc(line(n))}</span>` : ''}<span class="mt">${READ[n] ? `${READ[n]} min read \u00b7 ` : ''}${topicGroups[n].length} exercises</span></span></a></li>`;
   /* a topic with an article comes before one that has only exercises */
@@ -1102,22 +1138,36 @@ html.ecb-night body[data-sec] .gal .nm{color:#F2E6CA!important}html.ecb-night bo
   const secs = all.map(([t, ct, d, cd, ns]) => `<section class="tp-sec" id="${slugify(t)}"><h2 class="cz-skip">${esc(t)}</h2>${czs(esc(ct))}<p>${esc(d)}</p>${cd ? `<p class="lfcz">${esc(cd)}</p>` : ''}${gal(ns)}</section>`);
   const allT = all.flatMap((x) => x[4]).filter(topicFile), nArt = allT.filter((n) => READ[n]).length;
   const PICKS = ['Telling the time', 'Idioms', 'Present perfect', 'Collocations'].filter((n) => READ[n]);
+  const BOOKS = [['A1', 172, '#F5C842', '#0E1A33'], ['A2', 184, '#E9DFC8', '#0E1A33'], ['B1', 178, '#B0552F', '#fff'], ['B2', 206, '#7FA8DC', '#0E1A33'], ['C1', 190, '#6A4BA8', '#fff']];
   const url = SITE + '/practice/topics.html', title = `English library: ${nArt} grammar and vocabulary articles with exercises \u00b7 Lesson Follow Up`;
   const desc = `${nArt} short articles on English grammar, words and everyday situations, each with free interactive exercises, A1 to C1. With Czech help. No login.`;
   const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', name: 'English library', description: desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
     mainEntity: { '@type': 'ItemList', itemListElement: allT.map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/${topicFile(n)}`, name: n })) } }, crumbs([['Practice', SITE + '/practice/index.html'], ['Library', url]])] };
-  const script = `<script>(function(){var q=document.getElementById('tpq'),n=document.getElementById('tpn');if(!q)return;q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),c=0;document.querySelectorAll('.gal li').forEach(function(e){var m=!v||e.getAttribute('data-n').indexOf(v)>=0;e.style.display=m?'':'none';if(m)c++});document.querySelectorAll('.tp-sec').forEach(function(s){var any=[].some.call(s.querySelectorAll('.gal li'),function(e){return e.style.display!=='none'});s.style.display=any?'':'none'});document.querySelectorAll('.tp-hide').forEach(function(s){s.style.display=v?'none':''});n.style.display=c?'none':'block'})})();(function(){/* roads: a mark on the topics somebody is learning or has completed (practice/road.js) */try{var o={};JSON.parse(localStorage.getItem('lf-done')||'[]').forEach(function(x){var m=String(x).match(/^road-(.+)-(start|done)\\|/);if(m)o[m[1]]=o[m[1]]==='done'?'done':m[2]});Object.keys(o).forEach(function(k){var a=document.querySelector('.gal a[href="topic-'+k+'.html"]');if(!a)return;var b=document.createElement('span'),d=o[k]==='done';b.className='rdmark'+(d?' ok':'');b.textContent=d?'Completed \u2713':'On your road';a.querySelector('.pic').appendChild(b);if(!d)a.href+='#road'})}catch(e){}})()</script>`;
+  /* search and level together. The level comes from the label on the card ("B1", "A2\u2013B1"), so the two can never disagree. ?level=A2 keeps the choice when somebody comes back from an article */
+  const script = `<script>(function(){var q=document.getElementById('tpq'),n=document.getElementById('tpn'),s=document.querySelector('.lib-s');if(!q||!s)return;var L=['A1','A2','B1','B2','C1'],lv='',bs=[].slice.call(s.querySelectorAll('.lib-b')),li=[].slice.call(document.querySelectorAll('.gal li')),g=function(i){return document.getElementById(i)};
+li.forEach(function(e){var b=e.querySelector('.badge'),t=b?b.textContent.match(/[ABC][12]/g):null;e._a=t?L.indexOf(t[0]):0;e._b=t?L.indexOf(t[t.length-1]):4});
+function run(){var v=q.value.trim().toLowerCase(),k=L.indexOf(lv),c=0;li.forEach(function(e){var m=(!v||e.getAttribute('data-n').indexOf(v)>=0)&&(k<0||(e._a<=k&&k<=e._b));e.style.display=m?'':'none';if(m)c++});
+document.querySelectorAll('.tp-sec').forEach(function(x){var any=[].some.call(x.querySelectorAll('.gal li'),function(e){return e.style.display!=='none'}),a=document.querySelector('.tp-nav a[href="#'+x.id+'"]');x.style.display=any?'':'none';if(a)a.style.display=any?'':'none'});
+document.querySelector('.tp-nav').style.display=v?'none':'';document.querySelectorAll('.tp-picks').forEach(function(x){x.style.display=v||lv?'none':''});n.style.display=c?'none':'block';
+s.classList.toggle('on',!!lv);bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===lv?'true':'false')});g('lib0').hidden=!!lv;g('lib1').hidden=!lv;g('libsee').textContent=c+(c===1?' topic':' topics')+' for '+lv+' \u2193'}
+function set(l){lv=l;run();try{var u=new URL(location.href);if(l)u.searchParams.set('level',l);else u.searchParams.delete('level');history.replaceState(history.state,'',u)}catch(e){}}
+q.addEventListener('input',run);bs.forEach(function(b){b.addEventListener('click',function(){set(lv===b.dataset.l?'':b.dataset.l)})});g('liball').addEventListener('click',function(){set('')});
+g('libsee').addEventListener('click',function(){var x=[].filter.call(document.querySelectorAll('.tp-sec'),function(e){return e.style.display!=='none'})[0];(x||n).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+var m=/[?&]level=([abc][12])/i.exec(location.search);if(m&&L.indexOf(m[1].toUpperCase())>=0)lv=m[1].toUpperCase();run()})();(function(){/* roads: a mark on the topics somebody is learning or has completed (practice/road.js) */try{var o={};JSON.parse(localStorage.getItem('lf-done')||'[]').forEach(function(x){var m=String(x).match(/^road-(.+)-(start|done)\\|/);if(m)o[m[1]]=o[m[1]]==='done'?'done':m[2]});Object.keys(o).forEach(function(k){var a=document.querySelector('.gal a[href="topic-'+k+'.html"]');if(!a)return;var b=document.createElement('span'),d=o[k]==='done';b.className='rdmark'+(d?' ok':'');b.textContent=d?'Completed \u2713':'On your road';a.querySelector('.pic').appendChild(b);if(!d)a.href+='#road'})}catch(e){}})()</script>`;
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n' + TOPICS_CSS }))
-    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><h1>The library</h1>${czs('Knihovna')}
-<p class="lead">${nArt} short articles about English: grammar, words and real situations. Read one in a few minutes, then try the exercises that go with it.</p>
-${czs(`${nArt} krátkých článků o angličtině: gramatika, slovíčka a skutečné situace. Jeden přečteš za pár minut a pak si zkusíš cvičení, která k němu patří.`)}
-<div class="tp-find"><input id="tpq" type="search" placeholder="Find a topic, e.g. hotel or past" aria-label="Find a topic" autocomplete="off"></div>
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><header class="lib"><div class="lib-t"><h1>The library</h1>${czs('Knihovna')}
+<p class="lead">${nArt} short articles about English. Read one in a few minutes, then try its exercises.</p>
+${czs(`${nArt} krátkých článků o angličtině. Jeden přečteš za pár minut a pak si zkusíš cvičení k němu.`)}
+<div class="tp-find"><svg viewBox="0 0 20 20" fill="none" stroke="#8A6A2C" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="tpq" type="search" placeholder="Find a topic, e.g. hotel" aria-label="Find a topic" autocomplete="off"></div></div>
+<div class="lib-r"><p class="lib-q">Choose your level</p>${czs('Vyber si úroveň')}
+<div class="lib-s" role="group" aria-label="Choose your level">${BOOKS.map(([L, h, c, t]) => `<button type="button" class="lib-b cz-skip" data-l="${L}" aria-pressed="false" aria-label="${L}, ${LEVEL_NAME[L]}" style="--d:${h}px;--p:${h - 14}px;--c:${c};--t:${t}"><b>${L}</b><i>${LEVEL_NAME[L][0].toUpperCase() + LEVEL_NAME[L].slice(1)}</i></button>`).join('')}<img class="lib-cup" src="../assets/icons/cup.svg" width="62" height="62" alt=""></div>
+<div class="lib-n" aria-live="polite"><span id="lib0">Not sure? <a href="level.html">Find your level</a>${czs('Nevíš? Zjisti svou úroveň.')}</span><span id="lib1" hidden><button type="button" id="libsee" class="cz-skip">Topics</button><button type="button" id="liball">Show all levels</button>${czs('Zobrazit všechny úrovně')}</span></div></div></header>
 <nav class="tp-nav tp-hide" aria-label="Shelves">${all.map((x) => `<a href="#${slugify(x[0])}">${esc(x[0])}${czs(esc(x[1]))}</a>`).join('')}</nav>
 ${PICKS.length > 2 ? `<section class="tp-picks tp-hide"><h2>Read one now</h2>${czs('Přečti si hned jeden')}<ul>${PICKS.map((n) => `<li><a href="${topicFile(n)}"><b>${esc((ART[n] || {}).title || 'When do I say \u201cI have been\u201d and when \u201cI was\u201d?')}</b><small>${esc(n)} \u00b7 ${READ[n]} min</small></a></li>`).join('')}</ul></section>` : ''}
-<p class="tp-none" id="tpn">No topic with that name. Try \u201Cpast\u201D or \u201Chotel\u201D, or <a href="all.html">see all exercises</a>.</p>
+<p class="tp-none" id="tpn">No topic found. Try another word or another level, or <a href="all.html">see all exercises</a>.</p>
 ${secs.join('\n')}
-<p class="tp-by">By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join('')}<a href="all.html">All exercises</a></p>${script}</main>`);
+<p class="tp-by">Exercises by level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join('')}<a href="all.html">All exercises</a></p>${script}</main>`);
   W('practice/topics.html', page);
 }
 
@@ -1134,7 +1184,7 @@ ${secs.join('\n')}
     hcard('search', `${TOPIC_COUNT} topics`, `${TOPIC_COUNT} témat`, 'Each page starts with the rule. Or press "Pick an exercise for me".', 'Každá stránka začíná pravidlem. Nebo stiskněte „Pick an exercise for me“.', 'topics.html'),
     hcard('circle', 'Find your level', 'Zjistěte úroveň', 'A short test that adapts to you. Quick or accurate, A1 to C1.', 'Krátký test, který se vám přizpůsobí. Rychlý nebo přesný, A1 až C1.', 'level.html'),
     hcard('tablet', `${DIG.length} whole lessons`, `${DIG.length} celých lekcí`, 'Look like the PDF, but you click, drag and listen.', 'Vypadají jako PDF, ale klikáte, přetahujete a posloucháte.', '../digital/index.html'),
-    hcard('book', 'Stories and listening', 'Příběhy a poslech', 'Tap a word to see its meaning. Real voices, A1 to C1.', 'Klepněte na slovo a uvidíte význam. Skutečné hlasy, A1 až C1.'),
+    hcard('book', 'Stories and listening', 'Příběhy a poslech', 'Tap a word to see its meaning. Real voices, easy to hard.', 'Klepněte na slovo a uvidíte význam. Skutečné hlasy, od lehkých po těžké.'),
     hcard('abc', 'Spelling and speaking', 'Pravopis a mluvení', 'Write what you hear: words, numbers, licence plates. Answer out loud.', 'Pište, co slyšíte: slova, čísla, SPZ. Odpovídejte nahlas.'),
     hcard('czech', 'Czech help', 'Česká nápověda', 'Czech under the English, on or off. Not every sentence yet.', 'Česky pod angličtinou, zapnete nebo vypnete. Zatím ne každá věta.'),
     hcard('stamp', 'Coffee card and streak', 'Kávová kartička a série', 'A bean for every exercise you finish. Saved in your browser.', 'Zrnko za každé dokončené cvičení. Ukládá se v prohlížeči.'),
