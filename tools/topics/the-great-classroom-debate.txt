@@ -1,0 +1,53 @@
+topic: The Great Classroom Debate
+title: Disagree without a fight
+lead: In a debate nobody asks what you really think. You get a side and you defend it. That is why it is such good practice: you need reasons, not feelings, and you need polite ways to say no. ~ V debatě se nikdo neptá, co si opravdu myslíš. Dostaneš stranu a tu hájíš. Proto je to tak dobrý trénink: potřebuješ důvody, ne pocity, a zdvořilé způsoby, jak říct ne.
+ws: Say what you think, say why, give an example, answer the other side. I see your point, but…
+wg: I ___ with you. That’s exactly what I think. | agree | A2
+wg: I see your ___, but it’s too expensive. | point | B1
+wg: On the one hand it’s cheap. On the other ___, it’s slow. | hand | B1
+wg: ___ example, my cousin works four days a week. | For | A2
+wg: ___ it is expensive, many people want it. | Although | B1
+wg: Voting is ___ there: you must do it by law. | compulsory | B2
+wg: She won a ___, so she didn’t have to pay the tuition fees. | scholarship | B2
+wg: I’m ___ zoos, because animals need space. | against | B1
+cz: Velká třídní debata
+see: C1 Speaking: Linking & Interaction; Speaking prompts; Linking words
+src: Cambridge Dictionary, Cambridge Grammar, British Council LearnEnglish
+## Build one argument || Postav jeden argument
+| Step | Example
+| **1 Point** ~ tvrzení | City centres should ban cars.
+| **2 Reason** ~ důvod | The air would be cleaner.
+| **3 Example** ~ příklad | On our street you can’t open a window in the morning.
+| **4 Link back** ~ vrať se k tvrzení | That’s why I think a ban is a good idea.
+Four sentences are enough. One good argument with an example is stronger than five short ones without any. ~ Stačí čtyři věty. Jeden dobrý argument s příkladem je silnější než pět krátkých bez příkladu.
+Warm up with the phrases: [[debate-quiz|Debate phrases]]. ~ Zahřej se na frázích.
+## Agree, partly agree, disagree || Souhlas, částečný souhlas, nesouhlas
+| You want to | Say
+| **agree** ~ souhlasit | I agree with you. / That’s a good point.
+| **partly agree** ~ částečně souhlasit | That’s true to some extent, but… / I agree up to a point.
+| **disagree politely** ~ zdvořile nesouhlasit | I see your point, but… / I’m not sure about that.
+| **disagree strongly** ~ rázně nesouhlasit | I strongly disagree. / I don’t agree at all.
+“You are wrong” is correct English, but it is about the person. “I’m not sure that’s true” is about the idea, and people keep listening. ~ „You are wrong“ je správně anglicky, ale míří na člověka. „I’m not sure that’s true“ míří na myšlenku a lidé poslouchají dál.
+> Marek: Zoos should be closed. Animals belong in the wild. ~ Zoo by se měly zavřít. Zvířata patří do přírody.
+> Jana: I see your point, but some species survive only thanks to zoos. ~ Chápu, ale některé druhy přežívají jen díky zoo.
+> Marek: That’s true to some extent. But what about the size of the enclosures? ~ To je do jisté míry pravda. Ale co velikost výběhů?
+> Jana: Fair point. Then let’s have fewer and better zoos. ~ To je fér. Tak ať je zoo míň, ale lepších.
+## Words for nine big topics || Slova k velkým tématům
+| Topic | Words you will need
+| **animals** ~ zvířata | captivity, enclosure, endangered species
+| **studying** ~ studium | tuition fees, scholarship, loan
+| **voting** ~ volby | election, turnout, compulsory
+| **cars in cities** ~ auta ve městě | pollution, traffic jam, public transport
+| **work** ~ práce | burnout, overtime, to be on call
+| **tourism** ~ turismus | overcrowded, accommodation, a local
+Pick one topic and learn five words before you speak: [[l-great-classroom-debate-match-113|animals]], [[l-great-classroom-debate-match-119|cars and cities]], [[l-great-classroom-debate-match-123|work]]. ~ Vyber si jedno téma a před mluvením se nauč pět slov.
+## Argue against yourself || Hádej se sám se sebou
+Take one statement. Speak for it for one minute, then against it for one minute. The second minute is harder, and that is where you learn the most linking words. ~ Vezmi jedno tvrzení. Minutu ho hájíš, minutu mluvíš proti. Druhá minuta je těžší a právě v ní se naučíš nejvíc spojek.
+Spin a statement: [[debate-wheel|Debate wheel]]. ~ Vytoč si tvrzení.
+! I am not agree. → I don’t agree. / I disagree. ~ Agree je sloveso: I don’t agree.
+! In the one hand… → On the one hand… ~ On the one hand, on the other hand.
+! I have other opinion. → I have a different opinion. / I see it differently. ~ Opinion je počitatelné, potřebuje člen.
+! Although it is expensive, but people buy it. → Although it is expensive, people buy it. ~ Although a but se v jedné větě nespojují.
+? How do I win time in a debate? || Repeat the question in your own words: “So you’re asking whether homework helps.” You get three seconds and everybody understands the question better. ~ Jak v debatě získat čas? || Zopakuj otázku vlastními slovy: „So you’re asking whether homework helps.“ Máš tři vteřiny navíc a všichni otázku lépe pochopí.
+? What is the difference between “argue” and “discuss”? || To discuss is to talk about something, usually calmly. To argue has two meanings: to have an angry conversation, or to give reasons for your opinion, as in a debate. ~ Jaký je rozdíl mezi argue a discuss? || Discuss znamená něco probírat, většinou v klidu. Argue má dva významy: hádat se, nebo uvádět důvody pro svůj názor, jako v debatě.
+? Do I say “discuss about”? || No. Discuss takes no preposition: “Let’s discuss the problem.” “Talk about” does. ~ Říká se „discuss about“? || Ne. Discuss je bez předložky: „Let’s discuss the problem.“ S about je „talk about“.

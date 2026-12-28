@@ -1,0 +1,51 @@
+topic: Picture Practice
+title: Say what you see
+lead: One photo, no Czech, and one simple question: what is it? Pictures are a quick way to learn first words, because you connect the word with the thing and not with a translation. ~ Jedna fotka, žádná čeština a jednoduchá otázka: co to je? S obrázky se první slova učí rychle, protože si slovo spojíš přímo s věcí, ne s překladem.
+ws: One thing: It is a… Many things: They are… Where? There is a… What is she doing? She is …ing.
+wg: What ___ this? It’s a bicycle. | is | A1
+wg: It’s ___ apple. | an | A1
+wg: They ___ carrots. | are | A1
+wg: There ___ a dog in the photo. | is | A1
+wg: A man is ___ (sit) on a bench. | sitting | A1
+wg: It’s ___ (rain). Take an umbrella. | raining | A1
+wg: The bus stops ___, in front of the shop. | here | A1
+wg: The cat is ___ the bed. I can see only its tail. | under | A1
+wg: Two people ___ waiting for a bus. | are | A1
+wg: Can you ___ the dog in the photo? | see | A1
+wsskip: vegetables|plane|It is a|on a hand|baby
+see: There is, there are; Present continuous; Speaking prompts
+src: Cambridge Dictionary, Cambridge Grammar
+## One thing or more? || Jedna věc, nebo víc?
+| How many | You say
+| **one** ~ jedna | It is **a** car. It is **an** apple.
+| **more** ~ více | They are car**s**. They are apple**s**.
+| **you can’t count it** ~ nejde spočítat | It is bread. It is milk. It is garlic.
+Use **an** before a vowel sound: an apple, an egg, an orange. ~ An používej, když slovo začíná samohláskou ve výslovnosti: an apple, an egg.
+First words: [[pic-match-things|Match the photo and the word]] and [[pic-food-memory|Food memory]]. ~ První slova.
+## Now a whole sentence || Teď celá věta
+| Question | Sentence
+| **What is there?** ~ co tam je | There is a bus stop. There are two people.
+| **Where is it?** ~ kde | The bicycle is next to the wall.
+| **What are they doing?** ~ co dělají | A woman is waiting for a bus.
+| **What is it like?** ~ jaké to je | The street is busy. It looks cold.
+A photo stops the time, so for actions use **is / are + -ing**: She **is waiting**. ~ Fotka zastavila čas, proto pro činnosti použij is / are + -ing.
+Write the missing words: [[pic-gap|Describe the photo]]. ~ Doplň slova.
+## The weather is an “it” || Počasí je vždy it
+| Picture | Sentence
+| sun ~ slunce | It’s sunny.
+| rain ~ déšť | It’s raining.
+| snow ~ sníh | It’s snowing.
+| wind ~ vítr | It’s windy.
+| clouds ~ mraky | It’s cloudy.
+> Eva: What’s the weather like? ~ Jaké je počasí?
+> Tom: It’s sunny, but it’s cold. ~ Je slunečno, ale zima.
+Look and choose: [[pic-weather-quiz|What’s the weather like?]] ~ Dívej se a vyber.
+## Do it with your phone || Zkus to s telefonem
+Open the last photo you took and say three sentences: what there is, where it is, what somebody is doing. ~ Otevři poslední fotku v telefonu a řekni tři věty: co tam je, kde to je, co kdo dělá.
+! It is car. → It is a car. ~ Jedna věc potřebuje a nebo an.
+! On the photo is a dog. → There is a dog in the photo. ~ In the photo a začni There is.
+! A woman waits for a bus (in a photo). → A woman is waiting for a bus. ~ Co kdo dělá na fotce: is + -ing.
+! Is raining. → It’s raining. ~ Anglická věta potřebuje podmět: it.
+? Why is it “bread” and not “a bread”? || You can’t count bread. Say “some bread”, “a slice of bread” or “a loaf of bread”. ~ Proč je to „bread“, a ne „a bread“? || Bread se nepočítá. Řekni some bread, a slice of bread (krajíc) nebo a loaf of bread (bochník).
+? What do I say when I don’t know the word? || Describe it: “It’s a thing for…”, “It looks like…”, “It’s a kind of fruit.” ~ Co říct, když slovo neznám? || Popiš ho: „It’s a thing for…“, „It looks like…“, „It’s a kind of fruit.“
+? Is it “in the photo” or “on the photo”? || In the photo. “On the photo” means that something lies on the paper. ~ Je to „in the photo“, nebo „on the photo“? || In the photo. „On the photo“ by znamenalo, že něco leží na papíru.

@@ -1,0 +1,46 @@
+topic: Word Drill
+title: How to learn a word so that it stays
+lead: You read a list, you know every word, and on Friday they are gone. The problem is not your memory. Reading a list only feels like learning. ~ Přečteš si seznam, všechna slova znáš, a v pátek jsou pryč. Není to tvou pamětí. Čtení seznamu se jako učení jen tváří.
+ws: Cover the answer and try to remember it. Come back after one day, three days, a week.
+wg: I can’t ___ this word. What was it? | remember | A2
+wg: Don’t ___ to repeat the words tomorrow. | forget | A2
+wg: Learn the word ___ heart. | by | B1
+wg: What does this word ___? | mean | A1
+wg: How do you ___ “knife”? K, N, I, F, E. | spell | A1
+wg: Can you use it in a ___? | sentence | A2
+wg: I ___ up the word in a dictionary. | looked | A2
+wg: “Big” and “large” have almost the ___ meaning. | same | A2
+wg: “Hot” is the ___ of “cold”. | opposite | A2
+wg: How do you ___ “thorough”? The “gh” is silent. | pronounce | B1
+wsskip: .*
+cz: Dril slovíček
+see: Collocations; Idioms; Short stories
+src: Cambridge Dictionary, British Council LearnEnglish
+## Two things that work || Dvě věci, které fungují
+**Pull the word out of your head.** Look at the Czech word and try to say the English one before you see it. Research on learning calls this retrieval practice: trying to remember makes the memory stronger. ~ Vytáhni slovo z hlavy. Podívej se na české slovo a zkus říct anglické dřív, než ho uvidíš. Výzkum tomu říká retrieval practice: samotné vybavování paměť posiluje.
+**Come back later.** Ten minutes on three days are better than thirty minutes once. This is spaced practice, and hundreds of studies support it. ~ Vracej se. Deset minut ve třech dnech je lepší než třicet minut najednou. Říká se tomu spaced practice a podporují to stovky studií.
+The two together are what Word Drill does for you. ~ Obojí dohromady za tebe hlídá Word Drill.
+## How one round works || Jak vypadá jedno kolo
+| Step | You see | You do
+| **1** | the English word | pick the Czech one ~ vybereš české
+| **2** | the Czech word | pick the English one ~ vybereš anglické
+| **3** | the Czech word | type the English one ~ napíšeš anglické
+| **Later** ~ později | the same words | repeat them after 1, 3, 7 and 21 days
+A wrong answer sends the word one step back, so the hard words come more often. ~ Po chybě se slovo vrátí o krok zpět, takže těžká slova chodí častěji.
+Choose what you need: [[drill-everyday-words|Everyday words]], [[drill-food-and-drinks|Food and drinks]], [[drill-work-and-jobs|Work and jobs]] or [[drill-travel-and-hotels|Travel and hotels]]. ~ Vyber si, co potřebuješ.
+## What to write in your notebook || Co si psát do sešitu
+| Write | Example
+| **the word with its partner** ~ slovo i s partnerem | make a decision, not only “decision”
+| **a sentence about you** ~ větu o sobě | I’m bad at making decisions.
+| **the sound, if it is strange** ~ výslovnost, když je zvláštní | receipt: the p is silent
+| **the opposite or the family** ~ opak nebo rodinu slov | decide, decision, undecided
+## How many words a day? || Kolik slov denně?
+Fewer than you think. Eight words that you repeat are worth more than forty that you read once. ~ Míň, než si myslíš. Osm slov, která si zopakuješ, má větší cenu než čtyřicet jednou přečtených.
+Don’t learn very similar words on the same day. Left and right, or Tuesday and Thursday, are easy to mix up when they are both new. ~ Neuč se velmi podobná slova ve stejný den. Left a right nebo Tuesday a Thursday se snadno pletou, když jsou obě nová.
+! I forget them always. → I always forget them. ~ Always stojí před hlavním slovesem.
+! What means this word? → What does this word mean? ~ Otázka potřebuje does.
+! How do you say this on English? → How do you say this in English? ~ Anglicky = in English.
+! Can you repeat me it? → Can you repeat it, please? / Can you say it again? ~ Repeat it, bez „me“.
+? Is it bad to learn from Czech translations? || No. A translation is a quick and clear start. Just add an English sentence, because words don’t always have the same partners in both languages. ~ Vadí učit se s českým překladem? || Ne. Překlad je rychlý a jasný začátek. Jen přidej anglickou větu, protože slova nemají v obou jazycích vždy stejné partnery.
+? Why do I understand a word but can’t say it? || Because you have only practised in one direction. Cover the English side and go from Czech to English. ~ Proč slovu rozumím, ale nevybavím si ho? || Protože trénuješ jen jedním směrem. Zakryj angličtinu a jdi z češtiny do angličtiny.
+? Should I learn from a list of the most common words? || It is a good idea at the beginning, because you meet those words everywhere. Later learn the words of your own job and hobbies. ~ Mám se učit podle seznamu nejčastějších slov? || Na začátku je to dobrý nápad, protože na ně narazíš všude. Potom se uč slova ze své práce a koníčků.

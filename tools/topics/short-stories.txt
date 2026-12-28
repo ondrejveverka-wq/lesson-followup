@@ -1,0 +1,53 @@
+topic: Short stories
+title: Read a story, not a dictionary
+lead: A short story is one evening of English that doesn’t feel like homework. You will not know every word. You don’t have to. ~ Povídka je jeden večer s angličtinou, který nevypadá jako úkol. Nebudeš znát každé slovo. A nemusíš.
+ws: Read once for the story. Read again for the words. Guess first, look up second, write down only five words.
+wg: The story takes ___ in Olomouc. | place | B1
+wg: What is the story ___? | about | A2
+wg: I couldn’t put the book ___. | down | B1
+wg: Don’t tell me the end! I ___ finished it yet. | haven’t | A2
+wg: The main ___ is a woman called Lucie. | character | A2
+wg: In the ___, they meet again and talk. | end | A2
+wg: I read it ___ English, without a dictionary. | in | A2
+wg: Try to ___ the meaning from the sentence. | guess | A2
+wg: She ___ (find) a note in her pocket. | found | A2
+wg: While he ___ (wait), the lift stopped. | was waiting | B1
+wsskip: .*
+see: Listening: true stories; Word Drill; Past simple
+src: Cambridge Dictionary, British Council LearnEnglish
+## Choose your story || Vyber si příběh
+| Level | Story | What happens
+| **A1** | [[story-the-cat-at-my-door-a1|The cat at my door]] | A grey cat comes for milk every morning. Then we meet its family.
+| **A1** | [[story-soup-for-her-parents-a1|Soup for her parents]] | Tomáš can cook only one thing, and her parents are coming.
+| **A2** | [[story-fish-in-the-bath-a2|The fish in the bath]] | A live carp, four days before Christmas.
+| **A2** | [[story-the-coat-from-the-market-a2|The coat from the market]] | There is a phone number in the pocket.
+| **B1** | [[story-stuck-in-the-lift-b1|Stuck in the lift]] | The most important interview of his life, and the lift stops.
+| **B1** | [[story-sixteen-minutes-b1|Sixteen minutes]] | Every call is timed. Then an old man rings.
+| **B2** | [[story-five-stars-b2|Five stars]] | Perfect reviews from people who never ate there.
+| **B2** | [[story-the-speech-b2|The best man’s speech]] | Two brothers, six years of silence, one wedding.
+If you have to stop in almost every line, take an easier story. If you never stop, take a harder one. ~ Když se musíš zastavit skoro na každém řádku, vezmi si lehčí příběh. Když se nezastavíš vůbec, zkus těžší.
+## Read it twice || Čti to dvakrát
+| Reading | What you do
+| **First** ~ poprvé | Go to the end without stopping. Ask only: who, where, what happened?
+| **Second** ~ podruhé | Now look at the words. Tap the ones you really need.
+| **After** ~ potom | Tell the story in three sentences, aloud.
+The second reading is short, because you already know the story. That is when the new words start to stick. ~ Druhé čtení je krátké, protože příběh už znáš. Právě tehdy se nová slova začnou ukládat.
+## Guess before you look || Hádej, než se podíváš
+Read this sentence: “She was **starving**, so she ate two pizzas.” You may not know the word, but the pizzas tell you. She was very hungry. ~ Přečti si větu. Slovo možná neznáš, ale napoví ti pizzy. Měla obrovský hlad.
+| Look at | Question
+| **the words around it** ~ okolí slova | What would I say here in Czech?
+| **the kind of word** ~ slovní druh | Is it a thing, an action or a description?
+| **the parts** ~ části slova | un + happy, care + less, sun + burn
+## The tenses of a story || Časy v příběhu
+A story moves with the **past simple**: He opened the door and saw a letter. The **past continuous** paints the background: It was raining. The **past perfect** goes one step back: Somebody had left it there. ~ Příběh jede v past simple. Past continuous maluje pozadí. Past perfect se vrací o krok zpět.
+> Eva: What are you reading? ~ Co čteš?
+> Jan: A story about a man who gets stuck in a lift. ~ Příběh o muži, který uvízne ve výtahu.
+> Eva: Is it good? ~ Je to dobré?
+> Jan: Yes, but don’t tell me how it ends! ~ Jo, ale neříkej mi, jak to skončí!
+! It was write by Čapek. → It was written by Čapek. ~ Napsaná = written.
+! The story is about a men. → The story is about a man. ~ Jeden man, dva men.
+! In the end of the story… → At the end of the story… ~ At the end of + něčeho. In the end samostatně = nakonec.
+! The story was very interested. → The story was very interesting. ~ Příběh je interesting, já jsem interested.
+? How many words should I know before I start? || Researchers often say that for comfortable reading without help you need to know about 95 to 98 words out of 100. With a dictionary one tap away you can go lower, but you will be slower. ~ Kolik slov musím znát, než začnu? || Výzkumníci často uvádějí, že na pohodlné čtení bez pomoci potřebuješ znát asi 95 až 98 slov ze 100. Se slovníkem na jedno klepnutí to jde i s menším počtem, jen pomaleji.
+? How do I pronounce the past of “read”? || Like the colour red. The spelling doesn’t change: I read (reed) every day, I read (red) it yesterday. ~ Jak se čte minulý čas od „read“? || Jako barva red. Píše se stejně: I read [rí:d] every day, I read [red] it yesterday.
+? Is it OK to read children’s books? || Yes, but they are not always easy. They are full of words such as “dragon” and “whisper” that you don’t need at work. A story written for learners is often a better start. ~ Můžu číst dětské knížky? || Ano, ale nejsou vždycky lehké. Je v nich spousta slov, která v práci nepotřebuješ. Příběh napsaný pro studenty je často lepší začátek.
