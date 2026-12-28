@@ -510,7 +510,7 @@ async function route(req, env) {
   }
 
   /* Quiz Live (class game): students need no sign-in, the teacher does (checked inside) */
-  { const lr = await handleLearners(req, env, p, M, { json, fail, body, bump, now }); if (lr) return lr; }
+  { const lr = await handleLearners(req, env, p, M, { json, fail, body, bump, now, signedIn }); if (lr) return lr; }
   { const rr = await handleRoads(req, env, p, M, { json, fail, body, bump, now, EMAIL_RE }); if (rr) return rr; }
   { const gr = await handleGames(req, env, p, M, { json, fail, body, bump, signedIn, now, cap }); if (gr) return gr; }
 
@@ -542,6 +542,7 @@ async function route(req, env) {
       env.DB.prepare("DELETE FROM teacher_use WHERE teacher_id = ?1").bind(me.id),
       env.DB.prepare("DELETE FROM shares WHERE teacher_id = ?1").bind(me.id),
       env.DB.prepare("DELETE FROM sessions WHERE teacher_id = ?1").bind(me.id),
+      env.DB.prepare("DELETE FROM learners WHERE id = ?1 AND NOT EXISTS (SELECT 1 FROM learner_sessions WHERE learner_id = ?1)").bind(me.id), /* the teacher's own practice; a separate student account stays */
       env.DB.prepare("DELETE FROM teachers WHERE id = ?1").bind(me.id),
     ]);
     return json(req, env, { ok: true });

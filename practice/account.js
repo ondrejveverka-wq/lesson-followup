@@ -32,7 +32,7 @@
     c.append(el('p', 'pg-sub', !s && done.length ? 'You have practised on ' + done.length + (done.length === 1 ? ' day' : ' days') + ' so far. One exercise today starts a new row of coffees.' : !s ? 'Finish one exercise today to start.' : done.indexOf(today) > -1 ? 'Nice, today is done. Come back tomorrow.' : 'Do one exercise today to keep it going.'));
     var row = el('div', 'pg-cups'), names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
     for (var i = 6; i >= 0; i--) {
-      var t = Date.now() - i * 864e5, on = done.indexOf(dkey(t)) > -1, cup = el('span', 'pg-cup' + (on ? ' on' : '') + (i === 0 ? ' today' : ''));
+      var t = new Date().setHours(12, 0, 0, 0) - i * 864e5, on = done.indexOf(dkey(t)) > -1, cup = el('span', 'pg-cup' + (on ? ' on' : '') + (i === 0 ? ' today' : ''));
       cup.innerHTML = P.cup(on, i === 0, i); cup.append(el('small', '', i === 0 ? 'Today' : names[new Date(t).getDay()])); row.append(cup);
     }
     c.append(row); return c;
@@ -134,4 +134,6 @@
   var start = function () { build(); };
   if (window.lfSync) start(); else document.addEventListener('lfsync-ready', start, { once: true });
   setTimeout(function () { if (!root.firstChild) build(); }, 1500);
+  document.addEventListener('lf-progress', build);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) build(); }); /* Back button: the page comes from memory */
 })();

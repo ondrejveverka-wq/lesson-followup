@@ -313,6 +313,18 @@ try {
   await call("/learner/data", { method: "PUT", token: l9, body: { data: { days: ["2026-12-30"], words: [], mistakes: [] } } });
   r = await call("/learner/data", { token: l9 }); assert.deepEqual(r.data.data.days, ["2026-12-28", "2026-12-30"]); assert.equal(r.data.data.words.length, 1); assert.deepEqual(r.data.data.mistakes, ["a-b"]); ok("a second device saving first does not wipe the first device's days, words and mistakes");
 
+  /* a teacher's own practice follows the teacher to every device (29 Dec 2026) */
+  { const auth = async () => (await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "T5", email: "t5@example.com", name: "T Five" }) } })).data.token, pc = await auth(), phone = await auth();
+    r = await call("/learner/data", { token: pc }); assert.equal(r.status, 200); assert.deepEqual(r.data.data.days, []);
+    r = await call("/learner/data", { method: "PUT", token: pc, body: { data: { days: ["2026-12-28"], my: "abcdefghij0123456789", who: { abcdefghij: { sid: "klmnopqrst", name: "Eva" } } } } }); assert.equal(r.status, 200, JSON.stringify(r.data));
+    r = await call("/learner/data", { method: "PUT", token: phone, body: { data: { days: ["2026-12-29"] } } }); assert.equal(r.status, 200);
+    r = await call("/learner/data", { token: pc }); assert.deepEqual(r.data.data.days, ["2026-12-28", "2026-12-29"]); assert.equal(r.data.data.my, ""); assert.deepEqual(r.data.data.who, {});
+    r = await call("/learner/me", { method: "DELETE", token: pc }); assert.equal(r.status, 401); ok("a teacher's streak joins up from two devices, without student parts, and the teacher token opens nothing else of a student account");
+    const kid = (await call("/learner/auth", { method: "POST", body: { credential: idToken({ sub: "T5", email: "t5@example.com", name: "T Five" }) } })).data.token;
+    r = await call("/learner/data", { token: kid }); assert.deepEqual(r.data.data.days, ["2026-12-28", "2026-12-29"]); ok("the same Google account signed in as a student has the same streak");
+    await call("/learner/logout", { method: "POST", token: kid }); await call("/me", { method: "DELETE", token: pc });
+    const back = await auth(); r = await call("/learner/data", { token: back }); assert.deepEqual(r.data.data.days, []); ok("deleting the teacher account deletes the teacher's own practice too"); }
+
   console.log(`\n${passed} checks passed`);
   stop(); process.exit(0);
 } catch (e) {
