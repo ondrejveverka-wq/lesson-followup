@@ -1055,6 +1055,33 @@ html:not(.zz) body[data-sec] main.tp h1{font:700 clamp(38px,6vw,64px)/1.04 Gelas
 .tp-find{margin:24px 0 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 html:not(.zz) body[data-sec] main.tp .tp-find input{flex:1 1 260px;max-width:380px;font:500 16px DM Sans,Inter,sans-serif;padding:10px 4px;border:0!important;border-bottom:2px solid #C9A45C!important;border-radius:0!important;background:transparent!important;color:inherit!important;outline:none;box-shadow:none}
 .tp-find span{font-size:14px;opacity:.65}
+/* top of the page (29 Dec 2026): a dark panel with the title, the search and five books, one per level */
+.lib{position:relative;overflow:hidden;margin:14px 0 0;padding:44px 44px 0;border-radius:28px;background:radial-gradient(120% 90% at 88% 0,rgba(245,200,66,.2),transparent 55%),linear-gradient(125deg,#0E1A33,#1C3263 55%,#2A4B8F);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 56px;align-items:end}
+.lib-t{align-self:center;padding:0 0 44px}
+html:not(#z):not(#z) body[data-sec] main.tp .lib h1{margin:0 0 12px;color:#fff!important;-webkit-text-fill-color:#fff}
+html:not(#z):not(#z) body[data-sec] main.tp .lib :is(.lead,.lib-q,.lib-n){color:#fff!important;-webkit-text-fill-color:#fff}
+.lib .lead{font-size:18px;max-width:30em;opacity:.92}
+html:not(#z):not(#z) body[data-sec] main.tp .lib .lfcz{color:#F5D98A!important;-webkit-text-fill-color:#F5D98A}
+.lib .tp-find{margin:22px 0 0;position:relative}
+.lib .tp-find svg{position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;pointer-events:none}
+html:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input{flex:1 1 100%;max-width:440px;min-width:0;height:50px;padding:0 16px 0 46px;border:0!important;border-radius:999px!important;background:#fff!important;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;font:500 16px "DM Sans",Inter,sans-serif}
+html:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input::placeholder{color:#5A6478;-webkit-text-fill-color:#5A6478;opacity:1}
+html:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input:focus-visible{outline:3px solid #F5C842;outline-offset:2px}
+.lib-q{margin:0;font:700 20px/1.2 Gelasio,Georgia,serif}
+.lib-s{display:flex;align-items:flex-end;gap:7px;padding:0 10px;border-bottom:10px solid #8A5A3B}
+.lib-s{border-radius:0 0 4px 4px;box-sizing:border-box;min-height:234px}
+html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{appearance:none;flex:0 0 58px;width:58px;min-width:0;--h:var(--d);height:var(--h);margin:0;padding:12px 0 0;border:0!important;border-radius:5px 5px 0 0!important;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--t)!important;-webkit-text-fill-color:var(--t);background:linear-gradient(90deg,rgba(0,0,0,.2),transparent 16%,rgba(255,255,255,.16) 30%,transparent 46%,transparent 84%,rgba(0,0,0,.16)),var(--c)!important;box-shadow:none!important;transition:height .28s cubic-bezier(.2,.8,.3,1),filter .2s}
+html:not(#z):not(#z) body[data-sec] main.tp button.lib-b b{font:700 21px/1 Gelasio,Georgia,serif;color:inherit;-webkit-text-fill-color:inherit;padding:0 0 9px;border-bottom:2px solid currentColor}
+html:not(#z):not(#z) body[data-sec] main.tp button.lib-b i{writing-mode:vertical-rl;transform:rotate(180deg);font:600 13px/1 "DM Sans",Inter,sans-serif;color:inherit;-webkit-text-fill-color:inherit;white-space:nowrap}
+@media (hover:hover){html:not(#z):not(#z) body[data-sec] main.tp button.lib-b:hover{height:calc(var(--h) + 8px)}}
+html:not(#z):not(#z) body[data-sec] main.tp button.lib-b:focus-visible{outline:3px solid #F5C842;outline-offset:3px}
+html:not(#z):not(#z) body[data-sec] main.tp .lib-s.on button.lib-b{filter:brightness(.68) saturate(.85)}
+html:not(#z):not(#z) body[data-sec] main.tp .lib-s.on button.lib-b[aria-pressed=true]{filter:none;height:calc(var(--h) + 18px)}
+.lib-s{overflow:visible}.lib-cup{flex:none;width:62px;height:62px;margin:0 0 -3px 6px}
+.lib-n{min-height:64px;display:flex;align-items:center;flex-wrap:wrap;gap:2px 16px;font:500 15px/1.35 "DM Sans",Inter,sans-serif}
+html:not(#z):not(#z) body[data-sec] main.tp .lib-n :is(a,button){appearance:none;display:inline-flex;align-items:center;min-height:40px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;font:700 15px/1.3 "DM Sans",Inter,sans-serif;color:#F5C842!important;-webkit-text-fill-color:#F5C842;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.lib-n .lfcz{flex:1 1 100%;margin:-6px 0 14px!important}.lib-n>span[hidden]{display:none}.lib-n>span{display:contents}
+html.ecb-night .lib{box-shadow:0 0 0 1px #2C3F68}
 .tp-sec{margin:64px 0 0}
 .tp-sec h2{font:700 clamp(28px,4vw,38px)/1.1 Gelasio,Georgia,serif;margin:0}
 .tp-sec>p{margin:8px 0 0;opacity:.75;font-size:16px}
@@ -1075,19 +1102,22 @@ html:not(.zz) body[data-sec] main.tp .gal .pic .badge{color:#F5C842!important;-w
 html:not(.zz) body[data-sec] main.tp .tp-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
 html:not(.zz) body[data-sec] main.tp .tp-nav a{display:inline-flex;flex-direction:column;justify-content:center;min-height:40px;padding:6px 14px;border:1.5px solid #C9A45C;border-radius:999px;font:600 15px/1.2 DM Sans,Inter,sans-serif;color:inherit!important;text-decoration:none!important}
 .tp-nav .lfcz{margin:0!important;font-size:12px!important}
-.tp-picks{margin:34px 0 0;padding:20px 22px;border-radius:22px;background:linear-gradient(120deg,#0E1A33,#2A4B8F);color:#fff}
-html:not(.zz) body[data-sec] main.tp .tp-picks h2{font:700 24px/1.2 Gelasio,Georgia,serif;margin:0;color:#fff!important;-webkit-text-fill-color:#fff}
-html:not(.zz) body[data-sec] main.tp .tp-picks .lfcz{color:#F5D98A!important;-webkit-text-fill-color:#F5D98A}
+.tp-picks{margin:40px 0 0}
+html:not(.zz) body[data-sec] main.tp .tp-picks h2{font:700 24px/1.2 Gelasio,Georgia,serif;margin:0}
 .tp-picks ul{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.tp-picks li{margin:0}
-html:not(.zz) body[data-sec] main.tp .tp-picks a{display:block;padding:12px 0;border-top:1px solid rgba(255,255,255,.22);color:#fff!important;text-decoration:none!important}
-.tp-picks b{display:block;font:700 19px/1.3 Gelasio,Georgia,serif;color:#fff}.tp-picks small{display:block;margin-top:4px;font-size:14px;color:#F5C842}
-html:not(.zz) body[data-sec] main.tp .tp-picks :is(b){-webkit-text-fill-color:#fff}html:not(.zz) body[data-sec] main.tp .tp-picks small{-webkit-text-fill-color:#F5C842}
+html:not(.zz) body[data-sec] main.tp .tp-picks a{display:block;padding:12px 0;border-top:1px solid #D9C79C;color:inherit!important;text-decoration:none!important}
+.tp-picks b{display:block;font:700 19px/1.3 Gelasio,Georgia,serif}.tp-picks small{display:block;margin-top:4px;font-size:14px;opacity:.75}
+html.ecb-night body[data-sec] main.tp .tp-picks a{border-color:#2C3F68}
 .tp-sec{scroll-margin-top:80px}.gal .mt{display:block;margin-top:6px;font-size:13.5px;opacity:.7}
 .tp-none{display:none;margin:26px 0;font-size:16px}
 .tp-by{margin-top:70px;padding-top:18px;border-top:1px solid #E2D6BC}.tp-by a{margin-right:14px;font-weight:700}
 html.ecb-night body[data-sec] .gal .nm{color:#F2E6CA!important}html.ecb-night body[data-sec] .gal .ds{color:#D6DEEF!important}html.ecb-night .tp-by{border-color:#2C3F68}html.ecb-night .tp-sub,html.ecb-night .tp .tpback{color:#E2B42F!important}
-@media (max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.tp-sec{margin-top:44px}.gal .pic{border-radius:16px}.gal .nm{font-size:16px}.gal .ds{display:none}.gal .ds.tt{display:block;font-size:14px;line-height:1.35}.gal .mt{font-size:13px}.tp-sec{scroll-margin-top:70px}.tp-picks{padding:16px 16px 8px;margin-top:26px}.tp-picks ul{grid-template-columns:1fr}.tp-picks b{font-size:17px}.gal .cap{padding:10px 2px 0}html:not(.zz) body[data-sec] main.tp .gal .pic .badge{left:8px;top:8px;bottom:auto;font-size:10px!important;padding:3px 8px}}
-@media (prefers-reduced-motion:reduce){.gal .pic,.gart{transition:none}}
+@media (max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.tp-sec{margin-top:44px}.gal .pic{border-radius:16px}.gal .nm{font-size:16px}.gal .ds{display:none}.gal .ds.tt{display:block;font-size:14px;line-height:1.35}.gal .mt{font-size:13px}.tp-sec{scroll-margin-top:70px}.tp-picks{margin-top:30px}.tp-picks ul{grid-template-columns:1fr}.tp-picks b{font-size:17px}.gal .cap{padding:10px 2px 0}html:not(.zz) body[data-sec] main.tp .gal .pic .badge{left:8px;top:8px;bottom:auto;font-size:10px!important;padding:3px 8px}}
+@media (max-width:980px){.lib{padding:34px 30px 0;gap:0 28px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{flex-basis:50px;width:50px}}
+@media (max-width:740px){.lib{grid-template-columns:minmax(0,1fr)}.lib-t{padding:0 0 22px}}
+@media (max-width:640px){html:not(.zz) body[data-sec] main.tp{padding-top:18px}.lib{margin-top:8px;padding:24px 18px 0;border-radius:22px}.lib-r{justify-self:stretch}.lib .lead{font-size:16px;line-height:1.45}.lib .tp-find{margin-top:16px}.lib-q{font-size:18px}.lib-s{min-height:220px;gap:5px;padding:0 6px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{flex:1 1 0;width:auto;--h:var(--p);padding-top:10px;gap:8px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b b{font-size:18px;padding-bottom:7px}.lib-cup{width:44px;height:44px;margin-left:2px}
+html:not(.zz) body[data-sec] main.tp .tp-nav{flex-wrap:nowrap;overflow-x:auto;margin:18px -18px 0;padding:2px 18px 6px;scrollbar-width:none}.tp-nav::-webkit-scrollbar{display:none}html:not(.zz) body[data-sec] main.tp .tp-nav a{flex:none;white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){.gal .pic,.gart,button.lib-b{transition:none!important}}
 </style>`;
 {
   /* the library: one shelf per theme, every book with its question, reading time and number of exercises */
@@ -1102,22 +1132,36 @@ html.ecb-night body[data-sec] .gal .nm{color:#F2E6CA!important}html.ecb-night bo
   const secs = all.map(([t, ct, d, cd, ns]) => `<section class="tp-sec" id="${slugify(t)}"><h2 class="cz-skip">${esc(t)}</h2>${czs(esc(ct))}<p>${esc(d)}</p>${cd ? `<p class="lfcz">${esc(cd)}</p>` : ''}${gal(ns)}</section>`);
   const allT = all.flatMap((x) => x[4]).filter(topicFile), nArt = allT.filter((n) => READ[n]).length;
   const PICKS = ['Telling the time', 'Idioms', 'Present perfect', 'Collocations'].filter((n) => READ[n]);
+  const BOOKS = [['A1', 172, '#F5C842', '#0E1A33'], ['A2', 184, '#E9DFC8', '#0E1A33'], ['B1', 178, '#B0552F', '#fff'], ['B2', 206, '#7FA8DC', '#0E1A33'], ['C1', 190, '#6A4BA8', '#fff']];
   const url = SITE + '/practice/topics.html', title = `English library: ${nArt} grammar and vocabulary articles with exercises \u00b7 Lesson Follow Up`;
   const desc = `${nArt} short articles on English grammar, words and everyday situations, each with free interactive exercises, A1 to C1. With Czech help. No login.`;
   const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', name: 'English library', description: desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
     mainEntity: { '@type': 'ItemList', itemListElement: allT.map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/${topicFile(n)}`, name: n })) } }, crumbs([['Practice', SITE + '/practice/index.html'], ['Library', url]])] };
-  const script = `<script>(function(){var q=document.getElementById('tpq'),n=document.getElementById('tpn');if(!q)return;q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),c=0;document.querySelectorAll('.gal li').forEach(function(e){var m=!v||e.getAttribute('data-n').indexOf(v)>=0;e.style.display=m?'':'none';if(m)c++});document.querySelectorAll('.tp-sec').forEach(function(s){var any=[].some.call(s.querySelectorAll('.gal li'),function(e){return e.style.display!=='none'});s.style.display=any?'':'none'});document.querySelectorAll('.tp-hide').forEach(function(s){s.style.display=v?'none':''});n.style.display=c?'none':'block'})})();(function(){/* roads: a mark on the topics somebody is learning or has completed (practice/road.js) */try{var o={};JSON.parse(localStorage.getItem('lf-done')||'[]').forEach(function(x){var m=String(x).match(/^road-(.+)-(start|done)\\|/);if(m)o[m[1]]=o[m[1]]==='done'?'done':m[2]});Object.keys(o).forEach(function(k){var a=document.querySelector('.gal a[href="topic-'+k+'.html"]');if(!a)return;var b=document.createElement('span'),d=o[k]==='done';b.className='rdmark'+(d?' ok':'');b.textContent=d?'Completed \u2713':'On your road';a.querySelector('.pic').appendChild(b);if(!d)a.href+='#road'})}catch(e){}})()</script>`;
+  /* search and level together. The level comes from the label on the card ("B1", "A2\u2013B1"), so the two can never disagree. ?level=A2 keeps the choice when somebody comes back from an article */
+  const script = `<script>(function(){var q=document.getElementById('tpq'),n=document.getElementById('tpn'),s=document.querySelector('.lib-s');if(!q||!s)return;var L=['A1','A2','B1','B2','C1'],lv='',bs=[].slice.call(s.querySelectorAll('.lib-b')),li=[].slice.call(document.querySelectorAll('.gal li')),g=function(i){return document.getElementById(i)};
+li.forEach(function(e){var b=e.querySelector('.badge'),t=b?b.textContent.match(/[ABC][12]/g):null;e._a=t?L.indexOf(t[0]):0;e._b=t?L.indexOf(t[t.length-1]):4});
+function run(){var v=q.value.trim().toLowerCase(),k=L.indexOf(lv),c=0;li.forEach(function(e){var m=(!v||e.getAttribute('data-n').indexOf(v)>=0)&&(k<0||(e._a<=k&&k<=e._b));e.style.display=m?'':'none';if(m)c++});
+document.querySelectorAll('.tp-sec').forEach(function(x){var any=[].some.call(x.querySelectorAll('.gal li'),function(e){return e.style.display!=='none'}),a=document.querySelector('.tp-nav a[href="#'+x.id+'"]');x.style.display=any?'':'none';if(a)a.style.display=any?'':'none'});
+document.querySelector('.tp-nav').style.display=v?'none':'';document.querySelectorAll('.tp-picks').forEach(function(x){x.style.display=v||lv?'none':''});n.style.display=c?'none':'block';
+s.classList.toggle('on',!!lv);bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===lv?'true':'false')});g('lib0').hidden=!!lv;g('lib1').hidden=!lv;g('libsee').textContent=c+(c===1?' topic':' topics')+' for '+lv+' \u2193'}
+function set(l){lv=l;run();try{var u=new URL(location.href);if(l)u.searchParams.set('level',l);else u.searchParams.delete('level');history.replaceState(history.state,'',u)}catch(e){}}
+q.addEventListener('input',run);bs.forEach(function(b){b.addEventListener('click',function(){set(lv===b.dataset.l?'':b.dataset.l)})});g('liball').addEventListener('click',function(){set('')});
+g('libsee').addEventListener('click',function(){var x=[].filter.call(document.querySelectorAll('.tp-sec'),function(e){return e.style.display!=='none'})[0];(x||n).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+var m=/[?&]level=([abc][12])/i.exec(location.search);if(m&&L.indexOf(m[1].toUpperCase())>=0)lv=m[1].toUpperCase();run()})();(function(){/* roads: a mark on the topics somebody is learning or has completed (practice/road.js) */try{var o={};JSON.parse(localStorage.getItem('lf-done')||'[]').forEach(function(x){var m=String(x).match(/^road-(.+)-(start|done)\\|/);if(m)o[m[1]]=o[m[1]]==='done'?'done':m[2]});Object.keys(o).forEach(function(k){var a=document.querySelector('.gal a[href="topic-'+k+'.html"]');if(!a)return;var b=document.createElement('span'),d=o[k]==='done';b.className='rdmark'+(d?' ok':'');b.textContent=d?'Completed \u2713':'On your road';a.querySelector('.pic').appendChild(b);if(!d)a.href+='#road'})}catch(e){}})()</script>`;
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n' + TOPICS_CSS }))
-    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><h1>The library</h1>${czs('Knihovna')}
-<p class="lead">${nArt} short articles about English: grammar, words and real situations. Read one in a few minutes, then try the exercises that go with it.</p>
-${czs(`${nArt} krátkých článků o angličtině: gramatika, slovíčka a skutečné situace. Jeden přečteš za pár minut a pak si zkusíš cvičení, která k němu patří.`)}
-<div class="tp-find"><input id="tpq" type="search" placeholder="Find a topic, e.g. hotel or past" aria-label="Find a topic" autocomplete="off"></div>
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><header class="lib"><div class="lib-t"><h1>The library</h1>${czs('Knihovna')}
+<p class="lead">${nArt} short articles about English. Read one in a few minutes, then try its exercises.</p>
+${czs(`${nArt} krátkých článků o angličtině. Jeden přečteš za pár minut a pak si zkusíš cvičení k němu.`)}
+<div class="tp-find"><svg viewBox="0 0 20 20" fill="none" stroke="#8A6A2C" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="tpq" type="search" placeholder="Find a topic, e.g. hotel" aria-label="Find a topic" autocomplete="off"></div></div>
+<div class="lib-r"><p class="lib-q">Choose your level</p>${czs('Vyber si úroveň')}
+<div class="lib-s" role="group" aria-label="Choose your level">${BOOKS.map(([L, h, c, t]) => `<button type="button" class="lib-b cz-skip" data-l="${L}" aria-pressed="false" aria-label="${L}, ${LEVEL_NAME[L]}" style="--d:${h}px;--p:${h - 14}px;--c:${c};--t:${t}"><b>${L}</b><i>${LEVEL_NAME[L][0].toUpperCase() + LEVEL_NAME[L].slice(1)}</i></button>`).join('')}<img class="lib-cup" src="../assets/icons/cup.svg" width="62" height="62" alt=""></div>
+<div class="lib-n" aria-live="polite"><span id="lib0">Not sure? <a href="level.html">Find your level</a>${czs('Nevíš? Zjisti svou úroveň.')}</span><span id="lib1" hidden><button type="button" id="libsee" class="cz-skip">Topics</button><button type="button" id="liball">Show all levels</button>${czs('Zobrazit všechny úrovně')}</span></div></div></header>
 <nav class="tp-nav tp-hide" aria-label="Shelves">${all.map((x) => `<a href="#${slugify(x[0])}">${esc(x[0])}${czs(esc(x[1]))}</a>`).join('')}</nav>
 ${PICKS.length > 2 ? `<section class="tp-picks tp-hide"><h2>Read one now</h2>${czs('Přečti si hned jeden')}<ul>${PICKS.map((n) => `<li><a href="${topicFile(n)}"><b>${esc((ART[n] || {}).title || 'When do I say \u201cI have been\u201d and when \u201cI was\u201d?')}</b><small>${esc(n)} \u00b7 ${READ[n]} min</small></a></li>`).join('')}</ul></section>` : ''}
-<p class="tp-none" id="tpn">No topic with that name. Try \u201Cpast\u201D or \u201Chotel\u201D, or <a href="all.html">see all exercises</a>.</p>
+<p class="tp-none" id="tpn">No topic found. Try another word or another level, or <a href="all.html">see all exercises</a>.</p>
 ${secs.join('\n')}
-<p class="tp-by">By level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join('')}<a href="all.html">All exercises</a></p>${script}</main>`);
+<p class="tp-by">Exercises by level: ${LEVELS.map((L) => `<a href="level-${L.toLowerCase()}.html">${L}</a>`).join('')}<a href="all.html">All exercises</a></p>${script}</main>`);
   W('practice/topics.html', page);
 }
 
