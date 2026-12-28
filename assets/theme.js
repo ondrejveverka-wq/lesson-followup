@@ -3,6 +3,18 @@
    How it works: the whole page is turned dark with one colour filter, so every part keeps working,
    including the digital lessons with their own PDF colours. Photos, pictures, video and emoji are
    turned back, so they keep their real colours. The choice is saved in this browser (lf-theme). */
+/* 28 Dec 2026: people who set very large text in their browser get class "bigtext" (CSS at the end of assets/plain.css): banners may wrap, cards stand one per row.
+   How: the same letters are measured on the page (the browser enlarges them) and in a canvas (it does not). */
+(function () {
+  function check() {
+    var s = document.createElement('span'), f = '16px Arial, Helvetica, sans-serif', t = 'mmmmmmmmmmmmmmmmmmmm';
+    s.style.cssText = 'position:absolute;left:-9999px;top:0;visibility:hidden;white-space:nowrap;font:' + f; s.className = 'lf-probe'; s.setAttribute('aria-hidden', 'true'); s.textContent = t;
+    document.body.appendChild(s);
+    var c = document.createElement('canvas').getContext('2d'); if (c) { c.font = f; if (s.offsetWidth > c.measureText(t).width * 1.35) document.documentElement.classList.add('bigtext'); }
+    s.remove();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', check); else check();
+})();
 (function () {
   var KEY = 'lf-theme';
   var root = document.documentElement;
