@@ -20,7 +20,7 @@ function find(f, ref, base) {
   for (const d of tries) { const p = path.join(d, ref); if (all.has(p)) return p; }
   return null;
 }
-const lessons = files.filter((f) => /digital[\\/]lessons[\\/][^\\/]+\.js$/.test(f)).sort();
+const lessons = files.filter((f) => /digital[\\/]lessons[\\/](why[\\/])?[^\\/]+\.js$/.test(f)).sort();
 const SW = path.join(ROOT, 'sw.js');
 for (let round = 0, changed = true; changed; round++) {
   if (round > 12) throw new Error('two files name each other: the stamps never settle');

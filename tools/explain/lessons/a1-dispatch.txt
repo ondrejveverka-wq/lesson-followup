@@ -1,0 +1,254 @@
+# dispatch-desk
+0.2|*|@short
+0.3|0|@negI
+0.3|*|@negBe
+0.6|1,3,4,6|@saNo
+0.6|7|Are you …? is a question to you, so the answer has I am: Yes, I am. It isn't shortened after yes.|Are you …? je otázka na tebe, odpověď má proto I am: Yes, I am. Po yes se nezkracuje.
+0.6|8|The teacher asks “Am I …?”, so you answer about the teacher: you aren't.|Učitel se ptá „Am I …?“, odpovídáš tedy o něm: you aren't.
+0.6|9|The question is about we, so the answer has we too: we aren't.|Otázka je o nás (we), v odpovědi je proto taky we: we aren't.
+0.6|*|@saBe
+0.8|0|The report says: “Truck 2 is at the warehouse. It's late.”|Ve zprávě slyšíš: „Truck 2 is at the warehouse. It's late.“
+0.8|1|The report says: “Parcel 31 is in the truck. It's ready.” After yes, use the full form: it is.|Ve zprávě slyšíš: „Parcel 31 is in the truck. It's ready.“ Po yes použij plný tvar: it is.
+0.8|2|The report says: “Invoice 410 is in the office. It isn't ready.”|Ve zprávě slyšíš: „Invoice 410 is in the office. It isn't ready.“
+0.8|3,5|The report says: “Pavel is the driver. He's here.”|Ve zprávě slyšíš: „Pavel is the driver. He's here.“
+0.8|4|The report says: “Mr Brown is the client. He's in a meeting.”|Ve zprávě slyšíš: „Mr Brown is the client. He's in a meeting.“
+0.9|3,5,7|@qAre
+0.9|*|@qBe
+0.10|0|After yes, is stays in its full form: Yes, he is.|Po yes zůstává is v plném tvaru: Yes, he is.
+0.10|1|Tom and Pavel are two people, so the verb is are.|Tom a Pavel jsou dva lidé, sloveso je proto are.
+0.10|2|@negI
+0.10|3|He's = he is. Without the apostrophe, “hes” isn't a word.|He's = he is. Bez apostrofu slovo „hes“ neexistuje.
+0.10|4|This one is right: a parcel is it, and the short answer has isn't.|Tohle je správně: balík je it a krátká odpověď má isn't.
+0.10|5|An English sentence needs a subject. Czech can say “Je v kanceláři”, English needs he, she or it.|Anglická věta potřebuje podmět. Česky stačí „Je v kanceláři“, anglicky musí být he, she nebo it.
+0.10|6|You're = you are. Your means “tvůj, váš”: your office.|You're = you are. Your znamená „tvůj, váš“: your office.
+0.10|7|This one is right: the full form I am comes after yes.|Tohle je správně: po yes je plný tvar I am.
+0.10|8|One invoice is it, so the verb is is.|Jedna faktura je it, sloveso je proto is.
+0.10|9|We goes with are, so the negative is aren't.|We má are, zápor je proto aren't.
+0.11|5|“You are late” is about you, so you answer with I: No, I'm not.|„You are late“ je o tobě, odpovídáš proto s I: No, I'm not.
+0.11|*|@trueBe
+1.3|0|P sounds like “pí” with a puff of air. B is softer: “bí”.|P zní jako „pí“ s výdechem. B je měkčí: „bí“.
+1.3|1,8|J sounds like “džej”.|J zní jako „džej“.
+1.3|2|W is the long name: “dabl jů”.|W má dlouhý název: „dabl jů“.
+1.3|3|The English I sounds like “aj”. The sound “í” is the letter E.|Anglické I zní jako „aj“. Zvuk „í“ je písmeno E.
+1.3|4|K sounds like “kej”. C sounds like “sí”.|K zní jako „kej“. C zní jako „sí“.
+1.3|5|Q sounds like “kjú”. K sounds like “kej”.|Q zní jako „kjú“. K zní jako „kej“.
+1.3|6|The English E sounds like “í”. The letter I sounds like “aj”.|Anglické E zní jako „í“. Písmeno I zní jako „aj“.
+1.3|7|H sounds like “ejč”. A is only “ej”.|H zní jako „ejč“. A je jen „ej“.
+1.3|9|G sounds like “dží”. J is “džej” and H is “ejč”.|G zní jako „dží“. J je „džej“ a H je „ejč“.
+1.5|0|You hear F, A, S, T, M, O, V, E. A sounds like “ej”, E like “í”.|Slyšíš F, A, S, T, M, O, V, E. A zní jako „ej“, E jako „í“.
+1.5|1|“Zed” is the British name of the letter Z.|„Zed“ je britský název písmene Z.
+1.5|2|You hear K, W, I. W is “dabl jů” and I is “aj”.|Slyšíš K, W, I. W je „dabl jů“ a I je „aj“.
+1.5|3|“Dash” is the short line: -|„Dash“ je pomlčka: -
+1.5|4|In an e-mail address, “at” is @ and “dot” is the full stop.|V e-mailové adrese je „at“ zavináč a „dot“ tečka.
+1.5|5|“Double L” means two L's: LL.|„Double L“ znamená dvě L: LL.
+1.5|6|Each number is said on its own: three, three, one, zero.|Každá číslice se čte zvlášť: three, three, one, zero.
+1.5|7|Each number is said on its own: five, two, zero, eight.|Každá číslice se čte zvlášť: five, two, zero, eight.
+1.5|8|You hear “Three, A, B, four, five, two, one”. A sounds like “ej”.|Slyšíš „Three, A, B, four, five, two, one“. A zní jako „ej“.
+1.5|9|In phone numbers, “oh” is 0.|V telefonních číslech je „oh“ nula.
+1.8|0|The card says Hradecká 570. The message changed the order of the numbers.|Na kartičce je Hradecká 570. Ve vzkazu jsou číslice přehozené.
+1.8|1|The card says 466 046 444. Look at the middle group: 046, not 064.|Na kartičce je 466 046 444. Podívej se na prostřední skupinu: 046, ne 064.
+1.8|2|The address on the card ends in .cz, the message has .com.|Adresa na kartičce končí na .cz, ve vzkazu je .com.
+1.8|3|The card says “Sat 8:00 – 12:00”. Closed is Sunday.|Na kartičce je „Sat 8:00 – 12:00“. Zavřeno je v neděli.
+1.9|1|The card says “Sat 8:00 – 12:00”, so the answer is yes, in the full form: it is.|Na kartičce je „Sat 8:00 – 12:00“, odpověď je proto ano, v plném tvaru: it is.
+1.9|2|The card says “Sun closed”.|Na kartičce je „Sun closed“.
+1.9|4|Na Rybárně is the invoice address. The address of the company is Hradecká 570.|Na Rybárně je fakturační adresa. Adresa firmy je Hradecká 570.
+1.9|*|@saBe
+1.12|1|@saBe
+1.12|*|@saNo
+2.2|1,4,6|@saBe
+2.2|2,7|Two pallets or two people are they, so the answer is: No, they aren't.|Dvě palety nebo dva lidé jsou they, odpověď je proto: No, they aren't.
+2.2|*|@saNo
+2.3|4|Who asks about a person, so the answer starts with the name.|Who se ptá na osobu, odpověď proto začíná jménem.
+2.3|1|A day takes on: on Tuesday.|U dne je předložka on: on Tuesday.
+2.3|2|A clock time takes at: at 7:00.|U hodin je předložka at: at 7:00.
+2.3|*|@itThey
+2.4|1,3|This one is right. Compare it with the board: the place is the same.|Tohle je správně. Porovnej s tabulí: místo sedí.
+2.4|*|@trueBe
+2.5|0|Truck 4 is one truck. The 4 is only its name, so the verb is is.|Truck 4 je jeden kamion. Čtyřka je jen jeho označení, sloveso je proto is.
+2.5|1|This one is right: one container, so is.|Tohle je správně: jeden kontejner, proto is.
+2.5|2|Pallets 5 and 6 are two pallets, so the verb is are.|Pallets 5 and 6 jsou dvě palety, sloveso je proto are.
+2.5|3|After yes, is stays in its full form: Yes, it is.|Po yes zůstává is v plném tvaru: Yes, it is.
+2.5|4|This one is right: one person, so is.|Tohle je správně: jedna osoba, proto is.
+2.5|5|Not goes after is: is not, isn't.|Not stojí až za is: is not, isn't.
+2.5|6|In transit isn't a verb, so the sentence still needs is.|In transit není sloveso, věta proto potřebuje is.
+2.5|7|This one is right: two pallets are they, so they aren't.|Tohle je správně: dvě palety jsou they, proto they aren't.
+2.10|3|One big thing is it, so the short form is It's.|Jedna věc je it, krátký tvar je proto It's.
+2.10|*|@short
+# dispatch-desk-2
+0.4|0,2,3,4,5,7|@noAct
+0.4|*|@qDo
+0.6|c0|These words name a state or a place, not an action: Is it late? Are they here?|Tahle slova říkají stav nebo místo, ne činnost: Is it late? Are they here?
+0.6|c1|These are actions, something you do: Do you send orders?|Tohle jsou činnosti, něco děláš: Do you send orders?
+0.7|0,7,8|@saNo
+0.7|1,5|@saDo
+0.7|3|@saDont
+0.7|6|“You and your colleague” is two people with you in it, so the answer has we.|„You and your colleague“ jsou dva lidé včetně tebe, v odpovědi je proto we.
+0.7|*|@saBe
+0.8|0,3,4|@dont
+0.8|1,5|Late and damaged are states, not actions, and there are more things: aren't.|Late a damaged jsou stavy, ne činnosti, a věcí je víc: aren't.
+0.8|2,7|On time and late are states, and it's one person or thing: isn't.|On time a late jsou stavy a jde o jednu osobu nebo věc: isn't.
+0.8|6|“In a meeting” is a place, not an action, and you goes with are: aren't.|„In a meeting“ je místo, ne činnost, a you má are: aren't.
+0.9|1|Marek is one person and here is a place, so the question starts with is.|Marek je jedna osoba a here je místo, otázka proto začíná is.
+0.9|2|Tyres are many things and damaged is a state, so the negative is aren't.|Tyres jsou věci v množném čísle a damaged je stav, zápor je proto aren't.
+0.9|3|Receive is an action and the subject is you, so the question starts with do.|Receive je činnost a podmět je you, otázka proto začíná do.
+0.9|4|The question starts with do, so the short answer has don't.|Otázka začíná do, krátká odpověď má proto don't.
+0.9|5|Unload is an action, so the negative after we is don't.|Unload je činnost, zápor po we je proto don't.
+0.9|6|@am
+0.9|7|The question starts with is, so the short answer after no has isn't.|Otázka začíná is, krátká odpověď po no má proto isn't.
+0.9|8|Deliver is an action and the drivers are they, so the question starts with do.|Deliver je činnost a the drivers jsou they, otázka proto začíná do.
+0.9|9|Are you …? is a question to you: Yes, I am.|Are you …? je otázka na tebe: Yes, I am.
+0.9|10|One truck: the question has is, and so does the answer.|Jeden kamion: v otázce je is, v odpovědi taky.
+0.9|11|Here is a place and there are more suppliers, so the question starts with are.|Here je místo a dodavatelů je víc, otázka proto začíná are.
+0.9|12|The question starts with do, so the answer ends with do.|Otázka začíná do, odpověď proto končí do.
+0.10|0|Work is an action verb, so the question starts with Do, not Are.|Work je dějové sloveso, otázka proto začíná Do, ne Are.
+0.10|1|This one is right: is in the question, is in the answer.|Tohle je správně: is v otázce, is v odpovědi.
+0.10|2|Late is a state, not an action, so you need Are, not Do.|Late je stav, ne činnost, potřebuješ proto Are, ne Do.
+0.10|3|The question starts with do, so the answer is Yes, I do.|Otázka začíná do, odpověď je proto Yes, I do.
+0.10|4|This one is right: we + don't + the plain verb.|Tohle je správně: we + don't + základní tvar slovesa.
+0.10|5|The question starts with are, so the answer is Yes, they are.|Otázka začíná are, odpověď je proto Yes, they are.
+0.11|0,1,4,6|@noAct
+0.11|*|@qDo
+1.2|0,3|@saDont
+1.2|4|“Do you (the dispatchers)” asks a group, so the answer has we.|„Do you (the dispatchers)“ se ptá skupiny, v odpovědi je proto we.
+1.2|1,2|@saDo
+1.2|5,7|@saBe
+1.2|6|@saNo
+1.3|1|They send … + on + the day: on Wednesday.|They send … + on + den: on Wednesday.
+1.3|2|“You” in the question becomes we in the answer. A clock time takes at.|„You“ z otázky se v odpovědi mění na we. U hodin je at.
+1.3|3|The question has are, so the answer has are too: They're at the port.|V otázce je are, v odpovědi taky: They're at the port.
+1.3|5|A clock time takes at: at 13:00.|U hodin je předložka at: at 13:00.
+1.3|*|The question has do, but a full answer doesn't: They + the verb.|V otázce je do, ale celá odpověď ho nemá: They + sloveso.
+1.4|0|This one is right. The board says: Monday, the mechanics, pick up spare parts.|Tohle je správně. Na tabuli je: Monday, the mechanics, pick up spare parts.
+1.4|4|This one is right. The board says: sign the papers, at the gate.|Tohle je správně. Na tabuli je: sign the papers, at the gate.
+1.4|*|@trueDo
+1.5|0|The question starts with do, so the answer is Yes, they do.|Otázka začíná do, odpověď je proto Yes, they do.
+1.5|1|This one is right: they + don't + the plain verb.|Tohle je správně: they + don't + základní tvar slovesa.
+1.5|2|Pick up is an action, so the question starts with Do, not Are.|Pick up je činnost, otázka proto začíná Do, ne Are.
+1.5|3|Not alone isn't enough. An action verb needs don't: We don't sign.|Samotné not nestačí. Dějové sloveso potřebuje don't: We don't sign.
+1.5|4|This one is right: the officers are they, so check has no -s.|Tohle je správně: the officers jsou they, check proto nemá -s.
+1.5|5|There is no action verb, only a place, so you need Are.|Není tu dějové sloveso, jen místo, potřebuješ proto Are.
+1.5|6|After don't comes the plain verb, without to.|Po don't následuje základní tvar slovesa bez to.
+1.5|7|This one is right: are in the question, are in the answer.|Tohle je správně: are v otázce, are v odpovědi.
+1.9|0,1,2|@noAct
+1.9|*|@qDo
+# dispatch-desk-3
+0.4|1,9|The drivers are they, so the verb has no -s.|The drivers jsou they, sloveso proto nemá -s.
+0.4|3|Mrs Králová is she, and be changes to is.|Mrs Králová je she a be se mění na is.
+0.4|4|She, he or it: after -sh the ending is -es, finishes.|He, she, it: po -sh je koncovka -es, finishes.
+0.4|5|@am
+0.4|6|Petra and Marek are two people: be changes to are.|Petra a Marek jsou dva lidé: be se mění na are.
+0.4|8|He, she or it: go gets -es, goes.|He, she, it: go dostane -es, goes.
+0.4|*|@s
+0.6|0,7|@doesnt
+0.6|2,6|@dont
+0.6|1|At work is a place, not an action, and Marek is one person: isn't.|At work je místo, ne činnost, a Marek je jedna osoba: isn't.
+0.6|3|Here open means “not closed”. It's an adjective, so you need isn't.|Open tu znamená „otevřený“. Je to přídavné jméno, potřebuješ proto isn't.
+0.6|4|Late is a state, and the negative for I is am not.|Late je stav a zápor u I je am not.
+0.6|5|In the office is a place, and they are two people: aren't.|In the office je místo a jde o dva lidi: aren't.
+0.7|1,7|@qDoes
+0.7|2,6|@qDo
+0.7|3|At 7:00 the service opens: here open is an action, so you need Does.|V 7:00 servis otevírá: open je tady činnost, potřebuješ proto Does.
+0.7|4|On Sunday the showroom is or isn't open: here open is a state, so you need Is.|V neděli autosalon je, nebo není otevřený: open je tady stav, potřebuješ proto Is.
+0.7|*|@noAct
+0.8|0,6|@saBe
+0.8|2,4|@saNo
+0.8|3,5,9|@saDo
+0.8|*|@saDont
+0.9|0,2,4,5|@trueDo
+0.9|*|@trueBe
+0.10|0,9|@doesBase
+0.10|1|Jan is he, so the negative is doesn't, not don't.|Jan je he, zápor je proto doesn't, ne don't.
+0.10|2|Not alone isn't enough. After he you need doesn't + the plain verb.|Samotné not nestačí. Po he potřebuješ doesn't + základní tvar slovesa.
+0.10|3|This one is right: open is an action here (somebody opens the showroom), so it takes does.|Tohle je správně: open je tady činnost (někdo autosalon otevírá), proto does.
+0.10|4|Opens is an action, so the question starts with Does, and the verb has no -s.|Opens je činnost, otázka proto začíná Does a sloveso je bez -s.
+0.10|5|Mrs Králová is she, so the verb gets -s: writes.|Mrs Králová je she, sloveso proto dostane -s: writes.
+0.10|6|Load is an action and the drivers are they, so the question starts with Do.|Load je činnost a the drivers jsou they, otázka proto začíná Do.
+0.10|7|The question starts with is, so the answer is Yes, she is.|Otázka začíná is, odpověď je proto Yes, she is.
+0.10|8|This one is right: they + don't + the plain verb.|Tohle je správně: they + don't + základní tvar slovesa.
+0.11|1,5,8|@noAct
+0.11|3,7|@qDo
+0.11|2|What time comes first, then does + who or what + the plain verb.|Nejdřív What time, pak does + kdo nebo co + základní tvar slovesa.
+0.11|*|@qDoes
+0.15|0|The story says: “She doesn't like Halloween.”|V příběhu je: „She doesn't like Halloween.“
+0.15|1|The story says: “The warehouse is very quiet.”|V příběhu je: „The warehouse is very quiet.“
+0.15|2|The story says: “Gate 1 is closed, so she uses Gate 3.”|V příběhu je: „Gate 1 is closed, so she uses Gate 3.“
+0.15|3|Petra asks “Does it have an order number?” and Jan says “No, it doesn't”.|Petra se ptá „Does it have an order number?“ a Jan říká „No, it doesn't“.
+0.15|4|The story says: “Marek isn't ill tonight.”|V příběhu je: „Marek isn't ill tonight.“
+0.15|5|At the end Petra says: “Yes, I do. A little.”|Na konci Petra říká: „Yes, I do. A little.“
+0.17|0|The story says: “It is 22:00 and it is dark.” Time in English needs it: It's 22:00.|V příběhu je: „It is 22:00 and it is dark.“ U času musí být it: It's 22:00.
+0.17|4|The story says: “There is a big box next to the door.”|V příběhu je: „There is a big box next to the door.“
+0.17|6|The story says: “Inside, there is a big orange pumpkin.”|V příběhu je: „Inside, there is a big orange pumpkin.“
+0.17|7|The story says about Marek: “He is behind the forklift!”|V příběhu je o Markovi: „He is behind the forklift!“
+0.17|*|The question has does, but the full answer doesn't: She + the verb with -s.|V otázce je does, ale celá odpověď ho nemá: She + sloveso s -s.
+0.18|3,5,8|@trueBe
+0.18|4|The lights are more than one, so the negative is aren't.|The lights je množné číslo, zápor je proto aren't.
+0.18|*|@doesnt
+1.2|0,3,7|@saDont
+1.2|1,4|@saDo
+1.2|6|Lukáš and Zuzana are they, so the answer is Yes, they do.|Lukáš a Zuzana jsou they, odpověď je proto Yes, they do.
+1.2|2|@saNo
+1.2|5|@saBe
+1.3|2|Who is the subject, so the answer starts with the person: Mrs Holá answers …|Who je podmět, odpověď proto začíná osobou: Mrs Holá answers …
+1.3|4|The question has is, so the answer has is too: He's a …|V otázce je is, v odpovědi taky: He's a …
+1.3|*|The question has does, but the full answer doesn't: he or she + the verb with -s.|V otázce je does, ale celá odpověď ho nemá: he nebo she + sloveso s -s.
+1.4|1,3|This one is right. Compare it with the board.|Tohle je správně. Porovnej s tabulí.
+1.4|5|@trueBe
+1.4|*|@trueDo
+1.5|0|Lukáš is he, so the verb gets -s: brings.|Lukáš je he, sloveso proto dostane -s: brings.
+1.5|1|@doesBase
+1.5|2|This one is right: she + doesn't + the plain verb.|Tohle je správně: she + doesn't + základní tvar slovesa.
+1.5|3|Zuzana is she, so the negative is doesn't, not don't.|Zuzana je she, zápor je proto doesn't, ne don't.
+1.5|4|Check is an action, so the question starts with Does, not Is.|Check je činnost, otázka proto začíná Does, ne Is.
+1.5|5|This one is right: a job goes with is and needs a.|Tohle je správně: u povolání je is a taky a.
+1.5|6|“A train driver” is a job, not an action, so you need Is.|„A train driver“ je povolání, ne činnost, potřebuješ proto Is.
+1.5|7|This one is right: does in the question, does in the answer.|Tohle je správně: does v otázce, does v odpovědi.
+1.9|0|@s
+1.9|1|With a job or a state use isn't, with an action use doesn't + the plain verb.|U povolání nebo stavu dej isn't, u činnosti doesn't + základní tvar slovesa.
+1.9|2|An action verb needs do, a state (busy, ready) needs are.|Dějové sloveso potřebuje do, stav (busy, ready) potřebuje are.
+# dispatch-desk-4
+0.3|0,3|The answer is a person, so you ask who.|Odpověď je osoba, ptáš se proto who.
+0.3|1|You choose one of several drivers, so it's which + the noun.|Vybíráš jednoho z několika řidičů, proto which + podstatné jméno.
+0.3|4|You choose one of seven days, so it's which + the noun.|Vybíráš jeden ze sedmi dnů, proto which + podstatné jméno.
+0.3|2,5|The answer is a time on the clock, so you ask what time.|Odpověď je čas na hodinách, ptáš se proto what time.
+0.5|2,6|@who
+0.5|4|@whDo
+0.5|*|@whDoes
+1.1|*|@whDoes
+1.3|0|The truck is it, so arrives has -s, and a clock time takes at.|The truck je it, arrives má proto -s a u hodin je at.
+1.3|2,1|The driver and the line are one person and one thing: the verb has -s or doesn't.|The driver a the line jsou jedna osoba a jedna věc: sloveso má -s nebo je tu doesn't.
+2.1|*|You and an action or have: the question starts with Do.|You a činnost nebo have: otázka začíná Do.
+2.3|0|The Parts Centre is one company, and have changes to has.|The Parts Centre je jedna firma a have se mění na has.
+2.3|1|The truck is it, so arrives has -s, and a clock time takes at.|The truck je it, arrives má proto -s a u hodin je at.
+2.3|2|@doesnt
+3.1|*|@who
+3.3|1|She takes the verb with -s, and a clock time takes at.|U she má sloveso -s a u hodin je at.
+4.0|0|A truck is it, so the verb gets -s: arrives.|Kamion je it, sloveso proto dostane -s: arrives.
+4.0|1|Today's English makes this question with do: Do you have …?|Dnešní angličtina tvoří tuhle otázku s do: Do you have …?
+4.0|2|Not alone isn't enough. After she you need doesn't + the plain verb.|Samotné not nestačí. Po she potřebuješ doesn't + základní tvar slovesa.
+4.0|3|@who
+4.0|4|@whDoes
+4.0|5|@doesBase
+4.0|6|The trucks are they, so the negative is don't.|The trucks jsou they, zápor je proto don't.
+4.0|7|The meeting is the subject, so does goes before it: What time does the meeting start?|Podmět je the meeting, does proto stojí před ním: What time does the meeting start?
+5.2|0,2,4|@saDont
+5.2|1|@saBe
+5.2|3|@saNo
+5.2|6|Pallets are they, so the answer is Yes, they do.|Palety jsou they, odpověď je proto Yes, they do.
+5.2|5|@saDo
+5.3|2|It arrives … + on + the day: on Wednesday.|It arrives … + on + den: on Wednesday.
+5.3|3|The board says: “Pallets 30–35 (glass)”. One word is enough here.|Na tabuli je: „Pallets 30–35 (glass)“. Tady stačí jedno slovo.
+5.3|4|Which shipment asks about the subject, so the answer starts with it: Truck 16 is …|Which shipment se ptá na podmět, odpověď jím proto začíná: Truck 16 is …
+5.3|*|The question has does, but the full answer doesn't: It + the verb with -s.|V otázce je does, ale celá odpověď ho nemá: It + sloveso s -s.
+5.4|1,6|@whDo
+5.4|5|@who
+5.4|*|@whDoes
+5.5|1|This one is right. The board says “delayed” for Truck 14.|Tohle je správně. Na tabuli má Truck 14 „delayed“.
+5.5|3|This one is right. The board says “Truck 16 (tyres)”.|Tohle je správně. Na tabuli je „Truck 16 (tyres)“.
+5.5|*|@trueDo
+5.6|0|After What time you need does, and the verb loses its -s.|Po What time potřebuješ does a sloveso ztratí -s.
+5.6|1|This one is right: Where + does + the container + the plain verb.|Tohle je správně: Where + does + kontejner + základní tvar slovesa.
+5.6|2,7|@doesBase
+5.6|3|@who
+5.6|4|This one is right: What day + does + Train 5 + the plain verb.|Tohle je správně: What day + does + Train 5 + základní tvar slovesa.
+5.6|5|After Where you need do, because pallets are they.|Po Where potřebuješ do, protože palety jsou they.
+5.6|6|This one is right: it + doesn't + the plain verb.|Tohle je správně: it + doesn't + základní tvar slovesa.
