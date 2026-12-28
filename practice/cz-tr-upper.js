@@ -37,7 +37,7 @@ window.CZ_TR = Object.assign(window.CZ_TR || {}, {
  "We have ___ milk. Can you buy some?": "Došlo nám mléko. Můžeš nějaké koupit?",
  "He ___ the job offer because the salary was low.": "Odmítl nabídku práce, protože plat byl nízký.",
  "If I had studied medicine, I ___ a doctor now.": "Kdybych byl vystudoval medicínu, byl bych teď lékař.",
- "If she were more careful, she ___ the vase.": "Kdyby byla opatrnější, tu vázu by nerozbila.",
+ "If she were more careful, she ___ the vase yesterday.": "Kdyby byla opatrnější, tu vázu by včera nerozbila.",
  "If we had left earlier, we ___ here now.": "Kdybychom vyšli dřív, byli bychom už tady.",
  "If I weren't so tired, I ___ to the party yesterday.": "Kdybych nebyl tak unavený, byl bych včera šel na večírek.",
  "If he ___ English, he wouldn't have got the job.": "Kdyby neuměl anglicky, tu práci by nedostal.",

@@ -69,7 +69,7 @@ future-quiz|7|A promise uses will or won't.|Slib vyjadřujeme pomocí will nebo 
 future-gap|0|You decide to help at this moment: will.|Pomoc nabízíte právě v tuto chvíli: will.
 future-gap|1|The baby is already on the way, we can see it: is going to.|Miminko je už na cestě, je to vidět: is going to.
 future-gap|2|I think + an opinion about the future: will.|I think + názor na budoucnost: will.
-future-gap|3|You have the tickets, so it is a plan: are going to.|Máte letenky, je to plán: are going to.
+future-gap|3|You have the tickets, so it is a plan or an arrangement: are going to fly or are flying.|Máte letenky, je to plán nebo domluvená věc: are going to fly nebo are flying.
 future-gap|4|A promise: will not = won't.|Slib: will not = won't.
 future-gap|5|You can see it coming: is going to.|Vidíte, že se to stane: is going to.
 future-gap|6|Maybe = no plan yet, so will.|Maybe = zatím žádný plán, proto will.

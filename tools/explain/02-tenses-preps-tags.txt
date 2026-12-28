@@ -55,7 +55,7 @@ tags-special-quiz|0|After Let's use shall we?|Po Let's použij shall we?
 tags-special-quiz|1|After an order (imperative) the tag is will you?|Po rozkazu je tag will you?
 tags-special-quiz|2|After I'm the tag is aren't I? It is a special case.|Po I'm je tag aren't I? Je to zvláštní případ.
 tags-special-quiz|3|A negative request takes a positive tag: could you?|Záporná prosba bere kladný tag: could you?
-tags-special-quiz|4|With there, repeat there in the tag: wasn't there?|S there zopakuj there v tagu: wasn't there?
+tags-special-quiz|4|With there, repeat there in the tag. No free tables is negative, so the tag is positive: were there?|S there zopakuj there v tagu. No free tables je zápor, proto je tag kladný: were there?
 tags-special-quiz|5|Positive sentence with should: shouldn't she?|Kladná věta s should: shouldn't she?
 third-conditional-gap|0|Third conditional: if + had + past participle, would have + past participle.|Třetí podmínka: if + had + příčestí, would have + příčestí.
 third-conditional-gap|1|The if part needs had + past participle: had left.|Část s if potřebuje had + příčestí: had left.

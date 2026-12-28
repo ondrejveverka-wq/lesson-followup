@@ -125,9 +125,9 @@ Object.assign(window.EXERCISES, {
     items: [
       { text: "I ___ help you with your homework if you like.", answer: ["can", "could"] },
       { text: "He ___ be working late again. He often does.", answer: ["might", "may", "could"] },
-      { text: "You ___ take an umbrella. It looks like rain.", answer: "should" },
+      { text: "You ___ take an umbrella. It looks like rain.", answer: ["should", "must"] },
       { text: "I ___ run 5 km without stopping. Not bad, right?", answer: ["can", "could"] },
-      { text: "You ___ check your answers before you submit the test.", answer: "should" },
+      { text: "You ___ check your answers before you submit the test.", answer: ["should", "must"] },
       { text: "If I had more money, I ___ buy a better laptop.", answer: ["would", "could"] },
       { text: "___ you like to join us for dinner?", answer: "Would" },
       { text: "You ___ not talk during the exam. It's against the rules.", answer: ["may", "should", "must"] },

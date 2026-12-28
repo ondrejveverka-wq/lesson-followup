@@ -116,7 +116,7 @@ Object.assign(window.EXERCISES, {
     title: "Conditionals: which type?",
     description: "Choose the correct form.",
     items: [
-      { q: "If you heat water to 100°C, it ___.", options: ["boils", "will boil", "would boil"], answer: 0, explain: "Zero: always true." },
+      { q: "If you heat water to 100°C, it ___.", options: ["boils", "boiled", "would boil"], answer: 0, explain: "Zero: always true." },
       { q: "If it rains tomorrow, I ___ at home.", options: ["will stay", "would stay", "stay"], answer: 0, explain: "First: real future." },
       { q: "If I had more time, I ___ a book.", options: ["would write", "will write", "wrote"], answer: 0, explain: "Second: unreal present." },
       { q: "If she had studied, she ___ the exam.", options: ["would have passed", "would pass", "will pass"], answer: 0, explain: "Third: unreal past." },
@@ -182,7 +182,7 @@ Object.assign(window.EXERCISES, {
     description: "Write the passive form.",
     items: [
       { text: "The Mona Lisa ___ (paint) by Leonardo da Vinci.", answer: ["was painted"] },
-      { text: "Cars ___ (make) in this factory.", answer: ["are made"] },
+      { text: "Cars ___ (make) in this factory.", answer: ["are made", "were made", "are being made"] },
       { text: "The report ___ (finish) tomorrow.", answer: ["will be finished"] },
       { text: "Two people ___ (arrest) last night.", answer: ["were arrested"] },
       { text: "The room ___ (clean) every day.", answer: ["is cleaned"] },
@@ -272,9 +272,9 @@ Object.assign(window.EXERCISES, {
     description: "Write will or going to, with the verb.",
     items: [
       { text: "Wait! I ___ (help) you with that bag.", answer: ["will help", "'ll help"] },
-      { text: "She ___ (have) a baby in May.", answer: ["is going to have"] },
+      { text: "She ___ (have) a baby in May.", answer: ["is going to have", "'s going to have", "is having", "'s having"] },
       { text: "I think it ___ (be) sunny tomorrow.", answer: ["will be", "'ll be"] },
-      { text: "We ___ (fly) to Rome next week. We have the tickets.", answer: ["are going to fly"] },
+      { text: "We ___ (fly) to Rome next week. We have the tickets.", answer: ["are going to fly", "'re going to fly", "are flying", "'re flying"] },
       { text: "I promise I ___ (not / tell) anyone.", answer: ["won't tell", "will not tell"] },
     ],
   },
