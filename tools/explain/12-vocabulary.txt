@@ -1,0 +1,624 @@
+injuries-past-gap|0|A regular verb: sprain + -ed.|Pravidelné sloveso: sprain + -ed.
+injuries-past-gap|1|Burn has two past forms: burnt and burned.|Burn má dva minulé tvary: burnt a burned.
+injuries-past-gap|2|Cut never changes: cut, cut, cut.|Cut se nemění: cut, cut, cut.
+injuries-past-gap|3|Break is irregular: break, broke.|Break je nepravidelné: break, broke.
+injuries-past-gap|4|Hurt never changes: hurt, hurt, hurt.|Hurt se nemění: hurt, hurt, hurt.
+injuries-past-gap|5|Fall is irregular: fall, fell.|Fall je nepravidelné: fall, fell.
+spelling-quiz|0|You don't say the first d, but you write it: Wed-nes-day.|První d se nečte, ale píše: Wed-nes-day.
+spelling-quiz|1|Necessary: one c, two s.|Necessary: jedno c, dvě s.
+spelling-quiz|2|Beautiful starts with beau, then ti, then ful with one l.|Beautiful začíná beau, pak ti, pak ful s jedním l.
+spelling-quiz|3|Definite + ly: there is finite inside, no a.|Definite + ly: uvnitř je finite, žádné a.
+spelling-quiz|4|There are two r's: Feb-ru-ary.|Jsou tam dvě r: Feb-ru-ary.
+spelling-quiz|5|Spell = say each letter.|Spell = hláskovat.
+spelling-gap|0|Spell = say each letter.|Spell = hláskovat.
+spelling-gap|1|My surname = it: is.|My surname = it: is.
+spelling-gap|2|The surname is Novák, so the fourth letter is A.|Příjmení je Novák, čtvrté písmeno je tedy A.
+spelling-gap|3|One or two? You choose.|Jedno, nebo dvě? Vybíráš: or.
+spelling-gap|4|You takes do: How do you spell …?|K you patří do: How do you spell …?
+spelling-gap|5|Again = one more time.|Again = ještě jednou.
+spelling-gap|6|In an email address @ is called at.|V e-mailové adrese se @ čte at.
+spelling-gap|7|Write something down = put it on paper.|Write something down = zapsat si něco.
+jobs-quiz|0|A mechanic works with cars. A chef cooks, a nurse helps ill people.|Mechanic pracuje s auty. Chef vaří, nurse pomáhá nemocným.
+jobs-quiz|1|Code is a program, so programmer.|Code je program, proto programmer.
+jobs-quiz|2|A chef cooks, a waiter brings the food, a cleaner cleans.|Chef vaří, waiter nosí jídlo, cleaner uklízí.
+jobs-quiz|3|He = verb + -s.|He = sloveso + -s.
+jobs-quiz|4|Put out a fire = stop it.|Put out a fire = uhasit oheň.
+jobs-quiz|5|Work as + a job, work for + a company.|Work as + povolání, work for + firma.
+body-quiz|0|Yesterday is past: sprain + -ed.|Yesterday je minulost: sprain + -ed.
+body-quiz|1|You have one back, so no -s.|Záda jsou anglicky jednotné číslo: back.
+body-quiz|2|Break, broke, broken. In the past simple: broke.|Break, broke, broken. V minulém čase prostém: broke.
+body-quiz|3|Dark blue under the skin = a bruise.|Tmavě modré pod kůží = bruise (modřina).
+body-quiz|4|My head = it: hurts.|My head = it: hurts.
+body-quiz|5|English says see the doctor.|Jít k lékaři je anglicky see the doctor.
+pv-quiz|0|Take off is the opposite of put on.|Take off je opak put on.
+pv-quiz|1|Look for = try to find. Look after = take care of.|Look for = hledat. Look after = starat se.
+pv-quiz|2|Give up = stop doing or trying something.|Give up = přestat, vzdát to.
+pv-quiz|3|Take off = leave the ground. The past is took.|Take off = vzlétnout. Minulý tvar je took.
+pv-quiz|4|It's too loud, so you want less: turn down.|Je to moc nahlas, chceš to ztišit: turn down.
+pv-quiz|5|Look after = take care of. Look for = try to find.|Look after = starat se. Look for = hledat.
+pv-gap|0|It's dark, so turn on.|Je tma, proto turn on (rozsvítit).
+pv-gap|1|Get along with somebody = be friendly together.|Get along with somebody = vycházet s někým.
+pv-gap|2|Run out of something = have no more.|Run out of something = dojít (o zásobách).
+pv-gap|3|Give up + -ing = stop a habit.|Give up + -ing = přestat se zvykem.
+pv-gap|4|Fill in a form = write your details.|Fill in a form = vyplnit formulář.
+pv-gap|5|Look after = take care of.|Look after = postarat se.
+pv-gap|6|Look forward to + -ing.|Look forward to + -ing: těšit se na.
+pv-gap|7|You want to sleep, so turn off.|Chceš spát, proto turn off (vypnout).
+pic-quiz|0|It has two wheels: a bicycle.|Má dvě kola: a bicycle.
+pic-quiz|1|A dog says woof, a cat says meow.|Dog je pes, cat kočka, horse kůň.
+pic-quiz|2|A sled goes on snow. A boat goes on water.|Sled (sáně) jede po sněhu, boat pluje po vodě.
+pic-quiz|3|You sit on a sofa. A pizza is food.|Sedí se na pohovce: on the sofa. Pizza je jídlo.
+pic-quiz|4|A plane flies, a train goes on rails, a ship sails.|Plane letí, train jede po kolejích, ship pluje.
+pic-quiz|5|Tomatoes are red and soft. Potatoes grow in the ground.|Tomatoes jsou rajčata, potatoes brambory, apples jablka.
+pic-quiz|6|Water is falling from the sky, so it's raining.|Z nebe padá voda: it's raining.
+pic-quiz|7|A teacher and students are in a classroom.|Učitel a studenti jsou ve třídě: in a classroom.
+pic-gap|0|The animal in the photo is a dog.|Zvíře na fotce je pes: dog.
+pic-gap|1|You wait for a bus at a bus stop.|Na autobus se čeká na zastávce: bus stop.
+pic-gap|2|Planes fly in the sky.|Letadla létají na obloze: in the sky.
+pic-gap|3|Next to = at the side of.|Next to = vedle.
+pic-gap|4|Is + -ing: she is holding the baby now.|Is + -ing: právě teď drží miminko.
+pic-gap|5|A lot of vegetables = more than one: There are.|A lot of vegetables = víc než jedna: There are.
+pic-family-gap|0|Dad is the short word for father.|Dad je hovorově father.
+pic-family-gap|1|Mum is the short word for mother.|Mum je hovorově mother.
+pic-family-gap|2|A baby is a very small child.|Baby je úplně malé dítě.
+pic-family-gap|3|These and are need a plural: child, children.|These a are potřebují množné číslo: child, children.
+pic-family-gap|4|Your mother's mother or your father's mother = grandmother.|Matka tvé matky nebo otce = grandmother.
+pic-family-gap|5|Uncle is a man, aunt is a woman.|Uncle je strýc, aunt teta.
+pic-family-gap|6|Aunt is a woman, uncle is a man.|Aunt je teta, uncle strýc.
+pic-family-gap|7|A son is a boy, so he is my brother.|Son je kluk, je to tedy můj brother.
+pic-city-quiz|0|You can see many people, so a lot of people.|Vidíš hodně lidí: a lot of people.
+pic-city-quiz|1|There are no crowds or tall buildings: the countryside.|Žádné davy ani vysoké domy: the countryside.
+pic-city-quiz|2|Narrow is the opposite of wide.|Narrow (úzký) je opak wide (široký).
+pic-city-quiz|3|Full is the opposite of empty.|Full (plný) je opak empty (prázdný).
+pic-city-quiz|4|Lean on = stand against something.|Lean on = opírat se o něco.
+pic-city-quiz|5|A tractor works on a farm.|Tractor patří na farmu.
+pic-city-quiz|6|Look at the animal: a cow gives milk and lives in a field.|Podívej se na zvíře: cow je kráva a pase se na poli (field).
+pic-city-quiz|7|A tram goes on rails in the street.|Tram jede po kolejích ulicí.
+pic-jobs-quiz|0|A firefighter stops fires.|Firefighter hasí požáry.
+pic-jobs-quiz|1|A chef cooks in a restaurant.|Chef vaří v restauraci.
+pic-jobs-quiz|2|A pilot flies a plane.|Pilot řídí letadlo.
+pic-jobs-quiz|3|A farmer grows food and has animals.|Farmer pěstuje plodiny a chová zvířata.
+pic-jobs-quiz|4|A teacher works in a school.|Učitelka pracuje ve škole: school.
+pic-jobs-quiz|5|Doctors and nurses work in a hospital.|Lékaři a sestry pracují v nemocnici: hospital.
+pic-jobs-quiz|6|A mechanic repairs cars. A dentist repairs teeth.|Mechanik opravuje auta: cars. Zuby (teeth) opravuje zubař.
+pic-jobs-quiz|7|A programmer writes code.|Programátorka píše kód: code.
+pic-weather-quiz|0|You can see the sun: sunny.|Vidíš slunce: sunny.
+pic-weather-quiz|1|Water falls from the clouds: raining.|Z mraků padá voda: raining.
+pic-weather-quiz|2|White snow falls: snowing.|Padá bílý sníh: snowing.
+pic-weather-quiz|3|Only clouds, no rain and no sun: cloudy.|Jen mraky, bez deště a slunce: cloudy.
+pic-weather-quiz|4|The air moves fast: windy.|Vzduch se rychle pohybuje: windy.
+pic-weather-quiz|5|You can't see far because of the fog: foggy.|Kvůli mlze (fog) není vidět: foggy.
+pic-weather-quiz|6|A very high temperature: hot.|Vysoká teplota: hot.
+pic-weather-quiz|7|Lightning and dark clouds: a storm.|Blesky a tmavé mraky: a storm.
+homophones-quiz|0|After don't you need a verb: know. No = not yes.|Po don't potřebuješ sloveso: know. No = ne.
+homophones-quiz|1|You hear with your ears. Here = in this place.|Slyšíš ušima: hear (je v něm ear). Here = tady.
+homophones-quiz|2|Whose coats? Their. They're = they are.|Čí kabáty? Their. They're = they are.
+homophones-quiz|3|Buy = pay for something. By is a preposition, bye = goodbye.|Buy = koupit. By je předložka, bye = nashle.
+homophones-quiz|4|The sea is water. See = with your eyes.|The sea je moře. See = vidět.
+homophones-quiz|5|Write = put words on paper. Right = correct.|Write = psát. Right = správně.
+homophones-quiz|6|Whether = if. Weather = sun and rain.|Whether = zda. Weather = počasí.
+homophones-quiz|7|Know, knew. New = not old.|Know, knew. New = nový.
+homophones-quiz|8|Too = more than you want. Two = 2.|Too = příliš. Two = 2.
+homophones-quiz|9|A piece = a part of something. Peace = no war.|A piece = kousek. Peace = mír.
+shopping-traps-quiz|3|Try on = put it on to see if it fits.|Try on = vyzkoušet si na sebe.
+shopping-traps-quiz|5|Clothes have a size: S, M, L.|Oblečení má velikost: size S, M, L.
+shopping-traps-quiz|6|Exchange = give it back and get another one.|Exchange = vyměnit za jiné.
+phrasal-a2-gap|0|Hurry up = be quick.|Hurry up = pospěš si.
+phrasal-a2-gap|1|Call back = phone again later.|Call back = zavolat zpátky.
+phrasal-a2-gap|2|Turn off = no sound, no light.|Turn off = vypnout.
+phrasal-a2-gap|3|Look for = try to find.|Look for = hledat.
+phrasal-a2-gap|4|Get off a bus = leave it.|Get off a bus = vystoupit.
+phrasal-a2-gap|5|Go out = leave home to have fun.|Go out = jít ven, za zábavou.
+phrasal-a2-gap|6|Give up = stop trying.|Give up = vzdát to.
+phrasal-a2-gap|7|Find out = learn a fact.|Find out = zjistit.
+phrasal-a2-gap|8|Clean up = make a dirty place clean.|Clean up = uklidit.
+phrasal-a2-gap|9|Get up = leave your bed.|Get up = vstát.
+travel-situations-quiz|0|One ticket to + the place is how you buy it.|Jízdenka se kupuje takto: One ticket to + kam.
+travel-situations-quiz|1|You don't know where you are, so you need a map.|Nevíš, kde jsi, potřebuješ tedy mapu.
+travel-situations-quiz|2|At a hotel you say you have a reservation.|V hotelu řekneš, že máš rezervaci.
+travel-situations-quiz|3|You choose food from the menu.|Jídlo si vybíráš z jídelního lístku: menu.
+travel-situations-quiz|4|Before a visit you ask when it opens.|Před návštěvou se ptáš, kdy je otevřeno.
+travel-situations-quiz|5|Take a photo of me.|Vyfotit mě = take a photo of me.
+travel-situations-quiz|6|How much …? asks about the price.|How much …? se ptá na cenu.
+travel-situations-quiz|7|You buy medicine at a pharmacy.|Léky se kupují v lékárně: pharmacy.
+uk-true-false|4|The UK has four football teams, one for each part.|Spojené království má čtyři fotbalové týmy, každá část svůj.
+hotel-quiz|1|A nightclub = one, so was.|A nightclub = jeden, proto was.
+hotel-quiz|4|After was we need an adjective: noise + -y.|Po was potřebujeme přídavné jméno: noise + -y.
+hotel-quiz|5|Helpful = they help you. Helpless = they can't do anything.|Helpful = ochotný. Helpless = bezmocný.
+hotel-quiz|6|For + how long: for over an hour.|For + jak dlouho: for over an hour.
+hotel-quiz|7|A review is what guests write. A receipt is from a shop, a recipe is for cooking.|Review je hodnocení hostů. Receipt je účtenka, recipe recept.
+weather-gap|0|It is + -ing: raining now.|It is + -ing: právě prší.
+weather-gap|1|Sun, sunny: double the n and add -y.|Sun, sunny: zdvoj n a přidej -y.
+weather-gap|2|Minus ten is very cold: freezing.|Minus deset je velká zima: freezing.
+weather-gap|3|A forecast says what the weather will be.|Forecast je předpověď počasí.
+weather-gap|4|Thunder is the sound, lightning is the light.|Thunder je hrom, lightning je blesk.
+weather-gap|5|Cloud + -y: cloudy.|Cloud + -y: cloudy.
+clothes-quiz|0|In the changing room you try on clothes.|V kabince si oblečení zkoušíš: try on.
+clothes-quiz|1|Put on is the action. Dress doesn't take your coat.|Put on je samotné oblékání. Dress se s your coat nepojí.
+clothes-quiz|2|Wear = have on, as a habit.|Wear = nosit, mít na sobě.
+clothes-quiz|3|Take off is the opposite of put on.|Take off je opak put on.
+clothes-quiz|5|Suit = look good on you. Fit = be the right size.|Suit = slušet. Fit = padnout velikostí.
+money-gap|0|Lend = give for some time. You get it back.|Lend = půjčit někomu.
+money-gap|1|Borrow = take for some time. You give it back.|Borrow = půjčit si od někoho.
+money-gap|2|Can't afford = don't have enough money for it.|Can't afford = nemůžu si dovolit.
+money-gap|3|Owe = you must pay it back.|Owe = dlužit.
+money-gap|4|Save money = keep it for later. Are + -ing.|Save money = šetřit. Are + -ing.
+money-gap|5|Spend money on something.|Spend money on something = utratit za něco.
+money-gap|6|Pay by card, but in cash.|Říká se pay by card, ale in cash.
+money-gap|7|Inflation = prices go up.|Inflation = ceny rostou.
+tech-gap|0|The battery is empty, so charge it.|Baterie je prázdná: charge (nabít).
+tech-gap|1|Save a file = keep it on the computer.|Save a file = uložit soubor.
+tech-gap|2|Log in with a password.|Log in = přihlásit se.
+tech-gap|3|Download = get it from the internet.|Download = stáhnout.
+tech-gap|4|Re- means again: restart.|Re- znamená znovu: restart.
+tech-gap|5|The Wi-Fi is down = it doesn't work.|The Wi-Fi is down = nefunguje.
+tech-gap|6|You click on a link.|Klikáš na odkaz: link.
+education-quiz|0|Got an A = good result: passed.|Got an A = dobrý výsledek: passed.
+education-quiz|1|She must take it again, so she failed.|Musí ji opakovat, tedy neuspěla: failed.
+education-quiz|3|You study a subject, a teacher teaches it.|Student studuje (study), učitel učí (teach).
+education-quiz|4|Homework has no plural.|Homework nemá množné číslo.
+education-quiz|5|Primary = first. Secondary school comes after it.|Primary = první stupeň. Pak je secondary school.
+education-quiz|6|A degree in + the subject.|A degree in + obor.
+transport-gap|0|Return = there and back.|Return = tam a zpět.
+transport-gap|1|Single = one way.|Single = jedním směrem.
+transport-gap|2|Trains leave from a platform.|Vlaky odjíždějí z nástupiště: platform.
+transport-gap|3|Miss the bus = come too late for it.|Miss the bus = nestihnout autobus.
+transport-gap|4|By + transport: by car.|By + dopravní prostředek: by car.
+transport-gap|5|By car, by bus, but on foot.|By car, by bus, ale pěšky je on foot.
+transport-gap|6|Delayed = late. Was + past participle.|Delayed = zpožděný. Was + příčestí.
+health-gap|0|Make an appointment = agree on a time with a doctor.|Make an appointment = objednat se.
+health-gap|1|A prescription is the paper from the doctor.|Prescription je recept od lékaře.
+health-gap|2|Three times a day.|Třikrát denně: three times a day.
+health-gap|3|Feel sick = your stomach is not OK.|Feel sick = je mi špatně.
+health-gap|4|Allergic to something.|Allergic to = alergický na.
+health-gap|5|Swell, swollen = bigger because of an injury.|Swell, swollen = oteklý.
+numbers-gap|0|12 is its own word: twelve.|12 má vlastní slovo: twelve.
+numbers-gap|1|Four has a u, forty doesn't.|Four má u, forty ne.
+numbers-gap|2|Nineteen keeps the e: nine + teen.|V nineteen zůstává e: nine + teen.
+numbers-gap|3|Ninety keeps the e: nine + ty.|V ninety zůstává e: nine + ty.
+numbers-gap|4,7|From 21 to 99 put a hyphen between the two words.|Od 21 do 99 se píše spojovník.
+numbers-gap|5|You don't say gh, but you write it: eight.|Gh se nečte, ale píše: eight.
+numbers-gap|6|11 is its own word: eleven.|11 má vlastní slovo: eleven.
+numbers-gap|8|First, second and third are irregular.|First, second a third jsou nepravidelné.
+numbers-gap|9|One becomes first, not oneth.|One se mění na first.
+numbers-gap|10|Twelve: ve becomes f, then + th: twelfth.|Twelve: ve se mění na f, pak + th: twelfth.
+numbers-gap|11|Twenty: y becomes ie, then + th: twentieth.|Twenty: y se mění na ie, pak + th: twentieth.
+dates-quiz|1|Tuesday, Wednesday, Thursday.|Úterý, středa, čtvrtek.
+dates-quiz|2|There are two r's: Feb-ru-ary.|Jsou tam dvě r: Feb-ru-ary.
+dates-quiz|4|A date is an ordinal number: twenty-fourth.|Datum je řadová číslovka: twenty-fourth.
+dates-quiz|5|June, July, August, September.|Červen, červenec, srpen, září.
+dates-quiz|6|People say it both ways.|Říká se to oběma způsoby.
+dates-quiz|7|Saturday and Sunday are the weekend.|Víkend je sobota a neděle.
+dates-quiz|8|February is the shortest month.|Únor je nejkratší měsíc.
+make-do-gap|0|Make a mistake.|Udělat chybu = make a mistake.
+make-do-gap|1|Jobs at home take do: do the cooking. Who + does.|Domácí práce mají do: do the cooking. Who + does.
+make-do-gap|2|You create food: make. The past is made.|Jídlo vzniká: make. Minulý tvar je made.
+make-do-gap|3|Do somebody a favour.|Udělat někomu laskavost = do a favour.
+make-do-gap|4|Make noise.|Dělat hluk = make noise.
+make-do-gap|5|Exercise takes do: do yoga.|Cvičení má do: do yoga.
+make-do-gap|6|Make a decision.|Rozhodnout se = make a decision.
+make-do-gap|7|Do your homework. Have + done.|Dělat úkoly = do homework. Have + done.
+make-do-gap|8|Make sense. After doesn't use the basic verb.|Dávat smysl = make sense. Po doesn't je základní tvar.
+make-do-gap|9|Do your best.|Snažit se, jak umíš = do your best.
+directions-gap|0|Go straight on = don't turn.|Go straight on = jdi rovně.
+directions-gap|1|Left is the opposite of right.|Left (doleva) je opak right (doprava).
+directions-gap|2|Next to = at the side of.|Next to = vedle.
+directions-gap|3|Opposite = on the other side, face to face.|Opposite = naproti.
+directions-gap|4|A turning is a street you can turn into.|Turning je odbočka.
+directions-gap|5|Between = one thing on each side.|Between = mezi dvěma věcmi.
+directions-gap|6|How do I get to …? asks for the way.|How do I get to …? = jak se dostanu k …?
+directions-gap|7|A corner is where two streets meet.|Corner je roh, kde se potkají dvě ulice.
+directions-gap|8|Over or across = from one side to the other.|Over nebo across = z jedné strany na druhou.
+food-quiz|0|You choose from the menu. You pay the bill. A recipe is for cooking.|Z menu vybíráš, bill platíš, podle recipe vaříš.
+food-quiz|1|You have finished, so you pay: the bill.|Dojedli jste, platíte: the bill.
+food-quiz|2|A vegetarian eats no meat.|Vegetarián nejí maso: meat.
+food-quiz|3|You mix things in a bowl.|Míchá se v míse: bowl.
+food-quiz|4|Soup needs a spoon.|Na polévku je lžíce: spoon.
+food-quiz|5|A table for + how many people.|A table for + pro kolik lidí.
+food-quiz|6|Too hot = you must wait.|Too hot = příliš horké, musíš počkat.
+false-friends-quiz|5|Pathetic sounds Czech, but it means weak or very bad.|Pathetic zní jako patetický, ale znamená ubohý.
+false-friends-quiz|6|A novel is a long story in a book.|A novel je román. Novela je anglicky novella.
+false-friends-quiz|7|Ordinary = normal, nothing special.|Ordinary = běžný. Sprostý je vulgar.
+false-friends-quiz|11|An English billion has nine zeros.|Anglický billion má devět nul, je to tedy miliarda.
+phrasal-b2-gap|0|Run out of = have no more.|Run out of = dojít (o zásobách).
+phrasal-b2-gap|1|Put off = do it later.|Put off = odkládat.
+phrasal-b2-gap|2|Turn down = say no to an offer.|Turn down = odmítnout.
+phrasal-b2-gap|3|Come up with = think of an idea.|Come up with = vymyslet.
+phrasal-b2-gap|4|Get over = feel better after something bad.|Get over = dostat se z něčeho.
+phrasal-b2-gap|5|Look into = try to find the facts.|Look into = vyšetřovat.
+phrasal-b2-gap|6|Figure out = understand after thinking.|Figure out = přijít na to.
+phrasal-b2-gap|7|Bring up = start talking about a topic.|Bring up = načít téma.
+phrasal-b2-gap|8|Carry out = do a test or a plan.|Carry out = provést.
+phrasal-b2-gap|9|Give up = stop trying.|Give up = vzdát to.
+idioms-b2-quiz|0|A piece of cake = very easy.|A piece of cake = hračka, úplně snadné.
+idioms-b2-quiz|1|Break the ice = help people relax at the start.|Break the ice = prolomit ledy.
+idioms-b2-quiz|2|On the fence = you can't decide.|On the fence = nejsi rozhodnutý.
+idioms-b2-quiz|3|Under the weather = a bit ill.|Under the weather = necítíš se dobře.
+idioms-b2-quiz|4|Cost an arm and a leg = be very expensive.|Cost an arm and a leg = stát majlant.
+idioms-b2-quiz|5|Once in a blue moon = very rarely.|Once in a blue moon = jednou za uherský rok.
+idioms-b2-quiz|6|The last straw = the last bad thing before you stop.|The last straw = poslední kapka.
+idioms-b2-quiz|7|Hit the nail on the head = say exactly the right thing.|Hit the nail on the head = trefit hřebíček na hlavičku.
+prefix-gap-c1|0|Mis- = wrongly.|Mis- = špatně.
+prefix-gap-c1|1|Under- = too little.|Under- = příliš málo.
+prefix-gap-c1|2|Under- = too little. Here they guessed too little.|Under- = příliš málo. Tady odhadli málo.
+prefix-gap-c1|3|Over- = too much or too long.|Over- = příliš moc nebo dlouho.
+prefix-gap-c1|4|Dis- = the opposite of the verb.|Dis- = opak slovesa.
+prefix-gap-c1|5|Over- = too much.|Over- = příliš moc.
+prefix-gap-c1|6|Before l use il-: illegal.|Před l je il-: illegal.
+prefix-gap-c1|7|Un- = not: unbelievable.|Un- = ne: unbelievable.
+prefix-gap-c1|8|Mis- = wrongly: a wrong spelling.|Mis- = špatně: napsat chybně.
+prefix-gap-c1|9|Un- = not: unacceptable.|Un- = ne: unacceptable.
+register-quiz-c1|0|Dear + title + surname is formal.|Dear + oslovení + příjmení je formální.
+register-quiz-c1|1|I would be grateful if you could is a formal request.|I would be grateful if you could je formální prosba.
+register-quiz-c1|2|Apologise is more formal than sorry. For the + noun.|Apologise je formálnější než sorry.
+register-quiz-c1|3|No short forms: we are unable to, not we can't.|Bez stažených tvarů: we are unable to, ne we can't.
+register-quiz-c1|4|Look forward to hearing from you is the formal ending.|Look forward to hearing from you je formální závěr.
+register-quiz-c1|5|Please find attached is a set formal phrase.|Please find attached je ustálená formální fráze.
+register-quiz-c1|6|Do not hesitate to contact me is formal, with no short form.|Do not hesitate to contact me je formální, bez staženého tvaru.
+register-quiz-c1|7|Kind regards goes before your name. Cheers is for friends.|Kind regards se píše před jméno. Cheers je pro přátele.
+work-gap-b1|0|Apply for a job = ask for it officially.|Apply for a job = ucházet se o práci.
+work-gap-b1|1|A promotion = a higher position.|A promotion = povýšení.
+work-gap-b1|2|A deadline = the last day for the work.|A deadline = termín.
+work-gap-b1|3|Part time is the opposite of full time.|Part time (částečný úvazek) je opak full time.
+work-gap-b1|4|Salary is the money you get for your job.|Salary je plat.
+work-gap-b1|5|Fired = she lost the job because of a mistake.|Fired = dostala výpověď.
+work-gap-b1|6|Commute = travel to work and back.|Commute = dojíždět do práce.
+work-gap-b1|7|Self-employed = you work for yourself.|Self-employed = OSVČ, pracuješ sám na sebe.
+appearance-quiz|0|Look like = what you can see.|Look like = jak kdo vypadá.
+appearance-quiz|1|What is she like? = tell me about her character.|What is she like? = jaká je.
+appearance-quiz|2|Does + like = enjoy.|Does + like = co má ráda.
+appearance-quiz|5|Overweight is a neutral word, not rude.|Overweight je neutrální slovo, neurazí.
+appearance-quiz|6|Look like somebody = have a similar face.|Look like somebody = být někomu podobný.
+travel-quiz-b1|3|Book a room = arrange it before you come. Reserve has no for here.|Book a room = objednat pokoj. Reserve by tu bylo bez for.
+travel-quiz-b1|4|A flight is delayed when it leaves later.|Let je delayed, když letí později.
+travel-quiz-b1|6|Passport control is where the officer checks it.|Passport control je pasová kontrola.
+travel-quiz-b1|7|Sights are famous places, and you see them.|Sights jsou památky a ty si prohlížíš.
+crime-gap-b2|0|Commit a crime.|Spáchat zločin = commit a crime.
+crime-gap-b2|1|The police arrest people. The past is arrested.|Policie zatýká: arrest, v minulosti arrested.
+crime-gap-b2|2|Charged with + the crime = officially accused.|Charged with + čin = obviněný z.
+crime-gap-b2|3|Plead guilty = say in court that you did it.|Plead guilty = přiznat vinu u soudu.
+crime-gap-b2|4|Acquitted = the court says not guilty.|Acquitted = osvobozený.
+crime-gap-b2|5|Sentenced to + the punishment.|Sentenced to + trest = odsouzený k.
+crime-gap-b2|6|You steal a thing: stole.|Krade se věc: steal, stole.
+crime-gap-b2|7|You rob a place or a person: robbed.|Vyloupí se místo nebo člověk: rob, robbed.
+discourse-quiz-c1|2|Something good, then a but: that said.|Nejdřív klad, pak ale: that said.
+discourse-quiz-c1|3|You say it all in a few words: in short.|Shrneš to pár slovy: in short.
+discourse-quiz-c1|4|The opposite is true: on the contrary.|Platí pravý opak: on the contrary.
+discourse-quiz-c1|6|If anything = maybe even the opposite.|If anything = spíš naopak.
+discourse-quiz-c1|7|All in all = when you think about everything.|All in all = celkem vzato.
+confusing-words-b2-quiz|5|A thing reminds me of something. I remember it myself.|Něco mi připomíná: reminds me of. Sám si pamatuju: remember.
+confusing-words-b2-quiz|7|Effect is the noun, affect is the verb.|Effect je podstatné jméno, affect sloveso.
+compound-adj-b2-gap|0|Open-minded = ready for new ideas.|Open-minded = otevřený novým názorům.
+compound-adj-b2-gap|1|Time-consuming = it takes a lot of time.|Time-consuming = časově náročný.
+compound-adj-b2-gap|2|Well-known = everyone knows him.|Well-known = známý.
+compound-adj-b2-gap|3|Short-sighted = you don't see well far away.|Short-sighted = krátkozraký.
+compound-adj-b2-gap|4|Badly-paid = little money. An adverb goes before the participle.|Badly-paid = špatně placený. Před příčestím je příslovce.
+compound-adj-b2-gap|5|Well-behaved = polite and quiet.|Well-behaved = dobře vychovaný.
+compound-adj-b2-gap|6|Easy-going = relaxed.|Easy-going = pohodový.
+compound-adj-b2-gap|7|Last-minute = just before it is too late.|Last-minute = na poslední chvíli.
+compound-adj-b2-gap|8|Second-hand = somebody had it before you.|Second-hand = použitý, z druhé ruky.
+precise-verbs-c1-quiz|4|His leg hurt, so he limped. Stroll = walk slowly for fun.|Bolela ho noha, proto limped (kulhal). Stroll = procházet se.
+precise-verbs-c1-quiz|5|Nobody heard him: muttered = spoke quietly and unclearly.|Nikdo ho neslyšel: muttered = zamumlal.
+precise-verbs-c1-quiz|6|A funny dog makes children giggle. Sob = cry.|Legrační pes děti rozesměje: giggle. Sob = vzlykat.
+precise-verbs-c1-quiz|7|Sigh with relief = breathe out because it is over.|Sigh with relief = oddechnout si.
+hedging-c1-quiz|0|After it: it would appear that. Appears to needs a verb after it.|It would appear that + věta. Po appears to by muselo být sloveso.
+hedging-c1-quiz|1|Tend to + verb. It is a general truth, so present simple.|Tend to + sloveso. Obecná pravda, proto přítomný čas prostý.
+hedging-c1-quiz|3|The results = they: suggest that, with no to.|The results = they: suggest that, bez to.
+hedging-c1-quiz|4|A problem = one, so there seems to be.|A problem = jeden, proto there seems to be.
+hedging-c1-quiz|5|It is + adjective + that: unlikely.|It is + přídavné jméno + that: unlikely.
+hedging-c1-quiz|6|Before speaking we need an adverb: broadly.|Před speaking je příslovce: broadly.
+hedging-c1-quiz|7|To some extent = partly.|To some extent = do určité míry.
+biz-email-gap-b2|0|Please find attached = I send it with this email.|Please find attached = v příloze zasílám.
+biz-email-gap-b2|1|With regard to = about.|With regard to = ohledně.
+biz-email-gap-b2|2|Further to = after, and because of.|Further to = v návaznosti na.
+biz-email-gap-b2|3|Look forward to + -ing.|Look forward to + -ing.
+biz-email-gap-b2|4|Thank you for + thing.|Thank you for + věc.
+biz-email-gap-b2|5|I would be grateful if you could.|I would be grateful if you could.
+biz-email-gap-b2|6|As mentioned = as I said before.|As mentioned = jak už bylo zmíněno.
+biz-email-gap-b2|7|Move or postpone = change the day.|Move nebo postpone = přesunout.
+biz-email-gap-b2|8|If you have any + plural: questions.|If you have any + množné číslo: questions.
+biz-meetings-quiz-b1|0|Get started = begin.|Get started = začít.
+biz-meetings-quiz-b1|2|Move on to = go to the next thing.|Move on to = přejít k dalšímu.
+biz-meetings-quiz-b1|3|Agree with somebody on something.|Agree with somebody on something = souhlasit s někým v něčem.
+biz-meetings-quiz-b1|4|Sum up = say the main points again.|Sum up = shrnout.
+biz-meetings-quiz-b1|7|Repeat = say again, so repeat again is too much.|Repeat = zopakovat. Ve slově už „znovu“ je.
+biz-meetings-quiz-b1|8|Take a short break.|Dát si pauzu = take a break.
+biz-negotiation-c1|0|Provided = only if. That is the condition.|Provided = pod podmínkou, že.
+biz-negotiation-c1|1|Acceptable = something we can accept.|Acceptable = přijatelné.
+biz-negotiation-c1|2|Come down on the price = make it lower.|Come down on the price = slevit.
+biz-negotiation-c1|3|Common ground = what both sides agree on.|Common ground = na čem se shodnou obě strany.
+biz-negotiation-c1|4|Reach a compromise.|Dojít ke kompromisu = reach a compromise.
+biz-negotiation-c1|5|Meet halfway = both sides give a little.|Meet halfway = vyjít si vstříc napůl.
+biz-negotiation-c1|6|Would consider is careful, not a promise.|Would consider je opatrné, není to slib.
+biz-negotiation-c1|7|I see where you're coming from = I understand your reasons.|I see where you're coming from = chápu vaše důvody.
+rank-write|0,1,2,3,7|Is + first, second, third, fourth + in.|Is + first, second, third, fourth + in.
+rank-write|4|The minus means negative: isn't.|Minus znamená zápor: isn't.
+rank-write|5|Who is the subject, so the order doesn't change: Who is …?|Who je podmět, proto se pořádek nemění: Who is …?
+rank-write|6|Who is + fifth + in the list.|Who is + fifth + in the list.
+toast-gap-a2|0|Welcome to our party.|Vítejte na našem večírku: Welcome to.
+toast-gap-a2|1|I hope you like it.|I hope = doufám.
+toast-gap-a2|2|Say a few words = give a short speech.|Say a few words = říct pár slov.
+toast-gap-a2|3|They travelled a long way, so journey or trip.|Přijeli zdaleka, proto journey nebo trip.
+toast-gap-a2|4|Together = with each other.|Together = společně.
+toast-gap-a2|5|Thank somebody for something. After would like to use the basic verb.|Thank somebody for something. Po would like to je základní tvar.
+toast-gap-a2|6|Please + basic verb: enjoy.|Please + základní tvar: enjoy.
+toast-gap-a2|7|Raise a glass = lift it for a toast.|Raise a glass = pozvednout sklenku.
+toast-gap-a2|8|Proud of somebody.|Proud of = hrdý na.
+toast-gap-a2|9|Wish somebody a happy new year.|Wish somebody a happy new year = popřát.
+b1-fixed-phrases-gap|0|By mistake = I didn't want to.|By mistake = omylem.
+b1-fixed-phrases-gap|1|Out of order = it doesn't work.|Out of order = mimo provoz.
+b1-fixed-phrases-gap|2|On purpose = he wanted to do it.|On purpose = schválně.
+b1-fixed-phrases-gap|3|In advance = before the time.|In advance = předem.
+b1-fixed-phrases-gap|4|At least = that number or more.|At least = aspoň.
+b1-fixed-phrases-gap|5|In the end = finally, after other plans.|In the end = nakonec.
+b1-fixed-phrases-gap|6|On foot = walking.|On foot = pěšky.
+b1-fixed-phrases-gap|7|Out of date = too old.|Out of date = prošlý.
+housework-circle|0|Do the washing-up.|Mýt nádobí = do the washing-up.
+housework-circle|1|Make the bed.|Stlát postel = make the bed.
+housework-circle|2|Take out the rubbish.|Vynést odpadky = take out the rubbish.
+housework-circle|3|A carpet needs a hoover. You iron clothes.|Koberec se vysává: hoover. Žehlí (iron) se oblečení.
+housework-circle|4|Do the ironing: do the + -ing.|Žehlit = do the ironing.
+housework-circle|5|Lay the table = put plates and glasses on it.|Lay the table = prostřít stůl.
+housework-circle|6|Do the shopping.|Nakupovat = do the shopping.
+housework-circle|7|Plants need water: water the plants.|Kytky potřebují vodu: water the plants.
+housework-circle|8|Hang out the washing = put wet clothes outside.|Hang out the washing = pověsit prádlo ven.
+housework-circle|9|Do the hoovering.|Vysávat = do the hoovering.
+housework-circle|10|Feed = give food to an animal or a baby.|Feed = krmit.
+travel-problems-quiz|1|It didn't run at all, so cancelled. Delayed = later.|Vůbec nejel, proto cancelled. Delayed = zpožděný.
+travel-problems-quiz|3|Baggage reclaim is where you get your bags.|Baggage reclaim je výdej zavazadel.
+travel-problems-quiz|5|Compensation is money because something went wrong.|Compensation je odškodnění.
+travel-problems-quiz|6|Over- = too many: overbooked.|Over- = příliš: overbooked.
+travel-problems-quiz|7|Missing = you can't find it.|Missing = chybí, nemůžeš to najít.
+travel-problems-quiz|9|A boarding pass.|Palubní vstupenka = boarding pass.
+extreme-adj-circle|0,7|Absolutely goes with strong words: freezing, boiling.|Absolutely se pojí se silnými slovy: freezing, boiling.
+extreme-adj-circle|1,8|Very goes with normal words. Tiny is already very small.|Very se pojí s běžnými slovy. Tiny už znamená very small.
+extreme-adj-circle|2|Exhausted = very tired, so absolutely.|Exhausted = very tired, proto absolutely.
+extreme-adj-circle|3|Very goes with normal words. Furious is already very angry.|Very se pojí s běžnými slovy. Furious už znamená very angry.
+extreme-adj-circle|4|Amazing = very good, so absolutely.|Amazing = very good, proto absolutely.
+extreme-adj-circle|5|Awful = very bad, so absolutely.|Awful = very bad, proto absolutely.
+extreme-adj-circle|6|Very goes with normal words. Terrified is already very scared.|Very se pojí s běžnými slovy. Terrified už znamená very scared.
+extreme-adj-circle|9|Filthy = very dirty, so absolutely.|Filthy = very dirty, proto absolutely.
+extreme-adj-circle|10|Enormous = very big, so absolutely.|Enormous = very big, proto absolutely.
+politics-quiz|0|You get a fine if you don't, so it is compulsory.|Hrozí pokuta, je to tedy povinné: compulsory.
+politics-quiz|1|In a referendum all voters answer one question.|V referendu odpovídají voliči na jednu otázku.
+politics-quiz|2|Serve a term = be in office.|Serve a term = být ve funkci jedno období.
+politics-quiz|3|Turnout = how many people came to vote.|Turnout = volební účast.
+politics-quiz|4|The right to vote.|Volební právo = the right to vote.
+politics-quiz|5|A coalition = parties that govern together.|Coalition = strany, které vládnou společně.
+politics-quiz|6|The opposition criticises the government.|The opposition kritizuje vládu.
+politics-quiz|8|Resign = leave the job yourself. Retire = stop work because of age.|Resign = odstoupit. Retire = jít do důchodu.
+politics-quiz|9|Count votes = find out how many there are.|Count votes = sčítat hlasy.
+small-talk-quiz-b1|1|Answer, add one detail, and ask back.|Odpověz, přidej detail a zeptej se zpátky.
+small-talk-quiz-b1|3|Remind me sounds friendly, because you did know it.|Remind me zní přátelsky, protože jsi jméno znal.
+small-talk-quiz-b1|5|Money, politics and religion can be too personal.|Peníze, politika a náboženství bývají moc osobní.
+small-talk-quiz-b1|6|Say the job, explain it simply, and ask back.|Řekni práci, jednoduše ji vysvětli a zeptej se zpátky.
+idioms-money-time-quiz-b2|0|In the nick of time = just before it was too late.|In the nick of time = na poslední chvíli.
+idioms-money-time-quiz-b2|1|A rip-off = much too expensive. A bargain is the opposite.|A rip-off = zlodějina. Bargain je opak.
+idioms-money-time-quiz-b2|2|Tighten our belts = spend less.|Tighten our belts = utáhnout si opasky.
+idioms-money-time-quiz-b2|3|Call it a day = stop working for today.|Call it a day = pro dnešek skončit.
+idioms-money-time-quiz-b2|4|On the dot = exactly at that time.|On the dot = přesně na čas.
+idioms-money-time-quiz-b2|5|Cost an arm and a leg = be very expensive.|Cost an arm and a leg = stát majlant.
+idioms-money-time-quiz-b2|6|Make ends meet = have enough money for the month.|Make ends meet = vyjít s penězi.
+idioms-money-time-quiz-b2|7|Kill time = do something while you wait.|Kill time = zabít čas.
+idioms-food-gap-b1|0|A piece of cake = very easy.|A piece of cake = hračka.
+idioms-food-gap-b1|1|Not my cup of tea = I don't like it much.|Not my cup of tea = není nic pro mě.
+idioms-food-gap-b1|2|Spill the beans = tell a secret.|Spill the beans = prozradit tajemství.
+idioms-food-gap-b1|3|The best thing since sliced bread = a great new thing.|The best thing since sliced bread = něco úplně skvělého.
+idioms-food-gap-b1|4|In a nutshell = in a few words.|In a nutshell = v kostce.
+idioms-food-gap-b1|5|With a pinch of salt = don't believe it all.|With a pinch of salt = brát s rezervou.
+idioms-food-gap-b1|6|Bring home the bacon = earn the money for the family.|Bring home the bacon = živit rodinu.
+idioms-food-gap-b1|7|A couch potato sits and watches TV all day.|A couch potato = pecivál.
+media-gap-b2|0|Broadcast = send out on TV or radio. The past is usually the same.|Broadcast = vysílat. Minulý tvar je většinou stejný.
+media-gap-b2|1|They called to ask, so they believed it.|Volali a ptali se, tedy tomu věřili: believed.
+media-gap-b2|2|A source = where information comes from.|A source = zdroj informací.
+media-gap-b2|3|A hoax = a false story made to trick people.|A hoax = falešná zpráva, podvrh.
+media-gap-b2|4|Go viral = spread very fast online.|Go viral = rychle se šířit internetem.
+media-gap-b2|5|A headline = the big title of an article.|A headline = titulek.
+media-gap-b2|6|Fact-check = find out if it is true.|Fact-check = ověřit fakta.
+media-gap-b2|7|Biased = it supports one side.|Biased = zaujatý, straní jedné straně.
+photo-cafe-menu|3|Tea comes in a cup, juice in a glass.|Čaj je v hrnku (a cup), džus ve sklenici (a glass).
+photo-cafe-menu|5|A croissant has the shape of a moon.|Croissant má tvar měsíčku.
+photo-cafe-menu|7|A muffin is a small round cake.|Muffin je malý kulatý koláček.
+photo-cafe-menu|8|A sandwich has bread with food inside.|Sandwich je chleba s náplní.
+photo-town|1|A bakery sells bread.|V bakery (pekárna) prodávají chleba.
+photo-town|2|You send parcels at the post office.|Balík se posílá na poště: post office.
+photo-town|5|A supermarket sells food and other things.|V supermarket koupíš jídlo i další věci.
+photo-town|7|You wait for a bus at the bus stop.|Na autobus se čeká na zastávce: bus stop.
+vermeer-discovery-circle|0|Discover = find something new. Realise = understand in your head.|Discover = objevit. Realise = uvědomit si.
+vermeer-discovery-circle|1|They looked at the list and saw something: noticed.|Notice = všimnout si. Tady to viděli na seznamu.
+vermeer-discovery-circle|4|Finally they understood: realised.|Konečně to pochopili: realised.
+vermeer-discovery-circle|5|You see a small thing: noticed.|Vidíš drobnost: noticed.
+vermeer-discovery-circle|6|You think so, but you can't prove it: suspected.|Myslíš si to, ale nemáš důkaz: suspected.
+vermeer-discovery-circle|7|You learn a fact from somebody: found out.|Dozvíš se to od někoho: found out.
+vermeer-discovery-circle|8|New for science: discovered.|Nové pro vědu: discovered.
+vermeer-discovery-circle|9|Suddenly you understand: realised.|Najednou ti to dojde: realised.
+usa-words-quiz|0|Overlooked = nobody noticed it.|Overlooked = přehlížený.
+usa-words-quiz|1|Subtle = small and hard to see.|Subtle = nenápadný, jemný.
+usa-words-quiz|2|Make sure = do something so that it really happens.|Make sure = zajistit.
+usa-words-quiz|3|Amusing = a bit funny.|Amusing = zábavný.
+usa-words-quiz|4|A lasting impact = an effect that stays.|A lasting impact = trvalý dopad.
+usa-words-quiz|5|Foresee = know before it happens. Couldn't have + foreseen.|Foresee = předvídat. Couldn't have + foreseen.
+usa-words-quiz|6|Determine = decide. After in use -ing.|Determine = určovat. Po in je -ing.
+usa-words-quiz|7|Feel pride in something = be proud of it.|Feel pride in something = být na něco hrdý.
+usa-words-quiz|8|You own property: land and buildings.|Vlastní se property: pozemky a domy.
+usa-words-quiz|9|Anyone can succeed: that is the American Dream.|Každý může uspět: to je American Dream.
+usa-words-quiz|11|Some are proud, some are worried: these are feelings.|Někdo je hrdý, někdo má obavy: jde o pocity.
+food-gap|0|Order = say what you want to eat.|Order = objednat si.
+food-gap|1|I'd like = I want, but polite.|I'd like = zdvořile chtěl bych.
+food-gap|2|You pay the bill.|Platí se účet: the bill.
+food-gap|3|A starter comes before the main course.|Starter je předkrm, před hlavním jídlem.
+food-gap|4|Mild is the opposite of spicy.|Mild (jemný) je opak spicy (pálivý).
+food-gap|5|Allergic to nuts = nuts make you ill.|Allergic to nuts = alergický na ořechy.
+housing-quiz|0|Rent = money every month for a flat you don't own.|Rent = nájem.
+housing-quiz|1|A balcony is outside, a basement is under the house.|Balcony je venku, basement je sklep.
+housing-quiz|2|The landlord owns the flat, the tenant pays for it.|Landlord byt vlastní, tenant platí nájem.
+housing-quiz|3|The tenant pays the rent, the landlord gets it.|Tenant platí nájem, landlord ho dostává.
+housing-quiz|4|With furniture inside = furnished.|S nábytkem = furnished.
+housing-quiz|5|You cook in the kitchen.|Vaří se v kuchyni: kitchen.
+housing-quiz|6|Floors take ordinal numbers: the second floor.|Patra mají řadové číslovky: the second floor.
+housing-quiz|7|You pay bills for electricity, water and gas.|Za elektřinu, vodu a plyn se platí bills.
+housing-gap|0|For rent = somebody can rent it.|For rent = k pronájmu.
+housing-gap|1|A deposit = money you get back at the end.|A deposit = kauce, vratná záloha.
+housing-gap|2|Move in = start living there. Move out is the opposite.|Move in = nastěhovat se. Move out je opak.
+housing-gap|3|Including = that is in the price too.|Including = včetně.
+housing-gap|4|The landlord owns the flat.|Landlord byt vlastní.
+housing-gap|5|A view of = what you see from the window.|A view of = výhled na.
+shopping-quiz|0|On sale = cheaper than normal.|On sale = ve slevě.
+shopping-quiz|1|Try on = put on to see if it fits.|Try on = vyzkoušet si.
+shopping-quiz|2|A receipt shows you paid. A recipe is for cooking.|Receipt je účtenka. Recipe je recept na vaření.
+shopping-quiz|3|Clothes have a size.|Oblečení má velikost: size.
+shopping-quiz|4|Too tight = the size is wrong: fit. Suit = look good.|Je těsné = nesedí velikost: fit. Suit = slušet.
+shopping-quiz|5|I'm just looking = I don't need help.|I'm just looking = jen se dívám.
+shopping-quiz|6|No cash, so by card.|Nemá hotovost, proto by card.
+shopping-quiz|7|A refund = your money back. A discount = a lower price.|Refund = vrácení peněz. Discount = sleva.
+shopping-gap|0|How much does it cost? After does use the basic verb.|How much does it cost? Po does je základní tvar.
+shopping-gap|1|A discount = a lower price.|A discount = sleva.
+shopping-gap|2|Closed is the opposite of open.|Closed (zavřeno) je opak open.
+shopping-gap|3|Return = give back. A finished action: returned.|Return = vrátit. Ukončený děj: returned.
+shopping-gap|4|Tight = too small. Loose is the opposite.|Tight = těsný. Loose (volný) je opak.
+shopping-gap|5|At half price = for 50%.|At half price = za polovinu.
+family-quiz|0|Aunt = your parent's sister. Cousin = your aunt's child.|Aunt = teta. Cousin = její dítě.
+family-quiz|1|A niece is a girl, a nephew is a boy.|Niece je neteř, nephew synovec.
+family-quiz|2|Get on = be friends. They argue, so they don't.|Get on = vycházet spolu. Hádají se, tedy ne.
+family-quiz|3|Look up to = admire. Look after = take care of.|Look up to = vzhlížet k. Look after = starat se.
+family-quiz|4|Look after = take care of.|Look after = starat se.
+family-quiz|5|Get on well = have a good relationship.|Get on well = dobře spolu vycházet.
+family-quiz|6|Make up = be friends again after an argument.|Make up = usmířit se.
+family-quiz|7|Rely on = trust that he will help.|Rely on = spolehnout se na.
+family-gap|0|In-law = family because of marriage.|In-law = příbuzný přes manželství.
+family-gap|1|Since + when it started.|Since + kdy to začalo.
+family-gap|2|Take after = look or be like a parent.|Take after = být po někom.
+family-gap|3|Get divorced = end a marriage.|Get divorced = rozvést se.
+family-gap|4|Grow up = become an adult. The past is grew.|Grow up = vyrůst. Minulý tvar je grew.
+family-gap|5|An only child has no brothers or sisters.|An only child = jedináček.
+hospital-quiz-a2|0|A nurse works in a hospital, a waiter in a restaurant.|Nurse pracuje v nemocnici, waiter v restauraci.
+hospital-quiz-a2|1|A pharmacy sells medicine.|V pharmacy se prodávají léky.
+hospital-quiz-a2|2|Head + ache = headache.|Head + ache = headache (bolest hlavy).
+hospital-quiz-a2|3|A prescription is for medicine, a receipt is from a shop.|Prescription je recept na léky, receipt účtenka.
+hospital-quiz-a2|4|An ambulance takes you to hospital.|Ambulance tě odveze do nemocnice.
+hospital-quiz-a2|5|Sneezing near cats = allergic to them.|Kýcháš u koček = allergic to cats.
+hospital-quiz-a2|6|An X-ray shows your bones.|X-ray (rentgen) ukáže kosti.
+hospital-quiz-a2|7|A fever = a high temperature.|A fever = horečka.
+hospital-gap-b1|0|What is the matter? = what is wrong?|What is the matter? = co se děje?
+hospital-gap-b1|1|Since + when it started.|Since + kdy to začalo.
+hospital-gap-b1|2|Advice: should. A stronger one: must.|Rada: should. Silnější: must.
+hospital-gap-b1|3|Three times a day.|Třikrát denně: three times a day.
+hospital-gap-b1|4|A cast keeps a broken bone still.|A cast (sádra) drží zlomenou kost.
+hospital-gap-b1|5|An appointment with + the person.|An appointment with + osoba.
+hospital-gap-b1|6|Blood pressure: a nurse measures it on your arm.|Blood pressure = krevní tlak.
+business-meetings-quiz|0|Go through = look at every point.|Go through = projít bod po bodu.
+business-meetings-quiz|1|Challenge a point = say you don't think it's right.|Challenge a point = zpochybnit.
+business-meetings-quiz|2|Summarise = say the main points. Sum needs up.|Summarise = shrnout. Sum by potřebovalo up.
+business-meetings-quiz|3|Interrupt = speak while somebody is talking.|Interrupt = skočit do řeči.
+business-meetings-quiz|4|Run out of time = have no more time.|Run out of time = dochází čas.
+business-meetings-quiz|5|Take the minutes = write down what people say.|Take the minutes = psát zápis.
+business-meetings-quiz|6|Make a decision.|Rozhodnout = make a decision.
+business-meetings-quiz|7|Wrap up = finish.|Wrap up = ukončit.
+business-meetings-gap|0|Open a meeting = start it.|Open a meeting = zahájit.
+business-meetings-gap|1|Move on to = go to the next thing.|Move on to = přejít k dalšímu.
+business-meetings-gap|2|I'm not sure I agree is a soft no.|I'm not sure I agree je jemný nesouhlas.
+business-meetings-gap|3|Leave it to the next meeting = do it later.|Leave = nechat na příště.
+business-meetings-gap|4|Minutes = the written notes.|Minutes = zápis z porady.
+business-meetings-gap|5|Responsible for something.|Responsible for = odpovědný za.
+business-email-quiz|0|Dear Sir or Madam, when you don't know the name.|Dear Sir or Madam, když neznáš jméno.
+business-email-quiz|1|I am writing to + verb says why.|I am writing to + sloveso říká důvod.
+business-email-quiz|2|A file is attached to an email.|Soubor je k e-mailu přiložen: attached.
+business-email-quiz|3|I look forward to + -ing is polite.|I look forward to + -ing je zdvořilé.
+business-email-quiz|4|Yours sincerely is formal and goes with a name.|Yours sincerely je formální a patří k oslovení jménem.
+business-email-quiz|5|Apologise for the inconvenience is the formal sorry.|Apologise for the inconvenience je formální omluva.
+business-email-quiz|6|Could you please …? is polite, must is an order.|Could you please …? je zdvořilé, must je příkaz.
+business-email-quiz|7|Say thank you first.|Nejdřív poděkuj.
+business-email-gap|0|Why are you writing? To + verb.|Proč píšeš? To + sloveso.
+business-email-gap|1|Please find attached = it is in this email.|Please find attached = v příloze.
+business-email-gap|2|Look forward to + -ing.|Look forward to + -ing.
+business-email-gap|3|Let me know = tell me.|Let me know = dej mi vědět.
+business-email-gap|4|Meet a deadline = finish on time.|Meet a deadline = stihnout termín.
+business-email-gap|5|With reference to = about.|With reference to = s odkazem na.
+business-email-gap|6|A reply = an answer.|A reply = odpověď.
+business-phone-quiz|0|Speak to somebody. Tell and say don't fit here.|Speak to somebody = mluvit s někým.
+business-phone-quiz|1|Available = free to talk.|Available = k zastižení.
+business-phone-quiz|2|Repeat = say it again.|Repeat = zopakovat.
+business-phone-quiz|3|Take a message = write it down for somebody.|Take a message = přijmout vzkaz.
+business-phone-quiz|4|Put somebody through = connect the call.|Put somebody through = přepojit.
+business-phone-quiz|5|Speak slowly.|Mluvit pomalu = speak slowly.
+business-phone-quiz|6|Call about something.|Volat ohledně něčeho = call about.
+business-phone-quiz|7|Hold on = wait.|Hold on = počkejte.
+business-presentation-quiz|0|Going to + verb.|Going to + sloveso.
+business-presentation-quiz|1|Start with + the first thing.|Start with + první věc.
+business-presentation-quiz|2|That brings me to = now the next part.|That brings me to = tím se dostávám k.
+business-presentation-quiz|3|On a graph, like on a page.|On a graph, stejně jako on a page.
+business-presentation-quiz|4|Sum up = say the main points again.|Sum up = shrnout.
+business-presentation-quiz|5|Attention has no plural here.|Attention tu nemá množné číslo.
+business-presentation-quiz|6|Before a noun use an adjective: good.|Před podstatným jménem je přídavné: good.
+business-presentation-quiz|7|Figures = numbers.|Figures = čísla.
+b2-phrasal-quiz|0|Put off = move to a later time.|Put off = odložit.
+b2-phrasal-quiz|1|Give up + -ing = stop a habit.|Give up + -ing = přestat s něčím.
+b2-phrasal-quiz|2|A car breaks down = stops working.|Break down = porouchat se.
+b2-phrasal-quiz|3|Take after = look or be like a parent.|Take after = být po někom.
+b2-phrasal-quiz|4|Put up with = accept something annoying.|Put up with = snášet.
+b2-phrasal-quiz|5|Come up with = think of an idea.|Come up with = vymyslet.
+b2-phrasal-quiz|6|Run out of = have no more.|Run out of = dojít.
+b2-phrasal-quiz|7|Turn down = say no.|Turn down = odmítnout.
+c1-synonyms-nuance|1|Much more than expected = substantial. Tiny and slight are small.|Mnohem víc, než čekali = substantial. Tiny a slight jsou malé.
+c1-synonyms-nuance|2|Avoiding the question = vague. Precise and blunt are clear.|Vyhýbá se otázce = vague. Precise a blunt jsou jasné.
+c1-synonyms-nuance|3|Binding on = you must follow it.|Binding on = závazný pro.
+c1-synonyms-nuance|4|Tactless = without tact, so people feel bad.|Tactless = netaktní.
+c1-synonyms-nuance|7|A marked difference = easy to see.|A marked difference = výrazný rozdíl.
+acc-reports-b1-quiz|0|A balance sheet is a picture of one day.|Balance sheet (rozvaha) je obraz jednoho dne.
+acc-reports-b1-quiz|1|Assets = what a company owns.|Assets = majetek, aktiva.
+acc-reports-b1-quiz|2|Liabilities = what a company owes.|Liabilities = závazky.
+acc-reports-b1-quiz|3|Revenue comes before costs. Profit is what stays after them.|Revenue jsou výnosy před náklady. Profit je to, co zbude.
+acc-reports-b1-quiz|4|Net = after everything is taken away. Gross = before.|Net = čistý. Gross = hrubý.
+acc-reports-b1-quiz|5|Receivable = you will receive it.|Receivable = máš ho dostat, pohledávka.
+acc-reports-b1-quiz|6|Payable = you have to pay it.|Payable = máš ho zaplatit, závazek.
+acc-reports-b1-quiz|7|Cash that flows in and out = cash flow.|Peníze tečou dovnitř a ven = cash flow.
+acc-concepts-b2-quiz|0|Depreciation = an asset loses value year by year.|Depreciation = odpisy.
+acc-concepts-b2-quiz|1|Accrual = when it is earned. Cash = when it is paid.|Accrual = když vznikne. Cash = když se zaplatí.
+acc-concepts-b2-quiz|2|Write off a debt = accept that it is lost.|Write off = odepsat pohledávku.
+acc-concepts-b2-quiz|3|An audit is a check by somebody independent.|Audit je nezávislá kontrola.
+acc-concepts-b2-quiz|4|Only the cost of goods is taken away, so gross.|Odečtou se jen náklady na zboží, proto gross.
+acc-concepts-b2-quiz|5|Retained = kept in the company.|Retained = ponechaný ve firmě.
+acc-concepts-b2-quiz|6|Equity = what stays for the owners.|Equity = vlastní kapitál.
+acc-concepts-b2-quiz|7|Profit on paper is not money in the bank: cash flow.|Zisk na papíře nejsou peníze v bance: cash flow.
+acc-reporting-b2-gap|0|Reflect = show something as it is.|Reflect = odrážet skutečnost.
+acc-reporting-b2-gap|1|Allocate = put in the right place or period. Must be + past participle.|Allocate = přiřadit. Must be + příčestí.
+acc-reporting-b2-gap|2|Provide for = keep money ready for a loss.|Provide for = vytvořit rezervu na.
+acc-reporting-b2-gap|3|Finalise = finish completely. Were + past participle.|Finalise = dokončit. Were + příčestí.
+acc-reporting-b2-gap|4|Figures agree with each other when they are the same.|Čísla spolu souhlasí (agree), když jsou stejná.
+acc-reporting-b2-gap|5|Restate = correct and publish again.|Restate = opravit a znovu vydat.
+acc-reporting-b2-gap|6|A financial year = twelve months for the accounts.|A financial year = účetní rok.
+acc-reporting-b2-gap|7|Recurring = it comes again and again.|Recurring = opakující se.
+acc-words-a2-quiz|0|Assets = what a company owns.|Assets = majetek, aktiva.
+acc-words-a2-quiz|1|Liabilities = what a company owes.|Liabilities = závazky.
+acc-words-a2-quiz|2|A journal is a book of daily records.|Journal je účetní deník.
+acc-words-a2-quiz|3|Profit = what you earn minus what you spend: 100 - 70.|Profit = příjmy minus výdaje: 100 - 70.
+acc-words-a2-quiz|4|A balance sheet = both sides balance.|Balance sheet = rozvaha.
+acc-words-a2-quiz|5|A financial year = twelve months for the accounts.|A financial year = účetní rok.
+acc-words-a2-quiz|6|An exam is the test at the end. An expense is a cost.|Exam je zkouška. Expense je náklad.
+acc-words-a2-quiz|7|Calculations = the steps with numbers.|Calculations = výpočty.
+acc-study-a2-gap|0|I + basic verb. You study a subject.|I + základní tvar. Obor se studuje: study.
+acc-study-a2-gap|1|A timetable. The lecture = it, so -s.|Rozvrh. The lecture = it, proto -s.
+acc-study-a2-gap|2|On + day.|On + den.
+acc-study-a2-gap|3|Hand in = give to the teacher.|Hand in = odevzdat.
+acc-study-a2-gap|4|Yesterday is past: give, gave.|Yesterday je minulost: give, gave.
+acc-study-a2-gap|5|In the exam or during the exam.|Při zkoušce = in nebo during the exam.
+acc-study-a2-gap|6|Assets and liabilities are the two sides.|Assets a liabilities jsou dvě strany rozvahy: and.
+acc-study-a2-gap|7|Right is the opposite of left.|Right (vpravo) je opak left.
+acc-doubleentry-b1-gap|0|The journal is the book of first entry.|Journal (deník) je první zápis.
+acc-doubleentry-b1-gap|1|Post = copy from the journal to the ledger.|Post = přeúčtovat do hlavní knihy.
+acc-doubleentry-b1-gap|2|Both sides must be the same: equal.|Obě strany se musí rovnat: equal.
+acc-doubleentry-b1-gap|3|A trial balance checks if both sides are the same.|Trial balance = předvaha, kontrola obou stran.
+acc-doubleentry-b1-gap|4|If the sides are not the same, something is wrong.|Když se strany nerovnají, je tam chyba: error.
+acc-doubleentry-b1-gap|5|The chart of accounts = the list of all accounts.|Chart of accounts = účtový rozvrh firmy.
+acc-doubleentry-b1-gap|6|The company has a computer, but less cash: decreases.|Firma má počítač, ale méně peněz: decreases.
+acc-doubleentry-b1-gap|7|Rent is a cost, so an expense.|Nájem je náklad: expense.
+c1-synonyms-nuance|5|Consistent with = the results agree. Persistent = it doesn't stop.|Consistent with = v souladu s. Persistent = neodbytný.
+health-b2-gap|0|Catch a cold: catch, caught.|Nastydit se = catch a cold: catch, caught.
+health-b2-gap|1|An operation = a surgeon opens the body to repair it.|An operation = operace.
+health-b2-gap|2|A prescription = the paper you take to the pharmacy.|A prescription = recept na léky.
+health-b2-gap|3|You sprain or twist an ankle: a bad turn, no broken bone.|Kotník si vymkneš nebo podvrtneš: sprain, twist.
+health-b2-gap|4|Infected = bacteria got into the cut.|Infected = zanícený, dostaly se tam bakterie.
+health-b2-gap|5|Allergic to something: it makes you sneeze.|Allergic to = alergický na, proto kýchá.
+health-b2-gap|6|Recover = get better after an illness.|Recover = uzdravit se.
+health-b2-gap|7|You take tablets or pills. Two of these + plural.|Berou se tablets nebo pills. Two of these + množné číslo.
+health-b2-gap|8|An ambulance takes ill people to hospital.|An ambulance = sanitka.

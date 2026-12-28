@@ -1926,7 +1926,7 @@ window.CZ_TR = {
 "Thomas Jefferson wrote “all men are created equal”. What else is true about him?": "Thomas Jefferson napsal „všichni lidé jsou stvořeni jako rovní“. Co dalšího o něm platí?",
 "When was slavery abolished in the USA?": "Kdy bylo v USA zrušeno otroctví?",
 "Before 1865, an enslaved person in the South had no legal right to…": "Před rokem 1865 neměl otrok na jihu žádné zákonné právo…",
-"In the 1960s, while families in New York were watching the moon landing on TV, Black Americans in the South were…": "V 60. letech, když rodiny v New Yorku sledovaly přistání na Měsíci v televizi, černí Američané na jihu…",
+"In the early 1960s, while families in New York were watching the first American astronauts on TV, Black Americans in the South were…": "Na začátku 60. let, když rodiny v New Yorku sledovaly v televizi první americké astronauty, černí Američané na jihu…",
 "What did Rosa Parks do in 1955?": "Co udělala Rosa Parksová v roce 1955?",
 "Who invented the phrase “the American Dream”, and when?": "Kdo vymyslel frázi „americký sen“ a kdy?",
 "What is Mount Rushmore?": "Co je Mount Rushmore?",

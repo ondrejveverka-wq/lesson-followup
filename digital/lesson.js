@@ -559,7 +559,7 @@
           else {
             res.innerHTML = "";
             var hint = /\bdoes\b.*\b\w+s\b/.test(v) && !/\bdoes it\b$/.test(v) ? "After <b>does</b>: no -s on the verb." : "Start with <b>How often does it…?</b> (or <i>do</i> for more than one).";
-            res.append(el("p", "verdict", "Not quite. " + hint));
+            res.append(el("p", "verdict", "Wrong. " + hint));
             inp.classList.add("bad"); setTimeout(function () { inp.classList.remove("bad"); }, 600);
           }
         }),

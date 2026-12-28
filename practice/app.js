@@ -150,9 +150,9 @@ function runMatch(ex, stage, h) {
   const why = el('p', 'hint tilewhy'); why.setAttribute('role', 'status');
   /* the reason for a wrong pair: the rule of the exercise, else what the first card goes with (words have no rule, only a meaning) */
   const wrongPair = (t, i) => {
-    if (ex.why) { setHint(why, 'Not quite. ' + ex.why, ex.why); return; }
+    if (ex.why) { setHint(why, 'Wrong. ' + ex.why, ex.why); return; }
     const other = ex.pairs[i].find((x) => x !== t) || '', pic = (x) => String(x).startsWith('img:');
-    why.textContent = pic(other) ? 'Not quite. Look at the pictures again.' : pic(t) ? `Not quite. The picture shows: ${tx(other)}` : `Not quite. "${tx(t)}" goes with "${tx(other)}".`;
+    why.textContent = pic(other) ? 'Wrong. Look at the pictures again.' : pic(t) ? `Wrong. The picture shows: ${tx(other)}` : `Wrong. "${tx(t)}" goes with "${tx(other)}".`;
   };
   h.progress(0, ex.pairs.length);
   cards.forEach((c) => {
@@ -356,13 +356,13 @@ function runGap(ex, stage, h) {
         wrong++; tried.push(inp.value.trim());
         inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
         if (wrong >= 2) reveal.style.display = '';
-        if (it.explain) setHint(hint, 'Not quite. ' + it.explain, it.explain);
+        if (it.explain) setHint(hint, 'Wrong. ' + it.explain, it.explain);
         inp.select();
       }
     };
     reveal.onclick = () => {
       inp.value = answers[0]; inp.disabled = true; inp.classList.add('ok');
-      setHint(hint, it.explain || '', it.explain);
+      setHint(hint, it.explain || it.hint || '', it.explain || it.hint); /* a hint that is the definition stays */
       done(false);
     };
     inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); if (!locked) check.click(); else row.querySelector('.go') && row.querySelector('.go').click(); } });
@@ -476,7 +476,7 @@ function runWrite(ex, stage, h) {
         wrong++; tried.push(inp.value.trim());
         inp.classList.remove('bad'); void inp.offsetWidth; inp.classList.add('bad');
         if (wrong >= 2) reveal.style.display = '';
-        if (it.explain) setHint(hint, 'Not quite. ' + it.explain, it.explain); else if (wrong === 1 && it.hint == null) hint.textContent = 'Not quite. Check the verb form and the word order.';
+        if (it.explain) setHint(hint, 'Wrong. ' + it.explain, it.explain); else if (wrong === 1 && it.hint == null) hint.textContent = 'Wrong. Check the verb form and the word order.';
       }
     };
     reveal.onclick = () => {
@@ -1078,7 +1078,7 @@ function runSort(ex, stage, h) {
         if (placed === total) h.finish(`${total} sorted, ${mistakes} mistake${mistakes === 1 ? '' : 's'}.`, mistakes <= 2, { right: total - missed.size, total, wrong: mistakes });
       } else {
         mistakes++;
-        { const w = ex.whys && ex.whys['c' + ci]; if (w) setHint(why, `Not quite. ${cat.name}: ${w}`, w); else why.textContent = `Not quite. "${tx(sel.c.t)}" does not go in "${cat.name}".`; } /* the rule of the box that was tapped: it does not give the right box away */
+        { const w = ex.whys && ex.whys['c' + ci]; if (w) setHint(why, `Wrong. ${cat.name}: ${w}`, w); else why.textContent = `Wrong. "${tx(sel.c.t)}" does not go in "${cat.name}".`; } /* the rule of the box that was tapped: it does not give the right box away */
         missed.add(sel.c);
         h.miss(`"${tx(sel.c.t)}" put in "${cat.name}" · Right: "${ex.categories[sel.c.ci].name}"`);
         shakeEl(b);
@@ -1209,7 +1209,7 @@ function runOrder(ex, stage, h) {
       } else {
         wrong++; tried.push(got || '(empty)');
         shakeOnce(ans);
-        if (it.explain) setHint(why, 'Not quite. ' + it.explain, it.explain);
+        if (it.explain) setHint(why, 'Wrong. ' + it.explain, it.explain);
         if (wrong >= 2) reveal.style.display = '';
       }
     };
@@ -1745,7 +1745,7 @@ function startPlayer() {
   ps.append(title);
   /* 23 Dec 2026: once the first answer is given, How to play and the example fold away; a new Next / Finish button is scrolled into view above the phone's bottom bar */
   ps.addEventListener('click', (ev) => { if (ev.target.closest && (ev.target.closest('.card') || (ev.target.closest('button') && stage.contains(ev.target))) && !ev.target.closest('.top')) { if (!ps.classList.contains('started') && window.lfProgress) window.lfProgress.opened(slug); /* only an exercise somebody began is "not finished" */ ps.classList.add('started'); } });
-  /* 27 Dec 2026: tell screen readers the result. Right and wrong were only shown by colour; this hidden live region says "Correct" or "Not quite" once per answer (all types add the class ok or bad; a wrong tap also reveals the right one, so any bad means "Not quite") */
+  /* 27 Dec 2026: tell screen readers the result. Right and wrong were only shown by colour; this hidden live region says "Correct" or "Wrong" once per answer (all types add the class ok or bad; a wrong tap also reveals the right one, so any bad means "Wrong") */
   const live = el('p'); live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite');
   live.style.cssText = 'position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap';
   ps.append(live);
@@ -1761,7 +1761,7 @@ function startPlayer() {
     if (!liveOk && !liveBad) return;
     clearTimeout(liveT);
     liveT = setTimeout(() => { const w = [...stage.querySelectorAll('.card .hint')].find((x) => x.offsetParent && x.textContent.trim()), c = w && w.cloneNode(true); if (c) c.querySelectorAll('.czline,.lfz').forEach((x) => x.remove());
-      live.textContent = (liveBad ? 'Not quite.' + (liveRight ? ' The right answer is: ' + liveRight + '.' : '') : 'Correct.') + (c ? ' ' + c.textContent.trim() : ''); liveOk = liveBad = 0; liveRight = ''; }, 200);
+      live.textContent = (liveBad ? 'Wrong.' + (liveRight ? ' The right answer is: ' + liveRight + '.' : '') : 'Correct.') + (c ? ' ' + c.textContent.trim().replace(/^Wrong\. /, '') : ''); liveOk = liveBad = 0; liveRight = ''; }, 200);
   }).observe(ps, { attributes: true, attributeFilter: ['class'], attributeOldValue: true, subtree: true });
   /* 27 Dec 2026: only after the student has done something (long exercises used to open at their bottom), and "Check" / "Next page" never push the start of the exercise off the screen */
   /* after Next the new question gets the focus, so a screen reader reads it and the keyboard does not start from the top */

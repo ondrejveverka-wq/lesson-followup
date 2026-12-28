@@ -1,0 +1,424 @@
+past-or-perfect|3|Ever = at any time in your life: Have you ever + past participle.|Ever = kdykoli v životě: Have you ever + příčestí.
+at-the-cafe|0|A polite order: Could I have …?|Zdvořilá objednávka: Could I have …?
+at-the-cafe|1|For here or to go? = eat here, or take it with you.|For here or to go? = sníst tady, nebo vzít s sebou.
+at-the-cafe|2|We pay by card, but in cash.|Říká se pay by card, ale in cash.
+at-the-cafe|3|The bill is the paper that says how much you pay.|The bill je účet, papír s částkou.
+at-the-cafe|4|Before you come, you book a table.|Než přijdeš, rezervuješ si stůl: book a table.
+at-the-cafe|5|Change is the money you get back. Keep the change = it is your tip.|Change jsou drobné zpátky. Keep the change = nechte si to.
+make-or-do|0,4|Work at home or for school: do the washing-up, do homework.|Práce doma nebo do školy: do the washing-up, do homework.
+make-or-do|1|You create something new: make a plan.|Vzniká něco nového: make a plan.
+articles-quiz|4|A job needs a or an. Engineer starts with a vowel sound: an.|Povolání potřebuje a nebo an. Engineer začíná samohláskou: an.
+conditionals-quiz|4|What will you do …? is a real possibility. After if use the present, not will.|What will you do …? je skutečná možnost. Po if je přítomný čas, ne will.
+conditionals-quiz|5|She'd be = she would be, so after if use the past simple.|She'd be = she would be, proto po if je minulý čas prostý.
+prepositions-gap|0|In + month: in September.|In + měsíc: in September.
+prepositions-gap|1|On + day: on Friday.|On + den: on Friday.
+prepositions-gap|2|At + clock time: at 3 p.m.|At + hodina: at 3 p.m.
+prepositions-gap|3|In + city: in Ostrava.|In + město: in Ostrava.
+prepositions-gap|4|Good at something: good at cooking.|Dobrý v něčem: good at cooking.
+prepositions-gap|5|Afraid goes with of: afraid of spiders.|Bát se něčeho: afraid of spiders.
+prepositions-gap|6|Arrive at + a building or station, arrive in + a city.|Arrive at + budova nebo nádraží, arrive in + město.
+email-phrases|0|Why are you writing? To + verb: to ask.|Proč píšeš? To + sloveso: to ask.
+email-phrases|1|Attached = sent together with the email.|Attached = přiložený k e-mailu.
+email-phrases|2|Look forward to + -ing: hearing.|Look forward to + -ing: hearing.
+email-phrases|3|Call back = return somebody's call.|Call back = zavolat zpátky.
+email-phrases|4|The line is breaking up = you hear only parts of the words.|The line is breaking up = hovor vypadává.
+email-phrases|5|Best regards is a polite end of an email.|Best regards je zdvořilý závěr e-mailu.
+irregular-past|0|Buy is irregular: buy, bought.|Buy je nepravidelné: buy, bought.
+irregular-past|1|Write is irregular: write, wrote.|Write je nepravidelné: write, wrote.
+irregular-past|2|Meet is irregular: meet, met.|Meet je nepravidelné: meet, met.
+irregular-past|3|Forget is irregular: forget, forgot.|Forget je nepravidelné: forget, forgot.
+irregular-past|4|Drink is irregular: drink, drank.|Drink je nepravidelné: drink, drank.
+irregular-past|5|Teach is irregular: teach, taught.|Teach je nepravidelné: teach, taught.
+irregular-past|6|The past of can is could, so the negative is couldn't.|Minulý tvar od can je could, zápor je tedy couldn't.
+family-his-her-their|0|Tom is a man, so his.|Tom je muž, proto his.
+family-his-her-their|2|Tom and Anna are two people, so their.|Tom a Anna jsou dva, proto their.
+family-his-her-their|4|Whose daughter? Petr's, and Petr is a man: his. Look at the owner, not at Eva.|Čí dcera? Petrova, a Petr je muž: his. Rozhoduje, komu patří, ne Eva.
+family-his-her-their|5|Jana and Karel are two people, so their.|Jana a Karel jsou dva, proto their.
+family-possessive-s|0,1,2,3,4,5,6,7|The owner gets 's and comes first: Tom's wife = the wife of Tom.|Vlastník dostane 's a stojí první: Tom's wife = Tomova manželka.
+fox-third-person|0|The neighbour = he or she: get gets -s, up stays after it.|The neighbour = on nebo ona: get dostane -s, up zůstává za ním.
+fox-third-person|1|He = verb + -s.|He = sloveso + -s.
+fox-third-person|2|Negative with he: doesn't + basic verb, with no -s.|Zápor s he: doesn't + základní tvar, bez -s.
+fox-third-person|3,5|A question with he: does + he + basic verb.|Otázka s he: does + he + základní tvar.
+fox-third-person|4|She = verb + -s. After -ch add -es.|She = sloveso + -s. Po -ch přidej -es.
+fox-third-person|6|He = verb + -s. Go takes -es.|He = sloveso + -s. Go dostane -es.
+fox-third-person|7|Mrs Lopez = she. Have changes to has.|Mrs Lopez = she. Have se mění na has.
+fox-error-quiz|0|He needs -s, and work adds only -s, not -es.|He potřebuje -s a k work se přidá jen -s, ne -es.
+fox-error-quiz|2|She takes doesn't, and after it comes the basic verb have.|K she patří doesn't a po něm základní tvar have.
+fox-error-quiz|3|He needs -s, and go takes -es: goes.|He potřebuje -s a go dostane -es: goes.
+fox-error-quiz|4|A question needs does before he, then the basic verb.|Otázka potřebuje does před he, pak základní tvar.
+fox-error-quiz|5|He takes doesn't, and after it there is no -s.|K he patří doesn't a po něm už není -s.
+fox-error-quiz|6|She needs -s, and after -ch add -es: watches.|She potřebuje -s a po -ch se přidá -es: watches.
+fox-error-quiz|7|You takes do, and do comes before you.|K you patří do a stojí před you.
+pastperfect-gap|0|The train left before we came: had + past participle. Already goes in the middle.|Vlak odjel dřív, než jsme přišli: had + příčestí. Already stojí uprostřed.
+pastperfect-gap|1|First they forgot the tool, then they realised: had forgotten.|Nejdřív nástroj zapomněli, pak si to uvědomili: had forgotten.
+pastperfect-gap|2|Somebody opened the letter before he found out: had opened.|Dopis někdo otevřel dřív, než to zjistil: had opened.
+pastperfect-gap|3|The time before they were hungry: hadn't + past participle.|Doba předtím, než dostali hlad: hadn't + příčestí.
+pastperfect-gap|4|First the engine stopped, then the ship drifted: had stopped.|Nejdřív se zastavil motor, pak loď plula bez řízení: had stopped.
+pastperfect-gap|5|By the time = it was already over when I came: had finished.|By the time = když jsem přišel, už byl konec: had finished.
+pastperfect-first|0,2,6,7|Had + past participle shows what happened first.|Had + příčestí ukazuje, co se stalo dřív.
+pastperfect-first|1|Had finished happened first. After says the same.|Had finished se stalo dřív. Říká to i after.
+pastperfect-first|3|Had lost happened first, he noticed it later.|Had lost se stalo dřív, všiml si toho až potom.
+pastperfect-first|4|Had gone happened first. After says the same.|Had gone se stalo dřív. Říká to i after.
+pastperfect-first|5|Had studied is the earlier action, the trip came later.|Had studied je dřívější děj, cesta byla až potom.
+opinion-phrases-gap|0|In my opinion always takes in.|V my opinion je vždy předložka in.
+opinion-phrases-gap|1|A good point = a good idea or argument.|A good point = dobrá myšlenka nebo argument.
+opinion-phrases-gap|2|As far as I'm concerned = for me, in my opinion.|As far as I'm concerned = co se mě týče.
+opinion-phrases-gap|3|Depend goes with on, and it takes -s.|Depend se pojí s on a po it má -s.
+opinion-phrases-gap|4|A waste of time: you lose time for nothing.|A waste of time: ztráta času.
+opinion-phrases-gap|5|I think that … starts your opinion.|I think that … uvádí tvůj názor.
+opinion-phrases-gap|6|Agree is a verb: I agree, never I am agree.|Agree je sloveso: I agree, nikdy I am agree.
+opinion-phrases-gap|7|To some extent = partly.|To some extent = do určité míry.
+fuel-phrases-gap|0|A machine runs on something: petrol, electricity, a battery.|Stroj jezdí nebo běží na něco: runs on petrol, electricity, a battery.
+fuel-phrases-gap|1|Is + past participle + by: powered by a battery.|Is + příčestí + by: powered by a battery (poháněný baterií).
+fuel-phrases-gap|2|Driven by something = it gives her motivation. Drive, driven.|Driven by something = něco ji žene dopředu. Drive, driven.
+fuel-phrases-gap|3|Depend on something. Success = it, so -s.|Depend on something. Success = it, proto -s.
+fuel-phrases-gap|4|Require = need. A marathon = it, so -s.|Require = vyžadovat. A marathon = it, proto -s.
+fuel-phrases-gap|5|Made for + what you use it for.|Made for + k čemu to je.
+animal-clock-quiz|0|Never = not one time.|Never = ani jednou.
+animal-clock-quiz|1|Hardly ever = almost never.|Hardly ever = skoro nikdy.
+animal-clock-quiz|4|The answer is Every night, so ask How often.|Odpověď je Every night, proto otázka How often.
+animal-clock-gap|0|A bear = it: verb + -s.|A bear = it: sloveso + -s.
+animal-clock-gap|1|Owls = they: basic verb, with no -s.|Owls = they: základní tvar, bez -s.
+animal-clock-gap|2|Hens lay eggs. After does use the basic verb.|Slepice snášejí vejce: lay eggs. Po does je základní tvar.
+animal-clock-gap|3|Never goes before the verb. My cat = it: eats.|Never stojí před slovesem. My cat = it: eats.
+animal-clock-gap|4|You takes do in a question.|K you patří v otázce do.
+animal-clock-gap|5|Birds = they: don't + basic verb.|Birds = they: don't + základní tvar.
+reported-quiz|0|Said is past, so am moves back to was.|Said je minulost, proto se am posouvá na was.
+reported-quiz|1|Said is past, so will moves back to would.|Said je minulost, proto se will posouvá na would.
+reported-quiz|2|Said is past, so have finished moves back to had finished.|Said je minulost, proto se have finished posouvá na had finished.
+reported-quiz|3|A yes/no question becomes if or whether.|Zjišťovací otázka se převádí pomocí if nebo whether.
+reported-quiz|4|I'll help you is a promise: promise to do something.|I'll help you je slib: promise to do something.
+reported-quiz|5|Tell + person: told me. Said has no person right after it.|Tell + osoba: told me. Po said osoba hned nenásleduje.
+reported-gap|0|Said is past, so live moves back to lived.|Said je minulost, proto se live posouvá na lived.
+reported-gap|1|Are moves back to were.|Are se posouvá na were.
+reported-gap|2|Can moves back to could.|Can se posouvá na could.
+reported-gap|3|Will moves back to would.|Will se posouvá na would.
+reported-gap|4|Normal word order and one step back: where I worked.|Běžný pořádek slov a o krok zpět: where I worked.
+reported-gap|5|Have lost moves back to had lost.|Have lost se posouvá na had lost.
+reported-gap|6|Told later, tomorrow becomes the next day.|Při pozdějším vyprávění se tomorrow mění na the next day.
+reported-gap|7|Don't moves back to didn't.|Don't se posouvá na didn't.
+culture-quiz|1|Used to + verb = a past habit. Am used to = I know it well.|Used to + sloveso = zvyk v minulosti. Am used to = jsem na to zvyklý.
+culture-quiz|2|Look! It is happening now. People = they: are dancing.|Look! Děje se to teď. People = they: are dancing.
+culture-quiz|3|The custom makes people feel shocked, so it is shocking.|Zvyk lidi šokuje, je tedy shocking.
+culture-quiz|7|The fireworks make you feel excited, so they are exciting.|Ohňostroj v tobě budí nadšení, je tedy exciting.
+culture-gap|0|Be used to something = it is normal for you.|Be used to something = být na něco zvyklý.
+culture-gap|1|Used to + verb = true in the past, not now.|Used to + sloveso = platilo dřív, teď už ne.
+culture-gap|2|Outsiders are people who don't belong to the group.|Outsiders jsou lidé, kteří do skupiny nepatří.
+culture-gap|3|Right now: is + -ing. The crowd = it.|Right now: is + -ing. The crowd = it.
+culture-gap|4|Parents pass it on to their children, so it is a tradition.|Rodiče to předávají dětem, je to tedy tradition.
+culture-gap|5|Take off is the opposite of put on.|Take off (zout, svléknout) je opak put on.
+culture-gap|6|At + clock time: at about ten o'clock.|At + hodina: at about ten o'clock.
+culture-gap|7|Boys = they, and it happens every year: go.|Boys = they a děje se to každý rok: go.
+dog-quiz|0|Like is a verb. My dog = it: doesn't.|Like je sloveso. My dog = it: doesn't.
+dog-quiz|1|Friendly is an adjective and dogs = they: Are.|Friendly je přídavné jméno a dogs = they: Are.
+dog-quiz|2|Have is a verb and I takes don't.|Have je sloveso a k I patří don't.
+dog-quiz|3|Walk is a verb and she takes Does.|Walk je sloveso a k she patří Does.
+dog-quiz|4|Hungry is an adjective, so use be: isn't.|Hungry je přídavné jméno, proto be: isn't.
+dog-quiz|5|Afraid is an adjective, so use be. We takes aren't.|Afraid je přídavné jméno, proto be. K we patří aren't.
+dog-gap|0|My dog = it: doesn't + basic verb.|My dog = it: doesn't + základní tvar.
+dog-gap|1|Have is a verb and you takes do.|Have je sloveso a k you patří do.
+dog-gap|2|Our cats = they, and at home is a place: are.|Our cats = they a at home je místo: are.
+dog-gap|3|Like is a verb and he takes does.|Like je sloveso a k he patří does.
+dog-gap|4|They takes don't + basic verb.|K they patří don't + základní tvar.
+dog-gap|5|Big is an adjective and the dog = it: is.|Big je přídavné jméno a the dog = it: is.
+dispatch-quiz|0|Late = after the right time. Lately = in the last few weeks.|Late = pozdě. Lately = v poslední době.
+dispatch-quiz|1|After need to use the basic verb.|Po need to je základní tvar slovesa.
+dispatch-quiz|2|Is expected to = people think it will happen.|Is expected to = očekává se.
+dispatch-quiz|3|Could you …, please? is a polite question.|Could you …, please? je zdvořilá prosba.
+dispatch-quiz|4|Yesterday is over: past simple, arrived.|Yesterday už skončilo: minulý čas prostý, arrived.
+dispatch-quiz|5|Is delayed by + how long.|Is delayed by + o kolik.
+dispatch-quiz|6|Please + basic verb: confirm.|Please + základní tvar: confirm.
+dispatch-quiz|7|A tracking number finds your parcel.|Tracking number je číslo zásilky.
+dispatch-gap|0|Tomorrow, a prediction: will + basic verb.|Tomorrow, předpověď: will + základní tvar.
+dispatch-gap|1|An invoice says how much you have to pay.|Invoice (faktura) říká, kolik máš zaplatit.
+dispatch-gap|2|Right now: are + -ing.|Right now: are + -ing.
+dispatch-gap|3|Delivery time = when the goods come.|Delivery time = kdy zboží dorazí.
+dispatch-gap|4|Call about something = the reason for the call.|Call about something = důvod hovoru.
+dispatch-gap|5|Somebody sent the goods: passive, were + past participle.|Zboží někdo poslal: trpný rod, were + příčestí.
+dispatch-gap|6|Yet = up to now: hasn't + past participle.|Yet = až doteď: hasn't + příčestí.
+dispatch-gap|7|If there is any problem = if something is wrong.|If there is any problem = kdyby bylo něco špatně.
+games-quiz|0|In a question is comes before he: Is he …?|V otázce stojí is před he: Is he …?
+games-quiz|1|Live is a verb and she takes does, then the basic verb.|Live je sloveso a k she patří does, pak základní tvar.
+games-quiz|2|After did use the basic verb: win.|Po did je základní tvar: win.
+games-quiz|3|When I was a child is past: had.|When I was a child je minulost: had.
+games-quiz|4|A question with there is: Is there …?|Otázka s there is: Is there …?
+games-quiz|5|After can't use the basic verb: speak.|Po can't je základní tvar: speak.
+games-quiz|6|My turn = now I play.|My turn = jsem na řadě.
+games-quiz|7|Bigger is an adjective and it takes is.|Bigger je přídavné jméno a k it patří is.
+games-gap|0|A job needs a: a singer.|Povolání potřebuje a: a singer.
+games-gap|1|Live is a verb and he takes does.|Live je sloveso a k he patří does.
+games-gap|2|Never = not one time in my life.|Never = ani jednou v životě.
+games-gap|3|Whose turn = one thing: is.|Whose turn = jedna věc: is.
+games-gap|4|Start with + a letter.|Start with + písmeno.
+games-gap|5|Your turn = now you play.|Your turn = jsi na řadě.
+games-gap|6|The game is over: win, won.|Hra skončila: win, won.
+games-gap|7|We ask a question, we don't say it.|Otázku klademe: ask a question.
+kinball-quiz|0|Against the rules = it is not allowed: must not.|Against the rules = není to dovoleno: must not.
+kinball-quiz|1|Optional = you can, but you need not: don't have to.|Optional = můžeš, ale nemusíš: don't have to.
+kinball-quiz|2|In a library talking loudly is not OK: not allowed.|V knihovně se nahlas mluvit nesmí: not allowed.
+kinball-quiz|3|You can't fly without it, so it is necessary: have to.|Bez pasu nepoletíš, je to nutné: have to.
+kinball-quiz|5|It is always true: if + present, present.|Platí to vždy: if + přítomný čas, přítomný čas.
+kinball-gap|0|Be allowed to = have permission.|Be allowed to = mít dovoleno.
+kinball-gap|1|It's the rule = it is necessary: have to.|It's the rule = je to nutné: have to.
+kinball-gap|2|We already have one, so it is not necessary: don't have to.|Už jeden máme, není to tedy nutné: don't have to.
+kinball-gap|3|Always true. The machine = it: starts.|Platí vždy. The machine = it: starts.
+kinball-gap|4|Must not = it is not allowed.|Must not = nesmí se.
+kinball-gap|5|Each team = one team, so has.|Each team = jeden tým, proto has.
+kinball-gap|6|It is a rule: must or have to.|Je to pravidlo: must nebo have to.
+kinball-gap|7|Always true. The teams = they, so no -s.|Platí vždy. The teams = they, proto bez -s.
+lawsuit-quiz|0|Liable for = responsible by law.|Liable for = odpovědný podle zákona.
+lawsuit-quiz|1|Sue = take somebody to court.|Sue = zažalovat.
+lawsuit-quiz|2|A verdict is the decision of a jury.|Verdict je rozhodnutí poroty.
+lawsuit-quiz|3|The person is addicted, the app is addictive.|Člověk je addicted (závislý), aplikace je addictive (návyková).
+lawsuit-quiz|4|The app makes people addicted, so it is addictive.|Aplikace způsobuje závislost, je tedy addictive.
+lawsuit-quiz|5|Damages, with -s, is money for the harm. Damage is the harm.|Damages s -s jsou peníze (odškodné). Damage je škoda.
+lawsuit-gap|0|Sue the company = take it to court.|Sue the company = zažalovat firmu.
+lawsuit-gap|1|The jury is the group of people who decide in court.|The jury (porota) je skupina lidí, kteří u soudu rozhodují.
+lawsuit-gap|2|Spend time + -ing: scrolling.|Spend time + -ing: scrolling.
+lawsuit-gap|3|A person is addicted to something.|Člověk je na něčem závislý: addicted to.
+lawsuit-gap|4|Liable or responsible for something.|Odpovědný za něco: liable nebo responsible for.
+lawsuit-gap|5|The judge leads the trial and says what happens.|The judge (soudce) vede proces a rozhoduje.
+lawsuit-gap|6|A trial in the past: argue ends in -e, so add -d.|Proces v minulosti: argue končí na -e, proto jen -d.
+lawsuit-gap|7|Many parents = they: worry, with no -s.|Many parents = they: worry, bez -s.
+fear-quiz|0|The film makes you scared, so it is scary.|Film tě děsí, je tedy scary.
+fear-quiz|1|I feel it, and afraid goes with of.|Cítím to já a afraid se pojí s of.
+fear-quiz|2|She feels it: -ed. The dark is terrifying.|Cítí to ona: -ed. Tma je terrifying.
+fear-quiz|3|The house makes you afraid: -ing.|Dům v tobě budí strach: -ing.
+fear-quiz|4|After bad we need a noun: bad luck.|Po bad potřebujeme podstatné jméno: bad luck (smůla).
+fear-quiz|5|He feels it: -ed. The noise is frightening.|Cítí to on: -ed. Hluk je frightening.
+fear-gap|0|Afraid of and scared of mean the same.|Afraid of a scared of znamenají totéž.
+fear-gap|1|The story makes you afraid: -ing.|Příběh v tobě budí strach: -ing.
+fear-gap|2|She feels it: -ed.|Cítí to ona: -ed.
+fear-gap|3|It makes you scared: scare, scary.|Nahání ti to strach: scare, scary.
+fear-gap|4|The 13th brings bad luck: un- + lucky.|Třináctka nosí smůlu: un- + lucky.
+fear-gap|5|Afraid goes with of.|Afraid se pojí s of.
+fear-gap|6|That night is past: couldn't.|That night je minulost: couldn't.
+fear-gap|7|You feel it, so -ed: frightened.|Cítíš to ty, proto -ed: frightened.
+crime-quiz|0|Locked from inside, so it is impossible: can't have.|Zamčeno zevnitř, je to tedy nemožné: can't have.
+crime-quiz|1|There was a noise, so you are almost sure: must have.|Byl slyšet hluk, jsi si tedy skoro jistý: must have.
+crime-quiz|2|I'm not sure = maybe: might have.|I'm not sure = možná: might have.
+crime-quiz|3|The police think a suspect did it. A victim suffered it, a witness saw it.|Suspect je podezřelý. Victim je oběť, witness je svědek.
+crime-quiz|4|A forgery is a copy that somebody sells as real.|Forgery je padělek, který se vydává za pravý.
+crime-quiz|5|Evidence is the noun: things that prove what happened.|Evidence je podstatné jméno: důkazy.
+crime-gap|0|He was abroad, so it is impossible: can't have.|Byl v zahraničí, je to tedy nemožné: can't have.
+crime-gap|1|The keys aren't here, so you are almost sure: must have.|Klíče tu nejsou, jsi si tedy skoro jistý: must have.
+crime-gap|2|We don't know = maybe: might have.|We don't know = možná: might have.
+crime-gap|3|Evidence = things that prove it. No plural.|Evidence = důkazy. Nemá množné číslo.
+crime-gap|4|A witness sees what happened.|Witness (svědek) vidí, co se stalo.
+crime-gap|5|A thief is a person who steals.|Thief je zloděj, člověk, který krade.
+crime-gap|6|Last night is over: arrested.|Last night už skončilo: arrested.
+crime-gap|7|Find somebody guilty of a crime.|Uznat vinným z něčeho: find somebody guilty of.
+usa-quiz|0|True in the past, not now: used to + verb.|Platilo dřív, teď ne: used to + sloveso.
+usa-quiz|2|You + -ing at one moment in the past: were.|You + -ing v jednom okamžiku minulosti: were.
+usa-quiz|3|I + -ing in the past: was.|I + -ing v minulosti: was.
+usa-quiz|4|At noon yesterday it was in progress: was + -ing.|Včera v poledne to právě probíhalo: was + -ing.
+usa-quiz|5|A past habit or state: used to + basic verb. After used comes -d.|Zvyk nebo stav v minulosti: used to + základní tvar. Used se píše s -d.
+usa-quiz|6|You called in the middle of it: was cooking.|Zavolal jsi uprostřed vaření: was cooking.
+usa-gap|0|A past habit: used to + verb.|Zvyk v minulosti: used to + sloveso.
+usa-gap|1,5|After didn't there is no -d: didn't use to.|Po didn't už není -d: didn't use to.
+usa-gap|2|While + a longer action: was walking.|While + delší děj: was walking.
+usa-gap|3|The lights went out in the middle of it: were watching.|Světla zhasla uprostřed: were watching.
+usa-gap|4|You + -ing in the past: were.|You + -ing v minulosti: were.
+usa-gap|6|The phone rang in the middle of it: was having. Have loses its e.|Telefon zazvonil uprostřed: was having. Have ztrácí e.
+usa-gap|7|After did there is no -d: Did you use to.|Po did už není -d: Did you use to.
+vacation-quiz|0|A finished action: booked.|Ukončený děj: booked.
+vacation-quiz|1|A view of the sea = what you see from the window.|A view of the sea = výhled na moře.
+vacation-quiz|2|Yesterday is past: go, went. We go sightseeing.|Yesterday je minulost: go, went. Říká se go sightseeing.
+vacation-quiz|3|You pack a suitcase = put things in it.|Pack a suitcase = sbalit kufr.
+vacation-quiz|4|How long? For + a length of time.|How long? For + délka času.
+vacation-quiz|5|At + clock time.|At + hodina.
+vacation-quiz|6|A passport is the document you show at the airport.|Passport je doklad, který ukazuješ na letišti.
+vacation-quiz|7|A holiday is the whole time away. Travel has no a.|Holiday je celá dovolená. Travel nemá a.
+vacation-gap|0|Stay in a hotel.|Bydlet v hotelu: stay in a hotel.
+vacation-gap|1|Tomorrow, already planned: am going.|Tomorrow, už naplánované: am going.
+vacation-gap|2|Lose is irregular: lose, lost.|Lose je nepravidelné: lose, lost.
+vacation-gap|3|Last summer is over: visited.|Last summer už skončilo: visited.
+vacation-gap|4|A past question: did + you + stay.|Otázka v minulosti: did + you + stay.
+vacation-gap|5|Swim is irregular: swim, swam.|Swim je nepravidelné: swim, swam.
+vacation-gap|6|After did use the basic verb: take.|Po did je základní tvar: take.
+vacation-gap|7|Somebody cancelled it: was + past participle.|Někdo ho zrušil: was + příčestí.
+just-a-minute-quiz|0|You ask for a moment, but you keep talking.|Říkáš si o chvilku, ale mluvíš dál.
+just-a-minute-quiz|1|You describe the thing, so people can help you.|Popíšeš věc a ostatní ti pomůžou.
+just-a-minute-quiz|2|For example comes before an example.|For example uvádí příklad.
+just-a-minute-quiz|3|By the way = something else I want to say.|By the way = mimochodem.
+just-a-minute-quiz|4|To sum up = now I say the main points and finish.|To sum up = na závěr shrnu hlavní body.
+just-a-minute-quiz|5|Start tells you it is the beginning. Finally is for the end.|Start napovídá, že jde o začátek. Finally patří na konec.
+just-a-minute-quiz|6|Another = one more.|Another = ještě jeden další.
+just-a-minute-quiz|7|Sorry + could you is polite, and it asks for the same words again.|Sorry + could you je zdvořilé a žádá o zopakování.
+just-a-minute-gap|0|Let me + basic verb: Let me think.|Let me + základní tvar: Let me think.
+just-a-minute-gap|1|What I want to say is … gives you time.|What I want to say is … ti dá čas.
+just-a-minute-gap|2|Hard to explain = I can't find the words.|Hard to explain = těžko se to vysvětluje.
+just-a-minute-gap|3|To be honest = now I say the truth.|To be honest = abych byl upřímný.
+just-a-minute-gap|4|As I was saying = back to what I started.|As I was saying = jak jsem říkal.
+just-a-minute-gap|5|A thing reminds me of something. That = it, so -s.|Něco mi něco připomíná: reminds me of. That = it, proto -s.
+just-a-minute-gap|6|Where was I? = what was I talking about?|Where was I? = kde jsem skončil?
+just-a-minute-gap|7|The funny thing is, … starts something surprising.|The funny thing is, … uvádí něco zvláštního.
+worth-it-quiz|0,5|Worth + -ing.|Worth + -ing.
+worth-it-quiz|1|Agree is a verb: I agree, with no am.|Agree je sloveso: I agree, bez am.
+worth-it-quiz|2|After don't use the basic verb: agree.|Po don't je základní tvar: agree.
+worth-it-quiz|3|Depend goes with on.|Depend se pojí s on.
+worth-it-quiz|4|Good, and then a doubt: but.|Nejdřív pochvala, pak pochybnost: but.
+worth-it-quiz|6|After my we need a noun: opinion. The preposition is in.|Po my je podstatné jméno: opinion. Předložka je in.
+worth-it-quiz|7|Not so sure = I have some doubts.|Not so sure = mám pochybnosti.
+fuel-quiz|0,5|A machine runs on something.|Stroj jezdí nebo běží na něco: run on.
+fuel-quiz|1|Is + past participle + by: powered by.|Is + příčestí + by: powered by.
+fuel-quiz|2|Depend always goes with on.|Depend se vždy pojí s on.
+fuel-quiz|3|Is + past participle + by: driven by. Drive, driven.|Is + příčestí + by: driven by. Drive, driven.
+fuel-quiz|4|Require = need. Request = ask for. The job = it, so -s.|Require = vyžadovat. Request = žádat. The job = it, proto -s.
+fuel-quiz|6|Why do they need it? To + verb.|K čemu ho potřebují? To + sloveso.
+fuel-quiz|7|Powered by. The others don't go with by here.|Powered by. Ostatní se tu s by nepojí.
+city-quiz|0|Than + a short adjective: big, bigger.|Than + krátké přídavné jméno: big, bigger.
+city-quiz|1|Than compares two things: more quiet. Quieter is also right.|Than srovnává dvě věci: more quiet. Správně je i quieter.
+city-quiz|2|More = a comparison. Traffic has no plural, so not many.|More = srovnání. Traffic nemá množné číslo, proto ne many.
+city-quiz|3|Less + adjective is the opposite of more + adjective.|Less + přídavné jméno je opak more + přídavné jméno.
+city-quiz|4|The + top of all: the most exciting.|The + ze všech nejvíc: the most exciting.
+city-quiz|5|In the world = of all: the biggest.|In the world = ze všech: the biggest.
+city-quiz|6|Than + a long adjective: more expensive.|Than + dlouhé přídavné jméno: more expensive.
+city-quiz|7|Pollution can't be counted, so less. Fewer is for things you count.|Pollution se nepočítá, proto less. Fewer je pro věci, které se počítají.
+city-gap|0|Than compares two things: quiet + -er.|Than srovnává dvě věci: quiet + -er.
+city-gap|1|Compared with the village. A long adjective takes more.|Srovnání s vesnicí. Dlouhé přídavné jméno má more.
+city-gap|2|The + top of all: good, better, best.|The + ze všech nejvíc: good, better, best.
+city-gap|3|Many is irregular: many, more, most.|Many je nepravidelné: many, more, most.
+city-gap|4|Compared with the city: slow + -er.|Srovnání s městem: slow + -er.
+city-gap|5|Than compares two things. Noisy: y changes to -ier.|Than srovnává dvě věci. Noisy: y se mění na -ier.
+city-gap|6|In Moravia = of all. A long adjective takes the most.|In Moravia = ze všech. Dlouhé přídavné jméno má the most.
+city-gap|7|Than compares two things. Bad is irregular: worse.|Than srovnává dvě věci. Bad je nepravidelné: worse.
+debate-quiz|0|I + basic verb: disagree.|I + základní tvar: disagree.
+debate-quiz|1|On the one hand and On the other hand go together.|On the one hand a On the other hand patří k sobě.
+debate-quiz|2|Two opposite ideas in one sentence: Although.|Dvě protikladné myšlenky v jedné větě: Although.
+debate-quiz|3|We make a point.|Říká se make a point.
+debate-quiz|4|True, but there is a problem: However, with a comma.|Pravda, ale je tu problém: However s čárkou.
+debate-quiz|5|In conclusion = at the end of my speech.|In conclusion = na závěr.
+debate-quiz|6|Look at something from an angle.|Dívat se na něco z určitého úhlu: from an angle.
+debate-quiz|7|Before point we need an adjective: fair = reasonable.|Před point potřebujeme přídavné jméno: fair = rozumný.
+debate-gap|0|Rich, not happy: two opposite ideas, so but.|Bohatý, ale nešťastný: dva protiklady, proto but.
+debate-gap|1|Cheap is the reason: because.|Nízká cena je důvod: because.
+debate-gap|2|Long film, but nobody left. A surprise at the start: although.|Dlouhý film, a přesto nikdo neodešel: although na začátku.
+debate-gap|3|Going home is the result: so.|Odchod domů je následek: so.
+debate-gap|4|Agree with somebody or with a plan.|Souhlasit s někým nebo s plánem: agree with.
+debate-gap|5|A fixed phrase: on the other hand.|Ustálená fráze: on the other hand.
+debate-gap|6|A fixed phrase: in addition = also.|Ustálená fráze: in addition = navíc.
+debate-gap|7|In favour of = for it, not against it.|In favour of = pro něco, ne proti.
+pta-quiz|0|A key opens doors.|Key (klíč) otevírá dveře.
+pta-quiz|1|A baker makes bread, so bakery. A butcher's sells meat.|Baker peče chleba, proto bakery. Butcher's je řeznictví.
+pta-quiz|2|Soup needs a spoon. A fork can't hold it.|Na polévku je lžíce: spoon. Vidlička (fork) ji neudrží.
+pta-quiz|3|Teach, teacher: the verb + -er is the person.|Teach, teacher: sloveso + -er je ten, kdo to dělá.
+pta-quiz|4|You describe the thing and keep talking.|Popíšeš věc a mluvíš dál.
+pta-quiz|5|Doctors work in a hospital.|Lékaři pracují v nemocnici: hospital.
+pta-quiz|6|A hat is for the head, a glove for the hand, a sock for the foot.|Hat je na hlavu, glove na ruku, sock na nohu.
+pta-quiz|7|A cow says moo. A sheep says baa.|Kráva (cow) dělá moo. Ovce (sheep) dělá baa.
+pta-gap|0|Something that = a thing.|Something that = věc, která.
+pta-gap|1|A person who.|Osoba, která: a person who.
+pta-gap|2|A place where.|Místo, kde: a place where.
+pta-gap|3|Look like + a thing = you compare it.|Look like + věc = vypadat jako.
+pta-gap|4|Used for + -ing.|Used for + -ing: slouží k něčemu.
+pta-gap|5|An animal that or which.|Zvíře, které: an animal that nebo which.
+pta-gap|6|The opposite of something.|Opak něčeho: the opposite of.
+pta-gap|7|What for? To + verb.|K čemu? To + sloveso.
+opinion-quiz|0|Totally agree = you think the same.|Totally agree = myslíš si totéž.
+opinion-quiz|1|First you show you listened, then but + your idea.|Nejdřív dáš najevo, že posloucháš, pak but + tvůj názor.
+opinion-quiz|2|In my opinion = I think. By the way changes the topic.|In my opinion = myslím si. By the way mění téma.
+opinion-quiz|3|Partly = not completely.|Partly = zčásti.
+opinion-quiz|4|In my view, like in my opinion.|In my view, stejně jako in my opinion.
+opinion-quiz|5|I'm afraid makes the disagreement soft.|I'm afraid nesouhlas zjemní.
+opinion-quiz|6|What do you think? English asks with what, not how.|What do you think? Anglicky se ptáme what, ne how.
+opinion-quiz|7|Exactly = 100% yes.|Exactly = přesně tak.
+opinion-gap|0|I couldn't agree more = I agree completely.|I couldn't agree more = naprosto souhlasím.
+opinion-gap|1|I see your point = I understand your idea.|I see your point = chápu, co myslíš.
+opinion-gap|2|I'm not so sure = I have doubts.|I'm not so sure = mám pochybnosti.
+opinion-gap|3|As far as I'm concerned = in my opinion.|As far as I'm concerned = co se mě týče.
+opinion-gap|4|A good point = a good argument.|A good point = dobrý argument.
+opinion-gap|5|I agree, with no am.|I agree, bez am.
+opinion-gap|6|What I meant = the thing that I wanted to say.|What I meant = to, co jsem chtěl říct.
+opinion-gap|7|You are right, you may be right. English uses be.|You are right, you may be right. Mít pravdu je anglicky be right.
+logistics-quiz|0|The parcel = it: Is.|The parcel = it: Is.
+logistics-quiz|1|Tom and Anna = they: Are.|Tom and Anna = they: Are.
+logistics-quiz|2|The truck = it: is.|The truck = it: is.
+logistics-quiz|3|He is = he's.|He is = he's.
+logistics-quiz|4|They are = they're.|They are = they're.
+logistics-quiz|5|Is Mr Novak …? No, he isn't. The answer repeats the verb.|Is Mr Novak …? No, he isn't. Odpověď opakuje sloveso.
+logistics-gap|0|The report = it, and the answer is Yes, it is.|The report = it a odpověď je Yes, it is.
+logistics-gap|1|I always takes am.|K I patří vždy am.
+logistics-gap|2|We takes are.|K we patří are.
+logistics-gap|3|She takes is.|K she patří is.
+logistics-gap|4|Spell = say each letter.|Spell = hláskovat.
+logistics-gap|5|In an email address the . is called dot.|V e-mailové adrese se tečka čte dot.
+feedback-gap|0|A fact about what he did: I noticed that + sentence.|Fakt o tom, co udělal: I noticed that + věta.
+feedback-gap|1|After it comes a thing, your opening story: was + noun.|Následuje věc, your opening story: was + podstatné jméno.
+feedback-gap|2|After it comes -ing: explaining. It says what he is good at.|Následuje -ing: explaining. Říká, v čem je dobrý.
+feedback-gap|3|After it comes a verb: how you stayed.|Následuje sloveso: how you stayed.
+feedback-gap|4|Praise first, now a problem: However.|Nejdřív pochvala, teď problém: However.
+feedback-gap|5|Back to something good: That said.|Zpátky k něčemu dobrému: That said.
+feedback-gap|6|Try + -ing: a gentle tip.|Try + -ing: jemný tip.
+feedback-gap|7|What if you + past: What if you added …?|What if you + minulý čas: What if you added …?
+feedback-gap|8|Suggest + -ing: rehearsing.|Suggest + -ing: rehearsing.
+feedback-gap|9|It is about the future: next time. Consider + -ing.|Jde o budoucnost: next time. Consider + -ing.
+feedback-soften-quiz|0|I'd suggest + -ing is a tip, not an order.|I'd suggest + -ing je rada, ne příkaz.
+feedback-soften-quiz|1|You could try + -ing leaves the choice open.|You could try + -ing nechává volbu na druhém.
+feedback-soften-quiz|2|A question with What if sounds softer.|Otázka s What if zní jemněji.
+feedback-soften-quiz|3|I noticed that … says what you saw and doesn't attack.|I noticed that … říká, co sis všiml, a neútočí.
+feedback-soften-quiz|4|Could be stronger = it can get better.|Could be stronger = může to být lepší.
+feedback-soften-quiz|5|Next time looks at the future, not at the mistake.|Next time míří do budoucna, ne na chybu.
+polite-quiz|0|I'd like + please is polite, I want is not.|I'd like + please je zdvořilé, I want ne.
+polite-quiz|1|Could I have + please is a polite question.|Could I have + please je zdvořilá prosba.
+polite-quiz|2|Excuse me gets attention politely.|Excuse me zdvořile upoutá pozornost.
+polite-quiz|3|You say the problem and ask with could you.|Řekneš, v čem je problém, a zeptáš se could you.
+polite-quiz|4|Shall we …? = a polite suggestion for both of you.|Shall we …? = zdvořilý návrh pro oba.
+polite-quiz|5|I'm afraid makes a no softer.|I'm afraid zjemní odmítnutí.
+polite-quiz|6|Could you + please asks politely for the same words again.|Could you + please zdvořile žádá o zopakování.
+polite-quiz|7|First show you understand, then give your idea.|Nejdřív dej najevo, že rozumíš, pak řekni svůj názor.
+casual-questions-quiz|1|Will comes before you: When will you be ready?|Will stojí před you: When will you be ready?
+casual-questions-quiz|3|A question about a habit: do + you + basic verb.|Otázka na zvyk: do + you + základní tvar.
+casual-questions-quiz|6|Hours can be counted: How many. A past question needs did.|Hours se počítají: How many. Otázka v minulosti potřebuje did.
+casual-questions-quiz|7|Prefer is a verb: Do you prefer …?|Prefer je sloveso: Do you prefer …?
+past-questions-gap|0,1,2,5,7|There is another verb, so a past question needs did.|Je tu další sloveso, proto otázka v minulosti potřebuje did.
+past-questions-gap|3|No other verb, only with. You takes were.|Není tu jiné sloveso, jen with. K you patří were.
+past-questions-gap|4|No other verb. The occasion = it: was.|Není tu jiné sloveso. The occasion = it: was.
+past-questions-gap|6|Interesting is an adjective, so use be. It takes was.|Interesting je přídavné jméno, proto be. K it patří was.
+prom-gap|0|A gown is a long, elegant dress.|Gown jsou dlouhé společenské šaty.
+prom-gap|1|A suit = a jacket and trousers. It goes with a tie.|Suit = sako a kalhoty. Patří k němu kravata.
+prom-gap|2|A graduation party is a special event, so the clothes are formal.|Graduation party je slavnostní událost, proto formal clothes.
+prom-gap|3|Get dressed = put on your clothes. After forget to use the basic verb.|Get dressed = obléct se. Po forget to je základní tvar.
+prom-gap|4|Dancing at a party = they celebrated.|Tanec na oslavě = celebrated (slavili).
+prom-gap|5|You pin a corsage on a dress: small flowers.|Corsage je malá květinová ozdoba připnutá na šaty.
+prom-gap|6|The party after the main event is an after-party.|Oslava po hlavní akci je after-party.
+prom-gap|7|People dance on the dance floor.|Tančí se na parketu: dance floor.
+prom-gap|8|Take pictures, and the past is took.|Fotit je take pictures, v minulosti took.
+prom-gap|9|Wear = have clothes on. After will use the basic verb.|Wear = mít na sobě. Po will je základní tvar.
+prom-wear-quiz|3|Wear + clothes. Get dressed takes no object.|Wear + oblečení. Po get dressed žádný předmět není.
+prom-wear-quiz|4|Wear = have clothes on.|Wear = mít na sobě.
+prom-wear-quiz|5|Put on = the moment you do it, then she left.|Put on = okamžik, kdy si je obouvá, pak odešla.
+prom-wear-quiz|6|Glasses on his face every time: wear.|Brýle má na očích vždy: wear.
+prom-wear-quiz|7|Get dressed = put on your clothes, with no object.|Get dressed = obléct se, bez předmětu.
+a2-test-2a|0|A habit with she: go takes -es.|Zvyk, osoba she: go dostane -es.
+a2-test-2a|1|The film = it, and start is a verb: does.|The film = it a start je sloveso: does.
+a2-test-2a|2|A positive sentence with a plural: some.|Kladná věta s množným číslem: some.
+a2-test-2a|3|Last weekend is past, and they takes were.|Last weekend je minulost a k they patří were.
+a2-test-2a|4|Before a noun: his name. He is a man.|Před podstatným jménem: his name. Je to muž.
+a2-test-2a|7|Look! It is happening now. The children = they: are playing.|Look! Děje se to teď. The children = they: are playing.
+a2-test-2a|10|The rain was in progress when we decided: was raining.|Pršelo zrovna, když jsme se rozhodovali: was raining.
+a2-test-2a|11|Chairs can be counted: many. Some doesn't go with aren't.|Chairs se počítají: many. Some se s aren't nepojí.
+a2-test-2a|12|Sugar can't be counted: How much.|Sugar se nepočítá: How much.
+a2-test-2b|0|Than compares two people: tall + -er.|Than srovnává dva lidi: tall + -er.
+a2-test-2b|4|Have + past participle: eat, ate, eaten.|Have + příčestí: eat, ate, eaten.
+a2-test-2b|6|The + of all films: bad, worse, the worst.|The + ze všech filmů: bad, worse, the worst.
+a2-test-2b|7|A yes/no question becomes if.|Zjišťovací otázka se převádí pomocí if.
+a2-test-2b|9|Good at + -ing.|Dobrý v něčem: good at + -ing.
+a2-test-2b|10|In a negative sentence use any, not no. One negative is enough.|V záporné větě je any, ne no. Jeden zápor stačí.
+a2-test-2b|11|Too + adjective + to + verb.|Too + přídavné jméno + to + sloveso.
+teen-b2-speaker-quiz|0|It asks for a moment and stays friendly.|Říká si o chvilku a zůstává přátelské.
+teen-b2-speaker-quiz|1|Not entirely = not 100%.|Not entirely = ne na sto procent.
+teen-b2-speaker-quiz|2|Tend to agree = mostly yes.|Tend to agree = spíš souhlasím.
+teen-b2-speaker-quiz|3|First you understand, then although + your idea.|Nejdřív pochopení, pak although + tvůj názor.
+teen-b2-speaker-quiz|4|Shall we …? suggests something for both.|Shall we …? navrhuje něco pro oba.
+teen-b2-speaker-quiz|5|You ask, and you offer something back: in return.|Zeptáš se a něco nabídneš na oplátku: in return.
+c1-business-negotiation|0|You show you understand, then but. That sounds polite.|Dáš najevo pochopení, pak but. To zní zdvořile.
+c1-business-negotiation|1|Room for negotiation = can we talk about the price?|Room for negotiation = dá se o ceně jednat?
+c1-business-negotiation|2|Would it be possible to …? is a polite request.|Would it be possible to …? je zdvořilá prosba.
+c1-business-negotiation|3|Provided that = only if. That is your condition.|Provided that = pod podmínkou, že. To je tvoje podmínka.
+c1-business-negotiation|4|To sum up = say the main points again.|To sum up = shrnout hlavní body.
+c1-business-negotiation|5|I am afraid + unable to is a polite no.|I am afraid + unable to je zdvořilé ne.
+toast-upgrade-quiz-a2|0|I would like to sounds more polite than I want to.|I would like to zní zdvořileji než I want to.
+toast-upgrade-quiz-a2|1|Thank you for + -ing.|Thank you for + -ing.
+toast-upgrade-quiz-a2|3|A clear end with a wish. Uh and okay sound unsure.|Jasný konec s přáním. Uh a okay zní nejistě.
+toast-upgrade-quiz-a2|4|Please + raise your glasses is an invitation, not an order.|Please + raise your glasses je pozvání, ne příkaz.

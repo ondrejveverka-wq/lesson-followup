@@ -1,0 +1,139 @@
+listen-hachiko-a2|0|You hear: "Outside Shibuya station there's a small statue of a dog."|Uslyšíš, že socha stojí před stanicí Shibuya.
+listen-hachiko-a2|1|You hear: "Hachiko lived with a university professor."|Uslyšíš, že Hachiko žil s profesorem z univerzity.
+listen-hachiko-a2|2|The professor took the train. The dog "waited for him at the station".|Vlakem jezdil profesor. Pes na něj čekal na stanici.
+listen-hachiko-a2|3|You hear: "One day in 1925, the professor didn't come back. He died at work."|Uslyšíš, že se profesor v roce 1925 nevrátil. Zemřel v práci.
+listen-hachiko-a2|4|You hear: "every afternoon for almost ten years".|Uslyšíš „for almost ten years“, skoro deset let.
+listen-hachiko-a2|5|You hear: "They made it when Hachiko was still alive."|Uslyšíš, že sochu udělali, když byl Hachiko ještě naživu.
+listen-hachiko-a2|6|You hear: "Twenty-five minutes." The ten years are about the dog.|Uslyšíš „twenty-five minutes“. Deset let čekal pes.
+listen-eiffel-b1|0|You hear two reasons: "expensive repairs" and "a lot of Parisians thought it was ugly".|Uslyšíš dva důvody: drahé opravy a mnoha Pařížanům se nelíbila.
+listen-eiffel-b1|1|You hear: "It was only meant to stand for twenty years."|Uslyšíš, že měla stát jen dvacet let.
+listen-eiffel-b1|2|You hear: "They all bought and sold scrap metal." The government papers were fake.|Uslyšíš, že obchodovali s kovovým šrotem. Vládní papíry byly falešné.
+listen-eiffel-b1|3|Dan says: "Asking for a bribe made him look like a real official."|Dan říká, že díky úplatku vypadal jako skutečný úředník.
+listen-eiffel-b1|4|You hear: "He was too embarrassed."|Uslyšíš, že se příliš styděl: embarrassed.
+listen-eiffel-b1|5|You hear: "This time the businessman went to the police."|Uslyšíš, že tentokrát šel obchodník na policii.
+listen-eiffel-b1|6|Dan hopes he stopped, but Kate says: "Not at all. He cheated people until the police finally caught him."|Dan doufá, že přestal, ale Kate říká „not at all“: podváděl dál.
+listen-dancing-b2|0|You hear: "a woman called Frau Troffea walked out into the street and started dancing".|Uslyšíš, že začala tančit jedna žena, bez hudby a bez důvodu.
+listen-dancing-b2|1|You hear: "around four hundred people".|Uslyšíš „around four hundred people“, asi čtyři sta.
+listen-dancing-b2|2|Were they enjoying it? "Not at all." They were crying and begging for help.|Bavilo je to? „Not at all.“ Plakali a prosili o pomoc.
+listen-dancing-b2|3|You hear: "the cure was… more dancing".|Uslyšíš, že lékem mělo být ještě víc tance.
+listen-dancing-b2|4|You hear: "Watching other people dance seems to have pushed even more people to start."|Uslyšíš, že pohled na tančící přiměl začít další lidi.
+listen-dancing-b2|5|You hear: "It banned public dancing and music, and took the dancers to a shrine."|Uslyšíš, že město tanec zakázalo a tanečníky odvedlo ke svatyni.
+listen-dancing-b2|6|You hear: "Many historians now think it was extreme stress", after famine and disease.|Uslyšíš, že podle mnoha historiků šlo o extrémní stres po hladu a nemocech.
+listen-train-a1|0|You hear: "The train is near Tokyo."|Uslyšíš, že vlak je blízko Tokia.
+listen-train-a1|1|Is the train late? Tom says: "No. The train is early."|Má vlak zpoždění? Tom říká: „No. The train is early.“ Jede dřív.
+listen-train-a1|2|You hear: "Twenty seconds." Minutes are about Anna's bus.|Uslyšíš „twenty seconds“. Minuty patří k Annině autobusu.
+listen-train-a1|3|You hear: "No, nobody is angry."|Uslyšíš, že se nikdo nezlobí.
+listen-train-a1|4|You hear: "The company writes a message on its website."|Uslyšíš, že firma napsala zprávu na web.
+listen-train-a1|5|Tom says: "My train is late every Monday."|Tom říká, že jeho vlak má zpoždění každé pondělí.
+listen-train-a1|6|At the end Anna says: "I need my bus. And it is late again."|Na konci Anna říká, že její autobus má zase zpoždění.
+listen-emu-c1|0|You hear: "around twenty thousand emus… started eating their way through the crops".|Uslyšíš, že asi dvacet tisíc emu začalo požírat úrodu.
+listen-emu-c1|1|You hear: "Then the Depression hit, wheat prices collapsed."|Uslyšíš, že přišla krize a ceny pšenice se zhroutily.
+listen-emu-c1|2|You hear: "The flock would split into small groups and scatter."|Uslyšíš, že se hejno rozdělilo na skupinky a rozprchlo.
+listen-emu-c1|3|A thousand birds came close, "and then the gun jammed".|Přiblížilo se tisíc ptáků, ale pak se zasekla zbraň: jammed.
+listen-emu-c1|4|You hear: "The gunner couldn't aim, and the emus simply outran it."|Uslyšíš, že střelec nemohl mířit a emu byli rychlejší.
+listen-emu-c1|5|You hear: "slightly better", but "around ten bullets for every bird".|Uslyšíš „slightly better“, ale asi deset kulek na ptáka.
+listen-emu-c1|6|You hear: "managed with fences and bounties for farmers, not machine guns".|Uslyšíš, že pomohly ploty a odměny pro farmáře, ne kulomety.
+listen-delivery-b1|0|Mark says: "We still don't have our chairs."|Mark říká, že židle pořád nedorazily.
+listen-delivery-b1|1|You hear: "supposed to arrive on Monday". Thursday is today.|Uslyšíš „supposed to arrive on Monday“. Čtvrtek je dnes.
+listen-delivery-b1|2|The driver went to Bristol. Mark's office is in Brighton.|Řidič jel do Bristolu. Markova kancelář je v Brightonu.
+listen-delivery-b1|3|Eva says: "Let me check… I can see the problem." She sees it in the order.|Eva říká: „Let me check…“ a chybu najde v objednávce.
+listen-delivery-b1|4|You hear: "Fifteen new employees start on Monday."|Uslyšíš, že v pondělí nastupuje patnáct nových lidí.
+listen-delivery-b1|5|Mark asks about the new delivery: "Can you confirm that by e-mail?"|Mark chce nové dodání potvrdit e-mailem.
+listen-delivery-b1|6|You hear: "We won't charge you for the delivery. I'll send a new invoice."|Uslyšíš, že doprava bude zdarma a přijde nová faktura.
+listen-launch-b2|0|Nora says: "The problem is the date." The app will be ready.|Nora říká, že problém je datum. Aplikace bude hotová.
+listen-launch-b2|1|You hear: "People download new apps on Tuesday and Wednesday mornings."|Uslyšíš, že lidé stahují aplikace v úterý a ve středu ráno.
+listen-launch-b2|2|Daniel says: "Really? I assumed people would have more free time at the end of the week."|Daniel se diví: myslel si, že lidé mají víc času koncem týdne.
+listen-launch-b2|3|You hear: "We've already told the stakeholders about Friday."|Uslyšíš, že o pátku už řekli zainteresovaným lidem: stakeholders.
+listen-launch-b2|4|You hear: "We also get four extra days of testing."|Uslyšíš, že získají čtyři dny testování navíc.
+listen-launch-b2|5|You hear: "Could Lucie take care of the social media posts?"|Uslyšíš návrh, aby příspěvky na sítě převzala Lucie.
+listen-launch-b2|6|The agency can move the advertising "as long as we confirm before noon today".|Agentura reklamu přesune, pokud to potvrdí dnes do poledne.
+listen-toast-a2|0|Jan says: "I'm Jan, from the office in Amsterdam." The party is in Brno.|Jan říká, že je z kanceláře v Amsterdamu. Večírek je v Brně.
+listen-toast-a2|1|You hear: "Eleven hours on the train."|Uslyšíš, že jel jedenáct hodin vlakem.
+listen-toast-a2|2|You hear: "My cat listened to it five times."|Uslyšíš, že její přípitek pětkrát poslouchala kočka.
+listen-toast-a2|3|You hear: "It's sekt, Czech sparkling wine."|Uslyšíš, že sekt je české šumivé víno.
+listen-toast-a2|4|You hear: "On the fifth of December we celebrate Sinterklaas."|Uslyšíš, že Sinterklaas se slaví pátého prosince.
+listen-toast-a2|5|You hear: "keep it in the bath".|Uslyšíš, že ji mají ve vaně: in the bath.
+listen-toast-a2|6|Eva asks how to say Na zdraví in Dutch: Proost.|Eva se ptá, jak se nizozemsky řekne Na zdraví: Proost.
+listen-pharmacy-a1|0|Mark says: "I have a headache."|Mark říká: „I have a headache.“ Bolí ho hlava.
+listen-pharmacy-a1|1|Do you have a temperature? Mark says: "No, I do not."|Na otázku na teplotu Mark říká: „No, I do not.“
+listen-pharmacy-a1|2|One in the morning and one in the evening = two.|Jednu ráno a jednu večer = dvě.
+listen-pharmacy-a1|3|You hear: "Drink a lot of water."|Uslyšíš radu hodně pít.
+listen-pharmacy-a1|4|You hear: "six euros fifty". Ten euros is what he gave her.|Uslyšíš „six euros fifty“. Deset eur jí dal.
+listen-pharmacy-a1|5|10 minus 6.50 = 3.50. You hear: "three euros fifty change".|10 minus 6,50 = 3,50. Uslyšíš „three euros fifty change“.
+listen-pharmacy-a1|6|You hear: "If you still have a headache on Friday, please go to the doctor."|Uslyšíš, že má jít k lékaři, když ho bude hlava bolet i v pátek.
+listen-hotel-a2|0|You hear: "a single room for two nights".|Uslyšíš „for two nights“, na dvě noci.
+listen-hotel-a2|1|You hear: "Breakfast was included."|Uslyšíš, že snídaně byla v ceně: included.
+listen-hotel-a2|2|You hear: "The heating did not work, and there was only one pillow."|Uslyšíš, že netopilo topení a byl tam jen jeden polštář.
+listen-hotel-a2|3|Eva asks: "Could I change rooms?"|Eva se ptá, jestli může změnit pokoj.
+listen-hotel-a2|4|You hear: "It is bigger, and it has a view of the river."|Uslyšíš, že je větší a má výhled na řeku.
+listen-hotel-a2|5|Is there an extra charge? "No, there is not. It is our mistake."|Na otázku na příplatek zazní: „No, there is not.“
+listen-hotel-a2|6|You hear: "an extra pillow and a hot tea, free of charge".|Uslyšíš, že přinese polštář navíc a horký čaj zdarma.
+listen-shortest-war-b1|0|You hear: "Zanzibar, an island near the coast of East Africa".|Uslyšíš, že Zanzibar je ostrov u východní Afriky.
+listen-shortest-war-b1|1|You hear: "Less than an hour."|Uslyšíš „less than an hour“, méně než hodinu.
+listen-shortest-war-b1|2|You hear: "A new sultan took power without British permission."|Uslyšíš, že se nový sultán ujal moci bez britského svolení.
+listen-shortest-war-b1|3|You hear: "Leave the palace by nine o'clock in the morning, or we will attack."|Uslyšíš, že má do devíti ráno opustit palác.
+listen-shortest-war-b1|4|You hear: "The palace was made of wood, so it burned very quickly."|Uslyšíš, že palác byl ze dřeva.
+listen-shortest-war-b1|5|You hear: "The sultan escaped to the German consulate."|Uslyšíš, že sultán utekl na německý konzulát.
+listen-shortest-war-b1|6|You hear "the worst part": the families had to pay for the bullets.|Po „the worst part“ uslyšíš, že rodiny musely zaplatit kulky.
+listen-four-day-week-b2|0|Twenty-five hundred = 2,500.|Twenty-five hundred = 2 500.
+listen-four-day-week-b2|1|You hear: "They were not only office workers. There were preschools, hospitals…"|Uslyšíš, že nešlo jen o kanceláře, ale i školky a nemocnice.
+listen-four-day-week-b2|2|You hear: "Nobody's pay was cut. Hours were cut."|Uslyšíš, že platy zůstaly, zkrátily se jen hodiny.
+listen-four-day-week-b2|3|You hear: "Productivity stayed the same, or in many workplaces even improved."|Uslyšíš, že produktivita zůstala stejná, nebo se zlepšila.
+listen-four-day-week-b2|4|You hear: "Many managers had expected chaos."|Uslyšíš, že manažeři čekali chaos.
+listen-four-day-week-b2|5|You hear: "You need people on the floor all the time, so you need more staff."|Uslyšíš, že v obchodě musí být stále někdo, je tedy třeba víc lidí.
+listen-four-day-week-b2|6|You hear that about 85% now have the right to shorter hours.|Uslyšíš, že asi 85 % lidí má dnes právo na kratší dobu.
+listen-restaurant-a1|0|You hear: "We go to a small restaurant near the park." The park is only near it.|Uslyšíš, že jdou do malé restaurace blízko parku.
+listen-restaurant-a1|1|Tom says: "I would like the chicken with rice." The pasta is for Sara.|Tom chce kuře s rýží. Těstoviny má Sara.
+listen-restaurant-a1|2|You hear: "I do not eat meat, so I take the pasta."|Uslyšíš, že Sara nejí maso.
+listen-restaurant-a1|3|You hear: "Tom orders a cola, and I order water." I = Sara.|Uslyšíš, že Tom si dá kolu a Sara vodu.
+listen-restaurant-a1|4|You hear: "one big piece of chocolate cake. We share it."|Uslyšíš, že se dělí o kus čokoládového dortu.
+listen-restaurant-a1|5|You hear: "thirty-two euros".|Uslyšíš „thirty-two euros“, 32 eur.
+listen-shopping-a2|0|You hear: "I went shopping for my brother's birthday."|Uslyšíš, že nakupoval k narozeninám bratra.
+listen-shopping-a2|1|You hear: "It was on sale: sixty euros, not eighty."|Uslyšíš, že byla ve slevě: šedesát, ne osmdesát.
+listen-shopping-a2|2|Ben says: "No, it is a present."|Ben říká, že je to dárek.
+listen-shopping-a2|3|You hear: "The sleeves were too short."|Uslyšíš, že rukávy byly moc krátké.
+listen-shopping-a2|4|You hear: "I went back to the shop with the receipt."|Uslyšíš, že šel zpátky s účtenkou: receipt.
+listen-shopping-a2|5|You hear: "In the end, I took the green one."|Uslyšíš, že nakonec vzal zelenou.
+listen-viewing-b1|0|You hear: "for almost a month". She saw three flats this week.|Uslyšíš „for almost a month“, skoro měsíc.
+listen-viewing-b1|1|You hear: "It was clean and bright, but it was very small."|Uslyšíš, že byl čistý a světlý, ale moc malý.
+listen-viewing-b1|2|You hear: "It was an hour from the centre by tram."|Uslyšíš, že je hodinu tramvají od centra.
+listen-viewing-b1|3|You hear: "The rooms are high and sunny, and the neighbours seem friendly."|Uslyšíš, že pokoje jsou vysoké a slunné a sousedé milí.
+listen-viewing-b1|4|You hear: "Another couple wants to take it."|Uslyšíš, že o byt má zájem jiný pár.
+listen-viewing-b1|5|You hear: "I am going to ask the owner if he can paint the kitchen."|Uslyšíš, že se zeptá, jestli majitel vymaluje kuchyň.
+listen-brothers-b2|0|You hear: "Jitka and I could not stand each other." Can't stand = really dislike.|Uslyšíš „could not stand each other“: nemohly se vystát.
+listen-brothers-b2|1|She expected to enjoy the room alone, but "instead I felt strangely empty".|Těšila se na pokoj pro sebe, ale cítila prázdno.
+listen-brothers-b2|2|You hear: "I even caught myself reading her old notes."|Uslyšíš, že si četla sestřiny staré zápisky.
+listen-brothers-b2|3|You hear: "The turning point came when our grandmother died."|Uslyšíš, že zlom přišel, když zemřela babička.
+listen-brothers-b2|4|She sat down next to Eva and said: "You do not have to be strong. I am here."|Sedla si k Evě a řekla, že nemusí být silná.
+listen-brothers-b2|5|You hear: "The people who irritate you most when you are young can end up being the ones you rely on."|Uslyšíš, že na lidi, kteří tě v mládí štvou, se později můžeš spolehnout.
+listen-first-week-a2|0|You hear: "I study accounting at the university in Olomouc."|Uslyšíš, že studuje účetnictví: accounting.
+listen-first-week-a2|1|You hear: "Accounting is the language of business."|Uslyšíš, že účetnictví je jazyk byznysu.
+listen-first-week-a2|2|You hear: "My classmate Petra explained them to me over lunch."|Uslyšíš, že jí je vysvětlila spolužačka Petra.
+listen-first-week-a2|3|You hear: "I make a list every evening."|Uslyšíš, že si každý večer píše seznam slov.
+listen-first-week-a2|4|You hear: "We have to record ten transactions in a journal."|Uslyšíš, že mají zapsat deset transakcí do deníku.
+listen-first-week-a2|5|They got it on Thursday, but must "hand it in on Monday".|Dostali ho ve čtvrtek, ale odevzdat ho mají v pondělí.
+listen-exam-prep-b1|0|You hear: "Accounting is not a subject you can learn the night before."|Uslyšíš, že účetnictví se nedá naučit noc předem.
+listen-exam-prep-b1|1|You hear: "When you try to do ten of them, you find out what you really know."|Uslyšíš, že při cvičení zjistíš, co opravdu umíš.
+listen-exam-prep-b1|2|You hear: "The other person has to explain, out loud, which accounts go up."|Uslyšíš, že si transakce nahlas vysvětlují.
+listen-exam-prep-b1|3|You hear: "a one-page summary of every topic with the main formulas".|Uslyšíš, že na stránce jsou hlavní vzorce.
+listen-exam-prep-b1|4|You hear: "I look at these pages on the tram."|Uslyšíš, že se na ně dívá v tramvaji.
+listen-exam-prep-b1|5|You hear: "He put a debit on the credit side."|Uslyšíš, že napsal debit na stranu credit.
+listen-lecture-b2|0|You hear: "an Italian monk named Luca Pacioli", in 1494.|Uslyšíš jméno italského mnicha: Luca Pacioli, 1494.
+listen-lecture-b2|1|You hear the problem: "How can you be sure that your records are correct?"|Uslyšíš problém: jak mít jistotu, že jsou záznamy správné.
+listen-lecture-b2|2|You hear: "The total of the debits must equal the total of the credits."|Uslyšíš, že součet debitů se musí rovnat součtu kreditů.
+listen-lecture-b2|3|You hear: "If you record the wrong amount on both sides, the books will still balance."|Uslyšíš, že stejná chyba na obou stranách se neprojeví.
+listen-lecture-b2|4|You hear: "compare bank statements with their records".|Uslyšíš, že porovnávají výpisy z banky se záznamy.
+listen-lecture-b2|5|You hear: "Software does the posting for us, yet the logic underneath is exactly the same."|Uslyšíš, že účtuje software, ale logika je stejná.
+intro-eva-quiz|0|Eva says: "I work as a project assistant." IT is only her department.|Eva říká, že pracuje jako project assistant. IT je jen její oddělení.
+intro-eva-quiz|2|Eva says: "I have been in the company for six months."|Eva říká, že je ve firmě šest měsíců.
+intro-eva-quiz|3|Eva says: "I like reading books and going for walks."|Eva říká, že ráda čte a chodí na procházky.
+intro-eva-quiz|4|Eva says: "I am very glad to be here today."|Eva říká, že je ráda, že tu je: glad to be here.
+vermeer-story-quiz|0|The art was hidden deep underground, in a salt mine in Austria.|Umění bylo ukryté pod zemí, v solném dole v Rakousku.
+vermeer-story-quiz|2|Vermeer painted so few pictures that experts have a list. This one was not on it.|Vermeer namaloval tak málo obrazů, že existuje jejich seznam. Tento na něm nebyl.
+vermeer-story-quiz|4|A Vermeer was a national treasure, and selling it to the enemy looked like treason.|Vermeer byl národní poklad a prodej nepříteli vypadal jako zrada.
+vermeer-story-quiz|7|In a really old painting the cracks go through all the layers. Here they were different.|U starého obrazu jdou praskliny všemi vrstvami. Tady se lišily.
+usa-story-quiz|2|The Civil War ended in 1865, and the 13th Amendment ended slavery the same year.|Občanská válka skončila v roce 1865 a týž rok 13. dodatek zrušil otroctví.
+usa-story-quiz|3|By law enslaved people were property, so they had no family rights, and most Southern states banned teaching them to read.|Podle zákona byli majetkem, neměli rodinná práva a většina jižních států zakazovala učit je číst.
+usa-story-quiz|4|Lunch counters were for white people only. Black students sat there in protest and were arrested.|Pulty s občerstvením byly jen pro bílé. Černí studenti si tam na protest sedali a zatýkali je.
+usa-story-quiz|7|The four faces are Washington, Jefferson, Theodore Roosevelt and Lincoln.|Ty čtyři tváře jsou Washington, Jefferson, Theodore Roosevelt a Lincoln.
+usa-story-quiz|8|Segregate = keep groups of people apart.|Segregate = oddělovat skupiny lidí.

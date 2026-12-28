@@ -216,7 +216,7 @@
     var fb = el('div', 'dl-fb'); fb.setAttribute('aria-live', 'polite');
     var cont = el('button', 'btn go dl-next', 'Continue'); cont.type = 'button'; cont.hidden = true;
     function reveal(ok, answerText) {
-      fb.textContent = ok ? 'Right.' : 'Not quite. The answer is "' + answerText + '".' + (kind === 'listen-cz' ? ' You heard: ' + w.w + '.' : ''); fb.className = 'dl-fb ' + (ok ? 'ok' : 'no');
+      fb.textContent = ok ? 'Right.' : 'Wrong. The answer is "' + answerText + '".' + (kind === 'listen-cz' ? ' You heard: ' + w.w + '.' : ''); fb.className = 'dl-fb ' + (ok ? 'ok' : 'no');
       advance(item, ok);
       if (ok) setTimeout(function () { if (state && !cont.hidden) cont.click(); }, 650);
       cont.hidden = false; cont.onclick = function () { cont.onclick = null; next(); };
