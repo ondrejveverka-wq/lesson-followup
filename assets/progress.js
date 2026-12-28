@@ -16,6 +16,8 @@
   function dkey(t) { var d = new Date(t); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function uniq(a) { var o = {}; a.forEach(function (x) { o[x] = 1; }); return Object.keys(o).sort(); }
   function keep(a) { var o = {}, r = []; a.forEach(function (x) { if (!o[x]) { o[x] = 1; r.push(x); } }); return r; }
+  /* the newest 600; the marks of the learning roads (practice/road.js) always stay */
+  function trimDone(d) { if (d.length <= 600) return d; var r = d.filter(function (x) { return /^road-/.test(x); }), o = d.filter(function (x) { return !/^road-/.test(x); }); return r.concat(o.slice(-Math.max(1, 600 - r.length))); }
   function days() { var d = jget('lf-days', []); return Array.isArray(d) ? d : []; }
   function run(ds) { /* consecutive days ending today or yesterday */
     var o = {}; ds.forEach(function (x) { o[x] = 1; });
@@ -66,7 +68,7 @@
     var ms = []; (a.mistakes || []).concat(b.mistakes || []).forEach(function (x) { if (ms.indexOf(x) < 0 && kept('m:' + x)) ms.push(x); });
     var dr = {}, da = a.drill || {}, db = b.drill || {}; Object.keys(da).concat(Object.keys(db)).forEach(function (k) { var x = da[k], y = db[k]; dr[k] = !x ? y : !y ? x : (x[2] || 0) !== (y[2] || 0) ? ((x[2] || 0) > (y[2] || 0) ? x : y) : (x[0] > y[0] || (x[0] === y[0] && x[1] >= y[1])) ? x : y; });
     var who = {}; [b.who || {}, a.who || {}].forEach(function (o) { Object.keys(o).forEach(function (k) { who[k] = o[k]; }); }); /* this device wins */
-    return { gone: gone, drill: dr, days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '', done: keep((a.done || []).concat(b.done || [])).slice(-600), my: a.my || b.my || '', level: laterLevel(a.level, b.level) };
+    return { gone: gone, drill: dr, days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '', done: trimDone(keep((a.done || []).concat(b.done || []))), my: a.my || b.my || '', level: laterLevel(a.level, b.level) };
   }
   var busy = false, timer = 0, more = false, lastOk = false;
   function sync() {
@@ -90,7 +92,7 @@
   function changed() { if (!ACCOUNTS || !acct()) return; clearTimeout(timer); timer = setTimeout(sync, 2500); }
 
   /* One computer, two students (a school PC): the first one's words, streak and name on the class list must not flow into the second one's account. */
-  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-owner'];
+  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-owner', 'lf-road-off'];
   function forget() { try { MINE.forEach(function (k) { localStorage.removeItem(k); }); Object.keys(localStorage).forEach(function (k) { if (k.indexOf('lf-who-') === 0 || k.indexOf('lf-pl-') === 0) localStorage.removeItem(k); }); sessionStorage.removeItem('lf-hw-cache'); } catch (e) {} }
   function idOf(email) { var h = 5381; String(email || '').toLowerCase().split('').forEach(function (c) { h = ((h * 33) ^ c.charCodeAt(0)) >>> 0; }); return h.toString(36); } /* not the address itself */
 
@@ -128,7 +130,8 @@
       api('/learner/auth', { method: 'POST', body: { credential: r.credential } }).then(function (j) {
         var id = idOf(j.learner && j.learner.email), was = get('lf-owner'); if (was && was !== id) forget(); set('lf-owner', id);
         set(KEY, JSON.stringify({ token: j.token, name: (j.learner && j.learner.name) || '' }));
-        paintAll(); return sync().then(function (ch) { if (ch || /\/(account|login|index)?(\.html)?$/.test(location.pathname)) location.reload(); }); /* the progress pages are drawn again with the account's data */
+        paintAll(); try { document.dispatchEvent(new CustomEvent('lf-signed-in')); } catch (e) {}
+        return sync().then(function (ch) { if (ch || /\/(account|login|index)?(\.html)?$/.test(location.pathname)) location.reload(); }); /* the progress pages are drawn again with the account's data */
       }).catch(function (e) { slot.textContent = e.message; });
     } });
     google.accounts.id.renderButton(slot, { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill' });
@@ -157,7 +160,7 @@
   function whoGroups() { var o = []; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k.indexOf('lf-who-') === 0 && /^[a-z0-9]{10}$/.test(k.slice(7))) o.push(k.slice(7)); } } catch (e) {} return o; }
   function hwLink(it) { try { var u = new URL(it.url, location.href); if (!/^https:\/\/(www\.)?lessonfollowup\.com$|^http:\/\/localhost/.test(u.origin)) return '#'; u.searchParams.set('h', it.code); return u.href; } catch (e) { return '#'; } }
   /* a finished exercise: kept as "slug|day" for the chart by level (no answers) */
-  function doneLog(slug) { var d = jget('lf-done', []), k = slug + '|' + dkey(Date.now()); if (d.indexOf(k) < 0) { d.push(k); set('lf-done', JSON.stringify(d.slice(-600))); changed(); } }
+  function doneLog(slug) { var d = jget('lf-done', []), k = slug + '|' + dkey(Date.now()); if (d.indexOf(k) < 0) { d.push(k); set('lf-done', JSON.stringify(trimDone(d))); changed(); } }
 
   window.lfSync = { homework: homework, hwDone: hwDone, hwLink: hwLink, doneLog: doneLog, learner: acct, tick: tick, changed: changed, mount: mount, sync: sync, signedIn: function () { return !!acct(); } };
   try { document.dispatchEvent(new CustomEvent('lfsync-ready')); } catch (e) {}
