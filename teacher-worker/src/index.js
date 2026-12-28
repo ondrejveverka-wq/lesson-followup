@@ -20,6 +20,7 @@
 import { verifyGoogleIdToken } from "./google.js";
 import { handleGames, forgetOldGames } from "./games.js";
 import { handleLearners, forgetOldLearnerSessions } from "./learners.js";
+import { handleRoads, sendRoadMails, forgetRoadMails } from "./roads.js";
 
 let LIKES = { at: 0, out: null }; /* /likes totals, remembered for 30 s */
 const DAY = 86400;
@@ -200,7 +201,7 @@ function urlAllowed(env, u) {
 }
 
 /* ---------- e-mail ---------- */
-async function sendMail(env, to, subject, text) {
+async function sendMail(env, to, subject, text, headers) {
   if (env.DEV_OUTBOX === "1") {
     await env.DB.prepare("INSERT INTO outbox (to_addr, subject, body, at) VALUES (?1, ?2, ?3, ?4)").bind(to, subject, text, now()).run();
     return;
@@ -208,6 +209,7 @@ async function sendMail(env, to, subject, text) {
   if (!env.RESEND_API_KEY) throw new Error("E-mail is not set up yet");
   const payload = { from: env.MAIL_FROM || "Lesson Follow Up <results@lessonfollowup.com>", to: [to], subject, text };
   if (env.REPLY_TO) payload.reply_to = env.REPLY_TO;
+  if (headers) payload.headers = headers;
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST", headers: { Authorization: "Bearer " + env.RESEND_API_KEY, "Content-Type": "application/json" }, body: JSON.stringify(payload),
   });
@@ -509,6 +511,7 @@ async function route(req, env) {
 
   /* Quiz Live (class game): students need no sign-in, the teacher does (checked inside) */
   { const lr = await handleLearners(req, env, p, M, { json, fail, body, bump, now }); if (lr) return lr; }
+  { const rr = await handleRoads(req, env, p, M, { json, fail, body, bump, now, EMAIL_RE }); if (rr) return rr; }
   { const gr = await handleGames(req, env, p, M, { json, fail, body, bump, signedIn, now, cap }); if (gr) return gr; }
 
   /* everything below needs a signed-in teacher */
@@ -859,12 +862,14 @@ export default {
     catch (e) { console.log("error", e && e.stack); return fail(req, env, 500, "Something went wrong. Try again."); }
   },
   /* once a day: forget old rate-limit counters and expired sign-ins */
-  async scheduled(_ev, env) {
+  async scheduled(ev, env) {
+    if (ev.cron === env.ROAD_CRON) { await sendRoadMails(env, { now, cap, origins, sendMail, self: (e) => e.SELF_URL || "" }); return; } /* in the morning: the e-mails of the learning roads */
     await env.DB.batch([
       env.DB.prepare("DELETE FROM counters WHERE exp < ?1").bind(now()),
       env.DB.prepare("DELETE FROM sessions WHERE expires_at < ?1").bind(now()),
       ...forgetOldGames(env, now()),
       ...forgetOldLearnerSessions(env, now()),
+      ...forgetRoadMails(env, now()),
       /* students' results are kept 90 days, then forgotten (the names stay on the teacher's list until they delete them) */
       env.DB.prepare("DELETE FROM results WHERE at < ?1").bind(now() - cap(env, "RESULT_DAYS", 90) * DAY),
     ]);

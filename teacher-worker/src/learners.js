@@ -18,6 +18,8 @@ const sha256 = async (s) => hex(new Uint8Array(await crypto.subtle.digest("SHA-2
 /* u = when it last changed (unix seconds) */
 const stampBy = (max) => (v) => { const n = Math.floor(Number(v) || 0); return n > 0 ? Math.min(n, max) : 0; };
 const GONE_MAX = 400;
+/* the newest 600 finished exercises; the marks of the learning roads (practice/road.js) always stay. The same in assets/progress.js. */
+const trimDone = (d) => { if (d.length <= 600) return d; const road = (x) => x.startsWith("road-"), r = d.filter(road).slice(-300); return [...r, ...d.filter((x) => !road(x)).slice(-(600 - r.length))]; };
 
 /* keeps only the fields we expect, with sane sizes */
 export function cleanData(d, now = 4102444800) { /* now: nothing may come from the future, or a phone with a wrong clock would win for ever */
@@ -30,7 +32,7 @@ export function cleanData(d, now = 4102444800) { /* now: nothing may come from t
   /* which name on a teacher's class list this student is (per class), so a new device does not ask again; and the typed name */
   const who = {}; const src = d.who && typeof d.who === "object" ? d.who : {};
   for (const k of Object.keys(src).slice(0, 40)) { const v = src[k]; if (/^[a-z0-9]{6,16}$/.test(k) && v && /^[a-z0-9]{6,16}$/.test(String(v.sid || ""))) who[k] = { sid: String(v.sid), name: str(v.name, 60) }; }
-  const done = (Array.isArray(d.done) ? d.done : []).filter((x) => /^[a-z0-9-]{1,80}\|\d{4}-\d{2}-\d{2}$/.test(x)).slice(-600);
+  const done = trimDone((Array.isArray(d.done) ? d.done : []).filter((x) => /^[a-z0-9-]{1,80}\|\d{4}-\d{2}-\d{2}$/.test(x)));
   /* Word Drill progress: word -> [beans 1-4, due day (days since 1970)]; at most 1200 words */
   const drill = {}; const ds = d.drill && typeof d.drill === "object" && !Array.isArray(d.drill) ? d.drill : {};
   for (const k of Object.keys(ds).slice(0, 1200)) { const v = ds[k]; if (/^[a-z0-9' -]{1,40}$/.test(k) && Array.isArray(v)) drill[k] = [Math.max(0, Math.min(4, Number(v[0]) | 0)), Math.max(0, Math.min(99999, Number(v[1]) | 0)), ...(stamp(v[2]) ? [stamp(v[2])] : [])]; }
@@ -53,7 +55,7 @@ export function mergeData(a, b) {
   const drill = { ...a.drill }; for (const k of Object.keys(b.drill || {})) { const x = drill[k], y = b.drill[k]; drill[k] = !x || ((x[2] || 0) !== (y[2] || 0) ? (y[2] || 0) > (x[2] || 0) : y[0] > x[0] || (y[0] === x[0] && y[1] >= x[1])) ? y : x; }
   return {
     days: [...new Set([...a.days, ...b.days])].sort().slice(-400), words: [...w.values()].slice(0, 300), mistakes: [...new Set([...b.mistakes, ...a.mistakes])].filter((x) => kept("m:" + x)).slice(0, 30),
-    who: { ...a.who, ...b.who }, drill, gone: newestGone(gone), name: b.name || a.name, done: [...new Set([...a.done, ...b.done])].slice(-600), my: b.my || a.my,
+    who: { ...a.who, ...b.who }, drill, gone: newestGone(gone), name: b.name || a.name, done: trimDone([...new Set([...a.done, ...b.done])]), my: b.my || a.my,
     level: !a.level ? b.level || null : !b.level ? a.level : b.level[1] >= a.level[1] ? b.level : a.level,
   };
 }
@@ -84,6 +86,7 @@ export async function handleLearners(req, env, p, M, h) {
   if (p === "/learner/me" && M === "GET") return json(req, env, { learner: { name: me.name, email: me.email } });
   if (p === "/learner/me" && M === "DELETE") {
     await env.DB.prepare("DELETE FROM learner_sessions WHERE learner_id = ?1").bind(me.id).run();
+    await env.DB.prepare("DELETE FROM road_mails WHERE email = ?1").bind(String(me.email).toLowerCase()).run();
     await env.DB.prepare("DELETE FROM learners WHERE id = ?1").bind(me.id).run();
     return json(req, env, { ok: true });
   }
