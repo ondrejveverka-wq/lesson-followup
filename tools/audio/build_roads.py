@@ -1,4 +1,4 @@
-"""Records the listenings of tools/roads/2-listenings.txt with the offline voices of kk.py (British).
+"""Records the listenings of tools/roads/*-listenings.txt with the offline voices of kk.py (British).
 Run:  KOKORO_DIR=/tmp/kdl python3 tools/audio/build_roads.py [name …]   (no name = only the missing ones)"""
 import json, os, subprocess, sys
 import numpy as np

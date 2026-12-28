@@ -116,4 +116,44 @@ module.exports = {
     after: ['inversion-gap-c1', 'c1-cleft-sentences', 'listen-museum-c1'],
     later: [['inversion-fix-write', 'inversion-quiz-c1'], ['inversion-hardly-quiz', 'c1-inversion']],
   },
+  'Make or do': {
+    after: ['make-do-phrases-quiz', 'make-do-build-order', 'listen-mess-a2'],
+    later: [['make-do-work-gap', 'mistake-08-choose'], ['make-or-do', 'make-do-odd-circle']],
+  },
+  'Past perfect': {
+    after: ['pperf-join-write', 'past-perfect-cont-quiz-b2', 'listen-brothers-b2'],
+    later: [['pastperfect-gap', 'pperf-mistakes-circle'], ['pastperfect-order', 'narrative-gap-b2']],
+  },
+  'Relative clauses': {
+    after: ['relative-quiz', 'rel-join-write', 'listen-wedding-photo-b1'],
+    later: [['b2-relative-clauses', 'relative-b2-gap'], ['rel-commas-quiz', 'relative-b2-quiz']],
+  },
+  'So, such, too, enough': {
+    after: ['so-such-gap', 'enough-order', 'listen-camping-b1'],
+    later: [['so-that-gap', 'too-enough-write'], ['so-such-b2-quiz', 'so-such-mix-circle']],
+  },
+  'Wishes': {
+    after: ['wish-past-gap', 'wish-build-order', 'listen-village-b2'],
+    later: [['wish-would-quiz', 'wish-gap'], ['wish-rewrite-write', 'unreal-past-c1-quiz']],
+  },
+  'There is, there are': {
+    after: ['there-it-circle', 'there-order', 'listen-new-flat-a2'],
+    later: [['there-past-gap', 'steps-there-3'], ['there-some-any-gap', 'there-fix-write']],
+  },
+  'Have something done': {
+    after: ['cause-who-quiz', 'cause-tenses-gap', 'listen-renovation-b1'],
+    later: [['causative-b2-gap', 'cause-bad-luck-circle'], ['causative-b2-order', 'cause-rewrite-write']],
+  },
+  'Used to': {
+    after: ['used-questions-order', 'used-now-write', 'listen-grandma-b1'],
+    later: [['used-be-get-gap', 'b2-used-to-get-used-to'], ['used-to-quiz-b2', 'used-fix-write']],
+  },
+  'Say, tell, speak, talk': {
+    after: ['say-tell-phrases-gap', 'say-tell-order-circle', 'listen-secret-recipe-b1'],
+    later: [['say-tell-quiz', 'say-tell-order'], ['say-tell-fix-b1-write', 'say-tell-quiz-b2']],
+  },
+  'False friends': {
+    after: ['ff-things-quiz', 'mistake-16-choose', 'listen-chef-b1'],
+    later: [['ff-actually-order', 'mistake-16-fix'], ['ff-meaning-b2-quiz', 'ff-swap-write']],
+  },
 };

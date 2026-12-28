@@ -136,6 +136,298 @@ inversion-hardly-quiz|2|When in the second part tells you which one it is.|Sprá
 inversion-hardly-quiz|3|The inversion comes in the second part, after the whole time phrase.|Inverze přichází až v druhé části, za celým časovým údajem.
 inversion-hardly-quiz|4|So + adjective at the start turns the verb be around.|So + přídavné jméno na začátku otočí sloveso být.
 inversion-hardly-quiz|5|Little here means “not at all” and works like never.|Little tu znamená „vůbec ne“ a chová se jako never.
+make-do-home-circle|0|The bed looks new and tidy afterwards, as if you built it. This one is a phrase to remember.|Postel je potom jako nová. Tohle spojení si zapamatuj.
+make-do-home-circle|1|It is work at home that ends in -ing. Those tasks go with the general word for work.|Je to domácí práce na -ing. Takové práce se pojí s obecným slovem pro činnost.
+make-do-home-circle|2|The noise was not there before. You create it.|Hluk předtím nebyl. Vytváříš ho ty.
+make-do-home-circle|3|Shopping is a task, and nothing new is created.|Nákup je úkol a nic nového při něm nevzniká.
+make-do-home-circle|4|At the end there is food that was not there before.|Na konci je jídlo, které předtím nebylo.
+make-do-phrases-quiz|0|A plan, a choice or a promise is something you create in your head.|Plán, volba nebo slib je něco, co vytvoříš v hlavě.
+make-do-phrases-quiz|1|A favour is an action for somebody, not a new thing.|Laskavost je čin pro někoho, ne nová věc.
+make-do-phrases-quiz|2|The wrong answer is something you produced.|Špatná odpověď je něco, co jsi vytvořil.
+make-do-phrases-quiz|3|It means to try as hard as you can: an activity.|Znamená to snažit se co nejvíc: činnost.
+make-do-phrases-quiz|4|Money is the result of the work.|Peníze jsou výsledek práce.
+make-do-phrases-quiz|5|Good, harm and damage all take the same verb.|Good, harm a damage mají stejné sloveso.
+make-do-work-gap|0|Business is an activity, and last year needs the past simple.|Business je činnost a last year chce minulý čas prostý.
+make-do-work-gap|1|Calls, offers and speeches are produced by you. After have comes the third form.|Telefonát, nabídku i projev vytváříš ty. Po have je třetí tvar.
+make-do-work-gap|2|Research is work. After is we need -ing.|Research je práce. Po is musí být -ing.
+make-do-work-gap|3|Profit is a result, like money.|Zisk je výsledek, stejně jako peníze.
+make-do-work-gap|4|This fixed phrase is always the same: … sure.|Je to ustálené spojení: … sure.
+make-do-work-gap|5|With nothing, something and everything we talk about activity in general.|S nothing, something a everything mluvíme o činnosti obecně.
+make-do-build-order|0|In a question have stands before you, and yet goes to the end.|V otázce stojí have před you a yet jde na konec.
+make-do-build-order|1|The phrase is make friends with somebody.|Spojení je make friends with somebody.
+make-do-build-order|2|Time words such as tonight usually stand at the end.|Časové údaje jako tonight stojí obvykle na konci.
+make-do-build-order|3|First the person, then the thing.|Nejdřív osoba, potom věc.
+make-do-build-order|4|The question word comes first, then are.|Nejdřív tázací slovo, pak are.
+make-do-odd-circle|0|Good, harm and damage go together with one verb.|Good, harm a damage mají společné jedno sloveso.
+make-do-odd-circle|1|The phrase … fun of somebody means to laugh at a person.|Spojení … fun of somebody znamená posmívat se někomu.
+make-do-odd-circle|2|You try to build a meaning from the words.|Snažíš se ze slov poskládat význam.
+make-do-odd-circle|3|Hair, nails and make-up are a routine, not a new product.|Vlasy, nehty i make-up jsou rutina, ne nový výrobek.
+make-do-odd-circle|4|The phrase … the most of something means to use it as well as you can.|Spojení … the most of something znamená využít něco naplno.
+pperf-form-circle|0|The film was first, we came second.|Nejdřív začal film, my jsme přišli až potom.
+pperf-form-circle|1|Leaving the card happened before the moment in the shop.|Kartu jsem zapomněl dřív, než jsem byl v obchodě.
+pperf-form-circle|2|We look back from a moment in the past, not from now.|Díváme se zpátky z chvíle v minulosti, ne z dneška.
+pperf-form-circle|3|First the snow, then the white street.|Nejdřív sníh, potom bílá ulice.
+pperf-form-circle|4|Before that trip moves us behind a point in the past.|Before that trip nás posouvá za bod v minulosti.
+pperf-first-quiz|0|Had cooked is earlier than came.|Had cooked je dřív než came.
+pperf-first-quiz|1|Two past simple forms go one after the other.|Dva minulé prosté časy jdou po sobě.
+pperf-first-quiz|2|The train left first.|Vlak odjel jako první.
+pperf-first-quiz|3|Had driven is the reason, and the reason comes first.|Had driven je důvod a důvod přichází první.
+pperf-first-quiz|4|Before shows the order: they knew each other, then the wedding.|Before ukazuje pořadí: nejdřív se znali, pak byla svatba.
+pperf-gap-b1|0|They disappeared before we came.|Zmizela dřív, než jsme přišli.
+pperf-gap-b1|1|The photo came first, then the meeting.|Nejdřív fotka, potom setkání.
+pperf-gap-b1|2|Never stands between had and the third form.|Never stojí mezi had a třetím tvarem.
+pperf-gap-b1|3|The pancakes are the earlier event that explains the mess.|Palačinky jsou dřívější událost, která nepořádek vysvětluje.
+pperf-gap-b1|4|In a question had stands before the person.|V otázce stojí had před osobou.
+pperf-join-write|0|The rain is the earlier action.|Déšť je dřívější děj.
+pperf-join-write|1|The lost ticket came first and is the reason.|Ztracený lístek byl první a je to důvod.
+pperf-join-write|2|With when the past perfect shows that the food was gone before.|Po when ukazuje předminulý čas, že jídlo zmizelo už předtím.
+pperf-join-write|3|Before tells you the order, had makes it even clearer.|Before určuje pořadí, had ho ještě zvýrazní.
+pperf-join-write|4|The negative is hadn’t + third form.|Zápor je hadn’t + třetí tvar.
+pperf-mistakes-circle|0|By the time looks back from a moment in the past.|By the time se dívá zpátky z chvíle v minulosti.
+pperf-mistakes-circle|1|Two actions in their natural order need no step back.|Dva děje v přirozeném pořadí nepotřebují krok zpátky.
+pperf-mistakes-circle|2|Until that day looks back from a past moment.|Until that day se dívá zpátky z minulé chvíle.
+pperf-mistakes-circle|3|Sitting down was a moment earlier than the waiter.|Sedli jsme si chvilku předtím, než přišel číšník.
+pperf-mistakes-circle|4|A question about the time before a past point, with had before she.|Otázka na dobu před bodem v minulosti, had stojí před she.
+rel-people-things-circle|0|A man is a person.|Muž je osoba.
+rel-people-things-circle|1|A bus is a thing, and the word is the subject of goes.|Autobus je věc a slovo je podmět slovesa goes.
+rel-people-things-circle|2|The girl does the speaking.|Mluví ta dívka.
+rel-people-things-circle|3|A key is a thing. What never comes after a noun like this.|Klíč je věc. What po podstatném jméně takhle nestojí.
+rel-people-things-circle|4|People do the work, so we need the word for persons.|Pracují lidé, proto slovo pro osoby.
+rel-leave-out-quiz|0|We saw the film: it is the object, so which or that can disappear.|We saw the film: film je předmět, proto which nebo that může zmizet.
+rel-leave-out-quiz|1|The woman is the subject of called, so who must stay.|Žena je podmět slovesa called, proto who musí zůstat.
+rel-leave-out-quiz|2|The shoes are already named, so no extra them.|Boty už jsou pojmenované, žádné them navíc.
+rel-leave-out-quiz|3|The dog did the biting. A subject cannot disappear.|Kousnul pes. Podmět zmizet nemůže.
+rel-leave-out-quiz|4|We talk to somebody, and to stays at the end.|Mluvíme to somebody a to zůstane na konci.
+rel-join-write|0|She disappears, because who takes its place.|She zmizí, protože ho nahradí who.
+rel-join-write|1|There becomes a word for a place.|Z there se stane slovo pro místo.
+rel-join-write|2|His shows who the son belongs to. One word does the same job.|His ukazuje, čí je ten syn. Totéž udělá jedno slovo.
+rel-join-write|3|It disappears, because the linking word is the subject now.|It zmizí, protože podmětem je teď spojovací slovo.
+rel-join-write|4|The teacher is a person and does the helping.|Učitelka je osoba a pomáhala ona.
+rel-commas-quiz|0|Between commas we cannot use that.|Mezi čárkami nelze použít that.
+rel-commas-quiz|1|The word points back to the whole first part. In Czech it is “což”.|Slovo odkazuje na celou první část. Česky „což“.
+rel-commas-quiz|2|Commas mean the part in the middle is only extra.|Čárky znamenají, že prostřední část je jen navíc.
+rel-commas-quiz|3|We visited it: a thing, not a place word. And there are commas.|Navštívili jsme ho: potřebujeme věc, ne místo. A jsou tu čárky.
+rel-commas-quiz|4|After of we use the object form.|Po of se používá předmětný tvar.
+rel-build-order|0|The place comes first, then where and a normal sentence.|Nejdřív místo, pak where a běžná věta.
+rel-build-order|1|Who stands right after the person.|Who stojí hned za osobou.
+rel-build-order|2|The describing part stands in the middle, next to the book.|Popisná část stojí uprostřed, vedle knihy.
+rel-build-order|3|Whose is followed at once by the thing.|Za whose hned následuje ta věc.
+rel-build-order|4|Who joins people and make.|Who spojuje people a make.
+so-such-a-circle|0|There is a noun at the end: film.|Na konci je podstatné jméno: film.
+so-such-a-circle|1|After it stands only an adjective, no noun.|Následuje jen přídavné jméno, žádné podstatné.
+so-such-a-circle|2|People is plural, so there is no a.|People je množné číslo, proto bez a.
+so-such-a-circle|3|Fast tells us how he speaks. There is no noun.|Fast říká, jak mluví. Podstatné jméno tu není.
+so-such-a-circle|4|Weather has no a, because we cannot count it.|Weather nemá a, protože se nedá počítat.
+too-very-quiz|0|The second sentence shows a problem.|Druhá věta ukazuje problém.
+too-very-quiz|1|You are happy, so there is no problem.|Jsi spokojený, takže žádný problém.
+too-very-quiz|2|People can be counted.|Lidi se dají spočítat.
+too-very-quiz|3|Salt cannot be counted.|Sůl se počítat nedá.
+too-very-quiz|4|After the adjective comes to + verb: the tiredness stops me.|Po přídavném jméně následuje to + sloveso: únava mi v tom brání.
+enough-order|0|Enough stands after an adjective.|Enough stojí za přídavným jménem.
+enough-order|1|Enough stands before a noun.|Enough stojí před podstatným jménem.
+enough-order|2|Fast says how, and enough comes after it.|Fast říká jak a enough stojí za ním.
+enough-order|3|First too + adjective, then for + person, then to + verb.|Nejdřív too + přídavné jméno, pak for + osoba a to + sloveso.
+enough-order|4|Warm comes first, enough second.|Nejdřív warm, potom enough.
+so-that-gap|0|Only an adjective comes before that.|Před that je jen přídavné jméno.
+so-that-gap|1|A + adjective + noun follows.|Následuje a + přídavné + podstatné jméno.
+so-that-gap|2|The missing word stands after the adjective.|Chybějící slovo stojí za přídavným jménem.
+so-that-gap|3|To lift, without that, tells you it was a problem.|To lift bez that prozrazuje, že to byl problém.
+so-that-gap|4|Many, much, few and little take the short word, and that follows.|Many, much, few a little se pojí s krátkým slovem a následuje that.
+too-enough-write|0|Not old enough means the same as too young.|Not old enough znamená totéž co too young.
+too-enough-write|1|Too needs the opposite adjective.|Too potřebuje opačné přídavné jméno.
+too-enough-write|2|Enough comes after cool, and to drink stays.|Enough stojí za cool a to drink zůstává.
+too-enough-write|3|What is the opposite of strong?|Jaký je opak strong?
+too-enough-write|4|After so … that comes a whole sentence, here with can’t.|Po so … that následuje celá věta, tady s can’t.
+so-such-mix-circle|0|Work in this meaning cannot be counted.|Work se v tomhle významu nepočítá.
+so-such-mix-circle|1|Guests can be counted, and there were not many.|Hosty lze spočítat a nebylo jich moc.
+so-such-mix-circle|2|A lot is a noun phrase with a.|A lot je jmenné spojení s a.
+so-such-mix-circle|3|Think about the place of enough: before or after warm?|Přemýšlej, kde stojí enough: před warm, nebo za ním?
+so-such-mix-circle|4|We make too stronger with much, a lot or this word.|Too zesilujeme pomocí much, a lot nebo tohoto slova.
+wish-now-circle|0|It is not true now, so the verb steps back into the past.|Teď to není pravda, sloveso proto udělá krok do minulosti.
+wish-now-circle|1|It is cold now. The wish turns the fact around, one step back.|Teď zima je. Přání skutečnost otočí a posune o krok zpátky.
+wish-now-circle|2|She can’t play now. The past form of can is needed.|Teď hrát neumí. Potřebujeme minulý tvar od can.
+wish-now-circle|3|You live far away. Step back from live.|Bydlíš daleko. Udělej krok zpátky od live.
+wish-now-circle|4|We don’t know it. Use the second form.|Neznáme ji. Použij druhý tvar.
+wish-past-gap|0|The test is over, so the wish goes to had + third form.|Test už je za mnou, přání proto potřebuje had + třetí tvar.
+wish-past-gap|1|You said it, and now you are sorry: the negative of had.|Řekl jsi to a teď tě to mrzí: zápor od had.
+wish-past-gap|2|When it was cheap is in the past.|When it was cheap je minulost.
+wish-past-gap|3|If only works like I wish.|If only funguje jako I wish.
+wish-past-gap|4|The party is over and nothing can change.|Oslava už byla a nic se nedá změnit.
+wish-would-quiz|0|We want a change, and only the rain can make it.|Chceme změnu a tu může udělat jen déšť.
+wish-would-quiz|1|You keep doing it and it annoys me.|Děláš to pořád a mně to vadí.
+wish-would-quiz|2|We don’t use would about ourselves. Were is possible with I after wish.|Would o sobě nepoužíváme. Po wish může být s I tvar were.
+wish-would-quiz|3|They are loud now. One step back from aren’t.|Teď hluční jsou. Krok zpátky od aren’t.
+wish-would-quiz|4|Hope is about something possible, so the verb stays in the present.|Hope mluví o něčem možném, sloveso proto zůstává v přítomném čase.
+wish-rewrite-write|0|The fact is negative, so the wish is positive.|Skutečnost je záporná, přání je proto kladné.
+wish-rewrite-write|1|Can’t turns into the positive past form.|Z can’t se stane kladný minulý tvar.
+wish-rewrite-write|2|The meal is over: hadn’t + third form.|Jídlo je za mnou: hadn’t + třetí tvar.
+wish-rewrite-write|3|A past fact needs had + third form.|Minulá skutečnost potřebuje had + třetí tvar.
+wish-rewrite-write|4|The opposite of have to is don’t have to, one step back.|Opak od have to je don’t have to, o krok zpátky.
+wish-build-order|0|After wish the order is normal: person, then verb.|Po wish je běžný pořádek: osoba, pak sloveso.
+wish-build-order|1|If only opens the sentence.|If only stojí na začátku věty.
+wish-build-order|2|Didn’t have shows that he has many now.|Didn’t have ukazuje, že jich teď má hodně.
+wish-build-order|3|Had better is followed by the verb without to.|Po had better následuje sloveso bez to.
+wish-build-order|4|After it’s time we … the verb is in the past, but we mean now.|Po it’s time we … je sloveso v minulém čase, ale myslíme teď.
+wish-hope-circle|0|It is quite possible, and the verb feel is in the present.|Je to docela možné a sloveso feel je v přítomném čase.
+wish-hope-circle|1|Were shows that it is not true.|Were ukazuje, že to není pravda.
+wish-hope-circle|2|Have is in the present, and it can really happen.|Have je v přítomném čase a opravdu se to může stát.
+wish-hope-circle|3|Had known is a regret about the past.|Had known vyjadřuje lítost nad minulostí.
+wish-hope-circle|4|Us + a safe journey: words for a good wish to somebody.|Us + a safe journey: přání někomu.
+there-it-circle|0|You hear about the letter for the first time.|O dopisu slyšíš poprvé.
+there-it-circle|1|We already know which letter.|Už víme, který dopis.
+there-it-circle|2|New information, and more than one.|Nová informace a víc než jedna věc.
+there-it-circle|3|We speak about cafés that we already named.|Mluvíme o kavárnách, které už jsme zmínili.
+there-it-circle|4|You don’t know if one exists.|Nevíš, jestli tu nějaká je.
+there-answers-quiz|0|Repeat there, and use the full form at the end.|Zopakuj there a na konci použij plný tvar.
+there-answers-quiz|1|The question has are there, so the answer keeps both words.|V otázce je are there, odpověď obě slova zachová.
+there-answers-quiz|2|Milk cannot be counted, so the verb is singular.|Mléko se nepočítá, sloveso je proto v jednotném čísle.
+there-answers-quiz|3|Many people is plural and the concert is over.|Many people je množné číslo a koncert už byl.
+there-answers-quiz|4|We say how many exist.|Říkáme, kolik jich tam je.
+there-past-gap|0|One cinema, in the past.|Jedno kino, v minulosti.
+there-past-gap|1|Two, and last week.|Dvě a minulý týden.
+there-past-gap|2|Next Friday is in the future.|Next Friday je budoucnost.
+there-past-gap|3|Snow cannot be counted, so it is singular.|Sníh se nepočítá, je to proto jednotné číslo.
+there-past-gap|4|Look at the noun: children is plural.|Podívej se na podstatné jméno: children je množné číslo.
+there-order|0|English says first that something is there, and only then where.|Angličtina nejdřív řekne, že tam něco je, a až potom kde.
+there-order|1|In a question are goes before there.|V otázce stojí are před there.
+there-order|2|Any goes with the noun, left goes to the end.|Any patří k podstatnému jménu, left na konec.
+there-order|3|How many + noun, then the question order.|How many + podstatné jméno, potom pořádek otázky.
+there-order|4|No stands before the noun, and the verb is positive.|No stojí před podstatným jménem a sloveso je kladné.
+there-fix-write|0|English starts with there, and the place goes to the end.|Angličtina začíná there a místo jde na konec.
+there-fix-write|1|Five people is plural, even when Czech says “je”.|Five people je množné číslo, i když česky říkáme „je“.
+there-fix-write|2|A shows that it is one thing.|A ukazuje, že jde o jednu věc.
+there-fix-write|3|We say that something exists, so it is the wrong start.|Říkáme, že něco existuje, it je proto špatný začátek.
+there-fix-write|4|Shops is plural.|Shops je množné číslo.
+there-some-any-gap|0|The verb is already negative.|Sloveso už je v záporu.
+there-some-any-gap|1|A positive sentence, and milk cannot be counted.|Kladná věta a mléko se nepočítá.
+there-some-any-gap|2|One thing that we can count.|Jedna věc, kterou můžeme spočítat.
+there-some-any-gap|3|The verb is positive, but the meaning is negative.|Sloveso je kladné, ale význam záporný.
+there-some-any-gap|4|It is a question with a plural noun.|Je to otázka s množným číslem.
+cause-who-quiz|0|Had + thing + third form means that you paid or asked for it.|Had + věc + třetí tvar znamená, že sis to nechal udělat.
+cause-who-quiz|1|Here had stands next to the third form: past perfect.|Tady stojí had hned u třetího tvaru: předminulý čas.
+cause-who-quiz|2|Is having means the work is going on now.|Is having znamená, že práce probíhá teď.
+cause-who-quiz|3|There is no have, and own means without help.|Není tu have a own znamená bez pomoci.
+cause-who-quiz|4|Have + the roof + repaired: the work is for somebody else.|Have + the roof + repaired: práci udělá někdo jiný.
+cause-form-circle|0|After the thing comes the third form.|Za věcí následuje třetí tvar.
+cause-form-circle|1|The structure starts with the verb have.|Vazba začíná slovesem have.
+cause-form-circle|2|After do comes the base form.|Po do následuje základní tvar.
+cause-form-circle|3|The phone does not repair anything. It gets repaired.|Telefon nic neopravuje. Je opravován.
+cause-form-circle|4|Have is a full verb here, so the negative needs did.|Have je tu plnovýznamové sloveso, zápor proto potřebuje did.
+cause-order-b1|0|Have, then the teeth, then checked.|Have, potom zuby, potom checked.
+cause-order-b1|1|Did starts the question, and have stays in the base form.|Otázku začíná did a have zůstává v základním tvaru.
+cause-order-b1|2|Put in stays together at the end.|Put in zůstane pohromadě na konci.
+cause-order-b1|3|After wants to comes have.|Po wants to následuje have.
+cause-order-b1|4|At belongs to look and stays at the end.|At patří k look a zůstává na konci.
+cause-tenses-gap|0|Every spring is a habit.|Every spring je zvyk.
+cause-tenses-gap|1|Yesterday needs the past form.|Yesterday chce minulý tvar.
+cause-tenses-gap|2|After are, for something going on now, we need -ing.|Po are potřebujeme pro probíhající děj -ing.
+cause-tenses-gap|3|After will comes the base form.|Po will následuje základní tvar.
+cause-tenses-gap|4|After has we need the third form of have.|Po has potřebujeme třetí tvar od have.
+cause-rewrite-write|0|Checked moves behind the car, and had carries the past.|Checked se přesune za auto a minulost nese had.
+cause-rewrite-write|1|Is painting becomes are having … painted.|Z is painting se stane are having … painted.
+cause-rewrite-write|2|Will stays, and made goes to the end.|Will zůstává a made jde na konec.
+cause-rewrite-write|3|The third form of take, with out behind it.|Třetí tvar od take a za ním out.
+cause-rewrite-write|4|A habit stays in the present: have.|Zvyk zůstává v přítomném čase: have.
+cause-bad-luck-circle|0|He did not ask for it, but the form is the same: third form.|Nežádal o to, ale tvar je stejný: třetí tvar.
+cause-bad-luck-circle|1|Last night puts it in the past.|Last night to posouvá do minulosti.
+cause-bad-luck-circle|2|Get works like have here, with the third form.|Get tu funguje jako have, s třetím tvarem.
+cause-bad-luck-circle|3|Nobody would pay for this.|Za tohle by nikdo neplatil.
+cause-bad-luck-circle|4|In everyday English this verb can replace have.|V běžné angličtině může tohle sloveso nahradit have.
+used-form-circle|0|A positive sentence about the past keeps the -d.|Kladná věta o minulosti si nechává -d.
+used-form-circle|1|Did already carries the past.|Minulost už nese did.
+used-form-circle|2|After didn’t the verb goes back to the base form.|Po didn’t se sloveso vrací do základního tvaru.
+used-form-circle|3|Used to is followed by the base form.|Po used to následuje základní tvar.
+used-form-circle|4|It was true before and is not true now.|Dřív to platilo, teď už ne.
+used-questions-order|0|Question word, did, person, use to.|Tázací slovo, did, osoba, use to.
+used-questions-order|1|Used to stands before the verb.|Used to stojí před slovesem.
+used-questions-order|2|Didn’t comes before use to.|Didn’t stojí před use to.
+used-questions-order|3|The question of there used to be starts with did.|Otázka od there used to be začíná did.
+used-questions-order|4|How often comes at the end.|Údaj, jak často, stojí na konci.
+used-now-write|0|It was true for some time and it is over.|Nějakou dobu to platilo a už neplatí.
+used-now-write|1|Before she did tells you which form: positive.|Before she did prozrazuje tvar: kladný.
+used-now-write|2|Before he didn’t: the negative with didn’t.|Before he didn’t: zápor s didn’t.
+used-now-write|3|Was turns into used to be.|Z was se stane used to be.
+used-now-write|4|After did there is no -d.|Po did není -d.
+used-be-get-gap|0|I’m used to means it is normal for me, and -ing follows.|I’m used to znamená, že je to pro mě normální, a následuje -ing.
+used-be-get-gap|1|There is no am before used, so the base form follows.|Před used není am, proto následuje základní tvar.
+used-be-get-gap|2|Get used to is about becoming comfortable with something.|Get used to znamená zvykat si na něco.
+used-be-get-gap|3|Are … used to + -ing: it feels strange to us.|Are … used to + -ing: je to pro nás nezvyk.
+used-be-get-gap|4|To is a preposition here.|To je tu předložka.
+used-meaning-quiz|0|Used to is only about the past.|Used to je jen o minulosti.
+used-meaning-quiz|1|I’m before used changes the meaning: a habit in my head, now.|I’m před used mění význam: zvykl jsem si, platí to teď.
+used-meaning-quiz|2|Is getting shows a change that is going on.|Is getting ukazuje změnu, která právě probíhá.
+used-meaning-quiz|3|A thing + is used to + verb tells what it is for.|Věc + is used to + sloveso říká, k čemu slouží.
+used-meaning-quiz|4|The negative is about the past, so now it is different.|Zápor se týká minulosti, teď je to jinak.
+used-or-past-circle|0|Once is one single event.|Once je jedna jediná událost.
+used-or-past-circle|1|It was repeated, and it is over.|Opakovalo se to a už je to pryč.
+used-or-past-circle|2|Last week, one time.|Minulý týden, jednou.
+used-or-past-circle|3|A habit of the past that has changed.|Zvyk z minulosti, který se změnil.
+used-or-past-circle|4|With for three years, a closed length of time, we use the simple past.|S údajem for three years, tedy s uzavřenou dobou, používáme minulý čas prostý.
+used-fix-write|0|After am used to we need -ing.|Po am used to potřebujeme -ing.
+used-fix-write|1|One sign of the past is enough, and did has it.|Jedna značka minulosti stačí a tu má did.
+used-fix-write|2|The sentence is about the past and has no did.|Věta je o minulosti a nemá did.
+used-fix-write|3|Get used to + noun or -ing.|Get used to + podstatné jméno nebo -ing.
+used-fix-write|4|But now shows that the first part is over. No is is needed.|But now ukazuje, že první část skončila. Žádné is.
+say-tell-person-quiz|0|Me comes at once, without to.|Hned následuje me, bez to.
+say-tell-person-quiz|1|No person is named, only the words.|Není tu osoba, jen slova.
+say-tell-person-quiz|2|Us + a story.|Us + a story.
+say-tell-person-quiz|3|On the phone we ask for a person with … to.|V telefonu žádáme o někoho pomocí … to.
+say-tell-person-quiz|4|That follows directly, no person.|Hned následuje that, bez osoby.
+say-tell-phrases-gap|0|The truth, a lie, a joke and a story share one verb.|Pravda, lež, vtip a příběh mají jedno sloveso.
+say-tell-phrases-gap|1|Hello, sorry and thank you are exact words.|Hello, sorry a thank you jsou přesná slova.
+say-tell-phrases-gap|2|A language is an ability.|Jazyk je schopnost.
+say-tell-phrases-gap|3|A conversation, with about.|Rozhovor, s about.
+say-tell-phrases-gap|4|The phrase … the time means to read a clock.|Spojení … the time znamená znát hodiny.
+say-tell-order|0|Tell, the person, the thing.|Tell, osoba, věc.
+say-tell-order|1|After say the thing comes first, then to and the person.|Po say je nejdřív věc, pak to a osoba.
+say-tell-order|2|Never stands before the verb.|Never stojí před slovesem.
+say-tell-order|3|Nobody is already negative, so the verb is positive.|Nobody už je zápor, sloveso je proto kladné.
+say-tell-order|4|More slowly describes how, and comes after the verb.|More slowly říká jak a stojí za slovesem.
+say-tell-fix-b1-write|0|Me stands directly behind the verb.|Me stojí hned za slovesem.
+say-tell-fix-b1-write|1|There is no person before that.|Před that není osoba.
+say-tell-fix-b1-write|2|A language needs another verb.|Jazyk potřebuje jiné sloveso.
+say-tell-fix-b1-write|3|Lies go with the same verb as the truth.|Lies se pojí se stejným slovesem jako the truth.
+say-tell-fix-b1-write|4|The first say is right. The second one has a person after it.|První say je správně. Za druhým stojí osoba.
+say-tell-order-circle|0|An order: verb + person + to. No to before the person.|Pokyn: sloveso + osoba + to. Před osobou není to.
+say-tell-order-circle|1|Not stands before to.|Not stojí před to.
+say-tell-order-circle|2|Say needs a small word before the person.|Say potřebuje před osobou malé slovo.
+say-tell-order-circle|3|A long conversation, with nothing after it.|Dlouhý rozhovor, za slovesem nic nestojí.
+say-tell-order-circle|4|For signs and texts English uses the verb for exact words.|U cedulí a textů používá angličtina sloveso pro přesná slova.
+say-tell-quiz-b2|0|A fixed phrase, like strictly … or honestly …|Ustálené spojení, stejně jako strictly … nebo honestly …
+say-tell-quiz-b2|1|Here the verb means to see or recognise.|Sloveso tu znamená poznat.
+say-tell-quiz-b2|2|The phrase means that it is obvious.|Fráze znamená, že je to jasné.
+say-tell-quiz-b2|3|Business, politics and sport can follow this verb without about.|Business, politics a sport můžou za tímhle slovesem stát bez about.
+say-tell-quiz-b2|4|One person in front of many people.|Jeden člověk před mnoha lidmi.
+ff-people-circle|0|The look-alike word means that somebody understands your problems.|Podobné slovo znamená, že někdo chápe tvoje potíže.
+ff-people-circle|1|The look-alike word cooks in a restaurant.|Podobné slovo vaří v restauraci.
+ff-people-circle|2|The look-alike word means shy, worried about what others think.|Podobné slovo znamená nesvůj, s obavami, co si myslí ostatní.
+ff-people-circle|3|The look-alike word is a hall for sport.|Podobné slovo je tělocvična.
+ff-people-circle|4|You need courage. One word is shouted after a concert, one means short.|Potřebuješ odvahu. Jedno slovo se volá po koncertě, jedno znamená stručný.
+ff-things-quiz|0|To preserve means to keep something as it is.|To preserve znamená uchovat něco, jak to je.
+ff-things-quiz|1|It is an Italian dish, not something from a tube.|Je to italské jídlo, ne něco z tuby.
+ff-things-quiz|2|The Czech “fabrika” is a factory in English.|Česká „fabrika“ je anglicky factory.
+ff-things-quiz|3|From the doctor you get a prescription, in a shop a receipt.|Od doktora dostaneš prescription, v obchodě receipt.
+ff-things-quiz|4|A concept is an idea. A first version of a text is a draft.|Concept je pojem, představa. První verze textu je draft.
+ff-say-right-gap|0|Actual means real. For now we need another word.|Actual znamená skutečný. Pro „teď“ potřebujeme jiné slovo.
+ff-say-right-gap|1|Eventually means in the end. For something possible English uses this phrase.|Eventually znamená nakonec. Pro možnost má angličtina tohle spojení.
+ff-say-right-gap|2|Fabric is a material.|Fabric je látka.
+ff-say-right-gap|3|The lesson makes you sleepy: -ing.|Z hodiny jsi ospalý: -ing.
+ff-say-right-gap|4|A recipe is for cooking.|Recipe je na vaření.
+ff-actually-order|0|Actually means in fact, not now. It stands before the verb.|Actually znamená vlastně, ne aktuálně. Stojí před slovesem.
+ff-actually-order|1|Eventually means in the end, not perhaps.|Eventually znamená nakonec, ne případně.
+ff-actually-order|2|Sensible means reasonable. Citlivý is sensitive.|Sensible je rozumný. Citlivý je sensitive.
+ff-actually-order|3|Control means to have power over something. To look if it is right is to check.|Control znamená mít nad něčím moc. Kontrolovat je check.
+ff-actually-order|4|A chef cooks. The person who leads you is a boss.|Chef vaří. Kdo tě vede, je boss.
+ff-swap-write|0|You look if they are right. You do not have power over them.|Díváš se, jestli jsou správně. Nemáš nad nimi moc.
+ff-swap-write|1|A warehouse is a building where goods are stored.|Warehouse je sklad.
+ff-swap-write|2|The skin feels a lot. It is not wise.|Pokožka hodně cítí. Není rozumná.
+ff-swap-write|3|This paper is for the pharmacy, not for the kitchen.|Tenhle papír je do lékárny, ne do kuchyně.
+ff-swap-write|4|In a gymnasium people exercise.|V gymnasium se cvičí.
+ff-meaning-b2-quiz|0|It tells about the end of the waiting.|Mluví o konci čekání.
+ff-meaning-b2-quiz|1|A person with sympathy feels sorry for you.|Kdo má sympathy, má s tebou soucit.
+ff-meaning-b2-quiz|2|Actual is the opposite of planned or expected.|Actual je opak plánovaného nebo očekávaného.
+ff-meaning-b2-quiz|3|In English the word is quite an insult: weak, useless.|V angličtině je to slovo dost urážlivé: slabý, ubohý.
+ff-meaning-b2-quiz|4|As a noun it is a long book, but here it describes way.|Jako podstatné jméno je to román, ale tady popisuje way.
 listen-interview-a2|0|You hear: “The café is next to my bus stop.”|Uslyšíš, že kavárna je vedle její zastávky.
 listen-interview-a2|1|You hear: “Last summer I worked in an ice cream shop.”|Uslyšíš „in an ice cream shop“.
 listen-interview-a2|2|Martin asks: “How long did you work there?” She says: “Two months.”|Na otázku „How long“ odpoví „Two months“.
@@ -214,3 +506,52 @@ listen-lost-tourist-b1|2|He asks about cash. She says: “No, I’m afraid they 
 listen-lost-tourist-b1|3|You hear: “I left my card at the hotel.”|Uslyšíš, že ji nechal v hotelu.
 listen-lost-tourist-b1|4|You hear: “there is a green door and a small bakery next to it”.|Uslyšíš o zelených dveřích a malé pekárně.
 listen-lost-tourist-b1|5|You hear: “I’m standing in front of it, aren’t I?” “You are.”|Uslyšíš, že stojí přímo před hotelem.
+listen-mess-a2|0|You hear: “Mum is coming home in an hour!”|Uslyšíš „in an hour“.
+listen-mess-a2|1|Dan says to Lukas: “You do the washing-up.”|Dan říká Lukasovi, ať umyje nádobí.
+listen-mess-a2|2|You hear: “You made pancakes at midnight.”|Uslyšíš, že dělal palačinky.
+listen-mess-a2|3|You hear: “Mum’s white shirt is pink now.”|Uslyšíš, že je teď růžová.
+listen-mess-a2|4|You hear: “Hello, is that the bakery?”|Uslyšíš, že Lukas volá do pekárny.
+listen-wedding-photo-b1|0|You hear: “The woman who is standing in the middle is my cousin Emma.”|Uslyšíš „my cousin Emma“.
+listen-wedding-photo-b1|1|You hear: “the man whose tie is on fire”.|Uslyšíš, že mu hořela kravata.
+listen-wedding-photo-b1|2|You hear: “The boy who is holding the orange juice saved him.”|Uslyšíš, že ho zachránil chlapec s pomerančovým džusem.
+listen-wedding-photo-b1|3|You hear: “She’s the one who gave them the candle.”|Uslyšíš, že jim dala tu svíčku.
+listen-wedding-photo-b1|4|You hear: “In the hotel where Emma and Ben first met.”|Uslyšíš, že se tam poprvé potkali.
+listen-camping-b1|0|You hear: “It was such a small tent that my feet were outside all night.”|Uslyšíš, že byl tak malý, že jí nohy trčely ven.
+listen-camping-b1|1|You hear: “it was so cold that I slept in my coat”.|Uslyšíš, že spala v kabátě.
+listen-camping-b1|2|You hear: “the water was too cold to swim”.|Uslyšíš, že voda byla moc studená.
+listen-camping-b1|3|You hear: “The queue was so long that I took a book with me.”|Uslyšíš, že si vzala knihu.
+listen-camping-b1|4|You hear: “It took the sausages and left the salad.”|Uslyšíš, že vzala párky a nechala salát.
+listen-camping-b1|5|You hear: “Maybe next year. But with a bigger tent.”|Uslyšíš „Maybe next year“.
+listen-village-b2|0|You hear: “the internet has stopped again”.|Uslyšíš, že zase nejde internet.
+listen-village-b2|1|You hear: “I wish he would sleep until seven, just once.” She means the cockerel next door.|Přeje si, aby kohout od sousedů aspoň jednou spal do sedmi.
+listen-village-b2|2|You hear: “I wish I had asked more questions before we bought the house.”|Uslyšíš, že se měl před koupí víc ptát.
+listen-village-b2|3|You hear: “if only you hadn’t sold the second car!” So he sold it.|Uslyšíš „if only you hadn’t sold…“, takže ho prodal.
+listen-village-b2|4|She asks if he wishes they had stayed. He says: “No.”|Na otázku, jestli lituje, že nezůstali, odpoví „No“.
+listen-village-b2|5|You hear: “Then I could go to work even in the snow!”|Uslyšíš, že by se dostala do práce i ve sněhu.
+listen-new-flat-a2|0|You hear: “There are two rooms and a bathroom.”|Uslyšíš „two rooms and a bathroom“.
+listen-new-flat-a2|1|You hear: “there is a cooker in the hall”.|Uslyšíš, že sporák je v předsíni.
+listen-new-flat-a2|2|You hear: “there’s a big park behind the house”.|Uslyšíš, že za domem je velký park.
+listen-new-flat-a2|3|You hear: “There’s a bed, a table and one chair.” Before, there were two.|Uslyšíš „one chair“. Dřív byly dvě.
+listen-new-flat-a2|4|You hear: “there is a hole in the floor” and “There’s a carpet on it!”|Uslyšíš, že je v podlaze díra a na ní koberec.
+listen-renovation-b1|0|You hear: “We’ve been washing in the kitchen for a month.”|Uslyšíš, že se měsíc myjí v kuchyni.
+listen-renovation-b1|1|You hear: “I had my bathroom done in a week!”|Uslyšíš „in a week“.
+listen-renovation-b1|2|You hear: “the plumber broke a pipe, so the neighbours had their ceiling painted”.|Uslyšíš, že instalatér prorazil trubku.
+listen-renovation-b1|3|You hear: “It was a bath for dogs, Julie.”|Uslyšíš, že to byla vana pro psy.
+listen-renovation-b1|4|You hear: “I’ll have it put up.” That means another person does it.|Uslyšíš „I’ll have it put up“, takže to udělá někdo jiný.
+listen-grandma-b1|0|You hear: “We used to play by the river until it was dark.”|Uslyšíš „by the river“.
+listen-grandma-b1|1|You hear: “She used to open the window and shout.”|Uslyšíš, že otevřela okno a křičela.
+listen-grandma-b1|2|You hear: “My father used to go to work on a horse.”|Uslyšíš, že jezdil na koni.
+listen-grandma-b1|3|You hear: “The first time I sat in one, I was sick.”|Uslyšíš, že jí bylo špatně.
+listen-grandma-b1|4|You hear: “In winter we used to go on skis.”|Uslyšíš, že jezdili na lyžích.
+listen-grandma-b1|5|You hear: “It’s my turn in the game.”|Uslyšíš, že je ve hře na řadě.
+listen-secret-recipe-b1|0|You hear: “I said there was chocolate in it.”|Uslyšíš, že jí řekla o čokoládě.
+listen-secret-recipe-b1|1|You hear: “She even spoke to a cook on the radio.”|Uslyšíš, že mluvila s kuchařem v rádiu.
+listen-secret-recipe-b1|2|You hear: “your mother can’t keep a secret”.|Uslyšíš, že maminka neumí udržet tajemství.
+listen-secret-recipe-b1|3|You hear: “The next morning all my carrots were gone.”|Uslyšíš, že druhý den ráno byly pryč.
+listen-secret-recipe-b1|4|You hear: “I buy it in a shop.”|Uslyšíš, že polévku kupuje v obchodě.
+listen-chef-b1|0|You hear: “How is your new job in the bank, Radek?”|Uslyšíš, že má novou práci v bance.
+listen-chef-b1|1|You hear: “I mean the woman who leads our team.”|Uslyšíš, že myslí ženu, která vede jejich tým.
+listen-chef-b1|2|You hear: “Sympathetic is when you’re sad and somebody understands you.”|Uslyšíš, že sympathetic je člověk, který má pochopení, když je ti smutno.
+listen-chef-b1|3|You hear: “In the end, yes, she did!”|Uslyšíš, že nakonec ano.
+listen-chef-b1|4|You hear: “She checks your work.”|Uslyšíš, že kontroluje jeho práci.
+listen-chef-b1|5|He asked for bread without preservatives, and Beth says: “That one was perfect.”|Chtěl chleba bez konzervantů a Beth řekne „That one was perfect“.
