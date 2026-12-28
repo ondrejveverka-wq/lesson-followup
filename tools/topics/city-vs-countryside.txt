@@ -1,0 +1,54 @@
+topic: City vs Countryside
+title: Fresh air or fast trams? How to compare two places
+lead: Where is life better, in a city or in a village? It is a favourite question at exams and at dinner. You need about ten words, a comparative and one honest reason. ~ Kde se žije líp, ve městě, nebo na vesnici? Oblíbená otázka u zkoušek i u večeře. Potřebuješ asi deset slov, druhý stupeň a jeden upřímný důvod.
+ws: quiet, quieter; noisy, noisier; peaceful, more peaceful; good, better. Then say than.
+wg: Life in a village is ___ (slow) than in a city. | slower | A2
+wg: I live in the ___, near a forest. | countryside | A2
+wg: There is ___ traffic in a village. | less | B1
+wg: There are ___ shops in a village. | fewer | B1
+wg: The city is more expensive ___ the village. | than | A2
+wg: The air is ___ (good) in the mountains. | better | A2
+wg: Prague is the ___ (big) city in Czechia. | biggest | A2
+wg: Life in the village is much ___ peaceful. | more | A2
+wg: Many people ___ to work by train every day. | commute | B1
+wg: On the other ___, you need a car for everything. | hand | B1
+wg: We went by public ___, because parking is difficult. | transport | B1
+wg: The road is ___ (noisy) in the morning than at night. | noisier | B1
+see: Comparatives and superlatives; Rooms, things and furniture; Speaking prompts
+src: Cambridge Dictionary, Cambridge Grammar, Oxford Learner’s Dictionaries
+## The words || Slovíčka
+| City | Countryside
+| **public transport** ~ hromadná doprava | **fresh air** ~ čerstvý vzduch
+| **traffic** ~ provoz | **peace and quiet** ~ klid
+| **nightlife** ~ noční život | **wildlife** ~ divoká zvířata a příroda
+| **shopping centres** ~ nákupní centra | **fields and forests** ~ pole a lesy
+| **crowds** ~ davy | **neighbours you know** ~ sousedé, které znáš
+A **city** is large and important, a **town** is smaller, and a **village** is the smallest. Czech has město for the first two. ~ City je velké město, town menší a village vesnice. Čeština má pro první dvě jen slovo město.
+Sort them: [[city-country-sort|City or countryside?]] ~ Roztřiď si je.
+## Compare them || Porovnej je
+| Adjective | Comparative | Example
+| **short word** ~ krátké | cheap, cheaper | Rent is cheaper in a village.
+| **ends in -y** ~ končí na -y | noisy, noisier | The city is noisier.
+| **longer word** ~ delší | peaceful, more peaceful | The countryside is more peaceful.
+| **different word** ~ nepravidelné | good, better; bad, worse | The air is better there.
+Use **much** to make it stronger: The city is **much** noisier. Never “more noisier”. ~ Zesílíš to slovem much: much noisier. Nikdy ne more noisier.
+Practise: [[city-gap|City or countryside: fill the gap]]. ~ Procvič si to.
+## Less, fewer, more || Méně a více
+| Word | With | Example
+| **less** ~ méně | things you can’t count | less traffic, less noise, less stress
+| **fewer** ~ méně | things you can count | fewer shops, fewer people
+| **more** ~ více | both | more jobs, more space
+## Give both sides || Řekni obě strany
+> Petra: I’d never live in a village. It’s boring. ~ Na vesnici bych nikdy nežila. Je to nuda.
+> Karel: I see what you mean, but it’s much quieter. I sleep better. ~ Chápu, ale je tam mnohem větší klid. Líp se mi spí.
+> Petra: Maybe. On the other hand, you need a car for everything. ~ Možná. Na druhou stranu na všechno potřebuješ auto.
+> Karel: That’s true. ~ To je pravda.
+A good answer has three parts: your choice, a reason, and one thing that is better on the other side. ~ Dobrá odpověď má tři části: co si vybíráš, proč, a jednu věc, která je lepší na druhé straně.
+Choose the right form: [[city-quiz|City or countryside: comparing]]. ~ Vyber správný tvar.
+! I like to be in the nature. → I like being in the countryside. / I love nature. ~ Nature je bez the a „v přírodě“ je většinou in the countryside nebo outdoors.
+! The city is more big. → The city is bigger. ~ Krátké přídavné jméno dostane -er.
+! There are less people. → There are fewer people. ~ Lidi počítáš, proto fewer. Less people uslyšíš často, ale v testu piš fewer.
+! It is better then in Prague. → It is better than in Prague. ~ Než = than. Then = potom.
+? What is the difference between the country and the countryside? || “In the country” and “in the countryside” both mean outside towns. But “a country” is also a state such as France, so “countryside” is clearer. ~ Jaký je rozdíl mezi the country a the countryside? || Obojí znamená „na venkově“. „A country“ je ale taky stát, třeba Francie, takže countryside je jasnější.
+? Quieter or more quiet? || Quieter is the usual form. ~ Quieter, nebo more quiet? || Běžný tvar je quieter.
+? What does “commute” mean? || To travel regularly between home and work: I commute to Brno every day. The person is a commuter. ~ Co znamená „commute“? || Pravidelně dojíždět do práce: I commute to Brno every day. Ten, kdo dojíždí, je commuter.

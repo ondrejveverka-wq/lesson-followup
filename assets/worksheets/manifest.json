@@ -182,5 +182,53 @@
  "At the doctor and in hospital": {
   "file": "at-the-doctor-and-in-hospital-worksheet.png",
   "level": "A1 to B1"
+ },
+ "Accounting": {
+  "file": "accounting-worksheet.png",
+  "level": "A2 to B2"
+ },
+ "Christmas toast: say a few words": {
+  "file": "christmas-toast-say-a-few-words-worksheet.png",
+  "level": "A2"
+ },
+ "Countries & Nationalities": {
+  "file": "countries-nationalities-worksheet.png",
+  "level": "A1 to B1"
+ },
+ "Describe the Job": {
+  "file": "describe-the-job-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Family Trees": {
+  "file": "family-trees-worksheet.png",
+  "level": "A1 to A2"
+ },
+ "Rankings: first, second, third": {
+  "file": "rankings-first-second-third-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Rooms, things and furniture": {
+  "file": "rooms-things-and-furniture-worksheet.png",
+  "level": "A1 to B1"
+ },
+ "The UK and British English": {
+  "file": "the-uk-and-british-english-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Vacation Series": {
+  "file": "vacation-series-worksheet.png",
+  "level": "A2"
+ },
+ "Wedding": {
+  "file": "wedding-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "City vs Countryside": {
+  "file": "city-vs-countryside-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Speaking prompts": {
+  "file": "speaking-prompts-worksheet.png",
+  "level": "A2 to B1"
  }
 }

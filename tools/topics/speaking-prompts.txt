@@ -1,0 +1,64 @@
+topic: Speaking prompts
+title: What to say when you have nothing to say
+lead: The question is easy, you know the words, and still you stop after one sentence. You don’t need more grammar. You need a plan for the next three sentences. ~ Otázka je lehká, slova znáš, a stejně skončíš po jedné větě. Nepotřebuješ víc gramatiky. Potřebuješ plán na další tři věty.
+ws: Answer, give a reason, give an example. I prefer the city, because I don’t drive. Last week I took the tram everywhere.
+wg: ___ my opinion, phones at school are a bad idea. | In | B1
+wg: That’s a good question. Let me ___. | think | A2
+wg: It ___ on the weather. | depends | B1
+wg: In the photo, a man ___ (sit) on a bench. | is sitting | A2
+wg: I agree ___ you. | with | A2
+wg: Sorry, could you ___ that again? | say | A2
+wg: I’m not ___, but I think it’s too expensive. | sure | A2
+wg: I like my job. What ___ you? | about | A2
+wg: It’s a thing you ___ to open a bottle. | use | A2
+wg: We missed the bus, so we ___ (walk) home. | walked | A2
+wg: She might ___ a student. | be | B1
+wg: I’d ___ work from home than in an office. | rather | B1
+see: Small talk: start, keep going, finish; C1 Speaking: Linking & Interaction; The Great Classroom Debate
+src: Cambridge Dictionary, Cambridge Grammar, British Council LearnEnglish, Cambridge English
+## Answer, reason, example || Odpověď, důvod, příklad
+| Step | Example
+| **1 Answer** ~ odpověz | I’d rather work from home.
+| **2 Reason** ~ řekni proč | It’s quieter, so I get more done.
+| **3 Example** ~ dej příklad | Last Friday I finished a whole report before lunch.
+| **4 Give it back** ~ vrať otázku | What about you?
+It works for almost every question, from A2 to C1. Only the sentences get longer. ~ Funguje to skoro na každou otázku od A2 po C1. Jen věty jsou delší.
+Start here: [[speak-everyday-a2|Everyday questions]]. ~ Začni tady.
+## Win some time || Získej čas
+| You need | Say
+| **a moment to think** ~ chvilku na rozmyšlenou | That’s a good question. Let me think.
+| **to hear it again** ~ slyšet to znovu | Sorry, could you say that again?
+| **a word you don’t know** ~ slovo, které neznáš | I don’t know the word, but it’s a thing you use to open a bottle.
+| **to correct yourself** ~ opravit se | I mean, last year, not last week.
+Describing a word you don’t know is better than stopping, because the conversation goes on. ~ Opsat neznámé slovo je lepší než zmlknout, protože hovor běží dál.
+## Give your opinion || Řekni svůj názor
+| Weak to strong | Example
+| **maybe** ~ možná | I’m not sure, but I think it’s too expensive.
+| **normal** ~ běžně | I think… / In my opinion, …
+| **strong** ~ silně | I really believe… / I’m sure that…
+| **it depends** ~ záleží | It depends on the price.
+> Teacher: Should children have a phone at school? ~ Mají mít děti ve škole telefon?
+> You: It depends on their age. I think small children don’t need one. ~ Záleží na věku. Myslím, že malé děti ho nepotřebují.
+> Teacher: Why not? ~ Proč ne?
+> You: Because they talk to each other more without it. My son’s class has no phones, and they play football at every break. ~ Protože si bez něj víc povídají. V synově třídě telefony nemají a o každé přestávce hrají fotbal.
+Your turn: [[speak-opinions-b1|Give your opinion]]. ~ Teď ty.
+## Tell a story || Vyprávěj příběh
+Say when and where, then what happened, then how it ended. Use the past simple for the events: We **missed** the bus, so we **walked**. ~ Řekni kdy a kde, co se stalo a jak to skončilo. Události jsou v past simple.
+Try one: [[speak-stories-b1|Tell a short story]]. ~ Zkus jeden.
+## Describe a photo || Popiš fotku
+| Say | Example
+| **the whole picture** ~ celek | The photo shows a busy street.
+| **where** ~ kde | On the left… / In the background… / In front of the shop…
+| **what they are doing** ~ co dělají | A woman is waiting for a bus.
+| **a guess** ~ odhad | She might be a student. It looks cold.
+Use the present continuous for the actions: He **is reading**. ~ Pro činnosti použij present continuous.
+Look and talk: [[photo-describe-speak|Describe the photo]]. ~ Dívej se a mluv.
+## Practise alone || Trénuj sám nebo sama
+Record one minute on your phone. Listen once, choose one thing to improve, and say it again. The second try is usually smoother. ~ Nahraj si minutu na telefon. Jednou si ji poslechni, vyber jednu věc ke zlepšení a řekni to znovu. Druhý pokus bývá plynulejší.
+! According to me, it is expensive. → In my opinion, it’s expensive. / I think it’s expensive. ~ According to používáme o někom jiném: according to my doctor.
+! I am agree with you. → I agree with you. ~ Agree je sloveso, bez am.
+! It depends of the weather. → It depends on the weather. ~ Záleží na = depends on.
+! On the photo I see a man. → In the photo there is a man. ~ Na fotce = in the photo.
+? What if I make a mistake while I’m speaking? || Go on. If you notice it, correct it in one word and continue. People follow your idea, not every ending. ~ Co když při mluvení udělám chybu? || Mluv dál. Když si chyby všimneš, oprav ji jedním slovem a pokračuj. Lidé sledují myšlenku, ne každou koncovku.
+? Is it bad to say “well” and “you know”? || No. Native speakers use them all the time to get a second to think. Just don’t put one in every sentence. ~ Vadí říkat „well“ a „you know“? || Ne. Rodilí mluvčí je používají pořád, aby získali vteřinu na přemýšlení. Jen je nedávej do každé věty.
+? How long should an answer be? || In normal conversation, two or three sentences and a question back. In an exam, keep talking until the examiner stops you or asks the next question. ~ Jak dlouhá má být odpověď? || V běžném hovoru dvě nebo tři věty a otázka zpět. U zkoušky mluv, dokud tě zkoušející nezastaví nebo se nezeptá na další věc.

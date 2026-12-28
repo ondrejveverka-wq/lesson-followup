@@ -1,0 +1,51 @@
+topic: Describe the Job
+title: I work as, in, at or for? How to talk about your job
+lead: “What do you do?” is one of the first questions people ask. Have an answer ready: your job, the place, and one thing you do every day. ~ „What do you do?“ patří k prvním otázkám, které dostaneš. Měj odpověď připravenou: čím jsi, kde pracuješ a co děláš každý den.
+ws: I’m a nurse. I work in a hospital. I look after patients. Use a or an before a job.
+wg: She is ___ engineer. | an | A2
+wg: What do you ___? I’m a teacher. | do | A2
+wg: He is in ___ of a team of five. | charge | B1
+wg: I’m responsible ___ the orders. | for | B1
+wg: She works part-___, three days a week. | time | A2
+see: Business English; Dispatch Desk; Small talk: start, keep going, finish
+src: Cambridge Dictionary, Cambridge Grammar, Oxford Learner’s Dictionaries
+## Three sentences are enough || Stačí tři věty
+| Step | Example
+| **1 Your job** ~ čím jsi | I’m a chef. / I work as a chef.
+| **2 The place** ~ kde | I work in a small restaurant in Brno.
+| **3 What you do** ~ co děláš | I cook lunch and I order the food.
+English needs **a** or **an** before a job: I’m **a** driver, she’s **an** accountant. Czech has nothing there, so it is easy to forget. ~ Před povoláním musí být a nebo an. V češtině tam nic není, a proto se na to snadno zapomene.
+Start with pictures: [[pic-jobs-quiz|What does she do?]]. ~ Začni s obrázky.
+## As, in, at or for? || As, in, at, nebo for?
+| Word | Use it for | Example
+| **as** ~ jako | the job | She works as a nurse.
+| **in** ~ v | a building, a department, a field | He works in an office. She works in marketing.
+| **at** ~ v, na | a place or a company as a point on the map | I work at the airport.
+| **for** ~ pro, u | the company that pays you | He works for a Dutch company.
+In and at often overlap: “in a hospital” and “at a hospital” are both fine. **For** always points to the employer. ~ In a at se často překrývají: in a hospital i at a hospital je v pořádku. For vždy ukazuje na zaměstnavatele.
+Practise them: [[jobs-prepositions|works as / in / at / for]]. ~ Procvič si je.
+## Job or work? || Job, nebo work?
+**A job** is one position. You can count it: a new job, two jobs. **Work** is the activity or the place, and you don’t count it: a lot of work, I’m at work, I go to work. ~ Job je konkrétní místo a dá se počítat. Work je práce jako činnost nebo místo a počítat se nedá.
+| Say | Not
+| I have a lot of work. ~ Mám hodně práce. | a lot of works
+| I’m looking for a job. ~ Hledám práci. | looking for a work
+| I’m at work. ~ Jsem v práci. | in the work
+## Say what the job is like || Řekni, jaká ta práce je
+| Phrase | Example
+| **be responsible for** ~ mít na starosti | I’m responsible for the orders.
+| **be in charge of** ~ vést | She’s in charge of a team of ten.
+| **deal with** ~ řešit, jednat s | I deal with customers all day.
+| **work shifts** ~ dělat na směny | Nurses often work shifts.
+| **full-time, part-time** ~ na plný, na částečný úvazek | My son works part-time.
+> Eva: What do you do? ~ Co děláte?
+> Jan: I’m a mechanic. I work for a transport company. ~ Jsem mechanik. Pracuju pro dopravní firmu.
+> Eva: Do you like it? ~ Baví vás to?
+> Jan: Yes, I do. I repair trucks, so every day is different. ~ Ano. Opravuju kamiony, takže každý den je jiný.
+Then check the words: [[jobs-quiz|Jobs: multiple choice]]. ~ Pak si zkontroluj slovíčka.
+! I am nurse. → I’m a nurse. ~ Před povoláním je člen.
+! My brother work in a garage. → My brother works in a garage. ~ He, she, it: sloveso má -s.
+! My chef is very strict. → My boss is very strict. ~ Chef je šéfkuchař. Šéf v práci je boss.
+! I have a brigade in the summer. → I have a summer job. ~ Brigáda je summer job, part-time job nebo temporary job. Brigade je vojenská jednotka.
+? What is the difference between “What do you do?” and “What are you doing?” || The first question asks about your job. The second asks about this moment. ~ Jaký je rozdíl mezi „What do you do?“ a „What are you doing?“ || První otázka se ptá na povolání, druhá na to, co děláš právě teď.
+? Should I say fireman or firefighter? || Firefighter. Today people prefer words that work for men and women: firefighter, police officer, flight attendant. ~ Mám říkat fireman, nebo firefighter? || Firefighter. Dnes se dává přednost slovům, která platí pro muže i ženy: firefighter, police officer, flight attendant.
+? What is the difference between an employer and an employee? || The employer gives the job and pays. The employee does the job and gets paid. ~ Jaký je rozdíl mezi employer a employee? || Employer je zaměstnavatel, employee je zaměstnanec.

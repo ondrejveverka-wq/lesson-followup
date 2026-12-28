@@ -1,0 +1,56 @@
+topic: The UK and British English
+title: England is not the UK, and “not bad” means good
+lead: Many Czechs say England when they mean the whole country. People in Scotland and Wales notice. Here are the right names, the words that differ from American English, and a short guide to what British people really mean. ~ Spousta Čechů říká Anglie a myslí celou zemi. Ve Skotsku a ve Walesu si toho všimnou. Tady jsou správné názvy, slova odlišná od americké angličtiny a malý průvodce tím, co Britové doopravdy myslí.
+ws: The UK = England, Scotland, Wales and Northern Ireland. Great Britain = the island with England, Scotland and Wales.
+wg: The UK has four parts: England, Scotland, Wales and Northern ___. | Ireland | A2
+wg: In Britain you take the ___, in America the elevator. | lift | A2
+wg: An apartment is American English. In Britain it is a ___. | flat | A2
+wg: A person from Scotland is ___. | Scottish | A2
+wg: British spelling is “colour”, American spelling is “___”. | color | B1
+see: Countries & Nationalities; Small talk: start, keep going, finish; Shopping
+src: Britannica, Cambridge Dictionary, Oxford Learner’s Dictionaries
+## Four countries, three names || Čtyři země, tři názvy
+| Name | What it includes
+| **England** ~ Anglie | only England
+| **Great Britain** ~ Velká Británie | England, Scotland and Wales
+| **the United Kingdom, the UK** ~ Spojené království | England, Scotland, Wales and Northern Ireland
+The adjective for the whole country is **British**. A person from Scotland is **Scottish**, a person from Wales is **Welsh**. If you don’t know, say British or ask. ~ Přídavné jméno pro celou zemi je British. Člověk ze Skotska je Scottish, z Walesu Welsh. Když nevíš, řekni British, nebo se zeptej.
+How much do you know? [[uk-true-false|The UK: true or false?]] ~ Kolik toho víš?
+## British word, American word || Britské slovo, americké slovo
+| Czech | UK | US
+| **výtah** | lift | elevator
+| **byt** | flat | apartment
+| **sušenka** | biscuit | cookie
+| **bonbony** | sweets | candy
+| **kalhoty** | trousers | pants
+| **nákladní auto** | lorry | truck
+| **chodník** | pavement | sidewalk
+| **hranolky** | chips | French fries
+Two of these can surprise you. In Britain **pants** are underwear, and **chips** are hot. The cold ones in a bag are **crisps**. ~ Na dvě slova pozor. V Británii jsou pants spodky a chips jsou horké hranolky. Brambůrky v sáčku jsou crisps.
+Match the pairs: [[us-uk-match|American or British?]] ~ Spoj dvojice.
+## Spelling || Pravopis
+| UK | US
+| colour, favourite | color, favorite
+| centre, theatre | center, theater
+| travelling, cancelled | traveling, canceled
+| grey | gray
+| a programme (TV) | a program
+Both are correct. Choose one and keep it in the whole text. ~ Obojí je správně. Vyber si jednu verzi a drž se jí v celém textu.
+## What they say, what they mean || Co říkají a co tím myslí
+| They say | It often means
+| Not bad! ~ Není to špatné | It’s good.
+| It’s a bit cold. ~ Je trochu zima | It’s very cold.
+| Sorry? ~ Pardon? | I didn’t hear you.
+| Cheers! ~ Díky! / Na zdraví! | Thanks. Or a toast with a drink.
+| You must come for dinner. ~ Musíš někdy přijít na večeři | Maybe only a friendly sentence. Wait for a date.
+To say less than you mean is called **understatement**. It is a habit, not a rule, so look at the face as well. ~ Říct míň, než si myslíš, je understatement. Je to zvyk, ne pravidlo, tak sleduj i výraz obličeje.
+> Tom: How was the exam? ~ Jaká byla zkouška?
+> Kate: Not too bad, actually. I got ninety-five per cent. ~ Docela dobrá. Mám devadesát pět procent.
+Play the words again: [[us-uk-memory|US / UK memory]]. ~ Zahraj si slova ještě jednou.
+! Edinburgh is in England. → Edinburgh is in Scotland. ~ Skotsko je samostatná část Spojeného království.
+! I live in UK. → I live in the UK. ~ Název obsahuje Kingdom, proto má člen the.
+! He is a Scotch. → He is a Scot. / He is Scottish. ~ Scotch je hlavně whisky.
+! She is from the England. → She is from England. ~ England je bez členu.
+? Should I learn British or American English? || Either one. The grammar is almost the same and people understand both. Choose the one you hear most, and try not to mix the spelling. ~ Mám se učit britskou, nebo americkou angličtinu? || Kteroukoli. Gramatika je skoro stejná a lidé rozumí obojímu. Vyber si tu, kterou slyšíš nejčastěji, a nemíchej pravopis.
+? Is Ireland in the UK? || Northern Ireland is. The Republic of Ireland, with Dublin, is a separate country. ~ Patří Irsko do Spojeného království? || Severní Irsko ano. Irská republika s Dublinem je samostatný stát.
+? What does “quite good” mean? || In British English “quite good” usually means fairly good, not excellent. In American English “quite” is often stronger, close to “very”. ~ Co znamená „quite good“? || V britské angličtině většinou „docela dobré“, ne vynikající. V americké bývá quite silnější, blízko k „velmi“.

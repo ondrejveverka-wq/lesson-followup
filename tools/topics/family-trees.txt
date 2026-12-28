@@ -1,0 +1,56 @@
+topic: Family Trees
+title: Who is who, and why English needs his, her and their
+lead: Family words are easy until you say whose sister she is. Czech has one little word, svůj. English has to choose: his, her or their. ~ Slova pro rodinu jsou lehká, dokud nemáš říct, čí je to sestra. Čeština má slůvko svůj. Angličtina si musí vybrat: his, her, nebo their.
+ws: Look at the owner. Tom and his wife. Anna and her husband. Tom and Anna and their children.
+wg: Anna loves ___ brother. | her | A1
+wg: Tom lives with ___ parents. | his | A1
+wg: My mother’s sister is my ___. | aunt | A1
+wg: My sister’s son is my ___. | nephew | A2
+wg: My wife’s father is my father-in-___. | law | A2
+wg: Eva is married ___ Adam. | to | A2
+wg: Tom and Anna are with ___ son. | their | A1
+wg: My mother’s mother is my ___. | grandmother | A1
+wg: He has no brothers or sisters. He is an only ___. | child | A2
+wg: My uncle’s daughter is my ___. | cousin | A2
+wg: This is ___ (Eva) dog. | Eva’s | A1
+see: Wedding; Describe the Job; Small talk: start, keep going, finish
+src: Cambridge Dictionary, Oxford Learner’s Dictionaries, Cambridge Grammar
+## The family on one page || Rodina na jedné stránce
+| | Woman | Man
+| **parents** ~ rodiče | mother, mum | father, dad
+| **children** ~ děti | daughter | son
+| **brothers and sisters** ~ sourozenci | sister | brother
+| **grandparents** ~ prarodiče | grandmother, grandma | grandfather, grandpa
+| **parents’ brothers and sisters** ~ sourozenci rodičů | aunt | uncle
+| **your brother’s or sister’s children** ~ děti sourozenců | niece | nephew
+A **cousin** is the child of your aunt or uncle. English uses the same word for bratranec and sestřenice. ~ Cousin je dítě tety nebo strýce. Angličtina má jedno slovo pro bratrance i sestřenici.
+Learn them first: [[family-words-memory|Family words]]. ~ Nejdřív se je nauč.
+## His, her or their? || His, her, nebo their?
+Look at the owner, not at the person who comes after. ~ Dívej se na vlastníka, ne na toho, kdo následuje.
+| Owner | Word | Example
+| Tom | **his** | Tom is with his sister.
+| Anna | **her** | Anna is with her brother.
+| Tom and Anna | **their** | Tom and Anna are with their son.
+Czech says „Anna miluje svého muže“. In English it is “Anna loves **her** husband”. If you say “his husband”, people will look for another man. ~ Pozor na svůj: Anna loves her husband. Kdybys řekl/a „his husband“, lidé budou hledat jiného muže.
+Practise: [[family-his-her-their|his, her or their?]] ~ Procvič si to.
+## Add ’s to a name || Ke jménu přidej ’s
+Tom**’s** wife, Eva**’s** children, my parents**’** house. One owner gets ’s. A plural that already ends in -s gets only the apostrophe. ~ Jeden vlastník: ’s. Množné číslo, které už končí na -s, dostane jen apostrof: my parents’ house.
+Try it: [[family-possessive-s|Whose is it?]] ~ Zkus si to.
+## The bigger family || Širší rodina
+| Word | Meaning
+| **mother-in-law, brother-in-law** ~ tchyně, švagr | the family you get when you marry
+| **stepfather** ~ nevlastní otec | your mother’s new husband
+| **half-sister** ~ nevlastní sestra | you share one parent
+| **great-grandmother** ~ prababička | your grandmother’s or grandfather’s mother
+| **only child** ~ jedináček | a person with no brothers or sisters
+> Eva: Do you have any brothers or sisters? ~ Máš nějaké sourozence?
+> Jan: Yes, one brother. He’s older than me. ~ Ano, jednoho bratra. Je starší než já.
+> Eva: Is he married? ~ Je ženatý?
+> Jan: Yes, and his wife is my best friend. ~ Ano a jeho žena je moje nejlepší kamarádka.
+! Anna is with his brother (Anna’s brother). → Anna is with her brother. ~ Vlastník je Anna, proto her.
+! She is married with Tom. → She is married to Tom. ~ Vdaná za = married to. Married with children znamená „je vdaná a má děti“.
+! The wife of Tom is a doctor. → Tom’s wife is a doctor. ~ U lidí použij ’s.
+! My parents live in Spain, and my aunts too (you mean all your relatives). → My relatives live in Spain. ~ Parents jsou jen rodiče. Příbuzní jsou relatives.
+? Do people really say “siblings”? || Yes, but it is a little formal. In conversation most people ask “Do you have any brothers or sisters?” ~ Říká se opravdu „siblings“? || Ano, ale zní to trochu formálně. V běžném hovoru se většinou ptáme „Do you have any brothers or sisters?“
+? Is it “my family is” or “my family are”? || “My family is” is always safe. British people also say “my family are” when they think of the people one by one. ~ Říká se „my family is“, nebo „my family are“? || „My family is“ je vždy bezpečné. Britové říkají i „my family are“, když myslí na jednotlivé lidi.
+? What is the difference between step and half? || A half-brother shares one parent with you. A stepbrother is the son of your parent’s new partner, so you share no parent. ~ Jaký je rozdíl mezi step a half? || S half-brother máš společného jednoho rodiče. Stepbrother je syn nového partnera tvého rodiče, takže společného rodiče nemáte.

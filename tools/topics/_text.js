@@ -10,7 +10,7 @@ function parse(text, file, EX) {
   const inline = (s) => esc(s)
     .replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, (_, k, t) => { if (!EX[k]) fail(`no exercise ${k}`); links.add(k); return `<a class="art-ex" href="e/${k}.html">${t}</a>`; })
     .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
-  const two = (s) => { const i = s.indexOf(' ~ '); return i < 0 ? [s.trim(), ''] : [s.slice(0, i).trim(), s.slice(i + 3).trim()]; };
+  const two = (s) => { const i = s.indexOf(' ~ '); if (i >= 0 && s.indexOf(' ~ ', i + 3) > 0) fail('two " ~ " in: ' + s); return i < 0 ? [s.trim(), ''] : [s.slice(0, i).trim(), s.slice(i + 3).trim()]; };
   const cz = (s) => (s ? `<span class="lfcz" lang="cs">${inline(s)}</span>` : '');
   const A = { text: true, faq: [], mistakes: [], links: [], toc: [], see: [], src: [], wg: [] };
   const traps = [], out = []; let table = null, talk = null, open = false;
