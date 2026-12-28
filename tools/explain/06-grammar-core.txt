@@ -39,7 +39,7 @@ modal-past-gap|4|After shouldn't have comes the third form: eat, ate, eaten.|Po 
 modal-past-gap|5|You did not tell me, and it was wrong: you should have told me.|Neřekl jsi mi to a byla to chyba: you should have told me.
 modal-past-gap|6|After can't have comes the third form: go, went, gone.|Po can't have je třetí tvar: go, went, gone.
 modal-past-gap|7|After might have comes the third form: be, was, been.|Po might have je třetí tvar: be, was, been.
-rs-quiz|5|One step back: will becomes would, and tomorrow becomes the next day.|O krok zpět: will se mění na would a tomorrow na the next day.
+rs-quiz|5|One step back: will becomes would, tomorrow becomes the next day. And it is told me or said, never “said me”.|O krok zpět: will se mění na would, tomorrow na the next day. A říkáme told me nebo said, nikdy „said me“.
 rs-quiz|6|Yes/no question: if + normal word order, he asked if I was ready.|Otázka ano/ne: if + běžný slovosled, he asked if I was ready.
 rs-quiz|7|Have finished moves one step back: had finished. We becomes they.|Have finished jde o krok zpět: had finished. Z we je they.
 passive-quiz|0|People speak it, English does nothing itself: is + past participle.|Mluví jím lidé, angličtina sama nic nedělá: is + příčestí minulé.

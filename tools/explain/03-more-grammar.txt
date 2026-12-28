@@ -176,7 +176,7 @@ conjunctions-b2-quiz|6|On the other hand introduces the opposite view.|On the ot
 conjunctions-b2-quiz|7|In case means to be safe in case of a problem.|In case znamená pro jistotu.
 conjunctions-b2-quiz|9|Whereas compares two different things.|Whereas porovnává dvě různé věci.
 rs-quiz|0|In reported speech the tense moves back: am becomes was.|V nepřímé řeči se čas posune zpět: am se změní na was.
-rs-quiz|1|Past simple moves to past perfect, and yesterday becomes the day before.|Minulý prostý se posune na předminulý a yesterday se změní na the day before.
+rs-quiz|1|Past simple can move to past perfect, and yesterday becomes the day before. We don’t say “he told” without a person.|Minulý prostý se může posunout na předminulý a yesterday se změní na the day before. „He told“ bez osoby neříkáme.
 rs-quiz|2|A reported question uses statement order: where I lived.|Nepřímá otázka má slovosled oznamovací věty: where I lived.
 rs-quiz|3|A command becomes told + object + to + verb.|Rozkaz se změní na told + předmět + to + sloveso.
 rs-quiz|4|A negative command becomes told + object + not to + verb.|Záporný rozkaz se změní na told + předmět + not to + sloveso.
@@ -193,5 +193,5 @@ pastcont-gap|4|Last Friday is a finished time: saw.|Last Friday je ukončený č
 rs-gap|0|Reported speech moves back: am becomes was.|Nepřímá řeč se posouvá zpět: am se mění na was.
 rs-gap|1|Will changes to would.|Will se mění na would.
 rs-gap|2|Present perfect moves to past perfect: had seen.|Předpřítomný čas se posouvá na předminulý: had seen.
-rs-gap|3|A yes/no question uses if.|Otázka ano/ne používá if.
+rs-gap|3|A yes/no question uses if or whether.|Otázka ano/ne používá if nebo whether (jestli).
 rs-gap|4|A negative command: told me not to go.|Záporný rozkaz: told me not to go.
