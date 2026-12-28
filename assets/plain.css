@@ -556,7 +556,7 @@ html:not(#z):not(#z) body .tstrip a::before{flex:none;width:30px;height:30px;mar
 html:not(#z):not(#z) body .tstrip .ts-t{flex:1 1 0;min-width:0}
 html:not(#z):not(#z) body .tstrip a b{font-family:Gelasio,Georgia,serif}
 html:not(#z):not(#z) body .tstrip a u{text-decoration:none;font-weight:700;white-space:nowrap}
-html.ecb-night body .tstrip a{background:rgba(245,200,66,.12);border-color:#5A4A1F;color:#F2E6CA!important}
+html.ecb-night:not(#z):not(#z) body .tstrip a{background:rgba(245,200,66,.12);border-color:#5A4A1F;color:#F2E6CA!important}
 @media (max-width:560px){
   html:not(#z):not(#z) body .bhero{grid-template-columns:minmax(0,1fr)!important}
   html:not(#z):not(#z) body .bhero .bh-demowrap{display:none!important}

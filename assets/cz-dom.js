@@ -12,11 +12,12 @@
   function on() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
   var root = document.documentElement;
   var st = document.createElement('style');
-  st.textContent = '.lfz{display:none}html.cz-on .lfz{display:block;color:#6d4f22;font:500 max(12px,.82em)/1.3 "DM Sans",Inter,system-ui,sans-serif;margin:2px 0 0;letter-spacing:0;text-transform:none;white-space:normal;text-align:inherit}' +
+  st.textContent = '.lfz{display:none}html.cz-on .lfz{display:block;opacity:1;color:#6d4f22;font:500 max(12px,.82em)/1.3 "DM Sans",Inter,system-ui,sans-serif;margin:2px 0 0;letter-spacing:0;text-transform:none;white-space:normal;text-align:inherit}' +
     'html.cz-on .lfz.lfc{flex:0 0 100%;width:100%;text-decoration:none;text-align:inherit;text-transform:none}html.cz-on .lfz.lfcol{flex:none;width:auto}' +
     'html.cz-on button>.lfz,html.cz-on a.tbtn>.lfz,html.cz-on a.btn>.lfz,html.cz-on [role=button]>.lfz{color:inherit!important;-webkit-text-fill-color:inherit!important;opacity:.85;font-size:max(12px,.72em)}html.cz-on .tbtn:has(>.lfz),html.cz-on a.btn:has(>.lfz):not(:has(>.lbl)){flex-direction:column;flex-wrap:nowrap!important;justify-content:center;align-items:center;text-align:center}html.cz-on .tbtn>.lfz,html.cz-on a.btn:not(:has(>.lbl))>.lfz{flex:none!important}' +
     'html.cz-on th>.lfz,html.cz-on thead .lfz{color:inherit;opacity:.8}html.cz-on .lfz.lfb{display:block;margin:2px 0 8px}html.cz-on h1>.lfz{font-size:clamp(14px,.42em,24px);font-weight:500;margin-top:6px}html.cz-on h2>.lfz,html.cz-on h3>.lfz{font-size:max(12px,.6em);font-weight:500;margin-top:2px}' +
-    'html.cz-on body a.np .lfz{color:#fff!important;-webkit-text-fill-color:#fff;opacity:.9;margin:1px 0 0;font-size:12px;font-style:normal;font-weight:500;line-height:1.25}html.ecb-night.cz-on .lfz,html.cz-on.ecb-night .lfz{color:#d9b968}';
+    'html.cz-on body a.np .lfz{color:#fff!important;-webkit-text-fill-color:#fff;opacity:.9;margin:1px 0 0;font-size:12px;font-style:normal;font-weight:500;line-height:1.25}html.ecb-night.cz-on .lfz{color:inherit}' +
+    'html.cz-on .lfz.lfi{color:inherit!important;-webkit-text-fill-color:inherit!important;opacity:.88}html.cz-on summary>.lfz{color:inherit}';
   document.head.appendChild(st);
 
   var exact = null, tpls = null, built = 0;
@@ -53,7 +54,7 @@
   var INLINE = /^(A|B|STRONG|I|EM|SPAN|SMALL|U|MARK|ABBR|SUP|SUB|TIME|BDI|S)$/;
   var CTRL = /^(BUTTON|SELECT|INPUT|TEXTAREA|LABEL)$/;
   /* text that belongs to element e itself: its own text nodes and the text of inline children that are not controls */
-  function isCtrl(n) { return CTRL.test(n.tagName) || n.classList.contains('tbtn') || n.classList.contains('btn') || n.getAttribute('role') === 'button'; }
+  function isCtrl(n) { return CTRL.test(n.tagName) || n.classList.contains('tbtn') || n.classList.contains('btn') || n.classList.contains('xc') || n.getAttribute('role') === 'button'; }
   function ownText(e) {
     var out = '';
     for (var n = e.firstChild; n; n = n.nextSibling) {
@@ -68,6 +69,7 @@
   }
   /* a box that only holds other blocks plus a small span or link is not a sentence: each part gets its own Czech (27 Dec 2026) */
   function isBox(e) {
+    if (e.classList.contains('xc')) return true; /* exercise card on the level pages: name, minutes and description are separate */
     var block = false;
     for (var n = e.firstChild; n; n = n.nextSibling) {
       if (n.nodeType === 3 && /[A-Za-z]/.test(n.nodeValue)) return false;
@@ -106,15 +108,21 @@
     var n = e.nextElementSibling; if (!n || n.classList.contains('lfz')) return false;
     var t = (n.textContent || '').replace(/Ondřej( Veverka)?/g, ''); return /[áčďéěíňóřšťúůýž]/i.test(t) && t.length < (e.textContent || '').length * 2 + 80;
   }
+  /* light English text means a dark panel behind it: the brown Czech would not be readable there, so it takes the colour of the English (28 Dec 2026) */
+  function lightText(e) {
+    var m = (getComputedStyle(e).color.match(/[\d.]+/g) || []).map(Number);
+    return m.length > 2 && 0.299 * m[0] + 0.587 * m[1] + 0.114 * m[2] > 150;
+  }
   var busy = false;
   function put(e, cz, src) {
     var old = e.querySelector(':scope > .lfz');
     if (old) { if (old.getAttribute('data-src') === src) return; old.remove(); }
+    if (cz === src) return; /* "3 min" is the same in Czech */
     var s = document.createElement('small');
     var inFlex = /flex|grid/.test(getComputedStyle(e.parentNode || e).display);
     var kind = (e.tagName === 'A' || e.tagName === 'BUTTON' || isCtrl(e) || INLINE.test(e.tagName)) ? ' lfc' : ' lfb';
     if (e.tagName === 'LABEL' || e.tagName === 'SUMMARY') kind = '';
-    s.className = 'lfz' + kind; s.lang = 'cs';
+    s.className = 'lfz' + kind + (lightText(e) ? ' lfi' : ''); s.lang = 'cs';
     s.setAttribute('data-src', src); s.setAttribute('translate', 'no');
     s.textContent = cz;
     var cs = getComputedStyle(e);
