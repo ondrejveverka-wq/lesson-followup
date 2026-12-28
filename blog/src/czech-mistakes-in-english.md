@@ -5,7 +5,7 @@ keyword: czech speakers english mistakes
 image: img/czech-speakers-common-english-mistakes-chart.png
 imagealt: Common English mistakes Czech speakers make, with the correct sentence next to each
 draft: true
-level: A2-B2 mistakes
+level: A2-B1 mistakes
 date: 2026-12-23
 lead: Most mistakes are not random. They come from translating Czech word for word. Once you see the Czech pattern behind a mistake, it is much easier to stop making it.
 tryit: Find the right sentence (B1 quiz) | ../practice/e/czech-mistakes-quiz.html | spot the mistake

@@ -74,10 +74,27 @@ const FIX = {
   'past-continuous': { skip: /At eight o’clock last night I|The elephant was drinking|At noon yesterday it/, add: { gaps: [g('At eight o’clock last night I ___ (watch) a film.', 'A2')], choices: [q('At noon yesterday it ___.', ['was raining', 'has rained', 'is raining'], 'A2')] } },
 };
 for (const S of SETS) { const F = FIX[S.slug]; if (!F) continue; S.skip = new RegExp((S.skip ? S.skip.source + '|' : '') + F.skip.source, 'i'); S.add = F.add; }
+/* 28 Dec 2026: sentences outside the levels of the topic went, these came instead */
+const PLUS = {
+  'present-perfect': { gaps: [g('My parents ___ (live) in this house since 2005.', 'B1'), g('She ___ (lose) her keys, so she can’t get in.', 'B1')], choices: [q('They ___ to Japan three times, and they want to go again.', ['have been', 'are', 'were being'], 'A2')] },
+  'past-simple': { gaps: [g('I ___ (not / see) Eva at the party last night.', 'A2')], choices: [q('___ you watch the match yesterday?', ['Did', 'Do', 'Were'], 'A2')] },
+  'future-forms': { gaps: [g('I promise I ___ (not / tell) anyone.', 'B1'), g('The phone is ringing. — I ___ (get) it!', 'A2')], choices: [q('Careful! You ___ that glass!', ['are going to drop', 'drop', 'dropped'], 'A2')] },
+  'past-continuous': { gaps: [g('They ___ (not / listen) when the teacher asked them.', 'B1')], choices: [] },
+  'modal-verbs': { skip: /working late again|not talk during/, gaps: [g('When I was five, I ___ swim, but now I’m a good swimmer.', 'A2'), g('She ___ speak three languages when she was only ten.', 'A2')], choices: [] },
+  'prepositions': { skip: /The cat jumped/, gaps: [], choices: [] },
+};
+for (const S of SETS) { const P = PLUS[S.slug]; if (!P) continue; S.plus = P; if (P.skip) S.skip = new RegExp((S.skip ? S.skip.source + '|' : '') + P.skip.source, 'i'); }
 const KEEP = JSON.parse(fs.readFileSync(path.join(__dirname, 'worksheet-keep.json'), 'utf8')); // the sentences Ondrej reviewed on 26 Dec; only these (plus S.add) are used for those sets
+/* 28 Dec 2026: a worksheet has the levels of its topic (one, or two neighbours; topic-levels.json is written by build.js), and only sentences of those levels */
+const BANDS = JSON.parse(fs.readFileSync(path.join(__dirname, 'topic-levels.json'), 'utf8')), { band } = require('./levels.js');
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const hash = (str) => [...str].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 function collect(S) {
+  const B = BANDS[S.title], inB = (a) => (a || []).filter((x) => !B || B.includes(x.l));
+  if (S.fixed) S = { ...S, fixed: Object.fromEntries(Object.entries(S.fixed).map(([k, v]) => [k, inB(v)])) };
+  const r = collectAll(S), byL = (a, b) => LV.indexOf(a.l) - LV.indexOf(b.l); if (S.plus) { r.gaps = [...r.gaps, ...S.plus.gaps].sort(byL); r.choices = [...r.choices, ...S.plus.choices].sort(byL); } return { gaps: inB(r.gaps), choices: inB(r.choices) };
+}
+function collectAll(S) {
   if (S.bank) { /* one use of every answer; sentences first, then word = meaning until there are seven */
     const one = (arr, key) => arr.filter((x, i) => arr.findIndex((y) => String(y[key]).toLowerCase() === String(x[key]).toLowerCase()) === i), sp = (arr, n) => arr.length <= n ? arr : Array.from({ length: n }, (_, i) => arr[Math.floor(i * arr.length / n)]);
     const choices = sp(one(S.fixed.choices, 't'), 5), n = 12 - choices.length, hand = S.fixed.hand.slice(0, n), gaps = [...hand, ...sp(one(S.fixed.gaps, 'a').filter((x) => !hand.some((y) => y.a.toLowerCase() === x.a.toLowerCase())), n - hand.length)];
@@ -120,7 +137,7 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
     const spread = (arr, n) => arr.length <= n ? arr : Array.from({ length: n }, (_, i) => arr[Math.floor(i * arr.length / n)]);
     const nG = S.bank ? gaps.length : Math.min(gaps.length, choices.length ? 7 : 12), g = spread(gaps, nG), ch = spread(choices, Math.min(choices.length, 12 - g.length));
     const used = [...g, ...ch]; if (process.env.SHOW) { console.log('==', S.slug); g.forEach((x) => console.log(' G', x.l, x.t)); ch.forEach((x) => console.log(' Q', x.l, x.t, '|', x.o.join('/'), '=>', x.c)); } if (used.length < (S.bank ? 6 : 8)) { console.log('TOO FEW', S.title, used.length); continue; }
-    const ls = used.map((x) => LV.indexOf(x.l)); S.levelLabel = LV[Math.min(...ls)] === LV[Math.max(...ls)] ? LV[Math.min(...ls)] : LV[Math.min(...ls)] + '–' + LV[Math.max(...ls)];
+    S.levelLabel = band(used.map((x) => x.l)).join('–');
     S.file = S.slug + '-worksheet.png'; S.level = S.levelLabel;
     let n = 0;
     const gapRows = g.map((x) => `<li><span class="n">${++n}</span><span>${esc(x.t).replace(/___/g, '<u></u>')}</span></li>`).join('');
@@ -145,7 +162,7 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
       ${parts}
       <div class="foot"><span>Practise online, free: lessonfollowup.com/${S.url}</span><span>© Ondřej Veverka</span></div>`;
     const pg = await b.newPage({ viewport: { width: 1240, height: 1754 } }); await pg.setContent(html); await pg.waitForTimeout(300);
-    if (S.bank) { /* the last sentences go when the page is too full; the box follows */ await pg.evaluate(() => { const foot = document.querySelector('.foot'), ols = () => [...document.querySelectorAll('ol')]; while (ols().at(-1).getBoundingClientRect().bottom > foot.getBoundingClientRect().top - 12) ols().at(-1).lastElementChild.remove(); }); }
+    { /* the last sentences go when the page is too full; the box follows */ await pg.evaluate(() => { const foot = document.querySelector('.foot'), ols = () => [...document.querySelectorAll('ol')]; while (ols().at(-1).getBoundingClientRect().bottom > foot.getBoundingClientRect().top - 12) ols().at(-1).lastElementChild.remove(); }); }
     await pg.screenshot({ path: path.join(ROOT, 'assets', 'worksheets', S.file) }); await pg.pdf({ path: path.join(ROOT, 'assets', 'worksheets', S.file.replace('.png', '.pdf')), width: '1240px', height: '1754px', printBackground: true, pageRanges: '1' }); await pg.close(); MAN[S.title] = { file: S.file, level: S.level.replace('–', ' to ') }; console.log(S.file, g.length, 'gaps', ch.length, 'choices', S.level);
   }
   await b.close();

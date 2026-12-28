@@ -16,8 +16,8 @@ Good to know:
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 205 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 350 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 333 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 330 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 353 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 194 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 55 exercises.
 - [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 237 exercises.
@@ -149,7 +149,7 @@ Good to know:
 - [Linking Words: Contrast: Although, despite, whereas](https://lessonfollowup.com/digital/l/linking-contrast.html): B1-B2. But, although, though, however (B1), then even though, despite, whereas and on the other hand (B2), told through AI stories.
 - [Linking Words: Reason and Result: Because, due to, therefore](https://lessonfollowup.com/digital/l/linking-reason.html): B1-B2. Because, so, because of, that's why (B1), then since, due to, thanks to, therefore, as a result and so … that (B2), told through Tay, the chatbot that lasted one day.
 - [Linking Words: Addition: Also, besides, moreover](https://lessonfollowup.com/digital/l/linking-addition.html): B1-B2. And, also, too, as well (B1), then in addition to, besides, as well as, moreover, what's more and not only … but also (B2), with robots and the Czech word that went around the world.
-- [Paired Comparisons: City vs. countryside: 13 pairs of pictures](https://lessonfollowup.com/digital/l/city-vs-countryside.html): A2-C1. Thirteen pairs of photos, from city vs. countryside to rules vs. freedom. Prepositions and comparatives, first and second conditional, whereas and hedging.
+- [Paired Comparisons: City vs. countryside: 13 pairs of pictures](https://lessonfollowup.com/digital/l/city-vs-countryside.html): B1-B2. Thirteen pairs of photos, from city vs. countryside to rules vs. freedom. Prepositions and comparatives, first and second conditional, whereas and hedging.
 - [Present Perfect: the no-time tense: Lost keys, signal words, forcing questions](https://lessonfollowup.com/digital/l/present-perfect.html): B1-B2. The present perfect and its most common trap: no time mentioned. Signal words, three exercises and questions that force the tense.
 - [Where Are My Keys?: Memory game, a/an, plurals, this/that](https://lessonfollowup.com/digital/l/where-are-my-keys.html): A1. A memory game with small things. Fix the form, unscramble words, this / that / these / those.
 - [Students: logistics: Dispatcher English for beginners](https://lessonfollowup.com/digital/l/students-logistics.html): A1. Is / are, short forms, spelling and short answers for people who work in logistics.
@@ -162,11 +162,11 @@ Good to know:
 - [Compare It! 2 · Three or more: Three flats, one winner: -est, most, the, in and of.](https://lessonfollowup.com/digital/l/compare-it-2.html): A2. Compare three or more things: -est or most, always the, and in or of. Recall, notice, sort, build, fix, say and translate.
 - [Compare It! 3 · Special words: Three hotels, one holiday: better, worse, further, more.](https://lessonfollowup.com/digital/l/compare-it-3.html): A2. The four special words: good, bad, far, much and many. Recall, test the rules, then choose, build, fix, say and translate.
 - [Describe the Job: An A2 speaking course: name jobs, build sentences, describe your own work.](https://lessonfollowup.com/digital/l/jobs-a2.html): A2. Name 12 jobs, sort card words, practise work as / in / at / for, and describe any job in 4–6 sentences. Listen and guess, describe and guess, Incognito.
-- [Giving Feedback: How to say what you really think, and still sound kind.](https://lessonfollowup.com/digital/l/giving-feedback.html): A2-B2. Ten phrases in four steps: notice what works, pivot, suggest a change, close with appreciation. Dialogue gap-fill, three real situations and a live exchange.
-- [English Games: Four no-prep games: Categories, Hangman, Famous Person, Two Truths One Lie.](https://lessonfollowup.com/digital/l/english-games.html): A2-B2. Four classic games set up properly for an English lesson: rules in English, scoring, level sets, spelling aloud, is / does / did questions and game vocabulary.
+- [Giving Feedback: How to say what you really think, and still sound kind.](https://lessonfollowup.com/digital/l/giving-feedback.html): B1-B2. Ten phrases in four steps: notice what works, pivot, suggest a change, close with appreciation. Dialogue gap-fill, three real situations and a live exchange.
+- [English Games: Four no-prep games: Categories, Hangman, Famous Person, Two Truths One Lie.](https://lessonfollowup.com/digital/l/english-games.html): A2-B1. Four classic games set up properly for an English lesson: rules in English, scoring, level sets, spelling aloud, is / does / did questions and game vocabulary.
 - [Past, Present, Future: Three simple tenses, side by side.](https://lessonfollowup.com/digital/l/past-present-future.html): A2-B1. Present simple, past simple and the future side by side: hints, Anna's story, answer-to-question and negatives, 40 items.
 - [Vacation Series: Four A2 lessons: packing, at the doctor, airport security, the market.](https://lessonfollowup.com/digital/l/vacation-series.html): A2. Four stand-alone A2 lessons for holidays: name what you pack, talk to a doctor, pass airport security and bargain at a market. Take-home review at the end of each lesson.
-- [The Great Classroom Debate: Defend a side. Answer a real opponent. English only.](https://lessonfollowup.com/digital/l/great-classroom-debate.html): A2-B2. Nine polarising topics, from zoos to homework. Learn the polite-disagreement toolkit, defend a side, answer a real opponent with 'react, then add' and close to an exact time.
+- [The Great Classroom Debate: Defend a side. Answer a real opponent. English only.](https://lessonfollowup.com/digital/l/great-classroom-debate.html): B1-B2. Nine polarising topics, from zoos to homework. Learn the polite-disagreement toolkit, defend a side, answer a real opponent with 'react, then add' and close to an exact time.
 
 ## Exercises A1 (beginner)
 - [Opposites memory](https://lessonfollowup.com/practice/e/opposites-memory.html): Memory game, Adjectives: opposites. big – small, cheap – expensive…
@@ -508,7 +508,7 @@ Good to know:
 - [get dressed, wear or put on?](https://lessonfollowup.com/practice/e/prom-wear-quiz.html): Multiple choice, Prom and graduation. Czech oblékat se can be three different things in English.
 - [Talk about prom](https://lessonfollowup.com/practice/e/prom-wheel.html): Spin the wheel, Prom and graduation. Spin and answer.
 - [A2 test: 15 questions](https://lessonfollowup.com/practice/e/a2-test-1.html): Multiple choice, A2 level check. A quick A2 grammar check with short explanations in Czech.
-- [A1 to B1 test: part 1](https://lessonfollowup.com/practice/e/a2-test-2a.html): Multiple choice, A2 level check. Fifteen questions from A1 to B1. How far can you go?
+- [Level check, part 1 (A1 to A2)](https://lessonfollowup.com/practice/e/a2-test-2a.html): Multiple choice, A2 level check. Fifteen questions, from easy to harder. How far can you go?
 - [Illness, films, directions or work?](https://lessonfollowup.com/practice/e/exam-vocab-sort.html): Sorting, A2 level check. Sort the words into four topics.
 - [I work or I am working?](https://lessonfollowup.com/practice/e/ps-pc-quiz.html): Multiple choice, Present simple or present continuous. Every day or right now?
 - [Present simple or continuous: fill the gap](https://lessonfollowup.com/practice/e/ps-pc-gap.html): Gap fill, Present simple or present continuous. Write the verb in the right form.
@@ -637,26 +637,6 @@ Good to know:
 - [Words: English Games · Game vocabulary: the words you need to argue…](https://lessonfollowup.com/practice/e/l-english-games-flip-103.html): Flip cards, English Games. Flip the cards: English → Czech.
 - [Meanings: English Games · Game vocabulary: the words you need to argue…](https://lessonfollowup.com/practice/e/l-english-games-match-104.html): Matching, English Games. Match each word with its meaning.
 - [Words in sentences: English Games · Game vocabulary: the words you need to argue…](https://lessonfollowup.com/practice/e/l-english-games-gap-105.html): Gap fill, English Games. Type the missing word.
-- [Words: Giving Feedback · The phrase bank: ten phrases in four](https://lessonfollowup.com/practice/e/l-giving-feedback-flip-110.html): Flip cards, Giving Feedback. Flip the cards: English → Czech.
-- [Meanings: Giving Feedback · The phrase bank: ten phrases in four](https://lessonfollowup.com/practice/e/l-giving-feedback-match-111.html): Matching, Giving Feedback. Match each word with its meaning.
-- [Words: The Great Classroom Debate · Key words](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-112.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-113.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Words: The Great Classroom Debate · Key words (2)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-114.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (2)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-115.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Words: The Great Classroom Debate · Key words (3)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-116.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (3)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-117.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Words: The Great Classroom Debate · Key words (4)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-118.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (4)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-119.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Words: The Great Classroom Debate · Key words (5)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-120.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (5)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-121.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Words: The Great Classroom Debate · Key words (6)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-122.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (6)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-123.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Words: The Great Classroom Debate · Key words (7)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-124.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (7)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-125.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Words: The Great Classroom Debate · Key words (8)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-126.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (8)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-127.html): Matching, The Great Classroom Debate. Match each word with its meaning.
-- [Words: The Great Classroom Debate · Key words (9)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-128.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
-- [Meanings: The Great Classroom Debate · Key words (9)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-129.html): Matching, The Great Classroom Debate. Match each word with its meaning.
 - [Words: Describe the Job · The 12 jobs: the harder ones](https://lessonfollowup.com/practice/e/l-jobs-a2-flip-130.html): Flip cards, Describe the Job. Flip the cards: English → Czech.
 - [Meanings: Describe the Job · The 12 jobs: the harder ones](https://lessonfollowup.com/practice/e/l-jobs-a2-match-131.html): Matching, Describe the Job. Match each word with its meaning.
 - [Words in sentences: Describe the Job · The 12 jobs: the harder ones](https://lessonfollowup.com/practice/e/l-jobs-a2-gap-132.html): Gap fill, Describe the Job. Type the missing word.
@@ -811,7 +791,7 @@ Good to know:
 - [School debate](https://lessonfollowup.com/practice/e/teen-debate-wheel.html): Spin the wheel, Speaking for teens (B1). Spin a motion. 1 minute for, 1 minute against, then your opinion.
 - [Story ladder: tell a small challenge](https://lessonfollowup.com/practice/e/story-ladder-order.html): Word order, Speaking for teens (B1). Six steps for a good short story. Build each step's sentence, then tell your own story.
 - [Two-minute talk](https://lessonfollowup.com/practice/e/teen-talks-wheel.html): Spin the wheel, Speaking for teens (B1). Spin a topic and talk for two minutes.
-- [A1 to B1 test: part 2](https://lessonfollowup.com/practice/e/a2-test-2b.html): Multiple choice, A2 level check. The harder half. Good luck!
+- [Level check, part 2 (A2 to B1)](https://lessonfollowup.com/practice/e/a2-test-2b.html): Multiple choice, A2 level check. The harder half. Good luck!
 - [New words: what do they mean?](https://lessonfollowup.com/practice/e/word-of-year-match.html): Matching, Word of the Year. Every year Oxford chooses a Word of the Year. Match the word with its meaning.
 - [Word association](https://lessonfollowup.com/practice/e/word-of-year-wheel.html): Spin the wheel, Word of the Year. Spin a word. Say the first word that comes to mind, then your partner continues.
 - [Yes, but only if…](https://lessonfollowup.com/practice/e/yes-but-wheel.html): Spin the wheel, Yes, but only if…. Spin a question. Say yes, but add a condition.
@@ -968,6 +948,26 @@ Good to know:
 - [Meanings: The Fear Ladder · Words for Part 4](https://lessonfollowup.com/practice/e/l-fear-ladder-match-107.html): Matching, The Fear Ladder. Match each word with its meaning.
 - [Words: The Fear Ladder · Words for Part 5](https://lessonfollowup.com/practice/e/l-fear-ladder-flip-108.html): Flip cards, The Fear Ladder. Flip the cards: English → Czech.
 - [Meanings: The Fear Ladder · Words for Part 5](https://lessonfollowup.com/practice/e/l-fear-ladder-match-109.html): Matching, The Fear Ladder. Match each word with its meaning.
+- [Words: Giving Feedback · The phrase bank: ten phrases in four](https://lessonfollowup.com/practice/e/l-giving-feedback-flip-110.html): Flip cards, Giving Feedback. Flip the cards: English → Czech.
+- [Meanings: Giving Feedback · The phrase bank: ten phrases in four](https://lessonfollowup.com/practice/e/l-giving-feedback-match-111.html): Matching, Giving Feedback. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-112.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-113.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (2)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-114.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (2)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-115.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (3)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-116.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (3)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-117.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (4)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-118.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (4)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-119.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (5)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-120.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (5)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-121.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (6)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-122.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (6)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-123.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (7)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-124.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (7)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-125.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (8)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-126.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (8)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-127.html): Matching, The Great Classroom Debate. Match each word with its meaning.
+- [Words: The Great Classroom Debate · Key words (9)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-flip-128.html): Flip cards, The Great Classroom Debate. Flip the cards: English → Czech.
+- [Meanings: The Great Classroom Debate · Key words (9)](https://lessonfollowup.com/practice/e/l-great-classroom-debate-match-129.html): Matching, The Great Classroom Debate. Match each word with its meaning.
 - [Words: Are the Apps to Blame? · Vocabulary · Law & lawsuits](https://lessonfollowup.com/practice/e/l-lawsuit-flip-133.html): Flip cards, Are the Apps to Blame?. Flip the cards: English → Czech.
 - [Meanings: Are the Apps to Blame? · Vocabulary · Law & lawsuits](https://lessonfollowup.com/practice/e/l-lawsuit-match-134.html): Matching, Are the Apps to Blame?. Match each word with its meaning.
 - [Words in sentences: Are the Apps to Blame? · Vocabulary · Law & lawsuits](https://lessonfollowup.com/practice/e/l-lawsuit-gap-135.html): Gap fill, Are the Apps to Blame?. Type the missing word.
