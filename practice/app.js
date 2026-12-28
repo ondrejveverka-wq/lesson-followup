@@ -1974,6 +1974,25 @@ function startPlayer() {
         const tp = el('a', 'btn ghost', 'New topic'); tp.href = 'topics.html';
         box.append(over); row2.prepend(tp);
       }
+      /* 28 Dec 2026, his rule: who came from a topic page (?path=1) is always pointed back to it. EX_PATH = { t: topic, f: its page, k: the exercises of its path, e: the page explains the topic } from tools/seo/build.js.
+         Homework and playlists keep their own way. */
+      const PA = window.EX_PATH;
+      let pathSay = null;
+      if (PA && !hwCode && !autoCode && !plq && new URLSearchParams(location.search).get('path')) {
+        const at = PA.k.indexOf(slug), stored = slug in doneOn, isDone = (k) => (stored ? k in doneOn : PA.k.indexOf(k) <= at);
+        const left = PA.k.filter((k) => !isDone(k)), len = PA.k.length, over = at > -1 && !left.length, wrong = !!(sc && sc.wrong > 0);
+        const to = at > -1 && left.length ? left[0] : nextId, go = el('a', 'btn finnext', 'Next exercise →');
+        go.href = 'e/' + encodeURIComponent(to) + '.html' + (PA.k.includes(to) || inTopic.includes(to) ? '?path=1' : '');
+        const back = el('a', 'btn', !PA.e ? 'Back to the topic' : over ? 'Read the explanation →' : 'See the explanation'); back.href = PA.f + (PA.e ? '#explain' : '');
+        const backFirst = !!PA.e && (over || wrong);
+        back.classList.add(backFirst ? 'go' : 'ghost'); go.classList.add(backFirst ? 'ghost' : 'go');
+        pathSay = el('div', 'pathsay');
+        if (at > -1) { const dots = el('div', 'pathdots'); PA.k.forEach((k) => dots.append(el('i', isDone(k) ? 'on' : ''))); pathSay.append(dots, el('b', '', over ? `You did all ${['', 'one', 'two', 'three', 'four'][len]} exercises.` : `${len - left.length} of ${len} done`)); }
+        if (PA.e) { pathSay.append(el('p', '', over ? 'Now read the explanation. It will help. I promise.' : wrong ? 'Do you want to see the explanation, or do the next one?' : 'Do the next one, or look at the explanation.')); box.querySelectorAll('.topiclink,.topicend').forEach((x) => x.remove()); }
+        row.classList.add('pathrow'); row.replaceChildren(...(over && PA.e ? [back] : backFirst ? [back, go] : [go, back]));
+        if (over && PA.e) row2.prepend(go);
+        all.remove();
+      }
       /* 27 Dec 2026: homework has an end. The last (or only) exercise says so, and an exercise from outside the homework is only a quiet offer */
       if (hwCode && nextB.parentNode) {
         const all3 = !plq || playlistDone();
@@ -2137,6 +2156,7 @@ function startPlayer() {
       }
       if (window.lfStamp) window.lfStamp(box, great, sc);
       { const scard = box.querySelector('.stampcard'), st = box.querySelector('.stats'); if (scard) (st || box.querySelector('h2')).after(scard); }
+      if (pathSay) (box.querySelector('.stats') || box.querySelector('h2')).after(pathSay, row); /* the way on is on the first screen of a phone, also under a long rule */
       const x = el('button', 'finx', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Close');
       box.prepend(x);
       o.append(box);
