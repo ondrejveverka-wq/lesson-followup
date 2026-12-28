@@ -106,7 +106,7 @@ Object.assign(window.EXERCISES, {
     items: [
       { q: "I ___ English for two years.", options: ["have learnt", "have been learning", "am learning"], answer: 1, explain: "Started in the past, still going, how long: present perfect continuous." },
       { q: "We ___ five emails today.", options: ["have written", "have been writing", "write"], answer: 0, explain: "We count the result (five), so present perfect simple." },
-      { q: "You look tired. What ___?", options: ["have you done", "have you been doing", "did you do"], answer: 1, explain: "We see the result of an activity: present perfect continuous." },
+      { q: "You look tired. What ___?", options: ["have you doing", "have you been doing", "did you do"], answer: 1, explain: "We see the result of an activity: present perfect continuous." },
       { q: "She ___ the kitchen. It looks great now!", options: ["has painted", "has been painting", "paints"], answer: 0, explain: "Finished, we see the result: has painted." },
       { q: "They ___ football since 3 o'clock.", options: ["have played", "have been playing", "play"], answer: 1 },
       { q: "I ___ the book. You can have it now.", options: ["have read", "have been reading", "was reading"], answer: 0, explain: "The book is finished: have read." },

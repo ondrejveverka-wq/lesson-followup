@@ -37,10 +37,10 @@ add('b2-phrasal-quiz', { type: 'quiz', level: 'B2', pack: 'Phrasal verbs', area:
   Q('He ___ the job offer because the salary was low.', ['turned down', 'turned up', 'turned on'], 0)] });
 add('b2-mixed-conditionals', { type: 'quiz', level: 'B2', pack: 'Conditionals', area: 'grammar', title: 'Mixed conditionals', description: 'Past cause, present result, and the other way round.', instructions: 'Choose the correct form.', items: [
   Q('If I had studied medicine, I ___ a doctor now.', ['would be', 'would have been', 'will be'], 0, 'Past condition, present result: if + past perfect, would + base.'),
-  Q('If she were more careful, she ___ the vase.', ['wouldn\'t have broken', 'wouldn\'t break', 'won\'t break'], 0, 'Present character, past result.'),
+  Q('If she were more careful, she ___ the vase yesterday.', ['wouldn\'t have broken', 'wouldn\'t break', 'won\'t break'], 0, 'Present character, past result.'),
   Q('If we had left earlier, we ___ here now.', ['would be', 'would have been', 'were'], 0),
   Q('If I weren\'t so tired, I ___ to the party yesterday.', ['would have gone', 'would go', 'will go'], 0),
-  Q('If he ___ English, he wouldn\'t have got the job.', ['didn\'t speak', 'hadn\'t spoken', 'doesn\'t speak'], 0),
+  Q('If he ___ English, he wouldn\'t have got the job.', ['didn\'t speak', 'wouldn\'t speak', 'doesn\'t speak'], 0),
   Q('If I had saved more money, I ___ buy a house today.', ['could', 'could have', 'can'], 0),
   Q('If they ___ the map, they wouldn\'t be lost now.', ['had taken', 'took', 'would take'], 0),
   Q('She would be rich now if she ___ the offer.', ['had accepted', 'accepted', 'would accept'], 0)] });

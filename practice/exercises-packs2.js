@@ -539,7 +539,7 @@ Object.assign(window.EXERCISES, {
     description: "Write the correct form.",
     items: [
       { text: "Yesterday we ___ (go) to the cinema.", answer: "went" },
-      { text: "Tomorrow I ___ (call) the doctor.", answer: "will call" },
+      { text: "Tomorrow I ___ (call) the doctor.", answer: ["will call", "'ll call", "am going to call", "'m going to call", "am calling", "'m calling"] },
       { text: "She usually ___ (drink) tea in the morning.", answer: "drinks" },
       { text: "Last year they ___ (move) to Brno.", answer: "moved" },
       { text: "He ___ (not / like) fish.", answer: ["doesn't like", "does not like"] },
@@ -587,7 +587,7 @@ Object.assign(window.EXERCISES, {
     description: "Choose the correct form.",
     items: [
       { q: "Prague is ___ than a small village.", options: ["bigger", "more big", "biggest"], answer: 0 },
-      { q: "The countryside is ___ quiet than the city.", options: ["more", "most", "much"], answer: 0 },
+      { q: "The countryside is ___ peaceful than the city.", options: ["more", "most", "much"], answer: 0 },
       { q: "Cities have ___ traffic.", options: ["more", "most", "many"], answer: 0 },
       { q: "In a village, life is ___ stressful.", options: ["less", "least", "lesser"], answer: 0 },
       { q: "For many young people the city is the ___ exciting place.", options: ["most", "more", "much"], answer: 0 },

@@ -517,7 +517,7 @@ pastcont-form-gap|3|In progress when I came in: was + -ing.|Probíhalo to, když
 pastcont-form-gap|4|We takes were, and the game was in progress.|We má were a hra právě probíhala.
 pastcont-form-gap|5|All morning = it went on: was + -ing.|All morning = trvalo to: was + -ing.
 pastcont-interrupted-quiz|0,1,3|The long action was in progress when the short one happened: was or were + -ing.|Dlouhý děj probíhal, když přišel krátký: was nebo were + -ing.
-pastcont-interrupted-quiz|2|Seeing him is one short moment: past simple.|Zahlédnout ho je jeden okamžik: minulý prostý čas.
+pastcont-interrupted-quiz|2|Finding it is one short moment: past simple.|Najít ji je jeden okamžik: minulý prostý čas.
 pastcont-mistakes-circle|0,3|In progress when something short happened: was or were + -ing.|Probíhalo to, když se stalo něco krátkého: was nebo were + -ing.
 pastcont-mistakes-circle|1|Weren't + -ing. Not goes after were.|Weren't + -ing. Not je až za were.
 pastcont-mistakes-circle|2|In a question were comes before you.|V otázce je were před you.

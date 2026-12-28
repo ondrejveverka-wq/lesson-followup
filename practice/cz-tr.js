@@ -2661,7 +2661,7 @@ window.CZ_TR = {
 "She is ___ a strong dream.": "Je ___ silným snem.",
 "This job ___ a lot of patience.": "Tato práce ___ hodně trpělivosti.",
 "Prague is ___ than a small village.": "Praha je ___ než malá vesnice.",
-"The countryside is ___ quiet than the city.": "Venkov je ___ klidnější než město.",
+"The countryside is ___ peaceful than the city.": "Venkov je ___ klidný než město.",
 "Cities have ___ traffic.": "Města mají ___ dopravy.",
 "In a village, life is ___ stressful.": "Na vesnici je život ___ stresující.",
 "For many young people the city is the ___ exciting place.": "Pro mnoho mladých lidí je město to ___ vzrušující místo.",
