@@ -147,6 +147,7 @@ footer a{color:var(--muted);text-decoration:underline}
 /* ---------- small additions ---------- */
 section[id]{scroll-margin-top:64px}
 .legal{margin-top:36px}
+.lshort{margin-top:22px;padding:18px 20px;border:1px solid rgba(14,26,51,.18);border-left:5px solid #F4C93F;border-radius:10px}.lshort h2{font-size:18px;margin:0 0 8px}.lshort ul{margin:0;padding-left:1.2em}.lshort li{margin-bottom:6px}
 .legal h2{font-size:22px;margin:34px 0 8px}
 .legal p,.legal li{color:var(--muted);margin-bottom:12px}
 .legal ul{padding-left:1.2em;margin:0}
