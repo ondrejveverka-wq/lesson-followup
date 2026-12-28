@@ -513,7 +513,7 @@ Object.assign(window.EXERCISES, {
     description: "Write the missing word.",
     items: [
       { text: "___ do you work? — In a bank.", answer: "where" },
-      { text: "___ does she get up? — At six.", answer: "when", hint: "time" },
+      { text: "___ does she get up? — At six.", answer: ["when", "what time"], hint: "time" },
       { text: "___ do you like tea? — Because it's relaxing.", answer: "why" },
       { text: "___ many brothers do you have?", answer: "how" },
       { text: "___ you speak English?", answer: ["do", "can"] },

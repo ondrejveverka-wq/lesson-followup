@@ -24,3 +24,5 @@ module.exports = {
 
 Facts are checked in two rounds against different sources (a grammar book, then Cambridge, Oxford or the British Council). Own wording only.
 After a change: `ONLY=used-to node tools/seo/worksheet.js`, then the three builds in CLAUDE.md.
+
+`chart` also gets `plainTbl`: the same table, but the first column is an example, not a bold label.

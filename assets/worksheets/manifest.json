@@ -90,5 +90,37 @@
  "Word formation": {
   "file": "word-formation-worksheet.png",
   "level": "A2 to B2"
+ },
+ "False friends": {
+  "file": "false-friends-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Make or do": {
+  "file": "make-or-do-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Polite questions": {
+  "file": "polite-questions-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Questions": {
+  "file": "questions-worksheet.png",
+  "level": "A1 to B1"
+ },
+ "Say, tell, speak, talk": {
+  "file": "say-tell-speak-talk-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "The verb be": {
+  "file": "the-verb-be-worksheet.png",
+  "level": "A1 to A2"
+ },
+ "There is, there are": {
+  "file": "there-is-there-are-worksheet.png",
+  "level": "A1 to A2"
+ },
+ "Verbs with -ing or to": {
+  "file": "verbs-with-ing-or-to-worksheet.png",
+  "level": "A2 to B2"
  }
 }
