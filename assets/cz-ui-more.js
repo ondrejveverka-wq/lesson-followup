@@ -2,6 +2,8 @@
    Students are addressed "ty", teachers "vy". */
 (window.LF_CZ_D = window.LF_CZ_D || []).push({
 "Next exercise →": "Další cvičení →",
+"New topic": "Nové téma",
+"You have finished {s}. Next comes something similar, or choose a new topic.": "Máš hotovo: {s}. Další cvičení bude podobné, nebo si vyber nové téma.",
 "← All exercises": "← Všechna cvičení",
 "Your coffee card": "Tvoje kávová karta",
 "Keep your streak safe. Log in free to save it, with your words and mistakes, on every device. Optional.": "Nepřijdi o svou sérii. Přihlas se zdarma a měj ji, slovíčka i chyby na každém zařízení. Nepovinné.",
