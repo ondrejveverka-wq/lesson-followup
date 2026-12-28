@@ -204,7 +204,8 @@ const topicOrPack = (k) => TOPIC[k] || (EX[k].pack ? plain(EX[k].pack) : '');
 function nextFor(k) {
   const ex = EX[k], isLvl = (t) => /^[abc][12](\/[abc][12])?$/i.test(String(t).trim()), my = new Set((ex.tags || []).filter((t) => !isLvl(t)).map((t) => String(t).toLowerCase()));
   const pool = slugs.filter((x) => EX[x].type !== 'wheel'), T = topicOrPack(k), group = T ? pool.filter((x) => topicOrPack(x) === T) : [];
-  const up = LEVELS[LEVELS.indexOf(ex.level) + 1], at = (L) => pathOf(group.filter((x) => EX[x].level === L)), higher = LEVELS.includes(ex.level) && up ? at(up) : [];
+  const up = LEVELS[LEVELS.indexOf(ex.level) + 1], at = (L) => { const ks = group.filter((x) => EX[x].level === L), words = (x) => GRAMMAR_TOPICS.has(T) && /^(Words|Meanings)\b.*:/.test(EX[x].title); return [...pathOf(ks.filter((x) => !words(x))), ...pathOf(ks.filter(words))]; }, /* word cards of a lesson that also has the grammar come after the grammar */
+    higher = LEVELS.includes(ex.level) && up ? at(up) : [];
   const n = [...at(ex.level), ...higher].filter((x) => x !== k), inTopic = new Set(n);
   const score = (x) => { const e = EX[x]; let v = 0; (e.tags || []).forEach((t) => { if (!isLvl(t) && my.has(String(t).toLowerCase())) v += 3; }); if (ex.pack && e.pack === ex.pack) v += 4; if (ex.area && e.area === ex.area) v += 2; if (GRAMMAR_TOPICS.has(TOPIC[k]) && GRAMMAR_TOPICS.has(TOPIC[x])) v += TENSE.test(TOPIC[k]) === TENSE.test(TOPIC[x]) ? 5 : 3; if (e.type !== ex.type) v += 1; return v; };
   const same = pool.filter((x) => x !== k && !inTopic.has(x) && EX[x].level === ex.level), sc = new Map(same.map((x) => [x, score(x)]));
