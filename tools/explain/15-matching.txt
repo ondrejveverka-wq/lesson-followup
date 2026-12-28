@@ -1,0 +1,8 @@
+short-answers-match|*|The short answer repeats the first verb: Do you …? Yes, I do. Is he …? Yes, he is.|Krátká odpověď opakuje první sloveso: Do you …? Yes, I do. Is he …? Yes, he is.
+ps-shortanswers-match|*|The short answer repeats the first verb: Does she …? No, she doesn't. Are you …? Yes, I am.|Krátká odpověď opakuje první sloveso: Does she …? No, she doesn't. Are you …? Yes, I am.
+reflexive-match|*|One person ends in -self, more people end in -selves.|Jedna osoba končí na -self, víc osob na -selves.
+time-match|*|Up to half past, say how many minutes are past the hour. After that, say how many are left to the next hour.|Do půl říkáš, kolik minut je po celé (past). Pak říkáš, kolik minut zbývá do další celé (to).
+numbers-match|*|13 to 19 end in -teen. 30, 40, 50 … end in -ty.|13 až 19 končí na -teen. 30, 40, 50 … končí na -ty.
+participle-clauses-match|*|While something happens: -ing. Finished before: having + past participle. Something was done to them: having been + past participle.|Děje se zároveň: -ing. Skončilo předtím: having + příčestí. Někdo to udělal jim: having been + příčestí.
+noun-endings-match|*|Look at the beginning of the word. The noun keeps most of it: decide, decision.|Podívej se na začátek slova. Podstatné jméno si z něj většinu nechá: decide, decision.
+nationalities-match|*|Look at the beginning of the word. The country and the nationality start the same way.|Podívej se na začátek slova. Země a národnost začínají stejně.
