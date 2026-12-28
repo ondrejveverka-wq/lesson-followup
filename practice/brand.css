@@ -430,7 +430,8 @@ html.ecb-night .tag-review{color:#F5C842!important}
 #stampslot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch;margin:8px 0 36px}
 #stampslot .progrow{display:contents}
 #stampslot .stampcard,#stampslot .progcard{margin:0;max-width:none;padding:24px 28px;gap:14px}
-#stampslot .progcard+.progcard{grid-column:1/-1}
+#stampslot .progcard.pg-nf{grid-column:1/-1} /* Not finished takes a whole row in any order, so streak and coffee card stay side by side */
+html:not(#z):not(#z) body #stampslot .stampcard{border-radius:20px!important} /* same corners as the streak card next to it */
 #stampslot .pg-cups{margin-top:auto}
 #stampslot .sc-row{gap:6px}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
