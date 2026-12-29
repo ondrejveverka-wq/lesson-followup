@@ -9,8 +9,9 @@ Production. It needs the owner's approval, and it has to be asked for once and i
 
 ## Which route
 `gh api repos/{owner}/{repo}/actions/workflows/deploy-workers.yml/runs?per_page=3` and read the job steps.
-If the repository secret CLOUDFLARE_API_TOKEN exists, merging to main deploys by itself (the steps are not skipped).
-If the steps are skipped, deploy from the owner's Mac through Remote Control (below).
+Merging never deploys. The workflow runs only by hand (Run workflow on main), and starting it is a production
+deploy: the same approval as below applies. If the last run's steps were skipped, the repository secret
+CLOUDFLARE_API_TOKEN is missing: deploy from the owner's Mac through Remote Control (below).
 
 ## Before asking
 1. Collect every waiting server change (ask other open threads), so there is one deploy and one approval.
