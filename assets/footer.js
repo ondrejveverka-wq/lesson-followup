@@ -34,7 +34,7 @@
     ['Exercises by topic', [['Present perfect', 'practice/topic-present-perfect.html'], ['Present simple', 'practice/topic-present-simple.html'], ['Past simple', 'practice/topic-past-simple.html'], ['Conditionals', 'practice/topic-conditionals.html'], ['Passive voice', 'practice/topic-passive-voice.html'], ['Modal verbs', 'practice/topic-modal-verbs.html'], ['All topics', 'practice/topics.html'], ['Free worksheets (PDF)', 'practice/worksheets.html'], ['Quiz Live for teachers', 'practice/quiz-live.html'], ['All levels A1 to C1', 'practice/all.html']]],
     ['For teachers', [['Shop on Etsy', 'https://www.etsy.com/shop/ESLCoffeeBreak']]],
     ['Contact', [['Contact and English classes', 'practice/about.html'], ['E-mail me', 'mailto:' + MAIL], ['Ask about a lesson pack', 'mailto:' + MAIL + '?subject=Lesson%20pack'], ['Report a mistake in an exercise', 'mailto:' + MAIL + '?subject=Mistake%20in%20an%20exercise']]],
-    ['This website', [['Support it (50 CZK)', 'practice/index.html#support'], ['My progress', 'practice/account.html'], ['For teachers', 'practice/teachers.html'], ['Teacher login', 'teacher.html'], ['Privacy policy', 'privacy.html'], ['Terms', 'terms.html']]]
+    ['This website', [['Support it (50 CZK)', 'practice/index.html#support'], ['My progress', 'practice/account.html'], ['For teachers', 'practice/how-it-works.html#teachers'], ['Teacher login', 'teacher.html'], ['Privacy policy', 'privacy.html'], ['Terms', 'terms.html']]]
   ];
   /* a signed-in teacher sees the teacher's links, not the student ones (26 Dec 2026) */
   try { var tj = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); if (tj && tj.token) cols.forEach(function (c) { c[1].forEach(function (l) { if (l[0] === 'My progress') { l[0] = 'My students'; l[1] = 'teacher.html'; } else if (l[0] === 'Teacher login') { l[0] = 'My teacher account'; } }); }); } catch (e) {}
@@ -111,10 +111,9 @@
     var ts = document.querySelector('.topswitch'), path = location.pathname;
     if (!ts || document.querySelector('.lf-menu') || document.body.classList.contains('is-play')) return;
     if (/\/practice\/(e\/|play\.html)|\/digital\/(l\/|lesson\.html)/.test(path)) return;
-    var cur = /\/practice\/about\.html$/.test(path) ? 'contact' : /\/blog\//.test(path) ? 'blog' : /\/practice\/all\.html$/.test(path) ? 'ex' : /\/practice\/teachers\.html$|\/teacher\.html$/.test(path) ? 'teachers' : /how-it-works/.test(path) ? 'how' : /\/practice\/(topics|topic-[^\/]*)\.html$/.test(path) ? 'topics' : /\/practice\/(index\.html)?$|\/digital\/index\.html$/.test(path) ? 'home' : '';
+    var cur = /\/practice\/about\.html$/.test(path) ? 'contact' : /\/blog\//.test(path) ? 'blog' : /\/practice\/all\.html$/.test(path) ? 'ex' : /\/practice\/teachers\.html$|\/teacher\.html$/.test(path) ? 'teachers' : /how-it-works/.test(path) ? (location.hash === '#teachers' ? 'teachers' : 'how') : /\/practice\/(topics|topic-[^\/]*)\.html$/.test(path) ? 'topics' : /\/practice\/(index\.html)?$|\/digital\/index\.html$/.test(path) ? 'home' : '';
     var CZL = { ex: 'Cvičení', topics: 'Témata', home: 'Domů', blog: 'Blog', teachers: 'Pro učitele', how: 'Jak to funguje', contact: 'Kontakt' };
-    var isT = false; try { var tq = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); isT = !!(tq && tq.token); } catch (e) {}
-    var items = [['ex', 'Exercises', R + 'practice/index.html#browse'], ['topics', 'Topics', R + 'practice/topics.html'], ['home', 'Home', R + 'practice/index.html'], ['blog', 'Blog', R + 'blog/index.html'], ['teachers', 'For teachers', R + (isT ? 'teacher.html' : 'practice/teachers.html')], ['how', 'How the website works', R + 'practice/how-it-works.html'], ['contact', 'Contact', R + 'practice/about.html']];
+    var items = [['ex', 'Exercises', R + 'practice/index.html#browse'], ['topics', 'Topics', R + 'practice/topics.html'], ['home', 'Home', R + 'practice/index.html'], ['blog', 'Blog', R + 'blog/index.html'], ['teachers', 'For teachers', R + 'practice/how-it-works.html#teachers'], ['how', 'How the website works', R + 'practice/how-it-works.html'], ['contact', 'Contact', R + 'practice/about.html']];
     var nav = document.createElement('nav'); nav.className = 'lf-menu'; nav.setAttribute('aria-label', 'Site menu'); nav.setAttribute('translate', 'no');
     nav.innerHTML = '<div class="lf-row">' + items.map(function (i) { return '<a href="' + i[2] + '"' + (i[0] === cur ? ' aria-current="page"' : '') + '>' + (i[0] === 'how' ? '<span class="lf-f">How the website works</span><span class="lf-s">How it works</span>' : esc(i[1])) + '<small class="lfcz">' + CZL[i[0]] + '</small></a>'; }).join('') + '</div><button type="button" class="lf-czb" aria-label="Czech help" title="Czech help: show Czech translations"><img src="' + R + 'assets/icons/czech.svg" alt="" width="20" height="20"></button>';
     var cb = nav.querySelector('.lf-czb'); var paintCb = function () { cb.setAttribute('aria-pressed', czOn() ? 'true' : 'false'); }; paintCb();
@@ -133,8 +132,9 @@
   }
   /* 23 Dec 2026: the "Exercises" menu link jumps to #browse; the page above it is still loading and growing, so the browser lands too high and then it shifts. Scroll again as the page settles, until the person scrolls themselves. */
   function settle() {
-    if (location.hash !== '#browse') return;
-    var stop = false, go = function () { var e = document.getElementById('browse'); if (e && !stop) window.scrollTo({ top: Math.max(0, e.getBoundingClientRect().top + window.pageYOffset - 64), behavior: 'instant' }); };
+    var id = location.hash === '#browse' ? 'browse' : location.hash === '#teachers' ? 'teachers' : '';
+    if (!id) return;
+    var stop = false, go = function () { var e = document.getElementById(id); if (e && !stop) window.scrollTo({ top: Math.max(0, e.getBoundingClientRect().top + window.pageYOffset - 64), behavior: 'instant' }); };
     ['wheel', 'touchstart', 'touchmove', 'pointerdown', 'scroll', 'keydown', 'mousedown'].forEach(function (ev) { window.addEventListener(ev, function () { if (ev === 'scroll' && !armed) return; stop = true; }, { passive: true, once: true }); });
     var armed = false; setTimeout(function () { armed = true; }, 1200);
     [300, 900, 1800, 3200].forEach(function (ms) { setTimeout(go, ms); });
