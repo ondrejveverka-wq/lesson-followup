@@ -1054,26 +1054,27 @@ for (const n of Object.keys(READ)) {
 }
 
 const TOPICS_CSS = `<style>
-html body[data-sec] main.tp{max-width:1120px;margin:0 auto;padding:34px 18px 90px}
+html body[data-sec] main.tp{max-width:1440px;margin:0 auto;padding:28px 20px 90px}
 .tp .tpback,.tp .tpback:visited{font-size:14px;font-weight:600;color:#8A6A2C;text-decoration:none}
-html:not(.zz) body[data-sec] main.tp h1{font:700 clamp(38px,6vw,64px)/1.04 Gelasio,Georgia,serif;margin:14px 0 12px}
 .tp .lead{font-size:18px;line-height:1.55;max-width:620px;margin:0;opacity:.85}
 .tp-find{margin:24px 0 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 html:not(.zz) body[data-sec] main.tp .tp-find input{flex:1 1 260px;max-width:380px;font:500 16px DM Sans,Inter,sans-serif;padding:10px 4px;border:0!important;border-bottom:2px solid #C9A45C!important;border-radius:0!important;background:transparent!important;color:inherit!important;outline:none;box-shadow:none}
 .tp-find span{font-size:14px;opacity:.65}
-/* top of the page (29 Dec 2026): a dark panel with the title, the search and five books, one per level */
-.lib{position:relative;overflow:hidden;margin:14px 0 0;padding:44px 44px 0;border-radius:28px;background:radial-gradient(120% 90% at 88% 0,rgba(245,200,66,.2),transparent 55%),linear-gradient(125deg,#0E1A33,#1C3263 55%,#2A4B8F);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 56px;align-items:end}
-.lib-t{align-self:center;padding:0 0 44px}
-html:not(#z):not(#z) body[data-sec] main.tp .lib h1{margin:0 0 12px;color:#fff!important;-webkit-text-fill-color:#fff}
-html:not(#z):not(#z) body[data-sec] main.tp .lib :is(.lead,.lib-q,.lib-n){color:#fff!important;-webkit-text-fill-color:#fff}
-.lib .lead{font-size:18px;max-width:30em;opacity:.92}
-html:not(#z):not(#z) body[data-sec] main.tp .lib .lfcz{color:#F5D98A!important;-webkit-text-fill-color:#F5D98A}
-.lib .tp-find{margin:22px 0 0;position:relative}
-.lib .tp-find svg{position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;pointer-events:none}
-html:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input{flex:1 1 100%;max-width:440px;min-width:0;height:50px;padding:0 16px 0 46px;border:0!important;border-radius:999px!important;background:#fff!important;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;font:500 16px "DM Sans",Inter,sans-serif}
+/* top of the page, built like the home page (29 Dec 2026): title and search on the cream page, five books (one per level) on a dark card where home has its demo */
+.lib{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;padding:20px 0 8px}
+.lib-t{min-width:0}
+html:not(#z):not(#z) body[data-sec] main.tp .lib h1{font:700 clamp(44px,6.2vw,84px)/1 Gelasio,Georgia,serif;margin:0 0 18px}
+html:not(#z):not(#z) body[data-sec] main.tp .lib-r :is(.lib-q,.lib-n){color:#F2E6CA!important;-webkit-text-fill-color:#F2E6CA}
+.lib .lead{font-size:18px;line-height:1.6;max-width:520px;opacity:.8}
+html:not(#z):not(#z) body[data-sec] main.tp .lib-r .lfcz{color:#F5D98A!important;-webkit-text-fill-color:#F5D98A}
+.lib .tp-find{margin:24px 0 0;position:relative;max-width:460px}
+.lib .tp-find svg{position:absolute;left:20px;top:50%;width:20px;height:20px;margin-top:-10px;pointer-events:none}
+html:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input{flex:1 1 100%;min-width:0;height:52px;padding:0 18px 0 50px;border:2px solid #F5C842!important;border-radius:999px!important;background:#fff!important;box-shadow:0 4px 0 #F5C842!important;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;font:500 16px "DM Sans",Inter,sans-serif}
 html:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input::placeholder{color:#5A6478;-webkit-text-fill-color:#5A6478;opacity:1}
 html:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input:focus-visible{outline:3px solid #F5C842;outline-offset:2px}
-.lib-q{margin:0;font:700 20px/1.2 Gelasio,Georgia,serif}
+.lib-r{min-width:0;overflow:hidden;border:1px solid #3A4E7A;border-radius:8px;background:#13203F;box-shadow:0 12px 30px -18px rgba(0,0,0,.45)}
+.lib-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 12px;padding:13px 18px;background:#0A1328}.lib-body{padding:30px 18px 0}
+.lib-q{margin:0;font:700 18px/1.3 Gelasio,Georgia,serif}.lib-top .lfcz{margin:0!important}
 .lib-s{display:flex;align-items:flex-end;gap:7px;padding:0 10px;border-bottom:10px solid #8A5A3B}
 .lib-s{border-radius:0 0 4px 4px;box-sizing:border-box;min-height:234px}
 html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{appearance:none;flex:0 0 58px;width:58px;min-width:0;--h:var(--d);height:var(--h);margin:0;padding:12px 0 0;border:0!important;border-radius:5px 5px 0 0!important;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--t)!important;-webkit-text-fill-color:var(--t);background:linear-gradient(90deg,rgba(0,0,0,.2),transparent 16%,rgba(255,255,255,.16) 30%,transparent 46%,transparent 84%,rgba(0,0,0,.16)),var(--c)!important;box-shadow:none!important;transition:height .28s cubic-bezier(.2,.8,.3,1),filter .2s}
@@ -1087,7 +1088,7 @@ html:not(#z):not(#z) body[data-sec] main.tp .lib-s.on button.lib-b[aria-pressed=
 .lib-n{min-height:64px;display:flex;align-items:center;flex-wrap:wrap;gap:2px 16px;font:500 15px/1.35 "DM Sans",Inter,sans-serif}
 html:not(#z):not(#z) body[data-sec] main.tp .lib-n :is(a,button){appearance:none;display:inline-flex;align-items:center;min-height:40px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;font:700 15px/1.3 "DM Sans",Inter,sans-serif;color:#F5C842!important;-webkit-text-fill-color:#F5C842;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .lib-n .lfcz{flex:1 1 100%;margin:-6px 0 14px!important}.lib-n>span[hidden]{display:none}.lib-n>span{display:contents}
-html.ecb-night .lib{box-shadow:0 0 0 1px #2C3F68}
+html.ecb-night:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input{background:#1F3158!important;color:#F2E6CA!important;-webkit-text-fill-color:#F2E6CA}html.ecb-night:not(#z):not(#z) body[data-sec] main.tp .lib .tp-find input::placeholder{color:#AAB4CC;-webkit-text-fill-color:#AAB4CC}
 .tp-sec{margin:64px 0 0}
 .tp-sec h2{font:700 clamp(28px,4vw,38px)/1.1 Gelasio,Georgia,serif;margin:0}
 .tp-sec>p{margin:8px 0 0;opacity:.75;font-size:16px}
@@ -1105,8 +1106,11 @@ html:not(.zz) body[data-sec] main.tp .gal .pic .badge{color:#F5C842!important;-w
 .gal a:hover .pic{transform:translateY(-4px);box-shadow:0 26px 36px -24px rgba(14,26,51,.8)}
 .gal a:hover .gart{transform:scale(1.05)}
 .gal a:hover .nm{text-decoration:underline;text-decoration-color:#F5C842;text-decoration-thickness:3px;text-underline-offset:4px}
-html:not(.zz) body[data-sec] main.tp .tp-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
-html:not(.zz) body[data-sec] main.tp .tp-nav a{display:inline-flex;flex-direction:column;justify-content:center;min-height:40px;padding:6px 14px;border:1.5px solid #C9A45C;border-radius:999px;font:600 15px/1.2 DM Sans,Inter,sans-serif;color:inherit!important;text-decoration:none!important}
+html:not(.zz) body[data-sec] main.tp .tp-nav{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0 0 6px}
+html:not(#z):not(#z) body[data-sec] main.tp .tp-nav a{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;min-height:48px;padding:6px 20px;border:2px solid #F5C842!important;border-radius:999px!important;background:#fff!important;box-shadow:0 4px 0 #F5C842!important;font:700 17px/1.2 "DM Sans",Inter,sans-serif;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;text-decoration:none!important;transition:transform .15s,box-shadow .15s}
+@media (hover:hover){html:not(#z):not(#z) body[data-sec] main.tp .tp-nav a:hover{transform:translateY(-2px);box-shadow:0 6px 0 #F5C842!important}}
+html:not(#z):not(#z) body[data-sec] main.tp .tp-nav a:active{transform:translateY(2px);box-shadow:0 2px 0 #F5C842!important}
+html.ecb-night:not(#z) body[data-sec] main.tp .tp-nav a:not(#z){background:#1F3158!important;color:#F2E6CA!important;-webkit-text-fill-color:#F2E6CA}
 .tp-nav .lfcz{margin:0!important;font-size:12px!important}
 .tp-picks{margin:40px 0 0}
 html:not(.zz) body[data-sec] main.tp .tp-picks h2{font:700 24px/1.2 Gelasio,Georgia,serif;margin:0}
@@ -1119,10 +1123,10 @@ html.ecb-night body[data-sec] main.tp .tp-picks a{border-color:#2C3F68}
 .tp-by{margin-top:70px;padding-top:18px;border-top:1px solid #E2D6BC}.tp-by a{margin-right:14px;font-weight:700}
 html.ecb-night body[data-sec] .gal .nm{color:#F2E6CA!important}html.ecb-night body[data-sec] .gal .ds{color:#D6DEEF!important}html.ecb-night .tp-by{border-color:#2C3F68}html.ecb-night .tp-sub,html.ecb-night .tp .tpback{color:#E2B42F!important}
 @media (max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.tp-sec{margin-top:44px}.gal .pic{border-radius:16px}.gal .nm{font-size:16px}.gal .ds{display:none}.gal .ds.tt{display:block;font-size:14px;line-height:1.35}.gal .mt{font-size:13px}.tp-sec{scroll-margin-top:70px}.tp-picks{margin-top:30px}.tp-picks ul{grid-template-columns:1fr}.tp-picks b{font-size:17px}.gal .cap{padding:10px 2px 0}html:not(.zz) body[data-sec] main.tp .gal .pic .badge{left:8px;top:8px;bottom:auto;font-size:10px!important;padding:3px 8px}}
-@media (max-width:980px){.lib{padding:34px 30px 0;gap:0 28px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{flex-basis:50px;width:50px}}
-@media (max-width:740px){.lib{grid-template-columns:minmax(0,1fr)}.lib-t{padding:0 0 22px}}
-@media (max-width:640px){html:not(.zz) body[data-sec] main.tp{padding-top:18px}.lib{margin-top:8px;padding:24px 18px 0;border-radius:22px}.lib-r{justify-self:stretch}.lib .lead{font-size:16px;line-height:1.45}.lib .tp-find{margin-top:16px}.lib-q{font-size:18px}.lib-s{min-height:220px;gap:5px;padding:0 6px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{flex:1 1 0;width:auto;--h:var(--p);padding-top:10px;gap:8px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b b{font-size:18px;padding-bottom:7px}.lib-cup{width:44px;height:44px;margin-left:2px}
-html:not(.zz) body[data-sec] main.tp .tp-nav{flex-wrap:nowrap;overflow-x:auto;margin:18px -18px 0;padding:2px 18px 6px;scrollbar-width:none}.tp-nav::-webkit-scrollbar{display:none}html:not(.zz) body[data-sec] main.tp .tp-nav a{flex:none;white-space:nowrap}}
+@media (max-width:980px){.lib{gap:28px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{flex-basis:46px;width:46px}.lib-s{gap:5px}}
+@media (max-width:760px){.lib{grid-template-columns:minmax(0,1fr);gap:22px}}
+@media (max-width:640px){html:not(.zz) body[data-sec] main.tp{padding-top:18px}.lib{padding:6px 0 0}html:not(#z):not(#z) body[data-sec] main.tp .lib h1{font-size:44px;margin-bottom:12px}.lib-body{padding:26px 12px 0}.lib-top{padding:12px 14px}.lib .lead{font-size:16px;line-height:1.45}.lib .tp-find{margin-top:16px}.lib-q{font-size:18px}.lib-s{min-height:220px;gap:5px;padding:0 6px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b{flex:1 1 0;width:auto;--h:var(--p);padding-top:10px;gap:8px}html:not(#z):not(#z) body[data-sec] main.tp button.lib-b b{font-size:18px;padding-bottom:7px}.lib-cup{width:44px;height:44px;margin-left:2px}
+html:not(.zz) body[data-sec] main.tp .tp-nav{flex-wrap:nowrap;overflow-x:auto;margin:22px -18px 0;padding:2px 18px 8px;scrollbar-width:none}.tp-nav::-webkit-scrollbar{display:none}html:not(#z):not(#z) body[data-sec] main.tp .tp-nav a{flex:none;white-space:nowrap;font-size:15px;min-height:44px;padding:6px 16px}}
 @media (prefers-reduced-motion:reduce){.gal .pic,.gart,button.lib-b{transition:none!important}}
 </style>`;
 {
@@ -1156,13 +1160,13 @@ g('libsee').addEventListener('click',function(){var x=[].filter.call(document.qu
 var m=/[?&]level=([abc][12])/i.exec(location.search);if(m&&L.indexOf(m[1].toUpperCase())>=0)lv=m[1].toUpperCase();run()})();(function(){/* roads: a mark on the topics somebody is learning or has completed (practice/road.js) */try{var o={};JSON.parse(localStorage.getItem('lf-done')||'[]').forEach(function(x){var m=String(x).match(/^road-(.+)-(start|done)\\|/);if(m)o[m[1]]=o[m[1]]==='done'?'done':m[2]});Object.keys(o).forEach(function(k){var a=document.querySelector('.gal a[href="topic-'+k+'.html"]');if(!a)return;var b=document.createElement('span'),d=o[k]==='done';b.className='rdmark'+(d?' ok':'');b.textContent=d?'Completed \u2713':'On your road';a.querySelector('.pic').appendChild(b);if(!d)a.href+='#road'})}catch(e){}})()</script>`;
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n' + TOPICS_CSS }))
-    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><header class="lib"><div class="lib-t"><h1>The library</h1>${czs('Knihovna')}
+    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><header class="lib"><div class="lib-t"><h1>The <em>library.</em></h1>${czs('Knihovna')}
 <p class="lead">${nArt} short articles about English. Read one in a few minutes, then try its exercises.</p>
 ${czs(`${nArt} krátkých článků o angličtině. Jeden přečteš za pár minut a pak si zkusíš cvičení k němu.`)}
 <div class="tp-find"><svg viewBox="0 0 20 20" fill="none" stroke="#8A6A2C" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="tpq" type="search" placeholder="Find a topic, e.g. hotel" aria-label="Find a topic" autocomplete="off"></div></div>
-<div class="lib-r"><p class="lib-q">Choose your level</p>${czs('Vyber si úroveň')}
+<div class="lib-r"><div class="lib-top"><p class="lib-q">Choose your level</p>${czs('Vyber si úroveň')}</div><div class="lib-body">
 <div class="lib-s" role="group" aria-label="Choose your level">${BOOKS.map(([L, h, c, t]) => `<button type="button" class="lib-b cz-skip" data-l="${L}" aria-pressed="false" aria-label="${L}, ${LEVEL_NAME[L]}" style="--d:${h}px;--p:${h - 14}px;--c:${c};--t:${t}"><b>${L}</b><i>${LEVEL_NAME[L][0].toUpperCase() + LEVEL_NAME[L].slice(1)}</i></button>`).join('')}<img class="lib-cup" src="../assets/icons/cup.svg" width="62" height="62" alt=""></div>
-<div class="lib-n" aria-live="polite"><span id="lib0">Not sure? <a href="level.html">Find your level</a>${czs('Nevíš? Zjisti svou úroveň.')}</span><span id="lib1" hidden><button type="button" id="libsee" class="cz-skip">Topics</button><button type="button" id="liball">Show all levels</button>${czs('Zobrazit všechny úrovně')}</span></div></div></header>
+<div class="lib-n" aria-live="polite"><span id="lib0">Not sure? <a href="level.html">Find your level</a>${czs('Nevíš? Zjisti svou úroveň.')}</span><span id="lib1" hidden><button type="button" id="libsee" class="cz-skip">Topics</button><button type="button" id="liball">Show all levels</button>${czs('Zobrazit všechny úrovně')}</span></div></div></div></header>
 <nav class="tp-nav tp-hide" aria-label="Shelves">${all.map((x) => `<a href="#${slugify(x[0])}">${esc(x[0])}${czs(esc(x[1]))}</a>`).join('')}</nav>
 ${PICKS.length > 2 ? `<section class="tp-picks tp-hide"><h2>Read one now</h2>${czs('Přečti si hned jeden')}<ul>${PICKS.map((n) => `<li><a href="${topicFile(n)}"><b>${esc((ART[n] || {}).title || 'When do I say \u201cI have been\u201d and when \u201cI was\u201d?')}</b><small>${esc(n)} \u00b7 ${READ[n]} min</small></a></li>`).join('')}</ul></section>` : ''}
 <p class="tp-none" id="tpn">No topic found. Try another word or another level, or <a href="all.html">see all exercises</a>.</p>
