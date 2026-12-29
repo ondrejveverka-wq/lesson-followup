@@ -15,8 +15,8 @@ Good to know:
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Exercises by level, type and topic
-- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 205 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 330 exercises.
+- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 206 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 329 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 353 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 194 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 104 exercises.
@@ -285,9 +285,10 @@ Good to know:
 - [Level 2: new orders today (H12, C18, 3J)](https://lessonfollowup.com/practice/e/spell-codes-orders.html): Listen and write, Spelling and numbers. At work in logistics: new orders arrived today. Listen to the short order codes and write them.
 - [Level 2: in the warehouse (shelf B7)](https://lessonfollowup.com/practice/e/spell-codes-warehouse.html): Listen and write, Spelling and numbers. Logistics English: where is it in the warehouse? Listen to the shelf and gate codes and write them.
 - [Level 2: spell the name (on the phone)](https://lessonfollowup.com/practice/e/spell-names-booking.html): Listen and write, Spelling and numbers. Someone says their surname and spells it, like on the phone at a hotel or an office. Write the name.
-- [Transport and delivery](https://lessonfollowup.com/practice/e/drill-transport-and-delivery.html): Word drill, Word Drill. 116 words, four kinds of task.
-- [Food and drinks](https://lessonfollowup.com/practice/e/drill-food-and-drinks.html): Word drill, Word Drill. 40 words, four kinds of task.
-- [Clothes and shopping](https://lessonfollowup.com/practice/e/drill-clothes-and-shopping.html): Word drill, Word Drill. 31 words, four kinds of task.
+- [Dispatch: trucks, warehouse, calls](https://lessonfollowup.com/practice/e/drill-transport-and-delivery.html): Word drill, Word Drill. 116 words, four kinds of task.
+- [Mixed: numbers, formal verbs, rules](https://lessonfollowup.com/practice/e/drill-everyday-words.html): Word drill, Word Drill. 103 words, four kinds of task.
+- [Food: cooking and restaurant](https://lessonfollowup.com/practice/e/drill-food-and-drinks.html): Word drill, Word Drill. 40 words, four kinds of task.
+- [Clothes: what to wear, returns](https://lessonfollowup.com/practice/e/drill-clothes-and-shopping.html): Word drill, Word Drill. 31 words, four kinds of task.
 - [At the café: what is it? (photos)](https://lessonfollowup.com/practice/e/photo-cafe-menu.html): Multiple choice, Food and drink. Look at the photo and choose the right word from the menu.
 - [Clothes in photos](https://lessonfollowup.com/practice/e/photo-clothes.html): Flip cards, Clothes. Look at the photo, say the word, then flip the card.
 - [The cat at my door](https://lessonfollowup.com/practice/e/story-the-cat-at-my-door-a1.html): Reading, Short stories. Every morning a grey cat waits at Jana’s door. She gives it milk. Then she meets the cat’s real family.
@@ -576,15 +577,14 @@ Good to know:
 - [Level 3: licence plates (a phone call)](https://lessonfollowup.com/practice/e/spell-calls-licence-plates.html): Listen and write, Spelling and numbers. Drivers call the warehouse and say their licence plate, like H12 C1893. Listen and write the whole plate.
 - [Level 3: phone numbers (call me back)](https://lessonfollowup.com/practice/e/spell-calls-phone-numbers.html): Listen and write, Spelling and numbers. Colleagues and customers leave their phone numbers. Listen to the call and write the number.
 - [Level 3: tracking numbers (where is my parcel?)](https://lessonfollowup.com/practice/e/spell-calls-tracking.html): Listen and write, Spelling and numbers. Customers call about their parcels and read the long tracking number. Listen and write it.
-- [Travel and hotels](https://lessonfollowup.com/practice/e/drill-travel-and-hotels.html): Word drill, Word Drill. 43 words, four kinds of task.
-- [Work and jobs](https://lessonfollowup.com/practice/e/drill-work-and-jobs.html): Word drill, Word Drill. 38 words, four kinds of task.
-- [Health and hospital](https://lessonfollowup.com/practice/e/drill-health-and-hospital.html): Word drill, Word Drill. 51 words, four kinds of task.
-- [Everyday words](https://lessonfollowup.com/practice/e/drill-everyday-words.html): Word drill, Word Drill. 103 words, four kinds of task.
-- [Weather](https://lessonfollowup.com/practice/e/drill-weather.html): Word drill, Word Drill. 11 words, four kinds of task.
-- [Animals and nature](https://lessonfollowup.com/practice/e/drill-animals-and-nature.html): Word drill, Word Drill. 15 words, four kinds of task.
-- [School and study](https://lessonfollowup.com/practice/e/drill-school-and-study.html): Word drill, Word Drill. 19 words, four kinds of task.
-- [Halloween](https://lessonfollowup.com/practice/e/drill-halloween.html): Word drill, Word Drill. 19 words, four kinds of task.
-- [Hobbies and free time](https://lessonfollowup.com/practice/e/drill-hobbies-and-free-time.html): Word drill, Word Drill. 18 words, four kinds of task.
+- [Travel: hotel, airport, packing](https://lessonfollowup.com/practice/e/drill-travel-and-hotels.html): Word drill, Word Drill. 43 words, four kinds of task.
+- [Work: job names, office, careers](https://lessonfollowup.com/practice/e/drill-work-and-jobs.html): Word drill, Word Drill. 38 words, four kinds of task.
+- [Health: body, injuries, hospital](https://lessonfollowup.com/practice/e/drill-health-and-hospital.html): Word drill, Word Drill. 51 words, four kinds of task.
+- [Weather: sunny, stormy, humid](https://lessonfollowup.com/practice/e/drill-weather.html): Word drill, Word Drill. 11 words, four kinds of task.
+- [Animals: birds, insects, wildlife](https://lessonfollowup.com/practice/e/drill-animals-and-nature.html): Word drill, Word Drill. 15 words, four kinds of task.
+- [School: exams, classroom, university](https://lessonfollowup.com/practice/e/drill-school-and-study.html): Word drill, Word Drill. 19 words, four kinds of task.
+- [Halloween: ghosts, witches, costumes](https://lessonfollowup.com/practice/e/drill-halloween.html): Word drill, Word Drill. 19 words, four kinds of task.
+- [Hobbies: outdoors, crafts, music](https://lessonfollowup.com/practice/e/drill-hobbies-and-free-time.html): Word drill, Word Drill. 18 words, four kinds of task.
 - [Numbers in order: 1st, 2nd, 3rd…](https://lessonfollowup.com/practice/e/rank-ordinals-match.html): Matching, Rankings: first, second, third. Match the short form with the word.
 - [First, second, third: complete the sentence](https://lessonfollowup.com/practice/e/rank-ordinals-gap.html): Gap fill, Rankings: first, second, third. Write the number in words.
 - [Favourite films: read the list](https://lessonfollowup.com/practice/e/rank-films-quiz.html): Multiple choice, Rankings: first, second, third. A made-up list of the top films. Find the right number.
@@ -857,15 +857,15 @@ Good to know:
 - [Step 3 · Conversation: The national animal](https://lessonfollowup.com/practice/e/steps-pp-past-3.html): Conversation, Step by step: present perfect or past simple. Scotland chose a very strange animal.
 - [The man who sold the Eiffel Tower](https://lessonfollowup.com/practice/e/listen-eiffel-b1.html): Listening, Listening: true stories. In 1925 a con man sold the Eiffel Tower. Then he tried to sell it again.
 - [Where are our chairs?](https://lessonfollowup.com/practice/e/listen-delivery-b1.html): Listening, Listening: business English. Mark calls a supplier about a late delivery. The reason is very small, and very funny.
-- [Crime and law](https://lessonfollowup.com/practice/e/drill-crime-and-law.html): Word drill, Word Drill. 25 words, four kinds of task.
-- [Linking words](https://lessonfollowup.com/practice/e/drill-linking-words.html): Word drill, Word Drill. 36 words, four kinds of task.
-- [Feelings and personality](https://lessonfollowup.com/practice/e/drill-feelings-and-personality.html): Word drill, Word Drill. 30 words, four kinds of task.
-- [Family and relationships](https://lessonfollowup.com/practice/e/drill-family-and-relationships.html): Word drill, Word Drill. 26 words, four kinds of task.
-- [Money and accounting](https://lessonfollowup.com/practice/e/drill-money-and-accounting.html): Word drill, Word Drill. 32 words, four kinds of task.
-- [Environment and nature](https://lessonfollowup.com/practice/e/drill-environment-and-nature.html): Word drill, Word Drill. 31 words, four kinds of task.
-- [Adjectives](https://lessonfollowup.com/practice/e/drill-adjectives.html): Word drill, Word Drill. 27 words, four kinds of task.
-- [Holidays and parties](https://lessonfollowup.com/practice/e/drill-holidays-and-parties.html): Word drill, Word Drill. 74 words, four kinds of task.
-- [Opinions](https://lessonfollowup.com/practice/e/drill-opinions.html): Word drill, Word Drill. 20 words, four kinds of task.
+- [Crime: courts, lawsuits, theft](https://lessonfollowup.com/practice/e/drill-crime-and-law.html): Word drill, Word Drill. 25 words, four kinds of task.
+- [Linking words: unless, despite, and AI talk](https://lessonfollowup.com/practice/e/drill-linking-words.html): Word drill, Word Drill. 36 words, four kinds of task.
+- [Feelings: character and horror](https://lessonfollowup.com/practice/e/drill-feelings-and-personality.html): Word drill, Word Drill. 30 words, four kinds of task.
+- [Family: wedding, dating, arguments](https://lessonfollowup.com/practice/e/drill-family-and-relationships.html): Word drill, Word Drill. 26 words, four kinds of task.
+- [Money: banking and accounting](https://lessonfollowup.com/practice/e/drill-money-and-accounting.html): Word drill, Word Drill. 32 words, four kinds of task.
+- [Environment: climate, recycling](https://lessonfollowup.com/practice/e/drill-environment-and-nature.html): Word drill, Word Drill. 31 words, four kinds of task.
+- [Adjectives: colours, very big or small](https://lessonfollowup.com/practice/e/drill-adjectives.html): Word drill, Word Drill. 27 words, four kinds of task.
+- [Holidays: Christmas and festivals](https://lessonfollowup.com/practice/e/drill-holidays-and-parties.html): Word drill, Word Drill. 74 words, four kinds of task.
+- [Opinions: agreeing and disagreeing](https://lessonfollowup.com/practice/e/drill-opinions.html): Word drill, Word Drill. 20 words, four kinds of task.
 - [Who is fourth? Race and team ranking](https://lessonfollowup.com/practice/e/rank-race-quiz.html): Multiple choice, Rankings: first, second, third. Read the results. One rider can be fourth while his team is third.
 - [Your favourite thing: who is number one?](https://lessonfollowup.com/practice/e/rank-speak.html): Speaking, Rankings: first, second, third. Talk about your favourite sport, film or series and the ranking in it.
 - [Spin: your top three](https://lessonfollowup.com/practice/e/rank-wheel.html): Spin the wheel, Rankings: first, second, third. Spin the wheel and talk for one minute about your own ranking.
@@ -1156,11 +1156,11 @@ Good to know:
 - [Czech false friends at work: actual, control, provision](https://lessonfollowup.com/practice/e/biz-false-friends-b2.html): Multiple choice, Business English: words and collocations. aktuální is not actual, kontrolovat is not control, provize is not provision.
 - [The summer people couldn’t stop dancing](https://lessonfollowup.com/practice/e/listen-dancing-b2.html): Listening, Listening: true stories. Strasbourg, 1518: hundreds of people danced for weeks – and the doctors prescribed more dancing.
 - [Friday is the worst day to launch](https://lessonfollowup.com/practice/e/listen-launch-b2.html): Listening, Listening: business English. Two colleagues look at the data and change the date of a product launch.
-- [Phrasal verbs](https://lessonfollowup.com/practice/e/drill-phrasal-verbs.html): Word drill, Word Drill. 39 words, four kinds of task.
-- [Countries and culture](https://lessonfollowup.com/practice/e/drill-countries-and-culture.html): Word drill, Word Drill. 45 words, four kinds of task.
-- [Politics and elections](https://lessonfollowup.com/practice/e/drill-politics-and-elections.html): Word drill, Word Drill. 12 words, four kinds of task.
-- [Home and house](https://lessonfollowup.com/practice/e/drill-home-and-house.html): Word drill, Word Drill. 20 words, four kinds of task.
-- [News and media](https://lessonfollowup.com/practice/e/drill-news-and-media.html): Word drill, Word Drill. 20 words, four kinds of task.
+- [Phrasal verbs: give up, look after, turn on](https://lessonfollowup.com/practice/e/drill-phrasal-verbs.html): Word drill, Word Drill. 39 words, four kinds of task.
+- [Countries: US English and history](https://lessonfollowup.com/practice/e/drill-countries-and-culture.html): Word drill, Word Drill. 45 words, four kinds of task.
+- [Elections: candidates and voting](https://lessonfollowup.com/practice/e/drill-politics-and-elections.html): Word drill, Word Drill. 12 words, four kinds of task.
+- [Home: appliances, describing a flat](https://lessonfollowup.com/practice/e/drill-home-and-house.html): Word drill, Word Drill. 20 words, four kinds of task.
+- [News: headlines, fake news, slang](https://lessonfollowup.com/practice/e/drill-news-and-media.html): Word drill, Word Drill. 20 words, four kinds of task.
 - [Hard word → easy phrase: deteriorate → get worse](https://lessonfollowup.com/practice/e/b1-simple-words-match-2.html): Matching, B1 Preliminary: exam practice. Many long Latin words have a short English phrase. Match them.
 - [I was going to call you…](https://lessonfollowup.com/practice/e/future-past-quiz.html): Multiple choice, Future in the past: was going to, would. Plans and predictions that were in the future then.
 - [It was supposed to be funny](https://lessonfollowup.com/practice/e/future-past-gap.html): Gap fill, Future in the past: was going to, would. One word in each gap: about, due, would, were, on…
@@ -1301,8 +1301,8 @@ Good to know:
 - [Negotiating: provided that, meet halfway, common ground](https://lessonfollowup.com/practice/e/biz-negotiation-c1.html): Multiple choice, Business English: negotiating. Make offers, set conditions and say no politely.
 - [Business words: stakeholder, bottleneck, streamline](https://lessonfollowup.com/practice/e/biz-vocab-match-c1.html): Matching, Business English: words and collocations. Words from reports, meetings and LinkedIn.
 - [The war Australia lost to birds](https://lessonfollowup.com/practice/e/listen-emu-c1.html): Listening, Listening: true stories. In 1932 the Australian army sent soldiers with machine guns to fight emus. It did not go to plan.
-- [Idioms](https://lessonfollowup.com/practice/e/drill-idioms.html): Word drill, Word Drill. 25 words, four kinds of task.
-- [Formal and informal](https://lessonfollowup.com/practice/e/drill-formal-and-informal.html): Word drill, Word Drill. 27 words, four kinds of task.
+- [Idioms: piece of cake, break the ice](https://lessonfollowup.com/practice/e/drill-idioms.html): Word drill, Word Drill. 25 words, four kinds of task.
+- [Formal English: obtain, assist](https://lessonfollowup.com/practice/e/drill-formal-and-informal.html): Word drill, Word Drill. 27 words, four kinds of task.
 - [Never have I … : inversion](https://lessonfollowup.com/practice/e/inversion-quiz-c1.html): Multiple choice, Inversion and cleft sentences. After a negative word at the start, the verb comes before the subject.
 - [The reference](https://lessonfollowup.com/practice/e/story-the-reference-c1.html): Reading, Short stories. Alena wants to get rid of a colleague, so she writes him a very careful letter. A year later, he is the one reading hers.
 - [The patient fish](https://lessonfollowup.com/practice/e/story-the-patient-fish-c1.html): Reading, Short stories. Thirty years ago, a tired translator made up a proverb. Now a young editor cannot find it in any dictionary.
