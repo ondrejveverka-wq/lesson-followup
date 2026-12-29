@@ -1,5 +1,6 @@
 """Records the listenings of tools/roads/*-listenings.txt with the offline voices of kk.py (British).
 Run:  KOKORO_DIR=/tmp/kdl python3 tools/audio/build_roads.py [name …]   (no name = only the missing ones)"""
+# Listenings recorded in Google AI Studio (Gemini TTS) are kept: never name them here, or they are replaced by the offline voices.
 import json, os, subprocess, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(__file__))
