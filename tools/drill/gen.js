@@ -8,7 +8,7 @@ const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx
 for (const m of html.matchAll(/<script src="(exercises[^"?]*\.js)/g)) if (!/exercises-drills/.test(m[1])) vm.runInContext('(function(window){' + fs.readFileSync(P(m[1]), 'utf8') + '\n})(window)', ctx);
 for (const f of ['cz-tr.js', 'cz-tr-new.js', 'cz-tr-lifted.js', 'cz-tr-upper.js', 'cz-tr-grammar.js', 'cz-tr-accounting.js', 'cz-tr-opts.js']) vm.runInContext('(function(window){' + fs.readFileSync(P(f), 'utf8') + '\n})(window)', ctx);
 for (const f of ['drill-topics.js', 'drill-words.js']) vm.runInContext('(function(window){' + fs.readFileSync(P(f), 'utf8') + '\n})(window)', ctx);
-const EX = ctx.window.EXERCISES, CZ = ctx.window.CZ_TR, TOPIC = ctx.window.lfDrillTopic;
+const EX = ctx.window.EXERCISES, CZ = ctx.window.CZ_TR, TOPIC = ctx.window.lfDrillTopic, NAME = ctx.window.lfDrillName;
 const good = (w) => w && w.length >= 3 && w.length <= 28 && !/[.?!:;]$/.test(w) && w.split(' ').length <= 4 && !/^img:/.test(w);
 const seen = {}, sets = {};
 for (const slug of Object.keys(EX)) {
@@ -28,7 +28,7 @@ for (const [set, o] of Object.entries(sets)) {
   if (o.words.length < 10) continue;
   const level = Object.entries(o.lv).sort((a, b) => b[1] - a[1])[0][0], slug = 'drill-' + slugify(set).slice(0, 48);
   if (out[slug]) continue;
-  out[slug] = { type: 'drill', level, pack: 'Word Drill', area: 'vocab', tags: ['vocabulary', 'words', 'translation', 'spelling'], title: set,
+  out[slug] = { type: 'drill', level, pack: 'Word Drill', area: 'vocab', tags: ['vocabulary', 'words', 'translation', 'spelling'], title: NAME(set),
     description: o.words.length + ' words, four kinds of task.', set, words: o.words };
 }
 if (process.argv[2] === '--words') { fs.writeFileSync(process.argv[3], JSON.stringify(Object.values(sets).flatMap((o) => o.words.map((x) => x[0])))); process.exit(0); }

@@ -49,6 +49,7 @@
       return d + (w.length - i) + (t.length - j) <= 1;
     });
   }
+  function name(n) { return window.lfDrillName ? window.lfDrillName(n) : n; }
   var level = ls('lf-drill-level', null), state = null;
   if (level == null) { level = ''; try { var tested = localStorage.getItem('lf-level') || ''; if (LEVELS.indexOf(tested) > -1) level = tested; } catch (e) {} } /* the level test chose a level: start with its words */
   var qs = new URLSearchParams(location.search), fromEx = qs.get('e') && EX[qs.get('e')] ? qs.get('e') : '';
@@ -115,7 +116,7 @@
       if (q) {
         var qs = q.split(/\s+/).filter(Boolean);
         var wordHits = pool().concat(my).filter(function (b) { return qs.every(function (t) { return like(b.k, t) || like(fold(b.cz), t); }); });
-        shown = names.filter(function (n) { var nf = fold(n); return qs.every(function (t) { return like(nf, t); }) || sets[n].some(function (b) { return wordHits.indexOf(b) > -1; }); });
+        shown = names.filter(function (n) { var nf = fold(n + ' ' + name(n)); return qs.every(function (t) { return like(nf, t); }) || sets[n].some(function (b) { return wordHits.indexOf(b) > -1; }); });
         hits = wordHits;
       }
       if (q && hits.length >= 5) { var fb = el('button', 'btn go dl-foundgo', 'Drill the ' + hits.length + ' words matching \u201C' + sin.value.trim() + '\u201D'); fb.type = 'button'; fb.onclick = function () { start(hits); }; found.append(fb); }
@@ -123,7 +124,7 @@
         var w = sets[n], s = setStats(w), best = w.length ? Math.round(w.reduce(function (a, x) { return a + Math.min(lvl(x.k), MAXB); }, 0) / w.length) : 0;
         var c = el('button', 'dl-set'); c.type = 'button';
         var band = el('span', 'dl-band c' + (n.length + ix) % 5); band.append(el('i', '', 'Aa'), el('em', '', String(w.length))); band.setAttribute('aria-hidden', 'true');
-        var bd = el('span', 'dl-body'); bd.append(el('b', '', n), el('small', '', w.length + ' words' + (s.learned ? ' \u00b7 ' + s.learned + ' learned' : '')), beans(best)); c.append(band, bd);
+        var bd = el('span', 'dl-body'); bd.append(el('b', '', name(n)), el('small', '', w.length + ' words' + (s.learned ? ' \u00b7 ' + s.learned + ' learned' : '')), beans(best)); c.append(band, bd);
         c.onclick = function () { start(w); }; grid.append(c);
       });
       if (!shown.length) none.textContent = q ? 'Nothing found. Try another word, in English or Czech.' : 'No sets at this level yet. Try another level.';

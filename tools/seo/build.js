@@ -142,8 +142,8 @@ for (const A of [...ARTICLES].reverse()) {
 const NOHUB = /yes, but only|where are my keys|english games|made for you|a2 level check|students logistics|just a minute/i;
 const GRAMMAR_TOPICS = new Set(TOPICS.map((t) => t[0]).filter((n) => !/^(Business English|Accounting|Idioms|Collocations|Phrasal verbs|Linking words|Spelling and numbers)$/.test(n) && !ARTICLES.some((A) => A.name === n && !A.grammar)));
 for (const A of ARTICLES) if (A.grammar) GRAMMAR_TOPICS.add(A.name);
-const topicOf = (k) => { if (OWN_TOPIC[k]) return OWN_TOPIC[k]; const e = EX[k], text = [e.pack || '', plain(e.title), k.startsWith('pp-') ? 'pp-' : ''].join(' ');
-  for (const [n, re] of TOPICS) if (re.test(e.pack || '') || re.test(plain(e.title)) || (n === 'Present perfect' && k.startsWith('pp-'))) return n;
+const topicOf = (k) => { if (OWN_TOPIC[k]) return OWN_TOPIC[k]; const e = EX[k], title = plain(e.type === 'drill' ? e.set : e.title), text = [e.pack || '', title, k.startsWith('pp-') ? 'pp-' : ''].join(' '); /* a Word Drill is filed by its set, not by the longer name people see */
+  for (const [n, re] of TOPICS) if (re.test(e.pack || '') || re.test(title) || (n === 'Present perfect' && k.startsWith('pp-'))) return n;
   return e.pack && !NOHUB.test(e.pack) ? plain(e.pack) : ''; };
 const TOPIC = {}; slugs.forEach((k) => { TOPIC[k] = topicOf(k); });
 const topicGroups = {}; slugs.forEach((k) => { if (TOPIC[k]) (topicGroups[TOPIC[k]] = topicGroups[TOPIC[k]] || []).push(k); });
