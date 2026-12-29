@@ -1,0 +1,7 @@
+number	original name	modified (Prague time)	length (s)
+01	Generated Audio December 29, 2026 - 12_18AM.wav	2026-12-29 00:18:19	55.420000
+02	Generated Audio December 29, 2026 - 12_39AM.wav	2026-12-29 00:39:03	61.620000
+03	Generated Audio December 29, 2026 - 12_42AM.wav	2026-12-29 00:42:57	6.550000
+04	Generated Audio December 29, 2026 - 12_13PM.wav	2026-12-29 12:13:13	66.820000
+05	Generated Audio December 29, 2026 - 1_17PM.wav	2026-12-29 13:17:08	73.880000
+06	Generated Audio December 29, 2026 - 1_17PM (1).wav	2026-12-29 13:17:38	73.880000
