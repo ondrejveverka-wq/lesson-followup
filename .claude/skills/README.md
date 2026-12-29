@@ -15,6 +15,10 @@ Enabled in `.claude/settings.json` as the `ecc@ecc` plugin from https://github.c
 It brings 300+ skills, ~70 agents, ~100 commands and ~30 hooks that run on prompts, edits and session start/stop.
 Its skills are namespaced, e.g. `/ecc:seo`. To turn it off, set `"ecc@ecc": false` in `.claude/settings.json`.
 
+## This site's own jobs (29 Dec 2026)
+`ship-site-change` (check, merge, confirm live), `add-site-content` (exercises, articles, roads, recordings),
+`deploy-teacher-server` (production server and database), `test-as-users` (whole-site testing).
+
 ## Updating
 Emil skills: re-copy the folders from the upstream repo. ECC updates itself as a plugin.
 Licences are in `_licenses/`.

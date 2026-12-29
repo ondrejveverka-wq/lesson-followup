@@ -532,6 +532,13 @@ html body .list .ex .ex-art{background:var(--ta)!important}
 html.ecb-night body .list .ex .ex-art{background:color-mix(in srgb,var(--ta) 74%,#0E1A33)!important}
 html body .list .ex .ex-art .cart{height:104px}
 @media (min-width:641px){html body .list .ex .ex-art .cart{height:136px}}
+/* 29 Dec 2026: one column on every screen size. On computers it was a wrapping row, so spare height in a card was shared out
+   between its lines: pictures and titles sat at different heights. Now the text takes the spare space and Like/Print stay at the
+   bottom. The card clips the picture, so no white shows in its top corners. */
+html:not(#z):not(#z) body .list .ex.hasart{flex-direction:column;flex-wrap:nowrap;overflow:hidden}
+html:not(#z):not(#z) body .list .ex.hasart .ex-b{flex:1 0 auto;width:100%}
+html:not(#z):not(#z) body .list .ex.hasart .lfl{flex:0 0 auto}
+html body .list .ex .ex-art{border-radius:0}
 .cart .p,.cart .y,.cart .bl{stroke:#0E1A33;stroke-width:1.6}
 .cart .p{fill:#fff}.cart .y{fill:#FFD23F}.cart .i{fill:#1E2F5C}.cart .g{fill:rgba(255,255,255,.75)}
 .cart .bl{fill:#fff;stroke:#0E1A33;stroke-dasharray:4 3}
