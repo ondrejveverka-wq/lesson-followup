@@ -67,7 +67,13 @@
   function setStats(words) { var l = 0, d = 0; words.forEach(function (w) { if (lvl(w.k) >= MAXB) l++; if (lvl(w.k) > 0 && due(w.k)) d++; }); return { learned: l, due: d }; }
 
   /* while a round runs the page shows only the round (menu, tabs, footer, QR hidden by CSS html.dl-focus) */
-  function focus(on) { if (opts.words) return; document.documentElement.classList.toggle('dl-focus', !!on); try { window.scrollTo(0, 0); } catch (e) {} }
+  function focus(on) {
+    if (opts.words) return;
+    var root = document.documentElement, was = root.classList.contains('dl-focus');
+    root.classList.toggle('dl-focus', !!on);
+    /* jump to the top only around a round; just opening the drill (the tab on Practice) must not move the page */
+    if (on || was) try { window.scrollTo(0, 0); } catch (e) {}
+  }
   function exHome() {
     focus(false);
     var x = EX[fromEx], ws = exWords(fromEx); state = null; root.innerHTML = '';
