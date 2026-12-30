@@ -43,6 +43,11 @@ const PICS = {
     `${text(16, 28, 'If it rains, I will take an umbrella.', B)}${line(78)}${tag(70, 78)}${cloud(250, 74)}${text(250, 110, 'maybe tomorrow', MID)}
 <path d="M16 130H324" stroke="${GOLD}" stroke-width="1.500" stroke-dasharray="4 5"/>
 ${text(16, 156, 'If it rained, I would take an umbrella.', B)}${line(206)}${tag(70, 206)}${sun(135, 204)}${text(238, 196, 'It isn’t raining now.', MID)}${text(16, 244, 'The verb is past, but it means now.')}`),
+  'mixed-then-now': () => box(176, 'A line with last night on the left and now on the right. Last night: I didn’t sleep well. An arrow goes from last night to now. Now: I’m tired. The sentence: If I had slept well, I wouldn’t be tired.',
+    `${text(16, 28, 'If I had slept well, I wouldn’t be tired.', B)}${line(104)}<path d="M84 82Q170 32 250 78m-12-1l12 1 1-12" fill="none" stroke="${GOLD}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="70" cy="104" r="17" fill="${NAVY}"/><path d="M75 95a10 10 0 1 0 3 14 8 8 0 0 1-3-14z" fill="#F2C94C"/>${tag(270, 104)}${text(70, 142, 'last night', MID + ' ' + B)}${text(270, 142, 'the result', MID + ' ' + B)}${text(70, 162, 'I slept badly.', MID)}${text(270, 162, 'I’m tired.', MID)}`),
+  'mixed-always-then': () => box(196, 'A line with now on the right. A long red bar goes over the whole line: I’m shy, always. One point in the past is the party: I didn’t talk to her. The sentence: If I weren’t so shy, I would have talked to her.',
+    `${text(16, 28, 'If I weren’t so shy,', B)}${text(16, 48, 'I would have talked to her.', B)}<rect x="20" y="68" width="300" height="30" rx="15" fill="#FBE9B0" stroke="${GOLD}" stroke-width="2"/>${text(170, 88, 'I’m shy: then, now, always', MID)}${line(130)}<path d="M100 100v16" stroke="${GOLD}" stroke-width="3"/><circle cx="100" cy="130" r="9" fill="#F2C94C" stroke="${NAVY}" stroke-width="2"/>${tag(270, 130)}${text(100, 164, 'at the party', MID + ' ' + B)}${text(100, 184, 'I didn’t talk to her.', MID)}`),
   'places': () => box(236, 'Word order. I always walk to work: always stands before the verb. I am always hungry: always stands after am. I swim twice a week: twice a week stands at the end.',
     text(16, 28, 'before the verb', B) + blocks(38, [['I', 34], ['always', 74, 1], ['walk', 58], ['to work', 76]])
     + text(16, 102, 'after am, is, are', B) + blocks(112, [['I', 34], ['am', 46], ['always', 74, 1], ['hungry', 74]])
@@ -56,6 +61,8 @@ const CZ = {
   'interview': 'Na obrázku: „Bydlíte v Pardubicích?“ „Dřív jsem tam bydlel. Teď bydlím tady.“',
   'get-used': 'Na obrázku: Je to nové. Zvykám si na to. Jsem na to zvyklý.',
   'if-two': 'Na obrázku: Jestli bude pršet, vezmu si deštník (možná zítra). Kdyby pršelo, vzal bych si deštník (teď neprší). Sloveso je v minulém čase, ale znamená teď.',
+  'mixed-then-now': 'Na obrázku: Kdybych se dobře vyspal, nebyl bych unavený. V noci jsem spal špatně. Výsledek teď: jsem unavený.',
+  'mixed-always-then': 'Na obrázku: Kdybych nebyl tak stydlivý, promluvil bych si s ní. Stydlivý jsem pořád. Na té párty jsem s ní nemluvil.',
   'places': 'Na obrázku: před slovesem (Do práce vždycky chodím pěšky), za am, is, are (Mám pořád hlad), na konci (Plavu dvakrát týdně).',
 };
 module.exports = (name) => { if (!PICS[name] || !CZ[name]) throw new Error('no drawn picture ' + name); return `${PICS[name]()}<span class="lfcz" lang="cs">${CZ[name]}</span>`; };

@@ -7217,6 +7217,182 @@ const ADD = {
    }
   ]
  },
+ "mixedcond-true-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Mixed conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "mixed conditionals"
+  ],
+  "title": "What really happened?",
+  "description": "Read the sentence with if and choose what is true.",
+  "instructions": "Read the sentence with if and choose what is true.",
+  "items": [
+   {
+    "q": "If I had slept well, I wouldn’t be so tired.",
+    "options": [
+     "I slept badly and I’m tired now.",
+     "I slept well and I’m not tired.",
+     "I will sleep well tonight."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If Eva weren’t so shy, she would have talked to him.",
+    "options": [
+     "Eva is shy, so she didn’t talk to him.",
+     "Eva isn’t shy and she talked to him.",
+     "Eva was shy as a child, but she isn’t now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If we had taken the train, we would be at home now.",
+    "options": [
+     "We didn’t take the train and we aren’t at home yet.",
+     "We took the train and we’re at home.",
+     "We want to take the train later."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If he didn’t love his job, he would have left years ago.",
+    "options": [
+     "He loves his job and he still works there.",
+     "He doesn’t love his job, but he stays.",
+     "He left his job years ago."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I would speak French now if my mum had taught me.",
+    "options": [
+     "My mum didn’t teach me and I don’t speak French.",
+     "My mum taught me and I speak French.",
+     "My mum is teaching me French now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If I had a driving licence, I would have driven you to the airport.",
+    "options": [
+     "I don’t have a licence, so I didn’t drive you.",
+     "I have a licence and I drove you.",
+     "I had a licence, but I lost it."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "mixedcond-fact-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Mixed conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "mixed conditionals"
+  ],
+  "title": "From the truth to if",
+  "description": "Read what is true. Then finish the sentence with if.",
+  "instructions": "Read what is true. Then finish the sentence with if.",
+  "items": [
+   {
+    "text": "I didn’t learn to drive, so I go by bus every day. If I ___ (learn) to drive, I wouldn’t go by bus every day.",
+    "answer": [
+     "had learned",
+     "had learnt",
+     "’d learned",
+     "'d learned",
+     "’d learnt",
+     "'d learnt"
+    ]
+   },
+   {
+    "text": "We don’t have a garden, so we didn’t get a dog. If we ___ (have) a garden, we would have got a dog.",
+    "answer": [
+     "had"
+    ]
+   },
+   {
+    "text": "She moved to Brno, so we aren’t neighbours any more. If she ___ (not move) to Brno, we would still be neighbours.",
+    "answer": [
+     "hadn’t moved",
+     "hadn't moved",
+     "had not moved"
+    ]
+   },
+   {
+    "text": "He’s afraid of dogs, so he didn’t come in. If he weren’t afraid of dogs, he ___ (come) in.",
+    "answer": [
+     "would have come",
+     "’d have come",
+     "'d have come"
+    ]
+   },
+   {
+    "text": "I ate the whole cake and now I feel sick. If I hadn’t eaten the whole cake, I ___ (not feel) sick now.",
+    "answer": [
+     "wouldn’t feel",
+     "wouldn't feel",
+     "would not feel"
+    ]
+   },
+   {
+    "text": "I don’t know Petr, so I didn’t say hello to him. If I knew Petr, I ___ (say) hello to him.",
+    "answer": [
+     "would have said",
+     "’d have said",
+     "'d have said"
+    ]
+   }
+  ]
+ },
+ "mixedcond-lost-dialogue": {
+  "type": "dialogue",
+  "level": "B2",
+  "pack": "Mixed conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "mixed conditionals"
+  ],
+  "title": "Lost in the mountains",
+  "description": "Write the verb in brackets in the right form.",
+  "instructions": "Write the verb in brackets in the right form.",
+  "lines": [
+   [
+    "Adam",
+    "We’re lost, and it’s getting dark."
+   ],
+   [
+    "Tom",
+    "If you had charged your phone last night, we {would know|’d know|'d know} (know) the way now."
+   ],
+   [
+    "Adam",
+    "And if you {weren’t|weren't|were not|wasn’t|wasn't|was not} (not be) so stubborn, we would have turned back an hour ago."
+   ],
+   [
+    "Tom",
+    "OK, OK. If we {had taken|’d taken|'d taken} (take) a map this morning, we wouldn’t be here now."
+   ],
+   [
+    "Adam",
+    "And I’m hungry! We {would have|’d have|'d have} (have) something to eat now if you hadn’t eaten all the sandwiches."
+   ],
+   [
+    "Tom",
+    "There are three apples in my bag. If I {liked} (like) apples, I would have eaten them too."
+   ],
+   [
+    "Adam",
+    "Apples! You’re my hero."
+   ]
+  ]
+ },
  "listen-interview-a2": {
   "type": "listen",
   "level": "A2",

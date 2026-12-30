@@ -826,6 +826,23 @@ beused-order|1|Never stands between will and get.|Never stojí mezi will a get.
 beused-order|2|Not follows are.|Not stojí za are.
 beused-order|3|How long did it take you to + verb.|How long did it take you to + sloveso.
 beused-order|4|Got is the past of get, used stays the same.|Got je minulý čas od get, used se nemění.
+mixedcond-true-quiz|0|Both halves say the opposite of the truth: slept badly then, tired now.|Obě půlky říkají opak skutečnosti: tehdy špatný spánek, teď únava.
+mixedcond-true-quiz|1|Weren’t is about what she is like. Would have talked is about that day.|Weren’t mluví o tom, jaká je. Would have talked mluví o tom dni.
+mixedcond-true-quiz|2|Had taken: it didn’t happen. Would be now: it isn’t true now.|Had taken: nestalo se to. Would be now: teď to neplatí.
+mixedcond-true-quiz|3|Turn both halves round: he loves it, he didn’t leave.|Obě půlky otoč: má ji rád, neodešel.
+mixedcond-true-quiz|4|The if-part can come second. The meaning doesn’t change.|Část s if může být druhá. Význam se nemění.
+mixedcond-true-quiz|5|Had is the past simple of have here: I don’t have a licence, also today.|Had je tu minulý čas slovesa have: řidičák nemám ani dnes.
+mixedcond-fact-gap|0|The learning is in the past: had + past participle.|Učení je v minulosti: had + příčestí minulé.
+mixedcond-fact-gap|1|No garden now either, so the if-part has the past simple.|Zahradu nemáme ani teď, proto je v části s if minulý čas prostý.
+mixedcond-fact-gap|2|She moved in the past: hadn’t + past participle.|Přestěhovala se v minulosti: hadn’t + příčestí minulé.
+mixedcond-fact-gap|3|He didn’t come in that day, so the result is in the past: would have + past participle.|Dovnitř nešel tehdy, výsledek je v minulosti: would have + příčestí minulé.
+mixedcond-fact-gap|4|The result is now: would + the base form.|Výsledek je teď: would + základní tvar.
+mixedcond-fact-gap|5|I didn’t say hello then: would have + past participle.|Nepozdravil jsem ho tehdy: would have + příčestí minulé.
+mixedcond-lost-dialogue|d0|Now is in this half: would + the base form.|V téhle půlce je now: would + základní tvar.
+mixedcond-lost-dialogue|d1|Tom is stubborn in general, so the if-part has the past simple.|Tom je tvrdohlavý pořád, proto je v části s if minulý čas prostý.
+mixedcond-lost-dialogue|d2|This morning is over: had + past participle.|Dnešní ráno už je pryč: had + příčestí minulé.
+mixedcond-lost-dialogue|d3|Something to eat now: would + have.|Něco k jídlu teď: would + have.
+mixedcond-lost-dialogue|d4|He never likes apples, not only today: past simple.|Jablka nemá rád nikdy, nejen dnes: minulý čas prostý.
 listen-interview-a2|0|You hear: “The café is next to my bus stop.”|Uslyšíš, že kavárna je vedle její zastávky.
 listen-interview-a2|1|You hear: “Last summer I worked in an ice cream shop.”|Uslyšíš „in an ice cream shop“.
 listen-interview-a2|2|Martin asks: “How long did you work there?” She says: “Two months.”|Na otázku „How long“ odpoví „Two months“.

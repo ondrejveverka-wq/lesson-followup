@@ -788,7 +788,7 @@ const ownLine = (order) => { const base = '<path d="M16 88H324" stroke="#0E1A33"
   return `<svg viewBox="0 0 340 254" role="img" aria-label="Two timelines. I have been to Italy: an arrow from now back into the past, no exact time. I was in Italy a year and a half ago: one point on the line." style="display:block;width:100%;max-width:520px;height:auto;margin:14px 0;background:#FBF5E6;border:1.5px solid #D9B968;border-radius:14px" font-family="DM Sans,Inter,Arial,sans-serif" fill="#0E1A33">${row[order[0]]}<path d="M16 128H324" stroke="#D9B968"/><g transform="translate(0 126)">${row[order[1]]}</g></svg>`; };
 const TOPIC_OWN = {
   'Conditionals': `<h2>How I explain it in class</h2>${czs('Jak to vysvětluju v hodině')}
-<p><b>What do you need?</b> When you speak normally, zero, first and second are enough for almost every conversation. The third and the mixed conditional can wait, unless you are getting ready for an exam.</p>
+<p><b>What do you need?</b> When you speak normally, zero, first and second are enough for almost every conversation. The third and the <a href="topic-mixed-conditionals.html">mixed conditional</a> can wait, unless you are getting ready for an exam.</p>
 ${czs('Co potřebuješ? Když normálně mluvíš, nultý, první a druhý typ ti stačí skoro na každý rozhovor. Třetí a smíšený typ počkají, pokud se nechystáš na zkoušku.')}
 <p>First or second? I always show the same two pairs:</p>
 ${czs('První, nebo druhý? Ukazuju pořád stejné dvě dvojice:')}
