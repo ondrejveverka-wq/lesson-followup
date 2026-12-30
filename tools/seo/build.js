@@ -543,19 +543,6 @@ Object.assign(TOPIC_CHART, {
 ${tbl(FORM3, [['I', 'I <b>am working</b>.', 'I <b>am not working</b>.', '<b>Am</b> I <b>working</b>?'], ['he / she / it', 'She <b>is working</b>.', 'She <b>isn\u2019t working</b>.', '<b>Is</b> she <b>working</b>?'], ['you / we / they', 'They <b>are working</b>.', 'They <b>aren\u2019t working</b>.', '<b>Are</b> they <b>working</b>?']])}
 <p><b>Spelling of -ing:</b> most verbs add <b>-ing</b> (work → working). Drop the silent -e (make → making), but be and verbs in -ee keep it (being, seeing). A short verb that ends in one vowel + one consonant doubles the last letter (sit → si<b>tt</b>ing, run → ru<b>nn</b>ing). A longer verb doubles it only when the last syllable is stressed (begin → begi<b>nn</b>ing, but visit → visiting). We never double w, x or y (play → playing). British English also doubles l: travelling. -ie becomes -ying (lie → lying).</p>
 ${czs('Pravopis -ing: většina sloves přidá -ing (working). Němé -e vypustíme (making), ale be a slovesa na -ee ho nechávají (being, seeing). Krátká slovesa, která končí na jednu samohlásku a jednu souhlásku, poslední písmeno zdvojí (sitting, running). Delší slovesa jen tehdy, když je přízvuk na poslední slabice (beginning, ale visiting). -ie se mění na -ying (lying).')}
-<h2>What does it say?</h2>${czs('Co tím říkáš?')}
-<p>Think of a <b>live camera</b>. You look at it and say what is happening <b>right now</b>. Try it: open the <a href="https://www.abbeyroad.com/crossing" rel="noopener" target="_blank">live camera at the Abbey Road crossing</a> in London. What are the people doing? They<b>’re crossing</b> the road. Somebody <b>is taking</b> a photo.</p>
-${czs('Představ si živou kameru. Díváš se na ni a říkáš, co se právě teď děje. Zkus to: otevři živou kameru u přechodu na Abbey Road v Londýně. Co ti lidé dělají? Přecházejí silnici. Někdo fotí.')}
-<p>A photo works the same way. Say what you see:</p>
-${czs('S fotkou je to stejné. Řekni, co vidíš:')}
-${photoGrid([
-  ['citystreet', 'People on a zebra crossing in a city', 'People <b>are crossing</b> the street.', 'Lidé přecházejí ulici.'],
-  ['dancing', 'Dancers in a street with a crowd around them', 'They<b>’re dancing</b>. A lot of people <b>are watching</b>.', 'Tancují. Spousta lidí se dívá.'],
-  ['cooking', 'A hand holding a frying pan with food', 'Somebody <b>is cooking</b>.', 'Někdo vaří.'],
-  ['dishes', 'Hands in green gloves washing a pot in the sink', 'Somebody <b>is washing</b> a pot.', 'Někdo myje hrnec.'],
-])}
-<p><b>Now, right now, at the moment:</b> these words point you to the present continuous. I can’t talk, I<b>’m driving</b> at the moment. It can also be a longer “now”: I<b>’m reading</b> a good book this week. Practise: ${exl('pc-now-gap', 'what is happening now?')}</p>
-${czs('Now, right now, at the moment: tahle slova ti napoví present continuous. „Teď“ může být i delší: I’m reading a good book this week = tenhle týden čtu dobrou knížku, i když ji zrovna nedržím v ruce.')}
 <h2>Now, or again and again?</h2>${czs('Teď, nebo opakovaně?')}
 ${pic('repeat-now')}
 ${tbl(['Present continuous: now', 'Present simple: again and again'], [
@@ -563,8 +550,8 @@ ${tbl(['Present continuous: now', 'Present simple: again and again'], [
   ['Listen! They<b>’re singing</b>.' + cc('Poslouchej! Zpívají.'), 'They <b>sing</b> every Christmas.' + cc('Zpívají každé Vánoce.')],
 ]).replace('<tbody>', '<tbody class="plainrow">')}
 <h2>It can be the future too</h2>${czs('Může to být i budoucnost')}
-<p>Use it when something is <b>already arranged</b>: I<b>’m meeting</b> Jana at six. We<b>’re flying</b> to Rome on Friday, we have the tickets. The time word shows that it is not now. More in <a href="topic-future-forms.html"><b>Future forms</b></a>.</p>
-${czs('Použij ho, když je něco už domluvené nebo zařízené: V šest se scházím s Janou. V pátek letíme do Říma, máme letenky. Že nejde o teď, poznáš podle času ve větě.')}
+<p>Use it when something is <b>already arranged</b>: We<b>’re flying</b> to Rome on Friday, we have the tickets. The time word shows that it is not now. More in <a href="topic-future-forms.html"><b>Future forms</b></a>.</p>
+${czs('Použij ho, když je něco už domluvené nebo zařízené: V pátek letíme do Říma, máme letenky. Že nejde o teď, poznáš podle času ve větě.')}
 <p><b>Time words:</b> now, right now, at the moment, today, this week, Look!, Listen!</p>`,
   'Present perfect': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvo\u0159\u00ed')}
 ${tbl(FORM3, [['I / you / we / they', 'I <b>have worked</b>.', 'I <b>haven\u2019t worked</b>.', '<b>Have</b> you <b>worked</b>?'], ['he / she / it', 'She <b>has worked</b>.', 'She <b>hasn\u2019t worked</b>.', '<b>Has</b> she <b>worked</b>?']])}
@@ -787,6 +774,23 @@ const ownLine = (order) => { const base = '<path d="M16 88H324" stroke="#0E1A33"
     point: `<text x="16" y="28" font-size="16" font-weight="700">I was in Italy a year and a half ago.</text>${base}<circle cx="150" cy="88" r="9" fill="#F5C842" stroke="#0E1A33" stroke-width="3"/><text x="150" y="115" text-anchor="middle" font-size="14" font-weight="700">1.5 years ago</text>` };
   return `<svg viewBox="0 0 340 254" role="img" aria-label="Two timelines. I have been to Italy: an arrow from now back into the past, no exact time. I was in Italy a year and a half ago: one point on the line." style="display:block;width:100%;max-width:520px;height:auto;margin:14px 0;background:#FBF5E6;border:1.5px solid #D9B968;border-radius:14px" font-family="DM Sans,Inter,Arial,sans-serif" fill="#0E1A33">${row[order[0]]}<path d="M16 128H324" stroke="#D9B968"/><g transform="translate(0 126)">${row[order[1]]}</g></svg>`; };
 const TOPIC_OWN = {
+  'Present continuous': `<h2>How I explain it in class</h2>${czs('Jak to vysvětluju v hodině')}
+<p>We use the present continuous for things that are happening <b>now</b>. The best way to understand it is to look at something that is happening.</p>
+${czs('Present continuous používáme pro věci, které se dějí teď. Nejlíp to pochopíš, když se díváš na něco, co se právě děje.')}
+<p>So let’s take a <b>live camera</b>. You look at it and say what is happening <b>right now</b>. Try it: open the <a href="https://www.abbeyroad.com/crossing" rel="noopener" target="_blank">live camera at the Abbey Road crossing</a> in London. What are the people doing? They<b>’re crossing</b> the road. Somebody <b>is taking</b> a photo.</p>
+${czs('Vezměme si živou kameru. Díváš se na ni a říkáš, co se právě teď děje. Zkus to: otevři živou kameru u přechodu na Abbey Road v Londýně. Co ti lidé dělají? Přecházejí silnici. Někdo fotí.')}
+<p>A photo works the same way. Say what you see:</p>
+${czs('S fotkou je to stejné. Řekni, co vidíš:')}
+${photoGrid([
+  ['citystreet', 'People on a zebra crossing in a city', 'People <b>are crossing</b> the street.', 'Lidé přecházejí ulici.'],
+  ['dancing', 'Dancers in a street with a crowd around them', 'They<b>’re dancing</b>. A lot of people <b>are watching</b>.', 'Tancují. Spousta lidí se dívá.'],
+  ['cooking', 'A hand holding a frying pan with food', 'Somebody <b>is cooking</b>.', 'Někdo vaří.'],
+  ['dishes', 'Hands in green gloves washing a pot in the sink', 'Somebody <b>is washing</b> a pot.', 'Někdo myje hrnec.'],
+])}
+<p><b>Key words: now, right now, at the moment.</b> When you see them, they point you to the present continuous. I can’t talk, I<b>’m driving</b> at the moment. It can also be a longer “now”: I<b>’m reading</b> a good book this week. Practise: ${exl('pc-now-gap', 'what is happening now?')}</p>
+${czs('Klíčová slova: now, right now, at the moment. Když je uvidíš, napoví ti present continuous. „Teď“ může být i delší: I’m reading a good book this week = tenhle týden čtu dobrou knížku, i když ji zrovna nedržím v ruce.')}
+<p>And one more thing: you can use it for the <b>future</b> too, when it is already arranged. I<b>’m meeting</b> Jana at six.</p>
+${czs('A ještě jedna věc: můžeš ho použít i pro budoucnost, když už je to domluvené. V šest se scházím s Janou.')}`,
   'Conditionals': `<h2>How I explain it in class</h2>${czs('Jak to vysvětluju v hodině')}
 <p><b>What do you need?</b> When you speak normally, zero, first and second are enough for almost every conversation. The third and the <a href="topic-mixed-conditionals.html">mixed conditional</a> can wait, unless you are getting ready for an exam.</p>
 ${czs('Co potřebuješ? Když normálně mluvíš, nultý, první a druhý typ ti stačí skoro na každý rozhovor. Třetí a smíšený typ počkají, pokud se nechystáš na zkoušku.')}
