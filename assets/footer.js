@@ -96,14 +96,19 @@
   function logo() {
     var a = document.querySelector('.topswitch a.ts-practice'); if (!a || a.getAttribute('data-logo')) return;
     a.setAttribute('data-logo', '1'); a.href = R + 'practice/index.html'; a.removeAttribute('aria-current'); a.setAttribute('aria-label', 'Lesson Follow Up, home page'); a.setAttribute('translate', 'no');
-    a.innerHTML = '<svg width="52" height="52" viewBox="0 0 120 120" fill="none" aria-hidden="true"><path d="M44 34c-4-6 4-10 0-16M56 32c-4-6 4-10 0-16M68 34c-4-6 4-10 0-16" stroke="#F2E6CA" stroke-width="5" stroke-linecap="round"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9z" fill="#6B4A31"/><rect x="24" y="52" width="58" height="6" fill="#C9A45C"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9zM84 54h6a10 10 0 0 1 0 20h-9M16 108h76" stroke="#F5C842" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Lesson <i style="font-style:normal;white-space:nowrap"><em>Follow</em> Up</i></b>';
+    a.innerHTML = '<svg width="52" height="52" viewBox="11 8 94 108" fill="none" aria-hidden="true"><path d="M44 34c-4-6 4-10 0-16M56 32c-4-6 4-10 0-16M68 34c-4-6 4-10 0-16" stroke="#F2E6CA" stroke-width="5" stroke-linecap="round"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9z" fill="#6B4A31"/><rect x="24" y="52" width="58" height="6" fill="#C9A45C"/><path d="M22 44h62l-6 50a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9zM84 54h6a10 10 0 0 1 0 20h-9M16 108h76" stroke="#F5C842" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Lesson <i style="font-style:normal;white-space:nowrap"><em>Follow</em> Up</i></b>';
     var st = document.createElement('style');
     st.textContent = 'html body .topswitch a.ts-practice[data-logo]{background:transparent!important;box-shadow:none!important;color:#F2E6CA!important;gap:14px!important;padding:6px 18px!important;transform:none!important;border-color:transparent!important}' +
       'html body .topswitch a[data-logo]::before{display:none!important}' +
       'html body .topswitch a[data-logo] b{font:700 clamp(22px,4.2vw,32px)/1.1 "Gelasio",Georgia,serif!important;color:#F2E6CA!important;letter-spacing:0!important}html body .topswitch a[data-logo] b em{color:#F5C842!important;font-style:italic}' +
       'html body .topswitch a[data-logo]:hover{background:rgba(245,200,66,.1)!important}html body .topswitch a[data-logo]:hover b{text-decoration:none!important}' +
+      /* 30 Dec: the two round buttons sit on the logo's centre line */
+      'html body>a.lf-acct,html body>.ecb-mode.ecb-mode{top:22px!important}' +
+      /* 30 Dec: iOS 26 Safari ignores theme-color and paints the clock strip from a sticky bar at the top edge. top:-200px lets the bar scroll away as before */
+      '@media (max-width:700px){html body .topswitch,html body.is-play .topswitch{position:sticky!important;top:-200px!important}html body>a.lf-acct,html body>.ecb-mode.ecb-mode{top:13px!important}html body .topswitch a.ts-practice[data-logo]{gap:7px!important;padding:4px 8px!important}}' +
       '@media (max-width:700px){html body .topswitch{padding-left:56px!important;padding-right:56px!important;justify-content:center!important}html body .topswitch a[data-logo] b{max-width:none!important}html body .topswitch a[data-logo]{margin-left:auto!important;margin-right:auto!important}html body .topswitch a[data-logo]{padding:4px 8px!important;gap:9px!important}html body .topswitch a[data-logo] svg{width:34px;height:34px}html body .topswitch a[data-logo] b{font-size:15px!important;max-width:115px;white-space:normal!important}html body .topswitch a[data-logo]{flex:0 0 auto!important}html body .topswitch a[data-logo] b{flex:none}}';
     document.head.append(st);
+    var tc = document.querySelector('meta[name="theme-color"]'); if (!tc) { tc = document.createElement('meta'); tc.name = 'theme-color'; document.head.append(tc); } tc.content = '#0E1A33';
   }
 
   /* 23 Dec 2026: a slim menu row under the top bar: Topics, Blog, Home, How the website works, Contact. The page you are on is marked with a pale gold rounded shape. */

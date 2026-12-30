@@ -70,3 +70,7 @@ h2[id]{scroll-margin-top:16px}
 html body a.lf-acct{position:absolute!important}
 @media(min-width:561px) and (max-width:1279px){.top .in{padding-left:170px}html body a.lf-acct{max-width:145px}}
 @media(min-width:561px) and (max-width:760px){.top nav a:not(.pill){display:none}}
+/* 30 Dec: Log in on the logo's centre line; on iPhone the sticky header gives Safari's clock strip its navy (it still scrolls away) */
+html body a.lf-acct{top:11px!important}
+@media(max-width:700px){.top{position:sticky;top:-200px;z-index:5}}
+@media(max-width:560px){html body a.lf-acct{top:13px!important}}
