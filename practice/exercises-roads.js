@@ -6722,6 +6722,279 @@ const ADD = {
    }
   ]
  },
+ "clothes-rain-quiz": {
+  "type": "quiz",
+  "level": "A1",
+  "pack": "Clothes",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "clothes"
+  ],
+  "title": "Clothes for a trip and a rainy day",
+  "description": "Choose the right English word.",
+  "instructions": "Choose the right English word.",
+  "items": [
+   {
+    "q": "In English, “šaty” is…",
+    "options": [
+     "a dress",
+     "a skirt",
+     "a scarf"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In English, “sukně” is…",
+    "options": [
+     "a skirt",
+     "a shirt",
+     "a scarf"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In English, “kalhoty” is…",
+    "options": [
+     "trousers",
+     "shorts",
+     "socks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In English, “kraťasy” is…",
+    "options": [
+     "shorts",
+     "shoes",
+     "trousers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In English, “tričko” is…",
+    "options": [
+     "a T-shirt",
+     "a jacket",
+     "a skirt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In English, “mikina s kapucí” is…",
+    "options": [
+     "a hoodie",
+     "a hat",
+     "a raincoat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In English, “bunda” is…",
+    "options": [
+     "a jacket",
+     "a skirt",
+     "a scarf"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In English, “kabát” is…",
+    "options": [
+     "a coat",
+     "a hat",
+     "a hoodie"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You wear them on your feet, inside your shoes.",
+    "options": [
+     "socks",
+     "sunglasses",
+     "jeans"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You wear it round your neck when it is cold.",
+    "options": [
+     "a scarf",
+     "a skirt",
+     "a hat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You wear them when the sun is very bright.",
+    "options": [
+     "sunglasses",
+     "socks",
+     "raincoats"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is raining. You hold it over your head.",
+    "options": [
+     "an umbrella",
+     "a rainbow",
+     "a scarf"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In English, “pláštěnka” is…",
+    "options": [
+     "a raincoat",
+     "a rainbow",
+     "an umbrella"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can see it in the sky when there is sun and rain. It has many colours.",
+    "options": [
+     "a rainbow",
+     "a raincoat",
+     "an umbrella"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My socks are red, yellow, green and blue. They are very…",
+    "options": [
+     "colourful",
+     "rainy",
+     "cold"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "clothes-have-got-quiz": {
+  "type": "quiz",
+  "level": "A1",
+  "pack": "Clothes",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "clothes"
+  ],
+  "title": "Have got: who has got what?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "I ___ got a new T-shirt.",
+    "options": [
+     "have",
+     "has",
+     "am"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She ___ got a red skirt.",
+    "options": [
+     "has",
+     "have",
+     "is"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He ___ got a blue hoodie.",
+    "options": [
+     "has",
+     "have",
+     "is"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We ___ got umbrellas.",
+    "options": [
+     "have",
+     "has",
+     "are"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ got a scarf. My neck is cold.",
+    "options": [
+     "haven’t",
+     "hasn’t",
+     "am not"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She ___ got sunglasses. She can’t find them.",
+    "options": [
+     "hasn’t",
+     "haven’t",
+     "isn’t"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ he got a coat?",
+    "options": [
+     "Has",
+     "Have",
+     "Is"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ you got a raincoat?",
+    "options": [
+     "Have",
+     "Has",
+     "Are"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Has she got a hat? Yes, ___.",
+    "options": [
+     "she has",
+     "she is",
+     "she have"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Has he got shorts? No, ___.",
+    "options": [
+     "he hasn’t",
+     "he isn’t",
+     "he haven’t"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In English, “tvoje bunda” is…",
+    "options": [
+     "your jacket",
+     "my jacket",
+     "you jacket"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In English, “můj deštník” is…",
+    "options": [
+     "my umbrella",
+     "your umbrella",
+     "I umbrella"
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "listen-interview-a2": {
   "type": "listen",
   "level": "A2",

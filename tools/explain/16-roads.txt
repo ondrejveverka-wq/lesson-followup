@@ -773,6 +773,33 @@ days-week-quiz|6|The day after tomorrow is two days from now.|The day after tomo
 days-week-quiz|7|We use on with days.|Se dny se pojí on.
 days-week-quiz|8|One week has seven days.|Jeden týden má sedm dní.
 days-week-quiz|9|In Britain and in Czechia the weekend is Saturday and Sunday.|V Británii i v Česku je víkend sobota a neděle.
+clothes-rain-quiz|0|One piece for the top and the legs together.|Jeden kus oblečení na horní i spodní část těla.
+clothes-rain-quiz|1|Watch the spelling: the word for “sukně” has k, not h.|Pozor na písmenka: „sukně“ má v angličtině k, ne h.
+clothes-rain-quiz|2|They cover both legs down to the feet, and the word is always plural.|Jsou dlouhé až ke kotníkům a slovo je vždy v množném čísle.
+clothes-rain-quiz|3|Think of the word “short”.|Vzpomeňte si na slovo short, krátký.
+clothes-rain-quiz|4|Its shape looks like the letter T.|Má tvar písmene T.
+clothes-rain-quiz|5|The name comes from “hood”, the part that covers your head.|Název je od slova hood, kapuce.
+clothes-rain-quiz|6|It is short, and you put it on over a T-shirt.|Je krátká a obléká se přes tričko.
+clothes-rain-quiz|7|It is long and warm, for cold days.|Je dlouhý a teplý, do zimy.
+clothes-rain-quiz|8|They go on your feet before the shoes.|Obouváte je na nohy ještě před botami.
+clothes-rain-quiz|9|The clue is “round your neck”.|Napoví slova kolem krku.
+clothes-rain-quiz|10|The word starts with “sun”.|Slovo začíná na sun, slunce.
+clothes-rain-quiz|11|You hold it in your hand, you do not wear it.|Držíte ho v ruce, neoblékáte si ho.
+clothes-rain-quiz|12|It is made of two words: the weather and something you wear.|Je to složenina z počasí a kusu oblečení.
+clothes-rain-quiz|13|It is in the sky, so you cannot wear it.|Je na obloze, takže si ji neobléknete.
+clothes-rain-quiz|14|Many colours together: the word starts with “colour”.|Hodně barev dohromady: slovo začíná na colour, barva.
+clothes-have-got-quiz|0|With I we use have got.|S I se pojí have got.
+clothes-have-got-quiz|1|He, she and it take has.|Po he, she a it je has.
+clothes-have-got-quiz|2|One boy is “he”.|Jeden kluk je he, třetí osoba.
+clothes-have-got-quiz|3|With we we use have got.|S we se pojí have got.
+clothes-have-got-quiz|4|The negative with I is made from “have”.|Zápor s I se tvoří od have.
+clothes-have-got-quiz|5|The negative with she is made from “has”.|Zápor s she se tvoří od has.
+clothes-have-got-quiz|6|In a question, the verb for “he” goes first.|V otázce stojí sloveso pro he na začátku.
+clothes-have-got-quiz|7|With “you” we ask with the same form as with “I”.|U you se ptáme stejným tvarem jako u I.
+clothes-have-got-quiz|8|The short answer repeats the verb from the question.|V krátké odpovědi se opakuje sloveso z otázky.
+clothes-have-got-quiz|9|The question starts with “Has”, so the short “no” answer uses it too.|Otázka začíná Has, takže ho použije i záporná odpověď.
+clothes-have-got-quiz|10|“You” is a person; “tvoje” needs the form that shows whose it is.|You znamená ty; pro „tvoje“ potřebujete přivlastňovací tvar.
+clothes-have-got-quiz|11|“I” changes its form before a thing that belongs to me.|Před věcí, která patří mně, se I mění na jiný tvar.
 listen-interview-a2|0|You hear: “The café is next to my bus stop.”|Uslyšíš, že kavárna je vedle její zastávky.
 listen-interview-a2|1|You hear: “Last summer I worked in an ice cream shop.”|Uslyšíš „in an ice cream shop“.
 listen-interview-a2|2|Martin asks: “How long did you work there?” She says: “Two months.”|Na otázku „How long“ odpoví „Two months“.
