@@ -743,6 +743,36 @@ cae-word-formation-dialogue|d6|A noun after a. Many short adjectives take -ness.
 cae-word-formation-dialogue|d7|From the verb to the adjective in -able, and from there to a noun in -ability.|Ze slovesa přídavné jméno na -able a z něj podstatné na -ability.
 cae-word-formation-dialogue|d8|An irregular noun with one o.|Nepravidelné podstatné jméno s jedním o.
 cae-word-formation-dialogue|d9|An adverb for the whole sentence, with un- at the start and -edly at the end.|Příslovce k celé větě, na začátku un- a na konci -edly.
+clock-read-quiz|0|A quarter past three is 15 minutes after 3:00.|Quarter past three je 15 minut po třetí, česky čtvrt na čtyři.
+clock-read-quiz|1|Half past seven is 30 minutes after 7:00.|Half past seven je půl osmé, ne půl sedmé.
+clock-read-quiz|2|To means before the next hour: 15 minutes before 6:00.|To znamená do další hodiny: 15 minut před šestou.
+clock-read-quiz|3|Twenty to ten is 20 minutes before 10:00.|Twenty to ten je za dvacet minut deset.
+clock-read-quiz|4|Past means after the hour.|Past znamená po celé hodině.
+clock-read-quiz|5|For a full hour we say o'clock.|U celé hodiny říkáme o'clock.
+clock-read-quiz|6|25 minutes after 8:00 is past eight.|25 minut po osmé je past eight.
+clock-read-quiz|7|Ten minutes are left before 3:00.|Do třetí zbývá deset minut.
+clock-read-quiz|8|12:00 at night is midnight.|12:00 v noci je midnight.
+clock-read-quiz|9|After 12:00, take away 12 to get the pm time.|Po poledni odečtěte 12 a přidejte pm.
+clock-hours-quiz|0|60 minutes and 30 minutes make 90.|60 minut a 30 minut je 90.
+clock-hours-quiz|1|A quarter is one of four equal parts of 60.|Čtvrtina z 60 minut je 15.
+clock-hours-quiz|2|We say half an hour.|Říká se half an hour.
+clock-hours-quiz|3|From 9:00 to 9:45 is 45 minutes.|Od 9:00 do 9:45 je 45 minut.
+clock-hours-quiz|4|How long asks about the length of time.|How long se ptá, jak dlouho něco trvá.
+clock-hours-quiz|5|It takes me + time + to + verb.|Vazba je it takes me + čas + to + sloveso.
+clock-hours-quiz|6|In an hour means one hour from now.|In an hour znamená za hodinu.
+clock-hours-quiz|7|From 8 to 12 is four hours.|Od 8 do 12 jsou čtyři hodiny.
+clock-hours-quiz|8|One day and night has 24 hours.|Den a noc mají dohromady 24 hodin.
+clock-hours-quiz|9|We use at with clock times.|S hodinami se pojí at.
+days-week-quiz|0|The order is Monday, Tuesday, Wednesday.|Pořadí je pondělí, úterý, středa.
+days-week-quiz|1|Thursday comes just before Friday.|Čtvrtek je těsně před pátkem.
+days-week-quiz|2|Two working days come before it and two after it.|Před ním jsou dva pracovní dny a po něm dva.
+days-week-quiz|3|The first d is written but usually not said.|První d se píše, ale obvykle nevyslovuje.
+days-week-quiz|4|Tomorrow is the day after today.|Tomorrow je zítřek.
+days-week-quiz|5|Yesterday is the day before today.|Yesterday je včerejšek.
+days-week-quiz|6|The day after tomorrow is two days from now.|The day after tomorrow je pozítří.
+days-week-quiz|7|We use on with days.|Se dny se pojí on.
+days-week-quiz|8|One week has seven days.|Jeden týden má sedm dní.
+days-week-quiz|9|In Britain and in Czechia the weekend is Saturday and Sunday.|V Británii i v Česku je víkend sobota a neděle.
 listen-interview-a2|0|You hear: “The café is next to my bus stop.”|Uslyšíš, že kavárna je vedle její zastávky.
 listen-interview-a2|1|You hear: “Last summer I worked in an ice cream shop.”|Uslyšíš „in an ice cream shop“.
 listen-interview-a2|2|Martin asks: “How long did you work there?” She says: “Two months.”|Na otázku „How long“ odpoví „Two months“.

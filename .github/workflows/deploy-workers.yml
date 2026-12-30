@@ -1,18 +1,16 @@
 # Deploys the teacher server from GitHub, so a lost laptop does not stop updates.
 # Needs one repository secret: CLOUDFLARE_API_TOKEN (Cloudflare > My Profile > API Tokens > "Edit Cloudflare Workers" template, plus Account > D1 > Edit).
-# Before the first run: once  npx wrangler d1 execute lessonfollowup-teachers --remote --file=migrations-already-run.sql
-# Until that secret exists this workflow does nothing.
+# Runs only when started by hand (Actions > Deploy teacher server > Run workflow): a merge never changes the
+# live server, because the owner approves every server update. Without the secret it does nothing.
 name: Deploy teacher server
 on:
-  push:
-    branches: [main]
-    paths: ['teacher-worker/**']
   workflow_dispatch:
 permissions:
   contents: read
 concurrency: { group: deploy-teacher-server, cancel-in-progress: false }
 jobs:
   deploy:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
