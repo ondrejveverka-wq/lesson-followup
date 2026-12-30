@@ -22,7 +22,7 @@ ${photoGrid([
     ['money', 'Money', 'If I <b>had saved</b> more, I <b>would have</b> enough for a car.', 'Kdybych víc šetřil, měl bych na auto.'],
     ['doctor', 'A doctor', 'If she <b>had studied</b> medicine, she <b>would be</b> a doctor.', 'Kdyby vystudovala medicínu, byla by doktorka.'],
   ])}
-<p>Practise: ${exl('mixedcond-true-quiz', 'what really happened?')} and ${exl('mixedcond-fact-gap', 'from the truth to if')}</p>
+<p>Practise: ${exl('mixedcond-true-quiz', 'what is the truth?')} and ${exl('mixedcond-fact-gap', 'from the truth to if')}</p>
 <h2>Type 2: always → then</h2>${czs('Druhá možnost: pořád → tehdy')}
 <p>Something is true in general: what you are like, what you know, what you have. It was true then too, and it changed something <b>in the past</b>.</p>${czs('Něco platí obecně: jaký jsi, co umíš, co máš. Platilo to i tehdy a něco to v minulosti změnilo.')}
 ${pic('mixed-always-then')}

@@ -7226,7 +7226,7 @@ const ADD = {
    "grammar",
    "mixed conditionals"
   ],
-  "title": "What really happened?",
+  "title": "What is the truth?",
   "description": "Read the sentence with if and choose what is true.",
   "instructions": "Read the sentence with if and choose what is true.",
   "items": [
