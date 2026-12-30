@@ -82,7 +82,7 @@ body{touch-action:pan-y}
 
 @media (prefers-reduced-motion:reduce){[data-a]{transition:none}.cur .opt.right,.cur .tick,.steam path,.mess i,.fill{animation:none!important;transition:none!important}.cur .opt.right{background:var(--ly)}.tick{opacity:1;transform:none}.fill{transform:scaleY(1)}h1 em::after,h2 em::after{transition:none}}
 
-/* accurate mockups (23 Dec): match the real quiz page and the real Quiz Live board */
+/* accurate mockups (23 Dec): match the real quiz page and the real Play Together board */
 .scr .q{text-align:center;font-size:24px;margin:34px 0 18px}
 .opt{text-align:center;background:#F3EBD6;border-color:#E5D9B8;font-weight:600}
 .czsw{font:600 12px 'DM Sans';border:1px solid #D9CCA6;border-radius:8px;padding:6px 9px;display:inline-block;background:#fff}
