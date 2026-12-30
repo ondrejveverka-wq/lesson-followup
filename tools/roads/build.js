@@ -16,7 +16,7 @@ const die = (m) => { throw new Error('tools/roads: ' + m); };
 const cut = (l, n) => { const p = l.split(/\s*\|\s+|\s+\|\s*/).map((x) => x.trim()); if (p.length !== n || p.some((x) => !x)) die(`${n} fields expected, ${p.length} found: ${l}`); return p; };
 const tr = (en, cs) => { if (cz[en] && cz[en] !== cs) die('two Czech lines for: ' + en); cz[en] = cs; };
 const forms = (s) => s.split(/\s*;\s*/).flatMap((x) => (x.includes('’') ? [x, x.replace(/’/g, "'")] : [x])).filter((x, i, a) => a.indexOf(x) === i);
-const AREA = { 'Diplomatic English': 'vocab' }; /* a topic that is not grammar */
+const AREA = { 'Diplomatic English': 'vocab', 'Telling the time': 'vocab', 'Days, months and dates': 'vocab' }; /* topics that are not grammar */
 let k = '', e = null;
 for (const l of read('exercises')) {
   if (!l.trim()) continue;

@@ -1,0 +1,33 @@
+# clock-read-quiz | quiz | A1 | Telling the time | Read the clock | Čteme hodiny | Choose the right clock time or the right words.
+It is quarter past three. | 3:15 | 2:45 | 3:45 | Je čtvrt na čtyři. | A quarter past three is 15 minutes after 3:00. | Quarter past three je 15 minut po třetí, česky čtvrt na čtyři.
+It is half past seven. | 7:30 | 6:30 | 8:30 | Je půl osmé. | Half past seven is 30 minutes after 7:00. | Half past seven je půl osmé, ne půl sedmé.
+It is quarter to six. | 5:45 | 6:15 | 6:45 | Je tři čtvrtě na šest. | To means before the next hour: 15 minutes before 6:00. | To znamená do další hodiny: 15 minut před šestou.
+It is twenty to ten. | 9:40 | 10:20 | 10:40 | Je za dvacet minut deset. | Twenty to ten is 20 minutes before 10:00. | Twenty to ten je za dvacet minut deset.
+It is five past twelve. | 12:05 | 11:55 | 5:12 | Je pět minut po dvanácté. | Past means after the hour. | Past znamená po celé hodině.
+What time is 4:00? | four o'clock | four hours | fourteen | Jak řeknete 4:00? | For a full hour we say o'clock. | U celé hodiny říkáme o'clock.
+What time is 8:25? | twenty-five past eight | twenty-five to eight | twenty-five to nine | Jak řeknete 8:25? | 25 minutes after 8:00 is past eight. | 25 minut po osmé je past eight.
+What time is 2:50? | ten to three | ten past three | ten to two | Jak řeknete 2:50? | Ten minutes are left before 3:00. | Do třetí zbývá deset minut.
+It is 12 o'clock at night. | midnight | noon | morning | Je dvanáct hodin v noci. | 12:00 at night is midnight. | 12:00 v noci je midnight.
+Which is the same as 17:00? | 5 pm | 7 pm | 5 am | Co je totéž jako 17:00? | After 12:00, take away 12 to get the pm time. | Po poledni odečtěte 12 a přidejte pm.
+# clock-hours-quiz | quiz | A2 | Telling the time | Hours and how long it takes | Hodiny a jak dlouho to trvá | Choose the right answer about hours and minutes.
+How many minutes are in an hour and a half? | 90 | 75 | 150 | Kolik minut má hodina a půl? | 60 minutes and 30 minutes make 90. | 60 minut a 30 minut je 90.
+How long is a quarter of an hour? | 15 minutes | 25 minutes | 4 minutes | Jak dlouho trvá čtvrt hodiny? | A quarter is one of four equal parts of 60. | Čtvrtina z 60 minut je 15.
+30 minutes is… | half an hour | a half hours | an half hour | 30 minut je… | We say half an hour. | Říká se half an hour.
+The lesson starts at 9:00 and finishes at 9:45. It takes… | 45 minutes | 45 hours | a quarter of an hour | Hodina začíná v 9:00 a končí v 9:45. Trvá… | From 9:00 to 9:45 is 45 minutes. | Od 9:00 do 9:45 je 45 minut.
+… does the film last? Two hours. | How long | How many | What time | … trvá ten film? Dvě hodiny. | How long asks about the length of time. | How long se ptá, jak dlouho něco trvá.
+It takes me twenty minutes … get to work. | to | for | at | Cesta do práce mi trvá dvacet minut. | It takes me + time + to + verb. | Vazba je it takes me + čas + to + sloveso.
+It is 2:00 now. The train leaves in an hour. It leaves at… | 3:00 | 1:00 | 2:00 | Teď jsou 2:00. Vlak jede za hodinu. Jede v… | In an hour means one hour from now. | In an hour znamená za hodinu.
+The shop is open from 8 to 12. It is open for… | four hours | eight hours | twelve hours | Obchod má otevřeno od 8 do 12. Má otevřeno… | From 8 to 12 is four hours. | Od 8 do 12 jsou čtyři hodiny.
+How many hours are there in a day? | 24 | 12 | 60 | Kolik hodin má den? | One day and night has 24 hours. | Den a noc mají dohromady 24 hodin.
+We start … six o'clock. | at | on | in | Začínáme v šest hodin. | We use at with clock times. | S hodinami se pojí at.
+# days-week-quiz | quiz | A1 | Days, months and dates | Days of the week | Dny v týdnu | Choose the right day or word.
+Which day comes after Monday? | Tuesday | Thursday | Sunday | Který den je po pondělí? | The order is Monday, Tuesday, Wednesday. | Pořadí je pondělí, úterý, středa.
+Which day comes before Friday? | Thursday | Tuesday | Saturday | Který den je před pátkem? | Thursday comes just before Friday. | Čtvrtek je těsně před pátkem.
+Which day is in the middle of the working week? | Wednesday | Monday | Friday | Který den je uprostřed pracovního týdne? | Two working days come before it and two after it. | Před ním jsou dva pracovní dny a po něm dva.
+Which is spelled correctly? | Wednesday | Wensday | Wendsday | Co je napsané správně? | The first d is written but usually not said. | První d se píše, ale obvykle nevyslovuje.
+Today is Sunday. Tomorrow is… | Monday | Saturday | Tuesday | Dnes je neděle. Zítra je… | Tomorrow is the day after today. | Tomorrow je zítřek.
+Today is Tuesday. Yesterday was… | Monday | Wednesday | Sunday | Dnes je úterý. Včera bylo… | Yesterday is the day before today. | Yesterday je včerejšek.
+Today is Friday. The day after tomorrow is… | Sunday | Saturday | Thursday | Dnes je pátek. Pozítří je… | The day after tomorrow is two days from now. | The day after tomorrow je pozítří.
+We have English … Mondays. | on | in | at | Angličtinu máme v pondělí. | We use on with days. | Se dny se pojí on.
+How many days are there in two weeks? | 14 | 10 | 12 | Kolik dní mají dva týdny? | One week has seven days. | Jeden týden má sedm dní.
+Which two days are the weekend? | Saturday and Sunday | Friday and Saturday | Sunday and Monday | Které dva dny jsou víkend? | In Britain and in Czechia the weekend is Saturday and Sunday. | V Británii i v Česku je víkend sobota a neděle.
