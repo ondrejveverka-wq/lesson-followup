@@ -11,7 +11,7 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1144 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1147 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
@@ -19,10 +19,10 @@ Good to know:
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 210 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 330 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 356 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 196 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 199 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 104 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 254 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 222 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 255 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 223 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -32,7 +32,7 @@ Good to know:
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
 - [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 82 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 70 exercises.
-- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 27 exercises.
+- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 28 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 41 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
@@ -93,13 +93,14 @@ Good to know:
 - [There is, there are exercises](https://lessonfollowup.com/practice/topic-there-is-there-are.html): 10 exercises.
 - [Have something done exercises](https://lessonfollowup.com/practice/topic-have-something-done.html): 10 exercises.
 - [Used to exercises](https://lessonfollowup.com/practice/topic-used-to.html): 11 exercises.
-- [Advanced conditionals exercises](https://lessonfollowup.com/practice/topic-advanced-conditionals.html): 9 exercises.
+- [Mixed conditionals exercises](https://lessonfollowup.com/practice/topic-mixed-conditionals.html): 6 exercises.
 - [Clothes exercises](https://lessonfollowup.com/practice/topic-clothes.html): 5 exercises.
 - [Collocations exercises](https://lessonfollowup.com/practice/topic-collocations.html): 10 exercises.
 - [Speaking prompts exercises](https://lessonfollowup.com/practice/topic-speaking-prompts.html): 7 exercises.
 - [Say, tell, speak, talk exercises](https://lessonfollowup.com/practice/topic-say-tell-speak-talk.html): 10 exercises.
 - [False friends exercises](https://lessonfollowup.com/practice/topic-false-friends.html): 10 exercises.
 - [Inversion and cleft sentences exercises](https://lessonfollowup.com/practice/topic-inversion-and-cleft-sentences.html): 11 exercises.
+- [Advanced conditionals exercises](https://lessonfollowup.com/practice/topic-advanced-conditionals.html): 6 exercises.
 - [Concession and contrast exercises](https://lessonfollowup.com/practice/topic-concession-and-contrast.html): 6 exercises.
 - [Ellipsis and substitution exercises](https://lessonfollowup.com/practice/topic-ellipsis-and-substitution.html): 6 exercises.
 - [Hedging and impersonal passives exercises](https://lessonfollowup.com/practice/topic-hedging-and-impersonal-passives.html): 7 exercises.
@@ -1266,6 +1267,9 @@ Good to know:
 - [What is really true?](https://lessonfollowup.com/practice/e/ff-meaning-b2-quiz.html): Multiple choice, False friends. Read carefully. The words are not what they look like.
 - [What comes after it?](https://lessonfollowup.com/practice/e/beused-form-gap.html): Gap fill, Be used to, get used to. Write the verb in the right form.
 - [Build sentences: used to it](https://lessonfollowup.com/practice/e/beused-order.html): Word order, Be used to, get used to. Put the words in order.
+- [What is the truth?](https://lessonfollowup.com/practice/e/mixedcond-true-quiz.html): Multiple choice, Mixed conditionals. Read the sentence with if and choose what is true.
+- [From the truth to if](https://lessonfollowup.com/practice/e/mixedcond-fact-gap.html): Gap fill, Mixed conditionals. Read what is true. Then finish the sentence with if.
+- [Lost in the mountains](https://lessonfollowup.com/practice/e/mixedcond-lost-dialogue.html): Conversation, Mixed conditionals. Write the verb in brackets in the right form.
 - [Who let the cat out of the bag?](https://lessonfollowup.com/practice/e/listen-party-b2.html): Listening, Listening: everyday situations. Two friends plan a surprise party, and one of them can’t keep a secret.
 - [Stuck on the motorway](https://lessonfollowup.com/practice/e/listen-storm-b2.html): Listening, Listening: everyday situations. A radio reporter talks to a driver who spent a night on the motorway.
 - [What did he really say?](https://lessonfollowup.com/practice/e/listen-gossip-b2.html): Listening, Listening: everyday situations. A message goes through three people in an office and comes out different.
