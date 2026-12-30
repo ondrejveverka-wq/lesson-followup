@@ -13,6 +13,7 @@ module.exports = {
   also: ['culture-quiz'],     // exercises that stay in their own topic, but their result card links here
   intro: '…', czIntro: '…',
   chart: ({ czs, tbl }) => `<h2>…</h2>`,   // the explanation. czs(text) = Czech help, tbl(head, rows) = a table
+  own: ({ czs, pic }) => `<h2>How I explain it in class</h2>…`,   // Ondrej's own way, only what he really said; pic('name') = a drawing from _pics.js
   steps: [['Nadpis', ['odstavec', 'odstavec']]],   // "Vysvětlení česky"
   faq: [['Question?', 'Answer.', 'Otázka?', 'Odpověď.']],
   mistakes: ['wrong → right'],

@@ -940,8 +940,9 @@ for (const A of ARTICLES) {
   for (const x of A.faq) if (x.length !== 4) throw new Error(`tools/topics, ${A.name}: every question needs English and Czech: ${x[0]}`);
   /* plainTbl: a table whose first column is an example, not a label. "-ing" never breaks after its hyphen. */
   const plainTbl = (...a) => tbl(...a).replace('<tbody>', '<tbody class="plainrow">');
-  TOPIC_CHART[A.name] = (typeof A.chart === 'function' ? A.chart({ czs, tbl, plainTbl }) : A.chart).replace(/(^|[\s(>\u201c\u201e])-(ing|ed|er|est|es|s)\b/g, '$1<span style="white-space:nowrap">-$2</span>');
+  TOPIC_CHART[A.name] = (typeof A.chart === 'function' ? A.chart({ czs, tbl, plainTbl, pic, photoGrid, cc, exl }) : A.chart).replace(/(^|[\s(>\u201c\u201e])-(ing|ed|er|est|es|s)\b/g, '$1<span style="white-space:nowrap">-$2</span>');
   CZ_NAME[A.name] = A.cz; TOPIC_INTRO[A.name] = A.intro; CZ_INTRO[A.name] = A.czIntro;
+  if (A.own) TOPIC_OWN[A.name] = A.own({ czs, tbl, plainTbl, pic, photoGrid, cc, exl }); /* how Ondrej explains it in class, in his own words */
   if (A.steps) TOPIC_STEPS[A.name] = A.steps;
   TOPIC_FAQ[A.name] = { q: A.faq.map((x) => [x[0], x[1]]), mistakes: A.mistakes, links: (A.links || []).map((n) => [].concat(n)) };
   CZ_FAQ[A.name] = A.faq.map((x) => [x[2], x[3]]);

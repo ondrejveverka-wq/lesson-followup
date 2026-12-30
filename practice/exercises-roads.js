@@ -6995,6 +6995,228 @@ const ADD = {
    }
   ]
  },
+ "beused-meaning-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Be used to, get used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "be used to, get used to"
+  ],
+  "title": "I’m used to it: what does it mean?",
+  "description": "Read the sentence and choose the meaning.",
+  "instructions": "Read the sentence and choose the meaning.",
+  "items": [
+   {
+    "q": "I’m used to the traffic here.",
+    "options": [
+     "The traffic is normal for me.",
+     "There was more traffic before.",
+     "I use the traffic."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petra isn’t used to spicy food.",
+    "options": [
+     "Spicy food is strange for her.",
+     "She ate spicy food as a child.",
+     "She never cooks."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m getting used to my new glasses.",
+    "options": [
+     "They feel better every day.",
+     "I had them a long time ago.",
+     "I want to give them back."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My brother used to wear glasses.",
+    "options": [
+     "He doesn’t wear them now.",
+     "He likes his glasses.",
+     "He has just bought them."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t worry, you’ll get used to it.",
+    "options": [
+     "It will be normal for you soon.",
+     "You did it before.",
+     "You can use it later."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We were used to small classes.",
+    "options": [
+     "Small classes were normal for us.",
+     "We will have small classes.",
+     "We don’t like small classes."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "beused-then-now-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Be used to, get used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "be used to, get used to"
+  ],
+  "title": "It was like that, or it is normal?",
+  "description": "Look at the end of the sentence. Then tap the right words.",
+  "instructions": "Look at the end of the sentence. Then tap the right words.",
+  "items": [
+   {
+    "text": "I {’m used to|used to} getting up early, so five o’clock is no problem."
+   },
+   {
+    "text": "I {used to|’m used to} play the piano, but I stopped at school."
+   },
+   {
+    "text": "She {is used to|used to} the noise. She sleeps very well."
+   },
+   {
+    "text": "We {used to|are used to} have a garden. Now we live in a flat."
+   },
+   {
+    "text": "Nurses {are used to|used to} working at night. It is part of the job."
+   }
+  ]
+ },
+ "beused-new-town-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Be used to, get used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "be used to, get used to"
+  ],
+  "title": "A new life in a village",
+  "description": "Fill the gaps with be, get or used in the right form.",
+  "instructions": "Fill the gaps with be, get or used in the right form.",
+  "lines": [
+   [
+    "Lenka",
+    "So you left Prague! How is the village?"
+   ],
+   [
+    "Marek",
+    "Very quiet. I’m still getting {used} to it."
+   ],
+   [
+    "Lenka",
+    "I grew up in a village, so I {’m|'m|am} used to the silence."
+   ],
+   [
+    "Marek",
+    "I can’t {get} used to the dark. There are no street lights!"
+   ],
+   [
+    "Lenka",
+    "You will. And the people?"
+   ],
+   [
+    "Marek",
+    "They say hello to everybody. I {’m not|'m not|am not|wasn’t|wasn't|was not} used to that!"
+   ],
+   [
+    "Lenka",
+    "Give it a year and you will be used to {everything|it|that|it all}."
+   ]
+  ]
+ },
+ "beused-form-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Be used to, get used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "be used to, get used to"
+  ],
+  "title": "What comes after it?",
+  "description": "Write the verb in the right form.",
+  "instructions": "Write the verb in the right form.",
+  "items": [
+   {
+    "text": "I’m used to ___ (cook) for six people.",
+    "answer": [
+     "cooking"
+    ]
+   },
+   {
+    "text": "He still isn’t used to ___ (be) a father.",
+    "answer": [
+     "being"
+    ]
+   },
+   {
+    "text": "It took me a month to get used to ___ (wear) a uniform.",
+    "answer": [
+     "wearing"
+    ]
+   },
+   {
+    "text": "My dad used to ___ (wear) a uniform. Now he works from home.",
+    "answer": [
+     "wear"
+    ]
+   },
+   {
+    "text": "Are you used to ___ (speak) English at work?",
+    "answer": [
+     "speaking"
+    ]
+   }
+  ]
+ },
+ "beused-order": {
+  "type": "order",
+  "level": "B2",
+  "pack": "Be used to, get used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "be used to, get used to"
+  ],
+  "title": "Build sentences: used to it",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "She is used to working with children.",
+    "hint": "Je zvyklá pracovat s dětmi."
+   },
+   {
+    "text": "I will never get used to this weather.",
+    "hint": "Na tohle počasí si nikdy nezvyknu."
+   },
+   {
+    "text": "They are not used to waiting.",
+    "hint": "Nejsou zvyklí čekat."
+   },
+   {
+    "text": "How long did it take you to get used to it?",
+    "hint": "Jak dlouho ti trvalo, než sis na to zvykl?"
+   },
+   {
+    "text": "We got used to the new boss quickly.",
+    "hint": "Na nového šéfa jsme si zvykli rychle."
+   }
+  ]
+ },
  "listen-interview-a2": {
   "type": "listen",
   "level": "A2",

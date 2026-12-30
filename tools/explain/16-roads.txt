@@ -800,6 +800,32 @@ clothes-have-got-quiz|8|The short answer repeats the verb from the question.|V k
 clothes-have-got-quiz|9|The question starts with “Has”, so the short “no” answer uses it too.|Otázka začíná Has, takže ho použije i záporná odpověď.
 clothes-have-got-quiz|10|“You” is a person; “tvoje” needs the form that shows whose it is.|You znamená ty; pro „tvoje“ potřebujete přivlastňovací tvar.
 clothes-have-got-quiz|11|“I” changes its form before a thing that belongs to me.|Před věcí, která patří mně, se I mění na jiný tvar.
+beused-meaning-quiz|0|Am before used: something is normal for me now.|Před used je am: něco je pro mě teď normální.
+beused-meaning-quiz|1|Isn’t used to: it is not normal for her.|Isn’t used to: není to pro ni normální.
+beused-meaning-quiz|2|Getting shows that it is changing step by step.|Getting ukazuje, že se to pomalu mění.
+beused-meaning-quiz|3|No be or get before used: this is only about the past.|Před used není be ani get: jde jen o minulost.
+beused-meaning-quiz|4|Will get: it is not normal yet, but it will be.|Will get: ještě to normální není, ale bude.
+beused-meaning-quiz|5|Were before used: it was normal for us in the past.|Před used je were: bylo to pro nás normální v minulosti.
+beused-then-now-circle|0|No problem now, so it is normal for me. The -ing helps you too.|Teď to není problém, je to pro mě normální. Napoví i -ing.
+beused-then-now-circle|1|I stopped, so it is over. After it comes play, not playing.|Přestal jsem, je to pryč. Následuje play, ne playing.
+beused-then-now-circle|2|A noun follows: the noise. It doesn’t wake her up.|Následuje podstatné jméno: the noise. Hluk ji nebudí.
+beused-then-now-circle|3|Now it is different, and the verb is have, not having.|Teď je to jinak a sloveso je have, ne having.
+beused-then-now-circle|4|Part of the job now, and -ing follows.|Patří to k práci teď a následuje -ing.
+beused-new-town-dialogue|d0|The word used never changes here.|Slovo used se tady nikdy nemění.
+beused-new-town-dialogue|d1|It is normal for me now: be used to.|Je to pro mě teď normální: be used to.
+beused-new-town-dialogue|d2|It is not normal yet and I’m trying: get used to.|Ještě to normální není a snažím se: get used to.
+beused-new-town-dialogue|d3|In a big city people don’t do it, so it is strange for me.|Ve velkém městě se to nedělá, takže je to pro mě nezvyk.
+beused-new-town-dialogue|d4|After used to we can put a noun or a pronoun.|Po used to může stát podstatné jméno nebo zájmeno.
+beused-form-gap|0|Am used to + -ing.|Am used to + -ing.
+beused-form-gap|1|Isn’t used to + -ing, also with be.|Isn’t used to + -ing, i u slovesa be.
+beused-form-gap|2|Get used to + -ing.|Get used to + -ing.
+beused-form-gap|3|No be and no get: used to + the base form.|Není tu be ani get: used to + základní tvar.
+beused-form-gap|4|The question starts with are, so this is be used to + -ing.|Otázka začíná are, je to tedy be used to + -ing.
+beused-order|0|Is used to, then the verb with -ing.|Is used to, potom sloveso s -ing.
+beused-order|1|Never stands between will and get.|Never stojí mezi will a get.
+beused-order|2|Not follows are.|Not stojí za are.
+beused-order|3|How long did it take you to + verb.|How long did it take you to + sloveso.
+beused-order|4|Got is the past of get, used stays the same.|Got je minulý čas od get, used se nemění.
 listen-interview-a2|0|You hear: “The café is next to my bus stop.”|Uslyšíš, že kavárna je vedle její zastávky.
 listen-interview-a2|1|You hear: “Last summer I worked in an ice cream shop.”|Uslyšíš „in an ice cream shop“.
 listen-interview-a2|2|Martin asks: “How long did you work there?” She says: “Two months.”|Na otázku „How long“ odpoví „Two months“.

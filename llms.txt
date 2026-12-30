@@ -11,28 +11,28 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1139 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1144 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 210 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 330 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 353 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 194 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 356 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 196 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 104 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 253 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 221 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 254 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 222 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
 - [Sorting exercises](https://lessonfollowup.com/practice/type-sorting.html): 55 exercises.
-- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 51 exercises.
+- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 52 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 81 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 82 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 70 exercises.
-- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 26 exercises.
+- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 27 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 41 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
@@ -130,6 +130,7 @@ Good to know:
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 5 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 6 exercises.
 - [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 5 exercises.
+- [Be used to, get used to exercises](https://lessonfollowup.com/practice/topic-be-used-to-get-used-to.html): 5 exercises.
 - [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
 ## Digital lessons
@@ -1056,6 +1057,9 @@ Good to know:
 - [Things: preservative, pasta, fabric](https://lessonfollowup.com/practice/e/ff-things-quiz.html): Multiple choice, False friends. What does the English word mean?
 - [Say it in English](https://lessonfollowup.com/practice/e/ff-say-right-gap.html): Gap fill, False friends. Write the English word. The first letter helps.
 - [actually, eventually, sensible](https://lessonfollowup.com/practice/e/ff-actually-order.html): Word order, False friends. Put the words in order.
+- [I’m used to it: what does it mean?](https://lessonfollowup.com/practice/e/beused-meaning-quiz.html): Multiple choice, Be used to, get used to. Read the sentence and choose the meaning.
+- [It was like that, or it is normal?](https://lessonfollowup.com/practice/e/beused-then-now-circle.html): Choose the right form, Be used to, get used to. Look at the end of the sentence. Then tap the right words.
+- [A new life in a village](https://lessonfollowup.com/practice/e/beused-new-town-dialogue.html): Conversation, Be used to, get used to. Fill the gaps with be, get or used in the right form.
 - [A useful mistake](https://lessonfollowup.com/practice/e/listen-inventor-b1.html): Listening, Listening: everyday situations. The microwave oven began with a chocolate bar in a scientist’s pocket.
 - [The worst Monday](https://lessonfollowup.com/practice/e/listen-monday-b1.html): Listening, Listening: everyday situations. Everything goes wrong for Adam on Monday, but one thing works out.
 - [The man who stopped scrolling](https://lessonfollowup.com/practice/e/listen-hobby-b1.html): Listening, Listening: everyday situations. Honza decided to spend one month without social media.
@@ -1260,6 +1264,8 @@ Good to know:
 - [Useful phrases for work](https://lessonfollowup.com/practice/e/say-tell-quiz-b2.html): Multiple choice, Say, tell, speak, talk. Choose the word that completes the phrase.
 - [Change the wrong word](https://lessonfollowup.com/practice/e/ff-swap-write.html): Write the sentence, False friends. One word is a false friend. Write the whole sentence with the right word.
 - [What is really true?](https://lessonfollowup.com/practice/e/ff-meaning-b2-quiz.html): Multiple choice, False friends. Read carefully. The words are not what they look like.
+- [What comes after it?](https://lessonfollowup.com/practice/e/beused-form-gap.html): Gap fill, Be used to, get used to. Write the verb in the right form.
+- [Build sentences: used to it](https://lessonfollowup.com/practice/e/beused-order.html): Word order, Be used to, get used to. Put the words in order.
 - [Who let the cat out of the bag?](https://lessonfollowup.com/practice/e/listen-party-b2.html): Listening, Listening: everyday situations. Two friends plan a surprise party, and one of them can’t keep a secret.
 - [Stuck on the motorway](https://lessonfollowup.com/practice/e/listen-storm-b2.html): Listening, Listening: everyday situations. A radio reporter talks to a driver who spent a night on the motorway.
 - [What did he really say?](https://lessonfollowup.com/practice/e/listen-gossip-b2.html): Listening, Listening: everyday situations. A message goes through three people in an office and comes out different.
