@@ -16,6 +16,11 @@ wsskip: .*
 cz: Jak často?
 see: Present simple; The Animal Clock; How often? (late, delayed, cancelled)
 src: Cambridge Grammar, British Council LearnEnglish
+## First: it repeats || Nejdřív: opakuje se to
+Do you celebrate Christmas? You probably don’t celebrate it right now. But you celebrated it last year and you will probably celebrate it next year. It repeats. ~ Slavíš Vánoce? Teď zrovna nejspíš ne. Ale slavil jsi je loni a asi je budeš slavit i příští rok. Opakuje se to.
+The gap can be long or short. Christmas comes once a year. I wake up at 5 a.m. every day. ~ Mezera mezi opakováními může být dlouhá i krátká. Vánoce jsou jednou za rok. V pět ráno vstávám každý den.
+pic: repeat-often
+The words on this page tell people how big the gap is. When you talk about your life now, they go with the [[topic:present-simple|present simple]]. ~ Slova na téhle stránce říkají, jak velká ta mezera je. Když mluvíš o svém životě teď, patří k nim present simple.
 ## From always to never || Od vždy po nikdy
 | Word | Days in a week
 | **always** ~ vždycky | ●●●●●●●
@@ -26,6 +31,9 @@ src: Cambridge Grammar, British Council LearnEnglish
 | **never** ~ nikdy | ○○○○○○○
 The dots are a rough picture. Nobody counts in real life. ~ Tečky jsou jen přibližné. Ve skutečnosti to nikdo nepočítá.
 Learn them with [[l-dispatch-desk-5-match-83|always, usually, often]]. ~ Nauč se je v první aktivitě.
+## Where do they go? || Kam je dát?
+The yellow word says how often. Look where it stands. ~ Žluté slovo říká, jak často. Podívej se, kde stojí.
+pic: places
 ## Rule 1: before the verb, after be || Pravidlo 1: před sloveso, za be
 | | Example
 | **Normal verb** ~ běžné sloveso | I **always** walk to work. ~ Do práce vždycky chodím pěšky.

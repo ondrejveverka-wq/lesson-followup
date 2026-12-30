@@ -44,6 +44,8 @@ src: Cambridge Dictionary, Oxford Learner’s Dictionaries     where the facts w
 A paragraph with **bold** and [[exercise-slug|a link to an exercise]]. ~ Česky.
 | Head | Head                         a table, first row is the head
 | cell ~ česky | cell
+pic: repeat-often                     a drawn picture from _pics.js, after a heading
+[[topic:present-simple|text]]         a link to another topic, inside a paragraph
 > Waiter: Are you ready to order? ~ Máte vybráno?      a conversation
 ! wrong → right ~ proč                a typical mistake
 ? Question? || Answer. ~ Otázka? || Odpověď.

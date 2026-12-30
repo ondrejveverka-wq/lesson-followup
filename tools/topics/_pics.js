@@ -1,0 +1,38 @@
+/* Drawn pictures for the topic articles (Ondrej, 30 Dec 2026: "use more visuals than now"). Each is one SVG, readable at 390 px
+   (letters are 15 or more in a 340 wide drawing) and on a cream card, so it is the same in light and dark mode.
+   In a NAME.txt article: "pic: repeat-often". In build.js and NAME.js: pic('repeat-now'). */
+const NAVY = '#0E1A33', GOLD = '#D9B968', RED = '#B3372F', GREEN = '#2F6B4A';
+const box = (h, alt, inner) => `<svg viewBox="0 0 340 ${h}" role="img" aria-label="${alt}" style="display:block;width:100%;max-width:560px;height:auto;margin:14px 0 18px"><rect x="1.5" y="1.5" width="337" height="${h - 3}" rx="14" fill="#FFFDF6" stroke="${GOLD}" stroke-width="2"/><g font-family="'DM Sans',system-ui,sans-serif" fill="${NAVY}">${inner}</g></svg>`;
+const text = (x, y, t, o = '') => `<text x="${x}" y="${y}" font-size="15" ${o}>${t}</text>`;
+const B = 'font-weight="700"', END = 'text-anchor="end"', MID = 'text-anchor="middle"';
+const tree = (x, y) => `<path d="M${x} ${y - 15}l8 11h-4l6 9h-20l6-9h-4z" fill="${GREEN}"/><path d="M${x} ${y + 5}v5" stroke="#7A4B22" stroke-width="4"/><circle cx="${x}" cy="${y - 15}" r="2.6" fill="#E0A92E"/>`;
+const clock = (x, y) => `<circle cx="${x}" cy="${y}" r="9" fill="#F7E3A4" stroke="${NAVY}" stroke-width="2"/><path d="M${x} ${y - 5}v5l3.500 2.500" fill="none" stroke="${NAVY}" stroke-width="2" stroke-linecap="round"/>`;
+const ball = (x, y) => `<circle cx="${x}" cy="${y}" r="8.500" fill="#D7E37A" stroke="${NAVY}" stroke-width="2"/><path d="M${x - 6} ${y - 5}q6 5 0 10M${x + 6} ${y - 5}q-6 5 0 10" fill="none" stroke="${NAVY}" stroke-width="1.500"/>`;
+const NOW = 170;
+const line = (y) => `<path d="M16 ${y}H322" stroke="${GOLD}" stroke-width="3" stroke-linecap="round"/><path d="M317 ${y - 5}l7 5-7 5" fill="none" stroke="${GOLD}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+const now = (h) => `<path d="M${NOW} 34V${h - 14}" stroke="${RED}" stroke-width="2.500" stroke-dasharray="5 5"/><rect x="${NOW - 26}" y="10" width="52" height="24" rx="12" fill="${RED}"/><text x="${NOW}" y="27" font-size="15" ${B} ${MID} fill="#fff">now</text>`;
+/* one row = a sentence on the left, how often on the right, a line with the pictures below */
+const row = (y, en, often, marks) => `<g>${line(y + 34)}${marks(y + 34)}</g><rect x="12" y="${y - 15}" width="316" height="22" fill="#FFFDF6"/>${text(16, y, en, B)}${text(324, y, often, END)}`;
+const at = (xs, f) => (y) => xs.map((x) => f(x, y)).join('');
+const YEAR = at([50, 290], tree), WEEK = at([30, 86, 142, 198, 254, 306], ball), DAY = at([28, 53, 78, 103, 128, 153, 187, 212, 237, 262, 287, 309], clock);
+const bar = (y) => `<rect x="${NOW - 38}" y="${y - 9}" width="76" height="18" rx="9" fill="${RED}"/>`;
+/* word order: three blocks, the coloured one is the word that says how often */
+const blocks = (y, parts) => { let x = 16; return parts.map(([t, w, hot]) => { const s = `<rect x="${x}" y="${y}" width="${w}" height="34" rx="9" fill="${hot ? '#F2C94C' : '#fff'}" stroke="${hot ? NAVY : GOLD}" stroke-width="2"/>${text(x + w / 2, y + 22, t, `${MID} ${hot ? B : ''}`)}`; x += w + 6; return s; }).join(''); };
+
+const PICS = {
+  'repeat-now': () => box(256, 'A line with now in the middle. Christmas trees stand once a year on both sides of now. Alarm clocks stand every day on both sides of now. Reading is a red bar right on now.',
+    now(256) + row(62, 'We celebrate Christmas.', 'every year', YEAR) + row(128, 'I wake up at 5 a.m.', 'every day', DAY) + row(194, 'I’m reading.', 'now', bar)),
+  'repeat-often': () => box(256, 'A line with now in the middle. Alarm clocks stand close together, every day. Tennis balls stand further apart, once a week. Christmas trees stand far apart, once a year.',
+    now(256) + row(62, 'I wake up at 5 a.m.', 'every day', DAY) + row(128, 'We play tennis.', 'once a week', WEEK) + row(194, 'We celebrate Christmas.', 'once a year', YEAR)),
+  'places': () => box(236, 'Word order. I always walk to work: always stands before the verb. I am always hungry: always stands after am. I swim twice a week: twice a week stands at the end.',
+    text(16, 28, 'before the verb', B) + blocks(38, [['I', 34], ['always', 74, 1], ['walk', 58], ['to work', 76]])
+    + text(16, 102, 'after am, is, are', B) + blocks(112, [['I', 34], ['am', 46], ['always', 74, 1], ['hungry', 74]])
+    + text(16, 176, 'at the end', B) + blocks(186, [['I', 34], ['swim', 60], ['twice a week', 116, 1]])),
+};
+/* what the English in the drawing means, for Czech help */
+const CZ = {
+  'repeat-now': 'Na obrázku: Vánoce slavíme každý rok. V pět ráno vstávám každý den. Teď si čtu.',
+  'repeat-often': 'Na obrázku: V pět ráno vstávám každý den. Jednou týdně hrajeme tenis. Vánoce slavíme jednou za rok.',
+  'places': 'Na obrázku: před slovesem (Do práce vždycky chodím pěšky), za am, is, are (Mám pořád hlad), na konci (Plavu dvakrát týdně).',
+};
+module.exports = (name) => { if (!PICS[name] || !CZ[name]) throw new Error('no drawn picture ' + name); return `${PICS[name]()}<span class="lfcz" lang="cs">${CZ[name]}</span>`; };
