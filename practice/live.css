@@ -3,7 +3,7 @@
 :root{--paper:#FBF5E6;--ink:#0E1A33;--sand:#F4ECDB;--line:#E2D6BC;--muted:#5B5446;--yellow:#F5C842;--yellow-d:#E2B42F;--gold:#8A6A2C;--brown:#6B4A31;--ok:#2E8B57;--bad:#C0392B;--card:#fff}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;background:var(--paper);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.01em}
-.lv-bar{background:var(--ink);color:#F2E6CA;display:flex;align-items:center;gap:10px;padding:10px 18px;position:sticky;top:0;z-index:30}
+.lv-bar{background:#0E1A33;color:#F2E6CA;display:flex;align-items:center;gap:10px;padding:10px 18px;position:sticky;top:0;z-index:30}
 .lv-bar a{color:#F2E6CA;text-decoration:underline;text-underline-offset:3px;font-weight:500;font-size:14px}
 .lv-bar .mk{flex:1;text-align:center;font:700 19px Gelasio,Georgia,serif;letter-spacing:-.01em;display:flex;gap:8px;align-items:center;justify-content:center}
 .lv-bar .mk em{color:var(--yellow)}
@@ -131,7 +131,7 @@ body.party{--paper:#0E1A33;--ink:#F2E6CA;--sand:#1F3158;--line:#2C3F68;--muted:#
 body.party::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(500px 300px at 15% 20%,rgba(245,200,66,.10),transparent 70%),radial-gradient(500px 300px at 85% 30%,rgba(245,200,66,.08),transparent 70%);animation:lvglow 7s ease-in-out infinite alternate}
 @keyframes lvglow{from{opacity:.55}to{opacity:1}}
 body.party .lv-wrap,body.party .ph{position:relative;z-index:1}
-body.party .lv-bar{background:rgba(6,12,26,.92);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+body.party .lv-bar{background:#0E1A33;border-bottom:1px solid #2C3F68}
 body.party h1,body.party h2,body.party .lv-q{color:#FBF5E6}
 body.party .lv-btn{color:#0E1A33}
 body.party .lv-btn.ghost{color:var(--ink);border-color:rgba(242,230,202,.6)}
@@ -207,7 +207,7 @@ body.party{min-height:100vh}
 /* Dark mode (site choice lf-theme = dark): the setup screens use the same navy look as the game, so nothing opens bright */
 html.lf-night,html.lf-night:has(body){background:#0E1A33}
 html.lf-night body{--paper:#0E1A33;--ink:#F2E6CA;--sand:#1F3158;--line:#2C3F68;--muted:#B9B3A3;--card:#16264A;--gold:#C9A45C;--bad:#FF8F7E;background:radial-gradient(1200px 600px at 50% -10%,#26407A 0%,#16264A 45%,#0E1A33 100%) fixed;color:var(--ink)}
-html.lf-night body .lv-bar{background:rgba(6,12,26,.92)}
+html.lf-night body .lv-bar{background:#0E1A33;border-bottom:1px solid #2C3F68}
 html.lf-night body h1,html.lf-night body h2,html.lf-night body .lv-q{color:#FBF5E6}
 html.lf-night body .lv-btn{color:#0E1A33}
 html.lf-night body .lv-btn.ghost{color:var(--ink);border-color:rgba(242,230,202,.6)}
@@ -231,7 +231,7 @@ html.lf-night body{min-height:100vh}
 html.cz-on .lv-cz{display:block}
 .lv-q .lv-cz{font-size:.55em;margin-top:.4rem}
 .lv-czb{display:inline-flex;align-items:center;gap:6px;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:inherit;border-radius:999px;padding:5px 10px;font:600 13px/1 "DM Sans",system-ui,sans-serif;cursor:pointer}
-.lv-czb[aria-pressed="true"]{background:rgba(245,200,66,.55);border-color:#F5C842;color:#0E1A33}
+.lv-czb[aria-pressed="true"]{background:#F5C842;border-color:#F5C842;color:#0E1A33}
 .lv-czb{white-space:nowrap;min-height:36px;flex:none}
 @media(max-width:520px){.lv-czb span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.lv-czb{padding:6px 9px}}
 @media(max-width:520px){.lv-bar .l,.lv-bar .r{min-width:0}.lv-bar{padding:10px 12px}.lv-czb{position:relative}.lv-bar .mk{font-size:17px}}
