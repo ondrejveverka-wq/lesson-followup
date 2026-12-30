@@ -1,5 +1,6 @@
 /* Topic articles written as plain text: tools/topics/NAME.txt (28 Dec 2026). The format is described in README.md.
    parse(text, file) gives the same object as a NAME.js file, plus what only the text articles have: title, see, src, toc. */
+const pic = require('./_pics.js');
 const esc = (s) => String(s).replace(/&(?!\w+;)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const SOURCES = { 'Cambridge Dictionary': 'https://dictionary.cambridge.org/', 'Cambridge Grammar': 'https://dictionary.cambridge.org/grammar/british-grammar/', 'Oxford Learner’s Dictionaries': 'https://www.oxfordlearnersdictionaries.com/', 'Longman Dictionary': 'https://www.ldoceonline.com/', 'Merriam-Webster': 'https://www.merriam-webster.com/', 'British Council LearnEnglish': 'https://learnenglish.britishcouncil.org/', 'Britannica': 'https://www.britannica.com/', 'NHS': 'https://www.nhs.uk/', 'Cambridge English': 'https://www.cambridgeenglish.org/', 'NASA': 'https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon',
@@ -13,6 +14,7 @@ function parse(text, file, EX) {
   const links = new Set();
   const inline = (s) => esc(s)
     .replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, (_, k, t) => { if (!EX[k]) fail(`no exercise ${k}`); links.add(k); return `<a class="art-ex" href="e/${k}.html">${t}</a>`; })
+    .replace(/\[\[topic:([a-z0-9-]+)\|([^\]]+)\]\]/g, '<a class="art-ex" href="topic-$1.html">$2</a>')
     .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
   const two = (s) => { const i = s.indexOf(' ~ '); if (i >= 0 && s.indexOf(' ~ ', i + 3) > 0) fail('two " ~ " in: ' + s); return i < 0 ? [s.trim(), ''] : [s.slice(0, i).trim(), s.slice(i + 3).trim()]; };
   const cz = (s) => (s ? `<span class="lfcz" lang="cs">${inline(s)}</span>` : '');
@@ -28,6 +30,7 @@ function parse(text, file, EX) {
     if (!l.startsWith('|')) { if (table) flush(); } if (!l.startsWith('> ')) { if (talk) flush(); }
     if (!open && !l.startsWith('## ') && (m = l.match(/^([a-z]+): (.*)$/))) { if (m[1] === 'wg') { const w = m[2].split(' | '); if (w.length !== 3 || !/___/.test(w[0])) fail(`worksheet line: ${l}`); A.wg.push(w); } else A['_' + m[1]] = m[2]; continue; }
     if (l.startsWith('## ')) { const [e, x] = l.slice(3).split(' || '); if (!x) fail(`heading without Czech: ${l}`); if (open) out.push('</section>'); const id = slugify(e); A.toc.push([id, e, x]); out.push(`<section class="art-s" id="${id}"><h2>${inline(e)}</h2>${cz(x)}`); open = true; continue; }
+    if (l.startsWith('pic: ')) { if (!open) fail(`picture before the first heading: ${l}`); out.push(pic(l.slice(5).trim())); continue; }
     if (l.startsWith('|')) { const c = l.slice(1).split(' | ').map((x) => x.trim()); (table = table || []).push(c); continue; }
     if (l.startsWith('> ')) { const [e, x] = two(l.slice(2)); if (!x) fail(`line without Czech: ${l}`); const w = e.match(/^([^:.?!]{1,24}): (.*)$/); (talk = talk || []).push(w ? [w[1], w[2], x] : ['', e, x]); continue; }
     if (l.startsWith('! ')) { const [e, x] = two(l.slice(2)), p = e.split(' → '); if (p.length !== 2 || !x) fail(`a mistake needs "wrong → right ~ Czech": ${l}`); traps.push([p[0], p[1], x]); continue; }

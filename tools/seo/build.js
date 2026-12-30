@@ -492,6 +492,13 @@ const CZ_INTRO = {
 };
 const CZ_SEC = { 'Tenses': 'P\u0159\u00edtomn\u00fd, minul\u00fd a budouc\u00ed \u010das: jak se tvo\u0159\u00ed a kdy se pou\u017e\u00edvaj\u00ed. Ka\u017ed\u00fd obr\u00e1zek ukazuje, kdy se d\u011bj odehr\u00e1v\u00e1, s \u201Ete\u010f\u201C uprost\u0159ed.', 'Grammar': 'Pravidla, d\u00edky kter\u00fdm jsou v\u011bty spr\u00e1vn\u00e9.', 'Words and phrases': 'Slovn\u00ed z\u00e1soba, kter\u00e1 zn\u00ed p\u0159irozen\u011b.', 'Themes and situations': 'Procvi\u010dte angli\u010dtinu na skute\u010dn\u00fdch situac\u00edch: cestov\u00e1n\u00ed, pr\u00e1ce, zdrav\u00ed, n\u00e1kupy a dal\u0161\u00ed.' };
 
+const tbl = (th, rows) => `<div class="pschart"><table><thead><tr>${th.map((x) => `<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr><th>${r[0]}</th>${r.slice(1).map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const FORM3 = ['', 'Affirmative (+)', 'Negative (\u2212)', 'Question (?)'];
+/* 30 Dec 2026, from Ondrej's mind map: meaning gets as much room as form. A Czech line in a table cell, and a grid of our own photos. */
+const pic = require('../topics/_pics.js');
+const cc = (t) => `<br><span class="lfcz" lang="cs">${t}</span>`;
+const exl = (k, t) => { if (!EX[k]) throw new Error('topic text links to no exercise ' + k); return `<a href="e/${k}.html"><b>${t}</b></a>`; };
+const photoGrid = (rows) => `<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:640px;margin:14px 0 18px">${rows.map(([f, alt, en, cz]) => `<figure style="margin:0"><img src="img/u/${f}.webp" alt="${alt}" width="1200" height="600" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="margin-top:6px;font-size:16px;line-height:1.35">${en}${cc(cz)}</figcaption></figure>`).join('')}</div>`;
 /* Present simple chart and worksheet picture on the topic pages (23 Dec 2026): what Czech and English pages that rank for "present simple" also have: rules, a chart, exercises, the Czech name */
 const TOPIC_CHART = {
   'Present simple': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvo\u0159\u00ed')}
@@ -502,6 +509,26 @@ const TOPIC_CHART = {
 <p><b>The verb be</b> has its own forms and no do: I <b>am</b> tired. She <b>isn’t</b> at home. <b>Are</b> you ready?</p>
 <p><b>Who and what</b> can be the subject. Then there is no do: Who <b>lives</b> here? What <b>happens</b> next?</p>
 ${czs('Pravopis koncovky -s: většina sloves přidá -s (works). Po -s, -sh, -ch, -x, -o přidáme -es (watches, goes). Souhláska + y měníme na -ies (study → studies). Have → has. Sloveso be má vlastní tvary a nepoužívá do: She isn’t at home. Are you ready? Když je podmětem who nebo what, do nepoužijeme: Who lives here?')}
+<h2>What does it say?</h2>${czs('Co tím říkáš?')}
+${tbl(['You want to say', 'Example'], [
+  ['It happens again and again' + cc('Děje se to opakovaně'), 'I <b>drink</b> coffee every day. We <b>celebrate</b> Christmas every year.' + cc('Kávu piju každý den. Vánoce slavíme každý rok.')],
+  ['It is a fact' + cc('Je to fakt'), 'This <b>is</b> expensive. She <b>lives</b> in Brno.' + cc('Tohle je drahé. Bydlí v Brně.')],
+  ['It is in a programme or a timetable, also in the future' + cc('Je to v programu nebo v jízdním řádu, i v budoucnosti'), 'Where <b>is</b> the concert next week? It<b>’s</b> in Prague. The train <b>leaves</b> at 8:15 tomorrow.' + cc('Kde je příští týden ten koncert? V Praze. Vlak jede zítra v 8:15.')],
+])}
+${photoGrid([
+  ['coffee', 'A cup of coffee on a table', 'I <b>drink</b> coffee every morning.', 'Každé ráno piju kávu.'],
+  ['friends', 'Three friends with coffee at a table', 'They <b>meet</b> once a week.', 'Scházejí se jednou týdně.'],
+  ['earth', 'The Earth from space', 'The Earth <b>goes</b> around the Sun.', 'Země obíhá kolem Slunce.'],
+  ['station', 'Trains in a big station with a clock', 'The train <b>leaves</b> at 8:15.', 'Vlak odjíždí v 8:15.'],
+])}
+<h2>How often? Two places in the sentence</h2>${czs('Jak často? Dvě místa ve větě')}
+${pic('places')}
+${tbl(['Words', 'Where', 'Example'], [
+  ['always, usually, often, sometimes, never' + cc('vždycky, obvykle, často, někdy, nikdy'), 'before the verb, but after be' + cc('před sloveso, ale za be'), 'I <b>often</b> cook. She is <b>never</b> late.' + cc('Často vařím. Nikdy nechodí pozdě.')],
+  ['every week, once a week, on Mondays' + cc('každý týden, jednou týdně, v pondělí'), 'usually at the end' + cc('obvykle na konec'), 'I cook <b>every week</b>. We play tennis <b>once a week</b>.' + cc('Vařím každý týden. Jednou týdně hrajeme tenis.')],
+])}
+<p>When you talk about your life now and you see one of these words, use the present simple. They can go with other tenses too (When I was ten, I <b>went</b> swimming every week), but learn this pair first. Practise: ${exl('freq-quiz', 'choose the right word')} or ${exl('freq-gap', 'fill the gap')}. All the words are in the article <a href="topic-how-often.html"><b>How often?</b></a></p>
+${czs('Když mluvíš o svém životě teď a vidíš některé z těchhle slov, použij present simple. Můžou stát i s jinými časy (When I was ten, I went swimming every week), ale nejdřív se nauč tuhle dvojici. Všechna tahle slova najdeš v článku How often?')}
 <p><b>Time words:</b> always, usually, often, sometimes, never, every day, on Mondays, in the morning.</p>`,
 };
 const TOPIC_FAQ = {
@@ -509,16 +536,36 @@ const TOPIC_FAQ = {
     ['When do we add -s in the present simple?', 'Only with he, she and it: she works, he plays, it rains. With I, you, we and they the verb stays the same. Czech: -s p\u0159id\u00e1v\u00e1me jen u he, she, it.'],
     ['How do I make a question or a negative?', 'Use do / does + the base verb, and no -s on the verb: Does she work here? She doesn’t work here. The verb be is the exception, it has no do: Is she at home? I’m not tired. Czech: po does už -s nepřidáváme.'],
     ['Present simple or present continuous?', 'Present simple is for habits and facts (I drink coffee every day). Present continuous is for now (I am drinking coffee now). Czech: zvyk a fakta = present simple, pr\u00e1v\u011b te\u010f = present continuous.'],
-  ], links: [['Present continuous', 'present continuous'], ['Past simple', 'past simple']] },
+  ], mistakes: ['I am liking this movie. → I like this movie.', 'She work here. → She works here.', 'Does she works here? → Does she work here?'], links: [['How often?', 'how often'], ['Present continuous', 'present continuous'], ['Past simple', 'past simple']] },
 };
-const tbl = (th, rows) => `<div class="pschart"><table><thead><tr>${th.map((x) => `<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr><th>${r[0]}</th>${r.slice(1).map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-const FORM3 = ['', 'Affirmative (+)', 'Negative (\u2212)', 'Question (?)'];
 Object.assign(TOPIC_CHART, {
   'Present continuous': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvo\u0159\u00ed')}
 ${tbl(FORM3, [['I', 'I <b>am working</b>.', 'I <b>am not working</b>.', '<b>Am</b> I <b>working</b>?'], ['he / she / it', 'She <b>is working</b>.', 'She <b>isn\u2019t working</b>.', '<b>Is</b> she <b>working</b>?'], ['you / we / they', 'They <b>are working</b>.', 'They <b>aren\u2019t working</b>.', '<b>Are</b> they <b>working</b>?']])}
 <p><b>Spelling of -ing:</b> most verbs add <b>-ing</b> (work → working). Drop the silent -e (make → making), but be and verbs in -ee keep it (being, seeing). A short verb that ends in one vowel + one consonant doubles the last letter (sit → si<b>tt</b>ing, run → ru<b>nn</b>ing). A longer verb doubles it only when the last syllable is stressed (begin → begi<b>nn</b>ing, but visit → visiting). We never double w, x or y (play → playing). British English also doubles l: travelling. -ie becomes -ying (lie → lying).</p>
 ${czs('Pravopis -ing: většina sloves přidá -ing (working). Němé -e vypustíme (making), ale be a slovesa na -ee ho nechávají (being, seeing). Krátká slovesa, která končí na jednu samohlásku a jednu souhlásku, poslední písmeno zdvojí (sitting, running). Delší slovesa jen tehdy, když je přízvuk na poslední slabice (beginning, ale visiting). -ie se mění na -ying (lying).')}
-<p><b>Time words:</b> now, at the moment, today, this week, Look!, Listen!</p>`,
+<h2>What does it say?</h2>${czs('Co tím říkáš?')}
+<p>Think of a <b>live camera</b>. You look at it and say what is happening <b>right now</b>. Try it: open the <a href="https://www.abbeyroad.com/crossing" rel="noopener" target="_blank">live camera at the Abbey Road crossing</a> in London. What are the people doing? They<b>’re crossing</b> the road. Somebody <b>is taking</b> a photo.</p>
+${czs('Představ si živou kameru. Díváš se na ni a říkáš, co se právě teď děje. Zkus to: otevři živou kameru u přechodu na Abbey Road v Londýně. Co ti lidé dělají? Přecházejí silnici. Někdo fotí.')}
+<p>A photo works the same way. Say what you see:</p>
+${czs('S fotkou je to stejné. Řekni, co vidíš:')}
+${photoGrid([
+  ['citystreet', 'People on a zebra crossing in a city', 'People <b>are crossing</b> the street.', 'Lidé přecházejí ulici.'],
+  ['dancing', 'Dancers in a street with a crowd around them', 'They<b>’re dancing</b>. A lot of people <b>are watching</b>.', 'Tancují. Spousta lidí se dívá.'],
+  ['cooking', 'A hand holding a frying pan with food', 'Somebody <b>is cooking</b>.', 'Někdo vaří.'],
+  ['dishes', 'Hands in green gloves washing a pot in the sink', 'Somebody <b>is washing</b> a pot.', 'Někdo myje hrnec.'],
+])}
+<p><b>Now, right now, at the moment:</b> these words point you to the present continuous. I can’t talk, I<b>’m driving</b> at the moment. It can also be a longer “now”: I<b>’m reading</b> a good book this week. Practise: ${exl('pc-now-gap', 'what is happening now?')}</p>
+${czs('Now, right now, at the moment: tahle slova ti napoví present continuous. „Teď“ může být i delší: I’m reading a good book this week = tenhle týden čtu dobrou knížku, i když ji zrovna nedržím v ruce.')}
+<h2>Now, or again and again?</h2>${czs('Teď, nebo opakovaně?')}
+${pic('repeat-now')}
+${tbl(['Present continuous: now', 'Present simple: again and again'], [
+  ['What <b>are</b> you <b>doing</b>? I’m cooking.' + cc('Co děláš? Vařím.'), 'What <b>do</b> you <b>do</b>? I’m a cook.' + cc('Čím jsi? Jsem kuchař.')],
+  ['Listen! They<b>’re singing</b>.' + cc('Poslouchej! Zpívají.'), 'They <b>sing</b> every Christmas.' + cc('Zpívají každé Vánoce.')],
+]).replace('<tbody>', '<tbody class="plainrow">')}
+<h2>It can be the future too</h2>${czs('Může to být i budoucnost')}
+<p>Use it when something is <b>already arranged</b>: I<b>’m meeting</b> Jana at six. We<b>’re flying</b> to Rome on Friday, we have the tickets. The time word shows that it is not now. More in <a href="topic-future-forms.html"><b>Future forms</b></a>.</p>
+${czs('Použij ho, když je něco už domluvené nebo zařízené: V šest se scházím s Janou. V pátek letíme do Říma, máme letenky. Že nejde o teď, poznáš podle času ve větě.')}
+<p><b>Time words:</b> now, right now, at the moment, today, this week, Look!, Listen!</p>`,
   'Present perfect': `<h2>Chart: how to form it</h2>${czs('Tabulka: jak se tvo\u0159\u00ed')}
 ${tbl(FORM3, [['I / you / we / they', 'I <b>have worked</b>.', 'I <b>haven\u2019t worked</b>.', '<b>Have</b> you <b>worked</b>?'], ['he / she / it', 'She <b>has worked</b>.', 'She <b>hasn\u2019t worked</b>.', '<b>Has</b> she <b>worked</b>?']])}
 <p><b>Past participle:</b> regular verbs add <b>-ed</b> (worked). Irregular verbs change: go \u2192 gone, see \u2192 seen, do \u2192 done, be \u2192 been, write \u2192 written.</p>
@@ -732,6 +779,20 @@ const ownLine = (order) => { const base = '<path d="M16 88H324" stroke="#0E1A33"
     point: `<text x="16" y="28" font-size="16" font-weight="700">I was in Italy a year and a half ago.</text>${base}<circle cx="150" cy="88" r="9" fill="#F5C842" stroke="#0E1A33" stroke-width="3"/><text x="150" y="115" text-anchor="middle" font-size="14" font-weight="700">1.5 years ago</text>` };
   return `<svg viewBox="0 0 340 254" role="img" aria-label="Two timelines. I have been to Italy: an arrow from now back into the past, no exact time. I was in Italy a year and a half ago: one point on the line." style="display:block;width:100%;max-width:520px;height:auto;margin:14px 0;background:#FBF5E6;border:1.5px solid #D9B968;border-radius:14px" font-family="DM Sans,Inter,Arial,sans-serif" fill="#0E1A33">${row[order[0]]}<path d="M16 128H324" stroke="#D9B968"/><g transform="translate(0 126)">${row[order[1]]}</g></svg>`; };
 const TOPIC_OWN = {
+  'Present simple': `<h2>How I explain it in class</h2>${czs('Jak to vysvětluju v hodině')}
+<p>Start with this: you can use the present simple for almost everything about your life. I <b>live</b> there. I <b>do</b> this. I <b>like</b> this. I <b>hate</b> this. Students who already know some English often tell me “I am liking this movie”. No. I <b>like</b> this movie.</p>
+${czs('Začni tímhle: present simple můžeš použít skoro na všechno ze svého života. Bydlím tam. Dělám tohle. Tohle mám rád. Tohle nesnáším. Studenti, kteří už trochu anglicky umí, mi často řeknou „I am liking this movie“. Ne. I like this movie.')}
+<p>Then I ask: “Do you <b>celebrate</b> Christmas?” Everybody says yes. “And are you celebrating it <b>now</b>? You said it in the present.” And suddenly nobody is sure.</p>
+${czs('Pak se zeptám: „Do you celebrate Christmas?“ Všichni řeknou ano. „A slavíš je teď? Řekl jsi to přece v přítomném čase.“ A najednou si nikdo není jistý.')}
+<p>But you said it correctly. You don’t celebrate it now. You celebrated it <b>last year</b>, and you will probably celebrate it <b>next year</b>. It repeats, and that is why you need the present simple.</p>
+${czs('Řekl jsi to ale správně. Teď Vánoce neslavíš. Slavil jsi je loni a asi je budeš slavit i příští rok. Opakuje se to, a proto potřebuješ present simple.')}
+<p>The gap can be a whole year, like Christmas. Or it can be one day: I <b>wake up</b> at 5 a.m. <a href="topic-how-often.html"><b>How often?</b></a> shows you the words for it.</p>
+${czs('Mezera může být celý rok jako u Vánoc. Nebo jen den: vstávám v pět ráno. Slova, která k tomu potřebuješ, najdeš v článku How often?')}
+${pic('repeat-now')}
+<p>When you know why the sentence is right, you can use it in other sentences too.</p>
+${czs('Když víš, proč je ta věta správně, použiješ to i v dalších větách.')}
+<p><b>One thing it is not for:</b> what you are doing at this moment. I<b>’m reading</b> this page now. That is the <a href="topic-present-continuous.html"><b>present continuous</b></a>.</p>
+${czs('Na jednu věc není: na to, co děláš právě v tuhle chvíli. I’m reading this page now. To je present continuous.')}`,
   'Past simple': `<h2>How I explain it in class</h2>${czs('Jak to vysvětluju v hodině')}
 <p>Think of a line that ends <b>now</b>. When you say “I was in Italy a year and a half ago”, you tell me where to look on the line, so I can draw a <b>point</b>. You say when, so you need the past simple.</p>
 ${czs('Představ si čáru, na jejím konci je teď. Když řekneš „I was in Italy a year and a half ago“, říkáš mi, kam se na čáře podívat, a já můžu nakreslit bod. Říkáš kdy, a proto potřebuješ past simple.')}
