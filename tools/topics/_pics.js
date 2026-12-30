@@ -9,6 +9,9 @@ const tree = (x, y) => `<path d="M${x} ${y - 15}l8 11h-4l6 9h-20l6-9h-4z" fill="
 const clock = (x, y) => `<circle cx="${x}" cy="${y}" r="9" fill="#F7E3A4" stroke="${NAVY}" stroke-width="2"/><path d="M${x} ${y - 5}v5l3.500 2.500" fill="none" stroke="${NAVY}" stroke-width="2" stroke-linecap="round"/>`;
 const ball = (x, y) => `<circle cx="${x}" cy="${y}" r="8.500" fill="#D7E37A" stroke="${NAVY}" stroke-width="2"/><path d="M${x - 6} ${y - 5}q6 5 0 10M${x + 6} ${y - 5}q-6 5 0 10" fill="none" stroke="${NAVY}" stroke-width="1.500"/>`;
 const bag = (x, y) => `<path d="M${x - 4} ${y - 8}v-3h8v3" fill="none" stroke="${NAVY}" stroke-width="2"/><rect x="${x - 9}" y="${y - 8}" width="18" height="16" rx="4" fill="#F2C94C" stroke="${NAVY}" stroke-width="2"/><path d="M${x - 9} ${y}h18" stroke="${NAVY}" stroke-width="1.500"/>`;
+const cloud = (x, y) => `<path d="M${x - 17} ${y + 7}a9 9 0 0 1 1-18 12 12 0 0 1 22-3 10 10 0 0 1 10 21z" fill="#DCE6F2" stroke="${NAVY}" stroke-width="2" stroke-linejoin="round"/><path d="M${x - 9} ${y + 12}l-2 6M${x} ${y + 12}l-2 6M${x + 9} ${y + 12}l-2 6" stroke="#2F6DB3" stroke-width="2.500" stroke-linecap="round"/>`;
+const sun = (x, y) => `<circle cx="${x}" cy="${y}" r="18" fill="#FFFDF6"/><circle cx="${x}" cy="${y}" r="9" fill="#F2C94C" stroke="${NAVY}" stroke-width="2"/>${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<path d="M${x} ${y - 13}v-4" transform="rotate(${a} ${x} ${y})" stroke="${NAVY}" stroke-width="2" stroke-linecap="round"/>`).join('')}`;
+const tag = (x, y) => `<rect x="${x - 26}" y="${y - 12}" width="52" height="24" rx="12" fill="${RED}"/><text x="${x}" y="${y + 5}" font-size="15" ${B} ${MID} fill="#fff">now</text>`;
 const NOW = 170;
 const line = (y) => `<path d="M16 ${y}H322" stroke="${GOLD}" stroke-width="3" stroke-linecap="round"/><path d="M317 ${y - 5}l7 5-7 5" fill="none" stroke="${GOLD}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
 const now = (h) => `<path d="M${NOW} 34V${h - 14}" stroke="${RED}" stroke-width="2.500" stroke-dasharray="5 5"/><rect x="${NOW - 26}" y="10" width="52" height="24" rx="12" fill="${RED}"/><text x="${NOW}" y="27" font-size="15" ${B} ${MID} fill="#fff">now</text>`;
@@ -36,6 +39,10 @@ const PICS = {
   'get-used': () => box(150, 'Three faces. The first one is sad: it is new. The second one is calm: I’m getting used to it. The third one is happy: I’m used to it.',
     [[58, 'It’s new.', 'M-9 9q9-8 18 0'], [166, 'I’m getting', 'M-8 7h16', 'used to it.'], [276, 'I’m used', 'M-9 5q9 9 18 0', 'to it.']].map(([x, a, m, b], i) => `<circle cx="${x}" cy="50" r="27" fill="${['#fff', '#FBE9B0', '#F2C94C'][i]}" stroke="${NAVY}" stroke-width="2.500"/><circle cx="${x - 9}" cy="44" r="2.800"/><circle cx="${x + 9}" cy="44" r="2.800"/><path transform="translate(${x} 54)" d="${m}" fill="none" stroke="${NAVY}" stroke-width="2.500" stroke-linecap="round"/>${text(x, 102, a, `${B} ${MID}`)}${b ? text(x, 122, b, `${B} ${MID}`) : ''}`).join('')
     + [100, 209].map((x) => `<path d="M${x} 50h22m-7-6l7 6-7 6" fill="none" stroke="${GOLD}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`).join('')),
+  'if-two': () => box(262, 'Two lines. If it rains, I will take an umbrella: the rain cloud is in the future, tomorrow. If it rained, I would take an umbrella: this is about now, and now the sun is shining, the rain is only in my head.',
+    `${text(16, 28, 'If it rains, I will take an umbrella.', B)}${line(78)}${tag(70, 78)}${cloud(250, 74)}${text(250, 110, 'maybe tomorrow', MID)}
+<path d="M16 130H324" stroke="${GOLD}" stroke-width="1.500" stroke-dasharray="4 5"/>
+${text(16, 156, 'If it rained, I would take an umbrella.', B)}${line(206)}${tag(70, 206)}${sun(135, 204)}${text(238, 196, 'It isn’t raining now.', MID)}${text(16, 244, 'The verb is past, but it means now.')}`),
   'places': () => box(236, 'Word order. I always walk to work: always stands before the verb. I am always hungry: always stands after am. I swim twice a week: twice a week stands at the end.',
     text(16, 28, 'before the verb', B) + blocks(38, [['I', 34], ['always', 74, 1], ['walk', 58], ['to work', 76]])
     + text(16, 102, 'after am, is, are', B) + blocks(112, [['I', 34], ['am', 46], ['always', 74, 1], ['hungry', 74]])
@@ -48,6 +55,7 @@ const CZ = {
   'used-to': 'Na obrázku: Chodil jsem do školy (každý den, teď už ne). Bydlel jsem v Pardubicích (teď už ne). Byl jsem v Římě (jednou).',
   'interview': 'Na obrázku: „Bydlíte v Pardubicích?“ „Dřív jsem tam bydlel. Teď bydlím tady.“',
   'get-used': 'Na obrázku: Je to nové. Zvykám si na to. Jsem na to zvyklý.',
+  'if-two': 'Na obrázku: Jestli bude pršet, vezmu si deštník (možná zítra). Kdyby pršelo, vzal bych si deštník (teď neprší). Sloveso je v minulém čase, ale znamená teď.',
   'places': 'Na obrázku: před slovesem (Do práce vždycky chodím pěšky), za am, is, are (Mám pořád hlad), na konci (Plavu dvakrát týdně).',
 };
 module.exports = (name) => { if (!PICS[name] || !CZ[name]) throw new Error('no drawn picture ' + name); return `${PICS[name]()}<span class="lfcz" lang="cs">${CZ[name]}</span>`; };
