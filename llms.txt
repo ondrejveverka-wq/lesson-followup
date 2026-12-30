@@ -11,16 +11,16 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1134 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1137 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 
 ## Exercises by level, type and topic
-- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 206 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 329 exercises.
+- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 208 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 330 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 353 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 194 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 104 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 248 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 251 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 221 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
@@ -79,7 +79,7 @@ Good to know:
 - [Participle clauses exercises](https://lessonfollowup.com/practice/topic-participle-clauses.html): 8 exercises.
 - [Rooms, things and furniture exercises](https://lessonfollowup.com/practice/topic-rooms-things-and-furniture.html): 4 exercises.
 - [Wedding exercises](https://lessonfollowup.com/practice/topic-wedding.html): 4 exercises.
-- [Telling the time exercises](https://lessonfollowup.com/practice/topic-telling-the-time.html): 4 exercises.
+- [Telling the time exercises](https://lessonfollowup.com/practice/topic-telling-the-time.html): 6 exercises.
 - [Shopping exercises](https://lessonfollowup.com/practice/topic-shopping.html): 7 exercises.
 - [Word formation exercises](https://lessonfollowup.com/practice/topic-word-formation.html): 16 exercises.
 - [The UK and British English exercises](https://lessonfollowup.com/practice/topic-the-uk-and-british-english.html): 4 exercises.
@@ -383,6 +383,8 @@ Good to know:
 - [Common mistake 2: He works, she doesn't work: the -s · fix it](https://lessonfollowup.com/practice/e/mistake-02-fix.html): Write the sentence, Common mistakes: He works, she doesn't work: the -s. Each sentence has the typical mistake. Write it correctly.
 - [Common mistake 20: It is raining: no empty subject · choose](https://lessonfollowup.com/practice/e/mistake-20-choose.html): Choose the right form, Common mistakes: It is raining: no empty subject. Choose the right form. A mistake many Czech speakers make.
 - [Common mistake 20: It is raining: no empty subject · fix it](https://lessonfollowup.com/practice/e/mistake-20-fix.html): Write the sentence, Common mistakes: It is raining: no empty subject. Each sentence has the typical mistake. Write it correctly.
+- [Read the clock](https://lessonfollowup.com/practice/e/clock-read-quiz.html): Multiple choice, Telling the time. Choose the right clock time or the right words.
+- [Days of the week](https://lessonfollowup.com/practice/e/days-week-quiz.html): Multiple choice, Days, months and dates. Choose the right day or word.
 - [Whose bag is this?](https://lessonfollowup.com/practice/e/listen-whose-bag-a1.html): Listening, Listening: everyday situations. Two friends find a bag on a train. Whose is it?
 
 ## Exercises A2 (elementary)
@@ -703,6 +705,7 @@ Good to know:
 - [There isn’t any, there are some](https://lessonfollowup.com/practice/e/there-some-any-gap.html): Gap fill, There is, there are. Write a, some, any or no.
 - [used to or use to?](https://lessonfollowup.com/practice/e/used-form-circle.html): Choose the right form, Used to. Tap the right form.
 - [Is there a person?](https://lessonfollowup.com/practice/e/say-tell-person-quiz.html): Multiple choice, Say, tell, speak, talk. After tell there is a person. After say there isn’t.
+- [Hours and how long it takes](https://lessonfollowup.com/practice/e/clock-hours-quiz.html): Multiple choice, Telling the time. Choose the right answer about hours and minutes.
 - [An interview in a café](https://lessonfollowup.com/practice/e/listen-interview-a2.html): Listening, Listening: everyday situations. Nela wants a summer job in a café. The manager asks her some questions.
 - [What are you doing at the airport?](https://lessonfollowup.com/practice/e/listen-airport-a2.html): Listening, Listening: everyday situations. Two sisters talk on the phone. One of them is not where she should be.
 - [Mum is coming home](https://lessonfollowup.com/practice/e/listen-mess-a2.html): Listening, Listening: everyday situations. Two brothers have one hour to clean the flat.

@@ -6407,6 +6407,321 @@ const ADD = {
    ]
   ]
  },
+ "clock-read-quiz": {
+  "type": "quiz",
+  "level": "A1",
+  "pack": "Telling the time",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "telling the time"
+  ],
+  "title": "Read the clock",
+  "description": "Choose the right clock time or the right words.",
+  "instructions": "Choose the right clock time or the right words.",
+  "items": [
+   {
+    "q": "It is quarter past three.",
+    "options": [
+     "3:15",
+     "2:45",
+     "3:45"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is half past seven.",
+    "options": [
+     "7:30",
+     "6:30",
+     "8:30"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is quarter to six.",
+    "options": [
+     "5:45",
+     "6:15",
+     "6:45"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is twenty to ten.",
+    "options": [
+     "9:40",
+     "10:20",
+     "10:40"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is five past twelve.",
+    "options": [
+     "12:05",
+     "11:55",
+     "5:12"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What time is 4:00?",
+    "options": [
+     "four o'clock",
+     "four hours",
+     "fourteen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What time is 8:25?",
+    "options": [
+     "twenty-five past eight",
+     "twenty-five to eight",
+     "twenty-five to nine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What time is 2:50?",
+    "options": [
+     "ten to three",
+     "ten past three",
+     "ten to two"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is 12 o'clock at night.",
+    "options": [
+     "midnight",
+     "noon",
+     "morning"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the same as 17:00?",
+    "options": [
+     "5 pm",
+     "7 pm",
+     "5 am"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "clock-hours-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Telling the time",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "telling the time"
+  ],
+  "title": "Hours and how long it takes",
+  "description": "Choose the right answer about hours and minutes.",
+  "instructions": "Choose the right answer about hours and minutes.",
+  "items": [
+   {
+    "q": "How many minutes are in an hour and a half?",
+    "options": [
+     "90",
+     "75",
+     "150"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long is a quarter of an hour?",
+    "options": [
+     "15 minutes",
+     "25 minutes",
+     "4 minutes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "30 minutes is…",
+    "options": [
+     "half an hour",
+     "a half hours",
+     "an half hour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The lesson starts at 9:00 and finishes at 9:45. It takes…",
+    "options": [
+     "45 minutes",
+     "45 hours",
+     "a quarter of an hour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "… does the film last? Two hours.",
+    "options": [
+     "How long",
+     "How many",
+     "What time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It takes me twenty minutes … get to work.",
+    "options": [
+     "to",
+     "for",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is 2:00 now. The train leaves in an hour. It leaves at…",
+    "options": [
+     "3:00",
+     "1:00",
+     "2:00"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The shop is open from 8 to 12. It is open for…",
+    "options": [
+     "four hours",
+     "eight hours",
+     "twelve hours"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many hours are there in a day?",
+    "options": [
+     "24",
+     "12",
+     "60"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We start … six o'clock.",
+    "options": [
+     "at",
+     "on",
+     "in"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "days-week-quiz": {
+  "type": "quiz",
+  "level": "A1",
+  "pack": "Days, months and dates",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "days, months and dates"
+  ],
+  "title": "Days of the week",
+  "description": "Choose the right day or word.",
+  "instructions": "Choose the right day or word.",
+  "items": [
+   {
+    "q": "Which day comes after Monday?",
+    "options": [
+     "Tuesday",
+     "Thursday",
+     "Sunday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which day comes before Friday?",
+    "options": [
+     "Thursday",
+     "Tuesday",
+     "Saturday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which day is in the middle of the working week?",
+    "options": [
+     "Wednesday",
+     "Monday",
+     "Friday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is spelled correctly?",
+    "options": [
+     "Wednesday",
+     "Wensday",
+     "Wendsday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Today is Sunday. Tomorrow is…",
+    "options": [
+     "Monday",
+     "Saturday",
+     "Tuesday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Today is Tuesday. Yesterday was…",
+    "options": [
+     "Monday",
+     "Wednesday",
+     "Sunday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Today is Friday. The day after tomorrow is…",
+    "options": [
+     "Sunday",
+     "Saturday",
+     "Thursday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We have English … Mondays.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many days are there in two weeks?",
+    "options": [
+     "14",
+     "10",
+     "12"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which two days are the weekend?",
+    "options": [
+     "Saturday and Sunday",
+     "Friday and Saturday",
+     "Sunday and Monday"
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "listen-interview-a2": {
   "type": "listen",
   "level": "A2",
