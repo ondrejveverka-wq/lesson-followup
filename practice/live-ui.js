@@ -1,4 +1,4 @@
-/* Quiz Live: the small pieces both screens share (the coffee cup, a tick, a cross). */
+/* Play Together: the small pieces both screens share (the coffee cup, a tick, a cross). */
 window.LFLive = (function () {
   var n = 0;
   /* the brand's coffee cup. level 0..1 = how full; steam rises by itself (CSS). */

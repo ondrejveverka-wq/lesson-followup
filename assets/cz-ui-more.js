@@ -151,7 +151,7 @@
 "Welcome back": "Vítej zpět",
 "You have practised on {n} days so far. One exercise today starts a new row of coffees.": "Zatím jsi procvičoval(a) {n} dní. Jedno cvičení dnes odstartuje novou řadu káv.",
 "You have practised on {n} day so far. One exercise today starts a new row of coffees.": "Zatím jsi procvičoval(a) {n} den. Jedno cvičení dnes odstartuje novou řadu káv.",
-"New Quiz Live a class game ›": "Nové: Quiz Live, hra pro celou třídu ›",
+"New Play Together Coffee table ›": "Nové: Hrajte spolu u kávového stolu, hra pro celou třídu ›",
 "E-mail me": "Napiš mi e-mail",
 "Report a mistake": "Nahlásit chybu",
 "Teacher? Send any exercise as homework and see who did it.": "Učíte? Pošlete cvičení jako úkol a uvidíte, kdo ho udělal.",

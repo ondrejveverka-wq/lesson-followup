@@ -1,4 +1,4 @@
-/* Quiz Live, student's phone. No account: scan the QR, type your name (or a nickname), answer.
+/* Play Together, student's phone. No account: scan the QR, type your name (or a nickname), answer.
    If you leave the page during a question, the server takes points off and your teacher sees it. */
 (function () {
   'use strict';
@@ -24,7 +24,7 @@
   function ask() {
     clear(); stopAll();
     var c = h('div', 'lv-card');
-    var t0 = h('h1'); t0.append('Join the ', h('em', '', 'game')); c.append(t0, h('p', 'lv-sub', 'Type the number from the board.'));
+    var t0 = h('h1'); t0.append('Join the ', h('em', '', 'game')); c.append(h('p', 'lv-kick', 'Play Together · Coffee table'), t0, h('p', 'lv-sub', 'Type the number from the board.'));
     var inp = h('input', 'lv-in'); inp.inputMode = 'numeric'; inp.maxLength = 5; inp.placeholder = '12345'; inp.autocomplete = 'off'; inp.style.width = '100%'; inp.style.fontSize = '32px'; inp.setAttribute('aria-label', 'Game number');
     var go = h('button', 'lv-btn big', 'Next'); go.style.marginTop = '14px'; go.style.width = '100%';
     var err = h('p', 'lv-err'); err.hidden = true;
@@ -60,7 +60,7 @@
     app.append(c);
   }
 
-  /* Quiz Live counts for the streak: the first answer of the day (26 Dec 2026) */
+  /* Play Together counts for the streak: the first answer of the day (26 Dec 2026) */
   var counted = false;
   function countDay() {
     if (counted) return; counted = true;
