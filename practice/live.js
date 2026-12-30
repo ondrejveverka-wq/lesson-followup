@@ -1,4 +1,4 @@
-/* Quiz Live, teacher's board. Pick a multiple-choice exercise, open a room, show the QR, press Start.
+/* Play Together (was Quiz Live), teacher's board. Pick a multiple-choice exercise, open a room, show the QR, press Start.
    The room lives on the teacher server (teacher-worker/src/games.js); this page only draws it and presses the buttons. */
 (function () {
   'use strict';
@@ -31,7 +31,7 @@
     party(false); clear();
     if (!T || !T.on || !T.signedIn()) {
       var c = h('div', 'lv-card');
-      var t0 = h('h1'); t0.append('Quiz ', h('em', '', 'Live')); c.append(t0, h('p', 'lv-sub', 'A class game: students scan a QR code, type their name and answer together. You run it from here, so you need to be signed in as a teacher.'));
+      var t0 = h('h1'); t0.append('Play ', h('em', '', 'Together')); c.append(t0, h('p', 'lv-kick', 'Coffee table'), h('p', 'lv-sub', 'A class game: students scan a QR code, type their name and answer together. You run it from here, so you need to be signed in as a teacher.'));
       var a = h('a', 'lv-btn', 'Sign in as a teacher'); a.href = '../teacher.html'; a.style.textDecoration = 'none'; a.style.display = 'inline-block';
       c.append(a); app.append(c); return;
     }
@@ -42,7 +42,7 @@
     party(false); clear();
     var list = Object.keys(EX).filter(function (k) { return usable(EX[k]); }).map(function (k) { return { id: k, e: EX[k] }; });
     var sel = null;
-    var t1 = h('h1'); t1.append('Pick a quiz, play it ', h('em', '', 'together'), '.'); app.append(t1, h('p', 'lv-sub', 'Your students answer on their phones, you show the question on the board. Right and fast earns more points.'));
+    var t1 = h('h1'); t1.append('Play ', h('em', '', 'Together')); app.append(t1, h('p', 'lv-kick', 'Coffee table'), h('p', 'lv-sub', 'Pick a quiz. Your students answer on their phones, you show the question on the board. Right and fast earns more points.'));
     var card = h('div', 'lv-card');
     var q = h('input', 'lv-in'); q.type = 'search'; q.placeholder = 'Search: past simple, travel, B1…'; q.style.width = '100%'; q.setAttribute('aria-label', 'Search exercises');
     var ul = h('ul', 'lv-list');
@@ -264,7 +264,7 @@
     csv.onclick = function () {
       var q = function (s) { return '"' + String(s).replace(/"/g, '""') + '"'; };
       var lines = [['Rank', 'Name', 'Points', 'Right answers', 'Questions with the page left', 'Points taken off'].join(',')].concat(st.top.map(function (r) { return [r.rank, q(r.name), r.total, r.correct, r.leaves, r.penalty].join(','); }));
-      var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv' })); a.download = 'quiz-live-' + game.code + '.csv'; a.click();
+      var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv' })); a.download = 'play-together-' + game.code + '.csv'; a.click();
     };
     var again = h('button', 'lv-btn ghost', 'New game'); again.onclick = function () { stop(); pick(); };
     row.append(csv, again); app.append(row);
