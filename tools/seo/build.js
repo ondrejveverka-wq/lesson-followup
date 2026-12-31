@@ -1018,6 +1018,7 @@ for (const A of ARTICLES) {
   if (A.section && !S) throw new Error(`tools/topics, ${A.name}: no section ${A.section}`);
   if (S && !S[2].includes(A.name)) S[2].push(A.name);
 }
+{ const V = require(path.join(TDIR, '_visuals.js')); for (const n of Object.keys(TOPIC_CHART)) TOPIC_CHART[n] = V.addVisuals(n, TOPIC_CHART[n]); for (const n of Object.keys(V.ALL)) if (!TOPIC_CHART[n]) V.bad.push('no article ' + n); for (const p of require(path.join(TDIR, '_library.js')).PARTS) if (p.lib) for (const g of p.groups) for (const n of g[2]) if (TOPIC_CHART[n] && V.count(TOPIC_CHART[n] + (TOPIC_OWN[n] || '')) < 3) V.bad.push(`${n}: fewer than 3 visuals`); if (V.bad.length) throw new Error('tools/topics/visuals:\n' + V.bad.join('\n')); }
 for (const n of new Set([...EXPLAINED, ...Object.keys(TOPIC_CHART)])) if (!EXPLAINED.has(n) || !TOPIC_CHART[n]) throw new Error('EXPLAINED and TOPIC_CHART do not agree: ' + n);
 const WS_MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/worksheets/manifest.json'), 'utf8')); } catch (e) { return {}; } })();
 const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
