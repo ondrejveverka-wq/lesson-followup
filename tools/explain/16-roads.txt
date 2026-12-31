@@ -2091,6 +2091,350 @@ ff-meaning-b2-quiz|1|A person with sympathy feels sorry for you.|Kdo má sympath
 ff-meaning-b2-quiz|2|Actual is the opposite of planned or expected.|Actual je opak plánovaného nebo očekávaného.
 ff-meaning-b2-quiz|3|In English the word is quite an insult: weak, useless.|V angličtině je to slovo dost urážlivé: slabý, ubohý.
 ff-meaning-b2-quiz|4|As a noun it is a long book, but here it describes way.|Jako podstatné jméno je to román, ale tady popisuje way.
+mc-present-circle|0|A long day on the road: I am sure you are tired.|Dlouhý den na cestě: jsem si jistý, že jsi unavený.
+mc-present-circle|1|He is in another country, so it is impossible.|Je v jiné zemi, takže to není možné.
+mc-present-circle|2|I don’t know, so it is only possible: might.|Nevím, takže je to jen možné: might.
+mc-present-circle|3|Three houses are a strong reason, so must.|Tři domy jsou silný důvod, proto must.
+mc-present-circle|4|It is not possible in ten minutes, so can’t.|Za deset minut to není možné, proto can’t.
+mc-present-circle|5|Perhaps it will be cold. That is a good reason for a coat.|Možná tam bude zima. To je dobrý důvod pro kabát.
+mc-door-quiz|0|Always at ten, and it is ten: I am sure.|Vždycky v deset a je deset: jsem si jistý.
+mc-door-quiz|1|When you are sure that something is not true, say can’t be, not mustn’t be.|Když jsi si jistý, že to není pravda, řekni can’t be, ne mustn’t be.
+mc-door-quiz|2|I’m not sure = might.|I’m not sure (nevím jistě) = might.
+mc-door-quiz|3|Something happening now: might be + -ing.|Něco, co se děje právě teď: might be + -ing.
+mc-door-quiz|4|After must use the verb without to: be.|Po must je sloveso bez to: be.
+mc-door-quiz|5|Expensive cars outside: I am sure it is not cheap.|Drahá auta venku: jsem si jistý, že levná není.
+mc-past-circle|0|You guess about the past: must have + third form.|Hádáš, co se stalo: must have + třetí tvar.
+mc-past-circle|1|I am sure she did not go far: can’t have gone.|Jsem si jistý, že daleko neodjela: can’t have gone.
+mc-past-circle|2|Perhaps it happened: might have + third form.|Možná se to stalo: might have + třetí tvar.
+mc-past-circle|3|When you arrived = the past, so must have been.|When you arrived = minulost, proto must have been.
+mc-past-circle|4|Perhaps he didn’t see us: may not have seen.|Možná nás neviděl: may not have seen.
+mc-past-circle|5|She was surprised, so I am sure she did not read it.|Byla překvapená, takže jsem si jistý, že ji nečetla.
+mc-form-gap|0|Two strong reasons, so you are sure.|Dva silné důvody, takže jsi si jistý.
+mc-form-gap|1|Both are possible. May is correct too.|Obojí je možné. Správně je i may.
+mc-form-gap|2|You are sure it is wrong: can’t.|Jsi si jistý, že to není ono: can’t.
+mc-form-gap|3|You see the reason, so you are sure.|Vidíš důvod, takže jsi si jistý.
+mc-form-gap|4|Perhaps we will need it. May and could are correct too.|Možná to budeme potřebovat. Správně je i may a could.
+mc-fix-write|0|The opposite of must be (sure) is can’t be. Mustn’t means it is not allowed.|Opak jistého must be je can’t be. Mustn’t znamená, že se něco nesmí.
+mc-fix-write|1|No to after must.|Po must není to.
+mc-fix-write|2|The past: might have + third form.|Minulost: might have + třetí tvar.
+mc-fix-write|3|Maybe is one word and stands alone. May be is two words, a verb.|Maybe je jedno slovo a stojí samo. May be jsou dvě slova, sloveso.
+mc-fix-write|4|Yesterday = the past, so must have been.|Yesterday = minulost, proto must have been.
+sh-advice-circle|0|Should + verb without to.|Should + sloveso bez to.
+sh-advice-circle|1|The negative is shouldn’t.|Zápor je shouldn’t.
+sh-advice-circle|2|In a question should goes before I.|V otázce stojí should před I.
+sh-advice-circle|3|Should never has -s.|Should nikdy nemá -s.
+sh-advice-circle|4|After should use the first form.|Po should je první tvar.
+sh-advice-circle|5|Ought needs to: ought to apologise.|Ought potřebuje to: ought to apologise.
+sh-better-quiz|0|Had better + verb without to.|Had better + sloveso bez to.
+sh-better-quiz|1|Not comes after better: had better not.|Not stojí až za better: had better not.
+sh-better-quiz|2|It is only a tip. Nothing bad happens if you don’t go, so not had better.|Je to jen tip. Když nepojedeš, nic se nestane, proto ne had better.
+sh-better-quiz|3|Had better is only for one real situation, not for people in general.|Had better je jen pro jednu konkrétní situaci, ne pro lidi obecně.
+sh-better-quiz|4|’d better = had better, never would or have.|’d better = had better, nikdy would ani have.
+sh-better-quiz|5|It’s time + to + verb.|It’s time + to + sloveso.
+sh-have-circle|0|The concert is over: should have + third form.|Koncert už skončil: should have + třetí tvar.
+sh-have-circle|1|I ate it and it was a mistake: shouldn’t have eaten.|Snědl jsem ho a byla to chyba: shouldn’t have eaten.
+sh-have-circle|2|Winter is still coming, so it is advice for now.|Zima teprve přijde, takže je to rada pro teď.
+sh-have-circle|3|It isn’t here and that is strange: should be.|Není tady a to je divné: should be.
+sh-have-circle|4|We didn’t book and now it is too late.|Nerezervovali jsme a teď už je pozdě.
+sh-have-circle|5|Tomorrow: you expect it to happen.|Tomorrow (zítra): čekáš, že se to stane.
+sh-supposed-gap|0|Be supposed to = it is planned or expected.|Be supposed to = je to v plánu nebo se to čeká.
+sh-supposed-gap|1|Not supposed to = it is not allowed.|Not supposed to = nemá se to, není to dovolené.
+sh-supposed-gap|2|Last night, so was supposed to.|Last night (včera večer), proto was supposed to.
+sh-supposed-gap|3|Supposed to be good = people say it is good.|Supposed to be good = prý je dobré.
+sh-supposed-gap|4|A question with be: are we supposed to?|Otázka s be: are we supposed to?
+sh-fix-write|0|No to after should.|Po should není to.
+sh-fix-write|1|Write ’d (had) before better.|Před better napiš ’d (had).
+sh-fix-write|2|After suggest use I (should) do, never me to do.|Po suggest je I (should) do, nikdy me to do.
+sh-fix-write|3|The past: should have + third form.|Minulost: should have + třetí tvar.
+sh-fix-write|4|It’s time + somebody + past form. It means now.|It’s time + někdo + minulý tvar. Myslí se tím teď.
+wd-will-circle|0|I can’t help, so it is only an idea: would.|Pomoct nemůžu, je to jen představa: would.
+wd-will-circle|1|I am really going to do it: will.|Opravdu to udělám: will.
+wd-will-circle|2|We are not getting a dog, we only imagine it.|Psa si nepořizujeme, jen si to představujeme.
+wd-will-circle|3|If I were you is imagined, so wouldn’t.|If I were you je jen představa, proto wouldn’t.
+wd-will-circle|4|Imagine that you ask him: he wouldn’t come.|Představ si, že se ho zeptáš: nepřišel by.
+wd-will-circle|5|This will really happen.|Tohle se opravdu stane.
+wd-have-quiz|0|You didn’t see it. It is the past, so would have + third form.|Neviděl jsi ho. Je to minulost, proto would have + třetí tvar.
+wd-have-quiz|1|You found it in the past, thanks to the map.|Hotel jste našli v minulosti, díky mapě.
+wd-have-quiz|2|My phone was dead = past, so would have called.|My phone was dead = minulost, proto would have called.
+wd-have-quiz|3|Now, so would + verb.|Now (teď), proto would + sloveso.
+wd-have-quiz|4|You already told him. I imagine the same moment in the past.|Už jsi mu to řekl. Představuju si tu samou chvíli v minulosti.
+wd-refuse-circle|0|This morning is over: wouldn’t.|Ráno už je pryč: wouldn’t.
+wd-refuse-circle|1|He refused in the past: wouldn’t.|V minulosti odmítl: wouldn’t.
+wd-refuse-circle|2|She said “I will”. After said it becomes would.|Řekla „I will“. Po said se z toho stane would.
+wd-refuse-circle|3|An action that was repeated in the past: would + verb.|Děj, který se v minulosti opakoval: would + sloveso.
+wd-refuse-circle|4|Live is a state, not an action, so only used to.|Live je stav, ne děj, proto jen used to.
+wd-refuse-circle|5|I knew is past, so will becomes would.|I knew je minulost, proto se z will stane would.
+wd-polite-gap|0|An offer: would you like.|Nabídka: would you like.
+wd-polite-gap|1|After would you mind use -ing.|Po would you mind je -ing.
+wd-polite-gap|2|Would love + to + verb.|Would love + to + sloveso.
+wd-polite-gap|3|I’d love to = yes, very much.|I’d love to = moc rád, moc ráda.
+wd-polite-gap|4|I’d say = I think, but I’m not sure.|I’d say = řekl bych, odhaduju.
+wd-fix-write|0|No to right after would. Say would like to.|Hned po would není to. Řekni would like to.
+wd-fix-write|1|The negative is wouldn’t, without didn’t.|Zápor je wouldn’t, bez didn’t.
+wd-fix-write|2|In a question would goes first, without do.|V otázce je would první, bez do.
+wd-fix-write|3|After said, will becomes would.|Po said se z will stane would.
+wd-fix-write|4|Would have + third form, never would had.|Would have + třetí tvar, nikdy would had.
+un-if-not-circle|0|Unless = if we don’t leave.|Unless = pokud nevyrazíme.
+un-if-not-circle|1|There is already don’t, so if.|Don’t už tam je, proto if.
+un-if-not-circle|2|Call only if it is important.|Volej, jen když je to důležité.
+un-if-not-circle|3|Never, except when I have to work.|Nikdy, jen když musím pracovat.
+un-if-not-circle|4|Rain makes us wet, so if.|Zmokneme právě tehdy, když bude pršet, proto if.
+un-if-not-circle|5|Only people with a ticket can get in.|Dovnitř se dostane jen ten, kdo má lístek.
+un-long-quiz|0|As long as = this is my condition.|As long as = to je moje podmínka.
+un-long-quiz|1|The lead is the condition.|Vodítko je podmínka.
+un-long-quiz|2|Maybe they don’t. I am ready for it: in case.|Možná karty neberou. Jsem na to připravený: in case.
+un-long-quiz|3|You write now because maybe you will forget.|Píšeš teď, protože to možná zapomeneš.
+un-long-quiz|4|Except if it rains.|Jen když bude pršet, tak ne.
+un-long-quiz|5|Provided (that) = only if. It means the same as as long as.|Provided (that) = jen pokud. Znamená totéž co as long as.
+un-case-circle|0|You buy it before you know: in case.|Kupuješ ho dřív, než to víš: in case.
+un-case-circle|1|First you see that you need it, then you buy it: if.|Nejdřív zjistíš, že ho potřebuješ, pak koupíš: if.
+un-case-circle|2|You call after it stops: if.|Voláš, až když se zastaví: if.
+un-case-circle|3|You keep it now, before anything happens.|Číslo si necháš už teď, než se něco stane.
+un-case-circle|4|Just in case = you want to be ready.|Just in case = pro jistotu.
+un-case-circle|5|Before a noun (fire): in case of.|Před podstatným jménem (fire): in case of.
+un-tense-gap|0|The future, but after unless use the present simple.|Budoucnost, ale po unless je přítomný čas.
+un-tense-gap|1|After in case use the present simple, not will.|Po in case je přítomný čas, ne will.
+un-tense-gap|2|After as long as use the present simple, not will.|Po as long as je přítomný čas, ne will.
+un-tense-gap|3|She calls, with -s. Unless is already negative.|She calls, s -s. Unless už v sobě zápor má.
+un-tense-gap|4|I gave is past, so needed.|I gave je minulost, proto needed.
+un-fix-write|0|Unless already means if not. Don’t say not twice.|Unless už znamená „pokud ne“. Zápor neříkej dvakrát.
+un-fix-write|1|No will after in case.|Po in case není will.
+un-fix-write|2|No will after as long as.|Po as long as není will.
+un-fix-write|3|Before a noun say in case of.|Před podstatným jménem řekni in case of.
+un-fix-write|4|Unless or if, never both together.|Unless, nebo if, nikdy obojí dohromady.
+cu-basket-circle|0|You can’t count rice in English, so no a and no -s.|Rýži v angličtině nespočítáš, proto bez a a bez -s.
+cu-basket-circle|1|One thing you can count needs a.|Jedna věc, kterou jde spočítat, potřebuje a.
+cu-basket-circle|2|Water is uncountable: no a.|Water je nepočitatelné: bez a.
+cu-basket-circle|3|Bread is uncountable in English. One piece is a loaf of bread.|Bread je v angličtině nepočitatelné. Jeden bochník = a loaf of bread.
+cu-basket-circle|4|All the hair on your head is one word without -s.|Všechny vlasy na hlavě jsou jedno slovo bez -s.
+cu-basket-circle|5|You can count bags, so a.|Tašky spočítat jde, proto a.
+cu-advice-quiz|0|Advice is uncountable: never an advice, never advices.|Advice je nepočitatelné: nikdy an advice ani advices.
+cu-advice-quiz|1|News ends in -s, but it is singular: the news is.|News končí na -s, ale je to jednotné číslo: the news is.
+cu-advice-quiz|2|Czech peníze is plural, English money is singular.|České peníze jsou množné číslo, anglické money jednotné.
+cu-advice-quiz|3|Furniture has no plural. One thing is a piece of furniture.|Furniture nemá množné číslo. Jeden kus = a piece of furniture.
+cu-advice-quiz|4|Much goes with an uncountable noun: luggage. Suitcases need many.|Much patří k nepočitatelnému: luggage. Suitcases chce many.
+cu-advice-quiz|5|Information has no plural in English.|Information nemá v angličtině množné číslo.
+cu-piece-gap|0|You count the cup, not the tea.|Počítáš šálek, ne čaj.
+cu-piece-gap|1|You count the bottles: two bottles of water.|Počítáš lahve: two bottles of water.
+cu-piece-gap|2|A piece of works with a lot of words: cake, paper, advice.|A piece of funguje u spousty slov: cake, paper, advice.
+cu-piece-gap|3|A whole bread is a loaf.|Celý chleba je a loaf.
+cu-piece-gap|4|One rada = a piece of advice.|Jedna rada = a piece of advice.
+cu-two-circle|0|Paper to draw on is a material: uncountable.|Papír na kreslení je materiál: nepočitatelné.
+cu-two-circle|1|One single hair: a hair.|Jeden jediný vlas: a hair.
+cu-two-circle|2|Time you have is uncountable. Many times means mnohokrát.|Čas, který máš, je nepočitatelný. Many times znamená mnohokrát.
+cu-two-circle|3|Have a great time is a fixed phrase with a.|Have a great time je ustálené spojení s a.
+cu-two-circle|4|Room without a = space.|Room bez a = místo, prostor.
+cu-two-circle|5|What you learn at work: experience, no -s. Experiences are things that happened to you.|Co se naučíš v práci: experience bez -s. Experiences jsou zážitky.
+cu-two-circle|6|In a café two coffees = two cups of coffee.|V kavárně two coffees = dva šálky kávy.
+cu-fix-write|0|Information never has -s.|Information nikdy nemá -s.
+cu-fix-write|1|Weather is uncountable: no a.|Weather je nepočitatelné: bez a.
+cu-fix-write|2|Work is uncountable. One práce is a job.|Work je nepočitatelné. Jedna práce je a job.
+cu-fix-write|3|Money is singular: is.|Money je jednotné číslo: is.
+cu-fix-write|4|One cesta is a trip. Travel means travelling in general.|Jedna cesta je a trip. Travel znamená cestování obecně.
+be-two-circle|0|Both + plural = the two of them.|Both + množné číslo = obě dvě.
+be-two-circle|1|Neither + singular = not one and not the other.|Neither + jednotné číslo = ani jedna, ani druhá.
+be-two-circle|2|Either + singular = one or the other.|Either + jednotné číslo = jedna, nebo druhá.
+be-two-circle|3|I don’t mind = one or the other is fine.|I don’t mind = jedno, nebo druhé, obojí je v pořádku.
+be-two-circle|4|He doesn’t want tea and he doesn’t want coffee.|Nechce čaj a nechce ani kávu.
+be-two-circle|5|He often goes there, so both of them live there.|Často tam jezdí, takže tam bydlí oba.
+be-of-quiz|0|Before us, you and them always say both of.|Před us, you a them vždycky řekni both of.
+be-of-quiz|1|Two people = neither. None is for three or more.|Dva lidé = neither. None je pro tři a víc.
+be-of-quiz|2|One of the two is enough: either.|Stačí jeden ze dvou: either.
+be-of-quiz|3|Never the both. Both of needs the or these: both of the jackets.|Nikdy the both. Both of potřebuje the nebo these: both of the jackets.
+be-of-quiz|4|Five keys are more than two: none.|Pět klíčů je víc než dva: none.
+be-of-quiz|5|Both my parents or both of my parents. Both are correct.|Both my parents, nebo both of my parents. Správně je obojí.
+be-pair-gap|0|Both … and.|Both … and.
+be-pair-gap|1|Either … or.|Either … or.
+be-pair-gap|2|Neither … nor.|Neither … nor.
+be-pair-gap|3|There is and, so both.|Je tam and, proto both.
+be-pair-gap|4|There is or, so either.|Je tam or, proto either.
+be-verb-circle|0|Neither is already negative, so the verb is positive.|Neither už zápor v sobě má, sloveso je kladné.
+be-verb-circle|1|Not … either = neither.|Not … either = neither.
+be-verb-circle|2|Both = two, so a plural verb.|Both = dva, proto množné číslo.
+be-verb-circle|3|Neither + singular noun without of.|Neither bez of + jednotné číslo.
+be-verb-circle|4|For two negative things say neither of.|Když zápor platí pro oba, řekni neither of.
+be-verb-circle|5|Either + singular noun.|Either + jednotné číslo.
+be-fix-write|0|Before us you need of.|Před us potřebuješ of.
+be-fix-write|1|Never the before both.|Před both nikdy není the.
+be-fix-write|2|One negative word is enough.|Jeden zápor stačí.
+be-fix-write|3|Either goes with or.|K either patří or.
+be-fix-write|4|For two people use neither.|Pro dva lidi je neither.
+inat-basic-circle|0|Inside something: in.|Uvnitř něčeho: in.
+inat-basic-circle|1|On a surface: on.|Na povrchu: on.
+inat-basic-circle|2|A point where you meet: at.|Bod, kde se setkáte: at.
+inat-basic-circle|3|A wall is a surface: on.|Zeď je povrch: on.
+inat-basic-circle|4|Villages, towns and countries: in.|Vesnice, města a země: in.
+inat-basic-circle|5|Someone stands next to the door: at.|Někdo stojí u dveří: at.
+inat-na-quiz|0|An event (concert, party, wedding): at.|Akce (koncert, večírek, svatba): at.
+inat-na-quiz|1|At school, at university, at work.|At school, at university, at work.
+inat-na-quiz|2|In the sky, in the world.|In the sky (na nebi), in the world (na světě).
+inat-na-quiz|3|In a photo, in a picture.|In a photo, in a picture (na fotce, na obrázku).
+inat-na-quiz|4|In the country = not in a town.|In the country = na venkově.
+inat-na-quiz|5|Czech says v patře, English says on the floor.|Česky „v patře“, anglicky on the floor.
+inat-travel-circle|0|Bus, train, plane, ship: on.|Autobus, vlak, letadlo, loď: on.
+inat-travel-circle|1|Car and taxi: in.|Auto a taxi: in.
+inat-travel-circle|2|Bus, train, plane, ship: on.|Autobus, vlak, letadlo, loď: on.
+inat-travel-circle|3|Bike, motorbike and horse: on.|Kolo, motorka a kůň: on.
+inat-travel-circle|4|Car and taxi: in.|Auto a taxi: in.
+inat-travel-circle|5|On the way = going from one place to another.|On the way = cestou.
+inat-point-circle|0|Somebody’s home: at Eva’s, at my friend’s.|U někoho doma: at Eva’s, at my friend’s.
+inat-point-circle|1|You think about the building itself: in.|Myslíš na samotnou budovu: in.
+inat-point-circle|2|A town as a stop on a journey: at.|Město jako zastávka na cestě: at.
+inat-point-circle|3|A town where you live: in.|Město, kde bydlíš: in.
+inat-point-circle|4|A point on your way: at.|Bod na cestě: at.
+inat-point-circle|5|At the dentist’s, at the hairdresser’s.|At the dentist’s, at the hairdresser’s (u zubaře, u kadeřníka).
+inat-top-gap|0|At the top, at the bottom, at the end.|At the top, at the bottom, at the end.
+inat-top-gap|1|On the left, on the right.|On the left, on the right.
+inat-top-gap|2|Inside a room: in the corner.|Uvnitř pokoje: in the corner.
+inat-top-gap|3|On a menu, on a list, on a page, on a map.|On a menu, on a list, on a page, on a map.
+inat-top-gap|4|A place next to a river or the sea: on.|Místo u řeky nebo u moře: on.
+inat-top-gap|5|At the end of something you can see.|At the end of = na konci něčeho.
+inat-fix-write|0|In a picture, in a photo.|In a picture, in a photo.
+inat-fix-write|1|At work, without the.|At work, bez the.
+inat-fix-write|2|An event: at.|Akce: at.
+inat-fix-write|3|On the first, second, third floor.|On the first, second, third floor.
+inat-fix-write|4|A point: at the bus stop.|Bod: at the bus stop.
+fixp-by-circle|0|How you travel: by + bus, car, train, without the.|Jak cestuješ: by + bus, car, train, bez the.
+fixp-by-circle|1|On foot is the one that is different.|On foot je výjimka.
+fixp-by-circle|2|With my, the or a don’t use by: in my car.|S my, the nebo a není by: in my car.
+fixp-by-circle|3|There is the, so on the train.|Je tam the, proto on the train.
+fixp-by-circle|4|By card, but in cash.|By card (kartou), ale in cash (hotově).
+fixp-by-circle|5|How you send it: by post, by email.|Jak to pošleš: by post, by email.
+fixp-na-quiz|0|On holiday, on a trip, on business.|On holiday, on a trip, on business.
+fixp-na-quiz|1|In the rain, in the sun, in the dark.|In the rain, in the sun, in the dark.
+fixp-na-quiz|2|By mistake, by accident, by chance.|By mistake (omylem), by accident, by chance (náhodou).
+fixp-na-quiz|3|On purpose is the opposite of by accident.|On purpose (schválně) je opak by accident.
+fixp-na-quiz|4|On TV, on the radio, on the phone.|On TV, on the radio, on the phone.
+fixp-na-quiz|5|In English, in Czech.|In English, in Czech.
+fixp-phrase-gap|0|In a good mood, in a bad mood.|In a good mood, in a bad mood.
+fixp-phrase-gap|1|In love with somebody.|In love with somebody.
+fixp-phrase-gap|2|On a diet.|On a diet.
+fixp-phrase-gap|3|At the age of five, or just at five.|At the age of five, nebo jen at five.
+fixp-phrase-gap|4|By chance = you didn’t plan it.|By chance = náhodou.
+fixp-phrase-gap|5|On strike.|On strike.
+fixp-with-circle|0|Who wrote it: by. Not from.|Kdo to napsal: by. Ne from.
+fixp-with-circle|1|A thing you use: with.|Věc, kterou používáš: with.
+fixp-with-circle|2|The person who did it: by.|Kdo to udělal: by.
+fixp-with-circle|3|By also means next to.|By znamená i „vedle, u“.
+fixp-with-circle|4|How much more: by.|O kolik: by.
+fixp-with-circle|5|How you do it: by + -ing.|Jak to uděláš: by + -ing.
+fixp-fix-write|0|We usually say on foot.|Obvykle se říká on foot.
+fixp-fix-write|1|On TV, without the.|On TV, bez the.
+fixp-fix-write|2|On holiday.|On holiday.
+fixp-fix-write|3|By mistake, without a.|By mistake, bez a.
+fixp-fix-write|4|By taxi, or in a taxi.|By taxi, nebo in a taxi.
+pvio-move-circle|0|Check in = arrive at a hotel.|Check in = ubytovat se.
+pvio-move-circle|1|Check out = pay and leave a hotel.|Check out = odhlásit se z hotelu.
+pvio-move-circle|2|Get out of a car = leave it.|Get out of a car = vystoupit z auta.
+pvio-move-circle|3|Move in = start to live there.|Move in = nastěhovat se.
+pvio-move-circle|4|Locked out = you can’t get in.|Locked out = nemůžeš dovnitř, máš zamčeno.
+pvio-move-circle|5|Come in = enter.|Come in = pojď dál.
+pvio-meaning-quiz|0|Run out of something = you have no more.|Run out of = něco ti došlo.
+pvio-meaning-quiz|1|Find out = get information.|Find out = zjistit, dozvědět se.
+pvio-meaning-quiz|2|Fill in or fill out a form. Both are correct.|Fill in nebo fill out a form. Správně je obojí.
+pvio-meaning-quiz|3|Eat out = eat in a restaurant.|Eat out = jíst v restauraci.
+pvio-meaning-quiz|4|Lights go out by themselves. Somebody puts a light or a fire out.|Světla zhasnou sama = go out. Někdo je zhasne = put out.
+pvio-meaning-quiz|5|Turn out = you learn the truth in the end.|Turn out = nakonec se ukázat.
+pvio-out-gap|0|Into the water: in.|Do vody: in.
+pvio-out-gap|1|Work out = find the answer.|Work out = přijít na něco, vypočítat.
+pvio-out-gap|2|Plug in = connect it to electricity.|Plug in = zapojit do zásuvky.
+pvio-out-gap|3|Give out or hand out = give to everybody.|Give out nebo hand out = rozdat.
+pvio-out-gap|4|Join in = start doing it with others.|Join in = přidat se.
+pvio-out-gap|5|Blow out = the fire stops.|Blow out = sfouknout.
+pvio-it-order|0|It stands between fill and in.|It stojí mezi fill a in.
+pvio-it-order|1|It stands between sort and out.|It stojí mezi sort a out.
+pvio-it-order|2|Me stands between leave and out.|Me stojí mezi leave a out.
+pvio-it-order|3|It stands before out.|It stojí před out.
+pvio-it-order|4|Them stands between try and out.|Them stojí mezi try a out.
+pvio-fix-write|0|Run out of + thing.|Run out of + věc.
+pvio-fix-write|1|It goes in the middle.|It patří doprostřed.
+pvio-fix-write|2|Get out, but get out of the car.|Get out (vystup), ale get out of the car (z auta).
+pvio-fix-write|3|Find, found, found. The verb changes, out stays.|Find, found, found. Mění se sloveso, out zůstává.
+pvio-fix-write|4|It goes in the middle: put it out.|It patří doprostřed: put it out.
+pvof-switch-circle|0|On = it works.|On = svítí, běží.
+pvof-switch-circle|1|Off = it doesn’t work.|Off = nesvítí, neběží.
+pvof-switch-circle|2|Put on = clothes go on your body.|Put on = obléknout si.
+pvof-switch-circle|3|Take off = clothes go away from your body.|Take off = svléknout, zout.
+pvof-switch-circle|4|Try on = see if clothes are the right size.|Try on = vyzkoušet si oblečení.
+pvof-switch-circle|5|Take off = leave the ground.|Take off = vzlétnout.
+pvof-event-quiz|0|Call off = it will not happen.|Call off = zrušit.
+pvof-event-quiz|1|Put off = do it later.|Put off = odložit.
+pvof-event-quiz|2|Go on = happen.|Go on = dít se.
+pvof-event-quiz|3|Carry on, go on or keep on + -ing = continue.|Carry on, go on nebo keep on + -ing = pokračovat.
+pvof-event-quiz|4|Get on with somebody = be good friends.|Get on with = vycházet s někým.
+pvof-event-quiz|5|Set off = start a journey.|Set off = vyrazit na cestu.
+pvof-off-gap|0|An alarm goes off.|Budík zazvoní = goes off.
+pvof-off-gap|1|Put music on = start it.|Put music on = pustit hudbu.
+pvof-off-gap|2|Show off = want people to look at you.|Show off = předvádět se.
+pvof-off-gap|3|Get on = how it is going.|Get on = jak se ti daří.
+pvof-off-gap|4|Tell somebody off = be angry and say it.|Tell somebody off = vynadat někomu.
+pvof-off-gap|5|Put on weight = get heavier.|Put on weight = přibrat.
+pvof-two-circle|0|Put somebody off = you don’t want it any more.|Put somebody off = odradit.
+pvof-two-circle|1|Put something off = do it later.|Put something off = odložit.
+pvof-two-circle|2|Take off clothes = remove them.|Take off = svléknout.
+pvof-two-circle|3|Go on = continue.|Go on = pokračovat, trvat.
+pvof-two-circle|4|Doze off = start to sleep.|Doze off = usnout, zdřímnout si.
+pvof-two-circle|5|Rip somebody off = take too much money from them.|Rip somebody off = natáhnout, okrást na ceně.
+pvof-fix-write|0|It goes in the middle.|It patří doprostřed.
+pvof-fix-write|1|Carry on + -ing.|Carry on + -ing.
+pvof-fix-write|2|Get on with somebody.|Get on with somebody.
+pvof-fix-write|3|After put off use -ing.|Po put off je -ing.
+pvof-fix-write|4|You turn a light off, you don’t close it.|Světlo se vypíná: turn off, ne close.
+pvud-move-circle|0|Turn up = louder.|Turn up = zesílit.
+pvud-move-circle|1|Turn down = not so loud.|Turn down = ztlumit.
+pvud-move-circle|2|Pick up = take it from the floor.|Pick up = zvednout.
+pvud-move-circle|3|Slow down = go more slowly.|Slow down = zpomalit.
+pvud-move-circle|4|Sit down on a chair.|Sit down = sednout si.
+pvud-move-circle|5|Get up = leave your bed.|Get up = vstávat.
+pvud-down-quiz|0|Break down = stop working.|Break down = porouchat se.
+pvud-down-quiz|1|Turn down an offer = say no.|Turn down = odmítnout.
+pvud-down-quiz|2|Let somebody down = not do what they hoped.|Let somebody down = zklamat.
+pvud-down-quiz|3|Cut down on = eat or use less.|Cut down on = omezit.
+pvud-down-quiz|4|Close down = stop business for ever.|Close down = skončit, zavřít nadobro.
+pvud-down-quiz|5|Write down = write it on paper so you don’t forget.|Write down = zapsat si.
+pvud-up-quiz|0|Grow up = become an adult.|Grow up = vyrůst.
+pvud-up-quiz|1|Give up = stop doing it.|Give up = přestat s něčím.
+pvud-up-quiz|2|Make up = invent something that is not true.|Make up = vymyslet si.
+pvud-up-quiz|3|Look up = find it in a dictionary.|Look up = vyhledat.
+pvud-up-quiz|4|Turn up or show up = come.|Turn up nebo show up = objevit se, dorazit.
+pvud-up-quiz|5|Come up with an idea.|Come up with an idea = přijít s nápadem.
+pvud-put-gap|0|Put up with = accept something you don’t like.|Put up with = snášet, strpět.
+pvud-put-gap|1|Keep up with somebody.|Keep up with = stačit někomu.
+pvud-put-gap|2|End up + -ing.|End up + -ing.
+pvud-put-gap|3|Save up for something.|Save up for = šetřit na něco.
+pvud-put-gap|4|Catch up with somebody = reach them.|Catch up with = dohnat někoho.
+pvud-put-gap|5|Split up or break up.|Split up nebo break up = rozejít se.
+pvud-fix-write|0|It goes in the middle.|It patří doprostřed.
+pvud-fix-write|1|Grow, grew, grown.|Grow, grew, grown.
+pvud-fix-write|2|After give up use -ing.|Po give up je -ing.
+pvud-fix-write|3|Put up with + thing.|Put up with + věc.
+pvud-fix-write|4|There is no you: slow down, sit down, calm down.|Není tam you: slow down, sit down, calm down.
+pvab-basic-circle|0|Back = here again.|Back = zpátky.
+pvab-basic-circle|1|Away = to another place.|Away = pryč.
+pvab-basic-circle|2|Throw away = put it in the bin.|Throw away = vyhodit.
+pvab-basic-circle|3|Give back = return it.|Give back = vrátit.
+pvab-basic-circle|4|Go away = leave home for some time.|Go away = odjet pryč.
+pvab-basic-circle|5|Call back = return a phone call.|Call back = zavolat zpátky.
+pvab-away-quiz|0|Get away = escape.|Get away = utéct.
+pvab-away-quiz|1|Put away = put things in their place.|Put away = uklidit na místo.
+pvab-away-quiz|2|Give away = you don’t want it, so you give it to somebody.|Give away = darovat, rozdat.
+pvab-away-quiz|3|Keep away from = don’t go near.|Keep away from = nepřibližuj se.
+pvab-away-quiz|4|Get away with something = nobody stops you.|Get away with something = projde ti to.
+pvab-back-gap|0|Pay back = return money.|Pay back = vrátit peníze.
+pvab-back-gap|1|Get back to somebody = answer later.|Get back to somebody = ozvat se někomu.
+pvab-back-gap|2|Put back = in the same place as before. Put away works too.|Put back = zpátky na místo. Jde i put away.
+pvab-back-gap|3|Look back = think about the past.|Look back = ohlížet se do minulosti.
+pvab-back-gap|4|Take back = return a thing to the shop.|Take back = vrátit věc do obchodu.
+pvab-it-order|0|It stands between give and back.|It stojí mezi give a back.
+pvab-it-order|1|Them stands between throw and away.|Them stojí mezi throw a away.
+pvab-it-order|2|You stands between call and back.|You stojí mezi call a back.
+pvab-it-order|3|It stands between put and back.|It stojí mezi put a back.
+pvab-it-order|4|Will goes before you in a question.|V otázce je will před you.
+pvab-fix-write|0|It goes in the middle.|It patří doprostřed.
+pvab-fix-write|1|Get back to somebody.|Get back to somebody.
+pvab-fix-write|2|Keep away from.|Keep away from.
+pvab-fix-write|3|Throw, threw, thrown.|Throw, threw, thrown.
+pvab-fix-write|4|Come, came, come. Yesterday needs the past.|Come, came, come. Yesterday chce minulý čas.
 dip-soften-quiz|0|I’m not sure and quite make the same message softer.|I’m not sure a quite zjemní totéž sdělení.
 dip-soften-quiz|1|A polite no has two parts: something kind and then I’m afraid.|Zdvořilé ne má dvě části: něco milého a potom I’m afraid.
 dip-soften-quiz|2|We makes it a common job, and the question leaves space.|We z toho dělá společný úkol a otázka nechává prostor.
