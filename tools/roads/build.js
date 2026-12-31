@@ -7,7 +7,8 @@
      quiz with four options: one more field, the wrong ones after the right one
      dialogue  Name: text with {answer/answer} | Czech | reason | Czech reason   (one gap in a line; a line without a gap has only the Czech; - as Name = no name)
      circle  text with {right/wrong/wrong} | Czech | reason | Czech reason        order: the sentence | Czech | reason | Czech reason
-   Listening: # name | level | topic | title | Czech title | description, then before:, Name/voice: text, ? question (as quiz), w word | meaning | example | Czech, ask: */
+   Listening: # name | level | topic | title | Czech title | description, then before:, Name/voice: text, ? question (as quiz, 2 to 4 options),
+   = question to type a short answer | answer; answer | Czech | reason | Czech reason, w word | meaning | example | Czech, ask: */
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../..'), read = (kind) => fs.readdirSync(__dirname).filter((f) => f.endsWith(kind + '.txt')).sort().flatMap((f) => fs.readFileSync(path.join(__dirname, f), 'utf8').split('\n'));
@@ -43,9 +44,10 @@ for (const l of read('listenings')) {
   let m;
   if (l.startsWith('# ')) {
     const [name, level, topic, title, czTitle, desc] = cut(l.slice(2), 6); k = name; if (out[k]) die('twice: ' + k);
-    e = out[k] = { type: 'listen', level, pack: 'Listening: everyday situations', area: 'other', tags: ['listening', topic.toLowerCase()], title, description: desc, audio: `audio/${k}.mp3`, before: '', speakers: [], lines: [], items: [], words: [], ask: '' }; titles[title] = czTitle; scripts[k] = [];
+    e = out[k] = { type: 'listen', level, pack: / exam practice$| for Schools$/.test(topic) ? topic : 'Listening: everyday situations', area: 'other', tags: ['listening', topic.toLowerCase()], title, description: desc, audio: `audio/${k}.mp3`, before: '', speakers: [], lines: [], items: [], words: [], ask: '' }; titles[title] = czTitle; scripts[k] = [];
   } else if ((m = l.match(/^(before|ask): (.+)$/))) e[m[1]] = m[2];
-  else if (l.startsWith('? ')) { const p = cut(l.slice(2), 7); why.push([k, e.items.length, p[5], p[6]].join('|')); e.items.push({ q: p[0], options: p.slice(1, 4), answer: 0 }); tr(p[0], p[4]); }
+  else if (l.startsWith('? ')) { const n = Math.min(Math.max(l.split(/\s*\|\s+|\s+\|\s*/).length, 6), 8), p = cut(l.slice(2), n); why.push([k, e.items.length, p[n - 2], p[n - 1]].join('|')); e.items.push({ q: p[0], options: p.slice(1, n - 3), answer: 0 }); tr(p[0], p[n - 3]); }
+  else if (l.startsWith('= ')) { const p = cut(l.slice(2), 5); why.push([k, e.items.length, p[3], p[4]].join('|')); e.items.push({ q: p[0], type: 'text', answer: forms(p[1]) }); tr(p[0], p[2]); }
   else if (l.startsWith('w ')) e.words.push(cut(l.slice(2), 4));
   else if ((m = l.match(/^(\S+)\/([fm]\d): (.+)$/))) { if (!e.speakers.includes(m[1])) e.speakers.push(m[1]); e.lines.push([m[1], m[3]]); scripts[k].push([m[2], m[3]]); }
   else die('what is this: ' + l);

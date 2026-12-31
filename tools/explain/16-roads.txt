@@ -1697,3 +1697,35 @@ listen-chef-b1|2|You hear: “Sympathetic is when you’re sad and somebody unde
 listen-chef-b1|3|You hear: “In the end, yes, she did!”|Uslyšíš, že nakonec ano.
 listen-chef-b1|4|You hear: “She checks your work.”|Uslyšíš, že kontroluje jeho práci.
 listen-chef-b1|5|He asked for bread without preservatives, and Beth says: “That one was perfect.”|Chtěl chleba bez konzervantů a Beth řekne „That one was perfect“.
+b1x-l3-club|0|Six was at the start. “Now we have nearly forty”.|Šest jich bylo na začátku.
+b1x-l3-club|1|Tuesdays was the old day. “We meet on Thursdays”.|Úterý bylo dřív.
+b1x-l3-club|2|“We lend them to you”: the shoes.|Boty ti půjčí.
+b1x-l3-club|3|“Please do bring a bottle of water”.|Vezmi si vodu.
+b1x-l3-club|4|The first lesson is free, then “five pounds a week”.|První lekce je zdarma.
+b1x-l3-club|5|Tents were before: “not in tents this time”.|Tentokrát ne ve stanech.
+b1x-l4-baker|0|He says: “I wanted to drive lorries”.|Říká, že chtěl jezdit s náklaďáky.
+b1x-l4-baker|1|The job was “to pay for driving lessons”.|Potřeboval na autoškolu.
+b1x-l4-baker|2|He liked “seeing something ready”.|Měl rád, že na konci noci je něco hotové.
+b1x-l4-baker|3|He misses “eating dinner with my family”.|Chybí mu večeře s rodinou.
+b1x-l4-baker|4|“We hardly talk” means almost no talking.|Skoro nemluví.
+b1x-l4-baker|5|“Come for one week before you decide”.|Přijď na týden a pak se rozhodni.
+mat-l2-year-off|0|“I’ve got a place”.|Místo má.
+mat-l2-year-off|1|“First I need money”.|Nejdřív potřebuje peníze.
+mat-l2-year-off|2|He can’t “even keep a cactus alive”.|Neudrží naživu ani kaktus.
+mat-l2-year-off|3|He works “Monday to Friday”.|Od pondělí do pátku.
+mat-l2-year-off|4|“My cousin lives there”.|Bydlí tam bratranec.
+mat-l2-year-off|5|Dad thought he would “forget how to study”.|Že zapomene, jak se studuje.
+mat-l2-year-off|6|“She was on my side”.|Stála za ním.
+mat-l2-year-off|7|She only says “maybe”, and he says she would be bored.|Říká jen „možná“.
+mat-l3-library|0|It is “what she calls a library of things”.|Říká mu knihovna věcí.
+mat-l3-library|1|The shop is “on Bridge Street”.|Je to Bridge Street.
+mat-l3-library|2|“It costs twenty pounds a year”.|Dvacet liber.
+mat-l3-library|3|You keep them “for one week”.|Na týden.
+mat-l3-library|4|Not the drill: “it’s the carpet cleaner”.|Čistič koberců, ne vrtačka.
+mat-l3-library|5|“Helen has five volunteers”.|Pět.
+mat-l3-library|6|He is “a retired electrician”.|Byl elektrikář.
+mat-l3-library|7|She hopes “to start evening classes”.|Večerní kurzy oprav.
+mat-l4-short|0|The dentist “moved you to Friday”.|Přesunuli to na pátek.
+mat-l4-short|1|“Platform five, not three”.|Nástupiště 5 místo 3.
+mat-l4-short|2|“I’d guessed the ending”.|Konec uhodl v půlce.
+mat-l4-short|3|You can “swap it for another size”.|Vyměnit za jinou velikost.
