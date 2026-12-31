@@ -11,27 +11,27 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1481 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1542 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 213 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 397 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 530 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 254 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 407 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 577 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 258 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 139 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 321 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 285 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 334 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 297 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
 - [Sorting exercises](https://lessonfollowup.com/practice/type-sorting.html): 55 exercises.
-- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 86 exercises.
+- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 88 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 138 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 111 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 160 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 123 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 58 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 67 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
@@ -157,6 +157,18 @@ Good to know:
 - [Be used to, get used to exercises](https://lessonfollowup.com/practice/topic-be-used-to-get-used-to.html): 9 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 10 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 10 exercises.
+- [Must be, might be, can't be exercises](https://lessonfollowup.com/practice/topic-must-be-might-be-can-t-be.html): 5 exercises.
+- [Should, ought to, had better exercises](https://lessonfollowup.com/practice/topic-should-ought-to-had-better.html): 5 exercises.
+- [Would exercises](https://lessonfollowup.com/practice/topic-would.html): 5 exercises.
+- [Unless, as long as, in case exercises](https://lessonfollowup.com/practice/topic-unless-as-long-as-in-case.html): 5 exercises.
+- [Countable and uncountable exercises](https://lessonfollowup.com/practice/topic-countable-and-uncountable.html): 5 exercises.
+- [Both, either, neither exercises](https://lessonfollowup.com/practice/topic-both-either-neither.html): 5 exercises.
+- [In, on, at: places exercises](https://lessonfollowup.com/practice/topic-in-on-at-places.html): 6 exercises.
+- [In, on, by: fixed phrases exercises](https://lessonfollowup.com/practice/topic-in-on-by-fixed-phrases.html): 5 exercises.
+- [Phrasal verbs: in, out exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs-in-out.html): 5 exercises.
+- [Phrasal verbs: on, off exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs-on-off.html): 5 exercises.
+- [Phrasal verbs: up, down exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs-up-down.html): 5 exercises.
+- [Phrasal verbs: away, back exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs-away-back.html): 5 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 6 exercises.
 - [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
@@ -807,6 +819,16 @@ Good to know:
 - [There isn’t any, there are some](https://lessonfollowup.com/practice/e/there-some-any-gap.html): Gap fill, There is, there are. Write a, some, any or no.
 - [used to or use to?](https://lessonfollowup.com/practice/e/used-form-circle.html): Choose the right form, Used to. Tap the right form.
 - [Is there a person?](https://lessonfollowup.com/practice/e/say-tell-person-quiz.html): Multiple choice, Say, tell, speak, talk. After tell there is a person. After say there isn’t.
+- [Give a friend advice](https://lessonfollowup.com/practice/e/sh-advice-circle.html): Choose the right form, Should, ought to, had better. Tap the right words.
+- [Can you count it?](https://lessonfollowup.com/practice/e/cu-basket-circle.html): Choose the right form, Countable and uncountable. Tap the right words.
+- [A loaf, a bottle, a piece](https://lessonfollowup.com/practice/e/cu-piece-gap.html): Gap fill, Countable and uncountable. Write one word.
+- [Where is it? In, on or at](https://lessonfollowup.com/practice/e/inat-basic-circle.html): Choose the right form, In, on, at: places. Tap the right word.
+- [Czech “na” is not always on](https://lessonfollowup.com/practice/e/inat-na-quiz.html): Multiple choice, In, on, at: places. Choose the right word.
+- [In a taxi, on the bus](https://lessonfollowup.com/practice/e/inat-travel-circle.html): Choose the right form, In, on, at: places. Tap the right word.
+- [By bus, on foot, in my car](https://lessonfollowup.com/practice/e/fixp-by-circle.html): Choose the right form, In, on, by: fixed phrases. Tap the right words.
+- [On or off?](https://lessonfollowup.com/practice/e/pvof-switch-circle.html): Choose the right form, Phrasal verbs: on, off. Tap the right word.
+- [Up or down?](https://lessonfollowup.com/practice/e/pvud-move-circle.html): Choose the right form, Phrasal verbs: up, down. Tap the right word.
+- [Away or back?](https://lessonfollowup.com/practice/e/pvab-basic-circle.html): Choose the right form, Phrasal verbs: away, back. Tap the right word.
 - [Hours and how long it takes](https://lessonfollowup.com/practice/e/clock-hours-quiz.html): Multiple choice, Telling the time. Choose the right answer about hours and minutes.
 - [An interview in a café](https://lessonfollowup.com/practice/e/listen-interview-a2.html): Listening, Listening: everyday situations. Nela wants a summer job in a café. The manager asks her some questions.
 - [What are you doing at the airport?](https://lessonfollowup.com/practice/e/listen-airport-a2.html): Listening, Listening: everyday situations. Two sisters talk on the phone. One of them is not where she should be.
@@ -1302,6 +1324,53 @@ Good to know:
 - [Things: preservative, pasta, fabric](https://lessonfollowup.com/practice/e/ff-things-quiz.html): Multiple choice, False friends. What does the English word mean?
 - [Say it in English](https://lessonfollowup.com/practice/e/ff-say-right-gap.html): Gap fill, False friends. Write the English word. The first letter helps.
 - [actually, eventually, sensible](https://lessonfollowup.com/practice/e/ff-actually-order.html): Word order, False friends. Put the words in order.
+- [You must be tired: sure or not?](https://lessonfollowup.com/practice/e/mc-present-circle.html): Choose the right form, Must be, might be, can't be. Read the situation and tap the right words.
+- [Who’s at the door?](https://lessonfollowup.com/practice/e/mc-door-quiz.html): Multiple choice, Must be, might be, can't be. Choose the right answer.
+- [Say how sure you are](https://lessonfollowup.com/practice/e/mc-form-gap.html): Gap fill, Must be, might be, can't be. Write must, might or can’t.
+- [You’d better go, or you’ll be late](https://lessonfollowup.com/practice/e/sh-better-quiz.html): Multiple choice, Should, ought to, had better. Choose the right answer.
+- [You should have told me](https://lessonfollowup.com/practice/e/sh-have-circle.html): Choose the right form, Should, ought to, had better. Now or the past? Tap the right words.
+- [What were you supposed to do?](https://lessonfollowup.com/practice/e/sh-supposed-gap.html): Gap fill, Should, ought to, had better. Write one word.
+- [Find and fix: advice](https://lessonfollowup.com/practice/e/sh-fix-write.html): Write the sentence, Should, ought to, had better. One thing is wrong. Write the whole sentence correctly.
+- [I’ll or I’d? Real or imagined](https://lessonfollowup.com/practice/e/wd-will-circle.html): Choose the right form, Would. Tap the right word.
+- [It wouldn’t start: would in the past](https://lessonfollowup.com/practice/e/wd-refuse-circle.html): Choose the right form, Would. Tap the right words.
+- [Would: the polite word](https://lessonfollowup.com/practice/e/wd-polite-gap.html): Gap fill, Would. Write one word.
+- [Find and fix: would](https://lessonfollowup.com/practice/e/wd-fix-write.html): Write the sentence, Would. One thing is wrong. Write the whole sentence correctly.
+- [Unless or if?](https://lessonfollowup.com/practice/e/un-if-not-circle.html): Choose the right form, Unless, as long as, in case. Tap the right word.
+- [You can borrow it as long as…](https://lessonfollowup.com/practice/e/un-long-quiz.html): Multiple choice, Unless, as long as, in case. Choose the right words.
+- [In case or if? Before or after](https://lessonfollowup.com/practice/e/un-case-circle.html): Choose the right form, Unless, as long as, in case. Tap the right words.
+- [No will after unless](https://lessonfollowup.com/practice/e/un-tense-gap.html): Gap fill, Unless, as long as, in case. Write the verb in the right form.
+- [Find and fix: unless, in case](https://lessonfollowup.com/practice/e/un-fix-write.html): Write the sentence, Unless, as long as, in case. One thing is wrong. Write the whole sentence correctly.
+- [Advice, news, money: words that trick Czechs](https://lessonfollowup.com/practice/e/cu-advice-quiz.html): Multiple choice, Countable and uncountable. Choose the right answer.
+- [A paper or paper? Two meanings](https://lessonfollowup.com/practice/e/cu-two-circle.html): Choose the right form, Countable and uncountable. Tap the right words.
+- [Find and fix: informations, advices](https://lessonfollowup.com/practice/e/cu-fix-write.html): Write the sentence, Countable and uncountable. One thing is wrong. Write the whole sentence correctly.
+- [Two restaurants: both, either, neither](https://lessonfollowup.com/practice/e/be-two-circle.html): Choose the right form, Both, either, neither. There are two of them. Tap the right word.
+- [Both of us, neither of them](https://lessonfollowup.com/practice/e/be-of-quiz.html): Multiple choice, Both, either, neither. Choose the right words.
+- [Both… and, either… or, neither… nor](https://lessonfollowup.com/practice/e/be-pair-gap.html): Gap fill, Both, either, neither. Write one word.
+- [One no is enough](https://lessonfollowup.com/practice/e/be-verb-circle.html): Choose the right form, Both, either, neither. Tap the right words.
+- [Find and fix: both, neither](https://lessonfollowup.com/practice/e/be-fix-write.html): Write the sentence, Both, either, neither. One thing is wrong. Write the whole sentence correctly.
+- [The place or the building?](https://lessonfollowup.com/practice/e/inat-point-circle.html): Choose the right form, In, on, at: places. Tap the right word.
+- [At the top, on the left, in the corner](https://lessonfollowup.com/practice/e/inat-top-gap.html): Gap fill, In, on, at: places. Write in, on or at.
+- [Find and fix: in, on, at](https://lessonfollowup.com/practice/e/inat-fix-write.html): Write the sentence, In, on, at: places. One word is wrong. Write the whole sentence correctly.
+- [On holiday, in the rain, by mistake](https://lessonfollowup.com/practice/e/fixp-na-quiz.html): Multiple choice, In, on, by: fixed phrases. Choose the right word.
+- [In love, on a diet, at the age of](https://lessonfollowup.com/practice/e/fixp-phrase-gap.html): Gap fill, In, on, by: fixed phrases. Write one word: in, on, at or by.
+- [By or with?](https://lessonfollowup.com/practice/e/fixp-with-circle.html): Choose the right form, In, on, by: fixed phrases. Tap the right word.
+- [Find and fix: fixed phrases](https://lessonfollowup.com/practice/e/fixp-fix-write.html): Write the sentence, In, on, by: fixed phrases. One thing is wrong. Write the whole sentence correctly.
+- [In or out? Going, checking, getting](https://lessonfollowup.com/practice/e/pvio-move-circle.html): Choose the right form, Phrasal verbs: in, out. Tap the right word.
+- [Find out, run out, sort out](https://lessonfollowup.com/practice/e/pvio-meaning-quiz.html): Multiple choice, Phrasal verbs: in, out. Choose the right phrasal verb.
+- [One small word: in or out?](https://lessonfollowup.com/practice/e/pvio-out-gap.html): Gap fill, Phrasal verbs: in, out. Write in or out.
+- [Put it in the middle](https://lessonfollowup.com/practice/e/pvio-it-order.html): Word order, Phrasal verbs: in, out. Put the words in the right order.
+- [Find and fix: in, out](https://lessonfollowup.com/practice/e/pvio-fix-write.html): Write the sentence, Phrasal verbs: in, out. One thing is wrong. Write the whole sentence correctly.
+- [Call it off, put it off, carry on](https://lessonfollowup.com/practice/e/pvof-event-quiz.html): Multiple choice, Phrasal verbs: on, off. Choose the right phrasal verb.
+- [One small word: on or off?](https://lessonfollowup.com/practice/e/pvof-off-gap.html): Gap fill, Phrasal verbs: on, off. Write on or off.
+- [One verb, two meanings](https://lessonfollowup.com/practice/e/pvof-two-circle.html): Choose the right form, Phrasal verbs: on, off. What does it mean? Tap the right meaning.
+- [Find and fix: on, off](https://lessonfollowup.com/practice/e/pvof-fix-write.html): Write the sentence, Phrasal verbs: on, off. One thing is wrong. Write the whole sentence correctly.
+- [Break down, let down, turn down](https://lessonfollowup.com/practice/e/pvud-down-quiz.html): Multiple choice, Phrasal verbs: up, down. Choose the right phrasal verb.
+- [Grow up, give up, make up](https://lessonfollowup.com/practice/e/pvud-up-quiz.html): Multiple choice, Phrasal verbs: up, down. Choose the right phrasal verb.
+- [Find and fix: up, down](https://lessonfollowup.com/practice/e/pvud-fix-write.html): Write the sentence, Phrasal verbs: up, down. One thing is wrong. Write the whole sentence correctly.
+- [Get away, give away, put away](https://lessonfollowup.com/practice/e/pvab-away-quiz.html): Multiple choice, Phrasal verbs: away, back. Choose the right phrasal verb.
+- [Pay me back, get back to me](https://lessonfollowup.com/practice/e/pvab-back-gap.html): Gap fill, Phrasal verbs: away, back. Write one word.
+- [Give it back! Word order](https://lessonfollowup.com/practice/e/pvab-it-order.html): Word order, Phrasal verbs: away, back. Put the words in the right order.
+- [Find and fix: away, back](https://lessonfollowup.com/practice/e/pvab-fix-write.html): Write the sentence, Phrasal verbs: away, back. One thing is wrong. Write the whole sentence correctly.
 - [Reading Part 1: notices and messages (1)](https://lessonfollowup.com/practice/e/b1x-r1-notices-1.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 1: notices and messages (2)](https://lessonfollowup.com/practice/e/b1x-r1-notices-2.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 5: a garden on the roof](https://lessonfollowup.com/practice/e/b1x-r5-garden.html): Multiple choice, B1 Preliminary: exam practice. The sentences go in text order. Choose the word that fits each gap.
@@ -1569,6 +1638,10 @@ Good to know:
 - [Useful phrases for work](https://lessonfollowup.com/practice/e/say-tell-quiz-b2.html): Multiple choice, Say, tell, speak, talk. Choose the word that completes the phrase.
 - [Change the wrong word](https://lessonfollowup.com/practice/e/ff-swap-write.html): Write the sentence, False friends. One word is a false friend. Write the whole sentence with the right word.
 - [What is really true?](https://lessonfollowup.com/practice/e/ff-meaning-b2-quiz.html): Multiple choice, False friends. Read carefully. The words are not what they look like.
+- [It must have been the cat: guess about the past](https://lessonfollowup.com/practice/e/mc-past-circle.html): Choose the right form, Must be, might be, can't be. Tap the right words.
+- [Find and fix: must be, can’t be](https://lessonfollowup.com/practice/e/mc-fix-write.html): Write the sentence, Must be, might be, can't be. One thing is wrong. Write the whole sentence correctly.
+- [What would you have done?](https://lessonfollowup.com/practice/e/wd-have-quiz.html): Multiple choice, Would. Choose the right answer.
+- [Put up with it, keep up with them](https://lessonfollowup.com/practice/e/pvud-put-gap.html): Gap fill, Phrasal verbs: up, down. Write one word.
 - [Use of English Part 1: a morning runner](https://lessonfollowup.com/practice/e/b2x-u1-run.html): Multiple choice, B2 First: exam practice. The sentences go in text order. All four words look possible. Choose the one that fits.
 - [Use of English Part 1: the Sunday market](https://lessonfollowup.com/practice/e/b2x-u1-market.html): Multiple choice, B2 First: exam practice. The sentences go in text order. All four words look possible. Choose the one that fits.
 - [Use of English Part 2: a year in Porto](https://lessonfollowup.com/practice/e/b2x-u2-moving.html): Gap fill, B2 First: exam practice. The sentences go in text order. Write one word in each gap.
