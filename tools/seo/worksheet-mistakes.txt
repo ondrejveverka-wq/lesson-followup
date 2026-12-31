@@ -1,0 +1,63 @@
+/ Part C of the worksheets, "correct the mistake" (31 Dec 2026), read by worksheet.js. The lines come from the "Common mistakes" of each article; here is what is added or left out.
+/ # page name of the topic
+/ wrong -> right           added when the article has no such list (or too short a one). The right side is for us: a worksheet never shows answers (his decision, 23 Dec 2026)
+/ ! text                   a line of the article that is not used (it depends on the situation, or it needs its explanation)
+# conditionals
+If it will rain, we’ll stay at home. -> If it rains, we’ll stay at home.
+If I would be rich, I would travel. -> If I were (was) rich, I would travel.
+If I would have known, I would have helped. -> If I had known, I would have helped.
+If you will need me, call me. -> If you need me, call me.
+If she had studied, she would passed the test. -> If she had studied, she would have passed the test.
+# past-simple
+Did you went to the party? -> Did you go to the party?
+I didn’t saw him yesterday. -> I didn’t see him yesterday.
+She buyed a new bike last week. -> She bought a new bike last week.
+Where you were last night? -> Where were you last night?
+They was at home on Sunday. -> They were at home on Sunday.
+# present-perfect
+I have seen him yesterday. -> I saw him yesterday.
+I know her for ten years. -> I have known her for ten years.
+Did you ever been to Italy? -> Have you ever been to Italy?
+She has went home. -> She has gone home.
+He have finished his work. -> He has finished his work.
+# present-simple
+She work in a bank. -> She works in a bank.
+He don’t like coffee. -> He doesn’t like coffee.
+Does she likes tea? -> Does she like tea?
+Where you live? -> Where do you live?
+I not drink milk. -> I don’t drink milk.
+# past-perfect
+! When I arrived, the film already started
+When I arrived, the film has already started. -> When I arrived, the film had already started.
+She was sad because she has lost her bag. -> She was sad because she had lost her bag.
+Had you ever saw snow before that day? -> Had you ever seen snow before that day?
+# there-is-there-are
+! Are there some free seats
+# in-on-at-places
+! in the bus
+# american-and-british-grammar
+! Shall we
+! colour and center
+! the team are
+! Monday through to
+# phrasal-verbs-up-down
+! My car broke
+# two-nouns-together
+! the bike of my brother
+! the street’s name
+# diplomatic-english
+! You must send it today
+! I don’t agree with you
+I’m afraid but we can’t come. -> I’m afraid we can’t come.
+Could you to send it again, please? -> Could you send it again, please?
+# solve-it-by-phone
+! Repeat it
+I call because of the delivery. -> I’m calling about the delivery.
+# planet-earth-you-are-a-crew
+! Yesterday I had gone
+# requests-offers-and-invitations
+! I want a beer
+# the-fear-ladder
+! I fear myself
+# keep-it-going-birthday-party
+! I agree with it
