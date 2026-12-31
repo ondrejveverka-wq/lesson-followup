@@ -13398,6 +13398,1719 @@ const ADD = {
    }
   ]
  },
+ "ukw-words-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "The UK and British English",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the uk and british english"
+  ],
+  "title": "British word",
+  "description": "Choose the British word.",
+  "instructions": "Choose the British word.",
+  "items": [
+   {
+    "q": "Americans say “elevator”. The British say ___.",
+    "options": [
+     "lift",
+     "floor",
+     "stairs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Americans say “apartment”. The British say ___.",
+    "options": [
+     "flat",
+     "block",
+     "level"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Americans say “truck”. The British often say ___.",
+    "options": [
+     "lorry",
+     "wagon",
+     "carriage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Americans say “cookie”. The British say ___.",
+    "options": [
+     "biscuit",
+     "cake",
+     "bun"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Americans say “vacation”. The British say ___.",
+    "options": [
+     "holiday",
+     "weekend",
+     "feast"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ukw-places-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "The UK and British English",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the uk and british english"
+  ],
+  "title": "Around town",
+  "description": "Write the British word for the word in brackets.",
+  "instructions": "Write the British word for the word in brackets.",
+  "items": [
+   {
+    "text": "We took the ___ to Oxford Street. (subway)",
+    "answer": [
+     "Underground",
+     "underground",
+     "tube",
+     "Tube"
+    ]
+   },
+   {
+    "text": "Wait for me on the ___. (sidewalk)",
+    "answer": [
+     "pavement"
+    ]
+   },
+   {
+    "text": "I need to buy ___ for the car. (gas)",
+    "answer": [
+     "petrol"
+    ]
+   },
+   {
+    "text": "Put the bags in the ___ of the car. (trunk)",
+    "answer": [
+     "boot"
+    ]
+   },
+   {
+    "text": "There is a long ___ at the bus stop. (line)",
+    "answer": [
+     "queue"
+    ]
+   }
+  ]
+ },
+ "ukw-countries-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "The UK and British English",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the uk and british english"
+  ],
+  "title": "Four countries",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "The capital of Scotland is ___.",
+    "options": [
+     "Edinburgh",
+     "Glasgow",
+     "Cardiff"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The capital of Wales is ___.",
+    "options": [
+     "Cardiff",
+     "Belfast",
+     "Swansea"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The capital of Northern Ireland is ___.",
+    "options": [
+     "Belfast",
+     "Dublin",
+     "Derry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Great Britain is England, Scotland and ___.",
+    "options": [
+     "Wales",
+     "Ireland",
+     "Cornwall"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The UK also includes ___.",
+    "options": [
+     "Northern Ireland",
+     "the whole of Ireland",
+     "Iceland"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ukw-polite-order": {
+  "type": "order",
+  "level": "A2",
+  "pack": "The UK and British English",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the uk and british english"
+  ],
+  "title": "British politeness",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "Could I have a cup of tea, please?",
+    "hint": "Mohl bych dostat šálek čaje, prosím?"
+   },
+   {
+    "text": "Sorry, is anyone sitting here?",
+    "hint": "Promiňte, sedí tu někdo?"
+   },
+   {
+    "text": "Would you mind if I opened the window?",
+    "hint": "Vadilo by vám, kdybych otevřel okno?"
+   },
+   {
+    "text": "Thanks very much for having me.",
+    "hint": "Moc děkuju za pozvání."
+   },
+   {
+    "text": "I’m afraid the museum is closed today.",
+    "hint": "Muzeum je dnes bohužel zavřené."
+   }
+  ]
+ },
+ "ukw-phrases-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "The UK and British English",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the uk and british english"
+  ],
+  "title": "What they mean",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "“Cheers” can mean {thank you|goodbye forever}."
+   },
+   {
+    "text": "“Are you all right?” often means {hello|are you ill}."
+   },
+   {
+    "text": "“I’m knackered” means I’m very {tired|happy}."
+   },
+   {
+    "text": "A “quid” is one {pound|penny}."
+   },
+   {
+    "text": "If a film was “not bad”, it was {quite good|terrible}."
+   }
+  ]
+ },
+ "ukw-visit-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "The UK and British English",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the uk and british english"
+  ],
+  "title": "First day in London",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Host",
+    "Did you find us all right?"
+   ],
+   [
+    "Guest",
+    "Yes, I took the {Tube|Tub} from the airport."
+   ],
+   [
+    "Host",
+    "Good. The {loo|luck} is on the first floor."
+   ],
+   [
+    "Guest",
+    "Is that the floor above the {ground|earth} floor?"
+   ],
+   [
+    "Host",
+    "That’s right. Fancy a {cuppa|cupper}?"
+   ],
+   [
+    "Guest",
+    "I’d {love|like to} one. Milk, please."
+   ]
+  ]
+ },
+ "ukw-spelling-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "The UK and British English",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the uk and british english"
+  ],
+  "title": "British spelling",
+  "description": "Change the American spelling to British and write the whole sentence.",
+  "instructions": "Change the American spelling to British and write the whole sentence.",
+  "items": [
+   {
+    "prompt": "My favorite color is green.",
+    "answer": [
+     "My favourite colour is green."
+    ]
+   },
+   {
+    "prompt": "The theater is in the city center.",
+    "answer": [
+     "The theatre is in the city centre."
+    ]
+   },
+   {
+    "prompt": "We traveled to see our neighbors.",
+    "answer": [
+     "We travelled to see our neighbours."
+    ]
+   },
+   {
+    "prompt": "The program was canceled.",
+    "answer": [
+     "The programme was cancelled."
+    ]
+   },
+   {
+    "prompt": "I realized my pajamas were gray.",
+    "answer": [
+     "I realised my pyjamas were grey.",
+     "I realized my pyjamas were grey."
+    ]
+   }
+  ]
+ },
+ "time-past-to-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Telling the time",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "telling the time"
+  ],
+  "title": "Past or to?",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "3:10 is ten ___ three.",
+    "options": [
+     "past",
+     "to",
+     "after of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5:50 is ten ___ six.",
+    "options": [
+     "to",
+     "past",
+     "for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "7:30 is half ___ seven.",
+    "options": [
+     "past",
+     "to",
+     "of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "8:45 is a quarter ___ nine.",
+    "options": [
+     "to",
+     "past",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "1:15 is a quarter ___ one.",
+    "options": [
+     "past",
+     "to",
+     "on"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "time-when-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Telling the time",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "telling the time"
+  ],
+  "title": "When is it?",
+  "description": "Write at, on or in.",
+  "instructions": "Write at, on or in.",
+  "items": [
+   {
+    "text": "The lesson starts ___ six o’clock.",
+    "answer": [
+     "at"
+    ]
+   },
+   {
+    "text": "I don’t work ___ Sunday.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "We drink coffee ___ the morning.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "The shop closes ___ midnight.",
+    "answer": [
+     "at"
+    ]
+   },
+   {
+    "text": "Her birthday is ___ June.",
+    "answer": [
+     "in"
+    ]
+   }
+  ]
+ },
+ "time-ask-order": {
+  "type": "order",
+  "level": "A1",
+  "pack": "Telling the time",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "telling the time"
+  ],
+  "title": "Asking the time",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "What time is it now?",
+    "hint": "Kolik je teď hodin?"
+   },
+   {
+    "text": "It is half past two.",
+    "hint": "Je půl třetí."
+   },
+   {
+    "text": "What time does the bus leave?",
+    "hint": "V kolik odjíždí autobus?"
+   },
+   {
+    "text": "I get up at seven o’clock.",
+    "hint": "Vstávám v sedm hodin."
+   },
+   {
+    "text": "The film starts in ten minutes.",
+    "hint": "Film začíná za deset minut."
+   }
+  ]
+ },
+ "time-station-dialogue": {
+  "type": "dialogue",
+  "level": "A2",
+  "pack": "Telling the time",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "telling the time"
+  ],
+  "title": "At the station",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Ola",
+    "Excuse me, what {time|hour} is the next train?"
+   ],
+   [
+    "Clerk",
+    "At {quarter|fourth} past four."
+   ],
+   [
+    "Ola",
+    "And how long does it {take|last to}?"
+   ],
+   [
+    "Clerk",
+    "About an hour and a {half|middle}."
+   ],
+   [
+    "Ola",
+    "So we arrive just {before|ago} six."
+   ]
+  ]
+ },
+ "fam-words-quiz": {
+  "type": "quiz",
+  "level": "A1",
+  "pack": "Family Trees",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "family trees"
+  ],
+  "title": "Who is who?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "My mother’s brother is my ___.",
+    "options": [
+     "uncle",
+     "aunt",
+     "cousin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My father’s sister is my ___.",
+    "options": [
+     "aunt",
+     "niece",
+     "grandmother"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My aunt’s son is my ___.",
+    "options": [
+     "cousin",
+     "nephew",
+     "brother"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My sister’s daughter is my ___.",
+    "options": [
+     "niece",
+     "nephew",
+     "aunt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My mum’s mum is my ___.",
+    "options": [
+     "grandmother",
+     "grandfather",
+     "godmother"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "fam-parents-gap": {
+  "type": "gap",
+  "level": "A1",
+  "pack": "Family Trees",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "family trees"
+  ],
+  "title": "One word",
+  "description": "Write the missing word.",
+  "instructions": "Write the missing word.",
+  "items": [
+   {
+    "text": "My mother and father are my ___.",
+    "answer": [
+     "parents"
+    ]
+   },
+   {
+    "text": "Tom is Eva’s husband. Eva is Tom’s ___.",
+    "answer": [
+     "wife"
+    ]
+   },
+   {
+    "text": "I have one brother. He is my parents’ ___.",
+    "answer": [
+     "son"
+    ]
+   },
+   {
+    "text": "Lucy is a girl. She is her dad’s ___.",
+    "answer": [
+     "daughter"
+    ]
+   },
+   {
+    "text": "Grandma and grandpa are my ___.",
+    "answer": [
+     "grandparents"
+    ]
+   }
+  ]
+ },
+ "fam-have-circle": {
+  "type": "circle",
+  "level": "A1",
+  "pack": "Family Trees",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "family trees"
+  ],
+  "title": "My family",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I {have got|has got} two sisters."
+   },
+   {
+    "text": "My brother {has got|have got} a son."
+   },
+   {
+    "text": "This is {my|me} grandfather."
+   },
+   {
+    "text": "Her {parents|parent} live in Zlín."
+   },
+   {
+    "text": "They are our {cousins|cousin}."
+   }
+  ]
+ },
+ "fam-photo-dialogue": {
+  "type": "dialogue",
+  "level": "A1",
+  "pack": "Family Trees",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "family trees"
+  ],
+  "title": "The family photo",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Amy",
+    "Who is {this|these} man?"
+   ],
+   [
+    "Ben",
+    "That’s my {uncle|aunt}, Peter."
+   ],
+   [
+    "Amy",
+    "And the girl next to {him|he}?"
+   ],
+   [
+    "Ben",
+    "His {daughter|son}. My cousin."
+   ],
+   [
+    "Amy",
+    "How old is {she|her}?"
+   ]
+  ]
+ },
+ "fam-order": {
+  "type": "order",
+  "level": "A1",
+  "pack": "Family Trees",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "family trees"
+  ],
+  "title": "Talk about your family",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "I have a big family.",
+    "hint": "Mám velkou rodinu."
+   },
+   {
+    "text": "My sister is older than me.",
+    "hint": "Moje sestra je starší než já."
+   },
+   {
+    "text": "Do you have any brothers?",
+    "hint": "Máš nějaké bratry?"
+   },
+   {
+    "text": "My parents are from Brno.",
+    "hint": "Moji rodiče jsou z Brna."
+   },
+   {
+    "text": "He is my best friend and my cousin.",
+    "hint": "Je to můj nejlepší kamarád a bratranec."
+   }
+  ]
+ },
+ "fam-fix-write": {
+  "type": "write",
+  "level": "A1",
+  "pack": "Family Trees",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "family trees"
+  ],
+  "title": "Fix the family",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "She is my mothers sister.",
+    "answer": [
+     "She is my mother’s sister.",
+     "She is my mother's sister."
+    ]
+   },
+   {
+    "prompt": "I have got two childs.",
+    "answer": [
+     "I have got two children."
+    ]
+   },
+   {
+    "prompt": "His wife are a nurse.",
+    "answer": [
+     "His wife is a nurse."
+    ]
+   },
+   {
+    "prompt": "My brother have a dog.",
+    "answer": [
+     "My brother has a dog.",
+     "My brother’s got a dog.",
+     "My brother's got a dog."
+    ]
+   },
+   {
+    "prompt": "They is my grandparents.",
+    "answer": [
+     "They are my grandparents."
+    ]
+   }
+  ]
+ },
+ "room-things-quiz": {
+  "type": "quiz",
+  "level": "A1",
+  "pack": "Rooms, things and furniture",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "rooms, things and furniture"
+  ],
+  "title": "Where is it?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "You sleep in a ___.",
+    "options": [
+     "bed",
+     "bath",
+     "sink"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You keep milk cold in the ___.",
+    "options": [
+     "fridge",
+     "oven",
+     "wardrobe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your clothes hang in the ___.",
+    "options": [
+     "wardrobe",
+     "cupboard door",
+     "bookcase"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You wash your hands at the ___.",
+    "options": [
+     "washbasin",
+     "cooker",
+     "desk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Books stand on the ___.",
+    "options": [
+     "shelf",
+     "pillow",
+     "carpet"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "room-where-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Rooms, things and furniture",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "rooms, things and furniture"
+  ],
+  "title": "Where is the cat?",
+  "description": "Write in, on or under.",
+  "instructions": "Write in, on or under.",
+  "items": [
+   {
+    "text": "The keys are ___ the table, next to your cup.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "The cat is hiding ___ the bed.",
+    "answer": [
+     "under"
+    ]
+   },
+   {
+    "text": "Your socks are ___ the drawer.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "There is a clock ___ the wall.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "We have a sofa ___ the living room.",
+    "answer": [
+     "in"
+    ]
+   }
+  ]
+ },
+ "room-there-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Rooms, things and furniture",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "rooms, things and furniture"
+  ],
+  "title": "There is or there are?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "There {is|are} a mirror in the hall."
+   },
+   {
+    "text": "There {are|is} two windows in my room."
+   },
+   {
+    "text": "Is there {a|any} lamp on your desk?"
+   },
+   {
+    "text": "There aren’t {any|some} chairs here."
+   },
+   {
+    "text": "There is {some|any} milk in the fridge."
+   }
+  ]
+ },
+ "room-move-dialogue": {
+  "type": "dialogue",
+  "level": "A2",
+  "pack": "Rooms, things and furniture",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "rooms, things and furniture"
+  ],
+  "title": "Moving in",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Mia",
+    "Where shall I put the {armchair|armpit}?"
+   ],
+   [
+    "Jon",
+    "In the living room, {next to|next of} the window."
+   ],
+   [
+    "Mia",
+    "And this box of plates?"
+   ],
+   [
+    "Jon",
+    "In the {kitchen|chicken}, please."
+   ],
+   [
+    "Mia",
+    "The mirror can go {on|in} the wall in the hall."
+   ],
+   [
+    "Jon",
+    "Great. Then we only need {curtains|carpets} for the windows."
+   ]
+  ]
+ },
+ "room-home-order": {
+  "type": "order",
+  "level": "A1",
+  "pack": "Rooms, things and furniture",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "rooms, things and furniture"
+  ],
+  "title": "My home",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "My flat has three rooms.",
+    "hint": "Můj byt má tři pokoje."
+   },
+   {
+    "text": "The bathroom is upstairs.",
+    "hint": "Koupelna je nahoře v patře."
+   },
+   {
+    "text": "Is there a garden behind the house?",
+    "hint": "Je za domem zahrada?"
+   },
+   {
+    "text": "I do my homework at the desk.",
+    "hint": "Úkoly dělám u stolu."
+   },
+   {
+    "text": "We eat dinner in the kitchen.",
+    "hint": "Večeříme v kuchyni."
+   }
+  ]
+ },
+ "room-do-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Rooms, things and furniture",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "rooms, things and furniture"
+  ],
+  "title": "Which room?",
+  "description": "Write the name of the room.",
+  "instructions": "Write the name of the room.",
+  "items": [
+   {
+    "text": "I cook in the ___.",
+    "answer": [
+     "kitchen"
+    ]
+   },
+   {
+    "text": "I have a shower in the ___.",
+    "answer": [
+     "bathroom"
+    ]
+   },
+   {
+    "text": "We watch TV in the ___ room.",
+    "answer": [
+     "living"
+    ]
+   },
+   {
+    "text": "I sleep in my ___.",
+    "answer": [
+     "bedroom"
+    ]
+   },
+   {
+    "text": "We park the car in the ___.",
+    "answer": [
+     "garage"
+    ]
+   }
+  ]
+ },
+ "room-fix-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "Rooms, things and furniture",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "rooms, things and furniture"
+  ],
+  "title": "Fix the room",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "There is two beds in the room.",
+    "answer": [
+     "There are two beds in the room."
+    ]
+   },
+   {
+    "prompt": "The picture hangs in the wall.",
+    "answer": [
+     "The picture hangs on the wall."
+    ]
+   },
+   {
+    "prompt": "I haven’t got a furnitures.",
+    "answer": [
+     "I haven’t got any furniture.",
+     "I haven't got any furniture.",
+     "I have not got any furniture."
+    ]
+   },
+   {
+    "prompt": "My room is more small than yours.",
+    "answer": [
+     "My room is smaller than yours."
+    ]
+   },
+   {
+    "prompt": "The lamp is between the bed.",
+    "answer": [
+     "The lamp is beside the bed.",
+     "The lamp is next to the bed.",
+     "The lamp is by the bed."
+    ]
+   }
+  ]
+ },
+ "shop-pay-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Shopping",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "shopping"
+  ],
+  "title": "At the till",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "Can I pay ___ card?",
+    "options": [
+     "by",
+     "with a",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’d like to pay ___ cash.",
+    "options": [
+     "in",
+     "by the",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Here is your ___. Two euros.",
+    "options": [
+     "change",
+     "rest",
+     "exchange"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Keep the receipt if you want a ___.",
+    "options": [
+     "refund",
+     "recipe",
+     "return money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "These boots are too ___. I can’t afford them.",
+    "options": [
+     "expensive",
+     "cheap",
+     "free"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "shop-much-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Shopping",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "shopping"
+  ],
+  "title": "Much or many?",
+  "description": "Write much or many.",
+  "instructions": "Write much or many.",
+  "items": [
+   {
+    "text": "How ___ is this scarf?",
+    "answer": [
+     "much"
+    ]
+   },
+   {
+    "text": "How ___ apples do you want?",
+    "answer": [
+     "many"
+    ]
+   },
+   {
+    "text": "How ___ bread do we need?",
+    "answer": [
+     "much"
+    ]
+   },
+   {
+    "text": "There aren’t ___ shops in my village.",
+    "answer": [
+     "many"
+    ]
+   },
+   {
+    "text": "I haven’t got ___ money today.",
+    "answer": [
+     "much"
+    ]
+   }
+  ]
+ },
+ "shop-return-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Shopping",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "shopping"
+  ],
+  "title": "Taking it back",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Customer",
+    "I’d like to {return|turn back} this jumper."
+   ],
+   [
+    "Assistant",
+    "Is there anything {wrong|bad} with it?"
+   ],
+   [
+    "Customer",
+    "It doesn’t {fit|suit to} me. It’s too tight."
+   ],
+   [
+    "Assistant",
+    "Have you got the {receipt|recipe}?"
+   ],
+   [
+    "Customer",
+    "Yes. Could I {exchange|change for} it for a bigger one?"
+   ]
+  ]
+ },
+ "shop-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Shopping",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "shopping"
+  ],
+  "title": "Fix the sentence",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "How much costs this bag?",
+    "answer": [
+     "How much does this bag cost?"
+    ]
+   },
+   {
+    "prompt": "I’m just looking for, thanks.",
+    "answer": [
+     "I’m just looking, thanks.",
+     "I'm just looking, thanks."
+    ]
+   },
+   {
+    "prompt": "These trousers is on sale.",
+    "answer": [
+     "These trousers are on sale."
+    ]
+   },
+   {
+    "prompt": "Can I try on it?",
+    "answer": [
+     "Can I try it on?"
+    ]
+   },
+   {
+    "prompt": "The shop is open from nine until to six.",
+    "answer": [
+     "The shop is open from nine to six.",
+     "The shop is open from nine until six."
+    ]
+   }
+  ]
+ },
+ "cook-verbs-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Cooking: verbs and recipes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "cooking: verbs and recipes"
+  ],
+  "title": "What do you do?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "You ___ eggs in hot water for ten minutes.",
+    "options": [
+     "boil",
+     "fry",
+     "roast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You ___ pancakes in a pan with a little oil.",
+    "options": [
+     "fry",
+     "boil",
+     "bake"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You ___ a cake in the oven.",
+    "options": [
+     "bake",
+     "grill",
+     "stir"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You ___ the soup with a spoon.",
+    "options": [
+     "stir",
+     "slice",
+     "pour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You ___ the onion with a sharp knife.",
+    "options": [
+     "chop",
+     "whisk",
+     "spread"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "cook-recipe-order": {
+  "type": "order",
+  "level": "A2",
+  "pack": "Cooking: verbs and recipes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "cooking: verbs and recipes"
+  ],
+  "title": "The recipe",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "First, wash the vegetables.",
+    "hint": "Nejdřív umyj zeleninu."
+   },
+   {
+    "text": "Then add a little salt.",
+    "hint": "Potom přidej trochu soli."
+   },
+   {
+    "text": "Mix the flour and the eggs.",
+    "hint": "Smíchej mouku a vejce."
+   },
+   {
+    "text": "Put the dish in the oven.",
+    "hint": "Dej pekáč do trouby."
+   },
+   {
+    "text": "Serve it while it is hot.",
+    "hint": "Podávej, dokud je to teplé."
+   }
+  ]
+ },
+ "cook-amount-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Cooking: verbs and recipes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "cooking: verbs and recipes"
+  ],
+  "title": "How much?",
+  "description": "Write of, some or any.",
+  "instructions": "Write of, some or any.",
+  "items": [
+   {
+    "text": "Add a spoonful ___ sugar.",
+    "answer": [
+     "of"
+    ]
+   },
+   {
+    "text": "I need a slice ___ bread.",
+    "answer": [
+     "of"
+    ]
+   },
+   {
+    "text": "There is ___ cheese in the fridge.",
+    "answer": [
+     "some"
+    ]
+   },
+   {
+    "text": "We haven’t got ___ tomatoes.",
+    "answer": [
+     "any"
+    ]
+   },
+   {
+    "text": "Pour a cup ___ milk into the bowl.",
+    "answer": [
+     "of"
+    ]
+   }
+  ]
+ },
+ "cook-kitchen-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Cooking: verbs and recipes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "cooking: verbs and recipes"
+  ],
+  "title": "In the kitchen",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Cut the bread with a {knife|fork}."
+   },
+   {
+    "text": "Fry the egg in a {pan|pot lid}."
+   },
+   {
+    "text": "Boil the pasta in a {pot|plate}."
+   },
+   {
+    "text": "Eat the soup with a {spoon|knife}."
+   },
+   {
+    "text": "{Peel|Melt} the banana before you slice it."
+   }
+  ]
+ },
+ "cook-friend-dialogue": {
+  "type": "dialogue",
+  "level": "A2",
+  "pack": "Cooking: verbs and recipes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "cooking: verbs and recipes"
+  ],
+  "title": "Cooking together",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Zoe",
+    "What shall we {cook|cooker} tonight?"
+   ],
+   [
+    "Max",
+    "Let’s {make|do} a tomato soup."
+   ],
+   [
+    "Zoe",
+    "Have we got {enough|too} tomatoes?"
+   ],
+   [
+    "Max",
+    "Yes. Can you {cut|cutting} them, please?"
+   ],
+   [
+    "Zoe",
+    "Sure. Is the water {boiling|boiled off} yet?"
+   ]
+  ]
+ },
+ "cook-fix-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "Cooking: verbs and recipes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "cooking: verbs and recipes"
+  ],
+  "title": "Fix the recipe",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I am cooking a cake in the oven for dessert.",
+    "answer": [
+     "I am baking a cake in the oven for dessert.",
+     "I’m baking a cake in the oven for dessert.",
+     "I'm baking a cake in the oven for dessert."
+    ]
+   },
+   {
+    "prompt": "Add two spoon of oil.",
+    "answer": [
+     "Add two spoons of oil.",
+     "Add two spoonfuls of oil."
+    ]
+   },
+   {
+    "prompt": "He don’t like cooking.",
+    "answer": [
+     "He doesn’t like cooking.",
+     "He doesn't like cooking.",
+     "He does not like cooking."
+    ]
+   },
+   {
+    "prompt": "Cut the potatoes in the small pieces.",
+    "answer": [
+     "Cut the potatoes into small pieces."
+    ]
+   },
+   {
+    "prompt": "Can you give me a salt?",
+    "answer": [
+     "Can you give me the salt?",
+     "Can you give me some salt?"
+    ]
+   }
+  ]
+ },
+ "body-parts-quiz": {
+  "type": "quiz",
+  "level": "A1",
+  "pack": "Body Parts & Injuries",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "body parts & injuries"
+  ],
+  "title": "Which part?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "You see with your ___.",
+    "options": [
+     "eyes",
+     "ears",
+     "knees"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You hear with your ___.",
+    "options": [
+     "ears",
+     "lips",
+     "toes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your hand has five ___.",
+    "options": [
+     "fingers",
+     "toes",
+     "elbows"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your arm bends at the ___.",
+    "options": [
+     "elbow",
+     "knee",
+     "ankle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your leg bends at the ___.",
+    "options": [
+     "knee",
+     "wrist",
+     "shoulder"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "body-hurt-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Body Parts & Injuries",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "body parts & injuries"
+  ],
+  "title": "What happened?",
+  "description": "Write the past of the verb in brackets.",
+  "instructions": "Write the past of the verb in brackets.",
+  "items": [
+   {
+    "text": "I ___ my finger with a knife. (cut)",
+    "answer": [
+     "cut"
+    ]
+   },
+   {
+    "text": "She ___ her arm when she fell. (break)",
+    "answer": [
+     "broke"
+    ]
+   },
+   {
+    "text": "He ___ his back at the gym. (hurt)",
+    "answer": [
+     "hurt"
+    ]
+   },
+   {
+    "text": "I ___ my hand on the hot pan. (burn)",
+    "answer": [
+     "burnt",
+     "burned"
+    ]
+   },
+   {
+    "text": "The bee ___ me on the neck. (sting)",
+    "answer": [
+     "stung"
+    ]
+   }
+  ]
+ },
+ "body-my-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Body Parts & Injuries",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "body parts & injuries"
+  ],
+  "title": "My or the?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I’ve hurt {my|the} knee."
+   },
+   {
+    "text": "She washed {her|the} hair."
+   },
+   {
+    "text": "My head {hurts|pains me}."
+   },
+   {
+    "text": "He has a {sore|pain} throat."
+   },
+   {
+    "text": "I’ve got {a headache|headache me}."
+   }
+  ]
+ },
+ "body-field-dialogue": {
+  "type": "dialogue",
+  "level": "A2",
+  "pack": "Body Parts & Injuries",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "body parts & injuries"
+  ],
+  "title": "On the pitch",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Coach",
+    "What’s the {matter|problem with it of}?"
+   ],
+   [
+    "Nick",
+    "I’ve {twisted|turned off} my ankle."
+   ],
+   [
+    "Coach",
+    "Can you {stand|stay} on it?"
+   ],
+   [
+    "Nick",
+    "Not really. It’s {swelling|growing up}."
+   ],
+   [
+    "Coach",
+    "Put some {ice|eyes} on it and sit down."
+   ]
+  ]
+ },
+ "body-fix-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "Body Parts & Injuries",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "body parts & injuries"
+  ],
+  "title": "Fix the injury",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I have broke my leg.",
+    "answer": [
+     "I have broken my leg.",
+     "I’ve broken my leg.",
+     "I've broken my leg."
+    ]
+   },
+   {
+    "prompt": "My foots are cold.",
+    "answer": [
+     "My feet are cold."
+    ]
+   },
+   {
+    "prompt": "I clean my tooths twice a day.",
+    "answer": [
+     "I clean my teeth twice a day.",
+     "I brush my teeth twice a day."
+    ]
+   },
+   {
+    "prompt": "She has pain in back.",
+    "answer": [
+     "She has a pain in her back."
+    ]
+   },
+   {
+    "prompt": "He fell off and hurted his hand.",
+    "answer": [
+     "He fell off and hurt his hand.",
+     "He fell over and hurt his hand.",
+     "He fell and hurt his hand."
+    ]
+   }
+  ]
+ },
  "pcl-form-circle": {
   "type": "circle",
   "level": "C1",
