@@ -4,13 +4,19 @@ module.exports = {
   seo: { title: 'Unless, as long as, in case: the difference', h1: 'Unless, as long as and in case', desc: 'Unless = if not. As long as = only if. In case = to be ready. No will after them. Czech help, exercises and a free worksheet.' },
   intro: 'Unless = if not: I’ll come unless I’m ill. As long as = only if: You can stay as long as you’re quiet. In case = to be ready: Take a coat in case it’s cold. No will after them.',
   czIntro: 'Unless = pokud ne: I’ll come unless I’m ill (přijdu, pokud nebudu nemocný). As long as = pokud, pod podmínkou: You can stay as long as you’re quiet. In case = pro případ, že: Take a coat in case it’s cold. Po žádném z nich není will.',
-  chart: ({ czs, tbl }) => `<h2>Chart: three words like if</h2>${czs('Tabulka: tři slova podobná if')}
+  chart: ({ czs, tbl, pic, photoGrid }) => `<h2>Chart: three words like if</h2>${czs('Tabulka: tři slova podobná if')}
 ${tbl(['', 'Meaning', 'Example'], [
     ['<b>unless</b>', 'if … not, except if', 'You can’t park here <b>unless</b> you live here.'],
     ['<b>as long as</b>, <b>so long as</b>', 'only if (my condition)', 'You can take the car <b>as long as</b> you drive slowly.'],
     ['<b>provided</b>, <b>providing</b> (that)', 'the same: only if', 'We’ll eat outside <b>provided</b> it’s warm.'],
     ['<b>in case</b>', 'because maybe it will happen', 'I’ll take a book <b>in case</b> I have to wait.'],
   ])}
+${photoGrid([
+  ['weather', 'A red umbrella in the rain', 'Take an umbrella <b>in case</b> it rains.', 'Vezmi si deštník, kdyby pršelo.'],
+  ['airport', 'A plane at the airport', 'We’ll miss the plane <b>unless</b> we hurry.', 'Uletí nám letadlo, pokud si nepospíšíme.'],
+  ['keys', 'Keys on a table', 'You can use my flat <b>as long as</b> you lock the door.', 'Můžeš používat můj byt, pokud budeš zamykat.'],
+  ['money', 'A wallet and coins', 'I’ll take some cash <b>in case</b> we need it.', 'Vezmu si hotovost, kdybychom ji potřebovali.'],
+])}
 <h2>Unless is already negative</h2>${czs('Unless už zápor má')}
 <p>We’ll be late <b>unless we go</b> now = We’ll be late <b>if we don’t go</b> now. So after unless there is usually no second not.</p>${czs('We’ll be late unless we go now = přijdeme pozdě, pokud hned nepůjdeme. Čeština tam má „ne“, angličtina už ne: zápor je schovaný ve slově unless.')}
 <h2>In case or if?</h2>${czs('In case, nebo if?')}

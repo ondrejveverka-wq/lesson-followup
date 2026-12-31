@@ -4,7 +4,7 @@ module.exports = {
   seo: { title: 'Should, ought to, had better: rules and examples', h1: 'Should, ought to, had better and supposed to', desc: 'You should go = it’s a good idea. You’d better go = or there will be a problem. You should have gone = you didn’t. Czech help, exercises and a free worksheet.' },
   intro: 'You should go = it is a good idea. You’d better go = do it now, or there will be a problem. You should have gone = you didn’t, and that was a mistake.',
   czIntro: 'You should go = měl bys jít. You’d better go = radši jdi, nebo bude problém. You should have gone = měl jsi jít, ale nešel jsi.',
-  chart: ({ czs, tbl }) => `<h2>Chart: four ways to give advice</h2>${czs('Tabulka: čtyři způsoby, jak poradit')}
+  chart: ({ czs, tbl, pic, photoGrid }) => `<h2>Chart: four ways to give advice</h2>${czs('Tabulka: čtyři způsoby, jak poradit')}
 ${tbl(['', 'Meaning', 'Example'], [
     ['<b>should</b>', 'it is a good idea', 'You <b>should drink</b> more water.'],
     ['<b>ought to</b>', 'the same as should', 'You <b>ought to drink</b> more water.'],
@@ -12,6 +12,12 @@ ${tbl(['', 'Meaning', 'Example'], [
     ['<b>be supposed to</b>', 'it is the plan or the rule', 'We<b>’re supposed to be</b> there at six.'],
   ])}
 <p>Should and had better take the verb <b>without to</b>. Only ought needs to. They never take -s: she <b>should</b>, he<b>’d better</b>.</p>${czs('Po should a had better je sloveso bez to. To má jen ought. Koncovku -s nepřidáváš: she should, he’d better.')}
+${photoGrid([
+  ['weather', 'A red umbrella in the rain', 'You <b>should take</b> an umbrella.', 'Měl by sis vzít deštník.'],
+  ['fuel', 'A petrol station at night', 'We<b>’d better stop</b> for petrol.', 'Radši zastavíme na benzin.'],
+  ['injury', 'A nurse puts a bandage on a leg', 'She <b>should have been</b> more careful.', 'Měla být opatrnější.'],
+  ['museum', 'A person looks at paintings', 'You<b>’re not supposed to</b> touch them.', 'Nemá se na ně sahat.'],
+])}
 <h2>Not and questions</h2>${czs('Zápor a otázka')}
 ${tbl(['', 'Example'], [
     ['Not', 'You <b>shouldn’t</b> work so late. You<b>’d better not</b> tell him.'],

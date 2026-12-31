@@ -4,7 +4,7 @@ module.exports = {
   seo: { title: 'Would in English: all the uses in one chart', h1: 'Would: all the uses in one place', desc: 'Would = bych, bys, by. I’d help you, he wouldn’t listen, would you like. All the uses with Czech help, exercises and a free worksheet.' },
   intro: 'Would (’d) + verb without to = something you only imagine: I’d help you, but I’m at work. For the past use would have + third form: I would have helped you.',
   czIntro: 'Would (’d) + sloveso bez to = něco, co si jen představuješ, česky bych, bys, by: I’d help you, but I’m at work. Pro minulost would have + třetí tvar: I would have helped you (byl bych ti pomohl).',
-  chart: ({ czs, tbl }) => `<h2>Chart: what would can do</h2>${czs('Tabulka: co všechno umí would')}
+  chart: ({ czs, tbl, pic, photoGrid }) => `<h2>Chart: what would can do</h2>${czs('Tabulka: co všechno umí would')}
 ${tbl(['', 'Example'], [
     ['imagine something', 'I<b>’d live</b> by the sea, but my job is here.'],
     ['say what you would do', 'I <b>wouldn’t tell</b> him. (in your place)'],
@@ -15,6 +15,10 @@ ${tbl(['', 'Example'], [
     ['a habit in the past', 'Every summer we<b>’d go</b> to my grandma’s.'],
   ])}
 <p>The form is always the same: I, you, she, they <b>would</b>. In speaking it is short: <b>I’d, you’d, she’d</b>. Not = <b>wouldn’t</b>. The question has no do: <b>Would you …?</b></p>${czs('Tvar je pořád stejný: I, you, she, they would. V řeči se zkracuje: I’d, you’d, she’d. Zápor je wouldn’t. Otázka je bez do: Would you …?')}
+${photoGrid([
+  ['holiday', 'A beach and the sea', 'I<b>’d love</b> to be there now.', 'Moc rád bych tam teď byl.'],
+  ['coffee', 'A cup of coffee', '<b>Would you like</b> a coffee?', 'Dáš si kávu?'],
+])}
 <h2>I’ll or I’d?</h2>${czs('I’ll, nebo I’d?')}
 <p>I<b>’ll</b> stay for dinner = I’m really staying. I<b>’d</b> stay for dinner, but I have to go = I’m not staying, I only say what I would like.</p>${czs('I’ll stay = opravdu zůstanu. I’d stay, but I have to go = zůstal bych, ale nemůžu.')}
 <h2>Would and would have</h2>${czs('Would a would have')}

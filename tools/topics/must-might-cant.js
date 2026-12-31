@@ -4,7 +4,7 @@ module.exports = {
   seo: { title: 'Must be, might be, can’t be: how sure are you?', h1: 'Must be, might be, can’t be: how sure are you?', desc: 'Must be = I’m sure it is. Might be = perhaps. Can’t be = I’m sure it isn’t. The same for the past: must have been. Czech help, exercises and a free worksheet.' },
   intro: 'It must be true = I’m sure it is. It might be true = perhaps. It can’t be true = I’m sure it isn’t. For the past add have + the third form: It must have been true.',
   czIntro: 'It must be true = určitě je. It might be true = možná je. It can’t be true = určitě není. Pro minulost přidej have + třetí tvar: It must have been true.',
-  chart: ({ czs, tbl }) => `<h2>Chart: how sure are you now?</h2>${czs('Tabulka: jak jistý si jsi teď?')}
+  chart: ({ czs, tbl, pic, photoGrid }) => `<h2>Chart: how sure are you now?</h2>${czs('Tabulka: jak jistý si jsi teď?')}
 ${tbl(['', 'You think', 'Example'], [
     ['<b>must</b>', 'I’m sure it is', 'The lights are on. They <b>must be</b> at home.'],
     ['<b>might</b>, <b>may</b>, <b>could</b>', 'perhaps it is', 'I don’t know where she is. She <b>might be</b> at work.'],
@@ -12,6 +12,12 @@ ${tbl(['', 'You think', 'Example'], [
     ['<b>can’t</b>', 'I’m sure it isn’t', 'He <b>can’t be</b> ten. He’s taller than me!'],
   ])}
 <p>After all of them use the verb <b>without to</b>: must be, might know, can’t have. When something is happening right now, use <b>be + -ing</b>: He isn’t answering. He <b>might be driving</b>.</p>${czs('Po všech je sloveso bez to: must be, might know, can’t have. Když se něco děje právě teď, řekni be + -ing: He might be driving (možná řídí).')}
+${photoGrid([
+  ['winterclothes', 'A person in a warm coat and a scarf', 'It <b>must be</b> cold there.', 'Tam musí být zima.'],
+  ['dog', 'A dog looks at you', 'He <b>might be</b> hungry.', 'Možná má hlad.'],
+  ['party', 'Friends laughing around a table', 'They <b>must be having</b> fun.', 'Určitě se dobře baví.'],
+  ['halloween', 'Two pumpkins with candles', 'It <b>can’t be</b> summer.', 'Léto to být nemůže.'],
+])}
 <h2>The opposite of must be is can’t be</h2>${czs('Opak „určitě je“ je can’t be')}
 <p>He <b>must be</b> at home. The opposite is he <b>can’t be</b> at home. <b>Mustn’t</b> means something else: you are not allowed to do it. You mustn’t smoke here.</p>${czs('Určitě je doma = He must be at home. Určitě není doma = He can’t be at home. Mustn’t znamená „nesmíš“: You mustn’t smoke here.')}
 <h2>Guess about the past</h2>${czs('Dohady o minulosti')}

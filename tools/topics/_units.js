@@ -10,6 +10,7 @@ const UNITS = {
   'Relative clauses': [92, 93], 'Bored or boring': [98], 'Adjective order': [99], 'Adjectives and adverbs': [100, 101], 'So, such, too, enough': [102, 103], 'Quite, pretty, rather, fairly': [104],
   'Comparatives and superlatives': [105, 108], 'Word order': [109, 110], 'Still, yet, already, even': [111, 112], 'Linking words': [113], 'Like, as, as if': [116, 117, 118], 'During, for, while, by, until': [119, 120],
   'Prepositions': [121, 122, 126], 'Dependent prepositions': [129, 130, 131], 'Phrasal verbs': [137], 'Irregular verbs': ['A1'],
+  'Must be, might be, can\'t be': [28, 29, 30], 'Should, ought to, had better': [33, 34, 35], 'Would': [36], 'Unless, as long as, in case': [114, 115], 'Countable and uncountable': [69, 70], 'Both, either, neither': [89],
 };
 const missing = () => { const have = new Set(Object.values(UNITS).flat()); return [...Array(145).keys()].map((i) => i + 1).concat(['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7']).filter((u) => !have.has(u)); };
 module.exports = { UNITS, missing };

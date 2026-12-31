@@ -4,7 +4,7 @@ module.exports = {
   seo: { title: 'Countable and uncountable nouns: chart and list', h1: 'Countable and uncountable nouns', desc: 'One banana, two bananas, but some rice. Why advice, news, money and information have no plural. Chart, Czech help, exercises and a free worksheet.' },
   intro: 'Countable: a banana, two bananas. Uncountable: rice, water, money. Uncountable nouns have no a/an and no plural -s: some rice, some information.',
   czIntro: 'Počitatelná: a banana, two bananas. Nepočitatelná: rice, water, money. Nepočitatelná nemají a/an ani množné číslo s -s: some rice, some information.',
-  chart: ({ czs, tbl }) => `<h2>Chart: can you count it?</h2>${czs('Tabulka: dá se to spočítat?')}
+  chart: ({ czs, tbl, pic, photoGrid }) => `<h2>Chart: can you count it?</h2>${czs('Tabulka: dá se to spočítat?')}
 ${tbl(['', 'Countable', 'Uncountable'], [
     ['One', '<b>a</b> banana, <b>an</b> egg', 'rice (no a)'],
     ['More', 'bananas, two eggs', 'rice (no -s)'],
@@ -14,6 +14,12 @@ ${tbl(['', 'Countable', 'Uncountable'], [
     ['is, are', 'The bananas <b>are</b> good.', 'The rice <b>is</b> good.'],
   ])}
 <p>One countable noun never stands alone: I want <b>a</b> banana, <b>my</b> banana, <b>the</b> banana. “I want banana” is wrong.</p>${czs('Jedno počitatelné slovo nikdy nestojí samo: a banana, my banana, the banana. „I want banana“ je chyba.')}
+${photoGrid([
+  ['keys', 'Keys on a table', 'a few <b>keys</b>', 'pár klíčů: spočítáš je'],
+  ['luggage', 'Suitcases at the airport', 'some <b>luggage</b>', 'zavazadla: bez -s'],
+  ['groceries', 'Vegetables at a market', 'a lot of <b>vegetables</b>', 'hodně zeleniny: anglicky ji spočítáš'],
+  ['money', 'A wallet and coins', 'some <b>money</b>', 'peníze: jednotné číslo'],
+])}
 <h2>Words that trick Czechs</h2>${czs('Slova, na která si dát pozor')}
 <p>You can count these in Czech, but not in English. No a, no -s, and the verb is singular.</p>${czs('Tohle česky spočítáš, anglicky ne. Žádné a, žádné -s a sloveso v jednotném čísle.')}
 ${tbl(['', 'Example', 'One piece'], [

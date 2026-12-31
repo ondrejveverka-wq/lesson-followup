@@ -4,13 +4,17 @@ module.exports = {
   seo: { title: 'Both, either, neither: rules, chart and exercises', h1: 'Both, either, neither', desc: 'Both = the two of them. Either = one or the other. Neither = not one and not the other. Chart with Czech help, exercises and a free worksheet.' },
   intro: 'For two people or things: both = the two of them, either = one or the other, neither = not one and not the other. Both shops are open. Neither shop is open.',
   czIntro: 'Pro dva lidi nebo dvě věci: both = oba, either = jeden, nebo druhý, neither = ani jeden. Both shops are open. Neither shop is open.',
-  chart: ({ czs, tbl }) => `<h2>Chart: two of them</h2>${czs('Tabulka: jsou dva')}
+  chart: ({ czs, tbl, pic, photoGrid }) => `<h2>Chart: two of them</h2>${czs('Tabulka: jsou dva')}
 ${tbl(['', 'Meaning', 'Example'], [
     ['<b>both</b> + plural', 'the two of them', '<b>Both</b> hotels <b>are</b> nice.'],
     ['<b>either</b> + singular', 'one or the other', 'We can stay at <b>either</b> hotel.'],
     ['<b>neither</b> + singular', 'not one and not the other', '<b>Neither</b> hotel <b>is</b> cheap.'],
   ])}
 <p>You can use them alone, too. “Tea or coffee?” “<b>Either</b>. I don’t mind.” “<b>Neither</b>, thanks.”</p>${czs('Můžou stát i samy: „Tea or coffee?“ „Either“ (cokoli z toho). „Neither, thanks“ (ani jedno, díky).')}
+${photoGrid([
+  ['wedding', 'A bride and a groom', '<b>Both of them</b> are smiling.', 'Oba se usmívají.'],
+  ['colleagues', 'Two women sit at a table', '<b>Neither of them</b> is standing.', 'Ani jedna z nich nestojí.'],
+])}
 <h2>Both of, either of, neither of</h2>${czs('Se slovem of')}
 ${tbl(['', 'Example'], [
     ['before the, my, these', '<b>both of the</b> hotels, <b>either of my</b> brothers, <b>neither of these</b> photos'],
