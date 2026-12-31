@@ -16185,6 +16185,1404 @@ const ADD = {
    }
   ]
  },
+ "mc-present-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "You must be tired: sure or not?",
+  "description": "Read the situation and tap the right words.",
+  "instructions": "Read the situation and tap the right words.",
+  "items": [
+   {
+    "text": "You’ve been on the road since five. You {must be|can’t be} tired."
+   },
+   {
+    "text": "That {can’t be|must be} Petr. He’s in Spain this week."
+   },
+   {
+    "text": "I don’t know where Jana is. She {might be|must be|can’t be} in the garden."
+   },
+   {
+    "text": "They have three houses and a boat. They {must have|can’t have} a lot of money."
+   },
+   {
+    "text": "You only started ten minutes ago. You {can’t be|must be} finished already!"
+   },
+   {
+    "text": "Take a coat. It {might be|can’t be} cold there."
+   }
+  ]
+ },
+ "mc-door-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "Who’s at the door?",
+  "description": "Choose the right answer.",
+  "instructions": "Choose the right answer.",
+  "items": [
+   {
+    "q": "“There’s someone at the door.” “It ___ the postman. He always comes at ten and it’s ten now.”",
+    "options": [
+     "must be",
+     "can’t be",
+     "mustn’t be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Is it Eva?” “No, it ___ Eva. She has a key.”",
+    "options": [
+     "can’t be",
+     "must be",
+     "mustn’t be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Whose phone is this?” “I’m not sure. It ___ Tom’s.”",
+    "options": [
+     "might be",
+     "must be",
+     "can’t be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Why isn’t he answering?” “He ___. He goes to bed at nine.”",
+    "options": [
+     "might be sleeping",
+     "might sleeping",
+     "might to sleep"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The lights are on.” “Then they ___ at home.”",
+    "options": [
+     "must be",
+     "must to be",
+     "must are"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Is this restaurant expensive?” “It ___ cheap. Look at the cars outside!”",
+    "options": [
+     "can’t be",
+     "must be",
+     "might be"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "mc-past-circle": {
+  "type": "circle",
+  "level": "B2",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "It must have been the cat: guess about the past",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "The kitchen floor is wet. It {must have rained|must rain} in through the window."
+   },
+   {
+    "text": "Her car is still here, so she {can’t have gone|can’t go} far."
+   },
+   {
+    "text": "I can’t find my wallet. I {might have left|might leave} it in the taxi."
+   },
+   {
+    "text": "You drove through the night? You {must have been|must be} exhausted when you arrived."
+   },
+   {
+    "text": "He didn’t say hello. He {may not have seen|can’t see} us."
+   },
+   {
+    "text": "She {can’t have read|must have read} the message. She was surprised when I told her."
+   }
+  ]
+ },
+ "mc-form-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "Say how sure you are",
+  "description": "Write must, might or can’t.",
+  "instructions": "Write must, might or can’t.",
+  "items": [
+   {
+    "text": "He speaks perfect Italian and his name is Rossi. He ___ be Italian.",
+    "answer": [
+     "must"
+    ]
+   },
+   {
+    "text": "I’m not sure about Saturday. I ___ come, or I ___ stay at home. (the same word)",
+    "answer": [
+     "might",
+     "may"
+    ]
+   },
+   {
+    "text": "This ___ be the right street. There are no houses here!",
+    "answer": [
+     "can’t",
+     "can't",
+     "cannot"
+    ]
+   },
+   {
+    "text": "Your dog looks at the door every minute. He ___ want to go out.",
+    "answer": [
+     "must"
+    ]
+   },
+   {
+    "text": "Don’t throw it away. We ___ need it one day.",
+    "answer": [
+     "might",
+     "may",
+     "could"
+    ]
+   }
+  ]
+ },
+ "mc-fix-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "Find and fix: must be, can’t be",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "It mustn’t be true! I don’t believe it.",
+    "answer": [
+     "It can’t be true! I don’t believe it.",
+     "It can't be true! I don't believe it."
+    ]
+   },
+   {
+    "prompt": "She must to be at work.",
+    "answer": [
+     "She must be at work."
+    ]
+   },
+   {
+    "prompt": "They might be forgot the meeting.",
+    "answer": [
+     "They might have forgotten the meeting."
+    ]
+   },
+   {
+    "prompt": "Maybe he maybe at home.",
+    "answer": [
+     "Maybe he is at home.",
+     "Maybe he’s at home.",
+     "Maybe he's at home.",
+     "He may be at home."
+    ]
+   },
+   {
+    "prompt": "You must be hungry after you missed lunch yesterday.",
+    "answer": [
+     "You must have been hungry after you missed lunch yesterday."
+    ]
+   }
+  ]
+ },
+ "sh-advice-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "Give a friend advice",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "You look tired. You {should go|should to go|should going} to bed."
+   },
+   {
+    "text": "You {shouldn’t|don’t should|not should} drink coffee at night."
+   },
+   {
+    "text": "{Should I|Do I should|I should} call her now?"
+   },
+   {
+    "text": "She {should|shoulds|should to} see a doctor."
+   },
+   {
+    "text": "I think you {should take|should took|should taking} the train."
+   },
+   {
+    "text": "You {ought to|ought|ought to be} apologise."
+   }
+  ]
+ },
+ "sh-better-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "You’d better go, or you’ll be late",
+  "description": "Choose the right answer.",
+  "instructions": "Choose the right answer.",
+  "items": [
+   {
+    "q": "The shop closes in ten minutes. We ___ now.",
+    "options": [
+     "’d better go",
+     "’d better to go",
+     "better going"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The roads are icy. You ___ too fast.",
+    "options": [
+     "’d better not drive",
+     "’d not better drive",
+     "don’t better drive"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Brno is a lovely city. You ___ it one day.",
+    "options": [
+     "should visit",
+     "’d better visit",
+     "had better to visit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In general, people ___ more.",
+    "options": [
+     "should walk",
+     "had better walk",
+     "ought walk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your phone is almost dead. You ___ charge it before we leave.",
+    "options": [
+     "’d better",
+     "would better",
+     "have better"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s half past eleven. It’s time ___ to bed.",
+    "options": [
+     "to go",
+     "go",
+     "going"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "sh-have-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "You should have told me",
+  "description": "Now or the past? Tap the right words.",
+  "instructions": "Now or the past? Tap the right words.",
+  "items": [
+   {
+    "text": "You missed a great concert. You {should have come|should come}."
+   },
+   {
+    "text": "I feel sick. I {shouldn’t have eaten|shouldn’t eat} the whole cake."
+   },
+   {
+    "text": "Your tyres are old. You {should buy|should have bought} new ones before winter comes."
+   },
+   {
+    "text": "Where is the bus? It {should be|should have} here by now."
+   },
+   {
+    "text": "We {should have booked|should book} a table. Now there’s nothing free."
+   },
+   {
+    "text": "Don’t worry, she’s very good. She {should pass|should have passed} the exam tomorrow."
+   }
+  ]
+ },
+ "sh-supposed-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "What were you supposed to do?",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "We’re ___ to be there at six. (it is the plan)",
+    "answer": [
+     "supposed"
+    ]
+   },
+   {
+    "text": "You’re ___ supposed to park here.",
+    "answer": [
+     "not"
+    ]
+   },
+   {
+    "text": "He ___ supposed to call me last night, but he didn’t.",
+    "answer": [
+     "was"
+    ]
+   },
+   {
+    "text": "Try this place. It’s supposed ___ be really good.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "What ___ we supposed to do now?",
+    "answer": [
+     "are"
+    ]
+   }
+  ]
+ },
+ "sh-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "Find and fix: advice",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "You should to rest.",
+    "answer": [
+     "You should rest."
+    ]
+   },
+   {
+    "prompt": "I better go now.",
+    "answer": [
+     "I’d better go now.",
+     "I'd better go now.",
+     "I had better go now."
+    ]
+   },
+   {
+    "prompt": "What do you suggest me to do?",
+    "answer": [
+     "What do you suggest I do?",
+     "What do you suggest I should do?",
+     "What do you suggest?"
+    ]
+   },
+   {
+    "prompt": "You should told me yesterday.",
+    "answer": [
+     "You should have told me yesterday."
+    ]
+   },
+   {
+    "prompt": "It’s time we go home. It’s really late.",
+    "answer": [
+     "It’s time we went home. It’s really late.",
+     "It's time we went home. It's really late."
+    ]
+   }
+  ]
+ },
+ "wd-will-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "I’ll or I’d? Real or imagined",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "I {’d|’ll} help you, but I’m at work."
+   },
+   {
+    "text": "Wait there. I {’ll|’d} help you with that box."
+   },
+   {
+    "text": "A dog {would|will} be nice, but our flat is too small."
+   },
+   {
+    "text": "I {wouldn’t|won’t} buy that car if I were you."
+   },
+   {
+    "text": "Don’t ask Marek. He {wouldn’t|doesn’t} come anyway."
+   },
+   {
+    "text": "Bye! I {’ll|’d} see you tomorrow."
+   }
+  ]
+ },
+ "wd-have-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "What would you have done?",
+  "description": "Choose the right answer.",
+  "instructions": "Choose the right answer.",
+  "items": [
+   {
+    "q": "You didn’t see the film? You ___ it.",
+    "options": [
+     "would have loved",
+     "would love",
+     "will have loved"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Thanks for the map. We ___ the hotel without it.",
+    "options": [
+     "wouldn’t have found",
+     "wouldn’t find",
+     "didn’t would find"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ you, but my phone was dead.",
+    "options": [
+     "would have called",
+     "would call",
+     "had called"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ you now, but I’m driving.",
+    "options": [
+     "would call",
+     "would have called",
+     "called"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did you tell him? I ___ anything.",
+    "options": [
+     "wouldn’t have said",
+     "wouldn’t say",
+     "won’t have said"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wd-refuse-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "It wouldn’t start: would in the past",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "The car {wouldn’t start|won’t start} this morning, so I took the bus."
+   },
+   {
+    "text": "I asked him twice, but he {wouldn’t tell|won’t tell} me."
+   },
+   {
+    "text": "Lucie said she {would|will} call me back, but she never did."
+   },
+   {
+    "text": "Every summer we {would swim|would have swum} in that lake."
+   },
+   {
+    "text": "We {used to live|would live} in a small village."
+   },
+   {
+    "text": "I knew it {would|will} be difficult."
+   }
+  ]
+ },
+ "wd-polite-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "Would: the polite word",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "___ you like some more soup?",
+    "answer": [
+     "Would"
+    ]
+   },
+   {
+    "text": "Would you mind ___ the window? (open)",
+    "answer": [
+     "opening"
+    ]
+   },
+   {
+    "text": "I’d love ___ see your photos.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "“Do you want to come with us?” “I’d ___ to, thanks!” (yes, very much)",
+    "answer": [
+     "love",
+     "like"
+    ]
+   },
+   {
+    "text": "I’d ___ it’s about two kilometres. (I think, but I’m not sure)",
+    "answer": [
+     "say"
+    ]
+   }
+  ]
+ },
+ "wd-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "Find and fix: would",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I would to live by the sea.",
+    "answer": [
+     "I would like to live by the sea.",
+     "I’d like to live by the sea.",
+     "I'd like to live by the sea.",
+     "I would live by the sea.",
+     "I’d live by the sea.",
+     "I'd live by the sea.",
+     "I would love to live by the sea.",
+     "I’d love to live by the sea.",
+     "I'd love to live by the sea."
+    ]
+   },
+   {
+    "prompt": "I didn’t would say that.",
+    "answer": [
+     "I wouldn’t say that.",
+     "I wouldn't say that.",
+     "I would not say that."
+    ]
+   },
+   {
+    "prompt": "Do you would like a coffee?",
+    "answer": [
+     "Would you like a coffee?"
+    ]
+   },
+   {
+    "prompt": "She said she will help us yesterday, but she forgot.",
+    "answer": [
+     "She said she would help us yesterday, but she forgot."
+    ]
+   },
+   {
+    "prompt": "I would had called you.",
+    "answer": [
+     "I would have called you.",
+     "I’d have called you.",
+     "I'd have called you."
+    ]
+   }
+  ]
+ },
+ "un-if-not-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "Unless or if?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "We’ll be late {unless|if} we leave now."
+   },
+   {
+    "text": "We’ll be late {if|unless} we don’t leave now."
+   },
+   {
+    "text": "Don’t call me {unless|if} it’s important."
+   },
+   {
+    "text": "I never drink coffee in the evening {unless|if} I have to work."
+   },
+   {
+    "text": "We’ll get wet {if|unless} it rains."
+   },
+   {
+    "text": "You can’t get in {unless|if} you have a ticket."
+   }
+  ]
+ },
+ "un-long-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "You can borrow it as long as…",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "You can borrow my bike ___ you bring it back tonight.",
+    "options": [
+     "as long as",
+     "unless",
+     "in case"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Dogs are allowed ___ they stay on a lead.",
+    "options": [
+     "as long as",
+     "unless",
+     "in case"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ll take some cash ___ they don’t accept cards.",
+    "options": [
+     "in case",
+     "as long as",
+     "unless"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Write it down ___ you forget.",
+    "options": [
+     "in case",
+     "unless",
+     "as long as"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We’re going to the lake tomorrow ___ it rains.",
+    "options": [
+     "unless",
+     "in case",
+     "as long as"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The room is yours ___ you pay today.",
+    "options": [
+     "provided",
+     "unless",
+     "in case"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "un-case-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "In case or if? Before or after",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I’ll buy some milk now {in case|if} we need it later."
+   },
+   {
+    "text": "I’ll buy some milk later {if|in case} we need it."
+   },
+   {
+    "text": "Call this number {if|in case} the lift stops."
+   },
+   {
+    "text": "Keep this number {in case|if} the lift stops one day."
+   },
+   {
+    "text": "I’m taking an umbrella, just in {case|if|time}."
+   },
+   {
+    "text": "{In case of|In case|If} fire, use the stairs."
+   }
+  ]
+ },
+ "un-tense-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "No will after unless",
+  "description": "Write the verb in the right form.",
+  "instructions": "Write the verb in the right form.",
+  "items": [
+   {
+    "text": "I’ll wait here unless it ___ to rain. (start)",
+    "answer": [
+     "starts"
+    ]
+   },
+   {
+    "text": "Take a sandwich in case you ___ hungry on the train. (get)",
+    "answer": [
+     "get"
+    ]
+   },
+   {
+    "text": "You can stay as long as you ___ quiet. (be)",
+    "answer": [
+     "are",
+     "’re",
+     "'re"
+    ]
+   },
+   {
+    "text": "Unless she ___ us soon, we’ll go without her. (call)",
+    "answer": [
+     "calls"
+    ]
+   },
+   {
+    "text": "I gave him my number in case he ___ help. (need)",
+    "answer": [
+     "needed"
+    ]
+   }
+  ]
+ },
+ "un-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "Find and fix: unless, in case",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "We’ll miss the bus unless we don’t hurry.",
+    "answer": [
+     "We’ll miss the bus unless we hurry.",
+     "We'll miss the bus unless we hurry.",
+     "We’ll miss the bus if we don’t hurry.",
+     "We'll miss the bus if we don't hurry."
+    ]
+   },
+   {
+    "prompt": "Take a map in case you will get lost.",
+    "answer": [
+     "Take a map in case you get lost."
+    ]
+   },
+   {
+    "prompt": "You can go out as long as you will be back by ten.",
+    "answer": [
+     "You can go out as long as you are back by ten.",
+     "You can go out as long as you’re back by ten.",
+     "You can go out as long as you're back by ten."
+    ]
+   },
+   {
+    "prompt": "In case fire, leave the building.",
+    "answer": [
+     "In case of fire, leave the building."
+    ]
+   },
+   {
+    "prompt": "I’ll come unless if I’m ill.",
+    "answer": [
+     "I’ll come unless I’m ill.",
+     "I'll come unless I'm ill."
+    ]
+   }
+  ]
+ },
+ "cu-basket-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "Can you count it?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "We need {some rice|a rice|two rices}."
+   },
+   {
+    "text": "Would you like {a banana|banana|some banana}?"
+   },
+   {
+    "text": "There’s {water|a water|waters} on the floor."
+   },
+   {
+    "text": "I’ve bought {some bread|a bread|some breads}."
+   },
+   {
+    "text": "She has {long hair|a long hair|long hairs}."
+   },
+   {
+    "text": "I need {a new bag|new bag|some new bag}."
+   }
+  ]
+ },
+ "cu-advice-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "Advice, news, money: words that trick Czechs",
+  "description": "Choose the right answer.",
+  "instructions": "Choose the right answer.",
+  "items": [
+   {
+    "q": "Can you give me ___?",
+    "options": [
+     "some advice",
+     "an advice",
+     "some advices"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The news ___ good today.",
+    "options": [
+     "is",
+     "are",
+     "were"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "All my money ___ in the bank.",
+    "options": [
+     "is",
+     "are",
+     "were"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We bought some new ___ for the living room.",
+    "options": [
+     "furniture",
+     "furnitures",
+     "a furniture"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much ___ do you have?",
+    "options": [
+     "luggage",
+     "luggages",
+     "suitcases"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They gave us useful ___.",
+    "options": [
+     "information",
+     "informations",
+     "an information"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "cu-piece-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "A loaf, a bottle, a piece",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "Can I have a ___ of tea, please?",
+    "answer": [
+     "cup",
+     "mug",
+     "pot"
+    ]
+   },
+   {
+    "text": "Two ___ of water, please. (plastic ones, from the fridge)",
+    "answer": [
+     "bottles"
+    ]
+   },
+   {
+    "text": "I’ll have a ___ of cake.",
+    "answer": [
+     "piece",
+     "slice",
+     "bit"
+    ]
+   },
+   {
+    "text": "We need a ___ of bread. (a whole one)",
+    "answer": [
+     "loaf"
+    ]
+   },
+   {
+    "text": "She gave me a good ___ of advice.",
+    "answer": [
+     "piece",
+     "bit"
+    ]
+   }
+  ]
+ },
+ "cu-two-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "A paper or paper? Two meanings",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Have you got {some paper|a paper}? I want to draw."
+   },
+   {
+    "text": "There’s {a hair|hair} in my soup!"
+   },
+   {
+    "text": "Hurry up, we don’t have {much time|many times}."
+   },
+   {
+    "text": "We had {a great time|great time} in Rome."
+   },
+   {
+    "text": "Is there {room|a room} for one more person in the car?"
+   },
+   {
+    "text": "She has {a lot of experience|a lot of experiences} with children. She worked in a school for ten years."
+   },
+   {
+    "text": "{Two coffees|Two coffee}, please."
+   }
+  ]
+ },
+ "cu-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "Find and fix: informations, advices",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I need some informations about the course.",
+    "answer": [
+     "I need some information about the course."
+    ]
+   },
+   {
+    "prompt": "We had a terrible weather.",
+    "answer": [
+     "We had terrible weather."
+    ]
+   },
+   {
+    "prompt": "I’m looking for a new work.",
+    "answer": [
+     "I’m looking for a new job.",
+     "I'm looking for a new job.",
+     "I’m looking for new work.",
+     "I'm looking for new work.",
+     "I’m looking for work.",
+     "I'm looking for work."
+    ]
+   },
+   {
+    "prompt": "Where are my money?",
+    "answer": [
+     "Where is my money?",
+     "Where’s my money?",
+     "Where's my money?"
+    ]
+   },
+   {
+    "prompt": "We went on a nice travel to Norway.",
+    "answer": [
+     "We went on a nice trip to Norway."
+    ]
+   }
+  ]
+ },
+ "be-two-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "Two restaurants: both, either, neither",
+  "description": "There are two of them. Tap the right word.",
+  "instructions": "There are two of them. Tap the right word.",
+  "items": [
+   {
+    "text": "{Both|Neither|Either} restaurants are good. You’ll like them."
+   },
+   {
+    "text": "{Neither|Both|Either} restaurant is open on Monday, so let’s cook."
+   },
+   {
+    "text": "We can go to {either|both|neither} restaurant. You choose one."
+   },
+   {
+    "text": "“Tea or coffee?” “{Either|Both|Neither}. I don’t mind.”"
+   },
+   {
+    "text": "“Tea or coffee?” “{Neither|Both|Either}, thanks. I’ve just had a drink.”"
+   },
+   {
+    "text": "I have two brothers. {Both|Either|Neither} of them live in Prague, so I often go there."
+   }
+  ]
+ },
+ "be-of-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "Both of us, neither of them",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "___ were tired after the trip.",
+    "options": [
+     "Both of us",
+     "Both us",
+     "Us both of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I asked two people, but ___ knew the way.",
+    "options": [
+     "neither of them",
+     "none of them",
+     "both of them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can ___ of you drive? I only need one person.",
+    "options": [
+     "either",
+     "both",
+     "neither"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I like ___ jackets, but I can only buy one.",
+    "options": [
+     "both",
+     "the both",
+     "both of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We have five keys, but ___ of them opens this door.",
+    "options": [
+     "none",
+     "neither",
+     "either"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ my parents work at the hospital.",
+    "options": [
+     "Both",
+     "Both of the",
+     "The both"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "be-pair-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "Both… and, either… or, neither… nor",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "She speaks both English ___ German.",
+    "answer": [
+     "and"
+    ]
+   },
+   {
+    "text": "We can meet either on Monday ___ on Friday.",
+    "answer": [
+     "or"
+    ]
+   },
+   {
+    "text": "Neither my mum ___ my dad can swim.",
+    "answer": [
+     "nor"
+    ]
+   },
+   {
+    "text": "The film was ___ funny and sad.",
+    "answer": [
+     "both"
+    ]
+   },
+   {
+    "text": "You can have ___ soup or salad with the menu.",
+    "answer": [
+     "either"
+    ]
+   }
+  ]
+ },
+ "be-verb-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "One no is enough",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Neither of them {called|didn’t call} me."
+   },
+   {
+    "text": "I {don’t like|like} either of these jackets."
+   },
+   {
+    "text": "Both of the shops {were|was} closed."
+   },
+   {
+    "text": "Neither {answer is|answers are} right."
+   },
+   {
+    "text": "{Neither of the hotels was|Both of the hotels weren’t} expensive."
+   },
+   {
+    "text": "Either {day is|days are} fine for me."
+   }
+  ]
+ },
+ "be-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "Find and fix: both, neither",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "Both us like football.",
+    "answer": [
+     "Both of us like football.",
+     "We both like football."
+    ]
+   },
+   {
+    "prompt": "I like the both pictures.",
+    "answer": [
+     "I like both pictures.",
+     "I like both the pictures.",
+     "I like both of the pictures."
+    ]
+   },
+   {
+    "prompt": "Neither of them isn’t ready.",
+    "answer": [
+     "Neither of them is ready.",
+     "Neither of them are ready."
+    ]
+   },
+   {
+    "prompt": "She is either tired and ill.",
+    "answer": [
+     "She is either tired or ill.",
+     "She’s either tired or ill.",
+     "She's either tired or ill."
+    ]
+   },
+   {
+    "prompt": "None of my two sisters lives here.",
+    "answer": [
+     "Neither of my two sisters lives here.",
+     "Neither of my two sisters live here."
+    ]
+   }
+  ]
+ },
  "dip-soften-quiz": {
   "type": "quiz",
   "level": "C1",

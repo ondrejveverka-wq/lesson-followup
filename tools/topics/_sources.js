@@ -6,6 +6,7 @@
 const BC = 'https://learnenglish.britishcouncil.org/free-resources/grammar/';
 const bc = (name, page) => [`British Council LearnEnglish: ${name}`, BC + page];
 const oald = (w) => [`Oxford Learner’s Dictionaries: ${w}`, `https://www.oxfordlearnersdictionaries.com/definition/english/${w}`];
+const cam = (name, page) => [`Cambridge Dictionary, grammar: ${name}`, `https://dictionary.cambridge.org/grammar/british-grammar/${page}`];
 const ON = '31 December 2026';
 const exam = (name, slug) => [`Cambridge English: ${name}, exam format`, `https://www.cambridgeenglish.org/exams-and-tests/qualifications/${slug}/format/`];
 const TIPS = ['Cambridge English: B2 First teaching tips', 'https://www.cambridgeenglish.org/de/Images/168044-b2-first-and-b2-first-for-schools-teaching-tips.pdf'];
@@ -33,6 +34,12 @@ const S = {
   'To, for, so that': { q: 'But we do not use for -ing to say why somebody does something', by: 64, more: [bc('infinitives', 'english-grammar-reference/infinitives'), bc('infinitive of purpose', 'a1-a2/infinitive-purpose')] },
   'Future continuous and future perfect': { q: 'I will have done something (future perfect) = it will be complete before a time in the future.', by: 24, more: [bc('future continuous and future perfect', 'b1-b2/future-continuous-future-perfect')] },
   'Past perfect continuous': { q: 'You can say that something had been happening before something else happened', by: 16, more: [bc('past perfect', 'english-grammar-reference/past-perfect')] },
+  'Must be, might be, can\'t be': { q: 'We use can’t to say that we believe something is not possible', by: 28, more: [[29, 'may and might, might have'], [30, 'may and might for the future, might as well'], cam('must', 'must'), cam('might', 'might')] },
+  'Should, ought to, had better': { q: 'You should do something = it is a good thing to do or the right thing to do.', by: 33, more: [[34, 'suggest, recommend'], [35, 'had better, it’s time'], [45, 'supposed to'], cam('should', 'should'), cam('had better', 'had-better')] },
+  'Would': { q: 'We use would (’d) / wouldn’t when we imagine a situation or action', by: 36, more: [[18, 'used to and would'], cam('would', 'would')] },
+  'Unless, as long as, in case': { q: 'In case and if are not the same.', by: 114, more: [[115, 'unless, as long as, provided'], cam('in case (of)', 'in-case-of'), cam('unless, as long as', 'conditionals-other-expressions-unless-should-as-long-as')] },
+  'Countable and uncountable': { q: 'We do not use a/an with uncountable nouns.', by: 69, more: [[70, 'words with two meanings, advice, news, travel'], cam('nouns: countable and uncountable', 'nouns-countable-and-uncountable'), ['British Council LearnEnglish: countable and uncountable nouns', 'https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/nouns-countable-uncountable']] },
+  'Both, either, neither': { q: 'We use both/neither/either for two things.', by: 89, more: [[88, 'all, none'], cam('neither, neither … nor and not … either', 'neither-neither-nor-and-not-either')] },
   'Would rather and prefer': { q: 'We say I’d rather do (not to do).', by: 59, more: [oald('prefer'), oald('rather')] },
   'Like, as, as if': { q: 'Like = similar to, the same as', by: 117, more: [[116, 'as = while, because'], [118, 'like and as if'], bc('using as and like', 'b1-b2-grammar/using-as-like')] },
   'Quite, pretty, rather, fairly': { q: 'Quite goes before a/an', by: 104, more: [oald('quite'), oald('rather')] },

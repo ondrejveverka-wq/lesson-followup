@@ -1894,6 +1894,174 @@ ff-meaning-b2-quiz|1|A person with sympathy feels sorry for you.|Kdo má sympath
 ff-meaning-b2-quiz|2|Actual is the opposite of planned or expected.|Actual je opak plánovaného nebo očekávaného.
 ff-meaning-b2-quiz|3|In English the word is quite an insult: weak, useless.|V angličtině je to slovo dost urážlivé: slabý, ubohý.
 ff-meaning-b2-quiz|4|As a noun it is a long book, but here it describes way.|Jako podstatné jméno je to román, ale tady popisuje way.
+mc-present-circle|0|A long day on the road: I am sure you are tired.|Dlouhý den na cestě: jsem si jistý, že jsi unavený.
+mc-present-circle|1|He is in another country, so it is impossible.|Je v jiné zemi, takže to není možné.
+mc-present-circle|2|I don’t know, so it is only possible: might.|Nevím, takže je to jen možné: might.
+mc-present-circle|3|Three houses are a strong reason, so must.|Tři domy jsou silný důvod, proto must.
+mc-present-circle|4|It is not possible in ten minutes, so can’t.|Za deset minut to není možné, proto can’t.
+mc-present-circle|5|Perhaps it will be cold. That is a good reason for a coat.|Možná tam bude zima. To je dobrý důvod pro kabát.
+mc-door-quiz|0|Always at ten, and it is ten: I am sure.|Vždycky v deset a je deset: jsem si jistý.
+mc-door-quiz|1|When you are sure that something is not true, say can’t be, not mustn’t be.|Když jsi si jistý, že to není pravda, řekni can’t be, ne mustn’t be.
+mc-door-quiz|2|I’m not sure = might.|I’m not sure (nevím jistě) = might.
+mc-door-quiz|3|Something happening now: might be + -ing.|Něco, co se děje právě teď: might be + -ing.
+mc-door-quiz|4|After must use the verb without to: be.|Po must je sloveso bez to: be.
+mc-door-quiz|5|Expensive cars outside: I am sure it is not cheap.|Drahá auta venku: jsem si jistý, že levná není.
+mc-past-circle|0|You guess about the past: must have + third form.|Hádáš, co se stalo: must have + třetí tvar.
+mc-past-circle|1|I am sure she did not go far: can’t have gone.|Jsem si jistý, že daleko neodjela: can’t have gone.
+mc-past-circle|2|Perhaps it happened: might have + third form.|Možná se to stalo: might have + třetí tvar.
+mc-past-circle|3|When you arrived = the past, so must have been.|When you arrived = minulost, proto must have been.
+mc-past-circle|4|Perhaps he didn’t see us: may not have seen.|Možná nás neviděl: may not have seen.
+mc-past-circle|5|She was surprised, so I am sure she did not read it.|Byla překvapená, takže jsem si jistý, že ji nečetla.
+mc-form-gap|0|Two strong reasons, so you are sure.|Dva silné důvody, takže jsi si jistý.
+mc-form-gap|1|Both are possible. May is correct too.|Obojí je možné. Správně je i may.
+mc-form-gap|2|You are sure it is wrong: can’t.|Jsi si jistý, že to není ono: can’t.
+mc-form-gap|3|You see the reason, so you are sure.|Vidíš důvod, takže jsi si jistý.
+mc-form-gap|4|Perhaps we will need it. May and could are correct too.|Možná to budeme potřebovat. Správně je i may a could.
+mc-fix-write|0|The opposite of must be (sure) is can’t be. Mustn’t means it is not allowed.|Opak jistého must be je can’t be. Mustn’t znamená, že se něco nesmí.
+mc-fix-write|1|No to after must.|Po must není to.
+mc-fix-write|2|The past: might have + third form.|Minulost: might have + třetí tvar.
+mc-fix-write|3|Maybe is one word and stands alone. May be is two words, a verb.|Maybe je jedno slovo a stojí samo. May be jsou dvě slova, sloveso.
+mc-fix-write|4|Yesterday = the past, so must have been.|Yesterday = minulost, proto must have been.
+sh-advice-circle|0|Should + verb without to.|Should + sloveso bez to.
+sh-advice-circle|1|The negative is shouldn’t.|Zápor je shouldn’t.
+sh-advice-circle|2|In a question should goes before I.|V otázce stojí should před I.
+sh-advice-circle|3|Should never has -s.|Should nikdy nemá -s.
+sh-advice-circle|4|After should use the first form.|Po should je první tvar.
+sh-advice-circle|5|Ought needs to: ought to apologise.|Ought potřebuje to: ought to apologise.
+sh-better-quiz|0|Had better + verb without to.|Had better + sloveso bez to.
+sh-better-quiz|1|Not comes after better: had better not.|Not stojí až za better: had better not.
+sh-better-quiz|2|It is only a tip. Nothing bad happens if you don’t go, so not had better.|Je to jen tip. Když nepojedeš, nic se nestane, proto ne had better.
+sh-better-quiz|3|Had better is only for one real situation, not for people in general.|Had better je jen pro jednu konkrétní situaci, ne pro lidi obecně.
+sh-better-quiz|4|’d better = had better, never would or have.|’d better = had better, nikdy would ani have.
+sh-better-quiz|5|It’s time + to + verb.|It’s time + to + sloveso.
+sh-have-circle|0|The concert is over: should have + third form.|Koncert už skončil: should have + třetí tvar.
+sh-have-circle|1|I ate it and it was a mistake: shouldn’t have eaten.|Snědl jsem ho a byla to chyba: shouldn’t have eaten.
+sh-have-circle|2|Winter is still coming, so it is advice for now.|Zima teprve přijde, takže je to rada pro teď.
+sh-have-circle|3|It isn’t here and that is strange: should be.|Není tady a to je divné: should be.
+sh-have-circle|4|We didn’t book and now it is too late.|Nerezervovali jsme a teď už je pozdě.
+sh-have-circle|5|Tomorrow: you expect it to happen.|Tomorrow (zítra): čekáš, že se to stane.
+sh-supposed-gap|0|Be supposed to = it is planned or expected.|Be supposed to = je to v plánu nebo se to čeká.
+sh-supposed-gap|1|Not supposed to = it is not allowed.|Not supposed to = nemá se to, není to dovolené.
+sh-supposed-gap|2|Last night, so was supposed to.|Last night (včera večer), proto was supposed to.
+sh-supposed-gap|3|Supposed to be good = people say it is good.|Supposed to be good = prý je dobré.
+sh-supposed-gap|4|A question with be: are we supposed to?|Otázka s be: are we supposed to?
+sh-fix-write|0|No to after should.|Po should není to.
+sh-fix-write|1|Write ’d (had) before better.|Před better napiš ’d (had).
+sh-fix-write|2|After suggest use I (should) do, never me to do.|Po suggest je I (should) do, nikdy me to do.
+sh-fix-write|3|The past: should have + third form.|Minulost: should have + třetí tvar.
+sh-fix-write|4|It’s time + somebody + past form. It means now.|It’s time + někdo + minulý tvar. Myslí se tím teď.
+wd-will-circle|0|I can’t help, so it is only an idea: would.|Pomoct nemůžu, je to jen představa: would.
+wd-will-circle|1|I am really going to do it: will.|Opravdu to udělám: will.
+wd-will-circle|2|We are not getting a dog, we only imagine it.|Psa si nepořizujeme, jen si to představujeme.
+wd-will-circle|3|If I were you is imagined, so wouldn’t.|If I were you je jen představa, proto wouldn’t.
+wd-will-circle|4|Imagine that you ask him: he wouldn’t come.|Představ si, že se ho zeptáš: nepřišel by.
+wd-will-circle|5|This will really happen.|Tohle se opravdu stane.
+wd-have-quiz|0|You didn’t see it. It is the past, so would have + third form.|Neviděl jsi ho. Je to minulost, proto would have + třetí tvar.
+wd-have-quiz|1|You found it in the past, thanks to the map.|Hotel jste našli v minulosti, díky mapě.
+wd-have-quiz|2|My phone was dead = past, so would have called.|My phone was dead = minulost, proto would have called.
+wd-have-quiz|3|Now, so would + verb.|Now (teď), proto would + sloveso.
+wd-have-quiz|4|You already told him. I imagine the same moment in the past.|Už jsi mu to řekl. Představuju si tu samou chvíli v minulosti.
+wd-refuse-circle|0|This morning is over: wouldn’t.|Ráno už je pryč: wouldn’t.
+wd-refuse-circle|1|He refused in the past: wouldn’t.|V minulosti odmítl: wouldn’t.
+wd-refuse-circle|2|She said “I will”. After said it becomes would.|Řekla „I will“. Po said se z toho stane would.
+wd-refuse-circle|3|An action that was repeated in the past: would + verb.|Děj, který se v minulosti opakoval: would + sloveso.
+wd-refuse-circle|4|Live is a state, not an action, so only used to.|Live je stav, ne děj, proto jen used to.
+wd-refuse-circle|5|I knew is past, so will becomes would.|I knew je minulost, proto se z will stane would.
+wd-polite-gap|0|An offer: would you like.|Nabídka: would you like.
+wd-polite-gap|1|After would you mind use -ing.|Po would you mind je -ing.
+wd-polite-gap|2|Would love + to + verb.|Would love + to + sloveso.
+wd-polite-gap|3|I’d love to = yes, very much.|I’d love to = moc rád, moc ráda.
+wd-polite-gap|4|I’d say = I think, but I’m not sure.|I’d say = řekl bych, odhaduju.
+wd-fix-write|0|No to right after would. Say would like to.|Hned po would není to. Řekni would like to.
+wd-fix-write|1|The negative is wouldn’t, without didn’t.|Zápor je wouldn’t, bez didn’t.
+wd-fix-write|2|In a question would goes first, without do.|V otázce je would první, bez do.
+wd-fix-write|3|After said, will becomes would.|Po said se z will stane would.
+wd-fix-write|4|Would have + third form, never would had.|Would have + třetí tvar, nikdy would had.
+un-if-not-circle|0|Unless = if we don’t leave.|Unless = pokud nevyrazíme.
+un-if-not-circle|1|There is already don’t, so if.|Don’t už tam je, proto if.
+un-if-not-circle|2|Call only if it is important.|Volej, jen když je to důležité.
+un-if-not-circle|3|Never, except when I have to work.|Nikdy, jen když musím pracovat.
+un-if-not-circle|4|Rain makes us wet, so if.|Zmokneme právě tehdy, když bude pršet, proto if.
+un-if-not-circle|5|Only people with a ticket can get in.|Dovnitř se dostane jen ten, kdo má lístek.
+un-long-quiz|0|As long as = this is my condition.|As long as = to je moje podmínka.
+un-long-quiz|1|The lead is the condition.|Vodítko je podmínka.
+un-long-quiz|2|Maybe they don’t. I am ready for it: in case.|Možná karty neberou. Jsem na to připravený: in case.
+un-long-quiz|3|You write now because maybe you will forget.|Píšeš teď, protože to možná zapomeneš.
+un-long-quiz|4|Except if it rains.|Jen když bude pršet, tak ne.
+un-long-quiz|5|Provided (that) = only if. It means the same as as long as.|Provided (that) = jen pokud. Znamená totéž co as long as.
+un-case-circle|0|You buy it before you know: in case.|Kupuješ ho dřív, než to víš: in case.
+un-case-circle|1|First you see that you need it, then you buy it: if.|Nejdřív zjistíš, že ho potřebuješ, pak koupíš: if.
+un-case-circle|2|You call after it stops: if.|Voláš, až když se zastaví: if.
+un-case-circle|3|You keep it now, before anything happens.|Číslo si necháš už teď, než se něco stane.
+un-case-circle|4|Just in case = you want to be ready.|Just in case = pro jistotu.
+un-case-circle|5|Before a noun (fire): in case of.|Před podstatným jménem (fire): in case of.
+un-tense-gap|0|The future, but after unless use the present simple.|Budoucnost, ale po unless je přítomný čas.
+un-tense-gap|1|After in case use the present simple, not will.|Po in case je přítomný čas, ne will.
+un-tense-gap|2|After as long as use the present simple, not will.|Po as long as je přítomný čas, ne will.
+un-tense-gap|3|She calls, with -s. Unless is already negative.|She calls, s -s. Unless už v sobě zápor má.
+un-tense-gap|4|I gave is past, so needed.|I gave je minulost, proto needed.
+un-fix-write|0|Unless already means if not. Don’t say not twice.|Unless už znamená „pokud ne“. Zápor neříkej dvakrát.
+un-fix-write|1|No will after in case.|Po in case není will.
+un-fix-write|2|No will after as long as.|Po as long as není will.
+un-fix-write|3|Before a noun say in case of.|Před podstatným jménem řekni in case of.
+un-fix-write|4|Unless or if, never both together.|Unless, nebo if, nikdy obojí dohromady.
+cu-basket-circle|0|You can’t count rice in English, so no a and no -s.|Rýži v angličtině nespočítáš, proto bez a a bez -s.
+cu-basket-circle|1|One thing you can count needs a.|Jedna věc, kterou jde spočítat, potřebuje a.
+cu-basket-circle|2|Water is uncountable: no a.|Water je nepočitatelné: bez a.
+cu-basket-circle|3|Bread is uncountable in English. One piece is a loaf of bread.|Bread je v angličtině nepočitatelné. Jeden bochník = a loaf of bread.
+cu-basket-circle|4|All the hair on your head is one word without -s.|Všechny vlasy na hlavě jsou jedno slovo bez -s.
+cu-basket-circle|5|You can count bags, so a.|Tašky spočítat jde, proto a.
+cu-advice-quiz|0|Advice is uncountable: never an advice, never advices.|Advice je nepočitatelné: nikdy an advice ani advices.
+cu-advice-quiz|1|News ends in -s, but it is singular: the news is.|News končí na -s, ale je to jednotné číslo: the news is.
+cu-advice-quiz|2|Czech peníze is plural, English money is singular.|České peníze jsou množné číslo, anglické money jednotné.
+cu-advice-quiz|3|Furniture has no plural. One thing is a piece of furniture.|Furniture nemá množné číslo. Jeden kus = a piece of furniture.
+cu-advice-quiz|4|Much goes with an uncountable noun: luggage. Suitcases need many.|Much patří k nepočitatelnému: luggage. Suitcases chce many.
+cu-advice-quiz|5|Information has no plural in English.|Information nemá v angličtině množné číslo.
+cu-piece-gap|0|You count the cup, not the tea.|Počítáš šálek, ne čaj.
+cu-piece-gap|1|You count the bottles: two bottles of water.|Počítáš lahve: two bottles of water.
+cu-piece-gap|2|A piece of works with a lot of words: cake, paper, advice.|A piece of funguje u spousty slov: cake, paper, advice.
+cu-piece-gap|3|A whole bread is a loaf.|Celý chleba je a loaf.
+cu-piece-gap|4|One rada = a piece of advice.|Jedna rada = a piece of advice.
+cu-two-circle|0|Paper to draw on is a material: uncountable.|Papír na kreslení je materiál: nepočitatelné.
+cu-two-circle|1|One single hair: a hair.|Jeden jediný vlas: a hair.
+cu-two-circle|2|Time you have is uncountable. Many times means mnohokrát.|Čas, který máš, je nepočitatelný. Many times znamená mnohokrát.
+cu-two-circle|3|Have a great time is a fixed phrase with a.|Have a great time je ustálené spojení s a.
+cu-two-circle|4|Room without a = space.|Room bez a = místo, prostor.
+cu-two-circle|5|What you learn at work: experience, no -s. Experiences are things that happened to you.|Co se naučíš v práci: experience bez -s. Experiences jsou zážitky.
+cu-two-circle|6|In a café two coffees = two cups of coffee.|V kavárně two coffees = dva šálky kávy.
+cu-fix-write|0|Information never has -s.|Information nikdy nemá -s.
+cu-fix-write|1|Weather is uncountable: no a.|Weather je nepočitatelné: bez a.
+cu-fix-write|2|Work is uncountable. One práce is a job.|Work je nepočitatelné. Jedna práce je a job.
+cu-fix-write|3|Money is singular: is.|Money je jednotné číslo: is.
+cu-fix-write|4|One cesta is a trip. Travel means travelling in general.|Jedna cesta je a trip. Travel znamená cestování obecně.
+be-two-circle|0|Both + plural = the two of them.|Both + množné číslo = obě dvě.
+be-two-circle|1|Neither + singular = not one and not the other.|Neither + jednotné číslo = ani jedna, ani druhá.
+be-two-circle|2|Either + singular = one or the other.|Either + jednotné číslo = jedna, nebo druhá.
+be-two-circle|3|I don’t mind = one or the other is fine.|I don’t mind = jedno, nebo druhé, obojí je v pořádku.
+be-two-circle|4|He doesn’t want tea and he doesn’t want coffee.|Nechce čaj a nechce ani kávu.
+be-two-circle|5|He often goes there, so both of them live there.|Často tam jezdí, takže tam bydlí oba.
+be-of-quiz|0|Before us, you and them always say both of.|Před us, you a them vždycky řekni both of.
+be-of-quiz|1|Two people = neither. None is for three or more.|Dva lidé = neither. None je pro tři a víc.
+be-of-quiz|2|One of the two is enough: either.|Stačí jeden ze dvou: either.
+be-of-quiz|3|Never the both. Both of needs the or these: both of the jackets.|Nikdy the both. Both of potřebuje the nebo these: both of the jackets.
+be-of-quiz|4|Five keys are more than two: none.|Pět klíčů je víc než dva: none.
+be-of-quiz|5|Both my parents or both of my parents. Both are correct.|Both my parents, nebo both of my parents. Správně je obojí.
+be-pair-gap|0|Both … and.|Both … and.
+be-pair-gap|1|Either … or.|Either … or.
+be-pair-gap|2|Neither … nor.|Neither … nor.
+be-pair-gap|3|There is and, so both.|Je tam and, proto both.
+be-pair-gap|4|There is or, so either.|Je tam or, proto either.
+be-verb-circle|0|Neither is already negative, so the verb is positive.|Neither už zápor v sobě má, sloveso je kladné.
+be-verb-circle|1|Not … either = neither.|Not … either = neither.
+be-verb-circle|2|Both = two, so a plural verb.|Both = dva, proto množné číslo.
+be-verb-circle|3|Neither + singular noun without of.|Neither bez of + jednotné číslo.
+be-verb-circle|4|For two negative things say neither of.|Když zápor platí pro oba, řekni neither of.
+be-verb-circle|5|Either + singular noun.|Either + jednotné číslo.
+be-fix-write|0|Before us you need of.|Před us potřebuješ of.
+be-fix-write|1|Never the before both.|Před both nikdy není the.
+be-fix-write|2|One negative word is enough.|Jeden zápor stačí.
+be-fix-write|3|Either goes with or.|K either patří or.
+be-fix-write|4|For two people use neither.|Pro dva lidi je neither.
 dip-soften-quiz|0|I’m not sure and quite make the same message softer.|I’m not sure a quite zjemní totéž sdělení.
 dip-soften-quiz|1|A polite no has two parts: something kind and then I’m afraid.|Zdvořilé ne má dvě části: něco milého a potom I’m afraid.
 dip-soften-quiz|2|We makes it a common job, and the question leaves space.|We z toho dělá společný úkol a otázka nechává prostor.

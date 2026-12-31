@@ -1,0 +1,198 @@
+# mc-present-circle | circle | B1 | Must be, might be, can't be | You must be tired: sure or not? | You must be tired: jistě, nebo možná? | Read the situation and tap the right words.
+You’ve been on the road since five. You {must be/can’t be} tired. | Jsi na cestě od pěti. Musíš být unavený. | A long day on the road: I am sure you are tired. | Dlouhý den na cestě: jsem si jistý, že jsi unavený.
+That {can’t be/must be} Petr. He’s in Spain this week. | To nemůže být Petr. Tenhle týden je ve Španělsku. | He is in another country, so it is impossible. | Je v jiné zemi, takže to není možné.
+I don’t know where Jana is. She {might be/must be/can’t be} in the garden. | Nevím, kde je Jana. Možná je na zahradě. | I don’t know, so it is only possible: might. | Nevím, takže je to jen možné: might.
+They have three houses and a boat. They {must have/can’t have} a lot of money. | Mají tři domy a loď. Musí mít spoustu peněz. | Three houses are a strong reason, so must. | Tři domy jsou silný důvod, proto must.
+You only started ten minutes ago. You {can’t be/must be} finished already! | Začal jsi teprve před deseti minutami. To přece nemůžeš být hotový! | It is not possible in ten minutes, so can’t. | Za deset minut to není možné, proto can’t.
+Take a coat. It {might be/can’t be} cold there. | Vezmi si kabát. Možná tam bude zima. | Perhaps it will be cold. That is a good reason for a coat. | Možná tam bude zima. To je dobrý důvod pro kabát.
+# mc-door-quiz | quiz | B1 | Must be, might be, can't be | Who’s at the door? | Kdo je za dveřmi? | Choose the right answer.
+“There’s someone at the door.” “It ___ the postman. He always comes at ten and it’s ten now.” | must be | can’t be | mustn’t be | „Někdo je za dveřmi.“ „To bude pošťák. Chodí vždycky v deset a teď je deset.“ | Always at ten, and it is ten: I am sure. | Vždycky v deset a je deset: jsem si jistý.
+“Is it Eva?” “No, it ___ Eva. She has a key.” | can’t be | must be | mustn’t be | „Je to Eva?“ „Ne, Eva to být nemůže. Má klíč.“ | When you are sure that something is not true, say can’t be, not mustn’t be. | Když jsi si jistý, že to není pravda, řekni can’t be, ne mustn’t be.
+“Whose phone is this?” “I’m not sure. It ___ Tom’s.” | might be | must be | can’t be | „Čí je ten telefon?“ „Nevím jistě. Možná Tomův.“ | I’m not sure = might. | I’m not sure (nevím jistě) = might.
+“Why isn’t he answering?” “He ___. He goes to bed at nine.” | might be sleeping | might sleeping | might to sleep | „Proč to nebere?“ „Možná spí. Chodí spát v devět.“ | Something happening now: might be + -ing. | Něco, co se děje právě teď: might be + -ing.
+“The lights are on.” “Then they ___ at home.” | must be | must to be | must are | „Svítí se tam.“ „Tak to musí být doma.“ | After must use the verb without to: be. | Po must je sloveso bez to: be.
+“Is this restaurant expensive?” “It ___ cheap. Look at the cars outside!” | can’t be | must be | might be | „Je ta restaurace drahá?“ „Levná být nemůže. Podívej na ta auta venku!“ | Expensive cars outside: I am sure it is not cheap. | Drahá auta venku: jsem si jistý, že levná není.
+# mc-past-circle | circle | B2 | Must be, might be, can't be | It must have been the cat: guess about the past | Musela to být kočka: dohad o minulosti | Tap the right words.
+The kitchen floor is wet. It {must have rained/must rain} in through the window. | Podlaha v kuchyni je mokrá. Muselo na ni napršet oknem. | You guess about the past: must have + third form. | Hádáš, co se stalo: must have + třetí tvar.
+Her car is still here, so she {can’t have gone/can’t go} far. | Její auto je pořád tady, takže nemohla odjet daleko. | I am sure she did not go far: can’t have gone. | Jsem si jistý, že daleko neodjela: can’t have gone.
+I can’t find my wallet. I {might have left/might leave} it in the taxi. | Nemůžu najít peněženku. Možná jsem ji nechal v taxíku. | Perhaps it happened: might have + third form. | Možná se to stalo: might have + třetí tvar.
+You drove through the night? You {must have been/must be} exhausted when you arrived. | Vy jste jeli celou noc? Když jste dorazili, museli jste být vyčerpaní. | When you arrived = the past, so must have been. | When you arrived = minulost, proto must have been.
+He didn’t say hello. He {may not have seen/can’t see} us. | Nepozdravil. Možná nás neviděl. | Perhaps he didn’t see us: may not have seen. | Možná nás neviděl: may not have seen.
+She {can’t have read/must have read} the message. She was surprised when I told her. | Tu zprávu nemohla číst. Když jsem jí to řekl, byla překvapená. | She was surprised, so I am sure she did not read it. | Byla překvapená, takže jsem si jistý, že ji nečetla.
+# mc-form-gap | gap | B1 | Must be, might be, can't be | Say how sure you are | Řekni, jak jistý si jsi | Write must, might or can’t.
+He speaks perfect Italian and his name is Rossi. He ___ be Italian. | must | Mluví dokonale italsky a jmenuje se Rossi. To musí být Ital. | Two strong reasons, so you are sure. | Dva silné důvody, takže jsi si jistý.
+I’m not sure about Saturday. I ___ come, or I ___ stay at home. (the same word) | might; may | Sobotou si nejsem jistý. Možná přijdu, možná zůstanu doma. | Both are possible. May is correct too. | Obojí je možné. Správně je i may.
+This ___ be the right street. There are no houses here! | can’t; cannot; can't | Tohle nemůže být ta správná ulice. Nejsou tu žádné domy! | You are sure it is wrong: can’t. | Jsi si jistý, že to není ono: can’t.
+Your dog looks at the door every minute. He ___ want to go out. | must | Tvůj pes se každou minutu dívá na dveře. Určitě chce ven. | You see the reason, so you are sure. | Vidíš důvod, takže jsi si jistý.
+Don’t throw it away. We ___ need it one day. | might; may; could | Nevyhazuj to. Jednou se nám to může hodit. | Perhaps we will need it. May and could are correct too. | Možná to budeme potřebovat. Správně je i may a could.
+# mc-fix-write | write | B2 | Must be, might be, can't be | Find and fix: must be, can’t be | Oprav chyby: must be, can’t be | One thing is wrong. Write the whole sentence correctly.
+It mustn’t be true! I don’t believe it. | It can’t be true! I don’t believe it. | To nemůže být pravda! Nevěřím tomu. | The opposite of must be (sure) is can’t be. Mustn’t means it is not allowed. | Opak jistého must be je can’t be. Mustn’t znamená, že se něco nesmí.
+She must to be at work. | She must be at work. | Musí být v práci. | No to after must. | Po must není to.
+They might be forgot the meeting. | They might have forgotten the meeting. | Možná na tu schůzku zapomněli. | The past: might have + third form. | Minulost: might have + třetí tvar.
+Maybe he maybe at home. | Maybe he is at home.; Maybe he’s at home.; He may be at home. | Možná je doma. | Maybe is one word and stands alone. May be is two words, a verb. | Maybe je jedno slovo a stojí samo. May be jsou dvě slova, sloveso.
+You must be hungry after you missed lunch yesterday. | You must have been hungry after you missed lunch yesterday. | Když jsi včera vynechal oběd, musel jsi mít hlad. | Yesterday = the past, so must have been. | Yesterday = minulost, proto must have been.
+# sh-advice-circle | circle | A2 | Should, ought to, had better | Give a friend advice | Poraď kamarádovi | Tap the right words.
+You look tired. You {should go/should to go/should going} to bed. | Vypadáš unaveně. Měl bys jít spát. | Should + verb without to. | Should + sloveso bez to.
+You {shouldn’t/don’t should/not should} drink coffee at night. | V noci bys neměl pít kávu. | The negative is shouldn’t. | Zápor je shouldn’t.
+{Should I/Do I should/I should} call her now? | Mám jí teď zavolat? | In a question should goes before I. | V otázce stojí should před I.
+She {should/shoulds/should to} see a doctor. | Měla by jít k doktorovi. | Should never has -s. | Should nikdy nemá -s.
+I think you {should take/should took/should taking} the train. | Myslím, že bys měl jet vlakem. | After should use the first form. | Po should je první tvar.
+You {ought to/ought/ought to be} apologise. | Měl by ses omluvit. | Ought needs to: ought to apologise. | Ought potřebuje to: ought to apologise.
+# sh-better-quiz | quiz | B1 | Should, ought to, had better | You’d better go, or you’ll be late | Radši už jdi, nebo přijdeš pozdě | Choose the right answer.
+The shop closes in ten minutes. We ___ now. | ’d better go | ’d better to go | better going | Obchod zavírá za deset minut. Radši už pojďme. | Had better + verb without to. | Had better + sloveso bez to.
+The roads are icy. You ___ too fast. | ’d better not drive | ’d not better drive | don’t better drive | Silnice jsou namrzlé. Radši nejezdi moc rychle. | Not comes after better: had better not. | Not stojí až za better: had better not.
+Brno is a lovely city. You ___ it one day. | should visit | ’d better visit | had better to visit | Brno je krásné město. Měl bys ho někdy navštívit. | It is only a tip. Nothing bad happens if you don’t go, so not had better. | Je to jen tip. Když nepojedeš, nic se nestane, proto ne had better.
+In general, people ___ more. | should walk | had better walk | ought walk | Obecně by lidé měli víc chodit. | Had better is only for one real situation, not for people in general. | Had better je jen pro jednu konkrétní situaci, ne pro lidi obecně.
+Your phone is almost dead. You ___ charge it before we leave. | ’d better | would better | have better | Skoro nemáš baterku. Radši si ho nabij, než vyrazíme. | ’d better = had better, never would or have. | ’d better = had better, nikdy would ani have.
+It’s half past eleven. It’s time ___ to bed. | to go | go | going | Je půl dvanácté. Je čas jít spát. | It’s time + to + verb. | It’s time + to + sloveso.
+# sh-have-circle | circle | B1 | Should, ought to, had better | You should have told me | Měl jsi mi to říct | Now or the past? Tap the right words.
+You missed a great concert. You {should have come/should come}. | Přišel jsi o skvělý koncert. Měl jsi přijít. | The concert is over: should have + third form. | Koncert už skončil: should have + třetí tvar.
+I feel sick. I {shouldn’t have eaten/shouldn’t eat} the whole cake. | Je mi špatně. Neměl jsem jíst celý ten dort. | I ate it and it was a mistake: shouldn’t have eaten. | Snědl jsem ho a byla to chyba: shouldn’t have eaten.
+Your tyres are old. You {should buy/should have bought} new ones before winter comes. | Máš staré pneumatiky. Měl bys koupit nové, než přijde zima. | Winter is still coming, so it is advice for now. | Zima teprve přijde, takže je to rada pro teď.
+Where is the bus? It {should be/should have} here by now. | Kde je ten autobus? Už tu měl být. | It isn’t here and that is strange: should be. | Není tady a to je divné: should be.
+We {should have booked/should book} a table. Now there’s nothing free. | Měli jsme si zarezervovat stůl. Teď už není nic volného. | We didn’t book and now it is too late. | Nerezervovali jsme a teď už je pozdě.
+Don’t worry, she’s very good. She {should pass/should have passed} the exam tomorrow. | Neboj, je moc dobrá. Zítra by tu zkoušku měla udělat. | Tomorrow: you expect it to happen. | Tomorrow (zítra): čekáš, že se to stane.
+# sh-supposed-gap | gap | B1 | Should, ought to, had better | What were you supposed to do? | Co jsi měl udělat? | Write one word.
+We’re ___ to be there at six. (it is the plan) | supposed | Máme tam být v šest. | Be supposed to = it is planned or expected. | Be supposed to = je to v plánu nebo se to čeká.
+You’re ___ supposed to park here. | not | Tady se nemá parkovat. | Not supposed to = it is not allowed. | Not supposed to = nemá se to, není to dovolené.
+He ___ supposed to call me last night, but he didn’t. | was | Včera večer mi měl zavolat, ale nezavolal. | Last night, so was supposed to. | Last night (včera večer), proto was supposed to.
+Try this place. It’s supposed ___ be really good. | to | Zkus tohle místo. Prý je opravdu dobré. | Supposed to be good = people say it is good. | Supposed to be good = prý je dobré.
+What ___ we supposed to do now? | are | Co máme teď dělat? | A question with be: are we supposed to? | Otázka s be: are we supposed to?
+# sh-fix-write | write | B1 | Should, ought to, had better | Find and fix: advice | Oprav chyby: rady | One thing is wrong. Write the whole sentence correctly.
+You should to rest. | You should rest. | Měl by sis odpočinout. | No to after should. | Po should není to.
+I better go now. | I’d better go now.; I had better go now. | Radši už půjdu. | Write ’d (had) before better. | Před better napiš ’d (had).
+What do you suggest me to do? | What do you suggest I do?; What do you suggest I should do?; What do you suggest? | Co mi navrhuješ? | After suggest use I (should) do, never me to do. | Po suggest je I (should) do, nikdy me to do.
+You should told me yesterday. | You should have told me yesterday. | Měl jsi mi to říct včera. | The past: should have + third form. | Minulost: should have + třetí tvar.
+It’s time we go home. It’s really late. | It’s time we went home. It’s really late. | Je čas, abychom šli domů. Je opravdu pozdě. | It’s time + somebody + past form. It means now. | It’s time + někdo + minulý tvar. Myslí se tím teď.
+# wd-will-circle | circle | B1 | Would | I’ll or I’d? Real or imagined | I’ll, nebo I’d? Skutečné, nebo jen v představách | Tap the right word.
+I {’d/’ll} help you, but I’m at work. | Pomohl bych ti, ale jsem v práci. | I can’t help, so it is only an idea: would. | Pomoct nemůžu, je to jen představa: would.
+Wait there. I {’ll/’d} help you with that box. | Počkej tam. S tou krabicí ti pomůžu. | I am really going to do it: will. | Opravdu to udělám: will.
+A dog {would/will} be nice, but our flat is too small. | Pes by byl fajn, ale máme moc malý byt. | We are not getting a dog, we only imagine it. | Psa si nepořizujeme, jen si to představujeme.
+I {wouldn’t/won’t} buy that car if I were you. | Já bych si to auto na tvém místě nekoupil. | If I were you is imagined, so wouldn’t. | If I were you je jen představa, proto wouldn’t.
+Don’t ask Marek. He {wouldn’t/doesn’t} come anyway. | Neptej se Marka. Stejně by nepřišel. | Imagine that you ask him: he wouldn’t come. | Představ si, že se ho zeptáš: nepřišel by.
+Bye! I {’ll/’d} see you tomorrow. | Ahoj! Uvidíme se zítra. | This will really happen. | Tohle se opravdu stane.
+# wd-have-quiz | quiz | B2 | Would | What would you have done? | Co bys tenkrát udělal ty? | Choose the right answer.
+You didn’t see the film? You ___ it. | would have loved | would love | will have loved | Tys ten film neviděl? Moc by se ti líbil. | You didn’t see it. It is the past, so would have + third form. | Neviděl jsi ho. Je to minulost, proto would have + třetí tvar.
+Thanks for the map. We ___ the hotel without it. | wouldn’t have found | wouldn’t find | didn’t would find | Díky za mapu. Bez ní bychom ten hotel nenašli. | You found it in the past, thanks to the map. | Hotel jste našli v minulosti, díky mapě.
+I ___ you, but my phone was dead. | would have called | would call | had called | Byl bych ti zavolal, ale měl jsem vybitý telefon. | My phone was dead = past, so would have called. | My phone was dead = minulost, proto would have called.
+I ___ you now, but I’m driving. | would call | would have called | called | Zavolal bych ti hned, ale řídím. | Now, so would + verb. | Now (teď), proto would + sloveso.
+Why did you tell him? I ___ anything. | wouldn’t have said | wouldn’t say | won’t have said | Proč jsi mu to řekl? Já bych neřekl nic. | You already told him. I imagine the same moment in the past. | Už jsi mu to řekl. Představuju si tu samou chvíli v minulosti.
+# wd-refuse-circle | circle | B1 | Would | It wouldn’t start: would in the past | Nechtělo to naskočit: would v minulosti | Tap the right words.
+The car {wouldn’t start/won’t start} this morning, so I took the bus. | Auto ráno nechtělo naskočit, tak jsem jel autobusem. | This morning is over: wouldn’t. | Ráno už je pryč: wouldn’t.
+I asked him twice, but he {wouldn’t tell/won’t tell} me. | Ptal jsem se ho dvakrát, ale nechtěl mi to říct. | He refused in the past: wouldn’t. | V minulosti odmítl: wouldn’t.
+Lucie said she {would/will} call me back, but she never did. | Lucie říkala, že mi zavolá zpátky, ale nikdy to neudělala. | She said “I will”. After said it becomes would. | Řekla „I will“. Po said se z toho stane would.
+Every summer we {would swim/would have swum} in that lake. | Každé léto jsme v tom jezeře plavávali. | An action that was repeated in the past: would + verb. | Děj, který se v minulosti opakoval: would + sloveso.
+We {used to live/would live} in a small village. | Bydleli jsme v malé vesnici. | Live is a state, not an action, so only used to. | Live je stav, ne děj, proto jen used to.
+I knew it {would/will} be difficult. | Věděl jsem, že to bude těžké. | I knew is past, so will becomes would. | I knew je minulost, proto se z will stane would.
+# wd-polite-gap | gap | B1 | Would | Would: the polite word | Would: zdvořilé slovo | Write one word.
+___ you like some more soup? | Would | Dal byste si ještě polévku? | An offer: would you like. | Nabídka: would you like.
+Would you mind ___ the window? (open) | opening | Nevadilo by vám otevřít okno? | After would you mind use -ing. | Po would you mind je -ing.
+I’d love ___ see your photos. | to | Moc rád bych viděl tvoje fotky. | Would love + to + verb. | Would love + to + sloveso.
+“Do you want to come with us?” “I’d ___ to, thanks!” (yes, very much) | love; like | „Chceš jít s námi?“ „Moc ráda, díky!“ | I’d love to = yes, very much. | I’d love to = moc rád, moc ráda.
+I’d ___ it’s about two kilometres. (I think, but I’m not sure) | say | Řekl bych, že je to asi dva kilometry. | I’d say = I think, but I’m not sure. | I’d say = řekl bych, odhaduju.
+# wd-fix-write | write | B1 | Would | Find and fix: would | Oprav chyby: would | One thing is wrong. Write the whole sentence correctly.
+I would to live by the sea. | I would like to live by the sea.; I’d like to live by the sea.; I would live by the sea.; I’d live by the sea.; I would love to live by the sea.; I’d love to live by the sea. | Chtěl bych bydlet u moře. | No to right after would. Say would like to. | Hned po would není to. Řekni would like to.
+I didn’t would say that. | I wouldn’t say that.; I would not say that. | To bych neřekl. | The negative is wouldn’t, without didn’t. | Zápor je wouldn’t, bez didn’t.
+Do you would like a coffee? | Would you like a coffee? | Dal by sis kávu? | In a question would goes first, without do. | V otázce je would první, bez do.
+She said she will help us yesterday, but she forgot. | She said she would help us yesterday, but she forgot. | Říkala, že nám včera pomůže, ale zapomněla. | After said, will becomes would. | Po said se z will stane would.
+I would had called you. | I would have called you.; I’d have called you. | Byl bych ti zavolal. | Would have + third form, never would had. | Would have + třetí tvar, nikdy would had.
+# un-if-not-circle | circle | B1 | Unless, as long as, in case | Unless or if? | Unless, nebo if? | Tap the right word.
+We’ll be late {unless/if} we leave now. | Přijdeme pozdě, pokud hned nevyrazíme. | Unless = if we don’t leave. | Unless = pokud nevyrazíme.
+We’ll be late {if/unless} we don’t leave now. | Jestli hned nevyrazíme, přijdeme pozdě. | There is already don’t, so if. | Don’t už tam je, proto if.
+Don’t call me {unless/if} it’s important. | Nevolej mi, leda by to bylo důležité. | Call only if it is important. | Volej, jen když je to důležité.
+I never drink coffee in the evening {unless/if} I have to work. | Večer nikdy nepiju kávu, ledaže musím pracovat. | Never, except when I have to work. | Nikdy, jen když musím pracovat.
+We’ll get wet {if/unless} it rains. | Jestli bude pršet, zmokneme. | Rain makes us wet, so if. | Zmokneme právě tehdy, když bude pršet, proto if.
+You can’t get in {unless/if} you have a ticket. | Bez lístku se dovnitř nedostaneš. | Only people with a ticket can get in. | Dovnitř se dostane jen ten, kdo má lístek.
+# un-long-quiz | quiz | B1 | Unless, as long as, in case | You can borrow it as long as… | Můžeš si to půjčit, pokud… | Choose the right words.
+You can borrow my bike ___ you bring it back tonight. | as long as | unless | in case | Kolo si můžeš půjčit, pokud ho dnes večer vrátíš. | As long as = this is my condition. | As long as = to je moje podmínka.
+Dogs are allowed ___ they stay on a lead. | as long as | unless | in case | Psi jsou povoleni, pokud jsou na vodítku. | The lead is the condition. | Vodítko je podmínka.
+I’ll take some cash ___ they don’t accept cards. | in case | as long as | unless | Vezmu si nějakou hotovost pro případ, že neberou karty. | Maybe they don’t. I am ready for it: in case. | Možná karty neberou. Jsem na to připravený: in case.
+Write it down ___ you forget. | in case | unless | as long as | Napiš si to, kdybys to zapomněl. | You write now because maybe you will forget. | Píšeš teď, protože to možná zapomeneš.
+We’re going to the lake tomorrow ___ it rains. | unless | in case | as long as | Zítra jedeme k jezeru, pokud nebude pršet. | Except if it rains. | Jen když bude pršet, tak ne.
+The room is yours ___ you pay today. | provided | unless | in case | Pokoj je váš, pokud dnes zaplatíte. | Provided (that) = only if. It means the same as as long as. | Provided (that) = jen pokud. Znamená totéž co as long as.
+# un-case-circle | circle | B1 | Unless, as long as, in case | In case or if? Before or after | In case, nebo if? Předem, nebo potom | Tap the right words.
+I’ll buy some milk now {in case/if} we need it later. | Koupím teď mléko, kdybychom ho později potřebovali. | You buy it before you know: in case. | Kupuješ ho dřív, než to víš: in case.
+I’ll buy some milk later {if/in case} we need it. | Mléko koupím později, jestli ho budeme potřebovat. | First you see that you need it, then you buy it: if. | Nejdřív zjistíš, že ho potřebuješ, pak koupíš: if.
+Call this number {if/in case} the lift stops. | Když se výtah zastaví, volejte na tohle číslo. | You call after it stops: if. | Voláš, až když se zastaví: if.
+Keep this number {in case/if} the lift stops one day. | Číslo si nech pro případ, že se výtah někdy zastaví. | You keep it now, before anything happens. | Číslo si necháš už teď, než se něco stane.
+I’m taking an umbrella, just in {case/if/time}. | Beru si deštník, jen tak pro jistotu. | Just in case = you want to be ready. | Just in case = pro jistotu.
+{In case of/In case/If} fire, use the stairs. | V případě požáru použijte schody. | Before a noun (fire): in case of. | Před podstatným jménem (fire): in case of.
+# un-tense-gap | gap | B1 | Unless, as long as, in case | No will after unless | Po unless není will | Write the verb in the right form.
+I’ll wait here unless it ___ to rain. (start) | starts | Počkám tady, pokud nezačne pršet. | The future, but after unless use the present simple. | Budoucnost, ale po unless je přítomný čas.
+Take a sandwich in case you ___ hungry on the train. (get) | get | Vezmi si sendvič, kdybys měl ve vlaku hlad. | After in case use the present simple, not will. | Po in case je přítomný čas, ne will.
+You can stay as long as you ___ quiet. (be) | are; ’re; 're | Můžeš zůstat, pokud budeš potichu. | After as long as use the present simple, not will. | Po as long as je přítomný čas, ne will.
+Unless she ___ us soon, we’ll go without her. (call) | calls | Pokud nám brzy nezavolá, půjdeme bez ní. | She calls, with -s. Unless is already negative. | She calls, s -s. Unless už v sobě zápor má.
+I gave him my number in case he ___ help. (need) | needed | Dal jsem mu svoje číslo, kdyby potřeboval pomoc. | I gave is past, so needed. | I gave je minulost, proto needed.
+# un-fix-write | write | B1 | Unless, as long as, in case | Find and fix: unless, in case | Oprav chyby: unless, in case | One thing is wrong. Write the whole sentence correctly.
+We’ll miss the bus unless we don’t hurry. | We’ll miss the bus unless we hurry.; We’ll miss the bus if we don’t hurry. | Pokud si nepospíšíme, ujede nám autobus. | Unless already means if not. Don’t say not twice. | Unless už znamená „pokud ne“. Zápor neříkej dvakrát.
+Take a map in case you will get lost. | Take a map in case you get lost. | Vezmi si mapu, kdyby ses ztratil. | No will after in case. | Po in case není will.
+You can go out as long as you will be back by ten. | You can go out as long as you are back by ten.; You can go out as long as you’re back by ten. | Můžeš jít ven, pokud budeš v deset zpátky. | No will after as long as. | Po as long as není will.
+In case fire, leave the building. | In case of fire, leave the building. | V případě požáru opusťte budovu. | Before a noun say in case of. | Před podstatným jménem řekni in case of.
+I’ll come unless if I’m ill. | I’ll come unless I’m ill. | Přijdu, pokud nebudu nemocný. | Unless or if, never both together. | Unless, nebo if, nikdy obojí dohromady.
+# cu-basket-circle | circle | A2 | Countable and uncountable | Can you count it? | Dá se to spočítat? | Tap the right words.
+We need {some rice/a rice/two rices}. | Potřebujeme rýži. | You can’t count rice in English, so no a and no -s. | Rýži v angličtině nespočítáš, proto bez a a bez -s.
+Would you like {a banana/banana/some banana}? | Dáš si banán? | One thing you can count needs a. | Jedna věc, kterou jde spočítat, potřebuje a.
+There’s {water/a water/waters} on the floor. | Na podlaze je voda. | Water is uncountable: no a. | Water je nepočitatelné: bez a.
+I’ve bought {some bread/a bread/some breads}. | Koupil jsem chleba. | Bread is uncountable in English. One piece is a loaf of bread. | Bread je v angličtině nepočitatelné. Jeden bochník = a loaf of bread.
+She has {long hair/a long hair/long hairs}. | Má dlouhé vlasy. | All the hair on your head is one word without -s. | Všechny vlasy na hlavě jsou jedno slovo bez -s.
+I need {a new bag/new bag/some new bag}. | Potřebuju novou tašku. | You can count bags, so a. | Tašky spočítat jde, proto a.
+# cu-advice-quiz | quiz | B1 | Countable and uncountable | Advice, news, money: words that trick Czechs | Advice, news, money: slova, která Čechy pletou | Choose the right answer.
+Can you give me ___? | some advice | an advice | some advices | Můžeš mi poradit? | Advice is uncountable: never an advice, never advices. | Advice je nepočitatelné: nikdy an advice ani advices.
+The news ___ good today. | is | are | were | Dnes jsou dobré zprávy. | News ends in -s, but it is singular: the news is. | News končí na -s, ale je to jednotné číslo: the news is.
+All my money ___ in the bank. | is | are | were | Všechny moje peníze jsou v bance. | Czech peníze is plural, English money is singular. | České peníze jsou množné číslo, anglické money jednotné.
+We bought some new ___ for the living room. | furniture | furnitures | a furniture | Koupili jsme do obýváku nový nábytek. | Furniture has no plural. One thing is a piece of furniture. | Furniture nemá množné číslo. Jeden kus = a piece of furniture.
+How much ___ do you have? | luggage | luggages | suitcases | Kolik máte zavazadel? | Much goes with an uncountable noun: luggage. Suitcases need many. | Much patří k nepočitatelnému: luggage. Suitcases chce many.
+They gave us useful ___. | information | informations | an information | Dali nám užitečné informace. | Information has no plural in English. | Information nemá v angličtině množné číslo.
+# cu-piece-gap | gap | A2 | Countable and uncountable | A loaf, a bottle, a piece | Bochník, láhev, kousek | Write one word.
+Can I have a ___ of tea, please? | cup; mug; pot | Můžu dostat šálek čaje, prosím? | You count the cup, not the tea. | Počítáš šálek, ne čaj.
+Two ___ of water, please. (plastic ones, from the fridge) | bottles | Dvě lahve vody, prosím. | You count the bottles: two bottles of water. | Počítáš lahve: two bottles of water.
+I’ll have a ___ of cake. | piece; slice; bit | Dám si kousek dortu. | A piece of works with a lot of words: cake, paper, advice. | A piece of funguje u spousty slov: cake, paper, advice.
+We need a ___ of bread. (a whole one) | loaf | Potřebujeme bochník chleba. | A whole bread is a loaf. | Celý chleba je a loaf.
+She gave me a good ___ of advice. | piece; bit | Dala mi dobrou radu. | One rada = a piece of advice. | Jedna rada = a piece of advice.
+# cu-two-circle | circle | B1 | Countable and uncountable | A paper or paper? Two meanings | A paper, nebo paper? Dva významy | Tap the right words.
+Have you got {some paper/a paper}? I want to draw. | Máš papír? Chci kreslit. | Paper to draw on is a material: uncountable. | Papír na kreslení je materiál: nepočitatelné.
+There’s {a hair/hair} in my soup! | Mám v polévce vlas! | One single hair: a hair. | Jeden jediný vlas: a hair.
+Hurry up, we don’t have {much time/many times}. | Pospěš si, nemáme moc času. | Time you have is uncountable. Many times means mnohokrát. | Čas, který máš, je nepočitatelný. Many times znamená mnohokrát.
+We had {a great time/great time} in Rome. | V Římě jsme si to moc užili. | Have a great time is a fixed phrase with a. | Have a great time je ustálené spojení s a.
+Is there {room/a room} for one more person in the car? | Je v autě místo ještě pro jednoho? | Room without a = space. | Room bez a = místo, prostor.
+She has {a lot of experience/a lot of experiences} with children. She worked in a school for ten years. | Má s dětmi hodně zkušeností. Deset let pracovala ve škole. | What you learn at work: experience, no -s. Experiences are things that happened to you. | Co se naučíš v práci: experience bez -s. Experiences jsou zážitky.
+{Two coffees/Two coffee}, please. | Dvě kávy, prosím. | In a café two coffees = two cups of coffee. | V kavárně two coffees = dva šálky kávy.
+# cu-fix-write | write | B1 | Countable and uncountable | Find and fix: informations, advices | Oprav chyby: informations, advices | One thing is wrong. Write the whole sentence correctly.
+I need some informations about the course. | I need some information about the course. | Potřebuju nějaké informace o tom kurzu. | Information never has -s. | Information nikdy nemá -s.
+We had a terrible weather. | We had terrible weather. | Měli jsme hrozné počasí. | Weather is uncountable: no a. | Weather je nepočitatelné: bez a.
+I’m looking for a new work. | I’m looking for a new job.; I’m looking for new work.; I’m looking for work. | Hledám novou práci. | Work is uncountable. One práce is a job. | Work je nepočitatelné. Jedna práce je a job.
+Where are my money? | Where is my money?; Where’s my money? | Kde jsou moje peníze? | Money is singular: is. | Money je jednotné číslo: is.
+We went on a nice travel to Norway. | We went on a nice trip to Norway. | Byli jsme na hezkém výletě v Norsku. | One cesta is a trip. Travel means travelling in general. | Jedna cesta je a trip. Travel znamená cestování obecně.
+# be-two-circle | circle | B1 | Both, either, neither | Two restaurants: both, either, neither | Dvě restaurace: both, either, neither | There are two of them. Tap the right word.
+{Both/Neither/Either} restaurants are good. You’ll like them. | Obě restaurace jsou dobré. Budou se ti líbit. | Both + plural = the two of them. | Both + množné číslo = obě dvě.
+{Neither/Both/Either} restaurant is open on Monday, so let’s cook. | V pondělí nemá otevřeno ani jedna restaurace, tak něco uvařme. | Neither + singular = not one and not the other. | Neither + jednotné číslo = ani jedna, ani druhá.
+We can go to {either/both/neither} restaurant. You choose one. | Můžeme jít do kterékoli z těch dvou restaurací. Jednu vyber. | Either + singular = one or the other. | Either + jednotné číslo = jedna, nebo druhá.
+“Tea or coffee?” “{Either/Both/Neither}. I don’t mind.” | „Čaj, nebo kávu?“ „Cokoli z toho. Je mi to jedno.“ | I don’t mind = one or the other is fine. | I don’t mind = jedno, nebo druhé, obojí je v pořádku.
+“Tea or coffee?” “{Neither/Both/Either}, thanks. I’ve just had a drink.” | „Čaj, nebo kávu?“ „Ani jedno, díky. Zrovna jsem pil.“ | He doesn’t want tea and he doesn’t want coffee. | Nechce čaj a nechce ani kávu.
+I have two brothers. {Both/Either/Neither} of them live in Prague, so I often go there. | Mám dva bratry. Oba bydlí v Praze, takže tam často jezdím. | He often goes there, so both of them live there. | Často tam jezdí, takže tam bydlí oba.
+# be-of-quiz | quiz | B1 | Both, either, neither | Both of us, neither of them | My oba, ani jeden z nich | Choose the right words.
+___ were tired after the trip. | Both of us | Both us | Us both of | Po té cestě jsme byli oba unavení. | Before us, you and them always say both of. | Před us, you a them vždycky řekni both of.
+I asked two people, but ___ knew the way. | neither of them | none of them | both of them | Zeptal jsem se dvou lidí, ale ani jeden cestu neznal. | Two people = neither. None is for three or more. | Dva lidé = neither. None je pro tři a víc.
+Can ___ of you drive? I only need one person. | either | both | neither | Umí někdo z vás dvou řídit? Potřebuju jen jednoho. | One of the two is enough: either. | Stačí jeden ze dvou: either.
+I like ___ jackets, but I can only buy one. | both | the both | both of | Líbí se mi obě bundy, ale koupit si můžu jen jednu. | Never the both. Both of needs the or these: both of the jackets. | Nikdy the both. Both of potřebuje the nebo these: both of the jackets.
+We have five keys, but ___ of them opens this door. | none | neither | either | Máme pět klíčů, ale žádný z nich tyhle dveře neotevře. | Five keys are more than two: none. | Pět klíčů je víc než dva: none.
+___ my parents work at the hospital. | Both | Both of the | The both | Oba moji rodiče pracují v nemocnici. | Both my parents or both of my parents. Both are correct. | Both my parents, nebo both of my parents. Správně je obojí.
+# be-pair-gap | gap | B1 | Both, either, neither | Both… and, either… or, neither… nor | Jak… tak, buď… nebo, ani… ani | Write one word.
+She speaks both English ___ German. | and | Mluví anglicky i německy. | Both … and. | Both … and.
+We can meet either on Monday ___ on Friday. | or | Můžeme se sejít buď v pondělí, nebo v pátek. | Either … or. | Either … or.
+Neither my mum ___ my dad can swim. | nor | Neumí plavat ani máma, ani táta. | Neither … nor. | Neither … nor.
+The film was ___ funny and sad. | both | Ten film byl vtipný i smutný. | There is and, so both. | Je tam and, proto both.
+You can have ___ soup or salad with the menu. | either | K menu si můžete dát buď polévku, nebo salát. | There is or, so either. | Je tam or, proto either.
+# be-verb-circle | circle | B1 | Both, either, neither | One no is enough | Jeden zápor stačí | Tap the right words.
+Neither of them {called/didn’t call} me. | Ani jeden z nich mi nezavolal. | Neither is already negative, so the verb is positive. | Neither už zápor v sobě má, sloveso je kladné.
+I {don’t like/like} either of these jackets. | Nelíbí se mi ani jedna z těch bund. | Not … either = neither. | Not … either = neither.
+Both of the shops {were/was} closed. | Oba obchody byly zavřené. | Both = two, so a plural verb. | Both = dva, proto množné číslo.
+Neither {answer is/answers are} right. | Ani jedna z těch dvou odpovědí není správná. | Neither + singular noun without of. | Neither bez of + jednotné číslo.
+{Neither of the hotels was/Both of the hotels weren’t} expensive. | Ani jeden z těch dvou hotelů nebyl drahý. | For two negative things say neither of. | Když zápor platí pro oba, řekni neither of.
+Either {day is/days are} fine for me. | Mně se hodí kterýkoli z těch dvou dnů. | Either + singular noun. | Either + jednotné číslo.
+# be-fix-write | write | B1 | Both, either, neither | Find and fix: both, neither | Oprav chyby: both, neither | One thing is wrong. Write the whole sentence correctly.
+Both us like football. | Both of us like football.; We both like football. | Oba máme rádi fotbal. | Before us you need of. | Před us potřebuješ of.
+I like the both pictures. | I like both pictures.; I like both the pictures.; I like both of the pictures. | Líbí se mi oba obrázky. | Never the before both. | Před both nikdy není the.
+Neither of them isn’t ready. | Neither of them is ready.; Neither of them are ready. | Ani jeden z nich není připravený. | One negative word is enough. | Jeden zápor stačí.
+She is either tired and ill. | She is either tired or ill.; She’s either tired or ill. | Je buď unavená, nebo nemocná. | Either goes with or. | K either patří or.
+None of my two sisters lives here. | Neither of my two sisters lives here.; Neither of my two sisters live here. | Ani jedna z mých dvou sester tu nebydlí. | For two people use neither. | Pro dva lidi je neither.

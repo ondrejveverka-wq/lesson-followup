@@ -486,5 +486,29 @@
  "Irregular verbs": {
   "file": "irregular-verbs-worksheet.png",
   "level": "A2 to B1"
+ },
+ "Both, either, neither": {
+  "file": "both-either-neither-worksheet.png",
+  "level": "B1"
+ },
+ "Countable and uncountable": {
+  "file": "countable-and-uncountable-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Must be, might be, can't be": {
+  "file": "must-be-might-be-can-t-be-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Should, ought to, had better": {
+  "file": "should-ought-to-had-better-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Unless, as long as, in case": {
+  "file": "unless-as-long-as-in-case-worksheet.png",
+  "level": "B1"
+ },
+ "Would": {
+  "file": "would-worksheet.png",
+  "level": "B1 to B2"
  }
 }
