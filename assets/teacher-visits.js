@@ -8,7 +8,7 @@
   var css = '#visits{--v-card:#fff;--v-line:#E6E0D2;--v-ink:#0E1A33;--v-muted:#55607A;--v-blue:#1F5FD6;--v-yellow:#F5C842;--v-soft:#E7EFFD;--v-soft2:#FFF1C2;color:var(--v-ink);margin-top:18px;font-family:"DM Sans",Inter,sans-serif}' +
     'html.ecb-night #visits{--v-card:#16244A;--v-line:#2A3A66;--v-ink:#F4F0E4;--v-muted:#B6BfD6;--v-blue:#7AA7FF;--v-soft:#24397A;--v-soft2:#5A4A1C}' +
     '#visits *{box-sizing:border-box}#visits .vtabs{display:inline-flex;gap:4px;background:var(--v-card);border:1px solid var(--v-line);border-radius:999px;padding:4px}' +
-    '#visits .vtabs button{border:0;background:none;color:var(--v-ink);font:700 14px "DM Sans",Inter,sans-serif;border-radius:999px;padding:0 16px;min-height:38px;cursor:pointer}#visits .vtabs button.on{background:var(--v-ink);color:var(--v-card)}' +
+    '#visits .vtabs button{border:0;background:none;color:var(--v-ink);font:700 14px "DM Sans",Inter,sans-serif;border-radius:999px;padding:0 14px;min-height:38px;cursor:pointer}#visits .vtabs button.on{background:var(--v-ink);color:var(--v-card)}' +
     '#visits .vbig{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}#visits .vk{border-radius:20px;padding:16px}' +
     '#visits .vk.a{background:linear-gradient(135deg,#1F5FD6,#3F7FEA);color:#fff}#visits .vk.b{background:linear-gradient(135deg,#F5C842,#FFE08A);color:#0E1A33}' +
     'html body #visits .vk.a *{color:#fff!important;-webkit-text-fill-color:#fff!important}html body #visits .vk.b *{color:#0E1A33!important;-webkit-text-fill-color:#0E1A33!important}' +
@@ -54,18 +54,41 @@
   }
   var date = function (d, o) { return new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', Object.assign({ timeZone: 'UTC' }, o)); };
 
+  var VIEWS = [['today', 'Today'], ['week', '7 days'], ['month', '30 days'], ['all', 'All']];
+  /* the bars: hours for today, days up to a month and a half, then months */
+  function chart(o) {
+    var n = o.days.length;
+    if (view === 'today' && o.hours) return { title: 'Hour by hour', bars: o.hours.visits.map(function (v, h) { return { v: v, f: o.hours.finished[h], tip: h + ':00', label: h % 6 === 0 ? h + 'h' : '' }; }) };
+    if (n > 45) {
+      var months = [], at = {};
+      o.days.forEach(function (d, i) {
+        var k = d.slice(0, 7);
+        if (!at[k]) { at[k] = { v: 0, f: 0, tip: date(d, { month: 'long', year: 'numeric' }), label: date(d, { month: 'short' }) }; months.push(at[k]); }
+        at[k].v += o.visits[i]; at[k].f += o.finished[i];
+      });
+      return { title: 'Month by month', bars: months };
+    }
+    return { title: 'Day by day', bars: o.days.map(function (d, i) {
+      return { v: o.visits[i], f: o.finished[i], tip: date(d, { day: 'numeric', month: 'short' }), label: n <= 7 ? date(d, { weekday: 'short' }) : (n - 1 - i) % 7 === 0 ? date(d, { day: 'numeric' }) : '' };
+    }) };
+  }
+
   function draw() {
     var o = data[view], n = o.days.length, v = sum(o.visits), f = sum(o.finished);
-    var max = Math.max.apply(null, o.visits.concat(o.finished, 1));
-    var note = function (k) { return o.before ? o.before[k] + ' the ' + n + ' days before' : o.days[0] < data.since ? 'since ' + date(data.since, { day: 'numeric', month: 'long' }) + ', when counting started' : 'in the last ' + n + ' days'; };
+    var since = 'since ' + date(data.since, { day: 'numeric', month: 'long' }) + ', when counting started';
+    var note = function (k) {
+      if (view === 'all') return since;
+      if (view === 'today') return o.before ? o.before[k] + ' yesterday' : 'so far';
+      return o.before ? o.before[k] + ' the ' + n + ' days before' : o.days[0] <= data.since ? since : 'in the last ' + n + ' days';
+    };
+    var c = chart(o), max = Math.max.apply(null, c.bars.reduce(function (a, b) { return a.concat(b.v, b.f); }, [1]));
     /* GoatCounter's API leaves screen sizes unnamed and gives them in a fixed order */
     var ORDER = ['Phones', 'Tablets', 'Computer', 'Computer'];
     var sizes = merged(o.sizes.map(function (x, i) { return { name: x.name || ORDER[i] || '', n: x.n }; }), sizeName), all = sum(sizes.map(function (s) { return s[1]; })) || 1;
-    box.innerHTML = '<div class="vtabs" role="group" aria-label="Period"><button type="button" data-view="week"' + (view === 'week' ? ' class="on" aria-pressed="true"' : '') + '>Last 7 days</button><button type="button" data-view="month"' + (view === 'month' ? ' class="on" aria-pressed="true"' : '') + '>Last 30 days</button></div>' +
+    box.innerHTML = '<div class="vtabs" role="group" aria-label="Period">' + VIEWS.filter(function (x) { return data[x[0]]; }).map(function (x) { return '<button type="button" data-view="' + x[0] + '"' + (view === x[0] ? ' class="on" aria-pressed="true"' : '') + '>' + x[1] + '</button>'; }).join('') + '</div>' +
       '<div class="vbig"><div class="vk a"><span>Page visits</span><strong>' + v + '</strong><small>' + note('visits') + '</small></div><div class="vk b"><span>Exercises finished</span><strong>' + f + '</strong><small>' + note('finished') + '</small></div></div>' +
-      '<div class="vcard"><h3>Day by day</h3><div class="vchart' + (n > 7 ? ' long' : '') + '">' + o.days.map(function (d, i) {
-        var label = n <= 7 ? date(d, { weekday: 'short' }) : (n - 1 - i) % 7 === 0 ? date(d, { day: 'numeric' }) : '';
-        return '<div class="vday" title="' + date(d, { day: 'numeric', month: 'short' }) + ': ' + o.visits[i] + ' visits, ' + o.finished[i] + ' finished"><div class="vbars"><i class="v1" style="height:' + (o.visits[i] / max * 100) + '%"></i><i class="v2" style="height:' + (o.finished[i] / max * 100) + '%"></i></div><em>' + label + '</em></div>';
+      '<div class="vcard"><h3>' + c.title + '</h3><div class="vchart' + (c.bars.length > 7 ? ' long' : '') + '">' + c.bars.map(function (b) {
+        return '<div class="vday" title="' + b.tip + ': ' + b.v + ' visits, ' + b.f + ' finished"><div class="vbars"><i class="v1" style="height:' + (b.v / max * 100) + '%"></i><i class="v2" style="height:' + (b.f / max * 100) + '%"></i></div><em>' + b.label + '</em></div>';
       }).join('') + '</div><div class="vleg"><span><i class="v1"></i>visits</span><span><i class="v2"></i>finished exercises</span></div></div>' +
       '<div class="vcols">' + list('Most visited', o.pages.slice(0, 6).map(function (p) { return [pageName(p), p.n]; })) +
       list('Most finished exercises', o.exercises.slice(0, 6).map(function (p) { return [pageName(p), p.n]; }), 'ex') +

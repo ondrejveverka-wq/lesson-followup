@@ -1,6 +1,6 @@
 /* Visit numbers for the site owner's teacher page (31 Dec 2026). Reads GoatCounter's API with a
    read-only key kept as the Worker secret GOATCOUNTER_TOKEN (never in the repository or the site).
-   One answer holds both views, "last 7 days" and "last 30 days", and is kept for 10 minutes. */
+   One answer holds all four views (today, last 7 days, last 30 days, all) and is kept for 10 minutes. */
 const SITE = "https://lessonfollowup.goatcounter.com";
 const SINCE = "2026-12-09"; /* the day counting started */
 const KEEP = 10 * 60 * 1000;
@@ -31,7 +31,7 @@ const keyOf = (path) => {
 };
 
 async function read(env, today) {
-  const first = shift(today, -59), from = first < SINCE ? SINCE : first;
+  const from = SINCE; /* "all" needs every day */
   const end = shift(today, 1) + "T00:00:00Z";
   const paths = [];
   let more = true;
@@ -45,6 +45,7 @@ async function read(env, today) {
   const byDay = paths.map((p) => ({
     key: keyOf(p.path || ""), path: p.path || "", title: p.title || "", done: (p.path || "").startsWith("done/"),
     days: new Map((p.stats || []).map((s) => [s.day, s.daily || 0])),
+    hours: ((p.stats || []).find((s) => s.day === today) || {}).hourly || [],
   }));
   const view = async (n) => {
     const days = [...Array(n)].map((_, i) => shift(today, i - n + 1));
@@ -69,13 +70,17 @@ async function read(env, today) {
     const sizes = await extra("stats/sizes", q);
     const small = (r) => (r.stats || []).map((s) => ({ name: s.name || "", n: s.count || 0 }));
     const total = (a) => a.reduce((x, y) => x + y, 0);
+    /* today is drawn hour by hour */
+    const hours = (rows) => [...Array(24)].map((_, h) => rows.reduce((a, r) => a + (r.hours[h] || 0), 0));
     return {
+      ...(n === 1 ? { hours: { visits: hours(pages), finished: hours(done) } } : {}),
       days, visits: sum(pages, days), finished: sum(done, days),
       before: whole ? { visits: total(sum(pages, prev)), finished: total(sum(done, prev)) } : null,
       pages: top(pages), exercises: top(done), refs: small(refs), sizes: small(sizes),
     };
   };
-  return { at: Date.now(), since: SINCE, week: await view(7), month: await view(30) };
+  const every = Math.round((Date.parse(today) - Date.parse(SINCE)) / 86400000) + 1;
+  return { at: Date.now(), since: SINCE, today: await view(1), week: await view(7), month: await view(30), all: await view(every) };
 }
 
 /* returns [status, body] */
