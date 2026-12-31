@@ -74,3 +74,18 @@ html body a.lf-acct{position:absolute!important}
 html body a.lf-acct{top:11px!important}
 @media(max-width:700px){.top{position:sticky;top:-200px;z-index:5}}
 @media(max-width:560px){html body a.lf-acct{top:13px!important}}
+
+/* 31 Dec 2026: dark mode (device setting or the saved choice), the same navy as the rest of the site */
+html.ecb-night{color-scheme:dark}
+html.ecb-night{--paper:#0E1A33;--paper2:#16264A;--ink:#F2E6CA;--ink2:#D6DEEF;--muted:#B9B3A3;--line:#2C3F68}
+html.ecb-night .top,html.ecb-night .foot{background:#0B1426}
+html.ecb-night .lfm{background:#101C36;border-bottom-color:#2C3F69}
+html.ecb-night .lfm a,html.ecb-night .lfm a:visited{color:#F2E6CA}
+html.ecb-night .lfm a[aria-current="page"]{background:rgba(245,200,66,.2);border-color:#8A7236}
+html.ecb-night .lfczb[aria-pressed="true"]{border-color:#F5C842}
+html.ecb-night blockquote,html.ecb-night .about,html.ecb-night .card,html.ecb-night .toc,html.ecb-night .pb input,html.ecb-night .pp pre{background:#16264A;border-color:#2C3F68}
+html.ecb-night .card:hover{background:#16264A;border-color:#F5C842}
+html.ecb-night .czbtn{background:#16264A;border-color:#F2E6CA}
+html.ecb-night .czbtn:hover,html.ecb-night .czbtn[aria-pressed=true]{background:#F5C842;color:#0E1A33}
+html.ecb-night .czech>b,html.ecb-night .tag,html.ecb-night .btn,html.ecb-night .top .pill,html.ecb-night .pcopy{color:#0E1A33}
+html.ecb-night .try{background:#16264A;border:1.5px solid #2C3F68}

@@ -1264,7 +1264,7 @@ ${secs.join('\n')}
   const hcard = (ic, title, csTitle, text, csText, href) => `<${href ? 'a href="' + href + '"' : 'div'} class="hc"><img class="hci" src="../assets/icons/${ic}.svg" alt="" width="40" height="40"><h3>${title}<span class="cs">${csTitle}</span></h3><p>${text}<span class="cs">${csText}</span></p></${href ? 'a' : 'div'}>`;
   const N_EX = N_FINISH;
   const studentCards = [
-    hcard('cup', 'No login, no ads', 'Bez přihlášení a reklam', 'Open and play. Works on a phone. Dark mode for the evening.', 'Otevřete a hrajte. Funguje v mobilu. Večer tmavý režim.'),
+    hcard('cup', 'No login, no ads', 'Bez přihlášení a reklam', 'Open and play. Works on a phone. Light or dark, like your device.', 'Otevřete a hrajte. Funguje v mobilu. Světlý nebo tmavý podle zařízení.'),
     hcard('quiz', `${N_EX} exercises`, `${N_EX} cvičení`, '15 kinds, A1 to C1, everyday and business English.', '15 druhů, A1 až C1, běžná i business angličtina.', 'index.html'),
     hcard('search', `${TOPIC_COUNT} topics`, `${TOPIC_COUNT} témat`, 'Each one is a short article with exercises to practise it.', 'Každé je krátký článek se cvičeními na procvičení.', 'topics.html'),
     hcard('circle', 'Find your level', 'Zjistěte úroveň', 'A short test that adapts to you. Quick or accurate, A1 to C1.', 'Krátký test, který se vám přizpůsobí. Rychlý nebo přesný, A1 až C1.', 'level.html'),
@@ -1274,6 +1274,8 @@ ${secs.join('\n')}
     hcard('czech', 'Czech help', 'Česká nápověda', 'Czech under the English, on or off. Not every sentence yet.', 'Česky pod angličtinou, zapnete nebo vypnete. Zatím ne každá věta.'),
     hcard('stamp', 'Coffee card and streak', 'Kávová kartička a série', 'A bean for every exercise you finish. Saved in your browser, or everywhere with a free account.', 'Zrnko za každé dokončené cvičení. Ukládá se v prohlížeči, s bezplatným účtem všude.'),
     hcard('restart', 'My words, mistakes', 'Moje slovíčka, chyby', 'Saved words come back in time. Retry what went wrong.', 'Uložená slovíčka se vrátí včas. Zkuste znovu, co se nepovedlo.', 'review.html'),
+    hcard('order', 'Start learning', 'Začněte se učit', 'On many grammar topics: exercises, the explanation, more exercises and two short repeats.', 'U mnoha gramatických témat: cvičení, vysvětlení, další cvičení a dvě krátká opakování.', 'topics.html'),
+    hcard('bean', 'Word Drill', 'Word Drill', 'Ten words a round, checked three ways, until you know them.', 'Deset slov v kole, ověřená třemi způsoby, dokud je neumíte.', 'drill.html'),
     hcard('doc', 'Blog', 'Blog', 'Short answers to questions students ask, with free exercises.', 'Krátké odpovědi na otázky studentů, s bezplatnými cvičeními.', '../blog/index.html'),
   ].join('');
   const teacherCards = [

@@ -2,7 +2,7 @@
    Load it in <head> (no defer) so a saved choice is applied before the page shows.
    How it works: the whole page is turned dark with one colour filter, so every part keeps working,
    including the digital lessons with their own PDF colours. Photos, pictures, video and emoji are
-   turned back, so they keep their real colours. The choice is saved in this browser (lf-theme). */
+   turned back, so they keep their real colours. The choice is saved in this browser (lf-theme); with none saved the page follows the device (below). */
 /* 28 Dec 2026: people who set very large text in their browser get class "bigtext" (CSS at the end of assets/plain.css): banners may wrap, cards stand one per row.
    How: the same letters are measured on the page (the browser enlarges them) and in a canvas (it does not). */
 (function () {
@@ -14,6 +14,22 @@
     s.remove();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', check); else check();
+})();
+/* Light or dark (31 Dec 2026): a choice made with the moon button wins; with no choice the page follows the phone or computer setting,
+   also when that setting changes while the page is open. lfDark() is the one answer; mode.js and brand.js draw the button. */
+(function () {
+  var H = document.documentElement, M = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  window.lfDark = function () {
+    var v = null; try { v = localStorage.getItem('lf-theme'); } catch (e) {}
+    return v === 'dark' || v === 'light' ? v === 'dark' : !!(M && M.matches);
+  };
+  var follow = function () { H.classList.toggle('ecb-night', window.lfDark()); document.dispatchEvent(new Event('lf-theme')); };
+  H.classList.toggle('ecb-night', window.lfDark());
+  if (M) { if (M.addEventListener) M.addEventListener('change', follow); else if (M.addListener) M.addListener(follow); }
+  window.addEventListener('storage', function (e) { if (e.key === 'lf-theme') follow(); });
+  /* printers leave the dark background out, so light text would be invisible on paper: print in the light look */
+  window.addEventListener('beforeprint', function () { H.classList.remove('ecb-night'); });
+  window.addEventListener('afterprint', follow);
 })();
 (function () {
   var KEY = 'lf-theme';
@@ -217,7 +233,4 @@
     };
     if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
   }, true);
-
-  /* the same choice in other open tabs */
-  window.addEventListener('storage', function (e) { if (e.key === KEY) apply(e.newValue === 'dark'); });
 })();
