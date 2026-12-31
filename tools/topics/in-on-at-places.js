@@ -1,5 +1,6 @@
 module.exports = {
   name: 'In, on, at: places', cz: 'In, on, at u míst', grammar: true, section: 'Grammar',
+  match: /^In, on, at: places$/i, /* the road exercises of tools/roads carry the article's name */
   ids: ['inat-basic-circle', 'inat-na-quiz', 'inat-travel-circle', 'inat-point-circle', 'inat-top-gap', 'inat-fix-write'],
   seo: { title: 'In, on, at for places: rules, pictures and exercises', h1: 'In, on, at: places', desc: 'In the room, on the wall, at the bus stop. When to use in, on and at for places, why Czech “na” does not help, exercises and a free worksheet.' },
   intro: 'In means inside something: in the box, in Prague. On means on a surface: on the table, on the wall. At is a point where something happens or where people meet: at the bus stop, at a party.',

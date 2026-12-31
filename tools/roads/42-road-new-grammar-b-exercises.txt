@@ -1,0 +1,354 @@
+# tenses-fix-circle | circle | B1 | All English tenses | Pick the tense | Vyber čas | Tap the right words.
+I {have known/know} her since school. | Znám ji už od školy. | since → present perfect. | since → předpřítomný čas.
+Look at those clouds! It {is going to/does} rain. | Podívej na ty mraky! Bude pršet. | evidence now: going to. | vidíme to teď: going to.
+He {was having/has had} a shower when the phone rang. | Zrovna se sprchoval, když zazvonil telefon. | interrupted action: was having. | přerušený děj: was having.
+By Friday I {will have finished/finish} the report. | Do pátku tu zprávu dopíšu. | finished before a future time. | hotovo před budoucí chvílí.
+My train {leaves/is leave} at six tomorrow. | Zítra mi jede vlak v šest. | a timetable: present simple. | jízdní řád: přítomný prostý.
+# maybe-reply-gap | gap | B2 | Must be, might be, can't be | Short guesses | Krátké odhady | Write must, can’t or might.
+You’ve worked twelve hours. You ___ be exhausted. | must | Pracoval jsi dvanáct hodin. Musíš být vyřízený. | sure that it is true. | jsme si jistí, že ano.
+He ___ be at home. His car has just gone past. | can’t | Doma být nemůže. Zrovna projelo jeho auto. | sure that it is not true. | jsme si jistí, že ne.
+Take your keys. I ___ be out when you get back. | might; may; could | Vezmi si klíče. Možná budu pryč, až se vrátíš. | not sure. | nejisté.
+That ___ be true! She told me the opposite. | can’t | To nemůže být pravda! Mně řekla opak. | impossible. | nemožné.
+I’m not certain, but it ___ be his brother. | might; may; could | Jistě to nevím, ale mohl by to být jeho bratr. | a possibility. | možnost.
+# should-advice-quiz | quiz | B1 | Should, ought to, had better | A friend asks | Kamarád se ptá | Choose the best words.
+“I can’t sleep.” “You ___ drink less coffee.” | should | should to | had better to | Nemůžu spát. Měl bys pít míň kávy. | should + verb. | should + sloveso.
+“The meeting’s in two minutes.” “We’d ___ run.” | better | rather to | best to | Porada je za dvě minuty. Raději poběžme. | we’d better + verb. | we’d better + sloveso.
+“I’ve lost my card.” “You ought ___ ring the bank.” | to | for | of | Ztratil jsem kartu. Měl bys zavolat do banky. | ought to. | ought to.
+“Do I look all right?” “I think you ___ wear a tie.” | shouldn’t | don’t should | should not to | Vypadám dobře? Myslím, že bys neměl nosit kravatu. | shouldn’t + verb. | shouldn’t + sloveso.
+“She’s upset.” “Maybe you should ___ to her.” | talk | to talk | talking | Je rozrušená. Možná bys s ní měl promluvit. | should + bare verb. | should + holý infinitiv.
+# should-regret-write | write | B2 | Should, ought to, had better | Fix the advice | Oprav radu | One thing is wrong. Write the whole sentence correctly.
+You should have saw his face. | You should have seen his face. | To jsi měl vidět jeho výraz. | have + third form. | have + třetí tvar.
+I ought have called you. | I ought to have called you. | Měl jsem ti zavolat. | ought to have. | ought to have.
+You had better to leave now. | You had better leave now.; You’d better leave now. | Raději už jděte. | had better + verb, no to. | had better + sloveso bez to.
+We shouldn’t to stay long. | We shouldn’t stay long.; We should not stay long. | Neměli bychom se zdržovat. | should takes no to. | po should není to.
+Do you think I should to apply? | Do you think I should apply? | Myslíš, že se mám přihlásit? | should apply. | should apply.
+# should-house-circle | circle | B1 | Should, ought to, had better | Around the house | Doma | Tap the right words.
+You {shouldn’t/mustn’t to} leave the window open all night. | Neměl bys nechávat okno otevřené celou noc. | advice: shouldn’t. | rada: shouldn’t.
+We {’d better/’d rather to} switch off the iron. | Raději vypněme žehličku. | ’d better = it is wise. | ’d better = bude rozumné.
+The bread {should/ought} be ready in ten minutes. | Chleba by měl být za deset minut hotový. | should = I expect. | should = čekám to tak.
+Somebody {ought to/ought} feed the cat. | Někdo by měl nakrmit kočku. | ought to + verb. | ought to + sloveso.
+It’s time you {tidied/tidy} your room. | Je načase, abys uklidil. | it’s time + past. | it’s time + minulý tvar.
+# unless-word-quiz | quiz | B1 | Unless, as long as, in case | Which linker? | Která spojka? | Choose the right words.
+___ you hurry, you’ll miss the film. | Unless | As long as | In case | Jestli si nepospíšíš, zmeškáš film. | unless = if you don’t. | unless = pokud ne.
+I don’t mind noise ___ I can close my door. | as long as | unless | in case | Hluk mi nevadí, pokud můžu zavřít dveře. | a condition. | podmínka.
+Put a jumper in your bag ___ it gets cold. | in case | unless | as long as | Dej si do tašky svetr, kdyby se ochladilo. | be ready for it. | buď na to připravený.
+The dog won’t bite ___ you touch its food. | unless | in case | as long as | Pes nekousne, ledaže mu sáhneš na žrádlo. | the one exception. | jediná výjimka.
+You can borrow the book ___ you give it back by June. | provided that | unless | in case | Tu knížku si můžeš půjčit, když ji do června vrátíš. | provided that = only if. | provided that = jen pokud.
+# unless-fix-gap | gap | B1 | Unless, as long as, in case | One little word | Jedno slůvko | Write unless, case or long.
+Don’t open the door ___ you know who it is. | unless | Neotvírej, pokud nevíš, kdo to je. | except if. | ledaže.
+Save the number just in ___. | case | Ulož si to číslo pro všechny případy. | just in case. | just in case.
+As ___ as everyone agrees, we can start. | long | Pokud všichni souhlasí, můžeme začít. | as long as. | as long as.
+I can’t help you ___ you tell me the truth. | unless | Nemůžu ti pomoct, dokud mi neřekneš pravdu. | unless = if you don’t. | unless = dokud ne.
+In ___ of an accident, ring 112. | case | V případě nehody volejte 112. | in case of. | in case of.
+# unless-trip-circle | circle | B1 | Unless, as long as, in case | Before the trip | Před výletem | Tap the right words.
+Charge your phone {in case/unless} there’s no socket on the train. | Nabij si telefon, kdyby ve vlaku nebyla zásuvka. | be ready for it. | připrav se na to.
+We’ll walk {unless/in case} the weather is really bad. | Půjdeme pěšky, pokud nebude opravdu hnusně. | except if. | pokud ne.
+The kids can come {as long as/in case} they behave. | Děti můžou jít, pokud budou hodné. | only if. | jen když.
+Take some food {in case/as long as} the shops are shut. | Vezmi si jídlo pro případ, že bude zavřeno. | a possible problem. | možný problém.
+We won’t get lost {as long as/unless} we follow the river. | Nezabloudíme, pokud půjdeme podél řeky. | condition. | podmínka.
+# count-fix-circle | circle | B1 | Countable and uncountable | Much, many, a | Much, many, a | Tap the right words.
+How {many/much} suitcases have you got? | Kolik máš kufrů? | suitcases can be counted. | kufry lze počítat.
+We haven’t got {much/many} furniture. | Moc nábytku nemáme. | furniture is uncountable. | furniture je nepočitatelné.
+That’s {good/a good} news! | To je dobrá zpráva! | no a before news. | před news není a.
+He gave me {a few/a little} coins. | Dal mi pár mincí. | a few + plural. | a few + množné číslo.
+There’s only {a little/a few} time left. | Zbývá jen trocha času. | a little + uncountable. | a little + nepočitatelné.
+# count-piece-quiz | quiz | B1 | Countable and uncountable | A piece of | Kousek | Choose the right word.
+a ___ of chocolate | bar | loaf | sheet | tabulka čokolády | a bar of chocolate. | a bar = tabulka.
+a ___ of paper | sheet | slice | drop | list papíru | a sheet of paper. | a sheet = list.
+a ___ of glass, broken on the floor | piece | cup | bunch | kousek skla na zemi | a piece of glass. | a piece = kousek.
+a ___ of jam | jar | packet of loaf | bar | sklenice marmelády | a jar of jam. | a jar = zavařovací sklenice.
+a ___ of flowers | bunch | herd | slice | kytice květin | a bunch of flowers. | a bunch = svazek.
+# count-kitchen-gap | gap | B1 | Countable and uncountable | A or some? | A, nebo some? | Write a, an or some.
+I’d like ___ apple. | an | Dal bych si jablko. | one thing, vowel sound. | jedna věc, samohláska.
+We need ___ rice for dinner. | some | K večeři potřebujeme rýži. | rice is uncountable. | rice je nepočitatelné.
+Can you buy ___ cucumber? | a | Koupíš okurku? | one thing. | jedna věc.
+She gave me ___ good advice. | some | Dobře mi poradila. | advice is uncountable. | advice je nepočitatelné.
+It was ___ awful journey. | an | Byla to hrozná cesta. | a journey is countable. | journey je počitatelné.
+# both-pick-quiz | quiz | B1 | Both, either, neither | Two choices | Dvě možnosti | Choose the right words.
+I’ve got two keys, but ___ of them opens the door. | neither | either | both | Mám dva klíče, ale ani jeden neotevře. | not one and not the other. | ani jeden.
+___ Monday or Friday is fine for me. | Either | Neither | Both | Hodí se mi pondělí i pátek. | either… or. | either… or.
+She can ___ sing and dance. | both | either | neither | Umí zpívat i tančit. | both… and. | both… and.
+There are shops on ___ side of the road. | either | both | neither | Obchody jsou po obou stranách silnice. | either side = both sides. | either side = obě strany.
+I liked ___ the food and the service. | both | either | neither | Líbilo se mi jídlo i obsluha. | both… and. | both… and.
+# both-reply-gap | gap | B1 | Both, either, neither | Me neither | Já taky ne | Write both, either or neither.
+“I can’t swim.” “Me ___.” | neither | Neumím plavat. Já taky ne. | me neither. | me neither.
+I’ve seen ___ films, and they’re great. | both | Viděl jsem oba filmy a jsou skvělé. | both + plural. | both + množné číslo.
+He didn’t ring, and he didn’t write ___. | either | Nezavolal a ani nenapsal. | not… either. | po záporu either.
+___ of us knew the answer, so we guessed. | Neither | Ani jeden z nás odpověď nevěděl, tak jsme tipovali. | neither of us. | neither of us.
+Hold the box with ___ hands. | both | Drž krabici oběma rukama. | both hands. | obě ruce.
+# both-fix-write | write | B1 | Both, either, neither | Fix the pair | Oprav dvojici | One thing is wrong. Write the whole sentence correctly.
+Both my brother or my sister are teachers. | Both my brother and my sister are teachers. | Brácha i ségra jsou učitelé. | both… and. | both… and.
+Neither of them didn’t come. | Neither of them came. | Ani jeden nepřišel. | neither is already negative. | neither už je zápor.
+I don’t like neither colour. | I don’t like either colour.; I like neither colour. | Nelíbí se mi ani jedna barva. | one negative is enough. | stačí jeden zápor.
+I want both the two bags. | I want both bags.; I want both of the bags.; I want the two bags. | Chci obě tašky. | both already means two. | both už znamená dva.
+The both girls are tall. | Both girls are tall.; Both of the girls are tall. | Obě holky jsou vysoké. | no the before both. | před both není the.
+# place-fix-circle | circle | B1 | In, on, at: places | Home, work, school | Doma, v práci, ve škole | Tap the right words.
+She isn’t {at/on} work today. | Dnes není v práci. | at work. | at work.
+I saw it {on/in} television. | Viděl jsem to v televizi. | on television. | on television.
+There’s a mistake {on/at} page ten. | Na straně deset je chyba. | on a page. | on a page.
+He’s still {in/on} bed. | Ještě je v posteli. | in bed. | in bed.
+We’ll meet {at/in} the station. | Sejdeme se na nádraží. | a meeting point: at. | místo setkání: at.
+# place-photo-gap | gap | B1 | In, on, at: places | In the picture | Na obrázku | Write in, on or at.
+The man ___ the photo is my grandfather. | in | Muž na fotce je můj děda. | in a photo. | in a photo.
+There’s a spider ___ the ceiling. | on | Na stropě je pavouk. | on a surface. | na povrchu.
+I’ll wait ___ the door. | at | Počkám u dveří. | at = by that point. | at = u toho místa.
+They live ___ a farm. | on | Bydlí na farmě. | on a farm. | on a farm.
+She left the car ___ the car park. | in | Auto nechala na parkovišti. | in a car park. | in a car park.
+# fixed-phrase-quiz | quiz | B1 | In, on, by: fixed phrases | Choose the phrase | Vyber frázi | Choose the right word.
+The shop is closed ___ the moment. | at | in | on | Obchod je teď zavřený. | at the moment. | at the moment.
+I’m calling ___ behalf of Mrs Black. | on | in | by | Volám jménem paní Blackové. | on behalf of. | jménem někoho.
+___ general, people here are friendly. | In | On | At | Obecně jsou tady lidé milí. | in general. | in general.
+She did the job all ___ herself. | by | with | on | Tu práci udělala úplně sama. | by herself = alone. | by herself = sama.
+Are you ___ a diet? | on | in | at | Držíš dietu? | on a diet. | on a diet.
+# fixed-news-gap | gap | B1 | In, on, by: fixed phrases | In the news | Ve zprávách | Write in, on or by.
+The workers are ___ strike. | on | Dělníci stávkují. | on strike. | on strike.
+The number of visitors has risen ___ ten per cent. | by | Počet návštěvníků vzrostl o deset procent. | rise by. | vzrůst o.
+The minister is ___ a meeting. | in | Ministr je na jednání. | in a meeting. | in a meeting.
+The picture was painted ___ a child. | by | Ten obraz namalovalo dítě. | by + who did it. | by + kdo to udělal.
+Prices are ___ the rise. | on | Ceny rostou. | on the rise. | na vzestupu.
+# fixed-fix-write | write | B1 | In, on, by: fixed phrases | Fix the phrase | Oprav frázi | One thing is wrong. Write the whole sentence correctly.
+I go to school with bus. | I go to school by bus. | Do školy jezdím autobusem. | by + transport. | by + dopravní prostředek.
+We walked there by foot. | We walked there on foot.; We walked there. | Šli jsme tam pěšky. | on foot. | on foot.
+She is on a hurry. | She is in a hurry.; She’s in a hurry. | Spěchá. | in a hurry. | in a hurry.
+I did it in purpose. | I did it on purpose. | Udělal jsem to schválně. | on purpose. | on purpose.
+On the end we stayed at home. | In the end we stayed at home. | Nakonec jsme zůstali doma. | in the end = finally. | in the end = nakonec.
+# pvin-story-dialogue | dialogue | B1 | Phrasal verbs: in, out | At the hotel desk | Na recepci hotelu | Complete the conversation.
+Clerk: Would you like to check {in/out}? | Chcete se ubytovat? | check in = arrive. | check in = ubytovat se.
+Guest: Yes. Can I fill {in/out of} the form later? | Ano. Můžu ten formulář vyplnit později? | fill in a form. | fill in = vyplnit.
+Clerk: Of course. When are you checking {out/away}? | Samozřejmě. Kdy se budete odhlašovat? | check out = leave. | check out = odhlásit se.
+Guest: Friday. Can I eat {in/inside of} tonight? | V pátek. Dá se dnes večer najíst tady? | eat in = not go out. | eat in = jíst tady.
+Clerk: Yes, or I can find {out/up} which places are open. | Ano, nebo můžu zjistit, co má otevřeno. | find out = learn. | find out = zjistit.
+# pvin-meaning-circle | circle | B1 | Phrasal verbs: in, out | Which particle? | Která částice? | Tap the right words.
+We’ve run {out/off} of milk. | Došlo nám mléko. | run out of. | run out of = dojít.
+Come {in/on to} and sit down. | Pojď dál a sedni si. | come in = enter. | come in = vejít.
+Watch {out/in}! There’s a step. | Pozor! Je tu schod. | watch out = be careful. | watch out = pozor.
+Don’t leave me {out/off of}. | Nevynechávej mě. | leave out = not include. | leave out = vynechat.
+Please hand {in/into} your work on Monday. | Práci odevzdejte v pondělí. | hand in = give to a teacher. | hand in = odevzdat.
+# pvin-problem-quiz | quiz | B1 | Phrasal verbs: in, out | What does it mean? | Co to znamená? | Choose the meaning.
+“We eat out on Fridays.” means we ___. | go to a restaurant | cook in the garden | skip dinner | V pátek chodíme na jídlo do restaurace. | eat out = in a restaurant. | eat out = v restauraci.
+“Can you sort it out?” means ___. | can you solve it | can you throw it away | can you count it | Dokážete to vyřešit? | sort out = solve. | sort out = vyřešit.
+“The plan turned out well.” means ___. | it ended well | it was cancelled | it started late | Ten plán dopadl dobře. | turn out = end up. | turn out = dopadnout.
+“She dropped out of the course.” means ___. | she stopped before the end | she passed it | she taught it | Kurz nedokončila. | drop out = quit. | drop out = nedokončit.
+“Join in!” means ___. | do it with us | go home | be quiet | Přidej se! | join in = take part. | join in = přidat se.
+# pvin-night-gap | gap | B1 | Phrasal verbs: in, out | A night out | Večer venku | Write in or out.
+Let’s go ___ tonight. | out | Pojďme dnes večer někam. | go out = leave home for fun. | go out = vyrazit ven.
+I’d rather stay ___. | in | Radši zůstanu doma. | stay in = stay at home. | stay in = zůstat doma.
+The concert is sold ___. | out | Koncert je vyprodaný. | sold out. | vyprodáno.
+Can you let the dog ___, please? It’s scratching at the front door from the street. | in | Pustíš psa dovnitř? Škrábe zvenku na dveře. | it is outside: let in. | je venku: let in.
+The lights went ___ during the storm. | out | Při bouřce zhasla světla. | go out = stop shining. | go out = zhasnout.
+# pvin-order | order | B1 | Phrasal verbs: in, out | Word order with in and out | Slovosled s in a out | Put the words in the right order.
+Please fill this form in. | Vyplňte prosím tento formulář. | a noun can go in the middle. | jméno může být uprostřed.
+I’ll find it out for you. | Zjistím vám to. | it goes in the middle. | it patří doprostřed.
+He crossed my name out. | Škrtl moje jméno. | cross out = draw a line through. | cross out = škrtnout.
+Try the shoes out first. | Nejdřív ty boty vyzkoušej. | try out = test. | try out = vyzkoušet.
+Don’t throw the receipt out. | Nevyhazuj účtenku. | throw out. | throw out = vyhodit.
+# pvon-room-dialogue | dialogue | B1 | Phrasal verbs: on, off | Before we leave | Než odejdeme | Complete the conversation.
+Dana: Did you turn {off/out of} the oven? | Vypnul jsi troubu? | turn off = stop a machine. | turn off = vypnout.
+Petr: Yes. Put your coat {on/in}, it’s cold. | Ano. Vezmi si kabát, je zima. | put on = start wearing. | put on = obléct si.
+Dana: Hang {on/off}, where are my keys? | Počkej, kde mám klíče? | hang on = wait. | hang on = počkej.
+Petr: You had them when you took your boots {off/out}. | Měla jsi je, když ses zouvala. | take off = remove. | take off = sundat.
+Dana: Found them. Let’s set {off/up to}. | Mám je. Vyrážíme. | set off = start a journey. | set off = vyrazit.
+# pvon-meet-order | order | B1 | Phrasal verbs: on, off | On and off at work | On a off v práci | Put the words in the right order.
+The match was called off. | Zápas byl zrušen. | call off = cancel. | call off = zrušit.
+Can you try it on? | Můžeš si to vyzkoušet? | it goes between try and on. | it patří mezi try a on.
+The plane took off late. | Letadlo vzlétlo pozdě. | take off = leave the ground. | take off = vzlétnout.
+Please carry on with your work. | Pokračujte prosím v práci. | carry on = continue. | carry on = pokračovat.
+We get on very well. | Vycházíme spolu moc dobře. | get on = have a good relationship. | get on = vycházet.
+# pvon-fix-write | write | B1 | Phrasal verbs: on, off | Fix the verb | Oprav sloveso | One thing is wrong. Write the whole sentence correctly.
+Turn off it, please. | Turn it off, please. | Vypni to, prosím. | a pronoun goes in the middle. | zájmeno patří doprostřed.
+She put off to see the dentist. | She put off seeing the dentist. | Odkládala návštěvu zubaře. | put off + -ing. | put off + -ing.
+We got in the bus at the station. | We got on the bus at the station. | Do autobusu jsme nastoupili na nádraží. | get on a bus. | do autobusu: get on.
+The alarm went on at six and woke me. | The alarm went off at six and woke me. | Budík zazvonil v šest a vzbudil mě. | go off = start ringing. | go off = zazvonit.
+He kept on to talk. | He kept on talking. | Mluvil pořád dál. | keep on + -ing. | keep on + -ing.
+# pvup-news-dialogue | dialogue | B1 | Phrasal verbs: up, down | A hard week | Těžký týden | Complete the conversation.
+Iva: You look tired. Did you stay {up/down} late? | Vypadáš unaveně. Byl jsi dlouho vzhůru? | stay up = not go to bed. | stay up = být vzhůru.
+Radek: My car broke {down/up} on the motorway. | Na dálnici se mi porouchalo auto. | break down = stop working. | break down = porouchat se.
+Iva: Oh no. Did someone pick you {up/down}? | No ne. Vyzvedl tě někdo? | pick up = collect. | pick up = vyzvednout.
+Radek: Yes, but then the garage let me {down/off with}. | Ano, ale pak mě nechal ve štychu servis. | let down = disappoint. | let down = zklamat.
+Iva: Don’t give {up/down}. There’s another one near me. | Nevzdávej to. Blízko mě je další. | give up = stop trying. | give up = vzdát to.
+# pvup-volume-circle | circle | B1 | Phrasal verbs: up, down | Louder or quieter? | Hlasitěji, nebo tišeji? | Tap the right words.
+I can’t hear. Turn it {up/down}. | Neslyším. Dej to hlasitěji. | turn up = louder. | turn up = zesílit.
+The baby’s asleep. Turn it {down/up}. | Miminko spí. Ztlum to. | turn down = quieter. | turn down = ztlumit.
+Sit {down/up} and relax. | Sedni si a odpočiň. | sit down. | sit down.
+Please speak {up/down}, the room is big. | Mluvte prosím hlasitěji, místnost je velká. | speak up = louder. | speak up = mluvit hlasitěji.
+Slow {down/up}! You’re driving too fast. | Zpomal! Jedeš moc rychle. | slow down. | slow down = zpomalit.
+# pvup-plan-gap | gap | B1 | Phrasal verbs: up, down | Sorting it out | Zařizování | Write up or down.
+Can you write ___ the address? | down | Zapíšeš tu adresu? | write down = on paper. | write down = zapsat.
+They’re going to knock the old house ___. | down | Ten starý dům chtějí zbourat. | knock down = destroy. | knock down = zbourat.
+I’ll look the word ___. | up | To slovo si vyhledám. | look up = find in a dictionary. | look up = vyhledat.
+Can you fill ___ the kettle? | up | Naplníš konvici? | fill up = make full. | fill up = naplnit.
+The company is closing ___ in June. | down | Firma v červnu končí. | close down = stop business. | close down = skončit.
+# pvup-life-order | order | B1 | Phrasal verbs: up, down | Growing up | Dospívání | Put the words in the right order.
+I grew up in the mountains. | Vyrostl jsem na horách. | grow up = become adult. | grow up = vyrůst.
+She takes after her mum and never gives up. | Je po mamince a nikdy to nevzdává. | gives up = stops trying. | gives up = vzdává to.
+They turned down my offer. | Moji nabídku odmítli. | turn down = refuse. | turn down = odmítnout.
+Who is going to look after the baby? | Kdo pohlídá miminko? | look after = take care of. | look after = starat se o.
+He made the whole story up. | Celý ten příběh si vymyslel. | make up = invent. | make up = vymyslet.
+# pvaway-home-dialogue | dialogue | B1 | Phrasal verbs: away, back | Coming home | Návrat domů | Complete the conversation.
+Mum: When did you get {back/away from}? | Kdy ses vrátil? | get back = return. | get back = vrátit se.
+Son: An hour ago. I’ve put my things {away/back to}. | Před hodinou. Uklidil jsem si věci. | put away = tidy. | put away = uklidit.
+Mum: Did you throw {away/back} that old bag? | Vyhodil jsi tu starou tašku? | throw away. | throw away = vyhodit.
+Son: No, I want to take it {back/away with} to the shop. | Ne, chci ji vrátit do obchodu. | take back = return goods. | take back = vrátit zboží.
+Mum: Then ring them. They’ll call you {back/again to}. | Tak jim zavolej. Ozvou se ti. | call back. | call back = zavolat zpátky.
+# pvaway-mean-quiz | quiz | B1 | Phrasal verbs: away, back | What happened? | Co se stalo? | Choose the right word.
+The thief ran ___ before the police came. | away | back | along to | Zloděj utekl dřív, než přijela policie. | run away = escape. | run away = utéct.
+I’ll pay you ___ on Friday. | back | away | off to | V pátek ti to vrátím. | pay back money. | pay back = splatit.
+She gave ___ all her old books to the library. | away | back | up to | Všechny staré knížky darovala knihovně. | give away = free. | give away = darovat.
+The smell brought ___ memories of school. | back | away | on | Ta vůně mi připomněla školu. | bring back memories. | bring back = vyvolat.
+Keep ___ from the edge. | away | back of | off of | Drž se dál od kraje. | keep away from. | keep away from = držet se dál.
+# pvaway-note-circle | circle | B1 | Phrasal verbs: away, back | A note on the door | Vzkaz na dveřích | Tap the right words.
+We’re {away/back} until Monday, so please feed the cat. | Jsme pryč do pondělí, nakrmte prosím kočku. | away = not at home. | away = pryč.
+I’ll be {back/away} in ten minutes. | Za deset minut jsem zpátky. | be back = return. | be back = být zpátky.
+Please send the form {back/away from} by Friday. | Formulář prosím pošlete zpět do pátku. | send back = return. | send back = poslat zpátky.
+The noise went {away/back} after a minute. | Ten hluk za minutu zmizel. | go away = disappear. | go away = zmizet.
+Can I write {back/away} tomorrow? | Můžu odepsat zítra? | write back = answer. | write back = odepsat.
+# short-long-write | write | A2 | Short forms | Write it in full | Napiš to celé | Write the sentence with long forms.
+We’re late. | We are late. | Jdeme pozdě. | we’re = we are. | we’re = we are.
+She’s got a cold. | She has got a cold. | Je nachlazená. | ’s got = has got. | ’s got = has got.
+I’d like a tea. | I would like a tea. | Dal bych si čaj. | ’d like = would like. | ’d like = would like.
+They’ve gone home. | They have gone home. | Šli domů. | they’ve = they have. | they’ve = they have.
+He won’t mind. | He will not mind. | Vadit mu to nebude. | won’t = will not. | won’t = will not.
+# short-talk-dialogue | dialogue | B1 | Short forms | Texting a friend | Píšeme kamarádovi | Complete the conversation.
+Lea: {Where’s/Wheres} your car? | Kde máš auto? | where’s = where is. | where’s = where is.
+Vit: {It’s/Its} at the garage. | Je v servisu. | it’s = it is. | it’s = it is.
+Lea: So you {can’t/ca’nt} drive me. | Takže mě nesvezeš. | can’t. | can’t.
+Vit: My brother {could’ve/could of} taken you, but he’s out. | Mohl tě vzít brácha, ale není doma. | could’ve = could have. | could’ve = could have.
+Lea: {Let’s/Lets} take the bus together. | Pojeďme spolu autobusem. | let’s = let us. | let’s = let us.
+# short-neg-circle | circle | A2 | Short forms | Short negatives | Krátké zápory | Tap the right words.
+I {don’t/doesn’t} know. | Nevím. | I don’t. | I don’t.
+She {isn’t/aren’t} ready. | Není připravená. | she isn’t. | she isn’t.
+We {weren’t/wasn’t} there. | Nebyli jsme tam. | we weren’t. | we weren’t.
+You {mustn’t/musn’t} tell him. | Nesmíš mu to říct. | mustn’t keeps the t. | v mustn’t zůstává t.
+I {am not/amn’t} sure. | Nejsem si jistý. | no short form amn’t. | tvar amn’t se nepoužívá.
+# short-meaning-gap | gap | B1 | Short forms | What is ’d? | Co znamená ’d? | Write would or had.
+I’d rather stay. I’d = I ___ | would | Radši zůstanu. | ’d rather = would rather. | ’d rather = would rather.
+You’d better go. You’d = you ___ | had | Raději běž. | ’d better = had better. | ’d better = had better.
+She’d already left. She’d = she ___ | had | Už byla pryč. | + left (third form): had. | + třetí tvar: had.
+He’d love to come. He’d = he ___ | would | Moc rád by přišel. | + love: would. | + love: would.
+We’d seen it before. We’d = we ___ | had | Už jsme to dřív viděli. | + seen: had. | + seen: had.
+# short-fix-circle | circle | B1 | Short forms | Apostrophe or not? | Apostrof, nebo ne? | Tap the right words.
+The dog hurt {its/it’s} paw. | Pes si poranil tlapku. | its = belonging to it. | its = jeho.
+{Who’s/Whose} coming tonight? | Kdo dnes večer přijde? | who’s = who is. | who’s = who is.
+{Your/You’re} phone is ringing. | Zvoní ti telefon. | your = belonging to you. | your = tvůj.
+{They’re/Their} waiting outside. | Čekají venku. | they’re = they are. | they’re = they are.
+I bought two {CDs/CD’s}. | Koupil jsem dvě cédéčka. | a plural needs no apostrophe. | množné číslo nemá apostrof.
+# spell-plural-quiz | quiz | A2 | Spelling rules | Which spelling? | Který pravopis? | Choose the correct spelling.
+one city, two ___ | cities | citys | cityes | jedno město, dvě města | y after a consonant → ies. | y po souhlásce → ies.
+one day, two ___ | days | daies | dayes | jeden den, dva dny | y after a vowel stays. | y po samohlásce zůstává.
+one box, two ___ | boxes | boxs | boxies | jedna krabice, dvě krabice | after x add es. | po x přidej es.
+one knife, two ___ | knives | knifes | knifs | jeden nůž, dva nože | fe → ves. | fe → ves.
+one potato, two ___ | potatoes | potatos | potaties | jedna brambora, dvě brambory | potato takes es. | potato má es.
+# spell-ing-gap | gap | A2 | Spelling rules | Add -ing | Přidej -ing | Write the -ing form of the verb in brackets.
+The bus is ___. (stop) | stopping | Autobus zastavuje. | one vowel + one consonant: double. | jedna samohláska + souhláska: zdvojit.
+We are ___ a film. (make) | making | Točíme film. | drop the e. | e odpadá.
+The old dog is ___ on the step. (lie) | lying | Starý pes leží na schodu. | ie → y. | ie → y.
+She is ___ for the train. (run) | running | Běží na vlak. | run → running. | run → running.
+I’m ___ the door. (open) | opening | Otevírám dveře. | the stress is first: one n. | přízvuk vpředu: jedno n.
+# spell-past-write | write | B1 | Spelling rules | Fix the spelling | Oprav pravopis | One word is wrong. Write the whole sentence correctly.
+We planed the trip in May. | We planned the trip in May. | Výlet jsme naplánovali v květnu. | plan → planned. | plan → planned.
+He carryed my bag. | He carried my bag. | Nesl mi tašku. | y → ied. | y → ied.
+I realy enjoyed it. | I really enjoyed it. | Vážně jsem si to užil. | real + ly. | real + ly.
+It was a beautifull day. | It was a beautiful day. | Byl krásný den. | -ful has one l. | -ful má jedno l.
+She is writting an e-mail. | She is writing an e-mail.; She’s writing an e-mail. | Píše e-mail. | write → writing, one t. | write → writing, jedno t.
+# spell-adj-circle | circle | B1 | Spelling rules | Longer and longer | Delší a delší | Tap the correct spelling.
+Today is {hotter/hoter} than yesterday. | Dnes je tepleji než včera. | hot → hotter. | hot → hotter.
+This is the {easiest/easyest} way. | Tohle je nejsnadnější cesta. | y → iest. | y → iest.
+He drives {carefully/carefuly}. | Jezdí opatrně. | careful + ly = two l. | careful + ly = dvě l.
+The film was {longer/longger} than I expected. | Film byl delší, než jsem čekal. | two consonants: no doubling. | dvě souhlásky: nezdvojuje se.
+She left {happily/happyly}. | Odešla šťastná. | y → ily. | y → ily.
+# spell-ie-order | order | B1 | Spelling rules | Write it in a sentence | Ve větě | Put the words in the right order.
+I received your letter yesterday. | Včera jsem dostal tvůj dopis. | after c: ei. | po c: ei.
+We believe you are right. | Věříme, že máte pravdu. | believe has ie. | believe má ie.
+The neighbours’ garden is huge. | Zahrada sousedů je obrovská. | plural owners: s’. | více majitelů: s’.
+It is necessary to book. | Je nutné si rezervovat. | one c, two s. | jedno c, dvě s.
+Which address did you use? | Kterou adresu jsi použil? | address: two d, two s. | address: dvě d, dvě s.
+# amer-meaning-quiz | quiz | B1 | American and British grammar | Which side of the ocean? | Na které straně oceánu? | Choose the American form.
+British: “Have you eaten yet?” American: “___ yet?” | Did you eat | Have you eat | Do you eaten | Už jsi jedl? | American English often uses the past simple with yet. | Američtina s yet často používá minulý prostý.
+British: “at the weekend”. American: “___ the weekend”. | on | in | by | o víkendu | Americans say on the weekend. | Američané říkají on the weekend.
+British: “I’ve got a car.” American also: “I ___ a car.” | have | am having | has | Mám auto. | I have is very common in the US. | I have je v USA velmi běžné.
+British: “She has got much better.” American: “She has ___ much better.” | gotten | got up | getting | Hodně se zlepšila. | gotten is American for got. | gotten je americké got.
+British: “Write to me.” American: “Write ___.” | me | for me | at me | Napiš mi. | Americans can drop to. | Američané to vynechávají.
+# amer-dialogue | dialogue | B1 | American and British grammar | A call from Boston | Hovor z Bostonu | Complete the conversation.
+Ann: I {just got/just get} home. | Zrovna jsem přišla domů. | American: past simple with just. | americky: minulý prostý s just.
+Ben: Did you {have/had} dinner already? | Už jsi večeřela? | did + first form. | did + první tvar.
+Ann: No. I’ll take {a/the} shower first. | Ne. Nejdřív se osprchuju. | Americans take a shower. | Američané: take a shower.
+Ben: Call me {on/in} the weekend, then. | Tak mi zavolej o víkendu. | on the weekend (US). | on the weekend (USA).
+Ann: Sure. It’s ten {after/past of} six here. | Jasně. Tady je šest deset. | American: ten after six. | americky: ten after six.
+# amer-british-write | write | B2 | American and British grammar | Make it British | Udělej to britsky | Rewrite the American sentence the British way.
+Did you see my keys? I can’t find them. | Have you seen my keys? I can’t find them. | Neviděl jsi moje klíče? Nemůžu je najít. | a result now: present perfect. | výsledek teď: předpřítomný čas.
+The elevator is broken again. | The lift is broken again. | Výtah je zase rozbitý. | British: lift. | britsky: lift.
+The store is open Monday through Friday. | The shop is open from Monday to Friday.; The shop is open Monday to Friday. | Obchod je otevřený od pondělí do pátku. | shop, from… to. | shop, from… to.
+I’ve gotten used to it. | I’ve got used to it.; I have got used to it. | Už jsem si na to zvykl. | got, not gotten. | got, ne gotten.
+My family is on vacation. | My family are on holiday.; My family is on holiday. | Moje rodina je na dovolené. | holiday is British. | holiday je britsky.
+# amer-circle | circle | B1 | American and British grammar | Both are right, but where? | Obojí je správně, ale kde? | Tap the American choice.
+I’d like {a half/half a} hour. | Chtěl bych půl hodiny. | a half hour is American. | a half hour je americké.
+The team {is/are} playing well. | Tým hraje dobře. | Americans treat a team as one. | v USA je tým jedno číslo.
+She {dreamed/dreamt} about the sea. | Snila o moři. | dreamed is usual in the US. | v USA obvykle dreamed.
+Let’s go {see/to seeing} a movie. | Pojďme do kina. | American: go see. | americky: go see.
+It’s different {than/as} before. | Je to jiné než dřív. | different than is American. | different than je americké.
+# would-wish-dialogue | dialogue | B1 | Would | A lottery dream | Sen o výhře | Complete the conversation.
+Nik: What {would/will} you do with a million? | Co bys udělal s milionem? | imagined: would. | představa: would.
+Pam: I’d {travel/to travel} for a year. | Rok bych cestoval. | would + verb. | would + sloveso.
+Nik: {Would/Do} you give up your job? | Dal bys výpověď? | would you…? | would you…?
+Pam: No, I {wouldn’t/don’t would}. I like it. | Ne, nedal. Baví mě. | wouldn’t = would not. | wouldn’t = would not.
+Nik: {Would/Will} you like to buy me a car, then? | Tak nechtěl bys mi koupit auto? | would you like to = a polite wish. | would you like to = zdvořilé přání.
+# would-request-order | order | B1 | Would | Polite with would | Zdvořile s would | Put the words in the right order.
+Would you mind waiting a moment? | Nevadilo by vám chvilku počkat? | would you mind + -ing. | would you mind + -ing.
+I would rather not say. | Radši to neřeknu. | would rather + verb. | would rather + sloveso.
+It would be a pity to miss it. | Byla by škoda o to přijít. | would be + noun. | would be + jméno.
+Would anyone like more bread? | Chce ještě někdo chleba? | would like = want. | would like = chtít.
+That would be lovely, thank you. | To by bylo moc hezké, děkuju. | a polite yes. | zdvořilé ano.
+# would-habit-quiz | quiz | B2 | Would | Grandpa’s summers | Dědova léta | Choose the right words.
+Every morning Grandpa ___ and milk the goat. | would get up | would have got up | will get up | Každé ráno děda vstával a podojil kozu. | would = a past habit. | would = dřívější zvyk.
+He ___ a beard in those days. | used to have | would have | would to have | Tenkrát nosil vousy. | a past state: used to, not would. | stav v minulosti: used to, ne would.
+We asked, but the old gate ___ open. | wouldn’t | won’t | didn’t would | Zkoušeli jsme to, ale stará branka se nechtěla otevřít. | wouldn’t = refused to. | wouldn’t = nechtěla.
+He said he ___ teach me to fish. | would | will have | would to | Řekl, že mě naučí chytat ryby. | will → would after said. | po said se z will stává would.
+If he were here, he ___ at this. | would laugh | will laugh | laughed would | Kdyby tu byl, smál by se tomu. | imagined now: would + verb. | představa: would + sloveso.
+# would-imagine-gap | gap | B1 | Would | Would or would have? | Would, nebo would have? | Write the verb with would.
+I ___ you if I had your number. (ring) | would ring; ’d ring; 'd ring | Zavolal bych ti, kdybych měl tvoje číslo. | a present condition: would + verb. | podmínka teď: would + sloveso.
+I ___ you if I had had your number. (ring) | would have rung; ’d have rung; 'd have rung | Byl bych ti zavolal, kdybych byl měl tvoje číslo. | a past condition: would have + participle. | minulá podmínka: would have + příčestí.
+In your place I ___ the doctor. (see) | would see; ’d see; 'd see | Na tvém místě bych šel k doktorovi. | advice: I would. | rada: I would.
+She promised she ___ late. (not, be) | wouldn’t be; would not be; wouldn't be | Slíbila, že nepřijde pozdě. | will not → would not. | will not → would not.
+___ you help me with this bag? (please) | Would | Pomohl byste mi prosím s tou taškou? | a polite request. | zdvořilá prosba.
+# would-fix-circle | circle | B1 | Would | Would in the right place | Would na správném místě | Tap the right words.
+If I {had/would have} more time, I’d learn Italian. | Kdybych měl víc času, učil bych se italsky. | no would after if. | po if není would.
+I’d {like/liking} a window seat. | Chtěl bych místo u okna. | would like + noun. | would like + jméno.
+When I was small, I {would/will} hide under the table. | Jako malý jsem se schovával pod stůl. | a past habit: would. | dřívější zvyk: would.
+I wish you {would/will} listen. | Kéž bys poslouchal. | wish + would. | wish + would.
+It’s nine. Dad {will/would have} be at work now. | Je devět. Táta teď bude v práci. | a guess about now: will. | odhad o přítomnosti: will.
+# amer-words-gap | gap | B1 | American and British grammar | The British form | Britský tvar | Write the British form of the verb.
+I’ve ___ a new phone. (American: gotten) | got | Mám nový telefon, pořídil jsem si ho. | British: got. | britsky: got.
+He ___ the answer. (American: spelled) | spelt; spelled | Tu odpověď vyhláskoval. | British: spelt or spelled. | britsky: spelt i spelled.
+The milk has ___. (American: spoiled) | spoilt; spoiled; gone off | Mléko se zkazilo. | British: spoilt or spoiled. | britsky: spoilt i spoiled.
+She ___ from the ladder. (American: leaped) | leapt; leaped; jumped | Seskočila ze žebříku. | British: often leapt. | britsky často leapt.
+We ___ our lesson. (American: learned) | learnt; learned | Naučili jsme se lekci. | British: learnt or learned. | britsky: learnt i learned.
+# pvon-screen-circle | circle | B1 | Phrasal verbs: on, off | Buttons and screens | Tlačítka a obrazovky | Tap the right words.
+Switch {off/out of} your phone in the cinema. | V kině si vypni telefon. | switch off = stop a device. | switch off = vypnout.
+Log {on/in to} to the computer with your name. | Přihlas se na počítači svým jménem. | log on = sign in. | log on = přihlásit se.
+Put the kettle {on/up to}, please. | Postav prosím vodu. | put the kettle on. | put the kettle on = postavit vodu.
+The heating comes {on/to} at six. | Topení se zapíná v šest. | come on = start working. | come on = zapnout se.
+Don’t leave the engine running; switch it {off/away}. | Nenechávej běžet motor, vypni ho. | switch it off. | switch it off = vypni ho.
+# pvon-day-gap | gap | B1 | Phrasal verbs: on, off | A busy week | Nabitý týden | Write on or off.
+I’m taking Friday ___. | off | V pátek si beru volno. | take a day off. | take a day off = vzít si volno.
+The boring meeting dragged ___ all afternoon. | on | Nudná porada se vlekla celé odpoledne. | drag on = last too long. | drag on = vléct se.
+She told him ___ for being late. | off | Vyhubovala mu, že přišel pozdě. | tell off = speak angrily. | tell off = vynadat.
+What’s going ___ in the street? | on | Co se to na ulici děje? | go on = happen. | go on = dít se.
+The smell of the fish put me ___. | off | Zápach ryby mě odradil. | put somebody off. | put off = odradit.
+# pvup-home-circle | circle | B1 | Phrasal verbs: up, down | Tidy up | Uklízíme | Tap the right words.
+Can you wash {up/down} after dinner? | Umyješ po večeři nádobí? | wash up = wash the dishes. | wash up = umýt nádobí.
+Please tidy {up/down} your desk. | Ukliď si prosím stůl. | tidy up = make neat. | tidy up = uklidit.
+He cut {down/up to} on sugar. | Omezil cukr. | cut down on = use less. | cut down on = omezit.
+We’ve used {up/down} all the eggs. | Spotřebovali jsme všechna vejce. | use up = finish. | use up = spotřebovat.
+The fire has burnt {down/up to} to ashes. | Oheň dohořel na popel. | burn down = get smaller, or destroy. | burn down = dohořet, shořet.
+# pvaway-things-gap | gap | B1 | Phrasal verbs: away, back | Away or back | Pryč, nebo zpátky | Write away or back.
+Take these plates ___ to the kitchen: they came from there. | back | Odnes ty talíře zpátky do kuchyně. | return them. | vrátit je.
+The wind blew my hat ___. | away | Vítr mi odfoukl klobouk. | blow away. | blow away = odfouknout.
+I left my bag at school, so I went ___ to get it. | back | Zapomněl jsem tašku ve škole, tak jsem se pro ni vrátil. | go back = return. | go back = vrátit se.
+Put the milk ___ in the fridge when you’ve used it. | back | Až mléko použiješ, dej ho zpátky do lednice. | put back = in its place. | put back = vrátit na místo.
+The boy threw the core ___ in the bin. | away | Kluk vyhodil ohryzek do koše. | throw away. | throw away = vyhodit.
+# pvaway-reply-order | order | B1 | Phrasal verbs: away, back | Answering people | Odpovídáme | Put the words in the right order.
+I’ll get back to you tomorrow. | Zítra se vám ozvu. | get back to = answer later. | get back to = ozvat se.
+Don’t answer back to your mother. | Neodmlouvej mamince. | answer back = reply rudely. | answer back = odmlouvat.
+She walked away without a word. | Beze slova odešla. | walk away = leave. | walk away = odejít.
+Can I have my pen back? | Můžeš mi vrátit propisku? | have something back. | have back = dostat zpátky.
+They moved away last year. | Loni se odstěhovali. | move away = go to live elsewhere. | move away = odstěhovat se.

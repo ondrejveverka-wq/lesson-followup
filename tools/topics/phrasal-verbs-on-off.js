@@ -1,5 +1,6 @@
 module.exports = {
   name: 'Phrasal verbs: on, off', cz: 'Frázová slovesa s on a off', grammar: true, section: 'Grammar',
+  match: /^Phrasal verbs: on, off$/i, /* the road exercises of tools/roads carry the article's name */
   ids: ['pvof-switch-circle', 'pvof-event-quiz', 'pvof-off-gap', 'pvof-two-circle', 'pvof-fix-write'],
   seo: { title: 'Phrasal verbs with on and off: meaning, Czech, exercises', h1: 'Phrasal verbs: on, off', desc: 'Turn on, put off, call off, carry on, get on with. Phrasal verbs with on and off in charts with Czech, example sentences, exercises and a free worksheet.' },
   intro: 'On often means that something works or continues: turn on, carry on. Off often means the opposite, or away: turn off, call off, set off. The same pair is used for clothes: put on, take off.',
