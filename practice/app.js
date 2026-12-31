@@ -1643,10 +1643,11 @@ const HOWTO = {
   spell: ['Press Listen. Write the letters or numbers you hear, then press Check. You can listen again, slower, or with another voice.', 'Stiskni Listen (Poslouchej). Napiš písmena nebo čísla, která slyšíš, a stiskni Check (Zkontrolovat). Můžeš si to pustit znovu, pomaleji nebo jiným hlasem.'],
   memory: ['Turn over two cards at a time and find the pairs that belong together.', 'Otáčej vždy dvě karty a najdi dvojice, které k sobě patří.'],
   story: ['Read the story. Tap any word you don’t know: you get the meaning in English. At the end, answer the questions and tell your teacher what you think.', 'Přečti si příběh. Klepni na slovo, které neznáš: uvidíš jeho význam v angličtině. Na konci odpověz na otázky a napiš učiteli, co si o příběhu myslíš.'],
+  exam: ['Read the text and answer the questions under it. Tap a word you don’t know. Press Check my answers, then Finish.', 'Přečti si text a odpověz na otázky pod ním. Klepni na slovo, které neznáš. Stiskni Check my answers (Zkontrolovat) a potom Finish (Dokončit).'],
   match: ['Tap a tile, then tap the tile that goes with it. Find all the pairs.', 'Klepni na kartičku a pak na tu, která k ní patří. Najdi všechny dvojice.'],
 };
 function howtoLine(ex) {
-  const h = HOWTO[ex.type];
+  const h = HOWTO[ex.exam ? 'exam' : ex.type];
   if (!h) return null;
   const box = el('div', 'howto');
   const en = el('p', 'howto-en');
@@ -1788,7 +1789,7 @@ function startPlayer() {
   if (ex.instructions) {
     /* 24 Dec 2026: leave out sentences the "How to play" box already says, and keyboard tips on a phone */
     const W = (t) => new Set(String(t).toLowerCase().replace(/[^a-z\s]/g, ' ').split(/\s+/).filter((w) => w.length > 3));
-    const hw = how && HOWTO[ex.type] ? W(HOWTO[ex.type][0]) : new Set();
+    const hw = how && HOWTO[ex.exam ? 'exam' : ex.type] ? W(HOWTO[ex.exam ? 'exam' : ex.type][0]) : new Set();
     const touch = window.matchMedia && matchMedia('(pointer:coarse)').matches;
     const keep = ex.instructions.split(/(?<=[.!?])\s+/).filter((sn) => {
       if (touch && /press space|arrow keys|keyboard/i.test(sn)) return false;
@@ -2068,8 +2069,8 @@ function startPlayer() {
         } else if (!hwBad) {
         /* one click: straight to Ondřej's inbox (Web3Forms, no login; the key is public by design) */
         const me = el('details', 'send sendme');
-        me.append(el('summary', '', ex.type === 'story' ? 'Send my answers and words to Ondřej' : 'Send my score to Ondřej'));
-        if (ex.type === 'story') me.open = true; /* the opinion text is written for the teacher, so the send box is open */
+        me.append(el('summary', '', ex.type === 'story' && !ex.exam ? 'Send my answers and words to Ondřej' : 'Send my score to Ondřej'));
+        if (ex.type === 'story' && !ex.exam) me.open = true; /* the opinion text is written for the teacher, so the send box is open */
         const mn = el('input'); Object.assign(mn, { type: 'text', placeholder: 'Your surname', autocomplete: 'name' });
         try { mn.value = localStorage.getItem('lf-name') || ''; } catch (e) {}
         const mm = el('input'); Object.assign(mm, { type: 'text', placeholder: 'A message (optional)' });
@@ -2181,9 +2182,9 @@ function startPlayer() {
     },
   };
   const started = Date.now();
-  const vb = vocabBox(ex);
+  const vb = ex.exam ? null : vocabBox(ex);
   if (vb) ps.insertBefore(vb, bar);
-  if (!bph && !(ex.items || []).some((i) => i.img)) {
+  if (!ex.exam && !bph && !(ex.items || []).some((i) => i.img)) {
     const ics = (ex.icons && ex.icons.length ? ex.icons : [ex.icon]).filter(Boolean);
     if (ics.length) { const strip = el('div', 'iconstrip'); ics.forEach((f) => strip.append(Object.assign(el('img'), { src: picSrc(f), alt: '' }))); ps.insertBefore(strip, bar); }
   }
