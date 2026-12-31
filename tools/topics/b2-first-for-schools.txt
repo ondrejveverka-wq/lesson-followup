@@ -27,6 +27,13 @@ src: Cambridge English, Cambridge Dictionary, Cambridge Grammar
 The reading paper has 7 parts and 52 questions in 1 hour 15 minutes. ~ Čtení má 7 částí a 52 otázek na hodinu a čtvrt.
 Want more? The adult tasks work the same way: [[topic:b2-first-exam-practice|B2 First exam practice]]. ~ Chceš víc? Dospělá verze funguje stejně.
 
+## Listening, part by part || Poslech část po části
+| Part | What you do | Try it
+| **1** | eight short recordings ~ osm krátkých nahrávek | [[b2s-l1-short|Eight short recordings]]
+| **2** | complete sentences ~ doplň věty | [[b2s-l2-radio|School radio]]
+| **3** | match five speakers ~ přiřaď pět mluvčích | [[b2s-l3-jobs|First jobs]]
+| **4** | an interview ~ rozhovor | [[b2s-l4-author|A young writer]]
+In the exam you hear everything twice. Read the questions before the recording starts. ~ U zkoušky slyšíš všechno dvakrát. Otázky si přečti dřív, než nahrávka začne.
 ! My teacher didn’t let me to go. → My teacher didn’t let me go. ~ Let bez to.
 ! I suggested him to practise. → I suggested that he should practise. ~ Po suggest ne osoba + to.
 ! It’s worth to try. → It’s worth trying. ~ Worth + -ing.
