@@ -1312,55 +1312,8 @@ ${secs.join('\n')}
   W('practice/topics.html', page);
 }
 
-/* ---------- 3d. practice/how-it-works.html: what the site does, for students and teachers (23 Dec 2026) ---------- */
-{
-  const TOPIC_COUNT = [...keepH].filter((f) => /^topic-/.test(f)).length;
-  const url = SITE + '/practice/how-it-works.html', title = 'How Lesson Follow Up works: free English exercises for students and teachers', desc = `Free interactive English exercises from A1 to C1, with Czech help, a level test and a coffee card for your streak. Teachers send exercises as links or QR codes and give homework. No login for students.`;
-  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'How Lesson Follow Up works', description: desc, url, inLanguage: 'en', author: AUTHOR, publisher: PUB }, crumbs([['Practice', SITE + '/practice/index.html'], ['How the website works', url]])] };
-  const hcard = (ic, title, csTitle, text, csText, href) => `<${href ? 'a href="' + href + '"' : 'div'} class="hc"><img class="hci" src="../assets/icons/${ic}.svg" alt="" width="40" height="40"><h3>${title}<span class="cs">${csTitle}</span></h3><p>${text}<span class="cs">${csText}</span></p></${href ? 'a' : 'div'}>`;
-  const N_EX = N_FINISH;
-  const studentCards = [
-    hcard('cup', 'No login, no ads', 'Bez přihlášení a reklam', 'Open and play. Works on a phone. Light or dark, like your device.', 'Otevřete a hrajte. Funguje v mobilu. Světlý nebo tmavý podle zařízení.'),
-    hcard('quiz', `${N_EX} exercises`, `${N_EX} cvičení`, '15 kinds, A1 to C1, everyday and business English.', '15 druhů, A1 až C1, běžná i business angličtina.', 'index.html'),
-    hcard('search', `${TOPIC_COUNT} topics`, `${TOPIC_COUNT} témat`, 'Each one is a short article with exercises to practise it.', 'Každé je krátký článek se cvičeními na procvičení.', 'topics.html'),
-    hcard('circle', 'Find your level', 'Zjistěte úroveň', 'A short test that adapts to you. Quick or accurate, A1 to C1.', 'Krátký test, který se vám přizpůsobí. Rychlý nebo přesný, A1 až C1.', 'level.html'),
-    hcard('tablet', `${DIG.length} whole lessons`, `${DIG.length} celých lekcí`, 'Look like the PDF, but you click, drag and listen.', 'Vypadají jako PDF, ale klikáte, přetahujete a posloucháte.', '../digital/index.html'),
-    hcard('book', 'Stories and listening', 'Příběhy a poslech', 'Tap a word to see its meaning. Recordings from easy to hard.', 'Klepněte na slovo a uvidíte význam. Nahrávky od lehkých po těžké.'),
-    hcard('abc', 'Spelling and speaking', 'Pravopis a mluvení', 'Write what you hear: words, numbers, licence plates. Answer out loud.', 'Pište, co slyšíte: slova, čísla, SPZ. Odpovídejte nahlas.'),
-    hcard('czech', 'Czech help', 'Česká nápověda', 'Czech under the English, on or off. Not every sentence yet.', 'Česky pod angličtinou, zapnete nebo vypnete. Zatím ne každá věta.'),
-    hcard('stamp', 'Coffee card and streak', 'Kávová kartička a série', 'A bean for every exercise you finish. Saved in your browser, or everywhere with a free account.', 'Zrnko za každé dokončené cvičení. Ukládá se v prohlížeči, s bezplatným účtem všude.'),
-    hcard('restart', 'My words, mistakes', 'Moje slovíčka, chyby', 'Saved words come back in time. Retry what went wrong.', 'Uložená slovíčka se vrátí včas. Zkuste znovu, co se nepovedlo.', 'review.html'),
-    hcard('order', 'Start learning', 'Začněte se učit', 'On many grammar topics: exercises, the explanation, more exercises and two short repeats.', 'U mnoha gramatických témat: cvičení, vysvětlení, další cvičení a dvě krátká opakování.', 'topics.html'),
-    hcard('bean', 'Word Drill', 'Word Drill', 'Ten words a round, checked three ways, until you know them.', 'Deset slov v kole, ověřená třemi způsoby, dokud je neumíte.', 'drill.html'),
-    hcard('doc', 'Blog', 'Blog', 'Short answers to questions students ask, with free exercises.', 'Krátké odpovědi na otázky studentů, s bezplatnými cvičeními.', '../blog/index.html'),
-  ].join('');
-  const teacherCards = [
-    hcard('share', 'Send an exercise', 'Pošlete cvičení', 'Every exercise has a link and a QR code. "Present" for the projector, or print it.', 'Každé cvičení má odkaz a QR kód. „Present“ pro projektor, nebo vytiskněte.'),
-    hcard('playlist', 'Playlist for a goal', 'Playlist k cíli', 'Type what a student needs, tick exercises, send one link.', 'Napište, co student potřebuje, zaškrtněte cvičení, pošlete jeden odkaz.', 'playlist.html'),
-    hcard('teacher', 'Give homework', 'Zadejte úkol', 'Students and groups, who did it and when, mistakes per exercise, Excel export. Free Google login.', 'Studenti a skupiny, kdo to udělal a kdy, chyby u cvičení, export do Excelu. Bezplatné přihlášení přes Google.', '../teacher.html'),
-    hcard('dice', 'Play Together', 'Hrajte spolu', 'Coffee table: a class game on phones with a leaderboard. Or a race, everyone at their own pace.', 'U kávového stolu: třídní hra v mobilech s žebříčkem. Nebo závod, každý svým tempem.'),
-    hcard('send', 'Share a lesson', 'Sdílejte lekci', '"Share with students" in any digital lesson sends you the results.', '„Share with students“ v každé digitální lekci vám pošle výsledky.'),
-    hcard('parcel', 'Lesson packs', 'Balíčky lekcí', 'Printable lessons in the Etsy shop.', 'Tisknutelné lekce v obchodě na Etsy.', 'https://www.etsy.com/shop/ESLCoffeeBreak'),
-    hcard('create', 'Made for you', 'Na zakázku', 'Tell me the problem and I make an activity or a lesson.', 'Řekněte mi problém a udělám aktivitu nebo lekci.', 'create.html'),
-  ].join('');
-  const page = allPage
-    .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld }))
-    .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap allex"><p><a href="index.html">← Practice</a> · <a href="topics.html">Topics</a></p><h1>How the website works<span class="cs">Jak web funguje</span></h1><button type="button" class="czbtn" id="czbtn" aria-pressed="false">Czech help: <b>off</b></button>
-<p>Lesson Follow Up is a free website with short English exercises and whole digital lessons, made by <b>Ondřej Veverka</b>, an English teacher, from the lessons he teaches every week. There are ${N_FINISH} exercises and ${DIG.length} digital lessons, from A1 (beginner) to C1 (advanced).<span class="cs">Lesson Follow Up je bezplatný web s krátkými cvičeními z angličtiny a celými digitálními lekcemi. Vytvořil ho <b>Ondřej Veverka</b>, učitel angličtiny, z hodin, které učí každý týden. Je tu ${N_FINISH} cvičení a ${DIG.length} digitálních lekcí od A1 (začátečník) po C1 (pokročilý).</span></p>
-<h2>Take the tour<span class="cs">Projděte si prohlídku</span></h2>
-<div class="tour"><iframe src="../start/index.html?lang=en" title="Animated tour of Lesson Follow Up" loading="lazy" allow="fullscreen"></iframe></div>
-<p class="tourn">A short tour in English or Czech: everything the site offers for students and teachers. Use the big arrows, the play button or swipe. <a href="../start/index.html">Open it full page</a>.<span class="cs">Krátká prohlídka v angličtině nebo češtině: vše, co web nabízí studentům a učitelům. Použijte velké šipky, tlačítko přehrát, nebo přejeďte prstem. <a href="../start/index.html?lang=cz">Otevřít na celou stránku</a>.</span></p>
-<style>.tour{margin:14px 0 6px;border-radius:14px;overflow:hidden;background:#0B1426;aspect-ratio:16/9;box-shadow:0 14px 36px -18px rgba(14,26,51,.6)}.tour iframe{display:block;width:100%;height:100%;border:0}.tourn{font-size:14px;opacity:.75}@media (max-width:640px){.tour{aspect-ratio:3/4.4}}.cs{display:none}html.cz-on .cs{display:block;margin-top:4px;padding-left:10px;border-left:3px solid #F5C842;color:#4C5B78;font-size:.93em;font-weight:400}html.cz-on .cs b{font-weight:700}.allex h1 .cs{font-size:18px;font-family:'DM Sans',sans-serif;margin-top:6px}.allex h2 .cs{font-size:16px;font-family:'DM Sans',sans-serif;margin-top:2px}.czbtn{display:inline-flex;gap:8px;margin:6px 0 4px;background:#fff;color:#0E1A33;border:1.5px solid #0E1A33;border-radius:999px;padding:7px 15px;font:700 15px 'DM Sans',sans-serif;cursor:pointer}.czbtn[aria-pressed=true]{background:#F5C842}.hcs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 8px}.hc,.hc:visited{display:block;background:#fff;border:2px solid #E5D9B8;border-radius:16px;padding:14px 14px 12px;color:#0E1A33;text-decoration:none}a.hc:hover{border-color:#F5C842;transform:translateY(-2px)}.hc{transition:transform .15s,border-color .15s}.hci{display:block;width:40px;height:40px;margin-bottom:8px}.allex .hc h3{font:700 18px/1.2 Gelasio,Georgia,serif;margin:0 0 4px}.hc p{margin:0;font-size:15px;line-height:1.35;color:#4C5B78}html.cz-on .hc .cs{font-size:14px;margin-top:6px}@media (min-width:760px){.hcs{grid-template-columns:repeat(3,1fr)}}@media (max-width:380px){.hc{padding:12px 10px}.allex .hc h3{font-size:16px}.hc p{font-size:14px}}.allex{overflow-wrap:anywhere}</style><script>(function(){var h=document.documentElement,b=document.getElementById('czbtn'),f=document.querySelector('.tour iframe');try{if(localStorage.getItem('lf-cz')==='1')h.classList.add('cz-on')}catch(e){}function paint(){var on=h.classList.contains('cz-on');b.setAttribute('aria-pressed',on);b.querySelector('b').textContent=on?'on':'off';var s=f.getAttribute('src').replace(/lang=(en|cz)/,'lang='+(on?'cz':'en'));if(s!==f.getAttribute('src'))f.setAttribute('src',s)}b.onclick=function(){var on=!h.classList.contains('cz-on');h.classList.toggle('cz-on',on);try{localStorage.setItem('lf-cz',on?'1':'0')}catch(e){}paint()};paint()})()</script>
-<h2>For students<span class="cs">Pro studenty</span></h2>
-<div class="hcs">${studentCards}</div>
-<h2 id="teachers" style="scroll-margin-top:64px">For teachers<span class="cs">Pro učitele</span></h2>
-<div class="hcs">${teacherCards}</div>
-<h2>Is it really free?<span class="cs">Je to opravdu zdarma?</span></h2>
-<p>Yes. The exercises are free to use for learning and teaching, please do not resell them. The site counts visits anonymously and uses no tracking cookies; see the <a href="../privacy.html">privacy policy</a>.<span class="cs">Ano. Cvičení jsou zdarma pro učení a výuku, prosím neprodávejte je dál. Web počítá návštěvy anonymně a nepoužívá sledovací cookies; viz <a href="../privacy.html">zásady ochrany soukromí</a>.</span></p>
-<h2>Questions or a mistake in an exercise?<span class="cs">Otázka, nebo chyba ve cvičení?</span></h2>
-<p>Write to <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a>.<span class="cs">Napište na <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a>. Další způsoby, jak se mnou mluvit, jsou na stránce <a href="about.html">O mně a kontakt</a>.</span></p></main>`);
-  W('practice/how-it-works.html', page.replace('frame-src ', "frame-src 'self' "));
-}
+/* ---------- 3d. practice/how-it-works.html + jak-to-funguje.html: what the site can do and who it is for (rewritten 31 Dec 2026) ---------- */
+require('./how.js')({ allPage, head, crumbs, SITE, AUTHOR, PUB, W, N: { ex: N_FINISH, dig: DIG.length } });
 /* ---------- 3e. practice/about.html: about the teacher + contact (23 Dec 2026). Only facts already on the site; his own lines are still missing ---------- */
 {
   const url = SITE + '/practice/about.html', title = 'Contact Ondřej Veverka, English teacher · Lesson Follow Up', desc = 'Contact Ondřej Veverka, an English teacher who offers English classes and makes Lesson Follow Up. Ask about classes, send a question or report a mistake.';
@@ -1483,7 +1436,7 @@ for (const [from, to] of [['topic-advanced-grammar.html', 'topic-inversion-and-c
 `);
 
 /* ---------- 4. sitemap.xml ---------- */
-const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/about.html', 'practice/all.html', 'practice/worksheets.html', 'practice/quiz-live.html', 'practice/teachers.html', 'practice/level.html', ...WSP.map((w) => 'practice/' + w.file), 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
+const fixed = ['practice/index.html', 'practice/topics.html', 'practice/how-it-works.html', 'practice/jak-to-funguje.html', 'practice/about.html', 'practice/all.html', 'practice/worksheets.html', 'practice/quiz-live.html', 'practice/teachers.html', 'practice/level.html', ...WSP.map((w) => 'practice/' + w.file), 'digital/index.html'].filter((p) => fs.existsSync(path.join(ROOT, p)));
 const urls = [...fixed, ...HUBS.map((h) => `practice/${h.file}`), ...DIG.map((x) => `digital/l/${x.slug}.html`), ...[...keepDE].map((f) => `digital/e/${f}`), ...slugs.map((k) => `practice/e/${k}.html`)];
 W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Made by tools/seo/build.js -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.map((u) => { const wi = WS_IMAGES[u.replace(/^practice\//, '')]; return wi ? `  <url><loc>${SITE}/${u}</loc><image:image><image:loc>${wi.loc}</image:loc><image:title>${esc(wi.title)}</image:title><image:caption>${esc(wi.caption)}</image:caption></image:image></url>` : `  <url><loc>${SITE}/${u}</loc></url>`; }).join('\n')}\n</urlset>\n`);
 

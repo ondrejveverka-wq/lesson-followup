@@ -224,7 +224,7 @@ try {
   r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } }); const ownerTok = r.data.token;
   assert.equal(r.data.admin, true);
   { const v = await call("/admin/visits", { token: r.data.token }); assert.equal(v.status, 200, JSON.stringify(v.data)); const w = v.data.week;
-    assert.equal(w.visits.at(-1), 5); assert.equal(w.finished.at(-1), 2); assert.equal(w.pages.length, 1); assert.equal(w.pages[0].n, 5); assert.equal(w.exercises[0].n, 2); assert.equal(v.data.month.days.length, 30); assert.equal(w.refs[0].name, "Google");
+    assert.equal(w.visits.at(-1), 5); assert.equal(w.finished.at(-1), 2); assert.equal(w.pages.length, 1); assert.equal(w.pages[0].n, 5); assert.equal(w.exercises[0].n, 2); assert.equal(v.data.month.days.length, 30); assert.equal(v.data.today.days.length, 1); assert.equal(v.data.today.visits[0], 5); assert.equal(v.data.today.hours.visits.length, 24); assert.equal(v.data.all.days[0], "2026-12-09"); assert.equal(w.refs[0].name, "Google");
     ok("the owner gets visit numbers, both addresses of an exercise counted as one"); }
   r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 15); assert.equal(jana.shares, 5); assert.equal(jana.opens, 35);
   assert.equal(r.data.tracked, true); assert.equal(jana.students_opened, 31); assert.ok(jana.students_sent >= 1, "automatic result counts as sent"); assert.equal(jana.own_opens, 0); ok("owner Analytics: 30 different students opened Jana's link, exact");
