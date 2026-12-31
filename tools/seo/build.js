@@ -130,7 +130,7 @@ const TOPICS = [
 /* 28 Dec 2026: one file per topic article, tools/topics/NAME.js (see README.md there). The files are merged into the lists below. */
 const TDIR = path.join(__dirname, '..', 'topics'), TEXT = require(path.join(TDIR, '_text.js'));
 const ARTICLES = fs.readdirSync(TDIR).filter((f) => /^[^_].*\.(js|txt)$/.test(f)).sort().map((f) => (f.endsWith('.txt') ? TEXT.parse(fs.readFileSync(path.join(TDIR, f), 'utf8'), f, EX) : require(path.join(TDIR, f))));
-const { SHELVES, GLYPHS } = require(path.join(TDIR, '_shelves.js')), { PARTS } = require(path.join(TDIR, '_library.js')); /* PARTS: what stands where in the library */
+const { SHELVES, GLYPHS } = require(path.join(TDIR, '_shelves.js')), { PARTS, LESSONS } = require(path.join(TDIR, '_library.js')); /* PARTS: what stands where in the library */
 const { S: SOURCED, quoteHtml, notesHtml } = require(path.join(TDIR, '_sources.js')); /* quote and footnotes of an article */
 const ART = {}; for (const A of ARTICLES) { if (ART[A.name]) throw new Error('tools/topics: two articles for ' + A.name); ART[A.name] = A; }
 const OWN_TOPIC = {}, ALSO_TOPIC = {};
@@ -1021,7 +1021,7 @@ for (const A of ARTICLES) {
   if (S && !S[2].includes(A.name)) S[2].push(A.name);
 }
 { const M = require(path.join(TDIR, '_more.js'))({ czs, cc, exl, tbl, plainTbl: (...a) => tbl(...a).replace('<tbody>', '<tbody class="plainrow">') }); for (const n of Object.keys(M)) { if (!TOPIC_CHART[n]) throw new Error('tools/topics/more: no article ' + n); TOPIC_CHART[n] += M[n].replace(/(^|[\s(>\u201c\u201e])-(ing|ed|er|est|es|s)\b/g, '$1<span style="white-space:nowrap">-$2</span>'); } } /* chapters added to the older articles */
-{ const V = require(path.join(TDIR, '_visuals.js')); for (const n of Object.keys(TOPIC_CHART)) TOPIC_CHART[n] = V.addVisuals(n, TOPIC_CHART[n]); for (const n of Object.keys(V.ALL)) if (!TOPIC_CHART[n]) V.bad.push('no article ' + n); for (const p of require(path.join(TDIR, '_library.js')).PARTS) if (p.lib) for (const g of p.groups) for (const n of g[2]) if (TOPIC_CHART[n] && V.count(TOPIC_CHART[n] + (TOPIC_OWN[n] || '')) < 3) V.bad.push(`${n}: fewer than 3 visuals`); if (V.bad.length) throw new Error('tools/topics/visuals:\n' + V.bad.join('\n')); }
+{ const V = require(path.join(TDIR, '_visuals.js')); for (const n of Object.keys(TOPIC_CHART)) TOPIC_CHART[n] = V.addVisuals(n, TOPIC_CHART[n]); for (const n of Object.keys(V.ALL)) if (!TOPIC_CHART[n]) V.bad.push('no article ' + n); for (const p of require(path.join(TDIR, '_library.js')).PARTS) if (p.lib) for (const g of p.groups) for (const n of g[2]) if (TOPIC_CHART[n] && !LESSONS.includes(n) && V.count(TOPIC_CHART[n] + (TOPIC_OWN[n] || '')) < 3) V.bad.push(`${n}: fewer than 3 visuals`); if (V.bad.length) throw new Error('tools/topics/visuals:\n' + V.bad.join('\n')); }
 for (const n of new Set([...EXPLAINED, ...Object.keys(TOPIC_CHART)])) if (!EXPLAINED.has(n) || !TOPIC_CHART[n]) throw new Error('EXPLAINED and TOPIC_CHART do not agree: ' + n);
 const WS_MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/worksheets/manifest.json'), 'utf8')); } catch (e) { return {}; } })();
 const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
@@ -1053,7 +1053,8 @@ for (const H of HUBS) {
   const sectionsT = CARD_CSS + byT.map(([t, ks]) => `<h2>${esc(TYPES[t])}</h2><ul class="xg">${ks.map(xcard).join('')}</ul>`).join('\n');
   const topicName = H.name.replace(/ exercises$/, '');
   const libPart = PARTS.find((p) => p.groups.some((g) => g[2].includes(topicName))), libGrp = libPart && libPart.groups.find((g) => g[2].includes(topicName)); /* the same chapter of the library, with the next one when it is short */
-  const relatedT = (libPart ? [...libGrp[2], ...(libGrp[2].filter(topicFile).length < 5 ? (libPart.groups[(libPart.groups.indexOf(libGrp) + 1) % libPart.groups.length] || [])[2] || [] : [])] : TOPIC_SECTIONS.flatMap((g) => g[2])).filter((n, i, a) => n !== topicName && topicFile(n) && a.indexOf(n) === i);
+  const shelf = libGrp ? libGrp[2].filter(topicFile) : TOPIC_SECTIONS.flatMap((g) => g[2]).filter(topicFile), at = shelf.indexOf(topicName);
+  const relatedT = shelf.filter((n) => n !== topicName).sort((a, b) => Math.abs(shelf.indexOf(a) - at) - Math.abs(shelf.indexOf(b) - at)).slice(0, 12); /* the nearest ones on the same shelf */
   const first = [...H.keys].sort((a, b) => LEVELS.indexOf(EX[a].level) - LEVELS.indexOf(EX[b].level))[0];
   const moreHtml = M ? `<div class="tmore"><h2>Examples</h2>${czs('Příklady')}<ul>${M.examples.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p>${esc(M.signals)}</p>${M.vs ? `<p>${esc(M.vs)}</p>` : ''}<h2>Mistakes Czech speakers often make</h2>${czs('Chyby, které Češi často dělají')}<ul>${M.czech.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
   const czN = CZ_NAME[topicName], tens = czN && (GRAMMAR_TOPICS.has(topicName) || !!TOPIC_CHART[topicName]); /* tens: a page with its own explanation */
@@ -1155,6 +1156,9 @@ const TENSE_ART = {
   'Past simple': TL(`${dot(80, Y)}<circle cx="80" cy="104" r="16" fill="none" stroke="${Y}" stroke-width="2.5" stroke-opacity=".5"/>`),
   'Past continuous': TL(`<rect x="60" y="95" width="70" height="18" rx="9" fill="${Y}"/><path d="M95 60v28" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>${dot(95, '#fff')}`),
   'Past perfect': TL(`${dot(52)}${dot(106, Y)}<path d="M62 80C70 56 92 56 100 80" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-opacity=".8"/><path d="M92 74l9 8 4-11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8"/>`),
+  'All English tenses': TL(`${dot(70)}${dot(150, Y)}${dot(230)}<path d="M78 84C96 62 126 62 142 84M158 84c16-22 46-22 64 0" stroke="${Y}" stroke-width="3.5" fill="none" stroke-linecap="round"/>`),
+  'Past perfect continuous': TL(`<rect x="44" y="95" width="62" height="18" rx="9" fill="${Y}"/><path d="M106 60v28" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>${dot(106)}`),
+  'Future continuous and future perfect': TL(`<rect x="184" y="95" width="62" height="18" rx="9" fill="${Y}"/><path d="M206 74l9 9 16-18" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${dot(215)}`),
   'Future forms': TL(`<path d="M160 104h46" stroke="${Y}" stroke-width="3.5" stroke-dasharray="2 9" stroke-linecap="round"/>${dot(230, Y)}`),
 };
 const GAL_BG = { tense: ['#0E1A33', '#2A4B8F'], gram: ['#16264A', '#4B4A9C'], words: ['#2B2230', '#B5674A'], theme: ['#2B1F1A', '#8A5A3B'], ...Object.fromEntries(SHELVES.map((x) => [x[0], x[5]])) };
@@ -1167,7 +1171,9 @@ const galArt = (n, kind) => {
 };
 
 /* "Read next" at the end of an article: two pictures, the same ones as in the library */
-const kindOf = (n) => (TENSE_ART[n] ? 'tense' : TOPIC_SECTIONS[2][2].includes(n) ? 'words' : GRAMMAR_TOPICS.has(n) ? 'gram' : (SHELVES.find((x) => x[4].includes(n)) || ['theme'])[0]);
+/* one shelf of the library = one colour (kind in _library.js); mixed colours on a shelf look untidy (Ondrej, 31 Dec 2026) */
+const KIND = {}; for (const p of PARTS) for (const g of p.groups) for (const n of g[2]) { if (p.kind === 'tense' && !TENSE_ART[n]) throw new Error('draw a time line in TENSE_ART for ' + n); KIND[n] = p.kind; }
+const kindOf = (n) => KIND[n] || 'theme';
 for (const n of Object.keys(READ)) {
   const f = 'practice/' + topicFile(n), h = R(f), see = [...((ART[n] || {}).see || []), ...((TOPIC_FAQ[n] || { links: [] }).links || []).map((l) => l[0]), ...TOPIC_SECTIONS.flatMap((g) => g[2])].filter((x, i, a) => x !== n && READ[x] && a.indexOf(x) === i).slice(0, 2);
   W(f, h.replace(/<!--read-next:[^>]*-->/, see.length ? `<section class="art-next"><h2>Read next</h2>${czs('Čti dál')}<ul>${see.map((x) => `<li><a href="${topicFile(x)}"><span class="pic">${galArt(x, kindOf(x))}</span><b>${esc(x)}</b>${CZ_NAME[x] ? czs(esc(CZ_NAME[x])) : ''}<small>${READ[x]} min read</small></a></li>`).join('')}</ul></section>` : ''));
@@ -1267,15 +1273,15 @@ html:not(.zz) body[data-sec] main.tp .tp-nav{flex-wrap:nowrap;overflow-x:auto;ma
   const line = (n) => { if ((ART[n] || {}).title) return ART[n].title; const full = TOPIC_INTRO[n] || '', first = full.split(/(?<=\.)\s/)[0]; return cut(first.length < 60 ? full : first, 100); };
   const item = (n) => `<li data-n="${esc([n, CZ_NAME[n] || '', (ART[n] || {}).title || ''].join(' ').toLowerCase())}"><a href="${topicFile(n)}"><span class="pic">${galArt(n, kindOf(n))}${lvls(n) ? `<span class="badge">${lvls(n)}</span>` : ''}</span><span class="cap"><span class="nm">${esc(n)}</span>${CZ_NAME[n] ? czs(esc(CZ_NAME[n])) : ''}${line(n) ? `<span class="ds${(ART[n] || {}).title ? ' tt' : ''}">${esc(line(n))}</span>` : ''}<span class="mt">${READ[n] ? `${READ[n]} min read \u00b7 ` : ''}${topicGroups[n].length} exercises</span></span></a></li>`;
   const gal = (ns) => `<ul class="gal">${ns.filter(topicFile).map(item).join('')}</ul>`;
-  const all = PARTS.map((p) => ({ ...p, groups: [...p.groups, ...(p.id === 'lessons-and-stories' && others.length ? [['More practice', 'Další cvičení', others]] : [])].filter((g) => g[2].some(topicFile)) }));
-  const secs = all.map((p) => { const num = p.id === 'grammar', gid = (g) => `${p.id}-${slugify(g[0])}`;
+  const all = PARTS.map((p) => ({ ...p, groups: [...p.groups, ...(p.id === 'learn-better' && others.length ? [['More practice', 'Další cvičení', others]] : [])].filter((g) => g[2].some(topicFile)) }));
+  const secs = all.map((p) => { const num = p.groups.length > 1, gid = (g) => `${p.id}-${slugify(g[0])}`;
     return `<section class="tp-sec${p.lib ? '' : ' tp-out'}" id="${p.id}"><h2 class="cz-skip">${esc(p.t)}</h2>${czs(esc(p.cz))}<p>${esc(p.d)}</p><p class="lfcz">${esc(p.cd)}</p>${num ? `<ol class="tp-ch tp-hide" aria-label="Chapters">${p.groups.map((g) => `<li><a href="#${gid(g)}">${esc(g[0])}${czs(esc(g[1]))}</a></li>`).join('')}</ol>` : ''}${p.groups.map((g, i) => `<div class="tp-grp"${g[0] ? ` id="${gid(g)}"` : ''}>${g[0] ? `<h3>${num ? `<i>${i + 1}</i>` : ''}<span>${esc(g[0])}${czs(esc(g[1]))}</span></h3>` : ''}${gal(g[2])}</div>`).join('\n')}</section>`; });
   const inPart = (f) => all.filter(f).flatMap((p) => p.groups.flatMap((g) => g[2])).filter(topicFile);
   const allT = inPart(() => true), nArt = inPart((p) => p.lib).filter((n) => READ[n]).length;
   const PICKS = ['Telling the time', 'Idioms', 'Present perfect', 'Collocations'].filter((n) => READ[n]);
   const BOOKS = [['A1', 172, '#F5C842', '#0E1A33'], ['A2', 184, '#E9DFC8', '#0E1A33'], ['B1', 178, '#B0552F', '#fff'], ['B2', 206, '#7FA8DC', '#0E1A33'], ['C1', 190, '#6A4BA8', '#fff']];
   const url = SITE + '/practice/topics.html', title = `English library: ${nArt} grammar and vocabulary articles with exercises \u00b7 Lesson Follow Up`;
-  const desc = `${nArt} short articles that explain English grammar and vocabulary like a textbook, each with free interactive exercises, A1 to C1. With Czech help. No login.`;
+  const desc = `${nArt} short articles on English grammar, words and everyday situations, each with free interactive exercises, A1 to C1. With Czech help. No login.`;
   const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', name: 'English library', description: desc, url, inLanguage: 'en', isAccessibleForFree: true, author: AUTHOR, publisher: PUB,
     mainEntity: { '@type': 'ItemList', itemListElement: allT.map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/practice/${topicFile(n)}`, name: n })) } }, crumbs([['Practice', SITE + '/practice/index.html'], ['Library', url]])] };
   /* search and level together. The level comes from the label on the card ("B1", "A2\u2013B1"), so the two can never disagree. ?level=A2 keeps the choice when somebody comes back from an article */
@@ -1292,8 +1298,8 @@ var m=/[?&]level=([abc][12])/i.exec(location.search);if(m&&L.indexOf(m[1].toUppe
   const page = allPage
     .replace(/<title>[^<]*<\/title>[\s\S]*?<script type="application\/ld\+json">[\s\S]*?<\/script>/, head({ title, desc, url, image: SITE + '/assets/og-practice.png', ld, extra: '\n' + TOPICS_CSS }))
     .replace(/<main class="wrap allex">[\s\S]*<\/main>/, `<main class="wrap tp"><a class="tpback" href="index.html">\u2190 Practice</a><header class="lib"><div class="lib-t"><h1>The <em>library.</em></h1>${czs('Knihovna')}
-<p class="lead">Grammar and vocabulary explained, in ${nArt} short articles. Read one in a few minutes, then try its exercises.</p>
-${czs(`Vysvětlená gramatika a slovní zásoba, ${nArt} krátkých článků. Jeden přečteš za pár minut a pak si zkusíš cvičení k němu.`)}
+<p class="lead">${nArt} short articles about English. Read one in a few minutes, then try its exercises.</p>
+${czs(`${nArt} krátkých článků o angličtině. Jeden přečteš za pár minut a pak si zkusíš cvičení k němu.`)}
 <div class="tp-find"><svg viewBox="0 0 20 20" fill="none" stroke="#8A6A2C" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="tpq" type="search" placeholder="Find a topic, e.g. passive" aria-label="Find a topic" autocomplete="off"></div></div>
 <div class="lib-r"><div class="lib-top"><p class="lib-q">Choose your level</p>${czs('Vyber si úroveň')}</div><div class="lib-body">
 <div class="lib-s" role="group" aria-label="Choose your level">${BOOKS.map(([L, h, c, t]) => `<button type="button" class="lib-b cz-skip" data-l="${L}" aria-pressed="false" aria-label="${L}, ${LEVEL_NAME[L]}" style="--d:${h}px;--p:${h - 14}px;--c:${c};--t:${t}"><b>${L}</b><i>${LEVEL_NAME[L][0].toUpperCase() + LEVEL_NAME[L].slice(1)}</i></button>`).join('')}<img class="lib-cup" src="../assets/icons/cup.svg" width="62" height="62" alt=""></div>
