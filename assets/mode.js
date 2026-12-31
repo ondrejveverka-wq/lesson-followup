@@ -1,8 +1,8 @@
-/* Light / dark for the teacher pages (9 Dec 2026), the same way as Practice: light by default, and dark mode = the navy look,
+/* Light / dark for the teacher pages (9 Dec 2026), the same way as Practice: light or dark as theme.js says (device setting or the saved choice), and dark mode = the navy look,
    drawn with real colours (html.ecb-night) instead of the old colour-inverting filter (html.lf-dark). Same saved choice: lf-theme. */
 (function () {
   var H = document.documentElement;
-  var night = function () { try { return localStorage.getItem('lf-theme') === 'dark'; } catch (e) { return false; } };
+  var night = function () { return !!(window.lfDark && window.lfDark()); };
   H.classList.remove('lf-dark'); H.classList.toggle('ecb-night', night());
   try { new MutationObserver(function () { if (H.classList.contains('lf-dark')) H.classList.remove('lf-dark'); }).observe(H, { attributes: true, attributeFilter: ['class'] }); } catch (e) {}
   function button() {
@@ -14,7 +14,7 @@
     var b = document.createElement('button'); b.type = 'button'; b.className = 'ecb-mode';
     var paint = function () { var n = H.classList.contains('ecb-night'); b.textContent = ''; b.classList.toggle('to-light', n); b.classList.toggle('to-dark', !n); b.title = n ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', n ? 'Switch to light mode' : 'Switch to dark mode'); b.setAttribute('aria-pressed', n); };
     b.onclick = function () { var n = !H.classList.contains('ecb-night'); H.classList.toggle('ecb-night', n); try { localStorage.setItem('lf-theme', n ? 'dark' : 'light'); } catch (e) {} paint(); };
-    paint(); document.body.append(b);
+    paint(); document.body.append(b); document.addEventListener('lf-theme', paint);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', button); else button();
 })();
