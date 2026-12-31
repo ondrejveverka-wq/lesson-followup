@@ -43,7 +43,7 @@
     var a = el('a', 'pg-go', 'Finish it ›'); a.href = 'e/' + encodeURIComponent(l.s) + '.html'; c.append(a); return c;
   }
   function tiles() {
-    var due = W ? W.due().length : 0, m = ls('lf-mistakes', []).filter(function (x) { return EX[x]; }).length, lv = '';
+    var due = W ? W.due().length : 0, m = (window.lfMistakes ? window.lfMistakes.due() : []).filter(function (x) { return EX[x]; }).length, lv = '';
     try { lv = localStorage.getItem('lf-level') || ''; } catch (e) {}
     var g = el('div', 'acc-tiles');
     [['My words', due, due === 1 ? 'word ready to repeat' : 'words ready to repeat', 'review.html#words'], ['Review mistakes', m, m === 1 ? 'exercise to practise' : 'exercises to practise', 'review.html#mistakes'], ['Word Drill', 'Start', 'short rounds', 'drill.html'], ['Level test', lv || 'Start', lv ? 'take it again' : 'find your level', 'level.html']].forEach(function (x) {

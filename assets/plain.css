@@ -651,3 +651,42 @@ html.ecb-night:not(#z):not(#z) body .czbtn[aria-pressed="false"]{background:#162
 html.ecb-night:not(#z):not(#z) body .workhd{color:#AEB7CC}
 html.ecb-night:not(#z):not(#z) body #sec-ls .dl-card .lfl-b{color:#C9BFA8}
 html.ecb-night:not(#z):not(#z) body.dig .lfl-b:not([aria-pressed="true"]){background:#16264A;border-color:#2C3F68;color:#F2E6CA}
+
+/* Tap a word -> My words (practice/words.js) and "Review my words" (practice/review.js), 31 Dec 2026 */
+.tapw{cursor:pointer;border-radius:4px;-webkit-tap-highlight-color:transparent}
+.tapw:hover,.tapw:focus-visible,.tapw.on{background:rgba(245,200,66,.38)}
+.lfw-hint{font-size:13px;opacity:.75;margin:0 0 8px}
+.lfw-pop{position:absolute;z-index:80;width:min(340px,calc(100vw - 20px));box-sizing:border-box;padding:14px 16px 16px;border-radius:14px;background:#fff;color:#0E1A33;border:1px solid #E2D6BC;box-shadow:0 18px 40px -12px rgba(14,26,51,.35);text-align:left;font-family:'DM Sans',Inter,system-ui,sans-serif}
+.lfw-pop.sheet{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));width:auto;max-height:70vh;overflow:auto}
+.lfw-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-right:36px}.lfw-h b{font:700 22px/1.2 Gelasio,Georgia,serif}
+.lfw-d{margin:8px 0 0;font-size:16px;line-height:1.45}
+.lfw-cz{margin:10px 0 0;font-weight:700}
+.lfw-pop .lfw-x{position:absolute;right:6px;top:6px;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:inherit;font-size:22px;cursor:pointer}
+.lfw-pop .lfw-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;margin-top:8px;padding:4px 12px;font:600 14px 'DM Sans',system-ui,sans-serif;border:1px solid #E2D6BC;border-radius:6px;background:transparent;color:inherit;cursor:pointer}
+.lfw-h .lfw-btn{margin-top:0}
+.lfw-a{display:inline-block;padding:9px 0;color:inherit;font-size:15px}
+.lfw-in{display:block;width:100%;box-sizing:border-box;font:16px 'DM Sans',system-ui,sans-serif;padding:9px 10px;border:1.5px solid #E2D6BC;border-radius:8px;background:transparent;color:inherit}
+.lfw-pop .lfw-save{display:block;width:100%;min-height:44px;margin-top:12px;font:700 15px 'DM Sans',system-ui,sans-serif;border:0;border-radius:6px;background:#F5C842;color:#0E1A33;cursor:pointer}
+.lfw-pop .lfw-save.saved{background:transparent;color:inherit;border:1.5px solid #F5C842}
+.lfw-td{width:40px;padding-right:0!important;padding-left:4px!important;text-align:right}
+html:not(#z):not(#z) body .lfw-add{flex:none;width:36px;height:36px;min-height:36px;padding:0;font:700 20px/1 'DM Sans',system-ui,sans-serif;border:1.5px solid rgba(127,127,127,.4);border-radius:8px;background:transparent;color:inherit;cursor:pointer}
+html:not(#z):not(#z) body .lfw-add.saved{background:#F5C842;border-color:#F5C842;color:#0E1A33}
+.vrow .lfw-add{margin-left:auto}
+html.ecb-night .lfw-pop{background:#16264A;color:#F2E6CA;border-color:#2C3F68;box-shadow:0 18px 40px -12px rgba(0,0,0,.7)}
+@media print{.lfw-pop,.lfw-add,.lfw-td,.lfw-hint{display:none!important}}
+html:not(#z) body .rvstart{width:100%;min-height:48px;margin:0 0 14px}
+.rvhd{font:700 15px 'DM Sans',system-ui,sans-serif;margin:14px 0 8px}
+.rvbox .rvlist+.btn{display:inline-block;margin-bottom:8px}
+.rvqtop{display:flex;justify-content:space-between;align-items:center;gap:10px}.rvqtop .sub{margin:0}
+.rvask{margin:14px 0 4px;font-size:14px;opacity:.75;text-align:center}
+.rvbig{font:700 28px/1.3 Gelasio,Georgia,serif;text-align:center;margin:4px 0 14px}.rvbig.long{font-size:20px}
+.rvmean{text-align:center}
+.rvopts{display:grid;gap:8px;grid-template-columns:1fr 1fr}
+.rvopt{font:600 16px 'DM Sans',system-ui,sans-serif;min-height:52px;padding:10px;border:1.5px solid var(--nv-line,#E2D6BC);border-radius:8px;background:var(--nv-800,#fff);color:inherit;cursor:pointer}
+.rvopt:disabled{cursor:default;opacity:.7}.rvopt.sel{opacity:1;border-color:#F5C842}
+.rvopt.ok{opacity:1;background:#DDF3E4;border-color:#1E8A4C;color:#0E3B22}.rvopt.bad{opacity:1;background:#FBE1DE;border-color:#C0392B;color:#5A1710}
+.rvfb{min-height:1.4em;margin:10px 0;text-align:center;font-weight:700}
+html:not(#z) body .rvnext{display:block;width:100%;min-height:48px;scroll-margin-bottom:110px}
+html:not(#z) body .rvnext[hidden]{display:none}
+.rvend{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+html.ecb-night:not(#z) body .ltext{background:#101C38;color:#F2E6CA}

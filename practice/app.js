@@ -514,6 +514,7 @@ function runDialogue(ex, stage, h) {
       gaps.push(g);
       p.append(inp);
     });
+    if (window.lfTap) window.lfTap.words(p, ex);
     { const c = window.CZ_TR && window.CZ_TR[text]; if (c) p.append(el('span', 'czline czdl', c)); }
     line.append(p);
     card.append(line);
@@ -525,6 +526,7 @@ function runDialogue(ex, stage, h) {
   reveal.style.display = 'none';
   row.append(check, reveal);
   card.append(out, row);
+  if (window.lfTap) row.before(window.lfTap.hint());
   stage.append(card);
   h.progress(0, gaps.length);
   let tries = 0;
@@ -592,6 +594,7 @@ function runListen(ex, stage, h) {
       const tr = el('tr', ''); const a = el('td', ''); a.append(el('b', '', w)); tr.append(a);
       const b = el('td', ''); b.append(d); if (e) b.append(el('i', 'lex', e)); tr.append(b);
       if (cz) tr.append(el('td', 'lcz', cz));
+      if (window.lfTap) { const td = el('td', 'lfw-td'); td.append(window.lfTap.button(w, d, cz, ex.title, e)); tr.append(td); }
       vt.append(tr);
     });
     vb.append(vt);
@@ -679,7 +682,8 @@ function runListen(ex, stage, h) {
   const tbtn = el('button', 'btn ghost', 'Show the text');
   const tbox = el('div', 'ltext');
   tbox.hidden = true;
-  ex.lines.forEach(([who, t]) => { const p = el('p', 'tl'); p.append(el('b', '', who + ': '), t); tbox.append(p); });
+  if (window.lfTap) tbox.append(window.lfTap.hint());
+  ex.lines.forEach(([who, t]) => { const p = el('p', 'tl'); p.append(el('b', '', who + ': '), t); if (window.lfTap) window.lfTap.words(p, ex); tbox.append(p); });
   tbtn.onclick = () => { tbox.hidden = !tbox.hidden; tbtn.textContent = tbox.hidden ? 'Show the text' : 'Hide the text'; };
   const extra = el('div', 'lextra');
   extra.hidden = true;
@@ -695,6 +699,7 @@ function runListen(ex, stage, h) {
       const a = el('td', ''); a.append(el('b', '', w)); tr.append(a);
       const b = el('td', ''); b.append(d); if (e) b.append(el('i', 'lex', e)); tr.append(b);
       if (cz) tr.append(el('td', 'lcz', cz));
+      if (window.lfTap) { const td = el('td', 'lfw-td'); td.append(window.lfTap.button(w, d, cz, ex.title, e)); tr.append(td); }
       t.append(tr);
     });
     wb.append(t);
@@ -2218,6 +2223,7 @@ function vocabBox(ex) {
     const d = el('div', 'vrow');
     d.append(el('b', 'vw', r[0]), el('span', 'vm', r[1]), el('i', 'vx', r[2]));
     if (cz && r[3]) d.append(el('span', 'vc', r[3]));
+    if (window.lfTap) d.append(window.lfTap.button(r[0], r[1], cz ? r[3] : '', ex.title, r[2]));
     tbl.append(d);
   });
   btn.onclick = () => { tbl.hidden = !tbl.hidden; btn.textContent = tbl.hidden ? 'Show words' : 'Hide words'; btn.setAttribute('aria-expanded', String(!tbl.hidden)); };
