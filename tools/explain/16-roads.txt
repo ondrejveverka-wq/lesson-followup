@@ -1565,6 +1565,201 @@ subj-style-write|1|accuse of.|accuse of.
 subj-style-write|2|insist on + -ing.|insist on + -ing.
 subj-style-write|3|regret to inform is a formal phrase.|regret to inform je formální obrat.
 subj-style-write|4|promise to + verb.|promise to + sloveso.
+ukw-words-quiz|0|Lift is British, elevator is American.|Lift je britsky, elevator americky.
+ukw-words-quiz|1|Flat is British for apartment.|Flat je britsky byt.
+ukw-words-quiz|2|Lorry is British for truck.|Lorry je britsky náklaďák.
+ukw-words-quiz|3|Biscuit is British for cookie.|Biscuit je britsky sušenka.
+ukw-words-quiz|4|Holiday is the British word.|Holiday je britské slovo.
+ukw-places-gap|0|In London: the Underground, or the Tube.|V Londýně: Underground neboli Tube.
+ukw-places-gap|1|Pavement is British for sidewalk.|Pavement je britsky chodník.
+ukw-places-gap|2|Petrol is British for gas.|Petrol je britsky benzín.
+ukw-places-gap|3|The boot is the space at the back of a car.|Boot je kufr auta.
+ukw-places-gap|4|A queue is a line of people.|Queue je fronta lidí.
+ukw-countries-quiz|0|Edinburgh is the capital. Glasgow is bigger.|Hlavní je Edinburgh, Glasgow je větší.
+ukw-countries-quiz|1|Cardiff is the capital of Wales.|Cardiff je hlavní město Walesu.
+ukw-countries-quiz|2|Dublin is in the Republic of Ireland.|Dublin leží v Irské republice.
+ukw-countries-quiz|3|Great Britain is the big island.|Velká Británie je ten velký ostrov.
+ukw-countries-quiz|4|UK = Great Britain and Northern Ireland.|UK = Velká Británie a Severní Irsko.
+ukw-polite-order|0|Could I have… is a polite request.|Could I have… je zdvořilá prosba.
+ukw-polite-order|1|The British often start with sorry.|Britové často začínají slovem sorry.
+ukw-polite-order|2|Would you mind if I + past form.|Would you mind if I + minulý tvar.
+ukw-polite-order|3|A guest says this when leaving.|Tohle říká host při odchodu.
+ukw-polite-order|4|I’m afraid softens bad news.|I’m afraid zmírňuje špatnou zprávu.
+ukw-phrases-circle|0|Cheers is also a casual thank you.|Cheers je i neformální díky.
+ukw-phrases-circle|1|It is a common British greeting.|Je to běžný britský pozdrav.
+ukw-phrases-circle|2|Knackered is informal for very tired.|Knackered je hovorově utahaný.
+ukw-phrases-circle|3|Quid is slang for pound.|Quid je slangově libra.
+ukw-phrases-circle|4|Not bad is a modest way to praise.|Not bad je skromná pochvala.
+ukw-visit-dialogue|d0|The Tube is the London Underground.|Tube je londýnské metro.
+ukw-visit-dialogue|d1|Loo is informal British for toilet.|Loo je hovorově záchod.
+ukw-visit-dialogue|d2|In Britain the first floor is one up.|V Británii je first floor o patro výš.
+ukw-visit-dialogue|d3|A cuppa is a cup of tea.|Cuppa je šálek čaje.
+ukw-visit-dialogue|d4|I’d love one.|I’d love one.
+ukw-spelling-write|0|British: favourite, colour.|Britsky: favourite, colour.
+ukw-spelling-write|1|British: theatre, centre.|Britsky: theatre, centre.
+ukw-spelling-write|2|British: travelled, neighbours.|Britsky: travelled, neighbours.
+ukw-spelling-write|3|British: programme, cancelled.|Britsky: programme, cancelled.
+ukw-spelling-write|4|British: pyjamas, grey.|Britsky: pyjamas, grey.
+time-past-to-quiz|0|After the hour: past.|Po celé hodině: past.
+time-past-to-quiz|1|Before the next hour: to.|Před další hodinou: to.
+time-past-to-quiz|2|Half past seven is 7:30.|Half past seven je půl osmé.
+time-past-to-quiz|3|A quarter to nine.|A quarter to nine.
+time-past-to-quiz|4|A quarter past one.|A quarter past one.
+time-when-gap|0|at + clock time.|at + čas na hodinách.
+time-when-gap|1|on + day.|on + den.
+time-when-gap|2|in the morning.|in the morning.
+time-when-gap|3|at midnight.|at midnight.
+time-when-gap|4|in + month.|in + měsíc.
+time-ask-order|0|What time is it?|What time is it?
+time-ask-order|1|It is + time.|It is + čas.
+time-ask-order|2|What time + does + verb.|What time + does + sloveso.
+time-ask-order|3|at + time.|at + čas.
+time-ask-order|4|in ten minutes = ten minutes from now.|in ten minutes = za deset minut.
+time-station-dialogue|d0|What time is…?|What time is…?
+time-station-dialogue|d1|a quarter past four.|a quarter past four.
+time-station-dialogue|d2|How long does it take?|How long does it take?
+time-station-dialogue|d3|an hour and a half.|an hour and a half.
+time-station-dialogue|d4|before six.|před šestou.
+fam-words-quiz|0|An uncle is a parent’s brother.|Uncle je bratr rodiče.
+fam-words-quiz|1|An aunt is a parent’s sister.|Aunt je sestra rodiče.
+fam-words-quiz|2|Cousin is for boys and girls.|Cousin platí pro kluky i holky.
+fam-words-quiz|3|Niece is a girl, nephew a boy.|Niece je neteř, nephew synovec.
+fam-words-quiz|4|Grandmother: a parent’s mother.|Grandmother je matka rodiče.
+fam-parents-gap|0|parents = mother and father.|parents = rodiče.
+fam-parents-gap|1|husband and wife.|husband a wife.
+fam-parents-gap|2|a boy child is a son.|chlapec je son.
+fam-parents-gap|3|a girl child is a daughter.|dívka je daughter.
+fam-parents-gap|4|grand + parents.|grand + parents.
+fam-have-circle|0|I have got.|I have got.
+fam-have-circle|1|he has got.|he has got.
+fam-have-circle|2|my + noun.|my + jméno.
+fam-have-circle|3|two people: parents.|dva lidé: parents.
+fam-have-circle|4|plural after are.|po are množné číslo.
+fam-photo-dialogue|d0|this + one person.|this + jedna osoba.
+fam-photo-dialogue|d1|a man: uncle.|muž: uncle.
+fam-photo-dialogue|d2|next to + him.|next to + him.
+fam-photo-dialogue|d3|a girl: daughter.|dívka: daughter.
+fam-photo-dialogue|d4|How old is she?|How old is she?
+fam-order|0|a + adjective + noun.|a + přídavné jméno + jméno.
+fam-order|1|older than.|older than.
+fam-order|2|Do you have any…?|Do you have any…?
+fam-order|3|are from + place.|are from + místo.
+fam-order|4|and joins two nouns.|and spojuje dvě jména.
+fam-fix-write|0|’s shows who she belongs to.|’s ukazuje, komu patří.
+fam-fix-write|1|one child, two children.|jedno child, dvě children.
+fam-fix-write|2|one person: is.|jedna osoba: is.
+fam-fix-write|3|he has.|he has.
+fam-fix-write|4|they are.|they are.
+room-things-quiz|0|A bed is for sleeping.|Bed je na spaní.
+room-things-quiz|1|A fridge keeps food cold.|Fridge chladí jídlo.
+room-things-quiz|2|A wardrobe is for clothes.|Wardrobe je na oblečení.
+room-things-quiz|3|A washbasin is in the bathroom.|Washbasin je v koupelně.
+room-things-quiz|4|A shelf holds books.|Shelf je polička.
+room-where-gap|0|on a surface: on.|na povrchu: on.
+room-where-gap|1|below something: under.|pod něčím: under.
+room-where-gap|2|inside: in.|uvnitř: in.
+room-where-gap|3|on the wall.|on the wall.
+room-where-gap|4|in a room: in.|v místnosti: in.
+room-there-circle|0|one thing: there is.|jedna věc: there is.
+room-there-circle|1|two things: there are.|dvě věci: there are.
+room-there-circle|2|a + one thing.|a + jedna věc.
+room-there-circle|3|negative: any.|v záporu: any.
+room-there-circle|4|positive: some.|v kladné větě: some.
+room-move-dialogue|d0|An armchair is a soft chair.|Armchair je křeslo.
+room-move-dialogue|d1|next to.|next to.
+room-move-dialogue|d2|the room for cooking: kitchen.|místnost na vaření: kitchen.
+room-move-dialogue|d3|on the wall.|on the wall.
+room-move-dialogue|d4|curtains cover windows.|curtains zakrývají okna.
+room-home-order|0|has + number + rooms.|has + počet + rooms.
+room-home-order|1|upstairs = on a higher floor.|upstairs = v patře.
+room-home-order|2|Is there + a…?|Is there + a…?
+room-home-order|3|at the desk.|at the desk.
+room-home-order|4|in the kitchen.|in the kitchen.
+room-do-gap|0|cooking: kitchen.|vaření: kitchen.
+room-do-gap|1|washing: bathroom.|mytí: bathroom.
+room-do-gap|2|the living room.|obývací pokoj je living room.
+room-do-gap|3|bed + room.|bed + room.
+room-do-gap|4|a garage is for cars.|garage je pro auta.
+room-fix-write|0|two beds: there are.|dvě postele: there are.
+room-fix-write|1|on the wall.|on the wall.
+room-fix-write|2|furniture has no plural and no a.|furniture nemá množné číslo ani a.
+room-fix-write|3|short adjective: smaller.|krátké přídavné jméno: smaller.
+room-fix-write|4|between needs two things.|between potřebuje dvě věci.
+shop-pay-quiz|0|pay by card.|pay by card.
+shop-pay-quiz|1|pay in cash, or pay cash.|pay in cash nebo pay cash.
+shop-pay-quiz|2|change is the money you get back.|change jsou peníze nazpět.
+shop-pay-quiz|3|a refund is your money back.|refund je vrácení peněz.
+shop-pay-quiz|4|expensive = costs a lot.|expensive = drahý.
+shop-much-gap|0|price: how much.|cena: how much.
+shop-much-gap|1|countable: many.|počitatelné: many.
+shop-much-gap|2|bread is uncountable.|bread je nepočitatelné.
+shop-much-gap|3|shops can be counted: many.|obchody lze počítat: many.
+shop-much-gap|4|money is uncountable.|money je nepočitatelné.
+shop-return-dialogue|d0|return = take back to the shop.|return = vrátit do obchodu.
+shop-return-dialogue|d1|anything wrong with it.|anything wrong with it.
+shop-return-dialogue|d2|fit is about size.|fit se týká velikosti.
+shop-return-dialogue|d3|receipt: the paper from the shop.|receipt je účtenka.
+shop-return-dialogue|d4|exchange it for another one.|exchange it for another.
+shop-fix-write|0|question: does + subject + cost.|otázka: does + podmět + cost.
+shop-fix-write|1|just looking = not buying yet.|just looking = jen se dívám.
+shop-fix-write|2|trousers is plural.|trousers je množné číslo.
+shop-fix-write|3|it goes between try and on.|it patří mezi try a on.
+shop-fix-write|4|from … to, or from … until.|from … to nebo from … until.
+cook-verbs-quiz|0|boil = cook in water.|boil = vařit ve vodě.
+cook-verbs-quiz|1|fry = cook in oil.|fry = smažit.
+cook-verbs-quiz|2|bake: bread and cakes.|bake: chleba a koláče.
+cook-verbs-quiz|3|stir = move round with a spoon.|stir = míchat.
+cook-verbs-quiz|4|chop = cut into small pieces.|chop = nasekat.
+cook-recipe-order|0|instructions start with the verb.|pokyny začínají slovesem.
+cook-recipe-order|1|a little + uncountable.|a little + nepočitatelné.
+cook-recipe-order|2|mix = put together.|mix = smíchat.
+cook-recipe-order|3|put … in the oven.|put … in the oven.
+cook-recipe-order|4|while = during the time.|while = dokud.
+cook-amount-gap|0|a spoonful of.|a spoonful of.
+cook-amount-gap|1|a slice of.|a slice of.
+cook-amount-gap|2|positive: some.|kladná věta: some.
+cook-amount-gap|3|negative: any.|zápor: any.
+cook-amount-gap|4|a cup of.|a cup of.
+cook-kitchen-circle|0|a knife cuts.|knife krájí.
+cook-kitchen-circle|1|you fry in a pan.|smaží se na pánvi.
+cook-kitchen-circle|2|you boil in a pot.|vaří se v hrnci.
+cook-kitchen-circle|3|soup: a spoon.|polévka: lžíce.
+cook-kitchen-circle|4|peel = take the skin off.|peel = oloupat.
+cook-friend-dialogue|d0|shall we + verb.|shall we + sloveso.
+cook-friend-dialogue|d1|make food.|make food.
+cook-friend-dialogue|d2|enough + noun.|enough + jméno.
+cook-friend-dialogue|d3|can you + verb.|can you + sloveso.
+cook-friend-dialogue|d4|is boiling = now.|is boiling = právě vře.
+cook-fix-write|0|a cake is baked.|koláč se peče: bake.
+cook-fix-write|1|two spoons.|two spoons.
+cook-fix-write|2|he doesn’t.|he doesn’t.
+cook-fix-write|3|cut into small pieces, no the.|cut into small pieces, bez the.
+cook-fix-write|4|salt is uncountable.|salt je nepočitatelné.
+body-parts-quiz|0|eyes are for seeing.|eyes jsou na vidění.
+body-parts-quiz|1|ears are for hearing.|ears jsou na slyšení.
+body-parts-quiz|2|fingers on hands, toes on feet.|fingers na rukou, toes na nohou.
+body-parts-quiz|3|elbow is in the arm.|elbow je na paži.
+body-parts-quiz|4|knee is in the leg.|knee je na noze.
+body-hurt-gap|0|cut, cut, cut.|cut, cut, cut.
+body-hurt-gap|1|break, broke, broken.|break, broke, broken.
+body-hurt-gap|2|hurt, hurt, hurt.|hurt, hurt, hurt.
+body-hurt-gap|3|burned or burnt.|burned i burnt.
+body-hurt-gap|4|sting, stung, stung.|sting, stung, stung.
+body-my-circle|0|English uses my with body parts.|u částí těla se říká my.
+body-my-circle|1|her hair.|her hair.
+body-my-circle|2|My head hurts.|My head hurts.
+body-my-circle|3|a sore throat.|a sore throat.
+body-my-circle|4|have got a headache.|have got a headache.
+body-field-dialogue|d0|What’s the matter?|What’s the matter?
+body-field-dialogue|d1|twist your ankle.|twist your ankle.
+body-field-dialogue|d2|stand on your foot.|stand on your foot.
+body-field-dialogue|d3|swell = get bigger after an injury.|swell = otékat.
+body-field-dialogue|d4|ice for a swollen ankle.|na otok led.
+body-fix-write|0|have + broken.|have + broken.
+body-fix-write|1|one foot, two feet.|jedno foot, dvě feet.
+body-fix-write|2|one tooth, two teeth.|jeden tooth, dva teeth.
+body-fix-write|3|a pain in her back.|a pain in her back.
+body-fix-write|4|hurt does not change in the past.|hurt se v minulosti nemění.
 pcl-form-circle|0|Not stands before the -ing form. Don’t cannot start this clause.|Not stojí před tvarem na -ing. Don’t na začátku být nemůže.
 pcl-form-circle|1|One thing happened before the other, and we did both: having + past participle.|Jedna věc se stala dřív než druhá a obě jsme udělali my: having + příčestí minulé.
 pcl-form-circle|2|A letter doesn’t write. Somebody wrote it, so the meaning is passive.|Dopis nepíše, někdo ho napsal. Význam je trpný.

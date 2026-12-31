@@ -739,6 +739,8 @@ html:not(#z):not(#z) body .rdpt.now{background:#F5C842;border-color:#0E1A33;colo
 .rdmail .rdm{margin-bottom:8px}
 html:not(#z):not(#z) body .rdmail input{display:block;box-sizing:border-box;width:100%;max-width:340px;min-height:46px;margin:0 0 10px;padding:8px 14px;border:1.5px solid #C9A45C;border-radius:12px;background:#fff;color:#0E1A33;font:500 16px "DM Sans",Inter,sans-serif}
 .rdmail .rdfine{margin:12px 0 0;font-size:14px;line-height:1.4;color:#5B4A36}
+.rdmail .rdor{margin:14px 0 8px}.rdmail .rdacct .pg-acct{margin:0}
+html:not(#z):not(#z) body .rdmail .rdno{display:block;min-height:44px;margin:10px 0 0;padding:6px 4px;border:0;background:none;color:#0E1A33;-webkit-text-fill-color:#0E1A33;font:600 15px "DM Sans",Inter,sans-serif;text-decoration:underline;text-align:left;cursor:pointer}
 .rdmail .rdok{margin:0;font-weight:700;font-size:16px;color:#14532D}
 .rdacct .pg-acct{border:0;padding:0;margin:0 0 12px}.rdacct .pg-acct>p{display:none}
 .rdalt{display:inline-block;padding:8px 0;font-weight:600;font-size:15px}
