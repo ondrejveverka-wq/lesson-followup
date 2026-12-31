@@ -1,0 +1,178 @@
+# sa-short-gap | gap | A2 | Short answers | Yes, I do. No, she can’t. | Yes, I do. No, she can’t. | Finish the short answer with one word.
+“Do you live near here?” “Yes, I ___.” | do | „Bydlíš tady blízko?“ „Ano.“ | The question starts with do, so the answer ends with do. | Otázka začíná do, odpověď proto končí do.
+“Can Eva drive?” “No, she ___.” | can’t; cannot | „Umí Eva řídit?“ „Ne.“ | Can in the question, can’t in the answer. | V otázce je can, v odpovědi can’t.
+“Did they win?” “Yes, they ___!” | did | „Vyhráli?“ „Ano!“ | A question with did gets did back. | Na otázku s did odpověz did.
+“Is it still raining?” “No, it ___.” | isn’t; is not | „Ještě prší?“ „Ne.“ | Is in the question, isn’t in the answer. | V otázce je is, v odpovědi isn’t.
+“Have you eaten yet?” “No, I ___.” | haven’t; have not | „Už jsi jedl?“ „Ne.“ | Have you …? gets haven’t, without eaten. | Na Have you …? odpověz haven’t, slovo eaten vynech.
+My brother doesn’t like fish, but I ___. | do | Bratr nemá rád ryby, ale já ano. | Do stands for like fish, so you need not repeat it. | Do zastupuje like fish, nemusíš to opakovat.
+I wasn’t tired, but the children ___. | were | Já unavený nebyl, ale děti ano. | The children are they, so was changes to were. | The children jsou they, a proto were.
+# sa-think-so-quiz | quiz | A2 | Short answers | I think so, I hope not | I think so, I hope not | Choose the best answer.
+Is the shop open on Sunday? | I think so. | I think it. | I think yes it. | Je ten obchod v neděli otevřený? | English says think so, where Czech says “myslím, že ano”. | České „myslím, že ano“ je anglicky I think so.
+Are we going to miss the train? | I hope not. | I don’t hope so. | I hope no. | Ujede nám vlak? | The negative of I hope so is I hope not. | Zápor od I hope so je I hope not.
+Is Petr coming tonight? | I don’t think so. | I think no. | I don’t think it. | Přijde dnes večer Petr? | With think the negative goes to the front: I don’t think so. | U think stojí zápor vepředu: I don’t think so.
+Is the flight cancelled? | I’m afraid so. | I’m afraid yes. | I’m afraid of it. | Je ten let zrušený? | I’m afraid so is a polite way to give bad news. | I’m afraid so je zdvořilý způsob, jak říct špatnou zprávu.
+Will it be sunny for the wedding? | I hope so. | I hope it. | I hope yes. | Bude na svatbu slunečno? | Hope goes with so: I hope so. | K hope patří so: I hope so.
+Do you have a table for two tonight? | I’m afraid not. | I’m not afraid so. | I’m afraid no. | Máte na dnešek stůl pro dva? | The negative is I’m afraid not, with not at the end. | Zápor je I’m afraid not, not stojí na konci.
+# sa-really-circle | circle | B1 | Short answers | Oh, did you? Show interest | Oh, did you? Ukaž zájem | Tap the reaction that fits.
+“I bought a boat.” “{Did you/Do you/Have you}? Where will you keep it?” | „Koupil jsem si loď.“ „Vážně? Kde ji budeš mít?“ | Bought is the past simple, so the reaction uses did. | Bought je minulý čas, proto v reakci did.
+“My sister lives in Iceland.” “{Does she/Is she/Did she}? That’s far!” | „Sestra bydlí na Islandu.“ „Fakt? To je daleko!“ | She lives turns into does she? | She lives se změní na does she?
+“I’m not hungry.” “{Aren’t you/Don’t you/Didn’t you}? You haven’t eaten all day.” | „Nemám hlad.“ „Ne? Celý den jsi nejedl.“ | A negative sentence gets a negative reaction: aren’t you? | Na zápornou větu reaguj záporně: aren’t you?
+“We’ve sold the house.” “{Have you/Did you have/Do you}? Congratulations!” | „Prodali jsme dům.“ „Opravdu? Gratuluju!“ | We’ve is we have, so the reaction is have you? | We’ve je we have, reakce je proto have you?
+“Tom can’t swim.” “{Can’t he/Doesn’t he/Isn’t he}? I didn’t know that.” | „Tom neumí plavat.“ „Ne? To jsem nevěděl.“ | Can’t in the sentence, can’t he? in the reaction. | Ve větě je can’t, v reakci can’t he?
+“The lift was broken again.” “{Was it/Is it/Did it}? Poor you!” | „Výtah byl zase rozbitý.“ „Vážně? Chudáku!“ | The lift is it, and was stays was. | The lift je it a was zůstane was.
+# sa-lunch-dialogue | dialogue | B1 | Short answers | Two new colleagues at lunch | Dva noví kolegové na obědě | Write the missing word.
+Ivana: I started here on Monday. | Začala jsem tu v pondělí.
+Marek: Really? So {did} I! | Vážně? Já taky! | Started is the past simple, so it is so did I. | Started je minulý čas, proto so did I.
+Ivana: I don’t know anybody yet. | Ještě nikoho neznám.
+Marek: {Neither/Nor} do I. Are you in the sales team? | Já taky ne. Jsi v obchodním týmu? | I agree with a negative sentence: neither do I. | Souhlasím se zápornou větou: neither do I.
+Ivana: Yes, I {am}. And you? | Ano. A ty? | Are you …? gets I am. In a short yes you can’t use I’m. | Na Are you …? odpověz I am. V krátkém „ano“ nejde I’m.
+Marek: I’m in IT. Is the coffee machine free? | Já jsem v IT. Je kávovar volný?
+Ivana: I think {so}. Shall we go? | Myslím, že ano. Půjdeme? | Myslím, že ano = I think so. | Myslím, že ano = I think so.
+Marek: Good idea. I’m not very good before my first coffee. | Dobrý nápad. Před první kávou za moc nestojím.
+Ivana: Neither {am} I! | Já taky ne! | I’m not gives neither am I. | Z I’m not je neither am I.
+# av-choose-circle | circle | A2 | Adjectives and adverbs | Careful or carefully? | Careful, nebo carefully? | Tap the right word.
+Please drive {carefully/careful}. The road is icy. | Jeď prosím opatrně. Silnice namrzla. | How do you drive? Carefully. An adverb describes the verb. | Jak řídit? Opatrně. Příslovce popisuje sloveso.
+She’s a very {careful/carefully} driver. | Je to velmi opatrná řidička. | What driver? A careful one. An adjective describes the noun. | Jaká řidička? Opatrná. Přídavné jméno popisuje podstatné.
+The soup smells {good/well}. | Ta polévka voní dobře. | After smell, look and feel use an adjective, although Czech says “dobře”. | Po smell, look a feel použij přídavné jméno, i když čeština říká „dobře“.
+He sings really {well/good}. | Zpívá opravdu dobře. | The adverb of good is well. | Příslovce od good je well.
+The children are very {quiet/quietly} today. | Děti jsou dnes moc tiché. | After be use an adjective. | Po be použij přídavné jméno.
+They closed the door {quietly/quiet}. | Tiše zavřeli dveře. | How did they close it? Quietly. | Jak je zavřeli? Tiše.
+Your new flat looks {beautiful/beautifully}. | Tvůj nový byt vypadá krásně. | Look tells us what the flat is like, so use the adjective. | Look říká, jaký ten byt je, proto přídavné jméno.
+# av-form-gap | gap | A2 | Adjectives and adverbs | Make the adverb | Vytvoř příslovce | Change the word in brackets into an adverb.
+She answered the question very ___. (quick) | quickly | Na otázku odpověděla velmi rychle. | Quick + ly. | Quick + ly.
+He opened the letter ___. (nervous) | nervously | Nervózně otevřel dopis. | Nervous + ly. | Nervous + ly.
+We found the hotel ___. (easy) | easily | Hotel jsme našli snadno. | The y at the end changes to i: easily. | Koncové y se mění na i: easily.
+You speak English very ___. (good) | well | Mluvíš anglicky velmi dobře. | Good has its own adverb: well. | Good má vlastní příslovce: well.
+I got up ___ and missed the bus. (late) | late | Vstal jsem pozdě a ujel mi autobus. | Late stays the same. Lately means recently. | Late se nemění. Lately znamená v poslední době.
+My brother can run very ___. (fast) | fast | Můj bratr umí běhat velmi rychle. | Fast stays the same, there is no “fastly”. | Fast se nemění, „fastly“ neexistuje.
+The team played ___ and lost 5:0. (terrible) | terribly | Tým hrál hrozně a prohrál 5:0. | Terrible loses its e: terribly. | Terrible ztratí e: terribly.
+# av-hardly-quiz | quiz | B1 | Adjectives and adverbs | She works hard. She hardly works. | She works hard. She hardly works. | Choose the right meaning or word.
+She hardly works. What does it mean? | She does almost nothing. | She works a lot. | Her work is difficult. | She hardly works. Co to znamená? | Hardly means almost not. | Hardly znamená skoro ne.
+You’ve worked ___ this week. Take a day off! | hard | hardly | heavy | Tento týden jsi pracoval tvrdě. Vezmi si volno! | A lot, with effort = hard, without -ly. | Hodně, s námahou = hard, bez -ly.
+It’s so dark that I can ___ see you. | hardly | hard | badly | Je taková tma, že tě sotva vidím. | Can hardly = almost can’t. | Can hardly = sotva, skoro nemůžu.
+Have you seen any good films ___? | lately | late | later | Viděl jsi v poslední době nějaké dobré filmy? | Lately = in the last days or weeks. | Lately = v poslední době.
+There’s ___ any milk left. | hardly | hard | almost | Nezbylo skoro žádné mléko. | Hardly any = almost none. Almost would need no: almost no milk. | Hardly any = skoro žádné. S almost by muselo být no: almost no milk.
+My grandparents ___ ever eat out. | hardly | hard | nearly | Moji prarodiče skoro nikdy nechodí do restaurace. | Hardly ever = almost never. | Hardly ever = skoro nikdy.
+# av-fix-write | write | B1 | Adjectives and adverbs | Fix the adverb | Oprav příslovce | One word is wrong. Write the whole sentence correctly.
+He speaks English very good. | He speaks English very well. | Mluví velmi dobře anglicky. | Speaks is a verb, so you need the adverb well. | Speaks je sloveso, potřebuješ příslovce well.
+This cake tastes wonderfully. | This cake tastes wonderful. | Ten dort chutná úžasně. | After taste use an adjective, it says what the cake is like. | Po taste patří přídavné jméno, říká, jaký ten dort je.
+I worked hardly all day. | I worked hard all day. | Celý den jsem tvrdě pracoval. | Hardly means almost not. With a lot of effort is hard. | Hardly znamená sotva. S velkou námahou je hard.
+She was serious ill last year. | She was seriously ill last year. | Loni byla vážně nemocná. | Before another adjective (ill) use the adverb. | Před dalším přídavným jménem (ill) použij příslovce.
+You drive too fastly. | You drive too fast. | Jezdíš moc rychle. | Fast is also the adverb. | Fast je zároveň příslovce.
+I feel sadly today. | I feel sad today. | Dnes je mi smutno. | After feel use an adjective. | Po feel použij přídavné jméno.
+# ei-feel-circle | circle | A2 | Bored or boring | Tired or tiring? | Tired, nebo tiring? | Tap the right word.
+I’m so {tired/tiring}. I need to sit down. | Jsem tak unavený. Musím si sednout. | It is how I feel: -ed. | Je to to, jak se cítím: -ed.
+Looking after three small children is {tiring/tired}. | Starat se o tři malé děti je únavné. | It makes you feel tired, so it is tiring. | Unavuje tě to, proto tiring.
+The instructions were {confusing/confused}. Nobody understood them. | Návod byl matoucí. Nikdo mu nerozuměl. | The instructions cause the feeling: -ing. | Návod ten pocit způsobuje: -ing.
+Are you {interested/interesting} in old cars? | Zajímáš se o stará auta? | You have the feeling: interested in. | Ten pocit máš ty: interested in.
+We were {disappointed/disappointing} with the food. | Jídlo nás zklamalo. | We felt it, so -ed. | Cítili jsme to my, proto -ed.
+What an {exciting/excited} match! | To byl napínavý zápas! | The match gives us the feeling: -ing. | Zápas ten pocit vyvolává: -ing.
+My son is {frightened/frightening} of big dogs. | Můj syn se bojí velkých psů. | He feels it: frightened of. | Cítí to on: frightened of.
+# ei-form-gap | gap | A2 | Bored or boring | Write -ed or -ing | Doplň -ed, nebo -ing | Change the word in brackets. Use -ed or -ing.
+It rained all week. The holiday was ___. (disappoint) | disappointing | Celý týden pršelo. Dovolená byla zklamáním. | The holiday causes the feeling. | Ten pocit způsobila dovolená.
+I was ___ when I saw the bill. (shock) | shocked | Když jsem viděl účet, byl jsem v šoku. | I had the feeling. | Ten pocit jsem měl já.
+That noise is really ___. (annoy) | annoying | Ten hluk je opravdu otravný. | The noise does it to you. | Dělá ti to ten hluk.
+She’s ___ about her new job. (excite) | excited | Těší se na novou práci. | She feels it, so excited about. | Cítí to ona, proto excited about.
+Don’t be ___. Everybody makes mistakes. (embarrass) | embarrassed | Nestyď se. Každý dělá chyby. | It is about your feeling. | Jde o tvůj pocit.
+A hot bath is very ___. (relax) | relaxing | Horká koupel moc uvolňuje. | The bath makes you relaxed. | Uvolňuje tě ta koupel.
+We were ___ that the museum was free. (surprise) | surprised | Překvapilo nás, že je muzeum zdarma. | We had the feeling. | Ten pocit jsme měli my.
+# ei-which-quiz | quiz | B1 | Bored or boring | Is he bored or boring? | Je bored, nebo boring? | Choose the right word or meaning.
+“My uncle is boring.” What is the problem? | He talks and we fall asleep. | He has nothing to do. | He is tired. | „My uncle is boring.“ V čem je problém? | A boring person makes other people bored. | Boring člověk nudí ostatní.
+Kids get ___ on long car trips. | bored | boring | bore | Děti se na dlouhých cestách autem nudí. | Get + the feeling: get bored. | Get + pocit: get bored.
+It’s ___ that he forgot his own birthday. | surprising | surprised | surprise of | Je překvapivé, že zapomněl na vlastní narozeniny. | It’s + -ing says what the fact is like. | It’s + -ing říká, jaká ta skutečnost je.
+I’m ___ of the dark, I admit it. | terrified | terrifying | terrify | Přiznávám, že se hrozně bojím tmy. | I feel it: terrified of. | Cítím to já: terrified of.
+He gave me a ___ look and asked me to repeat it. | confused | confusing | confuse | Zmateně se na mě podíval a chtěl, abych to zopakoval. | He was confused, and his look showed it. | Byl zmatený a bylo to na něm vidět.
+Nothing is more ___ than waiting on the phone. | annoying | annoyed | annoy | Nic není otravnější než čekat na telefonu. | Waiting causes the feeling. | Ten pocit způsobuje čekání.
+# ei-fix-write | write | B1 | Bored or boring | Fix -ed and -ing | Oprav -ed a -ing | One word is wrong. Write the whole sentence correctly.
+I am very interesting in history. | I am very interested in history. | Moc se zajímám o dějiny. | Interesting in history would say other people find you interesting. | Interesting by znamenalo, že jsi zajímavý ty.
+The film was so bored that I fell asleep. | The film was so boring that I fell asleep. | Film byl tak nudný, že jsem usnul. | A film can’t feel anything. | Film nic necítí.
+I’m boring. Let’s play cards. | I’m bored. Let’s play cards. | Nudím se. Pojďme hrát karty. | I’m boring means that I bore other people. | I’m boring znamená, že nudím ostatní.
+It was an excited trip. | It was an exciting trip. | Byl to vzrušující výlet. | The trip gave us the feeling: -ing. | Ten pocit nám dal výlet: -ing.
+She looked very tiring after the trip. | She looked very tired after the trip. | Po cestě vypadala velmi unaveně. | She was the one who felt it: tired. | Cítila to ona: tired.
+# ae-all-every-circle | circle | A2 | All, every, whole, each, none | All, every or whole? | All, every, nebo whole? | Tap the right word.
+{Every/All/Whole} student has a locker. | Každý student má skříňku. | One noun without -s goes with every. | S jedním podstatným jménem bez -s jde every.
+{All/Every/Whole} my friends live in Brno. | Všichni moji přátelé bydlí v Brně. | More friends, and my: all my friends. | Přátel je víc a je tu my: all my friends.
+She ate the {whole/all/every} pizza! | Snědla celou pizzu! | One complete thing: the whole pizza. | Jedna celá věc: the whole pizza.
+I’ve spent {all/whole/every} the money. | Utratil jsem všechny peníze. | You can’t count money, so use all. | Peníze nejsou v angličtině počitatelné, proto all.
+The bus comes {every/all/each of} twenty minutes. | Autobus jezdí každých dvacet minut. | How often? Every twenty minutes. | Jak často? Every twenty minutes.
+It rained {all/every/whole} day, so we stayed inside. | Pršelo celý den, a tak jsme zůstali doma. | From morning to evening = all day. | Od rána do večera = all day.
+We go to the same lake {every/all/whole} summer. | Každé léto jezdíme ke stejnému jezeru. | This summer, next summer, the one after: every summer. | Letos, příští rok i potom: every summer.
+# ae-everybody-gap | gap | B1 | All, every, whole, each, none | Everybody has a story | Everybody has a story | Write one word: all, every, everybody, everything, each, whole, none.
+___ is ready, we can start. (all the people) | Everybody; Everyone | Všichni jsou připravení, můžeme začít. | All the people = everybody, with is. | Všichni = everybody, sloveso je is.
+Don’t worry, ___ will be fine. (all the things) | everything | Neboj, všechno bude v pořádku. | All the things = everything. | Všechno = everything.
+I read the ___ book in one evening. | whole | Přečetl jsem celou knihu za jediný večer. | The stands before it, and it is one thing: the whole book. | Před slovem je the a jde o jednu věc: the whole book.
+The tickets are ten euros ___. | each | Lístky stojí deset eur za kus. | Ten euros for one ticket = each. | Deset eur za jeden = each.
+I asked four shops, but ___ of them had my size. | none | Ptal jsem se ve čtyřech obchodech, ale žádný neměl mou velikost. | None of them = not one of them. | None of them = ani jeden z nich.
+She calls her mum ___ Sunday. | every; each | Každou neděli volá mamince. | How often? Every Sunday. | Jak často? Every Sunday.
+We were ___ very tired after the trip. | all | Po výletě jsme byli všichni moc unavení. | We were all … : all stands after were. | We were all …: all stojí za were.
+# ae-verb-quiz | quiz | B1 | All, every, whole, each, none | Every child is, all children are | Every child is, all children are | Choose the right words.
+Every room ___ its own bathroom. | has | have | are having | Každý pokoj má vlastní koupelnu. | After every use the singular: has. | Po every je jednotné číslo: has.
+___ the photos were taken in Rome. | All | Every | Each | Všechny fotky vznikly v Římě. | All the photos. Every would need every photo. | All the photos. S every by to bylo every photo.
+Everybody ___ to go home. | wants | want | are wanting | Všichni chtějí jít domů. | Everybody is many people, but the verb is singular. | Everybody je hodně lidí, ale sloveso je v jednotném čísle.
+Each of the rooms ___ a different colour. | has | having | are | Každý z pokojů má jinou barvu. | Each looks at them one by one: has. | Each je bere po jednom: has.
+How do you say “celou noc”? | all night | every night | all the nights | Jak se řekne „celou noc“? | All night = one night, from start to end. Every night = night after night. | All night = jedna noc od začátku do konce. Every night = noc co noc.
+“How many of them speak French?” “___.” | None | No | Nobody of them | „Kolik z nich mluví francouzsky?“ „Nikdo.“ | None can stand alone. No needs a noun: no people. | None může stát samo. K no patří podstatné jméno: no people.
+# ae-fix-write | write | B1 | All, every, whole, each, none | Fix all and every | Oprav all a every | One word is wrong. Write the whole sentence correctly.
+Every people like music. | All people like music.; Everybody likes music.; Everyone likes music. | Všichni lidé mají rádi hudbu. | People is plural, so all people, or everybody likes. | People je množné číslo, proto all people, nebo everybody likes.
+Everybody are here. | Everybody is here. | Všichni jsou tady. | Czech “jsou”, English is. | Česky „jsou“, anglicky is.
+She wants to buy all in this shop. | She wants to buy everything in this shop. | Chtěla by koupit v tomhle obchodě všechno. | All does not stand alone here. All the things = everything. | All tu nestojí samo. Všechny věci = everything.
+We waited all the day. | We waited all day.; We waited the whole day. | Čekali jsme celý den. | All day has no the. With the it is the whole day. | All day je bez the. S the je to the whole day.
+He drank the whole milk. | He drank all the milk. | Vypil všechno mléko. | You can’t count milk, so use all the. | Mléko se nedá počítat, proto all the.
+# rq-choose-circle | circle | A2 | Requests, offers and invitations | Could you, can I or would you like? | Could you, can I, nebo would you like? | Tap the right words.
+{Could you/Could I/Would you like} open the window, please? | Mohl byste prosím otevřít okno? | You want the other person to do it: could you. | Chceš, aby to udělal ten druhý: could you.
+{Can I/Can you/Do you like} have a glass of water, please? | Můžu dostat sklenici vody, prosím? | You want to get something: can I have. | Chceš něco dostat: can I have.
+{Would you like/Do you like/Are you like} some more cake? | Dáte si ještě dort? | You offer it now. Do you like cake? asks if you like it in general. | Nabízíš ho teď. Do you like cake? se ptá, jestli ho má rád obecně.
+{Shall I/Do I/Would I} help you with those bags? | Mám vám pomoct s těmi taškami? | Shall I …? offers to do something. | Shall I …? nabízí, že něco uděláš.
+Would you like {to come/come/coming} to our party? | Chtěl bys přijít na náš večírek? | After would you like comes to + verb. | Po would you like patří to + sloveso.
+Is it OK if I {sit/to sit/sitting} here? | Můžu si sem sednout? | After if I the verb has nothing in front of it. | Po if I je sloveso bez to.
+I{’d like/like/’m like} a table by the window, please. | Chtěl bych stůl u okna, prosím. | I’d like = I would like, a polite “I want”. | I’d like = I would like, zdvořilé „chci“.
+# rq-answer-quiz | quiz | A2 | Requests, offers and invitations | What do you answer? | Co odpovíš? | Choose the natural answer.
+Could you help me for a minute? | Sure, no problem. | Yes, I could it. | Yes, please. | Mohl bys mi na chvilku pomoct? | Sure says you will do it. Yes, please accepts an offer. | Sure znamená, že to uděláš. Yes, please přijímá nabídku.
+Would you like some tea? | Yes, please. | Yes, I like. | Yes, I would like it to. | Dáš si čaj? | Yes, please is the polite yes to an offer. | Yes, please je zdvořilé „ano“ na nabídku.
+Would you like to go to the cinema tonight? | I’d love to, but I’m working. | No, I don’t like. | I’d love, but I’m working. | Nechceš jít dnes večer do kina? | I’d love to keeps its to. | I’d love to si nechává to.
+Do you mind if I open the window? | No, go ahead. | Yes, please open. | No, you can’t it. | Vadilo by vám, kdybych otevřel okno? | Do you mind asks if it is a problem. No = no problem. | Do you mind se ptá, jestli to vadí. No = nevadí.
+Can I pay by card? | Yes, of course. | Yes, you pay. | Yes, I can. | Můžu platit kartou? | Of course gives permission. | Of course dává svolení.
+Shall I carry that for you? | That’s very kind, thank you. | Yes, you shall it. | No, I shall not. | Mám vám to odnést? | Thank the person for the offer. | Za nabídku poděkuj.
+# rq-restaurant-dialogue | dialogue | B1 | Requests, offers and invitations | A table by the window | Stůl u okna | Write the missing word.
+Waiter: Good evening. {Would} you like a table inside or outside? | Dobrý večer. Přejete si stůl uvnitř, nebo venku? | An offer with like: would you like. | Nabídka s like: would you like.
+Guest: Inside, please. {Could/Can} we sit by the window? | Uvnitř, prosím. Mohli bychom sedět u okna? | You ask to do something: could we or can we. | Žádáš o svolení: could we nebo can we.
+Waiter: Of course. {Can/Could/May} I take your coats? | Samozřejmě. Můžu vám vzít kabáty? | He offers to do it: can I. | Nabízí, že to udělá: can I.
+Guest: Thank you. Could you {bring} us the menu, please? | Děkujeme. Přinesl byste nám jídelní lístek? | After could you the verb has no to. The waiter brings it. | Po could you je sloveso bez to. Číšník ho přinese.
+Waiter: Here you are. Would you like {to} order drinks now? | Prosím. Chcete si už objednat pití? | Would you like + to + verb. | Would you like + to + sloveso.
+Guest: Yes. We{’d/would} like a bottle of water, please. | Ano. Dali bychom si láhev vody, prosím. | We’d like is a polite order. | We’d like je zdvořilá objednávka.
+Guest: One more thing. Do you {mind} if I charge my phone here? | Ještě něco. Nebude vám vadit, když si tu nabiju telefon? | Do you mind if I …? = is it a problem? | Do you mind if I …? = vadilo by vám?
+# rq-polite-write | write | B1 | Requests, offers and invitations | Make it polite | Řekni to zdvořile | Write the sentence again. Start with the word in brackets.
+I want a coffee. (I’d) | I’d like a coffee.; I’d like a coffee, please. | Dal bych si kávu. | I want sounds hard. I’d like is polite. | I want zní tvrdě. I’d like je zdvořilé.
+Close the door. (Could) | Could you close the door?; Could you close the door, please?; Could you please close the door? | Zavřel byste dveře? | Could you turns an order into a request. | Could you udělá z příkazu prosbu.
+Give me the menu. (Can) | Can I have the menu?; Can I have the menu, please?; Can you give me the menu?; Can you give me the menu, please?; Can you bring me the menu?; Can you bring me the menu, please?; Can I get the menu, please? | Můžu dostat jídelní lístek? | Can I have …? asks for a thing. | Can I have …? žádá o věc.
+Do you want some juice? (Would) | Would you like some juice? | Dáte si džus? | Would you like is the polite offer. | Would you like je zdvořilá nabídka.
+Come to dinner on Friday. (Would) | Would you like to come to dinner on Friday? | Nechcete přijít v pátek na večeři? | An invitation: would you like to + verb. | Pozvání: would you like to + sloveso.
+# sy-which-circle | circle | A2 | Still, yet, already, even | Still, yet or already? | Still, yet, nebo already? | Tap the right word.
+It’s midnight and he’s {still/yet/already} working. | Je půlnoc a on pořád pracuje. | It hasn’t stopped: still. | Ještě to neskončilo: still.
+Is dinner ready {yet/still/even}? I’m hungry. | Je už večeře? Mám hlad. | In a question about something we wait for, yet goes at the end. | V otázce na něco, na co čekáme, stojí yet na konci.
+She’s only four and she can {already/yet/still} read. | Jsou jí teprve čtyři a už umí číst. | Sooner than you expect: already. | Dřív, než bys čekal: already.
+The parcel hasn’t arrived {yet/already/even}. | Balík ještě nepřišel. | Not … yet = ještě ne, and we expect it. | Not … yet = ještě ne, ale čekáme ho.
+Do you {still/yet/already} live with your parents? | Bydlíš ještě s rodiči? | Has it stayed the same? Still. | Trvá to dál? Still.
+Don’t cook. I’ve {already/yet/still} eaten. | Nevař. Už jsem jedl. | It is done, sooner than expected: already. | Už je hotovo, dřív než se čekalo: already.
+He {still/yet/already} hasn’t paid me back! It’s been a year. | Pořád mi to nevrátil! Už je to rok. | Still before hasn’t shows that you are not happy about it. | Still před hasn’t ukazuje, že tě to štve.
+# sy-word-gap | gap | B1 | Still, yet, already, even | One small word | Jedno malé slovo | Write still, yet, already, even or anymore.
+I can’t cook. I can’t ___ make toast. | even | Neumím vařit. Neumím ani udělat toast. | Not even = ani. | Not even = ani.
+We were friends at school, but we don’t talk ___. | anymore; any more | Ve škole jsme byli kamarádi, ale už se nebavíme. | It has stopped: not … anymore. | Už to skončilo: not … anymore.
+I sent the e-mail on Monday and they ___ haven’t answered. | still | E-mail jsem poslal v pondělí a oni pořád neodpověděli. | Before haven’t only still fits. | Před haven’t patří jen still.
+Have you booked the hotel ___? | yet; already | Už jsi zarezervoval hotel? | At the end of a question: yet. Already is possible when you are surprised. | Na konci otázky yet. Already jde, když jsi překvapený.
+It’s cold today, but tomorrow will be ___ colder. | even; still | Dnes je zima, ale zítra bude ještě větší. | Even + colder = ještě zimnější. | Even + colder = ještě větší zima.
+It’s only October and the shops ___ have Christmas trees. | already | Je teprve říjen a v obchodech už mají vánoční stromky. | Sooner than you expect: already. | Dřív, než bys čekal: already.
+# sy-order-order | order | B1 | Still, yet, already, even | Where does it go? | Kam to patří? | Put the words in order.
+I haven’t finished my homework yet. | Ještě nemám hotový úkol. | Yet goes to the end. | Yet patří na konec.
+She has already left the office.; She has left the office already. | Už odešla z kanceláře. | Already goes between has and left, or at the end. | Already patří mezi has a left, nebo na konec.
+They are still waiting for the bus. | Pořád čekají na autobus. | Still goes after are. | Still patří za are.
+He didn’t even say goodbye. | Ani se nerozloučil. | Even goes after didn’t. | Even patří za didn’t.
+She doesn’t work here anymore. | Už tady nepracuje. | Anymore goes to the end. | Anymore patří na konec.
+The door still doesn’t open. | Dveře pořád nejdou otevřít. | Still stands before doesn’t. | Still stojí před doesn’t.
+# sy-uz-jeste-quiz | quiz | B1 | Still, yet, already, even | Už, ještě, ani: say it in English | Už, ještě, ani: řekni to anglicky | Choose the right translation.
+Ještě nejsem připravený. | I’m not ready yet. | I’m yet ready. | I’m already not ready. | Ještě nejsem připravený. | Ještě ne = not … yet. | Ještě ne = not … yet.
+Už nekouřím. | I don’t smoke anymore. | I already don’t smoke. | I don’t smoke yet. | Už nekouřím. | Už ne = not … anymore. Not yet would mean “ještě ne”. | Už ne = not … anymore. Not yet by bylo „ještě ne“.
+Ještě prší. | It’s still raining. | It’s yet raining. | It’s even raining. | Ještě prší. | Ještě (it goes on) = still. | Ještě (trvá to dál) = still.
+Už jsem tam byl. | I’ve already been there. | I’ve still been there. | I’ve been there yet. | Už jsem tam byl. | Už (it is done) = already. | Už (je to hotové) = already.
+Ani se nepodíval. | He didn’t even look. | He didn’t already look. | He even looked not. | Ani se nepodíval. | Ani = not even. | Ani = not even.
+I když prší, půjdeme. | We’ll go even if it rains. | We’ll go even it rains. | We’ll go still if it rains. | I když prší, půjdeme. | Before a whole sentence you need even if or even though, not only even. | Před celou větou musí být even if nebo even though, samotné even nestačí.

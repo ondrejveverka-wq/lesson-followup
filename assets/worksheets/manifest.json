@@ -410,5 +410,29 @@
  "Clothes": {
   "file": "clothes-worksheet.png",
   "level": "A1 to A2"
+ },
+ "Adjectives and adverbs": {
+  "file": "adjectives-and-adverbs-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "All, every, whole, each, none": {
+  "file": "all-every-whole-each-none-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Requests, offers and invitations": {
+  "file": "requests-offers-and-invitations-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Short answers, so do I": {
+  "file": "short-answers-so-do-i-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Still, yet, already, even": {
+  "file": "still-yet-already-even-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Bored or boring": {
+  "file": "bored-or-boring-worksheet.png",
+  "level": "A2 to B1"
  }
 }
