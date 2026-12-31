@@ -1,0 +1,186 @@
+# doc-who-quiz | quiz | A2 | At the doctor and in hospital | Who helps you? | Kdo ti pomůže? | Choose the right word.
+A ___ looks after people in a hospital ward. | nurse | chemist | dentist | O pacienty na oddělení se stará sestra. | A nurse cares for patients. | Nurse se stará o pacienty.
+You buy your medicine from a ___. | pharmacist | surgeon | patient | Léky koupíš u lékárníka. | A pharmacist works in a chemist’s. | Pharmacist pracuje v lékárně.
+A ___ does operations. | surgeon | receptionist | porter | Chirurg operuje. | A surgeon operates. | Surgeon operuje.
+A person who is being treated is a ___. | patient | visitor | guest | Člověk, který se léčí, je pacient. | patient = the person who is treated. | patient = léčený člověk.
+If your tooth hurts, you see a ___. | dentist | vet | optician | S bolavým zubem jdeš k zubaři. | A dentist looks after teeth. | Dentist se stará o zuby.
+# doc-advice-circle | circle | A2 | At the doctor and in hospital | Doctor’s advice | Rady lékaře | Tap the right words.
+You should {stay/to stay} in bed. | Měl byste zůstat v posteli. | should + verb without to. | should + sloveso bez to.
+{Take/Make} one tablet after meals. | Po jídle si vezměte jednu tabletu. | take a tablet. | take a tablet.
+You mustn’t {drive/driving} after this medicine. | Po tomhle léku nesmíte řídit. | mustn’t + verb. | mustn’t + sloveso.
+Drink {plenty of/many} water. | Pijte hodně vody. | plenty of + water. | plenty of + voda.
+Come back if you don’t feel {better/best} on Friday. | Přijďte znovu, když vám v pátek nebude lépe. | feel better. | feel better.
+# doc-appoint-dialogue | dialogue | B1 | At the doctor and in hospital | Making an appointment | Objednání k lékaři | Complete the conversation.
+Caller: I’d like to make an {appointment/meeting point}. | Chtěl bych se objednat. | make an appointment. | make an appointment.
+Receptionist: Is it {urgent/hurry}? | Je to akutní? | urgent = it cannot wait. | urgent = nepočká to.
+Caller: I’ve had a cough {for/since} a week. | Kašlu už týden. | for + a length of time. | for + délka času.
+Receptionist: Have you got a {temperature/heat}? | Máte teplotu? | have a temperature. | have a temperature.
+Caller: Yes, and my chest {hurts/aches me}. | Ano, a bolí mě na hrudi. | my chest hurts. | my chest hurts.
+# doc-symptom-write | write | B1 | At the doctor and in hospital | Say it correctly | Řekni to správně | One thing is wrong. Write the whole sentence correctly.
+I have a pain of my stomach. | I have a pain in my stomach. | Bolí mě břicho. | a pain in + part of the body. | a pain in + část těla.
+She is in hospital since Monday. | She has been in hospital since Monday.; She’s been in hospital since Monday. | Od pondělí leží v nemocnici. | since needs the present perfect. | since vyžaduje předpřítomný čas.
+I feel myself sick. | I feel sick. | Je mi špatně. | feel takes no myself. | po feel se myself neříká.
+He made an operation last year. | He had an operation last year. | Loni byl na operaci. | the patient has an operation. | pacient: have an operation.
+I am allergic on nuts. | I am allergic to nuts.; I’m allergic to nuts. | Mám alergii na ořechy. | allergic to. | allergic to.
+# cty-language-quiz | quiz | A2 | Countries & Nationalities | Which language? | Jakým jazykem? | Choose the right word.
+People in Austria mostly speak ___. | German | Austrian | Germany | V Rakousku se mluví hlavně německy. | Austria has no language called Austrian. | Jazyk „rakouština“ se neříká.
+In Brazil they speak ___. | Portuguese | Brazilian | Spanish | V Brazílii se mluví portugalsky. | Brazil’s language is Portuguese. | V Brazílii se mluví portugalsky.
+The language of Mexico is ___. | Spanish | Mexican | Portuguese | V Mexiku se mluví španělsky. | Mexicans speak Spanish. | Mexičané mluví španělsky.
+In the Netherlands people speak ___. | Dutch | Netherlands | Danish | V Nizozemsku se mluví nizozemsky. | Dutch is the language. | Dutch je ten jazyk.
+In Switzerland there ___ four national languages. | are | is | has | Švýcarsko má čtyři národní jazyky. | there are + plural. | there are + množné číslo.
+# cty-people-gap | gap | A2 | Countries & Nationalities | Where are they from? | Odkud jsou? | Write the nationality of the country in brackets.
+Marie is ___. (France) | French | Marie je Francouzka. | France, French. | France, French.
+Yuki is ___. (Japan) | Japanese | Yuki je z Japonska. | Japan, Japanese. | Japan, Japanese.
+They are ___. (Poland) | Polish | Jsou to Poláci. | Poland, Polish. | Poland, Polish.
+My boss is ___. (Greece) | Greek | Můj šéf je Řek. | Greece, Greek. | Greece, Greek.
+I am ___. (the Czech Republic) | Czech | Jsem Čech. | Czech, with a capital C. | Czech s velkým C.
+# cty-capital-circle | circle | A2 | Countries & Nationalities | Capital letters and the | Velká písmena a the | Tap the right words.
+I speak {English/english}. | Mluvím anglicky. | languages take a capital letter. | jazyky se píšou s velkým písmenem.
+She lives in {the USA/USA}. | Bydlí v USA. | the USA. | před USA je the.
+We are going to {Spain/the Spain}. | Jedeme do Španělska. | no the before Spain. | před Spain není the.
+He comes from {the Netherlands/Netherlands}. | Pochází z Nizozemska. | a plural name: the. | množné jméno: the.
+{The French/French} are proud of their food. | Francouzi jsou na své jídlo hrdí. | the + nationality = the people. | the + národnost = lidé.
+# cty-meet-dialogue | dialogue | A2 | Countries & Nationalities | At a language camp | Na jazykovém táboře | Complete the conversation.
+Lina: Where {are you/do you be} from? | Odkud jsi? | Where are you from? | Where are you from?
+Pavel: I’m from {Czechia/Czech}. | Jsem z Česka. | the country is Czechia. | země je Czechia.
+Lina: So you’re {Czech/Czechia}. | Takže jsi Čech. | the person is Czech. | člověk je Czech.
+Pavel: Yes. And what {nationality/nation name} are you? | Ano. A jaké jsi národnosti ty? | what nationality are you? | what nationality are you?
+Lina: I’m {Swedish/Sweden}, but I live in Norway. | Jsem Švédka, ale žiju v Norsku. | Sweden, Swedish. | Sweden, Swedish.
+# cty-fix-write | write | A2 | Countries & Nationalities | Fix the country | Oprav větu o zemi | One thing is wrong. Write the whole sentence correctly.
+He is from Germany, so he is Germany. | He is from Germany, so he is German. | Je z Německa, takže je Němec. | the person is German. | člověk je German.
+I learn italian at school. | I learn Italian at school. | Ve škole se učím italsky. | capital I. | velké I.
+What country do you come? | What country do you come from?; Which country do you come from? | Z jaké jsi země? | come from. | come from.
+She is an English. | She is English.; She is an Englishwoman. | Je to Angličanka. | no a before English alone. | před samotným English není a.
+Vienna is the capital city from Austria. | Vienna is the capital city of Austria.; Vienna is the capital of Austria. | Vídeň je hlavní město Rakouska. | the capital of. | the capital of.
+# htl-book-dialogue | dialogue | A2 | Hotel stay | Booking a room | Rezervace pokoje | Complete the conversation.
+Guest: I’d like to {book/reserve for me} a room, please. | Chtěl bych si zamluvit pokoj. | book a room. | book a room.
+Clerk: For how many {nights/night}? | Na kolik nocí? | how many + plural. | how many + množné číslo.
+Guest: Two. A {double/twice} room. | Na dvě. Dvoulůžkový pokoj. | a double room. | a double room.
+Clerk: Is breakfast {included/inside} in the price? Yes, it is. | Je snídaně v ceně? Ano, je. | included in the price. | included in the price.
+Guest: What time is {check-out/go-out}? | V kolik se odhlašuje? | check-out = leaving the hotel. | check-out = odhlášení.
+# htl-words-quiz | quiz | A2 | Hotel stay | At the reception | Na recepci | Choose the right word.
+You open the door with a key ___. | card | paper | ticket | Dveře otevřeš kartou. | a key card. | a key card.
+We went up to our room in the ___. | lift | ladder | escalator stairs | Do pokoje jsme vyjeli výtahem. | a lift goes up and down. | lift jezdí nahoru a dolů.
+Can you ___ me at seven, please? | wake | stand | rise | Můžete mě vzbudit v sedm? | wake somebody. | wake somebody.
+Your room is on the third ___. | floor | ground | level up | Váš pokoj je ve třetím patře. | floor = storey. | floor = patro.
+I’d like to ___ a complaint. | make | do | say | Chtěl bych si stěžovat. | make a complaint. | make a complaint.
+# htl-polite-order | order | A2 | Hotel stay | Asking politely | Zdvořilé prosby | Put the words in the right order.
+Could we have two more towels? | Mohli bychom dostat další dva ručníky? | Could we have…? | Could we have…?
+Is there a safe in the room? | Je v pokoji trezor? | Is there a…? | Is there a…?
+Can I leave my bag here? | Můžu si tu nechat tašku? | Can I + verb. | Can I + sloveso.
+What time is breakfast served? | V kolik se podává snídaně? | is served = passive. | is served = trpný rod.
+The shower does not work. | Sprcha nefunguje. | does not + verb. | does not + sloveso.
+# htl-problem-gap | gap | A2 | Hotel stay | There’s a problem | Máme problém | Write too or enough.
+The room is ___ noisy to sleep. | too | V pokoji je moc hluk na spaní. | too = more than is good. | too = víc, než je dobré.
+The water isn’t hot ___. | enough | Voda není dost teplá. | adjective + enough. | přídavné jméno + enough.
+There aren’t ___ pillows. | enough | Není tu dost polštářů. | enough + noun. | enough + jméno.
+The bed is ___ small for two. | too | Postel je pro dva moc malá. | too small. | too small.
+It’s ___ cold in here. | too | Je tu moc zima. | too + adjective. | too + přídavné jméno.
+# htl-fix-write | write | A2 | Hotel stay | Fix the hotel sentence | Oprav větu z hotelu | One thing is wrong. Write the whole sentence correctly.
+We stayed in the hotel during three nights. | We stayed in the hotel for three nights.; We stayed at the hotel for three nights. | V hotelu jsme zůstali tři noci. | for + length of time. | for + délka.
+I have a reservation on the name Novak. | I have a reservation in the name of Novak.; I have a reservation under the name Novak. | Mám rezervaci na jméno Novak. | in the name of, or under the name. | in the name of nebo under the name.
+Can you borrow me an iron? | Can you lend me an iron? | Můžete mi půjčit žehličku? | the giver lends. | kdo dává, lend.
+The informations about the trips are at the desk. | The information about the trips is at the desk. | Informace o výletech jsou na recepci. | information has no plural. | information nemá množné číslo.
+We arrived to the hotel late. | We arrived at the hotel late. | Do hotelu jsme dorazili pozdě. | arrive at. | arrive at.
+# dip-soften-order | order | C1 | Diplomatic English | Take the edge off | Obruste hrany | Put the words in the right order.
+I wonder whether we might look at this again. | Nevím, jestli bychom se na to nemohli podívat znovu. | I wonder whether we might… is very soft. | I wonder whether we might… je velmi jemné.
+That may not be entirely accurate. | To možná není úplně přesné. | not entirely softens “wrong”. | not entirely zmírňuje.
+We were rather hoping for an earlier date. | Doufali jsme spíš v dřívější termín. | were hoping = a gentle wish. | were hoping je jemné přání.
+Would it be possible to revisit the figures? | Bylo by možné se vrátit k číslům? | Would it be possible to…? | Would it be possible to…?
+I see your point, and yet I have doubts. | Chápu vás, a přesto mám pochybnosti. | agree first, then disagree. | nejdřív uznat, pak nesouhlasit.
+# dip-refuse-write | write | C1 | Diplomatic English | Say it better | Řekni to lépe | Rewrite the blunt sentence with the words in brackets.
+No. (I’m afraid that won’t be possible) | I’m afraid that won’t be possible.; I am afraid that will not be possible.; I’m afraid that will not be possible. | Obávám se, že to nepůjde. | I’m afraid softens a refusal. | I’m afraid zmírňuje odmítnutí.
+You’re late. (we had expected this a little earlier) | We had expected this a little earlier. | Čekali jsme to o něco dřív. | talk about the thing, not the person. | mluvte o věci, ne o člověku.
+I hate this plan. (I have some reservations about this plan) | I have some reservations about this plan. | K tomu plánu mám jisté výhrady. | reservations = polite doubts. | reservations jsou zdvořilé pochybnosti.
+Send it today. (I’d be grateful if you could send it today) | I’d be grateful if you could send it today.; I would be grateful if you could send it today. | Byl bych vděčný, kdybyste to poslali dnes. | I’d be grateful if you could. | I’d be grateful if you could.
+You’re wrong. (I’m not sure I’d agree) | I’m not sure I’d agree.; I am not sure I would agree.; I’m not sure I would agree. | Nejsem si jistý, že bych souhlasil. | I’m not sure I’d agree. | I’m not sure I’d agree.
+# dip-meaning-circle | circle | C1 | Diplomatic English | Between the lines | Mezi řádky | Tap what the speaker means.
+“We’ll certainly bear it in mind.” means {probably not/definitely yes}. | Budeme to mít na paměti často znamená spíš ne. | a polite way not to promise. | zdvořile nic neslibuje.
+“With respect, …” often introduces {disagreement/praise}. | Se vší úctou často uvádí nesouhlas. | With respect warns of a no. | With respect ohlašuje nesouhlas.
+“It’s a bit of a challenge.” can mean it’s {a serious problem/easy}. | Trochu výzva může znamenat vážný problém. | understatement. | zlehčování.
+“Perhaps we could park this.” means {leave it for later/drive away}. | Park this znamená odložme to. | park an idea = delay it. | park an idea = odložit.
+“I might have missed something.” often means {I think you’re wrong/I wasn’t listening}. | Možná mi něco uniklo často znamená myslím, že se pletete. | a face-saving way to object. | námitka, která nikoho neshodí.
+# dip-meeting-gap | gap | C1 | Diplomatic English | Chairing a meeting | Vedení porady | Write the missing word.
+Could I just come ___ here? | in | Mohu vám do toho vstoupit? | come in = join the talk. | come in = vstoupit do řeči.
+If I might ___ to your earlier point. | return; go | Dovolte mi vrátit se k tomu, co jste řekl dřív. | return to a point. | return to a point.
+I take your point; having said ___, costs matter. | that | Beru to, ale na nákladech záleží. | having said that = but. | having said that = ale.
+Shall we move ___ to the next item? | on | Přejdeme k dalšímu bodu? | move on. | move on.
+Let’s agree to ___ on this one. | differ; disagree | V tomhle se shodneme, že se neshodneme. | agree to differ. | agree to differ.
+# smt-open-quiz | quiz | A2 | Small talk: start, keep going, finish | Start a chat | Začni povídat | Choose the best words.
+Nice weather today, ___? | isn’t it | is it not be | doesn’t it | Dneska je hezky, viďte? | is → isn’t it. | is → isn’t it.
+Hi, I’m Jana. I don’t think we’ve ___. | met | meet | meeting | Ahoj, jsem Jana. Myslím, že se neznáme. | we’ve met. | we’ve met.
+How was your ___ here? | journey | travel | voyage up | Jak se vám sem cestovalo? | a journey = one trip. | journey = jedna cesta.
+So, how do you ___ Tom? | know | meet now | recognise | Tak odkud znáte Toma? | How do you know…? | How do you know…?
+Is this your first ___ here? | time | turn | round | Jste tu poprvé? | your first time. | your first time.
+# smt-keep-circle | circle | B1 | Small talk: start, keep going, finish | Show you’re listening | Ukaž, že posloucháš | Tap the natural reply.
+“I’ve just moved here.” “Oh, {have you/do you}?” | Zrovna jsem se přistěhoval. Vážně? | repeat the helping verb. | zopakuj pomocné sloveso.
+“I love climbing.” “{Do you/Are you}? Where do you go?” | Miluju lezení. Jo? A kam chodíš? | love → Do you? | love → Do you?
+“We got a puppy.” “How {lovely/love}!” | Máme štěně. To je krása! | How + adjective! | How + přídavné jméno!
+“I failed my test.” “Oh no, what a {shame/ashamed}.” | Neudělal jsem test. Ach jo, to je škoda. | What a shame. | What a shame.
+“I’m off to Peru.” “That {sounds/hears} exciting.” | Jedu do Peru. To zní skvěle. | That sounds + adjective. | That sounds + přídavné jméno.
+# smt-finish-order | order | B1 | Small talk: start, keep going, finish | Say goodbye nicely | Slušně se rozluč | Put the words in the right order.
+Anyway, I should let you get on. | No nic, nebudu vás zdržovat. | a polite way to stop. | zdvořilé ukončení.
+It was great talking to you. | Moc rád jsem si popovídal. | It was great + -ing. | It was great + -ing.
+I must be going, I’m afraid. | Bohužel už musím jít. | I must be going. | I must be going.
+Let’s catch up again soon. | Zase se brzy sejdeme a popovídáme. | catch up = talk about news. | catch up = probrat novinky.
+Say hello to your family from me. | Pozdravujte ode mě rodinu. | say hello to… from me. | say hello to… from me.
+# smt-question-gap | gap | B1 | Small talk: start, keep going, finish | Keep the ball rolling | Ať řeč nestojí | Write the missing word.
+What do you ___ in your free time? | do | Co děláš ve volném čase? | What do you do…? | What do you do…?
+Have you been ___ anywhere nice lately? | to | Byl jsi v poslední době někde hezky? | been to. | been to.
+How ___ you? Any plans for the weekend? | about | A co ty? Máš plány na víkend? | How about you? | How about you?
+What was it ___ living there? | like | Jaké to bylo tam žít? | What was it like? | What was it like?
+How long have you ___ working here? | been | Jak dlouho tu pracujete? | have been working. | have been working.
+# smt-party-dialogue | dialogue | B1 | Small talk: start, keep going, finish | At a party | Na oslavě | Complete the conversation.
+Kim: Great music, {isn’t it/is it}? | Skvělá hudba, viď? | music → isn’t it. | music → isn’t it.
+Oli: Yes. Are you a friend {of/to} Sam’s? | Jo. Ty jsi Samův kamarád? | a friend of Sam’s. | a friend of Sam’s.
+Kim: We {work/are working} together. And you? | Pracujeme spolu. A ty? | a lasting job: present simple. | trvalá práce: přítomný prostý.
+Oli: I’m his neighbour. Can I get you a {drink/drinking}? | Jsem jeho soused. Můžu ti přinést něco k pití? | a drink. | a drink.
+Kim: That’s {kind/kindly} of you. | To jsi moc hodný. | kind of you. | kind of you.
+# smt-safe-quiz | quiz | A2 | Small talk: start, keep going, finish | Safe to ask? | Na co se ptát? | Choose the question that fits small talk.
+At a first meeting you can ask: “___” | Where are you from? | How much do you earn? | How old are you? | Na prvním setkání se můžeš zeptat, odkud kdo je. | Money and age are private. | Peníze a věk jsou soukromé.
+In a lift you might say: “___” | Busy day? | Are you married? | What’s your address? | Ve výtahu stačí: Máte dneska fofr? | keep it light. | jen zlehka.
+After a holiday ask: “___” | Did you have a good time? | What did it cost? | Why did you go there? | Po dovolené: Užili jste si to? | have a good time. | have a good time.
+When you don’t hear well, say: “___” | Sorry, could you say that again? | What? | Speak! | Když špatně slyšíš, popros o zopakování. | Sorry + could you…? | Sorry + could you…?
+To a new colleague: “___” | How are you settling in? | Why did you leave your job? | Are you any good? | Novému kolegovi: Jak se zabydluješ? | settle in = get used to a new place. | settle in = zabydlet se.
+# smt-fix-write | write | B1 | Small talk: start, keep going, finish | Fix the chat | Oprav hovor | One thing is wrong. Write the whole sentence correctly.
+How is it going with you, what do you do the weekend? | How is it going? What are you doing at the weekend?; How’s it going? What are you doing at the weekend?; How is it going? What are you doing this weekend?; How’s it going? What are you doing this weekend? | Jak to jde? Co děláš o víkendu? | a plan: present continuous. | plán: přítomný průběhový.
+I am here since two hours. | I have been here for two hours.; I’ve been here for two hours. | Jsem tu dvě hodiny. | have been + for. | have been + for.
+Nice to meet you too much. | Nice to meet you.; Very nice to meet you. | Rád tě poznávám. | no too much here. | too much sem nepatří.
+What means your name? | What does your name mean? | Co znamená tvé jméno? | What does… mean? | What does… mean?
+Thank you for the talking. | Thank you for the chat.; Thanks for the chat.; Thank you for talking. | Díky za popovídání. | a chat = a friendly talk. | chat = přátelský rozhovor.
+# c1s-agree-quiz | quiz | C1 | C1 Speaking: Linking & Interaction | Bring your partner in | Zapoj partnera | Choose the best words.
+You want your partner’s view: “___” | Where do you stand on that? | What is your standing? | Where are you standing? | Chceš znát partnerův názor. | Where do you stand = what do you think. | Where do you stand = co si myslíš.
+You build on an idea: “___ to that, I’d add the cost.” | Adding | Additionally of | Plus than | K tomu bych přidal cenu. | Adding to that. | Adding to that.
+You disagree gently: “I see it slightly ___.” | differently | different | difference | Vidím to trochu jinak. | see it differently. | see it differently.
+You move on: “Shall we ___ on to the next picture?” | move | pass over | walk | Přejdeme k dalšímu obrázku? | move on. | move on.
+You need time: “That’s an interesting one; let me ___.” | think | to think | thinking | To je zajímavé, nechte mě přemýšlet. | let me + verb. | let me + sloveso.
+# c1s-signpost-order | order | C1 | C1 Speaking: Linking & Interaction | Guide the listener | Veď posluchače | Put the words in the right order.
+To start with, both pictures show teamwork. | Zaprvé, oba obrázky ukazují spolupráci. | To start with opens. | To start with otvírá.
+Having said that, the mood is quite different. | Na druhou stranu je nálada dost jiná. | Having said that = but. | Having said that = ale.
+What strikes me most is the silence. | Nejvíc mě zaujme to ticho. | What… is… stresses one thing. | What… is… zdůrazňuje.
+As far as money goes, I have no idea. | Co se peněz týče, netuším. | As far as… goes. | As far as… goes.
+All things considered, I’d choose the first. | Když to všechno vezmu, vybral bych první. | All things considered closes. | All things considered uzavírá.
+# c1s-fix-write | write | C1 | C1 Speaking: Linking & Interaction | Polish the answer | Vybruste odpověď | One thing is wrong. Write the whole sentence correctly.
+In the other hand, it saves time. | On the other hand, it saves time. | Na druhou stranu to šetří čas. | on the other hand. | on the other hand.
+I am agree with what you say. | I agree with what you say. | Souhlasím s tím, co říkáte. | agree is a verb. | agree je sloveso.
+Despite of the price, people buy it. | Despite the price, people buy it.; In spite of the price, people buy it. | I přes cenu to lidé kupují. | despite without of. | despite bez of.
+It depends of the person. | It depends on the person. | Záleží na člověku. | depend on. | depend on.
+Let me to explain what I mean. | Let me explain what I mean. | Vysvětlím, co tím myslím. | let me + verb. | let me + sloveso.
+# c1s-talk-dialogue | dialogue | C1 | C1 Speaking: Linking & Interaction | The exam task | Zkoušková úloha | Complete the conversation.
+A: Shall I {kick/hit} off? | Mám začít? | kick off = start. | kick off = začít.
+B: Please do. What strikes you {first/firstly of}? | Prosím. Co tě zaujme jako první? | what strikes you first. | what strikes you first.
+A: The crowd. Would you go {along/away} with that? | Ten dav. Souhlasil bys? | go along with = agree. | go along with = souhlasit.
+B: Up to a {point/dot}, but the weather matters too. | Do jisté míry, ale záleží i na počasí. | up to a point. | up to a point.
+A: Fair {enough/too}. So which one do we choose? | Dobrá. Tak který vybereme? | Fair enough. | Fair enough.
+# c1s-rephrase-circle | circle | C1 | C1 Speaking: Linking & Interaction | When the word is missing | Když chybí slovo | Tap the right words.
+It’s a kind {of/from} tool you use in the garden. | Je to takové nářadí na zahradu. | a kind of. | a kind of.
+What I’m trying {to say/saying} is that habits matter. | Chci tím říct, že záleží na zvycích. | try to say. | try to say.
+Let me put it {another/other} way. | Řeknu to jinak. | put it another way. | put it another way.
+I can’t think of the word, but it’s {used/using} for cutting. | Nemůžu si vzpomenout na to slovo, ale používá se to na řezání. | used for + -ing. | used for + -ing.
+In other {words/terms of}, we were lucky. | Jinými slovy, měli jsme štěstí. | in other words. | in other words.
+# c1s-contrast-gap | gap | C1 | C1 Speaking: Linking & Interaction | Compare two pictures | Porovnej dva obrázky | Write the missing word.
+The first is calm, ___ the second is hectic. | whereas; while; whilst | První je klidný, zatímco druhý je hektický. | whereas compares. | whereas porovnává.
+Both show people ___ a deadline. | facing | Oba ukazují lidi před termínem. | face a deadline. | face a deadline.
+___ contrast, the office looks empty. | In; By | Naproti tomu kancelář vypadá prázdná. | in contrast, or by contrast. | in contrast nebo by contrast.
+The man seems far ___ relaxed than the woman. | more; less | Muž působí mnohem uvolněněji než žena. | far more / far less. | far more nebo far less.
+They could well ___ waiting for news. | be | Dost možná čekají na zprávy. | could well be. | could well be.
