@@ -11,28 +11,28 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1203 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1227 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 213 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 339 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 378 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 349 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 392 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 217 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 108 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 267 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 239 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 273 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 244 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
 - [Sorting exercises](https://lessonfollowup.com/practice/type-sorting.html): 55 exercises.
-- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 54 exercises.
+- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 55 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 86 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 72 exercises.
-- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 29 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 92 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 76 exercises.
+- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 31 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 41 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
@@ -90,6 +90,7 @@ Good to know:
 - [Relative clauses exercises](https://lessonfollowup.com/practice/topic-relative-clauses.html): 11 exercises.
 - [So, such, too, enough exercises](https://lessonfollowup.com/practice/topic-so-such-too-enough.html): 10 exercises.
 - [Question tags exercises](https://lessonfollowup.com/practice/topic-question-tags.html): 9 exercises.
+- [Short answers, so do I exercises](https://lessonfollowup.com/practice/topic-short-answers-so-do-i.html): 6 exercises.
 - [There is, there are exercises](https://lessonfollowup.com/practice/topic-there-is-there-are.html): 10 exercises.
 - [Have and have got exercises](https://lessonfollowup.com/practice/topic-have-and-have-got.html): 5 exercises.
 - [Have something done exercises](https://lessonfollowup.com/practice/topic-have-something-done.html): 10 exercises.
@@ -135,6 +136,11 @@ Good to know:
 - [What's happening right now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html): 13 exercises.
 - [Singular and plural exercises](https://lessonfollowup.com/practice/topic-singular-and-plural.html): 4 exercises.
 - [Word order exercises](https://lessonfollowup.com/practice/topic-word-order.html): 4 exercises.
+- [Adjectives and adverbs exercises](https://lessonfollowup.com/practice/topic-adjectives-and-adverbs.html): 4 exercises.
+- [Bored or boring exercises](https://lessonfollowup.com/practice/topic-bored-or-boring.html): 4 exercises.
+- [All, every, whole, each, none exercises](https://lessonfollowup.com/practice/topic-all-every-whole-each-none.html): 4 exercises.
+- [Requests, offers and invitations exercises](https://lessonfollowup.com/practice/topic-requests-offers-and-invitations.html): 4 exercises.
+- [Still, yet, already, even exercises](https://lessonfollowup.com/practice/topic-still-yet-already-even.html): 4 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 4 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 5 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 6 exercises.
@@ -718,6 +724,16 @@ Good to know:
 - [Place first, then time](https://lessonfollowup.com/practice/e/wo-place-time-order.html): Word order, Word order. Put the words in order.
 - [Which place is right?](https://lessonfollowup.com/practice/e/wo-which-circle.html): Choose the right form, Word order. Tap the part that is in the right order.
 - [Fix the word order](https://lessonfollowup.com/practice/e/wo-fix-write.html): Write the sentence, Word order. The words are right, the order is Czech. Write the sentence in English order.
+- [Yes, I do. No, she can’t.](https://lessonfollowup.com/practice/e/sa-short-gap.html): Gap fill, Short answers. Finish the short answer with one word.
+- [I think so, I hope not](https://lessonfollowup.com/practice/e/sa-think-so-quiz.html): Multiple choice, Short answers. Choose the best answer.
+- [Careful or carefully?](https://lessonfollowup.com/practice/e/av-choose-circle.html): Choose the right form, Adjectives and adverbs. Tap the right word.
+- [Make the adverb](https://lessonfollowup.com/practice/e/av-form-gap.html): Gap fill, Adjectives and adverbs. Change the word in brackets into an adverb.
+- [Tired or tiring?](https://lessonfollowup.com/practice/e/ei-feel-circle.html): Choose the right form, Bored or boring. Tap the right word.
+- [Write -ed or -ing](https://lessonfollowup.com/practice/e/ei-form-gap.html): Gap fill, Bored or boring. Change the word in brackets. Use -ed or -ing.
+- [All, every or whole?](https://lessonfollowup.com/practice/e/ae-all-every-circle.html): Choose the right form, All, every, whole, each, none. Tap the right word.
+- [Could you, can I or would you like?](https://lessonfollowup.com/practice/e/rq-choose-circle.html): Choose the right form, Requests, offers and invitations. Tap the right words.
+- [What do you answer?](https://lessonfollowup.com/practice/e/rq-answer-quiz.html): Multiple choice, Requests, offers and invitations. Choose the natural answer.
+- [Still, yet or already?](https://lessonfollowup.com/practice/e/sy-which-circle.html): Choose the right form, Still, yet, already, even. Tap the right word.
 - [At home: make or do?](https://lessonfollowup.com/practice/e/make-do-home-circle.html): Choose the right form, Make or do. Tap the right word.
 - [who for people, which for things](https://lessonfollowup.com/practice/e/rel-people-things-circle.html): Choose the right form, Relative clauses. Tap the right word.
 - [so nice, such a nice day](https://lessonfollowup.com/practice/e/so-such-a-circle.html): Choose the right form, So, such, too, enough. Tap the right words.
@@ -1057,6 +1073,20 @@ Good to know:
 - [After a preposition, after an adjective](https://lessonfollowup.com/practice/e/ing-to-meaning-quiz.html): Multiple choice, Verbs with -ing or to. Choose the right form.
 - [Build the sentence: -ing or to](https://lessonfollowup.com/practice/e/ing-to-build-order.html): Word order, Verbs with -ing or to. Put the words in order.
 - [I want you to come](https://lessonfollowup.com/practice/e/ing-to-person-circle.html): Choose the right form, Verbs with -ing or to. Czech uses “abys”. What does English use?
+- [Oh, did you? Show interest](https://lessonfollowup.com/practice/e/sa-really-circle.html): Choose the right form, Short answers. Tap the reaction that fits.
+- [Two new colleagues at lunch](https://lessonfollowup.com/practice/e/sa-lunch-dialogue.html): Conversation, Short answers. Write the missing word.
+- [She works hard. She hardly works.](https://lessonfollowup.com/practice/e/av-hardly-quiz.html): Multiple choice, Adjectives and adverbs. Choose the right meaning or word.
+- [Fix the adverb](https://lessonfollowup.com/practice/e/av-fix-write.html): Write the sentence, Adjectives and adverbs. One word is wrong. Write the whole sentence correctly.
+- [Is he bored or boring?](https://lessonfollowup.com/practice/e/ei-which-quiz.html): Multiple choice, Bored or boring. Choose the right word or meaning.
+- [Fix -ed and -ing](https://lessonfollowup.com/practice/e/ei-fix-write.html): Write the sentence, Bored or boring. One word is wrong. Write the whole sentence correctly.
+- [Everybody has a story](https://lessonfollowup.com/practice/e/ae-everybody-gap.html): Gap fill, All, every, whole, each, none. Write one word: all, every, everybody, everything, each, whole, none.
+- [Every child is, all children are](https://lessonfollowup.com/practice/e/ae-verb-quiz.html): Multiple choice, All, every, whole, each, none. Choose the right words.
+- [Fix all and every](https://lessonfollowup.com/practice/e/ae-fix-write.html): Write the sentence, All, every, whole, each, none. One word is wrong. Write the whole sentence correctly.
+- [A table by the window](https://lessonfollowup.com/practice/e/rq-restaurant-dialogue.html): Conversation, Requests, offers and invitations. Write the missing word.
+- [Make it polite](https://lessonfollowup.com/practice/e/rq-polite-write.html): Write the sentence, Requests, offers and invitations. Write the sentence again. Start with the word in brackets.
+- [One small word](https://lessonfollowup.com/practice/e/sy-word-gap.html): Gap fill, Still, yet, already, even. Write still, yet, already, even or anymore.
+- [Where does it go?](https://lessonfollowup.com/practice/e/sy-order-order.html): Word order, Still, yet, already, even. Put the words in order.
+- [Už, ještě, ani: say it in English](https://lessonfollowup.com/practice/e/sy-uz-jeste-quiz.html): Multiple choice, Still, yet, already, even. Choose the right translation.
 - [Phrases with make and do](https://lessonfollowup.com/practice/e/make-do-phrases-quiz.html): Multiple choice, Make or do. Choose the phrase that fits.
 - [At work: the right form of make or do](https://lessonfollowup.com/practice/e/make-do-work-gap.html): Gap fill, Make or do. Write make or do in the right form.
 - [Build sentences with make and do](https://lessonfollowup.com/practice/e/make-do-build-order.html): Word order, Make or do. Put the words in order.
