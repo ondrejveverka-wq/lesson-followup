@@ -20804,6 +20804,1006 @@ const ADD = {
    }
   ]
  },
+ "tns-now-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "All English tenses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all english tenses"
+  ],
+  "title": "Every day, or now?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Look! It {is snowing|snows}."
+   },
+   {
+    "text": "My dad {gets up|is getting up} at five every day."
+   },
+   {
+    "text": "{Do you like|Are you liking} spicy food?"
+   },
+   {
+    "text": "Be quiet, please. The baby {is sleeping|sleeps}."
+   },
+   {
+    "text": "We {don’t eat|aren’t eating} meat. We’re vegetarians."
+   },
+   {
+    "text": "She usually walks, but today she {is taking|takes} the bus."
+   }
+  ]
+ },
+ "tns-past-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "All English tenses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all english tenses"
+  ],
+  "title": "Finished, or important now?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I {saw|have seen} Eva yesterday."
+   },
+   {
+    "text": "I can’t open the door. I {have lost|was losing} my key."
+   },
+   {
+    "text": "We {were having|have had} dinner when the lights went out."
+   },
+   {
+    "text": "{Have you ever been|Did you ever be} to Ireland?"
+   },
+   {
+    "text": "I have known Tom {since|ago} 2019."
+   },
+   {
+    "text": "When we got to the station, the train {had left|has left}."
+   }
+  ]
+ },
+ "tns-name-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "All English tenses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all english tenses"
+  ],
+  "title": "Which time is it?",
+  "description": "What does the sentence say? Choose the right answer.",
+  "instructions": "What does the sentence say? Choose the right answer.",
+  "items": [
+   {
+    "q": "I lived in Berlin for two years.",
+    "options": [
+     "I don’t live there now.",
+     "I still live there.",
+     "I’m going to live there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ve lived in Berlin for two years.",
+    "options": [
+     "I still live there.",
+     "I don’t live there now.",
+     "I’m going to live there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When I arrived, they were leaving.",
+    "options": [
+     "They were on their way out.",
+     "They were already gone.",
+     "They left later, after some hours."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When I arrived, they had left.",
+    "options": [
+     "They were already gone.",
+     "They were on their way out.",
+     "They left when they saw me."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ll be working at ten.",
+    "options": [
+     "I’ll be in the middle of my work.",
+     "I’ll start work at ten.",
+     "I’ll finish work at ten."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ll have finished by ten.",
+    "options": [
+     "At ten it will be done.",
+     "I’ll start at ten.",
+     "I’ll still be working after ten."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tns-form-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "All English tenses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all english tenses"
+  ],
+  "title": "Write the right form",
+  "description": "Write the verb in the right tense. Short forms are fine.",
+  "instructions": "Write the verb in the right tense. Short forms are fine.",
+  "items": [
+   {
+    "text": "She ___ (call) me every Sunday.",
+    "answer": [
+     "calls"
+    ]
+   },
+   {
+    "text": "Where’s Petr? — He ___ (have) a shower.",
+    "answer": [
+     "is having",
+     "’s having",
+     "'s having"
+    ]
+   },
+   {
+    "text": "They ___ (buy) a new car last week.",
+    "answer": [
+     "bought"
+    ]
+   },
+   {
+    "text": "I ___ (not / see) this film yet.",
+    "answer": [
+     "haven’t seen",
+     "haven't seen",
+     "have not seen"
+    ]
+   },
+   {
+    "text": "You look tired. How long ___ you been working?",
+    "answer": [
+     "have"
+    ]
+   },
+   {
+    "text": "I was nervous because I ___ (never / fly) before.",
+    "answer": [
+     "had never flown",
+     "’d never flown",
+     "'d never flown",
+     "had never flown before"
+    ]
+   }
+  ]
+ },
+ "tns-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "All English tenses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all english tenses"
+  ],
+  "title": "Find and fix: tenses",
+  "description": "One verb is wrong. Write the whole sentence correctly.",
+  "instructions": "One verb is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I am knowing the answer.",
+    "answer": [
+     "I know the answer."
+    ]
+   },
+   {
+    "prompt": "I have seen him yesterday.",
+    "answer": [
+     "I saw him yesterday."
+    ]
+   },
+   {
+    "prompt": "She live in Brno.",
+    "answer": [
+     "She lives in Brno."
+    ]
+   },
+   {
+    "prompt": "I live here since 2020.",
+    "answer": [
+     "I have lived here since 2020.",
+     "I’ve lived here since 2020.",
+     "I've lived here since 2020.",
+     "I have been living here since 2020.",
+     "I’ve been living here since 2020.",
+     "I've been living here since 2020."
+    ]
+   },
+   {
+    "prompt": "Did you went to school yesterday?",
+    "answer": [
+     "Did you go to school yesterday?"
+    ]
+   }
+  ]
+ },
+ "shf-write-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Short forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short forms"
+  ],
+  "title": "Make it short",
+  "description": "Write the short form of the two words in brackets.",
+  "instructions": "Write the short form of the two words in brackets.",
+  "items": [
+   {
+    "text": "___ from Slovakia. (I am)",
+    "answer": [
+     "I’m",
+     "I'm"
+    ]
+   },
+   {
+    "text": "We ___ like fish. (do not)",
+    "answer": [
+     "don’t",
+     "don't"
+    ]
+   },
+   {
+    "text": "___ very cold today. (it is)",
+    "answer": [
+     "It’s",
+     "It's"
+    ]
+   },
+   {
+    "text": "She ___ come tomorrow. (will not)",
+    "answer": [
+     "won’t",
+     "won't"
+    ]
+   },
+   {
+    "text": "___ got two brothers. (they have)",
+    "answer": [
+     "They’ve",
+     "They've"
+    ]
+   },
+   {
+    "text": "I ___ find my glasses. (cannot)",
+    "answer": [
+     "can’t",
+     "can't"
+    ]
+   }
+  ]
+ },
+ "shf-s-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Short forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short forms"
+  ],
+  "title": "’s and ’d: which word is it?",
+  "description": "Which word is hidden in the short form?",
+  "instructions": "Which word is hidden in the short form?",
+  "items": [
+   {
+    "q": "She’s finished her homework.",
+    "options": [
+     "has",
+     "is",
+     "was"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He’s waiting outside.",
+    "options": [
+     "is",
+     "has",
+     "was"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Let’s go!",
+    "options": [
+     "us",
+     "is",
+     "has"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’d like some tea, please.",
+    "options": [
+     "would",
+     "had",
+     "did"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When we came, they’d already eaten.",
+    "options": [
+     "had",
+     "would",
+     "did"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What’s happened to your car?",
+    "options": [
+     "has",
+     "is",
+     "does"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "shf-its-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Short forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short forms"
+  ],
+  "title": "It’s or its? You’re or your?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "{It’s|Its} my birthday today."
+   },
+   {
+    "text": "The dog is playing with {its|it’s} ball."
+   },
+   {
+    "text": "{You’re|Your} late again!"
+   },
+   {
+    "text": "Is this {your|you’re} umbrella?"
+   },
+   {
+    "text": "{They’re|Their} at school now."
+   },
+   {
+    "text": "{Who’s|Whose} that girl in the red coat?"
+   }
+  ]
+ },
+ "shf-end-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Short forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short forms"
+  ],
+  "title": "Short or long at the end?",
+  "description": "Choose the right answer.",
+  "instructions": "Choose the right answer.",
+  "items": [
+   {
+    "q": "Are you hungry?",
+    "options": [
+     "Yes, I am.",
+     "Yes, I’m.",
+     "Yes, I’am."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is she at home?",
+    "options": [
+     "No, she isn’t.",
+     "No, she’sn’t.",
+     "No, she not."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Have they finished?",
+    "options": [
+     "Yes, they have.",
+     "Yes, they’ve.",
+     "Yes, they’s."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Do you know where he ___?",
+    "options": [
+     "is",
+     "’s",
+     "’is"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Will you help me?",
+    "options": [
+     "Yes, I will.",
+     "Yes, I’ll.",
+     "Yes, I wi’ll."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "shf-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Short forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short forms"
+  ],
+  "title": "Find and fix: short forms",
+  "description": "One short form is wrong. Write the whole sentence correctly.",
+  "instructions": "One short form is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I amn’t sure.",
+    "answer": [
+     "I’m not sure.",
+     "I'm not sure.",
+     "I am not sure."
+    ]
+   },
+   {
+    "prompt": "The cat hurt it’s leg.",
+    "answer": [
+     "The cat hurt its leg."
+    ]
+   },
+   {
+    "prompt": "He do’nt work here.",
+    "answer": [
+     "He doesn’t work here.",
+     "He doesn't work here.",
+     "He does not work here."
+    ]
+   },
+   {
+    "prompt": "Your my best friend.",
+    "answer": [
+     "You’re my best friend.",
+     "You're my best friend.",
+     "You are my best friend."
+    ]
+   },
+   {
+    "prompt": "I willn’t tell anyone.",
+    "answer": [
+     "I won’t tell anyone.",
+     "I won't tell anyone.",
+     "I will not tell anyone."
+    ]
+   }
+  ]
+ },
+ "spr-s-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Spelling rules",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "spelling rules"
+  ],
+  "title": "Add -s, -es or -ies",
+  "description": "Write the word with the right ending.",
+  "instructions": "Write the word with the right ending.",
+  "items": [
+   {
+    "text": "Prague and Brno are big ___. (city)",
+    "answer": [
+     "cities"
+    ]
+   },
+   {
+    "text": "She ___ TV every evening. (watch)",
+    "answer": [
+     "watches"
+    ]
+   },
+   {
+    "text": "I need two ___ for my books. (box)",
+    "answer": [
+     "boxes"
+    ]
+   },
+   {
+    "text": "There were three ___ in the class. (boy)",
+    "answer": [
+     "boys"
+    ]
+   },
+   {
+    "text": "He ___ hard before every exam. (study)",
+    "answer": [
+     "studies"
+    ]
+   },
+   {
+    "text": "We need four ___ for the soup. (potato)",
+    "answer": [
+     "potatoes"
+    ]
+   }
+  ]
+ },
+ "spr-ing-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Spelling rules",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "spelling rules"
+  ],
+  "title": "Swimming, making, lying",
+  "description": "Tap the right spelling.",
+  "instructions": "Tap the right spelling.",
+  "items": [
+   {
+    "text": "The children are {swimming|swiming} in the lake."
+   },
+   {
+    "text": "I’m {making|makeing} pancakes."
+   },
+   {
+    "text": "Why are you {lying|lieing} on the floor?"
+   },
+   {
+    "text": "It’s {raining|rainning} again."
+   },
+   {
+    "text": "She’s {studying|studing} for a test."
+   },
+   {
+    "text": "He’s {opening|openning} the window."
+   }
+  ]
+ },
+ "spr-ed-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Spelling rules",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "spelling rules"
+  ],
+  "title": "Stopped, tried, played",
+  "description": "Write the verb with -ed.",
+  "instructions": "Write the verb with -ed.",
+  "items": [
+   {
+    "text": "The bus ___ in front of the school. (stop)",
+    "answer": [
+     "stopped"
+    ]
+   },
+   {
+    "text": "I ___ to call you, but nobody answered. (try)",
+    "answer": [
+     "tried"
+    ]
+   },
+   {
+    "text": "We ___ cards all evening. (play)",
+    "answer": [
+     "played"
+    ]
+   },
+   {
+    "text": "They ___ all night. (dance)",
+    "answer": [
+     "danced"
+    ]
+   },
+   {
+    "text": "She ___ her grandma on Sunday. (visit)",
+    "answer": [
+     "visited"
+    ]
+   },
+   {
+    "text": "He ___ to stay at home. (prefer)",
+    "answer": [
+     "preferred"
+    ]
+   }
+  ]
+ },
+ "spr-adj-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Spelling rules",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "spelling rules"
+  ],
+  "title": "Bigger, happier, simply",
+  "description": "Choose the right spelling.",
+  "instructions": "Choose the right spelling.",
+  "items": [
+   {
+    "q": "Your bag is ___ than mine.",
+    "options": [
+     "bigger",
+     "biger",
+     "biggr"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She looks ___ than last year.",
+    "options": [
+     "happier",
+     "happyer",
+     "happyier"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s ___ cold today.",
+    "options": [
+     "terribly",
+     "terriblely",
+     "terrably"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He ___ solved the problem.",
+    "options": [
+     "easily",
+     "easyly",
+     "easly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This is the ___ room in the house.",
+    "options": [
+     "hottest",
+     "hotest",
+     "hottiest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She answered very ___.",
+    "options": [
+     "politely",
+     "politly",
+     "politelly"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "spr-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Spelling rules",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "spelling rules"
+  ],
+  "title": "Find and fix: spelling",
+  "description": "One word has a wrong spelling. Write the whole sentence correctly.",
+  "instructions": "One word has a wrong spelling. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "He studys English.",
+    "answer": [
+     "He studies English."
+    ]
+   },
+   {
+    "prompt": "I’m writeing an email.",
+    "answer": [
+     "I’m writing an email.",
+     "I'm writing an email.",
+     "I am writing an email."
+    ]
+   },
+   {
+    "prompt": "We planed a trip.",
+    "answer": [
+     "We planned a trip."
+    ]
+   },
+   {
+    "prompt": "The babys are asleep.",
+    "answer": [
+     "The babies are asleep."
+    ]
+   },
+   {
+    "prompt": "What happend?",
+    "answer": [
+     "What happened?"
+    ]
+   },
+   {
+    "prompt": "She stoped the car.",
+    "answer": [
+     "She stopped the car."
+    ]
+   }
+  ]
+ },
+ "amb-which-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "American and British grammar",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "american and british grammar"
+  ],
+  "title": "Who says it: American or British?",
+  "description": "Which sentence is typical American English?",
+  "instructions": "Which sentence is typical American English?",
+  "items": [
+   {
+    "q": "The clock says 6:15, and dinner is over.",
+    "options": [
+     "I already ate.",
+     "I’ve already eaten.",
+     "I’d already eaten."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You ask about Saturday and Sunday.",
+    "options": [
+     "What are you doing on the weekend?",
+     "What are you doing at the weekend?",
+     "What are you doing in the weekend?"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your friend’s English is better now.",
+    "options": [
+     "Your English has gotten better.",
+     "Your English has got better.",
+     "Your English has get better."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Somebody had an accident.",
+    "options": [
+     "She’s in the hospital.",
+     "She’s in hospital.",
+     "She’s at hospital."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your house is number five, Main Street.",
+    "options": [
+     "I live on Main Street.",
+     "I live in Main Street.",
+     "I live at the Main Street."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "amb-spell-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "American and British grammar",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "american and british grammar"
+  ],
+  "title": "American spelling",
+  "description": "The word is in British spelling. Write it in American spelling.",
+  "instructions": "The word is in British spelling. Write it in American spelling.",
+  "items": [
+   {
+    "text": "My favourite ___ is blue. (colour)",
+    "answer": [
+     "color"
+    ]
+   },
+   {
+    "text": "Let’s meet in the ___ of the city. (centre)",
+    "answer": [
+     "center"
+    ]
+   },
+   {
+    "text": "We love ___. (travelling)",
+    "answer": [
+     "traveling"
+    ]
+   },
+   {
+    "text": "Who will ___ the party? (organise)",
+    "answer": [
+     "organize"
+    ]
+   },
+   {
+    "text": "The flight was ___. (cancelled)",
+    "answer": [
+     "canceled"
+    ]
+   }
+  ]
+ },
+ "amb-say-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "American and British grammar",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "american and british grammar"
+  ],
+  "title": "Say it the American way",
+  "description": "You are in New York. Tap the American form.",
+  "instructions": "You are in New York. Tap the American form.",
+  "items": [
+   {
+    "text": "{Should we|Shall we} go out tonight?"
+   },
+   {
+    "text": "Please {fill out|fill in} this form."
+   },
+   {
+    "text": "I need to {take|have} a shower."
+   },
+   {
+    "text": "Our team {is|are} playing tonight."
+   },
+   {
+    "text": "I {get along|get on} well with my neighbor."
+   },
+   {
+    "text": "The office is open Monday {through|till} Friday."
+   }
+  ]
+ },
+ "amb-back-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "American and British grammar",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "american and british grammar"
+  ],
+  "title": "Now say it the British way",
+  "description": "The sentence is American. Write the missing British word or words.",
+  "instructions": "The sentence is American. Write the missing British word or words.",
+  "items": [
+   {
+    "text": "American: See you on the weekend! British: See you ___ the weekend!",
+    "answer": [
+     "at"
+    ]
+   },
+   {
+    "text": "American: I take a bath every evening. British: I ___ a bath every evening.",
+    "answer": [
+     "have"
+    ]
+   },
+   {
+    "text": "American: It has gotten dark. British: It has ___ dark.",
+    "answer": [
+     "got"
+    ]
+   },
+   {
+    "text": "American: Did you call him yet? British: ___ you called him yet?",
+    "answer": [
+     "Have"
+    ]
+   },
+   {
+    "text": "American: He’s in the hospital. British: He’s ___.",
+    "answer": [
+     "in hospital"
+    ]
+   }
+  ]
+ },
+ "amb-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "American and British grammar",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "american and british grammar"
+  ],
+  "title": "British letter, American words",
+  "description": "You are writing to a British teacher. Change the sentence to British English.",
+  "instructions": "You are writing to a British teacher. Change the sentence to British English.",
+  "items": [
+   {
+    "prompt": "My favorite subject is English.",
+    "answer": [
+     "My favourite subject is English."
+    ]
+   },
+   {
+    "prompt": "I live on Baker Street.",
+    "answer": [
+     "I live in Baker Street."
+    ]
+   },
+   {
+    "prompt": "We traveled by train.",
+    "answer": [
+     "We travelled by train."
+    ]
+   },
+   {
+    "prompt": "What are you doing on the weekend?",
+    "answer": [
+     "What are you doing at the weekend?"
+    ]
+   },
+   {
+    "prompt": "My English has gotten better.",
+    "answer": [
+     "My English has got better."
+    ]
+   }
+  ]
+ },
  "dip-soften-quiz": {
   "type": "quiz",
   "level": "C1",

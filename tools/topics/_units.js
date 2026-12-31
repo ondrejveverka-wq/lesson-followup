@@ -12,6 +12,7 @@ const UNITS = {
   'Prepositions': [121, 122, 126], 'Dependent prepositions': [129, 130, 131], 'Phrasal verbs': [137], 'Irregular verbs': ['A1'],
   'Must be, might be, can\'t be': [28, 29, 30], 'Should, ought to, had better': [33, 34, 35], 'Would': [36], 'Unless, as long as, in case': [114, 115], 'Countable and uncountable': [69, 70], 'Both, either, neither': [89],
   'In, on, at: places': [123, 124, 125], 'In, on, by: fixed phrases': [127, 128], 'Phrasal verbs: in, out': [138, 139], 'Phrasal verbs: on, off': [140, 141], 'Phrasal verbs: up, down': [142, 143, 144], 'Phrasal verbs: away, back': [145],
+  'All English tenses': ['A2'], 'Short forms': ['A5'], 'Spelling rules': ['A6'], 'American and British grammar': ['A7'],
 };
 const missing = () => { const have = new Set(Object.values(UNITS).flat()); return [...Array(145).keys()].map((i) => i + 1).concat(['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7']).filter((u) => !have.has(u)); };
 module.exports = { UNITS, missing };
