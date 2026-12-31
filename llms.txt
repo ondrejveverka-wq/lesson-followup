@@ -11,28 +11,28 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1286 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1414 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 213 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 355 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 435 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 227 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 392 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 514 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 239 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 108 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 288 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 253 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 310 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 279 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
 - [Sorting exercises](https://lessonfollowup.com/practice/type-sorting.html): 55 exercises.
-- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 56 exercises.
+- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 79 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 106 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 90 exercises.
-- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 32 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 128 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 106 exercises.
+- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 51 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 46 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
@@ -90,13 +90,13 @@ Good to know:
 - [Relative clauses exercises](https://lessonfollowup.com/practice/topic-relative-clauses.html): 11 exercises.
 - [So, such, too, enough exercises](https://lessonfollowup.com/practice/topic-so-such-too-enough.html): 10 exercises.
 - [Question tags exercises](https://lessonfollowup.com/practice/topic-question-tags.html): 9 exercises.
-- [Short answers, so do I exercises](https://lessonfollowup.com/practice/topic-short-answers-so-do-i.html): 6 exercises.
+- [Short answers, so do I exercises](https://lessonfollowup.com/practice/topic-short-answers-so-do-i.html): 11 exercises.
 - [There is, there are exercises](https://lessonfollowup.com/practice/topic-there-is-there-are.html): 10 exercises.
-- [Have and have got exercises](https://lessonfollowup.com/practice/topic-have-and-have-got.html): 5 exercises.
+- [Have and have got exercises](https://lessonfollowup.com/practice/topic-have-and-have-got.html): 10 exercises.
 - [Have something done exercises](https://lessonfollowup.com/practice/topic-have-something-done.html): 10 exercises.
 - [Used to exercises](https://lessonfollowup.com/practice/topic-used-to.html): 11 exercises.
 - [Mixed conditionals exercises](https://lessonfollowup.com/practice/topic-mixed-conditionals.html): 6 exercises.
-- [Clothes exercises](https://lessonfollowup.com/practice/topic-clothes.html): 5 exercises.
+- [Clothes exercises](https://lessonfollowup.com/practice/topic-clothes.html): 10 exercises.
 - [Collocations exercises](https://lessonfollowup.com/practice/topic-collocations.html): 10 exercises.
 - [Speaking prompts exercises](https://lessonfollowup.com/practice/topic-speaking-prompts.html): 7 exercises.
 - [Say, tell, speak, talk exercises](https://lessonfollowup.com/practice/topic-say-tell-speak-talk.html): 10 exercises.
@@ -118,7 +118,7 @@ Good to know:
 - [B1 Preliminary for Schools exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-for-schools.html): 6 exercises.
 - [B2 First for Schools exercises](https://lessonfollowup.com/practice/topic-b2-first-for-schools.html): 7 exercises.
 - [Cooking: verbs and recipes exercises](https://lessonfollowup.com/practice/topic-cooking-verbs-and-recipes.html): 4 exercises.
-- [To, for, so that exercises](https://lessonfollowup.com/practice/topic-to-for-so-that.html): 5 exercises.
+- [To, for, so that exercises](https://lessonfollowup.com/practice/topic-to-for-so-that.html): 10 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 4 exercises.
 - [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 12 exercises.
 - [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 28 exercises.
@@ -135,24 +135,24 @@ Good to know:
 - [What's happening now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-now.html): 4 exercises.
 - [Is the truck ready? exercises](https://lessonfollowup.com/practice/topic-is-the-truck-ready.html): 8 exercises.
 - [What's happening right now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html): 13 exercises.
-- [Singular and plural exercises](https://lessonfollowup.com/practice/topic-singular-and-plural.html): 4 exercises.
-- [Word order exercises](https://lessonfollowup.com/practice/topic-word-order.html): 4 exercises.
-- [Adjectives and adverbs exercises](https://lessonfollowup.com/practice/topic-adjectives-and-adverbs.html): 4 exercises.
-- [Bored or boring exercises](https://lessonfollowup.com/practice/topic-bored-or-boring.html): 4 exercises.
-- [All, every, whole, each, none exercises](https://lessonfollowup.com/practice/topic-all-every-whole-each-none.html): 4 exercises.
-- [Requests, offers and invitations exercises](https://lessonfollowup.com/practice/topic-requests-offers-and-invitations.html): 4 exercises.
-- [Still, yet, already, even exercises](https://lessonfollowup.com/practice/topic-still-yet-already-even.html): 4 exercises.
-- [Dependent prepositions exercises](https://lessonfollowup.com/practice/topic-dependent-prepositions.html): 4 exercises.
-- [During, for, while, by, until exercises](https://lessonfollowup.com/practice/topic-during-for-while-by-until.html): 4 exercises.
-- [The with names exercises](https://lessonfollowup.com/practice/topic-the-with-names.html): 4 exercises.
-- [Two nouns together exercises](https://lessonfollowup.com/practice/topic-two-nouns-together.html): 4 exercises.
-- [Adjective order exercises](https://lessonfollowup.com/practice/topic-adjective-order.html): 4 exercises.
-- [Future continuous and future perfect exercises](https://lessonfollowup.com/practice/topic-future-continuous-and-future-perfect.html): 4 exercises.
-- [Past perfect continuous exercises](https://lessonfollowup.com/practice/topic-past-perfect-continuous.html): 4 exercises.
-- [Would rather and prefer exercises](https://lessonfollowup.com/practice/topic-would-rather-and-prefer.html): 4 exercises.
-- [Like, as, as if exercises](https://lessonfollowup.com/practice/topic-like-as-as-if.html): 4 exercises.
-- [Quite, pretty, rather, fairly exercises](https://lessonfollowup.com/practice/topic-quite-pretty-rather-fairly.html): 4 exercises.
-- [Worth doing, afraid to do exercises](https://lessonfollowup.com/practice/topic-worth-doing-afraid-to-do.html): 4 exercises.
+- [Singular and plural exercises](https://lessonfollowup.com/practice/topic-singular-and-plural.html): 10 exercises.
+- [Word order exercises](https://lessonfollowup.com/practice/topic-word-order.html): 10 exercises.
+- [Adjectives and adverbs exercises](https://lessonfollowup.com/practice/topic-adjectives-and-adverbs.html): 10 exercises.
+- [Bored or boring exercises](https://lessonfollowup.com/practice/topic-bored-or-boring.html): 10 exercises.
+- [All, every, whole, each, none exercises](https://lessonfollowup.com/practice/topic-all-every-whole-each-none.html): 10 exercises.
+- [Requests, offers and invitations exercises](https://lessonfollowup.com/practice/topic-requests-offers-and-invitations.html): 10 exercises.
+- [Still, yet, already, even exercises](https://lessonfollowup.com/practice/topic-still-yet-already-even.html): 10 exercises.
+- [Dependent prepositions exercises](https://lessonfollowup.com/practice/topic-dependent-prepositions.html): 10 exercises.
+- [During, for, while, by, until exercises](https://lessonfollowup.com/practice/topic-during-for-while-by-until.html): 10 exercises.
+- [The with names exercises](https://lessonfollowup.com/practice/topic-the-with-names.html): 10 exercises.
+- [Two nouns together exercises](https://lessonfollowup.com/practice/topic-two-nouns-together.html): 10 exercises.
+- [Adjective order exercises](https://lessonfollowup.com/practice/topic-adjective-order.html): 10 exercises.
+- [Future continuous and future perfect exercises](https://lessonfollowup.com/practice/topic-future-continuous-and-future-perfect.html): 10 exercises.
+- [Past perfect continuous exercises](https://lessonfollowup.com/practice/topic-past-perfect-continuous.html): 10 exercises.
+- [Would rather and prefer exercises](https://lessonfollowup.com/practice/topic-would-rather-and-prefer.html): 10 exercises.
+- [Like, as, as if exercises](https://lessonfollowup.com/practice/topic-like-as-as-if.html): 10 exercises.
+- [Quite, pretty, rather, fairly exercises](https://lessonfollowup.com/practice/topic-quite-pretty-rather-fairly.html): 10 exercises.
+- [Worth doing, afraid to do exercises](https://lessonfollowup.com/practice/topic-worth-doing-afraid-to-do.html): 10 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 4 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 5 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 6 exercises.
@@ -752,6 +752,43 @@ Good to know:
 - [Why did you do it?](https://lessonfollowup.com/practice/e/sp-why-quiz.html): Multiple choice, To, for, so that. Choose the right words.
 - [My own room, on my own](https://lessonfollowup.com/practice/e/pn-own-circle.html): Choose the right form, Possessives and pronouns. Tap the right words.
 - [Fix my own](https://lessonfollowup.com/practice/e/pn-own-write.html): Write the sentence, Possessives and pronouns. One thing is wrong. Write the whole sentence correctly.
+- [A day at work](https://lessonfollowup.com/practice/e/av-office-quiz.html): Multiple choice, Adjectives and adverbs. Choose the right word.
+- [Turn it into an adverb](https://lessonfollowup.com/practice/e/av-spell-write.html): Write the sentence, Adjectives and adverbs. Write the word in brackets as an adverb, in the whole sentence.
+- [A day at school](https://lessonfollowup.com/practice/e/ei-school-circle.html): Choose the right form, Bored or boring. Tap the right words.
+- [A long journey](https://lessonfollowup.com/practice/e/ei-travel-quiz.html): Multiple choice, Bored or boring. Choose the right word.
+- [Questions and short answers](https://lessonfollowup.com/practice/e/hg-family-quiz.html): Multiple choice, Have and have got. Choose the right words.
+- [Have lunch, have a shower](https://lessonfollowup.com/practice/e/hg-day-gap.html): Gap fill, Have and have got. Write the right form of have.
+- [At the doctor’s](https://lessonfollowup.com/practice/e/hg-doctor-order.html): Word order, Have and have got. Put the words in the right order.
+- [Fix have and have got](https://lessonfollowup.com/practice/e/hg-mistakes-write.html): Write the sentence, Have and have got. One thing is wrong. Write the whole sentence correctly.
+- [My new neighbour](https://lessonfollowup.com/practice/e/hg-friend-circle.html): Choose the right form, Have and have got. Tap the right words.
+- [What do you say?](https://lessonfollowup.com/practice/e/rq-favour-quiz.html): Multiple choice, Requests, offers and invitations. Choose the right sentence.
+- [How do you answer?](https://lessonfollowup.com/practice/e/rq-reply-circle.html): Choose the right form, Requests, offers and invitations. Tap the right answer.
+- [The missing word](https://lessonfollowup.com/practice/e/rq-phrases-gap.html): Gap fill, Requests, offers and invitations. Write one word.
+- [The invitation](https://lessonfollowup.com/practice/e/rq-invite-order.html): Word order, Requests, offers and invitations. Put the words in the right order.
+- [Fix the request](https://lessonfollowup.com/practice/e/rq-fix-write.html): Write the sentence, Requests, offers and invitations. One thing is wrong. Write the whole sentence correctly.
+- [Yes, I do. No, I can’t.](https://lessonfollowup.com/practice/e/sa-yesno-quiz.html): Multiple choice, Short answers, so do I. Choose the right answer.
+- [So do I, neither do I](https://lessonfollowup.com/practice/e/sa-me-too-circle.html): Choose the right form, Short answers, so do I. Tap the right words.
+- [I hope so, I hope not](https://lessonfollowup.com/practice/e/sa-hope-gap.html): Gap fill, Short answers, so do I. Write so or not.
+- [Short and clear](https://lessonfollowup.com/practice/e/sa-reply-order.html): Word order, Short answers, so do I. Put the words in the right order.
+- [Put the reply right](https://lessonfollowup.com/practice/e/sa-fix-write.html): Write the sentence, Short answers, so do I. One thing is wrong. Write the whole answer correctly.
+- [One or more?](https://lessonfollowup.com/practice/e/pl-office-quiz.html): Multiple choice, Singular and plural. Choose the right word.
+- [The news is good](https://lessonfollowup.com/practice/e/pl-news-circle.html): Choose the right form, Singular and plural. Tap the right words.
+- [Write the plural](https://lessonfollowup.com/practice/e/pl-shop-gap.html): Gap fill, Singular and plural. Write the plural of the word in brackets.
+- [At home](https://lessonfollowup.com/practice/e/pl-home-order.html): Word order, Singular and plural. Put the words in the right order.
+- [Packing for a trip](https://lessonfollowup.com/practice/e/pl-family-dialogue.html): Conversation, Singular and plural. Complete the conversation.
+- [Which sentence is right?](https://lessonfollowup.com/practice/e/wo-daily-quiz.html): Multiple choice, Word order. Choose the right sentence.
+- [My week](https://lessonfollowup.com/practice/e/wo-week-circle.html): Choose the right form, Word order. Tap the right words.
+- [Tell me your news](https://lessonfollowup.com/practice/e/wo-news-order.html): Word order, Word order. Put the words in the right order.
+- [The missing subject](https://lessonfollowup.com/practice/e/wo-school-gap.html): Gap fill, Word order. Write it, I, he, she, we or they.
+- [After the holiday](https://lessonfollowup.com/practice/e/wo-chat-dialogue.html): Conversation, Word order. Complete the conversation.
+- [A visitor at the office](https://lessonfollowup.com/practice/e/rq-office-dialogue.html): Conversation, Requests, offers and invitations. Complete the conversation.
+- [Questions in the right order](https://lessonfollowup.com/practice/e/wo-question-order.html): Word order, Word order. Put the words in the right order.
+- [At the airport](https://lessonfollowup.com/practice/e/pl-travel-gap.html): Gap fill, Singular and plural. Write is or are.
+- [Wear it or put it on?](https://lessonfollowup.com/practice/e/clothes-wear-circle.html): Choose the right form, Clothes. Tap the right words.
+- [In the clothes shop](https://lessonfollowup.com/practice/e/clothes-shop-quiz.html): Multiple choice, Clothes. Choose the right word.
+- [My morning](https://lessonfollowup.com/practice/e/clothes-morning-gap.html): Gap fill, Clothes. Write one word.
+- [Packing and dressing](https://lessonfollowup.com/practice/e/clothes-suitcase-order.html): Word order, Clothes. Put the words in the right order.
+- [Fix the sentence about clothes](https://lessonfollowup.com/practice/e/clothes-fix-write.html): Write the sentence, Clothes. One thing is wrong. Write the whole sentence correctly.
 - [At home: make or do?](https://lessonfollowup.com/practice/e/make-do-home-circle.html): Choose the right form, Make or do. Tap the right word.
 - [who for people, which for things](https://lessonfollowup.com/practice/e/rel-people-things-circle.html): Choose the right form, Relative clauses. Tap the right word.
 - [so nice, such a nice day](https://lessonfollowup.com/practice/e/so-such-a-circle.html): Choose the right form, So, such, too, enough. Tap the right words.
@@ -1143,6 +1180,85 @@ Good to know:
 - [On time, in time, in the end](https://lessonfollowup.com/practice/e/pr-time-end-circle.html): Choose the right form, Prepositions: on time, in the end, arrive at, by. Tap the right words.
 - [Arrive at, get to, get home](https://lessonfollowup.com/practice/e/pr-arrive-quiz.html): Multiple choice, Prepositions: on time, in the end, arrive at, by. Choose the right word.
 - [By bike, on foot, by mistake](https://lessonfollowup.com/practice/e/pr-by-gap.html): Gap fill, Prepositions: on time, in the end, arrive at, by. Write by, on, in or with.
+- [Which order sounds right? A new flat](https://lessonfollowup.com/practice/e/ao-flat-circle.html): Choose the right form, Adjective order. Tap the right words.
+- [At the flea market](https://lessonfollowup.com/practice/e/ao-market-quiz.html): Multiple choice, Adjective order. Choose the right words.
+- [After be, look and sound](https://lessonfollowup.com/practice/e/ao-after-be-gap.html): Gap fill, Adjective order. Write the word. Use an adjective, or and.
+- [Describe the room](https://lessonfollowup.com/practice/e/ao-room-order.html): Word order, Adjective order. Put the words in the right order.
+- [Fix the advert](https://lessonfollowup.com/practice/e/ao-ad-write.html): Write the sentence, Adjective order. One thing is wrong. Write the whole sentence correctly.
+- [Lost property](https://lessonfollowup.com/practice/e/ao-lost-dialogue.html): Conversation, Adjective order. Complete the conversation.
+- [Hard, hardly, late, lately](https://lessonfollowup.com/practice/e/av-hard-gap.html): Gap fill, Adjectives and adverbs. Write hard, hardly, late or lately.
+- [It smells good](https://lessonfollowup.com/practice/e/av-senses-circle.html): Choose the right form, Adjectives and adverbs. Tap the right words.
+- [After the test](https://lessonfollowup.com/practice/e/av-exam-order.html): Word order, Adjectives and adverbs. Put the words in the right order.
+- [The driving lesson](https://lessonfollowup.com/practice/e/av-driver-dialogue.html): Conversation, Adjectives and adverbs. Complete the conversation.
+- [The class party](https://lessonfollowup.com/practice/e/ae-party-quiz.html): Multiple choice, All, every, whole, each, none. Choose the right word.
+- [All day or every day](https://lessonfollowup.com/practice/e/ae-day-gap.html): Gap fill, All, every, whole, each, none. Write all or every.
+- [The whole flat](https://lessonfollowup.com/practice/e/ae-flat-circle.html): Choose the right form, All, every, whole, each, none. Tap the right words.
+- [After the match](https://lessonfollowup.com/practice/e/ae-team-order.html): Word order, All, every, whole, each, none. Put the words in the right order.
+- [Where is everybody?](https://lessonfollowup.com/practice/e/ae-office-dialogue.html): Conversation, All, every, whole, each, none. Complete the conversation.
+- [How do you feel about it?](https://lessonfollowup.com/practice/e/dp-feelings-gap.html): Gap fill, Dependent prepositions. Write the missing preposition.
+- [Wait for, listen to](https://lessonfollowup.com/practice/e/dp-verbs-circle.html): Choose the right form, Dependent prepositions. Tap the right words.
+- [Look at, look for, look after](https://lessonfollowup.com/practice/e/dp-look-quiz.html): Multiple choice, Dependent prepositions. Choose the right word.
+- [A reason for, a photo of](https://lessonfollowup.com/practice/e/dp-noun-gap.html): Gap fill, Dependent prepositions. Write the missing preposition.
+- [At the hotel desk](https://lessonfollowup.com/practice/e/dp-hotel-order.html): Word order, Dependent prepositions. Put the words in the right order.
+- [Signing up for a course](https://lessonfollowup.com/practice/e/dp-course-dialogue.html): Conversation, Dependent prepositions. Complete the conversation.
+- [How long, or when?](https://lessonfollowup.com/practice/e/dw-which-quiz.html): Multiple choice, During, for, while, by, until. Choose the right word.
+- [Deadlines](https://lessonfollowup.com/practice/e/dw-deadline-circle.html): Choose the right form, During, for, while, by, until. Tap the right words.
+- [While you wait](https://lessonfollowup.com/practice/e/dw-present-order.html): Word order, During, for, while, by, until. Put the words in the right order.
+- [Fix the message](https://lessonfollowup.com/practice/e/dw-fix-two-write.html): Write the sentence, During, for, while, by, until. One thing is wrong. Write the whole sentence correctly.
+- [The plumber is coming](https://lessonfollowup.com/practice/e/dw-plumber-dialogue.html): Conversation, During, for, while, by, until. Complete the conversation.
+- [Which small word?](https://lessonfollowup.com/practice/e/ei-after-gap.html): Gap fill, Bored or boring. Write the missing preposition.
+- [Fix the feeling](https://lessonfollowup.com/practice/e/ei-people-write.html): Write the sentence, Bored or boring. One thing is wrong. Write the whole sentence correctly.
+- [At the museum](https://lessonfollowup.com/practice/e/ei-museum-dialogue.html): Conversation, Bored or boring. Complete the conversation.
+- [As or like?](https://lessonfollowup.com/practice/e/la-job-quiz.html): Multiple choice, Like, as, as if. Choose the right word.
+- [Just like at home](https://lessonfollowup.com/practice/e/la-home-circle.html): Choose the right form, Like, as, as if. Tap the right words.
+- [It looks as if](https://lessonfollowup.com/practice/e/la-look-order.html): Word order, Like, as, as if. Put the words in the right order.
+- [The new singer](https://lessonfollowup.com/practice/e/la-band-dialogue.html): Conversation, Like, as, as if. Complete the conversation.
+- [Fix the survey](https://lessonfollowup.com/practice/e/ae-survey-write.html): Write the sentence, All, every, whole, each, none. One thing is wrong. Write the whole sentence correctly.
+- [A night shift](https://lessonfollowup.com/practice/e/dw-shift-gap.html): Gap fill, During, for, while, by, until. Write during, for, while, by or until.
+- [How was your weekend?](https://lessonfollowup.com/practice/e/ei-story-order.html): Word order, Bored or boring. Put the words in the right order.
+- [As, like or as if](https://lessonfollowup.com/practice/e/la-as-gap.html): Gap fill, Like, as, as if. Write as, like or as if.
+- [Fix the e-mail](https://lessonfollowup.com/practice/e/la-fix-mail-write.html): Write the sentence, Like, as, as if. One thing is wrong. Write the whole sentence correctly.
+- [Rating a hotel](https://lessonfollowup.com/practice/e/qp-hotel-quiz.html): Multiple choice, Quite, pretty, rather, fairly. Choose the right words.
+- [How much exactly?](https://lessonfollowup.com/practice/e/qp-meaning-circle.html): Choose the right form, Quite, pretty, rather, fairly. Tap the right words.
+- [What did you think?](https://lessonfollowup.com/practice/e/qp-chat-order.html): Word order, Quite, pretty, rather, fairly. Put the words in the right order.
+- [Looking at a flat](https://lessonfollowup.com/practice/e/qp-flat-gap.html): Gap fill, Quite, pretty, rather, fairly. Write quite or a.
+- [Fix the review](https://lessonfollowup.com/practice/e/qp-opinion-write.html): Write the sentence, Quite, pretty, rather, fairly. One thing is wrong. Write the whole sentence correctly.
+- [The new neighbours](https://lessonfollowup.com/practice/e/qp-neighbour-dialogue.html): Conversation, Quite, pretty, rather, fairly. Complete the conversation.
+- [Ještě, už, ani](https://lessonfollowup.com/practice/e/sy-news-quiz.html): Multiple choice, Still, yet, already, even. Choose the right word.
+- [Status update](https://lessonfollowup.com/practice/e/sy-work-circle.html): Choose the right form, Still, yet, already, even. Tap the right words.
+- [The new house](https://lessonfollowup.com/practice/e/sy-house-gap.html): Gap fill, Still, yet, already, even. Write still, yet, already, anymore or even.
+- [Even if](https://lessonfollowup.com/practice/e/sy-if-order.html): Word order, Still, yet, already, even. Put the words in the right order.
+- [Fix the little word](https://lessonfollowup.com/practice/e/sy-fix-write.html): Write the sentence, Still, yet, already, even. One thing is wrong. Write the whole sentence correctly.
+- [Where’s the parcel?](https://lessonfollowup.com/practice/e/sy-lost-dialogue.html): Conversation, Still, yet, already, even. Complete the conversation.
+- [On the map](https://lessonfollowup.com/practice/e/tn-map-quiz.html): Multiple choice, The with names. Choose the right words.
+- [A walk through town](https://lessonfollowup.com/practice/e/tn-town-circle.html): Choose the right form, The with names. Tap the right words.
+- [People and firms](https://lessonfollowup.com/practice/e/tn-people-gap.html): Gap fill, The with names. Write the. If you need no word, write a dash (-).
+- [Geography lesson](https://lessonfollowup.com/practice/e/tn-geo-order.html): Word order, The with names. Put the words in the right order.
+- [Fix the postcard](https://lessonfollowup.com/practice/e/tn-hotel-write.html): Write the sentence, The with names. One thing is wrong. Write the whole sentence correctly.
+- [Pub quiz](https://lessonfollowup.com/practice/e/tn-quiz-dialogue.html): Conversation, The with names. Complete the conversation.
+- [Why did you go there?](https://lessonfollowup.com/practice/e/sp-shop-circle.html): Choose the right form, To, for, so that. Tap the right words.
+- [Good reasons](https://lessonfollowup.com/practice/e/sp-plan-order.html): Word order, To, for, so that. Put the words in the right order.
+- [In the kitchen](https://lessonfollowup.com/practice/e/sp-kitchen-quiz.html): Multiple choice, To, for, so that. Choose the right words.
+- [Why are you learning English?](https://lessonfollowup.com/practice/e/sp-course-dialogue.html): Conversation, To, for, so that. Complete the conversation.
+- [What do you call it?](https://lessonfollowup.com/practice/e/nn-shop-quiz.html): Multiple choice, Two nouns together. Choose the right words.
+- [Whose is it?](https://lessonfollowup.com/practice/e/nn-home-circle.html): Choose the right form, Two nouns together. Tap the right words.
+- [At the station](https://lessonfollowup.com/practice/e/nn-station-order.html): Word order, Two nouns together. Put the words in the right order.
+- [Put in the apostrophe](https://lessonfollowup.com/practice/e/nn-flat-gap.html): Gap fill, Two nouns together. Write the word in brackets with ’s or s’.
+- [Planning a birthday](https://lessonfollowup.com/practice/e/nn-party-dialogue.html): Conversation, Two nouns together. Complete the conversation.
+- [Is it worth it?](https://lessonfollowup.com/practice/e/wa-advice-quiz.html): Multiple choice, Worth doing, afraid to do. Choose the right words.
+- [Easy to use](https://lessonfollowup.com/practice/e/wa-adj-circle.html): Choose the right form, Worth doing, afraid to do. Tap the right words.
+- [What did you see?](https://lessonfollowup.com/practice/e/wa-window-gap.html): Gap fill, Worth doing, afraid to do. Write the verb in brackets: do or doing.
+- [A busy day](https://lessonfollowup.com/practice/e/wa-busy-order.html): Word order, Worth doing, afraid to do. Put the words in the right order.
+- [On the cliff](https://lessonfollowup.com/practice/e/wa-fear-dialogue.html): Conversation, Worth doing, afraid to do. Complete the conversation.
+- [A free evening](https://lessonfollowup.com/practice/e/wr-evening-quiz.html): Multiple choice, Would rather and prefer. Choose the right words.
+- [House rules](https://lessonfollowup.com/practice/e/wr-house-circle.html): Choose the right form, Would rather and prefer. Tap the right words.
+- [Where would you rather go?](https://lessonfollowup.com/practice/e/wr-travel-order.html): Word order, Would rather and prefer. Put the words in the right order.
+- [Choosing a restaurant](https://lessonfollowup.com/practice/e/wr-restaurant-dialogue.html): Conversation, Would rather and prefer. Complete the conversation.
+- [What do you feel like?](https://lessonfollowup.com/practice/e/wr-want-gap.html): Gap fill, Would rather and prefer. Write the verb in brackets in the right form.
+- [Fix the chat](https://lessonfollowup.com/practice/e/wr-fix-chat-write.html): Write the sentence, Would rather and prefer. One thing is wrong. Write the whole sentence correctly.
+- [To or for?](https://lessonfollowup.com/practice/e/sp-reason-gap.html): Gap fill, To, for, so that. Write to, for or so.
+- [A school trip](https://lessonfollowup.com/practice/e/nn-trip-gap.html): Gap fill, Two nouns together. Write the words in brackets in the right form.
+- [Looking for a job](https://lessonfollowup.com/practice/e/wa-job-gap.html): Gap fill, Worth doing, afraid to do. Write the verb in brackets: to do or -ing.
 - [Phrases with make and do](https://lessonfollowup.com/practice/e/make-do-phrases-quiz.html): Multiple choice, Make or do. Choose the phrase that fits.
 - [At work: the right form of make or do](https://lessonfollowup.com/practice/e/make-do-work-gap.html): Gap fill, Make or do. Write make or do in the right form.
 - [Build sentences with make and do](https://lessonfollowup.com/practice/e/make-do-build-order.html): Word order, Make or do. Put the words in order.
@@ -1396,6 +1512,18 @@ Good to know:
 - [What do they really mean?](https://lessonfollowup.com/practice/e/qp-meaning-quiz.html): Multiple choice, Quite, pretty, rather, fairly. A British person says this. What does it mean?
 - [Afraid to, afraid of](https://lessonfollowup.com/practice/e/wa-adj-quiz.html): Multiple choice, Worth doing, afraid to do. Choose the right words.
 - [I saw him leave, I saw him leaving](https://lessonfollowup.com/practice/e/wa-see-quiz.html): Multiple choice, Worth doing, afraid to do. Choose the right form.
+- [This time tomorrow](https://lessonfollowup.com/practice/e/fc-evening-quiz.html): Multiple choice, Future continuous and future perfect. Choose the right words.
+- [By then](https://lessonfollowup.com/practice/e/fc-plans-gap.html): Gap fill, Future continuous and future perfect. Write the verb in brackets: will be doing or will have done.
+- [A busy week](https://lessonfollowup.com/practice/e/fc-office-circle.html): Choose the right form, Future continuous and future perfect. Tap the right words.
+- [On the road](https://lessonfollowup.com/practice/e/fc-trip-order.html): Word order, Future continuous and future perfect. Put the words in the right order.
+- [Moving day](https://lessonfollowup.com/practice/e/fc-moving-dialogue.html): Conversation, Future continuous and future perfect. Complete the conversation.
+- [What had happened?](https://lessonfollowup.com/practice/e/pc-result-quiz.html): Multiple choice, Past perfect continuous. Choose the right words.
+- [How long had they been at it?](https://lessonfollowup.com/practice/e/pc-kitchen-gap.html): Gap fill, Past perfect continuous. Write the verb in brackets: had been doing.
+- [A long night](https://lessonfollowup.com/practice/e/pc-night-circle.html): Choose the right form, Past perfect continuous. Tap the right words.
+- [Before the final](https://lessonfollowup.com/practice/e/pc-match-order.html): Word order, Past perfect continuous. Put the words in the right order.
+- [Fix the update](https://lessonfollowup.com/practice/e/fc-report-write.html): Write the sentence, Future continuous and future perfect. One thing is wrong. Write the whole sentence correctly.
+- [Fix the story](https://lessonfollowup.com/practice/e/pc-story-write.html): Write the sentence, Past perfect continuous. One thing is wrong. Write the whole sentence correctly.
+- [Why did you stop?](https://lessonfollowup.com/practice/e/pc-coach-dialogue.html): Conversation, Past perfect continuous. Complete the conversation.
 - [Harder phrases: make or do?](https://lessonfollowup.com/practice/e/make-do-odd-circle.html): Choose the right form, Make or do. Tap the right word.
 - [Join the two sentences](https://lessonfollowup.com/practice/e/pperf-join-write.html): Write the sentence, Past perfect. Use the past perfect for the action that happened first.
 - [Do I need had here?](https://lessonfollowup.com/practice/e/pperf-mistakes-circle.html): Choose the right form, Past perfect. Tap the right form.
