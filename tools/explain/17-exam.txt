@@ -55,3 +55,29 @@ b2x-r7-languages|6|Petr hated talking from the first minute in September.|Petr v
 b2x-r7-languages|7|Ondra used to be embarrassed, now counts progress.|Ondra se dřív styděl, teď počítá pokrok.
 b2x-r7-languages|8|Irena: her grandchildren answer in English.|Irena: vnoučata jí odpovídají anglicky.
 b2x-r7-languages|9|Ondra writes on the night shift.|Ondra píše na noční směně.
+cae-r5-queue|0|Paragraph 1: people mind what waiting tells them about their place more than the waiting itself.|První odstavec: víc než čekání vadí, co čekání říká o tom, kde člověk stojí.
+cae-r5-queue|1|The clock treats both alike; the passengers do not.|Hodiny měří oběma stejně, ale cestující to prožívají jinak.
+cae-r5-queue|2|A screen with adverts says somebody has decided to sell your boredom.|Obrazovka s reklamou říká, že někdo chce tvou nudu prodat.
+cae-r5-queue|3|“She has handed the patient a decision.”|„She has handed the patient a decision“: pacient se může rozhodnout.
+cae-r5-queue|4|They lost no time, only the sense that there was a rule.|Neztratili čas, jen pocit, že platí pravidlo.
+cae-r5-queue|5|Some say “managing perceptions” when they mean not hiring staff.|Někteří mluví o dojmech, když nechtějí přijmout další lidi.
+cae-r6-homework|0|C says practice helps when it is followed by feedback.|C: procvičování pomáhá, když po něm přijde zpětná vazba.
+cae-r6-homework|1|D does not need to mark any of it.|D nic z toho nepotřebuje opravovat.
+cae-r6-homework|2|B saw students skip lessons out of embarrassment.|U B přestávali lidé chodit, protože se styděli.
+cae-r6-homework|3|C’s quarrel is with the last-minute worksheet, not with homework.|C vadí pracovní list na poslední chvíli, ne úkoly.
+cae-r7-allotment|0|C tells how the gardens began, and “this” after the gap means the lack of any rules.|C vypráví o začátku zahrad a „this“ za mezerou znamená stav bez pravidel.
+cae-r7-allotment|1|“Then” follows the happy first years: more people, and so trouble.|„Then“ navazuje na dobré začátky: víc lidí, víc potíží.
+cae-r7-allotment|2|The committee answers the water quarrel; “It lasted a fortnight” means the timetable.|Výbor reaguje na spor o vodu; „It lasted a fortnight“ je rozvrh.
+cae-r7-allotment|3|“What replaced it” is the timetable; “this” after the gap is the Saturday talk.|„What replaced it“ nahrazuje rozvrh; „this“ za mezerou je sobotní domluva.
+cae-r7-allotment|4|D explains why the informal system survives.|D vysvětluje, proč neformální systém vydržel.
+cae-r7-allotment|5|“The gardeners’ reply” answers the plan for a car park.|„The gardeners’ reply“ je odpověď na plán parkoviště.
+cae-r8-change|0|A worked it out to the crown.|A si to spočítala na korunu.
+cae-r8-change|1|B applied for the same job at other firms.|B se hlásil na stejnou práci jinde.
+cae-r8-change|2|Patients listen to B.|Pacienti B poslouchají.
+cae-r8-change|3|D is not certain they would choose the same way.|D si není jistý, že by volil stejně.
+cae-r8-change|4|C’s former colleagues treat it as a long holiday.|Bývalí kolegové C ji berou jako dlouhou dovolenou.
+cae-r8-change|5|D studied in the evenings while still driving.|D studoval po večerech a dál jezdil.
+cae-r8-change|6|A neighbour showed A how to repair a chair.|Soused ukázal A, jak opravit židli.
+cae-r8-change|7|B was corrected by someone half their age.|B opravoval někdo o polovinu mladší.
+cae-r8-change|8|C is still teaching, without the marking.|C pořád učí, jen neopravuje.
+cae-r8-change|9|C had stopped being curious and that frightened them.|C ztratil zvědavost a to ho vyděsilo.

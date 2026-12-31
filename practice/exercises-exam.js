@@ -1,9 +1,9 @@
-/* Exam reading tasks with a longer text (31 Dec 2026): B1 Preliminary Reading Parts 2-4, maturita Parts 6-8 and B2 First Reading Parts 5-7, all texts our own.
+/* Exam reading tasks with a longer text (31 Dec 2026): B1 Preliminary Reading Parts 2-4, maturita Parts 6-8 B2 First Reading Parts 5-7 and C1 Advanced Reading Parts 5-8, all texts our own.
    Type 'story' with exam: true: the whole text on one page, the questions under it, options in a fixed order (story.js).
    Czech under a question is in the item (cz); the reasons are in tools/explain/17-exam.txt. */
 (function () {
 const ADD = {};
-const add = (slug, pack, title, instructions, paras, items) => { ADD[slug] = { type: 'story', exam: true, level: pack.slice(0, 2) === 'B2' ? 'B2' : 'B1', pack, area: 'grammar', tags: ['exam', 'reading'], title, description: instructions, instructions, pages: [paras], items }; };
+const add = (slug, pack, title, instructions, paras, items) => { ADD[slug] = { type: 'story', exam: true, level: /^[BC]2|^C1/.test(pack) ? pack.slice(0, 2) : 'B1', pack, area: 'grammar', tags: ['exam', 'reading'], title, description: instructions, instructions, pages: [paras], items }; };
 add("b1x-r2-courses", "B1 Preliminary: exam practice", "Reading Part 2: which weekend course?", "Choose the best course for each person. Three courses are not needed.", [
   "A. Wild Food Walk. Saturdays, 9 to 1. Learn which plants you can eat. Lots of walking on hills. Adults and teenagers.",
   "B. Bread at Home. Sunday afternoons. Bake three kinds of bread and take them home. No experience needed.",
@@ -151,6 +151,78 @@ add("b2x-r7-languages", "B2 First: exam practice", "Reading Part 7: how four peo
   {"q": "Who has changed the way they feel about their mistakes?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo změnil pohled na své chyby?"},
   {"q": "Who started because of a communication problem at home?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo začal kvůli problému s domluvou v rodině?"},
   {"q": "Who studies during quiet hours at work?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo se učí v klidných hodinách v práci?"},
+]);
+add("cae-r5-queue", "C1 Advanced: exam practice", "Reading Part 5: in praise of waiting", "Read the text. Choose the answer which fits best according to the text.", [
+  "I have spent much of my working life trying to abolish queues. As a consultant to airports, clinics and ticket offices, I was hired to make waiting disappear, and for years I assumed that this was what everyone wanted. It took an embarrassingly long time to notice that people do not mind waiting nearly as much as they mind what waiting tells them about their place in the world.",
+  "Consider two passengers who each wait twenty minutes for their suitcases. One is made to walk for eighteen minutes to a distant carousel and waits two; the other strolls for two minutes and stands for eighteen. The clock treats them identically. The passengers do not. An airport which moved its baggage hall further from the gates received fewer complaints, not because anything had become faster, but because nobody was left standing still with nothing to think about except the delay.",
+  "It would be easy to conclude that the trick is distraction, and plenty of firms have concluded exactly that, installing screens wherever a line might form. I am less convinced. A screen playing adverts at full volume announces that somebody has thought about your boredom and decided to sell it. What calms people is information they can use: how long, why, and whether anyone is aware of them. A receptionist who says “the doctor is about half an hour behind, I’m afraid” has not shortened the wait by a second, yet she has handed the patient a decision. He can go for a coffee. He can ring work.",
+  "Fairness matters more still. I have watched patient crowds turn hostile in an instant when a second till opened and those at the back rushed to it. No one at the front had lost any time. What they had lost was the sense that suffering was being shared out according to a rule. The single line that feeds several counters is often slower to look at and no quicker on average, but it cannot be jumped, and people will choose it gladly.",
+  "None of this is an argument for making anyone wait who need not. A queue for insulin is not improved by clever signs, and I distrust colleagues who speak of “managing perceptions” when they mean that they would rather not hire another pharmacist. My point is narrower. Where some delay is unavoidable, we owe people more than speed. We owe them the dignity of knowing what is happening to them.",
+], [
+  {"q": "What did the writer eventually realise about queues?", "options": ["People dislike them less than consultants are told.", "The meaning people read into a wait matters more than its length.", "They cannot be removed from airports or clinics.", "Most complaints about them are unjustified."], "answer": 1, "cz": "Co autor nakonec o frontách pochopil?"},
+  {"q": "The baggage hall example is used to show that", "options": ["walking is healthier than standing.", "airports can reduce delays by changing their layout.", "the same length of wait can be experienced very differently.", "passengers rarely judge time accurately."], "answer": 2, "cz": "K čemu slouží příklad se zavazadly?"},
+  {"q": "What is the writer’s attitude to screens in waiting areas?", "options": ["They help if the volume is low.", "They are the best solution firms have found.", "They may suggest that the customer’s boredom is being used.", "They are too expensive for what they achieve."], "answer": 2, "cz": "Jaký má autor postoj k obrazovkám ve frontách?"},
+  {"q": "According to the writer, the receptionist’s remark is useful because it", "options": ["lets the patient choose what to do with the time.", "makes the wait feel shorter than it is.", "shows that the doctor is very busy.", "discourages patients from complaining."], "answer": 0, "cz": "Proč je věta recepční užitečná?"},
+  {"q": "Why did the crowd become angry when a second till opened?", "options": ["The people at the front had to wait longer.", "The new till was slower than the first one.", "The order they had accepted was no longer respected.", "Nobody had told them why it had been closed."], "answer": 2, "cz": "Proč se dav naštval, když se otevřela druhá pokladna?"},
+  {"q": "In the last paragraph, the writer is concerned that", "options": ["their ideas may be used as an excuse for poor service.", "pharmacies are not given enough advice.", "speed is no longer valued in health care.", "colleagues are copying their methods."], "answer": 0, "cz": "Čeho se autor v posledním odstavci obává?"},
+]);
+add("cae-r6-homework", "C1 Advanced: exam practice", "Reading Part 6: four views on homework", "Read what four teachers think. For each question choose A, B, C or D.", [
+  "A. Homework is where a language is actually learnt. Two lessons a week cannot compete with the thirty minutes a learner spends alone, struggling to say something. I set little, but I set it every time, and I never set what I will not look at. An exercise nobody checks teaches a student that it did not matter.",
+  "B. I stopped giving compulsory homework to adults three years ago. They have jobs and children, and the ones who failed to do it began to skip lessons out of embarrassment. I suggest things instead: a podcast, a message to write. Less gets done on paper, but the group has stayed together, and that was the point.",
+  "C. The research I have read is far more cautious than either side of the staffroom argument. Practice helps when it is short, spread out and followed by feedback. A long task done the night before the lesson helps very little. So my quarrel is not with homework but with the worksheet handed out in the last thirty seconds.",
+  "D. My students design their own. At the end of a lesson each one writes down one thing to do before we meet again, and next week they tell a partner how it went. Some choose absurdly easy tasks at first. I let them. I would sooner see a small promise kept than an ambitious one forgotten, and I do not need to mark any of it.",
+], [
+  {"q": "Which teacher shares A’s view that practice away from class needs a response to be worth doing?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo stejně jako A říká, že domácí práce potřebuje zpětnou vazbu?"},
+  {"q": "Which teacher differs from A about whether the teacher has to check the work?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo se s A neshodne v tom, jestli má učitel práci kontrolovat?"},
+  {"q": "Which teacher is most concerned about the effect homework can have on attendance?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Koho nejvíc trápí vliv úkolů na docházku?"},
+  {"q": "Which teacher questions the way tasks are usually set rather than the idea of setting them?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo nekritizuje úkoly samotné, ale způsob zadávání?"},
+]);
+add("cae-r7-allotment", "C1 Advanced: exam practice", "Reading Part 7: the garden behind the depot", "Six paragraphs have been removed from the text. Choose the right paragraph for each gap. There is one extra paragraph.", [
+  "Behind the bus depot, on land that the city had forgotten it owned, there are forty-three small gardens. I went there to write about vegetables and came away with a story about rules.",
+  "(1) ___",
+  "For the first few years this worked beautifully. There were eight gardeners, they all knew one another, and whatever needed deciding was decided over the fence.",
+  "(2) ___",
+  "The first serious quarrel was about water. There is one tap. In a dry July, someone ran a hose from it all night, and by morning the pressure had gone and so, very nearly, had the friendship of a dozen people.",
+  "(3) ___",
+  "It lasted a fortnight. The timetable took no account of shift workers, the retired claimed the cool evenings, and a woman who grows rice in a bath objected, reasonably, that rice does not care what day it is.",
+  "(4) ___",
+  "Nobody expected much of this. Yet it has now survived six summers, which is longer than any version written by the committee.",
+  "(5) ___",
+  "The city, meanwhile, has remembered the land. A proposal to build a car park there was published in the spring.",
+  "(6) ___",
+  "Whether that will be enough, nobody knows. When I left, the woman with the rice was filling her bath, one bucket at a time.",
+  "The missing paragraphs:",
+  "A. What replaced it was not a better timetable but a short conversation every Saturday. Whoever turns up says what they need that week, and the others fit around it. Nothing is written down.",
+  "B. The gardeners’ reply was unusual. Instead of a petition, they invited the planning officers to lunch and served them nothing that had not been grown within twenty metres of the table.",
+  "C. The land was first dug by drivers from the depot, who grew potatoes there on their breaks. Nobody gave them permission and nobody asked them to stop.",
+  "D. Why should something so informal work? The oldest member believes it is because a rule made on Saturday can be unmade the following Saturday, so nobody has to fight to the death over it.",
+  "E. The committee’s answer was a timetable. Each plot received two hours on fixed days, printed, laminated and nailed to the shed.",
+  "F. Vegetables are expensive in the city centre, and several shops have closed in the past year. Prices are unlikely to fall soon.",
+  "G. Then the waiting list grew. Newcomers arrived who did not know which pear tree belonged to nobody and which to a man with strong feelings.",
+], [
+  {"q": "Which paragraph fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 2, "cz": "Který odstavec patří do mezery (1)?"},
+  {"q": "Which paragraph fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 6, "cz": "Který odstavec patří do mezery (2)?"},
+  {"q": "Which paragraph fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 4, "cz": "Který odstavec patří do mezery (3)?"},
+  {"q": "Which paragraph fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 0, "cz": "Který odstavec patří do mezery (4)?"},
+  {"q": "Which paragraph fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 3, "cz": "Který odstavec patří do mezery (5)?"},
+  {"q": "Which paragraph fits gap (6)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 1, "cz": "Který odstavec patří do mezery (6)?"},
+]);
+add("cae-r8-change", "C1 Advanced: exam practice", "Reading Part 8: changing career after forty", "Which person says each thing? Choose A, B, C or D. You can use a letter more than once.", [
+  "A. Hana. I was a bank manager until I was forty-six, and now I restore furniture. People assume it was a dream, but I had never held a chisel. A neighbour showed me how to repair one chair, and I discovered that I could lose a whole afternoon without looking at the clock. I earn about a third of what I did. I had worked that out beforehand, to the crown, and I kept one day a week of consulting for two years until the workshop could stand on its own.",
+  "B. Marek. Redundancy made the decision for me. I spent three months applying for the job I had just lost, only at other firms, and hearing nothing. My daughter suggested nursing, as a joke. I am the oldest on my ward by some distance, and patients who will not listen to a twenty-year-old will listen to me. What nobody warned me about was being a beginner again, having someone half my age correct the way I fold a sheet.",
+  "C. Ivana. I did not leave teaching because I disliked children. I left because I had stopped being curious about them, and that frightened me. Now I guide walking tours. The odd thing is that I am still teaching; I have merely got rid of the marking. Some former colleagues treat it as a long holiday and ask when I am coming back. I used to explain. Now I just say that the weather has been lovely.",
+  "D. Tomas. My change was slow and rather dull. I took one evening course in accounting, then another, while still driving lorries, and it was five years before I moved into an office. There was no moment of revelation. I simply got tired of my back hurting. If I am honest, I miss the road more than I expected, especially the silence, and I am not certain I would choose the same way again.",
+], [
+  {"q": "Who planned the financial side carefully?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo si pečlivě spočítal peníze?"},
+  {"q": "Who at first looked only for more of the same work?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo zpočátku hledal jen stejnou práci?"},
+  {"q": "Who finds that their age can be an advantage?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Komu věk pomáhá?"},
+  {"q": "Who admits to some doubt about the decision?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo připouští pochybnosti?"},
+  {"q": "Who says that others do not take the new job seriously?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Komu okolí novou práci nevěří?"},
+  {"q": "Who made the move gradually while keeping a full-time job?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo přecházel postupně a přitom pracoval naplno?"},
+  {"q": "Who found the new interest through someone living nearby?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo se k novému oboru dostal přes souseda?"},
+  {"q": "Who was not prepared for how it would feel to learn from younger people?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo nečekal, jaké to bude učit se od mladších?"},
+  {"q": "Who noticed that the new work has much in common with the old one?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo zjistil, že nová práce se té staré hodně podobá?"},
+  {"q": "Who left because of a worrying change in their own attitude?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo odešel, protože se znepokojivě změnil jeho postoj?"},
 ]);
 Object.assign(window.EXERCISES = window.EXERCISES || {}, ADD);
 })();
