@@ -925,6 +925,53 @@ b2x-u4-transform-2|2|“since” needs the present perfect.|Se „since“ patř
 b2x-u4-transform-2|3|“call off” = cancel, here in the passive.|„call off“ = zrušit, zde v trpném rodě.
 b2x-u4-transform-2|4|“unless” = if not, so the verb is positive.|„unless“ = jestli ne, sloveso je kladné.
 b2x-u4-transform-2|5|“would rather” + verb without “to”.|„would rather“ + sloveso bez „to“.
+b1s-r1-school|0|“cancelled” means it does not happen; Friday is still on.|„cancelled“ = nekoná se; pátek platí.
+b1s-r1-school|1|“I’ll bring it”: Mia does not have to do anything.|„I’ll bring it“: Mia nic dělat nemusí.
+b1s-r1-school|2|“at most” is the upper limit.|„at most“ = nejvýše.
+b1s-r1-school|3|Files left there disappear at night.|Co tam zůstane, v noci zmizí.
+b1s-r1-school|4|“If paying is a problem” is for those who find £6 hard.|„If paying is a problem“ je pro ty, pro koho je to hodně.
+b1s-r5-club|0|You “start a club”.|Klub se „start“ (založí).
+b1s-r5-club|1|“join in” = take part.|„join in“ = zapojit se.
+b1s-r5-club|2|“turn up” = arrive, appear.|„turn up“ = přijít, objevit se.
+b1s-r5-club|3|“run out of” = have none left.|„run out of“ = docházet.
+b1s-r5-club|4|“good at” + -ing.|„good at“ + -ing.
+b1s-r5-club|5|The phrase is “have a try” (or give it a try).|Spojení je „have a try“.
+b1s-r6-exchange|0|“for” + how long.|„for“ + jak dlouho.
+b1s-r6-exchange|1|“the same … as”.|„the same … as“ = stejný jako.
+b1s-r6-exchange|2|“too shy to” + verb.|„too shy to“ + sloveso.
+b1s-r6-exchange|3|A person after a comma: who.|Osoba po čárce: who.
+b1s-r6-exchange|4|“By the end …” + past perfect.|„By the end“ + předminulý čas.
+b1s-r6-exchange|5|“I can’t wait!” = I am very excited.|„I can’t wait“ = nemůžu se dočkat.
+b2s-u1-film|0|The fixed phrase is “not have the slightest idea”.|Ustálené spojení je „the slightest idea“.
+b2s-u1-film|1|“take charge of” = become responsible for.|„take charge of“ = vzít si na starost.
+b2s-u1-film|2|“run into problems”.|„run into problems“ = narazit na potíže.
+b2s-u1-film|3|“burst out laughing” = suddenly start.|„burst out laughing“ = vyprsknout smíchy.
+b2s-u1-film|4|“keep your temper” = stay calm.|„keep your temper“ = nenaštvat se.
+b2s-u1-film|5|“worth the effort”.|„worth the effort“ = stálo to za to.
+b2s-u1-film|6|“go down well” = be liked.|„go down well“ = mít úspěch.
+b2s-u1-film|7|A reported yes/no question: whether.|Nepřímá zjišťovací otázka: whether.
+b2s-u2-drums|0|“ever since” + past simple.|„ever since“ + minulý čas.
+b2s-u2-drums|1|“as long as” = on condition that.|„as long as“ = pod podmínkou, že.
+b2s-u2-drums|2|“with my coat on” = wearing it.|„with my coat on“ = v bundě.
+b2s-u2-drums|3|After a comparative: than.|Po 2. stupni: than.
+b2s-u2-drums|4|“whose” shows possession.|„whose“ = jehož.
+b2s-u2-drums|5|Second conditional: if I did not have.|Druhý kondicionál: if I did not have.
+b2s-u2-drums|6|“take part in”.|„take part in“ = účastnit se.
+b2s-u2-drums|7|“even though” / “even if” = although.|„even though“ = i když.
+b2s-u3-swim|0|After “the best” we need a noun.|Po „the best“ patří podstatné jméno.
+b2s-u3-swim|1|An adjective that describes the coach.|Přídavné jméno, které popisuje trenéra.
+b2s-u3-swim|2|un- + bear + -able: you could not stand it.|un- + bear + -able: nedalo se to snést.
+b2s-u3-swim|3|After “my” comes a noun.|Po „my“ patří podstatné jméno.
+b2s-u3-swim|4|Before “water” we need the adjective.|Před „water“ patří přídavné jméno.
+b2s-u3-swim|5|“with great” + noun.|„with great“ + podstatné jméno.
+b2s-u3-swim|6|An adverb with a negative meaning.|Příslovce se záporným významem.
+b2s-u3-swim|7|“the most” + adjective + noun.|„the most“ + přídavné jméno.
+b2s-u4-school|0|“let someone do” without “to”.|„let sb do“ bez „to“.
+b2s-u4-school|1|“still” goes before “haven’t”.|„still“ stojí před „haven’t“.
+b2s-u4-school|2|“wish” + could for something that is not possible now.|„wish“ + could pro to, co teď nejde.
+b2s-u4-school|3|A reported yes/no question with “if”.|Nepřímá otázka s „if“.
+b2s-u4-school|4|“have never … before”.|„have never … before“.
+b2s-u4-school|5|Passive after “have to”: to be + past participle.|Trpný rod po „have to“: to be + příčestí.
 beused-meaning-quiz|0|Am before used: something is normal for me now.|Před used je am: něco je pro mě teď normální.
 beused-meaning-quiz|1|Isn’t used to: it is not normal for her.|Isn’t used to: není to pro ni normální.
 beused-meaning-quiz|2|Getting shows that it is changing step by step.|Getting ukazuje, že se to pomalu mění.

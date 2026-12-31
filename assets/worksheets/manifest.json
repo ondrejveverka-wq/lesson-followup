@@ -386,5 +386,13 @@
  "B2 First: exam practice": {
   "file": "b2-first-exam-practice-worksheet.png",
   "level": "B2"
+ },
+ "B1 Preliminary for Schools": {
+  "file": "b1-preliminary-for-schools-worksheet.png",
+  "level": "B1"
+ },
+ "B2 First for Schools": {
+  "file": "b2-first-for-schools-worksheet.png",
+  "level": "B2"
  }
 }
