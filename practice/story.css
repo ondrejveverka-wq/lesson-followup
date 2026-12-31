@@ -61,3 +61,7 @@ html:not(#z) body .wpop .wpsay{font-size:13px!important;padding:4px 12px!importa
 @media print{.wpop{display:none!important}}
 html:not(#z):not(#z) body .ic-listen::before{background-image:url("/assets/icons/listen.svg")}
 html.ecb-night .wpop .wpcz{background:rgba(245,200,66,.16);color:#F5C842}
+/* exam reading tasks: True/False and letter answers sit in one row */
+.story .lopts.short{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px}
+.story .lopts.short .lopt{flex:0 0 auto;width:auto;min-width:36px;min-height:40px;padding-left:6px;padding-right:6px;text-align:center;justify-content:center}
+html:not(#z) .story .lopts.short.letters{display:grid;grid-template-columns:repeat(4,52px)}
