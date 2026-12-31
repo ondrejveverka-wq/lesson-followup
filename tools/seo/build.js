@@ -232,10 +232,12 @@ function nextFor(k) {
    A link from the topic page carries ?path=1; app.js then builds the end screen from EX_PATH = { t: topic, f: its page, k: the exercises of the path, e: 1 when the page explains the topic }.
    Only a topic in EXPLAINED promises an explanation ("It will help"). */
 const pathCache = {};
+/* an exercise that another topic's road uses after its first four does not open this topic's path too */
+const onOtherRoad = (k, T) => T in require('./roads.js') && Object.entries(require('./roads.js')).some(([t, r]) => t !== T && [...r.after, ...r.later.flat()].includes(k));
 function topicPath(T) {
   if (T in pathCache) return pathCache[T];
   if (!topicFile(T)) return (pathCache[T] = null);
-  const words = (x) => GRAMMAR_TOPICS.has(T) && /^(Words|Meanings)\b.*:/.test(EX[x].title), ks = topicGroups[T].filter((x) => EX[x].type !== 'wheel');
+  const words = (x) => GRAMMAR_TOPICS.has(T) && /^(Words|Meanings)\b.*:/.test(EX[x].title), ks = topicGroups[T].filter((x) => EX[x].type !== 'wheel' && !onOtherRoad(x, T));
   const inOrder = (list) => [...LEVELS, ''].flatMap((L) => pathOf(list.filter((x) => (LEVELS.includes(EX[x].level) ? EX[x].level : '') === L)));
   return (pathCache[T] = [...inOrder(ks.filter((x) => !words(x))), ...inOrder(ks.filter(words))].slice(0, 4));
 }

@@ -4125,3 +4125,128 @@ b2s-l4-author|3|She “just lent me books”.|Půjčovala knihy a ptala se.
 b2s-l4-author|4|“For twenty minutes on the bus”.|V autobuse.
 b2s-l4-author|5|He wanted to “change the ending”.|Chtěl změnit konec.
 b2s-l4-author|6|“Finish something bad”.|Dokonči to, i když je to špatné.
+listen-adverbs-inventor|0|You hear: “he was unusually curious.” The adverb “unusually” makes the adjective stronger.|Příslovce „unusually“ zesiluje přídavné jméno „curious“.
+listen-adverbs-inventor|1|You hear: “Suddenly he had a strange feeling.”|„Suddenly“ je příslovce, „strange“ přídavné jméno.
+listen-adverbs-inventor|2|You hear: “It was messy, but it was also interesting.”|Po slovese „be“ stojí přídavné jméno.
+listen-adverbs-inventor|3|You hear: “The next experiment was less successful.”|Uslyšíš „less successful“, tedy méně úspěšný.
+listen-adverbs-inventor|4|You hear: “extremely heavy and very expensive, so it was useless for a normal family.”|Příslovce „extremely“ a „very“ stojí před přídavnými jmény.
+listen-adverbs-inventor|5|You hear: “look at it carefully.” A word that tells how you look is an adverb.|Jak se dívat? „Carefully“, to je příslovce.
+listen-requests-restaurant|0|The waiter says: “A table for two?”|Číšník nabízí stůl pro dva.
+listen-requests-restaurant|1|You hear: “I would like the chicken with rice.” This is a polite way to ask.|„I would like“ je zdvořilé „dal bych si“.
+listen-requests-restaurant|2|You hear: “What would you like to drink?”|„What would you like…?“ je zdvořilá nabídka.
+listen-requests-restaurant|3|You hear: “Can we have the bill, please?”|„Can we have…, please?“ je běžná prosba.
+listen-requests-restaurant|4|You hear: “I say, “Yes, please.””|Nabídku přijmeš slovy „Yes, please.“
+listen-nouns-library|0|You hear: “what she calls a library of things”.|Je to „knihovna věcí“.
+listen-nouns-library|1|You hear: “in an empty shop on Bridge Street.”|V prázdném obchodě na Bridge Street.
+listen-nouns-library|2|You hear: “tools, tents and even a sewing machine.” The first noun says what the machine is for.|„Sewing machine“ je šicí stroj.
+listen-nouns-library|3|You hear: “it’s the carpet cleaner.” A carpet cleaner cleans carpets.|„Carpet cleaner“ je čistič koberců.
+listen-nouns-library|4|You hear: “Next, Helen hopes to start evening classes”.|„Evening classes“ jsou večerní kurzy.
+listen-clothes-jacket|0|You hear: “I wanted to buy him a jacket.”|„A jacket“ je bunda nebo sako.
+listen-clothes-jacket|1|You hear: “I asked the shop assistant for a large.”|„A large“ tady znamená velikost L.
+listen-clothes-jacket|2|You hear: “Do you want to try it on?”|„Try on“ je vyzkoušet si oblečení.
+listen-clothes-jacket|3|You hear: “the sleeves were too short.”|„Sleeves“ jsou rukávy.
+listen-clothes-jacket|4|You hear: “In the end, I took the green one.”|Nakonec vzal zelenou.
+listen-irregular-eiffel|0|You hear: “He made fake government papers”. The past form here is “made”, from the verb make.|Minulý čas od „make“ je „made“.
+listen-irregular-eiffel|1|You hear: “He told them the city wanted to sell the tower for scrap”. “Told” is a past form, from the verb tell.|„Told“ je minulý čas od „tell“.
+listen-irregular-eiffel|2|You hear: “He paid for the tower, and he also gave Lustig a bribe”.|„Paid“ od „pay“, „gave“ od „give“.
+listen-irregular-eiffel|3|You hear: “Then Lustig took the train to Vienna”. “Took” is the past of “take”.|„Took“ je minulý čas od „take“.
+listen-irregular-eiffel|4|You hear: “he came back to Paris and tried to sell it again!”|„Came“ je minulý čas od „come“.
+listen-usedto-grandma|0|She says: “I wasn’t used to cars at all.”|„Wasn’t used to“ znamená, že na ně nebyla zvyklá.
+listen-usedto-grandma|1|You hear: “The first time I sat in one, I was sick.”|Udělalo se jí špatně, protože nebyla zvyklá.
+listen-usedto-grandma|2|She says: “But I got used to it.” “Get used to” shows the change.|„Got used to“ popisuje změnu: zvykla si.
+listen-usedto-grandma|3|You hear: “I still can’t get used to waiting for an answer to a message.” After “get used to” comes the -ing form.|Po „get used to“ následuje tvar s -ing.
+listen-usedto-grandma|4|She says: “I’m used to it now.”|„I’m used to it“ znamená „jsem na to zvyklá“.
+listen-usedto-grandma|5|You hear: “We used to play by the river until it was dark.”|„Used to“ a infinitiv popisuje dřívější zvyk.
+listen-ellipsis-extracts|0|It follows “They’ll manage.” The verb “manage” is left out.|Vypuštěné sloveso je „manage“.
+listen-ellipsis-extracts|1|She answers: “Background, fine. Instructions, no.” Both sentences leave out the verb.|Obě krátké věty nemají sloveso, to si domyslíš.
+listen-ellipsis-extracts|2|It answers “I thought you were dead against it.”|„I was“ zastupuje „I was dead against it“.
+listen-ellipsis-extracts|3|The talk before asks: “Where’s it vague? What has it simply made up?”|Ptá se, zda poznají, co je nejasné nebo vymyšlené.
+listen-ellipsis-extracts|4|It answers “And they can tell?”|Znamená „zpočátku to nepoznají“.
+listen-ellipsis-extracts|5|The talk is about “these writing programs”.|Zájmeno zastupuje „these writing programs“.
+listen-hedging-emu|0|You hear: “Not officially declared, but in effect, yes.” “In effect” softens the claim.|„In effect“ znamená „fakticky“, tvrzení je opatrnější.
+listen-hedging-emu|1|You hear: “It’s known as the Great Emu War”. This passive does not say who calls it that.|Trpný rod neříká, kdo to tak nazývá.
+listen-hedging-emu|2|You hear: “by most accounts it took around ten bullets for every bird.”|„By most accounts“ a „around“ dělají tvrzení opatrným.
+listen-hedging-emu|3|You hear: “Meredith reportedly said”.|„Reportedly“ znamená „prý, údajně“.
+listen-hedging-emu|4|You hear: “Most historians would say the emus.”|„Would say“ a „most“ jsou typické opatrné obraty.
+listen-hedging-emu|5|You hear: “the problem was managed with fences and bounties for farmers”.|Důležité je, co se udělalo, ne kdo to udělal.
+listen-time-nighttrain|0|You hear: “The night train leaves at ten.”|Vlak jede v deset.
+listen-time-nighttrain|1|You hear: “Can you be at the station by half past nine?” “Half past nine” is 9:30.|„Half past nine“ je půl desáté.
+listen-time-nighttrain|2|You hear: “I’m working until nine”.|„Until nine“ znamená do devíti.
+listen-time-nighttrain|3|You hear: “We’re on the train for eleven hours.”|„Eleven hours“ je jedenáct hodin.
+listen-time-nighttrain|4|You hear: “We don’t arrive until nine in the morning.”|„Nine in the morning“ je devět ráno.
+listen-numbers-flats|0|You hear: “the rent was fourteen thousand crowns, without the bills.”|„Fourteen“ je 14, „forty“ by bylo 40.
+listen-numbers-flats|1|You hear: “another three thousand for electricity and internet.”|„Three thousand“ jsou tři tisíce.
+listen-numbers-flats|2|You hear: “two months’ rent as a deposit.”|„Two months’ rent“ je nájem na dva měsíce.
+listen-numbers-flats|3|You hear: “The rent is sixteen thousand, including the bills”.|„Sixteen“ je 16, „sixty“ by bylo 60.
+listen-numbers-flats|4|You hear: “for almost a month”.|„Almost a month“ je skoro měsíc.
+listen-numbers-flats|5|You hear: “this week I finally saw three.”|„Three“ jsou tři.
+listen-rooms-flat|0|You hear: “There are two rooms and a bathroom.”|Jsou tam dva pokoje a koupelna.
+listen-rooms-flat|1|You hear: “there is a cooker in the hall.”|„Cooker“ je sporák, „hall“ je předsíň.
+listen-rooms-flat|2|You hear: “There’s a bed, a table and one chair.”|Postel, stůl a jedna židle.
+listen-rooms-flat|3|You hear: “there’s a big park behind the house.”|Za domem je velký park.
+listen-rooms-flat|4|You hear: “There’s a carpet on it!”|„Carpet“ je koberec.
+listen-shopping-pharmacy|0|You hear: “She gave me some tablets.”|Dostal nějaké tablety.
+listen-shopping-pharmacy|1|You hear: “The tablets were six euros fifty.”|Šest eur padesát.
+listen-shopping-pharmacy|2|You hear: “I gave her ten euros”.|Dal deset eur.
+listen-shopping-pharmacy|3|You hear: “she gave me three euros fifty change.” “Change” is the money you get back.|„Change“ jsou peníze nazpět.
+listen-shopping-pharmacy|4|You hear: “I did not have any tablets at home, so I went to the pharmacy.”|Doma neměl žádné tablety.
+listen-countries-toast|0|You hear: “I’m Jan, from the office in Amsterdam.”|Jan je z kanceláře v Amsterdamu.
+listen-countries-toast|1|You hear: “Welcome to Brno.”|Jsou v Brně.
+listen-countries-toast|2|You hear: “It’s sekt, Czech sparkling wine.”|„Czech“ je český.
+listen-countries-toast|3|You hear: “our colleagues from the Netherlands.” With “Netherlands” we use “the”.|Před „Netherlands“ patří „the“.
+listen-countries-toast|4|You hear: “how do you say it in Dutch? / Proost!”|„Dutch“ je nizozemština.
+listen-hotel-words|0|You hear: “I booked a single room for two nights.”|Jednolůžkový pokoj na dvě noci.
+listen-hotel-words|1|You hear: “The receptionist gave me a key card for room 214”.|„Key card“ je karta od pokoje.
+listen-hotel-words|2|You hear: “Breakfast was included, from seven to ten”.|Od sedmi do desíti, v ceně.
+listen-hotel-words|3|You hear: “The heating did not work”.|„Heating“ je topení.
+listen-hotel-words|4|The speaker asks about an extra charge and hears: “No, there is not. It is our mistake.”|Žádný příplatek, byla to chyba hotelu.
+listen-business-launch|0|You hear: “I want to talk about the launch on Friday.”|„Launch“ je spuštění nového produktu.
+listen-business-launch|1|You hear: “we’ve already told the stakeholders about Friday.”|„Stakeholders“ jsou lidé, kterých se projekt týká.
+listen-business-launch|2|You hear: “Then you should delegate.”|„Delegate“ znamená předat úkol někomu jinému.
+listen-business-launch|3|You hear: “She’s got the capacity this week.”|„Capacity“ tu znamená volný čas na práci.
+listen-business-launch|4|You hear: “as long as we confirm before noon today.”|Potvrzení musí přijít do poledne.
+listen-business-launch|5|You hear: “I’ll follow up with a phone call to our biggest client”.|„Follow up“ je navázat, ozvat se znovu.
+listen-smalltalk-neighbours|0|She says: “You’re new here, aren’t you?” A tag question invites an answer.|Otázka na konci zve k odpovědi.
+listen-smalltalk-neighbours|1|You hear: “I’m Marek, from the third floor.”|Řekne, že bydlí ve třetím patře.
+listen-smalltalk-neighbours|2|You hear: “It’s terribly slow, isn’t it?”|Na výtah si postěžuje každý, je to bezpečné téma.
+listen-smalltalk-neighbours|3|He answers “It is!” and says: “We carried the sofa up the stairs in the end.”|Souhlasí a přidá vlastní zážitek, tím hovor pokračuje.
+listen-smalltalk-neighbours|4|You hear: “You’ll have a coffee with me, won’t you?”|Zve ho na kávu.
+listen-smalltalk-neighbours|5|He answers: “I’d love to.”|„I’d love to“ znamená „moc rád“.
+listen-tenses-yearoff|0|You hear: “I’ve found a job at a garden centre.” The present perfect gives news that matters now.|Předpřítomný čas oznamuje novinku.
+listen-tenses-yearoff|1|You hear: “I’ll be at the till, so the plants are safe.”|„I’ll be“ mluví o budoucnosti.
+listen-tenses-yearoff|2|You hear: “In spring I want to go to Portugal for two months.”|„Want to“ vyjadřuje plán.
+listen-tenses-yearoff|3|You hear: “Mum took her own year off”. The past simple is for a finished time.|Minulý čas prostý pro uzavřenou minulost.
+listen-tenses-yearoff|4|You hear: “My dad thought I’d forget how to study.”|„I’d forget“ je budoucnost viděná z minulosti.
+listen-tenses-yearoff|5|You hear: “So you’re not going to university in September? / Not yet.”|Přítomný průběhový čas pro domluvené plány.
+listen-places-tourist|0|You hear: “It’s up there, on the hill, behind you.”|Na kopci se říká „on the hill“.
+listen-places-tourist|1|You hear: “On the tram. You just need a card.”|V tramvaji je „on the tram“.
+listen-places-tourist|2|You hear: “I left my card at the hotel.”|U budovy jako místa pobytu „at the hotel“.
+listen-places-tourist|3|You hear: “there is a green door and a small bakery next to it.”|„Next to“ znamená vedle.
+listen-places-tourist|4|You hear: “I’m standing in front of it, aren’t I?”|„In front of“ znamená před.
+listen-pvonoff-monday|0|You hear: “my alarm didn’t go off”. An alarm goes off when it rings.|„Go off“ u budíku znamená zazvonit.
+listen-pvonoff-monday|1|You hear: “I put on the first shirt I found”.|„Put on“ znamená obléct si.
+listen-pvonoff-monday|2|You hear: “ask them to put off the meeting.” “Put off” means do something later.|„Put off“ znamená odložit.
+listen-pvonoff-monday|3|You hear: “find out when the next tram goes.” Then: “So I got on the tram”.|„Get on“ znamená nastoupit.
+listen-pvonoff-monday|4|You hear: “we got on really well”. Here get on means be friendly with someone.|Tady „get on“ znamená rozumět si.
+listen-pvonoff-monday|5|You hear: “I’m going to throw away that alarm clock.”|Vyhodí ten budík.
+listen-pvupdown-monday|0|You hear: “the car broke down in the middle of the bridge.”|„Break down“ znamená porouchat se.
+listen-pvupdown-monday|1|You hear: “Calm down and find out when the next tram goes.”|„Calm down“ znamená uklidnit se.
+listen-pvupdown-monday|2|You hear: “I ran back, picked it up”.|„Pick up“ znamená vzít, vyzvednout.
+listen-pvupdown-monday|3|You hear: “at half past ten I finally turned up at the office.” To turn up means to arrive.|„Turn up“ znamená objevit se.
+listen-pvupdown-monday|4|You hear: “So don’t give up on Mondays.”|„Give up“ znamená vzdát to.
+listen-shortforms-airport|0|You hear: “I’m standing at the airport.” Before an -ing form the verb is am, shortened to ’m.|Před tvarem s -ing je to „am“.
+listen-shortforms-airport|1|You hear: “His plane is landing right now.” “Is” becomes ’s.|„Is“ se zkracuje na ’s.
+listen-shortforms-airport|2|You hear: “He’s eating soup!”|„He’s eating“ je „he is eating“.
+listen-shortforms-airport|3|You hear: “I’ve got the wrong day.”|„I’ve got“ je „I have got“.
+listen-shortforms-airport|4|You hear: “But we aren’t cutting it without you.”|„Aren’t“ je „are not“.
+listen-shortforms-airport|5|You hear: “Don’t worry. Uncle Petr is putting on his coat.”|„Don’t“ je „do not“.
+listen-howoften-train|0|You hear: “My bus is never early.”|„Never“ znamená nikdy.
+listen-howoften-train|1|You hear: “It is always late.”|„Always“ znamená vždycky.
+listen-howoften-train|2|You hear: “My train is late every Monday.”|„Every Monday“ znamená každé pondělí.
+listen-howoften-train|3|Anna asks and Tom answers: “Never!”|Odpoví „Never!“, tedy nikdy.
+listen-howoften-train|4|You hear: “And they are on time.”|Vlaky jezdí včas.
+listen-stillyet-bookkeeping|0|You hear: “why do we still use double-entry bookkeeping”. “Still” means up to now.|„Still“ znamená pořád, dosud.
+listen-stillyet-bookkeeping|1|You hear: “even if you do not yet know where.”|„Not yet“ znamená zatím ne.
+listen-stillyet-bookkeeping|2|You hear: “the books will still balance.”|„Still“ tu znamená „přesto, i tak“.
+listen-stillyet-bookkeeping|3|You hear: “Nowadays, software does the posting for us, yet the logic underneath is exactly the same”. Here “yet” means but.|„Yet“ tu znamená „a přece, ale“.
+listen-stillyet-bookkeeping|4|You hear: “If you forget a transaction completely, they will balance too.”|Knihy se i tak vyrovnají.
