@@ -28,6 +28,7 @@ In Part 2 each person wants about three things. The wrong text usually has two o
 In Part 3 a sentence can be true and still not answer the question. In Part 4 look at words like **it**, **them** and **however** on both sides of the gap. ~ V části 3 může být věta pravdivá, a přesto neodpovídat na otázku. V části 4 sleduj slova jako it, them a however před mezerou i za ní.
 ## Listening, part by part || Poslech část po části
 | Part | What you do | Try it
+| **2** | six short conversations ~ šest krátkých rozhovorů | [[b1x-l2-short|Six conversations]]
 | **3** | complete notes with one word or a number ~ doplň poznámky slovem nebo číslem | [[b1x-l3-club|The climbing club]]
 | **4** | an interview, choose the answer ~ rozhovor, vyber odpověď | [[b1x-l4-baker|The night baker]]
 In the exam you hear everything twice. Read the questions before the recording starts. ~ U zkoušky slyšíš všechno dvakrát. Otázky si přečti dřív, než nahrávka začne.

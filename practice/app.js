@@ -639,6 +639,15 @@ function runListen(ex, stage, h) {
       inp.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); check.click(); } };
       li.append(inp); qs.append(li); return;
     }
+    if (it.options.length > 4) { /* matching: one list for all the speakers, in the order of the paper */
+      if (String(ex.items[n - 1] && ex.items[n - 1].options) !== String(it.options)) { /* the whole list above its first speaker: a closed select cuts long sentences on a phone */
+        const all = el('ul', 'lchoices'); it.options.forEach((o, i) => all.append(el('li', '', String.fromCharCode(65 + i) + '. ' + o))); li.prepend(all);
+      }
+      const sel = el('select', 'fsel lsel'); sel.setAttribute('aria-label', it.q); sel.append(new Option('Choose…', ''));
+      it.options.forEach((o, i) => sel.append(new Option(String.fromCharCode(65 + i) + '. ' + o, i)));
+      sel.onchange = () => { sel.classList.remove('bad'); picks[n] = sel.value === '' ? null : { i: +sel.value, o: it.options[+sel.value] }; };
+      li.append(sel); qs.append(li); return;
+    }
     const opts = el('div', 'lopts');
     const list = it.options.map((o, i) => ({ o, i }));
     (list.every((x) => /^(True|False)$/.test(x.o)) ? list.sort((x, y) => y.o.localeCompare(x.o)) : shuffle(list)).forEach(({ o, i }) => {
@@ -735,6 +744,12 @@ function runListen(ex, stage, h) {
         else { inp.classList.add('bad'); liWhy(li, it); if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · You: ${p.o} · Right: ${it.answer[0]}`); } picks[n] = null; }
         return;
       }
+      const sel = li.querySelector('.lsel');
+      if (sel) {
+        if (p.i === it.answer) { li.classList.add('done'); sel.classList.add('ok'); sel.disabled = true; right++; }
+        else { sel.classList.add('bad'); liWhy(li, it); if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · You: ${p.o} · Right: ${it.options[it.answer]}`); } picks[n] = null; }
+        return;
+      }
       const btn = li.querySelector('.lopt.sel');
       if (p.i === it.answer) { li.classList.add('done'); btn.classList.add('ok'); li.querySelectorAll('.lopt').forEach((x) => (x.disabled = true)); right++; }
       else { btn.classList.remove('sel'); btn.classList.add('bad'); liWhy(li, it); if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · You: ${p.o} · Right: ${it.options[it.answer]}`); } picks[n] = null; }
@@ -747,7 +762,7 @@ function runListen(ex, stage, h) {
     if (checks >= 2 && !row.querySelector('.reveal')) {
       const rv = el('button', 'btn ghost reveal', 'Show answers');
       rv.onclick = () => {
-        ex.items.forEach((it, n) => { const li = qs.children[n]; if (li.classList.contains('done')) return; if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · (no answer) · Right: ${it.type === 'text' ? it.answer[0] : it.options[it.answer]}`); } li.classList.add('done'); liWhy(li, it); const inp = li.querySelector('.lin'); if (inp) { inp.value = it.answer[0]; inp.disabled = true; inp.classList.remove('bad'); inp.classList.add('ok'); } li.querySelectorAll('.lopt').forEach((x) => { x.disabled = true; x.classList.remove('sel'); if (+x.dataset.i === it.answer) x.classList.add('ok'); }); });
+        ex.items.forEach((it, n) => { const li = qs.children[n]; if (li.classList.contains('done')) return; if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · (no answer) · Right: ${it.type === 'text' ? it.answer[0] : it.options[it.answer]}`); } li.classList.add('done'); liWhy(li, it); const sel = li.querySelector('.lsel'); if (sel) { sel.value = String(it.answer); sel.disabled = true; sel.classList.remove('bad'); sel.classList.add('ok'); } const inp = li.querySelector('.lin'); if (inp) { inp.value = it.answer[0]; inp.disabled = true; inp.classList.remove('bad'); inp.classList.add('ok'); } li.querySelectorAll('.lopt').forEach((x) => { x.disabled = true; x.classList.remove('sel'); if (+x.dataset.i === it.answer) x.classList.add('ok'); }); });
         out.textContent = 'Here are the answers. Read the text and listen once more.';
         tbox.hidden = false; tbtn.textContent = 'Hide the text';
         finish();
