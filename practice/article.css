@@ -45,3 +45,16 @@ html:not(#z):not(#z) body main .tfaq h3{font:700 18px/1.3 Gelasio,Georgia,serif!
 html:not(#z):not(#z) body main :is(.art-x,.art-next ul,.art-toc ol){padding-left:0!important}
 html:not(#z):not(#z) body main .art-next .pic{opacity:1!important}
 .art-next b+.lfcz{margin:2px 0!important}
+/* one quote from a book and the footnotes under the article (31 Dec 2026) */
+.bq{margin:26px 0 18px;padding:18px 20px 16px;border:1.5px solid #D9B968;border-left:6px solid #F5C842;border-radius:14px;background:#FFFDF6;color:#0E1A33}
+.bq figcaption{font-size:14px;font-weight:700}
+.bq blockquote{margin:8px 0 6px;font:italic 600 clamp(19px,3vw,23px)/1.4 Gelasio,Georgia,serif}
+.bq p{margin:0;font-size:15px}
+.bq .fn{display:inline-block;min-width:36px;min-height:36px;margin:-10px 0 -10px 2px;padding:4px 0 0 4px;box-sizing:border-box;font:700 14px/1 'DM Sans',system-ui,sans-serif;vertical-align:top;text-decoration:underline}
+html:not(#z):not(#z) body main .bq :is(figcaption,blockquote,p,i,a){color:#0E1A33!important;-webkit-text-fill-color:#0E1A33}
+html:not(#z):not(#z) body main .bq .lfcz{color:#6B4A1E!important;-webkit-text-fill-color:#6B4A1E;font-weight:500}
+.bq,.fnotes li{scroll-margin-top:90px}
+.fnotes{margin:26px 0 18px;padding-top:16px;border-top:1.5px solid rgba(201,164,92,.5);font-size:15px;line-height:1.5}
+html:not(#z):not(#z) body main .fnotes h2{font:700 20px/1.2 Gelasio,Georgia,serif;margin:0 0 4px}
+.fnotes ol{margin:10px 0;padding-left:24px}.fnotes li{margin:0 0 4px;padding:4px 0}.fnotes li a{padding:8px 0}
+.fnotes p{margin:8px 0 0}

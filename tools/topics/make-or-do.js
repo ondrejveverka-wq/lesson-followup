@@ -37,7 +37,7 @@ ${tbl(['Czech', 'English'], [
     ['4. Uč se celé spojení', ['Zapiš si do my homework, ne jen homework. Příště už nemusíš přemýšlet.']],
   ],
   faq: [
-    ['Is it “do sport” or “make sport”?', 'Do sport. For one sport we usually say play tennis, go swimming or do yoga: play for games with a ball, go for sports in -ing, do for the rest.', 'Říká se „do sport“, nebo „make sport“?', 'Do sport. U konkrétního sportu většinou play tennis, go swimming nebo do yoga: play pro míčové hry, go pro sporty na -ing, do pro ostatní.'],
+    ['Is it “do sport” or “make sport”?', 'Do sport. For one sport we usually say play tennis, go swimming or do yoga: play for games and ball sports, go for sports in -ing, do for the rest.', 'Říká se „do sport“, nebo „make sport“?', 'Do sport. U konkrétního sportu většinou play tennis, go swimming nebo do yoga: play pro hry a míčové sporty, go pro sporty na -ing, do pro ostatní.'],
     ['Why do we “make a mistake” but “do an exercise”?', 'The exercise is there before you start, you only work on it. The mistake is new, you produced it.', 'Proč se říká „make a mistake“, ale „do an exercise“?', 'Cvičení existuje, než začneš, jen na něm pracuješ. Chyba je nová, vznikla až teď.'],
     ['Is “take a decision” wrong?', 'No, some British speakers say it, mostly in formal English. Make a decision is safe everywhere.', 'Je „take a decision“ špatně?', 'Není, část Britů to říká, hlavně formálně. Make a decision je správně všude.'],
   ],
