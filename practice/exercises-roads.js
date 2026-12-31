@@ -12150,7 +12150,7 @@ const ADD = {
   "lines": [
    [
     "Petra",
-    "Are you used to the food {yet|still}?"
+    "Are you used to the food {yet|ever}?"
    ],
    [
     "Luis",
@@ -12233,7 +12233,7 @@ const ADD = {
     "options": [
      "whereas",
      "despite",
-     "however much"
+     "in spite"
     ],
     "answer": 0
    },
@@ -13120,7 +13120,7 @@ const ADD = {
     ]
    },
    {
-    "prompt": "Having read the letter, he burned it was.",
+    "prompt": "Having read the letter, he burning it.",
     "answer": [
      "Having read the letter, he burned it."
     ]

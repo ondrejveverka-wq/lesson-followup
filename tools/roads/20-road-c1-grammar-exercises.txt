@@ -66,7 +66,7 @@ I ___ to sleep until noon. Now I can’t. | used | Spával jsem do poledne. Teď
 Did you ___ to work nights before? | use | Dělával jsi dřív noční? | After did: use to. | Po did: use to.
 You’ll get ___ to the early finish. | used | Na brzký konec si zvykneš. | get used to. | get used to.
 # beused-abroad-dialogue | dialogue | B2 | Be used to, get used to | Six months abroad | Půl roku v cizině | Complete the conversation.
-Petra: Are you used to the food {yet/still}? | Už sis zvykl na jídlo? | Yet in a question means “už”. | Yet v otázce znamená už.
+Petra: Are you used to the food {yet/ever}? | Už sis zvykl na jídlo? | Yet in a question means “už”. | Yet v otázce znamená už.
 Luis: Almost. I’m still getting used to {eating/eat} dinner at five. | Skoro. Pořád si zvykám večeřet v pět. | get used to + -ing. | get used to + -ing.
 Petra: I {used to/am used to} eat at nine at home. | Doma jsem jídávala v devět. | A past habit + verb. | Dřívější zvyk + sloveso.
 Luis: And I {am not used to/didn’t use to} drink so much coffee, but now I do. | A dřív jsem tolik kávy nepil, ale teď ano. | A past habit: didn’t use to. | Dřívější zvyk: didn’t use to.
@@ -78,7 +78,7 @@ The plan is cheap. It is, ___, very slow. | however | Ten plán je levný. Je al
 She got the job ___ having no experience. | despite | Tu práci dostala, i když neměla praxi. | Despite + -ing. | Despite + -ing.
 He kept smiling, ___ he was clearly upset. | although | Pořád se usmíval, ačkoli byl zjevně rozrušený. | Although + a whole sentence. | Although + celá věta.
 # conc-report-quiz | quiz | C1 | Concession and contrast | The annual report | Výroční zpráva | Choose the right words.
-Sales rose, ___ profits fell. | whereas | despite | however much | Prodeje vzrostly, zatímco zisky klesly. | Whereas sets two facts side by side. | Whereas staví dvě fakta vedle sebe.
+Sales rose, ___ profits fell. | whereas | despite | in spite | Prodeje vzrostly, zatímco zisky klesly. | Whereas sets two facts side by side. | Whereas staví dvě fakta vedle sebe.
 ___ the figures look good, we should be careful. | While | Despite | Nevertheless | I když čísla vypadají dobře, měli bychom být opatrní. | While can mean although. | While může znamenat ačkoli.
 The market is weak. ___, we intend to grow. | Nevertheless | Although | Whereas | Trh je slabý. Přesto chceme růst. | Nevertheless starts a new sentence. | Nevertheless začíná novou větu.
 In spite ___ the delay, the launch was a success. | of | to | from | Navzdory zpoždění bylo spuštění úspěšné. | In spite of. | In spite of.
@@ -206,7 +206,7 @@ The photos ___ yesterday are lovely. | taken | taking | took | Fotky ze včerej�
 # pcl-report-write | write | C1 | Participle clauses | Join them well | Spoj to správně | The second part is wrong. Write the whole sentence correctly.
 Not know the way, we asked a policeman. | Not knowing the way, we asked a policeman. | Protože jsme neznali cestu, zeptali jsme se policisty. | Not + -ing gives the reason. | Not + -ing udává důvod.
 Seeing from above, the town looks tiny. | Seen from above, the town looks tiny. | Shora vypadá město maličké. | The town is seen: participle. | Město je viděno: příčestí.
-Having read the letter, he burned it was. | Having read the letter, he burned it. | Když si dopis přečetl, spálil ho. | After the clause comes a normal sentence. | Po části s příčestím je normální věta.
+Having read the letter, he burning it. | Having read the letter, he burned it. | Když si dopis přečetl, spálil ho. | After the clause comes a normal sentence. | Po části s příčestím je normální věta.
 After leave school, he joined the army. | After leaving school, he joined the army. | Po škole šel do armády. | After + -ing. | After + -ing.
 While wait for the train, I read a book. | While waiting for the train, I read a book. | Při čekání na vlak jsem si četl. | While + -ing. | While + -ing.
 # subj-advice-circle | circle | C1 | Subjunctive and reporting verbs | It is vital that | Je nezbytné, aby | Tap the right words.
