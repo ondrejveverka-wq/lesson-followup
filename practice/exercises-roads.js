@@ -25649,6 +25649,1362 @@ const ADD = {
    ]
   ]
  },
+ "doc-who-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "At the doctor and in hospital",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "at the doctor and in hospital"
+  ],
+  "title": "Who helps you?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "A ___ looks after people in a hospital ward.",
+    "options": [
+     "nurse",
+     "chemist",
+     "dentist"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You buy your medicine from a ___.",
+    "options": [
+     "pharmacist",
+     "surgeon",
+     "patient"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A ___ does operations.",
+    "options": [
+     "surgeon",
+     "receptionist",
+     "porter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A person who is being treated is a ___.",
+    "options": [
+     "patient",
+     "visitor",
+     "guest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If your tooth hurts, you see a ___.",
+    "options": [
+     "dentist",
+     "vet",
+     "optician"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "doc-advice-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "At the doctor and in hospital",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "at the doctor and in hospital"
+  ],
+  "title": "Doctor’s advice",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "You should {stay|to stay} in bed."
+   },
+   {
+    "text": "{Take|Make} one tablet after meals."
+   },
+   {
+    "text": "You mustn’t {drive|driving} after this medicine."
+   },
+   {
+    "text": "Drink {plenty of|many} water."
+   },
+   {
+    "text": "Come back if you don’t feel {better|best} on Friday."
+   }
+  ]
+ },
+ "doc-appoint-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "At the doctor and in hospital",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "at the doctor and in hospital"
+  ],
+  "title": "Making an appointment",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Caller",
+    "I’d like to make an {appointment|meeting point}."
+   ],
+   [
+    "Receptionist",
+    "Is it {urgent|hurry}?"
+   ],
+   [
+    "Caller",
+    "I’ve had a cough {for|since} a week."
+   ],
+   [
+    "Receptionist",
+    "Have you got a {temperature|heat}?"
+   ],
+   [
+    "Caller",
+    "Yes, and my chest {hurts|aches me}."
+   ]
+  ]
+ },
+ "doc-symptom-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "At the doctor and in hospital",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "at the doctor and in hospital"
+  ],
+  "title": "Say it correctly",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I have a pain of my stomach.",
+    "answer": [
+     "I have a pain in my stomach."
+    ]
+   },
+   {
+    "prompt": "She is in hospital since Monday.",
+    "answer": [
+     "She has been in hospital since Monday.",
+     "She’s been in hospital since Monday.",
+     "She's been in hospital since Monday."
+    ]
+   },
+   {
+    "prompt": "I feel myself sick.",
+    "answer": [
+     "I feel sick."
+    ]
+   },
+   {
+    "prompt": "He made an operation last year.",
+    "answer": [
+     "He had an operation last year."
+    ]
+   },
+   {
+    "prompt": "I am allergic on nuts.",
+    "answer": [
+     "I am allergic to nuts.",
+     "I’m allergic to nuts.",
+     "I'm allergic to nuts."
+    ]
+   }
+  ]
+ },
+ "cty-language-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Countries & Nationalities",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countries & nationalities"
+  ],
+  "title": "Which language?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "People in Austria mostly speak ___.",
+    "options": [
+     "German",
+     "Austrian",
+     "Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In Brazil they speak ___.",
+    "options": [
+     "Portuguese",
+     "Brazilian",
+     "Spanish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The language of Mexico is ___.",
+    "options": [
+     "Spanish",
+     "Mexican",
+     "Portuguese"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In the Netherlands people speak ___.",
+    "options": [
+     "Dutch",
+     "Netherlands",
+     "Danish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In Switzerland there ___ four national languages.",
+    "options": [
+     "are",
+     "is",
+     "has"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "cty-people-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Countries & Nationalities",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countries & nationalities"
+  ],
+  "title": "Where are they from?",
+  "description": "Write the nationality of the country in brackets.",
+  "instructions": "Write the nationality of the country in brackets.",
+  "items": [
+   {
+    "text": "Marie is ___. (France)",
+    "answer": [
+     "French"
+    ]
+   },
+   {
+    "text": "Yuki is ___. (Japan)",
+    "answer": [
+     "Japanese"
+    ]
+   },
+   {
+    "text": "They are ___. (Poland)",
+    "answer": [
+     "Polish"
+    ]
+   },
+   {
+    "text": "My boss is ___. (Greece)",
+    "answer": [
+     "Greek"
+    ]
+   },
+   {
+    "text": "I am ___. (the Czech Republic)",
+    "answer": [
+     "Czech"
+    ]
+   }
+  ]
+ },
+ "cty-capital-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Countries & Nationalities",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countries & nationalities"
+  ],
+  "title": "Capital letters and the",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I speak {English|english}."
+   },
+   {
+    "text": "She lives in {the USA|USA}."
+   },
+   {
+    "text": "We are going to {Spain|the Spain}."
+   },
+   {
+    "text": "He comes from {the Netherlands|Netherlands}."
+   },
+   {
+    "text": "{The French|French} are proud of their food."
+   }
+  ]
+ },
+ "cty-meet-dialogue": {
+  "type": "dialogue",
+  "level": "A2",
+  "pack": "Countries & Nationalities",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countries & nationalities"
+  ],
+  "title": "At a language camp",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Lina",
+    "Where {are you|do you be} from?"
+   ],
+   [
+    "Pavel",
+    "I’m from {Czechia|Czech}."
+   ],
+   [
+    "Lina",
+    "So you’re {Czech|Czechia}."
+   ],
+   [
+    "Pavel",
+    "Yes. And what {nationality|nation name} are you?"
+   ],
+   [
+    "Lina",
+    "I’m {Swedish|Sweden}, but I live in Norway."
+   ]
+  ]
+ },
+ "cty-fix-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "Countries & Nationalities",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countries & nationalities"
+  ],
+  "title": "Fix the country",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "He is from Germany, so he is Germany.",
+    "answer": [
+     "He is from Germany, so he is German."
+    ]
+   },
+   {
+    "prompt": "I learn italian at school.",
+    "answer": [
+     "I learn Italian at school."
+    ]
+   },
+   {
+    "prompt": "What country do you come?",
+    "answer": [
+     "What country do you come from?",
+     "Which country do you come from?"
+    ]
+   },
+   {
+    "prompt": "She is an English.",
+    "answer": [
+     "She is English.",
+     "She is an Englishwoman."
+    ]
+   },
+   {
+    "prompt": "Vienna is the capital city from Austria.",
+    "answer": [
+     "Vienna is the capital city of Austria.",
+     "Vienna is the capital of Austria."
+    ]
+   }
+  ]
+ },
+ "htl-book-dialogue": {
+  "type": "dialogue",
+  "level": "A2",
+  "pack": "Hotel stay",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hotel stay"
+  ],
+  "title": "Booking a room",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Guest",
+    "I’d like to {book|reserve for me} a room, please."
+   ],
+   [
+    "Clerk",
+    "For how many {nights|night}?"
+   ],
+   [
+    "Guest",
+    "Two. A {double|twice} room."
+   ],
+   [
+    "Clerk",
+    "Is breakfast {included|inside} in the price? Yes, it is."
+   ],
+   [
+    "Guest",
+    "What time is {check-out|go-out}?"
+   ]
+  ]
+ },
+ "htl-words-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Hotel stay",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hotel stay"
+  ],
+  "title": "At the reception",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "You open the door with a key ___.",
+    "options": [
+     "card",
+     "paper",
+     "ticket"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We went up to our room in the ___.",
+    "options": [
+     "lift",
+     "ladder",
+     "escalator stairs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can you ___ me at seven, please?",
+    "options": [
+     "wake",
+     "stand",
+     "rise"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your room is on the third ___.",
+    "options": [
+     "floor",
+     "ground",
+     "level up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’d like to ___ a complaint.",
+    "options": [
+     "make",
+     "do",
+     "say"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "htl-polite-order": {
+  "type": "order",
+  "level": "A2",
+  "pack": "Hotel stay",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hotel stay"
+  ],
+  "title": "Asking politely",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "Could we have two more towels?",
+    "hint": "Mohli bychom dostat další dva ručníky?"
+   },
+   {
+    "text": "Is there a safe in the room?",
+    "hint": "Je v pokoji trezor?"
+   },
+   {
+    "text": "Can I leave my bag here?",
+    "hint": "Můžu si tu nechat tašku?"
+   },
+   {
+    "text": "What time is breakfast served?",
+    "hint": "V kolik se podává snídaně?"
+   },
+   {
+    "text": "The shower does not work.",
+    "hint": "Sprcha nefunguje."
+   }
+  ]
+ },
+ "htl-problem-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Hotel stay",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hotel stay"
+  ],
+  "title": "There’s a problem",
+  "description": "Write too or enough.",
+  "instructions": "Write too or enough.",
+  "items": [
+   {
+    "text": "The room is ___ noisy to sleep.",
+    "answer": [
+     "too"
+    ]
+   },
+   {
+    "text": "The water isn’t hot ___.",
+    "answer": [
+     "enough"
+    ]
+   },
+   {
+    "text": "There aren’t ___ pillows.",
+    "answer": [
+     "enough"
+    ]
+   },
+   {
+    "text": "The bed is ___ small for two.",
+    "answer": [
+     "too"
+    ]
+   },
+   {
+    "text": "It’s ___ cold in here.",
+    "answer": [
+     "too"
+    ]
+   }
+  ]
+ },
+ "htl-fix-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "Hotel stay",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hotel stay"
+  ],
+  "title": "Fix the hotel sentence",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "We stayed in the hotel during three nights.",
+    "answer": [
+     "We stayed in the hotel for three nights.",
+     "We stayed at the hotel for three nights."
+    ]
+   },
+   {
+    "prompt": "I have a reservation on the name Novak.",
+    "answer": [
+     "I have a reservation in the name of Novak.",
+     "I have a reservation under the name Novak."
+    ]
+   },
+   {
+    "prompt": "Can you borrow me an iron?",
+    "answer": [
+     "Can you lend me an iron?"
+    ]
+   },
+   {
+    "prompt": "The informations about the trips are at the desk.",
+    "answer": [
+     "The information about the trips is at the desk."
+    ]
+   },
+   {
+    "prompt": "We arrived to the hotel late.",
+    "answer": [
+     "We arrived at the hotel late."
+    ]
+   }
+  ]
+ },
+ "dip-soften-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "Take the edge off",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "I wonder whether we might look at this again.",
+    "hint": "Nevím, jestli bychom se na to nemohli podívat znovu."
+   },
+   {
+    "text": "That may not be entirely accurate.",
+    "hint": "To možná není úplně přesné."
+   },
+   {
+    "text": "We were rather hoping for an earlier date.",
+    "hint": "Doufali jsme spíš v dřívější termín."
+   },
+   {
+    "text": "Would it be possible to revisit the figures?",
+    "hint": "Bylo by možné se vrátit k číslům?"
+   },
+   {
+    "text": "I see your point, and yet I have doubts.",
+    "hint": "Chápu vás, a přesto mám pochybnosti."
+   }
+  ]
+ },
+ "dip-refuse-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "Say it better",
+  "description": "Rewrite the blunt sentence with the words in brackets.",
+  "instructions": "Rewrite the blunt sentence with the words in brackets.",
+  "items": [
+   {
+    "prompt": "No. (I’m afraid that won’t be possible)",
+    "answer": [
+     "I’m afraid that won’t be possible.",
+     "I'm afraid that won't be possible.",
+     "I am afraid that will not be possible.",
+     "I’m afraid that will not be possible.",
+     "I'm afraid that will not be possible."
+    ]
+   },
+   {
+    "prompt": "You’re late. (we had expected this a little earlier)",
+    "answer": [
+     "We had expected this a little earlier."
+    ]
+   },
+   {
+    "prompt": "I hate this plan. (I have some reservations about this plan)",
+    "answer": [
+     "I have some reservations about this plan."
+    ]
+   },
+   {
+    "prompt": "Send it today. (I’d be grateful if you could send it today)",
+    "answer": [
+     "I’d be grateful if you could send it today.",
+     "I'd be grateful if you could send it today.",
+     "I would be grateful if you could send it today."
+    ]
+   },
+   {
+    "prompt": "You’re wrong. (I’m not sure I’d agree)",
+    "answer": [
+     "I’m not sure I’d agree.",
+     "I'm not sure I'd agree.",
+     "I am not sure I would agree.",
+     "I’m not sure I would agree.",
+     "I'm not sure I would agree."
+    ]
+   }
+  ]
+ },
+ "dip-meaning-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "Between the lines",
+  "description": "Tap what the speaker means.",
+  "instructions": "Tap what the speaker means.",
+  "items": [
+   {
+    "text": "“We’ll certainly bear it in mind.” means {probably not|definitely yes}."
+   },
+   {
+    "text": "“With respect, …” often introduces {disagreement|praise}."
+   },
+   {
+    "text": "“It’s a bit of a challenge.” can mean it’s {a serious problem|easy}."
+   },
+   {
+    "text": "“Perhaps we could park this.” means {leave it for later|drive away}."
+   },
+   {
+    "text": "“I might have missed something.” often means {I think you’re wrong|I wasn’t listening}."
+   }
+  ]
+ },
+ "dip-meeting-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Diplomatic English",
+  "area": "vocab",
+  "tags": [
+   "vocab",
+   "diplomatic english"
+  ],
+  "title": "Chairing a meeting",
+  "description": "Write the missing word.",
+  "instructions": "Write the missing word.",
+  "items": [
+   {
+    "text": "Could I just come ___ here?",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "If I might ___ to your earlier point.",
+    "answer": [
+     "return",
+     "go"
+    ]
+   },
+   {
+    "text": "I take your point; having said ___, costs matter.",
+    "answer": [
+     "that"
+    ]
+   },
+   {
+    "text": "Shall we move ___ to the next item?",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "Let’s agree to ___ on this one.",
+    "answer": [
+     "differ",
+     "disagree"
+    ]
+   }
+  ]
+ },
+ "smt-open-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Small talk: start, keep going, finish",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "small talk: start, keep going, finish"
+  ],
+  "title": "Start a chat",
+  "description": "Choose the best words.",
+  "instructions": "Choose the best words.",
+  "items": [
+   {
+    "q": "Nice weather today, ___?",
+    "options": [
+     "isn’t it",
+     "is it not be",
+     "doesn’t it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Hi, I’m Jana. I don’t think we’ve ___.",
+    "options": [
+     "met",
+     "meet",
+     "meeting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was your ___ here?",
+    "options": [
+     "journey",
+     "travel",
+     "voyage up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "So, how do you ___ Tom?",
+    "options": [
+     "know",
+     "meet now",
+     "recognise"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is this your first ___ here?",
+    "options": [
+     "time",
+     "turn",
+     "round"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "smt-keep-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Small talk: start, keep going, finish",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "small talk: start, keep going, finish"
+  ],
+  "title": "Show you’re listening",
+  "description": "Tap the natural reply.",
+  "instructions": "Tap the natural reply.",
+  "items": [
+   {
+    "text": "“I’ve just moved here.” “Oh, {have you|do you}?”"
+   },
+   {
+    "text": "“I love climbing.” “{Do you|Are you}? Where do you go?”"
+   },
+   {
+    "text": "“We got a puppy.” “How {lovely|love}!”"
+   },
+   {
+    "text": "“I failed my test.” “Oh no, what a {shame|ashamed}.”"
+   },
+   {
+    "text": "“I’m off to Peru.” “That {sounds|hears} exciting.”"
+   }
+  ]
+ },
+ "smt-finish-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Small talk: start, keep going, finish",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "small talk: start, keep going, finish"
+  ],
+  "title": "Say goodbye nicely",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "Anyway, I should let you get on.",
+    "hint": "No nic, nebudu vás zdržovat."
+   },
+   {
+    "text": "It was great talking to you.",
+    "hint": "Moc rád jsem si popovídal."
+   },
+   {
+    "text": "I must be going, I’m afraid.",
+    "hint": "Bohužel už musím jít."
+   },
+   {
+    "text": "Let’s catch up again soon.",
+    "hint": "Zase se brzy sejdeme a popovídáme."
+   },
+   {
+    "text": "Say hello to your family from me.",
+    "hint": "Pozdravujte ode mě rodinu."
+   }
+  ]
+ },
+ "smt-question-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Small talk: start, keep going, finish",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "small talk: start, keep going, finish"
+  ],
+  "title": "Keep the ball rolling",
+  "description": "Write the missing word.",
+  "instructions": "Write the missing word.",
+  "items": [
+   {
+    "text": "What do you ___ in your free time?",
+    "answer": [
+     "do"
+    ]
+   },
+   {
+    "text": "Have you been ___ anywhere nice lately?",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "How ___ you? Any plans for the weekend?",
+    "answer": [
+     "about"
+    ]
+   },
+   {
+    "text": "What was it ___ living there?",
+    "answer": [
+     "like"
+    ]
+   },
+   {
+    "text": "How long have you ___ working here?",
+    "answer": [
+     "been"
+    ]
+   }
+  ]
+ },
+ "smt-party-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Small talk: start, keep going, finish",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "small talk: start, keep going, finish"
+  ],
+  "title": "At a party",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Kim",
+    "Great music, {isn’t it|isn't it|is it}?"
+   ],
+   [
+    "Oli",
+    "Yes. Are you a friend {of|to} Sam’s?"
+   ],
+   [
+    "Kim",
+    "We {work|are working} together. And you?"
+   ],
+   [
+    "Oli",
+    "I’m his neighbour. Can I get you a {drink|drinking}?"
+   ],
+   [
+    "Kim",
+    "That’s {kind|kindly} of you."
+   ]
+  ]
+ },
+ "smt-safe-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Small talk: start, keep going, finish",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "small talk: start, keep going, finish"
+  ],
+  "title": "Safe to ask?",
+  "description": "Choose the question that fits small talk.",
+  "instructions": "Choose the question that fits small talk.",
+  "items": [
+   {
+    "q": "At a first meeting you can ask: “___”",
+    "options": [
+     "Where are you from?",
+     "How much do you earn?",
+     "How old are you?"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In a lift you might say: “___”",
+    "options": [
+     "Busy day?",
+     "Are you married?",
+     "What’s your address?"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "After a holiday ask: “___”",
+    "options": [
+     "Did you have a good time?",
+     "What did it cost?",
+     "Why did you go there?"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When you don’t hear well, say: “___”",
+    "options": [
+     "Sorry, could you say that again?",
+     "What?",
+     "Speak!"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "To a new colleague: “___”",
+    "options": [
+     "How are you settling in?",
+     "Why did you leave your job?",
+     "Are you any good?"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "smt-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Small talk: start, keep going, finish",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "small talk: start, keep going, finish"
+  ],
+  "title": "Fix the chat",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "How is it going with you, what do you do the weekend?",
+    "answer": [
+     "How is it going? What are you doing at the weekend?",
+     "How’s it going? What are you doing at the weekend?",
+     "How's it going? What are you doing at the weekend?",
+     "How is it going? What are you doing this weekend?",
+     "How’s it going? What are you doing this weekend?",
+     "How's it going? What are you doing this weekend?"
+    ]
+   },
+   {
+    "prompt": "I am here since two hours.",
+    "answer": [
+     "I have been here for two hours.",
+     "I’ve been here for two hours.",
+     "I've been here for two hours."
+    ]
+   },
+   {
+    "prompt": "Nice to meet you too much.",
+    "answer": [
+     "Nice to meet you.",
+     "Very nice to meet you."
+    ]
+   },
+   {
+    "prompt": "What means your name?",
+    "answer": [
+     "What does your name mean?"
+    ]
+   },
+   {
+    "prompt": "Thank you for the talking.",
+    "answer": [
+     "Thank you for the chat.",
+     "Thanks for the chat.",
+     "Thank you for talking."
+    ]
+   }
+  ]
+ },
+ "c1s-agree-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "C1 Speaking: Linking & Interaction",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 speaking: linking & interaction"
+  ],
+  "title": "Bring your partner in",
+  "description": "Choose the best words.",
+  "instructions": "Choose the best words.",
+  "items": [
+   {
+    "q": "You want your partner’s view: “___”",
+    "options": [
+     "Where do you stand on that?",
+     "What is your standing?",
+     "Where are you standing?"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You build on an idea: “___ to that, I’d add the cost.”",
+    "options": [
+     "Adding",
+     "Additionally of",
+     "Plus than"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You disagree gently: “I see it slightly ___.”",
+    "options": [
+     "differently",
+     "different",
+     "difference"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You move on: “Shall we ___ on to the next picture?”",
+    "options": [
+     "move",
+     "pass over",
+     "walk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You need time: “That’s an interesting one; let me ___.”",
+    "options": [
+     "think",
+     "to think",
+     "thinking"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "c1s-signpost-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "C1 Speaking: Linking & Interaction",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 speaking: linking & interaction"
+  ],
+  "title": "Guide the listener",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "To start with, both pictures show teamwork.",
+    "hint": "Zaprvé, oba obrázky ukazují spolupráci."
+   },
+   {
+    "text": "Having said that, the mood is quite different.",
+    "hint": "Na druhou stranu je nálada dost jiná."
+   },
+   {
+    "text": "What strikes me most is the silence.",
+    "hint": "Nejvíc mě zaujme to ticho."
+   },
+   {
+    "text": "As far as money goes, I have no idea.",
+    "hint": "Co se peněz týče, netuším."
+   },
+   {
+    "text": "All things considered, I’d choose the first.",
+    "hint": "Když to všechno vezmu, vybral bych první."
+   }
+  ]
+ },
+ "c1s-fix-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "C1 Speaking: Linking & Interaction",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 speaking: linking & interaction"
+  ],
+  "title": "Polish the answer",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "In the other hand, it saves time.",
+    "answer": [
+     "On the other hand, it saves time."
+    ]
+   },
+   {
+    "prompt": "I am agree with what you say.",
+    "answer": [
+     "I agree with what you say."
+    ]
+   },
+   {
+    "prompt": "Despite of the price, people buy it.",
+    "answer": [
+     "Despite the price, people buy it.",
+     "In spite of the price, people buy it."
+    ]
+   },
+   {
+    "prompt": "It depends of the person.",
+    "answer": [
+     "It depends on the person."
+    ]
+   },
+   {
+    "prompt": "Let me to explain what I mean.",
+    "answer": [
+     "Let me explain what I mean."
+    ]
+   }
+  ]
+ },
+ "c1s-talk-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "C1 Speaking: Linking & Interaction",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 speaking: linking & interaction"
+  ],
+  "title": "The exam task",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "A",
+    "Shall I {kick|hit} off?"
+   ],
+   [
+    "B",
+    "Please do. What strikes you {first|firstly of}?"
+   ],
+   [
+    "A",
+    "The crowd. Would you go {along|away} with that?"
+   ],
+   [
+    "B",
+    "Up to a {point|dot}, but the weather matters too."
+   ],
+   [
+    "A",
+    "Fair {enough|too}. So which one do we choose?"
+   ]
+  ]
+ },
+ "c1s-rephrase-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "C1 Speaking: Linking & Interaction",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 speaking: linking & interaction"
+  ],
+  "title": "When the word is missing",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "It’s a kind {of|from} tool you use in the garden."
+   },
+   {
+    "text": "What I’m trying {to say|saying} is that habits matter."
+   },
+   {
+    "text": "Let me put it {another|other} way."
+   },
+   {
+    "text": "I can’t think of the word, but it’s {used|using} for cutting."
+   },
+   {
+    "text": "In other {words|terms of}, we were lucky."
+   }
+  ]
+ },
+ "c1s-contrast-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Speaking: Linking & Interaction",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 speaking: linking & interaction"
+  ],
+  "title": "Compare two pictures",
+  "description": "Write the missing word.",
+  "instructions": "Write the missing word.",
+  "items": [
+   {
+    "text": "The first is calm, ___ the second is hectic.",
+    "answer": [
+     "whereas",
+     "while",
+     "whilst"
+    ]
+   },
+   {
+    "text": "Both show people ___ a deadline.",
+    "answer": [
+     "facing"
+    ]
+   },
+   {
+    "text": "___ contrast, the office looks empty.",
+    "answer": [
+     "In",
+     "By"
+    ]
+   },
+   {
+    "text": "The man seems far ___ relaxed than the woman.",
+    "answer": [
+     "more",
+     "less"
+    ]
+   },
+   {
+    "text": "They could well ___ waiting for news.",
+    "answer": [
+     "be"
+    ]
+   }
+  ]
+ },
  "clock-read-quiz": {
   "type": "quiz",
   "level": "A1",
