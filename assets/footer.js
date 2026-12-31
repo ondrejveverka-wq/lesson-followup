@@ -22,7 +22,7 @@
   /* 26 Dec 2026: Czech help for every text that is not an exercise sentence (menus, buttons, tables, teacher page...). Loaded only when the switch is on. */
   function loadCz() {
     if (window.LF_CZ_LOADING) return; window.LF_CZ_LOADING = 1;
-    ['cz-ui-common.js?v=13646bdf', 'cz-ui-teacher.js?v=61aa12a1', 'cz-ui-catalog.js?v=c25a17f1', 'cz-ui-roads.js?v=faea4bb9', 'cz-ui-prose.js?v=930fad35'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=b4fd34ec'] : []).concat(/\/(tool-)?(privacy|terms)\.html$/.test(location.pathname) ? ['cz-ui-legal.js?v=9c13522e'] : []).concat(['cz-ui-more.js?v=a3e8a07a', 'cz-dom.js?v=5042daea']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
+    ['cz-ui-common.js?v=13646bdf', 'cz-ui-teacher.js?v=61aa12a1', 'cz-ui-catalog.js?v=c25a17f1', 'cz-ui-roads.js?v=566617b6', 'cz-ui-prose.js?v=930fad35'].concat(/\/digital\//.test(location.pathname) ? ['cz-ui-lessons.js?v=b4fd34ec'] : []).concat(/\/(tool-)?(privacy|terms)\.html$/.test(location.pathname) ? ['cz-ui-legal.js?v=9c13522e'] : []).concat(['cz-ui-more.js?v=a3e8a07a', 'cz-dom.js?v=5042daea']).forEach(function (f) { var x = document.createElement('script'); x.async = false; x.src = R + 'assets/' + f; document.head.appendChild(x); });
   }
   if (czOn()) loadCz();
   /* a homework result that could not be sent (no signal) waits in this browser: teacher.js sends it, so load it on any page the student opens next */
@@ -104,11 +104,20 @@
       'html body .topswitch a[data-logo]:hover{background:rgba(245,200,66,.1)!important}html body .topswitch a[data-logo]:hover b{text-decoration:none!important}' +
       /* 30 Dec: the two round buttons sit on the logo's centre line */
       'html body>a.lf-acct,html body>.ecb-mode.ecb-mode{top:22px!important}' +
-      /* 30 Dec: iOS 26 Safari ignores theme-color and paints the clock strip from a sticky bar at the top edge. top:-200px lets the bar scroll away as before */
-      '@media (max-width:700px){html body .topswitch,html body.is-play .topswitch{position:sticky!important;top:-200px!important}html body>a.lf-acct,html body>.ecb-mode.ecb-mode{top:13px!important}html body .topswitch a.ts-practice[data-logo]{gap:7px!important;padding:4px 8px!important}}' +
+      '@media (max-width:700px){html body>a.lf-acct,html body>.ecb-mode.ecb-mode{top:13px!important}html body .topswitch a.ts-practice[data-logo]{gap:7px!important;padding:4px 8px!important}}' +
       '@media (max-width:700px){html body .topswitch{padding-left:56px!important;padding-right:56px!important;justify-content:center!important}html body .topswitch a[data-logo] b{max-width:none!important}html body .topswitch a[data-logo]{margin-left:auto!important;margin-right:auto!important}html body .topswitch a[data-logo]{padding:4px 8px!important;gap:9px!important}html body .topswitch a[data-logo] svg{width:34px;height:34px}html body .topswitch a[data-logo] b{font-size:15px!important;max-width:115px;white-space:normal!important}html body .topswitch a[data-logo]{flex:0 0 auto!important}html body .topswitch a[data-logo] b{flex:none}}';
     document.head.append(st);
     var tc = document.querySelector('meta[name="theme-color"]'); if (!tc) { tc = document.createElement('meta'); tc.name = 'theme-color'; document.head.append(tc); } tc.content = '#0E1A33';
+  }
+
+  /* 31 Dec 2026: a thin navy edge that never leaves the top. Browsers colour their own toolbar from what is at the top of the page
+     (Dia, Safari on iPhone), so without it the toolbar flipped from navy to cream as the header scrolled away. */
+  function cap() {
+    if (document.querySelector('.lf-cap') || window.self !== window.top || !document.querySelector('.topswitch, header.top')) return;
+    var c = document.createElement('div'); c.className = 'lf-cap'; c.setAttribute('aria-hidden', 'true');
+    var st = document.createElement('style');
+    st.textContent = '.lf-cap{position:fixed;top:0;left:0;right:0;height:8px;background:#0E1A33;z-index:75}html body .lbar,html body .lf-menu,html body .lfm{top:8px}body.present .lf-cap,body.lfpresent .lf-cap{display:none}@media print{.lf-cap{display:none}}';
+    document.head.append(st); document.body.append(c);
   }
 
   /* 23 Dec 2026: a slim menu row under the top bar: Topics, Blog, Home, How the website works, Contact. The page you are on is marked with a pale gold rounded shape. */
@@ -130,9 +139,6 @@
       'html.ecb-night .lf-menu{background:#101C36;border-bottom-color:#2C3F69}html.ecb-night .lf-menu a,html.ecb-night .lf-menu a:visited{color:#F2E6CA}html.ecb-night .lf-menu a[aria-current="page"]{background:rgba(245,200,66,.2);border-color:#8A7236}' +
       '.lf-menu a{display:inline-flex;flex-direction:column;align-items:center;line-height:1.2}.lf-menu a small.lfcz,html.cz-on .lf-menu a small.lfcz{font-size:.72em;font-weight:500;margin:0;color:inherit;opacity:.75}.lf-menu .lf-czb{border:1.5px solid transparent;background:transparent;border-radius:999px;padding:3px 6px;cursor:pointer;display:inline-flex;align-items:center}.lf-menu .lf-czb[aria-pressed="true"]{background:rgba(245,200,66,.55);border-color:#0E1A33}html.ecb-night .lf-menu .lf-czb[aria-pressed="true"]{border-color:#F5C842}.lf-menu .lf-s{display:none}@media (max-width:900px) and (min-width:521px){.lf-menu a{padding:6px 10px}.lf-menu .lf-row{gap:2px 2px}}@media (max-width:520px){.lf-menu{font-size:16px;padding:6px 0 6px 8px;gap:0;flex-wrap:nowrap;justify-content:flex-start}.lf-menu .lf-row{flex:1 1 auto;min-width:0;padding-right:6px;flex-wrap:nowrap;justify-content:flex-start;gap:2px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}.lf-menu .lf-row::-webkit-scrollbar{display:none}.lf-menu .lf-row{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 22px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 22px),transparent 100%)}.lf-menu a{padding:9px 13px;white-space:nowrap;flex:none}.lf-menu .lf-czb{flex:none;margin:0 8px 0 4px;padding:6px 9px}.lf-menu .lf-f{display:none}.lf-menu .lf-s{display:inline}}';
     document.head.append(st); ts.parentNode.insertBefore(nav, ts.nextSibling);
-    var cv = document.createElement('style'); cv.textContent = '.lf-menu.lf-stuck::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:140px;background:#FBF3DD;pointer-events:none}html.ecb-night .lf-menu.lf-stuck::before{background:#101C36}'; document.head.append(cv);
-    var tick = false, chk = function () { tick = false; nav.classList.toggle('lf-stuck', nav.getBoundingClientRect().top <= 0.5 && window.pageYOffset > 5); };
-    window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(chk); } }, { passive: true }); chk();
     var homeA = nav.querySelector('a[aria-current]') || nav.querySelectorAll('a')[2], row = nav.querySelector('.lf-row'), centerHome = function () { if (homeA && row.scrollWidth > row.clientWidth) row.scrollLeft = Math.max(0, homeA.offsetLeft - (row.clientWidth - homeA.offsetWidth) / 2); }; centerHome(); window.addEventListener('load', centerHome); setTimeout(centerHome, 400);
   }
   /* 23 Dec 2026: the "Exercises" menu link jumps to #browse; the page above it is still loading and growing, so the browser lands too high and then it shifts. Scroll again as the page settles, until the person scrolls themselves. */
@@ -148,6 +154,7 @@
   function put() {
     logo();
     menu();
+    cap();
     chip();
     if (document.querySelector('.lff')) return;
     var st = document.createElement('style'); st.textContent = css; document.head.append(st);

@@ -6,6 +6,7 @@ import { spawn, execFileSync } from "node:child_process";
 import { generateKeyPairSync, createSign } from "node:crypto";
 import { writeFileSync, rmSync } from "node:fs";
 import assert from "node:assert/strict";
+import { createServer } from "node:http";
 
 const PORT = 8788, BASE = `http://127.0.0.1:${PORT}`, ORIGIN = "http://localhost:8000";
 const CLIENT = "test-client.apps.googleusercontent.com";
@@ -24,6 +25,19 @@ function idToken(claims) {
   return h + "." + p + "." + s;
 }
 
+/* a fake GoatCounter: two pages of paths, referrers and screen sizes */
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Prague" }).format(new Date());
+const hit = (id, path, n) => ({ path_id: id, path, title: path, count: n, stats: [{ day: today, daily: n }] });
+const gc = createServer((req, res) => {
+  const u = new URL(req.url, "http://x");
+  if (req.headers.authorization !== "Bearer test-key") { res.writeHead(401); return res.end(); }
+  const body = u.pathname.endsWith("/stats/hits")
+    ? (u.searchParams.get("exclude_paths") ? { hits: [hit(3, "done/time-quiz", 2)], more: false } : { hits: [hit(1, "/practice/e/time-quiz.html", 4), hit(2, "/practice/play.html?e=time-quiz", 1)], more: true })
+    : { stats: [{ name: u.pathname.endsWith("sizes") ? "Phones" : "Google", count: 3 }] };
+  res.writeHead(200, { "Content-Type": "application/json" }); res.end(JSON.stringify(body));
+}).listen(PORT + 10, "127.0.0.1");
+gc.unref();
+
 rmSync(dir + ".wrangler/state", { recursive: true, force: true });
 writeFileSync(dir + ".dev.vars", [
   `DEV_JWKS=${Buffer.from(JSON.stringify({ keys: [jwk] })).toString("base64")}`,
@@ -32,6 +46,9 @@ writeFileSync(dir + ".dev.vars", [
   `ALLOWED_ORIGINS=${ORIGIN},https://lessonfollowup.com`,
   "ADMIN_EMAILS=owner@example.com",
   "GAME_READY_MS=0",
+  "GOATCOUNTER_TOKEN=test-key",
+  `GOATCOUNTER_URL=http://127.0.0.1:${PORT + 10}`,
+  "GOATCOUNTER_GAP_MS=0",
   "NOTIFY_EMAIL=owner@example.com",
   "PER_LINK_PER_DAY=4", "SAVES_PER_LINK_DAY=4",
   "PER_DEVICE_PER_MINUTE=50",
@@ -203,8 +220,12 @@ try {
   r = await call("/send", { method: "POST", body: { code, name: "D", message: "x" } }); assert.equal(r.status, 410); ok("switched-off link stops sending");
 
   r = await call("/admin/stats", { token: tok }); assert.equal(r.status, 403); ok("teacher counts are hidden from normal teachers");
+  r = await call("/admin/visits", { token: tok }); assert.equal(r.status, 403); ok("visit numbers are hidden from normal teachers");
   r = await call("/auth/google", { method: "POST", body: { credential: idToken({ sub: "999", email: "owner@example.com", name: "Owner" }) } }); const ownerTok = r.data.token;
   assert.equal(r.data.admin, true);
+  { const v = await call("/admin/visits", { token: r.data.token }); assert.equal(v.status, 200, JSON.stringify(v.data)); const w = v.data.week;
+    assert.equal(w.visits.at(-1), 5); assert.equal(w.finished.at(-1), 2); assert.equal(w.pages.length, 1); assert.equal(w.pages[0].n, 5); assert.equal(w.exercises[0].n, 2); assert.equal(v.data.month.days.length, 30); assert.equal(w.refs[0].name, "Google");
+    ok("the owner gets visit numbers, both addresses of an exercise counted as one"); }
   r = await call("/admin/stats", { token: r.data.token }); assert.equal(r.status, 200); const jana = r.data.teachers.find((t) => t.email === "jana@example.com"); assert.equal(jana.sends, 15); assert.equal(jana.shares, 5); assert.equal(jana.opens, 35);
   assert.equal(r.data.tracked, true); assert.equal(jana.students_opened, 31); assert.ok(jana.students_sent >= 1, "automatic result counts as sent"); assert.equal(jana.own_opens, 0); ok("owner Analytics: 30 different students opened Jana's link, exact");
   ok("owner sees per-teacher counts");

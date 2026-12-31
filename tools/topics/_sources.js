@@ -37,6 +37,7 @@ const S = {
   'Like, as, as if': { q: 'Like = similar to, the same as', by: 117, more: [[116, 'as = while, because'], [118, 'like and as if'], bc('using as and like', 'b1-b2-grammar/using-as-like')] },
   'Quite, pretty, rather, fairly': { q: 'Quite goes before a/an', by: 104, more: [oald('quite'), oald('rather')] },
   'Worth doing, afraid to do': { q: 'We say ‘no point in …’ but ‘the point of …’', by: 63, more: [[65, 'easy to use, nice of you'], [66, 'afraid to, afraid of'], [67, 'see somebody do, see somebody doing'], oald('worth'), oald('point'), oald('afraid'), oald('see')] },
+  'Irregular verbs': { q: 'When the past simple and past participle do not end in -ed (for example, I saw / I have seen), the verb is irregular.', by: { app: 1, page: 292 }, more: [{ app: 1, page: 293, what: 'the list' }, [5, 'did + infinitive'], [7, 'gone and been'], ['Cambridge Dictionary: table of irregular verbs', 'https://dictionary.cambridge.org/grammar/british-grammar/table-of-irregular-verbs'], bc('irregular verbs', 'english-grammar-reference/irregular-verbs')] },
   'Word order': { q: 'The verb and the object normally go together.', by: 109, more: [[110, 'the place of always, also, never'], [49, 'questions'], bc('where adverbials go in a sentence', 'english-grammar-reference/where-adverbials-go-sentence')] },
   'There is, there are': { q: 'We use there … when we talk about something for the first time, to say that it exists.', by: 84, more: [bc('there is and there are', 'a1-a2/using-there-there-are')] },
   'Past simple': { q: 'In questions and negative sentences we use did/didn’t + infinitive.', by: 5, more: [[13, 'past simple or present perfect'], bc('past simple and past continuous', 'a1-a2/past-continuous-past-simple')] },
@@ -138,19 +139,21 @@ const S = {
 
 /* one source as a line of the footnotes */
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+/* { app, page, what }: an appendix at the back of the book */
 const unitOf = (x) => (typeof x === 'number' ? [x, ''] : typeof x[0] === 'number' ? x : null);
 function line(x) {
+  if (x.app) return `Raymond Murphy, <i>English Grammar in Use</i>, 5th edition, Cambridge University Press, 2019, appendix ${x.app}, page ${x.page}${x.what ? ` (${esc(x.what)})` : ''}`;
   const u = unitOf(x);
   if (u) { if (!(u[0] >= 1 && u[0] <= 145)) throw new Error(`_sources.js: English Grammar in Use has no unit ${u[0]}`); return `Raymond Murphy, <i>English Grammar in Use</i>, 5th edition, Cambridge University Press, 2019, unit ${u[0]}, page ${2 * u[0]}${u[1] ? ` (${esc(u[1])})` : ''}`; }
   if (!/^https:\/\//.test(x[1] || '')) throw new Error(`_sources.js: no link in ${JSON.stringify(x)}`);
   return `<a href="${x[1]}" rel="noopener" target="_blank">${esc(x[0])}</a>`;
 }
-const short = (x) => { const u = unitOf(x); return u ? `Raymond Murphy, <i>English Grammar in Use</i>, page ${2 * u[0]}` : esc(x[0]); };
+const short = (x) => { if (x.app) return `Raymond Murphy, <i>English Grammar in Use</i>, page ${x.page}`; const u = unitOf(x); return u ? `Raymond Murphy, <i>English Grammar in Use</i>, page ${2 * u[0]}` : esc(x[0]); };
 
 /* the last word and the footnote number stay on one line */
 const tail = (t) => t.replace(/\S+$/, (w) => `<span class="nb">${w}<a class="fn" id="fnref-1" href="#fn-1" aria-label="Footnote 1">1</a></span>`);
 /* the quote, inside the article */
-const quoteHtml = (name, czs) => { const s = S[name]; if (!s) return ''; return `<figure class="bq"><figcaption>${unitOf(s.by) ? 'In the grammar book' : 'What the source says'}${czs(unitOf(s.by) ? 'V učebnici gramatiky' : 'Co říká zdroj')}</figcaption><blockquote${s.tr ? ' lang="cs"' : ''}>${tail(`${s.tr ? '„' : '“'}${esc(s.q)}${s.tr ? '“' : '”'}`)}</blockquote>${s.tr ? `<p>In English: ${esc(s.tr)}</p>` : ''}<p>${short(s.by)}</p></figure>`; };
+const quoteHtml = (name, czs) => { const s = S[name]; if (!s) return ''; return `<figure class="bq"><figcaption>${s.by.app || unitOf(s.by) ? 'In the grammar book' : 'What the source says'}${czs(s.by.app || unitOf(s.by) ? 'V učebnici gramatiky' : 'Co říká zdroj')}</figcaption><blockquote${s.tr ? ' lang="cs"' : ''}>${tail(`${s.tr ? '„' : '“'}${esc(s.q)}${s.tr ? '“' : '”'}`)}</blockquote>${s.tr ? `<p>In English: ${esc(s.tr)}</p>` : ''}<p>${short(s.by)}</p></figure>`; };
 /* the footnotes, under the article */
 const notesHtml = (name, czs) => { const s = S[name]; if (!s) return ''; return `<section class="fnotes" id="sources"><h2>Sources</h2>${czs('Zdroje')}<ol><li id="fn-1">${line(s.by)}. Quoted word for word. <a class="fnback" href="#fnref-1">Back to the quote</a></li>${s.more.map((x) => `<li>${line(x)}</li>`).join('')}</ol><p>The article is in our own words. We compared it with these sources, last on ${s.on || ON}. Found a mistake? <a href="about.html">Tell me</a>.</p>${czs('Článek je napsaný vlastními slovy a porovnaný s těmito zdroji. Našel jsi chybu? Napiš mi.')}</section>`; };
 module.exports = { S, quoteHtml, notesHtml };

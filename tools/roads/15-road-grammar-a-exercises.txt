@@ -1,0 +1,172 @@
+# ao-flat-circle | circle | B1 | Adjective order | Which order sounds right? A new flat | Který pořádek zní správně? Nový byt | Tap the right words.
+We’ve moved into a {nice little flat/little nice flat}. | Přestěhovali jsme se do hezkého malého bytu. | Opinion (nice) comes before size (little). | Názor (nice) stojí před velikostí (little).
+There’s a {big old table/old big table} in the kitchen. | V kuchyni je velký starý stůl. | Size comes before age. | Velikost je před stářím.
+I bought a {lovely red rug/red lovely rug}. | Koupil jsem krásný červený koberec. | Opinion first, then colour. | Nejdřív názor, potom barva.
+From the window you can see an {old Czech church/Czech old church}. | Z okna je vidět starý český kostel. | Age comes before origin. | Stáří je před původem.
+We need a {small wooden shelf/wooden small shelf}. | Potřebujeme malou dřevěnou polici. | Material stands closest to the noun. | Materiál stojí nejblíž podstatnému jménu.
+# ao-market-quiz | quiz | B1 | Adjective order | At the flea market | Na bleším trhu | Choose the right words.
+I found a ___ in a box. | beautiful old clock | old beautiful clock | clock beautiful old | V krabici jsem našel krásné staré hodiny. | Opinion, then age, then the noun. | Názor, stáří a až potom podstatné jméno.
+She’s selling a ___. | long black coat | black long coat | coat long black | Prodává dlouhý černý kabát. | Size (long) comes before colour. | Velikost (long) je před barvou.
+He paid fifty crowns for a ___. | round metal box | metal round box | box round metal | Za kulatou kovovou krabičku dal padesát korun. | Shape comes before material. | Tvar je před materiálem.
+Look at that ___! | horrible big lamp | big horrible lamp | lamp horrible big | Podívej na tu hroznou velkou lampu! | Opinion comes before size. | Názor je před velikostí.
+We spent the ___ just walking round. | first two hours | two first hours | hours first two | První dvě hodiny jsme jen chodili dokola. | First goes before the number. | First patří před číslovku.
+# ao-after-be-gap | gap | B1 | Adjective order | After be, look and sound | Po be, look a sound | Write the word. Use an adjective, or and.
+You look ___. Go to bed. (tired / tiredly) | tired | Vypadáš unaveně. Jdi spát. | After look use an adjective, even when Czech says unaveně. | Po look je přídavné jméno, i když česky říkáš unaveně.
+The house is old ___ cold. | and | Ten dům je starý a studený. | After be two adjectives need and. | Po be spojíš dvě přídavná jména pomocí and.
+They have a red ___ white flag on the roof. | and | Na střeše mají červenobílou vlajku. | Two colours before a noun take and. | Dvě barvy před podstatným jménem spojuje and.
+That plan sounds ___. (great / greatly) | great | Ten plán zní skvěle. | After sound use an adjective. | Po sound je přídavné jméno.
+This soup smells ___. (good / well) | good | Ta polévka voní dobře. | Smell describes the soup, so use the adjective good. | Smell popisuje polévku, proto přídavné jméno good.
+# ao-room-order | order | B1 | Adjective order | Describe the room | Popiš pokoj | Put the words in the right order.
+It’s a nice big room. | Je to hezký velký pokoj. | Opinion before size. | Názor před velikostí.
+I sat in a comfortable old armchair. | Seděl jsem v pohodlném starém křesle. | Opinion before age. | Názor před stářím.
+There are long green curtains. | Jsou tam dlouhé zelené závěsy. | Size before colour. | Velikost před barvou.
+She keeps it in a small Italian bag. | Nosí to v malé italské kabelce. | Size before origin. | Velikost před původem.
+We like our new wooden floor. | Naši novou dřevěnou podlahu máme rádi. | Age before material. | Stáří před materiálem.
+# ao-ad-write | write | B1 | Adjective order | Fix the advert | Oprav inzerát | One thing is wrong. Write the whole sentence correctly.
+For sale: a red nice bike. | For sale: a nice red bike. | Na prodej: hezké červené kolo. | Opinion goes before colour. | Názor patří před barvu.
+We offer a modern big kitchen. | We offer a big modern kitchen. | Nabízíme velkou moderní kuchyň. | Size goes before age; modern tells the age. | Velikost je před stářím a modern říká, jak je to staré.
+The sofa is big soft. | The sofa is big and soft. | Pohovka je velká a měkká. | After be, join two adjectives with and. | Po be spoj dvě přídavná jména pomocí and.
+The two last rooms are free. | The last two rooms are free. | Poslední dva pokoje jsou volné. | Last goes before the number. | Last patří před číslovku.
+The garden looks beautifully. | The garden looks beautiful. | Zahrada vypadá krásně. | After look use an adjective. | Po look je přídavné jméno.
+# ao-lost-dialogue | dialogue | B1 | Adjective order | Lost property | Ztráty a nálezy | Complete the conversation.
+Clerk: What did you lose? | Co jste ztratil?
+Man: A {small black bag/black small bag}. | Malou černou tašku. | Size comes before colour. | Velikost je před barvou.
+Clerk: Is it leather? | Je kožená?
+Man: Yes, it’s an {old leather bag/leather old bag}. | Ano, je to stará kožená taška. | Age comes before material. | Stáří je před materiálem.
+Clerk: Anything inside? | Bylo v ní něco?
+Man: My {new Japanese camera/Japanese new camera}. | Můj nový japonský foťák. | Age comes before origin. | Stáří je před původem.
+Clerk: There is one here. It looks {full/fully}. | Jedna tu je. Vypadá plná. | After look use an adjective. | Po look je přídavné jméno.
+Man: That’s mine. You’re {very kind/kind very}! | To je moje. Jste moc hodný! | Very stands before the adjective. | Very stojí před přídavným jménem.
+# av-office-quiz | quiz | A2 | Adjectives and adverbs | A day at work | Den v práci | Choose the right word.
+My colleague types very ___. | quickly | quick | quickness | Můj kolega píše na klávesnici velmi rychle. | It says how he types, so use the adverb. | Říká, jak píše, proto příslovce.
+She gave a ___ answer. | clear | clearly | clearness | Odpověděla jasně. | Answer is a noun, so use the adjective. | Answer je podstatné jméno, proto přídavné jméno.
+Please close the door ___. | quietly | quiet | quietness | Zavři prosím potichu dveře. | It says how to close it. | Říká, jak je zavřít.
+He is ___ with new people. | patient | patiently | patience | K novým lidem je trpělivý. | After be use the adjective. | Po be je přídavné jméno.
+They both speak English ___. | well | good | goodly | Oba mluví anglicky dobře. | The adverb of good is well. | Příslovce od good je well.
+# av-spell-write | write | A2 | Adjectives and adverbs | Turn it into an adverb | Udělej z toho příslovce | Write the word in brackets as an adverb, in the whole sentence.
+He waited ___. (nervous) | He waited nervously. | Nervózně čekal. | Most adverbs add -ly. | Většina příslovcí přidává -ly.
+We won ___. (easy) | We won easily. | Snadno jsme vyhráli. | Y changes to i before -ly. | Y se před -ly mění na i.
+It is ___ hot today. (terrible) | It is terribly hot today. | Dnes je hrozné vedro. | -le changes to -ly. | Z -le je -ly.
+She drives very ___. (fast) | She drives very fast. | Řídí velmi rychle. | Fast has no -ly. | Fast nepřidává -ly.
+The train arrived ___. (late) | The train arrived late. | Vlak přijel pozdě. | Late is also the adverb. Lately means recently. | Late je i příslovce. Lately znamená v poslední době.
+# av-hard-gap | gap | B1 | Adjectives and adverbs | Hard, hardly, late, lately | Hard, hardly, late, lately | Write hard, hardly, late or lately.
+I’m tired because I worked very ___ today. | hard | Jsem unavený, protože jsem dnes hodně makal. | Hard means with a lot of effort. | Hard znamená s velkým úsilím.
+It was so dark that I could ___ see. | hardly | Byla taková tma, že jsem skoro neviděl. | Hardly means almost not. | Hardly znamená skoro ne.
+We’ve got ___ any bread left. | hardly | Skoro žádný chleba nám nezbyl. | Hardly any means almost no. | Hardly any znamená skoro žádný.
+Have you seen Petr ___? | lately | Viděl jsi poslední dobou Petra? | Lately means recently. | Lately znamená v poslední době.
+Sorry I’m ___. The bus didn’t come. | late | Promiň, že jdu pozdě. Nepřijel autobus. | Late means not on time. | Late znamená ne včas.
+# av-senses-circle | circle | B1 | Adjectives and adverbs | It smells good | Voní to dobře | Tap the right words.
+This bread smells {wonderful/wonderfully}. | Ten chleba voní nádherně. | Smell says what the bread is like. | Smell říká, jaký ten chleba je.
+You sound {angry/angrily}. What’s wrong? | Zníš naštvaně. Co se děje? | After sound use an adjective. | Po sound je přídavné jméno.
+He looked at me {angrily/angry}. | Naštvaně se na mě podíval. | Here looked is an action, so say how. | Tady je looked děj, proto říkáme jak.
+The water feels {cold/coldly}. | Voda je na dotek studená. | After feel use an adjective. | Po feel je přídavné jméno.
+She answered {politely/polite}. | Odpověděla zdvořile. | It says how she answered. | Říká, jak odpověděla.
+# av-exam-order | order | B1 | Adjectives and adverbs | After the test | Po testu | Put the words in the right order.
+She did the test really well. | Ten test napsala opravdu dobře. | The adverb comes after the object. | Příslovce stojí za předmětem.
+The questions were surprisingly easy. | Otázky byly překvapivě lehké. | An adverb can stand before an adjective. | Příslovce může stát před přídavným jménem.
+He read every question carefully. | Každou otázku si pečlivě přečetl. | Verb and object stay together, then how. | Sloveso a předmět zůstanou spolu, potom jak.
+It was an extremely long day. | Byl to nesmírně dlouhý den. | Extremely makes long stronger. | Extremely zesiluje long.
+I hardly slept last night. ; Last night I hardly slept. | V noci jsem skoro nespal. | Hardly stands before the verb. | Hardly stojí před slovesem.
+# av-driver-dialogue | dialogue | B1 | Adjectives and adverbs | The driving lesson | Hodina řízení | Complete the conversation.
+Teacher: Start the car {gently/gentle}. | Nastartujte jemně. | It says how to start it, so use the adverb. | Říká, jak nastartovat, proto příslovce.
+Student: Like this? I’m a bit {nervous/nervously}. | Takhle? Jsem trochu nervózní. | After be use an adjective. | Po be je přídavné jméno.
+Teacher: You’re doing {well/good}. | Jde vám to dobře. | It says how you are doing. | Říká, jak vám to jde.
+Student: That lorry is driving very {close/closely}. | Ten náklaďák jede hodně blízko. | Close is the adverb for near; closely means carefully. | Close znamená blízko; closely znamená pozorně.
+Teacher: Stay {calm/calmly} and look in the mirror. | Zůstaňte klidná a podívejte se do zrcátka. | Stay is like be, so use an adjective. | Stay se chová jako be, proto přídavné jméno.
+# ae-party-quiz | quiz | B1 | All, every, whole, each, none | The class party | Třídní večírek | Choose the right word.
+___ student brought something to eat. | Every | All | Whole | Každý student přinesl něco k jídlu. | Every goes with one noun in the singular. | Every se pojí s jedním podstatným jménem v jednotném čísle.
+___ the pizzas were gone by nine. | All | Every | Whole | V devět byly všechny pizzy pryč. | All goes with a plural noun. | All se pojí s množným číslem.
+She ate a ___ cake by herself. | whole | all | every | Sama snědla celý dort. | A whole cake means one complete cake. | A whole cake je jeden celý dort.
+We invited ten people and ___ of them came. | none | no | nobody | Pozvali jsme deset lidí a nepřišel ani jeden z nich. | Before of them use none. | Před of them patří none.
+___ of the two teams got a prize. | Each | Every | All | Každý ze dvou týmů dostal cenu. | Each can stand before of; every can’t. | Each může stát před of, every ne.
+# ae-day-gap | gap | B1 | All, every, whole, each, none | All day or every day | Celý den, nebo každý den | Write all or every.
+It rained ___ day yesterday. | all | Včera pršelo celý den. | All day means from morning to evening. | All day znamená od rána do večera.
+I walk to work ___ day. | every | Do práce chodím každý den pěšky. | Every day means day after day. | Every day znamená den co den.
+The bus comes ___ ten minutes. | every | Autobus jezdí každých deset minut. | Every + number + plural says how often. | Every + číslo + množné číslo říká, jak často.
+He talks ___ the time. | all | Pořád mluví. | All the time means non-stop. | All the time znamená pořád.
+___ time I phone her, she’s out. | Every | Pokaždé, když jí volám, je pryč. | Every time means on each occasion. | Every time znamená pokaždé.
+# ae-flat-circle | circle | B1 | All, every, whole, each, none | The whole flat | Celý byt | Tap the right words.
+We painted {the whole flat/whole the flat} in one weekend. | Za jeden víkend jsme vymalovali celý byt. | The stands before whole. | The stojí před whole.
+I’ve used {all the paint/the whole paint}. | Spotřeboval jsem všechnu barvu. | With things you can’t count use all the. | U nepočitatelných věcí použij all the.
+Every window {is/are} clean now. | Teď je každé okno čisté. | Every takes a singular verb. | Po every je sloveso v jednotném čísle.
+All the rooms {are/is} ready. | Všechny pokoje jsou hotové. | A plural noun takes a plural verb. | Množné číslo má sloveso v množném čísle.
+{Everything/All} looks different. | Všechno vypadá jinak. | All does not stand alone like this; say everything. | All takhle samo stát nemůže, řekni everything.
+# ae-team-order | order | B1 | All, every, whole, each, none | After the match | Po zápase | Put the words in the right order.
+Everybody was very happy. | Všichni byli moc šťastní. | Everybody takes a singular verb. | Po everybody je sloveso v jednotném čísle.
+None of us expected that. | Nikdo z nás to nečekal. | None of + us. | None of + us.
+The whole team sang in the bus. | Celý tým zpíval v autobuse. | The whole + one thing. | The whole + jedna věc.
+We all went home late. | Všichni jsme šli domů pozdě. | All stands after we. | All stojí za we.
+Each player got a medal. | Každý hráč dostal medaili. | Each + one noun. | Each + jedno podstatné jméno.
+# ae-office-dialogue | dialogue | B1 | All, every, whole, each, none | Where is everybody? | Kde jsou všichni? | Complete the conversation.
+Iva: Where is {everybody/all}? | Kde jsou všichni? | For people use everybody, not all alone. | O lidech řekni everybody, ne samotné all.
+Jan: In the meeting. It has taken the {whole/all} morning. | Na poradě. Zabrala celé dopoledne. | The whole + one thing. | The whole + jedna věc.
+Iva: And the printers? | A tiskárny?
+Jan: {None/No} of them works. | Nefunguje ani jedna z nich. | Before of them use none. | Před of them patří none.
+Iva: {All/Every} the reports are due today! | Všechny zprávy se mají odevzdat dnes! | The plural reports needs all. | Množné číslo reports chce all.
+Jan: I know. Every {one/ones} of us is late. | Já vím. Zpoždění máme všichni do jednoho. | Every one of us, one is singular. | Every one of us, one je v jednotném čísle.
+# dp-feelings-gap | gap | B1 | Dependent prepositions | How do you feel about it? | Jak to vidíš? | Write the missing preposition.
+My brother is afraid ___ big dogs. | of | Můj bratr se bojí velkých psů. | Afraid of. | Afraid of.
+Are you good ___ maths? | at | Jde ti matematika? | Good at a skill. | Good at u dovednosti.
+We’re really excited ___ the trip. | about | Na ten výlet se moc těšíme. | Excited about. | Excited about.
+She has been married ___ Pavel for ten years. | to | Je deset let vdaná za Pavla. | Married to, not with. | Married to, ne with.
+Too much salt is bad ___ you. | for | Moc soli ti škodí. | Bad for your health. | Bad for u zdraví.
+# dp-verbs-circle | circle | B1 | Dependent prepositions | Wait for, listen to | Wait for, listen to | Tap the right words.
+I’ve been waiting {for/on/at} you since six. | Čekám na tebe od šesti. | Wait for. | Wait for.
+Who does this phone belong {to/for/of}? | Komu patří ten telefon? | Belong to. | Belong to.
+It depends {on/of/from} the weather. | Záleží na počasí. | Depend on. | Depend on.
+We talked {about/on/for} our holidays. | Mluvili jsme o dovolené. | Talk about a topic. | Talk about u tématu.
+I don’t agree {with/to/on} him. | Nesouhlasím s ním. | Agree with a person. | Agree with u člověka.
+# dp-look-quiz | quiz | B1 | Dependent prepositions | Look at, look for, look after | Look at, look for, look after | Choose the right word.
+I’m looking ___ my keys. Have you seen them? | for | at | after | Hledám klíče. Neviděl jsi je? | Look for means try to find. | Look for znamená hledat.
+Look ___ this photo! | at | for | after | Podívej se na tuhle fotku! | Look at means turn your eyes to it. | Look at znamená dívat se na.
+Can you look ___ our cat this weekend? | after | for | at | Postaral by ses o víkendu o naši kočku? | Look after means take care of. | Look after znamená starat se o.
+She paid ___ the tickets. | for | at | of | Zaplatila lístky. | Pay for the thing you buy. | Pay for u toho, co kupuješ.
+I believe ___ you. | in | on | at | Věřím v tebe. | Believe in means trust that you can do it. | Believe in znamená věřit v někoho.
+# dp-noun-gap | gap | B1 | Dependent prepositions | A reason for, a photo of | A reason for, a photo of | Write the missing preposition.
+Nobody knows the reason ___ his anger. | for | Nikdo neví, proč se zlobí. | A reason for. | A reason for.
+Have you got a photo ___ your family? | of | Máš fotku své rodiny? | A photo of. | A photo of.
+There’s no easy solution ___ this problem. | to | Tenhle problém nemá snadné řešení. | A solution to. | A solution to.
+Thank you for the invitation ___ your wedding. | to | Děkujeme za pozvání na svatbu. | An invitation to. | An invitation to.
+There’s no need ___ a taxi. | for | Taxi není potřeba. | A need for. | A need for.
+# dp-hotel-order | order | B1 | Dependent prepositions | At the hotel desk | Na recepci | Put the words in the right order.
+We are waiting for our room. | Čekáme na pokoj. | Wait for. | Wait for.
+Who is responsible for this? | Kdo za to odpovídá? | Responsible for. | Responsible for.
+I want to complain about the noise. | Chci si stěžovat na hluk. | Complain about. | Complain about.
+She was very nice to us. | Byla na nás moc milá. | Nice to somebody. | Nice to u člověka.
+Can I pay for breakfast now? | Můžu teď zaplatit snídani? | Pay for. | Pay for.
+# dp-course-dialogue | dialogue | B1 | Dependent prepositions | Signing up for a course | Přihláška na kurz | Complete the conversation.
+Tom: I’m interested {in/on/about} your photo course. | Zajímá mě váš fotokurz. | Interested in. | Interested in.
+Eva: Great. Are you worried {about/of/for} anything? | Výborně. Máte z něčeho obavy? | Worried about. | Worried about.
+Tom: I’m terrible {at/in/on} computers. | Počítače mi vůbec nejdou. | Terrible at a skill. | Terrible at u dovednosti.
+Eva: Don’t worry. You can rely {on/at/in} our teachers. | Nebojte. Na naše lektory se můžete spolehnout. | Rely on. | Rely on.
+Tom: Then I’ll apply {for/to/on} a place today. | Tak se dnes přihlásím. | Apply for a place or a job. | Apply for u místa nebo práce.
+# dw-which-quiz | quiz | B1 | During, for, while, by, until | How long, or when? | Jak dlouho, nebo kdy? | Choose the right word.
+I lived in Brno ___ three years. | for | during | while | Tři roky jsem bydlel v Brně. | For + a length of time. | For + délka času.
+Somebody called ___ the meeting. | during | for | while | Během porady někdo volal. | During + a noun. | During + podstatné jméno.
+The phone rang ___ I was cooking. | while | during | for | Telefon zazvonil, když jsem vařil. | While + person + verb. | While + osoba + sloveso.
+We didn’t talk ___ the film. | during | while | by | Během filmu jsme nemluvili. | Film is a noun, so during. | Film je podstatné jméno, proto during.
+She waited ___ an hour. | for | during | until | Čekala hodinu. | An hour says how long. | An hour říká, jak dlouho.
+# dw-deadline-circle | circle | B1 | During, for, while, by, until | Deadlines | Termíny | Tap the right words.
+Send me the file {by/until} Friday. | Pošli mi ten soubor do pátku. | It happens once, not later than Friday. | Stane se to jednou, nejpozději v pátek.
+I’ll stay at the office {until/by} six. | V kanceláři budu do šesti. | Staying goes on and then stops. | Pobyt trvá a potom skončí.
+You have to pay {by/until} the end of the month. | Musíš zaplatit do konce měsíce. | Paying happens once, at the latest then. | Zaplatíš jednou, nejpozději tehdy.
+The shop is open {until/by} eight. | Obchod má otevřeno do osmi. | It is open all the time up to eight. | Otevřeno je celou dobu až do osmi.
+I didn’t get up {until/by} eleven. | Vstal jsem až v jedenáct. | Not until means “až”. | Not until znamená až.
+# dw-present-order | order | B1 | During, for, while, by, until | While you wait | Než počkáš | Put the words in the right order.
+Wait here until I come back. | Počkej tady, dokud se nevrátím. | No will after until. | Po until není will.
+I’ll cook while you have a shower. ; While you have a shower I’ll cook. | Než se osprchuješ, uvařím. | No will after while. | Po while není will.
+We will be home by midnight. ; By midnight we will be home. | Do půlnoci budeme doma. | By = not later than. | By = nejpozději.
+By the time we arrived, they had left. ; They had left by the time we arrived. | Než jsme dorazili, už byli pryč. | By the time means “než”. | By the time znamená než.
+He slept during the whole journey. | Celou cestu prospal. | During + noun. | During + podstatné jméno.
+# dw-fix-two-write | write | B1 | During, for, while, by, until | Fix the message | Oprav zprávu | One thing is wrong. Write the whole sentence correctly.
+I was ill during two weeks. | I was ill for two weeks. | Dva týdny jsem byl nemocný. | How long? Use for. | Jak dlouho? Použij for.
+He phoned during I was driving. | He phoned while I was driving. | Volal, když jsem řídil. | A person and a verb need while. | Před osobou se slovesem stojí while.
+Please reply until Monday. | Please reply by Monday. | Odpověz prosím do pondělí. | One action with a deadline takes by. | U jednorázového termínu je by.
+Stay in bed until you will feel better. | Stay in bed until you feel better. | Zůstaň v posteli, dokud ti nebude líp. | No will after until. | Po until není will.
+I came home until midnight. | I didn’t come home until midnight. | Domů jsem přišel až o půlnoci. | “Až” is not until. | Až se řekne not until.
+# dw-plumber-dialogue | dialogue | B1 | During, for, while, by, until | The plumber is coming | Přijde instalatér | Complete the conversation.
+Anna: Can you come {by/until/during} Thursday? | Mohl byste přijít do čtvrtka? | Not later than Thursday. | Nejpozději ve čtvrtek.
+Plumber: Yes. Will you be at home {during/while/for} the morning? | Ano. Budete dopoledne doma? | The morning is a noun. | The morning je podstatné jméno.
+Anna: I’ll be here {until/by/during} one. | Budu tu do jedné. | Being there goes on up to one. | Budu tam celou dobu až do jedné.
+Plumber: Good. I need the water off {for/during/by} an hour. | Dobře. Potřebuju na hodinu zavřít vodu. | An hour is a length of time. | An hour je délka času.
+Anna: I can read {while/during/for} you work. | Než budete pracovat, můžu si číst. | You work is a person and a verb. | You work je osoba a sloveso.

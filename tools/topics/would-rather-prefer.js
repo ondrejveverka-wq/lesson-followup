@@ -1,5 +1,6 @@
 module.exports = {
   name: 'Would rather and prefer', cz: 'Radši bych, dávám přednost', grammar: true, section: 'Grammar',
+  match: /^would rather and prefer/i,
   ids: ['wr-pattern-circle', 'wr-answer-quiz', 'wr-form-gap', 'wr-fix-write'], also: ['would-rather-b2-quiz'],
   intro: 'I’d rather + verb without to: I’d rather stay. I’d prefer + to + verb: I’d prefer to stay. In general use prefer: I prefer tea to coffee.',
   czIntro: 'I’d rather + sloveso bez to: I’d rather stay (radši zůstanu). I’d prefer + to + sloveso: I’d prefer to stay. Obecně řekni prefer: I prefer tea to coffee (mám radši čaj než kávu).',

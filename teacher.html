@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=bcaf7014"><link rel="stylesheet" href="assets/modern-base.css?v=2a02a62f"><link rel="stylesheet" href="assets/modern.css?v=85c7d4c5"><link rel="stylesheet" href="assets/zones.css?v=b9c1d688"><script src="assets/theme.js?v=60e5d012"></script><script src="assets/footer.js?v=19ebce3d" defer></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500;1,700&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/brand-day.css?v=2a1fd135"><script src="assets/mode.js?v=37d43406"></script><style>
+<link rel="stylesheet" href="assets/style.css?v=bcaf7014"><link rel="stylesheet" href="assets/modern-base.css?v=2a02a62f"><link rel="stylesheet" href="assets/modern.css?v=85c7d4c5"><link rel="stylesheet" href="assets/zones.css?v=b9c1d688"><script src="assets/theme.js?v=60e5d012"></script><script src="assets/footer.js?v=6d098b81" defer></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500;1,700&family=Special+Elite&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/brand-day.css?v=2a1fd135"><script src="assets/mode.js?v=37d43406"></script><style>
 .tch .tbox{background:#fff;border:1px solid #E4DCC6;border-radius:16px;padding:20px 22px;margin:22px 0}
 .tch .tbox.warn{border-color:#D9472B}
 .tch .tsteps{display:block;margin:0 0 16px;padding-left:22px;line-height:1.6;font-size:16px}.tch .tsteps li{margin:6px 0}
@@ -107,7 +107,7 @@ html.ecb-night .m-top{background:#F5C842;color:#0E1A33}
         <div class="row"><button class="tbtn go" id="mode-private" type="button">Private: my own students</button><button class="tbtn go" id="mode-school" type="button">School: classes</button></div>
         <p class="err" id="modeerr"></p>
       </div>
-      <div class="row" id="tabs" hidden><button class="tbtn go" id="tab-c" type="button">My students</button><button class="tbtn gh" id="tab-l" type="button">All homework links</button><button class="tbtn gh" id="tab-a" type="button" hidden>Analytics (only you)</button></div>
+      <div class="row" id="tabs" hidden><button class="tbtn go" id="tab-c" type="button">My students</button><button class="tbtn gh" id="tab-l" type="button">All homework links</button><button class="tbtn gh" id="tab-a" type="button" hidden>Analytics (only you)</button><button class="tbtn gh" id="tab-v" type="button" hidden>Visitors (only you)</button></div>
       <div id="tab-class" hidden><div id="classapp"><p class="fine">Loading…</p></div></div>
       <div id="tab-links">
       <h2 class="h-sub">Your homework links</h2>
@@ -116,6 +116,8 @@ html.ecb-night .m-top{background:#F5C842;color:#0E1A33}
       <p class="fine" id="sharesnote" hidden>Opened = students who opened the link (once per device a day). Results = finished exercises; names, scores and mistakes are in My students for 90 days, then deleted. Take back = the link stops working for students; you can give it again.</p>
 
       </div>
+
+      <div id="visits" hidden></div>
 
       <div id="admin" hidden>
         <h2 class="h-sub">Analytics (only you see this)</h2>
@@ -137,7 +139,8 @@ html.ecb-night .m-top{background:#F5C842;color:#0E1A33}
 <footer><div class="in"><span>© Ondřej Veverka · Lesson Follow Up</span>
 <span><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="mailto:onrejveverka@gmail.com">onrejveverka@gmail.com</a></span></div></footer>
 <script src="assets/teacher.js?v=df9375b1"></script>
-<script src="assets/teacher-page.js?v=d27abfcf"></script>
+<script src="assets/teacher-page.js?v=525dfd20"></script>
 <script src="assets/teacher-class.js?v=7b24b9ff"></script>
+<script src="assets/teacher-visits.js?v=3d1693a8"></script>
 <script src="assets/motion.js?v=4ad78e59"></script>
 </body></html>
