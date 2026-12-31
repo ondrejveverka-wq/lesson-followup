@@ -33,7 +33,7 @@ ${tbl(['say', 'tell'], [
     ['4. „Mluvit“ = speak nebo talk', ['Jazyk: speak Czech. Povídat si: talk about work.']],
   ],
   faq: [
-    ['Is “He said me” wrong?', 'Yes. Say He told me or He said to me. Told me is more common when you report information.', 'Je „He said me“ špatně?', 'Ano. Řekni He told me nebo He said to me. Když předáváš informaci, je běžnější told me.'],
+    ['Is “He said me” wrong?', 'Yes. Say He told me or He said to me. When you report information, use told me.', 'Je „He said me“ špatně?', 'Ano. Řekni He told me nebo He said to me. Když předáváš informaci, použij told me.'],
     ['How do I ask for a word in English?', 'How do you say “rohlík” in English? Not “How do you tell” and not “How to say”.', 'Jak se zeptám na anglické slovo?', 'How do you say “rohlík” in English? Ne „How do you tell“ ani „How to say“.'],
     ['Can I use tell with “that”?', 'Yes, but the person comes first: I told my boss that I was leaving. In speaking you can leave out that.', 'Můžu po tell použít „that“?', 'Ano, ale nejdřív je osoba: I told my boss that I was leaving. V řeči můžeš that vynechat.'],
   ],

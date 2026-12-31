@@ -27,6 +27,10 @@ Facts are checked in two rounds against different sources (a grammar book, then 
 After a change: `ONLY=used-to node tools/seo/worksheet.js`, then the three builds in CLAUDE.md.
 
 `chart` also gets `plainTbl`: the same table, but the first column is an example, not a bold label.
+## Sources (`_sources.js`)
+
+Every article has one entry in `_sources.js`: a short quote (shown as a quote, footnote 1) and the exact pages the article was compared with. Units of English Grammar in Use are numbers, the page is counted from them. Look the quote up in the book, never write it from memory.
+
 ## Articles as plain text (`NAME.txt`)
 
 Topics that are not grammar are written as plain text. `_text.js` turns them into the page; the build stops when a link is wrong or fewer than three exercises are linked. English comes first, Czech after ` ~ ` (in headings and questions after ` || `).

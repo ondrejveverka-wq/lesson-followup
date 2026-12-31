@@ -10,7 +10,8 @@ Do the whole chain. Missing one link is what causes a second round.
 ## Facts first
 Two rounds against different sources: a grammar book, then Cambridge, Oxford or the British Council. Sources disagree
 or cannot be opened: leave the claim out or say so. No "more common" / "more formal" without a source. Own wording only:
-never copy or commit a book's sentences. A quiz "wrong" option must be really wrong.
+never copy or commit a book's sentences. The one exception: a short quote shown as a quote, with a footnote (book, unit, page),
+in tools/topics/_sources.js, copied from the book itself, never from memory. Every article needs an entry there with the exact pages you opened. A quiz "wrong" option must be really wrong.
 
 ## Where each thing lives
 | What | Edit | Then |
