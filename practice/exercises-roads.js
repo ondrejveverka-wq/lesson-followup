@@ -11647,6 +11647,1757 @@ const ADD = {
    }
   ]
  },
+ "iv-story-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Irregular verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "irregular verbs"
+  ],
+  "title": "Yesterday",
+  "description": "Write the past of the verb in brackets.",
+  "instructions": "Write the past of the verb in brackets.",
+  "items": [
+   {
+    "text": "I ___ up at six this morning. (wake)",
+    "answer": [
+     "woke"
+    ]
+   },
+   {
+    "text": "We ___ the bus by one minute. (catch)",
+    "answer": [
+     "caught"
+    ]
+   },
+   {
+    "text": "She ___ me a long message. (write)",
+    "answer": [
+     "wrote"
+    ]
+   },
+   {
+    "text": "He ___ his wallet at home. (leave)",
+    "answer": [
+     "left"
+    ]
+   },
+   {
+    "text": "They ___ a new flat in May. (find)",
+    "answer": [
+     "found"
+    ]
+   }
+  ]
+ },
+ "iv-done-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Irregular verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "irregular verbs"
+  ],
+  "title": "Past or third form?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I’ve never {eaten|ate} sushi."
+   },
+   {
+    "text": "My phone was {stolen|stole} on the tram."
+   },
+   {
+    "text": "She {saw|seen} him last week."
+   },
+   {
+    "text": "Have you {chosen|chose} a film?"
+   },
+   {
+    "text": "He {began|begun} work at seven."
+   }
+  ]
+ },
+ "iv-after-did-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Irregular verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "irregular verbs"
+  ],
+  "title": "After did and didn’t",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "I didn’t ___ to the party.",
+    "options": [
+     "go",
+     "went",
+     "gone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did you ___ that bag?",
+    "options": [
+     "buy",
+     "bought",
+     "buyed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ticket ___ ten euros.",
+    "options": [
+     "cost",
+     "costed",
+     "costs did"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who ___ you to swim?",
+    "options": [
+     "taught",
+     "teached",
+     "teach did"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ve ___ my password again.",
+    "options": [
+     "forgotten",
+     "forgot",
+     "forgetted"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "iv-news-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Irregular verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "irregular verbs"
+  ],
+  "title": "What happened?",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "Someone has broken the window.",
+    "hint": "Někdo rozbil okno."
+   },
+   {
+    "text": "The letter was sent last Monday.",
+    "hint": "Dopis byl odeslán minulé pondělí."
+   },
+   {
+    "text": "I have never flown before.",
+    "hint": "Ještě nikdy jsem neletěl."
+   },
+   {
+    "text": "Did you hear the news?",
+    "hint": "Slyšel jsi tu novinu?"
+   },
+   {
+    "text": "We drove home through the night.",
+    "hint": "Domů jsme jeli přes noc."
+   }
+  ]
+ },
+ "advcond-formal-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Advanced conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "advanced conditionals"
+  ],
+  "title": "Formal conditions",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "___ you need any help, please ring the bell.",
+    "options": [
+     "Should",
+     "Would",
+     "Had"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ I known about the fee, I would not have booked.",
+    "options": [
+     "Had",
+     "Should",
+     "If had"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ the firm to close, two hundred people would lose their jobs.",
+    "options": [
+     "Were",
+     "Was",
+     "Had"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ your help, we would have missed the deadline.",
+    "options": [
+     "But for",
+     "Unless",
+     "Provided"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You may park here ___ you leave by six.",
+    "options": [
+     "provided that",
+     "but for",
+     "otherwise"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "advcond-link-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Advanced conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "advanced conditionals"
+  ],
+  "title": "Unless, otherwise, supposing",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Don’t ring me {unless|if not} it’s urgent."
+   },
+   {
+    "text": "Take the map, {otherwise|unless} you’ll get lost."
+   },
+   {
+    "text": "{Supposing|Provided} she refuses, what will you do?"
+   },
+   {
+    "text": "I’d go again {even if|unless} nobody paid me."
+   },
+   {
+    "text": "It’s time we {went|go} home."
+   }
+  ]
+ },
+ "advcond-meeting-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "Advanced conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "advanced conditionals"
+  ],
+  "title": "Planning the worst case",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Eva",
+    "{Suppose|Unless} the supplier is late. What then?"
+   ],
+   [
+    "Tom",
+    "{Should|Would} that happen, we have a second firm."
+   ],
+   [
+    "Eva",
+    "And if they can’t help either?"
+   ],
+   [
+    "Tom",
+    "{Were we|We were} to miss the date, we would tell the client at once."
+   ],
+   [
+    "Eva",
+    "{Had we|We had} ordered earlier, we wouldn’t be worrying now."
+   ],
+   [
+    "Tom",
+    "True. I’d rather you {didn’t|didn't|don’t|don't} remind me."
+   ]
+  ]
+ },
+ "advcond-inversion-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Advanced conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "advanced conditionals"
+  ],
+  "title": "Without if",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "Had she not asked, we would never have known.",
+    "hint": "Kdyby se nezeptala, nikdy bychom se to nedozvěděli."
+   },
+   {
+    "text": "Should you change your mind, call us.",
+    "hint": "Kdybyste si to rozmysleli, zavolejte nám."
+   },
+   {
+    "text": "Were it not for the rain, we could eat outside.",
+    "hint": "Nebýt deště, mohli bychom jíst venku."
+   },
+   {
+    "text": "If I had slept, I would be less grumpy.",
+    "hint": "Kdybych se vyspal, nebyl bych tak protivný."
+   },
+   {
+    "text": "Unless we hurry, we will miss the start.",
+    "hint": "Pokud si nepospíšíme, zmeškáme začátek."
+   }
+  ]
+ },
+ "beused-habit-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Be used to, get used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "be used to, get used to"
+  ],
+  "title": "Fix the habit",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I’m used to get up early.",
+    "answer": [
+     "I’m used to getting up early.",
+     "I'm used to getting up early.",
+     "I am used to getting up early."
+    ]
+   },
+   {
+    "prompt": "She can’t get used to drive on the left.",
+    "answer": [
+     "She can’t get used to driving on the left.",
+     "She can't get used to driving on the left."
+    ]
+   },
+   {
+    "prompt": "I used to being shy.",
+    "answer": [
+     "I used to be shy."
+    ]
+   },
+   {
+    "prompt": "We are used the noise.",
+    "answer": [
+     "We are used to the noise."
+    ]
+   },
+   {
+    "prompt": "He didn’t used to like fish.",
+    "answer": [
+     "He didn’t use to like fish.",
+     "He didn't use to like fish."
+    ]
+   }
+  ]
+ },
+ "beused-city-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Be used to, get used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "be used to, get used to"
+  ],
+  "title": "Life in a big city",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "At first the traffic scared me, but now I ___ it.",
+    "options": [
+     "am used to",
+     "used to",
+     "use to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ live in a village.",
+    "options": [
+     "used to",
+     "am used to",
+     "get used to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t worry, you’ll soon ___ the metro.",
+    "options": [
+     "get used to",
+     "used to",
+     "be use to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She is not used to ___ so many people.",
+    "options": [
+     "seeing",
+     "see",
+     "saw"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long did it take you to get used to ___ here?",
+    "options": [
+     "living",
+     "live",
+     "lived"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "beused-job-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Be used to, get used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "be used to, get used to"
+  ],
+  "title": "The night shift",
+  "description": "Write used, use or getting.",
+  "instructions": "Write used, use or getting.",
+  "items": [
+   {
+    "text": "I’m ___ to working at night now.",
+    "answer": [
+     "used"
+    ]
+   },
+   {
+    "text": "It was hard, but I’m slowly ___ used to it.",
+    "answer": [
+     "getting"
+    ]
+   },
+   {
+    "text": "I ___ to sleep until noon. Now I can’t.",
+    "answer": [
+     "used"
+    ]
+   },
+   {
+    "text": "Did you ___ to work nights before?",
+    "answer": [
+     "use"
+    ]
+   },
+   {
+    "text": "You’ll get ___ to the early finish.",
+    "answer": [
+     "used"
+    ]
+   }
+  ]
+ },
+ "beused-abroad-dialogue": {
+  "type": "dialogue",
+  "level": "B2",
+  "pack": "Be used to, get used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "be used to, get used to"
+  ],
+  "title": "Six months abroad",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Petra",
+    "Are you used to the food {yet|ever}?"
+   ],
+   [
+    "Luis",
+    "Almost. I’m still getting used to {eating|eat} dinner at five."
+   ],
+   [
+    "Petra",
+    "I {used to|am used to} eat at nine at home."
+   ],
+   [
+    "Luis",
+    "And I {am not used to|didn’t use to|didn't use to} drink so much coffee, but now I do."
+   ],
+   [
+    "Petra",
+    "You’ll {be used to|use to} the dark winters by March."
+   ]
+  ]
+ },
+ "conc-despite-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Concession and contrast",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "concession and contrast"
+  ],
+  "title": "Although or despite?",
+  "description": "Write although, despite or however.",
+  "instructions": "Write although, despite or however.",
+  "items": [
+   {
+    "text": "___ the heavy rain, the match went ahead.",
+    "answer": [
+     "despite"
+    ]
+   },
+   {
+    "text": "___ it was raining, the match went ahead.",
+    "answer": [
+     "although"
+    ]
+   },
+   {
+    "text": "The plan is cheap. It is, ___, very slow.",
+    "answer": [
+     "however"
+    ]
+   },
+   {
+    "text": "She got the job ___ having no experience.",
+    "answer": [
+     "despite"
+    ]
+   },
+   {
+    "text": "He kept smiling, ___ he was clearly upset.",
+    "answer": [
+     "although"
+    ]
+   }
+  ]
+ },
+ "conc-report-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Concession and contrast",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "concession and contrast"
+  ],
+  "title": "The annual report",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "Sales rose, ___ profits fell.",
+    "options": [
+     "whereas",
+     "despite",
+     "in spite"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ the figures look good, we should be careful.",
+    "options": [
+     "While",
+     "Despite",
+     "Nevertheless"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The market is weak. ___, we intend to grow.",
+    "options": [
+     "Nevertheless",
+     "Although",
+     "Whereas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In spite ___ the delay, the launch was a success.",
+    "options": [
+     "of",
+     "to",
+     "from"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ hard we try, costs keep rising.",
+    "options": [
+     "However",
+     "Although",
+     "Despite"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "conc-rewrite-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Concession and contrast",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "concession and contrast"
+  ],
+  "title": "Strong as it is",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Strange {as|than} it may seem, nobody complained."
+   },
+   {
+    "text": "Try {as|so} he might, he couldn’t open it."
+   },
+   {
+    "text": "{Much as|Much so} I like him, I can’t agree."
+   },
+   {
+    "text": "{Even though|Even so} we left early, we were late."
+   },
+   {
+    "text": "We left early. {Even so|Even though}, we were late."
+   }
+  ]
+ },
+ "conc-debate-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "Concession and contrast",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "concession and contrast"
+  ],
+  "title": "The four-day week",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Chair",
+    "{Although|Despite} the idea is popular, some managers are worried."
+   ],
+   [
+    "Guest",
+    "True. {Even so|Even though}, the trial went well."
+   ],
+   [
+    "Chair",
+    "{Despite|Although} working fewer hours, people produced as much?"
+   ],
+   [
+    "Guest",
+    "Yes, {whereas|despite} sick days fell."
+   ],
+   [
+    "Chair",
+    "{Much as|However much of} I like it, can every firm do it?"
+   ]
+  ]
+ },
+ "ell-short-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Ellipsis and substitution",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "ellipsis and substitution"
+  ],
+  "title": "Say it once",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "I asked her to stay, but she didn’t want ___.",
+    "options": [
+     "to",
+     "it",
+     "so"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Will it snow?” “I hope ___.”",
+    "options": [
+     "not",
+     "no",
+     "it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My old phone was better than this ___.",
+    "options": [
+     "one",
+     "it",
+     "so"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I speak French and so ___ my brother.",
+    "options": [
+     "does",
+     "is",
+     "has"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He said the film was good, and I think he’s ___.",
+    "options": [
+     "right",
+     "so",
+     "one"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ell-office-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "Ellipsis and substitution",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "ellipsis and substitution"
+  ],
+  "title": "Short and natural",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Ana",
+    "Have you sent the invoices?"
+   ],
+   [
+    "Ben",
+    "Not yet, but I’m going {to|it}."
+   ],
+   [
+    "Ana",
+    "Did Mark say they’re urgent?"
+   ],
+   [
+    "Ben",
+    "He did {say so|say it so}."
+   ],
+   [
+    "Ana",
+    "Can you do the big {ones|one} first?"
+   ],
+   [
+    "Ben",
+    "I could {have|of} yesterday, if you’d asked."
+   ],
+   [
+    "Ana",
+    "Sorry. I should have, but I didn’t think {to|so}."
+   ]
+  ]
+ },
+ "ell-leave-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Ellipsis and substitution",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "ellipsis and substitution"
+  ],
+  "title": "Leave it out",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "She can come if she wants to.",
+    "hint": "Může přijít, jestli chce."
+   },
+   {
+    "text": "I’d like a small one, please.",
+    "hint": "Chtěl bych malý, prosím."
+   },
+   {
+    "text": "He hasn’t finished, but I have.",
+    "hint": "On neskončil, ale já ano."
+   },
+   {
+    "text": "We could go, but we’d rather not.",
+    "hint": "Mohli bychom jít, ale radši ne."
+   },
+   {
+    "text": "If so, please tell us today.",
+    "hint": "Pokud ano, řekněte nám to dnes."
+   }
+  ]
+ },
+ "ell-do-so-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Ellipsis and substitution",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "ellipsis and substitution"
+  ],
+  "title": "Do so, if not",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Members who wish to vote should {do so|make so} by Friday."
+   },
+   {
+    "text": "Is the room free? {If not|If no}, we’ll meet in the café."
+   },
+   {
+    "text": "“Is he coming?” “It seems {so|it}.”"
+   },
+   {
+    "text": "I wanted to help, but I wasn’t able {to|so}."
+   },
+   {
+    "text": "She runs faster than I {do|am}."
+   }
+  ]
+ },
+ "hedge-report-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Hedging and impersonal passives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hedging and impersonal passives"
+  ],
+  "title": "Careful claims",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "The company ___ to be losing money.",
+    "options": [
+     "is believed",
+     "believes",
+     "is believing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It ___ that prices will fall.",
+    "options": [
+     "is expected",
+     "expects",
+     "is expecting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The results ___ to suggest a change.",
+    "options": [
+     "appear",
+     "are appeared",
+     "appearing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The painting is thought ___ stolen in 1990.",
+    "options": [
+     "to have been",
+     "to be been",
+     "having"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This ___ well be the best option.",
+    "options": [
+     "may",
+     "must to",
+     "is"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "hedge-soft-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Hedging and impersonal passives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hedging and impersonal passives"
+  ],
+  "title": "Say it softly",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "It would seem that we were wrong.",
+    "hint": "Zdá se, že jsme se mýlili."
+   },
+   {
+    "text": "There is reason to believe it is true.",
+    "hint": "Je důvod věřit, že je to pravda."
+   },
+   {
+    "text": "He is said to be very rich.",
+    "hint": "Prý je velmi bohatý."
+   },
+   {
+    "text": "This may to some extent explain the drop.",
+    "hint": "Tím se může pokles do jisté míry vysvětlit."
+   },
+   {
+    "text": "It has been suggested that the rule is unfair.",
+    "hint": "Objevil se názor, že pravidlo je nespravedlivé."
+   }
+  ]
+ },
+ "hedge-meeting-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "Hedging and impersonal passives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hedging and impersonal passives"
+  ],
+  "title": "A careful meeting",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Lea",
+    "The new app is a failure."
+   ],
+   [
+    "Sam",
+    "I’d say it {appears|appearing} to be struggling a little."
+   ],
+   [
+    "Lea",
+    "Users hate it."
+   ],
+   [
+    "Sam",
+    "Some of them are {reported to|reporting of} find it confusing."
+   ],
+   [
+    "Lea",
+    "So it was badly designed."
+   ],
+   [
+    "Sam",
+    "It {could be argued|could argue} that the testing was too short."
+   ],
+   [
+    "Lea",
+    "Who is to blame?"
+   ],
+   [
+    "Sam",
+    "That {remains|is remaining} to be seen."
+   ]
+  ]
+ },
+ "mixedcond-then-now-circle": {
+  "type": "circle",
+  "level": "B2",
+  "pack": "Mixed conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "mixed conditionals"
+  ],
+  "title": "Then and now",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "If I had eaten lunch, I {wouldn’t be|wouldn’t have be} so hungry now."
+   },
+   {
+    "text": "If she {had saved|would save} money, she would have a car today."
+   },
+   {
+    "text": "If I spoke German, I {would have got|had got} that job."
+   },
+   {
+    "text": "If he {weren’t|wouldn’t be} so shy, he would have asked her."
+   },
+   {
+    "text": "We’d be at the beach now if we {hadn’t missed|didn’t miss} the flight."
+   }
+  ]
+ },
+ "mixedcond-regret-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "Mixed conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "mixed conditionals"
+  ],
+  "title": "Fix the regret",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "If I would have slept, I wouldn’t be tired.",
+    "answer": [
+     "If I had slept, I wouldn’t be tired.",
+     "If I had slept, I wouldn't be tired."
+    ]
+   },
+   {
+    "prompt": "If you had taken the map, we aren’t lost now.",
+    "answer": [
+     "If you had taken the map, we wouldn’t be lost now.",
+     "If you had taken the map, we wouldn't be lost now.",
+     "If you had taken the map, we would not be lost now."
+    ]
+   },
+   {
+    "prompt": "If she was taller, she would joined the team last year.",
+    "answer": [
+     "If she was taller, she would have joined the team last year.",
+     "If she were taller, she would have joined the team last year."
+    ]
+   },
+   {
+    "prompt": "I would be a doctor now if I studied medicine then.",
+    "answer": [
+     "I would be a doctor now if I had studied medicine then."
+    ]
+   },
+   {
+    "prompt": "If he didn’t lose his key, he would be inside.",
+    "answer": [
+     "If he hadn’t lost his key, he would be inside.",
+     "If he hadn't lost his key, he would be inside."
+    ]
+   }
+  ]
+ },
+ "mixedcond-pairs-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Mixed conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "mixed conditionals"
+  ],
+  "title": "What follows?",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "If I hadn’t moved to Brno, I ___ you.",
+    "options": [
+     "wouldn’t know",
+     "won’t know",
+     "didn’t know"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If he were more patient, he ___ yesterday.",
+    "options": [
+     "wouldn’t have shouted",
+     "won’t shout",
+     "hadn’t shouted"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She’d be fitter now if she ___ running.",
+    "options": [
+     "hadn’t stopped",
+     "wouldn’t stop",
+     "doesn’t stop"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If I ___ afraid of flying, I’d have come with you.",
+    "options": [
+     "weren’t",
+     "wouldn’t be",
+     "haven’t been"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You ___ so cold now if you’d worn a coat.",
+    "options": [
+     "wouldn’t be",
+     "weren’t be",
+     "hadn’t been"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "mixedcond-chain-order": {
+  "type": "order",
+  "level": "B2",
+  "pack": "Mixed conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "mixed conditionals"
+  ],
+  "title": "One thing led to another",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "If I had left earlier, I would be home now.",
+    "hint": "Kdybych byl odešel dřív, byl bych teď doma."
+   },
+   {
+    "text": "If she liked dogs, she would have taken it.",
+    "hint": "Kdyby měla ráda psy, byla by si ho vzala."
+   },
+   {
+    "text": "We wouldn’t be here if you hadn’t invited us.",
+    "hint": "Nebyli bychom tady, kdybys nás nepozval."
+   },
+   {
+    "text": "If it weren’t so far, we would have walked.",
+    "hint": "Kdyby to nebylo tak daleko, byli bychom šli pěšky."
+   },
+   {
+    "text": "What would you be doing now if you had stayed?",
+    "hint": "Co bys teď dělal, kdybys byl zůstal?"
+   }
+  ]
+ },
+ "nom-style-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Nominalisation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "nominalisation"
+  ],
+  "title": "Verbs into nouns",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "The ___ of the new system took a year.",
+    "options": [
+     "introduction",
+     "introducing of",
+     "introduce"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There has been a sharp ___ in prices.",
+    "options": [
+     "rise",
+     "rising",
+     "rose"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "His ___ to answer surprised us.",
+    "options": [
+     "failure",
+     "fail",
+     "failing of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We await your ___ .",
+    "options": [
+     "decision",
+     "decide",
+     "deciding of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ of the bridge is planned for June.",
+    "options": [
+     "opening",
+     "open",
+     "openness"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "nom-formal-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Nominalisation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "nominalisation"
+  ],
+  "title": "In a formal letter",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "We made {a decision|a decide} to postpone."
+   },
+   {
+    "text": "Please give {consideration|considering} to our offer."
+   },
+   {
+    "text": "Their {arrival|arrive} was delayed."
+   },
+   {
+    "text": "The {growth|grow} of online shopping is remarkable."
+   },
+   {
+    "text": "There is little {likelihood|likely} of rain."
+   }
+  ]
+ },
+ "nom-news-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Nominalisation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "nominalisation"
+  ],
+  "title": "Headlines in full",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "The discovery of the tomb made headlines.",
+    "hint": "Objev hrobky se dostal do novin."
+   },
+   {
+    "text": "We noticed a marked improvement in her work.",
+    "hint": "Všimli jsme si výrazného zlepšení její práce."
+   },
+   {
+    "text": "His refusal to sign caused a delay.",
+    "hint": "Jeho odmítnutí podpisu způsobilo zdržení."
+   },
+   {
+    "text": "Demand for electric cars is growing.",
+    "hint": "Poptávka po elektromobilech roste."
+   },
+   {
+    "text": "The closure of the road lasted all week.",
+    "hint": "Uzavírka silnice trvala celý týden."
+   }
+  ]
+ },
+ "nom-memo-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Nominalisation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "nominalisation"
+  ],
+  "title": "The office memo",
+  "description": "Write the noun made from the word in brackets.",
+  "instructions": "Write the noun made from the word in brackets.",
+  "items": [
+   {
+    "text": "The ___ of the report is due on Monday. (complete)",
+    "answer": [
+     "completion"
+    ]
+   },
+   {
+    "text": "We need your ___ before we start. (permit)",
+    "answer": [
+     "permission"
+    ]
+   },
+   {
+    "text": "The ___ of staff is our first concern. (safe)",
+    "answer": [
+     "safety"
+    ]
+   },
+   {
+    "text": "There is no ___ for this delay. (explain)",
+    "answer": [
+     "explanation"
+    ]
+   },
+   {
+    "text": "Thank you for your ___. (assist)",
+    "answer": [
+     "assistance"
+    ]
+   }
+  ]
+ },
+ "nom-lecture-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "Nominalisation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "nominalisation"
+  ],
+  "title": "Writing an essay",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Tutor",
+    "Your essay says “prices went up fast”."
+   ],
+   [
+    "Student",
+    "Should I write “a rapid {increase|increasing} in prices”?"
+   ],
+   [
+    "Tutor",
+    "Yes. And “people reacted angrily”?"
+   ],
+   [
+    "Student",
+    "“The public {reaction|react} was angry.”"
+   ],
+   [
+    "Tutor",
+    "Good, but don’t overdo it. Too many nouns make {reading|the read} hard."
+   ],
+   [
+    "Student",
+    "So some {simplicity|simple} is welcome."
+   ]
+  ]
+ },
+ "pcl-story-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Participle clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "participle clauses"
+  ],
+  "title": "Shorter stories",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "___ down the street, I met an old friend.",
+    "options": [
+     "Walking",
+     "Walked",
+     "Walk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ in 1890, the house needs a new roof.",
+    "options": [
+     "Built",
+     "Building",
+     "Build"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ finished work, she went for a swim.",
+    "options": [
+     "Having",
+     "Had",
+     "Have"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The man ___ by the door is my uncle.",
+    "options": [
+     "standing",
+     "stood",
+     "stands"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The photos ___ yesterday are lovely.",
+    "options": [
+     "taken",
+     "taking",
+     "took"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pcl-report-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "Participle clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "participle clauses"
+  ],
+  "title": "Join them well",
+  "description": "The second part is wrong. Write the whole sentence correctly.",
+  "instructions": "The second part is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "Not know the way, we asked a policeman.",
+    "answer": [
+     "Not knowing the way, we asked a policeman."
+    ]
+   },
+   {
+    "prompt": "Seeing from above, the town looks tiny.",
+    "answer": [
+     "Seen from above, the town looks tiny."
+    ]
+   },
+   {
+    "prompt": "Having read the letter, he burning it.",
+    "answer": [
+     "Having read the letter, he burned it."
+    ]
+   },
+   {
+    "prompt": "After leave school, he joined the army.",
+    "answer": [
+     "After leaving school, he joined the army."
+    ]
+   },
+   {
+    "prompt": "While wait for the train, I read a book.",
+    "answer": [
+     "While waiting for the train, I read a book."
+    ]
+   }
+  ]
+ },
+ "subj-advice-circle": {
+  "type": "circle",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "It is vital that",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "The doctor insisted that he {stay|stayed to} in bed."
+   },
+   {
+    "text": "It is essential that every form {be|being} signed."
+   },
+   {
+    "text": "We suggest that she {apply|applies to} again."
+   },
+   {
+    "text": "The court ordered that the money {be returned|to return}."
+   },
+   {
+    "text": "I recommend that he {not go|doesn’t to go} alone."
+   }
+  ]
+ },
+ "subj-report-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "Who said what, and how",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "He denied ___ the money.",
+    "options": [
+     "taking",
+     "to take",
+     "take"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She accused me ___ lying.",
+    "options": [
+     "of",
+     "for",
+     "with"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They apologised ___ keeping us waiting.",
+    "options": [
+     "for",
+     "of",
+     "to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He urged us ___ early.",
+    "options": [
+     "to leave",
+     "leaving",
+     "leave"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She admitted ___ made a mistake.",
+    "options": [
+     "having",
+     "to have to",
+     "have"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "subj-meeting-dialogue": {
+  "type": "dialogue",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "What was decided",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Iva",
+    "What did the board decide?"
+   ],
+   [
+    "Petr",
+    "They demanded that the report {be|is being} rewritten."
+   ],
+   [
+    "Iva",
+    "Did the director object?"
+   ],
+   [
+    "Petr",
+    "No, she agreed {to do|doing} it herself."
+   ],
+   [
+    "Iva",
+    "And the budget?"
+   ],
+   [
+    "Petr",
+    "The accountant warned us {not to|to not have} spend more."
+   ],
+   [
+    "Iva",
+    "Is it necessary that I {attend|attending} on Friday?"
+   ]
+  ]
+ },
+ "subj-formal-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "A formal letter",
+  "description": "Write the verb in brackets in the basic form.",
+  "instructions": "Write the verb in brackets in the basic form.",
+  "items": [
+   {
+    "text": "We request that the invoice ___ paid by Friday. (be)",
+    "answer": [
+     "be"
+    ]
+   },
+   {
+    "text": "It is important that he ___ informed. (be)",
+    "answer": [
+     "be"
+    ]
+   },
+   {
+    "text": "The rules require that each member ___ a fee. (pay)",
+    "answer": [
+     "pay"
+    ]
+   },
+   {
+    "text": "I propose that we ___ the meeting. (move)",
+    "answer": [
+     "move"
+    ]
+   },
+   {
+    "text": "She asked that her name not ___ used. (be)",
+    "answer": [
+     "be"
+    ]
+   }
+  ]
+ },
+ "subj-news-order": {
+  "type": "order",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "In the news",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "The minister denied having seen the report.",
+    "hint": "Ministr popřel, že zprávu viděl."
+   },
+   {
+    "text": "They insisted that he resign at once.",
+    "hint": "Trvali na tom, aby hned odstoupil."
+   },
+   {
+    "text": "She was blamed for losing the files.",
+    "hint": "Ztrátu spisů dávali za vinu jí."
+   },
+   {
+    "text": "He offered to pay for the damage.",
+    "hint": "Nabídl, že škodu zaplatí."
+   },
+   {
+    "text": "Experts advise that the bridge be closed.",
+    "hint": "Odborníci radí most uzavřít."
+   }
+  ]
+ },
+ "subj-style-write": {
+  "type": "write",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "Fix the minutes",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "He suggested to meet on Monday.",
+    "answer": [
+     "He suggested meeting on Monday.",
+     "He suggested that we meet on Monday."
+    ]
+   },
+   {
+    "prompt": "They accused him for stealing.",
+    "answer": [
+     "They accused him of stealing."
+    ]
+   },
+   {
+    "prompt": "She insisted to pay.",
+    "answer": [
+     "She insisted on paying."
+    ]
+   },
+   {
+    "prompt": "I regret inform you that the post is taken.",
+    "answer": [
+     "I regret to inform you that the post is taken."
+    ]
+   },
+   {
+    "prompt": "He promised helping us.",
+    "answer": [
+     "He promised to help us."
+    ]
+   }
+  ]
+ },
  "pcl-form-circle": {
   "type": "circle",
   "level": "C1",
@@ -21748,6 +23499,572 @@ const ADD = {
    ]
   ],
   "ask": "You are a tourist in your own town. Ask three polite questions: Could you tell me …? Do you know if …? Would you mind …?"
+ },
+ "listen-class-trip-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "all, every, whole, each, none"
+  ],
+  "title": "Counting heads",
+  "description": "Two teachers before the bus leaves.",
+  "audio": "audio/listen-class-trip-b1.mp3",
+  "before": "What can go wrong on a school trip?",
+  "speakers": [
+   "Anna",
+   "David"
+  ],
+  "lines": [
+   [
+    "Anna",
+    "Is everybody on the bus?"
+   ],
+   [
+    "David",
+    "Not yet. All the girls are here, but none of the boys from the back row."
+   ],
+   [
+    "Anna",
+    "The whole back row? Where are they?"
+   ],
+   [
+    "David",
+    "Every one of them went to buy a drink."
+   ],
+   [
+    "Anna",
+    "We told each student to bring water."
+   ],
+   [
+    "David",
+    "Yes, and each of them forgot it."
+   ],
+   [
+    "Anna",
+    "We’ve been waiting all morning. We can’t stay here all day."
+   ],
+   [
+    "David",
+    "Here they come. All of them have ice creams."
+   ],
+   [
+    "Anna",
+    "Every time! Did you count them?"
+   ],
+   [
+    "David",
+    "Twice. Thirty-one."
+   ],
+   [
+    "Anna",
+    "We have thirty students."
+   ],
+   [
+    "David",
+    "Then one of them is from another school."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Who is missing at first?",
+    "options": [
+     "the boys from the back row",
+     "all the girls",
+     "the bus driver"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the students forget?",
+    "options": [
+     "their water",
+     "their money",
+     "their tickets"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many students should there be?",
+    "options": [
+     "thirty",
+     "thirty-one",
+     "thirteen"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "back row",
+    "the last line of seats",
+    "the boys from the back row",
+    "zadní řada"
+   ],
+   [
+    "count",
+    "to find how many there are",
+    "Did you count them?",
+    "spočítat"
+   ],
+   [
+    "twice",
+    "two times",
+    "Twice. Thirty-one.",
+    "dvakrát"
+   ]
+  ],
+  "ask": "Say what everybody in your class or office does every day."
+ },
+ "listen-career-advice-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "dependent prepositions"
+  ],
+  "title": "What are you good at?",
+  "description": "A student talks to an adviser.",
+  "audio": "audio/listen-career-advice-b1.mp3",
+  "before": "What are you good at? What are you interested in?",
+  "speakers": [
+   "Adviser",
+   "Adam"
+  ],
+  "lines": [
+   [
+    "Adviser",
+    "So, Adam, what are you interested in?"
+   ],
+   [
+    "Adam",
+    "I’m not sure. I’m good at fixing things."
+   ],
+   [
+    "Adviser",
+    "That’s a start. Are you afraid of heights?"
+   ],
+   [
+    "Adam",
+    "No. Why? What does it depend on?"
+   ],
+   [
+    "Adviser",
+    "A company in town is looking for people to work on roofs, with solar panels."
+   ],
+   [
+    "Adam",
+    "My dad will worry about that."
+   ],
+   [
+    "Adviser",
+    "You can talk to him. The firm is famous for good training, and they pay for your course."
+   ],
+   [
+    "Adam",
+    "Can I apply for it now?"
+   ],
+   [
+    "Adviser",
+    "Yes. They’re waiting for two more names. But think about it first."
+   ],
+   [
+    "Adam",
+    "I’ve thought about it. I’m tired of sitting at a desk."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What is Adam good at?",
+    "options": [
+     "fixing things",
+     "talking to people",
+     "drawing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who pays for the course?",
+    "options": [
+     "the company",
+     "Adam’s dad",
+     "the school"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is Adam tired of?",
+    "options": [
+     "sitting at a desk",
+     "working on roofs",
+     "learning"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "height",
+    "how high something is",
+    "Are you afraid of heights?",
+    "výška"
+   ],
+   [
+    "roof",
+    "the top of a building",
+    "to work on roofs",
+    "střecha"
+   ],
+   [
+    "training",
+    "learning how to do a job",
+    "The firm is famous for good training.",
+    "zaškolení"
+   ]
+  ],
+  "ask": "Say one thing you are good at, one you are interested in and one you are tired of."
+ },
+ "listen-night-train-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "during, for, while, by, until"
+  ],
+  "title": "The night train",
+  "description": "Two friends plan a journey.",
+  "audio": "audio/listen-night-train-b1.mp3",
+  "before": "Can you sleep on a train?",
+  "speakers": [
+   "Jana",
+   "Petr"
+  ],
+  "lines": [
+   [
+    "Jana",
+    "The night train leaves at ten. Can you be at the station by half past nine?"
+   ],
+   [
+    "Petr",
+    "I’m working until nine, so it’s tight."
+   ],
+   [
+    "Jana",
+    "Then take a taxi. How long is the journey?"
+   ],
+   [
+    "Petr",
+    "We’re on the train for eleven hours. We don’t arrive until nine in the morning."
+   ],
+   [
+    "Jana",
+    "Good. I can sleep during the journey."
+   ],
+   [
+    "Petr",
+    "You always say that, and then you talk while I’m trying to sleep."
+   ],
+   [
+    "Jana",
+    "Not this time. By the time we leave Brno, I’ll be asleep."
+   ],
+   [
+    "Petr",
+    "Who has the tickets?"
+   ],
+   [
+    "Jana",
+    "I’ll print them during my lunch break."
+   ],
+   [
+    "Petr",
+    "Print them by Friday, please, not on the platform."
+   ],
+   [
+    "Jana",
+    "Relax. You have until Friday to stop worrying."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Until when is Petr working?",
+    "options": [
+     "until nine",
+     "until half past nine",
+     "until ten"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long are they on the train?",
+    "options": [
+     "for eleven hours",
+     "for nine hours",
+     "for ten hours"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When will Jana print the tickets?",
+    "options": [
+     "during her lunch break",
+     "on the platform",
+     "after the journey"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "tight",
+    "with very little time",
+    "so it’s tight",
+    "natěsno"
+   ],
+   [
+    "platform",
+    "where you get on a train",
+    "not on the platform",
+    "nástupiště"
+   ],
+   [
+    "print",
+    "to put on paper",
+    "I’ll print them.",
+    "vytisknout"
+   ]
+  ],
+  "ask": "Say what you do during lunch, how long it takes and by what time you must finish."
+ },
+ "listen-after-film-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "bored or boring"
+  ],
+  "title": "Was it any good?",
+  "description": "Two friends come out of the cinema.",
+  "audio": "audio/listen-after-film-b1.mp3",
+  "before": "What was the last film you saw? How did you feel?",
+  "speakers": [
+   "Sara",
+   "Tom"
+  ],
+  "lines": [
+   [
+    "Sara",
+    "Well? Were you bored?"
+   ],
+   [
+    "Tom",
+    "A bit. The first half was really boring."
+   ],
+   [
+    "Sara",
+    "I was fascinated! All those amazing places."
+   ],
+   [
+    "Tom",
+    "The places were beautiful, but the story was confusing. Who was the man with the dog?"
+   ],
+   [
+    "Sara",
+    "The brother! Weren’t you listening?"
+   ],
+   [
+    "Tom",
+    "I was tired. It’s been an exhausting week."
+   ],
+   [
+    "Sara",
+    "But the ending was surprising, you have to say that."
+   ],
+   [
+    "Tom",
+    "I was very surprised. Mainly because I woke up."
+   ],
+   [
+    "Sara",
+    "Tom! That’s so embarrassing. You were snoring."
+   ],
+   [
+    "Tom",
+    "I’m not interested in films about mountains. Next time I choose, and it will be exciting."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What was wrong with the story for Tom?",
+    "options": [
+     "It was confusing.",
+     "It was frightening.",
+     "It was too short."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Tom surprised at the end?",
+    "options": [
+     "because he woke up",
+     "because the dog spoke",
+     "because Sara left"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What isn’t Tom interested in?",
+    "options": [
+     "films about mountains",
+     "films about dogs",
+     "the cinema café"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "fascinated",
+    "very interested",
+    "I was fascinated!",
+    "uchvácený"
+   ],
+   [
+    "exhausting",
+    "making you very tired",
+    "an exhausting week",
+    "vyčerpávající"
+   ],
+   [
+    "snore",
+    "to make noise while you sleep",
+    "You were snoring.",
+    "chrápat"
+   ]
+  ],
+  "ask": "Talk about a film: what was boring or exciting, and how did you feel?"
+ },
+ "listen-next-summer-b2": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "future continuous and future perfect"
+  ],
+  "title": "This time next year",
+  "description": "Two colleagues talk about their plans.",
+  "audio": "audio/listen-next-summer-b2.mp3",
+  "before": "What will you be doing this time next year?",
+  "speakers": [
+   "Dana",
+   "Filip"
+  ],
+  "lines": [
+   [
+    "Dana",
+    "This time next year I’ll be cycling through Norway."
+   ],
+   [
+    "Filip",
+    "Really? Will you have saved enough money by then?"
+   ],
+   [
+    "Dana",
+    "I think so. By May I’ll have paid off the car."
+   ],
+   [
+    "Filip",
+    "And your job?"
+   ],
+   [
+    "Dana",
+    "I’ll have worked here for ten years, so I can take three months off."
+   ],
+   [
+    "Filip",
+    "So while you’re looking at mountains, I’ll be answering your e-mails."
+   ],
+   [
+    "Dana",
+    "Probably. But you won’t be sitting alone. Eva will have started by then."
+   ],
+   [
+    "Filip",
+    "Will you be checking your phone?"
+   ],
+   [
+    "Dana",
+    "No. I’ll have turned it off before the plane lands."
+   ],
+   [
+    "Filip",
+    "I give you two days."
+   ],
+   [
+    "Dana",
+    "By the time you call, I won’t even have noticed."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What will Dana be doing this time next year?",
+    "options": [
+     "cycling through Norway",
+     "answering e-mails",
+     "buying a car"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What will she have done by May?",
+    "options": [
+     "paid off the car",
+     "left her job",
+     "learned Norwegian"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long will she have worked there?",
+    "options": [
+     "ten years",
+     "three months",
+     "two years"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "pay off",
+    "to pay all the money you owe",
+    "I’ll have paid off the car.",
+    "splatit"
+   ],
+   [
+    "take time off",
+    "to not work for a while",
+    "I can take three months off.",
+    "vzít si volno"
+   ],
+   [
+    "notice",
+    "to see or realise",
+    "I won’t even have noticed.",
+    "všimnout si"
+   ]
+  ],
+  "ask": "Say what you will be doing and what you will have done this time next year."
  },
  "listen-mess-a2": {
   "type": "listen",
