@@ -1,6 +1,8 @@
 ---
 title: English Level Test: Find Your Level (A1 to C1) in 5 Minutes
 keyword: english level test
+seotitle: Test úrovně angličtiny zdarma: zjistěte svou úroveň (A1 až C1) · English level test
+seodesc: Test úrovně angličtiny za 5 minut, zdarma a bez registrace. Zjistěte, co v praxi znamenají úrovně A1, A2, B1, B2 a C1. In English and Czech.
 desc: Take a free English level test in 5 minutes and learn what A1, A2, B1, B2 and C1 mean in real life, with official CEFR wording and a hotel example.
 level: Level test
 date: 2026-12-23

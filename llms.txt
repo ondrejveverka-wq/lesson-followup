@@ -11,18 +11,18 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1414 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1420 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 213 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 392 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 514 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 395 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 517 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 239 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 108 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 310 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 279 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 311 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 280 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -30,8 +30,8 @@ Good to know:
 - [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 79 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 128 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 106 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 131 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 107 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 51 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 46 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
@@ -153,6 +153,7 @@ Good to know:
 - [Like, as, as if exercises](https://lessonfollowup.com/practice/topic-like-as-as-if.html): 10 exercises.
 - [Quite, pretty, rather, fairly exercises](https://lessonfollowup.com/practice/topic-quite-pretty-rather-fairly.html): 10 exercises.
 - [Worth doing, afraid to do exercises](https://lessonfollowup.com/practice/topic-worth-doing-afraid-to-do.html): 10 exercises.
+- [Irregular verbs exercises](https://lessonfollowup.com/practice/topic-irregular-verbs.html): 6 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 4 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 5 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 6 exercises.
@@ -752,6 +753,9 @@ Good to know:
 - [Why did you do it?](https://lessonfollowup.com/practice/e/sp-why-quiz.html): Multiple choice, To, for, so that. Choose the right words.
 - [My own room, on my own](https://lessonfollowup.com/practice/e/pn-own-circle.html): Choose the right form, Possessives and pronouns. Tap the right words.
 - [Fix my own](https://lessonfollowup.com/practice/e/pn-own-write.html): Write the sentence, Possessives and pronouns. One thing is wrong. Write the whole sentence correctly.
+- [Went, saw, broke: the second form](https://lessonfollowup.com/practice/e/iv-past-circle.html): Choose the right form, Irregular verbs. Tap the right past form.
+- [Go, went, …? Write the third form](https://lessonfollowup.com/practice/e/iv-third-gap.html): Gap fill, Irregular verbs. Write the third form of the verb.
+- [Cut, put, cost: verbs that never change](https://lessonfollowup.com/practice/e/iv-same-circle.html): Choose the right form, Irregular verbs. Tap the right past form.
 - [A day at work](https://lessonfollowup.com/practice/e/av-office-quiz.html): Multiple choice, Adjectives and adverbs. Choose the right word.
 - [Turn it into an adverb](https://lessonfollowup.com/practice/e/av-spell-write.html): Write the sentence, Adjectives and adverbs. Write the word in brackets as an adverb, in the whole sentence.
 - [A day at school](https://lessonfollowup.com/practice/e/ei-school-circle.html): Choose the right form, Bored or boring. Tap the right words.
@@ -1180,6 +1184,9 @@ Good to know:
 - [On time, in time, in the end](https://lessonfollowup.com/practice/e/pr-time-end-circle.html): Choose the right form, Prepositions: on time, in the end, arrive at, by. Tap the right words.
 - [Arrive at, get to, get home](https://lessonfollowup.com/practice/e/pr-arrive-quiz.html): Multiple choice, Prepositions: on time, in the end, arrive at, by. Choose the right word.
 - [By bike, on foot, by mistake](https://lessonfollowup.com/practice/e/pr-by-gap.html): Gap fill, Prepositions: on time, in the end, arrive at, by. Write by, on, in or with.
+- [Have you seen it? Second or third form](https://lessonfollowup.com/practice/e/iv-have-quiz.html): Multiple choice, Irregular verbs. Choose the right form.
+- [Fell or felt? Verbs people mix up](https://lessonfollowup.com/practice/e/iv-pairs-circle.html): Choose the right form, Irregular verbs. Tap the right word.
+- [Find and fix: irregular verbs](https://lessonfollowup.com/practice/e/iv-fix-write.html): Write the sentence, Irregular verbs. Write the sentence correctly.
 - [Which order sounds right? A new flat](https://lessonfollowup.com/practice/e/ao-flat-circle.html): Choose the right form, Adjective order. Tap the right words.
 - [At the flea market](https://lessonfollowup.com/practice/e/ao-market-quiz.html): Multiple choice, Adjective order. Choose the right words.
 - [After be, look and sound](https://lessonfollowup.com/practice/e/ao-after-be-gap.html): Gap fill, Adjective order. Write the word. Use an adjective, or and.

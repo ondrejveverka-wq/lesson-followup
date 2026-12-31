@@ -9,6 +9,7 @@
   <url><loc>https://lessonfollowup.com/practice/worksheets.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/quiz-live.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/teachers.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/level.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-present-simple.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-present-continuous.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-present-perfect.html</loc></url>
@@ -130,6 +131,7 @@
   <url><loc>https://lessonfollowup.com/practice/worksheet-quite-pretty-rather-fairly.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-worth-doing-afraid-to-do.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-would-rather-and-prefer.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/worksheet-irregular-verbs.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/index.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/level-a1.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/level-a2.html</loc></url>
@@ -268,6 +270,7 @@
   <url><loc>https://lessonfollowup.com/practice/topic-like-as-as-if.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/like-as-as-if-worksheet.png</image:loc><image:title>Like, as, as if worksheet, B1 (Jako, jak, jako by)</image:title><image:caption>Like, as, as if worksheet for B1: sentences to complete (Jako, jak, jako by), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-quite-pretty-rather-fairly.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/quite-pretty-rather-fairly-worksheet.png</image:loc><image:title>Quite, pretty, rather, fairly worksheet, B1 (Docela, celkem, dost)</image:title><image:caption>Quite, pretty, rather, fairly worksheet for B1: sentences to complete (Docela, celkem, dost), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-worth-doing-afraid-to-do.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/worth-doing-afraid-to-do-worksheet.png</image:loc><image:title>Worth doing, afraid to do worksheet, B1 to B2 (Stojí za to, bát se, vidět někoho něco dělat)</image:title><image:caption>Worth doing, afraid to do worksheet for B1 to B2: sentences to complete (Stojí za to, bát se, vidět někoho něco dělat), from Lesson Follow Up</image:caption></image:image></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-irregular-verbs.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/irregular-verbs-worksheet.png</image:loc><image:title>Irregular verbs worksheet, A2 to B1 (Nepravidelná slovesa)</image:title><image:caption>Irregular verbs worksheet for A2 to B1: sentences to complete (Nepravidelná slovesa), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/subjunctive-and-reporting-verbs-worksheet.png</image:loc><image:title>Subjunctive and reporting verbs worksheet, C1 (Konjunktiv a slovesa suggest, insist, urge)</image:title><image:caption>Subjunctive and reporting verbs worksheet for C1: sentences to complete (Konjunktiv a slovesa suggest, insist, urge), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-nominalisation.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/nominalisation-worksheet.png</image:loc><image:title>Nominalisation worksheet, C1 (Nominalizace: ze slovesa podstatné jméno)</image:title><image:caption>Nominalisation worksheet for C1: sentences to complete (Nominalizace: ze slovesa podstatné jméno), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-diplomatic-english.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/diplomatic-english-worksheet.png</image:loc><image:title>Diplomatic English worksheet, C1 (Diplomatická angličtina)</image:title><image:caption>Diplomatic English worksheet for C1: sentences to complete (Diplomatická angličtina), from Lesson Follow Up</image:caption></image:image></url>
@@ -1638,6 +1641,12 @@
   <url><loc>https://lessonfollowup.com/practice/e/pr-by-gap.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/pn-own-circle.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/pn-own-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-past-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-third-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-same-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-have-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-pairs-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-fix-write.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/ao-flat-circle.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/ao-market-quiz.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/ao-after-be-gap.html</loc></url>
