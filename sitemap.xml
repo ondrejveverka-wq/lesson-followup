@@ -9,6 +9,7 @@
   <url><loc>https://lessonfollowup.com/practice/worksheets.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/quiz-live.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/teachers.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/level.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-present-simple.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-present-continuous.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-present-perfect.html</loc></url>
@@ -130,6 +131,7 @@
   <url><loc>https://lessonfollowup.com/practice/worksheet-quite-pretty-rather-fairly.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-worth-doing-afraid-to-do.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/worksheet-would-rather-and-prefer.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/worksheet-irregular-verbs.html</loc></url>
   <url><loc>https://lessonfollowup.com/digital/index.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/level-a1.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/level-a2.html</loc></url>
@@ -268,6 +270,7 @@
   <url><loc>https://lessonfollowup.com/practice/topic-like-as-as-if.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/like-as-as-if-worksheet.png</image:loc><image:title>Like, as, as if worksheet, B1 (Jako, jak, jako by)</image:title><image:caption>Like, as, as if worksheet for B1: sentences to complete (Jako, jak, jako by), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-quite-pretty-rather-fairly.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/quite-pretty-rather-fairly-worksheet.png</image:loc><image:title>Quite, pretty, rather, fairly worksheet, B1 (Docela, celkem, dost)</image:title><image:caption>Quite, pretty, rather, fairly worksheet for B1: sentences to complete (Docela, celkem, dost), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-worth-doing-afraid-to-do.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/worth-doing-afraid-to-do-worksheet.png</image:loc><image:title>Worth doing, afraid to do worksheet, B1 to B2 (Stojí za to, bát se, vidět někoho něco dělat)</image:title><image:caption>Worth doing, afraid to do worksheet for B1 to B2: sentences to complete (Stojí za to, bát se, vidět někoho něco dělat), from Lesson Follow Up</image:caption></image:image></url>
+  <url><loc>https://lessonfollowup.com/practice/topic-irregular-verbs.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/irregular-verbs-worksheet.png</image:loc><image:title>Irregular verbs worksheet, A2 to B1 (Nepravidelná slovesa)</image:title><image:caption>Irregular verbs worksheet for A2 to B1: sentences to complete (Nepravidelná slovesa), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/subjunctive-and-reporting-verbs-worksheet.png</image:loc><image:title>Subjunctive and reporting verbs worksheet, C1 (Konjunktiv a slovesa suggest, insist, urge)</image:title><image:caption>Subjunctive and reporting verbs worksheet for C1: sentences to complete (Konjunktiv a slovesa suggest, insist, urge), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-nominalisation.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/nominalisation-worksheet.png</image:loc><image:title>Nominalisation worksheet, C1 (Nominalizace: ze slovesa podstatné jméno)</image:title><image:caption>Nominalisation worksheet for C1: sentences to complete (Nominalizace: ze slovesa podstatné jméno), from Lesson Follow Up</image:caption></image:image></url>
   <url><loc>https://lessonfollowup.com/practice/topic-diplomatic-english.html</loc><image:image><image:loc>https://lessonfollowup.com/assets/worksheets/diplomatic-english-worksheet.png</image:loc><image:title>Diplomatic English worksheet, C1 (Diplomatická angličtina)</image:title><image:caption>Diplomatic English worksheet for C1: sentences to complete (Diplomatická angličtina), from Lesson Follow Up</image:caption></image:image></url>
@@ -1638,6 +1641,140 @@
   <url><loc>https://lessonfollowup.com/practice/e/pr-by-gap.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/pn-own-circle.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/pn-own-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-past-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-third-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-same-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-have-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-pairs-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/iv-fix-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ao-flat-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ao-market-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ao-after-be-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ao-room-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ao-ad-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ao-lost-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/av-office-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/av-spell-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/av-hard-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/av-senses-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/av-exam-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/av-driver-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ae-party-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ae-day-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ae-flat-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ae-team-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ae-office-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dp-feelings-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dp-verbs-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dp-look-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dp-noun-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dp-hotel-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dp-course-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dw-which-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dw-deadline-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dw-present-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dw-fix-two-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dw-plumber-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ei-school-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ei-travel-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ei-after-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ei-people-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ei-museum-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/fc-evening-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/fc-plans-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/fc-office-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/fc-trip-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/fc-moving-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/hg-family-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/hg-day-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/hg-doctor-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/hg-mistakes-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/la-job-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/la-home-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/la-look-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/la-band-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pc-result-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pc-kitchen-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pc-night-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pc-match-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ae-survey-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/dw-shift-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/ei-story-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/fc-report-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/hg-friend-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/la-as-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/la-fix-mail-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pc-story-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pc-coach-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/qp-hotel-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/qp-meaning-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/qp-chat-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/qp-flat-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/qp-opinion-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/qp-neighbour-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/rq-favour-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/rq-reply-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/rq-phrases-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/rq-invite-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/rq-fix-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sa-yesno-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sa-me-too-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sa-hope-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sa-reply-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sa-fix-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pl-office-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pl-news-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pl-shop-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pl-home-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pl-family-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sy-news-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sy-work-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sy-house-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sy-if-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sy-fix-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sy-lost-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/tn-map-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/tn-town-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/tn-people-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/tn-geo-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/tn-hotel-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/tn-quiz-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sp-shop-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sp-plan-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sp-kitchen-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sp-course-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/nn-shop-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/nn-home-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/nn-station-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/nn-flat-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/nn-party-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wo-daily-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wo-week-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wo-news-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wo-school-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wo-chat-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wa-advice-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wa-adj-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wa-window-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wa-busy-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wa-fear-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wr-evening-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wr-house-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wr-travel-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wr-restaurant-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wr-want-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wr-fix-chat-write.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/rq-office-dialogue.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/sp-reason-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/nn-trip-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wa-job-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/wo-question-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/pl-travel-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/clothes-wear-circle.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/clothes-shop-quiz.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/clothes-morning-gap.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/clothes-suitcase-order.html</loc></url>
+  <url><loc>https://lessonfollowup.com/practice/e/clothes-fix-write.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/pcl-form-circle.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/pcl-reduced-gap.html</loc></url>
   <url><loc>https://lessonfollowup.com/practice/e/pcl-dangling-quiz.html</loc></url>

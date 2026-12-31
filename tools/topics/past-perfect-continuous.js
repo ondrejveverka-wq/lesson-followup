@@ -1,5 +1,6 @@
 module.exports = {
   name: 'Past perfect continuous', cz: 'Had been doing', grammar: true, section: 'Grammar',
+  match: /^past perfect continuous$/i,
   ids: ['pc-why-circle', 'pc-compare-quiz', 'pc-form-gap', 'pc-fix-write'], also: ['past-perfect-cont-quiz-b2'],
   intro: 'Had been + -ing says what was going on before another moment in the past: The ground was wet. It had been raining. It is the present perfect continuous moved one step back.',
   czIntro: 'Had been + -ing říká, co se dělo před jinou chvílí v minulosti: The ground was wet. It had been raining (předtím pršelo). Je to předpřítomný průběhový čas posunutý o krok zpátky.',
