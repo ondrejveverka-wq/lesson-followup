@@ -1,0 +1,78 @@
+# wr-want-gap | gap | B1 | Would rather and prefer | What do you feel like? | Na co máš chuť? | Write the verb in brackets in the right form.
+I’d rather ___ by train. (go) | go | Radši bych jel vlakem. | After I’d rather: the verb without to. | Po I’d rather sloveso bez to.
+I’d prefer ___ by train. (go) | to go | Radši bych cestoval vlakem. | After I’d prefer: to + verb. | Po I’d prefer to + sloveso.
+I’d rather you ___ me first. (ask) | asked | Byl bych radši, kdyby ses nejdřív zeptal. | Another person: past form. | Jiná osoba: minulý tvar.
+She prefers ___ to driving. (walk) | walking | Radši chodí pěšky, než řídí. | prefer -ing to -ing. | prefer -ing to -ing.
+We’d rather not ___ late. (arrive) | arrive | Neradi bychom přišli pozdě. | rather not + verb without to. | rather not + sloveso bez to.
+# wr-fix-chat-write | write | B1 | Would rather and prefer | Fix the chat | Oprav zprávy | One thing is wrong. Write the whole sentence correctly.
+I’d rather to walk home. | I’d rather walk home.; I would rather walk home. | Radši půjdu domů pěšky. | No to after I’d rather. | Po I’d rather není to.
+I prefer coffee than tea. | I prefer coffee to tea. | Mám radši kávu než čaj. | prefer A to B. | prefer A to B.
+I’d prefer sit by the window. | I’d prefer to sit by the window.; I would prefer to sit by the window. | Radši bych seděl u okna. | I’d prefer + to. | I’d prefer + to.
+I’d rather you don’t tell him. | I’d rather you didn’t tell him.; I would rather you didn’t tell him. | Byl bych radši, kdybys mu to neříkal. | rather you + past form. | rather you + minulý tvar.
+I don’t would rather talk about it. | I’d rather not talk about it.; I would rather not talk about it. | O tom bych radši nemluvil. | The negative is I’d rather not. | Zápor je I’d rather not.
+# rq-office-dialogue | dialogue | A2 | Requests, offers and invitations | A visitor at the office | Návštěva v kanceláři | Complete the conversation.
+Eva: Good morning. {Can/Do} I help you? | Dobré ráno. Můžu vám pomoct? | Can I help offers help. | Can I help nabízí pomoc.
+Guest: Yes. {Could I/Could you} speak to Mr Novák, please? | Ano. Mohl bych mluvit s panem Novákem? | I want to do it: Could I. | Chci to udělat já: Could I.
+Eva: Of course. {Would you like/Do you like} a coffee while you wait? | Samozřejmě. Dáte si zatím kávu? | An offer: Would you like. | Nabídka: Would you like.
+Guest: {Yes, please./Yes, I like.} | Ano, prosím. | Accept with Yes, please. | Nabídku přijmeš Yes, please.
+Eva: {Could you/Could I} sign here, please? | Mohl byste se tady podepsat? | The guest does it: Could you. | Udělá to host: Could you.
+# sp-reason-gap | gap | B1 | To, for, so that | To or for? | To, nebo for? | Write to, for or so.
+I’m going to the chemist’s ___ some plasters. | for | Jdu do lékárny pro náplasti. | Before a noun: for. | Před podstatným jménem for.
+I’m going to the chemist’s ___ buy some plasters. | to | Jdu do lékárny koupit náplasti. | Before a verb: to. | Před slovesem to.
+Leave the key ___ that I can get in. | so | Nech tu klíč, ať se dostanu dovnitř. | so that + person + verb. | so that + osoba + sloveso.
+This box is ___ keeping old letters. | for | Tahle krabice je na staré dopisy. | What it is for: for + -ing. | K čemu je: for + -ing.
+He stood up ___ see better. | to | Postavil se, aby lépe viděl. | to + verb gives the reason. | to + sloveso říká proč.
+# nn-trip-gap | gap | B1 | Two nouns together | A school trip | Školní výlet | Write the words in brackets in the right form.
+We bought a ___ ticket. (bus) | bus | Koupili jsme si lístek na autobus. | noun + noun: what kind of ticket. | Dvě podstatná jména: jaký lístek.
+It was a ___ tour. (two hours) | two-hour | Byla to dvouhodinová prohlídka. | No -s before the main noun. | Před hlavním slovem bez -s.
+Our ___ bags were in the bus. (teacher, one) | teacher’s | Tašky našeho učitele byly v autobuse. | One person: ’s. | Jedna osoba: ’s.
+The ___ toilets are upstairs. (women) | women’s | Dámské toalety jsou nahoře. | women takes ’s. | Women dostane ’s.
+We read about it in ___ paper. (yesterday) | yesterday’s | Četli jsme to ve včerejších novinách. | Time words can take ’s. | Slova o čase mohou mít ’s.
+# wa-job-gap | gap | B1 | Worth doing, afraid to do | Looking for a job | Hledání práce | Write the verb in brackets: to do or -ing.
+It’s worth ___ your CV again. (check) | checking | Stojí za to si životopis ještě jednou zkontrolovat. | worth + -ing. | worth + -ing.
+There’s no point in ___ about it. (worry) | worrying | Nemá smysl se tím trápit. | no point in + -ing. | no point in + -ing.
+I was surprised ___ her there. (see) | to see | Překvapilo mě, že jsem ji tam viděl. | surprised + to. | surprised + to.
+Are you busy ___ for the interview? (prepare) | preparing | Máš moc práce s přípravou na pohovor? | busy + -ing. | busy + -ing.
+The form is easy ___. (fill in) | to fill in | Ten formulář se snadno vyplňuje. | adjective + to, without “it”. | přídavné jméno + to, bez it.
+# wo-question-order | order | A2 | Word order | Questions in the right order | Otázky ve správném pořadí | Put the words in the right order.
+Where did you meet him? | Kde jsi ho potkal? | Question word, did, person, verb. | Tázací slovo, did, osoba, sloveso.
+Do you often eat fish? | Jíš často ryby? | often before the main verb. | often před hlavním slovesem.
+Is she always so busy? | Má vždycky tolik práce? | always after the person in a question with be. | always v otázce s be až za osobou.
+Can you speak more slowly? | Můžeš mluvit pomaleji? | Can + person + verb. | Can + osoba + sloveso.
+What did you do at the weekend? | Co jsi dělal o víkendu? | Time goes to the end. | Čas patří na konec.
+# pl-travel-gap | gap | A2 | Singular and plural | At the airport | Na letišti | Write is or are.
+My luggage ___ very heavy. | is | Moje zavazadla jsou hodně těžká. | Luggage is uncountable: singular. | Luggage je nepočitatelné: jednotné číslo.
+The people in the queue ___ tired. | are | Lidé ve frontě jsou unavení. | People takes are. | People má are.
+My shorts ___ in the other bag. | are | Kraťasy mám v druhé tašce. | Shorts is plural. | Shorts je množné číslo.
+Two hours ___ a long time to wait. | is | Dvě hodiny čekání jsou dlouhá doba. | One length of time: singular. | Jeden časový úsek: jednotné číslo.
+The news about our flight ___ bad. | is | Zprávy o našem letu jsou špatné. | News is singular. | News je jednotné číslo.
+# clothes-wear-circle | circle | A2 | Clothes | Wear it or put it on? | Wear, nebo put on? | Tap the right words.
+It’s cold outside. {Put on/Wear off} your coat. | Venku je zima. Obleč si kabát. | The moment you do it: put on. | Chvíle, kdy to děláš: put on.
+She’s {wearing/putting} a green dress today. | Dnes má na sobě zelené šaty. | It is on her body: wear. | Má to na sobě: wear.
+Please {take off/put off} your shoes. | Zujte se, prosím. | The opposite of put on is take off. | Opak put on je take off.
+I get {dressed/dress} after breakfast. | Oblékám se po snídani. | get dressed = put on your clothes. | get dressed = obléct se.
+Can I {try/prove} these boots on? | Můžu si ty boty vyzkoušet? | try on = zkusit si. | try on = zkusit si.
+# clothes-shop-quiz | quiz | A2 | Clothes | In the clothes shop | V obchodě s oblečením | Choose the right word.
+These jeans are too small. They don’t ___. | fit | suit | match to | Tyhle džíny jsou malé. Nesedí mi. | Fit is about size. | Fit je o velikosti.
+That colour really ___ you. | suits | fits to | sits | Ta barva ti moc sluší. | Suit = it looks good on you. | Suit = sluší ti to.
+Where can I ___ this on? | try | taste | test | Kde si to můžu vyzkoušet? | try on in a shop. | try on v obchodě.
+Have you got this in a bigger ___? | size | number | measure | Máte to ve větší velikosti? | Clothes come in sizes. | U oblečení je size.
+I bought a new ___ of jeans. | pair | couple | piece | Koupil jsem si nové džíny. | a pair of jeans. | a pair of jeans.
+# clothes-morning-gap | gap | A2 | Clothes | My morning | Moje ráno | Write one word.
+I get ___ at seven and then I have breakfast. | dressed | V sedm se obléknu a pak snídám. | get dressed. | get dressed.
+It was hot, so he ___ off his jumper. | took | Bylo horko, a tak si svlékl svetr. | take off in the past: took off. | take off v minulosti: took off.
+What are you going to ___ to the party? | wear | Co si vezmeš na oslavu? | wear = have it on. | wear = mít na sobě.
+My trousers ___ wet. | are | Mám mokré kalhoty. | Trousers is plural. | Trousers je množné číslo.
+___ on your hat before you go out. | Put | Než půjdeš ven, nasaď si čepici. | put on at that moment. | put on v tu chvíli.
+# clothes-suitcase-order | order | A2 | Clothes | Packing and dressing | Balení a oblékání | Put the words in the right order.
+I am wearing my new boots. | Mám na sobě nové boty. | be wearing = now. | be wearing = právě teď.
+She put on a warm jumper. | Oblékla si teplý svetr. | put on + clothes. | put on + oblečení.
+Can I try on this jacket? | Můžu si vyzkoušet tuhle bundu? | try on + clothes. | try on + oblečení.
+These shoes don’t fit me. | Tyhle boty mi nesedí. | don’t fit = wrong size. | don’t fit = špatná velikost.
+That hat really suits you. | Ten klobouk ti moc sluší. | suit = look good on somebody. | suit = slušet.
+# clothes-fix-write | write | A2 | Clothes | Fix the sentence about clothes | Oprav větu o oblečení | One thing is wrong. Write the whole sentence correctly.
+I’m dressing a blue shirt today. | I’m wearing a blue shirt today.; I am wearing a blue shirt today. | Dnes mám na sobě modrou košili. | On your body: wear. | Na sobě: wear.
+My jeans is new. | My jeans are new. | Mám nové džíny. | Jeans is plural. | Jeans je množné číslo.
+He put off his coat and sat down. | He took off his coat and sat down. | Svlékl si kabát a sedl si. | The opposite of put on is take off. | Opak put on je take off.
+This dress suits to you. | This dress suits you. | Ty šaty ti sluší. | suit takes no to. | suit je bez to.
+I need a new trousers. | I need new trousers.; I need a new pair of trousers. | Potřebuju nové kalhoty. | No “a” before a plural word. | Před množným číslem není a.

@@ -1,0 +1,177 @@
+# tn-map-quiz | quiz | B1 | The with names | On the map | Na mapě | Choose the right words.
+We’re flying to ___ next week. | the Netherlands | Netherlands | a Netherlands | Příští týden letíme do Nizozemska. | A plural name takes the. | Jméno v množném čísle má the.
+___ is the highest Czech mountain. | Sněžka | The Sněžka | A Sněžka | Sněžka je nejvyšší česká hora. | A single mountain has no the. | Jedna hora je bez the.
+Prague lies on ___. | the Vltava | Vltava | a Vltava | Praha leží na Vltavě. | Rivers take the. | Řeky mají the.
+We skied in ___. | the Alps | Alps | an Alps | Lyžovali jsme v Alpách. | A mountain range takes the. | Pohoří má the.
+My cousin lives in ___. | northern Italy | the northern Italy | a northern Italy | Můj bratranec žije v severní Itálii. | Northern Italy has no the. | Northern Italy je bez the.
+# tn-town-circle | circle | B1 | The with names | A walk through town | Procházka městem | Tap the right words.
+We met in {Wenceslas Square/the Wenceslas Square}. | Sešli jsme se na Václavském náměstí. | Squares have no the. | Náměstí jsou bez the.
+I spent the morning in {the National Museum/National Museum}. | Dopoledne jsem strávil v Národním muzeu. | Museums take the. | Muzea mají the.
+The train leaves from {Victoria Station/the Victoria Station}. | Vlak jede z nádraží Victoria. | Stations have no the. | Nádraží jsou bez the.
+We saw {the Tower of London/Tower of London}. | Viděli jsme londýnský Tower. | Names with of take the. | Jména s of mají the.
+Our hotel is near {Charles Bridge/the Charles Bridge}. | Náš hotel je blízko Karlova mostu. | A person’s name comes first, so no the. | Na začátku je jméno osoby, proto bez the.
+# tn-people-gap | gap | B1 | The with names | People and firms | The, nebo nic? | Write the. If you need no word, write a dash (-).
+___ Mr Dvořák is waiting for you. | - | Čeká na vás pan Dvořák. | No the before a title and a name. | Před titulem a jménem the není.
+___ Horáks are coming for dinner. | The | Na večeři přijdou Horákovi. | The + surname in the plural = the family. | The + příjmení v množném čísle = celá rodina.
+She works for ___ Red Cross. | the | Pracuje pro Červený kříž. | Many organisations take the. | Mnoho organizací má the.
+My dad works at ___ Škoda. | - | Táta pracuje ve Škodovce. | Companies usually have no the. | Firmy the obvykle nemají.
+I read it in ___ Financial Times. | the | Četl jsem to ve Financial Times. | Many newspapers take the. | Mnoho novin má the.
+# tn-geo-order | order | B1 | The with names | Geography lesson | Hodina zeměpisu | Put the words in the right order.
+The Elbe flows into the North Sea. | Labe se vlévá do Severního moře. | Rivers and seas take the. | Řeky a moře mají the.
+Lake Geneva is in Switzerland. | Ženevské jezero je ve Švýcarsku. | Lake + name has no the. | Lake + jméno je bez the.
+We crossed the Sahara by jeep. | Saharu jsme přejeli džípem. | Deserts take the. | Pouště mají the.
+They live in the north of Spain. | Žijí na severu Španělska. | the north of + country. | the north of + země.
+I was born in the Czech Republic. | Narodil jsem se v České republice. | A name with republic takes the. | Jméno se slovem republic má the.
+# tn-hotel-write | write | B1 | The with names | Fix the postcard | Oprav pohlednici | One thing is wrong. Write the whole sentence correctly.
+We are in the Austria now. | We are in Austria now.; We’re in Austria now. | Teď jsme v Rakousku. | Most countries have no the. | Většina zemí je bez the.
+Yesterday we swam in Adriatic Sea. | Yesterday we swam in the Adriatic Sea. | Včera jsme plavali v Jaderském moři. | Seas take the. | Moře mají the.
+Our guide, the Mr Rossi, is great. | Our guide, Mr Rossi, is great. | Náš průvodce, pan Rossi, je skvělý. | No the before Mr. | Před Mr není the.
+Tomorrow we visit the Hyde Park. | Tomorrow we visit Hyde Park. | Zítra jdeme do Hyde Parku. | Parks have no the. | Parky jsou bez the.
+We fly home from the Vienna Airport. | We fly home from Vienna Airport. | Domů letíme z vídeňského letiště. | Airports have no the. | Letiště jsou bez the.
+# tn-quiz-dialogue | dialogue | B1 | The with names | Pub quiz | Hospodský kvíz | Complete the conversation.
+Host: Which ocean is the largest? | Který oceán je největší?
+Team: {The Pacific/Pacific}. | Tichý oceán. | Oceans take the. | Oceány mají the.
+Host: Where are {the Canary Islands/Canary Islands}? | Kde jsou Kanárské ostrovy? | Island groups take the. | Skupiny ostrovů mají the.
+Team: Near the coast of {Africa/the Africa}. | U pobřeží Afriky. | Continents have no the. | Světadíly jsou bez the.
+Host: And which city is the capital of {the USA/USA}? | A které město je hlavním městem USA? | The USA takes the. | The USA má the.
+Team: {Washington/The Washington}, of course. | Washington, samozřejmě. | Cities have no the. | Města jsou bez the.
+# sp-shop-circle | circle | B1 | To, for, so that | Why did you go there? | Proč jsi tam šel? | Tap the right words.
+I popped out {to buy/for buy} some bread. | Vyběhl jsem koupit chleba. | Before a verb use to. | Před slovesem je to.
+We stopped {for/to} a coffee. | Zastavili jsme se na kávu. | Before a noun use for. | Před podstatným jménem je for.
+Speak louder {so that/to} everyone can hear. | Mluv hlasitěji, aby všichni slyšeli. | A person and a verb need so that. | Před osobou se slovesem je so that.
+This knife is {for cutting/to cutting} bread. | Tenhle nůž je na krájení chleba. | What a thing is used for: for + -ing. | K čemu věc je: for + -ing.
+I need something {to read/for read}. | Potřebuju něco na čtení. | something + to + verb. | something + to + sloveso.
+# sp-plan-order | order | B1 | To, for, so that | Good reasons | Dobré důvody | Put the words in the right order.
+She moved to Brno to study medicine. | Přestěhovala se do Brna, aby studovala medicínu. | to + verb gives the reason. | to + sloveso říká proč.
+I wrote it down so I wouldn’t forget. | Zapsal jsem si to, abych nezapomněl. | so + person + wouldn’t. | so + osoba + wouldn’t.
+He left early so as not to miss the train. | Odešel brzy, aby nezmeškal vlak. | so as not to = aby ne. | so as not to = aby ne.
+We have a lot of work to do. | Máme hodně práce. | a lot of work + to do. | a lot of work + to do.
+They went out for a walk. | Šli ven na procházku. | for + noun. | for + podstatné jméno.
+# sp-kitchen-quiz | quiz | B1 | To, for, so that | In the kitchen | V kuchyni | Choose the right words.
+I bought this pan ___ eggs. | for frying | for fry | to frying | Tuhle pánev jsem koupil na smažení vajec. | What it is used for: for + -ing. | K čemu je: for + -ing.
+She set an alarm ___ burn the cake. | so as not to | so that not | for not to | Nastavila si budík, aby nespálila dort. | A negative reason: so as not to. | Záporný důvod: so as not to.
+Can you lay the table ___ we can eat? | so that | to | for | Můžeš prostřít, ať se můžeme najíst? | Before “we can” use so that. | Před “we can” je so that.
+He phoned ___ a table. | to book | for book | for to book | Zavolal, aby rezervoval stůl. | Why did he phone? to + verb. | Proč volal? to + sloveso.
+I’m too tired. I have no energy ___. | to cook | for cook | that cook | Jsem moc unavený. Nemám sílu vařit. | energy + to + verb. | energy + to + sloveso.
+# sp-course-dialogue | dialogue | B1 | To, for, so that | Why are you learning English? | Proč se učíš anglicky? | Complete the conversation.
+Tutor: Why are you learning English? | Proč se učíte anglicky?
+Jana: {To get/For get} a better job. | Abych získala lepší práci. | A verb after to. | Sloveso po to.
+Tutor: Do you need it {for/to} work now? | Potřebujete ji teď do práce? | work is a noun here. | Work je tady podstatné jméno.
+Jana: Yes, {to answer/for answer} e-mails. | Ano, na odpovídání na e-maily. | to + verb gives the reason. | to + sloveso říká proč.
+Tutor: We can meet online {so that/for} you don’t have to travel. | Můžeme se scházet online, abyste nemusela dojíždět. | A person and a verb need so that. | Před osobou se slovesem je so that.
+Jana: Great, I’ll need headphones {for listening/to listening}. | Skvělé, budu potřebovat sluchátka na poslech. | for + -ing: what they are for. | for + -ing: k čemu jsou.
+# nn-shop-quiz | quiz | B1 | Two nouns together | What do you call it? | Jak se tomu říká? | Choose the right words.
+A shop that sells shoes is a ___. | shoe shop | shoes shop | shop of shoe | Obchod s botami. | The first noun is singular. | První podstatné jméno je v jednotném čísle.
+A trip that takes three days is a ___. | three-day trip | three-days trip | trip three days | Třídenní výlet. | No -s before the main noun. | Před hlavním slovem bez -s.
+A glass with wine in it is a ___. | glass of wine | wine’s glass | wine of glass | Sklenka vína. | With something inside: of. | S obsahem: of.
+The room for the children is the ___. | children’s room | childrens’ room | childs’ room | Dětský pokoj. | Children takes ’s. | Children má ’s.
+The last part of the film is ___. | the end of the film | the film’s of end | the end film | Konec filmu. | A part of a thing: of. | Část věci: of.
+# nn-home-circle | circle | B1 | Two nouns together | Whose is it? | Čí to je? | Tap the right words.
+That’s {my brother’s bike/the bike of my brother}. | To je bratrovo kolo. | For people use ’s. | U lidí použij ’s.
+We slept in my {parents’/parent’s} room. Mum and Dad weren’t there. | Spali jsme v pokoji rodičů. | Two parents: s’. | Dva rodiče: s’.
+I can’t find the {kitchen table/table of kitchen}. | Nemůžu najít kuchyňský stůl. | What kind of table: noun + noun. | Jaký stůl: dvě podstatná jména za sebou.
+Have you seen {today’s/the today} menu? | Viděl jsi dnešní menu? | Time words can take ’s. | Slova o čase mohou mít ’s.
+What’s {the name of this street/this street’s of name}? | Jak se jmenuje tahle ulice? | Things usually take of. | U věcí bývá of.
+# nn-station-order | order | B1 | Two nouns together | At the station | Na nádraží | Put the words in the right order.
+I need a train ticket to Olomouc. | Potřebuju jízdenku na vlak do Olomouce. | train ticket = a kind of ticket. | train ticket = druh lístku.
+Where is the bus driver? | Kde je řidič autobusu? | The main word is last. | Hlavní slovo je poslední.
+It’s a two-hour journey. | Je to dvouhodinová cesta. | two-hour, no -s. | two-hour, bez -s.
+Eva’s suitcase is very heavy. | Evin kufr je hrozně těžký. | Person + ’s. | Osoba + ’s.
+We had a cup of coffee first. ; First we had a cup of coffee. | Nejdřív jsme si dali šálek kávy. | cup of coffee = with coffee in it. | cup of coffee = s kávou uvnitř.
+# nn-flat-gap | gap | B1 | Two nouns together | Put in the apostrophe | Doplň apostrof | Write the word in brackets with ’s or s’.
+This is ___ car. (Petr) | Petr’s | Tohle je Petrovo auto. | One person: ’s. | Jedna osoba: ’s.
+My two ___ rooms are upstairs. (sisters) | sisters’ | Pokoje mých dvou sester jsou nahoře. | A plural with -s takes only ’. | Množné číslo na -s dostane jen apostrof.
+The ___ toys are everywhere. (children) | children’s | Dětské hračky jsou všude. | A plural without -s takes ’s. | Množné číslo bez -s dostane ’s.
+We stayed at Tom and ___ house. (Eva) | Eva’s | Bydleli jsme u Toma a Evy v domě. | For two names only the last one changes. | U dvou jmen se mění jen poslední.
+I need two ___ holiday. (weeks) | weeks’ | Potřebuju dva týdny dovolené. | Two weeks’ holiday. | Two weeks’ holiday.
+# nn-party-dialogue | dialogue | B1 | Two nouns together | Planning a birthday | Plánujeme oslavu | Complete the conversation.
+Lea: It’s {Sam’s birthday/the birthday of Sam} on Friday. | V pátek má Sam narozeniny. | A person takes ’s. | Osoba má ’s.
+Kai: Let’s buy a {chocolate cake/cake of chocolate}. | Kupme čokoládový dort. | What kind of cake: noun + noun. | Jaký dort: dvě podstatná jména.
+Lea: From the shop at {the end of the street/the street’s end of}? | Z obchodu na konci ulice? | A part of a place: of. | Část místa: of.
+Kai: Yes. And we need {wine glasses/glasses of wine}, we’ve broken ours. | Ano. A potřebujeme skleničky na víno, naše jsme rozbili. | The empty glass: wine glass. | Prázdná sklenička: wine glass.
+Lea: We can use my {neighbour’s/neighbours’} table. She lives alone. | Můžeme si vzít sousedčin stůl. | One woman: ’s. | Jedna žena: ’s.
+# wo-daily-quiz | quiz | A2 | Word order | Which sentence is right? | Která věta je správně? | Choose the right sentence.
+You love a song. You say: | I like this song very much. | I like very much this song. | I very much like this song much. | Miluješ nějakou písničku. Řekneš: | Verb and object stay together. | Sloveso a předmět zůstanou spolu.
+Your friend’s German is great. You say: | She speaks German well. | She speaks well German. | She well speaks German. | Kamarádka mluví skvěle německy. Řekneš: | Well comes after the object. | Well stojí za předmětem.
+You work Monday to Friday. You say: | I go to work every day. | I go every day to work. | Every day go I to work. | Pracuješ od pondělí do pátku. Řekneš: | Place before time. | Místo před časem.
+You look out of the window and see rain. You say: | It’s raining. | Is raining. | Raining it. | Díváš se z okna a vidíš déšť. Řekneš: | English needs a subject. | Angličtina potřebuje podmět.
+Your colleague always comes on time. You say: | He is never late. | He never is late. | He is late never. | Kolega chodí vždycky včas. Řekneš: | Never comes after be. | Never stojí za be.
+# wo-week-circle | circle | A2 | Word order | My week | Můj týden | Tap the right words.
+I {always have/have always} breakfast at seven. | Vždycky snídám v sedm. | Always before the main verb. | Always před hlavním slovesem.
+We play {tennis on Sundays/on Sundays tennis}. | Tenis hrajeme v neděli. | Object first, then time. | Nejdřív předmět, potom čas.
+On Monday {I work/work I} late. | V pondělí pracuju dlouho. | The person still comes before the verb. | Osoba je pořád před slovesem.
+She {usually is/is usually} at home on Friday. | V pátek bývá doma. | Usually after be. | Usually za be.
+I have {never been/been never} to Rome. | V Římě jsem nikdy nebyl. | Never between have and the verb. | Never mezi have a slovesem.
+# wo-news-order | order | A2 | Word order | Tell me your news | Co je nového | Put the words in the right order.
+My brother bought a new car yesterday. ; Yesterday my brother bought a new car. | Můj brácha si včera koupil nové auto. | Who, verb, what, when. | Kdo, sloveso, co, kdy.
+We are going to the cinema tonight. ; Tonight we are going to the cinema. | Dnes večer jdeme do kina. | Place before time. | Místo před časem.
+She also speaks Spanish. | Mluví i španělsky. | Also before the main verb. | Also před hlavním slovesem.
+I have just finished my homework. | Zrovna jsem dodělal úkol. | just between have and the verb. | just mezi have a slovesem.
+They met at school two years ago. ; Two years ago they met at school. | Potkali se před dvěma lety ve škole. | Place, then time. | Místo a potom čas.
+# wo-school-gap | gap | A2 | Word order | The missing subject | Chybějící podmět | Write it, I, he, she, we or they.
+___ is very cold today. | It | Dnes je velká zima. | Weather needs it. | O počasí s it.
+My sister is a doctor. ___ works at night. | She | Moje sestra je lékařka. Pracuje v noci. | The verb needs a person before it. | Před slovesem musí být osoba.
+___ is late. Let’s go to bed. | It | Je pozdě. Pojďme spát. | Time needs it. | O čase s it.
+My parents are retired. ___ travel a lot. | They | Rodiče jsou v důchodu. Hodně cestují. | Parents = they. | Parents = they.
+___’s two kilometres to the station. | It | Na nádraží jsou to dva kilometry. | Distance needs it. | O vzdálenosti s it.
+# wo-chat-dialogue | dialogue | A2 | Word order | After the holiday | Po dovolené | Complete the conversation.
+Ola: Did you {enjoy your holiday/your holiday enjoy}? | Užil sis dovolenou? | Verb, then object. | Sloveso, potom předmět.
+Ben: Yes, I {liked it very much/liked very much it}. | Ano, moc se mi líbila. | The object comes before very much. | Předmět je před very much.
+Ola: Where did you {stay last week/last week stay}? | Kde jsi byl minulý týden? | Time goes to the end. | Čas patří na konec.
+Ben: We stayed {in a small hotel near the sea/near the sea in a small hotel}. | Bydleli jsme v malém hotelu u moře. | First the hotel, then where it is. | Nejdřív hotel, potom kde je.
+Ola: I {have never been/never have been} there. | Tam jsem nikdy nebyl. | have + never + been. | have + never + been.
+# wa-advice-quiz | quiz | B1 | Worth doing, afraid to do | Is it worth it? | Stojí to za to? | Choose the right words.
+The museum is small, but it’s worth ___. | visiting | to visit | visit | Muzeum je malé, ale stojí za návštěvu. | Worth + -ing. | Worth + -ing.
+There’s no point ___ now. The shop is closed. | in going | to going | for go | Nemá smysl tam teď chodit. | No point in + -ing. | No point in + -ing.
+It’s no use ___ him. He never listens. | telling | to tell | tell | Nemá cenu mu to říkat. | It’s no use + -ing. | It’s no use + -ing.
+We had trouble ___ a parking space. | finding | to find | find | Měli jsme potíže najít místo k zaparkování. | Have trouble + -ing. | Have trouble + -ing.
+The tickets cost a lot, but the show was ___. | worth it | worth of it | worthing | Lístky byly drahé, ale to představení za to stálo. | Without a verb: worth it. | Bez slovesa: worth it.
+# wa-adj-circle | circle | B1 | Worth doing, afraid to do | Easy to use | Snadno se používá | Tap the right words.
+This app is easy {to use/to use it}. | Tahle aplikace se snadno používá. | Don’t repeat the thing. | Tu věc už neopakuj.
+It was kind {of/from} you to help. | Bylo od vás hezké, že jste pomohl. | Kind of you. | Kind of you.
+I’m glad {to see/seeing to} you. | Jsem rád, že tě vidím. | glad + to. | glad + to.
+She was the last {to leave/leaving to}. | Odešla jako poslední. | the last + to. | the last + to.
+Sorry {for shouting/for shout} yesterday. | Promiň, že jsem včera křičel. | for + -ing: something you did. | for + -ing: něco, co jsi udělal.
+# wa-window-gap | gap | B1 | Worth doing, afraid to do | What did you see? | Co jsi viděl? | Write the verb in brackets: do or doing.
+I saw him ___ out of the house and drive away. (come) | come | Viděl jsem, jak vyšel z domu a odjel. | The whole action: see him do. | Celý děj: see him do.
+When I passed, I saw her ___ for the bus. (wait) | waiting | Když jsem šel kolem, viděl jsem, jak čeká na autobus. | A part in the middle: see her doing. | Část uprostřed: see her doing.
+I could smell something ___ in the kitchen. (burn) | burning | Cítil jsem, že se v kuchyni něco pálí. | After smell use -ing. | Po smell je -ing.
+We found the dog ___ on the sofa. (sleep) | sleeping | Našli jsme psa, jak spí na gauči. | After find use -ing. | Po find je -ing.
+I watched them ___ the whole match from start to finish. (play) | play | Sledoval jsem je, jak odehráli celý zápas. | From start to finish: watch them do. | Od začátku do konce: watch them do.
+# wa-busy-order | order | B1 | Worth doing, afraid to do | A busy day | Nabitý den | Put the words in the right order.
+It’s not worth waiting any longer. | Nemá cenu déle čekat. | worth + -ing. | worth + -ing.
+I spent an hour looking for my keys. | Hodinu jsem hledal klíče. | spend time + -ing. | spend time + -ing.
+She’s busy packing her bags. | Má plné ruce práce s balením. | busy + -ing. | busy + -ing.
+He is afraid to swim in the lake. | Bojí se v tom jezeře plavat. | afraid to do = you don’t want to. | afraid to do = nechceš to udělat.
+It’s nice to meet you. | Rád vás poznávám. | nice + to. | nice + to.
+# wa-fear-dialogue | dialogue | B1 | Worth doing, afraid to do | On the cliff | Na útesu | Complete the conversation.
+Mia: Aren’t you afraid {of falling/to falling}? | Nebojíš se, že spadneš? | It could happen to you: afraid of doing. | Může se ti to stát: afraid of doing.
+Leo: A bit. But the view is worth {seeing/to see}. | Trochu. Ale ten výhled stojí za to. | worth + -ing. | worth + -ing.
+Mia: I’m too scared {to look/looking to} down. | Bojím se podívat dolů. | scared + to: you don’t want to. | scared + to: nechceš to udělat.
+Leo: There’s no point in {standing/stand} here then. | Tak tu nemá smysl stát. | point in + -ing. | point in + -ing.
+Mia: True. I’d be happy {to go/going to} back. | To je fakt. Ráda se vrátím. | happy + to. | happy + to.
+# wr-evening-quiz | quiz | B1 | Would rather and prefer | A free evening | Volný večer | Choose the right words.
+I’d rather ___ at home tonight. | stay | to stay | staying | Dnes bych raději zůstal doma. | I’d rather + verb without to. | I’d rather + sloveso bez to.
+I’d prefer ___ a film. | to watch | watch | watched | Radši bych se díval na film. | I’d prefer + to. | I’d prefer + to.
+She prefers tea ___ coffee. | to | than | from | Má radši čaj než kávu. | prefer A to B. | prefer A to B.
+We’d rather walk ___ take a taxi. | than | to | as | Radši půjdeme pěšky, než abychom brali taxi. | rather … than. | rather … than.
+Are you coming? I’d ___, thanks. | rather not | not rather | rather don’t | Jdeš taky? Radši ne, díky. | I’d rather not = radši ne. | I’d rather not = radši ne.
+# wr-house-circle | circle | B1 | Would rather and prefer | House rules | Domácí pravidla | Tap the right words.
+I’d rather you {didn’t smoke/don’t smoke} here. | Byl bych radši, kdybyste tu nekouřil. | For another person use the past form. | U jiné osoby je minulý tvar.
+I’d rather you {came/will come} tomorrow. | Radši přijď zítra. | Past form, future meaning. | Minulý tvar, budoucí význam.
+I prefer {cooking to cleaning/cooking than cleaning}. | Radši vařím než uklízím. | prefer -ing to -ing. | prefer -ing to -ing.
+We’d rather not {talk/to talk} about it. | O tom bychom radši nemluvili. | rather not + verb without to. | rather not + sloveso bez to.
+Would you rather {sit/to sit} outside? | Chtěl by sis radši sednout ven? | Would you rather + verb. | Would you rather + sloveso.
+# wr-travel-order | order | B1 | Would rather and prefer | Where would you rather go? | Plány na dovolenou | Put the words in the right order.
+I’d rather go to the mountains. | Radši bych jel do hor. | I’d rather + verb. | I’d rather + sloveso.
+We prefer trains to planes. | Máme radši vlaky než letadla. | prefer A to B. | prefer A to B.
+She’d prefer to stay in a flat. | Radši by bydlela v bytě. | would prefer + to. | would prefer + to.
+I’d rather you didn’t drive. | Byl bych radši, kdybys neřídil. | rather you + past form. | rather you + minulý tvar.
+Would you rather leave early? | Chceš radši odjet brzy? | Would + person + rather. | Would + osoba + rather.
+# wr-restaurant-dialogue | dialogue | B1 | Would rather and prefer | Choosing a restaurant | Kam na jídlo | Complete the conversation.
+Ivo: Shall we get a pizza? | Dáme si pizzu?
+Kat: I’d rather {have/to have} something light. | Radši bych něco lehkého. | rather + verb without to. | rather + sloveso bez to.
+Ivo: Would you prefer {to try/try} the salad bar? | Chtěla bys radši zkusit salátový bar? | would prefer + to. | would prefer + to.
+Kat: Yes. I prefer salads {to/than} heavy food in summer. | Ano. V létě mám radši saláty než těžká jídla. | prefer … to. | prefer … to.
+Ivo: Can I invite my brother? | Můžu pozvat bráchu?
+Kat: I’d rather you {didn’t/don’t}. I want to talk. | Radši ne. Chci si popovídat. | rather you + past form. | rather you + minulý tvar.
