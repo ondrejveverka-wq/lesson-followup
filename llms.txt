@@ -11,18 +11,18 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1542 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1562 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 213 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 407 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 577 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 413 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 591 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 258 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 139 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 334 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 297 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 339 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 303 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -30,8 +30,8 @@ Good to know:
 - [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 88 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 160 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 123 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 165 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 127 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 58 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 67 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
@@ -169,6 +169,10 @@ Good to know:
 - [Phrasal verbs: on, off exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs-on-off.html): 5 exercises.
 - [Phrasal verbs: up, down exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs-up-down.html): 5 exercises.
 - [Phrasal verbs: away, back exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs-away-back.html): 5 exercises.
+- [All English tenses exercises](https://lessonfollowup.com/practice/topic-all-english-tenses.html): 5 exercises.
+- [Short forms exercises](https://lessonfollowup.com/practice/topic-short-forms.html): 5 exercises.
+- [Spelling rules exercises](https://lessonfollowup.com/practice/topic-spelling-rules.html): 5 exercises.
+- [American and British grammar exercises](https://lessonfollowup.com/practice/topic-american-and-british-grammar.html): 5 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 6 exercises.
 - [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
@@ -829,6 +833,12 @@ Good to know:
 - [On or off?](https://lessonfollowup.com/practice/e/pvof-switch-circle.html): Choose the right form, Phrasal verbs: on, off. Tap the right word.
 - [Up or down?](https://lessonfollowup.com/practice/e/pvud-move-circle.html): Choose the right form, Phrasal verbs: up, down. Tap the right word.
 - [Away or back?](https://lessonfollowup.com/practice/e/pvab-basic-circle.html): Choose the right form, Phrasal verbs: away, back. Tap the right word.
+- [Every day, or now?](https://lessonfollowup.com/practice/e/tns-now-circle.html): Choose the right form, All English tenses. Tap the right words.
+- [Make it short](https://lessonfollowup.com/practice/e/shf-write-gap.html): Gap fill, Short forms. Write the short form of the two words in brackets.
+- [It’s or its? You’re or your?](https://lessonfollowup.com/practice/e/shf-its-circle.html): Choose the right form, Short forms. Tap the right word.
+- [Short or long at the end?](https://lessonfollowup.com/practice/e/shf-end-quiz.html): Multiple choice, Short forms. Choose the right answer.
+- [Add -s, -es or -ies](https://lessonfollowup.com/practice/e/spr-s-gap.html): Gap fill, Spelling rules. Write the word with the right ending.
+- [Swimming, making, lying](https://lessonfollowup.com/practice/e/spr-ing-circle.html): Choose the right form, Spelling rules. Tap the right spelling.
 - [Hours and how long it takes](https://lessonfollowup.com/practice/e/clock-hours-quiz.html): Multiple choice, Telling the time. Choose the right answer about hours and minutes.
 - [An interview in a café](https://lessonfollowup.com/practice/e/listen-interview-a2.html): Listening, Listening: everyday situations. Nela wants a summer job in a café. The manager asks her some questions.
 - [What are you doing at the airport?](https://lessonfollowup.com/practice/e/listen-airport-a2.html): Listening, Listening: everyday situations. Two sisters talk on the phone. One of them is not where she should be.
@@ -1371,6 +1381,20 @@ Good to know:
 - [Pay me back, get back to me](https://lessonfollowup.com/practice/e/pvab-back-gap.html): Gap fill, Phrasal verbs: away, back. Write one word.
 - [Give it back! Word order](https://lessonfollowup.com/practice/e/pvab-it-order.html): Word order, Phrasal verbs: away, back. Put the words in the right order.
 - [Find and fix: away, back](https://lessonfollowup.com/practice/e/pvab-fix-write.html): Write the sentence, Phrasal verbs: away, back. One thing is wrong. Write the whole sentence correctly.
+- [Finished, or important now?](https://lessonfollowup.com/practice/e/tns-past-circle.html): Choose the right form, All English tenses. Tap the right words.
+- [Which time is it?](https://lessonfollowup.com/practice/e/tns-name-quiz.html): Multiple choice, All English tenses. What does the sentence say? Choose the right answer.
+- [Write the right form](https://lessonfollowup.com/practice/e/tns-form-gap.html): Gap fill, All English tenses. Write the verb in the right tense. Short forms are fine.
+- [Find and fix: tenses](https://lessonfollowup.com/practice/e/tns-fix-write.html): Write the sentence, All English tenses. One verb is wrong. Write the whole sentence correctly.
+- [’s and ’d: which word is it?](https://lessonfollowup.com/practice/e/shf-s-quiz.html): Multiple choice, Short forms. Which word is hidden in the short form?
+- [Find and fix: short forms](https://lessonfollowup.com/practice/e/shf-fix-write.html): Write the sentence, Short forms. One short form is wrong. Write the whole sentence correctly.
+- [Stopped, tried, played](https://lessonfollowup.com/practice/e/spr-ed-gap.html): Gap fill, Spelling rules. Write the verb with -ed.
+- [Bigger, happier, simply](https://lessonfollowup.com/practice/e/spr-adj-quiz.html): Multiple choice, Spelling rules. Choose the right spelling.
+- [Find and fix: spelling](https://lessonfollowup.com/practice/e/spr-fix-write.html): Write the sentence, Spelling rules. One word has a wrong spelling. Write the whole sentence correctly.
+- [Who says it: American or British?](https://lessonfollowup.com/practice/e/amb-which-quiz.html): Multiple choice, American and British grammar. Which sentence is typical American English?
+- [American spelling](https://lessonfollowup.com/practice/e/amb-spell-gap.html): Gap fill, American and British grammar. The word is in British spelling. Write it in American spelling.
+- [Say it the American way](https://lessonfollowup.com/practice/e/amb-say-circle.html): Choose the right form, American and British grammar. You are in New York. Tap the American form.
+- [Now say it the British way](https://lessonfollowup.com/practice/e/amb-back-gap.html): Gap fill, American and British grammar. The sentence is American. Write the missing British word or words.
+- [British letter, American words](https://lessonfollowup.com/practice/e/amb-fix-write.html): Write the sentence, American and British grammar. You are writing to a British teacher. Change the sentence to British English.
 - [Reading Part 1: notices and messages (1)](https://lessonfollowup.com/practice/e/b1x-r1-notices-1.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 1: notices and messages (2)](https://lessonfollowup.com/practice/e/b1x-r1-notices-2.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 5: a garden on the roof](https://lessonfollowup.com/practice/e/b1x-r5-garden.html): Multiple choice, B1 Preliminary: exam practice. The sentences go in text order. Choose the word that fits each gap.
