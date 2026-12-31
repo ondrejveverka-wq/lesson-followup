@@ -6995,6 +6995,703 @@ const ADD = {
    }
   ]
  },
+ "b1x-r1-notices-1": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Reading Part 1: notices and messages (1)",
+  "description": "Read the short text. Choose the sentence that means the same.",
+  "instructions": "Read the short text. Choose the sentence that means the same.",
+  "items": [
+   {
+    "q": "Notice at a sports centre: “Children under 12 may use the pool only if an adult is in the water with them.”",
+    "options": [
+     "A child of ten needs a grown-up swimming with them.",
+     "A child of ten can swim if a parent watches from the café.",
+     "Children under 12 are not allowed in the pool."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Message: “Ola, the bus for our trip now leaves at 8.15, not 8.45. Please still bring your lunch. Ms Grant”",
+    "options": [
+     "Ola has to arrive earlier than planned.",
+     "Ola does not need to bring food any more.",
+     "The trip has moved to another day."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Email: “Hi Sam, I can’t lend you my bike on Saturday after all, because my brother needs it. You can have it on Sunday if that helps.”",
+    "options": [
+     "The writer is offering a different day.",
+     "The writer is asking to borrow a bike.",
+     "The writer’s bike is broken."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sign in a library: “Books returned after closing time should go in the box by the front door.”",
+    "options": [
+     "You can give back a book when the library is shut.",
+     "You must return books before the library closes.",
+     "The box is for books you want to borrow."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Label on a jacket: “Wash separately the first time, as the colour may come out.”",
+    "options": [
+     "Do not wash it with other clothes at first.",
+     "Never wash it in water.",
+     "It should be washed by itself every time."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b1x-r1-notices-2": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Reading Part 1: notices and messages (2)",
+  "description": "Read the short text. Choose the sentence that means the same.",
+  "instructions": "Read the short text. Choose the sentence that means the same.",
+  "items": [
+   {
+    "q": "Poster: “Free entry to the museum on the first Sunday of the month. Special exhibitions still cost £4.”",
+    "options": [
+     "On that Sunday you may have to pay for some things.",
+     "Everything in the museum is free every Sunday.",
+     "You pay £4 to get into the museum on that Sunday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Text message: “Dad, training finished early. Don’t come to the field, I’m walking to Gran’s. Pick me up there at 7.”",
+    "options": [
+     "Dad should collect the writer from a different place.",
+     "Dad does not need to collect the writer at all.",
+     "Training will start later than usual."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Notice: “The lift is out of order. Visitors who cannot use the stairs should ring the bell at reception.”",
+    "options": [
+     "Staff can help people who are unable to walk up.",
+     "Everyone has to ring the bell before using the stairs.",
+     "The lift is only for visitors."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Email: “All members: if you want to come to the dinner, pay by Friday. We can’t add names later.”",
+    "options": [
+     "People who pay after Friday will miss the dinner.",
+     "The dinner is on Friday.",
+     "Members can pay on the night of the dinner."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sign in a park: “Dogs are welcome, but please keep them on a lead near the playground.”",
+    "options": [
+     "Near the playground your dog must not run free.",
+     "Dogs are not allowed anywhere in the park.",
+     "Children may not bring dogs to the park."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b1x-r5-garden": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Reading Part 5: a garden on the roof",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "items": [
+   {
+    "q": "Two years ago, the students at our school decided to ___ a garden on the roof.",
+    "options": [
+     "make",
+     "do",
+     "rise",
+     "cause"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At first the head teacher was not ___ that it was a good idea.",
+    "options": [
+     "sure",
+     "safe",
+     "exact",
+     "true"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In the end she agreed, as ___ as a teacher was always there.",
+    "options": [
+     "long",
+     "far",
+     "soon",
+     "well"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The students ___ turns to water the plants during the holidays.",
+    "options": [
+     "take",
+     "make",
+     "get",
+     "have"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Last summer they grew ___ tomatoes that they could not eat them all.",
+    "options": [
+     "so many",
+     "such",
+     "too much",
+     "enough"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Now the school kitchen ___ them to make soup.",
+    "options": [
+     "uses",
+     "spends",
+     "wears",
+     "takes up"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b1x-r6-bikes": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Reading Part 6: cycling to school",
+  "description": "Write one word in each gap. The sentences go in text order.",
+  "instructions": "Write one word in each gap. The sentences go in text order.",
+  "items": [
+   {
+    "text": "I have been cycling to school ___ I was eleven.",
+    "answer": [
+     "since"
+    ]
+   },
+   {
+    "text": "It takes me less time ___ going by bus.",
+    "answer": [
+     "than"
+    ]
+   },
+   {
+    "text": "There is only one road ___ is really busy.",
+    "answer": [
+     "that",
+     "which"
+    ]
+   },
+   {
+    "text": "My mum was worried ___ it at first.",
+    "answer": [
+     "about",
+     "by"
+    ]
+   },
+   {
+    "text": "If it rains tomorrow, I ___ take the bus instead.",
+    "answer": [
+     "will",
+     "can",
+     "may",
+     "might",
+     "shall",
+     "could",
+     "must"
+    ]
+   },
+   {
+    "text": "You should try it too, but only ___ you live close enough.",
+    "answer": [
+     "if",
+     "when"
+    ]
+   }
+  ]
+ },
+ "b1x-r6-letter": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Reading Part 6: my first week at a new club",
+  "description": "Write one word in each gap. The sentences go in text order.",
+  "instructions": "Write one word in each gap. The sentences go in text order.",
+  "items": [
+   {
+    "text": "I joined a drama club ___ month.",
+    "answer": [
+     "last",
+     "this"
+    ]
+   },
+   {
+    "text": "I was the youngest person ___ the group.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "Nobody laughed ___ me when I forgot my words.",
+    "answer": [
+     "at"
+    ]
+   },
+   {
+    "text": "The teacher is one of the kindest people I have ___ met.",
+    "answer": [
+     "ever"
+    ]
+   },
+   {
+    "text": "We are going to put ___ a play in June.",
+    "answer": [
+     "on",
+     "together"
+    ]
+   },
+   {
+    "text": "I am really looking forward ___ it.",
+    "answer": [
+     "to"
+    ]
+   }
+  ]
+ },
+ "mat-9-moving": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 9: our move to the village",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "items": [
+   {
+    "q": "My family ___ in a small village for two years now.",
+    "options": [
+     "has been living",
+     "is living",
+     "lives"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Before that we had a flat ___ the centre of a big city.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At first I was not very keen ___ the idea of moving.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My parents decided ___ an old house with a garden.",
+    "options": [
+     "to buy",
+     "buying",
+     "buy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ the house was in bad condition, they fell in love with it.",
+    "options": [
+     "Although",
+     "Despite",
+     "However"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We had to repair ___ things before winter.",
+    "options": [
+     "a lot of",
+     "much",
+     "a few of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The roof ___ by a man from the next village.",
+    "options": [
+     "was repaired",
+     "has repaired",
+     "repaired"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our neighbour, ___ garden is next to ours, gave us apple trees.",
+    "options": [
+     "whose",
+     "who",
+     "which"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Now I am used to ___ up early to catch the bus.",
+    "options": [
+     "getting",
+     "get",
+     "got"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If I had the chance to move back, I ___ here.",
+    "options": [
+     "would stay",
+     "will stay",
+     "stayed"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "mat-9-festival": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 9: a night at a music festival",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "items": [
+   {
+    "q": "Last July I went to a music festival ___ the first time.",
+    "options": [
+     "for",
+     "at",
+     "by"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "While we ___ our tent, it started to rain.",
+    "options": [
+     "were putting up",
+     "put up",
+     "have put up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We did not have ___ dry clothes left.",
+    "options": [
+     "any",
+     "some",
+     "no"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My friend said we ___ go home, but I wanted to stay.",
+    "options": [
+     "should",
+     "ought",
+     "have"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Luckily, the people in the next tent offered ___ us.",
+    "options": [
+     "to help",
+     "helping",
+     "help"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The band we wanted to see is one of the ___ in the country.",
+    "options": [
+     "best",
+     "better",
+     "most good"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We sang so loudly that I could ___ speak the next day.",
+    "options": [
+     "hardly",
+     "hard",
+     "nearly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have not been to a festival ___ then.",
+    "options": [
+     "since",
+     "for",
+     "from"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This summer we are going to take a bigger tent ___ case it rains again.",
+    "options": [
+     "in",
+     "for",
+     "by"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You should come with us if you ___ free.",
+    "options": [
+     "are",
+     "will be",
+     "would be"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "mat-10-dog": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 10: the dog on the train",
+  "description": "Write one word in the right form in each gap.",
+  "instructions": "Write one word in the right form in each gap.",
+  "items": [
+   {
+    "text": "A woman ___ was sitting opposite me had a big basket.",
+    "answer": [
+     "who",
+     "that"
+    ]
+   },
+   {
+    "text": "Suddenly the basket started ___ move.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "Everybody was looking ___ it.",
+    "answer": [
+     "at"
+    ]
+   },
+   {
+    "text": "I had never ___ such a small dog before.",
+    "answer": [
+     "seen",
+     "met"
+    ]
+   },
+   {
+    "text": "The dog did not want to stay in ___ basket.",
+    "answer": [
+     "its",
+     "the",
+     "her",
+     "his",
+     "that",
+     "this"
+    ]
+   },
+   {
+    "text": "By the time we got to Prague, it ___ sleeping on my knees.",
+    "answer": [
+     "was"
+    ]
+   }
+  ]
+ },
+ "mat-10-job": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 10: a summer job",
+  "description": "Write one word in the right form in each gap.",
+  "instructions": "Write one word in the right form in each gap.",
+  "items": [
+   {
+    "text": "Last summer I worked in an ice cream shop ___ six weeks.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "I ___ to get up at six every morning.",
+    "answer": [
+     "had",
+     "used",
+     "needed"
+    ]
+   },
+   {
+    "text": "The ice cream ___ made in a small kitchen behind the shop.",
+    "answer": [
+     "was",
+     "is",
+     "got"
+    ]
+   },
+   {
+    "text": "I was much slower ___ the others at first.",
+    "answer": [
+     "than"
+    ]
+   },
+   {
+    "text": "My boss taught me how ___ talk to angry customers.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "I have not decided yet ___ I will go back next year or not.",
+    "answer": [
+     "whether",
+     "if"
+    ]
+   }
+  ]
+ },
+ "mat-5-short": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 5: short texts",
+  "description": "Read each text and answer the question.",
+  "instructions": "Read each text and answer the question.",
+  "items": [
+   {
+    "q": "“Our café is closed on Mondays. From June we will also open late on Fridays.” When can you have dinner there in July?",
+    "options": [
+     "on Friday evening",
+     "on Monday at lunch",
+     "only on weekends",
+     "on Monday evening"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I loved the start of the book, but the last fifty pages were so slow that I nearly gave up.” How did the reader feel about the ending?",
+    "options": [
+     "bored",
+     "surprised",
+     "frightened",
+     "excited"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Tickets bought online can’t be changed, but you can give them to a friend.” What can you do if you cannot go?",
+    "options": [
+     "let someone else use the ticket",
+     "get your money back",
+     "choose another date",
+     "get a second ticket for free"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“We are looking for a volunteer to walk dogs. No experience needed, but you must be over 16.” Who can apply?",
+    "options": [
+     "a 17-year-old who has never had a dog",
+     "a 15-year-old who has two dogs",
+     "only people who have done it before",
+     "anyone who is under 16"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Sorry I missed your call. I’m on the train and the signal is bad. Text me and I’ll answer when I get in.” What does the writer want?",
+    "options": [
+     "a written message",
+     "another call right away",
+     "a lift from the station",
+     "a visit this evening"
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "beused-meaning-quiz": {
   "type": "quiz",
   "level": "B1",

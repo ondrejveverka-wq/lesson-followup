@@ -63,6 +63,7 @@
     const G = indexGloss(ex.gloss);
     const pages = ex.pages || [];
     const NAMES = new Set((ex.names || []).map(lc));
+    const X = !!ex.exam; /* exam reading task: whole text on one page, questions under it, fixed option order, no opinion */
     const czOK = !/^(C1|C2)/.test(ex.level || '');
     const unknown = new Map(); /* headword -> { head, def, ex, cz, gaveUp, ks: Set of tapped forms } */
     const markAll = () => { const on = new Set(); unknown.forEach((u) => u.ks.forEach((k) => on.add(k))); text.querySelectorAll('.sw').forEach((s) => s.classList.toggle('unk', on.has(s.dataset.k))); };
@@ -73,7 +74,7 @@
     /* ----- the reading part ----- */
     const top = el('div', 'stop');
     const pno = el('span', 'spno', '');
-    const tip = el('p', 'stip', 'Tap any word you don’t know.');
+    const tip = el('p', 'stip', X ? 'Tap a word you don’t know.' : 'Tap any word you don’t know.');
     top.append(pno, tip);
     const before = ex.before ? el('p', 'askq before', 'Before you read: ' + ex.before) : null;
     const text = el('article', 'stext');
@@ -96,6 +97,7 @@
     const paintList = () => {
       uhd.textContent = 'Words you didn’t know' + (unknown.size ? ` (${unknown.size})` : '');
       uempty.hidden = unknown.size > 0;
+      if (X) ubox.hidden = !unknown.size;
       ulist.innerHTML = '';
       unknown.forEach((u, k) => {
         const li = el('li', 'suw' + (u.gaveUp ? ' gave' : ''));
@@ -237,6 +239,7 @@
       pno.textContent = `Page ${page + 1} of ${pages.length}` + (ex.minutes && page === 0 ? ` · about ${ex.minutes} minutes` : '');
       if (before) before.hidden = page !== 0;
       prev.style.visibility = page === 0 ? 'hidden' : '';
+      if (X) { pno.style.display = nav.style.display = 'none'; return; }
       next.textContent = page < pages.length - 1 ? 'Next page →' : phase === 'read' ? 'I finished reading →' : 'Back to the questions →';
       if (phase === 'read') h.progress(page, pages.length + 1);
     };
@@ -262,8 +265,10 @@
       items.forEach((it, n) => {
         const li = el('li', 'lq');
         li.append(el('p', 'lqq', it.q));
-        const opts = el('div', 'lopts');
-        shuffle(it.options.map((o, i) => ({ o, i }))).forEach(({ o, i }) => {
+        if (it.cz && czOK) li.append(el('p', 'czline', it.cz));
+        const opts = el('div', 'lopts' + (it.options.every((o) => o.length <= 5) ? ' short' : '') + (it.options.every((o) => o.length === 1) ? ' letters' : ''));
+        const list = it.options.map((o, i) => ({ o, i }));
+        (X ? list : shuffle(list)).forEach(({ o, i }) => {
           const b = el('button', 'lopt', o); b.type = 'button'; b.dataset.i = i;
           b.onclick = () => { if (li.classList.contains('done')) return; opts.querySelectorAll('.lopt').forEach((x) => x.classList.remove('sel', 'bad')); b.classList.add('sel'); picks[n] = { i, o }; };
           opts.append(b);
@@ -275,8 +280,8 @@
       return sec;
     };
     qWrap.append(el('div', 'row sqtop'));
-    qWrap.firstChild.append(again);
-    if ((ex.items || []).length) qWrap.append(mkBlock('Did you understand the story?', 'Choose the right answer. You can go back and read the story again.', ex.items, 'story'));
+    if (!X) qWrap.firstChild.append(again);
+    if ((ex.items || []).length) qWrap.append(mkBlock(X ? 'Questions' : 'Did you understand the story?', X ? '' : 'Choose the right answer. You can go back and read the story again.', ex.items, 'story'));
     if (ex.grammar && (ex.grammar.items || []).length) qWrap.append(mkBlock(ex.grammar.title || 'Grammar check', ex.grammar.intro, ex.grammar.items, 'grammar'));
     const total = blocks.reduce((n, b) => n + b.items.length, 0);
     const out = el('p', 'hint', '');
@@ -300,13 +305,14 @@
     finB.disabled = true; finB.title = 'Check your answers first';
     fin.append(finB);
     op.append(fin);
+    if (X) { op.innerHTML = ''; op.append(fin); }
     qWrap.append(op);
     card.append(readWrap, ubox, qWrap);
 
     let checks = 0, finished = false;
     const right = () => blocks.reduce((n, b) => n + b.items.length - b.firstWrong.size, 0);
     const doneAll = () => blocks.every((b) => [...b.ol.children].every((li) => li.classList.contains('done')));
-    const ready = () => { finB.disabled = false; finB.title = ''; crow.innerHTML = ''; out.textContent = (out.textContent ? out.textContent + ' ' : '') + 'Now tell your teacher what you think, then press Finish.'; };
+    const ready = () => { finB.disabled = false; finB.title = ''; crow.innerHTML = ''; out.textContent = (out.textContent ? out.textContent + ' ' : '') + (X ? 'Now press Finish.' : 'Now tell your teacher what you think, then press Finish.'); };
     check.onclick = () => {
       let any = false;
       blocks.forEach((b) => b.items.forEach((_, n) => { if (b.picks[n] && !b.ol.children[n].classList.contains('done')) any = true; }));
@@ -323,7 +329,7 @@
       }));
       h.progress(pages.length + ok / total, pages.length + 1);
       if (doneAll()) { out.textContent = '✓ All right!'; ready(); return; }
-      out.textContent = `${ok} of ${total} right. Fix the red ones. You can read the story again.`;
+      out.textContent = `${ok} of ${total} right. Fix the red ones. ${X ? 'Look at the text again.' : 'You can read the story again.'}`;
       if (checks >= 2 && !crow.querySelector('.reveal')) {
         const rv = el('button', 'btn ghost reveal', 'Show answers'); rv.type = 'button';
         rv.onclick = () => {
@@ -353,6 +359,7 @@
     const report = () => {
       const lines = [];
       lines.push(`Words I didn't know (${unknown.size}): ${unknown.size ? wordsText() : 'none'}`);
+      if (X) return lines.join('\n');
       lines.push('', 'What I think:');
       if (!answers.some(([, ta]) => ta.value.trim())) lines.push('(nothing written)');
       answers.forEach(([q, ta], i) => { if (ta.value.trim()) lines.push(`${i + 1}. ${q}`, ta.value.trim(), ''); });
@@ -406,10 +413,10 @@
           });
           box.append(ul2);
         }
-      } else {
+      } else if (!X) {
         box.append(el('p', 'meta', 'You didn’t tap any words. Great reading!'));
       }
-      const others = Object.keys(window.EXERCISES || {}).filter((k) => window.EXERCISES[k].type === 'story' && window.EXERCISES[k] !== ex);
+      const others = Object.keys(window.EXERCISES || {}).filter((k) => window.EXERCISES[k].type === 'story' && !X && !window.EXERCISES[k].exam && window.EXERCISES[k] !== ex);
       if (others.length) {
         const k = others.find((o) => window.EXERCISES[o].level === ex.level) || others[0];
         const p = el('p', 'snext');
@@ -430,6 +437,7 @@
 
     renderPage();
     paintList();
+    if (X) { qWrap.hidden = false; op.before(ubox); }
   }
   RUNNERS.story = runStory;
 })();
