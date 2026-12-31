@@ -78,94 +78,117 @@ module.exports = {
     later: [['linking-contrast-quiz', 'linking-order'], ['linking-contrast-gap', 'linking-reason-quiz']],
   },
   'Questions': {
+    mail: true,
     after: ['question-order', 'past-questions-gap', 'listen-interview-a2'],
     later: [['mistake-11-choose', 'mistake-11-fix'], ['ps-question-gap', 'ps-question-order2']],
   },
   'Pronouns and possessives': {
+    mail: true,
     after: ['pron-quiz', 'pron-gap', 'listen-whose-bag-a1'],
     later: [['this-that-quiz', 'reflexive-quiz'], ['reflexive-gap', 'reflexive-match']],
   },
   'Word formation': {
+    mail: true,
     after: ['mistake-13-choose', 'word-formation-gap', 'listen-inventor-b1'],
     later: [['negative-prefix-quiz', 'mistake-13-fix'], ['word-formation-b2-gap', 'make-verbs-gap']],
   },
   'Phrasal verbs': {
+    mail: true,
     after: ['pv-gap', 'pv-relationships-match', 'listen-monday-b1'],
     later: [['pv-relationships-gap', 'phrasal-b2-match'], ['phrasal-b2-gap', 'b2-phrasal-quiz']],
   },
   'Idioms': {
+    mail: true,
     after: ['idioms-b2-match', 'idioms-money-time-b2', 'listen-party-b2'],
     later: [['idioms-money-time-quiz-b2', 'everyday-idioms'], ['c1-idioms', 'idioms-c1-match']],
   },
   'Question tags': {
+    mail: true,
     after: ['tags-gap', 'tags-build-order', 'listen-neighbours-b1'],
     later: [['tags-fix-write', 'ps-short-answer-gap'], ['question-tags-b2-quiz', 'tags-special-quiz']],
   },
   'Present continuous': {
+    mail: true,
     after: ['pc-now-gap', 'pc-mistakes-circle', 'listen-airport-a2'],
     later: [['ps-pc-gap', 'state-verbs-sort'], ['action-state-sort', 'future-forms-quiz-b2']],
   },
   'Reported speech': {
+    mail: true,
     after: ['rs-time-words-quiz', 'rs-gap', 'listen-gossip-b2'],
     later: [['rs-questions-order', 'rs-quiz'], ['reported-q-gap', 'b2-reported-questions']],
   },
   'Present perfect continuous': {
+    mail: true,
     after: ['ppc-evidence-quiz', 'ppc-questions-order', 'listen-delay-b1'],
     later: [['ppc-mixed-circle', 'ppc-form-write'], ['ppc-how-long-gap', 'ppc-or-simple-quiz']],
   },
   'Polite questions': {
+    mail: true,
     after: ['polite-choose-circle', 'polite-replies-quiz', 'listen-lost-tourist-b1'],
     later: [['indirect-q-order', 'mistake-12-choose'], ['indirect-fix-write', 'mistake-12-fix']],
   },
   'Verbs with -ing or to': {
+    mail: true,
     after: ['mistake-14-choose', 'ing-to-meaning-quiz', 'listen-hobby-b1'],
     later: [['mistake-14-fix', 'ing-to-b2-quiz'], ['ing-to-b2-gap', 'verb-patterns-c1-gap']],
   },
   'Collocations': {
+    mail: true,
     after: ['collocations-quiz', 'crime-gap-b2', 'listen-storm-b2'],
     later: [['collocations-c1-quiz', 'c1-collocations-match'], ['c1-verb-noun-gap', 'intensifiers-c1-quiz']],
   },
   'Inversion and cleft sentences': {
+    mail: true,
     after: ['inversion-gap-c1', 'c1-cleft-sentences', 'listen-museum-c1'],
     later: [['inversion-fix-write', 'inversion-quiz-c1'], ['inversion-hardly-quiz', 'c1-inversion']],
   },
   'Make or do': {
+    mail: true,
     after: ['make-do-phrases-quiz', 'make-do-build-order', 'listen-mess-a2'],
     later: [['make-do-work-gap', 'mistake-08-choose'], ['make-or-do', 'make-do-odd-circle']],
   },
   'Past perfect': {
+    mail: true,
     after: ['pperf-join-write', 'past-perfect-cont-quiz-b2', 'listen-brothers-b2'],
     later: [['pastperfect-gap', 'pperf-mistakes-circle'], ['pastperfect-order', 'narrative-gap-b2']],
   },
   'Relative clauses': {
+    mail: true,
     after: ['relative-quiz', 'rel-join-write', 'listen-wedding-photo-b1'],
     later: [['b2-relative-clauses', 'relative-b2-gap'], ['rel-commas-quiz', 'relative-b2-quiz']],
   },
   'So, such, too, enough': {
+    mail: true,
     after: ['so-such-gap', 'enough-order', 'listen-camping-b1'],
     later: [['so-that-gap', 'too-enough-write'], ['so-such-b2-quiz', 'so-such-mix-circle']],
   },
   'Wishes': {
+    mail: true,
     after: ['wish-past-gap', 'wish-build-order', 'listen-village-b2'],
     later: [['wish-would-quiz', 'wish-gap'], ['wish-rewrite-write', 'unreal-past-c1-quiz']],
   },
   'There is, there are': {
+    mail: true,
     after: ['there-it-circle', 'there-order', 'listen-new-flat-a2'],
     later: [['there-past-gap', 'steps-there-3'], ['there-some-any-gap', 'there-fix-write']],
   },
   'Have something done': {
+    mail: true,
     after: ['cause-who-quiz', 'cause-tenses-gap', 'listen-renovation-b1'],
     later: [['causative-b2-gap', 'cause-bad-luck-circle'], ['causative-b2-order', 'cause-rewrite-write']],
   },
   'Used to': {
+    mail: true,
     after: ['used-questions-order', 'used-now-write', 'listen-grandma-b1'],
     later: [['used-be-get-gap', 'b2-used-to-get-used-to'], ['used-to-quiz-b2', 'used-fix-write']],
   },
   'Say, tell, speak, talk': {
+    mail: true,
     after: ['say-tell-phrases-gap', 'say-tell-order-circle', 'listen-secret-recipe-b1'],
     later: [['say-tell-quiz', 'say-tell-order'], ['say-tell-fix-b1-write', 'say-tell-quiz-b2']],
   },
   'False friends': {
+    mail: true,
     after: ['ff-things-quiz', 'mistake-16-choose', 'listen-chef-b1'],
     later: [['ff-actually-order', 'mistake-16-fix'], ['ff-meaning-b2-quiz', 'ff-swap-write']],
   },
