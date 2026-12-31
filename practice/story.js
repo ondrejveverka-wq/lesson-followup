@@ -35,28 +35,15 @@
   /* words the dictionary site does not need to explain (they are in every A1 book) */
   const TINY = new Set('a an the i you he she it we they me him her us them my your his its our their and or but so if to of in on at for with from by as is am are was were be been do does did have has had not no yes this that these those there here what who when where why how'.split(' '));
   const seznam = (w) => 'https://slovnik.seznam.cz/preklad/anglicky_cesky/' + encodeURIComponent(w);
-  const dictCache = {};
-  function lookup(cands) {
-    const go = (i) => {
-      if (i >= cands.length) return Promise.resolve(null);
-      const w = cands[i];
-      if (dictCache[w] !== undefined) return dictCache[w] ? Promise.resolve(dictCache[w]) : go(i + 1);
-      return fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(w))
-        .then((r) => (r.ok ? r.json() : null))
-        .then((j) => {
-          let e = null;
-          if (Array.isArray(j)) {
-            for (const en of j) for (const m of en.meanings || []) for (const d of m.definitions || []) {
-              if (!e) e = { head: w, def: d.definition, ex: d.example || '', pos: m.partOfSpeech };
-              if (e && !e.ex && d.example && m.partOfSpeech === e.pos) e.ex = d.example;
-            }
-          }
-          dictCache[w] = e;
-          return e || go(i + 1);
-        })
-        .catch(() => { dictCache[w] = null; return go(i + 1); });
-    };
-    return go(0);
+  /* a word the story has no note for: look in the site's own word lists (practice/dict.json, made by tools/seo/build.js).
+     The outside dictionary used before was blocked by the pages' security rules, so it never answered (31 Dec 2026). */
+  let dictP = null;
+  function lookup(cands, czOK) {
+    if (!dictP) dictP = fetch('dict.json').then((r) => (r.ok ? r.json() : {})).catch(() => { dictP = null; return {}; });
+    return dictP.then((d) => {
+      const w = cands.find((c) => Object.prototype.hasOwnProperty.call(d, c) && (d[c][0] || czOK));
+      return w ? { head: d[w][3] || w, def: d[w][0], cz: d[w][1], ex: d[w][2] } : null;
+    });
   }
 
   function runStory(ex, stage, h) {
@@ -172,7 +159,7 @@
         pop.append(a, saveBtn(u0));
         return;
       }
-      pop.append(el('p', 'wpd', e.def));
+      if (e.def) pop.append(el('p', 'wpd', e.def));
       if (e.ex) { const p = el('p', 'wpx-ex'); p.append(el('span', 'wpl', 'Example: '), e.ex); pop.append(p); }
       const u = remember(span, e);
       pop.append(saveBtn(u));
@@ -203,9 +190,8 @@
       if (e || isName) { fill(span, e, isName && !e); place(span); return; }
       if (TINY.has(k)) { fill(span, { head: span.textContent.toLowerCase(), def: 'A very common little word. Read the whole sentence: what does it mean here?' }, false); place(span); return; }
       pop.innerHTML = ''; pop.append(el('p', 'wpd', 'Looking it up…')); place(span);
-      lookup(stems(k).filter((c) => /^[a-z' -]+$/.test(c))).then((d) => {
+      lookup(stems(k), czOK).then((d) => {
         if (popFor !== span) return;
-        if (d) d.head = span.textContent.toLowerCase();
         fill(span, d, false); place(span);
       });
     };
