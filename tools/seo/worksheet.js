@@ -1,5 +1,5 @@
 /* Makes the worksheet pictures for the topic pages (23 Dec 2026): node tools/seo/worksheet.js
-   Sentences come from our own gap-fill exercises, no answers on the picture. Needs Playwright. Run it by hand, the PNG is committed. */
+   Sentences come from our own gap-fill exercises, no answers on the picture; the PDF has a second page, also without answers. Needs Playwright. Run it by hand, the PNG is committed. */
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const R = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
@@ -12,8 +12,9 @@ const AUX = "(?:am|is|are|'m|’m|'s|’s|'re|’re)";
 const HAVE = "(?:have|has|'ve|’ve|'s|’s|haven't|hasn't|haven’t|hasn’t)";
 // re = what the correct answer looks like, not = words in the sentence that mean another tense
 const SETS = [
-  { slug: 'present-simple', title: 'Present simple', cz: 'Přítomný čas prostý', rule: 'I / you / we / they work. He / she / it works. Questions and negatives: do / does + the base verb.', legacy: true,
-    file: 'present-simple-worksheet-a1-a2.png', url: 'practice/topic-present-simple.html' },
+  { slug: 'present-simple', title: 'Present simple', cz: 'Přítomný čas prostý', rule: 'I / you / we / they work. He / she / it works. Questions and negatives: do / does + the base verb (Does she work here? She doesn’t work here.). Use it for habits and for what is always true.', file: 'present-simple-worksheet-a1-a2.png', url: 'practice/topic-present-simple.html',
+    fixed: { gaps: [['My brother ___ (work) in a hospital.', 'A1'], ['We ___ (not / eat) meat.', 'A1'], ['___ you ___ (speak) German?', 'A1'], ['Water ___ (boil) at 100 degrees.', 'A2'], ['She ___ (not / watch) TV in the morning.', 'A1'], ['What time ___ the shop ___ (open)?', 'A2'], ['My son ___ (go) to bed at eight.', 'A1']].map(([t, l]) => ({ t, l })),
+      choices: [['My parents ___ in a small village.', ['live', 'lives', 'living'], 'A1'], ['___ your sister like cats?', ['Does', 'Do', 'Is'], 'A1'], ['Tom ___ his grandma every Sunday.', ['visits', 'visit', 'visites'], 'A1'], ['I ___ understand this word.', ['don’t', 'doesn’t', 'am not'], 'A2'], ['He ___ late for work.', ['is never', 'never is', 'don’t is'], 'A2']].map(([t, o, l]) => ({ t, o, l, c: o[0] })) } },
   { slug: 'present-continuous', skip: /new bridge|being repaired|My car ___/i, title: 'Present continuous', cz: 'Přítomný čas průběhový', rule: 'am / is / are + verb-ing: I am working. She is working. Use it for now, around now and for arrangements.', url: 'practice/topic-present-continuous.html',
     re: new RegExp('^' + AUX + '\\s+(not\\s+)?(?!going\\b)\\w+ing\\b', 'i'), not: /\b(was|were|yesterday|last|ago|will|tomorrow|next|have|has|been|August|September|July|June|May|Saturday|Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|tonight|going to)\b/i },
   { slug: 'present-perfect', skip: /tickets ___|meeting ___|^I ___ two sisters|drive on the right|every year\. A mechanic|My dad ___|a big garden|work at weekends|my eyes|You look tired/i, title: 'Present perfect', cz: 'Předpřítomný čas', rule: 'have / has + past participle: I have seen it. She has finished. Use it for experience (ever, never), for a result now (just, already, yet) and for what still goes on (for, since).', url: 'practice/topic-present-perfect.html',
@@ -91,8 +92,8 @@ const LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const hash = (str) => [...str].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 function collect(S) {
   const B = BANDS[S.title], inB = (a) => (a || []).filter((x) => !B || B.includes(x.l));
-  if (S.fixed) S = { ...S, fixed: Object.fromEntries(Object.entries(S.fixed).map(([k, v]) => [k, inB(v)])) };
-  const r = collectAll(S), byL = (a, b) => LV.indexOf(a.l) - LV.indexOf(b.l); if (S.plus) { r.gaps = [...r.gaps, ...S.plus.gaps].sort(byL); r.choices = [...r.choices, ...S.plus.choices].sort(byL); } return { gaps: inB(r.gaps), choices: inB(r.choices) };
+  if (S.fixed && inB([...S.fixed.gaps || [], ...S.fixed.choices || [], ...S.fixed.hand || []]).length >= 8) S = { ...S, fixed: Object.fromEntries(Object.entries(S.fixed).map(([k, v]) => [k, inB(v)])) };
+  const r = collectAll(S), byL = (a, b) => LV.indexOf(a.l) - LV.indexOf(b.l); if (S.plus) { r.gaps = [...r.gaps, ...S.plus.gaps].sort(byL); r.choices = [...r.choices, ...S.plus.choices].sort(byL); } const I = { gaps: inB(r.gaps), choices: inB(r.choices) }; return I.gaps.length + I.choices.length < 8 ? r : I; /* too few of the level: the easier neighbours stay */
 }
 function collectAll(S) {
   if (S.bank) { /* one use of every answer; sentences first, then word = meaning until there are seven */
@@ -126,24 +127,36 @@ function collectAll(S) {
   const uniq = (arr) => arr.filter((x, i) => arr.findIndex((y) => y.t === x.t) === i);
   return { gaps: uniq(gaps).sort(byL), choices: uniq(choices).sort(byL) };
 }
+/* 31 Dec 2026: page 2 of the PDF: pictures from the article, C = correct the mistakes, D = own sentences. No answers (his decision, 23 Dec 2026). The picture (PNG) shows page 1 only. */
+const curl = (s) => s.replace(/'/g, '’'), INFO = {};
+{ let k; for (const l of R('tools/seo/worksheet-mistakes.txt').split('\n')) { if (!l.trim() || l[0] === '/') continue; if (l.startsWith('# ')) { k = INFO[l.slice(2)] = INFO[l.slice(2)] || { x: [], no: [] }; continue; } if (l.startsWith('! ')) { k.no.push(l.slice(2)); continue; } const [q, y] = l.split(' -> '); if (!y) throw new Error('worksheet-mistakes.txt: ' + l); k.x.push([q, y]); } }
+function article(S) { /* the pictures and the mistakes are read from the finished page, so run build.js first */
+  const h = R(S.url), clean = (t) => curl(plain(t).replace(/&amp;/g, '&').replace(/&#45;/g, '-').replace(/\s+/g, ' ').trim()), I = INFO[S.slug] || { x: [], no: [] };
+  const list = (h.match(/Common mistakes<\/h3>[\s\S]*?<ul>([\s\S]*?)<\/ul>/) || [])[1], x = [...I.x];
+  if (list) for (const m of list.matchAll(/<li>([\s\S]*?)<\/li>/g)) { const [w, r] = clean(m[1]).split(' → '); if (r && !r.startsWith('...')) x.push([w, r.replace(/ \([^)]*\)$/, '')]); }
+  for (const m of h.matchAll(/<p class="no"><span class="vh">Wrong: <\/span>([\s\S]*?)<\/p><p class="ok"><span class="vh">Right: <\/span>([\s\S]*?)<\/p>/g)) x.push([clean(m[1]), clean(m[2])]);
+  const pics = [...h.matchAll(/(<svg viewBox="0 0 340 (\d+)"[\s\S]*?<\/svg>)(?:<span class="lfcz"[^>]*>Na obrázku: ([\s\S]*?)<\/span>)?/g)].map((m) => ({ svg: m[1].replace('max-width:560px', 'max-width:none').replace('margin:14px 0 18px', 'margin:0'), h: +m[2], cz: m[3] ? clean(m[3]) : '' }));
+  pics.sort((a, b) => a.h - b.h); /* two of about the same height stand next to each other */
+  let best = pics.slice(0, 2), d = 1e9; for (let i = 0; i + 1 < pics.length; i++) if (pics[i + 1].h <= 260 && pics[i + 1].h - pics[i].h < d) { d = pics[i + 1].h - pics[i].h; best = [pics[i], pics[i + 1]]; }
+  return { x: x.filter((y) => !I.no.some((z) => y[0].startsWith(z))).slice(0, 6), pics: best };
+}
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 (async () => {
   const { chromium } = require('playwright'); const b = await chromium.launch();
   const MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'worksheets', 'manifest.json'), 'utf8')); } catch (e) { return {}; } })(); const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;
   for (const S of SETS) {
     if (ONLY && !ONLY.includes(S.slug)) continue;
-    if (S.legacy) { MAN[S.title] = { file: S.file, level: 'A1 to A2' }; continue; }
     const { gaps, choices } = collect(S);
     const spread = (arr, n) => arr.length <= n ? arr : Array.from({ length: n }, (_, i) => arr[Math.floor(i * arr.length / n)]);
     const nG = S.bank ? gaps.length : Math.min(gaps.length, choices.length ? 7 : 12), g = spread(gaps, nG), ch = spread(choices, Math.min(choices.length, 12 - g.length));
     const used = [...g, ...ch]; if (process.env.SHOW) { console.log('==', S.slug); g.forEach((x) => console.log(' G', x.l, x.t)); ch.forEach((x) => console.log(' Q', x.l, x.t, '|', x.o.join('/'), '=>', x.c)); } if (used.length < (S.bank ? 6 : 8)) { console.log('TOO FEW', S.title, used.length); continue; }
     S.levelLabel = band(used.map((x) => x.l)).join('–');
-    S.file = S.slug + '-worksheet.png'; S.level = S.levelLabel;
+    S.file = S.file || S.slug + '-worksheet.png'; S.level = S.levelLabel;
     let n = 0;
     const gapRows = g.map((x) => `<li><span class="n">${++n}</span><span>${esc(x.t).replace(/___/g, '<u></u>')}</span></li>`).join('');
     const chRows = ch.map((x) => { const o = x.o.slice(); const r = hash(x.t) % o.length; const rot = o.slice(r).concat(o.slice(0, r)); return `<li><span class="n">${++n}</span><span>${esc(x.t).replace(/___/g, '<u class="s"></u>')}<br><i>${rot.map((z) => esc(z)).join('  /  ')}</i></span></li>`; }).join('');
     const parts = (g.length ? `<h2>${ch.length ? 'A · ' : ''}${esc(S.bank ? 'Write the words from the box.' : S.gapHead || 'Write the correct form of the verb in brackets.')}</h2>${S.bank ? `<p class="bank">${g.map((x) => x.a).sort((a, b) => a.localeCompare(b, 'en')).map(esc).join(' &nbsp;·&nbsp; ')}</p>` : ''}<ol>${gapRows}</ol>` : '') + (ch.length ? `<h2 style="margin-top:22px">${g.length ? 'B · ' : ''}Circle the correct answer.</h2><ol>${chRows}</ol>` : '');
-    const html = `<!doctype html><meta charset="utf-8"><style>
+    const html = `<!doctype html><meta charset="utf-8"><style>@page{size:1240px 1754px;margin:0}
       *{box-sizing:border-box}body{margin:0;width:1240px;height:1754px;background:#FBF5E6;color:#0E1A33;font:28px/1.35 "DM Sans",Inter,Arial,sans-serif;padding:84px 96px;position:relative}
       .top{display:flex;justify-content:space-between;align-items:center;font:700 26px Georgia,serif;color:#6B4A31}.top b{color:#C9A45C;font-style:italic}
       h1{font:700 78px/1.05 Georgia,serif;margin:44px 0 6px}.cz{font:italic 34px Georgia,serif;color:#6B4A31;margin:0 0 22px}
@@ -154,7 +167,10 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
       .bank{margin:0 0 8px;font-weight:700;font-size:25px;border:2px dashed #C9A45C;border-radius:14px;padding:12px 18px}${S.bank ? 'h1{font-size:62px;margin-top:30px}li{padding:7px 0}.box{margin:14px 0 20px;padding:14px 24px}h2{margin-bottom:8px}.name{margin-bottom:18px}' : ''}
       .n{flex:none;width:44px;height:44px;border-radius:50%;background:#0E1A33;color:#F5C842;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:24px}
       u.s{width:70px}u{display:inline-block;width:190px;border-bottom:3px solid #0E1A33;text-decoration:none;margin:0 4px}
-      .foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;gap:24px;font-size:${S.url.length > 48 ? 18 : 20}px;white-space:nowrap;color:#6B4A31;border-top:2px solid #D9B968;padding-top:18px}</style>
+      .page{position:absolute;left:0;width:1240px;height:1754px;background:#FBF5E6;padding:84px 96px}.page h1{font-size:46px;margin:36px 0 22px}.page h2{margin:0 0 6px}.page h2+p{margin:0 0 10px;font:italic 24px Georgia,serif;color:#6B4A31}
+      .pics{display:flex;gap:28px;align-items:flex-start;margin:0 0 30px}.pics div{flex:1;max-width:510px}.pics p{margin:8px 4px 0;font:italic 21px/1.3 Georgia,serif;color:#6B4A31}
+      .fix li{display:block;padding:12px 0 0;border:0}.fix .q{display:flex;gap:18px;align-items:center}.line{height:46px;border-bottom:2px solid #C9A45C;margin-left:62px}.own .line{margin-left:0;height:54px}
+      .foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;gap:24px;font-size:${S.url.length > 58 ? 16 : S.url.length > 48 ? 18 : 20}px;white-space:nowrap;color:#6B4A31;border-top:2px solid #D9B968;padding-top:18px}</style>
       <div class="top"><span>Lesson <b>Follow</b> Up</span><span>Free English worksheet</span></div>
       <h1>${esc(S.title)}<span class="lv">${S.level.replace('-','–')}</span></h1><p class="cz">${esc(S.cz)}</p>
       <div class="box"><b>Remember:</b> ${esc(S.rule)}</div>
@@ -163,7 +179,19 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
       <div class="foot"><span>Practise online, free: lessonfollowup.com/${S.url}</span><span>© Ondřej Veverka</span></div>`;
     const pg = await b.newPage({ viewport: { width: 1240, height: 1754 } }); await pg.setContent(html); await pg.waitForTimeout(300);
     { /* the last sentences go when the page is too full; the box follows */ await pg.evaluate(() => { const foot = document.querySelector('.foot'), ols = () => [...document.querySelectorAll('ol')]; while (ols().at(-1).getBoundingClientRect().bottom > foot.getBoundingClientRect().top - 12) ols().at(-1).lastElementChild.remove(); }); }
-    await pg.screenshot({ path: path.join(ROOT, 'assets', 'worksheets', S.file) }); await pg.pdf({ path: path.join(ROOT, 'assets', 'worksheets', S.file.replace('.png', '.pdf')), width: '1240px', height: '1754px', printBackground: true, pageRanges: '1' }); await pg.close(); MAN[S.title] = { file: S.file, level: S.level.replace('–', ' to ') }; console.log(S.file, g.length, 'gaps', ch.length, 'choices', S.level);
+    const [kG, kC] = await pg.evaluate((two) => { const l = [...document.querySelectorAll('ol')].map((o) => o.children.length); return two ? l : [l[0], 0]; }, !!(g.length && ch.length)), A = g.length ? g.slice(0, kG) : [], B = g.length ? ch.slice(0, kC) : ch.slice(0, kG), art = article(S);
+    const foot = (k) => `<div class="foot"><span>Practise online, free: lessonfollowup.com/${S.url}</span><span>${k} / 2 &nbsp; © Ondřej Veverka</span></div>`, top = '<div class="top"><span>Lesson <b>Follow</b> Up</span><span>Free English worksheet</span></div>';
+    const X = art.x.length >= 3 ? art.x : [], c0 = A.length + B.length, D = X.length ? (A.length && B.length ? 'D' : 'C') : 'C', C = A.length && B.length ? 'C' : 'B';
+    const p2 = `<div class="page" style="top:1754px">${top}<h1>${esc(S.title)}</h1>${art.pics.length ? `<div class="pics">${art.pics.map((p) => `<div>${p.svg}${p.cz ? `<p>${esc(p.cz)}</p>` : ''}</div>`).join('')}</div>` : ''}
+      ${X.length ? `<h2>${C} · There is a mistake in each line. Write it correctly.</h2><p>V každém řádku je chyba. Napiš to správně.</p><ol class="fix">${X.map((x, i) => `<li><div class="q"><span class="n">${c0 + i + 1}</span><span>${esc(x[0])}</span></div><div class="line"></div></li>`).join('')}</ol>` : ''}
+      <div class="own"><h2 style="margin-top:34px">${D} · ${S.bank ? 'Choose words from page 1. Write your own sentences with them.' : 'Your turn. Write true sentences about your life.'}</h2><p>${S.bank ? 'Vyber si slova ze strany 1 a napiš s nimi vlastní věty.' : 'Teď ty. Napiš pravdivé věty o svém životě. '}</p></div>${foot(2)}</div>`;
+    const over = await pg.evaluate((a) => { document.body.insertAdjacentHTML('beforeend', a); const P = document.querySelector('.page'), y = (e) => e.getBoundingClientRect(), lim = y(P.querySelector('.foot')).top - 16, own = P.querySelector('.own'), full = () => y(own).bottom + 54 * 4 > lim, fix = P.querySelector('.fix');
+      while (fix && full() && fix.children.length > 4) fix.lastElementChild.remove(); for (let w = 480; full() && w >= 380; w -= 20) P.querySelectorAll('.pics div').forEach((d) => { d.style.maxWidth = w + 'px'; });
+      while (y(own).bottom + 54 < lim && own.querySelectorAll('.line').length < 12) own.insertAdjacentHTML('beforeend', '<div class="line"></div>');
+      return [own.querySelectorAll('.line').length, ...[...document.querySelectorAll('.foot')].map((f) => { let s = parseFloat(getComputedStyle(f).fontSize); while (f.scrollWidth > f.clientWidth && s > 13) f.style.fontSize = (s -= 0.5) + 'px'; return f.scrollWidth - f.clientWidth; })]; }, p2);
+    if (over[0] < 3 || over.slice(1).some((x) => x > 0)) console.log('LOOK', S.slug, JSON.stringify(over));
+    if (process.env.PNG !== '0') await pg.screenshot({ path: path.join(ROOT, 'assets', 'worksheets', S.file) });
+    await pg.pdf({ path: path.join(ROOT, 'assets', 'worksheets', S.file.replace('.png', '.pdf')), preferCSSPageSize: true, printBackground: true, pageRanges: '1-2' }); await pg.close(); MAN[S.title] = { file: S.file, level: S.level.replace('–', ' to ') }; console.log(S.file, g.length, 'gaps', ch.length, 'choices', S.level);
   }
   await b.close();
   fs.writeFileSync(path.join(ROOT, 'assets', 'worksheets', 'manifest.json'), JSON.stringify(MAN, null, 1));
