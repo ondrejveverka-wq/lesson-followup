@@ -751,7 +751,7 @@ html:not(#z):not(#z) body .rd .rdfree .lfcz{color:#14532D!important;-webkit-text
 .pth.onroad>:not(.pthmore){display:none}
 .pth.onroad{padding-top:8px}
 .rdend .rdgo{margin-top:6px}
-.gal .rdmark{position:absolute;left:8px;bottom:8px;padding:5px 9px;border-radius:999px;background:#F5C842;color:#0E1A33;font:700 12px/1.1 "DM Sans",Inter,sans-serif}
+.gal .rdmark{position:absolute;right:8px;bottom:8px;padding:5px 9px;border-radius:999px;background:#F5C842;color:#0E1A33;font:700 12px/1.1 "DM Sans",Inter,sans-serif}
 .gal .rdmark.ok{background:#1F7A4D;color:#fff}
 @media (max-width:759px){.rdstart::after{top:auto;bottom:-70px;right:-50px}}
 @media (min-width:760px){.rdtwo{grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:28px}.rdlive{padding:20px 24px 24px}.rdcard h3{font-size:24px}}

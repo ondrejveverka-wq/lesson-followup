@@ -3,7 +3,7 @@
    Scripts, styles, icons and fonts whose address carries ?v=: network first (the browser's own 10-minute cache still applies); a copy is kept and used only when the network is slow (3 s) or offline.
    A page that was opened before opens again without internet (its last copy, only when the network fails); a page never opened shows a short "you are offline" page.
    Audio, the teacher server and everything else go straight to the network. CACHE is renamed by tools/stamp.js whenever a script or style changes; that throws the old copies away. */
-var CACHE = 'lf-4fe1c57b';
+var CACHE = 'lf-ca1c15ae';
 var OFFLINE = '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>You are offline</title><body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#E7EFFD;color:#0E1A33;font:17px/1.5 system-ui,sans-serif;text-align:center"><div style="padding:24px;max-width:420px"><h1 style="font:700 28px Georgia,serif">You are offline</h1><p>Exercises you have already opened on this device still work. For a new one, connect to the internet.</p><p lang="cs" style="opacity:.8">Jsi bez internetu. Cvičení, která jsi tu už otevřel/a, fungují dál. Pro nové se připoj.</p><p><a href="" style="display:inline-block;background:#0E1A33;color:#F5C842;padding:12px 24px;border-radius:12px;text-decoration:none;font-weight:700">Try again</a></p></div>';
 self.addEventListener('install', function () { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
