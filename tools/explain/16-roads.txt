@@ -2824,6 +2824,161 @@ cae-word-formation-dialogue|d6|A noun after a. Many short adjectives take -ness.
 cae-word-formation-dialogue|d7|From the verb to the adjective in -able, and from there to a noun in -ability.|Ze slovesa přídavné jméno na -able a z něj podstatné na -ability.
 cae-word-formation-dialogue|d8|An irregular noun with one o.|Nepravidelné podstatné jméno s jedním o.
 cae-word-formation-dialogue|d9|An adverb for the whole sentence, with un- at the start and -edly at the end.|Příslovce k celé větě, na začátku un- a na konci -edly.
+doc-who-quiz|0|A nurse cares for patients.|Nurse se stará o pacienty.
+doc-who-quiz|1|A pharmacist works in a chemist’s.|Pharmacist pracuje v lékárně.
+doc-who-quiz|2|A surgeon operates.|Surgeon operuje.
+doc-who-quiz|3|patient = the person who is treated.|patient = léčený člověk.
+doc-who-quiz|4|A dentist looks after teeth.|Dentist se stará o zuby.
+doc-advice-circle|0|should + verb without to.|should + sloveso bez to.
+doc-advice-circle|1|take a tablet.|take a tablet.
+doc-advice-circle|2|mustn’t + verb.|mustn’t + sloveso.
+doc-advice-circle|3|plenty of + water.|plenty of + voda.
+doc-advice-circle|4|feel better.|feel better.
+doc-appoint-dialogue|d0|make an appointment.|make an appointment.
+doc-appoint-dialogue|d1|urgent = it cannot wait.|urgent = nepočká to.
+doc-appoint-dialogue|d2|for + a length of time.|for + délka času.
+doc-appoint-dialogue|d3|have a temperature.|have a temperature.
+doc-appoint-dialogue|d4|my chest hurts.|my chest hurts.
+doc-symptom-write|0|a pain in + part of the body.|a pain in + část těla.
+doc-symptom-write|1|since needs the present perfect.|since vyžaduje předpřítomný čas.
+doc-symptom-write|2|feel takes no myself.|po feel se myself neříká.
+doc-symptom-write|3|the patient has an operation.|pacient: have an operation.
+doc-symptom-write|4|allergic to.|allergic to.
+cty-language-quiz|0|Austria has no language called Austrian.|Jazyk „rakouština“ se neříká.
+cty-language-quiz|1|Brazil’s language is Portuguese.|V Brazílii se mluví portugalsky.
+cty-language-quiz|2|Mexicans speak Spanish.|Mexičané mluví španělsky.
+cty-language-quiz|3|Dutch is the language.|Dutch je ten jazyk.
+cty-language-quiz|4|there are + plural.|there are + množné číslo.
+cty-people-gap|0|France, French.|France, French.
+cty-people-gap|1|Japan, Japanese.|Japan, Japanese.
+cty-people-gap|2|Poland, Polish.|Poland, Polish.
+cty-people-gap|3|Greece, Greek.|Greece, Greek.
+cty-people-gap|4|Czech, with a capital C.|Czech s velkým C.
+cty-capital-circle|0|languages take a capital letter.|jazyky se píšou s velkým písmenem.
+cty-capital-circle|1|the USA.|před USA je the.
+cty-capital-circle|2|no the before Spain.|před Spain není the.
+cty-capital-circle|3|a plural name: the.|množné jméno: the.
+cty-capital-circle|4|the + nationality = the people.|the + národnost = lidé.
+cty-meet-dialogue|d0|Where are you from?|Where are you from?
+cty-meet-dialogue|d1|the country is Czechia.|země je Czechia.
+cty-meet-dialogue|d2|the person is Czech.|člověk je Czech.
+cty-meet-dialogue|d3|what nationality are you?|what nationality are you?
+cty-meet-dialogue|d4|Sweden, Swedish.|Sweden, Swedish.
+cty-fix-write|0|the person is German.|člověk je German.
+cty-fix-write|1|capital I.|velké I.
+cty-fix-write|2|come from.|come from.
+cty-fix-write|3|no a before English alone.|před samotným English není a.
+cty-fix-write|4|the capital of.|the capital of.
+htl-book-dialogue|d0|book a room.|book a room.
+htl-book-dialogue|d1|how many + plural.|how many + množné číslo.
+htl-book-dialogue|d2|a double room.|a double room.
+htl-book-dialogue|d3|included in the price.|included in the price.
+htl-book-dialogue|d4|check-out = leaving the hotel.|check-out = odhlášení.
+htl-words-quiz|0|a key card.|a key card.
+htl-words-quiz|1|a lift goes up and down.|lift jezdí nahoru a dolů.
+htl-words-quiz|2|wake somebody.|wake somebody.
+htl-words-quiz|3|floor = storey.|floor = patro.
+htl-words-quiz|4|make a complaint.|make a complaint.
+htl-polite-order|0|Could we have…?|Could we have…?
+htl-polite-order|1|Is there a…?|Is there a…?
+htl-polite-order|2|Can I + verb.|Can I + sloveso.
+htl-polite-order|3|is served = passive.|is served = trpný rod.
+htl-polite-order|4|does not + verb.|does not + sloveso.
+htl-problem-gap|0|too = more than is good.|too = víc, než je dobré.
+htl-problem-gap|1|adjective + enough.|přídavné jméno + enough.
+htl-problem-gap|2|enough + noun.|enough + jméno.
+htl-problem-gap|3|too small.|too small.
+htl-problem-gap|4|too + adjective.|too + přídavné jméno.
+htl-fix-write|0|for + length of time.|for + délka.
+htl-fix-write|1|in the name of, or under the name.|in the name of nebo under the name.
+htl-fix-write|2|the giver lends.|kdo dává, lend.
+htl-fix-write|3|information has no plural.|information nemá množné číslo.
+htl-fix-write|4|arrive at.|arrive at.
+dip-soften-order|0|I wonder whether we might… is very soft.|I wonder whether we might… je velmi jemné.
+dip-soften-order|1|not entirely softens “wrong”.|not entirely zmírňuje.
+dip-soften-order|2|were hoping = a gentle wish.|were hoping je jemné přání.
+dip-soften-order|3|Would it be possible to…?|Would it be possible to…?
+dip-soften-order|4|agree first, then disagree.|nejdřív uznat, pak nesouhlasit.
+dip-refuse-write|0|I’m afraid softens a refusal.|I’m afraid zmírňuje odmítnutí.
+dip-refuse-write|1|talk about the thing, not the person.|mluvte o věci, ne o člověku.
+dip-refuse-write|2|reservations = polite doubts.|reservations jsou zdvořilé pochybnosti.
+dip-refuse-write|3|I’d be grateful if you could.|I’d be grateful if you could.
+dip-refuse-write|4|I’m not sure I’d agree.|I’m not sure I’d agree.
+dip-meaning-circle|0|a polite way not to promise.|zdvořile nic neslibuje.
+dip-meaning-circle|1|With respect warns of a no.|With respect ohlašuje nesouhlas.
+dip-meaning-circle|2|understatement.|zlehčování.
+dip-meaning-circle|3|park an idea = delay it.|park an idea = odložit.
+dip-meaning-circle|4|a face-saving way to object.|námitka, která nikoho neshodí.
+dip-meeting-gap|0|come in = join the talk.|come in = vstoupit do řeči.
+dip-meeting-gap|1|return to a point.|return to a point.
+dip-meeting-gap|2|having said that = but.|having said that = ale.
+dip-meeting-gap|3|move on.|move on.
+dip-meeting-gap|4|agree to differ.|agree to differ.
+smt-open-quiz|0|is → isn’t it.|is → isn’t it.
+smt-open-quiz|1|we’ve met.|we’ve met.
+smt-open-quiz|2|a journey = one trip.|journey = jedna cesta.
+smt-open-quiz|3|How do you know…?|How do you know…?
+smt-open-quiz|4|your first time.|your first time.
+smt-keep-circle|0|repeat the helping verb.|zopakuj pomocné sloveso.
+smt-keep-circle|1|love → Do you?|love → Do you?
+smt-keep-circle|2|How + adjective!|How + přídavné jméno!
+smt-keep-circle|3|What a shame.|What a shame.
+smt-keep-circle|4|That sounds + adjective.|That sounds + přídavné jméno.
+smt-finish-order|0|a polite way to stop.|zdvořilé ukončení.
+smt-finish-order|1|It was great + -ing.|It was great + -ing.
+smt-finish-order|2|I must be going.|I must be going.
+smt-finish-order|3|catch up = talk about news.|catch up = probrat novinky.
+smt-finish-order|4|say hello to… from me.|say hello to… from me.
+smt-question-gap|0|What do you do…?|What do you do…?
+smt-question-gap|1|been to.|been to.
+smt-question-gap|2|How about you?|How about you?
+smt-question-gap|3|What was it like?|What was it like?
+smt-question-gap|4|have been working.|have been working.
+smt-party-dialogue|d0|music → isn’t it.|music → isn’t it.
+smt-party-dialogue|d1|a friend of Sam’s.|a friend of Sam’s.
+smt-party-dialogue|d2|a lasting job: present simple.|trvalá práce: přítomný prostý.
+smt-party-dialogue|d3|a drink.|a drink.
+smt-party-dialogue|d4|kind of you.|kind of you.
+smt-safe-quiz|0|Money and age are private.|Peníze a věk jsou soukromé.
+smt-safe-quiz|1|keep it light.|jen zlehka.
+smt-safe-quiz|2|have a good time.|have a good time.
+smt-safe-quiz|3|Sorry + could you…?|Sorry + could you…?
+smt-safe-quiz|4|settle in = get used to a new place.|settle in = zabydlet se.
+smt-fix-write|0|a plan: present continuous.|plán: přítomný průběhový.
+smt-fix-write|1|have been + for.|have been + for.
+smt-fix-write|2|no too much here.|too much sem nepatří.
+smt-fix-write|3|What does… mean?|What does… mean?
+smt-fix-write|4|a chat = a friendly talk.|chat = přátelský rozhovor.
+c1s-agree-quiz|0|Where do you stand = what do you think.|Where do you stand = co si myslíš.
+c1s-agree-quiz|1|Adding to that.|Adding to that.
+c1s-agree-quiz|2|see it differently.|see it differently.
+c1s-agree-quiz|3|move on.|move on.
+c1s-agree-quiz|4|let me + verb.|let me + sloveso.
+c1s-signpost-order|0|To start with opens.|To start with otvírá.
+c1s-signpost-order|1|Having said that = but.|Having said that = ale.
+c1s-signpost-order|2|What… is… stresses one thing.|What… is… zdůrazňuje.
+c1s-signpost-order|3|As far as… goes.|As far as… goes.
+c1s-signpost-order|4|All things considered closes.|All things considered uzavírá.
+c1s-fix-write|0|on the other hand.|on the other hand.
+c1s-fix-write|1|agree is a verb.|agree je sloveso.
+c1s-fix-write|2|despite without of.|despite bez of.
+c1s-fix-write|3|depend on.|depend on.
+c1s-fix-write|4|let me + verb.|let me + sloveso.
+c1s-talk-dialogue|d0|kick off = start.|kick off = začít.
+c1s-talk-dialogue|d1|what strikes you first.|what strikes you first.
+c1s-talk-dialogue|d2|go along with = agree.|go along with = souhlasit.
+c1s-talk-dialogue|d3|up to a point.|up to a point.
+c1s-talk-dialogue|d4|Fair enough.|Fair enough.
+c1s-rephrase-circle|0|a kind of.|a kind of.
+c1s-rephrase-circle|1|try to say.|try to say.
+c1s-rephrase-circle|2|put it another way.|put it another way.
+c1s-rephrase-circle|3|used for + -ing.|used for + -ing.
+c1s-rephrase-circle|4|in other words.|in other words.
+c1s-contrast-gap|0|whereas compares.|whereas porovnává.
+c1s-contrast-gap|1|face a deadline.|face a deadline.
+c1s-contrast-gap|2|in contrast, or by contrast.|in contrast nebo by contrast.
+c1s-contrast-gap|3|far more / far less.|far more nebo far less.
+c1s-contrast-gap|4|could well be.|could well be.
 clock-read-quiz|0|A quarter past three is 15 minutes after 3:00.|Quarter past three je 15 minut po třetí, česky čtvrt na čtyři.
 clock-read-quiz|1|Half past seven is 30 minutes after 7:00.|Half past seven je půl osmé, ne půl sedmé.
 clock-read-quiz|2|To means before the next hour: 15 minutes before 6:00.|To znamená do další hodiny: 15 minut před šestou.
