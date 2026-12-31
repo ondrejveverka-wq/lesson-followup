@@ -1,0 +1,90 @@
+# pcs-state-circle | circle | B1 | Present continuous | An action, or just true? | Děj, nebo stav? | Tap the right words.
+I {don’t understand/’m not understanding} this question. | Téhle otázce nerozumím. | Understand is not an action: no -ing. | Understand není děj: bez -ing.
+Wait, please. I {’m looking/look} for my keys. | Počkej prosím. Hledám klíče. | Look for is an action and it is happening now. | Look for je děj a děje se teď.
+Whose is this umbrella? It {belongs/is belonging} to Mrs Novak. | Čí je ten deštník? Patří paní Novákové. | Belong is just true: no -ing. | Belong je stav: bez -ing.
+What {are you thinking/do you think} about? You’re so quiet. | O čem přemýšlíš? Jsi tak potichu. | You are busy with it in your head now: -ing is right. | Teď tím máš plnou hlavu: -ing je správně.
+What {do you think/are you thinking} of my new haircut? | Co říkáš na můj nový účes? | You ask for an opinion: simple. | Ptáš se na názor: prostý čas.
+I {want/’m wanting} something cold to drink. | Chci něco studeného k pití. | Want has no -ing, even when you mean now. | Want je bez -ing, i když myslíš teď.
+What {does this word mean/is this word meaning}? | Co znamená tohle slovo? | Mean is not an action: do or does in the question. | Mean není děj: v otázce do nebo does.
+Mmm, this soup {tastes/is tasting} great. | Mňam, tahle polévka chutná skvěle. | Taste says how something is: simple. | Taste říká, jaké něco je: prostý čas.
+# pcs-being-quiz | quiz | B1 | Present continuous | Is, or is being? | Is, nebo is being? | Choose the right words.
+Why ___ so silly today? Stop it! | are you being | are you | do you be | Proč dneska tak blbneš? Nech toho! | It is behaviour, today only. | Je to chování, jen dneska.
+My grandma ___ 80 years old. | is | is being | is been | Mojí babičce je 80 let. | Age is not behaviour: no being. | Věk není chování: bez being.
+Tom usually shouts, but today he ___ very quiet. | is being | is been | be | Tom obvykle křičí, ale dneska je moc tichý. | He is behaving in a different way today. | Dneska se chová jinak než obvykle.
+I can’t come to work. I ___ ill. | am | am being | do be | Nemůžu přijít do práce. Jsem nemocný. | You don’t choose to be ill: no being. | Nemoc si nevybíráš: bez being.
+Be careful with the baby! — Don’t worry, I ___ careful. | ’m being | ’m been | be | Buď s tím miminkem opatrný! — Neboj, dávám pozor. | He is acting carefully right now. | Právě teď se chová opatrně.
+___ you tired? | Are | Are you being | Do | Jsi unavený? | Tired is not behaviour: are you tired. | Unavený není chování: are you tired.
+The children ___ so good today. They’re usually very loud. | are being | are been | be | Děti jsou dneska tak hodné. Obvykle hrozně křičí. | Good behaviour today, not always. | Dneska se chovají hezky, vždycky ne.
+# ppx-time-quiz | quiz | B1 | Present perfect | Until now: today, so far, the first time | Až do teď: today, so far, the first time | Choose the right words.
+This is the first time I ___ sushi. | have eaten | eat | have eat | Jím suši poprvé. | After “this is the first time”: have + third form. | Po this is the first time: have + třetí tvar.
+I ___ any coffee today. I need one! | haven’t had | didn’t have had | don’t have had | Dneska jsem ještě neměl kávu. Potřebuju ji! | Today is not over: haven’t had. | Dnešek neskončil: haven’t had.
+That’s the third time he ___ this week. | has called | calls | have called | Tenhle týden volá už potřetí. | “The third time” counts until now: has called. | Počítáš až do teď: has called.
+How many pages have you read ___? | so far | last night | yesterday | Kolik stránek jsi zatím přečetl? | Have read needs a time that goes on until now. | Have read potřebuje čas, který trvá až do teď.
+It’s the best film I ___. | have ever seen | ever see | am ever seeing | Je to nejlepší film, jaký jsem kdy viděl. | The best … until now: have ever seen. | Nejlepší až do teď: have ever seen.
+We ___ in this house all our lives. | have lived | have lived for | live since | V tomhle domě bydlíme celý život. | Before all there is no for. | Před all není for.
+It ___ every day since we arrived. | has rained | rains | is raining | Od našeho příjezdu prší každý den. | From that day until now: has rained. | Od toho dne až do teď: has rained.
+I haven’t seen my cousin ___ ten years. | for | since | ago | Svého bratrance jsem neviděl deset let. | Ten years is how long: for. | Deset let je délka: for.
+# ppx-since-write | write | B1 | Present perfect | Say it another way: for, since, ago | Řekni to jinak: for, since, ago | Write one new sentence. Begin with the words in brackets.
+We met in 2020. (We have known …) | We have known each other since 2020. | Známe se od roku 2020. | 2020 is the starting point: since. | Rok 2020 je začátek: since.
+I last saw him two years ago. (I haven’t …) | I haven’t seen him for two years.; I haven’t seen him in two years. | Neviděl jsem ho dva roky. | Two years is how long: for (or in after a negative). | Dva roky je délka: for (po záporu i in).
+She started this job in May. (She has had …) | She has had this job since May. | Tuhle práci má od května. | May is the starting point: since. | Květen je začátek: since.
+He has never flown before. (It’s the first time …) | It’s the first time he has flown.; It’s the first time he’s flown.; It’s the first time he has ever flown.; It’s the first time he’s ever flown. | Letí poprvé. | After “it’s the first time”: has flown. | Po it’s the first time: has flown.
+I haven’t eaten meat for a year. (It’s a year …) | It’s a year since I ate meat.; It’s a year since I last ate meat. | Je to rok, co jsem jedl maso. | It’s … since + past simple. | It’s … since + minulý čas prostý.
+# fut-was-going-gap | gap | B1 | Future forms | Plans that changed | Plány, které nevyšly | Write was or were going to with the verb. For example: was going to call.
+I ___ (cook), but there was no food at home. | was going to cook | Chtěl jsem vařit, ale doma nebylo nic k jídlu. | I + was going to + verb. | I + was going to + sloveso.
+We ___ (go) by car, but it didn’t start. | were going to go | Chtěli jsme jet autem, ale nenastartovalo. | We + were going to + verb. | We + were going to + sloveso.
+She ___ (study) medicine, but then she changed her mind. | was going to study | Chtěla studovat medicínu, ale pak si to rozmyslela. | It was her plan, but it didn’t happen. | Byl to její plán, ale nestalo se to.
+Sorry, ___ (you / say) something? | were you going to say | Promiň, chtěl jsi něco říct? | In a question were goes first: were you going to say. | V otázce je were první: were you going to say.
+I ___ (not / tell) you, but Eva said I should. | wasn’t going to tell; was not going to tell | Nechtěl jsem ti to říct, ale Eva řekla, že mám. | The negative is wasn’t going to. | Zápor je wasn’t going to.
+I thought it ___ (rain), so I took my coat. It was sunny all day! | was going to rain | Myslel jsem, že bude pršet, tak jsem si vzal kabát. Celý den bylo slunečno! | It works for things too: it was going to rain. | Jde to i o věcech: it was going to rain.
+# fut-shall-quiz | quiz | B1 | Future forms | Will, shall or the present? | Will, shall, nebo přítomný čas? | Choose the right words.
+That bag looks heavy. ___ I carry it for you? | Shall | Will | Do | Ta taška vypadá těžce. Mám ti ji vzít? | You offer help: Shall I…? | Nabízíš pomoc: Shall I…?
+It’s late. ___ we take a taxi? | Shall | Will | Are | Je pozdě. Vezmeme si taxi? | A suggestion: Shall we…? | Návrh: Shall we…?
+What ___ I say to him? I have no idea. | shall | am | do | Co mu mám říct? Nemám tušení. | You ask for advice: What shall I…? | Prosíš o radu: What shall I…?
+I hope you ___ better soon. | feel | will to feel | are feel | Doufám, že ti brzy bude líp. | After I hope usually the present. | Po I hope obvykle přítomný čas.
+Don’t call Jana now. She ___ asleep. | ’ll be | shall be | will | Teď Janě nevolej. Určitě už spí. | Will can be a guess about now. | Will může být odhad o přítomnosti.
+I ___ the bus will be on time. | don’t think | think not | not think | Myslím, že autobus nepojede včas. | The “no” goes to think: I don’t think … will. | Zápor je u think: I don’t think … will.
+They ___ win. They’re not good enough. | probably won’t | won’t to | will not to | Asi nevyhrají. Nejsou dost dobří. | Probably goes before won’t. | Probably stojí před won’t.
+He ___ be angry when he sees this. | will | shall | is | Bude naštvaný, až tohle uvidí. | With he, she, they the future is will, not shall. | S he, she, they je v budoucnosti will, ne shall.
+# fut-when-circle | circle | B1 | Future forms | When, if, until | When, if, until | Tap the right words.
+I’ll call you when I {get/will get} home. | Zavolám ti, až přijdu domů. | After when there is no will. | Po when není will.
+Wait here until I {come/will come} back. | Počkej tady, dokud se nevrátím. | After until there is no will. | Po until není will.
+You can watch TV when you {’ve finished/will finish} your homework. | Můžeš se dívat na televizi, až budeš mít hotové úkoly. | The homework is finished first: have + third form. | Úkoly budou hotové dřív: have + třetí tvar.
+{If/When} it rains tomorrow, we’ll stay at home. | Jestli bude zítra pršet, zůstaneme doma. | Maybe it will rain, maybe not: if. | Možná bude, možná ne: if.
+{When/If} I wake up tomorrow, I’ll make breakfast. | Až se zítra vzbudím, udělám snídani. | You will wake up for sure: when. | Určitě se vzbudíš: when.
+We’ll leave as soon as Petr {arrives/will arrive}. | Odjedeme, jakmile přijede Petr. | After as soon as there is no will. | Po as soon as není will.
+When I {see/’ve seen} her, I’ll say hello from you. | Až ji uvidím, pozdravím ji od tebe. | The two things happen together: present simple. | Obě věci se stanou zároveň: přítomný čas prostý.
+What will you do while I {’m/’ll be} away? | Co budeš dělat, když budu pryč? | After while there is no will. | Po while není will.
+# mod-neednt-circle | circle | B1 | Modal verbs | Mustn’t or needn’t? | Mustn’t, nebo needn’t? | Tap the right words.
+You {needn’t/mustn’t} hurry. We have an hour. | Nemusíš spěchat. Máme hodinu. | It isn’t necessary: needn’t. | Není to nutné: needn’t.
+You {mustn’t/needn’t} touch that. It’s very hot! | Na to nesmíš sahat. Je to hrozně horké! | Don’t do it: mustn’t. | Nedělej to: mustn’t.
+You don’t need {to bring/bring} anything. | Nemusíš nic nosit. | After don’t need there is to. | Po don’t need je to.
+She needn’t {come/to come} if she’s tired. | Nemusí chodit, jestli je unavená. | After needn’t there is no to. | Po needn’t není to.
+{Do I need/Need I to} to pay now? | Musím platit hned? | The question with need to has do. | Otázka s need to má do.
+You {mustn’t/don’t need to} drive after a beer. | Po pivu nesmíš řídit. | It is not allowed: mustn’t. | Je to zakázané: mustn’t.
+We {don’t need to/mustn’t} buy bread. There’s enough at home. | Nemusíme kupovat chleba. Doma je ho dost. | It isn’t necessary: don’t need to. | Není to nutné: don’t need to.
+# mod-neednt-have-quiz | quiz | B2 | Modal verbs | Did they do it? | Udělali to? | What does the sentence tell you?
+I needn’t have bought milk. | I bought milk, but it wasn’t necessary. | I didn’t buy any milk. | I must buy milk later. | Nemusel jsem kupovat mléko. | Needn’t have + third form: I did it, for nothing. | Needn’t have + třetí tvar: udělal jsem to zbytečně.
+We didn’t need to wait, so we went straight in. | We didn’t wait. | We waited for nothing. | We weren’t allowed to wait. | Nemuseli jsme čekat, tak jsme šli rovnou dovnitř. | “So we went straight in” tells you that they didn’t wait. | „Tak jsme šli rovnou dovnitř“ říká, že nečekali.
+You needn’t have worried. | You worried, but everything was fine. | You didn’t worry. | You must not worry. | Nemusel sis dělat starosti. | Needn’t have: it happened, but there was no reason. | Needn’t have: stalo se to, ale nebyl důvod.
+She didn’t need to work that summer. | It wasn’t necessary. We don’t know if she worked. | She worked, and it was a mistake. | She was not allowed to work. | To léto nemusela pracovat. | Didn’t need to says only that it wasn’t necessary. | Didn’t need to říká jen to, že to nebylo nutné.
+He needn’t have got up at five. | He got up at five. | He slept until nine. | He has to get up at five. | Nemusel vstávat v pět. | He did it, but it wasn’t necessary. | Udělal to, ale nebylo to nutné.
+You needn’t come tomorrow. | It isn’t necessary to come. | Don’t come! It’s not allowed. | You came, but for nothing. | Zítra nemusíš chodit. | Needn’t + verb: not necessary. | Needn’t + sloveso: není to nutné.
+# pas-be-been-circle | circle | B2 | Passive voice | Be, been or being? | Be, been, nebo being? | Tap the right word.
+The match has {been/being} cancelled. | Zápas byl zrušen. | After has: been. | Po has: been.
+You can’t use the lift. It’s {being/been} repaired. | Výtah nemůžeš použít. Zrovna se opravuje. | It is happening now, after is: being. | Děje se to teď, po is: being.
+This letter must {be/been} sent today. | Tenhle dopis se musí poslat dneska. | After must: be. | Po must: be.
+We waited outside while our room was {being/been} cleaned. | Čekali jsme venku, zatímco se náš pokoj uklízel. | It was in progress, after was: being. | Zrovna to probíhalo, po was: being.
+The keys might have {been/be} stolen. | Klíče možná někdo ukradl. | After might have: been. | Po might have: been.
+A new school is going to {be/being} built here. | Bude se tady stavět nová škola. | After going to: be. | Po going to: be.
+Has the winner {been/being} announced yet? | Už vyhlásili vítěze? | Has … been + third form. | Has … been + třetí tvar.
+I don’t want to {be/been} woken up before ten. | Nechci, aby mě někdo budil před desátou. | After want to: be. | Po want to: be.
+# pas-two-objects-quiz | quiz | B2 | Passive voice | I was given, being told, got hurt | I was given, being told, got hurt | Choose the right words.
+My sister ___ a job in Vienna last week. | was offered | offered | was offering | Mojí sestře minulý týden nabídli práci ve Vídni. | Somebody offered it to her: she was offered. | Někdo jí ji nabídl: she was offered.
+We ___ three different rooms, and we took the last one. | were shown | showed | were showing | Ukázali nám tři různé pokoje a vzali jsme si ten poslední. | Somebody showed them to us: we were shown. | Někdo nám je ukázal: we were shown.
+This ring was given ___ by my grandmother. | to me | me | for me | Tenhle prsten mi dala babička. | When the thing is first, the person needs to. | Když je první věc, osoba potřebuje to.
+I hate ___ what to do. | being told | telling | been told | Nesnáším, když mi někdo říká, co mám dělat. | After hate: being + third form. | Po hate: being + třetí tvar.
+There was an accident, but luckily nobody ___ hurt. | got | has | did | Stala se nehoda, ale naštěstí se nikomu nic nestalo. | Get + third form = was hurt, informal. | Get + třetí tvar = was hurt, neformálně.
+Where ___ born? | were you | are you | did you | Kde ses narodil? | You were born in the past: were. | Narodil ses v minulosti: were.
+He left the party without ___. | being seen | been seen | be seen | Odešel z oslavy, aniž by ho někdo viděl. | After without: being + third form. | Po without: being + třetí tvar.
+How much ___ paid for this job? | are you | do you | have you | Kolik za tuhle práci dostáváš? | Somebody pays you: are you paid. | Někdo ti platí: are you paid.
