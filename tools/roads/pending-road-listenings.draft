@@ -1,15 +1,15 @@
 # listen-flat-viewing-b1 | B1 | Adjective order | A flat by the river | Byt u řeky | Nora is looking at a flat.
 before: What can you see from your window?
-Agent/f1: Come in. This is a lovely big flat, and it has just been painted.
-Nora/f2: Oh, I like the long white curtains.
-Agent/f1: They stay. So does the round wooden table in the kitchen.
-Nora/f2: And that horrible old brown sofa?
-Agent/f1: No, don’t worry. The owner is taking it on Friday.
-Nora/f2: Good. Is the bedroom quiet? It looks small.
-Agent/f1: It is small, but it’s quiet and warm. The first two weeks you may hear the church bells.
-Nora/f2: I don’t mind bells. What’s in that pretty little blue box on the shelf?
-Agent/f1: The keys. There are three of them.
-Nora/f2: The view looks wonderful. When can I move in?
+Agent/m1: Come in. This is a lovely big flat, and it has just been painted.
+Nora/f1: Oh, I like the long white curtains.
+Agent/m1: They stay. So does the round wooden table in the kitchen.
+Nora/f1: And that horrible old brown sofa?
+Agent/m1: No, don’t worry. The owner is taking it on Friday.
+Nora/f1: Good. Is the bedroom quiet? It looks small.
+Agent/m1: It is small, but it’s quiet and warm. The first two weeks you may hear the church bells.
+Nora/f1: I don’t mind bells. What’s in that pretty little blue box on the shelf?
+Agent/m1: The keys. There are three of them.
+Nora/f1: The view looks wonderful. When can I move in?
 ? What stays in the kitchen? | a round wooden table | a brown sofa | a blue box | Co zůstane v kuchyni? | You hear: “So does the round wooden table in the kitchen.” | Uslyšíš „the round wooden table in the kitchen“.
 ? What is the bedroom like? | small, quiet and warm | big and noisy | small and cold | Jaká je ložnice? | You hear: “it’s quiet and warm” | Uslyšíš „quiet and warm“.
 ? What is in the blue box? | the keys | the curtains | the bells | Co je v modré krabičce? | You hear: “The keys. There are three of them.” | Uslyšíš „the keys“.
@@ -37,110 +37,6 @@ w canteen | a restaurant at work or school | The canteen is good. | jídelna
 w carefully | with attention | I have to listen carefully. | pozorně
 w hardly | almost not | I hardly had time for lunch. | skoro ne
 ask: How did you do something today: quickly, carefully, well? Say two sentences.
-
-# listen-class-trip-b1 | B1 | All, every, whole, each, none | Counting heads | Počítání dětí | Two teachers before the bus leaves.
-before: What can go wrong on a school trip?
-Anna/f1: Is everybody on the bus?
-David/m1: Not yet. All the girls are here, but none of the boys from the back row.
-Anna/f1: The whole back row? Where are they?
-David/m1: Every one of them went to buy a drink.
-Anna/f1: We told each student to bring water.
-David/m1: Yes, and each of them forgot it.
-Anna/f1: We’ve been waiting all morning. We can’t stay here all day.
-David/m1: Here they come. All of them have ice creams.
-Anna/f1: Every time! Did you count them?
-David/m1: Twice. Thirty-one.
-Anna/f1: We have thirty students.
-David/m1: Then one of them is from another school.
-? Who is missing at first? | the boys from the back row | all the girls | the bus driver | Kdo nejdřív chybí? | You hear: “none of the boys from the back row” | Uslyšíš „none of the boys from the back row“.
-? What did the students forget? | their water | their money | their tickets | Na co žáci zapomněli? | They should bring water, and “each of them forgot it”. | Měli si vzít vodu a „each of them forgot it“.
-? How many students should there be? | thirty | thirty-one | thirteen | Kolik tam má být žáků? | You hear: “We have thirty students.” | Uslyšíš „thirty students“.
-w back row | the last line of seats | the boys from the back row | zadní řada
-w count | to find how many there are | Did you count them? | spočítat
-w twice | two times | Twice. Thirty-one. | dvakrát
-ask: Say what everybody in your class or office does every day.
-
-# listen-career-advice-b1 | B1 | Dependent prepositions | What are you good at? | V čem jsi dobrý? | A student talks to an adviser.
-before: What are you good at? What are you interested in?
-Adviser/f1: So, Adam, what are you interested in?
-Adam/m1: I’m not sure. I’m good at fixing things.
-Adviser/f1: That’s a start. Are you afraid of heights?
-Adam/m1: No. Why? What does it depend on?
-Adviser/f1: A company in town is looking for people to work on roofs, with solar panels.
-Adam/m1: My dad will worry about that.
-Adviser/f1: You can talk to him. The firm is famous for good training, and they pay for your course.
-Adam/m1: Can I apply for it now?
-Adviser/f1: Yes. They’re waiting for two more names. But think about it first.
-Adam/m1: I’ve thought about it. I’m tired of sitting at a desk.
-? What is Adam good at? | fixing things | talking to people | drawing | V čem je Adam dobrý? | You hear: “I’m good at fixing things.” | Uslyšíš „good at fixing things“.
-? Who pays for the course? | the company | Adam’s dad | the school | Kdo zaplatí kurz? | You hear: “they pay for your course” | Uslyšíš „they pay for your course“.
-? What is Adam tired of? | sitting at a desk | working on roofs | learning | Čeho má Adam dost? | You hear: “I’m tired of sitting at a desk.” | Uslyšíš „tired of sitting at a desk“.
-w height | how high something is | Are you afraid of heights? | výška
-w roof | the top of a building | to work on roofs | střecha
-w training | learning how to do a job | The firm is famous for good training. | zaškolení
-ask: Say one thing you are good at, one you are interested in and one you are tired of.
-
-# listen-night-train-b1 | B1 | During, for, while, by, until | The night train | Noční vlak | Two friends plan a journey.
-before: Can you sleep on a train?
-Jana/f1: The night train leaves at ten. Can you be at the station by half past nine?
-Petr/m1: I’m working until nine, so it’s tight.
-Jana/f1: Then take a taxi. How long is the journey?
-Petr/m1: We’re on the train for eleven hours. We don’t arrive until nine in the morning.
-Jana/f1: Good. I can sleep during the journey.
-Petr/m1: You always say that, and then you talk while I’m trying to sleep.
-Jana/f1: Not this time. By the time we leave Brno, I’ll be asleep.
-Petr/m1: Who has the tickets?
-Jana/f1: I’ll print them during my lunch break.
-Petr/m1: Print them by Friday, please, not on the platform.
-Jana/f1: Relax. You have until Friday to stop worrying.
-? Until when is Petr working? | until nine | until half past nine | until ten | Do kolika Petr pracuje? | You hear: “I’m working until nine” | Uslyšíš „until nine“.
-? How long are they on the train? | for eleven hours | for nine hours | for ten hours | Jak dlouho pojedou? | You hear: “We’re on the train for eleven hours.” | Uslyšíš „for eleven hours“.
-? When will Jana print the tickets? | during her lunch break | on the platform | after the journey | Kdy Jana vytiskne lístky? | You hear: “during my lunch break” | Uslyšíš „during my lunch break“.
-w tight | with very little time | so it’s tight | natěsno
-w platform | where you get on a train | not on the platform | nástupiště
-w print | to put on paper | I’ll print them. | vytisknout
-ask: Say what you do during lunch, how long it takes and by what time you must finish.
-
-# listen-after-film-b1 | B1 | Bored or boring | Was it any good? | Stálo to za to? | Two friends come out of the cinema.
-before: What was the last film you saw? How did you feel?
-Sara/f1: Well? Were you bored?
-Tom/m1: A bit. The first half was really boring.
-Sara/f1: I was fascinated! All those amazing places.
-Tom/m1: The places were beautiful, but the story was confusing. Who was the man with the dog?
-Sara/f1: The brother! Weren’t you listening?
-Tom/m1: I was tired. It’s been an exhausting week.
-Sara/f1: But the ending was surprising, you have to say that.
-Tom/m1: I was very surprised. Mainly because I woke up.
-Sara/f1: Tom! That’s so embarrassing. You were snoring.
-Tom/m1: I’m not interested in films about mountains. Next time I choose, and it will be exciting.
-? What was wrong with the story for Tom? | It was confusing. | It was frightening. | It was too short. | Co Tomovi vadilo na ději? | You hear: “the story was confusing” | Uslyšíš „confusing“.
-? Why was Tom surprised at the end? | because he woke up | because the dog spoke | because Sara left | Proč byl Tom na konci překvapený? | You hear: “Mainly because I woke up.” | Uslyšíš „because I woke up“.
-? What isn’t Tom interested in? | films about mountains | films about dogs | the cinema café | O co Tom nestojí? | You hear: “I’m not interested in films about mountains.” | Uslyšíš „films about mountains“.
-w fascinated | very interested | I was fascinated! | uchvácený
-w exhausting | making you very tired | an exhausting week | vyčerpávající
-w snore | to make noise while you sleep | You were snoring. | chrápat
-ask: Talk about a film: what was boring or exciting, and how did you feel?
-
-# listen-next-summer-b2 | B2 | Future continuous and future perfect | This time next year | Příští rok touhle dobou | Two colleagues talk about their plans.
-before: What will you be doing this time next year?
-Dana/f1: This time next year I’ll be cycling through Norway.
-Filip/m1: Really? Will you have saved enough money by then?
-Dana/f1: I think so. By May I’ll have paid off the car.
-Filip/m1: And your job?
-Dana/f1: I’ll have worked here for ten years, so I can take three months off.
-Filip/m1: So while you’re looking at mountains, I’ll be answering your e-mails.
-Dana/f1: Probably. But you won’t be sitting alone. Eva will have started by then.
-Filip/m1: Will you be checking your phone?
-Dana/f1: No. I’ll have turned it off before the plane lands.
-Filip/m1: I give you two days.
-Dana/f1: By the time you call, I won’t even have noticed.
-? What will Dana be doing this time next year? | cycling through Norway | answering e-mails | buying a car | Co bude Dana dělat příští rok touhle dobou? | You hear: “I’ll be cycling through Norway.” | Uslyšíš „cycling through Norway“.
-? What will she have done by May? | paid off the car | left her job | learned Norwegian | Co bude mít do května hotové? | You hear: “By May I’ll have paid off the car.” | Uslyšíš „paid off the car“.
-? How long will she have worked there? | ten years | three months | two years | Jak dlouho tam bude pracovat? | You hear: “I’ll have worked here for ten years” | Uslyšíš „for ten years“.
-w pay off | to pay all the money you owe | I’ll have paid off the car. | splatit
-w take time off | to not work for a while | I can take three months off. | vzít si volno
-w notice | to see or realise | I won’t even have noticed. | všimnout si
-ask: Say what you will be doing and what you will have done this time next year.
 
 # listen-new-flatmate-a2 | A2 | Have and have got | A new flatmate | Nový spolubydlící | Lucy is looking for a flatmate.
 before: Do you live with anybody? Have you got a pet?
@@ -454,25 +350,25 @@ w queue | to wait in a line | queue for an hour | stát frontu
 w deal | we agree | Deal. | platí
 ask: Say what you would rather do on Saturday, and what you prefer in general.
 
-# listen-what-to-wear-a2 | A2 | Clothes | What shall I wear? | Co si mám vzít? | Two sisters before a job interview.
+# listen-what-to-wear-a2 | A2 | Clothes | What shall I wear? | Co si mám vzít? | Before a job interview, Ola asks her brother.
 before: What do you wear for something important?
 Ola/f1: My interview is at ten. What shall I wear?
-Iva/f2: What are you wearing now?
+Marek/m1: What are you wearing now?
 Ola/f1: My pyjamas.
-Iva/f2: Right. Try on the blue jacket.
+Marek/m1: Right. Try on the blue jacket.
 Ola/f1: It doesn’t fit. It’s too small.
-Iva/f2: Take it off and put on the white shirt.
+Marek/m1: Take it off and put on the white shirt.
 Ola/f1: With jeans?
-Iva/f2: No, with your black trousers. They suit you.
+Marek/m1: No, with your black trousers. They suit you.
 Ola/f1: And shoes? These boots?
-Iva/f2: Not the boots. Put on the brown shoes.
-Ola/f1: They’re yours.
-Iva/f2: You can borrow them. Now get dressed, it’s nine o’clock.
+Marek/m1: Not the boots. Put on the brown shoes.
+Ola/f1: They’re too big.
+Marek/m1: Then borrow Mum’s. Now get dressed, it’s nine o’clock.
 Ola/f1: How do I look?
-Iva/f2: Great. But take off the price label.
+Marek/m1: Great. But take off the price label.
 ? What time is the interview? | at ten | at nine | at eleven | V kolik je pohovor? | You hear: “My interview is at ten.” | Uslyšíš „at ten“.
 ? What is wrong with the blue jacket? | It is too small. | It is dirty. | It is too long. | Co je s modrým sakem? | You hear: “It’s too small.” | Uslyšíš „too small“.
-? Whose shoes will Ola wear? | Iva’s | her own | their mum’s | Čí boty si Ola vezme? | The brown shoes are Iva’s: “You can borrow them.” | Hnědé boty jsou Iviny: „You can borrow them.“
+? Whose shoes will Ola wear? | her mum’s | her own | her brother’s | Čí boty si Ola vezme? | Marek says “Then borrow Mum’s.” | Marek říká „Then borrow Mum’s.“
 w interview | a meeting to get a job | My interview is at ten. | pohovor
 w jacket | a short coat | the blue jacket | sako, bunda
 w label | a small piece of paper with the price | the price label | cedulka
