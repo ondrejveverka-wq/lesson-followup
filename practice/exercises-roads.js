@@ -5862,6 +5862,300 @@ const ADD = {
    }
   ]
  },
+ "iv-past-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Irregular verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "irregular verbs"
+  ],
+  "title": "Went, saw, broke: the second form",
+  "description": "Tap the right past form.",
+  "instructions": "Tap the right past form.",
+  "items": [
+   {
+    "text": "We {went|gone|goed} to the cinema last night."
+   },
+   {
+    "text": "I {saw|seen|seed} your brother this morning."
+   },
+   {
+    "text": "She {did|done|doed} her homework on the bus."
+   },
+   {
+    "text": "He {broke|broken|breaked} his leg in March."
+   },
+   {
+    "text": "My dad {taught|teached|thought} me to swim."
+   },
+   {
+    "text": "They {ate|eaten|eated} all the biscuits."
+   }
+  ]
+ },
+ "iv-third-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Irregular verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "irregular verbs"
+  ],
+  "title": "Go, went, …? Write the third form",
+  "description": "Write the third form of the verb.",
+  "instructions": "Write the third form of the verb.",
+  "items": [
+   {
+    "text": "go, went, ___",
+    "answer": [
+     "gone"
+    ]
+   },
+   {
+    "text": "buy, bought, ___",
+    "answer": [
+     "bought"
+    ]
+   },
+   {
+    "text": "take, took, ___",
+    "answer": [
+     "taken"
+    ]
+   },
+   {
+    "text": "come, came, ___",
+    "answer": [
+     "come"
+    ]
+   },
+   {
+    "text": "write, wrote, ___",
+    "answer": [
+     "written"
+    ]
+   },
+   {
+    "text": "put, put, ___",
+    "answer": [
+     "put"
+    ]
+   },
+   {
+    "text": "sing, sang, ___",
+    "answer": [
+     "sung"
+    ]
+   }
+  ]
+ },
+ "iv-same-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Irregular verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "irregular verbs"
+  ],
+  "title": "Cut, put, cost: verbs that never change",
+  "description": "Tap the right past form.",
+  "instructions": "Tap the right past form.",
+  "items": [
+   {
+    "text": "I {cut|cutted|cuts} my finger yesterday."
+   },
+   {
+    "text": "The tickets {cost|costed|costs} fifty euros last year."
+   },
+   {
+    "text": "She {put|putted|puts} the keys on the table an hour ago."
+   },
+   {
+    "text": "He {hit|hitted|hits} his head when he got up."
+   },
+   {
+    "text": "My tooth {hurt|hurted|hurts} a lot last night, but it’s fine now."
+   },
+   {
+    "text": "I {read|readed|reads} that book last summer."
+   }
+  ]
+ },
+ "iv-have-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Irregular verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "irregular verbs"
+  ],
+  "title": "Have you seen it? Second or third form",
+  "description": "Choose the right form.",
+  "instructions": "Choose the right form.",
+  "items": [
+   {
+    "q": "Have you ever ___ a real bear?",
+    "options": [
+     "seen",
+     "saw",
+     "see"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Oh no, I’ve ___ my keys.",
+    "options": [
+     "lost",
+     "lose",
+     "losed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Eva isn’t here. She’s ___ to the bank.",
+    "options": [
+     "gone",
+     "went",
+     "go"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This house was ___ in 1905.",
+    "options": [
+     "built",
+     "build",
+     "builded"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You haven’t ___ your tea.",
+    "options": [
+     "drunk",
+     "drank",
+     "drinked"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My bike was ___ last week.",
+    "options": [
+     "stolen",
+     "stole",
+     "steal"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "iv-pairs-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Irregular verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "irregular verbs"
+  ],
+  "title": "Fell or felt? Verbs people mix up",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "I {felt|fell|feeled} tired after work."
+   },
+   {
+    "text": "She {fell|felt|falled} off her bike."
+   },
+   {
+    "text": "The cat {lay|laid|lied} on the sofa all day."
+   },
+   {
+    "text": "He {lied|lay|laid} to me about his age."
+   },
+   {
+    "text": "We {left|lived|leaved} the party at ten."
+   },
+   {
+    "text": "I {found|founded|finded} ten euros in my pocket."
+   },
+   {
+    "text": "I {thought|taught|thinked} you were at home."
+   }
+  ]
+ },
+ "iv-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Irregular verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "irregular verbs"
+  ],
+  "title": "Find and fix: irregular verbs",
+  "description": "Write the sentence correctly.",
+  "instructions": "Write the sentence correctly.",
+  "items": [
+   {
+    "prompt": "She has went to the shop.",
+    "answer": [
+     "She has gone to the shop.",
+     "She’s gone to the shop.",
+     "She's gone to the shop."
+    ]
+   },
+   {
+    "prompt": "Did you saw the match?",
+    "answer": [
+     "Did you see the match?"
+    ]
+   },
+   {
+    "prompt": "I didn’t bought anything.",
+    "answer": [
+     "I didn’t buy anything.",
+     "I didn't buy anything.",
+     "I did not buy anything."
+    ]
+   },
+   {
+    "prompt": "He catched the ball.",
+    "answer": [
+     "He caught the ball."
+    ]
+   },
+   {
+    "prompt": "I have never flew before.",
+    "answer": [
+     "I have never flown before.",
+     "I’ve never flown before.",
+     "I've never flown before."
+    ]
+   },
+   {
+    "prompt": "The letter was wrote by hand.",
+    "answer": [
+     "The letter was written by hand."
+    ]
+   },
+   {
+    "prompt": "Who broken the window?",
+    "answer": [
+     "Who broke the window?",
+     "Who has broken the window?",
+     "Who’s broken the window?",
+     "Who's broken the window?"
+    ]
+   }
+  ]
+ },
  "pcl-form-circle": {
   "type": "circle",
   "level": "C1",

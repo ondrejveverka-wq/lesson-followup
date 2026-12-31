@@ -691,6 +691,45 @@ pn-own-write|1|On my own, but by myself.|On my own, ale by myself.
 pn-own-write|2|A friend of mine.|A friend of mine.
 pn-own-write|3|We = more people: ourselves.|We = víc lidí: ourselves.
 pn-own-write|4|Own needs your.|K own patří your.
+iv-past-circle|0|Go, went, gone. Last night needs the second form.|Go, went, gone. K last night patří druhý tvar.
+iv-past-circle|1|See, saw, seen. Seen needs have before it.|See, saw, seen. Před seen musí být have.
+iv-past-circle|2|Do, did, done. The past is did.|Do, did, done. Minulý čas je did.
+iv-past-circle|3|Break, broke, broken. In March = the second form.|Break, broke, broken. In March = druhý tvar.
+iv-past-circle|4|Teach, taught, taught. Thought is the past of think.|Teach, taught, taught. Thought je minulý čas od think.
+iv-past-circle|5|Eat, ate, eaten. No have here, so ate.|Eat, ate, eaten. Není tu have, proto ate.
+iv-third-gap|0|Go, went, gone. All three are different.|Go, went, gone. Všechny tři jsou jiné.
+iv-third-gap|1|The second and the third form are the same.|Druhý a třetí tvar jsou stejné.
+iv-third-gap|2|Take, took, taken. The third form ends in -en.|Take, took, taken. Třetí tvar končí na -en.
+iv-third-gap|3|The third form is the same as the first.|Třetí tvar je stejný jako první.
+iv-third-gap|4|Write, wrote, written, with two t’s.|Write, wrote, written, se dvěma t.
+iv-third-gap|5|Put never changes.|Put se nikdy nemění.
+iv-third-gap|6|Sing, sang, sung: i, a, u.|Sing, sang, sung: i, a, u.
+iv-same-circle|0|Cut, cut, cut.|Cut, cut, cut.
+iv-same-circle|1|Cost, cost, cost.|Cost, cost, cost.
+iv-same-circle|2|Put, put, put. In the past there is no -s.|Put, put, put. V minulosti není žádné -s.
+iv-same-circle|3|Hit, hit, hit.|Hit, hit, hit.
+iv-same-circle|4|Hurt, hurt, hurt.|Hurt, hurt, hurt.
+iv-same-circle|5|You write read, but in the past you say it like red.|Píše se read, ale v minulosti se čte jako red.
+iv-have-quiz|0|After have use the third form: see, saw, seen.|Po have je třetí tvar: see, saw, seen.
+iv-have-quiz|1|Lose, lost, lost.|Lose, lost, lost.
+iv-have-quiz|2|She’s = she has, so the third form: gone.|She’s = she has, proto třetí tvar: gone.
+iv-have-quiz|3|The passive needs the third form: build, built, built.|Trpný rod chce třetí tvar: build, built, built.
+iv-have-quiz|4|Drink, drank, drunk. After haven’t use the third form.|Drink, drank, drunk. Po haven’t je třetí tvar.
+iv-have-quiz|5|Steal, stole, stolen. After was use the third form.|Steal, stole, stolen. Po was je třetí tvar.
+iv-pairs-circle|0|Feel, felt, felt. Fell is the past of fall.|Feel, felt, felt. Fell je minulý čas od fall.
+iv-pairs-circle|1|Fall, fell, fallen.|Fall, fell, fallen.
+iv-pairs-circle|2|Lie, lay, lain = be on a bed or a sofa.|Lie, lay, lain = ležet.
+iv-pairs-circle|3|Lie, lied, lied = not tell the truth. It is regular.|Lie, lied, lied = lhát. Je pravidelné.
+iv-pairs-circle|4|Leave, left, left. Lived is from live.|Leave, left, left. Lived je od live.
+iv-pairs-circle|5|Find, found, found. Founded means started (a company).|Find, found, found. Founded znamená založil (firmu).
+iv-pairs-circle|6|Think, thought, thought. Taught is from teach.|Think, thought, thought. Taught je od teach.
+iv-fix-write|0|After has use the third form: gone.|Po has je třetí tvar: gone.
+iv-fix-write|1|After did use the first form: see.|Po did je první tvar: see.
+iv-fix-write|2|After didn’t use the first form: buy.|Po didn’t je první tvar: buy.
+iv-fix-write|3|Catch, caught, caught.|Catch, caught, caught.
+iv-fix-write|4|Fly, flew, flown. After have use the third form.|Fly, flew, flown. Po have je třetí tvar.
+iv-fix-write|5|Write, wrote, written. After was use the third form.|Write, wrote, written. Po was je třetí tvar.
+iv-fix-write|6|No have, so use the second form: broke.|Není tu have, proto druhý tvar: broke.
 pcl-form-circle|0|Not stands before the -ing form. Don’t cannot start this clause.|Not stojí před tvarem na -ing. Don’t na začátku být nemůže.
 pcl-form-circle|1|One thing happened before the other, and we did both: having + past participle.|Jedna věc se stala dřív než druhá a obě jsme udělali my: having + příčestí minulé.
 pcl-form-circle|2|A letter doesn’t write. Somebody wrote it, so the meaning is passive.|Dopis nepíše, někdo ho napsal. Význam je trpný.

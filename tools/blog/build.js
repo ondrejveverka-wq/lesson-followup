@@ -2,6 +2,7 @@
    Turns blog/src/*.md into blog/<slug>.html plus blog/index.html, and adds the posts to sitemap.xml and llms.txt.
    Article format: a header between --- lines (title, desc, level, date, tryit, faq), then simple markdown:
    ## heading, paragraphs, - lists, **bold**, *italic*, [text](url), > quote, and ::: czech ... ::: for the "Czech trap" box.
+   Optional seotitle and seodesc: what Google shows instead of title and desc (for articles people search for in Czech).
    Run it after tools/seo/build.js (the Action does). Add "draft: true" to a header to keep an article out of the site (noindex, not listed). */
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -143,7 +144,7 @@ for (const p of posts) {
 ${cs ? `<div class="cs" lang="cs">${view(Object.assign({}, cs, { date: p.date, updated: p.updated, image: p.image, imagealt: cs.imagealt || p.imagealt }), 'cs', mins, rel)}</div>` : ''}
 ${rel.length ? `<section class="more"><h2>More to read</h2><ul>${rel.map((x) => `<li><a href="${x.slug}.html">${esc(x.title)}</a></li>`).join('')}</ul></section>` : ''}
 </article></main>${czjs}${/:::\s*prompts/.test(p.body) ? PBJS : ''}`;
-  fs.writeFileSync(path.join(ROOT, `blog/${p.slug}.html`), page({ title: p.title + ' · Lesson Follow Up', desc: p.desc, url, robots: p.draft === 'true' ? 'noindex, nofollow' : 'index, follow, max-image-preview:large', ld, body, image: img }));
+  fs.writeFileSync(path.join(ROOT, `blog/${p.slug}.html`), page({ title: p.seotitle || p.title + ' · Lesson Follow Up', desc: p.seodesc || p.desc, url, robots: p.draft === 'true' ? 'noindex, nofollow' : 'index, follow, max-image-preview:large', ld, body, image: img }));
 }
 /* a small checklist like Rank Math's, printed on every build: keyword in title start, description, URL, first 10 % of text, a subheading, picture text; length, density, links, contents, pictures */
 {
