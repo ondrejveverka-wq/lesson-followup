@@ -1,0 +1,35 @@
+b1x-r2-courses|0|A Sunday course for beginners where you bake. Not D: it is on Saturday.|Nedělní kurz pečení pro začátečníky. D je v sobotu.
+b1x-r2-courses|1|Saturday, and a phone is enough. Not F: you need a camera.|Sobota a stačí telefon. Na F potřebuješ foťák.
+b1x-r2-courses|2|Beginners from 16, equipment provided, mornings.|Začátečníci od 16, vybavení je, dopoledne.
+b1x-r2-courses|3|One adult with a child of 6 to 10, Saturday mornings.|Dospělý s dítětem 6–10 let, sobotní dopoledne.
+b1x-r2-courses|4|Speaking in front of a group, Sunday afternoons. Not B: same time, but it is about bread.|Mluvení před skupinou v neděli odpoledne. B je ve stejný čas, ale o chlebu.
+b1x-r3-clothes|0|She came home with a bag almost every Saturday.|Skoro každou sobotu nosila domů tašku.
+b1x-r3-clothes|1|"It came from moving house."|Nápad vznikl při stěhování.
+b1x-r3-clothes|2|"needing help made me talk to people".|Díky půjčce se s někým sblížila.
+b1x-r3-clothes|3|She could have repaired them, but the shop was next door.|Mohla je dát opravit, ale obchod byl vedle.
+b1x-r3-clothes|4|The last paragraph: not often, and not because she is bored.|Poslední odstavec: nakupuje málo a ne z nudy.
+b1x-r4-postbox|0|"who gets it" leads to "write to themselves".|„Komu přijde“ navazuje na psaní sobě.
+b1x-r4-postbox|1|"When she finally opened it" needs a letter before it.|„Když ho otevřela“ potřebuje dřív zmíněný dopis.
+b1x-r4-postbox|2|"However" contrasts with "only a few"; then the large boxes.|„However“ staví proti sobě pár dopisů a dvě stě.
+b1x-r4-postbox|3|The next sentence says how to change it: the address.|Další věta říká, jak adresu změnit.
+b1x-r4-postbox|4|"Their" and "them" are the small children.|„Their“ a „them“ jsou ty malé děti.
+mat-6-hostel|0|"in an old school".|Je to stará škola.
+mat-6-hostel|1|A German teacher bought it.|Koupila ho německá učitelka.
+mat-6-hostel|2|Only two.|Jen dva.
+mat-6-hostel|3|They can cook in the kitchen.|V kuchyni se dá vařit.
+mat-6-hostel|4|At 11 p.m.|Ve 23 hodin.
+mat-6-hostel|5|"for free".|Zdarma.
+mat-6-hostel|6|They cost extra.|Platí se zvlášť.
+mat-6-hostel|7|Weekends only from October to April.|V zimě jen o víkendech.
+mat-6-hostel|8|Ground floor only.|Jen v přízemí.
+mat-6-hostel|9|Four is more than three.|Čtyři je víc než tři.
+mat-7-clock|0|"because I felt sorry for it".|Bylo jí jich líto.
+mat-7-clock|1|A paper with dates and short notes.|Papír s daty a poznámkami.
+mat-7-clock|2|She read it twice and sat down without a word.|Přečetla to dvakrát a mlčky si sedla.
+mat-7-clock|3|He was never good at talking about feelings.|Neuměl mluvit o citech.
+mat-7-clock|4|She likes setting it every morning.|Ráda je každé ráno nastavuje.
+mat-8-tours|0|One hour, sitting down.|Hodina a sedí se.
+mat-8-tours|1|A free walk.|Procházka zdarma.
+mat-8-tours|2|Sundays at 2, ages 5 to 10.|Neděle ve 14 h, 5–10 let.
+mat-8-tours|3|Weekdays, vegetarian choice.|Všední dny, vegetariánská volba.
+mat-8-tours|4|Weekend ride, bikes to borrow.|Víkend a kolo se dá půjčit.

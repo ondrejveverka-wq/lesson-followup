@@ -1,0 +1,42 @@
+topic: Maturita: exam practice
+title: The English test, part by part
+lead: The maturita English test always has the same shape. Learn the shape once, and on the day you only have to read and listen. ~ Didaktický test z angličtiny má pořád stejnou stavbu. Stačí ji poznat jednou a v den zkoušky už jen čteš a posloucháš.
+ws: No minus points, so never leave an answer empty. After decide: to. After enjoy: -ing. No will after if.
+wg: He has lived here ___ 2019. | since | B1
+wg: If it ___ (rain), we’ll stay at home. | rains | B1
+wg: She’s the girl ___ brother plays in our team. | whose | B1
+wg: The house was built ___ my grandfather. | by | B1
+wg: I’m not used to ___ (get) up so early. | getting | B1
+see: Prepositions; Relative clauses; Verbs with -ing or to
+src: CERMAT, Cambridge Dictionary, Cambridge Grammar
+
+## The whole test || Celý test
+| Parts | What you do | Points
+| **1 to 4** ~ poslech | pictures, True or False, short answers, choose A to D | 40
+| **5 to 8** ~ čtení | short texts, True or False, a longer text, matching | 40
+| **9 and 10** ~ jazyk | choose the word, then write one word | 20
+There are 64 tasks and 100 points. You need 44 to pass. A wrong answer does not take points away. Writing and speaking are set by your school. Check the official CERMAT pages before your exam, because details can change. ~ Je to 64 úloh a 100 bodů, k úspěchu potřebuješ 44. Za špatnou odpověď se body neodečítají. Písemnou a ústní část zadává tvoje škola. Před zkouškou se podívej na stránky CERMATu, detaily se můžou změnit.
+
+## Reading, part by part || Čtení část po části
+| Part | Watch out | Try it
+| **5** short texts ~ krátké texty | the wrong answers often repeat a word from the text ~ špatné možnosti často opakují slovo z textu | [[mat-5-short|Five short texts]]
+| **6** True or False ~ pravda, nebo ne | one small word can make it false: only, most, free ~ stačí jedno slovíčko | [[mat-6-hostel|The hostel by the lake]]
+| **7** longer text ~ delší text | read the question first, then find the place ~ nejdřív otázka, pak místo v textu | [[mat-7-clock|My grandfather’s clock]]
+| **8** matching ~ přiřazování | two offers are extra; check every wish ~ dvě nabídky zbydou | [[mat-8-tours|Which city tour?]]
+
+## Grammar parts: 9 and 10 || Gramatika: části 9 a 10
+In Part 9 you choose from three words. In Part 10 you write one word, and it has to be in the right form and spelled correctly. ~ V části 9 vybíráš ze tří slov. V části 10 píšeš jedno slovo, ve správném tvaru a bez pravopisných chyb.
+| Comes up often | Example
+| prepositions ~ předložky | keen **on**, **at** the end, wait **for**
+| to or -ing ~ infinitiv, nebo -ing | decide **to go**, used to **getting up**
+| linking words ~ spojky | **although** it rained, **in case** it rains
+| relative words ~ vztažná slova | the woman **who**, the man **whose** car
+Practise: [[mat-9-moving|our move to the village]], [[mat-9-festival|a night at a festival]], [[mat-10-dog|the dog on the train]] and [[mat-10-job|a summer job]]. ~ Procvič si to.
+
+! If I will have time, I will come. → If I have time, I will come. ~ Po if o budoucnosti je přítomný čas.
+! It depends of the weather. → It depends on the weather. ~ Depend on.
+! I am here since Monday. → I have been here since Monday. ~ Since + předpřítomný čas.
+! She explained me the task. → She explained the task to me. ~ Explain something to somebody.
+? Do I lose points for a wrong answer? || No, so answer every task, even when you are not sure. ~ Ztratím body za špatnou odpověď? || Ne, proto odpověz na všechno, i když si nejsi jistý.
+? Can I write two words in Part 10? || No, one word in each gap. ~ Můžu v části 10 napsat dvě slova? || Ne, do každé mezery jedno slovo.
+? How many words can a short listening answer have? || In Part 3 use three words at most. A number counts as one word. ~ Kolik slov může mít krátká odpověď v poslechu? || V části 3 nejvýš tři. Číslo se počítá jako jedno slovo.

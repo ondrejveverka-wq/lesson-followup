@@ -800,6 +800,71 @@ clothes-have-got-quiz|8|The short answer repeats the verb from the question.|V k
 clothes-have-got-quiz|9|The question starts with “Has”, so the short “no” answer uses it too.|Otázka začíná Has, takže ho použije i záporná odpověď.
 clothes-have-got-quiz|10|“You” is a person; “tvoje” needs the form that shows whose it is.|You znamená ty; pro „tvoje“ potřebujete přivlastňovací tvar.
 clothes-have-got-quiz|11|“I” changes its form before a thing that belongs to me.|Před věcí, která patří mně, se I mění na jiný tvar.
+b1x-r1-notices-1|0|The adult has to be “in the water”, so watching is not enough.|Dospělý musí být „in the water“, jen se dívat nestačí.
+b1x-r1-notices-1|1|8.15 is half an hour before 8.45.|8.15 je o půl hodiny dřív než 8.45.
+b1x-r1-notices-1|2|“You can have it on Sunday” is a new offer.|„Můžeš ho mít v neděli“ je nová nabídka.
+b1x-r1-notices-1|3|The box is for returns “after closing time”.|Schránka slouží k vracení „po zavírací době“.
+b1x-r1-notices-1|4|“The first time” means only once it has to be alone.|„The first time“ znamená, že zvlášť stačí prát jen poprvé.
+b1x-r1-notices-2|0|Entry is free, but special exhibitions are not.|Vstup je zdarma, speciální výstavy ne.
+b1x-r1-notices-2|1|“Pick me up there” means at Gran’s.|„Vyzvedni mě tam“ znamená u babičky.
+b1x-r1-notices-2|2|The bell is for people “who cannot use the stairs”.|Zvonek je pro ty, „kdo nemůžou po schodech“.
+b1x-r1-notices-2|3|“By Friday” is the last day for paying, not the day of the dinner.|„By Friday“ je poslední den na zaplacení, ne den večeře.
+b1x-r1-notices-2|4|“On a lead” means the dog cannot run free.|„On a lead“ znamená na vodítku.
+b1x-r5-garden|0|We “make a garden”; “do” is for jobs and activities.|Říká se „make a garden“; „do“ je pro práce a činnosti.
+b1x-r5-garden|1|“not sure that” = has doubts.|„not sure that“ = pochybuje.
+b1x-r5-garden|2|“as long as” gives a condition.|„as long as“ uvádí podmínku.
+b1x-r5-garden|3|The phrase is “take turns”.|Ustálené spojení je „take turns“.
+b1x-r5-garden|4|“so many … that” with countable plural nouns.|„so many … that“ s počitatelným množným číslem.
+b1x-r5-garden|5|“use something to do something”.|„use something to do something“ = použít něco k něčemu.
+b1x-r6-bikes|0|“since” + a point in time with the present perfect.|„since“ + okamžik, od kdy to trvá.
+b1x-r6-bikes|1|After “less” we use “than”.|Po „less“ následuje „than“.
+b1x-r6-bikes|2|A relative pronoun for a thing.|Vztažné zájmeno pro věc.
+b1x-r6-bikes|3|The usual phrase is “worried about”.|Obvyklé spojení je „worried about“.
+b1x-r6-bikes|4|A possible future: will, can or might after the if-part.|Možná budoucnost: will, can nebo might.
+b1x-r6-bikes|5|“only if” gives the condition.|„only if“ = jen jestli, podmínka.
+b1x-r6-letter|0|“last month” or “this month” with a finished action.|„last month“ nebo „this month“ u skončeného děje.
+b1x-r6-letter|1|We are “in” a group.|Říká se „in a group“.
+b1x-r6-letter|2|“laugh at somebody”.|„laugh at somebody“ = smát se někomu.
+b1x-r6-letter|3|“the kindest … I have ever met”.|Po superlativu „I have ever met“.
+b1x-r6-letter|4|“put on a play” = perform it.|„put on a play“ = uvést hru.
+b1x-r6-letter|5|“look forward to”.|„look forward to“ = těšit se na.
+mat-9-moving|0|“for two years now” needs the present perfect.|S „for two years now“ patří předpřítomný čas.
+mat-9-moving|1|“in the centre of”.|„in the centre of“ = v centru.
+mat-9-moving|2|The phrase is “keen on”.|Spojení je „keen on“.
+mat-9-moving|3|“decide” is followed by “to” + verb.|Po „decide“ následuje „to“ + sloveso.
+mat-9-moving|4|“Although” + subject and verb. “Despite” takes a noun.|„Although“ + věta; po „despite“ patří podstatné jméno.
+mat-9-moving|5|“things” is plural and countable: “a lot of”.|„things“ jsou počitatelné: „a lot of“.
+mat-9-moving|6|The roof did not do the work: passive.|Střecha se neopravila sama: trpný rod.
+mat-9-moving|7|“whose” shows that the garden belongs to the neighbour.|„whose“ = jehož.
+mat-9-moving|8|“be used to” + -ing.|Po „be used to“ patří tvar na -ing.
+mat-9-moving|9|“If I had …” → “would” + verb.|Po „If I had“ patří „would“.
+mat-9-festival|0|“for the first time”.|„for the first time“ = poprvé.
+mat-9-festival|1|A longer action interrupted: past continuous.|Delší děj přerušený jiným: průběhový minulý čas.
+mat-9-festival|2|A negative sentence takes “any”.|V záporné větě patří „any“.
+mat-9-festival|3|“should” + verb without “to”.|„should“ + sloveso bez „to“.
+mat-9-festival|4|“offer to do something”.|„offer“ + „to“ + sloveso.
+mat-9-festival|5|“one of the” + superlative.|„one of the“ + 3. stupeň.
+mat-9-festival|6|“hardly” = almost not.|„hardly“ = sotva; „hard“ znamená tvrdě.
+mat-9-festival|7|“since then”.|„since then“ = od té doby.
+mat-9-festival|8|“in case”.|„in case“ = pro případ, že.
+mat-9-festival|9|No “will” after “if”.|Po „if“ se „will“ nedává.
+mat-10-dog|0|A relative pronoun for a person.|Vztažné zájmeno pro osobu.
+mat-10-dog|1|“start to move”.|„start to“ + sloveso.
+mat-10-dog|2|“look at”.|„look at“ = dívat se na.
+mat-10-dog|3|“had never” + past participle.|„had never“ + příčestí minulé.
+mat-10-dog|4|A word like “its” or “the” goes before the noun; “it’s” would mean “it is”.|Před podstatné jméno patří „its“ nebo „the“; „it’s“ znamená „it is“.
+mat-10-dog|5|“was sleeping” describes what was going on.|„was sleeping“ = právě spal.
+mat-10-job|0|“for” + how long.|„for“ + jak dlouho.
+mat-10-job|1|“had to” = it was necessary.|„had to“ = musel jsem.
+mat-10-job|2|Passive: “was made”.|Trpný rod: „was made“.
+mat-10-job|3|After a comparative: “than”.|Po 2. stupni „than“.
+mat-10-job|4|“how to” + verb.|„how to“ + sloveso.
+mat-10-job|5|“whether … or not” = yes or no.|„whether … or not“ = jestli ano, nebo ne.
+mat-5-short|0|“open late on Fridays” starts in June.|Páteční večery platí od června.
+mat-5-short|1|“so slow that I nearly gave up” = boring.|Tak pomalé, že to skoro vzdal = nuda.
+mat-5-short|2|Changing is not possible; giving it away is.|Výměna nejde, darovat ano.
+mat-5-short|3|Age is a condition, experience is not.|Podmínkou je věk, ne zkušenosti.
+mat-5-short|4|“Text me” = send a message.|„Text me“ = napiš zprávu.
 beused-meaning-quiz|0|Am before used: something is normal for me now.|Před used je am: něco je pro mě teď normální.
 beused-meaning-quiz|1|Isn’t used to: it is not normal for her.|Isn’t used to: není to pro ni normální.
 beused-meaning-quiz|2|Getting shows that it is changing step by step.|Getting ukazuje, že se to pomalu mění.
