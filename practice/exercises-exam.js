@@ -1,9 +1,9 @@
-/* Exam reading tasks with a longer text (31 Dec 2026): B1 Preliminary Reading Parts 2-4 and maturita Parts 6-8, all texts our own.
+/* Exam reading tasks with a longer text (31 Dec 2026): B1 Preliminary Reading Parts 2-4, maturita Parts 6-8 and B2 First Reading Parts 5-7, all texts our own.
    Type 'story' with exam: true: the whole text on one page, the questions under it, options in a fixed order (story.js).
    Czech under a question is in the item (cz); the reasons are in tools/explain/17-exam.txt. */
 (function () {
 const ADD = {};
-const add = (slug, pack, title, instructions, paras, items) => { ADD[slug] = { type: 'story', exam: true, level: 'B1', pack, area: 'grammar', tags: ['exam', 'reading'], title, description: instructions, instructions, pages: [paras], items }; };
+const add = (slug, pack, title, instructions, paras, items) => { ADD[slug] = { type: 'story', exam: true, level: pack.slice(0, 2) === 'B2' ? 'B2' : 'B1', pack, area: 'grammar', tags: ['exam', 'reading'], title, description: instructions, instructions, pages: [paras], items }; };
 add("b1x-r2-courses", "B1 Preliminary: exam practice", "Reading Part 2: which weekend course?", "Choose the best course for each person. Three courses are not needed.", [
   "A. Wild Food Walk. Saturdays, 9 to 1. Learn which plants you can eat. Lots of walking on hills. Adults and teenagers.",
   "B. Bread at Home. Sunday afternoons. Bake three kinds of bread and take them home. No experience needed.",
@@ -97,6 +97,60 @@ add("mat-8-tours", "Maturita: exam practice", "Maturita Part 8: which city tour?
   {"q": "The Nováks want something for their six-year-old on Sunday afternoon.", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 5, "cz": "Novákovi chtějí v neděli odpoledne něco pro šestileté dítě."},
   {"q": "Ines does not eat meat and wants to try local dishes on a Wednesday.", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 6, "cz": "Ines nejí maso a chce ve středu ochutnat místní jídla."},
   {"q": "Ben loves sport, has no bike here and is free on Saturday.", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 4, "cz": "Ben má rád sport, nemá tu kolo a v sobotu má volno."},
+]);
+add("b2x-r5-repair", "B2 First: exam practice", "Reading Part 5: the Saturday repair table", "Read the text. Choose the right answer for each question.", [
+  "When I first walked into the repair café, I was carrying a toaster and very little hope. The café is not really a café. It is a church hall where, on the second Saturday of every month, volunteers sit behind long tables and try to mend whatever people bring them: lamps, radios, trousers, chairs.",
+  "I had expected to hand over the toaster, drink a coffee and collect it later. That is not how it works. A retired electrician called Milan pushed a screwdriver across the table towards me. “You take the screws out,” he said, “and I’ll tell you when to stop.” I told him I was hopeless with tools. He said that was what everybody told him, and waited.",
+  "It took twenty minutes to find the fault, which turned out to be a single loose wire. A shop would probably not have looked for it, because looking costs more than a new toaster. Milan is not sentimental about this. Some things, he says, are built so that they cannot be opened, and then even he gives up. What annoys him is not that objects break. It is that people assume nothing can be done.",
+  "The organisers count what they save from the bin, and they are proud of the figure. But when I asked the woman who started the group why she still does it after six years, she did not mention rubbish at all. She talked about an old man who came every month for a year, usually with nothing broken. He simply liked having somewhere to go where someone would ask what he used to do for a living.",
+  "My toaster works. I am not sure I could repair it again on my own, and I will not pretend that I have become a different person. But last week, when the handle came off a kitchen drawer, I found myself looking for the screws before I looked for a shop.",
+], [
+  {"q": "How did the writer feel when they first arrived?", "options": ["sure the toaster would be fixed", "doubtful that anything could be done", "worried about the price", "annoyed at having to wait"], "answer": 1, "cz": "Jak se autor cítil, když přišel?"},
+  {"q": "What surprised the writer about the way the café works?", "options": ["visitors are expected to do some of the work", "the volunteers are all electricians", "coffee is not available", "you have to leave things overnight"], "answer": 0, "cz": "Co autora překvapilo na tom, jak to funguje?"},
+  {"q": "What does Milan find most annoying?", "options": ["objects that break easily", "shops that charge too much", "people taking it for granted that repair is impossible", "visitors who cannot use tools"], "answer": 2, "cz": "Co Milana štve nejvíc?"},
+  {"q": "Why does the woman mention the old man?", "options": ["to show that some things cannot be repaired", "to show that the café gives people more than repairs", "to explain how the group saves rubbish", "to complain about people who waste their time"], "answer": 1, "cz": "Proč paní zmiňuje starého pána?"},
+  {"q": "What does the writer say about their own skills now?", "options": ["they can mend most things", "they have completely changed", "they have not learned anything", "they are more willing to try"], "answer": 3, "cz": "Co autor říká o svých dovednostech?"},
+  {"q": "What is the best title for the text?", "options": ["How to repair a toaster", "The end of the repair shop", "More than mending", "Why new things break"], "answer": 2, "cz": "Jaký je nejlepší název?"},
+]);
+add("b2x-r6-night", "B2 First: exam practice", "Reading Part 6: sleeping in a museum", "Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.", [
+  "Our city museum now lets families spend the night among the exhibits. I took my nine-year-old daughter, who had been talking about it for weeks. (1) ___",
+  "We arrived at seven with sleeping bags and more snacks than any two people could eat. A guide took our group of thirty to the main hall. (2) ___ Only then were we given torches.",
+  "The tour in the dark was the best part. (3) ___ Under a torch, a stone face that I had walked past a dozen times suddenly seemed to be listening.",
+  "Bedtime was less magical. We had been given a space under the skeleton of a whale. (4) ___ Somebody’s father snored from about midnight until six.",
+  "I lay awake and watched my daughter, who was fast asleep. (5) ___ I do not often get an hour like that.",
+  "Would I do it again? My back says no. (6) ___ She has already asked about the date of the next one.",
+  "The missing sentences:",
+  "A. There, she explained the rules: no running, no touching and no food near the glass cases.",
+  "B. Things that look ordinary by day become strange at night.",
+  "C. I, on the other hand, had agreed mainly because I could not think of a good excuse.",
+  "D. It is enormous, and it is a long way from being soft underneath.",
+  "E. With nothing to do and no phone signal, I simply looked at the shapes above us.",
+  "F. My daughter, however, has a different opinion.",
+  "G. The ticket office is closed on public holidays.",
+], [
+  {"q": "Which sentence fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 2, "cz": "Která věta patří do mezery (1)?"},
+  {"q": "Which sentence fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 0, "cz": "Která věta patří do mezery (2)?"},
+  {"q": "Which sentence fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 1, "cz": "Která věta patří do mezery (3)?"},
+  {"q": "Which sentence fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 3, "cz": "Která věta patří do mezery (4)?"},
+  {"q": "Which sentence fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 4, "cz": "Která věta patří do mezery (5)?"},
+  {"q": "Which sentence fits gap (6)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 5, "cz": "Která věta patří do mezery (6)?"},
+]);
+add("b2x-r7-languages", "B2 First: exam practice", "Reading Part 7: how four people learn a language", "Which person says each thing? Choose A, B, C or D. You can use a letter more than once.", [
+  "A. Nadia. I learn Italian on the tram. It is thirty-five minutes each way, so that is more than an hour a day that used to disappear. I use an app for words, but the real progress came when I started reading the adverts out loud in my head. I have never had a lesson. Sometimes I think I should, because nobody has ever corrected my pronunciation.",
+  "B. Petr. I tried apps for two years and could order a coffee in four languages. Then I joined an evening class. It costs money and it is on a cold night, and that is exactly why it works: I have paid, and people notice if I am not there. Our teacher makes us talk from the first minute. I hated that in September.",
+  "C. Irena. My grandchildren live in Canada, and they answer me in English even when I speak Czech. So at sixty-eight I decided to catch up. I watch their favourite cartoons with subtitles and write down what I do not understand. On Sundays they explain it to me. They are very strict teachers, and they laugh a lot.",
+  "D. Ondra. I work in a hotel at night. Between two and five almost nothing happens, so I write. I keep a diary in German, badly. Once a week a colleague from Austria marks it in red. I used to be embarrassed by all the red. Now I count the mistakes that do not come back, and that number keeps growing.",
+], [
+  {"q": "Who was unable to say much after a long time with one method?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo toho po dlouhé době s jednou metodou moc neuměl říct?"},
+  {"q": "Who uses time that was wasted before?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo využívá čas, který dřív utíkal?"},
+  {"q": "Who learns from members of their own family?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo se učí od své rodiny?"},
+  {"q": "Who has a written text corrected regularly?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Komu někdo pravidelně opravuje psaný text?"},
+  {"q": "Who says that nobody has checked how they sound?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Komu nikdo nezkontroloval výslovnost?"},
+  {"q": "Who is helped by having spent money?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Komu pomáhá, že zaplatil?"},
+  {"q": "Who did not like part of the method at first?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Komu se zpočátku část metody nelíbila?"},
+  {"q": "Who has changed the way they feel about their mistakes?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo změnil pohled na své chyby?"},
+  {"q": "Who started because of a communication problem at home?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo začal kvůli problému s domluvou v rodině?"},
+  {"q": "Who studies during quiet hours at work?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo se učí v klidných hodinách v práci?"},
 ]);
 Object.assign(window.EXERCISES = window.EXERCISES || {}, ADD);
 })();

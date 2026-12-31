@@ -7692,6 +7692,586 @@ const ADD = {
    }
   ]
  },
+ "b2x-u1-run": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 1: a morning runner",
+  "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "items": [
+   {
+    "q": "Two years ago Adam decided to ___ up running, mainly to sleep better.",
+    "options": [
+     "take",
+     "put",
+     "get",
+     "set"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At first he could ___ manage five hundred metres without stopping.",
+    "options": [
+     "hardly",
+     "hard",
+     "scarce",
+     "little"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A friend ___ him to join a small running club.",
+    "options": [
+     "persuaded",
+     "suggested",
+     "insisted",
+     "made"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The members meet twice a week, ___ of the weather.",
+    "options": [
+     "regardless",
+     "despite",
+     "although",
+     "unless"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam soon noticed that training with others made a big ___.",
+    "options": [
+     "difference",
+     "distinction",
+     "effect",
+     "influence"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He has never ___ a session since he joined.",
+    "options": [
+     "missed",
+     "lost",
+     "failed",
+     "left"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This spring he is ___ part in his first half marathon.",
+    "options": [
+     "taking",
+     "having",
+     "making",
+     "doing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He says he is not interested in winning; he just wants to ___ the finish line.",
+    "options": [
+     "reach",
+     "arrive",
+     "achieve",
+     "get"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b2x-u1-market": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 1: the Sunday market",
+  "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "items": [
+   {
+    "q": "Our town’s Sunday market has been ___ on for almost thirty years.",
+    "options": [
+     "going",
+     "running",
+     "holding",
+     "making"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It first ___ place in a car park behind the station.",
+    "options": [
+     "took",
+     "had",
+     "made",
+     "got"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Now more than fifty people ___ their living there.",
+    "options": [
+     "earn",
+     "win",
+     "gain",
+     "take"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Visitors can buy everything from fresh bread to second-hand ___.",
+    "options": [
+     "goods",
+     "stuffs",
+     "wares of",
+     "items of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Last year the council ___ about moving it outside the centre.",
+    "options": [
+     "talked",
+     "discussed",
+     "mentioned",
+     "explained"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Thousands of people signed a letter to ___ their opinion clear.",
+    "options": [
+     "make",
+     "do",
+     "get",
+     "give"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In the end the council changed its ___.",
+    "options": [
+     "mind",
+     "brain",
+     "thought",
+     "head"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "So the market is staying ___ it is, at least for now.",
+    "options": [
+     "where",
+     "there",
+     "which",
+     "what"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b2x-u2-moving": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 2: a year in Porto",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "items": [
+   {
+    "text": "I moved to Porto three years ___ with two suitcases and no plan.",
+    "answer": [
+     "ago"
+    ]
+   },
+   {
+    "text": "I had never lived abroad, ___ had anyone else in my family.",
+    "answer": [
+     "nor",
+     "neither"
+    ]
+   },
+   {
+    "text": "The flat ___ I found was on the fifth floor without a lift.",
+    "answer": [
+     "that",
+     "which"
+    ]
+   },
+   {
+    "text": "It took me a while to get used ___ the hills.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "___ of learning Portuguese properly, I spoke English for months.",
+    "answer": [
+     "instead"
+    ]
+   },
+   {
+    "text": "Things changed ___ my neighbour invited me to a family lunch.",
+    "answer": [
+     "when",
+     "after",
+     "once"
+    ]
+   },
+   {
+    "text": "I could not follow ___ single joke, but everybody was kind.",
+    "answer": [
+     "a",
+     "one"
+    ]
+   },
+   {
+    "text": "I wish I ___ started lessons sooner.",
+    "answer": [
+     "had"
+    ]
+   }
+  ]
+ },
+ "b2x-u2-phone": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 2: a week without a phone",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "items": [
+   {
+    "text": "Last month my phone broke, and I decided not to replace it ___ a week.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "The first day was ___ worst, because I kept reaching for my pocket.",
+    "answer": [
+     "the"
+    ]
+   },
+   {
+    "text": "I had to ask strangers ___ the time.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "___ I did not have a map, I got lost twice.",
+    "answer": [
+     "as",
+     "because",
+     "since"
+    ]
+   },
+   {
+    "text": "My friends had to decide where to meet and actually stick ___ it.",
+    "answer": [
+     "to",
+     "with"
+    ]
+   },
+   {
+    "text": "By the third evening I had read more ___ I had in a year.",
+    "answer": [
+     "than"
+    ]
+   },
+   {
+    "text": "Not ___ did I sleep better, but I also felt calmer.",
+    "answer": [
+     "only"
+    ]
+   },
+   {
+    "text": "I have bought a new phone, but I leave it in the hall ___ night.",
+    "answer": [
+     "at"
+    ]
+   }
+  ]
+ },
+ "b2x-u3-library": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 3: the new library",
+  "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "items": [
+   {
+    "text": "The opening of the new library was a great ___ for the town. (SUCCEED)",
+    "answer": [
+     "success"
+    ]
+   },
+   {
+    "text": "The old building was small and very ___. (COMFORT)",
+    "answer": [
+     "uncomfortable"
+    ]
+   },
+   {
+    "text": "The ___ designed large windows that face the park. (ARCHITECTURE)",
+    "answer": [
+     "architect",
+     "architects"
+    ]
+   },
+   {
+    "text": "Children can sit on the floor and read in complete ___. (SILENT)",
+    "answer": [
+     "silence"
+    ]
+   },
+   {
+    "text": "The staff are ___ helpful, even on busy days. (SURPRISE)",
+    "answer": [
+     "surprisingly"
+    ]
+   },
+   {
+    "text": "There is a wide ___ of films and board games too. (CHOOSE)",
+    "answer": [
+     "choice"
+    ]
+   },
+   {
+    "text": "Some people were ___ about the cost at first. (HAPPY)",
+    "answer": [
+     "unhappy"
+    ]
+   },
+   {
+    "text": "Since then, the number of members has grown ___. (CONSIDERABLE)",
+    "answer": [
+     "considerably"
+    ]
+   }
+  ]
+ },
+ "b2x-u3-sleep": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 3: why we need sleep",
+  "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "items": [
+   {
+    "text": "Sleep is one of the basic ___ of the human body. (NEED)",
+    "answer": [
+     "needs"
+    ]
+   },
+   {
+    "text": "A short night affects our ___ to concentrate. (ABLE)",
+    "answer": [
+     "ability"
+    ]
+   },
+   {
+    "text": "Tired people are more likely to make ___ decisions. (CARE)",
+    "answer": [
+     "careless"
+    ]
+   },
+   {
+    "text": "Many teenagers find it ___ to fall asleep before midnight. (POSSIBLE)",
+    "answer": [
+     "impossible"
+    ]
+   },
+   {
+    "text": "Looking at a bright screen late at night is not ___. (HELP)",
+    "answer": [
+     "helpful"
+    ]
+   },
+   {
+    "text": "A regular bedtime can lead to a great ___. (IMPROVE)",
+    "answer": [
+     "improvement"
+    ]
+   },
+   {
+    "text": "Doctors ___ recommend keeping the bedroom cool. (GENERAL)",
+    "answer": [
+     "generally"
+    ]
+   },
+   {
+    "text": "The ___ of a good night are easy to notice. (BENEFICIAL)",
+    "answer": [
+     "benefits"
+    ]
+   }
+  ]
+ },
+ "b2x-u4-transform-1": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 4: key words (1)",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "I haven’t seen Eva for three years. (SINCE) → It’s three years ___ Eva.",
+    "answer": [
+     "since I saw",
+     "since I last saw",
+     "since I have seen",
+     "since I’ve seen",
+     "since I've seen",
+     "since I’ve last seen",
+     "since I've last seen",
+     "since I have last seen"
+    ]
+   },
+   {
+    "text": "“Don’t touch the painting,” the guard told us. (NOT) → The guard told us ___ the painting.",
+    "answer": [
+     "not to touch"
+    ]
+   },
+   {
+    "text": "The film was so boring that we left. (SUCH) → It was ___ that we left.",
+    "answer": [
+     "such a boring film"
+    ]
+   },
+   {
+    "text": "Someone is repairing our car at the moment. (BEING) → Our car ___ at the moment.",
+    "answer": [
+     "is being repaired",
+     "’s being repaired",
+     "'s being repaired"
+    ]
+   },
+   {
+    "text": "It isn’t necessary for you to pay today. (HAVE) → You ___ today.",
+    "answer": [
+     "do not have to pay",
+     "don’t have to pay",
+     "don't have to pay"
+    ]
+   },
+   {
+    "text": "I’m sorry I didn’t come to the party. (WISH) → I ___ to the party.",
+    "answer": [
+     "wish I had come",
+     "wish I’d come",
+     "wish I'd come",
+     "wish that I had come",
+     "wish that I’d come",
+     "wish that I'd come",
+     "wish I had gone",
+     "wish I’d gone",
+     "wish I'd gone"
+    ]
+   }
+  ]
+ },
+ "b2x-u4-transform-2": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 4: key words (2)",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "“Where do you live?” she asked me. (WHERE) → She asked me ___.",
+    "answer": [
+     "where I lived",
+     "where I live"
+    ]
+   },
+   {
+    "text": "Tom is too young to drive. (OLD) → Tom is not ___ drive.",
+    "answer": [
+     "old enough to"
+    ]
+   },
+   {
+    "text": "I last went to the cinema in May. (BEEN) → I ___ to the cinema since May.",
+    "answer": [
+     "have not been",
+     "haven’t been",
+     "haven't been",
+     "’ve not been",
+     "'ve not been"
+    ]
+   },
+   {
+    "text": "They cancelled the match because of the snow. (CALLED) → The match ___ because of the snow.",
+    "answer": [
+     "was called off",
+     "got called off"
+    ]
+   },
+   {
+    "text": "If you don’t hurry, you’ll miss the bus. (UNLESS) → You’ll miss the bus ___.",
+    "answer": [
+     "unless you hurry"
+    ]
+   },
+   {
+    "text": "I’d prefer to stay at home tonight. (RATHER) → I ___ at home tonight.",
+    "answer": [
+     "would rather stay",
+     "’d rather stay",
+     "'d rather stay"
+    ]
+   }
+  ]
+ },
  "beused-meaning-quiz": {
   "type": "quiz",
   "level": "B1",

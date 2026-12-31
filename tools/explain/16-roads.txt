@@ -865,6 +865,66 @@ mat-5-short|1|“so slow that I nearly gave up” = boring.|Tak pomalé, že to 
 mat-5-short|2|Changing is not possible; giving it away is.|Výměna nejde, darovat ano.
 mat-5-short|3|Age is a condition, experience is not.|Podmínkou je věk, ne zkušenosti.
 mat-5-short|4|“Text me” = send a message.|„Text me“ = napiš zprávu.
+b2x-u1-run|0|“take up” means start a hobby.|„take up“ = začít s koníčkem.
+b2x-u1-run|1|“could hardly” = could only just.|„could hardly“ = sotva dokázal.
+b2x-u1-run|2|Only “persuade” fits “someone to do something” here.|Jen „persuade“ se váže „někoho to do something“ v tomto smyslu.
+b2x-u1-run|3|“regardless of”; “despite” has no “of”.|„regardless of“; po „despite“ se „of“ nedává.
+b2x-u1-run|4|The fixed phrase is “make a difference”.|Ustálené spojení je „make a difference“.
+b2x-u1-run|5|You “miss” a lesson or a session.|Hodinu nebo trénink člověk „miss“ (zmešká).
+b2x-u1-run|6|“take part in” = join an event.|„take part in“ = účastnit se.
+b2x-u1-run|7|“reach” takes an object directly; “arrive” needs “at”.|„reach“ má předmět rovnou; „arrive“ potřebuje „at“.
+b2x-u1-market|0|“go on” = continue to happen.|„go on“ = pokračovat, konat se.
+b2x-u1-market|1|“take place” = happen.|„take place“ = konat se.
+b2x-u1-market|2|“earn your living” = get money by working.|„earn a living“ = vydělávat si na živobytí.
+b2x-u1-market|3|“goods” is the plural word for things for sale; “stuff” has no -s.|„goods“ = zboží; „stuff“ nemá -s.
+b2x-u1-market|4|Only “talk” goes with “about”; we “discuss something”.|S „about“ jde jen „talk“; „discuss“ má předmět bez předložky.
+b2x-u1-market|5|“make something clear”.|„make sth clear“ = dát jasně najevo.
+b2x-u1-market|6|The fixed phrase is “change your mind”.|Ustálené spojení je „change your mind“.
+b2x-u1-market|7|“where it is” = in the same place.|„where it is“ = tam, kde je.
+b2x-u2-moving|0|A time in the past counted from now: “ago”.|Čas počítaný od teď do minulosti: „ago“.
+b2x-u2-moving|1|“nor had anyone” continues the negative with inverted order.|„nor had anyone“ navazuje na zápor s obráceným slovosledem.
+b2x-u2-moving|2|A relative pronoun for a thing.|Vztažné zájmeno pro věc.
+b2x-u2-moving|3|“get used to” + noun.|„get used to“ + podstatné jméno.
+b2x-u2-moving|4|“instead of” + -ing.|„instead of“ + -ing = místo toho, abych.
+b2x-u2-moving|5|A time link for the moment of change.|Časová spojka pro okamžik změny.
+b2x-u2-moving|6|“not … a single” = not even one.|„not a single“ = ani jeden.
+b2x-u2-moving|7|“I wish” + past perfect for a regret.|„I wish“ + předminulý čas pro lítost.
+b2x-u2-phone|0|“for” + a length of time.|„for“ + jak dlouho.
+b2x-u2-phone|1|A superlative needs “the”.|Před třetím stupněm patří „the“.
+b2x-u2-phone|2|“ask someone for something”.|„ask sb for sth“ = požádat o něco.
+b2x-u2-phone|3|A linking word that gives the reason.|Spojka, která uvádí důvod.
+b2x-u2-phone|4|“stick to a plan” = keep it.|„stick to“ = držet se domluvy.
+b2x-u2-phone|5|After a comparative: “than”.|Po 2. stupni „than“.
+b2x-u2-phone|6|“Not only … but also”, with question word order.|„Not only … but also“ s tázacím slovosledem.
+b2x-u2-phone|7|The phrase is “at night”.|Říká se „at night“.
+b2x-u3-library|0|After “a great” we need a noun: success.|Po „a great“ patří podstatné jméno: success.
+b2x-u3-library|1|An adjective with a negative meaning: un- + comfortable.|Přídavné jméno se záporným významem: uncomfortable.
+b2x-u3-library|2|We need the person: architect.|Potřebujeme osobu: architect.
+b2x-u3-library|3|After “in complete” comes a noun.|Po „in complete“ patří podstatné jméno.
+b2x-u3-library|4|An adverb before an adjective.|Před přídavným jménem stojí příslovce.
+b2x-u3-library|5|“a wide choice of”.|„a wide choice of“ = široký výběr.
+b2x-u3-library|6|The meaning is negative: unhappy.|Význam je záporný: unhappy.
+b2x-u3-library|7|A verb takes an adverb: grown considerably.|Sloveso rozvíjí příslovce: considerably.
+b2x-u3-sleep|0|“one of the” is followed by a plural noun.|Po „one of the“ patří množné číslo.
+b2x-u3-sleep|1|“our … to” needs a noun: ability.|Po „our“ patří podstatné jméno: ability.
+b2x-u3-sleep|2|The meaning is bad, so -less, not -ful.|Význam je záporný, takže -less, ne -ful.
+b2x-u3-sleep|3|The negative prefix before p is im-.|Před p je záporná předpona im-.
+b2x-u3-sleep|4|After “not” and “is” comes an adjective.|Po „is not“ patří přídavné jméno.
+b2x-u3-sleep|5|A noun after “a great”.|Po „a great“ podstatné jméno.
+b2x-u3-sleep|6|An adverb before the verb.|Před slovesem stojí příslovce.
+b2x-u3-sleep|7|“The … are”: a plural noun.|„The … are“: podstatné jméno v množném čísle.
+b2x-u4-transform-1|0|“It is + time + since + past simple.”|„It is … since“ + minulý čas prostý.
+b2x-u4-transform-1|1|A reported order: tell someone not to do something.|Nepřímý rozkaz: tell sb not to do sth.
+b2x-u4-transform-1|2|“such + a + adjective + noun”.|„such a“ + přídavné jméno + podstatné jméno.
+b2x-u4-transform-1|3|Present continuous passive: is being + past participle.|Trpný rod v průběhovém čase: is being + příčestí minulé.
+b2x-u4-transform-1|4|No necessity: don’t have to.|Není to nutné: don’t have to.
+b2x-u4-transform-1|5|“wish” + past perfect for a regret.|„wish“ + předminulý čas pro lítost.
+b2x-u4-transform-2|0|A reported question has normal word order.|Nepřímá otázka má normální slovosled.
+b2x-u4-transform-2|1|“not old enough to” = too young.|„not old enough to“ = příliš mladý.
+b2x-u4-transform-2|2|“since” needs the present perfect.|Se „since“ patří předpřítomný čas.
+b2x-u4-transform-2|3|“call off” = cancel, here in the passive.|„call off“ = zrušit, zde v trpném rodě.
+b2x-u4-transform-2|4|“unless” = if not, so the verb is positive.|„unless“ = jestli ne, sloveso je kladné.
+b2x-u4-transform-2|5|“would rather” + verb without “to”.|„would rather“ + sloveso bez „to“.
 beused-meaning-quiz|0|Am before used: something is normal for me now.|Před used je am: něco je pro mě teď normální.
 beused-meaning-quiz|1|Isn’t used to: it is not normal for her.|Isn’t used to: není to pro ni normální.
 beused-meaning-quiz|2|Getting shows that it is changing step by step.|Getting ukazuje, že se to pomalu mění.
