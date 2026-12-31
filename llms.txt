@@ -11,16 +11,16 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1740 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1763 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
-- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 227 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 454 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 689 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 273 exercises.
-- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 149 exercises.
+- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 230 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 459 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 700 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 275 exercises.
+- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 151 exercises.
 - [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 376 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 336 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
@@ -33,7 +33,7 @@ Good to know:
 - [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 201 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 148 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 85 exercises.
-- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 67 exercises.
+- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 90 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 34 exercises.
@@ -121,7 +121,7 @@ Good to know:
 - [To, for, so that exercises](https://lessonfollowup.com/practice/topic-to-for-so-that.html): 10 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 11 exercises.
 - [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 12 exercises.
-- [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 33 exercises.
+- [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 56 exercises.
 - [At the doctor and in hospital exercises](https://lessonfollowup.com/practice/topic-at-the-doctor-and-in-hospital.html): 10 exercises.
 - [Apple vs the EU exercises](https://lessonfollowup.com/practice/topic-apple-vs-the-eu.html): 4 exercises.
 - [Keep it going: Birthday party exercises](https://lessonfollowup.com/practice/topic-keep-it-going-birthday-party.html): 5 exercises.
@@ -451,6 +451,9 @@ Good to know:
 - [Clothes for a trip and a rainy day](https://lessonfollowup.com/practice/e/clothes-rain-quiz.html): Multiple choice, Clothes. Choose the right English word.
 - [Have got: who has got what?](https://lessonfollowup.com/practice/e/clothes-have-got-quiz.html): Multiple choice, Clothes. Choose the right word.
 - [Whose bag is this?](https://lessonfollowup.com/practice/e/listen-whose-bag-a1.html): Listening, Listening: everyday situations. Two friends find a bag on a train. Whose is it?
+- [Would you like a coffee? At the restaurant](https://lessonfollowup.com/practice/e/listen-requests-restaurant.html): Listening, Listening: everyday situations. Listen to the lunch again and notice how people ask for things and offer them.
+- [Paying at the pharmacy](https://lessonfollowup.com/practice/e/listen-shopping-pharmacy.html): Listening, Listening: everyday situations. Listen to the visit to the pharmacy again for the words about buying and paying.
+- [Never early, always late](https://lessonfollowup.com/practice/e/listen-howoften-train.html): Listening, Listening: everyday situations. Listen to the talk about trains again and notice how often things happen.
 
 ## Exercises A2 (elementary)
 - [At the café](https://lessonfollowup.com/practice/e/at-the-cafe.html): Gap fill. Type the missing word.
@@ -899,6 +902,11 @@ Good to know:
 - [What are you doing at the airport?](https://lessonfollowup.com/practice/e/listen-airport-a2.html): Listening, Listening: everyday situations. Two sisters talk on the phone. One of them is not where she should be.
 - [Mum is coming home](https://lessonfollowup.com/practice/e/listen-mess-a2.html): Listening, Listening: everyday situations. Two brothers have one hour to clean the flat.
 - [Is there a kitchen?](https://lessonfollowup.com/practice/e/listen-new-flat-a2.html): Listening, Listening: everyday situations. Simon calls about a flat, but something is strange.
+- [The jacket with short sleeves](https://lessonfollowup.com/practice/e/listen-clothes-jacket.html): Listening, Listening: everyday situations. Listen to the shopping story again, this time for the words about clothes.
+- [What is in the flat?](https://lessonfollowup.com/practice/e/listen-rooms-flat.html): Listening, Listening: everyday situations. Listen to the phone call again for the rooms and the furniture.
+- [From Amsterdam to Brno](https://lessonfollowup.com/practice/e/listen-countries-toast.html): Listening, Listening: everyday situations. Listen to the Christmas party again for countries, cities and nationalities.
+- [Key cards and pillows](https://lessonfollowup.com/practice/e/listen-hotel-words.html): Listening, Listening: everyday situations. Listen to the hotel stay again for the words you need at reception.
+- [I'm, you're, isn't: on the phone](https://lessonfollowup.com/practice/e/listen-shortforms-airport.html): Listening, Listening: everyday situations. Listen to the phone call again and notice the short forms.
 - [Your first accounting lessons: what do the words mean?](https://lessonfollowup.com/practice/e/acc-words-a2-quiz.html): Multiple choice, Accounting and finance. Words from the first weeks of an accounting course. Choose the best answer.
 - [First-year accounting words: match the meaning](https://lessonfollowup.com/practice/e/acc-words-a2-match.html): Matching, Accounting and finance. Match each word with its meaning.
 - [Studying accounting: fill the gap](https://lessonfollowup.com/practice/e/acc-study-a2-gap.html): Gap fill, Accounting and finance. Write one word.
@@ -1589,6 +1597,17 @@ Good to know:
 - [Listening Part 2: six short recordings](https://lessonfollowup.com/practice/e/b1s-l2-short.html): Listening, B1 Preliminary for Schools. Choose A, B or C for each one.
 - [Listening Part 3: the film club](https://lessonfollowup.com/practice/e/b1s-l3-club.html): Listening, B1 Preliminary for Schools. Complete the notes with one word or a number.
 - [Listening Part 4: the young swimmer](https://lessonfollowup.com/practice/e/b1s-l4-swim.html): Listening, B1 Preliminary for Schools. An interview with a girl who swims for her town.
+- [How did it happen? The microwave story](https://lessonfollowup.com/practice/e/listen-adverbs-inventor.html): Listening, Listening: everyday situations. Listen again to the story of the microwave oven, this time for the words that describe things and actions.
+- [A library of things](https://lessonfollowup.com/practice/e/listen-nouns-library.html): Listening, Listening: everyday situations. Listen to the report again and notice the names made of two nouns.
+- [The man who sold a tower: past forms](https://lessonfollowup.com/practice/e/listen-irregular-eiffel.html): Listening, Listening: everyday situations. Listen to the story again and catch the irregular past forms.
+- [Are you used to it, Grandma?](https://lessonfollowup.com/practice/e/listen-usedto-grandma.html): Listening, Listening: everyday situations. Listen to Grandma again and hear the difference between past habits and being used to something.
+- [What time exactly? The night train](https://lessonfollowup.com/practice/e/listen-time-nighttrain.html): Listening, Listening: everyday situations. Listen to the two travellers again and catch every time they say.
+- [Three flats, many numbers](https://lessonfollowup.com/practice/e/listen-numbers-flats.html): Listening, Listening: everyday situations. Listen to the flat hunter again and write down the numbers in your head.
+- [Meeting on the stairs](https://lessonfollowup.com/practice/e/listen-smalltalk-neighbours.html): Listening, Listening: everyday situations. Listen to the two neighbours again and follow how the small talk starts, goes on and ends.
+- [A year off: past, present and plans](https://lessonfollowup.com/practice/e/listen-tenses-yearoff.html): Listening, Listening: everyday situations. Listen to the two friends again and notice which time each sentence is about.
+- [On the hill, at the hotel](https://lessonfollowup.com/practice/e/listen-places-tourist.html): Listening, Listening: everyday situations. Listen to the tourist again and notice the prepositions of place.
+- [Monday: on and off](https://lessonfollowup.com/practice/e/listen-pvonoff-monday.html): Listening, Listening: everyday situations. Listen to Adam’s Monday again and catch the verbs with on and off.
+- [Monday: up and down](https://lessonfollowup.com/practice/e/listen-pvupdown-monday.html): Listening, Listening: everyday situations. Listen to Adam’s Monday again and catch the verbs with up and down.
 - [Financial statements and key terms](https://lessonfollowup.com/practice/e/acc-reports-b1-quiz.html): Multiple choice, Accounting and finance. Choose the best word.
 - [Accounting terms: match the meaning](https://lessonfollowup.com/practice/e/acc-terms-b1-match.html): Matching, Accounting and finance. Match each term with its meaning.
 - [Accounting English: typical Czech mistakes](https://lessonfollowup.com/practice/e/acc-mistakes-b1-circle.html): Choose the right form, Accounting and finance. Tap the right form.
@@ -1864,6 +1883,8 @@ Good to know:
 - [Listening Part 2: school radio](https://lessonfollowup.com/practice/e/b2s-l2-radio.html): Listening, B2 First for Schools. Complete the sentences with a word or a short phrase.
 - [Listening Part 3: first jobs](https://lessonfollowup.com/practice/e/b2s-l3-jobs.html): Listening, B2 First for Schools. Match each speaker with a sentence.
 - [Listening Part 4: a young writer](https://lessonfollowup.com/practice/e/b2s-l4-author.html): Listening, B2 First for Schools. Listen to the interview and choose A, B or C.
+- [Moving the launch: office words](https://lessonfollowup.com/practice/e/listen-business-launch.html): Listening, Listening: everyday situations. Listen to the meeting again for the business words.
+- [Why do we still do it this way?](https://lessonfollowup.com/practice/e/listen-stillyet-bookkeeping.html): Listening, Listening: everyday situations. Listen to the lecture again and pay attention to still, yet and even.
 - [Accounting concepts: choose the best answer](https://lessonfollowup.com/practice/e/acc-concepts-b2-quiz.html): Multiple choice, Accounting and finance. Choose the best word or phrase.
 - [Reporting and audit: fill the gap](https://lessonfollowup.com/practice/e/acc-reporting-b2-gap.html): Gap fill, Accounting and finance. Write one word.
 - [Advanced accounting terms: match the definition](https://lessonfollowup.com/practice/e/acc-terms-b2-match.html): Matching, Accounting and finance. Match each term with its meaning.
@@ -2024,6 +2045,8 @@ Good to know:
 - [Listening Part 2: counting stars](https://lessonfollowup.com/practice/e/cae-l2-night.html): Listening, C1 Advanced: exam practice. Complete the sentences with a word or a short phrase.
 - [Listening Part 3: two years of translating](https://lessonfollowup.com/practice/e/cae-l3-bread.html): Listening, C1 Advanced: exam practice. Listen to the interview and choose A, B, C or D.
 - [Listening Part 4: five people who changed something](https://lessonfollowup.com/practice/e/cae-l4-changes.html): Listening, C1 Advanced: exam practice. Two tasks: match each speaker with a reason and with a result.
+- [What was left unsaid? Three short talks](https://lessonfollowup.com/practice/e/listen-ellipsis-extracts.html): Listening, Listening: everyday situations. Listen to the three talks again and work out what the short answers stand for.
+- [So who won? Careful claims about the emus](https://lessonfollowup.com/practice/e/listen-hedging-emu.html): Listening, Listening: everyday situations. Listen to the Emu War again and notice how the speaker avoids claiming too much.
 
 ## Blog
 - [Blog index](https://lessonfollowup.com/blog/index.html): short answers to English questions, each with a free exercise.
