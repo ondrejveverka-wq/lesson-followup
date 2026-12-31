@@ -1,0 +1,46 @@
+topic: B2 First: exam practice
+title: Seven parts, one clear plan
+lead: B2 First (many people still call it FCE) rewards people who know what each part wants. Here is the reading paper on one page, with practice for every part. ~ B2 First (hodně lidí mu pořád říká FCE) přeje těm, kdo vědí, co která část chce. Tady je celá čtecí zkouška na jedné stránce a ke každé části cvičení.
+ws: Key word transformations: two to five words, don’t change the key word, and count a short form (isn’t) as two words.
+wg: He decided to take ___ running. | up | B2
+wg: It is three years ___ I last saw her. | since | B2
+wg: The match was called ___ because of the snow. | off | B2
+wg: Not ___ did I sleep better, but I also felt calmer. | only | B2
+wg: The opening was a great ___ (SUCCEED). | success | B2
+wg: It is ___ (POSSIBLE) to fall asleep with that noise. | impossible | B2
+wg: I’d rather ___ (stay) at home tonight. | stay | B2
+wg: I wish I ___ (start) lessons sooner. | had started | B2
+see: Word formation; Phrasal verbs; Reported speech
+src: Cambridge English, Cambridge Dictionary, Cambridge Grammar
+## The four papers || Čtyři části
+| Paper | Time | What you do
+| **Reading and Use of English** ~ čtení a gramatika se slovní zásobou | 1 hour 15 minutes | 7 parts, 52 questions
+| **Writing** ~ psaní | 1 hour 20 minutes | an essay, then one more text you choose, 140 to 190 words each
+| **Listening** ~ poslech | about 40 minutes | 4 parts, 30 questions, you hear everything twice
+| **Speaking** ~ mluvení | 14 minutes for a pair | 4 parts, with another candidate
+Check the official page before your exam, because details can change. ~ Před zkouškou se podívej na oficiální stránku, detaily se můžou změnit.
+
+## Use of English: Parts 1 to 4 || Use of English: části 1 až 4
+| Part | What you do | Try it
+| **1** | choose the word, 8 gaps ~ vyber slovo | [[b2x-u1-run|A morning runner]], [[b2x-u1-market|The Sunday market]]
+| **2** | write one word, 8 gaps ~ napiš jedno slovo | [[b2x-u2-moving|A year in Porto]], [[b2x-u2-phone|A week without a phone]]
+| **3** | change the word, 8 gaps ~ změň slovo | [[b2x-u3-library|The new library]], [[b2x-u3-sleep|Why we need sleep]]
+| **4** | rewrite with a key word, 6 sentences ~ přepiš s klíčovým slovem | [[b2x-u4-transform-1|Key words 1]], [[b2x-u4-transform-2|Key words 2]]
+In Part 1 all four words often mean nearly the same. Look at the words next to the gap. In Part 4 each answer is worth up to two points, so write something even if you are sure of only half. ~ V části 1 mají všechna čtyři slova často skoro stejný význam. Dívej se na slova vedle mezery. V části 4 je každá odpověď až za dva body, takže něco napiš, i když si jsi jistý jen polovinou.
+| Part 3: ask yourself ~ zeptej se | Example
+| **Noun, verb, adjective or adverb?** ~ jaký slovní druh? | a great ___ (SUCCEED) → success
+| **Positive or negative?** ~ kladné, nebo záporné? | very ___ (COMFORT) → uncomfortable
+| **One or more?** ~ jedno, nebo víc? | one of the basic ___ (NEED) → needs
+
+## Reading: Parts 5 to 7 || Čtení: části 5 až 7
+| Part | Watch out | Try it
+| **5** | an answer can be true in the text and still not answer the question ~ i pravdivá věta nemusí odpovídat na otázku | [[b2x-r5-repair|The Saturday repair table]]
+| **6** | check the words on both sides of the gap: it, there, however ~ sleduj slova před i za mezerou | [[b2x-r6-night|A night in the museum]]
+| **7** | read the questions first, then look for the same idea in other words ~ nejdřív otázky, pak stejná myšlenka jinými slovy | [[b2x-r7-languages|Four people and their languages]]
+
+! It’s three years I didn’t see her. → It’s three years since I saw her. ~ Since + minulý čas prostý.
+! He suggested me to go. → He suggested that I should go. ~ Po suggest nepatří osoba + to.
+! Despite of the rain → despite the rain, in spite of the rain ~ Despite bez of.
+! I wish I would have started earlier. → I wish I had started earlier. ~ Lítost nad minulostí: wish + had.
+? Do I lose points for a wrong answer? || No, so never leave a gap empty. ~ Ztratím body za špatnou odpověď? || Ne, proto nikdy nenechávej mezeru prázdnou.
+? How many words can I write in Part 4? || From two to five, including the key word. A short form like isn’t counts as two words. ~ Kolik slov můžu napsat v části 4? || Dvě až pět včetně klíčového slova. Zkrácený tvar jako isn’t se počítá za dvě slova.
