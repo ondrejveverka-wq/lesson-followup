@@ -382,5 +382,9 @@
  "Maturita: exam practice": {
   "file": "maturita-exam-practice-worksheet.png",
   "level": "B1"
+ },
+ "B2 First: exam practice": {
+  "file": "b2-first-exam-practice-worksheet.png",
+  "level": "B2"
  }
 }
