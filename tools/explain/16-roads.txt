@@ -2406,3 +2406,115 @@ mat-l4-short|0|The dentist “moved you to Friday”.|Přesunuli to na pátek.
 mat-l4-short|1|“Platform five, not three”.|Nástupiště 5 místo 3.
 mat-l4-short|2|“I’d guessed the ending”.|Konec uhodl v půlce.
 mat-l4-short|3|You can “swap it for another size”.|Vyměnit za jinou velikost.
+b2x-l1-short|0|The food was fine, but he “expected to remember it the next day”.|Jídlo nebylo špatné, ale čekal víc.
+b2x-l1-short|1|Only Monday: the main pool “will be shut on Monday”.|Jen v pondělí.
+b2x-l1-short|2|“You’ll fix it faster after ten minutes outside”.|Přemlouvá k přestávce.
+b2x-l1-short|3|She can’t “stop changing things and hand the work in”.|Neumí práci dokončit a odevzdat.
+b2x-l1-short|4|First “you only bought it in the spring”, then “I suppose”.|Nejdřív se diví, pak to chápe.
+b2x-l1-short|5|The moment “when the whole room goes quiet”.|Ticho před začátkem.
+b2x-l1-short|6|“We’ll ring you”, so no need to call.|Počkat na telefonát.
+b2x-l1-short|7|Tom is “always saying he likes things the way they are”.|Tom nemá rád změny.
+b2x-l2-bees|0|“I was an accountant when I started”.|Byla účetní.
+b2x-l2-bees|1|“It lasted eight weeks”.|Osm týdnů.
+b2x-l2-bees|2|“It was staying calm”.|Zůstat v klidu.
+b2x-l2-bees|3|Not stings: what worried them “was the weight”.|Šlo o váhu.
+b2x-l2-bees|4|“From the lime trees along the river”.|Z lip u řeky.
+b2x-l2-bees|5|“It’s wasps in late summer”.|Vosy.
+b2x-l2-bees|6|“Once a week, always in the morning”.|Jednou týdně.
+b2x-l2-bees|7|“To raise money for children’s books”.|Na dětské knihy.
+b2x-l2-bees|8|“Join a club”.|Do klubu.
+b2x-l2-bees|9|“Talk to your neighbours”.|Se sousedy.
+b2x-l3-moving|0|Her mother “can’t manage the stairs any more”.|Stará se o maminku.
+b2x-l3-moving|1|Half their money “went on rent”.|Nájem byl moc drahý.
+b2x-l3-moving|2|She had wanted it for “ten years”.|Deset let o tom mluvila.
+b2x-l3-moving|3|“The company moved” and he likes his work.|Firma se přestěhovala.
+b2x-l3-moving|4|They wanted a place “where someone notices if you’re ill”.|Chtěli sousedy, kteří se o sebe zajímají.
+b2x-l4-repair|0|He was “furious that it was built that way”.|Naštval ho neotvíratelný toustovač.
+b2x-l4-repair|1|“There was a queue before we unlocked the door”.|Fronta ještě před otevřením.
+b2x-l4-repair|2|“You sit next to the volunteer”.|Mají opravovat spolu.
+b2x-l4-repair|3|“Anything that’s glued shut”.|Slepené věci.
+b2x-l4-repair|4|“You learn to slow down”.|Je trpělivější.
+b2x-l4-repair|5|The man “sends people to us”.|Posílají si zákazníky.
+b2x-l4-repair|6|“What I’d really like is to get into schools”.|Chce do škol.
+cae-l1-extracts|0|“In the end I ran out of excuses”.|Došly mu výmluvy.
+cae-l1-extracts|1|What keeps him awake is “telling my team”.|Jak to řekne týmu.
+cae-l1-extracts|2|“Three paragraphs beside a picture of an apple”.|Příliš dlouhé popisky.
+cae-l1-extracts|3|She tells him to “leave your glasses in your bag”.|Ať nečte popisky.
+cae-l1-extracts|4|Only “the nervous ones obeyed me”.|Zákaz dodržovali jen ti nejistí.
+cae-l1-extracts|5|Some “had never doubted anything that was nicely punctuated”.|Nevěřit všemu jen proto, že to vypadá hezky.
+cae-l2-night|0|“I trained as a midwife”.|Na porodní asistentku.
+cae-l2-night|1|The evidence “concerned moths”.|O můrách.
+cae-l2-night|2|“Inside a picture frame”.|V rámečku na obraz.
+cae-l2-night|3|“Was about safety”.|Bezpečnosti.
+cae-l2-night|4|“Aimed at the ground”.|K zemi.
+cae-l2-night|5|“Bulbs of a warmer colour”.|Teplejší.
+cae-l2-night|6|“The owner of a care home”.|Domova pro seniory.
+cae-l2-night|7|“A garden centre and two sports grounds”.|Zahradní centrum.
+cae-l3-bread|0|The author’s mother “recognised their kitchen”.|Maminka autorky v tom poznala jejich kuchyň.
+cae-l3-bread|1|“A sentence nobody can follow is a broken sentence”.|Věta musí být srozumitelná.
+cae-l3-bread|2|“I’d rather readers knew that someone had been there”.|Čtenář má vědět, že tam někdo byl.
+cae-l3-bread|3|Her characters “insult each other by being formal”.|Zdvořilost jako urážka.
+cae-l3-bread|4|He was “translating her explanations instead of her book”.|Překládal její vysvětlení místo knihy.
+cae-l3-bread|5|A publisher may decide that “nearly well will do”.|Že bude stačit skoro dobře.
+cae-l4-changes|0|The garage wanted “more than the thing was worth”.|Oprava stála víc než auto.
+cae-l4-changes|1|“My daughter, who’s nine, asked why”.|Zeptala se ho dcera.
+cae-l4-changes|2|“The doctor used the word pressure twice”.|Lékař mluvil o tlaku.
+cae-l4-changes|3|He “couldn’t bear her being better” than him.|Nesnesl, že je v tom lepší.
+cae-l4-changes|4|“I wanted to finish my thesis”.|Chtěla dopsat diplomku.
+cae-l4-changes|5|“I read again”.|Zase čte.
+cae-l4-changes|6|He discovered “how long an evening is”.|Zjistil, jak dlouhý je večer.
+cae-l4-changes|7|“I’ve stopped snapping at people”.|Už na lidi neštěká.
+cae-l4-changes|8|He is “thirty pounds a week better off”.|Ušetří třicet liber týdně.
+cae-l4-changes|9|Friends “have more or less stopped inviting me”.|Kamarádi ji přestali zvát.
+b1x-l2-short|0|“I couldn’t see a thing”.|Nic neviděl.
+b1x-l2-short|1|It is “too tight across the shoulders”.|Je těsný v ramenou.
+b1x-l2-short|2|The roundabout: “I still can’t manage” it.|Kruhový objezd.
+b1x-l2-short|3|“Let’s make her that lemon cake”.|Citronový koláč.
+b1x-l2-short|4|He is “missing my stop” because of it.|Tak čte, že přejíždí zastávku.
+b1x-l2-short|5|Only “the café is shut”.|Jen kavárna.
+b1s-l2-short|0|“I had to look after my little brother”.|Hlídal bratra.
+b1s-l2-short|1|“The best bit was the boat”.|Loď.
+b1s-l2-short|2|He “can’t work out how to begin”.|Neví, jak začít.
+b1s-l2-short|3|“What about tickets for that climbing wall”?|Lístky na lezeckou stěnu.
+b1s-l2-short|4|“The chain broke at lunchtime”.|Prasklý řetěz.
+b1s-l2-short|5|“You have to tidy up properly”.|Uklidit po sobě.
+b1s-l3-club|0|“We meet on Wednesdays”, not Fridays.|Ve středu.
+b1s-l3-club|1|The poster is wrong: “we’ll be in room twelve”.|Učebna dvanáct.
+b1s-l3-club|2|“A cartoon from Japan”.|Z Japonska.
+b1s-l3-club|3|“It costs one pound each time”.|Jednu libru.
+b1s-l3-club|4|“Please bring a cushion too”.|Polštářek.
+b1s-l3-club|5|She is “from the drama department”.|Dramatické výchovy.
+b1s-l4-swim|0|“I was scared of water”.|Bála se vody.
+b1s-l4-swim|1|It is “going to bed at nine”.|Chodit brzy spát.
+b1s-l4-swim|2|“I do it straight after school”.|Hned po škole.
+b1s-l4-swim|3|The girl “was about to give up”.|Pomohla kamarádce nevzdat to.
+b1s-l4-swim|4|“I’d like to teach little kids”.|Učit malé děti.
+b2s-l1-short|0|“You get all the best lines”.|Užila si ji.
+b2s-l1-short|1|Parents come “at ten, not nine”.|Čas otevření.
+b2s-l1-short|2|“Talk to him first”.|Radí nespěchat.
+b2s-l1-short|3|Nobody knows “what I was like when I was seven”.|Může začít znovu.
+b2s-l1-short|4|First “after eight years”, then “I suppose”.|Diví se a pak chápe.
+b2s-l1-short|5|He has “never heard our lot sing like that”.|Fanoušci.
+b2s-l1-short|6|They go “to the charity shop”.|Jdou do charity.
+b2s-l1-short|7|“They asked why”.|Učil se data, ne souvislosti.
+b2s-l2-radio|0|A teacher found “two old microphones”.|Mikrofony.
+b2s-l2-radio|1|It “used to be a storeroom”.|Skladem.
+b2s-l2-radio|2|“With egg boxes”.|Obaly od vajec.
+b2s-l2-radio|3|They stop to listen to “the interviews”.|Rozhovory.
+b2s-l2-radio|4|“It’s listening”.|Poslouchat.
+b2s-l2-radio|5|“A fire alarm test went out live”.|Požárního poplachu.
+b2s-l2-radio|6|“What I’ve gained is confidence”.|Sebevědomí.
+b2s-l2-radio|7|“We spent it on headphones”.|Sluchátka.
+b2s-l2-radio|8|“You need to be reliable”.|Spolehliví.
+b2s-l3-jobs|0|What shocked her was “how rude people can be”.|Překvapilo ji chování lidí.
+b2s-l3-jobs|1|The free lesson is “worth far more” than money.|Lekce je víc než peníze.
+b2s-l3-jobs|2|“Now I can talk to anyone”.|Už se nestydí.
+b2s-l3-jobs|3|“I’m saving for a drum kit”.|Šetří na bicí.
+b2s-l3-jobs|4|She now wants “to cook for a living”.|Chce být kuchařka.
+b2s-l4-author|0|“I was drawing maps of an island”.|Kreslil mapy ostrova.
+b2s-l4-author|1|“I was afraid they’d be kind”.|Bál se zdvořilé chvály.
+b2s-l4-author|2|“He said chapter three was boring”.|Řekl mu pravdu.
+b2s-l4-author|3|She “just lent me books”.|Půjčovala knihy a ptala se.
+b2s-l4-author|4|“For twenty minutes on the bus”.|V autobuse.
+b2s-l4-author|5|He wanted to “change the ending”.|Chtěl změnit konec.
+b2s-l4-author|6|“Finish something bad”.|Dokonči to, i když je to špatné.
