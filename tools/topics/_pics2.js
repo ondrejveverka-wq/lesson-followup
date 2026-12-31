@@ -1,0 +1,23 @@
+/* Drawings made with the kit in _draw.js. name: [the drawing, what the English in it means in Czech]. In an article: pic('name'), in a .txt article: "pic: name". */
+const { pair, rows, flow, down, talk, time, scale, blocks } = require('./_draw.js');
+module.exports = {
+  'tenses-now': [() => time('Four lines around now. I cook every day: many dots. I’m cooking: a bar on now. I’ve cooked dinner: a dot before now with an arrow to now. I’ve been cooking since five: a band that ends now.',
+    [['I *cook*.', 'many 40 90 140 200 250 300', 'every day'], ['I’*m cooking*.', 'bar 140 200', 'now'], ['I’*ve cooked* dinner.', 'to 84 168; dot 80', 'it’s ready'], ['I’*ve been cooking*.', 'to 70 168', 'since five']]),
+    'I cook = vařím (každý den). I’m cooking = právě vařím. I’ve cooked dinner = uvařil jsem večeři (je hotová). I’ve been cooking since five = vařím od pěti.'],
+  'tenses-then': [() => time('Four lines around eight o’clock yesterday. I cooked at eight: a dot. I was cooking: a bar over eight. I had cooked: a dot before eight. I had been cooking: a band that ends at eight.',
+    [['I *cooked*.', 'dot 170', 'at eight'], ['I *was cooking*.', 'bar 120 220', 'at eight'], ['I *had cooked*.', 'dot 80', 'before eight'], ['I *had been cooking*.', 'to 60 168', 'for two hours']], { mark: 'yesterday at 8' }),
+    'Všechno včera kolem osmé. I cooked = v osm jsem uvařil. I was cooking = v osm jsem zrovna vařil. I had cooked = před osmou už bylo uvařeno. I had been cooking = v osm už jsem vařil dvě hodiny.'],
+  'tenses-future': [() => time('Three lines around eight o’clock tomorrow. I will cook at eight: a dot. I will be cooking: a bar over eight. I will have cooked: a dot before eight.',
+    [['I’*ll cook*.', 'dot 220', 'at eight'], ['I’*ll be cooking*.', 'bar 170 270', 'at eight'], ['I’*ll have cooked*.', 'dot 130', 'by eight']], { mark: 'tomorrow at 8', at: 220 }),
+    'Všechno zítra kolem osmé. I’ll cook = v osm uvařím. I’ll be cooking = v osm budu zrovna vařit. I’ll have cooked = do osmi budu mít uvařeno.'],
+  'short-how': [() => flow('How a short form is made: I am, I’m. She is, she’s. Do not, don’t. Will not, won’t.', [['I *a*m', 'I’m'], ['she *i*s', 'she’s'], ['do n*o*t', 'don’t'], ['will not', '*won’t*', 'This one changes more. Learn it.']]),
+    'Apostrof stojí místo vypadlého písmene: I am, I’m. Will not se mění víc: won’t.'],
+  'short-its': [() => pair('It’s sleeping: it is. Its nose: the nose of the dog.', ['dog', 'It’*s* sleeping.', 'it is'], ['dog', '*Its* nose is wet.', 'the dog’s nose']), 'It’s sleeping = spí (it is). Its nose = jeho čumák, bez apostrofu.'],
+  'short-end': [() => talk('Are you tired? Yes, I am. Not: Yes, I’m. Is he tired? No, he isn’t.', [['L', 'Are you tired?'], ['R', 'Yes, *I am*.'], ['L', 'Is he tired?'], ['R', 'No, he *isn’t*.']]), 'Na konci věty píšeme celé I am (ne „Yes, I’m“). Zápor zkrátit jde: he isn’t.'],
+  'spell-y': [() => flow('City, cities. Boy, boys. Study, studied. Play, played.', [['ci*ty*', 'ci*ties*', 't + y: y changes to ie'], ['b*oy*', 'b*oys*', 'o + y: y stays'], ['stu*dy*', 'stu*died*'], ['pl*ay*', 'pl*ayed*']]), 'Souhláska + y: y se mění (cities, studied). Samohláska + y: y zůstává (boys, played).'],
+  'spell-double': [() => flow('Stop, stopping: one short vowel and one consonant. Rain, raining: two vowels. Help, helping: two consonants.', [['st*op*', 'sto*pp*ing', '1 vowel + 1 consonant: double it'], ['r*ain*', 'raining', '2 vowels: no change'], ['he*lp*', 'helping', '2 consonants: no change']]), 'Jedna samohláska + jedna souhláska: souhláska se zdvojí (stopping). Dvě samohlásky nebo dvě souhlásky: nic se nemění.'],
+  'spell-e': [() => flow('Make, making. Dance, danced. See, seeing.', [['mak*e*', 'making', '-ing: e goes away'], ['danc*e*', 'dance*d*', '-ed: add only d'], ['s*ee*', 's*ee*ing', '-ee: both stay']]), 'Před -ing e zmizí (making), v minulém čase přidáš jen d (danced), -ee zůstává (seeing).'],
+  'us-just': [() => talk('A British person says: I’ve just eaten. An American says: I just ate.', [['L', 'British:', 'I’*ve* just *eaten*.'], ['R', 'American:', 'I just *ate*.']]), 'Britsky: I’ve just eaten. Americky často: I just ate. Obojí = právě jsem jedl.'],
+  'us-spell': [() => flow('British colour, American color. Centre, center. Travelling, traveling. Organise, organize.', [['col*our*', 'col*or*'], ['cen*tre*', 'cen*ter*'], ['trave*ll*ing', 'trave*l*ing'], ['organi*s*e', 'organi*z*e', 'left: British, right: American']]), 'Vlevo britský pravopis, vpravo americký.'],
+  'us-got': [() => pair('British: It has got cold. American: It has gotten cold.', ['rain', 'It has *got* cold.', 'British'], ['rain', 'It has *gotten* cold.', 'American']), 'Britsky has got cold, americky has gotten cold = ochladilo se.'],
+};

@@ -2435,6 +2435,119 @@ pvab-fix-write|1|Get back to somebody.|Get back to somebody.
 pvab-fix-write|2|Keep away from.|Keep away from.
 pvab-fix-write|3|Throw, threw, thrown.|Throw, threw, thrown.
 pvab-fix-write|4|Come, came, come. Yesterday needs the past.|Come, came, come. Yesterday chce minulý čas.
+tns-now-circle|0|Look! = it is happening now: am, is, are + -ing.|Look! = děje se to teď: am, is, are + -ing.
+tns-now-circle|1|Every day: present simple.|Every day: přítomný čas prostý.
+tns-now-circle|2|Like is a state, not an action: no -ing.|Like je stav, ne děj: bez -ing.
+tns-now-circle|3|Now, while we speak.|Teď, když mluvíme.
+tns-now-circle|4|It is always true, not only now.|Platí to pořád, ne jen teď.
+tns-now-circle|5|Today is different from usual: -ing.|Dneska je to jinak než obvykle: -ing.
+tns-past-circle|0|Yesterday is finished time: past simple.|Yesterday je uzavřený čas: minulý čas prostý.
+tns-past-circle|1|The result is important now: have + third form.|Důležitý je výsledek teď: have + třetí tvar.
+tns-past-circle|2|It was in progress when something else happened.|Zrovna to probíhalo, když se stalo něco jiného.
+tns-past-circle|3|Ever = at any time until now.|Ever = kdykoli až do teď.
+tns-past-circle|4|Have known + since: it started then and is still true.|Have known + since: začalo to tehdy a platí to dodnes.
+tns-past-circle|5|The train left before we came: had + third form.|Vlak odjel, než jsme přišli: had + třetí tvar.
+tns-name-quiz|0|Past simple: it is finished.|Minulý čas prostý: už to skončilo.
+tns-name-quiz|1|Present perfect + for: it started in the past and is still true.|Předpřítomný čas + for: začalo to dřív a platí to dodnes.
+tns-name-quiz|2|Past continuous: it was in progress at that moment.|Minulý průběhový: v tu chvíli to probíhalo.
+tns-name-quiz|3|Past perfect: it happened before I arrived.|Předminulý čas: stalo se to, než jsem přišel.
+tns-name-quiz|4|Will be + -ing: in progress at that time.|Will be + -ing: v tu dobu to bude probíhat.
+tns-name-quiz|5|Will have + third form: ready before that time.|Will have + třetí tvar: hotové před tou dobou.
+tns-form-gap|0|Every Sunday + she: verb + -s.|Every Sunday + she: sloveso + -s.
+tns-form-gap|1|Now: is + -ing. Have a shower is an action.|Teď: is + -ing. Have a shower je děj.
+tns-form-gap|2|Last week: past simple. Buy, bought.|Last week: minulý čas prostý. Buy, bought.
+tns-form-gap|3|Yet: have + third form.|Yet: have + třetí tvar.
+tns-form-gap|4|How long … until now: have been working.|How long … až do teď: have been working.
+tns-form-gap|5|Before that moment in the past: had + third form.|Před tou chvílí v minulosti: had + třetí tvar.
+tns-fix-write|0|Know is a state: no -ing.|Know je stav: bez -ing.
+tns-fix-write|1|Yesterday needs the past simple.|Yesterday chce minulý čas prostý.
+tns-fix-write|2|She + verb + -s.|She + sloveso + -s.
+tns-fix-write|3|Since: from then until now, so have.|Since: odtehdy až do teď, proto have.
+tns-fix-write|4|After did the verb is in its first form.|Po did je sloveso v prvním tvaru.
+shf-write-gap|0|I am, I’m: the apostrophe is in the place of a.|I am, I’m: apostrof stojí místo a.
+shf-write-gap|1|Do not, don’t: the apostrophe is in the place of o.|Do not, don’t: apostrof stojí místo o.
+shf-write-gap|2|It is, it’s.|It is, it’s.
+shf-write-gap|3|Will not changes more: won’t.|Will not se mění víc: won’t.
+shf-write-gap|4|They have, they’ve.|They have, they’ve.
+shf-write-gap|5|Cannot is one word. Short: can’t.|Cannot je jedno slovo. Zkráceně can’t.
+shf-s-quiz|0|After ’s there is the third form (finished) and an object: she has finished.|Po ’s je třetí tvar (finished) a předmět: she has finished.
+shf-s-quiz|1|After ’s there is waiting: he is waiting.|Po ’s je waiting: he is waiting.
+shf-s-quiz|2|Let’s = let us.|Let’s = let us.
+shf-s-quiz|3|I’d like = I would like.|I’d like = I would like.
+shf-s-quiz|4|After ’d there is the third form (eaten): they had eaten.|Po ’d je třetí tvar (eaten): they had eaten.
+shf-s-quiz|5|What has happened: has + third form.|What has happened: has + třetí tvar.
+shf-its-circle|0|It is my birthday: it’s.|It is my birthday: it’s.
+shf-its-circle|1|Whose ball? Its, no apostrophe.|Čí míček? Its, bez apostrofu.
+shf-its-circle|2|You are late: you’re.|You are late: you’re.
+shf-its-circle|3|Whose umbrella? Your.|Čí deštník? Your.
+shf-its-circle|4|They are at school: they’re.|They are at school: they’re.
+shf-its-circle|5|Who is that girl: who’s.|Who is that girl: who’s.
+shf-end-quiz|0|Yes, I am. At the end it is never I’m.|Yes, I am. Na konci nikdy I’m.
+shf-end-quiz|1|Negative short forms can stand at the end.|Záporné zkrácené tvary na konci stát můžou.
+shf-end-quiz|2|Yes, they have. In full at the end.|Yes, they have. Na konci celé.
+shf-end-quiz|3|The sentence ends here, so is stays in full.|Věta tady končí, proto is zůstane celé.
+shf-end-quiz|4|Yes, I will. In full at the end.|Yes, I will. Na konci celé.
+shf-fix-write|0|I am not has only one short form: I’m not.|I am not má jen jeden zkrácený tvar: I’m not.
+shf-fix-write|1|Whose leg? Its.|Čí noha? Its.
+shf-fix-write|2|He doesn’t: the apostrophe goes between n and t.|He doesn’t: apostrof je mezi n a t.
+shf-fix-write|3|You are: you’re.|You are: you’re.
+shf-fix-write|4|Will not, won’t.|Will not, won’t.
+spr-s-gap|0|T + y: y changes to ie, cities.|T + y: y se mění na ie, cities.
+spr-s-gap|1|After -ch add -es.|Po -ch přidej -es.
+spr-s-gap|2|After -x add -es.|Po -x přidej -es.
+spr-s-gap|3|O + y: y stays, boys.|O + y: y zůstává, boys.
+spr-s-gap|4|D + y: studies.|D + y: studies.
+spr-s-gap|5|Potatoes and tomatoes have -es.|Potatoes a tomatoes mají -es.
+spr-ing-circle|0|One vowel + one consonant: double it.|Jedna samohláska + jedna souhláska: zdvoj ji.
+spr-ing-circle|1|E goes away before -ing.|Před -ing e zmizí.
+spr-ing-circle|2|Lie: ie changes to y, lying.|Lie: ie se mění na y, lying.
+spr-ing-circle|3|Two vowels before n: no change.|Dvě samohlásky před n: nic se nemění.
+spr-ing-circle|4|Y stays before -ing.|Před -ing y zůstává.
+spr-ing-circle|5|Open: the stress is on o, so n stays single.|Open: přízvuk je na o, proto jen jedno n.
+spr-ed-gap|0|One vowel + one consonant: stopped.|Jedna samohláska + jedna souhláska: stopped.
+spr-ed-gap|1|R + y: tried.|R + y: tried.
+spr-ed-gap|2|A + y: played.|A + y: played.
+spr-ed-gap|3|The verb ends in -e: add only d.|Sloveso končí na -e: přidej jen d.
+spr-ed-gap|4|The stress is at the beginning, so t stays single.|Přízvuk je na začátku, proto jen jedno t.
+spr-ed-gap|5|The stress is on -fer: double the r.|Přízvuk je na -fer: zdvoj r.
+spr-adj-quiz|0|Big: double the g.|Big: zdvoj g.
+spr-adj-quiz|1|P + y: happier.|P + y: happier.
+spr-adj-quiz|2|Terrible: -le changes to -ly.|Terrible: -le se mění na -ly.
+spr-adj-quiz|3|Easy: y changes to i, easily.|Easy: y se mění na i, easily.
+spr-adj-quiz|4|Hot: double the t.|Hot: zdvoj t.
+spr-adj-quiz|5|Polite: e stays before -ly.|Polite: před -ly e zůstává.
+spr-fix-write|0|D + y: studies.|D + y: studies.
+spr-fix-write|1|E goes away before -ing.|Před -ing e zmizí.
+spr-fix-write|2|Plan: double the n.|Plan: zdvoj n.
+spr-fix-write|3|B + y: babies.|B + y: babies.
+spr-fix-write|4|The ending is always -ed.|Koncovka je vždycky -ed.
+spr-fix-write|5|Stop: double the p.|Stop: zdvoj p.
+amb-which-quiz|0|In American English the past simple is common with already.|V americké angličtině je s already běžný minulý čas prostý.
+amb-which-quiz|1|American: on the weekend. British: at the weekend.|Americky on the weekend, britsky at the weekend.
+amb-which-quiz|2|American: get, got, gotten.|Americky: get, got, gotten.
+amb-which-quiz|3|American: in the hospital. British: in hospital.|Americky in the hospital, britsky in hospital.
+amb-which-quiz|4|American: on a street. British: in a street.|Americky on a street, britsky in a street.
+amb-spell-gap|0|British -our, American -or.|Britsky -our, americky -or.
+amb-spell-gap|1|British -tre, American -ter.|Britsky -tre, americky -ter.
+amb-spell-gap|2|American: one l.|Americky jen jedno l.
+amb-spell-gap|3|American: -ize.|Americky -ize.
+amb-spell-gap|4|American: one l.|Americky jen jedno l.
+amb-say-circle|0|American: should we. Shall is unusual there.|Americky should we. Shall se tam moc nepoužívá.
+amb-say-circle|1|American: fill out. In British English both are fine.|Americky fill out. V britské angličtině jde obojí.
+amb-say-circle|2|American: take a shower. British: have a shower.|Americky take a shower, britsky have a shower.
+amb-say-circle|3|American: the team is. In British English also the team are.|Americky the team is. V britské angličtině i the team are.
+amb-say-circle|4|American: get along with. British: get on with.|Americky get along with, britsky get on with.
+amb-say-circle|5|American: Monday through Friday, Friday included.|Americky Monday through Friday, včetně pátku.
+amb-back-gap|0|British: at the weekend.|Britsky at the weekend.
+amb-back-gap|1|British: have a bath.|Britsky have a bath.
+amb-back-gap|2|British: get, got, got.|Britsky get, got, got.
+amb-back-gap|3|British: present perfect with yet.|Britsky s yet předpřítomný čas.
+amb-back-gap|4|British: in hospital, without the.|Britsky in hospital, bez the.
+amb-fix-write|0|British: favourite.|Britsky favourite.
+amb-fix-write|1|British: in a street.|Britsky in a street.
+amb-fix-write|2|British: double l, travelled.|Britsky dvě l: travelled.
+amb-fix-write|3|British: at the weekend.|Britsky at the weekend.
+amb-fix-write|4|British: got.|Britsky got.
 dip-soften-quiz|0|I’m not sure and quite make the same message softer.|I’m not sure a quite zjemní totéž sdělení.
 dip-soften-quiz|1|A polite no has two parts: something kind and then I’m afraid.|Zdvořilé ne má dvě části: něco milého a potom I’m afraid.
 dip-soften-quiz|2|We makes it a common job, and the question leaves space.|We z toho dělá společný úkol a otázka nechává prostor.
