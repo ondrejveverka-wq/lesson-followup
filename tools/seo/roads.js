@@ -212,4 +212,96 @@ module.exports = {
     after: ['fc-which-quiz', 'fc-trip-order', 'listen-next-summer-b2'],
     later: [['fc-plans-gap', 'fc-fix-write'], ['fc-form-gap', 'fc-report-write']],
   },
+  'Adjectives and adverbs': {
+    after: ['av-hardly-quiz', 'av-fix-write', 'listen-adverbs-inventor'],
+    later: [['av-hard-gap', 'av-senses-circle'], ['av-exam-order', 'av-driver-dialogue']],
+  },
+  'Requests, offers and invitations': {
+    after: ['rq-restaurant-dialogue', 'rq-polite-write', 'listen-requests-restaurant'],
+    later: [['rq-favour-quiz', 'rq-reply-circle'], ['rq-invite-order', 'rq-fix-write']],
+  },
+  'Two nouns together': {
+    after: ['nn-make-write', 'nn-fix-write', 'listen-nouns-library'],
+    later: [['nn-shop-quiz', 'nn-home-circle'], ['nn-station-order', 'nn-trip-gap']],
+  },
+  'Clothes': {
+    after: ['clothes-quiz', 'clothes-wear-circle', 'listen-clothes-jacket'],
+    later: [['clothes-shop-quiz', 'clothes-morning-gap'], ['clothes-suitcase-order', 'clothes-fix-write']],
+  },
+  'Irregular verbs': {
+    after: ['iv-third-gap', 'iv-have-quiz', 'listen-irregular-eiffel'],
+    later: [['iv-pairs-circle', 'iv-fix-write'], ['iv-done-circle', 'iv-news-order']],
+  },
+  'Be used to, get used to': {
+    after: ['beused-habit-write', 'beused-job-gap', 'listen-usedto-grandma'],
+    later: [['beused-abroad-dialogue', 'beused-meaning-quiz'], ['beused-form-gap', 'beused-order']],
+  },
+  'Ellipsis and substitution': {
+    after: ['ellipsis-c1-quiz', 'ell-short-quiz', 'listen-ellipsis-extracts'],
+    later: [['ell-leave-order', 'ell-cut-write'], ['ell-formal-circle', 'ell-build-order']],
+  },
+  'Hedging and impersonal passives': {
+    after: ['hedging-c1-quiz', 'hedge-soft-order', 'listen-hedging-emu'],
+    later: [['hedge-passive-write', 'hedge-word-gap'], ['hedge-soften-quiz', 'hedge-build-order']],
+  },
+  'Telling the time': {
+    after: ['time-quiz', 'time-day-quiz', 'listen-time-nighttrain'],
+    later: [['time-past-to-quiz', 'time-when-gap'], ['time-station-dialogue', 'clock-hours-quiz']],
+  },
+  'Spelling and numbers': {
+    after: ['spelling-quiz', 'spelling-gap', 'listen-numbers-flats'],
+    later: [['spell-letters-a-m', 'spell-letters-n-z'], ['spell-letters-all', 'spell-letters-tricky']],
+  },
+  'Rooms, things and furniture': {
+    after: ['house-match', 'room-where-gap', 'listen-rooms-flat'],
+    later: [['room-there-circle', 'room-move-dialogue'], ['room-do-gap', 'room-fix-write']],
+  },
+  'Shopping': {
+    after: ['shopping-traps-quiz', 'shopping-order', 'listen-shopping-pharmacy'],
+    later: [['shopping-quiz', 'shopping-gap'], ['shop-return-dialogue', 'shop-fix-write']],
+  },
+  'Countries & Nationalities': {
+    after: ['countries-quiz', 'cty-language-quiz', 'listen-countries-toast'],
+    later: [['cty-people-gap', 'cty-capital-circle'], ['cty-meet-dialogue', 'cty-fix-write']],
+  },
+  'Hotel stay': {
+    after: ['hotel-sort', 'hotel-problems-match', 'listen-hotel-words'],
+    later: [['htl-words-quiz', 'htl-polite-order'], ['htl-problem-gap', 'htl-fix-write']],
+  },
+  'Business English': {
+    after: ['biz-email-gap-b2', 'biz-phone-order-b1', 'listen-business-launch'],
+    later: [['biz-words-sort-b2', 'biz-false-friends-b2'], ['biz-negotiation-c1', 'biz-vocab-match-c1']],
+  },
+  'Small talk: start, keep going, finish': {
+    after: ['small-talk-dialogue-b1', 'smt-keep-circle', 'listen-smalltalk-neighbours'],
+    later: [['smt-finish-order', 'smt-question-gap'], ['smt-party-dialogue', 'smt-fix-write']],
+  },
+  'All English tenses': {
+    after: ['tns-past-circle', 'tns-name-quiz', 'listen-tenses-yearoff'],
+    later: [['tns-form-gap', 'tns-fix-write'], ['tenses-story-gap', 'tenses-mark-order']],
+  },
+  'In, on, at: places': {
+    after: ['inat-top-gap', 'inat-fix-write', 'listen-places-tourist'],
+    later: [['place-town-dialogue', 'place-map-order'], ['place-fix-circle', 'place-photo-gap']],
+  },
+  'Phrasal verbs: on, off': {
+    after: ['pvof-off-gap', 'pvof-fix-write', 'listen-pvonoff-monday'],
+    later: [['pvon-meet-order', 'pvon-fix-write'], ['pvon-screen-circle', 'pvon-day-gap']],
+  },
+  'Phrasal verbs: up, down': {
+    after: ['pvud-up-quiz', 'pvud-put-gap', 'listen-pvupdown-monday'],
+    later: [['pvud-fix-write', 'pvup-volume-circle'], ['pvup-plan-gap', 'pvup-life-order']],
+  },
+  'Short forms': {
+    after: ['shf-s-quiz', 'shf-fix-write', 'listen-shortforms-airport'],
+    later: [['short-talk-dialogue', 'short-neg-circle'], ['short-meaning-gap', 'short-fix-circle']],
+  },
+  'How often?': {
+    after: ['l-dispatch-desk-5-gap-84', 'l-dispatch-desk-5-flip-85', 'listen-howoften-train'],
+    later: [['l-dispatch-desk-5-match-86', 'l-dispatch-desk-5-gap-87'], ['howoften-order', 'howoften-gap']],
+  },
+  'Still, yet, already, even': {
+    after: ['sy-word-gap', 'sy-order-order', 'listen-stillyet-bookkeeping'],
+    later: [['sy-uz-jeste-quiz', 'sy-house-gap'], ['sy-if-order', 'sy-fix-write']],
+  },
 };

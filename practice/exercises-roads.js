@@ -40384,6 +40384,3192 @@ const ADD = {
    ]
   ],
   "ask": "Would you show your writing to someone?"
+ },
+ "listen-adverbs-inventor": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "adjectives and adverbs"
+  ],
+  "title": "How did it happen? The microwave story",
+  "description": "Listen again to the story of the microwave oven, this time for the words that describe things and actions.",
+  "audio": "audio/listen-inventor-b1.mp3",
+  "before": "Which is used for a thing, “careful” or “carefully”?",
+  "speakers": [
+   "Olga"
+  ],
+  "lines": [
+   [
+    "Olga",
+    "Today on Small Discoveries: a mistake that changed our kitchens."
+   ],
+   [
+    "Olga",
+    "The story begins in America in 1945. Percy Spencer was an engineer. He had left school very early, and most of his knowledge came from books that he read at night. But he was unusually curious."
+   ],
+   [
+    "Olga",
+    "One day he was standing next to a powerful machine that was used for radar. Suddenly he had a strange feeling. The chocolate bar in his pocket was melting. It was messy, but it was also interesting."
+   ],
+   [
+    "Olga",
+    "Other people had probably noticed something similar. Spencer was the one who started asking questions. He put some corn next to the machine, and it turned into popcorn. The next experiment was less successful. An egg exploded, and a colleague got it in the face."
+   ],
+   [
+    "Olga",
+    "The first microwave oven was sold soon after the war. It was as tall as a fridge, extremely heavy and very expensive, so it was useless for a normal family. The development of a smaller oven took about twenty years."
+   ],
+   [
+    "Olga",
+    "Today it is hard to imagine a kitchen without one. So the next time you make a silly mistake, look at it carefully. It could be a discovery."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What kind of person was Percy Spencer?",
+    "options": [
+     "unusually curious",
+     "terribly lazy",
+     "rather shy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did he notice that something was happening?",
+    "options": [
+     "suddenly, he had a strange feeling",
+     "slowly, over many weeks",
+     "somebody politely told him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the melting chocolate like?",
+    "options": [
+     "messy but interesting",
+     "tasty and cheap",
+     "dangerous and boring"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the egg experiment go?",
+    "options": [
+     "less successfully than the popcorn",
+     "very well",
+     "exactly the same as the popcorn"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the first oven useless for a family?",
+    "options": [
+     "It was extremely heavy and very expensive.",
+     "It worked too quickly.",
+     "It was surprisingly small."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should you look at a silly mistake?",
+    "options": [
+     "carefully",
+     "angrily",
+     "quickly"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "curious",
+    "wanting to know about things",
+    "She is a curious child.",
+    "zvědavý"
+   ],
+   [
+    "melt",
+    "become soft or liquid from heat",
+    "The ice is melting.",
+    "tát"
+   ],
+   [
+    "useless",
+    "of no use",
+    "This pen is useless.",
+    "k ničemu"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-requests-restaurant": {
+  "type": "listen",
+  "level": "A1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "requests, offers and invitations"
+  ],
+  "title": "Would you like a coffee? At the restaurant",
+  "description": "Listen to the lunch again and notice how people ask for things and offer them.",
+  "audio": "audio/listen-restaurant-a1.mp3",
+  "before": "What do you say when you want the bill?",
+  "speakers": [
+   "Sara"
+  ],
+  "lines": [
+   [
+    "Sara",
+    "Today I have lunch with my friend Tom. We go to a small restaurant near the park. It is twelve o’clock and the restaurant is full."
+   ],
+   [
+    "Sara",
+    "The waiter says, “Good afternoon. A table for two?” I say, “Yes, please.” He gives us the menu. There is soup, chicken, fish and pasta."
+   ],
+   [
+    "Sara",
+    "Tom says, “I would like the chicken with rice.” I do not eat meat, so I take the pasta with cheese. The waiter asks, “What would you like to drink?” Tom orders a cola, and I order water."
+   ],
+   [
+    "Sara",
+    "The food is very good. The pasta is hot and the cheese is lovely. After lunch, we have a coffee and one big piece of chocolate cake. We share it."
+   ],
+   [
+    "Sara",
+    "Then I ask, “Can we have the bill, please?” The bill is thirty-two euros. We pay and we say, “Thank you!” It is a very nice lunch."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What does the waiter ask first?",
+    "options": [
+     "if they want a table for two",
+     "if they have money",
+     "if they like fish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Tom ask for his food?",
+    "options": [
+     "I would like the chicken",
+     "Give me the chicken",
+     "I am the chicken"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the waiter ask about drinks?",
+    "options": [
+     "What would you like to drink?",
+     "What do you drink?",
+     "Why are you drinking?"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the speaker ask for the bill?",
+    "options": [
+     "Can we have the bill, please?",
+     "Do you have a bill?",
+     "The bill is good."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who says yes to the table?",
+    "options": [
+     "the speaker, with “Yes, please.”",
+     "Tom, with “No, thanks.”",
+     "nobody"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "menu",
+    "the list of food in a restaurant",
+    "Can I see the menu?",
+    "jídelní lístek"
+   ],
+   [
+    "bill",
+    "the paper that says how much you pay",
+    "The bill, please.",
+    "účet"
+   ],
+   [
+    "share",
+    "have one thing together",
+    "We share the cake.",
+    "rozdělit se"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-nouns-library": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "two nouns together"
+  ],
+  "title": "A library of things",
+  "description": "Listen to the report again and notice the names made of two nouns.",
+  "audio": "audio/mat-l3-library.mp3",
+  "before": "What is a “sewing machine” for?",
+  "speakers": [
+   "Reporter"
+  ],
+  "lines": [
+   [
+    "Reporter",
+    "Do you own a drill? Most people use one for about ten minutes a year."
+   ],
+   [
+    "Reporter",
+    "That’s why Helen Carter opened what she calls a library of things, in an empty shop on Bridge Street."
+   ],
+   [
+    "Reporter",
+    "Instead of books, you can borrow tools, tents and even a sewing machine."
+   ],
+   [
+    "Reporter",
+    "It costs twenty pounds a year to join. You can keep most things for one week."
+   ],
+   [
+    "Reporter",
+    "The most popular item surprised her. It isn’t the drill, it’s the carpet cleaner."
+   ],
+   [
+    "Reporter",
+    "Helen has five volunteers, and one of them, a retired electrician, checks everything that has a plug."
+   ],
+   [
+    "Reporter",
+    "The library is open on Wednesdays and Saturdays. Next, Helen hopes to start evening classes where people learn to repair their own things."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What did Helen Carter open?",
+    "options": [
+     "a library of things",
+     "a book shop",
+     "a carpet factory"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where is it?",
+    "options": [
+     "on Bridge Street",
+     "in a school building",
+     "at the bus station"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which of these can you borrow?",
+    "options": [
+     "a sewing machine",
+     "a washing machine",
+     "a coffee machine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the most popular item?",
+    "options": [
+     "the carpet cleaner",
+     "the drill",
+     "the tent"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Helen want to start next?",
+    "options": [
+     "evening classes",
+     "a morning paper",
+     "a bus service"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "drill",
+    "a tool that makes holes",
+    "He borrowed a drill.",
+    "vrtačka"
+   ],
+   [
+    "volunteer",
+    "a person who works without pay",
+    "She is a volunteer here.",
+    "dobrovolník"
+   ],
+   [
+    "repair",
+    "make something work again",
+    "Can you repair it?",
+    "opravit"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-clothes-jacket": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "clothes"
+  ],
+  "title": "The jacket with short sleeves",
+  "description": "Listen to the shopping story again, this time for the words about clothes.",
+  "audio": "audio/listen-shopping-a2.mp3",
+  "before": "What do you do in a shop before you buy a jacket?",
+  "speakers": [
+   "Ben"
+  ],
+  "lines": [
+   [
+    "Ben",
+    "Last Saturday, I went shopping for my brother’s birthday. I wanted to buy him a jacket. I found a nice blue one in a big shop in the centre. It was on sale: sixty euros, not eighty."
+   ],
+   [
+    "Ben",
+    "My brother is taller than me, so I asked the shop assistant for a large. She said, “Do you want to try it on?” I said, “No, it is a present.” That was a mistake."
+   ],
+   [
+    "Ben",
+    "On Sunday, my brother opened the present. He put on the jacket, and the sleeves were too short. He looked like a boy in his older brother’s clothes. We laughed a lot, but I felt bad."
+   ],
+   [
+    "Ben",
+    "On Monday, I went back to the shop with the receipt. The assistant was very helpful. She said, “I am sorry. We do not have the extra large in blue, but we have it in green.” I asked, “Can I get my money back?” She said, “Of course. Or you can take a different jacket.”"
+   ],
+   [
+    "Ben",
+    "In the end, I took the green one. My brother says it is his favourite colour now. But next time, I am going to ask him for his size before I go shopping."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What did the speaker want to buy?",
+    "options": [
+     "a jacket",
+     "a shirt",
+     "a pair of shoes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which size did the speaker ask for?",
+    "options": [
+     "large",
+     "small",
+     "medium"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does “try it on” mean here?",
+    "options": [
+     "put it on to see if it fits",
+     "pay for it",
+     "wrap it as a present"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was wrong with the jacket?",
+    "options": [
+     "The sleeves were too short.",
+     "It was too long.",
+     "The colour was wrong."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which colour did the speaker take in the end?",
+    "options": [
+     "green",
+     "blue",
+     "black"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "sleeve",
+    "the part of a jacket for your arm",
+    "The sleeves are long.",
+    "rukáv"
+   ],
+   [
+    "size",
+    "how big clothes are",
+    "What size are you?",
+    "velikost"
+   ],
+   [
+    "try on",
+    "put on to see if it fits",
+    "Can I try it on?",
+    "vyzkoušet si"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-irregular-eiffel": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "irregular verbs"
+  ],
+  "title": "The man who sold a tower: past forms",
+  "description": "Listen to the story again and catch the irregular past forms.",
+  "audio": "audio/listen-eiffel-b1.m4a",
+  "before": "What is the past of “sell”, “make” and “pay”?",
+  "speakers": [
+   "Dan",
+   "Kate"
+  ],
+  "lines": [
+   [
+    "Dan",
+    "Kate, what are you reading?"
+   ],
+   [
+    "Kate",
+    "A book about con men. Listen to this. In 1925, a man sold the Eiffel Tower."
+   ],
+   [
+    "Dan",
+    "Sold it? You can't sell the Eiffel Tower. It belongs to the city of Paris."
+   ],
+   [
+    "Kate",
+    "Exactly. That's why it's such a good story. His name was Victor Lustig. He read in a newspaper that the tower needed expensive repairs, and that some people thought Paris should take it down."
+   ],
+   [
+    "Dan",
+    "Take it down? It's the symbol of France!"
+   ],
+   [
+    "Kate",
+    "Not back then. It was built for a world fair in 1889, and it was only meant to stand for twenty years. A lot of Parisians thought it was ugly."
+   ],
+   [
+    "Dan",
+    "I didn't know that. So what did Lustig do?"
+   ],
+   [
+    "Kate",
+    "He made fake government papers and invited six businessmen to a meeting at an expensive hotel. They all bought and sold scrap metal. He told them the city wanted to sell the tower for scrap, but that it was a secret."
+   ],
+   [
+    "Dan",
+    "And they believed him?"
+   ],
+   [
+    "Kate",
+    "One of them did, a man called André Poisson. He paid for the tower, and he also gave Lustig a bribe, because Lustig told him that government officials don't earn very much."
+   ],
+   [
+    "Dan",
+    "Clever. Asking for a bribe made him look like a real official."
+   ],
+   [
+    "Kate",
+    "Exactly. Then Lustig took the train to Vienna with a suitcase full of cash."
+   ],
+   [
+    "Dan",
+    "Didn't Poisson go to the police?"
+   ],
+   [
+    "Kate",
+    "No. He was too embarrassed. He didn't want anyone to know he'd been so stupid."
+   ],
+   [
+    "Dan",
+    "So Lustig got away with it?"
+   ],
+   [
+    "Kate",
+    "Even better. A few weeks later he came back to Paris and tried to sell it again!"
+   ],
+   [
+    "Dan",
+    "You're joking. Did it work the second time?"
+   ],
+   [
+    "Kate",
+    "No. This time the businessman went to the police, and Lustig had to escape to America."
+   ],
+   [
+    "Dan",
+    "Where he stopped cheating people, I hope."
+   ],
+   [
+    "Kate",
+    "Not at all. He cheated people until the police finally caught him. He even tricked the gangster Al Capone."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What did Lustig do with the government papers?",
+    "options": [
+     "He made fake ones.",
+     "He bought real ones.",
+     "He read them aloud."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did he tell the businessmen?",
+    "options": [
+     "that the city wanted to sell the tower",
+     "that the tower was new",
+     "that he owned a hotel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Poisson do?",
+    "options": [
+     "He paid for the tower and gave a bribe.",
+     "He went to the police at once.",
+     "He built a new tower."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Lustig leave for Vienna?",
+    "options": [
+     "He took the train.",
+     "He flew.",
+     "He drove."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did he do a few weeks later?",
+    "options": [
+     "He came back to Paris.",
+     "He stayed in Vienna for ever.",
+     "He sold his hotel."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "repair",
+    "work that makes a thing good again",
+    "The roof needs repairs.",
+    "oprava"
+   ],
+   [
+    "bribe",
+    "money given to get a dishonest favour",
+    "He took a bribe.",
+    "úplatek"
+   ],
+   [
+    "scrap",
+    "old metal that can be used again",
+    "They sold it for scrap.",
+    "šrot"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-usedto-grandma": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "be used to, get used to"
+  ],
+  "title": "Are you used to it, Grandma?",
+  "description": "Listen to Grandma again and hear the difference between past habits and being used to something.",
+  "audio": "audio/listen-grandma-b1.mp3",
+  "before": "Is “I used to walk” the same as “I am used to walking”?",
+  "speakers": [
+   "Vojta",
+   "Grandma"
+  ],
+  "lines": [
+   [
+    "Vojta",
+    "Grandma, what did you use to do without a phone?"
+   ],
+   [
+    "Grandma",
+    "We used to go out! We used to play by the river until it was dark."
+   ],
+   [
+    "Vojta",
+    "And how did your mum call you home?"
+   ],
+   [
+    "Grandma",
+    "She used to open the window and shout. The whole village used to hear her."
+   ],
+   [
+    "Vojta",
+    "Did you use to have a car?"
+   ],
+   [
+    "Grandma",
+    "No, we didn’t. My father used to go to work on a horse. I wasn’t used to cars at all. The first time I sat in one, I was sick."
+   ],
+   [
+    "Vojta",
+    "What about school?"
+   ],
+   [
+    "Grandma",
+    "I used to walk there, four kilometres each way. In winter we used to go on skis."
+   ],
+   [
+    "Vojta",
+    "On skis? That’s cool!"
+   ],
+   [
+    "Grandma",
+    "It was cold, not cool. But I got used to it."
+   ],
+   [
+    "Vojta",
+    "Do you miss it?"
+   ],
+   [
+    "Grandma",
+    "Some things. People used to visit each other without calling first. I still can’t get used to waiting for an answer to a message."
+   ],
+   [
+    "Vojta",
+    "But you answer in one second, Grandma!"
+   ],
+   [
+    "Grandma",
+    "Of course. I’m used to it now. Quick, give me the phone. It’s my turn in the game."
+   ]
+  ],
+  "items": [
+   {
+    "q": "How did Grandma feel about cars when she was young?",
+    "options": [
+     "They were new and strange to her.",
+     "She drove every day.",
+     "She loved them at once."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened the first time she sat in a car?",
+    "options": [
+     "She was sick.",
+     "She fell asleep.",
+     "She sang."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Skiing to school was cold. What happened after some time?",
+    "options": [
+     "She got used to it.",
+     "She stopped going to school.",
+     "She got a horse."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is still hard for her today?",
+    "options": [
+     "waiting for an answer to a message",
+     "using skis",
+     "playing by the river"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does she feel about answering fast now?",
+    "options": [
+     "It is normal for her.",
+     "It is new for her.",
+     "She refuses to do it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which sentence is about a past habit that has stopped?",
+    "options": [
+     "We used to play by the river.",
+     "I’m used to it now.",
+     "Give me the phone."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "village",
+    "a very small town",
+    "She lives in a village.",
+    "vesnice"
+   ],
+   [
+    "each way",
+    "there and also back",
+    "It is four kilometres each way.",
+    "každou cestou"
+   ],
+   [
+    "turn",
+    "the time when you may do something",
+    "It’s my turn.",
+    "řada (jsem na řadě)"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-ellipsis-extracts": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "ellipsis and substitution"
+  ],
+  "title": "What was left unsaid? Three short talks",
+  "description": "Listen to the three talks again and work out what the short answers stand for.",
+  "audio": "audio/cae-l1-extracts.mp3",
+  "before": "What can “I was” mean as a whole answer?",
+  "speakers": [
+   "Woman",
+   "Man"
+  ],
+  "lines": [
+   [
+    "Woman",
+    "Extract one. So you’ve actually handed in your notice? After all that talk about waiting for the pension?"
+   ],
+   [
+    "Man",
+    "Monday. I kept drawing up spreadsheets to prove it wasn’t sensible, and every time the numbers said I’d survive. In the end I ran out of excuses."
+   ],
+   [
+    "Woman",
+    "I’d be terrified. Not of the money, of the empty diary."
+   ],
+   [
+    "Man",
+    "Funny, that’s the part I’m looking forward to. What keeps me awake is telling my team. Half of them came to the firm because of me."
+   ],
+   [
+    "Woman",
+    "They’ll manage. You rather like to think they won’t."
+   ],
+   [
+    "Man",
+    "Extract two. You saw the exhibition, then. Everyone at work is raving about it."
+   ],
+   [
+    "Woman",
+    "I went expecting to rave. The paintings are extraordinary, there’s no arguing with that. But somebody has decided we can’t be trusted to look at them without being told what to feel."
+   ],
+   [
+    "Man",
+    "The captions?"
+   ],
+   [
+    "Woman",
+    "Three paragraphs beside a picture of an apple. I ended up reading the wall and glancing at the art."
+   ],
+   [
+    "Man",
+    "I quite like a bit of background."
+   ],
+   [
+    "Woman",
+    "Background, fine. Instructions, no. Go on a weekday morning and leave your glasses in your bag."
+   ],
+   [
+    "Woman",
+    "Extract three. I gather you’re letting your students use these writing programs now. I thought you were dead against it."
+   ],
+   [
+    "Man",
+    "I was. Then I noticed that banning them only meant the confident ones used them secretly and the nervous ones obeyed me."
+   ],
+   [
+    "Woman",
+    "So what do they do with them?"
+   ],
+   [
+    "Man",
+    "They ask for a paragraph, and then their job is to tear it apart. Where’s it vague? What has it simply made up?"
+   ],
+   [
+    "Woman",
+    "And they can tell?"
+   ],
+   [
+    "Man",
+    "Not at first. That’s rather the point. Some of them had never doubted anything that was nicely punctuated."
+   ]
+  ],
+  "items": [
+   {
+    "q": "In the first talk, “You rather like to think they won’t.” What won’t the team do?",
+    "options": [
+     "manage without him",
+     "come to the firm",
+     "draw up spreadsheets"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Background, fine. Instructions, no.” What does the woman accept?",
+    "options": [
+     "background, but not instructions",
+     "three paragraphs on every picture",
+     "nothing at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In the third talk, the speaker says “I was.” What was he?",
+    "options": [
+     "dead against the programs",
+     "a confident student",
+     "a nervous teacher"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“And they can tell?” What can the students tell?",
+    "options": [
+     "what is vague or made up",
+     "the time",
+     "their own names"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Not at first.” What does this short answer mean?",
+    "options": [
+     "They cannot tell at the beginning.",
+     "They did not use the programs at first.",
+     "The first paragraph is the best."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“So what do they do with them?” What is “them”?",
+    "options": [
+     "the writing programs",
+     "the paintings",
+     "the spreadsheets"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "hand in your notice",
+    "say that you are leaving your job",
+    "She handed in her notice.",
+    "dát výpověď"
+   ],
+   [
+    "rave about",
+    "talk about with great excitement",
+    "Everyone is raving about it.",
+    "nadšeně básnit o"
+   ],
+   [
+    "tear apart",
+    "criticise in detail",
+    "They tore the text apart.",
+    "rozcupovat"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-hedging-emu": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "hedging and impersonal passives"
+  ],
+  "title": "So who won? Careful claims about the emus",
+  "description": "Listen to the Emu War again and notice how the speaker avoids claiming too much.",
+  "audio": "audio/listen-emu-c1.m4a",
+  "before": "Why might a historian say “by most accounts” instead of just stating a fact?",
+  "speakers": [
+   "Sam",
+   "Lucy"
+  ],
+  "lines": [
+   [
+    "Sam",
+    "Lucy, settle something for me. Is it true that Australia once declared war on a bird?"
+   ],
+   [
+    "Lucy",
+    "Not officially declared, but in effect, yes. It's known as the Great Emu War, and it happened in 1932, in Western Australia."
+   ],
+   [
+    "Sam",
+    "Go on, then. How on earth does an army end up fighting birds?"
+   ],
+   [
+    "Lucy",
+    "It started with a perfectly genuine problem. After the First World War, a lot of former soldiers were given land to farm wheat. Then the Depression hit, wheat prices collapsed, and on top of that, around twenty thousand emus migrated inland and started eating their way through the crops."
+   ],
+   [
+    "Sam",
+    "Twenty thousand? I'd assumed it was a handful."
+   ],
+   [
+    "Lucy",
+    "Far from it. And emus are big, fast and surprisingly tough. So the farmers, many of whom had served in the war, asked for machine guns. The government agreed, and sent a small unit under a Major Meredith, with two machine guns and ten thousand rounds of ammunition."
+   ],
+   [
+    "Sam",
+    "That sounds like overkill, frankly."
+   ],
+   [
+    "Lucy",
+    "You'd think so. But the emus turned out to be remarkably good at not being shot. Whenever the soldiers opened fire, the flock would split into small groups and scatter in every direction. At one point they set up an ambush near a dam, waited for a thousand birds to come close, and then the gun jammed."
+   ],
+   [
+    "Sam",
+    "You couldn't make it up."
+   ],
+   [
+    "Lucy",
+    "It gets better. They mounted a gun on a truck to chase them, but the ground was so rough that the gunner couldn't aim, and the emus simply outran it. After about a week, with very little to show for it, the soldiers were withdrawn."
+   ],
+   [
+    "Sam",
+    "And that was the end of it?"
+   ],
+   [
+    "Lucy",
+    "Not quite. The farmers kept complaining, so the army went back for a second attempt and did slightly better. But by most accounts it took around ten bullets for every bird. Meredith reportedly said that if he had a division of soldiers as tough as emus, he could face any army in the world."
+   ],
+   [
+    "Sam",
+    "So, in the end, who won?"
+   ],
+   [
+    "Lucy",
+    "Most historians would say the emus. In the long run, the problem was managed with fences and bounties for farmers, not machine guns. Which, in hindsight, is what should have been done from the start."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Was war officially declared on the emus?",
+    "options": [
+     "No, but in effect it was one.",
+     "Yes, by the parliament.",
+     "Yes, by the farmers."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the speaker introduce the name of the event?",
+    "options": [
+     "It’s known as the Great Emu War.",
+     "I call it the Great Emu War.",
+     "Everybody must call it that."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How sure is the speaker about ten bullets for every bird?",
+    "options": [
+     "It is roughly what most accounts say.",
+     "She counted them herself.",
+     "It is certainly exact."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which word shows that the Meredith quotation is second hand?",
+    "options": [
+     "reportedly",
+     "frankly",
+     "officially"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who does the speaker say won?",
+    "options": [
+     "Most historians would say the emus.",
+     "The army, without any doubt.",
+     "Nobody has ever discussed it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The problem was managed with fences.” Why the passive?",
+    "options": [
+     "What was done matters more than who did it.",
+     "The emus built the fences.",
+     "It did not really happen."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "ambush",
+    "a surprise attack from a hidden place",
+    "They set up an ambush.",
+    "léčka"
+   ],
+   [
+    "in hindsight",
+    "looking back now",
+    "In hindsight, it was a mistake.",
+    "zpětně viděno"
+   ],
+   [
+    "bounty",
+    "money paid for doing a job such as catching animals",
+    "They paid a bounty.",
+    "odměna"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-time-nighttrain": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "telling the time"
+  ],
+  "title": "What time exactly? The night train",
+  "description": "Listen to the two travellers again and catch every time they say.",
+  "audio": "audio/listen-night-train-b1.mp3",
+  "before": "How do you say 9:30 in English?",
+  "speakers": [
+   "Jana",
+   "Petr"
+  ],
+  "lines": [
+   [
+    "Jana",
+    "The night train leaves at ten. Can you be at the station by half past nine?"
+   ],
+   [
+    "Petr",
+    "I’m working until nine, so it’s tight."
+   ],
+   [
+    "Jana",
+    "Then take a taxi. How long is the journey?"
+   ],
+   [
+    "Petr",
+    "We’re on the train for eleven hours. We don’t arrive until nine in the morning."
+   ],
+   [
+    "Jana",
+    "Good. I can sleep during the journey."
+   ],
+   [
+    "Petr",
+    "You always say that, and then you talk while I’m trying to sleep."
+   ],
+   [
+    "Jana",
+    "Not this time. By the time we leave Brno, I’ll be asleep."
+   ],
+   [
+    "Petr",
+    "Who has the tickets?"
+   ],
+   [
+    "Jana",
+    "I’ll print them during my lunch break."
+   ],
+   [
+    "Petr",
+    "Print them by Friday, please, not on the platform."
+   ],
+   [
+    "Jana",
+    "Relax. You have until Friday to stop worrying."
+   ]
+  ],
+  "items": [
+   {
+    "q": "When does the night train leave?",
+    "options": [
+     "at ten",
+     "at nine",
+     "at half past ten"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When should they be at the station?",
+    "options": [
+     "by 9:30",
+     "by 10:30",
+     "by 8:30"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Until what time is one of them working?",
+    "options": [
+     "until nine",
+     "until ten",
+     "until half past eight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long is the journey?",
+    "options": [
+     "eleven hours",
+     "nine hours",
+     "ten hours"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When do they arrive?",
+    "options": [
+     "at nine in the morning",
+     "at nine in the evening",
+     "at eleven at night"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "tight",
+    "with very little time",
+    "The timing is tight.",
+    "těsný"
+   ],
+   [
+    "journey",
+    "travelling from one place to another",
+    "It’s a long journey.",
+    "cesta"
+   ],
+   [
+    "platform",
+    "the place where you wait for a train",
+    "Wait on the platform.",
+    "nástupiště"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-numbers-flats": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "spelling and numbers"
+  ],
+  "title": "Three flats, many numbers",
+  "description": "Listen to the flat hunter again and write down the numbers in your head.",
+  "audio": "audio/listen-viewing-b1.mp3",
+  "before": "How do you say 14,000 in English?",
+  "speakers": [
+   "Hana"
+  ],
+  "lines": [
+   [
+    "Hana",
+    "I have been looking for a flat for almost a month, and this week I finally saw three. The first one was in a modern building near the metro. It was clean and bright, but it was very small and the rent was fourteen thousand crowns, without the bills. I would have to pay another three thousand for electricity and internet."
+   ],
+   [
+    "Hana",
+    "The second flat was much bigger, and it had a lovely garden. But it was an hour from the centre by tram, and the owner wanted two months’ rent as a deposit. I like space, but I do not want to spend two hours a day on a tram."
+   ],
+   [
+    "Hana",
+    "The third flat is the one I am thinking about. It is old, and the kitchen needs painting, but the rooms are high and sunny, and the neighbours seem friendly. A woman on the stairs told me that the house was quiet and that the owner lives on the ground floor and always fixes things quickly."
+   ],
+   [
+    "Hana",
+    "The only problem is that I have to decide by Friday, because another couple wants to take it. The rent is sixteen thousand, including the bills, which is a bit more than I wanted. Tomorrow I am going to ask the owner if he can paint the kitchen. If he says yes, I will probably take it."
+   ]
+  ],
+  "items": [
+   {
+    "q": "How much is the rent of the first flat, without bills?",
+    "options": [
+     "14,000 crowns",
+     "40,000 crowns",
+     "4,000 crowns"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much extra would electricity and internet cost?",
+    "options": [
+     "3,000 crowns",
+     "13,000 crowns",
+     "30,000 crowns"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How big is the deposit for the second flat?",
+    "options": [
+     "two months’ rent",
+     "one month’s rent",
+     "ten months’ rent"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much is the third flat, with bills?",
+    "options": [
+     "16,000 crowns",
+     "60,000 crowns",
+     "6,000 crowns"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long has the speaker been looking?",
+    "options": [
+     "almost a month",
+     "almost a year",
+     "two days"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many flats did the speaker see?",
+    "options": [
+     "three",
+     "two",
+     "thirteen"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "rent",
+    "money you pay every month for a flat",
+    "The rent is high.",
+    "nájem"
+   ],
+   [
+    "deposit",
+    "money paid first and returned later",
+    "I paid a deposit.",
+    "kauce"
+   ],
+   [
+    "bills",
+    "what you pay for water, gas or electricity",
+    "The bills are included.",
+    "poplatky"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-rooms-flat": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "rooms, things and furniture"
+  ],
+  "title": "What is in the flat?",
+  "description": "Listen to the phone call again for the rooms and the furniture.",
+  "audio": "audio/listen-new-flat-a2.mp3",
+  "before": "Which things do you have in your kitchen?",
+  "speakers": [
+   "Agent",
+   "Simon"
+  ],
+  "lines": [
+   [
+    "Agent",
+    "Good morning, City Flats."
+   ],
+   [
+    "Simon",
+    "Hello. I’m calling about the flat in River Street. How many rooms are there?"
+   ],
+   [
+    "Agent",
+    "There are two rooms and a bathroom."
+   ],
+   [
+    "Simon",
+    "Is there a kitchen?"
+   ],
+   [
+    "Agent",
+    "There isn’t a kitchen, but there is a cooker in the hall."
+   ],
+   [
+    "Simon",
+    "In the hall? OK. Is there a lift?"
+   ],
+   [
+    "Agent",
+    "No, there isn’t. But there are only five floors."
+   ],
+   [
+    "Simon",
+    "I see. Are there any shops near the flat?"
+   ],
+   [
+    "Agent",
+    "Yes, there are lots of shops. And there’s a big park behind the house."
+   ],
+   [
+    "Simon",
+    "That sounds good. Is there any furniture?"
+   ],
+   [
+    "Agent",
+    "There’s a bed, a table and one chair. There were two chairs, but there was a small accident."
+   ],
+   [
+    "Simon",
+    "What kind of accident?"
+   ],
+   [
+    "Agent",
+    "Well, there is a hole in the floor. But don’t worry. There’s a carpet on it!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "How many rooms and bathrooms are there?",
+    "options": [
+     "two rooms and a bathroom",
+     "one room and two bathrooms",
+     "three rooms and a kitchen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where is the cooker?",
+    "options": [
+     "in the hall",
+     "in the kitchen",
+     "in the bathroom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which furniture is in the flat?",
+    "options": [
+     "a bed, a table and one chair",
+     "a sofa and a wardrobe",
+     "two beds and a desk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is behind the house?",
+    "options": [
+     "a big park",
+     "a car park",
+     "a shop"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is over the hole in the floor?",
+    "options": [
+     "a carpet",
+     "a table",
+     "a bed"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "cooker",
+    "the thing you cook food on",
+    "The cooker is new.",
+    "sporák"
+   ],
+   [
+    "furniture",
+    "beds, tables, chairs and so on",
+    "We need new furniture.",
+    "nábytek"
+   ],
+   [
+    "hall",
+    "the space inside the front door",
+    "Wait in the hall.",
+    "předsíň, chodba"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-shopping-pharmacy": {
+  "type": "listen",
+  "level": "A1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "shopping"
+  ],
+  "title": "Paying at the pharmacy",
+  "description": "Listen to the visit to the pharmacy again for the words about buying and paying.",
+  "audio": "audio/listen-pharmacy-a1.mp3",
+  "before": "What do you say when you pay in a shop?",
+  "speakers": [
+   "Mark"
+  ],
+  "lines": [
+   [
+    "Mark",
+    "Yesterday I had a bad headache. It was very bad. I did not have any tablets at home, so I went to the pharmacy."
+   ],
+   [
+    "Mark",
+    "“Good morning,” I said. “I have a headache.” The pharmacist was very kind. She asked, “Do you have a temperature?” I said, “No, I do not. I feel OK. Only my head hurts.”"
+   ],
+   [
+    "Mark",
+    "She gave me some tablets. She said, “Take one tablet in the morning and one in the evening. Drink a lot of water.” The tablets were six euros fifty. I gave her ten euros, and she gave me three euros fifty change."
+   ],
+   [
+    "Mark",
+    "She also said, “If you still have a headache on Friday, please go to the doctor.” I said, “Thank you very much. Goodbye!” And she said, “Get well soon!”"
+   ],
+   [
+    "Mark",
+    "Now I am at home. I have my tablets, and I have a big glass of water. I think I am OK."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What did the pharmacist give the speaker?",
+    "options": [
+     "some tablets",
+     "a bill for a doctor",
+     "a bottle of juice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much were the tablets?",
+    "options": [
+     "six euros fifty",
+     "six euros fifteen",
+     "sixteen euros"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much money did the speaker give her?",
+    "options": [
+     "ten euros",
+     "five euros",
+     "twenty euros"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much change did the speaker get?",
+    "options": [
+     "three euros fifty",
+     "six euros fifty",
+     "ten euros"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the speaker go there?",
+    "options": [
+     "There were no tablets at home.",
+     "To buy water.",
+     "To meet a friend."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "pharmacy",
+    "a shop that sells medicine",
+    "The pharmacy is open.",
+    "lékárna"
+   ],
+   [
+    "change",
+    "money you get back",
+    "Here is your change.",
+    "drobné nazpět"
+   ],
+   [
+    "tablet",
+    "a small piece of medicine",
+    "Take one tablet.",
+    "tableta"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-countries-toast": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "countries & nationalities"
+  ],
+  "title": "From Amsterdam to Brno",
+  "description": "Listen to the Christmas party again for countries, cities and nationalities.",
+  "audio": "audio/listen-toast-a2.m4a",
+  "before": "What do you call a person from the Netherlands?",
+  "speakers": [
+   "Jan",
+   "Eva"
+  ],
+  "lines": [
+   [
+    "Jan",
+    "Hello! Are you Eva? I'm Jan, from the office in Amsterdam."
+   ],
+   [
+    "Eva",
+    "Hi, Jan! Welcome to Brno. Thank you for coming. How was your journey?"
+   ],
+   [
+    "Jan",
+    "Long, but fine. Eleven hours on the train. I hear you're giving the toast tonight. Are you nervous?"
+   ],
+   [
+    "Eva",
+    "A little! I practised at home. My cat listened to it five times."
+   ],
+   [
+    "Jan",
+    "Ha! And what is this drink? Everyone has a glass."
+   ],
+   [
+    "Eva",
+    "It's sekt, Czech sparkling wine. We often start a party with something bubbly. OK, it's time. Wish me luck!"
+   ],
+   [
+    "Jan",
+    "Good luck!"
+   ],
+   [
+    "Eva",
+    "Good evening, everyone! Welcome to our Christmas party. I would like to say a few words to our colleagues from the Netherlands. Thank you for the long journey. This year was busy, but we did a lot of good work together. Thank you for your help and your trust. Tonight is not for work. Tonight is for fun. Please raise your glasses. To our team! Merry Christmas! Cheers!"
+   ],
+   [
+    "Jan",
+    "Nice speech! Was it difficult?"
+   ],
+   [
+    "Eva",
+    "Thank you! Not really, because I practised. Is it true that in the Netherlands you get presents in early December?"
+   ],
+   [
+    "Jan",
+    "Yes! On the fifth of December we celebrate Sinterklaas. Children get presents and letters made of chocolate. At Christmas we mostly just eat a lot."
+   ],
+   [
+    "Eva",
+    "Chocolate letters? I like that. We have a strange tradition too. Some people buy a live fish before Christmas and keep it in the bath."
+   ],
+   [
+    "Jan",
+    "In the bath? Really? What fish?"
+   ],
+   [
+    "Eva",
+    "A carp. On Christmas Eve we eat it with potato salad. My grandma still does it every year."
+   ],
+   [
+    "Jan",
+    "So where do you have a shower?"
+   ],
+   [
+    "Eva",
+    "You don't, for two days! Now, do you know any Czech words?"
+   ],
+   [
+    "Jan",
+    "Only one. Na zdraví! Did I say it right?"
+   ],
+   [
+    "Eva",
+    "Perfect! And how do you say it in Dutch?"
+   ],
+   [
+    "Jan",
+    "Proost! And Merry Christmas is “Fijne kerstdagen”."
+   ],
+   [
+    "Eva",
+    "Fijne kerstdagen, Jan! Proost!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "Where does Jan work?",
+    "options": [
+     "at the office in Amsterdam",
+     "at the office in Brno",
+     "at the office in Berlin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city is the party in?",
+    "options": [
+     "Brno",
+     "Prague",
+     "Amsterdam"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the sparkling wine?",
+    "options": [
+     "Czech",
+     "Dutch",
+     "French"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where are the colleagues from?",
+    "options": [
+     "the Netherlands",
+     "Norway",
+     "the Czech Republic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which language has “Proost”?",
+    "options": [
+     "Dutch",
+     "Czech",
+     "German"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "colleague",
+    "a person you work with",
+    "My colleague is nice.",
+    "kolega"
+   ],
+   [
+    "strange",
+    "not usual",
+    "That is a strange tradition.",
+    "zvláštní"
+   ],
+   [
+    "raise",
+    "lift up",
+    "Raise your glasses.",
+    "zvednout"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-hotel-words": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "hotel stay"
+  ],
+  "title": "Key cards and pillows",
+  "description": "Listen to the hotel stay again for the words you need at reception.",
+  "audio": "audio/listen-hotel-a2.mp3",
+  "before": "What do you say at a hotel reception when you arrive?",
+  "speakers": [
+   "Eva"
+  ],
+  "lines": [
+   [
+    "Eva",
+    "Last weekend I stayed in a hotel in a city by the river. I arrived late in the evening and I was very tired. At reception, I said, “Hello, I have a reservation. My name is Eva Šimková. I booked a single room for two nights.” The receptionist gave me a key card for room 214, on the second floor. Breakfast was included, from seven to ten, in the restaurant next to the lift."
+   ],
+   [
+    "Eva",
+    "I went up to my room, and there was a problem. The room was very cold. The heating did not work, and there was only one pillow on the bed. I went back to reception and said, “Excuse me, I am sorry, but there is a problem with my room.”"
+   ],
+   [
+    "Eva",
+    "The receptionist was very polite. She said, “I am very sorry. Could you wait here for five minutes, please? I will send somebody to look at it.” I asked, “Actually, could I change rooms? I am very tired.”"
+   ],
+   [
+    "Eva",
+    "She said, “Yes, I think so. I have a room on the third floor. It is bigger, and it has a view of the river. The heating works. I checked this morning.” I asked, “Is there an extra charge?” She said, “No, there is not. It is our mistake. And I will bring you an extra pillow and a hot tea, free of charge.”"
+   ],
+   [
+    "Eva",
+    "The new room was room 312. It was warm and quiet, and the view of the river was beautiful at night. I drank my tea and I slept for ten hours."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What did the speaker book?",
+    "options": [
+     "a single room for two nights",
+     "a double room for one night",
+     "two rooms for a week"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the receptionist give the speaker?",
+    "options": [
+     "a key card",
+     "a menu",
+     "a map of the city"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When was breakfast?",
+    "options": [
+     "from seven to ten",
+     "from six to nine",
+     "from eight to eleven"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did not work in the first room?",
+    "options": [
+     "the heating",
+     "the lift",
+     "the shower"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the new room cost extra?",
+    "options": [
+     "nothing",
+     "ten euros",
+     "the price of one night"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "reservation",
+    "a room or table kept for you",
+    "I have a reservation.",
+    "rezervace"
+   ],
+   [
+    "included",
+    "part of the price",
+    "Breakfast is included.",
+    "v ceně"
+   ],
+   [
+    "extra charge",
+    "money you pay on top",
+    "Is there an extra charge?",
+    "příplatek"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-business-launch": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "business english"
+  ],
+  "title": "Moving the launch: office words",
+  "description": "Listen to the meeting again for the business words.",
+  "audio": "audio/listen-launch-b2.m4a",
+  "before": "What can you say when a plan has to change at work?",
+  "speakers": [
+   "Nora",
+   "Daniel"
+  ],
+  "lines": [
+   [
+    "Nora",
+    "Daniel, do you have a minute? I want to talk about the launch on Friday."
+   ],
+   [
+    "Daniel",
+    "Sure. Are we still on track? The developers said the app would be ready on Wednesday."
+   ],
+   [
+    "Nora",
+    "It will be. The problem is the date. I checked our analytics yesterday, and Friday is the worst day of the week for downloads in our market."
+   ],
+   [
+    "Daniel",
+    "Really? I assumed people would have more free time at the end of the week."
+   ],
+   [
+    "Nora",
+    "So did I. But the data shows people download new apps on Tuesday and Wednesday mornings, on the way to work. On Friday evening they put their phones down."
+   ],
+   [
+    "Daniel",
+    "That's interesting. But we've already told the stakeholders about Friday. Changing the date could look unprofessional."
+   ],
+   [
+    "Nora",
+    "I know. But launching on a bad day is a bigger risk. If we wait until Tuesday, we also get four extra days of testing. Last week's bug set us back, remember."
+   ],
+   [
+    "Daniel",
+    "True. And with more time I could finish the press release properly. At the moment I'm trying to do three jobs at once."
+   ],
+   [
+    "Nora",
+    "Then you should delegate. Could Lucie take care of the social media posts? She's got the capacity this week."
+   ],
+   [
+    "Daniel",
+    "Good idea. Her workload is lighter now. What about the budget? We booked the advertising for Friday."
+   ],
+   [
+    "Nora",
+    "I called the agency this morning. They can move it free of charge, as long as we confirm before noon today."
+   ],
+   [
+    "Daniel",
+    "Then I'll e-mail the stakeholders right away. Should I explain the reasons?"
+   ],
+   [
+    "Nora",
+    "Yes, include the download figures. Numbers are more convincing than opinions."
+   ],
+   [
+    "Daniel",
+    "And afterwards I'll follow up with a phone call to our biggest client, so nobody is surprised."
+   ],
+   [
+    "Nora",
+    "Perfect. Let's make Tuesday our priority, and Friday a quiet day for once."
+   ],
+   [
+    "Daniel",
+    "I won't complain about that."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What is Daniel asked about first?",
+    "options": [
+     "the launch on Friday",
+     "a job interview",
+     "a holiday request"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who has been told about Friday already?",
+    "options": [
+     "the stakeholders",
+     "the customers’ families",
+     "nobody"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Nela advise Daniel to do with some of his work?",
+    "options": [
+     "delegate it",
+     "delete it",
+     "hide it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why can Lucie help?",
+    "options": [
+     "She has the capacity this week.",
+     "She is on holiday.",
+     "She booked the advertising."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What must happen before noon?",
+    "options": [
+     "They must confirm with the agency.",
+     "They must launch the app.",
+     "Daniel must go home."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What will Daniel do after the e-mail?",
+    "options": [
+     "follow up with a phone call",
+     "cancel the project",
+     "write a new app"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "launch",
+    "the start of selling or offering something new",
+    "The launch is on Friday.",
+    "spuštění, uvedení na trh"
+   ],
+   [
+    "workload",
+    "the amount of work you have",
+    "My workload is heavy.",
+    "pracovní vytížení"
+   ],
+   [
+    "priority",
+    "the most important thing",
+    "This is our priority.",
+    "priorita"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-smalltalk-neighbours": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "small talk: start, keep going, finish"
+  ],
+  "title": "Meeting on the stairs",
+  "description": "Listen to the two neighbours again and follow how the small talk starts, goes on and ends.",
+  "audio": "audio/listen-neighbours-b1.mp3",
+  "before": "What can you say to a new neighbour?",
+  "speakers": [
+   "Hana",
+   "Marek"
+  ],
+  "lines": [
+   [
+    "Hana",
+    "Good morning! You’re new here, aren’t you?"
+   ],
+   [
+    "Marek",
+    "Yes, we moved in on Friday. I’m Marek, from the third floor."
+   ],
+   [
+    "Hana",
+    "Nice to meet you. I’m Hana. You’ve got a dog, haven’t you? I heard him last night."
+   ],
+   [
+    "Marek",
+    "Oh, I’m sorry. He wasn’t too loud, was he?"
+   ],
+   [
+    "Hana",
+    "Not at all. I love dogs. He isn’t a puppy, is he?"
+   ],
+   [
+    "Marek",
+    "No, he’s eleven. He just doesn’t like the lift."
+   ],
+   [
+    "Hana",
+    "Nobody likes this lift. It’s terribly slow, isn’t it?"
+   ],
+   [
+    "Marek",
+    "It is! We carried the sofa up the stairs in the end."
+   ],
+   [
+    "Hana",
+    "You didn’t do it alone, did you?"
+   ],
+   [
+    "Marek",
+    "No, my brother helped me. You haven’t seen a blue box, have you? We’ve lost one."
+   ],
+   [
+    "Hana",
+    "A blue box with plates in it? It’s in my kitchen! Somebody left it at my door. It was yours, was it?"
+   ],
+   [
+    "Marek",
+    "That’s ours! My wife will be so happy."
+   ],
+   [
+    "Hana",
+    "Come and get it. You’ll have a coffee with me, won’t you?"
+   ],
+   [
+    "Marek",
+    "I’d love to. You haven’t got any biscuits, have you? I haven’t had breakfast."
+   ],
+   [
+    "Hana",
+    "Biscuits? I baked a cake for my new neighbours yesterday. That’s you, isn’t it?"
+   ]
+  ],
+  "items": [
+   {
+    "q": "How does Hana start the talk?",
+    "options": [
+     "by saying that he is new here",
+     "by asking for money",
+     "by talking about the news"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Marek say when he tells her his name?",
+    "options": [
+     "where he lives",
+     "how old he is",
+     "what his job is"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which easy topic do they share?",
+    "options": [
+     "the slow lift",
+     "politics",
+     "their salaries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Marek react to “Nobody likes this lift”?",
+    "options": [
+     "He agrees and adds a story.",
+     "He says nothing.",
+     "He disagrees."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which invitation does Hana make?",
+    "options": [
+     "to have a coffee",
+     "to walk the dog",
+     "to move house"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Marek accept?",
+    "options": [
+     "I’d love to.",
+     "If I must.",
+     "No, thank you."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "neighbour",
+    "a person who lives near you",
+    "Our neighbour is kind.",
+    "soused"
+   ],
+   [
+    "loud",
+    "making a lot of noise",
+    "The music is loud.",
+    "hlasitý"
+   ],
+   [
+    "terribly",
+    "very",
+    "It’s terribly slow.",
+    "strašně"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-tenses-yearoff": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "all english tenses"
+  ],
+  "title": "A year off: past, present and plans",
+  "description": "Listen to the two friends again and notice which time each sentence is about.",
+  "audio": "audio/mat-l2-year-off.mp3",
+  "before": "Which tense do you use for your plans?",
+  "speakers": [
+   "Eva",
+   "Jakub"
+  ],
+  "lines": [
+   [
+    "Eva",
+    "So you’re not going to university in September?"
+   ],
+   [
+    "Jakub",
+    "Not yet. I’ve got a place, but they let me wait a year."
+   ],
+   [
+    "Eva",
+    "Lucky you. Are you going to travel?"
+   ],
+   [
+    "Jakub",
+    "Everyone asks that. I’d like to, but first I need money. I’ve found a job at a garden centre."
+   ],
+   [
+    "Eva",
+    "A garden centre? You can’t even keep a cactus alive."
+   ],
+   [
+    "Jakub",
+    "I’ll be at the till, so the plants are safe. It’s Monday to Friday."
+   ],
+   [
+    "Eva",
+    "And after that?"
+   ],
+   [
+    "Jakub",
+    "In spring I want to go to Portugal for two months. My cousin lives there, so I won’t pay for a room."
+   ],
+   [
+    "Eva",
+    "Do your parents mind?"
+   ],
+   [
+    "Jakub",
+    "My dad thought I’d forget how to study. Mum took her own year off, so she was on my side."
+   ],
+   [
+    "Eva",
+    "Maybe I should do the same."
+   ],
+   [
+    "Jakub",
+    "You love your course too much. You’d be bored in a week."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Has Jan found a job yet?",
+    "options": [
+     "Yes, at a garden centre.",
+     "No, not yet.",
+     "He will look next spring."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where will Jan be while working?",
+    "options": [
+     "at the till",
+     "in the café",
+     "in the office"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Jan want to do in spring?",
+    "options": [
+     "go to Portugal",
+     "start university",
+     "sell plants online"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Jan’s mum do when she was younger?",
+    "options": [
+     "She took a year off.",
+     "She worked in Portugal.",
+     "She studied plants."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did his dad think?",
+    "options": [
+     "that Jan would forget how to study",
+     "that Jan should travel at once",
+     "that the job was perfect"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is Jan going to university in September?",
+    "options": [
+     "no, not yet",
+     "yes, in two weeks",
+     "he has already finished it"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "place",
+    "here: a free seat at a university",
+    "I’ve got a place.",
+    "místo (ke studiu)"
+   ],
+   [
+    "till",
+    "the desk where you pay in a shop",
+    "She works at the till.",
+    "pokladna"
+   ],
+   [
+    "be on your side",
+    "support you",
+    "Mum was on my side.",
+    "stát při někom"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-places-tourist": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "in, on, at: places"
+  ],
+  "title": "On the hill, at the hotel",
+  "description": "Listen to the tourist again and notice the prepositions of place.",
+  "audio": "audio/listen-lost-tourist-b1.mp3",
+  "before": "Do we say “in the tram” or “on the tram” for travelling?",
+  "speakers": [
+   "Tourist",
+   "Woman"
+  ],
+  "lines": [
+   [
+    "Tourist",
+    "Excuse me, could you help me, please?"
+   ],
+   [
+    "Woman",
+    "Of course. What do you need?"
+   ],
+   [
+    "Tourist",
+    "Could you tell me where the castle is?"
+   ],
+   [
+    "Woman",
+    "It’s up there, on the hill, behind you. You can’t miss it."
+   ],
+   [
+    "Tourist",
+    "Oh! I see. And do you know how long it takes to walk there?"
+   ],
+   [
+    "Woman",
+    "About half an hour. Or you can take tram number twenty-two."
+   ],
+   [
+    "Tourist",
+    "Great. Can I ask where I can buy a ticket?"
+   ],
+   [
+    "Woman",
+    "On the tram. You just need a card."
+   ],
+   [
+    "Tourist",
+    "Do you know if they take cash?"
+   ],
+   [
+    "Woman",
+    "No, I’m afraid they don’t. Only cards."
+   ],
+   [
+    "Tourist",
+    "That’s a problem. I left my card at the hotel. Would you mind telling me how to get to Hotel Astra?"
+   ],
+   [
+    "Woman",
+    "Not at all. Do you know what street it’s on?"
+   ],
+   [
+    "Tourist",
+    "I’m afraid I don’t. I only know that there is a green door and a small bakery next to it."
+   ],
+   [
+    "Woman",
+    "A green door and a bakery? Turn around, please."
+   ],
+   [
+    "Tourist",
+    "Oh. I’m standing in front of it, aren’t I?"
+   ],
+   [
+    "Woman",
+    "You are. And could you tell me something now? What do they have for breakfast there? I’ve always wanted to know."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Where is the castle?",
+    "options": [
+     "on the hill",
+     "in the hill",
+     "at the river"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where can you buy a ticket?",
+    "options": [
+     "on the tram",
+     "at the hotel",
+     "in the bakery"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where is the tourist’s card?",
+    "options": [
+     "at the hotel",
+     "on the tram",
+     "in the castle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is next to Hotel Astra?",
+    "options": [
+     "a small bakery",
+     "a bus stop",
+     "a bank"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where is the tourist standing at the end?",
+    "options": [
+     "in front of the hotel",
+     "behind the castle",
+     "inside the tram"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "hill",
+    "a high piece of land",
+    "The castle is on a hill.",
+    "kopec"
+   ],
+   [
+    "cash",
+    "coins and paper money",
+    "Do you take cash?",
+    "hotovost"
+   ],
+   [
+    "turn around",
+    "look the other way",
+    "Turn around, please.",
+    "otočit se"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-pvonoff-monday": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "phrasal verbs: on, off"
+  ],
+  "title": "Monday: on and off",
+  "description": "Listen to Adam’s Monday again and catch the verbs with on and off.",
+  "audio": "audio/listen-monday-b1.mp3",
+  "before": "What does an alarm do when it “goes off”?",
+  "speakers": [
+   "Klára",
+   "Adam"
+  ],
+  "lines": [
+   [
+    "Klára",
+    "You look terrible, Adam. What happened?"
+   ],
+   [
+    "Adam",
+    "Monday happened. First, my alarm didn’t go off, so I got up at half past eight."
+   ],
+   [
+    "Klára",
+    "Oh no. And the meeting was at nine!"
+   ],
+   [
+    "Adam",
+    "Exactly. I put on the first shirt I found and ran to the car. And then the car broke down in the middle of the bridge."
+   ],
+   [
+    "Klára",
+    "You’re joking."
+   ],
+   [
+    "Adam",
+    "I wish I was. I had to call the office and ask them to put off the meeting."
+   ],
+   [
+    "Klára",
+    "What did your boss say?"
+   ],
+   [
+    "Adam",
+    "She said, “Calm down and find out when the next tram goes.” So I got on the tram, and guess what? I had left my laptop in the car."
+   ],
+   [
+    "Klára",
+    "So you went back?"
+   ],
+   [
+    "Adam",
+    "Yes. I ran back, picked it up, and at half past ten I finally turned up at the office. I was completely wet, because it had started to rain."
+   ],
+   [
+    "Klára",
+    "And the meeting?"
+   ],
+   [
+    "Adam",
+    "Well, that’s the funny part. The client was stuck on the same bridge, behind my car! He turned up five minutes after me."
+   ],
+   [
+    "Klára",
+    "So nobody was angry."
+   ],
+   [
+    "Adam",
+    "No. We both apologised, we got on really well, and in the end he signed the contract."
+   ],
+   [
+    "Klára",
+    "So don’t give up on Mondays."
+   ],
+   [
+    "Adam",
+    "I won’t. But I’m going to throw away that alarm clock."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What did the alarm do?",
+    "options": [
+     "It didn’t ring.",
+     "It rang too early.",
+     "It fell off the table."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which shirt did Adam put on?",
+    "options": [
+     "the first one he found",
+     "a new one",
+     "his best one"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Adam ask the office to do?",
+    "options": [
+     "move the meeting to later",
+     "cancel the client",
+     "send a taxi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the boss tell him to find out?",
+    "options": [
+     "when the next tram goes",
+     "where the laptop is",
+     "who broke the car"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Adam and the client “get on”?",
+    "options": [
+     "really well",
+     "not at all",
+     "very late"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is Adam going to throw away?",
+    "options": [
+     "that alarm clock",
+     "his laptop",
+     "his wet shirt"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "go off",
+    "start to ring",
+    "The alarm went off.",
+    "zazvonit"
+   ],
+   [
+    "put off",
+    "move to a later time",
+    "They put off the meeting.",
+    "odložit"
+   ],
+   [
+    "get on",
+    "have a friendly relationship",
+    "We get on well.",
+    "rozumět si"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-pvupdown-monday": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "phrasal verbs: up, down"
+  ],
+  "title": "Monday: up and down",
+  "description": "Listen to Adam’s Monday again and catch the verbs with up and down.",
+  "audio": "audio/listen-monday-b1.mp3",
+  "before": "What can “break down”? Think of a machine.",
+  "speakers": [
+   "Klára",
+   "Adam"
+  ],
+  "lines": [
+   [
+    "Klára",
+    "You look terrible, Adam. What happened?"
+   ],
+   [
+    "Adam",
+    "Monday happened. First, my alarm didn’t go off, so I got up at half past eight."
+   ],
+   [
+    "Klára",
+    "Oh no. And the meeting was at nine!"
+   ],
+   [
+    "Adam",
+    "Exactly. I put on the first shirt I found and ran to the car. And then the car broke down in the middle of the bridge."
+   ],
+   [
+    "Klára",
+    "You’re joking."
+   ],
+   [
+    "Adam",
+    "I wish I was. I had to call the office and ask them to put off the meeting."
+   ],
+   [
+    "Klára",
+    "What did your boss say?"
+   ],
+   [
+    "Adam",
+    "She said, “Calm down and find out when the next tram goes.” So I got on the tram, and guess what? I had left my laptop in the car."
+   ],
+   [
+    "Klára",
+    "So you went back?"
+   ],
+   [
+    "Adam",
+    "Yes. I ran back, picked it up, and at half past ten I finally turned up at the office. I was completely wet, because it had started to rain."
+   ],
+   [
+    "Klára",
+    "And the meeting?"
+   ],
+   [
+    "Adam",
+    "Well, that’s the funny part. The client was stuck on the same bridge, behind my car! He turned up five minutes after me."
+   ],
+   [
+    "Klára",
+    "So nobody was angry."
+   ],
+   [
+    "Adam",
+    "No. We both apologised, we got on really well, and in the end he signed the contract."
+   ],
+   [
+    "Klára",
+    "So don’t give up on Mondays."
+   ],
+   [
+    "Adam",
+    "I won’t. But I’m going to throw away that alarm clock."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What happened to the car on the bridge?",
+    "options": [
+     "It broke down.",
+     "It turned over.",
+     "It drove away."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the boss tell Adam to do first?",
+    "options": [
+     "calm down",
+     "sit down",
+     "write it down"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Adam do with the laptop when he ran back?",
+    "options": [
+     "picked it up",
+     "put it down",
+     "locked it up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did Adam arrive at the office?",
+    "options": [
+     "at half past ten",
+     "at half past eight",
+     "at nine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What advice does Kate give?",
+    "options": [
+     "not to give up on Mondays",
+     "to get up later",
+     "to give up the car"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "break down",
+    "stop working",
+    "The car broke down.",
+    "porouchat se"
+   ],
+   [
+    "turn up",
+    "arrive",
+    "He turned up late.",
+    "objevit se"
+   ],
+   [
+    "give up",
+    "stop trying",
+    "Don’t give up.",
+    "vzdát to"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-shortforms-airport": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "short forms"
+  ],
+  "title": "I'm, you're, isn't: on the phone",
+  "description": "Listen to the phone call again and notice the short forms.",
+  "audio": "audio/listen-airport-a2.mp3",
+  "before": "What is the long form of “I’m” and “isn’t”?",
+  "speakers": [
+   "Eliška",
+   "Bára"
+  ],
+  "lines": [
+   [
+    "Eliška",
+    "Hi, Bára! Where are you? We are waiting for you at the restaurant."
+   ],
+   [
+    "Bára",
+    "Hi! I’m standing at the airport."
+   ],
+   [
+    "Eliška",
+    "At the airport? What are you doing there?"
+   ],
+   [
+    "Bára",
+    "I’m looking for Dad. His plane is landing right now."
+   ],
+   [
+    "Eliška",
+    "Dad? But Dad is sitting next to me. He’s eating soup!"
+   ],
+   [
+    "Bára",
+    "What? That’s not possible. Is he wearing his brown hat?"
+   ],
+   [
+    "Eliška",
+    "Yes, he is. And he’s laughing at you."
+   ],
+   [
+    "Bára",
+    "But he’s coming back from Italy today!"
+   ],
+   [
+    "Eliška",
+    "No, he’s flying to Italy next Tuesday. Today we’re celebrating Mum’s birthday. Everybody is here."
+   ],
+   [
+    "Bára",
+    "Oh no. I’ve got the wrong day. And it’s snowing here, and all the taxis are leaving."
+   ],
+   [
+    "Eliška",
+    "Don’t worry. Uncle Petr is putting on his coat. He’s coming for you."
+   ],
+   [
+    "Bára",
+    "Thank you! What are you doing now?"
+   ],
+   [
+    "Eliška",
+    "We’re ordering a big cake. But we aren’t cutting it without you."
+   ]
+  ],
+  "items": [
+   {
+    "q": "“I’m standing at the airport.” What is “I’m”?",
+    "options": [
+     "I am",
+     "I have",
+     "I was"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“His plane is landing.” Which short form can replace “His plane is”?",
+    "options": [
+     "His plane’s",
+     "His plane’re",
+     "His plane’ve"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“He’s eating soup!” What is “He’s”?",
+    "options": [
+     "He is",
+     "He has",
+     "His"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’ve got the wrong day.” What is “I’ve”?",
+    "options": [
+     "I have",
+     "I am",
+     "I would"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“We aren’t cutting it without you.” What is “aren’t”?",
+    "options": [
+     "are not",
+     "am not",
+     "are now"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Don’t worry.” What is the long form?",
+    "options": [
+     "Do not worry.",
+     "Does not worry.",
+     "Did not worry."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "land",
+    "come down to the ground, of a plane",
+    "The plane lands at five.",
+    "přistát"
+   ],
+   [
+    "celebrate",
+    "do something special for a happy day",
+    "We celebrate her birthday.",
+    "slavit"
+   ],
+   [
+    "without",
+    "not having",
+    "without you",
+    "bez"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-howoften-train": {
+  "type": "listen",
+  "level": "A1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "how often?"
+  ],
+  "title": "Never early, always late",
+  "description": "Listen to the talk about trains again and notice how often things happen.",
+  "audio": "audio/listen-train-a1.m4a",
+  "before": "Put in order: sometimes, never, always.",
+  "speakers": [
+   "Tom",
+   "Anna"
+  ],
+  "lines": [
+   [
+    "Tom",
+    "Anna, look at this news. A train company in Japan says sorry."
+   ],
+   [
+    "Anna",
+    "Sorry? Why? Is the train late?"
+   ],
+   [
+    "Tom",
+    "No. The train is early."
+   ],
+   [
+    "Anna",
+    "Early? How early?"
+   ],
+   [
+    "Tom",
+    "Twenty seconds."
+   ],
+   [
+    "Anna",
+    "Twenty seconds? Only twenty seconds?"
+   ],
+   [
+    "Tom",
+    "Yes. The train is near Tokyo. It leaves the station at nine forty-four and twenty seconds. The time on the timetable is nine forty-four and forty seconds."
+   ],
+   [
+    "Anna",
+    "And people are angry?"
+   ],
+   [
+    "Tom",
+    "No, nobody is angry. Nobody is late for work. But the company writes a message on its website. It says: \"We are very sorry. We are very, very sorry.\""
+   ],
+   [
+    "Anna",
+    "That is funny. My bus is never early. It is always late. Ten minutes, twenty minutes…"
+   ],
+   [
+    "Tom",
+    "My train is late every Monday."
+   ],
+   [
+    "Anna",
+    "Does your train company say sorry?"
+   ],
+   [
+    "Tom",
+    "Never!"
+   ],
+   [
+    "Anna",
+    "In Japan, trains are very fast and very clean. And they are on time. The average delay is under one minute."
+   ],
+   [
+    "Tom",
+    "Under one minute? Wow. I want to go to Japan."
+   ],
+   [
+    "Anna",
+    "Me too. But first, I need my bus. And it is late again."
+   ]
+  ],
+  "items": [
+   {
+    "q": "How often is Anna’s bus early?",
+    "options": [
+     "never",
+     "always",
+     "often"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How often is her bus late?",
+    "options": [
+     "always",
+     "never",
+     "sometimes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When is Tom’s train late?",
+    "options": [
+     "every Monday",
+     "every morning",
+     "every Friday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How often does Tom’s company say sorry?",
+    "options": [
+     "never",
+     "every time",
+     "once a week"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Are trains in Japan usually on time?",
+    "options": [
+     "yes, they are",
+     "no, never",
+     "only on Mondays"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "early",
+    "before the right time",
+    "The bus is early.",
+    "brzy, dřív"
+   ],
+   [
+    "late",
+    "after the right time",
+    "I am late.",
+    "pozdě"
+   ],
+   [
+    "on time",
+    "at the right time",
+    "The train is on time.",
+    "včas"
+   ]
+  ],
+  "ask": ""
+ },
+ "listen-stillyet-bookkeeping": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "still, yet, already, even"
+  ],
+  "title": "Why do we still do it this way?",
+  "description": "Listen to the lecture again and pay attention to still, yet and even.",
+  "audio": "audio/listen-lecture-b2.mp3",
+  "before": "What is the difference between “still” and “yet”?",
+  "speakers": [
+   "Dr Kučera"
+  ],
+  "lines": [
+   [
+    "Dr Kučera",
+    "Good morning, everybody. Today I would like to answer a question that some of you asked me last week: why do we still use double-entry bookkeeping, a system that was first described in print in 1494 by an Italian monk named Luca Pacioli?"
+   ],
+   [
+    "Dr Kučera",
+    "The answer is that it solves a problem that has not changed: how can you be sure that your records are correct? In double entry, every transaction is written twice, as a debit in one account and a credit in another. At the end of the period, the total of the debits must equal the total of the credits. If they do not, you know immediately that there is an error, even if you do not yet know where."
+   ],
+   [
+    "Dr Kučera",
+    "Of course, the system cannot catch everything. If you record the wrong amount on both sides, the books will still balance. If you forget a transaction completely, they will balance too. That is why accountants also check documents, compare bank statements with their records, and, in larger companies, are checked in turn by auditors."
+   ],
+   [
+    "Dr Kučera",
+    "So the method is not magic, but it is a very good filter. Nowadays, software does the posting for us, yet the logic underneath is exactly the same one Pacioli described. If you understand it well, you will be able to understand every accounting system you meet in your career. Now, let us look at the first example on page twelve."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What is the lecturer’s question about double entry?",
+    "options": [
+     "why we still use it",
+     "when we stopped using it",
+     "why nobody has heard of it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do you know if the two totals are not equal?",
+    "options": [
+     "that there is an error, though maybe not where",
+     "exactly where the error is",
+     "that all is correct"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You record the wrong amount on both sides. What happens?",
+    "options": [
+     "The books still balance.",
+     "The books cannot balance.",
+     "The software stops."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Software does the posting now. Has the logic changed?",
+    "options": [
+     "no",
+     "yes, completely",
+     "only for large companies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happens if you forget a transaction completely?",
+    "options": [
+     "The books balance too.",
+     "The totals differ.",
+     "The auditors leave."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "record",
+    "write down information",
+    "Record every payment.",
+    "zaznamenat"
+   ],
+   [
+    "balance",
+    "have equal totals",
+    "The books balance.",
+    "vycházet, být vyrovnaný"
+   ],
+   [
+    "auditor",
+    "a person who checks company accounts",
+    "The auditor came today.",
+    "auditor"
+   ]
+  ],
+  "ask": ""
  }
 };
 Object.assign(window.EXERCISES, ADD);

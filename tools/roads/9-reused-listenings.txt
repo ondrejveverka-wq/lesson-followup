@@ -1,0 +1,285 @@
+# listen-adverbs-inventor | B1 | Adjectives and adverbs | How did it happen? The microwave story | Jak se to stalo? Příběh mikrovlnky | Listen again to the story of the microwave oven, this time for the words that describe things and actions.
+same: listen-inventor-b1
+before: Which is used for a thing, “careful” or “carefully”?
+? What kind of person was Percy Spencer? | unusually curious | terribly lazy | rather shy | Jaký člověk byl Percy Spencer? | You hear: “he was unusually curious.” The adverb “unusually” makes the adjective stronger. | Příslovce „unusually“ zesiluje přídavné jméno „curious“.
+? How did he notice that something was happening? | suddenly, he had a strange feeling | slowly, over many weeks | somebody politely told him | Jak si všiml, že se něco děje? | You hear: “Suddenly he had a strange feeling.” | „Suddenly“ je příslovce, „strange“ přídavné jméno.
+? What was the melting chocolate like? | messy but interesting | tasty and cheap | dangerous and boring | Jaká byla roztékající se čokoláda? | You hear: “It was messy, but it was also interesting.” | Po slovese „be“ stojí přídavné jméno.
+? How did the egg experiment go? | less successfully than the popcorn | very well | exactly the same as the popcorn | Jak dopadl pokus s vejcem? | You hear: “The next experiment was less successful.” | Uslyšíš „less successful“, tedy méně úspěšný.
+? Why was the first oven useless for a family? | It was extremely heavy and very expensive. | It worked too quickly. | It was surprisingly small. | Proč byla první trouba pro rodinu k ničemu? | You hear: “extremely heavy and very expensive, so it was useless for a normal family.” | Příslovce „extremely“ a „very“ stojí před přídavnými jmény.
+? How should you look at a silly mistake? | carefully | angrily | quickly | Jak by ses měl dívat na hloupou chybu? | You hear: “look at it carefully.” A word that tells how you look is an adverb. | Jak se dívat? „Carefully“, to je příslovce.
+w curious | wanting to know about things | She is a curious child. | zvědavý
+w melt | become soft or liquid from heat | The ice is melting. | tát
+w useless | of no use | This pen is useless. | k ničemu
+
+# listen-requests-restaurant | A1 | Requests, offers and invitations | Would you like a coffee? At the restaurant | Dáte si kávu? V restauraci | Listen to the lunch again and notice how people ask for things and offer them.
+same: listen-restaurant-a1
+before: What do you say when you want the bill?
+? What does the waiter ask first? | if they want a table for two | if they have money | if they like fish | Na co se číšník ptá nejdřív? | The waiter says: “A table for two?” | Číšník nabízí stůl pro dva.
+? How does Tom ask for his food? | I would like the chicken | Give me the chicken | I am the chicken | Jak si Tom říká o jídlo? | You hear: “I would like the chicken with rice.” This is a polite way to ask. | „I would like“ je zdvořilé „dal bych si“.
+? How does the waiter ask about drinks? | What would you like to drink? | What do you drink? | Why are you drinking? | Jak se číšník ptá na pití? | You hear: “What would you like to drink?” | „What would you like…?“ je zdvořilá nabídka.
+? How does the speaker ask for the bill? | Can we have the bill, please? | Do you have a bill? | The bill is good. | Jak vypravěčka požádá o účet? | You hear: “Can we have the bill, please?” | „Can we have…, please?“ je běžná prosba.
+? Who says yes to the table? | the speaker, with “Yes, please.” | Tom, with “No, thanks.” | nobody | Kdo přijme stůl? | You hear: “I say, “Yes, please.”” | Nabídku přijmeš slovy „Yes, please.“
+w menu | the list of food in a restaurant | Can I see the menu? | jídelní lístek
+w bill | the paper that says how much you pay | The bill, please. | účet
+w share | have one thing together | We share the cake. | rozdělit se
+
+# listen-nouns-library | B1 | Two nouns together | A library of things | Půjčovna věcí | Listen to the report again and notice the names made of two nouns.
+same: mat-l3-library
+before: What is a “sewing machine” for?
+? What did Helen Carter open? | a library of things | a book shop | a carpet factory | Co Helen Carter otevřela? | You hear: “what she calls a library of things”. | Je to „knihovna věcí“.
+? Where is it? | on Bridge Street | in a school building | at the bus station | Kde to je? | You hear: “in an empty shop on Bridge Street.” | V prázdném obchodě na Bridge Street.
+? Which of these can you borrow? | a sewing machine | a washing machine | a coffee machine | Co z toho si můžeš půjčit? | You hear: “tools, tents and even a sewing machine.” The first noun says what the machine is for. | „Sewing machine“ je šicí stroj.
+? What is the most popular item? | the carpet cleaner | the drill | the tent | Co se půjčuje nejvíc? | You hear: “it’s the carpet cleaner.” A carpet cleaner cleans carpets. | „Carpet cleaner“ je čistič koberců.
+? What does Helen want to start next? | evening classes | a morning paper | a bus service | Co chce Helen spustit? | You hear: “Next, Helen hopes to start evening classes”. | „Evening classes“ jsou večerní kurzy.
+w drill | a tool that makes holes | He borrowed a drill. | vrtačka
+w volunteer | a person who works without pay | She is a volunteer here. | dobrovolník
+w repair | make something work again | Can you repair it? | opravit
+
+# listen-clothes-jacket | A2 | Clothes | The jacket with short sleeves | Bunda s krátkými rukávy | Listen to the shopping story again, this time for the words about clothes.
+same: listen-shopping-a2
+before: What do you do in a shop before you buy a jacket?
+? What did the speaker want to buy? | a jacket | a shirt | a pair of shoes | Co chtěl vypravěč koupit? | You hear: “I wanted to buy him a jacket.” | „A jacket“ je bunda nebo sako.
+? Which size did the speaker ask for? | large | small | medium | O jakou velikost požádal? | You hear: “I asked the shop assistant for a large.” | „A large“ tady znamená velikost L.
+? What does “try it on” mean here? | put it on to see if it fits | pay for it | wrap it as a present | Co tady znamená „try it on“? | You hear: “Do you want to try it on?” | „Try on“ je vyzkoušet si oblečení.
+? What was wrong with the jacket? | The sleeves were too short. | It was too long. | The colour was wrong. | Co bylo s bundou špatně? | You hear: “the sleeves were too short.” | „Sleeves“ jsou rukávy.
+? Which colour did the speaker take in the end? | green | blue | black | Jakou barvu si nakonec vzal? | You hear: “In the end, I took the green one.” | Nakonec vzal zelenou.
+w sleeve | the part of a jacket for your arm | The sleeves are long. | rukáv
+w size | how big clothes are | What size are you? | velikost
+w try on | put on to see if it fits | Can I try it on? | vyzkoušet si
+
+# listen-irregular-eiffel | B1 | Irregular verbs | The man who sold a tower: past forms | Muž, který prodal věž: minulé tvary | Listen to the story again and catch the irregular past forms.
+same: listen-eiffel-b1
+before: What is the past of “sell”, “make” and “pay”?
+? What did Lustig do with the government papers? | He made fake ones. | He bought real ones. | He read them aloud. | Co udělal Lustig s vládními listinami? | You hear: “He made fake government papers”. The past form here is “made”, from the verb make. | Minulý čas od „make“ je „made“.
+? What did he tell the businessmen? | that the city wanted to sell the tower | that the tower was new | that he owned a hotel | Co řekl obchodníkům? | You hear: “He told them the city wanted to sell the tower for scrap”. “Told” is a past form, from the verb tell. | „Told“ je minulý čas od „tell“.
+? What did Poisson do? | He paid for the tower and gave a bribe. | He went to the police at once. | He built a new tower. | Co udělal Poisson? | You hear: “He paid for the tower, and he also gave Lustig a bribe”. | „Paid“ od „pay“, „gave“ od „give“.
+? How did Lustig leave for Vienna? | He took the train. | He flew. | He drove. | Jak odjel do Vídně? | You hear: “Then Lustig took the train to Vienna”. “Took” is the past of “take”. | „Took“ je minulý čas od „take“.
+? What did he do a few weeks later? | He came back to Paris. | He stayed in Vienna for ever. | He sold his hotel. | Co udělal o pár týdnů později? | You hear: “he came back to Paris and tried to sell it again!” | „Came“ je minulý čas od „come“.
+w repair | work that makes a thing good again | The roof needs repairs. | oprava
+w bribe | money given to get a dishonest favour | He took a bribe. | úplatek
+w scrap | old metal that can be used again | They sold it for scrap. | šrot
+
+# listen-usedto-grandma | B1 | Be used to, get used to | Are you used to it, Grandma? | Už sis zvykla, babi? | Listen to Grandma again and hear the difference between past habits and being used to something.
+same: listen-grandma-b1
+before: Is “I used to walk” the same as “I am used to walking”?
+? How did Grandma feel about cars when she was young? | They were new and strange to her. | She drove every day. | She loved them at once. | Jak babička v mládí vnímala auta? | She says: “I wasn’t used to cars at all.” | „Wasn’t used to“ znamená, že na ně nebyla zvyklá.
+? What happened the first time she sat in a car? | She was sick. | She fell asleep. | She sang. | Co se stalo, když poprvé seděla v autě? | You hear: “The first time I sat in one, I was sick.” | Udělalo se jí špatně, protože nebyla zvyklá.
+? Skiing to school was cold. What happened after some time? | She got used to it. | She stopped going to school. | She got a horse. | Lyžování do školy bylo studené. Co bylo po čase? | She says: “But I got used to it.” “Get used to” shows the change. | „Got used to“ popisuje změnu: zvykla si.
+? What is still hard for her today? | waiting for an answer to a message | using skis | playing by the river | Co jí dnes pořád dělá potíže? | You hear: “I still can’t get used to waiting for an answer to a message.” After “get used to” comes the -ing form. | Po „get used to“ následuje tvar s -ing.
+? How does she feel about answering fast now? | It is normal for her. | It is new for her. | She refuses to do it. | Jak je to teď s rychlým odpovídáním? | She says: “I’m used to it now.” | „I’m used to it“ znamená „jsem na to zvyklá“.
+? Which sentence is about a past habit that has stopped? | We used to play by the river. | I’m used to it now. | Give me the phone. | Která věta je o minulém zvyku, který skončil? | You hear: “We used to play by the river until it was dark.” | „Used to“ a infinitiv popisuje dřívější zvyk.
+w village | a very small town | She lives in a village. | vesnice
+w each way | there and also back | It is four kilometres each way. | každou cestou
+w turn | the time when you may do something | It’s my turn. | řada (jsem na řadě)
+
+# listen-ellipsis-extracts | C1 | Ellipsis and substitution | What was left unsaid? Three short talks | Co zůstalo nevyřčeno? Tři krátké rozhovory | Listen to the three talks again and work out what the short answers stand for.
+same: cae-l1-extracts
+before: What can “I was” mean as a whole answer?
+? In the first talk, “You rather like to think they won’t.” What won’t the team do? | manage without him | come to the firm | draw up spreadsheets | Co tým „won’t“? | It follows “They’ll manage.” The verb “manage” is left out. | Vypuštěné sloveso je „manage“.
+? “Background, fine. Instructions, no.” What does the woman accept? | background, but not instructions | three paragraphs on every picture | nothing at all | Co ta žena přijímá? | She answers: “Background, fine. Instructions, no.” Both sentences leave out the verb. | Obě krátké věty nemají sloveso, to si domyslíš.
+? In the third talk, the speaker says “I was.” What was he? | dead against the programs | a confident student | a nervous teacher | Čím tedy „byl“? | It answers “I thought you were dead against it.” | „I was“ zastupuje „I was dead against it“.
+? “And they can tell?” What can the students tell? | what is vague or made up | the time | their own names | Co studenti poznají? | The talk before asks: “Where’s it vague? What has it simply made up?” | Ptá se, zda poznají, co je nejasné nebo vymyšlené.
+? “Not at first.” What does this short answer mean? | They cannot tell at the beginning. | They did not use the programs at first. | The first paragraph is the best. | Co znamená „Not at first“? | It answers “And they can tell?” | Znamená „zpočátku to nepoznají“.
+? “So what do they do with them?” What is “them”? | the writing programs | the paintings | the spreadsheets | Na co odkazuje „them“? | The talk is about “these writing programs”. | Zájmeno zastupuje „these writing programs“.
+w hand in your notice | say that you are leaving your job | She handed in her notice. | dát výpověď
+w rave about | talk about with great excitement | Everyone is raving about it. | nadšeně básnit o
+w tear apart | criticise in detail | They tore the text apart. | rozcupovat
+
+# listen-hedging-emu | C1 | Hedging and impersonal passives | So who won? Careful claims about the emus | Kdo tedy vyhrál? Opatrná tvrzení o emu | Listen to the Emu War again and notice how the speaker avoids claiming too much.
+same: listen-emu-c1
+before: Why might a historian say “by most accounts” instead of just stating a fact?
+? Was war officially declared on the emus? | No, but in effect it was one. | Yes, by the parliament. | Yes, by the farmers. | Byla válka oficiálně vyhlášena? | You hear: “Not officially declared, but in effect, yes.” “In effect” softens the claim. | „In effect“ znamená „fakticky“, tvrzení je opatrnější.
+? How does the speaker introduce the name of the event? | It’s known as the Great Emu War. | I call it the Great Emu War. | Everybody must call it that. | Jak uvede název události? | You hear: “It’s known as the Great Emu War”. This passive does not say who calls it that. | Trpný rod neříká, kdo to tak nazývá.
+? How sure is the speaker about ten bullets for every bird? | It is roughly what most accounts say. | She counted them herself. | It is certainly exact. | Jak jistá si je deseti náboji na ptáka? | You hear: “by most accounts it took around ten bullets for every bird.” | „By most accounts“ a „around“ dělají tvrzení opatrným.
+? Which word shows that the Meredith quotation is second hand? | reportedly | frankly | officially | Které slovo ukazuje, že citát je z druhé ruky? | You hear: “Meredith reportedly said”. | „Reportedly“ znamená „prý, údajně“.
+? Who does the speaker say won? | Most historians would say the emus. | The army, without any doubt. | Nobody has ever discussed it. | Kdo podle ní vyhrál? | You hear: “Most historians would say the emus.” | „Would say“ a „most“ jsou typické opatrné obraty.
+? “The problem was managed with fences.” Why the passive? | What was done matters more than who did it. | The emus built the fences. | It did not really happen. | Proč trpný rod? | You hear: “the problem was managed with fences and bounties for farmers”. | Důležité je, co se udělalo, ne kdo to udělal.
+w ambush | a surprise attack from a hidden place | They set up an ambush. | léčka
+w in hindsight | looking back now | In hindsight, it was a mistake. | zpětně viděno
+w bounty | money paid for doing a job such as catching animals | They paid a bounty. | odměna
+
+# listen-time-nighttrain | B1 | Telling the time | What time exactly? The night train | V kolik přesně? Noční vlak | Listen to the two travellers again and catch every time they say.
+same: listen-night-train-b1
+before: How do you say 9:30 in English?
+? When does the night train leave? | at ten | at nine | at half past ten | Kdy odjíždí noční vlak? | You hear: “The night train leaves at ten.” | Vlak jede v deset.
+? When should they be at the station? | by 9:30 | by 10:30 | by 8:30 | Do kdy mají být na nádraží? | You hear: “Can you be at the station by half past nine?” “Half past nine” is 9:30. | „Half past nine“ je půl desáté.
+? Until what time is one of them working? | until nine | until ten | until half past eight | Do kolika jeden z nich pracuje? | You hear: “I’m working until nine”. | „Until nine“ znamená do devíti.
+? How long is the journey? | eleven hours | nine hours | ten hours | Jak dlouhá je cesta? | You hear: “We’re on the train for eleven hours.” | „Eleven hours“ je jedenáct hodin.
+? When do they arrive? | at nine in the morning | at nine in the evening | at eleven at night | Kdy dorazí? | You hear: “We don’t arrive until nine in the morning.” | „Nine in the morning“ je devět ráno.
+w tight | with very little time | The timing is tight. | těsný
+w journey | travelling from one place to another | It’s a long journey. | cesta
+w platform | the place where you wait for a train | Wait on the platform. | nástupiště
+
+# listen-numbers-flats | B1 | Spelling and numbers | Three flats, many numbers | Tři byty a spousta čísel | Listen to the flat hunter again and write down the numbers in your head.
+same: listen-viewing-b1
+before: How do you say 14,000 in English?
+? How much is the rent of the first flat, without bills? | 14,000 crowns | 40,000 crowns | 4,000 crowns | Kolik je nájem prvního bytu bez poplatků? | You hear: “the rent was fourteen thousand crowns, without the bills.” | „Fourteen“ je 14, „forty“ by bylo 40.
+? How much extra would electricity and internet cost? | 3,000 crowns | 13,000 crowns | 30,000 crowns | Kolik navíc by stála elektřina a internet? | You hear: “another three thousand for electricity and internet.” | „Three thousand“ jsou tři tisíce.
+? How big is the deposit for the second flat? | two months’ rent | one month’s rent | ten months’ rent | Jaká je kauce u druhého bytu? | You hear: “two months’ rent as a deposit.” | „Two months’ rent“ je nájem na dva měsíce.
+? How much is the third flat, with bills? | 16,000 crowns | 60,000 crowns | 6,000 crowns | Kolik stojí třetí byt i s poplatky? | You hear: “The rent is sixteen thousand, including the bills”. | „Sixteen“ je 16, „sixty“ by bylo 60.
+? How long has the speaker been looking? | almost a month | almost a year | two days | Jak dlouho hledá? | You hear: “for almost a month”. | „Almost a month“ je skoro měsíc.
+? How many flats did the speaker see? | three | two | thirteen | Kolik bytů viděla? | You hear: “this week I finally saw three.” | „Three“ jsou tři.
+w rent | money you pay every month for a flat | The rent is high. | nájem
+w deposit | money paid first and returned later | I paid a deposit. | kauce
+w bills | what you pay for water, gas or electricity | The bills are included. | poplatky
+
+# listen-rooms-flat | A2 | Rooms, things and furniture | What is in the flat? | Co je v bytě? | Listen to the phone call again for the rooms and the furniture.
+same: listen-new-flat-a2
+before: Which things do you have in your kitchen?
+? How many rooms and bathrooms are there? | two rooms and a bathroom | one room and two bathrooms | three rooms and a kitchen | Kolik je tam pokojů a koupelen? | You hear: “There are two rooms and a bathroom.” | Jsou tam dva pokoje a koupelna.
+? Where is the cooker? | in the hall | in the kitchen | in the bathroom | Kde je sporák? | You hear: “there is a cooker in the hall.” | „Cooker“ je sporák, „hall“ je předsíň.
+? Which furniture is in the flat? | a bed, a table and one chair | a sofa and a wardrobe | two beds and a desk | Jaký nábytek v bytě je? | You hear: “There’s a bed, a table and one chair.” | Postel, stůl a jedna židle.
+? What is behind the house? | a big park | a car park | a shop | Co je za domem? | You hear: “there’s a big park behind the house.” | Za domem je velký park.
+? What is over the hole in the floor? | a carpet | a table | a bed | Čím je zakrytá díra v podlaze? | You hear: “There’s a carpet on it!” | „Carpet“ je koberec.
+w cooker | the thing you cook food on | The cooker is new. | sporák
+w furniture | beds, tables, chairs and so on | We need new furniture. | nábytek
+w hall | the space inside the front door | Wait in the hall. | předsíň, chodba
+
+# listen-shopping-pharmacy | A1 | Shopping | Paying at the pharmacy | Placení v lékárně | Listen to the visit to the pharmacy again for the words about buying and paying.
+same: listen-pharmacy-a1
+before: What do you say when you pay in a shop?
+? What did the pharmacist give the speaker? | some tablets | a bill for a doctor | a bottle of juice | Co lékárnice vypravěči dala? | You hear: “She gave me some tablets.” | Dostal nějaké tablety.
+? How much were the tablets? | six euros fifty | six euros fifteen | sixteen euros | Kolik tablety stály? | You hear: “The tablets were six euros fifty.” | Šest eur padesát.
+? How much money did the speaker give her? | ten euros | five euros | twenty euros | Kolik peněz jí dal? | You hear: “I gave her ten euros”. | Dal deset eur.
+? How much change did the speaker get? | three euros fifty | six euros fifty | ten euros | Kolik dostal nazpět? | You hear: “she gave me three euros fifty change.” “Change” is the money you get back. | „Change“ jsou peníze nazpět.
+? Why did the speaker go there? | There were no tablets at home. | To buy water. | To meet a friend. | Proč tam šel? | You hear: “I did not have any tablets at home, so I went to the pharmacy.” | Doma neměl žádné tablety.
+w pharmacy | a shop that sells medicine | The pharmacy is open. | lékárna
+w change | money you get back | Here is your change. | drobné nazpět
+w tablet | a small piece of medicine | Take one tablet. | tableta
+
+# listen-countries-toast | A2 | Countries & Nationalities | From Amsterdam to Brno | Z Amsterdamu do Brna | Listen to the Christmas party again for countries, cities and nationalities.
+same: listen-toast-a2
+before: What do you call a person from the Netherlands?
+? Where does Jan work? | at the office in Amsterdam | at the office in Brno | at the office in Berlin | Kde Jan pracuje? | You hear: “I’m Jan, from the office in Amsterdam.” | Jan je z kanceláře v Amsterdamu.
+? Which city is the party in? | Brno | Prague | Amsterdam | Ve kterém městě se slaví? | You hear: “Welcome to Brno.” | Jsou v Brně.
+? What is the sparkling wine? | Czech | Dutch | French | Odkud je šumivé víno? | You hear: “It’s sekt, Czech sparkling wine.” | „Czech“ je český.
+? Where are the colleagues from? | the Netherlands | Norway | the Czech Republic | Odkud jsou kolegové? | You hear: “our colleagues from the Netherlands.” With “Netherlands” we use “the”. | Před „Netherlands“ patří „the“.
+? Which language has “Proost”? | Dutch | Czech | German | Ve kterém jazyce se říká „Proost“? | You hear: “how do you say it in Dutch? / Proost!” | „Dutch“ je nizozemština.
+w colleague | a person you work with | My colleague is nice. | kolega
+w strange | not usual | That is a strange tradition. | zvláštní
+w raise | lift up | Raise your glasses. | zvednout
+
+# listen-hotel-words | A2 | Hotel stay | Key cards and pillows | Karty od pokoje a polštáře | Listen to the hotel stay again for the words you need at reception.
+same: listen-hotel-a2
+before: What do you say at a hotel reception when you arrive?
+? What did the speaker book? | a single room for two nights | a double room for one night | two rooms for a week | Co si Eva zarezervovala? | You hear: “I booked a single room for two nights.” | Jednolůžkový pokoj na dvě noci.
+? What did the receptionist give the speaker? | a key card | a menu | a map of the city | Co dala recepční Evě? | You hear: “The receptionist gave me a key card for room 214”. | „Key card“ je karta od pokoje.
+? When was breakfast? | from seven to ten | from six to nine | from eight to eleven | Kdy byla snídaně? | You hear: “Breakfast was included, from seven to ten”. | Od sedmi do desíti, v ceně.
+? What did not work in the first room? | the heating | the lift | the shower | Co v prvním pokoji nefungovalo? | You hear: “The heating did not work”. | „Heating“ je topení.
+? What does the new room cost extra? | nothing | ten euros | the price of one night | Kolik stojí nový pokoj navíc? | The speaker asks about an extra charge and hears: “No, there is not. It is our mistake.” | Žádný příplatek, byla to chyba hotelu.
+w reservation | a room or table kept for you | I have a reservation. | rezervace
+w included | part of the price | Breakfast is included. | v ceně
+w extra charge | money you pay on top | Is there an extra charge? | příplatek
+
+# listen-business-launch | B2 | Business English | Moving the launch: office words | Přesun spuštění: slova z kanceláře | Listen to the meeting again for the business words.
+same: listen-launch-b2
+before: What can you say when a plan has to change at work?
+? What is Daniel asked about first? | the launch on Friday | a job interview | a holiday request | Na co se Daniela ptají nejdřív? | You hear: “I want to talk about the launch on Friday.” | „Launch“ je spuštění nového produktu.
+? Who has been told about Friday already? | the stakeholders | the customers’ families | nobody | Komu už o pátku řekli? | You hear: “we’ve already told the stakeholders about Friday.” | „Stakeholders“ jsou lidé, kterých se projekt týká.
+? What does Nela advise Daniel to do with some of his work? | delegate it | delete it | hide it | Co mu radí udělat s částí práce? | You hear: “Then you should delegate.” | „Delegate“ znamená předat úkol někomu jinému.
+? Why can Lucie help? | She has the capacity this week. | She is on holiday. | She booked the advertising. | Proč může pomoct Lucie? | You hear: “She’s got the capacity this week.” | „Capacity“ tu znamená volný čas na práci.
+? What must happen before noon? | They must confirm with the agency. | They must launch the app. | Daniel must go home. | Co se musí stát do poledne? | You hear: “as long as we confirm before noon today.” | Potvrzení musí přijít do poledne.
+? What will Daniel do after the e-mail? | follow up with a phone call | cancel the project | write a new app | Co udělá po e-mailu? | You hear: “I’ll follow up with a phone call to our biggest client”. | „Follow up“ je navázat, ozvat se znovu.
+w launch | the start of selling or offering something new | The launch is on Friday. | spuštění, uvedení na trh
+w workload | the amount of work you have | My workload is heavy. | pracovní vytížení
+w priority | the most important thing | This is our priority. | priorita
+
+# listen-smalltalk-neighbours | B1 | Small talk: start, keep going, finish | Meeting on the stairs | Setkání na schodech | Listen to the two neighbours again and follow how the small talk starts, goes on and ends.
+same: listen-neighbours-b1
+before: What can you say to a new neighbour?
+? How does Hana start the talk? | by saying that he is new here | by asking for money | by talking about the news | Jak Hana začne hovor? | She says: “You’re new here, aren’t you?” A tag question invites an answer. | Otázka na konci zve k odpovědi.
+? What does Marek say when he tells her his name? | where he lives | how old he is | what his job is | Co Marek dodá ke svému jménu? | You hear: “I’m Marek, from the third floor.” | Řekne, že bydlí ve třetím patře.
+? Which easy topic do they share? | the slow lift | politics | their salaries | Jaké snadné téma mají společné? | You hear: “It’s terribly slow, isn’t it?” | Na výtah si postěžuje každý, je to bezpečné téma.
+? How does Marek react to “Nobody likes this lift”? | He agrees and adds a story. | He says nothing. | He disagrees. | Jak Marek zareaguje? | He answers “It is!” and says: “We carried the sofa up the stairs in the end.” | Souhlasí a přidá vlastní zážitek, tím hovor pokračuje.
+? Which invitation does Hana make? | to have a coffee | to walk the dog | to move house | K čemu Hana zve? | You hear: “You’ll have a coffee with me, won’t you?” | Zve ho na kávu.
+? How does Marek accept? | I’d love to. | If I must. | No, thank you. | Jak Marek pozvání přijme? | He answers: “I’d love to.” | „I’d love to“ znamená „moc rád“.
+w neighbour | a person who lives near you | Our neighbour is kind. | soused
+w loud | making a lot of noise | The music is loud. | hlasitý
+w terribly | very | It’s terribly slow. | strašně
+
+# listen-tenses-yearoff | B1 | All English tenses | A year off: past, present and plans | Rok volna: minulost, přítomnost a plány | Listen to the two friends again and notice which time each sentence is about.
+same: mat-l2-year-off
+before: Which tense do you use for your plans?
+? Has Jan found a job yet? | Yes, at a garden centre. | No, not yet. | He will look next spring. | Už si našel práci? | You hear: “I’ve found a job at a garden centre.” The present perfect gives news that matters now. | Předpřítomný čas oznamuje novinku.
+? Where will Jan be while working? | at the till | in the café | in the office | Kde bude v práci? | You hear: “I’ll be at the till, so the plants are safe.” | „I’ll be“ mluví o budoucnosti.
+? What does Jan want to do in spring? | go to Portugal | start university | sell plants online | Co chce dělat na jaře? | You hear: “In spring I want to go to Portugal for two months.” | „Want to“ vyjadřuje plán.
+? What did Jan’s mum do when she was younger? | She took a year off. | She worked in Portugal. | She studied plants. | Co udělala kdysi jeho máma? | You hear: “Mum took her own year off”. The past simple is for a finished time. | Minulý čas prostý pro uzavřenou minulost.
+? What did his dad think? | that Jan would forget how to study | that Jan should travel at once | that the job was perfect | Co si myslel táta? | You hear: “My dad thought I’d forget how to study.” | „I’d forget“ je budoucnost viděná z minulosti.
+? Is Jan going to university in September? | no, not yet | yes, in two weeks | he has already finished it | Jde v září na univerzitu? | You hear: “So you’re not going to university in September? / Not yet.” | Přítomný průběhový čas pro domluvené plány.
+w place | here: a free seat at a university | I’ve got a place. | místo (ke studiu)
+w till | the desk where you pay in a shop | She works at the till. | pokladna
+w be on your side | support you | Mum was on my side. | stát při někom
+
+# listen-places-tourist | B1 | In, on, at: places | On the hill, at the hotel | Na kopci, v hotelu | Listen to the tourist again and notice the prepositions of place.
+same: listen-lost-tourist-b1
+before: Do we say “in the tram” or “on the tram” for travelling?
+? Where is the castle? | on the hill | in the hill | at the river | Kde je hrad? | You hear: “It’s up there, on the hill, behind you.” | Na kopci se říká „on the hill“.
+? Where can you buy a ticket? | on the tram | at the hotel | in the bakery | Kde se dá koupit lístek? | You hear: “On the tram. You just need a card.” | V tramvaji je „on the tram“.
+? Where is the tourist’s card? | at the hotel | on the tram | in the castle | Kde má turista kartu? | You hear: “I left my card at the hotel.” | U budovy jako místa pobytu „at the hotel“.
+? What is next to Hotel Astra? | a small bakery | a bus stop | a bank | Co je vedle hotelu? | You hear: “there is a green door and a small bakery next to it.” | „Next to“ znamená vedle.
+? Where is the tourist standing at the end? | in front of the hotel | behind the castle | inside the tram | Kde turista na konci stojí? | You hear: “I’m standing in front of it, aren’t I?” | „In front of“ znamená před.
+w hill | a high piece of land | The castle is on a hill. | kopec
+w cash | coins and paper money | Do you take cash? | hotovost
+w turn around | look the other way | Turn around, please. | otočit se
+
+# listen-pvonoff-monday | B1 | Phrasal verbs: on, off | Monday: on and off | Pondělí: on a off | Listen to Adam’s Monday again and catch the verbs with on and off.
+same: listen-monday-b1
+before: What does an alarm do when it “goes off”?
+? What did the alarm do? | It didn’t ring. | It rang too early. | It fell off the table. | Co udělal budík? | You hear: “my alarm didn’t go off”. An alarm goes off when it rings. | „Go off“ u budíku znamená zazvonit.
+? Which shirt did Adam put on? | the first one he found | a new one | his best one | Kterou košili si oblékl? | You hear: “I put on the first shirt I found”. | „Put on“ znamená obléct si.
+? What did Adam ask the office to do? | move the meeting to later | cancel the client | send a taxi | O co požádal kancelář? | You hear: “ask them to put off the meeting.” “Put off” means do something later. | „Put off“ znamená odložit.
+? What did the boss tell him to find out? | when the next tram goes | where the laptop is | who broke the car | Co měl zjistit? | You hear: “find out when the next tram goes.” Then: “So I got on the tram”. | „Get on“ znamená nastoupit.
+? How did Adam and the client “get on”? | really well | not at all | very late | Jak si s klientem rozuměli? | You hear: “we got on really well”. Here get on means be friendly with someone. | Tady „get on“ znamená rozumět si.
+? What is Adam going to throw away? | that alarm clock | his laptop | his wet shirt | Co Adam vyhodí? | You hear: “I’m going to throw away that alarm clock.” | Vyhodí ten budík.
+w go off | start to ring | The alarm went off. | zazvonit
+w put off | move to a later time | They put off the meeting. | odložit
+w get on | have a friendly relationship | We get on well. | rozumět si
+
+# listen-pvupdown-monday | B1 | Phrasal verbs: up, down | Monday: up and down | Pondělí: up a down | Listen to Adam’s Monday again and catch the verbs with up and down.
+same: listen-monday-b1
+before: What can “break down”? Think of a machine.
+? What happened to the car on the bridge? | It broke down. | It turned over. | It drove away. | Co se stalo s autem na mostě? | You hear: “the car broke down in the middle of the bridge.” | „Break down“ znamená porouchat se.
+? What did the boss tell Adam to do first? | calm down | sit down | write it down | Co mu šéfová řekla nejdřív? | You hear: “Calm down and find out when the next tram goes.” | „Calm down“ znamená uklidnit se.
+? What did Adam do with the laptop when he ran back? | picked it up | put it down | locked it up | Co udělal s notebookem? | You hear: “I ran back, picked it up”. | „Pick up“ znamená vzít, vyzvednout.
+? When did Adam arrive at the office? | at half past ten | at half past eight | at nine | Kdy dorazil do kanceláře? | You hear: “at half past ten I finally turned up at the office.” To turn up means to arrive. | „Turn up“ znamená objevit se.
+? What advice does Kate give? | not to give up on Mondays | to get up later | to give up the car | Jakou radu dává Kate? | You hear: “So don’t give up on Mondays.” | „Give up“ znamená vzdát to.
+w break down | stop working | The car broke down. | porouchat se
+w turn up | arrive | He turned up late. | objevit se
+w give up | stop trying | Don’t give up. | vzdát to
+
+# listen-shortforms-airport | A2 | Short forms | I'm, you're, isn't: on the phone | I'm, you're, isn't: po telefonu | Listen to the phone call again and notice the short forms.
+same: listen-airport-a2
+before: What is the long form of “I’m” and “isn’t”?
+? “I’m standing at the airport.” What is “I’m”? | I am | I have | I was | Co je „I’m“? | You hear: “I’m standing at the airport.” Before an -ing form the verb is am, shortened to ’m. | Před tvarem s -ing je to „am“.
+? “His plane is landing.” Which short form can replace “His plane is”? | His plane’s | His plane’re | His plane’ve | Jak se zkrátí „His plane is“? | You hear: “His plane is landing right now.” “Is” becomes ’s. | „Is“ se zkracuje na ’s.
+? “He’s eating soup!” What is “He’s”? | He is | He has | His | Co je „He’s“? | You hear: “He’s eating soup!” | „He’s eating“ je „he is eating“.
+? “I’ve got the wrong day.” What is “I’ve”? | I have | I am | I would | Co je „I’ve“? | You hear: “I’ve got the wrong day.” | „I’ve got“ je „I have got“.
+? “We aren’t cutting it without you.” What is “aren’t”? | are not | am not | are now | Co je „aren’t“? | You hear: “But we aren’t cutting it without you.” | „Aren’t“ je „are not“.
+? “Don’t worry.” What is the long form? | Do not worry. | Does not worry. | Did not worry. | Jaký je dlouhý tvar „Don’t“? | You hear: “Don’t worry. Uncle Petr is putting on his coat.” | „Don’t“ je „do not“.
+w land | come down to the ground, of a plane | The plane lands at five. | přistát
+w celebrate | do something special for a happy day | We celebrate her birthday. | slavit
+w without | not having | without you | bez
+
+# listen-howoften-train | A1 | How often? | Never early, always late | Nikdy dřív, vždycky pozdě | Listen to the talk about trains again and notice how often things happen.
+same: listen-train-a1
+before: Put in order: sometimes, never, always.
+? How often is Anna’s bus early? | never | always | often | Jak často jezdí Annin autobus dřív? | You hear: “My bus is never early.” | „Never“ znamená nikdy.
+? How often is her bus late? | always | never | sometimes | Jak často má zpoždění? | You hear: “It is always late.” | „Always“ znamená vždycky.
+? When is Tom’s train late? | every Monday | every morning | every Friday | Kdy má Tomův vlak zpoždění? | You hear: “My train is late every Monday.” | „Every Monday“ znamená každé pondělí.
+? How often does Tom’s company say sorry? | never | every time | once a week | Jak často se Tomova společnost omlouvá? | Anna asks and Tom answers: “Never!” | Odpoví „Never!“, tedy nikdy.
+? Are trains in Japan usually on time? | yes, they are | no, never | only on Mondays | Jezdí vlaky v Japonsku včas? | You hear: “And they are on time.” | Vlaky jezdí včas.
+w early | before the right time | The bus is early. | brzy, dřív
+w late | after the right time | I am late. | pozdě
+w on time | at the right time | The train is on time. | včas
+
+# listen-stillyet-bookkeeping | B2 | Still, yet, already, even | Why do we still do it this way? | Proč to pořád děláme takhle? | Listen to the lecture again and pay attention to still, yet and even.
+same: listen-lecture-b2
+before: What is the difference between “still” and “yet”?
+? What is the lecturer’s question about double entry? | why we still use it | when we stopped using it | why nobody has heard of it | Na co se přednášející ptá? | You hear: “why do we still use double-entry bookkeeping”. “Still” means up to now. | „Still“ znamená pořád, dosud.
+? What do you know if the two totals are not equal? | that there is an error, though maybe not where | exactly where the error is | that all is correct | Co víš, když se součty nerovnají? | You hear: “even if you do not yet know where.” | „Not yet“ znamená zatím ne.
+? You record the wrong amount on both sides. What happens? | The books still balance. | The books cannot balance. | The software stops. | Co se stane, když zapíšeš špatnou částku na obě strany? | You hear: “the books will still balance.” | „Still“ tu znamená „přesto, i tak“.
+? Software does the posting now. Has the logic changed? | no | yes, completely | only for large companies | Změnila se logika? | You hear: “Nowadays, software does the posting for us, yet the logic underneath is exactly the same”. Here “yet” means but. | „Yet“ tu znamená „a přece, ale“.
+? What happens if you forget a transaction completely? | The books balance too. | The totals differ. | The auditors leave. | Co když na transakci úplně zapomeneš? | You hear: “If you forget a transaction completely, they will balance too.” | Knihy se i tak vyrovnají.
+w record | write down information | Record every payment. | zaznamenat
+w balance | have equal totals | The books balance. | vycházet, být vyrovnaný
+w auditor | a person who checks company accounts | The auditor came today. | auditor

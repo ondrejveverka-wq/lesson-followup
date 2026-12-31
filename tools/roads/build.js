@@ -8,6 +8,7 @@
      dialogue  Name: text with {answer/answer} | Czech | reason | Czech reason   (one gap in a line; a line without a gap has only the Czech; - as Name = no name)
      circle  text with {right/wrong/wrong} | Czech | reason | Czech reason        order: the sentence | Czech | reason | Czech reason
    Listening: # name | level | topic | title | Czech title | description, then before:, Name/voice: text, ? question (as quiz, 2 to 4 options),
+   same: name of an exercise, instead of the Name/voice lines: the same recording and text with new questions (tools/roads/9-reused-listenings.txt),
    choices: up to 8 answers, then > question | number of the right one | Czech | reason | Czech reason,
    = question to type a short answer | answer; answer | Czech | reason | Czech reason, w word | meaning | example | Czech, ask: */
 'use strict';
@@ -19,6 +20,17 @@ const cut = (l, n) => { const p = l.split(/\s*\|\s+|\s+\|\s*/).map((x) => x.trim
 const tr = (en, cs) => { if (cz[en] && cz[en] !== cs) die('two Czech lines for: ' + en); cz[en] = cs; };
 const forms = (s) => s.split(/\s*;\s*/).flatMap((x) => (x.includes('’') ? [x, x.replace(/’/g, "'")] : [x])).filter((x, i, a) => a.indexOf(x) === i);
 const AREA = { 'Diplomatic English': 'vocab', 'Telling the time': 'vocab', 'Days, months and dates': 'vocab', 'Clothes': 'vocab' }; /* topics that are not grammar */
+/* a recording that another exercise of the site already has (line "same: its-name") */
+let others;
+function site(name) {
+  if (!others) {
+    const vm = require('vm'), box = { window: { EXERCISES: {} } }; box.window.window = box.window; vm.createContext(box.window);
+    const dir = path.join(ROOT, 'practice');
+    for (const m of fs.readFileSync(path.join(dir, 'play.html'), 'utf8').matchAll(/src="(exercises[^"?]*\.js)/g)) if (m[1] !== 'exercises-roads.js') vm.runInContext(fs.readFileSync(path.join(dir, m[1]), 'utf8'), box.window);
+    others = box.window.EXERCISES;
+  }
+  return others[name];
+}
 let k = '', e = null;
 for (const l of read('exercises')) {
   if (!l.trim()) continue;
@@ -46,7 +58,8 @@ for (const l of read('listenings')) {
   if (l.startsWith('# ')) {
     const [name, level, topic, title, czTitle, desc] = cut(l.slice(2), 6); k = name; if (out[k]) die('twice: ' + k);
     e = out[k] = { type: 'listen', level, pack: / exam practice$| for Schools$/.test(topic) ? topic : 'Listening: everyday situations', area: 'other', tags: ['listening', topic.toLowerCase()], title, description: desc, audio: `audio/${k}.mp3`, before: '', speakers: [], lines: [], items: [], words: [], ask: '' }; titles[title] = czTitle; scripts[k] = [];
-  } else if ((m = l.match(/^(before|ask): (.+)$/))) e[m[1]] = m[2];
+  } else if ((m = l.match(/^same: (\S+)$/))) { const s = out[m[1]] || site(m[1]); if (!s || !s.audio) die('no recording to reuse: ' + m[1]); e.audio = s.audio; e.speakers = s.speakers; e.lines = s.lines; delete scripts[k]; }
+  else if ((m = l.match(/^(before|ask): (.+)$/))) e[m[1]] = m[2];
   else if (l.startsWith('? ')) { const n = Math.min(Math.max(l.split(/\s*\|\s+|\s+\|\s*/).length, 6), 8), p = cut(l.slice(2), n); why.push([k, e.items.length, p[n - 2], p[n - 1]].join('|')); e.items.push({ q: p[0], options: p.slice(1, n - 3), answer: 0 }); tr(p[0], p[n - 3]); }
   else if (l.startsWith('choices: ')) e.choices = l.slice(9).split(' | ').map((x) => x.trim());
   else if (l.startsWith('> ')) { const p = cut(l.slice(2), 5), a = Number(p[1]) - 1; if (!e.choices || !e.choices[a]) die('no such choice: ' + l); why.push([k, e.items.length, p[3], p[4]].join('|')); e.items.push({ q: p[0], options: e.choices, answer: a }); tr(p[0], p[2]); }
