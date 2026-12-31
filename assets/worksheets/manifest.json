@@ -458,5 +458,29 @@
  "Two nouns together": {
   "file": "two-nouns-together-worksheet.png",
   "level": "B1"
+ },
+ "Future continuous and future perfect": {
+  "file": "future-continuous-and-future-perfect-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Like, as, as if": {
+  "file": "like-as-as-if-worksheet.png",
+  "level": "B1"
+ },
+ "Past perfect continuous": {
+  "file": "past-perfect-continuous-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Quite, pretty, rather, fairly": {
+  "file": "quite-pretty-rather-fairly-worksheet.png",
+  "level": "B1"
+ },
+ "Worth doing, afraid to do": {
+  "file": "worth-doing-afraid-to-do-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Would rather and prefer": {
+  "file": "would-rather-and-prefer-worksheet.png",
+  "level": "B1 to B2"
  }
 }

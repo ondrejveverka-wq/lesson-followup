@@ -11,18 +11,18 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1250 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1274 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 213 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 353 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 411 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 217 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 425 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 227 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 108 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 279 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 247 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 286 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 252 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -30,8 +30,8 @@ Good to know:
 - [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 56 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 97 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 83 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 103 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 89 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 32 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 41 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
@@ -147,6 +147,12 @@ Good to know:
 - [The with names exercises](https://lessonfollowup.com/practice/topic-the-with-names.html): 4 exercises.
 - [Two nouns together exercises](https://lessonfollowup.com/practice/topic-two-nouns-together.html): 4 exercises.
 - [Adjective order exercises](https://lessonfollowup.com/practice/topic-adjective-order.html): 4 exercises.
+- [Future continuous and future perfect exercises](https://lessonfollowup.com/practice/topic-future-continuous-and-future-perfect.html): 4 exercises.
+- [Past perfect continuous exercises](https://lessonfollowup.com/practice/topic-past-perfect-continuous.html): 4 exercises.
+- [Would rather and prefer exercises](https://lessonfollowup.com/practice/topic-would-rather-and-prefer.html): 4 exercises.
+- [Like, as, as if exercises](https://lessonfollowup.com/practice/topic-like-as-as-if.html): 4 exercises.
+- [Quite, pretty, rather, fairly exercises](https://lessonfollowup.com/practice/topic-quite-pretty-rather-fairly.html): 4 exercises.
+- [Worth doing, afraid to do exercises](https://lessonfollowup.com/practice/topic-worth-doing-afraid-to-do.html): 4 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 4 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 5 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 6 exercises.
@@ -1116,6 +1122,20 @@ Good to know:
 - [Put it in the right order](https://lessonfollowup.com/practice/e/ao-fix-write.html): Write the sentence, Adjective order. The adjectives are in the wrong place. Write the whole sentence correctly.
 - [To, for or so that?](https://lessonfollowup.com/practice/e/sp-word-gap.html): Gap fill, To, for, so that. Write to, for or so that.
 - [Fix the reason](https://lessonfollowup.com/practice/e/sp-fix-write.html): Write the sentence, To, for, so that. One part is wrong. Write the whole sentence correctly.
+- [This time tomorrow, by midnight](https://lessonfollowup.com/practice/e/fc-time-circle.html): Choose the right form, Future continuous and future perfect. Tap the right form.
+- [What had they been doing?](https://lessonfollowup.com/practice/e/pc-why-circle.html): Choose the right form, Past perfect continuous. Tap the right form.
+- [Rather stay, prefer to stay](https://lessonfollowup.com/practice/e/wr-pattern-circle.html): Choose the right form, Would rather and prefer. Tap the right words.
+- [Tea or coffee?](https://lessonfollowup.com/practice/e/wr-answer-quiz.html): Multiple choice, Would rather and prefer. Choose the right answer.
+- [Fix rather and prefer](https://lessonfollowup.com/practice/e/wr-fix-write.html): Write the sentence, Would rather and prefer. One thing is wrong. Write the whole sentence correctly.
+- [Three ways to say jako](https://lessonfollowup.com/practice/e/la-jako-circle.html): Choose the right form, Like, as, as if. Tap the right word.
+- [Really a teacher, or only like one?](https://lessonfollowup.com/practice/e/la-real-quiz.html): Multiple choice, Like, as, as if. Choose the right word.
+- [Write the missing jako](https://lessonfollowup.com/practice/e/la-word-gap.html): Gap fill, Like, as, as if. Write like, as or as if.
+- [Fix the jako](https://lessonfollowup.com/practice/e/la-fix-write.html): Write the sentence, Like, as, as if. One word is wrong. Write the whole sentence correctly.
+- [Quite a big, a pretty big](https://lessonfollowup.com/practice/e/qp-place-circle.html): Choose the right form, Quite, pretty, rather, fairly. Tap the right words.
+- [A, an or quite?](https://lessonfollowup.com/practice/e/qp-small-gap.html): Gap fill, Quite, pretty, rather, fairly. Write a, an or quite.
+- [Fix the order](https://lessonfollowup.com/practice/e/qp-fix-write.html): Write the sentence, Quite, pretty, rather, fairly. The words are in the wrong order or a small word is missing. Write the sentence correctly.
+- [Worth it, no point, no use](https://lessonfollowup.com/practice/e/wa-worth-circle.html): Choose the right form, Worth doing, afraid to do. Tap the right words.
+- [To or -ing? Fix it](https://lessonfollowup.com/practice/e/wa-fix-write.html): Write the sentence, Worth doing, afraid to do. One thing is wrong. Write the whole sentence correctly.
 - [Phrases with make and do](https://lessonfollowup.com/practice/e/make-do-phrases-quiz.html): Multiple choice, Make or do. Choose the phrase that fits.
 - [At work: the right form of make or do](https://lessonfollowup.com/practice/e/make-do-work-gap.html): Gap fill, Make or do. Write make or do in the right form.
 - [Build sentences with make and do](https://lessonfollowup.com/practice/e/make-do-build-order.html): Word order, Make or do. Put the words in order.
@@ -1354,6 +1374,16 @@ Good to know:
 - [Tomorrow or the next day?](https://lessonfollowup.com/practice/e/rs-time-words-quiz.html): Multiple choice, Reported speech. Somebody reports the words weeks later. What changes?
 - [Build the reported question](https://lessonfollowup.com/practice/e/rs-questions-order.html): Word order, Reported speech. Put the words in order. It is not a real question any more.
 - [Heavy traffic, strong wind](https://lessonfollowup.com/practice/e/collocations-weather-circle.html): Choose the right form, Collocations. Tap the word that goes with the noun.
+- [In progress or finished?](https://lessonfollowup.com/practice/e/fc-which-quiz.html): Multiple choice, Future continuous and future perfect. Choose the right form.
+- [Will be doing, will have done](https://lessonfollowup.com/practice/e/fc-form-gap.html): Gap fill, Future continuous and future perfect. Write the verb in the right form with will.
+- [Fix the future](https://lessonfollowup.com/practice/e/fc-fix-write.html): Write the sentence, Future continuous and future perfect. One thing is wrong. Write the whole sentence correctly.
+- [Was doing, have been doing, had been doing](https://lessonfollowup.com/practice/e/pc-compare-quiz.html): Multiple choice, Past perfect continuous. Choose the right form.
+- [Had been + -ing](https://lessonfollowup.com/practice/e/pc-form-gap.html): Gap fill, Past perfect continuous. Write the verb with had been.
+- [Fix the past](https://lessonfollowup.com/practice/e/pc-fix-write.html): Write the sentence, Past perfect continuous. One thing is wrong. Write the whole sentence correctly.
+- [I’d rather you did](https://lessonfollowup.com/practice/e/wr-form-gap.html): Gap fill, Would rather and prefer. Write the verb in the right form.
+- [What do they really mean?](https://lessonfollowup.com/practice/e/qp-meaning-quiz.html): Multiple choice, Quite, pretty, rather, fairly. A British person says this. What does it mean?
+- [Afraid to, afraid of](https://lessonfollowup.com/practice/e/wa-adj-quiz.html): Multiple choice, Worth doing, afraid to do. Choose the right words.
+- [I saw him leave, I saw him leaving](https://lessonfollowup.com/practice/e/wa-see-quiz.html): Multiple choice, Worth doing, afraid to do. Choose the right form.
 - [Harder phrases: make or do?](https://lessonfollowup.com/practice/e/make-do-odd-circle.html): Choose the right form, Make or do. Tap the right word.
 - [Join the two sentences](https://lessonfollowup.com/practice/e/pperf-join-write.html): Write the sentence, Past perfect. Use the past perfect for the action that happened first.
 - [Do I need had here?](https://lessonfollowup.com/practice/e/pperf-mistakes-circle.html): Choose the right form, Past perfect. Tap the right form.
