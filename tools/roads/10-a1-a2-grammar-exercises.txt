@@ -1,0 +1,93 @@
+# hg-forms-circle | circle | A1 | Have and have got | Have got: which form? | Have got: který tvar? | Tap the right words.
+Our neighbours {have got/has got/are got} a very loud dog. | Naši sousedi mají hodně hlučného psa. | Neighbours are more than one person: they have got. | Sousedů je víc: they have got.
+My grandma {has got/have got/is got} a new phone. | Moje babička má nový telefon. | Grandma is one person, she, so it is has. | Babička je jedna osoba, she, proto has.
+I {haven’t got/hasn’t got/don’t got} any cash. Can I pay by card? | Nemám žádnou hotovost. Můžu platit kartou? | The negative of have got is haven’t got, without don’t. | Zápor od have got je haven’t got, bez don’t.
+{Has/Have/Does} your flat got a balcony? | Má tvůj byt balkon? | One flat = it, so the question starts with has. | Jeden byt = it, otázka proto začíná has.
+Tom {hasn’t got/haven’t got/isn’t got} a car. He goes by bus. | Tom nemá auto. Jezdí autobusem. | Tom = he, and the negative of has is hasn’t. | Tom = he a zápor od has je hasn’t.
+“Have you got a minute?” “Yes, I {have/have got/do}.” | „Máš chvilku?“ „Ano, mám.“ | In a short answer got disappears: Yes, I have. | V krátké odpovědi got zmizí: Yes, I have.
+We {’ve got/’s got/’re got} two cats and a rabbit. | Máme dvě kočky a králíka. | We have got is short for all of us: we’ve got. | We have got se zkracuje na we’ve got.
+# hg-have-or-got-gap | gap | A2 | Have and have got | Do you have or have you got? | Do you have, nebo have you got? | Write one word: do, does, did, have, has, had, don’t or doesn’t.
+___ you got a charger? My phone is dead. | Have | Máš nabíječku? Vybil se mi telefon. | Got is in the sentence, so the question starts with have. | Ve větě je got, otázka proto začíná have.
+___ you have a charger? My phone is dead. | Do | Máš nabíječku? Vybil se mi telefon. | There is no got here, so have needs do in a question. | Got tu není, takže have potřebuje v otázce do.
+My brother ___ have a driving licence. He’s only sixteen. | doesn’t | Můj bratr nemá řidičák. Je mu teprve šestnáct. | He + have without got makes the negative with doesn’t. | He + have bez got tvoří zápor pomocí doesn’t.
+___ this hotel have a car park? | Does | Má tenhle hotel parkoviště? | One hotel = it, and there is no got: does. | Jeden hotel = it a got chybí: does.
+When I was ten, I ___ long hair. | had | Když mi bylo deset, měla jsem dlouhé vlasy. | The past is simply had, usually without got. | Minulý čas je prostě had, většinou bez got.
+___ you have a pet when you were a child? | Did | Měl jsi jako dítě nějaké zvíře? | A question about the past starts with did. | Otázka na minulost začíná did.
+She ___ got a sister, but she’s got three brothers. | hasn’t; has not | Nemá sestru, ale má tři bratry. | Got is there, and but shows the first part is negative: hasn’t. | Got tam je a but napovídá zápor: hasn’t.
+# hg-breakfast-circle | circle | A2 | Have and have got | I have breakfast: when is got wrong? | I have breakfast: kdy je got špatně? | Tap the right words. Is it a thing you own, or something you do?
+I usually {have/have got/am having} breakfast at seven. | Obvykle snídám v sedm. | Have breakfast means to eat it. That is an action, so no got. | Have breakfast znamená snídat. Je to činnost, proto bez got.
+Where’s Lucie? She {’s having/’s got/has got} a shower. | Kde je Lucie? Sprchuje se. | Have a shower is an action, so it can have -ing. | Have a shower je činnost, takže může mít -ing.
+We {have/are having/are got} a big garden behind the house. | Za domem máme velkou zahradu. | Owning something is a state, so there is no -ing. | Vlastnit něco je stav, proto bez -ing.
+Bye, and {have/have got/having} a good time! | Ahoj a užij si to! | Have a good time is a fixed wish, never with got. | Have a good time je ustálené přání, nikdy s got.
+What time {do you have/have you got/are you have} lunch at work? | V kolik v práci obědváš? | Lunch is something you do, so the question needs do. | Oběd je činnost, otázka proto potřebuje do.
+I can’t come today. I {’ve got/’m having/having} a headache. | Dnes nemůžu přijít. Bolí mě hlava. | An illness is a state: I have or I’ve got, not I’m having. | Nemoc je stav: I have nebo I’ve got, ne I’m having.
+They {had/had got/were have} a party last Friday. | Minulý pátek měli večírek. | A party is an event you have. In the past it is had. | Večírek se pořádá, je to činnost. V minulosti had.
+# hg-lost-bag-dialogue | dialogue | A2 | Have and have got | At the lost property office | Ve ztrátách a nálezech | Write the missing word.
+Clerk: Good morning. How can I help? | Dobré ráno. Jak vám můžu pomoct?
+Klára: Hello. I lost my backpack on the train. {Have} you got it here? | Dobrý den. Ztratila jsem ve vlaku batoh. Nemáte ho tady? | Got is there, and you takes have. | Got tam je a k you patří have.
+Clerk: Maybe. We {’ve/have} got about twenty backpacks. What colour is yours? | Možná. Máme jich asi dvacet. Jakou barvu má ten váš? | We goes with have, short form ’ve. | K we patří have, zkráceně ’ve.
+Klára: It’s blue, and it {’s/has} got a white star on the front. | Je modrý a vepředu má bílou hvězdu. | The backpack is it, so has, short form ’s. | Batoh je it, proto has, zkráceně ’s.
+Clerk: {Does} it have your name inside? | Je uvnitř vaše jméno? | It have without got: the question needs does. | It have bez got: otázka potřebuje does.
+Klára: No, it {doesn’t/does not}. But my keys are in the small pocket. | Ne, není. Ale v malé kapse mám klíče. | The question started with does, so the short answer has doesn’t. | Otázka začala does, v krátké odpovědi je proto doesn’t.
+Clerk: Is this it? You’re lucky. Yesterday we {didn’t/did not} have a single blue one. | Je to on? Máte štěstí. Včera jsme neměli ani jeden modrý. | Yesterday is the past: didn’t have. | Yesterday je minulost: didn’t have.
+# pl-is-or-are-circle | circle | A2 | Singular and plural | Is or are? People, news, scissors | Is, nebo are? People, news, scissors | Tap the right word.
+These jeans {are/is/be} too short for me. | Tyhle džíny jsou mi krátké. | Jeans have two legs, so English says they are. | Džíny mají dvě nohavice, angličtina proto říká they are.
+The news {is/are/were} good. We can move in on Friday! | Zprávy jsou dobré. V pátek se můžeme nastěhovat! | News ends in -s, but it is one: the news is. | News končí na -s, ale je to jednotné číslo: the news is.
+A lot of people {work/works/is working} from home now. | Hodně lidí teď pracuje z domova. | People is the plural of person: they work. | People je množné číslo od person: they work.
+Where {are/is/was} the scissors? | Kde jsou nůžky? | Scissors have two parts, so the word is plural. | Nůžky mají dvě části, slovo je proto množné.
+Maths {is/are/were} my son’s favourite subject. | Matematika je synův nejoblíbenější předmět. | Maths is one school subject, so it takes is. | Maths je jeden školní předmět, proto is.
+The police {are/is/has} looking for the driver. | Policie hledá řidiče. | In English the police are always they. | Policie je v angličtině vždycky they.
+Two hours {is/are/were} a long time to wait in the rain. | Dvě hodiny jsou v dešti dlouhá doba. | We think of the time as one piece: it is long. | Tu dobu bereme jako jeden celek: it is long.
+My glasses {are/is/has} on the kitchen table. | Moje brýle jsou na kuchyňském stole. | Glasses for your eyes have two parts: they are. | Brýle mají dvě části: they are.
+# pl-pair-quiz | quiz | A2 | Singular and plural | One pair of trousers | Jedny kalhoty | Choose the right words.
+I need ___ for the winter. | a new pair of gloves | a new gloves | a new pair of glove | Potřebuju na zimu nové rukavice. | A pair of makes them one set, and gloves keeps its -s. | A pair of z nich udělá jeden pár a gloves si nechá -s.
+She bought ___ in the sale. | two pairs of jeans | two pair of jean | two jean | Ve slevě si koupila dvoje džíny. | Czech “dvoje” is two pairs of in English. | České „dvoje“ je anglicky two pairs of.
+I have ___ for you. | some good news | a good news | some good new | Mám pro tebe dobrou zprávu. | News can’t be counted, so there is no a before it. | News se nedá počítat, a před ním proto nestojí.
+There were only three ___ on the bus. | people | persones | peoples | V autobuse byli jen tři lidé. | One person, three people. | One person, three people.
+Those ___ live next door. | children | childs | childrens | Ty děti bydlí vedle. | The plural of child is children, without -s. | Množné číslo od child je children, bez -s.
+He’s ___. He works at the station in Zlín. | a police officer | a police | a polices | Je policista. Pracuje na stanici ve Zlíně. | The police means all of them. One person is a police officer. | The police znamená celý sbor. Jeden člověk je a police officer.
+There are four ___ in the drawer. | knives | knifes | knive | V zásuvce jsou čtyři nože. | Knife changes f to v: knives. | U knife se f mění na v: knives.
+# pl-fix-write | write | A2 | Singular and plural | Fix the plural | Oprav množné číslo | One word is wrong. Write the whole sentence correctly.
+My trousers is wet. | My trousers are wet. | Mám mokré kalhoty. | Trousers have two legs: they are. | Trousers mají dvě nohavice: they are.
+The news are bad. | The news is bad. | Zprávy jsou špatné. | News looks plural, but the verb is is. | News vypadá jako množné číslo, ale sloveso je is.
+Two womans are waiting outside. | Two women are waiting outside. | Venku čekají dvě ženy. | One woman, two women. The a changes to e. | One woman, two women. Mění se a na e.
+My foots hurt. | My feet hurt. | Bolí mě nohy. | Foot changes inside: feet. | Foot se mění uvnitř: feet.
+People here is friendly. | People here are friendly. | Lidé jsou tady přátelští. | People means more than one person. | People znamená víc než jednoho člověka.
+I washed the tomatos. | I washed the tomatoes. | Umyl jsem rajčata. | Tomato takes -es in the plural. | Tomato má v množném čísle -es.
+# wo-build-order | order | A1 | Word order | Who does what? | Kdo co dělá? | Put the words in order. Start with the person.
+My sister drinks coffee. | Moje sestra pije kávu. | Person, verb, thing. The verb is always second here. | Osoba, sloveso, věc. Sloveso je tu vždy druhé.
+Tom likes his job very much. | Tom má svou práci moc rád. | Very much comes after the thing he likes. | Very much stojí až za tím, co má rád.
+We watch films at home. | Díváme se doma na filmy. | First what (films), then where (at home). | Nejdřív co (films), potom kde (at home).
+The children play football in the park. | Děti hrají v parku fotbal. | Play and football stay together, the place comes after. | Play a football zůstanou spolu, místo je až za nimi.
+Eva speaks English well. | Eva mluví dobře anglicky. | Do not put well between speaks and English. | Slovo well nepatří mezi speaks a English.
+I put my keys on the table. | Klíče dávám na stůl. | Verb, thing, place: put, my keys, on the table. | Sloveso, věc, místo: put, my keys, on the table.
+# wo-place-time-order | order | A2 | Word order | Place first, then time | Nejdřív místo, potom čas | Put the words in order.
+We’re going to Prague on Saturday.; On Saturday we’re going to Prague. | V sobotu jedeme do Prahy. | Where comes before when. The time can also open the sentence. | Kde stojí před kdy. Čas může být i na začátku.
+She takes the kids to school every morning.; Every morning she takes the kids to school. | Každé ráno vodí děti do školy. | What, where, when: the kids, to school, every morning. | Co, kde, kdy: the kids, to school, every morning.
+I met an old friend at the station yesterday.; Yesterday I met an old friend at the station. | Včera jsem na nádraží potkal starého kamaráda. | Met needs its person next to it: an old friend. | Hned za met patří ten, koho jsem potkal.
+They have lived in this house for ten years.; For ten years they have lived in this house. | V tomhle domě bydlí deset let. | Live and in this house belong together. | Live a in this house patří k sobě.
+He left his umbrella on the bus last week.; Last week he left his umbrella on the bus. | Minulý týden nechal v autobuse deštník. | First the thing, then where he left it, then when. | Nejdřív věc, potom kde ji nechal a nakonec kdy.
+Did you go to work by car today? | Jel jsi dneska do práce autem? | In a question did stands before the person, the rest keeps its order. | V otázce je did před osobou, zbytek drží pořadí.
+# wo-which-circle | circle | A2 | Word order | Which place is right? | Které místo je správné? | Tap the part that is in the right order.
+I like {this song very much/very much this song}. | Tahle písnička se mi moc líbí. | Like and this song stay together. | Like a this song zůstanou spolu.
+She always {speaks English/English speaks} at work. | V práci vždycky mluví anglicky. | The verb comes before the language, also after always. | Sloveso stojí před jazykem, i po always.
+We go {to the mountains every winter/every winter to the mountains}. | Každou zimu jezdíme na hory. | Place before time. | Místo před časem.
+{Yesterday I lost/Yesterday lost I} my wallet. | Včera jsem ztratil peněženku. | After a time word the person still comes before the verb. | I po časovém údaji stojí osoba před slovesem.
+He opened {the window quickly/quickly the window}. | Rychle otevřel okno. | How he did it goes after the window. | Jak to udělal, patří až za the window.
+You {have to be/to be have} at the airport by eight. | Musíš být na letišti do osmi. | Have to comes first, then the main verb. | Nejdřív have to, potom hlavní sloveso.
+My parents {bought a flat in Brno/bought in Brno a flat}. | Rodiče koupili v Brně byt. | What they bought comes first, then the place. | Nejdřív co koupili, potom kde.
+# wo-fix-write | write | A2 | Word order | Fix the word order | Oprav slovosled | The words are right, the order is Czech. Write the sentence in English order.
+I like very much your new flat. | I like your new flat very much. | Tvůj nový byt se mi moc líbí. | Move very much to the end. | Very much přesuň na konec.
+Yesterday called me Petr. | Yesterday Petr called me; Petr called me yesterday | Včera mi volal Petr. | In English the person who does it comes before the verb. | V angličtině stojí ten, kdo to dělá, před slovesem.
+She drinks every morning tea. | She drinks tea every morning; Every morning she drinks tea | Každé ráno pije čaj. | Drinks and tea stay together. | Drinks a tea zůstanou spolu.
+We were on Sunday at home. | We were at home on Sunday; On Sunday we were at home | V neděli jsme byli doma. | Place first, then the day. | Nejdřív místo, potom den.
+He speaks very well German. | He speaks German very well. | Mluví velmi dobře německy. | The language comes straight after speaks. | Jazyk stojí hned za speaks.
+Every Friday play we volleyball. | Every Friday we play volleyball.; We play volleyball every Friday. | Každý pátek hrajeme volejbal. | Even after a time word the order is person, then verb: we play. | I po časovém údaji je pořadí osoba, potom sloveso: we play.
+# pl-spelling-gap | gap | A1 | Singular and plural | One city, two cities | One city, two cities | Write the plural of the word in brackets.
+We have two ___ at home. (dog) | dogs | Máme doma dva psy. | Most words only add -s. | Většina slov jen přidá -s.
+Mum washed all the ___. (glass) | glasses | Maminka umyla všechny sklenice. | After -ss add -es, so that you can say it. | Po -ss přidej -es, aby se to dalo vyslovit.
+There are four ___ in the hall. (box) | boxes | V chodbě jsou čtyři krabice. | After -x add -es. | Po -x přidej -es.
+Prague and Vienna are big ___. (city) | cities | Praha a Vídeň jsou velká města. | There is t before the y, a consonant, so y changes to ies. | Před y je souhláska t, a proto se y mění na ies.
+Those ___ are in my class. (boy) | boys | Ti kluci chodí se mnou do třídy. | There is o before the y, a vowel, so just add -s. | Před y je samohláska o, stačí přidat -s.
+How many ___ do you have? (child) | children | Kolik máte dětí? | Child changes completely: children. | Child se mění celé: children.
+Brush your ___ before bed. (tooth) | teeth | Před spaním si vyčisti zuby. | Oo changes to ee: tooth, teeth. | Oo se mění na ee: tooth, teeth.

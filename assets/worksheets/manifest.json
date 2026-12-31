@@ -394,5 +394,21 @@
  "B2 First for Schools": {
   "file": "b2-first-for-schools-worksheet.png",
   "level": "B2"
+ },
+ "Have and have got": {
+  "file": "have-and-have-got-worksheet.png",
+  "level": "A1 to A2"
+ },
+ "Singular and plural": {
+  "file": "singular-and-plural-worksheet.png",
+  "level": "A1 to A2"
+ },
+ "Word order": {
+  "file": "word-order-worksheet.png",
+  "level": "A1 to A2"
+ },
+ "Clothes": {
+  "file": "clothes-worksheet.png",
+  "level": "A1 to A2"
  }
 }

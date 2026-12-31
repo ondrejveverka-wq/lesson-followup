@@ -11,28 +11,28 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1191 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1203 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
-- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 210 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 330 exercises.
+- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 213 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 339 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 378 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 217 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 108 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 266 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 237 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 267 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 239 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
 - [Sorting exercises](https://lessonfollowup.com/practice/type-sorting.html): 55 exercises.
-- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 52 exercises.
+- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 54 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 82 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 70 exercises.
-- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 28 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 86 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 72 exercises.
+- [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 29 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 41 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
@@ -91,6 +91,7 @@ Good to know:
 - [So, such, too, enough exercises](https://lessonfollowup.com/practice/topic-so-such-too-enough.html): 10 exercises.
 - [Question tags exercises](https://lessonfollowup.com/practice/topic-question-tags.html): 9 exercises.
 - [There is, there are exercises](https://lessonfollowup.com/practice/topic-there-is-there-are.html): 10 exercises.
+- [Have and have got exercises](https://lessonfollowup.com/practice/topic-have-and-have-got.html): 5 exercises.
 - [Have something done exercises](https://lessonfollowup.com/practice/topic-have-something-done.html): 10 exercises.
 - [Used to exercises](https://lessonfollowup.com/practice/topic-used-to.html): 11 exercises.
 - [Mixed conditionals exercises](https://lessonfollowup.com/practice/topic-mixed-conditionals.html): 6 exercises.
@@ -132,6 +133,8 @@ Good to know:
 - [What's happening now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-now.html): 4 exercises.
 - [Is the truck ready? exercises](https://lessonfollowup.com/practice/topic-is-the-truck-ready.html): 8 exercises.
 - [What's happening right now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html): 13 exercises.
+- [Singular and plural exercises](https://lessonfollowup.com/practice/topic-singular-and-plural.html): 4 exercises.
+- [Word order exercises](https://lessonfollowup.com/practice/topic-word-order.html): 4 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 4 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 5 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 6 exercises.
@@ -391,6 +394,9 @@ Good to know:
 - [Common mistake 2: He works, she doesn't work: the -s · fix it](https://lessonfollowup.com/practice/e/mistake-02-fix.html): Write the sentence, Common mistakes: He works, she doesn't work: the -s. Each sentence has the typical mistake. Write it correctly.
 - [Common mistake 20: It is raining: no empty subject · choose](https://lessonfollowup.com/practice/e/mistake-20-choose.html): Choose the right form, Common mistakes: It is raining: no empty subject. Choose the right form. A mistake many Czech speakers make.
 - [Common mistake 20: It is raining: no empty subject · fix it](https://lessonfollowup.com/practice/e/mistake-20-fix.html): Write the sentence, Common mistakes: It is raining: no empty subject. Each sentence has the typical mistake. Write it correctly.
+- [Have got: which form?](https://lessonfollowup.com/practice/e/hg-forms-circle.html): Choose the right form, Have and have got. Tap the right words.
+- [Who does what?](https://lessonfollowup.com/practice/e/wo-build-order.html): Word order, Word order. Put the words in order. Start with the person.
+- [One city, two cities](https://lessonfollowup.com/practice/e/pl-spelling-gap.html): Gap fill, Singular and plural. Write the plural of the word in brackets.
 - [Read the clock](https://lessonfollowup.com/practice/e/clock-read-quiz.html): Multiple choice, Telling the time. Choose the right clock time or the right words.
 - [Days of the week](https://lessonfollowup.com/practice/e/days-week-quiz.html): Multiple choice, Days, months and dates. Choose the right day or word.
 - [Clothes for a trip and a rainy day](https://lessonfollowup.com/practice/e/clothes-rain-quiz.html): Multiple choice, Clothes. Choose the right English word.
@@ -703,6 +709,15 @@ Good to know:
 - [What are they doing? Fill the gap](https://lessonfollowup.com/practice/e/pc-now-gap.html): Gap fill, Present continuous. Write am, is or are and the verb with -ing.
 - [Now or every day?](https://lessonfollowup.com/practice/e/pc-mistakes-circle.html): Choose the right form, Present continuous. Tap the right form. Look for the time words.
 - [Could you, may I, would you mind](https://lessonfollowup.com/practice/e/polite-could-gap.html): Gap fill, Polite questions. Write one word.
+- [Do you have or have you got?](https://lessonfollowup.com/practice/e/hg-have-or-got-gap.html): Gap fill, Have and have got. Write one word: do, does, did, have, has, had, don’t or doesn’t.
+- [I have breakfast: when is got wrong?](https://lessonfollowup.com/practice/e/hg-breakfast-circle.html): Choose the right form, Have and have got. Tap the right words. Is it a thing you own, or something you do?
+- [At the lost property office](https://lessonfollowup.com/practice/e/hg-lost-bag-dialogue.html): Conversation, Have and have got. Write the missing word.
+- [Is or are? People, news, scissors](https://lessonfollowup.com/practice/e/pl-is-or-are-circle.html): Choose the right form, Singular and plural. Tap the right word.
+- [One pair of trousers](https://lessonfollowup.com/practice/e/pl-pair-quiz.html): Multiple choice, Singular and plural. Choose the right words.
+- [Fix the plural](https://lessonfollowup.com/practice/e/pl-fix-write.html): Write the sentence, Singular and plural. One word is wrong. Write the whole sentence correctly.
+- [Place first, then time](https://lessonfollowup.com/practice/e/wo-place-time-order.html): Word order, Word order. Put the words in order.
+- [Which place is right?](https://lessonfollowup.com/practice/e/wo-which-circle.html): Choose the right form, Word order. Tap the part that is in the right order.
+- [Fix the word order](https://lessonfollowup.com/practice/e/wo-fix-write.html): Write the sentence, Word order. The words are right, the order is Czech. Write the sentence in English order.
 - [At home: make or do?](https://lessonfollowup.com/practice/e/make-do-home-circle.html): Choose the right form, Make or do. Tap the right word.
 - [who for people, which for things](https://lessonfollowup.com/practice/e/rel-people-things-circle.html): Choose the right form, Relative clauses. Tap the right word.
 - [so nice, such a nice day](https://lessonfollowup.com/practice/e/so-such-a-circle.html): Choose the right form, So, such, too, enough. Tap the right words.

@@ -2,7 +2,7 @@
    A theme that is on no shelf goes to the last one, "More practice". Pictures: 36 x 36, white lines, Y = the yellow part. */
 const Y = '#F5C842', f = `fill="${Y}" stroke="none"`, y = `stroke="${Y}"`;
 const SHELVES = [
-  ['Everyday life', 'Každodenní život', 'Home, food, shopping, health and the clock.', 'Domov, jídlo, nákupy, zdraví a hodiny.', ['At the doctor and in hospital', 'Telling the time', 'Shopping', 'Cooking: verbs and recipes', 'Body Parts & Injuries', 'Rooms, things and furniture', 'Family Trees', 'Spelling and numbers', 'City vs Countryside', 'Wedding', 'Picture Practice', 'How often?', 'What\'s happening now?', 'Keep it going: Birthday party'], ['#23314F', '#3E6C8F']],
+  ['Everyday life', 'Každodenní život', 'Home, food, shopping, health and the clock.', 'Domov, jídlo, nákupy, zdraví a hodiny.', ['At the doctor and in hospital', 'Telling the time', 'Shopping', 'Clothes', 'Cooking: verbs and recipes', 'Body Parts & Injuries', 'Rooms, things and furniture', 'Family Trees', 'Spelling and numbers', 'City vs Countryside', 'Wedding', 'Picture Practice', 'How often?', 'What\'s happening now?', 'Keep it going: Birthday party'], ['#23314F', '#3E6C8F']],
   ['Travel and countries', 'Cestování a země', 'From the airport to the hotel, and who lives where.', 'Od letiště po hotel, a kdo kde žije.', ['Hotel stay', 'Vacation Series', 'Countries & Nationalities', 'The UK and British English'], ['#123B3A', '#2F8577']],
   ['Work and business', 'Práce a firma', 'E-mails, meetings, jobs, trucks and accounts.', 'Maily, schůzky, povolání, kamiony a účty.', ['Business English', 'Accounting', 'Describe the Job', 'Dispatch Desk', 'Solve it by phone', 'Is the truck ready?', 'Does she drive trucks?', 'How often? (late, delayed, cancelled)', 'What\'s happening right now?'], ['#2A2320', '#8A5A3B']],
   ['Talking to people', 'Mluvení s lidmi', 'Start a chat, give an opinion, raise a glass.', 'Jak začít hovor, říct názor a pronést přípitek.', ['Small talk: start, keep going, finish', 'Speaking prompts', 'The Great Classroom Debate', 'C1 Speaking: Linking & Interaction', 'Diplomatic English', 'Christmas toast: say a few words', 'Rankings: first, second, third'], ['#3A1F33', '#A34E5E']],
@@ -13,6 +13,7 @@ const GLYPHS = {
   'At the doctor and in hospital': `<path d="M13 8v7a5 5 0 0 0 10 0V8M18 20v3a5 5 0 0 0 5 5 4 4 0 0 0 4-4v-1"/><circle cx="27" cy="20.500" r="2.600" ${f}/>`,
   'Telling the time': `<circle cx="18" cy="18" r="10"/><path d="M18 18v5.500" ${y}/><path d="M18 18l-3.500 4.500"/><circle cx="18" cy="18" r="1.400" ${f}/>`,
   'Shopping': `<path d="M11 14h14l1 13H10z"/><path d="M14 14v-2a4 4 0 0 1 8 0v2" ${y}/>`,
+  'Clothes': `<path d="M13 8l-7 4 2.500 5.500L11 16.500V28h14V16.500l2.500 1L30 12l-7-4a5 5 0 0 1-10 0z"/><path d="M15 22h6" ${y}/>`,
   'Cooking: verbs and recipes': `<path d="M10 17h16v6a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4zM7 19h3M26 19h3"/><path d="M14 13c-1-2 1-2.500 0-4.500M18 13c-1-2 1-2.500 0-4.500M22 13c-1-2 1-2.500 0-4.500" ${y}/>`,
   'Body Parts & Injuries': `<circle cx="18" cy="10" r="3.200"/><path d="M11 17h14M18 14v7M18 21l-4 7M18 21l4 7"/><circle cx="21.500" cy="24.500" r="2.200" ${f}/>`,
   'Rooms, things and furniture': `<path d="M10 19v-4a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v4"/><path d="M8 19a2 2 0 0 1 3 2v2h14v-2a2 2 0 0 1 3 2v4H8z" ${y}/>`,
