@@ -18,7 +18,7 @@ h2{font:700 clamp(23px,3.4vw,28px)/1.25 Gelasio,Georgia,serif;margin:2em 0 .4em}
 .post p,.post li{margin:0 0 1em}.post ul{padding-left:1.2em}.post li{margin-bottom:.45em}
 blockquote{margin:1.2em 0;padding:14px 18px;background:#fff;border:1.5px solid var(--line);border-radius:12px;font-size:19px}
 .czech{margin:1.4em 0;padding:14px 18px 6px;background:var(--paper2);border:2px solid var(--yellow-d);border-radius:12px}
-.czech b{display:inline-block;background:var(--yellow);padding:2px 10px;border-radius:999px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:8px}
+.czech>b{display:inline-block;background:var(--yellow);padding:2px 10px;border-radius:999px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:8px}
 .try{margin:2.2em 0;padding:20px 22px 8px;background:var(--ink);color:#F2E6CA;border-radius:16px}
 .try h2{color:#F2E6CA;margin:0 0 .2em}.try p{color:#C9BFA8}.try ul{list-style:none;padding:0}
 .try li{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.try li span{font-size:15px;color:#C9BFA8}

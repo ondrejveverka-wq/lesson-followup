@@ -30,6 +30,9 @@ function promptBox(lines) {
 }
 const PBJS = `<script>(function(){document.querySelectorAll('.pb').forEach(function(b){var ins=b.querySelectorAll('input'),pres=b.querySelectorAll('pre');function paint(){pres.forEach(function(p){var t=p.getAttribute('data-t');ins.forEach(function(i){t=t.split('{'+i.getAttribute('data-k')+'}').join(i.value.trim()||'[...]')});p.textContent=t})}ins.forEach(function(i){i.addEventListener('input',paint)});b.querySelectorAll('.pcopy').forEach(function(c){c.onclick=function(){var t=c.parentNode.querySelector('pre').textContent,done=function(){var o=c.textContent;c.textContent='Copied';setTimeout(function(){c.textContent=o},1500)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){})}else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){}a.remove()}}});paint()})})()</script>`;
 function pngSize(rel) { try { const b = fs.readFileSync(path.join(ROOT, 'blog', rel)); return [b.readUInt32BE(16), b.readUInt32BE(20)]; } catch (e) { return [1200, 630]; } }
+/* a picture with a second, upright version for phones (img/NAME-phone.png) shows that one on narrow screens, so its text stays readable */
+function phoneSrc(rel) { const m = rel.replace(/\.png$/, '-phone.png'); if (m === rel || !fs.existsSync(path.join(ROOT, 'blog', m))) return ''; const d = pngSize(m); return '<source media="(max-width:600px)" srcset="' + esc(m) + '" width="' + d[0] + '" height="' + d[1] + '">'; }
+const pict = (rel, img) => { const s = phoneSrc(rel); return s ? '<picture>' + s + img + '</picture>' : img; };
 function md(src) {
   const out = []; let list = [], para = [], box = null, pb = null;
   const push = (h) => (box ? box : out).push(h);
@@ -43,7 +46,7 @@ function md(src) {
     if (l === ':::' && box) { flush(); out.push('<aside class="czech"><b>Czech trap</b>' + box.join('') + '</aside>'); box = null; continue; }
     if (!l.trim()) { flush(); continue; }
     let m;
-    if ((m = l.match(/^!\[([^\]]*)\]\(([^)]+)\)$/))) { flush(); const dim = pngSize(m[2]); push('<figure><img src="' + esc(m[2]) + '" alt="' + esc(m[1]) + '" width="' + dim[0] + '" height="' + dim[1] + '" loading="lazy"><figcaption>' + esc(m[1]) + '</figcaption></figure>'); }
+    if ((m = l.match(/^!\[([^\]]*)\]\(([^)]+)\)$/))) { flush(); const dim = pngSize(m[2]); push('<figure>' + pict(m[2], '<img src="' + esc(m[2]) + '" alt="' + esc(m[1]) + '" width="' + dim[0] + '" height="' + dim[1] + '" loading="lazy">') + '<figcaption>' + esc(m[1]) + '</figcaption></figure>'); }
     else if ((m = l.match(/^## (.+)/))) { flush(); push('<h2 id="' + m[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '">' + inline(m[1]) + '</h2>'); }
     else if ((m = l.match(/^- (.+)/))) { if (para.length) flush(); list.push(m[1]); }
     else if ((m = l.match(/^> (.+)/))) { flush(); push('<blockquote>' + inline(m[1]) + '</blockquote>'); }
@@ -109,7 +112,7 @@ function view(p, lang, mins, rel) {
   const tlinks = tnames.filter((n) => fs.existsSync(path.join(ROOT, 'practice', `topic-${slugT(n)}.html`)));
   const topicsHtml = tlinks.length ? `<section class="try"><h2>${lang === 'cs' ? 'Související témata' : 'Related topics'}</h2><ul>${tlinks.map((n) => `<li><a class="btn" href="../practice/topic-${slugT(n)}.html">${esc(n)}</a><span>${lang === 'cs' ? 'pravidlo, tabulka a všechna cvičení' : 'the rule and all the exercises'}</span></li>`).join('')}</ul></section>` : '';
   const toc = heads.length >= 4 ? `<nav class="toc" aria-label="${lang === 'cs' ? 'Obsah' : 'Contents'}"><b>${lang === 'cs' ? 'V tomto článku' : 'In this article'}</b><ol>${heads.map((x) => `<li><a href="#${x[1]}">${x[2]}</a></li>`).join('')}</ol></nav>` : '';
-  const fig = p.image ? `<figure class="pic"><img src="${esc(p.image)}" alt="${esc(p.imagealt || p.title)}" width="1200" height="630" fetchpriority="high"><figcaption>${esc(p.imagealt || '')}</figcaption></figure>` : '';
+  const fig = p.image ? `<figure class="pic">${pict(p.image, `<img src="${esc(p.image)}" alt="${esc(p.imagealt || p.title)}" width="1200" height="630" fetchpriority="high">`)}<figcaption>${esc(p.imagealt || '')}</figcaption></figure>` : '';
   return `<h1>${esc(p.title)}</h1>
 <p class="meta">${t.by} · ${nice(p.date, lang)}${p.updated ? ' · ' + t.upd + ' ' + nice(p.updated, lang) : ''} · ${mins} ${t.read}</p>
 <p class="lead">${inline(p.lead || p.desc)}</p>
