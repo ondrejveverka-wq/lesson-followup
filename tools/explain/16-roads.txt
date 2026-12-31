@@ -649,6 +649,48 @@ wa-fix-write|1|No point in + -ing.|No point in + -ing.
 wa-fix-write|2|Spend time + -ing.|Spend time + -ing.
 wa-fix-write|3|See somebody do, no to.|See somebody do, bez to.
 wa-fix-write|4|She is already there, so no her.|She už ve větě je, proto bez her.
+mv-able-circle|0|Can has no form after have: use been able to.|Can nemá tvar po have: been able to.
+mv-able-circle|1|After will use be able to, never can.|Po will je be able to, nikdy can.
+mv-able-circle|2|After to use be able to.|Po to je be able to.
+mv-able-circle|3|It worked this one time: managed to or were able to.|Povedlo se to jednou, v jedné situaci: managed to nebo were able to.
+mv-able-circle|4|A general ability in the past: could.|Obecná schopnost v minulosti: could.
+mv-able-circle|5|The negative couldn’t is always fine in the past.|Zápor couldn’t jde v minulosti vždycky.
+mv-could-have-quiz|0|It was possible, but it didn’t happen: could have + past participle.|Mohlo se to stát, ale nestalo: could have + příčestí.
+mv-could-have-quiz|1|The chance is in the past and it is gone.|Ta možnost je v minulosti a je pryč.
+mv-could-have-quiz|2|A suggestion for now: could + verb.|Návrh pro teď: could + sloveso.
+mv-could-have-quiz|3|A past match, so could have been.|Zápas už byl, proto could have been.
+mv-could-have-quiz|4|Not possible in the past: couldn’t have + past participle.|V minulosti to nebylo možné: couldn’t have + příčestí.
+mv-could-have-quiz|5|Not real, but about now: could + verb.|Není to doopravdy, ale mluvíš o teď: could + sloveso.
+pr-time-end-circle|0|On time = at the planned time.|On time = přesně podle plánu.
+pr-time-end-circle|1|In time = early enough to do something.|In time = dost brzy na to, abys něco stihl.
+pr-time-end-circle|2|At the end of + a thing.|At the end of + věc.
+pr-time-end-circle|3|In the end = finally, after all of that.|In the end = nakonec, po tom všem.
+pr-time-end-circle|4|At first and in the end belong together.|At first a in the end patří k sobě.
+pr-time-end-circle|5|At the end of the month, always with the.|At the end of the month, vždycky s the.
+pr-arrive-quiz|0|Arrive at a building or a place like an airport. Never arrive to.|Arrive at + budova nebo místo jako letiště. Nikdy arrive to.
+pr-arrive-quiz|1|Arrive in a city or a country.|Arrive in + město nebo země.
+pr-arrive-quiz|2|Get home, go home, come home: no preposition.|Get home, go home, come home: bez předložky.
+pr-arrive-quiz|3|Go inside something: into.|Dovnitř: into.
+pr-arrive-quiz|4|Czech “v”, English welcome to.|Česky „v“, anglicky welcome to.
+pr-arrive-quiz|5|Have you been to + place = visited it.|Been to + místo = navštívil jsi ho.
+pr-by-gap|0|By mistake, by accident, by chance.|By mistake, by accident, by chance.
+pr-by-gap|1|On purpose is the opposite of by accident.|On purpose je opak by accident.
+pr-by-gap|2|By + bike, car, bus, with no article.|By + bike, car, bus, bez členu.
+pr-by-gap|3|By car, but in my dad’s car.|By car, ale in my dad’s car.
+pr-by-gap|4|On foot = walking.|On foot = pěšky.
+pr-by-gap|5|Who made it? By.|Kdo to udělal? By.
+pr-by-gap|6|A tool: with.|Nástroj: with.
+pn-own-circle|0|Own always needs my, your, his…|Před own je vždycky my, your, his…
+pn-own-circle|1|On her own or by herself = alone.|On her own nebo by herself = sama.
+pn-own-circle|2|By yourself = nobody helped.|By yourself = nikdo ti nepomáhal.
+pn-own-circle|3|His own dinner: he cooks it, nobody else.|His own dinner: vaří ji on, nikdo jiný.
+pn-own-circle|4|By themselves or on their own.|By themselves nebo on their own.
+pn-own-circle|5|A friend of + mine, yours, ours.|A friend of + mine, yours, ours.
+pn-own-write|0|Not an own, but her own.|Ne an own, ale her own.
+pn-own-write|1|On my own, but by myself.|On my own, ale by myself.
+pn-own-write|2|A friend of mine.|A friend of mine.
+pn-own-write|3|We = more people: ourselves.|We = víc lidí: ourselves.
+pn-own-write|4|Own needs your.|K own patří your.
 pcl-form-circle|0|Not stands before the -ing form. Don’t cannot start this clause.|Not stojí před tvarem na -ing. Don’t na začátku být nemůže.
 pcl-form-circle|1|One thing happened before the other, and we did both: having + past participle.|Jedna věc se stala dřív než druhá a obě jsme udělali my: having + příčestí minulé.
 pcl-form-circle|2|A letter doesn’t write. Somebody wrote it, so the meaning is passive.|Dopis nepíše, někdo ho napsal. Význam je trpný.
