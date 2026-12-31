@@ -283,6 +283,19 @@ function ownData(k) {
 }
 const DATA_TAG = /<script src="(?:exercises|cz-tr|vocab|photos|spell-audio|explain|drill|story)[^"]*" defer><\/script>\n?/g;
 const slim = (h) => h.replace(DATA_TAG, '').replace(/<link rel="stylesheet" href="story\.css[^"]*">/, '');
+/* practice/dict.json: the meanings of the words the site teaches, for "tap a word -> My words" (practice/words.js, review.js). word -> [meaning, Czech, example]; the first list that has a word wins. */
+{
+  const dict = {}, put = (w, d, cz, x, head) => { const k = plain(w || '').toLowerCase().replace(/’/g, "'").trim(); if (!k || !(d || cz) || dict[k] || k.length > 28 || k.split(' ').length > 3 || /^img:|[.?!:;_…]/.test(k + String(d || '').slice(0, 4))) return; dict[k] = [plain(d || ''), cz ? plain(cz) : '', x ? plain(x) : ''].concat(head && head !== k ? [head] : []); };
+  slugs.forEach((k) => (EX[k].type === 'listen' ? EX[k].words || [] : []).forEach((r) => put(r[0], r[1], r[3], r[2])));
+  slugs.forEach((k) => Object.entries(EX[k].gloss || {}).forEach(([forms, g]) => forms.split('|').forEach((f) => put(f, g[0], g[2], g[1]))));
+  Object.values(D.VOCAB || {}).forEach((rows) => rows.forEach((r) => put(r[0], r[1], r[3], r[2])));
+  const dr = { window: {} }; dr.window.window = dr.window; vm.createContext(dr); vm.runInContext('(function(window){' + R('practice/drill-words.js') + '\n})(window)', dr);
+  (dr.window.DRILL_EXTRA || []).forEach((t) => t[2].forEach((r) => put(r[0], r[2], r[1])));
+  slugs.forEach((k) => (EX[k].type === 'match' ? EX[k].pairs || [] : []).forEach((r) => { if (typeof r[1] === 'string' && r[1].split(' ').length >= 3 && D.CZ_TR[r[0]]) put(r[0], r[1], D.CZ_TR[r[0]]); }));
+  /* everyday words of the listening texts: Czech only */
+  R('tools/words/glossary.txt').split('\n').forEach((line) => { const m = line.match(/^([^#=][^=]*)=(.+)$/); if (!m) return; const forms = m[1].split(',').map((x) => x.trim()); forms.forEach((f) => put(f, '', m[2].trim(), '', forms[0])); });
+  W('practice/dict.json', JSON.stringify(dict));
+}
 const byPack = {};
 slugs.forEach((k) => { const p = EX[k].pack; if (p) (byPack[p] = byPack[p] || []).push(k); });
 const keepE = new Set();

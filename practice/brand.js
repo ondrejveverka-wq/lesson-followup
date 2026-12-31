@@ -6,7 +6,7 @@
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
   /* progress.js: asks the browser to keep the data, counts days, optional account sync (26 Dec 2026) */
-  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=d8bf68ed', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
+  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=c246fee6', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
   var mk = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
   /* Practice is already dark: the site-wide dark-mode filter would invert it to a pale, unreadable page (9 Dec fix). */
@@ -186,11 +186,11 @@
   window.lfWords = {
     all: wget,
     has: function (w) { return wget().some(function (x) { return wkey(x.w) === wkey(w); }); },
-    add: function (w, d, cz, from) {
+    add: function (w, d, cz, from, s) { /* s: the sentence it was found in (this device only, the server keeps the rest) */
       w = String(w || '').trim(); if (!w) return false;
       var a = wget(), i = a.findIndex(function (x) { return wkey(x.w) === wkey(w); });
       if (i > -1) { if (!a[i].d && d) { a[i].d = d; wsave(a); } return false; }
-      a.unshift({ w: w, d: d || '', cz: cz || '', f: from || '', n: 0, t: Date.now(), u: nowS() }); gone('w:' + wkey(w), 1); wsave(a); return true;
+      a.unshift({ w: w, d: d || '', cz: cz || '', f: from || '', s: s || '', n: 0, t: Date.now(), u: nowS() }); gone('w:' + wkey(w), 1); wsave(a); return true;
     },
     remove: function (w) { gone('w:' + wkey(w), 0); wsave(wget().filter(function (x) { return wkey(x.w) !== wkey(w); })); },
     due: function () { var now = Date.now(); return wget().filter(function (x) { return x.t <= now; }); },
@@ -198,6 +198,28 @@
     grade: function (w, g) {
       var a = wget(), x = a.find(function (y) { return wkey(y.w) === wkey(w); }); if (!x) return;
       x.n = nextStep(x, g); x.t = startOfToday() + INT[x.n] * 864e5; x.u = nowS(); wsave(a);
+    }
+  };
+  /* Mistakes come back a few days later (31 Dec 2026; before this one perfect replay straight away removed them).
+     A mistake is due again in 2 days, a clean replay then puts it 5 days further, and a second clean replay removes it. Playing it early changes nothing.
+     lf-mistakes = the list (synced), lf-again = { slug: [clean replays, due] } (this browser; a slug without it is due now). */
+  var AGAIN = [2, 5];
+  function mlist() { var m = jget('lf-mistakes', []); return Array.isArray(m) ? m : []; }
+  window.lfMistakes = {
+    all: mlist,
+    when: function (slug) { var a = (jget('lf-again', {}) || {})[slug]; return a ? a[1] : 0; },
+    due: function () { var now = Date.now(); return mlist().filter(function (x) { return window.lfMistakes.when(x) <= now; }); },
+    note: function (slug, sc) {
+      var m = mlist(), ag = jget('lf-again', {}) || {}, was = m.indexOf(slug) > -1, a = ag[slug] || [0, 0];
+      var out = function () { return m.filter(function (x) { return x !== slug; }); };
+      if (sc && sc.total && sc.wrong > 0) { m = out(); m.unshift(slug); ag[slug] = [0, startOfToday() + AGAIN[0] * 864e5]; gone('m:' + slug, 1); }
+      else if (was && a[1] <= Date.now()) {
+        if (a[0] >= 1) { m = out(); delete ag[slug]; gone('m:' + slug, 0); }
+        else ag[slug] = [1, startOfToday() + AGAIN[1] * 864e5];
+      }
+      m = m.slice(0, 30);
+      Object.keys(ag).forEach(function (k) { if (m.indexOf(k) < 0) delete ag[k]; });
+      S.set('lf-mistakes', JSON.stringify(m)); S.set('lf-again', JSON.stringify(ag));
     }
   };
   window.lfProgress = {
@@ -209,9 +231,7 @@
       var ds = daysDone(); /* read BEFORE the streak is updated: it rebuilds missing days from the streak, and would then already contain today and never save it (26 Dec 2026 fix) */
       if (s.last !== today) { var sn = streakNow(); s.n = sn ? sn + 1 : 1; s.last = today; S.set('lf-streak', JSON.stringify(s)); }
       if (ds.indexOf(today) < 0) { ds.push(today); S.set('lf-days', JSON.stringify(ds.slice(-400))); }
-      var m = jget('lf-mistakes', []).filter(function (x) { return x !== slug; });
-      if (sc && sc.total && sc.wrong > 0) { m.unshift(slug); gone('m:' + slug, 1); } else gone('m:' + slug, 0);
-      S.set('lf-mistakes', JSON.stringify(m.slice(0, 30)));
+      window.lfMistakes.note(slug, sc);
       if (window.lfSync) { if (window.lfSync.doneLog) window.lfSync.doneLog(slug); window.lfSync.changed(); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
     }
   };
@@ -265,7 +285,7 @@
   function helperPills() {
     var ex = window.EXERCISES || {}, host = document.querySelector('.pllink'); if (!host) return;
     var row = mk('div', 'hprow'); host.parentNode.insertBefore(row, host);
-    var m = jget('lf-mistakes', []).filter(function (x) { return ex[x]; }), due = window.lfWords.due().length, lv = S.get('lf-level', '');
+    var m = window.lfMistakes.due().filter(function (x) { return ex[x]; }), due = window.lfWords.due().length, lv = S.get('lf-level', '');
     function pill(href, icon, label, n, title) {
       var a = mk('a', 'hp ic ic-' + icon, label); a.href = href; if (title) a.title = title;
       if (n) a.append(mk('span', 'hp-n', String(n)));
