@@ -27,6 +27,8 @@ const I = {
   clock: () => `<circle r="24" fill="${CREAM}" ${ST}/><path d="M0-15V0l10 7" fill="none" ${ST}/>`,
   sun: () => `<circle r="13" fill="${YEL}" ${ST}/>${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<path d="M0-19v-7" transform="rotate(${a})" ${ST}/>`).join('')}`,
   rain: () => `<path d="M-20 4a11 11 0 0 1 1-22 15 15 0 0 1 28-3 12.500 12.500 0 0 1 11 25z" fill="${BLUE}" ${ST}/><path d="M-13 12l-4 10M0 12l-4 10M13 12l-4 10" stroke="#2F6DB3" stroke-width="3" stroke-linecap="round"/>`,
+  cloud: () => `<path d="M-20 14a11 11 0 0 1 1-22 15 15 0 0 1 28-3 12.500 12.500 0 0 1 11 25z" fill="${BLUE}" ${ST}/>`,
+  sea: () => `<path d="M-29 -4q7-10 14.500 0t14.500 0 14.500 0 14.500 0v26h-58z" fill="${BLUE}" ${ST}/><path d="M-20 8q5-6 10 0t10 0M2 15q5-6 10 0t10 0" fill="none" stroke="#2F6DB3" stroke-width="3" stroke-linecap="round"/>`,
   umbrella: () => `<path d="M-26 0a26 24 0 0 1 52 0q-6-6-13 0-6-6-13 0-6-6-13 0-7-6-13 0z" fill="${RED}" ${ST}/><path d="M0 0v20a6 6 0 0 0 12 0" fill="none" ${ST}/>`,
   cup: () => `<path d="M-18-8h32v18a14 14 0 0 1-14 14h-4a14 14 0 0 1-14-14z" fill="#fff" ${ST}/><path d="M14-4h5a7 7 0 0 1 0 14h-5" fill="none" ${ST}/><path d="M-9-15q-4-5 0-10M3-15q-4-5 0-10" fill="none" stroke="${GOLD}" stroke-width="2.500" stroke-linecap="round"/>`,
   cake: () => `<path d="M-24 2h48v22h-48z" fill="${CREAM}" ${ST}/><path d="M-24 2q6 9 12 0 6 9 12 0 6 9 12 0 6 9 12 0" fill="${RED}" ${ST}/><path d="M0 0v-14" ${ST}/><path d="M0-24q5 5 0 9-5-4 0-9z" fill="${YEL}" stroke="${NAVY}" stroke-width="1.500"/>`,
@@ -44,6 +46,7 @@ const I = {
   letter: () => `<rect x="-26" y="-17" width="52" height="34" rx="4" fill="#fff" ${ST}/><path d="M-26-14L0 6l26-20" fill="none" ${ST}/>`,
   door: () => `<rect x="-15" y="-26" width="30" height="50" rx="2" fill="#C98B4E" ${ST}/><circle cx="8" cy="0" r="2.500" fill="${YEL}" stroke="${NAVY}" stroke-width="1.500"/><path d="M-24 24h48" ${ST}/>`,
   shirt: () => `<path d="M-10-20l-18 10 6 13 7-4v24h30V-1l7 4 6-13-18-10q-10 9-20 0z" fill="#2F6DB3" ${ST}/>`,
+  redshirt: () => I.shirt().replace('#2F6DB3', RED),
   shoe: () => `<path d="M-24-12h14q3 12 22 14 13 2 13 12h-49z" fill="${RED}" ${ST}/><path d="M-24 14h49" ${ST}/>`,
   coins: () => `<ellipse cx="0" cy="14" rx="20" ry="7" fill="${YEL}" ${ST}/><ellipse cx="0" cy="5" rx="20" ry="7" fill="${YEL}" ${ST}/><ellipse cx="0" cy="-4" rx="20" ry="7" fill="${YEL}" ${ST}/>`,
   bill: () => `<rect x="-28" y="-15" width="56" height="30" rx="4" fill="#CFE3D2" ${ST}/><circle r="8" fill="#fff" ${ST}/>`,
@@ -75,9 +78,15 @@ const I = {
   star: () => `<path d="M0-24l7 16 17 1-13 11 5 17L0 12l-16 9 5-17L-24-7l17-1z" fill="${YEL}" ${ST}/>`,
   fire: () => `<path d="M0-26q18 16 17 32a17 17 0 0 1-34 0q0-10 7-16 1 7 5 8Q-6-12 0-26z" fill="${RED}" ${ST}/><path d="M0 4q8 6 7 12a7 7 0 0 1-14 0q0-6 7-12z" fill="${YEL}"/>`,
   city: () => `<path d="M-28 24V-6h15v-16H4v12h10v-6h14v40z" fill="${BLUE}" ${ST}/><path d="M-22 4h4M-22 12h4M-8-12h6M-8-3h6M-8 6h6M12-2h6M12 8h6" stroke="${NAVY}" stroke-width="2.500"/>`,
+  pot: () => `<path d="M-20-6h40v22q0 8-8 8h-24q-8 0-8-8z" fill="${BLUE}" ${ST}/><path d="M-28-1h8M20-1h8M-24-6h48" ${ST}/><path d="M-8-12q-4-6 0-12M6-12q-4-6 0-12" fill="none" stroke="${GOLD}" stroke-width="2.500" stroke-linecap="round"/>`,
+  catin: () => `<g transform="translate(0 -9) scale(.72)">${I.cat()}</g><path d="M-24 0h48v26h-48z" fill="${CREAM}" ${ST}/>`,
+  catunder: () => `<path d="M-30-26v50M30-10v34M-30-4h60" ${ST} fill="none"/><path d="M-30-12h60v9h-60z" fill="${BLUE}" ${ST}/><g transform="translate(0 13) scale(.5)">${I.cat()}</g>`,
+  catnext: () => `<g transform="translate(-16 6) scale(.62)">${I.cat()}</g><g transform="translate(17 2) scale(.72)">${I.bin()}</g>`,
   none: () => '',
 };
-const icon = (name, x, y, k = 1) => { if (!I[name]) throw new Error('_draw.js: no icon ' + name); return `<g transform="translate(${x} ${y})${k === 1 ? '' : ` scale(${k})`}">${I[name]()}</g>`; };
+/* a clock that shows the real time: 'clock5:30' */
+const clock = (h, m) => { const p = (a, r) => `${(r * Math.sin(a)).toFixed(1)} ${(-r * Math.cos(a)).toFixed(1)}`, t = Math.PI * 2; return `<circle r="25" fill="${CREAM}" ${ST}/>${[0, 1, 2, 3].map((i) => `<path d="M${p(i * t / 4, 21)}L${p(i * t / 4, 18)}" stroke="${NAVY}" stroke-width="2"/>`).join('')}<path d="M0 0L${p((h % 12 + m / 60) * t / 12, 10)}" ${ST}/><path d="M0 0L${p(m * t / 60, 17)}" stroke="${RED}" stroke-width="2.500" stroke-linecap="round"/>`; };
+const icon = (name, x, y, k = 1) => { const c = /^clock(\d+):(\d\d)$/.exec(name); if (c) return `<g transform="translate(${x} ${y})${k === 1 ? '' : ` scale(${k})`}">${clock(+c[1], +c[2])}</g>`; if (!I[name]) throw new Error('_draw.js: no icon ' + name); return `<g transform="translate(${x} ${y})${k === 1 ? '' : ` scale(${k})`}">${I[name]()}</g>`; };
 
 /* two panels next to each other: [icon, bold line, line under it] ; the lines may have a second row after | */
 function pair(alt, a, b) {
@@ -112,7 +121,7 @@ function time(alt, list, { mark: m = 'now', at = 170 } = {}) {
 }
 /* a scale from little to much: [word, 0 to 100, note] */
 function scale(alt, list) {
-  return card(18 + list.length * 40, alt, list.map(([t, p, n], i) => { const y = 14 + i * 40; return `${T(16, y + 22, fit(t, 122), B)}<rect x="142" y="${y + 6}" width="184" height="22" rx="11" fill="#fff" stroke="${GOLD}" stroke-width="2"/><rect x="142" y="${y + 6}" width="${Math.max(22, 1.84 * p)}" height="22" rx="11" fill="${p >= 75 ? RED : p >= 40 ? YEL : BLUE}" stroke="${NAVY}" stroke-width="2"/>${n ? `<text x="${p > 55 ? 152 : 318}" y="${y + 22}" font-size="15" ${p > 55 ? '' : 'text-anchor="end"'} fill="${p >= 75 ? '#fff' : NAVY}">${esc(n)}</text>` : ''}`; }).join(''));
+  return card(18 + list.length * 40, alt, list.map(([t, p, n], i) => { const y = 14 + i * 40, b = Math.max(22, 1.84 * p), w = n ? wide(n) : 0, inside = b >= w + 16; if (!inside && 184 - b < w + 14) throw new Error(`_draw.js: the note does not fit in or behind the bar: ${n}`); return `${T(16, y + 22, fit(t, 122), B)}<rect x="142" y="${y + 6}" width="184" height="22" rx="11" fill="#fff" stroke="${GOLD}" stroke-width="2"/><rect x="142" y="${y + 6}" width="${b}" height="22" rx="11" fill="${p >= 75 ? RED : p >= 40 ? YEL : BLUE}" stroke="${NAVY}" stroke-width="2"/>${n ? `<text x="${inside ? 152 : 318}" y="${y + 22}" font-size="15" ${inside ? '' : 'text-anchor="end"'} fill="${inside && p >= 75 ? '#fff' : NAVY}">${esc(n)}</text>` : ''}`; }).join(''));
 }
 /* word order: rows of blocks, a block that starts with ! is the important one ; a row may be [title, blocks] */
 function blocks(alt, list) {
