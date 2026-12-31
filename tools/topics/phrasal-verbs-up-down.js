@@ -1,5 +1,6 @@
 module.exports = {
   name: 'Phrasal verbs: up, down', cz: 'Frázová slovesa s up a down', grammar: true, section: 'Grammar',
+  match: /^Phrasal verbs: up, down$/i, /* the road exercises of tools/roads carry the article's name */
   ids: ['pvud-move-circle', 'pvud-up-quiz', 'pvud-down-quiz', 'pvud-put-gap', 'pvud-fix-write'],
   seo: { title: 'Phrasal verbs with up and down: meaning, Czech, exercises', h1: 'Phrasal verbs: up, down', desc: 'Give up, grow up, look up, slow down, break down, let down. Phrasal verbs with up and down in charts with Czech, exercises and a free worksheet.' },
   intro: 'Up often means higher or more: stand up, turn up the radio. Down often means lower or less: sit down, slow down. Many of these verbs have a second meaning that you have to learn: give up (stop), let down (disappoint).',

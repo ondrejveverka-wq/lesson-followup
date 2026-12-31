@@ -1,5 +1,6 @@
 module.exports = {
   name: 'Unless, as long as, in case', cz: 'Pokud ne, pokud, pro případ, že', grammar: true, section: 'Grammar',
+  match: /^Unless, as long as, in case$/i, /* the road exercises of tools/roads carry the article's name */
   ids: ['un-if-not-circle', 'un-case-circle', 'un-tense-gap', 'un-long-quiz', 'un-fix-write'],
   seo: { title: 'Unless, as long as, in case: the difference', h1: 'Unless, as long as and in case', desc: 'Unless = if not. As long as = only if. In case = to be ready. No will after them. Czech help, exercises and a free worksheet.' },
   intro: 'Unless = if not: I’ll come unless I’m ill. As long as = only if: You can stay as long as you’re quiet. In case = to be ready: Take a coat in case it’s cold. No will after them.',

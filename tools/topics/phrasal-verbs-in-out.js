@@ -1,5 +1,6 @@
 module.exports = {
   name: 'Phrasal verbs: in, out', cz: 'Frázová slovesa s in a out', grammar: true, section: 'Grammar',
+  match: /^Phrasal verbs: in, out$/i, /* the road exercises of tools/roads carry the article's name */
   ids: ['pvio-move-circle', 'pvio-meaning-quiz', 'pvio-out-gap', 'pvio-it-order', 'pvio-fix-write'],
   seo: { title: 'Phrasal verbs with in and out: meaning, Czech, exercises', h1: 'Phrasal verbs: in, out', desc: 'Check in, fill in, find out, run out of, work out. Phrasal verbs with in and out in charts with Czech, example sentences, exercises and a free worksheet.' },
   intro: 'In often means into a place: come in, check in. Out often means out of a place: get out, check out. But out also has other jobs: find out (get information), run out (have no more), put out (stop a fire).',

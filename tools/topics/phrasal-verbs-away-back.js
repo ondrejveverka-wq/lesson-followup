@@ -1,5 +1,6 @@
 module.exports = {
   name: 'Phrasal verbs: away, back', cz: 'Frázová slovesa s away a back', grammar: true, section: 'Grammar',
+  match: /^Phrasal verbs: away, back$/i, /* the road exercises of tools/roads carry the article's name */
   ids: ['pvab-basic-circle', 'pvab-away-quiz', 'pvab-back-gap', 'pvab-it-order', 'pvab-fix-write'],
   seo: { title: 'Phrasal verbs with away and back: meaning, Czech, exercises', h1: 'Phrasal verbs: away, back', desc: 'Throw away, give away, get away with, give back, call back, get back to. Phrasal verbs with away and back with Czech, exercises and a free worksheet.' },
   intro: 'Away means to another place: go away, fly away, throw away. Back means to the place where it was before: come back, give back, put back. With these two words you can often guess the meaning.',
