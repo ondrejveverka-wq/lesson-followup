@@ -30269,6 +30269,222 @@ const ADD = {
    }
   ]
  },
+ "howoften-adverb-circle": {
+  "type": "circle",
+  "level": "A1",
+  "pack": "How often?",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "how often?"
+  ],
+  "title": "Always or never?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I {always brush|brush always} my teeth at night."
+   },
+   {
+    "text": "She is {never late|late never}."
+   },
+   {
+    "text": "We {often play|play often} cards."
+   },
+   {
+    "text": "He {sometimes forgets|forgets sometimes} his key."
+   },
+   {
+    "text": "I am {usually|usual} at home on Sunday."
+   }
+  ]
+ },
+ "howoften-times-quiz": {
+  "type": "quiz",
+  "level": "A1",
+  "pack": "How often?",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "how often?"
+  ],
+  "title": "Once, twice",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "Monday and Friday: I swim ___ a week.",
+    "options": [
+     "twice",
+     "two",
+     "second"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Only in July: we go to the sea ___ a year.",
+    "options": [
+     "once",
+     "one",
+     "first"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Morning, noon and evening: she eats ___ a day.",
+    "options": [
+     "three times",
+     "third",
+     "three time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Every Saturday means once ___ week.",
+    "options": [
+     "a",
+     "the",
+     "in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“___ do you read?” “Every evening.”",
+    "options": [
+     "How often",
+     "How many",
+     "How long often"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "howoften-order": {
+  "type": "order",
+  "level": "A1",
+  "pack": "How often?",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "how often?"
+  ],
+  "title": "My week",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "How often do you cook?",
+    "hint": "Jak často vaříš?"
+   },
+   {
+    "text": "I visit my grandma every Sunday.",
+    "hint": "Babičku navštěvuju každou neděli."
+   },
+   {
+    "text": "My dad never drinks tea.",
+    "hint": "Táta nikdy nepije čaj."
+   },
+   {
+    "text": "We have English twice a week.",
+    "hint": "Angličtinu máme dvakrát týdně."
+   },
+   {
+    "text": "The bus usually comes at seven.",
+    "hint": "Autobus obvykle přijíždí v sedm."
+   }
+  ]
+ },
+ "howoften-gap": {
+  "type": "gap",
+  "level": "A1",
+  "pack": "How often?",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "how often?"
+  ],
+  "title": "One word",
+  "description": "Write the missing word.",
+  "instructions": "Write the missing word.",
+  "items": [
+   {
+    "text": "I go running three ___ a week.",
+    "answer": [
+     "times"
+    ]
+   },
+   {
+    "text": "She phones her mum ___ day.",
+    "answer": [
+     "every",
+     "each"
+    ]
+   },
+   {
+    "text": "We never work ___ Sunday.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "How ___ do you wash your car?",
+    "answer": [
+     "often"
+    ]
+   },
+   {
+    "text": "He gets up early once ___ month.",
+    "answer": [
+     "a"
+    ]
+   }
+  ]
+ },
+ "beused-fix-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Be used to, get used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "be used to, get used to"
+  ],
+  "title": "Getting used to it",
+  "description": "Write the verb in brackets in the right form.",
+  "instructions": "Write the verb in brackets in the right form.",
+  "items": [
+   {
+    "text": "I’m not used to ___ so early. (get up)",
+    "answer": [
+     "getting up"
+    ]
+   },
+   {
+    "text": "She soon got used to ___ on the left. (drive)",
+    "answer": [
+     "driving"
+    ]
+   },
+   {
+    "text": "He used to ___ a lot, but he stopped. (smoke)",
+    "answer": [
+     "smoke"
+    ]
+   },
+   {
+    "text": "Are you used to ___ alone? (live)",
+    "answer": [
+     "living"
+    ]
+   },
+   {
+    "text": "We didn’t use to ___ a car. (have)",
+    "answer": [
+     "have"
+    ]
+   }
+  ]
+ },
  "clock-read-quiz": {
   "type": "quiz",
   "level": "A1",

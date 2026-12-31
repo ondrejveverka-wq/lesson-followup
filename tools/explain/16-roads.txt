@@ -3542,6 +3542,31 @@ pvaway-reply-order|1|answer back = reply rudely.|answer back = odmlouvat.
 pvaway-reply-order|2|walk away = leave.|walk away = odejít.
 pvaway-reply-order|3|have something back.|have back = dostat zpátky.
 pvaway-reply-order|4|move away = go to live elsewhere.|move away = odstěhovat se.
+howoften-adverb-circle|0|always before the verb.|always před slovesem.
+howoften-adverb-circle|1|after is: be + never.|po is: be + never.
+howoften-adverb-circle|2|often before the verb.|often před slovesem.
+howoften-adverb-circle|3|sometimes before the verb.|sometimes před slovesem.
+howoften-adverb-circle|4|usually, the adverb.|usually je příslovce.
+howoften-times-quiz|0|two times = twice.|two times = twice.
+howoften-times-quiz|1|one time = once.|one time = once.
+howoften-times-quiz|2|three times.|three times.
+howoften-times-quiz|3|once a week.|once a week.
+howoften-times-quiz|4|How often asks about frequency.|How often se ptá, jak často.
+howoften-order|0|How often + do + subject.|How often + do + podmět.
+howoften-order|1|every + day.|every + den.
+howoften-order|2|never before the verb.|never před slovesem.
+howoften-order|3|twice a week at the end.|twice a week na konci.
+howoften-order|4|usually before comes.|usually před comes.
+howoften-gap|0|three times.|three times.
+howoften-gap|1|every day.|every day.
+howoften-gap|2|on + day.|on + den.
+howoften-gap|3|How often…?|How often…?
+howoften-gap|4|once a month.|once a month.
+beused-fix-gap|0|used to + -ing.|used to + -ing.
+beused-fix-gap|1|get used to + -ing.|get used to + -ing.
+beused-fix-gap|2|used to + verb: a past habit.|used to + sloveso: dřívější zvyk.
+beused-fix-gap|3|used to + -ing.|used to + -ing.
+beused-fix-gap|4|after didn’t use to: verb.|po didn’t use to: sloveso.
 clock-read-quiz|0|A quarter past three is 15 minutes after 3:00.|Quarter past three je 15 minut po třetí, česky čtvrt na čtyři.
 clock-read-quiz|1|Half past seven is 30 minutes after 7:00.|Half past seven je půl osmé, ne půl sedmé.
 clock-read-quiz|2|To means before the next hour: 15 minutes before 6:00.|To znamená do další hodiny: 15 minut před šestou.

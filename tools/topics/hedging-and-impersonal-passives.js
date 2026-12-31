@@ -1,5 +1,6 @@
 module.exports = {
   name: 'Hedging and impersonal passives', cz: 'Opatrné vyjadřování a neosobní trpný rod', grammar: true, section: 'Grammar',
+  match: /^Hedging and impersonal passives$/i, /* the road exercises of tools/roads carry the article's name */
   ids: ['hedging-c1-quiz', 'c1-hedging', 'hedge-passive-write', 'hedge-infinitive-circle', 'hedge-word-gap', 'hedge-soften-quiz', 'hedge-build-order'],
   intro: 'It is believed that… She is said to be… This may suggest… In reports, news and polite discussion you don’t say everything at full volume. Hedging means leaving a little space for the chance that you are wrong.',
   czIntro: 'It is believed that… She is said to be… This may suggest… Ve zprávách, esejích a zdvořilé debatě se neříká všechno naplno. Hedging znamená nechat trochu místa pro možnost, že se pleteš. Česky: zdá se, údajně, prý, do jisté míry.',
