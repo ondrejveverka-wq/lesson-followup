@@ -58,7 +58,9 @@
     var o = data[view], n = o.days.length, v = sum(o.visits), f = sum(o.finished);
     var max = Math.max.apply(null, o.visits.concat(o.finished, 1));
     var note = function (k) { return o.before ? o.before[k] + ' the ' + n + ' days before' : o.days[0] < data.since ? 'since ' + date(data.since, { day: 'numeric', month: 'long' }) + ', when counting started' : 'in the last ' + n + ' days'; };
-    var sizes = merged(o.sizes, sizeName), all = sum(sizes.map(function (s) { return s[1]; })) || 1;
+    /* GoatCounter's API leaves screen sizes unnamed and gives them in a fixed order */
+    var ORDER = ['Phones', 'Tablets', 'Computer', 'Computer'];
+    var sizes = merged(o.sizes.map(function (x, i) { return { name: x.name || ORDER[i] || '', n: x.n }; }), sizeName), all = sum(sizes.map(function (s) { return s[1]; })) || 1;
     box.innerHTML = '<div class="vtabs" role="group" aria-label="Period"><button type="button" data-view="week"' + (view === 'week' ? ' class="on" aria-pressed="true"' : '') + '>Last 7 days</button><button type="button" data-view="month"' + (view === 'month' ? ' class="on" aria-pressed="true"' : '') + '>Last 30 days</button></div>' +
       '<div class="vbig"><div class="vk a"><span>Page visits</span><strong>' + v + '</strong><small>' + note('visits') + '</small></div><div class="vk b"><span>Exercises finished</span><strong>' + f + '</strong><small>' + note('finished') + '</small></div></div>' +
       '<div class="vcard"><h3>Day by day</h3><div class="vchart' + (n > 7 ? ' long' : '') + '">' + o.days.map(function (d, i) {
