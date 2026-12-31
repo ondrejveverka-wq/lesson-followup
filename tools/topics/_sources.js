@@ -7,6 +7,7 @@ const BC = 'https://learnenglish.britishcouncil.org/free-resources/grammar/';
 const bc = (name, page) => [`British Council LearnEnglish: ${name}`, BC + page];
 const oald = (w) => [`Oxford Learner’s Dictionaries: ${w}`, `https://www.oxfordlearnersdictionaries.com/definition/english/${w}`];
 const cam = (name, page) => [`Cambridge Dictionary, grammar: ${name}`, `https://dictionary.cambridge.org/grammar/british-grammar/${page}`];
+const PV = cam('phrasal verbs and multi-word verbs', 'phrasal-verbs-and-multi-word-verbs');
 const ON = '31 December 2026';
 const exam = (name, slug) => [`Cambridge English: ${name}, exam format`, `https://www.cambridgeenglish.org/exams-and-tests/qualifications/${slug}/format/`];
 const TIPS = ['Cambridge English: B2 First teaching tips', 'https://www.cambridgeenglish.org/de/Images/168044-b2-first-and-b2-first-for-schools-teaching-tips.pdf'];
@@ -39,6 +40,12 @@ const S = {
   'Would': { q: 'We use would (’d) / wouldn’t when we imagine a situation or action', by: 36, more: [[18, 'used to and would'], cam('would', 'would')] },
   'Unless, as long as, in case': { q: 'In case and if are not the same.', by: 114, more: [[115, 'unless, as long as, provided'], cam('in case (of)', 'in-case-of'), cam('unless, as long as', 'conditionals-other-expressions-unless-should-as-long-as')] },
   'Countable and uncountable': { q: 'We do not use a/an with uncountable nouns.', by: 69, more: [[70, 'words with two meanings, advice, news, travel'], cam('nouns: countable and uncountable', 'nouns-countable-and-uncountable'), ['British Council LearnEnglish: countable and uncountable nouns', 'https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/nouns-countable-uncountable']] },
+  'In, on, at: places': { q: 'We say on a bike (= bicycle) / on a motorbike / on a horse', by: 125, more: [[123, 'in a room, at the bus stop, on the wall'], [124, 'in a photo, on the left, at the top'], [126, 'arrive in and arrive at'], cam('at, on and in (place)', 'at-on-and-in-place'), ['British Council LearnEnglish: prepositions of place', 'https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/prepositions-place']] },
+  'In, on, by: fixed phrases': { q: 'In these expressions we use by + noun without the or a.', by: 128, more: [[127, 'in, on and at: other uses'], cam('by', 'by'), oald('purpose')] },
+  'Phrasal verbs: in, out': { q: 'fill in or fill out a form, a questionnaire etc. = write the necessary information on a form', by: 138, more: [[139, 'find out, work out, run out'], [137, 'where the object goes'], oald('fill-in'), oald('work-out'), PV] },
+  'Phrasal verbs: on, off': { q: 'put something off, put off doing something = delay it', by: 140, more: [[141, 'carry on, get on, tell off'], [137, 'where the object goes'], oald('put-off'), PV] },
+  'Phrasal verbs: up, down': { q: 'give up = stop trying, give something up = stop doing it', by: 143, more: [[142, 'turn down, break down, let down'], [144, 'make up, look up, put up with'], [137, 'where the object goes'], oald('give-up'), oald('let-down'), PV] },
+  'Phrasal verbs: away, back': { q: 'give something away = give it to somebody else because you don’t want it any more', by: 145, more: [[137, 'where the object goes'], oald('give-away'), oald('get-back-to'), PV] },
   'Both, either, neither': { q: 'We use both/neither/either for two things.', by: 89, more: [[88, 'all, none'], cam('neither, neither … nor and not … either', 'neither-neither-nor-and-not-either')] },
   'Would rather and prefer': { q: 'We say I’d rather do (not to do).', by: 59, more: [oald('prefer'), oald('rather')] },
   'Like, as, as if': { q: 'Like = similar to, the same as', by: 117, more: [[116, 'as = while, because'], [118, 'like and as if'], bc('using as and like', 'b1-b2-grammar/using-as-like')] },

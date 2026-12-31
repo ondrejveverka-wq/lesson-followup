@@ -17583,6 +17583,1476 @@ const ADD = {
    }
   ]
  },
+ "inat-basic-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "In, on, at: places",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, at: places"
+  ],
+  "title": "Where is it? In, on or at",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "The milk is {in|on|at} the fridge."
+   },
+   {
+    "text": "Your phone is {on|in|at} the table."
+   },
+   {
+    "text": "I’ll wait for you {at|on|in} the bus stop."
+   },
+   {
+    "text": "There’s a nice picture {on|in|at} the wall."
+   },
+   {
+    "text": "They live {in|on|at} a small village."
+   },
+   {
+    "text": "Somebody is {at|in|on} the door. Can you open it?"
+   }
+  ]
+ },
+ "inat-na-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "In, on, at: places",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, at: places"
+  ],
+  "title": "Czech “na” is not always on",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "We met ___ a concert.",
+    "options": [
+     "at",
+     "on",
+     "in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She studies ___ university.",
+    "options": [
+     "at",
+     "on",
+     "to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Look! There are two planes ___ the sky.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You look so happy ___ this photo.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My grandparents live ___ the country.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The office is ___ the second floor.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "inat-travel-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "In, on, at: places",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, at: places"
+  ],
+  "title": "In a taxi, on the bus",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "I left my bag {on|at} the bus."
+   },
+   {
+    "text": "They arrived {in|on|at} a taxi."
+   },
+   {
+    "text": "Read it {on|at} the train."
+   },
+   {
+    "text": "He came {on|in|at} his bike."
+   },
+   {
+    "text": "Is there a dog {in|on|at} your car?"
+   },
+   {
+    "text": "I met Petr {on|in|at} the way to school."
+   }
+  ]
+ },
+ "inat-point-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "In, on, at: places",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, at: places"
+  ],
+  "title": "The place or the building?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "I was {at|in|on} Eva’s last night. We played cards."
+   },
+   {
+    "text": "It’s always cold {in|at|on} Eva’s house."
+   },
+   {
+    "text": "Does this train stop {at|in|on} Kolín?"
+   },
+   {
+    "text": "He has lived {in|at|on} Kolín for ten years."
+   },
+   {
+    "text": "Turn left {at|in|on} the traffic lights."
+   },
+   {
+    "text": "My tooth hurts. I’m {at|on} the dentist’s this afternoon."
+   }
+  ]
+ },
+ "inat-top-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "In, on, at: places",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, at: places"
+  ],
+  "title": "At the top, on the left, in the corner",
+  "description": "Write in, on or at.",
+  "instructions": "Write in, on or at.",
+  "items": [
+   {
+    "text": "The date is ___ the top of the letter.",
+    "answer": [
+     "at"
+    ]
+   },
+   {
+    "text": "The bathroom is ___ the left.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "There’s an old chair ___ the corner of the room.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "What’s ___ the menu today?",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "Prague is ___ the Vltava.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "The shop is ___ the end of the street.",
+    "answer": [
+     "at"
+    ]
+   }
+  ]
+ },
+ "inat-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "In, on, at: places",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, at: places"
+  ],
+  "title": "Find and fix: in, on, at",
+  "description": "One word is wrong. Write the whole sentence correctly.",
+  "instructions": "One word is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I saw it on the picture.",
+    "answer": [
+     "I saw it in the picture."
+    ]
+   },
+   {
+    "prompt": "She’s in the work now.",
+    "answer": [
+     "She’s at work now.",
+     "She's at work now.",
+     "She is at work now."
+    ]
+   },
+   {
+    "prompt": "We were on a party last night.",
+    "answer": [
+     "We were at a party last night."
+    ]
+   },
+   {
+    "prompt": "Our flat is in the third floor.",
+    "answer": [
+     "Our flat is on the third floor."
+    ]
+   },
+   {
+    "prompt": "There’s nobody on the bus stop.",
+    "answer": [
+     "There’s nobody at the bus stop.",
+     "There's nobody at the bus stop."
+    ]
+   }
+  ]
+ },
+ "fixp-by-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "In, on, by: fixed phrases",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "By bus, on foot, in my car",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I usually go to work {by|with|on} bus."
+   },
+   {
+    "text": "It isn’t far. Let’s go {on|by|with} foot."
+   },
+   {
+    "text": "We went {in my car|by my car|with my car}."
+   },
+   {
+    "text": "She came {on the ten o’clock train|by the ten o’clock train}."
+   },
+   {
+    "text": "Can I pay {by|on|in} card?"
+   },
+   {
+    "text": "I’ll send it {by|on} post."
+   }
+  ]
+ },
+ "fixp-na-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "In, on, by: fixed phrases",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "On holiday, in the rain, by mistake",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "They’re ___ holiday in Croatia.",
+    "options": [
+     "on",
+     "at",
+     "in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t stand ___ the rain!",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I took your keys ___ mistake. Sorry!",
+    "options": [
+     "by",
+     "on",
+     "with"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He broke it ___ purpose!",
+    "options": [
+     "on",
+     "by",
+     "with"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What’s ___ TV tonight?",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do you say this ___ English?",
+    "options": [
+     "in",
+     "on",
+     "by"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "fixp-phrase-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "In, on, by: fixed phrases",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "In love, on a diet, at the age of",
+  "description": "Write one word: in, on, at or by.",
+  "instructions": "Write one word: in, on, at or by.",
+  "items": [
+   {
+    "text": "He’s ___ a bad mood today.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "They’re ___ love.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "No cake for me. I’m ___ a diet.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "She started to play the piano ___ the age of five.",
+    "answer": [
+     "at"
+    ]
+   },
+   {
+    "text": "We weren’t looking for this café. We found it ___ chance.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "There’s no school today. The teachers are ___ strike.",
+    "answer": [
+     "on"
+    ]
+   }
+  ]
+ },
+ "fixp-with-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "In, on, by: fixed phrases",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "By or with?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "This song is {by|with|from} the Beatles."
+   },
+   {
+    "text": "I opened the box {with|by} a knife."
+   },
+   {
+    "text": "The photo was taken {by|with|from} my sister."
+   },
+   {
+    "text": "Our table is {by|with} the window."
+   },
+   {
+    "text": "The rent went up {by|with|on} five per cent."
+   },
+   {
+    "text": "You can learn a lot {by|with} listening to songs."
+   }
+  ]
+ },
+ "fixp-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "In, on, by: fixed phrases",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "Find and fix: fixed phrases",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "We went there by foot.",
+    "answer": [
+     "We went there on foot."
+    ]
+   },
+   {
+    "prompt": "I saw it in TV.",
+    "answer": [
+     "I saw it on TV."
+    ]
+   },
+   {
+    "prompt": "Next week I’m in holiday.",
+    "answer": [
+     "Next week I’m on holiday.",
+     "Next week I'm on holiday."
+    ]
+   },
+   {
+    "prompt": "I did it by a mistake.",
+    "answer": [
+     "I did it by mistake."
+    ]
+   },
+   {
+    "prompt": "She came by a taxi.",
+    "answer": [
+     "She came by taxi.",
+     "She came in a taxi."
+    ]
+   }
+  ]
+ },
+ "pvio-move-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Phrasal verbs: in, out",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: in, out"
+  ],
+  "title": "In or out? Going, checking, getting",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "We {checked in|checked out} at the hotel and went up to our room."
+   },
+   {
+    "text": "We {checked out|checked in} at ten and took a taxi to the airport."
+   },
+   {
+    "text": "The car stopped and two men {got out|got in}. Then they walked away."
+   },
+   {
+    "text": "We’ve just bought this house and we’re {moving in|moving out} next month."
+   },
+   {
+    "text": "I’ve lost my key. I’m locked {out|in}."
+   },
+   {
+    "text": "Hello! {Come in|Come out} and sit down."
+   }
+  ]
+ },
+ "pvio-meaning-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Phrasal verbs: in, out",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: in, out"
+  ],
+  "title": "Find out, run out, sort out",
+  "description": "Choose the right phrasal verb.",
+  "instructions": "Choose the right phrasal verb.",
+  "items": [
+   {
+    "q": "We’ve ___ coffee. Can you buy some?",
+    "options": [
+     "run out of",
+     "found out",
+     "left out"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did you ___ about the party?",
+    "options": [
+     "find out",
+     "give out",
+     "go out"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please ___ this form.",
+    "options": [
+     "fill in",
+     "plug in",
+     "join in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There’s nothing in the fridge. Let’s ___ tonight.",
+    "options": [
+     "eat out",
+     "put out",
+     "work out"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The lights ___ and we sat in the dark.",
+    "options": [
+     "went out",
+     "put out",
+     "blew in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He was ill, but it ___ to be nothing serious.",
+    "options": [
+     "turned out",
+     "carried out",
+     "handed out"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pvio-out-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Phrasal verbs: in, out",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: in, out"
+  ],
+  "title": "One small word: in or out?",
+  "description": "Write in or out.",
+  "instructions": "Write in or out.",
+  "items": [
+   {
+    "text": "The water is lovely. Jump ___!",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "I can’t work ___ the answer.",
+    "answer": [
+     "out"
+    ]
+   },
+   {
+    "text": "Your phone is at one per cent. Plug it ___!",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "The teacher gave ___ the tests.",
+    "answer": [
+     "out"
+    ]
+   },
+   {
+    "text": "They were singing, so we joined ___.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "Blow ___ the candles!",
+    "answer": [
+     "out"
+    ]
+   }
+  ]
+ },
+ "pvio-it-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Phrasal verbs: in, out",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: in, out"
+  ],
+  "title": "Put it in the middle",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "Can you fill it in?",
+    "hint": "Můžeš to vyplnit?"
+   },
+   {
+    "text": "We need to sort it out today.",
+    "hint": "Dnes to musíme vyřešit."
+   },
+   {
+    "text": "Don’t leave me out!",
+    "hint": "Nevynechejte mě!"
+   },
+   {
+    "text": "He pointed it out to me.",
+    "hint": "Upozornil mě na to."
+   },
+   {
+    "text": "You should try them out first.",
+    "alt": [
+     "You should first try them out."
+    ],
+    "hint": "Měl bys je nejdřív vyzkoušet."
+   }
+  ]
+ },
+ "pvio-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Phrasal verbs: in, out",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: in, out"
+  ],
+  "title": "Find and fix: in, out",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "We run out milk every week.",
+    "answer": [
+     "We run out of milk every week."
+    ]
+   },
+   {
+    "prompt": "Can you fill in it, please?",
+    "answer": [
+     "Can you fill it in, please?",
+     "Can you fill it out, please?"
+    ]
+   },
+   {
+    "prompt": "Get out the car!",
+    "answer": [
+     "Get out of the car!"
+    ]
+   },
+   {
+    "prompt": "I finded out that he was married.",
+    "answer": [
+     "I found out that he was married."
+    ]
+   },
+   {
+    "prompt": "The firemen put out it quickly.",
+    "answer": [
+     "The firemen put it out quickly.",
+     "The firemen quickly put it out."
+    ]
+   }
+  ]
+ },
+ "pvof-switch-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Phrasal verbs: on, off",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: on, off"
+  ],
+  "title": "On or off?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "It’s dark in here. Turn the light {on|off}."
+   },
+   {
+    "text": "Turn the TV {off|on}. I’m trying to sleep."
+   },
+   {
+    "text": "It’s cold. Put your coat {on|off}."
+   },
+   {
+    "text": "Take your shoes {off|on} here, please."
+   },
+   {
+    "text": "Can I try this jacket {on|off}?"
+   },
+   {
+    "text": "Our plane took {off|on} at six."
+   }
+  ]
+ },
+ "pvof-event-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Phrasal verbs: on, off",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: on, off"
+  ],
+  "title": "Call it off, put it off, carry on",
+  "description": "Choose the right phrasal verb.",
+  "instructions": "Choose the right phrasal verb.",
+  "items": [
+   {
+    "q": "The match was ___ because of the snow. There won’t be another one.",
+    "options": [
+     "called off",
+     "put on",
+     "set off"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Let’s ___ the meeting until Monday.",
+    "options": [
+     "put off",
+     "call off",
+     "take off"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What’s ___ here? Why is everybody shouting?",
+    "options": [
+     "going on",
+     "getting on",
+     "putting on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t stop! ___ reading.",
+    "options": [
+     "Carry on",
+     "Put on",
+     "Try on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ well with my sister. We never argue.",
+    "options": [
+     "get on",
+     "go on",
+     "carry on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We ___ at five in the morning because it was a long journey.",
+    "options": [
+     "set off",
+     "went off",
+     "put off"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pvof-off-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Phrasal verbs: on, off",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: on, off"
+  ],
+  "title": "One small word: on or off?",
+  "description": "Write on or off.",
+  "instructions": "Write on or off.",
+  "items": [
+   {
+    "text": "My alarm didn’t go ___, so I was late.",
+    "answer": [
+     "off"
+    ]
+   },
+   {
+    "text": "Shall I put some music ___?",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "He’s only showing ___.",
+    "answer": [
+     "off"
+    ]
+   },
+   {
+    "text": "How are you getting ___ in your new job?",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "Mum told me ___ for coming home late.",
+    "answer": [
+     "off"
+    ]
+   },
+   {
+    "text": "He has put ___ weight since the summer.",
+    "answer": [
+     "on"
+    ]
+   }
+  ]
+ },
+ "pvof-two-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Phrasal verbs: on, off",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: on, off"
+  ],
+  "title": "One verb, two meanings",
+  "description": "What does it mean? Tap the right meaning.",
+  "instructions": "What does it mean? Tap the right meaning.",
+  "items": [
+   {
+    "text": "The milk smells bad. The smell puts me off. = I {don’t want it|drink it later}."
+   },
+   {
+    "text": "We put the trip off. = We {will go later|didn’t like it}."
+   },
+   {
+    "text": "She took off her coat. = She {isn’t wearing it|is wearing it}."
+   },
+   {
+    "text": "The party went on until three. = It {continued|started} until three."
+   },
+   {
+    "text": "I dozed off in the cinema. = I {fell asleep|left}."
+   },
+   {
+    "text": "They ripped us off. = We {paid too much|got it for free}."
+   }
+  ]
+ },
+ "pvof-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Phrasal verbs: on, off",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: on, off"
+  ],
+  "title": "Find and fix: on, off",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "It’s hot. Take off it.",
+    "answer": [
+     "It’s hot. Take it off.",
+     "It's hot. Take it off."
+    ]
+   },
+   {
+    "prompt": "Carry on to work, please.",
+    "answer": [
+     "Carry on working, please.",
+     "Carry on with your work, please.",
+     "Carry on with work, please."
+    ]
+   },
+   {
+    "prompt": "I get on well my boss.",
+    "answer": [
+     "I get on well with my boss."
+    ]
+   },
+   {
+    "prompt": "Don’t put off to call the dentist.",
+    "answer": [
+     "Don’t put off calling the dentist.",
+     "Don't put off calling the dentist."
+    ]
+   },
+   {
+    "prompt": "Close the light, please.",
+    "answer": [
+     "Turn off the light, please.",
+     "Turn the light off, please.",
+     "Switch off the light, please.",
+     "Switch the light off, please."
+    ]
+   }
+  ]
+ },
+ "pvud-move-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Phrasal verbs: up, down",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: up, down"
+  ],
+  "title": "Up or down?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "I can’t hear the radio. Turn it {up|down}."
+   },
+   {
+    "text": "The music is too loud. Turn it {down|up}."
+   },
+   {
+    "text": "Your hat is on the floor. Pick it {up|down}."
+   },
+   {
+    "text": "There’s a school here. Slow {down|up}, please."
+   },
+   {
+    "text": "This chair is free. Please sit {down|up}."
+   },
+   {
+    "text": "I usually get {up|down} at seven."
+   }
+  ]
+ },
+ "pvud-down-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Phrasal verbs: up, down",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: up, down"
+  ],
+  "title": "Break down, let down, turn down",
+  "description": "Choose the right phrasal verb.",
+  "instructions": "Choose the right phrasal verb.",
+  "items": [
+   {
+    "q": "The car ___ on the motorway and we had to wait for help.",
+    "options": [
+     "broke down",
+     "let down",
+     "cut down"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They offered him the job, but he ___ it down.",
+    "options": [
+     "turned",
+     "let",
+     "broke"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You promised to help me! Don’t ___ me down.",
+    "options": [
+     "let",
+     "write",
+     "close"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m trying to ___ down on sugar.",
+    "options": [
+     "cut",
+     "slow",
+     "calm"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The old cinema ___ down and now it’s a gym.",
+    "options": [
+     "closed",
+     "sat",
+     "wrote"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Let me ___ down your number.",
+    "options": [
+     "write",
+     "turn",
+     "let"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pvud-up-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Phrasal verbs: up, down",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: up, down"
+  ],
+  "title": "Grow up, give up, make up",
+  "description": "Choose the right phrasal verb.",
+  "instructions": "Choose the right phrasal verb.",
+  "items": [
+   {
+    "q": "I ___ in a small town near Olomouc.",
+    "options": [
+     "grew up",
+     "gave up",
+     "brought up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She ___ smoking two years ago.",
+    "options": [
+     "gave up",
+     "grew up",
+     "made up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "That story isn’t true. He ___ it up.",
+    "options": [
+     "made",
+     "gave",
+     "set"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If you don’t know the word, ___ it up.",
+    "options": [
+     "look",
+     "make",
+     "clean"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We waited for an hour, but he didn’t ___.",
+    "options": [
+     "turn up",
+     "give up",
+     "grow up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Has anybody ___ with a good idea?",
+    "options": [
+     "come up",
+     "put up",
+     "caught up"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pvud-put-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Phrasal verbs: up, down",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: up, down"
+  ],
+  "title": "Put up with it, keep up with them",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "How can you put ___ with that noise?",
+    "answer": [
+     "up"
+    ]
+   },
+   {
+    "text": "She learns so fast. I can’t keep up ___ her.",
+    "answer": [
+     "with"
+    ]
+   },
+   {
+    "text": "We missed the last bus and ended up ___ in the car. (sleep)",
+    "answer": [
+     "sleeping"
+    ]
+   },
+   {
+    "text": "They’re saving up ___ a new kitchen.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "Don’t wait for me. I’ll catch ___ with you at the park.",
+    "answer": [
+     "up"
+    ]
+   },
+   {
+    "text": "They ___ up last month, so she’s single again. (stopped being a couple)",
+    "answer": [
+     "split",
+     "broke"
+    ]
+   }
+  ]
+ },
+ "pvud-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Phrasal verbs: up, down",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: up, down"
+  ],
+  "title": "Find and fix: up, down",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "Pick up it, please.",
+    "answer": [
+     "Pick it up, please."
+    ]
+   },
+   {
+    "prompt": "I growed up in Zlín.",
+    "answer": [
+     "I grew up in Zlín."
+    ]
+   },
+   {
+    "prompt": "She gave up to play tennis.",
+    "answer": [
+     "She gave up playing tennis."
+    ]
+   },
+   {
+    "prompt": "I can’t put up this weather.",
+    "answer": [
+     "I can’t put up with this weather.",
+     "I can't put up with this weather."
+    ]
+   },
+   {
+    "prompt": "Slow you down!",
+    "answer": [
+     "Slow down!"
+    ]
+   }
+  ]
+ },
+ "pvab-basic-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Phrasal verbs: away, back",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: away, back"
+  ],
+  "title": "Away or back?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "I’m going to the shop. I’ll be {back|away} in ten minutes."
+   },
+   {
+    "text": "The bird saw the cat and flew {away|back}."
+   },
+   {
+    "text": "This bread is old. Throw it {away|back}."
+   },
+   {
+    "text": "Can you give me my pen {back|away}?"
+   },
+   {
+    "text": "The neighbours aren’t at home. They’ve gone {away|back} for two weeks."
+   },
+   {
+    "text": "I can’t talk now. I’ll call you {back|away}."
+   }
+  ]
+ },
+ "pvab-away-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Phrasal verbs: away, back",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: away, back"
+  ],
+  "title": "Get away, give away, put away",
+  "description": "Choose the right phrasal verb.",
+  "instructions": "Choose the right phrasal verb.",
+  "items": [
+   {
+    "q": "The police ran after him, but he ___.",
+    "options": [
+     "got away",
+     "gave away",
+     "put away"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Children, ___ your toys, please.",
+    "options": [
+     "put away",
+     "go away",
+     "get away"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She ___ all her old clothes to her friends.",
+    "options": [
+     "gave away",
+     "kept away",
+     "got away"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ from the fire! It’s dangerous.",
+    "options": [
+     "Keep away",
+     "Put away",
+     "Give away"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He never pays for the bus and he always ___ with it.",
+    "options": [
+     "gets away",
+     "goes away",
+     "keeps away"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pvab-back-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Phrasal verbs: away, back",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: away, back"
+  ],
+  "title": "Pay me back, get back to me",
+  "description": "Write one word.",
+  "instructions": "Write one word.",
+  "items": [
+   {
+    "text": "I’ll ___ you back on Friday, I promise. (it is about money)",
+    "answer": [
+     "pay"
+    ]
+   },
+   {
+    "text": "Thanks for your e-mail. I’ll get back ___ you tomorrow.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "When you finish with the scissors, put them ___.",
+    "answer": [
+     "back",
+     "away"
+    ]
+   },
+   {
+    "text": "Looking ___, I think it was a good school.",
+    "answer": [
+     "back"
+    ]
+   },
+   {
+    "text": "The shoes are too small. I’m going to ___ them back to the shop.",
+    "answer": [
+     "take",
+     "bring",
+     "send"
+    ]
+   }
+  ]
+ },
+ "pvab-it-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Phrasal verbs: away, back",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: away, back"
+  ],
+  "title": "Give it back! Word order",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "Please give it back to her.",
+    "hint": "Vrať jí to, prosím."
+   },
+   {
+    "text": "Don’t throw them away.",
+    "hint": "Nevyhazuj je."
+   },
+   {
+    "text": "I’ll call you back after lunch.",
+    "hint": "Zavolám ti zpátky po obědě."
+   },
+   {
+    "text": "Can you put it back in the fridge?",
+    "hint": "Můžeš to dát zpátky do lednice?"
+   },
+   {
+    "text": "When will you be back?",
+    "hint": "Kdy budeš zpátky?"
+   }
+  ]
+ },
+ "pvab-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Phrasal verbs: away, back",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: away, back"
+  ],
+  "title": "Find and fix: away, back",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "Give back it to me!",
+    "answer": [
+     "Give it back to me!",
+     "Give it back!"
+    ]
+   },
+   {
+    "prompt": "He didn’t get back me.",
+    "answer": [
+     "He didn’t get back to me.",
+     "He didn't get back to me."
+    ]
+   },
+   {
+    "prompt": "Keep away the dog. It bites.",
+    "answer": [
+     "Keep away from the dog. It bites."
+    ]
+   },
+   {
+    "prompt": "I throwed away the old phone.",
+    "answer": [
+     "I threw away the old phone.",
+     "I threw the old phone away."
+    ]
+   },
+   {
+    "prompt": "I come back home yesterday.",
+    "answer": [
+     "I came back home yesterday.",
+     "I came back yesterday."
+    ]
+   }
+  ]
+ },
  "dip-soften-quiz": {
   "type": "quiz",
   "level": "C1",
