@@ -61,6 +61,7 @@ const step = () => {
     const o = btns.filter((b) => b.matches('.dl-opt')); if (!o.length) return 'wait';
     return click((w && o.find((b) => w.slice(0, 2).includes(b.querySelector('.dl-t').textContent))) || o[0]);
   }
+  if (ex.type === 'listen') ps.querySelectorAll('.lq').forEach((li, n) => { const f = li.querySelector('input.lin'); if (f && !f.disabled && !f.value) { f.value = ex.items[n].answer[0]; f.dispatchEvent(new Event('input', { bubbles: true })); } });
   const inp = [...ps.querySelectorAll('input:not([type=checkbox]):not([type=range]),textarea')].filter((i) => seen(i) && !i.value);
   if (inp.length) { const n = Math.floor(Math.random() * 1e4); inp.forEach((i) => { i.value = 'test ' + n; i.dispatchEvent(new Event('input', { bubbles: true })); }); }
   const check = btns.find((b) => /^(Check|Done|Show|I give up|Start|Continue)/.test(txt(b)));

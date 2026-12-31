@@ -17,6 +17,12 @@ src: CERMAT, Cambridge Dictionary, Cambridge Grammar
 | **9 and 10** ~ jazyk | choose the word, then write one word | 20
 There are 64 tasks and 100 points. You need 44 to pass. A wrong answer does not take points away. Writing and speaking are set by your school. Check the official CERMAT pages before your exam, because details can change. ~ Je to 64 úloh a 100 bodů, k úspěchu potřebuješ 44. Za špatnou odpověď se body neodečítají. Písemnou a ústní část zadává tvoje škola. Před zkouškou se podívej na stránky CERMATu, detaily se můžou změnit.
 
+## Listening, part by part || Poslech část po části
+| Part | What you do | Try it
+| **2** | a conversation, True or False ~ rozhovor, pravda nebo nepravda | [[mat-l2-year-off|A year off]]
+| **3** | short answers, three words at most ~ krátké odpovědi, nejvýš tři slova | [[mat-l3-library|The library of things]]
+| **4** | four short recordings, choose A to D ~ čtyři krátké nahrávky, vyber A až D | [[mat-l4-short|Four short recordings]]
+
 ## Reading, part by part || Čtení část po části
 | Part | Watch out | Try it
 | **5** short texts ~ krátké texty | the wrong answers often repeat a word from the text ~ špatné možnosti často opakují slovo z textu | [[mat-5-short|Five short texts]]
