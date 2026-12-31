@@ -3002,6 +3002,1233 @@ const ADD = {
    }
   ]
  },
+ "dp-adj-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "Good at, proud of, married to",
+  "description": "Tap the right preposition.",
+  "instructions": "Tap the right preposition.",
+  "items": [
+   {
+    "text": "My sister is really good {at|in|on} chess."
+   },
+   {
+    "text": "He’s married {to|with|for} a doctor."
+   },
+   {
+    "text": "We’re very proud {of|on|for} you."
+   },
+   {
+    "text": "Pilsen is famous {for|with|by} its beer."
+   },
+   {
+    "text": "Are you ready {for|on|to} the test?"
+   },
+   {
+    "text": "I’m worried {about|of|for} my exam results."
+   },
+   {
+    "text": "Your jacket is similar {to|with|as} mine."
+   }
+  ]
+ },
+ "dp-verb-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "Wait for, listen to, depend on",
+  "description": "Write the missing preposition.",
+  "instructions": "Write the missing preposition.",
+  "items": [
+   {
+    "text": "I’m waiting ___ my parcel.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "It depends ___ the price.",
+    "answer": [
+     "on",
+     "upon"
+    ]
+   },
+   {
+    "text": "What are you looking ___? Your keys are here.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "Who’s going to look ___ the cat while you’re away?",
+    "answer": [
+     "after"
+    ]
+   },
+   {
+    "text": "He apologised ___ being late.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "Listen ___ this song!",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "How much did you spend ___ clothes last month?",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "I don’t believe ___ ghosts.",
+    "answer": [
+     "in"
+    ]
+   }
+  ]
+ },
+ "dp-noun-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "Reason for, answer to, photo of",
+  "description": "Choose the right preposition.",
+  "instructions": "Choose the right preposition.",
+  "items": [
+   {
+    "q": "What’s the reason ___ the delay?",
+    "options": [
+     "for",
+     "of",
+     "to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Do you know the answer ___ question five?",
+    "options": [
+     "to",
+     "on",
+     "of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Here’s a photo ___ my grandparents.",
+    "options": [
+     "of",
+     "from",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There was a big rise ___ prices last year.",
+    "options": [
+     "in",
+     "of the",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The storm did a lot of damage ___ the roof.",
+    "options": [
+     "to",
+     "of",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Have you had an invitation ___ the wedding?",
+    "options": [
+     "to",
+     "on",
+     "for the"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What’s the difference ___ a mouse and a rat?",
+    "options": [
+     "between",
+     "of",
+     "in"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dp-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "Fix the preposition",
+  "description": "One small word is wrong or not needed. Write the whole sentence correctly.",
+  "instructions": "One small word is wrong or not needed. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "She’s married with a pilot.",
+    "answer": [
+     "She’s married to a pilot.",
+     "She's married to a pilot.",
+     "She is married to a pilot."
+    ]
+   },
+   {
+    "prompt": "It depends of the weather.",
+    "answer": [
+     "It depends on the weather."
+    ]
+   },
+   {
+    "prompt": "Please answer to my e-mail.",
+    "answer": [
+     "Please answer my e-mail.",
+     "Please reply to my e-mail."
+    ]
+   },
+   {
+    "prompt": "We discussed about the plan.",
+    "answer": [
+     "We discussed the plan.",
+     "We talked about the plan."
+    ]
+   },
+   {
+    "prompt": "Can you explain me this word?",
+    "answer": [
+     "Can you explain this word to me?"
+    ]
+   },
+   {
+    "prompt": "I’m good in cooking.",
+    "answer": [
+     "I’m good at cooking.",
+     "I'm good at cooking.",
+     "I am good at cooking."
+    ]
+   }
+  ]
+ },
+ "dw-choose-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "During, for, while, by, until",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "during, for, while, by, until"
+  ],
+  "title": "During, for or while?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "My phone rang {during|while|for} the concert."
+   },
+   {
+    "text": "It rained {for|during|while} three days."
+   },
+   {
+    "text": "{While|During|For} I was cooking, the children were drawing."
+   },
+   {
+    "text": "We met some lovely people {during|while|for} our trip."
+   },
+   {
+    "text": "I lived in Dublin {for|during|while} two years."
+   },
+   {
+    "text": "Don’t use your phone {while|during|for} you’re driving."
+   }
+  ]
+ },
+ "dw-by-until-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "During, for, while, by, until",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "during, for, while, by, until"
+  ],
+  "title": "By or until?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "Please send me the photos ___ Friday.",
+    "options": [
+     "by",
+     "until",
+     "during"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The shop is open ___ eight.",
+    "options": [
+     "until",
+     "by",
+     "while"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ll be back ___ six, I promise.",
+    "options": [
+     "by",
+     "until",
+     "for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Wait here ___ I come back.",
+    "options": [
+     "until",
+     "by",
+     "during"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ the time we got there, the film had started.",
+    "options": [
+     "By",
+     "Until",
+     "For"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She didn’t get up ___ noon.",
+    "options": [
+     "until",
+     "by",
+     "while"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do you say “do konce týdne to dodělám”?",
+    "options": [
+     "I’ll finish it by the end of the week.",
+     "I’ll finish it until the end of the week.",
+     "I’ll finish it to the end of the week."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dw-word-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "During, for, while, by, until",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "during, for, while, by, until"
+  ],
+  "title": "Five little time words",
+  "description": "Write during, for, while, by or until.",
+  "instructions": "Write during, for, while, by or until.",
+  "items": [
+   {
+    "text": "I’m staying with my aunt ___ a week.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "You must pay the bill ___ 31 March.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "Somebody took my bag ___ I was dancing.",
+    "answer": [
+     "while"
+    ]
+   },
+   {
+    "text": "He worked in the same factory ___ he was sixty.",
+    "answer": [
+     "until",
+     "till"
+    ]
+   },
+   {
+    "text": "Nobody spoke ___ dinner.",
+    "answer": [
+     "during"
+    ]
+   },
+   {
+    "text": "Let’s sit inside ___ it stops raining.",
+    "answer": [
+     "until",
+     "till"
+    ]
+   }
+  ]
+ },
+ "dw-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "During, for, while, by, until",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "during, for, while, by, until"
+  ],
+  "title": "Fix the time word",
+  "description": "One word is wrong. Write the whole sentence correctly.",
+  "instructions": "One word is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I slept during ten hours.",
+    "answer": [
+     "I slept for ten hours."
+    ]
+   },
+   {
+    "prompt": "During we were away, it snowed.",
+    "answer": [
+     "While we were away, it snowed."
+    ]
+   },
+   {
+    "prompt": "Finish it until Monday, please.",
+    "answer": [
+     "Finish it by Monday, please."
+    ]
+   },
+   {
+    "prompt": "Wait until I will call you.",
+    "answer": [
+     "Wait until I call you."
+    ]
+   },
+   {
+    "prompt": "We talked while the break.",
+    "answer": [
+     "We talked during the break."
+    ]
+   }
+  ]
+ },
+ "tn-the-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "The with names",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the with names"
+  ],
+  "title": "The or nothing?",
+  "description": "Tap the right name.",
+  "instructions": "Tap the right name.",
+  "items": [
+   {
+    "text": "We’re going to {Italy|the Italy} this summer."
+   },
+   {
+    "text": "My cousin lives in {the Netherlands|Netherlands}."
+   },
+   {
+    "text": "{The Danube|Danube} flows through Vienna."
+   },
+   {
+    "text": "Have you ever been to {the UK|UK}?"
+   },
+   {
+    "text": "They climbed {Mount Everest|the Mount Everest}."
+   },
+   {
+    "text": "We go skiing in {the Alps|Alps}."
+   },
+   {
+    "text": "{Lake Lipno|The Lake Lipno} is great for sailing."
+   }
+  ]
+ },
+ "tn-city-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "The with names",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the with names"
+  ],
+  "title": "A day in the city",
+  "description": "Choose the right name.",
+  "instructions": "Choose the right name.",
+  "items": [
+   {
+    "q": "We walked across ___.",
+    "options": [
+     "Charles Bridge",
+     "the Charles’s Bridge",
+     "a Charles Bridge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’d love to see ___ in Paris.",
+    "options": [
+     "the Eiffel Tower",
+     "Eiffel Tower",
+     "an Eiffel Tower"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our plane leaves from ___.",
+    "options": [
+     "Prague Airport",
+     "the Prague Airport",
+     "a Prague Airport"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She studied at ___.",
+    "options": [
+     "the University of Leeds",
+     "University of Leeds",
+     "a University of Leeds"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We stayed at ___.",
+    "options": [
+     "the Grand Hotel",
+     "Grand Hotel",
+     "a Grand Hotel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The café is in ___.",
+    "options": [
+     "Oxford Street",
+     "the Oxford Street",
+     "an Oxford Street"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ works on the second floor.",
+    "options": [
+     "Doctor Malá",
+     "The doctor Malá",
+     "A Doctor Malá"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tn-trip-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "The with names",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the with names"
+  ],
+  "title": "Holiday plans",
+  "description": "Write the, or write x when nothing is missing.",
+  "instructions": "Write the, or write x when nothing is missing.",
+  "lines": [
+   [
+    "Karel",
+    "Where are you going this summer?"
+   ],
+   [
+    "Hana",
+    "To {x} Croatia. We’re staying on an island."
+   ],
+   [
+    "Karel",
+    "Lovely! Will you swim in {the} Adriatic?"
+   ],
+   [
+    "Hana",
+    "Of course. And you? {The} USA again?"
+   ],
+   [
+    "Karel",
+    "No, this year we’re hiking in {the} Tatras."
+   ],
+   [
+    "Hana",
+    "Nice. We once saw {x} Lake Garda. It was beautiful."
+   ],
+   [
+    "Karel",
+    "Have you ever crossed {the} Atlantic by ship?"
+   ],
+   [
+    "Hana",
+    "Never. Only the river in {x} Prague!"
+   ]
+  ]
+ },
+ "tn-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "The with names",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the with names"
+  ],
+  "title": "Add the or take it away",
+  "description": "Write the sentence correctly.",
+  "instructions": "Write the sentence correctly.",
+  "items": [
+   {
+    "prompt": "The Czech Republic is smaller than the Poland.",
+    "answer": [
+     "The Czech Republic is smaller than Poland."
+    ]
+   },
+   {
+    "prompt": "Vltava is our longest river.",
+    "answer": [
+     "The Vltava is our longest river."
+    ]
+   },
+   {
+    "prompt": "We flew over Alps.",
+    "answer": [
+     "We flew over the Alps."
+    ]
+   },
+   {
+    "prompt": "The Mr Dvořák is on the phone.",
+    "answer": [
+     "Mr Dvořák is on the phone."
+    ]
+   },
+   {
+    "prompt": "I live near the Wenceslas Square.",
+    "answer": [
+     "I live near Wenceslas Square."
+    ]
+   },
+   {
+    "prompt": "She works for United Nations.",
+    "answer": [
+     "She works for the United Nations."
+    ]
+   }
+  ]
+ },
+ "nn-choose-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Two nouns together",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "two nouns together"
+  ],
+  "title": "’s, of or two nouns?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "That’s {Tom’s bike|the bike of Tom|Tom bike}."
+   },
+   {
+    "text": "Write your name at {the top of the page|the page’s top|the page top}."
+   },
+   {
+    "text": "He’s {a bus driver|a driver of bus|a bus’s driver}."
+   },
+   {
+    "text": "We had to change our {hotel room|hotel’s room|room of hotel}."
+   },
+   {
+    "text": "{My parents’ house|My parent’s house|The house my parents} is near a forest."
+   },
+   {
+    "text": "What’s {the name of this street|this street name|name’s this street}?"
+   },
+   {
+    "text": "I read it in {yesterday’s paper|the paper of yesterday|yesterday paper}."
+   }
+  ]
+ },
+ "nn-kind-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Two nouns together",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "two nouns together"
+  ],
+  "title": "A coffee cup or a cup of coffee?",
+  "description": "Choose the right meaning or words.",
+  "instructions": "Choose the right meaning or words.",
+  "items": [
+   {
+    "q": "Which one can you drink?",
+    "options": [
+     "a cup of coffee",
+     "a coffee cup",
+     "a cups coffee"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A shop that sells shoes is ___.",
+    "options": [
+     "a shoe shop",
+     "a shoes shop",
+     "a shop shoe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Zahradní židle” is ___.",
+    "options": [
+     "a garden chair",
+     "a chair garden",
+     "a garden’s of chair"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A journey that takes two hours is ___.",
+    "options": [
+     "a two-hour journey",
+     "a two-hours journey",
+     "a two hours’s journey"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Racing horses is a sport. What is it?",
+    "options": [
+     "horse racing",
+     "race horsing",
+     "a race’s horse"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This is the ___ changing room.",
+    "options": [
+     "women’s",
+     "womens’",
+     "women"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "nn-make-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Two nouns together",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "two nouns together"
+  ],
+  "title": "Make it shorter",
+  "description": "Say it in fewer words. Start with the word you see.",
+  "instructions": "Say it in fewer words. Start with the word you see.",
+  "items": [
+   {
+    "prompt": "the phone that Eva has (Eva’s)",
+    "answer": [
+     "Eva’s phone",
+     "Eva's phone"
+    ]
+   },
+   {
+    "prompt": "a ticket for the train (a train)",
+    "answer": [
+     "a train ticket"
+    ]
+   },
+   {
+    "prompt": "the bedroom of the children (the children’s)",
+    "answer": [
+     "the children’s bedroom",
+     "the children's bedroom",
+     "the children’s room",
+     "the children's room"
+    ]
+   },
+   {
+    "prompt": "a boy who is ten years old (a ten-year-old)",
+    "answer": [
+     "a ten-year-old boy",
+     "a 10-year-old boy"
+    ]
+   },
+   {
+    "prompt": "a holiday that takes three weeks (a three-week)",
+    "answer": [
+     "a three-week holiday"
+    ]
+   },
+   {
+    "prompt": "the party of my friends (my friends’)",
+    "answer": [
+     "my friends’ party",
+     "my friends' party"
+    ]
+   }
+  ]
+ },
+ "nn-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Two nouns together",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "two nouns together"
+  ],
+  "title": "Fix the nouns",
+  "description": "One part is wrong. Write the whole sentence correctly.",
+  "instructions": "One part is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "The car of my brother is new.",
+    "answer": [
+     "My brother’s car is new.",
+     "My brother's car is new."
+    ]
+   },
+   {
+    "prompt": "I lost my keys car.",
+    "answer": [
+     "I lost my car keys."
+    ]
+   },
+   {
+    "prompt": "We went on a five-days trip.",
+    "answer": [
+     "We went on a five-day trip."
+    ]
+   },
+   {
+    "prompt": "Do you know the childrens’ names?",
+    "answer": [
+     "Do you know the children’s names?",
+     "Do you know the children's names?"
+    ]
+   },
+   {
+    "prompt": "She’s a teacher English.",
+    "answer": [
+     "She’s an English teacher.",
+     "She's an English teacher.",
+     "She is an English teacher."
+    ]
+   }
+  ]
+ },
+ "ao-build-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Adjective order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjective order"
+  ],
+  "title": "Build the phrase",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "She bought a beautiful old lamp.",
+    "hint": "Koupila si krásnou starou lampu."
+   },
+   {
+    "text": "He has big blue eyes.",
+    "hint": "Má velké modré oči."
+   },
+   {
+    "text": "We sat at a small round table.",
+    "hint": "Seděli jsme u malého kulatého stolu."
+   },
+   {
+    "text": "I need a new black leather belt.",
+    "hint": "Potřebuju nový černý kožený pásek."
+   },
+   {
+    "text": "They live in a lovely little stone house.",
+    "hint": "Bydlí v krásném malém kamenném domě."
+   },
+   {
+    "text": "It’s a delicious Italian soup.",
+    "hint": "Je to výborná italská polévka."
+   }
+  ]
+ },
+ "ao-which-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Adjective order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjective order"
+  ],
+  "title": "Which one sounds right?",
+  "description": "Tap the right phrase.",
+  "instructions": "Tap the right phrase.",
+  "items": [
+   {
+    "text": "I found a {nice old|old nice} chair at the market."
+   },
+   {
+    "text": "She was wearing a {long red|red long} coat."
+   },
+   {
+    "text": "They have a {big white|white big} dog."
+   },
+   {
+    "text": "He drives an {old German|German old} car."
+   },
+   {
+    "text": "Put it in the {small plastic|plastic small} box."
+   },
+   {
+    "text": "It was a {black and white|black white} film."
+   },
+   {
+    "text": "Read {the first two|the two first} pages."
+   }
+  ]
+ },
+ "ao-look-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Adjective order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjective order"
+  ],
+  "title": "You look tired",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "You look ___. Did you sleep?",
+    "options": [
+     "tired",
+     "tiredly",
+     "tiring"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Mmm, that smells ___!",
+    "options": [
+     "wonderful",
+     "wonderfully",
+     "well"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s getting ___. Let’s go in.",
+    "options": [
+     "cold",
+     "coldly",
+     "the cold"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your idea sounds ___.",
+    "options": [
+     "interesting",
+     "interestingly",
+     "interested"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She seems ___ today.",
+    "options": [
+     "happy",
+     "happily",
+     "happiness"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This pillow feels very ___.",
+    "options": [
+     "soft",
+     "softly",
+     "softness"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ao-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Adjective order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjective order"
+  ],
+  "title": "Put it in the right order",
+  "description": "The adjectives are in the wrong place. Write the whole sentence correctly.",
+  "instructions": "The adjectives are in the wrong place. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I bought a red nice scarf.",
+    "answer": [
+     "I bought a nice red scarf."
+    ]
+   },
+   {
+    "prompt": "We ate at a wooden big table.",
+    "answer": [
+     "We ate at a big wooden table."
+    ]
+   },
+   {
+    "prompt": "He’s a young nice man.",
+    "answer": [
+     "He’s a nice young man.",
+     "He's a nice young man.",
+     "He is a nice young man."
+    ]
+   },
+   {
+    "prompt": "She has hair long and black.",
+    "answer": [
+     "She has long black hair."
+    ]
+   },
+   {
+    "prompt": "The two last days were sunny.",
+    "answer": [
+     "The last two days were sunny."
+    ]
+   }
+  ]
+ },
+ "sp-why-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "To, for, so that",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "to, for, so that"
+  ],
+  "title": "Why did you do it?",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "I went to the shop ___ milk.",
+    "options": [
+     "for",
+     "to",
+     "for to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I went to the shop ___ some bread.",
+    "options": [
+     "to buy",
+     "for buy",
+     "for buying"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She’s saving money ___ a car.",
+    "options": [
+     "to buy",
+     "for to buy",
+     "that buys"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We stopped ___ a coffee.",
+    "options": [
+     "for",
+     "to",
+     "so"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is there anything ___? I’m hungry.",
+    "options": [
+     "to eat",
+     "for eat",
+     "eating"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m calling ___ about the flat.",
+    "options": [
+     "to ask",
+     "for asking",
+     "for ask"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "sp-word-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "To, for, so that",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "to, for, so that"
+  ],
+  "title": "To, for or so that?",
+  "description": "Write to, for or so that.",
+  "instructions": "Write to, for or so that.",
+  "items": [
+   {
+    "text": "He put the alarm on loud ___ he would wake up.",
+    "answer": [
+     "so that",
+     "so"
+    ]
+   },
+   {
+    "text": "I need a knife ___ cut the bread.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "This cream is ___ dry skin.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "I wrote it down ___ I wouldn’t forget.",
+    "answer": [
+     "so that",
+     "so"
+    ]
+   },
+   {
+    "text": "We need a bigger table ___ the party.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "Speak slowly ___ everybody can understand.",
+    "answer": [
+     "so that",
+     "so"
+    ]
+   }
+  ]
+ },
+ "sp-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "To, for, so that",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "to, for, so that"
+  ],
+  "title": "Fix the reason",
+  "description": "One part is wrong. Write the whole sentence correctly.",
+  "instructions": "One part is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I came here for to learn English.",
+    "answer": [
+     "I came here to learn English."
+    ]
+   },
+   {
+    "prompt": "She called for asking a question.",
+    "answer": [
+     "She called to ask a question."
+    ]
+   },
+   {
+    "prompt": "Turn it down that I can sleep.",
+    "answer": [
+     "Turn it down so that I can sleep.",
+     "Turn it down so I can sleep."
+    ]
+   },
+   {
+    "prompt": "I have a lot of work for do.",
+    "answer": [
+     "I have a lot of work to do."
+    ]
+   },
+   {
+    "prompt": "We went out to a walk.",
+    "answer": [
+     "We went out for a walk."
+    ]
+   }
+  ]
+ },
  "pcl-form-circle": {
   "type": "circle",
   "level": "C1",

@@ -434,5 +434,29 @@
  "Bored or boring": {
   "file": "bored-or-boring-worksheet.png",
   "level": "A2 to B1"
+ },
+ "Adjective order": {
+  "file": "adjective-order-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Dependent prepositions": {
+  "file": "dependent-prepositions-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "During, for, while, by, until": {
+  "file": "during-for-while-by-until-worksheet.png",
+  "level": "B1"
+ },
+ "The with names": {
+  "file": "the-with-names-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "To, for, so that": {
+  "file": "to-for-so-that-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Two nouns together": {
+  "file": "two-nouns-together-worksheet.png",
+  "level": "B1"
  }
 }
