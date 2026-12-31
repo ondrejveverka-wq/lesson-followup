@@ -57,6 +57,13 @@ The second sentence must mean the same, and you must use the key word exactly as
 | **SPITE, DUE** | a noun instead of a verb: in spite of the rain, due to illness
 | **HAVING** | somebody does it for you: having the flat painted
 Two rounds: [[cae-keyword-1-gap|key word, set 1]] and [[cae-keyword-2-gap|key word, set 2]]. ~ Dvě kola.
+## Listening, part by part || Poslech část po části
+| Part | What you do | Try it
+| **1** | three short extracts ~ tři krátké ukázky | [[cae-l1-extracts|Three extracts]]
+| **2** | complete sentences ~ doplň věty | [[cae-l2-night|The night shift]]
+| **3** | a long conversation ~ delší rozhovor | [[cae-l3-bread|Bread]]
+| **4** | two tasks at once ~ dva úkoly najednou | [[cae-l4-changes|Five changes]]
+In the exam you hear everything twice. Read the questions before the recording starts. ~ U zkoušky slyšíš všechno dvakrát. Otázky si přečti dřív, než nahrávka začne.
 ## Reading: Parts 5 to 8 || Čtení: části 5 až 8
 | Part | Watch out | Try it
 | **5** | the question asks what the writer means, not only what the words say ~ ptají se, co autor myslí, nejen co říká | [[cae-r5-queue|In praise of waiting]]

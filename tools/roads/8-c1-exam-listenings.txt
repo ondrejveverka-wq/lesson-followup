@@ -1,0 +1,101 @@
+# cae-l1-extracts | C1 | C1 Advanced: exam practice | Listening Part 1: three short conversations | Poslech, část 1: tři krátké rozhovory | Two questions for each conversation. Choose A, B or C.
+before: You will hear three different conversations. There are two questions for each one.
+Woman/f1: Extract one. So you’ve actually handed in your notice? After all that talk about waiting for the pension?
+Man/m1: Monday. I kept drawing up spreadsheets to prove it wasn’t sensible, and every time the numbers said I’d survive. In the end I ran out of excuses.
+Woman/f1: I’d be terrified. Not of the money, of the empty diary.
+Man/m1: Funny, that’s the part I’m looking forward to. What keeps me awake is telling my team. Half of them came to the firm because of me.
+Woman/f1: They’ll manage. You rather like to think they won’t.
+Man/m1: Extract two. You saw the exhibition, then. Everyone at work is raving about it.
+Woman/f1: I went expecting to rave. The paintings are extraordinary, there’s no arguing with that. But somebody has decided we can’t be trusted to look at them without being told what to feel.
+Man/m1: The captions?
+Woman/f1: Three paragraphs beside a picture of an apple. I ended up reading the wall and glancing at the art.
+Man/m1: I quite like a bit of background.
+Woman/f1: Background, fine. Instructions, no. Go on a weekday morning and leave your glasses in your bag.
+Woman/f1: Extract three. I gather you’re letting your students use these writing programs now. I thought you were dead against it.
+Man/m1: I was. Then I noticed that banning them only meant the confident ones used them secretly and the nervous ones obeyed me.
+Woman/f1: So what do they do with them?
+Man/m1: They ask for a paragraph, and then their job is to tear it apart. Where’s it vague? What has it simply made up?
+Woman/f1: And they can tell?
+Man/m1: Not at first. That’s rather the point. Some of them had never doubted anything that was nicely punctuated.
+? 1. What finally made the man decide to leave? | He could no longer justify staying. | A better offer came along. | His pension was larger than expected. | Proč se muž nakonec rozhodl odejít? | “In the end I ran out of excuses”. | Došly mu výmluvy.
+? 2. What worries him most? | how his team will take the news | having nothing to do | not having enough money | Co ho nejvíc trápí? | What keeps him awake is “telling my team”. | Jak to řekne týmu.
+? 3. What does the woman criticise about the exhibition? | the amount of explanation | the choice of paintings | the number of visitors | Co na výstavě kritizuje? | “Three paragraphs beside a picture of an apple”. | Příliš dlouhé popisky.
+? 4. What does she advise the man to do? | pay attention to the pictures, not the text | read about the artist first | go at the weekend | Co mu radí? | She tells him to “leave your glasses in your bag”. | Ať nečte popisky.
+? 5. Why did the man change his policy? | The ban was not being applied equally. | His school ordered him to. | The programs improved. | Proč změnil pravidlo? | Only “the nervous ones obeyed me”. | Zákaz dodržovali jen ti nejistí.
+? 6. What does he want his students to learn? | to question what they read | to write more quickly | to punctuate correctly | Co chce studenty naučit? | Some “had never doubted anything that was nicely punctuated”. | Nevěřit všemu jen proto, že to vypadá hezky.
+w notice | telling your employer you will leave | He handed in his notice. | výpověď
+w rave about | talk about something with great excitement | Everyone is raving about it. | rozplývat se nad
+w vague | not clear or exact | The paragraph is vague. | neurčitý
+ask: Should museums explain the paintings, or leave you alone with them?
+
+# cae-l2-night | C1 | C1 Advanced: exam practice | Listening Part 2: counting stars | Poslech, část 2: počítání hvězd | Complete the sentences with a word or a short phrase.
+before: You will hear a talk about light pollution by a woman called Helen Marsh. Complete the sentences.
+Helen/f1: Good evening. My name is Helen Marsh, and for twelve years I’ve been trying to persuade people that the night is worth keeping. I didn’t set out to do this. I trained as a midwife, and it was walking home after night shifts that made me notice I couldn’t see a single star.
+Helen/f1: When people hear the phrase light pollution, they picture astronomers grumbling. The astronomers have a point, but the evidence that first convinced our town council concerned moths. A moth circling a lamp is not feeding and not breeding, and a great many plants depend on those moths.
+Helen/f1: We began with a survey. We asked volunteers to go into their gardens and count how many stars they could see inside a picture frame. It was crude, I admit. But four hundred households took part, and suddenly we had a map.
+Helen/f1: The objection I met most often was about safety. People assume that brighter means safer. In fact a very bright lamp creates very black shadows, and your eyes take longer to adjust. What helps is light that is even, and aimed at the ground.
+Helen/f1: So we never asked for darkness. We asked for shields, which are simply metal hoods, and for bulbs of a warmer colour. The cold blue ones scatter far more.
+Helen/f1: What did surprise me was who supported us. I expected the environmental groups. I hadn’t expected the owner of a care home, who told me her residents slept better once the car park lights were dimmed.
+Helen/f1: The biggest offenders in our area turned out not to be streets at all, but a garden centre and two sports grounds left lit until morning. Nobody was being wicked. Nobody had been given the job of switching off.
+Helen/f1: If you want to do something tonight, you don’t need a committee. Go outside, look at your own porch light, and ask what it’s actually for.
+= Before she campaigned, Helen trained as a ___. | midwife | Než začala s kampaní, vystudovala na ___. | “I trained as a midwife”. | Na porodní asistentku.
+= The first thing that convinced the council was evidence about ___. | moths; moth | Radu poprvé přesvědčily důkazy o ___. | The evidence “concerned moths”. | O můrách.
+= Volunteers counted stars inside a ___. | picture frame; frame | Dobrovolníci počítali hvězdy v ___. | “Inside a picture frame”. | V rámečku na obraz.
+= The most common objection was about ___. | safety | Nejčastější námitka se týkala ___. | “Was about safety”. | Bezpečnosti.
+= Helen says light should be even and pointed at the ___. | ground | Světlo má být rovnoměrné a mířit k ___. | “Aimed at the ground”. | K zemi.
+= The campaign asked for shields and bulbs of a ___ colour. | warmer; warm | Kampaň chtěla stínítka a ___ barvu žárovek. | “Bulbs of a warmer colour”. | Teplejší.
+= An unexpected supporter was the owner of a ___. | care home | Nečekaný podporovatel: majitelka ___. | “The owner of a care home”. | Domova pro seniory.
+= The worst sources were two sports grounds and a ___. | garden centre; garden center | Nejhorší byly dvě sportoviště a ___. | “A garden centre and two sports grounds”. | Zahradní centrum.
+w set out to | start with a plan to do something | I didn’t set out to do this. | chtít od začátku
+w crude | simple and not very exact | The method was crude. | hrubý
+w dim | make a light weaker | They dimmed the lights. | ztlumit
+ask: How dark is it where you live? Does it matter to you?
+
+# cae-l3-bread | C1 | C1 Advanced: exam practice | Listening Part 3: two years of translating | Poslech, část 3: dva roky překládání | Listen to the interview and choose A, B, C or D.
+before: You will hear an interview with Martin Kral, who translates novels.
+Interviewer/f1: Martin, your translation has just won a prize. I imagine that’s the reward for two years’ work.
+Martin/m1: It’s very pleasant, and I’d be lying if I said I hadn’t bought a new jacket. But the moment that mattered had already happened. The author rang me to say her mother had read it and recognised their kitchen. After that the prize was, well, extra.
+Interviewer/f1: How did you come to translation in the first place?
+Martin/m1: Not by the respectable route. I didn’t study literature. I was writing instructions for washing machines, three languages, very dull, and it taught me that a sentence nobody can follow is a broken sentence, however pretty it is. I still believe that.
+Interviewer/f1: People say a good translator should be invisible.
+Martin/m1: People who haven’t tried it. Every page has a choice on it, and the choice is mine. I’d rather readers knew that someone had been there. Not showing off. Just not pretending the book fell from the sky in English.
+Interviewer/f1: What’s hardest? The jokes?
+Martin/m1: Everyone expects jokes, and jokes are hard, but you’re allowed to replace one with another. What defeats me is politeness. Her characters insult each other by being formal, and English has thrown away the tool for that.
+Interviewer/f1: Do you work closely with the author?
+Martin/m1: Less than you’d think, and we’ve both learned that’s for the best. At the start I sent her forty questions a week. She answered generously and at length, and I found I was translating her explanations instead of her book.
+Interviewer/f1: And what about the programs that translate? Do they worry you?
+Martin/m1: For washing machines, I’d be worried. For novels, what worries me isn’t that they’ll do it well. It’s that a publisher will decide that nearly well will do.
+? 1. What does Martin value most about the book’s success? | the reaction of the author’s family | winning the prize | the money he earned | the reviews | Čeho si Martin cení nejvíc? | The author’s mother “recognised their kitchen”. | Maminka autorky v tom poznala jejich kuchyň.
+? 2. What did his earlier job teach him? | that writing must be clear | that literature needs study | that machines are interesting | that style matters most | Co ho naučila dřívější práce? | “A sentence nobody can follow is a broken sentence”. | Věta musí být srozumitelná.
+? 3. What is his view of the “invisible” translator? | Readers should be aware of the translator’s choices. | It is the ideal to aim for. | It is only possible with simple books. | Translators should show their skill off. | Co si myslí o neviditelném překladateli? | “I’d rather readers knew that someone had been there”. | Čtenář má vědět, že tam někdo byl.
+? 4. What does he find hardest to translate? | formality used as a weapon | jokes | names of food | long sentences | Co se mu překládá nejhůř? | Her characters “insult each other by being formal”. | Zdvořilost jako urážka.
+? 5. Why does he now ask the author fewer questions? | Her answers were leading him away from the text. | She stopped replying. | She was annoyed by them. | He knows her language better. | Proč se teď ptá méně? | He was “translating her explanations instead of her book”. | Překládal její vysvětlení místo knihy.
+? 6. What concerns him about translation programs? | that lower quality may be accepted | that they will soon be better than him | that authors will use them | that they cannot handle instructions | Co ho znepokojuje na překladačích? | A publisher may decide that “nearly well will do”. | Že bude stačit skoro dobře.
+w respectable | usual and approved | Not by the respectable route. | řádný
+w show off | try to be admired | He is not showing off. | předvádět se
+w at length | in a lot of detail | She answered at length. | obšírně
+ask: Do you notice who translated the books you read?
+
+# cae-l4-changes | C1 | C1 Advanced: exam practice | Listening Part 4: five people who changed something | Poslech, část 4: pět lidí a jedna změna | Two tasks: match each speaker with a reason and with a result.
+before: You will hear five people talking about changing a daily habit. Read both lists first. In each list, three sentences are extra.
+Speaker/f1: Speaker one. I didn’t give up my car for the planet. The garage quoted me more than the thing was worth. So now it’s the train, and what nobody warned me about is that I read again. Forty minutes each way, a book a week.
+Speaker/m1: Speaker two. My daughter, who’s nine, asked why I looked at my phone when she was talking. I had no answer. So it goes in a drawer at six. I’d love to report that we have wonderful conversations. Mostly I’ve discovered how long an evening is.
+Speaker/f1: Speaker three. The doctor used the word pressure twice, and I didn’t fancy the tablets. I walk before breakfast. The numbers have barely moved, if I’m honest, but I’ve stopped snapping at people in meetings.
+Speaker/m1: Speaker four. A friend at work was learning to cook and wouldn’t stop talking about it, and frankly I couldn’t bear her being better than me at anything. I’m now quite good. I’m also thirty pounds a week better off.
+Speaker/f1: Speaker five. I read one of those articles about getting up at five. I wanted to finish my thesis, and evenings weren’t working. I did finish it. I also fell asleep at my own party, and my friends have more or less stopped inviting me.
+choices: an unexpected bill | a remark from a child | medical advice | a sense of competition | an ambition to complete something | concern about the environment | an argument with a partner | a change of job
+> Task one, Speaker 1: why did they start? | 1 | Úkol 1, mluvčí 1: proč začali? | The garage wanted “more than the thing was worth”. | Oprava stála víc než auto.
+> Task one, Speaker 2: why did they start? | 2 | Úkol 1, mluvčí 2: proč začali? | “My daughter, who’s nine, asked why”. | Zeptala se ho dcera.
+> Task one, Speaker 3: why did they start? | 3 | Úkol 1, mluvčí 3: proč začali? | “The doctor used the word pressure twice”. | Lékař mluvil o tlaku.
+> Task one, Speaker 4: why did they start? | 4 | Úkol 1, mluvčí 4: proč začali? | He “couldn’t bear her being better” than him. | Nesnesl, že je v tom lepší.
+> Task one, Speaker 5: why did they start? | 5 | Úkol 1, mluvčí 5: proč začali? | “I wanted to finish my thesis”. | Chtěla dopsat diplomku.
+choices: rediscovering a pleasure | finding that time passes slowly | becoming calmer with others | saving money | a cost to their social life | sleeping much better | making new friends | losing weight
+> Task two, Speaker 1: what happened? | 1 | Úkol 2, mluvčí 1: co se stalo? | “I read again”. | Zase čte.
+> Task two, Speaker 2: what happened? | 2 | Úkol 2, mluvčí 2: co se stalo? | He discovered “how long an evening is”. | Zjistil, jak dlouhý je večer.
+> Task two, Speaker 3: what happened? | 3 | Úkol 2, mluvčí 3: co se stalo? | “I’ve stopped snapping at people”. | Už na lidi neštěká.
+> Task two, Speaker 4: what happened? | 4 | Úkol 2, mluvčí 4: co se stalo? | He is “thirty pounds a week better off”. | Ušetří třicet liber týdně.
+> Task two, Speaker 5: what happened? | 5 | Úkol 2, mluvčí 5: co se stalo? | Friends “have more or less stopped inviting me”. | Kamarádi ji přestali zvát.
+w quote | say how much something will cost | The garage quoted a high price. | nacenit
+w snap at | speak angrily and suddenly | I stopped snapping at people. | utrhnout se na
+w better off | having more money | I am better off now. | na tom lépe
+ask: Which small habit would you like to change?
