@@ -5517,6 +5517,351 @@ const ADD = {
    }
   ]
  },
+ "mv-able-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Modal verbs: be able to, could have",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "modal verbs: be able to, could have"
+  ],
+  "title": "Can, could or be able to?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I {haven’t been able to|haven’t could|can’t have} sleep this week."
+   },
+   {
+    "text": "In a year you’ll {be able to|can|could} speak well."
+   },
+   {
+    "text": "I’d like to {be able to|can|could} play the guitar."
+   },
+   {
+    "text": "The lift stopped, but we {managed to|could|can} get out."
+   },
+   {
+    "text": "My grandpa {could|can|was able} dance really well when he was young."
+   },
+   {
+    "text": "I looked everywhere, but I {couldn’t|can’t|didn’t can} find my keys."
+   }
+  ]
+ },
+ "mv-could-have-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Modal verbs: be able to, could have",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "modal verbs: be able to, could have"
+  ],
+  "title": "It could have been worse",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "You were lucky. You ___ yourself.",
+    "options": [
+     "could have hurt",
+     "can hurt",
+     "could hurted"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did you take a taxi? I ___ you.",
+    "options": [
+     "could have driven",
+     "can drive",
+     "could drove"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What shall we cook? We ___ pasta.",
+    "options": [
+     "could make",
+     "could have made",
+     "could to make"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We lost 3:2. It ___ worse.",
+    "options": [
+     "could have been",
+     "can be",
+     "could being"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The holiday was perfect. It ___ better.",
+    "options": [
+     "couldn’t have been",
+     "can’t be",
+     "couldn’t being"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m so hungry that I ___ a horse.",
+    "options": [
+     "could eat",
+     "could have eaten",
+     "could ate"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pr-time-end-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Prepositions: on time, in the end, arrive at, by",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "prepositions: on time, in the end, arrive at, by"
+  ],
+  "title": "On time, in time, in the end",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "The train left {on time|in time|at time}, at exactly 8:15."
+   },
+   {
+    "text": "We got there just {in time|on time|at time} to catch the last bus."
+   },
+   {
+    "text": "{At the end|In the end|On the end} of the film she goes home."
+   },
+   {
+    "text": "We looked at ten flats. {In the end|At the end|On the end} we took the first one."
+   },
+   {
+    "text": "At first I hated the job, but {in the end|at the end|to the end} I loved it."
+   },
+   {
+    "text": "We get our money at {the end|end|an end} of the month."
+   }
+  ]
+ },
+ "pr-arrive-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Prepositions: on time, in the end, arrive at, by",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "prepositions: on time, in the end, arrive at, by"
+  ],
+  "title": "Arrive at, get to, get home",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "We arrived ___ the airport at six.",
+    "options": [
+     "at",
+     "to",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They arrived ___ Prague yesterday.",
+    "options": [
+     "in",
+     "to",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What time did you get ___?",
+    "options": [
+     "home",
+     "to home",
+     "at home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She got ___ the car and drove away.",
+    "options": [
+     "into",
+     "to",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Welcome ___ Brno!",
+    "options": [
+     "to",
+     "in",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ve never been ___ Spain.",
+    "options": [
+     "to",
+     "at",
+     "into"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pr-by-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Prepositions: on time, in the end, arrive at, by",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "prepositions: on time, in the end, arrive at, by"
+  ],
+  "title": "By bike, on foot, by mistake",
+  "description": "Write by, on, in or with.",
+  "instructions": "Write by, on, in or with.",
+  "items": [
+   {
+    "text": "Sorry, I took your umbrella ___ mistake.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "You did that ___ purpose!",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "My sister goes to work ___ bike.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "We went there ___ my dad’s car.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "It’s not far. We can go ___ foot.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "The film is ___ a Czech director.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "She opened the box ___ a knife.",
+    "answer": [
+     "with"
+    ]
+   }
+  ]
+ },
+ "pn-own-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Possessives and pronouns",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "possessives and pronouns"
+  ],
+  "title": "My own room, on my own",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I want {my own|an own|the own} room."
+   },
+   {
+    "text": "She lives {on her own|by her own|on herself}."
+   },
+   {
+    "text": "Did you make this cake {by yourself|by your own|on yourself}?"
+   },
+   {
+    "text": "He cooks {his own|an own|own} dinner every day."
+   },
+   {
+    "text": "The children went home {by themselves|by their own|on themselves}."
+   },
+   {
+    "text": "A friend of {ours|us|our} works there."
+   }
+  ]
+ },
+ "pn-own-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "Possessives and pronouns",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "possessives and pronouns"
+  ],
+  "title": "Fix my own",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "She has an own car.",
+    "answer": [
+     "She has her own car.",
+     "She has a car of her own."
+    ]
+   },
+   {
+    "prompt": "I live by my own.",
+    "answer": [
+     "I live on my own.",
+     "I live by myself."
+    ]
+   },
+   {
+    "prompt": "He’s a friend of me.",
+    "answer": [
+     "He’s a friend of mine.",
+     "He's a friend of mine.",
+     "He is a friend of mine."
+    ]
+   },
+   {
+    "prompt": "We did it by ourself.",
+    "answer": [
+     "We did it by ourselves.",
+     "We did it ourselves.",
+     "We did it on our own."
+    ]
+   },
+   {
+    "prompt": "Do you have own room?",
+    "answer": [
+     "Do you have your own room?"
+    ]
+   }
+  ]
+ },
  "pcl-form-circle": {
   "type": "circle",
   "level": "C1",
