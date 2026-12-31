@@ -14563,6 +14563,665 @@ const ADD = {
    ]
   ],
   "ask": "Explain three false friends to a friend. Say what people think and what the word really means."
+ },
+ "b1x-l3-club": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Listening Part 3: the climbing club",
+  "description": "Complete the notes with one word or a number.",
+  "audio": "audio/b1x-l3-club.mp3",
+  "before": "You will hear Nina talking about her climbing club. Listen and complete the notes.",
+  "speakers": [
+   "Nina"
+  ],
+  "lines": [
+   [
+    "Nina",
+    "Hello everyone, and thanks for coming. My name is Nina and I run the climbing club."
+   ],
+   [
+    "Nina",
+    "We started four years ago with just six people, and now we have nearly forty."
+   ],
+   [
+    "Nina",
+    "We meet on Thursdays. It used to be Tuesdays, but the hall is busy then. We climb from half past six until eight."
+   ],
+   [
+    "Nina",
+    "You don’t need your own shoes, because we lend them to you. Please do bring a bottle of water."
+   ],
+   [
+    "Nina",
+    "The first lesson is free, and after that it’s five pounds a week."
+   ],
+   [
+    "Nina",
+    "In May we’re going on a trip to the Peak District. We’ll travel by minibus, and we’ll sleep in a farmhouse, not in tents this time."
+   ],
+   [
+    "Nina",
+    "If you want to join, don’t phone me, because I never hear it. Write to me at the sports centre instead."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Number of members now: nearly ___",
+    "type": "text",
+    "answer": [
+     "40",
+     "forty"
+    ]
+   },
+   {
+    "q": "The club meets on ___",
+    "type": "text",
+    "answer": [
+     "Thursdays",
+     "Thursday"
+    ]
+   },
+   {
+    "q": "You can borrow ___",
+    "type": "text",
+    "answer": [
+     "shoes",
+     "climbing shoes"
+    ]
+   },
+   {
+    "q": "Bring a bottle of ___",
+    "type": "text",
+    "answer": [
+     "water"
+    ]
+   },
+   {
+    "q": "After the first lesson it costs £___ a week",
+    "type": "text",
+    "answer": [
+     "5",
+     "five"
+    ]
+   },
+   {
+    "q": "On the May trip they sleep in a ___",
+    "type": "text",
+    "answer": [
+     "farmhouse",
+     "farm house"
+    ]
+   }
+  ],
+  "words": [
+   [
+    "run",
+    "organise and lead something",
+    "She runs the climbing club.",
+    "vést"
+   ],
+   [
+    "lend",
+    "give something for a short time",
+    "We lend them to you.",
+    "půjčit"
+   ],
+   [
+    "minibus",
+    "a small bus",
+    "We will travel by minibus.",
+    "mikrobus"
+   ]
+  ],
+  "ask": "Is there a club you would like to join? Why?"
+ },
+ "b1x-l4-baker": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Listening Part 4: the night baker",
+  "description": "An interview with a man who bakes at night.",
+  "audio": "audio/b1x-l4-baker.mp3",
+  "before": "You will hear an interview with a baker. Listen and choose the answer.",
+  "speakers": [
+   "Interviewer",
+   "Adam"
+  ],
+  "lines": [
+   [
+    "Interviewer",
+    "Tonight I’m talking to Adam, who bakes while the rest of us sleep. Adam, did you always want to be a baker?"
+   ],
+   [
+    "Adam",
+    "Not at all. I wanted to drive lorries. I only took the job in the bakery to pay for driving lessons."
+   ],
+   [
+    "Interviewer",
+    "So what happened?"
+   ],
+   [
+    "Adam",
+    "I got my licence, and then I found I didn’t want to leave. I liked seeing something ready at the end of each night."
+   ],
+   [
+    "Interviewer",
+    "What’s hardest? Getting up at one in the morning?"
+   ],
+   [
+    "Adam",
+    "People expect me to say that, but you get used to it. What I miss is eating dinner with my family."
+   ],
+   [
+    "Interviewer",
+    "Do you work alone?"
+   ],
+   [
+    "Adam",
+    "There are two of us. We hardly talk for the first hour. There’s too much to do."
+   ],
+   [
+    "Interviewer",
+    "And what would you tell someone who wants to try it?"
+   ],
+   [
+    "Adam",
+    "Come for one week before you decide. Reading about it won’t tell you anything."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What did Adam want to do at first?",
+    "options": [
+     "drive lorries",
+     "open a bakery",
+     "teach driving"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Adam first work in a bakery?",
+    "options": [
+     "He needed money for lessons.",
+     "He loved bread.",
+     "His family owned it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did he stay?",
+    "options": [
+     "He enjoyed seeing the result of his work.",
+     "He failed his driving test.",
+     "The pay was high."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is hardest for him?",
+    "options": [
+     "missing family meals",
+     "getting up early",
+     "working alone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happens in the first hour?",
+    "options": [
+     "They work almost in silence.",
+     "They plan the night together.",
+     "They eat."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is his advice?",
+    "options": [
+     "try it for a week",
+     "read about the job",
+     "learn to drive first"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "lorry",
+    "a big truck for carrying things",
+    "He drives a lorry.",
+    "náklaďák"
+   ],
+   [
+    "licence",
+    "a paper that says you are allowed to drive",
+    "I got my licence last year.",
+    "řidičák"
+   ],
+   [
+    "get used to",
+    "stop finding something strange",
+    "You get used to early mornings.",
+    "zvyknout si"
+   ]
+  ],
+  "ask": "Would you like to work at night? Why or why not?"
+ },
+ "mat-l2-year-off": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Listening Part 2: a year off",
+  "description": "Are the sentences true or false?",
+  "audio": "audio/mat-l2-year-off.mp3",
+  "before": "You will hear two friends talking. Decide if each sentence is true or false.",
+  "speakers": [
+   "Eva",
+   "Jakub"
+  ],
+  "lines": [
+   [
+    "Eva",
+    "So you’re not going to university in September?"
+   ],
+   [
+    "Jakub",
+    "Not yet. I’ve got a place, but they let me wait a year."
+   ],
+   [
+    "Eva",
+    "Lucky you. Are you going to travel?"
+   ],
+   [
+    "Jakub",
+    "Everyone asks that. I’d like to, but first I need money. I’ve found a job at a garden centre."
+   ],
+   [
+    "Eva",
+    "A garden centre? You can’t even keep a cactus alive."
+   ],
+   [
+    "Jakub",
+    "I’ll be at the till, so the plants are safe. It’s Monday to Friday."
+   ],
+   [
+    "Eva",
+    "And after that?"
+   ],
+   [
+    "Jakub",
+    "In spring I want to go to Portugal for two months. My cousin lives there, so I won’t pay for a room."
+   ],
+   [
+    "Eva",
+    "Do your parents mind?"
+   ],
+   [
+    "Jakub",
+    "My dad thought I’d forget how to study. Mum took her own year off, so she was on my side."
+   ],
+   [
+    "Eva",
+    "Maybe I should do the same."
+   ],
+   [
+    "Jakub",
+    "You love your course too much. You’d be bored in a week."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Jakub did not get into university.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He wants to earn money before travelling.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He knows a lot about plants.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He will work at weekends.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He will not have to pay for a room in Portugal.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "His father was worried at first.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "His mother was against the idea.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Eva is going to take a year off too.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "place",
+    "the right to study at a university",
+    "I’ve got a place.",
+    "místo na škole"
+   ],
+   [
+    "till",
+    "where you pay in a shop",
+    "He works at the till.",
+    "pokladna"
+   ],
+   [
+    "mind",
+    "feel unhappy about something",
+    "Do your parents mind?",
+    "vadit"
+   ]
+  ],
+  "ask": "Would you take a year off? What would you do?"
+ },
+ "mat-l3-library": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Listening Part 3: the library of things",
+  "description": "Answer with one, two or three words.",
+  "audio": "audio/mat-l3-library.mp3",
+  "before": "You will hear a radio report. Write short answers: three words at most.",
+  "speakers": [
+   "Reporter"
+  ],
+  "lines": [
+   [
+    "Reporter",
+    "Do you own a drill? Most people use one for about ten minutes a year."
+   ],
+   [
+    "Reporter",
+    "That’s why Helen Carter opened what she calls a library of things, in an empty shop on Bridge Street."
+   ],
+   [
+    "Reporter",
+    "Instead of books, you can borrow tools, tents and even a sewing machine."
+   ],
+   [
+    "Reporter",
+    "It costs twenty pounds a year to join. You can keep most things for one week."
+   ],
+   [
+    "Reporter",
+    "The most popular item surprised her. It isn’t the drill, it’s the carpet cleaner."
+   ],
+   [
+    "Reporter",
+    "Helen has five volunteers, and one of them, a retired electrician, checks everything that has a plug."
+   ],
+   [
+    "Reporter",
+    "The library is open on Wednesdays and Saturdays. Next, Helen hopes to start evening classes where people learn to repair their own things."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What is Helen’s place called?",
+    "type": "text",
+    "answer": [
+     "a library of things",
+     "library of things",
+     "the library of things"
+    ]
+   },
+   {
+    "q": "Which street is it on?",
+    "type": "text",
+    "answer": [
+     "Bridge Street",
+     "Bridge St",
+     "on Bridge Street"
+    ]
+   },
+   {
+    "q": "How much does it cost to join for a year?",
+    "type": "text",
+    "answer": [
+     "20 pounds",
+     "£20",
+     "twenty pounds",
+     "20"
+    ]
+   },
+   {
+    "q": "How long can you keep most things?",
+    "type": "text",
+    "answer": [
+     "one week",
+     "a week",
+     "1 week",
+     "for a week",
+     "for one week"
+    ]
+   },
+   {
+    "q": "What is borrowed most often?",
+    "type": "text",
+    "answer": [
+     "the carpet cleaner",
+     "carpet cleaner",
+     "a carpet cleaner"
+    ]
+   },
+   {
+    "q": "How many volunteers help?",
+    "type": "text",
+    "answer": [
+     "five",
+     "5"
+    ]
+   },
+   {
+    "q": "What job did one volunteer use to do?",
+    "type": "text",
+    "answer": [
+     "electrician",
+     "an electrician",
+     "a retired electrician"
+    ]
+   },
+   {
+    "q": "What does Helen want to start?",
+    "type": "text",
+    "answer": [
+     "evening classes",
+     "repair classes",
+     "classes"
+    ]
+   }
+  ],
+  "words": [
+   [
+    "drill",
+    "a tool that makes holes",
+    "Do you own a drill?",
+    "vrtačka"
+   ],
+   [
+    "volunteer",
+    "a person who helps without pay",
+    "Helen has five volunteers.",
+    "dobrovolník"
+   ],
+   [
+    "repair",
+    "make something work again",
+    "Learn to repair things.",
+    "opravit"
+   ]
+  ],
+  "ask": "What would you borrow from a library of things?"
+ },
+ "mat-l4-short": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Listening Part 4: four short recordings",
+  "description": "Choose A, B, C or D.",
+  "audio": "audio/mat-l4-short.mp3",
+  "before": "You will hear four short recordings. Choose one answer for each.",
+  "speakers": [
+   "Mum",
+   "Announcer",
+   "Girl",
+   "Boy",
+   "Assistant"
+  ],
+  "lines": [
+   [
+    "Mum",
+    "One. Hi, it’s Mum. The dentist moved you to Friday, same time. Don’t go today."
+   ],
+   [
+    "Announcer",
+    "Two. Because of work on the line, the seventeen forty to Brno leaves from platform five, not three. It is on time."
+   ],
+   [
+    "Girl",
+    "Three. Did you like the film?"
+   ],
+   [
+    "Boy",
+    "The acting was great, but I’d guessed the ending halfway through."
+   ],
+   [
+    "Assistant",
+    "Four. I can’t give you the money back without the receipt, but you can swap it for another size."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. When is the dentist appointment?",
+    "options": [
+     "Friday",
+     "today",
+     "Thursday",
+     "next week"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What has changed?",
+    "options": [
+     "the platform",
+     "the time",
+     "the destination",
+     "the price"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What was wrong with the film?",
+    "options": [
+     "It was easy to guess.",
+     "the actors",
+     "It was too long.",
+     "the sound"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What can the customer do?",
+    "options": [
+     "change the size",
+     "get a refund",
+     "get a discount",
+     "nothing"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "platform",
+    "the place where you get on a train",
+    "It leaves from platform five.",
+    "nástupiště"
+   ],
+   [
+    "receipt",
+    "the paper that shows you paid",
+    "Keep the receipt.",
+    "účtenka"
+   ],
+   [
+    "swap",
+    "change one thing for another",
+    "You can swap it.",
+    "vyměnit"
+   ]
+  ],
+  "ask": "Have you ever taken something back to a shop?"
  }
 };
 Object.assign(window.EXERCISES, ADD);
