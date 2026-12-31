@@ -72,15 +72,18 @@
     try { history.replaceState(null, '', location.pathname + '#road'); } catch (e) { /* the address stays */ }
     setTimeout(function () { box.scrollIntoView(); }, 0);
   }
+  /* The reminder offer (his words, 31 Dec 2026): offer the e-mail, and a free account to whoever has none. A first "no" is answered once with what they would miss,
+     with the same offer; after a second "no" this road never asks again. A signed-in teacher is not asked. */
+  function said(v) { var o = get('lf-road-no', {}) || {}; if (v === undefined) return +o[R.s] || 0; o[R.s] = v; try { localStorage.setItem('lf-road-no', JSON.stringify(o)); } catch (e) { /* no storage */ } return v; }
   function mailForm(s) {
-    var f = el('form', 'rdmail'), L = window.lfSync && window.lfSync.learner && window.lfSync.learner(), i = null, msg = el('p', 'rdtip'), b;
+    var w = el('div', 'rdmail'), f = el('form'), L = window.lfSync && window.lfSync.learner && window.lfSync.learner(), i = null, msg = el('p', 'rdtip'), b;
     msg.setAttribute('role', 'status');
-    var ok = function () { f.replaceChildren(both('p', 'rdok', 'You will get an e-mail on ' + sayDay(s.on)[0] + '.', 'E-mail ti přijde ' + sayDay(s.on)[1])); };
-    if (mailTok()) { ok(); return f; }
+    var ok = function () { w.replaceChildren(both('p', 'rdok', 'You will get an e-mail on ' + sayDay(s.on)[0] + '.', 'E-mail ti přijde ' + sayDay(s.on)[1])); if (!L) account(w, both('p', 'rdm', 'Do you want to find this road on your other devices too? Make a free account with Google.', 'Chceš cestu najít i na dalších zařízeních? Udělej si zdarma účet přes Google.')); };
+    if (mailTok()) { ok(); return w; }
     f.noValidate = true;
-    f.append(both('p', 'rdm', 'Do you want an e-mail when they open?', 'Chceš e-mail, až se otevřou?'));
+    f.append(said() ? both('p', 'rdm', 'You would miss the most important part of learning: spaced repetition. Practising again a few days later is what makes it stay.', 'Přijdeš tím o to nejdůležitější: opakování s odstupem. Teprve když si to za pár dní zopakuješ, zůstane ti to v hlavě.') : both('p', 'rdm', 'Do you want an e-mail reminder when they open?', 'Chceš připomenout e-mailem, až se otevřou?'));
     if (!L) { i = el('input'); i.type = 'email'; i.autocomplete = 'email'; i.maxLength = 120; i.placeholder = 'Your e-mail'; i.setAttribute('aria-label', 'Your e-mail'); f.append(i); }
-    b = both('button', 'rdgo', 'Send me the exercises', 'Pošlete mi cvičení'); b.type = 'submit';
+    b = both('button', 'rdgo', 'Remind me', 'Připomeňte mi to'); b.type = 'submit';
     f.append(b, both('p', 'rdfine', 'Two e-mails, then nothing more. You can stop them with one click.', 'Dva e-maily a pak už nic. Zrušit je můžeš jedním kliknutím.'), msg);
     f.onsubmit = function (e) {
       e.preventDefault(); var v = i ? i.value.trim() : '';
@@ -88,7 +91,12 @@
       b.disabled = true; msg.textContent = '';
       post('/road/mails', { topic: R.s, on: s.on, email: v || undefined }, L).then(function (j) { mailTok(j.t || 'yes'); ok(); }).catch(function (x) { b.disabled = false; msg.textContent = /fetch|network|load failed/i.test(x.message) ? 'No connection. Check your internet and try again.' : x.message; });
     };
-    return f;
+    w.append(f);
+    if (!L) account(w, both('p', 'rdm rdor', 'Or make a free account with Google. You pay nothing, and your road is kept on every device.', 'Nebo si udělej účet přes Google. Je zdarma a cestu najdeš na každém zařízení.'));
+    var no = both('button', 'rdno', 'No, thanks', 'Ne, díky'); no.type = 'button';
+    no.onclick = function () { said(said() + 1); paint(); var n = live.querySelector('.rdmail input, .rdmail .rdgo, .rdcard .rdalt'); if (n) n.focus({ preventScroll: true }); };
+    w.append(no);
+    return w;
   }
   /* another road that somebody without an account has started and not finished */
   function running() {
@@ -165,8 +173,9 @@
     else if (s.at === 'wait') {
       w = sayDay(s.on);
       c.append(s.p3 ? both('p', 'rdk', 'First repeat done', 'První opakování máš hotové') : both('p', 'rdk', 'Done for today', 'Pro dnešek hotovo'), both('h3', '', 'Come back on ' + w[0], 'Vrať se ' + w[1]), both('p', 'rdm', 'Two short exercises wait for you here. Repeating on a later day helps you remember.', 'Budou tu na tebe čekat dvě krátká cvičení. Když si to zopakuješ jindy, líp si to zapamatuješ.'));
-      if (!s.p3 && R.mail) c.append(mailForm(s));
-      var a = el('div', 'rdacct'); c.append(a); account(a, both('p', 'rdm', 'Do you want to find this road on your other devices too? Log in with Google. It is free.', 'Chceš cestu najít i na dalších zařízeních? Přihlas se přes Google. Je to zdarma.'));
+      var teacher = window.lfWho && window.lfWho.teacher(), offer = R.mail && !s.p3 && !teacher && (mailTok() || said() < 2);
+      if (offer) c.append(mailForm(s));
+      else if (!said()) { var a = el('div', 'rdacct'); c.append(a); account(a, both('p', 'rdm', 'Do you want to find this road on your other devices too? Log in with Google. It is free.', 'Chceš cestu najít i na dalších zařízeních? Přihlas se přes Google. Je to zdarma.')); }
       var l = el('a', 'rdalt', 'Choose another topic'); l.href = 'topics.html'; c.append(l);
     } else { w = sayDay(s.done); c.append(both('p', 'rdk', 'Finished on ' + w[0], 'Dokončeno ' + w[1]), both('h3', '', 'Topic completed', 'Téma máš hotové'), both('p', 'rdm', 'You have finished ' + R.t + ': ' + NUM11 + ' exercises and the explanation, on three different days.', 'Máš za sebou ' + NUM11 + ' cvičení i vysvětlení, ve třech různých dnech.'), button('Choose a new topic', 'topics.html')); }
     tip = el('p', 'rdtip'); tip.setAttribute('role', 'status'); c.append(tip);
@@ -174,7 +183,7 @@
   }
   /* the Google button, only for somebody who has no account (never a signed-in teacher) */
   function account(host, words) {
-    var go = function () { if (!window.lfSync || (window.lfWho && !window.lfWho.suggestAccount()) || window.lfSync.signedIn()) return; var m = el('div', ''); host.append(words, m); window.lfSync.mount(m); };
+    var go = function () { if (!window.lfSync || (window.lfWho && !window.lfWho.suggestAccount()) || window.lfSync.signedIn()) return; var w = el('div', 'rdacct'), m = el('div', ''), no = host.querySelector('.rdno'); w.append(m); host.insertBefore(words, no); host.insertBefore(w, no); window.lfSync.mount(m); };
     if (window.lfSync) go(); else document.addEventListener('lfsync-ready', go, { once: true });
   }
 
