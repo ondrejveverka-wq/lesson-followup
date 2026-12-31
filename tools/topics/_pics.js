@@ -95,4 +95,5 @@ const CZ = {
   'up-down': 'Na obrázku: Turn it up = zesil to. Turn it down = ztlum to.',
   'places': 'Na obrázku: před slovesem (Do práce vždycky chodím pěšky), za am, is, are (Mám pořád hlad), na konci (Plavu dvakrát týdně).',
 };
-module.exports = (name) => { if (!PICS[name] || !CZ[name]) throw new Error('no drawn picture ' + name); return `${PICS[name]()}<span class="lfcz" lang="cs">${CZ[name]}</span>`; };
+const MORE = require('./_pics2.js');
+module.exports = (name) => { const M = MORE[name], P = M ? M[0] : PICS[name], C = M ? 'Na obrázku: ' + M[1] : CZ[name]; if (!P || !C) throw new Error('no drawn picture ' + name); return `${P()}<span class="lfcz" lang="cs">${C}</span>`; };
