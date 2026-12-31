@@ -1,6 +1,6 @@
 module.exports = {
   name: 'Pronouns and possessives', cz: 'Zájmena a přivlastňování', grammar: true, section: 'Grammar',
-  ids: ['pron-gap', 'pron-quiz', 'poss-s-quiz', 'object-pronouns-quiz', 'hesheit-gap', 'reflexive-gap', 'reflexive-quiz', 'reflexive-match', 'this-that-quiz', 'this-that-sort'],
+  ids: ['pron-gap', 'pron-quiz', 'poss-s-quiz', 'object-pronouns-quiz', 'hesheit-gap', 'reflexive-gap', 'reflexive-quiz', 'reflexive-match', 'this-that-quiz', 'this-that-sort', 'pn-own-circle', 'pn-own-write'],
   also: ['family-possessive-s', 'keys-this-that'],
   intro: 'Pronouns are small words we use instead of a name: I, me, my, mine, myself. Which one you need depends on its job in the sentence: who does it (I), who receives it (me), whose it is (my, mine).',
   czIntro: 'Zájmena jsou malá slova, která používáme místo jména: I, me, my, mine, myself. Které potřebuješ, záleží na jeho úloze ve větě: kdo něco dělá (I), koho se to týká (me), čí to je (my, mine).',
@@ -35,6 +35,13 @@ ${tbl(['', 'Rule', 'Example'], [
 <h2>Myself, yourself, themselves</h2>${czs('Myself, yourself, themselves')}
 <p>Use them when the same person does it and receives it: He cut <b>himself</b> with a knife. They also mean “without help”: I painted the room <b>myself</b>. <b>By myself</b> = alone or without help.</p>${czs('Použij je, když člověk dělá něco sám sobě: He cut himself (řízl se). Znamenají také „sám, bez pomoci“: I painted the room myself. By myself = sám.')}
 <p>Many Czech verbs with “se” have no -self in English: we <b>meet</b>, I <b>feel</b> good, <b>relax</b>, <b>remember</b>, <b>concentrate</b>. When two people do it to one another, say <b>each other</b>: They love <b>each other</b>.</p>${czs('Mnoho českých sloves se „se“ nemá v angličtině nic: potkáme se = we meet, cítím se = I feel, soustřeď se = concentrate. Když jde o „navzájem“, řekni each other: They love each other.')}
+<h2>My own, on my own, by myself</h2>${czs('Vlastní, sám')}
+${tbl(['', 'Czech', 'Example'], [
+    ['my own', '<span lang="cs">můj vlastní</span>', 'I have <b>my own</b> room.'],
+    ['on my own', '<span lang="cs">sám</span>', 'I live <b>on my own</b>.'],
+    ['by myself', '<span lang="cs">sám</span>', 'I live <b>by myself</b>.'],
+  ])}
+<p>Own never comes after a or an: She has <b>her own</b> car, or a car <b>of her own</b>. <b>On my own</b> and <b>by myself</b> mean the same: alone, or without help.</p>${czs('Před own nikdy není a ani an: She has her own car, nebo a car of her own. On my own a by myself znamenají totéž: sám, bez pomoci.')}
 <h2>This, that, these, those</h2>${czs('This, that, these, those')}
 ${tbl(['', 'near', 'far'], [['one', '<b>this</b> cup', '<b>that</b> house'], ['more', '<b>these</b> cups', '<b>those</b> houses']])}
 <p>On the phone say <b>This</b> is Jana, not “I am Jana”. Introducing people: <b>This</b> is my wife, Petra.</p>${czs('Do telefonu řekni This is Jana (Tady Jana). Když někoho představuješ: This is my wife, Petra.')}`,
@@ -50,7 +57,7 @@ ${tbl(['', 'near', 'far'], [['one', '<b>this</b> cup', '<b>that</b> house'], ['m
     ['Do I say “the car of my dad”?', 'No, for people use ’s: my dad’s car. Of is for things: the colour of the car.', 'Říká se „the car of my dad“?', 'Ne, u lidí použij ’s: my dad’s car. Of je pro věci: the colour of the car.'],
     ['How do I say “se” in English?', 'Often not at all: učím se = I am learning, bojím se = I am afraid. Use -self only when you could say “sám sebe”: He looked at himself in the mirror.', 'Jak se anglicky řekne „se“?', 'Často vůbec nijak: učím se = I am learning, bojím se = I am afraid. -self použij, jen když by šlo říct „sám sebe“: He looked at himself in the mirror.'],
   ],
-  mistakes: ['Is very nice → It is very nice', 'This book is my → This book is mine', 'a friend of me → a friend of mine', 'the car of my brother → my brother’s car', 'We met us in Brno → We met in Brno', 'The cat lost it’s toy → The cat lost its toy', 'this shoes → these shoes'],
+  mistakes: ['Is very nice → It is very nice', 'This book is my → This book is mine', 'a friend of me → a friend of mine', 'the car of my brother → my brother’s car', 'We met us in Brno → We met in Brno', 'The cat lost it’s toy → The cat lost its toy', 'this shoes → these shoes', 'She has an own car → She has her own car'],
   links: ['Articles', 'Relative clauses', 'Present simple'],
   glyph: (Y) => `<circle cx="13" cy="14" r="3.600"/><path d="M7 26c0-4 3-6 6-6s6 2 6 6"/><path d="M22 18h7M26 15l3 3-3 3" stroke="${Y}"/>`,
   worksheet: { gapHead: 'Write one word.', rule: 'I (who) – me (whom) – my + noun – mine alone. One owner: my friend’s flat. More owners: my friends’ flat. Its = belonging to it, it’s = it is.',
