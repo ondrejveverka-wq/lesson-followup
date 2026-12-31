@@ -410,5 +410,77 @@
  "Clothes": {
   "file": "clothes-worksheet.png",
   "level": "A1 to A2"
+ },
+ "Adjectives and adverbs": {
+  "file": "adjectives-and-adverbs-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "All, every, whole, each, none": {
+  "file": "all-every-whole-each-none-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Requests, offers and invitations": {
+  "file": "requests-offers-and-invitations-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Short answers, so do I": {
+  "file": "short-answers-so-do-i-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Still, yet, already, even": {
+  "file": "still-yet-already-even-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Bored or boring": {
+  "file": "bored-or-boring-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Adjective order": {
+  "file": "adjective-order-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Dependent prepositions": {
+  "file": "dependent-prepositions-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "During, for, while, by, until": {
+  "file": "during-for-while-by-until-worksheet.png",
+  "level": "B1"
+ },
+ "The with names": {
+  "file": "the-with-names-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "To, for, so that": {
+  "file": "to-for-so-that-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Two nouns together": {
+  "file": "two-nouns-together-worksheet.png",
+  "level": "B1"
+ },
+ "Future continuous and future perfect": {
+  "file": "future-continuous-and-future-perfect-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Like, as, as if": {
+  "file": "like-as-as-if-worksheet.png",
+  "level": "B1"
+ },
+ "Past perfect continuous": {
+  "file": "past-perfect-continuous-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Quite, pretty, rather, fairly": {
+  "file": "quite-pretty-rather-fairly-worksheet.png",
+  "level": "B1"
+ },
+ "Worth doing, afraid to do": {
+  "file": "worth-doing-afraid-to-do-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Would rather and prefer": {
+  "file": "would-rather-and-prefer-worksheet.png",
+  "level": "B1 to B2"
  }
 }

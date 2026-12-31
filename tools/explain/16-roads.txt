@@ -216,6 +216,481 @@ pl-spelling-gap|3|There is t before the y, a consonant, so y changes to ies.|Př
 pl-spelling-gap|4|There is o before the y, a vowel, so just add -s.|Před y je samohláska o, stačí přidat -s.
 pl-spelling-gap|5|Child changes completely: children.|Child se mění celé: children.
 pl-spelling-gap|6|Oo changes to ee: tooth, teeth.|Oo se mění na ee: tooth, teeth.
+sa-short-gap|0|The question starts with do, so the answer ends with do.|Otázka začíná do, odpověď proto končí do.
+sa-short-gap|1|Can in the question, can’t in the answer.|V otázce je can, v odpovědi can’t.
+sa-short-gap|2|A question with did gets did back.|Na otázku s did odpověz did.
+sa-short-gap|3|Is in the question, isn’t in the answer.|V otázce je is, v odpovědi isn’t.
+sa-short-gap|4|Have you …? gets haven’t, without eaten.|Na Have you …? odpověz haven’t, slovo eaten vynech.
+sa-short-gap|5|Do stands for like fish, so you need not repeat it.|Do zastupuje like fish, nemusíš to opakovat.
+sa-short-gap|6|The children are they, so was changes to were.|The children jsou they, a proto were.
+sa-think-so-quiz|0|English says think so, where Czech says “myslím, že ano”.|České „myslím, že ano“ je anglicky I think so.
+sa-think-so-quiz|1|The negative of I hope so is I hope not.|Zápor od I hope so je I hope not.
+sa-think-so-quiz|2|With think the negative goes to the front: I don’t think so.|U think stojí zápor vepředu: I don’t think so.
+sa-think-so-quiz|3|I’m afraid so is a polite way to give bad news.|I’m afraid so je zdvořilý způsob, jak říct špatnou zprávu.
+sa-think-so-quiz|4|Hope goes with so: I hope so.|K hope patří so: I hope so.
+sa-think-so-quiz|5|The negative is I’m afraid not, with not at the end.|Zápor je I’m afraid not, not stojí na konci.
+sa-really-circle|0|Bought is the past simple, so the reaction uses did.|Bought je minulý čas, proto v reakci did.
+sa-really-circle|1|She lives turns into does she?|She lives se změní na does she?
+sa-really-circle|2|A negative sentence gets a negative reaction: aren’t you?|Na zápornou větu reaguj záporně: aren’t you?
+sa-really-circle|3|We’ve is we have, so the reaction is have you?|We’ve je we have, reakce je proto have you?
+sa-really-circle|4|Can’t in the sentence, can’t he? in the reaction.|Ve větě je can’t, v reakci can’t he?
+sa-really-circle|5|The lift is it, and was stays was.|The lift je it a was zůstane was.
+sa-lunch-dialogue|d0|Started is the past simple, so it is so did I.|Started je minulý čas, proto so did I.
+sa-lunch-dialogue|d1|I agree with a negative sentence: neither do I.|Souhlasím se zápornou větou: neither do I.
+sa-lunch-dialogue|d2|Are you …? gets I am. In a short yes you can’t use I’m.|Na Are you …? odpověz I am. V krátkém „ano“ nejde I’m.
+sa-lunch-dialogue|d3|Myslím, že ano = I think so.|Myslím, že ano = I think so.
+sa-lunch-dialogue|d4|I’m not gives neither am I.|Z I’m not je neither am I.
+av-choose-circle|0|How do you drive? Carefully. An adverb describes the verb.|Jak řídit? Opatrně. Příslovce popisuje sloveso.
+av-choose-circle|1|What driver? A careful one. An adjective describes the noun.|Jaká řidička? Opatrná. Přídavné jméno popisuje podstatné.
+av-choose-circle|2|After smell, look and feel use an adjective, although Czech says “dobře”.|Po smell, look a feel použij přídavné jméno, i když čeština říká „dobře“.
+av-choose-circle|3|The adverb of good is well.|Příslovce od good je well.
+av-choose-circle|4|After be use an adjective.|Po be použij přídavné jméno.
+av-choose-circle|5|How did they close it? Quietly.|Jak je zavřeli? Tiše.
+av-choose-circle|6|Look tells us what the flat is like, so use the adjective.|Look říká, jaký ten byt je, proto přídavné jméno.
+av-form-gap|0|Quick + ly.|Quick + ly.
+av-form-gap|1|Nervous + ly.|Nervous + ly.
+av-form-gap|2|The y at the end changes to i: easily.|Koncové y se mění na i: easily.
+av-form-gap|3|Good has its own adverb: well.|Good má vlastní příslovce: well.
+av-form-gap|4|Late stays the same. Lately means recently.|Late se nemění. Lately znamená v poslední době.
+av-form-gap|5|Fast stays the same, there is no “fastly”.|Fast se nemění, „fastly“ neexistuje.
+av-form-gap|6|Terrible loses its e: terribly.|Terrible ztratí e: terribly.
+av-hardly-quiz|0|Hardly means almost not.|Hardly znamená skoro ne.
+av-hardly-quiz|1|A lot, with effort = hard, without -ly.|Hodně, s námahou = hard, bez -ly.
+av-hardly-quiz|2|Can hardly = almost can’t.|Can hardly = sotva, skoro nemůžu.
+av-hardly-quiz|3|Lately = in the last days or weeks.|Lately = v poslední době.
+av-hardly-quiz|4|Hardly any = almost none. Almost would need no: almost no milk.|Hardly any = skoro žádné. S almost by muselo být no: almost no milk.
+av-hardly-quiz|5|Hardly ever = almost never.|Hardly ever = skoro nikdy.
+av-fix-write|0|Speaks is a verb, so you need the adverb well.|Speaks je sloveso, potřebuješ příslovce well.
+av-fix-write|1|After taste use an adjective, it says what the cake is like.|Po taste patří přídavné jméno, říká, jaký ten dort je.
+av-fix-write|2|Hardly means almost not. With a lot of effort is hard.|Hardly znamená sotva. S velkou námahou je hard.
+av-fix-write|3|Before another adjective (ill) use the adverb.|Před dalším přídavným jménem (ill) použij příslovce.
+av-fix-write|4|Fast is also the adverb.|Fast je zároveň příslovce.
+av-fix-write|5|After feel use an adjective.|Po feel použij přídavné jméno.
+ei-feel-circle|0|It is how I feel: -ed.|Je to to, jak se cítím: -ed.
+ei-feel-circle|1|It makes you feel tired, so it is tiring.|Unavuje tě to, proto tiring.
+ei-feel-circle|2|The instructions cause the feeling: -ing.|Návod ten pocit způsobuje: -ing.
+ei-feel-circle|3|You have the feeling: interested in.|Ten pocit máš ty: interested in.
+ei-feel-circle|4|We felt it, so -ed.|Cítili jsme to my, proto -ed.
+ei-feel-circle|5|The match gives us the feeling: -ing.|Zápas ten pocit vyvolává: -ing.
+ei-feel-circle|6|He feels it: frightened of.|Cítí to on: frightened of.
+ei-form-gap|0|The holiday causes the feeling.|Ten pocit způsobila dovolená.
+ei-form-gap|1|I had the feeling.|Ten pocit jsem měl já.
+ei-form-gap|2|The noise does it to you.|Dělá ti to ten hluk.
+ei-form-gap|3|She feels it, so excited about.|Cítí to ona, proto excited about.
+ei-form-gap|4|It is about your feeling.|Jde o tvůj pocit.
+ei-form-gap|5|The bath makes you relaxed.|Uvolňuje tě ta koupel.
+ei-form-gap|6|We had the feeling.|Ten pocit jsme měli my.
+ei-which-quiz|0|A boring person makes other people bored.|Boring člověk nudí ostatní.
+ei-which-quiz|1|Get + the feeling: get bored.|Get + pocit: get bored.
+ei-which-quiz|2|It’s + -ing says what the fact is like.|It’s + -ing říká, jaká ta skutečnost je.
+ei-which-quiz|3|I feel it: terrified of.|Cítím to já: terrified of.
+ei-which-quiz|4|He was confused, and his look showed it.|Byl zmatený a bylo to na něm vidět.
+ei-which-quiz|5|Waiting causes the feeling.|Ten pocit způsobuje čekání.
+ei-fix-write|0|Interesting in history would say other people find you interesting.|Interesting by znamenalo, že jsi zajímavý ty.
+ei-fix-write|1|A film can’t feel anything.|Film nic necítí.
+ei-fix-write|2|I’m boring means that I bore other people.|I’m boring znamená, že nudím ostatní.
+ei-fix-write|3|The trip gave us the feeling: -ing.|Ten pocit nám dal výlet: -ing.
+ei-fix-write|4|She was the one who felt it: tired.|Cítila to ona: tired.
+ae-all-every-circle|0|One noun without -s goes with every.|S jedním podstatným jménem bez -s jde every.
+ae-all-every-circle|1|More friends, and my: all my friends.|Přátel je víc a je tu my: all my friends.
+ae-all-every-circle|2|One complete thing: the whole pizza.|Jedna celá věc: the whole pizza.
+ae-all-every-circle|3|You can’t count money, so use all.|Peníze nejsou v angličtině počitatelné, proto all.
+ae-all-every-circle|4|How often? Every twenty minutes.|Jak často? Every twenty minutes.
+ae-all-every-circle|5|From morning to evening = all day.|Od rána do večera = all day.
+ae-all-every-circle|6|This summer, next summer, the one after: every summer.|Letos, příští rok i potom: every summer.
+ae-everybody-gap|0|All the people = everybody, with is.|Všichni = everybody, sloveso je is.
+ae-everybody-gap|1|All the things = everything.|Všechno = everything.
+ae-everybody-gap|2|The stands before it, and it is one thing: the whole book.|Před slovem je the a jde o jednu věc: the whole book.
+ae-everybody-gap|3|Ten euros for one ticket = each.|Deset eur za jeden = each.
+ae-everybody-gap|4|None of them = not one of them.|None of them = ani jeden z nich.
+ae-everybody-gap|5|How often? Every Sunday.|Jak často? Every Sunday.
+ae-everybody-gap|6|We were all … : all stands after were.|We were all …: all stojí za were.
+ae-verb-quiz|0|After every use the singular: has.|Po every je jednotné číslo: has.
+ae-verb-quiz|1|All the photos. Every would need every photo.|All the photos. S every by to bylo every photo.
+ae-verb-quiz|2|Everybody is many people, but the verb is singular.|Everybody je hodně lidí, ale sloveso je v jednotném čísle.
+ae-verb-quiz|3|Each looks at them one by one: has.|Each je bere po jednom: has.
+ae-verb-quiz|4|All night = one night, from start to end. Every night = night after night.|All night = jedna noc od začátku do konce. Every night = noc co noc.
+ae-verb-quiz|5|None can stand alone. No needs a noun: no people.|None může stát samo. K no patří podstatné jméno: no people.
+ae-fix-write|0|People is plural, so all people, or everybody likes.|People je množné číslo, proto all people, nebo everybody likes.
+ae-fix-write|1|Czech “jsou”, English is.|Česky „jsou“, anglicky is.
+ae-fix-write|2|All does not stand alone here. All the things = everything.|All tu nestojí samo. Všechny věci = everything.
+ae-fix-write|3|All day has no the. With the it is the whole day.|All day je bez the. S the je to the whole day.
+ae-fix-write|4|You can’t count milk, so use all the.|Mléko se nedá počítat, proto all the.
+rq-choose-circle|0|You want the other person to do it: could you.|Chceš, aby to udělal ten druhý: could you.
+rq-choose-circle|1|You want to get something: can I have.|Chceš něco dostat: can I have.
+rq-choose-circle|2|You offer it now. Do you like cake? asks if you like it in general.|Nabízíš ho teď. Do you like cake? se ptá, jestli ho má rád obecně.
+rq-choose-circle|3|Shall I …? offers to do something.|Shall I …? nabízí, že něco uděláš.
+rq-choose-circle|4|After would you like comes to + verb.|Po would you like patří to + sloveso.
+rq-choose-circle|5|After if I the verb has nothing in front of it.|Po if I je sloveso bez to.
+rq-choose-circle|6|I’d like = I would like, a polite “I want”.|I’d like = I would like, zdvořilé „chci“.
+rq-answer-quiz|0|Sure says you will do it. Yes, please accepts an offer.|Sure znamená, že to uděláš. Yes, please přijímá nabídku.
+rq-answer-quiz|1|Yes, please is the polite yes to an offer.|Yes, please je zdvořilé „ano“ na nabídku.
+rq-answer-quiz|2|I’d love to keeps its to.|I’d love to si nechává to.
+rq-answer-quiz|3|Do you mind asks if it is a problem. No = no problem.|Do you mind se ptá, jestli to vadí. No = nevadí.
+rq-answer-quiz|4|Of course gives permission.|Of course dává svolení.
+rq-answer-quiz|5|Thank the person for the offer.|Za nabídku poděkuj.
+rq-restaurant-dialogue|d0|An offer with like: would you like.|Nabídka s like: would you like.
+rq-restaurant-dialogue|d1|You ask to do something: could we or can we.|Žádáš o svolení: could we nebo can we.
+rq-restaurant-dialogue|d2|He offers to do it: can I.|Nabízí, že to udělá: can I.
+rq-restaurant-dialogue|d3|After could you the verb has no to. The waiter brings it.|Po could you je sloveso bez to. Číšník ho přinese.
+rq-restaurant-dialogue|d4|Would you like + to + verb.|Would you like + to + sloveso.
+rq-restaurant-dialogue|d5|We’d like is a polite order.|We’d like je zdvořilá objednávka.
+rq-restaurant-dialogue|d6|Do you mind if I …? = is it a problem?|Do you mind if I …? = vadilo by vám?
+rq-polite-write|0|I want sounds hard. I’d like is polite.|I want zní tvrdě. I’d like je zdvořilé.
+rq-polite-write|1|Could you turns an order into a request.|Could you udělá z příkazu prosbu.
+rq-polite-write|2|Can I have …? asks for a thing.|Can I have …? žádá o věc.
+rq-polite-write|3|Would you like is the polite offer.|Would you like je zdvořilá nabídka.
+rq-polite-write|4|An invitation: would you like to + verb.|Pozvání: would you like to + sloveso.
+sy-which-circle|0|It hasn’t stopped: still.|Ještě to neskončilo: still.
+sy-which-circle|1|In a question about something we wait for, yet goes at the end.|V otázce na něco, na co čekáme, stojí yet na konci.
+sy-which-circle|2|Sooner than you expect: already.|Dřív, než bys čekal: already.
+sy-which-circle|3|Not … yet = ještě ne, and we expect it.|Not … yet = ještě ne, ale čekáme ho.
+sy-which-circle|4|Has it stayed the same? Still.|Trvá to dál? Still.
+sy-which-circle|5|It is done, sooner than expected: already.|Už je hotovo, dřív než se čekalo: already.
+sy-which-circle|6|Still before hasn’t shows that you are not happy about it.|Still před hasn’t ukazuje, že tě to štve.
+sy-word-gap|0|Not even = ani.|Not even = ani.
+sy-word-gap|1|It has stopped: not … anymore.|Už to skončilo: not … anymore.
+sy-word-gap|2|Before haven’t only still fits.|Před haven’t patří jen still.
+sy-word-gap|3|At the end of a question: yet. Already is possible when you are surprised.|Na konci otázky yet. Already jde, když jsi překvapený.
+sy-word-gap|4|Even + colder = ještě zimnější.|Even + colder = ještě větší zima.
+sy-word-gap|5|Sooner than you expect: already.|Dřív, než bys čekal: already.
+sy-order-order|0|Yet goes to the end.|Yet patří na konec.
+sy-order-order|1|Already goes between has and left, or at the end.|Already patří mezi has a left, nebo na konec.
+sy-order-order|2|Still goes after are.|Still patří za are.
+sy-order-order|3|Even goes after didn’t.|Even patří za didn’t.
+sy-order-order|4|Anymore goes to the end.|Anymore patří na konec.
+sy-order-order|5|Still stands before doesn’t.|Still stojí před doesn’t.
+sy-uz-jeste-quiz|0|Ještě ne = not … yet.|Ještě ne = not … yet.
+sy-uz-jeste-quiz|1|Už ne = not … anymore. Not yet would mean “ještě ne”.|Už ne = not … anymore. Not yet by bylo „ještě ne“.
+sy-uz-jeste-quiz|2|Ještě (it goes on) = still.|Ještě (trvá to dál) = still.
+sy-uz-jeste-quiz|3|Už (it is done) = already.|Už (je to hotové) = already.
+sy-uz-jeste-quiz|4|Ani = not even.|Ani = not even.
+sy-uz-jeste-quiz|5|Before a whole sentence you need even if or even though, not only even.|Před celou větou musí být even if nebo even though, samotné even nestačí.
+dp-adj-circle|0|Good at + what you can do. Czech says “v”, English at.|Good at + co umíš. Česky „v“, anglicky at.
+dp-adj-circle|1|Married to, although Czech says “s”.|Married to, i když čeština říká „s“.
+dp-adj-circle|2|Pyšný na = proud of.|Pyšný na = proud of.
+dp-adj-circle|3|Famous for + the reason.|Famous for + důvod.
+dp-adj-circle|4|Připravený na = ready for.|Připravený na = ready for.
+dp-adj-circle|5|Worried about + the thing on your mind.|Worried about + to, co ti leží v hlavě.
+dp-adj-circle|6|Podobný = similar to.|Podobný = similar to.
+dp-verb-gap|0|Czech “na”, English for.|Česky „na“, anglicky for.
+dp-verb-gap|1|Depend on, never “depend of”.|Depend on, nikdy „depend of“.
+dp-verb-gap|2|Look for = hledat.|Look for = hledat.
+dp-verb-gap|3|Look after = take care of.|Look after = postarat se.
+dp-verb-gap|4|Apologise for + the mistake.|Apologise for + chyba.
+dp-verb-gap|5|Listen needs to before the thing you hear.|Po listen patří to a za ním to, co posloucháš.
+dp-verb-gap|6|Czech “za”, English on.|Česky „za“, anglicky on.
+dp-verb-gap|7|Believe in = you think it exists.|Believe in = myslíš si, že to existuje.
+dp-noun-quiz|0|Reason for, because Czech “důvod čeho” does not work here.|Reason for, i když čeština má „důvod čeho“.
+dp-noun-quiz|1|Answer to a question.|Odpověď na otázku = answer to.
+dp-noun-quiz|2|A photo of the people you can see in it.|A photo of + kdo je na fotce.
+dp-noun-quiz|3|A rise in, a fall in, an increase in.|A rise in, a fall in, an increase in.
+dp-noun-quiz|4|Damage to a thing.|Damage to + věc.
+dp-noun-quiz|5|Czech “na”, English to.|Česky „na“, anglicky to.
+dp-noun-quiz|6|Two things: the difference between A and B.|Dvě věci: the difference between A and B.
+dp-fix-write|0|Married to a person.|Married to + člověk.
+dp-fix-write|1|Depend on.|Depend on.
+dp-fix-write|2|Answer has no preposition. Reply has to.|Answer je bez předložky. Reply má to.
+dp-fix-write|3|Discuss has no preposition. Talk has about.|Discuss je bez předložky. Talk má about.
+dp-fix-write|4|Explain something to somebody.|Explain something to somebody.
+dp-fix-write|5|Good at, and after a preposition the verb has -ing.|Good at a po předložce sloveso s -ing.
+dw-choose-circle|0|The concert is a noun, so use during.|The concert je podstatné jméno, proto during.
+dw-choose-circle|1|How long? For three days.|Jak dlouho? For three days.
+dw-choose-circle|2|After while comes a person and a verb: I was.|Po while stojí osoba a sloveso: I was.
+dw-choose-circle|3|Our trip has no verb, so during.|Our trip nemá sloveso, proto during.
+dw-choose-circle|4|A length of time takes for.|Délka času má for.
+dw-choose-circle|5|You’re driving is a person and a verb: while.|You’re driving je osoba a sloveso: while.
+dw-by-until-quiz|0|Friday is the last possible day: by.|Pátek je poslední termín: by.
+dw-by-until-quiz|1|It stays open and stops at eight: until.|Je otevřený celou dobu a v osm skončí: until.
+dw-by-until-quiz|2|At six or earlier: by.|V šest nebo dřív: by.
+dw-by-until-quiz|3|The waiting goes on, then it stops: until.|Čekání trvá a pak skončí: until.
+dw-by-until-quiz|4|By the time = before we arrived.|By the time = než jsme dorazili.
+dw-by-until-quiz|5|Czech “až” with a negative verb = not … until.|České „až“ = not … until.
+dw-by-until-quiz|6|One finished action before a deadline: by.|Jedna hotová věc do termínu: by.
+dw-word-gap|0|How long? For a week.|Jak dlouho? For a week.
+dw-word-gap|1|That is the deadline, earlier is fine too.|Je to termín, dřív to jde taky.
+dw-word-gap|2|A person and a verb follow: I was dancing.|Následuje osoba a sloveso: I was dancing.
+dw-word-gap|3|It went on and then it ended.|Trvalo to a pak to skončilo.
+dw-word-gap|4|Dinner is a noun, and we say when it happened.|Dinner je podstatné jméno a říkáme, kdy to bylo.
+dw-word-gap|5|We sit there up to that moment. After until use the present.|Sedíme tam až do té chvíle. Po until je přítomný čas.
+dw-fix-write|0|How long? For.|Jak dlouho? For.
+dw-fix-write|1|We were is a person and a verb: while.|We were je osoba a sloveso: while.
+dw-fix-write|2|A deadline is by.|Termín je by.
+dw-fix-write|3|After until there is no will.|Po until nepatří will.
+dw-fix-write|4|The break is a noun: during.|The break je podstatné jméno: during.
+tn-the-circle|0|Most countries have no the.|Většina zemí je bez the.
+tn-the-circle|1|A plural country name has the.|Množné jméno země má the.
+tn-the-circle|2|Rivers always have the.|Řeky mají vždycky the.
+tn-the-circle|3|The United Kingdom: names with Kingdom, States or Republic have the.|The United Kingdom: názvy se slovy Kingdom, States a Republic mají the.
+tn-the-circle|4|One mountain has no the.|Jedna hora je bez the.
+tn-the-circle|5|A mountain range is plural: the Alps.|Pohoří je množné: the Alps.
+tn-the-circle|6|Names that start with Lake have no the.|Názvy, které začínají Lake, jsou bez the.
+tn-city-quiz|0|Charles is the name of a person, so there is no the.|Charles je jméno osoby, proto bez the.
+tn-city-quiz|1|The Eiffel Tower has the. Learn it as one name.|The Eiffel Tower má the. Nauč se to jako celek.
+tn-city-quiz|2|The name of a town + airport or station: no the.|Jméno města + airport nebo station: bez the.
+tn-city-quiz|3|Names with of have the. But: Leeds University.|Názvy s of mají the. Ale: Leeds University.
+tn-city-quiz|4|Hotels, cinemas and museums usually have the.|Hotely, kina a muzea mívají the.
+tn-city-quiz|5|Streets, squares and parks usually have no the.|Ulice, náměstí a parky jsou většinou bez the.
+tn-city-quiz|6|A title and a name go without the.|Titul se jménem je bez the.
+tn-trip-dialogue|d0|A normal country name: nothing.|Běžný název země: nic.
+tn-trip-dialogue|d1|Seas have the.|Moře mají the.
+tn-trip-dialogue|d2|The United States: plural and States.|The United States: množné číslo a States.
+tn-trip-dialogue|d3|Mountain ranges have the.|Pohoří mají the.
+tn-trip-dialogue|d4|Lake + name: nothing.|Lake + jméno: nic.
+tn-trip-dialogue|d5|Oceans have the.|Oceány mají the.
+tn-trip-dialogue|d6|Cities have no the.|Města jsou bez the.
+tn-fix-write|0|Poland is a normal country name.|Poland je běžný název země.
+tn-fix-write|1|Rivers have the.|Řeky mají the.
+tn-fix-write|2|A range of mountains has the.|Pohoří má the.
+tn-fix-write|3|Mr + name has no the.|Mr + jméno je bez the.
+tn-fix-write|4|Squares and streets usually have no the.|Náměstí a ulice jsou většinou bez the.
+tn-fix-write|5|A plural name of an organisation: the United Nations.|Množný název organizace: the United Nations.
+nn-choose-circle|0|A person has something: ’s.|Něco patří člověku: ’s.
+nn-choose-circle|1|A part of a thing: of.|Část věci: of.
+nn-choose-circle|2|What kind of driver? Two nouns together.|Jaký řidič? Dvě podstatná jména vedle sebe.
+nn-choose-circle|3|What kind of room? A hotel room.|Jaký pokoj? A hotel room.
+nn-choose-circle|4|Two parents, so the apostrophe goes after the s.|Rodiče jsou dva, proto apostrof až za s.
+nn-choose-circle|5|A thing, not a person: the name of.|Věc, ne člověk: the name of.
+nn-choose-circle|6|Time words take ’s: yesterday’s, today’s.|Časová slova mají ’s: yesterday’s, today’s.
+nn-kind-quiz|0|A coffee cup is only the cup, it can be empty.|A coffee cup je jen hrnek, může být prázdný.
+nn-kind-quiz|1|The first noun is normally singular: shoe.|První slovo bývá v jednotném čísle: shoe.
+nn-kind-quiz|2|The main thing comes last: it is a chair.|Hlavní věc je na konci: je to židle.
+nn-kind-quiz|3|Before the noun there is no -s: two-hour.|Před podstatným jménem není -s: two-hour.
+nn-kind-quiz|4|Horse racing is a kind of racing. The last word says what it is.|Horse racing je druh závodění. Poslední slovo říká, o co jde.
+nn-kind-quiz|5|Women has no -s, so add ’s.|Women nekončí na -s, přidej proto ’s.
+nn-make-write|0|Person + ’s + thing.|Osoba + ’s + věc.
+nn-make-write|1|What kind of ticket? A train ticket.|Jaká jízdenka? A train ticket.
+nn-make-write|2|Children has no -s, so ’s.|Children nekončí na -s, proto ’s.
+nn-make-write|3|Year without -s when it stands before the noun.|Před podstatným jménem je year bez -s.
+nn-make-write|4|Week without -s and with a hyphen.|Week je bez -s a se spojovníkem.
+nn-make-write|5|More friends: s, then the apostrophe.|Kamarádů je víc: nejdřív s, potom apostrof.
+nn-fix-write|0|A person has it: ’s.|Patří člověku: ’s.
+nn-fix-write|1|The main word goes last: they are keys.|Hlavní slovo patří na konec: jsou to klíče.
+nn-fix-write|2|Before the noun: five-day.|Před podstatným jménem: five-day.
+nn-fix-write|3|Children is already plural: children’s.|Children už je množné číslo: children’s.
+nn-fix-write|4|The main word goes last: teacher.|Hlavní slovo patří na konec: teacher.
+ao-build-order|0|What you think (beautiful) goes before the fact (old).|Názor (beautiful) stojí před faktem (old).
+ao-build-order|1|Size before colour.|Velikost před barvou.
+ao-build-order|2|Size before shape.|Velikost před tvarem.
+ao-build-order|3|Age, colour, material.|Stáří, barva, materiál.
+ao-build-order|4|Opinion, size, material.|Názor, velikost, materiál.
+ao-build-order|5|Opinion before origin.|Názor před původem.
+ao-which-circle|0|Opinion first: nice.|Nejdřív názor: nice.
+ao-which-circle|1|Length before colour.|Délka před barvou.
+ao-which-circle|2|Size before colour.|Velikost před barvou.
+ao-which-circle|3|Age before origin.|Stáří před původem.
+ao-which-circle|4|The material stands next to the noun.|Materiál stojí hned u podstatného jména.
+ao-which-circle|5|Two colours need and.|Mezi dvě barvy patří and.
+ao-which-circle|6|First, next and last go before the number.|First, next a last stojí před číslem.
+ao-look-quiz|0|After look use an adjective.|Po look patří přídavné jméno.
+ao-look-quiz|1|After smell use an adjective, too.|I po smell patří přídavné jméno.
+ao-look-quiz|2|Get + adjective = something is changing.|Get + přídavné jméno = něco se mění.
+ao-look-quiz|3|Sound + adjective. Interested would mean a feeling.|Sound + přídavné jméno. Interested by byl pocit.
+ao-look-quiz|4|Seem says what she is like.|Seem říká, jaká je.
+ao-look-quiz|5|Feel says what the thing is like.|Feel říká, jaká ta věc je.
+ao-fix-write|0|Opinion before colour.|Názor před barvou.
+ao-fix-write|1|Size first, material last.|Velikost první, materiál poslední.
+ao-fix-write|2|Opinion before age.|Názor před věkem.
+ao-fix-write|3|The adjectives go before the noun, without and.|Přídavná jména stojí před podstatným, bez and.
+ao-fix-write|4|Last goes before the number.|Last stojí před číslem.
+sp-why-quiz|0|Milk is a noun, so for.|Milk je podstatné jméno, proto for.
+sp-why-quiz|1|With a verb say to buy.|Se slovesem řekni to buy.
+sp-why-quiz|2|Why? To buy a car.|Proč? To buy a car.
+sp-why-quiz|3|A coffee is a noun: for.|A coffee je podstatné jméno: for.
+sp-why-quiz|4|Something to eat, something to drink, nothing to do.|Something to eat, something to drink, nothing to do.
+sp-why-quiz|5|Why are you calling? To ask.|Proč voláš? To ask.
+sp-word-gap|0|After it comes a person and a verb (he would): so that.|Následuje osoba a sloveso (he would): so that.
+sp-word-gap|1|To + verb.|To + sloveso.
+sp-word-gap|2|For + noun says what it is used for.|For + podstatné jméno říká, k čemu věc je.
+sp-word-gap|3|I wouldn’t is a person and a verb: so that.|I wouldn’t je osoba a sloveso: so that.
+sp-word-gap|4|The party is a noun.|The party je podstatné jméno.
+sp-word-gap|5|A new person does the second action: so that.|Druhou činnost dělá někdo jiný: so that.
+sp-fix-write|0|English never says for to.|For to se v angličtině neříká.
+sp-fix-write|1|Why? To + verb.|Proč? To + sloveso.
+sp-fix-write|2|Czech “aby” with a new person is so that.|„Aby“ s jinou osobou je so that.
+sp-fix-write|3|Work to do, something to eat.|Work to do, something to eat.
+sp-fix-write|4|A walk is a noun here: for a walk.|A walk je tu podstatné jméno: for a walk.
+fc-time-circle|0|At that moment the flight is in progress: will be + -ing.|V tu chvíli let probíhá: will be + -ing.
+fc-time-circle|1|Finished before midnight: will have gone.|Hotové před půlnocí: will have gone.
+fc-time-circle|2|Ten o’clock is in the middle of the work.|Deset hodin je uprostřed práce.
+fc-time-circle|3|By Sunday it is done.|Do neděle to bude hotové.
+fc-time-circle|4|A situation going on at that time.|Situace, která v tu dobu trvá.
+fc-time-circle|5|In May the ten years are complete.|V květnu se těch deset let naplní.
+fc-which-quiz|0|By then = before seven it is done.|By then = před sedmou to bude hotové.
+fc-which-quiz|1|At seven the dinner is going on.|V sedm večeře probíhá.
+fc-which-quiz|2|You see yourself in the middle of it.|Vidíš se uprostřed toho děje.
+fc-which-quiz|3|It starts before we get there: will have started.|Začne dřív, než tam dojdeme: will have started.
+fc-which-quiz|4|At that time she is on the way.|V tu dobu je na cestě.
+fc-which-quiz|5|You count finished things up to a future moment.|Počítáš hotové věci do určité chvíle v budoucnosti.
+fc-form-gap|0|By + a future time: will have + past participle.|By + čas v budoucnosti: will have + příčestí.
+fc-form-gap|1|In progress at noon: will be + -ing.|V poledne to probíhá: will be + -ing.
+fc-form-gap|2|It leaves first, we come later.|Nejdřív odjede vlak, my přijdeme později.
+fc-form-gap|3|At eight you are in the middle of it.|V osm jsi uprostřed toho.
+fc-form-gap|4|By the end = complete before that time.|By the end = hotové do té doby.
+fc-fix-write|0|Will be + -ing.|Will be + -ing.
+fc-fix-write|1|After will always have, never has.|Po will je vždycky have, nikdy has.
+fc-fix-write|2|A deadline is by, not until.|Termín je by, ne until.
+fc-fix-write|3|After by the time use the present, no will.|Po by the time je přítomný čas, bez will.
+fc-fix-write|4|Will be + sitting.|Will be + sitting.
+pc-why-circle|0|The work came before the dirty knees.|Práce byla před těmi špinavými koleny.
+pc-why-circle|1|We talk about the past, so had been.|Mluvíme o minulosti, proto had been.
+pc-why-circle|2|The waiting went on up to a moment in the past.|Čekání trvalo až do určité chvíle v minulosti.
+pc-why-circle|3|The crying came before, and you could see the result.|Plakal předtím a výsledek byl vidět.
+pc-why-circle|4|Ten years up to another past event.|Deset let až do jiné minulé události.
+pc-why-circle|5|First the driving, then “I was tired”.|Nejdřív řízení, pak „byl jsem unavený“.
+pc-compare-quiz|0|I’m tired is now, so have been + -ing.|I’m tired je teď, proto have been + -ing.
+pc-compare-quiz|1|Up to a moment in the past: had been + -ing.|Až do chvíle v minulosti: had been + -ing.
+pc-compare-quiz|2|At that very moment: was + -ing.|Přesně v tu chvíli: was + -ing.
+pc-compare-quiz|3|Know has no -ing form here.|Know tady nemá tvar s -ing.
+pc-compare-quiz|4|Before another past event: had you been + -ing.|Před jinou minulou událostí: had you been + -ing.
+pc-compare-quiz|5|The rain came before the wet grass, all in the past.|Déšť byl před mokrou trávou, všechno v minulosti.
+pc-form-gap|0|Had been + working.|Had been + working.
+pc-form-gap|1|The y stays: carrying.|Y zůstává: carrying.
+pc-form-gap|2|The e goes away: driving.|E zmizí: driving.
+pc-form-gap|3|Not goes after had.|Not patří za had.
+pc-form-gap|4|Question: had + person + been + -ing.|Otázka: had + osoba + been + -ing.
+pc-fix-write|0|In a question had comes before the person.|V otázce je had před osobou.
+pc-fix-write|1|Been + -ing.|Been + -ing.
+pc-fix-write|2|Have = own has no -ing form.|Have = vlastnit nemá tvar s -ing.
+pc-fix-write|3|He was tired is past, so had.|He was tired je minulost, proto had.
+pc-fix-write|4|Do not forget been.|Nezapomeň na been.
+wr-pattern-circle|0|Would rather + verb without to.|Would rather + sloveso bez to.
+wr-pattern-circle|1|Would prefer + to + verb.|Would prefer + to + sloveso.
+wr-pattern-circle|2|Czech “než”, but English prefer A to B.|Česky „než“, ale anglicky prefer A to B.
+wr-pattern-circle|3|With rather it is than.|U rather je than.
+wr-pattern-circle|4|The negative is would rather not + verb.|Zápor je would rather not + sloveso.
+wr-pattern-circle|5|Eat has no to, so rather.|Eat je bez to, proto rather.
+wr-pattern-circle|6|What you like in general: prefer + -ing.|Co máš rád obecně: prefer + -ing.
+wr-answer-quiz|0|One situation, one thing: I’d prefer + noun.|Jedna situace, jedna věc: I’d prefer + podstatné jméno.
+wr-answer-quiz|1|The polite no is I’d rather not.|Slušné ne je I’d rather not.
+wr-answer-quiz|2|Prefer doing A to doing B.|Prefer doing A to doing B.
+wr-answer-quiz|3|I’d rather you + past form, but the meaning is now.|I’d rather you + minulý tvar, ale význam je teď.
+wr-answer-quiz|4|Negative: I’d rather you didn’t.|Zápor: I’d rather you didn’t.
+wr-answer-quiz|5|In general and with a noun: prefer.|Obecně a s podstatným jménem: prefer.
+wr-form-gap|0|Another person after rather: past form.|Po rather je jiná osoba: minulý tvar.
+wr-form-gap|1|Rather + I + past form.|Rather + I + minulý tvar.
+wr-form-gap|2|Rather + she + didn’t.|Rather + she + didn’t.
+wr-form-gap|3|The same person does it: verb without to.|Dělá to stejná osoba: sloveso bez to.
+wr-form-gap|4|Would prefer + to + verb.|Would prefer + to + sloveso.
+wr-form-gap|5|Prefer to do one thing rather than do another.|Prefer to do jednu věc rather than do druhou.
+wr-fix-write|0|Rather has no to.|Rather je bez to.
+wr-fix-write|1|Prefer A to B.|Prefer A to B.
+wr-fix-write|2|Would prefer + to.|Would prefer + to.
+wr-fix-write|3|I’d rather you + past form.|I’d rather you + minulý tvar.
+wr-fix-write|4|Rather A than B.|Rather A than B.
+la-jako-circle|0|It is similar, but it is not a museum.|Podobá se, ale muzeum to není.
+la-jako-circle|1|That is her real job: as.|Je to její skutečná práce: as.
+la-jako-circle|2|Before this and that use like.|Před this a that je like.
+la-jako-circle|3|The same always goes with as.|The same se vždycky pojí s as.
+la-jako-circle|4|Similar to a person: like.|Podobný člověku: like.
+la-jako-circle|5|As usual is one fixed phrase.|As usual je ustálené spojení.
+la-real-quiz|0|He is not a teacher, he only sounds similar.|Učitel není, jen tak zní.
+la-real-quiz|1|You really were a waiter.|Opravdu jsi byl číšník.
+la-real-quiz|2|That was its job: as.|To byla jeho role: as.
+la-real-quiz|3|A whole sentence comes next: as if (or like).|Následuje celá věta: as if (nebo like).
+la-real-quiz|4|Examples: such as (or like).|Příklady: such as (nebo like).
+la-real-quiz|5|In the same way: as + person + verb.|Stejným způsobem: as + osoba + sloveso.
+la-word-gap|0|No place similar to home: like.|Žádné místo podobné domovu: like.
+la-word-gap|1|Her real job then: as.|Její skutečná práce: as.
+la-word-gap|2|A sentence follows: as if. Like is fine too.|Následuje věta: as if. Jde i like.
+la-word-gap|3|It will do the job of a vase.|Bude sloužit jako váza.
+la-word-gap|4|As I said. With say, like is possible too.|As I said. U say jde i like.
+la-word-gap|5|He isn’t the boss: as if + were.|Šéf není: as if + were.
+la-fix-write|0|Similar to a dream: like.|Podobné snu: like.
+la-fix-write|1|The same as.|The same as.
+la-fix-write|2|Czech “jak víš” is as you know.|České „jak víš“ je as you know.
+la-fix-write|3|Look like + person.|Look like + člověk.
+la-fix-write|4|Before a sentence: as if or like.|Před větou: as if nebo like.
+qp-place-circle|0|Quite goes before a.|Quite stojí před a.
+qp-place-circle|1|Pretty goes after a.|Pretty stojí za a.
+qp-place-circle|2|Quite a lot of is one phrase.|Quite a lot of je jeden celek.
+qp-place-circle|3|Quite goes before the verb like. Pretty can’t.|Quite je před slovesem like. Pretty tak nejde.
+qp-place-circle|4|Quite first, then an.|Nejdřív quite, pak an.
+qp-place-circle|5|Pretty = quite, before often.|Pretty = docela, před often.
+qp-meaning-quiz|0|Fairly is the weakest of the four words.|Fairly je z těch čtyř slov nejslabší.
+qp-meaning-quiz|1|With right, sure or true, quite means completely.|U right, sure nebo true znamená quite úplně.
+qp-meaning-quiz|2|With a normal adjective, quite is in the middle.|U běžného přídavného jména je quite uprostřed.
+qp-meaning-quiz|3|Not quite = not completely.|Not quite = ne úplně.
+qp-meaning-quiz|4|Rather often goes with things we don’t like.|Rather často patří k věcem, které se nám nelíbí.
+qp-meaning-quiz|5|Rather + a positive word shows surprise.|Rather + kladné slovo ukazuje překvapení.
+qp-small-gap|0|Quite + a + adjective.|Quite + a + přídavné jméno.
+qp-small-gap|1|Quite a + noun.|Quite a + podstatné jméno.
+qp-small-gap|2|A comes before pretty.|A je před pretty.
+qp-small-gap|3|Old starts with a vowel sound: an.|Old začíná samohláskou: an.
+qp-small-gap|4|Quite a lot.|Quite a lot.
+qp-small-gap|5|Not quite = not completely.|Not quite = ne úplně.
+qp-fix-write|0|Quite before a.|Quite před a.
+qp-fix-write|1|Pretty after a.|Pretty za a.
+qp-fix-write|2|Quite before the verb.|Quite před sloveso.
+qp-fix-write|3|Quite a + noun.|Quite a + podstatné jméno.
+qp-fix-write|4|Quite a lot of.|Quite a lot of.
+wa-worth-circle|0|Worth + -ing.|Worth + -ing.
+wa-worth-circle|1|No point in + -ing.|No point in + -ing.
+wa-worth-circle|2|It’s no use + -ing.|It’s no use + -ing.
+wa-worth-circle|3|No point in, but the point of.|No point in, ale the point of.
+wa-worth-circle|4|Have trouble + -ing.|Have trouble + -ing.
+wa-worth-circle|5|Spend time + -ing.|Spend time + -ing.
+wa-worth-circle|6|Busy + -ing.|Busy + -ing.
+wa-adj-quiz|0|Something bad could happen: afraid of + -ing.|Mohlo by se stát něco zlého: afraid of + -ing.
+wa-adj-quiz|1|You don’t do it because of fear: afraid to + verb.|Ze strachu to neuděláš: afraid to + sloveso.
+wa-adj-quiz|2|Would you like to do it? Interested in + -ing.|Chtěl bys to dělat? Interested in + -ing.
+wa-adj-quiz|3|Sorry about something you did: sorry for + -ing.|Omluva za něco, co jsi udělal: sorry for + -ing.
+wa-adj-quiz|4|Sorry to hear = I feel bad about your news.|Sorry to hear = je mi to líto.
+wa-adj-quiz|5|Czech “od vás”, English of you.|Česky „od vás“, anglicky of you.
+wa-adj-quiz|6|No it at the end.|Na konci není it.
+wa-see-quiz|0|You saw all of it: see somebody do.|Viděl jsi to celé: see somebody do.
+wa-see-quiz|1|You heard a part in the middle: hear somebody doing.|Slyšela jsi kousek uprostřed: hear somebody doing.
+wa-see-quiz|2|After smell it is always -ing.|Po smell je vždycky -ing.
+wa-see-quiz|3|Watch somebody do, no to.|Watch somebody do, bez to.
+wa-see-quiz|4|It was standing there when you looked.|Stál tam, když ses podíval.
+wa-see-quiz|5|The first, the last, the only one + to.|The first, the last, the only one + to.
+wa-fix-write|0|Worth + -ing.|Worth + -ing.
+wa-fix-write|1|No point in + -ing.|No point in + -ing.
+wa-fix-write|2|Spend time + -ing.|Spend time + -ing.
+wa-fix-write|3|See somebody do, no to.|See somebody do, bez to.
+wa-fix-write|4|She is already there, so no her.|She už ve větě je, proto bez her.
+mv-able-circle|0|Can has no form after have: use been able to.|Can nemá tvar po have: been able to.
+mv-able-circle|1|After will use be able to, never can.|Po will je be able to, nikdy can.
+mv-able-circle|2|After to use be able to.|Po to je be able to.
+mv-able-circle|3|It worked this one time: managed to or were able to.|Povedlo se to jednou, v jedné situaci: managed to nebo were able to.
+mv-able-circle|4|A general ability in the past: could.|Obecná schopnost v minulosti: could.
+mv-able-circle|5|The negative couldn’t is always fine in the past.|Zápor couldn’t jde v minulosti vždycky.
+mv-could-have-quiz|0|It was possible, but it didn’t happen: could have + past participle.|Mohlo se to stát, ale nestalo: could have + příčestí.
+mv-could-have-quiz|1|The chance is in the past and it is gone.|Ta možnost je v minulosti a je pryč.
+mv-could-have-quiz|2|A suggestion for now: could + verb.|Návrh pro teď: could + sloveso.
+mv-could-have-quiz|3|A past match, so could have been.|Zápas už byl, proto could have been.
+mv-could-have-quiz|4|Not possible in the past: couldn’t have + past participle.|V minulosti to nebylo možné: couldn’t have + příčestí.
+mv-could-have-quiz|5|Not real, but about now: could + verb.|Není to doopravdy, ale mluvíš o teď: could + sloveso.
+pr-time-end-circle|0|On time = at the planned time.|On time = přesně podle plánu.
+pr-time-end-circle|1|In time = early enough to do something.|In time = dost brzy na to, abys něco stihl.
+pr-time-end-circle|2|At the end of + a thing.|At the end of + věc.
+pr-time-end-circle|3|In the end = finally, after all of that.|In the end = nakonec, po tom všem.
+pr-time-end-circle|4|At first and in the end belong together.|At first a in the end patří k sobě.
+pr-time-end-circle|5|At the end of the month, always with the.|At the end of the month, vždycky s the.
+pr-arrive-quiz|0|Arrive at a building or a place like an airport. Never arrive to.|Arrive at + budova nebo místo jako letiště. Nikdy arrive to.
+pr-arrive-quiz|1|Arrive in a city or a country.|Arrive in + město nebo země.
+pr-arrive-quiz|2|Get home, go home, come home: no preposition.|Get home, go home, come home: bez předložky.
+pr-arrive-quiz|3|Go inside something: into.|Dovnitř: into.
+pr-arrive-quiz|4|Czech “v”, English welcome to.|Česky „v“, anglicky welcome to.
+pr-arrive-quiz|5|Have you been to + place = visited it.|Been to + místo = navštívil jsi ho.
+pr-by-gap|0|By mistake, by accident, by chance.|By mistake, by accident, by chance.
+pr-by-gap|1|On purpose is the opposite of by accident.|On purpose je opak by accident.
+pr-by-gap|2|By + bike, car, bus, with no article.|By + bike, car, bus, bez členu.
+pr-by-gap|3|By car, but in my dad’s car.|By car, ale in my dad’s car.
+pr-by-gap|4|On foot = walking.|On foot = pěšky.
+pr-by-gap|5|Who made it? By.|Kdo to udělal? By.
+pr-by-gap|6|A tool: with.|Nástroj: with.
+pn-own-circle|0|Own always needs my, your, his…|Před own je vždycky my, your, his…
+pn-own-circle|1|On her own or by herself = alone.|On her own nebo by herself = sama.
+pn-own-circle|2|By yourself = nobody helped.|By yourself = nikdo ti nepomáhal.
+pn-own-circle|3|His own dinner: he cooks it, nobody else.|His own dinner: vaří ji on, nikdo jiný.
+pn-own-circle|4|By themselves or on their own.|By themselves nebo on their own.
+pn-own-circle|5|A friend of + mine, yours, ours.|A friend of + mine, yours, ours.
+pn-own-write|0|Not an own, but her own.|Ne an own, ale her own.
+pn-own-write|1|On my own, but by myself.|On my own, ale by myself.
+pn-own-write|2|A friend of mine.|A friend of mine.
+pn-own-write|3|We = more people: ourselves.|We = víc lidí: ourselves.
+pn-own-write|4|Own needs your.|K own patří your.
 pcl-form-circle|0|Not stands before the -ing form. Don’t cannot start this clause.|Not stojí před tvarem na -ing. Don’t na začátku být nemůže.
 pcl-form-circle|1|One thing happened before the other, and we did both: having + past participle.|Jedna věc se stala dřív než druhá a obě jsme udělali my: having + příčestí minulé.
 pcl-form-circle|2|A letter doesn’t write. Somebody wrote it, so the meaning is passive.|Dopis nepíše, někdo ho napsal. Význam je trpný.

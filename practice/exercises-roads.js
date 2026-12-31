@@ -1748,6 +1748,4120 @@ const ADD = {
    }
   ]
  },
+ "sa-short-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Short answers",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short answers"
+  ],
+  "title": "Yes, I do. No, she can’t.",
+  "description": "Finish the short answer with one word.",
+  "instructions": "Finish the short answer with one word.",
+  "items": [
+   {
+    "text": "“Do you live near here?” “Yes, I ___.”",
+    "answer": [
+     "do"
+    ]
+   },
+   {
+    "text": "“Can Eva drive?” “No, she ___.”",
+    "answer": [
+     "can’t",
+     "can't",
+     "cannot"
+    ]
+   },
+   {
+    "text": "“Did they win?” “Yes, they ___!”",
+    "answer": [
+     "did"
+    ]
+   },
+   {
+    "text": "“Is it still raining?” “No, it ___.”",
+    "answer": [
+     "isn’t",
+     "isn't",
+     "is not"
+    ]
+   },
+   {
+    "text": "“Have you eaten yet?” “No, I ___.”",
+    "answer": [
+     "haven’t",
+     "haven't",
+     "have not"
+    ]
+   },
+   {
+    "text": "My brother doesn’t like fish, but I ___.",
+    "answer": [
+     "do"
+    ]
+   },
+   {
+    "text": "I wasn’t tired, but the children ___.",
+    "answer": [
+     "were"
+    ]
+   }
+  ]
+ },
+ "sa-think-so-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Short answers",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short answers"
+  ],
+  "title": "I think so, I hope not",
+  "description": "Choose the best answer.",
+  "instructions": "Choose the best answer.",
+  "items": [
+   {
+    "q": "Is the shop open on Sunday?",
+    "options": [
+     "I think so.",
+     "I think it.",
+     "I think yes it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Are we going to miss the train?",
+    "options": [
+     "I hope not.",
+     "I don’t hope so.",
+     "I hope no."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is Petr coming tonight?",
+    "options": [
+     "I don’t think so.",
+     "I think no.",
+     "I don’t think it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is the flight cancelled?",
+    "options": [
+     "I’m afraid so.",
+     "I’m afraid yes.",
+     "I’m afraid of it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Will it be sunny for the wedding?",
+    "options": [
+     "I hope so.",
+     "I hope it.",
+     "I hope yes."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Do you have a table for two tonight?",
+    "options": [
+     "I’m afraid not.",
+     "I’m not afraid so.",
+     "I’m afraid no."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "sa-really-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Short answers",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short answers"
+  ],
+  "title": "Oh, did you? Show interest",
+  "description": "Tap the reaction that fits.",
+  "instructions": "Tap the reaction that fits.",
+  "items": [
+   {
+    "text": "“I bought a boat.” “{Did you|Do you|Have you}? Where will you keep it?”"
+   },
+   {
+    "text": "“My sister lives in Iceland.” “{Does she|Is she|Did she}? That’s far!”"
+   },
+   {
+    "text": "“I’m not hungry.” “{Aren’t you|Don’t you|Didn’t you}? You haven’t eaten all day.”"
+   },
+   {
+    "text": "“We’ve sold the house.” “{Have you|Did you have|Do you}? Congratulations!”"
+   },
+   {
+    "text": "“Tom can’t swim.” “{Can’t he|Doesn’t he|Isn’t he}? I didn’t know that.”"
+   },
+   {
+    "text": "“The lift was broken again.” “{Was it|Is it|Did it}? Poor you!”"
+   }
+  ]
+ },
+ "sa-lunch-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Short answers",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short answers"
+  ],
+  "title": "Two new colleagues at lunch",
+  "description": "Write the missing word.",
+  "instructions": "Write the missing word.",
+  "lines": [
+   [
+    "Ivana",
+    "I started here on Monday."
+   ],
+   [
+    "Marek",
+    "Really? So {did} I!"
+   ],
+   [
+    "Ivana",
+    "I don’t know anybody yet."
+   ],
+   [
+    "Marek",
+    "{Neither|Nor} do I. Are you in the sales team?"
+   ],
+   [
+    "Ivana",
+    "Yes, I {am}. And you?"
+   ],
+   [
+    "Marek",
+    "I’m in IT. Is the coffee machine free?"
+   ],
+   [
+    "Ivana",
+    "I think {so}. Shall we go?"
+   ],
+   [
+    "Marek",
+    "Good idea. I’m not very good before my first coffee."
+   ],
+   [
+    "Ivana",
+    "Neither {am} I!"
+   ]
+  ]
+ },
+ "av-choose-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Adjectives and adverbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjectives and adverbs"
+  ],
+  "title": "Careful or carefully?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "Please drive {carefully|careful}. The road is icy."
+   },
+   {
+    "text": "She’s a very {careful|carefully} driver."
+   },
+   {
+    "text": "The soup smells {good|well}."
+   },
+   {
+    "text": "He sings really {well|good}."
+   },
+   {
+    "text": "The children are very {quiet|quietly} today."
+   },
+   {
+    "text": "They closed the door {quietly|quiet}."
+   },
+   {
+    "text": "Your new flat looks {beautiful|beautifully}."
+   }
+  ]
+ },
+ "av-form-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Adjectives and adverbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjectives and adverbs"
+  ],
+  "title": "Make the adverb",
+  "description": "Change the word in brackets into an adverb.",
+  "instructions": "Change the word in brackets into an adverb.",
+  "items": [
+   {
+    "text": "She answered the question very ___. (quick)",
+    "answer": [
+     "quickly"
+    ]
+   },
+   {
+    "text": "He opened the letter ___. (nervous)",
+    "answer": [
+     "nervously"
+    ]
+   },
+   {
+    "text": "We found the hotel ___. (easy)",
+    "answer": [
+     "easily"
+    ]
+   },
+   {
+    "text": "You speak English very ___. (good)",
+    "answer": [
+     "well"
+    ]
+   },
+   {
+    "text": "I got up ___ and missed the bus. (late)",
+    "answer": [
+     "late"
+    ]
+   },
+   {
+    "text": "My brother can run very ___. (fast)",
+    "answer": [
+     "fast"
+    ]
+   },
+   {
+    "text": "The team played ___ and lost 5:0. (terrible)",
+    "answer": [
+     "terribly"
+    ]
+   }
+  ]
+ },
+ "av-hardly-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Adjectives and adverbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjectives and adverbs"
+  ],
+  "title": "She works hard. She hardly works.",
+  "description": "Choose the right meaning or word.",
+  "instructions": "Choose the right meaning or word.",
+  "items": [
+   {
+    "q": "She hardly works. What does it mean?",
+    "options": [
+     "She does almost nothing.",
+     "She works a lot.",
+     "Her work is difficult."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You’ve worked ___ this week. Take a day off!",
+    "options": [
+     "hard",
+     "hardly",
+     "heavy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s so dark that I can ___ see you.",
+    "options": [
+     "hardly",
+     "hard",
+     "badly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Have you seen any good films ___?",
+    "options": [
+     "lately",
+     "late",
+     "later"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There’s ___ any milk left.",
+    "options": [
+     "hardly",
+     "hard",
+     "almost"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My grandparents ___ ever eat out.",
+    "options": [
+     "hardly",
+     "hard",
+     "nearly"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "av-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Adjectives and adverbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjectives and adverbs"
+  ],
+  "title": "Fix the adverb",
+  "description": "One word is wrong. Write the whole sentence correctly.",
+  "instructions": "One word is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "He speaks English very good.",
+    "answer": [
+     "He speaks English very well."
+    ]
+   },
+   {
+    "prompt": "This cake tastes wonderfully.",
+    "answer": [
+     "This cake tastes wonderful."
+    ]
+   },
+   {
+    "prompt": "I worked hardly all day.",
+    "answer": [
+     "I worked hard all day."
+    ]
+   },
+   {
+    "prompt": "She was serious ill last year.",
+    "answer": [
+     "She was seriously ill last year."
+    ]
+   },
+   {
+    "prompt": "You drive too fastly.",
+    "answer": [
+     "You drive too fast."
+    ]
+   },
+   {
+    "prompt": "I feel sadly today.",
+    "answer": [
+     "I feel sad today."
+    ]
+   }
+  ]
+ },
+ "ei-feel-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Bored or boring",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "bored or boring"
+  ],
+  "title": "Tired or tiring?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "I’m so {tired|tiring}. I need to sit down."
+   },
+   {
+    "text": "Looking after three small children is {tiring|tired}."
+   },
+   {
+    "text": "The instructions were {confusing|confused}. Nobody understood them."
+   },
+   {
+    "text": "Are you {interested|interesting} in old cars?"
+   },
+   {
+    "text": "We were {disappointed|disappointing} with the food."
+   },
+   {
+    "text": "What an {exciting|excited} match!"
+   },
+   {
+    "text": "My son is {frightened|frightening} of big dogs."
+   }
+  ]
+ },
+ "ei-form-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Bored or boring",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "bored or boring"
+  ],
+  "title": "Write -ed or -ing",
+  "description": "Change the word in brackets. Use -ed or -ing.",
+  "instructions": "Change the word in brackets. Use -ed or -ing.",
+  "items": [
+   {
+    "text": "It rained all week. The holiday was ___. (disappoint)",
+    "answer": [
+     "disappointing"
+    ]
+   },
+   {
+    "text": "I was ___ when I saw the bill. (shock)",
+    "answer": [
+     "shocked"
+    ]
+   },
+   {
+    "text": "That noise is really ___. (annoy)",
+    "answer": [
+     "annoying"
+    ]
+   },
+   {
+    "text": "She’s ___ about her new job. (excite)",
+    "answer": [
+     "excited"
+    ]
+   },
+   {
+    "text": "Don’t be ___. Everybody makes mistakes. (embarrass)",
+    "answer": [
+     "embarrassed"
+    ]
+   },
+   {
+    "text": "A hot bath is very ___. (relax)",
+    "answer": [
+     "relaxing"
+    ]
+   },
+   {
+    "text": "We were ___ that the museum was free. (surprise)",
+    "answer": [
+     "surprised"
+    ]
+   }
+  ]
+ },
+ "ei-which-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Bored or boring",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "bored or boring"
+  ],
+  "title": "Is he bored or boring?",
+  "description": "Choose the right word or meaning.",
+  "instructions": "Choose the right word or meaning.",
+  "items": [
+   {
+    "q": "“My uncle is boring.” What is the problem?",
+    "options": [
+     "He talks and we fall asleep.",
+     "He has nothing to do.",
+     "He is tired."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Kids get ___ on long car trips.",
+    "options": [
+     "bored",
+     "boring",
+     "bore"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s ___ that he forgot his own birthday.",
+    "options": [
+     "surprising",
+     "surprised",
+     "surprise of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m ___ of the dark, I admit it.",
+    "options": [
+     "terrified",
+     "terrifying",
+     "terrify"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He gave me a ___ look and asked me to repeat it.",
+    "options": [
+     "confused",
+     "confusing",
+     "confuse"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Nothing is more ___ than waiting on the phone.",
+    "options": [
+     "annoying",
+     "annoyed",
+     "annoy"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ei-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Bored or boring",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "bored or boring"
+  ],
+  "title": "Fix -ed and -ing",
+  "description": "One word is wrong. Write the whole sentence correctly.",
+  "instructions": "One word is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I am very interesting in history.",
+    "answer": [
+     "I am very interested in history."
+    ]
+   },
+   {
+    "prompt": "The film was so bored that I fell asleep.",
+    "answer": [
+     "The film was so boring that I fell asleep."
+    ]
+   },
+   {
+    "prompt": "I’m boring. Let’s play cards.",
+    "answer": [
+     "I’m bored. Let’s play cards.",
+     "I'm bored. Let's play cards."
+    ]
+   },
+   {
+    "prompt": "It was an excited trip.",
+    "answer": [
+     "It was an exciting trip."
+    ]
+   },
+   {
+    "prompt": "She looked very tiring after the trip.",
+    "answer": [
+     "She looked very tired after the trip."
+    ]
+   }
+  ]
+ },
+ "ae-all-every-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "All, every, whole, each, none",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all, every, whole, each, none"
+  ],
+  "title": "All, every or whole?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "{Every|All|Whole} student has a locker."
+   },
+   {
+    "text": "{All|Every|Whole} my friends live in Brno."
+   },
+   {
+    "text": "She ate the {whole|all|every} pizza!"
+   },
+   {
+    "text": "I’ve spent {all|whole|every} the money."
+   },
+   {
+    "text": "The bus comes {every|all|each of} twenty minutes."
+   },
+   {
+    "text": "It rained {all|every|whole} day, so we stayed inside."
+   },
+   {
+    "text": "We go to the same lake {every|all|whole} summer."
+   }
+  ]
+ },
+ "ae-everybody-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "All, every, whole, each, none",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all, every, whole, each, none"
+  ],
+  "title": "Everybody has a story",
+  "description": "Write one word: all, every, everybody, everything, each, whole, none.",
+  "instructions": "Write one word: all, every, everybody, everything, each, whole, none.",
+  "items": [
+   {
+    "text": "___ is ready, we can start. (all the people)",
+    "answer": [
+     "Everybody",
+     "Everyone"
+    ]
+   },
+   {
+    "text": "Don’t worry, ___ will be fine. (all the things)",
+    "answer": [
+     "everything"
+    ]
+   },
+   {
+    "text": "I read the ___ book in one evening.",
+    "answer": [
+     "whole"
+    ]
+   },
+   {
+    "text": "The tickets are ten euros ___.",
+    "answer": [
+     "each"
+    ]
+   },
+   {
+    "text": "I asked four shops, but ___ of them had my size.",
+    "answer": [
+     "none"
+    ]
+   },
+   {
+    "text": "She calls her mum ___ Sunday.",
+    "answer": [
+     "every",
+     "each"
+    ]
+   },
+   {
+    "text": "We were ___ very tired after the trip.",
+    "answer": [
+     "all"
+    ]
+   }
+  ]
+ },
+ "ae-verb-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "All, every, whole, each, none",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all, every, whole, each, none"
+  ],
+  "title": "Every child is, all children are",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "Every room ___ its own bathroom.",
+    "options": [
+     "has",
+     "have",
+     "are having"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ the photos were taken in Rome.",
+    "options": [
+     "All",
+     "Every",
+     "Each"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Everybody ___ to go home.",
+    "options": [
+     "wants",
+     "want",
+     "are wanting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Each of the rooms ___ a different colour.",
+    "options": [
+     "has",
+     "having",
+     "are"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do you say “celou noc”?",
+    "options": [
+     "all night",
+     "every night",
+     "all the nights"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“How many of them speak French?” “___.”",
+    "options": [
+     "None",
+     "No",
+     "Nobody of them"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ae-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "All, every, whole, each, none",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all, every, whole, each, none"
+  ],
+  "title": "Fix all and every",
+  "description": "One word is wrong. Write the whole sentence correctly.",
+  "instructions": "One word is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "Every people like music.",
+    "answer": [
+     "All people like music.",
+     "Everybody likes music.",
+     "Everyone likes music."
+    ]
+   },
+   {
+    "prompt": "Everybody are here.",
+    "answer": [
+     "Everybody is here."
+    ]
+   },
+   {
+    "prompt": "She wants to buy all in this shop.",
+    "answer": [
+     "She wants to buy everything in this shop."
+    ]
+   },
+   {
+    "prompt": "We waited all the day.",
+    "answer": [
+     "We waited all day.",
+     "We waited the whole day."
+    ]
+   },
+   {
+    "prompt": "He drank the whole milk.",
+    "answer": [
+     "He drank all the milk."
+    ]
+   }
+  ]
+ },
+ "rq-choose-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Requests, offers and invitations",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "requests, offers and invitations"
+  ],
+  "title": "Could you, can I or would you like?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "{Could you|Could I|Would you like} open the window, please?"
+   },
+   {
+    "text": "{Can I|Can you|Do you like} have a glass of water, please?"
+   },
+   {
+    "text": "{Would you like|Do you like|Are you like} some more cake?"
+   },
+   {
+    "text": "{Shall I|Do I|Would I} help you with those bags?"
+   },
+   {
+    "text": "Would you like {to come|come|coming} to our party?"
+   },
+   {
+    "text": "Is it OK if I {sit|to sit|sitting} here?"
+   },
+   {
+    "text": "I{’d like|like|’m like} a table by the window, please."
+   }
+  ]
+ },
+ "rq-answer-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Requests, offers and invitations",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "requests, offers and invitations"
+  ],
+  "title": "What do you answer?",
+  "description": "Choose the natural answer.",
+  "instructions": "Choose the natural answer.",
+  "items": [
+   {
+    "q": "Could you help me for a minute?",
+    "options": [
+     "Sure, no problem.",
+     "Yes, I could it.",
+     "Yes, please."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Would you like some tea?",
+    "options": [
+     "Yes, please.",
+     "Yes, I like.",
+     "Yes, I would like it to."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Would you like to go to the cinema tonight?",
+    "options": [
+     "I’d love to, but I’m working.",
+     "No, I don’t like.",
+     "I’d love, but I’m working."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Do you mind if I open the window?",
+    "options": [
+     "No, go ahead.",
+     "Yes, please open.",
+     "No, you can’t it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can I pay by card?",
+    "options": [
+     "Yes, of course.",
+     "Yes, you pay.",
+     "Yes, I can."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Shall I carry that for you?",
+    "options": [
+     "That’s very kind, thank you.",
+     "Yes, you shall it.",
+     "No, I shall not."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "rq-restaurant-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Requests, offers and invitations",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "requests, offers and invitations"
+  ],
+  "title": "A table by the window",
+  "description": "Write the missing word.",
+  "instructions": "Write the missing word.",
+  "lines": [
+   [
+    "Waiter",
+    "Good evening. {Would} you like a table inside or outside?"
+   ],
+   [
+    "Guest",
+    "Inside, please. {Could|Can} we sit by the window?"
+   ],
+   [
+    "Waiter",
+    "Of course. {Can|Could|May} I take your coats?"
+   ],
+   [
+    "Guest",
+    "Thank you. Could you {bring} us the menu, please?"
+   ],
+   [
+    "Waiter",
+    "Here you are. Would you like {to} order drinks now?"
+   ],
+   [
+    "Guest",
+    "Yes. We{’d|'d|would} like a bottle of water, please."
+   ],
+   [
+    "Guest",
+    "One more thing. Do you {mind} if I charge my phone here?"
+   ]
+  ]
+ },
+ "rq-polite-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Requests, offers and invitations",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "requests, offers and invitations"
+  ],
+  "title": "Make it polite",
+  "description": "Write the sentence again. Start with the word in brackets.",
+  "instructions": "Write the sentence again. Start with the word in brackets.",
+  "items": [
+   {
+    "prompt": "I want a coffee. (I’d)",
+    "answer": [
+     "I’d like a coffee.",
+     "I'd like a coffee.",
+     "I’d like a coffee, please.",
+     "I'd like a coffee, please."
+    ]
+   },
+   {
+    "prompt": "Close the door. (Could)",
+    "answer": [
+     "Could you close the door?",
+     "Could you close the door, please?",
+     "Could you please close the door?"
+    ]
+   },
+   {
+    "prompt": "Give me the menu. (Can)",
+    "answer": [
+     "Can I have the menu?",
+     "Can I have the menu, please?",
+     "Can you give me the menu?",
+     "Can you give me the menu, please?",
+     "Can you bring me the menu?",
+     "Can you bring me the menu, please?",
+     "Can I get the menu, please?"
+    ]
+   },
+   {
+    "prompt": "Do you want some juice? (Would)",
+    "answer": [
+     "Would you like some juice?"
+    ]
+   },
+   {
+    "prompt": "Come to dinner on Friday. (Would)",
+    "answer": [
+     "Would you like to come to dinner on Friday?"
+    ]
+   }
+  ]
+ },
+ "sy-which-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Still, yet, already, even",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "still, yet, already, even"
+  ],
+  "title": "Still, yet or already?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "It’s midnight and he’s {still|yet|already} working."
+   },
+   {
+    "text": "Is dinner ready {yet|still|even}? I’m hungry."
+   },
+   {
+    "text": "She’s only four and she can {already|yet|still} read."
+   },
+   {
+    "text": "The parcel hasn’t arrived {yet|already|even}."
+   },
+   {
+    "text": "Do you {still|yet|already} live with your parents?"
+   },
+   {
+    "text": "Don’t cook. I’ve {already|yet|still} eaten."
+   },
+   {
+    "text": "He {still|yet|already} hasn’t paid me back! It’s been a year."
+   }
+  ]
+ },
+ "sy-word-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Still, yet, already, even",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "still, yet, already, even"
+  ],
+  "title": "One small word",
+  "description": "Write still, yet, already, even or anymore.",
+  "instructions": "Write still, yet, already, even or anymore.",
+  "items": [
+   {
+    "text": "I can’t cook. I can’t ___ make toast.",
+    "answer": [
+     "even"
+    ]
+   },
+   {
+    "text": "We were friends at school, but we don’t talk ___.",
+    "answer": [
+     "anymore",
+     "any more"
+    ]
+   },
+   {
+    "text": "I sent the e-mail on Monday and they ___ haven’t answered.",
+    "answer": [
+     "still"
+    ]
+   },
+   {
+    "text": "Have you booked the hotel ___?",
+    "answer": [
+     "yet",
+     "already"
+    ]
+   },
+   {
+    "text": "It’s cold today, but tomorrow will be ___ colder.",
+    "answer": [
+     "even",
+     "still"
+    ]
+   },
+   {
+    "text": "It’s only October and the shops ___ have Christmas trees.",
+    "answer": [
+     "already"
+    ]
+   }
+  ]
+ },
+ "sy-order-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Still, yet, already, even",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "still, yet, already, even"
+  ],
+  "title": "Where does it go?",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "I haven’t finished my homework yet.",
+    "hint": "Ještě nemám hotový úkol."
+   },
+   {
+    "text": "She has already left the office.",
+    "alt": [
+     "She has left the office already."
+    ],
+    "hint": "Už odešla z kanceláře."
+   },
+   {
+    "text": "They are still waiting for the bus.",
+    "hint": "Pořád čekají na autobus."
+   },
+   {
+    "text": "He didn’t even say goodbye.",
+    "hint": "Ani se nerozloučil."
+   },
+   {
+    "text": "She doesn’t work here anymore.",
+    "hint": "Už tady nepracuje."
+   },
+   {
+    "text": "The door still doesn’t open.",
+    "hint": "Dveře pořád nejdou otevřít."
+   }
+  ]
+ },
+ "sy-uz-jeste-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Still, yet, already, even",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "still, yet, already, even"
+  ],
+  "title": "Už, ještě, ani: say it in English",
+  "description": "Choose the right translation.",
+  "instructions": "Choose the right translation.",
+  "items": [
+   {
+    "q": "Ještě nejsem připravený.",
+    "options": [
+     "I’m not ready yet.",
+     "I’m yet ready.",
+     "I’m already not ready."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Už nekouřím.",
+    "options": [
+     "I don’t smoke anymore.",
+     "I already don’t smoke.",
+     "I don’t smoke yet."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ještě prší.",
+    "options": [
+     "It’s still raining.",
+     "It’s yet raining.",
+     "It’s even raining."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Už jsem tam byl.",
+    "options": [
+     "I’ve already been there.",
+     "I’ve still been there.",
+     "I’ve been there yet."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ani se nepodíval.",
+    "options": [
+     "He didn’t even look.",
+     "He didn’t already look.",
+     "He even looked not."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I když prší, půjdeme.",
+    "options": [
+     "We’ll go even if it rains.",
+     "We’ll go even it rains.",
+     "We’ll go still if it rains."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dp-adj-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "Good at, proud of, married to",
+  "description": "Tap the right preposition.",
+  "instructions": "Tap the right preposition.",
+  "items": [
+   {
+    "text": "My sister is really good {at|in|on} chess."
+   },
+   {
+    "text": "He’s married {to|with|for} a doctor."
+   },
+   {
+    "text": "We’re very proud {of|on|for} you."
+   },
+   {
+    "text": "Pilsen is famous {for|with|by} its beer."
+   },
+   {
+    "text": "Are you ready {for|on|to} the test?"
+   },
+   {
+    "text": "I’m worried {about|of|for} my exam results."
+   },
+   {
+    "text": "Your jacket is similar {to|with|as} mine."
+   }
+  ]
+ },
+ "dp-verb-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "Wait for, listen to, depend on",
+  "description": "Write the missing preposition.",
+  "instructions": "Write the missing preposition.",
+  "items": [
+   {
+    "text": "I’m waiting ___ my parcel.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "It depends ___ the price.",
+    "answer": [
+     "on",
+     "upon"
+    ]
+   },
+   {
+    "text": "What are you looking ___? Your keys are here.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "Who’s going to look ___ the cat while you’re away?",
+    "answer": [
+     "after"
+    ]
+   },
+   {
+    "text": "He apologised ___ being late.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "Listen ___ this song!",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "How much did you spend ___ clothes last month?",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "I don’t believe ___ ghosts.",
+    "answer": [
+     "in"
+    ]
+   }
+  ]
+ },
+ "dp-noun-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "Reason for, answer to, photo of",
+  "description": "Choose the right preposition.",
+  "instructions": "Choose the right preposition.",
+  "items": [
+   {
+    "q": "What’s the reason ___ the delay?",
+    "options": [
+     "for",
+     "of",
+     "to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Do you know the answer ___ question five?",
+    "options": [
+     "to",
+     "on",
+     "of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Here’s a photo ___ my grandparents.",
+    "options": [
+     "of",
+     "from",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There was a big rise ___ prices last year.",
+    "options": [
+     "in",
+     "of the",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The storm did a lot of damage ___ the roof.",
+    "options": [
+     "to",
+     "of",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Have you had an invitation ___ the wedding?",
+    "options": [
+     "to",
+     "on",
+     "for the"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What’s the difference ___ a mouse and a rat?",
+    "options": [
+     "between",
+     "of",
+     "in"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dp-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "Fix the preposition",
+  "description": "One small word is wrong or not needed. Write the whole sentence correctly.",
+  "instructions": "One small word is wrong or not needed. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "She’s married with a pilot.",
+    "answer": [
+     "She’s married to a pilot.",
+     "She's married to a pilot.",
+     "She is married to a pilot."
+    ]
+   },
+   {
+    "prompt": "It depends of the weather.",
+    "answer": [
+     "It depends on the weather."
+    ]
+   },
+   {
+    "prompt": "Please answer to my e-mail.",
+    "answer": [
+     "Please answer my e-mail.",
+     "Please reply to my e-mail."
+    ]
+   },
+   {
+    "prompt": "We discussed about the plan.",
+    "answer": [
+     "We discussed the plan.",
+     "We talked about the plan."
+    ]
+   },
+   {
+    "prompt": "Can you explain me this word?",
+    "answer": [
+     "Can you explain this word to me?"
+    ]
+   },
+   {
+    "prompt": "I’m good in cooking.",
+    "answer": [
+     "I’m good at cooking.",
+     "I'm good at cooking.",
+     "I am good at cooking."
+    ]
+   }
+  ]
+ },
+ "dw-choose-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "During, for, while, by, until",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "during, for, while, by, until"
+  ],
+  "title": "During, for or while?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "My phone rang {during|while|for} the concert."
+   },
+   {
+    "text": "It rained {for|during|while} three days."
+   },
+   {
+    "text": "{While|During|For} I was cooking, the children were drawing."
+   },
+   {
+    "text": "We met some lovely people {during|while|for} our trip."
+   },
+   {
+    "text": "I lived in Dublin {for|during|while} two years."
+   },
+   {
+    "text": "Don’t use your phone {while|during|for} you’re driving."
+   }
+  ]
+ },
+ "dw-by-until-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "During, for, while, by, until",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "during, for, while, by, until"
+  ],
+  "title": "By or until?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "Please send me the photos ___ Friday.",
+    "options": [
+     "by",
+     "until",
+     "during"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The shop is open ___ eight.",
+    "options": [
+     "until",
+     "by",
+     "while"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ll be back ___ six, I promise.",
+    "options": [
+     "by",
+     "until",
+     "for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Wait here ___ I come back.",
+    "options": [
+     "until",
+     "by",
+     "during"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ the time we got there, the film had started.",
+    "options": [
+     "By",
+     "Until",
+     "For"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She didn’t get up ___ noon.",
+    "options": [
+     "until",
+     "by",
+     "while"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do you say “do konce týdne to dodělám”?",
+    "options": [
+     "I’ll finish it by the end of the week.",
+     "I’ll finish it until the end of the week.",
+     "I’ll finish it to the end of the week."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dw-word-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "During, for, while, by, until",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "during, for, while, by, until"
+  ],
+  "title": "Five little time words",
+  "description": "Write during, for, while, by or until.",
+  "instructions": "Write during, for, while, by or until.",
+  "items": [
+   {
+    "text": "I’m staying with my aunt ___ a week.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "You must pay the bill ___ 31 March.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "Somebody took my bag ___ I was dancing.",
+    "answer": [
+     "while"
+    ]
+   },
+   {
+    "text": "He worked in the same factory ___ he was sixty.",
+    "answer": [
+     "until",
+     "till"
+    ]
+   },
+   {
+    "text": "Nobody spoke ___ dinner.",
+    "answer": [
+     "during"
+    ]
+   },
+   {
+    "text": "Let’s sit inside ___ it stops raining.",
+    "answer": [
+     "until",
+     "till"
+    ]
+   }
+  ]
+ },
+ "dw-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "During, for, while, by, until",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "during, for, while, by, until"
+  ],
+  "title": "Fix the time word",
+  "description": "One word is wrong. Write the whole sentence correctly.",
+  "instructions": "One word is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I slept during ten hours.",
+    "answer": [
+     "I slept for ten hours."
+    ]
+   },
+   {
+    "prompt": "During we were away, it snowed.",
+    "answer": [
+     "While we were away, it snowed."
+    ]
+   },
+   {
+    "prompt": "Finish it until Monday, please.",
+    "answer": [
+     "Finish it by Monday, please."
+    ]
+   },
+   {
+    "prompt": "Wait until I will call you.",
+    "answer": [
+     "Wait until I call you."
+    ]
+   },
+   {
+    "prompt": "We talked while the break.",
+    "answer": [
+     "We talked during the break."
+    ]
+   }
+  ]
+ },
+ "tn-the-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "The with names",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the with names"
+  ],
+  "title": "The or nothing?",
+  "description": "Tap the right name.",
+  "instructions": "Tap the right name.",
+  "items": [
+   {
+    "text": "We’re going to {Italy|the Italy} this summer."
+   },
+   {
+    "text": "My cousin lives in {the Netherlands|Netherlands}."
+   },
+   {
+    "text": "{The Danube|Danube} flows through Vienna."
+   },
+   {
+    "text": "Have you ever been to {the UK|UK}?"
+   },
+   {
+    "text": "They climbed {Mount Everest|the Mount Everest}."
+   },
+   {
+    "text": "We go skiing in {the Alps|Alps}."
+   },
+   {
+    "text": "{Lake Lipno|The Lake Lipno} is great for sailing."
+   }
+  ]
+ },
+ "tn-city-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "The with names",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the with names"
+  ],
+  "title": "A day in the city",
+  "description": "Choose the right name.",
+  "instructions": "Choose the right name.",
+  "items": [
+   {
+    "q": "We walked across ___.",
+    "options": [
+     "Charles Bridge",
+     "the Charles’s Bridge",
+     "a Charles Bridge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’d love to see ___ in Paris.",
+    "options": [
+     "the Eiffel Tower",
+     "Eiffel Tower",
+     "an Eiffel Tower"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our plane leaves from ___.",
+    "options": [
+     "Prague Airport",
+     "the Prague Airport",
+     "a Prague Airport"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She studied at ___.",
+    "options": [
+     "the University of Leeds",
+     "University of Leeds",
+     "a University of Leeds"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We stayed at ___.",
+    "options": [
+     "the Grand Hotel",
+     "Grand Hotel",
+     "a Grand Hotel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The café is in ___.",
+    "options": [
+     "Oxford Street",
+     "the Oxford Street",
+     "an Oxford Street"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ works on the second floor.",
+    "options": [
+     "Doctor Malá",
+     "The doctor Malá",
+     "A Doctor Malá"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tn-trip-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "The with names",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the with names"
+  ],
+  "title": "Holiday plans",
+  "description": "Write the, or write x when nothing is missing.",
+  "instructions": "Write the, or write x when nothing is missing.",
+  "lines": [
+   [
+    "Karel",
+    "Where are you going this summer?"
+   ],
+   [
+    "Hana",
+    "To {x} Croatia. We’re staying on an island."
+   ],
+   [
+    "Karel",
+    "Lovely! Will you swim in {the} Adriatic?"
+   ],
+   [
+    "Hana",
+    "Of course. And you? {The} USA again?"
+   ],
+   [
+    "Karel",
+    "No, this year we’re hiking in {the} Tatras."
+   ],
+   [
+    "Hana",
+    "Nice. We once saw {x} Lake Garda. It was beautiful."
+   ],
+   [
+    "Karel",
+    "Have you ever crossed {the} Atlantic by ship?"
+   ],
+   [
+    "Hana",
+    "Never. Only the river in {x} Prague!"
+   ]
+  ]
+ },
+ "tn-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "The with names",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "the with names"
+  ],
+  "title": "Add the or take it away",
+  "description": "Write the sentence correctly.",
+  "instructions": "Write the sentence correctly.",
+  "items": [
+   {
+    "prompt": "The Czech Republic is smaller than the Poland.",
+    "answer": [
+     "The Czech Republic is smaller than Poland."
+    ]
+   },
+   {
+    "prompt": "Vltava is our longest river.",
+    "answer": [
+     "The Vltava is our longest river."
+    ]
+   },
+   {
+    "prompt": "We flew over Alps.",
+    "answer": [
+     "We flew over the Alps."
+    ]
+   },
+   {
+    "prompt": "The Mr Dvořák is on the phone.",
+    "answer": [
+     "Mr Dvořák is on the phone."
+    ]
+   },
+   {
+    "prompt": "I live near the Wenceslas Square.",
+    "answer": [
+     "I live near Wenceslas Square."
+    ]
+   },
+   {
+    "prompt": "She works for United Nations.",
+    "answer": [
+     "She works for the United Nations."
+    ]
+   }
+  ]
+ },
+ "nn-choose-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Two nouns together",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "two nouns together"
+  ],
+  "title": "’s, of or two nouns?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "That’s {Tom’s bike|the bike of Tom|Tom bike}."
+   },
+   {
+    "text": "Write your name at {the top of the page|the page’s top|the page top}."
+   },
+   {
+    "text": "He’s {a bus driver|a driver of bus|a bus’s driver}."
+   },
+   {
+    "text": "We had to change our {hotel room|hotel’s room|room of hotel}."
+   },
+   {
+    "text": "{My parents’ house|My parent’s house|The house my parents} is near a forest."
+   },
+   {
+    "text": "What’s {the name of this street|this street name|name’s this street}?"
+   },
+   {
+    "text": "I read it in {yesterday’s paper|the paper of yesterday|yesterday paper}."
+   }
+  ]
+ },
+ "nn-kind-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Two nouns together",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "two nouns together"
+  ],
+  "title": "A coffee cup or a cup of coffee?",
+  "description": "Choose the right meaning or words.",
+  "instructions": "Choose the right meaning or words.",
+  "items": [
+   {
+    "q": "Which one can you drink?",
+    "options": [
+     "a cup of coffee",
+     "a coffee cup",
+     "a cups coffee"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A shop that sells shoes is ___.",
+    "options": [
+     "a shoe shop",
+     "a shoes shop",
+     "a shop shoe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Zahradní židle” is ___.",
+    "options": [
+     "a garden chair",
+     "a chair garden",
+     "a garden’s of chair"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A journey that takes two hours is ___.",
+    "options": [
+     "a two-hour journey",
+     "a two-hours journey",
+     "a two hours’s journey"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Racing horses is a sport. What is it?",
+    "options": [
+     "horse racing",
+     "race horsing",
+     "a race’s horse"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This is the ___ changing room.",
+    "options": [
+     "women’s",
+     "womens’",
+     "women"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "nn-make-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Two nouns together",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "two nouns together"
+  ],
+  "title": "Make it shorter",
+  "description": "Say it in fewer words. Start with the word you see.",
+  "instructions": "Say it in fewer words. Start with the word you see.",
+  "items": [
+   {
+    "prompt": "the phone that Eva has (Eva’s)",
+    "answer": [
+     "Eva’s phone",
+     "Eva's phone"
+    ]
+   },
+   {
+    "prompt": "a ticket for the train (a train)",
+    "answer": [
+     "a train ticket"
+    ]
+   },
+   {
+    "prompt": "the bedroom of the children (the children’s)",
+    "answer": [
+     "the children’s bedroom",
+     "the children's bedroom",
+     "the children’s room",
+     "the children's room"
+    ]
+   },
+   {
+    "prompt": "a boy who is ten years old (a ten-year-old)",
+    "answer": [
+     "a ten-year-old boy",
+     "a 10-year-old boy"
+    ]
+   },
+   {
+    "prompt": "a holiday that takes three weeks (a three-week)",
+    "answer": [
+     "a three-week holiday"
+    ]
+   },
+   {
+    "prompt": "the party of my friends (my friends’)",
+    "answer": [
+     "my friends’ party",
+     "my friends' party"
+    ]
+   }
+  ]
+ },
+ "nn-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Two nouns together",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "two nouns together"
+  ],
+  "title": "Fix the nouns",
+  "description": "One part is wrong. Write the whole sentence correctly.",
+  "instructions": "One part is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "The car of my brother is new.",
+    "answer": [
+     "My brother’s car is new.",
+     "My brother's car is new."
+    ]
+   },
+   {
+    "prompt": "I lost my keys car.",
+    "answer": [
+     "I lost my car keys."
+    ]
+   },
+   {
+    "prompt": "We went on a five-days trip.",
+    "answer": [
+     "We went on a five-day trip."
+    ]
+   },
+   {
+    "prompt": "Do you know the childrens’ names?",
+    "answer": [
+     "Do you know the children’s names?",
+     "Do you know the children's names?"
+    ]
+   },
+   {
+    "prompt": "She’s a teacher English.",
+    "answer": [
+     "She’s an English teacher.",
+     "She's an English teacher.",
+     "She is an English teacher."
+    ]
+   }
+  ]
+ },
+ "ao-build-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Adjective order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjective order"
+  ],
+  "title": "Build the phrase",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "She bought a beautiful old lamp.",
+    "hint": "Koupila si krásnou starou lampu."
+   },
+   {
+    "text": "He has big blue eyes.",
+    "hint": "Má velké modré oči."
+   },
+   {
+    "text": "We sat at a small round table.",
+    "hint": "Seděli jsme u malého kulatého stolu."
+   },
+   {
+    "text": "I need a new black leather belt.",
+    "hint": "Potřebuju nový černý kožený pásek."
+   },
+   {
+    "text": "They live in a lovely little stone house.",
+    "hint": "Bydlí v krásném malém kamenném domě."
+   },
+   {
+    "text": "It’s a delicious Italian soup.",
+    "hint": "Je to výborná italská polévka."
+   }
+  ]
+ },
+ "ao-which-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Adjective order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjective order"
+  ],
+  "title": "Which one sounds right?",
+  "description": "Tap the right phrase.",
+  "instructions": "Tap the right phrase.",
+  "items": [
+   {
+    "text": "I found a {nice old|old nice} chair at the market."
+   },
+   {
+    "text": "She was wearing a {long red|red long} coat."
+   },
+   {
+    "text": "They have a {big white|white big} dog."
+   },
+   {
+    "text": "He drives an {old German|German old} car."
+   },
+   {
+    "text": "Put it in the {small plastic|plastic small} box."
+   },
+   {
+    "text": "It was a {black and white|black white} film."
+   },
+   {
+    "text": "Read {the first two|the two first} pages."
+   }
+  ]
+ },
+ "ao-look-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Adjective order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjective order"
+  ],
+  "title": "You look tired",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "You look ___. Did you sleep?",
+    "options": [
+     "tired",
+     "tiredly",
+     "tiring"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Mmm, that smells ___!",
+    "options": [
+     "wonderful",
+     "wonderfully",
+     "well"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s getting ___. Let’s go in.",
+    "options": [
+     "cold",
+     "coldly",
+     "the cold"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your idea sounds ___.",
+    "options": [
+     "interesting",
+     "interestingly",
+     "interested"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She seems ___ today.",
+    "options": [
+     "happy",
+     "happily",
+     "happiness"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This pillow feels very ___.",
+    "options": [
+     "soft",
+     "softly",
+     "softness"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ao-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Adjective order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "adjective order"
+  ],
+  "title": "Put it in the right order",
+  "description": "The adjectives are in the wrong place. Write the whole sentence correctly.",
+  "instructions": "The adjectives are in the wrong place. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I bought a red nice scarf.",
+    "answer": [
+     "I bought a nice red scarf."
+    ]
+   },
+   {
+    "prompt": "We ate at a wooden big table.",
+    "answer": [
+     "We ate at a big wooden table."
+    ]
+   },
+   {
+    "prompt": "He’s a young nice man.",
+    "answer": [
+     "He’s a nice young man.",
+     "He's a nice young man.",
+     "He is a nice young man."
+    ]
+   },
+   {
+    "prompt": "She has hair long and black.",
+    "answer": [
+     "She has long black hair."
+    ]
+   },
+   {
+    "prompt": "The two last days were sunny.",
+    "answer": [
+     "The last two days were sunny."
+    ]
+   }
+  ]
+ },
+ "sp-why-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "To, for, so that",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "to, for, so that"
+  ],
+  "title": "Why did you do it?",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "I went to the shop ___ milk.",
+    "options": [
+     "for",
+     "to",
+     "for to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I went to the shop ___ some bread.",
+    "options": [
+     "to buy",
+     "for buy",
+     "for buying"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She’s saving money ___ a car.",
+    "options": [
+     "to buy",
+     "for to buy",
+     "that buys"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We stopped ___ a coffee.",
+    "options": [
+     "for",
+     "to",
+     "so"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is there anything ___? I’m hungry.",
+    "options": [
+     "to eat",
+     "for eat",
+     "eating"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m calling ___ about the flat.",
+    "options": [
+     "to ask",
+     "for asking",
+     "for ask"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "sp-word-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "To, for, so that",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "to, for, so that"
+  ],
+  "title": "To, for or so that?",
+  "description": "Write to, for or so that.",
+  "instructions": "Write to, for or so that.",
+  "items": [
+   {
+    "text": "He put the alarm on loud ___ he would wake up.",
+    "answer": [
+     "so that",
+     "so"
+    ]
+   },
+   {
+    "text": "I need a knife ___ cut the bread.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "This cream is ___ dry skin.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "I wrote it down ___ I wouldn’t forget.",
+    "answer": [
+     "so that",
+     "so"
+    ]
+   },
+   {
+    "text": "We need a bigger table ___ the party.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "Speak slowly ___ everybody can understand.",
+    "answer": [
+     "so that",
+     "so"
+    ]
+   }
+  ]
+ },
+ "sp-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "To, for, so that",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "to, for, so that"
+  ],
+  "title": "Fix the reason",
+  "description": "One part is wrong. Write the whole sentence correctly.",
+  "instructions": "One part is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I came here for to learn English.",
+    "answer": [
+     "I came here to learn English."
+    ]
+   },
+   {
+    "prompt": "She called for asking a question.",
+    "answer": [
+     "She called to ask a question."
+    ]
+   },
+   {
+    "prompt": "Turn it down that I can sleep.",
+    "answer": [
+     "Turn it down so that I can sleep.",
+     "Turn it down so I can sleep."
+    ]
+   },
+   {
+    "prompt": "I have a lot of work for do.",
+    "answer": [
+     "I have a lot of work to do."
+    ]
+   },
+   {
+    "prompt": "We went out to a walk.",
+    "answer": [
+     "We went out for a walk."
+    ]
+   }
+  ]
+ },
+ "fc-time-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Future continuous and future perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "future continuous and future perfect"
+  ],
+  "title": "This time tomorrow, by midnight",
+  "description": "Tap the right form.",
+  "instructions": "Tap the right form.",
+  "items": [
+   {
+    "text": "This time tomorrow we {will be flying|have flown|flew} to Rome."
+   },
+   {
+    "text": "By midnight everybody {will have gone|has gone|went} home."
+   },
+   {
+    "text": "We can’t meet at ten, I {will be working|have worked|worked} then."
+   },
+   {
+    "text": "I {will have finished|have finished|finished} this book by Sunday."
+   },
+   {
+    "text": "This time next year she {will be living|has lived|lived} in Canada."
+   },
+   {
+    "text": "In May they {will have been|have been|were} married for ten years."
+   }
+  ]
+ },
+ "fc-which-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Future continuous and future perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "future continuous and future perfect"
+  ],
+  "title": "In progress or finished?",
+  "description": "Choose the right form.",
+  "instructions": "Choose the right form.",
+  "items": [
+   {
+    "q": "Come at seven. By then we ___ dinner, so you won’t disturb us.",
+    "options": [
+     "will have finished",
+     "will be finishing",
+     "have finished"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Come at seven and eat with us. We ___ dinner at that time.",
+    "options": [
+     "will be having",
+     "will have had",
+     "have had"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This time on Monday I ___ on the beach.",
+    "options": [
+     "will be lying",
+     "will have lain",
+     "lay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Let’s hurry. The film ___ by the time we get there.",
+    "options": [
+     "will have started",
+     "has started",
+     "started"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At half past six she ___ home on the train.",
+    "options": [
+     "will be travelling",
+     "will have travelled",
+     "has travelled"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many countries ___ by the time you’re thirty?",
+    "options": [
+     "will you have visited",
+     "will you be visiting",
+     "have you visited"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "fc-form-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Future continuous and future perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "future continuous and future perfect"
+  ],
+  "title": "Will be doing, will have done",
+  "description": "Write the verb in the right form with will.",
+  "instructions": "Write the verb in the right form with will.",
+  "items": [
+   {
+    "text": "By Friday I ___ the report. (finish)",
+    "answer": [
+     "will have finished",
+     "’ll have finished",
+     "'ll have finished"
+    ]
+   },
+   {
+    "text": "At noon tomorrow we ___ in the mountains. (walk)",
+    "answer": [
+     "will be walking",
+     "’ll be walking",
+     "'ll be walking"
+    ]
+   },
+   {
+    "text": "The train leaves at five. When we get there at six, it ___. (leave)",
+    "answer": [
+     "will have left",
+     "’ll have left",
+     "'ll have left"
+    ]
+   },
+   {
+    "text": "Don’t ring at eight. I ___ the match. (watch)",
+    "answer": [
+     "will be watching",
+     "’ll be watching",
+     "'ll be watching"
+    ]
+   },
+   {
+    "text": "By the end of the year she ___ enough money for a car. (save)",
+    "answer": [
+     "will have saved",
+     "’ll have saved",
+     "'ll have saved"
+    ]
+   }
+  ]
+ },
+ "fc-fix-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "Future continuous and future perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "future continuous and future perfect"
+  ],
+  "title": "Fix the future",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I will be have lunch at one.",
+    "answer": [
+     "I will be having lunch at one.",
+     "I’ll be having lunch at one.",
+     "I'll be having lunch at one."
+    ]
+   },
+   {
+    "prompt": "She will has left by then.",
+    "answer": [
+     "She will have left by then.",
+     "She’ll have left by then.",
+     "She'll have left by then."
+    ]
+   },
+   {
+    "prompt": "Until Friday I will have read the book.",
+    "answer": [
+     "By Friday I will have read the book.",
+     "I will have read the book by Friday.",
+     "By Friday I’ll have read the book.",
+     "By Friday I'll have read the book."
+    ]
+   },
+   {
+    "prompt": "By the time we will arrive, he will have gone.",
+    "answer": [
+     "By the time we arrive, he will have gone.",
+     "By the time we arrive, he’ll have gone.",
+     "By the time we arrive, he'll have gone."
+    ]
+   },
+   {
+    "prompt": "This time tomorrow I will be sit on a plane.",
+    "answer": [
+     "This time tomorrow I will be sitting on a plane.",
+     "This time tomorrow I’ll be sitting on a plane.",
+     "This time tomorrow I'll be sitting on a plane."
+    ]
+   }
+  ]
+ },
+ "pc-why-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Past perfect continuous",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect continuous"
+  ],
+  "title": "What had they been doing?",
+  "description": "Tap the right form.",
+  "instructions": "Tap the right form.",
+  "items": [
+   {
+    "text": "My knees were dirty because I {had been working|have been working|am working} in the garden."
+   },
+   {
+    "text": "The roads were white because it {had been snowing|has been snowing|is snowing}."
+   },
+   {
+    "text": "We {had been waiting|have been waiting|are waiting} for an hour when the doctor finally called us."
+   },
+   {
+    "text": "His eyes were red. He {had been crying|has been crying|cries}."
+   },
+   {
+    "text": "They {had been living|have been living|live} in Brno for ten years before they moved to Prague."
+   },
+   {
+    "text": "I was tired. I {had been driving|have been driving|drive} all night."
+   }
+  ]
+ },
+ "pc-compare-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Past perfect continuous",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect continuous"
+  ],
+  "title": "Was doing, have been doing, had been doing",
+  "description": "Choose the right form.",
+  "instructions": "Choose the right form.",
+  "items": [
+   {
+    "q": "I’m tired. I ___ since six o’clock.",
+    "options": [
+     "have been driving",
+     "had been driving",
+     "was driving"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At last the bus came. I ___ for forty minutes.",
+    "options": [
+     "had been waiting",
+     "have been waiting",
+     "am waiting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When you rang, I ___ a shower, so I didn’t hear the phone.",
+    "options": [
+     "was having",
+     "had been having",
+     "have been having"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We were old friends. We ___ each other since school.",
+    "options": [
+     "had known",
+     "had been knowing",
+     "have known"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long ___ before you found this job?",
+    "options": [
+     "had you been looking",
+     "have you been looking",
+     "are you looking"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The grass was wet because it ___ all night.",
+    "options": [
+     "had been raining",
+     "has been raining",
+     "is raining"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pc-form-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Past perfect continuous",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect continuous"
+  ],
+  "title": "Had been + -ing",
+  "description": "Write the verb with had been.",
+  "instructions": "Write the verb with had been.",
+  "items": [
+   {
+    "text": "He was hungry because he ___ since six. (work)",
+    "answer": [
+     "had been working",
+     "’d been working",
+     "'d been working"
+    ]
+   },
+   {
+    "text": "My back hurt because I ___ boxes all morning. (carry)",
+    "answer": [
+     "had been carrying",
+     "’d been carrying",
+     "'d been carrying"
+    ]
+   },
+   {
+    "text": "They ___ for two hours when the car broke down. (drive)",
+    "answer": [
+     "had been driving",
+     "’d been driving",
+     "'d been driving"
+    ]
+   },
+   {
+    "text": "She ___ well, so she went to the doctor. (not sleep)",
+    "answer": [
+     "hadn’t been sleeping",
+     "hadn't been sleeping",
+     "had not been sleeping"
+    ]
+   },
+   {
+    "text": "What ___ before I came in? (you talk about)",
+    "answer": [
+     "had you been talking about"
+    ]
+   }
+  ]
+ },
+ "pc-fix-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "Past perfect continuous",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect continuous"
+  ],
+  "title": "Fix the past",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "How long you had been waiting?",
+    "answer": [
+     "How long had you been waiting?"
+    ]
+   },
+   {
+    "prompt": "She had been cook all day.",
+    "answer": [
+     "She had been cooking all day.",
+     "She’d been cooking all day.",
+     "She'd been cooking all day."
+    ]
+   },
+   {
+    "prompt": "We had been having the dog for years.",
+    "answer": [
+     "We had had the dog for years.",
+     "We’d had the dog for years.",
+     "We'd had the dog for years."
+    ]
+   },
+   {
+    "prompt": "He was tired because he has been running.",
+    "answer": [
+     "He was tired because he had been running.",
+     "He was tired because he’d been running.",
+     "He was tired because he'd been running."
+    ]
+   },
+   {
+    "prompt": "I hadn’t sleeping well.",
+    "answer": [
+     "I hadn’t been sleeping well.",
+     "I hadn't been sleeping well.",
+     "I had not been sleeping well."
+    ]
+   }
+  ]
+ },
+ "wr-pattern-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Would rather and prefer",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would rather and prefer"
+  ],
+  "title": "Rather stay, prefer to stay",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I’d rather {stay|to stay|staying} in tonight."
+   },
+   {
+    "text": "I’d prefer {to walk|walk|walked}, the weather is lovely."
+   },
+   {
+    "text": "I prefer tea {to|than|from} coffee."
+   },
+   {
+    "text": "I’d rather cook {than|to|from} do the dishes."
+   },
+   {
+    "text": "I’d rather {not talk|not to talk|don’t talk} about it."
+   },
+   {
+    "text": "Would you {rather|prefer|like} eat in or go out?"
+   },
+   {
+    "text": "Do you prefer {swimming|swim|swam} or running?"
+   }
+  ]
+ },
+ "wr-answer-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Would rather and prefer",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would rather and prefer"
+  ],
+  "title": "Tea or coffee?",
+  "description": "Choose the right answer.",
+  "instructions": "Choose the right answer.",
+  "items": [
+   {
+    "q": "“Tea or coffee?” “___ tea, please.”",
+    "options": [
+     "I’d prefer",
+     "I’d rather to",
+     "I’m preferring"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Shall we go out?” “___. I’m really tired.”",
+    "options": [
+     "I’d rather not",
+     "I’d not rather",
+     "I rather don’t"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I prefer driving ___ by train.",
+    "options": [
+     "to travelling",
+     "than travel",
+     "to travel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Shall I open the window?” “I’d rather you ___ it closed.”",
+    "options": [
+     "kept",
+     "keep",
+     "to keep"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’d rather you ___ in here.",
+    "options": [
+     "didn’t smoke",
+     "don’t smoke",
+     "not smoke"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In general, I ___ cats to dogs.",
+    "options": [
+     "prefer",
+     "would rather",
+     "rather"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wr-form-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Would rather and prefer",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would rather and prefer"
+  ],
+  "title": "I’d rather you did",
+  "description": "Write the verb in the right form.",
+  "instructions": "Write the verb in the right form.",
+  "items": [
+   {
+    "text": "I’d rather you ___ tomorrow, I’m busy today. (come)",
+    "answer": [
+     "came"
+    ]
+   },
+   {
+    "text": "Would you rather I ___? (drive)",
+    "answer": [
+     "drove"
+    ]
+   },
+   {
+    "text": "I’d rather she ___ about it. (not know)",
+    "answer": [
+     "didn’t know",
+     "didn't know",
+     "did not know"
+    ]
+   },
+   {
+    "text": "I’d rather ___ home now, it’s late. (go)",
+    "answer": [
+     "go"
+    ]
+   },
+   {
+    "text": "I’d prefer ___ by card. (pay)",
+    "answer": [
+     "to pay"
+    ]
+   },
+   {
+    "text": "I’d prefer to take a taxi rather than ___. (walk)",
+    "answer": [
+     "walk"
+    ]
+   }
+  ]
+ },
+ "wr-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Would rather and prefer",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would rather and prefer"
+  ],
+  "title": "Fix rather and prefer",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I’d rather to wait here.",
+    "answer": [
+     "I’d rather wait here.",
+     "I'd rather wait here.",
+     "I would rather wait here."
+    ]
+   },
+   {
+    "prompt": "I prefer summer than winter.",
+    "answer": [
+     "I prefer summer to winter."
+    ]
+   },
+   {
+    "prompt": "I’d prefer stay at home.",
+    "answer": [
+     "I’d prefer to stay at home.",
+     "I'd prefer to stay at home.",
+     "I would prefer to stay at home."
+    ]
+   },
+   {
+    "prompt": "I’d rather you don’t tell her.",
+    "answer": [
+     "I’d rather you didn’t tell her.",
+     "I'd rather you didn't tell her.",
+     "I would rather you didn’t tell her.",
+     "I would rather you didn't tell her.",
+     "I’d rather you did not tell her.",
+     "I'd rather you did not tell her."
+    ]
+   },
+   {
+    "prompt": "I’d rather walk to drive.",
+    "answer": [
+     "I’d rather walk than drive.",
+     "I'd rather walk than drive.",
+     "I would rather walk than drive."
+    ]
+   }
+  ]
+ },
+ "la-jako-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Like, as, as if",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "like, as, as if"
+  ],
+  "title": "Three ways to say jako",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "Your flat is {like|as|than} a museum."
+   },
+   {
+    "text": "She works {as|like|how} a nurse in our hospital."
+   },
+   {
+    "text": "I love evenings {like|as|than} this."
+   },
+   {
+    "text": "Your bag is the same {as|like|than} mine."
+   },
+   {
+    "text": "He looks {like|as|than} his father."
+   },
+   {
+    "text": "You’re early, {as|how|so} usual."
+   }
+  ]
+ },
+ "la-real-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Like, as, as if",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "like, as, as if"
+  ],
+  "title": "Really a teacher, or only like one?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "My son is ten, but he talks ___ a teacher.",
+    "options": [
+     "like",
+     "as",
+     "as if"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I worked ___ a waiter last summer.",
+    "options": [
+     "as",
+     "like",
+     "as if"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We used an old door ___ a table.",
+    "options": [
+     "as",
+     "like",
+     "as if"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It smells ___ something is burning.",
+    "options": [
+     "as if",
+     "as",
+     "than"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I love fruit, ___ pears and plums.",
+    "options": [
+     "such as",
+     "as",
+     "as if"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please leave the room ___ you found it.",
+    "options": [
+     "as",
+     "such as",
+     "than"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "la-word-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Like, as, as if",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "like, as, as if"
+  ],
+  "title": "Write the missing jako",
+  "description": "Write like, as or as if.",
+  "instructions": "Write like, as or as if.",
+  "items": [
+   {
+    "text": "There’s no place ___ home.",
+    "answer": [
+     "like"
+    ]
+   },
+   {
+    "text": "She started ___ a secretary, now she’s the boss.",
+    "answer": [
+     "as"
+    ]
+   },
+   {
+    "text": "It looks ___ it’s going to snow.",
+    "answer": [
+     "as if",
+     "like",
+     "as though"
+    ]
+   },
+   {
+    "text": "Use this jar ___ a vase.",
+    "answer": [
+     "as"
+    ]
+   },
+   {
+    "text": "___ I said, the meeting is at ten.",
+    "answer": [
+     "As",
+     "Like"
+    ]
+   },
+   {
+    "text": "He behaves ___ he were the boss.",
+    "answer": [
+     "as if",
+     "as though"
+    ]
+   }
+  ]
+ },
+ "la-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Like, as, as if",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "like, as, as if"
+  ],
+  "title": "Fix the jako",
+  "description": "One word is wrong. Write the whole sentence correctly.",
+  "instructions": "One word is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "It’s as a dream.",
+    "answer": [
+     "It’s like a dream.",
+     "It's like a dream.",
+     "It is like a dream."
+    ]
+   },
+   {
+    "prompt": "My phone is the same like yours.",
+    "answer": [
+     "My phone is the same as yours."
+    ]
+   },
+   {
+    "prompt": "How you know, I don’t eat meat.",
+    "answer": [
+     "As you know, I don’t eat meat.",
+     "As you know, I don't eat meat."
+    ]
+   },
+   {
+    "prompt": "He looks as his brother.",
+    "answer": [
+     "He looks like his brother."
+    ]
+   },
+   {
+    "prompt": "It looks as it’s broken.",
+    "answer": [
+     "It looks as if it’s broken.",
+     "It looks as if it's broken.",
+     "It looks like it’s broken.",
+     "It looks like it's broken.",
+     "It looks as though it’s broken.",
+     "It looks as though it's broken."
+    ]
+   }
+  ]
+ },
+ "qp-place-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Quite, pretty, rather, fairly",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "quite, pretty, rather, fairly"
+  ],
+  "title": "Quite a big, a pretty big",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "It was {quite a|a quite|quite} long film."
+   },
+   {
+    "text": "We had {a pretty|pretty a|pretty} good time."
+   },
+   {
+    "text": "There were {quite a lot of|a quite lot of|quite lot of} people."
+   },
+   {
+    "text": "I {quite like|like quite|pretty like} this song."
+   },
+   {
+    "text": "It’s {quite an|a quite|an quite} interesting job."
+   },
+   {
+    "text": "We go there {pretty|a pretty|prettily} often."
+   }
+  ]
+ },
+ "qp-meaning-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Quite, pretty, rather, fairly",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "quite, pretty, rather, fairly"
+  ],
+  "title": "What do they really mean?",
+  "description": "A British person says this. What does it mean?",
+  "instructions": "A British person says this. What does it mean?",
+  "items": [
+   {
+    "q": "“The soup is fairly good.”",
+    "options": [
+     "It’s all right, but it could be better.",
+     "It’s excellent.",
+     "It’s terrible."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You’re quite right.”",
+    "options": [
+     "You’re completely right.",
+     "You’re only a little right.",
+     "You’re wrong."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The film was quite interesting.”",
+    "options": [
+     "More than a little, less than very.",
+     "It was the best film ever.",
+     "It was boring."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m not quite ready.”",
+    "options": [
+     "I’m not completely ready.",
+     "I’m completely ready.",
+     "I don’t want to go."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“It’s rather cold in here.”",
+    "options": [
+     "It’s cold and I don’t like it.",
+     "It’s nice and cool.",
+     "It’s warm."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“This cake is rather good!”",
+    "options": [
+     "It’s better than I expected.",
+     "It’s not good.",
+     "It’s too sweet."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "qp-small-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Quite, pretty, rather, fairly",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "quite, pretty, rather, fairly"
+  ],
+  "title": "A, an or quite?",
+  "description": "Write a, an or quite.",
+  "instructions": "Write a, an or quite.",
+  "items": [
+   {
+    "text": "It’s quite ___ big flat.",
+    "answer": [
+     "a"
+    ]
+   },
+   {
+    "text": "It was ___ a shock.",
+    "answer": [
+     "quite"
+    ]
+   },
+   {
+    "text": "She’s ___ pretty good singer.",
+    "answer": [
+     "a"
+    ]
+   },
+   {
+    "text": "It’s quite ___ old car.",
+    "answer": [
+     "an"
+    ]
+   },
+   {
+    "text": "We had to wait quite ___ lot.",
+    "answer": [
+     "a"
+    ]
+   },
+   {
+    "text": "I don’t ___ understand the question.",
+    "answer": [
+     "quite"
+    ]
+   }
+  ]
+ },
+ "qp-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Quite, pretty, rather, fairly",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "quite, pretty, rather, fairly"
+  ],
+  "title": "Fix the order",
+  "description": "The words are in the wrong order or a small word is missing. Write the sentence correctly.",
+  "instructions": "The words are in the wrong order or a small word is missing. Write the sentence correctly.",
+  "items": [
+   {
+    "prompt": "It’s a quite big town.",
+    "answer": [
+     "It’s quite a big town.",
+     "It's quite a big town.",
+     "It is quite a big town."
+    ]
+   },
+   {
+    "prompt": "He’s pretty a good cook.",
+    "answer": [
+     "He’s a pretty good cook.",
+     "He's a pretty good cook.",
+     "He is a pretty good cook."
+    ]
+   },
+   {
+    "prompt": "I like quite jazz.",
+    "answer": [
+     "I quite like jazz."
+    ]
+   },
+   {
+    "prompt": "It was quite surprise.",
+    "answer": [
+     "It was quite a surprise."
+    ]
+   },
+   {
+    "prompt": "There were quite lot of cars.",
+    "answer": [
+     "There were quite a lot of cars."
+    ]
+   }
+  ]
+ },
+ "wa-worth-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Worth doing, afraid to do",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "worth doing, afraid to do"
+  ],
+  "title": "Worth it, no point, no use",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "The castle is worth {seeing|to see|see}."
+   },
+   {
+    "text": "There’s no point {in waiting|to wait|of wait}."
+   },
+   {
+    "text": "It’s no use {crying|to cry|cry}."
+   },
+   {
+    "text": "What’s the point {of|for|to} having a bike if you never ride it?"
+   },
+   {
+    "text": "We had trouble {finding|to find|find} the hotel."
+   },
+   {
+    "text": "She spends hours {playing|to play|play} the piano."
+   },
+   {
+    "text": "He’s busy {cooking|to cook|cook} dinner."
+   }
+  ]
+ },
+ "wa-adj-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Worth doing, afraid to do",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "worth doing, afraid to do"
+  ],
+  "title": "Afraid to, afraid of",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "I held on tight because I was afraid ___.",
+    "options": [
+     "of falling",
+     "to fall",
+     "falling"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ask me anything. Don’t be afraid ___ questions.",
+    "options": [
+     "to ask",
+     "ask",
+     "of ask"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Are you interested ___ a language course?",
+    "options": [
+     "in doing",
+     "to do",
+     "for doing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m sorry ___ your birthday last week.",
+    "options": [
+     "for forgetting",
+     "to forget",
+     "forget"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m sorry ___ that you’re ill.",
+    "options": [
+     "to hear",
+     "for hearing",
+     "hear"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was kind ___ to help us.",
+    "options": [
+     "of you",
+     "from you",
+     "by you"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This question is easy ___.",
+    "options": [
+     "to answer",
+     "to answer it",
+     "answer"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wa-see-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Worth doing, afraid to do",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "worth doing, afraid to do"
+  ],
+  "title": "I saw him leave, I saw him leaving",
+  "description": "Choose the right form.",
+  "instructions": "Choose the right form.",
+  "items": [
+   {
+    "q": "I saw him ___ the door and go in.",
+    "options": [
+     "open",
+     "to open",
+     "opened"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When I walked past the flat, I could hear them ___.",
+    "options": [
+     "arguing",
+     "to argue",
+     "argued"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I can smell something ___ in the oven.",
+    "options": [
+     "burning",
+     "to burn",
+     "burns"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We watched our team ___ the final.",
+    "options": [
+     "win",
+     "to win",
+     "won"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I turned round and saw a dog ___ behind me.",
+    "options": [
+     "standing",
+     "to stand",
+     "stood"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the first ___?",
+    "options": [
+     "to arrive",
+     "arrive",
+     "arrived"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wa-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Worth doing, afraid to do",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "worth doing, afraid to do"
+  ],
+  "title": "To or -ing? Fix it",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "It’s not worth to go there.",
+    "answer": [
+     "It’s not worth going there.",
+     "It's not worth going there.",
+     "It isn’t worth going there.",
+     "It isn't worth going there.",
+     "It is not worth going there."
+    ]
+   },
+   {
+    "prompt": "There’s no point to argue.",
+    "answer": [
+     "There’s no point in arguing.",
+     "There's no point in arguing.",
+     "There’s no point arguing.",
+     "There's no point arguing.",
+     "There is no point in arguing."
+    ]
+   },
+   {
+    "prompt": "I spent an hour to clean the car.",
+    "answer": [
+     "I spent an hour cleaning the car."
+    ]
+   },
+   {
+    "prompt": "I saw him to leave.",
+    "answer": [
+     "I saw him leave.",
+     "I saw him leaving."
+    ]
+   },
+   {
+    "prompt": "She’s difficult to understand her.",
+    "answer": [
+     "She’s difficult to understand.",
+     "She's difficult to understand.",
+     "It’s difficult to understand her.",
+     "It's difficult to understand her.",
+     "She is difficult to understand."
+    ]
+   }
+  ]
+ },
+ "mv-able-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Modal verbs: be able to, could have",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "modal verbs: be able to, could have"
+  ],
+  "title": "Can, could or be able to?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I {haven’t been able to|haven’t could|can’t have} sleep this week."
+   },
+   {
+    "text": "In a year you’ll {be able to|can|could} speak well."
+   },
+   {
+    "text": "I’d like to {be able to|can|could} play the guitar."
+   },
+   {
+    "text": "The lift stopped, but we {managed to|could|can} get out."
+   },
+   {
+    "text": "My grandpa {could|can|was able} dance really well when he was young."
+   },
+   {
+    "text": "I looked everywhere, but I {couldn’t|can’t|didn’t can} find my keys."
+   }
+  ]
+ },
+ "mv-could-have-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Modal verbs: be able to, could have",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "modal verbs: be able to, could have"
+  ],
+  "title": "It could have been worse",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "You were lucky. You ___ yourself.",
+    "options": [
+     "could have hurt",
+     "can hurt",
+     "could hurted"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did you take a taxi? I ___ you.",
+    "options": [
+     "could have driven",
+     "can drive",
+     "could drove"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What shall we cook? We ___ pasta.",
+    "options": [
+     "could make",
+     "could have made",
+     "could to make"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We lost 3:2. It ___ worse.",
+    "options": [
+     "could have been",
+     "can be",
+     "could being"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The holiday was perfect. It ___ better.",
+    "options": [
+     "couldn’t have been",
+     "can’t be",
+     "couldn’t being"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m so hungry that I ___ a horse.",
+    "options": [
+     "could eat",
+     "could have eaten",
+     "could ate"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pr-time-end-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Prepositions: on time, in the end, arrive at, by",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "prepositions: on time, in the end, arrive at, by"
+  ],
+  "title": "On time, in time, in the end",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "The train left {on time|in time|at time}, at exactly 8:15."
+   },
+   {
+    "text": "We got there just {in time|on time|at time} to catch the last bus."
+   },
+   {
+    "text": "{At the end|In the end|On the end} of the film she goes home."
+   },
+   {
+    "text": "We looked at ten flats. {In the end|At the end|On the end} we took the first one."
+   },
+   {
+    "text": "At first I hated the job, but {in the end|at the end|to the end} I loved it."
+   },
+   {
+    "text": "We get our money at {the end|end|an end} of the month."
+   }
+  ]
+ },
+ "pr-arrive-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Prepositions: on time, in the end, arrive at, by",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "prepositions: on time, in the end, arrive at, by"
+  ],
+  "title": "Arrive at, get to, get home",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "We arrived ___ the airport at six.",
+    "options": [
+     "at",
+     "to",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They arrived ___ Prague yesterday.",
+    "options": [
+     "in",
+     "to",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What time did you get ___?",
+    "options": [
+     "home",
+     "to home",
+     "at home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She got ___ the car and drove away.",
+    "options": [
+     "into",
+     "to",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Welcome ___ Brno!",
+    "options": [
+     "to",
+     "in",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ve never been ___ Spain.",
+    "options": [
+     "to",
+     "at",
+     "into"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pr-by-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Prepositions: on time, in the end, arrive at, by",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "prepositions: on time, in the end, arrive at, by"
+  ],
+  "title": "By bike, on foot, by mistake",
+  "description": "Write by, on, in or with.",
+  "instructions": "Write by, on, in or with.",
+  "items": [
+   {
+    "text": "Sorry, I took your umbrella ___ mistake.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "You did that ___ purpose!",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "My sister goes to work ___ bike.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "We went there ___ my dad’s car.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "It’s not far. We can go ___ foot.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "The film is ___ a Czech director.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "She opened the box ___ a knife.",
+    "answer": [
+     "with"
+    ]
+   }
+  ]
+ },
+ "pn-own-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Possessives and pronouns",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "possessives and pronouns"
+  ],
+  "title": "My own room, on my own",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I want {my own|an own|the own} room."
+   },
+   {
+    "text": "She lives {on her own|by her own|on herself}."
+   },
+   {
+    "text": "Did you make this cake {by yourself|by your own|on yourself}?"
+   },
+   {
+    "text": "He cooks {his own|an own|own} dinner every day."
+   },
+   {
+    "text": "The children went home {by themselves|by their own|on themselves}."
+   },
+   {
+    "text": "A friend of {ours|us|our} works there."
+   }
+  ]
+ },
+ "pn-own-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "Possessives and pronouns",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "possessives and pronouns"
+  ],
+  "title": "Fix my own",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "She has an own car.",
+    "answer": [
+     "She has her own car.",
+     "She has a car of her own."
+    ]
+   },
+   {
+    "prompt": "I live by my own.",
+    "answer": [
+     "I live on my own.",
+     "I live by myself."
+    ]
+   },
+   {
+    "prompt": "He’s a friend of me.",
+    "answer": [
+     "He’s a friend of mine.",
+     "He's a friend of mine.",
+     "He is a friend of mine."
+    ]
+   },
+   {
+    "prompt": "We did it by ourself.",
+    "answer": [
+     "We did it by ourselves.",
+     "We did it ourselves.",
+     "We did it on our own."
+    ]
+   },
+   {
+    "prompt": "Do you have own room?",
+    "answer": [
+     "Do you have your own room?"
+    ]
+   }
+  ]
+ },
  "pcl-form-circle": {
   "type": "circle",
   "level": "C1",
