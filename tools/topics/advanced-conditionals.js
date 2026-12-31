@@ -1,5 +1,6 @@
 module.exports = {
   name: 'Advanced conditionals', cz: 'Podmínkové věty pro pokročilé', grammar: true, section: 'Grammar',
+  match: /^Advanced conditionals$/i, /* the road exercises of tools/roads carry the article's name */
   ids: ['formal-conditionals-c1-gap', 'formal-conditionals-c1-order', 'advcond-inversion-write', 'advcond-suppose-quiz', 'advcond-other-gap', 'advcond-build-order'], also: ['mixed-cond-quiz', 'mixed-cond-gap', 'advcond-time-circle'],
   intro: 'You know the four types. Real life mixes them: If I hadn’t missed that train, I wouldn’t be married to you now. Here are mixed conditionals, sentences without if, and the other phrases where a past form doesn’t mean the past.',
   czIntro: 'Čtyři typy už znáš. Život je ale míchá: If I hadn’t missed that train, I wouldn’t be married to you now. Tady najdeš smíšené podmínkové věty, věty bez if a další fráze, ve kterých minulý tvar neznamená minulost.',

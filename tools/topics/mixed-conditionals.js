@@ -2,6 +2,7 @@
    Checked against Cambridge Grammar (Conditionals: if), British Council LearnEnglish (Conditionals: third and mixed), BBC Learning English (Learn It: mixed conditionals; Intermediate, unit 24) and EF (Mixed conditional). */
 module.exports = {
   name: 'Mixed conditionals', cz: 'Smíšené podmínkové věty', grammar: true, section: 'Grammar',
+  match: /^Mixed conditionals$/i, /* the road exercises of tools/roads carry the article's name */
   ids: ['mixedcond-true-quiz', 'mixedcond-fact-gap', 'mixedcond-lost-dialogue', 'mixed-cond-quiz', 'mixed-cond-gap', 'advcond-time-circle'], also: ['b2-mixed-conditionals'],
   intro: 'One half of the sentence is about the past and the other half is about now. If I had slept well (then), I wouldn’t be tired (now). If I weren’t so shy (always), I would have talked to her (then). Ask “when?” for each half and give each half its own form.',
   czIntro: 'Jedna půlka věty mluví o minulosti a druhá o přítomnosti. If I had slept well (tehdy), I wouldn’t be tired (teď). If I weren’t so shy (pořád), I would have talked to her (tehdy). U každé půlky se zeptej „kdy?“ a dej jí její vlastní tvar.',
