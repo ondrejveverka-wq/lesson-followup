@@ -192,4 +192,24 @@ module.exports = {
     after: ['ff-things-quiz', 'mistake-16-choose', 'listen-chef-b1'],
     later: [['ff-actually-order', 'mistake-16-fix'], ['ff-meaning-b2-quiz', 'ff-swap-write']],
   },
+  'All, every, whole, each, none': {
+    after: ['ae-day-gap', 'ae-team-order', 'listen-class-trip-b1'],
+    later: [['ae-everybody-gap', 'ae-fix-write'], ['ae-verb-quiz', 'ae-survey-write']],
+  },
+  'Dependent prepositions': {
+    after: ['dp-feelings-gap', 'dp-noun-quiz', 'listen-career-advice-b1'],
+    later: [['dp-verb-gap', 'dp-hotel-order'], ['dp-noun-gap', 'dp-fix-write']],
+  },
+  'During, for, while, by, until': {
+    after: ['dw-deadline-circle', 'dw-which-quiz', 'listen-night-train-b1'],
+    later: [['dw-word-gap', 'dw-present-order'], ['dw-fix-write', 'dw-fix-two-write']],
+  },
+  'Bored or boring': {
+    after: ['ei-which-quiz', 'ei-after-gap', 'listen-after-film-b1'],
+    later: [['ei-museum-dialogue', 'ei-story-order'], ['ei-people-write', 'ei-fix-write']],
+  },
+  'Future continuous and future perfect': {
+    after: ['fc-which-quiz', 'fc-trip-order', 'listen-next-summer-b2'],
+    later: [['fc-plans-gap', 'fc-fix-write'], ['fc-form-gap', 'fc-report-write']],
+  },
 };

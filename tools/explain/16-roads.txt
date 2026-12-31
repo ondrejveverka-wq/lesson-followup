@@ -1368,6 +1368,203 @@ clothes-fix-write|1|Jeans is plural.|Jeans je množné číslo.
 clothes-fix-write|2|The opposite of put on is take off.|Opak put on je take off.
 clothes-fix-write|3|suit takes no to.|suit je bez to.
 clothes-fix-write|4|No “a” before a plural word.|Před množným číslem není a.
+iv-story-gap|0|wake, woke, woken.|wake, woke, woken.
+iv-story-gap|1|catch, caught, caught.|catch, caught, caught.
+iv-story-gap|2|write, wrote, written.|write, wrote, written.
+iv-story-gap|3|leave, left, left.|leave, left, left.
+iv-story-gap|4|find, found, found.|find, found, found.
+iv-done-circle|0|After have use the third form.|Po have je třetí tvar.
+iv-done-circle|1|After was in the passive: third form.|V trpném rodě po was: třetí tvar.
+iv-done-circle|2|No helping verb: the second form.|Bez pomocného slovesa: druhý tvar.
+iv-done-circle|3|After have: chosen.|Po have: chosen.
+iv-done-circle|4|No have, so began.|Bez have, proto began.
+iv-after-did-quiz|0|After didn’t use the first form.|Po didn’t je první tvar.
+iv-after-did-quiz|1|After did use the first form.|Po did je první tvar.
+iv-after-did-quiz|2|cost, cost, cost.|cost, cost, cost.
+iv-after-did-quiz|3|teach, taught, taught.|teach, taught, taught.
+iv-after-did-quiz|4|After have: forgotten.|Po have: forgotten.
+iv-news-order|0|has + third form.|has + třetí tvar.
+iv-news-order|1|was + third form.|was + třetí tvar.
+iv-news-order|2|have + third form.|have + třetí tvar.
+iv-news-order|3|did + first form.|did + první tvar.
+iv-news-order|4|drive, drove, driven.|drive, drove, driven.
+advcond-formal-quiz|0|Should you need = if you need.|Should you need = if you need.
+advcond-formal-quiz|1|Had I known = if I had known.|Had I known = if I had known.
+advcond-formal-quiz|2|Were + subject + to.|Were + podmět + to.
+advcond-formal-quiz|3|But for + noun = if it hadn’t been for.|But for + jméno = nebýt.
+advcond-formal-quiz|4|Provided that = only if.|Provided that = jen pokud.
+advcond-link-circle|0|Unless = if not, followed by a sentence.|Unless = pokud ne.
+advcond-link-circle|1|Otherwise = if not, then.|Otherwise = jinak.
+advcond-link-circle|2|Supposing asks you to imagine.|Supposing znamená dejme tomu.
+advcond-link-circle|3|Even if changes nothing.|Even if: nic to nemění.
+advcond-link-circle|4|It’s time + past form.|It’s time + minulý tvar.
+advcond-meeting-dialogue|d0|Suppose = imagine that.|Suppose = dejme tomu.
+advcond-meeting-dialogue|d1|Should that happen = if it happens.|Should that happen = kdyby k tomu došlo.
+advcond-meeting-dialogue|d2|Were we to = if we were to.|Were we to = kdybychom měli.
+advcond-meeting-dialogue|d3|Had + subject = if we had.|Had + podmět = kdybychom.
+advcond-meeting-dialogue|d4|I’d rather you + past form.|I’d rather you + minulý tvar.
+advcond-inversion-order|0|In the negative, not follows the person.|V záporu stojí not za osobou.
+advcond-inversion-order|1|Should + person + verb.|Should + osoba + sloveso.
+advcond-inversion-order|2|Were it not for = but for.|Were it not for = nebýt.
+advcond-inversion-order|3|Past condition, present result.|Podmínka v minulosti, výsledek teď.
+advcond-inversion-order|4|Unless takes a positive verb.|Po unless je kladné sloveso.
+beused-habit-write|0|After be used to comes -ing.|Po be used to je -ing.
+beused-habit-write|1|get used to + -ing.|get used to + -ing.
+beused-habit-write|2|used to + verb for the past.|used to + sloveso o minulosti.
+beused-habit-write|3|be used to + noun.|be used to + jméno.
+beused-habit-write|4|After didn’t: use to.|Po didn’t: use to.
+beused-city-quiz|0|It is normal for me now: be used to.|Teď je to pro mě normální: be used to.
+beused-city-quiz|1|A past state: used to + verb.|Minulý stav: used to + sloveso.
+beused-city-quiz|2|The change: get used to.|Ta změna: get used to.
+beused-city-quiz|3|used to + -ing here.|Tady used to + -ing.
+beused-city-quiz|4|get used to + -ing.|get used to + -ing.
+beused-job-gap|0|be used to = it is normal.|be used to = je to normální.
+beused-job-gap|1|getting used to = becoming normal.|getting used to = zvykám si.
+beused-job-gap|2|used to = a past habit.|used to = dřívější zvyk.
+beused-job-gap|3|After did: use to.|Po did: use to.
+beused-job-gap|4|get used to.|get used to.
+beused-abroad-dialogue|d0|Yet in a question means “už”.|Yet v otázce znamená už.
+beused-abroad-dialogue|d1|get used to + -ing.|get used to + -ing.
+beused-abroad-dialogue|d2|A past habit + verb.|Dřívější zvyk + sloveso.
+beused-abroad-dialogue|d3|A past habit: didn’t use to.|Dřívější zvyk: didn’t use to.
+beused-abroad-dialogue|d4|will be used to = it will be normal.|will be used to = bude to normální.
+conc-despite-gap|0|Despite + noun.|Despite + jméno.
+conc-despite-gap|1|Although + subject + verb.|Although + podmět + sloveso.
+conc-despite-gap|2|However stands alone between commas.|However stojí samo mezi čárkami.
+conc-despite-gap|3|Despite + -ing.|Despite + -ing.
+conc-despite-gap|4|Although + a whole sentence.|Although + celá věta.
+conc-report-quiz|0|Whereas sets two facts side by side.|Whereas staví dvě fakta vedle sebe.
+conc-report-quiz|1|While can mean although.|While může znamenat ačkoli.
+conc-report-quiz|2|Nevertheless starts a new sentence.|Nevertheless začíná novou větu.
+conc-report-quiz|3|In spite of.|In spite of.
+conc-report-quiz|4|However + adjective or adverb = no matter how.|However + přídavné jméno nebo příslovce = ať sebevíc.
+conc-rewrite-circle|0|Adjective + as + subject = although.|Přídavné jméno + as + podmět = ačkoli.
+conc-rewrite-circle|1|Try as he might is a fixed pattern.|Try as he might je ustálený vzorec.
+conc-rewrite-circle|2|Much as = although very much.|Much as = ačkoli velmi.
+conc-rewrite-circle|3|Even though + sentence.|Even though + věta.
+conc-rewrite-circle|4|Even so links to the sentence before.|Even so navazuje na předchozí větu.
+conc-debate-dialogue|d0|Although + subject + verb.|Although + podmět + sloveso.
+conc-debate-dialogue|d1|Even so = in spite of that.|Even so = i tak.
+conc-debate-dialogue|d2|Despite + -ing.|Despite + -ing.
+conc-debate-dialogue|d3|Whereas joins two facts.|Whereas spojuje dvě fakta.
+conc-debate-dialogue|d4|Much as = although.|Much as = ačkoli.
+ell-short-quiz|0|To stands for “to stay”.|To zastupuje to stay.
+ell-short-quiz|1|Hope not replaces a negative sentence.|Hope not nahrazuje zápornou větu.
+ell-short-quiz|2|One replaces a countable noun.|One nahrazuje počitatelné jméno.
+ell-short-quiz|3|So + the helping verb of the first part.|So + pomocné sloveso z první části.
+ell-short-quiz|4|The adjective alone is enough after he’s.|Po he’s stačí samotné přídavné jméno.
+ell-office-dialogue|d0|To replaces “to send them”.|To nahrazuje to send them.
+ell-office-dialogue|d1|Say so replaces the whole idea.|Say so nahrazuje celou myšlenku.
+ell-office-dialogue|d2|Plural: ones.|Množné číslo: ones.
+ell-office-dialogue|d3|Could have, with the main verb left out.|Could have s vynechaným slovesem.
+ell-office-dialogue|d4|Think to = remember to do it.|Think to = napadlo mě to udělat.
+ell-leave-order|0|to stands for “to come”.|to zastupuje to come.
+ell-leave-order|1|one replaces the noun.|one nahrazuje jméno.
+ell-leave-order|2|have stands for “have finished”.|have zastupuje have finished.
+ell-leave-order|3|rather not + nothing.|rather not bez dalšího.
+ell-leave-order|4|If so = if that is true.|If so = pokud ano.
+ell-do-so-circle|0|Do so replaces an action.|Do so nahrazuje činnost.
+ell-do-so-circle|1|If not = if it isn’t.|If not = jestli ne.
+ell-do-so-circle|2|It seems so.|It seems so.
+ell-do-so-circle|3|Keep to after able.|Po able zůstává to.
+ell-do-so-circle|4|Do replaces run.|Do nahrazuje run.
+hedge-report-quiz|0|Impersonal passive: is believed to.|Neosobní trpný rod: is believed to.
+hedge-report-quiz|1|It is expected that.|It is expected that.
+hedge-report-quiz|2|Appear to = seem to.|Appear to = zdát se.
+hedge-report-quiz|3|A past event: to have been.|Minulá událost: to have been.
+hedge-report-quiz|4|May well = quite possibly.|May well = dost možná.
+hedge-soft-order|0|It would seem = a soft “it seems”.|It would seem je jemné it seems.
+hedge-soft-order|1|There is reason to believe.|There is reason to believe.
+hedge-soft-order|2|is said to + verb.|is said to + sloveso.
+hedge-soft-order|3|to some extent limits the claim.|to some extent tvrzení zmírňuje.
+hedge-soft-order|4|It has been suggested that.|It has been suggested that.
+hedge-meeting-dialogue|d0|appears to softens the claim.|appears to tvrzení zmírňuje.
+hedge-meeting-dialogue|d1|are reported to + verb.|are reported to + sloveso.
+hedge-meeting-dialogue|d2|It could be argued that.|It could be argued that.
+hedge-meeting-dialogue|d3|remains to be seen.|remains to be seen.
+mixedcond-then-now-circle|0|Past condition, result now: would + verb.|Podmínka tehdy, výsledek teď: would + sloveso.
+mixedcond-then-now-circle|1|The if-part is about the past: had saved.|If-část je o minulosti: had saved.
+mixedcond-then-now-circle|2|Always true, past result: would have.|Trvalá podmínka, minulý výsledek: would have.
+mixedcond-then-now-circle|3|No would in the if-part.|V if-části není would.
+mixedcond-then-now-circle|4|The flight is in the past.|Let je v minulosti.
+mixedcond-regret-write|0|No would in the if-part.|V if-části není would.
+mixedcond-regret-write|1|The result needs would.|Ve výsledku musí být would.
+mixedcond-regret-write|2|A past result: would have.|Minulý výsledek: would have.
+mixedcond-regret-write|3|then points to the past: had studied.|then ukazuje do minulosti: had studied.
+mixedcond-regret-write|4|The key was lost in the past.|Klíč ztratil v minulosti.
+mixedcond-pairs-quiz|0|A result now: wouldn’t + verb.|Výsledek teď: wouldn’t + sloveso.
+mixedcond-pairs-quiz|1|His character, a past result.|Jeho povaha, minulý výsledek.
+mixedcond-pairs-quiz|2|The stopping is in the past.|Přestala v minulosti.
+mixedcond-pairs-quiz|3|A lasting fear: past form.|Trvalý strach: minulý tvar.
+mixedcond-pairs-quiz|4|Result now: wouldn’t be.|Výsledek teď: wouldn’t be.
+mixedcond-chain-order|0|had + participle, would + verb.|had + příčestí, would + sloveso.
+mixedcond-chain-order|1|past form, would have.|minulý tvar, would have.
+mixedcond-chain-order|2|The result can come first.|Výsledek může být první.
+mixedcond-chain-order|3|weren’t for a lasting fact.|weren’t pro trvalý fakt.
+mixedcond-chain-order|4|would be doing = in progress now.|would be doing = právě probíhá.
+nom-style-quiz|0|introduce, introduction.|introduce, introduction.
+nom-style-quiz|1|A rise in.|A rise in.
+nom-style-quiz|2|fail to, failure to.|fail to, failure to.
+nom-style-quiz|3|decide, decision.|decide, decision.
+nom-style-quiz|4|The act of opening.|Samotný akt otevření.
+nom-formal-circle|0|make a decision.|make a decision.
+nom-formal-circle|1|give consideration to.|give consideration to.
+nom-formal-circle|2|arrive, arrival.|arrive, arrival.
+nom-formal-circle|3|grow, growth.|grow, growth.
+nom-formal-circle|4|likely, likelihood.|likely, likelihood.
+nom-news-order|0|discover, discovery.|discover, discovery.
+nom-news-order|1|improve, improvement in.|improve, improvement in.
+nom-news-order|2|refuse to, refusal to.|refuse to, refusal to.
+nom-news-order|3|demand for.|demand for.
+nom-news-order|4|close, closure.|close, closure.
+nom-memo-gap|0|complete, completion.|complete, completion.
+nom-memo-gap|1|permit, permission.|permit, permission.
+nom-memo-gap|2|safe, safety.|safe, safety.
+nom-memo-gap|3|explain, explanation.|explain, explanation.
+nom-memo-gap|4|assist, assistance.|assist, assistance.
+nom-lecture-dialogue|d0|a rapid increase in.|a rapid increase in.
+nom-lecture-dialogue|d1|react, reaction.|react, reaction.
+nom-lecture-dialogue|d2|reading is the activity.|reading je ta činnost.
+nom-lecture-dialogue|d3|simple, simplicity.|simple, simplicity.
+pcl-story-quiz|0|The subject does the action: -ing.|Podmět děj dělá: -ing.
+pcl-story-quiz|1|The house was built: past participle.|Dům byl postaven: příčestí minulé.
+pcl-story-quiz|2|Having + participle = after doing.|Having + příčestí = poté co.
+pcl-story-quiz|3|The man is doing it: -ing.|Ten muž to dělá: -ing.
+pcl-story-quiz|4|The photos were taken.|Fotky byly pořízeny.
+pcl-report-write|0|Not + -ing gives the reason.|Not + -ing udává důvod.
+pcl-report-write|1|The town is seen: participle.|Město je viděno: příčestí.
+pcl-report-write|2|After the clause comes a normal sentence.|Po části s příčestím je normální věta.
+pcl-report-write|3|After + -ing.|After + -ing.
+pcl-report-write|4|While + -ing.|While + -ing.
+subj-advice-circle|0|After insist that: the basic form.|Po insist that: základní tvar.
+subj-advice-circle|1|Subjunctive be.|Konjunktiv be.
+subj-advice-circle|2|suggest that + basic form.|suggest that + základní tvar.
+subj-advice-circle|3|ordered that + be + participle.|ordered that + be + příčestí.
+subj-advice-circle|4|Negative subjunctive: not + verb.|Záporný konjunktiv: not + sloveso.
+subj-report-quiz|0|deny + -ing.|deny + -ing.
+subj-report-quiz|1|accuse somebody of.|accuse somebody of.
+subj-report-quiz|2|apologise for.|apologise for.
+subj-report-quiz|3|urge somebody to.|urge somebody to.
+subj-report-quiz|4|admit + having done.|admit + having done.
+subj-meeting-dialogue|d0|demand that + be.|demand that + be.
+subj-meeting-dialogue|d1|agree to + verb.|agree to + sloveso.
+subj-meeting-dialogue|d2|warn somebody not to.|warn somebody not to.
+subj-meeting-dialogue|d3|necessary that + basic form.|necessary that + základní tvar.
+subj-formal-gap|0|request that + be.|request that + be.
+subj-formal-gap|1|important that + be.|important that + be.
+subj-formal-gap|2|No -s in the subjunctive.|V konjunktivu není -s.
+subj-formal-gap|3|propose that + basic form.|propose that + základní tvar.
+subj-formal-gap|4|not + be.|not + be.
+subj-news-order|0|deny having done.|deny having done.
+subj-news-order|1|insist that + basic form.|insist that + základní tvar.
+subj-news-order|2|blame for + -ing.|blame for + -ing.
+subj-news-order|3|offer to + verb.|offer to + sloveso.
+subj-news-order|4|advise that + be.|advise that + be.
+subj-style-write|0|suggest + -ing, not to.|suggest + -ing, ne to.
+subj-style-write|1|accuse of.|accuse of.
+subj-style-write|2|insist on + -ing.|insist on + -ing.
+subj-style-write|3|regret to inform is a formal phrase.|regret to inform je formální obrat.
+subj-style-write|4|promise to + verb.|promise to + sloveso.
 pcl-form-circle|0|Not stands before the -ing form. Don’t cannot start this clause.|Not stojí před tvarem na -ing. Don’t na začátku být nemůže.
 pcl-form-circle|1|One thing happened before the other, and we did both: having + past participle.|Jedna věc se stala dřív než druhá a obě jsme udělali my: having + příčestí minulé.
 pcl-form-circle|2|A letter doesn’t write. Somebody wrote it, so the meaning is passive.|Dopis nepíše, někdo ho napsal. Význam je trpný.
@@ -2669,6 +2866,21 @@ listen-lost-tourist-b1|2|He asks about cash. She says: “No, I’m afraid they 
 listen-lost-tourist-b1|3|You hear: “I left my card at the hotel.”|Uslyšíš, že ji nechal v hotelu.
 listen-lost-tourist-b1|4|You hear: “there is a green door and a small bakery next to it”.|Uslyšíš o zelených dveřích a malé pekárně.
 listen-lost-tourist-b1|5|You hear: “I’m standing in front of it, aren’t I?” “You are.”|Uslyšíš, že stojí přímo před hotelem.
+listen-class-trip-b1|0|You hear: “none of the boys from the back row”|Uslyšíš „none of the boys from the back row“.
+listen-class-trip-b1|1|They should bring water, and “each of them forgot it”.|Měli si vzít vodu a „each of them forgot it“.
+listen-class-trip-b1|2|You hear: “We have thirty students.”|Uslyšíš „thirty students“.
+listen-career-advice-b1|0|You hear: “I’m good at fixing things.”|Uslyšíš „good at fixing things“.
+listen-career-advice-b1|1|You hear: “they pay for your course”|Uslyšíš „they pay for your course“.
+listen-career-advice-b1|2|You hear: “I’m tired of sitting at a desk.”|Uslyšíš „tired of sitting at a desk“.
+listen-night-train-b1|0|You hear: “I’m working until nine”|Uslyšíš „until nine“.
+listen-night-train-b1|1|You hear: “We’re on the train for eleven hours.”|Uslyšíš „for eleven hours“.
+listen-night-train-b1|2|You hear: “during my lunch break”|Uslyšíš „during my lunch break“.
+listen-after-film-b1|0|You hear: “the story was confusing”|Uslyšíš „confusing“.
+listen-after-film-b1|1|You hear: “Mainly because I woke up.”|Uslyšíš „because I woke up“.
+listen-after-film-b1|2|You hear: “I’m not interested in films about mountains.”|Uslyšíš „films about mountains“.
+listen-next-summer-b2|0|You hear: “I’ll be cycling through Norway.”|Uslyšíš „cycling through Norway“.
+listen-next-summer-b2|1|You hear: “By May I’ll have paid off the car.”|Uslyšíš „paid off the car“.
+listen-next-summer-b2|2|You hear: “I’ll have worked here for ten years”|Uslyšíš „for ten years“.
 listen-mess-a2|0|You hear: “Mum is coming home in an hour!”|Uslyšíš „in an hour“.
 listen-mess-a2|1|Dan says to Lukas: “You do the washing-up.”|Dan říká Lukasovi, ať umyje nádobí.
 listen-mess-a2|2|You hear: “You made pancakes at midnight.”|Uslyšíš, že dělal palačinky.

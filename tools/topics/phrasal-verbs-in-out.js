@@ -68,6 +68,6 @@ ${tbl(['Verb', 'Czech', 'Example'], [
   links: ['Phrasal verbs', 'Phrasal verbs: on, off', 'Phrasal verbs: up, down', 'Phrasal verbs: away, back'],
   glyph: (Y) => `<path d="M20 9h7v18h-7"/><path d="M8 18h12M16 14l4 4-4 4" stroke="${Y}"/>`,
   worksheet: { gapHead: 'Write in or out.', rule: 'in = into a place, out = out of a place. find out, work out, sort out = get an answer. run out of = have no more. it goes in the middle: Fill it in.',
-    gaps: [['Come ___ and sit down.', 'A2'], ['I want to find ___ who did it.', 'B1'], ['Please fill ___ your name here.', 'B1'], ['We’ve run ___ of milk.', 'B1'], ['Your phone is dead. Plug it ___.', 'B1'], ['The firemen put the fire ___.', 'B1']],
+    gaps: [['Come ___ and sit down.', 'B1'], ['I want to find ___ who did it.', 'B1'], ['Please fill ___ your name here.', 'B1'], ['We’ve run ___ of milk.', 'B1'], ['Your phone is dead. Plug it ___.', 'B1'], ['The firemen put the fire ___.', 'B1']],
     choices: [['Here’s the form. Can you ___?', ['fill it in', 'fill in it', 'fill it'], 'B1'], ['He got ___ the car.', ['out of', 'out', 'out from'], 'B1'], ['She ___ out that he was right.', ['found', 'finded', 'find'], 'B1'], ['We have to ___ out this problem.', ['sort', 'eat', 'go'], 'B1'], ['The weather ___ out to be nice.', ['turned', 'pointed', 'gave'], 'B1']] },
 };
