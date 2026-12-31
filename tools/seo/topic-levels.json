@@ -32,6 +32,7 @@
 "False friends":["B1","B2"],
 "Family Trees":["A1"],
 "Future forms":["A2","B1"],
+"Have and have got":["A1","A2"],
 "Have something done":["B1","B2"],
 "Hedging and impersonal passives":["C1"],
 "Hotel stay":["A2"],
@@ -75,6 +76,7 @@
 "Say, tell, speak, talk":["A2","B1"],
 "Shopping":["A2","B1"],
 "Short stories":["A2","B1"],
+"Singular and plural":["A1","A2"],
 "Small talk: start, keep going, finish":["A2","B1"],
 "So, such, too, enough":["A2","B1"],
 "Solve it by phone":["A1"],
@@ -97,4 +99,5 @@
 "What's happening right now?":["A1"],
 "Wishes":["B1","B2"],
 "Word Drill":["A2","B1"],
-"Word formation":["B1","B2"]}
+"Word formation":["B1","B2"],
+"Word order":["A1","A2"]}

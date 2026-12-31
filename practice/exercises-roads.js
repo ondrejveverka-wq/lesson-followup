@@ -1164,6 +1164,590 @@ const ADD = {
    }
   ]
  },
+ "hg-forms-circle": {
+  "type": "circle",
+  "level": "A1",
+  "pack": "Have and have got",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have and have got"
+  ],
+  "title": "Have got: which form?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Our neighbours {have got|has got|are got} a very loud dog."
+   },
+   {
+    "text": "My grandma {has got|have got|is got} a new phone."
+   },
+   {
+    "text": "I {haven’t got|hasn’t got|don’t got} any cash. Can I pay by card?"
+   },
+   {
+    "text": "{Has|Have|Does} your flat got a balcony?"
+   },
+   {
+    "text": "Tom {hasn’t got|haven’t got|isn’t got} a car. He goes by bus."
+   },
+   {
+    "text": "“Have you got a minute?” “Yes, I {have|have got|do}.”"
+   },
+   {
+    "text": "We {’ve got|’s got|’re got} two cats and a rabbit."
+   }
+  ]
+ },
+ "hg-have-or-got-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Have and have got",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have and have got"
+  ],
+  "title": "Do you have or have you got?",
+  "description": "Write one word: do, does, did, have, has, had, don’t or doesn’t.",
+  "instructions": "Write one word: do, does, did, have, has, had, don’t or doesn’t.",
+  "items": [
+   {
+    "text": "___ you got a charger? My phone is dead.",
+    "answer": [
+     "Have"
+    ]
+   },
+   {
+    "text": "___ you have a charger? My phone is dead.",
+    "answer": [
+     "Do"
+    ]
+   },
+   {
+    "text": "My brother ___ have a driving licence. He’s only sixteen.",
+    "answer": [
+     "doesn’t",
+     "doesn't"
+    ]
+   },
+   {
+    "text": "___ this hotel have a car park?",
+    "answer": [
+     "Does"
+    ]
+   },
+   {
+    "text": "When I was ten, I ___ long hair.",
+    "answer": [
+     "had"
+    ]
+   },
+   {
+    "text": "___ you have a pet when you were a child?",
+    "answer": [
+     "Did"
+    ]
+   },
+   {
+    "text": "She ___ got a sister, but she’s got three brothers.",
+    "answer": [
+     "hasn’t",
+     "hasn't",
+     "has not"
+    ]
+   }
+  ]
+ },
+ "hg-breakfast-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Have and have got",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have and have got"
+  ],
+  "title": "I have breakfast: when is got wrong?",
+  "description": "Tap the right words. Is it a thing you own, or something you do?",
+  "instructions": "Tap the right words. Is it a thing you own, or something you do?",
+  "items": [
+   {
+    "text": "I usually {have|have got|am having} breakfast at seven."
+   },
+   {
+    "text": "Where’s Lucie? She {’s having|’s got|has got} a shower."
+   },
+   {
+    "text": "We {have|are having|are got} a big garden behind the house."
+   },
+   {
+    "text": "Bye, and {have|have got|having} a good time!"
+   },
+   {
+    "text": "What time {do you have|have you got|are you have} lunch at work?"
+   },
+   {
+    "text": "I can’t come today. I {’ve got|’m having|having} a headache."
+   },
+   {
+    "text": "They {had|had got|were have} a party last Friday."
+   }
+  ]
+ },
+ "hg-lost-bag-dialogue": {
+  "type": "dialogue",
+  "level": "A2",
+  "pack": "Have and have got",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have and have got"
+  ],
+  "title": "At the lost property office",
+  "description": "Write the missing word.",
+  "instructions": "Write the missing word.",
+  "lines": [
+   [
+    "Clerk",
+    "Good morning. How can I help?"
+   ],
+   [
+    "Klára",
+    "Hello. I lost my backpack on the train. {Have} you got it here?"
+   ],
+   [
+    "Clerk",
+    "Maybe. We {’ve|'ve|have} got about twenty backpacks. What colour is yours?"
+   ],
+   [
+    "Klára",
+    "It’s blue, and it {’s|'s|has} got a white star on the front."
+   ],
+   [
+    "Clerk",
+    "{Does} it have your name inside?"
+   ],
+   [
+    "Klára",
+    "No, it {doesn’t|doesn't|does not}. But my keys are in the small pocket."
+   ],
+   [
+    "Clerk",
+    "Is this it? You’re lucky. Yesterday we {didn’t|didn't|did not} have a single blue one."
+   ]
+  ]
+ },
+ "pl-is-or-are-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Singular and plural",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "singular and plural"
+  ],
+  "title": "Is or are? People, news, scissors",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "These jeans {are|is|be} too short for me."
+   },
+   {
+    "text": "The news {is|are|were} good. We can move in on Friday!"
+   },
+   {
+    "text": "A lot of people {work|works|is working} from home now."
+   },
+   {
+    "text": "Where {are|is|was} the scissors?"
+   },
+   {
+    "text": "Maths {is|are|were} my son’s favourite subject."
+   },
+   {
+    "text": "The police {are|is|has} looking for the driver."
+   },
+   {
+    "text": "Two hours {is|are|were} a long time to wait in the rain."
+   },
+   {
+    "text": "My glasses {are|is|has} on the kitchen table."
+   }
+  ]
+ },
+ "pl-pair-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Singular and plural",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "singular and plural"
+  ],
+  "title": "One pair of trousers",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "I need ___ for the winter.",
+    "options": [
+     "a new pair of gloves",
+     "a new gloves",
+     "a new pair of glove"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She bought ___ in the sale.",
+    "options": [
+     "two pairs of jeans",
+     "two pair of jean",
+     "two jean"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have ___ for you.",
+    "options": [
+     "some good news",
+     "a good news",
+     "some good new"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There were only three ___ on the bus.",
+    "options": [
+     "people",
+     "persones",
+     "peoples"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Those ___ live next door.",
+    "options": [
+     "children",
+     "childs",
+     "childrens"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He’s ___. He works at the station in Zlín.",
+    "options": [
+     "a police officer",
+     "a police",
+     "a polices"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There are four ___ in the drawer.",
+    "options": [
+     "knives",
+     "knifes",
+     "knive"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pl-fix-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "Singular and plural",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "singular and plural"
+  ],
+  "title": "Fix the plural",
+  "description": "One word is wrong. Write the whole sentence correctly.",
+  "instructions": "One word is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "My trousers is wet.",
+    "answer": [
+     "My trousers are wet."
+    ]
+   },
+   {
+    "prompt": "The news are bad.",
+    "answer": [
+     "The news is bad."
+    ]
+   },
+   {
+    "prompt": "Two womans are waiting outside.",
+    "answer": [
+     "Two women are waiting outside."
+    ]
+   },
+   {
+    "prompt": "My foots hurt.",
+    "answer": [
+     "My feet hurt."
+    ]
+   },
+   {
+    "prompt": "People here is friendly.",
+    "answer": [
+     "People here are friendly."
+    ]
+   },
+   {
+    "prompt": "I washed the tomatos.",
+    "answer": [
+     "I washed the tomatoes."
+    ]
+   }
+  ]
+ },
+ "wo-build-order": {
+  "type": "order",
+  "level": "A1",
+  "pack": "Word order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word order"
+  ],
+  "title": "Who does what?",
+  "description": "Put the words in order. Start with the person.",
+  "instructions": "Put the words in order. Start with the person.",
+  "items": [
+   {
+    "text": "My sister drinks coffee.",
+    "hint": "Moje sestra pije kávu."
+   },
+   {
+    "text": "Tom likes his job very much.",
+    "hint": "Tom má svou práci moc rád."
+   },
+   {
+    "text": "We watch films at home.",
+    "hint": "Díváme se doma na filmy."
+   },
+   {
+    "text": "The children play football in the park.",
+    "hint": "Děti hrají v parku fotbal."
+   },
+   {
+    "text": "Eva speaks English well.",
+    "hint": "Eva mluví dobře anglicky."
+   },
+   {
+    "text": "I put my keys on the table.",
+    "hint": "Klíče dávám na stůl."
+   }
+  ]
+ },
+ "wo-place-time-order": {
+  "type": "order",
+  "level": "A2",
+  "pack": "Word order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word order"
+  ],
+  "title": "Place first, then time",
+  "description": "Put the words in order.",
+  "instructions": "Put the words in order.",
+  "items": [
+   {
+    "text": "We’re going to Prague on Saturday.",
+    "alt": [
+     "On Saturday we’re going to Prague."
+    ],
+    "hint": "V sobotu jedeme do Prahy."
+   },
+   {
+    "text": "She takes the kids to school every morning.",
+    "alt": [
+     "Every morning she takes the kids to school."
+    ],
+    "hint": "Každé ráno vodí děti do školy."
+   },
+   {
+    "text": "I met an old friend at the station yesterday.",
+    "alt": [
+     "Yesterday I met an old friend at the station."
+    ],
+    "hint": "Včera jsem na nádraží potkal starého kamaráda."
+   },
+   {
+    "text": "They have lived in this house for ten years.",
+    "alt": [
+     "For ten years they have lived in this house."
+    ],
+    "hint": "V tomhle domě bydlí deset let."
+   },
+   {
+    "text": "He left his umbrella on the bus last week.",
+    "alt": [
+     "Last week he left his umbrella on the bus."
+    ],
+    "hint": "Minulý týden nechal v autobuse deštník."
+   },
+   {
+    "text": "Did you go to work by car today?",
+    "hint": "Jel jsi dneska do práce autem?"
+   }
+  ]
+ },
+ "wo-which-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Word order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word order"
+  ],
+  "title": "Which place is right?",
+  "description": "Tap the part that is in the right order.",
+  "instructions": "Tap the part that is in the right order.",
+  "items": [
+   {
+    "text": "I like {this song very much|very much this song}."
+   },
+   {
+    "text": "She always {speaks English|English speaks} at work."
+   },
+   {
+    "text": "We go {to the mountains every winter|every winter to the mountains}."
+   },
+   {
+    "text": "{Yesterday I lost|Yesterday lost I} my wallet."
+   },
+   {
+    "text": "He opened {the window quickly|quickly the window}."
+   },
+   {
+    "text": "You {have to be|to be have} at the airport by eight."
+   },
+   {
+    "text": "My parents {bought a flat in Brno|bought in Brno a flat}."
+   }
+  ]
+ },
+ "wo-fix-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "Word order",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word order"
+  ],
+  "title": "Fix the word order",
+  "description": "The words are right, the order is Czech. Write the sentence in English order.",
+  "instructions": "The words are right, the order is Czech. Write the sentence in English order.",
+  "items": [
+   {
+    "prompt": "I like very much your new flat.",
+    "answer": [
+     "I like your new flat very much."
+    ]
+   },
+   {
+    "prompt": "Yesterday called me Petr.",
+    "answer": [
+     "Yesterday Petr called me",
+     "Petr called me yesterday"
+    ]
+   },
+   {
+    "prompt": "She drinks every morning tea.",
+    "answer": [
+     "She drinks tea every morning",
+     "Every morning she drinks tea"
+    ]
+   },
+   {
+    "prompt": "We were on Sunday at home.",
+    "answer": [
+     "We were at home on Sunday",
+     "On Sunday we were at home"
+    ]
+   },
+   {
+    "prompt": "He speaks very well German.",
+    "answer": [
+     "He speaks German very well."
+    ]
+   },
+   {
+    "prompt": "Every Friday play we volleyball.",
+    "answer": [
+     "Every Friday we play volleyball.",
+     "We play volleyball every Friday."
+    ]
+   }
+  ]
+ },
+ "pl-spelling-gap": {
+  "type": "gap",
+  "level": "A1",
+  "pack": "Singular and plural",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "singular and plural"
+  ],
+  "title": "One city, two cities",
+  "description": "Write the plural of the word in brackets.",
+  "instructions": "Write the plural of the word in brackets.",
+  "items": [
+   {
+    "text": "We have two ___ at home. (dog)",
+    "answer": [
+     "dogs"
+    ]
+   },
+   {
+    "text": "Mum washed all the ___. (glass)",
+    "answer": [
+     "glasses"
+    ]
+   },
+   {
+    "text": "There are four ___ in the hall. (box)",
+    "answer": [
+     "boxes"
+    ]
+   },
+   {
+    "text": "Prague and Vienna are big ___. (city)",
+    "answer": [
+     "cities"
+    ]
+   },
+   {
+    "text": "Those ___ are in my class. (boy)",
+    "answer": [
+     "boys"
+    ]
+   },
+   {
+    "text": "How many ___ do you have? (child)",
+    "answer": [
+     "children"
+    ]
+   },
+   {
+    "text": "Brush your ___ before bed. (tooth)",
+    "answer": [
+     "teeth"
+    ]
+   }
+  ]
+ },
  "pcl-form-circle": {
   "type": "circle",
   "level": "C1",

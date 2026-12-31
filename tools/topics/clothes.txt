@@ -1,0 +1,56 @@
+topic: Clothes
+title: Wear it, put it on, try it on
+lead: Czech uses one family of words: nosit, obléct si, mít na sobě. English chooses between wear, put on, get dressed and try on. Learn these four and three words for the shop, and you can talk about any outfit. ~ „Nosit“, „obléct si“, „mít na sobě“: angličtina vybírá mezi wear, put on, get dressed a try on. Stačí tahle čtyři slovesa a tři slova do obchodu a popíšeš každé oblečení.
+ws: wear = have it on your body. put on = the moment you do it. fit = the right size. suit = it looks good on you.
+wg: It’s cold. ___ on your hat. | Put | A1
+wg: She’s ___ a green coat today. | wearing | A2
+wg: Please ___ off your shoes in the hall. | take | A1
+wg: These jeans don’t ___. They’re too small. | fit | A2
+wg: Blue really ___ you. | suits | A2
+wg: I bought a new ___ of jeans. | pair | A2
+wg: My clothes ___ wet. | are | A1
+see: Shopping; Have and have got; Singular and plural
+src: Oxford Learner’s Dictionaries
+## Wear or put on? || Wear, nebo put on?
+| Verb | Use it for | Example
+| **wear** ~ nosit, mít na sobě | the clothes are on your body | She’s wearing a green coat.
+| **put on** ~ obléct si, obout si, nasadit si | the moment you do it | Put on your hat, it’s cold.
+| **take off** ~ svléknout si, zout si, sundat si | the opposite of put on | Take off your shoes, please.
+| **get dressed** ~ obléct se | put on all your clothes | I get dressed after breakfast.
+| **try on** ~ zkusit si | put it on to see if it is good | Can I try on these boots?
+Talk about today with -ing: I**’m wearing** jeans. Talk about what is usual without it: I **wear** a suit to work. Practise all four verbs: [[clothes-quiz|wear, put on, try on, take off]]. ~ Dneska: I’m wearing jeans (mám na sobě). Běžně: I wear a suit to work (nosím).
+Sort the clothes first: [[clothes-sort|Summer or winter?]]. ~ Nejdřív oblečení roztřiď.
+## Fit, suit or match? || Fit, suit, nebo match?
+| Verb | The question | Example
+| **fit** ~ být správná velikost | Is it the right size? | These jeans don’t fit. They’re too small.
+| **suit** ~ slušet | Does it look good on you? | Blue suits you.
+| **match** ~ ladit, hodit se k sobě | Do the two things look good together? | Your scarf matches your bag.
+Czech “sedí mi to” is **it fits me**, and “sluší mi to” is **it suits me**. ~ „Sedí mi to“ je it fits me a „sluší mi to“ je it suits me.
+> Excuse me, can I try this jacket on? ~ Promiňte, můžu si zkusit tuhle bundu?
+> Of course. The changing rooms are over there. ~ Samozřejmě. Kabinky jsou támhle.
+> It’s too big. Have you got a smaller size? ~ Je moc velká. Máte menší velikost?
+> Here you are. That one really suits you. ~ Prosím. Tahle vám opravdu sluší.
+Practise have got too: [[clothes-have-got-quiz|Have got: who has got what?]]. ~ Procvič si to s have got.
+## Trousers are, a dress is || Trousers are, a dress is
+| One thing | Say | Not
+| **trousers, jeans, shorts** ~ kalhoty, džíny, kraťasy | My jeans **are** new. | My jeans is new.
+| **a pair of jeans** ~ jedny džíny | I bought **a pair of** jeans. | I bought a jeans.
+| **clothes** ~ oblečení | My clothes **are** wet. | My clothes is wet.
+| **a piece of clothing** ~ jeden kus oblečení | Pack one warm **piece of clothing**. | a clothe
+| **a dress, a shirt** ~ šaty, košile | This dress **is** lovely. | These dress are lovely.
+Be careful with šaty. One dress is **a dress**, with is. Two are dresses. ~ Pozor na šaty: jedny šaty jsou a dress a patří k nim is. Dvoje šaty jsou two dresses.
+## What to wear when || Co si vzít na sebe a kdy
+| Weather | Clothes
+| **rain** ~ déšť | a raincoat, wellies, an umbrella
+| **snow** ~ sníh | a warm coat, a scarf, gloves, boots
+| **sun** ~ slunce | a T-shirt, shorts, sandals, sunglasses
+See them in photos: [[photo-clothes|Clothes in photos]]. Then pack for a trip: [[clothes-rain-quiz|Clothes for a trip and a rainy day]]. ~ Podívej se na ně na fotkách a potom sbal věci na výlet.
+In Britain **pants** are underwear and trousers are trousers. In America pants are the trousers. ~ V Británii jsou pants spodní prádlo a kalhoty jsou trousers. V Americe jsou pants kalhoty.
+! I dress my jacket. → I put on my jacket. ~ Jeden kus oblečení si „put on“.
+! She has a red dress on her today. → She’s wearing a red dress today. ~ „Má na sobě“ je is wearing.
+! I need a new trousers. → I need new trousers. / I need a new pair of trousers. ~ Trousers je množné číslo, proto bez a.
+! This colour fits you. → This colour suits you. ~ Barva sluší: suit. Fit je o velikosti.
+! My clothes is dirty. → My clothes are dirty. ~ Clothes je vždy množné.
+? How do you say clothes? || One syllable, like “close” in “close the door”. Do not say “clo-thes”. ~ Jak se vyslovuje clothes? || Jedna slabika, zní skoro jako close ve větě „close the door“. Nečti to jako „klou-dhes“.
+? Is it a jumper or a sweater? || Both are a warm top that you pull over your head. Jumper is British, sweater is used in America and in Britain too. ~ Jumper, nebo sweater? || Obojí je teplý svetr přes hlavu. Jumper je britské slovo, sweater se používá v Americe i v Británii.
+? Can I say “I wear glasses”? || Yes. You wear glasses, a watch, a ring, make-up and even perfume. In Czech you use different verbs, in English one is enough. ~ Můžu říct „I wear glasses“? || Ano. Wear jde s brýlemi, hodinkami, prstenem, make-upem i parfémem. Čeština má různá slovesa, angličtině stačí jedno.
