@@ -9,6 +9,7 @@
      POST   /shares           {kind, title, url, label} -> {share}        a homework link (?h=<code>)
      GET    /shares                                -> {shares}
      POST   /shares/<code>    {active}             -> {share}             switch a link off or on
+     GET    /admin/visits                          -> visit numbers from GoatCounter (only ADMIN_EMAILS)
      GET    /admin/stats                           -> per-teacher counts (only for ADMIN_EMAILS)
 
    Student side (no account):
@@ -21,6 +22,7 @@ import { verifyGoogleIdToken } from "./google.js";
 import { handleGames, forgetOldGames } from "./games.js";
 import { handleLearners, forgetOldLearnerSessions } from "./learners.js";
 import { handleRoads, sendRoadMails, forgetRoadMails } from "./roads.js";
+import { visits } from "./visits.js";
 
 let LIKES = { at: 0, out: null }; /* /likes totals, remembered for 30 s */
 const DAY = 86400;
@@ -884,6 +886,12 @@ async function route(req, env) {
     });
     const top = [...missed.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([q, n]) => ({ q, n }));
     return json(req, env, { share: publicShare(sh), group: sh.group_id || null, rows, done: rows.filter((r) => r.done).length, total: rows.length, missed: top, ...(sh.created_at < oldest(env) ? { old: true } : {}) });
+  }
+
+  if (p === "/admin/visits" && M === "GET") {
+    if (!isAdmin(env, me)) return fail(req, env, 403, "Only for the site owner.");
+    const [status, data] = await visits(env);
+    return json(req, env, data, status);
   }
 
   if (p === "/admin/stats" && M === "GET") {
