@@ -1,0 +1,104 @@
+# ito-person-quiz | quiz | B1 | Verbs with -ing or to | Ask me to, let me, make me | Ask me to, let me, make me | Choose the right words.
+My parents never let me ___ late on school days. | stay up | to stay up | staying up | Rodiče mě ve všední dny nikdy nenechali být dlouho vzhůru. | Let + person + verb, no to. | Let + osoba + sloveso, bez to.
+Can you remind me ___ some bread? | to buy | buy | that I buying | Připomeneš mi, ať koupím chleba? | Remind + person + to. | Remind + osoba + to.
+The doctor told him ___ so much coffee. | not to drink | to not drinking | don’t drink | Doktor mu řekl, ať nepije tolik kávy. | The negative is not to + verb. | Zápor je not to + sloveso.
+That song always makes me ___. | cry | to cry | crying | Ta písnička mě vždycky rozpláče. | Make + person + verb, no to. | Make + osoba + sloveso, bez to.
+We were made ___ outside in the rain. | to wait | wait | waiting | Donutili nás čekat venku v dešti. | In the passive, make has to. | V trpném rodě má make to.
+I don’t know what ___ to her. | to say | say | saying | Nevím, co jí říct. | Question word + to. | Tázací slovo + to.
+Tom suggested ___ a pizza. | ordering | to order | us to order | Tom navrhl, ať si objednáme pizzu. | After suggest: -ing. | Po suggest: -ing.
+She seems ___ everybody here. | to know | knowing | know | Zdá se, že tady všechny zná. | After seem: to + verb. | Po seem: to + sloveso.
+# ito-like-need-circle | circle | B1 | Verbs with -ing or to | Like, would like, need, can’t help | Like, would like, need, can’t help | Tap the right words.
+I’d like {to see/seeing} that film one day. | Chtěl bych ten film jednou vidět. | After would like: to. | Po would like: to.
+Would you mind {closing/to close} the door? | Mohl bys prosím zavřít dveře? | After mind: -ing. | Po mind: -ing.
+Your hair needs {cutting/cut}. | Potřebuješ ostříhat. | A thing needs doing: -ing. | Věc needs doing: -ing.
+You need {to cut/cutting} the grass. It’s very long. | Musíš posekat trávu. Je moc vysoká. | A person needs to do it. | Člověk needs to do.
+I couldn’t help {laughing/to laugh}. He looked so funny! | Musel jsem se smát. Vypadal tak legračně! | Can’t help + -ing: you can’t stop yourself. | Can’t help + -ing: nemůžeš si pomoct.
+I live by a lake and I like {living/to have lived} here. | Bydlím u jezera a líbí se mi tady. | It is already true: like + -ing. | Už to tak je: like + -ing.
+I’d love {to have been/being} there. What a pity! | Moc rád bych tam byl. Taková škoda! | You weren’t there and you are sorry: to have + third form. | Nebyl jsi tam a je ti to líto: to have + třetí tvar.
+# ito-preposition-gap | gap | B2 | Verbs with -ing or to | After the preposition | Po předložce | Write the verb in the right form.
+Thank you for ___ (come). | coming | Děkuju, že jste přišli. | After for: -ing. | Po for: -ing.
+I’m looking forward to ___ (meet) you. | meeting | Těším se, až vás poznám. | To is a preposition here: -ing. | To je tady předložka: -ing.
+He was accused of ___ (steal) a bike. | stealing | Obvinili ho, že ukradl kolo. | After of: -ing. | Po of: -ing.
+She apologised for not ___ (write) back. | writing | Omluvila se, že neodepsala. | For not + -ing. | For not + -ing.
+They insisted on ___ (pay) for everything. | paying | Trvali na tom, že všechno zaplatí. | After on: -ing. | Po on: -ing.
+I don’t feel like ___ (go) out tonight. | going | Dneska večer se mi nechce nikam chodit. | Feel like + -ing. | Feel like + -ing.
+The snow stopped us from ___ (get) there on time. | getting | Kvůli sněhu jsme tam nedorazili včas. | After from: -ing. | Po from: -ing.
+# dpv-pairs-quiz | quiz | B1 | Dependent prepositions | Shout at, shout to | Shout at, shout to | Choose the right word.
+My boss was so angry that he shouted ___ me. | at | to | for | Šéf byl tak naštvaný, že na mě křičel. | Angry: shout at. | Vztek: shout at.
+Catch! I’ll throw the ball ___ you. | to | at | for | Chytej! Hodím ti míč. | You want the person to catch it: throw to. | Chceš, aby to chytil: throw to.
+Who is Karel Novotny? I’ve never heard ___ him. | of | from | to | Kdo je Karel Novotný? Nikdy jsem o něm neslyšel. | You don’t know who he is: hear of. | Nevíš, kdo to je: hear of.
+Have you heard ___ Petra? — Yes, she called me yesterday. | from | of | at | Ozvala se ti Petra? — Ano, včera mi volala. | She called you: hear from. | Zavolala ti: hear from.
+You remind me ___ my sister. You laugh like her! | of | about | to | Připomínáš mi moji sestru. Směješ se jako ona! | You are like her: remind of. | Jsi jako ona: remind of.
+What did you think ___ the concert? | of | on | to | Jak se ti líbil koncert? | You ask for an opinion: think of. | Ptáš se na názor: think of.
+He’s selfish. He doesn’t care ___ other people. | about | from | at | Je sobecký. Na ostatních lidech mu nezáleží. | It isn’t important to him: care about. | Není to pro něj důležité: care about.
+# dpv-to-or-not-circle | circle | B1 | Dependent prepositions | To me, or only me? | To me, nebo jen me? | Tap the right words.
+Can you explain {it to me/me it}? | Vysvětlíš mi to? | Explain something to somebody. | Explain something to somebody.
+I {called him/called to him} last night, but his phone was off. | Volal jsem mu včera večer, ale měl vypnutý telefon. | Call somebody on the phone: no to. | Volat někomu telefonem: bez to.
+You didn’t {answer/answer to} my question. | Neodpověděl jsi mi na otázku. | Answer has no preposition. | Answer je bez předložky.
+We {discussed/discussed about} the problem for an hour. | Hodinu jsme o tom problému diskutovali. | Discuss has no preposition. | Discuss je bez předložky.
+Did you {pay for/pay} the tickets? | Zaplatil jsi ty lístky? | You pay for a thing that you buy. | Za věc, kterou kupuješ: pay for.
+I forgot to {pay/pay for} the rent. | Zapomněl jsem zaplatit nájem. | Pay the bill, pay the rent: no for. | Pay the bill, pay the rent: bez for.
+He apologised {to her/her} for the mistake. | Omluvil se jí za tu chybu. | Apologise to somebody. | Apologise to somebody.
+I {asked/asked to} my teacher about the exam. | Zeptal jsem se učitele na zkoušku. | Ask somebody: no to. | Ask somebody: bez to.
+# dpv-verbs-gap | gap | B2 | Dependent prepositions | One small word | Jedno malé slovo | Write the missing preposition.
+How much do you spend ___ food every week? | on | Kolik týdně utratíš za jídlo? | Spend money on something. | Spend money on something.
+My flat consists ___ two rooms and a kitchen. | of | Můj byt se skládá ze dvou pokojů a kuchyně. | Consist of. | Consist of.
+Sun cream protects your skin ___ the sun. | from; against | Opalovací krém chrání kůži před sluncem. | Protect from (or against). | Protect from (nebo against).
+A lorry crashed ___ the wall. | into | Nákladní auto narazilo do zdi. | Crash into. | Crash into.
+Don’t blame me ___ the mess. It was the dog! | for | Neviň mě za ten nepořádek. To byl pes! | Blame somebody for something. | Blame somebody for something.
+I can’t concentrate ___ my work. It’s too loud here. | on | Nemůžu se soustředit na práci. Je tu moc hluku. | Concentrate on. | Concentrate on.
+She filled the bottle ___ cold water. | with | Naplnila lahev studenou vodou. | Fill with (but full of). | Fill with (ale full of).
+What happened ___ your arm? | to | Co se ti stalo s rukou? | Happen to somebody or something. | Happen to somebody or something.
+# art-only-one-circle | circle | B1 | Articles | The, or nothing? | The, nebo nic? | Tap the right words.
+There are millions of stars in {space/the space}. | Ve vesmíru jsou miliony hvězd. | Space = the universe: no the. | Space = vesmír: bez the.
+Look at {the sky/sky}! It’s so blue. | Podívej se na oblohu! Je tak modrá. | There is only one sky: the. | Obloha je jen jedna: the.
+What did you have for {breakfast/the breakfast}? | Co jsi měl k snídani? | Meals have no the. | Jídla jsou bez the.
+We’re in {room 14/the room 14}. | Jsme v pokoji 14. | Room + number: no the. | Room + číslo: bez the.
+You have {the same/same} shoes as me! | Máš stejné boty jako já! | Same always has the. | Same má vždycky the.
+We live on {the third floor/third floor}. | Bydlíme ve třetím patře. | There is only one third floor: the. | Třetí patro je jen jedno: the.
+I don’t watch {TV/the TV} very often. | Na televizi se moc často nedívám. | Watch TV: no the. | Watch TV: bez the.
+Do you live in a town or in {the country/country}? | Bydlíš ve městě, nebo na venkově? | The country = not a town. | The country = venkov.
+# art-groups-quiz | quiz | B2 | Articles | The rich, the piano, the French | The rich, the piano, the French | Choose the right words.
+The city built new flats for ___. | the homeless | the homelesses | a homeless | Město postavilo nové byty pro lidi bez domova. | The + adjective = the whole group, no -s. | The + přídavné jméno = celá skupina, bez -s.
+Can you play ___? | the guitar | a guitars | guitars | Umíš hrát na kytaru? | Play the + instrument. | Play the + nástroj.
+We met ___ on the train. She was from Lyon. | a French woman | a French | the French | Ve vlaku jsme potkali jednu Francouzku. Byla z Lyonu. | One person: French + woman, man or person. | Jeden člověk: French + woman, man nebo person.
+___ are famous for their cheese. | The French | French | The Frenches | Francouzi jsou známí svým sýrem. | All the people of France: the French. | Všichni Francouzi: the French.
+Who invented ___? | the bicycle | bicycle | a bicycles | Kdo vynalezl kolo? | The machine as a kind: the. | Stroj jako druh: the.
+The rich ___ always happy. | aren’t | isn’t | doesn’t | Bohatí nejsou vždycky šťastní. | The rich = rich people: plural. | The rich = rich people: množné číslo.
+# ae-of-circle | circle | B1 | All, every, whole, each, none | Most, most of, most of the | Most, most of, most of the | Tap the right words.
+{Most people/Most of people} like music. | Většina lidí má ráda hudbu. | People in general: no of. | Lidé obecně: bez of.
+{Most of my friends/Most my friends} live here. | Většina mých kamarádů bydlí tady. | Before my you need of. | Před my potřebuješ of.
+{Some of the shops/Some of shops} in our street are closed. | Některé obchody v naší ulici jsou zavřené. | One group that we know: of the. | Skupina, kterou známe: of the.
+{All of us/All us} were tired. | Všichni jsme byli unavení. | Before us you need of. | Před us potřebuješ of.
+I’ve only read {half of it/half it}. | Přečetl jsem jen polovinu. | Before it you need of. | Před it potřebuješ of.
+{None of these/No of these} keys is mine. | Žádný z těchhle klíčů není můj. | No + noun, but none of. | No + podstatné jméno, ale none of.
+{Some children/Some of children} don’t like chocolate. | Některé děti nemají rády čokoládu. | Children in general: no of. | Děti obecně: bez of.
+# rel-whose-circle | circle | B1 | Relative clauses | Who, whose, who’s, where | Who, whose, who’s, where | Tap the right word.
+That’s the boy {whose/who’s} dog ran away. | To je ten kluk, kterému utekl pes. | His dog: whose. | Jeho pes: whose.
+I have a cousin {who’s/whose} a nurse. | Mám sestřenici, která je zdravotní sestra. | Who is a nurse: who’s. | Who is a nurse: who’s.
+This is the café {where/which} we first met. | Tohle je kavárna, kde jsme se poprvé potkali. | A place + we met there: where. | Místo + potkali jsme se tam: where.
+Do you know anybody {who’s/whose} been to Iceland? | Znáš někoho, kdo byl na Islandu? | Who has been: who’s. | Who has been: who’s.
+The woman {whose/who} car I bought was very nice. | Paní, od které jsem koupil auto, byla moc milá. | Her car: whose. | Její auto: whose.
+The people I {work with/work} are great. | Lidé, se kterými pracuju, jsou skvělí. | Keep the preposition: work with somebody. | Předložku nech: work with somebody.
+# rel-extra-quiz | quiz | B2 | Relative clauses | Extra information | Informace navíc | Choose the right words.
+My dad, ___ is seventy, still plays tennis. | who | that | which | Můj táta, kterému je sedmdesát, pořád hraje tenis. | After a comma: who, never that. | Po čárce: who, nikdy that.
+She didn’t call, ___ was strange. | which | what | that | Nezavolala, což bylo divné. | Czech což = which. | České „což“ = which.
+I have two sisters, both of ___ live abroad. | whom | who | them | Mám dvě sestry, obě žijí v zahraničí. | After of, for people: whom. | Po of, o lidech: whom.
+He showed me ten photos, most of ___ were dark. | which | whom | them | Ukázal mi deset fotek, většina z nich byla tmavá. | After of, for things: which. | Po of, o věcech: which.
+Prague Castle, ___ we visited yesterday, is huge. | which | that | what | Pražský hrad, který jsme včera navštívili, je obrovský. | We know which castle, so there are commas: which. | Víme, který hrad, proto čárky: which.
+“My brother, who lives in Brno, is a cook.” How many brothers do I have? | One | More than one | None | „Můj bratr, který žije v Brně, je kuchař.“ Kolik mám bratrů? | Commas = only extra information about my one brother. | Čárky = jen informace navíc o mém jediném bratrovi.
+The man ___ I spoke was very helpful. | to whom | to who | to that | Pán, se kterým jsem mluvil, mi moc pomohl. | After a preposition: whom. | Po předložce: whom.
+# cmp-the-the-quiz | quiz | B1 | Comparatives and superlatives | Much better, the sooner the better | Much better, the sooner the better | Choose the right words.
+This phone is ___ better than my old one. | much | very | more | Tenhle telefon je mnohem lepší než můj starý. | Before a comparative: much, not very. | Před druhým stupněm: much, ne very.
+It’s getting ___. Put on a jacket. | colder and colder | cold and colder | more cold and cold | Je čím dál větší zima. Vezmi si bundu. | Repeat the comparative: colder and colder. | Zopakuj druhý stupeň: colder and colder.
+English is becoming ___ important for my job. | more and more | much and much | most and most | Angličtina je pro moji práci čím dál důležitější. | A long word: more and more important. | Dlouhé slovo: more and more important.
+When do you need it? — ___ the better. | The sooner | Sooner | The soonest | Kdy to potřebuješ? — Čím dřív, tím líp. | The + comparative, the + comparative. | The + druhý stupeň, the + druhý stupeň.
+The more I practise, ___ I play. | the better | better | the best | Čím víc trénuju, tím líp hraju. | Both parts need the. | Obě části potřebují the.
+I’m tired. I can’t walk ___ further. | any | no | very | Jsem unavený. Dál už nedojdu. | After can’t: any + comparative. | Po can’t: any + druhý stupeň.
+My sister is three years ___ than me. | older | elder | more old | Moje sestra je o tři roky starší než já. | Before than: older, never elder. | Před than: older, nikdy elder.
+# cmp-as-as-write | write | B1 | Comparatives and superlatives | Say it with as … as | Řekni to pomocí as … as | Write one sentence with the same meaning. Begin with the words in brackets.
+Tom is taller than Jan. (Jan isn’t …) | Jan isn’t as tall as Tom.; Jan isn’t so tall as Tom. | Jan není tak vysoký jako Tom. | Not as + tall + as. | Not as + tall + as.
+You have more books than me. (I don’t have …) | I don’t have as many books as you.; I don’t have as many books as you do.; I don’t have as many books as you have. | Nemám tolik knih jako ty. | Books can be counted: as many … as. | Knihy se dají počítat: as many … as.
+The bus is cheaper than the train. (The bus isn’t …) | The bus isn’t as expensive as the train.; The bus isn’t so expensive as the train. | Autobus není tak drahý jako vlak. | The opposite word: not as expensive as. | Opačné slovo: not as expensive as.
+My bag is like yours. It’s the same. (My bag is the same …) | My bag is the same as yours. | Moje taška je stejná jako tvoje. | The same as, not the same like. | The same as, ne the same like.
+She runs faster than me. (I can’t run …) | I can’t run as fast as her.; I can’t run as fast as she can.; I can’t run as fast as she does. | Neumím běhat tak rychle jako ona. | As fast as her, or as fast as she can. | As fast as her, nebo as fast as she can.

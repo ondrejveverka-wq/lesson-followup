@@ -24189,6 +24189,761 @@ const ADD = {
    }
   ]
  },
+ "ito-person-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Verbs with -ing or to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "verbs with -ing or to"
+  ],
+  "title": "Ask me to, let me, make me",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "My parents never let me ___ late on school days.",
+    "options": [
+     "stay up",
+     "to stay up",
+     "staying up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can you remind me ___ some bread?",
+    "options": [
+     "to buy",
+     "buy",
+     "that I buying"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The doctor told him ___ so much coffee.",
+    "options": [
+     "not to drink",
+     "to not drinking",
+     "don’t drink"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "That song always makes me ___.",
+    "options": [
+     "cry",
+     "to cry",
+     "crying"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We were made ___ outside in the rain.",
+    "options": [
+     "to wait",
+     "wait",
+     "waiting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I don’t know what ___ to her.",
+    "options": [
+     "to say",
+     "say",
+     "saying"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom suggested ___ a pizza.",
+    "options": [
+     "ordering",
+     "to order",
+     "us to order"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She seems ___ everybody here.",
+    "options": [
+     "to know",
+     "knowing",
+     "know"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ito-like-need-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Verbs with -ing or to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "verbs with -ing or to"
+  ],
+  "title": "Like, would like, need, can’t help",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I’d like {to see|seeing} that film one day."
+   },
+   {
+    "text": "Would you mind {closing|to close} the door?"
+   },
+   {
+    "text": "Your hair needs {cutting|cut}."
+   },
+   {
+    "text": "You need {to cut|cutting} the grass. It’s very long."
+   },
+   {
+    "text": "I couldn’t help {laughing|to laugh}. He looked so funny!"
+   },
+   {
+    "text": "I live by a lake and I like {living|to have lived} here."
+   },
+   {
+    "text": "I’d love {to have been|being} there. What a pity!"
+   }
+  ]
+ },
+ "ito-preposition-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Verbs with -ing or to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "verbs with -ing or to"
+  ],
+  "title": "After the preposition",
+  "description": "Write the verb in the right form.",
+  "instructions": "Write the verb in the right form.",
+  "items": [
+   {
+    "text": "Thank you for ___ (come).",
+    "answer": [
+     "coming"
+    ]
+   },
+   {
+    "text": "I’m looking forward to ___ (meet) you.",
+    "answer": [
+     "meeting"
+    ]
+   },
+   {
+    "text": "He was accused of ___ (steal) a bike.",
+    "answer": [
+     "stealing"
+    ]
+   },
+   {
+    "text": "She apologised for not ___ (write) back.",
+    "answer": [
+     "writing"
+    ]
+   },
+   {
+    "text": "They insisted on ___ (pay) for everything.",
+    "answer": [
+     "paying"
+    ]
+   },
+   {
+    "text": "I don’t feel like ___ (go) out tonight.",
+    "answer": [
+     "going"
+    ]
+   },
+   {
+    "text": "The snow stopped us from ___ (get) there on time.",
+    "answer": [
+     "getting"
+    ]
+   }
+  ]
+ },
+ "dpv-pairs-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "Shout at, shout to",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "My boss was so angry that he shouted ___ me.",
+    "options": [
+     "at",
+     "to",
+     "for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Catch! I’ll throw the ball ___ you.",
+    "options": [
+     "to",
+     "at",
+     "for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is Karel Novotny? I’ve never heard ___ him.",
+    "options": [
+     "of",
+     "from",
+     "to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Have you heard ___ Petra? — Yes, she called me yesterday.",
+    "options": [
+     "from",
+     "of",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You remind me ___ my sister. You laugh like her!",
+    "options": [
+     "of",
+     "about",
+     "to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did you think ___ the concert?",
+    "options": [
+     "of",
+     "on",
+     "to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He’s selfish. He doesn’t care ___ other people.",
+    "options": [
+     "about",
+     "from",
+     "at"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dpv-to-or-not-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "To me, or only me?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Can you explain {it to me|me it}?"
+   },
+   {
+    "text": "I {called him|called to him} last night, but his phone was off."
+   },
+   {
+    "text": "You didn’t {answer|answer to} my question."
+   },
+   {
+    "text": "We {discussed|discussed about} the problem for an hour."
+   },
+   {
+    "text": "Did you {pay for|pay} the tickets?"
+   },
+   {
+    "text": "I forgot to {pay|pay for} the rent."
+   },
+   {
+    "text": "He apologised {to her|her} for the mistake."
+   },
+   {
+    "text": "I {asked|asked to} my teacher about the exam."
+   }
+  ]
+ },
+ "dpv-verbs-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "One small word",
+  "description": "Write the missing preposition.",
+  "instructions": "Write the missing preposition.",
+  "items": [
+   {
+    "text": "How much do you spend ___ food every week?",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "My flat consists ___ two rooms and a kitchen.",
+    "answer": [
+     "of"
+    ]
+   },
+   {
+    "text": "Sun cream protects your skin ___ the sun.",
+    "answer": [
+     "from",
+     "against"
+    ]
+   },
+   {
+    "text": "A lorry crashed ___ the wall.",
+    "answer": [
+     "into"
+    ]
+   },
+   {
+    "text": "Don’t blame me ___ the mess. It was the dog!",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "I can’t concentrate ___ my work. It’s too loud here.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "She filled the bottle ___ cold water.",
+    "answer": [
+     "with"
+    ]
+   },
+   {
+    "text": "What happened ___ your arm?",
+    "answer": [
+     "to"
+    ]
+   }
+  ]
+ },
+ "art-only-one-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Articles",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "articles"
+  ],
+  "title": "The, or nothing?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "There are millions of stars in {space|the space}."
+   },
+   {
+    "text": "Look at {the sky|sky}! It’s so blue."
+   },
+   {
+    "text": "What did you have for {breakfast|the breakfast}?"
+   },
+   {
+    "text": "We’re in {room 14|the room 14}."
+   },
+   {
+    "text": "You have {the same|same} shoes as me!"
+   },
+   {
+    "text": "We live on {the third floor|third floor}."
+   },
+   {
+    "text": "I don’t watch {TV|the TV} very often."
+   },
+   {
+    "text": "Do you live in a town or in {the country|country}?"
+   }
+  ]
+ },
+ "art-groups-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Articles",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "articles"
+  ],
+  "title": "The rich, the piano, the French",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "The city built new flats for ___.",
+    "options": [
+     "the homeless",
+     "the homelesses",
+     "a homeless"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can you play ___?",
+    "options": [
+     "the guitar",
+     "a guitars",
+     "guitars"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We met ___ on the train. She was from Lyon.",
+    "options": [
+     "a French woman",
+     "a French",
+     "the French"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ are famous for their cheese.",
+    "options": [
+     "The French",
+     "French",
+     "The Frenches"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who invented ___?",
+    "options": [
+     "the bicycle",
+     "bicycle",
+     "a bicycles"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The rich ___ always happy.",
+    "options": [
+     "aren’t",
+     "isn’t",
+     "doesn’t"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ae-of-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "All, every, whole, each, none",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all, every, whole, each, none"
+  ],
+  "title": "Most, most of, most of the",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "{Most people|Most of people} like music."
+   },
+   {
+    "text": "{Most of my friends|Most my friends} live here."
+   },
+   {
+    "text": "{Some of the shops|Some of shops} in our street are closed."
+   },
+   {
+    "text": "{All of us|All us} were tired."
+   },
+   {
+    "text": "I’ve only read {half of it|half it}."
+   },
+   {
+    "text": "{None of these|No of these} keys is mine."
+   },
+   {
+    "text": "{Some children|Some of children} don’t like chocolate."
+   }
+  ]
+ },
+ "rel-whose-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Relative clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "relative clauses"
+  ],
+  "title": "Who, whose, who’s, where",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "That’s the boy {whose|who’s} dog ran away."
+   },
+   {
+    "text": "I have a cousin {who’s|whose} a nurse."
+   },
+   {
+    "text": "This is the café {where|which} we first met."
+   },
+   {
+    "text": "Do you know anybody {who’s|whose} been to Iceland?"
+   },
+   {
+    "text": "The woman {whose|who} car I bought was very nice."
+   },
+   {
+    "text": "The people I {work with|work} are great."
+   }
+  ]
+ },
+ "rel-extra-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Relative clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "relative clauses"
+  ],
+  "title": "Extra information",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "My dad, ___ is seventy, still plays tennis.",
+    "options": [
+     "who",
+     "that",
+     "which"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She didn’t call, ___ was strange.",
+    "options": [
+     "which",
+     "what",
+     "that"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have two sisters, both of ___ live abroad.",
+    "options": [
+     "whom",
+     "who",
+     "them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He showed me ten photos, most of ___ were dark.",
+    "options": [
+     "which",
+     "whom",
+     "them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Prague Castle, ___ we visited yesterday, is huge.",
+    "options": [
+     "which",
+     "that",
+     "what"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“My brother, who lives in Brno, is a cook.” How many brothers do I have?",
+    "options": [
+     "One",
+     "More than one",
+     "None"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The man ___ I spoke was very helpful.",
+    "options": [
+     "to whom",
+     "to who",
+     "to that"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "cmp-the-the-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Comparatives and superlatives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "comparatives and superlatives"
+  ],
+  "title": "Much better, the sooner the better",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "This phone is ___ better than my old one.",
+    "options": [
+     "much",
+     "very",
+     "more"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s getting ___. Put on a jacket.",
+    "options": [
+     "colder and colder",
+     "cold and colder",
+     "more cold and cold"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "English is becoming ___ important for my job.",
+    "options": [
+     "more and more",
+     "much and much",
+     "most and most"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When do you need it? — ___ the better.",
+    "options": [
+     "The sooner",
+     "Sooner",
+     "The soonest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The more I practise, ___ I play.",
+    "options": [
+     "the better",
+     "better",
+     "the best"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m tired. I can’t walk ___ further.",
+    "options": [
+     "any",
+     "no",
+     "very"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My sister is three years ___ than me.",
+    "options": [
+     "older",
+     "elder",
+     "more old"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "cmp-as-as-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Comparatives and superlatives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "comparatives and superlatives"
+  ],
+  "title": "Say it with as … as",
+  "description": "Write one sentence with the same meaning. Begin with the words in brackets.",
+  "instructions": "Write one sentence with the same meaning. Begin with the words in brackets.",
+  "items": [
+   {
+    "prompt": "Tom is taller than Jan. (Jan isn’t …)",
+    "answer": [
+     "Jan isn’t as tall as Tom.",
+     "Jan isn't as tall as Tom.",
+     "Jan isn’t so tall as Tom.",
+     "Jan isn't so tall as Tom."
+    ]
+   },
+   {
+    "prompt": "You have more books than me. (I don’t have …)",
+    "answer": [
+     "I don’t have as many books as you.",
+     "I don't have as many books as you.",
+     "I don’t have as many books as you do.",
+     "I don't have as many books as you do.",
+     "I don’t have as many books as you have.",
+     "I don't have as many books as you have."
+    ]
+   },
+   {
+    "prompt": "The bus is cheaper than the train. (The bus isn’t …)",
+    "answer": [
+     "The bus isn’t as expensive as the train.",
+     "The bus isn't as expensive as the train.",
+     "The bus isn’t so expensive as the train.",
+     "The bus isn't so expensive as the train."
+    ]
+   },
+   {
+    "prompt": "My bag is like yours. It’s the same. (My bag is the same …)",
+    "answer": [
+     "My bag is the same as yours."
+    ]
+   },
+   {
+    "prompt": "She runs faster than me. (I can’t run …)",
+    "answer": [
+     "I can’t run as fast as her.",
+     "I can't run as fast as her.",
+     "I can’t run as fast as she can.",
+     "I can't run as fast as she can.",
+     "I can’t run as fast as she does.",
+     "I can't run as fast as she does."
+    ]
+   }
+  ]
+ },
  "dip-soften-quiz": {
   "type": "quiz",
   "level": "C1",
