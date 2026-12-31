@@ -632,8 +632,16 @@ function runListen(ex, stage, h) {
     const li = el('li', 'lq');
     li.append(el('p', 'lqq', it.q));
     czAdd(li, it.q);
+    /* 31 Dec 2026, exam listenings: a short typed answer, and True / False always in that order */
+    if (it.type === 'text') {
+      const inp = el('input', 'writein lin'); inp.type = 'text'; inp.autocomplete = 'off'; inp.autocapitalize = 'off'; inp.spellcheck = false; inp.setAttribute('aria-label', it.q); inp.placeholder = 'Your answer';
+      inp.oninput = () => { inp.classList.remove('bad'); picks[n] = inp.value.trim() ? { o: inp.value.trim() } : null; };
+      inp.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); check.click(); } };
+      li.append(inp); qs.append(li); return;
+    }
     const opts = el('div', 'lopts');
-    shuffle(it.options.map((o, i) => ({ o, i }))).forEach(({ o, i }) => {
+    const list = it.options.map((o, i) => ({ o, i }));
+    (list.every((x) => /^(True|False)$/.test(x.o)) ? list.sort((x, y) => y.o.localeCompare(x.o)) : shuffle(list)).forEach(({ o, i }) => {
       const b = el('button', 'lopt', o);
       czSub(b, o);
       b.onclick = () => { if (li.classList.contains('done')) return; opts.querySelectorAll('.lopt').forEach((x) => x.classList.remove('sel', 'bad')); b.classList.add('sel'); picks[n] = { i, o }; };
@@ -659,7 +667,7 @@ function runListen(ex, stage, h) {
     if (ex.before) d.append(el('p', '', 'Before you listen: ' + ex.before));
     d.append(el('h2', '', 'Questions'));
     const ol = el('ol', '');
-    ex.items.forEach((it) => { const li = el('li', ''); li.append(el('b', '', it.q)); const u = el('ul', ''); it.options.forEach((o) => u.append(el('li', '', '☐ ' + o))); li.append(u); ol.append(li); });
+    ex.items.forEach((it) => { const li = el('li', ''); li.append(el('b', '', it.q)); const u = el('ul', ''); (it.options || ['……………………………']).forEach((o) => u.append(el('li', '', (it.options ? '☐ ' : '') + o))); li.append(u); ol.append(li); });
     d.append(ol);
     if (ex.words && ex.words.length) {
       d.append(el('h2', '', 'Vocabulary'));
@@ -721,6 +729,12 @@ function runListen(ex, stage, h) {
     open.forEach((n) => {
       const li = qs.children[n], it = ex.items[n], p = picks[n];
       if (!p) return;
+      if (it.type === 'text') {
+        const inp = li.querySelector('.lin'), bare = (x) => norm(x).replace(/[.,!?]/g, '').trim();
+        if (it.answer.some((a) => bare(a) === bare(p.o))) { li.classList.add('done'); inp.classList.add('ok'); inp.disabled = true; right++; }
+        else { inp.classList.add('bad'); liWhy(li, it); if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · You: ${p.o} · Right: ${it.answer[0]}`); } picks[n] = null; }
+        return;
+      }
       const btn = li.querySelector('.lopt.sel');
       if (p.i === it.answer) { li.classList.add('done'); btn.classList.add('ok'); li.querySelectorAll('.lopt').forEach((x) => (x.disabled = true)); right++; }
       else { btn.classList.remove('sel'); btn.classList.add('bad'); liWhy(li, it); if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · You: ${p.o} · Right: ${it.options[it.answer]}`); } picks[n] = null; }
@@ -733,7 +747,7 @@ function runListen(ex, stage, h) {
     if (checks >= 2 && !row.querySelector('.reveal')) {
       const rv = el('button', 'btn ghost reveal', 'Show answers');
       rv.onclick = () => {
-        ex.items.forEach((it, n) => { const li = qs.children[n]; if (li.classList.contains('done')) return; if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · (no answer) · Right: ${it.options[it.answer]}`); } li.classList.add('done'); liWhy(li, it); li.querySelectorAll('.lopt').forEach((x) => { x.disabled = true; x.classList.remove('sel'); if (+x.dataset.i === it.answer) x.classList.add('ok'); }); });
+        ex.items.forEach((it, n) => { const li = qs.children[n]; if (li.classList.contains('done')) return; if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · (no answer) · Right: ${it.type === 'text' ? it.answer[0] : it.options[it.answer]}`); } li.classList.add('done'); liWhy(li, it); const inp = li.querySelector('.lin'); if (inp) { inp.value = it.answer[0]; inp.disabled = true; inp.classList.remove('bad'); inp.classList.add('ok'); } li.querySelectorAll('.lopt').forEach((x) => { x.disabled = true; x.classList.remove('sel'); if (+x.dataset.i === it.answer) x.classList.add('ok'); }); });
         out.textContent = 'Here are the answers. Read the text and listen once more.';
         tbox.hidden = false; tbtn.textContent = 'Hide the text';
         finish();

@@ -425,3 +425,5 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .fin{cursor:pointer}.fin .box{cursor:default}
 
 .fin .bigicon{display:block;margin:0 auto 6px}
+/* 31 Dec 2026: short typed answers under a listening question */
+.lis .writein.lin,.is-play .card.lis .writein.lin{font-size:17px;padding:8px 12px;border-width:2px;max-width:340px;margin:4px 0 0;text-align:left}

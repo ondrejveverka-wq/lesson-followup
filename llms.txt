@@ -11,14 +11,14 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1281 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1286 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 213 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 355 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 430 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 435 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 227 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 108 exercises.
 - [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 288 exercises.
@@ -33,7 +33,7 @@ Good to know:
 - [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 106 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 90 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 32 exercises.
-- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 41 exercises.
+- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 46 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 34 exercises.
@@ -111,8 +111,8 @@ Good to know:
 - [Word Drill exercises](https://lessonfollowup.com/practice/topic-word-drill.html): 25 exercises.
 - [Rankings: first, second, third exercises](https://lessonfollowup.com/practice/topic-rankings-first-second-third.html): 7 exercises.
 - [Christmas toast: say a few words exercises](https://lessonfollowup.com/practice/topic-christmas-toast-say-a-few-words.html): 9 exercises.
-- [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 16 exercises.
-- [Maturita: exam practice exercises](https://lessonfollowup.com/practice/topic-maturita-exam-practice.html): 8 exercises.
+- [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 18 exercises.
+- [Maturita: exam practice exercises](https://lessonfollowup.com/practice/topic-maturita-exam-practice.html): 11 exercises.
 - [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 11 exercises.
 - [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 9 exercises.
 - [B1 Preliminary for Schools exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-for-schools.html): 6 exercises.
@@ -1200,6 +1200,11 @@ Good to know:
 - [When Grandma was ten](https://lessonfollowup.com/practice/e/listen-grandma-b1.html): Listening, Listening: everyday situations. Vojta asks his grandmother about her childhood.
 - [The secret recipe](https://lessonfollowup.com/practice/e/listen-secret-recipe-b1.html): Listening, Listening: everyday situations. Everybody wants to know what is in Aunt Vera’s soup.
 - [My sympathetic chef](https://lessonfollowup.com/practice/e/listen-chef-b1.html): Listening, Listening: everyday situations. A Czech man in London mixes up some words, with funny results.
+- [Listening Part 3: the climbing club](https://lessonfollowup.com/practice/e/b1x-l3-club.html): Listening, B1 Preliminary: exam practice. Complete the notes with one word or a number.
+- [Listening Part 4: the night baker](https://lessonfollowup.com/practice/e/b1x-l4-baker.html): Listening, B1 Preliminary: exam practice. An interview with a man who bakes at night.
+- [Listening Part 2: a year off](https://lessonfollowup.com/practice/e/mat-l2-year-off.html): Listening, Maturita: exam practice. Are the sentences true or false?
+- [Listening Part 3: the library of things](https://lessonfollowup.com/practice/e/mat-l3-library.html): Listening, Maturita: exam practice. Answer with one, two or three words.
+- [Listening Part 4: four short recordings](https://lessonfollowup.com/practice/e/mat-l4-short.html): Listening, Maturita: exam practice. Choose A, B, C or D.
 - [Financial statements and key terms](https://lessonfollowup.com/practice/e/acc-reports-b1-quiz.html): Multiple choice, Accounting and finance. Choose the best word.
 - [Accounting terms: match the meaning](https://lessonfollowup.com/practice/e/acc-terms-b1-match.html): Matching, Accounting and finance. Match each term with its meaning.
 - [Accounting English: typical Czech mistakes](https://lessonfollowup.com/practice/e/acc-mistakes-b1-circle.html): Choose the right form, Accounting and finance. Tap the right form.
