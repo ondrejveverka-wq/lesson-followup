@@ -79,5 +79,5 @@ Don’t describe the pictures. Compare them and guess: he might be, he must have
 ! It depends of the weather. → It depends on the weather. ~ Depend on. Předložky jsou v části 2 pořád dokola.
 ! He made a big progress. → He made great progress. ~ Progress je nepočitatelné, proto bez a.
 ? What happens if I don’t reach 180 points? || If you get between 160 and 179, you still receive a certificate, but it says B2. ~ Co když nedosáhnu na 180 bodů? || Když máš 160 až 179, certifikát stejně dostaneš, ale bude na něm B2.
-? Does “isn’t” count as one word in Part 4? || No, short forms count as two words: is + not. The exception is “can’t”, because “cannot” is one word. ~ Počítá se „isn’t“ v části 4 jako jedno slovo? || Ne, stažené tvary se počítají jako dvě slova: is + not. Výjimkou je „can’t“, protože „cannot“ je jedno slovo.
+? Does “isn’t” count as one word in Part 4? || No, short forms count as two words: is + not. ~ Počítá se „isn’t“ v části 4 jako jedno slovo? || Ne, stažené tvary se počítají jako dvě slova: is + not.
 ? Can I use American spelling? || Yes, but stay with one style in the whole text. Don’t write “colour” in one line and “favorite” in the next. ~ Můžu psát americkým pravopisem? || Ano, ale drž se v celém textu jednoho. Nepiš na jednom řádku „colour“ a na dalším „favorite“.

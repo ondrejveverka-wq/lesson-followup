@@ -58,3 +58,4 @@ html:not(#z):not(#z) body main .bq .lfcz{color:#6B4A1E!important;-webkit-text-fi
 html:not(#z):not(#z) body main .fnotes h2{font:700 20px/1.2 Gelasio,Georgia,serif;margin:0 0 4px}
 .fnotes ol{margin:10px 0;padding-left:24px}.fnotes li{margin:0 0 4px;padding:4px 0}.fnotes li a{padding:8px 0}
 .fnotes p{margin:8px 0 0}
+.bq .nb{white-space:nowrap}
