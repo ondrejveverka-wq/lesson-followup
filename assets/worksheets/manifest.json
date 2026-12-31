@@ -486,5 +486,53 @@
  "Irregular verbs": {
   "file": "irregular-verbs-worksheet.png",
   "level": "A2 to B1"
+ },
+ "Both, either, neither": {
+  "file": "both-either-neither-worksheet.png",
+  "level": "B1"
+ },
+ "Countable and uncountable": {
+  "file": "countable-and-uncountable-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Must be, might be, can't be": {
+  "file": "must-be-might-be-can-t-be-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "Should, ought to, had better": {
+  "file": "should-ought-to-had-better-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Unless, as long as, in case": {
+  "file": "unless-as-long-as-in-case-worksheet.png",
+  "level": "B1"
+ },
+ "Would": {
+  "file": "would-worksheet.png",
+  "level": "B1 to B2"
+ },
+ "In, on, at: places": {
+  "file": "in-on-at-places-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "In, on, by: fixed phrases": {
+  "file": "in-on-by-fixed-phrases-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Phrasal verbs: away, back": {
+  "file": "phrasal-verbs-away-back-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Phrasal verbs: in, out": {
+  "file": "phrasal-verbs-in-out-worksheet.png",
+  "level": "B1"
+ },
+ "Phrasal verbs: on, off": {
+  "file": "phrasal-verbs-on-off-worksheet.png",
+  "level": "A2 to B1"
+ },
+ "Phrasal verbs: up, down": {
+  "file": "phrasal-verbs-up-down-worksheet.png",
+  "level": "A2 to B1"
  }
 }

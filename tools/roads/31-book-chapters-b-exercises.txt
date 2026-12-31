@@ -1,0 +1,207 @@
+# inat-basic-circle | circle | A2 | In, on, at: places | Where is it? In, on or at | Kde to je? In, on, nebo at | Tap the right word.
+The milk is {in/on/at} the fridge. | Mléko je v lednici. | Inside something: in. | Uvnitř něčeho: in.
+Your phone is {on/in/at} the table. | Tvůj telefon je na stole. | On a surface: on. | Na povrchu: on.
+I’ll wait for you {at/on/in} the bus stop. | Počkám na tebe na zastávce. | A point where you meet: at. | Bod, kde se setkáte: at.
+There’s a nice picture {on/in/at} the wall. | Na zdi je hezký obrázek. | A wall is a surface: on. | Zeď je povrch: on.
+They live {in/on/at} a small village. | Bydlí v malé vesnici. | Villages, towns and countries: in. | Vesnice, města a země: in.
+Somebody is {at/in/on} the door. Can you open it? | Někdo je za dveřmi. Můžeš otevřít? | Someone stands next to the door: at. | Někdo stojí u dveří: at.
+# inat-na-quiz | quiz | A2 | In, on, at: places | Czech “na” is not always on | České „na“ není vždycky on | Choose the right word.
+We met ___ a concert. | at | on | in | Potkali jsme se na koncertě. | An event (concert, party, wedding): at. | Akce (koncert, večírek, svatba): at.
+She studies ___ university. | at | on | to | Studuje na univerzitě. | At school, at university, at work. | At school, at university, at work.
+Look! There are two planes ___ the sky. | in | on | at | Podívej! Na nebi jsou dvě letadla. | In the sky, in the world. | In the sky (na nebi), in the world (na světě).
+You look so happy ___ this photo. | in | on | at | Na té fotce vypadáš tak šťastně. | In a photo, in a picture. | In a photo, in a picture (na fotce, na obrázku).
+My grandparents live ___ the country. | in | on | at | Moji prarodiče bydlí na venkově. | In the country = not in a town. | In the country = na venkově.
+The office is ___ the second floor. | on | in | at | Kancelář je ve druhém patře. | Czech says v patře, English says on the floor. | Česky „v patře“, anglicky on the floor.
+# inat-travel-circle | circle | A2 | In, on, at: places | In a taxi, on the bus | V taxíku, v autobuse | Tap the right word.
+I left my bag {on/at} the bus. | Tašku jsem nechal v autobuse. | Bus, train, plane, ship: on. | Autobus, vlak, letadlo, loď: on.
+They arrived {in/on/at} a taxi. | Přijeli taxíkem. | Car and taxi: in. | Auto a taxi: in.
+Read it {on/at} the train. | Přečti si to ve vlaku. | Bus, train, plane, ship: on. | Autobus, vlak, letadlo, loď: on.
+He came {on/in/at} his bike. | Přijel na kole. | Bike, motorbike and horse: on. | Kolo, motorka a kůň: on.
+Is there a dog {in/on/at} your car? | Ty máš v autě psa? | Car and taxi: in. | Auto a taxi: in.
+I met Petr {on/in/at} the way to school. | Cestou do školy jsem potkal Petra. | On the way = going from one place to another. | On the way = cestou.
+# inat-point-circle | circle | B1 | In, on, at: places | The place or the building? | Místo, nebo budova? | Tap the right word.
+I was {at/in/on} Eva’s last night. We played cards. | Včera večer jsem byl u Evy. Hráli jsme karty. | Somebody’s home: at Eva’s, at my friend’s. | U někoho doma: at Eva’s, at my friend’s.
+It’s always cold {in/at/on} Eva’s house. | U Evy v domě je vždycky zima. | You think about the building itself: in. | Myslíš na samotnou budovu: in.
+Does this train stop {at/in/on} Kolín? | Staví tenhle vlak v Kolíně? | A town as a stop on a journey: at. | Město jako zastávka na cestě: at.
+He has lived {in/at/on} Kolín for ten years. | V Kolíně bydlí deset let. | A town where you live: in. | Město, kde bydlíš: in.
+Turn left {at/in/on} the traffic lights. | Na semaforech odbočte doleva. | A point on your way: at. | Bod na cestě: at.
+My tooth hurts. I’m {at/on} the dentist’s this afternoon. | Bolí mě zub. Odpoledne jsem u zubaře. | At the dentist’s, at the hairdresser’s. | At the dentist’s, at the hairdresser’s (u zubaře, u kadeřníka).
+# inat-top-gap | gap | B1 | In, on, at: places | At the top, on the left, in the corner | Nahoře, vlevo, v rohu | Write in, on or at.
+The date is ___ the top of the letter. | at | Datum je v dopise nahoře. | At the top, at the bottom, at the end. | At the top, at the bottom, at the end.
+The bathroom is ___ the left. | on | Koupelna je vlevo. | On the left, on the right. | On the left, on the right.
+There’s an old chair ___ the corner of the room. | in | V rohu pokoje je stará židle. | Inside a room: in the corner. | Uvnitř pokoje: in the corner.
+What’s ___ the menu today? | on | Co je dnes na jídelním lístku? | On a menu, on a list, on a page, on a map. | On a menu, on a list, on a page, on a map.
+Prague is ___ the Vltava. | on | Praha leží na Vltavě. | A place next to a river or the sea: on. | Místo u řeky nebo u moře: on.
+The shop is ___ the end of the street. | at | Obchod je na konci ulice. | At the end of something you can see. | At the end of = na konci něčeho.
+# inat-fix-write | write | B1 | In, on, at: places | Find and fix: in, on, at | Oprav chyby: in, on, at | One word is wrong. Write the whole sentence correctly.
+I saw it on the picture. | I saw it in the picture. | Viděl jsem to na tom obrázku. | In a picture, in a photo. | In a picture, in a photo.
+She’s in the work now. | She’s at work now.; She is at work now. | Teď je v práci. | At work, without the. | At work, bez the.
+We were on a party last night. | We were at a party last night. | Včera večer jsme byli na večírku. | An event: at. | Akce: at.
+Our flat is in the third floor. | Our flat is on the third floor. | Náš byt je ve třetím patře. | On the first, second, third floor. | On the first, second, third floor.
+There’s nobody on the bus stop. | There’s nobody at the bus stop. | Na zastávce nikdo není. | A point: at the bus stop. | Bod: at the bus stop.
+# fixp-by-circle | circle | A2 | In, on, by: fixed phrases | By bus, on foot, in my car | Autobusem, pěšky, mým autem | Tap the right words.
+I usually go to work {by/with/on} bus. | Do práce jezdím většinou autobusem. | How you travel: by + bus, car, train, without the. | Jak cestuješ: by + bus, car, train, bez the.
+It isn’t far. Let’s go {on/by/with} foot. | Není to daleko. Pojďme pěšky. | On foot is the one that is different. | On foot je výjimka.
+We went {in my car/by my car/with my car}. | Jeli jsme mým autem. | With my, the or a don’t use by: in my car. | S my, the nebo a není by: in my car.
+She came {on the ten o’clock train/by the ten o’clock train}. | Přijela vlakem v deset. | There is the, so on the train. | Je tam the, proto on the train.
+Can I pay {by/on/in} card? | Můžu platit kartou? | By card, but in cash. | By card (kartou), ale in cash (hotově).
+I’ll send it {by/on} post. | Pošlu to poštou. | How you send it: by post, by email. | Jak to pošleš: by post, by email.
+# fixp-na-quiz | quiz | B1 | In, on, by: fixed phrases | On holiday, in the rain, by mistake | Na dovolené, v dešti, omylem | Choose the right word.
+They’re ___ holiday in Croatia. | on | at | in | Jsou na dovolené v Chorvatsku. | On holiday, on a trip, on business. | On holiday, on a trip, on business.
+Don’t stand ___ the rain! | in | on | at | Nestůj v dešti! | In the rain, in the sun, in the dark. | In the rain, in the sun, in the dark.
+I took your keys ___ mistake. Sorry! | by | on | with | Vzal jsem si omylem tvoje klíče. Promiň! | By mistake, by accident, by chance. | By mistake (omylem), by accident, by chance (náhodou).
+He broke it ___ purpose! | on | by | with | Rozbil to schválně! | On purpose is the opposite of by accident. | On purpose (schválně) je opak by accident.
+What’s ___ TV tonight? | on | in | at | Co je dnes večer v televizi? | On TV, on the radio, on the phone. | On TV, on the radio, on the phone.
+How do you say this ___ English? | in | on | by | Jak se tohle řekne anglicky? | In English, in Czech. | In English, in Czech.
+# fixp-phrase-gap | gap | B1 | In, on, by: fixed phrases | In love, on a diet, at the age of | Zamilovaný, na dietě, ve věku | Write one word: in, on, at or by.
+He’s ___ a bad mood today. | in | Dneska má špatnou náladu. | In a good mood, in a bad mood. | In a good mood, in a bad mood.
+They’re ___ love. | in | Jsou zamilovaní. | In love with somebody. | In love with somebody.
+No cake for me. I’m ___ a diet. | on | Dort pro mě ne. Držím dietu. | On a diet. | On a diet.
+She started to play the piano ___ the age of five. | at | Na klavír začala hrát v pěti letech. | At the age of five, or just at five. | At the age of five, nebo jen at five.
+We weren’t looking for this café. We found it ___ chance. | by | Tuhle kavárnu jsme nehledali. Našli jsme ji náhodou. | By chance = you didn’t plan it. | By chance = náhodou.
+There’s no school today. The teachers are ___ strike. | on | Dneska není škola. Učitelé stávkují. | On strike. | On strike.
+# fixp-with-circle | circle | B1 | In, on, by: fixed phrases | By or with? | By, nebo with? | Tap the right word.
+This song is {by/with/from} the Beatles. | Tahle písnička je od Beatles. | Who wrote it: by. Not from. | Kdo to napsal: by. Ne from.
+I opened the box {with/by} a knife. | Krabici jsem otevřel nožem. | A thing you use: with. | Věc, kterou používáš: with.
+The photo was taken {by/with/from} my sister. | Tu fotku vyfotila moje sestra. | The person who did it: by. | Kdo to udělal: by.
+Our table is {by/with} the window. | Náš stůl je u okna. | By also means next to. | By znamená i „vedle, u“.
+The rent went up {by/with/on} five per cent. | Nájem se zvýšil o pět procent. | How much more: by. | O kolik: by.
+You can learn a lot {by/with} listening to songs. | Posloucháním písniček se dá naučit spousta věcí. | How you do it: by + -ing. | Jak to uděláš: by + -ing.
+# fixp-fix-write | write | B1 | In, on, by: fixed phrases | Find and fix: fixed phrases | Oprav chyby: ustálená spojení | One thing is wrong. Write the whole sentence correctly.
+We went there by foot. | We went there on foot. | Šli jsme tam pěšky. | We usually say on foot. | Obvykle se říká on foot.
+I saw it in TV. | I saw it on TV. | Viděl jsem to v televizi. | On TV, without the. | On TV, bez the.
+Next week I’m in holiday. | Next week I’m on holiday. | Příští týden mám dovolenou. | On holiday. | On holiday.
+I did it by a mistake. | I did it by mistake. | Udělal jsem to omylem. | By mistake, without a. | By mistake, bez a.
+She came by a taxi. | She came by taxi.; She came in a taxi. | Přijela taxíkem. | By taxi, or in a taxi. | By taxi, nebo in a taxi.
+# pvio-move-circle | circle | B1 | Phrasal verbs: in, out | In or out? Going, checking, getting | In, nebo out? | Tap the right word.
+We {checked in/checked out} at the hotel and went up to our room. | Ubytovali jsme se v hotelu a šli nahoru do pokoje. | Check in = arrive at a hotel. | Check in = ubytovat se.
+We {checked out/checked in} at ten and took a taxi to the airport. | V deset jsme se odhlásili z hotelu a jeli taxíkem na letiště. | Check out = pay and leave a hotel. | Check out = odhlásit se z hotelu.
+The car stopped and two men {got out/got in}. Then they walked away. | Auto zastavilo a vystoupili dva muži. Pak odešli. | Get out of a car = leave it. | Get out of a car = vystoupit z auta.
+We’ve just bought this house and we’re {moving in/moving out} next month. | Právě jsme ten dům koupili a příští měsíc se do něj stěhujeme. | Move in = start to live there. | Move in = nastěhovat se.
+I’ve lost my key. I’m locked {out/in}. | Ztratil jsem klíč. Nemůžu dovnitř. | Locked out = you can’t get in. | Locked out = nemůžeš dovnitř, máš zamčeno.
+Hello! {Come in/Come out} and sit down. | Ahoj! Pojď dál a posaď se. | Come in = enter. | Come in = pojď dál.
+# pvio-meaning-quiz | quiz | B1 | Phrasal verbs: in, out | Find out, run out, sort out | Zjistit, dojít, vyřešit | Choose the right phrasal verb.
+We’ve ___ coffee. Can you buy some? | run out of | found out | left out | Došla nám káva. Můžeš nějakou koupit? | Run out of something = you have no more. | Run out of = něco ti došlo.
+How did you ___ about the party? | find out | give out | go out | Jak ses o tom večírku dozvěděl? | Find out = get information. | Find out = zjistit, dozvědět se.
+Please ___ this form. | fill in | plug in | join in | Vyplňte prosím tenhle formulář. | Fill in or fill out a form. Both are correct. | Fill in nebo fill out a form. Správně je obojí.
+There’s nothing in the fridge. Let’s ___ tonight. | eat out | put out | work out | V lednici nic není. Pojďme dnes na večeři ven. | Eat out = eat in a restaurant. | Eat out = jíst v restauraci.
+The lights ___ and we sat in the dark. | went out | put out | blew in | Zhasla světla a seděli jsme ve tmě. | Lights go out by themselves. Somebody puts a light or a fire out. | Světla zhasnou sama = go out. Někdo je zhasne = put out.
+He was ill, but it ___ to be nothing serious. | turned out | carried out | handed out | Byl nemocný, ale ukázalo se, že to není nic vážného. | Turn out = you learn the truth in the end. | Turn out = nakonec se ukázat.
+# pvio-out-gap | gap | B1 | Phrasal verbs: in, out | One small word: in or out? | Jedno slůvko: in, nebo out? | Write in or out.
+The water is lovely. Jump ___! | in | Voda je nádherná. Skoč tam! | Into the water: in. | Do vody: in.
+I can’t work ___ the answer. | out | Nemůžu přijít na odpověď. | Work out = find the answer. | Work out = přijít na něco, vypočítat.
+Your phone is at one per cent. Plug it ___! | in | Telefon máš na jednom procentu. Zapoj ho! | Plug in = connect it to electricity. | Plug in = zapojit do zásuvky.
+The teacher gave ___ the tests. | out | Učitelka rozdala testy. | Give out or hand out = give to everybody. | Give out nebo hand out = rozdat.
+They were singing, so we joined ___. | in | Zpívali, tak jsme se přidali. | Join in = start doing it with others. | Join in = přidat se.
+Blow ___ the candles! | out | Sfoukni svíčky! | Blow out = the fire stops. | Blow out = sfouknout.
+# pvio-it-order | order | B1 | Phrasal verbs: in, out | Put it in the middle | Dej it doprostřed | Put the words in the right order.
+Can you fill it in? | Můžeš to vyplnit? | It stands between fill and in. | It stojí mezi fill a in.
+We need to sort it out today. | Dnes to musíme vyřešit. | It stands between sort and out. | It stojí mezi sort a out.
+Don’t leave me out! | Nevynechejte mě! | Me stands between leave and out. | Me stojí mezi leave a out.
+He pointed it out to me. | Upozornil mě na to. | It stands before out. | It stojí před out.
+You should try them out first.; You should first try them out. | Měl bys je nejdřív vyzkoušet. | Them stands between try and out. | Them stojí mezi try a out.
+# pvio-fix-write | write | B1 | Phrasal verbs: in, out | Find and fix: in, out | Oprav chyby: in, out | One thing is wrong. Write the whole sentence correctly.
+We run out milk every week. | We run out of milk every week. | Každý týden nám dojde mléko. | Run out of + thing. | Run out of + věc.
+Can you fill in it, please? | Can you fill it in, please?; Can you fill it out, please? | Můžete to prosím vyplnit? | It goes in the middle. | It patří doprostřed.
+Get out the car! | Get out of the car! | Vystup z auta! | Get out, but get out of the car. | Get out (vystup), ale get out of the car (z auta).
+I finded out that he was married. | I found out that he was married. | Zjistil jsem, že je ženatý. | Find, found, found. The verb changes, out stays. | Find, found, found. Mění se sloveso, out zůstává.
+The firemen put out it quickly. | The firemen put it out quickly.; The firemen quickly put it out. | Hasiči to rychle uhasili. | It goes in the middle: put it out. | It patří doprostřed: put it out.
+# pvof-switch-circle | circle | A2 | Phrasal verbs: on, off | On or off? | On, nebo off? | Tap the right word.
+It’s dark in here. Turn the light {on/off}. | Je tu tma. Rozsviť. | On = it works. | On = svítí, běží.
+Turn the TV {off/on}. I’m trying to sleep. | Vypni televizi. Snažím se usnout. | Off = it doesn’t work. | Off = nesvítí, neběží.
+It’s cold. Put your coat {on/off}. | Je zima. Vezmi si kabát. | Put on = clothes go on your body. | Put on = obléknout si.
+Take your shoes {off/on} here, please. | Tady se prosím zuj. | Take off = clothes go away from your body. | Take off = svléknout, zout.
+Can I try this jacket {on/off}? | Můžu si tuhle bundu zkusit? | Try on = see if clothes are the right size. | Try on = vyzkoušet si oblečení.
+Our plane took {off/on} at six. | Letadlo nám vzlétlo v šest. | Take off = leave the ground. | Take off = vzlétnout.
+# pvof-event-quiz | quiz | B1 | Phrasal verbs: on, off | Call it off, put it off, carry on | Zrušit, odložit, pokračovat | Choose the right phrasal verb.
+The match was ___ because of the snow. There won’t be another one. | called off | put on | set off | Zápas zrušili kvůli sněhu. Náhradní nebude. | Call off = it will not happen. | Call off = zrušit.
+Let’s ___ the meeting until Monday. | put off | call off | take off | Odložme tu schůzku na pondělí. | Put off = do it later. | Put off = odložit.
+What’s ___ here? Why is everybody shouting? | going on | getting on | putting on | Co se tady děje? Proč všichni křičí? | Go on = happen. | Go on = dít se.
+Don’t stop! ___ reading. | Carry on | Put on | Try on | Nepřestávej! Čti dál. | Carry on, go on or keep on + -ing = continue. | Carry on, go on nebo keep on + -ing = pokračovat.
+I ___ well with my sister. We never argue. | get on | go on | carry on | Se sestrou si rozumím. Nikdy se nehádáme. | Get on with somebody = be good friends. | Get on with = vycházet s někým.
+We ___ at five in the morning because it was a long journey. | set off | went off | put off | Vyrazili jsme v pět ráno, protože to byla dlouhá cesta. | Set off = start a journey. | Set off = vyrazit na cestu.
+# pvof-off-gap | gap | B1 | Phrasal verbs: on, off | One small word: on or off? | Jedno slůvko: on, nebo off? | Write on or off.
+My alarm didn’t go ___, so I was late. | off | Nezazvonil mi budík, takže jsem přišel pozdě. | An alarm goes off. | Budík zazvoní = goes off.
+Shall I put some music ___? | on | Mám pustit nějakou hudbu? | Put music on = start it. | Put music on = pustit hudbu.
+He’s only showing ___. | off | On se jen předvádí. | Show off = want people to look at you. | Show off = předvádět se.
+How are you getting ___ in your new job? | on | Jak se ti daří v nové práci? | Get on = how it is going. | Get on = jak se ti daří.
+Mum told me ___ for coming home late. | off | Máma mi vynadala, že jsem přišel pozdě domů. | Tell somebody off = be angry and say it. | Tell somebody off = vynadat někomu.
+He has put ___ weight since the summer. | on | Od léta přibral. | Put on weight = get heavier. | Put on weight = přibrat.
+# pvof-two-circle | circle | B1 | Phrasal verbs: on, off | One verb, two meanings | Jedno sloveso, dva významy | What does it mean? Tap the right meaning.
+The milk smells bad. The smell puts me off. = I {don’t want it/drink it later}. | To mléko smrdí. Ten zápach mě odrazuje. | Put somebody off = you don’t want it any more. | Put somebody off = odradit.
+We put the trip off. = We {will go later/didn’t like it}. | Výlet jsme odložili. | Put something off = do it later. | Put something off = odložit.
+She took off her coat. = She {isn’t wearing it/is wearing it}. | Svlékla si kabát. | Take off clothes = remove them. | Take off = svléknout.
+The party went on until three. = It {continued/started} until three. | Večírek trval do tří. | Go on = continue. | Go on = pokračovat, trvat.
+I dozed off in the cinema. = I {fell asleep/left}. | V kině jsem usnul. | Doze off = start to sleep. | Doze off = usnout, zdřímnout si.
+They ripped us off. = We {paid too much/got it for free}. | Natáhli nás. | Rip somebody off = take too much money from them. | Rip somebody off = natáhnout, okrást na ceně.
+# pvof-fix-write | write | B1 | Phrasal verbs: on, off | Find and fix: on, off | Oprav chyby: on, off | One thing is wrong. Write the whole sentence correctly.
+It’s hot. Take off it. | It’s hot. Take it off. | Je horko. Sundej si to. | It goes in the middle. | It patří doprostřed.
+Carry on to work, please. | Carry on working, please.; Carry on with your work, please.; Carry on with work, please. | Pokračujte v práci, prosím. | Carry on + -ing. | Carry on + -ing.
+I get on well my boss. | I get on well with my boss. | S šéfem vycházím dobře. | Get on with somebody. | Get on with somebody.
+Don’t put off to call the dentist. | Don’t put off calling the dentist. | Neodkládej zavolat zubaři. | After put off use -ing. | Po put off je -ing.
+Close the light, please. | Turn off the light, please.; Turn the light off, please.; Switch off the light, please.; Switch the light off, please. | Zhasni prosím. | You turn a light off, you don’t close it. | Světlo se vypíná: turn off, ne close.
+# pvud-move-circle | circle | A2 | Phrasal verbs: up, down | Up or down? | Up, nebo down? | Tap the right word.
+I can’t hear the radio. Turn it {up/down}. | Neslyším rádio. Zesil ho. | Turn up = louder. | Turn up = zesílit.
+The music is too loud. Turn it {down/up}. | Ta hudba je moc hlasitá. Ztlum ji. | Turn down = not so loud. | Turn down = ztlumit.
+Your hat is on the floor. Pick it {up/down}. | Máš čepici na zemi. Zvedni ji. | Pick up = take it from the floor. | Pick up = zvednout.
+There’s a school here. Slow {down/up}, please. | Je tady škola. Zpomal, prosím. | Slow down = go more slowly. | Slow down = zpomalit.
+This chair is free. Please sit {down/up}. | Tahle židle je volná. Posaďte se, prosím. | Sit down on a chair. | Sit down = sednout si.
+I usually get {up/down} at seven. | Obvykle vstávám v sedm. | Get up = leave your bed. | Get up = vstávat.
+# pvud-down-quiz | quiz | B1 | Phrasal verbs: up, down | Break down, let down, turn down | Porouchat se, zklamat, odmítnout | Choose the right phrasal verb.
+The car ___ on the motorway and we had to wait for help. | broke down | let down | cut down | Auto se nám na dálnici porouchalo a museli jsme čekat na pomoc. | Break down = stop working. | Break down = porouchat se.
+They offered him the job, but he ___ it down. | turned | let | broke | Nabídli mu tu práci, ale odmítl ji. | Turn down an offer = say no. | Turn down = odmítnout.
+You promised to help me! Don’t ___ me down. | let | write | close | Slíbil jsi, že mi pomůžeš! Nezklam mě. | Let somebody down = not do what they hoped. | Let somebody down = zklamat.
+I’m trying to ___ down on sugar. | cut | slow | calm | Snažím se omezit cukr. | Cut down on = eat or use less. | Cut down on = omezit.
+The old cinema ___ down and now it’s a gym. | closed | sat | wrote | Staré kino skončilo a teď je tam posilovna. | Close down = stop business for ever. | Close down = skončit, zavřít nadobro.
+Let me ___ down your number. | write | turn | let | Napíšu si tvoje číslo. | Write down = write it on paper so you don’t forget. | Write down = zapsat si.
+# pvud-up-quiz | quiz | B1 | Phrasal verbs: up, down | Grow up, give up, make up | Vyrůst, vzdát, vymyslet | Choose the right phrasal verb.
+I ___ in a small town near Olomouc. | grew up | gave up | brought up | Vyrostl jsem v malém městě u Olomouce. | Grow up = become an adult. | Grow up = vyrůst.
+She ___ smoking two years ago. | gave up | grew up | made up | Před dvěma lety přestala kouřit. Teď je zdravější. | Give up = stop doing it. | Give up = přestat s něčím.
+That story isn’t true. He ___ it up. | made | gave | set | Ten příběh není pravda. Vymyslel si ho. | Make up = invent something that is not true. | Make up = vymyslet si.
+If you don’t know the word, ___ it up. | look | make | clean | Jestli to slovo neznáš, vyhledej si ho. | Look up = find it in a dictionary. | Look up = vyhledat.
+We waited for an hour, but he didn’t ___. | turn up | give up | grow up | Čekali jsme hodinu, ale neukázal se. | Turn up or show up = come. | Turn up nebo show up = objevit se, dorazit.
+Has anybody ___ with a good idea? | come up | put up | caught up | Napadlo někoho něco dobrého? | Come up with an idea. | Come up with an idea = přijít s nápadem.
+# pvud-put-gap | gap | B2 | Phrasal verbs: up, down | Put up with it, keep up with them | Snášet to, stačit jim | Write one word.
+How can you put ___ with that noise? | up | Jak ten hluk můžeš snášet? | Put up with = accept something you don’t like. | Put up with = snášet, strpět.
+She learns so fast. I can’t keep up ___ her. | with | Učí se tak rychle. Nestačím jí. | Keep up with somebody. | Keep up with = stačit někomu.
+We missed the last bus and ended up ___ in the car. (sleep) | sleeping | Ujel nám poslední autobus a skončili jsme tak, že jsme spali v autě. | End up + -ing. | End up + -ing.
+They’re saving up ___ a new kitchen. | for | Šetří na novou kuchyň. | Save up for something. | Save up for = šetřit na něco.
+Don’t wait for me. I’ll catch ___ with you at the park. | up | Nečekej na mě. Doženu tě u parku. | Catch up with somebody = reach them. | Catch up with = dohnat někoho.
+They ___ up last month, so she’s single again. (stopped being a couple) | split; broke | Minulý měsíc se rozešli, takže je zase sama. | Split up or break up. | Split up nebo break up = rozejít se.
+# pvud-fix-write | write | B1 | Phrasal verbs: up, down | Find and fix: up, down | Oprav chyby: up, down | One thing is wrong. Write the whole sentence correctly.
+Pick up it, please. | Pick it up, please. | Zvedni to, prosím. | It goes in the middle. | It patří doprostřed.
+I growed up in Zlín. | I grew up in Zlín. | Vyrostl jsem ve Zlíně. | Grow, grew, grown. | Grow, grew, grown.
+She gave up to play tennis. | She gave up playing tennis. | Přestala hrát tenis. | After give up use -ing. | Po give up je -ing.
+I can’t put up this weather. | I can’t put up with this weather. | Tohle počasí nesnáším. | Put up with + thing. | Put up with + věc.
+Slow you down! | Slow down! | Zpomal! | There is no you: slow down, sit down, calm down. | Není tam you: slow down, sit down, calm down.
+# pvab-basic-circle | circle | A2 | Phrasal verbs: away, back | Away or back? | Pryč, nebo zpátky? | Tap the right word.
+I’m going to the shop. I’ll be {back/away} in ten minutes. | Jdu do obchodu. Za deset minut jsem zpátky. | Back = here again. | Back = zpátky.
+The bird saw the cat and flew {away/back}. | Pták uviděl kočku a uletěl. | Away = to another place. | Away = pryč.
+This bread is old. Throw it {away/back}. | Tenhle chleba je starý. Vyhoď ho. | Throw away = put it in the bin. | Throw away = vyhodit.
+Can you give me my pen {back/away}? | Můžeš mi vrátit propisku? | Give back = return it. | Give back = vrátit.
+The neighbours aren’t at home. They’ve gone {away/back} for two weeks. | Sousedi nejsou doma. Odjeli na dva týdny pryč. | Go away = leave home for some time. | Go away = odjet pryč.
+I can’t talk now. I’ll call you {back/away}. | Teď nemůžu mluvit. Zavolám ti zpátky. | Call back = return a phone call. | Call back = zavolat zpátky.
+# pvab-away-quiz | quiz | B1 | Phrasal verbs: away, back | Get away, give away, put away | Utéct, rozdat, uklidit | Choose the right phrasal verb.
+The police ran after him, but he ___. | got away | gave away | put away | Policie za ním běžela, ale utekl. | Get away = escape. | Get away = utéct.
+Children, ___ your toys, please. | put away | go away | get away | Děti, ukliďte si prosím hračky. | Put away = put things in their place. | Put away = uklidit na místo.
+She ___ all her old clothes to her friends. | gave away | kept away | got away | Všechno staré oblečení rozdala kamarádkám. | Give away = you don’t want it, so you give it to somebody. | Give away = darovat, rozdat.
+___ from the fire! It’s dangerous. | Keep away | Put away | Give away | Držte se dál od ohně! Je to nebezpečné. | Keep away from = don’t go near. | Keep away from = nepřibližuj se.
+He never pays for the bus and he always ___ with it. | gets away | goes away | keeps away | Nikdy v autobuse neplatí a vždycky mu to projde. | Get away with something = nobody stops you. | Get away with something = projde ti to.
+# pvab-back-gap | gap | B1 | Phrasal verbs: away, back | Pay me back, get back to me | Vrať mi to, ozvi se mi | Write one word.
+I’ll ___ you back on Friday, I promise. (it is about money) | pay | V pátek ti ty peníze vrátím, slibuju. | Pay back = return money. | Pay back = vrátit peníze.
+Thanks for your e-mail. I’ll get back ___ you tomorrow. | to | Díky za e-mail. Ozvu se vám zítra. | Get back to somebody = answer later. | Get back to somebody = ozvat se někomu.
+When you finish with the scissors, put them ___. | back; away | Až ty nůžky nebudeš potřebovat, vrať je. | Put back = in the same place as before. Put away works too. | Put back = zpátky na místo. Jde i put away.
+Looking ___, I think it was a good school. | back | Když se ohlédnu zpátky, myslím, že to byla dobrá škola. | Look back = think about the past. | Look back = ohlížet se do minulosti.
+The shoes are too small. I’m going to ___ them back to the shop. | take; bring; send | Ty boty jsou malé. Vezmu je zpátky do obchodu. | Take back = return a thing to the shop. | Take back = vrátit věc do obchodu.
+# pvab-it-order | order | B1 | Phrasal verbs: away, back | Give it back! Word order | Vrať to! Slovosled | Put the words in the right order.
+Please give it back to her. | Vrať jí to, prosím. | It stands between give and back. | It stojí mezi give a back.
+Don’t throw them away. | Nevyhazuj je. | Them stands between throw and away. | Them stojí mezi throw a away.
+I’ll call you back after lunch. | Zavolám ti zpátky po obědě. | You stands between call and back. | You stojí mezi call a back.
+Can you put it back in the fridge? | Můžeš to dát zpátky do lednice? | It stands between put and back. | It stojí mezi put a back.
+When will you be back? | Kdy budeš zpátky? | Will goes before you in a question. | V otázce je will před you.
+# pvab-fix-write | write | B1 | Phrasal verbs: away, back | Find and fix: away, back | Oprav chyby: away, back | One thing is wrong. Write the whole sentence correctly.
+Give back it to me! | Give it back to me!; Give it back! | Vrať mi to! | It goes in the middle. | It patří doprostřed.
+He didn’t get back me. | He didn’t get back to me. | Neozval se mi. | Get back to somebody. | Get back to somebody.
+Keep away the dog. It bites. | Keep away from the dog. It bites. | Drž se od toho psa dál. Kouše. | Keep away from. | Keep away from.
+I throwed away the old phone. | I threw away the old phone.; I threw the old phone away. | Ten starý telefon jsem vyhodil. | Throw, threw, thrown. | Throw, threw, thrown.
+I come back home yesterday. | I came back home yesterday.; I came back yesterday. | Včera jsem se vrátil domů. | Come, came, come. Yesterday needs the past. | Come, came, come. Yesterday chce minulý čas.
