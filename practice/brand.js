@@ -12,15 +12,15 @@
   /* Practice is already dark: the site-wide dark-mode filter would invert it to a pale, unreadable page (9 Dec fix). */
   var H = document.documentElement;
   H.classList.remove('lf-dark');
-  /* Light is the default; the navy look is this section's dark mode. Same saved choice as the rest of the site (lf-theme). */
-  var night = function () { try { return localStorage.getItem('lf-theme') === 'dark'; } catch (e) { return false; } };
+  /* Light or dark as theme.js says (device setting or the saved choice lf-theme); the navy look is this section's dark mode. */
+  var night = function () { return !!(window.lfDark && window.lfDark()); };
   H.classList.toggle('ecb-night', night());
   function modeButton() {
     if (document.querySelector('.ecb-mode')) return;
     var b = document.createElement('button'); b.type = 'button'; b.className = 'ecb-mode';
     var paint = function () { var n = H.classList.contains('ecb-night'); b.textContent = ''; b.classList.toggle('to-light', n); b.classList.toggle('to-dark', !n); b.title = n ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', n ? 'Switch to light mode' : 'Switch to dark mode'); b.setAttribute('aria-pressed', n); };
     b.onclick = function () { var n = !H.classList.contains('ecb-night'); H.classList.toggle('ecb-night', n); try { localStorage.setItem('lf-theme', n ? 'dark' : 'light'); } catch (e) {} paint(); };
-    paint(); document.body.append(b);
+    paint(); document.body.append(b); document.addEventListener('lf-theme', paint);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', modeButton); else modeButton();
   try { new MutationObserver(function () { if (H.classList.contains('lf-dark')) H.classList.remove('lf-dark'); }).observe(H, { attributes: true, attributeFilter: ['class'] }); } catch (e) {}
