@@ -25578,6 +25578,3270 @@ const ADD = {
    }
   ]
  },
+ "tenses-story-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "All English tenses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all english tenses"
+  ],
+  "title": "A bad morning",
+  "description": "Write the verb in brackets in the right form.",
+  "instructions": "Write the verb in brackets in the right form.",
+  "items": [
+   {
+    "text": "Yesterday I ___ up late and missed the tram. (wake)",
+    "answer": [
+     "woke"
+    ]
+   },
+   {
+    "text": "While I ___ for the next one, it started to snow. (wait)",
+    "answer": [
+     "was waiting"
+    ]
+   },
+   {
+    "text": "When I arrived, the meeting ___ already begun. (have)",
+    "answer": [
+     "had"
+    ]
+   },
+   {
+    "text": "Since then I ___ two alarm clocks. (buy)",
+    "answer": [
+     "have bought",
+     "’ve bought",
+     "'ve bought"
+    ]
+   },
+   {
+    "text": "Tomorrow I ___ get up at six. I promise. (go)",
+    "answer": [
+     "am going to",
+     "’m going to",
+     "'m going to"
+    ]
+   }
+  ]
+ },
+ "tenses-now-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "All English tenses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all english tenses"
+  ],
+  "title": "Which form fits?",
+  "description": "Choose the right form.",
+  "instructions": "Choose the right form.",
+  "items": [
+   {
+    "q": "Water ___ at a hundred degrees.",
+    "options": [
+     "boils",
+     "is boiling",
+     "boiled"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Be quiet, please. The baby ___.",
+    "options": [
+     "is sleeping",
+     "sleeps",
+     "has slept"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ this film three times.",
+    "options": [
+     "have seen",
+     "saw yesterday",
+     "am seeing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She ___ here for two hours when the doctor came out.",
+    "options": [
+     "had been sitting",
+     "sits",
+     "has sat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This time next week we ___ on the beach.",
+    "options": [
+     "will be lying",
+     "lie",
+     "have lain"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tenses-mark-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "All English tenses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all english tenses"
+  ],
+  "title": "Time words",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "I have never tried sushi.",
+    "hint": "Sushi jsem nikdy neochutnal."
+   },
+   {
+    "text": "We are still waiting for the answer.",
+    "hint": "Pořád čekáme na odpověď."
+   },
+   {
+    "text": "He usually walks to work.",
+    "hint": "Do práce obvykle chodí pěšky."
+   },
+   {
+    "text": "Have you finished your homework yet?",
+    "hint": "Už máš hotový úkol?"
+   },
+   {
+    "text": "She moved to Brno two years ago.",
+    "hint": "Před dvěma lety se přestěhovala do Brna."
+   }
+  ]
+ },
+ "tenses-talk-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "All English tenses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all english tenses"
+  ],
+  "title": "Catching up",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Rita",
+    "What {have you been doing|do you do} since we last met?"
+   ],
+   [
+    "Ivo",
+    "I {changed|have changed} jobs in May."
+   ],
+   [
+    "Rita",
+    "And how {do you find|are you found} it?"
+   ],
+   [
+    "Ivo",
+    "Great. I {work|am work} with people from five countries."
+   ],
+   [
+    "Rita",
+    "{Are you coming|Do you come} to the reunion on Friday?"
+   ]
+  ]
+ },
+ "maybe-proof-circle": {
+  "type": "circle",
+  "level": "B2",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "Read the clues",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "The shop is dark and locked. They {must|can’t} be closed."
+   },
+   {
+    "text": "She’s only twelve. She {can’t|must} be his wife."
+   },
+   {
+    "text": "Listen. That {could|can’t} be the taxi, or it could be a neighbour."
+   },
+   {
+    "text": "He {must have|must} forgotten. He never misses a lesson."
+   },
+   {
+    "text": "They {might not|must not} know yet. Nobody has rung them."
+   }
+  ]
+ },
+ "maybe-detective-dialogue": {
+  "type": "dialogue",
+  "level": "B2",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "Who ate the cake?",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Mum",
+    "Half the cake is gone. It {must|can’t|can't} have been the dog. There are fork marks."
+   ],
+   [
+    "Son",
+    "It {might|must to} have been Grandpa."
+   ],
+   [
+    "Mum",
+    "He was at the doctor’s, so he {couldn’t|couldn't|mustn’t|mustn't} have done it."
+   ],
+   [
+    "Son",
+    "Then Dad {must|can} have been hungry after his run."
+   ],
+   [
+    "Mum",
+    "You have cream on your nose. You {must|might not} be joking."
+   ]
+  ]
+ },
+ "maybe-window-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "From the window",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "People are carrying umbrellas. It ___ raining.",
+    "options": [
+     "must be",
+     "can’t be",
+     "must to be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The man in shorts ___ be cold. It’s minus ten!",
+    "options": [
+     "must",
+     "can’t",
+     "needn’t"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "That ___ our bus. Ours is red, this one is blue.",
+    "options": [
+     "can’t be",
+     "must be",
+     "might be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She’s waving. She ___ be waving at us, but I’m not sure.",
+    "options": [
+     "may",
+     "must",
+     "can’t"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They have suitcases. They ___ going away.",
+    "options": [
+     "might be",
+     "might to be",
+     "can to be"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "maybe-order": {
+  "type": "order",
+  "level": "B2",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "Put the guess together",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "You must be very proud of her.",
+    "hint": "Musíte na ni být hodně pyšní."
+   },
+   {
+    "text": "He can’t have driven all that way.",
+    "hint": "Takovou dálku přece nemohl ujet."
+   },
+   {
+    "text": "They might be waiting at the wrong door.",
+    "hint": "Možná čekají u špatných dveří."
+   },
+   {
+    "text": "It could have been much worse.",
+    "hint": "Mohlo to být mnohem horší."
+   },
+   {
+    "text": "She may not want to come.",
+    "hint": "Možná nebude chtít přijít."
+   }
+  ]
+ },
+ "should-office-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "First day at work",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Nela",
+    "What time {should I|I should} come tomorrow?"
+   ],
+   [
+    "Boss",
+    "You {ought to|ought} be here by eight."
+   ],
+   [
+    "Nela",
+    "Should I {bring|to bring} my own laptop?"
+   ],
+   [
+    "Boss",
+    "No, but you’d better {not|don’t|don't} forget your ID card."
+   ],
+   [
+    "Nela",
+    "And what {should|am} I wear?"
+   ]
+  ]
+ },
+ "should-past-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "Too late now",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "I should have left earlier.",
+    "hint": "Měl jsem vyjet dřív."
+   },
+   {
+    "text": "You shouldn’t have said that.",
+    "hint": "To jsi neměl říkat."
+   },
+   {
+    "text": "We ought to thank them.",
+    "hint": "Měli bychom jim poděkovat."
+   },
+   {
+    "text": "Hadn’t we better ask first?",
+    "hint": "Neměli bychom se radši nejdřív zeptat?"
+   },
+   {
+    "text": "They should be home by now.",
+    "hint": "Teď už by měli být doma."
+   }
+  ]
+ },
+ "unless-rules-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "Borrowing the car",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Tom",
+    "Can I have the car tonight?"
+   ],
+   [
+    "Dad",
+    "Yes, {as long as|unless} you’re back by eleven."
+   ],
+   [
+    "Tom",
+    "And if the film is long?"
+   ],
+   [
+    "Dad",
+    "Then don’t go, {unless|if} you can leave before the end."
+   ],
+   [
+    "Tom",
+    "Fine. Should I fill it up?"
+   ],
+   [
+    "Dad",
+    "Take some money {in case|unless} you need petrol."
+   ],
+   [
+    "Tom",
+    "I’ll text you {if|in case of} I’m late."
+   ]
+  ]
+ },
+ "unless-join-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "Conditions",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "I won’t tell anyone unless you want me to.",
+    "hint": "Nikomu to neřeknu, ledaže budeš chtít."
+   },
+   {
+    "text": "You can stay as long as you like.",
+    "hint": "Můžeš zůstat, jak dlouho chceš."
+   },
+   {
+    "text": "Take your key in case I’m out.",
+    "hint": "Vezmi si klíč, kdybych nebyl doma."
+   },
+   {
+    "text": "Unless it’s urgent, send an e-mail.",
+    "hint": "Jestli to nespěchá, pošlete e-mail."
+   },
+   {
+    "text": "In case of fire, do not use the lift.",
+    "hint": "V případě požáru nepoužívejte výtah."
+   }
+  ]
+ },
+ "count-shop-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "At the corner shop",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Ola",
+    "I’d like {some bread|a bread}, please."
+   ],
+   [
+    "Seller",
+    "One {loaf|piece of loaf} or two?"
+   ],
+   [
+    "Ola",
+    "One. And how {much|many} milk is in this bottle?"
+   ],
+   [
+    "Seller",
+    "A litre. Anything for your {hair|hairs}? We have a new shampoo."
+   ],
+   [
+    "Ola",
+    "No, but I need two {batteries|battery}."
+   ]
+  ]
+ },
+ "count-travel-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "Travel words",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "We have too much luggage.",
+    "hint": "Máme moc zavazadel."
+   },
+   {
+    "text": "Can you give me some information?",
+    "hint": "Můžete mi dát nějaké informace?"
+   },
+   {
+    "text": "The traffic was terrible this morning.",
+    "hint": "Ráno byl strašný provoz."
+   },
+   {
+    "text": "She found a job in a hotel.",
+    "hint": "Našla si práci v hotelu."
+   },
+   {
+    "text": "I’d love a coffee before the flight.",
+    "hint": "Před letem bych si dal kávu."
+   }
+  ]
+ },
+ "both-trip-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "Choosing a trip",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Ema",
+    "Mountains or the sea?"
+   ],
+   [
+    "Filip",
+    "I like {both|either of}."
+   ],
+   [
+    "Ema",
+    "We can only afford one."
+   ],
+   [
+    "Filip",
+    "Then {either|both} is fine with me."
+   ],
+   [
+    "Ema",
+    "Have you got your passport and your ID?"
+   ],
+   [
+    "Filip",
+    "{Neither|Either}. I’ve lost both of them."
+   ],
+   [
+    "Ema",
+    "That’s not funny. I don’t think it is, {either|neither}."
+   ]
+  ]
+ },
+ "both-join-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "Two at once",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "Both of my parents work at home.",
+    "hint": "Oba moji rodiče pracují z domova."
+   },
+   {
+    "text": "Neither answer is correct.",
+    "hint": "Ani jedna odpověď není správně."
+   },
+   {
+    "text": "You can sit at either end.",
+    "hint": "Můžeš si sednout na kterýkoli konec."
+   },
+   {
+    "text": "I speak neither German nor French.",
+    "hint": "Nemluvím ani německy, ani francouzsky."
+   },
+   {
+    "text": "They are both very tall.",
+    "hint": "Oba jsou velmi vysocí."
+   }
+  ]
+ },
+ "place-town-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "In, on, at: places",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, at: places"
+  ],
+  "title": "Where are you?",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Zuzka",
+    "Where are you? I’m {at|on} the bus stop."
+   ],
+   [
+    "Ondra",
+    "I’m still {on|in} the train."
+   ],
+   [
+    "Zuzka",
+    "Shall I wait {in|at} the café on the corner?"
+   ],
+   [
+    "Ondra",
+    "Yes. It’s the one {on|in} the first floor."
+   ],
+   [
+    "Zuzka",
+    "I’ll be {at|on} the table by the window."
+   ]
+  ]
+ },
+ "place-map-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "In, on, at: places",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, at: places"
+  ],
+  "title": "Giving the address",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "The office is on the second floor.",
+    "hint": "Kancelář je ve druhém patře."
+   },
+   {
+    "text": "My aunt lives in a small village.",
+    "hint": "Teta bydlí v malé vesnici."
+   },
+   {
+    "text": "There is a queue at the ticket desk.",
+    "hint": "U pokladny je fronta."
+   },
+   {
+    "text": "Your name is at the top of the list.",
+    "hint": "Tvoje jméno je na začátku seznamu."
+   },
+   {
+    "text": "We met at a concert in Prague.",
+    "hint": "Potkali jsme se na koncertě v Praze."
+   }
+  ]
+ },
+ "fixed-day-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "In, on, by: fixed phrases",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "Plans and mistakes",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Hana",
+    "Did you delete the file {on|by} purpose?"
+   ],
+   [
+    "Karel",
+    "No, {by|on} accident."
+   ],
+   [
+    "Hana",
+    "The boss is {on|in} holiday, so we have time."
+   ],
+   [
+    "Karel",
+    "Can I send her a message {by|with} e-mail?"
+   ],
+   [
+    "Hana",
+    "Do it {in|on} a hurry. She reads them at night."
+   ]
+  ]
+ },
+ "fixed-means-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "In, on, by: fixed phrases",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "Set phrases",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "I came here on foot.",
+    "hint": "Přišel jsem pěšky."
+   },
+   {
+    "text": "We paid in advance.",
+    "hint": "Zaplatili jsme předem."
+   },
+   {
+    "text": "The house is for sale.",
+    "hint": "Ten dům je na prodej."
+   },
+   {
+    "text": "She learnt the poem by heart.",
+    "hint": "Naučila se tu báseň zpaměti."
+   },
+   {
+    "text": "The lift is out of order.",
+    "hint": "Výtah je mimo provoz."
+   }
+  ]
+ },
+ "tenses-fix-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "All English tenses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "all english tenses"
+  ],
+  "title": "Pick the tense",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I {have known|know} her since school."
+   },
+   {
+    "text": "Look at those clouds! It {is going to|does} rain."
+   },
+   {
+    "text": "He {was having|has had} a shower when the phone rang."
+   },
+   {
+    "text": "By Friday I {will have finished|finish} the report."
+   },
+   {
+    "text": "My train {leaves|is leave} at six tomorrow."
+   }
+  ]
+ },
+ "maybe-reply-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "Short guesses",
+  "description": "Write must, can’t or might.",
+  "instructions": "Write must, can’t or might.",
+  "items": [
+   {
+    "text": "You’ve worked twelve hours. You ___ be exhausted.",
+    "answer": [
+     "must"
+    ]
+   },
+   {
+    "text": "He ___ be at home. His car has just gone past.",
+    "answer": [
+     "can’t",
+     "can't"
+    ]
+   },
+   {
+    "text": "Take your keys. I ___ be out when you get back.",
+    "answer": [
+     "might",
+     "may",
+     "could"
+    ]
+   },
+   {
+    "text": "That ___ be true! She told me the opposite.",
+    "answer": [
+     "can’t",
+     "can't"
+    ]
+   },
+   {
+    "text": "I’m not certain, but it ___ be his brother.",
+    "answer": [
+     "might",
+     "may",
+     "could"
+    ]
+   }
+  ]
+ },
+ "should-advice-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "A friend asks",
+  "description": "Choose the best words.",
+  "instructions": "Choose the best words.",
+  "items": [
+   {
+    "q": "“I can’t sleep.” “You ___ drink less coffee.”",
+    "options": [
+     "should",
+     "should to",
+     "had better to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The meeting’s in two minutes.” “We’d ___ run.”",
+    "options": [
+     "better",
+     "rather to",
+     "best to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’ve lost my card.” “You ought ___ ring the bank.”",
+    "options": [
+     "to",
+     "for",
+     "of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Do I look all right?” “I think you ___ wear a tie.”",
+    "options": [
+     "shouldn’t",
+     "don’t should",
+     "should not to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“She’s upset.” “Maybe you should ___ to her.”",
+    "options": [
+     "talk",
+     "to talk",
+     "talking"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "should-regret-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "Fix the advice",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "You should have saw his face.",
+    "answer": [
+     "You should have seen his face."
+    ]
+   },
+   {
+    "prompt": "I ought have called you.",
+    "answer": [
+     "I ought to have called you."
+    ]
+   },
+   {
+    "prompt": "You had better to leave now.",
+    "answer": [
+     "You had better leave now.",
+     "You’d better leave now.",
+     "You'd better leave now."
+    ]
+   },
+   {
+    "prompt": "We shouldn’t to stay long.",
+    "answer": [
+     "We shouldn’t stay long.",
+     "We shouldn't stay long.",
+     "We should not stay long."
+    ]
+   },
+   {
+    "prompt": "Do you think I should to apply?",
+    "answer": [
+     "Do you think I should apply?"
+    ]
+   }
+  ]
+ },
+ "should-house-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "Around the house",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "You {shouldn’t|mustn’t to} leave the window open all night."
+   },
+   {
+    "text": "We {’d better|’d rather to} switch off the iron."
+   },
+   {
+    "text": "The bread {should|ought} be ready in ten minutes."
+   },
+   {
+    "text": "Somebody {ought to|ought} feed the cat."
+   },
+   {
+    "text": "It’s time you {tidied|tidy} your room."
+   }
+  ]
+ },
+ "unless-word-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "Which linker?",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "___ you hurry, you’ll miss the film.",
+    "options": [
+     "Unless",
+     "As long as",
+     "In case"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I don’t mind noise ___ I can close my door.",
+    "options": [
+     "as long as",
+     "unless",
+     "in case"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Put a jumper in your bag ___ it gets cold.",
+    "options": [
+     "in case",
+     "unless",
+     "as long as"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The dog won’t bite ___ you touch its food.",
+    "options": [
+     "unless",
+     "in case",
+     "as long as"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can borrow the book ___ you give it back by June.",
+    "options": [
+     "provided that",
+     "unless",
+     "in case"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "unless-fix-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "One little word",
+  "description": "Write unless, case or long.",
+  "instructions": "Write unless, case or long.",
+  "items": [
+   {
+    "text": "Don’t open the door ___ you know who it is.",
+    "answer": [
+     "unless"
+    ]
+   },
+   {
+    "text": "Save the number just in ___.",
+    "answer": [
+     "case"
+    ]
+   },
+   {
+    "text": "As ___ as everyone agrees, we can start.",
+    "answer": [
+     "long"
+    ]
+   },
+   {
+    "text": "I can’t help you ___ you tell me the truth.",
+    "answer": [
+     "unless"
+    ]
+   },
+   {
+    "text": "In ___ of an accident, ring 112.",
+    "answer": [
+     "case"
+    ]
+   }
+  ]
+ },
+ "unless-trip-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "Before the trip",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Charge your phone {in case|unless} there’s no socket on the train."
+   },
+   {
+    "text": "We’ll walk {unless|in case} the weather is really bad."
+   },
+   {
+    "text": "The kids can come {as long as|in case} they behave."
+   },
+   {
+    "text": "Take some food {in case|as long as} the shops are shut."
+   },
+   {
+    "text": "We won’t get lost {as long as|unless} we follow the river."
+   }
+  ]
+ },
+ "count-fix-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "Much, many, a",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "How {many|much} suitcases have you got?"
+   },
+   {
+    "text": "We haven’t got {much|many} furniture."
+   },
+   {
+    "text": "That’s {good|a good} news!"
+   },
+   {
+    "text": "He gave me {a few|a little} coins."
+   },
+   {
+    "text": "There’s only {a little|a few} time left."
+   }
+  ]
+ },
+ "count-piece-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "A piece of",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "a ___ of chocolate",
+    "options": [
+     "bar",
+     "loaf",
+     "sheet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "a ___ of paper",
+    "options": [
+     "sheet",
+     "slice",
+     "drop"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "a ___ of glass, broken on the floor",
+    "options": [
+     "piece",
+     "cup",
+     "bunch"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "a ___ of jam",
+    "options": [
+     "jar",
+     "packet of loaf",
+     "bar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "a ___ of flowers",
+    "options": [
+     "bunch",
+     "herd",
+     "slice"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "count-kitchen-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "A or some?",
+  "description": "Write a, an or some.",
+  "instructions": "Write a, an or some.",
+  "items": [
+   {
+    "text": "I’d like ___ apple.",
+    "answer": [
+     "an"
+    ]
+   },
+   {
+    "text": "We need ___ rice for dinner.",
+    "answer": [
+     "some"
+    ]
+   },
+   {
+    "text": "Can you buy ___ cucumber?",
+    "answer": [
+     "a"
+    ]
+   },
+   {
+    "text": "She gave me ___ good advice.",
+    "answer": [
+     "some"
+    ]
+   },
+   {
+    "text": "It was ___ awful journey.",
+    "answer": [
+     "an"
+    ]
+   }
+  ]
+ },
+ "both-pick-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "Two choices",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "I’ve got two keys, but ___ of them opens the door.",
+    "options": [
+     "neither",
+     "either",
+     "both"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ Monday or Friday is fine for me.",
+    "options": [
+     "Either",
+     "Neither",
+     "Both"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She can ___ sing and dance.",
+    "options": [
+     "both",
+     "either",
+     "neither"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There are shops on ___ side of the road.",
+    "options": [
+     "either",
+     "both",
+     "neither"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I liked ___ the food and the service.",
+    "options": [
+     "both",
+     "either",
+     "neither"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "both-reply-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "Me neither",
+  "description": "Write both, either or neither.",
+  "instructions": "Write both, either or neither.",
+  "items": [
+   {
+    "text": "“I can’t swim.” “Me ___.”",
+    "answer": [
+     "neither"
+    ]
+   },
+   {
+    "text": "I’ve seen ___ films, and they’re great.",
+    "answer": [
+     "both"
+    ]
+   },
+   {
+    "text": "He didn’t ring, and he didn’t write ___.",
+    "answer": [
+     "either"
+    ]
+   },
+   {
+    "text": "___ of us knew the answer, so we guessed.",
+    "answer": [
+     "Neither"
+    ]
+   },
+   {
+    "text": "Hold the box with ___ hands.",
+    "answer": [
+     "both"
+    ]
+   }
+  ]
+ },
+ "both-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "Fix the pair",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "Both my brother or my sister are teachers.",
+    "answer": [
+     "Both my brother and my sister are teachers."
+    ]
+   },
+   {
+    "prompt": "Neither of them didn’t come.",
+    "answer": [
+     "Neither of them came."
+    ]
+   },
+   {
+    "prompt": "I don’t like neither colour.",
+    "answer": [
+     "I don’t like either colour.",
+     "I don't like either colour.",
+     "I like neither colour."
+    ]
+   },
+   {
+    "prompt": "I want both the two bags.",
+    "answer": [
+     "I want both bags.",
+     "I want both of the bags.",
+     "I want the two bags."
+    ]
+   },
+   {
+    "prompt": "The both girls are tall.",
+    "answer": [
+     "Both girls are tall.",
+     "Both of the girls are tall."
+    ]
+   }
+  ]
+ },
+ "place-fix-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "In, on, at: places",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, at: places"
+  ],
+  "title": "Home, work, school",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "She isn’t {at|on} work today."
+   },
+   {
+    "text": "I saw it {on|in} television."
+   },
+   {
+    "text": "There’s a mistake {on|at} page ten."
+   },
+   {
+    "text": "He’s still {in|on} bed."
+   },
+   {
+    "text": "We’ll meet {at|in} the station."
+   }
+  ]
+ },
+ "place-photo-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "In, on, at: places",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, at: places"
+  ],
+  "title": "In the picture",
+  "description": "Write in, on or at.",
+  "instructions": "Write in, on or at.",
+  "items": [
+   {
+    "text": "The man ___ the photo is my grandfather.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "There’s a spider ___ the ceiling.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "I’ll wait ___ the door.",
+    "answer": [
+     "at"
+    ]
+   },
+   {
+    "text": "They live ___ a farm.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "She left the car ___ the car park.",
+    "answer": [
+     "in"
+    ]
+   }
+  ]
+ },
+ "fixed-phrase-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "In, on, by: fixed phrases",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "Choose the phrase",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "The shop is closed ___ the moment.",
+    "options": [
+     "at",
+     "in",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m calling ___ behalf of Mrs Black.",
+    "options": [
+     "on",
+     "in",
+     "by"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ general, people here are friendly.",
+    "options": [
+     "In",
+     "On",
+     "At"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She did the job all ___ herself.",
+    "options": [
+     "by",
+     "with",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Are you ___ a diet?",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "fixed-news-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "In, on, by: fixed phrases",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "In the news",
+  "description": "Write in, on or by.",
+  "instructions": "Write in, on or by.",
+  "items": [
+   {
+    "text": "The workers are ___ strike.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "The number of visitors has risen ___ ten per cent.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "The minister is ___ a meeting.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "The picture was painted ___ a child.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "Prices are ___ the rise.",
+    "answer": [
+     "on"
+    ]
+   }
+  ]
+ },
+ "fixed-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "In, on, by: fixed phrases",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "Fix the phrase",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "I go to school with bus.",
+    "answer": [
+     "I go to school by bus."
+    ]
+   },
+   {
+    "prompt": "We walked there by foot.",
+    "answer": [
+     "We walked there on foot.",
+     "We walked there."
+    ]
+   },
+   {
+    "prompt": "She is on a hurry.",
+    "answer": [
+     "She is in a hurry.",
+     "She’s in a hurry.",
+     "She's in a hurry."
+    ]
+   },
+   {
+    "prompt": "I did it in purpose.",
+    "answer": [
+     "I did it on purpose."
+    ]
+   },
+   {
+    "prompt": "On the end we stayed at home.",
+    "answer": [
+     "In the end we stayed at home."
+    ]
+   }
+  ]
+ },
+ "pvin-story-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Phrasal verbs: in, out",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: in, out"
+  ],
+  "title": "At the hotel desk",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Clerk",
+    "Would you like to check {in|out}?"
+   ],
+   [
+    "Guest",
+    "Yes. Can I fill {in|out of} the form later?"
+   ],
+   [
+    "Clerk",
+    "Of course. When are you checking {out|away}?"
+   ],
+   [
+    "Guest",
+    "Friday. Can I eat {in|inside of} tonight?"
+   ],
+   [
+    "Clerk",
+    "Yes, or I can find {out|up} which places are open."
+   ]
+  ]
+ },
+ "pvin-meaning-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Phrasal verbs: in, out",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: in, out"
+  ],
+  "title": "Which particle?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "We’ve run {out|off} of milk."
+   },
+   {
+    "text": "Come {in|on to} and sit down."
+   },
+   {
+    "text": "Watch {out|in}! There’s a step."
+   },
+   {
+    "text": "Don’t leave me {out|off of}."
+   },
+   {
+    "text": "Please hand {in|into} your work on Monday."
+   }
+  ]
+ },
+ "pvin-problem-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Phrasal verbs: in, out",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: in, out"
+  ],
+  "title": "What does it mean?",
+  "description": "Choose the meaning.",
+  "instructions": "Choose the meaning.",
+  "items": [
+   {
+    "q": "“We eat out on Fridays.” means we ___.",
+    "options": [
+     "go to a restaurant",
+     "cook in the garden",
+     "skip dinner"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Can you sort it out?” means ___.",
+    "options": [
+     "can you solve it",
+     "can you throw it away",
+     "can you count it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The plan turned out well.” means ___.",
+    "options": [
+     "it ended well",
+     "it was cancelled",
+     "it started late"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“She dropped out of the course.” means ___.",
+    "options": [
+     "she stopped before the end",
+     "she passed it",
+     "she taught it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Join in!” means ___.",
+    "options": [
+     "do it with us",
+     "go home",
+     "be quiet"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pvin-night-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Phrasal verbs: in, out",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: in, out"
+  ],
+  "title": "A night out",
+  "description": "Write in or out.",
+  "instructions": "Write in or out.",
+  "items": [
+   {
+    "text": "Let’s go ___ tonight.",
+    "answer": [
+     "out"
+    ]
+   },
+   {
+    "text": "I’d rather stay ___.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "The concert is sold ___.",
+    "answer": [
+     "out"
+    ]
+   },
+   {
+    "text": "Can you let the dog ___, please? It’s scratching at the front door from the street.",
+    "answer": [
+     "in"
+    ]
+   },
+   {
+    "text": "The lights went ___ during the storm.",
+    "answer": [
+     "out"
+    ]
+   }
+  ]
+ },
+ "pvin-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Phrasal verbs: in, out",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: in, out"
+  ],
+  "title": "Word order with in and out",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "Please fill this form in.",
+    "hint": "Vyplňte prosím tento formulář."
+   },
+   {
+    "text": "I’ll find it out for you.",
+    "hint": "Zjistím vám to."
+   },
+   {
+    "text": "He crossed my name out.",
+    "hint": "Škrtl moje jméno."
+   },
+   {
+    "text": "Try the shoes out first.",
+    "hint": "Nejdřív ty boty vyzkoušej."
+   },
+   {
+    "text": "Don’t throw the receipt out.",
+    "hint": "Nevyhazuj účtenku."
+   }
+  ]
+ },
+ "pvon-room-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Phrasal verbs: on, off",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: on, off"
+  ],
+  "title": "Before we leave",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Dana",
+    "Did you turn {off|out of} the oven?"
+   ],
+   [
+    "Petr",
+    "Yes. Put your coat {on|in}, it’s cold."
+   ],
+   [
+    "Dana",
+    "Hang {on|off}, where are my keys?"
+   ],
+   [
+    "Petr",
+    "You had them when you took your boots {off|out}."
+   ],
+   [
+    "Dana",
+    "Found them. Let’s set {off|up to}."
+   ]
+  ]
+ },
+ "pvon-meet-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Phrasal verbs: on, off",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: on, off"
+  ],
+  "title": "On and off at work",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "The match was called off.",
+    "hint": "Zápas byl zrušen."
+   },
+   {
+    "text": "Can you try it on?",
+    "hint": "Můžeš si to vyzkoušet?"
+   },
+   {
+    "text": "The plane took off late.",
+    "hint": "Letadlo vzlétlo pozdě."
+   },
+   {
+    "text": "Please carry on with your work.",
+    "hint": "Pokračujte prosím v práci."
+   },
+   {
+    "text": "We get on very well.",
+    "hint": "Vycházíme spolu moc dobře."
+   }
+  ]
+ },
+ "pvon-fix-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Phrasal verbs: on, off",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: on, off"
+  ],
+  "title": "Fix the verb",
+  "description": "One thing is wrong. Write the whole sentence correctly.",
+  "instructions": "One thing is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "Turn off it, please.",
+    "answer": [
+     "Turn it off, please."
+    ]
+   },
+   {
+    "prompt": "She put off to see the dentist.",
+    "answer": [
+     "She put off seeing the dentist."
+    ]
+   },
+   {
+    "prompt": "We got in the bus at the station.",
+    "answer": [
+     "We got on the bus at the station."
+    ]
+   },
+   {
+    "prompt": "The alarm went on at six and woke me.",
+    "answer": [
+     "The alarm went off at six and woke me."
+    ]
+   },
+   {
+    "prompt": "He kept on to talk.",
+    "answer": [
+     "He kept on talking."
+    ]
+   }
+  ]
+ },
+ "pvup-news-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Phrasal verbs: up, down",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: up, down"
+  ],
+  "title": "A hard week",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Iva",
+    "You look tired. Did you stay {up|down} late?"
+   ],
+   [
+    "Radek",
+    "My car broke {down|up} on the motorway."
+   ],
+   [
+    "Iva",
+    "Oh no. Did someone pick you {up|down}?"
+   ],
+   [
+    "Radek",
+    "Yes, but then the garage let me {down|off with}."
+   ],
+   [
+    "Iva",
+    "Don’t give {up|down}. There’s another one near me."
+   ]
+  ]
+ },
+ "pvup-volume-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Phrasal verbs: up, down",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: up, down"
+  ],
+  "title": "Louder or quieter?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I can’t hear. Turn it {up|down}."
+   },
+   {
+    "text": "The baby’s asleep. Turn it {down|up}."
+   },
+   {
+    "text": "Sit {down|up} and relax."
+   },
+   {
+    "text": "Please speak {up|down}, the room is big."
+   },
+   {
+    "text": "Slow {down|up}! You’re driving too fast."
+   }
+  ]
+ },
+ "pvup-plan-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Phrasal verbs: up, down",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: up, down"
+  ],
+  "title": "Sorting it out",
+  "description": "Write up or down.",
+  "instructions": "Write up or down.",
+  "items": [
+   {
+    "text": "Can you write ___ the address?",
+    "answer": [
+     "down"
+    ]
+   },
+   {
+    "text": "They’re going to knock the old house ___.",
+    "answer": [
+     "down"
+    ]
+   },
+   {
+    "text": "I’ll look the word ___.",
+    "answer": [
+     "up"
+    ]
+   },
+   {
+    "text": "Can you fill ___ the kettle?",
+    "answer": [
+     "up"
+    ]
+   },
+   {
+    "text": "The company is closing ___ in June.",
+    "answer": [
+     "down"
+    ]
+   }
+  ]
+ },
+ "pvup-life-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Phrasal verbs: up, down",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: up, down"
+  ],
+  "title": "Growing up",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "I grew up in the mountains.",
+    "hint": "Vyrostl jsem na horách."
+   },
+   {
+    "text": "She takes after her mum and never gives up.",
+    "hint": "Je po mamince a nikdy to nevzdává."
+   },
+   {
+    "text": "They turned down my offer.",
+    "hint": "Moji nabídku odmítli."
+   },
+   {
+    "text": "Who is going to look after the baby?",
+    "hint": "Kdo pohlídá miminko?"
+   },
+   {
+    "text": "He made the whole story up.",
+    "hint": "Celý ten příběh si vymyslel."
+   }
+  ]
+ },
+ "pvaway-home-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Phrasal verbs: away, back",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: away, back"
+  ],
+  "title": "Coming home",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Mum",
+    "When did you get {back|away from}?"
+   ],
+   [
+    "Son",
+    "An hour ago. I’ve put my things {away|back to}."
+   ],
+   [
+    "Mum",
+    "Did you throw {away|back} that old bag?"
+   ],
+   [
+    "Son",
+    "No, I want to take it {back|away with} to the shop."
+   ],
+   [
+    "Mum",
+    "Then ring them. They’ll call you {back|again to}."
+   ]
+  ]
+ },
+ "pvaway-mean-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Phrasal verbs: away, back",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: away, back"
+  ],
+  "title": "What happened?",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "The thief ran ___ before the police came.",
+    "options": [
+     "away",
+     "back",
+     "along to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ll pay you ___ on Friday.",
+    "options": [
+     "back",
+     "away",
+     "off to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She gave ___ all her old books to the library.",
+    "options": [
+     "away",
+     "back",
+     "up to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The smell brought ___ memories of school.",
+    "options": [
+     "back",
+     "away",
+     "on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Keep ___ from the edge.",
+    "options": [
+     "away",
+     "back of",
+     "off of"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pvaway-note-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Phrasal verbs: away, back",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: away, back"
+  ],
+  "title": "A note on the door",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "We’re {away|back} until Monday, so please feed the cat."
+   },
+   {
+    "text": "I’ll be {back|away} in ten minutes."
+   },
+   {
+    "text": "Please send the form {back|away from} by Friday."
+   },
+   {
+    "text": "The noise went {away|back} after a minute."
+   },
+   {
+    "text": "Can I write {back|away} tomorrow?"
+   }
+  ]
+ },
+ "short-long-write": {
+  "type": "write",
+  "level": "A2",
+  "pack": "Short forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short forms"
+  ],
+  "title": "Write it in full",
+  "description": "Write the sentence with long forms.",
+  "instructions": "Write the sentence with long forms.",
+  "items": [
+   {
+    "prompt": "We’re late.",
+    "answer": [
+     "We are late."
+    ]
+   },
+   {
+    "prompt": "She’s got a cold.",
+    "answer": [
+     "She has got a cold."
+    ]
+   },
+   {
+    "prompt": "I’d like a tea.",
+    "answer": [
+     "I would like a tea."
+    ]
+   },
+   {
+    "prompt": "They’ve gone home.",
+    "answer": [
+     "They have gone home."
+    ]
+   },
+   {
+    "prompt": "He won’t mind.",
+    "answer": [
+     "He will not mind."
+    ]
+   }
+  ]
+ },
+ "short-talk-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Short forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short forms"
+  ],
+  "title": "Texting a friend",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Lea",
+    "{Where’s|Where's|Wheres} your car?"
+   ],
+   [
+    "Vit",
+    "{It’s|It's|Its} at the garage."
+   ],
+   [
+    "Lea",
+    "So you {can’t|can't|ca’nt|ca'nt} drive me."
+   ],
+   [
+    "Vit",
+    "My brother {could’ve|could've|could of} taken you, but he’s out."
+   ],
+   [
+    "Lea",
+    "{Let’s|Let's|Lets} take the bus together."
+   ]
+  ]
+ },
+ "short-neg-circle": {
+  "type": "circle",
+  "level": "A2",
+  "pack": "Short forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short forms"
+  ],
+  "title": "Short negatives",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I {don’t|doesn’t} know."
+   },
+   {
+    "text": "She {isn’t|aren’t} ready."
+   },
+   {
+    "text": "We {weren’t|wasn’t} there."
+   },
+   {
+    "text": "You {mustn’t|musn’t} tell him."
+   },
+   {
+    "text": "I {am not|amn’t} sure."
+   }
+  ]
+ },
+ "short-meaning-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Short forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short forms"
+  ],
+  "title": "What is ’d?",
+  "description": "Write would or had.",
+  "instructions": "Write would or had.",
+  "items": [
+   {
+    "text": "I’d rather stay. I’d = I ___",
+    "answer": [
+     "would"
+    ]
+   },
+   {
+    "text": "You’d better go. You’d = you ___",
+    "answer": [
+     "had"
+    ]
+   },
+   {
+    "text": "She’d already left. She’d = she ___",
+    "answer": [
+     "had"
+    ]
+   },
+   {
+    "text": "He’d love to come. He’d = he ___",
+    "answer": [
+     "would"
+    ]
+   },
+   {
+    "text": "We’d seen it before. We’d = we ___",
+    "answer": [
+     "had"
+    ]
+   }
+  ]
+ },
+ "short-fix-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Short forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "short forms"
+  ],
+  "title": "Apostrophe or not?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "The dog hurt {its|it’s} paw."
+   },
+   {
+    "text": "{Who’s|Whose} coming tonight?"
+   },
+   {
+    "text": "{Your|You’re} phone is ringing."
+   },
+   {
+    "text": "{They’re|Their} waiting outside."
+   },
+   {
+    "text": "I bought two {CDs|CD’s}."
+   }
+  ]
+ },
+ "spell-plural-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Spelling rules",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "spelling rules"
+  ],
+  "title": "Which spelling?",
+  "description": "Choose the correct spelling.",
+  "instructions": "Choose the correct spelling.",
+  "items": [
+   {
+    "q": "one city, two ___",
+    "options": [
+     "cities",
+     "citys",
+     "cityes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "one day, two ___",
+    "options": [
+     "days",
+     "daies",
+     "dayes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "one box, two ___",
+    "options": [
+     "boxes",
+     "boxs",
+     "boxies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "one knife, two ___",
+    "options": [
+     "knives",
+     "knifes",
+     "knifs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "one potato, two ___",
+    "options": [
+     "potatoes",
+     "potatos",
+     "potaties"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "spell-ing-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Spelling rules",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "spelling rules"
+  ],
+  "title": "Add -ing",
+  "description": "Write the -ing form of the verb in brackets.",
+  "instructions": "Write the -ing form of the verb in brackets.",
+  "items": [
+   {
+    "text": "The bus is ___. (stop)",
+    "answer": [
+     "stopping"
+    ]
+   },
+   {
+    "text": "We are ___ a film. (make)",
+    "answer": [
+     "making"
+    ]
+   },
+   {
+    "text": "The old dog is ___ on the step. (lie)",
+    "answer": [
+     "lying"
+    ]
+   },
+   {
+    "text": "She is ___ for the train. (run)",
+    "answer": [
+     "running"
+    ]
+   },
+   {
+    "text": "I’m ___ the door. (open)",
+    "answer": [
+     "opening"
+    ]
+   }
+  ]
+ },
+ "spell-past-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Spelling rules",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "spelling rules"
+  ],
+  "title": "Fix the spelling",
+  "description": "One word is wrong. Write the whole sentence correctly.",
+  "instructions": "One word is wrong. Write the whole sentence correctly.",
+  "items": [
+   {
+    "prompt": "We planed the trip in May.",
+    "answer": [
+     "We planned the trip in May."
+    ]
+   },
+   {
+    "prompt": "He carryed my bag.",
+    "answer": [
+     "He carried my bag."
+    ]
+   },
+   {
+    "prompt": "I realy enjoyed it.",
+    "answer": [
+     "I really enjoyed it."
+    ]
+   },
+   {
+    "prompt": "It was a beautifull day.",
+    "answer": [
+     "It was a beautiful day."
+    ]
+   },
+   {
+    "prompt": "She is writting an e-mail.",
+    "answer": [
+     "She is writing an e-mail.",
+     "She’s writing an e-mail.",
+     "She's writing an e-mail."
+    ]
+   }
+  ]
+ },
+ "spell-adj-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Spelling rules",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "spelling rules"
+  ],
+  "title": "Longer and longer",
+  "description": "Tap the correct spelling.",
+  "instructions": "Tap the correct spelling.",
+  "items": [
+   {
+    "text": "Today is {hotter|hoter} than yesterday."
+   },
+   {
+    "text": "This is the {easiest|easyest} way."
+   },
+   {
+    "text": "He drives {carefully|carefuly}."
+   },
+   {
+    "text": "The film was {longer|longger} than I expected."
+   },
+   {
+    "text": "She left {happily|happyly}."
+   }
+  ]
+ },
+ "spell-ie-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Spelling rules",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "spelling rules"
+  ],
+  "title": "Write it in a sentence",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "I received your letter yesterday.",
+    "hint": "Včera jsem dostal tvůj dopis."
+   },
+   {
+    "text": "We believe you are right.",
+    "hint": "Věříme, že máte pravdu."
+   },
+   {
+    "text": "The neighbours’ garden is huge.",
+    "hint": "Zahrada sousedů je obrovská."
+   },
+   {
+    "text": "It is necessary to book.",
+    "hint": "Je nutné si rezervovat."
+   },
+   {
+    "text": "Which address did you use?",
+    "hint": "Kterou adresu jsi použil?"
+   }
+  ]
+ },
+ "amer-meaning-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "American and British grammar",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "american and british grammar"
+  ],
+  "title": "Which side of the ocean?",
+  "description": "Choose the American form.",
+  "instructions": "Choose the American form.",
+  "items": [
+   {
+    "q": "British: “Have you eaten yet?” American: “___ yet?”",
+    "options": [
+     "Did you eat",
+     "Have you eat",
+     "Do you eaten"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "British: “at the weekend”. American: “___ the weekend”.",
+    "options": [
+     "on",
+     "in",
+     "by"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "British: “I’ve got a car.” American also: “I ___ a car.”",
+    "options": [
+     "have",
+     "am having",
+     "has"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "British: “She has got much better.” American: “She has ___ much better.”",
+    "options": [
+     "gotten",
+     "got up",
+     "getting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "British: “Write to me.” American: “Write ___.”",
+    "options": [
+     "me",
+     "for me",
+     "at me"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "amer-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "American and British grammar",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "american and british grammar"
+  ],
+  "title": "A call from Boston",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Ann",
+    "I {just got|just get} home."
+   ],
+   [
+    "Ben",
+    "Did you {have|had} dinner already?"
+   ],
+   [
+    "Ann",
+    "No. I’ll take {a|the} shower first."
+   ],
+   [
+    "Ben",
+    "Call me {on|in} the weekend, then."
+   ],
+   [
+    "Ann",
+    "Sure. It’s ten {after|past of} six here."
+   ]
+  ]
+ },
+ "amer-british-write": {
+  "type": "write",
+  "level": "B2",
+  "pack": "American and British grammar",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "american and british grammar"
+  ],
+  "title": "Make it British",
+  "description": "Rewrite the American sentence the British way.",
+  "instructions": "Rewrite the American sentence the British way.",
+  "items": [
+   {
+    "prompt": "Did you see my keys? I can’t find them.",
+    "answer": [
+     "Have you seen my keys? I can’t find them.",
+     "Have you seen my keys? I can't find them."
+    ]
+   },
+   {
+    "prompt": "The elevator is broken again.",
+    "answer": [
+     "The lift is broken again."
+    ]
+   },
+   {
+    "prompt": "The store is open Monday through Friday.",
+    "answer": [
+     "The shop is open from Monday to Friday.",
+     "The shop is open Monday to Friday."
+    ]
+   },
+   {
+    "prompt": "I’ve gotten used to it.",
+    "answer": [
+     "I’ve got used to it.",
+     "I've got used to it.",
+     "I have got used to it."
+    ]
+   },
+   {
+    "prompt": "My family is on vacation.",
+    "answer": [
+     "My family are on holiday.",
+     "My family is on holiday."
+    ]
+   }
+  ]
+ },
+ "amer-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "American and British grammar",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "american and british grammar"
+  ],
+  "title": "Both are right, but where?",
+  "description": "Tap the American choice.",
+  "instructions": "Tap the American choice.",
+  "items": [
+   {
+    "text": "I’d like {a half|half a} hour."
+   },
+   {
+    "text": "The team {is|are} playing well."
+   },
+   {
+    "text": "She {dreamed|dreamt} about the sea."
+   },
+   {
+    "text": "Let’s go {see|to seeing} a movie."
+   },
+   {
+    "text": "It’s different {than|as} before."
+   }
+  ]
+ },
+ "would-wish-dialogue": {
+  "type": "dialogue",
+  "level": "B1",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "A lottery dream",
+  "description": "Complete the conversation.",
+  "instructions": "Complete the conversation.",
+  "lines": [
+   [
+    "Nik",
+    "What {would|will} you do with a million?"
+   ],
+   [
+    "Pam",
+    "I’d {travel|to travel} for a year."
+   ],
+   [
+    "Nik",
+    "{Would|Do} you give up your job?"
+   ],
+   [
+    "Pam",
+    "No, I {wouldn’t|wouldn't|don’t would|don't would}. I like it."
+   ],
+   [
+    "Nik",
+    "{Would|Will} you like to buy me a car, then?"
+   ]
+  ]
+ },
+ "would-request-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "Polite with would",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "Would you mind waiting a moment?",
+    "hint": "Nevadilo by vám chvilku počkat?"
+   },
+   {
+    "text": "I would rather not say.",
+    "hint": "Radši to neřeknu."
+   },
+   {
+    "text": "It would be a pity to miss it.",
+    "hint": "Byla by škoda o to přijít."
+   },
+   {
+    "text": "Would anyone like more bread?",
+    "hint": "Chce ještě někdo chleba?"
+   },
+   {
+    "text": "That would be lovely, thank you.",
+    "hint": "To by bylo moc hezké, děkuju."
+   }
+  ]
+ },
+ "would-habit-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "Grandpa’s summers",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "Every morning Grandpa ___ and milk the goat.",
+    "options": [
+     "would get up",
+     "would have got up",
+     "will get up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He ___ a beard in those days.",
+    "options": [
+     "used to have",
+     "would have",
+     "would to have"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We asked, but the old gate ___ open.",
+    "options": [
+     "wouldn’t",
+     "won’t",
+     "didn’t would"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He said he ___ teach me to fish.",
+    "options": [
+     "would",
+     "will have",
+     "would to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If he were here, he ___ at this.",
+    "options": [
+     "would laugh",
+     "will laugh",
+     "laughed would"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "would-imagine-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "Would or would have?",
+  "description": "Write the verb with would.",
+  "instructions": "Write the verb with would.",
+  "items": [
+   {
+    "text": "I ___ you if I had your number. (ring)",
+    "answer": [
+     "would ring",
+     "’d ring",
+     "'d ring"
+    ]
+   },
+   {
+    "text": "I ___ you if I had had your number. (ring)",
+    "answer": [
+     "would have rung",
+     "’d have rung",
+     "'d have rung"
+    ]
+   },
+   {
+    "text": "In your place I ___ the doctor. (see)",
+    "answer": [
+     "would see",
+     "’d see",
+     "'d see"
+    ]
+   },
+   {
+    "text": "She promised she ___ late. (not, be)",
+    "answer": [
+     "wouldn’t be",
+     "wouldn't be",
+     "would not be"
+    ]
+   },
+   {
+    "text": "___ you help me with this bag? (please)",
+    "answer": [
+     "Would"
+    ]
+   }
+  ]
+ },
+ "would-fix-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "Would in the right place",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "If I {had|would have} more time, I’d learn Italian."
+   },
+   {
+    "text": "I’d {like|liking} a window seat."
+   },
+   {
+    "text": "When I was small, I {would|will} hide under the table."
+   },
+   {
+    "text": "I wish you {would|will} listen."
+   },
+   {
+    "text": "It’s nine. Dad {will|would have} be at work now."
+   }
+  ]
+ },
+ "amer-words-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "American and British grammar",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "american and british grammar"
+  ],
+  "title": "The British form",
+  "description": "Write the British form of the verb.",
+  "instructions": "Write the British form of the verb.",
+  "items": [
+   {
+    "text": "I’ve ___ a new phone. (American: gotten)",
+    "answer": [
+     "got"
+    ]
+   },
+   {
+    "text": "He ___ the answer. (American: spelled)",
+    "answer": [
+     "spelt",
+     "spelled"
+    ]
+   },
+   {
+    "text": "The milk has ___. (American: spoiled)",
+    "answer": [
+     "spoilt",
+     "spoiled",
+     "gone off"
+    ]
+   },
+   {
+    "text": "She ___ from the ladder. (American: leaped)",
+    "answer": [
+     "leapt",
+     "leaped",
+     "jumped"
+    ]
+   },
+   {
+    "text": "We ___ our lesson. (American: learned)",
+    "answer": [
+     "learnt",
+     "learned"
+    ]
+   }
+  ]
+ },
+ "pvon-screen-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Phrasal verbs: on, off",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: on, off"
+  ],
+  "title": "Buttons and screens",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Switch {off|out of} your phone in the cinema."
+   },
+   {
+    "text": "Log {on|in to} to the computer with your name."
+   },
+   {
+    "text": "Put the kettle {on|up to}, please."
+   },
+   {
+    "text": "The heating comes {on|to} at six."
+   },
+   {
+    "text": "Don’t leave the engine running; switch it {off|away}."
+   }
+  ]
+ },
+ "pvon-day-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Phrasal verbs: on, off",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: on, off"
+  ],
+  "title": "A busy week",
+  "description": "Write on or off.",
+  "instructions": "Write on or off.",
+  "items": [
+   {
+    "text": "I’m taking Friday ___.",
+    "answer": [
+     "off"
+    ]
+   },
+   {
+    "text": "The boring meeting dragged ___ all afternoon.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "She told him ___ for being late.",
+    "answer": [
+     "off"
+    ]
+   },
+   {
+    "text": "What’s going ___ in the street?",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "The smell of the fish put me ___.",
+    "answer": [
+     "off"
+    ]
+   }
+  ]
+ },
+ "pvup-home-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Phrasal verbs: up, down",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: up, down"
+  ],
+  "title": "Tidy up",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "Can you wash {up|down} after dinner?"
+   },
+   {
+    "text": "Please tidy {up|down} your desk."
+   },
+   {
+    "text": "He cut {down|up to} on sugar."
+   },
+   {
+    "text": "We’ve used {up|down} all the eggs."
+   },
+   {
+    "text": "The fire has burnt {down|up to} to ashes."
+   }
+  ]
+ },
+ "pvaway-things-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Phrasal verbs: away, back",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: away, back"
+  ],
+  "title": "Away or back",
+  "description": "Write away or back.",
+  "instructions": "Write away or back.",
+  "items": [
+   {
+    "text": "Take these plates ___ to the kitchen: they came from there.",
+    "answer": [
+     "back"
+    ]
+   },
+   {
+    "text": "The wind blew my hat ___.",
+    "answer": [
+     "away"
+    ]
+   },
+   {
+    "text": "I left my bag at school, so I went ___ to get it.",
+    "answer": [
+     "back"
+    ]
+   },
+   {
+    "text": "Put the milk ___ in the fridge when you’ve used it.",
+    "answer": [
+     "back"
+    ]
+   },
+   {
+    "text": "The boy threw the core ___ in the bin.",
+    "answer": [
+     "away"
+    ]
+   }
+  ]
+ },
+ "pvaway-reply-order": {
+  "type": "order",
+  "level": "B1",
+  "pack": "Phrasal verbs: away, back",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs: away, back"
+  ],
+  "title": "Answering people",
+  "description": "Put the words in the right order.",
+  "instructions": "Put the words in the right order.",
+  "items": [
+   {
+    "text": "I’ll get back to you tomorrow.",
+    "hint": "Zítra se vám ozvu."
+   },
+   {
+    "text": "Don’t answer back to your mother.",
+    "hint": "Neodmlouvej mamince."
+   },
+   {
+    "text": "She walked away without a word.",
+    "hint": "Beze slova odešla."
+   },
+   {
+    "text": "Can I have my pen back?",
+    "hint": "Můžeš mi vrátit propisku?"
+   },
+   {
+    "text": "They moved away last year.",
+    "hint": "Loni se odstěhovali."
+   }
+  ]
+ },
  "clock-read-quiz": {
   "type": "quiz",
   "level": "A1",

@@ -2979,6 +2979,399 @@ c1s-contrast-gap|1|face a deadline.|face a deadline.
 c1s-contrast-gap|2|in contrast, or by contrast.|in contrast nebo by contrast.
 c1s-contrast-gap|3|far more / far less.|far more nebo far less.
 c1s-contrast-gap|4|could well be.|could well be.
+tenses-story-gap|0|yesterday → past simple.|yesterday → minulý prostý.
+tenses-story-gap|1|a longer action in the past: was + -ing.|delší děj v minulosti: was + -ing.
+tenses-story-gap|2|earlier than another past: had + participle.|dřív než jiná minulost: had + příčestí.
+tenses-story-gap|3|since then → present perfect.|since then → předpřítomný čas.
+tenses-story-gap|4|a plan: be going to.|plán: be going to.
+tenses-now-quiz|0|a fact: present simple.|fakt: přítomný prostý.
+tenses-now-quiz|1|now: present continuous.|právě teď: přítomný průběhový.
+tenses-now-quiz|2|how many times up to now.|kolikrát až dosud.
+tenses-now-quiz|3|a time up to a past moment.|doba do chvíle v minulosti.
+tenses-now-quiz|4|in progress at a future time.|děj v budoucí chvíli.
+tenses-mark-order|0|never goes after have.|never stojí za have.
+tenses-mark-order|1|still goes after are.|still stojí za are.
+tenses-mark-order|2|usually before the main verb.|usually před hlavním slovesem.
+tenses-mark-order|3|yet at the end of a question.|yet na konci otázky.
+tenses-mark-order|4|ago → past simple.|ago → minulý prostý.
+tenses-talk-dialogue|d0|since → up to now.|since → až do teď.
+tenses-talk-dialogue|d1|a finished time: past simple.|ukončený čas: minulý prostý.
+tenses-talk-dialogue|d2|how do you find = what do you think.|how do you find = jak se ti to zdá.
+tenses-talk-dialogue|d3|a lasting situation: present simple.|trvalý stav: přítomný prostý.
+tenses-talk-dialogue|d4|a future arrangement: present continuous.|domluva do budoucna: přítomný průběhový.
+maybe-proof-circle|0|strong evidence: must.|silný důkaz: must.
+maybe-proof-circle|1|impossible: can’t.|nemožné: can’t.
+maybe-proof-circle|2|not sure: could.|nejisté: could.
+maybe-proof-circle|3|a guess about the past: must have.|odhad o minulosti: must have.
+maybe-proof-circle|4|maybe not: might not.|možná ne: might not.
+maybe-detective-dialogue|d0|impossible: can’t have.|nemožné: can’t have.
+maybe-detective-dialogue|d1|a possibility: might have.|možnost: might have.
+maybe-detective-dialogue|d2|couldn’t have = impossible.|couldn’t have = nemožné.
+maybe-detective-dialogue|d3|a sure conclusion: must have.|jistý závěr: must have.
+maybe-detective-dialogue|d4|you must be joking.|you must be joking.
+maybe-window-quiz|0|clear evidence.|jasný důkaz.
+maybe-window-quiz|1|a sure guess.|jistý odhad.
+maybe-window-quiz|2|the colour rules it out.|barva to vylučuje.
+maybe-window-quiz|3|not sure: may.|nejisté: may.
+maybe-window-quiz|4|might be + -ing.|might be + -ing.
+maybe-order|0|must be + adjective.|must be + přídavné jméno.
+maybe-order|1|can’t have + participle.|can’t have + příčestí.
+maybe-order|2|might be + -ing.|might be + -ing.
+maybe-order|3|could have been.|could have been.
+maybe-order|4|may not = perhaps not.|may not = možná ne.
+should-office-dialogue|d0|question: should I.|otázka: should I.
+should-office-dialogue|d1|ought to + verb.|ought to + sloveso.
+should-office-dialogue|d2|should + verb without to.|should + sloveso bez to.
+should-office-dialogue|d3|had better not + verb.|had better not + sloveso.
+should-office-dialogue|d4|what should I…?|what should I…?
+should-past-order|0|should have + participle.|should have + příčestí.
+should-past-order|1|shouldn’t have = it was a mistake.|shouldn’t have = byla to chyba.
+should-past-order|2|ought to + verb.|ought to + sloveso.
+should-past-order|3|had better in a question.|had better v otázce.
+should-past-order|4|should = I expect.|should = předpokládám.
+unless-rules-dialogue|d0|as long as = only if.|as long as = jen když.
+unless-rules-dialogue|d1|unless = except if.|unless = ledaže.
+unless-rules-dialogue|d2|in case = because you may need it.|in case = pro případ.
+unless-rules-dialogue|d3|if + present for the future.|if + přítomný pro budoucnost.
+unless-join-order|0|unless + present simple.|unless + přítomný prostý.
+unless-join-order|1|as long as you like.|as long as you like.
+unless-join-order|2|in case + present.|in case + přítomný.
+unless-join-order|3|unless can start the sentence.|unless může stát na začátku.
+unless-join-order|4|in case of + noun.|in case of + jméno.
+count-shop-dialogue|d0|bread is uncountable.|bread je nepočitatelné.
+count-shop-dialogue|d1|a loaf of bread.|a loaf = bochník.
+count-shop-dialogue|d2|milk: much.|milk: much.
+count-shop-dialogue|d3|hair on your head is uncountable.|vlasy jsou nepočitatelné.
+count-shop-dialogue|d4|two + plural.|two + množné číslo.
+count-travel-order|0|luggage has no plural.|luggage nemá množné číslo.
+count-travel-order|1|some information.|some information.
+count-travel-order|2|traffic is uncountable.|traffic je nepočitatelné.
+count-travel-order|3|a job is countable.|a job je počitatelné.
+count-travel-order|4|a coffee = a cup of coffee.|a coffee = jeden šálek.
+both-trip-dialogue|d0|both = the two.|both = oba.
+both-trip-dialogue|d1|either = one or the other.|either = jedno nebo druhé.
+both-trip-dialogue|d2|neither = not one and not the other.|neither = ani jedno.
+both-trip-dialogue|d3|not… either.|po záporu either.
+both-join-order|0|both of + plural.|both of + množné číslo.
+both-join-order|1|neither + singular noun.|neither + jednotné číslo.
+both-join-order|2|either + singular.|either + jednotné číslo.
+both-join-order|3|neither… nor.|neither… nor.
+both-join-order|4|both after are.|both stojí za are.
+place-town-dialogue|d0|at the bus stop.|at the bus stop.
+place-town-dialogue|d1|on the train.|on the train.
+place-town-dialogue|d2|inside the café: in.|uvnitř kavárny: in.
+place-town-dialogue|d3|on a floor.|on a floor.
+place-town-dialogue|d4|at the table.|at the table.
+place-map-order|0|on + floor.|on + patro.
+place-map-order|1|in + village.|in + vesnice.
+place-map-order|2|at = by that point.|at = u toho místa.
+place-map-order|3|at the top of.|at the top of.
+place-map-order|4|at an event, in a city.|at na akci, in ve městě.
+fixed-day-dialogue|d0|on purpose.|on purpose = schválně.
+fixed-day-dialogue|d1|by accident.|by accident = náhodou.
+fixed-day-dialogue|d2|on holiday.|on holiday.
+fixed-day-dialogue|d3|by e-mail.|by e-mail.
+fixed-day-dialogue|d4|in a hurry.|in a hurry.
+fixed-means-order|0|on foot.|on foot.
+fixed-means-order|1|in advance.|in advance.
+fixed-means-order|2|for sale.|for sale.
+fixed-means-order|3|by heart.|by heart.
+fixed-means-order|4|out of order.|out of order.
+tenses-fix-circle|0|since → present perfect.|since → předpřítomný čas.
+tenses-fix-circle|1|evidence now: going to.|vidíme to teď: going to.
+tenses-fix-circle|2|interrupted action: was having.|přerušený děj: was having.
+tenses-fix-circle|3|finished before a future time.|hotovo před budoucí chvílí.
+tenses-fix-circle|4|a timetable: present simple.|jízdní řád: přítomný prostý.
+maybe-reply-gap|0|sure that it is true.|jsme si jistí, že ano.
+maybe-reply-gap|1|sure that it is not true.|jsme si jistí, že ne.
+maybe-reply-gap|2|not sure.|nejisté.
+maybe-reply-gap|3|impossible.|nemožné.
+maybe-reply-gap|4|a possibility.|možnost.
+should-advice-quiz|0|should + verb.|should + sloveso.
+should-advice-quiz|1|we’d better + verb.|we’d better + sloveso.
+should-advice-quiz|2|ought to.|ought to.
+should-advice-quiz|3|shouldn’t + verb.|shouldn’t + sloveso.
+should-advice-quiz|4|should + bare verb.|should + holý infinitiv.
+should-regret-write|0|have + third form.|have + třetí tvar.
+should-regret-write|1|ought to have.|ought to have.
+should-regret-write|2|had better + verb, no to.|had better + sloveso bez to.
+should-regret-write|3|should takes no to.|po should není to.
+should-regret-write|4|should apply.|should apply.
+should-house-circle|0|advice: shouldn’t.|rada: shouldn’t.
+should-house-circle|1|’d better = it is wise.|’d better = bude rozumné.
+should-house-circle|2|should = I expect.|should = čekám to tak.
+should-house-circle|3|ought to + verb.|ought to + sloveso.
+should-house-circle|4|it’s time + past.|it’s time + minulý tvar.
+unless-word-quiz|0|unless = if you don’t.|unless = pokud ne.
+unless-word-quiz|1|a condition.|podmínka.
+unless-word-quiz|2|be ready for it.|buď na to připravený.
+unless-word-quiz|3|the one exception.|jediná výjimka.
+unless-word-quiz|4|provided that = only if.|provided that = jen pokud.
+unless-fix-gap|0|except if.|ledaže.
+unless-fix-gap|1|just in case.|just in case.
+unless-fix-gap|2|as long as.|as long as.
+unless-fix-gap|3|unless = if you don’t.|unless = dokud ne.
+unless-fix-gap|4|in case of.|in case of.
+unless-trip-circle|0|be ready for it.|připrav se na to.
+unless-trip-circle|1|except if.|pokud ne.
+unless-trip-circle|2|only if.|jen když.
+unless-trip-circle|3|a possible problem.|možný problém.
+unless-trip-circle|4|condition.|podmínka.
+count-fix-circle|0|suitcases can be counted.|kufry lze počítat.
+count-fix-circle|1|furniture is uncountable.|furniture je nepočitatelné.
+count-fix-circle|2|no a before news.|před news není a.
+count-fix-circle|3|a few + plural.|a few + množné číslo.
+count-fix-circle|4|a little + uncountable.|a little + nepočitatelné.
+count-piece-quiz|0|a bar of chocolate.|a bar = tabulka.
+count-piece-quiz|1|a sheet of paper.|a sheet = list.
+count-piece-quiz|2|a piece of glass.|a piece = kousek.
+count-piece-quiz|3|a jar of jam.|a jar = zavařovací sklenice.
+count-piece-quiz|4|a bunch of flowers.|a bunch = svazek.
+count-kitchen-gap|0|one thing, vowel sound.|jedna věc, samohláska.
+count-kitchen-gap|1|rice is uncountable.|rice je nepočitatelné.
+count-kitchen-gap|2|one thing.|jedna věc.
+count-kitchen-gap|3|advice is uncountable.|advice je nepočitatelné.
+count-kitchen-gap|4|a journey is countable.|journey je počitatelné.
+both-pick-quiz|0|not one and not the other.|ani jeden.
+both-pick-quiz|1|either… or.|either… or.
+both-pick-quiz|2|both… and.|both… and.
+both-pick-quiz|3|either side = both sides.|either side = obě strany.
+both-pick-quiz|4|both… and.|both… and.
+both-reply-gap|0|me neither.|me neither.
+both-reply-gap|1|both + plural.|both + množné číslo.
+both-reply-gap|2|not… either.|po záporu either.
+both-reply-gap|3|neither of us.|neither of us.
+both-reply-gap|4|both hands.|obě ruce.
+both-fix-write|0|both… and.|both… and.
+both-fix-write|1|neither is already negative.|neither už je zápor.
+both-fix-write|2|one negative is enough.|stačí jeden zápor.
+both-fix-write|3|both already means two.|both už znamená dva.
+both-fix-write|4|no the before both.|před both není the.
+place-fix-circle|0|at work.|at work.
+place-fix-circle|1|on television.|on television.
+place-fix-circle|2|on a page.|on a page.
+place-fix-circle|3|in bed.|in bed.
+place-fix-circle|4|a meeting point: at.|místo setkání: at.
+place-photo-gap|0|in a photo.|in a photo.
+place-photo-gap|1|on a surface.|na povrchu.
+place-photo-gap|2|at = by that point.|at = u toho místa.
+place-photo-gap|3|on a farm.|on a farm.
+place-photo-gap|4|in a car park.|in a car park.
+fixed-phrase-quiz|0|at the moment.|at the moment.
+fixed-phrase-quiz|1|on behalf of.|jménem někoho.
+fixed-phrase-quiz|2|in general.|in general.
+fixed-phrase-quiz|3|by herself = alone.|by herself = sama.
+fixed-phrase-quiz|4|on a diet.|on a diet.
+fixed-news-gap|0|on strike.|on strike.
+fixed-news-gap|1|rise by.|vzrůst o.
+fixed-news-gap|2|in a meeting.|in a meeting.
+fixed-news-gap|3|by + who did it.|by + kdo to udělal.
+fixed-news-gap|4|on the rise.|na vzestupu.
+fixed-fix-write|0|by + transport.|by + dopravní prostředek.
+fixed-fix-write|1|on foot.|on foot.
+fixed-fix-write|2|in a hurry.|in a hurry.
+fixed-fix-write|3|on purpose.|on purpose.
+fixed-fix-write|4|in the end = finally.|in the end = nakonec.
+pvin-story-dialogue|d0|check in = arrive.|check in = ubytovat se.
+pvin-story-dialogue|d1|fill in a form.|fill in = vyplnit.
+pvin-story-dialogue|d2|check out = leave.|check out = odhlásit se.
+pvin-story-dialogue|d3|eat in = not go out.|eat in = jíst tady.
+pvin-story-dialogue|d4|find out = learn.|find out = zjistit.
+pvin-meaning-circle|0|run out of.|run out of = dojít.
+pvin-meaning-circle|1|come in = enter.|come in = vejít.
+pvin-meaning-circle|2|watch out = be careful.|watch out = pozor.
+pvin-meaning-circle|3|leave out = not include.|leave out = vynechat.
+pvin-meaning-circle|4|hand in = give to a teacher.|hand in = odevzdat.
+pvin-problem-quiz|0|eat out = in a restaurant.|eat out = v restauraci.
+pvin-problem-quiz|1|sort out = solve.|sort out = vyřešit.
+pvin-problem-quiz|2|turn out = end up.|turn out = dopadnout.
+pvin-problem-quiz|3|drop out = quit.|drop out = nedokončit.
+pvin-problem-quiz|4|join in = take part.|join in = přidat se.
+pvin-night-gap|0|go out = leave home for fun.|go out = vyrazit ven.
+pvin-night-gap|1|stay in = stay at home.|stay in = zůstat doma.
+pvin-night-gap|2|sold out.|vyprodáno.
+pvin-night-gap|3|it is outside: let in.|je venku: let in.
+pvin-night-gap|4|go out = stop shining.|go out = zhasnout.
+pvin-order|0|a noun can go in the middle.|jméno může být uprostřed.
+pvin-order|1|it goes in the middle.|it patří doprostřed.
+pvin-order|2|cross out = draw a line through.|cross out = škrtnout.
+pvin-order|3|try out = test.|try out = vyzkoušet.
+pvin-order|4|throw out.|throw out = vyhodit.
+pvon-room-dialogue|d0|turn off = stop a machine.|turn off = vypnout.
+pvon-room-dialogue|d1|put on = start wearing.|put on = obléct si.
+pvon-room-dialogue|d2|hang on = wait.|hang on = počkej.
+pvon-room-dialogue|d3|take off = remove.|take off = sundat.
+pvon-room-dialogue|d4|set off = start a journey.|set off = vyrazit.
+pvon-meet-order|0|call off = cancel.|call off = zrušit.
+pvon-meet-order|1|it goes between try and on.|it patří mezi try a on.
+pvon-meet-order|2|take off = leave the ground.|take off = vzlétnout.
+pvon-meet-order|3|carry on = continue.|carry on = pokračovat.
+pvon-meet-order|4|get on = have a good relationship.|get on = vycházet.
+pvon-fix-write|0|a pronoun goes in the middle.|zájmeno patří doprostřed.
+pvon-fix-write|1|put off + -ing.|put off + -ing.
+pvon-fix-write|2|get on a bus.|do autobusu: get on.
+pvon-fix-write|3|go off = start ringing.|go off = zazvonit.
+pvon-fix-write|4|keep on + -ing.|keep on + -ing.
+pvup-news-dialogue|d0|stay up = not go to bed.|stay up = být vzhůru.
+pvup-news-dialogue|d1|break down = stop working.|break down = porouchat se.
+pvup-news-dialogue|d2|pick up = collect.|pick up = vyzvednout.
+pvup-news-dialogue|d3|let down = disappoint.|let down = zklamat.
+pvup-news-dialogue|d4|give up = stop trying.|give up = vzdát to.
+pvup-volume-circle|0|turn up = louder.|turn up = zesílit.
+pvup-volume-circle|1|turn down = quieter.|turn down = ztlumit.
+pvup-volume-circle|2|sit down.|sit down.
+pvup-volume-circle|3|speak up = louder.|speak up = mluvit hlasitěji.
+pvup-volume-circle|4|slow down.|slow down = zpomalit.
+pvup-plan-gap|0|write down = on paper.|write down = zapsat.
+pvup-plan-gap|1|knock down = destroy.|knock down = zbourat.
+pvup-plan-gap|2|look up = find in a dictionary.|look up = vyhledat.
+pvup-plan-gap|3|fill up = make full.|fill up = naplnit.
+pvup-plan-gap|4|close down = stop business.|close down = skončit.
+pvup-life-order|0|grow up = become adult.|grow up = vyrůst.
+pvup-life-order|1|gives up = stops trying.|gives up = vzdává to.
+pvup-life-order|2|turn down = refuse.|turn down = odmítnout.
+pvup-life-order|3|look after = take care of.|look after = starat se o.
+pvup-life-order|4|make up = invent.|make up = vymyslet.
+pvaway-home-dialogue|d0|get back = return.|get back = vrátit se.
+pvaway-home-dialogue|d1|put away = tidy.|put away = uklidit.
+pvaway-home-dialogue|d2|throw away.|throw away = vyhodit.
+pvaway-home-dialogue|d3|take back = return goods.|take back = vrátit zboží.
+pvaway-home-dialogue|d4|call back.|call back = zavolat zpátky.
+pvaway-mean-quiz|0|run away = escape.|run away = utéct.
+pvaway-mean-quiz|1|pay back money.|pay back = splatit.
+pvaway-mean-quiz|2|give away = free.|give away = darovat.
+pvaway-mean-quiz|3|bring back memories.|bring back = vyvolat.
+pvaway-mean-quiz|4|keep away from.|keep away from = držet se dál.
+pvaway-note-circle|0|away = not at home.|away = pryč.
+pvaway-note-circle|1|be back = return.|be back = být zpátky.
+pvaway-note-circle|2|send back = return.|send back = poslat zpátky.
+pvaway-note-circle|3|go away = disappear.|go away = zmizet.
+pvaway-note-circle|4|write back = answer.|write back = odepsat.
+short-long-write|0|we’re = we are.|we’re = we are.
+short-long-write|1|’s got = has got.|’s got = has got.
+short-long-write|2|’d like = would like.|’d like = would like.
+short-long-write|3|they’ve = they have.|they’ve = they have.
+short-long-write|4|won’t = will not.|won’t = will not.
+short-talk-dialogue|d0|where’s = where is.|where’s = where is.
+short-talk-dialogue|d1|it’s = it is.|it’s = it is.
+short-talk-dialogue|d2|can’t.|can’t.
+short-talk-dialogue|d3|could’ve = could have.|could’ve = could have.
+short-talk-dialogue|d4|let’s = let us.|let’s = let us.
+short-neg-circle|0|I don’t.|I don’t.
+short-neg-circle|1|she isn’t.|she isn’t.
+short-neg-circle|2|we weren’t.|we weren’t.
+short-neg-circle|3|mustn’t keeps the t.|v mustn’t zůstává t.
+short-neg-circle|4|no short form amn’t.|tvar amn’t se nepoužívá.
+short-meaning-gap|0|’d rather = would rather.|’d rather = would rather.
+short-meaning-gap|1|’d better = had better.|’d better = had better.
+short-meaning-gap|2|+ left (third form): had.|+ třetí tvar: had.
+short-meaning-gap|3|+ love: would.|+ love: would.
+short-meaning-gap|4|+ seen: had.|+ seen: had.
+short-fix-circle|0|its = belonging to it.|its = jeho.
+short-fix-circle|1|who’s = who is.|who’s = who is.
+short-fix-circle|2|your = belonging to you.|your = tvůj.
+short-fix-circle|3|they’re = they are.|they’re = they are.
+short-fix-circle|4|a plural needs no apostrophe.|množné číslo nemá apostrof.
+spell-plural-quiz|0|y after a consonant → ies.|y po souhlásce → ies.
+spell-plural-quiz|1|y after a vowel stays.|y po samohlásce zůstává.
+spell-plural-quiz|2|after x add es.|po x přidej es.
+spell-plural-quiz|3|fe → ves.|fe → ves.
+spell-plural-quiz|4|potato takes es.|potato má es.
+spell-ing-gap|0|one vowel + one consonant: double.|jedna samohláska + souhláska: zdvojit.
+spell-ing-gap|1|drop the e.|e odpadá.
+spell-ing-gap|2|ie → y.|ie → y.
+spell-ing-gap|3|run → running.|run → running.
+spell-ing-gap|4|the stress is first: one n.|přízvuk vpředu: jedno n.
+spell-past-write|0|plan → planned.|plan → planned.
+spell-past-write|1|y → ied.|y → ied.
+spell-past-write|2|real + ly.|real + ly.
+spell-past-write|3|-ful has one l.|-ful má jedno l.
+spell-past-write|4|write → writing, one t.|write → writing, jedno t.
+spell-adj-circle|0|hot → hotter.|hot → hotter.
+spell-adj-circle|1|y → iest.|y → iest.
+spell-adj-circle|2|careful + ly = two l.|careful + ly = dvě l.
+spell-adj-circle|3|two consonants: no doubling.|dvě souhlásky: nezdvojuje se.
+spell-adj-circle|4|y → ily.|y → ily.
+spell-ie-order|0|after c: ei.|po c: ei.
+spell-ie-order|1|believe has ie.|believe má ie.
+spell-ie-order|2|plural owners: s’.|více majitelů: s’.
+spell-ie-order|3|one c, two s.|jedno c, dvě s.
+spell-ie-order|4|address: two d, two s.|address: dvě d, dvě s.
+amer-meaning-quiz|0|American English often uses the past simple with yet.|Američtina s yet často používá minulý prostý.
+amer-meaning-quiz|1|Americans say on the weekend.|Američané říkají on the weekend.
+amer-meaning-quiz|2|I have is very common in the US.|I have je v USA velmi běžné.
+amer-meaning-quiz|3|gotten is American for got.|gotten je americké got.
+amer-meaning-quiz|4|Americans can drop to.|Američané to vynechávají.
+amer-dialogue|d0|American: past simple with just.|americky: minulý prostý s just.
+amer-dialogue|d1|did + first form.|did + první tvar.
+amer-dialogue|d2|Americans take a shower.|Američané: take a shower.
+amer-dialogue|d3|on the weekend (US).|on the weekend (USA).
+amer-dialogue|d4|American: ten after six.|americky: ten after six.
+amer-british-write|0|a result now: present perfect.|výsledek teď: předpřítomný čas.
+amer-british-write|1|British: lift.|britsky: lift.
+amer-british-write|2|shop, from… to.|shop, from… to.
+amer-british-write|3|got, not gotten.|got, ne gotten.
+amer-british-write|4|holiday is British.|holiday je britsky.
+amer-circle|0|a half hour is American.|a half hour je americké.
+amer-circle|1|Americans treat a team as one.|v USA je tým jedno číslo.
+amer-circle|2|dreamed is usual in the US.|v USA obvykle dreamed.
+amer-circle|3|American: go see.|americky: go see.
+amer-circle|4|different than is American.|different than je americké.
+would-wish-dialogue|d0|imagined: would.|představa: would.
+would-wish-dialogue|d1|would + verb.|would + sloveso.
+would-wish-dialogue|d2|would you…?|would you…?
+would-wish-dialogue|d3|wouldn’t = would not.|wouldn’t = would not.
+would-wish-dialogue|d4|would you like to = a polite wish.|would you like to = zdvořilé přání.
+would-request-order|0|would you mind + -ing.|would you mind + -ing.
+would-request-order|1|would rather + verb.|would rather + sloveso.
+would-request-order|2|would be + noun.|would be + jméno.
+would-request-order|3|would like = want.|would like = chtít.
+would-request-order|4|a polite yes.|zdvořilé ano.
+would-habit-quiz|0|would = a past habit.|would = dřívější zvyk.
+would-habit-quiz|1|a past state: used to, not would.|stav v minulosti: used to, ne would.
+would-habit-quiz|2|wouldn’t = refused to.|wouldn’t = nechtěla.
+would-habit-quiz|3|will → would after said.|po said se z will stává would.
+would-habit-quiz|4|imagined now: would + verb.|představa: would + sloveso.
+would-imagine-gap|0|a present condition: would + verb.|podmínka teď: would + sloveso.
+would-imagine-gap|1|a past condition: would have + participle.|minulá podmínka: would have + příčestí.
+would-imagine-gap|2|advice: I would.|rada: I would.
+would-imagine-gap|3|will not → would not.|will not → would not.
+would-imagine-gap|4|a polite request.|zdvořilá prosba.
+would-fix-circle|0|no would after if.|po if není would.
+would-fix-circle|1|would like + noun.|would like + jméno.
+would-fix-circle|2|a past habit: would.|dřívější zvyk: would.
+would-fix-circle|3|wish + would.|wish + would.
+would-fix-circle|4|a guess about now: will.|odhad o přítomnosti: will.
+amer-words-gap|0|British: got.|britsky: got.
+amer-words-gap|1|British: spelt or spelled.|britsky: spelt i spelled.
+amer-words-gap|2|British: spoilt or spoiled.|britsky: spoilt i spoiled.
+amer-words-gap|3|British: often leapt.|britsky často leapt.
+amer-words-gap|4|British: learnt or learned.|britsky: learnt i learned.
+pvon-screen-circle|0|switch off = stop a device.|switch off = vypnout.
+pvon-screen-circle|1|log on = sign in.|log on = přihlásit se.
+pvon-screen-circle|2|put the kettle on.|put the kettle on = postavit vodu.
+pvon-screen-circle|3|come on = start working.|come on = zapnout se.
+pvon-screen-circle|4|switch it off.|switch it off = vypni ho.
+pvon-day-gap|0|take a day off.|take a day off = vzít si volno.
+pvon-day-gap|1|drag on = last too long.|drag on = vléct se.
+pvon-day-gap|2|tell off = speak angrily.|tell off = vynadat.
+pvon-day-gap|3|go on = happen.|go on = dít se.
+pvon-day-gap|4|put somebody off.|put off = odradit.
+pvup-home-circle|0|wash up = wash the dishes.|wash up = umýt nádobí.
+pvup-home-circle|1|tidy up = make neat.|tidy up = uklidit.
+pvup-home-circle|2|cut down on = use less.|cut down on = omezit.
+pvup-home-circle|3|use up = finish.|use up = spotřebovat.
+pvup-home-circle|4|burn down = get smaller, or destroy.|burn down = dohořet, shořet.
+pvaway-things-gap|0|return them.|vrátit je.
+pvaway-things-gap|1|blow away.|blow away = odfouknout.
+pvaway-things-gap|2|go back = return.|go back = vrátit se.
+pvaway-things-gap|3|put back = in its place.|put back = vrátit na místo.
+pvaway-things-gap|4|throw away.|throw away = vyhodit.
+pvaway-reply-order|0|get back to = answer later.|get back to = ozvat se.
+pvaway-reply-order|1|answer back = reply rudely.|answer back = odmlouvat.
+pvaway-reply-order|2|walk away = leave.|walk away = odejít.
+pvaway-reply-order|3|have something back.|have back = dostat zpátky.
+pvaway-reply-order|4|move away = go to live elsewhere.|move away = odstěhovat se.
 clock-read-quiz|0|A quarter past three is 15 minutes after 3:00.|Quarter past three je 15 minut po třetí, česky čtvrt na čtyři.
 clock-read-quiz|1|Half past seven is 30 minutes after 7:00.|Half past seven je půl osmé, ne půl sedmé.
 clock-read-quiz|2|To means before the next hour: 15 minutes before 6:00.|To znamená do další hodiny: 15 minut před šestou.
