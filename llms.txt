@@ -11,7 +11,7 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1174 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1178 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
@@ -20,7 +20,7 @@ Good to know:
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 330 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 372 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 210 exercises.
-- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 104 exercises.
+- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 108 exercises.
 - [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 263 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 233 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
@@ -36,7 +36,7 @@ Good to know:
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 41 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
-- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 24 exercises.
+- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 28 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 18 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 17 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 11 exercises.
@@ -112,6 +112,7 @@ Good to know:
 - [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 16 exercises.
 - [Maturita: exam practice exercises](https://lessonfollowup.com/practice/topic-maturita-exam-practice.html): 8 exercises.
 - [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 11 exercises.
+- [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 9 exercises.
 - [Cooking: verbs and recipes exercises](https://lessonfollowup.com/practice/topic-cooking-verbs-and-recipes.html): 4 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 4 exercises.
 - [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 12 exercises.
@@ -132,7 +133,6 @@ Good to know:
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 4 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 5 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 6 exercises.
-- [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 5 exercises.
 - [Be used to, get used to exercises](https://lessonfollowup.com/practice/topic-be-used-to-get-used-to.html): 5 exercises.
 - [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
@@ -1349,6 +1349,10 @@ Good to know:
 - [The war Australia lost to birds](https://lessonfollowup.com/practice/e/listen-emu-c1.html): Listening, Listening: true stories. In 1932 the Australian army sent soldiers with machine guns to fight emus. It did not go to plan.
 - [Idioms: piece of cake, break the ice](https://lessonfollowup.com/practice/e/drill-idioms.html): Word drill, Word Drill. 25 words, four kinds of task.
 - [Formal English: obtain, assist](https://lessonfollowup.com/practice/e/drill-formal-and-informal.html): Word drill, Word Drill. 27 words, four kinds of task.
+- [Reading Part 5: in praise of waiting](https://lessonfollowup.com/practice/e/cae-r5-queue.html): Reading, C1 Advanced: exam practice. Read the text. Choose the answer which fits best according to the text.
+- [Reading Part 6: four views on homework](https://lessonfollowup.com/practice/e/cae-r6-homework.html): Reading, C1 Advanced: exam practice. Read what four teachers think. For each question choose A, B, C or D.
+- [Reading Part 7: the garden behind the depot](https://lessonfollowup.com/practice/e/cae-r7-allotment.html): Reading, C1 Advanced: exam practice. Six paragraphs have been removed from the text. Choose the right paragraph for each gap. There is one extra paragraph.
+- [Reading Part 8: changing career after forty](https://lessonfollowup.com/practice/e/cae-r8-change.html): Reading, C1 Advanced: exam practice. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
 - [Never have I … : inversion](https://lessonfollowup.com/practice/e/inversion-quiz-c1.html): Multiple choice, Inversion and cleft sentences. After a negative word at the start, the verb comes before the subject.
 - [The reference](https://lessonfollowup.com/practice/e/story-the-reference-c1.html): Reading, Short stories. Alena wants to get rid of a colleague, so she writes him a very careful letter. A year later, he is the one reading hers.
 - [The patient fish](https://lessonfollowup.com/practice/e/story-the-patient-fish-c1.html): Reading, Short stories. Thirty years ago, a tired translator made up a proverb. Now a young editor cannot find it in any dictionary.
