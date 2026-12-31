@@ -427,3 +427,6 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .fin .bigicon{display:block;margin:0 auto 6px}
 /* 31 Dec 2026: short typed answers under a listening question */
 .lis .writein.lin,.is-play .card.lis .writein.lin{font-size:17px;padding:8px 12px;border-width:2px;max-width:340px;margin:4px 0 0;text-align:left}
+.lis .lsel{display:block;width:100%;max-width:460px;min-height:44px;font-size:16px;margin:4px 0 0}
+.lis .lsel.ok{border-color:var(--ok);border-width:2px}.lis .lsel.bad{border-color:var(--bad);border-width:2px}
+.lis .lchoices{list-style:none;margin:0 0 14px;padding:10px 12px;text-align:left;font-weight:400;font-size:15px;border:1px solid var(--line);border-radius:12px}.lis .lchoices li{margin:2px 0;padding:0}

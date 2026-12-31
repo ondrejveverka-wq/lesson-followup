@@ -25265,6 +25265,2362 @@ const ADD = {
    ]
   ],
   "ask": "Have you ever taken something back to a shop?"
+ },
+ "b2x-l1-short": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b2 first: exam practice"
+  ],
+  "title": "Listening Part 1: eight short recordings",
+  "description": "Choose A, B or C for each recording.",
+  "audio": "audio/b2x-l1-short.mp3",
+  "before": "You will hear eight short recordings. They are not connected. Read each question before you listen.",
+  "speakers": [
+   "Man",
+   "Woman"
+  ],
+  "lines": [
+   [
+    "Man",
+    "One. I’d heard so much about that restaurant that I booked a month ahead. The food was fine, really, nothing to complain about. But for that money I expected to remember it the next day, and I didn’t."
+   ],
+   [
+    "Woman",
+    "Two. This is a message for members of the pool. The main pool will be shut on Monday while the lights are replaced. The small pool stays open as usual, and lessons move there."
+   ],
+   [
+    "Man",
+    "Three. You’ve been staring at that screen since lunch. I’m not saying the report doesn’t matter. I’m saying you’ll fix it faster after ten minutes outside."
+   ],
+   [
+    "Woman",
+    "Four. When I started the course I assumed the hardest thing would be the drawing. It turns out I can draw. What I can’t do is stop changing things and hand the work in."
+   ],
+   [
+    "Man",
+    "Five. So you’re selling the car? But you only bought it in the spring! I suppose if the bus stops right outside your new office, it just sits there costing you money."
+   ],
+   [
+    "Woman",
+    "Six. People ask if I miss performing. I don’t miss the travelling at all. But there’s a moment just before the music starts, when the whole room goes quiet, and nothing else gives me that."
+   ],
+   [
+    "Man",
+    "Seven. Thanks for calling the garden centre. If you’re phoning about the trees you ordered, they haven’t arrived from the grower yet. We’ll ring you as soon as they do, so there’s no need to call back."
+   ],
+   [
+    "Woman",
+    "Eight. I was sure Tom would turn the job down. He’s always saying he likes things the way they are. Then he accepts, on the spot, without even asking about the pay!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. How does the man feel about the restaurant?",
+    "options": [
+     "disappointed",
+     "angry",
+     "surprised by the price"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What is the message about?",
+    "options": [
+     "a change for one day",
+     "a new timetable for a year",
+     "a higher price"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What is the man doing?",
+    "options": [
+     "persuading someone to take a break",
+     "criticising the report",
+     "offering to help with the report"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What does the woman find difficult?",
+    "options": [
+     "finishing her work",
+     "learning to draw",
+     "choosing a course"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. How does the man react to the news?",
+    "options": [
+     "He is surprised, then understands why.",
+     "He thinks it is a mistake.",
+     "He wants to buy the car."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. What does the woman miss about performing?",
+    "options": [
+     "the silence before she starts",
+     "visiting new places",
+     "the applause"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "7. What should customers do about their trees?",
+    "options": [
+     "wait to be contacted",
+     "call again next week",
+     "order them again"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "8. Why is the woman surprised?",
+    "options": [
+     "Tom usually avoids change.",
+     "Tom asked for more money.",
+     "Tom took a long time to decide."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "ahead",
+    "before the time",
+    "We booked a month ahead.",
+    "dopředu"
+   ],
+   [
+    "hand in",
+    "give work to a teacher or boss",
+    "I have to hand it in today.",
+    "odevzdat"
+   ],
+   [
+    "on the spot",
+    "immediately",
+    "He accepted on the spot.",
+    "okamžitě"
+   ]
+  ],
+  "ask": "Which of these people would you most like to talk to? Why?"
+ },
+ "b2x-l2-bees": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b2 first: exam practice"
+  ],
+  "title": "Listening Part 2: bees on the roof",
+  "description": "Complete the sentences with a word or a short phrase.",
+  "audio": "audio/b2x-l2-bees.mp3",
+  "before": "You will hear a woman called Ruth talking about keeping bees in a city. Complete the sentences.",
+  "speakers": [
+   "Ruth"
+  ],
+  "lines": [
+   [
+    "Ruth",
+    "Hello. I’m Ruth, and I keep bees on the roof of a library. People usually think I grew up on a farm, but in fact I was an accountant when I started. A friend took me to see her bees one Sunday, and I was completely hooked."
+   ],
+   [
+    "Ruth",
+    "Before I bought anything, I did a course at the local college. It lasted eight weeks. The thing I found hardest to learn wasn’t the biology, it was staying calm. If you move quickly, the bees notice."
+   ],
+   [
+    "Ruth",
+    "When I asked the library if I could use the roof, I thought they’d worry about stings. What they actually worried about was the weight, so an engineer had to check it first."
+   ],
+   [
+    "Ruth",
+    "City bees often do better than you’d expect. That’s because parks and gardens give them flowers for many months. In the country there can be one huge field, and then nothing."
+   ],
+   [
+    "Ruth",
+    "The best honey I get comes from the lime trees along the river. It has a slightly minty taste that surprises people."
+   ],
+   [
+    "Ruth",
+    "My biggest problem isn’t cold weather. It’s wasps in late summer. Last year I lost a whole colony to them."
+   ],
+   [
+    "Ruth",
+    "In spring I check the hives once a week, always in the morning. In winter I leave them completely alone, apart from making sure the lids are still on."
+   ],
+   [
+    "Ruth",
+    "I don’t sell the honey. I give most of it to the library, and they use it to raise money for children’s books."
+   ],
+   [
+    "Ruth",
+    "If you want to start, don’t order equipment online on the first day. Join a club. Someone there will lend you a suit and tell you honestly whether you’re suited to it."
+   ],
+   [
+    "Ruth",
+    "And one last thing. Before you get bees, talk to your neighbours. A jar of honey helps."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Before she kept bees, Ruth worked as an ___.",
+    "type": "text",
+    "answer": [
+     "accountant"
+    ]
+   },
+   {
+    "q": "Ruth’s course lasted ___ weeks.",
+    "type": "text",
+    "answer": [
+     "eight",
+     "8"
+    ]
+   },
+   {
+    "q": "The hardest thing to learn was staying ___.",
+    "type": "text",
+    "answer": [
+     "calm"
+    ]
+   },
+   {
+    "q": "The library was worried about the ___ of the hives.",
+    "type": "text",
+    "answer": [
+     "weight"
+    ]
+   },
+   {
+    "q": "Her best honey comes from ___ trees.",
+    "type": "text",
+    "answer": [
+     "lime",
+     "lime-tree",
+     "linden"
+    ]
+   },
+   {
+    "q": "In late summer the biggest danger is ___.",
+    "type": "text",
+    "answer": [
+     "wasps",
+     "wasp"
+    ]
+   },
+   {
+    "q": "In spring Ruth checks the hives once a ___.",
+    "type": "text",
+    "answer": [
+     "week"
+    ]
+   },
+   {
+    "q": "The honey money is used to buy children’s ___.",
+    "type": "text",
+    "answer": [
+     "books"
+    ]
+   },
+   {
+    "q": "Ruth says beginners should first join a ___.",
+    "type": "text",
+    "answer": [
+     "club"
+    ]
+   },
+   {
+    "q": "She also says you should talk to your ___.",
+    "type": "text",
+    "answer": [
+     "neighbours",
+     "neighbors"
+    ]
+   }
+  ],
+  "words": [
+   [
+    "hooked",
+    "so interested that you cannot stop",
+    "I was hooked at once.",
+    "chycený, nadšený"
+   ],
+   [
+    "colony",
+    "all the bees that live together",
+    "We lost a whole colony.",
+    "včelstvo"
+   ],
+   [
+    "suited to",
+    "right for something",
+    "Are you suited to it?",
+    "vhodný pro"
+   ]
+  ],
+  "ask": "Would you keep bees? Why or why not?"
+ },
+ "b2x-l3-moving": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b2 first: exam practice"
+  ],
+  "title": "Listening Part 3: why they moved",
+  "description": "Match each speaker with a sentence.",
+  "audio": "audio/b2x-l3-moving.mp3",
+  "before": "You will hear five people talking about moving to a new town. Read the eight sentences first. Three of them you will not need.",
+  "speakers": [
+   "Speaker"
+  ],
+  "lines": [
+   [
+    "Speaker",
+    "Speaker one. Everyone assumes I moved for the job, but I work from home, so I could be anywhere. The thing is, my mother can’t manage the stairs any more, and someone had to be within walking distance."
+   ],
+   [
+    "Speaker",
+    "Speaker two. We looked at our bank statement and laughed, though it wasn’t funny. Half of what we earned went on rent. Here we pay much less for an extra bedroom, and that’s the whole story."
+   ],
+   [
+    "Speaker",
+    "Speaker three. I’d spent ten years saying I’d live by the sea one day. Then I turned forty, and I thought, when exactly is one day? So I went."
+   ],
+   [
+    "Speaker",
+    "Speaker four. The company moved, and it was go with them or find something else. I like what I do, so I packed. I’m still not sure about the town, to be honest."
+   ],
+   [
+    "Speaker",
+    "Speaker five. In the city we knew nobody on our street after six years. Our daughter had never played outside. We wanted the sort of place where someone notices if you’re ill."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Speaker 1",
+    "options": [
+     "to look after a relative",
+     "to spend less money on housing",
+     "to do something they had long wanted",
+     "to keep the same job",
+     "to be part of a community",
+     "to study something new",
+     "to get away from a noisy neighbour",
+     "to be nearer to old friends"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Speaker 2",
+    "options": [
+     "to look after a relative",
+     "to spend less money on housing",
+     "to do something they had long wanted",
+     "to keep the same job",
+     "to be part of a community",
+     "to study something new",
+     "to get away from a noisy neighbour",
+     "to be nearer to old friends"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Speaker 3",
+    "options": [
+     "to look after a relative",
+     "to spend less money on housing",
+     "to do something they had long wanted",
+     "to keep the same job",
+     "to be part of a community",
+     "to study something new",
+     "to get away from a noisy neighbour",
+     "to be nearer to old friends"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Speaker 4",
+    "options": [
+     "to look after a relative",
+     "to spend less money on housing",
+     "to do something they had long wanted",
+     "to keep the same job",
+     "to be part of a community",
+     "to study something new",
+     "to get away from a noisy neighbour",
+     "to be nearer to old friends"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Speaker 5",
+    "options": [
+     "to look after a relative",
+     "to spend less money on housing",
+     "to do something they had long wanted",
+     "to keep the same job",
+     "to be part of a community",
+     "to study something new",
+     "to get away from a noisy neighbour",
+     "to be nearer to old friends"
+    ],
+    "answer": 4
+   }
+  ],
+  "words": [
+   [
+    "manage",
+    "be able to do something",
+    "She can’t manage the stairs.",
+    "zvládnout"
+   ],
+   [
+    "statement",
+    "a list of money in and out",
+    "Check your bank statement.",
+    "výpis"
+   ],
+   [
+    "within walking distance",
+    "near enough to walk",
+    "The shop is within walking distance.",
+    "v docházkové vzdálenosti"
+   ]
+  ],
+  "ask": "What would make you move to another town?"
+ },
+ "b2x-l4-repair": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b2 first: exam practice"
+  ],
+  "title": "Listening Part 4: the repair café",
+  "description": "Listen to the interview and choose A, B or C.",
+  "audio": "audio/b2x-l4-repair.mp3",
+  "before": "You will hear an interview with a man who started a repair café, where people mend broken things together.",
+  "speakers": [
+   "Interviewer",
+   "Daniel"
+  ],
+  "lines": [
+   [
+    "Interviewer",
+    "My guest is Daniel Price, who runs a repair café in a church hall. Daniel, what gave you the idea?"
+   ],
+   [
+    "Daniel",
+    "I’d love to say I was thinking about the planet. Really, my toaster broke, I couldn’t open it, and I was furious that it was built that way."
+   ],
+   [
+    "Interviewer",
+    "And the first evening, what happened?"
+   ],
+   [
+    "Daniel",
+    "I’d put up six posters and expected maybe five people. There was a queue before we unlocked the door. We weren’t ready for that at all."
+   ],
+   [
+    "Interviewer",
+    "Do you mend things for people?"
+   ],
+   [
+    "Daniel",
+    "That’s the common mistake. You sit next to the volunteer and you do what you can yourself. If you just drop your lamp off and go, we’ve failed."
+   ],
+   [
+    "Interviewer",
+    "Which things are the hardest?"
+   ],
+   [
+    "Daniel",
+    "Not phones, surprisingly. It’s anything that’s glued shut. You break it just getting inside."
+   ],
+   [
+    "Interviewer",
+    "Has it changed you?"
+   ],
+   [
+    "Daniel",
+    "I used to be quite impatient. Sitting with a retired tailor while she does one buttonhole, you learn to slow down."
+   ],
+   [
+    "Interviewer",
+    "Do local shops mind? You’re doing their work for nothing."
+   ],
+   [
+    "Daniel",
+    "I expected complaints. In fact the man from the electrical shop sends people to us, and we send him the jobs we can’t do."
+   ],
+   [
+    "Interviewer",
+    "What’s next?"
+   ],
+   [
+    "Daniel",
+    "People keep suggesting a second hall. What I’d really like is to get into schools, so children find out that things can be opened."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Why did Daniel start the café?",
+    "options": [
+     "He was annoyed that he couldn’t repair something.",
+     "He wanted to protect the planet.",
+     "A friend asked him to."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What surprised him on the first evening?",
+    "options": [
+     "how many people came",
+     "how few volunteers came",
+     "how long the repairs took"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he say about visitors?",
+    "options": [
+     "They should take part in the repair.",
+     "They can leave things and collect them later.",
+     "They need to bring their own tools."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which things are hardest to repair?",
+    "options": [
+     "things that are glued together",
+     "mobile phones",
+     "old lamps"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How has the café changed him?",
+    "options": [
+     "He is more patient.",
+     "He is better at sewing.",
+     "He is more confident with strangers."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the electrical shop’s attitude?",
+    "options": [
+     "It works together with the café.",
+     "It has complained.",
+     "It takes no notice."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What would Daniel most like to do next?",
+    "options": [
+     "work with schools",
+     "open a second hall",
+     "write a book about repairs"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "mend",
+    "repair",
+    "Can you mend this lamp?",
+    "opravit"
+   ],
+   [
+    "queue",
+    "a line of people waiting",
+    "There was a queue at the door.",
+    "fronta"
+   ],
+   [
+    "tailor",
+    "a person who makes and repairs clothes",
+    "She is a retired tailor.",
+    "krejčí"
+   ]
+  ],
+  "ask": "Is there something you would take to a repair café?"
+ },
+ "cae-l1-extracts": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Listening Part 1: three short conversations",
+  "description": "Two questions for each conversation. Choose A, B or C.",
+  "audio": "audio/cae-l1-extracts.mp3",
+  "before": "You will hear three different conversations. There are two questions for each one.",
+  "speakers": [
+   "Woman",
+   "Man"
+  ],
+  "lines": [
+   [
+    "Woman",
+    "Extract one. So you’ve actually handed in your notice? After all that talk about waiting for the pension?"
+   ],
+   [
+    "Man",
+    "Monday. I kept drawing up spreadsheets to prove it wasn’t sensible, and every time the numbers said I’d survive. In the end I ran out of excuses."
+   ],
+   [
+    "Woman",
+    "I’d be terrified. Not of the money, of the empty diary."
+   ],
+   [
+    "Man",
+    "Funny, that’s the part I’m looking forward to. What keeps me awake is telling my team. Half of them came to the firm because of me."
+   ],
+   [
+    "Woman",
+    "They’ll manage. You rather like to think they won’t."
+   ],
+   [
+    "Man",
+    "Extract two. You saw the exhibition, then. Everyone at work is raving about it."
+   ],
+   [
+    "Woman",
+    "I went expecting to rave. The paintings are extraordinary, there’s no arguing with that. But somebody has decided we can’t be trusted to look at them without being told what to feel."
+   ],
+   [
+    "Man",
+    "The captions?"
+   ],
+   [
+    "Woman",
+    "Three paragraphs beside a picture of an apple. I ended up reading the wall and glancing at the art."
+   ],
+   [
+    "Man",
+    "I quite like a bit of background."
+   ],
+   [
+    "Woman",
+    "Background, fine. Instructions, no. Go on a weekday morning and leave your glasses in your bag."
+   ],
+   [
+    "Woman",
+    "Extract three. I gather you’re letting your students use these writing programs now. I thought you were dead against it."
+   ],
+   [
+    "Man",
+    "I was. Then I noticed that banning them only meant the confident ones used them secretly and the nervous ones obeyed me."
+   ],
+   [
+    "Woman",
+    "So what do they do with them?"
+   ],
+   [
+    "Man",
+    "They ask for a paragraph, and then their job is to tear it apart. Where’s it vague? What has it simply made up?"
+   ],
+   [
+    "Woman",
+    "And they can tell?"
+   ],
+   [
+    "Man",
+    "Not at first. That’s rather the point. Some of them had never doubted anything that was nicely punctuated."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. What finally made the man decide to leave?",
+    "options": [
+     "He could no longer justify staying.",
+     "A better offer came along.",
+     "His pension was larger than expected."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What worries him most?",
+    "options": [
+     "how his team will take the news",
+     "having nothing to do",
+     "not having enough money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What does the woman criticise about the exhibition?",
+    "options": [
+     "the amount of explanation",
+     "the choice of paintings",
+     "the number of visitors"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What does she advise the man to do?",
+    "options": [
+     "pay attention to the pictures, not the text",
+     "read about the artist first",
+     "go at the weekend"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. Why did the man change his policy?",
+    "options": [
+     "The ban was not being applied equally.",
+     "His school ordered him to.",
+     "The programs improved."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. What does he want his students to learn?",
+    "options": [
+     "to question what they read",
+     "to write more quickly",
+     "to punctuate correctly"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "notice",
+    "telling your employer you will leave",
+    "He handed in his notice.",
+    "výpověď"
+   ],
+   [
+    "rave about",
+    "talk about something with great excitement",
+    "Everyone is raving about it.",
+    "rozplývat se nad"
+   ],
+   [
+    "vague",
+    "not clear or exact",
+    "The paragraph is vague.",
+    "neurčitý"
+   ]
+  ],
+  "ask": "Should museums explain the paintings, or leave you alone with them?"
+ },
+ "cae-l2-night": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Listening Part 2: counting stars",
+  "description": "Complete the sentences with a word or a short phrase.",
+  "audio": "audio/cae-l2-night.mp3",
+  "before": "You will hear a talk about light pollution by a woman called Helen Marsh. Complete the sentences.",
+  "speakers": [
+   "Helen"
+  ],
+  "lines": [
+   [
+    "Helen",
+    "Good evening. My name is Helen Marsh, and for twelve years I’ve been trying to persuade people that the night is worth keeping. I didn’t set out to do this. I trained as a midwife, and it was walking home after night shifts that made me notice I couldn’t see a single star."
+   ],
+   [
+    "Helen",
+    "When people hear the phrase light pollution, they picture astronomers grumbling. The astronomers have a point, but the evidence that first convinced our town council concerned moths. A moth circling a lamp is not feeding and not breeding, and a great many plants depend on those moths."
+   ],
+   [
+    "Helen",
+    "We began with a survey. We asked volunteers to go into their gardens and count how many stars they could see inside a picture frame. It was crude, I admit. But four hundred households took part, and suddenly we had a map."
+   ],
+   [
+    "Helen",
+    "The objection I met most often was about safety. People assume that brighter means safer. In fact a very bright lamp creates very black shadows, and your eyes take longer to adjust. What helps is light that is even, and aimed at the ground."
+   ],
+   [
+    "Helen",
+    "So we never asked for darkness. We asked for shields, which are simply metal hoods, and for bulbs of a warmer colour. The cold blue ones scatter far more."
+   ],
+   [
+    "Helen",
+    "What did surprise me was who supported us. I expected the environmental groups. I hadn’t expected the owner of a care home, who told me her residents slept better once the car park lights were dimmed."
+   ],
+   [
+    "Helen",
+    "The biggest offenders in our area turned out not to be streets at all, but a garden centre and two sports grounds left lit until morning. Nobody was being wicked. Nobody had been given the job of switching off."
+   ],
+   [
+    "Helen",
+    "If you want to do something tonight, you don’t need a committee. Go outside, look at your own porch light, and ask what it’s actually for."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Before she campaigned, Helen trained as a ___.",
+    "type": "text",
+    "answer": [
+     "midwife"
+    ]
+   },
+   {
+    "q": "The first thing that convinced the council was evidence about ___.",
+    "type": "text",
+    "answer": [
+     "moths",
+     "moth"
+    ]
+   },
+   {
+    "q": "Volunteers counted stars inside a ___.",
+    "type": "text",
+    "answer": [
+     "picture frame",
+     "frame"
+    ]
+   },
+   {
+    "q": "The most common objection was about ___.",
+    "type": "text",
+    "answer": [
+     "safety"
+    ]
+   },
+   {
+    "q": "Helen says light should be even and pointed at the ___.",
+    "type": "text",
+    "answer": [
+     "ground"
+    ]
+   },
+   {
+    "q": "The campaign asked for shields and bulbs of a ___ colour.",
+    "type": "text",
+    "answer": [
+     "warmer",
+     "warm"
+    ]
+   },
+   {
+    "q": "An unexpected supporter was the owner of a ___.",
+    "type": "text",
+    "answer": [
+     "care home"
+    ]
+   },
+   {
+    "q": "The worst sources were two sports grounds and a ___.",
+    "type": "text",
+    "answer": [
+     "garden centre",
+     "garden center"
+    ]
+   }
+  ],
+  "words": [
+   [
+    "set out to",
+    "start with a plan to do something",
+    "I didn’t set out to do this.",
+    "chtít od začátku"
+   ],
+   [
+    "crude",
+    "simple and not very exact",
+    "The method was crude.",
+    "hrubý"
+   ],
+   [
+    "dim",
+    "make a light weaker",
+    "They dimmed the lights.",
+    "ztlumit"
+   ]
+  ],
+  "ask": "How dark is it where you live? Does it matter to you?"
+ },
+ "cae-l3-bread": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Listening Part 3: two years of translating",
+  "description": "Listen to the interview and choose A, B, C or D.",
+  "audio": "audio/cae-l3-bread.mp3",
+  "before": "You will hear an interview with Martin Kral, who translates novels.",
+  "speakers": [
+   "Interviewer",
+   "Martin"
+  ],
+  "lines": [
+   [
+    "Interviewer",
+    "Martin, your translation has just won a prize. I imagine that’s the reward for two years’ work."
+   ],
+   [
+    "Martin",
+    "It’s very pleasant, and I’d be lying if I said I hadn’t bought a new jacket. But the moment that mattered had already happened. The author rang me to say her mother had read it and recognised their kitchen. After that the prize was, well, extra."
+   ],
+   [
+    "Interviewer",
+    "How did you come to translation in the first place?"
+   ],
+   [
+    "Martin",
+    "Not by the respectable route. I didn’t study literature. I was writing instructions for washing machines, three languages, very dull, and it taught me that a sentence nobody can follow is a broken sentence, however pretty it is. I still believe that."
+   ],
+   [
+    "Interviewer",
+    "People say a good translator should be invisible."
+   ],
+   [
+    "Martin",
+    "People who haven’t tried it. Every page has a choice on it, and the choice is mine. I’d rather readers knew that someone had been there. Not showing off. Just not pretending the book fell from the sky in English."
+   ],
+   [
+    "Interviewer",
+    "What’s hardest? The jokes?"
+   ],
+   [
+    "Martin",
+    "Everyone expects jokes, and jokes are hard, but you’re allowed to replace one with another. What defeats me is politeness. Her characters insult each other by being formal, and English has thrown away the tool for that."
+   ],
+   [
+    "Interviewer",
+    "Do you work closely with the author?"
+   ],
+   [
+    "Martin",
+    "Less than you’d think, and we’ve both learned that’s for the best. At the start I sent her forty questions a week. She answered generously and at length, and I found I was translating her explanations instead of her book."
+   ],
+   [
+    "Interviewer",
+    "And what about the programs that translate? Do they worry you?"
+   ],
+   [
+    "Martin",
+    "For washing machines, I’d be worried. For novels, what worries me isn’t that they’ll do it well. It’s that a publisher will decide that nearly well will do."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. What does Martin value most about the book’s success?",
+    "options": [
+     "the reaction of the author’s family",
+     "winning the prize",
+     "the money he earned",
+     "the reviews"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What did his earlier job teach him?",
+    "options": [
+     "that writing must be clear",
+     "that literature needs study",
+     "that machines are interesting",
+     "that style matters most"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What is his view of the “invisible” translator?",
+    "options": [
+     "Readers should be aware of the translator’s choices.",
+     "It is the ideal to aim for.",
+     "It is only possible with simple books.",
+     "Translators should show their skill off."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What does he find hardest to translate?",
+    "options": [
+     "formality used as a weapon",
+     "jokes",
+     "names of food",
+     "long sentences"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. Why does he now ask the author fewer questions?",
+    "options": [
+     "Her answers were leading him away from the text.",
+     "She stopped replying.",
+     "She was annoyed by them.",
+     "He knows her language better."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. What concerns him about translation programs?",
+    "options": [
+     "that lower quality may be accepted",
+     "that they will soon be better than him",
+     "that authors will use them",
+     "that they cannot handle instructions"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "respectable",
+    "usual and approved",
+    "Not by the respectable route.",
+    "řádný"
+   ],
+   [
+    "show off",
+    "try to be admired",
+    "He is not showing off.",
+    "předvádět se"
+   ],
+   [
+    "at length",
+    "in a lot of detail",
+    "She answered at length.",
+    "obšírně"
+   ]
+  ],
+  "ask": "Do you notice who translated the books you read?"
+ },
+ "cae-l4-changes": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Listening Part 4: five people who changed something",
+  "description": "Two tasks: match each speaker with a reason and with a result.",
+  "audio": "audio/cae-l4-changes.mp3",
+  "before": "You will hear five people talking about changing a daily habit. Read both lists first. In each list, three sentences are extra.",
+  "speakers": [
+   "Speaker"
+  ],
+  "lines": [
+   [
+    "Speaker",
+    "Speaker one. I didn’t give up my car for the planet. The garage quoted me more than the thing was worth. So now it’s the train, and what nobody warned me about is that I read again. Forty minutes each way, a book a week."
+   ],
+   [
+    "Speaker",
+    "Speaker two. My daughter, who’s nine, asked why I looked at my phone when she was talking. I had no answer. So it goes in a drawer at six. I’d love to report that we have wonderful conversations. Mostly I’ve discovered how long an evening is."
+   ],
+   [
+    "Speaker",
+    "Speaker three. The doctor used the word pressure twice, and I didn’t fancy the tablets. I walk before breakfast. The numbers have barely moved, if I’m honest, but I’ve stopped snapping at people in meetings."
+   ],
+   [
+    "Speaker",
+    "Speaker four. A friend at work was learning to cook and wouldn’t stop talking about it, and frankly I couldn’t bear her being better than me at anything. I’m now quite good. I’m also thirty pounds a week better off."
+   ],
+   [
+    "Speaker",
+    "Speaker five. I read one of those articles about getting up at five. I wanted to finish my thesis, and evenings weren’t working. I did finish it. I also fell asleep at my own party, and my friends have more or less stopped inviting me."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Task one, Speaker 1: why did they start?",
+    "options": [
+     "an unexpected bill",
+     "a remark from a child",
+     "medical advice",
+     "a sense of competition",
+     "an ambition to complete something",
+     "concern about the environment",
+     "an argument with a partner",
+     "a change of job"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Task one, Speaker 2: why did they start?",
+    "options": [
+     "an unexpected bill",
+     "a remark from a child",
+     "medical advice",
+     "a sense of competition",
+     "an ambition to complete something",
+     "concern about the environment",
+     "an argument with a partner",
+     "a change of job"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Task one, Speaker 3: why did they start?",
+    "options": [
+     "an unexpected bill",
+     "a remark from a child",
+     "medical advice",
+     "a sense of competition",
+     "an ambition to complete something",
+     "concern about the environment",
+     "an argument with a partner",
+     "a change of job"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Task one, Speaker 4: why did they start?",
+    "options": [
+     "an unexpected bill",
+     "a remark from a child",
+     "medical advice",
+     "a sense of competition",
+     "an ambition to complete something",
+     "concern about the environment",
+     "an argument with a partner",
+     "a change of job"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Task one, Speaker 5: why did they start?",
+    "options": [
+     "an unexpected bill",
+     "a remark from a child",
+     "medical advice",
+     "a sense of competition",
+     "an ambition to complete something",
+     "concern about the environment",
+     "an argument with a partner",
+     "a change of job"
+    ],
+    "answer": 4
+   },
+   {
+    "q": "Task two, Speaker 1: what happened?",
+    "options": [
+     "rediscovering a pleasure",
+     "finding that time passes slowly",
+     "becoming calmer with others",
+     "saving money",
+     "a cost to their social life",
+     "sleeping much better",
+     "making new friends",
+     "losing weight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Task two, Speaker 2: what happened?",
+    "options": [
+     "rediscovering a pleasure",
+     "finding that time passes slowly",
+     "becoming calmer with others",
+     "saving money",
+     "a cost to their social life",
+     "sleeping much better",
+     "making new friends",
+     "losing weight"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Task two, Speaker 3: what happened?",
+    "options": [
+     "rediscovering a pleasure",
+     "finding that time passes slowly",
+     "becoming calmer with others",
+     "saving money",
+     "a cost to their social life",
+     "sleeping much better",
+     "making new friends",
+     "losing weight"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Task two, Speaker 4: what happened?",
+    "options": [
+     "rediscovering a pleasure",
+     "finding that time passes slowly",
+     "becoming calmer with others",
+     "saving money",
+     "a cost to their social life",
+     "sleeping much better",
+     "making new friends",
+     "losing weight"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Task two, Speaker 5: what happened?",
+    "options": [
+     "rediscovering a pleasure",
+     "finding that time passes slowly",
+     "becoming calmer with others",
+     "saving money",
+     "a cost to their social life",
+     "sleeping much better",
+     "making new friends",
+     "losing weight"
+    ],
+    "answer": 4
+   }
+  ],
+  "words": [
+   [
+    "quote",
+    "say how much something will cost",
+    "The garage quoted a high price.",
+    "nacenit"
+   ],
+   [
+    "snap at",
+    "speak angrily and suddenly",
+    "I stopped snapping at people.",
+    "utrhnout se na"
+   ],
+   [
+    "better off",
+    "having more money",
+    "I am better off now.",
+    "na tom lépe"
+   ]
+  ],
+  "ask": "Which small habit would you like to change?"
+ },
+ "b1x-l2-short": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Listening Part 2: six short recordings",
+  "description": "Choose A, B or C for each one.",
+  "audio": "audio/b1x-l2-short.mp3",
+  "before": "You will hear six short conversations. Read each question before you listen.",
+  "speakers": [
+   "Woman",
+   "Man"
+  ],
+  "lines": [
+   [
+    "Woman",
+    "One. You’re back early. Wasn’t the concert any good?"
+   ],
+   [
+    "Man",
+    "The band was great. But we were right at the back, and I couldn’t see a thing, so we left before the end."
+   ],
+   [
+    "Woman",
+    "Two. I can’t decide about this coat. It’s warm, and I love the colour."
+   ],
+   [
+    "Man",
+    "Try it with your arms up. There. It’s too tight across the shoulders, isn’t it?"
+   ],
+   [
+    "Woman",
+    "Three. How did the driving lesson go?"
+   ],
+   [
+    "Man",
+    "Parking was fine, for once. It’s the big roundabout near the station that I still can’t manage."
+   ],
+   [
+    "Woman",
+    "Four. Shall we take Gran some flowers?"
+   ],
+   [
+    "Man",
+    "She’s got a garden full of them. Let’s make her that lemon cake. She never bakes for herself now."
+   ],
+   [
+    "Woman",
+    "Five. Did you finish the book I lent you?"
+   ],
+   [
+    "Man",
+    "Nearly. I didn’t think I’d like it, and the first chapters are slow, but now I’m reading it on the bus and missing my stop."
+   ],
+   [
+    "Woman",
+    "Six. The website says the museum’s closed on Mondays."
+   ],
+   [
+    "Man",
+    "That’s the old page. I rang them. It opens every day in summer, but the café is shut while they paint it."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Why did they leave the concert?",
+    "options": [
+     "They could not see.",
+     "The band was bad.",
+     "It finished late."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What is wrong with the coat?",
+    "options": [
+     "the size",
+     "the colour",
+     "the price"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What does the man still find difficult?",
+    "options": [
+     "a roundabout",
+     "parking",
+     "stopping at the station"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What will they take to Gran?",
+    "options": [
+     "a cake",
+     "flowers",
+     "a plant"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. What does the man think of the book now?",
+    "options": [
+     "He enjoys it.",
+     "It is too slow.",
+     "It is too long."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. What is closed in summer?",
+    "options": [
+     "the café",
+     "the whole museum",
+     "the website"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "tight",
+    "too small for your body",
+    "The coat is too tight.",
+    "těsný"
+   ],
+   [
+    "roundabout",
+    "a round place where roads meet",
+    "Go left at the roundabout.",
+    "kruhový objezd"
+   ],
+   [
+    "lend",
+    "give something for a short time",
+    "I lent you a book.",
+    "půjčit"
+   ]
+  ],
+  "ask": "Which of these conversations could happen in your family?"
+ },
+ "b1s-l2-short": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "B1 Preliminary for Schools",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b1 preliminary for schools"
+  ],
+  "title": "Listening Part 2: six short recordings",
+  "description": "Choose A, B or C for each one.",
+  "audio": "audio/b1s-l2-short.mp3",
+  "before": "You will hear six short conversations between teenagers. Read each question before you listen.",
+  "speakers": [
+   "Girl",
+   "Boy"
+  ],
+  "lines": [
+   [
+    "Girl",
+    "One. You weren’t at basketball yesterday. Were you ill?"
+   ],
+   [
+    "Boy",
+    "No, I had to look after my little brother. Mum’s working late this month."
+   ],
+   [
+    "Girl",
+    "Two. What did you think of the school trip?"
+   ],
+   [
+    "Boy",
+    "The castle was all right. The best bit was the boat on the way back, even though we got soaked."
+   ],
+   [
+    "Girl",
+    "Three. Have you started the history project?"
+   ],
+   [
+    "Boy",
+    "I’ve read loads. I just can’t work out how to begin. Once I’ve got the first sentence, I’ll be fine."
+   ],
+   [
+    "Girl",
+    "Four. Shall we get Nina headphones for her birthday?"
+   ],
+   [
+    "Boy",
+    "Her dad’s just bought her some. What about tickets for that climbing wall? She keeps talking about it."
+   ],
+   [
+    "Girl",
+    "Five. Why’s your bike still here? It’s nearly five."
+   ],
+   [
+    "Boy",
+    "The chain broke at lunchtime. My uncle’s picking it up in his van."
+   ],
+   [
+    "Girl",
+    "Six. Is the new art teacher strict?"
+   ],
+   [
+    "Boy",
+    "Not really. She lets us listen to music. But you have to tidy up properly, or she won’t let you go."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Why did the boy miss basketball?",
+    "options": [
+     "He was looking after his brother.",
+     "He was ill.",
+     "He was working."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What did he enjoy most?",
+    "options": [
+     "the boat",
+     "the castle",
+     "the weather"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What is his problem with the project?",
+    "options": [
+     "He does not know how to start.",
+     "He has not read anything.",
+     "He has lost his notes."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What present does the boy suggest?",
+    "options": [
+     "tickets for climbing",
+     "headphones",
+     "a book"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. Why is the bike still at school?",
+    "options": [
+     "It is broken.",
+     "He came by car.",
+     "It is too late to ride."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. What must students do in art?",
+    "options": [
+     "clean up",
+     "work without music",
+     "stay after the lesson every time"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "soaked",
+    "very wet",
+    "We got soaked.",
+    "promočený"
+   ],
+   [
+    "work out",
+    "find the answer",
+    "I can’t work out how to begin.",
+    "přijít na to"
+   ],
+   [
+    "strict",
+    "making people follow rules",
+    "Is she strict?",
+    "přísný"
+   ]
+  ],
+  "ask": "What was the best school trip you have been on?"
+ },
+ "b1s-l3-club": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "B1 Preliminary for Schools",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b1 preliminary for schools"
+  ],
+  "title": "Listening Part 3: the film club",
+  "description": "Complete the notes with one word or a number.",
+  "audio": "audio/b1s-l3-club.mp3",
+  "before": "You will hear a student called Sam talking about a new school film club. Complete the notes.",
+  "speakers": [
+   "Sam"
+  ],
+  "lines": [
+   [
+    "Sam",
+    "Hi, everyone. I’m Sam from year ten, and I want to tell you about the film club. We start next week. We meet on Wednesdays, not Fridays, because too many of you have matches on Fridays."
+   ],
+   [
+    "Sam",
+    "We’ll be in room twelve. I know it says the library on the poster, but the library closes at four."
+   ],
+   [
+    "Sam",
+    "The first film is a cartoon from Japan. After that, you can vote for what we watch."
+   ],
+   [
+    "Sam",
+    "It costs one pound each time, and that pays for popcorn. You can bring your own drinks, but please bring a cushion too, because the chairs are really hard."
+   ],
+   [
+    "Sam",
+    "In March we’re going to make our own short film. Ms Lopez from the drama department is going to help us."
+   ]
+  ],
+  "items": [
+   {
+    "q": "The film club meets on ___",
+    "type": "text",
+    "answer": [
+     "Wednesdays",
+     "Wednesday"
+    ]
+   },
+   {
+    "q": "It is in room ___",
+    "type": "text",
+    "answer": [
+     "12",
+     "twelve"
+    ]
+   },
+   {
+    "q": "The first film is a cartoon from ___",
+    "type": "text",
+    "answer": [
+     "Japan"
+    ]
+   },
+   {
+    "q": "Each time it costs £___",
+    "type": "text",
+    "answer": [
+     "1",
+     "one"
+    ]
+   },
+   {
+    "q": "Bring a ___ to sit on",
+    "type": "text",
+    "answer": [
+     "cushion"
+    ]
+   },
+   {
+    "q": "A teacher from the ___ department will help",
+    "type": "text",
+    "answer": [
+     "drama"
+    ]
+   }
+  ],
+  "words": [
+   [
+    "vote",
+    "choose with other people",
+    "You can vote for a film.",
+    "hlasovat"
+   ],
+   [
+    "cushion",
+    "a soft thing to sit on",
+    "Bring a cushion.",
+    "polštářek"
+   ],
+   [
+    "department",
+    "a part of a school",
+    "the drama department",
+    "kabinet, obor"
+   ]
+  ],
+  "ask": "Which film would you vote for?"
+ },
+ "b1s-l4-swim": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "B1 Preliminary for Schools",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b1 preliminary for schools"
+  ],
+  "title": "Listening Part 4: the young swimmer",
+  "description": "An interview with a girl who swims for her town.",
+  "audio": "audio/b1s-l4-swim.mp3",
+  "before": "You will hear an interview with a swimmer called Maya. Choose the answer.",
+  "speakers": [
+   "Interviewer",
+   "Maya"
+  ],
+  "lines": [
+   [
+    "Interviewer",
+    "Maya, you’re fifteen and you swim for your town. When did you start?"
+   ],
+   [
+    "Maya",
+    "When I was six. I was scared of water, actually, so my parents thought lessons were a good idea."
+   ],
+   [
+    "Interviewer",
+    "And now you train every morning?"
+   ],
+   [
+    "Maya",
+    "Five mornings a week, before school. People think the hard part is the cold. It isn’t. It’s going to bed at nine when my friends are still chatting online."
+   ],
+   [
+    "Interviewer",
+    "How do you manage your homework?"
+   ],
+   [
+    "Maya",
+    "I do it straight after school. If I leave it until after dinner, I just fall asleep over it."
+   ],
+   [
+    "Interviewer",
+    "What was your best moment?"
+   ],
+   [
+    "Maya",
+    "Not a medal. A girl in my team was about to give up, and I swam next to her for a whole month. She’s still with us."
+   ],
+   [
+    "Interviewer",
+    "What would you like to do later?"
+   ],
+   [
+    "Maya",
+    "Everyone expects me to say the Olympics. I’d like to teach little kids who are frightened, like I was."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Why did Maya start swimming?",
+    "options": [
+     "She was afraid of water.",
+     "Her friends swam.",
+     "She wanted medals."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is hardest for her?",
+    "options": [
+     "going to bed early",
+     "the cold water",
+     "getting to school"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When does she do her homework?",
+    "options": [
+     "right after school",
+     "after dinner",
+     "before training"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was her best moment?",
+    "options": [
+     "helping a team-mate to continue",
+     "winning a medal",
+     "joining the team"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What would she like to do in the future?",
+    "options": [
+     "teach children",
+     "swim in the Olympics",
+     "study medicine"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "train",
+    "practise a sport",
+    "I train every morning.",
+    "trénovat"
+   ],
+   [
+    "give up",
+    "stop trying",
+    "She was about to give up.",
+    "vzdát to"
+   ],
+   [
+    "frightened",
+    "afraid",
+    "little kids who are frightened",
+    "vystrašený"
+   ]
+  ],
+  "ask": "What would you get up early for?"
+ },
+ "b2s-l1-short": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "B2 First for Schools",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b2 first for schools"
+  ],
+  "title": "Listening Part 1: eight short recordings",
+  "description": "Choose A, B or C for each recording.",
+  "audio": "audio/b2s-l1-short.mp3",
+  "before": "You will hear eight short recordings. They are not connected.",
+  "speakers": [
+   "Girl",
+   "Boy"
+  ],
+  "lines": [
+   [
+    "Girl",
+    "One. I thought I’d hate playing the villain. Nobody claps for the villain. But you get all the best lines, and at the end people told me I’d frightened their little sister."
+   ],
+   [
+    "Boy",
+    "Two. Just a reminder that the science fair has moved to the sports hall. Set up by half past eight. The doors open to parents at ten, not nine as it says on the letter."
+   ],
+   [
+    "Girl",
+    "Three. You can’t just leave the group because Leo didn’t do his slides. Talk to him first. You know he’s been looking after his mum."
+   ],
+   [
+    "Boy",
+    "Four. My old school was tiny, and I knew every face. Here I got lost twice on the first day. The weird thing is, I quite like that nobody knows what I was like when I was seven."
+   ],
+   [
+    "Girl",
+    "Five. You’re giving up the violin? After eight years? Well, if you dread it every single week, I suppose that tells you something."
+   ],
+   [
+    "Boy",
+    "Six. The match was rubbish, to be fair. We lost four nil. But I’ve never heard our lot sing like that, all the way through."
+   ],
+   [
+    "Girl",
+    "Seven. If you’re calling about the lost property, the box by the office is emptied on Friday. Anything without a name goes to the charity shop."
+   ],
+   [
+    "Boy",
+    "Eight. I revised all the wrong things. I knew the dates, every single one. They didn’t ask for a date. They asked why."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. How did the girl feel about her part in the end?",
+    "options": [
+     "She enjoyed it.",
+     "She was disappointed.",
+     "She was frightened."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What is the speaker correcting?",
+    "options": [
+     "a time",
+     "a place for parents to park",
+     "the date"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What is the girl doing?",
+    "options": [
+     "advising her friend to be patient",
+     "complaining about Leo",
+     "offering to make the slides"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What does the boy like about his new school?",
+    "options": [
+     "He can start again.",
+     "It is small.",
+     "It is easy to find rooms."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. What is the girl’s reaction?",
+    "options": [
+     "surprise, then understanding",
+     "anger",
+     "jealousy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. What impressed the boy?",
+    "options": [
+     "the supporters",
+     "the result",
+     "the other team"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "7. What happens to things with no name?",
+    "options": [
+     "They are given away.",
+     "They stay in the box.",
+     "They are thrown away."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "8. What was the boy’s mistake?",
+    "options": [
+     "He learnt facts but not reasons.",
+     "He did not revise.",
+     "He forgot the dates."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "villain",
+    "the bad character in a story",
+    "I played the villain.",
+    "padouch"
+   ],
+   [
+    "dread",
+    "feel worried before something happens",
+    "I dread the lesson.",
+    "děsit se"
+   ],
+   [
+    "lost property",
+    "things people have left behind",
+    "Look in lost property.",
+    "ztráty a nálezy"
+   ]
+  ],
+  "ask": "Have you ever wanted to give something up?"
+ },
+ "b2s-l2-radio": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "B2 First for Schools",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b2 first for schools"
+  ],
+  "title": "Listening Part 2: school radio",
+  "description": "Complete the sentences with a word or a short phrase.",
+  "audio": "audio/b2s-l2-radio.mp3",
+  "before": "You will hear a student called Priya talking about running a school radio station.",
+  "speakers": [
+   "Priya"
+  ],
+  "lines": [
+   [
+    "Priya",
+    "Hi, I’m Priya, and I help to run our school radio. It started because a music teacher found two old microphones in a cupboard and didn’t want to throw them out."
+   ],
+   [
+    "Priya",
+    "We broadcast at lunchtime, three days a week. The studio is a grand name for what used to be a storeroom. We covered the walls with egg boxes to stop the echo."
+   ],
+   [
+    "Priya",
+    "I wanted to play music, obviously. But what people actually stop to listen to is the interviews, especially with the cook."
+   ],
+   [
+    "Priya",
+    "The hardest skill isn’t talking. It’s listening, because if you only think about your next question, you miss the best answer."
+   ],
+   [
+    "Priya",
+    "We’ve had disasters. Once a fire alarm test went out live, along with what I said about it."
+   ],
+   [
+    "Priya",
+    "What I’ve gained is confidence. I used to go red when a teacher asked me anything."
+   ],
+   [
+    "Priya",
+    "This year we won a small prize, and we spent it on headphones."
+   ],
+   [
+    "Priya",
+    "If you want to join, you don’t need a nice voice. You need to be reliable. An empty chair at five past twelve is the only thing we can’t fix."
+   ]
+  ],
+  "items": [
+   {
+    "q": "The idea began with two old ___",
+    "type": "text",
+    "answer": [
+     "microphones",
+     "mics"
+    ]
+   },
+   {
+    "q": "The studio used to be a ___",
+    "type": "text",
+    "answer": [
+     "storeroom",
+     "store room"
+    ]
+   },
+   {
+    "q": "They put ___ on the walls to stop the echo.",
+    "type": "text",
+    "answer": [
+     "egg boxes",
+     "egg cartons"
+    ]
+   },
+   {
+    "q": "Listeners are most interested in the ___",
+    "type": "text",
+    "answer": [
+     "interviews"
+    ]
+   },
+   {
+    "q": "Priya says the hardest skill is ___",
+    "type": "text",
+    "answer": [
+     "listening"
+    ]
+   },
+   {
+    "q": "Once a ___ test was heard on air.",
+    "type": "text",
+    "answer": [
+     "fire alarm"
+    ]
+   },
+   {
+    "q": "Priya has gained ___",
+    "type": "text",
+    "answer": [
+     "confidence"
+    ]
+   },
+   {
+    "q": "They spent the prize money on ___",
+    "type": "text",
+    "answer": [
+     "headphones"
+    ]
+   },
+   {
+    "q": "New members need to be ___",
+    "type": "text",
+    "answer": [
+     "reliable"
+    ]
+   }
+  ],
+  "words": [
+   [
+    "broadcast",
+    "send out on radio or TV",
+    "We broadcast at lunchtime.",
+    "vysílat"
+   ],
+   [
+    "storeroom",
+    "a room for keeping things",
+    "It was a storeroom.",
+    "sklad"
+   ],
+   [
+    "reliable",
+    "that you can trust to come",
+    "You need to be reliable.",
+    "spolehlivý"
+   ]
+  ],
+  "ask": "What would you broadcast on a school radio?"
+ },
+ "b2s-l3-jobs": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "B2 First for Schools",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b2 first for schools"
+  ],
+  "title": "Listening Part 3: first jobs",
+  "description": "Match each speaker with a sentence.",
+  "audio": "audio/b2s-l3-jobs.mp3",
+  "before": "You will hear five teenagers talking about their first weekend job. Read the eight sentences first. Three of them you will not need.",
+  "speakers": [
+   "Speaker"
+  ],
+  "lines": [
+   [
+    "Speaker",
+    "Speaker one. I work in a bakery. I thought the early start would be the worst thing, but what shocked me was how rude people can be before nine o’clock."
+   ],
+   [
+    "Speaker",
+    "Speaker two. I help at a riding stable. They don’t pay much. I get a free lesson on Sundays, though, and that’s worth far more to me than the money."
+   ],
+   [
+    "Speaker",
+    "Speaker three. I’m at a shoe shop. I was so shy that my voice used to disappear. Now I can talk to anyone, even my friends’ parents."
+   ],
+   [
+    "Speaker",
+    "Speaker four. I deliver papers. It’s boring, honestly. But I’m saving for a drum kit, and every Saturday I’m a bit nearer."
+   ],
+   [
+    "Speaker",
+    "Speaker five. I wash up in a café. I watched the chef for a few weeks, and now I want to cook for a living, which I’d never once thought about."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Speaker 1",
+    "options": [
+     "I was surprised by how customers behave.",
+     "I get something better than pay.",
+     "It has made me more confident.",
+     "I am working for something I want to buy.",
+     "It gave me an idea for my future.",
+     "It has made school harder.",
+     "I have made new friends.",
+     "I would like to leave."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Speaker 2",
+    "options": [
+     "I was surprised by how customers behave.",
+     "I get something better than pay.",
+     "It has made me more confident.",
+     "I am working for something I want to buy.",
+     "It gave me an idea for my future.",
+     "It has made school harder.",
+     "I have made new friends.",
+     "I would like to leave."
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Speaker 3",
+    "options": [
+     "I was surprised by how customers behave.",
+     "I get something better than pay.",
+     "It has made me more confident.",
+     "I am working for something I want to buy.",
+     "It gave me an idea for my future.",
+     "It has made school harder.",
+     "I have made new friends.",
+     "I would like to leave."
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Speaker 4",
+    "options": [
+     "I was surprised by how customers behave.",
+     "I get something better than pay.",
+     "It has made me more confident.",
+     "I am working for something I want to buy.",
+     "It gave me an idea for my future.",
+     "It has made school harder.",
+     "I have made new friends.",
+     "I would like to leave."
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Speaker 5",
+    "options": [
+     "I was surprised by how customers behave.",
+     "I get something better than pay.",
+     "It has made me more confident.",
+     "I am working for something I want to buy.",
+     "It gave me an idea for my future.",
+     "It has made school harder.",
+     "I have made new friends.",
+     "I would like to leave."
+    ],
+    "answer": 4
+   }
+  ],
+  "words": [
+   [
+    "rude",
+    "not polite",
+    "People can be rude.",
+    "nezdvořilý"
+   ],
+   [
+    "stable",
+    "a building for horses",
+    "I help at a stable.",
+    "stáj"
+   ],
+   [
+    "for a living",
+    "as a job",
+    "to cook for a living",
+    "na živobytí"
+   ]
+  ],
+  "ask": "What would be a good first job for you?"
+ },
+ "b2s-l4-author": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "B2 First for Schools",
+  "area": "other",
+  "tags": [
+   "listening",
+   "b2 first for schools"
+  ],
+  "title": "Listening Part 4: a young writer",
+  "description": "Listen to the interview and choose A, B or C.",
+  "audio": "audio/b2s-l4-author.mp3",
+  "before": "You will hear an interview with Jonah, who published a novel while still at school.",
+  "speakers": [
+   "Interviewer",
+   "Jonah"
+  ],
+  "lines": [
+   [
+    "Interviewer",
+    "Jonah, your first novel came out when you were seventeen. When did you start it?"
+   ],
+   [
+    "Jonah",
+    "At fourteen. Not as a book. I was drawing maps of an island in maths lessons, and at some point I needed to know who lived there."
+   ],
+   [
+    "Interviewer",
+    "Did you tell anyone?"
+   ],
+   [
+    "Jonah",
+    "Not for a year. I wasn’t afraid they’d laugh. I was afraid they’d be kind, and say lovely, and never read it."
+   ],
+   [
+    "Interviewer",
+    "Who did read it first?"
+   ],
+   [
+    "Jonah",
+    "My grandfather. He drove buses all his life. He said chapter three was boring, and he was right, so I trusted everything else he said."
+   ],
+   [
+    "Interviewer",
+    "Did school help?"
+   ],
+   [
+    "Jonah",
+    "My English teacher didn’t mark it, which was the best thing she could do. She just lent me books and asked what I thought."
+   ],
+   [
+    "Interviewer",
+    "How did you fit it in?"
+   ],
+   [
+    "Jonah",
+    "People imagine late nights. I wrote for twenty minutes on the bus, both ways. Small and often."
+   ],
+   [
+    "Interviewer",
+    "How did it feel to see it in a shop?"
+   ],
+   [
+    "Jonah",
+    "Strange. I wanted to take it back and change the ending."
+   ],
+   [
+    "Interviewer",
+    "Any advice?"
+   ],
+   [
+    "Jonah",
+    "Finish something bad. You can’t repair a book that doesn’t exist."
+   ]
+  ],
+  "items": [
+   {
+    "q": "How did the book begin?",
+    "options": [
+     "with drawings of an island",
+     "with a school task",
+     "with a dream"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did he keep it secret?",
+    "options": [
+     "He feared polite praise without real interest.",
+     "He feared being laughed at.",
+     "He wanted it to be a surprise."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did he trust his grandfather?",
+    "options": [
+     "He was honest about a weak part.",
+     "He knew a lot about books.",
+     "He liked every chapter."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did his teacher help?",
+    "options": [
+     "by lending books and discussing them",
+     "by correcting his chapters",
+     "by finding a publisher"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did he write?",
+    "options": [
+     "on the bus",
+     "late at night",
+     "in English lessons"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did he feel seeing the book in a shop?",
+    "options": [
+     "He wanted to improve it.",
+     "He was extremely proud.",
+     "He was afraid to look."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is his advice?",
+    "options": [
+     "Complete a first version, even a poor one.",
+     "Read more before writing.",
+     "Write only when you feel ready."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "publish",
+    "print and sell a book",
+    "He published a novel.",
+    "vydat"
+   ],
+   [
+    "kind",
+    "nice to other people",
+    "They would be kind.",
+    "hodný"
+   ],
+   [
+    "repair",
+    "make something better",
+    "You can’t repair it.",
+    "opravit"
+   ]
+  ],
+  "ask": "Would you show your writing to someone?"
  }
 };
 Object.assign(window.EXERCISES, ADD);

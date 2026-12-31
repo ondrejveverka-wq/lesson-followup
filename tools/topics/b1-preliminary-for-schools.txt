@@ -22,6 +22,12 @@ src: Cambridge English, Cambridge Dictionary, Cambridge Grammar
 There are 6 reading parts and 32 questions in 45 minutes. ~ Čtení má 6 částí a 32 otázek na 45 minut.
 Want more? The tasks for the adult exam work the same way: [[topic:b1-preliminary-exam-practice|B1 Preliminary exam practice]]. ~ Chceš víc? Úlohy pro dospělou verzi fungují stejně.
 
+## Listening, part by part || Poslech část po části
+| Part | What you do | Try it
+| **2** | six short conversations ~ šest krátkých rozhovorů | [[b1s-l2-short|Six conversations]]
+| **3** | complete notes ~ doplň poznámky | [[b1s-l3-club|The film club]]
+| **4** | an interview ~ rozhovor | [[b1s-l4-swim|The young swimmer]]
+In the exam you hear everything twice. Read the questions before the recording starts. ~ U zkoušky slyšíš všechno dvakrát. Otázky si přečti dřív, než nahrávka začne.
 ! I am agree. → I agree. ~ Agree je sloveso, bez am.
 ! I’m good in maths. → I’m good at maths. ~ Good at.
 ! He is the same age like me. → He is the same age as me. ~ The same … as.

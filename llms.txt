@@ -11,16 +11,16 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1450 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1466 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 213 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 398 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 541 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 242 exercises.
-- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 108 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 545 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 250 exercises.
+- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 112 exercises.
 - [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 317 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 286 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
@@ -33,7 +33,7 @@ Good to know:
 - [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 143 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 113 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 51 exercises.
-- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 46 exercises.
+- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 62 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 34 exercises.
@@ -111,12 +111,12 @@ Good to know:
 - [Word Drill exercises](https://lessonfollowup.com/practice/topic-word-drill.html): 25 exercises.
 - [Rankings: first, second, third exercises](https://lessonfollowup.com/practice/topic-rankings-first-second-third.html): 7 exercises.
 - [Christmas toast: say a few words exercises](https://lessonfollowup.com/practice/topic-christmas-toast-say-a-few-words.html): 9 exercises.
-- [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 18 exercises.
+- [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 19 exercises.
 - [Maturita: exam practice exercises](https://lessonfollowup.com/practice/topic-maturita-exam-practice.html): 11 exercises.
-- [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 11 exercises.
-- [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 9 exercises.
-- [B1 Preliminary for Schools exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-for-schools.html): 6 exercises.
-- [B2 First for Schools exercises](https://lessonfollowup.com/practice/topic-b2-first-for-schools.html): 7 exercises.
+- [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 15 exercises.
+- [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 13 exercises.
+- [B1 Preliminary for Schools exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-for-schools.html): 9 exercises.
+- [B2 First for Schools exercises](https://lessonfollowup.com/practice/topic-b2-first-for-schools.html): 11 exercises.
 - [Cooking: verbs and recipes exercises](https://lessonfollowup.com/practice/topic-cooking-verbs-and-recipes.html): 4 exercises.
 - [To, for, so that exercises](https://lessonfollowup.com/practice/topic-to-for-so-that.html): 10 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 4 exercises.
@@ -1361,6 +1361,10 @@ Good to know:
 - [Listening Part 2: a year off](https://lessonfollowup.com/practice/e/mat-l2-year-off.html): Listening, Maturita: exam practice. Are the sentences true or false?
 - [Listening Part 3: the library of things](https://lessonfollowup.com/practice/e/mat-l3-library.html): Listening, Maturita: exam practice. Answer with one, two or three words.
 - [Listening Part 4: four short recordings](https://lessonfollowup.com/practice/e/mat-l4-short.html): Listening, Maturita: exam practice. Choose A, B, C or D.
+- [Listening Part 2: six short recordings](https://lessonfollowup.com/practice/e/b1x-l2-short.html): Listening, B1 Preliminary: exam practice. Choose A, B or C for each one.
+- [Listening Part 2: six short recordings](https://lessonfollowup.com/practice/e/b1s-l2-short.html): Listening, B1 Preliminary for Schools. Choose A, B or C for each one.
+- [Listening Part 3: the film club](https://lessonfollowup.com/practice/e/b1s-l3-club.html): Listening, B1 Preliminary for Schools. Complete the notes with one word or a number.
+- [Listening Part 4: the young swimmer](https://lessonfollowup.com/practice/e/b1s-l4-swim.html): Listening, B1 Preliminary for Schools. An interview with a girl who swims for her town.
 - [Financial statements and key terms](https://lessonfollowup.com/practice/e/acc-reports-b1-quiz.html): Multiple choice, Accounting and finance. Choose the best word.
 - [Accounting terms: match the meaning](https://lessonfollowup.com/practice/e/acc-terms-b1-match.html): Matching, Accounting and finance. Match each term with its meaning.
 - [Accounting English: typical Czech mistakes](https://lessonfollowup.com/practice/e/acc-mistakes-b1-circle.html): Choose the right form, Accounting and finance. Tap the right form.
@@ -1605,6 +1609,14 @@ Good to know:
 - [Stuck on the motorway](https://lessonfollowup.com/practice/e/listen-storm-b2.html): Listening, Listening: everyday situations. A radio reporter talks to a driver who spent a night on the motorway.
 - [What did he really say?](https://lessonfollowup.com/practice/e/listen-gossip-b2.html): Listening, Listening: everyday situations. A message goes through three people in an office and comes out different.
 - [I wish we had never moved](https://lessonfollowup.com/practice/e/listen-village-b2.html): Listening, Listening: everyday situations. Two years ago Ivan and Lenka left the city for a small village.
+- [Listening Part 1: eight short recordings](https://lessonfollowup.com/practice/e/b2x-l1-short.html): Listening, B2 First: exam practice. Choose A, B or C for each recording.
+- [Listening Part 2: bees on the roof](https://lessonfollowup.com/practice/e/b2x-l2-bees.html): Listening, B2 First: exam practice. Complete the sentences with a word or a short phrase.
+- [Listening Part 3: why they moved](https://lessonfollowup.com/practice/e/b2x-l3-moving.html): Listening, B2 First: exam practice. Match each speaker with a sentence.
+- [Listening Part 4: the repair café](https://lessonfollowup.com/practice/e/b2x-l4-repair.html): Listening, B2 First: exam practice. Listen to the interview and choose A, B or C.
+- [Listening Part 1: eight short recordings](https://lessonfollowup.com/practice/e/b2s-l1-short.html): Listening, B2 First for Schools. Choose A, B or C for each recording.
+- [Listening Part 2: school radio](https://lessonfollowup.com/practice/e/b2s-l2-radio.html): Listening, B2 First for Schools. Complete the sentences with a word or a short phrase.
+- [Listening Part 3: first jobs](https://lessonfollowup.com/practice/e/b2s-l3-jobs.html): Listening, B2 First for Schools. Match each speaker with a sentence.
+- [Listening Part 4: a young writer](https://lessonfollowup.com/practice/e/b2s-l4-author.html): Listening, B2 First for Schools. Listen to the interview and choose A, B or C.
 - [Accounting concepts: choose the best answer](https://lessonfollowup.com/practice/e/acc-concepts-b2-quiz.html): Multiple choice, Accounting and finance. Choose the best word or phrase.
 - [Reporting and audit: fill the gap](https://lessonfollowup.com/practice/e/acc-reporting-b2-gap.html): Gap fill, Accounting and finance. Write one word.
 - [Advanced accounting terms: match the definition](https://lessonfollowup.com/practice/e/acc-terms-b2-match.html): Matching, Accounting and finance. Match each term with its meaning.
@@ -1724,6 +1736,10 @@ Good to know:
 - [Part 2: one word in each gap](https://lessonfollowup.com/practice/e/cae-open-cloze-dialogue.html): Conversation, C1 Advanced: exam practice. A radio interview with a night baker. Write one word in each gap. The words are small, but they hold the sentence together.
 - [Part 3: change the word](https://lessonfollowup.com/practice/e/cae-word-formation-dialogue.html): Conversation, C1 Advanced: exam practice. Two colleagues talk after a job interview. Change the word in capitals so that it fits the gap.
 - [The night the painting vanished](https://lessonfollowup.com/practice/e/listen-museum-c1.html): Listening, Listening: everyday situations. A museum guide tells a story about a missing painting. The story is made up.
+- [Listening Part 1: three short conversations](https://lessonfollowup.com/practice/e/cae-l1-extracts.html): Listening, C1 Advanced: exam practice. Two questions for each conversation. Choose A, B or C.
+- [Listening Part 2: counting stars](https://lessonfollowup.com/practice/e/cae-l2-night.html): Listening, C1 Advanced: exam practice. Complete the sentences with a word or a short phrase.
+- [Listening Part 3: two years of translating](https://lessonfollowup.com/practice/e/cae-l3-bread.html): Listening, C1 Advanced: exam practice. Listen to the interview and choose A, B, C or D.
+- [Listening Part 4: five people who changed something](https://lessonfollowup.com/practice/e/cae-l4-changes.html): Listening, C1 Advanced: exam practice. Two tasks: match each speaker with a reason and with a result.
 
 ## Blog
 - [Blog index](https://lessonfollowup.com/blog/index.html): short answers to English questions, each with a free exercise.
