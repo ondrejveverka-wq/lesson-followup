@@ -16,10 +16,11 @@ async function get(env, path, params) {
   const gap = Number(env.GOATCOUNTER_GAP_MS ?? 300); /* the API allows 4 requests a second */
   for (let i = 0; ; i++) {
     await sleep(gap);
-    const r = await fetch(url, { headers: { Authorization: "Bearer " + env.GOATCOUNTER_TOKEN, "Content-Type": "application/json" } });
+    const r = await fetch(url, { headers: { Authorization: "Bearer " + String(env.GOATCOUNTER_TOKEN).trim(), "Content-Type": "application/json" } });
     if (r.ok) return r.json();
     if (r.status === 429 && i < 3) { await sleep(1200); continue; }
-    throw Object.assign(new Error("GoatCounter answered " + r.status), { status: r.status });
+    const said = (await r.text().catch(() => "")).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 120);
+    throw Object.assign(new Error("GoatCounter answered " + r.status + " for " + path + (said ? ": " + said : "")), { status: r.status });
   }
 }
 
@@ -62,8 +63,10 @@ async function read(env, today) {
     const prev = days.map((d) => shift(d, -n));
     const whole = prev[0] >= SINCE; /* no comparison with days before counting started */
     const q = { start: (days[0] < SINCE ? SINCE : days[0]) + "T00:00:00Z", end };
-    const refs = await get(env, "stats/toprefs", { ...q, limit: "8" });
-    const sizes = await get(env, "stats/sizes", q);
+    /* the two small lists must never take the whole page down */
+    const extra = (path, params) => get(env, path, params).catch((e) => { console.log("visits", e.message); return {}; });
+    const refs = await extra("stats/toprefs", { ...q, limit: "8" });
+    const sizes = await extra("stats/sizes", q);
     const small = (r) => (r.stats || []).map((s) => ({ name: s.name || "", n: s.count || 0 }));
     const total = (a) => a.reduce((x, y) => x + y, 0);
     return {
@@ -86,6 +89,6 @@ export async function visits(env) {
     return [200, data];
   } catch (e) {
     console.log("visits failed", e.message);
-    return [502, { error: e.status === 401 || e.status === 403 ? "The stats key was not accepted. Make a new one with Read statistics ticked." : "The visit counter did not answer. Try again in a minute." }];
+    return [502, { error: e.status === 401 || e.status === 403 ? "The stats key was not accepted. Make a new one with Read statistics ticked." : "The visit counter did not answer. Try again in a minute. (" + e.message + ")" }];
   }
 }
