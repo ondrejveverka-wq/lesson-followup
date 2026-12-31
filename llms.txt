@@ -11,26 +11,26 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1735 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1740 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
-- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 223 exercises.
+- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 227 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 454 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 688 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 689 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 273 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 149 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 375 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 334 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 376 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 336 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
 - [Sorting exercises](https://lessonfollowup.com/practice/type-sorting.html): 55 exercises.
-- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 111 exercises.
+- [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 112 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 200 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 201 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 148 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 85 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 67 exercises.
@@ -42,7 +42,7 @@ Good to know:
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 11 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 11 exercises.
 - [Make or do exercises](https://lessonfollowup.com/practice/topic-make-or-do.html): 10 exercises.
-- [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 18 exercises.
+- [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 9 exercises.
 - [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 13 exercises.
 - [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 25 exercises.
 - [Questions exercises](https://lessonfollowup.com/practice/topic-questions.html): 8 exercises.
@@ -57,7 +57,7 @@ Good to know:
 - [Past perfect exercises](https://lessonfollowup.com/practice/topic-past-perfect.html): 9 exercises.
 - [Planet Earth, You Are a Crew exercises](https://lessonfollowup.com/practice/topic-planet-earth-you-are-a-crew.html): 4 exercises.
 - [Comparatives and superlatives exercises](https://lessonfollowup.com/practice/topic-comparatives-and-superlatives.html): 14 exercises.
-- [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 17 exercises.
+- [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 14 exercises.
 - [City vs Countryside exercises](https://lessonfollowup.com/practice/topic-city-vs-countryside.html): 5 exercises.
 - [The Great Classroom Debate exercises](https://lessonfollowup.com/practice/topic-the-great-classroom-debate.html): 20 exercises.
 - [The Animal Clock exercises](https://lessonfollowup.com/practice/topic-the-animal-clock.html): 11 exercises.
@@ -95,17 +95,17 @@ Good to know:
 - [Have and have got exercises](https://lessonfollowup.com/practice/topic-have-and-have-got.html): 10 exercises.
 - [Have something done exercises](https://lessonfollowup.com/practice/topic-have-something-done.html): 10 exercises.
 - [Used to exercises](https://lessonfollowup.com/practice/topic-used-to.html): 11 exercises.
-- [Mixed conditionals exercises](https://lessonfollowup.com/practice/topic-mixed-conditionals.html): 6 exercises.
+- [Mixed conditionals exercises](https://lessonfollowup.com/practice/topic-mixed-conditionals.html): 11 exercises.
 - [Clothes exercises](https://lessonfollowup.com/practice/topic-clothes.html): 10 exercises.
 - [Collocations exercises](https://lessonfollowup.com/practice/topic-collocations.html): 10 exercises.
 - [Speaking prompts exercises](https://lessonfollowup.com/practice/topic-speaking-prompts.html): 7 exercises.
 - [Say, tell, speak, talk exercises](https://lessonfollowup.com/practice/topic-say-tell-speak-talk.html): 10 exercises.
 - [False friends exercises](https://lessonfollowup.com/practice/topic-false-friends.html): 10 exercises.
 - [Inversion and cleft sentences exercises](https://lessonfollowup.com/practice/topic-inversion-and-cleft-sentences.html): 11 exercises.
-- [Advanced conditionals exercises](https://lessonfollowup.com/practice/topic-advanced-conditionals.html): 6 exercises.
+- [Advanced conditionals exercises](https://lessonfollowup.com/practice/topic-advanced-conditionals.html): 10 exercises.
 - [Concession and contrast exercises](https://lessonfollowup.com/practice/topic-concession-and-contrast.html): 10 exercises.
 - [Ellipsis and substitution exercises](https://lessonfollowup.com/practice/topic-ellipsis-and-substitution.html): 10 exercises.
-- [Hedging and impersonal passives exercises](https://lessonfollowup.com/practice/topic-hedging-and-impersonal-passives.html): 7 exercises.
+- [Hedging and impersonal passives exercises](https://lessonfollowup.com/practice/topic-hedging-and-impersonal-passives.html): 10 exercises.
 - [Business English exercises](https://lessonfollowup.com/practice/topic-business-english.html): 21 exercises.
 - [Listening: true stories exercises](https://lessonfollowup.com/practice/topic-listening-true-stories.html): 8 exercises.
 - [Word Drill exercises](https://lessonfollowup.com/practice/topic-word-drill.html): 25 exercises.
@@ -131,7 +131,7 @@ Good to know:
 - [Does she drive trucks? exercises](https://lessonfollowup.com/practice/topic-does-she-drive-trucks.html): 7 exercises.
 - [Solve it by phone exercises](https://lessonfollowup.com/practice/topic-solve-it-by-phone.html): 5 exercises.
 - [How often? (late, delayed, cancelled) exercises](https://lessonfollowup.com/practice/topic-how-often-late-delayed-cancelled.html): 8 exercises.
-- [How often? exercises](https://lessonfollowup.com/practice/topic-how-often.html): 6 exercises.
+- [How often? exercises](https://lessonfollowup.com/practice/topic-how-often.html): 10 exercises.
 - [What's happening now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-now.html): 4 exercises.
 - [Is the truck ready? exercises](https://lessonfollowup.com/practice/topic-is-the-truck-ready.html): 8 exercises.
 - [What's happening right now? exercises](https://lessonfollowup.com/practice/topic-what-s-happening-right-now.html): 13 exercises.
@@ -154,7 +154,7 @@ Good to know:
 - [Quite, pretty, rather, fairly exercises](https://lessonfollowup.com/practice/topic-quite-pretty-rather-fairly.html): 10 exercises.
 - [Worth doing, afraid to do exercises](https://lessonfollowup.com/practice/topic-worth-doing-afraid-to-do.html): 10 exercises.
 - [Irregular verbs exercises](https://lessonfollowup.com/practice/topic-irregular-verbs.html): 10 exercises.
-- [Be used to, get used to exercises](https://lessonfollowup.com/practice/topic-be-used-to-get-used-to.html): 9 exercises.
+- [Be used to, get used to exercises](https://lessonfollowup.com/practice/topic-be-used-to-get-used-to.html): 10 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 10 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 10 exercises.
 - [Must be, might be, can't be exercises](https://lessonfollowup.com/practice/topic-must-be-might-be-can-t-be.html): 10 exercises.
@@ -442,6 +442,10 @@ Good to know:
 - [Where is it?](https://lessonfollowup.com/practice/e/room-things-quiz.html): Multiple choice, Rooms, things and furniture. Choose the right word.
 - [My home](https://lessonfollowup.com/practice/e/room-home-order.html): Word order, Rooms, things and furniture. Put the words in the right order.
 - [Which part?](https://lessonfollowup.com/practice/e/body-parts-quiz.html): Multiple choice, Body Parts & Injuries. Choose the right word.
+- [Always or never?](https://lessonfollowup.com/practice/e/howoften-adverb-circle.html): Choose the right form, How often?. Tap the right words.
+- [Once, twice](https://lessonfollowup.com/practice/e/howoften-times-quiz.html): Multiple choice, How often?. Choose the right words.
+- [My week](https://lessonfollowup.com/practice/e/howoften-order.html): Word order, How often?. Put the words in the right order.
+- [One word](https://lessonfollowup.com/practice/e/howoften-gap.html): Gap fill, How often?. Write the missing word.
 - [Read the clock](https://lessonfollowup.com/practice/e/clock-read-quiz.html): Multiple choice, Telling the time. Choose the right clock time or the right words.
 - [Days of the week](https://lessonfollowup.com/practice/e/days-week-quiz.html): Multiple choice, Days, months and dates. Choose the right day or word.
 - [Clothes for a trip and a rainy day](https://lessonfollowup.com/practice/e/clothes-rain-quiz.html): Multiple choice, Clothes. Choose the right English word.
@@ -1543,6 +1547,7 @@ Good to know:
 - [Tidy up](https://lessonfollowup.com/practice/e/pvup-home-circle.html): Choose the right form, Phrasal verbs: up, down. Tap the right words.
 - [Away or back](https://lessonfollowup.com/practice/e/pvaway-things-gap.html): Gap fill, Phrasal verbs: away, back. Write away or back.
 - [Answering people](https://lessonfollowup.com/practice/e/pvaway-reply-order.html): Word order, Phrasal verbs: away, back. Put the words in the right order.
+- [Getting used to it](https://lessonfollowup.com/practice/e/beused-fix-gap.html): Gap fill, Be used to, get used to. Write the verb in brackets in the right form.
 - [Reading Part 1: notices and messages (1)](https://lessonfollowup.com/practice/e/b1x-r1-notices-1.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 1: notices and messages (2)](https://lessonfollowup.com/practice/e/b1x-r1-notices-2.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 5: a garden on the roof](https://lessonfollowup.com/practice/e/b1x-r5-garden.html): Multiple choice, B1 Preliminary: exam practice. The sentences go in text order. Choose the word that fits each gap.

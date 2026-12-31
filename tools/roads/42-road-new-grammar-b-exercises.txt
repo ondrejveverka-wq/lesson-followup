@@ -352,3 +352,33 @@ Don’t answer back to your mother. | Neodmlouvej mamince. | answer back = reply
 She walked away without a word. | Beze slova odešla. | walk away = leave. | walk away = odejít.
 Can I have my pen back? | Můžeš mi vrátit propisku? | have something back. | have back = dostat zpátky.
 They moved away last year. | Loni se odstěhovali. | move away = go to live elsewhere. | move away = odstěhovat se.
+# howoften-adverb-circle | circle | A1 | How often? | Always or never? | Always, nebo never? | Tap the right words.
+I {always brush/brush always} my teeth at night. | Večer si vždycky čistím zuby. | always before the verb. | always před slovesem.
+She is {never late/late never}. | Nikdy nechodí pozdě. | after is: be + never. | po is: be + never.
+We {often play/play often} cards. | Často hrajeme karty. | often before the verb. | often před slovesem.
+He {sometimes forgets/forgets sometimes} his key. | Občas zapomene klíč. | sometimes before the verb. | sometimes před slovesem.
+I am {usually/usual} at home on Sunday. | V neděli bývám doma. | usually, the adverb. | usually je příslovce.
+# howoften-times-quiz | quiz | A1 | How often? | Once, twice | Jednou, dvakrát | Choose the right words.
+Monday and Friday: I swim ___ a week. | twice | two | second | V pondělí a v pátek: plavu dvakrát týdně. | two times = twice. | two times = twice.
+Only in July: we go to the sea ___ a year. | once | one | first | Jen v červenci: k moři jezdíme jednou za rok. | one time = once. | one time = once.
+Morning, noon and evening: she eats ___ a day. | three times | third | three time | Ráno, v poledne a večer: jí třikrát denně. | three times. | three times.
+Every Saturday means once ___ week. | a | the | in | Každou sobotu znamená jednou týdně. | once a week. | once a week.
+“___ do you read?” “Every evening.” | How often | How many | How long often | Jak často čteš? Každý večer. | How often asks about frequency. | How often se ptá, jak často.
+# howoften-order | order | A1 | How often? | My week | Můj týden | Put the words in the right order.
+How often do you cook? | Jak často vaříš? | How often + do + subject. | How often + do + podmět.
+I visit my grandma every Sunday. | Babičku navštěvuju každou neděli. | every + day. | every + den.
+My dad never drinks tea. | Táta nikdy nepije čaj. | never before the verb. | never před slovesem.
+We have English twice a week. | Angličtinu máme dvakrát týdně. | twice a week at the end. | twice a week na konci.
+The bus usually comes at seven. | Autobus obvykle přijíždí v sedm. | usually before comes. | usually před comes.
+# howoften-gap | gap | A1 | How often? | One word | Jedno slovo | Write the missing word.
+I go running three ___ a week. | times | Chodím běhat třikrát týdně. | three times. | three times.
+She phones her mum ___ day. | every; each | Mamince volá každý den. | every day. | every day.
+We never work ___ Sunday. | on | V neděli nikdy nepracujeme. | on + day. | on + den.
+How ___ do you wash your car? | often | Jak často myješ auto? | How often…? | How often…?
+He gets up early once ___ month. | a | Jednou za měsíc vstává brzy. | once a month. | once a month.
+# beused-fix-gap | gap | B1 | Be used to, get used to | Getting used to it | Zvykáme si | Write the verb in brackets in the right form.
+I’m not used to ___ so early. (get up) | getting up | Nejsem zvyklý vstávat tak brzy. | used to + -ing. | used to + -ing.
+She soon got used to ___ on the left. (drive) | driving | Brzy si zvykla jezdit vlevo. | get used to + -ing. | get used to + -ing.
+He used to ___ a lot, but he stopped. (smoke) | smoke | Dřív hodně kouřil, ale přestal. | used to + verb: a past habit. | used to + sloveso: dřívější zvyk.
+Are you used to ___ alone? (live) | living | Jsi zvyklý žít sám? | used to + -ing. | used to + -ing.
+We didn’t use to ___ a car. (have) | have | Dřív jsme auto neměli. | after didn’t use to: verb. | po didn’t use to: sloveso.
