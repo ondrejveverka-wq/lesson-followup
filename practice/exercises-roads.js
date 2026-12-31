@@ -21804,6 +21804,678 @@ const ADD = {
    }
   ]
  },
+ "pcs-state-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Present continuous",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "present continuous"
+  ],
+  "title": "An action, or just true?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I {don’t understand|’m not understanding} this question."
+   },
+   {
+    "text": "Wait, please. I {’m looking|look} for my keys."
+   },
+   {
+    "text": "Whose is this umbrella? It {belongs|is belonging} to Mrs Novak."
+   },
+   {
+    "text": "What {are you thinking|do you think} about? You’re so quiet."
+   },
+   {
+    "text": "What {do you think|are you thinking} of my new haircut?"
+   },
+   {
+    "text": "I {want|’m wanting} something cold to drink."
+   },
+   {
+    "text": "What {does this word mean|is this word meaning}?"
+   },
+   {
+    "text": "Mmm, this soup {tastes|is tasting} great."
+   }
+  ]
+ },
+ "pcs-being-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Present continuous",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "present continuous"
+  ],
+  "title": "Is, or is being?",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "Why ___ so silly today? Stop it!",
+    "options": [
+     "are you being",
+     "are you",
+     "do you be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My grandma ___ 80 years old.",
+    "options": [
+     "is",
+     "is being",
+     "is been"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom usually shouts, but today he ___ very quiet.",
+    "options": [
+     "is being",
+     "is been",
+     "be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I can’t come to work. I ___ ill.",
+    "options": [
+     "am",
+     "am being",
+     "do be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Be careful with the baby! — Don’t worry, I ___ careful.",
+    "options": [
+     "’m being",
+     "’m been",
+     "be"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ you tired?",
+    "options": [
+     "Are",
+     "Are you being",
+     "Do"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The children ___ so good today. They’re usually very loud.",
+    "options": [
+     "are being",
+     "are been",
+     "be"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ppx-time-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Present perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "present perfect"
+  ],
+  "title": "Until now: today, so far, the first time",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "This is the first time I ___ sushi.",
+    "options": [
+     "have eaten",
+     "eat",
+     "have eat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ any coffee today. I need one!",
+    "options": [
+     "haven’t had",
+     "didn’t have had",
+     "don’t have had"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "That’s the third time he ___ this week.",
+    "options": [
+     "has called",
+     "calls",
+     "have called"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many pages have you read ___?",
+    "options": [
+     "so far",
+     "last night",
+     "yesterday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s the best film I ___.",
+    "options": [
+     "have ever seen",
+     "ever see",
+     "am ever seeing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We ___ in this house all our lives.",
+    "options": [
+     "have lived",
+     "have lived for",
+     "live since"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It ___ every day since we arrived.",
+    "options": [
+     "has rained",
+     "rains",
+     "is raining"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I haven’t seen my cousin ___ ten years.",
+    "options": [
+     "for",
+     "since",
+     "ago"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ppx-since-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Present perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "present perfect"
+  ],
+  "title": "Say it another way: for, since, ago",
+  "description": "Write one new sentence. Begin with the words in brackets.",
+  "instructions": "Write one new sentence. Begin with the words in brackets.",
+  "items": [
+   {
+    "prompt": "We met in 2020. (We have known …)",
+    "answer": [
+     "We have known each other since 2020."
+    ]
+   },
+   {
+    "prompt": "I last saw him two years ago. (I haven’t …)",
+    "answer": [
+     "I haven’t seen him for two years.",
+     "I haven't seen him for two years.",
+     "I haven’t seen him in two years.",
+     "I haven't seen him in two years."
+    ]
+   },
+   {
+    "prompt": "She started this job in May. (She has had …)",
+    "answer": [
+     "She has had this job since May."
+    ]
+   },
+   {
+    "prompt": "He has never flown before. (It’s the first time …)",
+    "answer": [
+     "It’s the first time he has flown.",
+     "It's the first time he has flown.",
+     "It’s the first time he’s flown.",
+     "It's the first time he's flown.",
+     "It’s the first time he has ever flown.",
+     "It's the first time he has ever flown.",
+     "It’s the first time he’s ever flown.",
+     "It's the first time he's ever flown."
+    ]
+   },
+   {
+    "prompt": "I haven’t eaten meat for a year. (It’s a year …)",
+    "answer": [
+     "It’s a year since I ate meat.",
+     "It's a year since I ate meat.",
+     "It’s a year since I last ate meat.",
+     "It's a year since I last ate meat."
+    ]
+   }
+  ]
+ },
+ "fut-was-going-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Future forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "future forms"
+  ],
+  "title": "Plans that changed",
+  "description": "Write was or were going to with the verb. For example: was going to call.",
+  "instructions": "Write was or were going to with the verb. For example: was going to call.",
+  "items": [
+   {
+    "text": "I ___ (cook), but there was no food at home.",
+    "answer": [
+     "was going to cook"
+    ]
+   },
+   {
+    "text": "We ___ (go) by car, but it didn’t start.",
+    "answer": [
+     "were going to go"
+    ]
+   },
+   {
+    "text": "She ___ (study) medicine, but then she changed her mind.",
+    "answer": [
+     "was going to study"
+    ]
+   },
+   {
+    "text": "Sorry, ___ (you / say) something?",
+    "answer": [
+     "were you going to say"
+    ]
+   },
+   {
+    "text": "I ___ (not / tell) you, but Eva said I should.",
+    "answer": [
+     "wasn’t going to tell",
+     "wasn't going to tell",
+     "was not going to tell"
+    ]
+   },
+   {
+    "text": "I thought it ___ (rain), so I took my coat. It was sunny all day!",
+    "answer": [
+     "was going to rain"
+    ]
+   }
+  ]
+ },
+ "fut-shall-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Future forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "future forms"
+  ],
+  "title": "Will, shall or the present?",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "That bag looks heavy. ___ I carry it for you?",
+    "options": [
+     "Shall",
+     "Will",
+     "Do"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s late. ___ we take a taxi?",
+    "options": [
+     "Shall",
+     "Will",
+     "Are"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What ___ I say to him? I have no idea.",
+    "options": [
+     "shall",
+     "am",
+     "do"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I hope you ___ better soon.",
+    "options": [
+     "feel",
+     "will to feel",
+     "are feel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t call Jana now. She ___ asleep.",
+    "options": [
+     "’ll be",
+     "shall be",
+     "will"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ the bus will be on time.",
+    "options": [
+     "don’t think",
+     "think not",
+     "not think"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They ___ win. They’re not good enough.",
+    "options": [
+     "probably won’t",
+     "won’t to",
+     "will not to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He ___ be angry when he sees this.",
+    "options": [
+     "will",
+     "shall",
+     "is"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "fut-when-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Future forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "future forms"
+  ],
+  "title": "When, if, until",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "I’ll call you when I {get|will get} home."
+   },
+   {
+    "text": "Wait here until I {come|will come} back."
+   },
+   {
+    "text": "You can watch TV when you {’ve finished|will finish} your homework."
+   },
+   {
+    "text": "{If|When} it rains tomorrow, we’ll stay at home."
+   },
+   {
+    "text": "{When|If} I wake up tomorrow, I’ll make breakfast."
+   },
+   {
+    "text": "We’ll leave as soon as Petr {arrives|will arrive}."
+   },
+   {
+    "text": "When I {see|’ve seen} her, I’ll say hello from you."
+   },
+   {
+    "text": "What will you do while I {’m|’ll be} away?"
+   }
+  ]
+ },
+ "mod-neednt-circle": {
+  "type": "circle",
+  "level": "B1",
+  "pack": "Modal verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "modal verbs"
+  ],
+  "title": "Mustn’t or needn’t?",
+  "description": "Tap the right words.",
+  "instructions": "Tap the right words.",
+  "items": [
+   {
+    "text": "You {needn’t|mustn’t} hurry. We have an hour."
+   },
+   {
+    "text": "You {mustn’t|needn’t} touch that. It’s very hot!"
+   },
+   {
+    "text": "You don’t need {to bring|bring} anything."
+   },
+   {
+    "text": "She needn’t {come|to come} if she’s tired."
+   },
+   {
+    "text": "{Do I need|Need I to} to pay now?"
+   },
+   {
+    "text": "You {mustn’t|don’t need to} drive after a beer."
+   },
+   {
+    "text": "We {don’t need to|mustn’t} buy bread. There’s enough at home."
+   }
+  ]
+ },
+ "mod-neednt-have-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Modal verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "modal verbs"
+  ],
+  "title": "Did they do it?",
+  "description": "What does the sentence tell you?",
+  "instructions": "What does the sentence tell you?",
+  "items": [
+   {
+    "q": "I needn’t have bought milk.",
+    "options": [
+     "I bought milk, but it wasn’t necessary.",
+     "I didn’t buy any milk.",
+     "I must buy milk later."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We didn’t need to wait, so we went straight in.",
+    "options": [
+     "We didn’t wait.",
+     "We waited for nothing.",
+     "We weren’t allowed to wait."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You needn’t have worried.",
+    "options": [
+     "You worried, but everything was fine.",
+     "You didn’t worry.",
+     "You must not worry."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She didn’t need to work that summer.",
+    "options": [
+     "It wasn’t necessary. We don’t know if she worked.",
+     "She worked, and it was a mistake.",
+     "She was not allowed to work."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He needn’t have got up at five.",
+    "options": [
+     "He got up at five.",
+     "He slept until nine.",
+     "He has to get up at five."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You needn’t come tomorrow.",
+    "options": [
+     "It isn’t necessary to come.",
+     "Don’t come! It’s not allowed.",
+     "You came, but for nothing."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "pas-be-been-circle": {
+  "type": "circle",
+  "level": "B2",
+  "pack": "Passive voice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "passive voice"
+  ],
+  "title": "Be, been or being?",
+  "description": "Tap the right word.",
+  "instructions": "Tap the right word.",
+  "items": [
+   {
+    "text": "The match has {been|being} cancelled."
+   },
+   {
+    "text": "You can’t use the lift. It’s {being|been} repaired."
+   },
+   {
+    "text": "This letter must {be|been} sent today."
+   },
+   {
+    "text": "We waited outside while our room was {being|been} cleaned."
+   },
+   {
+    "text": "The keys might have {been|be} stolen."
+   },
+   {
+    "text": "A new school is going to {be|being} built here."
+   },
+   {
+    "text": "Has the winner {been|being} announced yet?"
+   },
+   {
+    "text": "I don’t want to {be|been} woken up before ten."
+   }
+  ]
+ },
+ "pas-two-objects-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Passive voice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "passive voice"
+  ],
+  "title": "I was given, being told, got hurt",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "My sister ___ a job in Vienna last week.",
+    "options": [
+     "was offered",
+     "offered",
+     "was offering"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We ___ three different rooms, and we took the last one.",
+    "options": [
+     "were shown",
+     "showed",
+     "were showing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This ring was given ___ by my grandmother.",
+    "options": [
+     "to me",
+     "me",
+     "for me"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I hate ___ what to do.",
+    "options": [
+     "being told",
+     "telling",
+     "been told"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There was an accident, but luckily nobody ___ hurt.",
+    "options": [
+     "got",
+     "has",
+     "did"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where ___ born?",
+    "options": [
+     "were you",
+     "are you",
+     "did you"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He left the party without ___.",
+    "options": [
+     "being seen",
+     "been seen",
+     "be seen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much ___ paid for this job?",
+    "options": [
+     "are you",
+     "do you",
+     "have you"
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "dip-soften-quiz": {
   "type": "quiz",
   "level": "C1",

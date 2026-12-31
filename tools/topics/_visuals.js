@@ -35,4 +35,4 @@ function addVisuals(name, html) {
   return html;
 }
 const count = (html) => (html.match(/<svg viewBox="0 0 340/g) || []).length + (html.match(/img\/u\/[a-z-]+\.webp"/g) || []).length;
-module.exports = { ALL, addVisuals, bad, count };
+module.exports = { ALL, addVisuals, bad, count, kit };

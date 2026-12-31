@@ -2548,6 +2548,85 @@ amb-fix-write|1|British: in a street.|Britsky in a street.
 amb-fix-write|2|British: double l, travelled.|Britsky dvě l: travelled.
 amb-fix-write|3|British: at the weekend.|Britsky at the weekend.
 amb-fix-write|4|British: got.|Britsky got.
+pcs-state-circle|0|Understand is not an action: no -ing.|Understand není děj: bez -ing.
+pcs-state-circle|1|Look for is an action and it is happening now.|Look for je děj a děje se teď.
+pcs-state-circle|2|Belong is just true: no -ing.|Belong je stav: bez -ing.
+pcs-state-circle|3|You are busy with it in your head now: -ing is right.|Teď tím máš plnou hlavu: -ing je správně.
+pcs-state-circle|4|You ask for an opinion: simple.|Ptáš se na názor: prostý čas.
+pcs-state-circle|5|Want has no -ing, even when you mean now.|Want je bez -ing, i když myslíš teď.
+pcs-state-circle|6|Mean is not an action: do or does in the question.|Mean není děj: v otázce do nebo does.
+pcs-state-circle|7|Taste says how something is: simple.|Taste říká, jaké něco je: prostý čas.
+pcs-being-quiz|0|It is behaviour, today only.|Je to chování, jen dneska.
+pcs-being-quiz|1|Age is not behaviour: no being.|Věk není chování: bez being.
+pcs-being-quiz|2|He is behaving in a different way today.|Dneska se chová jinak než obvykle.
+pcs-being-quiz|3|You don’t choose to be ill: no being.|Nemoc si nevybíráš: bez being.
+pcs-being-quiz|4|He is acting carefully right now.|Právě teď se chová opatrně.
+pcs-being-quiz|5|Tired is not behaviour: are you tired.|Unavený není chování: are you tired.
+pcs-being-quiz|6|Good behaviour today, not always.|Dneska se chovají hezky, vždycky ne.
+ppx-time-quiz|0|After “this is the first time”: have + third form.|Po this is the first time: have + třetí tvar.
+ppx-time-quiz|1|Today is not over: haven’t had.|Dnešek neskončil: haven’t had.
+ppx-time-quiz|2|“The third time” counts until now: has called.|Počítáš až do teď: has called.
+ppx-time-quiz|3|Have read needs a time that goes on until now.|Have read potřebuje čas, který trvá až do teď.
+ppx-time-quiz|4|The best … until now: have ever seen.|Nejlepší až do teď: have ever seen.
+ppx-time-quiz|5|Before all there is no for.|Před all není for.
+ppx-time-quiz|6|From that day until now: has rained.|Od toho dne až do teď: has rained.
+ppx-time-quiz|7|Ten years is how long: for.|Deset let je délka: for.
+ppx-since-write|0|2020 is the starting point: since.|Rok 2020 je začátek: since.
+ppx-since-write|1|Two years is how long: for (or in after a negative).|Dva roky je délka: for (po záporu i in).
+ppx-since-write|2|May is the starting point: since.|Květen je začátek: since.
+ppx-since-write|3|After “it’s the first time”: has flown.|Po it’s the first time: has flown.
+ppx-since-write|4|It’s … since + past simple.|It’s … since + minulý čas prostý.
+fut-was-going-gap|0|I + was going to + verb.|I + was going to + sloveso.
+fut-was-going-gap|1|We + were going to + verb.|We + were going to + sloveso.
+fut-was-going-gap|2|It was her plan, but it didn’t happen.|Byl to její plán, ale nestalo se to.
+fut-was-going-gap|3|In a question were goes first: were you going to say.|V otázce je were první: were you going to say.
+fut-was-going-gap|4|The negative is wasn’t going to.|Zápor je wasn’t going to.
+fut-was-going-gap|5|It works for things too: it was going to rain.|Jde to i o věcech: it was going to rain.
+fut-shall-quiz|0|You offer help: Shall I…?|Nabízíš pomoc: Shall I…?
+fut-shall-quiz|1|A suggestion: Shall we…?|Návrh: Shall we…?
+fut-shall-quiz|2|You ask for advice: What shall I…?|Prosíš o radu: What shall I…?
+fut-shall-quiz|3|After I hope usually the present.|Po I hope obvykle přítomný čas.
+fut-shall-quiz|4|Will can be a guess about now.|Will může být odhad o přítomnosti.
+fut-shall-quiz|5|The “no” goes to think: I don’t think … will.|Zápor je u think: I don’t think … will.
+fut-shall-quiz|6|Probably goes before won’t.|Probably stojí před won’t.
+fut-shall-quiz|7|With he, she, they the future is will, not shall.|S he, she, they je v budoucnosti will, ne shall.
+fut-when-circle|0|After when there is no will.|Po when není will.
+fut-when-circle|1|After until there is no will.|Po until není will.
+fut-when-circle|2|The homework is finished first: have + third form.|Úkoly budou hotové dřív: have + třetí tvar.
+fut-when-circle|3|Maybe it will rain, maybe not: if.|Možná bude, možná ne: if.
+fut-when-circle|4|You will wake up for sure: when.|Určitě se vzbudíš: when.
+fut-when-circle|5|After as soon as there is no will.|Po as soon as není will.
+fut-when-circle|6|The two things happen together: present simple.|Obě věci se stanou zároveň: přítomný čas prostý.
+fut-when-circle|7|After while there is no will.|Po while není will.
+mod-neednt-circle|0|It isn’t necessary: needn’t.|Není to nutné: needn’t.
+mod-neednt-circle|1|Don’t do it: mustn’t.|Nedělej to: mustn’t.
+mod-neednt-circle|2|After don’t need there is to.|Po don’t need je to.
+mod-neednt-circle|3|After needn’t there is no to.|Po needn’t není to.
+mod-neednt-circle|4|The question with need to has do.|Otázka s need to má do.
+mod-neednt-circle|5|It is not allowed: mustn’t.|Je to zakázané: mustn’t.
+mod-neednt-circle|6|It isn’t necessary: don’t need to.|Není to nutné: don’t need to.
+mod-neednt-have-quiz|0|Needn’t have + third form: I did it, for nothing.|Needn’t have + třetí tvar: udělal jsem to zbytečně.
+mod-neednt-have-quiz|1|“So we went straight in” tells you that they didn’t wait.|„Tak jsme šli rovnou dovnitř“ říká, že nečekali.
+mod-neednt-have-quiz|2|Needn’t have: it happened, but there was no reason.|Needn’t have: stalo se to, ale nebyl důvod.
+mod-neednt-have-quiz|3|Didn’t need to says only that it wasn’t necessary.|Didn’t need to říká jen to, že to nebylo nutné.
+mod-neednt-have-quiz|4|He did it, but it wasn’t necessary.|Udělal to, ale nebylo to nutné.
+mod-neednt-have-quiz|5|Needn’t + verb: not necessary.|Needn’t + sloveso: není to nutné.
+pas-be-been-circle|0|After has: been.|Po has: been.
+pas-be-been-circle|1|It is happening now, after is: being.|Děje se to teď, po is: being.
+pas-be-been-circle|2|After must: be.|Po must: be.
+pas-be-been-circle|3|It was in progress, after was: being.|Zrovna to probíhalo, po was: being.
+pas-be-been-circle|4|After might have: been.|Po might have: been.
+pas-be-been-circle|5|After going to: be.|Po going to: be.
+pas-be-been-circle|6|Has … been + third form.|Has … been + třetí tvar.
+pas-be-been-circle|7|After want to: be.|Po want to: be.
+pas-two-objects-quiz|0|Somebody offered it to her: she was offered.|Někdo jí ji nabídl: she was offered.
+pas-two-objects-quiz|1|Somebody showed them to us: we were shown.|Někdo nám je ukázal: we were shown.
+pas-two-objects-quiz|2|When the thing is first, the person needs to.|Když je první věc, osoba potřebuje to.
+pas-two-objects-quiz|3|After hate: being + third form.|Po hate: being + třetí tvar.
+pas-two-objects-quiz|4|Get + third form = was hurt, informal.|Get + třetí tvar = was hurt, neformálně.
+pas-two-objects-quiz|5|You were born in the past: were.|Narodil ses v minulosti: were.
+pas-two-objects-quiz|6|After without: being + third form.|Po without: being + třetí tvar.
+pas-two-objects-quiz|7|Somebody pays you: are you paid.|Někdo ti platí: are you paid.
 dip-soften-quiz|0|I’m not sure and quite make the same message softer.|I’m not sure a quite zjemní totéž sdělení.
 dip-soften-quiz|1|A polite no has two parts: something kind and then I’m afraid.|Zdvořilé ne má dvě části: něco milého a potom I’m afraid.
 dip-soften-quiz|2|We makes it a common job, and the question leaves space.|We z toho dělá společný úkol a otázka nechává prostor.

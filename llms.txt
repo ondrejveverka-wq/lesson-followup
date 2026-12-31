@@ -11,18 +11,18 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1562 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1573 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 213 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 413 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 591 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 258 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 599 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 261 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 139 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 339 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 303 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 344 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 304 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -30,15 +30,15 @@ Good to know:
 - [Word order exercises](https://lessonfollowup.com/practice/type-word-order.html): 88 exercises.
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
-- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 165 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 127 exercises.
+- [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 169 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 128 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 58 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 67 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 34 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 18 exercises.
-- [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 17 exercises.
+- [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 19 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 11 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 11 exercises.
 - [Make or do exercises](https://lessonfollowup.com/practice/topic-make-or-do.html): 10 exercises.
@@ -52,12 +52,12 @@ Good to know:
 - [The verb be exercises](https://lessonfollowup.com/practice/topic-the-verb-be.html): 8 exercises.
 - [Describe the Job exercises](https://lessonfollowup.com/practice/topic-describe-the-job.html): 9 exercises.
 - [Body Parts & Injuries exercises](https://lessonfollowup.com/practice/topic-body-parts-injuries.html): 5 exercises.
-- [Future forms exercises](https://lessonfollowup.com/practice/topic-future-forms.html): 20 exercises.
-- [Modal verbs exercises](https://lessonfollowup.com/practice/topic-modal-verbs.html): 24 exercises.
+- [Future forms exercises](https://lessonfollowup.com/practice/topic-future-forms.html): 23 exercises.
+- [Modal verbs exercises](https://lessonfollowup.com/practice/topic-modal-verbs.html): 26 exercises.
 - [Past perfect exercises](https://lessonfollowup.com/practice/topic-past-perfect.html): 9 exercises.
 - [Planet Earth, You Are a Crew exercises](https://lessonfollowup.com/practice/topic-planet-earth-you-are-a-crew.html): 4 exercises.
 - [Comparatives and superlatives exercises](https://lessonfollowup.com/practice/topic-comparatives-and-superlatives.html): 12 exercises.
-- [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 15 exercises.
+- [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 17 exercises.
 - [City vs Countryside exercises](https://lessonfollowup.com/practice/topic-city-vs-countryside.html): 5 exercises.
 - [The Great Classroom Debate exercises](https://lessonfollowup.com/practice/topic-the-great-classroom-debate.html): 20 exercises.
 - [The Animal Clock exercises](https://lessonfollowup.com/practice/topic-the-animal-clock.html): 11 exercises.
@@ -86,7 +86,7 @@ Good to know:
 - [The UK and British English exercises](https://lessonfollowup.com/practice/topic-the-uk-and-british-english.html): 4 exercises.
 - [Hotel stay exercises](https://lessonfollowup.com/practice/topic-hotel-stay.html): 6 exercises.
 - [Polite questions exercises](https://lessonfollowup.com/practice/topic-polite-questions.html): 10 exercises.
-- [Present continuous exercises](https://lessonfollowup.com/practice/topic-present-continuous.html): 9 exercises.
+- [Present continuous exercises](https://lessonfollowup.com/practice/topic-present-continuous.html): 11 exercises.
 - [Relative clauses exercises](https://lessonfollowup.com/practice/topic-relative-clauses.html): 11 exercises.
 - [So, such, too, enough exercises](https://lessonfollowup.com/practice/topic-so-such-too-enough.html): 10 exercises.
 - [Question tags exercises](https://lessonfollowup.com/practice/topic-question-tags.html): 9 exercises.
@@ -1395,6 +1395,14 @@ Good to know:
 - [Say it the American way](https://lessonfollowup.com/practice/e/amb-say-circle.html): Choose the right form, American and British grammar. You are in New York. Tap the American form.
 - [Now say it the British way](https://lessonfollowup.com/practice/e/amb-back-gap.html): Gap fill, American and British grammar. The sentence is American. Write the missing British word or words.
 - [British letter, American words](https://lessonfollowup.com/practice/e/amb-fix-write.html): Write the sentence, American and British grammar. You are writing to a British teacher. Change the sentence to British English.
+- [An action, or just true?](https://lessonfollowup.com/practice/e/pcs-state-circle.html): Choose the right form, Present continuous. Tap the right words.
+- [Is, or is being?](https://lessonfollowup.com/practice/e/pcs-being-quiz.html): Multiple choice, Present continuous. Choose the right words.
+- [Until now: today, so far, the first time](https://lessonfollowup.com/practice/e/ppx-time-quiz.html): Multiple choice, Present perfect. Choose the right words.
+- [Say it another way: for, since, ago](https://lessonfollowup.com/practice/e/ppx-since-write.html): Write the sentence, Present perfect. Write one new sentence. Begin with the words in brackets.
+- [Plans that changed](https://lessonfollowup.com/practice/e/fut-was-going-gap.html): Gap fill, Future forms. Write was or were going to with the verb. For example: was going to call.
+- [Will, shall or the present?](https://lessonfollowup.com/practice/e/fut-shall-quiz.html): Multiple choice, Future forms. Choose the right words.
+- [When, if, until](https://lessonfollowup.com/practice/e/fut-when-circle.html): Choose the right form, Future forms. Tap the right words.
+- [Mustn’t or needn’t?](https://lessonfollowup.com/practice/e/mod-neednt-circle.html): Choose the right form, Modal verbs. Tap the right words.
 - [Reading Part 1: notices and messages (1)](https://lessonfollowup.com/practice/e/b1x-r1-notices-1.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 1: notices and messages (2)](https://lessonfollowup.com/practice/e/b1x-r1-notices-2.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 5: a garden on the roof](https://lessonfollowup.com/practice/e/b1x-r5-garden.html): Multiple choice, B1 Preliminary: exam practice. The sentences go in text order. Choose the word that fits each gap.
@@ -1666,6 +1674,9 @@ Good to know:
 - [Find and fix: must be, can’t be](https://lessonfollowup.com/practice/e/mc-fix-write.html): Write the sentence, Must be, might be, can't be. One thing is wrong. Write the whole sentence correctly.
 - [What would you have done?](https://lessonfollowup.com/practice/e/wd-have-quiz.html): Multiple choice, Would. Choose the right answer.
 - [Put up with it, keep up with them](https://lessonfollowup.com/practice/e/pvud-put-gap.html): Gap fill, Phrasal verbs: up, down. Write one word.
+- [Did they do it?](https://lessonfollowup.com/practice/e/mod-neednt-have-quiz.html): Multiple choice, Modal verbs. What does the sentence tell you?
+- [Be, been or being?](https://lessonfollowup.com/practice/e/pas-be-been-circle.html): Choose the right form, Passive voice. Tap the right word.
+- [I was given, being told, got hurt](https://lessonfollowup.com/practice/e/pas-two-objects-quiz.html): Multiple choice, Passive voice. Choose the right words.
 - [Use of English Part 1: a morning runner](https://lessonfollowup.com/practice/e/b2x-u1-run.html): Multiple choice, B2 First: exam practice. The sentences go in text order. All four words look possible. Choose the one that fits.
 - [Use of English Part 1: the Sunday market](https://lessonfollowup.com/practice/e/b2x-u1-market.html): Multiple choice, B2 First: exam practice. The sentences go in text order. All four words look possible. Choose the one that fits.
 - [Use of English Part 2: a year in Porto](https://lessonfollowup.com/practice/e/b2x-u2-moving.html): Gap fill, B2 First: exam practice. The sentences go in text order. Write one word in each gap.
@@ -1846,16 +1857,6 @@ Good to know:
 - [Listening Part 2: counting stars](https://lessonfollowup.com/practice/e/cae-l2-night.html): Listening, C1 Advanced: exam practice. Complete the sentences with a word or a short phrase.
 - [Listening Part 3: two years of translating](https://lessonfollowup.com/practice/e/cae-l3-bread.html): Listening, C1 Advanced: exam practice. Listen to the interview and choose A, B, C or D.
 - [Listening Part 4: five people who changed something](https://lessonfollowup.com/practice/e/cae-l4-changes.html): Listening, C1 Advanced: exam practice. Two tasks: match each speaker with a reason and with a result.
-
-## Blog
-- [Blog index](https://lessonfollowup.com/blog/index.html): short answers to English questions, each with a free exercise.
-- [Signal Words for English Tenses: 6 Groups to Remember](https://lessonfollowup.com/blog/signal-words-english-tenses.html): Signal words such as now, every week, yesterday, already and tomorrow point you to the right English tense. 6 groups, pictures, examples and free exercises.
-- [B2 First Exam: 4 Papers, 7 Reading Parts, with Examples](https://lessonfollowup.com/blog/b2-first-exam-guide.html): The B2 First exam explained paper by paper: 7 Reading and Use of English parts, essay, listening, speaking, scoring, examples and tips from a teacher.
-- [B1 Preliminary Exam: 4 Papers Explained with Examples](https://lessonfollowup.com/blog/b1-preliminary-exam-guide.html): Everything about the B1 Preliminary exam: Reading, Writing, Listening and Speaking part by part, with examples, the pass mark, common mistakes and tips.
-- [Present Perfect vs Past Simple: 3 Easy Rules with Examples](https://lessonfollowup.com/blog/present-perfect-vs-past-simple.html): The present perfect says it happened, but not when. Learn when to use present perfect and when past simple, with a timeline picture, examples and free exercises.
-- [English Speaking Practice: 5 Ways to Stop Freezing Up](https://lessonfollowup.com/blog/english-speaking-practice.html): English speaking practice starts with one idea: nobody cares about your mistakes. Real stories, what to do when you freeze, and free speaking exercises for every level.
-- [English Listening Practice: 5 Ways to Understand More](https://lessonfollowup.com/blog/english-listening-practice.html): English listening practice that works: why films and series help even when you understand little, how to pick what to watch, and free listening exercises with transcripts.
-- [English Level Test: Find Your Level (A1 to C1) in 5 Minutes](https://lessonfollowup.com/blog/english-level-test.html): Take a free English level test in 5 minutes and learn what A1, A2, B1, B2 and C1 mean in real life, with official CEFR wording and a hotel example.
 
 ## Optional
 - [Privacy policy](https://lessonfollowup.com/privacy.html): no tracking cookies.
