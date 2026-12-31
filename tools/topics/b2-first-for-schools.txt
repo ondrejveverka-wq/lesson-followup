@@ -1,0 +1,34 @@
+topic: B2 First for Schools
+title: B2 First with school-age topics
+lead: B2 First for Schools tests the same things as B2 First. The texts are about the life of a teenager, and one writing choice is a story. ~ B2 First for Schools zkouší totéž co B2 First. Texty jsou ze života teenagerů a mezi úlohami na psaní je i příběh.
+ws: Key word transformations: two to five words, don’t change the key word, and count a short form (isn’t) as two words.
+wg: Nobody had the ___ idea where to start. | slightest | B2
+wg: Lea took ___ of the camera. | charge | B2
+wg: We ran ___ problems with the sound. | into | B2
+wg: The film was well ___ the effort. | worth | B2
+wg: Our teacher didn’t ___ us use our phones. | let | B2
+wg: Joining was the best ___ (DECIDE) I made. | decision | B2
+wg: I wish I ___ go on the trip. | could | B2
+see: Word formation; Phrasal verbs; Reported speech
+src: Cambridge English, Cambridge Dictionary, Cambridge Grammar
+
+## Use of English: Parts 1 to 4 || Use of English: části 1 až 4
+| Part | What you do | Try it
+| **1** | choose the word ~ vyber slovo | [[b2s-u1-film|The class film]]
+| **2** | write one word ~ napiš slovo | [[b2s-u2-drums|Learning the drums]]
+| **3** | change the word ~ změň slovo | [[b2s-u3-swim|The swimming team]]
+| **4** | rewrite with a key word ~ přepiš | [[b2s-u4-school|Key words at school]]
+
+## Reading: Parts 5 to 7 || Čtení: části 5 až 7
+| Part | What you do | Try it
+| **5** | long text, choose the answer ~ delší text | [[b2s-r5-phonefree|A year without phones in class]]
+| **6** | put six sentences back ~ vrať věty | [[b2s-r6-kayak|My first night on the river]]
+| **7** | match statements to people ~ kdo to říká | [[b2s-r7-jobs|Four first jobs]]
+The reading paper has 7 parts and 52 questions in 1 hour 15 minutes. ~ Čtení má 7 částí a 52 otázek na hodinu a čtvrt.
+Want more? The adult tasks work the same way: [[topic:b2-first-exam-practice|B2 First exam practice]]. ~ Chceš víc? Dospělá verze funguje stejně.
+
+! My teacher didn’t let me to go. → My teacher didn’t let me go. ~ Let bez to.
+! I suggested him to practise. → I suggested that he should practise. ~ Po suggest ne osoba + to.
+! It’s worth to try. → It’s worth trying. ~ Worth + -ing.
+? Is the for Schools certificate worth less? || No. The level and the certificate are the same. ~ Má certifikát for Schools menší cenu? || Ne. Úroveň i platnost jsou stejné.
+? Can I write a story in the Writing paper? || Yes, a story is one of the choices in the for Schools version. ~ Můžu v psaní napsat příběh? || Ano, ve verzi for Schools je to jedna z možností.

@@ -11,18 +11,18 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1178 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1191 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 210 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 330 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 372 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 210 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 378 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 217 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 108 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 263 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 233 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 266 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 237 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -36,7 +36,7 @@ Good to know:
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 41 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
-- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 28 exercises.
+- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 34 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 18 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 17 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 11 exercises.
@@ -113,6 +113,8 @@ Good to know:
 - [Maturita: exam practice exercises](https://lessonfollowup.com/practice/topic-maturita-exam-practice.html): 8 exercises.
 - [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 11 exercises.
 - [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 9 exercises.
+- [B1 Preliminary for Schools exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-for-schools.html): 6 exercises.
+- [B2 First for Schools exercises](https://lessonfollowup.com/practice/topic-b2-first-for-schools.html): 7 exercises.
 - [Cooking: verbs and recipes exercises](https://lessonfollowup.com/practice/topic-cooking-verbs-and-recipes.html): 4 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 4 exercises.
 - [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 12 exercises.
@@ -894,6 +896,9 @@ Good to know:
 - [Maturita Part 6: the hostel by the lake](https://lessonfollowup.com/practice/e/mat-6-hostel.html): Reading, Maturita: exam practice. Read the text. Is each sentence true or false?
 - [Maturita Part 7: my grandfather’s clock](https://lessonfollowup.com/practice/e/mat-7-clock.html): Reading, Maturita: exam practice. Read the text. Choose the right answer for each question.
 - [Maturita Part 8: which city tour?](https://lessonfollowup.com/practice/e/mat-8-tours.html): Reading, Maturita: exam practice. Choose the best tour for each person. Two tours are not needed.
+- [For Schools, Part 2: choosing an after-school club](https://lessonfollowup.com/practice/e/b1s-r2-clubs.html): Reading, B1 Preliminary for Schools. Choose the best club for each student. Three clubs are not needed.
+- [For Schools, Part 3: the dog at our school](https://lessonfollowup.com/practice/e/b1s-r3-dog.html): Reading, B1 Preliminary for Schools. Read the text. Choose the right answer for each question.
+- [For Schools, Part 4: the cake sale](https://lessonfollowup.com/practice/e/b1s-r4-bake.html): Reading, B1 Preliminary for Schools. Five sentences are missing from the text. Choose the right sentence for each gap. Three are not needed.
 - [When a trip goes wrong](https://lessonfollowup.com/practice/e/travel-problems-quiz.html): Multiple choice, Travel problems: delays, lost bags, complaints. Delays, lost bags and refunds: the words you need.
 - [At the lost luggage desk](https://lessonfollowup.com/practice/e/travel-problems-dialogue.html): Conversation, Travel problems: delays, lost bags, complaints. Ana's suitcase stayed in Lisbon. What does she say?
 - [Complain politely](https://lessonfollowup.com/practice/e/travel-problems-speak.html): Speaking, Travel problems: delays, lost bags, complaints. Something is wrong. Say it nicely, but clearly.
@@ -1076,6 +1081,9 @@ Good to know:
 - [Maturita Part 10: the dog on the train](https://lessonfollowup.com/practice/e/mat-10-dog.html): Gap fill, Maturita: exam practice. Write one word in the right form in each gap.
 - [Maturita Part 10: a summer job](https://lessonfollowup.com/practice/e/mat-10-job.html): Gap fill, Maturita: exam practice. Write one word in the right form in each gap.
 - [Maturita Part 5: short texts](https://lessonfollowup.com/practice/e/mat-5-short.html): Multiple choice, Maturita: exam practice. Read each text and answer the question.
+- [For Schools, Part 1: notices at school](https://lessonfollowup.com/practice/e/b1s-r1-school.html): Multiple choice, B1 Preliminary for Schools. Read the short text. Choose the sentence that means the same.
+- [For Schools, Part 5: our gaming club](https://lessonfollowup.com/practice/e/b1s-r5-club.html): Multiple choice, B1 Preliminary for Schools. The sentences go in text order. Choose the word that fits each gap.
+- [For Schools, Part 6: my exchange week](https://lessonfollowup.com/practice/e/b1s-r6-exchange.html): Gap fill, B1 Preliminary for Schools. Write one word in each gap. The sentences go in text order.
 - [I’m used to it: what does it mean?](https://lessonfollowup.com/practice/e/beused-meaning-quiz.html): Multiple choice, Be used to, get used to. Read the sentence and choose the meaning.
 - [It was like that, or it is normal?](https://lessonfollowup.com/practice/e/beused-then-now-circle.html): Choose the right form, Be used to, get used to. Look at the end of the sentence. Then tap the right words.
 - [A new life in a village](https://lessonfollowup.com/practice/e/beused-new-town-dialogue.html): Conversation, Be used to, get used to. Fill the gaps with be, get or used in the right form.
@@ -1195,6 +1203,9 @@ Good to know:
 - [Reading Part 5: the Saturday repair table](https://lessonfollowup.com/practice/e/b2x-r5-repair.html): Reading, B2 First: exam practice. Read the text. Choose the right answer for each question.
 - [Reading Part 6: sleeping in a museum](https://lessonfollowup.com/practice/e/b2x-r6-night.html): Reading, B2 First: exam practice. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
 - [Reading Part 7: how four people learn a language](https://lessonfollowup.com/practice/e/b2x-r7-languages.html): Reading, B2 First: exam practice. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
+- [For Schools, Part 5: a year without phones in class](https://lessonfollowup.com/practice/e/b2s-r5-phonefree.html): Reading, B2 First for Schools. Read the text. Choose the right answer for each question.
+- [For Schools, Part 6: my first night on the river](https://lessonfollowup.com/practice/e/b2s-r6-kayak.html): Reading, B2 First for Schools. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
+- [For Schools, Part 7: four first jobs](https://lessonfollowup.com/practice/e/b2s-r7-jobs.html): Reading, B2 First for Schools. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
 - [I was going to call you…](https://lessonfollowup.com/practice/e/future-past-quiz.html): Multiple choice, Future in the past: was going to, would. Plans and predictions that were in the future then.
 - [It was supposed to be funny](https://lessonfollowup.com/practice/e/future-past-gap.html): Gap fill, Future in the past: was going to, would. One word in each gap: about, due, would, were, on…
 - [Plans that changed](https://lessonfollowup.com/practice/e/future-past-wheel.html): Spin the wheel, Future in the past: was going to, would. Talk about plans and predictions from your past.
@@ -1294,6 +1305,10 @@ Good to know:
 - [Use of English Part 3: why we need sleep](https://lessonfollowup.com/practice/e/b2x-u3-sleep.html): Gap fill, B2 First: exam practice. Change the word in capitals so that it fits the gap. The sentences go in text order.
 - [Use of English Part 4: key words (1)](https://lessonfollowup.com/practice/e/b2x-u4-transform-1.html): Gap fill, B2 First: exam practice. Write two to five words. Use the word in capitals and don’t change it.
 - [Use of English Part 4: key words (2)](https://lessonfollowup.com/practice/e/b2x-u4-transform-2.html): Gap fill, B2 First: exam practice. Write two to five words. Use the word in capitals and don’t change it.
+- [For Schools, Part 1: the class film](https://lessonfollowup.com/practice/e/b2s-u1-film.html): Multiple choice, B2 First for Schools. The sentences go in text order. All four words look possible. Choose the one that fits.
+- [For Schools, Part 2: learning the drums](https://lessonfollowup.com/practice/e/b2s-u2-drums.html): Gap fill, B2 First for Schools. Write one word in each gap. The sentences go in text order.
+- [For Schools, Part 3: the swimming team](https://lessonfollowup.com/practice/e/b2s-u3-swim.html): Gap fill, B2 First for Schools. Change the word in capitals so that it fits the gap. The sentences go in text order.
+- [For Schools, Part 4: key words at school](https://lessonfollowup.com/practice/e/b2s-u4-school.html): Gap fill, B2 First for Schools. Write two to five words. Use the word in capitals and don’t change it.
 - [What comes after it?](https://lessonfollowup.com/practice/e/beused-form-gap.html): Gap fill, Be used to, get used to. Write the verb in the right form.
 - [Build sentences: used to it](https://lessonfollowup.com/practice/e/beused-order.html): Word order, Be used to, get used to. Put the words in order.
 - [What is the truth?](https://lessonfollowup.com/practice/e/mixedcond-true-quiz.html): Multiple choice, Mixed conditionals. Read the sentence with if and choose what is true.

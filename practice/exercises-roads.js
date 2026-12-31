@@ -8272,6 +8272,480 @@ const ADD = {
    }
   ]
  },
+ "b1s-r1-school": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "B1 Preliminary for Schools",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary for schools"
+  ],
+  "title": "For Schools, Part 1: notices at school",
+  "description": "Read the short text. Choose the sentence that means the same.",
+  "instructions": "Read the short text. Choose the sentence that means the same.",
+  "items": [
+   {
+    "q": "Notice: “Football practice is cancelled today because the pitch is too wet. We’ll meet again on Friday as usual.”",
+    "options": [
+     "There is no training today.",
+     "Training has moved indoors today.",
+     "There will be no more training this week."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Message: “Mia, I’ve got your history book by mistake. I’ll bring it before first lesson tomorrow. Tom”",
+    "options": [
+     "Mia will get her book back in the morning.",
+     "Tom wants to borrow Mia’s book.",
+     "Mia has to collect the book from Tom’s house."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Poster: “School play: tickets on sale in the hall at lunchtime. One family can buy four tickets at most.”",
+    "options": [
+     "A family cannot have more than four tickets.",
+     "Each family must buy four tickets.",
+     "Tickets are free for families."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sign in the computer room: “Save your work before you leave. Files left on these computers are deleted every night.”",
+    "options": [
+     "You could lose your work if you only leave it on the computer.",
+     "The computers are switched off at lunch.",
+     "You may not save anything in this room."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Email: “Year 9: the museum trip costs £6. If paying is a problem, speak to Mrs Reed, who can help.”",
+    "options": [
+     "Students who cannot afford it can ask for help.",
+     "Mrs Reed will collect the money from everyone.",
+     "The trip is free for Year 9."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b1s-r5-club": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "B1 Preliminary for Schools",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary for schools"
+  ],
+  "title": "For Schools, Part 5: our gaming club",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "items": [
+   {
+    "q": "Last year some of us ___ a board game club at school.",
+    "options": [
+     "started",
+     "did",
+     "grew",
+     "raised"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We meet every Tuesday after lessons, and anyone can ___ in.",
+    "options": [
+     "join",
+     "enter",
+     "belong",
+     "attend"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At the beginning only five people ___ up.",
+    "options": [
+     "turned",
+     "came",
+     "got",
+     "put"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Now there are so many of us that we ___ out of chairs.",
+    "options": [
+     "run",
+     "go",
+     "fall",
+     "get away"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our maths teacher helps us, although she says she is not very good ___ losing.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "with"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If you like games, come and ___ a try.",
+    "options": [
+     "have",
+     "make",
+     "do",
+     "take on"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b1s-r6-exchange": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "B1 Preliminary for Schools",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary for schools"
+  ],
+  "title": "For Schools, Part 6: my exchange week",
+  "description": "Write one word in each gap. The sentences go in text order.",
+  "instructions": "Write one word in each gap. The sentences go in text order.",
+  "items": [
+   {
+    "text": "In March I stayed with a family in Spain ___ a week.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "Their son Pablo is the same age ___ me.",
+    "answer": [
+     "as"
+    ]
+   },
+   {
+    "text": "At first I was too shy ___ say anything at dinner.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "Pablo’s little sister, ___ is only six, became my teacher.",
+    "answer": [
+     "who"
+    ]
+   },
+   {
+    "text": "By the end of the week I ___ learnt about fifty new words.",
+    "answer": [
+     "had"
+    ]
+   },
+   {
+    "text": "Pablo is coming to stay with us next year, and I can’t ___!",
+    "answer": [
+     "wait"
+    ]
+   }
+  ]
+ },
+ "b2s-u1-film": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "B2 First for Schools",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first for schools"
+  ],
+  "title": "For Schools, Part 1: the class film",
+  "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "items": [
+   {
+    "q": "When our class decided to make a short film, nobody had the ___ idea where to begin.",
+    "options": [
+     "slightest",
+     "smallest",
+     "least",
+     "tiniest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lea offered to ___ charge of the camera.",
+    "options": [
+     "take",
+     "make",
+     "have",
+     "hold"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We soon ___ into problems with the sound.",
+    "options": [
+     "ran",
+     "fell",
+     "came",
+     "went"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "One scene had to be filmed eleven times because someone kept ___ out laughing.",
+    "options": [
+     "bursting",
+     "breaking",
+     "exploding",
+     "jumping"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our teacher kept her ___ even when the only microphone broke.",
+    "options": [
+     "temper",
+     "mood",
+     "nerve system",
+     "feeling"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In the end the film was only six minutes long, but it was well ___ the effort.",
+    "options": [
+     "worth",
+     "value",
+     "deserved",
+     "price"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We showed it at the end of term and it ___ down really well.",
+    "options": [
+     "went",
+     "came",
+     "got",
+     "sat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Several parents asked ___ they could have a copy.",
+    "options": [
+     "whether",
+     "that",
+     "what",
+     "unless"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b2s-u2-drums": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First for Schools",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first for schools"
+  ],
+  "title": "For Schools, Part 2: learning the drums",
+  "description": "Write one word in each gap. The sentences go in text order.",
+  "instructions": "Write one word in each gap. The sentences go in text order.",
+  "items": [
+   {
+    "text": "I have wanted to play the drums ever ___ I saw a band at a festival.",
+    "answer": [
+     "since"
+    ]
+   },
+   {
+    "text": "My parents said yes, ___ long as I practised in the garage.",
+    "answer": [
+     "as"
+    ]
+   },
+   {
+    "text": "The garage is so cold in winter that I play ___ my coat on.",
+    "answer": [
+     "with"
+    ]
+   },
+   {
+    "text": "I am not very good yet, but I am much better ___ I was.",
+    "answer": [
+     "than"
+    ]
+   },
+   {
+    "text": "Our neighbour, ___ son also plays, has never complained.",
+    "answer": [
+     "whose"
+    ]
+   },
+   {
+    "text": "I would practise more if I ___ not have so much homework.",
+    "answer": [
+     "did"
+    ]
+   },
+   {
+    "text": "There is a school concert in June and I have been asked to take ___ in it.",
+    "answer": [
+     "part"
+    ]
+   },
+   {
+    "text": "I am looking forward to it, even ___ I am terribly nervous.",
+    "answer": [
+     "though",
+     "if"
+    ]
+   }
+  ]
+ },
+ "b2s-u3-swim": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First for Schools",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first for schools"
+  ],
+  "title": "For Schools, Part 3: the swimming team",
+  "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "items": [
+   {
+    "text": "Joining the swimming team was the best ___ I made last year. (DECIDE)",
+    "answer": [
+     "decision"
+    ]
+   },
+   {
+    "text": "Our coach is strict but very ___. (ENCOURAGE)",
+    "answer": [
+     "encouraging"
+    ]
+   },
+   {
+    "text": "Early training was ___ at first. (BEAR)",
+    "answer": [
+     "unbearable"
+    ]
+   },
+   {
+    "text": "My ___ slowly improved. (PERFORM)",
+    "answer": [
+     "performance"
+    ]
+   },
+   {
+    "text": "I used to be afraid of ___ water. (DEPTH)",
+    "answer": [
+     "deep"
+    ]
+   },
+   {
+    "text": "The older swimmers treated us with great ___. (KIND)",
+    "answer": [
+     "kindness"
+    ]
+   },
+   {
+    "text": "We won the relay, completely ___. (EXPECT)",
+    "answer": [
+     "unexpectedly"
+    ]
+   },
+   {
+    "text": "It was the most ___ day of the year. (MEMORY)",
+    "answer": [
+     "memorable"
+    ]
+   }
+  ]
+ },
+ "b2s-u4-school": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First for Schools",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first for schools"
+  ],
+  "title": "For Schools, Part 4: key words at school",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "We weren’t allowed to use our phones in class. (LET) → The teacher ___ our phones in class.",
+    "answer": [
+     "didn’t let us use",
+     "didn't let us use",
+     "did not let us use",
+     "wouldn’t let us use",
+     "wouldn't let us use",
+     "would not let us use"
+    ]
+   },
+   {
+    "text": "I haven’t finished my project yet. (STILL) → I ___ my project.",
+    "answer": [
+     "still haven’t finished",
+     "still haven't finished",
+     "still have not finished"
+    ]
+   },
+   {
+    "text": "It’s a pity I can’t go on the trip. (WISH) → I ___ on the trip.",
+    "answer": [
+     "wish I could go",
+     "wish that I could go",
+     "wish I was going",
+     "wish I were going"
+    ]
+   },
+   {
+    "text": "“Did you do your homework?” Dad asked me. (IF) → Dad asked me ___ my homework.",
+    "answer": [
+     "if I had done",
+     "if I’d done",
+     "if I'd done",
+     "if I did"
+    ]
+   },
+   {
+    "text": "This is the first time I have acted in a play. (NEVER) → I ___ in a play before.",
+    "answer": [
+     "have never acted",
+     "’ve never acted",
+     "'ve never acted"
+    ]
+   },
+   {
+    "text": "Somebody has to water the class plants. (BE) → The class plants have ___.",
+    "answer": [
+     "to be watered"
+    ]
+   }
+  ]
+ },
  "beused-meaning-quiz": {
   "type": "quiz",
   "level": "B1",

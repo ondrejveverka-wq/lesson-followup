@@ -3,7 +3,7 @@
    Czech under a question is in the item (cz); the reasons are in tools/explain/17-exam.txt. */
 (function () {
 const ADD = {};
-const add = (slug, pack, title, instructions, paras, items) => { ADD[slug] = { type: 'story', exam: true, level: /^[BC]2|^C1/.test(pack) ? pack.slice(0, 2) : 'B1', pack, area: 'grammar', tags: ['exam', 'reading'], title, description: instructions, instructions, pages: [paras], items }; };
+const add = (slug, pack, title, instructions, paras, items) => { ADD[slug] = { type: 'story', exam: true, level: /^(B2|C1)/.test(pack) ? pack.slice(0, 2) : 'B1', pack, area: 'grammar', tags: ['exam', 'reading'], title, description: instructions, instructions, pages: [paras], items }; };
 add("b1x-r2-courses", "B1 Preliminary: exam practice", "Reading Part 2: which weekend course?", "Choose the best course for each person. Three courses are not needed.", [
   "A. Wild Food Walk. Saturdays, 9 to 1. Learn which plants you can eat. Lots of walking on hills. Adults and teenagers.",
   "B. Bread at Home. Sunday afternoons. Bake three kinds of bread and take them home. No experience needed.",
@@ -223,6 +223,110 @@ add("cae-r8-change", "C1 Advanced: exam practice", "Reading Part 8: changing car
   {"q": "Who was not prepared for how it would feel to learn from younger people?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo nečekal, jaké to bude učit se od mladších?"},
   {"q": "Who noticed that the new work has much in common with the old one?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo zjistil, že nová práce se té staré hodně podobá?"},
   {"q": "Who left because of a worrying change in their own attitude?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo odešel, protože se znepokojivě změnil jeho postoj?"},
+]);
+add("b1s-r2-clubs", "B1 Preliminary for Schools", "For Schools, Part 2: choosing an after-school club", "Choose the best club for each student. Three clubs are not needed.", [
+  "A. Robot Makers. Mondays after school. Build and program small robots in teams. Some experience of coding is useful.",
+  "B. Green Team. Friday lunchtimes. Look after the school garden and learn to grow vegetables. All welcome.",
+  "C. Comic Studio. Thursdays after school. Draw your own stories with a real illustrator. No need to be good at art.",
+  "D. Morning Runners. Tuesdays and Thursdays before lessons. Get fit for the city race in May.",
+  "E. Debate Society. Wednesdays after school. Practise speaking and arguing your point. Ages 14 and up.",
+  "F. Code Start. Wednesdays after school. Make your first game. For people who have never programmed.",
+  "G. Choir. Monday lunchtimes. Sing in the winter concert. You need to attend every week.",
+  "H. Film Fans. Thursdays after school. Watch and discuss films from around the world.",
+], [
+  {"q": "Ella is 15 and wants to feel less nervous when she speaks in front of people.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 4, "cz": "Elle je 15 a chce se míň bát mluvit před lidmi."},
+  {"q": "Sam would love to make a computer game but has no idea how to begin.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 5, "cz": "Sam by chtěl vyrobit hru, ale neví, jak začít."},
+  {"q": "Nina likes being outdoors and is only free at lunchtime on Fridays.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 1, "cz": "Nina je ráda venku a volno má jen v pátek o obědě."},
+  {"q": "Oliver wants to tell stories in pictures, although he thinks he draws badly.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 2, "cz": "Oliver chce vyprávět v obrázcích, i když si myslí, že kreslí špatně."},
+  {"q": "Jack wants to be fitter before a race in spring and can get up early.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 3, "cz": "Jack chce před jarním závodem zesílit a může vstávat brzy."},
+]);
+add("b1s-r3-dog", "B1 Preliminary for Schools", "For Schools, Part 3: the dog at our school", "Read the text. Choose the right answer for each question.", [
+  "Our school has had a dog since September. His name is Biscuit, he is three years old and he belongs to Ms Novak, who teaches English. When she first told us, I thought it was a joke. I had been bitten by a dog when I was seven, and I was not looking forward to meeting him.",
+  "Biscuit does not do much. He sleeps under the desk, he drinks water very noisily and sometimes he sighs in the middle of a test. The rules are strict: you never wake him, you never feed him and only two people can stroke him at once.",
+  "For a month I sat as far from him as I could. Then one afternoon I had to read my essay aloud, which I hate. My voice was shaking. Halfway through, something warm lay down on my foot. I was so busy not moving that I forgot to be afraid of the class.",
+  "I am still not a dog person. I do not want one at home, and big dogs in the street make me cross the road. But on Tuesdays and Thursdays, when Biscuit is in, I choose the seat next to the desk.",
+], [
+  {"q": "How did the writer feel when they heard about the dog?", "options": ["excited", "worried", "proud", "bored"], "answer": 1, "cz": "Jak se autor cítil, když se o psovi dozvěděl?"},
+  {"q": "Which is one of the rules about Biscuit?", "options": ["Nobody may touch him.", "Students take turns to feed him.", "He must not be woken up.", "He stays away during tests."], "answer": 2, "cz": "Které pravidlo o psovi platí?"},
+  {"q": "What happened when the writer read the essay?", "options": ["The dog barked at the class.", "The dog helped the writer to stop thinking about fear.", "The writer had to stop reading.", "The teacher moved the dog."], "answer": 1, "cz": "Co se stalo při čtení slohu?"},
+  {"q": "What is the writer’s opinion of dogs now?", "options": ["They want a dog at home.", "They like all dogs.", "They are still careful with dogs but like Biscuit.", "Nothing has changed at all."], "answer": 2, "cz": "Co si autor myslí o psech teď?"},
+  {"q": "What would be a good title for the text?", "options": ["How to train a school dog", "A warm surprise", "Why dogs should stay at home", "My first pet"], "answer": 1, "cz": "Jaký by byl dobrý název?"},
+]);
+add("b1s-r4-bake", "B1 Preliminary for Schools", "For Schools, Part 4: the cake sale", "Five sentences are missing from the text. Choose the right sentence for each gap. Three are not needed.", [
+  "Our class needed money for a trip to the mountains. We decided to hold a cake sale. (1) ___",
+  "I offered to make chocolate brownies. (2) ___ The first ones came out as hard as stones.",
+  "My grandmother saw them and tried not to laugh. (3) ___ This time they were soft in the middle.",
+  "On the day of the sale we put our table next to the school gate. (4) ___ By ten o’clock everything had gone.",
+  "We counted the money twice. (5) ___ Now we are planning a second sale for the bus.",
+  "The missing sentences:",
+  "A. She showed me how to take them out of the oven earlier.",
+  "B. The only problem was that none of us could really cook.",
+  "C. I had watched a video, so I thought it would be easy.",
+  "D. Parents and teachers stopped there on their way in.",
+  "E. It was enough for the hotel, but not for the travel.",
+  "F. The mountains are about two hundred kilometres away.",
+  "G. My brother does not like chocolate.",
+  "H. The school gate is painted green.",
+], [
+  {"q": "Which sentence fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 1, "cz": "Která věta patří do mezery (1)?"},
+  {"q": "Which sentence fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 2, "cz": "Která věta patří do mezery (2)?"},
+  {"q": "Which sentence fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 0, "cz": "Která věta patří do mezery (3)?"},
+  {"q": "Which sentence fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 3, "cz": "Která věta patří do mezery (4)?"},
+  {"q": "Which sentence fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 4, "cz": "Která věta patří do mezery (5)?"},
+]);
+add("b2s-r5-phonefree", "B2 First for Schools", "For Schools, Part 5: a year without phones in class", "Read the text. Choose the right answer for each question.", [
+  "When our head teacher announced that phones would be locked away from eight until three, the reaction was what you would expect. There was a petition. I signed it twice, once under my own name and once under my cousin’s, who goes to a different school. It seemed obvious to me that adults who checked their messages at traffic lights had no business lecturing us about attention.",
+  "The first week was strange rather than terrible. People kept touching their pockets. At lunch there were long silences, the kind that a phone usually fills before anyone notices them, and somebody had to say something. Usually it was something stupid. Then somebody else would answer.",
+  "I would like to report that my marks shot up. They did not. I am still bad at chemistry, and it turns out that I can stare out of a window just as effectively as I could stare at a screen. What did change was break time. A card game started on the stairs in October and has not really stopped since. I now know the names of people from three other classes.",
+  "Not everyone is pleased. A girl I sit next to used to message her mother during the day when she was anxious, and she says the rule was made by people who have never needed to do that. The school lets her use the office phone, but she says that asking is the hard part. I do not have an answer to her, and I notice that the adults do not really have one either.",
+  "Would I sign the petition again? Probably once.",
+], [
+  {"q": "Why did the writer think the new rule was unfair at first?", "options": ["It was announced too late.", "Adults did not behave any better with phones.", "Only one school had such a rule.", "Students had not been able to vote."], "answer": 1, "cz": "Proč autorovi pravidlo zprvu připadalo nefér?"},
+  {"q": "What does the writer say about the silences at lunch?", "options": ["They were unbearable.", "They led people to start talking.", "They showed that nobody had friends.", "They lasted all year."], "answer": 1, "cz": "Co autor říká o tichu u oběda?"},
+  {"q": "What effect did the rule have on the writer?", "options": ["Their marks improved quickly.", "They concentrated much better.", "They got to know more people.", "They gave up chemistry."], "answer": 2, "cz": "Jaký vliv mělo pravidlo na autora?"},
+  {"q": "Why is the girl mentioned?", "options": ["to show that the rule can be hard for some students", "to show that the office phone solves everything", "to prove that parents support the rule", "to explain why the petition failed"], "answer": 0, "cz": "Proč se zmiňuje ta dívka?"},
+  {"q": "What is the writer’s attitude to her complaint?", "options": ["It is silly.", "It has no easy answer.", "The adults have solved it.", "It is the same as their own."], "answer": 1, "cz": "Jaký má autor postoj k její stížnosti?"},
+  {"q": "What does the last line suggest?", "options": ["The writer is as angry as before.", "The writer has forgotten the petition.", "The writer is now less sure that the rule is wrong.", "The writer wants a stricter rule."], "answer": 2, "cz": "Co naznačuje poslední věta?"},
+]);
+add("b2s-r6-kayak", "B2 First for Schools", "For Schools, Part 6: my first night on the river", "Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.", [
+  "I did not want to go on the school canoe trip. I had recently discovered that I liked my bed, and the list of things to bring did not include one. (1) ___",
+  "The first morning was mostly shouting. (2) ___ We turned in circles while the others disappeared round the bend.",
+  "By the afternoon something had changed. Kuba, who sat behind me, had stopped giving orders and started counting. (3) ___",
+  "We camped in a field next to a mill. It began to rain while we were putting up the tent. (4) ___",
+  "That night I lay listening to the water going over the weir. (5) ___",
+  "On the last day our teacher asked who would come again next year. (6) ___ I saw Kuba’s go up first.",
+  "The missing sentences:",
+  "A. Neither of us knew how to steer, and each was sure it was the other’s job.",
+  "B. It had been a long time since I had heard anything for more than a minute without doing something else.",
+  "C. Nobody made a joke about it, which was how I knew we were all tired.",
+  "D. I pretended to think about it for a while before I put my hand up.",
+  "E. My mother signed the form before I could think of an excuse.",
+  "F. Once we were both pulling at the same moment, the canoe went more or less where we wanted.",
+  "G. Canoes have been used for thousands of years.",
+], [
+  {"q": "Which sentence fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 4, "cz": "Která věta patří do mezery (1)?"},
+  {"q": "Which sentence fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 0, "cz": "Která věta patří do mezery (2)?"},
+  {"q": "Which sentence fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 5, "cz": "Která věta patří do mezery (3)?"},
+  {"q": "Which sentence fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 2, "cz": "Která věta patří do mezery (4)?"},
+  {"q": "Which sentence fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 1, "cz": "Která věta patří do mezery (5)?"},
+  {"q": "Which sentence fits gap (6)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 3, "cz": "Která věta patří do mezery (6)?"},
+]);
+add("b2s-r7-jobs", "B2 First for Schools", "For Schools, Part 7: four first jobs", "Which person says each thing? Choose A, B, C or D. You can use a letter more than once.", [
+  "A. Tereza, 16. I deliver leaflets on Saturdays. It is the most boring thing I have ever done and I would not change it, because I listen to audiobooks the whole way round. I have got through nineteen. The money goes into a savings account for a moped, which my parents hope I will forget about.",
+  "B. Filip, 17. I help in my uncle’s bakery in the summer. Getting up at three is as bad as it sounds. What I did not expect was the adding up. I was never any good at maths at school, but when a queue of people is waiting for change you find that you can do it after all.",
+  "C. Adela, 16. I look after two children on Friday evenings. People think it is easy money because the kids are asleep. They are not asleep. The first month I rang my mother three times. Now the parents ask for me by name, and that matters to me more than what they pay.",
+  "D. Marek, 18. I fix bikes for people in our street. It started when I mended my own and a neighbour asked. I have no boss, which sounds wonderful until somebody’s brakes are not right and there is nobody else to ask. I check everything twice. I may study engineering, although I had not thought of it before.",
+], [
+  {"q": "Who uses the working time for something else they enjoy?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo při práci dělá ještě něco, co ho baví?"},
+  {"q": "Who discovered a skill they thought they did not have?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo objevil schopnost, o které si myslel, že ji nemá?"},
+  {"q": "Who is saving for something their family is not keen on?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo šetří na něco, z čeho rodina není nadšená?"},
+  {"q": "Who found the work harder than others imagine?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Komu přišla práce těžší, než si ostatní myslí?"},
+  {"q": "Who is now thinking about a new direction for the future?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo teď přemýšlí o novém směru?"},
+  {"q": "Who values being trusted more than the money?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Komu jde o důvěru víc než o peníze?"},
+  {"q": "Who finds the responsibility of working alone difficult?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Komu je těžké mít za všechno odpovědnost sám?"},
+  {"q": "Who mentions a very early start?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo zmiňuje hodně brzké vstávání?"},
+  {"q": "Who needed help from home at the beginning?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo ze začátku potřeboval pomoc z domova?"},
+  {"q": "Who got the job almost by accident after doing something for themselves?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo se k práci dostal náhodou, když dělal něco pro sebe?"},
 ]);
 Object.assign(window.EXERCISES = window.EXERCISES || {}, ADD);
 })();

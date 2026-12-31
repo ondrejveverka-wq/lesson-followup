@@ -1,0 +1,29 @@
+topic: B1 Preliminary for Schools
+title: The same exam, school-age topics
+lead: B1 Preliminary for Schools has the same parts and the same level as B1 Preliminary. The difference is what the texts are about: school, friends, hobbies. ~ B1 Preliminary for Schools má stejné části i úroveň jako B1 Preliminary. Liší se jen témata: škola, kamarádi, koníčky.
+ws: Read all the options before you choose. Never leave an answer empty.
+wg: The match is cancelled, so there is ___ training today. | no | B1
+wg: I’m the same age ___ my cousin. | as | B1
+wg: We’ve run ___ of chairs. | out | B1
+wg: She’s good ___ drawing. | at | B1
+wg: By Friday I ___ learnt fifty words. | had | B1
+wg: I was too shy ___ say anything. | to | B1
+see: Prepositions; Past perfect; Phrasal verbs
+src: Cambridge English, Cambridge Dictionary, Cambridge Grammar
+
+## Reading, part by part || Čtení část po části
+| Part | What you do | Try it
+| **1** | short notices and messages ~ krátké vzkazy | [[b1s-r1-school|Notices at school]]
+| **2** | match five people to eight texts ~ přiřaď | [[b1s-r2-clubs|Choosing a club]]
+| **3** | long text, choose the answer ~ delší text | [[b1s-r3-dog|The dog at our school]]
+| **4** | put five sentences back ~ vrať věty | [[b1s-r4-bake|The cake sale]]
+| **5** | choose the word ~ vyber slovo | [[b1s-r5-club|Our gaming club]]
+| **6** | write one word ~ doplň slovo | [[b1s-r6-exchange|My exchange week]]
+There are 6 reading parts and 32 questions in 45 minutes. ~ Čtení má 6 částí a 32 otázek na 45 minut.
+Want more? The tasks for the adult exam work the same way: [[topic:b1-preliminary-exam-practice|B1 Preliminary exam practice]]. ~ Chceš víc? Úlohy pro dospělou verzi fungují stejně.
+
+! I am agree. → I agree. ~ Agree je sloveso, bez am.
+! I’m good in maths. → I’m good at maths. ~ Good at.
+! He is the same age like me. → He is the same age as me. ~ The same … as.
+? Is the for Schools certificate worth less? || No. It is the same level and the certificate counts the same. ~ Má certifikát for Schools menší cenu? || Ne. Je to stejná úroveň a platí stejně.
+? Which one should I take? || If you are still at school, the topics in the for Schools version will probably feel closer to you. ~ Kterou si vybrat? || Pokud ještě chodíš do školy, témata for Schools ti budou nejspíš bližší.
