@@ -1,0 +1,16 @@
+/* Which article explains which unit of English Grammar in Use, 5th edition (read unit by unit, 31 Dec 2026). A1 to A7 = the appendices.
+   Only units that the article really explains are listed. node tools/topics/_units.js prints the units nobody explains yet. */
+const UNITS = {
+  'Present continuous': [1, 3], 'Present simple': [2], 'Past simple': [5], 'Past continuous': [6], 'Present perfect': [7, 11, 13, 14], 'Present perfect continuous': [9, 10],
+  'Past perfect': [15], 'Past perfect continuous': [16], 'Have and have got': [17], 'Used to': [18], 'Future forms': [19, 21, 23, 'A3'], 'Future continuous and future perfect': [24],
+  'Modal verbs': [26, 27, 31, 'A4'], 'Requests, offers and invitations': [37], 'Conditionals': [38], 'Wishes': [39, 40, 41], 'Passive voice': [42], 'Hedging and impersonal passives': [45], 'Have something done': [46],
+  'Reported speech': [47, 48], 'Questions': [49], 'Polite questions': [50], 'Short answers, so do I': [51], 'Question tags': [52], 'Verbs with -ing or to': [53, 56, 60], 'Would rather and prefer': [59],
+  'Be used to, get used to': [61], 'Worth doing, afraid to do': [63, 65, 66, 67], 'To, for, so that': [64], 'Participle clauses': [68, 97], 'Articles': [71, 72, 74, 75], 'The with names': [77, 78],
+  'Singular and plural': [79], 'Two nouns together': [80, 81], 'Pronouns and possessives': [82, 83], 'There is, there are': [84], 'Much, many, some, any': [85, 86, 87], 'All, every, whole, each, none': [90, 91],
+  'Relative clauses': [92, 93], 'Bored or boring': [98], 'Adjective order': [99], 'Adjectives and adverbs': [100, 101], 'So, such, too, enough': [102, 103], 'Quite, pretty, rather, fairly': [104],
+  'Comparatives and superlatives': [105, 108], 'Word order': [109, 110], 'Still, yet, already, even': [111, 112], 'Linking words': [113], 'Like, as, as if': [116, 117, 118], 'During, for, while, by, until': [119, 120],
+  'Prepositions': [121, 122, 126], 'Dependent prepositions': [129, 130, 131], 'Phrasal verbs': [137], 'Irregular verbs': ['A1'],
+};
+const missing = () => { const have = new Set(Object.values(UNITS).flat()); return [...Array(145).keys()].map((i) => i + 1).concat(['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7']).filter((u) => !have.has(u)); };
+module.exports = { UNITS, missing };
+if (require.main === module) console.log(missing().length + ' without an article: ' + missing().join(', '));
