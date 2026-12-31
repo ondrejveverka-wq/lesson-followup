@@ -36,6 +36,7 @@ ROAD_CRON = "30 6 * * *"
 ROAD_MAILS_PER_DAY = "40"
 SELF_URL = "https://lessonfollowup-teachers.onrejveverka.workers.dev"
 OPENS_PER_DEVICE_PER_LINK_DAY = "5"
+# The visit counts (teacher page, owner only) need the secret GOATCOUNTER_TOKEN: a GoatCounter API key with "Read statistics" only.
 # The e-mail key is NOT here. Set it with:  npx wrangler secret put RESEND_API_KEY
 
 # Keep the worker logs (errors, failed e-mails) so a problem can be looked at afterwards.

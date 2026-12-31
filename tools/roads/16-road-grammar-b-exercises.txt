@@ -1,0 +1,133 @@
+# ei-school-circle | circle | A2 | Bored or boring | A day at school | Den ve škole | Tap the right words.
+Maths was really {interesting/interested} today. | Matika byla dnes opravdu zajímavá. | The lesson causes the feeling, so -ing. | Hodina ten pocit způsobuje, proto -ing.
+I was so {tired/tiring} after sport. | Po tělocviku jsem byl hrozně unavený. | It is how I felt, so -ed. | Tak jsem se cítil, proto -ed.
+The end of the film was {surprising/surprised}. | Konec filmu byl překvapivý. | The end causes the feeling. | Konec ten pocit vyvolává.
+We’re {excited/exciting} about the school trip. | Na školní výlet se těšíme. | People feel excited. | Lidé se cítí excited.
+Why do you look so {bored/boring}? | Proč vypadáš tak znuděně? | The question is about your feeling. | Ptám se na tvůj pocit.
+# ei-travel-quiz | quiz | A2 | Bored or boring | A long journey | Dlouhá cesta | Choose the right word.
+The flight was twelve hours. It was very ___. | tiring | tired | tire | Let trval dvanáct hodin. Byl hrozně únavný. | The flight causes it. | Způsobuje to let.
+I had nothing to read, so I was ___. | bored | boring | bore | Neměl jsem co číst, takže jsem se nudil. | It is how I felt. | Tak jsem se cítil.
+The map was ___ and we got lost. | confusing | confused | confuse | Mapa byla matoucí a ztratili jsme se. | The map causes the feeling. | Mapa ten pocit způsobuje.
+She’s ___ in old buildings. | interested | interesting | interest | Zajímá se o staré budovy. | She feels it: interested in. | Ona to cítí: interested in.
+The view from the top was ___. | amazing | amazed | amaze | Výhled z vrcholu byl úžasný. | The view causes the feeling. | Výhled ten pocit vyvolává.
+# ei-after-gap | gap | B1 | Bored or boring | Which small word? | Která předložka? | Write the missing preposition.
+My sister is interested ___ planes. | in | Sestra se zajímá o letadla. | Interested in. | Interested in.
+I’m bored ___ this game. | with | Ta hra mě už nebaví. | Bored with. | Bored with.
+We’re worried ___ the test. | about | Máme obavy z testu. | Worried about. | Worried about.
+He’s frightened ___ spiders. | of | Bojí se pavouků. | Frightened of. | Frightened of.
+They were disappointed ___ the hotel. | with; by | Hotel je zklamal. | Disappointed with a thing. | Disappointed with u věci.
+# ei-people-write | write | B1 | Bored or boring | Fix the feeling | Oprav pocit | One thing is wrong. Write the whole sentence correctly.
+I’m very interesting in history. | I’m very interested in history. | Dějiny mě moc zajímají. | You feel it, so -ed. | Cítíš to ty, proto -ed.
+The meeting was bored. | The meeting was boring. | Porada byla nudná. | The meeting causes it. | Způsobuje to porada.
+We were shocking by the news. | We were shocked by the news. | Ta zpráva nás šokovala. | We feel it, so -ed. | Cítíme to my, proto -ed.
+What an excited story! | What an exciting story! | To je ale napínavý příběh! | The story causes the feeling. | Pocit vyvolává příběh.
+I felt embarrassing. | I felt embarrassed. | Bylo mi trapně. | After felt comes your feeling. | Po felt je tvůj pocit.
+# ei-museum-dialogue | dialogue | B1 | Bored or boring | At the museum | V muzeu | Complete the conversation.
+Petr: Are you {bored/boring}? | Nudíš se? | The question is about her feeling. | Ptá se na její pocit.
+Lucie: No! This room is {fascinating/fascinated}. | Ne! Tahle místnost je úžasná. | The room causes the feeling. | Pocit vyvolává místnost.
+Petr: Really? I’m a bit {disappointed/disappointing}. | Vážně? Já jsem trochu zklamaný. | It is how he feels. | Tak se cítí.
+Lucie: Why? The old clocks are {amazing/amazed}. | Proč? Ty staré hodiny jsou úžasné. | The clocks cause it. | Způsobují to hodiny.
+Petr: Maybe I’m just {tired/tiring}. | Možná jsem jen unavený. | People feel tired. | Člověk se cítí tired.
+# fc-evening-quiz | quiz | B2 | Future continuous and future perfect | This time tomorrow | Zítra touhle dobou | Choose the right words.
+This time tomorrow I ___ on a beach. | will be lying | will have lain | will lying | Zítra touhle dobou budu ležet na pláži. | In the middle of it at that moment. | V tu chvíli to právě probíhá.
+By Friday she ___ all her exams. | will have finished | will finishing | will finish to | Do pátku bude mít všechny zkoušky za sebou. | Finished before Friday. | Hotové před pátkem.
+At nine tonight we ___ the match. | will be watching | will watching | will watched | V devět večer budeme zrovna sledovat zápas. | At nine it is going on. | V devět to poběží.
+By the time you wake up, I ___. | will have left | will be leaving to | will left | Než se probudíš, budu pryč. | Finished before you wake up. | Stane se dřív, než se probudíš.
+Don’t call at one. I ___ lunch with a client. | will be having | will having | will had | Nevolej v jednu. Budu na obědě s klientem. | At one it is going on. | V jednu to bude probíhat.
+# fc-plans-gap | gap | B2 | Future continuous and future perfect | By then | Do té doby | Write the verb in brackets: will be doing or will have done.
+By 2030 they ___ the new bridge. (build) | will have built | Do roku 2030 ten nový most postaví. | By + year: finished before then. | By + rok: hotové do té doby.
+At midday tomorrow I ___ in the mountains. (walk) | will be walking; ’ll be walking | Zítra v poledne budu chodit po horách. | In the middle of it at midday. | V poledne to bude probíhat.
+She ___ the report by three o’clock. (write) | will have written; ’ll have written | Do tří tu zprávu napíše. | By three: finished. | By three: hotovo.
+This time next week we ___ to Spain. (fly) | will be flying; ’ll be flying | Příští týden touhle dobou poletíme do Španělska. | This time next week: in progress. | This time next week: bude právě probíhat.
+By the end of June I ___ here for ten years. (work) | will have worked; ’ll have worked | Na konci června tu budu pracovat deset let. | Counted up to a future date: will have done. | Počítáno do data v budoucnu: will have done.
+# fc-office-circle | circle | B2 | Future continuous and future perfect | A busy week | Nabitý týden | Tap the right words.
+At ten tomorrow I’ll {be giving/giving} a presentation. | Zítra v deset budu zrovna prezentovat. | At ten it is going on. | V deset to bude probíhat.
+By lunch we’ll {have sent/have send} all the invoices. | Do oběda všechny faktury odešleme. | All of them done before lunch. | Všechny budou hotové před obědem.
+{By/Until} Monday I’ll have read your text. | Do pondělí si tvůj text přečtu. | By = not later than. | By = nejpozději.
+By the time he {comes/will come}, we’ll have eaten. | Než přijde, budeme najedení. | After by the time use the present. | Po by the time je přítomný čas.
+{Will you be using/Will you be use} the car tonight? | Budeš dnes večer potřebovat auto? | A polite question about plans. | Zdvořilá otázka na plány.
+# fc-trip-order | order | B2 | Future continuous and future perfect | On the road | Na cestě | Put the words in the right order.
+I will be waiting at the gate. | Budu čekat u brány. | will be + -ing. | will be + -ing.
+We will have arrived by six. ; By six we will have arrived. | Do šesti dorazíme. | will have + past participle. | will have + příčestí.
+Will you have finished by then? | Budeš to mít do té doby hotové? | Will + person + have + participle. | Will + osoba + have + příčestí.
+She won’t be working on Friday. ; On Friday she won’t be working. | V pátek nebude pracovat. | won’t be + -ing. | won’t be + -ing.
+They won’t have left yet. | Ještě nebudou pryč. | won’t have + past participle. | won’t have + příčestí.
+# fc-moving-dialogue | dialogue | B2 | Future continuous and future perfect | Moving day | Stěhování | Complete the conversation.
+Sam: Can I visit on Saturday? | Můžu se v sobotu stavit?
+Kim: Better not. We’ll {be packing/be pack} all day. | Radši ne. Budeme celý den balit. | All day it is going on. | Celý den to bude probíhat.
+Sam: And on Sunday? | A v neděli?
+Kim: By Sunday we’ll {have moved/have move} into the new flat. | Do neděle už budeme přestěhovaní. | Finished before Sunday. | Hotové před nedělí.
+Sam: Great. So by then you’ll {have unpacked/be unpacking}? | Skvělé. Takže do té doby budete mít vybaleno? | A finished result by then. | Hotový výsledek do té doby.
+Kim: No chance! We’ll still {be looking/be look} for the kettle. | Ani náhodou! Ještě budeme hledat konvici. | Still going on. | Pořád to bude probíhat.
+# hg-family-quiz | quiz | A2 | Have and have got | Questions and short answers | Otázky a krátké odpovědi | Choose the right words.
+___ you got any brothers? | Have | Do | Are | Máš nějaké bratry? | With got, ask with have. | S got se ptáš pomocí have.
+___ she have a pet? | Does | Has | Is | Má nějakého mazlíčka? | Without got, ask with does. | Bez got se ptáš pomocí does.
+Have you got a bike? Yes, I ___. | have | do | got | Máš kolo? Ano, mám. | The short answer repeats have. | Krátká odpověď opakuje have.
+Do they have a car? No, they ___. | don’t | haven’t | aren’t | Mají auto? Ne, nemají. | A do question takes a do answer. | Na otázku s do se odpovídá s do.
+He ___ got a sister. | hasn’t | doesn’t | isn’t | Nemá sestru. | With got the negative is hasn’t. | S got je zápor hasn’t.
+# hg-day-gap | gap | A2 | Have and have got | Have lunch, have a shower | Have lunch, have a shower | Write the right form of have.
+I always ___ a shower in the morning. | have | Ráno se vždycky sprchuju. | Have a shower: no got. | Have a shower: bez got.
+She ___ lunch at one every day. | has | Obědvá každý den v jednu. | She takes has. | Po she je has.
+We’re ___ dinner. Can I call you later? | having | Večeříme. Můžu ti zavolat později? | Have dinner can take -ing. | Have dinner může mít -ing.
+___ you have a good time yesterday? | Did | Užil sis to včera? | Past question: did + have. | Otázka v minulosti: did + have.
+Let’s ___ a break. | have | Dáme si pauzu. | After let’s use the basic form. | Po let’s je základní tvar.
+# hg-doctor-order | order | A2 | Have and have got | At the doctor’s | U doktora | Put the words in the right order.
+I have got a bad headache. | Strašně mě bolí hlava. | have got + illness. | have got + nemoc.
+Have you got a temperature? | Máte teplotu? | Have + person + got. | Have + osoba + got.
+He hasn’t got any allergies. | Nemá žádné alergie. | hasn’t got + any. | hasn’t got + any.
+Do you have an appointment? | Jste objednaný? | Do + person + have. | Do + osoba + have.
+She doesn’t have a cough. | Nekašle. | doesn’t + have. | doesn’t + have.
+# hg-mistakes-write | write | A2 | Have and have got | Fix have and have got | Oprav have a have got | One thing is wrong. Write the whole sentence correctly.
+Do you have got a minute? | Have you got a minute?; Do you have a minute? | Máš chvilku? | Do and got do not go together. | Do a got k sobě nepatří.
+My flat have got two rooms. | My flat has got two rooms. | Můj byt má dva pokoje. | My flat is it, so has. | My flat je it, proto has.
+I have got breakfast at seven. | I have breakfast at seven. | Snídám v sedm. | Meals take have, never have got. | U jídla je have, nikdy have got.
+He don’t have a phone. | He doesn’t have a phone. | Nemá telefon. | He takes doesn’t. | Po he je doesn’t.
+She has got long hair when she was small. | She had long hair when she was small. | Jako malá měla dlouhé vlasy. | In the past use had, without got. | V minulosti had, bez got.
+# la-job-quiz | quiz | B1 | Like, as, as if | As or like? | As, nebo like? | Choose the right word.
+She works ___ a nurse. | as | like | as if | Pracuje jako zdravotní sestra. | It is really her job. | To je opravdu její práce.
+The water in the lake was ___ ice. | like | as | as if | Voda v jezeře byla jako led. | It was not ice, only similar. | Led to nebyl, jen podobná.
+He talks ___ he knows everything. | as if | as | such as | Mluví, jako by všechno věděl. | As if + a sentence: it seems so. | As if + věta: vypadá to tak.
+We sell fruit ___ apples and pears. | such as | as | as if | Prodáváme ovoce, například jablka a hrušky. | Such as gives examples. | Such as uvádí příklady.
+___ your teacher, I must tell you the truth. | As | Like | As if | Jako váš učitel vám musím říct pravdu. | I really am the teacher. | Učitel opravdu jsem.
+# la-home-circle | circle | B1 | Like, as, as if | Just like at home | Jako doma | Tap the right words.
+Your garden looks {like/as} a park. | Tvoje zahrada vypadá jako park. | Like before a noun: similar. | Like před podstatným jménem: podoba.
+Please leave everything {as/like to} it is. | Nech prosím všechno tak, jak to je. | As + person + verb. | As + osoba + sloveso.
+My shoes are the same {as/like} yours. | Mám stejné boty jako ty. | The same as. | The same as.
+He’s late, {as/like} usual. | Zase jde pozdě jako obvykle. | As usual is a fixed phrase. | As usual je pevné spojení.
+I used an old box {as/like} a table. | Starou bednu jsem použil jako stůl. | It really served as a table. | Jako stůl opravdu sloužila.
+# la-look-order | order | B1 | Like, as, as if | It looks as if | Vypadá to, že | Put the words in the right order.
+You look as if you’re tired. | Vypadáš unaveně. | as if + a sentence. | as if + věta.
+It sounds like a good idea. | To zní jako dobrý nápad. | like + noun. | like + podstatné jméno.
+Do it like this. | Udělej to takhle. | like this is a fixed phrase. | like this je pevné spojení.
+As you know, I’m leaving. ; I’m leaving, as you know. | Jak víš, odcházím. | As you know = jak víš. | As you know = jak víš.
+She sang as she cooked. | Při vaření si zpívala. | As can mean while. | As může znamenat zatímco.
+# la-band-dialogue | dialogue | B1 | Like, as, as if | The new singer | Nová zpěvačka | Complete the conversation.
+Max: Who’s that? She sings {like/as} a professional. | Kdo to je? Zpívá jako profesionálka. | She is similar to one. | Je jí podobná.
+Ola: That’s Nina. She works {as/like} a waitress here. | To je Nina. Pracuje tu jako servírka. | It is her real job. | Je to její skutečná práce.
+Max: She looks {as if/as} she’s enjoying it. | Vypadá, že ji to baví. | As if + a sentence. | As if + věta.
+Ola: {As/Like} I told you, this café has great nights. | Jak jsem ti říkal, v téhle kavárně bývají skvělé večery. | As + person + verb. | As + osoba + sloveso.
+Max: It’s nothing {like/as} the place I know. | Vůbec to nepřipomíná podnik, který znám. | Like before a noun. | Like před podstatným jménem.
+# pc-result-quiz | quiz | B2 | Past perfect continuous | What had happened? | Co se dělo předtím? | Choose the right words.
+Her eyes were red. She ___. | had been crying | has been crying | was cry | Měla červené oči. Plakala. | It explains a result in the past. | Vysvětluje výsledek v minulosti.
+The ground was wet because it ___. | had been raining | has been raining | had raining | Zem byla mokrá, protože před tím pršelo. | The rain was before the wet ground. | Déšť byl dřív než mokrá zem.
+I ___ for an hour when the bus finally came. | had been waiting | have been waiting | am waiting | Čekal jsem už hodinu, když autobus konečně přijel. | How long, up to a past moment. | Jak dlouho až do chvíle v minulosti.
+He was out of breath. He ___. | had been running | has run | is running | Nemohl popadnout dech. Předtím běžel. | The activity before that moment. | Činnost před tou chvílí.
+By noon I ___ forty emails. | had answered | had been answering | have answering | Do poledne jsem odpověděl na čtyřicet e-mailů. | A number of things done: had done. | Počet hotových věcí: had done.
+# pc-kitchen-gap | gap | B2 | Past perfect continuous | How long had they been at it? | Jak dlouho už to dělali? | Write the verb in brackets: had been doing.
+She was tired. She ___ since six. (cook) | had been cooking | Byla unavená. Vařila od šesti. | Since six, up to that past moment. | Od šesti až do té chvíle.
+They ___ for an hour before anyone noticed. (argue) | had been arguing | Hádali se už hodinu, než si toho někdo všiml. | How long before another past moment. | Jak dlouho před jinou minulou chvílí.
+I ___ well, so I went to the doctor. (not sleep) | hadn’t been sleeping; had not been sleeping | Špatně jsem spal, tak jsem šel k doktorovi. | hadn’t been + -ing. | hadn’t been + -ing.
+He ___ there for a year when we met. (live) | had been living | Když jsme se poznali, bydlel tam už rok. | How long up to a past moment. | Jak dlouho až do chvíle v minulosti.
+We ___ all day, so we were hungry. (walk) | had been walking | Celý den jsme chodili, takže jsme měli hlad. | It explains why we were hungry. | Vysvětluje, proč jsme měli hlad.
+# pc-night-circle | circle | B2 | Past perfect continuous | A long night | Dlouhá noc | Tap the right words.
+When I got home, the children {had been playing/have been playing} for hours. | Když jsem přišel domů, děti si už hodiny hrály. | Before a past moment. | Před chvílí v minulosti.
+She {had known/had been knowing} him for years. | Znala ho už léta. | Know is a state verb: no -ing. | Know je stavové sloveso: bez -ing.
+His hands were black. He {had been repairing/was repair} his bike. | Měl černé ruce. Opravoval kolo. | A visible result of an activity. | Viditelný výsledek činnosti.
+I {had read/had been reading} three chapters before dinner. | Před večeří jsem přečetl tři kapitoly. | You count the result: had done. | Počítáš výsledek: had done.
+They {had been driving/have driven} all night and looked terrible. | Celou noc řídili a vypadali hrozně. | The story is in the past. | Vypráví se o minulosti.
+# pc-match-order | order | B2 | Past perfect continuous | Before the final | Před finále | Put the words in the right order.
+We had been training for months. | Trénovali jsme celé měsíce. | had been + -ing. | had been + -ing.
+He had been playing with an injury. | Hrál se zraněním. | had been + -ing. | had been + -ing.
+How long had you been waiting? | Jak dlouho jsi čekal? | How long + had + person + been. | How long + had + osoba + been.
+She hadn’t been feeling well. | Nebylo jí dobře. | hadn’t been + -ing. | hadn’t been + -ing.
+It had been snowing since morning. | Od rána sněžilo. | since + starting point. | since + začátek.

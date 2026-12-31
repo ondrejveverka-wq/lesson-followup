@@ -1,5 +1,6 @@
 module.exports = {
   name: 'Future continuous and future perfect', cz: 'Will be doing, will have done', grammar: true, section: 'Grammar',
+  match: /^future continuous and future perfect/i,
   ids: ['fc-time-circle', 'fc-which-quiz', 'fc-form-gap', 'fc-fix-write'], also: ['future-continuous-quiz', 'future-perfect-gap'],
   intro: 'Will be doing = you are in the middle of it at that time: At eight I’ll be watching the match. Will have done = it is finished before that time: By ten the match will have finished.',
   czIntro: 'Will be doing = v tu chvíli to bude probíhat: At eight I’ll be watching the match. Will have done = do té doby to bude hotové: By ten the match will have finished.',
