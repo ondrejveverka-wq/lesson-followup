@@ -48,7 +48,7 @@ cough | kašel | I have had this {cough} for two weeks. | Tenhle kašel mám už
 prescription | recept (na lék) | You can’t buy this medicine without a {prescription}. | Tenhle lék si bez receptu nekoupíš.
 recover | uzdravit se | It took him a month to {recover}. | Trvalo mu měsíc, než se uzdravil.
 painful | bolestivý | The operation wasn’t {painful} at all. | Operace vůbec nebolela.
-healthy | zdravý | Walking to school is a {healthy} habit. | Chodit do školy pěšky je zdravý zvyk.
+healthy | zdravý | Walking to school keeps me {healthy}. | Chození do školy pěšky mě udržuje zdravou.
 surgery | ordinace | The doctor’s {surgery} is closed on Fridays. | Ordinace je v pátek zavřená.
 lose weight | zhubnout | He wants to {lose weight} before the summer. | Chce do léta zhubnout.
 allergic to | alergický na | I am {allergic to} nuts. | Jsem alergický na ořechy.
@@ -108,3 +108,47 @@ bring up | vychovat | It isn’t easy to {bring up} four children. | Vychovat č
 twin | dvojče | My {twin} looks nothing like me. | Moje dvojče mi není vůbec podobné.
 stepfather | nevlastní otec | Her {stepfather} taught her to drive. | Řídit ji naučil nevlastní otec.
 keep in touch | zůstat v kontaktu | We {keep in touch}, although she lives in Canada. | Zůstáváme v kontaktu, i když žije v Kanadě.
+# words-freetime | B1 | Free time | Volný čas a sport
+spare time | volný čas | In my {spare time} I repair old bikes. | Ve volném čase opravuju stará kola.
+take up | začít s (koníčkem) | I want to {take up} swimming again. | Chci zase začít plavat.
+team | tým, družstvo | Our {team} lost every match last season. | Náš tým loni prohrál každý zápas.
+audience | publikum | The {audience} laughed during the whole play. | Publikum se smálo celou hru.
+exhibition | výstava | There is an {exhibition} of old cameras in the museum. | V muzeu je výstava starých fotoaparátů.
+join | přidat se, vstoupit do | You should {join} a running club. | Měl bys vstoupit do běžeckého klubu.
+coach | trenér | The {coach} shouted at us all the time. | Trenér na nás pořád křičel.
+equipment | vybavení | You can borrow all the {equipment} there. | Všechno vybavení si tam můžeš půjčit.
+bored | znuděný | I was so {bored} that I counted the windows. | Tak jsem se nudil, že jsem počítal okna.
+look forward to | těšit se na | I {look forward to} the weekend from Monday. | Na víkend se těším od pondělka.
+# words-money | B1 | Services and money | Služby a peníze
+borrow | půjčit si (od někoho) | Can I {borrow} ten euros until Friday? | Můžu si půjčit deset eur do pátku?
+lend | půjčit (někomu) | Could you {lend} me your pen, please? | Mohl bys mi prosím půjčit pero?
+save | ušetřit, spořit | I want to {save} enough money for a new laptop. | Chci ušetřit dost peněz na nový notebook.
+owe | dlužit | You still {owe} me for the cinema tickets. | Ještě mi dlužíš za lístky do kina.
+withdraw | vybrat (z bankomatu) | You can {withdraw} money at the post office too. | Peníze si můžeš vybrat i na poště.
+account | účet (v bance) | I opened my first bank {account} when I was fifteen. | První bankovní účet jsem si založil v patnácti.
+insurance | pojištění | Our {insurance} paid for the broken window. | Rozbité okno zaplatilo naše pojištění.
+fine | pokuta | She got a {fine} for parking on the pavement. | Dostala pokutu za parkování na chodníku.
+coin | mince | The machine doesn’t take this {coin}. | Automat tuhle minci nebere.
+change | drobné | Do you have {change} for the coffee machine? | Máš drobné do automatu na kávu?
+# words-society | B1 | Society | Společnost
+law | zákon | The new {law} starts in January. | Nový zákon začne platit v lednu.
+vote | volit | In our country you can {vote} when you are eighteen. | U nás můžeš volit od osmnácti.
+government | vláda | The {government} wants to build more flats. | Vláda chce stavět víc bytů.
+crime | zločin, zločinnost | There is very little {crime} in our town. | V našem městě je velmi málo zločinů.
+thief | zloděj | The {thief} left his own phone in the shop. | Zloděj nechal v obchodě vlastní mobil.
+volunteer | dobrovolník | She works as a {volunteer} in a dogs’ home. | Pracuje jako dobrovolnice v psím útulku.
+poverty | chudoba | Many children there live in {poverty}. | Mnoho dětí tam žije v chudobě.
+equal | rovný, stejný | Everybody should have {equal} chances. | Každý by měl mít stejné šance.
+charity | charita | They gave all the money to {charity}. | Všechny peníze dali na charitu.
+citizen | občan | Every {citizen} over fifteen has an identity card. | Každý občan nad patnáct let má občanku.
+# words-nature | B1 | Nature and geography | Příroda a zeměpis
+environment | životní prostředí | Plastic bags are bad for the {environment}. | Igelitové tašky škodí životnímu prostředí.
+pollution | znečištění | Air {pollution} is worse in winter. | V zimě je znečištění vzduchu horší.
+recycle | recyklovat, třídit | We {recycle} paper, glass and plastic. | Třídíme papír, sklo a plast.
+flood | povodeň | The {flood} destroyed two bridges. | Povodeň zničila dva mosty.
+endangered | ohrožený (druh) | The tiger is an {endangered} animal. | Tygr je ohrožené zvíře.
+coast | pobřeží | They live in a small town on the {coast}. | Bydlí v malém městě na pobřeží.
+border | hranice | We crossed the {border} without a passport check. | Hranici jsme přejeli bez kontroly pasů.
+species | (živočišný) druh | This {species} of frog is only two centimetres long. | Tento druh žáby měří jen dva centimetry.
+protect | chránit | We should {protect} old trees. | Měli bychom chránit staré stromy.
+mild | mírný (o počasí) | Winters by the sea are usually {mild}. | Zimy u moře bývají mírné.
