@@ -1478,7 +1478,7 @@ ${groups.map(([L, ks]) => `## Exercises ${L}${LEVEL_NAME[L] ? ' (' + LEVEL_NAME[
 - [Terms](${SITE}/terms.html)
 `;
 /* the big roads (tools/ways): practice/road-b1.html ... */
-require('../ways/build.js')({ ROOT, EX, HID, slugs, TOPIC, W, page: mkPage, plain, esc, json }).forEach((x) => console.log('road ' + x));
+require('../ways/build.js')({ ROOT, EX, HID, slugs, TOPIC, W, page: mkPage, plain, esc, json, WHY: (k) => (D.EXPLAIN || {})[k] }).forEach((x) => console.log('road ' + x));
 W('llms.txt', llms);
 console.log(`exercise pages ${slugs.length} and ${Object.keys(HID).length} hidden, lesson pages ${DIG.length}, sitemap urls ${urls.length}`);
 

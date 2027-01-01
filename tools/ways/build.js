@@ -11,12 +11,26 @@
        r: rule | Czech      x: example | Czech                   the card
        learn: slug slug     use: what it trains | Czech | slug slug
      check: hid-slug hid-slug                                    the last practice of the stage, 12 new questions, hidden exercises (tools/roads/…hidden…)
+   Only on an exam road (its stages are called rounds):
+     pass: 44 | 55                                               points to pass | our goal
+     date: 2027-05-03 | 3 May 2027 | 3. května 2027              the first day of the exam; "date: own" = the student types it
+     part: 3 | Short answers | Krátké odpovědi | 16 | les-mat-3 | slug slug     one part of the exam: points, its lesson, its practice sets (- = none)
+     test: own-1 | Our test | Náš test | 40 70 | hid-slug hid-slug ...          one hidden exercise for each part, in order; minutes for listening and for reading (0 0 = no clock)
+     official: spring-2024 | Spring 2024 | Jaro 2024 | https://...              a real test somewhere else, the student types the points in
+     day: what | Czech | text | Czech                            what the exam day looks like
+     a practice can have, instead of learn:
+       lesson: les-mat-3                                         a fixed part: the lesson, its easy and exam task, then the sets of learn: (no card needed; short: Part 3)
+       weak: 1                                                   the weakest part (2 = the second one ...): its lesson the first time, then its sets
+       take: check                                               a test, for example the first check
+     check: own-1                                                the round ends with a test
+   Lessons are in tools/ways/*-lessons.txt: # id | level | title | Czech, then want: how: trap: (English | Czech), together: text, step: question | answer | Czech, easy: and exam: a hidden exercise.
+   A recording that does not exist yet (practice/audio) is left out by itself: the lesson goes on without it and a test offers only the reading half.
    The build stops on a missing exercise, one used twice, a check that is not hidden, or a line without Czech. */
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm');
-const PARTS = { 'Grammar': ['Gramatika', 'gram'], 'New words': ['Nová slova', 'words'], 'Reading': ['Čtení', 'book'], 'Listening': ['Poslech', 'ear'], 'Spelling': ['Pravopis', 'pen'], 'Change the word': ['Změň slovo', 'word'], 'Rewrite the sentence': ['Přepiš větu', 'sent'] };
+const PARTS = { 'Grammar': ['Gramatika', 'gram'], 'New words': ['Nová slova', 'words'], 'Reading': ['Čtení', 'book'], 'Listening': ['Poslech', 'ear'], 'Spelling': ['Pravopis', 'pen'], 'Change the word': ['Změň slovo', 'word'], 'Rewrite the sentence': ['Přepiš větu', 'sent'], 'Words by theme': ['Slovíčka podle témat', 'words'], 'Phrasal verbs': ['Frázová slovesa', 'words'], 'Words that go together': ['Slova, která patří k sobě', 'words'] };
 function parse(file) {
-  const R = { st: [] }; let st = null, p = null, no = 0;
+  const R = { st: [], parts: [], tests: [], off: [], day: [] }; let st = null, p = null, no = 0;
   const die = (m) => { throw new Error(`${path.basename(file)} line ${no}: ${m}`); };
   const cut = (s, n) => { const a = s.split(/\s*\|\s*/).map((x) => x.trim()); if (a.length !== n || a.some((x) => !x)) die(`${n} fields expected: ${s}`); return a; };
   for (const raw of fs.readFileSync(file, 'utf8').split('\n')) {
@@ -28,6 +42,16 @@ function parse(file) {
       const [, k, v] = m, on = () => p || die(k + ' before a practice');
       if (k === 'lead') R.lead = cut(v, 2);
       else if (k === 'soon') st.soon = cut(v, 2);
+      else if (k === 'pass') R.pass = cut(v, 2).map(Number);
+      else if (k === 'date') R.date = v === 'own' ? ['own'] : cut(v, 3);
+      else if (k === 'part') { const [no_, n, c, pt, les, sets] = cut(v, 6); if (+no_ !== R.parts.length + 1) die('parts go 1, 2, 3'); R.parts.push({ n, c, pt: +pt, les: les === '-' ? '' : les, l: sets === '-' ? [] : sets.split(/\s+/) }); }
+      else if (k === 'test') { const [id, n, c, m, l] = cut(v, 5); R.tests.push({ id, n, c, m: m.split(/\s+/).map(Number), l: l.split(/\s+/) }); }
+      else if (k === 'official') { const [id, n, c, u] = cut(v, 4); R.off.push({ id, n, c, u }); }
+      else if (k === 'day') R.day.push(cut(v, 4));
+      else if (k === 'weak') Object.assign(on(), { k: 'weak', w: +v });
+      else if (k === 'lesson') on().L = v;
+      else if (k === 'take') Object.assign(on(), { k: 'test', T: v });
+      else if (k === 'check' && R.parts.length) { st.p.push({ n: 'Test', c: 'Test', k: 'check', r: [], x: [], l: [], T: v }); p = null; }
       else if (k === 'check') { st.p.push({ n: 'Check', c: 'Kontrola', k: 'check', r: [], x: [], l: v.split(/\s+/) }); p = null; }
       else if (k === 'kind') on().k = /^(read|listen)$/.test(v) ? v : die('kind is read or listen');
       else if (k === 'topic') on().t = v;
@@ -40,29 +64,69 @@ function parse(file) {
   }
   return R;
 }
+/* the lessons about one part of an exam */
+function lessons() {
+  const L = {};
+  for (const f of fs.readdirSync(__dirname).filter((x) => x.endsWith('-lessons.txt'))) { let o = null;
+    fs.readFileSync(path.join(__dirname, f), 'utf8').split('\n').forEach((raw, i) => {
+      const l = raw.trim(), die = (m) => { throw new Error(`${f} line ${i + 1}: ${m}`); }; if (!l || l.startsWith('//')) return;
+      if (l.startsWith('# ')) { const a = l.slice(2).split(/\s*\|\s*/); if (a.length !== 4) die('# id | level | title | Czech'); L[a[0]] = o = { n: a[2], c: a[3], want: [], how: [], trap: [], step: [] }; return; }
+      const m = l.match(/^(want|how|trap|step|together|easy|exam): (.+)$/); if (!m || !o) die('what is this: ' + l);
+      const a = m[2].split(/\s*\|\s*/); if (m[1] === 'step' ? a.length !== 3 : /^(want|how|trap)$/.test(m[1]) && a.length !== 2) die('a field is missing');
+      if (Array.isArray(o[m[1]])) o[m[1]].push(a); else o[m[1]] = m[2];
+    }); }
+  for (const k in L) for (const x of ['want', 'how', 'trap', 'step', 'together', 'easy', 'exam']) if (!L[k][x] || !L[k][x].length) throw new Error(`lesson ${k} has no ${x}:`);
+  return L;
+}
 /* way.css is written plainly; here every rule gets the long prefix and !important that the shared styles of Practice make necessary */
 function css(src) {
   const P = 'html:not(#z):not(#z):not(#y) body[data-sec] ';
   const one = (sel, body) => sel.split(',').map((x) => { x = x.trim(); return x.startsWith('dark') ? x.replace(/^dark/, 'html.ecb-night:not(#z):not(#z):not(#y) body[data-sec]') : P + x; }).join(',') + '{' + body.split(';').filter((x) => x.trim()).map((d) => { const [, k, v] = d.match(/^\s*([\w-]+)\s*:\s*([\s\S]+)$/); return k.startsWith('--') ? `${k}:${v}` : `${k}:${v}!important` + (k === 'color' ? `;-webkit-text-fill-color:${v}!important` : ''); }).join(';') + '}';
   return '/* GENERATED by tools/ways/build.js from tools/ways/way.css. Do not edit by hand. */\n' + src.replace(/\/\*[\s\S]*?\*\//g, '').split('\n').filter((l) => l.trim()).map((l) => { const m = l.trim().match(/^(@media[^{]+)\{(.*)\}$/); const rules = (t) => t.replace(/([^{}]+)\{([^{}]*)\}/g, (_, a, b) => one(a, b)); return m ? `${m[1]}{${rules(m[2])}}` : rules(l); }).join('\n') + '\n';
 }
-module.exports = ({ ROOT, EX, HID, slugs, TOPIC, W, page, plain, esc, json }) => {
+module.exports = ({ ROOT, EX, HID, slugs, TOPIC, W, page, plain, esc, json, WHY }) => {
   /* the Czech titles the site already has (assets/cz-ui-*.js) */
   const CZ = {}, box = { window: { LF_CZ_D: [] } }; vm.createContext(box);
   for (const f of fs.readdirSync(path.join(ROOT, 'assets')).filter((x) => /^cz-ui-.*\.js$/.test(x))) vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets', f), 'utf8'), box);
   box.window.LF_CZ_D.forEach((d) => Object.assign(CZ, d)); const czOf = (t) => (typeof CZ[t] === 'string' ? CZ[t] : '');
   W('practice/way.css', css(fs.readFileSync(path.join(__dirname, 'way.css'), 'utf8')));
+  /* listenings that are written but wait for their recording (tools/roads/*.wait.txt): a road may name them already, they join by themselves once they are on the site */
+  const wait = new Set(fs.readdirSync(path.join(ROOT, 'tools/roads')).filter((x) => x.endsWith('.wait.txt')).flatMap((x) => [...fs.readFileSync(path.join(ROOT, 'tools/roads', x), 'utf8').matchAll(/^# ([a-z0-9-]+)/gm)].map((m) => m[1]))), late = (k) => wait.has(k) && !EX[k];
+  const LES = lessons(), sound = (k) => !(EX[k] && EX[k].audio) || fs.existsSync(path.join(ROOT, 'practice', EX[k].audio));
   const useful = require('./useful.js')(EX, slugs, TOPIC), all = new Set(slugs), made = [];
   for (const f of fs.readdirSync(__dirname).filter((x) => /^[a-z0-9-]+\.txt$/.test(x) && fs.readFileSync(path.join(__dirname, x), 'utf8').startsWith('# ') && /^# \S+ \| (level|exam) \|/.test(fs.readFileSync(path.join(__dirname, x), 'utf8'))).sort()) {
     const R = parse(path.join(__dirname, f)), used = new Set(), names = {}, die = (m) => { throw new Error(`tools/ways/${f}: ${m}`); };
     if (!R.lead) die('no lead');
+    /* exam roads: parts, lessons, tests */
+    const hidden = (k, w) => { if (!(k in HID)) die(`${w}: no hidden exercise ${k}`); return k; }, tid = new Set([...R.tests, ...R.off].map((t) => t.id)), les = {};
+    const useLes = (id) => { const x = LES[id]; if (!x) die('no lesson ' + id); les[id] = { ...x, easy: sound(hidden(x.easy, id)) ? x.easy : '', exam: sound(hidden(x.exam, id)) ? x.exam : '' }; names[x.easy] = plain(EX[x.easy].title); names[x.exam] = plain(EX[x.exam].title); };
+    R.parts.forEach((p, i) => {
+      if (!(p.pt > 0)) die('points of part ' + (i + 1));
+      if (p.les) useLes(p.les);
+      p.l = p.l.filter((k) => !late(k)).filter((k) => { if (!all.has(k) && !(k in HID)) die('no exercise ' + k); if (used.has(k)) die('used twice: ' + k); used.add(k); names[k] = plain(EX[k].title); return sound(k); });
+      if (!p.l.length && !p.les) die(`part ${i + 1} has no lesson and no sets`);
+    });
+    R.st.forEach((s) => s.p.forEach((p) => { if (p.T || p.k === 'check') return; const n = p.l.length; p.l = p.l.filter((k) => !late(k)); if (p.us) { p.us = p.us.filter((k) => !late(k)); if (!p.us.length) { delete p.us; delete p.u; } } if (n && !p.l.length) p.late = 1; }));
+    R.tests.forEach((t) => {
+      if (t.l.length !== R.parts.length) die(`test ${t.id}: one exercise for each of the ${R.parts.length} parts`); t.l.forEach((k) => hidden(k, 'test ' + t.id));
+      const P = t.l.map((k) => { const e = EX[k], w = WHY(k) || [], first = Array.isArray((w[0] || [])[0]) ? w[0] : w, cz = HID[k].cz || {};
+        const why = Array.isArray(w) ? Object.fromEntries(w.filter((x) => Array.isArray(x)).map((x) => [x[0], [x[1], x[2]]])) : {};
+        return { t: plain(e.title).replace(/^[^,:]+, /, ''), d: e.before || e.instructions, ty: e.type, ...(e.type === 'listen' ? { au: sound(k) ? e.audio : '', w: e.lines } : {}), ...(e.pages ? { pg: e.pages.flat(), sp: !!e.split } : {}), it: e.items.map((x, j) => ({ q: x.q || x.text, ...(x.options ? { o: x.options, a: x.answer } : { a: [].concat(x.answer) }), ...(why[j] ? { y: why[j] } : {}), ...(x.cz || cz[x.q || x.text] ? { c: x.cz || cz[x.q || x.text] } : {}) })) }; });
+      P.forEach((p, i) => p.it.forEach((x, j) => { if (!x.y) die(`test ${t.id}, part ${i + 1}, question ${j + 1}: no reason`); }));
+      t.q = P.map((p) => p.it.length); t.ls = P.map((p) => (p.ty === 'listen' ? 1 : 0)); t.ok = P.every((p) => p.ty !== 'listen' || p.au) ? 1 : 0; delete t.l;
+      W(`practice/ways/${R.id}-${t.id}.json`, JSON.stringify({ p: P }));
+    });
     R.st.forEach((s, i) => {
       if (!s.p.length !== !!s.soon) die(`stage ${i + 1} needs practices, or a line soon:`);
       if (s.p.length && s.p[s.p.length - 1].k !== 'check') die(`stage ${i + 1} has no check`);
       s.p.forEach((p) => {
-        if (p.k !== 'check' && !p.r.length) die(`no card: ${p.n}`);
+        if (p.T && !tid.has(p.T)) die('no test ' + p.T);
+        if (p.k === 'weak' && !(p.w >= 1 && p.w <= R.parts.length)) die('weak: a number');
+        if (p.T || p.k === 'weak') { (p.us || []).forEach((k) => { if (!all.has(k)) die('no exercise ' + k); if (used.has(k)) die('used twice: ' + k); used.add(k); names[k] = plain(EX[k].title); }); if (p.t && !fs.existsSync(path.join(ROOT, 'practice', p.t))) die('no page ' + p.t); return; }
+        if (p.L) useLes(p.L); else if (p.k !== 'check' && !p.r.length) die(`no card: ${p.n}`);
+        if (p.L) p.l = p.l.filter((k) => { if (!all.has(k)) die('no exercise ' + k); if (sound(k)) return true; if (used.has(k)) die('used twice: ' + k); used.add(k); return false; });
         if (p.k === 'gram' && !(p.sh && p.sh.length < 22)) die('short: two or three words for the map: ' + p.n); if (p.t && !fs.existsSync(path.join(ROOT, 'practice', p.t))) die('no page ' + p.t);
-        if (!p.l.length) die('no exercises: ' + p.n);
+        if (!p.l.length && !p.L && !p.late) die('no exercises: ' + p.n);
         for (const k of p.l.concat(p.us || [])) {
           if (!(all.has(k) || k in HID)) die('no exercise ' + k); if (used.has(k)) die('used twice: ' + k);
           if ((k in HID) !== (p.k === 'check')) die(`${k}: only a check has hidden exercises, and only those`);
@@ -77,9 +141,11 @@ module.exports = ({ ROOT, EX, HID, slugs, TOPIC, W, page, plain, esc, json }) =>
     W(`practice/ways/${R.id}.json`, JSON.stringify({ skills }));
     /* which skill an exercise of the road trains, for "Most to gain" */
     const sk = {}; R.st.forEach((s) => s.p.forEach((p) => { p.l.forEach((k) => { sk[k] = p.k === 'read' ? 'Reading' : p.k === 'listen' ? 'Listening' : 'Grammar'; }); (p.us || []).forEach((k) => { sk[k] = p.u[0]; }); }));
-    const data = { id: R.id, kind: R.kind, lv: R.lv, n: R.n, c: R.c, lead: R.lead, st: R.st, x: names, sk, extra };
+    R.parts.forEach((p, i) => { p.l.forEach((k) => { sk[k] = 'Part ' + (i + 1); }); });
+    const exam = R.parts.length ? { pass: R.pass, date: R.date, parts: R.parts, les, tests: R.tests, off: R.off, day: R.day } : {};
+    const data = { id: R.id, kind: R.kind, lv: R.lv, n: R.n, c: R.c, lead: R.lead, st: R.st, x: names, sk, extra, ...exam };
     page({ file: `road-${R.id}.html`, title: `Your ${R.lv} road \u00b7 Lesson Follow Up`, desc: plain(R.lead[0]), noindex: true,
-      body: `<noscript><p>The road needs JavaScript.</p></noscript><div id="way" class="cz-skip"><h1>Your ${esc(R.lv)} road</h1><p>${esc(R.lead[0])}</p></div><link rel="stylesheet" href="way.css?v=0"><script>window.WAY=${json(data)};</script><script src="way.js?v=0" defer></script>` });
+      body: `<noscript><p>The road needs JavaScript.</p></noscript><div id="way" class="cz-skip"><h1>Your ${esc(R.lv)} road</h1><p>${esc(R.lead[0])}</p></div><link rel="stylesheet" href="way.css?v=0"><script>window.WAY=${json(data)};</script>${R.tests.length ? '<script src="way-exam.js?v=0" defer></script>' : ''}<script src="way.js?v=0" defer></script>` });
     made.push(`${R.id}: ${R.st.filter((s) => s.p.length).length} of ${R.st.length} stages, ${R.st.reduce((a, s) => a + s.p.length, 0)} practices, ${extra} extra`);
   }
   return made;

@@ -2035,7 +2035,7 @@ function startPlayer() {
         if (!WY.p) { go.textContent = WY.home.includes('#') ? 'Back to Practise →' : 'Back to my road →'; go.href = WY.home; row.replaceChildren(...(WY.home.includes('#') ? [go, nextB] : [go])); nextB.className = 'btn ghost finnext'; }
         else {
           pathSay = el('div', 'pathsay'); const dots = el('div', 'pathdots'); WY.s.forEach((x, i) => dots.append(el('i', i <= WY.i ? 'on' : ''))); pathSay.append(dots, el('b', '', `${WY.i + 1} of ${WY.s.length} steps done`));
-          if (nx) { go.textContent = nx[0] === 'c' ? 'Next: the rule →' : 'Next step →'; go.href = nx[0] === 'c' ? `${WY.home}?p=${WY.p}&s=${WY.i + 1}` : `e/${nx[1]}.html?${w}&s=${WY.i + 1}`; }
+          if (nx) { go.textContent = { c: 'Next: the rule →', m: 'Next: the lesson →' }[nx[0]] || 'Next step →'; go.href = /^[cmt]$/.test(nx[0]) ? `${WY.home}?p=${WY.p}&s=${WY.i + 1}` : `e/${nx[1]}.html?${w}&s=${WY.i + 1}`; }
           else {
             go.textContent = 'Finish →'; go.href = `${WY.home}?p=${WY.p}&end=1`;
             const m = /^(\d+)\.(\d+)$/.exec(WY.p); /* "5 easy minutes" (p = w) move nobody forward */
