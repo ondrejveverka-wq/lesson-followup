@@ -1,0 +1,51 @@
+# hid-les-mat-1-easy | B1 | Maturita: exam practice | Lesson, Part 1: an easy one | Lekce, část 1: lehká | Choose the right picture.
+before: Say the names of the pictures first.
+Man/m1: Would you like tea or coffee?
+Woman/f1: Neither, thanks. It’s too hot. Could I just have a glass of milk?
+? What does the woman want? | pic:1f95b milk | pic:1f375 tea | pic:2615 coffee | pic:1f377 wine | Co si žena přeje? | “Could I just have a glass of milk?” | Chce jen sklenici mléka.
+
+# hid-les-mat-1-exam | B1 | Maturita: exam practice | Lesson, Part 1: like in the test | Lekce, část 1: jako v testu | Choose the right picture.
+before: Say the names of the pictures first. Two or three of them will be mentioned.
+Woman/f1: What did you do on Sunday? Did you go skiing?
+Man/m1: We wanted to, but there wasn’t enough snow. So we took the bikes out, and after ten minutes mine broke.
+Woman/f1: Oh no. So you went home?
+Man/m1: No, we left them at my brother’s and went to the swimming pool with his kids. I can still feel it in my arms.
+? What did the man spend Sunday doing? | pic:1f3ca swimming | pic:26f7 skiing | pic:1f6b4 cycling | pic:1f3c3 running | Co muž v neděli dělal? | There was no snow, the bike broke, and then they “went to the swimming pool”. | Sníh nebyl, kolo se rozbilo, a tak šli plavat.
+
+# hid-les-mat-2-easy | B1 | Maturita: exam practice | Lesson, Part 2: an easy one | Lekce, část 2: lehká | Is the sentence true or false?
+before: Which word in the sentence matters most?
+Woman/f1: Is that your sister in the photo?
+Man/m1: No, that’s my cousin Eva. I haven’t got any sisters, only two brothers.
+? The man has a sister. | False | True | Muž má sestru. | “I haven’t got any sisters”. | Sestru nemá, jen dva bratry.
+
+# hid-les-mat-2-exam | B1 | Maturita: exam practice | Lesson, Part 2: like in the test | Lekce, část 2: jako v testu | Is the sentence true or false?
+before: Which word in the sentence matters most?
+Man/m1: How’s your new flat?
+Woman/f1: Small, and the neighbours have a drum kit. But I walk to work in five minutes. I used to spend two hours a day on trains.
+Man/m1: So you don’t regret it?
+Woman/f1: I did, for about a week. Now you couldn’t pay me to go back.
+? The woman would like to return to her old flat. | False | True | Žena by se chtěla vrátit do starého bytu. | “You couldn’t pay me to go back”. She felt sorry only for a week. | Zpátky by nešla ani za peníze. Litovala jen asi týden.
+
+# hid-les-mat-3-easy | B1 | Maturita: exam practice | Lesson, Part 3: an easy one | Lekce, část 3: lehká | Answer with three words at most.
+before: What are you looking for: a number, a day or a place?
+Guide/f1: The castle is about three kilometres from here. We’ll meet in front of the post office and walk there together.
+= Where will the group meet? | in front of the post office; the post office; post office; at the post office; outside the post office; in front of post office | Kde se skupina sejde? | “We’ll meet in front of the post office”. Two words are enough: post office. | Před poštou. Stačí dvě slova: post office.
+
+# hid-les-mat-3-exam | B1 | Maturita: exam practice | Lesson, Part 3: like in the test | Lekce, část 3: jako v testu | Answer with three words at most.
+before: What are you looking for: a number, a day or a place?
+Woman/f1: Thank you for calling Harbour Cinema. Tickets for the Friday show normally cost nine pounds, and students pay seven. This Friday, however, we’re celebrating our birthday, so everybody pays only five pounds fifty.
+= How much is a ticket this Friday? | 5.50; £5.50; 5,50; five pounds fifty; five fifty; 5.50 pounds; £5,50; 5 pounds 50 | Kolik stojí lístek tento pátek? | Nine and seven are the usual prices: this Friday “everybody pays only five pounds fifty”. | Devět a sedm jsou běžné ceny, tento pátek platí všichni 5,50.
+
+# hid-les-mat-4-easy | B1 | Maturita: exam practice | Lesson, Part 4: an easy one | Lekce, část 4: lehká | Choose A, B, C or D.
+before: Read the question and the four answers first.
+Woman/f1: Hello, it’s Mrs Green from number six. Your dog’s in my garden again. He’s lovely, but he’s eating my flowers. Could you come and get him, please?
+? What does Mrs Green want? | that somebody takes the dog home | a dog like this one | some new flowers | help in the garden | Co chce paní Greenová? | “Could you come and get him, please?” | Aby si pro psa někdo přišel.
+
+# hid-les-mat-4-exam | B1 | Maturita: exam practice | Lesson, Part 4: like in the test | Lekce, část 4: jako v testu | Choose A, B, C or D.
+before: Read the question and the four answers first.
+Man/m1: Shall we take the train on Saturday? It’s the fastest.
+Woman/f1: Have you seen the prices? We could ask your dad for the car.
+Man/m1: He needs it. And the bus takes five hours.
+Woman/f1: I know, but it’s a third of the price, and we can sleep on the way.
+Man/m1: Fine. But you’re buying the sandwiches.
+? How are they going to travel? | by bus | by train | by car | by plane | Jak pojedou? | The woman says it is “a third of the price”, and he agrees: “Fine”. | Autobus stojí třetinu a muž souhlasí.

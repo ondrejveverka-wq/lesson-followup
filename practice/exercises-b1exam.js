@@ -10,7 +10,7 @@ const ADD = {
     shuffle: false,
     title: 'Reading Part 5: Is your phone to blame?',
     description: 'Exam task: a short news text with gaps. Choose the word that fits. Tip: look at what comes after the gap (-ing, with, a noun).',
-    instructions: 'The sentences go in text order. Choose the word that fits each gap.',
+    shuffle: false, instructions: 'The sentences go in text order. Choose the word that fits each gap.',
     items: [
       { q: '(Last year, a young woman in the USA took two big technology companies to court. She said their apps had made her unhappy and worried.) She started using them when she was nine, and she spent several hours a day ___ videos and photos.', options: ['watching', 'watch', 'to watch', 'watched'], answer: 0, explain: 'spend time + -ing: spend hours watching.' },
       { q: 'In March, the court ___ the companies responsible.', options: ['found', 'made', 'kept', 'took'], answer: 0, explain: 'find someone responsible = decide in court that it is their fault.' },

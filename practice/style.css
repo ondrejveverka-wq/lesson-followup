@@ -348,6 +348,8 @@ img[src$=".svg"].facepic{object-fit:contain;background:#fff;padding:14%}
 .lopt.ok{border-color:var(--ok);background:var(--ok);color:#fff}
 .lopt.bad{border-color:var(--bad);color:var(--bad);text-decoration:line-through}
 .lopt:disabled{cursor:default}
+.lopts.lpics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:340px}.lopt.lpic{display:flex;align-items:center;justify-content:center;gap:8px;min-height:92px;}.lopt.lpic img{width:64px;height:64px}html:not(#z):not(#y) body .lopt.lpic{background:#FFFDF8!important;color:#0E1A33!important}.lopt.lpic.sel{box-shadow:0 0 0 3px #2B5EA6}.lopt.lpic.ok{box-shadow:0 0 0 3px #2e8b57}.lopt.lpic.bad{box-shadow:0 0 0 3px #c0392b}.lopt.lpic.ok::after{color:#1f6b41}.lopt.lpic.bad{text-decoration:none}.lopt.lpic.bad::after{color:#a13022}
+@media (min-width:700px){.lopts.lpics{grid-template-columns:repeat(4,minmax(0,1fr));max-width:600px}}
 .lextra{margin-top:18px;border-top:1px dashed #e6e1dc;padding-top:8px}
 .ltext{background:#FBF8F4;border-radius:12px;padding:12px 16px;margin-top:10px}
 .ltext .tl{margin:6px 0;font-size:16px;line-height:1.5}

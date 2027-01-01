@@ -1,0 +1,148 @@
+# les-mat-1 | B1 | Part 1: choose the picture | Část 1: vyber obrázek
+want: You hear four short recordings. For each one you choose one picture out of four. Every picture is worth two points. | Uslyšíš čtyři krátké nahrávky. Ke každé vybereš jeden obrázek ze čtyř. Každý obrázek je za dva body.
+want: You hear each recording twice. | Každou nahrávku uslyšíš dvakrát.
+how: Look at the pictures first and say their names in English in your head. | Nejdřív se podívej na obrázky a v duchu si je pojmenuj anglicky.
+how: During the first listening, put a small mark at every picture you hear about. | Při prvním poslechu si udělej značku u každého obrázku, o kterém se mluví.
+how: During the second listening, find out why three of them are wrong. | Při druhém poslechu zjisti, proč tři z nich nesedí.
+together: “I wanted to take the bus, but it was full, so I walked. I’ll need new shoes soon.” How did the woman get there? Bus, car, bike or on foot?
+step: What are we looking for? | How she really got there. | Jak se tam opravdu dostala.
+step: Which pictures do we hear about? | The bus and walking. | Autobus a chůze.
+step: Which word changes the plan? | “But.” The bus was full, so she walked. | „But“. Autobus byl plný, tak šla pěšky.
+trap: You hear the words for two or three pictures. A word you hear is not the answer yet. | Uslyšíš slova ke dvěma nebo třem obrázkům. Slyšet slovo ještě neznamená, že je to odpověď.
+trap: Listen for “but”, “in the end”, “instead” and “not any more”. The plan often changes there. | Poslouchej „but“, „in the end“, „instead“ a „not any more“. Tam se plán často mění.
+easy: hid-les-mat-1-easy
+exam: hid-les-mat-1-exam
+
+# les-mat-2 | B1 | Part 2: true or false, listening | Část 2: pravda, nebo ne (poslech)
+want: You hear a conversation and decide if eight sentences are true or false. One sentence is worth one point. | Uslyšíš rozhovor a rozhodneš, jestli je osm vět pravdivých. Jedna věta je za jeden bod.
+want: The sentences go in the same order as the conversation. | Věty jdou ve stejném pořadí jako rozhovor.
+how: Read the sentences before you listen and underline one word that matters in each of them. | Přečti si věty před poslechem a v každé podtrhni jedno důležité slovo.
+how: Expect other words. “She got there late” can sound like “the film had already started”. | Čekej jiná slova. „She got there late“ může v nahrávce znít „the film had already started“.
+how: If you miss one sentence, go on to the next one. You will hear everything again. | Když ti jedna věta uteče, pokračuj další. Všechno uslyšíš znovu.
+together: The sentence: “Tom paid for the dinner.” The recording: “Tom wanted to pay, but I’d already done it.”
+step: Which word matters? | Paid. | Zaplatil.
+step: What did Tom do? | He only wanted to pay. | Jen chtěl zaplatit.
+step: Is it true or false? | False. Somebody else had paid. | Nepravda. Zaplatil už někdo jiný.
+trap: Small words decide: only, all, never, already, usually. | Rozhodují malá slova: only, all, never, already, usually.
+trap: The sentence is false also when only one part of it is wrong. | Věta je nepravdivá i tehdy, když nesedí jen jedna její část.
+easy: hid-les-mat-2-easy
+exam: hid-les-mat-2-exam
+
+# les-mat-3 | B1 | Part 3: short answers | Část 3: krátké odpovědi
+want: You hear one longer recording and answer eight questions with three words at most. One answer is worth two points, so this part is worth sixteen. | Uslyšíš jednu delší nahrávku a na osm otázek odpovíš nejvýš třemi slovy. Jedna odpověď je za dva body, celá část za šestnáct.
+want: You can write numbers as numbers. | Čísla můžeš psát číslicemi.
+how: Read the question and decide what is missing: a number, a day, a place, a thing, a name? | Přečti si otázku a řekni si, co hledáš: číslo, den, místo, věc, jméno?
+how: Write the word you hear. Don’t write a whole sentence. | Napiš slovo, které slyšíš. Nepiš celou větu.
+how: One name is spelled letter by letter. Practise the letters that Czechs mix up: A, E and I, then G and J. | Jedno jméno ti vyhláskují. Procvič si písmena, která se Čechům pletou: A, E a I, potom G a J.
+together: “The course usually starts on Monday, but next week is a holiday, so we begin on Tuesday.” What day does the course start next week?
+step: What are we looking for? | A day. | Den.
+step: Which days do you hear? | Monday and Tuesday. | Pondělí a úterý.
+step: Which word changes the plan? | “But.” The answer is Tuesday. | „But“. Odpověď je úterý.
+trap: You often hear two numbers or two days. The first one is usually the old plan. | Často uslyšíš dvě čísla nebo dva dny. To první bývá starý plán.
+trap: Four words are too many, even when the answer is in them. | Čtyři slova jsou moc, i když je v nich správná odpověď.
+easy: hid-les-mat-3-easy
+exam: hid-les-mat-3-exam
+
+# les-mat-4 | B1 | Part 4: four short recordings | Část 4: čtyři krátké nahrávky
+want: You hear four short recordings and choose A, B, C or D. One answer is worth two points. | Uslyšíš čtyři krátké nahrávky a vybereš A, B, C nebo D. Jedna odpověď je za dva body.
+want: The questions ask why somebody is calling, what the problem is or what people decide. | Otázky se ptají, proč někdo volá, v čem je problém nebo na čem se lidé domluví.
+how: Read the question and the four answers before the recording starts. | Přečti si otázku a čtyři odpovědi, než nahrávka začne.
+how: Listen to the end. The decision often comes in the last sentence. | Poslouchej do konce. Rozhodnutí často přijde až v poslední větě.
+how: The right answer usually says the same thing with other words. | Správná odpověď většinou říká totéž jinými slovy.
+together: “I love this coat, and the colour’s perfect. It’s even cheaper than I thought. I just can’t close it.” What is wrong with the coat?
+step: What does she like? | The colour and the price. | Barva a cena.
+step: What can’t she do? | She can’t close it. | Nemůže ho zapnout.
+step: Say it with other words. | It is too small. | Je moc malý.
+trap: All four answers are mentioned, or nearly. Ask about each of them: does the speaker really say this? | Nahrávka se dotkne skoro všech odpovědí. U každé se ptej: opravdu to mluvčí říká?
+trap: Two people can want different things. Listen for what they agree on. | Dva lidé můžou chtít každý něco jiného. Poslouchej, na čem se shodnou.
+easy: hid-les-mat-4-easy
+exam: hid-les-mat-4-exam
+
+# les-mat-5 | B1 | Part 5: short texts | Část 5: krátké texty
+want: You read five short texts and answer one question about each. One answer is worth two points. | Přečteš si pět krátkých textů a ke každému odpovíš na jednu otázku. Jedna odpověď je za dva body.
+want: The question can ask about a detail, a reason or the best title. | Otázka se může ptát na detail, na důvod nebo na nejlepší název.
+how: Read the question first, then the text. | Nejdřív si přečti otázku, potom text.
+how: Find the sentence that answers the question and put your finger on it. | Najdi větu, která na otázku odpovídá, a dej na ni prst.
+how: For the best title, ask what the whole text is about, not one sentence. | U nejlepšího názvu se ptej, o čem je celý text, ne jedna věta.
+together: “The museum is free on Sundays. On other days students pay half, but only if they bring their student card.” When does a student without a card pay the full price?
+step: Who are we looking for? | A student without a card. | Studenta bez kartičky.
+step: What happens on Sundays? | Everybody goes in for free. | V neděli mají vstup zdarma všichni.
+step: So when does the student pay the full price? | From Monday to Saturday. | Od pondělí do soboty.
+trap: A wrong answer often uses the same words as the text. The right one often doesn’t. | Špatná odpověď často používá stejná slova jako text. Správná často ne.
+trap: Texts sometimes say what people think, and then what is true. | Text někdy říká, co si lidé myslí, a až pak, co je pravda.
+easy: hid-les-mat-5-easy
+exam: hid-les-mat-5-exam
+
+# les-mat-6 | B1 | Part 6: true or false, reading | Část 6: pravda, nebo ne (čtení)
+want: You read one longer text, often with information for visitors or students, and decide if ten sentences are true or false. One sentence is worth one point. | Přečteš si jeden delší text, často s informacemi pro návštěvníky nebo studenty, a rozhodneš o deseti větách. Jedna věta je za jeden bod.
+want: The sentences go in the same order as the text. | Věty jdou ve stejném pořadí jako text.
+how: Don’t read everything slowly first. Read a sentence, then look for its place in the text. | Nečti nejdřív všechno pomalu. Přečti si větu a hledej její místo v textu.
+how: Look for numbers, names and days. They are easy to find. | Hledej čísla, jména a dny. Ty najdeš snadno.
+how: When you find the place, read also the sentence before it and after it. | Když místo najdeš, přečti si i větu před ním a za ním.
+together: The text: “The pool is open every day except Monday. In winter it also closes on Sundays.” The sentence: “You can swim there on a Sunday in January.”
+step: Which words help us to find the place? | Sunday and January (winter). | Neděle a leden (zima).
+step: What does the text say about winter? | It also closes on Sundays. | V zimě má zavřeno i v neděli.
+step: Is it true or false? | False. | Nepravda.
+trap: “Also”, “except”, “only” and “at least” change the meaning of the whole sentence. | „Also“, „except“, „only“ a „at least“ mění smysl celé věty.
+trap: Use the text, not what you know about the world. | Řiď se textem, ne tím, co víš o světě.
+easy: hid-les-mat-6-easy
+exam: hid-les-mat-6-exam
+
+# les-mat-7 | B1 | Part 7: a longer text | Část 7: delší text
+want: You read one long text, for example a story from somebody’s life, and choose A, B, C or D in five questions. One answer is worth two points. | Přečteš si jeden dlouhý text, třeba příběh ze života, a u pěti otázek vybereš A, B, C nebo D. Jedna odpověď je za dva body.
+want: The last question often asks about the whole text. | Poslední otázka se často ptá na celý text.
+how: Read the questions without the answers first. Then you know what to look for. | Nejdřív si přečti otázky bez odpovědí. Budeš vědět, co hledat.
+how: Find the paragraph and answer in your own words. Only then look at A, B, C and D. | Najdi odstavec a odpověz vlastními slovy. Teprve pak se podívej na A, B, C a D.
+how: Skip a word you don’t know. You don’t need every word. | Neznámé slovo přeskoč. Nepotřebuješ rozumět každému.
+together: “My friends wanted me to sing, and my teacher had asked me twice. But I only said yes when I saw my little sister’s poster on the school door.” Why did the girl decide to sing?
+step: Who wanted her to sing? | Her friends and her teacher. | Kamarádi a učitelka.
+step: Did she say yes to them? | No. | Ne.
+step: What changed her mind? | Her sister’s poster. | Plakát mladší sestry.
+trap: A true thing can be a wrong answer. Her teacher really asked her, but that isn’t why she sang. | I pravdivá věc může být špatná odpověď. Učitelka se jí opravdu ptala, ale kvůli tomu nezpívala.
+trap: Don’t stay with one question too long. All five are worth the same. | Nezůstávej dlouho u jedné otázky. Všech pět má stejnou cenu.
+easy: hid-les-mat-7-easy
+exam: hid-les-mat-7-exam
+
+# les-mat-8 | B1 | Part 8: who needs what? | Část 8: kdo potřebuje co?
+want: You read about five people and choose the best offer for each from seven: A to G. Two offers are not needed. One person is worth two points. | Přečteš si o pěti lidech a každému vybereš nejlepší ze sedmi nabídek A až G. Dvě nabídky zbydou. Jeden člověk je za dva body.
+how: Underline everything the person needs: how many people, what day, what price, what they don’t want. | Podtrhni všechno, co člověk potřebuje: kolik lidí, který den, jaká cena, co nechce.
+how: Cross out the offers that break one of the rules. One problem is enough. | Škrtni nabídky, které některou podmínku porušují. Stačí jedna.
+how: Start with the person who has the most rules. | Začni člověkem, který má podmínek nejvíc.
+together: “Eva has a dog and no car, and she wants a flat with a garden.” Offer A: a garden, no animals. Offer B: a garden, dogs are fine, ten kilometres from the nearest bus. Offer C: a garden, dogs are fine, a tram stop in front of the house.
+step: What does Eva need? | A garden, a place for a dog, and no car. | Zahradu, místo pro psa a dostupnost bez auta.
+step: Which offer doesn’t allow dogs? | A. | A.
+step: Which one can’t she reach without a car? | B, so the answer is C. | B, takže odpověď je C.
+trap: Two offers are almost right. Check every rule, not only the first two. | Dvě nabídky jsou skoro správné. Zkontroluj každou podmínku, ne jen první dvě.
+trap: Every offer can be used only once. If you choose a letter twice, one of them is wrong. | Každou nabídku můžeš použít jen jednou. Když máš jedno písmeno dvakrát, jednou je to špatně.
+easy: hid-les-mat-8-easy
+exam: hid-les-mat-8-exam
+
+# les-mat-9 | B1 | Part 9: choose the word | Část 9: vyber slovo
+want: There are ten gaps in a text. For each one you choose A, B or C. One gap is worth one point. | V textu je deset mezer. Ke každé vybereš A, B nebo C. Jedna mezera je za jeden bod.
+want: Most gaps test grammar: tenses, prepositions, adjectives, small words. | Většina mezer zkouší gramatiku: časy, předložky, přídavná jména, malá slova.
+how: Read the whole text first, so that you know if it is about the past or now. | Nejdřív si přečti celý text, ať víš, jestli je o minulosti, nebo o současnosti.
+how: Look at the words before and after the gap. They often decide. | Dívej se na slova před mezerou a za ní. Často rozhodnou.
+how: Say why the other two are wrong. | Řekni si, proč jsou ty dvě ostatní špatně.
+together: “She has lived here ___ 2015.” Since, for or from?
+step: What comes after the gap? | A year, the start: 2015. | Rok, začátek: 2015.
+step: What is the verb? | “Has lived”, and she still lives here. | „Has lived“ a pořád tu bydlí.
+step: Which word goes with the start? | Since. “For” goes with how long: for ten years. | Since. „For“ se pojí s délkou: for ten years.
+trap: Don’t translate from Czech word by word. “Depends on” is not “depends from”. | Nepřekládej z češtiny slovo od slova. „Depends on“, ne „depends from“.
+trap: Never leave a gap empty. A wrong answer takes no points away. | Nikdy nenechávej mezeru prázdnou. Za špatnou odpověď se body neodečítají.
+easy: hid-les-mat-9-easy
+exam: hid-les-mat-9-exam
+
+# les-mat-10 | B1 | Part 10: write one word | Část 10: napiš jedno slovo
+want: There are five gaps in a short text. You write one word in each, and nobody gives you a choice. One gap is worth two points. | V krátkém textu je pět mezer. Do každé napíšeš jedno slovo a na výběr nic nemáš. Jedna mezera je za dva body.
+want: The word must be spelled correctly. | Slovo musí být napsané bez chyby.
+how: The missing words are usually small: to, of, who, which, have, been, than, if. | Chybějí většinou malá slova: to, of, who, which, have, been, than, if.
+how: Ask what kind of word is missing: a preposition, a helping verb, a word that joins two parts? | Ptej se, jaké slovo chybí: předložka, pomocné sloveso, nebo slovo, které spojuje dvě části?
+how: Write only one word and read the whole sentence again. | Napiš jen jedno slovo a přečti si celou větu znovu.
+together: “The man ___ found my wallet didn’t want any money.” Which word is missing?
+step: How many verbs are there? | Two: “found” and “didn’t want”. | Dvě: „found“ a „didn’t want“.
+step: What must the word do? | Join the two parts and talk about a person. | Spojit dvě části a mluvit o člověku.
+step: So which word is it? | Who (or that). | Who (nebo that).
+trap: “Who” goes with people, “which” with things. “That” is possible with both, but not after a comma. | „Who“ patří k lidem, „which“ k věcem. „That“ může k obojímu, ale ne po čárce.
+trap: Two words in one gap are always wrong, even when the sentence makes sense. | Dvě slova v jedné mezeře jsou vždycky špatně, i když věta dává smysl.
+easy: hid-les-mat-10-easy
+exam: hid-les-mat-10-exam
