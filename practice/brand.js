@@ -224,14 +224,14 @@
   };
   window.lfProgress = {
     streak: function () { return streakNow(); }, days: function () { return daysDone(); }, cup: function (on, today, i) { return CUP(on, today, i); },
-    opened: function (slug) { S.set('lf-last', JSON.stringify({ s: slug, t: Date.now() })); },
+    opened: function (slug) { if (window.EX_HID) return; /* a check of a road (tools/ways) is not "not finished" and never comes back as a mistake */ S.set('lf-last', JSON.stringify({ s: slug, t: Date.now() })); },
     done: function (slug, sc) {
       var l = jget('lf-last', null); if (l && l.s === slug) S.set('lf-last', '');
       var today = dkey(Date.now()), s = jget('lf-streak', null) || { n: 0, last: '' };
       var ds = daysDone(); /* read BEFORE the streak is updated: it rebuilds missing days from the streak, and would then already contain today and never save it (26 Dec 2026 fix) */
       if (s.last !== today) { var sn = streakNow(); s.n = sn ? sn + 1 : 1; s.last = today; S.set('lf-streak', JSON.stringify(s)); }
       if (ds.indexOf(today) < 0) { ds.push(today); S.set('lf-days', JSON.stringify(ds.slice(-400))); }
-      window.lfMistakes.note(slug, sc);
+      if (!window.EX_HID) window.lfMistakes.note(slug, sc);
       if (window.lfSync) { if (window.lfSync.doneLog) window.lfSync.doneLog(slug); window.lfSync.changed(); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
     }
   };

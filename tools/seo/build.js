@@ -29,6 +29,11 @@ const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const { band } = require('./levels.js'); /* one level or two neighbours for a topic, never A1 to C1 */
 const LEVEL_NAME = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper-intermediate', C1: 'advanced' };
 const slugs = Object.keys(EX).filter((k) => /^[a-z0-9-]+$/.test(k) && !/^ai-/.test(k) && TYPES[EX[k].type]);
+/* Hidden exercises (1 Jan 2027): the checks and tests of the big roads (tools/ways). They get a page, but they are not in slugs, so no list, search, count, sitemap or Next button knows them. tools/ways/hidden.json comes from tools/roads/build.js,
+   long texts are written in tools/ways/hidden-exercises.js (the same form as practice/exercises-exam.js). */
+const HID = JSON.parse(R('tools/ways/hidden.json'));
+if (fs.existsSync(path.join(ROOT, 'tools/ways/hidden-exercises.js'))) { const h = { window: { EXERCISES: {} } }; h.window.window = h.window; vm.createContext(h); vm.runInContext('(function(window){' + R('tools/ways/hidden-exercises.js') + '\n})(window)', h); for (const [k, ex] of Object.entries(h.window.EXERCISES)) HID[k] = { ex: JSON.parse(JSON.stringify(ex)), cz: h.window.CZ_TR || {}, why: (h.window.EXPLAIN || {})[k] || [] }; }
+for (const k of Object.keys(HID)) { if (!/^hid-[a-z0-9-]+$/.test(k) || slugs.includes(k) || !TYPES[HID[k].ex.type]) throw new Error('hidden exercise: bad name or type: ' + k); HID[k].ex.example = false; /* in a check every question counts, none is shown as the worked example */ EX[k] = HID[k].ex; }
 /* a small list for the teacher page ("Give homework": search, filter, preview): id, title, level, type, pack, short description */
 W('practice/catalog.json', JSON.stringify(slugs.map((k) => ({ i: k, t: plain(EX[k].title || k), l: EX[k].level || '', y: TYPES[EX[k].type], p: EX[k].pack || '', d: cut(plain(EX[k].description || ''), 90) }))));
 
@@ -199,6 +204,7 @@ const FULL_TYPES = new Set(['story', 'drill']);
 const dataCtx = { window: ctx.window }; vm.createContext(dataCtx);
 for (const m of playTpl.matchAll(/<script src="((?:cz-tr|vocab|photos|spell-audio|explain)[^"?]*\.js)/g)) vm.runInContext(R('practice/' + m[1]), dataCtx);
 const D = ctx.window;
+for (const k of Object.keys(HID)) { Object.assign(D.CZ_TR, HID[k].cz); if (HID[k].why.length) D.EXPLAIN[k] = HID[k].why; }
 /* "Next exercise" (28 Dec 2026): the page carries an ordered list and app.js opens the first one the learner has not finished yet, so nobody is sent in circles.
    n = the same topic: the exercise's own level first, then one level up. r = when the topic is finished, something similar at the same level.
    Order inside a level: easy kinds first (cards, matching, choosing), then typing and building, one of each kind in turn, so it is never ten quizzes in a row. */
@@ -304,8 +310,8 @@ const slim = (h) => h.replace(DATA_TAG, '').replace(/<link rel="stylesheet" href
 const byPack = {};
 slugs.forEach((k) => { const p = EX[k].pack; if (p) (byPack[p] = byPack[p] || []).push(k); });
 const keepE = new Set();
-for (const k of slugs) {
-  const e = EX[k], url = `${SITE}/practice/e/${k}.html`, title = exTitle(e, k), desc = exDesc(e), items = itemsOf(e);
+for (const k of [...slugs, ...Object.keys(HID)]) {
+  const hid = k in HID, e = EX[k], url = `${SITE}/practice/e/${k}.html`, title = exTitle(e, k), desc = exDesc(e), items = hid ? [] : itemsOf(e);
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'LearningResource', '@id': url + '#exercise', name: plain(e.title), headline: title, description: desc, url, image: ogImg(e.type),
       learningResourceType: e.type === 'quiz' ? 'Quiz' : e.type === 'story' ? 'Reading' : 'Exercise', interactivityType: 'active', educationalLevel: e.level ? 'CEFR ' + e.level : undefined,
@@ -315,7 +321,7 @@ for (const k of slugs) {
       inLanguage: 'en', isAccessibleForFree: true, isFamilyFriendly: true, author: AUTHOR, publisher: PUB, isPartOf: { '@type': 'WebSite', name: 'Lesson Follow Up', url: SITE + '/' } },
     crumbs([['Practice', SITE + '/practice/index.html'], ['All exercises', SITE + '/practice/all.html'], ...(topicFile(TOPIC[k]) ? [[TOPIC[k] + ' exercises', SITE + '/practice/' + topicFile(TOPIC[k])]] : []), [plain(e.title), url]]),
   ] };
-  const related = (TOPIC[k] && topicGroups[TOPIC[k]] ? topicGroups[TOPIC[k]] : e.pack ? byPack[e.pack] : []).filter((x) => x !== k).slice(0, 8);
+  const related = (TOPIC[k] && topicGroups[TOPIC[k]] ? topicGroups[TOPIC[k]] : e.pack ? byPack[e.pack] || [] : []).filter((x) => x !== k).slice(0, 8);
   const body = `<div class="wrap" id="app"><article class="seo-static">
 <p><a href="index.html">Lesson Follow Up · Practice</a> › <a href="all.html">All exercises</a></p>
 <h1>${esc(plain(e.title))}</h1>
@@ -338,6 +344,7 @@ ${related.length ? `<p>More on this topic: ${related.map((x) => `<a href="e/${x}
     .replace(/<title>[^<]*<\/title>/, head({ title, desc, url, image: ogImg(e.type), ld, extra: SEOMORE_CSS }))
     .replace('<div class="wrap" id="app"></div>', body + '\n' + more)
     .replace(/<script src=/, () => `<script>window.EX_SLUG=${json(k)};${ownData(k) || nextData(k)}</script>\n<script src=`); /* the first script tag in the page: before every other script */
+  if (hid) h = h.replace('index, follow, max-image-preview:large', 'noindex, nofollow').replace(`window.EX_SLUG=${json(k)};`, (m) => m + 'window.EX_HID=1;').replace(/<section class="wrap seo-more"[\s\S]*?<\/section>/, '');
   if (ownData(k)) h = slim(h);
   else h = h.replace(/<script src="explain\.js[^"]*" defer><\/script>\n?/, '').replace('</head>', () => { const why = (D.EXPLAIN || {})[k]; return `${why ? `<script>window.EXPLAIN={${json(k)}:${json(why)}};</script>` : ''}</head>`; }); /* stories: only their own reasons */
   W(`practice/e/${k}.html`, h); keepE.add(k + '.html');
@@ -1471,7 +1478,7 @@ ${groups.map(([L, ks]) => `## Exercises ${L}${LEVEL_NAME[L] ? ' (' + LEVEL_NAME[
 - [Terms](${SITE}/terms.html)
 `;
 W('llms.txt', llms);
-console.log(`exercise pages ${slugs.length}, lesson pages ${DIG.length}, sitemap urls ${urls.length}`);
+console.log(`exercise pages ${slugs.length} and ${Object.keys(HID).length} hidden, lesson pages ${DIG.length}, sitemap urls ${urls.length}`);
 
 /* no emoji anywhere (24 Dec 2026): the build fails when one sneaks in, see tools/check-emoji.js */
 if (require('child_process').spawnSync(process.execPath, [path.join(ROOT, 'tools/check-emoji.js')], { stdio: 'inherit' }).status) process.exitCode = 1;

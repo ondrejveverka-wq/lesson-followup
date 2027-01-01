@@ -1,0 +1,16 @@
+# who-called-quiz | quiz | B1 | Questions | Who called? Who did you call? | Kdo volal? Komu jsi volal? | Choose the right words.
+Who ___ this cake? It’s delicious. | made | did made | was made | Kdo upekl ten dort? Je výborný. | We ask about the person who made it, so there is no did. | Ptáme se na toho, kdo ho upekl, proto bez did.
+Who ___ at the party? | did you meet | you did meet | you met | Koho jsi potkal na večírku? | You met somebody. We ask about that other person, so we need did + you + meet. | Ty jsi někoho potkal. Ptáme se na toho druhého, proto did + you + meet.
+What ___ last night? I heard a loud noise. | happened | did happened | was happened | Co se v noci stalo? Slyšel jsem velký rámus. | What is the thing that happened, so there is no did. | What je to, co se stalo, proto bez did.
+Who ___ in the flat next door? | lives | live | is live | Kdo bydlí ve vedlejším bytě? | We ask about the person who lives there: no does, and the verb takes -s. | Ptáme se na toho, kdo tam bydlí: bez does a sloveso má -s.
+Who ___ for? You’ve been here for an hour. | are you waiting | you are waiting | do you waiting | Na koho čekáš? Jsi tu už hodinu. | You are waiting for somebody, so the question turns round: are you waiting. | Ty na někoho čekáš, proto se pořadí otočí: are you waiting.
+How many people ___ to your birthday party? | came | did came | were came | Kolik lidí přišlo na tvoji oslavu narozenin? | How many people are the ones who came, so there is no did. | How many people jsou ti, kdo přišli, proto bez did.
+What ___ to your sister? She’s crying. | did you say | you said | said you | Co jsi řekl své sestře? Pláče. | You said something. We ask about that thing, so we need did + you + say. | Ty jsi něco řekl. Ptáme se na to něco, proto did + you + say.
+
+# ask-about-write | write | B1 | Questions | Ask about it | Zeptej se na to | Read the sentence and ask for more. Start with the word in brackets.
+Tereza works in a hospital. (Where) | Where does Tereza work?; Where does she work? | Tereza pracuje v nemocnici. | Where + does + person + verb. Does takes the -s, so work stays short. | Where + does + osoba + sloveso. Koncovku -s má does, proto work zůstává bez ní.
+Petr gets up at six. (What time) | What time does Petr get up?; What time does he get up? | Petr vstává v šest. | What time + does + person + verb: does he get up. | What time + does + osoba + sloveso: does he get up.
+Somebody lives in the flat upstairs. (Who) | Who lives in the flat upstairs? | V bytě nahoře někdo bydlí. | We ask about the person who lives there, so there is no does. | Ptáme se na toho, kdo tam bydlí, proto bez does.
+They’re laughing about something. (What) | What are they laughing about? | Něčemu se smějí. | Are goes before they, and about stays at the end. | Are jde před they a about zůstává na konci.
+Something happened at school yesterday. (What) | What happened at school yesterday? | Včera se ve škole něco stalo. | What is the thing that happened, so there is no did. | What je to, co se stalo, proto bez did.
+You called somebody this morning. (Who) | Who did you call this morning?; Whom did you call this morning? | Dnes ráno jsi někomu volal. | You called, so did helps: did + you + call. | Volal jsi ty, proto pomáhá did: did + you + call.
