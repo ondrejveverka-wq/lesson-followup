@@ -11,7 +11,7 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1901 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1903 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
@@ -19,10 +19,10 @@ Good to know:
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 464 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 778 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 323 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 325 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 409 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 387 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 410 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 388 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -61,7 +61,7 @@ Good to know:
 - [City vs Countryside exercises](https://lessonfollowup.com/practice/topic-city-vs-countryside.html): 5 exercises.
 - [The Great Classroom Debate exercises](https://lessonfollowup.com/practice/topic-the-great-classroom-debate.html): 20 exercises.
 - [The Animal Clock exercises](https://lessonfollowup.com/practice/topic-the-animal-clock.html): 11 exercises.
-- [Reported speech exercises](https://lessonfollowup.com/practice/topic-reported-speech.html): 12 exercises.
+- [Reported speech exercises](https://lessonfollowup.com/practice/topic-reported-speech.html): 14 exercises.
 - [Dispatch Desk exercises](https://lessonfollowup.com/practice/topic-dispatch-desk.html): 5 exercises.
 - [The Fear Ladder exercises](https://lessonfollowup.com/practice/topic-the-fear-ladder.html): 7 exercises.
 - [Art Crime Files (True Crime) exercises](https://lessonfollowup.com/practice/topic-art-crime-files-true-crime.html): 8 exercises.
@@ -1983,6 +1983,8 @@ Good to know:
 - [Rewrite the sentence: -ing, to and linking words](https://lessonfollowup.com/practice/e/b2w-rewrite-3.html): Gap fill, B2 First: exam practice. Write two to five words. Use the word in capitals and don’t change it.
 - [Rewrite the sentence: conditionals, must be and can’t be](https://lessonfollowup.com/practice/e/b2w-rewrite-4.html): Gap fill, B2 First: exam practice. Write two to five words. Use the word in capitals and don’t change it.
 - [Rewrite the sentence: have something done and phrasal verbs](https://lessonfollowup.com/practice/e/b2w-rewrite-5.html): Gap fill, B2 First: exam practice. Write two to five words. Use the word in capitals and don’t change it.
+- [He suggested, she refused](https://lessonfollowup.com/practice/e/repv-pattern-quiz.html): Multiple choice, Reported speech. Look at the verb before the gap. What can come after it?
+- [Say it with one verb: deny, advise, insist](https://lessonfollowup.com/practice/e/repv-rewrite-gap.html): Gap fill, Reported speech. Write two to five words. Use the word in capitals and don’t change it.
 - [Use of English Part 1: a morning runner](https://lessonfollowup.com/practice/e/b2x-u1-run.html): Multiple choice, B2 First: exam practice. The sentences go in text order. All four words look possible. Choose the one that fits.
 - [Use of English Part 1: the Sunday market](https://lessonfollowup.com/practice/e/b2x-u1-market.html): Multiple choice, B2 First: exam practice. The sentences go in text order. All four words look possible. Choose the one that fits.
 - [Use of English Part 2: a year in Porto](https://lessonfollowup.com/practice/e/b2x-u2-moving.html): Gap fill, B2 First: exam practice. The sentences go in text order. Write one word in each gap.
