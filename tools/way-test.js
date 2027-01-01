@@ -1,4 +1,4 @@
-/* Plays a big road (practice/road-<id>.html) like real students do, by pressing its buttons only. Run from the repo root:  node tools/way-test.js b1      (--all = every practice of the road; --shots=folder)
+/* Plays a big road (practice/road-<id>.html) like real students do, by pressing its buttons only. Run from the repo root:  node tools/way-test.js b1      (--all = every practice of the road; --stage=3 = only the practices of stage 3, for several runs at the same time; --shots=folder)
    Students: first day; somebody who only takes tests (exam roads); the middle; back after three weeks; a second road without and with an account; a teacher; an exercise opened on another device. Nothing leaves the computer. */
 'use strict';
 const fs = require('fs'), { chromium } = require('playwright'), { step, server } = require('./smoke.js');
@@ -51,6 +51,16 @@ const bad = [], day = (n) => { const d = new Date(Date.now() - n * 864e5); retur
   }
   const WAY = JSON.parse(fs.readFileSync(`practice/road-${id}.html`, 'utf8').match(/window\.WAY=(\{.*?\});<\/script>/)[1]), exam = WAY.parts ? WAY : null;
   const PH = [390, 780], go = (t) => () => t.p.click('#way .next .go'), marks = async (t) => ((await t.mem('lf-done')) || []).filter((m) => new RegExp(`^road-${id}-n`).test(m)).length;
+  const only = +(args.find((a) => a.startsWith('--stage=')) || '').slice(8);
+  if (only) {
+    const before = WAY.st.slice(0, only - 1).flatMap((s, i) => s.p.map((_, j) => `road-${id}-n${i + 1}x${j + 1}|${day(9)}`).concat(s.p.flatMap((p) => p.l.concat(p.us || [])).map((k) => k + '|' + day(9))));
+    await student('stage ' + only, PH, { 'lf-done': [`road-${id}-go|${day(40)}`, ...before], 'lf-way-keep': '1' }, async (t) => {
+      await t.open(); const n0 = await marks(t);
+      for (let i = 0; i < WAY.st[only - 1].p.length; i++) { const seen = await t.play(i ? go(t) : () => t.p.click('#way .next .go')); t.is(seen.length >= 1, 'an empty practice'); await t.shot('end'); t.is((await marks(t)) === n0 + i + 1, `practice ${only}.${i + 1} is not marked`); await t.open(); }
+      await t.shot('after');
+    });
+    await b.close(); server.close(); console.log(bad.length ? bad.join('\n') : `road ${id}, stage ${only}: fine`); process.exit(bad.length ? 1 : 0);
+  }
   await student('first day', PH, {}, async (t) => {
     await t.open(); await t.shot('start'); const way = await t.p.evaluate(() => ({ n: WAY.st.reduce((a, s) => a + s.p.length, 0) }));
     const total = all ? way.n : 2;

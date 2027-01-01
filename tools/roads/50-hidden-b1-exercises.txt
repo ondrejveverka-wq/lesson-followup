@@ -13,3 +13,179 @@ My aunt ___ French at a school in Brno. (TEACH) | teaches | Moje teta učí na �
 Look! Somebody is ___ up the stairs. (RUN) | running | Podívej! Někdo běží po schodech nahoru. | Run is short, with one vowel and one consonant at the end, so the n is doubled. | Run je krátké slovo, proto se n zdvojí.
 They met at school in 2010, and their ___ is still very strong. (FRIEND) | friendship | Poznali se ve škole v roce 2010 a jejich přátelství je pořád velmi silné. | After their we need a noun: friend + -ship. | Po their je podstatné jméno: friend + -ship.
 Who ___ the phone in your office when you are away? (ANSWER) | answers | Kdo ve vaší kanceláři zvedá telefon, když tam nejsi? | Who is the person who answers, so there is no does, and the verb takes -s. | Who je ten, kdo telefon zvedá, proto bez does a sloveso má -s.
+
+# hid-b1-check-2 | quiz | B1 | Stage check | Check: A story from the past | Kontrola: Příběh z minulosti | Choose the right answer.
+We ___ the last bus, so we walked home. | missed | have missed | were missing | Ujel nám poslední autobus, tak jsme šli domů pěšky. | One finished thing in a story: past simple. | Jedna hotová věc v příběhu: minulý čas prostý.
+I ___ my teeth when the lights went out. | was brushing | brushed | have brushed | Čistil jsem si zuby, když zhasla světla. | It was already going on when something else happened: was + -ing. | Už to probíhalo, když se stalo něco jiného: was + -ing.
+Where ___ on holiday last summer? | did you go | did you went | you went | Kam jste jeli loni v létě na dovolenou? | After did the verb stays in its basic form: go. | Po did zůstává základní tvar: go.
+When we got to the cinema, the film ___. We missed the first ten minutes. | had started | was starting | has started | Když jsme přišli do kina, film už začal. Prvních deset minut nám uteklo. | The film started before we got there: had + third form. | Film začal dřív, než jsme přišli: had + třetí tvar.
+She opened the door, ___ her coat and sat down. | took off | was taking off | had taken off | Otevřela dveře, sundala si kabát a posadila se. | Three things, one after another: all in the past simple. | Tři věci jedna po druhé: všechny v minulém čase prostém.
+What ___ at eight o’clock last night? I called you three times. | were you doing | you were doing | are you doing | Co jsi dělal včera v osm večer? Třikrát jsem ti volal. | We ask what was going on at that moment: were you doing. | Ptáme se, co v tu chvíli probíhalo: were you doing.
+I didn’t know the city, because I ___ there before. | had never been | have never been | was never being | Město jsem neznal, protože jsem tam nikdy předtím nebyl. | The time before that visit: had never been. | Čas před tou návštěvou: had never been.
+Our plane was two hours late. It was a long ___. | delay | trip | luggage | Letadlo mělo dvě hodiny zpoždění. Bylo to dlouhé zpoždění. | When a plane or train is late, there is a delay. | Když má letadlo nebo vlak zpoždění, je to delay.
+
+# hid-b1-check-2w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write the right form of the word in brackets.
+The dog ran away because somebody had ___ the gate open. (LEAVE) | left | Pes utekl, protože někdo nechal otevřenou branku. | Leave, left, left. After had comes the third form. | Leave, left, left. Po had je třetí tvar.
+We ___ for two hours and then the car broke down. (DRIVE) | drove | Jeli jsme dvě hodiny a pak se nám rozbilo auto. | Drive, drove, driven. A story in the past: drove. | Drive, drove, driven. Příběh v minulosti: drove.
+The train ___ at every small station. (STOP) | stopped | Vlak zastavoval v každé malé stanici. | Stop is short, so the p is doubled: stopped. | Stop je krátké slovo, proto se p zdvojí: stopped.
+It was a very ___ trip. We were lost in the mountains at night. (DANGER) | dangerous | Byl to velmi nebezpečný výlet. V noci jsme se ztratili v horách. | After very we need an adjective: danger + -ous. | Po very je přídavné jméno: danger + -ous.
+
+# hid-b1-check-3 | quiz | B1 | Stage check | Check: What you have done | Kontrola: Co máš za sebou | Choose the right answer.
+___ sushi? It’s delicious. | Have you ever tried | Did you ever tried | Are you ever trying | Už jsi někdy zkoušel sushi? Je výborné. | At any time in your life until now: have you ever + third form. | Kdykoli v životě až do teď: have you ever + třetí tvar.
+I ___ my driving test two years ago. | passed | have passed | have been passing | Řidičák jsem udělal před dvěma lety. | Two years ago says when, so past simple. | Two years ago říká kdy, proto minulý čas prostý.
+We ___ each other since primary school. | have known | know | are knowing | Známe se od základní školy. | It started in the past and it is still true: have + third form. Czech uses the present. | Začalo to v minulosti a pořád to platí: have + třetí tvar. Čeština má přítomný čas.
+Don’t call her now. She ___ arrived yet. | hasn’t | isn’t | doesn’t | Teď jí nevolej. Ještě nedorazila. | Yet with a negative: hasn’t arrived yet. | Yet v záporu: hasn’t arrived yet.
+Why are your hands so dirty? I ___ in the garden. | ’ve been working | ’ve worked since | work | Proč máš tak špinavé ruce? Pracoval jsem na zahradě. | We can see the result of what you were doing: have been + -ing. | Je vidět výsledek toho, co jsi dělal: have been + -ing.
+My dad ___ smoke, but he stopped when I was born. | used to | is used to | use to | Táta dřív kouřil, ale přestal, když jsem se narodil. | It was true in the past and it isn’t true now: used to + verb. | Dřív to platilo a teď už ne: used to + sloveso.
+How long ___ for this company? | have you been working | you have worked | do you work | Jak dlouho pracuješ pro tuhle firmu? | How long until now: have you been working. | Jak dlouho až do teď: have you been working.
+She got a ___ last month. Now she’s the head of her team. | promotion | salary | colleague | Minulý měsíc ji povýšili. Teď vede svůj tým. | When you get a better position in the same company, it’s a promotion. | Lepší místo ve stejné firmě je promotion, povýšení.
+
+# hid-b1-check-3w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write the right form of the word in brackets.
+Have you ever ___ a letter by hand? (WRITE) | written | Napsal jsi někdy dopis rukou? | Write, wrote, written. Third form with double t. | Write, wrote, written. Třetí tvar se dvěma t.
+I’ve just ___ somebody that you know. (MEET) | met | Zrovna jsem potkal někoho, koho znáš. | Meet, met, met. | Meet, met, met.
+I’m looking for a new job because my ___ is closing the factory. (EMPLOY) | employer | Hledám novou práci, protože můj zaměstnavatel zavírá továrnu. | The employer gives you work. The employee has the job. | Employer práci dává, employee ji má.
+I’m not used to ___ up so early. (GET) | getting | Nejsem zvyklý tak brzy vstávat. | Be used to + -ing. The t is doubled. | Be used to + -ing. Písmeno t se zdvojí.
+
+# hid-b1-check-4 | quiz | B1 | Stage check | Check: Plans and ifs | Kontrola: Plány a podmínky | Choose the right answer.
+I’ve already bought the tickets. We ___ see the final on Sunday. | ’re going to | will to | going to | Lístky už jsem koupil. V neděli uvidíme finále. | The plan was made before: be going to. | Plán už je hotový: be going to.
+“I can’t open this bottle.” “Give it to me. I ___ do it.” | ’ll | ’m going | do | „Nemůžu otevřít tuhle láhev.“ „Dej mi ji. Já to udělám.“ | You decide it right now: will. | Rozhodneš se teď hned: will.
+What time ___ the match start on Saturday? | does | is | will be | V kolik v sobotu začíná zápas? | A timetable uses the present simple: does it start. | Program a rozvrh mají přítomný čas prostý: does it start.
+Call me as soon as you ___ home. | get | will get | are going to get | Zavolej mi, hned jak přijdeš domů. | After as soon as we use the present, not will. | Po as soon as je přítomný čas, ne will.
+If we ___ now, we’ll miss the beginning. | don’t leave | won’t leave | didn’t left | Jestli teď nevyrazíme, nestihneme začátek. | In the if-part there is no will: if we don’t leave. | V části s if není will: if we don’t leave.
+If I ___ closer to the pool, I would swim every day. | lived | live | would live | Kdybych bydlel blíž k bazénu, plaval bych každý den. | I don’t live there, I only imagine it: past simple. | Nebydlím tam, jen si to představuji: minulý čas prostý.
+You won’t win ___ you train harder. | unless | if | in case | Nevyhraješ, pokud nebudeš víc trénovat. | Unless = if you don’t. | Unless = pokud ne.
+We ___ tennis with the Nováks tomorrow at five. I’ve booked the court. | ’re playing | played | will playing | Zítra v pět hrajeme s Novákovými tenis. Mám zarezervovaný kurt. | It is arranged with other people: am, is, are + -ing. | Je to domluvené s dalšími lidmi: am, is, are + -ing.
+
+# hid-b1-check-4w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write the right form of the word in brackets.
+What ___ you do if your best friend lied to you? (WILL) | would | Co bys udělal, kdyby ti nejlepší kamarád lhal? | Lied is past: we only imagine it, so will changes to would. | Lied je minulý čas: jen si to představujeme, proto se will mění na would.
+I’d go with you if I ___ so busy. (NOT BE) | wasn’t; weren’t; was not; were not | Šel bych s tebou, kdybych neměl tolik práce. | I am busy now. I imagine the opposite: wasn’t. | Teď práci mám. Představuji si opak: wasn’t.
+The final was very ___. We couldn’t sit still. (EXCITE) | exciting | Finále bylo velmi napínavé. Nedokázali jsme v klidu sedět. | The match makes us feel excited, so the match is exciting. | Zápas v nás vzbuzuje napětí, proto je exciting.
+She’s one of the best ___ in our club. (SWIM) | swimmers | Je to jedna z nejlepších plavkyň v našem klubu. | One of the best + plural. The m is doubled: swimmers. | One of the best + množné číslo. Písmeno m se zdvojí: swimmers.
+
+# hid-b1-check-5 | quiz | B1 | Stage check | Check: Things around you | Kontrola: Věci kolem tebe | Choose the right answer.
+I bought a shirt and a jacket. ___ shirt was too small, so I took it back. | The | A | Some | Koupil jsem si košili a bundu. Košile byla moc malá, tak jsem ji vrátil. | We already know which shirt: the. | Už víme, která košile: the.
+My sister is ___ shop assistant. | a | an | some | Moje sestra je prodavačka. | With jobs we use a or an. | U povolání je a nebo an.
+___ is my favourite food. | Cheese | The cheese | A cheese | Sýr je moje nejoblíbenější jídlo. | Cheese in general, so there is no article. | Sýr obecně, proto bez členu.
+Our neighbour gave us ___ useful advice. | some | a | many | Soused nám dal užitečnou radu. | Advice has no plural and no a in English. | Advice nemá v angličtině množné číslo ani a.
+Hurry up! We have ___ time. The shop closes in five minutes. | very little | very few | a lot of | Pospěš si! Máme velmi málo času. Obchod za pět minut zavírá. | We can’t count time here, so it is little, not few. | Čas tu nepočítáme, proto little, ne few.
+I’m bored. There’s ___ to do here. | nothing | anything | nobody | Nudím se. Není tu co dělat. | The verb is positive, so the word itself says no: nothing. | Sloveso je kladné, proto zápor nese samo slovo: nothing.
+I like both jackets, but ___ of them is my size. | neither | both | all | Líbí se mi obě bundy, ale ani jedna není v mé velikosti. | Not one and not the other: neither. | Ani jedna, ani druhá: neither.
+These jeans are too tight. Can I ___ them on in a bigger size? | try | test | prove | Ty džíny jsou moc těsné. Můžu si je zkusit ve větší velikosti? | You try clothes on to see if they fit. | Oblečení si zkoušíme: try on.
+
+# hid-b1-check-5w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write the right form of the word in brackets.
+Every shop in the street ___ a sale this week. (HAVE) | has | Každý obchod v ulici má tento týden výprodej. | After every the noun and the verb are singular: has. | Po every je jednotné číslo: has.
+There are three ___ on the table. Which one is yours? (KNIFE) | knives | Na stole jsou tři nože. Který je tvůj? | Knife, knives: f changes to v. | Knife, knives: f se mění na v.
+This old chair is really ___. My back hurts. (COMFORTABLE) | uncomfortable | Ta stará židle je opravdu nepohodlná. Bolí mě záda. | My back hurts, so we need the opposite: un-. | Bolí mě záda, proto opak: un-.
+The ___ in the library was very helpful. (ASSIST) | assistant | Asistentka v knihovně byla velmi ochotná. | The person: assist + -ant. | Osoba: assist + -ant.
+
+# hid-b1-check-6 | quiz | B1 | Stage check | Check: Describe and compare | Kontrola: Popisování a srovnávání | Choose the right answer.
+My new boss is ___ than the old one. | friendlier | more friendlier | friendliest | Můj nový šéf je přátelštější než ten starý. | Friendly takes -er, and then no more. | Friendly má -er, a potom už bez more.
+She isn’t ___ her brother. | as tall as | so tall than | taller as | Není tak vysoká jako její bratr. | Not as … as: both words are as. | Not as … as: obě slova jsou as.
+It was the ___ day of my life. | worst | worse | most bad | Byl to nejhorší den mého života. | Bad, worse, worst. With the we need the third one. | Bad, worse, worst. S the je třetí tvar.
+He plays the piano really ___. | well | good | goodly | Hraje na klavír opravdu dobře. | How does he play? The adverb from good is well. | Jak hraje? Příslovce od good je well.
+I could ___ hear him, because he spoke so quietly. | hardly | hard | harder | Sotva jsem ho slyšel, protože mluvil tak tiše. | Hardly = almost not. Hard = with a lot of effort. | Hardly = sotva. Hard = tvrdě, usilovně.
+They live in a ___ house near the forest. | beautiful old wooden | wooden old beautiful | old wooden beautiful | Bydlí v krásném starém dřevěném domě u lesa. | The order: opinion, age, material. | Pořadí: názor, stáří, materiál.
+The speech was so ___ that two people fell asleep. | boring | bored | bore | Projev byl tak nudný, že dva lidé usnuli. | The speech makes people bored, so it is boring. | Projev lidi nudí, proto je boring.
+He never thinks about other people. He’s really ___. | selfish | generous | shy | Nikdy nemyslí na druhé. Je opravdu sobecký. | Somebody who thinks only of himself is selfish. | Kdo myslí jen na sebe, je selfish.
+
+# hid-b1-check-6w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write the right form of the word in brackets.
+This winter is ___ than the last one. (HOT) | hotter | Tahle zima je teplejší než minulá. | Hot is short, so the t is doubled: hotter. | Hot je krátké slovo, proto se t zdvojí: hotter.
+Everybody was ___ when she said no. (SURPRISE) | surprised | Všichni byli překvapení, když řekla ne. | How people feel: -ed. | Jak se lidé cítí: -ed.
+She smiled ___ and closed the door. (HAPPY) | happily | Šťastně se usmála a zavřela dveře. | How did she smile? Happy + -ly, the y changes to i. | Jak se usmála? Happy + -ly, ypsilon se mění na i.
+Thank you for your ___. I’ll never forget it. (KIND) | kindness | Děkuji za vaši laskavost. Nikdy na ni nezapomenu. | After your we need a noun: kind + -ness. | Po your je podstatné jméno: kind + -ness.
+
+# hid-b1-check-7 | quiz | B1 | Stage check | Check: Where and when | Kontrola: Kde a kdy | Choose the right answer.
+The meeting is ___ Monday at nine. | on | in | at | Schůzka je v pondělí v devět. | Days take on. | Dny mají on.
+My parents got married ___ 1994. | in | on | at | Rodiče se vzali v roce 1994. | Years and months take in. | Roky a měsíce mají in.
+I’ll meet you ___ the bus stop. | at | in | on | Sejdeme se na autobusové zastávce. | A point where you wait or meet: at. | Místo, kde čekáš nebo se scházíš: at.
+We arrived ___ Prague late at night. | in | to | at | Do Prahy jsme přijeli pozdě v noci. | Arrive in a city, arrive at a station. Never arrive to. | Arrive in + město, arrive at + nádraží. Nikdy arrive to.
+I go to work ___ foot. | on | by | with | Do práce chodím pěšky. | By bus, by car, but on foot. | By bus, by car, ale on foot.
+It rained ___ the concert. | during | while | until that | Během koncertu pršelo. | During + noun. While needs a sentence: while they were playing. | During + podstatné jméno. While potřebuje větu: while they were playing.
+You have to finish this ___ Friday. Friday is the last day. | by | until | during | Musíš to dokončit do pátku. Pátek je poslední den. | By Friday = not later than Friday. | By Friday = nejpozději v pátek.
+Go ___ the bridge and then turn left. | across | between | among | Jděte přes most a potom zahněte doleva. | From one side to the other: across. | Z jedné strany na druhou: across.
+
+# hid-b1-check-7w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write one word, or the right form of the word in brackets.
+I took your umbrella ___ mistake. Sorry! | by | Vzal jsem si omylem tvůj deštník. Promiň! | A fixed phrase: by mistake. | Ustálené spojení: by mistake.
+Wait here ___ I come back. | until; till | Počkej tady, dokud se nevrátím. | Until = up to that moment. | Until = až do té chvíle.
+He fell asleep while he was ___ TV. (WATCH) | watching | Usnul, když se díval na televizi. | While he was + -ing. | While he was + -ing.
+Please speak ___. Grandma can’t hear you. (LOUD) | loudly; louder; more loudly | Mluv prosím nahlas. Babička tě neslyší. | How? Loudly or louder. | Jak? Loudly nebo louder.
+
+# hid-b1-check-8 | quiz | B1 | Stage check | Check: Rules and advice | Kontrola: Pravidla a rady | Choose the right answer.
+You ___ come tomorrow. It’s a holiday and we’re closed. | don’t have to | mustn’t to | haven’t to | Zítra nemusíš chodit. Je svátek a máme zavřeno. | It isn’t necessary: don’t have to. | Není to nutné: don’t have to.
+You ___ take more than four of these tablets a day. It’s dangerous. | mustn’t | don’t have to | needn’t | Nesmíš brát víc než čtyři tyhle tablety denně. Je to nebezpečné. | It is not allowed: mustn’t. | Je to zakázané: mustn’t.
+You look awful. You ___ see a doctor. | should | should to | ought | Vypadáš hrozně. Měl bys jít k lékaři. | Should + verb, without to. Ought needs to. | Should + sloveso bez to. Ought potřebuje to.
+We ___ leave now, or we’ll miss the last bus. | ’d better | ’d rather to | better to | Radši bychom měli jít, jinak nám ujede poslední autobus. | Had better = it’s important to do it now. | Had better = je důležité udělat to teď.
+I feel sick. I ___ so much cake last night. | shouldn’t have eaten | shouldn’t eat | mustn’t eat | Je mi špatně. Neměl jsem včera večer jíst tolik dortu. | It is too late now: should not have + third form. | Teď už je pozdě: should not have + třetí tvar.
+She isn’t answering. She ___ be asleep. It’s midnight. | must | can’t | should to | Nebere to. Určitě spí. Je půlnoc. | You are almost sure: must be. | Jsi si skoro jistý: must be.
+That ___ be Tom. He’s in Spain this week. | can’t | mustn’t | may not to | To nemůže být Tom. Tento týden je ve Španělsku. | You are sure it isn’t: can’t be, not mustn’t be. | Jsi si jistý, že ne: can’t be, ne mustn’t be.
+I’ve got a ___ throat and a temperature. | sore | hurt | pain | Bolí mě v krku a mám teplotu. | A throat that hurts is a sore throat. | Bolavý krk je sore throat.
+
+# hid-b1-check-8w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write the right form of the word in brackets.
+I ___ swim when I was four. (CAN) | could | Uměl jsem plavat, když mi byly čtyři. | The past of can is could. | Minulý tvar od can je could.
+He hasn’t ___ able to work since the accident. (BE) | been | Od té nehody nemůže pracovat. | After has comes the third form: been able to. | Po has je třetí tvar: been able to.
+So much salt is really ___. (HEALTH) | unhealthy | Tolik soli je opravdu nezdravé. | It isn’t good for you, so the opposite: un- + healthy. | Neprospívá to, proto opak: un- + healthy.
+You should have ___ me. I had time to help. (TELL) | told | Měl jsi mi to říct. Měl jsem čas pomoct. | Should have + third form: told. | Should have + třetí tvar: told.
+
+# hid-b1-check-9 | quiz | B1 | Stage check | Check: People and what they say | Kontrola: Lidé a co říkají | Choose the right answer.
+That’s the woman ___ son plays for Sparta. | whose | who | which | To je ta žena, jejíž syn hraje za Spartu. | Her son = whose son. | Její syn = whose son.
+The laptop ___ I bought last week is already broken. | which | who | what | Notebook, který jsem si koupil minulý týden, už je rozbitý. | A thing: which or that. Never what. | Věc: which nebo that. Nikdy what.
+Is this phone ___? I found it on the sofa. | yours | your | the your | Je tenhle telefon tvůj? Našel jsem ho na gauči. | There is no noun after it, so yours. | Nestojí za tím podstatné jméno, proto yours.
+The children made the cake ___. Nobody helped them. | themselves | them | theirself | Děti ten dort upekly samy. Nikdo jim nepomáhal. | They did it without help: themselves. | Udělaly to bez pomoci: themselves.
+She ___ me that she was busy. | told | said | spoke | Řekla mi, že má moc práce. | Tell somebody. Say has no person right after it. | Tell + komu. Po say osoba hned nestojí.
+He said he ___ help us, but he didn’t come. | would | will to | would to | Řekl, že nám pomůže, ale nepřišel. | He said: “I will help you.” Later will changes to would. | Řekl: „I will help you.“ Později se will mění na would.
+The teacher told us ___ our phones away. | to put | put | putting | Učitel nám řekl, ať odložíme telefony. | Tell somebody to do something. | Tell + komu + to + sloveso.
+Could you tell me where ___? | the charger is | is the charger | does the charger | Mohl byste mi říct, kde je nabíječka? | After a polite beginning the order is like in a normal sentence. | Po zdvořilém začátku je pořadí slov jako v oznamovací větě.
+
+# hid-b1-check-9w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write the right form of the word in brackets.
+He said he ___ know the answer. (NOT DO) | didn’t; did not | Řekl, že odpověď nezná. | He said: “I don’t know.” Later don’t changes to didn’t. | Řekl: „I don’t know.“ Později se don’t mění na didn’t.
+Do you know the man who ___ next door? (LIVE) | lives; lived | Znáš toho muže, který bydlí vedle? | Who is one man, so the verb takes -s. | Who je jeden muž, proto má sloveso -s.
+I have some ___ for you about the trip. (INFORM) | information | Mám pro vás informace o výletě. | Inform + -ation. Never informations. | Inform + -ation. Nikdy informations.
+She cut ___ with a bread knife. (SHE) | herself | Řízla se nožem na chleba. | She did it to herself. | Udělala to sama sobě: herself.
+
+# hid-b1-check-10 | quiz | B1 | Stage check | Check: How things get done | Kontrola: Jak se věci dělají | Choose the right answer.
+This bridge ___ in 1902. | was built | built | is built | Tenhle most byl postaven v roce 1902. | The bridge didn’t build anything. A year in the past: was built. | Most nic nestavěl. Rok v minulosti: was built.
+Coffee ___ in Brazil and Vietnam. | is grown | grows up | is growing up | Káva se pěstuje v Brazílii a ve Vietnamu. | People grow it, and it is always true: is grown. | Pěstují ji lidé a platí to pořád: is grown.
+Your car ___ by five o’clock. | will be repaired | will repair | is repairing | Vaše auto bude opravené do pěti hodin. | The car doesn’t repair anything: will be + third form. | Auto nic neopravuje: will be + třetí tvar.
+I can’t cut my own hair. I ___ every month. | have it cut | have cut it | cut it me | Sám se ostříhat neumím. Každý měsíc se nechávám ostříhat. | Somebody does it for me: have + thing + third form. | Dělá to pro mě někdo jiný: have + věc + třetí tvar.
+Would you mind ___ the window? | closing | to close | close | Nevadilo by vám zavřít okno? | After mind the verb takes -ing. | Po mind má sloveso -ing.
+We decided ___ the bank again. | to call | calling | call | Rozhodli jsme se zavolat do banky znovu. | Decide + to. | Decide + to.
+My parents want ___ a doctor. | me to be | that I am | me being | Rodiče chtějí, abych byl lékař. | Want + person + to. No that after want. | Want + osoba + to. Po want není that.
+I need to ___ some money from the cash machine. | take out | pay | borrow out | Potřebuji si vybrat peníze z bankomatu. | Take out money = get it from your account. | Take out money = vybrat peníze z účtu.
+
+# hid-b1-check-10w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write the right form of the word in brackets.
+My wallet was ___ on the bus. (STEAL) | stolen | V autobuse mi ukradli peněženku. | Steal, stole, stolen. After was: the third form. | Steal, stole, stolen. Po was je třetí tvar.
+Remember ___ the bill before Friday. (PAY) | to pay | Nezapomeň zaplatit účet do pátku. | You remember first and then you do it: remember to. | Nejdřív si vzpomeneš a pak to uděláš: remember to.
+This museum is worth ___. (VISIT) | visiting | Tohle muzeum stojí za návštěvu. | Worth + -ing. | Worth + -ing.
+I wrote a ___ because the repair was terrible. (COMPLAIN) | complaint | Napsal jsem stížnost, protože ta oprava byla hrozná. | The noun from complain is complaint. | Podstatné jméno od complain je complaint.
+
+# hid-b1-check-11 | quiz | B1 | Stage check | Check: Reasons and results | Kontrola: Důvody a výsledky | Choose the right answer.
+___ it was raining, we went for a walk. | Although | Because | Despite | I když pršelo, šli jsme na procházku. | The rain didn’t stop us: although + sentence. | Déšť nás nezastavil: although + věta.
+The road was closed ___ the snow. | because of | because | although | Silnice byla kvůli sněhu zavřená. | Because of + noun. Because needs a sentence. | Because of + podstatné jméno. Because potřebuje větu.
+It was ___ cold day that the river froze. | such a | so | so a | Byl tak studený den, že zamrzla řeka. | Such a + adjective + noun. | Such a + přídavné jméno + podstatné jméno.
+The water isn’t ___ to swim in. | warm enough | enough warm | too warm enough | Voda není dost teplá na koupání. | Enough comes after the adjective. | Enough stojí za přídavným jménem.
+I went to the shop ___ some bread. | to buy | for buy | for buying | Šel jsem do obchodu koupit chleba. | The reason why you go somewhere: to + verb. | Důvod, proč někam jdeš: to + sloveso.
+He left early ___ he wouldn’t miss his train. | so that | so to | in order | Odešel dřív, aby mu neujel vlak. | So that + a whole sentence. | So that + celá věta.
+He works ___ a teacher, but he’d like to be a pilot. | as | like | how | Pracuje jako učitel, ale chtěl by být pilot. | It is his real job: as. | Je to jeho skutečné povolání: as.
+After a week of heavy rain there was a ___ in the village. | flood | drought | earthquake | Po týdnu vydatného deště byla ve vesnici povodeň. | Too much water on the land is a flood. | Příliš mnoho vody na souši je flood.
+
+# hid-b1-check-11w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write one word, or the right form of the word in brackets.
+This bag is ___ heavy for me to carry. | too | Tahle taška je na mě moc těžká, neunesu ji. | Too heavy = I can’t carry it. | Too heavy = neunesu ji.
+He was ___ tired that he slept for twelve hours. | so | Byl tak unavený, že spal dvanáct hodin. | So + adjective + that. | So + přídavné jméno + that.
+Be careful, the path is ___ this morning. (ICE) | icy | Pozor, cesta je dnes ráno namrzlá. | After is we need an adjective: ice + -y = icy. | Po is je přídavné jméno: ice + -y = icy.
+Plastic is a big problem for the ___ world. (NATURE) | natural | Plast je velký problém pro svět přírody. | The natural world: nature + -al. | The natural world: nature + -al.
+
+# hid-b1-check-12 | quiz | B1 | Stage check | Check: Sound natural | Kontrola: Přirozená angličtina | Choose the right answer.
+I don’t know this word. I’ll look it ___ in a dictionary. | up | for | after | Tohle slovo neznám. Podívám se na něj do slovníku. | Look up = find information. | Look up = vyhledat.
+Your jacket is on the floor. Please ___. | pick it up | pick up it | it pick up | Tvoje bunda je na zemi. Zvedni ji, prosím. | It goes in the middle: pick it up. | It jde doprostřed: pick it up.
+It depends ___ the weather. | on | of | from | Záleží na počasí. | Depend on. | Depend on.
+She’s really good ___ maths. | at | in | on | Je opravdu dobrá v matematice. | Good at something. | Good at.
+You haven’t met my brother, ___? | have you | haven’t you | did you | Mého bratra jsi ještě nepotkal, že ne? | The sentence is negative, so the tag is positive: have you? | Věta je záporná, proto je dovětek kladný: have you?
+“I can’t cook.” “___. We eat out a lot.” | Neither can I | So can I | Neither do I | „Neumím vařit.“ „Já taky ne. Často jíme v restauraci.“ | After a negative with can’t: neither can I. | Po záporu s can’t: neither can I.
+“I failed the test again.” “___? I’m sorry.” | Did you | Do you | Have you | „Zase jsem ten test neudělal.“ „Vážně? To je mi líto.“ | Failed is past simple, so we ask with did. | Failed je minulý čas prostý, proto did.
+We have to ___ our homework in by Monday. | hand | do | make | Domácí úkol musíme odevzdat do pondělí. | Hand in = give your work to the teacher. | Hand in = odevzdat.
+
+# hid-b1-check-12w | gap | B1 | Stage check | Check: write the word | Kontrola: napiš slovo | Write one word, or the right form of the word in brackets.
+I’m interested ___ old maps. | in | Zajímají mě staré mapy. | Interested in. | Interested in.
+He gave up ___ last year. (SMOKE) | smoking | Loni přestal kouřit. | After give up the verb takes -ing, without the e. | Po give up má sloveso -ing, bez e.
+It’s cold today, ___ it? | isn’t | Dnes je zima, že? | It is, so the tag is isn’t it? | It is, proto je dovětek isn’t it?
+Good ___ opens many doors. (EDUCATE) | education | Dobré vzdělání otevírá mnoho dveří. | Before the verb we need a noun: educate + -ion. | Před slovesem je podstatné jméno: educate + -ion.

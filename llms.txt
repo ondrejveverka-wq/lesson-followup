@@ -11,18 +11,18 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1866 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1895 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 464 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 749 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 778 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 317 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 406 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 377 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 409 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 387 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -31,18 +31,18 @@ Good to know:
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
 - [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 201 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 149 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 155 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 85 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 116 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
-- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 39 exercises.
-- [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 19 exercises.
+- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 49 exercises.
+- [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 20 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 19 exercises.
-- [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 11 exercises.
+- [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 12 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 11 exercises.
 - [Make or do exercises](https://lessonfollowup.com/practice/topic-make-or-do.html): 10 exercises.
-- [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 10 exercises.
+- [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 12 exercises.
 - [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 13 exercises.
 - [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 25 exercises.
 - [Questions exercises](https://lessonfollowup.com/practice/topic-questions.html): 10 exercises.
@@ -54,14 +54,14 @@ Good to know:
 - [Body Parts & Injuries exercises](https://lessonfollowup.com/practice/topic-body-parts-injuries.html): 10 exercises.
 - [Future forms exercises](https://lessonfollowup.com/practice/topic-future-forms.html): 23 exercises.
 - [Modal verbs exercises](https://lessonfollowup.com/practice/topic-modal-verbs.html): 26 exercises.
-- [Past perfect exercises](https://lessonfollowup.com/practice/topic-past-perfect.html): 9 exercises.
+- [Past perfect exercises](https://lessonfollowup.com/practice/topic-past-perfect.html): 10 exercises.
 - [Planet Earth, You Are a Crew exercises](https://lessonfollowup.com/practice/topic-planet-earth-you-are-a-crew.html): 4 exercises.
 - [Comparatives and superlatives exercises](https://lessonfollowup.com/practice/topic-comparatives-and-superlatives.html): 14 exercises.
-- [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 15 exercises.
+- [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 17 exercises.
 - [City vs Countryside exercises](https://lessonfollowup.com/practice/topic-city-vs-countryside.html): 5 exercises.
 - [The Great Classroom Debate exercises](https://lessonfollowup.com/practice/topic-the-great-classroom-debate.html): 20 exercises.
 - [The Animal Clock exercises](https://lessonfollowup.com/practice/topic-the-animal-clock.html): 11 exercises.
-- [Reported speech exercises](https://lessonfollowup.com/practice/topic-reported-speech.html): 10 exercises.
+- [Reported speech exercises](https://lessonfollowup.com/practice/topic-reported-speech.html): 12 exercises.
 - [Dispatch Desk exercises](https://lessonfollowup.com/practice/topic-dispatch-desk.html): 5 exercises.
 - [The Fear Ladder exercises](https://lessonfollowup.com/practice/topic-the-fear-ladder.html): 7 exercises.
 - [Art Crime Files (True Crime) exercises](https://lessonfollowup.com/practice/topic-art-crime-files-true-crime.html): 8 exercises.
@@ -82,7 +82,7 @@ Good to know:
 - [Wedding exercises](https://lessonfollowup.com/practice/topic-wedding.html): 4 exercises.
 - [Telling the time exercises](https://lessonfollowup.com/practice/topic-telling-the-time.html): 10 exercises.
 - [Shopping exercises](https://lessonfollowup.com/practice/topic-shopping.html): 11 exercises.
-- [Word formation exercises](https://lessonfollowup.com/practice/topic-word-formation.html): 16 exercises.
+- [Word formation exercises](https://lessonfollowup.com/practice/topic-word-formation.html): 23 exercises.
 - [The UK and British English exercises](https://lessonfollowup.com/practice/topic-the-uk-and-british-english.html): 11 exercises.
 - [Hotel stay exercises](https://lessonfollowup.com/practice/topic-hotel-stay.html): 11 exercises.
 - [Polite questions exercises](https://lessonfollowup.com/practice/topic-polite-questions.html): 10 exercises.
@@ -97,6 +97,7 @@ Good to know:
 - [Used to exercises](https://lessonfollowup.com/practice/topic-used-to.html): 11 exercises.
 - [Mixed conditionals exercises](https://lessonfollowup.com/practice/topic-mixed-conditionals.html): 11 exercises.
 - [Clothes exercises](https://lessonfollowup.com/practice/topic-clothes.html): 10 exercises.
+- [Technology and computers exercises](https://lessonfollowup.com/practice/topic-technology-and-computers.html): 4 exercises.
 - [Collocations exercises](https://lessonfollowup.com/practice/topic-collocations.html): 10 exercises.
 - [Speaking prompts exercises](https://lessonfollowup.com/practice/topic-speaking-prompts.html): 7 exercises.
 - [Say, tell, speak, talk exercises](https://lessonfollowup.com/practice/topic-say-tell-speak-talk.html): 10 exercises.
@@ -120,7 +121,7 @@ Good to know:
 - [Cooking: verbs and recipes exercises](https://lessonfollowup.com/practice/topic-cooking-verbs-and-recipes.html): 10 exercises.
 - [To, for, so that exercises](https://lessonfollowup.com/practice/topic-to-for-so-that.html): 10 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 11 exercises.
-- [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 12 exercises.
+- [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 22 exercises.
 - [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 82 exercises.
 - [At the doctor and in hospital exercises](https://lessonfollowup.com/practice/topic-at-the-doctor-and-in-hospital.html): 10 exercises.
 - [Apple vs the EU exercises](https://lessonfollowup.com/practice/topic-apple-vs-the-eu.html): 4 exercises.
@@ -158,7 +159,7 @@ Good to know:
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 10 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 10 exercises.
 - [Must be, might be, can't be exercises](https://lessonfollowup.com/practice/topic-must-be-might-be-can-t-be.html): 10 exercises.
-- [Should, ought to, had better exercises](https://lessonfollowup.com/practice/topic-should-ought-to-had-better.html): 10 exercises.
+- [Should, ought to, had better exercises](https://lessonfollowup.com/practice/topic-should-ought-to-had-better.html): 11 exercises.
 - [Would exercises](https://lessonfollowup.com/practice/topic-would.html): 10 exercises.
 - [Unless, as long as, in case exercises](https://lessonfollowup.com/practice/topic-unless-as-long-as-in-case.html): 10 exercises.
 - [Countable and uncountable exercises](https://lessonfollowup.com/practice/topic-countable-and-uncountable.html): 10 exercises.
@@ -1570,6 +1571,25 @@ Good to know:
 - [Getting used to it](https://lessonfollowup.com/practice/e/beused-fix-gap.html): Gap fill, Be used to, get used to. Write the verb in brackets in the right form.
 - [Who called? Who did you call?](https://lessonfollowup.com/practice/e/who-called-quiz.html): Multiple choice, Questions. Choose the right words.
 - [Ask about it](https://lessonfollowup.com/practice/e/ask-about-write.html): Write the sentence, Questions. Read the sentence and ask for more. Start with the word in brackets.
+- [If I had more time …](https://lessonfollowup.com/practice/e/second-if-gap.html): Gap fill, Conditionals. Write the right form of the verb in brackets.
+- [It is made, it was built](https://lessonfollowup.com/practice/e/passive-simple-gap.html): Gap fill, Passive voice. Write the verb in the passive, present or past.
+- [She said she was tired](https://lessonfollowup.com/practice/e/reported-b1-quiz.html): Multiple choice, Reported speech. How do you say it later? Choose the right words.
+- [Tell it to somebody else](https://lessonfollowup.com/practice/e/reported-b1-write.html): Write the sentence, Reported speech. Say it again a day later. Start with the words in brackets.
+- [Something, anything, nothing](https://lessonfollowup.com/practice/e/something-b1-quiz.html): Multiple choice, Much, many, some, any. Choose the right word.
+- [What was first?](https://lessonfollowup.com/practice/e/past-join-write.html): Write the sentence, Past perfect. Make one sentence. Start with the words in brackets and use had.
+- [Say it with if](https://lessonfollowup.com/practice/e/if-rewrite-write.html): Write the sentence, Conditionals. Write one sentence with if. Start with the words in brackets.
+- [The same advice](https://lessonfollowup.com/practice/e/advice-rewrite-write.html): Write the sentence, Should, ought to, had better. Say the same thing. Start with the words in brackets.
+- [Start with the thing](https://lessonfollowup.com/practice/e/passive-rewrite-write.html): Write the sentence, Passive voice. Say the same thing in the passive. Start with the words in brackets.
+- [Say it like people say it](https://lessonfollowup.com/practice/e/phrasal-swap-write.html): Write the sentence, Phrasal verbs. Say the same thing with the phrasal verb in brackets.
+- [Who does it?](https://lessonfollowup.com/practice/e/wf-people-gap.html): Gap fill, Word formation. Change the word in brackets into a person.
+- [Happy and happiness](https://lessonfollowup.com/practice/e/wf-feelings-gap.html): Gap fill, Word formation. Change the word in brackets into a noun.
+- [Healthy or unhealthy?](https://lessonfollowup.com/practice/e/wf-health-gap.html): Gap fill, Word formation. Write the right form of the word in brackets. Be careful: some words mean the opposite.
+- [Verbs and their nouns](https://lessonfollowup.com/practice/e/wf-say-gap.html): Gap fill, Word formation. Change the verb in brackets into a noun.
+- [Pay and payment](https://lessonfollowup.com/practice/e/wf-money-gap.html): Gap fill, Word formation. Write the right form of the word in brackets.
+- [Sun, sunny, sunshine](https://lessonfollowup.com/practice/e/wf-nature-gap.html): Gap fill, Word formation. Change the noun in brackets into an adjective.
+- [A bit of everything](https://lessonfollowup.com/practice/e/wf-school-gap.html): Gap fill, Word formation. Write the right form of the word in brackets.
+- [Phones and media: choose the word](https://lessonfollowup.com/practice/e/media-words-quiz.html): Multiple choice, Technology and computers. Choose the right word.
+- [Phones and media: write the word](https://lessonfollowup.com/practice/e/media-words-gap.html): Gap fill, Technology and computers. Write the missing word. The first letter helps you.
 - [Maturita Part 9: stuck in a lift](https://lessonfollowup.com/practice/e/mat-9-lift.html): Multiple choice, Maturita: exam practice. The sentences go in text order. Choose the word that fits each gap.
 - [Maturita Part 9: the garden on the roof](https://lessonfollowup.com/practice/e/mat-9-garden.html): Multiple choice, Maturita: exam practice. The sentences go in text order. Choose the word that fits each gap.
 - [Maturita Part 10: a week without a phone](https://lessonfollowup.com/practice/e/mat-10-phone.html): Gap fill, Maturita: exam practice. The sentences go in text order. Write one word in each gap.
@@ -1664,6 +1684,16 @@ Good to know:
 - [On the hill, at the hotel](https://lessonfollowup.com/practice/e/listen-places-tourist.html): Listening, Listening: everyday situations. Listen to the tourist again and notice the prepositions of place.
 - [Monday: on and off](https://lessonfollowup.com/practice/e/listen-pvonoff-monday.html): Listening, Listening: everyday situations. Listen to Adam’s Monday again and catch the verbs with on and off.
 - [Monday: up and down](https://lessonfollowup.com/practice/e/listen-pvupdown-monday.html): Listening, Listening: everyday situations. Listen to Adam’s Monday again and catch the verbs with up and down.
+- [The wrong bus](https://lessonfollowup.com/practice/e/read-wrong-bus-b1.html): Reading, Short stories. Read the text and answer the questions.
+- [The Sunday team](https://lessonfollowup.com/practice/e/read-sunday-team-b1.html): Reading, Short stories. Read the text and answer the questions.
+- [The shop without prices](https://lessonfollowup.com/practice/e/read-no-prices-b1.html): Reading, Short stories. Read the text and answer the questions.
+- [The quiet neighbour](https://lessonfollowup.com/practice/e/read-quiet-neighbour-b1.html): Reading, Short stories. Read the text and answer the questions.
+- [Behind the blue door](https://lessonfollowup.com/practice/e/read-blue-door-b1.html): Reading, Short stories. Read the text and answer the questions.
+- [The best doctor in town](https://lessonfollowup.com/practice/e/read-dog-doctor-b1.html): Reading, Short stories. Read the text and answer the questions.
+- [One photo](https://lessonfollowup.com/practice/e/read-one-photo-b1.html): Reading, Short stories. Read the text and answer the questions.
+- [The repair evening](https://lessonfollowup.com/practice/e/read-repair-evening-b1.html): Reading, Short stories. Read the text and answer the questions.
+- [The night without lights](https://lessonfollowup.com/practice/e/read-dark-night-b1.html): Reading, Short stories. Read the text and answer the questions.
+- [The worst mark](https://lessonfollowup.com/practice/e/read-worst-mark-b1.html): Reading, Short stories. Read the text and answer the questions.
 - [Financial statements and key terms](https://lessonfollowup.com/practice/e/acc-reports-b1-quiz.html): Multiple choice, Accounting and finance. Choose the best word.
 - [Accounting terms: match the meaning](https://lessonfollowup.com/practice/e/acc-terms-b1-match.html): Matching, Accounting and finance. Match each term with its meaning.
 - [Accounting English: typical Czech mistakes](https://lessonfollowup.com/practice/e/acc-mistakes-b1-circle.html): Choose the right form, Accounting and finance. Tap the right form.
@@ -2151,16 +2181,6 @@ Good to know:
 - [Listening Part 4: five people who changed something](https://lessonfollowup.com/practice/e/cae-l4-changes.html): Listening, C1 Advanced: exam practice. Two tasks: match each speaker with a reason and with a result.
 - [What was left unsaid? Three short talks](https://lessonfollowup.com/practice/e/listen-ellipsis-extracts.html): Listening, Listening: everyday situations. Listen to the three talks again and work out what the short answers stand for.
 - [So who won? Careful claims about the emus](https://lessonfollowup.com/practice/e/listen-hedging-emu.html): Listening, Listening: everyday situations. Listen to the Emu War again and notice how the speaker avoids claiming too much.
-
-## Blog
-- [Blog index](https://lessonfollowup.com/blog/index.html): short answers to English questions, each with a free exercise.
-- [Signal Words for English Tenses: 6 Groups to Remember](https://lessonfollowup.com/blog/signal-words-english-tenses.html): Signal words such as now, every week, yesterday, already and tomorrow point you to the right English tense. 6 groups, pictures, examples and free exercises.
-- [B2 First Exam: 4 Papers, 7 Reading Parts, with Examples](https://lessonfollowup.com/blog/b2-first-exam-guide.html): The B2 First exam explained paper by paper: 7 Reading and Use of English parts, essay, listening, speaking, scoring, examples and tips from a teacher.
-- [B1 Preliminary Exam: 4 Papers Explained with Examples](https://lessonfollowup.com/blog/b1-preliminary-exam-guide.html): Everything about the B1 Preliminary exam: Reading, Writing, Listening and Speaking part by part, with examples, the pass mark, common mistakes and tips.
-- [Present Perfect vs Past Simple: 3 Easy Rules with Examples](https://lessonfollowup.com/blog/present-perfect-vs-past-simple.html): The present perfect says it happened, but not when. Learn when to use present perfect and when past simple, with a timeline picture, examples and free exercises.
-- [English Speaking Practice: 5 Ways to Stop Freezing Up](https://lessonfollowup.com/blog/english-speaking-practice.html): English speaking practice starts with one idea: nobody cares about your mistakes. Real stories, what to do when you freeze, and free speaking exercises for every level.
-- [English Listening Practice: 5 Ways to Understand More](https://lessonfollowup.com/blog/english-listening-practice.html): English listening practice that works: why films and series help even when you understand little, how to pick what to watch, and free listening exercises with transcripts.
-- [English Level Test: Find Your Level (A1 to C1) in 5 Minutes](https://lessonfollowup.com/blog/english-level-test.html): Take a free English level test in 5 minutes and learn what A1, A2, B1, B2 and C1 mean in real life, with official CEFR wording and a hotel example.
 
 ## Optional
 - [Privacy policy](https://lessonfollowup.com/privacy.html): no tracking cookies.

@@ -30932,6 +30932,1156 @@ const ADD = {
    }
   ]
  },
+ "second-if-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "conditionals"
+  ],
+  "title": "If I had more time …",
+  "description": "Write the right form of the verb in brackets.",
+  "instructions": "Write the right form of the verb in brackets.",
+  "items": [
+   {
+    "text": "If I ___ (have) more time, I would learn the guitar.",
+    "answer": [
+     "had"
+    ]
+   },
+   {
+    "text": "We ___ (buy) a bigger flat if we had more money.",
+    "answer": [
+     "would buy",
+     "’d buy",
+     "'d buy"
+    ]
+   },
+   {
+    "text": "If he ___ (not work) so much, he would sleep better.",
+    "answer": [
+     "didn’t work",
+     "didn't work",
+     "did not work"
+    ]
+   },
+   {
+    "text": "What would you do if you ___ (find) a wallet in the street?",
+    "answer": [
+     "found"
+    ]
+   },
+   {
+    "text": "If I ___ (know) her number, I would call her now.",
+    "answer": [
+     "knew"
+    ]
+   },
+   {
+    "text": "She ___ (not say) that if it wasn’t true.",
+    "answer": [
+     "wouldn’t say",
+     "wouldn't say",
+     "would not say"
+    ]
+   },
+   {
+    "text": "If I ___ (be) you, I would ask the doctor.",
+    "answer": [
+     "were",
+     "was"
+    ]
+   }
+  ]
+ },
+ "passive-simple-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Passive voice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "passive voice"
+  ],
+  "title": "It is made, it was built",
+  "description": "Write the verb in the passive, present or past.",
+  "instructions": "Write the verb in the passive, present or past.",
+  "items": [
+   {
+    "text": "This cheese ___ (make) in a small village near Zlín.",
+    "answer": [
+     "is made"
+    ]
+   },
+   {
+    "text": "Our house ___ (build) in 1936.",
+    "answer": [
+     "was built"
+    ]
+   },
+   {
+    "text": "The windows ___ (clean) every month.",
+    "answer": [
+     "are cleaned"
+    ]
+   },
+   {
+    "text": "Two people ___ (hurt) in the accident last night.",
+    "answer": [
+     "were hurt"
+    ]
+   },
+   {
+    "text": "Breakfast ___ (serve) from seven to ten.",
+    "answer": [
+     "is served"
+    ]
+   },
+   {
+    "text": "My bike ___ (steal) from the station last week.",
+    "answer": [
+     "was stolen"
+    ]
+   },
+   {
+    "text": "These photos ___ (take) by my grandfather in the sixties.",
+    "answer": [
+     "were taken"
+    ]
+   }
+  ]
+ },
+ "reported-b1-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Reported speech",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "reported speech"
+  ],
+  "title": "She said she was tired",
+  "description": "How do you say it later? Choose the right words.",
+  "instructions": "How do you say it later? Choose the right words.",
+  "items": [
+   {
+    "q": "“I’m tired.” Eva said she ___ tired.",
+    "options": [
+     "was",
+     "is being",
+     "has"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I work in a bank.” He told me he ___ in a bank.",
+    "options": [
+     "worked",
+     "working",
+     "has work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’ll call you.” She said she ___ me.",
+    "options": [
+     "would call",
+     "will calling",
+     "calls"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I can’t swim.” Petr said he ___ swim.",
+    "options": [
+     "couldn’t",
+     "can’t to",
+     "didn’t can"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“We’ve lost the keys.” They said they ___ the keys.",
+    "options": [
+     "had lost",
+     "have losing",
+     "were lost"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I don’t like fish.” My son said he ___ fish.",
+    "options": [
+     "didn’t like",
+     "not liked",
+     "wasn’t like"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m waiting for a bus.” She told him she ___ for a bus.",
+    "options": [
+     "was waiting",
+     "waiting",
+     "is waited"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "reported-b1-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Reported speech",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "reported speech"
+  ],
+  "title": "Tell it to somebody else",
+  "description": "Say it again a day later. Start with the words in brackets.",
+  "instructions": "Say it again a day later. Start with the words in brackets.",
+  "items": [
+   {
+    "prompt": "“I’m hungry,” said Tom. (Tom said he …)",
+    "answer": [
+     "Tom said he was hungry."
+    ]
+   },
+   {
+    "prompt": "“I live near the park,” said Jana. (Jana said she …)",
+    "answer": [
+     "Jana said she lived near the park."
+    ]
+   },
+   {
+    "prompt": "“I’ll help you,” Karel told me. (Karel told me he …)",
+    "answer": [
+     "Karel told me he would help me.",
+     "Karel told me he’d help me.",
+     "Karel told me he'd help me."
+    ]
+   },
+   {
+    "prompt": "“I can drive,” said Lucie. (Lucie said she …)",
+    "answer": [
+     "Lucie said she could drive."
+    ]
+   },
+   {
+    "prompt": "“I’ve finished my homework,” said Ben. (Ben said he …)",
+    "answer": [
+     "Ben said he had finished his homework.",
+     "Ben said he’d finished his homework.",
+     "Ben said he'd finished his homework."
+    ]
+   },
+   {
+    "prompt": "“I don’t eat meat,” said Olga. (Olga said she …)",
+    "answer": [
+     "Olga said she didn’t eat meat.",
+     "Olga said she didn't eat meat.",
+     "Olga said she did not eat meat."
+    ]
+   }
+  ]
+ },
+ "something-b1-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Much, many, some, any",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "much, many, some, any"
+  ],
+  "title": "Something, anything, nothing",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "I’m hungry. Is there ___ to eat?",
+    "options": [
+     "anything",
+     "anybody",
+     "nobody"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Listen! There’s ___ at the door.",
+    "options": [
+     "somebody",
+     "anybody",
+     "everything"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I looked in every room, but there was ___ there.",
+    "options": [
+     "nobody",
+     "anybody",
+     "not anybody"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She didn’t say ___ about the party.",
+    "options": [
+     "anything",
+     "nothing",
+     "everybody"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Would you like ___ to drink?",
+    "options": [
+     "something",
+     "somebody",
+     "anyone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I can’t find my glasses ___.",
+    "options": [
+     "anywhere",
+     "nowhere",
+     "somewhere"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Everybody ___ the answer now.",
+    "options": [
+     "knows",
+     "know",
+     "are knowing"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "past-join-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Past perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect"
+  ],
+  "title": "What was first?",
+  "description": "Make one sentence. Start with the words in brackets and use had.",
+  "instructions": "Make one sentence. Start with the words in brackets and use had.",
+  "items": [
+   {
+    "prompt": "The train left. Then we got to the station. (When we got to the station, the train …)",
+    "answer": [
+     "When we got to the station, the train had left.",
+     "When we got to the station, the train had already left."
+    ]
+   },
+   {
+    "prompt": "I forgot my passport. I had to go home. (I had to go home because I …)",
+    "answer": [
+     "I had to go home because I had forgotten my passport.",
+     "I had to go home because I’d forgotten my passport.",
+     "I had to go home because I'd forgotten my passport."
+    ]
+   },
+   {
+    "prompt": "Somebody stole our bags. We called the police. (We called the police because somebody …)",
+    "answer": [
+     "We called the police because somebody had stolen our bags."
+    ]
+   },
+   {
+    "prompt": "The shop closed at six. We arrived at seven. (When we arrived, the shop …)",
+    "answer": [
+     "When we arrived, the shop had closed.",
+     "When we arrived, the shop had already closed."
+    ]
+   },
+   {
+    "prompt": "I didn’t sleep all night. I was tired in the morning. (I was tired in the morning because I …)",
+    "answer": [
+     "I was tired in the morning because I hadn’t slept all night.",
+     "I was tired in the morning because I hadn't slept all night.",
+     "I was tired in the morning because I had not slept all night."
+    ]
+   }
+  ]
+ },
+ "if-rewrite-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "conditionals"
+  ],
+  "title": "Say it with if",
+  "description": "Write one sentence with if. Start with the words in brackets.",
+  "instructions": "Write one sentence with if. Start with the words in brackets.",
+  "items": [
+   {
+    "prompt": "It may rain tomorrow. Then we’ll stay at home. (If it …)",
+    "answer": [
+     "If it rains tomorrow, we’ll stay at home.",
+     "If it rains tomorrow, we'll stay at home.",
+     "If it rains tomorrow, we will stay at home."
+    ]
+   },
+   {
+    "prompt": "I don’t have a car, so I don’t drive to work. (If I …)",
+    "answer": [
+     "If I had a car, I would drive to work.",
+     "If I had a car, I’d drive to work.",
+     "If I had a car, I'd drive to work."
+    ]
+   },
+   {
+    "prompt": "Hurry up, or you’ll miss the bus. (If you don’t …)",
+    "answer": [
+     "If you don’t hurry up, you’ll miss the bus.",
+     "If you don't hurry up, you'll miss the bus.",
+     "If you don’t hurry up, you will miss the bus.",
+     "If you don't hurry up, you will miss the bus.",
+     "If you don’t hurry, you’ll miss the bus.",
+     "If you don't hurry, you'll miss the bus.",
+     "If you don’t hurry, you will miss the bus.",
+     "If you don't hurry, you will miss the bus."
+    ]
+   },
+   {
+    "prompt": "She doesn’t live near us, so we don’t see her often. (If she …)",
+    "answer": [
+     "If she lived near us, we would see her often.",
+     "If she lived near us, we’d see her often.",
+     "If she lived near us, we'd see her often."
+    ]
+   },
+   {
+    "prompt": "I’m tired, so I won’t go out with you. (If I wasn’t …)",
+    "answer": [
+     "If I wasn’t tired, I would go out with you.",
+     "If I wasn't tired, I would go out with you.",
+     "If I wasn’t tired, I’d go out with you.",
+     "If I wasn't tired, I'd go out with you."
+    ]
+   }
+  ]
+ },
+ "advice-rewrite-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "The same advice",
+  "description": "Say the same thing. Start with the words in brackets.",
+  "instructions": "Say the same thing. Start with the words in brackets.",
+  "items": [
+   {
+    "prompt": "It’s a good idea to drink more water. (You should …)",
+    "answer": [
+     "You should drink more water."
+    ]
+   },
+   {
+    "prompt": "It’s a bad idea to go to work with a fever. (You shouldn’t …)",
+    "answer": [
+     "You shouldn’t go to work with a fever.",
+     "You shouldn't go to work with a fever."
+    ]
+   },
+   {
+    "prompt": "Call the doctor now, or it will get worse. (You’d better …)",
+    "answer": [
+     "You’d better call the doctor now.",
+     "You'd better call the doctor now.",
+     "You’d better call the doctor now, or it will get worse.",
+     "You'd better call the doctor now, or it will get worse."
+    ]
+   },
+   {
+    "prompt": "It isn’t necessary to bring anything. (You don’t …)",
+    "answer": [
+     "You don’t have to bring anything.",
+     "You don't have to bring anything.",
+     "You don’t need to bring anything.",
+     "You don't need to bring anything."
+    ]
+   },
+   {
+    "prompt": "Smoking isn’t allowed here. (You mustn’t …)",
+    "answer": [
+     "You mustn’t smoke here.",
+     "You mustn't smoke here."
+    ]
+   },
+   {
+    "prompt": "Maybe she is ill. (She might …)",
+    "answer": [
+     "She might be ill."
+    ]
+   }
+  ]
+ },
+ "passive-rewrite-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Passive voice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "passive voice"
+  ],
+  "title": "Start with the thing",
+  "description": "Say the same thing in the passive. Start with the words in brackets.",
+  "instructions": "Say the same thing in the passive. Start with the words in brackets.",
+  "items": [
+   {
+    "prompt": "They repair phones here. (Phones …)",
+    "answer": [
+     "Phones are repaired here."
+    ]
+   },
+   {
+    "prompt": "Somebody stole my wallet on the tram. (My wallet …)",
+    "answer": [
+     "My wallet was stolen on the tram."
+    ]
+   },
+   {
+    "prompt": "They will open the new bank in June. (The new bank …)",
+    "answer": [
+     "The new bank will be opened in June."
+    ]
+   },
+   {
+    "prompt": "Somebody has cancelled the meeting. (The meeting …)",
+    "answer": [
+     "The meeting has been cancelled."
+    ]
+   },
+   {
+    "prompt": "A young architect designed this house. (This house …)",
+    "answer": [
+     "This house was designed by a young architect."
+    ]
+   },
+   {
+    "prompt": "You must pay the bill today. (The bill …)",
+    "answer": [
+     "The bill must be paid today."
+    ]
+   }
+  ]
+ },
+ "phrasal-swap-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Phrasal verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "phrasal verbs"
+  ],
+  "title": "Say it like people say it",
+  "description": "Say the same thing with the phrasal verb in brackets.",
+  "instructions": "Say the same thing with the phrasal verb in brackets.",
+  "items": [
+   {
+    "prompt": "We have to leave the hotel before ten. (check out of)",
+    "answer": [
+     "We have to check out of the hotel before ten."
+    ]
+   },
+   {
+    "prompt": "Please complete this form. (fill in)",
+    "answer": [
+     "Please fill in this form.",
+     "Please fill this form in."
+    ]
+   },
+   {
+    "prompt": "She stopped eating sugar last year. (gave up)",
+    "answer": [
+     "She gave up eating sugar last year.",
+     "She gave up sugar last year."
+    ]
+   },
+   {
+    "prompt": "I met an old friend at the market. (ran into)",
+    "answer": [
+     "I ran into an old friend at the market."
+    ]
+   },
+   {
+    "prompt": "Our cat is ill. Can you take care of her? (look after)",
+    "answer": [
+     "Our cat is ill. Can you look after her?"
+    ]
+   },
+   {
+    "prompt": "We cancelled the match because of the snow. (called off)",
+    "answer": [
+     "We called off the match because of the snow.",
+     "We called the match off because of the snow."
+    ]
+   }
+  ]
+ },
+ "wf-people-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Word formation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word formation"
+  ],
+  "title": "Who does it?",
+  "description": "Change the word in brackets into a person.",
+  "instructions": "Change the word in brackets into a person.",
+  "items": [
+   {
+    "text": "The ___ showed us a new flat on the fifth floor. (OWN)",
+    "answer": [
+     "owner"
+    ]
+   },
+   {
+    "text": "She works as a ___ for a big newspaper. (JOURNAL)",
+    "answer": [
+     "journalist"
+    ]
+   },
+   {
+    "text": "My uncle is a ___. He plays the violin. (MUSIC)",
+    "answer": [
+     "musician"
+    ]
+   },
+   {
+    "text": "Ask the shop ___ for a bigger size. (ASSIST)",
+    "answer": [
+     "assistant"
+    ]
+   },
+   {
+    "text": "The film has a new ___. (DIRECT)",
+    "answer": [
+     "director"
+    ]
+   },
+   {
+    "text": "Two hundred ___ work in this factory. (EMPLOY)",
+    "answer": [
+     "employees"
+    ]
+   },
+   {
+    "text": "A famous ___ has found a new star. (SCIENCE)",
+    "answer": [
+     "scientist"
+    ]
+   }
+  ]
+ },
+ "wf-feelings-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Word formation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word formation"
+  ],
+  "title": "Happy and happiness",
+  "description": "Change the word in brackets into a noun.",
+  "instructions": "Change the word in brackets into a noun.",
+  "items": [
+   {
+    "text": "Money can’t buy ___. (HAPPY)",
+    "answer": [
+     "happiness"
+    ]
+   },
+   {
+    "text": "I’ll never forget your ___. Thank you. (KIND)",
+    "answer": [
+     "kindness"
+    ]
+   },
+   {
+    "text": "Her biggest problem is ___. She sits at home alone. (LONELY)",
+    "answer": [
+     "loneliness"
+    ]
+   },
+   {
+    "text": "He shouted in ___ and left the room. (ANGRY)",
+    "answer": [
+     "anger"
+    ]
+   },
+   {
+    "text": "He has a great ___. He makes everybody laugh. (PERSONAL)",
+    "answer": [
+     "personality"
+    ]
+   },
+   {
+    "text": "___ is important if you work with children. (PATIENT)",
+    "answer": [
+     "patience",
+     "Patience"
+    ]
+   },
+   {
+    "text": "There is a big ___ between the two sisters. (DIFFERENT)",
+    "answer": [
+     "difference"
+    ]
+   }
+  ]
+ },
+ "wf-health-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Word formation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word formation"
+  ],
+  "title": "Healthy or unhealthy?",
+  "description": "Write the right form of the word in brackets. Be careful: some words mean the opposite.",
+  "instructions": "Write the right form of the word in brackets. Be careful: some words mean the opposite.",
+  "items": [
+   {
+    "text": "Chips every day are very ___. (HEALTH)",
+    "answer": [
+     "unhealthy"
+    ]
+   },
+   {
+    "text": "Don’t worry. The injection is completely ___. (PAIN)",
+    "answer": [
+     "painless"
+    ]
+   },
+   {
+    "text": "My knee is still ___ after the fall. I can’t run. (PAIN)",
+    "answer": [
+     "painful"
+    ]
+   },
+   {
+    "text": "He was ___ with the knife and cut his finger. (CARE)",
+    "answer": [
+     "careless"
+    ]
+   },
+   {
+    "text": "This chair is very ___. My back hurts. (COMFORT)",
+    "answer": [
+     "uncomfortable"
+    ]
+   },
+   {
+    "text": "Thank you, doctor. Your advice was really ___. (USE)",
+    "answer": [
+     "useful"
+    ]
+   },
+   {
+    "text": "I’m ___ to come today. I have a fever. (ABLE)",
+    "answer": [
+     "unable"
+    ]
+   }
+  ]
+ },
+ "wf-say-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Word formation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word formation"
+  ],
+  "title": "Verbs and their nouns",
+  "description": "Change the verb in brackets into a noun.",
+  "instructions": "Change the verb in brackets into a noun.",
+  "items": [
+   {
+    "text": "Can I ask you for some ___? (INFORM)",
+    "answer": [
+     "information"
+    ]
+   },
+   {
+    "text": "We had a long ___ about phones at school. (DISCUSS)",
+    "answer": [
+     "discussion"
+    ]
+   },
+   {
+    "text": "She read the ___ twice, but she didn’t click on it. (ADVERTISE)",
+    "answer": [
+     "advertisement",
+     "advert",
+     "ad"
+    ]
+   },
+   {
+    "text": "I have an important ___ for everybody. (ANNOUNCE)",
+    "answer": [
+     "announcement"
+    ]
+   },
+   {
+    "text": "What was her ___ when you told her? (REACT)",
+    "answer": [
+     "reaction"
+    ]
+   },
+   {
+    "text": "Your phone needs a better internet ___. (CONNECT)",
+    "answer": [
+     "connection"
+    ]
+   },
+   {
+    "text": "He made the right ___. (DECIDE)",
+    "answer": [
+     "decision"
+    ]
+   }
+  ]
+ },
+ "wf-money-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Word formation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word formation"
+  ],
+  "title": "Pay and payment",
+  "description": "Write the right form of the word in brackets.",
+  "instructions": "Write the right form of the word in brackets.",
+  "items": [
+   {
+    "text": "You can make the ___ online. (PAY)",
+    "answer": [
+     "payment"
+    ]
+   },
+   {
+    "text": "I spent all my ___ on a new car. (SAVE)",
+    "answer": [
+     "savings"
+    ]
+   },
+   {
+    "text": "This watch isn’t expensive, but it is very ___ to me. (VALUE)",
+    "answer": [
+     "valuable"
+    ]
+   },
+   {
+    "text": "The repair cost too much. I wrote a ___ to the garage. (COMPLAIN)",
+    "answer": [
+     "complaint"
+    ]
+   },
+   {
+    "text": "We need your ___ at the bottom of the page. (SIGN)",
+    "answer": [
+     "signature"
+    ]
+   },
+   {
+    "text": "Is ___ free if I spend more than fifty euros? (DELIVER)",
+    "answer": [
+     "delivery"
+    ]
+   }
+  ]
+ },
+ "wf-nature-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Word formation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word formation"
+  ],
+  "title": "Sun, sunny, sunshine",
+  "description": "Change the noun in brackets into an adjective.",
+  "instructions": "Change the noun in brackets into an adjective.",
+  "items": [
+   {
+    "text": "Tomorrow will be ___ and warm. (SUN)",
+    "answer": [
+     "sunny"
+    ]
+   },
+   {
+    "text": "Drive slowly. The road is ___. (ICE)",
+    "answer": [
+     "icy"
+    ]
+   },
+   {
+    "text": "This river is ___ after heavy rain. (DANGER)",
+    "answer": [
+     "dangerous"
+    ]
+   },
+   {
+    "text": "We only use ___ materials, for example wood and wool. (NATURE)",
+    "answer": [
+     "natural"
+    ]
+   },
+   {
+    "text": "Plastic bags are an ___ problem. (ENVIRONMENT)",
+    "answer": [
+     "environmental"
+    ]
+   },
+   {
+    "text": "It was so ___ that we couldn’t see the bridge. (FOG)",
+    "answer": [
+     "foggy"
+    ]
+   },
+   {
+    "text": "Solar panels are ___ where there is a lot of sun. (EFFECT)",
+    "answer": [
+     "effective"
+    ]
+   }
+  ]
+ },
+ "wf-school-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Word formation",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "word formation"
+  ],
+  "title": "A bit of everything",
+  "description": "Write the right form of the word in brackets.",
+  "instructions": "Write the right form of the word in brackets.",
+  "items": [
+   {
+    "text": "Good ___ is the most important thing for children. (EDUCATE)",
+    "answer": [
+     "education"
+    ]
+   },
+   {
+    "text": "Our teacher explains everything very ___. (CLEAR)",
+    "answer": [
+     "clearly"
+    ]
+   },
+   {
+    "text": "It’s ___ to learn a language in a week. (POSSIBLE)",
+    "answer": [
+     "impossible"
+    ]
+   },
+   {
+    "text": "I need more ___ in speaking English. (CONFIDENT)",
+    "answer": [
+     "confidence"
+    ]
+   },
+   {
+    "text": "He’s a very ___ student. He asks about everything. (CURIOSITY)",
+    "answer": [
+     "curious"
+    ]
+   },
+   {
+    "text": "What is your biggest ___ this year? (ACHIEVE)",
+    "answer": [
+     "achievement"
+    ]
+   },
+   {
+    "text": "She passed the test ___. (EASY)",
+    "answer": [
+     "easily"
+    ]
+   }
+  ]
+ },
+ "media-words-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Technology and computers",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "technology and computers"
+  ],
+  "title": "Phones and media: choose the word",
+  "description": "Choose the right word.",
+  "instructions": "Choose the right word.",
+  "items": [
+   {
+    "q": "My phone is dead. I need to ___ it.",
+    "options": [
+     "charge",
+     "pay",
+     "fill"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can you ___ me the link, please?",
+    "options": [
+     "send",
+     "give up",
+     "put"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I read the ___ on my phone every morning.",
+    "options": [
+     "news",
+     "new",
+     "newspapers’"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t tell anybody your ___.",
+    "options": [
+     "password",
+     "passport",
+     "pass"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She has more than a thousand ___ on her channel.",
+    "options": [
+     "followers",
+     "followings",
+     "follows"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ the film to watch it on the plane.",
+    "options": [
+     "downloaded",
+     "charged",
+     "logged in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sorry, I can’t hear you. The ___ is very bad here.",
+    "options": [
+     "signal",
+     "screen",
+     "battery"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is it true, or is it ___ news?",
+    "options": [
+     "fake",
+     "false friend",
+     "wrongly"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "media-words-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Technology and computers",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "technology and computers"
+  ],
+  "title": "Phones and media: write the word",
+  "description": "Write the missing word. The first letter helps you.",
+  "instructions": "Write the missing word. The first letter helps you.",
+  "items": [
+   {
+    "text": "My old phone has a broken s___.",
+    "answer": [
+     "screen",
+     "creen"
+    ]
+   },
+   {
+    "text": "I forgot my p___, so I can’t open my e-mail.",
+    "answer": [
+     "password",
+     "assword"
+    ]
+   },
+   {
+    "text": "I’ll send you a m___ when I get home.",
+    "answer": [
+     "message",
+     "essage"
+    ]
+   },
+   {
+    "text": "The b___ is almost empty. Have you got a charger?",
+    "answer": [
+     "battery",
+     "attery"
+    ]
+   },
+   {
+    "text": "Click on the l___ and the page will open.",
+    "answer": [
+     "link",
+     "ink"
+    ]
+   },
+   {
+    "text": "I watched an i___ with my favourite singer on TV.",
+    "answer": [
+     "interview",
+     "nterview"
+    ]
+   }
+  ]
+ },
  "clothes-rain-quiz": {
   "type": "quiz",
   "level": "A1",
@@ -51931,6 +53081,1011 @@ const ADD = {
    ]
   ],
   "ask": ""
+ },
+ "read-wrong-bus-b1": {
+  "type": "story",
+  "exam": true,
+  "level": "B1",
+  "pack": "Short stories",
+  "area": "other",
+  "tags": [
+   "reading",
+   "short stories"
+  ],
+  "title": "The wrong bus",
+  "description": "Read the text and answer the questions.",
+  "instructions": "Read the text and answer the questions.",
+  "pages": [
+   [
+    "Two years ago, Hana and her brother Filip flew to Portugal for a week. Their plane had landed late, and it was already dark when they found the bus station. A man in a blue jacket pointed at a bus with its engine running. “Faro?” asked Hana. He nodded, so they got on.",
+    "Both of them fell asleep almost at once. When Hana woke up, the bus was standing in a small square, and the driver was eating an orange. There was no sea and no hotel. They had slept for two hours and travelled in the wrong direction.",
+    "“The next bus is at seven in the morning,” said the driver. Then he looked at their faces, made a phone call and told them to follow him. His mother lived behind the church. She had already put soup on the table when they arrived.",
+    "They never saw the famous beaches that week. They stayed in the village for five days, picked oranges with the driver’s family and learned to play cards in Portuguese. “We missed our holiday,” Filip always says, “and got a better one.”"
+   ]
+  ],
+  "gloss": {
+   "engine": [
+    "the part of a car or bus that makes it move",
+    "He turned off the engine.",
+    "motor"
+   ],
+   "nod|nodded": [
+    "move your head up and down to say yes",
+    "She nodded and smiled.",
+    "přikývnout"
+   ],
+   "square": [
+    "an open place in the middle of a town or village",
+    "There is a market in the square.",
+    "náměstí"
+   ],
+   "direction": [
+    "the way that somebody or something goes",
+    "You are going in the wrong direction.",
+    "směr"
+   ]
+  },
+  "items": [
+   {
+    "q": "Why did they get on the wrong bus?",
+    "options": [
+     "They couldn’t read the timetable.",
+     "The driver lied to them.",
+     "They trusted a man’s answer."
+    ],
+    "answer": 2,
+    "cz": "Proč nastoupili do špatného autobusu?"
+   },
+   {
+    "q": "When did they notice the mistake?",
+    "options": [
+     "as soon as the bus left",
+     "after two hours of sleep",
+     "when they saw the sea"
+    ],
+    "answer": 1,
+    "cz": "Kdy si všimli omylu?"
+   },
+   {
+    "q": "How did the driver help them?",
+    "options": [
+     "He took them to his mother’s house.",
+     "He drove them to Faro that night.",
+     "He paid for a hotel."
+    ],
+    "answer": 0,
+    "cz": "Jak jim řidič pomohl?"
+   },
+   {
+    "q": "What did they do for the rest of the week?",
+    "options": [
+     "They went to the beach.",
+     "They flew home early.",
+     "They stayed in the village."
+    ],
+    "answer": 2,
+    "cz": "Co dělali po zbytek týdne?"
+   },
+   {
+    "q": "What does Filip think about the trip now?",
+    "options": [
+     "It was a waste of money.",
+     "It was better than the plan.",
+     "It was too short."
+    ],
+    "answer": 1,
+    "cz": "Co si teď Filip o té cestě myslí?"
+   }
+  ]
+ },
+ "read-sunday-team-b1": {
+  "type": "story",
+  "exam": true,
+  "level": "B1",
+  "pack": "Short stories",
+  "area": "other",
+  "tags": [
+   "reading",
+   "short stories"
+  ],
+  "title": "The Sunday team",
+  "description": "Read the text and answer the questions.",
+  "instructions": "Read the text and answer the questions.",
+  "pages": [
+   [
+    "If you walk past the old football field on Sunday morning, you will hear a lot of laughing and not many goals. This is the Sunday team. The youngest player is nineteen, the oldest is seventy-one, and there is only one rule: if you get angry, you make the tea.",
+    "The team started with a mistake. Radek, a postman, wanted to book the field for his son’s birthday, but he booked it for every Sunday of the year. The town didn’t return the money. “If nobody comes, I’ll run around alone,” he told his wife. Eleven people came the first week.",
+    "Now there are more than thirty. They play in two halves of twenty minutes, because nobody can run longer. Next month they are going to play their first real match, against the fire brigade. “We’ll lose, of course,” says Radek. “If we won, we would have to train.”",
+    "The oldest player, Mrs Benešová, disagrees. She is the goalkeeper, and she has already bought new gloves. She won’t say what her plan is. “Come and see,” she says. “It starts at ten. And bring a cake.”"
+   ]
+  ],
+  "gloss": {
+   "field": [
+    "a large piece of grass where people play sport",
+    "The children are on the football field.",
+    "hřiště"
+   ],
+   "half|halves": [
+    "one of the two parts of a match",
+    "They scored in the second half.",
+    "poločas"
+   ],
+   "fire brigade": [
+    "the people who put out fires",
+    "Call the fire brigade!",
+    "hasiči"
+   ],
+   "goalkeeper": [
+    "the player who stops the ball",
+    "The goalkeeper caught the ball.",
+    "brankář"
+   ],
+   "gloves": [
+    "clothes for your hands",
+    "It’s cold. Put on your gloves.",
+    "rukavice"
+   ]
+  },
+  "items": [
+   {
+    "q": "Who makes the tea?",
+    "options": [
+     "the oldest player",
+     "anybody who gets angry",
+     "the team that loses"
+    ],
+    "answer": 1,
+    "cz": "Kdo vaří čaj?"
+   },
+   {
+    "q": "How did the team begin?",
+    "options": [
+     "Radek booked the field too many times.",
+     "Radek’s son wanted a team.",
+     "The town needed more sport."
+    ],
+    "answer": 0,
+    "cz": "Jak tým vznikl?"
+   },
+   {
+    "q": "Why are the halves so short?",
+    "options": [
+     "The field closes early.",
+     "There are too many players.",
+     "The players get tired."
+    ],
+    "answer": 2,
+    "cz": "Proč jsou poločasy tak krátké?"
+   },
+   {
+    "q": "What does Radek think about the match?",
+    "options": [
+     "They need more training.",
+     "They are going to lose.",
+     "It will be cancelled."
+    ],
+    "answer": 1,
+    "cz": "Co si Radek myslí o zápase?"
+   },
+   {
+    "q": "What do we learn about Mrs Benešová?",
+    "options": [
+     "She wants to win.",
+     "She doesn’t want to play.",
+     "She bakes cakes for the team."
+    ],
+    "answer": 0,
+    "cz": "Co se dozvídáme o paní Benešové?"
+   }
+  ]
+ },
+ "read-no-prices-b1": {
+  "type": "story",
+  "exam": true,
+  "level": "B1",
+  "pack": "Short stories",
+  "area": "other",
+  "tags": [
+   "reading",
+   "short stories"
+  ],
+  "title": "The shop without prices",
+  "description": "Read the text and answer the questions.",
+  "instructions": "Read the text and answer the questions.",
+  "pages": [
+   [
+    "There is a small shop near our school that sells second-hand clothes, books and sometimes a bike. It looks like any other shop, but something is missing. There are no prices on anything.",
+    "“How much is this coat?” I asked the first time. “How much is it for you?” said the woman behind the counter. I had no idea. I had only a few coins and one note in my pocket. I gave her the note, and she put it in a box without looking at it.",
+    "Her name is Milada. She opened the shop after she had sold all the furniture from her parents’ house. “People paid a lot of money for ugly chairs and very little for things that I loved,” she says. “So I decided that a price doesn’t tell you much.”",
+    "Do people cheat? Some do. A man once took six jackets and left two crowns. But there are also people who pay for a book and come back a week later with more money, because the book was so good. At the end of every month Milada pays the rent and gives all the rest to the hospital. In five years, there hasn’t been a month with nothing in the box."
+   ]
+  ],
+  "gloss": {
+   "second-hand": [
+    "not new, somebody had it before",
+    "I like second-hand books.",
+    "z druhé ruky, použitý"
+   ],
+   "counter": [
+    "the long table in a shop where you pay",
+    "She was standing behind the counter.",
+    "pult"
+   ],
+   "coin|coins": [
+    "a small round piece of metal money",
+    "I need a coin for the machine.",
+    "mince"
+   ],
+   "note": [
+    "a piece of paper money",
+    "He paid with a five-hundred note.",
+    "bankovka"
+   ],
+   "cheat": [
+    "do something that isn’t honest to get what you want",
+    "Don’t cheat in the test.",
+    "podvádět"
+   ],
+   "rent": [
+    "money that you pay to use a flat or a shop",
+    "The rent is very high here.",
+    "nájem"
+   ]
+  },
+  "items": [
+   {
+    "q": "What is unusual about the shop?",
+    "options": [
+     "Everything in it is free.",
+     "It only sells clothes.",
+     "You can’t see how much things cost."
+    ],
+    "answer": 2,
+    "cz": "Co je na obchodě neobvyklé?"
+   },
+   {
+    "q": "What did the writer pay for the coat?",
+    "options": [
+     "a few coins",
+     "one note",
+     "nothing"
+    ],
+    "answer": 1,
+    "cz": "Kolik autor zaplatil za kabát?"
+   },
+   {
+    "q": "Why doesn’t Milada use prices?",
+    "options": [
+     "She thinks a price doesn’t say much about a thing.",
+     "She can’t remember them.",
+     "She wants people to buy more."
+    ],
+    "answer": 0,
+    "cz": "Proč Milada nepoužívá ceny?"
+   },
+   {
+    "q": "Why do some people come back with more money?",
+    "options": [
+     "They had forgotten to pay.",
+     "Milada asked them to.",
+     "They were happy with what they bought."
+    ],
+    "answer": 2,
+    "cz": "Proč se někteří lidé vracejí s dalšími penězi?"
+   },
+   {
+    "q": "What happens to the money after the rent?",
+    "options": [
+     "Milada keeps it.",
+     "It goes to the hospital.",
+     "She buys new things for the shop."
+    ],
+    "answer": 1,
+    "cz": "Co se stane s penězi po zaplacení nájmu?"
+   }
+  ]
+ },
+ "read-quiet-neighbour-b1": {
+  "type": "story",
+  "exam": true,
+  "level": "B1",
+  "pack": "Short stories",
+  "area": "other",
+  "tags": [
+   "reading",
+   "short stories"
+  ],
+  "title": "The quiet neighbour",
+  "description": "Read the text and answer the questions.",
+  "instructions": "Read the text and answer the questions.",
+  "pages": [
+   [
+    "The man in the flat below us was the most unfriendly person in the building, or so we thought. He was tall and thin, with a long grey beard. He never answered when we said hello. My little sister was frightened of him, and I was a bit annoyed.",
+    "Then my drum kit arrived. I knew that drums were louder than my old guitar, so I played only in the afternoon and as quietly as I could. After a week there was a letter under our door. “Please play more often,” it said, “and a little harder, if possible. Flat 4.”",
+    "My mother was so surprised that she read it twice. She went downstairs with some cake, and she was away for an hour. Mr Horák had lost most of his hearing in a factory. He couldn’t hear our greetings, but he could feel the drums through the floor, and they made him happy. When he was younger, he had played in a dance band.",
+    "Now he comes up every Thursday. He puts his hand on the big drum, closes his eyes and smiles. He says that I’m getting better. He is the kindest teacher I’ve ever had, and also the strictest."
+   ]
+  ],
+  "gloss": {
+   "beard": [
+    "hair on a man’s face",
+    "My uncle has a long beard.",
+    "vousy"
+   ],
+   "frightened": [
+    "feeling fear",
+    "She is frightened of dogs.",
+    "vystrašený"
+   ],
+   "annoyed": [
+    "a little angry",
+    "I was annoyed because he was late.",
+    "naštvaný, podrážděný"
+   ],
+   "hearing": [
+    "the ability to hear",
+    "Grandpa’s hearing is getting worse.",
+    "sluch"
+   ],
+   "strict|strictest": [
+    "somebody who wants you to follow all the rules",
+    "Our maths teacher is very strict.",
+    "přísný"
+   ]
+  },
+  "items": [
+   {
+    "q": "Why did the family think Mr Horák was unfriendly?",
+    "options": [
+     "He shouted at the children.",
+     "He complained about the noise.",
+     "He didn’t answer them."
+    ],
+    "answer": 2,
+    "cz": "Proč si rodina myslela, že je pan Horák nepříjemný?"
+   },
+   {
+    "q": "What did the letter ask for?",
+    "options": [
+     "less noise",
+     "louder drumming",
+     "a piece of cake"
+    ],
+    "answer": 1,
+    "cz": "O co dopis žádal?"
+   },
+   {
+    "q": "What had happened to Mr Horák?",
+    "options": [
+     "He had become almost deaf at work.",
+     "He had had an accident with a drum.",
+     "He had moved there from a factory town."
+    ],
+    "answer": 0,
+    "cz": "Co se panu Horákovi stalo?"
+   },
+   {
+    "q": "How does he enjoy the music?",
+    "options": [
+     "He reads the notes.",
+     "He uses headphones.",
+     "He feels it."
+    ],
+    "answer": 2,
+    "cz": "Jak si hudbu užívá?"
+   },
+   {
+    "q": "How does the writer feel about him now?",
+    "options": [
+     "frightened",
+     "grateful",
+     "annoyed"
+    ],
+    "answer": 1,
+    "cz": "Jaký vztah k němu má autor teď?"
+   }
+  ]
+ },
+ "read-blue-door-b1": {
+  "type": "story",
+  "exam": true,
+  "level": "B1",
+  "pack": "Short stories",
+  "area": "other",
+  "tags": [
+   "reading",
+   "short stories"
+  ],
+  "title": "Behind the blue door",
+  "description": "Read the text and answer the questions.",
+  "instructions": "Read the text and answer the questions.",
+  "pages": [
+   [
+    "On my first day as a pizza delivery rider I had a fast bike, a full battery and no idea where anything was. My first order was for “the blue door behind the bakery, opposite the school”. There was no number.",
+    "I went along the main street, turned left at the traffic lights and rode past the school. I found the bakery easily, because I could smell it. But behind it there was only a wall with a big picture of a garden. I rode around the building twice. By that time the pizza was getting cold.",
+    "Then a small boy came out of the picture. He had opened a door that was part of it. It was blue, like the painted sky around it, and I hadn’t noticed it at all. “You’re the third one this week,” he said. “The first one waited here for twenty minutes.”",
+    "Behind the wall there was a real garden, with a long table and about ten people. They asked me to sit down between two old ladies and gave me a piece of my own pizza. During the summer I went there every Friday. I still don’t know the address, but I could find it in the dark."
+   ]
+  ],
+  "gloss": {
+   "delivery": [
+    "bringing things to somebody’s house",
+    "The delivery takes two days.",
+    "doručení, rozvoz"
+   ],
+   "opposite": [
+    "on the other side of the street",
+    "The bank is opposite the station.",
+    "naproti"
+   ],
+   "traffic lights": [
+    "the red, orange and green lights on a road",
+    "Stop at the traffic lights.",
+    "semafor"
+   ],
+   "notice|noticed": [
+    "see something and know that it is there",
+    "I didn’t notice the mistake.",
+    "všimnout si"
+   ]
+  },
+  "items": [
+   {
+    "q": "What was difficult about the first order?",
+    "options": [
+     "The bike was too slow.",
+     "The street was closed.",
+     "The address wasn’t clear."
+    ],
+    "answer": 2,
+    "cz": "Co bylo na první objednávce těžké?"
+   },
+   {
+    "q": "Where was the door?",
+    "options": [
+     "inside the bakery",
+     "in a painted wall",
+     "next to the traffic lights"
+    ],
+    "answer": 1,
+    "cz": "Kde byly dveře?"
+   },
+   {
+    "q": "Why didn’t the rider see the door?",
+    "options": [
+     "It had the same colour as the sky in the picture.",
+     "It was dark outside.",
+     "A tree was in front of it."
+    ],
+    "answer": 0,
+    "cz": "Proč kurýr dveře neviděl?"
+   },
+   {
+    "q": "What does the boy’s comment tell us?",
+    "options": [
+     "The pizza was late three times.",
+     "He orders pizza every day.",
+     "Other riders had the same problem."
+    ],
+    "answer": 2,
+    "cz": "Co nám říká chlapcova poznámka?"
+   },
+   {
+    "q": "What happened in the end?",
+    "options": [
+     "The people sent the pizza back.",
+     "The rider became a regular visitor.",
+     "The rider found a new job."
+    ],
+    "answer": 1,
+    "cz": "Jak to nakonec dopadlo?"
+   }
+  ]
+ },
+ "read-dog-doctor-b1": {
+  "type": "story",
+  "exam": true,
+  "level": "B1",
+  "pack": "Short stories",
+  "area": "other",
+  "tags": [
+   "reading",
+   "short stories"
+  ],
+  "title": "The best doctor in town",
+  "description": "Read the text and answer the questions.",
+  "instructions": "Read the text and answer the questions.",
+  "pages": [
+   [
+    "“You should walk more,” said the doctor. “You ought to eat less salt, and you must sleep at least seven hours.” Mr Kolář nodded. He had heard it all before. He was fifty-eight, he drove everywhere, and his knees hurt when he climbed the stairs.",
+    "A month later his daughter went to work abroad and left him her dog. Bruno was a big brown animal that didn’t care about doctors. At six in the morning he stood next to the bed and breathed. Mr Kolář tried to explain that it was Sunday. Bruno couldn’t understand the word.",
+    "So they walked. First they went only around the house, then to the park, then to the river. Mr Kolář couldn’t stay up late any more, because he had to get up early. He didn’t have to cook for the dog, but he started to cook for himself, because walking made him hungry.",
+    "In spring he went back to the doctor, who looked at the results and then at him. “This is excellent. You must be taking the new tablets.” “No,” said Mr Kolář. “I think I forgot to buy them.” Something under the chair moved. “Is that a dog?” asked the doctor. “You can’t bring him in here.” “I know,” said Mr Kolář, “but he wanted to meet you. You two do the same job.”"
+   ]
+  ],
+  "gloss": {
+   "salt": [
+    "white powder that you put on food",
+    "This soup needs some salt.",
+    "sůl"
+   ],
+   "knee|knees": [
+    "the middle part of your leg",
+    "I fell and hurt my knee.",
+    "koleno"
+   ],
+   "abroad": [
+    "in or to a foreign country",
+    "She wants to study abroad.",
+    "v zahraničí, do zahraničí"
+   ],
+   "breathe|breathed": [
+    "take air in and out",
+    "Breathe slowly.",
+    "dýchat"
+   ],
+   "results": [
+    "the information that you get from a test",
+    "The results are ready.",
+    "výsledky"
+   ]
+  },
+  "items": [
+   {
+    "q": "What was the doctor’s first advice?",
+    "options": [
+     "to move more and sleep enough",
+     "to get a dog",
+     "to stop working"
+    ],
+    "answer": 0,
+    "cz": "Jaká byla první rada lékaře?"
+   },
+   {
+    "q": "Why did Mr Kolář start walking?",
+    "options": [
+     "His car broke down.",
+     "He wanted to lose weight.",
+     "The dog needed it."
+    ],
+    "answer": 2,
+    "cz": "Proč začal pan Kolář chodit?"
+   },
+   {
+    "q": "How did his evenings change?",
+    "options": [
+     "He watched more TV.",
+     "He went to bed earlier.",
+     "He went out with friends."
+    ],
+    "answer": 1,
+    "cz": "Jak se změnily jeho večery?"
+   },
+   {
+    "q": "What did the doctor think was the reason for the good results?",
+    "options": [
+     "the tablets",
+     "the dog",
+     "the food"
+    ],
+    "answer": 0,
+    "cz": "Co podle lékaře stálo za dobrými výsledky?"
+   },
+   {
+    "q": "What does Mr Kolář mean at the end?",
+    "options": [
+     "The dog is ill.",
+     "He doesn’t trust doctors.",
+     "The dog helped him like a doctor."
+    ],
+    "answer": 2,
+    "cz": "Co má pan Kolář na konci na mysli?"
+   }
+  ]
+ },
+ "read-one-photo-b1": {
+  "type": "story",
+  "exam": true,
+  "level": "B1",
+  "pack": "Short stories",
+  "area": "other",
+  "tags": [
+   "reading",
+   "short stories"
+  ],
+  "title": "One photo",
+  "description": "Read the text and answer the questions.",
+  "instructions": "Read the text and answer the questions.",
+  "pages": [
+   [
+    "Klára, who is a nurse, never thought that she would be famous. She isn’t, really. But for three days last March, more than two million people looked at a photo that she had taken on the tram.",
+    "The photo showed an old man holding a cake with one candle. He looked very sad. Klára wrote under it: “Somebody is having a lonely birthday.” She put it online and went to sleep. In the morning she had four thousand messages. People said that they wanted to send him presents. A television reporter asked her where he lived.",
+    "On the second day a young woman called her. “That’s my grandfather,” she said. “He told me that he isn’t sad at all. He wants to know why the whole country is sorry for him.” The cake was for his great-grandson, who was one year old that day. He looked sad because the tram was shaking and he was afraid for the cake.",
+    "Klára said she was sorry and wrote the true story under the photo. It was read by nine hundred people. She still takes photos on the tram, but now she asks the person first. “It’s strange,” she says. “The story that wasn’t true travelled much faster.”"
+   ]
+  ],
+  "gloss": {
+   "candle": [
+    "a stick that you put on a cake and light",
+    "There were ten candles on the cake.",
+    "svíčka"
+   ],
+   "lonely": [
+    "sad because you are alone",
+    "He felt lonely in the big city.",
+    "osamělý"
+   ],
+   "reporter": [
+    "a person who finds and tells the news",
+    "A reporter asked him a question.",
+    "reportér"
+   ],
+   "great-grandson": [
+    "the son of your grandchild",
+    "He has a great-grandson.",
+    "pravnuk"
+   ],
+   "shake|shaking": [
+    "move quickly from side to side",
+    "The house was shaking.",
+    "třást se"
+   ]
+  },
+  "items": [
+   {
+    "q": "What did people believe when they saw the photo?",
+    "options": [
+     "The man had lost his cake.",
+     "The man was Klára’s patient.",
+     "The man was alone on his birthday."
+    ],
+    "answer": 2,
+    "cz": "Co si lidé mysleli, když viděli fotku?"
+   },
+   {
+    "q": "Whose birthday was it really?",
+    "options": [
+     "the old man’s",
+     "a small child’s",
+     "Klára’s"
+    ],
+    "answer": 1,
+    "cz": "Kdo měl narozeniny ve skutečnosti?"
+   },
+   {
+    "q": "Why did the man look sad?",
+    "options": [
+     "He was worried about the cake.",
+     "He was going home alone.",
+     "He didn’t like the photo."
+    ],
+    "answer": 0,
+    "cz": "Proč muž vypadal smutně?"
+   },
+   {
+    "q": "How did Klára learn the truth?",
+    "options": [
+     "A reporter found the man.",
+     "She met him again on the tram.",
+     "Somebody from his family called her."
+    ],
+    "answer": 2,
+    "cz": "Jak se Klára dozvěděla pravdu?"
+   },
+   {
+    "q": "What does Klára do now?",
+    "options": [
+     "She doesn’t take photos any more.",
+     "She asks people before she takes a photo.",
+     "She works for television."
+    ],
+    "answer": 1,
+    "cz": "Co dělá Klára teď?"
+   }
+  ]
+ },
+ "read-repair-evening-b1": {
+  "type": "story",
+  "exam": true,
+  "level": "B1",
+  "pack": "Short stories",
+  "area": "other",
+  "tags": [
+   "reading",
+   "short stories"
+  ],
+  "title": "The repair evening",
+  "description": "Read the text and answer the questions.",
+  "instructions": "Read the text and answer the questions.",
+  "pages": [
+   [
+    "On the first Tuesday of every month, the village library closes at five and opens again at six. The books are pushed to one side, and tables are brought in. Then the doors are opened, and people come in with broken things: lamps, toasters, trousers, a chair with three legs.",
+    "The idea is simple. Nothing is repaired for you. It is repaired with you. You sit next to somebody who knows how to do it, and you hold the screwdriver yourself. You only pay for the parts. A cup of coffee is free, but the coffee machine has been repaired eleven times, so it’s better to bring your own.",
+    "Mr Urban used to have a garage. He says most people are afraid of opening things. “They bring me a radio and say it’s dead. I ask them to take off the back. Usually it’s just dust.” He remembers a girl who wanted to have her grandmother’s clock repaired. It took four evenings. When it finally started to tick, the whole library stopped talking.",
+    "Last year, 212 things were saved. Another 60 couldn’t be repaired, and they were taken to pieces for other evenings. The organisers are thinking of starting a second group in the next village. They already have a name, but they need somebody who can fix a coffee machine."
+   ]
+  ],
+  "gloss": {
+   "screwdriver": [
+    "a tool for turning screws",
+    "Pass me the screwdriver, please.",
+    "šroubovák"
+   ],
+   "part|parts": [
+    "a piece of a machine",
+    "The garage is waiting for a part.",
+    "díl, součástka"
+   ],
+   "dust": [
+    "dry dirt like powder",
+    "There is dust on the shelf.",
+    "prach"
+   ],
+   "tick": [
+    "make the sound of a clock",
+    "The old clock ticks loudly.",
+    "tikat"
+   ],
+   "fix": [
+    "repair",
+    "Can you fix my bike?",
+    "opravit"
+   ]
+  },
+  "items": [
+   {
+    "q": "What is different about these evenings?",
+    "options": [
+     "You leave your things there for a week.",
+     "You do the repair together with a helper.",
+     "You have to buy a ticket."
+    ],
+    "answer": 1,
+    "cz": "V čem jsou ty večery jiné?"
+   },
+   {
+    "q": "What do visitors pay for?",
+    "options": [
+     "the parts",
+     "the coffee",
+     "the helper’s time"
+    ],
+    "answer": 0,
+    "cz": "Za co návštěvníci platí?"
+   },
+   {
+    "q": "What does Mr Urban say about most broken radios?",
+    "options": [
+     "They are too old.",
+     "They need a new battery.",
+     "They are only dirty inside."
+    ],
+    "answer": 2,
+    "cz": "Co říká pan Urban o většině rozbitých rádií?"
+   },
+   {
+    "q": "What happened when the clock started to work?",
+    "options": [
+     "The girl cried.",
+     "Everybody became quiet.",
+     "The library closed."
+    ],
+    "answer": 1,
+    "cz": "Co se stalo, když se hodiny rozešly?"
+   },
+   {
+    "q": "What happens to things that can’t be repaired?",
+    "options": [
+     "Their parts are used later.",
+     "They are sold.",
+     "They are given back."
+    ],
+    "answer": 0,
+    "cz": "Co se stane s věcmi, které opravit nejdou?"
+   }
+  ]
+ },
+ "read-dark-night-b1": {
+  "type": "story",
+  "exam": true,
+  "level": "B1",
+  "pack": "Short stories",
+  "area": "other",
+  "tags": [
+   "reading",
+   "short stories"
+  ],
+  "title": "The night without lights",
+  "description": "Read the text and answer the questions.",
+  "instructions": "Read the text and answer the questions.",
+  "pages": [
+   [
+    "The storm was so strong that it broke eleven trees and one very important cable. At nine in the evening the whole town went dark. There was no TV, no internet and, because the pumps had stopped, no water either.",
+    "At first people were too surprised to do anything. Then, one after another, they came out of their houses to see if the neighbours had light. They didn’t. But it had stopped raining, and somebody looked up. “Look,” said a child. “Who put those there?”",
+    "There were thousands of stars. In a town with so many street lamps nobody had ever seen them like that. Mr Beran, who teaches physics, brought his telescope into the street so that everybody could have a look. Although it was late and a school night, nobody sent the children to bed. An old lady brought blankets because it was getting cold.",
+    "The electricity came back at two in the morning. The lamps went on, and the stars disappeared. “Oh, no,” said about fifty people at the same time. Since then, the town has turned off the street lamps for one hour on the first clear night of every month. It saves some money, but that isn’t the reason why they do it."
+   ]
+  ],
+  "gloss": {
+   "storm": [
+    "very bad weather with strong wind and rain",
+    "The storm broke two windows.",
+    "bouřka"
+   ],
+   "cable": [
+    "a thick wire for electricity",
+    "Don’t touch the cable.",
+    "kabel"
+   ],
+   "pump|pumps": [
+    "a machine that moves water",
+    "The pump is in the garden.",
+    "čerpadlo"
+   ],
+   "blanket|blankets": [
+    "a thick warm cover for a bed",
+    "I need another blanket.",
+    "deka"
+   ],
+   "disappear|disappeared": [
+    "go away so that you can’t see it",
+    "The cat disappeared behind the house.",
+    "zmizet"
+   ]
+  },
+  "items": [
+   {
+    "q": "Why was there no water?",
+    "options": [
+     "The pumps needed electricity.",
+     "The river was too low.",
+     "The storm broke the pipes."
+    ],
+    "answer": 0,
+    "cz": "Proč netekla voda?"
+   },
+   {
+    "q": "Why did people first go outside?",
+    "options": [
+     "to see the stars",
+     "to look for the children",
+     "to check if the neighbours had light"
+    ],
+    "answer": 2,
+    "cz": "Proč lidé nejdřív vyšli ven?"
+   },
+   {
+    "q": "Why had nobody seen so many stars there before?",
+    "options": [
+     "It was always cloudy.",
+     "The town was too bright at night.",
+     "Nobody had a telescope."
+    ],
+    "answer": 1,
+    "cz": "Proč tam nikdo nikdy neviděl tolik hvězd?"
+   },
+   {
+    "q": "How did people feel when the lights came back?",
+    "options": [
+     "disappointed",
+     "relieved",
+     "frightened"
+    ],
+    "answer": 0,
+    "cz": "Jak se lidé cítili, když se světla rozsvítila?"
+   },
+   {
+    "q": "Why does the town turn off the lamps every month?",
+    "options": [
+     "to save money",
+     "because the cable is old",
+     "so that people can see the stars"
+    ],
+    "answer": 2,
+    "cz": "Proč město každý měsíc zhasíná lampy?"
+   }
+  ]
+ },
+ "read-worst-mark-b1": {
+  "type": "story",
+  "exam": true,
+  "level": "B1",
+  "pack": "Short stories",
+  "area": "other",
+  "tags": [
+   "reading",
+   "short stories"
+  ],
+  "title": "The worst mark",
+  "description": "Read the text and answer the questions.",
+  "instructions": "Read the text and answer the questions.",
+  "pages": [
+   [
+    "I was fifteen, and I was good at everything except chemistry. I had given up on it completely. In tests I made up the answers, and my teacher, Mrs Šimková, wrote a red five on the paper and gave it back without a word.",
+    "One day she didn’t give me a five. She gave me a small piece of paper instead. “You made up a very good answer to question four,” it said. “It’s wrong, but it’s interesting. Come and see me after school.” I thought I was in trouble. I wasn’t.",
+    "She took a bottle from the cupboard and put it in front of me. “Let’s find out what would happen if you were right,” she said. We tried it. Nothing happened, and then a lot of blue foam came out, over the table and over my shoes. She was laughing, so I started to laugh too. “Now tell me why,” she said.",
+    "I went there every Wednesday until the summer. I still got some bad marks, but I never made anything up again, because I wanted to know. I’m thirty-four now, and I look after a laboratory in Olomouc. On my desk there is a red five in a frame. Visitors always ask about it. “That’s my best mark,” I tell them, and then they ask why, don’t they?"
+   ]
+  ],
+  "gloss": {
+   "give up|given up": [
+    "stop trying",
+    "Don’t give up!",
+    "vzdát (se)"
+   ],
+   "make up|made up": [
+    "invent something that isn’t true",
+    "He made up the whole story.",
+    "vymyslet si"
+   ],
+   "cupboard": [
+    "a piece of furniture with doors and shelves",
+    "The cups are in the cupboard.",
+    "skříň"
+   ],
+   "foam": [
+    "a lot of very small bubbles",
+    "There is foam on my coffee.",
+    "pěna"
+   ],
+   "frame": [
+    "the wood or metal around a picture",
+    "The photo is in a silver frame.",
+    "rámeček"
+   ]
+  },
+  "items": [
+   {
+    "q": "What did the writer do in chemistry tests?",
+    "options": [
+     "invented the answers",
+     "copied from a friend",
+     "left the page empty"
+    ],
+    "answer": 0,
+    "cz": "Co autor dělal v testech z chemie?"
+   },
+   {
+    "q": "What did the teacher like about answer four?",
+    "options": [
+     "It was right.",
+     "It was short.",
+     "It was interesting."
+    ],
+    "answer": 2,
+    "cz": "Co se učitelce líbilo na čtvrté odpovědi?"
+   },
+   {
+    "q": "What did they do after school?",
+    "options": [
+     "They repeated the test.",
+     "They tested the writer’s idea.",
+     "They cleaned the laboratory."
+    ],
+    "answer": 1,
+    "cz": "Co dělali po vyučování?"
+   },
+   {
+    "q": "What changed after that?",
+    "options": [
+     "The writer wanted to understand things.",
+     "The writer got only good marks.",
+     "The writer changed schools."
+    ],
+    "answer": 0,
+    "cz": "Co se potom změnilo?"
+   },
+   {
+    "q": "Why is the red five in a frame?",
+    "options": [
+     "It is a joke about the teacher.",
+     "It was the last bad mark.",
+     "It was the start of something important."
+    ],
+    "answer": 2,
+    "cz": "Proč je červená pětka v rámečku?"
+   }
+  ]
  }
 };
 Object.assign(window.EXERCISES, ADD);
