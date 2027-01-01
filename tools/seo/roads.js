@@ -304,4 +304,108 @@ module.exports = {
     after: ['sy-word-gap', 'sy-order-order', 'listen-stillyet-bookkeeping'],
     later: [['sy-uz-jeste-quiz', 'sy-house-gap'], ['sy-if-order', 'sy-fix-write']],
   },
+  'Have and have got': {
+    after: ['hg-have-or-got-gap', 'hg-lost-bag-dialogue', 'listen-new-flatmate-a2'],
+    later: [['hg-day-gap', 'hg-doctor-order'], ['hg-mistakes-write', 'hg-friend-circle']],
+  },
+  'Like, as, as if': {
+    after: ['la-jako-circle', 'la-real-quiz', 'listen-old-photo-b1'],
+    later: [['la-word-gap', 'la-fix-write'], ['la-look-order', 'la-fix-mail-write']],
+  },
+  'Past perfect continuous': {
+    after: ['pc-form-gap', 'pc-fix-write', 'listen-lost-walkers-b2'],
+    later: [['pc-result-quiz', 'pc-kitchen-gap'], ['pc-match-order', 'pc-story-write']],
+  },
+  'Quite, pretty, rather, fairly': {
+    after: ['qp-place-circle', 'qp-meaning-quiz', 'listen-house-viewing-b1'],
+    later: [['qp-small-gap', 'qp-fix-write'], ['qp-chat-order', 'qp-opinion-write']],
+  },
+  'To, for, so that': {
+    after: ['purpose-write', 'sp-word-gap', 'listen-errands-b1'],
+    later: [['sp-fix-write', 'sp-shop-circle'], ['sp-plan-order', 'sp-reason-gap']],
+  },
+  'Would rather and prefer': {
+    after: ['wr-pattern-circle', 'wr-form-gap', 'listen-saturday-plans-b1'],
+    later: [['wr-fix-write', 'wr-evening-quiz'], ['wr-travel-order', 'wr-fix-chat-write']],
+  },
+  'Advanced conditionals': {
+    after: ['formal-conditionals-c1-gap', 'formal-conditionals-c1-order', 'listen-event-plan-c1'],
+    later: [['advcond-inversion-order', 'advcond-inversion-write'], ['advcond-suppose-quiz', 'advcond-build-order']],
+  },
+  'Concession and contrast': {
+    after: ['concession-c1-gap', 'conc-rewrite-circle', 'listen-four-day-week-c1'],
+    later: [['conc-word-quiz', 'conc-notso-gap'], ['conc-rewrite-write', 'conc-build-order']],
+  },
+  'Mixed conditionals': {
+    after: ['mixed-cond-quiz', 'mixed-cond-gap', 'listen-what-if-b2'],
+    later: [['mixedcond-regret-write', 'mixedcond-true-quiz'], ['mixedcond-chain-order', 'advcond-time-circle']],
+  },
+  'Nominalisation': {
+    after: ['nom-style-quiz', 'nom-news-order', 'listen-essay-feedback-c1'],
+    later: [['nom-noun-gap', 'nom-rewrite-write'], ['nom-verb-circle', 'nom-build-order']],
+  },
+  'Participle clauses': {
+    after: ['pcl-report-write', 'pcl-form-circle', 'listen-museum-guide-b2'],
+    later: [['pcl-reduced-gap', 'pcl-dangling-quiz'], ['pcl-join-write', 'pcl-build-order']],
+  },
+  'Subjunctive and reporting verbs': {
+    after: ['subj-report-quiz', 'subj-news-order', 'listen-school-board-c1'],
+    later: [['subj-style-write', 'subj-form-circle'], ['subj-gap', 'report-verbs-write']],
+  },
+  'The UK and British English': {
+    after: ['uk-true-false', 'ukw-countries-quiz', 'listen-two-englishes-a2'],
+    later: [['ukw-polite-order', 'ukw-phrases-circle'], ['ukw-visit-dialogue', 'ukw-spelling-write']],
+  },
+  'Family Trees': {
+    after: ['family-his-her-their', 'family-possessive-s', 'listen-family-album-a1'],
+    later: [['fam-parents-gap', 'fam-photo-dialogue'], ['fam-order', 'fam-fix-write']],
+  },
+  'Cooking: verbs and recipes': {
+    after: ['cooking-verbs-gap', 'cooking-speak', 'listen-pancake-night-a2'],
+    later: [['photo-cooking', 'cook-recipe-order'], ['cook-amount-gap', 'cook-fix-write']],
+  },
+  'Body Parts & Injuries': {
+    after: ['doctor-order', 'body-quiz', 'listen-football-ankle-a2'],
+    later: [['body-hurt-gap', 'body-my-circle'], ['body-field-dialogue', 'body-fix-write']],
+  },
+  'At the doctor and in hospital': {
+    after: ['hospital-dialogue-b1', 'hospital-quiz-a2', 'listen-clinic-visit-b1'],
+    later: [['hospital-gap-b1', 'hospital-speak-b1'], ['doc-appoint-dialogue', 'doc-symptom-write']],
+  },
+  'Diplomatic English': {
+    after: ['dip-soften-quiz', 'dip-phrase-gap', 'listen-border-talks-c1'],
+    later: [['dip-build-order', 'dip-soften-order'], ['dip-refuse-write', 'dip-meaning-circle']],
+  },
+  'C1 Speaking: Linking & Interaction': {
+    after: ['c1-link-gap', 'c1s-agree-quiz', 'listen-speaking-exam-c1'],
+    later: [['c1s-signpost-order', 'c1s-fix-write'], ['c1s-talk-dialogue', 'c1s-contrast-gap']],
+  },
+  "Must be, might be, can't be": {
+    after: ['mc-past-circle', 'mc-fix-write', 'listen-empty-house-b2'],
+    later: [['maybe-proof-circle', 'maybe-detective-dialogue'], ['maybe-order', 'maybe-reply-gap']],
+  },
+  'Should, ought to, had better': {
+    after: ['sh-supposed-gap', 'sh-fix-write', 'listen-interview-advice-b1'],
+    later: [['should-past-order', 'should-advice-quiz'], ['should-regret-write', 'should-house-circle']],
+  },
+  'Would': {
+    after: ['wd-will-circle', 'wd-have-quiz', 'listen-island-year-b1'],
+    later: [['wd-fix-write', 'would-habit-quiz'], ['would-imagine-gap', 'would-fix-circle']],
+  },
+  'Unless, as long as, in case': {
+    after: ['un-if-not-circle', 'un-fix-write', 'listen-borrow-tent-b1'],
+    later: [['unless-join-order', 'unless-word-quiz'], ['unless-fix-gap', 'unless-trip-circle']],
+  },
+  'Countable and uncountable': {
+    after: ['cu-advice-quiz', 'cu-two-circle', 'listen-picnic-list-a2'],
+    later: [['cu-fix-write', 'count-shop-dialogue'], ['count-travel-order', 'count-kitchen-gap']],
+  },
+  'Both, either, neither': {
+    after: ['be-verb-circle', 'be-fix-write', 'listen-two-cafes-b1'],
+    later: [['both-join-order', 'both-pick-quiz'], ['both-reply-gap', 'both-fix-write']],
+  },
+  'In, on, by: fixed phrases': {
+    after: ['fixp-na-quiz', 'fixp-phrase-gap', 'listen-lost-meeting-b1'],
+    later: [['fixp-fix-write', 'fixed-means-order'], ['fixed-news-gap', 'fixed-fix-write']],
+  },
 };

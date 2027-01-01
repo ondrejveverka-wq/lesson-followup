@@ -1,0 +1,548 @@
+# listen-new-flatmate-a2 | A2 | Have and have got | A new flatmate | Nový spolubydlící | Lucy is looking for a flatmate.
+before: Do you live with anybody? Have you got a pet?
+Lucy/f1: Hi! Come in. Have you got much luggage?
+Ben/m1: No, I’ve only got two bags.
+Lucy/f1: Do you have a job?
+Ben/m1: Yes, I have. I work in a bakery, so I have breakfast at four in the morning.
+Lucy/f1: Four! Have you got a car?
+Ben/m1: No, I haven’t. I’ve got a bike.
+Lucy/f1: Do you have any pets?
+Ben/m1: Well, I’ve got a small dog. Has this flat got a garden?
+Lucy/f1: It hasn’t got a garden, but there’s a park next door. I have a cat.
+Ben/m1: Has the cat got a problem with dogs?
+Lucy/f1: She hides if she sees one. No, I’m joking. She sleeps all day.
+Ben/m1: Great. Can we have a coffee and talk?
+? How many bags has Ben got? | two | four | one | Kolik má Ben tašek? | You hear: “I’ve only got two bags.” | Uslyšíš „two bags“.
+? Where does Ben work? | in a bakery | in a park | in a shop with bikes | Kde Ben pracuje? | You hear: “I work in a bakery” | Uslyšíš „in a bakery“.
+? What has Ben got? | a dog and a bike | a cat and a car | a garden | Co Ben má? | You hear: “I’ve got a bike.” and “I’ve got a small dog.” | Uslyšíš „a bike“ a „a small dog“.
+w flatmate | a person you share a flat with | a new flatmate | spolubydlící
+w luggage | bags and cases | Have you got much luggage? | zavazadla
+w next door | in the next building | there’s a park next door | hned vedle
+ask: Say three things you have got and two things you haven’t got.
+
+# listen-old-photo-b1 | B1 | Like, as, as if | She looks like you | Vypadá jako ty | Two cousins find an old photo.
+before: Who in your family do you look like?
+Kate/f1: Look at this photo. Who’s that? She looks like you.
+Owen/m1: That’s Gran. She was working as a waitress at a hotel.
+Kate/f1: She looks as if she’s going to laugh.
+Owen/m1: As far as I know, the photographer had just fallen over.
+Kate/f1: And that hat! It’s like a cake.
+Owen/m1: Mum says Gran wore it as a joke.
+Kate/f1: Did she stay at the hotel long?
+Owen/m1: A few years. Then she worked as a driver, like her father.
+Kate/f1: You talk as if you were there.
+Owen/m1: She told the stories so often. Some people, such as my dad, can’t hear them again.
+Kate/f1: I love stories like that. Tell me another one.
+? What was Gran’s job in the photo? | a waitress | a driver | a photographer | Co babička na fotce dělala? | You hear: “She was working as a waitress” | Uslyšíš „as a waitress“.
+? What is the hat like? | a cake | a box | a bird | Čemu se podobá ten klobouk? | You hear: “It’s like a cake.” | Uslyšíš „like a cake“.
+? What did Gran do later? | She worked as a driver. | She opened a hotel. | She became a cook. | Co babička dělala potom? | You hear: “Then she worked as a driver, like her father.” | Uslyšíš „as a driver“.
+w cousin | the child of your aunt or uncle | two cousins | bratranec, sestřenice
+w fall over | to fall to the ground | the photographer had just fallen over | upadnout
+w joke | something said or done to make people laugh | as a joke | vtip
+ask: Describe a photo: who looks like whom, and what it looks as if they are doing.
+
+# listen-lost-walkers-b2 | B2 | Past perfect continuous | Found after dark | Nalezeni po setmění | A rescuer tells a reporter about a night in the hills.
+before: Have you ever got lost? What happened?
+Reporter/f1: When you found the two walkers, what state were they in?
+Rescuer/m1: Cold and very tired. They’d been walking for nine hours.
+Reporter/f1: Had they been following the path?
+Rescuer/m1: At first, yes. Then the fog came down. They’d been going round in circles for about three hours when their phone died.
+Reporter/f1: How did you find them?
+Rescuer/m1: We’d been searching the wrong valley. A farmer called us. His dog had been barking at something for a long time.
+Reporter/f1: Were they hurt?
+Rescuer/m1: One had hurt his knee. He’d been limping since the afternoon.
+Reporter/f1: Had they eaten anything?
+Rescuer/m1: They’d eaten one bar of chocolate between them. They’d been saving it since lunch.
+? How long had they been walking? | for nine hours | for three hours | for one day and night | Jak dlouho už šli? | You hear: “They’d been walking for nine hours.” | Uslyšíš „for nine hours“.
+? Who helped the rescuers find them? | a farmer | the reporter | a second walker | Kdo pomohl je najít? | You hear: “A farmer called us.” | Uslyšíš „A farmer called us“.
+? What had one of them hurt? | his knee | his hand | his head | Co si jeden z nich poranil? | You hear: “One had hurt his knee.” | Uslyšíš „his knee“.
+w fog | thick cloud near the ground | Then the fog came down. | mlha
+w valley | low land between hills | the wrong valley | údolí
+w limp | to walk badly because of pain | He’d been limping. | kulhat
+ask: Tell a short story. Say what had been happening before something changed.
+
+# listen-house-viewing-b1 | B1 | Quite, pretty, rather, fairly | Quite a long walk | Docela dlouhá cesta | A couple talk after seeing a house.
+before: What matters most to you in a home?
+Maya/f1: So, what did you think?
+Leo/m1: It’s quite a nice house. The kitchen is pretty big.
+Maya/f1: But?
+Leo/m1: But it’s a fairly long way to the station. It took us quite a while.
+Maya/f1: I quite enjoyed the walk.
+Leo/m1: In January, in the rain? And the bathroom was rather dark.
+Maya/f1: That’s true. And quite small.
+Leo/m1: The garden, though, is rather lovely. I didn’t expect that.
+Maya/f1: So you like it.
+Leo/m1: I’m not quite sure. It costs quite a lot.
+Maya/f1: You’re quite right. Shall we see it again on Saturday?
+Leo/m1: That’s a pretty good idea.
+? How does Leo describe the kitchen? | pretty big | rather dark | quite small | Jak Leo popisuje kuchyň? | You hear: “The kitchen is pretty big.” | Uslyšíš „pretty big“.
+? What surprised Leo? | the garden | the price | the bathroom | Co Lea překvapilo? | He says the garden is “rather lovely. I didn’t expect that.” | Zahrada je „rather lovely. I didn’t expect that.“
+? What will they do on Saturday? | see the house again | buy the house | walk to the station | Co udělají v sobotu? | You hear: “Shall we see it again on Saturday?” | Uslyšíš „see it again“.
+w a while | some time | It took us quite a while. | chvíle
+w expect | to think something will happen | I didn’t expect that. | čekat
+w couple | two people who are together | a couple | pár
+ask: Describe your home with quite, pretty and rather.
+
+# listen-errands-b1 | B1 | To, for, so that | A list of errands | Pochůzky | Two people divide the jobs before guests arrive.
+before: What do you do before guests come?
+Lena/f1: I’m going into town. Do you need anything?
+Radek/m1: Can you go to the post office to send this parcel?
+Lena/f1: Sure. I’m going to the baker’s for bread anyway.
+Radek/m1: And stop at the chemist’s so that Grandma has her tablets tonight.
+Lena/f1: Anything for you?
+Radek/m1: Something to read. I’m staying in to clean.
+Lena/f1: You? To clean?
+Radek/m1: I bought a new machine for washing windows.
+Lena/f1: So that’s why. I’ll take my keys so as not to disturb you when I come back.
+Radek/m1: Take the big bag to carry everything.
+Lena/f1: And you, open the windows so that the floor can dry.
+Radek/m1: I’ve got a lot of work to do. Go!
+? Why is Lena going to the post office? | to send a parcel | to buy stamps | to meet Grandma | Proč jde Lena na poštu? | You hear: “to send this parcel” | Uslyšíš „to send this parcel“.
+? What is she buying at the baker’s? | bread | cake | tablets | Co koupí v pekárně? | You hear: “to the baker’s for bread” | Uslyšíš „for bread“.
+? What is the new machine for? | washing windows | cleaning floors | making bread | K čemu je nový přístroj? | You hear: “a new machine for washing windows” | Uslyšíš „for washing windows“.
+w errand | a short trip to do a job | a list of errands | pochůzka
+w parcel | something wrapped to send by post | to send this parcel | balík
+w disturb | to stop somebody resting or working | so as not to disturb you | rušit
+ask: Say why you go to three places. Use to and for.
+
+# listen-saturday-plans-b1 | B1 | Would rather and prefer | Stay in or go out? | Doma, nebo ven? | Two friends can’t agree about Saturday.
+before: What is your perfect Saturday?
+Ella/f1: There’s a concert in the park on Saturday. Shall we go?
+Max/m1: I’d rather not. I prefer small places to big crowds.
+Ella/f1: So what would you like to do?
+Max/m1: I’d rather cook something at home than queue for an hour.
+Ella/f1: You always cook. I’d prefer to go out.
+Max/m1: We could go to the lake. Would you rather swim or cycle?
+Ella/f1: I’d rather you didn’t say cycle. My bike is broken.
+Max/m1: Swimming, then.
+Ella/f1: In May? I’d prefer to stay alive.
+Max/m1: Fine. A walk?
+Ella/f1: A walk and then your cooking. I prefer eating to walking.
+Max/m1: Deal. But I’d rather you brought the dessert.
+? Why doesn’t Max want to go to the concert? | He prefers small places to big crowds. | The tickets are expensive. | He has to work. | Proč Max nechce na koncert? | You hear: “I prefer small places to big crowds.” | Uslyšíš „small places to big crowds“.
+? Why can’t they cycle? | Ella’s bike is broken. | It is raining. | Max has no bike. | Proč nemůžou na kolo? | You hear: “My bike is broken.” | Uslyšíš „My bike is broken“.
+? What should Ella bring? | the dessert | the drinks | the bikes | Co má Ella přinést? | You hear: “I’d rather you brought the dessert.” | Uslyšíš „the dessert“.
+w crowd | a lot of people together | big crowds | dav
+w queue | to wait in a line | queue for an hour | stát frontu
+w deal | we agree | Deal. | platí
+ask: Say what you would rather do on Saturday, and what you prefer in general.
+
+# listen-event-plan-c1 | C1 | Advanced conditionals | Plan B | Plán B | Two colleagues check an outdoor event.
+before: What can go wrong at an outdoor event?
+Helen/f1: Right, the garden party. Should it rain, where do we put two hundred people?
+Mark/m1: In the sports hall. I booked it, provided that we pay by Friday.
+Helen/f1: Have we paid?
+Mark/m1: Not yet. But for your reminder, I’d have forgotten.
+Helen/f1: And supposing the band cancels?
+Mark/m1: Then we use a playlist. Had I known they were so unreliable, I would have chosen another one.
+Helen/f1: What about the food? Were the caterers to arrive late, people would start leaving.
+Mark/m1: They’ve promised to be there by four, otherwise we don’t pay the full price.
+Helen/f1: Good. Unless something very strange happens, we’re ready.
+Mark/m1: Don’t say that. It’s time we stopped talking and started carrying chairs.
+? Where will people go if it rains? | to the sports hall | to the garden | to a restaurant | Kam půjdou lidé, když bude pršet? | You hear: “In the sports hall.” | Uslyšíš „In the sports hall“.
+? What does Mark say about the band? | He would have chosen another one. | He has already paid them. | They will arrive at four. | Co říká Mark o kapele? | You hear: “I would have chosen another one.” | Uslyšíš, že by vybral jinou.
+? What happens if the caterers are late? | They don’t get the full price. | The party is cancelled. | Helen cooks. | Co když catering přijede pozdě? | You hear: “otherwise we don’t pay the full price” | Uslyšíš „we don’t pay the full price“.
+w reminder | something that helps you remember | But for your reminder, I’d have forgotten. | připomenutí
+w unreliable | that you cannot trust to do what they promised | They were so unreliable. | nespolehlivý
+w caterer | a company that brings food to events | The caterers may be late. | cateringová firma
+ask: Make one plan with “Should it…, we will…”.
+
+# listen-four-day-week-c1 | C1 | Concession and contrast | One day less | O den méně | A manager and a colleague discuss a four-day week.
+before: Would you take a shorter week if the days were longer?
+Nina/f1: Much as I like the idea, I’m not sure a four-day week would work here.
+Paul/m1: Even though the trial went well?
+Nina/f1: It did go well. However, it was in summer, whereas our busiest time is December.
+Paul/m1: True. Still, sick days fell, despite the longer hours.
+Nina/f1: They did. Even so, two clients complained that nobody answered on Friday.
+Paul/m1: We could take turns. While one team rests, the other works.
+Nina/f1: Tempting as it sounds, that means hiring two more people.
+Paul/m1: Not necessarily. In spite of having fewer days, we finished more projects.
+Nina/f1: All right. Try as I might, I can’t argue with that. Another three months, then we decide.
+? Why is Nina careful about the trial? | It was not in the busiest time. | It was too long. | Nobody took sick days. | Proč je Nina ke zkoušce opatrná? | You hear: “it was in summer, whereas our busiest time is December” | Uslyšíš, že zkouška byla v létě.
+? What did two clients complain about? | nobody answering on Friday | higher prices | late projects | Na co si stěžovali dva klienti? | You hear: “nobody answered on Friday” | Uslyšíš „nobody answered on Friday“.
+? What do they decide? | to try it for three more months | to hire two people now | to stop the trial | Na čem se shodnou? | You hear: “Another three months, then we decide.” | Uslyšíš „Another three months“.
+w trial | a test for a limited time | The trial went well. | zkušební provoz
+w take turns | to do something one after the other | We could take turns. | střídat se
+w tempting | something you would like to say yes to | Tempting as it sounds. | lákavý
+ask: Give your opinion with “Much as…” or “Even though…”.
+
+# listen-what-if-b2 | B2 | Mixed conditionals | If I had stayed | Kdybych byl zůstal | Two old classmates meet again.
+before: Which decision changed your life?
+Eva/f1: Do you ever think about that job in London?
+Jan/m1: Sometimes. If I had taken it, I’d be rich by now.
+Eva/f1: And if you weren’t so attached to your garden, you might have gone.
+Jan/m1: True. If I had gone, I wouldn’t know my wife. She sold me my first tomato plants.
+Eva/f1: That’s a good reason to stay.
+Jan/m1: What about you? You studied law.
+Eva/f1: I did. If I liked arguing, I would have finished it.
+Jan/m1: And now you bake bread.
+Eva/f1: If I hadn’t dropped out, I wouldn’t be getting up at three every morning.
+Jan/m1: Are you sorry?
+Eva/f1: At three, yes. By eight, when the shop is full, not at all.
+? What would be different if Jan had taken the job? | He would be rich now. | He would have a bigger garden. | He would be a lawyer. | Co by bylo jinak, kdyby Jan tu práci vzal? | You hear: “I’d be rich by now” | Uslyšíš „I’d be rich by now“.
+? How did Jan meet his wife? | She sold him plants. | She worked in London. | She studied law. | Jak Jan poznal ženu? | You hear: “She sold me my first tomato plants.” | Uslyšíš „tomato plants“.
+? Why did Eva not finish law? | She didn’t like arguing. | She had no money. | She moved to London. | Proč Eva nedostudovala práva? | You hear: “If I liked arguing, I would have finished it.” | Uslyšíš, že se nerada hádá.
+w attached to | liking something so much that you don’t want to leave it | You were attached to your garden. | mít silný vztah k
+w law | the subject lawyers study | You studied law. | právo
+w drop out | to leave a school before you finish | If I hadn’t dropped out… | odejít ze školy
+ask: Say one mixed conditional about your own life.
+
+# listen-essay-feedback-c1 | C1 | Nominalisation | Too many nouns | Příliš mnoho podstatných jmen | A tutor gives feedback on an essay.
+before: Is formal writing harder for you than speaking?
+Tutor/f1: Your introduction is clear. The second paragraph is another matter.
+Luke/m1: I tried to make it sound academic.
+Tutor/f1: I can tell. “The implementation of a reduction in the utilisation of cars.” What do you mean?
+Luke/m1: That people should drive less.
+Tutor/f1: Then nearly say that. A reduction in car use is enough.
+Luke/m1: I thought nouns were better in essays.
+Tutor/f1: They are useful. “The growth of cities” saves you a whole clause. But three in a row is a traffic jam.
+Luke/m1: What about my conclusion?
+Tutor/f1: Your argument for the introduction of free buses is strong. The explanation of the cost is missing.
+Luke/m1: So one more paragraph?
+Tutor/f1: Two sentences. My recommendation is brevity. Or, if you like, be brief.
+? Which paragraph has a problem? | the second | the first | the last | Který odstavec má problém? | You hear: “The second paragraph is another matter.” | Uslyšíš „The second paragraph“.
+? What did Luke mean? | People should drive less. | Buses should be free. | Cities are growing. | Co chtěl Luke říct? | You hear: “That people should drive less.” | Uslyšíš „drive less“.
+? What is missing in the conclusion? | an explanation of the cost | a list of cities | an introduction | Co chybí v závěru? | You hear: “The explanation of the cost is missing.” | Uslyšíš „explanation of the cost“.
+w paragraph | a part of a text that starts on a new line | The second paragraph is another matter. | odstavec
+w clause | a part of a sentence with its own verb | It saves you a whole clause. | vedlejší věta
+w brevity | using few words | My recommendation is brevity. | stručnost
+ask: Turn “prices rose” into a noun phrase and use it in a sentence.
+
+# listen-museum-guide-b2 | B2 | Participle clauses | The house on the hill | Dům na kopci | A guide shows a visitor around an old house.
+before: Do you like visiting old houses?
+Guide/f1: Built in 1870, the house belonged to a family of clockmakers.
+Visitor/m1: Is that why there are so many clocks?
+Guide/f1: Exactly. The man standing in that photo made most of them.
+Visitor/m1: He looks serious.
+Guide/f1: Having lost his business twice, he had reasons. Look at the tall one by the stairs.
+Visitor/m1: It isn’t going.
+Guide/f1: It stopped during a storm in 1928. Not knowing how to repair it, his son left it alone.
+Visitor/m1: And the piano covered with a cloth?
+Guide/f1: A present from a customer unable to pay his bill.
+Visitor/m1: Can I take a photo?
+Guide/f1: You can, standing behind the red rope and using no flash.
+? Who lived in the house? | a family of clockmakers | a family of musicians | a museum director | Kdo v domě bydlel? | You hear: “the house belonged to a family of clockmakers” | Uslyšíš „a family of clockmakers“.
+? Why did the son not repair the clock? | He did not know how. | He had no money. | He did not like it. | Proč syn hodiny neopravil? | You hear: “Not knowing how to repair it” | Uslyšíš „Not knowing how“.
+? Where did the piano come from? | a customer who could not pay | the clockmaker’s wife | a concert hall | Odkud je klavír? | You hear: “A present from a customer unable to pay his bill.” | Uslyšíš „unable to pay his bill“.
+w clockmaker | a person who makes clocks | The family were clockmakers. | hodinář
+w cloth | a piece of material for covering things | The piano is covered with a cloth. | látka
+w rope | a very thick string | Stand behind the red rope. | provaz
+ask: Describe a building with “Built in…, it…”.
+
+# listen-school-board-c1 | C1 | Subjunctive and reporting verbs | What the board said | Co řeklo vedení | Two teachers talk after a meeting.
+before: Who makes the rules where you work or study?
+Vera/f1: You missed the meeting. The head insisted that every phone be left at the door.
+Adam/m1: Teachers’ phones too?
+Vera/f1: She suggested that we set an example.
+Adam/m1: Did anybody object?
+Vera/f1: Mr Novak denied using his in class, although nobody had accused him of it.
+Adam/m1: That sounds like him. What else?
+Vera/f1: The parents demanded that lunch be served earlier.
+Adam/m1: And did the head agree?
+Vera/f1: She promised to think about it. She also reminded us to hand in our plans.
+Adam/m1: By when?
+Vera/f1: It is essential that they be on her desk on Monday.
+Adam/m1: Then I recommend that we stop chatting.
+? What must happen to phones? | They must be left at the door. | They must be switched off in bags. | Only students must give them up. | Co se má dít s telefony? | You hear: “every phone be left at the door” | Uslyšíš „left at the door“.
+? What did Mr Novak do? | He denied using his phone in class. | He accused a student. | He apologised for his phone. | Co udělal pan Novak? | You hear: “Mr Novak denied using his in class” | Uslyšíš „denied using“.
+? When must the plans be ready? | on Monday | today | at lunch | Do kdy musí být plány hotové? | You hear: “on her desk on Monday” | Uslyšíš „on Monday“.
+w object | to say that you do not agree | Did anybody object? | ohradit se
+w set an example | to behave so that others copy you | We should set an example. | jít příkladem
+w hand in | to give work to a teacher or boss | Hand in our plans. | odevzdat
+ask: Report one rule with “They insist that…”.
+
+# listen-two-englishes-a2 | A2 | The UK and British English | Lift or elevator? | Lift, nebo elevator? | A visitor from the US arrives in Leeds.
+before: Do you know any words that are different in American English?
+Kate/f1: Welcome to Leeds! The lift is broken, so we take the stairs.
+Chris/m1: The lift? Oh, you mean the elevator.
+Kate/f1: That’s it. My flat is on the second floor.
+Chris/m1: Great. Where can I leave my pants to dry?
+Kate/f1: Your trousers, please. Here pants are underwear!
+Chris/m1: Oh no. I’ll remember that.
+Kate/f1: Are you hungry? We can get chips.
+Chris/m1: I love chips. With ketchup, out of the bag?
+Kate/f1: Those are crisps here. Chips are hot, like your fries.
+Chris/m1: Then I need a dictionary and a cup of coffee.
+Kate/f1: I’ve only got tea.
+? What is broken? | the lift | the kettle | the bus | Co je rozbité? | You hear: “The lift is broken” | Uslyšíš „The lift is broken“.
+? What are pants in Britain? | underwear | trousers | shoes | Co jsou v Británii pants? | You hear: “Here pants are underwear!” | Uslyšíš „pants are underwear“.
+? What drink has Kate got? | tea | coffee | juice | Jaký nápoj má Kate? | You hear: “I’ve only got tea.” | Uslyšíš „only got tea“.
+w stairs | steps inside a building | We take the stairs. | schody
+w underwear | clothes you wear under other clothes | Pants are underwear. | spodní prádlo
+w crisps | thin dry slices of potato in a bag | Those are crisps here. | brambůrky
+ask: Say two British words and their American partners.
+
+# listen-family-album-a1 | A1 | Family Trees | Grandma’s album | Babiččin fotoalbum | A girl looks at old photos with her uncle.
+before: How big is your family?
+Lucy/f1: Who is this? She is very pretty.
+Uncle/m1: That is your grandma. She is twenty here.
+Lucy/f1: And the man with the big hat?
+Uncle/m1: That is her brother, Joe.
+Lucy/f1: So he is my uncle?
+Uncle/m1: No. He is your mum’s uncle.
+Lucy/f1: Is this baby me?
+Uncle/m1: No, that is your mum.
+Lucy/f1: Who is the boy with the dog?
+Uncle/m1: That is me.
+Lucy/f1: You had a lot of hair!
+? Who is the woman in the photo? | Lucy’s grandma | Lucy’s mum | Lucy’s aunt | Kdo je ta žena na fotce? | You hear: “That is your grandma.” | Uslyšíš „your grandma“.
+? Who is the baby? | Lucy’s mum | Lucy | Joe | Kdo je to miminko? | You hear: “No, that is your mum.” | Uslyšíš „that is your mum“.
+? What does the boy have? | a dog | a hat | a baby | Co má ten chlapec? | You hear: “Who is the boy with the dog?” | Uslyšíš „the boy with the dog“.
+w pretty | nice to look at | She is very pretty. | hezká
+w uncle | the brother of your mum or dad | He is your mum’s uncle. | strýc
+w hair | what grows on your head | You had a lot of hair! | vlasy
+ask: Talk about three people in your family.
+
+# listen-pancake-night-a2 | A2 | Cooking: verbs and recipes | Pancake night | Palačinkový večer | Two flatmates make pancakes.
+before: What can you cook?
+Zoe/f1: I’m hungry. Let’s make pancakes.
+Max/m1: Good idea. What do we need?
+Zoe/f1: Flour, two eggs, milk and a little salt.
+Max/m1: I’ll mix them in the big bowl.
+Zoe/f1: Don’t forget to whisk it well.
+Max/m1: Now heat some oil in the pan?
+Zoe/f1: Yes, but not too much.
+Max/m1: How long do I fry it?
+Zoe/f1: About a minute on each side. Then turn it over.
+Max/m1: Watch me. I can throw it in the air.
+Zoe/f1: Max! It’s on the ceiling.
+? What do they make? | pancakes | soup | a cake | Co vaří? | You hear: “Let’s make pancakes.” | Uslyšíš „make pancakes“.
+? How long does each side fry? | about a minute | five minutes | ten minutes | Jak dlouho se smaží každá strana? | You hear: “About a minute on each side.” | Uslyšíš „a minute on each side“.
+? Where is the last pancake? | on the ceiling | in the bowl | on the floor | Kde skončila poslední palačinka? | You hear: “It’s on the ceiling.” | Uslyšíš „on the ceiling“.
+w flour | white powder for bread and cakes | Flour, two eggs and milk. | mouka
+w whisk | to beat quickly | Whisk it well. | ušlehat
+w ceiling | the top of a room | It’s on the ceiling. | strop
+ask: Say how to make one simple dish.
+
+# listen-football-ankle-a2 | A2 | Body Parts & Injuries | After the match | Po zápase | A player hurts an ankle.
+before: Have you ever had a sports injury?
+Coach/f1: Nick, sit down. What happened?
+Nick/m1: I fell and turned my ankle.
+Coach/f1: Can you move your toes?
+Nick/m1: Yes, but it hurts.
+Coach/f1: Does your knee hurt too?
+Nick/m1: No, just the ankle. And my elbow is bleeding a bit.
+Coach/f1: Let me see. That’s only a small cut.
+Nick/m1: Can I go back on the pitch?
+Coach/f1: Certainly not. Put this ice on your foot.
+Nick/m1: It’s so cold!
+Coach/f1: Good. Keep it there for fifteen minutes.
+? What did Nick hurt most? | his ankle | his knee | his head | Co si Nick poranil nejvíc? | You hear: “I fell and turned my ankle.” | Uslyšíš „turned my ankle“.
+? What is bleeding? | his elbow | his nose | his toe | Co mu krvácí? | You hear: “my elbow is bleeding a bit” | Uslyšíš „my elbow is bleeding“.
+? How long should the ice stay on? | fifteen minutes | five minutes | an hour | Jak dlouho má držet led? | You hear: “Keep it there for fifteen minutes.” | Uslyšíš „fifteen minutes“.
+w toe | one of the five parts at the end of your foot | Can you move your toes? | prst na noze
+w bleed | to lose blood | My elbow is bleeding. | krvácet
+w pitch | the ground for football | Back on the pitch. | hřiště
+ask: Say what hurts and what you did.
+
+# listen-clinic-visit-b1 | B1 | At the doctor and in hospital | A week of coughing | Týden s kašlem | A patient sees a doctor.
+before: When did you last go to the doctor?
+Doctor/f1: Come in. What seems to be the problem?
+Adam/m1: I’ve had a cough for a week, and I can’t sleep.
+Doctor/f1: Any temperature?
+Adam/m1: It was thirty-eight last night.
+Doctor/f1: Let me listen to your chest. Breathe in deeply.
+Adam/m1: Is it serious?
+Doctor/f1: It’s a chest infection. I’ll give you a prescription.
+Adam/m1: Do I need to stay in bed?
+Doctor/f1: Stay at home for three days and drink plenty of water.
+Adam/m1: Can I go running at the weekend?
+Doctor/f1: Only to the kitchen.
+? How long has Adam had the cough? | a week | three days | a month | Jak dlouho Adam kašle? | You hear: “I’ve had a cough for a week” | Uslyšíš „for a week“.
+? What is wrong with him? | a chest infection | a broken rib | a cold in the head | Co mu je? | You hear: “It’s a chest infection.” | Uslyšíš „a chest infection“.
+? How long should he stay at home? | three days | a week | the weekend | Jak dlouho má zůstat doma? | You hear: “Stay at home for three days” | Uslyšíš „for three days“.
+w cough | air coming out of your throat with a noise | I’ve had a cough for a week. | kašel
+w prescription | a doctor’s note for medicine | I’ll give you a prescription. | recept
+w plenty of | a lot of | Drink plenty of water. | hodně
+ask: Describe two symptoms and ask one question.
+
+# listen-border-talks-c1 | C1 | Diplomatic English | Across the table | U jednacího stolu | Two delegates talk about a timetable.
+before: How do you say no without offending anybody?
+Ingrid/f1: We’ve read your proposal with great interest.
+Marco/m1: I’m delighted. May we take it that you agree?
+Ingrid/f1: We broadly welcome it. There is just one small matter.
+Marco/m1: The timetable, I imagine.
+Ingrid/f1: We wonder whether June might be a little ambitious.
+Marco/m1: June was rather central to our thinking.
+Ingrid/f1: I fully appreciate that. Would September be out of the question?
+Marco/m1: It would present certain difficulties.
+Ingrid/f1: Then perhaps a first stage in June, and the rest in autumn?
+Marco/m1: I’d have to consult, but I wouldn’t rule it out.
+Ingrid/f1: That is more than we had hoped for before lunch.
+? What is the real problem with the proposal? | the date is too early | the price is too high | the wording is rude | V čem je skutečný problém s návrhem? | You hear: “We wonder whether June might be a little ambitious.” | Uslyšíš, že červen je „a little ambitious“.
+? What does Ingrid suggest in the end? | two stages | a new proposal | stopping the talks | Co Ingrid nakonec navrhne? | You hear: “Then perhaps a first stage in June, and the rest in autumn?” | Uslyšíš „a first stage in June“.
+? How does Marco react to that? | He may accept it. | He refuses it. | He accepts it at once. | Jak na to Marco reaguje? | You hear: “I wouldn’t rule it out.” | Uslyšíš „I wouldn’t rule it out“.
+w broadly | in general | We broadly welcome it. | v zásadě
+w consult | to ask other people before deciding | I’d have to consult. | poradit se
+w rule out | to say something is impossible | I wouldn’t rule it out. | vyloučit
+ask: Refuse a date politely and offer another.
+
+# listen-speaking-exam-c1 | C1 | C1 Speaking: Linking & Interaction | Two photographs | Dvě fotografie | Two candidates practise a speaking task.
+before: What is difficult about speaking in pairs?
+Petra/f1: Shall I start? Both pictures show people under pressure.
+Jonas/m1: They do, although the kind of pressure differs.
+Petra/f1: Go on. What strikes you?
+Jonas/m1: The surgeon can’t afford a mistake, whereas the chef can start again.
+Petra/f1: I see it slightly differently. A full restaurant won’t wait.
+Jonas/m1: Fair point. Having said that, nobody’s life depends on a soup.
+Petra/f1: True. So which looks more stressful to you?
+Jonas/m1: On balance, the operating theatre. Would you go along with that?
+Petra/f1: Up to a point. It also depends on experience.
+Jonas/m1: Meaning a tired beginner anywhere suffers most?
+Petra/f1: Exactly. Shall we settle on that?
+? What do the pictures have in common? | people under pressure | people on holiday | people in a restaurant | Co mají obrázky společného? | You hear: “Both pictures show people under pressure.” | Uslyšíš „under pressure“.
+? Which job does Petra find more stressful? | the surgeon’s | the chef’s | the waiter’s | Které povolání Petře připadá náročnější? | You hear: “On balance, the operating theatre.” | Uslyšíš „the operating theatre“.
+? What else does it depend on, says Jonas? | experience | money | age of the building | Na čem to podle Jonase ještě záleží? | You hear: “It also depends on experience.” | Uslyšíš „depends on experience“.
+w whereas | but, when you compare two things | Whereas the chef can start again. | zatímco
+w on balance | after thinking about both sides | On balance, the theatre. | po zvážení
+w operating theatre | a room for operations | The operating theatre. | operační sál
+ask: Compare two jobs and ask your partner’s view.
+
+# listen-empty-house-b2 | B2 | Must be, might be, can't be | Somebody is in | Někdo je doma | Two neighbours watch a house.
+before: Have you ever been sure and then found you were wrong?
+Vera/f1: There’s a light on at number six.
+Adam/m1: It can’t be the Novaks. They’re in Italy until Sunday.
+Vera/f1: Then it might be their daughter.
+Adam/m1: She moved to Ostrava, so she can’t have a key.
+Vera/f1: She must have one. She watered the plants last summer.
+Adam/m1: Could it be a burglar?
+Vera/f1: A burglar who switches on every light and plays the radio?
+Adam/m1: Fair enough. They may have come home early.
+Vera/f1: Look, someone is waving.
+Adam/m1: It must be Mrs Novak. And she looks sunburnt.
+Vera/f1: So much for a week in Italy.
+? Where did the neighbours think the Novaks were? | in Italy | in Ostrava | at work | Kde podle sousedů Novákovi byli? | You hear: “They’re in Italy until Sunday.” | Uslyšíš „in Italy“.
+? Why does Vera think the daughter has a key? | she watered the plants | she lives there | she told them | Proč si Vera myslí, že dcera má klíč? | You hear: “She watered the plants last summer.” | Uslyšíš „watered the plants“.
+? Who is in the house? | Mrs Novak | a burglar | the daughter | Kdo je v domě? | You hear: “It must be Mrs Novak.” | Uslyšíš „It must be Mrs Novak“.
+w burglar | a person who breaks into houses | Could it be a burglar? | zloděj
+w wave | to move your hand to say hello | Someone is waving. | mávat
+w sunburnt | with red skin from the sun | She looks sunburnt. | spálený od slunce
+ask: Guess who is at the door: must, might, can’t.
+
+# listen-interview-advice-b1 | B1 | Should, ought to, had better | Before the interview | Před pohovorem | A man asks his sister for advice.
+before: What advice would you give before an interview?
+Nela/f1: You look nervous. When is the interview?
+Filip/m1: In two hours. Should I wear a tie?
+Nela/f1: It’s a game studio. You shouldn’t overdo it.
+Filip/m1: So a clean T-shirt?
+Nela/f1: A shirt. And you ought to read about their games.
+Filip/m1: I should have done that yesterday.
+Nela/f1: You’d better do it on the tram, then.
+Filip/m1: What if they ask about my weaknesses?
+Nela/f1: Be honest, but you’d better not say you oversleep.
+Filip/m1: I was supposed to set an alarm, actually.
+Nela/f1: You should set three.
+? What should Filip wear? | a shirt | a tie and a suit | a dirty T-shirt | Co si má Filip vzít? | You hear: “A shirt.” | Nela říká „A shirt“.
+? When will he read about the games? | on the tram | yesterday | after the interview | Kdy si o hrách přečte? | You hear: “You’d better do it on the tram, then.” | Uslyšíš „on the tram“.
+? What had he better not say? | that he oversleeps | that he likes games | that he is nervous | Co radši neříkat? | You hear: “you’d better not say you oversleep” | Uslyšíš „not say you oversleep“.
+w nervous | worried before something | You look nervous. | nervózní
+w overdo | to do too much of something | You shouldn’t overdo it. | přehánět
+w weakness | something you are not good at | Your weaknesses. | slabina
+ask: Give a friend three pieces of advice.
+
+# listen-island-year-b1 | B1 | Would | A year on an island | Rok na ostrově | Two friends imagine a different life.
+before: Where would you live for a year?
+Eva/f1: Would you live on a small island for a year?
+Jan/m1: I’d love to, if there were a doctor.
+Eva/f1: What would you miss?
+Jan/m1: Shops. When I was little, my gran would send me for fresh rolls every morning.
+Eva/f1: You would have to bake your own.
+Jan/m1: I wouldn’t mind that. And you?
+Eva/f1: I’d take a hundred books and no phone.
+Jan/m1: You wouldn’t last a week without your phone.
+Eva/f1: Would you like to bet?
+Jan/m1: I would, actually. A dinner.
+Eva/f1: Fine. I’d start by switching it off now.
+? What does Jan need on the island? | a doctor | a shop | a phone | Co Jan na ostrově potřebuje? | You hear: “I’d love to, if there were a doctor.” | Uslyšíš „a doctor“.
+? What did Jan do as a child? | fetched rolls for gran | baked bread | lived on an island | Co Jan jako malý dělal? | You hear: “my gran would send me for fresh rolls” | Uslyšíš „send me for fresh rolls“.
+? What do they bet? | a dinner | a book | a phone | O co se vsadí? | You hear: “I would, actually. A dinner.” | Uslyšíš „A dinner“.
+w gran | grandmother | My gran would send me. | babička
+w roll | a small round bread | Fresh rolls. | rohlík, houska
+w bet | to risk something on who is right | Would you like to bet? | vsadit se
+ask: Say what you would take to an island and why.
+
+# listen-borrow-tent-b1 | B1 | Unless, as long as, in case | Can I borrow your tent? | Půjčíš mi stan? | A young woman asks her brother.
+before: Do you like lending your things?
+Ola/f1: Can I borrow your tent this weekend?
+Tom/m1: As long as you bring it back dry.
+Ola/f1: What if it rains?
+Tom/m1: Then dry it at home, unless you want it to smell.
+Ola/f1: Fine. Is everything in the bag?
+Tom/m1: I think so. Count the pegs in case one is missing.
+Ola/f1: Nine. Is that enough?
+Tom/m1: Unless it’s very windy, yes.
+Ola/f1: The forecast says storms.
+Tom/m1: Then take my spare pegs, just in case.
+Ola/f1: And if I lose them?
+Tom/m1: You can keep the tent, as long as you buy me a new one.
+? When may Ola borrow the tent? | if she brings it back dry | if she pays | if Tom goes too | Kdy si Ola může stan půjčit? | You hear: “As long as you bring it back dry.” | Uslyšíš „bring it back dry“.
+? How many pegs are in the bag? | nine | ten | none | Kolik je v tašce kolíků? | You hear: “Nine. Is that enough?” | Uslyšíš „Nine“.
+? What weather is forecast? | storms | sunshine | snow | Jaká je předpověď? | You hear: “The forecast says storms.” | Uslyšíš „storms“.
+w tent | a cloth house for camping | Can I borrow your tent? | stan
+w peg | a small stick that holds a tent | Count the pegs. | kolík
+w spare | extra, for when you need it | My spare pegs. | náhradní
+ask: Lend something and give one condition.
+
+# listen-picnic-list-a2 | A2 | Countable and uncountable | Picnic shopping | Nákup na piknik | Two friends plan a picnic.
+before: What do you take to a picnic?
+Ola/f1: What have we got for the picnic?
+Petr/m1: Some bread and a few apples.
+Ola/f1: How much cheese is there?
+Petr/m1: Only a little. We need more.
+Ola/f1: Shall I get a bottle of juice?
+Petr/m1: Get two bottles. It’s hot.
+Ola/f1: Any eggs?
+Petr/m1: Six eggs, but they aren’t cooked.
+Ola/f1: What about furniture? Have we got chairs?
+Petr/m1: No chairs. Just a blanket.
+Ola/f1: And how many forks?
+Petr/m1: None. We’ll eat with our fingers.
+? What do they need more of? | cheese | bread | apples | Čeho potřebují víc? | You hear: “Only a little. We need more.” | Na otázku „How much cheese“ zazní „Only a little“.
+? How many bottles of juice? | two | one | six | Kolik lahví džusu? | You hear: “Get two bottles.” | Uslyšíš „two bottles“.
+? How many forks have they got? | none | two | a few | Kolik mají vidliček? | You hear: “None. We’ll eat with our fingers.” | Uslyšíš „None“.
+w blanket | a warm cloth to sit or sleep on | Just a blanket. | deka
+w a little | a small amount | Only a little. | trochu
+w fork | a tool for eating | How many forks? | vidlička
+ask: Say what is in your fridge: a, some, much, many.
+
+# listen-two-cafes-b1 | B1 | Both, either, neither | Which café? | Která kavárna? | Two colleagues choose a place for lunch.
+before: How do you choose where to eat?
+Hana/f1: There are two cafés near here. The Mill and the Garden.
+Karel/m1: I’ve been to both of them.
+Hana/f1: Which is better?
+Karel/m1: Either is fine for coffee.
+Hana/f1: And for lunch?
+Karel/m1: Neither of them does a big meal.
+Hana/f1: Do both have tables outside?
+Karel/m1: Only the Garden. The Mill has neither a terrace nor a window seat.
+Hana/f1: Does either of them take cards?
+Karel/m1: Both do.
+Hana/f1: Then let’s take neither the Mill nor your advice, and try the pizza van.
+? Which café has tables outside? | the Garden | the Mill | both | Která má stoly venku? | You hear: “Only the Garden.” | Uslyšíš „Only the Garden“.
+? What is true about lunch? | neither café serves a big meal | both serve big meals | only the Mill does | Co platí o obědě? | You hear: “Neither of them does a big meal.” | Uslyšíš „Neither of them“.
+? Where do they go in the end? | to a pizza van | to the Mill | to the Garden | Kam nakonec jdou? | You hear: “try the pizza van” | Uslyšíš „the pizza van“.
+w terrace | a flat place outside to sit | The Mill has no terrace. | terasa
+w meal | food you eat at one time | A big meal. | jídlo
+w van | a small lorry | The pizza van. | dodávka
+ask: Compare two places with both and neither.
+
+# listen-lost-meeting-b1 | B1 | In, on, by: fixed phrases | By mistake | Omylem | A man explains why he missed a meeting.
+before: Have you ever sent a message to the wrong person?
+Hana/f1: Karel, the meeting was at nine. Where were you?
+Karel/m1: On the wrong side of town. I came by bus instead of by train.
+Hana/f1: By mistake?
+Karel/m1: Not on purpose! I was in a hurry and got on the first one.
+Hana/f1: Why didn’t you let us know by phone?
+Karel/m1: My phone was out of battery.
+Hana/f1: The boss was in a bad mood.
+Karel/m1: Is she on holiday next week, by any chance?
+Hana/f1: No. But in fact you’re in luck.
+Karel/m1: How?
+Hana/f1: The meeting was moved. It starts in half an hour.
+? How did Karel travel? | by bus | by train | on foot | Čím Karel jel? | You hear: “I came by bus instead of by train.” | Uslyšíš „by bus“.
+? Why didn’t he phone? | his battery was empty | he forgot | the boss was busy | Proč nezavolal? | You hear: “My phone was out of battery.” | Uslyšíš „out of battery“.
+? What is the good news? | the meeting starts later | the boss is on holiday | he is on time for the bus | Jaká je dobrá zpráva? | You hear: “The meeting was moved.” | Uslyšíš „was moved“.
+w on purpose | because you wanted to | Not on purpose! | schválně
+w mood | how you feel | In a bad mood. | nálada
+w by any chance | a polite way to ask if maybe | By any chance? | náhodou
+ask: Tell a story with by mistake, in a hurry, on time.

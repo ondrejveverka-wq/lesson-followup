@@ -37370,6 +37370,2982 @@ const ADD = {
   ],
   "ask": "Explain three false friends to a friend. Say what people think and what the word really means."
  },
+ "listen-new-flatmate-a2": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "have and have got"
+  ],
+  "title": "A new flatmate",
+  "description": "Lucy is looking for a flatmate.",
+  "audio": "audio/listen-new-flatmate-a2.mp3",
+  "before": "Do you live with anybody? Have you got a pet?",
+  "speakers": [
+   "Lucy",
+   "Ben"
+  ],
+  "lines": [
+   [
+    "Lucy",
+    "Hi! Come in. Have you got much luggage?"
+   ],
+   [
+    "Ben",
+    "No, I’ve only got two bags."
+   ],
+   [
+    "Lucy",
+    "Do you have a job?"
+   ],
+   [
+    "Ben",
+    "Yes, I have. I work in a bakery, so I have breakfast at four in the morning."
+   ],
+   [
+    "Lucy",
+    "Four! Have you got a car?"
+   ],
+   [
+    "Ben",
+    "No, I haven’t. I’ve got a bike."
+   ],
+   [
+    "Lucy",
+    "Do you have any pets?"
+   ],
+   [
+    "Ben",
+    "Well, I’ve got a small dog. Has this flat got a garden?"
+   ],
+   [
+    "Lucy",
+    "It hasn’t got a garden, but there’s a park next door. I have a cat."
+   ],
+   [
+    "Ben",
+    "Has the cat got a problem with dogs?"
+   ],
+   [
+    "Lucy",
+    "She hides if she sees one. No, I’m joking. She sleeps all day."
+   ],
+   [
+    "Ben",
+    "Great. Can we have a coffee and talk?"
+   ]
+  ],
+  "items": [
+   {
+    "q": "How many bags has Ben got?",
+    "options": [
+     "two",
+     "four",
+     "one"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where does Ben work?",
+    "options": [
+     "in a bakery",
+     "in a park",
+     "in a shop with bikes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What has Ben got?",
+    "options": [
+     "a dog and a bike",
+     "a cat and a car",
+     "a garden"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "flatmate",
+    "a person you share a flat with",
+    "a new flatmate",
+    "spolubydlící"
+   ],
+   [
+    "luggage",
+    "bags and cases",
+    "Have you got much luggage?",
+    "zavazadla"
+   ],
+   [
+    "next door",
+    "in the next building",
+    "there’s a park next door",
+    "hned vedle"
+   ]
+  ],
+  "ask": "Say three things you have got and two things you haven’t got."
+ },
+ "listen-old-photo-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "like, as, as if"
+  ],
+  "title": "She looks like you",
+  "description": "Two cousins find an old photo.",
+  "audio": "audio/listen-old-photo-b1.mp3",
+  "before": "Who in your family do you look like?",
+  "speakers": [
+   "Kate",
+   "Owen"
+  ],
+  "lines": [
+   [
+    "Kate",
+    "Look at this photo. Who’s that? She looks like you."
+   ],
+   [
+    "Owen",
+    "That’s Gran. She was working as a waitress at a hotel."
+   ],
+   [
+    "Kate",
+    "She looks as if she’s going to laugh."
+   ],
+   [
+    "Owen",
+    "As far as I know, the photographer had just fallen over."
+   ],
+   [
+    "Kate",
+    "And that hat! It’s like a cake."
+   ],
+   [
+    "Owen",
+    "Mum says Gran wore it as a joke."
+   ],
+   [
+    "Kate",
+    "Did she stay at the hotel long?"
+   ],
+   [
+    "Owen",
+    "A few years. Then she worked as a driver, like her father."
+   ],
+   [
+    "Kate",
+    "You talk as if you were there."
+   ],
+   [
+    "Owen",
+    "She told the stories so often. Some people, such as my dad, can’t hear them again."
+   ],
+   [
+    "Kate",
+    "I love stories like that. Tell me another one."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What was Gran’s job in the photo?",
+    "options": [
+     "a waitress",
+     "a driver",
+     "a photographer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the hat like?",
+    "options": [
+     "a cake",
+     "a box",
+     "a bird"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Gran do later?",
+    "options": [
+     "She worked as a driver.",
+     "She opened a hotel.",
+     "She became a cook."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "cousin",
+    "the child of your aunt or uncle",
+    "two cousins",
+    "bratranec, sestřenice"
+   ],
+   [
+    "fall over",
+    "to fall to the ground",
+    "the photographer had just fallen over",
+    "upadnout"
+   ],
+   [
+    "joke",
+    "something said or done to make people laugh",
+    "as a joke",
+    "vtip"
+   ]
+  ],
+  "ask": "Describe a photo: who looks like whom, and what it looks as if they are doing."
+ },
+ "listen-lost-walkers-b2": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "past perfect continuous"
+  ],
+  "title": "Found after dark",
+  "description": "A rescuer tells a reporter about a night in the hills.",
+  "audio": "audio/listen-lost-walkers-b2.mp3",
+  "before": "Have you ever got lost? What happened?",
+  "speakers": [
+   "Reporter",
+   "Rescuer"
+  ],
+  "lines": [
+   [
+    "Reporter",
+    "When you found the two walkers, what state were they in?"
+   ],
+   [
+    "Rescuer",
+    "Cold and very tired. They’d been walking for nine hours."
+   ],
+   [
+    "Reporter",
+    "Had they been following the path?"
+   ],
+   [
+    "Rescuer",
+    "At first, yes. Then the fog came down. They’d been going round in circles for about three hours when their phone died."
+   ],
+   [
+    "Reporter",
+    "How did you find them?"
+   ],
+   [
+    "Rescuer",
+    "We’d been searching the wrong valley. A farmer called us. His dog had been barking at something for a long time."
+   ],
+   [
+    "Reporter",
+    "Were they hurt?"
+   ],
+   [
+    "Rescuer",
+    "One had hurt his knee. He’d been limping since the afternoon."
+   ],
+   [
+    "Reporter",
+    "Had they eaten anything?"
+   ],
+   [
+    "Rescuer",
+    "They’d eaten one bar of chocolate between them. They’d been saving it since lunch."
+   ]
+  ],
+  "items": [
+   {
+    "q": "How long had they been walking?",
+    "options": [
+     "for nine hours",
+     "for three hours",
+     "for one day and night"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who helped the rescuers find them?",
+    "options": [
+     "a farmer",
+     "the reporter",
+     "a second walker"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What had one of them hurt?",
+    "options": [
+     "his knee",
+     "his hand",
+     "his head"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "fog",
+    "thick cloud near the ground",
+    "Then the fog came down.",
+    "mlha"
+   ],
+   [
+    "valley",
+    "low land between hills",
+    "the wrong valley",
+    "údolí"
+   ],
+   [
+    "limp",
+    "to walk badly because of pain",
+    "He’d been limping.",
+    "kulhat"
+   ]
+  ],
+  "ask": "Tell a short story. Say what had been happening before something changed."
+ },
+ "listen-house-viewing-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "quite, pretty, rather, fairly"
+  ],
+  "title": "Quite a long walk",
+  "description": "A couple talk after seeing a house.",
+  "audio": "audio/listen-house-viewing-b1.mp3",
+  "before": "What matters most to you in a home?",
+  "speakers": [
+   "Maya",
+   "Leo"
+  ],
+  "lines": [
+   [
+    "Maya",
+    "So, what did you think?"
+   ],
+   [
+    "Leo",
+    "It’s quite a nice house. The kitchen is pretty big."
+   ],
+   [
+    "Maya",
+    "But?"
+   ],
+   [
+    "Leo",
+    "But it’s a fairly long way to the station. It took us quite a while."
+   ],
+   [
+    "Maya",
+    "I quite enjoyed the walk."
+   ],
+   [
+    "Leo",
+    "In January, in the rain? And the bathroom was rather dark."
+   ],
+   [
+    "Maya",
+    "That’s true. And quite small."
+   ],
+   [
+    "Leo",
+    "The garden, though, is rather lovely. I didn’t expect that."
+   ],
+   [
+    "Maya",
+    "So you like it."
+   ],
+   [
+    "Leo",
+    "I’m not quite sure. It costs quite a lot."
+   ],
+   [
+    "Maya",
+    "You’re quite right. Shall we see it again on Saturday?"
+   ],
+   [
+    "Leo",
+    "That’s a pretty good idea."
+   ]
+  ],
+  "items": [
+   {
+    "q": "How does Leo describe the kitchen?",
+    "options": [
+     "pretty big",
+     "rather dark",
+     "quite small"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What surprised Leo?",
+    "options": [
+     "the garden",
+     "the price",
+     "the bathroom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What will they do on Saturday?",
+    "options": [
+     "see the house again",
+     "buy the house",
+     "walk to the station"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "a while",
+    "some time",
+    "It took us quite a while.",
+    "chvíle"
+   ],
+   [
+    "expect",
+    "to think something will happen",
+    "I didn’t expect that.",
+    "čekat"
+   ],
+   [
+    "couple",
+    "two people who are together",
+    "a couple",
+    "pár"
+   ]
+  ],
+  "ask": "Describe your home with quite, pretty and rather."
+ },
+ "listen-errands-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "to, for, so that"
+  ],
+  "title": "A list of errands",
+  "description": "Two people divide the jobs before guests arrive.",
+  "audio": "audio/listen-errands-b1.mp3",
+  "before": "What do you do before guests come?",
+  "speakers": [
+   "Lena",
+   "Radek"
+  ],
+  "lines": [
+   [
+    "Lena",
+    "I’m going into town. Do you need anything?"
+   ],
+   [
+    "Radek",
+    "Can you go to the post office to send this parcel?"
+   ],
+   [
+    "Lena",
+    "Sure. I’m going to the baker’s for bread anyway."
+   ],
+   [
+    "Radek",
+    "And stop at the chemist’s so that Grandma has her tablets tonight."
+   ],
+   [
+    "Lena",
+    "Anything for you?"
+   ],
+   [
+    "Radek",
+    "Something to read. I’m staying in to clean."
+   ],
+   [
+    "Lena",
+    "You? To clean?"
+   ],
+   [
+    "Radek",
+    "I bought a new machine for washing windows."
+   ],
+   [
+    "Lena",
+    "So that’s why. I’ll take my keys so as not to disturb you when I come back."
+   ],
+   [
+    "Radek",
+    "Take the big bag to carry everything."
+   ],
+   [
+    "Lena",
+    "And you, open the windows so that the floor can dry."
+   ],
+   [
+    "Radek",
+    "I’ve got a lot of work to do. Go!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "Why is Lena going to the post office?",
+    "options": [
+     "to send a parcel",
+     "to buy stamps",
+     "to meet Grandma"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is she buying at the baker’s?",
+    "options": [
+     "bread",
+     "cake",
+     "tablets"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the new machine for?",
+    "options": [
+     "washing windows",
+     "cleaning floors",
+     "making bread"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "errand",
+    "a short trip to do a job",
+    "a list of errands",
+    "pochůzka"
+   ],
+   [
+    "parcel",
+    "something wrapped to send by post",
+    "to send this parcel",
+    "balík"
+   ],
+   [
+    "disturb",
+    "to stop somebody resting or working",
+    "so as not to disturb you",
+    "rušit"
+   ]
+  ],
+  "ask": "Say why you go to three places. Use to and for."
+ },
+ "listen-saturday-plans-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "would rather and prefer"
+  ],
+  "title": "Stay in or go out?",
+  "description": "Two friends can’t agree about Saturday.",
+  "audio": "audio/listen-saturday-plans-b1.mp3",
+  "before": "What is your perfect Saturday?",
+  "speakers": [
+   "Ella",
+   "Max"
+  ],
+  "lines": [
+   [
+    "Ella",
+    "There’s a concert in the park on Saturday. Shall we go?"
+   ],
+   [
+    "Max",
+    "I’d rather not. I prefer small places to big crowds."
+   ],
+   [
+    "Ella",
+    "So what would you like to do?"
+   ],
+   [
+    "Max",
+    "I’d rather cook something at home than queue for an hour."
+   ],
+   [
+    "Ella",
+    "You always cook. I’d prefer to go out."
+   ],
+   [
+    "Max",
+    "We could go to the lake. Would you rather swim or cycle?"
+   ],
+   [
+    "Ella",
+    "I’d rather you didn’t say cycle. My bike is broken."
+   ],
+   [
+    "Max",
+    "Swimming, then."
+   ],
+   [
+    "Ella",
+    "In May? I’d prefer to stay alive."
+   ],
+   [
+    "Max",
+    "Fine. A walk?"
+   ],
+   [
+    "Ella",
+    "A walk and then your cooking. I prefer eating to walking."
+   ],
+   [
+    "Max",
+    "Deal. But I’d rather you brought the dessert."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Why doesn’t Max want to go to the concert?",
+    "options": [
+     "He prefers small places to big crowds.",
+     "The tickets are expensive.",
+     "He has to work."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why can’t they cycle?",
+    "options": [
+     "Ella’s bike is broken.",
+     "It is raining.",
+     "Max has no bike."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What should Ella bring?",
+    "options": [
+     "the dessert",
+     "the drinks",
+     "the bikes"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "crowd",
+    "a lot of people together",
+    "big crowds",
+    "dav"
+   ],
+   [
+    "queue",
+    "to wait in a line",
+    "queue for an hour",
+    "stát frontu"
+   ],
+   [
+    "deal",
+    "we agree",
+    "Deal.",
+    "platí"
+   ]
+  ],
+  "ask": "Say what you would rather do on Saturday, and what you prefer in general."
+ },
+ "listen-event-plan-c1": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "advanced conditionals"
+  ],
+  "title": "Plan B",
+  "description": "Two colleagues check an outdoor event.",
+  "audio": "audio/listen-event-plan-c1.mp3",
+  "before": "What can go wrong at an outdoor event?",
+  "speakers": [
+   "Helen",
+   "Mark"
+  ],
+  "lines": [
+   [
+    "Helen",
+    "Right, the garden party. Should it rain, where do we put two hundred people?"
+   ],
+   [
+    "Mark",
+    "In the sports hall. I booked it, provided that we pay by Friday."
+   ],
+   [
+    "Helen",
+    "Have we paid?"
+   ],
+   [
+    "Mark",
+    "Not yet. But for your reminder, I’d have forgotten."
+   ],
+   [
+    "Helen",
+    "And supposing the band cancels?"
+   ],
+   [
+    "Mark",
+    "Then we use a playlist. Had I known they were so unreliable, I would have chosen another one."
+   ],
+   [
+    "Helen",
+    "What about the food? Were the caterers to arrive late, people would start leaving."
+   ],
+   [
+    "Mark",
+    "They’ve promised to be there by four, otherwise we don’t pay the full price."
+   ],
+   [
+    "Helen",
+    "Good. Unless something very strange happens, we’re ready."
+   ],
+   [
+    "Mark",
+    "Don’t say that. It’s time we stopped talking and started carrying chairs."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Where will people go if it rains?",
+    "options": [
+     "to the sports hall",
+     "to the garden",
+     "to a restaurant"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Mark say about the band?",
+    "options": [
+     "He would have chosen another one.",
+     "He has already paid them.",
+     "They will arrive at four."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happens if the caterers are late?",
+    "options": [
+     "They don’t get the full price.",
+     "The party is cancelled.",
+     "Helen cooks."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "reminder",
+    "something that helps you remember",
+    "But for your reminder, I’d have forgotten.",
+    "připomenutí"
+   ],
+   [
+    "unreliable",
+    "that you cannot trust to do what they promised",
+    "They were so unreliable.",
+    "nespolehlivý"
+   ],
+   [
+    "caterer",
+    "a company that brings food to events",
+    "The caterers may be late.",
+    "cateringová firma"
+   ]
+  ],
+  "ask": "Make one plan with “Should it…, we will…”."
+ },
+ "listen-four-day-week-c1": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "concession and contrast"
+  ],
+  "title": "One day less",
+  "description": "A manager and a colleague discuss a four-day week.",
+  "audio": "audio/listen-four-day-week-c1.mp3",
+  "before": "Would you take a shorter week if the days were longer?",
+  "speakers": [
+   "Nina",
+   "Paul"
+  ],
+  "lines": [
+   [
+    "Nina",
+    "Much as I like the idea, I’m not sure a four-day week would work here."
+   ],
+   [
+    "Paul",
+    "Even though the trial went well?"
+   ],
+   [
+    "Nina",
+    "It did go well. However, it was in summer, whereas our busiest time is December."
+   ],
+   [
+    "Paul",
+    "True. Still, sick days fell, despite the longer hours."
+   ],
+   [
+    "Nina",
+    "They did. Even so, two clients complained that nobody answered on Friday."
+   ],
+   [
+    "Paul",
+    "We could take turns. While one team rests, the other works."
+   ],
+   [
+    "Nina",
+    "Tempting as it sounds, that means hiring two more people."
+   ],
+   [
+    "Paul",
+    "Not necessarily. In spite of having fewer days, we finished more projects."
+   ],
+   [
+    "Nina",
+    "All right. Try as I might, I can’t argue with that. Another three months, then we decide."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Why is Nina careful about the trial?",
+    "options": [
+     "It was not in the busiest time.",
+     "It was too long.",
+     "Nobody took sick days."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did two clients complain about?",
+    "options": [
+     "nobody answering on Friday",
+     "higher prices",
+     "late projects"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do they decide?",
+    "options": [
+     "to try it for three more months",
+     "to hire two people now",
+     "to stop the trial"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "trial",
+    "a test for a limited time",
+    "The trial went well.",
+    "zkušební provoz"
+   ],
+   [
+    "take turns",
+    "to do something one after the other",
+    "We could take turns.",
+    "střídat se"
+   ],
+   [
+    "tempting",
+    "something you would like to say yes to",
+    "Tempting as it sounds.",
+    "lákavý"
+   ]
+  ],
+  "ask": "Give your opinion with “Much as…” or “Even though…”."
+ },
+ "listen-what-if-b2": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "mixed conditionals"
+  ],
+  "title": "If I had stayed",
+  "description": "Two old classmates meet again.",
+  "audio": "audio/listen-what-if-b2.mp3",
+  "before": "Which decision changed your life?",
+  "speakers": [
+   "Eva",
+   "Jan"
+  ],
+  "lines": [
+   [
+    "Eva",
+    "Do you ever think about that job in London?"
+   ],
+   [
+    "Jan",
+    "Sometimes. If I had taken it, I’d be rich by now."
+   ],
+   [
+    "Eva",
+    "And if you weren’t so attached to your garden, you might have gone."
+   ],
+   [
+    "Jan",
+    "True. If I had gone, I wouldn’t know my wife. She sold me my first tomato plants."
+   ],
+   [
+    "Eva",
+    "That’s a good reason to stay."
+   ],
+   [
+    "Jan",
+    "What about you? You studied law."
+   ],
+   [
+    "Eva",
+    "I did. If I liked arguing, I would have finished it."
+   ],
+   [
+    "Jan",
+    "And now you bake bread."
+   ],
+   [
+    "Eva",
+    "If I hadn’t dropped out, I wouldn’t be getting up at three every morning."
+   ],
+   [
+    "Jan",
+    "Are you sorry?"
+   ],
+   [
+    "Eva",
+    "At three, yes. By eight, when the shop is full, not at all."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What would be different if Jan had taken the job?",
+    "options": [
+     "He would be rich now.",
+     "He would have a bigger garden.",
+     "He would be a lawyer."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Jan meet his wife?",
+    "options": [
+     "She sold him plants.",
+     "She worked in London.",
+     "She studied law."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Eva not finish law?",
+    "options": [
+     "She didn’t like arguing.",
+     "She had no money.",
+     "She moved to London."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "attached to",
+    "liking something so much that you don’t want to leave it",
+    "You were attached to your garden.",
+    "mít silný vztah k"
+   ],
+   [
+    "law",
+    "the subject lawyers study",
+    "You studied law.",
+    "právo"
+   ],
+   [
+    "drop out",
+    "to leave a school before you finish",
+    "If I hadn’t dropped out…",
+    "odejít ze školy"
+   ]
+  ],
+  "ask": "Say one mixed conditional about your own life."
+ },
+ "listen-essay-feedback-c1": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "nominalisation"
+  ],
+  "title": "Too many nouns",
+  "description": "A tutor gives feedback on an essay.",
+  "audio": "audio/listen-essay-feedback-c1.mp3",
+  "before": "Is formal writing harder for you than speaking?",
+  "speakers": [
+   "Tutor",
+   "Luke"
+  ],
+  "lines": [
+   [
+    "Tutor",
+    "Your introduction is clear. The second paragraph is another matter."
+   ],
+   [
+    "Luke",
+    "I tried to make it sound academic."
+   ],
+   [
+    "Tutor",
+    "I can tell. “The implementation of a reduction in the utilisation of cars.” What do you mean?"
+   ],
+   [
+    "Luke",
+    "That people should drive less."
+   ],
+   [
+    "Tutor",
+    "Then nearly say that. A reduction in car use is enough."
+   ],
+   [
+    "Luke",
+    "I thought nouns were better in essays."
+   ],
+   [
+    "Tutor",
+    "They are useful. “The growth of cities” saves you a whole clause. But three in a row is a traffic jam."
+   ],
+   [
+    "Luke",
+    "What about my conclusion?"
+   ],
+   [
+    "Tutor",
+    "Your argument for the introduction of free buses is strong. The explanation of the cost is missing."
+   ],
+   [
+    "Luke",
+    "So one more paragraph?"
+   ],
+   [
+    "Tutor",
+    "Two sentences. My recommendation is brevity. Or, if you like, be brief."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Which paragraph has a problem?",
+    "options": [
+     "the second",
+     "the first",
+     "the last"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Luke mean?",
+    "options": [
+     "People should drive less.",
+     "Buses should be free.",
+     "Cities are growing."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is missing in the conclusion?",
+    "options": [
+     "an explanation of the cost",
+     "a list of cities",
+     "an introduction"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "paragraph",
+    "a part of a text that starts on a new line",
+    "The second paragraph is another matter.",
+    "odstavec"
+   ],
+   [
+    "clause",
+    "a part of a sentence with its own verb",
+    "It saves you a whole clause.",
+    "vedlejší věta"
+   ],
+   [
+    "brevity",
+    "using few words",
+    "My recommendation is brevity.",
+    "stručnost"
+   ]
+  ],
+  "ask": "Turn “prices rose” into a noun phrase and use it in a sentence."
+ },
+ "listen-museum-guide-b2": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "participle clauses"
+  ],
+  "title": "The house on the hill",
+  "description": "A guide shows a visitor around an old house.",
+  "audio": "audio/listen-museum-guide-b2.mp3",
+  "before": "Do you like visiting old houses?",
+  "speakers": [
+   "Guide",
+   "Visitor"
+  ],
+  "lines": [
+   [
+    "Guide",
+    "Built in 1870, the house belonged to a family of clockmakers."
+   ],
+   [
+    "Visitor",
+    "Is that why there are so many clocks?"
+   ],
+   [
+    "Guide",
+    "Exactly. The man standing in that photo made most of them."
+   ],
+   [
+    "Visitor",
+    "He looks serious."
+   ],
+   [
+    "Guide",
+    "Having lost his business twice, he had reasons. Look at the tall one by the stairs."
+   ],
+   [
+    "Visitor",
+    "It isn’t going."
+   ],
+   [
+    "Guide",
+    "It stopped during a storm in 1928. Not knowing how to repair it, his son left it alone."
+   ],
+   [
+    "Visitor",
+    "And the piano covered with a cloth?"
+   ],
+   [
+    "Guide",
+    "A present from a customer unable to pay his bill."
+   ],
+   [
+    "Visitor",
+    "Can I take a photo?"
+   ],
+   [
+    "Guide",
+    "You can, standing behind the red rope and using no flash."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Who lived in the house?",
+    "options": [
+     "a family of clockmakers",
+     "a family of musicians",
+     "a museum director"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the son not repair the clock?",
+    "options": [
+     "He did not know how.",
+     "He had no money.",
+     "He did not like it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did the piano come from?",
+    "options": [
+     "a customer who could not pay",
+     "the clockmaker’s wife",
+     "a concert hall"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "clockmaker",
+    "a person who makes clocks",
+    "The family were clockmakers.",
+    "hodinář"
+   ],
+   [
+    "cloth",
+    "a piece of material for covering things",
+    "The piano is covered with a cloth.",
+    "látka"
+   ],
+   [
+    "rope",
+    "a very thick string",
+    "Stand behind the red rope.",
+    "provaz"
+   ]
+  ],
+  "ask": "Describe a building with “Built in…, it…”."
+ },
+ "listen-school-board-c1": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "What the board said",
+  "description": "Two teachers talk after a meeting.",
+  "audio": "audio/listen-school-board-c1.mp3",
+  "before": "Who makes the rules where you work or study?",
+  "speakers": [
+   "Vera",
+   "Adam"
+  ],
+  "lines": [
+   [
+    "Vera",
+    "You missed the meeting. The head insisted that every phone be left at the door."
+   ],
+   [
+    "Adam",
+    "Teachers’ phones too?"
+   ],
+   [
+    "Vera",
+    "She suggested that we set an example."
+   ],
+   [
+    "Adam",
+    "Did anybody object?"
+   ],
+   [
+    "Vera",
+    "Mr Novak denied using his in class, although nobody had accused him of it."
+   ],
+   [
+    "Adam",
+    "That sounds like him. What else?"
+   ],
+   [
+    "Vera",
+    "The parents demanded that lunch be served earlier."
+   ],
+   [
+    "Adam",
+    "And did the head agree?"
+   ],
+   [
+    "Vera",
+    "She promised to think about it. She also reminded us to hand in our plans."
+   ],
+   [
+    "Adam",
+    "By when?"
+   ],
+   [
+    "Vera",
+    "It is essential that they be on her desk on Monday."
+   ],
+   [
+    "Adam",
+    "Then I recommend that we stop chatting."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What must happen to phones?",
+    "options": [
+     "They must be left at the door.",
+     "They must be switched off in bags.",
+     "Only students must give them up."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Mr Novak do?",
+    "options": [
+     "He denied using his phone in class.",
+     "He accused a student.",
+     "He apologised for his phone."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When must the plans be ready?",
+    "options": [
+     "on Monday",
+     "today",
+     "at lunch"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "object",
+    "to say that you do not agree",
+    "Did anybody object?",
+    "ohradit se"
+   ],
+   [
+    "set an example",
+    "to behave so that others copy you",
+    "We should set an example.",
+    "jít příkladem"
+   ],
+   [
+    "hand in",
+    "to give work to a teacher or boss",
+    "Hand in our plans.",
+    "odevzdat"
+   ]
+  ],
+  "ask": "Report one rule with “They insist that…”."
+ },
+ "listen-two-englishes-a2": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "the uk and british english"
+  ],
+  "title": "Lift or elevator?",
+  "description": "A visitor from the US arrives in Leeds.",
+  "audio": "audio/listen-two-englishes-a2.mp3",
+  "before": "Do you know any words that are different in American English?",
+  "speakers": [
+   "Kate",
+   "Chris"
+  ],
+  "lines": [
+   [
+    "Kate",
+    "Welcome to Leeds! The lift is broken, so we take the stairs."
+   ],
+   [
+    "Chris",
+    "The lift? Oh, you mean the elevator."
+   ],
+   [
+    "Kate",
+    "That’s it. My flat is on the second floor."
+   ],
+   [
+    "Chris",
+    "Great. Where can I leave my pants to dry?"
+   ],
+   [
+    "Kate",
+    "Your trousers, please. Here pants are underwear!"
+   ],
+   [
+    "Chris",
+    "Oh no. I’ll remember that."
+   ],
+   [
+    "Kate",
+    "Are you hungry? We can get chips."
+   ],
+   [
+    "Chris",
+    "I love chips. With ketchup, out of the bag?"
+   ],
+   [
+    "Kate",
+    "Those are crisps here. Chips are hot, like your fries."
+   ],
+   [
+    "Chris",
+    "Then I need a dictionary and a cup of coffee."
+   ],
+   [
+    "Kate",
+    "I’ve only got tea."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What is broken?",
+    "options": [
+     "the lift",
+     "the kettle",
+     "the bus"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What are pants in Britain?",
+    "options": [
+     "underwear",
+     "trousers",
+     "shoes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What drink has Kate got?",
+    "options": [
+     "tea",
+     "coffee",
+     "juice"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "stairs",
+    "steps inside a building",
+    "We take the stairs.",
+    "schody"
+   ],
+   [
+    "underwear",
+    "clothes you wear under other clothes",
+    "Pants are underwear.",
+    "spodní prádlo"
+   ],
+   [
+    "crisps",
+    "thin dry slices of potato in a bag",
+    "Those are crisps here.",
+    "brambůrky"
+   ]
+  ],
+  "ask": "Say two British words and their American partners."
+ },
+ "listen-family-album-a1": {
+  "type": "listen",
+  "level": "A1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "family trees"
+  ],
+  "title": "Grandma’s album",
+  "description": "A girl looks at old photos with her uncle.",
+  "audio": "audio/listen-family-album-a1.mp3",
+  "before": "How big is your family?",
+  "speakers": [
+   "Lucy",
+   "Uncle"
+  ],
+  "lines": [
+   [
+    "Lucy",
+    "Who is this? She is very pretty."
+   ],
+   [
+    "Uncle",
+    "That is your grandma. She is twenty here."
+   ],
+   [
+    "Lucy",
+    "And the man with the big hat?"
+   ],
+   [
+    "Uncle",
+    "That is her brother, Joe."
+   ],
+   [
+    "Lucy",
+    "So he is my uncle?"
+   ],
+   [
+    "Uncle",
+    "No. He is your mum’s uncle."
+   ],
+   [
+    "Lucy",
+    "Is this baby me?"
+   ],
+   [
+    "Uncle",
+    "No, that is your mum."
+   ],
+   [
+    "Lucy",
+    "Who is the boy with the dog?"
+   ],
+   [
+    "Uncle",
+    "That is me."
+   ],
+   [
+    "Lucy",
+    "You had a lot of hair!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "Who is the woman in the photo?",
+    "options": [
+     "Lucy’s grandma",
+     "Lucy’s mum",
+     "Lucy’s aunt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is the baby?",
+    "options": [
+     "Lucy’s mum",
+     "Lucy",
+     "Joe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the boy have?",
+    "options": [
+     "a dog",
+     "a hat",
+     "a baby"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "pretty",
+    "nice to look at",
+    "She is very pretty.",
+    "hezká"
+   ],
+   [
+    "uncle",
+    "the brother of your mum or dad",
+    "He is your mum’s uncle.",
+    "strýc"
+   ],
+   [
+    "hair",
+    "what grows on your head",
+    "You had a lot of hair!",
+    "vlasy"
+   ]
+  ],
+  "ask": "Talk about three people in your family."
+ },
+ "listen-pancake-night-a2": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "cooking: verbs and recipes"
+  ],
+  "title": "Pancake night",
+  "description": "Two flatmates make pancakes.",
+  "audio": "audio/listen-pancake-night-a2.mp3",
+  "before": "What can you cook?",
+  "speakers": [
+   "Zoe",
+   "Max"
+  ],
+  "lines": [
+   [
+    "Zoe",
+    "I’m hungry. Let’s make pancakes."
+   ],
+   [
+    "Max",
+    "Good idea. What do we need?"
+   ],
+   [
+    "Zoe",
+    "Flour, two eggs, milk and a little salt."
+   ],
+   [
+    "Max",
+    "I’ll mix them in the big bowl."
+   ],
+   [
+    "Zoe",
+    "Don’t forget to whisk it well."
+   ],
+   [
+    "Max",
+    "Now heat some oil in the pan?"
+   ],
+   [
+    "Zoe",
+    "Yes, but not too much."
+   ],
+   [
+    "Max",
+    "How long do I fry it?"
+   ],
+   [
+    "Zoe",
+    "About a minute on each side. Then turn it over."
+   ],
+   [
+    "Max",
+    "Watch me. I can throw it in the air."
+   ],
+   [
+    "Zoe",
+    "Max! It’s on the ceiling."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What do they make?",
+    "options": [
+     "pancakes",
+     "soup",
+     "a cake"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long does each side fry?",
+    "options": [
+     "about a minute",
+     "five minutes",
+     "ten minutes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where is the last pancake?",
+    "options": [
+     "on the ceiling",
+     "in the bowl",
+     "on the floor"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "flour",
+    "white powder for bread and cakes",
+    "Flour, two eggs and milk.",
+    "mouka"
+   ],
+   [
+    "whisk",
+    "to beat quickly",
+    "Whisk it well.",
+    "ušlehat"
+   ],
+   [
+    "ceiling",
+    "the top of a room",
+    "It’s on the ceiling.",
+    "strop"
+   ]
+  ],
+  "ask": "Say how to make one simple dish."
+ },
+ "listen-football-ankle-a2": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "body parts & injuries"
+  ],
+  "title": "After the match",
+  "description": "A player hurts an ankle.",
+  "audio": "audio/listen-football-ankle-a2.mp3",
+  "before": "Have you ever had a sports injury?",
+  "speakers": [
+   "Coach",
+   "Nick"
+  ],
+  "lines": [
+   [
+    "Coach",
+    "Nick, sit down. What happened?"
+   ],
+   [
+    "Nick",
+    "I fell and turned my ankle."
+   ],
+   [
+    "Coach",
+    "Can you move your toes?"
+   ],
+   [
+    "Nick",
+    "Yes, but it hurts."
+   ],
+   [
+    "Coach",
+    "Does your knee hurt too?"
+   ],
+   [
+    "Nick",
+    "No, just the ankle. And my elbow is bleeding a bit."
+   ],
+   [
+    "Coach",
+    "Let me see. That’s only a small cut."
+   ],
+   [
+    "Nick",
+    "Can I go back on the pitch?"
+   ],
+   [
+    "Coach",
+    "Certainly not. Put this ice on your foot."
+   ],
+   [
+    "Nick",
+    "It’s so cold!"
+   ],
+   [
+    "Coach",
+    "Good. Keep it there for fifteen minutes."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What did Nick hurt most?",
+    "options": [
+     "his ankle",
+     "his knee",
+     "his head"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is bleeding?",
+    "options": [
+     "his elbow",
+     "his nose",
+     "his toe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long should the ice stay on?",
+    "options": [
+     "fifteen minutes",
+     "five minutes",
+     "an hour"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "toe",
+    "one of the five parts at the end of your foot",
+    "Can you move your toes?",
+    "prst na noze"
+   ],
+   [
+    "bleed",
+    "to lose blood",
+    "My elbow is bleeding.",
+    "krvácet"
+   ],
+   [
+    "pitch",
+    "the ground for football",
+    "Back on the pitch.",
+    "hřiště"
+   ]
+  ],
+  "ask": "Say what hurts and what you did."
+ },
+ "listen-clinic-visit-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "at the doctor and in hospital"
+  ],
+  "title": "A week of coughing",
+  "description": "A patient sees a doctor.",
+  "audio": "audio/listen-clinic-visit-b1.mp3",
+  "before": "When did you last go to the doctor?",
+  "speakers": [
+   "Doctor",
+   "Adam"
+  ],
+  "lines": [
+   [
+    "Doctor",
+    "Come in. What seems to be the problem?"
+   ],
+   [
+    "Adam",
+    "I’ve had a cough for a week, and I can’t sleep."
+   ],
+   [
+    "Doctor",
+    "Any temperature?"
+   ],
+   [
+    "Adam",
+    "It was thirty-eight last night."
+   ],
+   [
+    "Doctor",
+    "Let me listen to your chest. Breathe in deeply."
+   ],
+   [
+    "Adam",
+    "Is it serious?"
+   ],
+   [
+    "Doctor",
+    "It’s a chest infection. I’ll give you a prescription."
+   ],
+   [
+    "Adam",
+    "Do I need to stay in bed?"
+   ],
+   [
+    "Doctor",
+    "Stay at home for three days and drink plenty of water."
+   ],
+   [
+    "Adam",
+    "Can I go running at the weekend?"
+   ],
+   [
+    "Doctor",
+    "Only to the kitchen."
+   ]
+  ],
+  "items": [
+   {
+    "q": "How long has Adam had the cough?",
+    "options": [
+     "a week",
+     "three days",
+     "a month"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is wrong with him?",
+    "options": [
+     "a chest infection",
+     "a broken rib",
+     "a cold in the head"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long should he stay at home?",
+    "options": [
+     "three days",
+     "a week",
+     "the weekend"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "cough",
+    "air coming out of your throat with a noise",
+    "I’ve had a cough for a week.",
+    "kašel"
+   ],
+   [
+    "prescription",
+    "a doctor’s note for medicine",
+    "I’ll give you a prescription.",
+    "recept"
+   ],
+   [
+    "plenty of",
+    "a lot of",
+    "Drink plenty of water.",
+    "hodně"
+   ]
+  ],
+  "ask": "Describe two symptoms and ask one question."
+ },
+ "listen-border-talks-c1": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "diplomatic english"
+  ],
+  "title": "Across the table",
+  "description": "Two delegates talk about a timetable.",
+  "audio": "audio/listen-border-talks-c1.mp3",
+  "before": "How do you say no without offending anybody?",
+  "speakers": [
+   "Ingrid",
+   "Marco"
+  ],
+  "lines": [
+   [
+    "Ingrid",
+    "We’ve read your proposal with great interest."
+   ],
+   [
+    "Marco",
+    "I’m delighted. May we take it that you agree?"
+   ],
+   [
+    "Ingrid",
+    "We broadly welcome it. There is just one small matter."
+   ],
+   [
+    "Marco",
+    "The timetable, I imagine."
+   ],
+   [
+    "Ingrid",
+    "We wonder whether June might be a little ambitious."
+   ],
+   [
+    "Marco",
+    "June was rather central to our thinking."
+   ],
+   [
+    "Ingrid",
+    "I fully appreciate that. Would September be out of the question?"
+   ],
+   [
+    "Marco",
+    "It would present certain difficulties."
+   ],
+   [
+    "Ingrid",
+    "Then perhaps a first stage in June, and the rest in autumn?"
+   ],
+   [
+    "Marco",
+    "I’d have to consult, but I wouldn’t rule it out."
+   ],
+   [
+    "Ingrid",
+    "That is more than we had hoped for before lunch."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What is the real problem with the proposal?",
+    "options": [
+     "the date is too early",
+     "the price is too high",
+     "the wording is rude"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Ingrid suggest in the end?",
+    "options": [
+     "two stages",
+     "a new proposal",
+     "stopping the talks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Marco react to that?",
+    "options": [
+     "He may accept it.",
+     "He refuses it.",
+     "He accepts it at once."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "broadly",
+    "in general",
+    "We broadly welcome it.",
+    "v zásadě"
+   ],
+   [
+    "consult",
+    "to ask other people before deciding",
+    "I’d have to consult.",
+    "poradit se"
+   ],
+   [
+    "rule out",
+    "to say something is impossible",
+    "I wouldn’t rule it out.",
+    "vyloučit"
+   ]
+  ],
+  "ask": "Refuse a date politely and offer another."
+ },
+ "listen-speaking-exam-c1": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "c1 speaking: linking & interaction"
+  ],
+  "title": "Two photographs",
+  "description": "Two candidates practise a speaking task.",
+  "audio": "audio/listen-speaking-exam-c1.mp3",
+  "before": "What is difficult about speaking in pairs?",
+  "speakers": [
+   "Petra",
+   "Jonas"
+  ],
+  "lines": [
+   [
+    "Petra",
+    "Shall I start? Both pictures show people under pressure."
+   ],
+   [
+    "Jonas",
+    "They do, although the kind of pressure differs."
+   ],
+   [
+    "Petra",
+    "Go on. What strikes you?"
+   ],
+   [
+    "Jonas",
+    "The surgeon can’t afford a mistake, whereas the chef can start again."
+   ],
+   [
+    "Petra",
+    "I see it slightly differently. A full restaurant won’t wait."
+   ],
+   [
+    "Jonas",
+    "Fair point. Having said that, nobody’s life depends on a soup."
+   ],
+   [
+    "Petra",
+    "True. So which looks more stressful to you?"
+   ],
+   [
+    "Jonas",
+    "On balance, the operating theatre. Would you go along with that?"
+   ],
+   [
+    "Petra",
+    "Up to a point. It also depends on experience."
+   ],
+   [
+    "Jonas",
+    "Meaning a tired beginner anywhere suffers most?"
+   ],
+   [
+    "Petra",
+    "Exactly. Shall we settle on that?"
+   ]
+  ],
+  "items": [
+   {
+    "q": "What do the pictures have in common?",
+    "options": [
+     "people under pressure",
+     "people on holiday",
+     "people in a restaurant"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which job does Petra find more stressful?",
+    "options": [
+     "the surgeon’s",
+     "the chef’s",
+     "the waiter’s"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What else does it depend on, says Jonas?",
+    "options": [
+     "experience",
+     "money",
+     "age of the building"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "whereas",
+    "but, when you compare two things",
+    "Whereas the chef can start again.",
+    "zatímco"
+   ],
+   [
+    "on balance",
+    "after thinking about both sides",
+    "On balance, the theatre.",
+    "po zvážení"
+   ],
+   [
+    "operating theatre",
+    "a room for operations",
+    "The operating theatre.",
+    "operační sál"
+   ]
+  ],
+  "ask": "Compare two jobs and ask your partner’s view."
+ },
+ "listen-empty-house-b2": {
+  "type": "listen",
+  "level": "B2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "must be, might be, can't be"
+  ],
+  "title": "Somebody is in",
+  "description": "Two neighbours watch a house.",
+  "audio": "audio/listen-empty-house-b2.mp3",
+  "before": "Have you ever been sure and then found you were wrong?",
+  "speakers": [
+   "Vera",
+   "Adam"
+  ],
+  "lines": [
+   [
+    "Vera",
+    "There’s a light on at number six."
+   ],
+   [
+    "Adam",
+    "It can’t be the Novaks. They’re in Italy until Sunday."
+   ],
+   [
+    "Vera",
+    "Then it might be their daughter."
+   ],
+   [
+    "Adam",
+    "She moved to Ostrava, so she can’t have a key."
+   ],
+   [
+    "Vera",
+    "She must have one. She watered the plants last summer."
+   ],
+   [
+    "Adam",
+    "Could it be a burglar?"
+   ],
+   [
+    "Vera",
+    "A burglar who switches on every light and plays the radio?"
+   ],
+   [
+    "Adam",
+    "Fair enough. They may have come home early."
+   ],
+   [
+    "Vera",
+    "Look, someone is waving."
+   ],
+   [
+    "Adam",
+    "It must be Mrs Novak. And she looks sunburnt."
+   ],
+   [
+    "Vera",
+    "So much for a week in Italy."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Where did the neighbours think the Novaks were?",
+    "options": [
+     "in Italy",
+     "in Ostrava",
+     "at work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Vera think the daughter has a key?",
+    "options": [
+     "she watered the plants",
+     "she lives there",
+     "she told them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is in the house?",
+    "options": [
+     "Mrs Novak",
+     "a burglar",
+     "the daughter"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "burglar",
+    "a person who breaks into houses",
+    "Could it be a burglar?",
+    "zloděj"
+   ],
+   [
+    "wave",
+    "to move your hand to say hello",
+    "Someone is waving.",
+    "mávat"
+   ],
+   [
+    "sunburnt",
+    "with red skin from the sun",
+    "She looks sunburnt.",
+    "spálený od slunce"
+   ]
+  ],
+  "ask": "Guess who is at the door: must, might, can’t."
+ },
+ "listen-interview-advice-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "should, ought to, had better"
+  ],
+  "title": "Before the interview",
+  "description": "A man asks his sister for advice.",
+  "audio": "audio/listen-interview-advice-b1.mp3",
+  "before": "What advice would you give before an interview?",
+  "speakers": [
+   "Nela",
+   "Filip"
+  ],
+  "lines": [
+   [
+    "Nela",
+    "You look nervous. When is the interview?"
+   ],
+   [
+    "Filip",
+    "In two hours. Should I wear a tie?"
+   ],
+   [
+    "Nela",
+    "It’s a game studio. You shouldn’t overdo it."
+   ],
+   [
+    "Filip",
+    "So a clean T-shirt?"
+   ],
+   [
+    "Nela",
+    "A shirt. And you ought to read about their games."
+   ],
+   [
+    "Filip",
+    "I should have done that yesterday."
+   ],
+   [
+    "Nela",
+    "You’d better do it on the tram, then."
+   ],
+   [
+    "Filip",
+    "What if they ask about my weaknesses?"
+   ],
+   [
+    "Nela",
+    "Be honest, but you’d better not say you oversleep."
+   ],
+   [
+    "Filip",
+    "I was supposed to set an alarm, actually."
+   ],
+   [
+    "Nela",
+    "You should set three."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What should Filip wear?",
+    "options": [
+     "a shirt",
+     "a tie and a suit",
+     "a dirty T-shirt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When will he read about the games?",
+    "options": [
+     "on the tram",
+     "yesterday",
+     "after the interview"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What had he better not say?",
+    "options": [
+     "that he oversleeps",
+     "that he likes games",
+     "that he is nervous"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "nervous",
+    "worried before something",
+    "You look nervous.",
+    "nervózní"
+   ],
+   [
+    "overdo",
+    "to do too much of something",
+    "You shouldn’t overdo it.",
+    "přehánět"
+   ],
+   [
+    "weakness",
+    "something you are not good at",
+    "Your weaknesses.",
+    "slabina"
+   ]
+  ],
+  "ask": "Give a friend three pieces of advice."
+ },
+ "listen-island-year-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "would"
+  ],
+  "title": "A year on an island",
+  "description": "Two friends imagine a different life.",
+  "audio": "audio/listen-island-year-b1.mp3",
+  "before": "Where would you live for a year?",
+  "speakers": [
+   "Eva",
+   "Jan"
+  ],
+  "lines": [
+   [
+    "Eva",
+    "Would you live on a small island for a year?"
+   ],
+   [
+    "Jan",
+    "I’d love to, if there were a doctor."
+   ],
+   [
+    "Eva",
+    "What would you miss?"
+   ],
+   [
+    "Jan",
+    "Shops. When I was little, my gran would send me for fresh rolls every morning."
+   ],
+   [
+    "Eva",
+    "You would have to bake your own."
+   ],
+   [
+    "Jan",
+    "I wouldn’t mind that. And you?"
+   ],
+   [
+    "Eva",
+    "I’d take a hundred books and no phone."
+   ],
+   [
+    "Jan",
+    "You wouldn’t last a week without your phone."
+   ],
+   [
+    "Eva",
+    "Would you like to bet?"
+   ],
+   [
+    "Jan",
+    "I would, actually. A dinner."
+   ],
+   [
+    "Eva",
+    "Fine. I’d start by switching it off now."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What does Jan need on the island?",
+    "options": [
+     "a doctor",
+     "a shop",
+     "a phone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Jan do as a child?",
+    "options": [
+     "fetched rolls for gran",
+     "baked bread",
+     "lived on an island"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do they bet?",
+    "options": [
+     "a dinner",
+     "a book",
+     "a phone"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "gran",
+    "grandmother",
+    "My gran would send me.",
+    "babička"
+   ],
+   [
+    "roll",
+    "a small round bread",
+    "Fresh rolls.",
+    "rohlík, houska"
+   ],
+   [
+    "bet",
+    "to risk something on who is right",
+    "Would you like to bet?",
+    "vsadit se"
+   ]
+  ],
+  "ask": "Say what you would take to an island and why."
+ },
+ "listen-borrow-tent-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "unless, as long as, in case"
+  ],
+  "title": "Can I borrow your tent?",
+  "description": "A young woman asks her brother.",
+  "audio": "audio/listen-borrow-tent-b1.mp3",
+  "before": "Do you like lending your things?",
+  "speakers": [
+   "Ola",
+   "Tom"
+  ],
+  "lines": [
+   [
+    "Ola",
+    "Can I borrow your tent this weekend?"
+   ],
+   [
+    "Tom",
+    "As long as you bring it back dry."
+   ],
+   [
+    "Ola",
+    "What if it rains?"
+   ],
+   [
+    "Tom",
+    "Then dry it at home, unless you want it to smell."
+   ],
+   [
+    "Ola",
+    "Fine. Is everything in the bag?"
+   ],
+   [
+    "Tom",
+    "I think so. Count the pegs in case one is missing."
+   ],
+   [
+    "Ola",
+    "Nine. Is that enough?"
+   ],
+   [
+    "Tom",
+    "Unless it’s very windy, yes."
+   ],
+   [
+    "Ola",
+    "The forecast says storms."
+   ],
+   [
+    "Tom",
+    "Then take my spare pegs, just in case."
+   ],
+   [
+    "Ola",
+    "And if I lose them?"
+   ],
+   [
+    "Tom",
+    "You can keep the tent, as long as you buy me a new one."
+   ]
+  ],
+  "items": [
+   {
+    "q": "When may Ola borrow the tent?",
+    "options": [
+     "if she brings it back dry",
+     "if she pays",
+     "if Tom goes too"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many pegs are in the bag?",
+    "options": [
+     "nine",
+     "ten",
+     "none"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What weather is forecast?",
+    "options": [
+     "storms",
+     "sunshine",
+     "snow"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "tent",
+    "a cloth house for camping",
+    "Can I borrow your tent?",
+    "stan"
+   ],
+   [
+    "peg",
+    "a small stick that holds a tent",
+    "Count the pegs.",
+    "kolík"
+   ],
+   [
+    "spare",
+    "extra, for when you need it",
+    "My spare pegs.",
+    "náhradní"
+   ]
+  ],
+  "ask": "Lend something and give one condition."
+ },
+ "listen-picnic-list-a2": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "countable and uncountable"
+  ],
+  "title": "Picnic shopping",
+  "description": "Two friends plan a picnic.",
+  "audio": "audio/listen-picnic-list-a2.mp3",
+  "before": "What do you take to a picnic?",
+  "speakers": [
+   "Ola",
+   "Petr"
+  ],
+  "lines": [
+   [
+    "Ola",
+    "What have we got for the picnic?"
+   ],
+   [
+    "Petr",
+    "Some bread and a few apples."
+   ],
+   [
+    "Ola",
+    "How much cheese is there?"
+   ],
+   [
+    "Petr",
+    "Only a little. We need more."
+   ],
+   [
+    "Ola",
+    "Shall I get a bottle of juice?"
+   ],
+   [
+    "Petr",
+    "Get two bottles. It’s hot."
+   ],
+   [
+    "Ola",
+    "Any eggs?"
+   ],
+   [
+    "Petr",
+    "Six eggs, but they aren’t cooked."
+   ],
+   [
+    "Ola",
+    "What about furniture? Have we got chairs?"
+   ],
+   [
+    "Petr",
+    "No chairs. Just a blanket."
+   ],
+   [
+    "Ola",
+    "And how many forks?"
+   ],
+   [
+    "Petr",
+    "None. We’ll eat with our fingers."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What do they need more of?",
+    "options": [
+     "cheese",
+     "bread",
+     "apples"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many bottles of juice?",
+    "options": [
+     "two",
+     "one",
+     "six"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many forks have they got?",
+    "options": [
+     "none",
+     "two",
+     "a few"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "blanket",
+    "a warm cloth to sit or sleep on",
+    "Just a blanket.",
+    "deka"
+   ],
+   [
+    "a little",
+    "a small amount",
+    "Only a little.",
+    "trochu"
+   ],
+   [
+    "fork",
+    "a tool for eating",
+    "How many forks?",
+    "vidlička"
+   ]
+  ],
+  "ask": "Say what is in your fridge: a, some, much, many."
+ },
+ "listen-two-cafes-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "both, either, neither"
+  ],
+  "title": "Which café?",
+  "description": "Two colleagues choose a place for lunch.",
+  "audio": "audio/listen-two-cafes-b1.mp3",
+  "before": "How do you choose where to eat?",
+  "speakers": [
+   "Hana",
+   "Karel"
+  ],
+  "lines": [
+   [
+    "Hana",
+    "There are two cafés near here. The Mill and the Garden."
+   ],
+   [
+    "Karel",
+    "I’ve been to both of them."
+   ],
+   [
+    "Hana",
+    "Which is better?"
+   ],
+   [
+    "Karel",
+    "Either is fine for coffee."
+   ],
+   [
+    "Hana",
+    "And for lunch?"
+   ],
+   [
+    "Karel",
+    "Neither of them does a big meal."
+   ],
+   [
+    "Hana",
+    "Do both have tables outside?"
+   ],
+   [
+    "Karel",
+    "Only the Garden. The Mill has neither a terrace nor a window seat."
+   ],
+   [
+    "Hana",
+    "Does either of them take cards?"
+   ],
+   [
+    "Karel",
+    "Both do."
+   ],
+   [
+    "Hana",
+    "Then let’s take neither the Mill nor your advice, and try the pizza van."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Which café has tables outside?",
+    "options": [
+     "the Garden",
+     "the Mill",
+     "both"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is true about lunch?",
+    "options": [
+     "neither café serves a big meal",
+     "both serve big meals",
+     "only the Mill does"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where do they go in the end?",
+    "options": [
+     "to a pizza van",
+     "to the Mill",
+     "to the Garden"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "terrace",
+    "a flat place outside to sit",
+    "The Mill has no terrace.",
+    "terasa"
+   ],
+   [
+    "meal",
+    "food you eat at one time",
+    "A big meal.",
+    "jídlo"
+   ],
+   [
+    "van",
+    "a small lorry",
+    "The pizza van.",
+    "dodávka"
+   ]
+  ],
+  "ask": "Compare two places with both and neither."
+ },
+ "listen-lost-meeting-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "in, on, by: fixed phrases"
+  ],
+  "title": "By mistake",
+  "description": "A man explains why he missed a meeting.",
+  "audio": "audio/listen-lost-meeting-b1.mp3",
+  "before": "Have you ever sent a message to the wrong person?",
+  "speakers": [
+   "Hana",
+   "Karel"
+  ],
+  "lines": [
+   [
+    "Hana",
+    "Karel, the meeting was at nine. Where were you?"
+   ],
+   [
+    "Karel",
+    "On the wrong side of town. I came by bus instead of by train."
+   ],
+   [
+    "Hana",
+    "By mistake?"
+   ],
+   [
+    "Karel",
+    "Not on purpose! I was in a hurry and got on the first one."
+   ],
+   [
+    "Hana",
+    "Why didn’t you let us know by phone?"
+   ],
+   [
+    "Karel",
+    "My phone was out of battery."
+   ],
+   [
+    "Hana",
+    "The boss was in a bad mood."
+   ],
+   [
+    "Karel",
+    "Is she on holiday next week, by any chance?"
+   ],
+   [
+    "Hana",
+    "No. But in fact you’re in luck."
+   ],
+   [
+    "Karel",
+    "How?"
+   ],
+   [
+    "Hana",
+    "The meeting was moved. It starts in half an hour."
+   ]
+  ],
+  "items": [
+   {
+    "q": "How did Karel travel?",
+    "options": [
+     "by bus",
+     "by train",
+     "on foot"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why didn’t he phone?",
+    "options": [
+     "his battery was empty",
+     "he forgot",
+     "the boss was busy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the good news?",
+    "options": [
+     "the meeting starts later",
+     "the boss is on holiday",
+     "he is on time for the bus"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "on purpose",
+    "because you wanted to",
+    "Not on purpose!",
+    "schválně"
+   ],
+   [
+    "mood",
+    "how you feel",
+    "In a bad mood.",
+    "nálada"
+   ],
+   [
+    "by any chance",
+    "a polite way to ask if maybe",
+    "By any chance?",
+    "náhodou"
+   ]
+  ],
+  "ask": "Tell a story with by mistake, in a hurry, on time."
+ },
  "b1x-l3-club": {
   "type": "listen",
   "level": "B1",
