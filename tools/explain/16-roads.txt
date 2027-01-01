@@ -3981,6 +3981,84 @@ listen-chef-b1|2|You hear: “Sympathetic is when you’re sad and somebody unde
 listen-chef-b1|3|You hear: “In the end, yes, she did!”|Uslyšíš, že nakonec ano.
 listen-chef-b1|4|You hear: “She checks your work.”|Uslyšíš, že kontroluje jeho práci.
 listen-chef-b1|5|He asked for bread without preservatives, and Beth says: “That one was perfect.”|Chtěl chleba bez konzervantů a Beth řekne „That one was perfect“.
+listen-new-flatmate-a2|0|You hear: “I’ve only got two bags.”|Uslyšíš „two bags“.
+listen-new-flatmate-a2|1|You hear: “I work in a bakery”|Uslyšíš „in a bakery“.
+listen-new-flatmate-a2|2|You hear: “I’ve got a bike.” and “I’ve got a small dog.”|Uslyšíš „a bike“ a „a small dog“.
+listen-old-photo-b1|0|You hear: “She was working as a waitress”|Uslyšíš „as a waitress“.
+listen-old-photo-b1|1|You hear: “It’s like a cake.”|Uslyšíš „like a cake“.
+listen-old-photo-b1|2|You hear: “Then she worked as a driver, like her father.”|Uslyšíš „as a driver“.
+listen-lost-walkers-b2|0|You hear: “They’d been walking for nine hours.”|Uslyšíš „for nine hours“.
+listen-lost-walkers-b2|1|You hear: “A farmer called us.”|Uslyšíš „A farmer called us“.
+listen-lost-walkers-b2|2|You hear: “One had hurt his knee.”|Uslyšíš „his knee“.
+listen-house-viewing-b1|0|You hear: “The kitchen is pretty big.”|Uslyšíš „pretty big“.
+listen-house-viewing-b1|1|He says the garden is “rather lovely. I didn’t expect that.”|Zahrada je „rather lovely. I didn’t expect that.“
+listen-house-viewing-b1|2|You hear: “Shall we see it again on Saturday?”|Uslyšíš „see it again“.
+listen-errands-b1|0|You hear: “to send this parcel”|Uslyšíš „to send this parcel“.
+listen-errands-b1|1|You hear: “to the baker’s for bread”|Uslyšíš „for bread“.
+listen-errands-b1|2|You hear: “a new machine for washing windows”|Uslyšíš „for washing windows“.
+listen-saturday-plans-b1|0|You hear: “I prefer small places to big crowds.”|Uslyšíš „small places to big crowds“.
+listen-saturday-plans-b1|1|You hear: “My bike is broken.”|Uslyšíš „My bike is broken“.
+listen-saturday-plans-b1|2|You hear: “I’d rather you brought the dessert.”|Uslyšíš „the dessert“.
+listen-event-plan-c1|0|You hear: “In the sports hall.”|Uslyšíš „In the sports hall“.
+listen-event-plan-c1|1|You hear: “I would have chosen another one.”|Uslyšíš, že by vybral jinou.
+listen-event-plan-c1|2|You hear: “otherwise we don’t pay the full price”|Uslyšíš „we don’t pay the full price“.
+listen-four-day-week-c1|0|You hear: “it was in summer, whereas our busiest time is December”|Uslyšíš, že zkouška byla v létě.
+listen-four-day-week-c1|1|You hear: “nobody answered on Friday”|Uslyšíš „nobody answered on Friday“.
+listen-four-day-week-c1|2|You hear: “Another three months, then we decide.”|Uslyšíš „Another three months“.
+listen-what-if-b2|0|You hear: “I’d be rich by now”|Uslyšíš „I’d be rich by now“.
+listen-what-if-b2|1|You hear: “She sold me my first tomato plants.”|Uslyšíš „tomato plants“.
+listen-what-if-b2|2|You hear: “If I liked arguing, I would have finished it.”|Uslyšíš, že se nerada hádá.
+listen-essay-feedback-c1|0|You hear: “The second paragraph is another matter.”|Uslyšíš „The second paragraph“.
+listen-essay-feedback-c1|1|You hear: “That people should drive less.”|Uslyšíš „drive less“.
+listen-essay-feedback-c1|2|You hear: “The explanation of the cost is missing.”|Uslyšíš „explanation of the cost“.
+listen-museum-guide-b2|0|You hear: “the house belonged to a family of clockmakers”|Uslyšíš „a family of clockmakers“.
+listen-museum-guide-b2|1|You hear: “Not knowing how to repair it”|Uslyšíš „Not knowing how“.
+listen-museum-guide-b2|2|You hear: “A present from a customer unable to pay his bill.”|Uslyšíš „unable to pay his bill“.
+listen-school-board-c1|0|You hear: “every phone be left at the door”|Uslyšíš „left at the door“.
+listen-school-board-c1|1|You hear: “Mr Novak denied using his in class”|Uslyšíš „denied using“.
+listen-school-board-c1|2|You hear: “on her desk on Monday”|Uslyšíš „on Monday“.
+listen-two-englishes-a2|0|You hear: “The lift is broken”|Uslyšíš „The lift is broken“.
+listen-two-englishes-a2|1|You hear: “Here pants are underwear!”|Uslyšíš „pants are underwear“.
+listen-two-englishes-a2|2|You hear: “I’ve only got tea.”|Uslyšíš „only got tea“.
+listen-family-album-a1|0|You hear: “That is your grandma.”|Uslyšíš „your grandma“.
+listen-family-album-a1|1|You hear: “No, that is your mum.”|Uslyšíš „that is your mum“.
+listen-family-album-a1|2|You hear: “Who is the boy with the dog?”|Uslyšíš „the boy with the dog“.
+listen-pancake-night-a2|0|You hear: “Let’s make pancakes.”|Uslyšíš „make pancakes“.
+listen-pancake-night-a2|1|You hear: “About a minute on each side.”|Uslyšíš „a minute on each side“.
+listen-pancake-night-a2|2|You hear: “It’s on the ceiling.”|Uslyšíš „on the ceiling“.
+listen-football-ankle-a2|0|You hear: “I fell and turned my ankle.”|Uslyšíš „turned my ankle“.
+listen-football-ankle-a2|1|You hear: “my elbow is bleeding a bit”|Uslyšíš „my elbow is bleeding“.
+listen-football-ankle-a2|2|You hear: “Keep it there for fifteen minutes.”|Uslyšíš „fifteen minutes“.
+listen-clinic-visit-b1|0|You hear: “I’ve had a cough for a week”|Uslyšíš „for a week“.
+listen-clinic-visit-b1|1|You hear: “It’s a chest infection.”|Uslyšíš „a chest infection“.
+listen-clinic-visit-b1|2|You hear: “Stay at home for three days”|Uslyšíš „for three days“.
+listen-border-talks-c1|0|You hear: “We wonder whether June might be a little ambitious.”|Uslyšíš, že červen je „a little ambitious“.
+listen-border-talks-c1|1|You hear: “Then perhaps a first stage in June, and the rest in autumn?”|Uslyšíš „a first stage in June“.
+listen-border-talks-c1|2|You hear: “I wouldn’t rule it out.”|Uslyšíš „I wouldn’t rule it out“.
+listen-speaking-exam-c1|0|You hear: “Both pictures show people under pressure.”|Uslyšíš „under pressure“.
+listen-speaking-exam-c1|1|You hear: “On balance, the operating theatre.”|Uslyšíš „the operating theatre“.
+listen-speaking-exam-c1|2|You hear: “It also depends on experience.”|Uslyšíš „depends on experience“.
+listen-empty-house-b2|0|You hear: “They’re in Italy until Sunday.”|Uslyšíš „in Italy“.
+listen-empty-house-b2|1|You hear: “She watered the plants last summer.”|Uslyšíš „watered the plants“.
+listen-empty-house-b2|2|You hear: “It must be Mrs Novak.”|Uslyšíš „It must be Mrs Novak“.
+listen-interview-advice-b1|0|You hear: “A shirt.”|Nela říká „A shirt“.
+listen-interview-advice-b1|1|You hear: “You’d better do it on the tram, then.”|Uslyšíš „on the tram“.
+listen-interview-advice-b1|2|You hear: “you’d better not say you oversleep”|Uslyšíš „not say you oversleep“.
+listen-island-year-b1|0|You hear: “I’d love to, if there were a doctor.”|Uslyšíš „a doctor“.
+listen-island-year-b1|1|You hear: “my gran would send me for fresh rolls”|Uslyšíš „send me for fresh rolls“.
+listen-island-year-b1|2|You hear: “I would, actually. A dinner.”|Uslyšíš „A dinner“.
+listen-borrow-tent-b1|0|You hear: “As long as you bring it back dry.”|Uslyšíš „bring it back dry“.
+listen-borrow-tent-b1|1|You hear: “Nine. Is that enough?”|Uslyšíš „Nine“.
+listen-borrow-tent-b1|2|You hear: “The forecast says storms.”|Uslyšíš „storms“.
+listen-picnic-list-a2|0|You hear: “Only a little. We need more.”|Na otázku „How much cheese“ zazní „Only a little“.
+listen-picnic-list-a2|1|You hear: “Get two bottles.”|Uslyšíš „two bottles“.
+listen-picnic-list-a2|2|You hear: “None. We’ll eat with our fingers.”|Uslyšíš „None“.
+listen-two-cafes-b1|0|You hear: “Only the Garden.”|Uslyšíš „Only the Garden“.
+listen-two-cafes-b1|1|You hear: “Neither of them does a big meal.”|Uslyšíš „Neither of them“.
+listen-two-cafes-b1|2|You hear: “try the pizza van”|Uslyšíš „the pizza van“.
+listen-lost-meeting-b1|0|You hear: “I came by bus instead of by train.”|Uslyšíš „by bus“.
+listen-lost-meeting-b1|1|You hear: “My phone was out of battery.”|Uslyšíš „out of battery“.
+listen-lost-meeting-b1|2|You hear: “The meeting was moved.”|Uslyšíš „was moved“.
 b1x-l3-club|0|Six was at the start. “Now we have nearly forty”.|Šest jich bylo na začátku.
 b1x-l3-club|1|Tuesdays was the old day. “We meet on Thursdays”.|Úterý bylo dřív.
 b1x-l3-club|2|“We lend them to you”: the shoes.|Boty ti půjčí.
