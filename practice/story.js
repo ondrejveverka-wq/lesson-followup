@@ -53,7 +53,7 @@
     const X = !!ex.exam; /* exam reading task: whole text on one page, questions under it, fixed option order, no opinion */
     const czOK = !/^(C1|C2)/.test(ex.level || '');
     const unknown = new Map(); /* headword -> { head, def, ex, cz, gaveUp, ks: Set of tapped forms } */
-    const markAll = () => { const on = new Set(); unknown.forEach((u) => u.ks.forEach((k) => on.add(k))); text.querySelectorAll('.sw').forEach((s) => s.classList.toggle('unk', on.has(s.dataset.k))); };
+    const markAll = () => { const on = new Set(); unknown.forEach((u) => u.ks.forEach((k) => on.add(k))); card.querySelectorAll('.sw').forEach((s) => s.classList.toggle('unk', on.has(s.dataset.k))); };
     let page = 0, phase = 'read';
     const card = el('div', 'card story');
     stage.append(card);
@@ -195,15 +195,18 @@
         fill(span, d, false); place(span);
       });
     };
-    text.addEventListener('click', (e) => { const s = e.target.closest('.sw'); if (s) { e.stopPropagation(); open(s); } });
-    text.addEventListener('keydown', (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('sw')) { e.preventDefault(); open(e.target); } });
+    const tapOn = (box) => { box.addEventListener('click', (e) => { const s = e.target.closest('.sw'); if (s) { e.stopPropagation(); open(s); } });
+    box.addEventListener('keydown', (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('sw')) { e.preventDefault(); open(e.target); } }); };
+    tapOn(text);
 
     /* paragraph -> clickable words. [two words] = one phrase. */
     const RX = /\[([^\]]+)\]|(\p{L}+(?:[’'\-]\p{L}+)*)/gu;
     const renderPage = () => {
       text.innerHTML = '';
-      (pages[page] || []).forEach((para) => {
-        const p = el('p', '');
+      (pages[page] || []).forEach((para0) => {
+        /* 1 Jan 2027: "title || text" = a small heading over the paragraph (notices, offers, short texts of an exam) */
+        const cutAt = para0.indexOf(' || '), para = cutAt < 0 ? para0 : para0.slice(cutAt + 4);
+        const p = el('p', ''); if (cutAt > 0) p.append(el('b', 'sphead', para0.slice(0, cutAt)));
         let last = 0, m;
         RX.lastIndex = 0;
         while ((m = RX.exec(para))) {
@@ -246,7 +249,7 @@
       const sec = el('section', 'sqb');
       sec.append(el('h3', 'sqh', title));
       if (intro) sec.append(el('p', 'meta', intro));
-      const ol = el('ol', 'lqs');
+      const ol = el('ol', items.every((it) => /^\d+[.)]\s/.test(it.q)) ? 'lqs nonum' : 'lqs');
       const picks = [];
       items.forEach((it, n) => {
         const li = el('li', 'lq');
@@ -424,6 +427,9 @@
     renderPage();
     paintList();
     if (X) { qWrap.hidden = false; op.before(ubox); }
+    if (X && ex.split) { /* several short texts: every question right under its own text, so nobody scrolls up and down */
+      const ol = blocks[0].ol; [...text.children].forEach((p, i) => { const li = ol.children[i]; if (li) { const d = el('div', 'stext szone'); d.append(p); li.prepend(d); } }); tapOn(ol); text.remove();
+    }
   }
   RUNNERS.story = runStory;
 })();

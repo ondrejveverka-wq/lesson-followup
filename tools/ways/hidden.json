@@ -208,5 +208,2442 @@
     "Who je ten, kdo telefon zvedá, proto bez does a sloveso má -s."
    ]
   ]
+ },
+ "hid-mat-test-9": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Our test, Part 9: a night in a shop",
+   "description": "The sentences go in text order. Choose the word that fits each gap.",
+   "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+   "shuffle": false,
+   "items": [
+    {
+     "q": "Two students spent last Friday night in a furniture shop ___ mistake.",
+     "options": [
+      "by",
+      "for",
+      "with"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "They ___ on a sofa on the third floor when they both fell asleep.",
+     "options": [
+      "were sitting",
+      "have sat",
+      "sit"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When they woke up, it was dark and there ___ nobody around.",
+     "options": [
+      "was",
+      "were",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "They tried ___ the front door, but it was locked.",
+     "options": [
+      "to open",
+      "open",
+      "opened"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "They wanted to call somebody, but ___ of their phones worked.",
+     "options": [
+      "neither",
+      "both",
+      "any"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In the end they decided to stay, ___ was the only sensible thing to do.",
+     "options": [
+      "which",
+      "that",
+      "what"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "They cooked some soup in the staff kitchen and ___ the beds for the night.",
+     "options": [
+      "made",
+      "did",
+      "took"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "“It was ___ than my bed at home,” one of them said later.",
+     "options": [
+      "more comfortable",
+      "most comfortable",
+      "as comfortable"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "They ___ by a shop assistant at half past seven in the morning.",
+     "options": [
+      "were found",
+      "found",
+      "have found"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "If she had called the police, the story ___ have had a different end.",
+     "options": [
+      "might",
+      "can",
+      "will"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Two students spent last Friday night in a furniture shop ___ mistake.": "Dva studenti strávili minulý pátek noc v obchodě s nábytkem, omylem.",
+   "They ___ on a sofa on the third floor when they both fell asleep.": "Seděli na pohovce ve třetím patře, když oba usnuli.",
+   "When they woke up, it was dark and there ___ nobody around.": "Když se probudili, byla tma a nikdo tam nebyl.",
+   "They tried ___ the front door, but it was locked.": "Zkusili otevřít hlavní dveře, ale bylo zamčeno.",
+   "They wanted to call somebody, but ___ of their phones worked.": "Chtěli někomu zavolat, ale ani jeden z telefonů nefungoval.",
+   "In the end they decided to stay, ___ was the only sensible thing to do.": "Nakonec se rozhodli zůstat, což byla jediná rozumná věc.",
+   "They cooked some soup in the staff kitchen and ___ the beds for the night.": "V kuchyňce pro zaměstnance uvařili polévku a ustlali si na noc.",
+   "“It was ___ than my bed at home,” one of them said later.": "„Bylo to pohodlnější než moje postel doma,“ řekl později jeden z nich.",
+   "They ___ by a shop assistant at half past seven in the morning.": "V půl osmé ráno je našla prodavačka.",
+   "If she had called the police, the story ___ have had a different end.": "Kdyby zavolala policii, mohl mít příběh jiný konec."
+  },
+  "why": [
+   [
+    0,
+    "“by mistake” is a fixed phrase.",
+    "„by mistake“ = omylem."
+   ],
+   [
+    1,
+    "A longer action was going on when they fell asleep: past continuous.",
+    "Delší děj v pozadí: průběhový minulý čas."
+   ],
+   [
+    2,
+    "“Nobody” is singular, and the story is in the past.",
+    "„Nobody“ je jednotné číslo a příběh je v minulosti."
+   ],
+   [
+    3,
+    "“try to do something” = make an effort.",
+    "„try to do“ = pokusit se něco udělat."
+   ],
+   [
+    4,
+    "Two phones, and not one of them worked: “neither of”.",
+    "Dva telefony a ani jeden nefungoval: „neither of“."
+   ],
+   [
+    5,
+    "After a comma “which” can mean the whole idea before it.",
+    "„which“ po čárce = což."
+   ],
+   [
+    6,
+    "The phrase is “make the bed”.",
+    "Říká se „make the bed“."
+   ],
+   [
+    7,
+    "“than” needs the comparative.",
+    "Před „than“ patří 2. stupeň."
+   ],
+   [
+    8,
+    "The assistant found them: passive in the past.",
+    "Našla je prodavačka: trpný rod v minulém čase."
+   ],
+   [
+    9,
+    "“If she had called …” → “might have” + past participle.",
+    "Po „If she had called“ patří „might have“ + příčestí."
+   ]
+  ]
+ },
+ "hid-mat-test-10": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Our test, Part 10: the wrong suitcase",
+   "description": "The sentences go in text order. Write one word in each gap.",
+   "instructions": "The sentences go in text order. Write one word in each gap.",
+   "shuffle": false,
+   "items": [
+    {
+     "text": "Five years ago Mr Novotny flew to Rome ___ visit his sister.",
+     "answer": [
+      "to"
+     ]
+    },
+    {
+     "text": "At the airport he took a black suitcase that looked exactly ___ his.",
+     "answer": [
+      "like"
+     ]
+    },
+    {
+     "text": "When he opened it at the hotel, it was full ___ children’s toys.",
+     "answer": [
+      "of"
+     ]
+    },
+    {
+     "text": "He called the airport. They knew about a woman ___ suitcase was missing too.",
+     "answer": [
+      "whose"
+     ]
+    },
+    {
+     "text": "The two of them met in a café, and they ___ been married since last May.",
+     "answer": [
+      "have"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "Five years ago Mr Novotny flew to Rome ___ visit his sister.": "Před pěti lety letěl pan Novotný do Říma navštívit sestru.",
+   "At the airport he took a black suitcase that looked exactly ___ his.": "Na letišti si vzal černý kufr, který vypadal přesně jako jeho.",
+   "When he opened it at the hotel, it was full ___ children’s toys.": "Když ho v hotelu otevřel, byl plný hraček.",
+   "He called the airport. They knew about a woman ___ suitcase was missing too.": "Zavolal na letiště. Věděli tam o ženě, které taky chyběl kufr.",
+   "The two of them met in a café, and they ___ been married since last May.": "Ti dva se sešli v kavárně a od loňského května jsou manželé."
+  },
+  "why": [
+   [
+    0,
+    "“to” + verb tells us why he flew there.",
+    "„to“ + sloveso říká, proč tam letěl."
+   ],
+   [
+    1,
+    "“look like” = have the same appearance.",
+    "„look like“ = vypadat jako."
+   ],
+   [
+    2,
+    "“full of”.",
+    "„full of“ = plný čeho."
+   ],
+   [
+    3,
+    "The suitcase belongs to the woman: “whose”.",
+    "Kufr patří té ženě: „whose“."
+   ],
+   [
+    4,
+    "“since” with something that is still true: “have been”.",
+    "„since“ a pořád to platí: „have been“."
+   ]
+  ]
+ },
+ "hid-mat-check-9": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "First check, Part 9: choose the word",
+   "description": "Choose the word that fits each gap.",
+   "instructions": "Choose the word that fits each gap.",
+   "items": [
+    {
+     "q": "Jana and I ___ each other since we were six years old.",
+     "options": [
+      "have known",
+      "know",
+      "knew"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "My brother is really good ___ drawing animals.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Jana and I ___ each other since we were six years old.": "S Janou se známe od šesti let.",
+   "My brother is really good ___ drawing animals.": "Bráchovi jde moc dobře kreslení zvířat."
+  },
+  "why": [
+   [
+    0,
+    "“since” with something that is still true: present perfect.",
+    "„since“ a pořád to platí: předpřítomný čas."
+   ],
+   [
+    1,
+    "“good at” + -ing.",
+    "„good at“ + -ing."
+   ]
+  ]
+ },
+ "hid-mat-check-10": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "First check, Part 10: write one word",
+   "description": "Write one word in each gap.",
+   "instructions": "Write one word in each gap.",
+   "items": [
+    {
+     "text": "We stayed at home because ___ the bad weather.",
+     "answer": [
+      "of"
+     ]
+    },
+    {
+     "text": "Do you know the woman ___ is standing at the door?",
+     "answer": [
+      "who",
+      "that"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "We stayed at home because ___ the bad weather.": "Zůstali jsme doma kvůli špatnému počasí.",
+   "Do you know the woman ___ is standing at the door?": "Znáš tu paní, co stojí u dveří?"
+  },
+  "why": [
+   [
+    0,
+    "Before a noun: “because of”.",
+    "Před podstatným jménem „because of“."
+   ],
+   [
+    1,
+    "A relative pronoun for a person.",
+    "Vztažné zájmeno pro osobu."
+   ]
+  ]
+ },
+ "hid-les-mat-5-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 5: an easy one",
+   "description": "Read the text and choose the answer.",
+   "instructions": "Read the text and choose the answer.",
+   "items": [
+    {
+     "q": "“Lost: a grey cat with one white ear. She isn’t afraid of people, but please don’t try to catch her. Just call me and tell me where you saw her. Lenka, 602 555 019.” What should you do if you see the cat?",
+     "options": [
+      "phone Lenka",
+      "catch the cat",
+      "give the cat some food",
+      "take the cat to Lenka"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "“Lost: a grey cat with one white ear. She isn’t afraid of people, but please don’t try to catch her. Just call me and tell me where you saw her. Lenka, 602 555 019.” What should you do if you see the cat?": "„Ztratila se šedá kočka s jedním bílým uchem. Lidí se nebojí, ale prosím nechytejte ji. Jen mi zavolejte a řekněte, kde jste ji viděli. Lenka.“ Co máš udělat, když kočku uvidíš?"
+  },
+  "why": [
+   [
+    0,
+    "“Just call me”: phone her. She asks people not to catch the cat.",
+    "„Just call me“: zavolat jí. Chytat kočku nemáš."
+   ]
+  ]
+ },
+ "hid-les-mat-5-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 5: like in the test",
+   "description": "Read the text and choose the answer.",
+   "instructions": "Read the text and choose the answer.",
+   "items": [
+    {
+     "q": "“When the town decided to close its only cinema, most people thought that nobody would miss it. The films were old and the seats were uncomfortable. But four pensioners who had met there as teenagers disagreed. They collected money, repaired the seats themselves and learned how to use the projector. The cinema opened again in May. It still shows old films, and it is full every Friday.” What is the best title?",
+     "options": [
+      "Four Friends Save a Cinema",
+      "Old Films Are Not Popular Any More",
+      "Town Builds a New Cinema",
+      "Teenagers Learn to Show Films"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "“When the town decided to close its only cinema, most people thought that nobody would miss it. The films were old and the seats were uncomfortable. But four pensioners who had met there as teenagers disagreed. They collected money, repaired the seats themselves and learned how to use the projector. The cinema opened again in May. It still shows old films, and it is full every Friday.” What is the best title?": "„Když se město rozhodlo zavřít jediné kino, většina lidí si myslela, že nikomu nebude chybět. Filmy byly staré a sedačky nepohodlné. Čtyři důchodci, kteří se tam poznali jako teenageři, ale nesouhlasili. Vybrali peníze, sami opravili sedačky a naučili se ovládat promítačku. V květnu kino znovu otevřelo. Pořád hraje staré filmy a každý pátek je plné.“ Jaký název je nejlepší?"
+  },
+  "why": [
+   [
+    0,
+    "The whole text is about the four people who got the cinema open again. They are pensioners now, not teenagers.",
+    "Celý text je o čtyřech lidech, díky kterým kino znovu otevřelo. Dnes jsou to důchodci, ne teenageři."
+   ]
+  ]
+ },
+ "hid-les-mat-6-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 6: an easy one",
+   "description": "Read the text. Is the sentence true or false?",
+   "instructions": "Read the text. Is the sentence true or false?",
+   "items": [
+    {
+     "q": "“Guests can use the kitchen from six in the morning to ten in the evening.” You can cook there at midnight.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "“Guests can use the kitchen from six in the morning to ten in the evening.” You can cook there at midnight.": "„Hosté můžou používat kuchyň od šesti ráno do deseti večer.“ Můžeš tam vařit o půlnoci."
+  },
+  "why": [
+   [
+    0,
+    "The kitchen is open only “to ten in the evening”.",
+    "Kuchyň je k dispozici jen do deseti večer."
+   ]
+  ]
+ },
+ "hid-les-mat-6-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 6: like in the test",
+   "description": "Read the text. Is the sentence true or false?",
+   "instructions": "Read the text. Is the sentence true or false?",
+   "items": [
+    {
+     "q": "“The course costs £90. If you pay before the end of May, you get a discount of £15, and your books are included. Everybody else has to buy the books at the first lesson.” If you pay for the course in June, you don’t have to buy the books.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "“The course costs £90. If you pay before the end of May, you get a discount of £15, and your books are included. Everybody else has to buy the books at the first lesson.” If you pay for the course in June, you don’t have to buy the books.": "„Kurz stojí 90 liber. Když zaplatíte do konce května, dostanete slevu 15 liber a učebnice v ceně. Všichni ostatní si musí učebnice koupit na první hodině.“ Když kurz zaplatíš v červnu, nemusíš učebnice kupovat."
+  },
+  "why": [
+   [
+    0,
+    "June is after the end of May, so you are one of “everybody else”.",
+    "Červen je až po květnu, takže patříš mezi „všechny ostatní“."
+   ]
+  ]
+ },
+ "hid-les-mat-7-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 7: an easy one",
+   "description": "Read the text and choose the answer.",
+   "instructions": "Read the text and choose the answer.",
+   "items": [
+    {
+     "q": "“I didn’t become a cook because I loved food. I became a cook because the restaurant was the only place in our village that gave me a job.” Why did the writer become a cook?",
+     "options": [
+      "There was no other job in the village.",
+      "He loved food.",
+      "His parents had a restaurant.",
+      "He wanted to leave the village."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "“I didn’t become a cook because I loved food. I became a cook because the restaurant was the only place in our village that gave me a job.” Why did the writer become a cook?": "„Kuchařem jsem se nestal, protože bych miloval jídlo. Stal jsem se jím, protože restaurace byla jediné místo ve vesnici, kde mi dali práci.“ Proč se autor stal kuchařem?"
+  },
+  "why": [
+   [
+    0,
+    "The restaurant was “the only place” that gave him a job.",
+    "Restaurace byla jediné místo, kde mu dali práci."
+   ]
+  ]
+ },
+ "hid-les-mat-7-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 7: like in the test",
+   "description": "Read the text and choose the answer.",
+   "instructions": "Read the text and choose the answer.",
+   "items": [
+    {
+     "q": "“Everybody had told me that the first winter in the mountains would be the hardest. They were right about the cold, and the road was closed for three weeks. I didn’t mind. I had wood, books and a lot of soup. What I hadn’t expected was spring. When the snow went, the tourists came, and from that day there was somebody at my door every ten minutes. I nearly packed my bags.” What was the most difficult thing for the writer?",
+     "options": [
+      "the number of visitors",
+      "the cold weather",
+      "the closed road",
+      "having nothing to read"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "“Everybody had told me that the first winter in the mountains would be the hardest. They were right about the cold, and the road was closed for three weeks. I didn’t mind. I had wood, books and a lot of soup. What I hadn’t expected was spring. When the snow went, the tourists came, and from that day there was somebody at my door every ten minutes. I nearly packed my bags.” What was the most difficult thing for the writer?": "„Všichni mi říkali, že první zima v horách bude nejtěžší. S mrazem měli pravdu a silnice byla tři týdny zavřená. Nevadilo mi to. Měl jsem dřevo, knížky a spoustu polévky. Co jsem nečekal, bylo jaro. Když roztál sníh, přijeli turisté a od toho dne mi někdo stál u dveří každých deset minut. Málem jsem si sbalil kufry.“ Co bylo pro autora nejtěžší?"
+  },
+  "why": [
+   [
+    0,
+    "He didn’t mind the winter. He nearly left when “the tourists came”.",
+    "Zima mu nevadila. Málem odešel, když přijeli turisté."
+   ]
+  ]
+ },
+ "hid-les-mat-8-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 8: an easy one",
+   "description": "Choose the best offer.",
+   "instructions": "Choose the best offer.",
+   "items": [
+    {
+     "q": "Marek wants to learn Spanish, but he only has time at weekends. Which course is best?",
+     "options": [
+      "Spanish, Saturdays at ten",
+      "Spanish, Mondays and Wednesdays",
+      "Italian, Sundays at two"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Marek wants to learn Spanish, but he only has time at weekends. Which course is best?": "Marek se chce učit španělsky, ale má čas jen o víkendu. Který kurz je nejlepší?"
+  },
+  "why": [
+   [
+    0,
+    "It is the only Spanish course at a weekend. The Sunday course is Italian.",
+    "Je to jediná španělština o víkendu. V neděli je italština."
+   ]
+  ]
+ },
+ "hid-les-mat-8-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 8: like in the test",
+   "description": "Choose the best offer.",
+   "instructions": "Choose the best offer.",
+   "items": [
+    {
+     "q": "Dita is looking for a restaurant for her father’s birthday on Sunday. There will be ten of them, two don’t eat meat, and her grandmother can’t climb stairs. Which restaurant is best?",
+     "options": [
+      "open every day, tables for up to twelve, vegetarian dishes, in a garden on the ground floor",
+      "open every day, tables for up to twelve, vegetarian dishes, on a roof, no lift",
+      "closed on Sundays, large tables, vegetarian dishes, no stairs",
+      "open every day, large tables, steak and grilled chicken only, no stairs"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Dita is looking for a restaurant for her father’s birthday on Sunday. There will be ten of them, two don’t eat meat, and her grandmother can’t climb stairs. Which restaurant is best?": "Dita hledá restauraci na tátovy narozeniny v neděli. Bude jich deset, dva nejedí maso a babička nemůže chodit po schodech. Která restaurace je nejlepší?"
+  },
+  "why": [
+   [
+    0,
+    "Grandma can’t get up to the roof, one restaurant is closed on Sundays and one has only meat. The garden has no problem.",
+    "Na střechu babička nevyjde, jedna restaurace má v neděli zavřeno a jedna má jen maso. Zahrada vyhovuje ve všem."
+   ]
+  ]
+ },
+ "hid-les-mat-9-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 9: an easy one",
+   "description": "Choose the word that fits the gap.",
+   "instructions": "Choose the word that fits the gap.",
+   "items": [
+    {
+     "q": "My birthday is ___ 5 March.",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "My birthday is ___ 5 March.": "Narozeniny mám 5. března."
+  },
+  "why": [
+   [
+    0,
+    "“On” goes with a day or a date.",
+    "„On“ patří ke dni nebo datu."
+   ]
+  ]
+ },
+ "hid-les-mat-9-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 9: like in the test",
+   "description": "Choose the word that fits the gap.",
+   "instructions": "Choose the word that fits the gap.",
+   "items": [
+    {
+     "q": "If I ___ more time, I would learn to play the drums.",
+     "options": [
+      "had",
+      "have",
+      "would have"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "If I ___ more time, I would learn to play the drums.": "Kdybych měla víc času, naučila bych se hrát na bicí."
+  },
+  "why": [
+   [
+    0,
+    "It isn’t real now: “if” + past simple, then “would”.",
+    "Teď to není skutečné: „if“ + minulý čas, pak „would“."
+   ]
+  ]
+ },
+ "hid-les-mat-10-easy": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 10: an easy one",
+   "description": "Write one word in the gap.",
+   "instructions": "Write one word in the gap.",
+   "items": [
+    {
+     "text": "My brother is taller ___ me.",
+     "answer": [
+      "than"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "My brother is taller ___ me.": "Brácha je vyšší než já."
+  },
+  "why": [
+   [
+    0,
+    "After “taller” comes “than”.",
+    "Po „taller“ následuje „than“."
+   ]
+  ]
+ },
+ "hid-les-mat-10-exam": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 10: like in the test",
+   "description": "Write one word in the gap.",
+   "instructions": "Write one word in the gap.",
+   "items": [
+    {
+     "text": "This bridge ___ built more than a hundred years ago.",
+     "answer": [
+      "was"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "This bridge ___ built more than a hundred years ago.": "Tenhle most postavili před víc než sto lety."
+  },
+  "why": [
+   [
+    0,
+    "Somebody built it in the past: “was” + built. One bridge, so not “were”.",
+    "Někdo ho v minulosti postavil: „was“ + built. Most je jeden, takže ne „were“."
+   ]
+  ]
+ },
+ "hid-mat-test-1": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Our test, Part 1: choose a picture",
+   "description": "Choose the right picture.",
+   "audio": "audio/hid-mat-test-1.mp3",
+   "before": "You will hear four short recordings. Choose one picture for each.",
+   "speakers": [
+    "Dad",
+    "Boy",
+    "Man",
+    "Woman",
+    "Lucy"
+   ],
+   "lines": [
+    [
+     "Dad",
+     "One. You’re home early. Where’s your umbrella? It’s pouring outside."
+    ],
+    [
+     "Boy",
+     "At school. I was in a hurry."
+    ],
+    [
+     "Dad",
+     "And you’re not wearing your gloves either."
+    ],
+    [
+     "Boy",
+     "They’re here in my pocket. But Dad, can I use your phone?"
+    ],
+    [
+     "Dad",
+     "Don’t tell me you’ve lost yours again."
+    ],
+    [
+     "Boy",
+     "No, it just needs charging. I have to call the bus company. I was talking to Adam, and I got off without my school bag."
+    ],
+    [
+     "Dad",
+     "With your laptop in it?"
+    ],
+    [
+     "Boy",
+     "Luckily not. Only my lunch."
+    ],
+    [
+     "Man",
+     "Two. Have you got a present for Tom yet? He’s forty on Saturday."
+    ],
+    [
+     "Woman",
+     "Not yet. I was thinking of a watch, but he says he always looks at his phone."
+    ],
+    [
+     "Man",
+     "What about a book?"
+    ],
+    [
+     "Woman",
+     "I give him one every Christmas, and I don’t think he’s ever opened them."
+    ],
+    [
+     "Man",
+     "He plays the guitar, doesn’t he?"
+    ],
+    [
+     "Woman",
+     "He sold it last year. But he’s started playing football with his sons, and they’re using a terrible old ball. I’ll get him a good one."
+    ],
+    [
+     "Man",
+     "Nice. And it’s easy to wrap."
+    ],
+    [
+     "Woman",
+     "You’ve never wrapped a ball, have you?"
+    ],
+    [
+     "Woman",
+     "Three. You’re late, Peter. Did you have to wait for the bus?"
+    ],
+    [
+     "Man",
+     "I looked at the queue at the bus stop and didn’t even try."
+    ],
+    [
+     "Woman",
+     "So you drove."
+    ],
+    [
+     "Man",
+     "My wife needed the car. I wanted to cycle, but my bike had a flat tyre, can you believe it?"
+    ],
+    [
+     "Woman",
+     "Then how did you get here?"
+    ],
+    [
+     "Man",
+     "It’s only three kilometres, so I went on foot. It took me forty minutes, but I feel great."
+    ],
+    [
+     "Woman",
+     "You won’t say that when you go home in the rain."
+    ],
+    [
+     "Lucy",
+     "Four. Hi Sam, it’s Lucy. About tomorrow. We said we’d meet in front of the museum, but Dana’s coming too, and her train gets in at ten to two. She doesn’t know the town, so let’s both go to the station and wait for her there."
+    ],
+    [
+     "Lucy",
+     "We can have a coffee after the exhibition, not before, because the café doesn’t open until three on Sundays. And be careful, your bus doesn’t stop at the bridge any more. See you there!"
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. What did the boy leave on the bus?",
+     "options": [
+      "pic:1f392 a school bag",
+      "pic:2602 an umbrella",
+      "pic:1f9e4 gloves",
+      "pic:1f4f1 a phone"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. What is the woman going to buy for Tom?",
+     "options": [
+      "pic:26bd a football",
+      "pic:231a a watch",
+      "pic:1f4d6 a book",
+      "pic:1f3b8 a guitar"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "3. How did the man get to work today?",
+     "options": [
+      "pic:1f6b6 walking",
+      "pic:1f68c a bus",
+      "pic:1f697 a car",
+      "pic:1f6b2 a bike"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "4. Where are Lucy and Sam going to meet?",
+     "options": [
+      "pic:1f686 a railway station",
+      "pic:1f3db a museum",
+      "pic:2615 a café",
+      "pic:1f309 a bridge"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [
+    [
+     "on foot",
+     "walking",
+     "I went on foot.",
+     "pěšky"
+    ],
+    [
+     "wrap",
+     "put paper around a present",
+     "It’s easy to wrap.",
+     "zabalit"
+    ],
+    [
+     "queue",
+     "a line of people who are waiting",
+     "I looked at the queue.",
+     "fronta"
+    ]
+   ],
+   "ask": "How do you usually get to school or work?"
+  },
+  "cz": {
+   "1. What did the boy leave on the bus?": "Co chlapec nechal v autobuse?",
+   "2. What is the woman going to buy for Tom?": "Co žena koupí Tomovi?",
+   "3. How did the man get to work today?": "Jak se muž dnes dostal do práce?",
+   "4. Where are Lucy and Sam going to meet?": "Kde se Lucy a Sam sejdou?"
+  },
+  "why": [
+   [
+    0,
+    "He got off “without my school bag”. The umbrella is at school.",
+    "Vystoupil bez školní tašky. Deštník je ve škole."
+   ],
+   [
+    1,
+    "His ball is old: “I’ll get him a good one”.",
+    "Mají starý míč, koupí mu nový."
+   ],
+   [
+    2,
+    "“I went on foot”. His wife had the car and the bike had a flat tyre.",
+    "Šel pěšky. Auto měla manželka a kolo mělo prázdnou pneumatiku."
+   ],
+   [
+    3,
+    "The plan has changed: “let’s both go to the station”.",
+    "Plán se změnil, jdou oba na nádraží."
+   ]
+  ]
+ },
+ "hid-mat-test-2": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Our test, Part 2: before Dublin",
+   "description": "Are the sentences true or false?",
+   "audio": "audio/hid-mat-test-2.mp3",
+   "before": "You will hear two friends, Zoe and Ben. Decide if each sentence is true or false.",
+   "speakers": [
+    "Ben",
+    "Zoe"
+   ],
+   "lines": [
+    [
+     "Ben",
+     "Zoe! I thought you’d already left for Ireland."
+    ],
+    [
+     "Zoe",
+     "Not until Sunday. The university wanted me there today, but I asked if I could come a few days later. It’s my grandad’s eightieth birthday tomorrow."
+    ],
+    [
+     "Ben",
+     "And they didn’t mind?"
+    ],
+    [
+     "Zoe",
+     "No, the first week is only meetings and tours of the city. I spent a week in Dublin two years ago, so I don’t need a tour."
+    ],
+    [
+     "Ben",
+     "Have you found a place to live?"
+    ],
+    [
+     "Zoe",
+     "Yes, finally. I wanted a room in the student house, but there were none left in June. So I’m going to live with a family. They’ve got twins, and I’ll help them with their German two evenings a week."
+    ],
+    [
+     "Ben",
+     "So you’ll live there for free?"
+    ],
+    [
+     "Zoe",
+     "I wish! But because of the German, I’ll pay only half of what they usually ask for."
+    ],
+    [
+     "Ben",
+     "Not bad. And what about your job at the bookshop?"
+    ],
+    [
+     "Zoe",
+     "My boss was great about it. She’s keeping my place for me until February. My sister’s going to work there instead of me until then."
+    ],
+    [
+     "Ben",
+     "Isn’t your sister still at school?"
+    ],
+    [
+     "Zoe",
+     "She is, but it’s only on Saturdays. Anyway, how are you? Are you still learning to drive?"
+    ],
+    [
+     "Ben",
+     "Not any more. I passed my test last week. I failed the first time, but who cares."
+    ],
+    [
+     "Zoe",
+     "Congratulations! Then you can take me to the airport."
+    ],
+    [
+     "Ben",
+     "I’d love to, but I’m only allowed to use Mum’s car when she’s sitting next to me. That’s her rule."
+    ],
+    [
+     "Zoe",
+     "Then bring her too. Seriously though, come and visit me. Flights are really cheap in November."
+    ],
+    [
+     "Ben",
+     "It’s not about the money. I hate flying. Last time I held a stranger’s hand for two hours."
+    ],
+    [
+     "Zoe",
+     "You could come by train and ferry."
+    ],
+    [
+     "Ben",
+     "That takes two days. But you know what? I think I’ll do it. I’ve always wanted to see the sea in winter."
+    ],
+    [
+     "Zoe",
+     "Bring a warm coat. And some Czech bread, please."
+    ]
+   ],
+   "items": [
+    {
+     "q": "5. Zoe is going to arrive in Dublin later than the university wanted.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "6. Zoe has never been to Dublin before.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "7. Zoe is going to live in a student house.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "8. Zoe’s room will be cheaper because she will teach German.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "9. Zoe has lost her job at the bookshop.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "10. Ben needed two tries to pass his driving test.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "11. Ben can take his mother’s car when he wants to go somewhere alone.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "12. Ben wants to travel to Dublin without flying.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [
+    [
+     "fail",
+     "not pass a test",
+     "I failed the first time.",
+     "neuspět"
+    ],
+    [
+     "twins",
+     "two children born on the same day",
+     "They’ve got twins.",
+     "dvojčata"
+    ],
+    [
+     "ferry",
+     "a boat that carries people and cars",
+     "You could come by train and ferry.",
+     "trajekt"
+    ]
+   ],
+   "ask": "Would you like to study in another country for a few months?"
+  },
+  "cz": {
+   "5. Zoe is going to arrive in Dublin later than the university wanted.": "Zoe přijede do Dublinu později, než univerzita chtěla.",
+   "6. Zoe has never been to Dublin before.": "Zoe v Dublinu ještě nikdy nebyla.",
+   "7. Zoe is going to live in a student house.": "Zoe bude bydlet na koleji.",
+   "8. Zoe’s room will be cheaper because she will teach German.": "Zoe bude mít pokoj levnější, protože bude učit němčinu.",
+   "9. Zoe has lost her job at the bookshop.": "Zoe přišla o práci v knihkupectví.",
+   "10. Ben needed two tries to pass his driving test.": "Ben udělal řidičák až na druhý pokus.",
+   "11. Ben can take his mother’s car when he wants to go somewhere alone.": "Ben si může vzít mámino auto, když chce jet někam sám.",
+   "12. Ben wants to travel to Dublin without flying.": "Ben chce do Dublinu cestovat bez letadla."
+  },
+  "why": [
+   [
+    0,
+    "They wanted her there “today”, but she is leaving on Sunday.",
+    "Chtěli ji tam dnes, pojede až v neděli."
+   ],
+   [
+    1,
+    "“I spent a week in Dublin two years ago”.",
+    "Byla tam před dvěma lety."
+   ],
+   [
+    2,
+    "There were no rooms left, so she will “live with a family”.",
+    "Na koleji už nebylo místo, bude u rodiny."
+   ],
+   [
+    3,
+    "“Because of the German, I’ll pay only half”.",
+    "Díky němčině zaplatí jen polovinu."
+   ],
+   [
+    4,
+    "The boss is “keeping my place for me until February”.",
+    "Šéfová jí místo drží do února."
+   ],
+   [
+    5,
+    "“I failed the first time”.",
+    "Poprvé neuspěl."
+   ],
+   [
+    6,
+    "Only “when she’s sitting next to me”.",
+    "Jen když sedí vedle něj."
+   ],
+   [
+    7,
+    "“I hate flying”, so he will take the train and the ferry.",
+    "Nesnáší létání, pojede vlakem a trajektem."
+   ]
+  ]
+ },
+ "hid-mat-test-3": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Our test, Part 3: the library bus",
+   "description": "Answer with three words at most.",
+   "audio": "audio/hid-mat-test-3.mp3",
+   "before": "You will hear a radio reporter talking about Nora Blake and her library bus. Write three words at most. You can write numbers as numbers.",
+   "speakers": [
+    "Reporter"
+   ],
+   "lines": [
+    [
+     "Reporter",
+     "Good afternoon, this is Radio Six. Today I’d like to tell you about Nora Blake, who drives a library. Yes, you heard me right. It’s an old bus, and there are four thousand books in it."
+    ],
+    [
+     "Reporter",
+     "Nora wasn’t always a librarian. Her mother was one, and that was exactly why Nora didn’t want to do it. For nineteen years she worked as a taxi driver in Leeds."
+    ],
+    [
+     "Reporter",
+     "The bus is older than many of her readers. It was built in nineteen eighty-eight, and it used to take children to school. Nora bought it in twenty sixteen for six hundred pounds. The repairs were much more expensive."
+    ],
+    [
+     "Reporter",
+     "She painted it with her son. First they thought of blue, and then of dark green. In the end the bus is orange, because that was the cheapest paint in the shop."
+    ],
+    [
+     "Reporter",
+     "Every week Nora stops in fourteen villages in the north of England. At the beginning there were only eleven, but then three more asked her to come."
+    ],
+    [
+     "Reporter",
+     "And what do people borrow most often? You might say love stories, or crime stories, and Nora thought so too. In fact it’s cookery books. Somebody once returned one with a piece of cake between the pages."
+    ],
+    [
+     "Reporter",
+     "It isn’t an easy job. In winter the bus gets cold, but Nora has a good coat and she says she doesn’t need a heater. The only thing she really misses there is a coffee machine."
+    ],
+    [
+     "Reporter",
+     "If you’d like to help Nora, she doesn’t need money or more books. She’s looking for a second driver. Write to my colleague Tim, who will give her your letters. His address is his surname, Fenwick, at radio six dot com. I’ll spell that for you: F, E, N, W, I, C, K."
+    ]
+   ],
+   "items": [
+    {
+     "q": "13. How many books are there in the bus?",
+     "type": "text",
+     "answer": [
+      "4000",
+      "4,000",
+      "4 000",
+      "four thousand",
+      "four thousand books",
+      "4000 books",
+      "4,000 books"
+     ]
+    },
+    {
+     "q": "14. What was Nora’s job before she had the bus?",
+     "type": "text",
+     "answer": [
+      "taxi driver",
+      "a taxi driver",
+      "taxidriver",
+      "she was a taxi driver"
+     ]
+    },
+    {
+     "q": "15. When was the bus built?",
+     "type": "text",
+     "answer": [
+      "1988",
+      "in 1988",
+      "nineteen eighty-eight",
+      "nineteen eighty eight"
+     ]
+    },
+    {
+     "q": "16. What colour is the bus now?",
+     "type": "text",
+     "answer": [
+      "orange",
+      "it is orange",
+      "it’s orange",
+      "it's orange"
+     ]
+    },
+    {
+     "q": "17. How many villages does Nora visit every week now?",
+     "type": "text",
+     "answer": [
+      "14",
+      "fourteen",
+      "14 villages",
+      "fourteen villages"
+     ]
+    },
+    {
+     "q": "18. What kind of books do people borrow most often?",
+     "type": "text",
+     "answer": [
+      "cookery books",
+      "cookbooks",
+      "cook books",
+      "cookery",
+      "cooking books",
+      "cookery book",
+      "cookbook"
+     ]
+    },
+    {
+     "q": "19. What does Nora miss in the bus?",
+     "type": "text",
+     "answer": [
+      "a coffee machine",
+      "coffee machine",
+      "the coffee machine",
+      "a coffee maker",
+      "coffee maker"
+     ]
+    },
+    {
+     "q": "20. What is the e-mail address? ___@radio6.com",
+     "type": "text",
+     "answer": [
+      "fenwick",
+      "fenwick@radio6.com"
+     ]
+    }
+   ],
+   "words": [
+    [
+     "borrow",
+     "take something and give it back later",
+     "What do people borrow most often?",
+     "půjčit si"
+    ],
+    [
+     "miss",
+     "feel sad because you don’t have something",
+     "She misses a coffee machine.",
+     "postrádat"
+    ],
+    [
+     "surname",
+     "your family name",
+     "His address is his surname.",
+     "příjmení"
+    ]
+   ],
+   "ask": "What would you put in a library on wheels?"
+  },
+  "cz": {
+   "13. How many books are there in the bus?": "Kolik knih je v autobuse?",
+   "14. What was Nora’s job before she had the bus?": "Co dělala Nora, než měla autobus?",
+   "15. When was the bus built?": "Kdy autobus vyrobili?",
+   "16. What colour is the bus now?": "Jakou má autobus teď barvu?",
+   "17. How many villages does Nora visit every week now?": "Kolik vesnic teď Nora každý týden navštíví?",
+   "18. What kind of books do people borrow most often?": "Jaké knihy si lidé půjčují nejčastěji?",
+   "19. What does Nora miss in the bus?": "Co Noře v autobuse chybí?",
+   "20. What is the e-mail address? ___@radio6.com": "Jaká je e-mailová adresa?"
+  },
+  "why": [
+   [
+    0,
+    "“There are four thousand books in it”.",
+    "Čtyři tisíce."
+   ],
+   [
+    1,
+    "“She worked as a taxi driver”. The librarian was her mother.",
+    "Řídila taxi. Knihovnicí byla její máma."
+   ],
+   [
+    2,
+    "“It was built in nineteen eighty-eight”. She bought it in 2016.",
+    "V roce 1988. V roce 2016 ho koupila."
+   ],
+   [
+    3,
+    "“In the end the bus is orange”.",
+    "Nakonec je oranžový."
+   ],
+   [
+    4,
+    "“Fourteen villages”. Eleven was only the beginning.",
+    "Čtrnáct, jedenáct jich bylo na začátku."
+   ],
+   [
+    5,
+    "Not love or crime stories: “In fact it’s cookery books”.",
+    "Kuchařky, ne romány ani detektivky."
+   ],
+   [
+    6,
+    "The only thing she misses “is a coffee machine”.",
+    "Kávovar."
+   ],
+   [
+    7,
+    "“F, E, N, W, I, C, K”.",
+    "F, E, N, W, I, C, K."
+   ]
+  ]
+ },
+ "hid-mat-test-4": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Our test, Part 4: four short recordings",
+   "description": "Choose A, B, C or D.",
+   "audio": "audio/hid-mat-test-4.mp3",
+   "before": "You will hear four short recordings. Choose one answer for each.",
+   "speakers": [
+    "Woman",
+    "Grandma",
+    "Jack",
+    "Man",
+    "Organiser"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "One. Hello, this is Mrs Harris. I bought a washing machine from you last week, and it was delivered this morning. It works perfectly, and the men were very kind. They even took the old one away. But there’s a box of tools in my bathroom, and it isn’t mine. I’m sure they’ll need it, so please tell them I’m at home until five."
+    ],
+    [
+     "Grandma",
+     "Two. So how’s the new school, Jack? Are the teachers strict?"
+    ],
+    [
+     "Jack",
+     "Not really. I like most of them. I was afraid that I wouldn’t know anybody, but I’ve already got three friends in my class."
+    ],
+    [
+     "Grandma",
+     "Then why do you look so tired?"
+    ],
+    [
+     "Jack",
+     "It’s just so far away. I have to get up at half past five. Everything else is great, even the lunches."
+    ],
+    [
+     "Man",
+     "Three. Shall we book a table at the Italian place on Saturday?"
+    ],
+    [
+     "Woman",
+     "We were there last week. What about the theatre?"
+    ],
+    [
+     "Man",
+     "There are no tickets left. I checked. We could stay in and watch something."
+    ],
+    [
+     "Woman",
+     "You’d be asleep by nine. But my cousin’s band is playing at the sports centre."
+    ],
+    [
+     "Man",
+     "The one with the loud drummer?"
+    ],
+    [
+     "Woman",
+     "That one. I promised her that we’d come."
+    ],
+    [
+     "Man",
+     "All right, but I’m taking something for my ears."
+    ],
+    [
+     "Organiser",
+     "Four. This is a message for everybody who is running on Sunday. The start has been moved from ten to eight o’clock in the morning. Some of you have asked if it’s because of the traffic, or because of the concert in the square. It isn’t. It’s going to be thirty-four degrees in the afternoon, and we want you all to be home by then. The route stays the same."
+    ]
+   ],
+   "items": [
+    {
+     "q": "21. Why is Mrs Harris calling the shop?",
+     "options": [
+      "to say that the workers forgot something",
+      "to order a washing machine",
+      "to complain about the workers",
+      "to ask how the machine works"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "22. What doesn’t Jack like about his new school?",
+     "options": [
+      "the journey",
+      "the teachers",
+      "the other students",
+      "the food"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "23. Where will the man and the woman spend Saturday evening?",
+     "options": [
+      "at a concert",
+      "at a restaurant",
+      "at a theatre",
+      "at home"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "24. Why will the race start earlier?",
+     "options": [
+      "because of the hot weather",
+      "because of the traffic",
+      "because of a concert",
+      "because of a new route"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [
+    [
+     "deliver",
+     "bring something to somebody’s house",
+     "It was delivered this morning.",
+     "doručit"
+    ],
+    [
+     "route",
+     "the way from one place to another",
+     "The route stays the same.",
+     "trasa"
+    ],
+    [
+     "strict",
+     "making sure that people follow the rules",
+     "Are the teachers strict?",
+     "přísný"
+    ]
+   ],
+   "ask": "What time do you have to get up?"
+  },
+  "cz": {
+   "21. Why is Mrs Harris calling the shop?": "Proč paní Harrisová volá do obchodu?",
+   "22. What doesn’t Jack like about his new school?": "Co se Jackovi na nové škole nelíbí?",
+   "23. Where will the man and the woman spend Saturday evening?": "Kde stráví muž a žena sobotní večer?",
+   "24. Why will the race start earlier?": "Proč závod začne dřív?"
+  },
+  "why": [
+   [
+    0,
+    "“There’s a box of tools in my bathroom, and it isn’t mine”.",
+    "Dělníci u ní nechali nářadí."
+   ],
+   [
+    1,
+    "“It’s just so far away”.",
+    "Je to moc daleko."
+   ],
+   [
+    2,
+    "“My cousin’s band is playing”, and he agrees: “All right”.",
+    "Hraje kapela její sestřenice a on souhlasí."
+   ],
+   [
+    3,
+    "“It’s going to be thirty-four degrees”.",
+    "Odpoledne bude 34 stupňů."
+   ]
+  ]
+ },
+ "hid-mat-check-1": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "First check, Part 1: choose a picture",
+   "description": "Choose the right picture.",
+   "audio": "audio/hid-mat-check-1.mp3",
+   "before": "You will hear two short recordings. Choose one picture for each.",
+   "speakers": [
+    "Woman",
+    "Man",
+    "Girl"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "One. Can you stop at the shop on your way home?"
+    ],
+    [
+     "Man",
+     "Sure. Do we need milk?"
+    ],
+    [
+     "Woman",
+     "I got some this morning, and bread too. But I want to bake a cake, and there’s only one egg left."
+    ],
+    [
+     "Man",
+     "OK, a box of eggs. And apples for the cake?"
+    ],
+    [
+     "Woman",
+     "No, Mum gave us a whole bag."
+    ],
+    [
+     "Man",
+     "Two. Is it true that you’ve got a dog?"
+    ],
+    [
+     "Girl",
+     "I wish! Our flat’s too small for a dog."
+    ],
+    [
+     "Man",
+     "So you’ve got a cat."
+    ],
+    [
+     "Girl",
+     "My brother gets ill when there’s a cat in the room, and it’s the same with rabbits. In the end we got two fish. I call them Salt and Pepper."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. What is the man going to buy?",
+     "options": [
+      "pic:1f95a an egg",
+      "pic:1f95b milk",
+      "pic:1f35e bread",
+      "pic:1f34e an apple"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. What pets has the girl got?",
+     "options": [
+      "pic:1f41f a fish",
+      "pic:1f415 a dog",
+      "pic:1f408 a cat",
+      "pic:1f407 a rabbit"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [
+    [
+     "pet",
+     "an animal that lives with you at home",
+     "What pets have you got?",
+     "domácí mazlíček"
+    ]
+   ],
+   "ask": "Have you got a pet?"
+  },
+  "cz": {
+   "1. What is the man going to buy?": "Co muž koupí?",
+   "2. What pets has the girl got?": "Jaká zvířata dívka má?"
+  },
+  "why": [
+   [
+    0,
+    "“There’s only one egg left”. They have the milk, the bread and the apples.",
+    "Zbývá jen jedno vejce. Mléko, chleba i jablka mají."
+   ],
+   [
+    1,
+    "“In the end we got two fish”.",
+    "Nakonec si pořídili dvě rybičky."
+   ]
+  ]
+ },
+ "hid-mat-check-2": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "First check, Part 2: true or false",
+   "description": "Are the sentences true or false?",
+   "audio": "audio/hid-mat-check-2.mp3",
+   "before": "You will hear two people talking about a holiday.",
+   "speakers": [
+    "Man",
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Man",
+     "How was Italy?"
+    ],
+    [
+     "Woman",
+     "Lovely, but we never saw Rome."
+    ],
+    [
+     "Man",
+     "Why not?"
+    ],
+    [
+     "Woman",
+     "The car broke down on the second day, so we stayed in a small village by the sea."
+    ],
+    [
+     "Man",
+     "What a pity."
+    ],
+    [
+     "Woman",
+     "Not at all. We swam, we ate and we slept. I haven’t had such a good time for years."
+    ]
+   ],
+   "items": [
+    {
+     "q": "They spent the holiday in Rome.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The woman enjoyed her holiday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [
+    [
+     "break down",
+     "stop working (cars, machines)",
+     "The car broke down.",
+     "porouchat se"
+    ]
+   ],
+   "ask": "Where was your best holiday?"
+  },
+  "cz": {
+   "They spent the holiday in Rome.": "Dovolenou strávili v Římě.",
+   "The woman enjoyed her holiday.": "Žena si dovolenou užila."
+  },
+  "why": [
+   [
+    0,
+    "“We never saw Rome”.",
+    "Řím vůbec neviděli."
+   ],
+   [
+    1,
+    "“I haven’t had such a good time for years”.",
+    "Tak dobře se roky neměla."
+   ]
+  ]
+ },
+ "hid-mat-check-3": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "First check, Part 3: short answers",
+   "description": "Answer with three words at most.",
+   "audio": "audio/hid-mat-check-3.mp3",
+   "before": "You will hear a message from a zoo. Write three words at most.",
+   "speakers": [
+    "Zoo"
+   ],
+   "lines": [
+    [
+     "Zoo",
+     "Hello, this is a message from Green Park Zoo. We usually open at ten, but this Saturday we’re opening at nine."
+    ],
+    [
+     "Zoo",
+     "Children under six don’t pay. The lions are sleeping at the moment and the penguins have moved to a new place."
+    ],
+    [
+     "Zoo",
+     "But if you’d like to feed the giraffes, come to the café at two o’clock. Our guide will be waiting for you."
+    ]
+   ],
+   "items": [
+    {
+     "q": "What time does the zoo open this Saturday?",
+     "type": "text",
+     "answer": [
+      "9",
+      "nine",
+      "at 9",
+      "at nine",
+      "9:00",
+      "9 o’clock",
+      "9 o'clock",
+      "nine o’clock",
+      "nine o'clock",
+      "at nine o’clock",
+      "at nine o'clock",
+      "at 9 o’clock",
+      "at 9 o'clock",
+      "9 am",
+      "9 a.m."
+     ]
+    },
+    {
+     "q": "Which animals can visitors feed?",
+     "type": "text",
+     "answer": [
+      "giraffes",
+      "the giraffes",
+      "giraffe",
+      "a giraffe"
+     ]
+    }
+   ],
+   "words": [
+    [
+     "feed",
+     "give food to an animal or a baby",
+     "Feed the giraffes.",
+     "krmit"
+    ]
+   ],
+   "ask": "Do you like going to the zoo?"
+  },
+  "cz": {
+   "What time does the zoo open this Saturday?": "V kolik se zoo otevírá tuto sobotu?",
+   "Which animals can visitors feed?": "Která zvířata můžou návštěvníci krmit?"
+  },
+  "why": [
+   [
+    0,
+    "“This Saturday we’re opening at nine”. Ten is the usual time.",
+    "Tuto sobotu v devět, jinak v deset."
+   ],
+   [
+    1,
+    "Come at two “if you’d like to feed the giraffes”.",
+    "Žirafy."
+   ]
+  ]
+ },
+ "hid-mat-check-4": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "First check, Part 4: short recordings",
+   "description": "Choose A, B, C or D.",
+   "audio": "audio/hid-mat-check-4.mp3",
+   "before": "You will hear two short recordings. Choose one answer for each.",
+   "speakers": [
+    "Emma",
+    "Man",
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Emma",
+     "One. Hi Paul, it’s Emma. I can’t find my glasses. They aren’t in the car, I’ve just looked, and I know I didn’t have them at school. I remember putting them on your kitchen table when we were cooking. Could you have a look, please?"
+    ],
+    [
+     "Man",
+     "Two. Two tickets for the eight o’clock film, please."
+    ],
+    [
+     "Woman",
+     "I’m sorry, there are none left. There’s another film at half past nine."
+    ],
+    [
+     "Man",
+     "That’s too late for us. We’ll try again tomorrow. Can I buy the tickets now?"
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. Where does Emma think her glasses are?",
+     "options": [
+      "at Paul’s house",
+      "in the car",
+      "at school",
+      "in her own kitchen"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. What is the man going to do?",
+     "options": [
+      "come back the next day",
+      "see a film at half past nine",
+      "go to another cinema",
+      "watch a film at home"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [
+    [
+     "ticket",
+     "the paper you need to go in",
+     "Two tickets, please.",
+     "lístek"
+    ]
+   ],
+   "ask": "What was the last film you saw?"
+  },
+  "cz": {
+   "1. Where does Emma think her glasses are?": "Kde si Emma myslí, že má brýle?",
+   "2. What is the man going to do?": "Co muž udělá?"
+  },
+  "why": [
+   [
+    0,
+    "She put them “on your kitchen table”, and she is talking to Paul.",
+    "Nechala je u Paula na kuchyňském stole."
+   ],
+   [
+    1,
+    "“We’ll try again tomorrow”.",
+    "Zkusí to zase zítra."
+   ]
+  ]
+ },
+ "hid-les-mat-1-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 1: an easy one",
+   "description": "Choose the right picture.",
+   "audio": "audio/hid-les-mat-1-easy.mp3",
+   "before": "Say the names of the pictures first.",
+   "speakers": [
+    "Man",
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Man",
+     "Would you like tea or coffee?"
+    ],
+    [
+     "Woman",
+     "Neither, thanks. It’s too hot. Could I just have a glass of milk?"
+    ]
+   ],
+   "items": [
+    {
+     "q": "What does the woman want?",
+     "options": [
+      "pic:1f95b milk",
+      "pic:1f375 tea",
+      "pic:2615 coffee",
+      "pic:1f377 wine"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What does the woman want?": "Co si žena přeje?"
+  },
+  "why": [
+   [
+    0,
+    "“Could I just have a glass of milk?”",
+    "Chce jen sklenici mléka."
+   ]
+  ]
+ },
+ "hid-les-mat-1-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 1: like in the test",
+   "description": "Choose the right picture.",
+   "audio": "audio/hid-les-mat-1-exam.mp3",
+   "before": "Say the names of the pictures first. Two or three of them will be mentioned.",
+   "speakers": [
+    "Woman",
+    "Man"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "What did you do on Sunday? Did you go skiing?"
+    ],
+    [
+     "Man",
+     "We wanted to, but there wasn’t enough snow. So we took the bikes out, and after ten minutes mine broke."
+    ],
+    [
+     "Woman",
+     "Oh no. So you went home?"
+    ],
+    [
+     "Man",
+     "No, we left them at my brother’s and went to the swimming pool with his kids. I can still feel it in my arms."
+    ]
+   ],
+   "items": [
+    {
+     "q": "What did the man spend Sunday doing?",
+     "options": [
+      "pic:1f3ca swimming",
+      "pic:26f7 skiing",
+      "pic:1f6b4 cycling",
+      "pic:1f3c3 running"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What did the man spend Sunday doing?": "Co muž v neděli dělal?"
+  },
+  "why": [
+   [
+    0,
+    "There was no snow, the bike broke, and then they “went to the swimming pool”.",
+    "Sníh nebyl, kolo se rozbilo, a tak šli plavat."
+   ]
+  ]
+ },
+ "hid-les-mat-2-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 2: an easy one",
+   "description": "Is the sentence true or false?",
+   "audio": "audio/hid-les-mat-2-easy.mp3",
+   "before": "Which word in the sentence matters most?",
+   "speakers": [
+    "Woman",
+    "Man"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "Is that your sister in the photo?"
+    ],
+    [
+     "Man",
+     "No, that’s my cousin Eva. I haven’t got any sisters, only two brothers."
+    ]
+   ],
+   "items": [
+    {
+     "q": "The man has a sister.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "The man has a sister.": "Muž má sestru."
+  },
+  "why": [
+   [
+    0,
+    "“I haven’t got any sisters”.",
+    "Sestru nemá, jen dva bratry."
+   ]
+  ]
+ },
+ "hid-les-mat-2-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 2: like in the test",
+   "description": "Is the sentence true or false?",
+   "audio": "audio/hid-les-mat-2-exam.mp3",
+   "before": "Which word in the sentence matters most?",
+   "speakers": [
+    "Man",
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Man",
+     "How’s your new flat?"
+    ],
+    [
+     "Woman",
+     "Small, and the neighbours have a drum kit. But I walk to work in five minutes. I used to spend two hours a day on trains."
+    ],
+    [
+     "Man",
+     "So you don’t regret it?"
+    ],
+    [
+     "Woman",
+     "I did, for about a week. Now you couldn’t pay me to go back."
+    ]
+   ],
+   "items": [
+    {
+     "q": "The woman would like to return to her old flat.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "The woman would like to return to her old flat.": "Žena by se chtěla vrátit do starého bytu."
+  },
+  "why": [
+   [
+    0,
+    "“You couldn’t pay me to go back”. She felt sorry only for a week.",
+    "Zpátky by nešla ani za peníze. Litovala jen asi týden."
+   ]
+  ]
+ },
+ "hid-les-mat-3-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 3: an easy one",
+   "description": "Answer with three words at most.",
+   "audio": "audio/hid-les-mat-3-easy.mp3",
+   "before": "What are you looking for: a number, a day or a place?",
+   "speakers": [
+    "Guide"
+   ],
+   "lines": [
+    [
+     "Guide",
+     "The castle is about three kilometres from here. We’ll meet in front of the post office and walk there together."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Where will the group meet?",
+     "type": "text",
+     "answer": [
+      "in front of the post office",
+      "the post office",
+      "post office",
+      "at the post office",
+      "outside the post office",
+      "in front of post office"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Where will the group meet?": "Kde se skupina sejde?"
+  },
+  "why": [
+   [
+    0,
+    "“We’ll meet in front of the post office”. Two words are enough: post office.",
+    "Před poštou. Stačí dvě slova: post office."
+   ]
+  ]
+ },
+ "hid-les-mat-3-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 3: like in the test",
+   "description": "Answer with three words at most.",
+   "audio": "audio/hid-les-mat-3-exam.mp3",
+   "before": "What are you looking for: a number, a day or a place?",
+   "speakers": [
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "Thank you for calling Harbour Cinema. Tickets for the Friday show normally cost nine pounds, and students pay seven. This Friday, however, we’re celebrating our birthday, so everybody pays only five pounds fifty."
+    ]
+   ],
+   "items": [
+    {
+     "q": "How much is a ticket this Friday?",
+     "type": "text",
+     "answer": [
+      "5.50",
+      "£5.50",
+      "5,50",
+      "five pounds fifty",
+      "five fifty",
+      "5.50 pounds",
+      "£5,50",
+      "5 pounds 50"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "How much is a ticket this Friday?": "Kolik stojí lístek tento pátek?"
+  },
+  "why": [
+   [
+    0,
+    "Nine and seven are the usual prices: this Friday “everybody pays only five pounds fifty”.",
+    "Devět a sedm jsou běžné ceny, tento pátek platí všichni 5,50."
+   ]
+  ]
+ },
+ "hid-les-mat-4-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 4: an easy one",
+   "description": "Choose A, B, C or D.",
+   "audio": "audio/hid-les-mat-4-easy.mp3",
+   "before": "Read the question and the four answers first.",
+   "speakers": [
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "Hello, it’s Mrs Green from number six. Your dog’s in my garden again. He’s lovely, but he’s eating my flowers. Could you come and get him, please?"
+    ]
+   ],
+   "items": [
+    {
+     "q": "What does Mrs Green want?",
+     "options": [
+      "that somebody takes the dog home",
+      "a dog like this one",
+      "some new flowers",
+      "help in the garden"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What does Mrs Green want?": "Co chce paní Greenová?"
+  },
+  "why": [
+   [
+    0,
+    "“Could you come and get him, please?”",
+    "Aby si pro psa někdo přišel."
+   ]
+  ]
+ },
+ "hid-les-mat-4-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "B1",
+   "pack": "Maturita: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "maturita: exam practice"
+   ],
+   "title": "Lesson, Part 4: like in the test",
+   "description": "Choose A, B, C or D.",
+   "audio": "audio/hid-les-mat-4-exam.mp3",
+   "before": "Read the question and the four answers first.",
+   "speakers": [
+    "Man",
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Man",
+     "Shall we take the train on Saturday? It’s the fastest."
+    ],
+    [
+     "Woman",
+     "Have you seen the prices? We could ask your dad for the car."
+    ],
+    [
+     "Man",
+     "He needs it. And the bus takes five hours."
+    ],
+    [
+     "Woman",
+     "I know, but it’s a third of the price, and we can sleep on the way."
+    ],
+    [
+     "Man",
+     "Fine. But you’re buying the sandwiches."
+    ]
+   ],
+   "items": [
+    {
+     "q": "How are they going to travel?",
+     "options": [
+      "by bus",
+      "by train",
+      "by car",
+      "by plane"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "How are they going to travel?": "Jak pojedou?"
+  },
+  "why": [
+   [
+    0,
+    "The woman says it is “a third of the price”, and he agrees: “Fine”.",
+    "Autobus stojí třetinu a muž souhlasí."
+   ]
+  ]
  }
 }

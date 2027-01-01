@@ -1,0 +1,112 @@
+# mat-l1-everyday | B1 | Maturita: exam practice | Maturita Part 1: which picture? | Maturita, část 1: který obrázek? | Choose the right picture.
+before: You will hear four short recordings. Choose one picture for each.
+Woman/f1: One. Are you ready? The film starts in half an hour.
+Man/m1: Almost. I’ve got my phone and the tickets, but I can’t find my glasses anywhere.
+Woman/f1: They’re on your head, darling.
+Man/m1: Oh. And what about the keys? I had them in my hand a minute ago.
+Woman/f1: I’ve got mine, we don’t need two sets. Come on, you can look for yours when we get back.
+Man/m1: Two. What can I get you?
+Woman/f1: What’s the soup today?
+Man/m1: Tomato. But I’m afraid we’ve just sold the last bowl. The pizza’s very good.
+Woman/f1: I had pizza yesterday. Is there any fish in the salad?
+Man/m1: Yes, tuna.
+Woman/f1: I don’t eat fish. Then I’ll have a burger, please, but without onion.
+Coach/m1: Three. Hello, everybody, this is Coach Evans. I’m sorry to say that we can’t play football this afternoon. It stopped raining an hour ago, but the grass is still under water. The sports hall is full, because the basketball team is training for Saturday, so that isn’t possible either.
+Coach/m1: But I don’t want you to sit at home. Bring your swimming things and meet me at the pool at four. And no, Martin, we can’t play tennis instead. I know you’re going to ask.
+Girl/f1: Four. Grandpa, is that you in the photo? You look so young! Did you work on a farm?
+Grandpa/m1: Only in the summer, when I was at school. I wanted to be a pilot, but my eyes weren’t good enough.
+Girl/f1: So you became a doctor.
+Grandpa/m1: No, that was your grandmother. I drove a train for forty years, and I loved every day of it. Well, almost every day.
+Girl/f1: And you still can’t park a car.
+? 1. What can’t the man find? | pic:1f511 a key | pic:1f453 glasses | pic:1f4f1 a phone | pic:1f39f tickets | Co muž nemůže najít? | The glasses are on his head, but the keys are still missing: “you can look for yours when we get back”. | Brýle má na hlavě, ale klíče pořád chybí.
+? 2. What is the woman going to eat? | pic:1f354 a burger | pic:1f355 pizza | pic:1f372 soup | pic:1f957 a salad | Co si žena dá k jídlu? | “I’ll have a burger”. The soup is gone and there is fish in the salad. | Dá si burger. Polévka došla a v salátu je ryba.
+? 3. What are the students going to do this afternoon? | pic:1f3ca swimming | pic:26bd football | pic:1f3c0 basketball | pic:1f3be tennis | Co budou studenti dělat odpoledne? | “Bring your swimming things and meet me at the pool”. | Mají si vzít plavky a přijít k bazénu.
+? 4. What was Grandpa’s job? | pic:1f686 a train | pic:1f69c a tractor | pic:2708 a plane | pic:1f9d1-200d-2695-fe0f a doctor | Jakou práci měl dědeček? | “I drove a train for forty years”. The farm was only a summer job. | Čtyřicet let řídil vlak. Farma byla jen letní brigáda.
+w set | a group of things that belong together | We don’t need two sets of keys. | sada
+w bowl | a deep round dish for soup | We’ve just sold the last bowl. | miska
+w become | start to be | So you became a doctor. | stát se (kým)
+ask: What do you lose most often?
+
+# mat-l1-plans | B1 | Maturita: exam practice | Maturita Part 1: plans and problems | Maturita, část 1: plány a potíže | Choose the right picture.
+before: You will hear four short recordings. Choose one picture for each.
+Man/m1: One. So, Saturday. Are we still going to the lake with the tent?
+Woman/f1: I’ve just looked at the forecast. They promised sunshine all week, but now they say there’s going to be a storm on Saturday night.
+Man/m1: A bit of rain won’t kill us.
+Woman/f1: The thunder nearly did last time. I didn’t sleep at all. Let’s go in winter, when there’s only snow.
+Woman/f1: Two. Good morning, can I help you?
+Man/m1: Yes, I bought this jumper here on Monday, and there’s a hole in the sleeve.
+Woman/f1: I’m so sorry. Would you like another one?
+Man/m1: You haven’t got my size any more. I was thinking of that blue shirt instead, but it’s too expensive. How much are the scarves?
+Woman/f1: The same price as your jumper.
+Man/m1: Great, then I’ll take the red one. And I’ll look at the hats next time.
+Man/m1: Three. Excuse me, is this where I can get a new bank card?
+Woman/f1: I’m afraid the bank moved last month. This is a hotel now.
+Man/m1: Oh no. Is it far?
+Woman/f1: Not at all. Go past the school and turn left at the hospital. You’ll see it opposite the supermarket.
+Man/m1: Thank you. And have you got a free room, just in case I don’t find it?
+Rosie/f1: Four. Hi Mum, it’s Rosie. Don’t worry, I’m fine. You were right about the ice, though. We were walking home from the swimming pool, and Lily wanted to take a photo of me.
+Rosie/f1: I stepped back, fell down and hurt my arm. I hit my head a bit too, but my hat saved me. The doctor says nothing’s broken, and I can go to school tomorrow. I can’t write with this hand, though, so I think I should stay at home. What do you think?
+? 1. What will the weather be like on Saturday night? | pic:26c8 a storm | pic:2600 sunshine | pic:2744 snow | pic:1f32b fog | Jaké bude počasí v sobotu v noci? | “There’s going to be a storm on Saturday night”. The sunshine was the old forecast. | Bude bouřka. Slunce slibovala stará předpověď.
+? 2. What does the man take home from the shop? | pic:1f9e3 a scarf | pic:1f455 a shirt | pic:1f9e2 a hat | pic:1f9e5 a jacket | Co si muž odnese z obchodu? | He asks about the scarves and says “I’ll take the red one”. | Ptá se na šály a vezme si červenou.
+? 3. Where are the man and the woman talking? | pic:1f3e8 a hotel | pic:1f3e6 a bank | pic:1f3eb a school | pic:1f3e5 a hospital | Kde spolu muž a žena mluví? | “This is a hotel now”. He is still looking for the bank. | Jsou v hotelu, banku muž teprve hledá.
+? 4. What has Rosie hurt? | pic:1f4aa an arm | pic:1f9b5 a leg | pic:1f441 an eye | pic:1f9b7 a tooth | Co si Rosie poranila? | “I stepped back, fell down and hurt my arm”. | Uklouzla a poranila si ruku.
+w forecast | what people say the weather will be like | I’ve just looked at the forecast. | předpověď
+w sleeve | the part of a shirt that covers your arm | There’s a hole in the sleeve. | rukáv
+w opposite | on the other side of the street | It’s opposite the supermarket. | naproti
+ask: Do you check the weather forecast before you go out?
+
+# mat-l2-bakery | B1 | Maturita: exam practice | Maturita Part 2: the night baker | Maturita, část 2: noční pekařka | Are the sentences true or false?
+before: You will hear a radio interview with Ellen, who has a bakery. Decide if each sentence is true or false.
+Host/m1: With me today is Ellen Marsh. Her bakery in Whitby was named the best in the county last month. Ellen, congratulations. Were you surprised?
+Ellen/f1: Very. I didn’t even know that we were in the competition. One of our customers had sent them a letter about us.
+Host/m1: Did you always want to be a baker?
+Ellen/f1: Not at all. I studied law, because my father is a lawyer. I finished the course, and then I worked in an office for exactly six weeks. I spent most of that time thinking about lunch.
+Host/m1: So what did you do?
+Ellen/f1: My aunt had a small bakery, and she needed somebody for the summer. I planned to stay for two months. That was eleven years ago.
+Host/m1: What did your father say?
+Ellen/f1: I was afraid to tell him. But he just asked if he could have free bread. He comes every Saturday, and he always takes more than he can eat.
+Host/m1: When does your day start?
+Ellen/f1: At two in the morning. People feel sorry for me, but I like it. The streets are empty and nobody calls me. What I don’t like is that I can’t go out with my friends in the evening. I’m in bed by seven.
+Host/m1: Seven! And do you do everything by yourself?
+Ellen/f1: I did at first. Now there are four of us. My brother joined us last year. He can’t bake at all, he burns toast, but he’s wonderful with customers.
+Host/m1: What do people buy most?
+Ellen/f1: Everybody talks about our chocolate cake, and newspapers write about it. But what we really sell most is ordinary brown bread. We make three hundred loaves a day, and by noon they’re all gone.
+Host/m1: And what if something is left in the evening?
+Ellen/f1: We don’t throw anything away. A man from a home for old people picks it up at closing time.
+Host/m1: So what’s next? A second shop?
+Ellen/f1: People keep asking me that. I’d rather have one good shop than two average ones. But we’re going to start baking courses in the spring. The first one is already full.
+? 1. Ellen entered the competition herself. | False | True | Ellen se do soutěže přihlásila sama. | “One of our customers had sent them a letter about us”. | Napsal tam jeden ze zákazníků.
+? 2. Ellen left university before the end of her studies. | False | True | Ellen odešla z univerzity před koncem studia. | “I finished the course”. | Školu dokončila.
+? 3. At first Ellen wanted to work at the bakery only for a short time. | True | False | Ellen chtěla v pekárně nejdřív pracovat jen krátce. | “I planned to stay for two months”. | Plánovala zůstat dva měsíce.
+? 4. Ellen’s father was angry when she became a baker. | False | True | Ellenin otec se zlobil, že se stala pekařkou. | She was afraid, but “he just asked if he could have free bread”. | Bála se, ale on se jen zeptal, jestli bude mít chleba zadarmo.
+? 5. Ellen is unhappy about getting up at night. | False | True | Ellen vadí, že musí v noci vstávat. | “People feel sorry for me, but I like it”. | Lidé ji litují, ale jí se to líbí.
+? 6. Ellen’s brother helps her with the baking. | False | True | Bratr Ellen pomáhá s pečením. | “He can’t bake at all”. He works with the customers. | Péct vůbec neumí, stará se o zákazníky.
+? 7. The bakery sells more bread than chocolate cake. | True | False | Pekárna prodá víc chleba než čokoládového dortu. | “What we really sell most is ordinary brown bread”. | Nejvíc se prodává obyčejný tmavý chléb.
+? 8. Ellen is going to open another shop in the spring. | False | True | Ellen na jaře otevře další obchod. | In the spring they are going to “start baking courses”. | Na jaře začnou kurzy pečení.
+w loaf (loaves) | one whole piece of bread | We make three hundred loaves a day. | bochník
+w average | not special, not very good | I’d rather have one good shop than two average ones. | průměrný
+w join | start to work with somebody or become a member | My brother joined us last year. | přidat se
+ask: Would you like a job that starts at two in the morning?
+
+# mat-l3-lighthouse | B1 | Maturita: exam practice | Maturita Part 3: a night in a lighthouse | Maturita, část 3: noc v majáku | Answer with three words at most.
+before: You will hear a guide talking about a lighthouse where you can sleep. Write three words at most. You can write numbers as numbers.
+Guide/f1: Good morning, everybody, and welcome to Gull Point. My name’s Alice, and I’ll show you around before you go to your rooms.
+Guide/f1: The lighthouse was built in eighteen fifty-two. In nineteen seventy-four it got an automatic light, and the last keeper moved out. After that it was empty for many years.
+Guide/f1: There are a hundred and sixty-five steps to the top, so please wear good shoes. The lift you can see over there is only for food and luggage.
+Guide/f1: Your rooms are in the old keeper’s house. Each of them has the name of a bird. They used to have the names of ships, but all of those ships had sunk, and some guests didn’t like that.
+Guide/f1: Breakfast is from eight to ten in the kitchen. If you want to see the sunrise from the top, which I really recommend, ask me for a flask of tea tonight. The sun comes up at about half past five.
+Guide/f1: You can’t swim here, because the water is too dangerous, and fishing is allowed only from the small beach. But we can lend you a bike, and that costs nothing.
+Guide/f1: There’s one thing you should know. When it’s foggy, the horn goes off every thirty seconds. Some people can’t sleep then, so you’ll find earplugs next to your bed.
+Guide/f1: And if you need anything during the night, please don’t shout, because I won’t hear you. Send a message to my colleague Owen. His address is his surname, Maddox, at gull point dot com. That’s M, A, double D, O, X.
+= 1. When was the lighthouse built? | 1852; in 1852; eighteen fifty-two; eighteen fifty two | Kdy maják postavili? | “The lighthouse was built in eighteen fifty-two”. The year 1974 is about the light. | V roce 1852. Rok 1974 se týká světla.
+= 2. How many steps are there to the top? | 165; a hundred and sixty-five; one hundred and sixty-five; a hundred and sixty five; one hundred and sixty five; 165 steps | Kolik schodů vede nahoru? | “There are a hundred and sixty-five steps”. | Sto šedesát pět.
+= 3. What is the lift for? | food and luggage; luggage and food; for food and luggage; for luggage and food | K čemu je výtah? | The lift “is only for food and luggage”. | Jen na jídlo a zavazadla.
+= 4. What are the rooms called after now? | birds; bird; a bird; names of birds; after birds | Podle čeho se pokoje jmenují teď? | “Each of them has the name of a bird”. The ships were before. | Podle ptáků, dřív to byly lodě.
+= 5. Where do guests have breakfast? | in the kitchen; the kitchen; kitchen; in kitchen | Kde hosté snídají? | “Breakfast is from eight to ten in the kitchen”. | V kuchyni.
+= 6. What can guests borrow for free? | a bike; bike; bikes; a bicycle; bicycle; bicycles | Co si hosté můžou půjčit zadarmo? | “We can lend you a bike, and that costs nothing”. | Kolo.
+= 7. How often does the horn go off when it is foggy? | every 30 seconds; every thirty seconds; 30 seconds; thirty seconds | Jak často se v mlze ozývá houkačka? | “The horn goes off every thirty seconds”. | Každých třicet sekund.
+= 8. What is the e-mail address? ___@gullpoint.com | maddox; maddox@gullpoint.com | Jaká je e-mailová adresa? | “M, A, double D, O, X”. | M, A, dvakrát D, O, X.
+w lighthouse | a tall building with a light that helps ships | The lighthouse was built in 1852. | maják
+w sink (sank, sunk) | go down under the water | All of those ships had sunk. | potopit se
+w lend | give something to somebody for some time | We can lend you a bike. | půjčit (někomu)
+ask: Would you like to sleep in a lighthouse?

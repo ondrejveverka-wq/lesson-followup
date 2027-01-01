@@ -279,7 +279,7 @@ function topicLink(k) {
 const topicTag = (k) => { const t = topicLink(k); return t ? `window.EX_TOPIC=${json(t)};` : ''; };
 function ownData(k) {
   if (k in ownCache) return ownCache[k];
-  const ex = EX[k]; if (FULL_TYPES.has(ex.type)) return (ownCache[k] = '');
+  const ex = EX[k]; if (FULL_TYPES.has(ex.type) && !(k in HID)) return (ownCache[k] = ''); /* a hidden text is in no data file, so its page must carry it */
   const cz = {}, why = (D.EXPLAIN || {})[k], add = (t) => { if (D.CZ_TR[t]) cz[t] = D.CZ_TR[t]; };
   (function walk(v) { if (typeof v === 'string') add(v); else if (v && typeof v === 'object') Object.values(v).forEach(walk); })(ex);
   const ph = D.lfPhoto(ex, false), rec = D.SPELL_AUDIO && D.SPELL_AUDIO.items[k];
@@ -292,7 +292,7 @@ function ownData(k) {
   return (ownCache[k] = s);
 }
 const DATA_TAG = /<script src="(?:exercises|cz-tr|vocab|photos|spell-audio|explain|drill|story)[^"]*" defer><\/script>\n?/g;
-const slim = (h) => h.replace(DATA_TAG, '').replace(/<link rel="stylesheet" href="story\.css[^"]*">/, '');
+const slim = (h, story) => (story ? h.replace(DATA_TAG, (t) => (/src="story\.js/.test(t) ? t : '')) : h.replace(DATA_TAG, '').replace(/<link rel="stylesheet" href="story\.css[^"]*">/, ''));
 /* practice/dict.json: the meanings of the words the site teaches, for "tap a word -> My words" (practice/words.js, review.js). word -> [meaning, Czech, example]; the first list that has a word wins. */
 {
   const dict = {}, put = (w, d, cz, x, head) => { const k = plain(w || '').toLowerCase().replace(/’/g, "'").trim(); if (!k || !(d || cz) || dict[k] || k.length > 28 || k.split(' ').length > 3 || /^img:|[.?!:;_…]/.test(k + String(d || '').slice(0, 4))) return; dict[k] = [plain(d || ''), cz ? plain(cz) : '', x ? plain(x) : ''].concat(head && head !== k ? [head] : []); };
@@ -345,7 +345,7 @@ ${related.length ? `<p>More on this topic: ${related.map((x) => `<a href="e/${x}
     .replace('<div class="wrap" id="app"></div>', body + '\n' + more)
     .replace(/<script src=/, () => `<script>window.EX_SLUG=${json(k)};${ownData(k) || nextData(k)}</script>\n<script src=`); /* the first script tag in the page: before every other script */
   if (hid) h = h.replace('index, follow, max-image-preview:large', 'noindex, nofollow').replace(`window.EX_SLUG=${json(k)};`, (m) => m + 'window.EX_HID=1;').replace(/<section class="wrap seo-more"[\s\S]*?<\/section>/, '');
-  if (ownData(k)) h = slim(h);
+  if (ownData(k)) h = slim(h, e.type === 'story');
   else h = h.replace(/<script src="explain\.js[^"]*" defer><\/script>\n?/, '').replace('</head>', () => { const why = (D.EXPLAIN || {})[k]; return `${why ? `<script>window.EXPLAIN={${json(k)}:${json(why)}};</script>` : ''}</head>`; }); /* stories: only their own reasons */
   W(`practice/e/${k}.html`, h); keepE.add(k + '.html');
 }
