@@ -5,7 +5,7 @@
   const A = window.ROADS, app = document.getElementById('way'); if (!A || !app) return;
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])), cz = (t) => (t ? `<span class="lfcz" lang="cs">${esc(t)}</span>` : '');
   const get = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } };
-  const IC = { road: '<path d="M5 21C5 15 19 16 19 10S9 8 9 3"/><path d="M9 3l-3 3M9 3l3 3"/>', star: '<path d="M12 3.500l2.600 5.400 5.900.800-4.300 4.100 1 5.900L12 16.900l-5.200 2.800 1-5.900L3.500 9.700l5.900-.800z"/>', cert: '<circle cx="12" cy="9" r="6"/><path d="M9 14.500L7.500 21.500 12 19l4.500 2.500L15 14.500M9.500 9l2 2 3.500-3.500"/>' };
+  const IC = { road: '<circle cx="4.500" cy="19.500" r="2"/><path d="M6.500 19.500H16a3.500 3.500 0 0 0 0-7H8a3.500 3.500 0 0 1 0-7h5.500"/><path d="M16.500 9V2l5 2.300-5 2.300"/>', star: '<path d="M12 3.500l2.600 5.400 5.900.800-4.300 4.100 1 5.900L12 16.900l-5.200 2.800 1-5.900L3.500 9.700l5.900-.800z"/>', cert: '<circle cx="12" cy="9" r="6"/><path d="M9 14.500L7.500 21.500 12 19l4.500 2.500L15 14.500M9.500 9l2 2 3.500-3.500"/>' };
   function draw() {
     const D = {}; (get('lf-done', []) || []).forEach((x) => { const [k, d] = String(x).split('|'); if (!(D[k] > d)) D[k] = d || ''; });
     const off = get('lf-road-off', {}) || {}, all = Object.keys(A.r);
