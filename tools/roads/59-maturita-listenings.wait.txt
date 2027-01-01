@@ -89,7 +89,7 @@ w join | start to work with somebody or become a member | My brother joined us l
 ask: Would you like a job that starts at two in the morning?
 
 # mat-l3-lighthouse | B1 | Maturita: exam practice | Maturita Part 3: a night in a lighthouse | Maturita, část 3: noc v majáku | Answer with three words at most.
-before: You will hear a guide talking about a lighthouse where you can sleep. Write three words at most. You can write numbers as numbers.
+before: You will hear a guide talking about a lighthouse where you can sleep. Write three words at most. You can write numbers as figures (7, not seven).
 Guide/f1: Good morning, everybody, and welcome to Gull Point. My name’s Alice, and I’ll show you around before you go to your rooms.
 Guide/f1: The lighthouse was built in eighteen fifty-two. In nineteen seventy-four it got an automatic light, and the last keeper moved out. After that it was empty for many years.
 Guide/f1: There are a hundred and sixty-five steps to the top, so please wear good shoes. The lift you can see over there is only for food and luggage.

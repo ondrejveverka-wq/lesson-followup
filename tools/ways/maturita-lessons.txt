@@ -30,7 +30,7 @@ exam: hid-les-mat-2-exam
 
 # les-mat-3 | B1 | Part 3: short answers | Část 3: krátké odpovědi
 want: You hear one longer recording and answer eight questions with three words at most. One answer is worth two points, so this part is worth sixteen. | Uslyšíš jednu delší nahrávku a na osm otázek odpovíš nejvýš třemi slovy. Jedna odpověď je za dva body, celá část za šestnáct.
-want: You can write numbers as numbers. | Čísla můžeš psát číslicemi.
+want: You can write numbers as figures (7, not seven). | Čísla můžeš psát číslicemi.
 how: Read the question and decide what is missing: a number, a day, a place, a thing, a name? | Přečti si otázku a řekni si, co hledáš: číslo, den, místo, věc, jméno?
 how: Write the word you hear. Don’t write a whole sentence. | Napiš slovo, které slyšíš. Nepiš celou větu.
 how: One name is spelled letter by letter. Practise the letters that Czechs mix up: A, E and I, then G and J. | Jedno jméno ti vyhláskují. Procvič si písmena, která se Čechům pletou: A, E a I, potom G a J.

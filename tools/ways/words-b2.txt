@@ -1,0 +1,143 @@
+# words2-health | B2 | Health and the body | Zdraví a tělo
+symptom | příznak | The first {symptom} was a high temperature. | Prvním příznakem byla vysoká teplota.
+side effect | vedlejší účinek | This medicine has one unpleasant {side effect}. | Ten lék má jeden nepříjemný vedlejší účinek.
+infection | infekce | The doctor said it was an ear {infection}. | Doktor řekl, že je to ušní infekce.
+surgeon | chirurg | The {surgeon} explained the operation to us. | Chirurg nám operaci vysvětlil.
+faint | omdlít | It was so hot that I thought I would {faint}. | Bylo takové horko, že jsem myslel, že omdlím.
+swollen | oteklý | My ankle was {swollen} for a week. | Týden jsem měl oteklý kotník.
+contagious | nakažlivý | Stay at home while you are {contagious}. | Zůstaň doma, dokud jsi nakažlivý.
+get over | dostat se z (nemoci) | It took her a month to {get over} the flu. | Trvalo jí měsíc, než se z chřipky dostala.
+cut down on | omezit | You should {cut down on} salt. | Měl bys omezit sůl.
+balanced diet | vyvážená strava | A {balanced diet} includes fruit and vegetables. | K vyvážené stravě patří ovoce a zelenina.
+
+# words2-work | B2 | Work and business | Práce a podnikání
+deadline | termín dokončení | We can’t miss the {deadline} on Friday. | Páteční termín nesmíme zmeškat.
+promotion | povýšení | She got a {promotion} after only a year. | Už po roce dostala povýšení.
+applicant | uchazeč | Each {applicant} had to take a test. | Každý uchazeč musel napsat test.
+temporary | dočasný | It is only a {temporary} job for the summer. | Je to jen dočasná práce na léto.
+profit | zisk | The company made a {profit} for the first time. | Firma měla poprvé zisk.
+hire | přijmout (do práce), najmout | They want to {hire} ten new drivers. | Chtějí přijmout deset nových řidičů.
+negotiate | vyjednávat | We had to {negotiate} a better price. | Museli jsme vyjednat lepší cenu.
+resign | podat výpověď, odstoupit | The manager had to {resign} after the scandal. | Ředitel musel po skandálu odstoupit.
+work overtime | dělat přesčas | I often {work overtime} before Christmas. | Před Vánoci často dělám přesčasy.
+qualifications | kvalifikace | He has the right {qualifications} for the job. | Má pro tu práci správnou kvalifikaci.
+
+# words2-travel | B2 | Travel | Cestování
+itinerary | plán cesty | Our {itinerary} includes three cities. | Náš plán cesty zahrnuje tři města.
+destination | cíl cesty | Iceland is a popular {destination} now. | Island je teď oblíbený cíl cest.
+off the beaten track | mimo turistické trasy | The village is {off the beaten track}. | Ta vesnice je mimo turistické trasy.
+breathtaking | úchvatný, dechberoucí | The view from the top is {breathtaking}. | Výhled z vrcholu je úchvatný.
+set off | vyrazit (na cestu) | We have to {set off} before sunrise. | Musíme vyrazit před východem slunce.
+stopover | mezipřistání, zastávka | We had a short {stopover} in Dubai. | Měli jsme krátké mezipřistání v Dubaji.
+vaccination | očkování | You need a {vaccination} for this country. | Do téhle země potřebuješ očkování.
+remote | odlehlý | They live on a {remote} island. | Žijí na odlehlém ostrově.
+sightseeing | prohlídka památek | We spent the whole day {sightseeing}. | Celý den jsme strávili prohlídkou památek.
+see off | vyprovodit (na nádraží, letiště) | We went to the airport to {see off} our friends. | Jeli jsme na letiště vyprovodit kamarády.
+
+# words2-media | B2 | News and media | Zprávy a média
+headline | titulek | The {headline} was bigger than the article. | Titulek byl větší než článek.
+source | zdroj | Always check the {source} of the information. | Vždycky si ověř zdroj informace.
+biased | zaujatý | The report was clearly {biased}. | Ta zpráva byla očividně zaujatá.
+go viral | rozšířit se po internetu | You never know which video will {go viral}. | Nikdy nevíš, které video se rozšíří po internetu.
+broadcast | vysílat | They {broadcast} the match live every year. | Ten zápas každý rok vysílají živě.
+censorship | cenzura | Writers protested against {censorship}. | Spisovatelé protestovali proti cenzuře.
+press conference | tisková konference | The minister left the {press conference} early. | Ministr odešel z tiskové konference dřív.
+subscribe to | předplatit si, odebírat | Did you {subscribe to} his channel? | Začal jsi odebírat jeho kanál?
+reliable | spolehlivý | Is this website a {reliable} source? | Je tenhle web spolehlivý zdroj?
+rumour | fáma, drb | It was only a {rumour}, nothing more. | Byla to jen fáma, nic víc.
+
+# words2-feelings | B2 | Feelings | Pocity
+relieved | (člověk) kterému se ulevilo | I was {relieved} to hear you were safe. | Ulevilo se mi, když jsem slyšel, že jsi v pořádku.
+furious | rozzuřený | Dad was {furious} about the broken window. | Táta byl rozzuřený kvůli rozbitému oknu.
+anxious | úzkostný, nervózní | She gets {anxious} before every flight. | Před každým letem je nervózní.
+envy | závidět | I don’t {envy} people who work at night. | Nezávidím lidem, kteří pracují v noci.
+ashamed of | stydící se za | He was {ashamed of} what he had said. | Styděl se za to, co řekl.
+overwhelmed | zahlcený (moc věcí najednou) | I felt {overwhelmed} by all the work. | Cítil jsem se zahlcený vší tou prací.
+cheer up | rozveselit | I baked a cake to {cheer up} my sister. | Upekl jsem dort, abych rozveselil sestru.
+homesick | kterému se stýská po domově | On the first evening I was terribly {homesick}. | První večer se mi strašně stýskalo po domově.
+grateful | vděčný | We are {grateful} for your help. | Jsme vděční za vaši pomoc.
+burst into tears | rozplakat se | She read the letter and {burst into tears}. | Přečetla si dopis a rozplakala se.
+
+# words2-weather | B2 | Weather and nature | Počasí a příroda
+drought | sucho | The {drought} destroyed most of the corn. | Sucho zničilo většinu kukuřice.
+heatwave | vlna veder | The {heatwave} lasted three weeks. | Vlna veder trvala tři týdny.
+shower | přeháňka | There may be a {shower} in the afternoon. | Odpoledne může přijít přeháňka.
+weather forecast | předpověď počasí | The {weather forecast} was wrong again. | Předpověď počasí zase nevyšla.
+habitat | přirozené prostředí | The road destroyed the {habitat} of the birds. | Silnice zničila přirozené prostředí těch ptáků.
+extinct | vyhynulý | This kind of lizard is already {extinct}. | Tenhle druh ještěrky už vyhynul.
+clear up | vyjasnit se | I hope it will {clear up} before the match. | Doufám, že se před zápasem vyjasní.
+renewable | obnovitelný | Wind is a {renewable} source of energy. | Vítr je obnovitelný zdroj energie.
+landslide | sesuv půdy | The {landslide} blocked the road. | Sesuv půdy zablokoval silnici.
+freezing | mrazivý | We waited in the {freezing} wind for an hour. | Hodinu jsme čekali v mrazivém větru.
+
+# words2-city | B2 | City and home | Město a bydlení
+outskirts | okraj města | We live on the {outskirts} of Olomouc. | Bydlíme na okraji Olomouce.
+pedestrian | chodec | The driver didn’t see the {pedestrian}. | Řidič chodce neviděl.
+landlord | pronajímatel, domácí | The {landlord} wants the money by Friday. | Domácí chce peníze do pátku.
+commute | dojíždět | I {commute} to work by train. | Do práce dojíždím vlakem.
+spacious | prostorný | The flat is {spacious} and full of light. | Byt je prostorný a plný světla.
+run-down | zchátralý | The station is old and {run-down}. | Nádraží je staré a zchátralé.
+mortgage | hypotéka | They still pay a {mortgage} on the house. | Pořád splácejí hypotéku na dům.
+do up | zrekonstruovat, opravit | They bought an old cottage to {do up}. | Koupili starou chalupu na opravu.
+residential area | obytná čtvrť | It is a quiet {residential area} with two parks. | Je to klidná obytná čtvrť se dvěma parky.
+facilities | vybavení, zázemí | The town has excellent sports {facilities}. | Město má výborné sportovní zázemí.
+
+# words2-science | B2 | Science and technology | Věda a technologie
+research | výzkum | More {research} is needed to be sure. | Abychom měli jistotu, je potřeba další výzkum.
+breakthrough | průlom | It was a {breakthrough} in medicine. | Byl to průlom v medicíně.
+device | přístroj, zařízení | This small {device} measures your sleep. | Tenhle malý přístroj měří spánek.
+carry out | provést (pokus, výzkum) | They will {carry out} the experiment twice. | Ten pokus provedou dvakrát.
+evidence | důkazy | There is no {evidence} that it works. | Neexistují důkazy, že to funguje.
+cutting-edge | špičkový, nejmodernější | The hospital uses {cutting-edge} technology. | Nemocnice používá nejmodernější technologii.
+store | ukládat | Where does the phone {store} the photos? | Kam telefon ukládá fotky?
+artificial intelligence | umělá inteligence | They use {artificial intelligence} to read old letters. | Ke čtení starých dopisů používají umělou inteligenci.
+break down | porouchat se | Old computers {break down} more often. | Staré počítače se porouchají častěji.
+out of date | zastaralý | The software was completely {out of date}. | Ten software byl úplně zastaralý.
+
+# words2-crime | B2 | Crime and society | Zločin a společnost
+witness | svědek | The only {witness} was a taxi driver. | Jediným svědkem byl taxikář.
+suspect | podezřelý (člověk) | The {suspect} refused to answer. | Podezřelý odmítl odpovídat.
+guilty | vinný | The court found him {guilty}. | Soud ho uznal vinným.
+commit a crime | spáchat zločin | Why do people {commit a crime} like this? | Proč lidé páchají takové zločiny?
+sentence | trest (rozsudek) | He got a two-year {sentence}. | Dostal dvouletý trest.
+burglary | vloupání | There was a {burglary} in our street. | V naší ulici došlo k vloupání.
+get away with | (beztrestně) projít někomu | They won’t {get away with} this. | Tohle jim neprojde.
+inequality | nerovnost | The book is about {inequality} between rich and poor. | Kniha je o nerovnosti mezi bohatými a chudými.
+homeless | bez domova | The centre helps {homeless} people. | Centrum pomáhá lidem bez domova.
+break the law | porušit zákon | If you copy it, you {break the law}. | Když to zkopíruješ, porušíš zákon.
+
+# words2-arts | B2 | Music, film and books | Hudba, film a knihy
+plot | děj | The {plot} was hard to follow. | Děj se špatně sledoval.
+review | recenze | I read a {review} before I buy a book. | Než si koupím knihu, přečtu si recenzi.
+sequel | pokračování | The {sequel} was worse than the first film. | Pokračování bylo horší než první film.
+lyrics | text písně | I love the {lyrics} of this song. | Miluju text téhle písničky.
+main character | hlavní postava | The {main character} is a retired pilot. | Hlavní postavou je pilot v důchodu.
+based on | natočený (napsaný) podle | The film is {based on} a true story. | Film je natočený podle skutečného příběhu.
+set in | odehrávající se v | The novel is {set in} Prague in 1938. | Román se odehrává v Praze roku 1938.
+soundtrack | filmová hudba | The {soundtrack} won an Oscar. | Filmová hudba získala Oscara.
+gripping | napínavý, strhující | It was so {gripping} that I read all night. | Bylo to tak napínavé, že jsem četl celou noc.
+masterpiece | mistrovské dílo | Critics called the painting a {masterpiece}. | Kritici označili obraz za mistrovské dílo.
+
+# words2-money | B2 | Money | Peníze
+debt | dluh | It took him years to pay off the {debt}. | Trvalo mu roky, než splatil dluh.
+loan | půjčka | We needed a {loan} to buy the car. | Na koupi auta jsme potřebovali půjčku.
+income | příjem | Their {income} depends on the weather. | Jejich příjem závisí na počasí.
+get by on | vyžít s (penězi) | I can {get by on} very little money. | Vyžiju s velmi málo penězi.
+wealthy | bohatý, zámožný | She comes from a {wealthy} family. | Pochází ze zámožné rodiny.
+be worth | mít cenu (hodnotu) | This old coin could {be worth} a fortune. | Tahle stará mince by mohla mít obrovskou cenu.
+bargain | výhodná koupě | At this price it is a real {bargain}. | Za tuhle cenu je to opravdu výhodná koupě.
+invest | investovat | They want to {invest} in a small hotel. | Chtějí investovat do malého hotelu.
+tax | daň | You have to pay {tax} on your income. | Z příjmu se musí platit daň.
+go bankrupt | zkrachovat | The firm will {go bankrupt} without help. | Bez pomoci firma zkrachuje.
+
+# words2-clothes | B2 | Clothes and fashion | Oblečení a móda
+outfit | oblečení (jako celek) | She wore a new {outfit} to the party. | Na večírek si vzala nové oblečení.
+suit | slušet | Blue and green really {suit} you. | Modrá a zelená ti opravdu sluší.
+fit | padnout (velikostí) | These jeans don’t {fit} me any more. | Tyhle džíny už mi nepadnou.
+match | ladit s | The shoes don’t {match} your bag. | Boty ti neladí s kabelkou.
+casual | neformální, pohodlný | You can wear {casual} clothes on Fridays. | V pátek můžeš nosit neformální oblečení.
+worn out | obnošený, prošoupaný | My favourite boots are {worn out}. | Moje oblíbené boty jsou prošoupané.
+sleeve | rukáv | There is a hole in the left {sleeve}. | Na levém rukávu je díra.
+dress up | hezky se obléknout | You don’t have to {dress up} for dinner. | K večeři se nemusíš nijak strojit.
+be in fashion | být v módě | Wide trousers will {be in fashion} next year. | Příští rok budou v módě široké kalhoty.
+fabric | látka | The {fabric} feels like silk. | Ta látka je na dotek jako hedvábí.

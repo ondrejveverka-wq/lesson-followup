@@ -70,7 +70,7 @@ w ferry | a boat that carries people and cars | You could come by train and ferr
 ask: Would you like to study in another country for a few months?
 
 # hid-mat-test-3 | B1 | Maturita: exam practice | Our test, Part 3: the library bus | Náš test, část 3: pojízdná knihovna | Answer with three words at most.
-before: You will hear a radio reporter talking about Nora Blake and her library bus. Write three words at most. You can write numbers as numbers.
+before: You will hear a radio reporter talking about Nora Blake and her library bus. Write three words at most. You can write numbers as figures (7, not seven).
 Reporter/m1: Good afternoon, this is Radio Six. Today I’d like to tell you about Nora Blake, who drives a library. Yes, you heard me right. It’s an old bus, and there are four thousand books in it.
 Reporter/m1: Nora wasn’t always a librarian. Her mother was one, and that was exactly why Nora didn’t want to do it. For nineteen years she worked as a taxi driver in Leeds.
 Reporter/m1: The bus is older than many of her readers. It was built in nineteen eighty-eight, and it used to take children to school. Nora bought it in twenty sixteen for six hundred pounds. The repairs were much more expensive.

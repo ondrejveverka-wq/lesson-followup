@@ -277,3 +277,243 @@ The tiger is an ___ animal. (ohrožený) | endangered | Tygr je ohrožené zví�
 We crossed the ___ without a passport check. (hranice) | border | Hranici jsme přejeli bez kontroly pasů. | We crossed the border without a passport check. | hranice = border
 We should ___ old trees. (chránit) | protect | Měli bychom chránit staré stromy. | We should protect old trees. | chránit = protect
 Winters by the sea are usually ___. (mírný) | mild | Zimy u moře bývají mírné. | Winters by the sea are usually mild. | mírný (o počasí) = mild
+
+# words2-health-quiz | quiz | B2 | Words by theme | Health and the body: choose the word | Zdraví a tělo: vyber slovo | Choose the word that means the same as the Czech one.
+The first ___ was a high temperature. (příznak) | symptom | surgeon | side effect | Prvním příznakem byla vysoká teplota. | The first symptom was a high temperature. | příznak = symptom
+This medicine has one unpleasant ___. (vedlejší účinek) | side effect | infection | symptom | Ten lék má jeden nepříjemný vedlejší účinek. | This medicine has one unpleasant side effect. | vedlejší účinek = side effect
+The doctor said it was an ear ___. (infekce) | infection | balanced diet | surgeon | Doktor řekl, že je to ušní infekce. | The doctor said it was an ear infection. | infekce = infection
+The ___ explained the operation to us. (chirurg) | surgeon | symptom | infection | Chirurg nám operaci vysvětlil. | The surgeon explained the operation to us. | chirurg = surgeon
+It was so hot that I thought I would ___. (omdlít) | faint | get over | cut down on | Bylo takové horko, že jsem myslel, že omdlím. | It was so hot that I thought I would faint. | omdlít = faint
+My ankle was ___ for a week. (oteklý) | swollen | contagious | cut down on | Týden jsem měl oteklý kotník. | My ankle was swollen for a week. | oteklý = swollen
+Stay at home while you are ___. (nakažlivý) | contagious | swollen | balanced diet | Zůstaň doma, dokud jsi nakažlivý. | Stay at home while you are contagious. | nakažlivý = contagious
+It took her a month to ___ the flu. (dostat se z) | get over | faint | cut down on | Trvalo jí měsíc, než se z chřipky dostala. | It took her a month to get over the flu. | dostat se z (nemoci) = get over
+You should ___ salt. (omezit) | cut down on | get over | faint | Měl bys omezit sůl. | You should cut down on salt. | omezit = cut down on
+A ___ includes fruit and vegetables. (vyvážená strava) | balanced diet | infection | symptom | K vyvážené stravě patří ovoce a zelenina. | A balanced diet includes fruit and vegetables. | vyvážená strava = balanced diet
+
+# words2-health-gap | gap | B2 | Words by theme | Health and the body: write the word | Zdraví a tělo: napiš slovo | Write the English word. Check the spelling.
+The first ___ was a high temperature. (příznak) | symptom | Prvním příznakem byla vysoká teplota. | The first symptom was a high temperature. | příznak = symptom
+The doctor said it was an ear ___. (infekce) | infection | Doktor řekl, že je to ušní infekce. | The doctor said it was an ear infection. | infekce = infection
+It was so hot that I thought I would ___. (omdlít) | faint; pass out | Bylo takové horko, že jsem myslel, že omdlím. | It was so hot that I thought I would faint. | omdlít = faint
+Stay at home while you are ___. (nakažlivý) | contagious; infectious | Zůstaň doma, dokud jsi nakažlivý. | Stay at home while you are contagious. | nakažlivý = contagious
+You should ___ salt. (omezit) | cut down on; reduce; limit; cut back on; cut | Měl bys omezit sůl. | You should cut down on salt. | omezit = cut down on
+A ___ includes fruit and vegetables. (vyvážená strava) | balanced diet | K vyvážené stravě patří ovoce a zelenina. | A balanced diet includes fruit and vegetables. | vyvážená strava = balanced diet
+
+# words2-work-quiz | quiz | B2 | Words by theme | Work and business: choose the word | Práce a podnikání: vyber slovo | Choose the word that means the same as the Czech one.
+We can’t miss the ___ on Friday. (termín dokončení) | deadline | promotion | qualifications | Páteční termín nesmíme zmeškat. | We can’t miss the deadline on Friday. | termín dokončení = deadline
+She got a ___ after only a year. (povýšení) | promotion | profit | applicant | Už po roce dostala povýšení. | She got a promotion after only a year. | povýšení = promotion
+Each ___ had to take a test. (uchazeč) | applicant | qualifications | promotion | Každý uchazeč musel napsat test. | Each applicant had to take a test. | uchazeč = applicant
+It is only a ___ job for the summer. (dočasný) | temporary | negotiate | deadline | Je to jen dočasná práce na léto. | It is only a temporary job for the summer. | dočasný = temporary
+The company made a ___ for the first time. (zisk) | profit | promotion | qualifications | Firma měla poprvé zisk. | The company made a profit for the first time. | zisk = profit
+They want to ___ ten new drivers. (přijmout, najmout) | hire | work overtime | negotiate | Chtějí přijmout deset nových řidičů. | They want to hire ten new drivers. | přijmout (do práce), najmout = hire
+We had to ___ a better price. (vyjednávat) | negotiate | resign | hire | Museli jsme vyjednat lepší cenu. | We had to negotiate a better price. | vyjednávat = negotiate
+The manager had to ___ after the scandal. (podat výpověď, odstoupit) | resign | work overtime | negotiate | Ředitel musel po skandálu odstoupit. | The manager had to resign after the scandal. | podat výpověď, odstoupit = resign
+I often ___ before Christmas. (dělat přesčas) | work overtime | hire | resign | Před Vánoci často dělám přesčasy. | I often work overtime before Christmas. | dělat přesčas = work overtime
+He has the right ___ for the job. (kvalifikace) | qualifications | applicant | deadline | Má pro tu práci správnou kvalifikaci. | He has the right qualifications for the job. | kvalifikace = qualifications
+
+# words2-work-gap | gap | B2 | Words by theme | Work and business: write the word | Práce a podnikání: napiš slovo | Write the English word. Check the spelling.
+We can’t miss the ___ on Friday. (termín dokončení) | deadline | Páteční termín nesmíme zmeškat. | We can’t miss the deadline on Friday. | termín dokončení = deadline
+Each ___ had to take a test. (uchazeč) | applicant | Každý uchazeč musel napsat test. | Each applicant had to take a test. | uchazeč = applicant
+The company made a ___ for the first time. (zisk) | profit | Firma měla poprvé zisk. | The company made a profit for the first time. | zisk = profit
+We had to ___ a better price. (vyjednávat) | negotiate | Museli jsme vyjednat lepší cenu. | We had to negotiate a better price. | vyjednávat = negotiate
+I often ___ before Christmas. (dělat přesčas) | work overtime; do overtime | Před Vánoci často dělám přesčasy. | I often work overtime before Christmas. | dělat přesčas = work overtime
+He has the right ___ for the job. (kvalifikace) | qualifications | Má pro tu práci správnou kvalifikaci. | He has the right qualifications for the job. | kvalifikace = qualifications
+
+# words2-travel-quiz | quiz | B2 | Words by theme | Travel: choose the word | Cestování: vyber slovo | Choose the word that means the same as the Czech one.
+Our ___ includes three cities. (plán cesty) | itinerary | destination | stopover | Náš plán cesty zahrnuje tři města. | Our itinerary includes three cities. | plán cesty = itinerary
+Iceland is a popular ___ now. (cíl cesty) | destination | sightseeing | off the beaten track | Island je teď oblíbený cíl cest. | Iceland is a popular destination now. | cíl cesty = destination
+The village is ___. (mimo turistické trasy) | off the beaten track | stopover | destination | Ta vesnice je mimo turistické trasy. | The village is off the beaten track. | mimo turistické trasy = off the beaten track
+The view from the top is ___. (úchvatný, dechberoucí) | breathtaking | remote | vaccination | Výhled z vrcholu je úchvatný. | The view from the top is breathtaking. | úchvatný, dechberoucí = breathtaking
+We have to ___ before sunrise. (vyrazit) | set off | see off | remote | Musíme vyrazit před východem slunce. | We have to set off before sunrise. | vyrazit (na cestu) = set off
+We had a short ___ in Dubai. (mezipřistání, zastávka) | stopover | sightseeing | off the beaten track | Měli jsme krátké mezipřistání v Dubaji. | We had a short stopover in Dubai. | mezipřistání, zastávka = stopover
+You need a ___ for this country. (očkování) | vaccination | destination | stopover | Do téhle země potřebuješ očkování. | You need a vaccination for this country. | očkování = vaccination
+They live on a ___ island. (odlehlý) | remote | breathtaking | itinerary | Žijí na odlehlém ostrově. | They live on a remote island. | odlehlý = remote
+We spent the whole day ___. (prohlídka památek) | sightseeing | destination | stopover | Celý den jsme strávili prohlídkou památek. | We spent the whole day sightseeing. | prohlídka památek = sightseeing
+We went to the airport to ___ our friends. (vyprovodit) | see off | set off | off the beaten track | Jeli jsme na letiště vyprovodit kamarády. | We went to the airport to see off our friends. | vyprovodit (na nádraží, letiště) = see off
+
+# words2-travel-gap | gap | B2 | Words by theme | Travel: write the word | Cestování: napiš slovo | Write the English word. Check the spelling.
+Our ___ includes three cities. (plán cesty) | itinerary | Náš plán cesty zahrnuje tři města. | Our itinerary includes three cities. | plán cesty = itinerary
+The village is ___. (mimo turistické trasy) | off the beaten track | Ta vesnice je mimo turistické trasy. | The village is off the beaten track. | mimo turistické trasy = off the beaten track
+We have to ___ before sunrise. (vyrazit) | set off; leave; set out | Musíme vyrazit před východem slunce. | We have to set off before sunrise. | vyrazit (na cestu) = set off
+You need a ___ for this country. (očkování) | vaccination; vaccine; jab | Do téhle země potřebuješ očkování. | You need a vaccination for this country. | očkování = vaccination
+We spent the whole day ___. (prohlídka památek) | sightseeing; seeing the sights | Celý den jsme strávili prohlídkou památek. | We spent the whole day sightseeing. | prohlídka památek = sightseeing
+We went to the airport to ___ our friends. (vyprovodit) | see off | Jeli jsme na letiště vyprovodit kamarády. | We went to the airport to see off our friends. | vyprovodit (na nádraží, letiště) = see off
+
+# words2-media-quiz | quiz | B2 | Words by theme | News and media: choose the word | Zprávy a média: vyber slovo | Choose the word that means the same as the Czech one.
+The ___ was bigger than the article. (titulek) | headline | source | censorship | Titulek byl větší než článek. | The headline was bigger than the article. | titulek = headline
+Always check the ___ of the information. (zdroj) | source | press conference | headline | Vždycky si ověř zdroj informace. | Always check the source of the information. | zdroj = source
+The report was clearly ___. (zaujatý) | biased | reliable | censorship | Ta zpráva byla očividně zaujatá. | The report was clearly biased. | zaujatý = biased
+You never know which video will ___. (rozšířit se po internetu) | go viral | broadcast | subscribe to | Nikdy nevíš, které video se rozšíří po internetu. | You never know which video will go viral. | rozšířit se po internetu = go viral
+They ___ the match live every year. (vysílat) | broadcast | subscribe to | go viral | Ten zápas každý rok vysílají živě. | They broadcast the match live every year. | vysílat = broadcast
+Writers protested against ___. (cenzura) | censorship | press conference | headline | Spisovatelé protestovali proti cenzuře. | Writers protested against censorship. | cenzura = censorship
+The minister left the ___ early. (tisková konference) | press conference | rumour | source | Ministr odešel z tiskové konference dřív. | The minister left the press conference early. | tisková konference = press conference
+Did you ___ his channel? (předplatit si, odebírat) | subscribe to | broadcast | go viral | Začal jsi odebírat jeho kanál? | Did you subscribe to his channel? | předplatit si, odebírat = subscribe to
+Is this website a ___ source? (spolehlivý) | reliable | biased | source | Je tenhle web spolehlivý zdroj? | Is this website a reliable source? | spolehlivý = reliable
+It was only a ___, nothing more. (fáma, drb) | rumour | press conference | headline | Byla to jen fáma, nic víc. | It was only a rumour, nothing more. | fáma, drb = rumour
+
+# words2-media-gap | gap | B2 | Words by theme | News and media: write the word | Zprávy a média: napiš slovo | Write the English word. Check the spelling.
+The ___ was bigger than the article. (titulek) | headline | Titulek byl větší než článek. | The headline was bigger than the article. | titulek = headline
+The report was clearly ___. (zaujatý) | biased; one-sided | Ta zpráva byla očividně zaujatá. | The report was clearly biased. | zaujatý = biased
+They ___ the match live every year. (vysílat) | broadcast | Ten zápas každý rok vysílají živě. | They broadcast the match live every year. | vysílat = broadcast
+The minister left the ___ early. (tisková konference) | press conference | Ministr odešel z tiskové konference dřív. | The minister left the press conference early. | tisková konference = press conference
+Is this website a ___ source? (spolehlivý) | reliable | Je tenhle web spolehlivý zdroj? | Is this website a reliable source? | spolehlivý = reliable
+It was only a ___, nothing more. (fáma, drb) | rumour; rumor | Byla to jen fáma, nic víc. | It was only a rumour, nothing more. | fáma, drb = rumour
+
+# words2-feelings-quiz | quiz | B2 | Words by theme | Feelings: choose the word | Pocity: vyber slovo | Choose the word that means the same as the Czech one.
+I was ___ to hear you were safe. (kterému se ulevilo) | relieved | homesick | ashamed of | Ulevilo se mi, když jsem slyšel, že jsi v pořádku. | I was relieved to hear you were safe. | (člověk) kterému se ulevilo = relieved
+Dad was ___ about the broken window. (rozzuřený) | furious | grateful | anxious | Táta byl rozzuřený kvůli rozbitému oknu. | Dad was furious about the broken window. | rozzuřený = furious
+She gets ___ before every flight. (úzkostný, nervózní) | anxious | overwhelmed | furious | Před každým letem je nervózní. | She gets anxious before every flight. | úzkostný, nervózní = anxious
+I don’t ___ people who work at night. (závidět) | envy | cheer up | burst into tears | Nezávidím lidem, kteří pracují v noci. | I don’t envy people who work at night. | závidět = envy
+He was ___ what he had said. (stydící se za) | ashamed of | homesick | relieved | Styděl se za to, co řekl. | He was ashamed of what he had said. | stydící se za = ashamed of
+I felt ___ by all the work. (zahlcený) | overwhelmed | grateful | anxious | Cítil jsem se zahlcený vší tou prací. | I felt overwhelmed by all the work. | zahlcený (moc věcí najednou) = overwhelmed
+I baked a cake to ___ my sister. (rozveselit) | cheer up | burst into tears | envy | Upekl jsem dort, abych rozveselil sestru. | I baked a cake to cheer up my sister. | rozveselit = cheer up
+On the first evening I was terribly ___. (kterému se stýská po domově) | homesick | relieved | ashamed of | První večer se mi strašně stýskalo po domově. | On the first evening I was terribly homesick. | kterému se stýská po domově = homesick
+We are ___ for your help. (vděčný) | grateful | furious | overwhelmed | Jsme vděční za vaši pomoc. | We are grateful for your help. | vděčný = grateful
+She read the letter and ___. (rozplakat se) | burst into tears | cheer up | envy | Přečetla si dopis a rozplakala se. | She read the letter and burst into tears. | rozplakat se = burst into tears
+
+# words2-feelings-gap | gap | B2 | Words by theme | Feelings: write the word | Pocity: napiš slovo | Write the English word. Check the spelling.
+I was ___ to hear you were safe. (kterému se ulevilo) | relieved | Ulevilo se mi, když jsem slyšel, že jsi v pořádku. | I was relieved to hear you were safe. | (člověk) kterému se ulevilo = relieved
+She gets ___ before every flight. (úzkostný, nervózní) | anxious; nervous | Před každým letem je nervózní. | She gets anxious before every flight. | úzkostný, nervózní = anxious
+He was ___ what he had said. (stydící se za) | ashamed of | Styděl se za to, co řekl. | He was ashamed of what he had said. | stydící se za = ashamed of
+I baked a cake to ___ my sister. (rozveselit) | cheer up | Upekl jsem dort, abych rozveselil sestru. | I baked a cake to cheer up my sister. | rozveselit = cheer up
+We are ___ for your help. (vděčný) | grateful; thankful | Jsme vděční za vaši pomoc. | We are grateful for your help. | vděčný = grateful
+She read the letter and ___. (rozplakat se) | burst into tears | Přečetla si dopis a rozplakala se. | She read the letter and burst into tears. | rozplakat se = burst into tears
+
+# words2-weather-quiz | quiz | B2 | Words by theme | Weather and nature: choose the word | Počasí a příroda: vyber slovo | Choose the word that means the same as the Czech one.
+The ___ destroyed most of the corn. (sucho) | drought | weather forecast | heatwave | Sucho zničilo většinu kukuřice. | The drought destroyed most of the corn. | sucho = drought
+The ___ lasted three weeks. (vlna veder) | heatwave | habitat | landslide | Vlna veder trvala tři týdny. | The heatwave lasted three weeks. | vlna veder = heatwave
+There may be a ___ in the afternoon. (přeháňka) | shower | weather forecast | heatwave | Odpoledne může přijít přeháňka. | There may be a shower in the afternoon. | přeháňka = shower
+The ___ was wrong again. (předpověď počasí) | weather forecast | drought | habitat | Předpověď počasí zase nevyšla. | The weather forecast was wrong again. | předpověď počasí = weather forecast
+The road destroyed the ___ of the birds. (přirozené prostředí) | habitat | heatwave | weather forecast | Silnice zničila přirozené prostředí těch ptáků. | The road destroyed the habitat of the birds. | přirozené prostředí = habitat
+This kind of lizard is already ___. (vyhynulý) | extinct | renewable | freezing | Tenhle druh ještěrky už vyhynul. | This kind of lizard is already extinct. | vyhynulý = extinct
+I hope it will ___ before the match. (vyjasnit se) | clear up | freezing | weather forecast | Doufám, že se před zápasem vyjasní. | I hope it will clear up before the match. | vyjasnit se = clear up
+Wind is a ___ source of energy. (obnovitelný) | renewable | freezing | extinct | Vítr je obnovitelný zdroj energie. | Wind is a renewable source of energy. | obnovitelný = renewable
+The ___ blocked the road. (sesuv půdy) | landslide | heatwave | weather forecast | Sesuv půdy zablokoval silnici. | The landslide blocked the road. | sesuv půdy = landslide
+We waited in the ___ wind for an hour. (mrazivý) | freezing | renewable | extinct | Hodinu jsme čekali v mrazivém větru. | We waited in the freezing wind for an hour. | mrazivý = freezing
+
+# words2-weather-gap | gap | B2 | Words by theme | Weather and nature: write the word | Počasí a příroda: napiš slovo | Write the English word. Check the spelling.
+The ___ destroyed most of the corn. (sucho) | drought | Sucho zničilo většinu kukuřice. | The drought destroyed most of the corn. | sucho = drought
+There may be a ___ in the afternoon. (přeháňka) | shower | Odpoledne může přijít přeháňka. | There may be a shower in the afternoon. | přeháňka = shower
+The road destroyed the ___ of the birds. (přirozené prostředí) | habitat | Silnice zničila přirozené prostředí těch ptáků. | The road destroyed the habitat of the birds. | přirozené prostředí = habitat
+I hope it will ___ before the match. (vyjasnit se) | clear up | Doufám, že se před zápasem vyjasní. | I hope it will clear up before the match. | vyjasnit se = clear up
+The ___ blocked the road. (sesuv půdy) | landslide | Sesuv půdy zablokoval silnici. | The landslide blocked the road. | sesuv půdy = landslide
+We waited in the ___ wind for an hour. (mrazivý) | freezing | Hodinu jsme čekali v mrazivém větru. | We waited in the freezing wind for an hour. | mrazivý = freezing
+
+# words2-city-quiz | quiz | B2 | Words by theme | City and home: choose the word | Město a bydlení: vyber slovo | Choose the word that means the same as the Czech one.
+We live on the ___ of Olomouc. (okraj města) | outskirts | pedestrian | facilities | Bydlíme na okraji Olomouce. | We live on the outskirts of Olomouc. | okraj města = outskirts
+The driver didn’t see the ___. (chodec) | pedestrian | residential area | landlord | Řidič chodce neviděl. | The driver didn’t see the pedestrian. | chodec = pedestrian
+The ___ wants the money by Friday. (pronajímatel, domácí) | landlord | facilities | pedestrian | Domácí chce peníze do pátku. | The landlord wants the money by Friday. | pronajímatel, domácí = landlord
+I ___ to work by train. (dojíždět) | commute | do up | mortgage | Do práce dojíždím vlakem. | I commute to work by train. | dojíždět = commute
+The flat is ___ and full of light. (prostorný) | spacious | run-down | do up | Byt je prostorný a plný světla. | The flat is spacious and full of light. | prostorný = spacious
+The station is old and ___. (zchátralý) | run-down | spacious | residential area | Nádraží je staré a zchátralé. | The station is old and run-down. | zchátralý = run-down
+They still pay a ___ on the house. (hypotéka) | mortgage | facilities | pedestrian | Pořád splácejí hypotéku na dům. | They still pay a mortgage on the house. | hypotéka = mortgage
+They bought an old cottage to ___. (zrekonstruovat, opravit) | do up | commute | outskirts | Koupili starou chalupu na opravu. | They bought an old cottage to do up. | zrekonstruovat, opravit = do up
+It is a quiet ___ with two parks. (obytná čtvrť) | residential area | pedestrian | facilities | Je to klidná obytná čtvrť se dvěma parky. | It is a quiet residential area with two parks. | obytná čtvrť = residential area
+The town has excellent sports ___. (vybavení, zázemí) | facilities | landlord | mortgage | Město má výborné sportovní zázemí. | The town has excellent sports facilities. | vybavení, zázemí = facilities
+
+# words2-city-gap | gap | B2 | Words by theme | City and home: write the word | Město a bydlení: napiš slovo | Write the English word. Check the spelling.
+We live on the ___ of Olomouc. (okraj města) | outskirts | Bydlíme na okraji Olomouce. | We live on the outskirts of Olomouc. | okraj města = outskirts
+The ___ wants the money by Friday. (pronajímatel, domácí) | landlord | Domácí chce peníze do pátku. | The landlord wants the money by Friday. | pronajímatel, domácí = landlord
+The flat is ___ and full of light. (prostorný) | spacious | Byt je prostorný a plný světla. | The flat is spacious and full of light. | prostorný = spacious
+They still pay a ___ on the house. (hypotéka) | mortgage | Pořád splácejí hypotéku na dům. | They still pay a mortgage on the house. | hypotéka = mortgage
+It is a quiet ___ with two parks. (obytná čtvrť) | residential area; residential neighbourhood; residential district | Je to klidná obytná čtvrť se dvěma parky. | It is a quiet residential area with two parks. | obytná čtvrť = residential area
+The town has excellent sports ___. (vybavení, zázemí) | facilities | Město má výborné sportovní zázemí. | The town has excellent sports facilities. | vybavení, zázemí = facilities
+
+# words2-science-quiz | quiz | B2 | Words by theme | Science and technology: choose the word | Věda a technologie: vyber slovo | Choose the word that means the same as the Czech one.
+More ___ is needed to be sure. (výzkum) | research | artificial intelligence | breakthrough | Abychom měli jistotu, je potřeba další výzkum. | More research is needed to be sure. | výzkum = research
+It was a ___ in medicine. (průlom) | breakthrough | evidence | device | Byl to průlom v medicíně. | It was a breakthrough in medicine. | průlom = breakthrough
+This small ___ measures your sleep. (přístroj, zařízení) | device | artificial intelligence | breakthrough | Tenhle malý přístroj měří spánek. | This small device measures your sleep. | přístroj, zařízení = device
+They will ___ the experiment twice. (provést) | carry out | store | break down | Ten pokus provedou dvakrát. | They will carry out the experiment twice. | provést (pokus, výzkum) = carry out
+There is no ___ that it works. (důkazy) | evidence | artificial intelligence | breakthrough | Neexistují důkazy, že to funguje. | There is no evidence that it works. | důkazy = evidence
+The hospital uses ___ technology. (špičkový, nejmodernější) | cutting-edge | out of date | break down | Nemocnice používá nejmodernější technologii. | The hospital uses cutting-edge technology. | špičkový, nejmodernější = cutting-edge
+Where does the phone ___ the photos? (ukládat) | store | carry out | break down | Kam telefon ukládá fotky? | Where does the phone store the photos? | ukládat = store
+They use ___ to read old letters. (umělá inteligence) | artificial intelligence | research | evidence | Ke čtení starých dopisů používají umělou inteligenci. | They use artificial intelligence to read old letters. | umělá inteligence = artificial intelligence
+Old computers ___ more often. (porouchat se) | break down | carry out | store | Staré počítače se porouchají častěji. | Old computers break down more often. | porouchat se = break down
+The software was completely ___. (zastaralý) | out of date | cutting-edge | device | Ten software byl úplně zastaralý. | The software was completely out of date. | zastaralý = out of date
+
+# words2-science-gap | gap | B2 | Words by theme | Science and technology: write the word | Věda a technologie: napiš slovo | Write the English word. Check the spelling.
+More ___ is needed to be sure. (výzkum) | research | Abychom měli jistotu, je potřeba další výzkum. | More research is needed to be sure. | výzkum = research
+This small ___ measures your sleep. (přístroj, zařízení) | device | Tenhle malý přístroj měří spánek. | This small device measures your sleep. | přístroj, zařízení = device
+There is no ___ that it works. (důkazy) | evidence; proof | Neexistují důkazy, že to funguje. | There is no evidence that it works. | důkazy = evidence
+Where does the phone ___ the photos? (ukládat) | store; save; keep | Kam telefon ukládá fotky? | Where does the phone store the photos? | ukládat = store
+Old computers ___ more often. (porouchat se) | break down | Staré počítače se porouchají častěji. | Old computers break down more often. | porouchat se = break down
+The software was completely ___. (zastaralý) | out of date; outdated; out-of-date; obsolete | Ten software byl úplně zastaralý. | The software was completely out of date. | zastaralý = out of date
+
+# words2-crime-quiz | quiz | B2 | Words by theme | Crime and society: choose the word | Zločin a společnost: vyber slovo | Choose the word that means the same as the Czech one.
+The only ___ was a taxi driver. (svědek) | witness | burglary | homeless | Jediným svědkem byl taxikář. | The only witness was a taxi driver. | svědek = witness
+The ___ refused to answer. (podezřelý) | suspect | guilty | sentence | Podezřelý odmítl odpovídat. | The suspect refused to answer. | podezřelý (člověk) = suspect
+The court found him ___. (vinný) | guilty | suspect | burglary | Soud ho uznal vinným. | The court found him guilty. | vinný = guilty
+Why do people ___ like this? (spáchat zločin) | commit a crime | sentence | inequality | Proč lidé páchají takové zločiny? | Why do people commit a crime like this? | spáchat zločin = commit a crime
+He got a two-year ___. (trest) | sentence | inequality | break the law | Dostal dvouletý trest. | He got a two-year sentence. | trest (rozsudek) = sentence
+There was a ___ in our street. (vloupání) | burglary | homeless | get away with | V naší ulici došlo k vloupání. | There was a burglary in our street. | vloupání = burglary
+They won’t ___ this. (projít někomu) | get away with | burglary | homeless | Tohle jim neprojde. | They won’t get away with this. | (beztrestně) projít někomu = get away with
+The book is about ___ between rich and poor. (nerovnost) | inequality | sentence | break the law | Kniha je o nerovnosti mezi bohatými a chudými. | The book is about inequality between rich and poor. | nerovnost = inequality
+The centre helps ___ people. (bez domova) | homeless | burglary | witness | Centrum pomáhá lidem bez domova. | The centre helps homeless people. | bez domova = homeless
+If you copy it, you ___. (porušit zákon) | break the law | sentence | inequality | Když to zkopíruješ, porušíš zákon. | If you copy it, you break the law. | porušit zákon = break the law
+
+# words2-crime-gap | gap | B2 | Words by theme | Crime and society: write the word | Zločin a společnost: napiš slovo | Write the English word. Check the spelling.
+The only ___ was a taxi driver. (svědek) | witness | Jediným svědkem byl taxikář. | The only witness was a taxi driver. | svědek = witness
+The court found him ___. (vinný) | guilty | Soud ho uznal vinným. | The court found him guilty. | vinný = guilty
+He got a two-year ___. (trest) | sentence | Dostal dvouletý trest. | He got a two-year sentence. | trest (rozsudek) = sentence
+They won’t ___ this. (projít někomu) | get away with | Tohle jim neprojde. | They won’t get away with this. | (beztrestně) projít někomu = get away with
+The centre helps ___ people. (bez domova) | homeless | Centrum pomáhá lidem bez domova. | The centre helps homeless people. | bez domova = homeless
+If you copy it, you ___. (porušit zákon) | break the law | Když to zkopíruješ, porušíš zákon. | If you copy it, you break the law. | porušit zákon = break the law
+
+# words2-arts-quiz | quiz | B2 | Words by theme | Music, film and books: choose the word | Hudba, film a knihy: vyber slovo | Choose the word that means the same as the Czech one.
+The ___ was hard to follow. (děj) | plot | lyrics | soundtrack | Děj se špatně sledoval. | The plot was hard to follow. | děj = plot
+I read a ___ before I buy a book. (recenze) | review | main character | sequel | Než si koupím knihu, přečtu si recenzi. | I read a review before I buy a book. | recenze = review
+The ___ was worse than the first film. (pokračování) | sequel | masterpiece | lyrics | Pokračování bylo horší než první film. | The sequel was worse than the first film. | pokračování = sequel
+I love the ___ of this song. (text písně) | lyrics | set in | plot | Miluju text téhle písničky. | I love the lyrics of this song. | text písně = lyrics
+The ___ is a retired pilot. (hlavní postava) | main character | soundtrack | review | Hlavní postavou je pilot v důchodu. | The main character is a retired pilot. | hlavní postava = main character
+The film is ___ a true story. (natočený podle) | based on | gripping | sequel | Film je natočený podle skutečného příběhu. | The film is based on a true story. | natočený (napsaný) podle = based on
+The novel is ___ Prague in 1938. (odehrávající se v) | set in | masterpiece | lyrics | Román se odehrává v Praze roku 1938. | The novel is set in Prague in 1938. | odehrávající se v = set in
+The ___ won an Oscar. (filmová hudba) | soundtrack | plot | main character | Filmová hudba získala Oscara. | The soundtrack won an Oscar. | filmová hudba = soundtrack
+It was so ___ that I read all night. (napínavý, strhující) | gripping | based on | review | Bylo to tak napínavé, že jsem četl celou noc. | It was so gripping that I read all night. | napínavý, strhující = gripping
+Critics called the painting a ___. (mistrovské dílo) | masterpiece | sequel | set in | Kritici označili obraz za mistrovské dílo. | Critics called the painting a masterpiece. | mistrovské dílo = masterpiece
+
+# words2-arts-gap | gap | B2 | Words by theme | Music, film and books: write the word | Hudba, film a knihy: napiš slovo | Write the English word. Check the spelling.
+The ___ was hard to follow. (děj) | plot; story; storyline | Děj se špatně sledoval. | The plot was hard to follow. | děj = plot
+The ___ was worse than the first film. (pokračování) | sequel | Pokračování bylo horší než první film. | The sequel was worse than the first film. | pokračování = sequel
+The ___ is a retired pilot. (hlavní postava) | main character | Hlavní postavou je pilot v důchodu. | The main character is a retired pilot. | hlavní postava = main character
+The novel is ___ Prague in 1938. (odehrávající se v) | set in | Román se odehrává v Praze roku 1938. | The novel is set in Prague in 1938. | odehrávající se v = set in
+It was so ___ that I read all night. (napínavý, strhující) | gripping; exciting; thrilling | Bylo to tak napínavé, že jsem četl celou noc. | It was so gripping that I read all night. | napínavý, strhující = gripping
+Critics called the painting a ___. (mistrovské dílo) | masterpiece | Kritici označili obraz za mistrovské dílo. | Critics called the painting a masterpiece. | mistrovské dílo = masterpiece
+
+# words2-money-quiz | quiz | B2 | Words by theme | Money: choose the word | Peníze: vyber slovo | Choose the word that means the same as the Czech one.
+It took him years to pay off the ___. (dluh) | debt | loan | income | Trvalo mu roky, než splatil dluh. | It took him years to pay off the debt. | dluh = debt
+We needed a ___ to buy the car. (půjčka) | loan | tax | income | Na koupi auta jsme potřebovali půjčku. | We needed a loan to buy the car. | půjčka = loan
+Their ___ depends on the weather. (příjem) | income | loan | debt | Jejich příjem závisí na počasí. | Their income depends on the weather. | příjem = income
+I can ___ very little money. (vyžít s) | get by on | be worth | invest | Vyžiju s velmi málo penězi. | I can get by on very little money. | vyžít s (penězi) = get by on
+She comes from a ___ family. (bohatý, zámožný) | wealthy | invest | loan | Pochází ze zámožné rodiny. | She comes from a wealthy family. | bohatý, zámožný = wealthy
+This old coin could ___ a fortune. (mít cenu) | be worth | invest | get by on | Tahle stará mince by mohla mít obrovskou cenu. | This old coin could be worth a fortune. | mít cenu (hodnotu) = be worth
+At this price it is a real ___. (výhodná koupě) | bargain | loan | tax | Za tuhle cenu je to opravdu výhodná koupě. | At this price it is a real bargain. | výhodná koupě = bargain
+They want to ___ in a small hotel. (investovat) | invest | go bankrupt | be worth | Chtějí investovat do malého hotelu. | They want to invest in a small hotel. | investovat = invest
+You have to pay ___ on your income. (daň) | tax | loan | debt | Z příjmu se musí platit daň. | You have to pay tax on your income. | daň = tax
+The firm will ___ without help. (zkrachovat) | go bankrupt | invest | get by on | Bez pomoci firma zkrachuje. | The firm will go bankrupt without help. | zkrachovat = go bankrupt
+
+# words2-money-gap | gap | B2 | Words by theme | Money: write the word | Peníze: napiš slovo | Write the English word. Check the spelling.
+It took him years to pay off the ___. (dluh) | debt | Trvalo mu roky, než splatil dluh. | It took him years to pay off the debt. | dluh = debt
+Their ___ depends on the weather. (příjem) | income; earnings | Jejich příjem závisí na počasí. | Their income depends on the weather. | příjem = income
+She comes from a ___ family. (bohatý, zámožný) | wealthy; rich; well-off | Pochází ze zámožné rodiny. | She comes from a wealthy family. | bohatý, zámožný = wealthy
+At this price it is a real ___. (výhodná koupě) | bargain | Za tuhle cenu je to opravdu výhodná koupě. | At this price it is a real bargain. | výhodná koupě = bargain
+You have to pay ___ on your income. (daň) | tax | Z příjmu se musí platit daň. | You have to pay tax on your income. | daň = tax
+The firm will ___ without help. (zkrachovat) | go bankrupt | Bez pomoci firma zkrachuje. | The firm will go bankrupt without help. | zkrachovat = go bankrupt
+
+# words2-clothes-quiz | quiz | B2 | Words by theme | Clothes and fashion: choose the word | Oblečení a móda: vyber slovo | Choose the word that means the same as the Czech one.
+She wore a new ___ to the party. (oblečení) | outfit | dress up | fabric | Na večírek si vzala nové oblečení. | She wore a new outfit to the party. | oblečení (jako celek) = outfit
+Blue and green really ___ you. (slušet) | suit | be in fashion | fit | Modrá a zelená ti opravdu sluší. | Blue and green really suit you. | slušet = suit
+These jeans don’t ___ me any more. (padnout) | fit | match | suit | Tyhle džíny už mi nepadnou. | These jeans don’t fit me any more. | padnout (velikostí) = fit
+The shoes don’t ___ your bag. (ladit s) | match | be in fashion | fit | Boty ti neladí s kabelkou. | The shoes don’t match your bag. | ladit s = match
+You can wear ___ clothes on Fridays. (neformální, pohodlný) | casual | dress up | fabric | V pátek můžeš nosit neformální oblečení. | You can wear casual clothes on Fridays. | neformální, pohodlný = casual
+My favourite boots are ___. (obnošený, prošoupaný) | worn out | be in fashion | fit | Moje oblíbené boty jsou prošoupané. | My favourite boots are worn out. | obnošený, prošoupaný = worn out
+There is a hole in the left ___. (rukáv) | sleeve | fabric | dress up | Na levém rukávu je díra. | There is a hole in the left sleeve. | rukáv = sleeve
+You don’t have to ___ for dinner. (hezky se obléknout) | dress up | outfit | casual | K večeři se nemusíš nijak strojit. | You don’t have to dress up for dinner. | hezky se obléknout = dress up
+Wide trousers will ___ next year. (být v módě) | be in fashion | suit | match | Příští rok budou v módě široké kalhoty. | Wide trousers will be in fashion next year. | být v módě = be in fashion
+The ___ feels like silk. (látka) | fabric | sleeve | outfit | Ta látka je na dotek jako hedvábí. | The fabric feels like silk. | látka = fabric
+
+# words2-clothes-gap | gap | B2 | Words by theme | Clothes and fashion: write the word | Oblečení a móda: napiš slovo | Write the English word. Check the spelling.
+She wore a new ___ to the party. (oblečení) | outfit | Na večírek si vzala nové oblečení. | She wore a new outfit to the party. | oblečení (jako celek) = outfit
+These jeans don’t ___ me any more. (padnout) | fit | Tyhle džíny už mi nepadnou. | These jeans don’t fit me any more. | padnout (velikostí) = fit
+You can wear ___ clothes on Fridays. (neformální, pohodlný) | casual; informal | V pátek můžeš nosit neformální oblečení. | You can wear casual clothes on Fridays. | neformální, pohodlný = casual
+There is a hole in the left ___. (rukáv) | sleeve | Na levém rukávu je díra. | There is a hole in the left sleeve. | rukáv = sleeve
+Wide trousers will ___ next year. (být v módě) | be in fashion | Příští rok budou v módě široké kalhoty. | Wide trousers will be in fashion next year. | být v módě = be in fashion
+The ___ feels like silk. (látka) | fabric; material; cloth | Ta látka je na dotek jako hedvábí. | The fabric feels like silk. | látka = fabric

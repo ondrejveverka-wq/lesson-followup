@@ -33708,6 +33708,1912 @@ const ADD = {
    }
   ]
  },
+ "words2-health-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Health and the body: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The first ___ was a high temperature. (příznak)",
+    "options": [
+     "symptom",
+     "surgeon",
+     "side effect"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This medicine has one unpleasant ___. (vedlejší účinek)",
+    "options": [
+     "side effect",
+     "infection",
+     "symptom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The doctor said it was an ear ___. (infekce)",
+    "options": [
+     "infection",
+     "balanced diet",
+     "surgeon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ explained the operation to us. (chirurg)",
+    "options": [
+     "surgeon",
+     "symptom",
+     "infection"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was so hot that I thought I would ___. (omdlít)",
+    "options": [
+     "faint",
+     "get over",
+     "cut down on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My ankle was ___ for a week. (oteklý)",
+    "options": [
+     "swollen",
+     "contagious",
+     "cut down on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Stay at home while you are ___. (nakažlivý)",
+    "options": [
+     "contagious",
+     "swollen",
+     "balanced diet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It took her a month to ___ the flu. (dostat se z)",
+    "options": [
+     "get over",
+     "faint",
+     "cut down on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You should ___ salt. (omezit)",
+    "options": [
+     "cut down on",
+     "get over",
+     "faint"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A ___ includes fruit and vegetables. (vyvážená strava)",
+    "options": [
+     "balanced diet",
+     "infection",
+     "symptom"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-health-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Health and the body: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The first ___ was a high temperature. (příznak)",
+    "answer": [
+     "symptom"
+    ]
+   },
+   {
+    "text": "The doctor said it was an ear ___. (infekce)",
+    "answer": [
+     "infection"
+    ]
+   },
+   {
+    "text": "It was so hot that I thought I would ___. (omdlít)",
+    "answer": [
+     "faint",
+     "pass out"
+    ]
+   },
+   {
+    "text": "Stay at home while you are ___. (nakažlivý)",
+    "answer": [
+     "contagious",
+     "infectious"
+    ]
+   },
+   {
+    "text": "You should ___ salt. (omezit)",
+    "answer": [
+     "cut down on",
+     "reduce",
+     "limit",
+     "cut back on",
+     "cut"
+    ]
+   },
+   {
+    "text": "A ___ includes fruit and vegetables. (vyvážená strava)",
+    "answer": [
+     "balanced diet"
+    ]
+   }
+  ]
+ },
+ "words2-work-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Work and business: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "We can’t miss the ___ on Friday. (termín dokončení)",
+    "options": [
+     "deadline",
+     "promotion",
+     "qualifications"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She got a ___ after only a year. (povýšení)",
+    "options": [
+     "promotion",
+     "profit",
+     "applicant"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Each ___ had to take a test. (uchazeč)",
+    "options": [
+     "applicant",
+     "qualifications",
+     "promotion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is only a ___ job for the summer. (dočasný)",
+    "options": [
+     "temporary",
+     "negotiate",
+     "deadline"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The company made a ___ for the first time. (zisk)",
+    "options": [
+     "profit",
+     "promotion",
+     "qualifications"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They want to ___ ten new drivers. (přijmout, najmout)",
+    "options": [
+     "hire",
+     "work overtime",
+     "negotiate"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We had to ___ a better price. (vyjednávat)",
+    "options": [
+     "negotiate",
+     "resign",
+     "hire"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The manager had to ___ after the scandal. (podat výpověď, odstoupit)",
+    "options": [
+     "resign",
+     "work overtime",
+     "negotiate"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I often ___ before Christmas. (dělat přesčas)",
+    "options": [
+     "work overtime",
+     "hire",
+     "resign"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He has the right ___ for the job. (kvalifikace)",
+    "options": [
+     "qualifications",
+     "applicant",
+     "deadline"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-work-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Work and business: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "We can’t miss the ___ on Friday. (termín dokončení)",
+    "answer": [
+     "deadline"
+    ]
+   },
+   {
+    "text": "Each ___ had to take a test. (uchazeč)",
+    "answer": [
+     "applicant"
+    ]
+   },
+   {
+    "text": "The company made a ___ for the first time. (zisk)",
+    "answer": [
+     "profit"
+    ]
+   },
+   {
+    "text": "We had to ___ a better price. (vyjednávat)",
+    "answer": [
+     "negotiate"
+    ]
+   },
+   {
+    "text": "I often ___ before Christmas. (dělat přesčas)",
+    "answer": [
+     "work overtime",
+     "do overtime"
+    ]
+   },
+   {
+    "text": "He has the right ___ for the job. (kvalifikace)",
+    "answer": [
+     "qualifications"
+    ]
+   }
+  ]
+ },
+ "words2-travel-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Travel: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Our ___ includes three cities. (plán cesty)",
+    "options": [
+     "itinerary",
+     "destination",
+     "stopover"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Iceland is a popular ___ now. (cíl cesty)",
+    "options": [
+     "destination",
+     "sightseeing",
+     "off the beaten track"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The village is ___. (mimo turistické trasy)",
+    "options": [
+     "off the beaten track",
+     "stopover",
+     "destination"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The view from the top is ___. (úchvatný, dechberoucí)",
+    "options": [
+     "breathtaking",
+     "remote",
+     "vaccination"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We have to ___ before sunrise. (vyrazit)",
+    "options": [
+     "set off",
+     "see off",
+     "remote"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We had a short ___ in Dubai. (mezipřistání, zastávka)",
+    "options": [
+     "stopover",
+     "sightseeing",
+     "off the beaten track"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You need a ___ for this country. (očkování)",
+    "options": [
+     "vaccination",
+     "destination",
+     "stopover"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They live on a ___ island. (odlehlý)",
+    "options": [
+     "remote",
+     "breathtaking",
+     "itinerary"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We spent the whole day ___. (prohlídka památek)",
+    "options": [
+     "sightseeing",
+     "destination",
+     "stopover"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We went to the airport to ___ our friends. (vyprovodit)",
+    "options": [
+     "see off",
+     "set off",
+     "off the beaten track"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-travel-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Travel: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Our ___ includes three cities. (plán cesty)",
+    "answer": [
+     "itinerary"
+    ]
+   },
+   {
+    "text": "The village is ___. (mimo turistické trasy)",
+    "answer": [
+     "off the beaten track"
+    ]
+   },
+   {
+    "text": "We have to ___ before sunrise. (vyrazit)",
+    "answer": [
+     "set off",
+     "leave",
+     "set out"
+    ]
+   },
+   {
+    "text": "You need a ___ for this country. (očkování)",
+    "answer": [
+     "vaccination",
+     "vaccine",
+     "jab"
+    ]
+   },
+   {
+    "text": "We spent the whole day ___. (prohlídka památek)",
+    "answer": [
+     "sightseeing",
+     "seeing the sights"
+    ]
+   },
+   {
+    "text": "We went to the airport to ___ our friends. (vyprovodit)",
+    "answer": [
+     "see off"
+    ]
+   }
+  ]
+ },
+ "words2-media-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "News and media: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The ___ was bigger than the article. (titulek)",
+    "options": [
+     "headline",
+     "source",
+     "censorship"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Always check the ___ of the information. (zdroj)",
+    "options": [
+     "source",
+     "press conference",
+     "headline"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The report was clearly ___. (zaujatý)",
+    "options": [
+     "biased",
+     "reliable",
+     "censorship"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You never know which video will ___. (rozšířit se po internetu)",
+    "options": [
+     "go viral",
+     "broadcast",
+     "subscribe to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They ___ the match live every year. (vysílat)",
+    "options": [
+     "broadcast",
+     "subscribe to",
+     "go viral"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Writers protested against ___. (cenzura)",
+    "options": [
+     "censorship",
+     "press conference",
+     "headline"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The minister left the ___ early. (tisková konference)",
+    "options": [
+     "press conference",
+     "rumour",
+     "source"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did you ___ his channel? (předplatit si, odebírat)",
+    "options": [
+     "subscribe to",
+     "broadcast",
+     "go viral"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is this website a ___ source? (spolehlivý)",
+    "options": [
+     "reliable",
+     "biased",
+     "source"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was only a ___, nothing more. (fáma, drb)",
+    "options": [
+     "rumour",
+     "press conference",
+     "headline"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-media-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "News and media: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The ___ was bigger than the article. (titulek)",
+    "answer": [
+     "headline"
+    ]
+   },
+   {
+    "text": "The report was clearly ___. (zaujatý)",
+    "answer": [
+     "biased",
+     "one-sided"
+    ]
+   },
+   {
+    "text": "They ___ the match live every year. (vysílat)",
+    "answer": [
+     "broadcast"
+    ]
+   },
+   {
+    "text": "The minister left the ___ early. (tisková konference)",
+    "answer": [
+     "press conference"
+    ]
+   },
+   {
+    "text": "Is this website a ___ source? (spolehlivý)",
+    "answer": [
+     "reliable"
+    ]
+   },
+   {
+    "text": "It was only a ___, nothing more. (fáma, drb)",
+    "answer": [
+     "rumour",
+     "rumor"
+    ]
+   }
+  ]
+ },
+ "words2-feelings-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Feelings: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "I was ___ to hear you were safe. (kterému se ulevilo)",
+    "options": [
+     "relieved",
+     "homesick",
+     "ashamed of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Dad was ___ about the broken window. (rozzuřený)",
+    "options": [
+     "furious",
+     "grateful",
+     "anxious"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She gets ___ before every flight. (úzkostný, nervózní)",
+    "options": [
+     "anxious",
+     "overwhelmed",
+     "furious"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I don’t ___ people who work at night. (závidět)",
+    "options": [
+     "envy",
+     "cheer up",
+     "burst into tears"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He was ___ what he had said. (stydící se za)",
+    "options": [
+     "ashamed of",
+     "homesick",
+     "relieved"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I felt ___ by all the work. (zahlcený)",
+    "options": [
+     "overwhelmed",
+     "grateful",
+     "anxious"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I baked a cake to ___ my sister. (rozveselit)",
+    "options": [
+     "cheer up",
+     "burst into tears",
+     "envy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On the first evening I was terribly ___. (kterému se stýská po domově)",
+    "options": [
+     "homesick",
+     "relieved",
+     "ashamed of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We are ___ for your help. (vděčný)",
+    "options": [
+     "grateful",
+     "furious",
+     "overwhelmed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She read the letter and ___. (rozplakat se)",
+    "options": [
+     "burst into tears",
+     "cheer up",
+     "envy"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-feelings-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Feelings: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "I was ___ to hear you were safe. (kterému se ulevilo)",
+    "answer": [
+     "relieved"
+    ]
+   },
+   {
+    "text": "She gets ___ before every flight. (úzkostný, nervózní)",
+    "answer": [
+     "anxious",
+     "nervous"
+    ]
+   },
+   {
+    "text": "He was ___ what he had said. (stydící se za)",
+    "answer": [
+     "ashamed of"
+    ]
+   },
+   {
+    "text": "I baked a cake to ___ my sister. (rozveselit)",
+    "answer": [
+     "cheer up"
+    ]
+   },
+   {
+    "text": "We are ___ for your help. (vděčný)",
+    "answer": [
+     "grateful",
+     "thankful"
+    ]
+   },
+   {
+    "text": "She read the letter and ___. (rozplakat se)",
+    "answer": [
+     "burst into tears"
+    ]
+   }
+  ]
+ },
+ "words2-weather-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Weather and nature: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The ___ destroyed most of the corn. (sucho)",
+    "options": [
+     "drought",
+     "weather forecast",
+     "heatwave"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ lasted three weeks. (vlna veder)",
+    "options": [
+     "heatwave",
+     "habitat",
+     "landslide"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There may be a ___ in the afternoon. (přeháňka)",
+    "options": [
+     "shower",
+     "weather forecast",
+     "heatwave"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ was wrong again. (předpověď počasí)",
+    "options": [
+     "weather forecast",
+     "drought",
+     "habitat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The road destroyed the ___ of the birds. (přirozené prostředí)",
+    "options": [
+     "habitat",
+     "heatwave",
+     "weather forecast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This kind of lizard is already ___. (vyhynulý)",
+    "options": [
+     "extinct",
+     "renewable",
+     "freezing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I hope it will ___ before the match. (vyjasnit se)",
+    "options": [
+     "clear up",
+     "freezing",
+     "weather forecast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Wind is a ___ source of energy. (obnovitelný)",
+    "options": [
+     "renewable",
+     "freezing",
+     "extinct"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ blocked the road. (sesuv půdy)",
+    "options": [
+     "landslide",
+     "heatwave",
+     "weather forecast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We waited in the ___ wind for an hour. (mrazivý)",
+    "options": [
+     "freezing",
+     "renewable",
+     "extinct"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-weather-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Weather and nature: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The ___ destroyed most of the corn. (sucho)",
+    "answer": [
+     "drought"
+    ]
+   },
+   {
+    "text": "There may be a ___ in the afternoon. (přeháňka)",
+    "answer": [
+     "shower"
+    ]
+   },
+   {
+    "text": "The road destroyed the ___ of the birds. (přirozené prostředí)",
+    "answer": [
+     "habitat"
+    ]
+   },
+   {
+    "text": "I hope it will ___ before the match. (vyjasnit se)",
+    "answer": [
+     "clear up"
+    ]
+   },
+   {
+    "text": "The ___ blocked the road. (sesuv půdy)",
+    "answer": [
+     "landslide"
+    ]
+   },
+   {
+    "text": "We waited in the ___ wind for an hour. (mrazivý)",
+    "answer": [
+     "freezing"
+    ]
+   }
+  ]
+ },
+ "words2-city-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "City and home: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "We live on the ___ of Olomouc. (okraj města)",
+    "options": [
+     "outskirts",
+     "pedestrian",
+     "facilities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The driver didn’t see the ___. (chodec)",
+    "options": [
+     "pedestrian",
+     "residential area",
+     "landlord"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ wants the money by Friday. (pronajímatel, domácí)",
+    "options": [
+     "landlord",
+     "facilities",
+     "pedestrian"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ to work by train. (dojíždět)",
+    "options": [
+     "commute",
+     "do up",
+     "mortgage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The flat is ___ and full of light. (prostorný)",
+    "options": [
+     "spacious",
+     "run-down",
+     "do up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The station is old and ___. (zchátralý)",
+    "options": [
+     "run-down",
+     "spacious",
+     "residential area"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They still pay a ___ on the house. (hypotéka)",
+    "options": [
+     "mortgage",
+     "facilities",
+     "pedestrian"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They bought an old cottage to ___. (zrekonstruovat, opravit)",
+    "options": [
+     "do up",
+     "commute",
+     "outskirts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is a quiet ___ with two parks. (obytná čtvrť)",
+    "options": [
+     "residential area",
+     "pedestrian",
+     "facilities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The town has excellent sports ___. (vybavení, zázemí)",
+    "options": [
+     "facilities",
+     "landlord",
+     "mortgage"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-city-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "City and home: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "We live on the ___ of Olomouc. (okraj města)",
+    "answer": [
+     "outskirts"
+    ]
+   },
+   {
+    "text": "The ___ wants the money by Friday. (pronajímatel, domácí)",
+    "answer": [
+     "landlord"
+    ]
+   },
+   {
+    "text": "The flat is ___ and full of light. (prostorný)",
+    "answer": [
+     "spacious"
+    ]
+   },
+   {
+    "text": "They still pay a ___ on the house. (hypotéka)",
+    "answer": [
+     "mortgage"
+    ]
+   },
+   {
+    "text": "It is a quiet ___ with two parks. (obytná čtvrť)",
+    "answer": [
+     "residential area",
+     "residential neighbourhood",
+     "residential district"
+    ]
+   },
+   {
+    "text": "The town has excellent sports ___. (vybavení, zázemí)",
+    "answer": [
+     "facilities"
+    ]
+   }
+  ]
+ },
+ "words2-science-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Science and technology: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "More ___ is needed to be sure. (výzkum)",
+    "options": [
+     "research",
+     "artificial intelligence",
+     "breakthrough"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was a ___ in medicine. (průlom)",
+    "options": [
+     "breakthrough",
+     "evidence",
+     "device"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This small ___ measures your sleep. (přístroj, zařízení)",
+    "options": [
+     "device",
+     "artificial intelligence",
+     "breakthrough"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They will ___ the experiment twice. (provést)",
+    "options": [
+     "carry out",
+     "store",
+     "break down"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is no ___ that it works. (důkazy)",
+    "options": [
+     "evidence",
+     "artificial intelligence",
+     "breakthrough"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The hospital uses ___ technology. (špičkový, nejmodernější)",
+    "options": [
+     "cutting-edge",
+     "out of date",
+     "break down"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where does the phone ___ the photos? (ukládat)",
+    "options": [
+     "store",
+     "carry out",
+     "break down"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They use ___ to read old letters. (umělá inteligence)",
+    "options": [
+     "artificial intelligence",
+     "research",
+     "evidence"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Old computers ___ more often. (porouchat se)",
+    "options": [
+     "break down",
+     "carry out",
+     "store"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The software was completely ___. (zastaralý)",
+    "options": [
+     "out of date",
+     "cutting-edge",
+     "device"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-science-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Science and technology: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "More ___ is needed to be sure. (výzkum)",
+    "answer": [
+     "research"
+    ]
+   },
+   {
+    "text": "This small ___ measures your sleep. (přístroj, zařízení)",
+    "answer": [
+     "device"
+    ]
+   },
+   {
+    "text": "There is no ___ that it works. (důkazy)",
+    "answer": [
+     "evidence",
+     "proof"
+    ]
+   },
+   {
+    "text": "Where does the phone ___ the photos? (ukládat)",
+    "answer": [
+     "store",
+     "save",
+     "keep"
+    ]
+   },
+   {
+    "text": "Old computers ___ more often. (porouchat se)",
+    "answer": [
+     "break down"
+    ]
+   },
+   {
+    "text": "The software was completely ___. (zastaralý)",
+    "answer": [
+     "out of date",
+     "outdated",
+     "out-of-date",
+     "obsolete"
+    ]
+   }
+  ]
+ },
+ "words2-crime-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Crime and society: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The only ___ was a taxi driver. (svědek)",
+    "options": [
+     "witness",
+     "burglary",
+     "homeless"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ refused to answer. (podezřelý)",
+    "options": [
+     "suspect",
+     "guilty",
+     "sentence"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The court found him ___. (vinný)",
+    "options": [
+     "guilty",
+     "suspect",
+     "burglary"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do people ___ like this? (spáchat zločin)",
+    "options": [
+     "commit a crime",
+     "sentence",
+     "inequality"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He got a two-year ___. (trest)",
+    "options": [
+     "sentence",
+     "inequality",
+     "break the law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There was a ___ in our street. (vloupání)",
+    "options": [
+     "burglary",
+     "homeless",
+     "get away with"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They won’t ___ this. (projít někomu)",
+    "options": [
+     "get away with",
+     "burglary",
+     "homeless"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The book is about ___ between rich and poor. (nerovnost)",
+    "options": [
+     "inequality",
+     "sentence",
+     "break the law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The centre helps ___ people. (bez domova)",
+    "options": [
+     "homeless",
+     "burglary",
+     "witness"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If you copy it, you ___. (porušit zákon)",
+    "options": [
+     "break the law",
+     "sentence",
+     "inequality"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-crime-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Crime and society: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The only ___ was a taxi driver. (svědek)",
+    "answer": [
+     "witness"
+    ]
+   },
+   {
+    "text": "The court found him ___. (vinný)",
+    "answer": [
+     "guilty"
+    ]
+   },
+   {
+    "text": "He got a two-year ___. (trest)",
+    "answer": [
+     "sentence"
+    ]
+   },
+   {
+    "text": "They won’t ___ this. (projít někomu)",
+    "answer": [
+     "get away with"
+    ]
+   },
+   {
+    "text": "The centre helps ___ people. (bez domova)",
+    "answer": [
+     "homeless"
+    ]
+   },
+   {
+    "text": "If you copy it, you ___. (porušit zákon)",
+    "answer": [
+     "break the law"
+    ]
+   }
+  ]
+ },
+ "words2-arts-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Music, film and books: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The ___ was hard to follow. (děj)",
+    "options": [
+     "plot",
+     "lyrics",
+     "soundtrack"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I read a ___ before I buy a book. (recenze)",
+    "options": [
+     "review",
+     "main character",
+     "sequel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ was worse than the first film. (pokračování)",
+    "options": [
+     "sequel",
+     "masterpiece",
+     "lyrics"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I love the ___ of this song. (text písně)",
+    "options": [
+     "lyrics",
+     "set in",
+     "plot"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ is a retired pilot. (hlavní postava)",
+    "options": [
+     "main character",
+     "soundtrack",
+     "review"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The film is ___ a true story. (natočený podle)",
+    "options": [
+     "based on",
+     "gripping",
+     "sequel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The novel is ___ Prague in 1938. (odehrávající se v)",
+    "options": [
+     "set in",
+     "masterpiece",
+     "lyrics"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ won an Oscar. (filmová hudba)",
+    "options": [
+     "soundtrack",
+     "plot",
+     "main character"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was so ___ that I read all night. (napínavý, strhující)",
+    "options": [
+     "gripping",
+     "based on",
+     "review"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Critics called the painting a ___. (mistrovské dílo)",
+    "options": [
+     "masterpiece",
+     "sequel",
+     "set in"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-arts-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Music, film and books: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The ___ was hard to follow. (děj)",
+    "answer": [
+     "plot",
+     "story",
+     "storyline"
+    ]
+   },
+   {
+    "text": "The ___ was worse than the first film. (pokračování)",
+    "answer": [
+     "sequel"
+    ]
+   },
+   {
+    "text": "The ___ is a retired pilot. (hlavní postava)",
+    "answer": [
+     "main character"
+    ]
+   },
+   {
+    "text": "The novel is ___ Prague in 1938. (odehrávající se v)",
+    "answer": [
+     "set in"
+    ]
+   },
+   {
+    "text": "It was so ___ that I read all night. (napínavý, strhující)",
+    "answer": [
+     "gripping",
+     "exciting",
+     "thrilling"
+    ]
+   },
+   {
+    "text": "Critics called the painting a ___. (mistrovské dílo)",
+    "answer": [
+     "masterpiece"
+    ]
+   }
+  ]
+ },
+ "words2-money-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Money: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "It took him years to pay off the ___. (dluh)",
+    "options": [
+     "debt",
+     "loan",
+     "income"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We needed a ___ to buy the car. (půjčka)",
+    "options": [
+     "loan",
+     "tax",
+     "income"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Their ___ depends on the weather. (příjem)",
+    "options": [
+     "income",
+     "loan",
+     "debt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I can ___ very little money. (vyžít s)",
+    "options": [
+     "get by on",
+     "be worth",
+     "invest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She comes from a ___ family. (bohatý, zámožný)",
+    "options": [
+     "wealthy",
+     "invest",
+     "loan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This old coin could ___ a fortune. (mít cenu)",
+    "options": [
+     "be worth",
+     "invest",
+     "get by on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At this price it is a real ___. (výhodná koupě)",
+    "options": [
+     "bargain",
+     "loan",
+     "tax"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They want to ___ in a small hotel. (investovat)",
+    "options": [
+     "invest",
+     "go bankrupt",
+     "be worth"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You have to pay ___ on your income. (daň)",
+    "options": [
+     "tax",
+     "loan",
+     "debt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The firm will ___ without help. (zkrachovat)",
+    "options": [
+     "go bankrupt",
+     "invest",
+     "get by on"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-money-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Money: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "It took him years to pay off the ___. (dluh)",
+    "answer": [
+     "debt"
+    ]
+   },
+   {
+    "text": "Their ___ depends on the weather. (příjem)",
+    "answer": [
+     "income",
+     "earnings"
+    ]
+   },
+   {
+    "text": "She comes from a ___ family. (bohatý, zámožný)",
+    "answer": [
+     "wealthy",
+     "rich",
+     "well-off"
+    ]
+   },
+   {
+    "text": "At this price it is a real ___. (výhodná koupě)",
+    "answer": [
+     "bargain"
+    ]
+   },
+   {
+    "text": "You have to pay ___ on your income. (daň)",
+    "answer": [
+     "tax"
+    ]
+   },
+   {
+    "text": "The firm will ___ without help. (zkrachovat)",
+    "answer": [
+     "go bankrupt"
+    ]
+   }
+  ]
+ },
+ "words2-clothes-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Clothes and fashion: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "She wore a new ___ to the party. (oblečení)",
+    "options": [
+     "outfit",
+     "dress up",
+     "fabric"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Blue and green really ___ you. (slušet)",
+    "options": [
+     "suit",
+     "be in fashion",
+     "fit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "These jeans don’t ___ me any more. (padnout)",
+    "options": [
+     "fit",
+     "match",
+     "suit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The shoes don’t ___ your bag. (ladit s)",
+    "options": [
+     "match",
+     "be in fashion",
+     "fit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can wear ___ clothes on Fridays. (neformální, pohodlný)",
+    "options": [
+     "casual",
+     "dress up",
+     "fabric"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My favourite boots are ___. (obnošený, prošoupaný)",
+    "options": [
+     "worn out",
+     "be in fashion",
+     "fit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is a hole in the left ___. (rukáv)",
+    "options": [
+     "sleeve",
+     "fabric",
+     "dress up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You don’t have to ___ for dinner. (hezky se obléknout)",
+    "options": [
+     "dress up",
+     "outfit",
+     "casual"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Wide trousers will ___ next year. (být v módě)",
+    "options": [
+     "be in fashion",
+     "suit",
+     "match"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ feels like silk. (látka)",
+    "options": [
+     "fabric",
+     "sleeve",
+     "outfit"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-clothes-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Clothes and fashion: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "She wore a new ___ to the party. (oblečení)",
+    "answer": [
+     "outfit"
+    ]
+   },
+   {
+    "text": "These jeans don’t ___ me any more. (padnout)",
+    "answer": [
+     "fit"
+    ]
+   },
+   {
+    "text": "You can wear ___ clothes on Fridays. (neformální, pohodlný)",
+    "answer": [
+     "casual",
+     "informal"
+    ]
+   },
+   {
+    "text": "There is a hole in the left ___. (rukáv)",
+    "answer": [
+     "sleeve"
+    ]
+   },
+   {
+    "text": "Wide trousers will ___ next year. (být v módě)",
+    "answer": [
+     "be in fashion"
+    ]
+   },
+   {
+    "text": "The ___ feels like silk. (látka)",
+    "answer": [
+     "fabric",
+     "material",
+     "cloth"
+    ]
+   }
+  ]
+ },
  "b1x-r1-notices-1": {
   "type": "quiz",
   "level": "B1",
@@ -34407,6 +36313,834 @@ const ADD = {
      "a visit this evening"
     ],
     "answer": 0
+   }
+  ]
+ },
+ "b2x-u1-repair": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 1: the repair café",
+  "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "On the first Saturday of every month, our library ___ into a repair café.",
+    "options": [
+     "turns",
+     "changes up",
+     "becomes",
+     "makes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "People bring in things that no longer work, ___ from toasters to winter coats.",
+    "options": [
+     "ranging",
+     "reaching",
+     "lasting",
+     "passing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Volunteers do their ___ to mend them, and nobody pays for the work.",
+    "options": [
+     "best",
+     "most",
+     "good",
+     "well"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The idea was ___ up by Hana, a retired engineer.",
+    "options": [
+     "thought",
+     "invented",
+     "brought out",
+     "planned"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She could not ___ seeing good machines thrown away because of one small part.",
+    "options": [
+     "stand",
+     "suffer",
+     "support",
+     "carry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Not everything can be fixed, but about two thirds of the visitors go home ___.",
+    "options": [
+     "satisfied",
+     "satisfying",
+     "enjoyable",
+     "grateful of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Visitors are also ___ to help, so many of them learn something new.",
+    "options": [
+     "encouraged",
+     "suggested",
+     "insisted",
+     "let"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "___ a result, three more towns have opened a café like this one.",
+    "options": [
+     "As",
+     "For",
+     "In",
+     "With"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b2x-u2-lighthouse": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 2: a winter on an island",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Last autumn Marta saw an advertisement ___ a job on a tiny island.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "Somebody was needed to look ___ an empty hotel until spring.",
+    "answer": [
+     "after"
+    ]
+   },
+   {
+    "text": "In ___ of her friends’ warnings, she took the job.",
+    "answer": [
+     "spite"
+    ]
+   },
+   {
+    "text": "The island was so small ___ she could walk round it in half an hour.",
+    "answer": [
+     "that"
+    ]
+   },
+   {
+    "text": "The boat with food came only ___ a week, on Fridays.",
+    "answer": [
+     "once"
+    ]
+   },
+   {
+    "text": "If the sea was rough, it did not come ___ all.",
+    "answer": [
+     "at"
+    ]
+   },
+   {
+    "text": "She learned to bake bread, ___ she had never done before.",
+    "answer": [
+     "which",
+     "something"
+    ]
+   },
+   {
+    "text": "In April she went home, but she is already looking forward ___ next winter.",
+    "answer": [
+     "to"
+    ]
+   }
+  ]
+ },
+ "b2x-u3-cycling": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 3: a city for bikes",
+  "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Ten years ago, cycling in our city was simply ___. (DANGER)",
+    "answer": [
+     "dangerous"
+    ]
+   },
+   {
+    "text": "There were hardly any bike lanes, and drivers were often ___. (PATIENT)",
+    "answer": [
+     "impatient"
+    ]
+   },
+   {
+    "text": "Then a group of ___ sent the mayor a plan. (RESIDE)",
+    "answer": [
+     "residents"
+    ]
+   },
+   {
+    "text": "The plan was not ___ and could be finished in two years. (EXPENSE)",
+    "answer": [
+     "expensive"
+    ]
+   },
+   {
+    "text": "Some shop owners were against it, because they feared the ___ of parking places. (LOSE)",
+    "answer": [
+     "loss"
+    ]
+   },
+   {
+    "text": "In fact, the number of customers went up ___. (SIGNIFICANT)",
+    "answer": [
+     "significantly"
+    ]
+   },
+   {
+    "text": "The new lanes also led to an ___ in air quality. (IMPROVE)",
+    "answer": [
+     "improvement"
+    ]
+   },
+   {
+    "text": "Today it is ___ to imagine the city without them. (POSSIBLE)",
+    "answer": [
+     "impossible"
+    ]
+   }
+  ]
+ },
+ "b2w-change-1": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Change the word: health and work",
+  "description": "Change the word in capitals so that it fits the gap.",
+  "instructions": "Change the word in capitals so that it fits the gap.",
+  "items": [
+   {
+    "text": "The doctor gave me some good ___ about sleep. (ADVISE)",
+    "answer": [
+     "advice"
+    ]
+   },
+   {
+    "text": "The ___ was quick, and she left hospital the next day. (TREAT)",
+    "answer": [
+     "treatment"
+    ]
+   },
+   {
+    "text": "Too much sugar is ___. (HEALTH)",
+    "answer": [
+     "unhealthy"
+    ]
+   },
+   {
+    "text": "All the ___ got an e-mail about the new office. (EMPLOY)",
+    "answer": [
+     "employees"
+    ]
+   },
+   {
+    "text": "She was offered the job because of her ___. (EXPERIENCED)",
+    "answer": [
+     "experience"
+    ]
+   },
+   {
+    "text": "He left because of problems with the ___ of the company. (MANAGE)",
+    "answer": [
+     "management"
+    ]
+   }
+  ]
+ },
+ "b2w-change-2": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Change the word: travel and the media",
+  "description": "Change the word in capitals so that it fits the gap.",
+  "instructions": "Change the word in capitals so that it fits the gap.",
+  "items": [
+   {
+    "text": "The ___ of the train was delayed by an hour. (DEPART)",
+    "answer": [
+     "departure"
+    ]
+   },
+   {
+    "text": "Our ___ to the island took two days. (FLY)",
+    "answer": [
+     "flight"
+    ]
+   },
+   {
+    "text": "The hotel was ___ for a family with small children. (SUIT)",
+    "answer": [
+     "suitable"
+    ]
+   },
+   {
+    "text": "She works as a ___ for a local paper. (JOURNAL)",
+    "answer": [
+     "journalist"
+    ]
+   },
+   {
+    "text": "You can’t trust that website, it is completely ___. (RELY)",
+    "answer": [
+     "unreliable"
+    ]
+   },
+   {
+    "text": "The news spread ___ on social media. (QUICK)",
+    "answer": [
+     "quickly"
+    ]
+   }
+  ]
+ },
+ "b2w-change-3": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Change the word: feelings and nature",
+  "description": "Change the word in capitals so that it fits the gap.",
+  "instructions": "Change the word in capitals so that it fits the gap.",
+  "items": [
+   {
+    "text": "We were ___ by the end of the film. (DISAPPOINT)",
+    "answer": [
+     "disappointed"
+    ]
+   },
+   {
+    "text": "To my great ___, nobody was angry. (SURPRISED)",
+    "answer": [
+     "surprise"
+    ]
+   },
+   {
+    "text": "She couldn’t hide her ___. (HAPPY)",
+    "answer": [
+     "happiness"
+    ]
+   },
+   {
+    "text": "The weather in the mountains is ___, so take a jacket. (PREDICT)",
+    "answer": [
+     "unpredictable"
+    ]
+   },
+   {
+    "text": "Plastic is very ___ to sea animals. (HARM)",
+    "answer": [
+     "harmful"
+    ]
+   },
+   {
+    "text": "The ___ of the river has cost millions. (POLLUTE)",
+    "answer": [
+     "pollution"
+    ]
+   }
+  ]
+ },
+ "b2w-change-4": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Change the word: the city and technology",
+  "description": "Change the word in capitals so that it fits the gap.",
+  "instructions": "Change the word in capitals so that it fits the gap.",
+  "items": [
+   {
+    "text": "The old ___ was turned into flats. (BUILD)",
+    "answer": [
+     "building"
+    ]
+   },
+   {
+    "text": "There is a serious ___ of cheap flats in the city. (SHORT)",
+    "answer": [
+     "shortage"
+    ]
+   },
+   {
+    "text": "It is ___ easy to get lost in these streets. (INCREDIBLE)",
+    "answer": [
+     "incredibly"
+    ]
+   },
+   {
+    "text": "The phone was one of the most important ___ of the century. (INVENT)",
+    "answer": [
+     "inventions"
+    ]
+   },
+   {
+    "text": "Her ___ work won a prize last year. (SCIENCE)",
+    "answer": [
+     "scientific"
+    ]
+   },
+   {
+    "text": "This app is completely ___; I deleted it after a day. (USE)",
+    "answer": [
+     "useless"
+    ]
+   }
+  ]
+ },
+ "b2w-change-5": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Change the word: crime and the arts",
+  "description": "Change the word in capitals so that it fits the gap.",
+  "instructions": "Change the word in capitals so that it fits the gap.",
+  "items": [
+   {
+    "text": "The police have no ___ that he took the money. (PROVE)",
+    "answer": [
+     "proof"
+    ]
+   },
+   {
+    "text": "The ___ broke in through the kitchen window. (BURGLARY)",
+    "answer": [
+     "burglar",
+     "burglars"
+    ]
+   },
+   {
+    "text": "Parking here is ___, and you may get a fine. (LEGAL)",
+    "answer": [
+     "illegal"
+    ]
+   },
+   {
+    "text": "It was the best ___ of the play I have ever seen. (PERFORM)",
+    "answer": [
+     "performance"
+    ]
+   },
+   {
+    "text": "The book is a ___ of short stories. (COLLECT)",
+    "answer": [
+     "collection"
+    ]
+   },
+   {
+    "text": "The film was ___ boring, and we left early. (EXTREME)",
+    "answer": [
+     "extremely"
+    ]
+   }
+  ]
+ },
+ "b2x-u4-transform-3": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 4: key words (3)",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "I regret selling my old bike. (SOLD) → I wish ___ my old bike.",
+    "answer": [
+     "I had not sold",
+     "I hadn’t sold",
+     "I hadn't sold",
+     "that I hadn’t sold",
+     "that I hadn't sold",
+     "that I had not sold"
+    ]
+   },
+   {
+    "text": "It was wrong of you to open my letter. (SHOULD) → You ___ my letter.",
+    "answer": [
+     "should not have opened",
+     "shouldn’t have opened",
+     "shouldn't have opened"
+    ]
+   },
+   {
+    "text": "Nobody in the class is as tall as Petr. (THE) → Petr ___ in the class.",
+    "answer": [
+     "is the tallest",
+     "’s the tallest",
+     "'s the tallest",
+     "is the tallest student",
+     "is the tallest person",
+     "is the tallest boy"
+    ]
+   },
+   {
+    "text": "She started working here in 2020. (BEEN) → She ___ here since 2020.",
+    "answer": [
+     "has been working",
+     "’s been working",
+     "'s been working"
+    ]
+   },
+   {
+    "text": "We had no milk left. (RUN) → We ___ milk.",
+    "answer": [
+     "had run out of",
+     "’d run out of",
+     "'d run out of",
+     "ran out of"
+    ]
+   },
+   {
+    "text": "The soup was too hot to eat. (THAT) → The soup was ___ couldn’t eat it.",
+    "answer": [
+     "so hot that I",
+     "so hot that we",
+     "so hot that you",
+     "so hot that they",
+     "so hot that she",
+     "so hot that he"
+    ]
+   },
+   {
+    "text": "I’d like you to help me with this box. (MIND) → Would ___ me with this box?",
+    "answer": [
+     "you mind helping"
+    ]
+   }
+  ]
+ },
+ "b2w-rewrite-1": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Rewrite the sentence: reported speech and the passive",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "“I’ll call you tomorrow,” Jan said to me. (WOULD) → Jan told me ___ the next day.",
+    "answer": [
+     "he would call me",
+     "he’d call me",
+     "he'd call me",
+     "that he would call me",
+     "that he’d call me",
+     "that he'd call me",
+     "he would call",
+     "he’d call",
+     "he'd call",
+     "that he would call",
+     "that he’d call",
+     "that he'd call"
+    ]
+   },
+   {
+    "text": "“Are you hungry?” Eva asked us. (WERE) → Eva asked ___ hungry.",
+    "answer": [
+     "if we were",
+     "whether we were",
+     "us if we were",
+     "us whether we were"
+    ]
+   },
+   {
+    "text": "Somebody stole my bike last night. (WAS) → My bike ___ last night.",
+    "answer": [
+     "was stolen"
+    ]
+   },
+   {
+    "text": "They will open the new bridge in May. (BE) → The new bridge ___ in May.",
+    "answer": [
+     "will be opened"
+    ]
+   },
+   {
+    "text": "People say that the castle is haunted. (SAID) → The castle ___ haunted.",
+    "answer": [
+     "is said to be",
+     "’s said to be",
+     "'s said to be"
+    ]
+   }
+  ]
+ },
+ "b2w-rewrite-2": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Rewrite the sentence: wishes and who, which, whose",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "I’m sorry that I don’t speak Spanish. (WISH) → I ___ Spanish.",
+    "answer": [
+     "wish I spoke",
+     "wish I could speak",
+     "wish that I spoke",
+     "wish that I could speak"
+    ]
+   },
+   {
+    "text": "It’s a pity we didn’t book a table. (ONLY) → If ___ a table!",
+    "answer": [
+     "only we had booked",
+     "only we’d booked",
+     "only we'd booked"
+    ]
+   },
+   {
+    "text": "That girl’s brother plays for Sparta. (WHOSE) → That is the girl ___ for Sparta.",
+    "answer": [
+     "whose brother plays"
+    ]
+   },
+   {
+    "text": "We stayed in a hotel with a pool. (WHICH) → The hotel ___ had a pool.",
+    "answer": [
+     "which we stayed in",
+     "in which we stayed",
+     "which we stayed at",
+     "at which we stayed"
+    ]
+   },
+   {
+    "text": "I want you to stop shouting. (WOULD) → I wish ___ shouting.",
+    "answer": [
+     "you would stop",
+     "you’d stop",
+     "you'd stop",
+     "that you would stop",
+     "that you’d stop",
+     "that you'd stop"
+    ]
+   }
+  ]
+ },
+ "b2w-rewrite-3": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Rewrite the sentence: -ing, to and linking words",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "“Let’s take a taxi,” said Tom. (SUGGESTED) → Tom ___ a taxi.",
+    "answer": [
+     "suggested taking",
+     "suggested that we take",
+     "suggested we take",
+     "suggested that we should take",
+     "suggested we should take",
+     "suggested getting"
+    ]
+   },
+   {
+    "text": "I find it difficult to get up early. (USED) → I am not ___ up early.",
+    "answer": [
+     "used to getting"
+    ]
+   },
+   {
+    "text": "Although it was raining, we went out. (DESPITE) → We went out ___.",
+    "answer": [
+     "despite the rain",
+     "despite the rain falling",
+     "despite it raining"
+    ]
+   },
+   {
+    "text": "I took a map because I didn’t want to get lost. (ORDER) → I took a map ___ get lost.",
+    "answer": [
+     "in order not to"
+    ]
+   },
+   {
+    "text": "Jana managed to find her keys. (SUCCEEDED) → Jana ___ her keys.",
+    "answer": [
+     "succeeded in finding"
+    ]
+   }
+  ]
+ },
+ "b2w-rewrite-4": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Rewrite the sentence: conditionals, must be and can’t be",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "I didn’t study, so I don’t have a degree now. (HAD) → If I ___, I would have a degree now.",
+    "answer": [
+     "had studied"
+    ]
+   },
+   {
+    "text": "I’m sure Adam is at home. (MUST) → Adam ___ home.",
+    "answer": [
+     "must be at"
+    ]
+   },
+   {
+    "text": "I’m sure she didn’t see us. (HAVE) → She can’t ___ us.",
+    "answer": [
+     "have seen"
+    ]
+   },
+   {
+    "text": "Maybe they missed the train. (MIGHT) → They ___ the train.",
+    "answer": [
+     "might have missed"
+    ]
+   },
+   {
+    "text": "You can borrow my car if you drive carefully. (LONG) → You can borrow my car ___ you drive carefully.",
+    "answer": [
+     "as long as",
+     "so long as"
+    ]
+   }
+  ]
+ },
+ "b2w-rewrite-5": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Rewrite the sentence: have something done and phrasal verbs",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "A hairdresser cuts my hair every month. (HAVE) → I ___ every month.",
+    "answer": [
+     "have my hair cut"
+    ]
+   },
+   {
+    "text": "Somebody repaired our roof last week. (HAD) → We ___ last week.",
+    "answer": [
+     "had our roof repaired",
+     "had the roof repaired"
+    ]
+   },
+   {
+    "text": "They postponed the meeting until Friday. (PUT) → The meeting ___ until Friday.",
+    "answer": [
+     "was put off",
+     "got put off",
+     "was put back"
+    ]
+   },
+   {
+    "text": "I can’t tolerate this noise any longer. (UP) → I can’t ___ this noise any longer.",
+    "answer": [
+     "put up with"
+    ]
+   },
+   {
+    "text": "Eva and her sister have a good relationship. (GETS) → Eva ___ her sister.",
+    "answer": [
+     "gets on well with",
+     "gets along well with",
+     "gets on with",
+     "gets along with"
+    ]
    }
   ]
  },
