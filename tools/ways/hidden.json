@@ -2455,12 +2455,10 @@
      "q": "Where will the group meet?",
      "type": "text",
      "answer": [
-      "in front of the post office",
       "the post office",
       "post office",
       "at the post office",
-      "outside the post office",
-      "in front of post office"
+      "outside the post office"
      ]
     }
    ],
@@ -2473,8 +2471,8 @@
   "why": [
    [
     0,
-    "“We’ll meet in front of the post office”. Two words are enough: post office.",
-    "Před poštou. Stačí dvě slova: post office."
+    "“We’ll meet in front of the post office”. More than three words is a mistake, so write: the post office.",
+    "Před poštou. Víc než tři slova jsou chyba, napiš: the post office."
    ]
   ]
  },
