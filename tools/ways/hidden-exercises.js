@@ -171,6 +171,46 @@ add("hid-b2-check-7", "B2 First: exam practice", "First check, Part 7: two peopl
   {"q": "Who didn’t have much time to decide?", "options": ["A", "B"], "answer": 1, "cz": "Kdo neměl moc času na rozhodnutí?"},
   {"q": "Who is still annoyed by one of the other person’s habits?", "options": ["A", "B"], "answer": 0, "cz": "Komu pořád vadí zvyk toho druhého?"}
 ]);
+add("hid-les-b2-5-easy", "B2 First: exam practice", "Lesson, Part 5: an easy one", "Read the text. Choose the right answer.", [
+  "The hotel described itself as “five minutes from the sea”. That may be true if you are a bird. We arrived on the beach after half an hour, with two tired children and no water.",
+], [
+  {"q": "What does the writer think of the hotel’s description?", "options": ["It was not honest.", "It was very helpful.", "It was written for families.", "It was too long."], "answer": 0, "cz": "Co si autor myslí o popisu hotelu?"}
+]);
+add("hid-les-b2-5-exam", "B2 First: exam practice", "Lesson, Part 5: an exam one", "Read the text. Choose the right answer.", [
+  "When the prize was announced, everybody turned to look at my brother, and he did what he always does: he studied his shoes. On the way home he didn’t mention it once. He asked what we were having for dinner and whether anybody had fed the cat. But that night, when I got up for a glass of water, there was a light under his door, and I could hear him reading the certificate aloud, quite slowly, to nobody.",
+], [
+  {"q": "What do we learn about the brother?", "options": ["He didn’t care about the prize.", "He was angry that people looked at him.", "He was proud, but he didn’t want to show it.", "He thought that he didn’t deserve to win."], "answer": 2, "cz": "Co se dozvídáme o bratrovi?"}
+]);
+add("hid-les-b2-6-easy", "B2 First: exam practice", "Lesson, Part 6: an easy one", "One sentence is missing. Choose the one that fits the gap.", [
+  "Our school has a new garden. (1) ___ They go there every Friday to water them.",
+  "A. It is next to the car park.",
+  "B. Some of the students grow vegetables in it.",
+  "C. Nobody has seen it yet.",
+], [
+  {"q": "Which sentence fits the gap?", "options": ["A", "B", "C"], "answer": 1, "cz": "Která věta patří do mezery?"}
+]);
+add("hid-les-b2-6-exam", "B2 First: exam practice", "Lesson, Part 6: an exam one", "One sentence is missing. Choose the one that fits the gap.", [
+  "The museum wanted to sell the old ship, because it cost too much to repair. (1) ___ Within a month they had collected enough money to paint the whole deck.",
+  "A. Visitors, however, are not allowed to go inside.",
+  "B. It was built in 1911 and crossed the ocean forty times.",
+  "C. A group of retired sailors refused to accept this.",
+  "D. The repairs are going to take at least six years.",
+], [
+  {"q": "Which sentence fits the gap?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Která věta patří do mezery?"}
+]);
+add("hid-les-b2-7-easy", "B2 First: exam practice", "Lesson, Part 7: an easy one", "Which person says it? Choose A or B.", [
+  "A. Lída. I run in the evening, because in the morning I can hardly find my shoes.",
+  "B. Karel. I run at six, before my family gets up. It’s the only time nobody needs me.",
+], [
+  {"q": "Who enjoys being alone?", "options": ["A", "B"], "answer": 1, "cz": "Kdo je rád sám?"}
+]);
+add("hid-les-b2-7-exam", "B2 First: exam practice", "Lesson, Part 7: an exam one", "Which person says it? Choose A, B or C.", [
+  "A. Dan. I learned to cook from videos. My first soup was terrible, and I ate all of it, because I had paid for the vegetables.",
+  "B. Míša. My grandmother never let me near the stove, so I learned to cook at university, from a friend who is now a chef. I still ring him when something burns.",
+  "C. Jonáš. I learned from my father. He never explained anything. He just said, “Taste it,” and waited.",
+], [
+  {"q": "Who still asks for advice?", "options": ["A", "B", "C"], "answer": 1, "cz": "Kdo se pořád radí?"}
+]);
 Object.assign(window.EXERCISES, ADD);
 window.EXPLAIN = Object.assign(window.EXPLAIN || {}, {
 "hid-mat-test-5": [
@@ -261,5 +301,23 @@ window.EXPLAIN = Object.assign(window.EXPLAIN || {}, {
 "hid-b2-check-7": [
   [0, "Ota “had a week to find one”.", "Ota měl na hledání bytu týden."],
   [1, "Jitka “can’t get used to” the music before breakfast.", "Jitka si nemůže zvyknout na hudbu před snídaní."]
+],
+"hid-les-b2-5-easy": [
+  [0, "“If you are a bird” is a joke: on foot it took half an hour.", "„If you are a bird“ je ironie: pěšky to trvalo půl hodiny."]
+],
+"hid-les-b2-5-exam": [
+  [0, "He hid it from the family, but at night he read the certificate aloud.", "Před rodinou to zamluvil, ale v noci si diplom četl nahlas."]
+],
+"hid-les-b2-6-easy": [
+  [0, "“They” are the students and “them” are the vegetables.", "„They“ jsou studenti a „them“ je zelenina."]
+],
+"hid-les-b2-6-exam": [
+  [0, "“this” is the plan to sell, and “they” in the next sentence are the sailors.", "„this“ je plán loď prodat a „they“ v další větě jsou námořníci."]
+],
+"hid-les-b2-7-easy": [
+  [0, "Karel: “the only time nobody needs me”.", "Karel: jediná chvíle, kdy ho nikdo nepotřebuje."]
+],
+"hid-les-b2-7-exam": [
+  [0, "Míša still rings the friend “when something burns”.", "Míša pořád volá kamarádovi, když se něco připálí."]
 ]
 });

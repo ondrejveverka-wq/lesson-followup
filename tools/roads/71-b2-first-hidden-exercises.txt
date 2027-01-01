@@ -51,3 +51,27 @@ The map was completely ___, and we got lost. (HELP) | unhelpful | Mapa byla úpl
 # hid-b2-check-4 | gap | B2 | B2 First: exam practice | First check, Part 4: two sentences | První test, část 4: dvě věty | Write two to five words. Use the word in capitals and don’t change it.
 It’s possible that she forgot. (MAY) → She ___. | may have forgotten; may well have forgotten | Možná zapomněla. | “may have” + past participle = perhaps it happened. | „may have“ + příčestí = možná se to stalo.
 I started learning German two years ago. (FOR) → I ___ two years. | have been learning German for; ’ve been learning German for; have learnt German for; have learned German for | Německy se učím dva roky. | Started in the past and still going on: “have been learning … for”. | Začalo v minulosti a trvá: „have been learning … for“.
+
+# hid-les-b2-1-easy | quiz | B2 | B2 First: exam practice | Lesson, Part 1: an easy one | Lekce, část 1: lehčí úkol | Choose the word that fits.
+Are you any good ___ chess? | at | in | on | for | Umíš dobře šachy? | “good at” something you can do. | „good at“ = dobrý v něčem.
+
+# hid-les-b2-1-exam | quiz | B2 | B2 First: exam practice | Lesson, Part 1: an exam one | Lekce, část 1: úkol jako u zkoušky | Choose the word that fits.
+The teacher ___ us against swimming in the river. | warned | told | advised on | forbade | Učitel nás varoval před koupáním v řece. | “warn somebody against” + -ing. | „warn sb against“ + -ing = varovat před.
+
+# hid-les-b2-2-easy | gap | B2 | B2 First: exam practice | Lesson, Part 2: an easy one | Lekce, část 2: lehčí úkol | Write one word in the gap.
+I have been waiting here ___ two o’clock. | since | Čekám tady od dvou hodin. | “since” + the point when it started. | „since“ + okamžik, kdy to začalo.
+
+# hid-les-b2-2-exam | gap | B2 | B2 First: exam practice | Lesson, Part 2: an exam one | Lekce, část 2: úkol jako u zkoušky | Write one word in the gap.
+No matter ___ hard I tried, the door wouldn’t open. | how | Ať jsem se snažil sebevíc, dveře nešly otevřít. | “no matter how hard” = it didn’t help that I tried hard. | „no matter how hard“ = ať sebevíc.
+
+# hid-les-b2-3-easy | gap | B2 | B2 First: exam practice | Lesson, Part 3: an easy one | Lekce, část 3: lehčí úkol | Change the word in capitals so that it fits the gap.
+It was a very ___ holiday. (RELAX) | relaxing | Byla to moc odpočinková dovolená. | “-ing” for the thing that makes you feel relaxed. | „-ing“ pro věc, která pocit vyvolává.
+
+# hid-les-b2-3-exam | gap | B2 | B2 First: exam practice | Lesson, Part 3: an exam one | Lekce, část 3: úkol jako u zkoušky | Change the word in capitals so that it fits the gap.
+There was a lot of ___ about where to meet, and half of us went to the wrong café. (CERTAIN) | uncertainty | Nebylo vůbec jasné, kde se sejít, a polovina z nás šla do špatné kavárny. | A noun after “a lot of”, and a negative meaning: un- + certainty. | Po „a lot of“ podstatné jméno a význam je záporný: un- + certainty.
+
+# hid-les-b2-4-easy | gap | B2 | B2 First: exam practice | Lesson, Part 4: an easy one | Lekce, část 4: lehčí úkol | Write two to five words. Use the word in capitals and don’t change it.
+My bag is heavier than yours. (AS) → Your bag is ___ mine. | not as heavy as; not so heavy as | Tvoje taška není tak těžká jako moje. | “heavier than” = the other one is “not as heavy as”. | „heavier than“ = ta druhá je „not as heavy as“.
+
+# hid-les-b2-4-exam | gap | B2 | B2 First: exam practice | Lesson, Part 4: an exam one | Lekce, část 4: úkol jako u zkoušky | Write two to five words. Use the word in capitals and don’t change it.
+I’m sure they didn’t do it on purpose. (HAVE) → They ___ it on purpose. | can’t have done; cannot have done; couldn’t have done; could not have done | Určitě to neudělali schválně. | “can’t have done” = I am sure it didn’t happen. | „can’t have done“ = určitě to neudělali.

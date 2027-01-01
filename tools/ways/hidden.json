@@ -1685,6 +1685,284 @@
    ]
   ]
  },
+ "hid-les-b2-1-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 1: an easy one",
+   "description": "Choose the word that fits.",
+   "instructions": "Choose the word that fits.",
+   "items": [
+    {
+     "q": "Are you any good ___ chess?",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Are you any good ___ chess?": "Umíš dobře šachy?"
+  },
+  "why": [
+   [
+    0,
+    "“good at” something you can do.",
+    "„good at“ = dobrý v něčem."
+   ]
+  ]
+ },
+ "hid-les-b2-1-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 1: an exam one",
+   "description": "Choose the word that fits.",
+   "instructions": "Choose the word that fits.",
+   "items": [
+    {
+     "q": "The teacher ___ us against swimming in the river.",
+     "options": [
+      "warned",
+      "told",
+      "advised on",
+      "forbade"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "The teacher ___ us against swimming in the river.": "Učitel nás varoval před koupáním v řece."
+  },
+  "why": [
+   [
+    0,
+    "“warn somebody against” + -ing.",
+    "„warn sb against“ + -ing = varovat před."
+   ]
+  ]
+ },
+ "hid-les-b2-2-easy": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 2: an easy one",
+   "description": "Write one word in the gap.",
+   "instructions": "Write one word in the gap.",
+   "items": [
+    {
+     "text": "I have been waiting here ___ two o’clock.",
+     "answer": [
+      "since"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "I have been waiting here ___ two o’clock.": "Čekám tady od dvou hodin."
+  },
+  "why": [
+   [
+    0,
+    "“since” + the point when it started.",
+    "„since“ + okamžik, kdy to začalo."
+   ]
+  ]
+ },
+ "hid-les-b2-2-exam": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 2: an exam one",
+   "description": "Write one word in the gap.",
+   "instructions": "Write one word in the gap.",
+   "items": [
+    {
+     "text": "No matter ___ hard I tried, the door wouldn’t open.",
+     "answer": [
+      "how"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "No matter ___ hard I tried, the door wouldn’t open.": "Ať jsem se snažil sebevíc, dveře nešly otevřít."
+  },
+  "why": [
+   [
+    0,
+    "“no matter how hard” = it didn’t help that I tried hard.",
+    "„no matter how hard“ = ať sebevíc."
+   ]
+  ]
+ },
+ "hid-les-b2-3-easy": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 3: an easy one",
+   "description": "Change the word in capitals so that it fits the gap.",
+   "instructions": "Change the word in capitals so that it fits the gap.",
+   "items": [
+    {
+     "text": "It was a very ___ holiday. (RELAX)",
+     "answer": [
+      "relaxing"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "It was a very ___ holiday. (RELAX)": "Byla to moc odpočinková dovolená."
+  },
+  "why": [
+   [
+    0,
+    "“-ing” for the thing that makes you feel relaxed.",
+    "„-ing“ pro věc, která pocit vyvolává."
+   ]
+  ]
+ },
+ "hid-les-b2-3-exam": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 3: an exam one",
+   "description": "Change the word in capitals so that it fits the gap.",
+   "instructions": "Change the word in capitals so that it fits the gap.",
+   "items": [
+    {
+     "text": "There was a lot of ___ about where to meet, and half of us went to the wrong café. (CERTAIN)",
+     "answer": [
+      "uncertainty"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "There was a lot of ___ about where to meet, and half of us went to the wrong café. (CERTAIN)": "Nebylo vůbec jasné, kde se sejít, a polovina z nás šla do špatné kavárny."
+  },
+  "why": [
+   [
+    0,
+    "A noun after “a lot of”, and a negative meaning: un- + certainty.",
+    "Po „a lot of“ podstatné jméno a význam je záporný: un- + certainty."
+   ]
+  ]
+ },
+ "hid-les-b2-4-easy": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 4: an easy one",
+   "description": "Write two to five words. Use the word in capitals and don’t change it.",
+   "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+   "items": [
+    {
+     "text": "My bag is heavier than yours. (AS) → Your bag is ___ mine.",
+     "answer": [
+      "not as heavy as",
+      "not so heavy as"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "My bag is heavier than yours. (AS) → Your bag is ___ mine.": "Tvoje taška není tak těžká jako moje."
+  },
+  "why": [
+   [
+    0,
+    "“heavier than” = the other one is “not as heavy as”.",
+    "„heavier than“ = ta druhá je „not as heavy as“."
+   ]
+  ]
+ },
+ "hid-les-b2-4-exam": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 4: an exam one",
+   "description": "Write two to five words. Use the word in capitals and don’t change it.",
+   "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+   "items": [
+    {
+     "text": "I’m sure they didn’t do it on purpose. (HAVE) → They ___ it on purpose.",
+     "answer": [
+      "can’t have done",
+      "can't have done",
+      "cannot have done",
+      "couldn’t have done",
+      "couldn't have done",
+      "could not have done"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "I’m sure they didn’t do it on purpose. (HAVE) → They ___ it on purpose.": "Určitě to neudělali schválně."
+  },
+  "why": [
+   [
+    0,
+    "“can’t have done” = I am sure it didn’t happen.",
+    "„can’t have done“ = určitě to neudělali."
+   ]
+  ]
+ },
  "hid-mat-test-1": {
   "ex": {
    "type": "listen",
