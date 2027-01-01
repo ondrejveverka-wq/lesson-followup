@@ -15,6 +15,7 @@
      pass: 44 | 55                                               points to pass | our goal
      date: 2027-05-03 | 3 May 2027 | 3. května 2027              the first day of the exam; "date: own" = the student types it
      part: 3 | Short answers | Krátké odpovědi | 16 | les-mat-3 | slug slug     one part of the exam: points, its lesson, its practice sets (- = none)
+           8 = Listening 1 = Poslech 1 | ...                         the same, when the exam counts its listening parts from 1 again
      test: own-1 | Our test | Náš test | 40 70 | hid-slug hid-slug ...          one hidden exercise for each part, in order; minutes for listening and for reading (0 0 = no clock)
      official: spring-2024 | Spring 2024 | Jaro 2024 | https://...              a real test somewhere else, the student types the points in
      day: what | Czech | text | Czech                            what the exam day looks like
@@ -44,7 +45,7 @@ function parse(file) {
       else if (k === 'soon') st.soon = cut(v, 2);
       else if (k === 'pass') R.pass = cut(v, 2).map(Number);
       else if (k === 'date') R.date = v === 'own' ? ['own'] : cut(v, 3);
-      else if (k === 'part') { const [no_, n, c, pt, les, sets] = cut(v, 6); if (+no_ !== R.parts.length + 1) die('parts go 1, 2, 3'); R.parts.push({ n, c, pt: +pt, les: les === '-' ? '' : les, l: sets === '-' ? [] : sets.split(/\s+/) }); }
+      else if (k === 'part') { const [no_, n, c, pt, les, sets] = cut(v, 6), [nr, lb, lc] = no_.split(/\s*=\s*/); if (+nr !== R.parts.length + 1 || (lb && !lc)) die('parts go 1, 2, 3'); R.parts.push({ n, c, ...(lb ? { lb, lc } : {}), pt: +pt, les: les === '-' ? '' : les, l: sets === '-' ? [] : sets.split(/\s+/) }); }
       else if (k === 'test') { const [id, n, c, m, l] = cut(v, 5); R.tests.push({ id, n, c, m: m.split(/\s+/).map(Number), l: l.split(/\s+/) }); }
       else if (k === 'official') { const [id, n, c, u] = cut(v, 4); R.off.push({ id, n, c, u }); }
       else if (k === 'day') R.day.push(cut(v, 4));
@@ -135,13 +136,15 @@ module.exports = ({ ROOT, EX, HID, slugs, TOPIC, W, page, plain, esc, json, WHY 
         if (p.k === 'check') { p.q = p.l.reduce((a, k) => a + (EX[k].items || []).length, 0); }
       });
     });
-    const skills = Object.entries(useful(R.id, used)).filter(([, l]) => l.length).map(([n, l]) => [n, (PARTS[n] || [])[0] || '', (PARTS[n] || [])[1] || 'gram', l]);
+    /* the sets of a part (line part:) can be practised any time too, not only when the road picks that part */
+    const partSets = new Set(R.parts.flatMap((p) => p.l));
+    const skills = Object.entries(useful(R.id, new Set([...used].filter((k) => !partSets.has(k))))).filter(([, l]) => l.length).map(([n, l]) => [n, (PARTS[n] || [])[0] || '', (PARTS[n] || [])[1] || 'gram', l]);
     const extra = skills.reduce((a, s) => a + s[3].length, 0);
     skills.forEach((s) => { s[3] = s[3].map((e) => (czOf(e[1]) ? [...e, czOf(e[1])] : e)); });
     W(`practice/ways/${R.id}.json`, JSON.stringify({ skills }));
     /* which skill an exercise of the road trains, for "Most to gain" */
     const sk = {}; R.st.forEach((s) => s.p.forEach((p) => { p.l.forEach((k) => { sk[k] = p.k === 'read' ? 'Reading' : p.k === 'listen' ? 'Listening' : 'Grammar'; }); (p.us || []).forEach((k) => { sk[k] = p.u[0]; }); }));
-    R.parts.forEach((p, i) => { p.l.forEach((k) => { sk[k] = 'Part ' + (i + 1); }); });
+    R.parts.forEach((p, i) => { p.l.forEach((k) => { sk[k] = p.lb || 'Part ' + (i + 1); }); });
     const exam = R.parts.length ? { pass: R.pass, date: R.date, parts: R.parts, les, tests: R.tests, off: R.off, day: R.day } : {};
     const data = { id: R.id, kind: R.kind, lv: R.lv, n: R.n, c: R.c, lead: R.lead, st: R.st, x: names, sk, extra, ...exam };
     page({ file: `road-${R.id}.html`, title: `Your ${R.lv} road \u00b7 Lesson Follow Up`, desc: plain(R.lead[0]), noindex: true,
@@ -153,7 +156,7 @@ module.exports = ({ ROOT, EX, HID, slugs, TOPIC, W, page, plain, esc, json, WHY 
   const LEADS = { b1: ['B1', 'From A2 to B1', 'Z úrovně A2 na B1'], maturita: ['Maturita', 'The state test in English', 'Didaktický test z angličtiny'], 'b2-first': ['B2 First', 'Cambridge, also called FCE', 'Cambridge, dříve FCE'] };
   const GOALS = [['road', 'Get to the next level', 'Dostat se na další úroveň', 'Grammar, spelling, words, reading and listening. No exam, no dates.', 'Gramatika, pravopis, slovíčka, čtení a poslech. Žádná zkouška, žádné termíny.', ['b1'], 'A2, B2, C1'], ['star', 'Pass the maturita', 'Udělat maturitu', 'Every part of the state test, one step at a time, and whole tests with your points.', 'Každá část didaktického testu krok za krokem a celé testy s tvými body.', ['maturita'], ''], ['cert', 'Get a certificate', 'Získat certifikát', 'For Cambridge exams, with word and sentence transformations.', 'Na zkoušky Cambridge, i s transformacemi slov a vět.', ['b2-first'], 'A2 Key, B1 Preliminary, B2 First, C1 Advanced']];
   const G = GOALS.map(([ic, n, c, t, tc, ids, later]) => ({ ic, n, c, t, tc, r: ids.filter((i) => cards[i]).map((i) => [i, ...LEADS[i]]), later: later.split(', ').filter((x) => x && !ids.some((i) => cards[i] && LEADS[i][0] === x)).join(', ') }));
-  page({ file: 'roads.html', title: 'Roads: step by step to B1 or the maturita \u00b7 Lesson Follow Up', desc: 'Choose a road and practise English step by step, ten minutes at a time: from A2 to B1, or to the maturita state test. Free, no sign-up.',
+  page({ file: 'roads.html', title: 'Roads: step by step to B1, the maturita or B2 First \u00b7 Lesson Follow Up', desc: 'Choose a road and practise English step by step, ten minutes at a time: to B1, the maturita or the B2 First certificate. Free, no sign-up.',
     body: `<div id="way" class="cz-skip one"><h1>Choose your road</h1><p class="lead">A road leads you step by step to one goal. Short practices of about ten minutes, and you always know what comes next.</p>${G.map((g) => `<section class="card"><h2>${esc(g.n)}</h2><p>${esc(g.t)}</p>${g.r.map((r) => `<p><a href="road-${r[0]}.html">${esc(r[1])}</a> ${esc(r[2])}</p>`).join('')}</section>`).join('')}</div><link rel="stylesheet" href="way.css?v=0"><script>window.ROADS=${json({ g: G, r: cards })};</script><script src="roads.js?v=0" defer></script>` });
   return made;
 };

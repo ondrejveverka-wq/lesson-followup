@@ -4358,6 +4358,20 @@ b2w-rewrite-5|1|“had” + the thing + past participle.|„had“ + věc + př�
 b2w-rewrite-5|2|“put off” = postpone, here in the passive.|„put off“ = odložit, zde v trpném rodě.
 b2w-rewrite-5|3|“put up with” = tolerate.|„put up with“ = snášet.
 b2w-rewrite-5|4|“get on well with somebody”.|„get on well with sb“ = dobře s někým vycházet.
+repv-pattern-quiz|0|“suggest” + -ing, never “suggest to do” or “suggest somebody to do”.|Po „suggest“ je tvar s -ing, nikdy „suggest to do“ ani „suggest somebody to do“.
+repv-pattern-quiz|1|“refuse” + to + verb.|Po „refuse“ je to + sloveso.
+repv-pattern-quiz|2|“deny” + -ing = say that you did not do it.|„deny“ + -ing = popřít, že jsi něco udělal.
+repv-pattern-quiz|3|“advise” + person + to + verb.|„advise“ + osoba + to + sloveso.
+repv-pattern-quiz|4|“warn” + person + not to + verb.|„warn“ + osoba + not to + sloveso.
+repv-pattern-quiz|5|“apologise for” + -ing.|„apologise for“ + -ing = omluvit se za něco.
+repv-pattern-quiz|6|“accuse” + person + of + -ing.|„accuse“ + osoba + of + -ing = obvinit z něčeho.
+repv-pattern-quiz|7|“remind” + person + to + verb.|„remind“ + osoba + to + sloveso.
+repv-rewrite-gap|0|“offer” + to + verb.|Po „offer“ je to + sloveso.
+repv-rewrite-gap|1|“advise” + person + to + verb.|„advise“ + osoba + to + sloveso.
+repv-rewrite-gap|2|“deny” + -ing. “Denied” is already negative, so there is no “not”.|„deny“ + -ing. „Denied“ už zápor obsahuje, takže bez „not“.
+repv-rewrite-gap|3|“insist on” + -ing.|„insist on“ + -ing = trvat na něčem.
+repv-rewrite-gap|4|“suggest” + -ing, or “suggest that we …”.|„suggest“ + -ing, nebo „suggest that we …“.
+repv-rewrite-gap|5|“congratulate” + person + on + -ing.|„congratulate“ + osoba + on + -ing = gratulovat k něčemu.
 b2x-u1-run|0|“take up” means start a hobby.|„take up“ = začít s koníčkem.
 b2x-u1-run|1|“could hardly” = could only just.|„could hardly“ = sotva dokázal.
 b2x-u1-run|2|Only “persuade” fits “someone to do something” here.|Jen „persuade“ se váže „někoho to do something“ v tomto smyslu.
