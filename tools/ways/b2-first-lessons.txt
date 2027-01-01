@@ -100,3 +100,62 @@ trap: Two people often talk about the same thing, but only one says what the que
 trap: A letter can be right more than once. Don’t try to use all of them equally. | Jedno písmeno může být správně víckrát. Nesnaž se je použít rovnoměrně.
 easy: hid-les-b2-7-easy
 exam: hid-les-b2-7-exam
+
+# les-b2-8 | B2 | Listening Part 1: short recordings | Poslech, část 1: krátké nahrávky
+want: You hear eight short recordings that are not connected. Each has one question with A, B and C. You hear each one twice. | Uslyšíš osm krátkých nahrávek, které spolu nesouvisí. Ke každé je jedna otázka s A, B a C. Každá zazní dvakrát.
+want: The question can ask about a feeling, a reason or an opinion. | Otázka se může ptát na pocit, důvod nebo názor.
+how: Read the question and underline the most important word: why, how, what does she want. | Přečti si otázku a podtrhni nejdůležitější slovo: why, how, what does she want.
+how: Listen to the end before you choose. | Než vybereš, doposlouchej to do konce.
+how: Use the second listening to check, not to start again. | Druhý poslech použij na kontrolu, ne na nový začátek.
+together: “The hotel was old and the lift didn’t work. But I’ve never slept so well.” Did the speaker like the hotel?
+step: What is the first half about? | Problems. | O problémech.
+step: Which word turns it round? | But | but = ale
+step: So what is the answer? | Yes, the speaker liked it. | Ano, hotel se líbil.
+trap: All three answers often use words from the recording. Choose by meaning, not by words. | Slova z nahrávky bývají ve všech třech odpovědích. Vybírej podle významu, ne podle slov.
+trap: If you miss one, let it go. The next recording starts in a few seconds. | Když jednu nestihneš, nech ji být. Další začne za pár vteřin.
+easy: hid-les-b2-8-easy
+exam: hid-les-b2-8-exam
+
+# les-b2-9 | B2 | Listening Part 2: complete the sentence | Poslech, část 2: doplň větu
+want: One person talks for about three minutes. You complete ten sentences with a word or a short phrase. | Jeden člověk mluví asi tři minuty. Doplníš deset vět slovem nebo krátkým spojením.
+want: You write the words that you hear. You don’t have to change them. | Píšeš slova, která slyšíš. Nemusíš je měnit.
+how: Before you listen, decide what each gap needs: a number, a place, a thing, a job? | Před poslechem si řekni, co do mezery patří: číslo, místo, věc, povolání?
+how: The sentences are in the order of the recording. If you miss one, go on to the next. | Věty jdou v pořadí nahrávky. Když jednu nestihneš, pokračuj další.
+how: At the end read the whole sentence and check the spelling. | Na konci si přečti celou větu a zkontroluj pravopis.
+together: “We open at nine, but in winter it’s ten.” In winter the shop opens at ___.
+step: What is missing? | A time. | Čas.
+step: Which two times do you hear? | nine and ten | devět a deset
+step: Which one is for the winter? | ten | deset
+trap: You often hear two or three words that could fit. Read the sentence to see which one is asked for. | Často uslyšíš dvě nebo tři slova, která by sem šla. Podle věty poznáš, které se hledá.
+trap: Write one to three words. A long answer is usually wrong. | Piš jedno až tři slova. Dlouhá odpověď bývá špatně.
+easy: hid-les-b2-9-easy
+exam: hid-les-b2-9-exam
+
+# les-b2-10 | B2 | Listening Part 3: five speakers | Poslech, část 3: pět mluvčích
+want: Five people talk about the same thing. You match each of them with one of eight sentences, so three stay unused. | Pět lidí mluví o stejné věci. Každému přiřadíš jednu z osmi vět, tři tedy zbudou.
+how: Read the eight sentences first and say each one in other words. | Nejdřív si přečti všech osm vět a každou si řekni jinými slovy.
+how: In the first listening write down one or two possible letters for each speaker. | Při prvním poslechu si ke každému napiš jedno nebo dvě možná písmena.
+how: Decide in the second listening. | Rozhodni se při druhém poslechu.
+together: “I could have taken the bus, but I like the twenty minutes when nobody talks to me.” Why does the speaker walk?
+step: Does the speaker talk about money or health? | No. | Ne.
+step: What does he or she like? | twenty minutes without people | dvacet minut bez lidí
+step: So which sentence would fit? | The speaker enjoys being alone. | Mluvčí je rád chvíli sám.
+trap: Speakers often mention a reason that isn’t the real one: “People think it’s for the money, but …” | Mluvčí často zmíní důvod, který není ten pravý: „People think it’s for the money, but …“
+trap: One mistake can cause another, because each letter is used only once. Write in pencil. | Jedna chyba může způsobit další, protože každé písmeno se použije jen jednou. Piš tužkou.
+easy: hid-les-b2-10-easy
+exam: hid-les-b2-10-exam
+
+# les-b2-11 | B2 | Listening Part 4: an interview | Poslech, část 4: rozhovor
+want: You hear an interview of about three minutes and answer seven questions, A, B or C. | Uslyšíš asi tříminutový rozhovor a odpovíš na sedm otázek A, B nebo C.
+want: The questions ask about opinions, feelings and the main idea more than about numbers and names. | Otázky se ptají spíš na názory, pocity a hlavní myšlenku než na čísla a jména.
+how: Read the questions first. They are in the order of the interview. | Nejdřív si přečti otázky. Jdou v pořadí rozhovoru.
+how: The presenter’s question tells you that the next answer is coming. | Otázka moderátora ti řekne, že přichází další odpověď.
+how: Listen for words that show what is most important: actually, what I really, in the end. | Poslouchej slova, která ukazují to hlavní: actually, what I really, in the end.
+together: “Was it the money?” “It helped, of course. But I’d have done it for nothing.” Did the speaker do it because of the money?
+step: What does “it helped” mean? | The money was nice. | Peníze byly příjemné.
+step: What does “for nothing” mean? | without any money | for nothing = zadarmo
+step: So what is the answer? | No, money wasn’t the reason. | Ne, kvůli penězům to nebylo.
+trap: The presenter may say something that the guest doesn’t agree with. The question is about the guest. | Moderátor může říct něco, s čím host nesouhlasí. Otázka je na hosta.
+trap: Don’t stop at one difficult answer. The next question is already coming. | Nezasekni se u jedné těžké odpovědi. Další otázka už přichází.
+easy: hid-les-b2-11-easy
+exam: hid-les-b2-11-exam
