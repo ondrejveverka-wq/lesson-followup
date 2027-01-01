@@ -27,7 +27,7 @@ const B1_MIXED = ['All English tenses', 'Typical Czech mistakes'];
 /* word themes of the 12 stages */
 const B1_WORDS = ['Family and relationships', 'Relationships', 'Housing', 'Travel and holidays (B1)', 'Transport and travel', 'Travel problems: delays, lost bags, complaints', 'Work and jobs (B1)', 'Sport and free time', 'Shopping', 'Clothes',
   'Feelings and emotions', 'Personality', 'Describing people: appearance', 'In town: places and directions', 'City vs Countryside', "Health: at the doctor's", 'At the doctor and in hospital', 'Food and drink', 'Food and restaurants',
-  'Technology and computers', 'Money and banking', 'Environment and nature', 'Weather', 'School and education', 'False friends', 'Make or do', 'Collocations'];
+  'Technology and computers', 'Money and banking', 'Environment and nature', 'Weather', 'School and education', 'False friends', 'Make or do', 'Collocations', 'Words by theme'];
 const DRILLS = has('drill-feelings-and-personality drill-family-and-relationships drill-money-and-accounting drill-environment-and-nature travel-vocab');
 const EXAM = /: exam practice$|for Schools$/, grammar = has([...B1_STAGES.flat(), ...B1_MIXED]), words = has(B1_WORDS);
 const REWRITE = has('ask-about-write purpose-write lwai-b1-write ppc-form-write indirect-fix-write rel-join-write too-enough-write used-now-write ppx-since-write cmp-as-as-write rq-polite-write nn-make-write');
@@ -36,7 +36,7 @@ const B1 = {
   skills: [
     ['Listening', (x) => b1(x) && x.type === 'listen'],
     ['Reading', (x) => b1(x) && (x.type === 'story' || (EXAM.test(x.topic) && /(Reading|Schools,|Maturita) Part \d|Schools, Part/.test(x.title)))],
-    ['Spelling', (x) => b1(x) && (x.type === 'spell' || x.topic === 'Spelling rules' || /spelling/i.test(x.title))],
+    ['Spelling', (x) => b1(x) && (x.type === 'spell' || x.topic === 'Spelling rules' || /^words-.+-gap$/.test(x.k) || /spelling/i.test(x.title))],
     ['Change the word', (x) => b1(x) && x.topic === 'Word formation' && !/Common mistake/.test(x.title)],
     ['Rewrite the sentence', (x) => b1(x) && REWRITE(x.k)],
     ['New words', (x) => b1(x) && (words(x.topic) || DRILLS(x.k) || x.k === 'b1-simple-words-match')],
