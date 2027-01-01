@@ -282,19 +282,13 @@
     return wrap;
   }
   /* the three helper pills in the pill row under the hero buttons */
-  function helperPills() {
-    var ex = window.EXERCISES || {}, host = document.querySelector('.pllink'); if (!host) return;
-    var row = mk('div', 'hprow'); host.parentNode.insertBefore(row, host);
+  function helperPills() { /* the three buttons are written in index.html, so nothing below them moves; only the counts are added here */
+    var ex = window.EXERCISES || {}, row = document.querySelector('.bhero .hprow'); if (!row) return;
     var m = window.lfMistakes.due().filter(function (x) { return ex[x]; }), due = window.lfWords.due().length, lv = S.get('lf-level', '');
-    function pill(href, icon, label, n, title) {
-      var a = mk('a', 'hp ic ic-' + icon, label); a.href = href; if (title) a.title = title;
-      if (n) a.append(mk('span', 'hp-n', String(n)));
-      row.append(a);
-    }
+    function count(href, n) { var a = row.querySelector('a[href="' + href + '"]'); if (a && n) a.append(mk('span', 'hp-n', String(n))); }
     var lb = document.querySelector('#lvlban .np-t'); if (lb && lv) lb.innerHTML = 'Your level: ' + lv + ' <i>test again</i>';
-    pill('review.html#words', 'flip', 'My words', due, 'Words you saved from stories, shown again at the right time');
-    pill('drill.html', 'bean', 'Word Drill', 0, 'Short rounds that drill words until they stick');
-    pill('review.html#mistakes', 'restart', 'Review mistakes', m.length, 'Practise again the exercises where you made mistakes');
+    count('review.html#words', due);
+    count('review.html#mistakes', m.length);
   }
 
   /* gentle fade-up for blocks below the fold (22 Dec 2026). Off for "reduce motion"; if this script fails nothing is hidden. */

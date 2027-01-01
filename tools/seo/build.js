@@ -1251,7 +1251,7 @@ html.ecb-night:not(#z) body[data-sec] main.tp .tp-nav a:not(#z){background:#1F31
 html:not(.zz) body[data-sec] main.tp .tp-picks h2{font:700 24px/1.2 Gelasio,Georgia,serif;margin:0}
 .tp-picks ul{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.tp-picks li{margin:0}
 html:not(.zz) body[data-sec] main.tp .tp-picks a{display:block;padding:12px 0;border-top:1px solid #D9C79C;color:inherit!important;text-decoration:none!important}
-.tp-picks b{display:block;font:700 19px/1.3 Gelasio,Georgia,serif}.tp-picks small{display:block;margin-top:4px;font-size:14px;opacity:.75}
+.tp-picks b{display:block;font:700 19px/1.3 Gelasio,Georgia,serif}.tp-picks small{display:block;margin-top:4px;font-size:14px;opacity:.9}
 html.ecb-night body[data-sec] main.tp .tp-picks a{border-color:#2C3F68}
 .tp-sec{scroll-margin-top:80px}.gal .mt{display:block;margin-top:6px;font-size:13.5px;opacity:.7}
 .tp-none{display:none;margin:26px 0;font-size:16px}

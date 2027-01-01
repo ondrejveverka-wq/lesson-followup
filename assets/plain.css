@@ -521,7 +521,7 @@ html body .filters .shb{display:inline-flex;align-items:center;gap:6px;min-heigh
 html body .filters .shb img{width:18px;height:18px}
 html body .filters .shb .shn{min-width:20px;padding:0 6px;border-radius:999px;background:rgba(14,26,51,.12);font-size:13px;text-align:center}
 html body .filters .shb.on{background:#F5C842;border-color:#C99A1E}
-html body .filters .shb.zero{opacity:.5}
+html body .filters .shb.zero{opacity:.7}
 html.ecb-night body .filters .shb{background:#101C36;color:#F2E6CA;border-color:#8A7236}
 html.ecb-night body .filters .shb.on{background:#F5C842;color:#0E1A33}
 html.ecb-night body .filters .shb .shn{background:rgba(242,230,202,.18)}
@@ -690,3 +690,8 @@ html:not(#z) body .rvnext{display:block;width:100%;min-height:48px;scroll-margin
 html:not(#z) body .rvnext[hidden]{display:none}
 .rvend{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 html.ecb-night:not(#z) body .ltext{background:#101C38;color:#F2E6CA}
+/* 1 Jan 2027: footer.js adds the menu row a moment after the page appears; keep its room from the start so nothing jumps down (computer and tablet) */
+@media (min-width:701px){html body[data-sec="practice"]:not(.dig):not(.is-play)>.topswitch:not(:has(+.lf-menu)){margin-bottom:76px}}
+/* the homework banner's empty slot takes no room; the demo panel keeps its full height before its questions arrive */
+html:not(#z):not(#z) body .newpills.hwslot:empty{display:none}
+@media (min-width:861px){body[data-sec="practice"] .bh-demo .bd-body{min-height:414px}}
