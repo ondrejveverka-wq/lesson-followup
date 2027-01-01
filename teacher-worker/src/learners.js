@@ -8,10 +8,10 @@
      DELETE /learner/me                          -> {ok}   deletes the account and its data
      POST   /learner/logout                      -> {ok}
    A signed-in teacher's token also works on /learner/data only: their own practice is kept under the same Google id, without the student parts.
-   Only the progress blob is stored (days practised, saved words, mistake slugs, level). No results, no answers. */
+   Only the progress blob is stored (days practised, saved words, mistake slugs, level). Since the big roads (1 Jan 2027) also numbers: the newest result of each exercise and the points of whole tests. Never answers. */
 import { verifyGoogleIdToken } from "./google.js";
 
-const DAY = 86400, SESSION_DAYS = 90, MAX_BYTES = 120000;
+const DAY = 86400, SESSION_DAYS = 90, MAX_BYTES = 250000, RES_MAX = 600, EXAMS_MAX = 80;
 
 const hex = (b) => [...b].map((x) => x.toString(16).padStart(2, "0")).join("");
 const sha256 = async (s) => hex(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s))));
@@ -19,8 +19,15 @@ const sha256 = async (s) => hex(new Uint8Array(await crypto.subtle.digest("SHA-2
 /* u = when it last changed (unix seconds) */
 const stampBy = (max) => (v) => { const n = Math.floor(Number(v) || 0); return n > 0 ? Math.min(n, max) : 0; };
 const GONE_MAX = 400;
-/* the newest 600 finished exercises; the marks of the learning roads (practice/road.js) always stay. The same in assets/progress.js. */
-const trimDone = (d) => { if (d.length <= 600) return d; const road = (x) => x.startsWith("road-"), r = d.filter(road).slice(-300); return [...r, ...d.filter((x) => !road(x)).slice(-(600 - r.length))]; };
+/* the newest 600 finished exercises and, next to them, the newest 600 marks of the roads (practice/road.js, practice/way.js): a big road alone has over 100. The same in assets/progress.js. */
+const trimDone = (d) => { const road = (x) => x.startsWith("road-"); return [...d.filter(road).slice(-600), ...d.filter((x) => !road(x)).slice(-600)]; };
+/* results: exercise -> [right, all, day (days since 1970)], the newest one of each exercise */
+const cleanRes = (d, today) => { const o = {}; if (!d || typeof d !== "object" || Array.isArray(d)) return o; for (const k of Object.keys(d).slice(0, 2000)) { const v = d[k]; if (!/^[a-z0-9-]{1,80}$/.test(k) || !Array.isArray(v)) continue; const [r, t, day] = v.map((x) => Math.floor(Number(x))); if (r >= 0 && t > 0 && t <= 500 && r <= t && day > 0 && day <= today + 1) o[k] = [r, t, day]; } return newestRes(o); };
+function newestRes(o) { const k = Object.keys(o); if (k.length <= RES_MAX) return o; const n = {}; k.sort((a, b) => o[b][2] - o[a][2]).slice(0, RES_MAX).forEach((x) => (n[x] = o[x])); return n; }
+/* whole tests and the exam date: "road|test" -> [when changed, points, points ...]; only numbers. [when] alone = taken away on purpose. */
+const cleanExams = (d, stamp) => { const o = {}; if (!d || typeof d !== "object" || Array.isArray(d)) return o; for (const k of Object.keys(d).slice(0, 400)) { const v = d[k]; if (!/^[a-z0-9-]{1,30}\|[a-z0-9-]{1,40}$/.test(k) || !Array.isArray(v) || !stamp(v[0])) continue; o[k] = [stamp(v[0]), ...v.slice(1, 25).map((x) => Math.max(0, Math.min(99999, Math.floor(Number(x)) || 0)))]; } return newestExams(o); };
+function newestExams(o) { const k = Object.keys(o); if (k.length <= EXAMS_MAX) return o; const n = {}; k.sort((a, b) => o[b][0] - o[a][0]).slice(0, EXAMS_MAX).forEach((x) => (n[x] = o[x])); return n; }
+const later = (a, b, at) => { const o = { ...(a || {}) }; for (const k of Object.keys(b || {})) if (!o[k] || b[k][at] >= o[k][at]) o[k] = b[k]; return o; };
 
 /* keeps only the fields we expect, with sane sizes */
 export function cleanData(d, now = 4102444800) { /* now: nothing may come from the future, or a phone with a wrong clock would win for ever */
@@ -42,7 +49,8 @@ export function cleanData(d, now = 4102444800) { /* now: nothing may come from t
   for (const k of Object.keys(gs)) { const v = gs[k]; if (/^[wm]:.{1,80}$/.test(k) && !/[<>]/.test(k) && Array.isArray(v) && stamp(v[0])) gone[k] = [stamp(v[0]), v[1] ? 1 : 0]; }
   return { days, words, mistakes, who, drill, gone: newestGone(gone), name: str(d.name, 60), done, my: /^[a-z0-9]{20}$/.test(String(d.my || "")) ? String(d.my) : "",
     /* the level from the level test: [level, when] */
-    level: Array.isArray(d.level) && /^(A1|A2|B1|B2|C1)$/.test(d.level[0]) && stamp(d.level[1]) ? [d.level[0], stamp(d.level[1])] : null };
+    level: Array.isArray(d.level) && /^(A1|A2|B1|B2|C1)$/.test(d.level[0]) && stamp(d.level[1]) ? [d.level[0], stamp(d.level[1])] : null,
+    res: cleanRes(d.res, Math.floor(now / DAY)), exams: cleanExams(d.exams, stamp) };
 }
 
 function newestGone(g) { const k = Object.keys(g); if (k.length <= GONE_MAX) return g; const o = {}; k.sort((a, b) => g[b][0] - g[a][0]).slice(0, GONE_MAX).forEach((x) => (o[x] = g[x])); return o; }
@@ -58,6 +66,7 @@ export function mergeData(a, b) {
     days: [...new Set([...a.days, ...b.days])].sort().slice(-400), words: [...w.values()].slice(0, 300), mistakes: [...new Set([...b.mistakes, ...a.mistakes])].filter((x) => kept("m:" + x)).slice(0, 30),
     who: { ...a.who, ...b.who }, drill, gone: newestGone(gone), name: b.name || a.name, done: trimDone([...new Set([...a.done, ...b.done])]), my: b.my || a.my,
     level: !a.level ? b.level || null : !b.level ? a.level : b.level[1] >= a.level[1] ? b.level : a.level,
+    res: newestRes(later(a.res, b.res, 2)), exams: newestExams(later(a.exams, b.exams, 0)),
   };
 }
 

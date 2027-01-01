@@ -55,6 +55,14 @@ for (const page of ['index.html', 'account.html']) { /* the phone page stays ope
   await finish(ph); await show(p); const q = await pc.newPage(); await q.goto(B + page); await q.waitForTimeout(900); check(page + ': both practised on one day, it counts once', await big(q), '4 days in a row'); await pc.close(); await ph.close(); }
 { const db = server(), pc = await device(db, { store: { ...STUDENT, 'lf-days': ['2026-12-27'], 'lf-streak': { n: 6, last: '2026-12-27' } } });
   await finish(pc); await pc.close(); const ph = await device(db, { phone: true, store: STUDENT }); const p = await home(ph); check('an old streak with missing days arrives whole', await soon(p, '7 days in a row'), '7 days in a row'); await ph.close(); }
+{ /* the big road and its results follow the account; an older result never covers a newer one */
+  const old = { 'lf-done': ['road-b1-go|2026-12-20', 'road-b1-n1x1|2026-12-20'], 'lf-res': { 'ps-negative-gap': [2, 6, '2026-12-20'], 'ps-question-gap': [5, 7, '2026-12-27'] }, 'lf-exams': { 'maturita|own-1': [1798000000, 8, 12] } };
+  const db = server(), pc = await device(db, { store: { ...STUDENT, ...old } }); let p = await finish(pc); await p.close();
+  const ph = await device(db, { phone: true, store: { ...STUDENT, 'lf-res': { 'ps-negative-gap': [6, 6, '2026-12-28'] } }, at: '2026-12-28T21:00:00+01:00' });
+  p = await ph.newPage(); await p.goto(B + 'road-b1.html'); await p.waitForTimeout(1500);
+  check('road: the phone opens at the next practice', await p.locator('#way .node.ok, #way .ok').count() > 0 && /1\s*practice/.test(await p.locator('#way').innerText()), true);
+  const L = await p.evaluate(() => [JSON.parse(localStorage['lf-res']), JSON.parse(localStorage['lf-exams'])]); check('road: results arrive, the newer one stays', [L[0]['ps-negative-gap'], L[0]['ps-question-gap'], L[0]['b1-simple-words-match-2']], [[6, 6, '2026-12-28'], [5, 7, '2026-12-27'], [5, 5, '2026-12-28']]); check('road: test points arrive', L[1], old['lf-exams']);
+  await pc.close(); await ph.close(); }
 { const db = server(), c = await device(db, { phone: true, store: three }), h = await home(c); check('no account: starts at 2 days', await streakOn(h), '2 days in a row');
   await finish(c); await h.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }))); check('no account: Back to the home page shows the new day', await streakOn(h), '3 days in a row'); check('no account: one streak card', await h.locator('.progrow').count(), 1); check('no account: nothing sent', db.puts, 0); await c.close(); }
 { const c = await device(server(), { phone: true, at: '2027-03-30T00:20:00+02:00', store: { 'lf-days': ['2027-03-26', '2027-03-27', '2027-03-28', '2027-03-29'], 'lf-streak': { n: 1, last: '2027-03-29' } } }), p = await home(c); check('summer time change: no day is skipped', [await streakOn(p), await cups(p)], ['4 days in a row', 4]); await c.close(); }

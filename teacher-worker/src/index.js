@@ -49,7 +49,7 @@ function json(req, env, data, status = 200) {
   return new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer", ...cors(req, env) } });
 }
 const fail = (req, env, status, error) => json(req, env, { error }, status);
-const BODY_MAX = 200000; /* nothing the site sends is bigger than the 120 KB student data */
+const BODY_MAX = 300000; /* nothing the site sends is bigger than the 250 KB student data */
 async function body(req) {
   if (Number(req.headers.get("Content-Length") || 0) > BODY_MAX) return {};
   try { const t = await req.text(); if (t.length > BODY_MAX) return {}; const b = JSON.parse(t); return b && typeof b === "object" ? b : {}; } catch { return {}; }

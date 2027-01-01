@@ -333,6 +333,18 @@ try {
   await call("/learner/data", { method: "PUT", token: l9, body: { data: { days: ["2026-12-28"], words: [{ w: "borrow", d: "x", cz: "y", f: "", n: 1 }], mistakes: ["a-b"] } } });
   await call("/learner/data", { method: "PUT", token: l9, body: { data: { days: ["2026-12-30"], words: [], mistakes: [] } } });
   r = await call("/learner/data", { token: l9 }); assert.deepEqual(r.data.data.days, ["2026-12-28", "2026-12-30"]); assert.equal(r.data.data.words.length, 1); assert.deepEqual(r.data.data.mistakes, ["a-b"]); ok("a second device saving first does not wipe the first device's days, words and mistakes");
+  /* results as numbers, whole tests and the marks of the big roads */
+  { const dn = Math.floor(Date.now() / 864e5), now = Math.floor(Date.now() / 1000), put = (d) => call("/learner/data", { method: "PUT", token: l9, body: { data: d } });
+    const marks = [...Array(400)].map((_, i) => `road-b1-n${i}x1|2026-12-28`), many = [...Array(700)].map((_, i) => `ex-${i}|2026-12-28`);
+    await put({ done: [...many, ...marks], res: { "a-b": [6, 8, dn - 2], "c-d": [3, 8, dn], "Bad Key": [1, 2, dn], "over": [9, 8, dn], "future": [1, 2, dn + 9], "words": ["<b>", 8, dn] }, exams: { "maturita|own-1": [now - 50, 8, 12, 0], "maturita|cermat-2024-spring": [now - 50, 10], "nobar": [now, 1] } });
+    await put({ res: { "a-b": [8, 8, dn], "c-d": [1, 8, dn - 5] }, exams: { "maturita|own-1": [now - 90, 1], "maturita|cermat-2024-spring": [now] } });
+    await put({ days: ["2026-12-30"] }); /* an older page of the site knows nothing about results */
+    r = (await call("/learner/data", { token: l9 })).data.data;
+    assert.deepEqual(r.res, { "a-b": [8, 8, dn], "c-d": [3, 8, dn] }); assert.deepEqual(r.exams, { "maturita|own-1": [now - 50, 8, 12, 0], "maturita|cermat-2024-spring": [now] });
+    assert.equal(r.done.filter((x) => x.startsWith("road-")).length, 400); assert.equal(r.done.length, 1000); ok("results are numbers only, the newest one wins, a test taken away stays away, road marks do not push exercises out");
+    const big = {}; for (let i = 0; i < 900; i++) big["a-rather-long-exercise-name-for-the-size-" + i] = [1, 2, dn - (i % 300)];
+    r = await put({ res: big, drill: Object.fromEntries([...Array(1200)].map((_, i) => ["a longer phrase number " + i, [2, 21000, now]])), words: [...Array(300)].map((_, i) => ({ w: "word " + i, d: "d".repeat(150), cz: "c".repeat(60), f: "x", n: 1, u: now })) }); assert.equal(r.status, 200);
+    r = (await call("/learner/data", { token: l9 })).data.data; assert.equal(Object.keys(r.res).length, 600); assert.ok(r.res["c-d"]); ok("a very full account still saves"); }
 
   /* exercises done without a homework link are counted for the teacher */
   const other = st7; /* no new sign-ins here: they are limited per minute */
