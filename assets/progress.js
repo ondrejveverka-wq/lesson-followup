@@ -4,7 +4,7 @@
    With a free Google sign-in (student account): the same data is also kept on the server and merged on every device.
    A signed-in teacher's own practice is kept the same way (29 Dec 2026), without the student parts (class name, homework page).
    Test: node tools/streak-test.mjs
-   Only days, saved words and mistake names are stored, no answers. Window API: lfSync.tick(), lfSync.changed(), lfSync.mount(el). */
+   Only days, saved words, mistake names and results as numbers (right, all, day) are stored, no answers. Window API: lfSync.tick(), lfSync.changed(), lfSync.mount(el). */
 (function () {
   'use strict';
   if (window.lfSync) return;
@@ -19,8 +19,8 @@
   function noon() { return new Date().setHours(12, 0, 0, 0); } /* days are counted back from noon: from just after midnight a 23-hour day (summer time) would be skipped */
   function uniq(a) { var o = {}; a.forEach(function (x) { o[x] = 1; }); return Object.keys(o).sort(); }
   function keep(a) { var o = {}, r = []; a.forEach(function (x) { if (!o[x]) { o[x] = 1; r.push(x); } }); return r; }
-  /* the newest 600; the marks of the learning roads (practice/road.js) always stay */
-  function trimDone(d) { if (d.length <= 600) return d; var r = d.filter(function (x) { return /^road-/.test(x); }), o = d.filter(function (x) { return !/^road-/.test(x); }); return r.concat(o.slice(-Math.max(1, 600 - r.length))); }
+  /* the newest 600, and next to them the newest 600 marks of the roads (the same in teacher-worker/src/learners.js) */
+  function trimDone(d) { var road = function (x) { return /^road-/.test(x); }; return d.filter(road).slice(-600).concat(d.filter(function (x) { return !road(x); }).slice(-600)); }
   function days() { var d = jget('lf-days', []); return Array.isArray(d) ? d : []; }
   function run(ds) { /* consecutive days ending today or yesterday */
     var o = {}; ds.forEach(function (x) { o[x] = 1; });
@@ -73,7 +73,13 @@
     return uniq(ds.concat(add)).slice(-400);
   }
   function local() { var o = mine(), w = who(); if (w && w.teacher) { o.who = {}; o.my = ''; o.name = ''; } return o; } /* a teacher is not a student of a class */
-  function mine() { return { drill: drillOut(), days: allDays(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '', done: jget('lf-done', []), gone: jget('lf-gone', {}) || {}, my: get('lf-my') || '', level: levelOut() }; }
+  function mine() { return { drill: drillOut(), days: allDays(), words: jget('lf-words', []), mistakes: jget('lf-mistakes', []), who: whoAll(), name: get('lf-name') || '', done: jget('lf-done', []), gone: jget('lf-gone', {}) || {}, my: get('lf-my') || '', level: levelOut(), res: resOut(), exams: jget('lf-exams', {}) || {} }; }
+  /* results travel as exercise -> [right, all, day since 1970], the newest 600; in this browser the day is written out */
+  function dayNo(k) { return Math.round(Date.parse(k + 'T00:00:00Z') / 864e5) || 0; }
+  function resOut() { var o = {}, d = jget('lf-res', {}) || {}; Object.keys(d).filter(function (k) { return Array.isArray(d[k]); }).sort(function (a, b) { return d[a][2] < d[b][2] ? 1 : d[a][2] > d[b][2] ? -1 : 0; }).slice(0, 600).forEach(function (k) { o[k] = [d[k][0], d[k][1], dayNo(d[k][2])]; }); return o; }
+  function resIn(o) { var d = jget('lf-res', {}) || {}; Object.keys(o || {}).forEach(function (k) { var v = o[k]; d[k] = [v[0], v[1], new Date(v[2] * 864e5).toISOString().slice(0, 10)]; }); return d; }
+  function newRes(o) { var d = jget('lf-res', {}) || {}; return Object.keys(o || {}).some(function (k) { return !d[k] || dayNo(d[k][2]) !== o[k][2] || d[k][0] !== o[k][0] || d[k][1] !== o[k][1]; }); }
+  function later(a, b, at) { var o = {}; Object.keys(a || {}).forEach(function (k) { o[k] = a[k]; }); Object.keys(b || {}).forEach(function (k) { if (!o[k] || b[k][at] > o[k][at]) o[k] = b[k]; }); return o; }
   function levelOut() { var l = get('lf-level') || ''; return /^(A1|A2|B1|B2|C1)$/.test(l) ? [l, +get('lf-level-at') || 1] : null; } /* the level from the level test; the later test wins */
   function laterLevel(a, b) { return !a ? b || null : !b ? a : b[1] > a[1] ? b : a; }
   /* same rules as mergeData on the server (teacher-worker/src/learners.js): the later change of a word wins, and what was removed on purpose stays removed */
@@ -85,7 +91,7 @@
     var ms = []; (a.mistakes || []).concat(b.mistakes || []).forEach(function (x) { if (ms.indexOf(x) < 0 && kept('m:' + x)) ms.push(x); });
     var dr = {}, da = a.drill || {}, db = b.drill || {}; Object.keys(da).concat(Object.keys(db)).forEach(function (k) { var x = da[k], y = db[k]; dr[k] = !x ? y : !y ? x : (x[2] || 0) !== (y[2] || 0) ? ((x[2] || 0) > (y[2] || 0) ? x : y) : (x[0] > y[0] || (x[0] === y[0] && x[1] >= y[1])) ? x : y; });
     var who = {}; [b.who || {}, a.who || {}].forEach(function (o) { Object.keys(o).forEach(function (k) { who[k] = o[k]; }); }); /* this device wins */
-    return { gone: gone, drill: dr, days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '', done: trimDone(keep((a.done || []).concat(b.done || []))), my: a.my || b.my || '', level: laterLevel(a.level, b.level) };
+    return { gone: gone, drill: dr, days: uniq((a.days || []).concat(b.days || [])).slice(-400), words: Object.keys(w).map(function (k) { return w[k]; }).slice(0, 300), mistakes: ms.slice(0, 30), who: who, name: a.name || b.name || '', done: trimDone(keep((a.done || []).concat(b.done || []))), my: a.my || b.my || '', level: laterLevel(a.level, b.level), res: later(a.res, b.res, 2), exams: later(a.exams, b.exams, 0) };
   }
   var busy = false, timer = 0, more = false, lastOk = false;
   function sync() {
@@ -94,13 +100,14 @@
     busy = true; lastOk = false; clearTimeout(timer); var mark = get('lf-unsaved');
     return api('/learner/data').then(function (r) {
       var mine = local(), m = merge(mine, r.data || {});
-      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(days())) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length || m.done.length !== (mine.done || []).length || Object.keys(m.drill).length !== Object.keys(mine.drill).length || (m.level || [])[0] !== (mine.level || [])[0];
+      var changedLocal = JSON.stringify(m.days) !== JSON.stringify(uniq(days())) || m.words.length !== mine.words.length || m.mistakes.length !== mine.mistakes.length || Object.keys(m.who).length !== Object.keys(mine.who).length || m.done.length !== (mine.done || []).length || Object.keys(m.drill).length !== Object.keys(mine.drill).length || (m.level || [])[0] !== (mine.level || [])[0] || newRes(m.res) || JSON.stringify(m.exams) !== JSON.stringify(mine.exams);
       if (me.teacher) { set('lf-owner', me.teacher); m.who = {}; m.my = ''; m.name = ''; }
       if (m.level) { set('lf-level', m.level[0]); set('lf-level-at', String(m.level[1])); }
       Object.keys(m.who).forEach(function (g) { if (!get('lf-who-' + g)) set('lf-who-' + g, JSON.stringify(m.who[g])); });
       if (m.name && !get('lf-name')) set('lf-name', m.name);
       if (m.my && !get('lf-my')) set('lf-my', m.my);
       set('lf-done', JSON.stringify(m.done)); var di = drillIn(m.drill), dl = jget('lf-drill', {}); Object.keys(di).forEach(function (k) { dl[k] = di[k]; }); set('lf-gone', JSON.stringify(m.gone)); set('lf-drill', JSON.stringify(dl));
+      set('lf-res', JSON.stringify(resIn(m.res))); set('lf-exams', JSON.stringify(m.exams));
       set('lf-days', JSON.stringify(m.days)); set('lf-words', JSON.stringify(m.words)); set('lf-mistakes', JSON.stringify(m.mistakes));
       var s = jget('lf-streak', { n: 0, last: '' }), n = run(m.days);
       if (n > s.n || !s.last) { s.n = n; s.last = m.days[m.days.length - 1] || ''; set('lf-streak', JSON.stringify(s)); }
@@ -114,10 +121,11 @@
   function flush() { if (!ACCOUNTS || !get('lf-unsaved') || !who()) return; var mark = get('lf-unsaved'); api('/learner/data', { method: 'PUT', body: { data: local() }, keepalive: true }).then(function () { if (get('lf-unsaved') === mark) drop('lf-unsaved'); }).catch(function () {}); }
   /* opening or coming back to a page: get what the other devices have saved */
   function refresh(ev) {
-    var shows = document.querySelector('.progrow, #acc'); /* a page that shows the streak asks again after 5 seconds, the others after a minute */
+    var shows = document.querySelector('.progrow, #acc, #way'); /* a page that shows the streak asks again after 5 seconds, the others after a minute */
     if (!ACCOUNTS || !who() || (Date.now() - (+get('lf-synced') || 0) < (shows ? 5000 : 60000) && !get('lf-unsaved'))) return;
     set('lf-synced', String(Date.now()));
     sync().then(function (ch) {
+      if (ch && document.getElementById('way')) return document.dispatchEvent(new CustomEvent('lf-progress')); /* a road page draws itself again */
       if (!ch || !document.querySelector(ev ? '.progrow, #acc' : '.progrow, #acc, .rvbox')) return; /* asked now, because the streak card may have been drawn meanwhile */ /* never in the middle of a review */
       try { if (Date.now() - (+sessionStorage.getItem('lf-redrawn') || 0) < 60000) return document.dispatchEvent(new CustomEvent('lf-progress')); sessionStorage.setItem('lf-redrawn', String(Date.now())); } catch (e) { return; }
       location.reload();
@@ -125,7 +133,7 @@
   }
 
   /* One computer, two students (a school PC): the first one's words, streak and name on the class list must not flow into the second one's account. */
-  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-again', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-unsaved', 'lf-owner', 'lf-road-off', 'lf-road-mail', 'lf-prac', 'lf-prac-on', 'lf-res', 'lf-way', 'lf-way-keep'];
+  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-again', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-unsaved', 'lf-owner', 'lf-road-off', 'lf-road-mail', 'lf-prac', 'lf-prac-on', 'lf-res', 'lf-exams', 'lf-way', 'lf-way-keep'];
   function forget() { try { MINE.forEach(function (k) { localStorage.removeItem(k); }); Object.keys(localStorage).forEach(function (k) { if (k.indexOf('lf-who-') === 0 || k.indexOf('lf-pl-') === 0) localStorage.removeItem(k); }); sessionStorage.removeItem('lf-hw-cache'); } catch (e) {} }
   function idOf(email) { var h = 5381; String(email || '').toLowerCase().split('').forEach(function (c) { h = ((h * 33) ^ c.charCodeAt(0)) >>> 0; }); return h.toString(36); } /* not the address itself */
 

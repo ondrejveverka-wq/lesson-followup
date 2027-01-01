@@ -69,6 +69,7 @@
     const n = NAMES[o[0]] || o[0];
     page(`<h1>Two roads at once</h1>${cz('Dvě cesty najednou')}<p class="lead">You are on the ${esc(n)} road already. To keep two roads at the same time you need an account. It is free and we want nothing for it.</p>${cz(`Už jsi na cestě ${n}. Na dvě cesty najednou potřebuješ účet. Je zdarma a nic za něj nechceme.`)}<div id="wacc"></div><div class="rowb"><button class="alt" data-go="swap:${at}">Leave the ${esc(n)} road and start this one</button><button class="link" data-go="today">Back</button></div><p class="small">Nothing is deleted. You can come back to it whenever you want.${cz('Nic se nesmaže. Můžeš se k ní kdykoli vrátit.')}</p>`);
     window.lfSync.mount(document.getElementById('wacc'));
+    document.addEventListener('lf-signed-in', (e) => { e.preventDefault(); setTimeout(() => act.go(at), 1500); }, { once: true });
     return true;
   }
 
@@ -206,6 +207,7 @@ ${S.started ? `<p class="small"><button class="link" data-go="leave">Leave this 
     drawToday(); if (!X) load().then(() => { if (!location.hash || location.hash === '#today') drawToday(); }).catch(() => {});
   }
   addEventListener('hashchange', () => { if (dlg.open) dlg.close(); route(); scrollTo(0, 0); });
+  document.addEventListener('lf-progress', () => { if (!dlg.open && !/[?&](s|end)=/.test(location.search)) route(); }); /* another device was further: only the overview is drawn again, never a card or a result being read */
   addEventListener('pageshow', (e) => { if (e.persisted) route(); }); /* the phone's Back button brings the old page: count again */
   route();
 })();
