@@ -75,7 +75,9 @@
     '@media (max-width:700px){html body a.lf-acct{top:9px;left:10px;height:36px;padding:0 11px;font-size:13px;gap:6px;max-width:calc(100vw - 164px)}html body .topswitch{justify-content:flex-end!important;padding-right:56px!important}}' +
     '@media (max-width:520px){html body a.lf-acct{width:36px;padding:0!important;justify-content:center;gap:0!important}html body a.lf-acct span{display:none}html body .topswitch{padding-right:56px!important}}' +
     'body.present a.lf-acct,body.lfpresent a.lf-acct{display:none!important}@media print{a.lf-acct{display:none!important}}' +
-    '@media (max-width:700px){html body .ecb-mode{top:9px!important;bottom:auto!important;left:auto!important;right:10px!important;width:36px!important;height:36px!important;font-size:17px!important;box-shadow:none!important}html body.is-play{position:relative}html body.is-play a.lf-acct,html body.is-play .ecb-mode{position:absolute!important}}';
+    '@media (max-width:700px){html body .ecb-mode{top:9px!important;bottom:auto!important;left:auto!important;right:10px!important;width:36px!important;height:36px!important;font-size:17px!important;box-shadow:none!important}html body.is-play{position:relative}}' +
+    /* exercise pages at any width: the two round buttons scroll away with the page, they never cover an answer (1 Jan 2027) */
+    'html body.is-play{position:relative}html body.is-play a.lf-acct,html body.is-play .ecb-mode{position:absolute!important}';
   /* private visit counts, cookie-free (assets/stats.js, 9 Dec 2026) */
   if (!window.lfStat) { var gs = document.createElement('script'); gs.src = R + 'assets/stats.js?v=9fad8222'; gs.async = true; document.head.append(gs); }
   /* "Teacher login" chip, or the teacher's first name once signed in (the sign-in is kept in this browser by assets/teacher.js).
