@@ -3597,6 +3597,19 @@ days-week-quiz|6|The day after tomorrow is two days from now.|The day after tomo
 days-week-quiz|7|We use on with days.|Se dny se pojí on.
 days-week-quiz|8|One week has seven days.|Jeden týden má sedm dní.
 days-week-quiz|9|In Britain and in Czechia the weekend is Saturday and Sunday.|V Británii i v Česku je víkend sobota a neděle.
+who-called-quiz|0|We ask about the person who made it, so there is no did.|Ptáme se na toho, kdo ho upekl, proto bez did.
+who-called-quiz|1|You met somebody. We ask about that other person, so we need did + you + meet.|Ty jsi někoho potkal. Ptáme se na toho druhého, proto did + you + meet.
+who-called-quiz|2|What is the thing that happened, so there is no did.|What je to, co se stalo, proto bez did.
+who-called-quiz|3|We ask about the person who lives there: no does, and the verb takes -s.|Ptáme se na toho, kdo tam bydlí: bez does a sloveso má -s.
+who-called-quiz|4|You are waiting for somebody, so the question turns round: are you waiting.|Ty na někoho čekáš, proto se pořadí otočí: are you waiting.
+who-called-quiz|5|How many people are the ones who came, so there is no did.|How many people jsou ti, kdo přišli, proto bez did.
+who-called-quiz|6|You said something. We ask about that thing, so we need did + you + say.|Ty jsi něco řekl. Ptáme se na to něco, proto did + you + say.
+ask-about-write|0|Where + does + person + verb. Does takes the -s, so work stays short.|Where + does + osoba + sloveso. Koncovku -s má does, proto work zůstává bez ní.
+ask-about-write|1|What time + does + person + verb: does he get up.|What time + does + osoba + sloveso: does he get up.
+ask-about-write|2|We ask about the person who lives there, so there is no does.|Ptáme se na toho, kdo tam bydlí, proto bez does.
+ask-about-write|3|Are goes before they, and about stays at the end.|Are jde před they a about zůstává na konci.
+ask-about-write|4|What is the thing that happened, so there is no did.|What je to, co se stalo, proto bez did.
+ask-about-write|5|You called, so did helps: did + you + call.|Volal jsi ty, proto pomáhá did: did + you + call.
 clothes-rain-quiz|0|One piece for the top and the legs together.|Jeden kus oblečení na horní i spodní část těla.
 clothes-rain-quiz|1|Watch the spelling: the word for “sukně” has k, not h.|Pozor na písmenka: „sukně“ má v angličtině k, ne h.
 clothes-rain-quiz|2|They cover both legs down to the feet, and the word is always plural.|Jsou dlouhé až ke kotníkům a slovo je vždy v množném čísle.

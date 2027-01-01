@@ -241,6 +241,7 @@ function steps(items, h, msg, render) {
 function helpBtn(it, nav) {
   const b = el('button', 'btn ghost helpbtn', 'Help'); b.type = 'button';
   b.title = 'A hint for this one';
+  if (window.EX_HID) return el('span', 'stepsp'); /* no help in a check */
   let step = 0, out = null;
   b.onclick = () => {
     const card = nav.parentNode; if (!card) return;
@@ -1759,7 +1760,7 @@ function startPlayer() {
   const TCH = window.lfTeacher && window.lfTeacher.on ? window.lfTeacher : null;
   const hwCode = TCH ? TCH.hwCode() : '';
   let shb = el('span');
-  if (TCH && TCH.signedIn() && !hwCode && !ex.ai && !ex.mine && !/^ai-/.test(slug)) {
+  if (TCH && TCH.signedIn() && !hwCode && !window.EX_HID && !ex.ai && !ex.mine && !/^ai-/.test(slug)) {
     shb = el('button', 'btn ghost sharebtn'); shb.innerHTML = '<span class="lbl">Share as homework</span><span class="shs">Homework</span>'; shb.setAttribute('aria-label', 'Share as homework');
     shb.title = 'Make a homework link and QR code. Students\' results come to your e-mail.';
     shb.onclick = () => TCH.shareDialog({ kind: 'exercise', title: ex.title + (ex.level ? ' (' + ex.level + ')' : ''), url: new URL('e/' + encodeURIComponent(slug) + '.html', document.baseURI).href });
@@ -1768,7 +1769,7 @@ function startPlayer() {
   /* 25 Dec 2026: B1 and higher get "I don't know the words": opens the Word Drill with the words of this exercise */
   let dkb = el('span');
   const vocabType = ['match', 'flip', 'memory'].includes(ex.type), hard = /^(B1|B2|C1|C2)/.test(ex.level || '');
-  if ((hard || vocabType) && !['spell', 'speak', 'wheel', 'drill'].includes(ex.type) && !hwCode && !ex.ai && !ex.mine) {
+  if ((hard || vocabType) && !['spell', 'speak', 'wheel', 'drill'].includes(ex.type) && !hwCode && !window.EX_HID && !ex.ai && !ex.mine) {
     const lab = vocabType ? 'Drill these words' : 'I don\'t know the words';
     dkb = el('button', 'btn ghost ic ic-unsure'); dkb.innerHTML = '<span class="lbl">' + lab + '</span>'; dkb.setAttribute('aria-label', lab);
     dkb.onclick = () => { location.href = new URL('drill.html?e=' + encodeURIComponent(slug), document.baseURI).href; };
@@ -1886,7 +1887,7 @@ function startPlayer() {
     finish: (msg, great, sc) => {
       if (great) confetti();
       if (window.lfProgress) window.lfProgress.done(slug, sc);
-      if (!hwCode && window.lfSync && window.lfSync.practised) window.lfSync.practised(slug); /* homework goes to the teacher by itself below */
+      if (!hwCode && !window.EX_HID && window.lfSync && window.lfSync.practised) window.lfSync.practised(slug); /* homework goes to the teacher by itself below */
       if (window.lfUse) window.lfUse('ex-' + slug, 'done');
       if (window.lfStat) window.lfStat('done/' + slug, 'Finished: ' + ex.title); /* private stats: who finished, not just opened (assets/stats.js) */
       const secs = Math.round((Date.now() - started) / 1000);

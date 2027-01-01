@@ -30800,6 +30800,138 @@ const ADD = {
    }
   ]
  },
+ "who-called-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Questions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "questions"
+  ],
+  "title": "Who called? Who did you call?",
+  "description": "Choose the right words.",
+  "instructions": "Choose the right words.",
+  "items": [
+   {
+    "q": "Who ___ this cake? It’s delicious.",
+    "options": [
+     "made",
+     "did made",
+     "was made"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who ___ at the party?",
+    "options": [
+     "did you meet",
+     "you did meet",
+     "you met"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What ___ last night? I heard a loud noise.",
+    "options": [
+     "happened",
+     "did happened",
+     "was happened"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who ___ in the flat next door?",
+    "options": [
+     "lives",
+     "live",
+     "is live"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who ___ for? You’ve been here for an hour.",
+    "options": [
+     "are you waiting",
+     "you are waiting",
+     "do you waiting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many people ___ to your birthday party?",
+    "options": [
+     "came",
+     "did came",
+     "were came"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What ___ to your sister? She’s crying.",
+    "options": [
+     "did you say",
+     "you said",
+     "said you"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ask-about-write": {
+  "type": "write",
+  "level": "B1",
+  "pack": "Questions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "questions"
+  ],
+  "title": "Ask about it",
+  "description": "Read the sentence and ask for more. Start with the word in brackets.",
+  "instructions": "Read the sentence and ask for more. Start with the word in brackets.",
+  "items": [
+   {
+    "prompt": "Tereza works in a hospital. (Where)",
+    "answer": [
+     "Where does Tereza work?",
+     "Where does she work?"
+    ]
+   },
+   {
+    "prompt": "Petr gets up at six. (What time)",
+    "answer": [
+     "What time does Petr get up?",
+     "What time does he get up?"
+    ]
+   },
+   {
+    "prompt": "Somebody lives in the flat upstairs. (Who)",
+    "answer": [
+     "Who lives in the flat upstairs?"
+    ]
+   },
+   {
+    "prompt": "They’re laughing about something. (What)",
+    "answer": [
+     "What are they laughing about?"
+    ]
+   },
+   {
+    "prompt": "Something happened at school yesterday. (What)",
+    "answer": [
+     "What happened at school yesterday?"
+    ]
+   },
+   {
+    "prompt": "You called somebody this morning. (Who)",
+    "answer": [
+     "Who did you call this morning?",
+     "Whom did you call this morning?"
+    ]
+   }
+  ]
+ },
  "clothes-rain-quiz": {
   "type": "quiz",
   "level": "A1",

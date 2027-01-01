@@ -11,17 +11,17 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1789 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1791 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 464 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 710 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 712 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 279 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 376 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 377 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 336 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
@@ -31,7 +31,7 @@ Good to know:
 - [Memory game exercises](https://lessonfollowup.com/practice/type-memory-game.html): 10 exercises.
 - [Speaking exercises](https://lessonfollowup.com/practice/type-speaking.html): 18 exercises.
 - [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 201 exercises.
-- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 148 exercises.
+- [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 149 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 85 exercises.
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 116 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
@@ -45,7 +45,7 @@ Good to know:
 - [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 9 exercises.
 - [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 13 exercises.
 - [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 25 exercises.
-- [Questions exercises](https://lessonfollowup.com/practice/topic-questions.html): 8 exercises.
+- [Questions exercises](https://lessonfollowup.com/practice/topic-questions.html): 10 exercises.
 - [Family Trees exercises](https://lessonfollowup.com/practice/topic-family-trees.html): 10 exercises.
 - [Present simple exercises](https://lessonfollowup.com/practice/topic-present-simple.html): 44 exercises.
 - [Countries & Nationalities exercises](https://lessonfollowup.com/practice/topic-countries-nationalities.html): 10 exercises.
@@ -1562,6 +1562,8 @@ Good to know:
 - [Away or back](https://lessonfollowup.com/practice/e/pvaway-things-gap.html): Gap fill, Phrasal verbs: away, back. Write away or back.
 - [Answering people](https://lessonfollowup.com/practice/e/pvaway-reply-order.html): Word order, Phrasal verbs: away, back. Put the words in the right order.
 - [Getting used to it](https://lessonfollowup.com/practice/e/beused-fix-gap.html): Gap fill, Be used to, get used to. Write the verb in brackets in the right form.
+- [Who called? Who did you call?](https://lessonfollowup.com/practice/e/who-called-quiz.html): Multiple choice, Questions. Choose the right words.
+- [Ask about it](https://lessonfollowup.com/practice/e/ask-about-write.html): Write the sentence, Questions. Read the sentence and ask for more. Start with the word in brackets.
 - [Reading Part 1: notices and messages (1)](https://lessonfollowup.com/practice/e/b1x-r1-notices-1.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 1: notices and messages (2)](https://lessonfollowup.com/practice/e/b1x-r1-notices-2.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 5: a garden on the roof](https://lessonfollowup.com/practice/e/b1x-r5-garden.html): Multiple choice, B1 Preliminary: exam practice. The sentences go in text order. Choose the word that fits each gap.
