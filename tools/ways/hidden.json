@@ -3311,6 +3311,980 @@
    ]
   ]
  },
+ "hid-b2-test-1": {
+  "ex": {
+   "type": "quiz",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our test, Use of English Part 1: the night train",
+   "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+   "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+   "shuffle": false,
+   "items": [
+    {
+     "q": "For years, night trains were slowly disappearing ___ European timetables.",
+     "options": [
+      "from",
+      "of",
+      "out",
+      "off"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Cheap flights had ___ them look slow and old-fashioned.",
+     "options": [
+      "made",
+      "caused",
+      "got",
+      "turned"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Now, however, they are making a surprising ___.",
+     "options": [
+      "comeback",
+      "turn",
+      "arrival",
+      "repeat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "One reason is that more people are ___ of what flying does to the climate.",
+     "options": [
+      "aware",
+      "familiar",
+      "known",
+      "noticed"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Another is that you fall ___ in one city and wake up in another.",
+     "options": [
+      "asleep",
+      "sleeping",
+      "sleepy",
+      "to sleep"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Passengers also save the ___ of a night in a hotel.",
+     "options": [
+      "cost",
+      "fee",
+      "fare",
+      "bill"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Not everybody is happy, though: some travellers ___ about the noise.",
+     "options": [
+      "complain",
+      "criticise",
+      "object",
+      "blame"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Even so, tickets for the summer are often ___ out by March.",
+     "options": [
+      "sold",
+      "bought",
+      "paid",
+      "run"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "For years, night trains were slowly disappearing ___ European timetables.": "Noční vlaky dlouhá léta pomalu mizely z evropských jízdních řádů.",
+   "Cheap flights had ___ them look slow and old-fashioned.": "Levné lety způsobily, že vypadaly pomalu a staromódně.",
+   "Now, however, they are making a surprising ___.": "Teď se ale překvapivě vracejí.",
+   "One reason is that more people are ___ of what flying does to the climate.": "Jedním důvodem je, že víc lidí si uvědomuje, co létání dělá s klimatem.",
+   "Another is that you fall ___ in one city and wake up in another.": "Dalším je, že usnete v jednom městě a probudíte se v jiném.",
+   "Passengers also save the ___ of a night in a hotel.": "Cestující navíc ušetří za noc v hotelu.",
+   "Not everybody is happy, though: some travellers ___ about the noise.": "Ne všichni jsou ale spokojení: někteří si stěžují na hluk.",
+   "Even so, tickets for the summer are often ___ out by March.": "I tak bývají lístky na léto často vyprodané už v březnu."
+  },
+  "why": [
+   [
+    0,
+    "“disappear from” a place or a list.",
+    "„disappear from“ = zmizet z."
+   ],
+   [
+    1,
+    "“make something look” without “to”.",
+    "„make sth look“ bez „to“."
+   ],
+   [
+    2,
+    "The phrase is “make a comeback”.",
+    "Ustálené spojení je „make a comeback“."
+   ],
+   [
+    3,
+    "“aware of”; “familiar” needs “with”.",
+    "„aware of“; „familiar“ se pojí s „with“."
+   ],
+   [
+    4,
+    "“fall asleep” = start sleeping.",
+    "„fall asleep“ = usnout."
+   ],
+   [
+    5,
+    "“the cost of” something in general; a fare is for transport.",
+    "„the cost of“ = náklady na; „fare“ je jízdné."
+   ],
+   [
+    6,
+    "“complain about”; “object” takes “to”, “criticise” takes no preposition.",
+    "„complain about“; „object“ má „to“, „criticise“ je bez předložky."
+   ],
+   [
+    7,
+    "“sold out” = there are no more tickets.",
+    "„sold out“ = vyprodáno."
+   ]
+  ]
+ },
+ "hid-b2-test-2": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our test, Use of English Part 2: learning to be bored",
+   "description": "The sentences go in text order. Write one word in each gap.",
+   "instructions": "The sentences go in text order. Write one word in each gap.",
+   "shuffle": false,
+   "items": [
+    {
+     "text": "When was the last time you did nothing ___ all?",
+     "answer": [
+      "at"
+     ]
+    },
+    {
+     "text": "Most of us take out our phones as ___ as we have to wait.",
+     "answer": [
+      "soon"
+     ]
+    },
+    {
+     "text": "Psychologists, ___, say that being bored is good for us.",
+     "answer": [
+      "however",
+      "though"
+     ]
+    },
+    {
+     "text": "In one experiment, people ___ had copied a list of numbers had better ideas afterwards.",
+     "answer": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "text": "They did better ___ those who had started straight away.",
+     "answer": [
+      "than"
+     ]
+    },
+    {
+     "text": "It seems that our minds need time in ___ to make new connections.",
+     "answer": [
+      "order"
+     ]
+    },
+    {
+     "text": "So the next time you ___ waiting for a bus, leave the phone in your pocket.",
+     "answer": [
+      "are",
+      "’re",
+      "'re"
+     ]
+    },
+    {
+     "text": "You may be surprised ___ what comes into your head.",
+     "answer": [
+      "by",
+      "at"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "When was the last time you did nothing ___ all?": "Kdy jsi naposledy nedělal vůbec nic?",
+   "Most of us take out our phones as ___ as we have to wait.": "Většina z nás vytáhne telefon, jakmile má čekat.",
+   "Psychologists, ___, say that being bored is good for us.": "Psychologové ale říkají, že nuda je pro nás dobrá.",
+   "In one experiment, people ___ had copied a list of numbers had better ideas afterwards.": "Při jednom pokusu měli lidé, kteří opisovali seznam čísel, potom lepší nápady.",
+   "They did better ___ those who had started straight away.": "Vedli si lépe než ti, kteří začali hned.",
+   "It seems that our minds need time in ___ to make new connections.": "Zdá se, že náš mozek potřebuje čas, aby vytvořil nová spojení.",
+   "So the next time you ___ waiting for a bus, leave the phone in your pocket.": "Takže až budeš příště čekat na autobus, nech telefon v kapse.",
+   "You may be surprised ___ what comes into your head.": "Možná tě překvapí, co tě napadne."
+  },
+  "why": [
+   [
+    0,
+    "“nothing at all” makes “nothing” stronger.",
+    "„nothing at all“ = vůbec nic."
+   ],
+   [
+    1,
+    "“as soon as” = immediately when.",
+    "„as soon as“ = jakmile."
+   ],
+   [
+    2,
+    "A linking word for a contrast, between commas.",
+    "Spojovací výraz pro protiklad mezi čárkami."
+   ],
+   [
+    3,
+    "A relative pronoun for people.",
+    "Vztažné zájmeno pro lidi."
+   ],
+   [
+    4,
+    "After a comparative: “than”.",
+    "Po 2. stupni „than“."
+   ],
+   [
+    5,
+    "“in order to” shows a purpose.",
+    "„in order to“ = aby."
+   ],
+   [
+    6,
+    "Present continuous after “the next time”.",
+    "Po „the next time“ přítomný průběhový čas."
+   ],
+   [
+    7,
+    "“surprised by” or “surprised at”.",
+    "„surprised by“ nebo „surprised at“ = překvapený čím."
+   ]
+  ]
+ },
+ "hid-b2-test-3": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our test, Use of English Part 3: a village theatre",
+   "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+   "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+   "shuffle": false,
+   "items": [
+    {
+     "text": "Every summer the ___ of Lhotka put on a play in an old barn. (INHABIT)",
+     "answer": [
+      "inhabitants"
+     ]
+    },
+    {
+     "text": "What began as a joke has become a ___ tradition. (POPULARITY)",
+     "answer": [
+      "popular"
+     ]
+    },
+    {
+     "text": "The ___ for it start in February, when it is still freezing in the barn. (PREPARE)",
+     "answer": [
+      "preparations"
+     ]
+    },
+    {
+     "text": "Nobody is paid, and nobody is ever told that they are too old or too ___. (EXPERIENCED)",
+     "answer": [
+      "inexperienced"
+     ]
+    },
+    {
+     "text": "The costumes are made by hand, and some of them are ___ beautiful. (REMARK)",
+     "answer": [
+      "remarkably"
+     ]
+    },
+    {
+     "text": "Last year a ___ storm destroyed the roof three days before the first night. (POWER)",
+     "answer": [
+      "powerful"
+     ]
+    },
+    {
+     "text": "The actors refused to cancel the ___ and played under umbrellas. (PERFORM)",
+     "answer": [
+      "performance",
+      "performances"
+     ]
+    },
+    {
+     "text": "People still talk about the ___ of that evening. (WARM)",
+     "answer": [
+      "warmth"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "Every summer the ___ of Lhotka put on a play in an old barn. (INHABIT)": "Každé léto hrají obyvatelé Lhotky ve staré stodole divadlo.",
+   "What began as a joke has become a ___ tradition. (POPULARITY)": "Co začalo jako vtip, se stalo oblíbenou tradicí.",
+   "The ___ for it start in February, when it is still freezing in the barn. (PREPARE)": "Přípravy začínají v únoru, kdy je ve stodole ještě mráz.",
+   "Nobody is paid, and nobody is ever told that they are too old or too ___. (EXPERIENCED)": "Nikdo nedostává peníze a nikomu neřeknou, že je moc starý nebo nezkušený.",
+   "The costumes are made by hand, and some of them are ___ beautiful. (REMARK)": "Kostýmy jsou ručně šité a některé jsou pozoruhodně krásné.",
+   "Last year a ___ storm destroyed the roof three days before the first night. (POWER)": "Loni silná bouřka zničila střechu tři dny před premiérou.",
+   "The actors refused to cancel the ___ and played under umbrellas. (PERFORM)": "Herci odmítli představení zrušit a hráli pod deštníky.",
+   "People still talk about the ___ of that evening. (WARM)": "O vřelosti toho večera se mluví dodnes."
+  },
+  "why": [
+   [
+    0,
+    "We need the people, in the plural.",
+    "Potřebujeme osoby v množném čísle."
+   ],
+   [
+    1,
+    "An adjective before the noun “tradition”.",
+    "Před podstatným jménem „tradition“ přídavné jméno."
+   ],
+   [
+    2,
+    "“start” without -s shows a plural noun.",
+    "„start“ bez -s ukazuje na množné číslo."
+   ],
+   [
+    3,
+    "The meaning is negative: in- + experienced.",
+    "Význam je záporný: in- + experienced."
+   ],
+   [
+    4,
+    "An adverb before the adjective “beautiful”.",
+    "Před přídavným jménem „beautiful“ příslovce."
+   ],
+   [
+    5,
+    "power + -ful = strong.",
+    "power + -ful = silný."
+   ],
+   [
+    6,
+    "perform + -ance makes the noun.",
+    "perform + -ance tvoří podstatné jméno."
+   ],
+   [
+    7,
+    "The noun from “warm” is “warmth”.",
+    "Podstatné jméno od „warm“ je „warmth“."
+   ]
+  ]
+ },
+ "hid-b2-test-4": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our test, Use of English Part 4: key words",
+   "description": "Write two to five words. Use the word in capitals and don’t change it.",
+   "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+   "items": [
+    {
+     "text": "I haven’t eaten sushi before. (FIRST) → This is the ___ eaten sushi.",
+     "answer": [
+      "first time I have",
+      "first time I’ve",
+      "first time I've",
+      "first time that I have",
+      "first time that I’ve",
+      "first time that I've"
+     ]
+    },
+    {
+     "text": "“I’m sorry I broke your glasses,” said Ben. (APOLOGISED) → Ben ___ my glasses.",
+     "answer": [
+      "apologised for breaking",
+      "apologised for having broken",
+      "apologised to me for breaking"
+     ]
+    },
+    {
+     "text": "It was such a difficult test that nobody finished it. (SO) → The test ___ nobody finished it.",
+     "answer": [
+      "was so difficult that",
+      "was so hard that"
+     ]
+    },
+    {
+     "text": "We might not find a hotel, so let’s book one now. (CASE) → Let’s book a hotel now ___ find one later.",
+     "answer": [
+      "in case we can’t",
+      "in case we can't",
+      "in case we cannot",
+      "in case we don’t",
+      "in case we don't",
+      "in case we couldn’t",
+      "in case we couldn't",
+      "in case we do not"
+     ]
+    },
+    {
+     "text": "I’m sure it was Petr who phoned. (BEEN) → It must ___ who phoned.",
+     "answer": [
+      "have been Petr"
+     ]
+    },
+    {
+     "text": "My parents didn’t let me stay out late. (ALLOWED) → I ___ stay out late.",
+     "answer": [
+      "was not allowed to",
+      "wasn’t allowed to",
+      "wasn't allowed to",
+      "was never allowed to"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "I haven’t eaten sushi before. (FIRST) → This is the ___ eaten sushi.": "Suši jím poprvé.",
+   "“I’m sorry I broke your glasses,” said Ben. (APOLOGISED) → Ben ___ my glasses.": "Ben se omluvil, že mi rozbil brýle.",
+   "It was such a difficult test that nobody finished it. (SO) → The test ___ nobody finished it.": "Test byl tak těžký, že ho nikdo nedokončil.",
+   "We might not find a hotel, so let’s book one now. (CASE) → Let’s book a hotel now ___ find one later.": "Zarezervujme si hotel teď pro případ, že bychom později žádný nenašli.",
+   "I’m sure it was Petr who phoned. (BEEN) → It must ___ who phoned.": "Určitě to byl Petr, kdo volal.",
+   "My parents didn’t let me stay out late. (ALLOWED) → I ___ stay out late.": "Rodiče mi nedovolili zůstávat dlouho venku."
+  },
+  "why": [
+   [
+    0,
+    "“This is the first time” + present perfect.",
+    "„This is the first time“ + předpřítomný čas."
+   ],
+   [
+    1,
+    "“apologise for” + -ing.",
+    "„apologise for“ + -ing = omluvit se za."
+   ],
+   [
+    2,
+    "“such a … test” = “the test was so …”.",
+    "„such a … test“ = „the test was so …“."
+   ],
+   [
+    3,
+    "“in case” + present for something that may happen.",
+    "„in case“ + přítomný čas = pro případ, že."
+   ],
+   [
+    4,
+    "“must have been” = I am sure it was.",
+    "„must have been“ = určitě to byl."
+   ],
+   [
+    5,
+    "“let somebody do” = “be allowed to do”.",
+    "„let sb do“ = „be allowed to do“."
+   ]
+  ]
+ },
+ "hid-b2-check-1": {
+  "ex": {
+   "type": "quiz",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "First check, Part 1: two words",
+   "description": "All four words look possible. Choose the one that fits.",
+   "instructions": "All four words look possible. Choose the one that fits.",
+   "items": [
+    {
+     "q": "The film didn’t live up to my ___.",
+     "options": [
+      "expectations",
+      "predictions",
+      "waiting",
+      "thoughts"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "She ___ me of a teacher I used to have.",
+     "options": [
+      "reminds",
+      "remembers",
+      "recalls",
+      "recognises"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "The film didn’t live up to my ___.": "Film nesplnil moje očekávání.",
+   "She ___ me of a teacher I used to have.": "Připomíná mi učitelku, kterou jsem míval."
+  },
+  "why": [
+   [
+    0,
+    "“live up to somebody’s expectations” = be as good as they hoped.",
+    "„live up to sb’s expectations“ = splnit očekávání."
+   ],
+   [
+    1,
+    "“remind somebody of” = make them think of.",
+    "„remind sb of“ = připomínat někomu něco."
+   ]
+  ]
+ },
+ "hid-b2-check-2": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "First check, Part 2: two gaps",
+   "description": "Write one word in each gap.",
+   "instructions": "Write one word in each gap.",
+   "items": [
+    {
+     "text": "He left without saying goodbye, ___ made everybody angry.",
+     "answer": [
+      "which"
+     ]
+    },
+    {
+     "text": "I’d rather walk ___ take the bus.",
+     "answer": [
+      "than"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "He left without saying goodbye, ___ made everybody angry.": "Odešel bez rozloučení, což všechny naštvalo.",
+   "I’d rather walk ___ take the bus.": "Radši půjdu pěšky, než abych jel autobusem."
+  },
+  "why": [
+   [
+    0,
+    "“which” refers to the whole idea before the comma.",
+    "„which“ = což, odkazuje na celou předchozí větu."
+   ],
+   [
+    1,
+    "“would rather … than …”.",
+    "„would rather … than …“ = radši … než."
+   ]
+  ]
+ },
+ "hid-b2-check-3": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "First check, Part 3: change two words",
+   "description": "Change the word in capitals so that it fits the gap.",
+   "instructions": "Change the word in capitals so that it fits the gap.",
+   "items": [
+    {
+     "text": "Thank you for your ___ during my stay. (KIND)",
+     "answer": [
+      "kindness"
+     ]
+    },
+    {
+     "text": "The map was completely ___, and we got lost. (HELP)",
+     "answer": [
+      "unhelpful"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "Thank you for your ___ during my stay. (KIND)": "Děkuju vám za laskavost během mého pobytu.",
+   "The map was completely ___, and we got lost. (HELP)": "Mapa byla úplně k ničemu a ztratili jsme se."
+  },
+  "why": [
+   [
+    0,
+    "After “your” comes a noun: kind + -ness.",
+    "Po „your“ patří podstatné jméno: kind + -ness."
+   ],
+   [
+    1,
+    "“we got lost” shows the negative meaning: un- + helpful.",
+    "„we got lost“ ukazuje na zápor: un- + helpful."
+   ]
+  ]
+ },
+ "hid-b2-check-4": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "First check, Part 4: two sentences",
+   "description": "Write two to five words. Use the word in capitals and don’t change it.",
+   "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+   "items": [
+    {
+     "text": "It’s possible that she forgot. (MAY) → She ___.",
+     "answer": [
+      "may have forgotten",
+      "may well have forgotten"
+     ]
+    },
+    {
+     "text": "I started learning German two years ago. (FOR) → I ___ two years.",
+     "answer": [
+      "have been learning German for",
+      "’ve been learning German for",
+      "'ve been learning German for",
+      "have learnt German for",
+      "have learned German for"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "It’s possible that she forgot. (MAY) → She ___.": "Možná zapomněla.",
+   "I started learning German two years ago. (FOR) → I ___ two years.": "Německy se učím dva roky."
+  },
+  "why": [
+   [
+    0,
+    "“may have” + past participle = perhaps it happened.",
+    "„may have“ + příčestí = možná se to stalo."
+   ],
+   [
+    1,
+    "Started in the past and still going on: “have been learning … for”.",
+    "Začalo v minulosti a trvá: „have been learning … for“."
+   ]
+  ]
+ },
+ "hid-les-b2-1-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 1: an easy one",
+   "description": "Choose the word that fits.",
+   "instructions": "Choose the word that fits.",
+   "items": [
+    {
+     "q": "Are you any good ___ chess?",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Are you any good ___ chess?": "Umíš dobře šachy?"
+  },
+  "why": [
+   [
+    0,
+    "“good at” something you can do.",
+    "„good at“ = dobrý v něčem."
+   ]
+  ]
+ },
+ "hid-les-b2-1-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 1: an exam one",
+   "description": "Choose the word that fits.",
+   "instructions": "Choose the word that fits.",
+   "items": [
+    {
+     "q": "The teacher ___ us against swimming in the river.",
+     "options": [
+      "warned",
+      "told",
+      "advised on",
+      "forbade"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "The teacher ___ us against swimming in the river.": "Učitel nás varoval před koupáním v řece."
+  },
+  "why": [
+   [
+    0,
+    "“warn somebody against” + -ing.",
+    "„warn sb against“ + -ing = varovat před."
+   ]
+  ]
+ },
+ "hid-les-b2-2-easy": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 2: an easy one",
+   "description": "Write one word in the gap.",
+   "instructions": "Write one word in the gap.",
+   "items": [
+    {
+     "text": "I have been waiting here ___ two o’clock.",
+     "answer": [
+      "since"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "I have been waiting here ___ two o’clock.": "Čekám tady od dvou hodin."
+  },
+  "why": [
+   [
+    0,
+    "“since” + the point when it started.",
+    "„since“ + okamžik, kdy to začalo."
+   ]
+  ]
+ },
+ "hid-les-b2-2-exam": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 2: an exam one",
+   "description": "Write one word in the gap.",
+   "instructions": "Write one word in the gap.",
+   "items": [
+    {
+     "text": "No matter ___ hard I tried, the door wouldn’t open.",
+     "answer": [
+      "how"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "No matter ___ hard I tried, the door wouldn’t open.": "Ať jsem se snažil sebevíc, dveře nešly otevřít."
+  },
+  "why": [
+   [
+    0,
+    "“no matter how hard” = it didn’t help that I tried hard.",
+    "„no matter how hard“ = ať sebevíc."
+   ]
+  ]
+ },
+ "hid-les-b2-3-easy": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 3: an easy one",
+   "description": "Change the word in capitals so that it fits the gap.",
+   "instructions": "Change the word in capitals so that it fits the gap.",
+   "items": [
+    {
+     "text": "It was a very ___ holiday. (RELAX)",
+     "answer": [
+      "relaxing"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "It was a very ___ holiday. (RELAX)": "Byla to moc odpočinková dovolená."
+  },
+  "why": [
+   [
+    0,
+    "“-ing” for the thing that makes you feel relaxed.",
+    "„-ing“ pro věc, která pocit vyvolává."
+   ]
+  ]
+ },
+ "hid-les-b2-3-exam": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 3: an exam one",
+   "description": "Change the word in capitals so that it fits the gap.",
+   "instructions": "Change the word in capitals so that it fits the gap.",
+   "items": [
+    {
+     "text": "There was a lot of ___ about where to meet, and half of us went to the wrong café. (CERTAIN)",
+     "answer": [
+      "uncertainty"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "There was a lot of ___ about where to meet, and half of us went to the wrong café. (CERTAIN)": "Nebylo vůbec jasné, kde se sejít, a polovina z nás šla do špatné kavárny."
+  },
+  "why": [
+   [
+    0,
+    "A noun after “a lot of”, and a negative meaning: un- + certainty.",
+    "Po „a lot of“ podstatné jméno a význam je záporný: un- + certainty."
+   ]
+  ]
+ },
+ "hid-les-b2-4-easy": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 4: an easy one",
+   "description": "Write two to five words. Use the word in capitals and don’t change it.",
+   "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+   "items": [
+    {
+     "text": "My bag is heavier than yours. (AS) → Your bag is ___ mine.",
+     "answer": [
+      "not as heavy as",
+      "not so heavy as"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "My bag is heavier than yours. (AS) → Your bag is ___ mine.": "Tvoje taška není tak těžká jako moje."
+  },
+  "why": [
+   [
+    0,
+    "“heavier than” = the other one is “not as heavy as”.",
+    "„heavier than“ = ta druhá je „not as heavy as“."
+   ]
+  ]
+ },
+ "hid-les-b2-4-exam": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Part 4: an exam one",
+   "description": "Write two to five words. Use the word in capitals and don’t change it.",
+   "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+   "items": [
+    {
+     "text": "I’m sure they didn’t do it on purpose. (HAVE) → They ___ it on purpose.",
+     "answer": [
+      "can’t have done",
+      "can't have done",
+      "cannot have done",
+      "couldn’t have done",
+      "couldn't have done",
+      "could not have done"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "I’m sure they didn’t do it on purpose. (HAVE) → They ___ it on purpose.": "Určitě to neudělali schválně."
+  },
+  "why": [
+   [
+    0,
+    "“can’t have done” = I am sure it didn’t happen.",
+    "„can’t have done“ = určitě to neudělali."
+   ]
+  ]
+ },
  "hid-mat-test-1": {
   "ex": {
    "type": "listen",

@@ -11,7 +11,7 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1895 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1901 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
@@ -19,7 +19,7 @@ Good to know:
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 464 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 778 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 317 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 323 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
 - [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 409 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 387 exercises.
@@ -36,7 +36,7 @@ Good to know:
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 116 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
-- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 49 exercises.
+- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 55 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 20 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 19 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 12 exercises.
@@ -114,7 +114,7 @@ Good to know:
 - [Christmas toast: say a few words exercises](https://lessonfollowup.com/practice/topic-christmas-toast-say-a-few-words.html): 9 exercises.
 - [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 19 exercises.
 - [Maturita: exam practice exercises](https://lessonfollowup.com/practice/topic-maturita-exam-practice.html): 20 exercises.
-- [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 25 exercises.
+- [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 31 exercises.
 - [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 13 exercises.
 - [B1 Preliminary for Schools exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-for-schools.html): 9 exercises.
 - [B2 First for Schools exercises](https://lessonfollowup.com/practice/topic-b2-first-for-schools.html): 11 exercises.
@@ -1801,6 +1801,12 @@ Good to know:
 - [For Schools, Part 5: a year without phones in class](https://lessonfollowup.com/practice/e/b2s-r5-phonefree.html): Reading, B2 First for Schools. Read the text. Choose the right answer for each question.
 - [For Schools, Part 6: my first night on the river](https://lessonfollowup.com/practice/e/b2s-r6-kayak.html): Reading, B2 First for Schools. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
 - [For Schools, Part 7: four first jobs](https://lessonfollowup.com/practice/e/b2s-r7-jobs.html): Reading, B2 First for Schools. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
+- [Reading Part 5: the man in the box](https://lessonfollowup.com/practice/e/b2x-r5-stage.html): Reading, B2 First: exam practice. Read the text. Choose the right answer for each question.
+- [Reading Part 5: swimming with my mother](https://lessonfollowup.com/practice/e/b2x-r5-swim.html): Reading, B2 First: exam practice. Read the text. Choose the right answer for each question.
+- [Reading Part 6: the library of things](https://lessonfollowup.com/practice/e/b2x-r6-library.html): Reading, B2 First: exam practice. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
+- [Reading Part 6: a letter in a bottle](https://lessonfollowup.com/practice/e/b2x-r6-bottle.html): Reading, B2 First: exam practice. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
+- [Reading Part 7: four people who changed jobs](https://lessonfollowup.com/practice/e/b2x-r7-moves.html): Reading, B2 First: exam practice. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
+- [Reading Part 7: a month without television](https://lessonfollowup.com/practice/e/b2x-r7-screens.html): Reading, B2 First: exam practice. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
 - [I was going to call you…](https://lessonfollowup.com/practice/e/future-past-quiz.html): Multiple choice, Future in the past: was going to, would. Plans and predictions that were in the future then.
 - [It was supposed to be funny](https://lessonfollowup.com/practice/e/future-past-gap.html): Gap fill, Future in the past: was going to, would. One word in each gap: about, due, would, were, on…
 - [Plans that changed](https://lessonfollowup.com/practice/e/future-past-wheel.html): Spin the wheel, Future in the past: was going to, would. Talk about plans and predictions from your past.
@@ -2181,6 +2187,16 @@ Good to know:
 - [Listening Part 4: five people who changed something](https://lessonfollowup.com/practice/e/cae-l4-changes.html): Listening, C1 Advanced: exam practice. Two tasks: match each speaker with a reason and with a result.
 - [What was left unsaid? Three short talks](https://lessonfollowup.com/practice/e/listen-ellipsis-extracts.html): Listening, Listening: everyday situations. Listen to the three talks again and work out what the short answers stand for.
 - [So who won? Careful claims about the emus](https://lessonfollowup.com/practice/e/listen-hedging-emu.html): Listening, Listening: everyday situations. Listen to the Emu War again and notice how the speaker avoids claiming too much.
+
+## Blog
+- [Blog index](https://lessonfollowup.com/blog/index.html): short answers to English questions, each with a free exercise.
+- [Signal Words for English Tenses: 6 Groups to Remember](https://lessonfollowup.com/blog/signal-words-english-tenses.html): Signal words such as now, every week, yesterday, already and tomorrow point you to the right English tense. 6 groups, pictures, examples and free exercises.
+- [B2 First Exam: 4 Papers, 7 Reading Parts, with Examples](https://lessonfollowup.com/blog/b2-first-exam-guide.html): The B2 First exam explained paper by paper: 7 Reading and Use of English parts, essay, listening, speaking, scoring, examples and tips from a teacher.
+- [B1 Preliminary Exam: 4 Papers Explained with Examples](https://lessonfollowup.com/blog/b1-preliminary-exam-guide.html): Everything about the B1 Preliminary exam: Reading, Writing, Listening and Speaking part by part, with examples, the pass mark, common mistakes and tips.
+- [Present Perfect vs Past Simple: 3 Easy Rules with Examples](https://lessonfollowup.com/blog/present-perfect-vs-past-simple.html): The present perfect says it happened, but not when. Learn when to use present perfect and when past simple, with a timeline picture, examples and free exercises.
+- [English Speaking Practice: 5 Ways to Stop Freezing Up](https://lessonfollowup.com/blog/english-speaking-practice.html): English speaking practice starts with one idea: nobody cares about your mistakes. Real stories, what to do when you freeze, and free speaking exercises for every level.
+- [English Listening Practice: 5 Ways to Understand More](https://lessonfollowup.com/blog/english-listening-practice.html): English listening practice that works: why films and series help even when you understand little, how to pick what to watch, and free listening exercises with transcripts.
+- [English Level Test: Find Your Level (A1 to C1) in 5 Minutes](https://lessonfollowup.com/blog/english-level-test.html): Take a free English level test in 5 minutes and learn what A1, A2, B1, B2 and C1 mean in real life, with official CEFR wording and a hotel example.
 
 ## Optional
 - [Privacy policy](https://lessonfollowup.com/privacy.html): no tracking cookies.

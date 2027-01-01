@@ -1,7 +1,7 @@
 /* Long texts for the hidden exercises of the big roads (our own tests and first checks), 1 Jan 2027. All texts are our own.
    Not in practice/, so that no list, search or count knows them; tools/seo/build.js gives each a page of its own. Same form as practice/exercises-exam.js, the one-line reasons are at the end. */
 const ADD = {};
-const add = (slug, pack, title, instructions, paras, items) => { ADD[slug] = { ...(/-5$/.test(slug) ? { split: true } : {}), type: 'story', exam: true, level: 'B1', pack, area: 'grammar', tags: ['exam', 'reading'], title, description: instructions, instructions, pages: [paras], items }; };
+const add = (slug, pack, title, instructions, paras, items) => { ADD[slug] = { ...(/^hid-mat-.*-5$/.test(slug) ? { split: true } : {}), type: 'story', exam: true, level: /^B2/.test(pack) ? 'B2' : 'B1', pack, area: 'grammar', tags: ['exam', 'reading'], title, description: instructions, instructions, pages: [paras], items }; };
 add("hid-mat-test-5", "Maturita: exam practice", "Our test, Part 5: five short texts", "Read the five texts. Choose the right answer for each question.", [
   "The Letter in the Cookery Book || When Hana Dvorská took an old cookery book home from her local library last month, she was only looking for a soup recipe. Between two pages she found a letter from 1974. At first she thought it was somebody’s shopping list, but it was a birthday letter from a woman called Ruth to her sister. There was a stamp on the envelope, but it had clearly never been posted. Hana asked the librarians for help. They couldn’t tell her who had borrowed the book so long ago, so she sent a photo of the letter to the local newspaper. Two days after it was printed, Ruth’s daughter called her. Ruth is 91 now, and she still remembers writing the letter. She had always believed that her sister was too busy to answer it.",
   "Riverside Pool: changes from 1 March || From 1 March the big pool will be closed for repairs for six weeks. The children’s pool and the sauna will stay open as usual. During the repairs, adults can swim at Hill Street Pool for the same price. Just show your Riverside card at the entrance. Please note that Hill Street Pool is closed on Mondays and that you have to bring your own lock for the lockers there. Our courses for beginners will not move to Hill Street. They will go on here as soon as the big pool opens again. If you have already paid for a course, you don’t need to do anything: we will add the six weeks at the end. People who would prefer to have their money back should write to us before the end of February.",
@@ -91,6 +91,126 @@ add("hid-mat-check-8", "Maturita: exam practice", "First check, Part 8: which cl
   {"q": "1. Petra wants to start with some sport. She is only free on Monday evenings and doesn’t want to pay more than £6 a lesson.", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Petra chce začít s nějakým sportem. Má čas jen v pondělí večer a nechce dát za lekci víc než 6 liber."},
   {"q": "2. Igor works every day from ten in the morning until late in the evening.", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Igor pracuje každý den od deseti dopoledne do pozdního večera."},
 ]);
+add("hid-b2-test-5", "B2 First: exam practice", "Our test, Reading Part 5: the lost property office", "Read the text. Choose the right answer for each question.", [
+  "On my first day at the lost property office, my new boss, Mrs Havel, gave me a pair of gloves and a warning. “You’re going to feel sorry for the umbrellas,” she said. “Don’t. Nobody comes back for an umbrella.” She had worked for the city’s buses and trams for thirty years, twenty-two of them in this basement, and she could tell from the way a person came down the stairs what they had lost. People who had lost a phone ran. People who had lost a ring walked slowly, holding the handrail, as if they already knew the answer.",
+  "I had taken the job for the summer because it was quiet and I had an exam in September. I did very little studying. About four hundred objects arrived every week, and each of them had to be described in a book in such a way that the right person would recognise it and the wrong person wouldn’t. “Black bag” was useless. “Black bag, smells of oranges, ticket to Brno in side pocket” was a good morning’s work. Mrs Havel used to read my descriptions aloud, and for the first two weeks she did it without any expression at all. Then one day she said, “That one I would know,” and I was happier than I had been after any exam.",
+  "The rule was that everything stayed with us for three months. After that, the useful things were sold, and the money went to the city. There was, however, a shelf behind Mrs Havel’s desk that wasn’t in the book. It held a child’s drawing, a violin bow, one wedding shoe and a box of letters tied with string. Some of them had been there for longer than three months; some had been there for longer than me. I asked her once who had decided what went on the shelf. She told me that it needed dusting.",
+  "In August an old man came down the stairs. He wasn’t in a hurry, and he wasn’t holding the handrail either, and I saw Mrs Havel look up. He had come, he said, to ask about a box. He knew that it was foolish. He had left it on the number 9 tram in the spring of the previous year and hadn’t come before, because he had been sure that somebody would tell him it was gone, and as long as nobody had told him, it wasn’t. Mrs Havel didn’t open the book. She put the box in front of him, gave him a form to sign, and was rather sharp with him about his handwriting.",
+  "I passed my exam, just. I have a proper job now, with a window. But whenever I leave something on a tram, and I do it more often than I should, I go back and ask, even if it is only an umbrella. I know what it is like on the other side of the desk, waiting.",
+], [
+  {"q": "What does the description of people on the stairs tell us about Mrs Havel?", "options": ["She disliked people who were in a hurry.", "She had learned a lot by watching customers.", "She could remember everybody who had visited.", "She preferred objects to people."], "answer": 1, "cz": "Co nám popis lidí na schodech říká o paní Havlové?"},
+  {"q": "What made a good description in the book?", "options": ["It was short and easy to read.", "It gave the value of the object.", "It had details that only the owner would know.", "It explained where the object had been found."], "answer": 2, "cz": "Jaký popis v knize byl dobrý?"},
+  {"q": "Why was the writer so happy about the words “That one I would know”?", "options": ["Praise from Mrs Havel was rare.", "It meant that the day’s work was finished.", "The writer had found the owner of a bag.", "Mrs Havel had promised to help with the exam."], "answer": 0, "cz": "Proč měl autor takovou radost z věty „That one I would know“?"},
+  {"q": "What do we understand from Mrs Havel’s answer about the shelf?", "options": ["She hadn’t heard the question.", "She was angry because the shelf was dirty.", "She didn’t know where the things came from.", "She didn’t want to admit that she was breaking the rule."], "answer": 3, "cz": "Co vyplývá z odpovědi paní Havlové na otázku o polici?"},
+  {"q": "Why hadn’t the old man come earlier?", "options": ["He had forgotten which tram it was.", "He didn’t want to lose his last hope.", "He had been told that the box was gone.", "He thought the office was closed."], "answer": 1, "cz": "Proč starý pán nepřišel dřív?"},
+  {"q": "Why does the writer go back even for an umbrella?", "options": ["because umbrellas have become expensive", "because it is a good excuse to see Mrs Havel", "because the writer knows that somebody hopes the owner will come", "because the writer is trying to be more careful"], "answer": 2, "cz": "Proč se autor vrací i kvůli deštníku?"}
+]);
+add("hid-b2-test-6", "B2 First: exam practice", "Our test, Reading Part 6: the slowest race", "Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.", [
+  "Every January, about two hundred people stand at the start of a race that nobody wants to win. The rules of the Snail Mile are simple: you have to cover one mile on foot, and the last person to finish gets the prize. (1) ___ If you do, a judge on a bicycle shows you a red card, and you have to go home.",
+  "The race was invented by a teacher, Ruth Ellis, after an injury to her knee. She had been a serious runner and was told that she would never compete again. (2) ___ “I was walking so slowly that an old lady with shopping overtook me,” she says. “She said good morning, and I thought: I could be the best in the world at this.”",
+  "Only nine friends took part in the first year. (3) ___ The following January there were so many people that the police had to close the road.",
+  "You might think that it must be easy. In fact, most beginners are out of the race in the first ten minutes. (4) ___ The winners practise for months, and they say that the secret is to breathe in time with your steps.",
+  "There is always a large crowd, although it is hard to say what they are watching. (5) ___ Somebody sells hot soup. Towards evening, when only three or four people are left, everybody goes quiet, as people do at a tennis match.",
+  "The record is eleven hours and four minutes. It belongs to a postman, who says that he simply enjoyed not being in a hurry for once. (6) ___ “The knee is fine now,” she says, “but I’ve become too fast.”",
+  "The missing sentences:",
+  "A. A local newspaper, however, wrote about it on its front page.",
+  "B. Families bring chairs and blankets and talk to the competitors as they go by.",
+  "C. There is only one other rule: you must never stop moving.",
+  "D. Ruth herself has never won.",
+  "E. Moving at that speed hurts your back, and it is surprisingly easy to lose your balance.",
+  "F. For weeks she hardly left the house, and then she started to take short walks.",
+  "G. The prize was stolen in the second year.",
+], [
+  {"q": "Which sentence fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 2, "cz": "Která věta patří do mezery (1)?"},
+  {"q": "Which sentence fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 5, "cz": "Která věta patří do mezery (2)?"},
+  {"q": "Which sentence fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 0, "cz": "Která věta patří do mezery (3)?"},
+  {"q": "Which sentence fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 4, "cz": "Která věta patří do mezery (4)?"},
+  {"q": "Which sentence fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 1, "cz": "Která věta patří do mezery (5)?"},
+  {"q": "Which sentence fits gap (6)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 3, "cz": "Která věta patří do mezery (6)?"}
+]);
+add("hid-b2-test-7", "B2 First: exam practice", "Our test, Reading Part 7: four first concerts", "Which person says each thing? Choose A, B, C or D. You can use a letter more than once.", [
+  "A. Kateřina, singer. My first concert was in a school canteen, and it smelled of fish. I had told my parents that it was on a different day, because I was sure it would be a disaster, and of course the headmaster phoned to congratulate them. I sang four songs. In the third one I forgot the words and sang the menu from the wall instead. People loved it. For a year afterwards I got requests for the potato soup. I learned then that an audience doesn’t want you to be perfect. It wants to see what you do next.",
+  "B. Viktor, drummer. I wasn’t supposed to play at all. I was carrying equipment for my older sister’s band, and their drummer got stuck in a lift two hours before the show. I knew the songs, because I had been listening to them through a wall for a year. My hands hurt for three days. They asked him to come back, naturally, and he did. But my sister started to leave the door of her room open, and that meant more to me than the concert.",
+  "C. Alena, violinist. I was six, I wore white shoes, and I played one minute of music in front of eleven people. I don’t remember being nervous. What I remember is my teacher, who was turning the pages for me, although there was only one page. I think she wanted to have something to do with her hands. I have students of my own now, and I finally understand her. It is much easier to play than to sit there and hope.",
+  "D. Igor, guitarist. We had sold a hundred and fifty tickets, mostly to ourselves. When the lights went on, I could see nineteen people, and five of them worked there. We had two choices, and our singer took the third: he invited everybody to sit on the stage with us. I’ve played for twenty thousand people since, and I couldn’t tell you a single thing about most of those evenings. I could still tell you what those nineteen were wearing.",
+], [
+  {"q": "Who replaced somebody at the last moment?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo na poslední chvíli někoho nahradil?"},
+  {"q": "Who tried to hide the concert from the family?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo se snažil koncert před rodinou utajit?"},
+  {"q": "Who had far fewer listeners than expected?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo měl mnohem méně posluchačů, než čekal?"},
+  {"q": "Who now understands how somebody else felt that day?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo teď chápe, jak se tehdy cítil někdo jiný?"},
+  {"q": "Who turned a mistake into a success?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo udělal z chyby úspěch?"},
+  {"q": "Who got closer to a relative because of the concert?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo se díky koncertu sblížil s příbuzným?"},
+  {"q": "Who remembers a small concert better than the big ones?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo si malý koncert pamatuje líp než ty velké?"},
+  {"q": "Who was a child at the time?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo byl tehdy ještě malé dítě?"},
+  {"q": "Who had learned the music without trying to?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo se skladby naučil, aniž by se snažil?"},
+  {"q": "Who learned something about what an audience wants?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo zjistil, co chce publikum?"}
+]);
+add("hid-b2-check-5", "B2 First: exam practice", "First check, Part 5: the phone box", "Read the text. Choose the right answer for each question.", [
+  "The red phone box at the end of our street had been out of order for years when the council announced that it was going to be removed. Nobody had used it since about 2009, except as a place to wait for a taxi in the rain. And yet, within a week, three hundred people had signed a letter asking for it to stay. I signed it too, and I was slightly ashamed, because I couldn’t have told you why.",
+  "It was my neighbour, Mr Price, who found the answer. He bought the box for one pound, which was the official price, and filled it with books. Now there is a queue at the weekends. People talk to each other while they wait, which is more than they ever did when it had a telephone in it.",
+], [
+  {"q": "Why was the writer “slightly ashamed”?", "options": ["The writer had damaged the phone box.", "The writer signed without having a real reason.", "The writer hadn’t signed the letter.", "The writer thought the letter was rude."], "answer": 1, "cz": "Proč se autor trochu styděl?"},
+  {"q": "What does the writer find interesting in the last sentence?", "options": ["The box brings people together better than before.", "The box needs a new telephone.", "Books have become cheaper than phone calls.", "People no longer want to wait."], "answer": 0, "cz": "Co autorovi v poslední větě připadá zajímavé?"}
+]);
+add("hid-b2-check-6", "B2 First: exam practice", "First check, Part 6: two missing sentences", "Two sentences are missing from the text. Choose the right sentence for each gap. Two are not needed.", [
+  "My grandfather kept bees for fifty years and was never stung, or so he told us. When I took over the hives last spring, I found out the truth on the very first morning. (1) ___ I ran to the kitchen with one hand in the air.",
+  "My grandmother wasn’t surprised at all. (2) ___ “He only ever told you about the honey,” she said, and put some ice on my finger.",
+  "The missing sentences:",
+  "A. She opened a drawer that was full of creams and bandages.",
+  "B. He sold the honey at the market every Saturday.",
+  "C. I had hardly lifted the lid when it happened.",
+  "D. Nobody in the village likes bees.",
+], [
+  {"q": "Which sentence fits gap (1)?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Která věta patří do mezery (1)?"},
+  {"q": "Which sentence fits gap (2)?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Která věta patří do mezery (2)?"}
+]);
+add("hid-b2-check-7", "B2 First: exam practice", "First check, Part 7: two people, one flat", "Which person says each thing? Choose A or B.", [
+  "A. Jitka. We have shared a flat for two years, and the secret is a list on the fridge. I wrote it. Ota calls it “the law”, but he follows it, and we have never had a serious argument about the dishes. What I can’t get used to is his music before breakfast.",
+  "B. Ota. I would never have chosen to live with somebody so tidy, but the flat was cheap and I had a week to find one. Now I catch myself washing a cup that isn’t even mine. My friends say that I’ve changed. I tell them it’s because of the list, but I think I’ve started to like it.",
+], [
+  {"q": "Who didn’t have much time to decide?", "options": ["A", "B"], "answer": 1, "cz": "Kdo neměl moc času na rozhodnutí?"},
+  {"q": "Who is still annoyed by one of the other person’s habits?", "options": ["A", "B"], "answer": 0, "cz": "Komu pořád vadí zvyk toho druhého?"}
+]);
+add("hid-les-b2-5-easy", "B2 First: exam practice", "Lesson, Part 5: an easy one", "Read the text. Choose the right answer.", [
+  "The hotel described itself as “five minutes from the sea”. That may be true if you are a bird. We arrived on the beach after half an hour, with two tired children and no water.",
+], [
+  {"q": "What does the writer think of the hotel’s description?", "options": ["It was not honest.", "It was very helpful.", "It was written for families.", "It was too long."], "answer": 0, "cz": "Co si autor myslí o popisu hotelu?"}
+]);
+add("hid-les-b2-5-exam", "B2 First: exam practice", "Lesson, Part 5: an exam one", "Read the text. Choose the right answer.", [
+  "When the prize was announced, everybody turned to look at my brother, and he did what he always does: he studied his shoes. On the way home he didn’t mention it once. He asked what we were having for dinner and whether anybody had fed the cat. But that night, when I got up for a glass of water, there was a light under his door, and I could hear him reading the certificate aloud, quite slowly, to nobody.",
+], [
+  {"q": "What do we learn about the brother?", "options": ["He didn’t care about the prize.", "He was angry that people looked at him.", "He was proud, but he didn’t want to show it.", "He thought that he didn’t deserve to win."], "answer": 2, "cz": "Co se dozvídáme o bratrovi?"}
+]);
+add("hid-les-b2-6-easy", "B2 First: exam practice", "Lesson, Part 6: an easy one", "One sentence is missing. Choose the one that fits the gap.", [
+  "Our school has a new garden. (1) ___ They go there every Friday to water them.",
+  "A. It is next to the car park.",
+  "B. Some of the students grow vegetables in it.",
+  "C. Nobody has seen it yet.",
+], [
+  {"q": "Which sentence fits the gap?", "options": ["A", "B", "C"], "answer": 1, "cz": "Která věta patří do mezery?"}
+]);
+add("hid-les-b2-6-exam", "B2 First: exam practice", "Lesson, Part 6: an exam one", "One sentence is missing. Choose the one that fits the gap.", [
+  "The museum wanted to sell the old ship, because it cost too much to repair. (1) ___ Within a month they had collected enough money to paint the whole deck.",
+  "A. Visitors, however, are not allowed to go inside.",
+  "B. It was built in 1911 and crossed the ocean forty times.",
+  "C. A group of retired sailors refused to accept this.",
+  "D. The repairs are going to take at least six years.",
+], [
+  {"q": "Which sentence fits the gap?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Která věta patří do mezery?"}
+]);
+add("hid-les-b2-7-easy", "B2 First: exam practice", "Lesson, Part 7: an easy one", "Which person says it? Choose A or B.", [
+  "A. Lída. I run in the evening, because in the morning I can hardly find my shoes.",
+  "B. Karel. I run at six, before my family gets up. It’s the only time nobody needs me.",
+], [
+  {"q": "Who enjoys being alone?", "options": ["A", "B"], "answer": 1, "cz": "Kdo je rád sám?"}
+]);
+add("hid-les-b2-7-exam", "B2 First: exam practice", "Lesson, Part 7: an exam one", "Which person says it? Choose A, B or C.", [
+  "A. Dan. I learned to cook from videos. My first soup was terrible, and I ate all of it, because I had paid for the vegetables.",
+  "B. Míša. My grandmother never let me near the stove, so I learned to cook at university, from a friend who is now a chef. I still ring him when something burns.",
+  "C. Jonáš. I learned from my father. He never explained anything. He just said, “Taste it,” and waited.",
+], [
+  {"q": "Who still asks for advice?", "options": ["A", "B", "C"], "answer": 1, "cz": "Kdo se pořád radí?"}
+]);
 Object.assign(window.EXERCISES, ADD);
 window.EXPLAIN = Object.assign(window.EXPLAIN || {}, {
 "hid-mat-test-5": [
@@ -141,5 +261,63 @@ window.EXPLAIN = Object.assign(window.EXPLAIN || {}, {
 "hid-mat-check-8": [
   [0, "A beginner, Monday evening, £5. B is not for beginners and D costs £12.", "Začátečnice, pondělí večer, 5 liber. B není pro začátečníky a D stojí 12 liber."],
   [1, "He can only go in the early morning.", "Může jen brzy ráno."]
+],
+"hid-b2-test-5": [
+  [0, "She knew what they had lost from the way they walked.", "Podle chůze poznala, co kdo ztratil."],
+  [1, "The right person had to recognise it, “and the wrong person wouldn’t”.", "Poznat ho měl jen ten pravý člověk."],
+  [2, "For two weeks she had read everything “without any expression at all”.", "Dva týdny četla všechno bez jediného výrazu."],
+  [3, "Things had to go after three months, and she changed the subject.", "Věci měly po třech měsících pryč a ona změnila téma."],
+  [4, "“As long as nobody had told him, it wasn’t” gone.", "Dokud mu nikdo neřekl, že je pryč, mohl doufat."],
+  [5, "The writer remembers “the other side of the desk, waiting”.", "Autor ví, jaké to je na druhé straně stolu čekat."]
+],
+"hid-b2-test-6": [
+  [0, "“If you do” means “if you stop”, and the red card is for that.", "„If you do“ znamená „když se zastavíš“, a za to je červená karta."],
+  [1, "The next sentence, “I was walking so slowly”, continues with these walks.", "Další věta „I was walking so slowly“ navazuje na ty procházky."],
+  [2, "“however” contrasts nine friends with the crowd of the next year.", "„however“ staví devět kamarádů proti davu v dalším roce."],
+  [3, "It explains why most beginners have to give up so soon.", "Vysvětluje, proč většina začátečníků tak brzy končí."],
+  [4, "It describes the crowd; the soup is the next detail.", "Popisuje publikum a polévka je další podrobnost."],
+  [5, "“she says” at the end needs a woman: Ruth and her knee.", "„she says“ na konci potřebuje ženu: Ruth a její koleno."]
+],
+"hid-b2-test-7": [
+  [0, "Viktor played because the drummer “got stuck in a lift”.", "Viktor hrál, protože bubeník uvízl ve výtahu."],
+  [1, "Kateřina told her parents that it was “on a different day”.", "Kateřina rodičům řekla jiné datum."],
+  [2, "Igor: 150 tickets, but only nineteen people.", "Igor: 150 lístků, ale jen devatenáct lidí."],
+  [3, "Alena has her own students and finally understands her teacher.", "Alena má vlastní žáky a konečně svou učitelku chápe."],
+  [4, "Kateřina forgot the words and sang the menu.", "Kateřina zapomněla text a zazpívala jídelníček."],
+  [5, "Viktor’s sister started to leave her door open.", "Viktorova sestra začala nechávat otevřené dveře."],
+  [6, "Igor remembers what “those nineteen were wearing”.", "Igor si pamatuje, co měli těch devatenáct lidí na sobě."],
+  [7, "Alena “was six”.", "Aleně bylo šest."],
+  [8, "Viktor had heard the songs “through a wall for a year”.", "Viktor je rok poslouchal přes zeď."],
+  [9, "“An audience doesn’t want you to be perfect.”", "Publikum nechce, abys byl dokonalý."]
+],
+"hid-b2-check-5": [
+  [0, "“I couldn’t have told you why.”", "Sám nevěděl, proč podepsal."],
+  [1, "People talk to each other now, “more than they ever did” before.", "Lidé si teď povídají víc než dřív, kdy tam byl telefon."]
+],
+"hid-b2-check-6": [
+  [0, "“it happened” is the sting, and then the writer ran to the kitchen.", "„it happened“ je žihadlo, a autor pak běžel do kuchyně."],
+  [1, "“She” is the grandmother, and the drawer shows that he had often been stung.", "„She“ je babička a zásuvka prozrazuje, že dědu včely píchaly často."]
+],
+"hid-b2-check-7": [
+  [0, "Ota “had a week to find one”.", "Ota měl na hledání bytu týden."],
+  [1, "Jitka “can’t get used to” the music before breakfast.", "Jitka si nemůže zvyknout na hudbu před snídaní."]
+],
+"hid-les-b2-5-easy": [
+  [0, "“If you are a bird” is a joke: on foot it took half an hour.", "„If you are a bird“ je ironie: pěšky to trvalo půl hodiny."]
+],
+"hid-les-b2-5-exam": [
+  [0, "He hid it from the family, but at night he read the certificate aloud.", "Před rodinou to zamluvil, ale v noci si diplom četl nahlas."]
+],
+"hid-les-b2-6-easy": [
+  [0, "“They” are the students and “them” are the vegetables.", "„They“ jsou studenti a „them“ je zelenina."]
+],
+"hid-les-b2-6-exam": [
+  [0, "“this” is the plan to sell, and “they” in the next sentence are the sailors.", "„this“ je plán loď prodat a „they“ v další větě jsou námořníci."]
+],
+"hid-les-b2-7-easy": [
+  [0, "Karel: “the only time nobody needs me”.", "Karel: jediná chvíle, kdy ho nikdo nepotřebuje."]
+],
+"hid-les-b2-7-exam": [
+  [0, "Míša still rings the friend “when something burns”.", "Míša pořád volá kamarádovi, když se něco připálí."]
 ]
 });

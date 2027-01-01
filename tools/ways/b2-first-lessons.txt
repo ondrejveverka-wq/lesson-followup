@@ -1,0 +1,102 @@
+# les-b2-1 | B2 | Part 1: choose the word | Část 1: vyber slovo
+want: You read a short text with eight gaps and choose one of four words for each. One answer is worth one point. | Přečteš si krátký text s osmi mezerami a u každé vybereš jedno ze čtyř slov. Jedna odpověď je za jeden bod.
+want: The four words mean nearly the same. The question is which one goes with the words around the gap. | Ta čtyři slova znamenají skoro totéž. Jde o to, které se pojí se slovy kolem mezery.
+how: Read the whole text once before you choose anything. | Než začneš vybírat, přečti si jednou celý text.
+how: Look at the word after the gap: a preposition or “to” often decides. | Podívej se na slovo za mezerou: často rozhodne předložka nebo „to“.
+how: Cross out the words that can’t stand there, then choose from the rest. | Vyškrtni slova, která tam stát nemůžou, a vyber ze zbytku.
+together: “My sister is very ___ in old maps.” keen, interested, fond, curious
+step: Which word stands after the gap? | in | „in“.
+step: Which of the words goes with “in”? | Only “interested”. | Jen „interested“.
+step: Why are the others wrong? | It is keen on, fond of and curious about. | Říká se keen on, fond of a curious about.
+trap: The meaning can be right and the word still wrong, because it needs another preposition. | Význam může sedět, a slovo je stejně špatně, protože chce jinou předložku.
+trap: Never leave a gap empty. A wrong answer costs nothing. | Nikdy nenechávej mezeru prázdnou. Za špatnou odpověď se body neodečítají.
+easy: hid-les-b2-1-easy
+exam: hid-les-b2-1-exam
+
+# les-b2-2 | B2 | Part 2: write one word | Část 2: napiš jedno slovo
+want: You read a text with eight gaps and write one word in each. There are no words to choose from. | Přečteš si text s osmi mezerami a do každé napíšeš jedno slovo. Na výběr nic není.
+want: The missing words are mostly small: prepositions, articles, pronouns, linking words, helping verbs. | Chybějí hlavně malá slova: předložky, členy, zájmena, spojky, pomocná slovesa.
+how: Ask what kind of word is missing: a verb, a preposition, a linking word? | Zeptej se, jaký druh slova chybí: sloveso, předložka, spojka?
+how: Read to the end of the sentence. The second half often shows if the meaning changes. | Dočti větu do konce. Druhá polovina často ukáže, jestli se význam obrací.
+how: Read the sentence again with your word in it. | Přečti si větu znovu i se svým slovem.
+together: “She took the job ___ though the pay was low.”
+step: Do the two parts go together or against each other? | Against each other: a low salary, but she said yes. | Proti sobě: nízký plat, ale vzala to.
+step: Which linking word ends with “though”? | even though | even though = i když.
+step: So what do you write? | even | even
+trap: One word only. “Don’t” counts as two words, so a short form is never the answer. | Jen jedno slovo. „Don’t“ se počítá jako dvě, zkrácený tvar tedy odpověď nikdy není.
+trap: The word must be spelled correctly. | Slovo musí být napsané bez chyby.
+easy: hid-les-b2-2-easy
+exam: hid-les-b2-2-exam
+
+# les-b2-3 | B2 | Part 3: change the word | Část 3: změň slovo
+want: You get a text with eight gaps and a word in capitals for each. You change the word so that it fits. | Dostaneš text s osmi mezerami a ke každé slovo velkými písmeny. Slovo změníš tak, aby sedělo.
+want: You always have to change it, usually by adding something to the end or the beginning. | Změnit ho musíš vždycky, většinou přidáš něco na konec nebo na začátek.
+how: Decide first what the gap needs: a noun, an adjective, an adverb or a verb. | Nejdřív si řekni, co mezera potřebuje: podstatné jméno, přídavné jméno, příslovce nebo sloveso.
+how: Ask if the meaning is positive or negative. | Zeptej se, jestli je význam kladný, nebo záporný.
+how: With a noun, ask if it is one or more. | U podstatného jména se zeptej, jestli je jedno, nebo jich je víc.
+together: “He was late again, and his excuse was completely ___.” (BELIEVE)
+step: What kind of word do we need after “was completely”? | An adjective: believable. | Přídavné jméno: believable.
+step: Is the meaning positive or negative? | Negative. He is late again, and nobody believes him. | Záporný. Zase přišel pozdě a nikdo mu nevěří.
+step: So what do you write? | unbelievable | unbelievable
+trap: The most common mistake is to forget the negative. Read the sentence before and after the gap. | Nejčastější chyba je zapomenout na zápor. Přečti si větu před mezerou i za ní.
+trap: Watch the spelling: happy becomes happiness, beauty becomes beautiful. | Pozor na pravopis: z happy je happiness, z beauty je beautiful.
+easy: hid-les-b2-3-easy
+exam: hid-les-b2-3-exam
+
+# les-b2-4 | B2 | Part 4: rewrite the sentence | Část 4: přepiš větu
+want: You get a sentence, a word in capitals and the beginning and end of a second sentence. You write two to five words so that both mean the same. | Dostaneš větu, slovo velkými písmeny a začátek a konec druhé věty. Napíšeš dvě až pět slov, aby obě znamenaly totéž.
+want: There are six sentences, and each is worth two points. Half of the answer right means one point. | Vět je šest a každá je za dva body. Za správnou polovinu odpovědi je jeden bod.
+how: Look at the word in capitals and ask which grammar it belongs to. | Podívej se na slovo velkými písmeny a zeptej se, ke které gramatice patří.
+how: Write your words and check that nothing from the first sentence is missing. | Napiš svá slova a ověř, že z první věty nic nechybí.
+how: Count the words. “Don’t” is two. | Spočítej slova. „Don’t“ jsou dvě.
+together: “It wasn’t necessary for you to wait.” (HAVE) → You ___ wait.
+step: Which grammar says that something isn’t necessary? | not have to | not have to = nemuset.
+step: Which tense do we need? | The past: “it wasn’t”. | Minulý čas: „it wasn’t“.
+step: So what do you write? | did not have to, or didn’t have to | did not have to nebo didn’t have to
+trap: You can’t change the word in capitals. If it is HAVE, you can’t write “had”. | Slovo velkými písmeny se nesmí měnit. Když je to HAVE, nemůžeš napsat „had“.
+trap: More than five words get no points, even if the sentence is correct. | Za víc než pět slov nejsou body, ani když je věta správně.
+easy: hid-les-b2-4-easy
+exam: hid-les-b2-4-exam
+
+# les-b2-5 | B2 | Part 5: a long text | Část 5: dlouhý text
+want: You read one long text and answer six questions, A to D. Each is worth two points. | Přečteš si jeden dlouhý text a odpovíš na šest otázek A až D. Každá je za dva body.
+want: The questions ask about opinions, feelings and what the writer means, not only about facts. | Otázky se ptají na názory, pocity a na to, co tím autor myslí, nejen na fakta.
+how: Read the text once quickly to see what it is about. | Přečti si text jednou rychle, ať víš, o čem je.
+how: The questions are in the same order as the text. Find the paragraph for each one. | Otázky jdou ve stejném pořadí jako text. Ke každé najdi její odstavec.
+how: Answer in your own words first, and only then look at A to D. | Nejdřív si odpověz vlastními slovy a teprve potom se podívej na A až D.
+together: “I smiled and said that the haircut was ‘very modern’.” What did the writer think of the haircut?
+step: Does the writer say “I liked it”? | No. | Ne.
+step: Why is “very modern” in quotation marks? | It is a polite answer, not a real opinion. | Je to zdvořilá odpověď, ne skutečný názor.
+step: So what did the writer think? | The writer didn’t like it. | Autorovi se nelíbil.
+trap: An answer can be true in real life and still not be in the text. | Odpověď může platit ve skutečnosti, a v textu přitom není.
+trap: If two answers look right, find the one word that is too strong: all, never, only. | Když vypadají správně dvě odpovědi, najdi slovo, které je moc silné: all, never, only.
+easy: hid-les-b2-5-easy
+exam: hid-les-b2-5-exam
+
+# les-b2-6 | B2 | Part 6: missing sentences | Část 6: chybějící věty
+want: Six sentences are missing from a text. You choose from seven, so one stays unused. Each is worth two points. | V textu chybí šest vět. Vybíráš ze sedmi, jedna tedy zbude. Každá je za dva body.
+how: Read the text first without the sentences. | Nejdřív si přečti text bez těch vět.
+how: Look at the sentence before the gap and the one after it. Both have to fit. | Podívej se na větu před mezerou i za ní. Sedět musí obě.
+how: Look for small words that point to something: this, they, there, however. | Hledej malá slova, která na něco ukazují: this, they, there, however.
+together: “Ana bought a boat last year. (1) ___ Now she lives on it.” A. It needed a lot of work. B. They were very cheap.
+step: What does “it” in the last sentence mean? | The boat, one thing. | Loď, jedna věc.
+step: What does “They” in B mean? | More things, and there are none in the text. | Víc věcí, a ty v textu nejsou.
+step: So which sentence fits? | A: “It” is the boat. | A: „It“ je loď.
+trap: The same word in the text and in the sentence is not enough. Check that the sentence makes sense there. | Stejné slovo v textu a ve větě nestačí. Ověř, že tam věta dává smysl.
+trap: One wrong sentence usually causes a second mistake. If nothing fits, go back. | Jedna špatná věta většinou způsobí i druhou chybu. Když nic nesedí, vrať se.
+easy: hid-les-b2-6-easy
+exam: hid-les-b2-6-exam
+
+# les-b2-7 | B2 | Part 7: who says what? | Část 7: kdo co říká?
+want: You get one long text in sections, or several short ones, and ten questions. You find the person or section for each. One answer is one point. | Dostaneš delší text rozdělený na části nebo několik krátkých a deset otázek. Ke každé najdeš osobu nebo část. Odpověď je za jeden bod.
+how: Read the questions before the texts and underline one important word in each. | Otázky si přečti dřív než texty a v každé podtrhni jedno důležité slovo.
+how: Then read one person at a time and mark every question that fits. | Potom čti vždy jednu osobu a označ všechny otázky, které sedí.
+how: Put your finger on the sentence that proves it. | Dej prst na větu, která to dokazuje.
+together: “I’d told everybody I would finish it, so I had to.” Who mentions a feeling of duty?
+step: Is the word “duty” in the text? | No, it never is. | Ne, to nebývá.
+step: Which words have the same meaning? | “so I had to” | „so I had to“ = takže jsem musel.
+step: So does this person fit? | Yes, this person felt a duty to finish. | Ano, cítil povinnost to dokončit.
+trap: Two people often talk about the same thing, but only one says what the question asks. | O stejné věci často mluví dva lidé, ale jen jeden říká to, na co se otázka ptá.
+trap: A letter can be right more than once. Don’t try to use all of them equally. | Jedno písmeno může být správně víckrát. Nesnaž se je použít rovnoměrně.
+easy: hid-les-b2-7-easy
+exam: hid-les-b2-7-exam
