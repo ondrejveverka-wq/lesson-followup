@@ -71,6 +71,24 @@ add("mat-6-hostel", "Maturita: exam practice", "Maturita Part 6: the hostel by t
   {"q": "Dogs may sleep on the first floor.", "options": ["True", "False"], "answer": 1, "cz": "Psi můžou spát v prvním patře."},
   {"q": "A four-night stay includes a cheaper night.", "options": ["True", "False"], "answer": 0, "cz": "Při čtyřech nocích je jedna levnější."},
 ]);
+add("mat-6-dice", "Maturita: exam practice", "Maturita Part 6: the board game café", "Read the text. Is each sentence true or false?", [
+  "The Dice House is a café where people play board games. It was opened in 2016 by Marta Bell, who used to teach maths. She had always used games in her lessons, and her pupils often stayed after school to finish them. One of those pupils, Sam, now works in the café as a cook.",
+  "At first there were only sixty games, all of them from Marta’s living room. Today guests can choose from more than nine hundred. About half of them were presents from people who no longer play them. Marta checks every game herself, because a game with a missing piece is no fun. If only one piece is lost, she makes a new one from wood.",
+  "You pay for your time, not for the games. The first hour costs £3 and every other hour £2, but nobody pays more than £9 a day. Students pay less from Monday to Thursday. You don’t have to buy any food or drink, but you can’t bring your own.",
+  "If you don’t know what to play, just ask. There is always somebody who can explain the rules to you, and you don’t pay anything for it. On Wednesday evenings, people who come alone sit together at one big table. Two couples who met there have already got married.",
+  "Children are welcome until 7 p.m. After that the café is only for people over 16. The quiet room at the back is for long games, and phones must be switched off there. You can book a table by phone or online, but for Saturdays you should do it at least a week before. The café is closed on the first Monday of every month, when all the games are cleaned and counted.",
+], [
+  {"q": "Marta was a teacher before she opened the café.", "options": ["True", "False"], "answer": 0, "cz": "Marta byla učitelka, než otevřela kavárnu."},
+  {"q": "Sam used to teach at the same school as Marta.", "options": ["True", "False"], "answer": 1, "cz": "Sam učil na stejné škole jako Marta."},
+  {"q": "All the games in the café used to belong to Marta.", "options": ["True", "False"], "answer": 1, "cz": "Všechny hry v kavárně dřív patřily Martě."},
+  {"q": "Marta can replace a lost piece of a game.", "options": ["True", "False"], "answer": 0, "cz": "Marta umí nahradit ztracený dílek hry."},
+  {"q": "If you stay for six hours, you pay £9.", "options": ["True", "False"], "answer": 0, "cz": "Když zůstaneš šest hodin, zaplatíš 9 liber."},
+  {"q": "You have to buy a drink if you want to play.", "options": ["True", "False"], "answer": 1, "cz": "Když chceš hrát, musíš si koupit pití."},
+  {"q": "It costs nothing when somebody explains a game to you.", "options": ["True", "False"], "answer": 0, "cz": "Když ti někdo vysvětlí hru, nic to nestojí."},
+  {"q": "The big table on Wednesdays is for couples.", "options": ["True", "False"], "answer": 1, "cz": "Velký stůl je ve středu pro páry."},
+  {"q": "A ten-year-old child can play there at eight in the evening.", "options": ["True", "False"], "answer": 1, "cz": "Desetileté dítě tam může hrát v osm večer."},
+  {"q": "The café is open every Monday.", "options": ["True", "False"], "answer": 1, "cz": "Kavárna je otevřená každé pondělí."},
+]);
 add("mat-7-clock", "Maturita: exam practice", "Maturita Part 7: my grandfather’s clock", "Read the text. Choose the right answer for each question.", [
   "When my grandfather died, nobody wanted his clock. It was tall, brown and loud, and it had not shown the right time for years. My mother said it would look silly in our small flat. I took it anyway, mainly because I felt sorry for it.",
   "I knew nothing about clocks. I watched videos, bought a few tools and opened the back. Inside there was a folded piece of paper with dates in my grandfather's handwriting. Every date had a short note: \"cleaned\", \"new spring\", and once, \"Anna born\". Anna is my mother.",

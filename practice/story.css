@@ -7,6 +7,7 @@ html:not(#z) body[data-sec="practice"] .card.story{text-align:left;max-width:760
 .story .before{margin:4px 0 18px}
 .story .stext{font:400 clamp(18px,2.4vw,20px)/1.75 'Gelasio',Georgia,serif;color:var(--cream,#0E1A33)}
 .story .stext p{margin:0 0 1em}
+.story .stext .sphead{display:block;margin:0 0 .2em;font-weight:700}
 .story .sw{cursor:pointer;border-radius:4px;transition:background .15s;-webkit-tap-highlight-color:transparent}
 .story .sw:hover{background:color-mix(in srgb,#F5C842 28%,transparent)}
 .story .sw:focus-visible{outline:2px solid #F5C842;outline-offset:1px}
@@ -65,3 +66,4 @@ html.ecb-night .wpop .wpcz{background:rgba(245,200,66,.16);color:#F5C842}
 .story .lopts.short{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px}
 .story .lopts.short .lopt{flex:0 0 auto;width:auto;min-width:36px;min-height:40px;padding-left:6px;padding-right:6px;text-align:center;justify-content:center}
 html:not(#z) .story .lopts.short.letters{display:grid;grid-template-columns:repeat(4,52px)}
+.story .lq>.stext{font-weight:400;margin:0 0 10px;text-align:left}

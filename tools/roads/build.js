@@ -4,10 +4,11 @@
    Exercise:  # name | type | level | topic | title | Czech title | instruction, then one line per question:
      quiz    question | right | wrong | wrong | Czech | reason | Czech reason
      gap     text with ___ | answer; answer | Czech | reason | Czech reason       (write: the same, with the sentence to change first)
-     quiz with four options: one more field, the wrong ones after the right one
+     quiz with two or four options: one field fewer or more, the wrong ones after the right one
      dialogue  Name: text with {answer/answer} | Czech | reason | Czech reason   (one gap in a line; a line without a gap has only the Czech; - as Name = no name)
      circle  text with {right/wrong/wrong} | Czech | reason | Czech reason        order: the sentence | Czech | reason | Czech reason
    Listening: # name | level | topic | title | Czech title | description, then before:, Name/voice: text, ? question (as quiz, 2 to 4 options),
+   an option can be a picture: pic:1f511 a key (file in practice/img/tw, then its name for results and screen readers),
    same: name of an exercise, instead of the Name/voice lines: the same recording and text with new questions (tools/roads/9-reused-listenings.txt),
    choices: up to 8 answers, then > question | number of the right one | Czech | reason | Czech reason,
    = question to type a short answer | answer; answer | Czech | reason | Czech reason, w word | meaning | example | Czech, ask: */
@@ -46,7 +47,7 @@ for (const l of read('exercises')) {
     const t = m[2].replace(/\{([^}]+)\}/, (_, a) => '{' + a.split('/').flatMap((x) => forms(x)).join('|') + '}');
     e.lines.push([m[1], t]); tr(t, p[1]); if (gap) why.push([k, 'd' + e.n++, p[2], p[3]].join('|')); continue;
   }
-  if (e.type === 'quiz') { const n = l.split(' | ').length === 8 ? 8 : 7, p = cut(l, n); it = { q: p[0], options: p.slice(1, n - 3), answer: 0 }; [c, w, v] = p.slice(n - 3); tr(p[0], c); }
+  if (e.type === 'quiz') { const n = Math.min(Math.max(l.split(/\s*\|\s+|\s+\|\s*/).length, 6), 8), p = cut(l, n); it = { q: p[0], options: p.slice(1, n - 3), answer: 0 }; [c, w, v] = p.slice(n - 3); tr(p[0], c); }
   else if (e.type === 'gap') { const p = cut(l, 5); it = { text: p[0], answer: forms(p[1]) }; [c, w, v] = p.slice(2); tr(p[0], c); }
   else if (e.type === 'write') { const p = cut(l, 5); it = { prompt: p[0], answer: forms(p[1]) }; [c, w, v] = p.slice(2); tr(p[0], c); }
   else if (e.type === 'circle') { const p = cut(l, 4); it = { text: p[0].replace(/\{([^}]+)\}/, (m, o) => '{' + o.split('/').join('|') + '}') }; if (!/\{[^|}]+\|/.test(it.text)) die('no choice in ' + l); [c, w, v] = p.slice(1); tr(it.text, c); }
@@ -74,6 +75,8 @@ for (const x of Object.values(out)) { delete x.n; delete x.choices; }
 /* a quoted piece in a reason of a listening must be in the recording, word for word */
 const flat = (s) => s.toLowerCase().replace(/[^a-z0-9’' ]+/g, ' ').replace(/['’]/g, '').replace(/\s+/g, ' ').trim();
 for (const x of why) { const [n, , w] = x.split('|'); if (out[n].type !== 'listen') continue; const all = flat(out[n].lines.map((y) => y[1]).join(' ')); for (const q of w.matchAll(/“([^”]+)”/g)) if (!/^Would you mind/.test(q[1]) && !all.includes(flat(q[1]))) die(`${n}: not in the recording: ${q[1]}`); }
+/* picture answers: the file must be there and every picture needs its name */
+for (const [n, x] of Object.entries(out)) for (const it of x.items || []) for (const o of it.options || []) if (/^pic:/.test(o)) { const m = o.match(/^pic:(\S+) (.+)$/); if (!m || !fs.existsSync(path.join(ROOT, 'practice/img/tw', m[1] + '.svg'))) die(`${n}: no such picture: ${o}`); }
 module.exports = { scripts };
 const isHid = (k) => k.startsWith('hid-');
 for (const f of fs.readdirSync(__dirname).filter((x) => x.endsWith('.txt'))) for (const m of fs.readFileSync(path.join(__dirname, f), 'utf8').matchAll(/^# (\S+)/gm)) if (isHid(m[1]) !== f.includes('hidden')) die(`${m[1]} in ${f}: a hidden exercise starts with hid- and lives in a file with "hidden" in its name`);

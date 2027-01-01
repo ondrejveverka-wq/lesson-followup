@@ -140,6 +140,9 @@ const isCz = (t) => /[ěščřžýůťďň]/i.test(t) || (/[áíéúó]/i.test(t
 const givesAway = (a, b) => isCz(a) || isCz(b) || [[a, b], [b, a]].some(([x, y]) => { const c = window.CZ_TR && window.CZ_TR[x]; return c && norm(c) === norm(String(y)); });
 const sameCz = (a, b) => { const T = window.CZ_TR || {}; return !!T[a] && !!T[b] && T[a] === T[b]; };
 const tx = (t) => (String(t).startsWith('img:') ? '(picture)' : String(t));
+/* 1 Jan 2027: a picture as an answer in a listening, "pic:1f511 a key" (file in img/tw, then its name for results and screen readers) */
+const picOpt = (t) => { const m = /^pic:(\S+) (.+)$/.exec(String(t)); return m ? { src: 'img/tw/' + m[1] + '.svg', name: m[2] } : null; };
+const optName = (t) => { const p = picOpt(t); return p ? p.name : t; };
 
 /* ---------- MATCHING: tap two tiles that belong together ---------- */
 function runMatch(ex, stage, h) {
@@ -656,8 +659,8 @@ function runListen(ex, stage, h) {
     const opts = el('div', 'lopts');
     const list = it.options.map((o, i) => ({ o, i }));
     (list.every((x) => /^(True|False)$/.test(x.o)) ? list.sort((x, y) => y.o.localeCompare(x.o)) : shuffle(list)).forEach(({ o, i }) => {
-      const b = el('button', 'lopt', o);
-      czSub(b, o);
+      const pc = picOpt(o), b = el('button', pc ? 'lopt lpic' : 'lopt', pc ? null : o);
+      if (pc) { const im = el('img'); im.src = pc.src; im.alt = pc.name; im.width = im.height = 64; b.append(im); opts.classList.add('lpics'); } else czSub(b, o);
       b.onclick = () => { if (li.classList.contains('done')) return; opts.querySelectorAll('.lopt').forEach((x) => x.classList.remove('sel', 'bad')); b.classList.add('sel'); picks[n] = { i, o }; };
       b.dataset.i = i;
       opts.append(b);
@@ -681,7 +684,7 @@ function runListen(ex, stage, h) {
     if (ex.before) d.append(el('p', '', 'Before you listen: ' + ex.before));
     d.append(el('h2', '', 'Questions'));
     const ol = el('ol', '');
-    ex.items.forEach((it) => { const li = el('li', ''); li.append(el('b', '', it.q)); const u = el('ul', ''); (it.options || ['……………………………']).forEach((o) => u.append(el('li', '', (it.options ? '☐ ' : '') + o))); li.append(u); ol.append(li); });
+    ex.items.forEach((it) => { const li = el('li', ''); li.append(el('b', '', it.q)); const u = el('ul', ''); (it.options || ['……………………………']).forEach((o) => { const pc = picOpt(o), x = el('li', '', (it.options ? '☐ ' : '') + (pc ? '' : o)); if (pc) { const im = el('img'); im.src = pc.src; im.alt = pc.name; im.width = im.height = 48; x.append(im); } u.append(x); }); li.append(u); ol.append(li); });
     d.append(ol);
     if (ex.words && ex.words.length) {
       d.append(el('h2', '', 'Vocabulary'));
@@ -757,7 +760,7 @@ function runListen(ex, stage, h) {
       }
       const btn = li.querySelector('.lopt.sel');
       if (p.i === it.answer) { li.classList.add('done'); btn.classList.add('ok'); li.querySelectorAll('.lopt').forEach((x) => (x.disabled = true)); right++; }
-      else { btn.classList.remove('sel'); btn.classList.add('bad'); liWhy(li, it); if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · You: ${p.o} · Right: ${it.options[it.answer]}`); } picks[n] = null; }
+      else { btn.classList.remove('sel'); btn.classList.add('bad'); liWhy(li, it); if (!firstWrong.has(n)) { firstWrong.add(n); h.miss(`${it.q} · You: ${optName(p.o)} · Right: ${optName(it.options[it.answer])}`); } picks[n] = null; }
     });
     h.progress(right, ex.items.length);
     extra.hidden = false;

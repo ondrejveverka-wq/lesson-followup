@@ -1,0 +1,110 @@
+# words-home | B1 | Home | Domov a bydlení
+rent | nájem | The {rent} for this flat is high, but it includes heating. | Nájem za tenhle byt je vysoký, ale je v něm i topení.
+furniture | nábytek | We bought all our {furniture} second-hand. | Všechen nábytek jsme koupili z druhé ruky.
+neighbour | soused, sousedka | Our {neighbour} waters the plants when we are away. | Sousedka nám zalévá kytky, když jsme pryč.
+move in | nastěhovat se | They are going to {move in} next weekend. | Nastěhují se příští víkend.
+tidy up | uklidit | Please {tidy up} your room before Grandma comes. | Ukliď si prosím pokoj, než přijde babička.
+ceiling | strop | There is a big spider on the {ceiling}. | Na stropě je velký pavouk.
+stairs | schody | I always take the {stairs}, because I hate lifts. | Chodím vždycky po schodech, protože nesnáším výtahy.
+cosy | útulný | It is a small but {cosy} kitchen. | Je to malá, ale útulná kuchyň.
+repair | opravit | Dad couldn’t {repair} the washing machine. | Táta nedokázal opravit pračku.
+suburb | předměstí | We live in a quiet {suburb} of Brno. | Bydlíme na klidném předměstí Brna.
+# words-school | B1 | School | Škola a vzdělávání
+subject | předmět | My favourite {subject} is biology. | Můj oblíbený předmět je biologie.
+mark | známka | She got a good {mark} in the history test. | Z testu z dějepisu dostala dobrou známku.
+fail an exam | neudělat zkoušku | If you {fail an exam}, you can try again in September. | Když zkoušku neuděláš, můžeš to zkusit znovu v září.
+revise | opakovat si (učivo) | I have to {revise} for tomorrow’s test. | Musím si opakovat na zítřejší test.
+strict | přísný | Our maths teacher is {strict} but fair. | Náš učitel matematiky je přísný, ale spravedlivý.
+attend | navštěvovat, chodit na | You have to {attend} at least ten lessons. | Musíš chodit aspoň na deset hodin.
+timetable | rozvrh | There is no free hour in my {timetable}. | V rozvrhu nemám ani jednu volnou hodinu.
+essay | slohová práce | We have to write an {essay} about our town. | Máme napsat slohovou práci o našem městě.
+degree | vysokoškolský titul | He has a {degree} in law. | Má titul z práv.
+improve | zlepšit | I want to {improve} my English this year. | Letos si chci zlepšit angličtinu.
+# words-travel | B1 | Travel | Cestování a doprava
+luggage | zavazadla | You can leave your {luggage} at reception. | Zavazadla si můžete nechat na recepci.
+delay | zpoždění | The train had a {delay} of forty minutes. | Vlak měl čtyřicet minut zpoždění.
+platform | nástupiště | The train to London leaves from {platform} five. | Vlak do Londýna odjíždí z pátého nástupiště.
+journey | cesta | The {journey} took nine hours. | Cesta trvala devět hodin.
+abroad | v zahraničí, do zahraničí | She has never been {abroad}. | Nikdy nebyla v zahraničí.
+accommodation | ubytování | The price includes {accommodation} and breakfast. | V ceně je ubytování a snídaně.
+passenger | cestující | One {passenger} left his bag on the bus. | Jeden cestující nechal v autobuse tašku.
+get off | vystoupit | You have to {get off} at the next stop. | Musíte vystoupit na příští zastávce.
+miss | zmeškat | Hurry up, or we will {miss} the bus! | Pospěš si, nebo nám ujede autobus!
+traffic jam | dopravní zácpa | We were stuck in a {traffic jam} for an hour. | Hodinu jsme stáli v zácpě.
+# words-work | B1 | Work | Práce a povolání
+employee | zaměstnanec | Every {employee} gets five weeks of holiday. | Každý zaměstnanec má pět týdnů dovolené.
+salary | plat | The job is interesting, but the {salary} is low. | Ta práce je zajímavá, ale plat je nízký.
+apply for | ucházet se o | I am going to {apply for} a job at the airport. | Budu se ucházet o práci na letišti.
+part-time | na částečný úvazek | She has a {part-time} job in a café. | Má v kavárně práci na částečný úvazek.
+experience | zkušenosti | You don’t need any {experience} for this job. | Na tuhle práci nepotřebuješ žádné zkušenosti.
+colleague | kolega, kolegyně | My {colleague} makes terrible coffee. | Můj kolega vaří hroznou kávu.
+quit | dát výpověď, odejít | He decided to {quit} his job and travel. | Rozhodl se odejít z práce a cestovat.
+shift | směna | My {shift} starts at six in the morning. | Směna mi začíná v šest ráno.
+skill | dovednost | Cooking is a useful {skill}. | Vaření je užitečná dovednost.
+unemployed | nezaměstnaný | He was {unemployed} for three months. | Tři měsíce byl nezaměstnaný.
+# words-health | B1 | Health | Zdraví
+injury | zranění | She couldn’t play because of a knee {injury}. | Nemohla hrát kvůli zranění kolena.
+cough | kašel | I have had this {cough} for two weeks. | Tenhle kašel mám už dva týdny.
+prescription | recept (na lék) | You can’t buy this medicine without a {prescription}. | Tenhle lék si bez receptu nekoupíš.
+recover | uzdravit se | It took him a month to {recover}. | Trvalo mu měsíc, než se uzdravil.
+painful | bolestivý | The operation wasn’t {painful} at all. | Operace vůbec nebolela.
+healthy | zdravý | Walking to school is a {healthy} habit. | Chodit do školy pěšky je zdravý zvyk.
+surgery | ordinace | The doctor’s {surgery} is closed on Fridays. | Ordinace je v pátek zavřená.
+lose weight | zhubnout | He wants to {lose weight} before the summer. | Chce do léta zhubnout.
+allergic to | alergický na | I am {allergic to} nuts. | Jsem alergický na ořechy.
+take care of | starat se o | Nurses {take care of} the patients day and night. | Sestry se o pacienty starají ve dne v noci.
+# words-shopping | B1 | Shopping | Nákupy a služby
+customer | zákazník, zákaznice | The {customer} wanted her money back. | Zákaznice chtěla zpátky peníze.
+receipt | účtenka | Keep the {receipt} in case the shoes are too small. | Schovej si účtenku, kdyby ti boty byly malé.
+discount | sleva | Students get a ten per cent {discount}. | Studenti mají desetiprocentní slevu.
+queue | fronta | There was a long {queue} at the post office. | Na poště byla dlouhá fronta.
+return | vrátit | You can {return} the jacket within two weeks. | Bundu můžete do dvou týdnů vrátit.
+try on | vyzkoušet si (oblečení) | Can I {try on} these trousers? | Můžu si vyzkoušet tyhle kalhoty?
+afford | dovolit si (finančně) | We can’t {afford} a new car this year. | Nové auto si letos nemůžeme dovolit.
+deliver | doručit | They will {deliver} the sofa on Tuesday. | Pohovku doručí v úterý.
+cash | hotovost | They only take {cash}, not cards. | Berou jen hotovost, karty ne.
+complain | stěžovat si | I am going to {complain} to the manager. | Půjdu si stěžovat vedoucímu.
+# words-food | B1 | Food | Jídlo a stravování
+ingredient | přísada | The most important {ingredient} is butter. | Nejdůležitější přísada je máslo.
+recipe | recept (na jídlo) | This is my grandmother’s {recipe}. | To je recept mojí babičky.
+taste | chutnat | These biscuits {taste} like soap. | Tyhle sušenky chutnají jako mýdlo.
+meal | jídlo (snídaně, oběd, večeře) | Dinner is my favourite {meal}. | Večeře je moje oblíbené jídlo.
+spicy | pálivý, ostrý | The soup was too {spicy} for me. | Polévka byla na mě moc pálivá.
+raw | syrový | You shouldn’t eat {raw} chicken. | Syrové kuře bys jíst neměl.
+fry | smažit | First {fry} the onion in a little oil. | Nejdřív osmaž cibuli na troše oleje.
+portion | porce | One {portion} was enough for two people. | Jedna porce stačila pro dva lidi.
+dessert | dezert, moučník | I’m full, but I’ll have a {dessert}. | Jsem plná, ale dezert si dám.
+bill | účet | The waiter brought us the wrong {bill}. | Číšník nám přinesl špatný účet.
+# words-everyday | B1 | Everyday life | Každodenní život
+wake up | probudit se | I usually {wake up} before the alarm. | Většinou se probudím dřív než budík.
+housework | domácí práce | Who does the {housework} in your family? | Kdo u vás dělá domácí práce?
+be used to | být zvyklý na | I {am used to} getting up early. | Jsem zvyklý vstávat brzy.
+spend | trávit (čas) | They {spend} every Sunday at the cottage. | Každou neděli tráví na chalupě.
+run out of | (někomu) dojít | We have {run out of} milk again. | Zase nám došlo mléko.
+appointment | schůzka, termín (u lékaře) | I have a dentist {appointment} at three. | Ve tři mám termín u zubaře.
+in a hurry | ve spěchu | Sorry, I can’t talk, I’m {in a hurry}. | Promiň, nemůžu mluvit, spěchám.
+charge | nabít (telefon) | Don’t forget to {charge} your phone. | Nezapomeň si nabít telefon.
+habit | zvyk | Reading in bed is a nice {habit}. | Čtení v posteli je hezký zvyk.
+deal with | řešit, vypořádat se s | I have to {deal with} a lot of e-mails every day. | Každý den musím řešit spoustu e-mailů.
+# words-people | B1 | People | Lidé, vzhled a povaha
+shy | stydlivý | He was so {shy} that he didn’t say a word. | Byl tak stydlivý, že neřekl ani slovo.
+reliable | spolehlivý | Ask Jana, she is the most {reliable} person I know. | Zeptej se Jany, je to nejspolehlivější člověk, jakého znám.
+generous | štědrý | It was very {generous} of you to pay for everyone. | Bylo od tebe moc štědré, že jsi zaplatil za všechny.
+selfish | sobecký | Don’t be {selfish}, leave some cake for the others. | Nebuď sobecký, nech ostatním kus dortu.
+look like | vypadat jako | You {look like} your mother. | Vypadáš jako tvoje máma.
+get on with | vycházet s | I {get on with} all my classmates. | Vycházím se všemi spolužáky.
+trust | věřit, důvěřovat | You can {trust} him, he never lies. | Můžeš mu věřit, nikdy nelže.
+confident | sebevědomý | She looked {confident}, but she was nervous. | Vypadala sebevědomě, ale byla nervózní.
+bald | plešatý | My uncle has been {bald} since he was thirty. | Strejda je plešatý od třiceti.
+honest | upřímný, poctivý | To be {honest}, I didn’t like the film. | Upřímně, ten film se mi nelíbil.
+# words-family | B1 | Family | Rodina a vztahy
+relative | příbuzný | I met a {relative} I didn’t even know about. | Potkala jsem příbuzného, o kterém jsem ani nevěděla.
+only child | jedináček | I am an {only child}, but I have five cousins. | Jsem jedináček, ale mám pět bratranců a sestřenic.
+grow up | vyrůstat | My parents {grew up} in the same street. | Rodiče vyrůstali ve stejné ulici.
+get divorced | rozvést se | They {got divorced} two years ago. | Před dvěma lety se rozvedli.
+argue | hádat se | My brothers {argue} about everything. | Bráchové se hádají kvůli všemu.
+wedding | svatba | It rained all day at their {wedding}. | Na jejich svatbě celý den pršelo.
+bring up | vychovat | It isn’t easy to {bring up} four children. | Vychovat čtyři děti není snadné.
+twin | dvojče | My {twin} looks nothing like me. | Moje dvojče mi není vůbec podobné.
+stepfather | nevlastní otec | Her {stepfather} taught her to drive. | Řídit ji naučil nevlastní otec.
+keep in touch | zůstat v kontaktu | We {keep in touch}, although she lives in Canada. | Zůstáváme v kontaktu, i když žije v Kanadě.

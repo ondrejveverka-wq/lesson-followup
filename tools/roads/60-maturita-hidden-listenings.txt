@@ -1,0 +1,167 @@
+# hid-mat-test-1 | B1 | Maturita: exam practice | Our test, Part 1: choose a picture | Náš test, část 1: vyber obrázek | Choose the right picture.
+before: You will hear four short recordings. Choose one picture for each.
+Dad/m1: One. You’re home early. Where’s your umbrella? It’s pouring outside.
+Boy/f1: At school. I was in a hurry.
+Dad/m1: And you’re not wearing your gloves either.
+Boy/f1: They’re here in my pocket. But Dad, can I use your phone?
+Dad/m1: Don’t tell me you’ve lost yours again.
+Boy/f1: No, it just needs charging. I have to call the bus company. I was talking to Adam, and I got off without my school bag.
+Dad/m1: With your laptop in it?
+Boy/f1: Luckily not. Only my lunch.
+Man/m1: Two. Have you got a present for Tom yet? He’s forty on Saturday.
+Woman/f1: Not yet. I was thinking of a watch, but he says he always looks at his phone.
+Man/m1: What about a book?
+Woman/f1: I give him one every Christmas, and I don’t think he’s ever opened them.
+Man/m1: He plays the guitar, doesn’t he?
+Woman/f1: He sold it last year. But he’s started playing football with his sons, and they’re using a terrible old ball. I’ll get him a good one.
+Man/m1: Nice. And it’s easy to wrap.
+Woman/f1: You’ve never wrapped a ball, have you?
+Woman/f1: Three. You’re late, Peter. Did you have to wait for the bus?
+Man/m1: I looked at the queue at the bus stop and didn’t even try.
+Woman/f1: So you drove.
+Man/m1: My wife needed the car. I wanted to cycle, but my bike had a flat tyre, can you believe it?
+Woman/f1: Then how did you get here?
+Man/m1: It’s only three kilometres, so I went on foot. It took me forty minutes, but I feel great.
+Woman/f1: You won’t say that when you go home in the rain.
+Lucy/f1: Four. Hi Sam, it’s Lucy. About tomorrow. We said we’d meet in front of the museum, but Dana’s coming too, and her train gets in at ten to two. She doesn’t know the town, so let’s both go to the station and wait for her there.
+Lucy/f1: We can have a coffee after the exhibition, not before, because the café doesn’t open until three on Sundays. And be careful, your bus doesn’t stop at the bridge any more. See you there!
+? 1. What did the boy leave on the bus? | pic:1f392 a school bag | pic:2602 an umbrella | pic:1f9e4 gloves | pic:1f4f1 a phone | Co chlapec nechal v autobuse? | He got off “without my school bag”. The umbrella is at school. | Vystoupil bez školní tašky. Deštník je ve škole.
+? 2. What is the woman going to buy for Tom? | pic:26bd a football | pic:231a a watch | pic:1f4d6 a book | pic:1f3b8 a guitar | Co žena koupí Tomovi? | His ball is old: “I’ll get him a good one”. | Mají starý míč, koupí mu nový.
+? 3. How did the man get to work today? | pic:1f6b6 walking | pic:1f68c a bus | pic:1f697 a car | pic:1f6b2 a bike | Jak se muž dnes dostal do práce? | “I went on foot”. His wife had the car and the bike had a flat tyre. | Šel pěšky. Auto měla manželka a kolo mělo prázdnou pneumatiku.
+? 4. Where are Lucy and Sam going to meet? | pic:1f686 a railway station | pic:1f3db a museum | pic:2615 a café | pic:1f309 a bridge | Kde se Lucy a Sam sejdou? | The plan has changed: “let’s both go to the station”. | Plán se změnil, jdou oba na nádraží.
+w on foot | walking | I went on foot. | pěšky
+w wrap | put paper around a present | It’s easy to wrap. | zabalit
+w queue | a line of people who are waiting | I looked at the queue. | fronta
+ask: How do you usually get to school or work?
+
+# hid-mat-test-2 | B1 | Maturita: exam practice | Our test, Part 2: before Dublin | Náš test, část 2: než odjede do Dublinu | Are the sentences true or false?
+before: You will hear two friends, Zoe and Ben. Decide if each sentence is true or false.
+Ben/m1: Zoe! I thought you’d already left for Ireland.
+Zoe/f1: Not until Sunday. The university wanted me there today, but I asked if I could come a few days later. It’s my grandad’s eightieth birthday tomorrow.
+Ben/m1: And they didn’t mind?
+Zoe/f1: No, the first week is only meetings and tours of the city. I spent a week in Dublin two years ago, so I don’t need a tour.
+Ben/m1: Have you found a place to live?
+Zoe/f1: Yes, finally. I wanted a room in the student house, but there were none left in June. So I’m going to live with a family. They’ve got twins, and I’ll help them with their German two evenings a week.
+Ben/m1: So you’ll live there for free?
+Zoe/f1: I wish! But because of the German, I’ll pay only half of what they usually ask for.
+Ben/m1: Not bad. And what about your job at the bookshop?
+Zoe/f1: My boss was great about it. She’s keeping my place for me until February. My sister’s going to work there instead of me until then.
+Ben/m1: Isn’t your sister still at school?
+Zoe/f1: She is, but it’s only on Saturdays. Anyway, how are you? Are you still learning to drive?
+Ben/m1: Not any more. I passed my test last week. I failed the first time, but who cares.
+Zoe/f1: Congratulations! Then you can take me to the airport.
+Ben/m1: I’d love to, but I’m only allowed to use Mum’s car when she’s sitting next to me. That’s her rule.
+Zoe/f1: Then bring her too. Seriously though, come and visit me. Flights are really cheap in November.
+Ben/m1: It’s not about the money. I hate flying. Last time I held a stranger’s hand for two hours.
+Zoe/f1: You could come by train and ferry.
+Ben/m1: That takes two days. But you know what? I think I’ll do it. I’ve always wanted to see the sea in winter.
+Zoe/f1: Bring a warm coat. And some Czech bread, please.
+? 5. Zoe is going to arrive in Dublin later than the university wanted. | True | False | Zoe přijede do Dublinu později, než univerzita chtěla. | They wanted her there “today”, but she is leaving on Sunday. | Chtěli ji tam dnes, pojede až v neděli.
+? 6. Zoe has never been to Dublin before. | False | True | Zoe v Dublinu ještě nikdy nebyla. | “I spent a week in Dublin two years ago”. | Byla tam před dvěma lety.
+? 7. Zoe is going to live in a student house. | False | True | Zoe bude bydlet na koleji. | There were no rooms left, so she will “live with a family”. | Na koleji už nebylo místo, bude u rodiny.
+? 8. Zoe’s room will be cheaper because she will teach German. | True | False | Zoe bude mít pokoj levnější, protože bude učit němčinu. | “Because of the German, I’ll pay only half”. | Díky němčině zaplatí jen polovinu.
+? 9. Zoe has lost her job at the bookshop. | False | True | Zoe přišla o práci v knihkupectví. | The boss is “keeping my place for me until February”. | Šéfová jí místo drží do února.
+? 10. Ben needed two tries to pass his driving test. | True | False | Ben udělal řidičák až na druhý pokus. | “I failed the first time”. | Poprvé neuspěl.
+? 11. Ben can take his mother’s car when he wants to go somewhere alone. | False | True | Ben si může vzít mámino auto, když chce jet někam sám. | Only “when she’s sitting next to me”. | Jen když sedí vedle něj.
+? 12. Ben wants to travel to Dublin without flying. | True | False | Ben chce do Dublinu cestovat bez letadla. | “I hate flying”, so he will take the train and the ferry. | Nesnáší létání, pojede vlakem a trajektem.
+w fail | not pass a test | I failed the first time. | neuspět
+w twins | two children born on the same day | They’ve got twins. | dvojčata
+w ferry | a boat that carries people and cars | You could come by train and ferry. | trajekt
+ask: Would you like to study in another country for a few months?
+
+# hid-mat-test-3 | B1 | Maturita: exam practice | Our test, Part 3: the library bus | Náš test, část 3: pojízdná knihovna | Answer with three words at most.
+before: You will hear a radio reporter talking about Nora Blake and her library bus. Write three words at most. You can write numbers as numbers.
+Reporter/m1: Good afternoon, this is Radio Six. Today I’d like to tell you about Nora Blake, who drives a library. Yes, you heard me right. It’s an old bus, and there are four thousand books in it.
+Reporter/m1: Nora wasn’t always a librarian. Her mother was one, and that was exactly why Nora didn’t want to do it. For nineteen years she worked as a taxi driver in Leeds.
+Reporter/m1: The bus is older than many of her readers. It was built in nineteen eighty-eight, and it used to take children to school. Nora bought it in twenty sixteen for six hundred pounds. The repairs were much more expensive.
+Reporter/m1: She painted it with her son. First they thought of blue, and then of dark green. In the end the bus is orange, because that was the cheapest paint in the shop.
+Reporter/m1: Every week Nora stops in fourteen villages in the north of England. At the beginning there were only eleven, but then three more asked her to come.
+Reporter/m1: And what do people borrow most often? You might say love stories, or crime stories, and Nora thought so too. In fact it’s cookery books. Somebody once returned one with a piece of cake between the pages.
+Reporter/m1: It isn’t an easy job. In winter the bus gets cold, but Nora has a good coat and she says she doesn’t need a heater. The only thing she really misses there is a coffee machine.
+Reporter/m1: If you’d like to help Nora, she doesn’t need money or more books. She’s looking for a second driver. Write to my colleague Tim, who will give her your letters. His address is his surname, Fenwick, at radio six dot com. I’ll spell that for you: F, E, N, W, I, C, K.
+= 13. How many books are there in the bus? | 4000; 4,000; 4 000; four thousand; four thousand books; 4000 books; 4,000 books | Kolik knih je v autobuse? | “There are four thousand books in it”. | Čtyři tisíce.
+= 14. What was Nora’s job before she had the bus? | taxi driver; a taxi driver; taxidriver; she was a taxi driver | Co dělala Nora, než měla autobus? | “She worked as a taxi driver”. The librarian was her mother. | Řídila taxi. Knihovnicí byla její máma.
+= 15. When was the bus built? | 1988; in 1988; nineteen eighty-eight; nineteen eighty eight | Kdy autobus vyrobili? | “It was built in nineteen eighty-eight”. She bought it in 2016. | V roce 1988. V roce 2016 ho koupila.
+= 16. What colour is the bus now? | orange; it is orange; it’s orange | Jakou má autobus teď barvu? | “In the end the bus is orange”. | Nakonec je oranžový.
+= 17. How many villages does Nora visit every week now? | 14; fourteen; 14 villages; fourteen villages | Kolik vesnic teď Nora každý týden navštíví? | “Fourteen villages”. Eleven was only the beginning. | Čtrnáct, jedenáct jich bylo na začátku.
+= 18. What kind of books do people borrow most often? | cookery books; cookbooks; cook books; cookery; cooking books; cookery book; cookbook | Jaké knihy si lidé půjčují nejčastěji? | Not love or crime stories: “In fact it’s cookery books”. | Kuchařky, ne romány ani detektivky.
+= 19. What does Nora miss in the bus? | a coffee machine; coffee machine; the coffee machine; a coffee maker; coffee maker | Co Noře v autobuse chybí? | The only thing she misses “is a coffee machine”. | Kávovar.
+= 20. What is the e-mail address? ___@radio6.com | fenwick; fenwick@radio6.com | Jaká je e-mailová adresa? | “F, E, N, W, I, C, K”. | F, E, N, W, I, C, K.
+w borrow | take something and give it back later | What do people borrow most often? | půjčit si
+w miss | feel sad because you don’t have something | She misses a coffee machine. | postrádat
+w surname | your family name | His address is his surname. | příjmení
+ask: What would you put in a library on wheels?
+
+# hid-mat-test-4 | B1 | Maturita: exam practice | Our test, Part 4: four short recordings | Náš test, část 4: čtyři krátké nahrávky | Choose A, B, C or D.
+before: You will hear four short recordings. Choose one answer for each.
+Woman/f1: One. Hello, this is Mrs Harris. I bought a washing machine from you last week, and it was delivered this morning. It works perfectly, and the men were very kind. They even took the old one away. But there’s a box of tools in my bathroom, and it isn’t mine. I’m sure they’ll need it, so please tell them I’m at home until five.
+Grandma/f1: Two. So how’s the new school, Jack? Are the teachers strict?
+Jack/m1: Not really. I like most of them. I was afraid that I wouldn’t know anybody, but I’ve already got three friends in my class.
+Grandma/f1: Then why do you look so tired?
+Jack/m1: It’s just so far away. I have to get up at half past five. Everything else is great, even the lunches.
+Man/m1: Three. Shall we book a table at the Italian place on Saturday?
+Woman/f1: We were there last week. What about the theatre?
+Man/m1: There are no tickets left. I checked. We could stay in and watch something.
+Woman/f1: You’d be asleep by nine. But my cousin’s band is playing at the sports centre.
+Man/m1: The one with the loud drummer?
+Woman/f1: That one. I promised her that we’d come.
+Man/m1: All right, but I’m taking something for my ears.
+Organiser/m1: Four. This is a message for everybody who is running on Sunday. The start has been moved from ten to eight o’clock in the morning. Some of you have asked if it’s because of the traffic, or because of the concert in the square. It isn’t. It’s going to be thirty-four degrees in the afternoon, and we want you all to be home by then. The route stays the same.
+? 21. Why is Mrs Harris calling the shop? | to say that the workers forgot something | to order a washing machine | to complain about the workers | to ask how the machine works | Proč paní Harrisová volá do obchodu? | “There’s a box of tools in my bathroom, and it isn’t mine”. | Dělníci u ní nechali nářadí.
+? 22. What doesn’t Jack like about his new school? | the journey | the teachers | the other students | the food | Co se Jackovi na nové škole nelíbí? | “It’s just so far away”. | Je to moc daleko.
+? 23. Where will the man and the woman spend Saturday evening? | at a concert | at a restaurant | at a theatre | at home | Kde stráví muž a žena sobotní večer? | “My cousin’s band is playing”, and he agrees: “All right”. | Hraje kapela její sestřenice a on souhlasí.
+? 24. Why will the race start earlier? | because of the hot weather | because of the traffic | because of a concert | because of a new route | Proč závod začne dřív? | “It’s going to be thirty-four degrees”. | Odpoledne bude 34 stupňů.
+w deliver | bring something to somebody’s house | It was delivered this morning. | doručit
+w route | the way from one place to another | The route stays the same. | trasa
+w strict | making sure that people follow the rules | Are the teachers strict? | přísný
+ask: What time do you have to get up?
+
+# hid-mat-check-1 | B1 | Maturita: exam practice | First check, Part 1: choose a picture | První test, část 1: vyber obrázek | Choose the right picture.
+before: You will hear two short recordings. Choose one picture for each.
+Woman/f1: One. Can you stop at the shop on your way home?
+Man/m1: Sure. Do we need milk?
+Woman/f1: I got some this morning, and bread too. But I want to bake a cake, and there’s only one egg left.
+Man/m1: OK, a box of eggs. And apples for the cake?
+Woman/f1: No, Mum gave us a whole bag.
+Man/m1: Two. Is it true that you’ve got a dog?
+Girl/f1: I wish! Our flat’s too small for a dog.
+Man/m1: So you’ve got a cat.
+Girl/f1: My brother gets ill when there’s a cat in the room, and it’s the same with rabbits. In the end we got two fish. I call them Salt and Pepper.
+? 1. What is the man going to buy? | pic:1f95a an egg | pic:1f95b milk | pic:1f35e bread | pic:1f34e an apple | Co muž koupí? | “There’s only one egg left”. They have the milk, the bread and the apples. | Zbývá jen jedno vejce. Mléko, chleba i jablka mají.
+? 2. What pets has the girl got? | pic:1f41f a fish | pic:1f415 a dog | pic:1f408 a cat | pic:1f407 a rabbit | Jaká zvířata dívka má? | “In the end we got two fish”. | Nakonec si pořídili dvě rybičky.
+w pet | an animal that lives with you at home | What pets have you got? | domácí mazlíček
+ask: Have you got a pet?
+
+# hid-mat-check-2 | B1 | Maturita: exam practice | First check, Part 2: true or false | První test, část 2: pravda, nebo ne | Are the sentences true or false?
+before: You will hear two people talking about a holiday.
+Man/m1: How was Italy?
+Woman/f1: Lovely, but we never saw Rome.
+Man/m1: Why not?
+Woman/f1: The car broke down on the second day, so we stayed in a small village by the sea.
+Man/m1: What a pity.
+Woman/f1: Not at all. We swam, we ate and we slept. I haven’t had such a good time for years.
+? They spent the holiday in Rome. | False | True | Dovolenou strávili v Římě. | “We never saw Rome”. | Řím vůbec neviděli.
+? The woman enjoyed her holiday. | True | False | Žena si dovolenou užila. | “I haven’t had such a good time for years”. | Tak dobře se roky neměla.
+w break down | stop working (cars, machines) | The car broke down. | porouchat se
+ask: Where was your best holiday?
+
+# hid-mat-check-3 | B1 | Maturita: exam practice | First check, Part 3: short answers | První test, část 3: krátké odpovědi | Answer with three words at most.
+before: You will hear a message from a zoo. Write three words at most.
+Zoo/f1: Hello, this is a message from Green Park Zoo. We usually open at ten, but this Saturday we’re opening at nine.
+Zoo/f1: Children under six don’t pay. The lions are sleeping at the moment and the penguins have moved to a new place.
+Zoo/f1: But if you’d like to feed the giraffes, come to the café at two o’clock. Our guide will be waiting for you.
+= What time does the zoo open this Saturday? | 9; nine; at 9; at nine; 9:00; 9 o’clock; nine o’clock; at nine o’clock; at 9 o’clock; 9 am; 9 a.m. | V kolik se zoo otevírá tuto sobotu? | “This Saturday we’re opening at nine”. Ten is the usual time. | Tuto sobotu v devět, jinak v deset.
+= Which animals can visitors feed? | giraffes; the giraffes; giraffe; a giraffe | Která zvířata můžou návštěvníci krmit? | Come at two “if you’d like to feed the giraffes”. | Žirafy.
+w feed | give food to an animal or a baby | Feed the giraffes. | krmit
+ask: Do you like going to the zoo?
+
+# hid-mat-check-4 | B1 | Maturita: exam practice | First check, Part 4: short recordings | První test, část 4: krátké nahrávky | Choose A, B, C or D.
+before: You will hear two short recordings. Choose one answer for each.
+Emma/f1: One. Hi Paul, it’s Emma. I can’t find my glasses. They aren’t in the car, I’ve just looked, and I know I didn’t have them at school. I remember putting them on your kitchen table when we were cooking. Could you have a look, please?
+Man/m1: Two. Two tickets for the eight o’clock film, please.
+Woman/f1: I’m sorry, there are none left. There’s another film at half past nine.
+Man/m1: That’s too late for us. We’ll try again tomorrow. Can I buy the tickets now?
+? 1. Where does Emma think her glasses are? | at Paul’s house | in the car | at school | in her own kitchen | Kde si Emma myslí, že má brýle? | She put them “on your kitchen table”, and she is talking to Paul. | Nechala je u Paula na kuchyňském stole.
+? 2. What is the man going to do? | come back the next day | see a film at half past nine | go to another cinema | watch a film at home | Co muž udělá? | “We’ll try again tomorrow”. | Zkusí to zase zítra.
+w ticket | the paper you need to go in | Two tickets, please. | lístek
+ask: What was the last film you saw?

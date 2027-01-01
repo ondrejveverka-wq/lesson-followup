@@ -118,3 +118,13 @@ b2s-r7-jobs|6|Marek has nobody else to ask.|Marek se nemá koho zeptat.
 b2s-r7-jobs|7|Filip gets up at three.|Filip vstává ve tři.
 b2s-r7-jobs|8|Adela rang her mother three times.|Adela třikrát volala mámě.
 b2s-r7-jobs|9|Marek mended his own bike first.|Marek si nejdřív spravil vlastní kolo.
+mat-6-dice|0|She “used to teach maths”.|Učila matematiku.
+mat-6-dice|1|He was “one of those pupils”.|Byl to její žák.
+mat-6-dice|2|Only the first sixty did. Many others were presents.|Jen prvních šedesát. Hodně dalších dostala.
+mat-6-dice|3|“She makes a new one from wood”.|Vyrobí nový ze dřeva.
+mat-6-dice|4|Six hours would be £13, but “nobody pays more than £9”.|Vyšlo by to na 13 liber, ale nikdo neplatí víc než 9.
+mat-6-dice|5|“You don’t have to buy any food or drink”.|Jídlo ani pití si kupovat nemusíš.
+mat-6-dice|6|“You don’t pay anything for it”.|Nic se za to neplatí.
+mat-6-dice|7|It is for “people who come alone”.|Je pro lidi, kteří přijdou sami.
+mat-6-dice|8|Children are welcome “until 7 p.m.”|Děti tam můžou být do sedmi.
+mat-6-dice|9|It is closed “on the first Monday of every month”.|První pondělí v měsíci je zavřeno.
