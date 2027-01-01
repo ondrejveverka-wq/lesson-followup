@@ -1,0 +1,211 @@
+/* A big road (1 Jan 2027): practice/road-b1.html and the others. What is on it: window.WAY, written by tools/ways/build.js from tools/ways/<id>.txt. Extra exercises (Practise): practice/ways/<id>.json.
+   One practice = a plan of steps: repeat an older exercise, the card with the rule, the exercises, one more skill. The plan waits in lf-way while app.js leads from step to step (?way=b1&p=1.1&s=0), so the exercise pages know nothing about roads.
+   Where somebody is: dated marks in lf-done, so they follow an account: road-b1-go (started), road-b1-n1x4 (stage 1, practice 4 done), road-b1-at3x1 (starts here). They must not end in -start, -read, -p2, -p3 or -done: those belong to the topics (road.js).
+   Results: lf-res = { slug: [right, all, day] }, the newest of each exercise, written by app.js.
+   His rules: everything is always open, the road only suggests. Only exercises that help with the goal are counted. One road at a time needs no account, a second one does (free). Never an account for somebody signed in as a teacher. */
+(() => {
+  'use strict';
+  const W = window.WAY, app = document.getElementById('way'); if (!W || !app) return;
+  const esc = (s) => String(s).replace(/(^|[\s+(“„*])-(?=(ing|s|es|ies|ed|d|ly)\b)/g, '$1\u2011').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const get = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } };
+  const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* no storage */ } };
+  const key = (t) => { const d = new Date(t); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
+  const ago = (n) => key(Date.now() - n * 864e5), today = () => key(Date.now());
+  const I = { ok: 'M5 13l4.500 4.500L19 7.500', star: 'M12 4l2.400 5 5.600.700-4.100 3.800 1.100 5.500-5-2.800-5 2.800 1.100-5.500L4 9.700 9.600 9z', gram: 'M4 18L9 6l5 12M6 14h6M16 10v8M16 14a2.500 2.500 0 1 1 0 2', book: 'M12 6.500C10 5 7 4.500 3.500 4.500v13c3.500 0 6.500.500 8.500 2 2-1.500 5-2 8.500-2v-13c-3.500 0-6.500.500-8.500 2zM12 6.500v13', ear: 'M4 15v-2a8 8 0 0 1 16 0v2M4 15h4v5H5.500A1.500 1.500 0 0 1 4 18.500zM20 15h-4v5h2.500a1.500 1.500 0 0 0 1.500-1.500z', words: 'M7 4h12v13H7zM7 8H4v12h12v-3M10 9h6M10 12.500h4', pen: 'M5 19l1-4L16 5l3 3L9 18zM14 7l3 3', word: 'M4 9h7v7H4zM15 6h5v5h-5zM15 15h5v4h-5zM11 12h2M13 8.500v8.500M13 8.500h2M13 17h2', sent: 'M4 7h13l-3-3M20 17H7l3 3' };
+  const ic = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${I[d]}"/></svg>`, cz = (t) => (t ? `<span class="lfcz" lang="cs">${esc(t)}</span>` : ''), mk = (t) => esc(t).replace(/\*([^*]+)\*/g, '<mark>$1</mark>');
+  const pl = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`, lcf = (t) => t.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase());
+
+  /* ---------- the road ---------- */
+  const LIST = W.st.flatMap((s, i) => s.p.map((p, j) => ({ ...p, s: i, j, at: `${i + 1}.${j + 1}` }))), by = Object.fromEntries(LIST.map((p) => [p.at, p]));
+  const open = W.st.filter((s) => s.p.length).length, ALLP = LIST.length + W.st.filter((s) => !s.p.length).length * 9, last = W.st.length, round = W.kind === 'exam' ? 'Round' : 'Stage', roundC = W.kind === 'exam' ? 'kolo' : 'etapa';
+  const M = (m) => `road-${W.id}-${m}`, pm = (p) => M(`n${p.s + 1}x${p.j + 1}`);
+  const days = () => { const o = {}; (get('lf-done', []) || []).forEach((x) => { const [k, d] = String(x).split('|'); if (!(o[k] > d)) o[k] = d || ''; }); return o; };
+  const mark = (m) => { const d = get('lf-done', []) || []; if (d.some((x) => String(x).split('|')[0] === m)) return; d.push(m + '|' + today()); put('lf-done', d); if (window.lfSync) window.lfSync.changed(); };
+  const unmark = (re) => { put('lf-done', (get('lf-done', []) || []).filter((x) => !re.test(String(x).split('|')[0]))); };
+  let D = {}, RES = {}, X = null, SKILL = {}, more = false;
+  const isDone = (p) => pm(p) in D;
+  function state() {
+    D = days(); RES = get('lf-res', {}) || {};
+    const at = Object.keys(D).filter((k) => k.startsWith(M('at'))).sort((a, b) => (D[a] < D[b] ? -1 : 1)).pop(), from = at ? LIST.findIndex((p) => M(`at${p.s + 1}x${p.j + 1}`) === at) : 0;
+    const n = LIST.filter(isDone).length, next = LIST.slice(Math.max(0, from)).find((p) => !isDone(p)) || LIST.find((p) => !isDone(p)) || null;
+    const when = LIST.map((p) => D[pm(p)] || '').sort().pop() || '';
+    return { n, next, when, started: M('go') in D || n > 0, brk: !!(n && next && when && when < ago(13)), week: LIST.filter((p) => D[pm(p)] > ago(7)).length };
+  }
+  const stDone = (i) => W.st[i].p.length > 0 && LIST.filter((p) => p.s === i).every(isDone);
+  const dot = (t) => t + (/[.?!]$/.test(t) ? '' : '.');
+  /* you can do it only when the check went well: 80% or more (a check from another device has no result here, so it counts) */
+  const stGood = (i) => { const c = LIST.find((p) => p.s === i && p.k === 'check'), r = c && res(c.l); return stDone(i) && (!r || r[0] >= Math.ceil(r[1] * 0.8)); };
+  const title = (p) => (p.k === 'check' ? `Check of ${round.toLowerCase()} ${p.s + 1}` : p.n), titleC = (p) => (p.k === 'check' ? `Kontrola: ${roundC} ${p.s + 1}` : p.c);
+  const kind = (p) => (p.k === 'read' ? 'Reading' : p.k === 'listen' ? 'Listening' : p.k === 'check' ? `${p.q} new questions` : p.u ? p.u[0] : 'Grammar');
+  const res = (l) => { const a = l.map((k) => RES[k]).filter(Boolean); return a.length === l.length && a.length ? [a.reduce((x, r) => x + r[0], 0), a.reduce((x, r) => x + r[1], 0)] : null; };
+
+  /* ---------- a practice ---------- */
+  /* something from before: first a mistake that is due, then the weakest or oldest exercise of this road that was not done today */
+  function repeat(skip, n) {
+    const own = new Set([...LIST.filter((p) => p.k !== 'check').flatMap((p) => p.l.concat(p.us || [])), ...Object.keys(SKILL)]), ok = (k) => own.has(k) && !skip.includes(k);
+    const due = window.lfMistakes ? window.lfMistakes.due().filter(ok) : [], t = today();
+    const old = LIST.filter((p) => p.k !== 'check').flatMap((p) => p.l.concat(p.us || [])).filter((k) => D[k] && D[k] < t && ok(k) && !due.includes(k));
+    const part = (k) => (RES[k] ? RES[k][0] / RES[k][1] : 1); old.sort((a, b) => part(a) - part(b) || (D[a] < D[b] ? -1 : 1));
+    return due.concat(old).slice(0, n || 1);
+  }
+  function plan(p) {
+    if (p.k === 'check') return p.l.map((k) => ['k', k]);
+    return [...repeat(p.l.concat(p.us || [])).map((k) => ['r', k]), ['c'], ...p.l.map((k) => ['l', k]), ...(p.us || []).map((k) => ['u', k])];
+  }
+  const href = (p, s, i) => (s[i][0] === 'c' ? `road-${W.id}.html?p=${p}&s=${i}` : `e/${s[i][1]}.html?way=${W.id}&p=${p}&s=${i}`);
+  function go(at, steps) {
+    if (gate(at)) return;
+    const s = steps || plan(by[at]), all = get('lf-way', {}) || {};
+    mark(M('go')); all[W.id] = { p: at, s, on: today() }; put('lf-way', all);
+    const off = get('lf-road-off', {}) || {}; if (off[W.id]) { delete off[W.id]; put('lf-road-off', off); }
+    location.href = href(at, s, 0);
+  }
+  /* ---------- a second road at the same time ---------- */
+  const NAMES = { b1: 'B1', maturita: 'maturita', 'b2-first': 'B2 First' };
+  const others = () => { const off = get('lf-road-off', {}) || {}; return Object.keys(days()).map((k) => (k.match(/^road-(.+)-go$/) || [])[1]).filter((k) => k && k !== W.id && !off[k]); };
+  const canOffer = () => !!window.lfSync && !window.lfSync.signedIn() && (!window.lfWho || window.lfWho.suggestAccount());
+  function gate(at) {
+    const o = others(); if (!o.length || M('go') in days() || !canOffer()) return false;
+    const n = NAMES[o[0]] || o[0];
+    page(`<h1>Two roads at once</h1>${cz('Dvě cesty najednou')}<p class="lead">You are on the ${esc(n)} road already. To keep two roads at the same time you need an account. It is free and we want nothing for it.</p>${cz(`Už jsi na cestě ${n}. Na dvě cesty najednou potřebuješ účet. Je zdarma a nic za něj nechceme.`)}<div id="wacc"></div><div class="rowb"><button class="alt" data-go="swap:${at}">Leave the ${esc(n)} road and start this one</button><button class="link" data-go="today">Back</button></div><p class="small">Nothing is deleted. You can come back to it whenever you want.${cz('Nic se nesmaže. Můžeš se k ní kdykoli vrátit.')}</p>`);
+    window.lfSync.mount(document.getElementById('wacc'));
+    return true;
+  }
+
+  /* ---------- drawing ---------- */
+  const page = (h) => { app.className = 'cz-skip one'; app.innerHTML = `<div class="narrow">${h}</div>`; scrollTo(0, 0); };
+  const TABS = [['today', 'Today', 'Dnes'], ['practise', 'Practise', 'Procvičovat'], ['level', 'My level', 'Moje úroveň']];
+  const tabs = (on) => `<div class="tabs">${TABS.map((t) => `<a href="#${t[0]}"${t[0] === on ? ' aria-current="page"' : ''}>${t[1]}${cz(t[2])}</a>`).join('')}</div>`;
+  const STEP = { r: ['Repeat', 'Zopakuj'], c: ['Learn', 'Nauč se'], u: ['Use it', 'Použij to'], k: ['Check', 'Kontrola'] };
+  const planRows = (p) => {
+    if (p.k === 'check') return [['Check', `${p.q} new questions from the whole ${round.toLowerCase()}`, '8 min', `${p.q} nových otázek z celé části`]];
+    const r = repeat(p.l.concat(p.us || []));
+    return [...(r.length ? [['Repeat', 'Something from last time', '2 min', 'Něco z minula']] : []), [p.k === 'gram' ? 'Learn' : 'Do it', p.k === 'gram' ? 'The rule and ' + pl(p.l.length, 'exercise') : p.k === 'read' ? 'A short text with questions' : 'A short recording with questions', p.k === 'gram' ? '6 min' : '8 min', p.k === 'gram' ? `Pravidlo a cvičení (${p.l.length})` : p.k === 'read' ? 'Krátký text s otázkami' : 'Krátká nahrávka s otázkami'], ...(p.u ? [['Use it', p.u[0], '3 min', p.u[1]]] : [])];
+  };
+  const mins = (p) => planRows(p).reduce((a, r) => a + parseInt(r[2], 10), 0);
+  function map(i, S) {
+    const st = W.st[i], P = LIST.filter((p) => p.s === i), XS = [52, 158, 264, 298, 192, 86, 70, 167, 264], YS = [62, 210, 358], d = 'M26 62H308Q332 62 332 86V186Q332 210 308 210H42Q18 210 18 234V334Q18 358 42 358H264', dn = stDone(i), here = S.next && S.next.s === i;
+    const hd = `<div class="hd"><small>${round} ${i + 1} of ${last}${dn ? ' · done' : here && S.started ? ' · you are here' : ''}</small><h2>${esc(st.n)}</h2>${cz(st.c)}</div>`, can = `<p class="can"><b>${(dn && stGood(i)) ? 'Now you can' : `After this ${round.toLowerCase()} you can`}</b> ${esc(st.can)}.${cz((dn && stGood(i) ? 'Teď umíš ' : 'Potom umíš ') + st.canC + '.')}</p>`;
+    if (!P.length) return [`<section class="road">${hd}<p class="can"><b>Coming soon.</b> ${esc(st.soon[0])}. New words: ${esc(lcf(st.w))}.${cz('Připravujeme: ' + st.soon[1] + '.')}</p>${can}</section>`, () => {}];
+    return [`<section class="road">${hd}<div class="map" style="height:456px"><svg class="l" viewBox="0 0 350 456" aria-hidden="true"><path d="${d}" class="a"/><path d="${d}" class="b"/><path id="gone" d="${d}" class="c"/></svg>${P.map((p, j) => { const x = XS[j], y = YS[j / 3 | 0], now = S.next && S.next.at === p.at, c = isDone(p) ? 'done' : now ? 'now' : 'lock', say = `Practice ${j + 1}: ${title(p)}${c === 'done' ? ', done' : now ? ', next' : ''}`; return p.k === 'check' ? `<button class="chk ${c}" style="left:${x}px;top:${y}px" data-go="p:${p.at}" aria-label="${esc(say)}">${ic('star')}</button><div class="lb" style="left:${x}px;top:${y + 32}px"><b>Check</b></div>` : `<button class="pt ${c}" style="left:${x}px;top:${y}px" data-go="p:${p.at}" aria-label="${esc(say)}">${c === 'done' ? ic('ok') : `<b>${j + 1}</b>`}</button><div class="lb ${c}" style="left:${x}px;top:${y + (now ? 37 : 32)}px">${esc(short(p))}<small>${esc(p.k === 'gram' ? kind(p) : '')}</small></div>`; }).join('')}</div>${can}</section>`, () => {
+      const g = document.getElementById('gone'), T = g.getTotalLength(); let c = P.findIndex((p) => !isDone(p)), far = c < 0 ? T : 0; if (c > 0) for (let l = 0; l < T; l += 3) { const q = g.getPointAtLength(l); if (Math.abs(q.y - YS[c / 3 | 0]) < 2 && Math.abs(q.x - XS[c]) < 3) { far = l; break; } }
+      g.style.strokeDasharray = far + ' 9999'; if (!far) g.style.display = 'none'; }];
+  }
+  /* under a point there is room for two short lines */
+  const short = (p) => (p.k === 'read' ? 'Reading' : p.k === 'listen' ? 'Listening' : p.sh || p.n);
+  const row = (p, S) => { const dn = isDone(p), nx = S.next && S.next.at === p.at; return `<li class="${dn ? 'ok' : nx ? 'nx' : ''}"><button data-go="p:${p.at}"><i>${dn ? ic('ok') : p.k === 'check' ? ic('star') : p.j + 1}</i><span>${esc(title(p))}${cz(titleC(p))}<small>${esc(kind(p))}</small></span>${nx ? '<em>Next</em>' : ''}</button></li>`; };
+  const coming = (S) => `<details class="all2"><summary>See everything that’s coming</summary>${cz('Podívej se na všechno, co tě čeká')}${W.st.map((s, i) => { const P = LIST.filter((p) => p.s === i), dn = stDone(i), here = S.next && S.next.s === i, k = P.filter(isDone).length; return `<details class="stg ${dn ? 'done' : here ? 'now' : ''}"${here ? ' open' : ''}><summary><b>${dn ? ic('ok') : i + 1}</b><span>${esc(s.n)}${cz(s.c)}<small>${dn ? 'Done' : P.length ? `${k} of ${P.length} done` : 'Coming soon'}</small></span></summary><p class="cn">${(dn && stGood(i)) ? 'Now you can' : `After this ${round.toLowerCase()} you can`} ${esc(s.can)}.</p>${P.length ? `<ul>${P.map((p) => row(p, S)).join('')}</ul>` : `<p class="cn">${esc(s.soon[0])}. New words: ${esc(lcf(s.w))}.</p>`}</details>`; }).join('')}</details>`;
+
+  let v = -1;
+  const extraDone = () => (X ? X.skills.reduce((a, s) => a + s[3].filter((e) => e[0] in D).length, 0) : Object.keys(D).filter((k) => SKILL[k]).length);
+  function drawToday() {
+    const S = state(), p = S.next; if (v < 0) v = p ? p.s : open - 1;
+    let card;
+    if (S.brk) card = `<p class="k">Welcome back</p><h2>Start with 5 easy minutes</h2>${cz('Vítej zpátky. Začni pěti lehkými minutami.')}<p>Nothing is lost. You are still in ${round.toLowerCase()} ${p.s + 1}, practice ${p.j + 1}.</p><button class="go" data-go="warm">Start${cz('Začít')}</button><button class="link wl" data-go="go:${p.at}">Go to the next practice</button>`;
+    else if (!p) card = `<p class="k">${open < last ? 'You are ahead of us' : 'You have finished the road'}</p><h2>${open < last ? `${round} ${open + 1} is being written` : 'Everything is done'}</h2>${cz(open < last ? 'Další část právě píšeme.' : 'Všechno máš hotové.')}<p>Until then, practise what you need most.</p><a class="go" href="#practise">Practise</a>`;
+    else card = `<p class="k">${S.n ? 'Your next practice' : 'Your first practice'} · about ${mins(p)} minutes</p><h2>${esc(title(p))}</h2>${cz(titleC(p))}<ul class="plan">${planRows(p).map((x) => `<li><b>${x[0]}</b><span>${esc(x[1])}${cz(x[3])}</span><small>${x[2]}</small></li>`).join('')}</ul><button class="go" data-go="go:${p.at}">Start${cz('Začít')}</button><a class="link wl" href="#practise">Do something else today${cz('Dnes něco jiného')}</a>`;
+    const ex = extraDone(), [m, after] = map(v, S), w7 = exWeek();
+    app.className = 'cz-skip';
+    app.innerHTML = tabs('today') + `<div class="side"><h1>Your <em>${esc(W.lv)}</em> road</h1>${S.started ? '' : `<p class="lead">${esc(W.lead[0])}</p>${cz(W.lead[1])}`}<section class="next">${card}</section>
+<div class="cnt"><div><b>${S.n}</b>${S.n === 1 ? 'practice' : 'practices'} done${cz('hotová procvičování')}<small>${ALLP - S.n} to go</small></div><a href="#practise"><b>${ex}</b>extra ${ex === 1 ? 'exercise' : 'exercises'} done${cz('hotová cvičení navíc')}<small>${W.extra - ex} more to choose from</small></a></div><p class="sm">${S.week || w7 ? `This week: ${pl(S.week, 'practice')} and ${pl(w7, 'extra exercise')}. ` : ''}Only exercises that help you ${W.kind === 'exam' ? 'with this exam' : 'reach ' + esc(W.lv)} count here. You don’t need to do them all.${cz('Počítají se jen cvičení, která ti s cílem pomůžou. Nemusíš udělat všechna.')}</p>
+<section class="card whole"><h2 class="wh">The whole way to ${esc(W.lv)}</h2>${cz('Celá cesta')}<div class="way">${W.st.map((x, i) => { const c = stDone(i) ? 'done' : p && p.s === i ? 'now' : ''; return `<button class="${c}${i === v ? ' see' : ''}" data-v="${i}" aria-label="${round} ${i + 1}: ${esc(x.n)}${c === 'done' ? ', done' : c ? ', you are here' : ''}">${c === 'done' ? ic('ok') : i + 1}</button>`; }).join('')}</div><p class="sm">${S.n ? `${S.n} of ${ALLP} short practices done. ${ALLP - S.n} to go, about ${Math.max(1, Math.round((ALLP - S.n) / 6))} hours.` : `${ALLP} short practices, about ${Math.round(ALLP / 6)} hours. With three a week it takes about ${Math.round(ALLP / 13)} months.`}${cz(S.n ? `Hotovo ${S.n} z ${ALLP} krátkých procvičování.` : `${ALLP} krátkých procvičování, asi ${Math.round(ALLP / 6)} hodin. Při třech týdně asi ${Math.round(ALLP / 13)} měsíců.`)}</p>${coming(S)}</section></div>
+<div class="main2">${m}<p class="small">The road only suggests. Everything is always open.${cz('Cesta jen radí. Všechno je pořád otevřené.')}</p></div>`;
+    after();
+  }
+  const exWeek = () => Object.keys(SKILL).filter((k) => D[k] > ago(7)).length;
+
+  /* ---------- Practise ---------- */
+  const load = () => (X ? Promise.resolve(X) : fetch(`ways/${W.id}.json`).then((r) => { if (!r.ok) throw 0; return r.json(); }).then((j) => { X = j; j.skills.forEach((s) => s[3].forEach((e) => { SKILL[e[0]] = s[0]; })); return j; }));
+  const DIFF = [['A story', 'Příběh', 'book', 'Reading', /^story-/], ['A listening', 'Poslech', 'ear', 'Listening', /./], ['Common mistakes', 'Časté chyby', 'gram', 'Grammar', /^mistake-/], ['Word Drill', 'Slovíčka', 'words', 'New words', /^drill-/]];
+  const pick = (id) => { const d = /^d(\d)$/.exec(id); if (d) { const x = DIFF[d[1]], s = X.skills.find((y) => y[0] === x[3]); return [x[0], x[1], x[2], s ? s[3].filter((e) => x[4].test(e[0])) : []]; } const g = /^g(\d+)$/.exec(id); if (g) return [`Grammar for ${round.toLowerCase()} ${g[1]}`, 'Gramatika k této části', 'gram', X.skills.find((y) => y[0] === 'Grammar')[3].filter((e) => e[2] === +g[1])]; return X.skills[+id]; };
+  const parts = () => { const o = {}, add = (n, k) => { const r = RES[k]; if (r && r[2] > ago(28)) { o[n] = o[n] || [0, 0, 0]; o[n][0] += r[0]; o[n][1] += r[1]; o[n][2]++; } }; Object.keys(W.sk).forEach((k) => add(W.sk[k], k)); Object.keys(SKILL).forEach((k) => add(SKILL[k], k)); return o; };
+  const pc = (r) => Math.round(r[0] / r[1] * 100);
+  const wait = (on) => { app.className = 'cz-skip one'; app.innerHTML = tabs(on) + `<div class="narrow"><p class="lead">Loading…</p></div>`; return load().then(() => true, () => { app.querySelector('.narrow').innerHTML = `<p class="lead">It did not load. Check your internet and try again.</p>${cz('Nenačetlo se to. Zkontroluj internet a zkus to znovu.')}<button class="alt" data-go="again">Try again</button>`; return false; }); };
+  async function drawPractise() {
+    if (!X && !(await wait('practise')) || location.hash !== '#practise') return;
+    const S = state(), P = parts(), seen = X.skills.filter((s) => P[s[0]] && P[s[0]][2] > 1), low = seen.length > 1 ? seen.reduce((a, b) => (pc(P[a[0]]) <= pc(P[b[0]]) ? a : b)) : null, ex = extraDone();
+    app.className = 'cz-skip one';
+    app.innerHTML = tabs('practise') + `<div class="narrow"><h1>Practise</h1><p class="lead">${W.extra} extra exercises from our site that help you ${W.kind === 'exam' ? 'with this exam' : 'reach ' + esc(W.lv)}, different from the ones in Today. You don’t need to do them all.</p>${cz('Cvičení navíc, která ti s cílem pomůžou, jiná než v záložce Dnes. Nemusíš udělat všechna.')}<p class="tot"><b>${ex} done</b>, ${W.extra - ex} more to choose from</p><span class="meter"><b style="width:${ex / W.extra * 100}%"></b></span><p class="sm">${exWeek()} this week. Exercises you did before you started the road count too.${cz('Počítá se i to, co máš hotové z dřívějška.')}</p>
+${W.kind === 'level' ? `<h2 class="wh">Something different</h2>${cz('Něco jiného')}<div class="df">${DIFF.map((x, i) => [x, pick('d' + i)[3], i]).filter((x) => x[1].length).map(([x, l, i]) => `<a href="#list-d${i}">${ic(x[2])}<span><b>${x[0]}</b>${cz(x[1])}<small>${l.filter((e) => e[0] in D).length} of ${l.length} done</small></span></a>`).join('')}</div>` : ''}${low ? `<section class="next"><p class="k">Most to gain</p><h2>${esc(low[0])}</h2>${cz('Tady získáš nejvíc: ' + low[1].toLowerCase())}<p>${pc(P[low[0]])}% right in the last four weeks. Ten minutes here help you most.</p><a class="go" href="#list-${X.skills.indexOf(low)}">Practise it</a></section>` : ''}
+<h2 class="wh">One skill at a time</h2>${cz('Jedna dovednost')}${X.skills.map((s, i) => { const r = P[s[0]]; return `<a class="sk ${s === low ? 'low' : ''}" href="#list-${i}">${ic(s[2])}<div><h3>${esc(s[0])}</h3>${cz(s[1])}<small class="dn">${s[3].filter((e) => e[0] in D).length} of ${s[3].length} done</small>${r ? `<small>${pc(r)}% right</small><span class="meter"><b style="width:${pc(r)}%"></b></span>` : ''}</div></a>`; }).join('')}<p class="small">Extra exercises count in your results, but your place on the road stays the same. The results are from the last four weeks.${cz('Cvičení navíc se počítají do výsledků, ale na cestě zůstáváš na stejném místě.')}</p></div>`;
+  }
+  async function drawList(id) {
+    if (!X && !(await wait('practise')) || location.hash !== '#list-' + id) return;
+    const S = state(), L = pick(id); if (!L) { location.hash = '#practise'; return; }
+    const now = S.next ? S.next.s + 1 : 0, dn = L[3].filter((e) => e[0] in D), nw = L[3].filter((e) => !(e[0] in D)).sort((a, b) => (b[2] === now) - (a[2] === now)), cut = !more && nw.length > 10;
+    const r1 = (e) => { const d = e[0] in D, r = RES[e[0]]; return `<a class="${d ? 'ok' : ''}" href="e/${e[0]}.html?from=${W.id}"><i>${d ? ic('ok') : ''}</i><span>${esc(e[1])}${cz(e[3])}${r ? `<small>Last result: ${r[0]} of ${r[1]}</small>` : ''}</span><em>${d ? 'Again' : 'Start'}</em></a>`; };
+    app.className = 'cz-skip one';
+    app.innerHTML = tabs('practise') + `<div class="narrow"><a class="link" href="#practise">← Practise</a><h1>${esc(L[0])}</h1>${cz(L[1])}<p class="tot"><b>${dn.length} done</b>, ${nw.length} more to choose from</p>${nw.length ? `<a class="go" href="e/${nw[0][0]}.html?from=${W.id}">Give me a new one${cz('Dej mi nové')}</a><h2 class="wh">New</h2><section class="card xl">${(cut ? nw.slice(0, 8) : nw).map(r1).join('')}</section>${cut ? `<button class="link" data-go="more">Show all ${nw.length}</button>` : ''}` : `<p>You have done them all. Choose one to do again.</p>${cz('Všechno máš hotové. Něco si můžeš zopakovat.')}`}${dn.length ? `<h2 class="wh">Done</h2><section class="card xl">${dn.map(r1).join('')}</section>` : ''}</div>`;
+  }
+
+  /* ---------- My level ---------- */
+  async function drawLevel() {
+    if (!X) await wait('level'); if (location.hash !== '#level') return;
+    const S = state(), P = parts(), names = Object.keys(P), dn = W.st.filter((_, i) => stGood(i)), ch = LIST.filter((p) => p.k === 'check' && isDone(p));
+    app.className = 'cz-skip one';
+    app.innerHTML = tabs('level') + `<div class="narrow"><h1>My level</h1>${cz('Moje úroveň')}<section class="card"><h2 class="wh">Am I at ${esc(W.lv)} now?</h2>${cz('Jsem už na této úrovni?')}<p>The level test on this site tells you. Do it whenever you want to know, and again later to see the change.</p>${cz('Řekne ti to rozřazovací test na tomto webu. Udělej si ho, kdykoli tě to zajímá.')}<a class="alt" href="level.html">Open the level test</a></section>
+<section class="card"><h2 class="wh">What I can do now</h2>${cz('Co už umím')}${dn.length ? dn.map((x) => `<p class="cando">${ic('ok')}<span>I can ${esc(mine(x.can))}.${cz('Umím ' + x.canC + '.')}</span></p>`).join('') : `<p>This list grows with every ${round.toLowerCase()} you finish.</p>${cz('Seznam roste s každou dokončenou částí.')}`}</section>
+<section class="card"><h2 class="wh">My results</h2>${cz('Moje výsledky')}${names.length ? names.map((n) => `<div class="it"><div><b>${esc(n)}</b><small>${pc(P[n])}% right, ${pl(P[n][2], 'exercise')}</small><span class="meter"><b style="width:${pc(P[n])}%"></b></span></div></div>`).join('') : `<p>Your results will be here after the first practice.</p>${cz('Výsledky tu budou po prvním procvičování.')}`}${ch.map((p) => { const r = res(p.l); return `<div class="it"><div><b>${title(p)}</b><small>${r ? `${r[0]} of ${r[1]} right` : 'done'}</small></div><button class="alt" data-go="go:${p.at}">Again</button></div>`; }).join('')}${names.length ? `<p class="small">From the last four weeks. Only you see this.${cz('Za poslední čtyři týdny. Vidíš to jen ty.')}</p>` : ''}</section>
+${S.started ? `<p class="small"><button class="link" data-go="leave">Leave this road</button></p>` : ''}</div>`;
+  }
+  const mine = (t) => t.replace(/\byour\b/g, 'my').replace(/\byou (feel|need|can)\b/g, 'I $1');
+
+  /* ---------- the card with the rule, and the end of a practice ---------- */
+  const seg = (s, i) => `<div class="seg" role="img" aria-label="Step ${i + 1} of ${s.length}">${s.map((_, j) => `<i class="${j < i ? 'on' : j === i ? 'now' : ''}"></i>`).join('')}</div>`;
+  function drawCard(at, i) {
+    const p = by[at], pl0 = (get('lf-way', {}) || {})[W.id], s = pl0 && pl0.p === at ? pl0.s : plan(p); if (!pl0 || pl0.p !== at) { const all = get('lf-way', {}) || {}; all[W.id] = { p: at, s, on: today() }; put('lf-way', all); i = s.findIndex((x) => x[0] === 'c'); }
+    if (i < 0 || !s[i] || s[i][0] !== 'c') i = s.findIndex((x) => x[0] === 'c');
+    if (i < 0) { location.replace(`road-${W.id}.html`); return; }
+    page(`${seg(s, i)}<section class="card learn"><p class="k">${p.k === 'gram' ? 'Learn' : p.k === 'read' ? 'Before you read' : 'Before you listen'}</p><h1>${esc(p.n)}</h1>${cz(p.c)}<ul class="rules">${p.r.map((r) => `<li>${mk(r[0])}${cz(r[1].replace(/\*/g, ''))}</li>`).join('')}</ul>${p.x.length ? `<div class="exs">${p.x.map((r) => `<p>${mk(r[0])}${cz(r[1])}</p>`).join('')}</div>` : ''}${p.t ? `<a class="rd" href="${p.t}" target="_blank" rel="noopener">${ic('book')}<span>Read the whole explanation${cz('Přečti si celé vysvětlení')}</span></a>` : ''}<div class="rowb"><a class="go" href="${href(at, s, i + 1)}">${p.k === 'gram' ? 'Try it' : p.k === 'read' ? 'Read it' : 'Listen'}${cz(p.k === 'gram' ? 'Vyzkoušet' : p.k === 'read' ? 'Číst' : 'Poslouchat')}</a></div></section><a class="link" href="road-${W.id}.html">Stop for now${cz('Pro teď končím')}</a>`);
+  }
+  function drawEnd(at) {
+    const S = state(), p = by[at], pl0 = (get('lf-way', {}) || {})[W.id], s = (pl0 && pl0.p === at && pl0.s) || [], did = s.filter((x) => x[1]), wrong = did.reduce((a, x) => a + (RES[x[1]] ? RES[x[1]][1] - RES[x[1]][0] : 0), 0), nx = S.next;
+    const warm = at === 'w', check = p && p.k === 'check', r = check && res(p.l), good = r && r[0] >= Math.ceil(r[1] * 0.8), over = check && stDone(p.s);
+    const list = `<ul class="done3">${did.map((x) => { const q = RES[x[1]], lb = x[0] === 'l' ? (p.k === 'gram' ? 'Learn' : kind(p)) : x[0] === 'u' ? p.u[0] : STEP[x[0]][0]; return `<li>${ic('ok')}<span><b>${esc(lb)}:</b> ${esc((W.x[x[1]] || name(x[1])).replace(/^Check: /, ''))}${q ? `<small>${q[0]} of ${q[1]} right</small>` : ''}</span></li>`; }).join('')}</ul>`;
+    page(`<section class="card"><p class="k">${warm ? '5 easy minutes' : 'Practice finished'}</p><h1>${check && r ? `${r[0]} of ${r[1]} right` : warm ? 'You are back' : 'Done for today'}</h1>${cz(check && r ? '' : warm ? 'Jsi zpátky.' : 'Pro dnešek hotovo.')}${check ? `<p>${good !== false ? `${round} ${p.s + 1} is done. Now you can ${esc(W.st[p.s].can)}.` : 'You can go on. Or repeat the practices you found hard, and take the check again.'}</p>${cz(good !== false ? `Hotovo. Teď umíš ${W.st[p.s].canC}.` : 'Můžeš jít dál. Nebo si zopakuj, co ti nešlo, a zkus kontrolu znovu.')}${over ? '' : `<p>Some practices of this ${round.toLowerCase()} are still open.</p>`}` : ''}${list}${check ? '' : `<p>${wrong ? `${wrong} ${wrong === 1 ? 'answer was' : 'answers were'} wrong. You will practise ${wrong === 1 ? 'it' : 'them'} again in a few days.` : 'Everything was right.'}</p>${cz(wrong ? 'Co bylo špatně, se ti za pár dní vrátí.' : 'Všechno bylo správně.')}`}${nx ? `<p class="nxt"><b>Next time:</b> ${esc(dot(title(nx)))}${cz('Příště: ' + dot(titleC(nx)))}</p>` : ''}<div id="keep"></div><div class="rowb"><a class="go" href="road-${W.id}.html">Back to my road${cz('Zpět na cestu')}</a>${nx ? `<button class="alt" data-go="go:${nx.at}">${warm ? 'Go to the next practice' : 'One more practice'}${cz(warm ? 'Na další procvičování' : 'Ještě jedno procvičování')}</button>` : ''}${check && !good ? `<button class="link" data-go="go:${at}">Take the check again</button>` : ''}<a class="link" href="road-${W.id}.html#practise">Do something else${cz('Něco jiného')}</a></div></section>`);
+    keep();
+  }
+  const name = (k) => { if (X) for (const s of X.skills) { const e = s[3].find((y) => y[0] === k); if (e) return e[1]; } return 'an older exercise'; };
+  /* "Keep your results": once after a practice, never for a teacher or somebody with an account, and quiet for two weeks after a no */
+  function keep() {
+    const host = document.getElementById('keep'); if (!host) return;
+    const on = () => { if (!canOffer() || Date.now() - (+get('lf-way-keep', 0)) < 14 * 864e5) return; host.className = 'keep'; host.innerHTML = `<b>Keep your road</b>${cz('Nepřijď o svou cestu')}<p>Now it is only in this browser. A free account keeps it on every device. We want nothing for it.</p>${cz('Teď je jen v tomto prohlížeči. S účtem ji najdeš na každém zařízení. Je zdarma a nic za něj nechceme.')}<div id="wacc"></div><button class="link" data-go="nokeep">Not now</button>`; window.lfSync.mount(document.getElementById('wacc')); };
+    if (window.lfSync) on(); else document.addEventListener('lfsync-ready', on, { once: true });
+  }
+
+  /* ---------- one practice, before it starts ---------- */
+  const dlg = document.createElement('dialog'); dlg.className = 'waydlg'; app.after(dlg);
+  function peek(at) {
+    const p = by[at], dn = isDone(p), r = p.k === 'check' && res(p.l); D = days();
+    dlg.innerHTML = `<p class="k">${round} ${p.s + 1} · practice ${p.j + 1}</p><h3>${esc(title(p))}</h3>${cz(titleC(p))}<ul class="done3">${planRows(p).map((x) => `<li><span><b>${x[0]}:</b> ${esc(x[1])}${cz(x[3])}</span><small>${x[2]}</small></li>`).join('')}</ul>${r ? `<p>Last result: ${r[0]} of ${r[1]}</p>` : ''}${p.t ? `<a class="rd" href="${p.t}">${ic('book')}<span>Read the explanation${cz('Přečti si vysvětlení')}</span></a>` : ''}<div class="rowb"><button class="go" data-go="go:${at}">${dn ? 'Do it again' : 'Start'}</button><button class="link" data-go="close">Close</button></div>`;
+    dlg.showModal();
+  }
+  function leave() {
+    dlg.innerHTML = `<h3>Leave this road?</h3>${cz('Odejít z této cesty?')}<p>It will not ask you to go on any more. Nothing is deleted, and you can come back whenever you want.</p>${cz('Nic se nesmaže a můžeš se kdykoli vrátit.')}<div class="rowb"><button class="alt" data-go="left">Leave it</button><button class="link" data-go="close">Stay</button></div>`; dlg.showModal();
+  }
+
+  const act = {
+    go: (a) => load().catch(() => {}).then(() => { state(); go(a); }), p: peek, close: () => {}, today: () => route(), again: () => route(),
+    more: () => { more = true; route(); more = false; },
+    warm: () => load().catch(() => {}).then(() => { state(); const r = repeat([], 2); if (r.length) go('w', r.map((k) => ['r', k])); else act.go(state().next.at); }),
+    nokeep: () => { put('lf-way-keep', Date.now()); const k = document.getElementById('keep'); k.className = ''; k.innerHTML = ''; },
+    swap: (a) => { const o = get('lf-road-off', {}) || {}; others().forEach((k) => { o[k] = 1; }); put('lf-road-off', o); act.go(a); },
+    leave, left: () => { const o = get('lf-road-off', {}) || {}; o[W.id] = 1; put('lf-road-off', o); location.href = 'index.html'; },
+  };
+  document.addEventListener('click', (e) => {
+    if (e.target === dlg) return dlg.close();
+    const b = e.target.closest('#way [data-go],#way [data-v],.waydlg [data-go]'); if (!b) return;
+    if (b.dataset.v) { v = +b.dataset.v; drawToday(); const r = app.querySelector('.road'); if (r.getBoundingClientRect().top > innerHeight * 0.6) r.scrollIntoView({ block: 'start' }); return; }
+    if (dlg.open) dlg.close();
+    const [k, a] = b.dataset.go.split(':'); act[k](a);
+  });
+  function route() {
+    const q = new URLSearchParams(location.search), p = q.get('p'), h = location.hash.slice(1);
+    if (!h && p && (by[p] || p === 'w')) { if (q.get('end')) return load().catch(() => {}).then(() => drawEnd(p)); if (by[p] && q.has('s')) return drawCard(p, +q.get('s')); }
+    if (h === 'practise') return drawPractise(); if (h === 'level') return drawLevel(); if (/^list-/.test(h)) return drawList(h.slice(5));
+    drawToday(); if (!X) load().then(() => { if (!location.hash || location.hash === '#today') drawToday(); }).catch(() => {});
+  }
+  addEventListener('hashchange', () => { if (dlg.open) dlg.close(); route(); scrollTo(0, 0); });
+  addEventListener('pageshow', (e) => { if (e.persisted) route(); }); /* the phone's Back button brings the old page: count again */
+  route();
+})();
