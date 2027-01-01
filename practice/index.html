@@ -41,7 +41,7 @@
 #sec-ls .dl-card{flex:0 1 220px}
 .ex.t-lessoncard{border-left:6px solid var(--c,#1F5FD6)}
 </style>
-<link rel="stylesheet" href="../assets/modern-base.css?v=2a02a62f"><link rel="stylesheet" href="../assets/modern.css?v=85c7d4c5"><link rel="stylesheet" href="../assets/zones.css?v=b9c1d688"><script>/* the Exercises page: see "html.exview" in assets/plain.css */(function(){var t=document.title;function v(){var x=/^#(browse|lessons|drill)$/.test(location.hash);document.documentElement.classList.toggle('exview',x);document.title=x?'Exercises · Lesson Follow Up':t}v();addEventListener('hashchange',v)})();</script><script src="../assets/theme.js?v=60e5d012"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=115a33cb"><script src="brand.js?v=2b9acae0"></script><script src="../assets/footer.js?v=27566a48" defer></script><link rel="stylesheet" href="../assets/plain.css?v=860702c4"><link rel="stylesheet" href="story.css?v=2652dd06">
+<link rel="stylesheet" href="../assets/modern-base.css?v=2a02a62f"><link rel="stylesheet" href="../assets/modern.css?v=85c7d4c5"><link rel="stylesheet" href="../assets/zones.css?v=b9c1d688"><script>/* the Exercises page: see "html.exview" in assets/plain.css */(function(){var t=document.title;function v(){var x=/^#(browse|lessons|drill)$/.test(location.hash);document.documentElement.classList.toggle('exview',x);document.title=x?'Exercises · Lesson Follow Up':t}v();addEventListener('hashchange',v)})();</script><script src="../assets/theme.js?v=60e5d012"></script><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gelasio:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css?v=115a33cb"><script src="brand.js?v=14ec2101"></script><script src="../assets/footer.js?v=27566a48" defer></script><link rel="stylesheet" href="../assets/plain.css?v=08b54c45"><link rel="stylesheet" href="story.css?v=2652dd06">
 </head>
 <body data-sec="practice">
 <script>window.lfIntro&&lfIntro();</script>
@@ -66,6 +66,7 @@ var teacher=t&&t.token,learner=l&&l.token;if(!teacher&&!learner)return;
 if(sub)sub.textContent='After 1,600+ hours of teaching, I built my own site: short English games from my lessons. Free.';
 if(learner&&!teacher){s.remove();return;}
 var a=s.firstChild;a.href='../teacher.html';a.querySelector('.ts-t').innerHTML='<b>Your students.</b> See who did the homework and send a new one.';a.querySelector('u').textContent='My students \u203A';}catch(e){}})();</script>
+      <div class="hprow"><a class="hp ic ic-flip" href="review.html#words" title="Words you saved from stories, shown again at the right time">My words</a><a class="hp ic ic-bean" href="drill.html" title="Short rounds that drill words until they stick">Word Drill</a><a class="hp ic ic-restart" href="review.html#mistakes" title="Practise again the exercises where you made mistakes">Review mistakes</a></div>
       <p class="pllink"><a href="playlist.html">Playlist for one goal</a><a href="join.html">Join a class game</a><a href="create.html?kind=activity">Create an activity</a><a href="create.html?kind=lesson">Create a lesson</a></p>
     </div>
     <div class="bh-demowrap">
@@ -175,8 +176,7 @@ drLoad=Promise.all(f.map(function(u){return new Promise(function(ok,no){var s=do
 function show(w){var l=w==="lessons",d=w==="drill";ex.hidden=l||d;ls.hidden=!l;dr.hidden=!d;te.setAttribute("aria-selected",!l&&!d);tl.setAttribute("aria-selected",l);td.setAttribute("aria-selected",d);
 if(d&&!drMounted){var h=document.getElementById("dlhost");h.textContent="Loading the words…";loadDrill().then(function(){if(drMounted)return;drMounted=true;h.textContent="";window.lfDrill.mount(h,{})}).catch(function(){h.textContent="The Word Drill could not load. Reload the page."})}
 try{history.replaceState(null,"",l?"#lessons":d?"#drill":document.documentElement.classList.contains("exview")?"#browse":location.pathname+location.search)}catch(e){}}
-["pointerenter","focus","touchstart"].forEach(function(ev){td.addEventListener(ev,function(){loadDrill()},{once:true,passive:true})});
-if("requestIdleCallback"in window)requestIdleCallback(function(){loadDrill()},{timeout:6000});
+["pointerenter","focus","touchstart"].forEach(function(ev){td.addEventListener(ev,function(){loadDrill()},{once:true,passive:true})}); /* the Word Drill words and their Czech load only when someone heads for the tab: about 400 KB less on every visit (1 Jan 2027) */
 td.onclick=function(){show("drill")};te.onclick=function(){show("exercises")};document.querySelectorAll('a[href="#browse"]').forEach(function(b){b.addEventListener("click",function(){show("exercises")})});tl.onclick=function(){show("lessons")};
 function fromHash(){if(location.hash==="#lessons")show("lessons");else if(location.hash==="#drill")show("drill");else if(location.hash==="#browse")show("exercises")}
 if(location.hash==="#lessons"||location.hash==="#drill")fromHash();addEventListener("hashchange",function(){if(/^#(browse|lessons|drill)$/.test(location.hash)){fromHash();window.scrollTo(0,0)}});})();});</script>

@@ -33,7 +33,7 @@ html:not(#z):not(#z) body main .art-s h2{font:700 clamp(23px,3.6vw,29px)/1.2 Gel
 .art-next li{margin:0}
 html:not(#z):not(#z) body .art-next a{display:block;color:inherit!important;text-decoration:none!important}
 .art-next .pic{display:block;border-radius:16px;overflow:hidden;aspect-ratio:5/3}.art-next svg{display:block;width:100%;height:100%}
-.art-next b{display:block;font:700 18px/1.25 Gelasio,Georgia,serif;margin-top:10px}.art-next small{font-size:14px;opacity:.75}
+.art-next b{display:block;font:700 18px/1.25 Gelasio,Georgia,serif;margin-top:10px}.art-next small{font-size:14px;opacity:.9}
 /* cards stay light in dark mode, so the Czech line in them stays dark; the navy bubble is the other way round */
 html:not(#z):not(#z) body :is(.art-t,.art-x,.art-talk .a) .lfcz{color:#6B4A1E!important;-webkit-text-fill-color:#6B4A1E;font-weight:500}
 html:not(#z):not(#z) body .art-talk .b .lfcz{color:#F5D98A!important;-webkit-text-fill-color:#F5D98A}
