@@ -19,7 +19,7 @@
     if (document.querySelector('.ecb-mode')) return;
     var b = document.createElement('button'); b.type = 'button'; b.className = 'ecb-mode';
     var paint = function () { var n = H.classList.contains('ecb-night'); b.textContent = ''; b.classList.toggle('to-light', n); b.classList.toggle('to-dark', !n); b.title = n ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', n ? 'Switch to light mode' : 'Switch to dark mode'); b.setAttribute('aria-pressed', n); };
-    b.onclick = function () { var n = !H.classList.contains('ecb-night'); H.classList.toggle('ecb-night', n); try { localStorage.setItem('lf-theme', n ? 'dark' : 'light'); } catch (e) {} paint(); };
+    b.onclick = function () { var n = !H.classList.contains('ecb-night'); H.classList.toggle('ecb-night', n); if (window.lfChoose) window.lfChoose(n); paint(); };
     paint(); document.body.append(b); document.addEventListener('lf-theme', paint);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', modeButton); else modeButton();

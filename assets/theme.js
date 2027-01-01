@@ -15,21 +15,28 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', check); else check();
 })();
-/* Light or dark (31 Dec 2026): a choice made with the moon button wins; with no choice the page follows the phone or computer setting,
-   also when that setting changes while the page is open. lfDark() is the one answer; mode.js and brand.js draw the button. */
+/* Light or dark: the page follows the phone or computer setting, also while it is open. The moon button changes it until the device
+   setting next changes (1 Jan 2027: a saved choice used to hold for ever, so the site stopped following). lf-theme-sys is the device
+   setting the choice was made in. lfDark() is the one answer, lfChoose() saves a press; mode.js and brand.js draw the button. */
 (function () {
-  var H = document.documentElement, M = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  var H = document.documentElement, M = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null, printing = false;
+  var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  var set = function (k, v) { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} };
+  var device = function () { return M && M.matches ? 'dark' : 'light'; };
   window.lfDark = function () {
-    var v = null; try { v = localStorage.getItem('lf-theme'); } catch (e) {}
-    return v === 'dark' || v === 'light' ? v === 'dark' : !!(M && M.matches);
+    var v = get('lf-theme'), at = get('lf-theme-sys');
+    if (v === 'dark' && at === null) set('lf-theme-sys', at = device()); /* a dark choice from before stays for now */
+    if (v !== null && !printing && at !== device()) { set('lf-theme', null); set('lf-theme-sys', null); v = null; }
+    return v === 'dark' || v === 'light' ? v === 'dark' : device() === 'dark';
   };
+  window.lfChoose = function (dark) { set('lf-theme', dark ? 'dark' : 'light'); set('lf-theme-sys', device()); };
   var follow = function () { H.classList.toggle('ecb-night', window.lfDark()); document.dispatchEvent(new Event('lf-theme')); };
   H.classList.toggle('ecb-night', window.lfDark());
   if (M) { if (M.addEventListener) M.addEventListener('change', follow); else if (M.addListener) M.addListener(follow); }
   window.addEventListener('storage', function (e) { if (e.key === 'lf-theme') follow(); });
   /* printers leave the dark background out, so light text would be invisible on paper: print in the light look */
-  window.addEventListener('beforeprint', function () { H.classList.remove('ecb-night'); });
-  window.addEventListener('afterprint', follow);
+  window.addEventListener('beforeprint', function () { printing = true; H.classList.remove('ecb-night'); });
+  window.addEventListener('afterprint', function () { printing = false; follow(); });
 })();
 (function () {
   var KEY = 'lf-theme';
