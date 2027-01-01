@@ -196,7 +196,7 @@
       mine = el('div', 'rdend'); mine.append(both('p', 'rdm', 'On your road the explanation counts after the first ' + R.g[0].length + ' exercises. Finish them, then read it again.', 'Na tvojí cestě se vysvětlení počítá až po prvních ' + R.g[0].length + ' cvičeních. Dodělej je a pak si ho přečti znovu.')); end.append(mine); } return; }
     mine = el('div', 'rdend');
     if (s.at === 1) { var k = s.g[1].indexOf(false); mine.append(both('h2', '', 'You have read it. Three more exercises are open.', 'Máš přečteno. Otevřela se ti další tři cvičení.'), button(k ? 'Next exercise' : 'Start with the first one', link(1, R.g[1][k], s))); }
-    else mine.append(both('h2', '', 'That is the whole explanation', 'To je celé vysvětlení'), button('Back to the road', '#road'));
+    else mine.append(both('h2', '', 'That is the whole explanation', 'To je celé vysvětlení'), button('Back to the steps', '#road'));
     end.append(mine);
   }
   function watch() {
@@ -216,10 +216,10 @@
     start.hidden = on; live.hidden = !on; live.textContent = '';
     if (path) path.classList.toggle('onroad', on);
     ending(s, on);
-    if (!on) { start.querySelector('.rdbtn').firstChild.textContent = s.done ? 'Show my road' : s.start ? 'Back to my road' : 'Start learning'; return; }
-    var h = el('div', 'rdhead'), x = both('button', 'rdx', 'Close', 'Zavřít'); x.type = 'button'; x.setAttribute('aria-label', 'Close the road');
+    if (!on) { start.querySelector('.rdbtn').firstChild.textContent = s.done ? 'Show my steps' : s.start ? 'Back to my steps' : 'Start learning'; return; }
+    var h = el('div', 'rdhead'), x = both('button', 'rdx', 'Close', 'Zavřít'); x.type = 'button'; x.setAttribute('aria-label', 'Close the steps');
     x.onclick = function () { setOff(true); paint(); start.querySelector('.rdbtn').focus(); };
-    h.append(both('h2', '', 'Your road: ' + R.t, 'Tvoje cesta: ' + R.c), x);
+    h.append(both('h2', '', 'Your steps: ' + R.t, 'Tvoje cesta: ' + R.c), x);
     var two = el('div', 'rdtwo'), c = card(s); two.append(draw(s), c); live.append(h, two);
   }
   function gate(other) {

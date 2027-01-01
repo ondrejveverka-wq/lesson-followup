@@ -209,6 +209,2328 @@
    ]
   ]
  },
+ "hid-b1-check-2": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: A story from the past",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "We ___ the last bus, so we walked home.",
+     "options": [
+      "missed",
+      "have missed",
+      "were missing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I ___ my teeth when the lights went out.",
+     "options": [
+      "was brushing",
+      "brushed",
+      "have brushed"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where ___ on holiday last summer?",
+     "options": [
+      "did you go",
+      "did you went",
+      "you went"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When we got to the cinema, the film ___. We missed the first ten minutes.",
+     "options": [
+      "had started",
+      "was starting",
+      "has started"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "She opened the door, ___ her coat and sat down.",
+     "options": [
+      "took off",
+      "was taking off",
+      "had taken off"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What ___ at eight o’clock last night? I called you three times.",
+     "options": [
+      "were you doing",
+      "you were doing",
+      "are you doing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I didn’t know the city, because I ___ there before.",
+     "options": [
+      "had never been",
+      "have never been",
+      "was never being"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Our plane was two hours late. It was a long ___.",
+     "options": [
+      "delay",
+      "trip",
+      "luggage"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "We ___ the last bus, so we walked home.": "Ujel nám poslední autobus, tak jsme šli domů pěšky.",
+   "I ___ my teeth when the lights went out.": "Čistil jsem si zuby, když zhasla světla.",
+   "Where ___ on holiday last summer?": "Kam jste jeli loni v létě na dovolenou?",
+   "When we got to the cinema, the film ___. We missed the first ten minutes.": "Když jsme přišli do kina, film už začal. Prvních deset minut nám uteklo.",
+   "She opened the door, ___ her coat and sat down.": "Otevřela dveře, sundala si kabát a posadila se.",
+   "What ___ at eight o’clock last night? I called you three times.": "Co jsi dělal včera v osm večer? Třikrát jsem ti volal.",
+   "I didn’t know the city, because I ___ there before.": "Město jsem neznal, protože jsem tam nikdy předtím nebyl.",
+   "Our plane was two hours late. It was a long ___.": "Letadlo mělo dvě hodiny zpoždění. Bylo to dlouhé zpoždění."
+  },
+  "why": [
+   [
+    0,
+    "One finished thing in a story: past simple.",
+    "Jedna hotová věc v příběhu: minulý čas prostý."
+   ],
+   [
+    1,
+    "It was already going on when something else happened: was + -ing.",
+    "Už to probíhalo, když se stalo něco jiného: was + -ing."
+   ],
+   [
+    2,
+    "After did the verb stays in its basic form: go.",
+    "Po did zůstává základní tvar: go."
+   ],
+   [
+    3,
+    "The film started before we got there: had + third form.",
+    "Film začal dřív, než jsme přišli: had + třetí tvar."
+   ],
+   [
+    4,
+    "Three things, one after another: all in the past simple.",
+    "Tři věci jedna po druhé: všechny v minulém čase prostém."
+   ],
+   [
+    5,
+    "We ask what was going on at that moment: were you doing.",
+    "Ptáme se, co v tu chvíli probíhalo: were you doing."
+   ],
+   [
+    6,
+    "The time before that visit: had never been.",
+    "Čas před tou návštěvou: had never been."
+   ],
+   [
+    7,
+    "When a plane or train is late, there is a delay.",
+    "Když má letadlo nebo vlak zpoždění, je to delay."
+   ]
+  ]
+ },
+ "hid-b1-check-2w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write the right form of the word in brackets.",
+   "instructions": "Write the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "The dog ran away because somebody had ___ the gate open. (LEAVE)",
+     "answer": [
+      "left"
+     ]
+    },
+    {
+     "text": "We ___ for two hours and then the car broke down. (DRIVE)",
+     "answer": [
+      "drove"
+     ]
+    },
+    {
+     "text": "The train ___ at every small station. (STOP)",
+     "answer": [
+      "stopped"
+     ]
+    },
+    {
+     "text": "It was a very ___ trip. We were lost in the mountains at night. (DANGER)",
+     "answer": [
+      "dangerous"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "The dog ran away because somebody had ___ the gate open. (LEAVE)": "Pes utekl, protože někdo nechal otevřenou branku.",
+   "We ___ for two hours and then the car broke down. (DRIVE)": "Jeli jsme dvě hodiny a pak se nám rozbilo auto.",
+   "The train ___ at every small station. (STOP)": "Vlak zastavoval v každé malé stanici.",
+   "It was a very ___ trip. We were lost in the mountains at night. (DANGER)": "Byl to velmi nebezpečný výlet. V noci jsme se ztratili v horách."
+  },
+  "why": [
+   [
+    0,
+    "Leave, left, left. After had comes the third form.",
+    "Leave, left, left. Po had je třetí tvar."
+   ],
+   [
+    1,
+    "Drive, drove, driven. A story in the past: drove.",
+    "Drive, drove, driven. Příběh v minulosti: drove."
+   ],
+   [
+    2,
+    "Stop is short, so the p is doubled: stopped.",
+    "Stop je krátké slovo, proto se p zdvojí: stopped."
+   ],
+   [
+    3,
+    "After very we need an adjective: danger + -ous.",
+    "Po very je přídavné jméno: danger + -ous."
+   ]
+  ]
+ },
+ "hid-b1-check-3": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: What you have done",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "___ sushi? It’s delicious.",
+     "options": [
+      "Have you ever tried",
+      "Did you ever tried",
+      "Are you ever trying"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I ___ my driving test two years ago.",
+     "options": [
+      "passed",
+      "have passed",
+      "have been passing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "We ___ each other since primary school.",
+     "options": [
+      "have known",
+      "know",
+      "are knowing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Don’t call her now. She ___ arrived yet.",
+     "options": [
+      "hasn’t",
+      "isn’t",
+      "doesn’t"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why are your hands so dirty? I ___ in the garden.",
+     "options": [
+      "’ve been working",
+      "’ve worked since",
+      "work"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "My dad ___ smoke, but he stopped when I was born.",
+     "options": [
+      "used to",
+      "is used to",
+      "use to"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How long ___ for this company?",
+     "options": [
+      "have you been working",
+      "you have worked",
+      "do you work"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "She got a ___ last month. Now she’s the head of her team.",
+     "options": [
+      "promotion",
+      "salary",
+      "colleague"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "___ sushi? It’s delicious.": "Už jsi někdy zkoušel sushi? Je výborné.",
+   "I ___ my driving test two years ago.": "Řidičák jsem udělal před dvěma lety.",
+   "We ___ each other since primary school.": "Známe se od základní školy.",
+   "Don’t call her now. She ___ arrived yet.": "Teď jí nevolej. Ještě nedorazila.",
+   "Why are your hands so dirty? I ___ in the garden.": "Proč máš tak špinavé ruce? Pracoval jsem na zahradě.",
+   "My dad ___ smoke, but he stopped when I was born.": "Táta dřív kouřil, ale přestal, když jsem se narodil.",
+   "How long ___ for this company?": "Jak dlouho pracuješ pro tuhle firmu?",
+   "She got a ___ last month. Now she’s the head of her team.": "Minulý měsíc ji povýšili. Teď vede svůj tým."
+  },
+  "why": [
+   [
+    0,
+    "At any time in your life until now: have you ever + third form.",
+    "Kdykoli v životě až do teď: have you ever + třetí tvar."
+   ],
+   [
+    1,
+    "Two years ago says when, so past simple.",
+    "Two years ago říká kdy, proto minulý čas prostý."
+   ],
+   [
+    2,
+    "It started in the past and it is still true: have + third form. Czech uses the present.",
+    "Začalo to v minulosti a pořád to platí: have + třetí tvar. Čeština má přítomný čas."
+   ],
+   [
+    3,
+    "Yet with a negative: hasn’t arrived yet.",
+    "Yet v záporu: hasn’t arrived yet."
+   ],
+   [
+    4,
+    "We can see the result of what you were doing: have been + -ing.",
+    "Je vidět výsledek toho, co jsi dělal: have been + -ing."
+   ],
+   [
+    5,
+    "It was true in the past and it isn’t true now: used to + verb.",
+    "Dřív to platilo a teď už ne: used to + sloveso."
+   ],
+   [
+    6,
+    "How long until now: have you been working.",
+    "Jak dlouho až do teď: have you been working."
+   ],
+   [
+    7,
+    "When you get a better position in the same company, it’s a promotion.",
+    "Lepší místo ve stejné firmě je promotion, povýšení."
+   ]
+  ]
+ },
+ "hid-b1-check-3w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write the right form of the word in brackets.",
+   "instructions": "Write the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "Have you ever ___ a letter by hand? (WRITE)",
+     "answer": [
+      "written"
+     ]
+    },
+    {
+     "text": "I’ve just ___ somebody that you know. (MEET)",
+     "answer": [
+      "met"
+     ]
+    },
+    {
+     "text": "I’m looking for a new job because my ___ is closing the factory. (EMPLOY)",
+     "answer": [
+      "employer"
+     ]
+    },
+    {
+     "text": "I’m not used to ___ up so early. (GET)",
+     "answer": [
+      "getting"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "Have you ever ___ a letter by hand? (WRITE)": "Napsal jsi někdy dopis rukou?",
+   "I’ve just ___ somebody that you know. (MEET)": "Zrovna jsem potkal někoho, koho znáš.",
+   "I’m looking for a new job because my ___ is closing the factory. (EMPLOY)": "Hledám novou práci, protože můj zaměstnavatel zavírá továrnu.",
+   "I’m not used to ___ up so early. (GET)": "Nejsem zvyklý tak brzy vstávat."
+  },
+  "why": [
+   [
+    0,
+    "Write, wrote, written. Third form with double t.",
+    "Write, wrote, written. Třetí tvar se dvěma t."
+   ],
+   [
+    1,
+    "Meet, met, met.",
+    "Meet, met, met."
+   ],
+   [
+    2,
+    "The employer gives you work. The employee has the job.",
+    "Employer práci dává, employee ji má."
+   ],
+   [
+    3,
+    "Be used to + -ing. The t is doubled.",
+    "Be used to + -ing. Písmeno t se zdvojí."
+   ]
+  ]
+ },
+ "hid-b1-check-4": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: Plans and ifs",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "I’ve already bought the tickets. We ___ see the final on Sunday.",
+     "options": [
+      "’re going to",
+      "will to",
+      "going to"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "“I can’t open this bottle.” “Give it to me. I ___ do it.”",
+     "options": [
+      "’ll",
+      "’m going",
+      "do"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What time ___ the match start on Saturday?",
+     "options": [
+      "does",
+      "is",
+      "will be"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Call me as soon as you ___ home.",
+     "options": [
+      "get",
+      "will get",
+      "are going to get"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "If we ___ now, we’ll miss the beginning.",
+     "options": [
+      "don’t leave",
+      "won’t leave",
+      "didn’t left"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "If I ___ closer to the pool, I would swim every day.",
+     "options": [
+      "lived",
+      "live",
+      "would live"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "You won’t win ___ you train harder.",
+     "options": [
+      "unless",
+      "if",
+      "in case"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "We ___ tennis with the Nováks tomorrow at five. I’ve booked the court.",
+     "options": [
+      "’re playing",
+      "played",
+      "will playing"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "I’ve already bought the tickets. We ___ see the final on Sunday.": "Lístky už jsem koupil. V neděli uvidíme finále.",
+   "“I can’t open this bottle.” “Give it to me. I ___ do it.”": "„Nemůžu otevřít tuhle láhev.“ „Dej mi ji. Já to udělám.“",
+   "What time ___ the match start on Saturday?": "V kolik v sobotu začíná zápas?",
+   "Call me as soon as you ___ home.": "Zavolej mi, hned jak přijdeš domů.",
+   "If we ___ now, we’ll miss the beginning.": "Jestli teď nevyrazíme, nestihneme začátek.",
+   "If I ___ closer to the pool, I would swim every day.": "Kdybych bydlel blíž k bazénu, plaval bych každý den.",
+   "You won’t win ___ you train harder.": "Nevyhraješ, pokud nebudeš víc trénovat.",
+   "We ___ tennis with the Nováks tomorrow at five. I’ve booked the court.": "Zítra v pět hrajeme s Novákovými tenis. Mám zarezervovaný kurt."
+  },
+  "why": [
+   [
+    0,
+    "The plan was made before: be going to.",
+    "Plán už je hotový: be going to."
+   ],
+   [
+    1,
+    "You decide it right now: will.",
+    "Rozhodneš se teď hned: will."
+   ],
+   [
+    2,
+    "A timetable uses the present simple: does it start.",
+    "Program a rozvrh mají přítomný čas prostý: does it start."
+   ],
+   [
+    3,
+    "After as soon as we use the present, not will.",
+    "Po as soon as je přítomný čas, ne will."
+   ],
+   [
+    4,
+    "In the if-part there is no will: if we don’t leave.",
+    "V části s if není will: if we don’t leave."
+   ],
+   [
+    5,
+    "I don’t live there, I only imagine it: past simple.",
+    "Nebydlím tam, jen si to představuji: minulý čas prostý."
+   ],
+   [
+    6,
+    "Unless = if you don’t.",
+    "Unless = pokud ne."
+   ],
+   [
+    7,
+    "It is arranged with other people: am, is, are + -ing.",
+    "Je to domluvené s dalšími lidmi: am, is, are + -ing."
+   ]
+  ]
+ },
+ "hid-b1-check-4w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write the right form of the word in brackets.",
+   "instructions": "Write the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "What ___ you do if your best friend lied to you? (WILL)",
+     "answer": [
+      "would"
+     ]
+    },
+    {
+     "text": "I’d go with you if I ___ so busy. (NOT BE)",
+     "answer": [
+      "wasn’t",
+      "wasn't",
+      "weren’t",
+      "weren't",
+      "was not",
+      "were not"
+     ]
+    },
+    {
+     "text": "The final was very ___. We couldn’t sit still. (EXCITE)",
+     "answer": [
+      "exciting"
+     ]
+    },
+    {
+     "text": "She’s one of the best ___ in our club. (SWIM)",
+     "answer": [
+      "swimmers"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "What ___ you do if your best friend lied to you? (WILL)": "Co bys udělal, kdyby ti nejlepší kamarád lhal?",
+   "I’d go with you if I ___ so busy. (NOT BE)": "Šel bych s tebou, kdybych neměl tolik práce.",
+   "The final was very ___. We couldn’t sit still. (EXCITE)": "Finále bylo velmi napínavé. Nedokázali jsme v klidu sedět.",
+   "She’s one of the best ___ in our club. (SWIM)": "Je to jedna z nejlepších plavkyň v našem klubu."
+  },
+  "why": [
+   [
+    0,
+    "Lied is past: we only imagine it, so will changes to would.",
+    "Lied je minulý čas: jen si to představujeme, proto se will mění na would."
+   ],
+   [
+    1,
+    "I am busy now. I imagine the opposite: wasn’t.",
+    "Teď práci mám. Představuji si opak: wasn’t."
+   ],
+   [
+    2,
+    "The match makes us feel excited, so the match is exciting.",
+    "Zápas v nás vzbuzuje napětí, proto je exciting."
+   ],
+   [
+    3,
+    "One of the best + plural. The m is doubled: swimmers.",
+    "One of the best + množné číslo. Písmeno m se zdvojí: swimmers."
+   ]
+  ]
+ },
+ "hid-b1-check-5": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: Things around you",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "I bought a shirt and a jacket. ___ shirt was too small, so I took it back.",
+     "options": [
+      "The",
+      "A",
+      "Some"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "My sister is ___ shop assistant.",
+     "options": [
+      "a",
+      "an",
+      "some"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "___ is my favourite food.",
+     "options": [
+      "Cheese",
+      "The cheese",
+      "A cheese"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Our neighbour gave us ___ useful advice.",
+     "options": [
+      "some",
+      "a",
+      "many"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Hurry up! We have ___ time. The shop closes in five minutes.",
+     "options": [
+      "very little",
+      "very few",
+      "a lot of"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I’m bored. There’s ___ to do here.",
+     "options": [
+      "nothing",
+      "anything",
+      "nobody"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I like both jackets, but ___ of them is my size.",
+     "options": [
+      "neither",
+      "both",
+      "all"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "These jeans are too tight. Can I ___ them on in a bigger size?",
+     "options": [
+      "try",
+      "test",
+      "prove"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "I bought a shirt and a jacket. ___ shirt was too small, so I took it back.": "Koupil jsem si košili a bundu. Košile byla moc malá, tak jsem ji vrátil.",
+   "My sister is ___ shop assistant.": "Moje sestra je prodavačka.",
+   "___ is my favourite food.": "Sýr je moje nejoblíbenější jídlo.",
+   "Our neighbour gave us ___ useful advice.": "Soused nám dal užitečnou radu.",
+   "Hurry up! We have ___ time. The shop closes in five minutes.": "Pospěš si! Máme velmi málo času. Obchod za pět minut zavírá.",
+   "I’m bored. There’s ___ to do here.": "Nudím se. Není tu co dělat.",
+   "I like both jackets, but ___ of them is my size.": "Líbí se mi obě bundy, ale ani jedna není v mé velikosti.",
+   "These jeans are too tight. Can I ___ them on in a bigger size?": "Ty džíny jsou moc těsné. Můžu si je zkusit ve větší velikosti?"
+  },
+  "why": [
+   [
+    0,
+    "We already know which shirt: the.",
+    "Už víme, která košile: the."
+   ],
+   [
+    1,
+    "With jobs we use a or an.",
+    "U povolání je a nebo an."
+   ],
+   [
+    2,
+    "Cheese in general, so there is no article.",
+    "Sýr obecně, proto bez členu."
+   ],
+   [
+    3,
+    "Advice has no plural and no a in English.",
+    "Advice nemá v angličtině množné číslo ani a."
+   ],
+   [
+    4,
+    "We can’t count time here, so it is little, not few.",
+    "Čas tu nepočítáme, proto little, ne few."
+   ],
+   [
+    5,
+    "The verb is positive, so the word itself says no: nothing.",
+    "Sloveso je kladné, proto zápor nese samo slovo: nothing."
+   ],
+   [
+    6,
+    "Not one and not the other: neither.",
+    "Ani jedna, ani druhá: neither."
+   ],
+   [
+    7,
+    "You try clothes on to see if they fit.",
+    "Oblečení si zkoušíme: try on."
+   ]
+  ]
+ },
+ "hid-b1-check-5w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write the right form of the word in brackets.",
+   "instructions": "Write the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "Every shop in the street ___ a sale this week. (HAVE)",
+     "answer": [
+      "has"
+     ]
+    },
+    {
+     "text": "There are three ___ on the table. Which one is yours? (KNIFE)",
+     "answer": [
+      "knives"
+     ]
+    },
+    {
+     "text": "This old chair is really ___. My back hurts. (COMFORTABLE)",
+     "answer": [
+      "uncomfortable"
+     ]
+    },
+    {
+     "text": "The ___ in the library was very helpful. (ASSIST)",
+     "answer": [
+      "assistant"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "Every shop in the street ___ a sale this week. (HAVE)": "Každý obchod v ulici má tento týden výprodej.",
+   "There are three ___ on the table. Which one is yours? (KNIFE)": "Na stole jsou tři nože. Který je tvůj?",
+   "This old chair is really ___. My back hurts. (COMFORTABLE)": "Ta stará židle je opravdu nepohodlná. Bolí mě záda.",
+   "The ___ in the library was very helpful. (ASSIST)": "Asistentka v knihovně byla velmi ochotná."
+  },
+  "why": [
+   [
+    0,
+    "After every the noun and the verb are singular: has.",
+    "Po every je jednotné číslo: has."
+   ],
+   [
+    1,
+    "Knife, knives: f changes to v.",
+    "Knife, knives: f se mění na v."
+   ],
+   [
+    2,
+    "My back hurts, so we need the opposite: un-.",
+    "Bolí mě záda, proto opak: un-."
+   ],
+   [
+    3,
+    "The person: assist + -ant.",
+    "Osoba: assist + -ant."
+   ]
+  ]
+ },
+ "hid-b1-check-6": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: Describe and compare",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "My new boss is ___ than the old one.",
+     "options": [
+      "friendlier",
+      "more friendlier",
+      "friendliest"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "She isn’t ___ her brother.",
+     "options": [
+      "as tall as",
+      "so tall than",
+      "taller as"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "It was the ___ day of my life.",
+     "options": [
+      "worst",
+      "worse",
+      "most bad"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "He plays the piano really ___.",
+     "options": [
+      "well",
+      "good",
+      "goodly"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I could ___ hear him, because he spoke so quietly.",
+     "options": [
+      "hardly",
+      "hard",
+      "harder"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "They live in a ___ house near the forest.",
+     "options": [
+      "beautiful old wooden",
+      "wooden old beautiful",
+      "old wooden beautiful"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The speech was so ___ that two people fell asleep.",
+     "options": [
+      "boring",
+      "bored",
+      "bore"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "He never thinks about other people. He’s really ___.",
+     "options": [
+      "selfish",
+      "generous",
+      "shy"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "My new boss is ___ than the old one.": "Můj nový šéf je přátelštější než ten starý.",
+   "She isn’t ___ her brother.": "Není tak vysoká jako její bratr.",
+   "It was the ___ day of my life.": "Byl to nejhorší den mého života.",
+   "He plays the piano really ___.": "Hraje na klavír opravdu dobře.",
+   "I could ___ hear him, because he spoke so quietly.": "Sotva jsem ho slyšel, protože mluvil tak tiše.",
+   "They live in a ___ house near the forest.": "Bydlí v krásném starém dřevěném domě u lesa.",
+   "The speech was so ___ that two people fell asleep.": "Projev byl tak nudný, že dva lidé usnuli.",
+   "He never thinks about other people. He’s really ___.": "Nikdy nemyslí na druhé. Je opravdu sobecký."
+  },
+  "why": [
+   [
+    0,
+    "Friendly takes -er, and then no more.",
+    "Friendly má -er, a potom už bez more."
+   ],
+   [
+    1,
+    "Not as … as: both words are as.",
+    "Not as … as: obě slova jsou as."
+   ],
+   [
+    2,
+    "Bad, worse, worst. With the we need the third one.",
+    "Bad, worse, worst. S the je třetí tvar."
+   ],
+   [
+    3,
+    "How does he play? The adverb from good is well.",
+    "Jak hraje? Příslovce od good je well."
+   ],
+   [
+    4,
+    "Hardly = almost not. Hard = with a lot of effort.",
+    "Hardly = sotva. Hard = tvrdě, usilovně."
+   ],
+   [
+    5,
+    "The order: opinion, age, material.",
+    "Pořadí: názor, stáří, materiál."
+   ],
+   [
+    6,
+    "The speech makes people bored, so it is boring.",
+    "Projev lidi nudí, proto je boring."
+   ],
+   [
+    7,
+    "Somebody who thinks only of himself is selfish.",
+    "Kdo myslí jen na sebe, je selfish."
+   ]
+  ]
+ },
+ "hid-b1-check-6w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write the right form of the word in brackets.",
+   "instructions": "Write the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "This winter is ___ than the last one. (HOT)",
+     "answer": [
+      "hotter"
+     ]
+    },
+    {
+     "text": "Everybody was ___ when she said no. (SURPRISE)",
+     "answer": [
+      "surprised"
+     ]
+    },
+    {
+     "text": "She smiled ___ and closed the door. (HAPPY)",
+     "answer": [
+      "happily"
+     ]
+    },
+    {
+     "text": "Thank you for your ___. I’ll never forget it. (KIND)",
+     "answer": [
+      "kindness"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "This winter is ___ than the last one. (HOT)": "Tahle zima je teplejší než minulá.",
+   "Everybody was ___ when she said no. (SURPRISE)": "Všichni byli překvapení, když řekla ne.",
+   "She smiled ___ and closed the door. (HAPPY)": "Šťastně se usmála a zavřela dveře.",
+   "Thank you for your ___. I’ll never forget it. (KIND)": "Děkuji za vaši laskavost. Nikdy na ni nezapomenu."
+  },
+  "why": [
+   [
+    0,
+    "Hot is short, so the t is doubled: hotter.",
+    "Hot je krátké slovo, proto se t zdvojí: hotter."
+   ],
+   [
+    1,
+    "How people feel: -ed.",
+    "Jak se lidé cítí: -ed."
+   ],
+   [
+    2,
+    "How did she smile? Happy + -ly, the y changes to i.",
+    "Jak se usmála? Happy + -ly, ypsilon se mění na i."
+   ],
+   [
+    3,
+    "After your we need a noun: kind + -ness.",
+    "Po your je podstatné jméno: kind + -ness."
+   ]
+  ]
+ },
+ "hid-b1-check-7": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: Where and when",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "The meeting is ___ Monday at nine.",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "My parents got married ___ 1994.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I’ll meet you ___ the bus stop.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "We arrived ___ Prague late at night.",
+     "options": [
+      "in",
+      "to",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I go to work ___ foot.",
+     "options": [
+      "on",
+      "by",
+      "with"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "It rained ___ the concert.",
+     "options": [
+      "during",
+      "while",
+      "until that"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "You have to finish this ___ Friday. Friday is the last day.",
+     "options": [
+      "by",
+      "until",
+      "during"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Go ___ the bridge and then turn left.",
+     "options": [
+      "across",
+      "between",
+      "among"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "The meeting is ___ Monday at nine.": "Schůzka je v pondělí v devět.",
+   "My parents got married ___ 1994.": "Rodiče se vzali v roce 1994.",
+   "I’ll meet you ___ the bus stop.": "Sejdeme se na autobusové zastávce.",
+   "We arrived ___ Prague late at night.": "Do Prahy jsme přijeli pozdě v noci.",
+   "I go to work ___ foot.": "Do práce chodím pěšky.",
+   "It rained ___ the concert.": "Během koncertu pršelo.",
+   "You have to finish this ___ Friday. Friday is the last day.": "Musíš to dokončit do pátku. Pátek je poslední den.",
+   "Go ___ the bridge and then turn left.": "Jděte přes most a potom zahněte doleva."
+  },
+  "why": [
+   [
+    0,
+    "Days take on.",
+    "Dny mají on."
+   ],
+   [
+    1,
+    "Years and months take in.",
+    "Roky a měsíce mají in."
+   ],
+   [
+    2,
+    "A point where you wait or meet: at.",
+    "Místo, kde čekáš nebo se scházíš: at."
+   ],
+   [
+    3,
+    "Arrive in a city, arrive at a station. Never arrive to.",
+    "Arrive in + město, arrive at + nádraží. Nikdy arrive to."
+   ],
+   [
+    4,
+    "By bus, by car, but on foot.",
+    "By bus, by car, ale on foot."
+   ],
+   [
+    5,
+    "During + noun. While needs a sentence: while they were playing.",
+    "During + podstatné jméno. While potřebuje větu: while they were playing."
+   ],
+   [
+    6,
+    "By Friday = not later than Friday.",
+    "By Friday = nejpozději v pátek."
+   ],
+   [
+    7,
+    "From one side to the other: across.",
+    "Z jedné strany na druhou: across."
+   ]
+  ]
+ },
+ "hid-b1-check-7w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write one word, or the right form of the word in brackets.",
+   "instructions": "Write one word, or the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "I took your umbrella ___ mistake. Sorry!",
+     "answer": [
+      "by"
+     ]
+    },
+    {
+     "text": "Wait here ___ I come back.",
+     "answer": [
+      "until",
+      "till"
+     ]
+    },
+    {
+     "text": "He fell asleep while he was ___ TV. (WATCH)",
+     "answer": [
+      "watching"
+     ]
+    },
+    {
+     "text": "Please speak ___. Grandma can’t hear you. (LOUD)",
+     "answer": [
+      "loudly",
+      "louder",
+      "more loudly"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "I took your umbrella ___ mistake. Sorry!": "Vzal jsem si omylem tvůj deštník. Promiň!",
+   "Wait here ___ I come back.": "Počkej tady, dokud se nevrátím.",
+   "He fell asleep while he was ___ TV. (WATCH)": "Usnul, když se díval na televizi.",
+   "Please speak ___. Grandma can’t hear you. (LOUD)": "Mluv prosím nahlas. Babička tě neslyší."
+  },
+  "why": [
+   [
+    0,
+    "A fixed phrase: by mistake.",
+    "Ustálené spojení: by mistake."
+   ],
+   [
+    1,
+    "Until = up to that moment.",
+    "Until = až do té chvíle."
+   ],
+   [
+    2,
+    "While he was + -ing.",
+    "While he was + -ing."
+   ],
+   [
+    3,
+    "How? Loudly or louder.",
+    "Jak? Loudly nebo louder."
+   ]
+  ]
+ },
+ "hid-b1-check-8": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: Rules and advice",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "You ___ come tomorrow. It’s a holiday and we’re closed.",
+     "options": [
+      "don’t have to",
+      "mustn’t to",
+      "haven’t to"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "You ___ take more than four of these tablets a day. It’s dangerous.",
+     "options": [
+      "mustn’t",
+      "don’t have to",
+      "needn’t"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "You look awful. You ___ see a doctor.",
+     "options": [
+      "should",
+      "should to",
+      "ought"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "We ___ leave now, or we’ll miss the last bus.",
+     "options": [
+      "’d better",
+      "’d rather to",
+      "better to"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I feel sick. I ___ so much cake last night.",
+     "options": [
+      "shouldn’t have eaten",
+      "shouldn’t eat",
+      "mustn’t eat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "She isn’t answering. She ___ be asleep. It’s midnight.",
+     "options": [
+      "must",
+      "can’t",
+      "should to"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "That ___ be Tom. He’s in Spain this week.",
+     "options": [
+      "can’t",
+      "mustn’t",
+      "may not to"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I’ve got a ___ throat and a temperature.",
+     "options": [
+      "sore",
+      "hurt",
+      "pain"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "You ___ come tomorrow. It’s a holiday and we’re closed.": "Zítra nemusíš chodit. Je svátek a máme zavřeno.",
+   "You ___ take more than four of these tablets a day. It’s dangerous.": "Nesmíš brát víc než čtyři tyhle tablety denně. Je to nebezpečné.",
+   "You look awful. You ___ see a doctor.": "Vypadáš hrozně. Měl bys jít k lékaři.",
+   "We ___ leave now, or we’ll miss the last bus.": "Radši bychom měli jít, jinak nám ujede poslední autobus.",
+   "I feel sick. I ___ so much cake last night.": "Je mi špatně. Neměl jsem včera večer jíst tolik dortu.",
+   "She isn’t answering. She ___ be asleep. It’s midnight.": "Nebere to. Určitě spí. Je půlnoc.",
+   "That ___ be Tom. He’s in Spain this week.": "To nemůže být Tom. Tento týden je ve Španělsku.",
+   "I’ve got a ___ throat and a temperature.": "Bolí mě v krku a mám teplotu."
+  },
+  "why": [
+   [
+    0,
+    "It isn’t necessary: don’t have to.",
+    "Není to nutné: don’t have to."
+   ],
+   [
+    1,
+    "It is not allowed: mustn’t.",
+    "Je to zakázané: mustn’t."
+   ],
+   [
+    2,
+    "Should + verb, without to. Ought needs to.",
+    "Should + sloveso bez to. Ought potřebuje to."
+   ],
+   [
+    3,
+    "Had better = it’s important to do it now.",
+    "Had better = je důležité udělat to teď."
+   ],
+   [
+    4,
+    "It is too late now: should not have + third form.",
+    "Teď už je pozdě: should not have + třetí tvar."
+   ],
+   [
+    5,
+    "You are almost sure: must be.",
+    "Jsi si skoro jistý: must be."
+   ],
+   [
+    6,
+    "You are sure it isn’t: can’t be, not mustn’t be.",
+    "Jsi si jistý, že ne: can’t be, ne mustn’t be."
+   ],
+   [
+    7,
+    "A throat that hurts is a sore throat.",
+    "Bolavý krk je sore throat."
+   ]
+  ]
+ },
+ "hid-b1-check-8w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write the right form of the word in brackets.",
+   "instructions": "Write the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "I ___ swim when I was four. (CAN)",
+     "answer": [
+      "could"
+     ]
+    },
+    {
+     "text": "He hasn’t ___ able to work since the accident. (BE)",
+     "answer": [
+      "been"
+     ]
+    },
+    {
+     "text": "So much salt is really ___. (HEALTH)",
+     "answer": [
+      "unhealthy"
+     ]
+    },
+    {
+     "text": "You should have ___ me. I had time to help. (TELL)",
+     "answer": [
+      "told"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "I ___ swim when I was four. (CAN)": "Uměl jsem plavat, když mi byly čtyři.",
+   "He hasn’t ___ able to work since the accident. (BE)": "Od té nehody nemůže pracovat.",
+   "So much salt is really ___. (HEALTH)": "Tolik soli je opravdu nezdravé.",
+   "You should have ___ me. I had time to help. (TELL)": "Měl jsi mi to říct. Měl jsem čas pomoct."
+  },
+  "why": [
+   [
+    0,
+    "The past of can is could.",
+    "Minulý tvar od can je could."
+   ],
+   [
+    1,
+    "After has comes the third form: been able to.",
+    "Po has je třetí tvar: been able to."
+   ],
+   [
+    2,
+    "It isn’t good for you, so the opposite: un- + healthy.",
+    "Neprospívá to, proto opak: un- + healthy."
+   ],
+   [
+    3,
+    "Should have + third form: told.",
+    "Should have + třetí tvar: told."
+   ]
+  ]
+ },
+ "hid-b1-check-9": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: People and what they say",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "That’s the woman ___ son plays for Sparta.",
+     "options": [
+      "whose",
+      "who",
+      "which"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The laptop ___ I bought last week is already broken.",
+     "options": [
+      "which",
+      "who",
+      "what"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Is this phone ___? I found it on the sofa.",
+     "options": [
+      "yours",
+      "your",
+      "the your"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The children made the cake ___. Nobody helped them.",
+     "options": [
+      "themselves",
+      "them",
+      "theirself"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "She ___ me that she was busy.",
+     "options": [
+      "told",
+      "said",
+      "spoke"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "He said he ___ help us, but he didn’t come.",
+     "options": [
+      "would",
+      "will to",
+      "would to"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The teacher told us ___ our phones away.",
+     "options": [
+      "to put",
+      "put",
+      "putting"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Could you tell me where ___?",
+     "options": [
+      "the charger is",
+      "is the charger",
+      "does the charger"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "That’s the woman ___ son plays for Sparta.": "To je ta žena, jejíž syn hraje za Spartu.",
+   "The laptop ___ I bought last week is already broken.": "Notebook, který jsem si koupil minulý týden, už je rozbitý.",
+   "Is this phone ___? I found it on the sofa.": "Je tenhle telefon tvůj? Našel jsem ho na gauči.",
+   "The children made the cake ___. Nobody helped them.": "Děti ten dort upekly samy. Nikdo jim nepomáhal.",
+   "She ___ me that she was busy.": "Řekla mi, že má moc práce.",
+   "He said he ___ help us, but he didn’t come.": "Řekl, že nám pomůže, ale nepřišel.",
+   "The teacher told us ___ our phones away.": "Učitel nám řekl, ať odložíme telefony.",
+   "Could you tell me where ___?": "Mohl byste mi říct, kde je nabíječka?"
+  },
+  "why": [
+   [
+    0,
+    "Her son = whose son.",
+    "Její syn = whose son."
+   ],
+   [
+    1,
+    "A thing: which or that. Never what.",
+    "Věc: which nebo that. Nikdy what."
+   ],
+   [
+    2,
+    "There is no noun after it, so yours.",
+    "Nestojí za tím podstatné jméno, proto yours."
+   ],
+   [
+    3,
+    "They did it without help: themselves.",
+    "Udělaly to bez pomoci: themselves."
+   ],
+   [
+    4,
+    "Tell somebody. Say has no person right after it.",
+    "Tell + komu. Po say osoba hned nestojí."
+   ],
+   [
+    5,
+    "He said: “I will help you.” Later will changes to would.",
+    "Řekl: „I will help you.“ Později se will mění na would."
+   ],
+   [
+    6,
+    "Tell somebody to do something.",
+    "Tell + komu + to + sloveso."
+   ],
+   [
+    7,
+    "After a polite beginning the order is like in a normal sentence.",
+    "Po zdvořilém začátku je pořadí slov jako v oznamovací větě."
+   ]
+  ]
+ },
+ "hid-b1-check-9w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write the right form of the word in brackets.",
+   "instructions": "Write the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "He said he ___ know the answer. (NOT DO)",
+     "answer": [
+      "didn’t",
+      "didn't",
+      "did not"
+     ]
+    },
+    {
+     "text": "Do you know the man who ___ next door? (LIVE)",
+     "answer": [
+      "lives",
+      "lived"
+     ]
+    },
+    {
+     "text": "I have some ___ for you about the trip. (INFORM)",
+     "answer": [
+      "information"
+     ]
+    },
+    {
+     "text": "She cut ___ with a bread knife. (SHE)",
+     "answer": [
+      "herself"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "He said he ___ know the answer. (NOT DO)": "Řekl, že odpověď nezná.",
+   "Do you know the man who ___ next door? (LIVE)": "Znáš toho muže, který bydlí vedle?",
+   "I have some ___ for you about the trip. (INFORM)": "Mám pro vás informace o výletě.",
+   "She cut ___ with a bread knife. (SHE)": "Řízla se nožem na chleba."
+  },
+  "why": [
+   [
+    0,
+    "He said: “I don’t know.” Later don’t changes to didn’t.",
+    "Řekl: „I don’t know.“ Později se don’t mění na didn’t."
+   ],
+   [
+    1,
+    "Who is one man, so the verb takes -s.",
+    "Who je jeden muž, proto má sloveso -s."
+   ],
+   [
+    2,
+    "Inform + -ation. Never informations.",
+    "Inform + -ation. Nikdy informations."
+   ],
+   [
+    3,
+    "She did it to herself.",
+    "Udělala to sama sobě: herself."
+   ]
+  ]
+ },
+ "hid-b1-check-10": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: How things get done",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "This bridge ___ in 1902.",
+     "options": [
+      "was built",
+      "built",
+      "is built"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Coffee ___ in Brazil and Vietnam.",
+     "options": [
+      "is grown",
+      "grows up",
+      "is growing up"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Your car ___ by five o’clock.",
+     "options": [
+      "will be repaired",
+      "will repair",
+      "is repairing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I can’t cut my own hair. I ___ every month.",
+     "options": [
+      "have it cut",
+      "have cut it",
+      "cut it me"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Would you mind ___ the window?",
+     "options": [
+      "closing",
+      "to close",
+      "close"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "We decided ___ the bank again.",
+     "options": [
+      "to call",
+      "calling",
+      "call"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "My parents want ___ a doctor.",
+     "options": [
+      "me to be",
+      "that I am",
+      "me being"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I need to ___ some money from the cash machine.",
+     "options": [
+      "take out",
+      "pay",
+      "borrow out"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "This bridge ___ in 1902.": "Tenhle most byl postaven v roce 1902.",
+   "Coffee ___ in Brazil and Vietnam.": "Káva se pěstuje v Brazílii a ve Vietnamu.",
+   "Your car ___ by five o’clock.": "Vaše auto bude opravené do pěti hodin.",
+   "I can’t cut my own hair. I ___ every month.": "Sám se ostříhat neumím. Každý měsíc se nechávám ostříhat.",
+   "Would you mind ___ the window?": "Nevadilo by vám zavřít okno?",
+   "We decided ___ the bank again.": "Rozhodli jsme se zavolat do banky znovu.",
+   "My parents want ___ a doctor.": "Rodiče chtějí, abych byl lékař.",
+   "I need to ___ some money from the cash machine.": "Potřebuji si vybrat peníze z bankomatu."
+  },
+  "why": [
+   [
+    0,
+    "The bridge didn’t build anything. A year in the past: was built.",
+    "Most nic nestavěl. Rok v minulosti: was built."
+   ],
+   [
+    1,
+    "People grow it, and it is always true: is grown.",
+    "Pěstují ji lidé a platí to pořád: is grown."
+   ],
+   [
+    2,
+    "The car doesn’t repair anything: will be + third form.",
+    "Auto nic neopravuje: will be + třetí tvar."
+   ],
+   [
+    3,
+    "Somebody does it for me: have + thing + third form.",
+    "Dělá to pro mě někdo jiný: have + věc + třetí tvar."
+   ],
+   [
+    4,
+    "After mind the verb takes -ing.",
+    "Po mind má sloveso -ing."
+   ],
+   [
+    5,
+    "Decide + to.",
+    "Decide + to."
+   ],
+   [
+    6,
+    "Want + person + to. No that after want.",
+    "Want + osoba + to. Po want není that."
+   ],
+   [
+    7,
+    "Take out money = get it from your account.",
+    "Take out money = vybrat peníze z účtu."
+   ]
+  ]
+ },
+ "hid-b1-check-10w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write the right form of the word in brackets.",
+   "instructions": "Write the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "My wallet was ___ on the bus. (STEAL)",
+     "answer": [
+      "stolen"
+     ]
+    },
+    {
+     "text": "Remember ___ the bill before Friday. (PAY)",
+     "answer": [
+      "to pay"
+     ]
+    },
+    {
+     "text": "This museum is worth ___. (VISIT)",
+     "answer": [
+      "visiting"
+     ]
+    },
+    {
+     "text": "I wrote a ___ because the repair was terrible. (COMPLAIN)",
+     "answer": [
+      "complaint"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "My wallet was ___ on the bus. (STEAL)": "V autobuse mi ukradli peněženku.",
+   "Remember ___ the bill before Friday. (PAY)": "Nezapomeň zaplatit účet do pátku.",
+   "This museum is worth ___. (VISIT)": "Tohle muzeum stojí za návštěvu.",
+   "I wrote a ___ because the repair was terrible. (COMPLAIN)": "Napsal jsem stížnost, protože ta oprava byla hrozná."
+  },
+  "why": [
+   [
+    0,
+    "Steal, stole, stolen. After was: the third form.",
+    "Steal, stole, stolen. Po was je třetí tvar."
+   ],
+   [
+    1,
+    "You remember first and then you do it: remember to.",
+    "Nejdřív si vzpomeneš a pak to uděláš: remember to."
+   ],
+   [
+    2,
+    "Worth + -ing.",
+    "Worth + -ing."
+   ],
+   [
+    3,
+    "The noun from complain is complaint.",
+    "Podstatné jméno od complain je complaint."
+   ]
+  ]
+ },
+ "hid-b1-check-11": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: Reasons and results",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "___ it was raining, we went for a walk.",
+     "options": [
+      "Although",
+      "Because",
+      "Despite"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The road was closed ___ the snow.",
+     "options": [
+      "because of",
+      "because",
+      "although"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "It was ___ cold day that the river froze.",
+     "options": [
+      "such a",
+      "so",
+      "so a"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The water isn’t ___ to swim in.",
+     "options": [
+      "warm enough",
+      "enough warm",
+      "too warm enough"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "I went to the shop ___ some bread.",
+     "options": [
+      "to buy",
+      "for buy",
+      "for buying"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "He left early ___ he wouldn’t miss his train.",
+     "options": [
+      "so that",
+      "so to",
+      "in order"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "He works ___ a teacher, but he’d like to be a pilot.",
+     "options": [
+      "as",
+      "like",
+      "how"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "After a week of heavy rain there was a ___ in the village.",
+     "options": [
+      "flood",
+      "drought",
+      "earthquake"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "___ it was raining, we went for a walk.": "I když pršelo, šli jsme na procházku.",
+   "The road was closed ___ the snow.": "Silnice byla kvůli sněhu zavřená.",
+   "It was ___ cold day that the river froze.": "Byl tak studený den, že zamrzla řeka.",
+   "The water isn’t ___ to swim in.": "Voda není dost teplá na koupání.",
+   "I went to the shop ___ some bread.": "Šel jsem do obchodu koupit chleba.",
+   "He left early ___ he wouldn’t miss his train.": "Odešel dřív, aby mu neujel vlak.",
+   "He works ___ a teacher, but he’d like to be a pilot.": "Pracuje jako učitel, ale chtěl by být pilot.",
+   "After a week of heavy rain there was a ___ in the village.": "Po týdnu vydatného deště byla ve vesnici povodeň."
+  },
+  "why": [
+   [
+    0,
+    "The rain didn’t stop us: although + sentence.",
+    "Déšť nás nezastavil: although + věta."
+   ],
+   [
+    1,
+    "Because of + noun. Because needs a sentence.",
+    "Because of + podstatné jméno. Because potřebuje větu."
+   ],
+   [
+    2,
+    "Such a + adjective + noun.",
+    "Such a + přídavné jméno + podstatné jméno."
+   ],
+   [
+    3,
+    "Enough comes after the adjective.",
+    "Enough stojí za přídavným jménem."
+   ],
+   [
+    4,
+    "The reason why you go somewhere: to + verb.",
+    "Důvod, proč někam jdeš: to + sloveso."
+   ],
+   [
+    5,
+    "So that + a whole sentence.",
+    "So that + celá věta."
+   ],
+   [
+    6,
+    "It is his real job: as.",
+    "Je to jeho skutečné povolání: as."
+   ],
+   [
+    7,
+    "Too much water on the land is a flood.",
+    "Příliš mnoho vody na souši je flood."
+   ]
+  ]
+ },
+ "hid-b1-check-11w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write one word, or the right form of the word in brackets.",
+   "instructions": "Write one word, or the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "This bag is ___ heavy for me to carry.",
+     "answer": [
+      "too"
+     ]
+    },
+    {
+     "text": "He was ___ tired that he slept for twelve hours.",
+     "answer": [
+      "so"
+     ]
+    },
+    {
+     "text": "Be careful, the path is ___ this morning. (ICE)",
+     "answer": [
+      "icy"
+     ]
+    },
+    {
+     "text": "Plastic is a big problem for the ___ world. (NATURE)",
+     "answer": [
+      "natural"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "This bag is ___ heavy for me to carry.": "Tahle taška je na mě moc těžká, neunesu ji.",
+   "He was ___ tired that he slept for twelve hours.": "Byl tak unavený, že spal dvanáct hodin.",
+   "Be careful, the path is ___ this morning. (ICE)": "Pozor, cesta je dnes ráno namrzlá.",
+   "Plastic is a big problem for the ___ world. (NATURE)": "Plast je velký problém pro svět přírody."
+  },
+  "why": [
+   [
+    0,
+    "Too heavy = I can’t carry it.",
+    "Too heavy = neunesu ji."
+   ],
+   [
+    1,
+    "So + adjective + that.",
+    "So + přídavné jméno + that."
+   ],
+   [
+    2,
+    "After is we need an adjective: ice + -y = icy.",
+    "Po is je přídavné jméno: ice + -y = icy."
+   ],
+   [
+    3,
+    "The natural world: nature + -al.",
+    "The natural world: nature + -al."
+   ]
+  ]
+ },
+ "hid-b1-check-12": {
+  "ex": {
+   "type": "quiz",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: Sound natural",
+   "description": "Choose the right answer.",
+   "instructions": "Choose the right answer.",
+   "items": [
+    {
+     "q": "I don’t know this word. I’ll look it ___ in a dictionary.",
+     "options": [
+      "up",
+      "for",
+      "after"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Your jacket is on the floor. Please ___.",
+     "options": [
+      "pick it up",
+      "pick up it",
+      "it pick up"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "It depends ___ the weather.",
+     "options": [
+      "on",
+      "of",
+      "from"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "She’s really good ___ maths.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "You haven’t met my brother, ___?",
+     "options": [
+      "have you",
+      "haven’t you",
+      "did you"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "“I can’t cook.” “___. We eat out a lot.”",
+     "options": [
+      "Neither can I",
+      "So can I",
+      "Neither do I"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "“I failed the test again.” “___? I’m sorry.”",
+     "options": [
+      "Did you",
+      "Do you",
+      "Have you"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "We have to ___ our homework in by Monday.",
+     "options": [
+      "hand",
+      "do",
+      "make"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "I don’t know this word. I’ll look it ___ in a dictionary.": "Tohle slovo neznám. Podívám se na něj do slovníku.",
+   "Your jacket is on the floor. Please ___.": "Tvoje bunda je na zemi. Zvedni ji, prosím.",
+   "It depends ___ the weather.": "Záleží na počasí.",
+   "She’s really good ___ maths.": "Je opravdu dobrá v matematice.",
+   "You haven’t met my brother, ___?": "Mého bratra jsi ještě nepotkal, že ne?",
+   "“I can’t cook.” “___. We eat out a lot.”": "„Neumím vařit.“ „Já taky ne. Často jíme v restauraci.“",
+   "“I failed the test again.” “___? I’m sorry.”": "„Zase jsem ten test neudělal.“ „Vážně? To je mi líto.“",
+   "We have to ___ our homework in by Monday.": "Domácí úkol musíme odevzdat do pondělí."
+  },
+  "why": [
+   [
+    0,
+    "Look up = find information.",
+    "Look up = vyhledat."
+   ],
+   [
+    1,
+    "It goes in the middle: pick it up.",
+    "It jde doprostřed: pick it up."
+   ],
+   [
+    2,
+    "Depend on.",
+    "Depend on."
+   ],
+   [
+    3,
+    "Good at something.",
+    "Good at."
+   ],
+   [
+    4,
+    "The sentence is negative, so the tag is positive: have you?",
+    "Věta je záporná, proto je dovětek kladný: have you?"
+   ],
+   [
+    5,
+    "After a negative with can’t: neither can I.",
+    "Po záporu s can’t: neither can I."
+   ],
+   [
+    6,
+    "Failed is past simple, so we ask with did.",
+    "Failed je minulý čas prostý, proto did."
+   ],
+   [
+    7,
+    "Hand in = give your work to the teacher.",
+    "Hand in = odevzdat."
+   ]
+  ]
+ },
+ "hid-b1-check-12w": {
+  "ex": {
+   "type": "gap",
+   "level": "B1",
+   "pack": "Stage check",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "stage check"
+   ],
+   "title": "Check: write the word",
+   "description": "Write one word, or the right form of the word in brackets.",
+   "instructions": "Write one word, or the right form of the word in brackets.",
+   "items": [
+    {
+     "text": "I’m interested ___ old maps.",
+     "answer": [
+      "in"
+     ]
+    },
+    {
+     "text": "He gave up ___ last year. (SMOKE)",
+     "answer": [
+      "smoking"
+     ]
+    },
+    {
+     "text": "It’s cold today, ___ it?",
+     "answer": [
+      "isn’t",
+      "isn't"
+     ]
+    },
+    {
+     "text": "Good ___ opens many doors. (EDUCATE)",
+     "answer": [
+      "education"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "I’m interested ___ old maps.": "Zajímají mě staré mapy.",
+   "He gave up ___ last year. (SMOKE)": "Loni přestal kouřit.",
+   "It’s cold today, ___ it?": "Dnes je zima, že?",
+   "Good ___ opens many doors. (EDUCATE)": "Dobré vzdělání otevírá mnoho dveří."
+  },
+  "why": [
+   [
+    0,
+    "Interested in.",
+    "Interested in."
+   ],
+   [
+    1,
+    "After give up the verb takes -ing, without the e.",
+    "Po give up má sloveso -ing, bez e."
+   ],
+   [
+    2,
+    "It is, so the tag is isn’t it?",
+    "It is, proto je dovětek isn’t it?"
+   ],
+   [
+    3,
+    "Before the verb we need a noun: educate + -ion.",
+    "Před slovesem je podstatné jméno: educate + -ion."
+   ]
+  ]
+ },
  "hid-mat-test-9": {
   "ex": {
    "type": "quiz",

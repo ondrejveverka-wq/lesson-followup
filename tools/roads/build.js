@@ -7,6 +7,7 @@
      quiz with two or four options: one field fewer or more, the wrong ones after the right one
      dialogue  Name: text with {answer/answer} | Czech | reason | Czech reason   (one gap in a line; a line without a gap has only the Czech; - as Name = no name)
      circle  text with {right/wrong/wrong} | Czech | reason | Czech reason        order: the sentence | Czech | reason | Czech reason
+   Reading (…-readings.txt): # name | level | topic | title | Czech title | instruction, then p: paragraph, ? question | right | wrong | wrong | Czech | reason | Czech reason, w word|other form | meaning | example | Czech
    Listening: # name | level | topic | title | Czech title | description, then before:, Name/voice: text, ? question (as quiz, 2 to 4 options),
    an option can be a picture: pic:1f511 a key (file in practice/img/tw, then its name for results and screen readers),
    same: name of an exercise, instead of the Name/voice lines: the same recording and text with new questions (tools/roads/9-reused-listenings.txt),
@@ -70,6 +71,17 @@ for (const l of read('listenings')) {
   else if (l.startsWith('w ')) e.words.push(cut(l.slice(2), 4));
   else if ((m = l.match(/^(\S+)\/([fm]\d): (.+)$/))) { if (!e.speakers.includes(m[1])) e.speakers.push(m[1]); e.lines.push([m[1], m[3]]); scripts[k].push([m[2], m[3]]); }
   else die('what is this: ' + l);
+}
+for (const l of read('readings')) {
+  if (!l.trim()) continue;
+  if (l.startsWith('# ')) {
+    const [name, level, topic, title, czTitle, desc] = cut(l.slice(2), 6); k = name; if (out[k]) die('twice: ' + k);
+    e = out[k] = { type: 'story', exam: true, level, pack: topic, area: 'other', tags: ['reading', topic.toLowerCase()], title, description: desc, instructions: desc, pages: [[]], gloss: {}, items: [] }; titles[title] = czTitle;
+  } else if (l.startsWith('p: ')) e.pages[0].push(l.slice(3));
+  else if (l.startsWith('w ')) { const [w, ...g] = cut(l.slice(2).replace(/(\S)\|(\S)/g, '$1\u0001$2'), 4); e.gloss[w.replace(/\u0001/g, '|')] = g; }
+  else if (l.startsWith('? ')) { /* the options keep their order on the page, so the right one is moved here */
+    const p = cut(l.slice(2), 7), i = e.items.length, at = (i * 2 + k.length) % 3, o = p.slice(2, 4); o.splice(at, 0, p[1]); why.push([k, i, p[5], p[6]].join('|')); e.items.push({ q: p[0], options: o, answer: at, cz: p[4] }); tr(p[0], p[4]);
+  } else die('what is this: ' + l);
 }
 for (const x of Object.values(out)) { delete x.n; delete x.choices; }
 /* a quoted piece in a reason of a listening must be in the recording, word for word */

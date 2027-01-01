@@ -274,6 +274,14 @@
     var tchr = false; try { var tj = JSON.parse(localStorage.getItem('lf-teacher') || 'null'); tchr = !!(tj && tj.token); } catch (e) {}
     var mp = mk('a', 'pg-go', tchr ? 'My students \u203A' : 'My progress and homework \u203A'); mp.href = tchr ? '../teacher.html' : 'account.html'; c.append(mp); /* a signed-in teacher gets the teacher's page, not the student account (26 Dec 2026) */
     wrap.append(c);
+    /* the big roads somebody is on (practice/roads.html, 1 Jan 2027) */
+    var rn = { b1: 'B1', maturita: 'maturita', 'b2-first': 'B2 First' }, roff = jget('lf-road-off', null) || {}, rdone = (jget('lf-done', null) || []).map(function (x) { return String(x).split('|')[0]; });
+    if (!tchr) Object.keys(rn).forEach(function (k) {
+      if (roff[k] || rdone.indexOf('road-' + k + '-go') < 0) return;
+      var n = rdone.filter(function (x, i) { return x.indexOf('road-' + k + '-n') === 0 && rdone.indexOf(x) === i; }).length;
+      var d = mk('div', 'progcard pg-rd'); d.append(mk('h3', 'pg-h', 'Your ' + rn[k] + ' road'), mk('p', 'pg-sub', n ? n + (n === 1 ? ' practice' : ' practices') + ' done. The next one takes about ten minutes.' : 'Your first practice takes about ten minutes.'));
+      var g = mk('a', 'pg-go', 'Continue \u203A'); g.href = 'road-' + k + '.html'; d.append(g); wrap.append(d);
+    });
     /* card 2: the exercise I opened and did not finish */
     if (l) {
       var u = mk('div', 'progcard pg-nf'); u.append(mk('h3', 'pg-h', 'Not finished'));
@@ -332,7 +340,7 @@
     helperPills(); whenSync(hwBanner);
     if (cardSlot) cardSlot.append(card(stamps(), false), progressBox()); /* below the introduction: coffee card, streak, then Not finished (Ondrej's choice, 28 Dec 2026) */
     /* back from an exercise, or the page was left open overnight: the browser shows the old page from memory, so draw the streak again */
-    var sig = function () { return [dkey(Date.now()), S.get('lf-days', ''), S.get('lf-streak', ''), S.get('lf-last', '')].join('|'); }, drawn = sig();
+    var sig = function () { return [dkey(Date.now()), S.get('lf-days', ''), S.get('lf-streak', ''), S.get('lf-last', ''), S.get('lf-done', '').length].join('|'); }, drawn = sig();
     var again = function () { var o = document.querySelector('.progrow'), s = sig(); if (!o || s === drawn) return; drawn = s; o.replaceWith(progressBox()); };
     window.addEventListener('pageshow', again); document.addEventListener('lf-progress', again); document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') again(); });
     softReveal();
