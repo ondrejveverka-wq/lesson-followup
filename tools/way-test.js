@@ -96,8 +96,16 @@ const bad = [], day = (n) => { const d = new Date(Date.now() - n * 864e5); retur
     await p.click('#way .tm summary'); t.is(/You/.test(await t.text()), 'mistakes are not shown'); await t.shot('mistakes');
     if (off) { await t.open('#type-' + off.id); for (const i of await p.$$('#tform input')) await i.fill('999'); t.is((await p.textContent('#tsum')) === String(exam.parts.reduce((a, x) => a + x.pt, 0)), 'more points than possible'); for (const i of await p.$$('#tform input')) await i.fill('5'); await p.click('#tform .go'); await p.waitForURL((v) => v.searchParams.get('end')); await p.waitForSelector('#way .card'); t.is(/50 of/.test(await t.text()), 'typed points are not shown at the end of the practice'); await t.open('#test'); await p.waitForSelector('#way .pbar'); t.is(((await key(off.id)) || [])[1] === 5, 'typed points are not kept'); await t.shot('chart'); }
   });
+  await student('the page Roads', PH, {}, async (t) => {
+    const { p } = t, roads = async (w) => { await p.goto(base + 'roads.html'); await p.waitForSelector('#way .goal3'); t.is(await p.evaluate(() => !!document.querySelector('.lf-menu a[data-k=roads][aria-current]')), 'the menu does not mark Roads'); await t.shot(w); };
+    await roads('first'); t.is(/Choose your road/.test(await t.text()) && !(await p.$('#way .next')), 'a first visit shows a road already started');
+    await p.click(`#way .rw[href="road-${id}.html"]`); await p.waitForSelector('#way .next .go'); await t.play(go(t));
+    await roads('one'); t.is(/1 of \d+ practices done/.test(await t.text()) && (await p.$$('#way .next')).length === 1, 'the started road is not on top');
+    await p.goto(base + 'index.html'); await p.waitForSelector('.pg-rd'); await p.$eval('.pg-rd', (e) => e.scrollIntoView({ block: 'center' })); await t.shot('home'); await p.click('.pg-rd .pg-go'); await p.waitForSelector('#way .next .go');
+    await p.evaluate((i) => localStorage.setItem('lf-road-off', JSON.stringify({ [i]: 1 })), id); await roads('left'); t.is(!(await p.$('#way .next')) && /Come back/.test(await t.text()), 'a road somebody left is still on top');
+  });
   await student('another device', PH, { 'lf-done': some }, async (t) => { const k = some[3].split('|')[0]; await t.p.goto(base + `e/${k}.html?way=${id}&p=1.1&s=1`); await t.p.waitForSelector('.playstage'); let last = ''; for (let i = 0; i < 2500 && last !== 'finished'; i++) { last = await t.p.evaluate(step); await t.p.waitForTimeout(20); } await t.p.waitForTimeout(200); await t.p.click('.fin .row a.go'); await t.p.waitForSelector('#way .next'); });
   await b.close(); server.close();
   if (bad.length) { console.log(bad.join('\n') + `\n\n${bad.length} problems on the road ${id}`); process.exit(1); }
-  console.log(`road ${id}: ${all ? 'every practice, ' : ''}${exam ? 'eight' : 'seven'} students, all fine`);
+  console.log(`road ${id}: ${all ? 'every practice, ' : ''}${exam ? 'nine' : 'eight'} students, all fine`);
 })();

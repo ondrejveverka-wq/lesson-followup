@@ -205,3 +205,21 @@ html:not(#z):not(#z):not(#y) body[data-sec] #way .it input{flex:none!important;w
 html:not(#z):not(#z):not(#y) body[data-sec] #way .it input[type="date"]{width:170px!important}
 html:not(#z):not(#z):not(#y) body[data-sec] #way ol.rules{list-style:none!important}
 @media(min-width:900px){html:not(#z):not(#z):not(#y) body[data-sec] #way{grid-template-columns:400px 1fr!important;gap:16px 36px!important}html:not(#z):not(#z):not(#y) body[data-sec] #way .side{align-self:start!important}html:not(#z):not(#z):not(#y) body[data-sec] #way h1{font-size:44px!important}html:not(#z):not(#z):not(#y) body[data-sec] #way .learn h1,html:not(#z):not(#z):not(#y) body[data-sec] #way.one .card h1{font-size:30px!important}html:not(#z):not(#z):not(#y) body[data-sec] #way .map{zoom:1.15!important}html:not(#z):not(#z):not(#y) body[data-sec] #way .road{padding:26px 0 28px!important}html:not(#z):not(#z):not(#y) body[data-sec] #way .main2{padding-top:66px!important}}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .mine{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:14px!important;margin-top:12px!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .mine .next{margin:0!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .mine .meter{background:rgba(255,255,255,.22)!important;margin:12px 0 4px!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .mine .meter b{background:#F5C842!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .goal3{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:16px!important;margin-top:16px!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .gr{display:block!important;margin:0!important;background:var(--card)!important;border:1.5px solid var(--ln)!important;border-radius:18px!important;padding:18px!important;box-shadow:0 4px 0 rgba(201,164,92,.3)!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .gr .h{display:flex!important;gap:12px!important;align-items:center!important;margin-bottom:8px!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .gr .h svg{width:34px!important;height:34px!important;stroke-width:1.7!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .gr h2{font-size:22px!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .rw{display:flex!important;gap:12px!important;align-items:center!important;min-height:60px!important;padding:9px 0!important;margin-top:8px!important;border-top:1px solid var(--tr)!important;text-decoration:none!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .rw>span{flex:1!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .rw b{font-size:17px!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .rw em{flex:none!important;font-style:normal!important;font-weight:700!important;font-size:15px!important;padding:8px 16px!important;border-radius:999px!important;background:#F5C842!important;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .rw em.on{background:#DDEFE4!important;color:#17603C!important;-webkit-text-fill-color:#17603C!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .later{border-top:1px solid var(--tr)!important;padding-top:10px!important;margin-top:8px!important;font-size:14px!important;color:var(--br)!important;-webkit-text-fill-color:var(--br)!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .help{display:flex!important;gap:14px!important;align-items:center!important;flex-wrap:wrap!important}
+html:not(#z):not(#z):not(#y) body[data-sec] #way .help p{flex:1 1 220px!important}
+@media(min-width:800px){html:not(#z):not(#z):not(#y) body[data-sec] #way .goal3{grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:start!important}html:not(#z):not(#z):not(#y) body[data-sec] #way .mine.two{grid-template-columns:1fr 1fr!important}}

@@ -209,6 +209,7 @@
     var a = el('a', 'btn go', 'Show me ' + lvl + ' exercises'); a.href = 'index.html?level=' + lvl + '#browse';
     var r = el('button', 'btn ghost', 'Take the test again'); r.type = 'button'; r.onclick = function () { chooser(); };
     var p = el('div', 'lvbtns'); p.append(a, r); root.append(p);
+    if (lvl === 'A2' && !hw) { var rb = el('p', 'sub', 'Do you want to get to B1? The B1 road leads you there step by step, ten minutes at a time. '), ra = el('a', '', 'See the B1 road'); ra.href = 'road-b1.html'; rb.append(ra); root.append(rb); }
     if (hw) sendBox(res);
   }
   function sendBox(res) {

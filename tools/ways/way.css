@@ -205,3 +205,22 @@ dark #way #tclock.low{color:#FFB4AB}
 #way .it input[type="date"]{width:170px}
 #way ol.rules{list-style:none}
 @media(min-width:900px){#way{grid-template-columns:400px 1fr;gap:16px 36px} #way .side{align-self:start} #way h1{font-size:44px} #way .learn h1,#way.one .card h1{font-size:30px} #way .map{zoom:1.15} #way .road{padding:26px 0 28px} #way .main2{padding-top:66px}}
+/* the page Roads */
+#way .mine{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:12px}
+#way .mine .next{margin:0}
+#way .mine .meter{background:rgba(255,255,255,.22);margin:12px 0 4px}
+#way .mine .meter b{background:#F5C842}
+#way .goal3{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:16px}
+#way .gr{display:block;margin:0;background:var(--card);border:1.5px solid var(--ln);border-radius:18px;padding:18px;box-shadow:0 4px 0 rgba(201,164,92,.3)}
+#way .gr .h{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+#way .gr .h svg{width:34px;height:34px;stroke-width:1.7}
+#way .gr h2{font-size:22px}
+#way .rw{display:flex;gap:12px;align-items:center;min-height:60px;padding:9px 0;margin-top:8px;border-top:1px solid var(--tr);text-decoration:none}
+#way .rw>span{flex:1}
+#way .rw b{font-size:17px}
+#way .rw em{flex:none;font-style:normal;font-weight:700;font-size:15px;padding:8px 16px;border-radius:999px;background:#F5C842;color:#0E1A33}
+#way .rw em.on{background:#DDEFE4;color:#17603C}
+#way .later{border-top:1px solid var(--tr);padding-top:10px;margin-top:8px;font-size:14px;color:var(--br)}
+#way .help{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#way .help p{flex:1 1 220px}
+@media(min-width:800px){#way .goal3{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start} #way .mine.two{grid-template-columns:1fr 1fr}}
