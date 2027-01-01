@@ -1,0 +1,191 @@
+# mat-l1-weekend | B1 | Maturita: exam practice | Maturita Part 1: at the weekend | Maturita, část 1: o víkendu | Choose the right picture.
+before: You will hear four short recordings. Choose one picture for each.
+Man/m1: One. What did you eat on the plane?
+Woman/f1: They had chicken, but it was gone before they got to my row. Then they offered me a cheese sandwich.
+Man/m1: That’s not too bad.
+Woman/f1: It was still frozen! In the end the man next to me gave me his banana. I’ve never enjoyed one so much.
+Woman/f1: Two. Where’s the dog?
+Man/m1: I thought he was under the table, as usual.
+Woman/f1: No. And he isn’t on the sofa either. Did you leave the front door open?
+Man/m1: No, look, it’s closed. Wait, what’s that noise? He’s in the bath! How did he get in there?
+Woman/f1: The water’s warm. He isn’t stupid.
+Man/m1: Three. Hi, this is Mark. I’ve just arrived at the camp. It’s great, but I forgot something, and I need your help. The tent’s here, and I’ve even remembered the torch this time.
+Man/m1: But it’s really cold at night, and I left my jumper at home. Well, not at home, on the roof of your car. Is it still there? If not, could you lend me yours? I can buy socks here in the village.
+Girl/f1: Four. Dad, can we get a parrot?
+Dad/m1: No. Parrots live for sixty years. Who’s going to look after it when you’re at university?
+Girl/f1: A horse, then.
+Dad/m1: We live on the fourth floor.
+Girl/f1: Emma’s got a snake, and it only eats once a week.
+Dad/m1: Your mother would move out. But I saw a small tortoise in the pet shop, and it’s quiet, cheap and slow. Just like me.
+Girl/f1: Can we go and get it now?
+? 1. What did the woman eat on the plane? | pic:1f34c a banana | pic:1f357 chicken | pic:1f96a a sandwich | pic:1f34e an apple | Co žena jedla v letadle? | The chicken was gone and the sandwich was frozen: “the man next to me gave me his banana”. | Kuře došlo a sendvič byl zmrzlý, soused jí dal banán.
+? 2. Where is the dog? | pic:1f6c1 a bath | pic:1f6cb a sofa | pic:1f6aa a door | pic:1f6cf a bed | Kde je pes? | “He’s in the bath!” | Je ve vaně.
+? 3. What did Mark forget? | pic:1f9e5 something warm to wear | pic:26fa a tent | pic:1f526 a torch | pic:1f9e6 socks | Co si Mark zapomněl? | He has the tent and the torch, but “I left my jumper at home”. | Stan i baterku má, ale zapomněl svetr.
+? 4. Which animal is the father going to buy? | pic:1f422 a tortoise | pic:1f40d a snake | pic:1f40e a horse | pic:1f426 a bird | Jaké zvíře otec koupí? | He says no to the others, “but I saw a small tortoise in the pet shop”. | Ostatní odmítne, ale viděl v obchodě želvu.
+w row | a line of seats | It was gone before they got to my row. | řada
+w torch | a small electric light that you carry | I’ve even remembered the torch. | baterka
+w tortoise | a slow animal with a hard shell | I saw a small tortoise. | želva (suchozemská)
+ask: What do you always take with you when you travel?
+
+# mat-l1-town | B1 | Maturita: exam practice | Maturita Part 1: in the town | Maturita, část 1: ve městě | Choose the right picture.
+before: You will hear four short recordings. Choose one picture for each.
+Man/m1: One. Have you seen my wallet? I had it when I paid for the coffee.
+Woman/f1: Did you leave it in the café?
+Man/m1: I called them. They’ve found two umbrellas and a pair of glasses, but no wallet.
+Woman/f1: And you’ve looked in the car?
+Man/m1: Twice. Oh, hang on. I gave my coat to you, because you were cold.
+Woman/f1: So you did. There’s something in the pocket. Here you are!
+Woman/f1: Two. This is the news for Saturday. The open-air concert in the park has been cancelled because of the strong wind. The football match will go on as planned, but it’s sold out.
+Woman/f1: If you’d still like to go somewhere, the circus is in town for the last time this year, and there are plenty of tickets. The cinema in Bridge Street stays closed until Monday.
+Man/m1: Three. What would you like to be, Nina?
+Girl/f1: Everybody in my family is a doctor. Mum, Dad, even my brother’s going to be one.
+Man/m1: So you’ll be a doctor too.
+Girl/f1: No way, I can’t look at blood. I used to want to be a singer, but have you heard me sing? I’m going to be a cook. I’ve already made dinner for twelve people.
+Man/m1: Were they all all right the next day?
+Woman/f1: Four. Excuse me, is the post office near here?
+Man/m1: It’s closed today, I’m afraid. What do you need?
+Woman/f1: I want to send this box to my daughter.
+Man/m1: You can do that in the supermarket now. Do you see the church? It’s just behind it.
+Woman/f1: Thank you. I hope they’ve got bigger boxes too. She’s asked me for her guitar.
+? 1. Where did they find the wallet? | pic:1f9e5 in a coat | pic:1f697 in a car | pic:2615 in a café | pic:1f45c in a handbag | Kde našli peněženku? | “I gave my coat to you”, and there is something in the pocket. | Muž půjčil ženě kabát a peněženka byla v kapse.
+? 2. What can people without a ticket do on Saturday? | pic:1f3aa go to the circus | pic:1f3b8 go to a concert | pic:26bd go to a football match | pic:1f3ac go to the cinema | Kam můžou v sobotu lidé bez lístku? | “The circus is in town” and there are plenty of tickets. The match is sold out. | Do cirkusu, lístků je dost. Fotbal je vyprodaný.
+? 3. What is Nina going to be? | pic:1f9d1-200d-1f373 a cook | pic:1f9d1-200d-2695-fe0f a doctor | pic:1f9d1-200d-1f3a4 a singer | pic:1f9d1-200d-1f3eb a teacher | Čím Nina bude? | “I’m going to be a cook”. | Bude kuchařka.
+? 4. Where can the woman send the box today? | pic:1f6d2 in a supermarket | pic:1f4ee in a post office | pic:26ea in a church | pic:1f3e6 in a bank | Kde může žena dnes poslat balík? | “You can do that in the supermarket now”. The church only shows the way. | V supermarketu. Kostel jen ukazuje cestu.
+w cancel | decide that something will not happen | The concert has been cancelled. | zrušit
+w sold out | with no tickets left | The match is sold out. | vyprodaný
+w plenty of | a lot of | There are plenty of tickets. | spousta
+ask: Where do you usually go on Saturdays?
+
+# mat-l2-driver | B1 | Maturita: exam practice | Maturita Part 2: the oldest driver | Maturita, část 2: nejstarší řidička | Are the sentences true or false?
+before: You will hear a journalist talking to Rose Turner. Decide if each sentence is true or false.
+Journalist/m1: Rose, you’re eighty-six, and you passed your driving test last week. Why now?
+Rose/f1: Because of my husband. He always drove, and he said that one driver in the family was enough. Then his eyes got worse, and the doctor told him to stop.
+Journalist/m1: You could take the bus.
+Rose/f1: There’s one bus a day in our village, and it goes at half past six in the morning. At my age I want to sleep until eight.
+Journalist/m1: Who taught you?
+Rose/f1: My granddaughter wanted to, but after one lesson we didn’t speak to each other for a week. So I found a teacher. He was twenty-three, and very patient.
+Journalist/m1: How many lessons did you need?
+Rose/f1: Sixty-two. Most people need about forty-five. I paid for them with the money that I’d saved for a cruise.
+Journalist/m1: Was the test difficult?
+Rose/f1: The theory was easy, because I had time to study. I got all the questions right. In the car I was so nervous that I couldn’t find the seat belt. But then I thought, what can happen? I’ve had five children, I’m not afraid of a car park.
+Journalist/m1: What does your husband say?
+Rose/f1: He’s the worst passenger in the world. He closes his eyes at every corner. But he’s proud of me. He’s told everybody in the village, and the baker too, twice.
+Journalist/m1: Where was your first trip?
+Rose/f1: To the sea. It’s only thirty kilometres, but we hadn’t been there for six years. We ate fish and chips in the car, because it was raining, and it was the best day of the year.
+Journalist/m1: And what’s next?
+Rose/f1: My sister lives in Scotland. My children think it’s too far for me, and they’ve bought us train tickets. I’m going to give them back.
+? 1. Rose’s husband can’t drive any more. | True | False | Rosin manžel už nemůže řídit. | “The doctor told him to stop”. | Lékař mu řekl, ať přestane.
+? 2. There is no bus from Rose’s village. | False | True | Z Rosiny vesnice nejezdí žádný autobus. | “There’s one bus a day”, but it goes too early. | Jeden denně jezdí, ale moc brzy.
+? 3. Rose’s granddaughter gave her most of the lessons. | False | True | Většinu hodin jí dala vnučka. | They had only one lesson together. Then “I found a teacher”. | Spolu měly jen jednu hodinu, pak si našla učitele.
+? 4. Rose needed more lessons than most people. | True | False | Rose potřebovala víc hodin než většina lidí. | She needed 62: “Most people need about forty-five”. | Potřebovala 62, většina lidí asi 45.
+? 5. Rose made some mistakes in the theory test. | False | True | Rose udělala v teorii nějaké chyby. | “I got all the questions right”. | Všechny otázky měla správně.
+? 6. Rose’s husband is relaxed when she drives. | False | True | Rosin manžel je v klidu, když řídí. | “He closes his eyes at every corner”. | V každé zatáčce zavírá oči.
+? 7. They had bad weather on their first trip. | True | False | Na prvním výletě měli špatné počasí. | They ate in the car “because it was raining”. | Jedli v autě, protože pršelo.
+? 8. Rose wants to visit her sister by train. | False | True | Rose chce jet za sestrou vlakem. | The children bought train tickets, but “I’m going to give them back”. | Děti koupily lístky na vlak, ona je vrátí.
+w patient | able to wait and stay calm | He was very patient. | trpělivý
+w seat belt | the belt that protects you in a car | I couldn’t find the seat belt. | bezpečnostní pás
+w cruise | a holiday on a big ship | I’d saved money for a cruise. | okružní plavba
+ask: What would you like to learn when you are old?
+
+# mat-l2-flatmates | B1 | Maturita: exam practice | Maturita Part 2: looking for a flatmate | Maturita, část 2: hledá se spolubydlící | Are the sentences true or false?
+before: You will hear a phone call between Daniel and Hannah. Decide if each sentence is true or false.
+Hannah/f1: Hello?
+Daniel/m1: Hi, my name’s Daniel. I’m calling about the room. Is it still free?
+Hannah/f1: It is. Well, two people have come to see it, but one of them plays the trumpet and the other one never called back.
+Daniel/m1: I don’t play anything. How many people live there?
+Hannah/f1: Two at the moment, Chris and me. Our third flatmate is moving out on the twentieth, because she’s found a job in Vienna. So you could move in on the first of March.
+Daniel/m1: I’d need it a bit earlier, actually. I have to leave my flat on the twenty-fifth of February.
+Hannah/f1: That’s no problem. You’d just pay for the extra days.
+Daniel/m1: And how much is the rent?
+Hannah/f1: Three hundred and eighty euros, and that includes water and the internet. Electricity is extra, about thirty euros a month.
+Daniel/m1: The photos look nice. Is the room really so big?
+Hannah/f1: To be honest, the photos make it look bigger. But there’s a balcony. Nobody sees it in the photos, because Chris’s bike was in the way.
+Daniel/m1: Great, I love sitting outside. Is there any furniture?
+Hannah/f1: A bed and a desk. Our flatmate’s taking her wardrobe with her.
+Daniel/m1: I’ve got one. What about cooking? Do you eat together?
+Hannah/f1: On Sundays. We take turns, and whoever doesn’t cook does the dishes. During the week everybody looks after themselves.
+Daniel/m1: I should tell you that I work nights in a hospital. I sleep until two in the afternoon.
+Hannah/f1: Oh, that’s perfect! Chris works nights too, and I’m at the university all day. You’ll never have to wait for the bathroom.
+Daniel/m1: Can I come and see it tomorrow?
+Hannah/f1: I’m away tomorrow, but Chris will be here after three. I’ll tell him to make some coffee. Just don’t mention football, or you’ll be there until midnight.
+? 1. Daniel is the first person who is interested in the room. | False | True | Daniel je první, kdo má o pokoj zájem. | “Two people have come to see it”. | Pokoj už viděli dva lidé.
+? 2. One of the flatmates is leaving because of work. | True | False | Jedna ze spolubydlících odchází kvůli práci. | “She’s found a job in Vienna”. | Našla si práci ve Vídni.
+? 3. Daniel can’t move in before March. | False | True | Daniel se nemůže nastěhovat dřív než v březnu. | He needs the room on 25 February, and “that’s no problem”. | Potřebuje pokoj od 25. února a nevadí to.
+? 4. Daniel would pay extra for electricity. | True | False | Elektřinu by Daniel platil zvlášť. | “Electricity is extra, about thirty euros a month”. | Elektřina je navíc, asi 30 eur měsíčně.
+? 5. The room is as big as it looks in the photos. | False | True | Pokoj je tak velký, jak vypadá na fotkách. | “The photos make it look bigger”. | Na fotkách vypadá větší.
+? 6. Daniel has to buy a wardrobe. | False | True | Daniel si musí koupit skříň. | There is none in the room, but Daniel says “I’ve got one”. | V pokoji není, ale Daniel už jednu má.
+? 7. The flatmates cook together every day. | False | True | Spolubydlící spolu vaří každý den. | Only “on Sundays”. | Jen v neděli.
+? 8. Chris is going to show Daniel the flat. | True | False | Byt Danielovi ukáže Chris. | Hannah is away, “but Chris will be here after three”. | Hannah bude pryč, po třetí tam bude Chris.
+w flatmate | a person who shares a flat with you | Our third flatmate is moving out. | spolubydlící
+w take turns | do something one after the other | We take turns. | střídat se
+w wardrobe | a piece of furniture for clothes | She’s taking her wardrobe with her. | šatní skříň
+ask: Would you rather live alone or with flatmates?
+
+# mat-l3-chocolate | B1 | Maturita: exam practice | Maturita Part 3: the chocolate factory tour | Maturita, část 3: prohlídka čokoládovny | Answer with three words at most.
+before: You will hear a guide at a chocolate factory. Write three words at most. You can write numbers as numbers.
+Guide/m1: Hello, everyone, and welcome to Hartley’s. I’m Ben, and I’ve worked here for nine years. Before that I was a dentist, and no, that isn’t a joke.
+Guide/m1: The factory was opened by two brothers in nineteen twenty-six. At first they didn’t make chocolate at all. They made soap. When the price of oil went up, they looked for something else to sell.
+Guide/m1: Today two hundred and forty people work here. In the weeks before Christmas there are more than three hundred, and many of them are students.
+Guide/m1: Our chocolate comes in thirty different kinds. The most popular one is milk chocolate with nuts. My favourite is the one with sea salt, and the strangest one, with cheese, was sold only for a month.
+Guide/m1: A few rules before we start. Please leave your coats and bags here, and take off your rings and watches. You’ll get a white hat, and you have to wear it all the time. You can take photos everywhere except in the room where we test new recipes.
+Guide/m1: The tour takes an hour and a half. You can taste as much as you like, but you can’t take anything out in your pockets. We do check.
+Guide/m1: At the end we’ll stop at the shop. If you show your ticket, you’ll get a discount of twenty per cent.
+Guide/m1: And if you want to organise a school trip, please write to my colleague Sarah. Her address is her surname, Bridges, at hartleys dot com. That’s B, R, I, D, G, E, S.
+= 1. What was the guide’s job before? | dentist; a dentist; he was a dentist | Čím byl průvodce dřív? | “Before that I was a dentist”. | Byl zubař.
+= 2. What did the brothers make at first? | soap; soaps | Co bratři vyráběli nejdřív? | “They made soap”. | Mýdlo.
+= 3. How many people work there during the year? | 240; two hundred and forty; two hundred forty; 240 people | Kolik lidí tam přes rok pracuje? | “Two hundred and forty people work here”. More than 300 is only before Christmas. | 240. Přes 300 jen před Vánocemi.
+= 4. What is in the most popular chocolate? | nuts; milk and nuts; milk, nuts; with nuts; milk with nuts; nut | Co je v nejoblíbenější čokoládě? | “Milk chocolate with nuts”. Sea salt is the guide’s favourite. | Ořechy. Mořskou sůl má rád průvodce.
+= 5. What do visitors have to wear? | a white hat; white hat; a hat; hat; a white hats; white hats; hats | Co musí mít návštěvníci na sobě? | “You’ll get a white hat, and you have to wear it all the time”. | Bílou čepici.
+= 6. How long is the tour? | 90 minutes; 1.5 hours; one and a half hours; an hour and a half; 1.5 hour; 1,5 hours; 1 hour 30 minutes; ninety minutes; 1 and a half hours; hour and a half | Jak dlouho trvá prohlídka? | “An hour and a half”. You can also write 90 minutes. | Hodinu a půl. Můžeš napsat i 90 minutes.
+= 7. What do you need to show to get a discount? | ticket; a ticket; your ticket; the ticket; my ticket | Co musíš ukázat, abys dostal slevu? | “If you show your ticket, you’ll get a discount”. | Vstupenku.
+= 8. What is the e-mail address? ___@hartleys.com | bridges; bridges@hartleys.com | Jaká je e-mailová adresa? | “B, R, I, D, G, E, S”. | B, R, I, D, G, E, S.
+w factory | a building where things are made | The factory was opened in 1926. | továrna
+w soap | you wash your hands with it | They made soap. | mýdlo
+w taste | eat a little to find out what it is like | You can taste as much as you like. | ochutnat
+ask: Which factory would you like to visit?
+
+# mat-l3-race | B1 | Maturita: exam practice | Maturita Part 3: a race for everybody | Maturita, část 3: závod pro každého | Answer with three words at most.
+before: You will hear a radio programme about an unusual race. Write three words at most. You can write numbers as numbers.
+Reporter/f1: And now some local news. On the last Sunday in June, the streets of Milbrook will be full of beds. Yes, beds. It’s time for the thirty-first Milbrook Bed Race.
+Reporter/f1: It all started when the local hospital needed money for a new ambulance. Two nurses pushed a bed through the town and asked people for coins. That evening they had four hundred pounds.
+Reporter/f1: The rules are simple. Every team has five members. Four of them push and one lies in the bed, and that one has to wear pyjamas. The bed must have four wheels, and there mustn’t be an engine in it. Somebody tried that in two thousand and nine.
+Reporter/f1: The race is only two kilometres long, but there’s a hill in the middle. At the top of it each team has to stop and drink a glass of milk. Last year’s winners needed eleven minutes.
+Reporter/f1: This year sixty-four teams have already signed up. The oldest person in the race is a teacher, Mr Bell, who is seventy-eight. He won’t be pushing. He says he’s going to read a newspaper.
+Reporter/f1: The race starts at two o’clock in front of the town hall. If you want to watch, come by train, because the car parks will be closed.
+Reporter/f1: The money will go to the children’s library this year. Last year it was the swimming pool.
+Reporter/f1: There are still a few places left. If you’ve got a bed and four strong friends, write to the organiser, Mrs Jacobs. Her address is her surname, which is J, A, C, O, B, S, at milbrook dot com.
+= 1. In which month is the race? | June; in June; june | Ve kterém měsíci se závod koná? | “On the last Sunday in June”. | V červnu.
+= 2. What did the hospital need money for? | an ambulance; ambulance; a new ambulance; new ambulance; for an ambulance; for a new ambulance | Na co nemocnice potřebovala peníze? | “The local hospital needed money for a new ambulance”. | Na novou sanitku.
+= 3. How many people are there in one team? | 5; five; five people; 5 people | Kolik lidí je v jednom týmu? | “Every team has five members”: four push and one lies in the bed. | Pět: čtyři tlačí a jeden leží.
+= 4. What must the person in the bed wear? | pyjamas; pajamas | Co musí mít na sobě člověk v posteli? | “That one has to wear pyjamas”. | Pyžamo.
+= 5. What do the teams drink on the way? | milk; glass of milk | Co týmy cestou pijí? | “A glass of milk” is four words, so write only milk. | Mléko. „A glass of milk“ jsou čtyři slova, stačí milk.
+= 6. Where does the race start? | town hall; the town hall; at the town hall; outside the town hall | Kde závod začíná? | “In front of the town hall”. Two words are enough. | Před radnicí. Stačí dvě slova: town hall.
+= 7. Who will get the money this year? | the children’s library; children’s library; library; the library; a library; childrens library; the childrens library | Kdo letos dostane peníze? | “The money will go to the children’s library this year”. The swimming pool was last year. | Dětská knihovna. Bazén byl loni.
+= 8. What is the e-mail address? ___@milbrook.com | jacobs; jacobs@milbrook.com | Jaká je e-mailová adresa? | “J, A, C, O, B, S”. | J, A, C, O, B, S.
+w sign up | put your name on a list to take part | Sixty-four teams have signed up. | přihlásit se
+w engine | the part that makes a car move | There mustn’t be an engine in it. | motor
+w town hall | the building where the mayor works | It starts in front of the town hall. | radnice
+ask: Is there an unusual event in your town?
+
+# mat-l4-daily | B1 | Maturita: exam practice | Maturita Part 4: four moments in a day | Maturita, část 4: čtyři chvíle jednoho dne | Choose A, B, C or D.
+before: You will hear four short recordings. Choose one answer for each.
+Man/m1: One. Good morning, this is a message for Mrs Lane. I’m calling from Oakley Garage. We’ve repaired the lights on your car, and you can pick it up after three. The good news is that it was cheaper than we thought. But our computer isn’t working today, so we can’t take cards. Please bring cash.
+Woman/f1: Two. How was the concert?
+Man/m1: The band was fantastic, and we had seats in the second row.
+Woman/f1: So why are you making that face?
+Man/m1: There was a very tall man in the first row. I listened to a great concert and saw the back of somebody’s head.
+Woman/f1: Three. I’m thinking of giving up my French course.
+Man/m1: Is it too difficult?
+Woman/f1: No, I’m one of the best there. And the teacher’s lovely.
+Man/m1: Is it the money?
+Woman/f1: My company pays for it. It’s just that I’m never going to use it. We’re moving to Spain in the summer.
+Man/m1: Then why don’t you ask them to pay for Spanish?
+Teacher/f1: Four. Before you go home, one more thing about the trip on Friday. We’ll meet at the school at seven, not at the station. You don’t need any food, because lunch is paid for. It’s going to be sunny, so you can leave your umbrellas at home too. But last year half of you came in sandals, and we’ll be walking in the forest for three hours. So, please, good shoes. I don’t want to carry anybody again.
+? 1. What does the man want Mrs Lane to do? | pay in cash | come before three | pay more than they agreed | bring her computer | Co muž chce po paní Laneové? | “We can’t take cards. Please bring cash”. | Nemůžou brát karty, má přinést hotovost.
+? 2. What was the problem at the concert? | The man couldn’t see well. | The music was bad. | The seats were too far from the band. | The man came late. | Jaký byl na koncertě problém? | He “saw the back of somebody’s head”. | Celý koncert viděl jen cizí hlavu.
+? 3. Why does the woman want to stop learning French? | She won’t need it. | It is too hard for her. | It costs too much. | She doesn’t like the teacher. | Proč chce žena přestat s francouzštinou? | “I’m never going to use it”: she is moving to Spain. | Nikdy ji nepoužije, stěhuje se do Španělska.
+? 4. What should the students bring on Friday? | good shoes | lunch | an umbrella | money for the train | Co si mají studenti v pátek vzít? | “So, please, good shoes”. Lunch is paid for and it will be sunny. | Dobré boty. Oběd je zaplacený a bude slunečno.
+w pick up | go somewhere and get something | You can pick it up after three. | vyzvednout
+w give up | stop doing something | I’m thinking of giving up my French course. | přestat s, vzdát
+w cash | money in coins and notes | Please bring cash. | hotovost
+ask: Have you ever had a bad seat at a concert?
