@@ -6,7 +6,7 @@
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
   /* progress.js: asks the browser to keep the data, counts days, optional account sync (26 Dec 2026) */
-  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=c246fee6', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
+  try { var ps = document.createElement('script'); ps.src = new URL('../assets/progress.js?v=2f7a6ea1', (document.currentScript && document.currentScript.src) || location.href).href; ps.async = true; document.head.append(ps); } catch (e) {}
   var mk = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
   /* Practice is already dark: the site-wide dark-mode filter would invert it to a pale, unreadable page (9 Dec fix). */
@@ -232,6 +232,8 @@
       if (s.last !== today) { var sn = streakNow(); s.n = sn ? sn + 1 : 1; s.last = today; S.set('lf-streak', JSON.stringify(s)); }
       if (ds.indexOf(today) < 0) { ds.push(today); S.set('lf-days', JSON.stringify(ds.slice(-400))); }
       if (!window.EX_HID) window.lfMistakes.note(slug, sc);
+      /* the newest result of every exercise, for the big roads (practice/way.js): slug -> [right, all, day]. Only in this browser. */
+      if (sc && sc.total) { var rs = jget('lf-res', {}) || {}; delete rs[slug]; rs[slug] = [sc.right, sc.total, today]; var rk = Object.keys(rs); rk.slice(0, Math.max(0, rk.length - 1500)).forEach(function (k) { delete rs[k]; }); S.set('lf-res', JSON.stringify(rs)); }
       if (window.lfSync) { if (window.lfSync.doneLog) window.lfSync.doneLog(slug); window.lfSync.changed(); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
     }
   };

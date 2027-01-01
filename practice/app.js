@@ -1734,6 +1734,15 @@ function startPlayer() {
   const back = el('a', 'btn ghost backbtn'); back.innerHTML = '← <span class="lbl">' + (plq ? 'Playlist' : 'All exercises') + '</span>';
   back.href = plq ? 'playlist.html?' + plq : 'index.html#browse';
   if (!plq) back.onclick = toList;
+  /* a big road (practice/way.js): ?way=b1&p=1.4&s=2 = step 3 of practice 4 in stage 1, the plan is in lf-way. ?from=b1 = an extra exercise opened from the road's Practise tab */
+  const WY = (() => {
+    const q = new URLSearchParams(location.search), id = q.get('way') || q.get('from') || ''; if (!/^[a-z0-9-]{2,20}$/.test(id) || plq) return null;
+    const home = 'road-' + id + '.html'; if (!q.get('way')) return { id, home: home + '#practise' };
+    let pl = null; try { pl = (JSON.parse(localStorage.getItem('lf-way') || '{}') || {})[id]; } catch (e) { /* no storage */ }
+    const i = +q.get('s'), on = !!(pl && pl.p === q.get('p') && Array.isArray(pl.s) && pl.s[i] && pl.s[i][1] === slug);
+    return { id, home, p: on ? pl.p : '', s: on ? pl.s : [], i };
+  })();
+  if (WY) { back.innerHTML = '← <span class="lbl">My road</span>'; back.href = WY.home; back.onclick = null; back.title = 'Back to my road'; }
   back.title = plq ? 'Back to the playlist' : 'Back to all exercises';
   const title = el('h1', 'title', ex.title);
   if (ex.icon && !(/tw\/1f1[e-f]/.test(ex.icon) && !/countr|nationalit|capital|flag|europe|world|czech|brit|engl|ameri|usa|fran|german|ital|spanish|spain|japan|polish|slovak|travel|abroad/i.test(ex.title))) title.prepend(Object.assign(el('img', 'hero-ic'), { src: picSrc(ex.icon), alt: '' }));
@@ -2017,6 +2026,21 @@ function startPlayer() {
         if (RN) box.querySelectorAll('.topicend').forEach((x) => x.remove());
         all.remove();
       }
+      if (WY && !hwCode && !autoCode) {
+        box.querySelectorAll('.topicend').forEach((x) => x.remove()); all.remove();
+        const w = new URLSearchParams({ way: WY.id, p: WY.p || '' }), go = el('a', 'btn go finnext'), nx = WY.p ? WY.s[WY.i + 1] : null;
+        if (!WY.p) { go.textContent = WY.home.includes('#') ? 'Back to Practise →' : 'Back to my road →'; go.href = WY.home; row.replaceChildren(...(WY.home.includes('#') ? [go, nextB] : [go])); nextB.className = 'btn ghost finnext'; }
+        else {
+          pathSay = el('div', 'pathsay'); const dots = el('div', 'pathdots'); WY.s.forEach((x, i) => dots.append(el('i', i <= WY.i ? 'on' : ''))); pathSay.append(dots, el('b', '', `${WY.i + 1} of ${WY.s.length} steps done`));
+          if (nx) { go.textContent = nx[0] === 'c' ? 'Next: the rule →' : 'Next step →'; go.href = nx[0] === 'c' ? `${WY.home}?p=${WY.p}&s=${WY.i + 1}` : `e/${nx[1]}.html?${w}&s=${WY.i + 1}`; }
+          else {
+            go.textContent = 'Finish →'; go.href = `${WY.home}?p=${WY.p}&end=1`;
+            const m = /^(\d+)\.(\d+)$/.exec(WY.p); /* "5 easy minutes" (p = w) move nobody forward */
+            if (m) try { const k = `road-${WY.id}-n${m[1]}x${m[2]}`, d = JSON.parse(localStorage.getItem('lf-done') || '[]') || []; if (!d.some((x) => String(x).split('|')[0] === k)) { const t = new Date(); d.push(k + '|' + t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0')); localStorage.setItem('lf-done', JSON.stringify(d)); if (window.lfSync) window.lfSync.changed(); } } catch (e) { /* no storage */ }
+          }
+          row.classList.add('pathrow'); row.replaceChildren(go);
+        }
+      }
       /* 27 Dec 2026: homework has an end. The last (or only) exercise says so, and an exercise from outside the homework is only a quiet offer */
       if (hwCode && nextB.parentNode) {
         const all3 = !plq || playlistDone();
@@ -2035,7 +2059,7 @@ function startPlayer() {
       try {
         const late = Date.now() - (+localStorage.getItem('lf-acct-pop') || 0) > 14 * 864e5, count = (JSON.parse(localStorage.getItem('lf-done') || '[]') || []).filter((x) => !/^road-/.test(x)).length;
         const whole = !plq || playlistDone();
-        if (late && whole && window.lfWho && window.lfWho.suggestAccount() && (hwCode || count >= 2)) {
+        if (late && whole && !WY && window.lfWho && window.lfWho.suggestAccount() && (hwCode || count >= 2)) {
           const js = el('script'); js.src = 'account-pop.js?v=e37aa35d'; document.head.append(js);
           const may = () => window.lfAccountPop && window.lfSync && (!hwCode || autoSaved) && (!autoCode || autoSent);
           let shown = false;
@@ -2049,7 +2073,7 @@ function startPlayer() {
           if (hwCode) saving.then(offer);
         }
       } catch (e) { /* no storage: nothing to offer */ }
-      if (sc || hwCode) {
+      if ((sc || hwCode) && !(WY && WY.p)) { /* between two steps of a road there is nothing to send */
         const mlist = () => (missed.length ? '\n\nMistakes:\n' + missed.slice(0, 60).map((m, i) => `${i + 1}. ${m}`).join('\n') + (missed.length > 60 ? `\n… and ${missed.length - 60} more` : '') : (sc && sc.wrong && ex.type === 'memory' ? '\n\n(Memory game: wrong tries are not listed.)' : ''));
         const scoreText = (name) => [`Name: ${name || '(no name)'}`, `Exercise: ${ex.title}${ex.level ? ' (' + ex.level + ')' : ''}`, `Score: ${sc.right} / ${sc.total}`, `Mistakes: ${sc.wrong}`, `Time: ${time}`, `Date: ${new Date().toLocaleString()}`, `Exercise link: ${location.href.split('#')[0]}`, `Code: ${autoCode}`].join('\n') + mlist() + rep();
         const post = (subject, name, message) => fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },

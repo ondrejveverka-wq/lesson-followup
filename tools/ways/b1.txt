@@ -1,0 +1,110 @@
+# b1 | level | B1 | From A2 to B1 | Z úrovně A2 na B1
+lead: Ten minutes at a time, step by step, from A2 to B1. No exam, no dates. Every step has a clear explanation. Speaking and longer writing are not part of it. | Vždy deset minut, krok za krokem, z úrovně A2 na B1. Žádná zkouška, žádné termíny. Každý krok má jasné vysvětlení. Mluvení a delší psaní v ní nejsou.
+
+= You and your day | Ty a tvůj den | tell people about your day and ask about theirs | vyprávět o svém dni a zeptat se druhých na ten jejich | Home and family
+
+- Every day: I work, she works | Každý den: I work, she works
+short: Every day
+topic: topic-present-simple.html
+r: Use the present simple for things you do *every day or every week*, and for things that are always true. | Přítomný čas prostý je pro to, co děláš pravidelně, a pro to, co platí pořád.
+r: After *he, she, it* the verb takes *-s*: she *works*. | Po he, she, it má sloveso koncovku -s.
+r: Questions and negatives need *do* or *does*. Does takes the -s, so the verb stays short: Does she *work*? | Otázka a zápor potřebují do nebo does. Koncovku -s má does, proto sloveso zůstává bez ní.
+x: My brother *works* in Ostrava. | Bratr pracuje v Ostravě.
+x: She *doesn’t eat* meat. | Nejí maso.
+x: What time *do* you *get* up? | V kolik vstáváš?
+learn: ps-negative-gap ps-question-gap
+use: New words | Nová slova | family-quiz
+
+- Be or do? | Be, nebo do?
+short: Be or do?
+topic: topic-present-simple.html
+r: Use *am, is, are* when there is no other verb: with an adjective, a noun or a place. *Are* you tired? He *isn’t* at home. | Am, is, are použij, když ve větě není jiné sloveso: s přídavným jménem, podstatným jménem nebo místem.
+r: Use *do, does* with every other verb: *Do* you *work* here? He *doesn’t like* fish. | S každým jiným slovesem použij do, does.
+r: Never mix them: “Are you work here?” is wrong. | Nikdy je nemíchej: „Are you work here?“ je špatně.
+x: *Is* your sister a nurse? | Je tvoje sestra zdravotní sestra?
+x: *Does* your sister *work* in a hospital? | Pracuje tvoje sestra v nemocnici?
+learn: ps-be-or-do-circle ps-b1-gap
+use: Spelling | Pravopis | spr-s-gap
+
+- A story: sixteen minutes | Příběh: šestnáct minut
+kind: read
+r: Read to the end first. Don’t stop at every new word. | Nejdřív čti až do konce. Nezastavuj se u každého nového slova.
+r: Ask yourself: who, where, and what happened? | Ptej se: kdo, kde a co se stalo?
+r: Then tap the words you don’t know, and answer the questions. | Pak klepni na slova, která neznáš, a odpověz na otázky.
+learn: story-sixteen-minutes-b1
+
+- Now, or every day? | Teď, nebo každý den?
+short: Now or every day
+topic: topic-present-continuous.html
+r: Something is happening *right now*: am, is, are + *-ing*. She *is talking* on the phone. | Něco se děje právě teď: am, is, are + -ing.
+r: It is also for things that are true only *for some time*: I’m *working* from home *this week*. | Používá se i pro to, co platí jen nějakou dobu: tento týden.
+r: Every day, usually, never: present simple. Czech has one form for both, so look for the time words. | Každý den, obvykle, nikdy: přítomný prostý. Čeština má pro obojí jeden tvar, proto hledej slova o čase.
+x: Be quiet, please. The baby *is sleeping*. | Buď prosím potichu. Miminko spí.
+x: The baby usually *sleeps* after lunch. | Miminko po obědě obvykle spí.
+learn: pc-now-gap ps-pc-quiz
+use: New words | Nová slova | family-gap
+
+- Know, want, like: no -ing | Know, want, like: bez -ing
+short: Know, want, like
+topic: topic-present-continuous.html
+r: Some verbs say what we *know, feel or have*, not what we do: know, understand, believe, want, need, like, belong. | Některá slovesa neříkají, co děláme, ale co víme, cítíme nebo máme.
+r: With these verbs we normally don’t use -ing, not even with “now”: I *understand* it now. | U nich normálně -ing nepoužíváme, ani když je ve větě now.
+r: *Think* has two meanings. I *think* it’s great = my opinion. I’m *thinking* about my holiday = it’s in my head now. | Think má dva významy: I think = můj názor, I’m thinking about = právě na to myslím.
+x: I *need* some help. | Potřebuju pomoc.
+x: This bag *belongs* to my aunt. | Ta taška patří mojí tetě.
+learn: state-verbs-sort pcs-state-circle
+use: Change the word | Změň slovo | noun-endings-match
+
+- A conversation: you’re new here | Rozhovor: ty jsi tu nový
+kind: listen
+r: Read the questions before you press play. | Než pustíš nahrávku, přečti si otázky.
+r: The first time, listen for the main idea. You don’t need every word. | Napoprvé poslouchej, o co jde. Nepotřebuješ každé slovo.
+r: Listen again and check your answers. | Pusť si to znovu a odpovědi si ověř.
+learn: listen-neighbours-b1
+
+- The order of a question | Pořadí slov v otázce
+short: Question order
+topic: topic-questions.html
+r: The order is: question word + *do, is, have, will …* + person + verb. Where *do you work*? | Pořadí: tázací slovo + do, is, have, will… + osoba + sloveso.
+r: Without a question word it is the same: *Do you work* here? *Are you* ready? | Bez tázacího slova je to stejné.
+r: A small word like *for, to, about* usually stays at the end: Who are you waiting *for*? | Malé slovo jako for, to, about obvykle zůstává na konci.
+x: Why *didn’t you call* me? | Proč jsi mi nezavolal?
+x: What *are they talking about*? | O čem mluví?
+learn: question-order mistake-11-choose
+use: Spelling | Pravopis | spr-ing-circle
+
+- Who called? Who did you call? | Kdo volal? Komu jsi volal?
+short: Who called?
+topic: topic-questions.html
+r: You ask about the person who *did it*: no do, does or did. Who *called* you? | Ptáš se na toho, kdo to udělal: bez do, does, did.
+r: You ask about *somebody else*: you need do, does or did. Who *did you call*? | Ptáš se na někoho druhého: do, does nebo did potřebuješ.
+r: It is the same with *what*: What *happened*? What *did you say*? | S what je to stejné.
+x: Who *lives* here? | Kdo tu bydlí?
+x: Who *do you live* with? | S kým bydlíš?
+learn: who-called-quiz casual-questions-quiz
+use: Rewrite the sentence | Přepiš větu | ask-about-write
+
+check: hid-b1-check-1 hid-b1-check-1w
+
+= A story from the past | Příběh z minulosti | tell a story about a trip | vyprávět příběh z cesty | Travel
+soon: Past simple, past continuous, past perfect | Minulý čas prostý, průběhový a předminulý
+= What you have done | Co máš za sebou | talk about your life and your work so far | mluvit o svém dosavadním životě a práci | Work
+soon: Present perfect, have been doing, used to | Předpřítomný čas, have been doing, used to
+= Plans and ifs | Plány a podmínky | make plans and say what happens if they change | plánovat a říct, co se stane, když se plány změní | Sport and free time
+soon: Future forms, first and second conditional | Budoucnost, první a druhý kondicionál
+= Things around you | Věci kolem tebe | go shopping and say what you need | nakoupit a říct, co potřebuješ | Clothes and shopping
+soon: Articles, much and many, something, all, both | Členy, much a many, something, all, both
+= Describe and compare | Popisování a srovnávání | describe people and say how you feel | popsat lidi a říct, jak se cítíš | People and feelings
+soon: Comparatives, adjectives and adverbs, bored or boring | Stupňování, přídavná jména a příslovce, bored, nebo boring
+= Where and when | Kde a kdy | arrange a meeting and find the way | domluvit schůzku a najít cestu | Places in town
+soon: Prepositions, in, on, by, during, for, while | Předložky, in, on, by, during, for, while
+= Rules and advice | Pravidla a rady | give advice and understand a doctor | poradit a rozumět lékaři | Health and food
+soon: Modal verbs, should and had better, must be and might be | Modální slovesa, should a had better, must be a might be
+= People and what they say | Lidé a co říkají | say what other people think and said | říct, co si myslí a co řekli druzí | Phones and media
+soon: Pronouns, relative clauses, reported speech | Zájmena, vztažné věty, nepřímá řeč
+= How things get done | Jak se věci dělají | sort things out at a bank or a garage | zařídit věci v bance nebo v servisu | Money and services
+soon: Passive voice, have something done, verbs with -ing or to | Trpný rod, have something done, slovesa s -ing nebo to
+= Reasons and results | Důvody a výsledky | explain why something happened | vysvětlit, proč se něco stalo | Nature and weather
+soon: Linking words, so, such, too, enough, to, for, so that | Spojky, so, such, too, enough, to, for, so that
+= Sound natural | Přirozená angličtina | keep a friendly conversation going | udržet přátelský rozhovor | School and learning
+soon: Phrasal verbs, dependent prepositions, tags and “So do I” | Frázová slovesa, předložkové vazby, dovětky a „So do I“
