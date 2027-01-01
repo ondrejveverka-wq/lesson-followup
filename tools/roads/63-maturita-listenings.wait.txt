@@ -122,7 +122,7 @@ w wardrobe | a piece of furniture for clothes | She’s taking her wardrobe with
 ask: Would you rather live alone or with flatmates?
 
 # mat-l3-chocolate | B1 | Maturita: exam practice | Maturita Part 3: the chocolate factory tour | Maturita, část 3: prohlídka čokoládovny | Answer with three words at most.
-before: You will hear a guide at a chocolate factory. Write three words at most. You can write numbers as numbers.
+before: You will hear a guide at a chocolate factory. Write three words at most. You can write numbers as figures (7, not seven).
 Guide/m1: Hello, everyone, and welcome to Hartley’s. I’m Ben, and I’ve worked here for nine years. Before that I was a dentist, and no, that isn’t a joke.
 Guide/m1: The factory was opened by two brothers in nineteen twenty-six. At first they didn’t make chocolate at all. They made soap. When the price of oil went up, they looked for something else to sell.
 Guide/m1: Today two hundred and forty people work here. In the weeks before Christmas there are more than three hundred, and many of them are students.
@@ -145,7 +145,7 @@ w taste | eat a little to find out what it is like | You can taste as much as yo
 ask: Which factory would you like to visit?
 
 # mat-l3-race | B1 | Maturita: exam practice | Maturita Part 3: a race for everybody | Maturita, část 3: závod pro každého | Answer with three words at most.
-before: You will hear a radio programme about an unusual race. Write three words at most. You can write numbers as numbers.
+before: You will hear a radio programme about an unusual race. Write three words at most. You can write numbers as figures (7, not seven).
 Reporter/f1: And now some local news. On the last Sunday in June, the streets of Milbrook will be full of beds. Yes, beds. It’s time for the thirty-first Milbrook Bed Race.
 Reporter/f1: It all started when the local hospital needed money for a new ambulance. Two nurses pushed a bed through the town and asked people for coins. That evening they had four hundred pounds.
 Reporter/f1: The rules are simple. Every team has five members. Four of them push and one lies in the bed, and that one has to wear pyjamas. The bed must have four wheels, and there mustn’t be an engine in it. Somebody tried that in two thousand and nine.

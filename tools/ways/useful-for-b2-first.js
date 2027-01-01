@@ -16,6 +16,7 @@ function place(slug,e){
   const p=e.pack||'',t=e.type;
   if(p==='Spelling rules'&&e.level==='B1'&&OK.includes(t))return 11; /* there is no spelling at B2 yet */
   if(DRILLS.test(slug))return 14;if(/^drill-phrasal/.test(slug))return 12;
+  if(/^words2-/.test(slug))return /gap$/.test(slug)?11:14;if(/^b2w-change/.test(slug))return 2;if(/^b2w-rewrite/.test(slug))return 3;
   if(e.level!=='B2'||!OK.includes(t)||/business|accounting/i.test(p+e.title))return -1;
   let m=slug.match(/^b2[xs]-u([1-4])/);if(m)return +m[1]-1;
   if(THEME.test(p))return 14;

@@ -3891,6 +3891,198 @@ words-nature-gap|2|The tiger is an endangered animal.|ohrožený (druh) = endang
 words-nature-gap|3|We crossed the border without a passport check.|hranice = border
 words-nature-gap|4|We should protect old trees.|chránit = protect
 words-nature-gap|5|Winters by the sea are usually mild.|mírný (o počasí) = mild
+words2-health-quiz|0|The first symptom was a high temperature.|příznak = symptom
+words2-health-quiz|1|This medicine has one unpleasant side effect.|vedlejší účinek = side effect
+words2-health-quiz|2|The doctor said it was an ear infection.|infekce = infection
+words2-health-quiz|3|The surgeon explained the operation to us.|chirurg = surgeon
+words2-health-quiz|4|It was so hot that I thought I would faint.|omdlít = faint
+words2-health-quiz|5|My ankle was swollen for a week.|oteklý = swollen
+words2-health-quiz|6|Stay at home while you are contagious.|nakažlivý = contagious
+words2-health-quiz|7|It took her a month to get over the flu.|dostat se z (nemoci) = get over
+words2-health-quiz|8|You should cut down on salt.|omezit = cut down on
+words2-health-quiz|9|A balanced diet includes fruit and vegetables.|vyvážená strava = balanced diet
+words2-health-gap|0|The first symptom was a high temperature.|příznak = symptom
+words2-health-gap|1|The doctor said it was an ear infection.|infekce = infection
+words2-health-gap|2|It was so hot that I thought I would faint.|omdlít = faint
+words2-health-gap|3|Stay at home while you are contagious.|nakažlivý = contagious
+words2-health-gap|4|You should cut down on salt.|omezit = cut down on
+words2-health-gap|5|A balanced diet includes fruit and vegetables.|vyvážená strava = balanced diet
+words2-work-quiz|0|We can’t miss the deadline on Friday.|termín dokončení = deadline
+words2-work-quiz|1|She got a promotion after only a year.|povýšení = promotion
+words2-work-quiz|2|Each applicant had to take a test.|uchazeč = applicant
+words2-work-quiz|3|It is only a temporary job for the summer.|dočasný = temporary
+words2-work-quiz|4|The company made a profit for the first time.|zisk = profit
+words2-work-quiz|5|They want to hire ten new drivers.|přijmout (do práce), najmout = hire
+words2-work-quiz|6|We had to negotiate a better price.|vyjednávat = negotiate
+words2-work-quiz|7|The manager had to resign after the scandal.|podat výpověď, odstoupit = resign
+words2-work-quiz|8|I often work overtime before Christmas.|dělat přesčas = work overtime
+words2-work-quiz|9|He has the right qualifications for the job.|kvalifikace = qualifications
+words2-work-gap|0|We can’t miss the deadline on Friday.|termín dokončení = deadline
+words2-work-gap|1|Each applicant had to take a test.|uchazeč = applicant
+words2-work-gap|2|The company made a profit for the first time.|zisk = profit
+words2-work-gap|3|We had to negotiate a better price.|vyjednávat = negotiate
+words2-work-gap|4|I often work overtime before Christmas.|dělat přesčas = work overtime
+words2-work-gap|5|He has the right qualifications for the job.|kvalifikace = qualifications
+words2-travel-quiz|0|Our itinerary includes three cities.|plán cesty = itinerary
+words2-travel-quiz|1|Iceland is a popular destination now.|cíl cesty = destination
+words2-travel-quiz|2|The village is off the beaten track.|mimo turistické trasy = off the beaten track
+words2-travel-quiz|3|The view from the top is breathtaking.|úchvatný, dechberoucí = breathtaking
+words2-travel-quiz|4|We have to set off before sunrise.|vyrazit (na cestu) = set off
+words2-travel-quiz|5|We had a short stopover in Dubai.|mezipřistání, zastávka = stopover
+words2-travel-quiz|6|You need a vaccination for this country.|očkování = vaccination
+words2-travel-quiz|7|They live on a remote island.|odlehlý = remote
+words2-travel-quiz|8|We spent the whole day sightseeing.|prohlídka památek = sightseeing
+words2-travel-quiz|9|We went to the airport to see off our friends.|vyprovodit (na nádraží, letiště) = see off
+words2-travel-gap|0|Our itinerary includes three cities.|plán cesty = itinerary
+words2-travel-gap|1|The village is off the beaten track.|mimo turistické trasy = off the beaten track
+words2-travel-gap|2|We have to set off before sunrise.|vyrazit (na cestu) = set off
+words2-travel-gap|3|You need a vaccination for this country.|očkování = vaccination
+words2-travel-gap|4|We spent the whole day sightseeing.|prohlídka památek = sightseeing
+words2-travel-gap|5|We went to the airport to see off our friends.|vyprovodit (na nádraží, letiště) = see off
+words2-media-quiz|0|The headline was bigger than the article.|titulek = headline
+words2-media-quiz|1|Always check the source of the information.|zdroj = source
+words2-media-quiz|2|The report was clearly biased.|zaujatý = biased
+words2-media-quiz|3|You never know which video will go viral.|rozšířit se po internetu = go viral
+words2-media-quiz|4|They broadcast the match live every year.|vysílat = broadcast
+words2-media-quiz|5|Writers protested against censorship.|cenzura = censorship
+words2-media-quiz|6|The minister left the press conference early.|tisková konference = press conference
+words2-media-quiz|7|Did you subscribe to his channel?|předplatit si, odebírat = subscribe to
+words2-media-quiz|8|Is this website a reliable source?|spolehlivý = reliable
+words2-media-quiz|9|It was only a rumour, nothing more.|fáma, drb = rumour
+words2-media-gap|0|The headline was bigger than the article.|titulek = headline
+words2-media-gap|1|The report was clearly biased.|zaujatý = biased
+words2-media-gap|2|They broadcast the match live every year.|vysílat = broadcast
+words2-media-gap|3|The minister left the press conference early.|tisková konference = press conference
+words2-media-gap|4|Is this website a reliable source?|spolehlivý = reliable
+words2-media-gap|5|It was only a rumour, nothing more.|fáma, drb = rumour
+words2-feelings-quiz|0|I was relieved to hear you were safe.|(člověk) kterému se ulevilo = relieved
+words2-feelings-quiz|1|Dad was furious about the broken window.|rozzuřený = furious
+words2-feelings-quiz|2|She gets anxious before every flight.|úzkostný, nervózní = anxious
+words2-feelings-quiz|3|I don’t envy people who work at night.|závidět = envy
+words2-feelings-quiz|4|He was ashamed of what he had said.|stydící se za = ashamed of
+words2-feelings-quiz|5|I felt overwhelmed by all the work.|zahlcený (moc věcí najednou) = overwhelmed
+words2-feelings-quiz|6|I baked a cake to cheer up my sister.|rozveselit = cheer up
+words2-feelings-quiz|7|On the first evening I was terribly homesick.|kterému se stýská po domově = homesick
+words2-feelings-quiz|8|We are grateful for your help.|vděčný = grateful
+words2-feelings-quiz|9|She read the letter and burst into tears.|rozplakat se = burst into tears
+words2-feelings-gap|0|I was relieved to hear you were safe.|(člověk) kterému se ulevilo = relieved
+words2-feelings-gap|1|She gets anxious before every flight.|úzkostný, nervózní = anxious
+words2-feelings-gap|2|He was ashamed of what he had said.|stydící se za = ashamed of
+words2-feelings-gap|3|I baked a cake to cheer up my sister.|rozveselit = cheer up
+words2-feelings-gap|4|We are grateful for your help.|vděčný = grateful
+words2-feelings-gap|5|She read the letter and burst into tears.|rozplakat se = burst into tears
+words2-weather-quiz|0|The drought destroyed most of the corn.|sucho = drought
+words2-weather-quiz|1|The heatwave lasted three weeks.|vlna veder = heatwave
+words2-weather-quiz|2|There may be a shower in the afternoon.|přeháňka = shower
+words2-weather-quiz|3|The weather forecast was wrong again.|předpověď počasí = weather forecast
+words2-weather-quiz|4|The road destroyed the habitat of the birds.|přirozené prostředí = habitat
+words2-weather-quiz|5|This kind of lizard is already extinct.|vyhynulý = extinct
+words2-weather-quiz|6|I hope it will clear up before the match.|vyjasnit se = clear up
+words2-weather-quiz|7|Wind is a renewable source of energy.|obnovitelný = renewable
+words2-weather-quiz|8|The landslide blocked the road.|sesuv půdy = landslide
+words2-weather-quiz|9|We waited in the freezing wind for an hour.|mrazivý = freezing
+words2-weather-gap|0|The drought destroyed most of the corn.|sucho = drought
+words2-weather-gap|1|There may be a shower in the afternoon.|přeháňka = shower
+words2-weather-gap|2|The road destroyed the habitat of the birds.|přirozené prostředí = habitat
+words2-weather-gap|3|I hope it will clear up before the match.|vyjasnit se = clear up
+words2-weather-gap|4|The landslide blocked the road.|sesuv půdy = landslide
+words2-weather-gap|5|We waited in the freezing wind for an hour.|mrazivý = freezing
+words2-city-quiz|0|We live on the outskirts of Olomouc.|okraj města = outskirts
+words2-city-quiz|1|The driver didn’t see the pedestrian.|chodec = pedestrian
+words2-city-quiz|2|The landlord wants the money by Friday.|pronajímatel, domácí = landlord
+words2-city-quiz|3|I commute to work by train.|dojíždět = commute
+words2-city-quiz|4|The flat is spacious and full of light.|prostorný = spacious
+words2-city-quiz|5|The station is old and run-down.|zchátralý = run-down
+words2-city-quiz|6|They still pay a mortgage on the house.|hypotéka = mortgage
+words2-city-quiz|7|They bought an old cottage to do up.|zrekonstruovat, opravit = do up
+words2-city-quiz|8|It is a quiet residential area with two parks.|obytná čtvrť = residential area
+words2-city-quiz|9|The town has excellent sports facilities.|vybavení, zázemí = facilities
+words2-city-gap|0|We live on the outskirts of Olomouc.|okraj města = outskirts
+words2-city-gap|1|The landlord wants the money by Friday.|pronajímatel, domácí = landlord
+words2-city-gap|2|The flat is spacious and full of light.|prostorný = spacious
+words2-city-gap|3|They still pay a mortgage on the house.|hypotéka = mortgage
+words2-city-gap|4|It is a quiet residential area with two parks.|obytná čtvrť = residential area
+words2-city-gap|5|The town has excellent sports facilities.|vybavení, zázemí = facilities
+words2-science-quiz|0|More research is needed to be sure.|výzkum = research
+words2-science-quiz|1|It was a breakthrough in medicine.|průlom = breakthrough
+words2-science-quiz|2|This small device measures your sleep.|přístroj, zařízení = device
+words2-science-quiz|3|They will carry out the experiment twice.|provést (pokus, výzkum) = carry out
+words2-science-quiz|4|There is no evidence that it works.|důkazy = evidence
+words2-science-quiz|5|The hospital uses cutting-edge technology.|špičkový, nejmodernější = cutting-edge
+words2-science-quiz|6|Where does the phone store the photos?|ukládat = store
+words2-science-quiz|7|They use artificial intelligence to read old letters.|umělá inteligence = artificial intelligence
+words2-science-quiz|8|Old computers break down more often.|porouchat se = break down
+words2-science-quiz|9|The software was completely out of date.|zastaralý = out of date
+words2-science-gap|0|More research is needed to be sure.|výzkum = research
+words2-science-gap|1|This small device measures your sleep.|přístroj, zařízení = device
+words2-science-gap|2|There is no evidence that it works.|důkazy = evidence
+words2-science-gap|3|Where does the phone store the photos?|ukládat = store
+words2-science-gap|4|Old computers break down more often.|porouchat se = break down
+words2-science-gap|5|The software was completely out of date.|zastaralý = out of date
+words2-crime-quiz|0|The only witness was a taxi driver.|svědek = witness
+words2-crime-quiz|1|The suspect refused to answer.|podezřelý (člověk) = suspect
+words2-crime-quiz|2|The court found him guilty.|vinný = guilty
+words2-crime-quiz|3|Why do people commit a crime like this?|spáchat zločin = commit a crime
+words2-crime-quiz|4|He got a two-year sentence.|trest (rozsudek) = sentence
+words2-crime-quiz|5|There was a burglary in our street.|vloupání = burglary
+words2-crime-quiz|6|They won’t get away with this.|(beztrestně) projít někomu = get away with
+words2-crime-quiz|7|The book is about inequality between rich and poor.|nerovnost = inequality
+words2-crime-quiz|8|The centre helps homeless people.|bez domova = homeless
+words2-crime-quiz|9|If you copy it, you break the law.|porušit zákon = break the law
+words2-crime-gap|0|The only witness was a taxi driver.|svědek = witness
+words2-crime-gap|1|The court found him guilty.|vinný = guilty
+words2-crime-gap|2|He got a two-year sentence.|trest (rozsudek) = sentence
+words2-crime-gap|3|They won’t get away with this.|(beztrestně) projít někomu = get away with
+words2-crime-gap|4|The centre helps homeless people.|bez domova = homeless
+words2-crime-gap|5|If you copy it, you break the law.|porušit zákon = break the law
+words2-arts-quiz|0|The plot was hard to follow.|děj = plot
+words2-arts-quiz|1|I read a review before I buy a book.|recenze = review
+words2-arts-quiz|2|The sequel was worse than the first film.|pokračování = sequel
+words2-arts-quiz|3|I love the lyrics of this song.|text písně = lyrics
+words2-arts-quiz|4|The main character is a retired pilot.|hlavní postava = main character
+words2-arts-quiz|5|The film is based on a true story.|natočený (napsaný) podle = based on
+words2-arts-quiz|6|The novel is set in Prague in 1938.|odehrávající se v = set in
+words2-arts-quiz|7|The soundtrack won an Oscar.|filmová hudba = soundtrack
+words2-arts-quiz|8|It was so gripping that I read all night.|napínavý, strhující = gripping
+words2-arts-quiz|9|Critics called the painting a masterpiece.|mistrovské dílo = masterpiece
+words2-arts-gap|0|The plot was hard to follow.|děj = plot
+words2-arts-gap|1|The sequel was worse than the first film.|pokračování = sequel
+words2-arts-gap|2|The main character is a retired pilot.|hlavní postava = main character
+words2-arts-gap|3|The novel is set in Prague in 1938.|odehrávající se v = set in
+words2-arts-gap|4|It was so gripping that I read all night.|napínavý, strhující = gripping
+words2-arts-gap|5|Critics called the painting a masterpiece.|mistrovské dílo = masterpiece
+words2-money-quiz|0|It took him years to pay off the debt.|dluh = debt
+words2-money-quiz|1|We needed a loan to buy the car.|půjčka = loan
+words2-money-quiz|2|Their income depends on the weather.|příjem = income
+words2-money-quiz|3|I can get by on very little money.|vyžít s (penězi) = get by on
+words2-money-quiz|4|She comes from a wealthy family.|bohatý, zámožný = wealthy
+words2-money-quiz|5|This old coin could be worth a fortune.|mít cenu (hodnotu) = be worth
+words2-money-quiz|6|At this price it is a real bargain.|výhodná koupě = bargain
+words2-money-quiz|7|They want to invest in a small hotel.|investovat = invest
+words2-money-quiz|8|You have to pay tax on your income.|daň = tax
+words2-money-quiz|9|The firm will go bankrupt without help.|zkrachovat = go bankrupt
+words2-money-gap|0|It took him years to pay off the debt.|dluh = debt
+words2-money-gap|1|Their income depends on the weather.|příjem = income
+words2-money-gap|2|She comes from a wealthy family.|bohatý, zámožný = wealthy
+words2-money-gap|3|At this price it is a real bargain.|výhodná koupě = bargain
+words2-money-gap|4|You have to pay tax on your income.|daň = tax
+words2-money-gap|5|The firm will go bankrupt without help.|zkrachovat = go bankrupt
+words2-clothes-quiz|0|She wore a new outfit to the party.|oblečení (jako celek) = outfit
+words2-clothes-quiz|1|Blue and green really suit you.|slušet = suit
+words2-clothes-quiz|2|These jeans don’t fit me any more.|padnout (velikostí) = fit
+words2-clothes-quiz|3|The shoes don’t match your bag.|ladit s = match
+words2-clothes-quiz|4|You can wear casual clothes on Fridays.|neformální, pohodlný = casual
+words2-clothes-quiz|5|My favourite boots are worn out.|obnošený, prošoupaný = worn out
+words2-clothes-quiz|6|There is a hole in the left sleeve.|rukáv = sleeve
+words2-clothes-quiz|7|You don’t have to dress up for dinner.|hezky se obléknout = dress up
+words2-clothes-quiz|8|Wide trousers will be in fashion next year.|být v módě = be in fashion
+words2-clothes-quiz|9|The fabric feels like silk.|látka = fabric
+words2-clothes-gap|0|She wore a new outfit to the party.|oblečení (jako celek) = outfit
+words2-clothes-gap|1|These jeans don’t fit me any more.|padnout (velikostí) = fit
+words2-clothes-gap|2|You can wear casual clothes on Fridays.|neformální, pohodlný = casual
+words2-clothes-gap|3|There is a hole in the left sleeve.|rukáv = sleeve
+words2-clothes-gap|4|Wide trousers will be in fashion next year.|být v módě = be in fashion
+words2-clothes-gap|5|The fabric feels like silk.|látka = fabric
 b1x-r1-notices-1|0|The adult has to be “in the water”, so watching is not enough.|Dospělý musí být „in the water“, jen se dívat nestačí.
 b1x-r1-notices-1|1|8.15 is half an hour before 8.45.|8.15 je o půl hodiny dřív než 8.45.
 b1x-r1-notices-1|2|“You can have it on Sunday” is a new offer.|„Můžeš ho mít v neděli“ je nová nabídka.
@@ -3956,6 +4148,92 @@ mat-5-short|1|“so slow that I nearly gave up” = boring.|Tak pomalé, že to 
 mat-5-short|2|Changing is not possible; giving it away is.|Výměna nejde, darovat ano.
 mat-5-short|3|Age is a condition, experience is not.|Podmínkou je věk, ne zkušenosti.
 mat-5-short|4|“Text me” = send a message.|„Text me“ = napiš zprávu.
+b2x-u1-repair|0|“turn into” = become; “become” has no “into”.|„turn into“ = změnit se v; po „become“ se „into“ nedává.
+b2x-u1-repair|1|“range from … to …” shows how different the things are.|„range from … to …“ = být v rozmezí od … do.
+b2x-u1-repair|2|The fixed phrase is “do your best”.|Ustálené spojení je „do your best“.
+b2x-u1-repair|3|“think up an idea”; “invent” and “plan” take no “up”.|„think up“ = vymyslet; „invent“ ani „plan“ se s „up“ nepojí.
+b2x-u1-repair|4|“can’t stand” + -ing = hate something.|„can’t stand“ + -ing = nesnášet, nemoct vystát.
+b2x-u1-repair|5|“-ed” for how people feel; “-ing” for what causes it.|„-ed“ říká, jak se člověk cítí, „-ing“, co pocit vyvolává.
+b2x-u1-repair|6|Only “encourage” works as “be … to do something”.|Vazbu „be … to do sth“ tu má jen „encourage“.
+b2x-u1-repair|7|The linking phrase is “as a result”.|Spojovací výraz je „as a result“ = v důsledku toho.
+b2x-u2-lighthouse|0|“an advertisement for a job”.|„an advertisement for“ = inzerát na.
+b2x-u2-lighthouse|1|“look after” = take care of.|„look after“ = starat se o.
+b2x-u2-lighthouse|2|“in spite of” + noun = despite.|„in spite of“ + podstatné jméno = navzdory.
+b2x-u2-lighthouse|3|“so … that” shows a result.|„so … that“ = tak … že.
+b2x-u2-lighthouse|4|“once a week” = one time every week.|„once a week“ = jednou týdně.
+b2x-u2-lighthouse|5|“not … at all” makes a negative stronger.|„not … at all“ = vůbec ne.
+b2x-u2-lighthouse|6|“which” can refer to the whole idea before the comma.|„which“ může odkazovat na celou předchozí myšlenku = což.
+b2x-u2-lighthouse|7|“look forward to” something.|„look forward to“ = těšit se na.
+b2x-u3-cycling|0|After “was” we need an adjective: dangerous.|Po „was“ potřebujeme přídavné jméno: dangerous.
+b2x-u3-cycling|1|The meaning is negative: im- before p.|Význam je záporný: před p je im-.
+b2x-u3-cycling|2|We need the people: residents, in the plural.|Potřebujeme osoby v množném čísle: residents.
+b2x-u3-cycling|3|An adjective after “was not”: expensive.|Po „was not“ přídavné jméno: expensive.
+b2x-u3-cycling|4|After “the … of” comes a noun: loss.|Po „the … of“ patří podstatné jméno: loss.
+b2x-u3-cycling|5|An adverb describes the verb “went up”.|Sloveso „went up“ rozvíjí příslovce.
+b2x-u3-cycling|6|“an” needs a noun: improvement.|Po „an“ patří podstatné jméno: improvement.
+b2x-u3-cycling|7|The text says nobody can imagine it: impossible.|Z textu plyne, že si to nikdo neumí představit: impossible.
+b2w-change-1|0|The noun is “advice” with c; the verb is “advise” with s.|Podstatné jméno je „advice“ s c, sloveso „advise“ s s.
+b2w-change-1|1|treat + -ment makes the noun.|treat + -ment tvoří podstatné jméno.
+b2w-change-1|2|The meaning is negative: un- + healthy.|Význam je záporný: un- + healthy.
+b2w-change-1|3|“All” shows a plural: the people who work there.|„All“ ukazuje na množné číslo: lidé, kteří tam pracují.
+b2w-change-1|4|After “her” comes the noun: experience.|Po „her“ patří podstatné jméno: experience.
+b2w-change-1|5|manage + -ment makes the noun.|manage + -ment tvoří podstatné jméno.
+b2w-change-2|0|depart + -ure makes the noun.|depart + -ure tvoří podstatné jméno.
+b2w-change-2|1|The noun from “fly” is “flight”.|Podstatné jméno od „fly“ je „flight“.
+b2w-change-2|2|suit + -able: right for somebody.|suit + -able = vhodný.
+b2w-change-2|3|We need the person: journalist.|Potřebujeme osobu: journalist.
+b2w-change-2|4|“You can’t trust” shows a negative: unreliable.|„You can’t trust“ ukazuje na zápor: unreliable.
+b2w-change-2|5|An adverb describes the verb “spread”.|Sloveso „spread“ rozvíjí příslovce.
+b2w-change-3|0|“-ed” shows how people feel.|„-ed“ říká, jak se lidé cítí.
+b2w-change-3|1|After “my great” comes a noun.|Po „my great“ patří podstatné jméno.
+b2w-change-3|2|happy changes y to i: happiness.|U „happy“ se y mění na i: happiness.
+b2w-change-3|3|You need both parts: un- and -able.|Potřebuješ obě části: un- i -able.
+b2w-change-3|4|harm + -ful: it does harm.|harm + -ful = škodlivý.
+b2w-change-3|5|After “the … of” comes a noun: pollution.|Po „the … of“ patří podstatné jméno: pollution.
+b2w-change-4|0|The noun is “building”.|Podstatné jméno je „building“.
+b2w-change-4|1|“a shortage of” = there is not enough.|„a shortage of“ = nedostatek něčeho.
+b2w-change-4|2|An adverb before the adjective “easy”.|Před přídavným jménem „easy“ stojí příslovce.
+b2w-change-4|3|“one of the” needs a plural noun.|Po „one of the“ patří množné číslo.
+b2w-change-4|4|An adjective before the noun “work”.|Před podstatným jménem „work“ stojí přídavné jméno.
+b2w-change-4|5|“I deleted it” shows the negative meaning: -less.|„I deleted it“ ukazuje na zápor: -less.
+b2w-change-5|0|The noun from “prove” is “proof” with f.|Podstatné jméno od „prove“ je „proof“ s f.
+b2w-change-5|1|We need the person: burglar.|Potřebujeme osobu: burglar.
+b2w-change-5|2|Before l the negative is il-.|Před l má zápor tvar il-.
+b2w-change-5|3|perform + -ance makes the noun.|perform + -ance tvoří podstatné jméno.
+b2w-change-5|4|“a … of” needs a noun: collection.|„a … of“ potřebuje podstatné jméno: collection.
+b2w-change-5|5|An adverb before the adjective “boring”.|Před přídavným jménem „boring“ stojí příslovce.
+b2x-u4-transform-3|0|“wish” + past perfect for a regret about the past.|„wish“ + předminulý čas pro lítost nad minulostí.
+b2x-u4-transform-3|1|“shouldn’t have” + past participle = it was a mistake.|„shouldn’t have“ + příčestí = neměl jsi to dělat.
+b2x-u4-transform-3|2|“Nobody is as tall as” = he is the tallest.|„Nikdo není tak vysoký“ = je nejvyšší.
+b2x-u4-transform-3|3|Started in the past and still true: present perfect continuous.|Začalo v minulosti a pořád trvá: předpřítomný průběhový čas.
+b2x-u4-transform-3|4|“run out of” = have no more; here the past perfect.|„run out of“ = (někomu) dojít, zde v předminulém čase.
+b2x-u4-transform-3|5|“too … to” = “so … that … couldn’t”.|„too … to“ = „so … that … couldn’t“.
+b2x-u4-transform-3|6|“Would you mind” + -ing is a polite request.|„Would you mind“ + -ing = zdvořilá prosba.
+b2w-rewrite-1|0|In reported speech “will” becomes “would”.|V nepřímé řeči se „will“ mění na „would“.
+b2w-rewrite-1|1|A reported yes/no question: if or whether + normal word order.|Nepřímá zjišťovací otázka: if nebo whether a běžný slovosled.
+b2w-rewrite-1|2|Passive in the past: was + past participle.|Trpný rod v minulosti: was + příčestí minulé.
+b2w-rewrite-1|3|Passive in the future: will be + past participle.|Trpný rod v budoucnosti: will be + příčestí minulé.
+b2w-rewrite-1|4|“is said to be” = people say that it is.|„is said to be“ = říká se, že je.
+b2w-rewrite-2|0|“wish” + past simple for something not true now.|„wish“ + minulý čas pro to, co teď neplatí.
+b2w-rewrite-2|1|“If only” + past perfect for a regret.|„If only“ + předminulý čas pro lítost.
+b2w-rewrite-2|2|“whose” replaces “her”.|„whose“ nahrazuje „her“ = jejíž.
+b2w-rewrite-2|3|Don’t lose the preposition “in”.|Nezapomeň na předložku „in“.
+b2w-rewrite-2|4|“wish somebody would” = you want them to change what they do.|„wish sb would“ = chceš, aby to někdo změnil.
+b2w-rewrite-3|0|“suggest” + -ing, never “to”.|„suggest“ + -ing, nikdy „to“.
+b2w-rewrite-3|1|“be used to” + -ing.|„be used to“ + -ing = být zvyklý.
+b2w-rewrite-3|2|After “despite” comes a noun or -ing.|Po „despite“ stojí podstatné jméno nebo -ing.
+b2w-rewrite-3|3|“in order not to” + verb for a negative purpose.|„in order not to“ + sloveso = aby ne.
+b2w-rewrite-3|4|“succeed in” + -ing.|„succeed in“ + -ing = podařit se.
+b2w-rewrite-4|0|A past condition with a result now: had + participle, then would.|Podmínka v minulosti, výsledek teď: had + příčestí, pak would.
+b2w-rewrite-4|1|“must be” = I am sure it is true.|„must be“ = určitě je.
+b2w-rewrite-4|2|“can’t have” + participle = I am sure it did not happen.|„can’t have“ + příčestí = určitě se to nestalo.
+b2w-rewrite-4|3|“might have” + participle = perhaps it happened.|„might have“ + příčestí = možná se to stalo.
+b2w-rewrite-4|4|“as long as” = only if.|„as long as“ = jen pokud.
+b2w-rewrite-5|0|“have something done” = somebody does it for you.|„have sth done“ = nechat si něco udělat.
+b2w-rewrite-5|1|“had” + the thing + past participle.|„had“ + věc + příčestí minulé.
+b2w-rewrite-5|2|“put off” = postpone, here in the passive.|„put off“ = odložit, zde v trpném rodě.
+b2w-rewrite-5|3|“put up with” = tolerate.|„put up with“ = snášet.
+b2w-rewrite-5|4|“get on well with somebody”.|„get on well with sb“ = dobře s někým vycházet.
 b2x-u1-run|0|“take up” means start a hobby.|„take up“ = začít s koníčkem.
 b2x-u1-run|1|“could hardly” = could only just.|„could hardly“ = sotva dokázal.
 b2x-u1-run|2|Only “persuade” fits “someone to do something” here.|Jen „persuade“ se váže „někoho to do something“ v tomto smyslu.

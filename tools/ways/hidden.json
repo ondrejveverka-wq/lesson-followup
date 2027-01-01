@@ -1459,7 +1459,7 @@
    "title": "Our test, Part 3: the library bus",
    "description": "Answer with three words at most.",
    "audio": "audio/hid-mat-test-3.mp3",
-   "before": "You will hear a radio reporter talking about Nora Blake and her library bus. Write three words at most. You can write numbers as numbers.",
+   "before": "You will hear a radio reporter talking about Nora Blake and her library bus. Write three words at most. You can write numbers as figures (7, not seven).",
    "speakers": [
     "Reporter"
    ],
