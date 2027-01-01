@@ -31514,6 +31514,2200 @@ const ADD = {
    }
   ]
  },
+ "words-home-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Home: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The ___ for this flat is high, but it includes heating. (nájem)",
+    "options": [
+     "rent",
+     "furniture",
+     "ceiling"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We bought all our ___ second-hand. (nábytek)",
+    "options": [
+     "furniture",
+     "neighbour",
+     "stairs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our ___ waters the plants when we are away. (soused, sousedka)",
+    "options": [
+     "neighbour",
+     "ceiling",
+     "suburb"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They are going to ___ next weekend. (nastěhovat se)",
+    "options": [
+     "move in",
+     "tidy up",
+     "repair"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please ___ your room before Grandma comes. (uklidit)",
+    "options": [
+     "tidy up",
+     "move in",
+     "repair"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is a big spider on the ___. (strop)",
+    "options": [
+     "ceiling",
+     "neighbour",
+     "stairs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I always take the ___, because I hate lifts. (schody)",
+    "options": [
+     "stairs",
+     "suburb",
+     "furniture"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is a small but ___ kitchen. (útulný)",
+    "options": [
+     "cosy",
+     "rent",
+     "tidy up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Dad couldn’t ___ the washing machine. (opravit)",
+    "options": [
+     "repair",
+     "move in",
+     "tidy up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We live in a quiet ___ of Brno. (předměstí)",
+    "options": [
+     "suburb",
+     "neighbour",
+     "stairs"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-home-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Home: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The ___ for this flat is high, but it includes heating. (nájem)",
+    "answer": [
+     "rent"
+    ]
+   },
+   {
+    "text": "Our ___ waters the plants when we are away. (soused, sousedka)",
+    "answer": [
+     "neighbour",
+     "neighbor"
+    ]
+   },
+   {
+    "text": "Please ___ your room before Grandma comes. (uklidit)",
+    "answer": [
+     "tidy up",
+     "tidy",
+     "clean up",
+     "clean"
+    ]
+   },
+   {
+    "text": "I always take the ___, because I hate lifts. (schody)",
+    "answer": [
+     "stairs"
+    ]
+   },
+   {
+    "text": "Dad couldn’t ___ the washing machine. (opravit)",
+    "answer": [
+     "repair",
+     "fix",
+     "mend"
+    ]
+   },
+   {
+    "text": "We live in a quiet ___ of Brno. (předměstí)",
+    "answer": [
+     "suburb"
+    ]
+   }
+  ]
+ },
+ "words-school-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "School: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "My favourite ___ is biology. (předmět)",
+    "options": [
+     "subject",
+     "revise",
+     "attend"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She got a good ___ in the history test. (známka)",
+    "options": [
+     "mark",
+     "timetable",
+     "essay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If you ___, you can try again in September. (neudělat zkoušku)",
+    "options": [
+     "fail an exam",
+     "attend",
+     "improve"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have to ___ for tomorrow’s test. (opakovat si)",
+    "options": [
+     "revise",
+     "subject",
+     "fail an exam"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our maths teacher is ___ but fair. (přísný)",
+    "options": [
+     "strict",
+     "degree",
+     "essay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You have to ___ at least ten lessons. (navštěvovat, chodit na)",
+    "options": [
+     "attend",
+     "fail an exam",
+     "subject"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is no free hour in my ___. (rozvrh)",
+    "options": [
+     "timetable",
+     "essay",
+     "mark"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We have to write an ___ about our town. (slohová práce)",
+    "options": [
+     "essay",
+     "timetable",
+     "mark"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He has a ___ in law. (vysokoškolský titul)",
+    "options": [
+     "degree",
+     "strict",
+     "mark"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I want to ___ my English this year. (zlepšit)",
+    "options": [
+     "improve",
+     "fail an exam",
+     "subject"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-school-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "School: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "My favourite ___ is biology. (předmět)",
+    "answer": [
+     "subject"
+    ]
+   },
+   {
+    "text": "If you ___, you can try again in September. (neudělat zkoušku)",
+    "answer": [
+     "fail an exam"
+    ]
+   },
+   {
+    "text": "Our maths teacher is ___ but fair. (přísný)",
+    "answer": [
+     "strict"
+    ]
+   },
+   {
+    "text": "There is no free hour in my ___. (rozvrh)",
+    "answer": [
+     "timetable"
+    ]
+   },
+   {
+    "text": "He has a ___ in law. (vysokoškolský titul)",
+    "answer": [
+     "degree"
+    ]
+   },
+   {
+    "text": "I want to ___ my English this year. (zlepšit)",
+    "answer": [
+     "improve"
+    ]
+   }
+  ]
+ },
+ "words-travel-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Travel: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "You can leave your ___ at reception. (zavazadla)",
+    "options": [
+     "luggage",
+     "journey",
+     "delay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The train had a ___ of forty minutes. (zpoždění)",
+    "options": [
+     "delay",
+     "abroad",
+     "platform"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The train to London leaves from ___ five. (nástupiště)",
+    "options": [
+     "platform",
+     "accommodation",
+     "traffic jam"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ took nine hours. (cesta)",
+    "options": [
+     "journey",
+     "passenger",
+     "luggage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She has never been ___. (v zahraničí, do zahraničí)",
+    "options": [
+     "abroad",
+     "delay",
+     "accommodation"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The price includes ___ and breakfast. (ubytování)",
+    "options": [
+     "accommodation",
+     "platform",
+     "passenger"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "One ___ left his bag on the bus. (cestující)",
+    "options": [
+     "passenger",
+     "traffic jam",
+     "journey"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You have to ___ at the next stop. (vystoupit)",
+    "options": [
+     "get off",
+     "miss",
+     "luggage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Hurry up, or we will ___ the bus! (zmeškat)",
+    "options": [
+     "miss",
+     "get off",
+     "delay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We were stuck in a ___ for an hour. (dopravní zácpa)",
+    "options": [
+     "traffic jam",
+     "platform",
+     "passenger"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-travel-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Travel: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "You can leave your ___ at reception. (zavazadla)",
+    "answer": [
+     "luggage",
+     "baggage"
+    ]
+   },
+   {
+    "text": "The train to London leaves from ___ five. (nástupiště)",
+    "answer": [
+     "platform"
+    ]
+   },
+   {
+    "text": "She has never been ___. (v zahraničí, do zahraničí)",
+    "answer": [
+     "abroad"
+    ]
+   },
+   {
+    "text": "One ___ left his bag on the bus. (cestující)",
+    "answer": [
+     "passenger"
+    ]
+   },
+   {
+    "text": "Hurry up, or we will ___ the bus! (zmeškat)",
+    "answer": [
+     "miss"
+    ]
+   },
+   {
+    "text": "We were stuck in a ___ for an hour. (dopravní zácpa)",
+    "answer": [
+     "traffic jam"
+    ]
+   }
+  ]
+ },
+ "words-work-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Work: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Every ___ gets five weeks of holiday. (zaměstnanec)",
+    "options": [
+     "employee",
+     "part-time",
+     "shift"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The job is interesting, but the ___ is low. (plat)",
+    "options": [
+     "salary",
+     "skill",
+     "apply for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I am going to ___ a job at the airport. (ucházet se o)",
+    "options": [
+     "apply for",
+     "salary",
+     "quit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She has a ___ job in a café. (na částečný úvazek)",
+    "options": [
+     "part-time",
+     "employee",
+     "experience"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You don’t need any ___ for this job. (zkušenosti)",
+    "options": [
+     "experience",
+     "shift",
+     "colleague"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My ___ makes terrible coffee. (kolega, kolegyně)",
+    "options": [
+     "colleague",
+     "employee",
+     "experience"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He decided to ___ his job and travel. (dát výpověď, odejít)",
+    "options": [
+     "quit",
+     "salary",
+     "skill"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My ___ starts at six in the morning. (směna)",
+    "options": [
+     "shift",
+     "employee",
+     "experience"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Cooking is a useful ___. (dovednost)",
+    "options": [
+     "skill",
+     "salary",
+     "quit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He was ___ for three months. (nezaměstnaný)",
+    "options": [
+     "unemployed",
+     "apply for",
+     "quit"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-work-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Work: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Every ___ gets five weeks of holiday. (zaměstnanec)",
+    "answer": [
+     "employee"
+    ]
+   },
+   {
+    "text": "I am going to ___ a job at the airport. (ucházet se o)",
+    "answer": [
+     "apply for"
+    ]
+   },
+   {
+    "text": "You don’t need any ___ for this job. (zkušenosti)",
+    "answer": [
+     "experience"
+    ]
+   },
+   {
+    "text": "He decided to ___ his job and travel. (dát výpověď, odejít)",
+    "answer": [
+     "quit",
+     "leave"
+    ]
+   },
+   {
+    "text": "Cooking is a useful ___. (dovednost)",
+    "answer": [
+     "skill"
+    ]
+   },
+   {
+    "text": "He was ___ for three months. (nezaměstnaný)",
+    "answer": [
+     "unemployed"
+    ]
+   }
+  ]
+ },
+ "words-health-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Health: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "She couldn’t play because of a knee ___. (zranění)",
+    "options": [
+     "injury",
+     "cough",
+     "prescription"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have had this ___ for two weeks. (kašel)",
+    "options": [
+     "cough",
+     "prescription",
+     "surgery"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can’t buy this medicine without a ___. (recept)",
+    "options": [
+     "prescription",
+     "cough",
+     "injury"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It took him a month to ___. (uzdravit se)",
+    "options": [
+     "recover",
+     "lose weight",
+     "take care of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The operation wasn’t ___ at all. (bolestivý)",
+    "options": [
+     "painful",
+     "healthy",
+     "allergic to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Walking to school keeps me ___. (zdravý)",
+    "options": [
+     "healthy",
+     "allergic to",
+     "painful"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The doctor’s ___ is closed on Fridays. (ordinace)",
+    "options": [
+     "surgery",
+     "cough",
+     "injury"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He wants to ___ before the summer. (zhubnout)",
+    "options": [
+     "lose weight",
+     "take care of",
+     "recover"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I am ___ nuts. (alergický na)",
+    "options": [
+     "allergic to",
+     "healthy",
+     "painful"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Nurses ___ the patients day and night. (starat se o)",
+    "options": [
+     "take care of",
+     "lose weight",
+     "recover"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-health-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Health: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "She couldn’t play because of a knee ___. (zranění)",
+    "answer": [
+     "injury"
+    ]
+   },
+   {
+    "text": "You can’t buy this medicine without a ___. (recept)",
+    "answer": [
+     "prescription"
+    ]
+   },
+   {
+    "text": "The operation wasn’t ___ at all. (bolestivý)",
+    "answer": [
+     "painful"
+    ]
+   },
+   {
+    "text": "The doctor’s ___ is closed on Fridays. (ordinace)",
+    "answer": [
+     "surgery"
+    ]
+   },
+   {
+    "text": "I am ___ nuts. (alergický na)",
+    "answer": [
+     "allergic to"
+    ]
+   },
+   {
+    "text": "Nurses ___ the patients day and night. (starat se o)",
+    "answer": [
+     "take care of"
+    ]
+   }
+  ]
+ },
+ "words-shopping-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Shopping: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The ___ wanted her money back. (zákazník, zákaznice)",
+    "options": [
+     "customer",
+     "queue",
+     "receipt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Keep the ___ in case the shoes are too small. (účtenka)",
+    "options": [
+     "receipt",
+     "discount",
+     "customer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Students get a ten per cent ___. (sleva)",
+    "options": [
+     "discount",
+     "queue",
+     "receipt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There was a long ___ at the post office. (fronta)",
+    "options": [
+     "queue",
+     "customer",
+     "discount"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can ___ the jacket within two weeks. (vrátit)",
+    "options": [
+     "return",
+     "deliver",
+     "try on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can I ___ these trousers? (vyzkoušet si)",
+    "options": [
+     "try on",
+     "cash",
+     "afford"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We can’t ___ a new car this year. (dovolit si)",
+    "options": [
+     "afford",
+     "complain",
+     "deliver"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They will ___ the sofa on Tuesday. (doručit)",
+    "options": [
+     "deliver",
+     "return",
+     "cash"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They only take ___, not cards. (hotovost)",
+    "options": [
+     "cash",
+     "try on",
+     "complain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I am going to ___ to the manager. (stěžovat si)",
+    "options": [
+     "complain",
+     "afford",
+     "return"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-shopping-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Shopping: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The ___ wanted her money back. (zákazník, zákaznice)",
+    "answer": [
+     "customer"
+    ]
+   },
+   {
+    "text": "Students get a ten per cent ___. (sleva)",
+    "answer": [
+     "discount"
+    ]
+   },
+   {
+    "text": "You can ___ the jacket within two weeks. (vrátit)",
+    "answer": [
+     "return"
+    ]
+   },
+   {
+    "text": "We can’t ___ a new car this year. (dovolit si)",
+    "answer": [
+     "afford"
+    ]
+   },
+   {
+    "text": "They only take ___, not cards. (hotovost)",
+    "answer": [
+     "cash"
+    ]
+   },
+   {
+    "text": "I am going to ___ to the manager. (stěžovat si)",
+    "answer": [
+     "complain"
+    ]
+   }
+  ]
+ },
+ "words-food-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Food: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The most important ___ is butter. (přísada)",
+    "options": [
+     "ingredient",
+     "meal",
+     "portion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This is my grandmother’s ___. (recept)",
+    "options": [
+     "recipe",
+     "dessert",
+     "ingredient"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "These biscuits ___ like soap. (chutnat)",
+    "options": [
+     "taste",
+     "fry",
+     "raw"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Dinner is my favourite ___. (jídlo)",
+    "options": [
+     "meal",
+     "ingredient",
+     "dessert"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The soup was too ___ for me. (pálivý, ostrý)",
+    "options": [
+     "spicy",
+     "raw",
+     "portion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You shouldn’t eat ___ chicken. (syrový)",
+    "options": [
+     "raw",
+     "spicy",
+     "dessert"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "First ___ the onion in a little oil. (smažit)",
+    "options": [
+     "fry",
+     "taste",
+     "bill"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "One ___ was enough for two people. (porce)",
+    "options": [
+     "portion",
+     "ingredient",
+     "dessert"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m full, but I’ll have a ___. (dezert, moučník)",
+    "options": [
+     "dessert",
+     "recipe",
+     "bill"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The waiter brought us the wrong ___. (účet)",
+    "options": [
+     "bill",
+     "ingredient",
+     "dessert"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-food-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Food: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The most important ___ is butter. (přísada)",
+    "answer": [
+     "ingredient"
+    ]
+   },
+   {
+    "text": "These biscuits ___ like soap. (chutnat)",
+    "answer": [
+     "taste"
+    ]
+   },
+   {
+    "text": "The soup was too ___ for me. (pálivý, ostrý)",
+    "answer": [
+     "spicy"
+    ]
+   },
+   {
+    "text": "First ___ the onion in a little oil. (smažit)",
+    "answer": [
+     "fry"
+    ]
+   },
+   {
+    "text": "I’m full, but I’ll have a ___. (dezert, moučník)",
+    "answer": [
+     "dessert"
+    ]
+   },
+   {
+    "text": "The waiter brought us the wrong ___. (účet)",
+    "answer": [
+     "bill"
+    ]
+   }
+  ]
+ },
+ "words-everyday-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Everyday life: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "I usually ___ before the alarm. (probudit se)",
+    "options": [
+     "wake up",
+     "spend",
+     "charge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who does the ___ in your family? (domácí práce)",
+    "options": [
+     "housework",
+     "run out of",
+     "habit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ getting up early. (být zvyklý na)",
+    "options": [
+     "am used to",
+     "deal with",
+     "spend"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They ___ every Sunday at the cottage. (trávit)",
+    "options": [
+     "spend",
+     "wake up",
+     "am used to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We have ___ milk again. (dojít)",
+    "options": [
+     "run out of",
+     "housework",
+     "appointment"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have a dentist ___ at three. (schůzka, termín)",
+    "options": [
+     "appointment",
+     "habit",
+     "in a hurry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sorry, I can’t talk, I’m ___. (ve spěchu)",
+    "options": [
+     "in a hurry",
+     "housework",
+     "appointment"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t forget to ___ your phone. (nabít)",
+    "options": [
+     "charge",
+     "wake up",
+     "am used to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Reading in bed is a nice ___. (zvyk)",
+    "options": [
+     "habit",
+     "housework",
+     "appointment"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have to ___ a lot of e-mails every day. (řešit, vypořádat se s)",
+    "options": [
+     "deal with",
+     "am used to",
+     "wake up"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-everyday-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Everyday life: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "I usually ___ before the alarm. (probudit se)",
+    "answer": [
+     "wake up"
+    ]
+   },
+   {
+    "text": "I ___ getting up early. (být zvyklý na)",
+    "answer": [
+     "am used to"
+    ]
+   },
+   {
+    "text": "We have ___ milk again. (dojít)",
+    "answer": [
+     "run out of"
+    ]
+   },
+   {
+    "text": "Sorry, I can’t talk, I’m ___. (ve spěchu)",
+    "answer": [
+     "in a hurry"
+    ]
+   },
+   {
+    "text": "Reading in bed is a nice ___. (zvyk)",
+    "answer": [
+     "habit"
+    ]
+   },
+   {
+    "text": "I have to ___ a lot of e-mails every day. (řešit, vypořádat se s)",
+    "answer": [
+     "deal with"
+    ]
+   }
+  ]
+ },
+ "words-people-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "People: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "He was so ___ that he didn’t say a word. (stydlivý)",
+    "options": [
+     "shy",
+     "selfish",
+     "confident"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ask Jana, she is the most ___ person I know. (spolehlivý)",
+    "options": [
+     "reliable",
+     "bald",
+     "generous"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was very ___ of you to pay for everyone. (štědrý)",
+    "options": [
+     "generous",
+     "honest",
+     "selfish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t be ___, leave some cake for the others. (sobecký)",
+    "options": [
+     "selfish",
+     "shy",
+     "bald"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You ___ your mother. (vypadat jako)",
+    "options": [
+     "look like",
+     "get on with",
+     "trust"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ all my classmates. (vycházet s)",
+    "options": [
+     "get on with",
+     "trust",
+     "look like"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can ___ him, he never lies. (věřit, důvěřovat)",
+    "options": [
+     "trust",
+     "get on with",
+     "look like"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She looked ___, but she was nervous. (sebevědomý)",
+    "options": [
+     "confident",
+     "shy",
+     "bald"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My uncle has been ___ since he was thirty. (plešatý)",
+    "options": [
+     "bald",
+     "reliable",
+     "honest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "To be ___, I didn’t like the film. (upřímný, poctivý)",
+    "options": [
+     "honest",
+     "generous",
+     "shy"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-people-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "People: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "He was so ___ that he didn’t say a word. (stydlivý)",
+    "answer": [
+     "shy"
+    ]
+   },
+   {
+    "text": "It was very ___ of you to pay for everyone. (štědrý)",
+    "answer": [
+     "generous"
+    ]
+   },
+   {
+    "text": "You ___ your mother. (vypadat jako)",
+    "answer": [
+     "look like"
+    ]
+   },
+   {
+    "text": "You can ___ him, he never lies. (věřit, důvěřovat)",
+    "answer": [
+     "trust"
+    ]
+   },
+   {
+    "text": "My uncle has been ___ since he was thirty. (plešatý)",
+    "answer": [
+     "bald"
+    ]
+   },
+   {
+    "text": "To be ___, I didn’t like the film. (upřímný, poctivý)",
+    "answer": [
+     "honest"
+    ]
+   }
+  ]
+ },
+ "words-family-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Family: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "I met a ___ I didn’t even know about. (příbuzný)",
+    "options": [
+     "relative",
+     "got divorced",
+     "twin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I am an ___, but I have five cousins. (jedináček)",
+    "options": [
+     "only child",
+     "stepfather",
+     "wedding"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My parents ___ in the same street. (vyrůstat)",
+    "options": [
+     "grew up",
+     "keep in touch",
+     "got divorced"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They ___ two years ago. (rozvést se)",
+    "options": [
+     "got divorced",
+     "bring up",
+     "argue"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My brothers ___ about everything. (hádat se)",
+    "options": [
+     "argue",
+     "keep in touch",
+     "got divorced"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It rained all day at their ___. (svatba)",
+    "options": [
+     "wedding",
+     "stepfather",
+     "twin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It isn’t easy to ___ four children. (vychovat)",
+    "options": [
+     "bring up",
+     "keep in touch",
+     "got divorced"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My ___ looks nothing like me. (dvojče)",
+    "options": [
+     "twin",
+     "stepfather",
+     "wedding"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Her ___ taught her to drive. (nevlastní otec)",
+    "options": [
+     "stepfather",
+     "only child",
+     "wedding"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We ___, although she lives in Canada. (zůstat v kontaktu)",
+    "options": [
+     "keep in touch",
+     "grew up",
+     "bring up"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-family-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Family: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "I met a ___ I didn’t even know about. (příbuzný)",
+    "answer": [
+     "relative",
+     "relation"
+    ]
+   },
+   {
+    "text": "My parents ___ in the same street. (vyrůstat)",
+    "answer": [
+     "grew up"
+    ]
+   },
+   {
+    "text": "My brothers ___ about everything. (hádat se)",
+    "answer": [
+     "argue"
+    ]
+   },
+   {
+    "text": "It isn’t easy to ___ four children. (vychovat)",
+    "answer": [
+     "bring up"
+    ]
+   },
+   {
+    "text": "Her ___ taught her to drive. (nevlastní otec)",
+    "answer": [
+     "stepfather"
+    ]
+   },
+   {
+    "text": "We ___, although she lives in Canada. (zůstat v kontaktu)",
+    "answer": [
+     "keep in touch"
+    ]
+   }
+  ]
+ },
+ "words-freetime-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Free time: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "In my ___ I repair old bikes. (volný čas)",
+    "options": [
+     "spare time",
+     "bored",
+     "audience"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I want to ___ swimming again. (začít s)",
+    "options": [
+     "take up",
+     "look forward to",
+     "join"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our ___ lost every match last season. (tým, družstvo)",
+    "options": [
+     "team",
+     "audience",
+     "equipment"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ laughed during the whole play. (publikum)",
+    "options": [
+     "audience",
+     "coach",
+     "exhibition"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is an ___ of old cameras in the museum. (výstava)",
+    "options": [
+     "exhibition",
+     "equipment",
+     "audience"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You should ___ a running club. (přidat se, vstoupit do)",
+    "options": [
+     "join",
+     "look forward to",
+     "take up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ shouted at us all the time. (trenér)",
+    "options": [
+     "coach",
+     "audience",
+     "equipment"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can borrow all the ___ there. (vybavení)",
+    "options": [
+     "equipment",
+     "exhibition",
+     "team"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I was so ___ that I counted the windows. (znuděný)",
+    "options": [
+     "bored",
+     "spare time",
+     "take up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ the weekend from Monday. (těšit se na)",
+    "options": [
+     "look forward to",
+     "take up",
+     "join"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-freetime-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Free time: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "In my ___ I repair old bikes. (volný čas)",
+    "answer": [
+     "spare time",
+     "free time"
+    ]
+   },
+   {
+    "text": "Our ___ lost every match last season. (tým, družstvo)",
+    "answer": [
+     "team"
+    ]
+   },
+   {
+    "text": "There is an ___ of old cameras in the museum. (výstava)",
+    "answer": [
+     "exhibition"
+    ]
+   },
+   {
+    "text": "The ___ shouted at us all the time. (trenér)",
+    "answer": [
+     "coach"
+    ]
+   },
+   {
+    "text": "I was so ___ that I counted the windows. (znuděný)",
+    "answer": [
+     "bored"
+    ]
+   },
+   {
+    "text": "I ___ the weekend from Monday. (těšit se na)",
+    "answer": [
+     "look forward to"
+    ]
+   }
+  ]
+ },
+ "words-money-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Services and money: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Can I ___ ten euros until Friday? (půjčit si)",
+    "options": [
+     "borrow",
+     "owe",
+     "lend"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Could you ___ me your pen, please? (půjčit)",
+    "options": [
+     "lend",
+     "withdraw",
+     "save"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I want to ___ enough money for a new laptop. (ušetřit, spořit)",
+    "options": [
+     "save",
+     "account",
+     "owe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You still ___ me for the cinema tickets. (dlužit)",
+    "options": [
+     "owe",
+     "borrow",
+     "withdraw"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can ___ money at the post office too. (vybrat)",
+    "options": [
+     "withdraw",
+     "lend",
+     "account"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I opened my first bank ___ when I was fifteen. (účet)",
+    "options": [
+     "account",
+     "save",
+     "borrow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our ___ paid for the broken window. (pojištění)",
+    "options": [
+     "insurance",
+     "change",
+     "fine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She got a ___ for parking on the pavement. (pokuta)",
+    "options": [
+     "fine",
+     "coin",
+     "insurance"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The machine doesn’t take this ___. (mince)",
+    "options": [
+     "coin",
+     "change",
+     "fine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Do you have ___ for the coffee machine? (drobné)",
+    "options": [
+     "change",
+     "insurance",
+     "coin"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-money-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Services and money: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Can I ___ ten euros until Friday? (půjčit si)",
+    "answer": [
+     "borrow"
+    ]
+   },
+   {
+    "text": "I want to ___ enough money for a new laptop. (ušetřit, spořit)",
+    "answer": [
+     "save"
+    ]
+   },
+   {
+    "text": "You can ___ money at the post office too. (vybrat)",
+    "answer": [
+     "withdraw"
+    ]
+   },
+   {
+    "text": "Our ___ paid for the broken window. (pojištění)",
+    "answer": [
+     "insurance"
+    ]
+   },
+   {
+    "text": "The machine doesn’t take this ___. (mince)",
+    "answer": [
+     "coin"
+    ]
+   },
+   {
+    "text": "Do you have ___ for the coffee machine? (drobné)",
+    "answer": [
+     "change"
+    ]
+   }
+  ]
+ },
+ "words-society-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Society: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The new ___ starts in January. (zákon)",
+    "options": [
+     "law",
+     "crime",
+     "volunteer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In our country you can ___ when you are eighteen. (volit)",
+    "options": [
+     "vote",
+     "thief",
+     "charity"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ wants to build more flats. (vláda)",
+    "options": [
+     "government",
+     "volunteer",
+     "citizen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is very little ___ in our town. (zločin, zločinnost)",
+    "options": [
+     "crime",
+     "poverty",
+     "law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ left his own phone in the shop. (zloděj)",
+    "options": [
+     "thief",
+     "volunteer",
+     "citizen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She works as a ___ in a dogs’ home. (dobrovolník)",
+    "options": [
+     "volunteer",
+     "charity",
+     "government"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Many children there live in ___. (chudoba)",
+    "options": [
+     "poverty",
+     "citizen",
+     "crime"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Everybody should have ___ chances. (rovný, stejný)",
+    "options": [
+     "equal",
+     "law",
+     "thief"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They gave all the money to ___. (charita)",
+    "options": [
+     "charity",
+     "volunteer",
+     "citizen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Every ___ over fifteen has an identity card. (občan)",
+    "options": [
+     "citizen",
+     "government",
+     "poverty"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-society-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Society: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The new ___ starts in January. (zákon)",
+    "answer": [
+     "law"
+    ]
+   },
+   {
+    "text": "The ___ wants to build more flats. (vláda)",
+    "answer": [
+     "government"
+    ]
+   },
+   {
+    "text": "The ___ left his own phone in the shop. (zloděj)",
+    "answer": [
+     "thief"
+    ]
+   },
+   {
+    "text": "Many children there live in ___. (chudoba)",
+    "answer": [
+     "poverty"
+    ]
+   },
+   {
+    "text": "They gave all the money to ___. (charita)",
+    "answer": [
+     "charity"
+    ]
+   },
+   {
+    "text": "Every ___ over fifteen has an identity card. (občan)",
+    "answer": [
+     "citizen"
+    ]
+   }
+  ]
+ },
+ "words-nature-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Nature and geography: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Plastic bags are bad for the ___. (životní prostředí)",
+    "options": [
+     "environment",
+     "flood",
+     "species"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Air ___ is worse in winter. (znečištění)",
+    "options": [
+     "pollution",
+     "border",
+     "environment"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We ___ paper, glass and plastic. (recyklovat, třídit)",
+    "options": [
+     "recycle",
+     "protect",
+     "coast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ destroyed two bridges. (povodeň)",
+    "options": [
+     "flood",
+     "border",
+     "environment"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The tiger is an ___ animal. (ohrožený)",
+    "options": [
+     "endangered",
+     "mild",
+     "species"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They live in a small town on the ___. (pobřeží)",
+    "options": [
+     "coast",
+     "border",
+     "environment"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We crossed the ___ without a passport check. (hranice)",
+    "options": [
+     "border",
+     "flood",
+     "species"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This ___ of frog is only two centimetres long. (druh)",
+    "options": [
+     "species",
+     "environment",
+     "border"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We should ___ old trees. (chránit)",
+    "options": [
+     "protect",
+     "recycle",
+     "pollution"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Winters by the sea are usually ___. (mírný)",
+    "options": [
+     "mild",
+     "endangered",
+     "recycle"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-nature-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Nature and geography: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Plastic bags are bad for the ___. (životní prostředí)",
+    "answer": [
+     "environment"
+    ]
+   },
+   {
+    "text": "We ___ paper, glass and plastic. (recyklovat, třídit)",
+    "answer": [
+     "recycle"
+    ]
+   },
+   {
+    "text": "The tiger is an ___ animal. (ohrožený)",
+    "answer": [
+     "endangered"
+    ]
+   },
+   {
+    "text": "We crossed the ___ without a passport check. (hranice)",
+    "answer": [
+     "border"
+    ]
+   },
+   {
+    "text": "We should ___ old trees. (chránit)",
+    "answer": [
+     "protect"
+    ]
+   },
+   {
+    "text": "Winters by the sea are usually ___. (mírný)",
+    "answer": [
+     "mild"
+    ]
+   }
+  ]
+ },
  "b1x-r1-notices-1": {
   "type": "quiz",
   "level": "B1",
