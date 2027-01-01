@@ -25,3 +25,23 @@ Licences are in `_licenses/`.
 
 ## Blog
 `blog-post`: how to write a blog article (his ideas first, Rank Math checklist, human voice). Added 23 Dec 2026.
+
+## Five more sets (1 Jan 2027)
+Plain instruction files, no scripts and no hooks. Each was read in full before adding and is pinned to that
+version. Do not pull a newer one without reading it again.
+
+| Skills | From | Commit | Licence |
+|---|---|---|---|
+| `web-quality-audit`, `performance`, `core-web-vitals`, `accessibility`, `seo`, `best-practices` | addyosmani/web-quality-skills | afa8da9 | MIT |
+| `workers-best-practices`, `wrangler` | cloudflare/skills | 632f781 | Apache-2.0 |
+| `ai-seo`, `seo-audit`, `launch` | coreyhaines31/marketingskills | 47035bb | MIT |
+| `humanizer` | blader/humanizer | 4440bf2 | MIT |
+| `email-best-practices` | resend/resend-skills | f3a860e | MIT |
+
+Changed or left out on purpose:
+- Scripts and test folders are left out (`analyze.sh`, `check-ai-crawlers.mjs`, `evals/`), and the lines pointing at them are removed.
+- The Cloudflare "Skill feedback" steps are removed: they post public GitHub issues.
+- `humanizer` must never touch grammar or topic articles, explanations or exercises (added to its description).
+- `wrangler` advises moving to Cloudflare's newer `cf` tool. Do not migrate `teacher-worker/` unless Ondrej asks.
+- Some skills suggest `npx` or `npm install` tools. Install nothing and make no new account or key without asking.
+- Vendor tools named in the marketing skills are adverts, not recommendations.
