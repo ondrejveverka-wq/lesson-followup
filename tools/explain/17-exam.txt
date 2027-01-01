@@ -158,3 +158,47 @@ mat-8-gifts|1|He can go tonight, it costs £12 and he takes the candles home. A 
 mat-8-gifts|2|Two people, Saturday mornings, and a mug is for every day. E is only for adults.|Dva lidé, sobota dopoledne a hrnek se hodí každý den. E je jen pro dospělé.
 mat-8-gifts|3|It starts at six in the morning and bread isn’t sweet. D and G are about sweets.|Začíná se v šest ráno a chleba není sladký. D a G jsou o sladkostech.
 mat-8-gifts|4|It is special, she works alone with a teacher, and £110 is less than £120.|Je to výjimečné, pracuje sama s učitelem a 110 liber je míň než 120.
+b2x-r5-stage|0|They assume it is “something in the past”.|Myslí si, že jde o něco z minulosti.
+b2x-r5-stage|1|The writer watches faces to see who is lost and who is only silent.|Autor sleduje tváře, aby poznal, kdo se ztratil a kdo jen mlčí.
+b2x-r5-stage|2|The pause was part of her acting: the audience was “leaning forward”.|Pauza patřila k jejímu výkonu, publikum ani nedýchalo.
+b2x-r5-stage|3|She was right, and calm words made the writer feel worse.|Měla pravdu a klidná slova bolela víc než křik.
+b2x-r5-stage|4|Good work means “there is nothing to see”, so thanks would be strange.|Když práci udělá dobře, není nic vidět, a tak by dík byl divný.
+b2x-r5-stage|5|The line was right, but the actor was “too frightened to look down”.|Text byl správný, ale herec se bál podívat dolů.
+b2x-r5-swim|0|“We thought she liked it there”, under the umbrella.|Mysleli si, že se jí tam pod slunečníkem líbí.
+b2x-r5-swim|1|She said it like “a change in the bus timetable”.|Řekla to, jako by šlo o změnu jízdního řádu.
+b2x-r5-swim|2|The writer saw that it was “something worse” than laughing.|Autorovi hned došlo, že řekl něco horšího než bratrův smích.
+b2x-r5-swim|3|Nobody was “being brave or wonderful”; they were “just learning something”.|Nikdo tam nebyl hrdina, prostě se něco učily.
+b2x-r5-swim|4|“You’d have wanted to teach me”: that was what she didn’t want.|„Chtěli byste mě učit“, a právě to nechtěla.
+b2x-r5-swim|5|Now the writer sits under the umbrella with the watches, as the mother used to.|Teď sedí pod slunečníkem s hodinkami autor, jako dřív maminka.
+b2x-r6-library|0|The drill is an example of a thing that we “hardly ever need”.|Vrtačka je příklad věci, kterou skoro nepotřebujeme.
+b2x-r6-library|1|“A list” is followed by “They wrote down everything” and “The list”.|Po „a list“ text pokračuje „They wrote down everything“ a „The list“.
+b2x-r6-library|2|It explains why they were shy; “To change that” refers to this feeling.|Vysvětluje, proč se styděli, a „To change that“ na to navazuje.
+b2x-r6-library|3|“this has happened only six times” refers to damage.|„this has happened only six times“ odkazuje na poškození.
+b2x-r6-library|4|“They” in the next sentence are the people who use the machine in the shop.|„They“ v další větě jsou lidé, kteří na stroji šijí přímo v obchodě.
+b2x-r6-library|5|“They did, however, write a guide” contrasts with saying no.|„They did, however“ staví příručku proti tomu, že nabídku odmítli.
+b2x-r6-bottle|0|It finishes the list of what was in the letter, before “I had forgotten all about it”.|Doplňuje, co v dopise stálo, než na něj autor zapomněl.
+b2x-r6-bottle|1|“She” is the mother, who didn’t recognise the handwriting.|„She“ je maminka, která nepoznala písmo.
+b2x-r6-bottle|2|The next sentence says “He had almost left it there”: “it” is the bottle.|Další věta říká „He had almost left it there“, „it“ je ta láhev.
+b2x-r6-bottle|3|“a journey” is the way from the bridge to the North Sea.|„a journey“ je cesta od mostu k Severnímu moři.
+b2x-r6-bottle|4|“this” is the hamster, and his answer shows that he understood the joke.|„this“ je křeček a z jeho odpovědi je vidět, že vtip pochopil.
+b2x-r6-bottle|5|“We could” answers “why don’t we use e-mail”.|„We could“ odpovídá na otázku, proč nepíšou e-maily.
+b2x-r7-moves|0|Tomáš: “The factory closed”.|Tomáš: továrnu zavřeli.
+b2x-r7-moves|1|Iveta: “I planned it for five years.”|Iveta to plánovala pět let.
+b2x-r7-moves|2|Simona misses “the lunches”.|Simoně chybí společné obědy.
+b2x-r7-moves|3|Iveta told nobody, and her friend “didn’t speak to me for a month”.|Iveta nic neřekla a kamarádka s ní měsíc nemluvila.
+b2x-r7-moves|4|Tomáš: his wife filled in the form.|Tomáš: přihlášku vyplnila manželka.
+b2x-r7-moves|5|Marek: “Each job gave me something for the next one.”|Marek: každá práce mu dala něco do té další.
+b2x-r7-moves|6|Tomáš: “The pay is lower than it was”.|Tomáš: plat je nižší než předtím.
+b2x-r7-moves|7|Simona was waiting for a client and couldn’t stop watching the baker.|Simona čekala na klienta a nemohla se vynadívat na pekaře.
+b2x-r7-moves|8|Iveta: “in a way I still work in a bank”, because of the invoices.|Iveta: kvůli fakturám pořád trochu pracuje v bance.
+b2x-r7-moves|9|Marek had to promise to “teach somebody else one day”.|Marek slíbil, že jednou naučí někoho dalšího.
+b2x-r7-screens|0|Renata gave up “on day eleven”.|Renata to vzdala jedenáctý den.
+b2x-r7-screens|1|Hynek: the children were fine, “I was the problem”.|Hynek: děti byly v pohodě, problém měl on.
+b2x-r7-screens|2|Zuzana “hardly ever” watches television, so she thought it would be easy.|Zuzana na televizi skoro nekouká, a tak čekala, že to bude snadné.
+b2x-r7-screens|3|Lubomír and his wife “had a bet”.|Lubomír se vsadil s manželkou.
+b2x-r7-screens|4|Hynek goes for a walk at eight.|Hynek chodí v osm na procházku.
+b2x-r7-screens|5|Renata marks “two programmes a week”.|Renata si zaškrtne dva pořady týdně.
+b2x-r7-screens|6|Zuzana had hoped for better marks.|Zuzana doufala v lepší známky.
+b2x-r7-screens|7|Lubomír: “we also finished the arguments”.|Lubomír: hádky teď dotáhli do konce.
+b2x-r7-screens|8|Renata: it was “a kind of flatmate”.|Renata: byla to taková spolubydlící.
+b2x-r7-screens|9|Zuzana always said she had no time for long books, and then she read one.|Zuzana vždycky tvrdila, že na dlouhé knihy nemá čas, a pak jednu přečetla.
