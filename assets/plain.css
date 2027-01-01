@@ -454,9 +454,9 @@ html:not(#z):not(#z) body .newpills.one.first{margin:12px 0 0}
   html:not(#z):not(#z) body .wrap>.newpills:last-of-type{margin-bottom:30px!important}
   html:not(#z):not(#z) body .wrap>.newpills+.bhero{margin-top:0!important}
 }
-@media (max-width:560px){
-  html:not(#z):not(#z) body .lf-menu .lf-row{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22px,#000 calc(100% - 22px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 22px,#000 calc(100% - 22px),transparent 100%)}
-}
+/* 1 Jan 2027: "Exercises" is the home file opened with #browse (also #lessons, #drill): only the search, level and lists, no introduction */
+html.exview:not(#z):not(#z) body .wrap>.newpills,html.exview:not(#z):not(#z) body .wrap>.bhero,html.exview:not(#z):not(#z) body .wrap>.bh-row{display:none!important}
+html.exview body #browse{scroll-margin-top:240px;margin-top:16px}
 /* 25 Dec 2026: four main skill choices, finer filters behind "More filters" on every screen */
 html body .filters .skills{display:grid;grid-template-columns:repeat(5,auto);gap:8px;margin:10px 0 4px;justify-content:start}
 html body .filters .sk{min-height:40px;padding:8px 16px;border-radius:999px;border:1.5px solid #D9B968;background:#FBF3DD;color:#0E1A33;font:700 15px "DM Sans",Inter,system-ui,sans-serif;cursor:pointer}
