@@ -1,0 +1,267 @@
+# b2-first | exam | B2 First | The road to B2 First | Cesta k B2 First
+lead: Reading, Use of English and Listening, with the grammar, words and spelling they need. That is 60% of the exam. Ten to fifteen minutes at a time, and a whole test at the end of every round. Writing and Speaking are not part of it. | Čtení, Use of English a poslech, k tomu potřebná gramatika, slovíčka a pravopis. To je 60 % zkoušky. Vždy deset až patnáct minut a na konci každého kola celý test. Psaní a mluvení tu nejsou.
+
+pass: 60 | 70
+date: own
+part: 1 | Choose the word | Vyber slovo | 8 | les-b2-1 | b2x-u1-repair b2s-u1-film b2x-u1-run
+part: 2 | Write one word | Napiš jedno slovo | 8 | les-b2-2 | b2x-u2-lighthouse b2s-u2-drums b2x-u2-phone
+part: 3 | Change the word | Změň slovo | 8 | les-b2-3 | b2x-u3-cycling b2s-u3-swim b2x-u3-sleep
+part: 4 | Rewrite the sentence | Přepiš větu | 12 | les-b2-4 | b2x-u4-transform-2 b2x-u4-transform-3 b2s-u4-school
+part: 5 | A long text | Dlouhý text | 12 | les-b2-5 | b2x-r5-stage b2s-r5-phonefree b2x-r5-swim
+part: 6 | Missing sentences | Chybějící věty | 12 | les-b2-6 | b2x-r6-library b2s-r6-kayak b2x-r6-bottle
+part: 7 | Who says what? | Kdo co říká? | 10 | les-b2-7 | b2x-r7-moves b2s-r7-jobs b2x-r7-screens
+part: 8 = Listening 1 = Poslech 1 | Short recordings | Krátké nahrávky | 8 | les-b2-8 | b2s-l1-short b2x-l1-calls b2x-l1-places
+part: 9 = Listening 2 = Poslech 2 | Complete the sentence | Doplň větu | 10 | les-b2-9 | b2s-l2-radio b2x-l2-stairs b2x-l2-night-market
+part: 10 = Listening 3 = Poslech 3 | Five speakers | Pět mluvčích | 5 | les-b2-10 | b2s-l3-jobs b2x-l3-mistakes b2x-l3-gifts
+part: 11 = Listening 4 = Poslech 4 | An interview | Rozhovor | 7 | les-b2-11 | b2s-l4-author b2x-l4-silence b2x-l4-ferry
+test: check | First check | První kontrola | 0 0 | hid-b2-check-1 hid-b2-check-2 hid-b2-check-3 hid-b2-check-4 hid-b2-check-5 hid-b2-check-6 hid-b2-check-7 hid-b2-check-8 hid-b2-check-9 hid-b2-check-10 hid-b2-check-11
+test: own-1 | Our test | Náš test | 40 75 | hid-b2-test-1 hid-b2-test-2 hid-b2-test-3 hid-b2-test-4 hid-b2-test-5 hid-b2-test-6 hid-b2-test-7 hid-b2-test-8 hid-b2-test-9 hid-b2-test-10 hid-b2-test-11
+official: schools-1 | First for Schools, sample test 1 | First for Schools, ukázkový test 1 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
+official: schools-2 | First for Schools, sample test 2 | First for Schools, ukázkový test 2 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
+official: first-1 | B2 First, sample test 1 | B2 First, ukázkový test 1 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
+official: first-2 | B2 First, sample test 2 | B2 First, ukázkový test 2 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
+day: Reading and Use of English | Čtení a Use of English | Parts 1 to 7 in 75 minutes. The long texts are at the end, so don’t spend half the time on Parts 1 to 4. | Části 1 až 7 za 75 minut. Dlouhé texty jsou na konci, tak nestrav polovinu času na částech 1 až 4.
+day: Listening | Poslech | Four parts, about 40 minutes. You hear every recording twice. On paper you get five minutes at the end to copy your answers, on a computer two minutes to check them. | Čtyři části, asi 40 minut. Každou nahrávku slyšíš dvakrát. Na papíře máš na konci pět minut na přepsání odpovědí, na počítači dvě minuty na kontrolu.
+day: Writing and Speaking | Psaní a mluvení | They are the other 40% of the exam and this road doesn’t train them. Practise them with your teacher. | Tvoří zbylých 40 % zkoušky a tahle cesta je netrénuje. Procvič je se svým učitelem.
+
+= Get to know the exam | Poznej zkoušku | say what other people said and what was done | říct, co řekli druzí a co bylo uděláno | Health and work
+
+- First check | První kontrola
+take: check
+
+- Part 4: rewrite the sentence | Část 4: přepiš větu
+kind: read
+short: Part 4
+lesson: les-b2-4
+learn: b2x-u4-transform-1
+use: New words | Nová slova | words2-health-quiz
+
+- He said, she denied, they refused | Řekl, popřela, odmítli
+short: Reported speech
+topic: topic-reported-speech.html
+r: After *said* and *told*, the verb moves one step back: “I *am* tired” → She said she *was* tired. | Po said a told se sloveso posouvá o krok do minulosti. Čeština čas nemění.
+r: A reported question has *normal word order* and no *do*: He asked where I *lived*. | Nepřímá otázka má běžný slovosled a žádné do.
+r: Every reporting verb has its own pattern: *suggest doing*, *refuse to do*, *advise somebody to do*. | Každé uvozovací sloveso má svou vazbu.
+x: She *denied taking* the money. | Popřela, že ty peníze vzala.
+x: He asked me *if I had* a car. | Zeptal se mě, jestli mám auto.
+learn: reported-q-gap repv-pattern-quiz
+use: Rewrite the sentence | Přepiš větu | repv-rewrite-gap
+
+- Part 1: choose the word | Část 1: vyber slovo
+kind: read
+short: Part 1
+lesson: les-b2-1
+learn: b2x-u1-market
+use: New words | Nová slova | words2-work-quiz
+
+- It is being built, it has been sold | Staví se to, je to prodané
+short: Passive voice
+topic: topic-passive-voice.html
+r: The passive is always *be* in the right tense + the third form: it *is being built*, it *has been sold*. | Trpný rod je vždy be ve správném čase + třetí tvar.
+r: When a verb has two objects, English likes to start with *the person*: *I was given* a book. | Když má sloveso dva předměty, angličtina ráda začíná osobou: dostal jsem knihu.
+r: *He is said to be* rich means: people say that he is rich. | He is said to be rich znamená: říká se, že je bohatý.
+x: The results *will be announced* next week. | Výsledky budou oznámeny příští týden.
+x: She *was offered* a job in Vienna. | Nabídli jí práci ve Vídni.
+learn: passive-b2-gap pas-two-objects-quiz
+use: Rewrite the sentence | Přepiš větu | b2w-rewrite-1
+
+- Part 5: a long text | Část 5: dlouhý text
+kind: read
+short: Part 5
+lesson: les-b2-5
+learn: b2x-r5-repair
+use: Change the word | Změň slovo | b2w-change-1
+
+check: own-1
+
+= Wishes and details | Přání a podrobnosti | say what you wish was different and add details to a sentence | říct, co by sis přál jinak, a přidat do věty podrobnosti | Travel and the media
+
+- Part 3: change the word | Část 3: změň slovo
+kind: read
+short: Part 3
+lesson: les-b2-3
+learn: b2x-u3-library
+use: New words | Nová slova | words2-travel-quiz
+
+- I wish I had listened | Kéž bych byl poslouchal
+short: Wishes
+topic: topic-wishes.html
+r: A wish about *now* takes the past: I wish I *had* more time (but I haven’t). | Přání o přítomnosti má minulý čas: kéž bych měl víc času.
+r: A wish about *the past* takes had + the third form: I wish I *had listened*. | Přání o minulosti má had + třetí tvar.
+r: *Would* is for something that annoys you and somebody could change: I wish you *would stop*. | Would použij, když tě něco štve a někdo by to mohl změnit.
+x: I wish I *knew* the answer. | Kéž bych znal odpověď.
+x: If only we *had left* earlier! | Kéž bychom byli odešli dřív!
+learn: wish-past-gap wish-would-quiz
+use: Rewrite the sentence | Přepiš větu | wish-rewrite-write
+
+- Listening 1: short recordings | Poslech 1: krátké nahrávky
+kind: listen
+short: Listening 1
+lesson: les-b2-8
+learn: b2x-l1-short
+use: Change the word | Změň slovo | b2w-change-2
+
+- Part 2: write one word | Část 2: napiš jedno slovo
+kind: read
+short: Part 2
+lesson: les-b2-2
+learn: b2x-u2-moving
+use: New words | Nová slova | words2-media-quiz
+
+- My dad, who is seventy, … | Můj táta, kterému je sedmdesát, …
+short: Who, which, whose
+topic: topic-relative-clauses.html
+r: *Who* for people, *which* for things, *whose* for what belongs to somebody, *where* for places. | Who pro lidi, which pro věci, whose pro to, co někomu patří, where pro místa.
+r: Extra information goes *between commas*, and there you can’t use *that*. | Informace navíc stojí mezi čárkami a that tam použít nejde.
+r: *Which* after a comma can mean the whole idea: He was late, *which* made everybody angry. | Which po čárce může znamenat celou předchozí větu: což.
+x: The hotel *where* we stayed was quiet. | Hotel, kde jsme bydleli, byl klidný.
+x: I have two sisters, both *of whom* live abroad. | Mám dvě sestry a obě žijí v zahraničí.
+learn: relative-b2-gap rel-extra-quiz
+use: Rewrite the sentence | Přepiš větu | b2w-rewrite-2
+
+- Listening 3: five speakers | Poslech 3: pět mluvčích
+kind: listen
+short: Listening 3
+lesson: les-b2-10
+learn: b2x-l3-moving
+use: Spelling | Pravopis | words2-travel-gap
+
+check: schools-1
+
+= Join your ideas | Spoj svoje myšlenky | choose between -ing and to and join two ideas | vybrat mezi -ing a to a spojit dvě myšlenky | Feelings and the weather
+
+- Part 6: missing sentences | Část 6: chybějící věty
+kind: read
+short: Part 6
+lesson: les-b2-6
+learn: b2x-r6-night
+use: New words | Nová slova | words2-feelings-quiz
+
+- Stop doing, stop to do | Přestat dělat, zastavit se a udělat
+short: -ing or to
+topic: topic-verbs-with-ing-or-to.html
+r: After a *preposition* always use -ing: thank you *for coming*, look forward *to meeting* you. | Po předložce je vždy -ing. I po to ve look forward to.
+r: With *remember* and *stop* the form changes the meaning: I *stopped drinking* coffee (no more coffee), I *stopped to drink* a coffee (a break). | U remember a stop mění tvar význam: přestal jsem pít kávu, zastavil jsem se na kávu.
+r: *Try doing* = see if it helps. *Try to do* = it is difficult, but you make an effort. | Try doing = zkus, jestli to pomůže. Try to do = snaž se, i když je to těžké.
+x: *Remember to lock* the door. | Nezapomeň zamknout dveře.
+x: I *remember locking* it. | Pamatuju si, že jsem zamkl.
+learn: ing-to-b2-quiz ito-preposition-gap
+use: Change the word | Změň slovo | b2w-change-3
+
+- Listening 2: complete the sentence | Poslech 2: doplň větu
+kind: listen
+short: Listening 2
+lesson: les-b2-9
+learn: b2x-l2-bees
+use: New words | Nová slova | words2-weather-quiz
+
+- Part 7: who says what? | Část 7: kdo co říká?
+kind: read
+short: Part 7
+lesson: les-b2-7
+learn: b2x-r7-languages
+use: Spelling | Pravopis | words2-feelings-gap
+
+- Although, despite, due to, therefore | Although, despite, due to, therefore
+short: Linking words
+topic: topic-linking-words.html
+r: *Although* + a whole sentence, *despite* + a noun or -ing: although *it was raining*, despite *the rain*. | Although + celá věta, despite + podstatné jméno nebo -ing.
+r: The same with reasons: *because* + a sentence, *because of* or *due to* + a noun. | Stejně u důvodu: because + věta, because of nebo due to + podstatné jméno.
+r: *However* and *therefore* start a new sentence and take a comma. | However a therefore začínají novou větu a píše se za nimi čárka.
+x: *Despite being* tired, she finished the race. | I když byla unavená, závod doběhla.
+x: The flight was cancelled *due to* fog. | Let byl zrušen kvůli mlze.
+learn: b2-linking-quiz linking-reason-gap
+use: Rewrite the sentence | Přepiš větu | b2w-rewrite-3
+
+- Listening 4: an interview | Poslech 4: rozhovor
+kind: listen
+short: Listening 4
+lesson: les-b2-11
+learn: b2x-l4-repair
+use: Spelling | Pravopis | words2-weather-gap
+
+check: schools-2
+
+= Guess and imagine | Hádej a představuj si | guess what happened and say how life could be different | odhadnout, co se stalo, a říct, jak mohl být život jiný | The city and science
+
+- The exam part where you gain most | Část zkoušky, kde získáš nejvíc
+weak: 1
+use: New words | Nová slova | words2-city-quiz
+
+- If I had studied, I would have a job now | Kdybych byl studoval, měl bych teď práci
+short: Mixed conditionals
+topic: topic-mixed-conditionals.html
+r: The past in the if-part, now in the result: If I *had eaten*, I *wouldn’t be* hungry now. | V podmínce minulost, v důsledku přítomnost.
+r: Or something always true in the if-part, the past in the result: If I *spoke* German, I *would have got* that job. | Nebo v podmínce něco, co platí pořád, a v důsledku minulost.
+r: There is *no would* in the if-part. | V části s if není would.
+x: If we *hadn’t missed* the flight, we *would be* at the beach now. | Kdybychom nezmeškali let, byli bychom teď na pláži.
+x: If he *weren’t* so shy, he *would have asked* her. | Kdyby nebyl tak stydlivý, byl by se jí zeptal.
+learn: mixedcond-then-now-circle mixedcond-fact-gap
+use: Change the word | Změň slovo | b2w-change-4
+
+- The second part where you gain most | Druhá část, kde získáš nejvíc
+weak: 2
+use: New words | Nová slova | words2-science-quiz
+
+- The third part where you gain most | Třetí část, kde získáš nejvíc
+weak: 3
+use: Spelling | Pravopis | words2-city-gap
+
+- It must have been the cat | To musela být kočka
+short: Must be, can’t be
+topic: topic-must-be-might-be-can-t-be.html
+r: *Must* = I am almost sure it is true. *Can’t* = I am almost sure it isn’t. *Might* or *could* = maybe. | Must = určitě ano, can’t = určitě ne, might nebo could = možná.
+r: About the past add *have* + the third form: It *must have rained*. She *can’t have gone* far. | O minulosti přidej have + třetí tvar.
+r: The opposite of *must be* is *can’t be*, not mustn’t be. | Opak must be je can’t be, ne mustn’t be.
+x: You *must be* exhausted. | Musíš být vyčerpaný.
+x: I *might have left* it in the taxi. | Možná jsem ho nechal v taxíku.
+learn: mc-past-circle maybe-reply-gap
+use: Rewrite the sentence | Přepiš větu | b2w-rewrite-4
+
+- One more part to gain points | Ještě jedna část, kde získáš body
+weak: 4
+use: Spelling | Pravopis | words2-science-gap
+
+check: first-1
+
+= The last round | Poslední kolo | say what somebody did for you and use phrasal verbs | říct, co pro tebe někdo udělal, a používat frázová slovesa | Society and the arts
+
+- The exam part where you gain most | Část zkoušky, kde získáš nejvíc
+weak: 1
+use: New words | Nová slova | words2-crime-quiz
+
+- I had my car repaired | Nechal jsem si opravit auto
+short: Have something done
+topic: topic-have-something-done.html
+r: *Have* + the thing + the third form = somebody else does it for you: I *had my hair cut*. | Have + věc + třetí tvar = udělá to za tebe někdo jiný.
+r: *Get* works the same way and is more informal: I must *get my watch fixed*. | Get funguje stejně a je hovorovější.
+r: It is also for bad luck: She *had her bike stolen*. | Používá se i pro smůlu: ukradli jí kolo.
+x: We are *having the kitchen painted*. | Malují nám kuchyň.
+x: Where do you *have your hair cut*? | Kam chodíš ke kadeřníkovi?
+learn: causative-b2-gap cause-bad-luck-circle
+use: Change the word | Změň slovo | b2w-change-5
+
+- The second part where you gain most | Druhá část, kde získáš nejvíc
+weak: 2
+use: New words | Nová slova | words2-arts-quiz
+
+- The third part where you gain most | Třetí část, kde získáš nejvíc
+weak: 3
+use: Spelling | Pravopis | words2-crime-gap
+
+- Put off, come up with, get over | Put off, come up with, get over
+short: Phrasal verbs
+topic: topic-phrasal-verbs.html
+r: The small word *changes the meaning*: turn *up* = arrive, turn *down* = refuse. | Malé slovo mění význam: turn up = objevit se, turn down = odmítnout.
+r: A short word like *it* goes in the middle: put *it* off, turn *it* down. | Krátké slovo jako it stojí uprostřed.
+r: Verbs with *two* small words stay together: I came *up with* it, we ran *out of* milk. | Slovesa se dvěma malými slovy zůstávají pohromadě.
+x: They *put off* the meeting. | Odložili schůzku.
+x: I can’t *put up with* the noise. | Nesnesu ten hluk.
+learn: phrasal-b2-gap b2-phrasal-quiz
+use: Rewrite the sentence | Přepiš větu | b2w-rewrite-5
+
+- One more part to gain points | Ještě jedna část, kde získáš body
+weak: 4
+use: Spelling | Pravopis | words2-arts-gap
+
+check: first-2
