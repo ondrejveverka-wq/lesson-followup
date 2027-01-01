@@ -143,10 +143,13 @@ const tx = (t) => (String(t).startsWith('img:') ? '(picture)' : String(t));
 
 /* ---------- MATCHING: tap two tiles that belong together ---------- */
 function runMatch(ex, stage, h) {
-  const cards = shuffle(ex.pairs.flatMap(([a, b], i) => [{ t: a, i, cz: !givesAway(a, b) }, { t: b, i, cz: !givesAway(a, b) && !sameCz(a, b) }]));
-  const grid = el('div', 'grid');
+  /* the first half of each pair stands on the left, what it goes with on the right, so nobody has to work out which is which (1 Jan 2027) */
+  const left = shuffle(ex.pairs.map(([a, b], i) => ({ t: a, i, cz: !givesAway(a, b) })));
+  const right = shuffle(ex.pairs.map(([a, b], i) => ({ t: b, i, cz: !givesAway(a, b) && !sameCz(a, b) })));
+  const cards = left.flatMap((c, n) => [c, right[n]]);
+  const grid = el('div', 'grid sides');
   let sel = null, found = 0, tries = 0;
-  const missed = new Set(); /* pairs that had a wrong try: they don't count as right (test 10 Dec) */
+  const missed = new Set(); /* pairs that had a wrong try: they don't count as right (test 10 Dec). Only the pair that was picked first, else one mistake costs two points */
   const why = el('p', 'hint tilewhy'); why.setAttribute('role', 'status');
   /* the reason for a wrong pair: the rule of the exercise, else what the first card goes with (words have no rule, only a meaning) */
   const wrongPair = (t, i) => {
@@ -176,7 +179,7 @@ function runMatch(ex, stage, h) {
         h.progress(found, ex.pairs.length);
         if (found === ex.pairs.length) h.finish(`${found} pairs in ${tries} tries.`, tries <= found + 2, { right: ex.pairs.length - missed.size, total: ex.pairs.length, wrong: tries - found });
       } else {
-        missed.add(first.c.i); missed.add(c.i);
+        missed.add(first.c.i);
         h.miss(`"${tx(first.c.t)}" + "${tx(c.t)}" is not a pair. Right: "${tx(first.c.t)}" = "${tx(ex.pairs[first.c.i].find((x) => x !== first.c.t))}"`);
         wrongPair(first.c.t, first.c.i);
         first.b.classList.remove('sel');
@@ -245,7 +248,8 @@ function helpBtn(it, nav) {
     const ans = [].concat(it.answer != null && typeof it.answer !== 'number' ? it.answer : (it.text ? [] : []))[0];
     const lines = [];
     if (it.hint) lines.push(String(it.hint).replace(/^Hint:\s*/, ''));
-    if (typeof ans === 'string' && ans) lines.push(`It starts with "${ans[0]}" and has ${ans.replace(/\s/g, '').length} letters.`);
+    if (typeof ans === 'string' && ans) { const w = ans.trim().split(/\s+/); /* a sentence: its first words help, a count of 34 letters does not (1 Jan 2027) */
+      lines.push(w.length > 2 ? `It starts with "${w.slice(0, 2).join(' ')} …" and has ${w.length} words.` : `It starts with "${ans[0]}" and has ${ans.replace(/\s/g, '').length} letters.`); }
     if (it.options && typeof it.answer === 'number') {
       const opts = [...card.querySelectorAll('.opts .opt')].filter((x) => !x.disabled && x.textContent !== it.options[it.answer]);
       if (opts.length > 1 && step === 0) { const x = opts[Math.floor(Math.random() * opts.length)]; x.disabled = true; x.classList.add('crossed'); lines.push('One wrong answer is crossed out.'); }
@@ -626,7 +630,7 @@ function runListen(ex, stage, h) {
     vb.append(mbtn, mbox);
     card.append(vb);
   }
-  const qs = el('ol', 'lqs');
+  const qs = el('ol', ex.items.every((it) => /^\d+[.)]\s/.test(it.q)) ? 'lqs nonum' : 'lqs');
   const picks = [];
   ex.items.forEach((it, n) => {
     const li = el('li', 'lq');
@@ -1490,7 +1494,7 @@ function spellWhy(got, want) {
     if (b > 20 && b < 100) return ['Listen for two parts: first the tens (twenty, thirty), then the last number.', 'Poslouchej dvě části: nejdřív desítky (twenty, thirty), pak jednotky.'];
     return ['Listen to the start and the end of the word: three and thirteen start the same.', 'Poslouchej začátek i konec slova: three a thirteen začínají podobně.'];
   }
-  if (/[0-9]/.test(w[i] || '')) return ['Numbers with -teen (15) end long. Numbers with -ty (50) end short.', 'Čísla s -teen (15) mají dlouhý konec, čísla s -ty (50) krátký.'];
+  if (/[0-9]/.test(w[i] || '')) return ['Listen to each number again. Try it slower.', 'Poslechni si znovu každé číslo. Zkus to pomaleji.'];
   return LETTER_WHY[w[i]] || null;
 }
 function runSpell(ex, stage, h) {
@@ -1499,6 +1503,7 @@ function runSpell(ex, stage, h) {
   const rec = REC.items(slug);
   const items = rec ? spellRecRound(g, slug, rec, ex.rounds || 10) : spellRound(g, ex.rounds || 10);
   const canHear = REC.ok || SPEAK.can;
+  items.forEach((it) => { if (!it.hint) it.hint = 'Listen again, slower. Write one part at a time.'; });
   let slow = false, fromClick = false;
   steps(items, h, (s, t) => `${s} / ${t} right first time. Press Start again for a new round.`, (n, st) => {
     stage.innerHTML = '';

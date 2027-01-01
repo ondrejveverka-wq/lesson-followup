@@ -14,6 +14,7 @@ body[data-sec="practice"]:not(.dig) .topswitch a b{font-family:'Gelasio',Georgia
 body[data-sec="practice"]:not(.dig) .ex{border-radius:18px!important;border:1px solid var(--nv-line)!important;transition:transform .2s,border-color .2s!important}
 body[data-sec="practice"]:not(.dig) .ex:hover{transform:translateY(-3px)!important;border-color:var(--ly)!important}
 body[data-sec="practice"]:not(.dig) .ex h2{font-size:22px!important;line-height:1.2}
+@media (max-width:560px){body[data-sec="practice"]:not(.dig) .list .ex h2{font-size:17px!important}}
 body[data-sec="practice"]:not(.dig) .tag{background:transparent!important;border:1px solid var(--nv-line)!important;color:var(--nv-muted)!important;border-radius:999px}
 body[data-sec="practice"]:not(.dig) .tag:hover{border-color:var(--lfgold)!important;color:var(--cream)!important}
 
