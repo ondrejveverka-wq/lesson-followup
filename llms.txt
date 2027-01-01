@@ -11,7 +11,7 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1866 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1872 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
@@ -19,7 +19,7 @@ Good to know:
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 464 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 749 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 317 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 323 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
 - [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 406 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 377 exercises.
@@ -36,7 +36,7 @@ Good to know:
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 116 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
-- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 39 exercises.
+- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 45 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 19 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 19 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 11 exercises.
@@ -113,7 +113,7 @@ Good to know:
 - [Christmas toast: say a few words exercises](https://lessonfollowup.com/practice/topic-christmas-toast-say-a-few-words.html): 9 exercises.
 - [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 19 exercises.
 - [Maturita: exam practice exercises](https://lessonfollowup.com/practice/topic-maturita-exam-practice.html): 20 exercises.
-- [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 25 exercises.
+- [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 31 exercises.
 - [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 13 exercises.
 - [B1 Preliminary for Schools exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-for-schools.html): 9 exercises.
 - [B2 First for Schools exercises](https://lessonfollowup.com/practice/topic-b2-first-for-schools.html): 11 exercises.
@@ -1771,6 +1771,12 @@ Good to know:
 - [For Schools, Part 5: a year without phones in class](https://lessonfollowup.com/practice/e/b2s-r5-phonefree.html): Reading, B2 First for Schools. Read the text. Choose the right answer for each question.
 - [For Schools, Part 6: my first night on the river](https://lessonfollowup.com/practice/e/b2s-r6-kayak.html): Reading, B2 First for Schools. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
 - [For Schools, Part 7: four first jobs](https://lessonfollowup.com/practice/e/b2s-r7-jobs.html): Reading, B2 First for Schools. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
+- [Reading Part 5: the man in the box](https://lessonfollowup.com/practice/e/b2x-r5-stage.html): Reading, B2 First: exam practice. Read the text. Choose the right answer for each question.
+- [Reading Part 5: swimming with my mother](https://lessonfollowup.com/practice/e/b2x-r5-swim.html): Reading, B2 First: exam practice. Read the text. Choose the right answer for each question.
+- [Reading Part 6: the library of things](https://lessonfollowup.com/practice/e/b2x-r6-library.html): Reading, B2 First: exam practice. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
+- [Reading Part 6: a letter in a bottle](https://lessonfollowup.com/practice/e/b2x-r6-bottle.html): Reading, B2 First: exam practice. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
+- [Reading Part 7: four people who changed jobs](https://lessonfollowup.com/practice/e/b2x-r7-moves.html): Reading, B2 First: exam practice. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
+- [Reading Part 7: a month without television](https://lessonfollowup.com/practice/e/b2x-r7-screens.html): Reading, B2 First: exam practice. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
 - [I was going to call you…](https://lessonfollowup.com/practice/e/future-past-quiz.html): Multiple choice, Future in the past: was going to, would. Plans and predictions that were in the future then.
 - [It was supposed to be funny](https://lessonfollowup.com/practice/e/future-past-gap.html): Gap fill, Future in the past: was going to, would. One word in each gap: about, due, would, were, on…
 - [Plans that changed](https://lessonfollowup.com/practice/e/future-past-wheel.html): Spin the wheel, Future in the past: was going to, would. Talk about plans and predictions from your past.
