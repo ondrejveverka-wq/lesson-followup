@@ -22,3 +22,4 @@ jobs:
       - run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node tools/smoke.js
       - run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node tools/streak-test.mjs
       - run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node tools/way-test.js b1
+      - run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node tools/way-test.js maturita

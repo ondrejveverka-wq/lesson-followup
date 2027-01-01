@@ -133,7 +133,7 @@
   }
 
   /* One computer, two students (a school PC): the first one's words, streak and name on the class list must not flow into the second one's account. */
-  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-again', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-unsaved', 'lf-owner', 'lf-road-off', 'lf-road-mail', 'lf-prac', 'lf-prac-on', 'lf-res', 'lf-exams', 'lf-way', 'lf-way-keep'];
+  var MINE = ['lf-days', 'lf-streak', 'lf-words', 'lf-mistakes', 'lf-again', 'lf-done', 'lf-drill', 'lf-gone', 'lf-name', 'lf-my', 'lf-hwdone', 'lf-last', 'lf-level', 'lf-level-at', 'lf-level-detail', 'lf-synced', 'lf-unsaved', 'lf-owner', 'lf-road-off', 'lf-road-mail', 'lf-prac', 'lf-prac-on', 'lf-res', 'lf-exams', 'lf-test', 'lf-test-last', 'lf-way', 'lf-way-keep'];
   function forget() { try { MINE.forEach(function (k) { localStorage.removeItem(k); }); Object.keys(localStorage).forEach(function (k) { if (k.indexOf('lf-who-') === 0 || k.indexOf('lf-pl-') === 0) localStorage.removeItem(k); }); sessionStorage.removeItem('lf-hw-cache'); } catch (e) {} }
   function idOf(email) { var h = 5381; String(email || '').toLowerCase().split('').forEach(function (c) { h = ((h * 33) ^ c.charCodeAt(0)) >>> 0; }); return h.toString(36); } /* not the address itself */
 

@@ -11,18 +11,18 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1800 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1828 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 464 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 721 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 749 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 279 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 379 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 338 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 393 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 352 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -174,6 +174,7 @@ Good to know:
 - [Spelling rules exercises](https://lessonfollowup.com/practice/topic-spelling-rules.html): 10 exercises.
 - [American and British grammar exercises](https://lessonfollowup.com/practice/topic-american-and-british-grammar.html): 10 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 10 exercises.
+- [Words by theme exercises](https://lessonfollowup.com/practice/topic-words-by-theme.html): 28 exercises.
 - [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
 ## Digital lessons
@@ -1573,6 +1574,34 @@ Good to know:
 - [Maturita Part 9: the garden on the roof](https://lessonfollowup.com/practice/e/mat-9-garden.html): Multiple choice, Maturita: exam practice. The sentences go in text order. Choose the word that fits each gap.
 - [Maturita Part 10: a week without a phone](https://lessonfollowup.com/practice/e/mat-10-phone.html): Gap fill, Maturita: exam practice. The sentences go in text order. Write one word in each gap.
 - [Maturita Part 10: the longest way home](https://lessonfollowup.com/practice/e/mat-10-snow.html): Gap fill, Maturita: exam practice. The sentences go in text order. Write one word in each gap.
+- [Home: choose the word](https://lessonfollowup.com/practice/e/words-home-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Home: write the word](https://lessonfollowup.com/practice/e/words-home-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [School: choose the word](https://lessonfollowup.com/practice/e/words-school-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [School: write the word](https://lessonfollowup.com/practice/e/words-school-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Travel: choose the word](https://lessonfollowup.com/practice/e/words-travel-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Travel: write the word](https://lessonfollowup.com/practice/e/words-travel-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Work: choose the word](https://lessonfollowup.com/practice/e/words-work-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Work: write the word](https://lessonfollowup.com/practice/e/words-work-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Health: choose the word](https://lessonfollowup.com/practice/e/words-health-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Health: write the word](https://lessonfollowup.com/practice/e/words-health-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Shopping: choose the word](https://lessonfollowup.com/practice/e/words-shopping-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Shopping: write the word](https://lessonfollowup.com/practice/e/words-shopping-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Food: choose the word](https://lessonfollowup.com/practice/e/words-food-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Food: write the word](https://lessonfollowup.com/practice/e/words-food-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Everyday life: choose the word](https://lessonfollowup.com/practice/e/words-everyday-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Everyday life: write the word](https://lessonfollowup.com/practice/e/words-everyday-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [People: choose the word](https://lessonfollowup.com/practice/e/words-people-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [People: write the word](https://lessonfollowup.com/practice/e/words-people-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Family: choose the word](https://lessonfollowup.com/practice/e/words-family-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Family: write the word](https://lessonfollowup.com/practice/e/words-family-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Free time: choose the word](https://lessonfollowup.com/practice/e/words-freetime-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Free time: write the word](https://lessonfollowup.com/practice/e/words-freetime-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Services and money: choose the word](https://lessonfollowup.com/practice/e/words-money-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Services and money: write the word](https://lessonfollowup.com/practice/e/words-money-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Society: choose the word](https://lessonfollowup.com/practice/e/words-society-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Society: write the word](https://lessonfollowup.com/practice/e/words-society-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Nature and geography: choose the word](https://lessonfollowup.com/practice/e/words-nature-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Nature and geography: write the word](https://lessonfollowup.com/practice/e/words-nature-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
 - [Reading Part 1: notices and messages (1)](https://lessonfollowup.com/practice/e/b1x-r1-notices-1.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 1: notices and messages (2)](https://lessonfollowup.com/practice/e/b1x-r1-notices-2.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 5: a garden on the roof](https://lessonfollowup.com/practice/e/b1x-r5-garden.html): Multiple choice, B1 Preliminary: exam practice. The sentences go in text order. Choose the word that fits each gap.
