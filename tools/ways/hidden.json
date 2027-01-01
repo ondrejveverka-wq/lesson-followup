@@ -5939,5 +5939,1403 @@
     "Autobus stojí třetinu a muž souhlasí."
    ]
   ]
+ },
+ "hid-b2-test-8": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our test, Listening Part 1: eight short recordings",
+   "description": "Choose A, B or C for each recording.",
+   "audio": "audio/hid-b2-test-8.mp3",
+   "before": "You will hear eight short recordings. They are not connected. Read each question before you listen.",
+   "speakers": [
+    "Woman",
+    "Man"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "One. I’d been told the exhibition was for children, so I nearly stayed at home. There were no buttons to press and nothing to climb on, just forty photographs of kitchens. My son was bored after a minute. I had to be asked to leave."
+    ],
+    [
+     "Man",
+     "Two. Your order’s here, but before you drive over: they’ve sent the right table and the wrong legs. You can take it as it is and we’ll post the legs, or you can wait until Thursday and get it all at once. Just let me know."
+    ],
+    [
+     "Woman",
+     "Three. I can’t believe he’s retiring. Mind you, he’s been saying it every summer since I started here. I’ll buy the cake when I see him hand in his keys."
+    ],
+    [
+     "Man",
+     "Four. We didn’t win, and we didn’t deserve to. But this time last year we’d have given up after the second goal. Today they were still running in the last minute. I told them that I’d rather lose like this than win like we did in March."
+    ],
+    [
+     "Woman",
+     "Five. Could I ask you a favour? It’s not about money this time. I’ve got an interview on Zoom at three, and they’re digging up the street outside my window. You’re at work until five, aren’t you? So your flat’s empty."
+    ],
+    [
+     "Man",
+     "Six. The book has one great idea, and it’s on page twenty. After that, the writer explains it again with a story about a footballer, then with one about a cook, then with one about his dog. I finished it on a single train journey and wished I’d bought the magazine."
+    ],
+    [
+     "Woman",
+     "Seven. When people hear that I live on a boat, they ask about the cold. Honestly, it’s warmer than my old flat. It’s the post. I haven’t got an address, so for the bank, for the doctor, for everybody, I don’t exist."
+    ],
+    [
+     "Man",
+     "Eight. Good evening, and welcome to the last performance of the season. We’re sorry to tell you that the part of the King will be played tonight by the director himself, who has known the text for about six hours. Please be kind to him."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. What did the woman think of the exhibition?",
+     "options": [
+      "She enjoyed it very much.",
+      "She found it too short.",
+      "She thought it was good for children."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. Why is the man calling?",
+     "options": [
+      "to offer the customer a choice",
+      "to say that the table is broken",
+      "to change the price"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "3. What does the woman think about her colleague’s plan?",
+     "options": [
+      "He probably won’t do it.",
+      "He should do it sooner.",
+      "He hasn’t told his boss."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "4. How does the man feel about his team?",
+     "options": [
+      "proud of how hard they tried",
+      "angry about the result",
+      "worried about the next match"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "5. What does the woman want?",
+     "options": [
+      "to use her friend’s flat",
+      "to borrow some money",
+      "to get help with an interview"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "6. What is the man’s opinion of the book?",
+     "options": [
+      "It repeats the same idea.",
+      "It is too difficult.",
+      "It has too few stories."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "7. What is the worst thing about living on a boat for her?",
+     "options": [
+      "having no address",
+      "the low temperature",
+      "the lack of space"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "8. What is the audience told?",
+     "options": [
+      "Somebody is replacing an actor.",
+      "The show will start late.",
+      "The theatre is going to close."
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. What did the woman think of the exhibition?": "Co si žena myslela o výstavě?",
+   "2. Why is the man calling?": "Proč muž volá?",
+   "3. What does the woman think about her colleague’s plan?": "Co si žena myslí o plánu kolegy?",
+   "4. How does the man feel about his team?": "Jak se muž dívá na svůj tým?",
+   "5. What does the woman want?": "Co žena chce?",
+   "6. What is the man’s opinion of the book?": "Co si muž myslí o knize?",
+   "7. What is the worst thing about living on a boat for her?": "Co je pro ni na životě na lodi nejhorší?",
+   "8. What is the audience told?": "Co se publikum dozví?"
+  },
+  "why": [
+   [
+    0,
+    "Her son was bored, but she “had to be asked to leave”.",
+    "Syn se nudil, ale jí se odtamtud nechtělo."
+   ],
+   [
+    1,
+    "Take it now and get the legs by post, “or you can wait until Thursday”.",
+    "Zákazník si může vybrat ze dvou možností."
+   ],
+   [
+    2,
+    "He has “been saying it every summer”.",
+    "Říká to každé léto, a tak tomu nevěří."
+   ],
+   [
+    3,
+    "“Today they were still running in the last minute.”",
+    "Je hrdý, že to nevzdali."
+   ],
+   [
+    4,
+    "Her street is noisy, and “your flat’s empty”.",
+    "Chce si půjčit byt, protože u ní je hluk."
+   ],
+   [
+    5,
+    "The writer “explains it again” with one story after another.",
+    "Pořád dokola vysvětluje jednu myšlenku."
+   ],
+   [
+    6,
+    "“It’s the post. I haven’t got an address.”",
+    "Nemá adresu."
+   ],
+   [
+    7,
+    "The King “will be played tonight by the director himself”.",
+    "Jednoho herce zastoupí režisér."
+   ]
+  ]
+ },
+ "hid-b2-test-9": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our test, Listening Part 2: the map maker",
+   "description": "Complete the sentences with a word or a short phrase.",
+   "audio": "audio/hid-b2-test-9.mp3",
+   "before": "You will hear a woman called Freya Lund talking about drawing maps by hand. Complete the sentences with one to three words.",
+   "speakers": [
+    "Freya"
+   ],
+   "lines": [
+    [
+     "Freya",
+     "Hello, and thank you for inviting me. I’m Freya Lund, and I draw maps by hand, which is a bit like delivering milk with a horse. People smile when they see it, and then they ask how I pay the rent."
+    ],
+    [
+     "Freya",
+     "I started as a nurse. I worked nights, and to stay awake I drew the hospital on the back of old menus: where the corridors went, which lift was always broken, where you could find coffee at four in the morning. One day somebody copied my drawing for the new nurses, and I understood that a map isn’t a picture of a place. It’s a kind of advice."
+    ],
+    [
+     "Freya",
+     "My first paid job was for a zoo. The old map was perfectly correct, but the visitors kept getting lost. I watched them for a week, and I noticed that nobody looks for north. They look for toilets. So I drew the toilets larger than the elephants, and the problem was solved."
+    ],
+    [
+     "Freya",
+     "A large map takes me about four months. I walk every street myself, always on a weekday, because on Sundays a town pretends to be something else. I carry a notebook and a bag of apples. Dogs are a danger, but old people are worse, because they tell you their whole life and your hands get cold."
+    ],
+    [
+     "Freya",
+     "There’s one tradition I’m very fond of. In the past, map makers used to put a small mistake on purpose into every map, so that they could prove it if somebody copied their work. I do it too, but with me it’s always a tree that isn’t there. My daughter collects them."
+    ],
+    [
+     "Freya",
+     "The map I’m most often asked about shows one village in Iceland, and it has no streets on it at all. It only shows the wind. I asked sixty people where they held on to their hats, and I drew that. They’ve hung it in the school."
+    ],
+    [
+     "Freya",
+     "I’m not against the map in your phone. I use it every day. But it always puts you in the middle, have you noticed? You’re the blue dot, and the world turns around you. On a paper map you have to find yourself first, and I think that’s good for people."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Before she drew maps for money, Freya was a ___.",
+     "type": "text",
+     "answer": [
+      "nurse"
+     ]
+    },
+    {
+     "q": "Freya’s first maps showed a ___.",
+     "type": "text",
+     "answer": [
+      "hospital",
+      "the hospital"
+     ]
+    },
+    {
+     "q": "On the map of the zoo she made the ___ bigger.",
+     "type": "text",
+     "answer": [
+      "toilets",
+      "toilet",
+      "the toilets"
+     ]
+    },
+    {
+     "q": "She needs about ___ months for a large map.",
+     "type": "text",
+     "answer": [
+      "four",
+      "4"
+     ]
+    },
+    {
+     "q": "She never walks the streets on ___.",
+     "type": "text",
+     "answer": [
+      "Sundays",
+      "Sunday",
+      "a Sunday"
+     ]
+    },
+    {
+     "q": "When she is working outside, she eats ___.",
+     "type": "text",
+     "answer": [
+      "apples",
+      "an apple"
+     ]
+    },
+    {
+     "q": "In each of her maps there is a ___ that doesn’t really exist.",
+     "type": "text",
+     "answer": [
+      "tree"
+     ]
+    },
+    {
+     "q": "The map of the village in Iceland shows the ___.",
+     "type": "text",
+     "answer": [
+      "wind"
+     ]
+    },
+    {
+     "q": "You can see that map in the village ___.",
+     "type": "text",
+     "answer": [
+      "school"
+     ]
+    },
+    {
+     "q": "On a phone you are a blue ___ in the middle.",
+     "type": "text",
+     "answer": [
+      "dot"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Before she drew maps for money, Freya was a ___.": "Než začala kreslit mapy, byla Freya ___.",
+   "Freya’s first maps showed a ___.": "Její první mapy ukazovaly ___.",
+   "On the map of the zoo she made the ___ bigger.": "Na mapě zoo zvětšila ___.",
+   "She needs about ___ months for a large map.": "Na velkou mapu potřebuje asi ___ měsíce.",
+   "She never walks the streets on ___.": "Ulice nikdy neprochází v ___.",
+   "When she is working outside, she eats ___.": "Když pracuje venku, jí ___.",
+   "In each of her maps there is a ___ that doesn’t really exist.": "Na každé její mapě je ___, který neexistuje.",
+   "The map of the village in Iceland shows the ___.": "Mapa islandské vesnice ukazuje ___.",
+   "You can see that map in the village ___.": "Tu mapu najdeš ve vesnické ___.",
+   "On a phone you are a blue ___ in the middle.": "V telefonu jsi uprostřed jako modrá ___."
+  },
+  "why": [
+   [
+    0,
+    "“I started as a nurse.”",
+    "Byla zdravotní sestra."
+   ],
+   [
+    1,
+    "“I drew the hospital on the back of old menus.”",
+    "Nemocnici."
+   ],
+   [
+    2,
+    "“I drew the toilets larger than the elephants.”",
+    "Toalety."
+   ],
+   [
+    3,
+    "“About four months.”",
+    "Čtyři měsíce."
+   ],
+   [
+    4,
+    "“Always on a weekday, because on Sundays a town pretends to be something else.”",
+    "V neděli."
+   ],
+   [
+    5,
+    "“I carry a notebook and a bag of apples.”",
+    "Jablka."
+   ],
+   [
+    6,
+    "“It’s always a tree that isn’t there.”",
+    "Strom."
+   ],
+   [
+    7,
+    "“It only shows the wind.”",
+    "Vítr."
+   ],
+   [
+    8,
+    "“They’ve hung it in the school.”",
+    "Ve škole."
+   ],
+   [
+    9,
+    "“You’re the blue dot.”",
+    "Modrá tečka."
+   ]
+  ]
+ },
+ "hid-b2-test-10": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our test, Listening Part 3: why I stopped",
+   "description": "Match each speaker with a sentence.",
+   "audio": "audio/hid-b2-test-10.mp3",
+   "before": "You will hear five people talking about something they stopped doing. Why did they stop? Read the eight sentences first. Three of them you will not need.",
+   "speakers": [
+    "Speaker"
+   ],
+   "lines": [
+    [
+     "Speaker",
+     "Speaker one. I ran every morning for six years. I had a watch that told me how I’d slept and how far I’d gone and whether I should be pleased. One day the battery died, and I didn’t go, because it wouldn’t count. That evening I thought about what I’d just said. I’ve taken up swimming now. Nobody knows how far, not even me."
+    ],
+    [
+     "Speaker",
+     "Speaker two. I was in the choir for twenty years, and I still love every one of them. But they changed the rehearsals to Thursdays, and Thursday’s the evening my grandson stays with us. He’s four. He’ll be four for another seven months. The choir’s been there since 1890."
+    ],
+    [
+     "Speaker",
+     "Speaker three. I gave up eating meat for about a year, and I told everyone about it. And then one evening at a friend’s house, I saw that she’d cooked two dinners, one for eight people and one for me, and she looked exhausted. Nobody had complained. I just didn’t want to be the reason."
+    ],
+    [
+     "Speaker",
+     "Speaker four. My father taught me chess, and we played every Sunday. I got better and he got older, and there came a day when I had to choose the wrong move so that he’d win. He saw it. He put the pieces back in the box and said, “Let’s play cards.” With cards, you see, you can lose and it’s just bad luck."
+    ],
+    [
+     "Speaker",
+     "Speaker five. I wrote a diary from the age of twelve. Last winter I had the flu, and I read all of it, thirty-one notebooks. It was the same page again and again: too tired, must call Mum, I’m going to change. So I closed the last one, and I called her."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Speaker 1",
+     "options": [
+      "The speaker had found a better use for the time.",
+      "It was no longer a fair game.",
+      "It cost too much money.",
+      "A doctor advised against it.",
+      "The speaker saw that it changed nothing.",
+      "It was causing trouble for somebody else.",
+      "It had started to control the speaker.",
+      "The other people were unfriendly."
+     ],
+     "answer": 6
+    },
+    {
+     "q": "Speaker 2",
+     "options": [
+      "The speaker had found a better use for the time.",
+      "It was no longer a fair game.",
+      "It cost too much money.",
+      "A doctor advised against it.",
+      "The speaker saw that it changed nothing.",
+      "It was causing trouble for somebody else.",
+      "It had started to control the speaker.",
+      "The other people were unfriendly."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Speaker 3",
+     "options": [
+      "The speaker had found a better use for the time.",
+      "It was no longer a fair game.",
+      "It cost too much money.",
+      "A doctor advised against it.",
+      "The speaker saw that it changed nothing.",
+      "It was causing trouble for somebody else.",
+      "It had started to control the speaker.",
+      "The other people were unfriendly."
+     ],
+     "answer": 5
+    },
+    {
+     "q": "Speaker 4",
+     "options": [
+      "The speaker had found a better use for the time.",
+      "It was no longer a fair game.",
+      "It cost too much money.",
+      "A doctor advised against it.",
+      "The speaker saw that it changed nothing.",
+      "It was causing trouble for somebody else.",
+      "It had started to control the speaker.",
+      "The other people were unfriendly."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Speaker 5",
+     "options": [
+      "The speaker had found a better use for the time.",
+      "It was no longer a fair game.",
+      "It cost too much money.",
+      "A doctor advised against it.",
+      "The speaker saw that it changed nothing.",
+      "It was causing trouble for somebody else.",
+      "It had started to control the speaker.",
+      "The other people were unfriendly."
+     ],
+     "answer": 4
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Speaker 1": "Mluvčí 1",
+   "Speaker 2": "Mluvčí 2",
+   "Speaker 3": "Mluvčí 3",
+   "Speaker 4": "Mluvčí 4",
+   "Speaker 5": "Mluvčí 5"
+  },
+  "why": [
+   [
+    0,
+    "Without the watch she didn’t run, “because it wouldn’t count”.",
+    "Bez hodinek ani nevyběhla, rozhodovaly za ni."
+   ],
+   [
+    1,
+    "Thursday is “the evening my grandson stays with us”.",
+    "Ve čtvrtek u nich spí vnuk a ten je pro něj důležitější."
+   ],
+   [
+    2,
+    "Her friend had to cook two dinners and “looked exhausted”.",
+    "Kamarádka kvůli ní vařila dvě večeře."
+   ],
+   [
+    3,
+    "He had to “choose the wrong move” so that his father would win.",
+    "Musel schválně táhnout špatně, aby táta vyhrál."
+   ],
+   [
+    4,
+    "The diary was “the same page again and again”.",
+    "V deníku bylo pořád totéž a nic se neměnilo."
+   ]
+  ]
+ },
+ "hid-b2-test-11": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our test, Listening Part 4: the town that swapped its lights",
+   "description": "Listen to the interview and choose A, B or C.",
+   "audio": "audio/hid-b2-test-11.mp3",
+   "before": "You will hear an interview with a man who made his town darker at night. Read the questions first.",
+   "speakers": [
+    "Presenter",
+    "David"
+   ],
+   "lines": [
+    [
+     "Presenter",
+     "With me is David Roe, a science teacher from the small town of Elmsby. Three years ago he persuaded the town to switch off half of its street lights. David, where did the idea come from?"
+    ],
+    [
+     "David",
+     "From a boy called Owen. I was teaching a lesson about the Milky Way, with some lovely pictures, and Owen, who was eleven, asked me if it was still there. He thought it was something like the dinosaurs. None of the thirty children in that class had ever seen it, and I realised that I hadn’t either, not from my own street."
+    ],
+    [
+     "Presenter",
+     "So you went to the council."
+    ],
+    [
+     "David",
+     "I did, with forty pages about birds, insects and sleep. They were very polite. Then I came back with one page about electricity bills, and they asked me to sit down. I’m a little ashamed of that, because the birds are more important. But you have to talk to people about what keeps them awake."
+    ],
+    [
+     "Presenter",
+     "People must have been worried about crime."
+    ],
+    [
+     "David",
+     "Of course, and I’d have been surprised if they hadn’t been. We didn’t tell them they were wrong. We asked the police to give us the numbers every month and put them up in the post office, good or bad. In the first month there were two more broken windows than usual, and we put that up as well. I think that’s when people began to trust us."
+    ],
+    [
+     "Presenter",
+     "And what happened in the end?"
+    ],
+    [
+     "David",
+     "Crime stayed about the same. What changed was something I hadn’t expected at all. People started to go out. When it’s dark, you don’t sit at home and look at the street, you go and stand in it. On the first clear night somebody brought a flask of tea, and by eleven there were sixty people lying on the football pitch."
+    ],
+    [
+     "Presenter",
+     "Was there anything you got wrong?"
+    ],
+    [
+     "David",
+     "The hill. We’d switched off the lights on the steps by the church, and an old lady told me she’d had to go home on her hands and knees. I went there the same night with my own torch, and she was right. We’d looked at a map instead of walking. Those lights were back on by Friday."
+    ],
+    [
+     "Presenter",
+     "Other towns are copying you now. What’s your advice?"
+    ],
+    [
+     "David",
+     "Don’t copy us. Seriously. Every town has different steps. Begin with one street, for one month, and choose the street where the mayor lives."
+    ],
+    [
+     "Presenter",
+     "And Owen?"
+    ],
+    [
+     "David",
+     "He’s fourteen, and he’s bored with stars. He’s into motorbikes. But he was there that first night, and he lay there for a long time without saying anything. Then he said, “So it’s not extinct.” I’ve been teaching for twenty-six years, and I don’t think I’ll ever get a better mark than that."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. Why did Owen’s question surprise David?",
+     "options": [
+      "It showed what the children had never experienced.",
+      "It was about dinosaurs.",
+      "It showed that Owen hadn’t been listening."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. What did David learn from talking to the council?",
+     "options": [
+      "You should speak about what matters to your listeners.",
+      "A long report is better than a short one.",
+      "Politicians are interested in animals."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "3. How did the group win people’s trust?",
+     "options": [
+      "They showed the bad results too.",
+      "They proved that people were wrong.",
+      "They paid for the broken windows."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "4. What was the unexpected result?",
+     "options": [
+      "People spent more time together outside.",
+      "There was much less crime.",
+      "People slept better."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "5. What mistake did they make?",
+     "options": [
+      "They hadn’t visited a place before deciding.",
+      "They switched the lights off too late.",
+      "They didn’t listen to an old lady."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "6. What does David advise other towns to do?",
+     "options": [
+      "start with a small experiment",
+      "do exactly what Elmsby did",
+      "ask the mayor for money"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "7. How does David feel about Owen’s words at the end?",
+     "options": [
+      "They were the best reward for his work.",
+      "They showed that Owen was bored.",
+      "They were a little rude."
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. Why did Owen’s question surprise David?": "Proč Davida Owenova otázka překvapila?",
+   "2. What did David learn from talking to the council?": "Co se David naučil při jednání s radnicí?",
+   "3. How did the group win people’s trust?": "Jak si skupina získala důvěru lidí?",
+   "4. What was the unexpected result?": "Co se stalo nečekaně?",
+   "5. What mistake did they make?": "Jakou udělali chybu?",
+   "6. What does David advise other towns to do?": "Co David radí jiným městům?",
+   "7. How does David feel about Owen’s words at the end?": "Jak David bere Owenova slova na konci?"
+  },
+  "why": [
+   [
+    0,
+    "None of the children “had ever seen it”.",
+    "Nikdo ze třídy Mléčnou dráhu nikdy neviděl."
+   ],
+   [
+    1,
+    "One page about bills worked: “talk to people about what keeps them awake”.",
+    "Pomohla jedna stránka o účtech za elektřinu."
+   ],
+   [
+    2,
+    "Two more broken windows, “and we put that up as well”.",
+    "Zveřejnili i špatná čísla."
+   ],
+   [
+    3,
+    "“People started to go out”, and sixty were lying on the football pitch.",
+    "Lidé začali večer chodit ven."
+   ],
+   [
+    4,
+    "“We’d looked at a map instead of walking.”",
+    "Podívali se jen do mapy a na místo nešli."
+   ],
+   [
+    5,
+    "“Begin with one street, for one month.”",
+    "Začít jednou ulicí na jeden měsíc."
+   ],
+   [
+    6,
+    "“I don’t think I’ll ever get a better mark than that.”",
+    "Lepší známku už prý nedostane."
+   ]
+  ]
+ },
+ "hid-b2-check-8": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "First check, Listening Part 1: two recordings",
+   "description": "Choose A, B or C for each recording.",
+   "audio": "audio/hid-b2-check-8.mp3",
+   "before": "You will hear two short recordings. They are not connected. Read each question before you listen.",
+   "speakers": [
+    "Woman",
+    "Man"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "One. I’m not going to say it was easy, because everyone heard me shouting at the bread machine. But you can’t get bread like this in our village, and I know what’s in it. So yes, I’d buy one again."
+    ],
+    [
+     "Man",
+     "Two. I was calling to cancel my lesson on Monday, but I’ve just looked at the weather, and it’s going to rain the whole week. So nobody will want to play tennis outside anyway, will they? Could you ring me if you’ve got a place in the hall?"
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. What does the woman think about the bread machine?",
+     "options": [
+      "It was worth buying.",
+      "It is easy to use.",
+      "It makes too much noise."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. What does the man want?",
+     "options": [
+      "to play inside",
+      "to cancel all his lessons",
+      "to know the weather forecast"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. What does the woman think about the bread machine?": "Co si žena myslí o pekárně na chleba?",
+   "2. What does the man want?": "Co muž chce?"
+  },
+  "why": [
+   [
+    0,
+    "“I’d buy one again”, although it wasn’t easy.",
+    "Koupila by si ji znovu, i když to nebylo snadné."
+   ],
+   [
+    1,
+    "“Could you ring me if you’ve got a place in the hall?”",
+    "Chce hrát v hale."
+   ]
+  ]
+ },
+ "hid-b2-check-9": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "First check, Listening Part 2: the clock repairer",
+   "description": "Complete the sentences with a word or a short phrase.",
+   "audio": "audio/hid-b2-check-9.mp3",
+   "before": "You will hear a woman talking about repairing clocks. Complete the sentences with one to three words.",
+   "speakers": [
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "My grandfather repaired clocks, but it wasn’t him who taught me. I learned it from a neighbour, a retired pilot, who needed somebody with small hands. I was fourteen. These days people bring me clocks from all over the country, and most of them aren’t broken at all. They’re just full of dust."
+    ]
+   ],
+   "items": [
+    {
+     "q": "A ___ taught the woman how to repair clocks.",
+     "type": "text",
+     "answer": [
+      "neighbour",
+      "neighbor",
+      "retired pilot",
+      "pilot",
+      "neighbour, a retired pilot"
+     ]
+    },
+    {
+     "q": "The usual problem with the clocks is ___.",
+     "type": "text",
+     "answer": [
+      "dust",
+      "the dust"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "A ___ taught the woman how to repair clocks.": "Opravovat hodiny ji naučil ___.",
+   "The usual problem with the clocks is ___.": "Hodiny mají nejčastěji problém kvůli ___."
+  },
+  "why": [
+   [
+    0,
+    "“I learned it from a neighbour.”",
+    "Soused, bývalý pilot."
+   ],
+   [
+    1,
+    "“They’re just full of dust.”",
+    "Kvůli prachu."
+   ]
+  ]
+ },
+ "hid-b2-check-10": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "First check, Listening Part 3: two speakers",
+   "description": "Match each speaker with a sentence.",
+   "audio": "audio/hid-b2-check-10.mp3",
+   "before": "You will hear two people talking about learning to drive. Read the four sentences first. Two of them you will not need.",
+   "speakers": [
+    "Speaker"
+   ],
+   "lines": [
+    [
+     "Speaker",
+     "Speaker one. I passed when I was forty-six. I’d always said that I didn’t need a car, and it was true, until my daughter got a place at a school where no bus goes."
+    ],
+    [
+     "Speaker",
+     "Speaker two. I did the test four times. The first three times I drove perfectly until somebody sat down next to me with a pen. I’m not a bad driver. I just can’t stand being watched."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Speaker 1",
+     "options": [
+      "The situation in the family changed.",
+      "The speaker’s friends had cars.",
+      "The lessons were too expensive.",
+      "The speaker was too nervous in the test."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Speaker 2",
+     "options": [
+      "The situation in the family changed.",
+      "The speaker’s friends had cars.",
+      "The lessons were too expensive.",
+      "The speaker was too nervous in the test."
+     ],
+     "answer": 3
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Speaker 1": "Mluvčí 1",
+   "Speaker 2": "Mluvčí 2"
+  },
+  "why": [
+   [
+    0,
+    "Her daughter goes to a school “where no bus goes”.",
+    "Dcera chodí do školy, kam nic nejezdí."
+   ],
+   [
+    1,
+    "“I just can’t stand being watched.”",
+    "Nesnese, když ho někdo pozoruje."
+   ]
+  ]
+ },
+ "hid-b2-check-11": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "First check, Listening Part 4: a new baker",
+   "description": "Listen to the interview and choose A, B or C.",
+   "audio": "audio/hid-b2-check-11.mp3",
+   "before": "You will hear a short interview. Read the two questions first.",
+   "speakers": [
+    "Presenter",
+    "Martin"
+   ],
+   "lines": [
+    [
+     "Presenter",
+     "Martin, you left a good job at a bank to open a bakery. Weren’t you scared?"
+    ],
+    [
+     "Martin",
+     "Not as much as my wife was. I’d been getting up at four for a year to practise, and the neighbours were already buying everything I made. So it didn’t feel like a jump. It felt like the next step."
+    ],
+    [
+     "Presenter",
+     "And what do you miss about the bank?"
+    ],
+    [
+     "Martin",
+     "The chairs. And going on holiday in August. That’s when the whole street’s full of tourists, and everybody wants ice cream and rolls."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. Why wasn’t Martin very afraid of the change?",
+     "options": [
+      "He had tried it out first.",
+      "His wife had a good job.",
+      "The bank had closed."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. What can’t he do any more?",
+     "options": [
+      "take time off in the summer",
+      "talk to his neighbours",
+      "get up early"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. Why wasn’t Martin very afraid of the change?": "Proč se Martin změny moc nebál?",
+   "2. What can’t he do any more?": "Co už nemůže?"
+  },
+  "why": [
+   [
+    0,
+    "He had practised for a year, and the neighbours “were already buying everything”.",
+    "Rok si to zkoušel a sousedé už od něj nakupovali."
+   ],
+   [
+    1,
+    "He misses “going on holiday in August”.",
+    "V srpnu už nemůže na dovolenou."
+   ]
+  ]
+ },
+ "hid-les-b2-8-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Listening Part 1: an easy one",
+   "description": "Choose A, B or C.",
+   "audio": "audio/hid-les-b2-8-easy.mp3",
+   "before": "Read the question first. What does the woman want?",
+   "speakers": [
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "Hi, it’s Lucy. I’m at the station, and there’s no train until eight. I know it’s a long way, but is there any chance that you could come and get me?"
+    ]
+   ],
+   "items": [
+    {
+     "q": "What does Lucy want?",
+     "options": [
+      "a lift home",
+      "some information about trains",
+      "a ticket"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What does Lucy want?": "Co Lucy chce?"
+  },
+  "why": [
+   [
+    0,
+    "She asks if “you could come and get me”.",
+    "Chce, aby pro ni někdo přijel."
+   ]
+  ]
+ },
+ "hid-les-b2-8-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Listening Part 1: an exam one",
+   "description": "Choose A, B or C.",
+   "audio": "audio/hid-les-b2-8-exam.mp3",
+   "before": "Read the question first. Listen to the end: the first thing you hear may not be the answer.",
+   "speakers": [
+    "Woman",
+    "Man"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "So how was the concert?"
+    ],
+    [
+     "Man",
+     "Well, the sound was terrible, it started an hour late, and I couldn’t see anything except a very tall man’s hat."
+    ],
+    [
+     "Woman",
+     "Oh dear. So you wish you’d stayed at home?"
+    ],
+    [
+     "Man",
+     "Are you joking? I’ve already got a ticket for the next one."
+    ]
+   ],
+   "items": [
+    {
+     "q": "What did the man think of the concert?",
+     "options": [
+      "He enjoyed it in spite of the problems.",
+      "He left before the end.",
+      "He was disappointed."
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What did the man think of the concert?": "Co si muž myslel o koncertě?"
+  },
+  "why": [
+   [
+    0,
+    "He lists the problems, but he has “already got a ticket for the next one”.",
+    "Vyjmenuje problémy, ale lístek na další už má."
+   ]
+  ]
+ },
+ "hid-les-b2-9-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Listening Part 2: an easy one",
+   "description": "Complete the sentence with one to three words.",
+   "audio": "audio/hid-les-b2-9-easy.mp3",
+   "before": "What is missing: a place, a number, a thing?",
+   "speakers": [
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "The tour starts at ten, and we’ll have lunch at the old mill. Please bring a raincoat, because we’ll be on the river for two hours."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Everybody should bring a ___.",
+     "type": "text",
+     "answer": [
+      "raincoat",
+      "rain coat"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Everybody should bring a ___.": "Každý si má vzít ___."
+  },
+  "why": [
+   [
+    0,
+    "“Please bring a raincoat.”",
+    "Pláštěnku."
+   ]
+  ]
+ },
+ "hid-les-b2-9-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Listening Part 2: an exam one",
+   "description": "Complete the sentence with one to three words.",
+   "audio": "audio/hid-les-b2-9-exam.mp3",
+   "before": "You will hear two or three words that could fit. Only one is the answer.",
+   "speakers": [
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "Everybody thinks that the cheese is made from cow’s milk, and the tourists sometimes ask if it’s from a goat. In fact, it comes from a small kind of sheep that only lives on this island."
+    ]
+   ],
+   "items": [
+    {
+     "q": "The cheese is made from the milk of a ___.",
+     "type": "text",
+     "answer": [
+      "sheep",
+      "small sheep"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "The cheese is made from the milk of a ___.": "Sýr se dělá z mléka ___."
+  },
+  "why": [
+   [
+    0,
+    "Cow and goat are what people think. “In fact, it comes from a small kind of sheep.”",
+    "Kráva a koza jsou omyl, ve skutečnosti je to ovce."
+   ]
+  ]
+ },
+ "hid-les-b2-10-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Listening Part 3: an easy one",
+   "description": "Choose the sentence that fits the speaker.",
+   "audio": "audio/hid-les-b2-10-easy.mp3",
+   "before": "The speaker doesn’t use the words of the answer. Listen for the meaning.",
+   "speakers": [
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "I bought the bike because of the price of petrol. I’d never liked sport, and I still don’t. But I save about eighty pounds a month."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Why does the speaker cycle?",
+     "options": [
+      "to spend less",
+      "to get fit",
+      "to help nature"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Why does the speaker cycle?": "Proč mluvčí jezdí na kole?"
+  },
+  "why": [
+   [
+    0,
+    "“I save about eighty pounds a month.”",
+    "Ušetří tím peníze."
+   ]
+  ]
+ },
+ "hid-les-b2-10-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Listening Part 3: an exam one",
+   "description": "Choose the sentence that fits the speaker.",
+   "audio": "audio/hid-les-b2-10-exam.mp3",
+   "before": "The speaker mentions more than one reason. Which one is the real one?",
+   "speakers": [
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "People think I learned Japanese for my job, and I let them think so, because it sounds clever. I do use it at work now and then. But the truth is that there was a man at the evening class, and we’ve been married for eleven years."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Why did the speaker learn Japanese?",
+     "options": [
+      "because of somebody she liked",
+      "because she needed it at work",
+      "because she wanted to live in Japan"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Why did the speaker learn Japanese?": "Proč se mluvčí učila japonsky?"
+  },
+  "why": [
+   [
+    0,
+    "“But the truth is that there was a man at the evening class.”",
+    "Pravý důvod přijde až po „the truth is“: muž z kurzu."
+   ]
+  ]
+ },
+ "hid-les-b2-11-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Listening Part 4: an easy one",
+   "description": "Choose A, B or C.",
+   "audio": "audio/hid-les-b2-11-easy.mp3",
+   "before": "Read the question first. It tells you what to listen for.",
+   "speakers": [
+    "Presenter",
+    "Writer"
+   ],
+   "lines": [
+    [
+     "Presenter",
+     "How did you feel when your first book came out?"
+    ],
+    [
+     "Writer",
+     "I went to a bookshop and stood near it for an hour, to see if anybody would pick it up. Nobody did. I bought it myself in the end."
+    ]
+   ],
+   "items": [
+    {
+     "q": "What happened in the bookshop?",
+     "options": [
+      "Nobody was interested in his book.",
+      "His book wasn’t there.",
+      "Somebody asked him to sign it."
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What happened in the bookshop?": "Co se stalo v knihkupectví?"
+  },
+  "why": [
+   [
+    0,
+    "He waited to see if anybody would pick it up: “Nobody did.”",
+    "Nikdo si jeho knihu ani nevzal do ruky."
+   ]
+  ]
+ },
+ "hid-les-b2-11-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Lesson, Listening Part 4: an exam one",
+   "description": "Choose A, B or C.",
+   "audio": "audio/hid-les-b2-11-exam.mp3",
+   "before": "All three answers use something from the recording. Which one answers the question?",
+   "speakers": [
+    "Presenter",
+    "Trainer"
+   ],
+   "lines": [
+    [
+     "Presenter",
+     "You train guide dogs. What’s the most difficult part?"
+    ],
+    [
+     "Trainer",
+     "People expect me to say the traffic, and the traffic does take a long time. Or they think it must be saying goodbye, and I do cry, every single time. But what I really find difficult is the first month, when I have to teach the new owner to trust the dog. The dog’s ready. The person isn’t."
+    ]
+   ],
+   "items": [
+    {
+     "q": "What does the trainer find most difficult?",
+     "options": [
+      "working with the new owners",
+      "saying goodbye to the dogs",
+      "teaching the dogs about traffic"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What does the trainer find most difficult?": "Co je pro trenéra nejtěžší?"
+  },
+  "why": [
+   [
+    0,
+    "“What I really find difficult” comes after two other ideas: teaching the owner “to trust the dog”.",
+    "To hlavní přijde až po „what I really find difficult“: naučit člověka psovi věřit."
+   ]
+  ]
  }
 }

@@ -65,8 +65,11 @@ for (const l of read('listenings')) {
   } else if ((m = l.match(/^same: (\S+)$/))) { const s = out[m[1]] || site(m[1]); if (!s || !s.audio) die('no recording to reuse: ' + m[1]); e.audio = s.audio; e.speakers = s.speakers; e.lines = s.lines; delete scripts[k]; }
   else if ((m = l.match(/^(before|ask): (.+)$/))) e[m[1]] = m[2];
   else if (l.startsWith('? ')) { const n = Math.min(Math.max(l.split(/\s*\|\s+|\s+\|\s*/).length, 6), 8), p = cut(l.slice(2), n); why.push([k, e.items.length, p[n - 2], p[n - 1]].join('|')); e.items.push({ q: p[0], options: p.slice(1, n - 3), answer: 0 }); tr(p[0], p[n - 3]); }
-  else if (l.startsWith('choices: ')) e.choices = l.slice(9).split(' | ').map((x) => x.trim());
-  else if (l.startsWith('> ')) { const p = cut(l.slice(2), 5), a = Number(p[1]) - 1; if (!e.choices || !e.choices[a]) die('no such choice: ' + l); why.push([k, e.items.length, p[3], p[4]].join('|')); e.items.push({ q: p[0], options: e.choices, answer: a }); tr(p[0], p[2]); }
+  else if (l.startsWith('choices: ')) { /* written in the order of the speakers, so they are mixed here, always the same way for one exercise */
+    const w = l.slice(9).split(' | ').map((x) => x.trim()); let r = [...(k + e.items.length)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+    e.raw = w; e.choices = w.slice(); for (let i = w.length - 1; i > 0; i--) { r = (Math.imul(r, 1103515245) + 12345) >>> 0; const j = (r >>> 16) % (i + 1); [e.choices[i], e.choices[j]] = [e.choices[j], e.choices[i]]; }
+  }
+  else if (l.startsWith('> ')) { const p = cut(l.slice(2), 5), a = Number(p[1]) - 1; if (!e.raw || !e.raw[a]) die('no such choice: ' + l); why.push([k, e.items.length, p[3], p[4]].join('|')); e.items.push({ q: p[0], options: e.choices, answer: e.choices.indexOf(e.raw[a]) }); tr(p[0], p[2]); }
   else if (l.startsWith('= ')) { const p = cut(l.slice(2), 5); why.push([k, e.items.length, p[3], p[4]].join('|')); e.items.push({ q: p[0], type: 'text', answer: forms(p[1]) }); tr(p[0], p[2]); }
   else if (l.startsWith('w ')) e.words.push(cut(l.slice(2), 4));
   else if ((m = l.match(/^(\S+)\/([fm]\d): (.+)$/))) { if (!e.speakers.includes(m[1])) e.speakers.push(m[1]); e.lines.push([m[1], m[3]]); scripts[k].push([m[2], m[3]]); }
@@ -83,7 +86,7 @@ for (const l of read('readings')) {
     const p = cut(l.slice(2), 7), i = e.items.length, at = (i * 2 + k.length) % 3, o = p.slice(2, 4); o.splice(at, 0, p[1]); why.push([k, i, p[5], p[6]].join('|')); e.items.push({ q: p[0], options: o, answer: at, cz: p[4] }); tr(p[0], p[4]);
   } else die('what is this: ' + l);
 }
-for (const x of Object.values(out)) { delete x.n; delete x.choices; }
+for (const x of Object.values(out)) { delete x.n; delete x.choices; delete x.raw; }
 /* a quoted piece in a reason of a listening must be in the recording, word for word */
 const flat = (s) => s.toLowerCase().replace(/[^a-z0-9’' ]+/g, ' ').replace(/['’]/g, '').replace(/\s+/g, ' ').trim();
 for (const x of why) { const [n, , w] = x.split('|'); if (out[n].type !== 'listen') continue; const all = flat(out[n].lines.map((y) => y[1]).join(' ')); for (const q of w.matchAll(/“([^”]+)”/g)) if (!/^Would you mind/.test(q[1]) && !all.includes(flat(q[1]))) die(`${n}: not in the recording: ${q[1]}`); }
