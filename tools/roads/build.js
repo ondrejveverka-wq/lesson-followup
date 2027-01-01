@@ -39,7 +39,7 @@ for (const l of read('exercises')) {
   if (!l.trim()) continue;
   if (l.startsWith('# ')) {
     const [name, type, level, topic, title, czTitle, ins] = cut(l.slice(2), 7); k = name; if (out[k]) die('twice: ' + k);
-    e = out[k] = { type, level, pack: topic, area: AREA[topic] || 'grammar', tags: [AREA[topic] || 'grammar', topic.toLowerCase()], title, description: ins, instructions: ins, ...(type === 'dialogue' ? { lines: [], n: 0 } : { items: [] }) }; titles[title] = czTitle; continue;
+    e = out[k] = { type, level, pack: topic, area: AREA[topic] || 'grammar', tags: [AREA[topic] || 'grammar', topic.toLowerCase()], title, description: ins, instructions: ins, ...(/in text order/.test(ins) ? { shuffle: false } : {}), /* one story told in sentences: never mixed up */ ...(type === 'dialogue' ? { lines: [], n: 0 } : { items: [] }) }; titles[title] = czTitle; continue;
   }
   const i = (e.items || []).length; let it, c, w, v;
   if (e.type === 'dialogue') {

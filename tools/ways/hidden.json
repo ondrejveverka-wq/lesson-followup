@@ -222,6 +222,7 @@
    "title": "Our test, Part 9: a night in a shop",
    "description": "The sentences go in text order. Choose the word that fits each gap.",
    "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+   "shuffle": false,
    "items": [
     {
      "q": "Two students spent last Friday night in a furniture shop ___ mistake.",
@@ -393,6 +394,7 @@
    "title": "Our test, Part 10: the wrong suitcase",
    "description": "The sentences go in text order. Write one word in each gap.",
    "instructions": "The sentences go in text order. Write one word in each gap.",
+   "shuffle": false,
    "items": [
     {
      "text": "Five years ago Mr Novotny flew to Rome ___ visit his sister.",

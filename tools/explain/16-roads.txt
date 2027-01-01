@@ -3637,6 +3637,36 @@ clothes-have-got-quiz|8|The short answer repeats the verb from the question.|V k
 clothes-have-got-quiz|9|The question starts with “Has”, so the short “no” answer uses it too.|Otázka začíná Has, takže ho použije i záporná odpověď.
 clothes-have-got-quiz|10|“You” is a person; “tvoje” needs the form that shows whose it is.|You znamená ty; pro „tvoje“ potřebujete přivlastňovací tvar.
 clothes-have-got-quiz|11|“I” changes its form before a thing that belongs to me.|Před věcí, která patří mně, se I mění na jiný tvar.
+mat-9-lift|0|A situation in the past that was going on: “was on my way”.|Situace v minulosti, která právě probíhala: „was on my way“.
+mat-9-lift|1|Before “of us” we need “none”. “Nobody of” doesn’t exist.|Před „of us“ patří „none“. „Nobody of“ se neříká.
+mat-9-lift|2|“wait for somebody to do something”. “Expect” has no “for”.|„wait for somebody to“. Po „expect“ není „for“.
+mat-9-lift|3|“tell somebody to do something”.|„tell somebody to do“ = říct někomu, ať něco udělá.
+mat-9-lift|4|The phrase is “afraid of”.|Říká se „afraid of“.
+mat-9-lift|5|“one each” = one for every person.|„one each“ = každému jeden.
+mat-9-lift|6|It happened before the moment when I realised it: past perfect.|Stalo se to dřív, než mi to došlo: předminulý čas.
+mat-9-lift|7|In an indirect question the subject comes first: I could.|V nepřímé otázce je nejdřív podmět: I could.
+mat-9-lift|8|One person she doesn’t know yet: “somebody”.|Jeden člověk, kterého ještě nezná: „somebody“.
+mat-9-lift|9|“for” goes with how long: nearly a year.|„for“ patří k délce: skoro rok.
+mat-9-garden|0|Nobody used it: passive in the past, “wasn’t used by”.|Nikdo ji nepoužíval: trpný rod v minulosti.
+mat-9-garden|1|After “suggest” the verb takes -ing.|Po „suggest“ má sloveso koncovku -ing.
+mat-9-garden|2|This is the reason.|To je důvod.
+mat-9-garden|3|“Nobody” is already negative, so the verb stays positive.|„Nobody“ už je zápor, sloveso proto zůstává kladné.
+mat-9-garden|4|“Money” is uncountable: little money. “Few” goes with things we can count.|„Money“ je nepočitatelné: little money. „Few“ patří k počitatelným.
+mat-9-garden|5|Before an adjective with a noun we say “such a”.|Před přídavným a podstatným jménem „such a“.
+mat-9-garden|6|“the best I had ever eaten”: up to that moment in the past.|„the best I had ever eaten“: do té chvíle v minulosti.
+mat-9-garden|7|A person, and after a comma we can’t use “that”.|Osoba a po čárce „that“ být nemůže.
+mat-9-garden|8|“are going to” = a plan.|„are going to“ = plán.
+mat-9-garden|9|After “if” there is the present, also for the future.|Po „if“ je přítomný čas, i když mluvíme o budoucnosti.
+mat-10-phone|0|The phone stayed in a drawer: “without” it.|Mobil zůstal v šuplíku: „without“.
+mat-10-phone|1|After “more difficult” comes “than”.|Po „more difficult“ následuje „than“.
+mat-10-phone|2|“had to” = it was necessary, in the past.|„had to“ = musela jsem.
+mat-10-phone|3|The word joins two parts and talks about a person.|Spojuje dvě části a mluví o osobě.
+mat-10-phone|4|“interested in”.|„interested in“ = zajímat se o.
+mat-10-snow|0|“The longest way home”: hours, not minutes, and eleven needs the plural.|„Nejdelší cesta domů“: hodin, a po jedenácti množné číslo.
+mat-10-snow|1|“start to do something”.|„start to do“ = začít něco dělat.
+mat-10-snow|2|“how long” asks about time.|„how long“ = jak dlouho.
+mat-10-snow|3|The farmer invited us: “were” + invited.|Farmář nás pozval: „were“ + invited.
+mat-10-snow|4|“since then” = from that time until now.|„since then“ = od té doby.
 b1x-r1-notices-1|0|The adult has to be “in the water”, so watching is not enough.|Dospělý musí být „in the water“, jen se dívat nestačí.
 b1x-r1-notices-1|1|8.15 is half an hour before 8.45.|8.15 je o půl hodiny dřív než 8.45.
 b1x-r1-notices-1|2|“You can have it on Sunday” is a new offer.|„Můžeš ho mít v neděli“ je nová nabídka.

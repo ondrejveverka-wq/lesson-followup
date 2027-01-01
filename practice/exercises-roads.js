@@ -31205,6 +31205,315 @@ const ADD = {
    }
   ]
  },
+ "mat-9-lift": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 9: stuck in a lift",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "Last December I ___ on my way to a job interview when the lift stopped.",
+    "options": [
+     "was",
+     "were",
+     "am"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There were two other people inside, and ___ of us knew each other.",
+    "options": [
+     "none",
+     "nobody",
+     "no"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We pressed the red button and ___ for somebody to answer.",
+    "options": [
+     "waited",
+     "expected",
+     "hoped to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A voice told us ___ calm and said that help was coming.",
+    "options": [
+     "to stay",
+     "stay",
+     "staying"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The older man was afraid ___ small spaces, so we tried to make him laugh.",
+    "options": [
+     "of",
+     "from",
+     "with"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The woman had some sandwiches in her bag, and she gave us one ___.",
+    "options": [
+     "each",
+     "every",
+     "all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "After an hour I realised that I ___ my interview.",
+    "options": [
+     "had missed",
+     "have missed",
+     "miss"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I told them about the job, and the woman asked ___.",
+    "options": [
+     "what I could do",
+     "what could I do",
+     "what can I do"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She had her own company and was looking for ___ who speaks Czech and German.",
+    "options": [
+     "somebody",
+     "anything",
+     "nobody"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have worked for her ___ nearly a year now, and I always take the stairs.",
+    "options": [
+     "for",
+     "since",
+     "during"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "mat-9-garden": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 9: the garden on the roof",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "Our block of flats has a flat roof, and until last year it ___ by anybody.",
+    "options": [
+     "wasn’t used",
+     "didn’t use",
+     "isn’t used"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Then Mrs Horáková from the third floor suggested ___ vegetables there.",
+    "options": [
+     "growing",
+     "to grow",
+     "grow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Some neighbours were against it, ___ they were worried about the noise.",
+    "options": [
+     "because",
+     "although",
+     "so"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In the end we agreed that nobody ___ be there after nine in the evening.",
+    "options": [
+     "should",
+     "needn’t",
+     "mustn’t"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We had ___ money, so we used old boxes and buckets.",
+    "options": [
+     "little",
+     "few",
+     "a few"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was ___ hot summer that we had to carry water upstairs twice a day.",
+    "options": [
+     "such a",
+     "so",
+     "so a"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "But the tomatoes were the best I ___ in my life.",
+    "options": [
+     "had ever eaten",
+     "never ate",
+     "ever eat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My daughter, ___ used to hate vegetables, ate them straight from the plant.",
+    "options": [
+     "who",
+     "that",
+     "which"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This spring we ___ going to put a few chairs and a table up there.",
+    "options": [
+     "are",
+     "will",
+     "have"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If you ___ ever in Ostrava, come and try our tomatoes.",
+    "options": [
+     "are",
+     "will be",
+     "would be"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "mat-10-phone": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 10: a week without a phone",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Last month I decided to spend a whole week ___ my phone, so I left it in a drawer.",
+    "answer": [
+     "without"
+    ]
+   },
+   {
+    "text": "The first day was more difficult ___ I had expected.",
+    "answer": [
+     "than"
+    ]
+   },
+   {
+    "text": "I didn’t know what time it was, so I ___ to ask strangers in the street.",
+    "answer": [
+     "had",
+     "needed",
+     "started",
+     "began"
+    ]
+   },
+   {
+    "text": "On Wednesday I got lost, and a woman ___ was walking her dog took me to the station.",
+    "answer": [
+     "who",
+     "that"
+    ]
+   },
+   {
+    "text": "By the end of the week I had read three books, and I wasn’t interested ___ my phone any more.",
+    "answer": [
+     "in"
+    ]
+   }
+  ]
+ },
+ "mat-10-snow": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 10: the longest way home",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "It takes me twenty minutes to drive home from work, but last Friday it took me eleven ___.",
+    "answer": [
+     "hours"
+    ]
+   },
+   {
+    "text": "It had started ___ snow at noon, and by four o’clock the road was closed.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "There were about sixty cars, and nobody knew how ___ we would have to wait.",
+    "answer": [
+     "long"
+    ]
+   },
+   {
+    "text": "A farmer came with hot tea, and we ___ invited to sleep in his kitchen.",
+    "answer": [
+     "were",
+     "got"
+    ]
+   },
+   {
+    "text": "I haven’t been late ___ then: I always check the weather before I leave.",
+    "answer": [
+     "since"
+    ]
+   }
+  ]
+ },
  "b1x-r1-notices-1": {
   "type": "quiz",
   "level": "B1",
@@ -31337,6 +31646,7 @@ const ADD = {
   "title": "Reading Part 5: a garden on the roof",
   "description": "The sentences go in text order. Choose the word that fits each gap.",
   "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
   "items": [
    {
     "q": "Two years ago, the students at our school decided to ___ a garden on the roof.",
@@ -31412,6 +31722,7 @@ const ADD = {
   "title": "Reading Part 6: cycling to school",
   "description": "Write one word in each gap. The sentences go in text order.",
   "instructions": "Write one word in each gap. The sentences go in text order.",
+  "shuffle": false,
   "items": [
    {
     "text": "I have been cycling to school ___ I was eleven.",
@@ -31472,6 +31783,7 @@ const ADD = {
   "title": "Reading Part 6: my first week at a new club",
   "description": "Write one word in each gap. The sentences go in text order.",
   "instructions": "Write one word in each gap. The sentences go in text order.",
+  "shuffle": false,
   "items": [
    {
     "text": "I joined a drama club ___ month.",
@@ -31525,6 +31837,7 @@ const ADD = {
   "title": "Maturita Part 9: our move to the village",
   "description": "The sentences go in text order. Choose the word that fits each gap.",
   "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
   "items": [
    {
     "q": "My family ___ in a small village for two years now.",
@@ -31630,6 +31943,7 @@ const ADD = {
   "title": "Maturita Part 9: a night at a music festival",
   "description": "The sentences go in text order. Choose the word that fits each gap.",
   "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
   "items": [
    {
     "q": "Last July I went to a music festival ___ the first time.",
@@ -31914,6 +32228,7 @@ const ADD = {
   "title": "Use of English Part 1: a morning runner",
   "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
   "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "shuffle": false,
   "items": [
    {
     "q": "Two years ago Adam decided to ___ up running, mainly to sleep better.",
@@ -32009,6 +32324,7 @@ const ADD = {
   "title": "Use of English Part 1: the Sunday market",
   "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
   "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "shuffle": false,
   "items": [
    {
     "q": "Our town’s Sunday market has been ___ on for almost thirty years.",
@@ -32104,6 +32420,7 @@ const ADD = {
   "title": "Use of English Part 2: a year in Porto",
   "description": "The sentences go in text order. Write one word in each gap.",
   "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
   "items": [
    {
     "text": "I moved to Porto three years ___ with two suitcases and no plan.",
@@ -32172,6 +32489,7 @@ const ADD = {
   "title": "Use of English Part 2: a week without a phone",
   "description": "The sentences go in text order. Write one word in each gap.",
   "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
   "items": [
    {
     "text": "Last month my phone broke, and I decided not to replace it ___ a week.",
@@ -32238,6 +32556,7 @@ const ADD = {
   "title": "Use of English Part 3: the new library",
   "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
   "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "shuffle": false,
   "items": [
    {
     "text": "The opening of the new library was a great ___ for the town. (SUCCEED)",
@@ -32302,6 +32621,7 @@ const ADD = {
   "title": "Use of English Part 3: why we need sleep",
   "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
   "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "shuffle": false,
   "items": [
    {
     "text": "Sleep is one of the basic ___ of the human body. (NEED)",
@@ -32554,6 +32874,7 @@ const ADD = {
   "title": "For Schools, Part 5: our gaming club",
   "description": "The sentences go in text order. Choose the word that fits each gap.",
   "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
   "items": [
    {
     "q": "Last year some of us ___ a board game club at school.",
@@ -32629,6 +32950,7 @@ const ADD = {
   "title": "For Schools, Part 6: my exchange week",
   "description": "Write one word in each gap. The sentences go in text order.",
   "instructions": "Write one word in each gap. The sentences go in text order.",
+  "shuffle": false,
   "items": [
    {
     "text": "In March I stayed with a family in Spain ___ a week.",
@@ -32680,6 +33002,7 @@ const ADD = {
   "title": "For Schools, Part 1: the class film",
   "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
   "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "shuffle": false,
   "items": [
    {
     "q": "When our class decided to make a short film, nobody had the ___ idea where to begin.",
@@ -32775,6 +33098,7 @@ const ADD = {
   "title": "For Schools, Part 2: learning the drums",
   "description": "Write one word in each gap. The sentences go in text order.",
   "instructions": "Write one word in each gap. The sentences go in text order.",
+  "shuffle": false,
   "items": [
    {
     "text": "I have wanted to play the drums ever ___ I saw a band at a festival.",
@@ -32839,6 +33163,7 @@ const ADD = {
   "title": "For Schools, Part 3: the swimming team",
   "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
   "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "shuffle": false,
   "items": [
    {
     "text": "Joining the swimming team was the best ___ I made last year. (DECIDE)",

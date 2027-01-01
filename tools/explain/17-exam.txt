@@ -128,3 +128,33 @@ mat-6-dice|6|“You don’t pay anything for it”.|Nic se za to neplatí.
 mat-6-dice|7|It is for “people who come alone”.|Je pro lidi, kteří přijdou sami.
 mat-6-dice|8|Children are welcome “until 7 p.m.”|Děti tam můžou být do sedmi.
 mat-6-dice|9|It is closed “on the first Monday of every month”.|První pondělí v měsíci je zavřeno.
+mat-6-island|0|There are “no cars”.|Auta tam nejsou.
+mat-6-island|1|They “got married on the island in September”.|Vzali se až v září na ostrově.
+mat-6-island|2|“Every day except Sunday”: on Saturday it is open.|Každý den kromě neděle, takže v sobotu otevřeno je.
+mat-6-island|3|It comes only “if the sea is calm”.|Připluje jen, když je moře klidné.
+mat-6-island|4|“You live for free”.|Bydlí se tam zadarmo.
+mat-6-island|5|It is “in the café, but not in the house”.|Internet je jen v kavárně.
+mat-6-island|6|“Every second Thursday” means once in two weeks.|Každý druhý čtvrtek, tedy jednou za dva týdny.
+mat-6-island|7|“Only couples or pairs of friends can apply”.|Hlásit se můžou jen páry nebo dvojice kamarádů.
+mat-6-island|8|“At least one of you” is enough.|Stačí, když ho má jeden z nich.
+mat-6-island|9|The islanders “choose the winners by voting”.|Vítěze vyberou obyvatelé hlasováním.
+mat-6-swap|0|She “refused to buy new ones until the spring”.|Odmítla je koupit dřív než na jaře.
+mat-6-swap|1|“No money is used”.|Peníze se nepoužívají, jen body.
+mat-6-swap|2|“You can use them later”, until the end of the school year.|Můžeš je použít později, do konce školního roku.
+mat-6-swap|3|They “can’t take electrical things”.|Elektrické věci neberou.
+mat-6-swap|4|The most is five, and they “always give five points for them”.|Nejvíc je pět a za uniformy dávají vždycky pět.
+mat-6-swap|5|“During exam weeks it is closed”.|Ve zkouškových týdnech je zavřený.
+mat-6-swap|6|They are welcome “only on the long Fridays”.|Jen v dlouhé pátky.
+mat-6-swap|7|They “go to a charity in the city”.|Dají je charitě.
+mat-6-swap|8|He “will take over from her”.|Převezme ho po ní.
+mat-6-swap|9|“They came back to the shop last week”.|Minulý týden se tam vrátily.
+mat-7-translator|0|He wanted to talk to his sister Karin: he “had the wrong number”.|Chtěl mluvit se sestrou Karin a měl špatné číslo.
+mat-7-translator|1|“My pancakes burned”. The flatmate only thought there had been a fire.|Spálily se palačinky. Že hořelo, si spolubydlící jen myslela.
+mat-7-translator|2|Karin “didn’t want to hear the story about the motorbike any more”.|Karin už příběh o motorce nechtěla poslouchat.
+mat-7-translator|3|There were weeks when the only person to talk to was “the man in the bakery”.|Byly týdny, kdy jediný, s kým autor mluvil, byl pan pekař.
+mat-7-translator|4|It starts with a wrong number and ends with a meeting of two friends.|Začne to omylem a skončí setkáním dvou přátel.
+mat-8-gifts|0|Sunday afternoon, from six years, no nuts. D uses nuts in everything.|Neděle odpoledne, od šesti let a bez ořechů. V D jsou ořechy ve všem.
+mat-8-gifts|1|He can go tonight, it costs £12 and he takes the candles home. A takes two weeks.|Může jít ještě dnes večer, stojí to 12 liber a svíčky si odnese. A trvá dva týdny.
+mat-8-gifts|2|Two people, Saturday mornings, and a mug is for every day. E is only for adults.|Dva lidé, sobota dopoledne a hrnek se hodí každý den. E je jen pro dospělé.
+mat-8-gifts|3|It starts at six in the morning and bread isn’t sweet. D and G are about sweets.|Začíná se v šest ráno a chleba není sladký. D a G jsou o sladkostech.
+mat-8-gifts|4|It is special, she works alone with a teacher, and £110 is less than £120.|Je to výjimečné, pracuje sama s učitelem a 110 liber je míň než 120.
