@@ -38294,6 +38294,158 @@ const ADD = {
    }
   ]
  },
+ "repv-pattern-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Reported speech",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "reported speech"
+  ],
+  "title": "He suggested, she refused",
+  "description": "Look at the verb before the gap. What can come after it?",
+  "instructions": "Look at the verb before the gap. What can come after it?",
+  "items": [
+   {
+    "q": "“Let’s take a taxi,” Tom said. → Tom suggested ___ a taxi.",
+    "options": [
+     "taking",
+     "to take",
+     "us to take"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I won’t pay for this,” she said. → She refused ___ for it.",
+    "options": [
+     "to pay",
+     "paying",
+     "that she pays"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I didn’t break the window,” Adam said. → Adam denied ___ the window.",
+    "options": [
+     "breaking",
+     "to break",
+     "him breaking"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You should see a doctor,” Eva said to me. → Eva advised ___ a doctor.",
+    "options": [
+     "me to see",
+     "to see me",
+     "me seeing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Don’t swim here,” the man told us. → The man warned us ___ there.",
+    "options": [
+     "not to swim",
+     "to not swimming",
+     "don’t swim"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m sorry I’m late,” Petr said. → Petr apologised ___ late.",
+    "options": [
+     "for being",
+     "to be",
+     "that he is"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You took my umbrella!” she said to him. → She accused him ___ her umbrella.",
+    "options": [
+     "of taking",
+     "for taking",
+     "to take"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Don’t forget to lock the door,” he told her. → He reminded ___ the door.",
+    "options": [
+     "her to lock",
+     "to lock her",
+     "her locking"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "repv-rewrite-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Reported speech",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "reported speech"
+  ],
+  "title": "Say it with one verb: deny, advise, insist",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "“I’ll carry your bag,” Jan said to me. (OFFERED) → Jan ___ my bag.",
+    "answer": [
+     "offered to carry"
+    ]
+   },
+   {
+    "text": "“You should buy a better lock,” the police officer told me. (ADVISED) → The police officer ___ a better lock.",
+    "answer": [
+     "advised me to buy",
+     "advised me to get"
+    ]
+   },
+   {
+    "text": "“I didn’t read your messages,” Klára said. (DENIED) → Klára ___ my messages.",
+    "answer": [
+     "denied reading",
+     "denied having read",
+     "denied that she had read",
+     "denied she had read"
+    ]
+   },
+   {
+    "text": "“No, no, I will pay for dinner!” Dad said. (INSISTED) → Dad ___ for dinner.",
+    "answer": [
+     "insisted on paying",
+     "insisted that he would pay",
+     "insisted that he pay"
+    ]
+   },
+   {
+    "text": "“Why don’t we meet at the station?” Lucie said. (SUGGESTED) → Lucie ___ at the station.",
+    "answer": [
+     "suggested meeting",
+     "suggested that we meet",
+     "suggested we meet",
+     "suggested that we should meet",
+     "suggested we should meet",
+     "suggested that we met",
+     "suggested we met"
+    ]
+   },
+   {
+    "text": "“Well done, you passed the exam!” she said to him. (CONGRATULATED) → She ___ the exam.",
+    "answer": [
+     "congratulated him on passing",
+     "congratulated him for passing",
+     "congratulated him on having passed"
+    ]
+   }
+  ]
+ },
  "b2x-u1-run": {
   "type": "quiz",
   "level": "B2",
