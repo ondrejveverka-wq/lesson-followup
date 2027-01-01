@@ -11,16 +11,16 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1763 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1789 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
-- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 230 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 459 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 700 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 275 exercises.
-- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 151 exercises.
+- [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 464 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 710 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 279 exercises.
+- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
 - [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 376 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 336 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
@@ -33,7 +33,7 @@ Good to know:
 - [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 201 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 148 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 85 exercises.
-- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 90 exercises.
+- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 116 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 34 exercises.
@@ -121,7 +121,7 @@ Good to know:
 - [To, for, so that exercises](https://lessonfollowup.com/practice/topic-to-for-so-that.html): 10 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 11 exercises.
 - [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 12 exercises.
-- [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 56 exercises.
+- [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 82 exercises.
 - [At the doctor and in hospital exercises](https://lessonfollowup.com/practice/topic-at-the-doctor-and-in-hospital.html): 10 exercises.
 - [Apple vs the EU exercises](https://lessonfollowup.com/practice/topic-apple-vs-the-eu.html): 4 exercises.
 - [Keep it going: Birthday party exercises](https://lessonfollowup.com/practice/topic-keep-it-going-birthday-party.html): 5 exercises.
@@ -451,6 +451,7 @@ Good to know:
 - [Clothes for a trip and a rainy day](https://lessonfollowup.com/practice/e/clothes-rain-quiz.html): Multiple choice, Clothes. Choose the right English word.
 - [Have got: who has got what?](https://lessonfollowup.com/practice/e/clothes-have-got-quiz.html): Multiple choice, Clothes. Choose the right word.
 - [Whose bag is this?](https://lessonfollowup.com/practice/e/listen-whose-bag-a1.html): Listening, Listening: everyday situations. Two friends find a bag on a train. Whose is it?
+- [Grandma’s album](https://lessonfollowup.com/practice/e/listen-family-album-a1.html): Listening, Listening: everyday situations. A girl looks at old photos with her uncle.
 - [Would you like a coffee? At the restaurant](https://lessonfollowup.com/practice/e/listen-requests-restaurant.html): Listening, Listening: everyday situations. Listen to the lunch again and notice how people ask for things and offer them.
 - [Paying at the pharmacy](https://lessonfollowup.com/practice/e/listen-shopping-pharmacy.html): Listening, Listening: everyday situations. Listen to the visit to the pharmacy again for the words about buying and paying.
 - [Never early, always late](https://lessonfollowup.com/practice/e/listen-howoften-train.html): Listening, Listening: everyday situations. Listen to the talk about trains again and notice how often things happen.
@@ -902,6 +903,11 @@ Good to know:
 - [What are you doing at the airport?](https://lessonfollowup.com/practice/e/listen-airport-a2.html): Listening, Listening: everyday situations. Two sisters talk on the phone. One of them is not where she should be.
 - [Mum is coming home](https://lessonfollowup.com/practice/e/listen-mess-a2.html): Listening, Listening: everyday situations. Two brothers have one hour to clean the flat.
 - [Is there a kitchen?](https://lessonfollowup.com/practice/e/listen-new-flat-a2.html): Listening, Listening: everyday situations. Simon calls about a flat, but something is strange.
+- [A new flatmate](https://lessonfollowup.com/practice/e/listen-new-flatmate-a2.html): Listening, Listening: everyday situations. Lucy is looking for a flatmate.
+- [Lift or elevator?](https://lessonfollowup.com/practice/e/listen-two-englishes-a2.html): Listening, Listening: everyday situations. A visitor from the US arrives in Leeds.
+- [Pancake night](https://lessonfollowup.com/practice/e/listen-pancake-night-a2.html): Listening, Listening: everyday situations. Two flatmates make pancakes.
+- [After the match](https://lessonfollowup.com/practice/e/listen-football-ankle-a2.html): Listening, Listening: everyday situations. A player hurts an ankle.
+- [Picnic shopping](https://lessonfollowup.com/practice/e/listen-picnic-list-a2.html): Listening, Listening: everyday situations. Two friends plan a picnic.
 - [The jacket with short sleeves](https://lessonfollowup.com/practice/e/listen-clothes-jacket.html): Listening, Listening: everyday situations. Listen to the shopping story again, this time for the words about clothes.
 - [What is in the flat?](https://lessonfollowup.com/practice/e/listen-rooms-flat.html): Listening, Listening: everyday situations. Listen to the phone call again for the rooms and the furniture.
 - [From Amsterdam to Brno](https://lessonfollowup.com/practice/e/listen-countries-toast.html): Listening, Listening: everyday situations. Listen to the Christmas party again for countries, cities and nationalities.
@@ -1588,6 +1594,16 @@ Good to know:
 - [When Grandma was ten](https://lessonfollowup.com/practice/e/listen-grandma-b1.html): Listening, Listening: everyday situations. Vojta asks his grandmother about her childhood.
 - [The secret recipe](https://lessonfollowup.com/practice/e/listen-secret-recipe-b1.html): Listening, Listening: everyday situations. Everybody wants to know what is in Aunt Vera’s soup.
 - [My sympathetic chef](https://lessonfollowup.com/practice/e/listen-chef-b1.html): Listening, Listening: everyday situations. A Czech man in London mixes up some words, with funny results.
+- [She looks like you](https://lessonfollowup.com/practice/e/listen-old-photo-b1.html): Listening, Listening: everyday situations. Two cousins find an old photo.
+- [Quite a long walk](https://lessonfollowup.com/practice/e/listen-house-viewing-b1.html): Listening, Listening: everyday situations. A couple talk after seeing a house.
+- [A list of errands](https://lessonfollowup.com/practice/e/listen-errands-b1.html): Listening, Listening: everyday situations. Two people divide the jobs before guests arrive.
+- [Stay in or go out?](https://lessonfollowup.com/practice/e/listen-saturday-plans-b1.html): Listening, Listening: everyday situations. Two friends can’t agree about Saturday.
+- [A week of coughing](https://lessonfollowup.com/practice/e/listen-clinic-visit-b1.html): Listening, Listening: everyday situations. A patient sees a doctor.
+- [Before the interview](https://lessonfollowup.com/practice/e/listen-interview-advice-b1.html): Listening, Listening: everyday situations. A man asks his sister for advice.
+- [A year on an island](https://lessonfollowup.com/practice/e/listen-island-year-b1.html): Listening, Listening: everyday situations. Two friends imagine a different life.
+- [Can I borrow your tent?](https://lessonfollowup.com/practice/e/listen-borrow-tent-b1.html): Listening, Listening: everyday situations. A young woman asks her brother.
+- [Which café?](https://lessonfollowup.com/practice/e/listen-two-cafes-b1.html): Listening, Listening: everyday situations. Two colleagues choose a place for lunch.
+- [By mistake](https://lessonfollowup.com/practice/e/listen-lost-meeting-b1.html): Listening, Listening: everyday situations. A man explains why he missed a meeting.
 - [Listening Part 3: the climbing club](https://lessonfollowup.com/practice/e/b1x-l3-club.html): Listening, B1 Preliminary: exam practice. Complete the notes with one word or a number.
 - [Listening Part 4: the night baker](https://lessonfollowup.com/practice/e/b1x-l4-baker.html): Listening, B1 Preliminary: exam practice. An interview with a man who bakes at night.
 - [Listening Part 2: a year off](https://lessonfollowup.com/practice/e/mat-l2-year-off.html): Listening, Maturita: exam practice. Are the sentences true or false?
@@ -1875,6 +1891,10 @@ Good to know:
 - [What did he really say?](https://lessonfollowup.com/practice/e/listen-gossip-b2.html): Listening, Listening: everyday situations. A message goes through three people in an office and comes out different.
 - [This time next year](https://lessonfollowup.com/practice/e/listen-next-summer-b2.html): Listening, Listening: everyday situations. Two colleagues talk about their plans.
 - [I wish we had never moved](https://lessonfollowup.com/practice/e/listen-village-b2.html): Listening, Listening: everyday situations. Two years ago Ivan and Lenka left the city for a small village.
+- [Found after dark](https://lessonfollowup.com/practice/e/listen-lost-walkers-b2.html): Listening, Listening: everyday situations. A rescuer tells a reporter about a night in the hills.
+- [If I had stayed](https://lessonfollowup.com/practice/e/listen-what-if-b2.html): Listening, Listening: everyday situations. Two old classmates meet again.
+- [The house on the hill](https://lessonfollowup.com/practice/e/listen-museum-guide-b2.html): Listening, Listening: everyday situations. A guide shows a visitor around an old house.
+- [Somebody is in](https://lessonfollowup.com/practice/e/listen-empty-house-b2.html): Listening, Listening: everyday situations. Two neighbours watch a house.
 - [Listening Part 1: eight short recordings](https://lessonfollowup.com/practice/e/b2x-l1-short.html): Listening, B2 First: exam practice. Choose A, B or C for each recording.
 - [Listening Part 2: bees on the roof](https://lessonfollowup.com/practice/e/b2x-l2-bees.html): Listening, B2 First: exam practice. Complete the sentences with a word or a short phrase.
 - [Listening Part 3: why they moved](https://lessonfollowup.com/practice/e/b2x-l3-moving.html): Listening, B2 First: exam practice. Match each speaker with a sentence.
@@ -2041,6 +2061,12 @@ Good to know:
 - [When the word is missing](https://lessonfollowup.com/practice/e/c1s-rephrase-circle.html): Choose the right form, C1 Speaking: Linking & Interaction. Tap the right words.
 - [Compare two pictures](https://lessonfollowup.com/practice/e/c1s-contrast-gap.html): Gap fill, C1 Speaking: Linking & Interaction. Write the missing word.
 - [The night the painting vanished](https://lessonfollowup.com/practice/e/listen-museum-c1.html): Listening, Listening: everyday situations. A museum guide tells a story about a missing painting. The story is made up.
+- [Plan B](https://lessonfollowup.com/practice/e/listen-event-plan-c1.html): Listening, Listening: everyday situations. Two colleagues check an outdoor event.
+- [One day less](https://lessonfollowup.com/practice/e/listen-four-day-week-c1.html): Listening, Listening: everyday situations. A manager and a colleague discuss a four-day week.
+- [Too many nouns](https://lessonfollowup.com/practice/e/listen-essay-feedback-c1.html): Listening, Listening: everyday situations. A tutor gives feedback on an essay.
+- [What the board said](https://lessonfollowup.com/practice/e/listen-school-board-c1.html): Listening, Listening: everyday situations. Two teachers talk after a meeting.
+- [Across the table](https://lessonfollowup.com/practice/e/listen-border-talks-c1.html): Listening, Listening: everyday situations. Two delegates talk about a timetable.
+- [Two photographs](https://lessonfollowup.com/practice/e/listen-speaking-exam-c1.html): Listening, Listening: everyday situations. Two candidates practise a speaking task.
 - [Listening Part 1: three short conversations](https://lessonfollowup.com/practice/e/cae-l1-extracts.html): Listening, C1 Advanced: exam practice. Two questions for each conversation. Choose A, B or C.
 - [Listening Part 2: counting stars](https://lessonfollowup.com/practice/e/cae-l2-night.html): Listening, C1 Advanced: exam practice. Complete the sentences with a word or a short phrase.
 - [Listening Part 3: two years of translating](https://lessonfollowup.com/practice/e/cae-l3-bread.html): Listening, C1 Advanced: exam practice. Listen to the interview and choose A, B, C or D.
