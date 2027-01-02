@@ -39511,6 +39511,1224 @@ const ADD = {
    }
   ]
  },
+ "tell-present-perfect-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Present perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "present perfect"
+  ],
+  "title": "What does it tell you? Present perfect",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“I’ve lost my keys.” What do you know?",
+    "options": [
+     "I don’t have my keys now.",
+     "I found my keys later.",
+     "I often lose my keys."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I lost my keys on Monday.” What do you know?",
+    "options": [
+     "It happened on Monday. I may have them again.",
+     "I’m still looking for them, that’s sure.",
+     "I lose them every Monday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Petra has lived in Berlin for three years.” What do you know?",
+    "options": [
+     "She lives in Berlin now.",
+     "She lived there three years ago and then she left.",
+     "She is going to stay for three years."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Petra lived in Berlin for three years.” What do you know?",
+    "options": [
+     "She doesn’t live in Berlin any more.",
+     "She has just moved to Berlin.",
+     "She is still there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Have you ever eaten snails?” What does the person want to know?",
+    "options": [
+     "If I did it at any time in my life.",
+     "If I ate them yesterday.",
+     "If I want some now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Jan has gone to the shop.” What do you know?",
+    "options": [
+     "Jan isn’t here now.",
+     "Jan is back from the shop.",
+     "Jan wants to go to the shop."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Jan has been to Japan.” What do you know?",
+    "options": [
+     "He visited Japan and he is back.",
+     "He is in Japan now.",
+     "He was born in Japan."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I haven’t done my homework yet.” What do you know?",
+    "options": [
+     "The homework isn’t done, but I still plan to do it.",
+     "I did it and it was hard.",
+     "I never have any homework."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-past-continuous-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Past continuous",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past continuous"
+  ],
+  "title": "What does it tell you? Past continuous",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“When Mum came home, I was cooking dinner.” What do you know?",
+    "options": [
+     "I started cooking before Mum came.",
+     "I started cooking after Mum came.",
+     "Dinner was ready when Mum came."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“When Mum came home, I cooked dinner.” What do you know?",
+    "options": [
+     "First Mum came, then I cooked.",
+     "I was in the middle of cooking when she came.",
+     "Mum cooked the dinner."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I was reading your book last night.” What do you know?",
+    "options": [
+     "Maybe I didn’t finish the book.",
+     "I read the book to the end, that’s sure.",
+     "I didn’t open the book."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I read your book last night.” What do you know?",
+    "options": [
+     "I got to the end of the book.",
+     "I was too tired to open it.",
+     "I’m still in the middle of it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The sun was shining when we left.” What do you know?",
+    "options": [
+     "It was sunny before we left and at that moment.",
+     "The sun came out because we left.",
+     "It was sunny only after we left."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“What were you doing at ten last night?” What does the person want to know?",
+    "options": [
+     "What I was in the middle of at ten.",
+     "What I do every night at ten.",
+     "What I did after ten."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I was going to call you, but I fell asleep.” What do you know?",
+    "options": [
+     "I wanted to call, but I didn’t.",
+     "I called you and then I slept.",
+     "I will call you tonight."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“While I was parking the car, Eva was buying the tickets.” What do you know?",
+    "options": [
+     "We did two things at the same time.",
+     "Eva bought the tickets first and then I parked.",
+     "I bought the tickets too."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-dependent-prepositions-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Dependent prepositions",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "dependent prepositions"
+  ],
+  "title": "What does it tell you? One small word",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“They laughed at Tom.” What do you know?",
+    "options": [
+     "Tom was probably not happy about it.",
+     "Tom told them a good joke and laughed too.",
+     "Tom laughed at them."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The man shouted at me.” What do you know?",
+    "options": [
+     "The man was angry with me.",
+     "The man was far away and wanted to help.",
+     "I was angry with the man."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“She threw the ball at me.” What do you know?",
+    "options": [
+     "She wanted to hit me.",
+     "She wanted me to catch it.",
+     "She took the ball from me."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m tired of this job.” What do you know?",
+    "options": [
+     "I have had enough of it.",
+     "I need to sleep after work.",
+     "I have just started the job."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’ve heard from Lucie.” What do you know?",
+    "options": [
+     "Lucie wrote to me or called me.",
+     "I only know her name.",
+     "Somebody told me that Lucie exists."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Kuba is good with children.” What do you know?",
+    "options": [
+     "Children like being with him.",
+     "He has a lot of children.",
+     "He behaves like a child."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m sorry for Anna.” What do you know?",
+    "options": [
+     "Something bad happened to Anna.",
+     "I did something bad to Anna.",
+     "Anna is sorry for me."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“We’re thinking of moving to the country.” What do you know?",
+    "options": [
+     "We may move, but it isn’t sure.",
+     "We moved last year.",
+     "We never want to move."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-linking-words-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Linking words",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "linking words"
+  ],
+  "title": "What does it tell you? Linking words",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“Although the hotel was cheap, it was very clean.” What do you know?",
+    "options": [
+     "The speaker is surprised that it was clean.",
+     "The speaker thinks cheap hotels are always clean.",
+     "The hotel was dirty."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I took an umbrella in case it rained.” What do you know?",
+    "options": [
+     "I didn’t know if it would rain.",
+     "It was raining when I took it.",
+     "I took it after the rain."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“She left early so that she wouldn’t be late.” What do you know?",
+    "options": [
+     "That was her plan.",
+     "She was late.",
+     "Somebody asked her to go."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The bus was full, so we walked.” What do you know?",
+    "options": [
+     "We walked because of the full bus.",
+     "We walked and then the bus filled up.",
+     "We were in the bus."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“We walked because of the weather.” What do you know?",
+    "options": [
+     "The weather is the reason.",
+     "The weather didn’t matter to us.",
+     "The weather got better because we walked."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“In spite of the rain, we played outside.” What do you know?",
+    "options": [
+     "The rain didn’t stop us.",
+     "We played because it was raining.",
+     "We stayed at home."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Robert speaks Italian. However, he has never been to Italy.” What do you know?",
+    "options": [
+     "The second sentence is a surprise after the first.",
+     "The second sentence is the reason for the first.",
+     "Robert learned Italian in Italy."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You can go out as long as you’re back by ten.” What do you know?",
+    "options": [
+     "If I don’t come back by ten, I break the deal.",
+     "I have to go out for a long time.",
+     "I can come back when I want."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-ing-or-to-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Verbs with -ing or to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "verbs with -ing or to"
+  ],
+  "title": "What does it tell you? -ing or to",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“I stopped to buy some water.” What do you know?",
+    "options": [
+     "I bought water.",
+     "I don’t buy water any more.",
+     "I forgot to buy water."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I stopped buying water.” What do you know?",
+    "options": [
+     "I used to buy it, and now I don’t.",
+     "I bought some on the way home.",
+     "I want to buy some now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I remember locking the door.” What do you know?",
+    "options": [
+     "I locked it, and I can see it in my mind.",
+     "I must lock it later.",
+     "I forgot to lock it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Remember to lock the door!” What do you know?",
+    "options": [
+     "The door should be locked, and it’s my job.",
+     "I locked the door yesterday.",
+     "The door is broken."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’ll never forget meeting her.” What do you know?",
+    "options": [
+     "I met her, and it was special for me.",
+     "I have never met her.",
+     "I often forget our meetings."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I tried to open the window.” What do you know?",
+    "options": [
+     "It was difficult, and maybe I didn’t open it.",
+     "I opened it easily.",
+     "I opened it every morning."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“If you have a headache, try drinking more water.” What do you know?",
+    "options": [
+     "It’s an idea that may help me.",
+     "Drinking water is difficult for me.",
+     "The person wants my water."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’d like to dance.” What do you know?",
+    "options": [
+     "I want to dance now or soon.",
+     "I like dancing in general, every time.",
+     "I danced a lot last night."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-conditionals-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "conditionals"
+  ],
+  "title": "What does it tell you? If",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“If I had more money, I’d buy a bike.” What do you know?",
+    "options": [
+     "I don’t have enough money for a bike now.",
+     "I had a lot of money last year.",
+     "I’m going to buy a bike tomorrow."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“If I have time, I’ll call you.” What do you know?",
+    "options": [
+     "Maybe I’ll call, maybe I won’t.",
+     "I’ll call, that’s sure.",
+     "I didn’t have time yesterday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“If I were you, I’d say sorry.” What do you know?",
+    "options": [
+     "The person thinks I should say sorry.",
+     "The person wants to say sorry to me.",
+     "I said sorry."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“If you heat ice, it melts.” What do you know?",
+    "options": [
+     "It’s always true.",
+     "It happened once.",
+     "It may happen tomorrow, but not today."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“If we had left earlier, we would have caught the train.” What do you know?",
+    "options": [
+     "We missed the train.",
+     "We caught the train.",
+     "The train hasn’t left yet."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I won’t go unless you come with me.” What do you know?",
+    "options": [
+     "I’ll go only with you.",
+     "I’ll go alone.",
+     "I don’t want you there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“What would you do if you won a million?” What does the person think?",
+    "options": [
+     "It probably won’t happen.",
+     "I won a million yesterday.",
+     "I’ll win very soon."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“When I get home, I’ll write to you.” What do you know?",
+    "options": [
+     "I’m sure I’ll get home.",
+     "I don’t know if I’ll get home.",
+     "I’m at home now."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-articles-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Articles",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "articles"
+  ],
+  "title": "What does it tell you? A, the or nothing",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“I’ve bought a car.” What do you know?",
+    "options": [
+     "The person tells me about this car for the first time.",
+     "We both know which car it is.",
+     "There is only one car in the town."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’ve sold the car.” What do you know?",
+    "options": [
+     "I should know which car it is.",
+     "The person had many cars and sold one of them.",
+     "The person sells cars in a shop."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Her dad is in hospital.” What do you know?",
+    "options": [
+     "He is ill or hurt, he is a patient.",
+     "He works there as a cook.",
+     "He is only walking past it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Dad went to the school to talk to my teacher.” What do you know?",
+    "options": [
+     "Dad went to that building as a visitor.",
+     "Dad is a pupil there.",
+     "Dad has lessons every day."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I don’t like dogs.” What do you know?",
+    "options": [
+     "The person means all dogs, in general.",
+     "The person means my two dogs.",
+     "The person has one bad dog."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I don’t like the dogs next door.” What do you know?",
+    "options": [
+     "The person may like other dogs.",
+     "The person hates all dogs.",
+     "The person has no neighbours."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“He’s the doctor in our village.” What do you know?",
+    "options": [
+     "There is one doctor in the village.",
+     "There are many doctors there.",
+     "He wants to be a doctor one day."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Can you pass me a pen?” What do you know?",
+    "options": [
+     "Any pen is fine.",
+     "The person wants one special pen.",
+     "The person has the pen already."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-future-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Future forms",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "future forms"
+  ],
+  "title": "What does it tell you? Talking about the future",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“I’m meeting Klára at six.” What do you know?",
+    "options": [
+     "Klára knows about it, we agreed on it.",
+     "I’m only thinking about it.",
+     "I meet her every day at six."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m going to learn Spanish.” What do you know?",
+    "options": [
+     "I decided it before this talk.",
+     "I decided it this second.",
+     "I learned Spanish at school."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The phone’s ringing. I’ll get it!” What do you know?",
+    "options": [
+     "I decided it just now.",
+     "I planned it yesterday.",
+     "I want you to answer it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Look at that boy! He’s going to fall!” What do you know?",
+    "options": [
+     "I can see that it’s about to happen.",
+     "He fell a minute ago.",
+     "It’s his plan to fall."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The train leaves at 7:15.” What do you know?",
+    "options": [
+     "It’s the timetable.",
+     "It’s my personal wish.",
+     "The train left already."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I think our team will win.” What do you know?",
+    "options": [
+     "It’s what the person believes.",
+     "The match is over.",
+     "The team has a deal with the other team."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“This time tomorrow I’ll be lying on the beach.” What do you know?",
+    "options": [
+     "Tomorrow at this time I’ll be in the middle of it.",
+     "I’m on the beach now.",
+     "I’ll go to the beach after this time tomorrow."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’ll help you with the boxes.” What do you know?",
+    "options": [
+     "The person offers help.",
+     "The person asks me for help.",
+     "The person helped me yesterday."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-comparing-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Comparatives and superlatives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "comparatives and superlatives"
+  ],
+  "title": "What does it tell you? Comparing",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“Today isn’t as cold as yesterday.” What do you know?",
+    "options": [
+     "Yesterday was colder.",
+     "Today is colder.",
+     "Both days are the same."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“My brother is as tall as me.” What do you know?",
+    "options": [
+     "We have the same height.",
+     "He is taller than me.",
+     "I’m taller than him."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“This is the best pizza I’ve ever had.” What do you know?",
+    "options": [
+     "No other pizza was so good for me.",
+     "I have never had a pizza before.",
+     "It’s better than one pizza, but not all."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The more I learn, the more questions I have.” What do you know?",
+    "options": [
+     "Both things grow together.",
+     "I have learned everything.",
+     "I have fewer questions every day."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“It’s getting darker and darker.” What do you know?",
+    "options": [
+     "The light is changing all the time.",
+     "It’s completely dark and it will stay like this.",
+     "It’s getting light."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The new flat is twice as big as the old one.” What do you know?",
+    "options": [
+     "The old flat was half the size.",
+     "The old flat was bigger.",
+     "We have two new flats."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The bus is less expensive than the train.” What do you know?",
+    "options": [
+     "The train costs more.",
+     "The bus costs more.",
+     "Both cost the same."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“It was the second most popular name last year.” What do you know?",
+    "options": [
+     "One name was more popular.",
+     "No name was more popular.",
+     "Only two people had that name."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-relative-clauses-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Relative clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "relative clauses"
+  ],
+  "title": "What does it tell you? Who, which, whose",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“My sister who lives in Brno is a nurse.” What do you know?",
+    "options": [
+     "The person has more than one sister.",
+     "The person has only one sister.",
+     "The person lives in Brno."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“My sister, who lives in Brno, is a nurse.” What do you know?",
+    "options": [
+     "Brno is only an extra piece of information.",
+     "There is another sister in Prague, that’s sure.",
+     "I need “who lives in Brno” to know which sister."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“That’s the man whose dog bit me.” What do you know?",
+    "options": [
+     "The dog belongs to that man.",
+     "The man bit the dog.",
+     "The man is my friend."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The girl I sit next to speaks four languages.” What do you know?",
+    "options": [
+     "The girl speaks four languages.",
+     "I speak four languages.",
+     "I don’t know where she sits."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The café where we met is closed now.” What do you know?",
+    "options": [
+     "We met in that café.",
+     "We have never been to that café.",
+     "We are going to meet there tonight."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The students who passed the test went home.” What do you know?",
+    "options": [
+     "Maybe some students didn’t pass.",
+     "All the students passed, that’s sure.",
+     "The students went home before the test."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“He was late again, which made the teacher angry.” What do you know?",
+    "options": [
+     "The teacher was angry because he was late.",
+     "The teacher was late.",
+     "He was angry with the teacher."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I don’t know anyone who can fix it.” What do you know?",
+    "options": [
+     "I can’t tell you a person who can help.",
+     "I know one person who can fix it.",
+     "I can fix it."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-passive-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Passive voice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "passive voice"
+  ],
+  "title": "What does it tell you? The passive",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“My bike has been stolen.” What do you know?",
+    "options": [
+     "I don’t know who did it, or I don’t say it.",
+     "I stole a bike.",
+     "I gave my bike to somebody."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The dog was followed by a cat.” What do you know?",
+    "options": [
+     "The cat was behind the dog.",
+     "The dog was behind the cat.",
+     "The dog and the cat went next to each other."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The bridge is being repaired.” What do you know?",
+    "options": [
+     "They are working on it now.",
+     "The repair is finished.",
+     "The repair starts next year."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The bridge has been repaired.” What do you know?",
+    "options": [
+     "The bridge is fine now.",
+     "They are still working on it.",
+     "Nobody wants to repair it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“English is spoken here.” What do you know?",
+    "options": [
+     "I can use English in this place.",
+     "Nobody here understands English.",
+     "Somebody spoke English here long ago."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Mistakes were made,” says the boss. What do you know?",
+    "options": [
+     "The boss doesn’t say who made them.",
+     "The boss says: “I made them.”",
+     "The boss says that there were no mistakes."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Lucie was given a new laptop.” What do you know?",
+    "options": [
+     "Lucie has the laptop.",
+     "Lucie gave her laptop to somebody.",
+     "Lucie sold a laptop."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I had my hair cut yesterday.” What do you know?",
+    "options": [
+     "Somebody else cut my hair.",
+     "I cut it myself.",
+     "I cut somebody’s hair."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-modal-verbs-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Modal verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "modal verbs"
+  ],
+  "title": "What does it tell you? Must, might, should",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“You don’t have to come.” What do you know?",
+    "options": [
+     "I can choose: come or stay at home.",
+     "They don’t want me there.",
+     "I can’t come, it’s not allowed."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You mustn’t come in.” What do you know?",
+    "options": [
+     "It isn’t allowed.",
+     "It isn’t necessary, but I can.",
+     "It’s a good idea to come in."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“She might be at work.” What do you know?",
+    "options": [
+     "The person isn’t sure where she is.",
+     "The person is sure she is at work.",
+     "The person is sure she is at home."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“She must be at work.” What do you know?",
+    "options": [
+     "The person is almost sure she is there.",
+     "Her boss wants her to be at work.",
+     "The person has no idea where she is."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You should see a doctor.” What do you know?",
+    "options": [
+     "It’s advice, and I decide.",
+     "It’s a law.",
+     "The doctor is waiting for me now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I should have called her.” What do you know?",
+    "options": [
+     "I didn’t call her, and I’m sorry about it.",
+     "I called her and it was a mistake.",
+     "I have to call her every day."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I could swim when I was four.” What do you know?",
+    "options": [
+     "I learned to swim very early.",
+     "I want to swim now.",
+     "Nobody let me swim."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Could you open the window?” What does the person want?",
+    "options": [
+     "The person asks me to open it.",
+     "The person asks if I’m strong enough.",
+     "The person asks what I did in the past."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-reported-speech-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Reported speech",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "reported speech"
+  ],
+  "title": "What does it tell you? Who said what",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“Tom said he was hungry.” What did Tom really say?",
+    "options": [
+     "“I’m hungry.”",
+     "“Are you hungry?”",
+     "“I’m not hungry.”"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Ema said she would call.” What did Ema really say?",
+    "options": [
+     "“I’ll call.”",
+     "“I called.”",
+     "“Call me!”"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“She told me to wait.” What do you know?",
+    "options": [
+     "She wanted me to wait.",
+     "She waited for me.",
+     "She asked me if I was waiting."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“He asked me if I was OK.” What were his words?",
+    "options": [
+     "“Are you OK?”",
+     "“I’m OK.”",
+     "“Be OK!”"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Dad told us not to touch it.” What did Dad really say?",
+    "options": [
+     "“Don’t touch it!”",
+     "“I didn’t touch it.”",
+     "“Did you touch it?”"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Karel says he’s ill.” What do you know?",
+    "options": [
+     "I only know it from Karel.",
+     "I saw Karel’s doctor.",
+     "Karel was ill last year."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“She said she had seen the film.” What did she really say?",
+    "options": [
+     "“I’ve seen the film.”",
+     "“I want to see the film.”",
+     "“I’ll see the film.”"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Martin promised to help us.” What do you know?",
+    "options": [
+     "We expect his help.",
+     "He has helped us already.",
+     "He said no."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-much-many-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Countable and uncountable",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "countable and uncountable"
+  ],
+  "title": "What does it tell you? Much, many, a few",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“I have a few friends here.” What do you know?",
+    "options": [
+     "I’m not alone. It’s a good thing.",
+     "I’m sad: I have almost nobody.",
+     "I have a lot of friends here."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I have few friends here.” What do you know?",
+    "options": [
+     "It isn’t enough for me.",
+     "I’m happy about the number.",
+     "I have many friends here."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“We have a little time.” What do you know?",
+    "options": [
+     "We can do something, but quickly.",
+     "We have no time at all.",
+     "We have the whole day."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“There was little food left.” What do you know?",
+    "options": [
+     "The food was almost gone.",
+     "There was enough for everybody.",
+     "The food was in small pieces."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Would you like some chicken?” What is it?",
+    "options": [
+     "It’s meat on a plate.",
+     "It’s a live bird for my garden.",
+     "It’s two chickens."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“There’s a hair in my soup!” What do you know?",
+    "options": [
+     "I found one long thin thing in it.",
+     "The soup has a beard.",
+     "Somebody put a lot of hair in it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“How much did you sleep?” What does the person want to know?",
+    "options": [
+     "The number of hours.",
+     "The price of my bed.",
+     "The number of my dreams."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“There are too many people here.” What do you know?",
+    "options": [
+     "The person doesn’t like it.",
+     "The person is happy about it.",
+     "The place is almost empty."
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "beused-meaning-quiz": {
   "type": "quiz",
   "level": "B1",
