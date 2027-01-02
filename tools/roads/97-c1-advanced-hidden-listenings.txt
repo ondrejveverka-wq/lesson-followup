@@ -1,0 +1,157 @@
+# hid-les-cae-9-easy | C1 | C1 Advanced: exam practice | Lesson, Listening Part 1: an easy one | Lekce, poslech, část 1: lehčí úkol | Choose A, B or C.
+before: Read the question first. You will hear a tutor and a student.
+same: listen-essay-feedback-c1
+? What does the tutor say about using nouns in an essay? | They help, if there aren’t too many in a row. | They should be avoided. | They always sound academic. | Co říká učitelka o podstatných jménech v eseji? | “They are useful”, but “three in a row is a traffic jam”. | Jsou užitečná, ale tři za sebou už ne.
+
+# hid-les-cae-9-exam | C1 | C1 Advanced: exam practice | Lesson, Listening Part 1: an exam one | Lekce, poslech, část 1: úkol jako u zkoušky | Choose A, B or C.
+before: Two delegates are very polite. Listen for what they really mean.
+same: listen-border-talks-c1
+? What is Marco’s position at the end? | He may accept the new suggestion. | He refuses to change the date. | He has agreed to everything. | Jak se Marco staví k návrhu na konci? | “I’d have to consult, but I wouldn’t rule it out.” | Nic neslíbil, ale nevylučuje to.
+
+# hid-les-cae-10-easy | C1 | C1 Advanced: exam practice | Lesson, Listening Part 2: an easy one | Lekce, poslech, část 2: lehčí úkol | Complete the sentence with one to three words.
+before: What kind of word is missing: a person, a thing or a place?
+same: listen-storm-b2
+= Roman’s advice is to keep a ___ in the car. | blanket | Roman radí mít v autě ___. | “Keep a blanket in the car.” | Deku.
+
+# hid-les-cae-10-exam | C1 | C1 Advanced: exam practice | Lesson, Listening Part 2: an exam one | Lekce, poslech, část 2: úkol jako u zkoušky | Complete the sentence with one to three words.
+before: The sentence uses other words than the speaker. You will hear about two rooms.
+same: b2s-l2-radio
+= Before it became a studio, the room was used as a ___. | storeroom; store room | Než se z místnosti stalo studio, sloužila jako ___. | “What used to be a storeroom.” | Sklad.
+
+# hid-les-cae-11-easy | C1 | C1 Advanced: exam practice | Lesson, Listening Part 3: an easy one | Lekce, poslech, část 3: lehčí úkol | Choose A, B, C or D.
+before: Read the question and the four answers first.
+same: listen-museum-guide-b2
+? Why was the clock never repaired? | The son wasn’t able to do it. | The son wanted to sell it. | The storm had destroyed it. | The visitors liked it as it was. | Proč hodiny nikdo neopravil? | “Not knowing how to repair it, his son left it alone.” | Syn to neuměl.
+
+# hid-les-cae-11-exam | C1 | C1 Advanced: exam practice | Lesson, Listening Part 3: an exam one | Lekce, poslech, část 3: úkol jako u zkoušky | Choose A, B, C or D.
+before: You will hear a young writer. One of the wrong answers uses a word from the recording.
+same: b2s-l4-author
+? What was Jonah worried about when he kept his book secret? | that people would praise it without reading it | that people would laugh at it | that his teacher would mark it | that somebody would steal his idea | Čeho se Jonah bál, když knihu tajil? | “I wasn’t afraid they’d laugh. I was afraid they’d be kind”. | Nebál se smíchu, ale zdvořilé chvály od lidí, kteří ji nečetli.
+
+# hid-les-cae-12-easy | C1 | C1 Advanced: exam practice | Lesson, Listening Part 4: an easy one | Lekce, poslech, část 4: lehčí úkol | Choose the sentence that fits the speaker.
+before: You will hear five people. Listen only to Speaker 3.
+same: b2s-l3-jobs
+? What has Speaker 3 gained from her job? | confidence | money | new friends | free lessons | Co práce dala mluvčí 3? | She was very shy, and “Now I can talk to anyone”. | Byla stydlivá a teď se nebojí mluvit s nikým.
+
+# hid-les-cae-12-exam | C1 | C1 Advanced: exam practice | Lesson, Listening Part 4: an exam one | Lekce, poslech, část 4: úkol jako u zkoušky | Two tasks: answer both questions while you listen.
+before: You will hear five people. Listen only to Speaker 5 and answer two questions at once.
+same: b2s-l3-jobs
+? Task one: what does Speaker 5 do at work? | She washes dishes. | She cooks. | She serves customers. | She sells bread. | Úkol 1: co mluvčí 5 v práci dělá? | “I wash up in a café.” | Myje nádobí v kavárně.
+? Task two: what has changed for Speaker 5? | her plans for the future | her opinion of customers | her relationship with her boss | her free time | Úkol 2: co se pro mluvčí 5 změnilo? | “I want to cook for a living”. | Chce být kuchařka, což by ji dřív nenapadlo.
+
+# hid-cae-check-9 | C1 | C1 Advanced: exam practice | First check, Listening Part 1: two photographs | První test, poslech, část 1: dvě fotografie | Choose A, B or C.
+before: You will hear two students comparing two photographs: a surgeon at work and a chef in a kitchen.
+same: listen-speaking-exam-c1
+? 1. What does Petra say about the chef? | His customers put him under pressure too. | He can always start again. | His job is more stressful. | Co říká Petra o kuchaři? | “A full restaurant won’t wait.” | Plná restaurace nepočká, i on je pod tlakem.
+? 2. What do they agree on at the end? | Experience makes a big difference. | Both jobs are equally stressful. | The surgeon has the easier job. | Na čem se nakonec shodnou? | “A tired beginner anywhere suffers most”, and they settle on that. | Nejhůř je na tom unavený začátečník, ať pracuje kdekoli.
+
+# hid-cae-check-10 | C1 | C1 Advanced: exam practice | First check, Listening Part 2: an old system | První test, poslech, část 2: starý systém | Complete the sentences with one to three words.
+before: You will hear part of a lecture about bookkeeping. You don’t need to know anything about it.
+same: listen-lecture-b2
+= The man who first described the system in print was an Italian ___. | monk | První člověk, který systém popsal v tisku, byl italský ___. | “An Italian monk named Luca Pacioli.” | Mnich.
+= Dr Kučera says that the method is not magic, but a good ___. | filter; very good filter | Dr Kučera říká, že metoda nejsou kouzla, ale dobrý ___. | “It is a very good filter.” | Filtr.
+
+# hid-cae-check-11 | C1 | C1 Advanced: exam practice | First check, Listening Part 3: a change of plan | První test, poslech, část 3: změna plánu | Choose A, B, C or D.
+before: You will hear two colleagues, Nora and Daniel, talking about a new app.
+same: listen-launch-b2
+? 1. Why does Nora want to change the date? | People rarely download apps on a Friday. | The app is not ready. | The agency asked her to. | The stakeholders prefer Tuesday. | Proč chce Nora změnit datum? | “Friday is the worst day of the week for downloads in our market.” | Pátek je na stahování nejhorší den.
+? 2. What worries Daniel at first? | how the change will look to others | the cost of the advertising | the number of tests | his own holiday | Čeho se Daniel nejdřív bojí? | “Changing the date could look unprofessional.” | Že změna bude působit neprofesionálně.
+
+# hid-cae-check-12 | C1 | C1 Advanced: exam practice | First check, Listening Part 4: five people who moved | První test, poslech, část 4: pět lidí, kteří se přestěhovali | Listen to all five people, but answer only about Speakers 1 and 2.
+before: You will hear five people talking about moving. You only need the first two.
+same: b2x-l3-moving
+choices: a parent’s state of health | the cost of housing | a new job | a wish to live by the sea
+> Task one, Speaker 1: why did they move? | 1 | Úkol 1, mluvčí 1: proč se přestěhovali? | “My mother can’t manage the stairs any more.” | Maminka už nezvládá schody.
+> Task one, Speaker 2: why did they move? | 2 | Úkol 1, mluvčí 2: proč se přestěhovali? | “Half of what we earned went on rent.” | Polovina výdělku padla na nájem.
+choices: Other people get the reason wrong. | The new home is bigger. | The new town is disappointing. | The neighbours are friendly.
+> Task two, Speaker 1: what do they mention? | 1 | Úkol 2, mluvčí 1: o čem mluví? | “Everyone assumes I moved for the job.” | Všichni si myslí, že šlo o práci.
+> Task two, Speaker 2: what do they mention? | 2 | Úkol 2, mluvčí 2: o čem mluví? | They pay less “for an extra bedroom”. | Platí míň a mají o pokoj navíc.
+
+# hid-cae-test-9 | C1 | C1 Advanced: exam practice | Our test, Listening Part 1: three conversations | Náš test, poslech, část 1: tři rozhovory | Two questions for each conversation. Choose A, B or C.
+before: You will hear three different conversations. There are two questions for each one.
+Woman/f1: Extract one. So you went back to the same hotel? I thought you’d sworn never to set foot in it again.
+Man/m1: I had. But my wife pointed out that what I’d hated was the weather, and you can hardly blame a hotel for that.
+Woman/f1: And this time the sun shone?
+Man/m1: Not once. The funny thing is, I didn’t mind. They’d finally got a decent library in there. I read three novels and spoke to nobody.
+Woman/f1: It sounds as though you could have done that at home.
+Man/m1: At home there’s a washing machine looking at me. That’s what you pay for, if you think about it. Somebody else’s washing machine.
+Man/m1: Extract two. How did the first rehearsal go? You said the new director was a genius.
+Woman/f1: I said that people say so. He had us walking round the room for two hours pretending to be furniture.
+Man/m1: Seriously? What were you?
+Woman/f1: A lamp. I was furious, to tell you the truth. Then we ran the first scene, and for once nobody was waiting for their turn to speak. They were actually looking at each other.
+Man/m1: So there was something in it.
+Woman/f1: I’m not going to tell him that. But I’ve stopped looking for an excuse to drop out.
+Woman/f1: Extract three. Have you read the council’s plan for the riverside?
+Man/m1: Every page. I’ve got nothing against the cafés, before you ask. It’s the maps that bother me. They’ve drawn forty trees along the path, and if you look at the small print, they’re described as an artist’s impression.
+Woman/f1: Meaning there may not be any.
+Man/m1: Meaning nobody has promised any. When I asked at the meeting, the man thanked me for my enthusiasm.
+Woman/f1: So what are you going to do? Another letter to the paper?
+Man/m1: No, I’ve written enough of those. I thought I’d count the trees that are there now, take a photo of every one, and put the whole lot on the wall of the library.
+? 1. Why did the man change his mind about the hotel? | He saw that his criticism had been unfair. | He was offered a lower price. | He had heard that it was under new management. | Proč muž změnil na hotel názor? | “You can hardly blame a hotel for that”: he had really hated the weather. | Vadilo mu počasí, a za to hotel nemůže.
+? 2. What does he say you pay for in a hotel? | being away from your duties | meeting interesting people | having a better view | Za co se podle něj v hotelu platí? | “At home there’s a washing machine looking at me.” | Doma na něj čekají povinnosti.
+? 3. How did the woman feel about the exercise at the time? | angry | amused | proud | Jak se žena cítila během toho cvičení? | “I was furious, to tell you the truth.” | Zuřila.
+? 4. What does she say about the actors after the exercise? | They paid more attention to one another. | They remembered the text better. | They wanted to leave the play. | Co říká o hercích po cvičení? | “They were actually looking at each other.” | Opravdu se navzájem vnímali.
+? 5. What does the man object to in the council’s plan? | It suggests something that isn’t guaranteed. | There are too many cafés in it. | It will cost a lot of money. | Co muži na plánu vadí? | The trees are only “an artist’s impression”, and “nobody has promised any”. | Stromy jsou jen na obrázku, nikdo je neslíbil.
+? 6. What has he decided to do? | show people what is there at the moment | write to a newspaper | plant some trees himself | Co se rozhodl udělat? | He will “count the trees that are there now” and show the photos in the library. | Spočítá stromy, které tam jsou, a vystaví fotky.
+
+# hid-cae-test-10 | C1 | C1 Advanced: exam practice | Our test, Listening Part 2: the seed library | Náš test, poslech, část 2: knihovna semínek | Complete the sentences with a word or a short phrase.
+before: You will hear a man called Ben Archer talking about a library that lends seeds. Complete the sentences with one to three words.
+Ben/m1: Good afternoon. I’m Ben Archer, and I run a library where you’re not expected to bring the same thing back. We lend seeds. You take a packet of beans in the spring, you eat most of what grows, and in the autumn you return a handful.
+Ben/m1: People assume that I must be a gardener. I’m not, or I wasn’t. I was an accountant, and what got me interested was a statistic. In a hundred years we’ve lost about three quarters of the vegetable varieties that our great-grandparents grew. I simply couldn’t get that number out of my head.
+Ben/m1: We began in the back room of a real library, in a piece of furniture that they were about to throw out. It was the old card catalogue, with its two hundred little drawers. I’ve never seen an object so pleased to be useful again.
+Ben/m1: In the first year, things went badly. We’d expected people to forget to return the seeds. What we hadn’t expected was the damp. Half of our peas went mouldy over the winter, so now everything is kept in glass jars.
+Ben/m1: The most popular item isn’t the prettiest. It’s a tomato called Aunt Vera, which splits if you look at it. But everybody has a story about it, and I’ve come to think that it’s the stories that people borrow.
+Ben/m1: That’s why each packet has a label with a name on it. Not the name of the plant, which is there as well, but of the person who grew it last. You’d be amazed how much better people look after a bean when they know that it was Mr Hill’s.
+Ben/m1: Schools have been our best customers, but the group that surprised me was lorry drivers. One of them grows chillies on his dashboard. He says it gives him something to talk to between here and Spain.
+Ben/m1: If you’d like to start one of these yourself, don’t begin with money, and don’t begin with seeds. Begin with a shelf that nobody else wants, and a person who will be there every Saturday.
+= Before he started the library, Ben worked as an ___. | accountant | Než Ben knihovnu založil, pracoval jako ___. | “I was an accountant.” People think that he was a gardener. | Účetní. Lidé si myslí, že zahradník.
+= His interest was caused by a ___ about lost vegetables. | statistic; number | Jeho zájem vyvolala ___ o ztracených druzích zeleniny. | “What got me interested was a statistic.” | Statistika.
+= The seeds were first kept in an old ___. | card catalogue; catalogue; card catalog; catalog | Semínka byla nejdřív uložená ve starém ___. | “It was the old card catalogue.” | V lístkovém katalogu.
+= In the first winter, many seeds were destroyed by ___. | damp; the damp; mould; mold | První zimu hodně semínek zničilo ___. | “What we hadn’t expected was the damp.” | Vlhko.
+= The seeds are now stored in ___. | glass jars; jars | Semínka jsou teď uložená ve ___. | “Now everything is kept in glass jars.” | Ve sklenicích.
+= The most popular seeds are those of a ___. | tomato; tomato called Aunt Vera | Nejoblíbenější jsou semínka ___. | “It’s a tomato called Aunt Vera.” | Rajčete.
+= Each packet shows the name of the last ___. | grower; person who grew it; person; gardener; owner | Na každém sáčku je jméno posledního ___. | It is the name “of the person who grew it last”. | Toho, kdo rostlinu naposled pěstoval.
+= Ben was surprised by the interest of ___. | lorry drivers; truck drivers; drivers | Bena překvapil zájem ___. | “The group that surprised me was lorry drivers.” | Řidičů kamionů.
+
+# hid-cae-test-11 | C1 | C1 Advanced: exam practice | Our test, Listening Part 3: a cook who left the stars | Náš test, poslech, část 3: kuchařka, která odešla od hvězd | Listen to the interview and choose A, B, C or D.
+before: You will hear an interview with Nora Blake, a cook who left a famous restaurant to work in a hospital.
+Interviewer/m1: Nora, you were head chef at one of the best restaurants in the country, and now you cook for a hospital. Most people would call that a step down.
+Nora/f1: Most people did, and to my face. I understood it. I’d have said the same five years earlier. But nobody who said it had ever asked me what my day looked like. I’d become somebody who signs things and tastes things. I hadn’t held a knife for months.
+Interviewer/m1: So you were bored?
+Nora/f1: Bored is unfair to a very exciting place. I was useless, which is worse. If I’d been ill for a week, not one guest would have noticed, and that was supposed to be the proof that I was doing it well.
+Interviewer/m1: Why a hospital, of all places?
+Nora/f1: My father was in one. He was there for six weeks, and the doctors were magnificent. And three times a day somebody put a grey plate in front of him. He didn’t complain. He just stopped eating. I remember thinking that in my kitchen someone would have been shouted at for a lot less.
+Interviewer/m1: You must have had great plans when you started.
+Nora/f1: I had a folder. It lasted until about ten o’clock on the first day. There are four hundred and fifty people, some can’t have salt, some can’t swallow, and there’s the price of a sandwich to spend on each of them. The ladies who’d been there for twenty years watched me very politely, the way you’d watch somebody trying to park a bus.
+Interviewer/m1: What did you do with the folder?
+Nora/f1: I asked them what they would change if nobody stopped them. It turned out that they’d known for years. The soup was fine when it left us. It then stood in a corridor for forty minutes. We didn’t need a new recipe. We needed a lift.
+Interviewer/m1: And did you get one?
+Nora/f1: We got the use of one, between eleven and twelve. I’m prouder of that than of any star, and I can’t put it on a wall.
+Interviewer/m1: Do you miss the other world?
+Nora/f1: I miss the ingredients. I don’t miss the silence when the plate arrives and everyone takes out a phone. Last week a man of ninety sent back an empty bowl with a note that said “More pepper”. I’ve had reviews in four languages, and I’ve never been so pleased. He’d felt well enough to argue.
+? 1. What does Nora say about the people who criticised her decision? | They knew little about what her job had become. | They were jealous of her success. | They had never eaten in her restaurant. | They changed their opinion later. | Co říká Nora o lidech, kteří její rozhodnutí kritizovali? | “Nobody who said it had ever asked me what my day looked like.” | Nikdo se jí nezeptal, jak její den vypadá.
+? 2. What troubled her most about her old position? | the feeling that she wasn’t needed | the long working day | the demands of the guests | the pressure to win awards | Co ji na staré pozici trápilo nejvíc? | “I was useless, which is worse.” Nobody would have noticed if she had been ill. | Připadala si zbytečná.
+? 3. Why does she mention her father? | to explain what made her think about hospital food | to criticise his doctors | to show that he was a difficult patient | to say who taught her to cook | Proč mluví o svém otci? | The doctors were magnificent, but the food was so bad that “he just stopped eating”. | Lékaři byli skvělí, ale jídlo tak špatné, že přestal jíst.
+? 4. What happened to Nora’s plans on her first day? | They turned out to be unrealistic. | They were rejected by the management. | They were lost. | They were welcomed by the staff. | Co se stalo s jejími plány první den? | The folder “lasted until about ten o’clock on the first day”. | Složka s plány vydržela asi do deseti hodin.
+? 5. What did she learn from the kitchen staff? | The real problem was not in the kitchen. | The recipes were too old. | They didn’t want to change anything. | They needed more money. | Co se dozvěděla od kuchařek? | The soup was fine, but it “stood in a corridor for forty minutes”. | Polévka byla v pořádku, jen stála čtyřicet minut na chodbě.
+? 6. Why was she so pleased with the man’s note? | It was a sign that he was getting better. | It was written in a foreign language. | He praised her soup. | He was a famous critic. | Proč ji vzkaz toho muže tak potěšil? | “He’d felt well enough to argue.” | Bylo mu natolik dobře, že se chtěl hádat.
+
+# hid-cae-test-12 | C1 | C1 Advanced: exam practice | Our test, Listening Part 4: the advice I ignored | Náš test, poslech, část 4: rada, kterou jsem neposlechl | Two tasks: match each speaker with a person and with a result.
+before: You will hear five people talking about advice that they ignored. Read both lists first. In each list, three sentences are extra.
+Speaker/f1: Speaker one. I was nineteen, and she’d taught me the violin since I was six, so when she said I should rest my wrist for a month, I ought to have listened. I had a competition. I played in it, I came fourth, and I haven’t been able to play for longer than ten minutes since.
+Speaker/m1: Speaker two. He lives upstairs, and he’d built half the houses in our street. He looked at my garden wall and said that it would be down by Easter. I told him that I’d followed a video. Well, it’s still there. So is he, shaking his head at it every morning. We’ve become great friends, actually. We’d never talked before that wall.
+Speaker/f1: Speaker three. Never lend money to family, he told me, and he sees what happens, it’s his job, he works in a bank. I lent my cousin the lot. She paid back every penny, with a cake. What I did lose was sleep. I checked my account every night for two years, and I wouldn’t put myself through that again.
+Speaker/m1: Speaker four. My own daughter, who was eleven at the time, told me that nobody would buy a cookbook with no pictures in it. I said that serious people would. There are four hundred copies in my garage. She has offered to draw in them.
+Speaker/f1: Speaker five. My boss took me aside and told me not to apply, because I wasn’t ready. He meant it kindly. I applied that same evening. I didn’t get the job, he was quite right, but the woman who interviewed me rang a year later with a better one. So I’m never sure whether to thank him.
+choices: a teacher | a neighbour | someone who works with money | a member of the family | an employer | a doctor | an old friend | a stranger on a train
+> Task one, Speaker 1: who gave the advice? | 1 | Úkol 1, mluvčí 1: kdo jí poradil? | “She’d taught me the violin since I was six.” | Učila ji na housle.
+> Task one, Speaker 2: who gave the advice? | 2 | Úkol 1, mluvčí 2: kdo mu poradil? | “He lives upstairs.” | Bydlí nad ním.
+> Task one, Speaker 3: who gave the advice? | 3 | Úkol 1, mluvčí 3: kdo jí poradil? | “He works in a bank.” | Pracuje v bance.
+> Task one, Speaker 4: who gave the advice? | 4 | Úkol 1, mluvčí 4: kdo mu poradil? | “My own daughter, who was eleven at the time.” | Jeho jedenáctiletá dcera.
+> Task one, Speaker 5: who gave the advice? | 5 | Úkol 1, mluvčí 5: kdo jí poradil? | “My boss took me aside.” | Její šéf.
+choices: It did lasting harm to their health. | It led to a friendship. | It caused them a lot of worry. | They were left with things that nobody wants. | It brought an unexpected chance later. | They lost some money to a relative. | They had to move house. | They became well known.
+> Task two, Speaker 1: what was the result? | 1 | Úkol 2, mluvčí 1: jak to dopadlo? | “I haven’t been able to play for longer than ten minutes since.” | Od té doby nemůže hrát déle než deset minut.
+> Task two, Speaker 2: what was the result? | 2 | Úkol 2, mluvčí 2: jak to dopadlo? | “We’ve become great friends, actually.” | Spřátelili se.
+> Task two, Speaker 3: what was the result? | 3 | Úkol 2, mluvčí 3: jak to dopadlo? | “What I did lose was sleep.” The money came back. | Peníze se vrátily, ale dva roky špatně spala.
+> Task two, Speaker 4: what was the result? | 4 | Úkol 2, mluvčí 4: jak to dopadlo? | “There are four hundred copies in my garage.” | V garáži má čtyři sta výtisků.
+> Task two, Speaker 5: what was the result? | 5 | Úkol 2, mluvčí 5: jak to dopadlo? | The interviewer “rang a year later with a better one”. | Za rok jí nabídli lepší práci.

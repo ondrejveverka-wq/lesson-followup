@@ -1077,3 +1077,163 @@ I’d like to ___ climbing. (začít s) | take up; start; begin | Chtěl bych za
 It won’t be easy to ___ last year’s champion. (porazit) | beat; defeat | Nebude snadné porazit loňského mistra. | It won’t be easy to beat last year’s champion. | porazit = beat
 Everybody can ___ the competition. (zúčastnit se) | take part in; participate in; enter | Soutěže se může zúčastnit každý. | Everybody can take part in the competition. | zúčastnit se = take part in
 Running a marathon is a real ___. (výzva) | challenge | Uběhnout maraton je opravdová výzva. | Running a marathon is a real challenge. | výzva = challenge
+
+# wordsc1-work-quiz | quiz | C1 | Words by theme | Careers and ambition: choose the word | Kariéra a ambice: vyber slovo | Choose the word that means the same as the Czech one.
+Her ___ turned out to be a new beginning. (propuštění pro nadbytečnost) | redundancy | track record | burnout | Propuštění pro nadbytečnost se pro ni nakonec stalo novým začátkem. | Her redundancy turned out to be a new beginning. | propuštění pro nadbytečnost = redundancy
+Two of my colleagues are on sick leave because of ___. (vyhoření) | burnout | steep learning curve | incentive | Dva moji kolegové jsou na nemocenské kvůli vyhoření. | Two of my colleagues are on sick leave because of burnout. | vyhoření = burnout
+Good managers know when to ___. (předávat úkoly, delegovat) | delegate | take on | workload | Dobří manažeři vědí, kdy úkol předat někomu jinému. | Good managers know when to delegate. | předávat úkoly, delegovat = delegate
+The firm has a good ___ on safety. (dosavadní výsledky) | track record | incentive | redundancy | Firma má v bezpečnosti dobré dosavadní výsledky. | The firm has a good track record on safety. | dosavadní výsledky = track record
+The first month was a ___. (náročné začátky, kdy se člověk musí rychle učit) | steep learning curve | burnout | workload | První měsíc jsem se toho musel rychle hodně naučit. | The first month was a steep learning curve. | náročné začátky, kdy se člověk musí rychle učit = steep learning curve
+My ___ has doubled since he left. (množství práce) | workload | incentive | redundancy | Od té doby, co odešel, mám dvakrát tolik práce. | My workload has doubled since he left. | množství práce = workload
+A bonus is not always the best ___. (pobídka) | incentive | rewarding | track record | Odměna není vždycky ta nejlepší pobídka. | A bonus is not always the best incentive. | pobídka = incentive
+I can’t ___ any more projects this year. (ujmout se, vzít si na starost) | take on | delegate | redundancy | Letos už si další projekty na starost vzít nemůžu. | I can’t take on any more projects this year. | ujmout se, vzít si na starost = take on
+She is a ___ actor who can also sing. (všestranný) | versatile | burnout | workload | Je to všestranná herečka, která umí i zpívat. | She is a versatile actor who can also sing. | všestranný = versatile
+Nursing is tiring but very ___. (uspokojující, obohacující) | rewarding | incentive | redundancy | Práce zdravotní sestry je únavná, ale velmi uspokojující. | Nursing is tiring but very rewarding. | uspokojující, obohacující = rewarding
+
+# wordsc1-work-gap | gap | C1 | Words by theme | Careers and ambition: write the word | Kariéra a ambice: napiš slovo | Write the English word. Check the spelling.
+Her ___ turned out to be a new beginning. (propuštění pro nadbytečnost) | redundancy | Propuštění pro nadbytečnost se pro ni nakonec stalo novým začátkem. | Her redundancy turned out to be a new beginning. | propuštění pro nadbytečnost = redundancy
+Good managers know when to ___. (předávat úkoly, delegovat) | delegate | Dobří manažeři vědí, kdy úkol předat někomu jinému. | Good managers know when to delegate. | předávat úkoly, delegovat = delegate
+The first month was a ___. (náročné začátky, kdy se člověk musí rychle učit) | steep learning curve | První měsíc jsem se toho musel rychle hodně naučit. | The first month was a steep learning curve. | náročné začátky, kdy se člověk musí rychle učit = steep learning curve
+A bonus is not always the best ___. (pobídka) | incentive | Odměna není vždycky ta nejlepší pobídka. | A bonus is not always the best incentive. | pobídka = incentive
+She is a ___ actor who can also sing. (všestranný) | versatile | Je to všestranná herečka, která umí i zpívat. | She is a versatile actor who can also sing. | všestranný = versatile
+Nursing is tiring but very ___. (uspokojující, obohacující) | rewarding | Práce zdravotní sestry je únavná, ale velmi uspokojující. | Nursing is tiring but very rewarding. | uspokojující, obohacující = rewarding
+
+# wordsc1-mind-quiz | quiz | C1 | Words by theme | The mind and memory: choose the word | Mysl a paměť: vyber slovo | Choose the word that means the same as the Czech one.
+It was a ___ reaction, not a decision. (podvědomý) | subconscious | biased | vivid | Byla to podvědomá reakce, ne rozhodnutí. | It was a subconscious reaction, not a decision. | podvědomý = subconscious
+I have ___ memories of that summer. (živý) | vivid | subconscious | biased | Na to léto mám živé vzpomínky. | I have vivid memories of that summer. | živý (vzpomínka, sen) = vivid
+Please don’t ___ the driver. (rozptylovat) | distract | came up with | slipped my mind | Prosím nerozptylujte řidiče. | Please don’t distract the driver. | rozptylovat = distract
+I’m sorry, your birthday completely ___. (vypadnout z hlavy) | slipped my mind | grasp | attention span | Promiň, tvoje narozeniny mi úplně vypadly z hlavy. | I’m sorry, your birthday completely slipped my mind. | vypadnout z hlavy = slip my mind
+Small children have a short ___. (schopnost udržet pozornost) | attention span | came up with | slipped my mind | Malé děti udrží pozornost jen chvíli. | Small children have a short attention span. | schopnost udržet pozornost = attention span
+The book gives us an ___ into how children think. (vhled, hlubší pochopení) | insight | rational | distract | Kniha nám dává nahlédnout do toho, jak děti přemýšlejí. | The book gives us an insight into how children think. | vhled, hlubší pochopení = insight
+It took me a while to ___ the idea. (pochopit) | grasp | came up with | slipped my mind | Chvíli mi trvalo, než jsem tu myšlenku pochopil. | It took me a while to grasp the idea. | pochopit = grasp
+I’m ___, of course, because she is my sister. (zaujatý) | biased | subconscious | vivid | Jsem samozřejmě zaujatý, protože je to moje sestra. | I’m biased, of course, because she is my sister. | zaujatý = biased
+There is no ___ reason to be afraid of mice. (racionální, rozumný) | rational | insight | vivid | Není žádný rozumný důvod bát se myší. | There is no rational reason to be afraid of mice. | racionální, rozumný = rational
+Who ___ this brilliant idea? (přijít s) | came up with | distract | grasp | Kdo přišel s tímhle skvělým nápadem? | Who came up with this brilliant idea? | přijít s (nápadem) = come up with
+
+# wordsc1-mind-gap | gap | C1 | Words by theme | The mind and memory: write the word | Mysl a paměť: napiš slovo | Write the English word. Check the spelling.
+It was a ___ reaction, not a decision. (podvědomý) | subconscious | Byla to podvědomá reakce, ne rozhodnutí. | It was a subconscious reaction, not a decision. | podvědomý = subconscious
+Please don’t ___ the driver. (rozptylovat) | distract | Prosím nerozptylujte řidiče. | Please don’t distract the driver. | rozptylovat = distract
+Small children have a short ___. (schopnost udržet pozornost) | attention span | Malé děti udrží pozornost jen chvíli. | Small children have a short attention span. | schopnost udržet pozornost = attention span
+It took me a while to ___ the idea. (pochopit) | grasp | Chvíli mi trvalo, než jsem tu myšlenku pochopil. | It took me a while to grasp the idea. | pochopit = grasp
+There is no ___ reason to be afraid of mice. (racionální, rozumný) | rational | Není žádný rozumný důvod bát se myší. | There is no rational reason to be afraid of mice. | racionální, rozumný = rational
+Who ___ this brilliant idea? (přijít s) | came up with | Kdo přišel s tímhle skvělým nápadem? | Who came up with this brilliant idea? | přijít s (nápadem) = come up with
+
+# wordsc1-society-quiz | quiz | C1 | Words by theme | Society and change: choose the word | Společnost a změny: vyber slovo | Choose the word that means the same as the Czech one.
+The report shows growing ___ between the regions. (nerovnost) | inequality | brought about | integrate | Zpráva ukazuje rostoucí nerovnost mezi regiony. | The report shows growing inequality between the regions. | nerovnost = inequality
+An ___ needs more doctors. (stárnoucí populace) | ageing population | deprived | minority | Stárnoucí populace potřebuje víc lékařů. | An ageing population needs more doctors. | stárnoucí populace = ageing population
+The average ___ spends a third of its income on housing. (domácnost) | household | integrate | brought about | Průměrná domácnost utrácí třetinu příjmů za bydlení. | The average household spends a third of its income on housing. | domácnost = household
+Only a small ___ voted against the plan. (menšina) | minority | deprived | volunteer | Proti plánu hlasovala jen malá menšina. | Only a small minority voted against the plan. | menšina = minority
+There is ___ support for the new law. (rozšířený) | widespread | long-standing | brought about | Nový zákon má širokou podporu. | There is widespread support for the new law. | rozšířený = widespread
+Every ___ gets a free lunch. (dobrovolník) | volunteer | deprived | minority | Každý dobrovolník dostane oběd zdarma. | Every volunteer gets a free lunch. | dobrovolník = volunteer
+It is a ___ problem that nobody wants to solve. (dlouholetý) | long-standing | widespread | integrate | Je to dlouholetý problém, který nikdo nechce řešit. | It is a long-standing problem that nobody wants to solve. | dlouholetý = long-standing
+The protest ___ a real change. (způsobit, přinést) | brought about | inequality | household | Protest přinesl skutečnou změnu. | The protest brought about a real change. | způsobit, přinést (změnu) = bring about
+The project helps children from ___ areas. (sociálně znevýhodněný, chudý) | deprived | ageing population | volunteer | Projekt pomáhá dětem z chudých oblastí. | The project helps children from deprived areas. | sociálně znevýhodněný, chudý = deprived
+The club helps newcomers to ___. (začlenit se) | integrate | household | inequality | Klub pomáhá nově příchozím začlenit se. | The club helps newcomers to integrate. | začlenit se = integrate
+
+# wordsc1-society-gap | gap | C1 | Words by theme | Society and change: write the word | Společnost a změny: napiš slovo | Write the English word. Check the spelling.
+The report shows growing ___ between the regions. (nerovnost) | inequality | Zpráva ukazuje rostoucí nerovnost mezi regiony. | The report shows growing inequality between the regions. | nerovnost = inequality
+The average ___ spends a third of its income on housing. (domácnost) | household | Průměrná domácnost utrácí třetinu příjmů za bydlení. | The average household spends a third of its income on housing. | domácnost = household
+There is ___ support for the new law. (rozšířený) | widespread | Nový zákon má širokou podporu. | There is widespread support for the new law. | rozšířený = widespread
+It is a ___ problem that nobody wants to solve. (dlouholetý) | long-standing | Je to dlouholetý problém, který nikdo nechce řešit. | It is a long-standing problem that nobody wants to solve. | dlouholetý = long-standing
+The project helps children from ___ areas. (sociálně znevýhodněný, chudý) | deprived | Projekt pomáhá dětem z chudých oblastí. | The project helps children from deprived areas. | sociálně znevýhodněný, chudý = deprived
+The club helps newcomers to ___. (začlenit se) | integrate | Klub pomáhá nově příchozím začlenit se. | The club helps newcomers to integrate. | začlenit se = integrate
+
+# wordsc1-science-quiz | quiz | C1 | Words by theme | Research and science: choose the word | Výzkum a věda: vyber slovo | Choose the word that means the same as the Czech one.
+The team will publish its ___ in May. (zjištění, výsledky) | findings | breakthrough | hypothesis | Tým své výsledky zveřejní v květnu. | The team will publish its findings in May. | zjištění, výsledky (výzkumu) = findings
+The experiment did not confirm our ___. (hypotéza) | hypothesis | evidence | sample | Pokus naši hypotézu nepotvrdil. | The experiment did not confirm our hypothesis. | hypotéza = hypothesis
+There is no ___ that the cream works. (důkazy) | evidence | breakthrough | hypothesis | Neexistují důkazy, že krém funguje. | There is no evidence that the cream works. | důkazy = evidence
+The new vaccine was a real ___. (průlom) | breakthrough | sample | findings | Nová vakcína byla skutečný průlom. | The new vaccine was a real breakthrough. | průlom = breakthrough
+Her ___ work on bees won a prize. (převratný) | groundbreaking | inconclusive | flawed | Její převratná práce o včelách získala cenu. | Her groundbreaking work on bees won a prize. | převratný = groundbreaking
+They ___ the study in six schools. (provést) | carried out | rule out | flawed | Studii provedli na šesti školách. | They carried out the study in six schools. | provést (výzkum) = carry out
+The ___ was too small to prove anything. (vzorek) | sample | breakthrough | hypothesis | Vzorek byl příliš malý na to, aby něco dokázal. | The sample was too small to prove anything. | vzorek = sample
+The results were ___, so we need another test. (neprůkazný) | inconclusive | groundbreaking | flawed | Výsledky byly neprůkazné, takže potřebujeme další test. | The results were inconclusive, so we need another test. | neprůkazný = inconclusive
+The idea was good, but the method was ___. (chybný, mající vady) | flawed | inconclusive | groundbreaking | Nápad byl dobrý, ale metoda měla chyby. | The idea was good, but the method was flawed. | chybný, mající vady = flawed
+We can’t ___ a mistake in the data. (vyloučit) | rule out | carried out | evidence | Nemůžeme vyloučit chybu v datech. | We can’t rule out a mistake in the data. | vyloučit = rule out
+
+# wordsc1-science-gap | gap | C1 | Words by theme | Research and science: write the word | Výzkum a věda: napiš slovo | Write the English word. Check the spelling.
+The team will publish its ___ in May. (zjištění, výsledky) | findings; results | Tým své výsledky zveřejní v květnu. | The team will publish its findings in May. | zjištění, výsledky (výzkumu) = findings
+There is no ___ that the cream works. (důkazy) | evidence; proof | Neexistují důkazy, že krém funguje. | There is no evidence that the cream works. | důkazy = evidence
+Her ___ work on bees won a prize. (převratný) | groundbreaking | Její převratná práce o včelách získala cenu. | Her groundbreaking work on bees won a prize. | převratný = groundbreaking
+The ___ was too small to prove anything. (vzorek) | sample | Vzorek byl příliš malý na to, aby něco dokázal. | The sample was too small to prove anything. | vzorek = sample
+The idea was good, but the method was ___. (chybný, mající vady) | flawed | Nápad byl dobrý, ale metoda měla chyby. | The idea was good, but the method was flawed. | chybný, mající vady = flawed
+We can’t ___ a mistake in the data. (vyloučit) | rule out | Nemůžeme vyloučit chybu v datech. | We can’t rule out a mistake in the data. | vyloučit = rule out
+
+# wordsc1-nature-quiz | quiz | C1 | Words by theme | Nature and climate: choose the word | Příroda a klima: vyber slovo | Choose the word that means the same as the Czech one.
+Old forests are important for ___. (biologická rozmanitost) | biodiversity | habitat | carbon footprint | Staré lesy jsou důležité pro biologickou rozmanitost. | Old forests are important for biodiversity. | biologická rozmanitost = biodiversity
+Many people thought that the fish was ___. (vyhynulý) | extinct | irreversible | sustainable | Mnoho lidí si myslelo, že ta ryba vyhynula. | Many people thought that the fish was extinct. | vyhynulý = extinct
+We need a more ___ way of farming. (udržitelný) | sustainable | scarce | extinct | Potřebujeme udržitelnější způsob hospodaření. | We need a more sustainable way of farming. | udržitelný = sustainable
+The new road destroyed the animals’ ___. (přirozené prostředí) | habitat | drought | biodiversity | Nová silnice zničila přirozené prostředí zvířat. | The new road destroyed the animals’ habitat. | přirozené prostředí = habitat
+Wild flowers ___ on this dry hill. (dařit se, prospívat) | thrive | die out | extinct | Na tomhle suchém kopci se divokým květinám daří. | Wild flowers thrive on this dry hill. | dařit se, prospívat = thrive
+Water is ___ here in August. (vzácný, nedostatkový) | scarce | irreversible | sustainable | V srpnu je tu vody nedostatek. | Water is scarce here in August. | vzácný, nedostatkový = scarce
+The ___ lasted for eight months. (sucho) | drought | carbon footprint | habitat | Sucho trvalo osm měsíců. | The drought lasted for eight months. | sucho = drought
+If we do nothing, the species will ___. (vyhynout, vymizet) | die out | thrive | biodiversity | Když nic neuděláme, tenhle druh vyhyne. | If we do nothing, the species will die out. | vyhynout, vymizet = die out
+Some of the damage is ___. (nevratný) | irreversible | extinct | scarce | Některé škody jsou nevratné. | Some of the damage is irreversible. | nevratný = irreversible
+Flying less reduces your ___. (uhlíková stopa) | carbon footprint | drought | biodiversity | Když budeš méně létat, zmenšíš svou uhlíkovou stopu. | Flying less reduces your carbon footprint. | uhlíková stopa = carbon footprint
+
+# wordsc1-nature-gap | gap | C1 | Words by theme | Nature and climate: write the word | Příroda a klima: napiš slovo | Write the English word. Check the spelling.
+Old forests are important for ___. (biologická rozmanitost) | biodiversity | Staré lesy jsou důležité pro biologickou rozmanitost. | Old forests are important for biodiversity. | biologická rozmanitost = biodiversity
+We need a more ___ way of farming. (udržitelný) | sustainable | Potřebujeme udržitelnější způsob hospodaření. | We need a more sustainable way of farming. | udržitelný = sustainable
+Wild flowers ___ on this dry hill. (dařit se, prospívat) | thrive | Na tomhle suchém kopci se divokým květinám daří. | Wild flowers thrive on this dry hill. | dařit se, prospívat = thrive
+The ___ lasted for eight months. (sucho) | drought | Sucho trvalo osm měsíců. | The drought lasted for eight months. | sucho = drought
+Some of the damage is ___. (nevratný) | irreversible | Některé škody jsou nevratné. | Some of the damage is irreversible. | nevratný = irreversible
+Flying less reduces your ___. (uhlíková stopa) | carbon footprint | Když budeš méně létat, zmenšíš svou uhlíkovou stopu. | Flying less reduces your carbon footprint. | uhlíková stopa = carbon footprint
+
+# wordsc1-arts-quiz | quiz | C1 | Words by theme | Art and criticism: choose the word | Umění a kritika: vyber slovo | Choose the word that means the same as the Czech one.
+He is the author of three ___ novels. (uznávaný, chválený) | acclaimed | thought-provoking | subtle | Je autorem tří uznávaných románů. | He is the author of three acclaimed novels. | uznávaný, chválený = acclaimed
+It was a ___ film about old age. (podnětný, nutící k zamyšlení) | thought-provoking | overrated | mediocre | Byl to film o stáří, který nutí k zamyšlení. | It was a thought-provoking film about old age. | podnětný, nutící k zamyšlení = thought-provoking
+The acting was brilliant, but the script was ___. (průměrný, nic moc) | mediocre | subtle | thought-provoking | Herci byli skvělí, ale scénář byl průměrný. | The acting was brilliant, but the script was mediocre. | průměrný, nic moc = mediocre
+Critics call the painting a ___. (mistrovské dílo) | masterpiece | plot | conveys | Kritici ten obraz nazývají mistrovským dílem. | Critics call the painting a masterpiece. | mistrovské dílo = masterpiece
+I think the restaurant is ___. (přeceňovaný) | overrated | thought-provoking | subtle | Myslím, že ta restaurace je přeceňovaná. | I think the restaurant is overrated. | přeceňovaný = overrated
+The ___ is so complicated that I got lost. (děj) | plot | masterpiece | live up to | Děj je tak složitý, že jsem se ztratil. | The plot is so complicated that I got lost. | děj = plot
+The music ___ a feeling of loss. (vyjádřit, zprostředkovat) | conveys | evokes | live up to | Hudba vyjadřuje pocit ztráty. | The music conveys a feeling of loss. | vyjádřit, zprostředkovat = convey
+The smell of pine ___ memories of Christmas. (vyvolat) | evokes | live up to | conveys | Vůně borovice vyvolává vzpomínky na Vánoce. | The smell of pine evokes memories of Christmas. | vyvolat (vzpomínky, pocity) = evoke
+The sequel didn’t ___ our expectations. (splnit) | live up to | evokes | conveys | Pokračování nesplnilo naše očekávání. | The sequel didn’t live up to our expectations. | splnit (očekávání) = live up to
+There is a ___ difference between the two copies. (jemný, nenápadný) | subtle | mediocre | acclaimed | Mezi oběma kopiemi je jemný rozdíl. | There is a subtle difference between the two copies. | jemný, nenápadný = subtle
+
+# wordsc1-arts-gap | gap | C1 | Words by theme | Art and criticism: write the word | Umění a kritika: napiš slovo | Write the English word. Check the spelling.
+He is the author of three ___ novels. (uznávaný, chválený) | acclaimed | Je autorem tří uznávaných románů. | He is the author of three acclaimed novels. | uznávaný, chválený = acclaimed
+The acting was brilliant, but the script was ___. (průměrný, nic moc) | mediocre | Herci byli skvělí, ale scénář byl průměrný. | The acting was brilliant, but the script was mediocre. | průměrný, nic moc = mediocre
+I think the restaurant is ___. (přeceňovaný) | overrated | Myslím, že ta restaurace je přeceňovaná. | I think the restaurant is overrated. | přeceňovaný = overrated
+The music ___ a feeling of loss. (vyjádřit, zprostředkovat) | conveys | Hudba vyjadřuje pocit ztráty. | The music conveys a feeling of loss. | vyjádřit, zprostředkovat = convey
+The sequel didn’t ___ our expectations. (splnit) | live up to | Pokračování nesplnilo naše očekávání. | The sequel didn’t live up to our expectations. | splnit (očekávání) = live up to
+There is a ___ difference between the two copies. (jemný, nenápadný) | subtle | Mezi oběma kopiemi je jemný rozdíl. | There is a subtle difference between the two copies. | jemný, nenápadný = subtle
+
+# wordsc1-character-quiz | quiz | C1 | Words by theme | Character and relationships: choose the word | Povaha a vztahy: vyber slovo | Choose the word that means the same as the Czech one.
+Children are often more ___ than we think. (odolný) | resilient | conscientious | sincere | Děti bývají odolnější, než si myslíme. | Children are often more resilient than we think. | odolný = resilient
+I feel ___ when people watch me eat. (nesvůj, rozpačitý) | self-conscious | empathy | grudge | Jsem nesvůj, když mě lidi sledují při jídle. | I feel self-conscious when people watch me eat. | nesvůj, rozpačitý = self-conscious
+She is an ___ critic of the plan. (mluvící otevřeně) | outspoken | self-conscious | empathy | Je otevřenou kritičkou toho plánu. | She is an outspoken critic of the plan. | mluvící otevřeně = outspoken
+He is a ___ student who never misses a class. (svědomitý) | conscientious | resilient | sincere | Je to svědomitý student, který nechybí na žádné hodině. | He is a conscientious student who never misses a class. | svědomitý = conscientious
+A good teacher needs ___. (empatie) | empathy | self-conscious | outspoken | Dobrý učitel potřebuje empatii. | A good teacher needs empathy. | empatie = empathy
+I ___ my grandfather, we are both stubborn. (být po) | take after | fell out with | looks down on | Jsem po dědovi, oba jsme tvrdohlaví. | I take after my grandfather, we are both stubborn. | být po (rodiči) = take after
+I ___ my brother over money. (pohádat se s) | fell out with | looks down on | take after | Pohádal jsem se s bratrem kvůli penězům. | I fell out with my brother over money. | pohádat se s = fall out with
+He ___ people without a degree. (dívat se spatra na) | looks down on | fell out with | take after | Dívá se spatra na lidi bez diplomu. | He looks down on people without a degree. | dívat se spatra na = look down on
+She never holds a ___ against anyone. (zášť, zlost) | grudge | self-conscious | outspoken | Nikdy k nikomu necítí zášť. | She never holds a grudge against anyone. | zášť, zlost (dlouhodobá) = grudge
+Please accept my ___ apology. (upřímný) | sincere | resilient | conscientious | Přijměte prosím mou upřímnou omluvu. | Please accept my sincere apology. | upřímný = sincere
+
+# wordsc1-character-gap | gap | C1 | Words by theme | Character and relationships: write the word | Povaha a vztahy: napiš slovo | Write the English word. Check the spelling.
+Children are often more ___ than we think. (odolný) | resilient; tough | Děti bývají odolnější, než si myslíme. | Children are often more resilient than we think. | odolný = resilient
+She is an ___ critic of the plan. (mluvící otevřeně) | outspoken | Je otevřenou kritičkou toho plánu. | She is an outspoken critic of the plan. | mluvící otevřeně = outspoken
+A good teacher needs ___. (empatie) | empathy | Dobrý učitel potřebuje empatii. | A good teacher needs empathy. | empatie = empathy
+I ___ my brother over money. (pohádat se s) | fell out with | Pohádal jsem se s bratrem kvůli penězům. | I fell out with my brother over money. | pohádat se s = fall out with
+She never holds a ___ against anyone. (zášť, zlost) | grudge | Nikdy k nikomu necítí zášť. | She never holds a grudge against anyone. | zášť, zlost (dlouhodobá) = grudge
+Please accept my ___ apology. (upřímný) | sincere; heartfelt | Přijměte prosím mou upřímnou omluvu. | Please accept my sincere apology. | upřímný = sincere
+
+# wordsc1-opinion-quiz | quiz | C1 | Words by theme | Opinions and arguments: choose the word | Názory a argumenty: vyber slovo | Choose the word that means the same as the Czech one.
+He gave us a ___ reason to stay. (přesvědčivý) | compelling | sceptical | misleading | Dal nám přesvědčivý důvod zůstat. | He gave us a compelling reason to stay. | přesvědčivý = compelling
+The main ___ is the price. (nevýhoda) | drawback | consensus | controversial | Hlavní nevýhodou je cena. | The main drawback is the price. | nevýhoda = drawback
+It was a ___ decision, and many people disagreed. (kontroverzní) | controversial | misleading | drawback | Bylo to kontroverzní rozhodnutí a mnoho lidí nesouhlasilo. | It was a controversial decision, and many people disagreed. | kontroverzní = controversial
+The title of the article is ___. (zavádějící) | misleading | consensus | controversial | Název článku je zavádějící. | The title of the article is misleading. | zavádějící = misleading
+May I ___ one small mistake? (upozornit na) | point out | outweigh | undermine | Můžu upozornit na jednu malou chybu? | May I point out one small mistake? | upozornit na = point out
+Jokes like that ___ his authority. (podkopat, oslabit) | undermine | point out | outweigh | Takové vtipy podkopávají jeho autoritu. | Jokes like that undermine his authority. | podkopat, oslabit = undermine
+I was ___ at first, but the plan worked. (skeptický) | sceptical | compelling | taken for granted | Nejdřív jsem byl skeptický, ale plán vyšel. | I was sceptical at first, but the plan worked. | skeptický = sceptical
+The advantages clearly ___ the risks. (převážit) | outweigh | point out | taken for granted | Výhody jasně převažují nad riziky. | The advantages clearly outweigh the risks. | převážit = outweigh
+We talked for hours without reaching a ___. (shoda) | consensus | drawback | misleading | Mluvili jsme hodiny a k žádné shodě jsme nedošli. | We talked for hours without reaching a consensus. | shoda = consensus
+Clean water is often ___. (brát jako samozřejmost) | taken for granted | point out | outweigh | Čistá voda se často bere jako samozřejmost. | Clean water is often taken for granted. | brát jako samozřejmost = take for granted
+
+# wordsc1-opinion-gap | gap | C1 | Words by theme | Opinions and arguments: write the word | Názory a argumenty: napiš slovo | Write the English word. Check the spelling.
+He gave us a ___ reason to stay. (přesvědčivý) | compelling | Dal nám přesvědčivý důvod zůstat. | He gave us a compelling reason to stay. | přesvědčivý = compelling
+It was a ___ decision, and many people disagreed. (kontroverzní) | controversial; contentious | Bylo to kontroverzní rozhodnutí a mnoho lidí nesouhlasilo. | It was a controversial decision, and many people disagreed. | kontroverzní = controversial
+May I ___ one small mistake? (upozornit na) | point out | Můžu upozornit na jednu malou chybu? | May I point out one small mistake? | upozornit na = point out
+I was ___ at first, but the plan worked. (skeptický) | sceptical; skeptical | Nejdřív jsem byl skeptický, ale plán vyšel. | I was sceptical at first, but the plan worked. | skeptický = sceptical
+We talked for hours without reaching a ___. (shoda) | consensus | Mluvili jsme hodiny a k žádné shodě jsme nedošli. | We talked for hours without reaching a consensus. | shoda = consensus
+Clean water is often ___. (brát jako samozřejmost) | taken for granted | Čistá voda se často bere jako samozřejmost. | Clean water is often taken for granted. | brát jako samozřejmost = take for granted

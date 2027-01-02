@@ -406,3 +406,29 @@ a2x-r3-suitcase|1|The number was in the music book.|Číslo bylo v notovém seš
 a2x-r3-suitcase|2|The children wanted to wear the new shoes at the concert.|Děti si chtěly vzít nové boty na koncert.
 a2x-r3-suitcase|3|The writer wanted to leave, but got a chair and the children played for an hour.|Chtěl odejít, ale posadili ho a děti hodinu hrály.
 a2x-r3-suitcase|4|There are never any clothes “for me” in it, so they are for somebody else: the children.|Pro sebe tam oblečení nemá, takže jsou to věci pro děti.
+cae-r5-manual|0|“He was rather pleased by this”: a good manual should look as if nobody had written it.|„He was rather pleased by this“: dobrý návod má působit, jako by ho nikdo nenapsal.
+cae-r5-manual|1|He was moved “because he asked too many questions on the factory floor”.|Přesunuli ho, „because he asked too many questions“ v dílně.
+cae-r5-manual|2|She had to follow the booklet without help, and he wrote down what went wrong.|Musela se řídit jen návodem a on si zapisoval, kde to drhne.
+cae-r5-manual|3|“This last decision” = the history of the company was “nowhere at all”.|„This last decision“ = historii firmy úplně vynechal.
+cae-r5-manual|4|No engineer would have thought of it, but a person who hears the click is frightened.|Inženýra by nenapadla, ale čtenáře by rána vylekala.
+cae-r5-manual|5|“Whenever a chapter will not come right, I imagine somebody …”: she thinks of the reader.|„Whenever a chapter will not come right, I imagine somebody …“: představí si čtenáře.
+cae-r6-cities|0|D says that without good buses the change “punishes whoever lives furthest out”.|D říká, že bez dobrých autobusů to „punishes whoever lives furthest out“.
+cae-r6-cities|1|A has figures from eleven cities. D has “yet to see convincing evidence in either direction”.|A má čísla z jedenácti měst. D zatím přesvědčivý důkaz neviděl.
+cae-r6-cities|2|C defended the traffic, and then the bookshop had “its three best years”.|C provoz hájil, a pak mělo knihkupectví tři nejlepší roky.
+cae-r6-cities|3|A says that “the ironmonger goes”. B and D don’t talk about shops that close.|A píše, že železářství zmizí. B ani D o zavřených obchodech nemluví.
+cae-r7-bell|0|“So everyone believed” = that the bell was melted. The next paragraph starts with “the photograph”, and the postman looks at pictures.|„So everyone believed“ navazuje na roztavení zvonu a další odstavec začíná „the photograph“.
+cae-r7-bell|1|“Those words” = the two words on the bell, and the mayor’s letter gets “the reply”.|„Those words“ = dvě slova na zvonu a na starostův dopis přijde „the reply“.
+cae-r7-bell|2|The bell rings in a school, so they go and see it. Then the headmaster speaks of “his visitors”.|Zvon visí ve škole, tak se jedou podívat. Pak ředitel mluví o „visitors“.
+cae-r7-bell|3|The headmaster “made them an offer”, and here it is: a new bell for the old one.|Ředitel udělal nabídku a tady je: nový zvon za starý.
+cae-r7-bell|4|“None of this” = the calendar and the dinner. Then the money comes from people who had moved away.|„None of this“ = kalendář a večeře. Peníze pak přijdou od těch, kdo se odstěhovali.
+cae-r7-bell|5|“They came back” = the people who had moved away. After that the bell is hanging and “it now rings”.|„They came back“ = lidé, kteří se odstěhovali. Potom už zvon visí a zvoní.
+cae-r8-languages|0|Judit: “There was no reason, and that was the attraction.”|Judit: „There was no reason, and that was the attraction.“
+cae-r8-languages|1|Rafael could correct his old-fashioned Czech, but he doesn’t want to lose that voice.|Rafael by svou staromódní češtinu mohl opravit, ale nechce.
+cae-r8-languages|2|Yusuf: children “cry over it, they just forget that they did”.|Yusuf: děti u toho pláčou, jen na to zapomenou.
+cae-r8-languages|3|For Ingrid they were “a bit dull” in English and the funniest people in Spanish.|Ingrid připadali v angličtině „a bit dull“ a ve španělštině strašně vtipní.
+cae-r8-languages|4|Judit’s teacher “has the gift of never looking surprised”.|Juditina učitelka se nikdy netváří překvapeně.
+cae-r8-languages|5|Yusuf played the recordings in the van.|Yusuf si pouštěl nahrávky v dodávce.
+cae-r8-languages|6|Everybody laughed at a joke and Ingrid needed a translation. She booked a course that evening.|Všichni se smáli a Ingrid potřebovala překlad. Ještě ten večer si zaplatila kurz.
+cae-r8-languages|7|Rafael: “I never took a class.”|Rafael: „I never took a class.“
+cae-r8-languages|8|Judit: “I am slow … but I have stopped apologising for it.”|Judit: je pomalá, ale přestala se za to omlouvat.
+cae-r8-languages|9|Rafael moved for love. The love ended, “so I stayed”.|Rafael přijel kvůli lásce. Ta skončila a on zůstal.

@@ -42964,6 +42964,1260 @@ const ADD = {
    }
   ]
  },
+ "wordsc1-work-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Careers and ambition: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Her ___ turned out to be a new beginning. (propuštění pro nadbytečnost)",
+    "options": [
+     "redundancy",
+     "track record",
+     "burnout"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Two of my colleagues are on sick leave because of ___. (vyhoření)",
+    "options": [
+     "burnout",
+     "steep learning curve",
+     "incentive"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Good managers know when to ___. (předávat úkoly, delegovat)",
+    "options": [
+     "delegate",
+     "take on",
+     "workload"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The firm has a good ___ on safety. (dosavadní výsledky)",
+    "options": [
+     "track record",
+     "incentive",
+     "redundancy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The first month was a ___. (náročné začátky, kdy se člověk musí rychle učit)",
+    "options": [
+     "steep learning curve",
+     "burnout",
+     "workload"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My ___ has doubled since he left. (množství práce)",
+    "options": [
+     "workload",
+     "incentive",
+     "redundancy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A bonus is not always the best ___. (pobídka)",
+    "options": [
+     "incentive",
+     "rewarding",
+     "track record"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I can’t ___ any more projects this year. (ujmout se, vzít si na starost)",
+    "options": [
+     "take on",
+     "delegate",
+     "redundancy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She is a ___ actor who can also sing. (všestranný)",
+    "options": [
+     "versatile",
+     "burnout",
+     "workload"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Nursing is tiring but very ___. (uspokojující, obohacující)",
+    "options": [
+     "rewarding",
+     "incentive",
+     "redundancy"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wordsc1-work-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Careers and ambition: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Her ___ turned out to be a new beginning. (propuštění pro nadbytečnost)",
+    "answer": [
+     "redundancy"
+    ]
+   },
+   {
+    "text": "Good managers know when to ___. (předávat úkoly, delegovat)",
+    "answer": [
+     "delegate"
+    ]
+   },
+   {
+    "text": "The first month was a ___. (náročné začátky, kdy se člověk musí rychle učit)",
+    "answer": [
+     "steep learning curve"
+    ]
+   },
+   {
+    "text": "A bonus is not always the best ___. (pobídka)",
+    "answer": [
+     "incentive"
+    ]
+   },
+   {
+    "text": "She is a ___ actor who can also sing. (všestranný)",
+    "answer": [
+     "versatile"
+    ]
+   },
+   {
+    "text": "Nursing is tiring but very ___. (uspokojující, obohacující)",
+    "answer": [
+     "rewarding"
+    ]
+   }
+  ]
+ },
+ "wordsc1-mind-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "The mind and memory: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "It was a ___ reaction, not a decision. (podvědomý)",
+    "options": [
+     "subconscious",
+     "biased",
+     "vivid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have ___ memories of that summer. (živý)",
+    "options": [
+     "vivid",
+     "subconscious",
+     "biased"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please don’t ___ the driver. (rozptylovat)",
+    "options": [
+     "distract",
+     "came up with",
+     "slipped my mind"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m sorry, your birthday completely ___. (vypadnout z hlavy)",
+    "options": [
+     "slipped my mind",
+     "grasp",
+     "attention span"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Small children have a short ___. (schopnost udržet pozornost)",
+    "options": [
+     "attention span",
+     "came up with",
+     "slipped my mind"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The book gives us an ___ into how children think. (vhled, hlubší pochopení)",
+    "options": [
+     "insight",
+     "rational",
+     "distract"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It took me a while to ___ the idea. (pochopit)",
+    "options": [
+     "grasp",
+     "came up with",
+     "slipped my mind"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’m ___, of course, because she is my sister. (zaujatý)",
+    "options": [
+     "biased",
+     "subconscious",
+     "vivid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is no ___ reason to be afraid of mice. (racionální, rozumný)",
+    "options": [
+     "rational",
+     "insight",
+     "vivid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who ___ this brilliant idea? (přijít s)",
+    "options": [
+     "came up with",
+     "distract",
+     "grasp"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wordsc1-mind-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "The mind and memory: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "It was a ___ reaction, not a decision. (podvědomý)",
+    "answer": [
+     "subconscious"
+    ]
+   },
+   {
+    "text": "Please don’t ___ the driver. (rozptylovat)",
+    "answer": [
+     "distract"
+    ]
+   },
+   {
+    "text": "Small children have a short ___. (schopnost udržet pozornost)",
+    "answer": [
+     "attention span"
+    ]
+   },
+   {
+    "text": "It took me a while to ___ the idea. (pochopit)",
+    "answer": [
+     "grasp"
+    ]
+   },
+   {
+    "text": "There is no ___ reason to be afraid of mice. (racionální, rozumný)",
+    "answer": [
+     "rational"
+    ]
+   },
+   {
+    "text": "Who ___ this brilliant idea? (přijít s)",
+    "answer": [
+     "came up with"
+    ]
+   }
+  ]
+ },
+ "wordsc1-society-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Society and change: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The report shows growing ___ between the regions. (nerovnost)",
+    "options": [
+     "inequality",
+     "brought about",
+     "integrate"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "An ___ needs more doctors. (stárnoucí populace)",
+    "options": [
+     "ageing population",
+     "deprived",
+     "minority"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The average ___ spends a third of its income on housing. (domácnost)",
+    "options": [
+     "household",
+     "integrate",
+     "brought about"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Only a small ___ voted against the plan. (menšina)",
+    "options": [
+     "minority",
+     "deprived",
+     "volunteer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is ___ support for the new law. (rozšířený)",
+    "options": [
+     "widespread",
+     "long-standing",
+     "brought about"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Every ___ gets a free lunch. (dobrovolník)",
+    "options": [
+     "volunteer",
+     "deprived",
+     "minority"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It is a ___ problem that nobody wants to solve. (dlouholetý)",
+    "options": [
+     "long-standing",
+     "widespread",
+     "integrate"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The protest ___ a real change. (způsobit, přinést)",
+    "options": [
+     "brought about",
+     "inequality",
+     "household"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The project helps children from ___ areas. (sociálně znevýhodněný, chudý)",
+    "options": [
+     "deprived",
+     "ageing population",
+     "volunteer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The club helps newcomers to ___. (začlenit se)",
+    "options": [
+     "integrate",
+     "household",
+     "inequality"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wordsc1-society-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Society and change: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The report shows growing ___ between the regions. (nerovnost)",
+    "answer": [
+     "inequality"
+    ]
+   },
+   {
+    "text": "The average ___ spends a third of its income on housing. (domácnost)",
+    "answer": [
+     "household"
+    ]
+   },
+   {
+    "text": "There is ___ support for the new law. (rozšířený)",
+    "answer": [
+     "widespread"
+    ]
+   },
+   {
+    "text": "It is a ___ problem that nobody wants to solve. (dlouholetý)",
+    "answer": [
+     "long-standing"
+    ]
+   },
+   {
+    "text": "The project helps children from ___ areas. (sociálně znevýhodněný, chudý)",
+    "answer": [
+     "deprived"
+    ]
+   },
+   {
+    "text": "The club helps newcomers to ___. (začlenit se)",
+    "answer": [
+     "integrate"
+    ]
+   }
+  ]
+ },
+ "wordsc1-science-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Research and science: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The team will publish its ___ in May. (zjištění, výsledky)",
+    "options": [
+     "findings",
+     "breakthrough",
+     "hypothesis"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The experiment did not confirm our ___. (hypotéza)",
+    "options": [
+     "hypothesis",
+     "evidence",
+     "sample"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is no ___ that the cream works. (důkazy)",
+    "options": [
+     "evidence",
+     "breakthrough",
+     "hypothesis"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The new vaccine was a real ___. (průlom)",
+    "options": [
+     "breakthrough",
+     "sample",
+     "findings"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Her ___ work on bees won a prize. (převratný)",
+    "options": [
+     "groundbreaking",
+     "inconclusive",
+     "flawed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They ___ the study in six schools. (provést)",
+    "options": [
+     "carried out",
+     "rule out",
+     "flawed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ was too small to prove anything. (vzorek)",
+    "options": [
+     "sample",
+     "breakthrough",
+     "hypothesis"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The results were ___, so we need another test. (neprůkazný)",
+    "options": [
+     "inconclusive",
+     "groundbreaking",
+     "flawed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The idea was good, but the method was ___. (chybný, mající vady)",
+    "options": [
+     "flawed",
+     "inconclusive",
+     "groundbreaking"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We can’t ___ a mistake in the data. (vyloučit)",
+    "options": [
+     "rule out",
+     "carried out",
+     "evidence"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wordsc1-science-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Research and science: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The team will publish its ___ in May. (zjištění, výsledky)",
+    "answer": [
+     "findings",
+     "results"
+    ]
+   },
+   {
+    "text": "There is no ___ that the cream works. (důkazy)",
+    "answer": [
+     "evidence",
+     "proof"
+    ]
+   },
+   {
+    "text": "Her ___ work on bees won a prize. (převratný)",
+    "answer": [
+     "groundbreaking"
+    ]
+   },
+   {
+    "text": "The ___ was too small to prove anything. (vzorek)",
+    "answer": [
+     "sample"
+    ]
+   },
+   {
+    "text": "The idea was good, but the method was ___. (chybný, mající vady)",
+    "answer": [
+     "flawed"
+    ]
+   },
+   {
+    "text": "We can’t ___ a mistake in the data. (vyloučit)",
+    "answer": [
+     "rule out"
+    ]
+   }
+  ]
+ },
+ "wordsc1-nature-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Nature and climate: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Old forests are important for ___. (biologická rozmanitost)",
+    "options": [
+     "biodiversity",
+     "habitat",
+     "carbon footprint"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Many people thought that the fish was ___. (vyhynulý)",
+    "options": [
+     "extinct",
+     "irreversible",
+     "sustainable"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We need a more ___ way of farming. (udržitelný)",
+    "options": [
+     "sustainable",
+     "scarce",
+     "extinct"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The new road destroyed the animals’ ___. (přirozené prostředí)",
+    "options": [
+     "habitat",
+     "drought",
+     "biodiversity"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Wild flowers ___ on this dry hill. (dařit se, prospívat)",
+    "options": [
+     "thrive",
+     "die out",
+     "extinct"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Water is ___ here in August. (vzácný, nedostatkový)",
+    "options": [
+     "scarce",
+     "irreversible",
+     "sustainable"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ lasted for eight months. (sucho)",
+    "options": [
+     "drought",
+     "carbon footprint",
+     "habitat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If we do nothing, the species will ___. (vyhynout, vymizet)",
+    "options": [
+     "die out",
+     "thrive",
+     "biodiversity"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Some of the damage is ___. (nevratný)",
+    "options": [
+     "irreversible",
+     "extinct",
+     "scarce"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Flying less reduces your ___. (uhlíková stopa)",
+    "options": [
+     "carbon footprint",
+     "drought",
+     "biodiversity"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wordsc1-nature-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Nature and climate: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Old forests are important for ___. (biologická rozmanitost)",
+    "answer": [
+     "biodiversity"
+    ]
+   },
+   {
+    "text": "We need a more ___ way of farming. (udržitelný)",
+    "answer": [
+     "sustainable"
+    ]
+   },
+   {
+    "text": "Wild flowers ___ on this dry hill. (dařit se, prospívat)",
+    "answer": [
+     "thrive"
+    ]
+   },
+   {
+    "text": "The ___ lasted for eight months. (sucho)",
+    "answer": [
+     "drought"
+    ]
+   },
+   {
+    "text": "Some of the damage is ___. (nevratný)",
+    "answer": [
+     "irreversible"
+    ]
+   },
+   {
+    "text": "Flying less reduces your ___. (uhlíková stopa)",
+    "answer": [
+     "carbon footprint"
+    ]
+   }
+  ]
+ },
+ "wordsc1-arts-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Art and criticism: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "He is the author of three ___ novels. (uznávaný, chválený)",
+    "options": [
+     "acclaimed",
+     "thought-provoking",
+     "subtle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was a ___ film about old age. (podnětný, nutící k zamyšlení)",
+    "options": [
+     "thought-provoking",
+     "overrated",
+     "mediocre"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The acting was brilliant, but the script was ___. (průměrný, nic moc)",
+    "options": [
+     "mediocre",
+     "subtle",
+     "thought-provoking"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Critics call the painting a ___. (mistrovské dílo)",
+    "options": [
+     "masterpiece",
+     "plot",
+     "conveys"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I think the restaurant is ___. (přeceňovaný)",
+    "options": [
+     "overrated",
+     "thought-provoking",
+     "subtle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ is so complicated that I got lost. (děj)",
+    "options": [
+     "plot",
+     "masterpiece",
+     "live up to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The music ___ a feeling of loss. (vyjádřit, zprostředkovat)",
+    "options": [
+     "conveys",
+     "evokes",
+     "live up to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The smell of pine ___ memories of Christmas. (vyvolat)",
+    "options": [
+     "evokes",
+     "live up to",
+     "conveys"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The sequel didn’t ___ our expectations. (splnit)",
+    "options": [
+     "live up to",
+     "evokes",
+     "conveys"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is a ___ difference between the two copies. (jemný, nenápadný)",
+    "options": [
+     "subtle",
+     "mediocre",
+     "acclaimed"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wordsc1-arts-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Art and criticism: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "He is the author of three ___ novels. (uznávaný, chválený)",
+    "answer": [
+     "acclaimed"
+    ]
+   },
+   {
+    "text": "The acting was brilliant, but the script was ___. (průměrný, nic moc)",
+    "answer": [
+     "mediocre"
+    ]
+   },
+   {
+    "text": "I think the restaurant is ___. (přeceňovaný)",
+    "answer": [
+     "overrated"
+    ]
+   },
+   {
+    "text": "The music ___ a feeling of loss. (vyjádřit, zprostředkovat)",
+    "answer": [
+     "conveys"
+    ]
+   },
+   {
+    "text": "The sequel didn’t ___ our expectations. (splnit)",
+    "answer": [
+     "live up to"
+    ]
+   },
+   {
+    "text": "There is a ___ difference between the two copies. (jemný, nenápadný)",
+    "answer": [
+     "subtle"
+    ]
+   }
+  ]
+ },
+ "wordsc1-character-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Character and relationships: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Children are often more ___ than we think. (odolný)",
+    "options": [
+     "resilient",
+     "conscientious",
+     "sincere"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I feel ___ when people watch me eat. (nesvůj, rozpačitý)",
+    "options": [
+     "self-conscious",
+     "empathy",
+     "grudge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She is an ___ critic of the plan. (mluvící otevřeně)",
+    "options": [
+     "outspoken",
+     "self-conscious",
+     "empathy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He is a ___ student who never misses a class. (svědomitý)",
+    "options": [
+     "conscientious",
+     "resilient",
+     "sincere"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A good teacher needs ___. (empatie)",
+    "options": [
+     "empathy",
+     "self-conscious",
+     "outspoken"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ my grandfather, we are both stubborn. (být po)",
+    "options": [
+     "take after",
+     "fell out with",
+     "looks down on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ my brother over money. (pohádat se s)",
+    "options": [
+     "fell out with",
+     "looks down on",
+     "take after"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He ___ people without a degree. (dívat se spatra na)",
+    "options": [
+     "looks down on",
+     "fell out with",
+     "take after"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She never holds a ___ against anyone. (zášť, zlost)",
+    "options": [
+     "grudge",
+     "self-conscious",
+     "outspoken"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please accept my ___ apology. (upřímný)",
+    "options": [
+     "sincere",
+     "resilient",
+     "conscientious"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wordsc1-character-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Character and relationships: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Children are often more ___ than we think. (odolný)",
+    "answer": [
+     "resilient",
+     "tough"
+    ]
+   },
+   {
+    "text": "She is an ___ critic of the plan. (mluvící otevřeně)",
+    "answer": [
+     "outspoken"
+    ]
+   },
+   {
+    "text": "A good teacher needs ___. (empatie)",
+    "answer": [
+     "empathy"
+    ]
+   },
+   {
+    "text": "I ___ my brother over money. (pohádat se s)",
+    "answer": [
+     "fell out with"
+    ]
+   },
+   {
+    "text": "She never holds a ___ against anyone. (zášť, zlost)",
+    "answer": [
+     "grudge"
+    ]
+   },
+   {
+    "text": "Please accept my ___ apology. (upřímný)",
+    "answer": [
+     "sincere",
+     "heartfelt"
+    ]
+   }
+  ]
+ },
+ "wordsc1-opinion-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Opinions and arguments: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "He gave us a ___ reason to stay. (přesvědčivý)",
+    "options": [
+     "compelling",
+     "sceptical",
+     "misleading"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The main ___ is the price. (nevýhoda)",
+    "options": [
+     "drawback",
+     "consensus",
+     "controversial"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was a ___ decision, and many people disagreed. (kontroverzní)",
+    "options": [
+     "controversial",
+     "misleading",
+     "drawback"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The title of the article is ___. (zavádějící)",
+    "options": [
+     "misleading",
+     "consensus",
+     "controversial"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "May I ___ one small mistake? (upozornit na)",
+    "options": [
+     "point out",
+     "outweigh",
+     "undermine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jokes like that ___ his authority. (podkopat, oslabit)",
+    "options": [
+     "undermine",
+     "point out",
+     "outweigh"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I was ___ at first, but the plan worked. (skeptický)",
+    "options": [
+     "sceptical",
+     "compelling",
+     "taken for granted"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The advantages clearly ___ the risks. (převážit)",
+    "options": [
+     "outweigh",
+     "point out",
+     "taken for granted"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We talked for hours without reaching a ___. (shoda)",
+    "options": [
+     "consensus",
+     "drawback",
+     "misleading"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Clean water is often ___. (brát jako samozřejmost)",
+    "options": [
+     "taken for granted",
+     "point out",
+     "outweigh"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wordsc1-opinion-gap": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Opinions and arguments: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "He gave us a ___ reason to stay. (přesvědčivý)",
+    "answer": [
+     "compelling"
+    ]
+   },
+   {
+    "text": "It was a ___ decision, and many people disagreed. (kontroverzní)",
+    "answer": [
+     "controversial",
+     "contentious"
+    ]
+   },
+   {
+    "text": "May I ___ one small mistake? (upozornit na)",
+    "answer": [
+     "point out"
+    ]
+   },
+   {
+    "text": "I was ___ at first, but the plan worked. (skeptický)",
+    "answer": [
+     "sceptical",
+     "skeptical"
+    ]
+   },
+   {
+    "text": "We talked for hours without reaching a ___. (shoda)",
+    "answer": [
+     "consensus"
+    ]
+   },
+   {
+    "text": "Clean water is often ___. (brát jako samozřejmost)",
+    "answer": [
+     "taken for granted"
+    ]
+   }
+  ]
+ },
  "b1x-r1-notices-1": {
   "type": "quiz",
   "level": "B1",
@@ -49687,6 +50941,944 @@ const ADD = {
      "something bad about the flat",
      "another nice thing",
      "the price of a car"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "c1x-u1-keys": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Use of English Part 1: the last piano tuner",
+  "description": "The sentences go in text order. Choose the word that fits the gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits the gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "For forty years Ivan Dusek has made his ___ by tuning pianos in schools, pubs and private flats.",
+    "options": [
+     "living",
+     "life",
+     "income",
+     "pay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He learned the trade from his father, who could ___ a broken string from the next room.",
+    "options": [
+     "detect",
+     "inspect",
+     "reveal",
+     "expose"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is, he admits, little ___ of anyone taking over when he stops.",
+    "options": [
+     "prospect",
+     "outlook",
+     "view",
+     "forecast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Most young people are put ___ by the years it takes to train the ear.",
+    "options": [
+     "off",
+     "out",
+     "down",
+     "away"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Apps that promise to do the job do ___, he says, but only up to a point.",
+    "options": [
+     "exist",
+     "occur",
+     "consist",
+     "remain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They measure each note perfectly, yet they ___ no account of the room, the weather or the player.",
+    "options": [
+     "take",
+     "make",
+     "give",
+     "pay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A piano, he insists, is not a machine but a ___ of compromises.",
+    "options": [
+     "series",
+     "chain",
+     "line",
+     "course"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "So if you own an old one, his advice is simple: play it, and don’t leave it to the ___ of a damp cellar.",
+    "options": [
+     "mercy",
+     "pity",
+     "favour",
+     "grace"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "c1x-u1-fog": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Use of English Part 1: water from fog",
+  "description": "The sentences go in text order. Choose the word that fits the gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits the gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "In the mountains above the desert it ___ ever rains, yet thick fog rolls in from the sea almost every night.",
+    "options": [
+     "hardly",
+     "nearly",
+     "merely",
+     "almost"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "For generations, villagers had walked for hours to ___ water from a single spring.",
+    "options": [
+     "fetch",
+     "bring",
+     "catch",
+     "gain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Then an engineer ___ a remarkably simple idea to the test.",
+    "options": [
+     "put",
+     "set",
+     "made",
+     "took"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Large nets are hung between poles, and as the fog passes ___ them, tiny drops collect on the threads.",
+    "options": [
+     "through",
+     "along",
+     "across",
+     "beyond"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The water runs down into a pipe, and no electricity whatsoever is ___.",
+    "options": [
+     "required",
+     "demanded",
+     "claimed",
+     "desired"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On a good night a single net can ___ up to two hundred litres.",
+    "options": [
+     "yield",
+     "grant",
+     "perform",
+     "hand"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The project is not without its ___: strong winds tear the nets, and somebody has to repair them.",
+    "options": [
+     "drawbacks",
+     "handicaps",
+     "failures",
+     "defeats"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Even so, it has ___ a real difference to people who used to spend half the day carrying buckets.",
+    "options": [
+     "made",
+     "done",
+     "given",
+     "brought"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "c1x-u2-silence": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Use of English Part 2: the quietest room",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "There is a room in which the walls swallow sound so completely ___ you can hear your own blood.",
+    "answer": [
+     "that"
+    ]
+   },
+   {
+    "text": "It was not built ___ a tourist attraction but as a place to test microphones.",
+    "answer": [
+     "as",
+     "for"
+    ]
+   },
+   {
+    "text": "Most visitors expect to enjoy it, ___ to discover that they want to leave within minutes.",
+    "answer": [
+     "only"
+    ]
+   },
+   {
+    "text": "With nothing ___ listen to, the brain begins to invent sounds of its own.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "Some people hear bees, ___ hear music from their childhood.",
+    "answer": [
+     "others",
+     "some"
+    ]
+   },
+   {
+    "text": "___ there is no danger at all, a member of staff always waits by the door.",
+    "answer": [
+     "Although",
+     "Though",
+     "While"
+    ]
+   },
+   {
+    "text": "The engineer who designed it says that it has taught him how ___ of our world is made of noise.",
+    "answer": [
+     "much"
+    ]
+   },
+   {
+    "text": "Were it ___ for that hum in the background, he says, none of us would feel at home.",
+    "answer": [
+     "not"
+    ]
+   }
+  ]
+ },
+ "c1x-u2-lostbook": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Use of English Part 2: returned after 52 years",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Last spring a small parcel arrived at the town library, and inside it was a novel ___ had been due back in 1974.",
+    "answer": [
+     "which",
+     "that"
+    ]
+   },
+   {
+    "text": "There was no name on it, ___ was there a return address.",
+    "answer": [
+     "nor",
+     "neither"
+    ]
+   },
+   {
+    "text": "All the sender had written ___ “I am so sorry. I kept meaning to finish it.”",
+    "answer": [
+     "was"
+    ]
+   },
+   {
+    "text": "___ the library still charged fines, the total would have come to more than four hundred pounds.",
+    "answer": [
+     "If",
+     "Had"
+    ]
+   },
+   {
+    "text": "Instead ___ sending a bill, the librarian put the book in a glass case with the note next to it.",
+    "answer": [
+     "of"
+    ]
+   },
+   {
+    "text": "It turned out to be ___ a success that people began to bring back other forgotten books.",
+    "answer": [
+     "such"
+    ]
+   },
+   {
+    "text": "By the end of the summer, no ___ than sixty of them had come home.",
+    "answer": [
+     "fewer",
+     "less"
+    ]
+   },
+   {
+    "text": "As ___ the novel itself, it was borrowed again the day it left the glass case.",
+    "answer": [
+     "for",
+     "to"
+    ]
+   }
+  ]
+ },
+ "c1x-u3-mistakes": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Use of English Part 3: a museum of failure",
+  "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Most museums celebrate success. This one is devoted to products that were complete ___. (FAIL)",
+    "answer": [
+     "failures"
+    ]
+   },
+   {
+    "text": "There is a pen made for women only, and a perfume with the ___ smell of motorbikes. (MISTAKE)",
+    "answer": [
+     "unmistakable",
+     "unmistakeable"
+    ]
+   },
+   {
+    "text": "The founder is a psychologist who grew tired of reading the same success stories, all of them equally ___. (PREDICT)",
+    "answer": [
+     "predictable"
+    ]
+   },
+   {
+    "text": "What companies lack, he argues, is the ___ to talk about what went wrong. (WILLING)",
+    "answer": [
+     "willingness"
+    ]
+   },
+   {
+    "text": "Some firms reacted ___ when he asked them for their worst ideas. (DEFEND)",
+    "answer": [
+     "defensively"
+    ]
+   },
+   {
+    "text": "Others sent him boxes of them and seemed almost ___ to be rid of the secret. (RELIEF)",
+    "answer": [
+     "relieved"
+    ]
+   },
+   {
+    "text": "Visitors laugh at first, but many of them leave with a feeling of ___. (ENCOURAGE)",
+    "answer": [
+     "encouragement"
+    ]
+   },
+   {
+    "text": "If big companies with huge budgets get it wrong, our own mistakes look far less ___. (SIGNIFY)",
+    "answer": [
+     "significant"
+    ]
+   }
+  ]
+ },
+ "c1x-u3-handwriting": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Use of English Part 3: is handwriting dying?",
+  "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Many adults now find their own handwriting ___. (READ)",
+    "answer": [
+     "unreadable"
+    ]
+   },
+   {
+    "text": "The ___ of the keyboard has been so quick that some schools hardly teach joined-up letters any more. (ARRIVE)",
+    "answer": [
+     "arrival"
+    ]
+   },
+   {
+    "text": "Yet several studies suggest that writing by hand ___ our memory. (STRONG)",
+    "answer": [
+     "strengthens"
+    ]
+   },
+   {
+    "text": "Students who type tend to write down a lecture word for word, often quite ___. (THOUGHT)",
+    "answer": [
+     "thoughtlessly"
+    ]
+   },
+   {
+    "text": "Those with a pen are too slow for that, so they have to be more ___ and choose what matters. (SELECT)",
+    "answer": [
+     "selective"
+    ]
+   },
+   {
+    "text": "It is this choice, researchers believe, that leads to a deeper ___ of the subject. (UNDERSTAND)",
+    "answer": [
+     "understanding"
+    ]
+   },
+   {
+    "text": "Nobody is calling for the ___ of laptops from classrooms. (REMOVE)",
+    "answer": [
+     "removal"
+    ]
+   },
+   {
+    "text": "But it might be ___ to keep a notebook in your bag as well. (ADVISE)",
+    "answer": [
+     "advisable"
+    ]
+   }
+  ]
+ },
+ "c1x-u4-key-3": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Use of English Part 4: key words (3)",
+  "description": "Write three to six words. Use the word in capitals and don’t change it.",
+  "instructions": "Write three to six words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "I had only just sat down when the phone rang. (SOONER) → No ___ than the phone rang.",
+    "answer": [
+     "sooner had I sat down"
+    ]
+   },
+   {
+    "text": "We might miss the train, so let’s take a taxi. (CASE) → Let’s take a taxi ___ the train.",
+    "answer": [
+     "in case we miss",
+     "in case we should miss"
+    ]
+   },
+   {
+    "text": "People say that the actor earns millions. (SAID) → The actor ___ millions.",
+    "answer": [
+     "is said to earn",
+     "is said to be earning"
+    ]
+   },
+   {
+    "text": "Nobody has ever spoken to me so rudely. (SPOKEN) → Never ___ to so rudely.",
+    "answer": [
+     "have I been spoken",
+     "before have I been spoken",
+     "have I ever been spoken",
+     "in my life have I been spoken"
+    ]
+   },
+   {
+    "text": "I’m sure that Petr didn’t take your keys. (CAN’T) → Petr ___ your keys.",
+    "answer": [
+     "can’t have taken",
+     "can't have taken"
+    ]
+   },
+   {
+    "text": "The concert was cancelled because too few tickets were sold. (CALLED) → The concert was ___ too few tickets were sold.",
+    "answer": [
+     "called off because",
+     "called off as",
+     "called off since"
+    ]
+   }
+  ]
+ },
+ "c1x-u4-key-4": {
+  "type": "gap",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Use of English Part 4: key words (4)",
+  "description": "Write three to six words. Use the word in capitals and don’t change it.",
+  "instructions": "Write three to six words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "It isn’t necessary for you to come so early. (NEED) → There ___ to come so early.",
+    "answer": [
+     "is no need for you",
+     "isn’t any need for you",
+     "isn't any need for you",
+     "is not any need for you"
+    ]
+   },
+   {
+    "text": "He only understood the joke when he got home. (UNTIL) → It ___ home that he understood the joke.",
+    "answer": [
+     "was not until he got",
+     "wasn’t until he got",
+     "wasn't until he got"
+    ]
+   },
+   {
+    "text": "The price will probably go up again. (LIKELY) → The price ___ again.",
+    "answer": [
+     "is likely to go up",
+     "is very likely to go up",
+     "is likely to rise",
+     "is likely to increase"
+    ]
+   },
+   {
+    "text": "Anna is much better at chess than I am. (NOWHERE) → I’m ___ at chess as Anna.",
+    "answer": [
+     "nowhere near as good",
+     "nowhere near so good"
+    ]
+   },
+   {
+    "text": "I regret not learning Spanish at school. (WISH) → I ___ Spanish at school.",
+    "answer": [
+     "wish I had learned",
+     "wish I had learnt",
+     "wish I’d learned",
+     "wish I'd learned",
+     "wish I’d learnt",
+     "wish I'd learnt",
+     "wish that I had learned",
+     "wish that I had learnt",
+     "wish that I’d learned",
+     "wish that I'd learned",
+     "wish that I’d learnt",
+     "wish that I'd learnt"
+    ]
+   },
+   {
+    "text": "Would you mind if I opened the window? (OBJECTION) → Do you have ___ the window?",
+    "answer": [
+     "any objection to me opening",
+     "any objection to my opening",
+     "an objection to me opening",
+     "an objection to my opening",
+     "any objection if I open",
+     "any objection if I opened"
+    ]
+   }
+  ]
+ },
+ "tell-inversion-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Inversion and cleft sentences",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "inversion and cleft sentences"
+  ],
+  "title": "What does it tell you? Inversion and emphasis",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“Never have I been so tired.” What does the person want you to feel?",
+    "options": [
+     "how unusual it is",
+     "that they sleep too little",
+     "that they want to go home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“No sooner had we sat down than the fire alarm went off.” What do you know?",
+    "options": [
+     "The alarm came almost at the same moment.",
+     "They were sitting for a long time.",
+     "The alarm came first."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“It was Eva who broke the vase.” What does the person want to make clear?",
+    "options": [
+     "It wasn’t somebody else.",
+     "Eva broke a lot of things.",
+     "It happened a long time ago."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“What I need is a holiday.” What do you know?",
+    "options": [
+     "The holiday matters more than anything else now.",
+     "I have just booked a holiday.",
+     "I need a holiday and some money."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Not only did he forget my birthday, he also forgot my name.” What does the person feel?",
+    "options": [
+     "The second thing is even worse.",
+     "Only the birthday matters.",
+     "It is fine, because people forget."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Little did she know that the whole family was behind the door.” What do you know?",
+    "options": [
+     "She had no idea.",
+     "She knew it, but not everything.",
+     "She knew only a few of them."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-hedging-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Hedging and impersonal passives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "hedging and impersonal passives"
+  ],
+  "title": "What does it tell you? How careful is the speaker?",
+  "description": "Read what somebody says or writes. What do you know now?",
+  "instructions": "Read what somebody says or writes. What do you know now?",
+  "items": [
+   {
+    "q": "“The minister is said to own three houses.” What do you know?",
+    "options": [
+     "People say so, but the writer hasn’t confirmed it.",
+     "The writer has seen the houses.",
+     "The minister said it himself."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“There seems to have been a mistake with your bill.” What is the speaker doing?",
+    "options": [
+     "pointing out a problem without blaming anyone",
+     "saying that you made a mistake",
+     "saying that nothing is wrong"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The results suggest that the method works.” How sure is the writer?",
+    "options": [
+     "quite sure, but open to doubt",
+     "completely sure",
+     "not interested in the answer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The thieves are believed to have left the country.” What do you know?",
+    "options": [
+     "The police think that it has already happened.",
+     "The thieves will leave soon.",
+     "The thieves were caught at the border."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I wouldn’t say it was the best meal of my life.” What does the person probably mean?",
+    "options": [
+     "It wasn’t very good.",
+     "It was the second best.",
+     "They don’t remember it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Your report could do with a few more examples.” What should you do?",
+    "options": [
+     "add some examples",
+     "take some examples out",
+     "nothing, it is only praise"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-contrast-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Concession and contrast",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "concession and contrast"
+  ],
+  "title": "What does it tell you? Much as, albeit, however hard",
+  "description": "Read what somebody says. What do you know now?",
+  "instructions": "Read what somebody says. What do you know now?",
+  "items": [
+   {
+    "q": "“Much as I like Petr, I couldn’t live with him.” What do you know?",
+    "options": [
+     "I really like him, but that isn’t enough.",
+     "I don’t like him very much.",
+     "I like living with him."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The team won, albeit by one point.” What does the person add?",
+    "options": [
+     "It was very close.",
+     "It was easy.",
+     "They won one match."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“However hard I tried, the door wouldn’t open.” What do you know?",
+    "options": [
+     "I tried very hard and it didn’t help.",
+     "I didn’t try hard enough.",
+     "I know how to open it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Strange as it may sound, I miss the traffic.” What does the person expect?",
+    "options": [
+     "that you will be surprised",
+     "that you will agree at once",
+     "that you miss it too"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“For all his money, he isn’t happy.” What do you know?",
+    "options": [
+     "He is rich, and it doesn’t help.",
+     "He gave all his money away.",
+     "He wants more money."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’ll come, even if it rains.” “I’ll come, even though it’s raining.” When is it raining now?",
+    "options": [
+     "only in the second sentence",
+     "only in the first sentence",
+     "in both sentences"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-participle-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Participle clauses",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "participle clauses"
+  ],
+  "title": "What does it tell you? Having done, being, seen from",
+  "description": "Read the sentence. What do you know now?",
+  "instructions": "Read the sentence. What do you know now?",
+  "items": [
+   {
+    "q": "“Having read the letter, she burned it.” What happened first?",
+    "options": [
+     "She read it.",
+     "She burned it.",
+     "Both at the same moment."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Not knowing the way, we asked a policeman.” Why did we ask?",
+    "options": [
+     "because we didn’t know the way",
+     "in order to test the policeman",
+     "although we knew the way"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Seen from the hill, the town looks tiny.” Who is on the hill?",
+    "options": [
+     "the person who is looking",
+     "the town",
+     "nobody can be there"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The man sitting next to Eva is a judge.” What do you know?",
+    "options": [
+     "He is next to Eva now.",
+     "He sat next to Eva last year.",
+     "Eva is a judge."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“With the children asleep, they could finally talk.” What made it possible?",
+    "options": [
+     "The children weren’t awake.",
+     "The children were talking.",
+     "They woke the children up."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Born in Brno, he has never learned to like the sea.” What is “Born in Brno” for?",
+    "options": [
+     "It gives us a fact that helps to explain the rest.",
+     "It says what happened after that.",
+     "It says what he wants."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-formal-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Subjunctive and reporting verbs",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "subjunctive and reporting verbs"
+  ],
+  "title": "What does it tell you? Insist, suggest, demand",
+  "description": "Read the sentence. What do you know now?",
+  "instructions": "Read the sentence. What do you know now?",
+  "items": [
+   {
+    "q": "“The doctor insisted that he stay in bed.” What do you know?",
+    "options": [
+     "The doctor wanted him to stay. We don’t know if he did.",
+     "He stayed in bed, that’s sure.",
+     "The doctor stayed in bed."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The doctor insisted that he was ill.” What do you know?",
+    "options": [
+     "The doctor was sure that it was a fact.",
+     "The doctor wanted him to be ill.",
+     "He pretended to be ill."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“She admitted taking the money.” What do you know?",
+    "options": [
+     "She took it and said so.",
+     "She promised to take it.",
+     "She said that she didn’t take it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“He denied being there.” What does he say?",
+    "options": [
+     "“I wasn’t there.”",
+     "“I was there.”",
+     "“I can’t remember.”"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“It’s high time you went to bed.” When should you go?",
+    "options": [
+     "now, you are late already",
+     "yesterday",
+     "later, at the right time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“If need be, I’ll call him.” What do you know?",
+    "options": [
+     "I’ll call him only if it is necessary.",
+     "I need him to call me.",
+     "I have to call him now."
     ],
     "answer": 0
    }
@@ -68370,6 +70562,457 @@ const ADD = {
      "They are cold and come in a bag."
     ],
     "answer": 7
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "c1x-l1-offices": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Listening Part 1: three conversations at work",
+  "description": "Two questions for each conversation. Choose A, B or C.",
+  "audio": "audio/three-offices.mp3",
+  "before": "You will hear three conversations: about a garden party, a four-day week and a school meeting. There are two questions for each one.",
+  "speakers": [
+   "Helen",
+   "Mark",
+   "Nina",
+   "Paul",
+   "Vera",
+   "Adam"
+  ],
+  "lines": [
+   [
+    "Helen",
+    "Right, the garden party. Should it rain, where do we put two hundred people?"
+   ],
+   [
+    "Mark",
+    "In the sports hall. I booked it, provided that we pay by Friday."
+   ],
+   [
+    "Helen",
+    "Have we paid?"
+   ],
+   [
+    "Mark",
+    "Not yet. But for your reminder, I’d have forgotten."
+   ],
+   [
+    "Helen",
+    "And supposing the band cancels?"
+   ],
+   [
+    "Mark",
+    "Then we use a playlist. Had I known they were so unreliable, I would have chosen another one."
+   ],
+   [
+    "Helen",
+    "What about the food? Were the caterers to arrive late, people would start leaving."
+   ],
+   [
+    "Mark",
+    "They’ve promised to be there by four, otherwise we don’t pay the full price."
+   ],
+   [
+    "Helen",
+    "Good. Unless something very strange happens, we’re ready."
+   ],
+   [
+    "Mark",
+    "Don’t say that. It’s time we stopped talking and started carrying chairs."
+   ],
+   [
+    "Nina",
+    "Much as I like the idea, I’m not sure a four-day week would work here."
+   ],
+   [
+    "Paul",
+    "Even though the trial went well?"
+   ],
+   [
+    "Nina",
+    "It did go well. However, it was in summer, whereas our busiest time is December."
+   ],
+   [
+    "Paul",
+    "True. Still, sick days fell, despite the longer hours."
+   ],
+   [
+    "Nina",
+    "They did. Even so, two clients complained that nobody answered on Friday."
+   ],
+   [
+    "Paul",
+    "We could take turns. While one team rests, the other works."
+   ],
+   [
+    "Nina",
+    "Tempting as it sounds, that means hiring two more people."
+   ],
+   [
+    "Paul",
+    "Not necessarily. In spite of having fewer days, we finished more projects."
+   ],
+   [
+    "Nina",
+    "All right. Try as I might, I can’t argue with that. Another three months, then we decide."
+   ],
+   [
+    "Vera",
+    "You missed the meeting. The head insisted that every phone be left at the door."
+   ],
+   [
+    "Adam",
+    "Teachers’ phones too?"
+   ],
+   [
+    "Vera",
+    "She suggested that we set an example."
+   ],
+   [
+    "Adam",
+    "Did anybody object?"
+   ],
+   [
+    "Vera",
+    "Mr Novak denied using his in class, although nobody had accused him of it."
+   ],
+   [
+    "Adam",
+    "That sounds like him. What else?"
+   ],
+   [
+    "Vera",
+    "The parents demanded that lunch be served earlier."
+   ],
+   [
+    "Adam",
+    "And did the head agree?"
+   ],
+   [
+    "Vera",
+    "She promised to think about it. She also reminded us to hand in our plans."
+   ],
+   [
+    "Adam",
+    "By when?"
+   ],
+   [
+    "Vera",
+    "It is essential that they be on her desk on Monday."
+   ],
+   [
+    "Adam",
+    "Then I recommend that we stop chatting."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. What does Mark admit about the sports hall?",
+    "options": [
+     "that he nearly forgot to pay for it",
+     "that it is too small",
+     "that he booked the wrong day"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. How does Mark feel about the band?",
+    "options": [
+     "He regrets choosing it.",
+     "He is sure that it will come.",
+     "He would prefer a playlist anyway."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What is Nina’s main doubt about the trial?",
+    "options": [
+     "It took place at a quiet time of year.",
+     "It was too short.",
+     "The staff didn’t enjoy it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What do Nina and Paul agree to do in the end?",
+    "options": [
+     "continue for a limited time",
+     "hire two more people",
+     "close the office on Fridays for good"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. What does Vera suggest about Mr Novak?",
+    "options": [
+     "He gave himself away.",
+     "He was accused unfairly.",
+     "He left the meeting early."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. What does Adam want to do at the end?",
+    "options": [
+     "go and finish his plans",
+     "complain to the head",
+     "talk about it a little longer"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "c1x-l2-painting": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Listening Part 2: the missing painting",
+  "description": "Complete the sentences with a word or a short phrase.",
+  "audio": "audio/listen-museum-c1.mp3",
+  "before": "You will hear a museum guide telling a story that was made up for the tour. Complete the sentences with one to three words.",
+  "speakers": [
+   "Guide"
+  ],
+  "lines": [
+   [
+    "Guide",
+    "Good evening, and welcome to our night tour. The painting in front of you is called The Red Door, and rarely does a day pass without somebody asking me about it. What most visitors want to know is how it disappeared."
+   ],
+   [
+    "Guide",
+    "It was a cold night in November. Hardly had the last visitor left when the lights went out. The guard assumed it was the storm. Only later did he realise that the rest of the street was still lit."
+   ],
+   [
+    "Guide",
+    "When the lights came back, the frame was empty. Not only was the painting gone, but the frame was still hanging perfectly straight. Never had the police seen such a tidy burglary."
+   ],
+   [
+    "Guide",
+    "For three weeks they questioned everybody. What puzzled them was the alarm. At no time that evening did it ring. It must have been somebody who knew the building, they thought."
+   ],
+   [
+    "Guide",
+    "And then it was the cleaner who solved the mystery. What she had noticed was a smell of fresh paint in the basement. There, behind the old heating, stood The Red Door, safe and dry."
+   ],
+   [
+    "Guide",
+    "It turned out that the director himself had taken it down. The wall was damp, and he had been afraid for the painting. The next morning he flew to Canada for his holiday, and in the hurry he forgot to tell anybody. Not until he came home and opened a newspaper did he find out that he was a thief."
+   ]
+  ],
+  "items": [
+   {
+    "q": "When the lights went out, the guard thought that the ___ was the reason.",
+    "type": "text",
+    "answer": [
+     "storm"
+    ]
+   },
+   {
+    "q": "The guard later noticed that there was still light in the ___.",
+    "type": "text",
+    "answer": [
+     "street",
+     "rest of the street"
+    ]
+   },
+   {
+    "q": "The painting was gone, but its ___ was hanging straight.",
+    "type": "text",
+    "answer": [
+     "frame"
+    ]
+   },
+   {
+    "q": "The police couldn’t understand why the ___ hadn’t rung.",
+    "type": "text",
+    "answer": [
+     "alarm"
+    ]
+   },
+   {
+    "q": "The mystery was solved by the museum’s ___.",
+    "type": "text",
+    "answer": [
+     "cleaner"
+    ]
+   },
+   {
+    "q": "She had noticed a smell of ___ in the basement.",
+    "type": "text",
+    "answer": [
+     "fresh paint",
+     "paint"
+    ]
+   },
+   {
+    "q": "The director had moved the painting because the wall was ___.",
+    "type": "text",
+    "answer": [
+     "damp"
+    ]
+   },
+   {
+    "q": "The director learned the news from a ___.",
+    "type": "text",
+    "answer": [
+     "newspaper"
+    ]
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "c1x-l3-emus": {
+  "type": "listen",
+  "level": "C1",
+  "pack": "C1 Advanced: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "c1 advanced: exam practice"
+  ],
+  "title": "Listening Part 3: an army against birds",
+  "description": "Listen to the conversation and choose A, B, C or D.",
+  "audio": "audio/listen-emu-c1.m4a",
+  "before": "You will hear two friends talking about something that happened in Australia in 1932. Read the questions first.",
+  "speakers": [
+   "Sam",
+   "Lucy"
+  ],
+  "lines": [
+   [
+    "Sam",
+    "Lucy, settle something for me. Is it true that Australia once declared war on a bird?"
+   ],
+   [
+    "Lucy",
+    "Not officially declared, but in effect, yes. It's known as the Great Emu War, and it happened in 1932, in Western Australia."
+   ],
+   [
+    "Sam",
+    "Go on, then. How on earth does an army end up fighting birds?"
+   ],
+   [
+    "Lucy",
+    "It started with a perfectly genuine problem. After the First World War, a lot of former soldiers were given land to farm wheat. Then the Depression hit, wheat prices collapsed, and on top of that, around twenty thousand emus migrated inland and started eating their way through the crops."
+   ],
+   [
+    "Sam",
+    "Twenty thousand? I'd assumed it was a handful."
+   ],
+   [
+    "Lucy",
+    "Far from it. And emus are big, fast and surprisingly tough. So the farmers, many of whom had served in the war, asked for machine guns. The government agreed, and sent a small unit under a Major Meredith, with two machine guns and ten thousand rounds of ammunition."
+   ],
+   [
+    "Sam",
+    "That sounds like overkill, frankly."
+   ],
+   [
+    "Lucy",
+    "You'd think so. But the emus turned out to be remarkably good at not being shot. Whenever the soldiers opened fire, the flock would split into small groups and scatter in every direction. At one point they set up an ambush near a dam, waited for a thousand birds to come close, and then the gun jammed."
+   ],
+   [
+    "Sam",
+    "You couldn't make it up."
+   ],
+   [
+    "Lucy",
+    "It gets better. They mounted a gun on a truck to chase them, but the ground was so rough that the gunner couldn't aim, and the emus simply outran it. After about a week, with very little to show for it, the soldiers were withdrawn."
+   ],
+   [
+    "Sam",
+    "And that was the end of it?"
+   ],
+   [
+    "Lucy",
+    "Not quite. The farmers kept complaining, so the army went back for a second attempt and did slightly better. But by most accounts it took around ten bullets for every bird. Meredith reportedly said that if he had a division of soldiers as tough as emus, he could face any army in the world."
+   ],
+   [
+    "Sam",
+    "So, in the end, who won?"
+   ],
+   [
+    "Lucy",
+    "Most historians would say the emus. In the long run, the problem was managed with fences and bounties for farmers, not machine guns. Which, in hindsight, is what should have been done from the start."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. What does Lucy say about the origin of the problem?",
+    "options": [
+     "It was a real difficulty for farmers.",
+     "It was invented by the newspapers.",
+     "It was caused by the soldiers.",
+     "It was smaller than people claim."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. How does Sam react to the number of emus?",
+    "options": [
+     "He had imagined far fewer.",
+     "He doesn’t believe it.",
+     "He knew it already.",
+     "He thinks that it is funny."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What does Sam think about the equipment that was sent?",
+    "options": [
+     "It was more than the situation called for.",
+     "It was old and unsafe.",
+     "It should have been sent sooner.",
+     "It was too expensive."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What made the emus so difficult to shoot?",
+    "options": [
+     "the way the flock broke up",
+     "the colour of their feathers",
+     "their fear of water",
+     "the darkness"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. Why did the idea of using a truck fail?",
+    "options": [
+     "The ground was not flat enough.",
+     "The gun was too heavy.",
+     "The birds attacked it.",
+     "There was no petrol."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. What is Lucy’s view of the whole story?",
+    "options": [
+     "A simpler solution was available from the beginning.",
+     "The army should have been given more time.",
+     "The farmers asked for too much.",
+     "Nobody can say what really happened."
+    ],
+    "answer": 0
    }
   ],
   "words": [],
