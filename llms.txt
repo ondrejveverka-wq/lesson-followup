@@ -11,17 +11,17 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 2133 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 2138 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 541 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 859 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 360 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 863 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 361 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 194 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 509 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 514 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 445 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
@@ -38,7 +38,7 @@ Good to know:
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 91 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 20 exercises.
-- [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 21 exercises.
+- [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 22 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 13 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 11 exercises.
 - [Make or do exercises](https://lessonfollowup.com/practice/topic-make-or-do.html): 10 exercises.
@@ -73,7 +73,7 @@ Good to know:
 - [Articles exercises](https://lessonfollowup.com/practice/topic-articles.html): 14 exercises.
 - [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 48 exercises.
 - [Verbs with -ing or to exercises](https://lessonfollowup.com/practice/topic-verbs-with-ing-or-to.html): 14 exercises.
-- [Wishes exercises](https://lessonfollowup.com/practice/topic-wishes.html): 11 exercises.
+- [Wishes exercises](https://lessonfollowup.com/practice/topic-wishes.html): 12 exercises.
 - [C1 Speaking: Linking & Interaction exercises](https://lessonfollowup.com/practice/topic-c1-speaking-linking-interaction.html): 10 exercises.
 - [Picture Practice exercises](https://lessonfollowup.com/practice/topic-picture-practice.html): 11 exercises.
 - [Present perfect continuous exercises](https://lessonfollowup.com/practice/topic-present-perfect-continuous.html): 11 exercises.
@@ -94,7 +94,7 @@ Good to know:
 - [There is, there are exercises](https://lessonfollowup.com/practice/topic-there-is-there-are.html): 10 exercises.
 - [Have and have got exercises](https://lessonfollowup.com/practice/topic-have-and-have-got.html): 10 exercises.
 - [Have something done exercises](https://lessonfollowup.com/practice/topic-have-something-done.html): 11 exercises.
-- [Used to exercises](https://lessonfollowup.com/practice/topic-used-to.html): 12 exercises.
+- [Used to exercises](https://lessonfollowup.com/practice/topic-used-to.html): 13 exercises.
 - [Mixed conditionals exercises](https://lessonfollowup.com/practice/topic-mixed-conditionals.html): 12 exercises.
 - [Clothes exercises](https://lessonfollowup.com/practice/topic-clothes.html): 10 exercises.
 - [Technology and computers exercises](https://lessonfollowup.com/practice/topic-technology-and-computers.html): 4 exercises.
@@ -159,8 +159,8 @@ Good to know:
 - [Be used to, get used to exercises](https://lessonfollowup.com/practice/topic-be-used-to-get-used-to.html): 10 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 10 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 11 exercises.
-- [Must be, might be, can't be exercises](https://lessonfollowup.com/practice/topic-must-be-might-be-can-t-be.html): 11 exercises.
-- [Should, ought to, had better exercises](https://lessonfollowup.com/practice/topic-should-ought-to-had-better.html): 12 exercises.
+- [Must be, might be, can't be exercises](https://lessonfollowup.com/practice/topic-must-be-might-be-can-t-be.html): 12 exercises.
+- [Should, ought to, had better exercises](https://lessonfollowup.com/practice/topic-should-ought-to-had-better.html): 13 exercises.
 - [Would exercises](https://lessonfollowup.com/practice/topic-would.html): 11 exercises.
 - [Unless, as long as, in case exercises](https://lessonfollowup.com/practice/topic-unless-as-long-as-in-case.html): 11 exercises.
 - [Countable and uncountable exercises](https://lessonfollowup.com/practice/topic-countable-and-uncountable.html): 11 exercises.
@@ -1676,6 +1676,10 @@ Good to know:
 - [What does it tell you? Still, yet, already, even](https://lessonfollowup.com/practice/e/tell-still-yet-quiz.html): Multiple choice, Still, yet, already, even. Read what the person says. What do they think?
 - [What does it tell you? Both, either, neither, none](https://lessonfollowup.com/practice/e/tell-both-neither-quiz.html): Multiple choice, Both, either, neither. Read what the person says. How many people or things?
 - [What does it tell you? Like, as, as if](https://lessonfollowup.com/practice/e/tell-like-as-quiz.html): Multiple choice, Like, as, as if. Read what the person says. What do you know now?
+- [What would you say? Present perfect](https://lessonfollowup.com/practice/e/sit-present-perfect-quiz.html): Multiple choice, Present perfect. Read the situation. All three sentences are good English, but only one fits.
+- [What would you say? Used to](https://lessonfollowup.com/practice/e/sit-used-to-quiz.html): Multiple choice, Used to. Read the situation. All three sentences are good English, but only one fits.
+- [What would you say? Must be, might be, can’t be](https://lessonfollowup.com/practice/e/sit-must-be-quiz.html): Multiple choice, Must be, might be, can't be. Read the situation. All three sentences are good English, but only one fits.
+- [What would you say? Should, should have, had better](https://lessonfollowup.com/practice/e/sit-should-quiz.html): Multiple choice, Should, ought to, had better. Read the situation. All three sentences are good English, but only one fits.
 - [Say it better: B1 grammar](https://lessonfollowup.com/practice/e/up-b1-quiz.html): Multiple choice, Upgrade your sentences. The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.
 - [Who called? Who did you call?](https://lessonfollowup.com/practice/e/who-called-quiz.html): Multiple choice, Questions. Choose the right words.
 - [Ask about it](https://lessonfollowup.com/practice/e/ask-about-write.html): Write the sentence, Questions. Read the sentence and ask for more. Start with the word in brackets.
@@ -2115,6 +2119,7 @@ Good to know:
 - [Grandpa’s summers](https://lessonfollowup.com/practice/e/would-habit-quiz.html): Multiple choice, Would. Choose the right words.
 - [What does it tell you? Wishes](https://lessonfollowup.com/practice/e/tell-wishes-quiz.html): Multiple choice, Wishes. Read what the person says. What do you know about them now?
 - [What does it tell you? If, then and now](https://lessonfollowup.com/practice/e/tell-mixed-if-quiz.html): Multiple choice, Mixed conditionals. Read what the person says. What really happened, and how is it now?
+- [What would you say? Wishes](https://lessonfollowup.com/practice/e/sit-wishes-quiz.html): Multiple choice, Wishes. Read the situation. All three sentences are good English, but only one fits.
 - [Say it better: B2 grammar](https://lessonfollowup.com/practice/e/up-b2-quiz.html): Multiple choice, Upgrade your sentences. The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.
 - [Health and the body: choose the word](https://lessonfollowup.com/practice/e/words2-health-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
 - [Health and the body: write the word](https://lessonfollowup.com/practice/e/words2-health-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
