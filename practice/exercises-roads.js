@@ -35655,7 +35655,10 @@ const ADD = {
    {
     "text": "I have to ___ a lot of e-mails every day. (řešit, vypořádat se s)",
     "answer": [
-     "deal with"
+     "deal with",
+     "solve",
+     "handle",
+     "sort out"
     ]
    }
   ]
@@ -36594,6 +36597,1134 @@ const ADD = {
     "text": "Winters by the sea are usually ___. (mírný)",
     "answer": [
      "mild"
+    ]
+   }
+  ]
+ },
+ "words-feelings-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Feelings and character: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Her parents are ___ of her. (hrdý, pyšný)",
+    "options": [
+     "proud",
+     "confident",
+     "honest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I felt ___ when I forgot his name. (v rozpacích)",
+    "options": [
+     "embarrassed",
+     "get on my nerves",
+     "jealous"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We were ___ with the concert. (zklamaný)",
+    "options": [
+     "disappointed",
+     "honest",
+     "confident"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She is ___ when she speaks in front of people. (sebejistý)",
+    "options": [
+     "confident",
+     "proud",
+     "jealous"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My little brother is ___ of my new bike. (žárlivý, závistivý)",
+    "options": [
+     "jealous",
+     "honest",
+     "confident"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Be ___: do you like my haircut? (upřímný, poctivý)",
+    "options": [
+     "honest",
+     "disappointed",
+     "proud"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please ___ and tell me what happened. (uklidnit se)",
+    "options": [
+     "calm down",
+     "cheer up",
+     "look forward to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I ___ your visit. (těšit se na)",
+    "options": [
+     "look forward to",
+     "calm down",
+     "cheer up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "His loud music can really ___. (lézt mi na nervy)",
+    "options": [
+     "get on my nerves",
+     "embarrassed",
+     "honest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Come on, ___! It’s only a game. (rozveselit se)",
+    "options": [
+     "cheer up",
+     "calm down",
+     "look forward to"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-feelings-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Feelings and character: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Her parents are ___ of her. (hrdý, pyšný)",
+    "answer": [
+     "proud"
+    ]
+   },
+   {
+    "text": "We were ___ with the concert. (zklamaný)",
+    "answer": [
+     "disappointed"
+    ]
+   },
+   {
+    "text": "My little brother is ___ of my new bike. (žárlivý, závistivý)",
+    "answer": [
+     "jealous",
+     "envious"
+    ]
+   },
+   {
+    "text": "Please ___ and tell me what happened. (uklidnit se)",
+    "answer": [
+     "calm down"
+    ]
+   },
+   {
+    "text": "His loud music can really ___. (lézt mi na nervy)",
+    "answer": [
+     "get on my nerves"
+    ]
+   },
+   {
+    "text": "Come on, ___! It’s only a game. (rozveselit se)",
+    "answer": [
+     "cheer up"
+    ]
+   }
+  ]
+ },
+ "words-weather-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Weather: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The ___ says it will rain at the weekend. (předpověď počasí)",
+    "options": [
+     "forecast",
+     "thunderstorm",
+     "temperature"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The match was stopped because of a ___. (bouřka)",
+    "options": [
+     "thunderstorm",
+     "temperature",
+     "shade"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Take your gloves, it’s ___ outside. (mrazivý, ledový)",
+    "options": [
+     "freezing",
+     "foggy",
+     "mild"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Drive slowly, it’s ___ this morning. (mlhavý)",
+    "options": [
+     "foggy",
+     "freezing",
+     "mild"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ fell to minus ten last night. (teplota)",
+    "options": [
+     "temperature",
+     "thunderstorm",
+     "shade"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It started to ___ when we left the house. (lít)",
+    "options": [
+     "pour",
+     "melt",
+     "get wet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Let’s sit in the ___, it’s too hot here. (stín)",
+    "options": [
+     "shade",
+     "thunderstorm",
+     "temperature"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We had a ___ winter with almost no snow. (mírný)",
+    "options": [
+     "mild",
+     "freezing",
+     "foggy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The snow will ___ by the afternoon. (tát, roztát)",
+    "options": [
+     "melt",
+     "pour",
+     "get wet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Take an umbrella, or you will ___. (zmoknout)",
+    "options": [
+     "get wet",
+     "melt",
+     "pour"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-weather-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Weather: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The ___ says it will rain at the weekend. (předpověď počasí)",
+    "answer": [
+     "forecast"
+    ]
+   },
+   {
+    "text": "Take your gloves, it’s ___ outside. (mrazivý, ledový)",
+    "answer": [
+     "freezing",
+     "freezing cold",
+     "frosty",
+     "icy"
+    ]
+   },
+   {
+    "text": "The ___ fell to minus ten last night. (teplota)",
+    "answer": [
+     "temperature"
+    ]
+   },
+   {
+    "text": "Let’s sit in the ___, it’s too hot here. (stín)",
+    "answer": [
+     "shade"
+    ]
+   },
+   {
+    "text": "The snow will ___ by the afternoon. (tát, roztát)",
+    "answer": [
+     "melt"
+    ]
+   },
+   {
+    "text": "Take an umbrella, or you will ___. (zmoknout)",
+    "answer": [
+     "get wet",
+     "get soaked"
+    ]
+   }
+  ]
+ },
+ "words-tech-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Technology: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "I have to ___ my phone before the trip. (nabít)",
+    "options": [
+     "charge",
+     "update",
+     "switch off"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Never tell anybody your ___. (heslo)",
+    "options": [
+     "password",
+     "device",
+     "screen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can ___ the tickets to your phone. (stáhnout)",
+    "options": [
+     "download",
+     "switch off",
+     "update"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ of my laptop is broken. (obrazovka)",
+    "options": [
+     "screen",
+     "device",
+     "password"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can use the app on any ___. (zařízení)",
+    "options": [
+     "device",
+     "password",
+     "battery"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please ___ your phones during the film. (vypnout)",
+    "options": [
+     "switch off",
+     "delete",
+     "download"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ll ___ the address online. (hledat, vyhledávat)",
+    "options": [
+     "search for",
+     "update",
+     "switch off"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You should ___ the app once a month. (aktualizovat)",
+    "options": [
+     "update",
+     "charge",
+     "delete"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t ___ the photos from our holiday! (smazat)",
+    "options": [
+     "delete",
+     "switch off",
+     "update"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My ___ is dead, can I use your phone? (baterie)",
+    "options": [
+     "battery",
+     "device",
+     "password"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-tech-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Technology: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "I have to ___ my phone before the trip. (nabít)",
+    "answer": [
+     "charge"
+    ]
+   },
+   {
+    "text": "You can ___ the tickets to your phone. (stáhnout)",
+    "answer": [
+     "download"
+    ]
+   },
+   {
+    "text": "You can use the app on any ___. (zařízení)",
+    "answer": [
+     "device"
+    ]
+   },
+   {
+    "text": "I’ll ___ the address online. (hledat, vyhledávat)",
+    "answer": [
+     "search for",
+     "look up",
+     "find",
+     "look for"
+    ]
+   },
+   {
+    "text": "Don’t ___ the photos from our holiday! (smazat)",
+    "answer": [
+     "delete",
+     "erase"
+    ]
+   },
+   {
+    "text": "My ___ is dead, can I use your phone? (baterie)",
+    "answer": [
+     "battery"
+    ]
+   }
+  ]
+ },
+ "words-town-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "In the town: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Turn left at the ___. (křižovatka)",
+    "options": [
+     "crossroads",
+     "town hall",
+     "traffic jam"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The driver stopped to let a ___ cross. (chodec)",
+    "options": [
+     "pedestrian",
+     "entrance",
+     "pavement"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please walk on the ___, not on the road. (chodník)",
+    "options": [
+     "pavement",
+     "nearby",
+     "town hall"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ is the oldest building in the square. (radnice)",
+    "options": [
+     "town hall",
+     "public transport",
+     "crossroads"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The square is ___ with tourists in summer. (přeplněný)",
+    "options": [
+     "crowded",
+     "traffic jam",
+     "pedestrian"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s easy to ___ in the old streets. (ztratit se, zabloudit)",
+    "options": [
+     "get lost",
+     "entrance",
+     "pavement"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I use ___ because parking is expensive. (veřejná doprava)",
+    "options": [
+     "public transport",
+     "nearby",
+     "town hall"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We were stuck in a ___ for an hour. (dopravní zácpa)",
+    "options": [
+     "traffic jam",
+     "crossroads",
+     "entrance"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Let’s meet at the main ___ of the zoo. (vchod)",
+    "options": [
+     "entrance",
+     "pedestrian",
+     "nearby"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is there a cash machine ___? (poblízku)",
+    "options": [
+     "nearby",
+     "pavement",
+     "public transport"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-town-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "In the town: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Turn left at the ___. (křižovatka)",
+    "answer": [
+     "crossroads",
+     "crossroad",
+     "intersection",
+     "junction"
+    ]
+   },
+   {
+    "text": "Please walk on the ___, not on the road. (chodník)",
+    "answer": [
+     "pavement",
+     "sidewalk"
+    ]
+   },
+   {
+    "text": "The square is ___ with tourists in summer. (přeplněný)",
+    "answer": [
+     "crowded",
+     "packed"
+    ]
+   },
+   {
+    "text": "I use ___ because parking is expensive. (veřejná doprava)",
+    "answer": [
+     "public transport",
+     "public transportation"
+    ]
+   },
+   {
+    "text": "Let’s meet at the main ___ of the zoo. (vchod)",
+    "answer": [
+     "entrance",
+     "gate"
+    ]
+   },
+   {
+    "text": "Is there a cash machine ___? (poblízku)",
+    "answer": [
+     "nearby",
+     "close by",
+     "near here",
+     "around here"
+    ]
+   }
+  ]
+ },
+ "words-culture-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Culture and media: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "The ___ clapped for ten minutes. (publikum, diváci)",
+    "options": [
+     "audience",
+     "novel",
+     "exhibition"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We saw the ___ of old cars in the museum. (výstava)",
+    "options": [
+     "exhibition",
+     "plot",
+     "character"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The evening ___ starts at seven. (představení)",
+    "options": [
+     "performance",
+     "review",
+     "the news"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She is writing her first ___. (román)",
+    "options": [
+     "novel",
+     "queue",
+     "audience"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The film has great actors, but the ___ is boring. (děj)",
+    "options": [
+     "plot",
+     "exhibition",
+     "review"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I read a good ___ of that restaurant. (recenze)",
+    "options": [
+     "review",
+     "character",
+     "performance"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There was a long ___ for the tickets. (fronta)",
+    "options": [
+     "queue",
+     "the news",
+     "novel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The festival will ___ in July. (konat se)",
+    "options": [
+     "take place",
+     "audience",
+     "plot"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My favourite ___ dies at the end. (postava)",
+    "options": [
+     "character",
+     "exhibition",
+     "review"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My grandpa watches ___ every evening. (zprávy)",
+    "options": [
+     "the news",
+     "performance",
+     "queue"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-culture-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Culture and media: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "The ___ clapped for ten minutes. (publikum, diváci)",
+    "answer": [
+     "audience"
+    ]
+   },
+   {
+    "text": "The evening ___ starts at seven. (představení)",
+    "answer": [
+     "performance",
+     "show"
+    ]
+   },
+   {
+    "text": "The film has great actors, but the ___ is boring. (děj)",
+    "answer": [
+     "plot",
+     "story",
+     "storyline"
+    ]
+   },
+   {
+    "text": "There was a long ___ for the tickets. (fronta)",
+    "answer": [
+     "queue",
+     "line"
+    ]
+   },
+   {
+    "text": "My favourite ___ dies at the end. (postava)",
+    "answer": [
+     "character"
+    ]
+   },
+   {
+    "text": "My grandpa watches ___ every evening. (zprávy)",
+    "answer": [
+     "the news",
+     "news"
+    ]
+   }
+  ]
+ },
+ "words-clothes-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Clothes and looks: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Can I ___ these jeans? (vyzkoušet si)",
+    "options": [
+     "try on",
+     "fit",
+     "take off"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "These shoes don’t ___ me, they’re too small. (padnout)",
+    "options": [
+     "fit",
+     "put on",
+     "suit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Dark colours ___ you. (slušet)",
+    "options": [
+     "suit",
+     "take off",
+     "fit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The jacket is too ___ for me. (těsný)",
+    "options": [
+     "tight",
+     "comfortable",
+     "sleeve"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You should ___ a coat, it’s cold outside. (obléct si, obout si)",
+    "options": [
+     "put on",
+     "fit",
+     "take off"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You have to ___ your shoes at the door. (sundat si)",
+    "options": [
+     "take off",
+     "suit",
+     "try on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is a hole in the left ___ of my jumper. (rukáv)",
+    "options": [
+     "sleeve",
+     "pattern",
+     "second-hand"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I buy a lot of ___ clothes. (z druhé ruky)",
+    "options": [
+     "second-hand",
+     "sleeve",
+     "pattern"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Wear ___ shoes, we’ll walk a lot. (pohodlný)",
+    "options": [
+     "comfortable",
+     "tight",
+     "fit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I like the ___ on your dress. (vzor)",
+    "options": [
+     "pattern",
+     "sleeve",
+     "second-hand"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-clothes-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Clothes and looks: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Can I ___ these jeans? (vyzkoušet si)",
+    "answer": [
+     "try on"
+    ]
+   },
+   {
+    "text": "Dark colours ___ you. (slušet)",
+    "answer": [
+     "suit"
+    ]
+   },
+   {
+    "text": "You should ___ a coat, it’s cold outside. (obléct si, obout si)",
+    "answer": [
+     "put on"
+    ]
+   },
+   {
+    "text": "There is a hole in the left ___ of my jumper. (rukáv)",
+    "answer": [
+     "sleeve"
+    ]
+   },
+   {
+    "text": "Wear ___ shoes, we’ll walk a lot. (pohodlný)",
+    "answer": [
+     "comfortable"
+    ]
+   },
+   {
+    "text": "I like the ___ on your dress. (vzor)",
+    "answer": [
+     "pattern"
+    ]
+   }
+  ]
+ },
+ "words-plans-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Plans and problems: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Can we ___ a meeting for Friday? (domluvit, zařídit)",
+    "options": [
+     "arrange",
+     "change your mind",
+     "suggest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They had to ___ the trip because of the rain. (zrušit)",
+    "options": [
+     "cancel",
+     "be on time",
+     "put off"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t ___ your homework until Sunday. (odložit)",
+    "options": [
+     "put off",
+     "find out",
+     "change your mind"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can ___ until tomorrow. (rozmyslet si to)",
+    "options": [
+     "change your mind",
+     "deal with",
+     "arrange"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please ___, the coach won’t wait. (přijít včas)",
+    "options": [
+     "be on time",
+     "suggest",
+     "cancel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’ll ___ when the train leaves. (zjistit)",
+    "options": [
+     "find out",
+     "put off",
+     "deal with"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My boss has to ___ a lot of problems. (řešit, poradit si s)",
+    "options": [
+     "deal with",
+     "change your mind",
+     "suggest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What time do you ___? (navrhnout)",
+    "options": [
+     "suggest",
+     "arrange",
+     "be on time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The cinema was full, so we went bowling ___. (místo toho)",
+    "options": [
+     "instead",
+     "in the end",
+     "cancel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We waited an hour, and ___ we walked home. (nakonec)",
+    "options": [
+     "in the end",
+     "instead",
+     "put off"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-plans-gap": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Plans and problems: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Can we ___ a meeting for Friday? (domluvit, zařídit)",
+    "answer": [
+     "arrange",
+     "organise",
+     "organize",
+     "set up",
+     "plan"
+    ]
+   },
+   {
+    "text": "Don’t ___ your homework until Sunday. (odložit)",
+    "answer": [
+     "put off",
+     "postpone",
+     "delay",
+     "leave"
+    ]
+   },
+   {
+    "text": "Please ___, the coach won’t wait. (přijít včas)",
+    "answer": [
+     "be on time",
+     "come on time",
+     "arrive on time"
+    ]
+   },
+   {
+    "text": "My boss has to ___ a lot of problems. (řešit, poradit si s)",
+    "answer": [
+     "deal with",
+     "solve",
+     "handle",
+     "sort out"
+    ]
+   },
+   {
+    "text": "The cinema was full, so we went bowling ___. (místo toho)",
+    "answer": [
+     "instead"
+    ]
+   },
+   {
+    "text": "We waited an hour, and ___ we walked home. (nakonec)",
+    "answer": [
+     "in the end"
     ]
    }
   ]
@@ -37545,7 +38676,10 @@ const ADD = {
    {
     "text": "We waited in the ___ wind for an hour. (mrazivý)",
     "answer": [
-     "freezing"
+     "freezing",
+     "freezing cold",
+     "frosty",
+     "icy"
     ]
    }
   ]
@@ -38500,6 +39634,968 @@ const ADD = {
      "fabric",
      "material",
      "cloth"
+    ]
+   }
+  ]
+ },
+ "words2-education-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "School and learning: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "She has a ___ in chemistry. (vysokoškolský titul)",
+    "options": [
+     "degree",
+     "assignment",
+     "compulsory"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He couldn’t pay for the university, but he won a ___. (stipendium)",
+    "options": [
+     "scholarship",
+     "lecture",
+     "graduate"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ on history starts at nine. (přednáška)",
+    "options": [
+     "lecture",
+     "graduate",
+     "by heart"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He wants to ___ university and start a band. (nedokončit)",
+    "options": [
+     "drop out of",
+     "revise",
+     "catch up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Maths is ___, but you can choose your second language. (povinný)",
+    "options": [
+     "compulsory",
+     "assignment",
+     "degree"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I was ill for two weeks, so I have to ___ now. (dohnat)",
+    "options": [
+     "catch up",
+     "revise",
+     "drop out of"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I need to ___ before the exam. (opakovat si učivo)",
+    "options": [
+     "revise",
+     "drop out of",
+     "catch up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We had to learn the poem ___. (nazpaměť)",
+    "options": [
+     "by heart",
+     "lecture",
+     "graduate"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You have to hand in the ___ by Friday. (zadaný úkol)",
+    "options": [
+     "assignment",
+     "degree",
+     "compulsory"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She is a ___ of a technical university. (absolvent)",
+    "options": [
+     "graduate",
+     "lecture",
+     "scholarship"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-education-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "School and learning: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "She has a ___ in chemistry. (vysokoškolský titul)",
+    "answer": [
+     "degree"
+    ]
+   },
+   {
+    "text": "The ___ on history starts at nine. (přednáška)",
+    "answer": [
+     "lecture"
+    ]
+   },
+   {
+    "text": "Maths is ___, but you can choose your second language. (povinný)",
+    "answer": [
+     "compulsory",
+     "obligatory",
+     "mandatory"
+    ]
+   },
+   {
+    "text": "I need to ___ before the exam. (opakovat si učivo)",
+    "answer": [
+     "revise",
+     "study",
+     "review"
+    ]
+   },
+   {
+    "text": "You have to hand in the ___ by Friday. (zadaný úkol)",
+    "answer": [
+     "assignment",
+     "task"
+    ]
+   },
+   {
+    "text": "She is a ___ of a technical university. (absolvent)",
+    "answer": [
+     "graduate"
+    ]
+   }
+  ]
+ },
+ "words2-relationships-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Family and relationships: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Do you ___ your brother? (vycházet)",
+    "options": [
+     "get on with",
+     "bring up",
+     "rely on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They ___ every Christmas and make peace in January. (pohádat se a nemluvit spolu)",
+    "options": [
+     "fall out",
+     "split up",
+     "make up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They had an argument, but they want to ___. (usmířit se)",
+    "options": [
+     "make up",
+     "look up to",
+     "bring up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It isn’t easy to ___ three children alone. (vychovat)",
+    "options": [
+     "bring up",
+     "have in common",
+     "get on with"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Without ___, a friendship can’t last. (důvěra)",
+    "options": [
+     "trust",
+     "sibling",
+     "rely on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Have you got a ___, or are you an only child? (sourozenec)",
+    "options": [
+     "sibling",
+     "trust",
+     "split up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do you two ___? (mít společné)",
+    "options": [
+     "have in common",
+     "look up to",
+     "bring up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can ___ her, she never forgets. (spolehnout se na)",
+    "options": [
+     "rely on",
+     "get on with",
+     "split up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I was surprised to hear that they want to ___. (rozejít se)",
+    "options": [
+     "split up",
+     "fall out",
+     "look up to"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Children need somebody to ___. (vzhlížet k)",
+    "options": [
+     "look up to",
+     "make up",
+     "have in common"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-relationships-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Family and relationships: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Do you ___ your brother? (vycházet)",
+    "answer": [
+     "get on with",
+     "get along with"
+    ]
+   },
+   {
+    "text": "They had an argument, but they want to ___. (usmířit se)",
+    "answer": [
+     "make up",
+     "make peace"
+    ]
+   },
+   {
+    "text": "Without ___, a friendship can’t last. (důvěra)",
+    "answer": [
+     "trust"
+    ]
+   },
+   {
+    "text": "What do you two ___? (mít společné)",
+    "answer": [
+     "have in common"
+    ]
+   },
+   {
+    "text": "I was surprised to hear that they want to ___. (rozejít se)",
+    "answer": [
+     "split up",
+     "break up",
+     "separate"
+    ]
+   },
+   {
+    "text": "Children need somebody to ___. (vzhlížet k)",
+    "answer": [
+     "look up to"
+    ]
+   }
+  ]
+ },
+ "words2-character-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Character and behaviour: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "He is so ___ that he never changes his mind. (tvrdohlavý)",
+    "options": [
+     "stubborn",
+     "sensitive",
+     "generous"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was ___ of her to pay for everybody. (štědrý)",
+    "options": [
+     "generous",
+     "sensible",
+     "selfish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t be so ___, leave some cake for the others. (sobecký)",
+    "options": [
+     "selfish",
+     "sensitive",
+     "generous"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She is ___, so be careful what you say. (citlivý)",
+    "options": [
+     "sensitive",
+     "reserved",
+     "stubborn"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was ___ to take a taxi at two in the morning. (rozumný)",
+    "options": [
+     "sensible",
+     "generous",
+     "sensitive"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He only speaks French to ___. (vytahovat se)",
+    "options": [
+     "show off",
+     "take after",
+     "behave"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My neighbour is ___, he hardly ever talks. (uzavřený)",
+    "options": [
+     "reserved",
+     "sensitive",
+     "generous"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "That noise is starting to ___. (lézt někomu na nervy)",
+    "options": [
+     "get on my nerves",
+     "stubborn",
+     "sensible"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Both children ___ their mother. (být po)",
+    "options": [
+     "take after",
+     "show off",
+     "behave"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The children promised to ___ well. (chovat se)",
+    "options": [
+     "behave",
+     "take after",
+     "show off"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-character-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Character and behaviour: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "He is so ___ that he never changes his mind. (tvrdohlavý)",
+    "answer": [
+     "stubborn",
+     "obstinate"
+    ]
+   },
+   {
+    "text": "Don’t be so ___, leave some cake for the others. (sobecký)",
+    "answer": [
+     "selfish"
+    ]
+   },
+   {
+    "text": "It was ___ to take a taxi at two in the morning. (rozumný)",
+    "answer": [
+     "sensible"
+    ]
+   },
+   {
+    "text": "My neighbour is ___, he hardly ever talks. (uzavřený)",
+    "answer": [
+     "reserved",
+     "withdrawn",
+     "introverted"
+    ]
+   },
+   {
+    "text": "Both children ___ their mother. (být po)",
+    "answer": [
+     "take after",
+     "be like",
+     "resemble"
+    ]
+   },
+   {
+    "text": "The children promised to ___ well. (chovat se)",
+    "answer": [
+     "behave"
+    ]
+   }
+  ]
+ },
+ "words2-environment-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "The environment: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Air ___ is worst in winter. (znečištění)",
+    "options": [
+     "pollution",
+     "waste",
+     "flood"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The factory doesn’t know what to do with its ___. (odpad)",
+    "options": [
+     "waste",
+     "species",
+     "solar panel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Don’t ___ that bottle, we can use it again. (vyhodit)",
+    "options": [
+     "throw away",
+     "run out of",
+     "protect"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The tiger is an ___ animal. (ohrožený)",
+    "options": [
+     "endangered",
+     "harmful",
+     "solar panel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Scientists have found a new ___ of frog. (druh)",
+    "options": [
+     "species",
+     "waste",
+     "flood"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Smoke is ___ to everybody in the room. (škodlivý)",
+    "options": [
+     "harmful",
+     "endangered",
+     "protect"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We have a ___ on the roof. (solární panel)",
+    "options": [
+     "solar panel",
+     "flood",
+     "waste"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "One day we will ___ oil. (spotřebovat)",
+    "options": [
+     "run out of",
+     "protect",
+     "throw away"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This law should ___ the forest. (chránit)",
+    "options": [
+     "protect",
+     "run out of",
+     "throw away"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "After a week of rain there was a ___. (povodeň)",
+    "options": [
+     "flood",
+     "solar panel",
+     "pollution"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-environment-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "The environment: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Air ___ is worst in winter. (znečištění)",
+    "answer": [
+     "pollution"
+    ]
+   },
+   {
+    "text": "Don’t ___ that bottle, we can use it again. (vyhodit)",
+    "answer": [
+     "throw away",
+     "throw out"
+    ]
+   },
+   {
+    "text": "Scientists have found a new ___ of frog. (druh)",
+    "answer": [
+     "species"
+    ]
+   },
+   {
+    "text": "We have a ___ on the roof. (solární panel)",
+    "answer": [
+     "solar panel"
+    ]
+   },
+   {
+    "text": "This law should ___ the forest. (chránit)",
+    "answer": [
+     "protect"
+    ]
+   },
+   {
+    "text": "After a week of rain there was a ___. (povodeň)",
+    "answer": [
+     "flood"
+    ]
+   }
+  ]
+ },
+ "words2-food-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Food and cooking: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Can you give me the ___ for this soup? (recept)",
+    "options": [
+     "recipe",
+     "ingredient",
+     "flavour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is one ___ missing. (přísada)",
+    "options": [
+     "ingredient",
+     "leftovers",
+     "recipe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is dinner ready? I’m ___. (vyhladovělý)",
+    "options": [
+     "starving",
+     "raw",
+     "vegan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sushi is often made with ___ fish. (syrový)",
+    "options": [
+     "raw",
+     "starving",
+     "vegan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We had yesterday’s ___ for lunch. (zbytky jídla)",
+    "options": [
+     "leftovers",
+     "ingredient",
+     "flavour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Put the milk in the fridge, or it will ___. (zkazit se)",
+    "options": [
+     "go off",
+     "chop",
+     "eat out"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We don’t cook on Fridays, we ___. (jíst v restauraci)",
+    "options": [
+     "eat out",
+     "go off",
+     "chop"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is this cake ___, or are there eggs in it? (veganský)",
+    "options": [
+     "vegan",
+     "starving",
+     "raw"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "First ___ the onion. (nakrájet)",
+    "options": [
+     "chop",
+     "go off",
+     "eat out"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What ___ of ice cream do you want? (příchuť)",
+    "options": [
+     "flavour",
+     "recipe",
+     "leftovers"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-food-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Food and cooking: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Can you give me the ___ for this soup? (recept)",
+    "answer": [
+     "recipe"
+    ]
+   },
+   {
+    "text": "Is dinner ready? I’m ___. (vyhladovělý)",
+    "answer": [
+     "starving",
+     "famished"
+    ]
+   },
+   {
+    "text": "We had yesterday’s ___ for lunch. (zbytky jídla)",
+    "answer": [
+     "leftovers"
+    ]
+   },
+   {
+    "text": "We don’t cook on Fridays, we ___. (jíst v restauraci)",
+    "answer": [
+     "eat out"
+    ]
+   },
+   {
+    "text": "First ___ the onion. (nakrájet)",
+    "answer": [
+     "chop",
+     "cut",
+     "slice",
+     "chop up"
+    ]
+   },
+   {
+    "text": "What ___ of ice cream do you want? (příchuť)",
+    "answer": [
+     "flavour",
+     "flavor"
+    ]
+   }
+  ]
+ },
+ "words2-sport-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Sport and free time: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "My ___ was faster, but I won. (soupeř)",
+    "options": [
+     "opponent",
+     "spectator",
+     "draw"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The match ended in a ___, two all. (remíza)",
+    "options": [
+     "draw",
+     "referee",
+     "opponent"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ showed him a red card. (rozhodčí)",
+    "options": [
+     "referee",
+     "challenge",
+     "spectator"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "One ___ ran onto the pitch. (divák)",
+    "options": [
+     "spectator",
+     "opponent",
+     "referee"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’d like to ___ climbing. (začít s)",
+    "options": [
+     "take up",
+     "keep fit",
+     "beat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She swims every morning to ___. (udržovat se v kondici)",
+    "options": [
+     "keep fit",
+     "take part in",
+     "beat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It won’t be easy to ___ last year’s champion. (porazit)",
+    "options": [
+     "beat",
+     "keep fit",
+     "take part in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "After the race I was ___. (vyčerpaný)",
+    "options": [
+     "exhausted",
+     "opponent",
+     "take up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Everybody can ___ the competition. (zúčastnit se)",
+    "options": [
+     "take part in",
+     "keep fit",
+     "beat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Running a marathon is a real ___. (výzva)",
+    "options": [
+     "challenge",
+     "referee",
+     "opponent"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words2-sport-gap": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Sport and free time: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "My ___ was faster, but I won. (soupeř)",
+    "answer": [
+     "opponent",
+     "rival"
+    ]
+   },
+   {
+    "text": "The ___ showed him a red card. (rozhodčí)",
+    "answer": [
+     "referee"
+    ]
+   },
+   {
+    "text": "I’d like to ___ climbing. (začít s)",
+    "answer": [
+     "take up",
+     "start",
+     "begin"
+    ]
+   },
+   {
+    "text": "It won’t be easy to ___ last year’s champion. (porazit)",
+    "answer": [
+     "beat",
+     "defeat"
+    ]
+   },
+   {
+    "text": "Everybody can ___ the competition. (zúčastnit se)",
+    "answer": [
+     "take part in",
+     "participate in",
+     "enter"
+    ]
+   },
+   {
+    "text": "Running a marathon is a real ___. (výzva)",
+    "answer": [
+     "challenge"
     ]
    }
   ]
@@ -42466,6 +44562,965 @@ const ADD = {
      "The place is almost empty."
     ],
     "answer": 0
+   }
+  ]
+ },
+ "mat-9-bakery": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 9: my first day in a bakery",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "I had never got up so early before I ___ working in a bakery.",
+    "options": [
+     "started",
+     "have started",
+     "start"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My alarm clock rang ___ half past two in the morning.",
+    "options": [
+     "at",
+     "on",
+     "in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was so dark outside ___ I couldn’t find my bike.",
+    "options": [
+     "that",
+     "than",
+     "as"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The baker, Mr Klein, showed me ___ to make bread rolls.",
+    "options": [
+     "how",
+     "what",
+     "that"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He told me ___ the oven, because it was very hot.",
+    "options": [
+     "not to touch",
+     "don’t touch",
+     "not touching"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My first rolls were much ___ than his, and nobody wanted to buy them.",
+    "options": [
+     "uglier",
+     "more ugly as",
+     "ugliest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Mr Klein wasn’t angry. He said he ___ the same mistakes when he was young.",
+    "options": [
+     "had made",
+     "has made",
+     "makes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Then I understood why his rolls ___ by half of the town every morning.",
+    "options": [
+     "were bought",
+     "bought",
+     "were buying"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I was tired, but I was also proud ___ myself.",
+    "options": [
+     "of",
+     "on",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "If I ___ get up at half past two, I would do this job all my life.",
+    "options": [
+     "didn’t have to",
+     "don’t have to",
+     "won’t have to"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "mat-10-concert": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 10: the wrong concert",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Last spring my father and I were looking forward ___ a rock concert in Ostrava.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "We had bought the tickets three months before, and they ___ kept in a drawer all that time.",
+    "answer": [
+     "were"
+    ]
+   },
+   {
+    "text": "When we came to the hall, we were surprised ___ everybody was wearing a suit.",
+    "answer": [
+     "that",
+     "because",
+     "as",
+     "since",
+     "when"
+    ]
+   },
+   {
+    "text": "We had come on the right day, but to the wrong hall: there ___ two concerts in the city that evening.",
+    "answer": [
+     "were"
+    ]
+   },
+   {
+    "text": "The rock band was already playing on the other side of town, so we stayed. I have loved classical music ever ___ that night.",
+    "answer": [
+     "since"
+    ]
+   }
+  ]
+ },
+ "b2x-u1-nightbus": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 1: the night bus",
+  "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "It takes a special kind of person to ___ with working at night.",
+    "options": [
+     "cope",
+     "handle",
+     "face",
+     "stand"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Dana has driven the last bus for six years, and she says she has ___ used to it.",
+    "options": [
+     "got",
+     "come",
+     "made",
+     "turned"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At two in the morning the streets are empty, and there is hardly ___ traffic.",
+    "options": [
+     "any",
+     "some",
+     "no",
+     "none"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Her passengers are nurses, bakers and students who have ___ the last train.",
+    "options": [
+     "missed",
+     "lost",
+     "failed",
+     "escaped"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Most of them are polite, and some even ___ her company all the way to the last stop.",
+    "options": [
+     "keep",
+     "make",
+     "give",
+     "hold"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "People can sleep on the bus as ___ as they tell her where to wake them up.",
+    "options": [
+     "long",
+     "far",
+     "well",
+     "much"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Last winter an old man rode with her every night, and it ___ out that he was simply lonely.",
+    "options": [
+     "turned",
+     "went",
+     "found",
+     "made"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Now he has tea with the drivers every Friday, and Dana is quietly ___ of that.",
+    "options": [
+     "proud",
+     "glad",
+     "pleased",
+     "satisfied"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b2x-u1-boards": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 1: a town without adverts",
+  "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "Two years ago our town decided to get ___ of its advertising boards.",
+    "options": [
+     "rid",
+     "out",
+     "away",
+     "off"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At first, most shop owners were strongly ___ to the idea.",
+    "options": [
+     "opposed",
+     "against",
+     "disagreed",
+     "refused"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They were afraid that customers would not be ___ of what the shops were selling.",
+    "options": [
+     "aware",
+     "known",
+     "familiar",
+     "noticed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The mayor, however, had no ___ of giving up.",
+    "options": [
+     "intention",
+     "purpose",
+     "meaning",
+     "decision"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Behind some of the boards, workers came ___ old wall paintings that everybody had forgotten.",
+    "options": [
+     "across",
+     "over",
+     "along",
+     "through"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "As a ___, more tourists began to visit the centre.",
+    "options": [
+     "result",
+     "reason",
+     "cause",
+     "effect"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "None of the shops had to close, and a few of them have even ___ a profit.",
+    "options": [
+     "made",
+     "done",
+     "won",
+     "put"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Several other towns have shown an ___ in doing the same.",
+    "options": [
+     "interest",
+     "attention",
+     "attraction",
+     "enthusiasm"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b2x-u2-piano": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 2: the piano at forty",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "As a child I wanted to play the piano, but there was never ___ money to buy one.",
+    "answer": [
+     "enough",
+     "any",
+     "much",
+     "the"
+    ]
+   },
+   {
+    "text": "When I was forty, I finally decided to ___ it up.",
+    "answer": [
+     "take"
+    ]
+   },
+   {
+    "text": "My teacher, ___ was half my age, didn’t laugh at me.",
+    "answer": [
+     "who"
+    ]
+   },
+   {
+    "text": "She asked me to play as ___ nobody was listening.",
+    "answer": [
+     "if",
+     "though"
+    ]
+   },
+   {
+    "text": "In ___ of my slow fingers, I could play one song after a month.",
+    "answer": [
+     "spite"
+    ]
+   },
+   {
+    "text": "It was ___ a simple song that my son learned it in ten minutes, but I didn’t care.",
+    "answer": [
+     "such"
+    ]
+   },
+   {
+    "text": "I have ___ playing for two years now.",
+    "answer": [
+     "been"
+    ]
+   },
+   {
+    "text": "I still make mistakes, but I look forward ___ every lesson.",
+    "answer": [
+     "to"
+    ]
+   }
+  ]
+ },
+ "b2x-u2-map": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 2: the village on the map",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "If you look closely at an old map, you may find a street ___ doesn’t exist.",
+    "answer": [
+     "that",
+     "which"
+    ]
+   },
+   {
+    "text": "It isn’t always a mistake. It may have ___ put there on purpose.",
+    "answer": [
+     "been"
+    ]
+   },
+   {
+    "text": "Making a good map used ___ take many years.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "The companies were afraid ___ other people copying their work.",
+    "answer": [
+     "of"
+    ]
+   },
+   {
+    "text": "So they added a small invented street, or ___ a whole village.",
+    "answer": [
+     "even"
+    ]
+   },
+   {
+    "text": "If the same street appeared on another map, they knew that somebody ___ copied it.",
+    "answer": [
+     "had"
+    ]
+   },
+   {
+    "text": "The best-known example is Agloe, in the United States. ___ it wasn’t real, somebody built a shop there and took the name from the map.",
+    "answer": [
+     "although",
+     "though",
+     "while"
+    ]
+   },
+   {
+    "text": "So a place that somebody had made ___ became real for a few years.",
+    "answer": [
+     "up"
+    ]
+   }
+  ]
+ },
+ "b2x-u3-zoo": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 3: working in a zoo",
+  "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Visitors often think that working in a zoo must be the most ___ job in the world. (ENJOY)",
+    "answer": [
+     "enjoyable"
+    ]
+   },
+   {
+    "text": "In ___, the keepers spend half of the day cleaning. (REAL)",
+    "answer": [
+     "reality"
+    ]
+   },
+   {
+    "text": "Even a calm animal can be ___, so nobody works alone. (PREDICT)",
+    "answer": [
+     "unpredictable"
+    ]
+   },
+   {
+    "text": "Good ___ between the keepers is more important than strength. (COMMUNICATE)",
+    "answer": [
+     "communication"
+    ]
+   },
+   {
+    "text": "They also need some ___ of how each animal lives in nature. (KNOW)",
+    "answer": [
+     "knowledge"
+    ]
+   },
+   {
+    "text": "Meals have to be planned ___, because some animals eat six times a day. (CARE)",
+    "answer": [
+     "carefully"
+    ]
+   },
+   {
+    "text": "The pay is low and the working hours are ___, but hardly anybody leaves. (REGULAR)",
+    "answer": [
+     "irregular"
+    ]
+   },
+   {
+    "text": "An elephant never forgets, and for most keepers that ___ is worth more than money. (FRIEND)",
+    "answer": [
+     "friendship"
+    ]
+   }
+  ]
+ },
+ "b2x-u3-notes": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 3: a useful mistake",
+  "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Some of the most popular ___ were made by accident. (INVENT)",
+    "answer": [
+     "inventions"
+    ]
+   },
+   {
+    "text": "In 1968 an American ___ was trying to make a very strong glue. (SCIENCE)",
+    "answer": [
+     "scientist"
+    ]
+   },
+   {
+    "text": "The result was a ___, because the new glue was very weak. (DISAPPOINT)",
+    "answer": [
+     "disappointment"
+    ]
+   },
+   {
+    "text": "For years most of his colleagues thought that it was ___. (USE)",
+    "answer": [
+     "useless"
+    ]
+   },
+   {
+    "text": "Then one of them came up with an ___ idea. (EXPECT)",
+    "answer": [
+     "unexpected"
+    ]
+   },
+   {
+    "text": "He needed bookmarks that stayed in place but didn’t ___ the paper. (WEAK)",
+    "answer": [
+     "weaken"
+    ]
+   },
+   {
+    "text": "The small yellow notes went on sale in 1980 and quickly became a ___ in offices. (NECESSARY)",
+    "answer": [
+     "necessity"
+    ]
+   },
+   {
+    "text": "The story shows the ___ of looking at a mistake twice. (IMPORTANT)",
+    "answer": [
+     "importance"
+    ]
+   }
+  ]
+ },
+ "b2x-u4-transform-4": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 4: key words (4)",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "It’s a pity that I can’t speak Spanish. (COULD) → I wish ___ Spanish.",
+    "answer": [
+     "I could speak",
+     "that I could speak"
+    ]
+   },
+   {
+    "text": "They started building the bridge two years ago. (BEEN) → They ___ the bridge for two years.",
+    "answer": [
+     "have been building",
+     "’ve been building",
+     "'ve been building"
+    ]
+   },
+   {
+    "text": "“You broke my phone,” Petra said to me. (ACCUSED) → Petra ___ her phone.",
+    "answer": [
+     "accused me of breaking",
+     "accused me of having broken"
+    ]
+   },
+   {
+    "text": "This is the best soup I’ve ever eaten. (NEVER) → I ___ better soup than this.",
+    "answer": [
+     "have never eaten",
+     "’ve never eaten",
+     "'ve never eaten",
+     "have never had",
+     "’ve never had",
+     "'ve never had",
+     "have never tasted",
+     "’ve never tasted",
+     "'ve never tasted",
+     "have never eaten a",
+     "’ve never eaten a",
+     "'ve never eaten a",
+     "have never had a",
+     "’ve never had a",
+     "'ve never had a"
+    ]
+   },
+   {
+    "text": "I’m sure that Eva didn’t take your keys. (HAVE) → Eva ___ your keys.",
+    "answer": [
+     "can’t have taken",
+     "can't have taken",
+     "cannot have taken",
+     "couldn’t have taken",
+     "couldn't have taken",
+     "could not have taken",
+     "can not have taken"
+    ]
+   },
+   {
+    "text": "We had no milk left, so I drank black coffee. (RUN) → We ___ milk, so I drank black coffee.",
+    "answer": [
+     "had run out of",
+     "’d run out of",
+     "'d run out of",
+     "ran out of"
+    ]
+   }
+  ]
+ },
+ "b2x-u4-transform-5": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 4: key words (5)",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "Because of the storm, they closed the airport. (DUE) → The airport was closed ___ storm.",
+    "answer": [
+     "due to the",
+     "due to a"
+    ]
+   },
+   {
+    "text": "The dentist is going to check my teeth tomorrow. (HAVING) → I ___ tomorrow.",
+    "answer": [
+     "am having my teeth checked",
+     "’m having my teeth checked",
+     "'m having my teeth checked"
+    ]
+   },
+   {
+    "text": "It isn’t worth repairing this printer. (POINT) → There is ___ this printer.",
+    "answer": [
+     "no point in repairing",
+     "no point repairing",
+     "not any point in repairing",
+     "not much point in repairing",
+     "little point in repairing"
+    ]
+   },
+   {
+    "text": "This coat is too expensive for me. (AFFORD) → I ___ this coat.",
+    "answer": [
+     "can’t afford",
+     "can't afford",
+     "cannot afford",
+     "can’t afford to buy",
+     "can't afford to buy",
+     "cannot afford to buy",
+     "can not afford",
+     "can not afford to buy"
+    ]
+   },
+   {
+    "text": "I only found out because Marie told me. (HAVE) → If Marie hadn’t told me, I ___ out.",
+    "answer": [
+     "wouldn’t have found",
+     "wouldn't have found",
+     "would not have found",
+     "would never have found",
+     "’d never have found",
+     "'d never have found"
+    ]
+   },
+   {
+    "text": "People believe that the thief is still in the city. (BELIEVED) → The thief ___ still in the city.",
+    "answer": [
+     "is believed to be"
+    ]
+   }
+  ]
+ },
+ "b2x-u2-seeds": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 2: seeds in the ice",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "On an island in the Arctic, not ___ from the North Pole, there is a store with more than a million bags of seeds.",
+    "answer": [
+     "far"
+    ]
+   },
+   {
+    "text": "It was built inside a mountain so ___ the seeds stay cold even without electricity.",
+    "answer": [
+     "that"
+    ]
+   },
+   {
+    "text": "The seeds come from almost ___ country in the world.",
+    "answer": [
+     "every",
+     "each"
+    ]
+   },
+   {
+    "text": "If a plant disappears because of a war ___ a flood, farmers can start again.",
+    "answer": [
+     "or"
+    ]
+   },
+   {
+    "text": "Nobody expected that the store ___ be needed so soon.",
+    "answer": [
+     "would",
+     "might"
+    ]
+   },
+   {
+    "text": "Yet in 2015 scientists had to take some of the seeds ___, because a seed bank in Syria could no longer be used.",
+    "answer": [
+     "out",
+     "back",
+     "away"
+    ]
+   },
+   {
+    "text": "They planted them in other countries, and two years ___ they sent new seeds back to the island.",
+    "answer": [
+     "later"
+    ]
+   },
+   {
+    "text": "Visitors can’t go inside, ___ is a pity, because everybody would like to see it.",
+    "answer": [
+     "which"
+    ]
+   }
+  ]
+ },
+ "b2x-u4-transform-6": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 4: key words (6)",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "I didn’t know the way, but I didn’t ask anybody. (ALTHOUGH) → I didn’t ask anybody ___ the way.",
+    "answer": [
+     "although I didn’t know",
+     "although I didn't know",
+     "although I did not know"
+    ]
+   },
+   {
+    "text": "I can’t wait to see you again. (LOOKING) → I ___ you again.",
+    "answer": [
+     "am looking forward to seeing",
+     "’m looking forward to seeing",
+     "'m looking forward to seeing"
+    ]
+   },
+   {
+    "text": "It was careless of him to leave the window open. (OUGHT) → He ___ the window open.",
+    "answer": [
+     "ought not to have left",
+     "oughtn’t to have left",
+     "oughtn't to have left"
+    ]
+   },
+   {
+    "text": "If you practise more, you play better. (MORE) → The ___ better you play.",
+    "answer": [
+     "more you practise, the",
+     "more you practise the",
+     "more you practice, the",
+     "more you practice the"
+    ]
+   },
+   {
+    "text": "You should see the old castle, it’s a good idea. (WORTH) → The old castle ___.",
+    "answer": [
+     "is worth seeing",
+     "is worth a visit",
+     "is worth visiting",
+     "is really worth seeing",
+     "is well worth seeing"
+    ]
+   },
+   {
+    "text": "My room is 10 square metres and yours is 20. (TWICE) → Your room is ___ mine.",
+    "answer": [
+     "twice as big as",
+     "twice as large as",
+     "twice the size of"
+    ]
+   }
+  ]
+ },
+ "b2x-u3-choir": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 3: a choir for people who can’t sing",
+  "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Most choirs want to hear you sing first. This one has only one ___: you must be sure that you can’t. (REQUIRE)",
+    "answer": [
+     "requirement"
+    ]
+   },
+   {
+    "text": "It was started by a music teacher who had met hundreds of adults with the same ___ memory. (PLEASE)",
+    "answer": [
+     "unpleasant"
+    ]
+   },
+   {
+    "text": "Somebody had told them at school to open and close their mouths ___. (SILENT)",
+    "answer": [
+     "silently"
+    ]
+   },
+   {
+    "text": "Nobody learns to speak by keeping quiet, he says, so why should singing be any ___? (DIFFER)",
+    "answer": [
+     "different"
+    ]
+   },
+   {
+    "text": "In the first lesson, everybody has to make the most ___ noise that they can. (HORROR)",
+    "answer": [
+     "horrible",
+     "horrific",
+     "horrifying"
+    ]
+   },
+   {
+    "text": "It gives them a wonderful feeling of ___, and after that they can start to work. (FREE)",
+    "answer": [
+     "freedom"
+    ]
+   },
+   {
+    "text": "Last year they sang in public for the first time, in front of a ___ large audience. (SURPRISE)",
+    "answer": [
+     "surprisingly"
+    ]
+   },
+   {
+    "text": "It wasn’t perfect, but nobody will ever forget the ___ at the end. (APPLAUD)",
+    "answer": [
+     "applause"
+    ]
    }
   ]
  },

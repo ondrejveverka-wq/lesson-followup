@@ -202,3 +202,134 @@ b2x-r7-screens|6|Zuzana had hoped for better marks.|Zuzana doufala v lepší zn�
 b2x-r7-screens|7|Lubomír: “we also finished the arguments”.|Lubomír: hádky teď dotáhli do konce.
 b2x-r7-screens|8|Renata: it was “a kind of flatmate”.|Renata: byla to taková spolubydlící.
 b2x-r7-screens|9|Zuzana always said she had no time for long books, and then she read one.|Zuzana vždycky tvrdila, že na dlouhé knihy nemá čas, a pak jednu přečetla.
+mat-5-town|0|“That way you always know where to go.” She says one bench is enough.|„Vždycky víš, kam jít.“ Jedna lavička podle ní stačí.
+mat-5-town|1|They ask you not to park there from Wednesday evening. The water lorry comes only on Thursday.|Od středy večer se tam nemá parkovat. Cisterna s vodou přijede až ve čtvrtek.
+mat-5-town|2|“Would it be OK if he came too?” He means his cousin.|„Nevadilo by, kdyby přišel taky?“ Mluví o bratranci.
+mat-5-town|3|The visitors vote, and that saved the cinema. The text says it was not cheaper tickets.|Diváci hlasují a to kino zachránilo. Levnější lístky to podle textu nebyly.
+mat-5-town|4|“What surprises me most … It’s how few of them come and ask.” The strange things surprise him less.|Nejvíc ho překvapuje, jak málo lidí se přijde zeptat. Divné věci ho překvapují méně.
+mat-5-school|0|“Something else changed much more: students stopped being late.” The marks got only a little better.|Mnohem víc se změnilo to, že studenti přestali chodit pozdě. Známky se zlepšily jen trochu.
+mat-5-school|1|The coach and two nights in a hostel. From the meals only breakfasts are included.|Autobus a dvě noci v hostelu. Z jídel jsou v ceně jen snídaně.
+mat-5-school|2|“I had written the date wrong.” The father saw it in the notebook.|V sešitě bylo špatně datum a otec si toho všiml.
+mat-5-school|3|She wants somebody “who would just talk to me in Czech”. She already has a teacher.|Chce někoho, kdo by si s ní česky jen povídal. Učitele už má.
+mat-5-school|4|Smaller portions, and everybody could come back for more. Nobody had to eat less, and the poster didn’t help.|Menší porce a možnost přijít si přidat. Nikdo nemusel jíst méně a plakát nepomohl.
+mat-5-travel|0|One passenger couldn’t find his passport at the border. There was no traffic jam.|Jeden cestující nemohl na hranicích najít pas. Zácpa žádná nebyla.
+mat-5-travel|1|His car broke down and the repair took three weeks. He has a licence and doesn’t train for a race.|Auto se mu rozbilo a oprava trvala tři týdny. Řidičák má a na závod netrénuje.
+mat-5-travel|2|The music club was open till four, and the writer “had come to sleep”.|Hudební klub hrál do čtyř a autor se tam přijel vyspat.
+mat-5-travel|3|Carry the packed bag around the flat for ten minutes. Then you know how heavy it is.|Nosit sbalenou tašku deset minut po bytě. Tak poznáš, jak je těžká.
+mat-5-travel|4|She “walked with us for two hours”, up to the cottage. She refused the money.|Šla s nimi dvě hodiny až k chatě. Peníze odmítla.
+mat-6-farm|0|Their son Owen suggested it.|Navrhl to jejich syn Owen.
+mat-6-farm|1|“Today the farm earns more from guests than from milk.”|Dnes farma vydělává víc na hostech než na mléce.
+mat-6-farm|2|The internet works only in the main building.|Internet funguje jen v hlavní budově.
+mat-6-farm|3|“Nobody will wake you up if you prefer to sleep.” Helping at 6:30 is your choice.|Kdo chce spát, toho nikdo nebudí. Pomáhat v 6:30 je dobrovolné.
+mat-6-farm|4|Children under eight must have an adult with them.|Děti do osmi let musí mít s sebou dospělého.
+mat-6-farm|5|Guests can only watch the cows. They can milk the goat.|U krav se hosté můžou jen dívat. Podojit si můžou kozu.
+mat-6-farm|6|“It isn’t included in the price.” You pay extra.|Není to v ceně, platí se zvlášť.
+mat-6-farm|7|Everybody brings something to eat.|Každý přinese něco k jídlu.
+mat-6-farm|8|A quarter less than £640 is £480.|O čtvrtinu méně než 640 je 480 liber.
+mat-6-farm|9|It is open in the week between Christmas and New Year.|Otevřeno je v týdnu mezi Vánocemi a Novým rokem.
+mat-6-ferry|0|It was built to carry fruit.|Postavili ji na převoz ovoce.
+mat-6-ferry|1|It was empty for almost twenty years.|Skoro dvacet let stála prázdná.
+mat-6-ferry|2|“They don’t need to know anything about ships.”|O lodích vědět nic nemusí.
+mat-6-ferry|3|The letter is more important to the teachers than marks.|Dopis je pro učitele důležitější než známky.
+mat-6-ferry|4|When the sea isn’t calm, lessons are moved to the weekend.|Když moře není klidné, vyučování se přesune na víkend.
+mat-6-ferry|5|Everybody has to do everything, and nobody can choose.|Všichni dělají všechno a nikdo si nevybírá.
+mat-6-ferry|6|It was living with the same people all the time.|Bylo to soužití pořád se stejnými lidmi.
+mat-6-ferry|7|Milena and five other girls: six together.|Milena a pět dalších dívek, dohromady šest.
+mat-6-ferry|8|They get their phones for two hours on Sunday.|Telefony dostanou jen v neděli na dvě hodiny.
+mat-6-ferry|9|One in four pays nothing: ten out of forty.|Jeden ze čtyř neplatí nic: deset ze čtyřiceti.
+mat-6-market|0|It takes place every month from April to October.|Koná se každý měsíc od dubna do října.
+mat-6-market|1|There were nine sellers then, and there are about eighty now.|Tehdy bylo devět prodejců, dnes jich je asi osmdesát.
+mat-6-market|2|He was offered the job, but he said no.|Práci mu nabídli, ale odmítl.
+mat-6-market|3|He wrote four times before he got an answer.|Psal čtyřikrát, než dostal odpověď.
+mat-6-market|4|Factory things are allowed if they are second-hand.|Věci z továrny se smějí prodávat, když jsou z druhé ruky.
+mat-6-market|5|Only the first three markets are free for students.|Zdarma jsou pro studenty jen první tři trhy.
+mat-6-market|6|Many sellers don’t take cards, and the cash machine is far.|Mnoho prodejců nebere karty a bankomat je daleko.
+mat-6-market|7|You pay £2 and get it back only when you return the glass.|Zaplatíš 2 libry a vrátí ti je, jen když skleničku přineseš.
+mat-6-market|8|The music stops at ten, and the market closes at midnight.|Hudba končí v deset, trh až o půlnoci.
+mat-6-market|9|Only tram number 6, and only with a market stamp.|Jen tramvaj číslo 6 a jen s razítkem z trhu.
+mat-7-letters|0|Her plan was “to save some money and then study in Prague”.|Chtěla si našetřit a pak studovat v Praze.
+mat-7-letters|1|He waited every day and there was nothing for him. “I hated that moment.”|Každý den čekal a nic pro něj neměla. Tu chvíli nesnášela.
+mat-7-letters|2|“Somebody has made a mistake”: he thought the card was not for him.|„Někdo se spletl“: myslel si, že pohlednice není pro něj.
+mat-7-letters|3|“I liked knowing people by their gates, their dogs and their handwriting.” Her parents only thought she was afraid.|Líbilo se jí, že zná lidi podle branek, psů a písma. Rodiče si jen mysleli, že se bojí.
+mat-7-letters|4|“You write your sevens in the same way on the parcels.” He knew it from the second postcard.|Poznal ji podle sedmiček, které psala i na balíky. Věděl to od druhé pohlednice.
+mat-8-rooms|0|In the centre, for one week or longer, and everything is there.|V centru, na týden i déle a všechno tam je.
+mat-8-rooms|1|A room for two: 9,000 CZK is 4,500 each, five minutes from the university.|Pokoj pro dva: 9 000 Kč je 4 500 na osobu, pět minut od univerzity.
+mat-8-rooms|2|On the ground floor, no stairs, and he can park there.|V přízemí bez schodů a dá se tam parkovat.
+mat-8-rooms|3|The only room where dogs are welcome. It is far from the centre, but she doesn’t mind.|Jediný pokoj, kam smí pes. Je daleko od centra, ale to jí nevadí.
+mat-8-rooms|4|Quiet, dinner included and no visitors in the evening. In F there is music until ten.|Klid, večeře v ceně a večer žádné návštěvy. V F se do deseti hraje.
+mat-8-presents|0|Music in the afternoon, a comfortable chair and a lift.|Hudba odpoledne, pohodlná židle a výtah.
+mat-8-presents|1|The books come to his door for half a year.|Knížky mu půl roku chodí až domů.
+mat-8-presents|2|Photos with a phone, on Sunday afternoon.|Focení mobilem v neděli odpoledne.
+mat-8-presents|3|A class for two, also without meat. The balloon isn’t for people who are afraid of heights.|Kurz pro dva, i bez masa. Balon není pro toho, kdo se bojí výšek.
+mat-8-presents|4|It is sport, any day they like, and a nine-year-old can go with an adult.|Je to sport, v kterýkoli den, a devítiletý smí s dospělým.
+mat-8-volunteers|0|Mornings from 7 to 9, outside, and he is over 15.|Ráno od 7 do 9, venku a už mu je přes 15.
+mat-8-volunteers|1|It is on a Saturday and families with children are welcome.|Je to v sobotu a rodiny s dětmi jsou vítané.
+mat-8-volunteers|2|She can do it from home and she knows how to make websites.|Může to dělat z domova a weby umí.
+mat-8-volunteers|3|He can chat with older people, drive there and choose the day.|Může si povídat se staršími lidmi, dojet tam autem a vybrat si den.
+mat-8-volunteers|4|Small children, on Tuesday at four. For the food bank she is too young.|Malé děti, v úterý ve čtyři. Na potravinovou banku je moc mladá.
+b2x-r5-sounds|0|They had kept the object but not the noise: “we had been looking after the wrong thing”.|Schovali věc, ale ne zvuk: starali se o to nesprávné.
+b2x-r5-sounds|1|It “lets them stop being ashamed of their gate”.|Lidé se pak přestanou za svou branku stydět.
+b2x-r5-sounds|2|“It took most people years to realise it”.|Většině lidí trvalo roky, než si toho všimli.
+b2x-r5-sounds|3|He “slept better” than in all the years before.|Spal líp než za celou dobu, co tam bydlel.
+b2x-r5-sounds|4|The man only said one sentence, and the writer is honest about it.|Muž řekl jedinou větu a autor to poctivě přiznává.
+b2x-r5-sounds|5|The man who talks “on and on about how to hold a microphone” is the writer.|Ten muž, který pořád mluví o mikrofonu, je sám autor.
+b2x-r5-last|0|The “tired cow” shows that the writer is laughing at the situation.|Přirovnání k unavené krávě ukazuje, že si autor dělá legraci.
+b2x-r5-last|1|Not character, he says, but the shoes: they “had cost a hundred and forty euros”.|Nebyla to povaha, ale boty za 140 eur.
+b2x-r5-last|2|She “had been waiting for me”, although she could go home.|Čekala na něj, i když už mohla jít domů.
+b2x-r5-last|3|“It is impossible to think about your knees and about potatoes at the same time.”|Nejde myslet na kolena a na brambory zároveň.
+b2x-r5-last|4|They “carried it back and held it up above the line”. The clock was still running.|Hodiny donesli zpátky a drželi je nad čárou, ale nezastavili je.
+b2x-r5-last|5|“I used to think” and “Now I think” are both about the people at the back.|„I used to think“ a „Now I think“ mluví o lidech na konci závodu.
+b2x-r6-clock|0|“It takes him about twelve minutes” needs a job that he does up there: winding the clock.|„It takes him about twelve minutes“ navazuje na práci nahoře: natahuje hodiny.
+b2x-r6-clock|1|Mr Hora had a broken leg, so he needed somebody. Then “the leg got better”.|Pan Hora měl zlomenou nohu, a tak někoho potřeboval. Pak se noha zahojila.
+b2x-r6-clock|2|“However” turns the plan round, and that is why the mayor put the motor away.|„However“ plán obrací, a proto starosta motor schoval.
+b2x-r6-clock|3|“This” is the clock that is never right. Then we read who complains.|„This“ znamená, že hodiny nejdou přesně. Pak čteme, kdo si stěžuje.
+b2x-r6-clock|4|“The first one” is followed by “the second time”.|Po „the first one“ přichází „the second time“.
+b2x-r6-clock|5|“She” in the next sentence is the girl.|„She“ v další větě je ta dívka.
+b2x-r6-table|0|In “what it will be”, “it” is the meal.|„it“ v další větě je to jídlo.
+b2x-r6-table|1|“This” is the wasted food, and “the next day” follows “one night”.|„This“ je vyhazování jídla a po „one night“ následuje „the next day“.
+b2x-r6-table|2|“People want to choose” is answered by “many of them don’t”.|Na „people want to choose“ odpovídá „many of them don’t“.
+b2x-r6-table|3|“On the other hand” separates an illness from food that you only dislike.|„On the other hand“ odlišuje nemoc od jídla, které ti jen nechutná.
+b2x-r6-table|4|“At first” is followed by “now”, and then come examples of what the table did.|Po „at first“ přichází „now“ a pak příklady.
+b2x-r6-table|5|It is her answer, and “besides” adds one more reason.|To je její odpověď a „besides“ přidává další důvod.
+b2x-r7-teachers|0|Igor: “She taught me for a week.”|Igor: učila ho týden.
+b2x-r7-teachers|1|Barbora thinks of the chair and says thank you to the nurse.|Barbora si vzpomene na tu židli a sestře poděkuje.
+b2x-r7-teachers|2|Kamil “couldn’t stand her” and wanted to prove that she was wrong.|Kamil ji nesnášel a chtěl jí dokázat, že se plete.
+b2x-r7-teachers|3|Sylva: “Nobody would ever give him a prize.” She thanks the record and her parents.|Sylva děkuje nahrávce a rodičům, ne učiteli.
+b2x-r7-teachers|4|Igor found the same problem in a book for beginners.|Igor našel stejný příklad v knížce pro začátečníky.
+b2x-r7-teachers|5|Kamil got a folder with “everything I had written in four years”.|Kamil dostal desky se vším, co za čtyři roky napsal.
+b2x-r7-teachers|6|Sylva’s parents bought the cello and “for two summers we didn’t go on holiday”.|Rodiče Sylvy kvůli violoncellu dva roky nejeli na dovolenou.
+b2x-r7-teachers|7|Barbora: Petr got the chalk and the teacher sat in his chair.|Barbora: Petr dostal křídu a učitel si sedl na jeho místo.
+b2x-r7-teachers|8|Igor teaches maths and has “told the same lie many times”.|Igor učí matematiku a tu samou lež řekl mnohokrát.
+b2x-r7-teachers|9|Barbora “can’t remember a single thing that he explained”.|Barbora si nepamatuje nic z toho, co vysvětloval.
+b2x-r7-nocar|0|Hedvika: “a year and a half later I bought another one”.|Hedvika si po roce a půl koupila další auto.
+b2x-r7-nocar|1|Lukáš “had added up” how much the car cost.|Lukáš si sečetl, kolik auto stojí.
+b2x-r7-nocar|2|Monika is annoyed when people offer her lifts “as if I were ill”.|Moniku štve, že ji lidé chtějí vozit, jako by byla nemocná.
+b2x-r7-nocar|3|Patrik did it for his blog, and today nobody reads it.|Patrik to dělal pro blog, který už nikdo nečte.
+b2x-r7-nocar|4|Hedvika speaks against cars, but she drives to the meetings.|Hedvika mluví proti autům, ale na schůze jezdí autem.
+b2x-r7-nocar|5|Lukáš: “we stay for longer”.|Lukáš: jezdí tam míň, ale zůstanou déle.
+b2x-r7-nocar|6|Patrik: on the tram his son sits on his knee and asks questions.|Patrik: v tramvaji mu syn sedí na klíně a ptá se.
+b2x-r7-nocar|7|Monika: “my best ideas come to me somewhere around the bridge”.|Moniku nejlepší nápady napadají u mostu.
+b2x-r7-nocar|8|Monika was told to buy good shoes: “I did.”|Monice poradili koupit dobré boty, a ona to udělala.
+b2x-r7-nocar|9|Hedvika: the lift “was always out of order”, and she was “in tears twice a week”.|Hedvika: výtah byl pořád rozbitý a ona dvakrát týdně brečela.
+b2x-r7-cooks|0|Ivo had “everything except matches”.|Ivo měl všechno kromě sirek.
+b2x-r7-cooks|1|Renata: the chef told the guests that “it had been his decision”.|Renata: šéfkuchař hostům řekl, že to bylo jeho rozhodnutí.
+b2x-r7-cooks|2|Marek finished a soup with strawberries and toothpaste and asked for more.|Marek snědl polévku s jahodami a zubní pastou a ještě si přidal.
+b2x-r7-cooks|3|Dagmar served potatoes with butter and salt.|Dagmar podávala brambory s máslem a solí.
+b2x-r7-cooks|4|Ivo’s group ate with “a family from Portugal”.|Ivovu partu nakrmila rodina z Portugalska.
+b2x-r7-cooks|5|Marek’s daughter “has made it every year since then”.|Marekova dcera to od té doby vaří každý rok.
+b2x-r7-cooks|6|Renata closes her eyes and then asks, as the chef did.|Renata zavře oči a pak se zeptá, stejně jako tehdy šéfkuchař.
+b2x-r7-cooks|7|Dagmar’s boss “hadn’t had a potato with butter for eleven years”.|Dagmařin šéf neměl brambor s máslem jedenáct let.
+b2x-r7-cooks|8|Ivo had talked about his cooking “all the way there”.|Ivo celou cestu mluvil o tom, jak vaří.
+b2x-r7-cooks|9|Dagmar’s French book is “under one leg of the kitchen table”.|Dagmařina francouzská kniha podpírá nohu stolu.
+b2x-r5-dinosaur|0|He used to get letters himself, and now he has to say “throw them away”.|Jako kluk tam sám psal, a teď musí říct, ať je vyhodí.
+b2x-r5-dinosaur|1|“It was raining, the kettle was slow, and she opened one.”|Pršelo, voda se pomalu vařila, a tak jeden otevřela.
+b2x-r5-dinosaur|2|Filip asked for a letter “from the dinosaur”, and not from a scientist.|Filip chtěl dopis od dinosaura, ne od vědkyně.
+b2x-r5-dinosaur|3|They wrote about “new babies, lost cats and fathers who had moved out”.|Psaly o miminkách, ztracených kočkách a tátech, kteří se odstěhovali.
+b2x-r5-dinosaur|4|“I was seven,” he said, and he still keeps the answer in his wallet.|V sedmi letech dinosaurovi napsal a odpověď má dodnes v peněžence.
+b2x-r5-dinosaur|5|Forty letters a month come for the dinosaur, and only three people ever wrote about her research.|Dinosaurovi chodí čtyřicet dopisů měsíčně, o jejím výzkumu napsali jen tři lidé.
+b2x-r6-dog|0|“They come one by one” needs people in the sentence before.|„They come one by one“ potřebuje v předchozí větě nějaké lidi.
+b2x-r6-dog|1|“The things that she doesn’t do” are in the next sentence: “doesn’t laugh”, “doesn’t correct”.|„The things that she doesn’t do“ vypočítává další věta.
+b2x-r6-dog|2|It describes the children who were afraid, and “however” shows the change.|Popisuje děti, které se bály, a „however“ ukazuje změnu.
+b2x-r6-dog|3|The worry about hair explains why Berta has to have a bath.|Obava z chlupů vysvětluje, proč se Berta musí koupat.
+b2x-r6-dog|4|She is careful because she hasn’t measured it, and then: “What she does know”.|Je opatrná, protože nic neměřila, a pak: „What she does know“.
+b2x-r6-dog|5|“How it ends” is the end of the book about pirates.|„How it ends“ je konec té knihy o pirátech.

@@ -4175,6 +4175,118 @@ words-nature-gap|2|The tiger is an endangered animal.|ohrožený (druh) = endang
 words-nature-gap|3|We crossed the border without a passport check.|hranice = border
 words-nature-gap|4|We should protect old trees.|chránit = protect
 words-nature-gap|5|Winters by the sea are usually mild.|mírný (o počasí) = mild
+words-feelings-quiz|0|Her parents are proud of her.|hrdý, pyšný = proud
+words-feelings-quiz|1|I felt embarrassed when I forgot his name.|v rozpacích = embarrassed
+words-feelings-quiz|2|We were disappointed with the concert.|zklamaný = disappointed
+words-feelings-quiz|3|She is confident when she speaks in front of people.|sebejistý = confident
+words-feelings-quiz|4|My little brother is jealous of my new bike.|žárlivý, závistivý = jealous
+words-feelings-quiz|5|Be honest: do you like my haircut?|upřímný, poctivý = honest
+words-feelings-quiz|6|Please calm down and tell me what happened.|uklidnit se = calm down
+words-feelings-quiz|7|I look forward to your visit.|těšit se na = look forward to
+words-feelings-quiz|8|His loud music can really get on my nerves.|lézt mi na nervy = get on my nerves
+words-feelings-quiz|9|Come on, cheer up! It’s only a game.|rozveselit se = cheer up
+words-feelings-gap|0|Her parents are proud of her.|hrdý, pyšný = proud
+words-feelings-gap|1|We were disappointed with the concert.|zklamaný = disappointed
+words-feelings-gap|2|My little brother is jealous of my new bike.|žárlivý, závistivý = jealous
+words-feelings-gap|3|Please calm down and tell me what happened.|uklidnit se = calm down
+words-feelings-gap|4|His loud music can really get on my nerves.|lézt mi na nervy = get on my nerves
+words-feelings-gap|5|Come on, cheer up! It’s only a game.|rozveselit se = cheer up
+words-weather-quiz|0|The forecast says it will rain at the weekend.|předpověď počasí = forecast
+words-weather-quiz|1|The match was stopped because of a thunderstorm.|bouřka = thunderstorm
+words-weather-quiz|2|Take your gloves, it’s freezing outside.|mrazivý, ledový = freezing
+words-weather-quiz|3|Drive slowly, it’s foggy this morning.|mlhavý = foggy
+words-weather-quiz|4|The temperature fell to minus ten last night.|teplota = temperature
+words-weather-quiz|5|It started to pour when we left the house.|lít (o dešti) = pour
+words-weather-quiz|6|Let’s sit in the shade, it’s too hot here.|stín = shade
+words-weather-quiz|7|We had a mild winter with almost no snow.|mírný = mild
+words-weather-quiz|8|The snow will melt by the afternoon.|tát, roztát = melt
+words-weather-quiz|9|Take an umbrella, or you will get wet.|zmoknout = get wet
+words-weather-gap|0|The forecast says it will rain at the weekend.|předpověď počasí = forecast
+words-weather-gap|1|Take your gloves, it’s freezing outside.|mrazivý, ledový = freezing
+words-weather-gap|2|The temperature fell to minus ten last night.|teplota = temperature
+words-weather-gap|3|Let’s sit in the shade, it’s too hot here.|stín = shade
+words-weather-gap|4|The snow will melt by the afternoon.|tát, roztát = melt
+words-weather-gap|5|Take an umbrella, or you will get wet.|zmoknout = get wet
+words-tech-quiz|0|I have to charge my phone before the trip.|nabít = charge
+words-tech-quiz|1|Never tell anybody your password.|heslo = password
+words-tech-quiz|2|You can download the tickets to your phone.|stáhnout = download
+words-tech-quiz|3|The screen of my laptop is broken.|obrazovka = screen
+words-tech-quiz|4|You can use the app on any device.|zařízení = device
+words-tech-quiz|5|Please switch off your phones during the film.|vypnout = switch off
+words-tech-quiz|6|I’ll search for the address online.|hledat, vyhledávat = search for
+words-tech-quiz|7|You should update the app once a month.|aktualizovat = update
+words-tech-quiz|8|Don’t delete the photos from our holiday!|smazat = delete
+words-tech-quiz|9|My battery is dead, can I use your phone?|baterie = battery
+words-tech-gap|0|I have to charge my phone before the trip.|nabít = charge
+words-tech-gap|1|You can download the tickets to your phone.|stáhnout = download
+words-tech-gap|2|You can use the app on any device.|zařízení = device
+words-tech-gap|3|I’ll search for the address online.|hledat, vyhledávat = search for
+words-tech-gap|4|Don’t delete the photos from our holiday!|smazat = delete
+words-tech-gap|5|My battery is dead, can I use your phone?|baterie = battery
+words-town-quiz|0|Turn left at the crossroads.|křižovatka = crossroads
+words-town-quiz|1|The driver stopped to let a pedestrian cross.|chodec = pedestrian
+words-town-quiz|2|Please walk on the pavement, not on the road.|chodník = pavement
+words-town-quiz|3|The town hall is the oldest building in the square.|radnice = town hall
+words-town-quiz|4|The square is crowded with tourists in summer.|přeplněný = crowded
+words-town-quiz|5|It’s easy to get lost in the old streets.|ztratit se, zabloudit = get lost
+words-town-quiz|6|I use public transport because parking is expensive.|veřejná doprava = public transport
+words-town-quiz|7|We were stuck in a traffic jam for an hour.|dopravní zácpa = traffic jam
+words-town-quiz|8|Let’s meet at the main entrance of the zoo.|vchod = entrance
+words-town-quiz|9|Is there a cash machine nearby?|poblízku = nearby
+words-town-gap|0|Turn left at the crossroads.|křižovatka = crossroads
+words-town-gap|1|Please walk on the pavement, not on the road.|chodník = pavement
+words-town-gap|2|The square is crowded with tourists in summer.|přeplněný = crowded
+words-town-gap|3|I use public transport because parking is expensive.|veřejná doprava = public transport
+words-town-gap|4|Let’s meet at the main entrance of the zoo.|vchod = entrance
+words-town-gap|5|Is there a cash machine nearby?|poblízku = nearby
+words-culture-quiz|0|The audience clapped for ten minutes.|publikum, diváci = audience
+words-culture-quiz|1|We saw the exhibition of old cars in the museum.|výstava = exhibition
+words-culture-quiz|2|The evening performance starts at seven.|představení = performance
+words-culture-quiz|3|She is writing her first novel.|román = novel
+words-culture-quiz|4|The film has great actors, but the plot is boring.|děj = plot
+words-culture-quiz|5|I read a good review of that restaurant.|recenze = review
+words-culture-quiz|6|There was a long queue for the tickets.|fronta = queue
+words-culture-quiz|7|The festival will take place in July.|konat se = take place
+words-culture-quiz|8|My favourite character dies at the end.|postava (v knize, filmu) = character
+words-culture-quiz|9|My grandpa watches the news every evening.|zprávy = the news
+words-culture-gap|0|The audience clapped for ten minutes.|publikum, diváci = audience
+words-culture-gap|1|The evening performance starts at seven.|představení = performance
+words-culture-gap|2|The film has great actors, but the plot is boring.|děj = plot
+words-culture-gap|3|There was a long queue for the tickets.|fronta = queue
+words-culture-gap|4|My favourite character dies at the end.|postava (v knize, filmu) = character
+words-culture-gap|5|My grandpa watches the news every evening.|zprávy = the news
+words-clothes-quiz|0|Can I try on these jeans?|vyzkoušet si (oblečení) = try on
+words-clothes-quiz|1|These shoes don’t fit me, they’re too small.|padnout (velikostí) = fit
+words-clothes-quiz|2|Dark colours suit you.|slušet = suit
+words-clothes-quiz|3|The jacket is too tight for me.|těsný = tight
+words-clothes-quiz|4|You should put on a coat, it’s cold outside.|obléct si, obout si = put on
+words-clothes-quiz|5|You have to take off your shoes at the door.|sundat si = take off
+words-clothes-quiz|6|There is a hole in the left sleeve of my jumper.|rukáv = sleeve
+words-clothes-quiz|7|I buy a lot of second-hand clothes.|z druhé ruky = second-hand
+words-clothes-quiz|8|Wear comfortable shoes, we’ll walk a lot.|pohodlný = comfortable
+words-clothes-quiz|9|I like the pattern on your dress.|vzor = pattern
+words-clothes-gap|0|Can I try on these jeans?|vyzkoušet si (oblečení) = try on
+words-clothes-gap|1|Dark colours suit you.|slušet = suit
+words-clothes-gap|2|You should put on a coat, it’s cold outside.|obléct si, obout si = put on
+words-clothes-gap|3|There is a hole in the left sleeve of my jumper.|rukáv = sleeve
+words-clothes-gap|4|Wear comfortable shoes, we’ll walk a lot.|pohodlný = comfortable
+words-clothes-gap|5|I like the pattern on your dress.|vzor = pattern
+words-plans-quiz|0|Can we arrange a meeting for Friday?|domluvit, zařídit = arrange
+words-plans-quiz|1|They had to cancel the trip because of the rain.|zrušit = cancel
+words-plans-quiz|2|Don’t put off your homework until Sunday.|odložit = put off
+words-plans-quiz|3|You can change your mind until tomorrow.|rozmyslet si to (jinak) = change your mind
+words-plans-quiz|4|Please be on time, the coach won’t wait.|přijít včas = be on time
+words-plans-quiz|5|I’ll find out when the train leaves.|zjistit = find out
+words-plans-quiz|6|My boss has to deal with a lot of problems.|řešit, poradit si s = deal with
+words-plans-quiz|7|What time do you suggest?|navrhnout = suggest
+words-plans-quiz|8|The cinema was full, so we went bowling instead.|místo toho = instead
+words-plans-quiz|9|We waited an hour, and in the end we walked home.|nakonec = in the end
+words-plans-gap|0|Can we arrange a meeting for Friday?|domluvit, zařídit = arrange
+words-plans-gap|1|Don’t put off your homework until Sunday.|odložit = put off
+words-plans-gap|2|Please be on time, the coach won’t wait.|přijít včas = be on time
+words-plans-gap|3|My boss has to deal with a lot of problems.|řešit, poradit si s = deal with
+words-plans-gap|4|The cinema was full, so we went bowling instead.|místo toho = instead
+words-plans-gap|5|We waited an hour, and in the end we walked home.|nakonec = in the end
 words2-health-quiz|0|The first symptom was a high temperature.|příznak = symptom
 words2-health-quiz|1|This medicine has one unpleasant side effect.|vedlejší účinek = side effect
 words2-health-quiz|2|The doctor said it was an ear infection.|infekce = infection
@@ -4367,6 +4479,102 @@ words2-clothes-gap|2|You can wear casual clothes on Fridays.|neformální, pohod
 words2-clothes-gap|3|There is a hole in the left sleeve.|rukáv = sleeve
 words2-clothes-gap|4|Wide trousers will be in fashion next year.|být v módě = be in fashion
 words2-clothes-gap|5|The fabric feels like silk.|látka = fabric
+words2-education-quiz|0|She has a degree in chemistry.|vysokoškolský titul = degree
+words2-education-quiz|1|He couldn’t pay for the university, but he won a scholarship.|stipendium = scholarship
+words2-education-quiz|2|The lecture on history starts at nine.|přednáška = lecture
+words2-education-quiz|3|He wants to drop out of university and start a band.|nedokončit (školu) = drop out of
+words2-education-quiz|4|Maths is compulsory, but you can choose your second language.|povinný = compulsory
+words2-education-quiz|5|I was ill for two weeks, so I have to catch up now.|dohnat = catch up
+words2-education-quiz|6|I need to revise before the exam.|opakovat si učivo = revise
+words2-education-quiz|7|We had to learn the poem by heart.|nazpaměť = by heart
+words2-education-quiz|8|You have to hand in the assignment by Friday.|zadaný úkol = assignment
+words2-education-quiz|9|She is a graduate of a technical university.|absolvent = graduate
+words2-education-gap|0|She has a degree in chemistry.|vysokoškolský titul = degree
+words2-education-gap|1|The lecture on history starts at nine.|přednáška = lecture
+words2-education-gap|2|Maths is compulsory, but you can choose your second language.|povinný = compulsory
+words2-education-gap|3|I need to revise before the exam.|opakovat si učivo = revise
+words2-education-gap|4|You have to hand in the assignment by Friday.|zadaný úkol = assignment
+words2-education-gap|5|She is a graduate of a technical university.|absolvent = graduate
+words2-relationships-quiz|0|Do you get on with your brother?|vycházet (s někým) = get on with
+words2-relationships-quiz|1|They fall out every Christmas and make peace in January.|pohádat se a nemluvit spolu = fall out
+words2-relationships-quiz|2|They had an argument, but they want to make up.|usmířit se = make up
+words2-relationships-quiz|3|It isn’t easy to bring up three children alone.|vychovat = bring up
+words2-relationships-quiz|4|Without trust, a friendship can’t last.|důvěra = trust
+words2-relationships-quiz|5|Have you got a sibling, or are you an only child?|sourozenec = sibling
+words2-relationships-quiz|6|What do you two have in common?|mít společné = have in common
+words2-relationships-quiz|7|You can rely on her, she never forgets.|spolehnout se na = rely on
+words2-relationships-quiz|8|I was surprised to hear that they want to split up.|rozejít se = split up
+words2-relationships-quiz|9|Children need somebody to look up to.|vzhlížet k = look up to
+words2-relationships-gap|0|Do you get on with your brother?|vycházet (s někým) = get on with
+words2-relationships-gap|1|They had an argument, but they want to make up.|usmířit se = make up
+words2-relationships-gap|2|Without trust, a friendship can’t last.|důvěra = trust
+words2-relationships-gap|3|What do you two have in common?|mít společné = have in common
+words2-relationships-gap|4|I was surprised to hear that they want to split up.|rozejít se = split up
+words2-relationships-gap|5|Children need somebody to look up to.|vzhlížet k = look up to
+words2-character-quiz|0|He is so stubborn that he never changes his mind.|tvrdohlavý = stubborn
+words2-character-quiz|1|It was generous of her to pay for everybody.|štědrý = generous
+words2-character-quiz|2|Don’t be so selfish, leave some cake for the others.|sobecký = selfish
+words2-character-quiz|3|She is sensitive, so be careful what you say.|citlivý = sensitive
+words2-character-quiz|4|It was sensible to take a taxi at two in the morning.|rozumný = sensible
+words2-character-quiz|5|He only speaks French to show off.|vytahovat se = show off
+words2-character-quiz|6|My neighbour is reserved, he hardly ever talks.|uzavřený = reserved
+words2-character-quiz|7|That noise is starting to get on my nerves.|lézt někomu na nervy = get on somebody’s nerves
+words2-character-quiz|8|Both children take after their mother.|být po (rodičích) = take after
+words2-character-quiz|9|The children promised to behave well.|chovat se = behave
+words2-character-gap|0|He is so stubborn that he never changes his mind.|tvrdohlavý = stubborn
+words2-character-gap|1|Don’t be so selfish, leave some cake for the others.|sobecký = selfish
+words2-character-gap|2|It was sensible to take a taxi at two in the morning.|rozumný = sensible
+words2-character-gap|3|My neighbour is reserved, he hardly ever talks.|uzavřený = reserved
+words2-character-gap|4|Both children take after their mother.|být po (rodičích) = take after
+words2-character-gap|5|The children promised to behave well.|chovat se = behave
+words2-environment-quiz|0|Air pollution is worst in winter.|znečištění = pollution
+words2-environment-quiz|1|The factory doesn’t know what to do with its waste.|odpad = waste
+words2-environment-quiz|2|Don’t throw away that bottle, we can use it again.|vyhodit = throw away
+words2-environment-quiz|3|The tiger is an endangered animal.|ohrožený = endangered
+words2-environment-quiz|4|Scientists have found a new species of frog.|druh = species
+words2-environment-quiz|5|Smoke is harmful to everybody in the room.|škodlivý = harmful
+words2-environment-quiz|6|We have a solar panel on the roof.|solární panel = solar panel
+words2-environment-quiz|7|One day we will run out of oil.|spotřebovat (a už nemít) = run out of
+words2-environment-quiz|8|This law should protect the forest.|chránit = protect
+words2-environment-quiz|9|After a week of rain there was a flood.|povodeň = flood
+words2-environment-gap|0|Air pollution is worst in winter.|znečištění = pollution
+words2-environment-gap|1|Don’t throw away that bottle, we can use it again.|vyhodit = throw away
+words2-environment-gap|2|Scientists have found a new species of frog.|druh = species
+words2-environment-gap|3|We have a solar panel on the roof.|solární panel = solar panel
+words2-environment-gap|4|This law should protect the forest.|chránit = protect
+words2-environment-gap|5|After a week of rain there was a flood.|povodeň = flood
+words2-food-quiz|0|Can you give me the recipe for this soup?|recept = recipe
+words2-food-quiz|1|There is one ingredient missing.|přísada = ingredient
+words2-food-quiz|2|Is dinner ready? I’m starving.|vyhladovělý = starving
+words2-food-quiz|3|Sushi is often made with raw fish.|syrový = raw
+words2-food-quiz|4|We had yesterday’s leftovers for lunch.|zbytky jídla = leftovers
+words2-food-quiz|5|Put the milk in the fridge, or it will go off.|zkazit se = go off
+words2-food-quiz|6|We don’t cook on Fridays, we eat out.|jíst v restauraci = eat out
+words2-food-quiz|7|Is this cake vegan, or are there eggs in it?|veganský = vegan
+words2-food-quiz|8|First chop the onion.|nakrájet = chop
+words2-food-quiz|9|What flavour of ice cream do you want?|příchuť = flavour
+words2-food-gap|0|Can you give me the recipe for this soup?|recept = recipe
+words2-food-gap|1|Is dinner ready? I’m starving.|vyhladovělý = starving
+words2-food-gap|2|We had yesterday’s leftovers for lunch.|zbytky jídla = leftovers
+words2-food-gap|3|We don’t cook on Fridays, we eat out.|jíst v restauraci = eat out
+words2-food-gap|4|First chop the onion.|nakrájet = chop
+words2-food-gap|5|What flavour of ice cream do you want?|příchuť = flavour
+words2-sport-quiz|0|My opponent was faster, but I won.|soupeř = opponent
+words2-sport-quiz|1|The match ended in a draw, two all.|remíza = draw
+words2-sport-quiz|2|The referee showed him a red card.|rozhodčí (ve fotbale) = referee
+words2-sport-quiz|3|One spectator ran onto the pitch.|divák (na stadionu) = spectator
+words2-sport-quiz|4|I’d like to take up climbing.|začít s (koníčkem) = take up
+words2-sport-quiz|5|She swims every morning to keep fit.|udržovat se v kondici = keep fit
+words2-sport-quiz|6|It won’t be easy to beat last year’s champion.|porazit = beat
+words2-sport-quiz|7|After the race I was exhausted.|vyčerpaný = exhausted
+words2-sport-quiz|8|Everybody can take part in the competition.|zúčastnit se = take part in
+words2-sport-quiz|9|Running a marathon is a real challenge.|výzva = challenge
+words2-sport-gap|0|My opponent was faster, but I won.|soupeř = opponent
+words2-sport-gap|1|The referee showed him a red card.|rozhodčí (ve fotbale) = referee
+words2-sport-gap|2|I’d like to take up climbing.|začít s (koníčkem) = take up
+words2-sport-gap|3|It won’t be easy to beat last year’s champion.|porazit = beat
+words2-sport-gap|4|Everybody can take part in the competition.|zúčastnit se = take part in
+words2-sport-gap|5|Running a marathon is a real challenge.|výzva = challenge
 b1x-r1-notices-1|0|The adult has to be “in the water”, so watching is not enough.|Dospělý musí být „in the water“, jen se dívat nestačí.
 b1x-r1-notices-1|1|8.15 is half an hour before 8.45.|8.15 je o půl hodiny dřív než 8.45.
 b1x-r1-notices-1|2|“You can have it on Sunday” is a new offer.|„Můžeš ho mít v neděli“ je nová nabídka.
@@ -4751,6 +4959,103 @@ tell-much-many-quiz|4|“some chicken” = food. “A chicken” is the whole bi
 tell-much-many-quiz|5|“a hair” = one single hair. “Hair” without “a” = all of it on your head.|„a hair“ = jeden vlas. „Hair“ bez „a“ = vlasy.
 tell-much-many-quiz|6|“how much” with a verb asks about the amount, here about time.|„how much“ se slovesem se ptá na množství, tady na čas.
 tell-much-many-quiz|7|“too many” = more than is good. It is a problem.|„too many“ = víc, než je dobré. Je to problém.
+mat-9-bakery|0|The story is in the past, and “before” shows a finished moment: started.|Příběh je v minulosti a jde o jednu uzavřenou chvíli: started.
+mat-9-bakery|1|Clock times go with “at”.|S hodinami se pojí „at“.
+mat-9-bakery|2|“so dark that” = taková tma, že. “Than” goes with comparing.|„so dark that“ = taková tma, že. „Than“ patří k porovnávání.
+mat-9-bakery|3|“show somebody how to do something”.|„show somebody how to do“ = ukázat někomu jak.
+mat-9-bakery|4|“tell somebody not to do something”.|„tell somebody not to do“ = říct někomu, ať něco nedělá.
+mat-9-bakery|5|Two things and “than”: the comparative, uglier.|Dvě věci a „than“: druhý stupeň, uglier.
+mat-9-bakery|6|“He said” is in the past, and his mistakes were even before that: had made.|„He said“ je v minulosti a jeho chyby byly ještě předtím: had made.
+mat-9-bakery|7|The rolls don’t buy anything, people buy them: passive with “by”.|Housky nic nekupují, kupují je lidé: trpný rod s „by“.
+mat-9-bakery|8|“proud of” somebody. Czech „na“ is not “on” here.|„proud of“. České „na“ tu není „on“.
+mat-9-bakery|9|It isn’t true, she has to get up. “If” + past, “would” in the other part.|Není to pravda, vstávat musí. „If“ + minulý čas, v druhé části „would“.
+mat-10-concert|0|“look forward to” something.|„look forward to“ = těšit se na.
+mat-10-concert|1|Somebody kept them in a drawer: “were” + kept.|Někdo je v šuplíku schovával: „were“ + kept.
+mat-10-concert|2|“surprised that” joins the two parts.|„surprised that“ = překvapení, že. Spojuje obě části.
+mat-10-concert|3|“there were” + two concerts, in the past.|„there were“ + dva koncerty, v minulosti.
+mat-10-concert|4|“ever since” = from that time until now.|„ever since“ = od té doby až dodnes.
+b2x-u1-nightbus|0|Only “cope” goes with “with”. The others take the object directly: handle it, face it, stand it.|S „with“ jde jen „cope“, ostatní slovesa mají předmět bez předložky.
+b2x-u1-nightbus|1|“get used to something” = it is no longer strange for you.|„get used to“ = zvyknout si.
+b2x-u1-nightbus|2|“hardly” is already negative, so it goes with “any”.|„hardly“ už je záporné, a tak po něm stojí „any“.
+b2x-u1-nightbus|3|You “miss” a train. You “lose” a thing.|Vlak ti ujede: „miss a train“. „Lose“ je ztratit věc.
+b2x-u1-nightbus|4|“keep somebody company” = stay with them so that they aren’t alone.|„keep somebody company“ = dělat někomu společnost.
+b2x-u1-nightbus|5|“as long as” = only if.|„as long as“ = pokud, jen když.
+b2x-u1-nightbus|6|“it turned out that” = people discovered that.|„it turned out that“ = ukázalo se, že.
+b2x-u1-nightbus|7|Only “proud” goes with “of”. We say glad about, pleased with, satisfied with.|S „of“ jde jen „proud“; pleased a satisfied mají „with“.
+b2x-u1-boards|0|“get rid of something” = throw it away or remove it.|„get rid of“ = zbavit se.
+b2x-u1-boards|1|“be opposed to something”. “Against” takes no “to”.|„be opposed to“ = být proti; po „against“ se „to“ nepíše.
+b2x-u1-boards|2|“be aware of” = know about. “Familiar” takes “with”.|„be aware of“ = vědět o; „familiar“ má „with“.
+b2x-u1-boards|3|“have no intention of doing something” = not plan to do it.|„have no intention of“ = nemít v úmyslu.
+b2x-u1-boards|4|“come across something” = find it by chance.|„come across“ = náhodou narazit na.
+b2x-u1-boards|5|The fixed phrase is “as a result”.|Ustálené spojení je „as a result“ = v důsledku toho.
+b2x-u1-boards|6|“make a profit”, like “make money”.|„make a profit“ = mít zisk, stejně jako „make money“.
+b2x-u1-boards|7|“show an interest in something”. We pay attention “to” something.|„show an interest in“ = projevit zájem o.
+b2x-u2-piano|0|“enough money to buy” = as much as you need.|„enough money to“ = dost peněz na to, aby.
+b2x-u2-piano|1|“take something up” = start a new hobby.|„take something up“ = začít s koníčkem.
+b2x-u2-piano|2|“Who” for a person, between commas, so not “that”.|O člověku „who“; mezi čárkami nemůže být „that“.
+b2x-u2-piano|3|“as if” = in the way you would do it in that situation.|„as if“ = jako by.
+b2x-u2-piano|4|“in spite of” + noun = although.|„in spite of“ + podstatné jméno = navzdory.
+b2x-u2-piano|5|“such a” + adjective + noun + “that”.|„such a“ + přídavné a podstatné jméno + „that“.
+b2x-u2-piano|6|“have been playing for two years”: it started in the past and still goes on.|„have been playing“: začalo to v minulosti a pořád to trvá.
+b2x-u2-piano|7|“look forward to something”.|„look forward to“ = těšit se na.
+b2x-u2-map|0|The street is the subject of “doesn’t exist”, so we need “that” or “which”.|„That“ nebo „which“ je tu podmět, a tak se nedá vynechat.
+b2x-u2-map|1|“may have been put”: a guess about the past, in the passive.|„may have been put“: odhad o minulosti v trpném rodě.
+b2x-u2-map|2|“used to” + verb = true in the past, but not now.|„used to“ + sloveso = dřív to tak bylo.
+b2x-u2-map|3|“afraid of somebody doing something”.|„afraid of“ + někdo + -ing.
+b2x-u2-map|4|“even” shows that the next thing is more surprising.|„even“ = dokonce.
+b2x-u2-map|5|The copying happened before they knew: “had copied”.|Kopírování se stalo dřív: předminulý čas.
+b2x-u2-map|6|“Although” joins two facts that don’t seem to go together.|„Although“ spojuje dvě věci, které k sobě nejdou: i když.
+b2x-u2-map|7|“make something up” = invent it.|„make something up“ = vymyslet si.
+b2x-u3-zoo|0|“the most ___ job”: an adjective, enjoyable.|„the most … job“: přídavné jméno enjoyable.
+b2x-u3-zoo|1|“in reality” = in fact.|„in reality“ = ve skutečnosti.
+b2x-u3-zoo|2|The reason is danger, so the adjective is negative: unpredictable.|Jde o nebezpečí, takže zápor: unpredictable.
+b2x-u3-zoo|3|After “good” and before “is” we need a noun.|Po „good“ a před „is“ patří podstatné jméno.
+b2x-u3-zoo|4|“knowledge of something”, a noun without a plural.|„knowledge of“ = znalost, bez množného čísla.
+b2x-u3-zoo|5|It says how they are planned, so we need an adverb.|Říká, jak se plánuje, proto příslovce.
+b2x-u3-zoo|6|“low … and” shows that it is a bad thing: irregular. The prefix before r is ir-.|Je to nevýhoda, takže zápor; před r se píše ir-.
+b2x-u3-zoo|7|“that ___ is worth”: the noun friendship, not the person.|Podstatné jméno friendship = přátelství, ne osoba.
+b2x-u3-notes|0|“some of the” and “were” need a plural noun.|Po „some of the“ a před „were“ patří množné číslo.
+b2x-u3-notes|1|“an American ___ was trying”: a person, scientist.|Potřebujeme osobu: scientist.
+b2x-u3-notes|2|After “a” comes a noun: disappointment.|Po „a“ patří podstatné jméno disappointment.
+b2x-u3-notes|3|The glue was weak, so the meaning is negative: useless.|Lepidlo bylo slabé, význam je záporný: useless.
+b2x-u3-notes|4|Nobody had thought of it: unexpected.|Nikoho to předtím nenapadlo: unexpected.
+b2x-u3-notes|5|After “didn’t” comes a verb: weaken = make weak.|Po „didn’t“ patří sloveso: weaken = oslabit.
+b2x-u3-notes|6|After “a” we need the noun: necessity.|Po „a“ patří podstatné jméno: necessity.
+b2x-u3-notes|7|“the ___ of”: a noun, importance.|„the … of“: podstatné jméno importance.
+b2x-u4-transform-4|0|A wish about now: “I wish” + could.|Přání o přítomnosti: „I wish“ + could.
+b2x-u4-transform-4|1|It started in the past and still goes on: “have been building for”.|Začalo to v minulosti a trvá to: „have been building for“.
+b2x-u4-transform-4|2|“accuse somebody of doing something”.|„accuse somebody of“ + -ing = obvinit z.
+b2x-u4-transform-4|3|“the best I’ve ever” = “I’ve never … a better one”.|„the best I’ve ever“ = „I’ve never … better“.
+b2x-u4-transform-4|4|“can’t have” + third form = I’m sure it didn’t happen.|„can’t have“ + třetí tvar = určitě se to nestalo.
+b2x-u4-transform-4|5|“run out of something” = have none left.|„run out of“ = dojít (nezbýt).
+b2x-u4-transform-5|0|“due to” + noun = because of.|„due to“ + podstatné jméno = kvůli.
+b2x-u4-transform-5|1|“have something done” = somebody else does it for you.|„have something done“ = nechat si něco udělat.
+b2x-u4-transform-5|2|“there is no point in doing something”.|„there is no point in“ + -ing = nemá smysl.
+b2x-u4-transform-5|3|“can’t afford something” = not have enough money for it.|„can’t afford“ = nemoct si dovolit.
+b2x-u4-transform-5|4|An unreal past: “would(n’t) have” + third form.|Neskutečná minulost: „would(n’t) have“ + třetí tvar.
+b2x-u4-transform-5|5|“he is believed to be” = people believe that he is.|„is believed to be“ = věří se, že je.
+b2x-u2-seeds|0|“not far from” = quite near.|„not far from“ = nedaleko od.
+b2x-u2-seeds|1|“so that” tells us the purpose.|„so that“ = aby, říká účel.
+b2x-u2-seeds|2|“almost every” + one thing.|„almost every“ + jednotné číslo = skoro každý.
+b2x-u2-seeds|3|One of two possible reasons.|Jeden ze dvou možných důvodů: nebo.
+b2x-u2-seeds|4|The future seen from the past: “will” → “would”.|Budoucnost viděná z minulosti: „will“ → „would“.
+b2x-u2-seeds|5|“take something out” of the place where it is kept.|„take out“ = vyndat z místa, kde je věc uložená.
+b2x-u2-seeds|6|“two years later” = two years after that moment.|„two years later“ = o dva roky později.
+b2x-u2-seeds|7|“which” after a comma means the whole idea.|„which“ po čárce = což.
+b2x-u4-transform-6|0|“although” + a whole sentence.|„although“ + celá věta = i když.
+b2x-u4-transform-6|1|“look forward to” + -ing, because “to” is a preposition here.|„look forward to“ + -ing, „to“ je tu předložka.
+b2x-u4-transform-6|2|“ought not to have” + third form = it happened, and it was a mistake.|„ought not to have“ + třetí tvar = neměl, ale udělal to.
+b2x-u4-transform-6|3|“The more …, the better …”: both halves start with “the”.|„The more …, the better …“ = čím víc, tím líp.
+b2x-u4-transform-6|4|“something is worth doing”, always with -ing.|„worth“ + -ing = stojí za to.
+b2x-u4-transform-6|5|“twice as big as” or “twice the size of”.|„twice as big as“ = dvakrát větší než.
+b2x-u3-choir|0|After “one” comes a noun: require + -ment.|Po „one“ podstatné jméno: require + -ment.
+b2x-u3-choir|1|An adjective before “memory”, and the next sentence shows that it is a bad one: un-.|Před „memory“ přídavné jméno a další věta ukazuje, že je špatná: un-.
+b2x-u3-choir|2|How should they do it? An adverb.|Jak to měli dělat? Příslovce.
+b2x-u3-choir|3|After “be any” we need an adjective: differ + -ent.|Po „be any“ přídavné jméno: differ + -ent.
+b2x-u3-choir|4|An adjective after “the most”.|Po „the most“ přídavné jméno.
+b2x-u3-choir|5|After “of” comes a noun: free + -dom.|Po „of“ podstatné jméno: free + -dom.
+b2x-u3-choir|6|An adverb before the adjective “large”.|Před přídavným jménem „large“ příslovce.
+b2x-u3-choir|7|The noun from “applaud” is “applause”.|Podstatné jméno od „applaud“ je „applause“.
 beused-meaning-quiz|0|Am before used: something is normal for me now.|Před used je am: něco je pro mě teď normální.
 beused-meaning-quiz|1|Isn’t used to: it is not normal for her.|Isn’t used to: není to pro ni normální.
 beused-meaning-quiz|2|Getting shows that it is changing step by step.|Getting ukazuje, že se to pomalu mění.

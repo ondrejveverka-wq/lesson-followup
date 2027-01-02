@@ -156,7 +156,7 @@ I ___ getting up early. (být zvyklý na) | am used to | Jsem zvyklý vstávat b
 We have ___ milk again. (dojít) | run out of | Zase nám došlo mléko. | We have run out of milk again. | (někomu) dojít = run out of
 Sorry, I can’t talk, I’m ___. (ve spěchu) | in a hurry | Promiň, nemůžu mluvit, spěchám. | Sorry, I can’t talk, I’m in a hurry. | ve spěchu = in a hurry
 Reading in bed is a nice ___. (zvyk) | habit | Čtení v posteli je hezký zvyk. | Reading in bed is a nice habit. | zvyk = habit
-I have to ___ a lot of e-mails every day. (řešit, vypořádat se s) | deal with | Každý den musím řešit spoustu e-mailů. | I have to deal with a lot of e-mails every day. | řešit, vypořádat se s = deal with
+I have to ___ a lot of e-mails every day. (řešit, vypořádat se s) | deal with; solve; handle; sort out | Každý den musím řešit spoustu e-mailů. | I have to deal with a lot of e-mails every day. | řešit, vypořádat se s = deal with
 
 # words-people-quiz | quiz | B1 | Words by theme | People: choose the word | Lidé, vzhled a povaha: vyber slovo | Choose the word that means the same as the Czech one.
 He was so ___ that he didn’t say a word. (stydlivý) | shy | selfish | confident | Byl tak stydlivý, že neřekl ani slovo. | He was so shy that he didn’t say a word. | stydlivý = shy
@@ -278,6 +278,146 @@ We crossed the ___ without a passport check. (hranice) | border | Hranici jsme p
 We should ___ old trees. (chránit) | protect | Měli bychom chránit staré stromy. | We should protect old trees. | chránit = protect
 Winters by the sea are usually ___. (mírný) | mild | Zimy u moře bývají mírné. | Winters by the sea are usually mild. | mírný (o počasí) = mild
 
+# words-feelings-quiz | quiz | B1 | Words by theme | Feelings and character: choose the word | Pocity a povaha: vyber slovo | Choose the word that means the same as the Czech one.
+Her parents are ___ of her. (hrdý, pyšný) | proud | confident | honest | Rodiče jsou na ni pyšní. | Her parents are proud of her. | hrdý, pyšný = proud
+I felt ___ when I forgot his name. (v rozpacích) | embarrassed | get on my nerves | jealous | Bylo mi trapně, když jsem zapomněla jeho jméno. | I felt embarrassed when I forgot his name. | v rozpacích = embarrassed
+We were ___ with the concert. (zklamaný) | disappointed | honest | confident | Koncert nás zklamal. | We were disappointed with the concert. | zklamaný = disappointed
+She is ___ when she speaks in front of people. (sebejistý) | confident | proud | jealous | Když mluví před lidmi, je sebejistá. | She is confident when she speaks in front of people. | sebejistý = confident
+My little brother is ___ of my new bike. (žárlivý, závistivý) | jealous | honest | confident | Malý bratr mi závidí nové kolo. | My little brother is jealous of my new bike. | žárlivý, závistivý = jealous
+Be ___: do you like my haircut? (upřímný, poctivý) | honest | disappointed | proud | Buď upřímný, líbí se ti můj účes? | Be honest: do you like my haircut? | upřímný, poctivý = honest
+Please ___ and tell me what happened. (uklidnit se) | calm down | cheer up | look forward to | Uklidni se, prosím, a řekni mi, co se stalo. | Please calm down and tell me what happened. | uklidnit se = calm down
+I ___ your visit. (těšit se na) | look forward to | calm down | cheer up | Těším se na tvou návštěvu. | I look forward to your visit. | těšit se na = look forward to
+His loud music can really ___. (lézt mi na nervy) | get on my nerves | embarrassed | honest | Jeho hlasitá hudba mi umí pořádně lézt na nervy. | His loud music can really get on my nerves. | lézt mi na nervy = get on my nerves
+Come on, ___! It’s only a game. (rozveselit se) | cheer up | calm down | look forward to | No tak, rozvesel se! Je to jen hra. | Come on, cheer up! It’s only a game. | rozveselit se = cheer up
+
+# words-feelings-gap | gap | B1 | Words by theme | Feelings and character: write the word | Pocity a povaha: napiš slovo | Write the English word. Check the spelling.
+Her parents are ___ of her. (hrdý, pyšný) | proud | Rodiče jsou na ni pyšní. | Her parents are proud of her. | hrdý, pyšný = proud
+We were ___ with the concert. (zklamaný) | disappointed | Koncert nás zklamal. | We were disappointed with the concert. | zklamaný = disappointed
+My little brother is ___ of my new bike. (žárlivý, závistivý) | jealous; envious | Malý bratr mi závidí nové kolo. | My little brother is jealous of my new bike. | žárlivý, závistivý = jealous
+Please ___ and tell me what happened. (uklidnit se) | calm down | Uklidni se, prosím, a řekni mi, co se stalo. | Please calm down and tell me what happened. | uklidnit se = calm down
+His loud music can really ___. (lézt mi na nervy) | get on my nerves | Jeho hlasitá hudba mi umí pořádně lézt na nervy. | His loud music can really get on my nerves. | lézt mi na nervy = get on my nerves
+Come on, ___! It’s only a game. (rozveselit se) | cheer up | No tak, rozvesel se! Je to jen hra. | Come on, cheer up! It’s only a game. | rozveselit se = cheer up
+
+# words-weather-quiz | quiz | B1 | Words by theme | Weather: choose the word | Počasí: vyber slovo | Choose the word that means the same as the Czech one.
+The ___ says it will rain at the weekend. (předpověď počasí) | forecast | thunderstorm | temperature | Podle předpovědi má o víkendu pršet. | The forecast says it will rain at the weekend. | předpověď počasí = forecast
+The match was stopped because of a ___. (bouřka) | thunderstorm | temperature | shade | Zápas přerušili kvůli bouřce. | The match was stopped because of a thunderstorm. | bouřka = thunderstorm
+Take your gloves, it’s ___ outside. (mrazivý, ledový) | freezing | foggy | mild | Vezmi si rukavice, venku mrzne. | Take your gloves, it’s freezing outside. | mrazivý, ledový = freezing
+Drive slowly, it’s ___ this morning. (mlhavý) | foggy | freezing | mild | Jeď pomalu, dnes ráno je mlha. | Drive slowly, it’s foggy this morning. | mlhavý = foggy
+The ___ fell to minus ten last night. (teplota) | temperature | thunderstorm | shade | Teplota v noci klesla na minus deset. | The temperature fell to minus ten last night. | teplota = temperature
+It started to ___ when we left the house. (lít) | pour | melt | get wet | Začalo lít, když jsme vyšli z domu. | It started to pour when we left the house. | lít (o dešti) = pour
+Let’s sit in the ___, it’s too hot here. (stín) | shade | thunderstorm | temperature | Sedneme si do stínu, tady je moc horko. | Let’s sit in the shade, it’s too hot here. | stín = shade
+We had a ___ winter with almost no snow. (mírný) | mild | freezing | foggy | Měli jsme mírnou zimu skoro bez sněhu. | We had a mild winter with almost no snow. | mírný = mild
+The snow will ___ by the afternoon. (tát, roztát) | melt | pour | get wet | Sníh do odpoledne roztaje. | The snow will melt by the afternoon. | tát, roztát = melt
+Take an umbrella, or you will ___. (zmoknout) | get wet | melt | pour | Vezmi si deštník, jinak zmokneš. | Take an umbrella, or you will get wet. | zmoknout = get wet
+
+# words-weather-gap | gap | B1 | Words by theme | Weather: write the word | Počasí: napiš slovo | Write the English word. Check the spelling.
+The ___ says it will rain at the weekend. (předpověď počasí) | forecast | Podle předpovědi má o víkendu pršet. | The forecast says it will rain at the weekend. | předpověď počasí = forecast
+Take your gloves, it’s ___ outside. (mrazivý, ledový) | freezing; freezing cold; frosty; icy | Vezmi si rukavice, venku mrzne. | Take your gloves, it’s freezing outside. | mrazivý, ledový = freezing
+The ___ fell to minus ten last night. (teplota) | temperature | Teplota v noci klesla na minus deset. | The temperature fell to minus ten last night. | teplota = temperature
+Let’s sit in the ___, it’s too hot here. (stín) | shade | Sedneme si do stínu, tady je moc horko. | Let’s sit in the shade, it’s too hot here. | stín = shade
+The snow will ___ by the afternoon. (tát, roztát) | melt | Sníh do odpoledne roztaje. | The snow will melt by the afternoon. | tát, roztát = melt
+Take an umbrella, or you will ___. (zmoknout) | get wet; get soaked | Vezmi si deštník, jinak zmokneš. | Take an umbrella, or you will get wet. | zmoknout = get wet
+
+# words-tech-quiz | quiz | B1 | Words by theme | Technology: choose the word | Technika a internet: vyber slovo | Choose the word that means the same as the Czech one.
+I have to ___ my phone before the trip. (nabít) | charge | update | switch off | Před výletem si musím nabít mobil. | I have to charge my phone before the trip. | nabít = charge
+Never tell anybody your ___. (heslo) | password | device | screen | Nikdy nikomu neříkej svoje heslo. | Never tell anybody your password. | heslo = password
+You can ___ the tickets to your phone. (stáhnout) | download | switch off | update | Lístky si můžeš stáhnout do mobilu. | You can download the tickets to your phone. | stáhnout = download
+The ___ of my laptop is broken. (obrazovka) | screen | device | password | Mám rozbitou obrazovku notebooku. | The screen of my laptop is broken. | obrazovka = screen
+You can use the app on any ___. (zařízení) | device | password | battery | Aplikaci můžeš používat na jakémkoli zařízení. | You can use the app on any device. | zařízení = device
+Please ___ your phones during the film. (vypnout) | switch off | delete | download | Během filmu si prosím vypněte telefony. | Please switch off your phones during the film. | vypnout = switch off
+I’ll ___ the address online. (hledat, vyhledávat) | search for | update | switch off | Tu adresu vyhledám na internetu. | I’ll search for the address online. | hledat, vyhledávat = search for
+You should ___ the app once a month. (aktualizovat) | update | charge | delete | Aplikaci bys měl jednou za měsíc aktualizovat. | You should update the app once a month. | aktualizovat = update
+Don’t ___ the photos from our holiday! (smazat) | delete | switch off | update | Nemaž fotky z naší dovolené! | Don’t delete the photos from our holiday! | smazat = delete
+My ___ is dead, can I use your phone? (baterie) | battery | device | password | Mám vybitou baterii, můžu si půjčit tvůj mobil? | My battery is dead, can I use your phone? | baterie = battery
+
+# words-tech-gap | gap | B1 | Words by theme | Technology: write the word | Technika a internet: napiš slovo | Write the English word. Check the spelling.
+I have to ___ my phone before the trip. (nabít) | charge | Před výletem si musím nabít mobil. | I have to charge my phone before the trip. | nabít = charge
+You can ___ the tickets to your phone. (stáhnout) | download | Lístky si můžeš stáhnout do mobilu. | You can download the tickets to your phone. | stáhnout = download
+You can use the app on any ___. (zařízení) | device | Aplikaci můžeš používat na jakémkoli zařízení. | You can use the app on any device. | zařízení = device
+I’ll ___ the address online. (hledat, vyhledávat) | search for; look up; find; look for | Tu adresu vyhledám na internetu. | I’ll search for the address online. | hledat, vyhledávat = search for
+Don’t ___ the photos from our holiday! (smazat) | delete; erase | Nemaž fotky z naší dovolené! | Don’t delete the photos from our holiday! | smazat = delete
+My ___ is dead, can I use your phone? (baterie) | battery | Mám vybitou baterii, můžu si půjčit tvůj mobil? | My battery is dead, can I use your phone? | baterie = battery
+
+# words-town-quiz | quiz | B1 | Words by theme | In the town: choose the word | Ve městě: vyber slovo | Choose the word that means the same as the Czech one.
+Turn left at the ___. (křižovatka) | crossroads | town hall | traffic jam | Na křižovatce zahněte doleva. | Turn left at the crossroads. | křižovatka = crossroads
+The driver stopped to let a ___ cross. (chodec) | pedestrian | entrance | pavement | Řidič zastavil, aby nechal přejít chodce. | The driver stopped to let a pedestrian cross. | chodec = pedestrian
+Please walk on the ___, not on the road. (chodník) | pavement | nearby | town hall | Choď prosím po chodníku, ne po silnici. | Please walk on the pavement, not on the road. | chodník = pavement
+The ___ is the oldest building in the square. (radnice) | town hall | public transport | crossroads | Radnice je nejstarší budova na náměstí. | The town hall is the oldest building in the square. | radnice = town hall
+The square is ___ with tourists in summer. (přeplněný) | crowded | traffic jam | pedestrian | V létě je náměstí plné turistů. | The square is crowded with tourists in summer. | přeplněný = crowded
+It’s easy to ___ in the old streets. (ztratit se, zabloudit) | get lost | entrance | pavement | Ve starých uličkách se snadno ztratíš. | It’s easy to get lost in the old streets. | ztratit se, zabloudit = get lost
+I use ___ because parking is expensive. (veřejná doprava) | public transport | nearby | town hall | Jezdím veřejnou dopravou, protože parkování je drahé. | I use public transport because parking is expensive. | veřejná doprava = public transport
+We were stuck in a ___ for an hour. (dopravní zácpa) | traffic jam | crossroads | entrance | Hodinu jsme stáli v zácpě. | We were stuck in a traffic jam for an hour. | dopravní zácpa = traffic jam
+Let’s meet at the main ___ of the zoo. (vchod) | entrance | pedestrian | nearby | Sejdeme se u hlavního vchodu do zoo. | Let’s meet at the main entrance of the zoo. | vchod = entrance
+Is there a cash machine ___? (poblízku) | nearby | pavement | public transport | Je tu někde poblízku bankomat? | Is there a cash machine nearby? | poblízku = nearby
+
+# words-town-gap | gap | B1 | Words by theme | In the town: write the word | Ve městě: napiš slovo | Write the English word. Check the spelling.
+Turn left at the ___. (křižovatka) | crossroads; crossroad; intersection; junction | Na křižovatce zahněte doleva. | Turn left at the crossroads. | křižovatka = crossroads
+Please walk on the ___, not on the road. (chodník) | pavement; sidewalk | Choď prosím po chodníku, ne po silnici. | Please walk on the pavement, not on the road. | chodník = pavement
+The square is ___ with tourists in summer. (přeplněný) | crowded; packed | V létě je náměstí plné turistů. | The square is crowded with tourists in summer. | přeplněný = crowded
+I use ___ because parking is expensive. (veřejná doprava) | public transport; public transportation | Jezdím veřejnou dopravou, protože parkování je drahé. | I use public transport because parking is expensive. | veřejná doprava = public transport
+Let’s meet at the main ___ of the zoo. (vchod) | entrance; gate | Sejdeme se u hlavního vchodu do zoo. | Let’s meet at the main entrance of the zoo. | vchod = entrance
+Is there a cash machine ___? (poblízku) | nearby; close by; near here; around here | Je tu někde poblízku bankomat? | Is there a cash machine nearby? | poblízku = nearby
+
+# words-culture-quiz | quiz | B1 | Words by theme | Culture and media: choose the word | Kultura a média: vyber slovo | Choose the word that means the same as the Czech one.
+The ___ clapped for ten minutes. (publikum, diváci) | audience | novel | exhibition | Publikum tleskalo deset minut. | The audience clapped for ten minutes. | publikum, diváci = audience
+We saw the ___ of old cars in the museum. (výstava) | exhibition | plot | character | V muzeu jsme viděli výstavu starých aut. | We saw the exhibition of old cars in the museum. | výstava = exhibition
+The evening ___ starts at seven. (představení) | performance | review | the news | Večerní představení začíná v sedm. | The evening performance starts at seven. | představení = performance
+She is writing her first ___. (román) | novel | queue | audience | Píše svůj první román. | She is writing her first novel. | román = novel
+The film has great actors, but the ___ is boring. (děj) | plot | exhibition | review | Film má skvělé herce, ale děj je nudný. | The film has great actors, but the plot is boring. | děj = plot
+I read a good ___ of that restaurant. (recenze) | review | character | performance | Četl jsem dobrou recenzi na tu restauraci. | I read a good review of that restaurant. | recenze = review
+There was a long ___ for the tickets. (fronta) | queue | the news | novel | Na lístky byla dlouhá fronta. | There was a long queue for the tickets. | fronta = queue
+The festival will ___ in July. (konat se) | take place | audience | plot | Festival se bude konat v červenci. | The festival will take place in July. | konat se = take place
+My favourite ___ dies at the end. (postava) | character | exhibition | review | Moje oblíbená postava na konci umře. | My favourite character dies at the end. | postava (v knize, filmu) = character
+My grandpa watches ___ every evening. (zprávy) | the news | performance | queue | Děda se každý večer dívá na zprávy. | My grandpa watches the news every evening. | zprávy = the news
+
+# words-culture-gap | gap | B1 | Words by theme | Culture and media: write the word | Kultura a média: napiš slovo | Write the English word. Check the spelling.
+The ___ clapped for ten minutes. (publikum, diváci) | audience | Publikum tleskalo deset minut. | The audience clapped for ten minutes. | publikum, diváci = audience
+The evening ___ starts at seven. (představení) | performance; show | Večerní představení začíná v sedm. | The evening performance starts at seven. | představení = performance
+The film has great actors, but the ___ is boring. (děj) | plot; story; storyline | Film má skvělé herce, ale děj je nudný. | The film has great actors, but the plot is boring. | děj = plot
+There was a long ___ for the tickets. (fronta) | queue; line | Na lístky byla dlouhá fronta. | There was a long queue for the tickets. | fronta = queue
+My favourite ___ dies at the end. (postava) | character | Moje oblíbená postava na konci umře. | My favourite character dies at the end. | postava (v knize, filmu) = character
+My grandpa watches ___ every evening. (zprávy) | the news; news | Děda se každý večer dívá na zprávy. | My grandpa watches the news every evening. | zprávy = the news
+
+# words-clothes-quiz | quiz | B1 | Words by theme | Clothes and looks: choose the word | Oblečení a vzhled: vyber slovo | Choose the word that means the same as the Czech one.
+Can I ___ these jeans? (vyzkoušet si) | try on | fit | take off | Můžu si vyzkoušet tyhle džíny? | Can I try on these jeans? | vyzkoušet si (oblečení) = try on
+These shoes don’t ___ me, they’re too small. (padnout) | fit | put on | suit | Ty boty mi nejsou, jsou moc malé. | These shoes don’t fit me, they’re too small. | padnout (velikostí) = fit
+Dark colours ___ you. (slušet) | suit | take off | fit | Tmavé barvy ti sluší. | Dark colours suit you. | slušet = suit
+The jacket is too ___ for me. (těsný) | tight | comfortable | sleeve | Ta bunda je mi moc těsná. | The jacket is too tight for me. | těsný = tight
+You should ___ a coat, it’s cold outside. (obléct si, obout si) | put on | fit | take off | Měl by sis obléct kabát, venku je zima. | You should put on a coat, it’s cold outside. | obléct si, obout si = put on
+You have to ___ your shoes at the door. (sundat si) | take off | suit | try on | U dveří si musíš sundat boty. | You have to take off your shoes at the door. | sundat si = take off
+There is a hole in the left ___ of my jumper. (rukáv) | sleeve | pattern | second-hand | Na levém rukávu svetru mám díru. | There is a hole in the left sleeve of my jumper. | rukáv = sleeve
+I buy a lot of ___ clothes. (z druhé ruky) | second-hand | sleeve | pattern | Kupuju hodně oblečení z druhé ruky. | I buy a lot of second-hand clothes. | z druhé ruky = second-hand
+Wear ___ shoes, we’ll walk a lot. (pohodlný) | comfortable | tight | fit | Vezmi si pohodlné boty, budeme hodně chodit. | Wear comfortable shoes, we’ll walk a lot. | pohodlný = comfortable
+I like the ___ on your dress. (vzor) | pattern | sleeve | second-hand | Líbí se mi vzor na tvých šatech. | I like the pattern on your dress. | vzor = pattern
+
+# words-clothes-gap | gap | B1 | Words by theme | Clothes and looks: write the word | Oblečení a vzhled: napiš slovo | Write the English word. Check the spelling.
+Can I ___ these jeans? (vyzkoušet si) | try on | Můžu si vyzkoušet tyhle džíny? | Can I try on these jeans? | vyzkoušet si (oblečení) = try on
+Dark colours ___ you. (slušet) | suit | Tmavé barvy ti sluší. | Dark colours suit you. | slušet = suit
+You should ___ a coat, it’s cold outside. (obléct si, obout si) | put on | Měl by sis obléct kabát, venku je zima. | You should put on a coat, it’s cold outside. | obléct si, obout si = put on
+There is a hole in the left ___ of my jumper. (rukáv) | sleeve | Na levém rukávu svetru mám díru. | There is a hole in the left sleeve of my jumper. | rukáv = sleeve
+Wear ___ shoes, we’ll walk a lot. (pohodlný) | comfortable | Vezmi si pohodlné boty, budeme hodně chodit. | Wear comfortable shoes, we’ll walk a lot. | pohodlný = comfortable
+I like the ___ on your dress. (vzor) | pattern | Líbí se mi vzor na tvých šatech. | I like the pattern on your dress. | vzor = pattern
+
+# words-plans-quiz | quiz | B1 | Words by theme | Plans and problems: choose the word | Plány a problémy: vyber slovo | Choose the word that means the same as the Czech one.
+Can we ___ a meeting for Friday? (domluvit, zařídit) | arrange | change your mind | suggest | Můžeme si domluvit schůzku na pátek? | Can we arrange a meeting for Friday? | domluvit, zařídit = arrange
+They had to ___ the trip because of the rain. (zrušit) | cancel | be on time | put off | Kvůli dešti museli výlet zrušit. | They had to cancel the trip because of the rain. | zrušit = cancel
+Don’t ___ your homework until Sunday. (odložit) | put off | find out | change your mind | Neodkládej úkoly na neděli. | Don’t put off your homework until Sunday. | odložit = put off
+You can ___ until tomorrow. (rozmyslet si to) | change your mind | deal with | arrange | Do zítřka si to můžeš rozmyslet. | You can change your mind until tomorrow. | rozmyslet si to (jinak) = change your mind
+Please ___, the coach won’t wait. (přijít včas) | be on time | suggest | cancel | Přijďte prosím včas, autobus nepočká. | Please be on time, the coach won’t wait. | přijít včas = be on time
+I’ll ___ when the train leaves. (zjistit) | find out | put off | deal with | Zjistím, kdy jede vlak. | I’ll find out when the train leaves. | zjistit = find out
+My boss has to ___ a lot of problems. (řešit, poradit si s) | deal with | change your mind | suggest | Můj šéf musí řešit spoustu problémů. | My boss has to deal with a lot of problems. | řešit, poradit si s = deal with
+What time do you ___? (navrhnout) | suggest | arrange | be on time | Jaký čas navrhuješ? | What time do you suggest? | navrhnout = suggest
+The cinema was full, so we went bowling ___. (místo toho) | instead | in the end | cancel | Kino bylo plné, tak jsme místo toho šli na bowling. | The cinema was full, so we went bowling instead. | místo toho = instead
+We waited an hour, and ___ we walked home. (nakonec) | in the end | instead | put off | Hodinu jsme čekali a nakonec jsme šli domů pěšky. | We waited an hour, and in the end we walked home. | nakonec = in the end
+
+# words-plans-gap | gap | B1 | Words by theme | Plans and problems: write the word | Plány a problémy: napiš slovo | Write the English word. Check the spelling.
+Can we ___ a meeting for Friday? (domluvit, zařídit) | arrange; organise; organize; set up; plan | Můžeme si domluvit schůzku na pátek? | Can we arrange a meeting for Friday? | domluvit, zařídit = arrange
+Don’t ___ your homework until Sunday. (odložit) | put off; postpone; delay; leave | Neodkládej úkoly na neděli. | Don’t put off your homework until Sunday. | odložit = put off
+Please ___, the coach won’t wait. (přijít včas) | be on time; come on time; arrive on time | Přijďte prosím včas, autobus nepočká. | Please be on time, the coach won’t wait. | přijít včas = be on time
+My boss has to ___ a lot of problems. (řešit, poradit si s) | deal with; solve; handle; sort out | Můj šéf musí řešit spoustu problémů. | My boss has to deal with a lot of problems. | řešit, poradit si s = deal with
+The cinema was full, so we went bowling ___. (místo toho) | instead | Kino bylo plné, tak jsme místo toho šli na bowling. | The cinema was full, so we went bowling instead. | místo toho = instead
+We waited an hour, and ___ we walked home. (nakonec) | in the end | Hodinu jsme čekali a nakonec jsme šli domů pěšky. | We waited an hour, and in the end we walked home. | nakonec = in the end
+
 # words2-health-quiz | quiz | B2 | Words by theme | Health and the body: choose the word | Zdraví a tělo: vyber slovo | Choose the word that means the same as the Czech one.
 The first ___ was a high temperature. (příznak) | symptom | surgeon | side effect | Prvním příznakem byla vysoká teplota. | The first symptom was a high temperature. | příznak = symptom
 This medicine has one unpleasant ___. (vedlejší účinek) | side effect | infection | symptom | Ten lék má jeden nepříjemný vedlejší účinek. | This medicine has one unpleasant side effect. | vedlejší účinek = side effect
@@ -396,7 +536,7 @@ There may be a ___ in the afternoon. (přeháňka) | shower | Odpoledne může p
 The road destroyed the ___ of the birds. (přirozené prostředí) | habitat | Silnice zničila přirozené prostředí těch ptáků. | The road destroyed the habitat of the birds. | přirozené prostředí = habitat
 I hope it will ___ before the match. (vyjasnit se) | clear up | Doufám, že se před zápasem vyjasní. | I hope it will clear up before the match. | vyjasnit se = clear up
 The ___ blocked the road. (sesuv půdy) | landslide | Sesuv půdy zablokoval silnici. | The landslide blocked the road. | sesuv půdy = landslide
-We waited in the ___ wind for an hour. (mrazivý) | freezing | Hodinu jsme čekali v mrazivém větru. | We waited in the freezing wind for an hour. | mrazivý = freezing
+We waited in the ___ wind for an hour. (mrazivý) | freezing; freezing cold; frosty; icy | Hodinu jsme čekali v mrazivém větru. | We waited in the freezing wind for an hour. | mrazivý = freezing
 
 # words2-city-quiz | quiz | B2 | Words by theme | City and home: choose the word | Město a bydlení: vyber slovo | Choose the word that means the same as the Czech one.
 We live on the ___ of Olomouc. (okraj města) | outskirts | pedestrian | facilities | Bydlíme na okraji Olomouce. | We live on the outskirts of Olomouc. | okraj města = outskirts
@@ -517,3 +657,123 @@ You can wear ___ clothes on Fridays. (neformální, pohodlný) | casual; informa
 There is a hole in the left ___. (rukáv) | sleeve | Na levém rukávu je díra. | There is a hole in the left sleeve. | rukáv = sleeve
 Wide trousers will ___ next year. (být v módě) | be in fashion | Příští rok budou v módě široké kalhoty. | Wide trousers will be in fashion next year. | být v módě = be in fashion
 The ___ feels like silk. (látka) | fabric; material; cloth | Ta látka je na dotek jako hedvábí. | The fabric feels like silk. | látka = fabric
+
+# words2-education-quiz | quiz | B2 | Words by theme | School and learning: choose the word | Škola a učení: vyber slovo | Choose the word that means the same as the Czech one.
+She has a ___ in chemistry. (vysokoškolský titul) | degree | assignment | compulsory | Má vysokoškolský titul z chemie. | She has a degree in chemistry. | vysokoškolský titul = degree
+He couldn’t pay for the university, but he won a ___. (stipendium) | scholarship | lecture | graduate | Na univerzitu neměl peníze, ale získal stipendium. | He couldn’t pay for the university, but he won a scholarship. | stipendium = scholarship
+The ___ on history starts at nine. (přednáška) | lecture | graduate | by heart | Přednáška z historie začíná v devět. | The lecture on history starts at nine. | přednáška = lecture
+He wants to ___ university and start a band. (nedokončit) | drop out of | revise | catch up | Chce nechat univerzity a založit kapelu. | He wants to drop out of university and start a band. | nedokončit (školu) = drop out of
+Maths is ___, but you can choose your second language. (povinný) | compulsory | assignment | degree | Matematika je povinná, ale druhý jazyk si můžeš vybrat. | Maths is compulsory, but you can choose your second language. | povinný = compulsory
+I was ill for two weeks, so I have to ___ now. (dohnat) | catch up | revise | drop out of | Dva týdny jsem byl nemocný, takže to teď musím dohnat. | I was ill for two weeks, so I have to catch up now. | dohnat = catch up
+I need to ___ before the exam. (opakovat si učivo) | revise | drop out of | catch up | Před zkouškou si potřebuju zopakovat učivo. | I need to revise before the exam. | opakovat si učivo = revise
+We had to learn the poem ___. (nazpaměť) | by heart | lecture | graduate | Museli jsme se tu báseň naučit nazpaměť. | We had to learn the poem by heart. | nazpaměť = by heart
+You have to hand in the ___ by Friday. (zadaný úkol) | assignment | degree | compulsory | Ten zadaný úkol musíš odevzdat do pátku. | You have to hand in the assignment by Friday. | zadaný úkol = assignment
+She is a ___ of a technical university. (absolvent) | graduate | lecture | scholarship | Je absolventkou technické univerzity. | She is a graduate of a technical university. | absolvent = graduate
+
+# words2-education-gap | gap | B2 | Words by theme | School and learning: write the word | Škola a učení: napiš slovo | Write the English word. Check the spelling.
+She has a ___ in chemistry. (vysokoškolský titul) | degree | Má vysokoškolský titul z chemie. | She has a degree in chemistry. | vysokoškolský titul = degree
+The ___ on history starts at nine. (přednáška) | lecture | Přednáška z historie začíná v devět. | The lecture on history starts at nine. | přednáška = lecture
+Maths is ___, but you can choose your second language. (povinný) | compulsory; obligatory; mandatory | Matematika je povinná, ale druhý jazyk si můžeš vybrat. | Maths is compulsory, but you can choose your second language. | povinný = compulsory
+I need to ___ before the exam. (opakovat si učivo) | revise; study; review | Před zkouškou si potřebuju zopakovat učivo. | I need to revise before the exam. | opakovat si učivo = revise
+You have to hand in the ___ by Friday. (zadaný úkol) | assignment; task | Ten zadaný úkol musíš odevzdat do pátku. | You have to hand in the assignment by Friday. | zadaný úkol = assignment
+She is a ___ of a technical university. (absolvent) | graduate | Je absolventkou technické univerzity. | She is a graduate of a technical university. | absolvent = graduate
+
+# words2-relationships-quiz | quiz | B2 | Words by theme | Family and relationships: choose the word | Rodina a vztahy: vyber slovo | Choose the word that means the same as the Czech one.
+Do you ___ your brother? (vycházet) | get on with | bring up | rely on | Vycházíš s bratrem? | Do you get on with your brother? | vycházet (s někým) = get on with
+They ___ every Christmas and make peace in January. (pohádat se a nemluvit spolu) | fall out | split up | make up | Každé Vánoce se pohádají a v lednu se usmíří. | They fall out every Christmas and make peace in January. | pohádat se a nemluvit spolu = fall out
+They had an argument, but they want to ___. (usmířit se) | make up | look up to | bring up | Pohádali se, ale chtějí se usmířit. | They had an argument, but they want to make up. | usmířit se = make up
+It isn’t easy to ___ three children alone. (vychovat) | bring up | have in common | get on with | Není snadné vychovat sám tři děti. | It isn’t easy to bring up three children alone. | vychovat = bring up
+Without ___, a friendship can’t last. (důvěra) | trust | sibling | rely on | Bez důvěry přátelství nevydrží. | Without trust, a friendship can’t last. | důvěra = trust
+Have you got a ___, or are you an only child? (sourozenec) | sibling | trust | split up | Máš sourozence, nebo jsi jedináček? | Have you got a sibling, or are you an only child? | sourozenec = sibling
+What do you two ___? (mít společné) | have in common | look up to | bring up | Co máte vy dva společného? | What do you two have in common? | mít společné = have in common
+You can ___ her, she never forgets. (spolehnout se na) | rely on | get on with | split up | Můžeš se na ni spolehnout, nikdy nezapomene. | You can rely on her, she never forgets. | spolehnout se na = rely on
+I was surprised to hear that they want to ___. (rozejít se) | split up | fall out | look up to | Překvapilo mě, že se chtějí rozejít. | I was surprised to hear that they want to split up. | rozejít se = split up
+Children need somebody to ___. (vzhlížet k) | look up to | make up | have in common | Děti potřebují někoho, ke komu můžou vzhlížet. | Children need somebody to look up to. | vzhlížet k = look up to
+
+# words2-relationships-gap | gap | B2 | Words by theme | Family and relationships: write the word | Rodina a vztahy: napiš slovo | Write the English word. Check the spelling.
+Do you ___ your brother? (vycházet) | get on with; get along with | Vycházíš s bratrem? | Do you get on with your brother? | vycházet (s někým) = get on with
+They had an argument, but they want to ___. (usmířit se) | make up; make peace | Pohádali se, ale chtějí se usmířit. | They had an argument, but they want to make up. | usmířit se = make up
+Without ___, a friendship can’t last. (důvěra) | trust | Bez důvěry přátelství nevydrží. | Without trust, a friendship can’t last. | důvěra = trust
+What do you two ___? (mít společné) | have in common | Co máte vy dva společného? | What do you two have in common? | mít společné = have in common
+I was surprised to hear that they want to ___. (rozejít se) | split up; break up; separate | Překvapilo mě, že se chtějí rozejít. | I was surprised to hear that they want to split up. | rozejít se = split up
+Children need somebody to ___. (vzhlížet k) | look up to | Děti potřebují někoho, ke komu můžou vzhlížet. | Children need somebody to look up to. | vzhlížet k = look up to
+
+# words2-character-quiz | quiz | B2 | Words by theme | Character and behaviour: choose the word | Povaha a chování: vyber slovo | Choose the word that means the same as the Czech one.
+He is so ___ that he never changes his mind. (tvrdohlavý) | stubborn | sensitive | generous | Je tak tvrdohlavý, že nikdy nezmění názor. | He is so stubborn that he never changes his mind. | tvrdohlavý = stubborn
+It was ___ of her to pay for everybody. (štědrý) | generous | sensible | selfish | Bylo od ní štědré, že zaplatila za všechny. | It was generous of her to pay for everybody. | štědrý = generous
+Don’t be so ___, leave some cake for the others. (sobecký) | selfish | sensitive | generous | Nebuď tak sobecký, nech trochu dortu ostatním. | Don’t be so selfish, leave some cake for the others. | sobecký = selfish
+She is ___, so be careful what you say. (citlivý) | sensitive | reserved | stubborn | Je citlivá, tak dej pozor, co říkáš. | She is sensitive, so be careful what you say. | citlivý = sensitive
+It was ___ to take a taxi at two in the morning. (rozumný) | sensible | generous | sensitive | Bylo rozumné vzít si ve dvě ráno taxík. | It was sensible to take a taxi at two in the morning. | rozumný = sensible
+He only speaks French to ___. (vytahovat se) | show off | take after | behave | Francouzsky mluví jen proto, aby se vytahoval. | He only speaks French to show off. | vytahovat se = show off
+My neighbour is ___, he hardly ever talks. (uzavřený) | reserved | sensitive | generous | Můj soused je uzavřený, skoro nemluví. | My neighbour is reserved, he hardly ever talks. | uzavřený = reserved
+That noise is starting to ___. (lézt někomu na nervy) | get on my nerves | stubborn | sensible | Ten hluk mi začíná lézt na nervy. | That noise is starting to get on my nerves. | lézt někomu na nervy = get on somebody’s nerves
+Both children ___ their mother. (být po) | take after | show off | behave | Obě děti jsou po mamince. | Both children take after their mother. | být po (rodičích) = take after
+The children promised to ___ well. (chovat se) | behave | take after | show off | Děti slíbily, že se budou chovat dobře. | The children promised to behave well. | chovat se = behave
+
+# words2-character-gap | gap | B2 | Words by theme | Character and behaviour: write the word | Povaha a chování: napiš slovo | Write the English word. Check the spelling.
+He is so ___ that he never changes his mind. (tvrdohlavý) | stubborn; obstinate | Je tak tvrdohlavý, že nikdy nezmění názor. | He is so stubborn that he never changes his mind. | tvrdohlavý = stubborn
+Don’t be so ___, leave some cake for the others. (sobecký) | selfish | Nebuď tak sobecký, nech trochu dortu ostatním. | Don’t be so selfish, leave some cake for the others. | sobecký = selfish
+It was ___ to take a taxi at two in the morning. (rozumný) | sensible | Bylo rozumné vzít si ve dvě ráno taxík. | It was sensible to take a taxi at two in the morning. | rozumný = sensible
+My neighbour is ___, he hardly ever talks. (uzavřený) | reserved; withdrawn; introverted | Můj soused je uzavřený, skoro nemluví. | My neighbour is reserved, he hardly ever talks. | uzavřený = reserved
+Both children ___ their mother. (být po) | take after; be like; resemble | Obě děti jsou po mamince. | Both children take after their mother. | být po (rodičích) = take after
+The children promised to ___ well. (chovat se) | behave | Děti slíbily, že se budou chovat dobře. | The children promised to behave well. | chovat se = behave
+
+# words2-environment-quiz | quiz | B2 | Words by theme | The environment: choose the word | Životní prostředí: vyber slovo | Choose the word that means the same as the Czech one.
+Air ___ is worst in winter. (znečištění) | pollution | waste | flood | Znečištění vzduchu je nejhorší v zimě. | Air pollution is worst in winter. | znečištění = pollution
+The factory doesn’t know what to do with its ___. (odpad) | waste | species | solar panel | Továrna neví, co s odpadem. | The factory doesn’t know what to do with its waste. | odpad = waste
+Don’t ___ that bottle, we can use it again. (vyhodit) | throw away | run out of | protect | Nevyhazuj tu láhev, dá se ještě použít. | Don’t throw away that bottle, we can use it again. | vyhodit = throw away
+The tiger is an ___ animal. (ohrožený) | endangered | harmful | solar panel | Tygr je ohrožené zvíře. | The tiger is an endangered animal. | ohrožený = endangered
+Scientists have found a new ___ of frog. (druh) | species | waste | flood | Vědci objevili nový druh žáby. | Scientists have found a new species of frog. | druh = species
+Smoke is ___ to everybody in the room. (škodlivý) | harmful | endangered | protect | Kouř je škodlivý pro každého v místnosti. | Smoke is harmful to everybody in the room. | škodlivý = harmful
+We have a ___ on the roof. (solární panel) | solar panel | flood | waste | Na střeše máme solární panel. | We have a solar panel on the roof. | solární panel = solar panel
+One day we will ___ oil. (spotřebovat) | run out of | protect | throw away | Jednou nám dojde ropa. | One day we will run out of oil. | spotřebovat (a už nemít) = run out of
+This law should ___ the forest. (chránit) | protect | run out of | throw away | Tento zákon by měl chránit les. | This law should protect the forest. | chránit = protect
+After a week of rain there was a ___. (povodeň) | flood | solar panel | pollution | Po týdnu deště přišla povodeň. | After a week of rain there was a flood. | povodeň = flood
+
+# words2-environment-gap | gap | B2 | Words by theme | The environment: write the word | Životní prostředí: napiš slovo | Write the English word. Check the spelling.
+Air ___ is worst in winter. (znečištění) | pollution | Znečištění vzduchu je nejhorší v zimě. | Air pollution is worst in winter. | znečištění = pollution
+Don’t ___ that bottle, we can use it again. (vyhodit) | throw away; throw out | Nevyhazuj tu láhev, dá se ještě použít. | Don’t throw away that bottle, we can use it again. | vyhodit = throw away
+Scientists have found a new ___ of frog. (druh) | species | Vědci objevili nový druh žáby. | Scientists have found a new species of frog. | druh = species
+We have a ___ on the roof. (solární panel) | solar panel | Na střeše máme solární panel. | We have a solar panel on the roof. | solární panel = solar panel
+This law should ___ the forest. (chránit) | protect | Tento zákon by měl chránit les. | This law should protect the forest. | chránit = protect
+After a week of rain there was a ___. (povodeň) | flood | Po týdnu deště přišla povodeň. | After a week of rain there was a flood. | povodeň = flood
+
+# words2-food-quiz | quiz | B2 | Words by theme | Food and cooking: choose the word | Jídlo a vaření: vyber slovo | Choose the word that means the same as the Czech one.
+Can you give me the ___ for this soup? (recept) | recipe | ingredient | flavour | Dáš mi recept na tuhle polévku? | Can you give me the recipe for this soup? | recept = recipe
+There is one ___ missing. (přísada) | ingredient | leftovers | recipe | Chybí jedna přísada. | There is one ingredient missing. | přísada = ingredient
+Is dinner ready? I’m ___. (vyhladovělý) | starving | raw | vegan | Je večeře hotová? Umírám hlady. | Is dinner ready? I’m starving. | vyhladovělý = starving
+Sushi is often made with ___ fish. (syrový) | raw | starving | vegan | Sushi se často dělá se syrovou rybou. | Sushi is often made with raw fish. | syrový = raw
+We had yesterday’s ___ for lunch. (zbytky jídla) | leftovers | ingredient | flavour | K obědu jsme měli zbytky od včerejška. | We had yesterday’s leftovers for lunch. | zbytky jídla = leftovers
+Put the milk in the fridge, or it will ___. (zkazit se) | go off | chop | eat out | Dej mléko do lednice, nebo se zkazí. | Put the milk in the fridge, or it will go off. | zkazit se = go off
+We don’t cook on Fridays, we ___. (jíst v restauraci) | eat out | go off | chop | V pátek nevaříme, jíme v restauraci. | We don’t cook on Fridays, we eat out. | jíst v restauraci = eat out
+Is this cake ___, or are there eggs in it? (veganský) | vegan | starving | raw | Je ten dort veganský, nebo jsou v něm vejce? | Is this cake vegan, or are there eggs in it? | veganský = vegan
+First ___ the onion. (nakrájet) | chop | go off | eat out | Nejdřív nakrájej cibuli. | First chop the onion. | nakrájet = chop
+What ___ of ice cream do you want? (příchuť) | flavour | recipe | leftovers | Jakou příchuť zmrzliny chceš? | What flavour of ice cream do you want? | příchuť = flavour
+
+# words2-food-gap | gap | B2 | Words by theme | Food and cooking: write the word | Jídlo a vaření: napiš slovo | Write the English word. Check the spelling.
+Can you give me the ___ for this soup? (recept) | recipe | Dáš mi recept na tuhle polévku? | Can you give me the recipe for this soup? | recept = recipe
+Is dinner ready? I’m ___. (vyhladovělý) | starving; famished | Je večeře hotová? Umírám hlady. | Is dinner ready? I’m starving. | vyhladovělý = starving
+We had yesterday’s ___ for lunch. (zbytky jídla) | leftovers | K obědu jsme měli zbytky od včerejška. | We had yesterday’s leftovers for lunch. | zbytky jídla = leftovers
+We don’t cook on Fridays, we ___. (jíst v restauraci) | eat out | V pátek nevaříme, jíme v restauraci. | We don’t cook on Fridays, we eat out. | jíst v restauraci = eat out
+First ___ the onion. (nakrájet) | chop; cut; slice; chop up | Nejdřív nakrájej cibuli. | First chop the onion. | nakrájet = chop
+What ___ of ice cream do you want? (příchuť) | flavour; flavor | Jakou příchuť zmrzliny chceš? | What flavour of ice cream do you want? | příchuť = flavour
+
+# words2-sport-quiz | quiz | B2 | Words by theme | Sport and free time: choose the word | Sport a volný čas: vyber slovo | Choose the word that means the same as the Czech one.
+My ___ was faster, but I won. (soupeř) | opponent | spectator | draw | Můj soupeř byl rychlejší, ale vyhrál jsem já. | My opponent was faster, but I won. | soupeř = opponent
+The match ended in a ___, two all. (remíza) | draw | referee | opponent | Zápas skončil remízou dva dva. | The match ended in a draw, two all. | remíza = draw
+The ___ showed him a red card. (rozhodčí) | referee | challenge | spectator | Rozhodčí mu ukázal červenou kartu. | The referee showed him a red card. | rozhodčí (ve fotbale) = referee
+One ___ ran onto the pitch. (divák) | spectator | opponent | referee | Jeden divák vběhl na hřiště. | One spectator ran onto the pitch. | divák (na stadionu) = spectator
+I’d like to ___ climbing. (začít s) | take up | keep fit | beat | Chtěl bych začít s lezením. | I’d like to take up climbing. | začít s (koníčkem) = take up
+She swims every morning to ___. (udržovat se v kondici) | keep fit | take part in | beat | Každé ráno plave, aby se udržela v kondici. | She swims every morning to keep fit. | udržovat se v kondici = keep fit
+It won’t be easy to ___ last year’s champion. (porazit) | beat | keep fit | take part in | Nebude snadné porazit loňského mistra. | It won’t be easy to beat last year’s champion. | porazit = beat
+After the race I was ___. (vyčerpaný) | exhausted | opponent | take up | Po závodě jsem byl vyčerpaný. | After the race I was exhausted. | vyčerpaný = exhausted
+Everybody can ___ the competition. (zúčastnit se) | take part in | keep fit | beat | Soutěže se může zúčastnit každý. | Everybody can take part in the competition. | zúčastnit se = take part in
+Running a marathon is a real ___. (výzva) | challenge | referee | opponent | Uběhnout maraton je opravdová výzva. | Running a marathon is a real challenge. | výzva = challenge
+
+# words2-sport-gap | gap | B2 | Words by theme | Sport and free time: write the word | Sport a volný čas: napiš slovo | Write the English word. Check the spelling.
+My ___ was faster, but I won. (soupeř) | opponent; rival | Můj soupeř byl rychlejší, ale vyhrál jsem já. | My opponent was faster, but I won. | soupeř = opponent
+The ___ showed him a red card. (rozhodčí) | referee | Rozhodčí mu ukázal červenou kartu. | The referee showed him a red card. | rozhodčí (ve fotbale) = referee
+I’d like to ___ climbing. (začít s) | take up; start; begin | Chtěl bych začít s lezením. | I’d like to take up climbing. | začít s (koníčkem) = take up
+It won’t be easy to ___ last year’s champion. (porazit) | beat; defeat | Nebude snadné porazit loňského mistra. | It won’t be easy to beat last year’s champion. | porazit = beat
+Everybody can ___ the competition. (zúčastnit se) | take part in; participate in; enter | Soutěže se může zúčastnit každý. | Everybody can take part in the competition. | zúčastnit se = take part in
+Running a marathon is a real ___. (výzva) | challenge | Uběhnout maraton je opravdová výzva. | Running a marathon is a real challenge. | výzva = challenge

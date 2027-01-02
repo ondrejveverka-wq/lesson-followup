@@ -3,16 +3,16 @@ lead: Everything the written state test asks for: listening, reading, grammar, w
 
 pass: 44 | 55
 date: 2027-05-03 | 3 May 2027 | 3. května 2027
-part: 1 | Choose the picture | Vyber obrázek | 8 | les-mat-1 | -
-part: 2 | True or false, listening | Pravda, nebo ne (poslech) | 8 | les-mat-2 | -
-part: 3 | Short answers | Krátké odpovědi | 16 | les-mat-3 | -
-part: 4 | Short recordings | Krátké nahrávky | 8 | les-mat-4 | -
-part: 5 | Short texts | Krátké texty | 10 | les-mat-5 | -
-part: 6 | True or false, reading | Pravda, nebo ne (čtení) | 10 | les-mat-6 | -
-part: 7 | A longer text | Delší text | 10 | les-mat-7 | -
-part: 8 | Match people and offers | Přiřaď lidem nabídky | 10 | les-mat-8 | -
-part: 9 | Choose the word | Vyber slovo | 10 | les-mat-9 | -
-part: 10 | Write one word | Napiš jedno slovo | 10 | les-mat-10 | -
+part: 1 | Choose the picture | Vyber obrázek | 8 | les-mat-1 | mat-l1-town listen-renovation-b1 listen-camping-b1
+part: 2 | True or false, listening | Pravda, nebo ne (poslech) | 8 | les-mat-2 | listen-eiffel-b1 listen-monday-b1 listen-inventor-b1
+part: 3 | Short answers | Krátké odpovědi | 16 | les-mat-3 | listen-viewing-b1 listen-delay-b1 listen-clinic-visit-b1
+part: 4 | Short recordings | Krátké nahrávky | 8 | les-mat-4 | b1x-l2-short b1s-l2-short listen-two-cafes-b1
+part: 5 | Short texts | Krátké texty | 10 | les-mat-5 | mat-5-town mat-5-school mat-5-travel b1x-r1-notices-1 b1x-r1-notices-2
+part: 6 | True or false, reading | Pravda, nebo ne (čtení) | 10 | les-mat-6 | mat-6-farm mat-6-ferry mat-6-market mat-6-swap
+part: 7 | A longer text | Delší text | 10 | les-mat-7 | mat-7-letters b1x-r4-postbox b1s-r4-bake b1s-r3-dog
+part: 8 | Match people and offers | Přiřaď lidem nabídky | 10 | les-mat-8 | mat-8-rooms mat-8-presents mat-8-volunteers b1x-r2-courses b1s-r2-clubs
+part: 9 | Choose the word | Vyber slovo | 10 | les-mat-9 | mat-9-bakery b1x-r5-garden b1s-r5-club
+part: 10 | Write one word | Napiš jedno slovo | 10 | les-mat-10 | mat-10-concert b1x-r6-bikes b1x-r6-letter b1s-r6-exchange
 test: check | First check | První kontrola | 0 0 | hid-mat-check-1 hid-mat-check-2 hid-mat-check-3 hid-mat-check-4 hid-mat-check-5 hid-mat-check-6 hid-mat-check-7 hid-mat-check-8 hid-mat-check-9 hid-mat-check-10
 test: own-1 | Our test | Náš test | 40 70 | hid-mat-test-1 hid-mat-test-2 hid-mat-test-3 hid-mat-test-4 hid-mat-test-5 hid-mat-test-6 hid-mat-test-7 hid-mat-test-8 hid-mat-test-9 hid-mat-test-10
 day: Listening first | Nejdřív poslech | Parts 1 to 4, 40 minutes. You hear every recording twice. | Části 1 až 4, 40 minut. Každou nahrávku slyšíš dvakrát.
@@ -43,8 +43,21 @@ r: When you say *when* it happened, use the past simple: I *lost* them *yesterda
 r: *Since* goes with the start, *for* with how long: since 2020, for five years. Czech uses the present here. | Since patří k začátku, for k délce. Čeština tu má přítomný čas.
 x: *Have* you ever *been* to London? | Byl jsi někdy v Londýně?
 x: We *have lived* here *for* ten years. | Bydlíme tu deset let.
-learn: steps-pp-past-1 pp-for-since
+learn: tell-present-perfect-quiz steps-pp-past-1 pp-for-since
 use: Rewrite the sentence | Přepiš větu | ppx-since-write
+
+- The order of a question | Pořadí slov v otázce
+short: Questions
+topic: topic-questions.html
+r: The order is: question word + *do, is, have, will …* + person + verb. Where *do you work*? | Pořadí: tázací slovo + do, is, have, will… + osoba + sloveso.
+r: Without a question word it is the same: *Do you work* here? *Are you* ready? | Bez tázacího slova je to stejné.
+r: A small word like *for, to, about* usually stays at the end: Who are you waiting *for*? | Malé slovo jako for, to, about obvykle zůstává na konci.
+x: Why *didn’t you call* me? | Proč jsi mi nezavolal?
+x: What *are they talking about*? | O čem mluví?
+learn: question-order mistake-11-choose
+use: Rewrite the sentence | Přepiš větu | ask-about-write
+long: 1
+mark: 12
 
 - Part 6: true or false | Část 6: pravda, nebo ne
 kind: read
@@ -60,6 +73,13 @@ lesson: les-mat-2
 learn: mat-l2-year-off
 use: New words | Nová slova | words-family-quiz
 
+- Ten words: feelings and character | Deset slov: pocity a povaha
+short: Feelings
+words: words-feelings
+use: Change the word | Změň slovo | wf-feelings-gap
+long: 1
+mark: 13
+
 - I was walking when it happened | Šel jsem, když se to stalo
 short: Past: simple or -ing
 topic: topic-past-continuous.html
@@ -68,7 +88,7 @@ r: *Was* or *were* + *-ing* is for what was *already going on* at that moment: I
 r: Things that happened *one after another* are all in the past simple. | Co se stalo jedno po druhém, je celé v minulém čase prostém.
 x: We *were watching* a film when the lights *went* out. | Dívali jsme se na film, když zhasla světla.
 x: She *got* up, *had* a shower and *left*. | Vstala, osprchovala se a odešla.
-learn: pastcont-mistakes-circle zoo-mistakes-gap
+learn: tell-past-continuous-quiz pastcont-mistakes-circle zoo-mistakes-gap
 use: Change the word | Změň slovo | word-formation-gap
 
 - Part 5: short texts | Část 5: krátké texty
@@ -78,9 +98,19 @@ lesson: les-mat-5
 learn: mat-5-short
 use: Spelling | Pravopis | words-family-gap
 
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 1
+mix: 3
+long: 1
+mark: 14
+
 check: own-1
 
 = Words that belong together | Slova, která patří k sobě | choose the right preposition and join two ideas | vybrat správnou předložku a spojit dvě myšlenky | Home and school
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
 
 - Part 9: choose the word | Část 9: vyber slovo
 kind: read
@@ -97,7 +127,7 @@ r: Don’t translate the Czech preposition: závisí *na* = depends *on*, but č
 r: A verb after the preposition takes *-ing*: I’m good at *cooking*. | Sloveso po předložce má koncovku -ing.
 x: She is *interested in* history. | Zajímá se o historii.
 x: What are you *looking for*? | Co hledáš?
-learn: dpv-pairs-quiz dp-verb-gap
+learn: tell-dependent-prepositions-quiz dpv-pairs-quiz dp-verb-gap
 use: Rewrite the sentence | Přepiš větu | dp-fix-write
 
 - Part 7: a longer text | Část 7: delší text
@@ -106,6 +136,19 @@ short: Part 7
 lesson: les-mat-7
 learn: mat-7-clock
 use: Spelling | Pravopis | words-home-gap
+
+- At the door, on the wall, in the box | U dveří, na zdi, v krabici
+short: At, on, in: places
+topic: topic-in-on-at-places.html
+r: *In* = inside: in the room, in Prague. *On* = it touches the top or side: on the table, on the wall. | In = uvnitř. On = na povrchu, dotýká se.
+r: *At* = a point, a place where you do something: at the bus stop, at the door, at school. | At = bod nebo místo, kde něco děláš.
+r: Czech „na“ isn’t always on: *at* the station, *in* the picture, *in* the country. | České „na“ není vždycky on: na nádraží = at, na obrázku = in, na venkově = in.
+x: I’ll wait *at* the corner. | Počkám na rohu.
+x: There’s a map *on* the wall *in* the hall. | V hale je na zdi mapa.
+learn: inat-point-circle inat-top-gap
+use: Rewrite the sentence | Přepiš větu | inat-fix-write
+long: 1
+mark: 12
 
 - Part 1: pictures | Část 1: obrázky
 kind: listen
@@ -122,8 +165,15 @@ r: *Although* joins two things that don’t fit together: *Although* it was rain
 r: Before a noun use *because of* and *despite*: because of *the rain*, despite *the rain*. | Před podstatným jménem použij because of a despite.
 x: I like the flat. *However*, it is too expensive. | Byt se mi líbí. Je ale moc drahý.
 x: We stayed in *because of* the storm. | Zůstali jsme doma kvůli bouřce.
-learn: linking-quiz linking-gap
+learn: tell-linking-words-quiz linking-quiz linking-gap
 use: Change the word | Změň slovo | negative-prefix-quiz
+
+- Ten words: in the town | Deset slov: ve městě
+short: In the town
+words: words-town
+use: Change the word | Změň slovo | wf-school-gap
+long: 1
+mark: 13
 
 - Part 10: write one word | Část 10: napiš jedno slovo
 kind: read
@@ -132,9 +182,19 @@ lesson: les-mat-10
 learn: mat-10-dog
 use: Spelling | Pravopis | words-school-gap
 
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
 check: spring-2024
 
 = What if? | Co kdyby? | say what you would do and what you want to do | říct, co bys udělal a co chceš dělat | Travel and work
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
 
 - Part 8: who needs what? | Část 8: kdo potřebuje co?
 kind: read
@@ -151,7 +211,7 @@ r: After *enjoy, finish, avoid, suggest, keep* there is *-ing*: I *enjoy swimmin
 r: After a preposition there is always *-ing*: thank you *for helping* me. | Po předložce je vždy -ing.
 x: We *decided to stay* at home. | Rozhodli jsme se zůstat doma.
 x: Have you *finished reading* that book? | Dočetl jsi tu knížku?
-learn: gerund-quiz gerund-gap
+learn: tell-ing-or-to-quiz gerund-quiz gerund-gap
 use: Rewrite the sentence | Přepiš větu | mistake-14-fix
 
 - Part 4: short recordings | Část 4: krátké nahrávky
@@ -160,6 +220,19 @@ short: Part 4
 lesson: les-mat-4
 learn: mat-l4-short
 use: Spelling | Pravopis | words-travel-gap
+
+- Could you tell me where it is? | Mohl byste mi říct, kde to je?
+short: Polite questions
+topic: topic-polite-questions.html
+r: After *Could you tell me, Do you know, I wonder* the order is like in a normal sentence: where *the bank is*. | Po Could you tell me, Do you know, I wonder je pořadí jako v oznamovací větě.
+r: No *do, does, did* in that part: Do you know where she *lives*? | V té části není do, does, did.
+r: If there is no question word, use *if*: Do you know *if* it’s open? | Když chybí tázací slovo, použij if (jestli).
+x: *Could you tell me* what time *it starts*? | Můžete mi říct, v kolik to začíná?
+x: *Do you know if* they *take* cards? | Nevíte, jestli berou karty?
+learn: indirect-q-quiz indirect-q-order
+use: Rewrite the sentence | Přepiš větu | mistake-12-fix
+long: 1
+mark: 12
 
 - Part 3: short answers | Část 3: krátké odpovědi
 kind: listen
@@ -178,8 +251,15 @@ r: Not real now: *if* + past simple, then *would*: If I *had* a car, I *would dr
 r: Not real in the past: *if* + had + third form, then *would have*: If you *had called*, I *would have come*. | V minulosti se to nestalo: po if had + třetí tvar, pak would have.
 x: *If* you *don’t hurry*, you *will miss* the bus. | Jestli si nepospíšíš, ujede ti autobus.
 x: What *would* you *do if* you *won* a million? | Co bys dělal, kdybys vyhrál milion?
-learn: cond-quiz cond-gap
+learn: tell-conditionals-quiz cond-quiz cond-gap
 use: Change the word | Změň slovo | av-fix-write
+
+- Ten words: plans and problems | Deset slov: plány a problémy
+short: Plans
+words: words-plans
+use: Change the word | Změň slovo | wf-say-gap
+long: 1
+mark: 13
 
 - Part 6: true or false | Část 6: pravda, nebo ne
 kind: read
@@ -189,9 +269,19 @@ r: Watch *also, except, only, at least*. | Dávej pozor na also, except, only, a
 learn: mat-6-dice
 use: Spelling | Pravopis | words-work-gap
 
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
 check: autumn-2024
 
 = Plans | Plány | talk about your plans and use a, an and the | mluvit o plánech a správně používat členy | Health and shopping
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
 
 - Part 2: true or false | Část 2: pravda, nebo ne
 kind: listen
@@ -210,7 +300,7 @@ r: *The* = we know which one: *The* book is on the table. | The = víme který.
 r: *Nothing* when you speak in general about things you can’t count or about many things: I like *music*. *Dogs* need walks. | Nic, když mluvíš obecně o nepočitatelných věcech nebo o množném čísle.
 x: She is *a* teacher. | Je učitelka.
 x: Can you close *the* window, please? | Můžeš prosím zavřít okno?
-learn: articles-quiz-b1 articles-gap-b1
+learn: tell-articles-quiz articles-quiz-b1 articles-gap-b1
 use: Rewrite the sentence | Přepiš větu | tns-fix-write
 
 - Parts 9 and 10: words in a text | Část 9 a 10: slova v textu
@@ -220,6 +310,19 @@ r: Look at the words *before and after* the gap. | Dívej se na slova před meze
 r: In Part 10 write *one word only*, without a spelling mistake. | V části 10 piš jen jedno slovo a bez pravopisné chyby.
 learn: mat-9-festival mat-10-job
 use: Spelling | Pravopis | words-health-gap
+
+- Irregular verbs: go, went, gone | Nepravidelná slovesa: go, went, gone
+short: Irregular verbs
+topic: topic-irregular-verbs.html
+r: Many everyday verbs have *their own past form*: go, went. Learn all three forms together. | Mnoho běžných sloves má vlastní minulý tvar. Uč se všechny tři tvary najednou.
+r: The *second* form is for a story: I *took* a taxi. | Druhý tvar je pro vyprávění: I took a taxi.
+r: The *third* form comes after have or had: I’ve *taken* your pen. | Třetí tvar stojí po have nebo had: I’ve taken your pen.
+x: She *left* early and *caught* the first train. | Odešla brzy a stihla první vlak.
+x: I’ve never *flown* before. | Ještě nikdy jsem neletěl.
+learn: iv-pairs-circle iv-have-quiz
+use: Spelling | Pravopis | spell-past-write
+long: 1
+mark: 12
 
 - Part 7: a longer text | Část 7: delší text
 kind: read
@@ -237,8 +340,15 @@ r: *Will* = you decide now, you promise, or you say what you think will happen: 
 r: *Present continuous* = it is arranged with somebody: I’*m meeting* Jana at six. | Přítomný průběhový = je to domluvené s někým.
 x: The phone’s ringing. I’*ll* get it. | Zvoní telefon. Já to vezmu.
 x: When I *get* home, I’ll call you. | Až přijdu domů, zavolám ti.
-learn: fut-when-circle fut-was-going-gap
+learn: tell-future-quiz fut-when-circle fut-was-going-gap
 use: Change the word | Změň slovo | ei-fix-write
+
+- Ten words: clothes and looks | Deset slov: oblečení a vzhled
+short: Clothes
+words: words-clothes
+use: Change the word | Změň slovo | wf-health-gap
+long: 1
+mark: 13
 
 - Part 1: pictures | Část 1: obrázky
 kind: listen
@@ -248,9 +358,19 @@ r: You will hear the words for two or three pictures. Wait for *but*, *instead* 
 learn: mat-l1-plans
 use: Spelling | Pravopis | words-shopping-gap
 
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
 check: spring-2025
 
 = Compare and describe | Porovnat a popsat | compare things and say which one you mean | porovnat věci a říct, kterou myslíš | Free time and food
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
 
 - Part 3: short answers | Část 3: krátké odpovědi
 kind: listen
@@ -269,7 +389,7 @@ r: After a comparative comes *than*: older *than* me. | Po 2. stupni následuje 
 r: The same: *as* tall *as*. Less: *not as* tall *as*. | Stejně: as … as. Méně: not as … as.
 x: This is *the worst* film I’ve ever seen. | To je nejhorší film, jaký jsem kdy viděl.
 x: It isn’t *as cold as* yesterday. | Není taková zima jako včera.
-learn: cmp-the-the-quiz cmp-as-as-write
+learn: tell-comparing-quiz cmp-the-the-quiz cmp-as-as-write
 use: Change the word | Změň slovo | ei-people-write
 
 - Part 8: who needs what? | Část 8: kdo potřebuje co?
@@ -279,6 +399,19 @@ r: *Underline every condition*: how many people, which day, what price. | Podtrh
 r: *One problem* is enough to cross an offer out. | K vyškrtnutí nabídky stačí jeden problém.
 learn: mat-8-gifts
 use: Spelling | Pravopis | words-freetime-gap
+
+- I used to, I’m used to | Dřív jsem, jsem zvyklý
+short: Used to
+topic: topic-used-to.html
+r: *Used to* + verb = it was true in the past and it isn’t now: I *used to live* in Brno. | Used to + sloveso = dřív to platilo a teď už ne.
+r: After *did* there is no -d: Did you *use to* smoke? | Po did se d na konci nepíše: Did you use to …?
+r: *Be used to* + *-ing* is something else: it is normal for me. I’m *used to getting* up early. | Be used to + -ing je něco jiného: jsem na to zvyklý.
+x: There *used to be* a cinema here. | Dřív tu bývalo kino.
+x: She *isn’t used to working* at night. | Není zvyklá pracovat v noci.
+learn: used-or-past-circle beused-meaning-quiz
+use: Rewrite the sentence | Přepiš větu | used-now-write
+long: 1
+mark: 12
 
 - Part 5: short texts | Část 5: krátké texty
 kind: read
@@ -296,8 +429,15 @@ r: *That* can take the place of who and which, but *not after a comma*. | That m
 r: Don’t repeat the person: the man *who lives* here, not “who he lives”. | Osobu neopakuj: ne „who he lives“.
 x: That’s the girl *whose* brother plays with us. | To je ta holka, jejíž brácha s námi hraje.
 x: My uncle, *who* lives in Canada, is coming. | Přijede strejda, který bydlí v Kanadě.
-learn: relative-quiz relative-gap
+learn: tell-relative-clauses-quiz relative-quiz relative-gap
 use: Rewrite the sentence | Přepiš větu | rel-join-write
+
+- Ten words: culture and media | Deset slov: kultura a média
+short: Culture
+words: words-culture
+use: Change the word | Změň slovo | ei-which-quiz
+long: 1
+mark: 13
 
 - Part 4: short recordings | Část 4: krátké nahrávky
 kind: listen
@@ -307,9 +447,19 @@ r: Listen *to the end*. People change their minds. | Poslouchej až do konce. Li
 learn: mat-l4-daily
 use: Spelling | Pravopis | words-food-gap
 
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
 check: autumn-2025
 
 = It was done | Bylo to hotové | say what was done and what you must or should do | říct, co bylo uděláno a co musíš nebo bys měl | Everyday life and money
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
 
 - Part 6: true or false | Část 6: pravda, nebo ne
 kind: read
@@ -327,7 +477,7 @@ r: *Be* shows the time: it *is* made, it *was* made, it *will be* made, it *has 
 r: Who did it comes after *by*: It was written *by* a student. | Kdo to udělal, je po by.
 x: English *is spoken* here. | Mluví se tu anglicky.
 x: My bike *was stolen* last week. | Minulý týden mi ukradli kolo.
-learn: passive-quiz passive-gap
+learn: tell-passive-quiz passive-quiz passive-gap
 use: Change the word | Změň slovo | av-hard-gap
 
 - Part 2: true or false | Část 2: pravda, nebo ne
@@ -338,6 +488,19 @@ r: The recording says the same thing in *other words*. | Nahrávka říká toté
 r: Small words decide: *only, all, never, already*. | Rozhodují malá slova: only, all, never, already.
 learn: mat-l2-driver
 use: Spelling | Pravopis | words-everyday-gap
+
+- Give up, look after, run out of | Vzdát, starat se, dojít
+short: Phrasal verbs
+topic: topic-phrasal-verbs.html
+r: A verb + a small word can have *a new meaning*: give *up* = stop trying. | Sloveso + malé slovo může mít úplně nový význam.
+r: Learn them *in a sentence*, not one by one: I *gave up* smoking. | Uč se je ve větě, ne po jednom.
+r: People use them all the time when they talk. In a formal letter there is often one longer word. | V řeči se používají neustále. Ve formálním dopise bývá místo nich jedno delší slovo.
+x: Can you *look after* my dog? | Pohlídáš mi psa?
+x: We’ve *run out of* milk. | Došlo nám mléko.
+learn: pv-quiz pvud-up-quiz
+use: Rewrite the sentence | Přepiš větu | phrasal-swap-write
+long: 1
+mark: 12
 
 - Parts 9 and 10: words in a text | Část 9 a 10: slova v textu
 kind: read
@@ -355,8 +518,15 @@ r: *Should* gives advice, *might* means maybe: You *should* rest. It *might* rai
 r: Must has no past form. Say *had to*: I *had to* wait. | Must nemá minulý čas. Řekni had to.
 x: You *don’t have to* come, but you can. | Nemusíš chodit, ale můžeš.
 x: You *mustn’t* park here. | Tady se nesmí parkovat.
-learn: modals-quiz modals-gap
+learn: tell-modal-verbs-quiz modals-quiz modals-gap
 use: Rewrite the sentence | Přepiš větu | sh-fix-write
+
+- Ten words: technology | Deset slov: technika a internet
+short: Technology
+words: words-tech
+use: Change the word | Změň slovo | wf-money-gap
+long: 1
+mark: 13
 
 - Part 1: pictures | Část 1: obrázky
 kind: listen
@@ -366,9 +536,19 @@ r: You will hear the words for two or three pictures. Wait for *but*, *instead* 
 learn: mat-l1-weekend
 use: Spelling | Pravopis | words-money-gap
 
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
 check: spring-2026
 
 = The last round | Poslední kolo | say what other people said and get ready for the day | říct, co řekli druzí, a připravit se na den testu | Society and nature
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
 
 - Part 3: short answers | Část 3: krátké odpovědi
 kind: listen
@@ -387,7 +567,7 @@ r: *Tell* needs a person: She *told me*. *Say* doesn’t: She *said* that … | 
 r: A question has normal word order: He asked where I *lived*. | Otázka má běžný slovosled.
 x: He *told me to wait*. | Řekl mi, ať počkám.
 x: She asked *if I was* hungry. | Zeptala se, jestli mám hlad.
-learn: rs-say-tell-circle rs-orders-gap
+learn: tell-reported-speech-quiz rs-say-tell-circle rs-orders-gap
 use: Rewrite the sentence | Přepiš větu | indirect-fix-write
 
 - Part 7: a longer text | Část 7: delší text
@@ -397,6 +577,19 @@ r: Find the paragraph and *answer in your own words* first. | Najdi odstavec a n
 r: A true thing can be *a wrong answer*. Check what the question asks. | I pravdivá věc může být špatná odpověď. Ověř si, na co se otázka ptá.
 learn: b1x-r3-clothes
 use: Spelling | Pravopis | words-society-gap
+
+- My, mine, myself | Můj, sám sebe
+short: My, mine, myself
+topic: topic-pronouns-and-possessives.html
+r: *My* + noun: my phone. *Mine* alone: This phone is *mine*. | My + podstatné jméno. Mine stojí samo.
+r: *Myself, yourself, themselves* = the same person does it and gets it: She hurt *herself*. | Myself, herself, themselves = dělá to sám sobě.
+r: Also “without help”: I did it *myself*. *By myself* = alone. Czech „se“ often has nothing in English: I *feel* good. | Také „sám, bez pomoci“. České „se“ často v angličtině není: I feel good = cítím se dobře.
+x: Is this charger *yours* or *hers*? | Je ta nabíječka tvoje, nebo její?
+x: We painted the room *ourselves*. | Pokoj jsme si vymalovali sami.
+learn: pn-own-circle reflexive-quiz
+use: Change the word | Změň slovo | wf-people-gap
+long: 1
+mark: 12
 
 - Part 2: true or false | Část 2: pravda, nebo ne
 kind: listen
@@ -415,8 +608,15 @@ r: *Advice, information, news, furniture, money* have no plural in English: *som
 r: *Few* and *little* without a mean almost nothing: I have *little* time. | Few a little bez a znamená skoro nic.
 x: How *much* money have you got? | Kolik máš peněz?
 x: There were only *a few* people. | Bylo tam jen pár lidí.
-learn: cu-two-circle count-kitchen-gap
+learn: tell-much-many-quiz cu-two-circle count-kitchen-gap
 use: Change the word | Změň slovo | mistake-13-fix
+
+- Ten words: weather | Deset slov: počasí
+short: Weather
+words: words-weather
+use: Change the word | Změň slovo | wf-nature-gap
+long: 1
+mark: 13
 
 - Parts 9 and 10: words in a text | Část 9 a 10: slova v textu
 kind: read
@@ -425,5 +625,11 @@ r: Look at the words *before and after* the gap. | Dívej se na slova před meze
 r: In Part 10 write *one word only*, without a spelling mistake. | V části 10 piš jen jedno slovo a bez pravopisné chyby.
 learn: mat-9-garden mat-10-snow
 use: Spelling | Pravopis | words-nature-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
 
 check: autumn-2026

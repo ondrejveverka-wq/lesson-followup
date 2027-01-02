@@ -152,3 +152,80 @@ border | hranice | We crossed the {border} without a passport check. | Hranici j
 species | (živočišný) druh | This {species} of frog is only two centimetres long. | Tento druh žáby měří jen dva centimetry.
 protect | chránit | We should {protect} old trees. | Měli bychom chránit staré stromy.
 mild | mírný (o počasí) | Winters by the sea are usually {mild}. | Zimy u moře bývají mírné.
+# words-feelings | B1 | Feelings and character | Pocity a povaha
+proud | hrdý, pyšný | Her parents are {proud} of her. | Rodiče jsou na ni pyšní.
+embarrassed | v rozpacích | I felt {embarrassed} when I forgot his name. | Bylo mi trapně, když jsem zapomněla jeho jméno.
+disappointed | zklamaný | We were {disappointed} with the concert. | Koncert nás zklamal.
+confident | sebejistý | She is {confident} when she speaks in front of people. | Když mluví před lidmi, je sebejistá.
+jealous | žárlivý, závistivý | My little brother is {jealous} of my new bike. | Malý bratr mi závidí nové kolo.
+honest | upřímný, poctivý | Be {honest}: do you like my haircut? | Buď upřímný, líbí se ti můj účes?
+calm down | uklidnit se | Please {calm down} and tell me what happened. | Uklidni se, prosím, a řekni mi, co se stalo.
+look forward to | těšit se na | I {look forward to} your visit. | Těším se na tvou návštěvu.
+get on my nerves | lézt mi na nervy | His loud music can really {get on my nerves}. | Jeho hlasitá hudba mi umí pořádně lézt na nervy.
+cheer up | rozveselit se | Come on, {cheer up}! It’s only a game. | No tak, rozvesel se! Je to jen hra.
+# words-weather | B1 | Weather | Počasí
+forecast | předpověď počasí | The {forecast} says it will rain at the weekend. | Podle předpovědi má o víkendu pršet.
+thunderstorm | bouřka | The match was stopped because of a {thunderstorm}. | Zápas přerušili kvůli bouřce.
+freezing | mrazivý, ledový | Take your gloves, it’s {freezing} outside. | Vezmi si rukavice, venku mrzne.
+foggy | mlhavý | Drive slowly, it’s {foggy} this morning. | Jeď pomalu, dnes ráno je mlha.
+temperature | teplota | The {temperature} fell to minus ten last night. | Teplota v noci klesla na minus deset.
+pour | lít (o dešti) | It started to {pour} when we left the house. | Začalo lít, když jsme vyšli z domu.
+shade | stín | Let’s sit in the {shade}, it’s too hot here. | Sedneme si do stínu, tady je moc horko.
+mild | mírný | We had a {mild} winter with almost no snow. | Měli jsme mírnou zimu skoro bez sněhu.
+melt | tát, roztát | The snow will {melt} by the afternoon. | Sníh do odpoledne roztaje.
+get wet | zmoknout | Take an umbrella, or you will {get wet}. | Vezmi si deštník, jinak zmokneš.
+# words-tech | B1 | Technology | Technika a internet
+charge | nabít | I have to {charge} my phone before the trip. | Před výletem si musím nabít mobil.
+password | heslo | Never tell anybody your {password}. | Nikdy nikomu neříkej svoje heslo.
+download | stáhnout | You can {download} the tickets to your phone. | Lístky si můžeš stáhnout do mobilu.
+screen | obrazovka | The {screen} of my laptop is broken. | Mám rozbitou obrazovku notebooku.
+device | zařízení | You can use the app on any {device}. | Aplikaci můžeš používat na jakémkoli zařízení.
+switch off | vypnout | Please {switch off} your phones during the film. | Během filmu si prosím vypněte telefony.
+search for | hledat, vyhledávat | I’ll {search for} the address online. | Tu adresu vyhledám na internetu.
+update | aktualizovat | You should {update} the app once a month. | Aplikaci bys měl jednou za měsíc aktualizovat.
+delete | smazat | Don’t {delete} the photos from our holiday! | Nemaž fotky z naší dovolené!
+battery | baterie | My {battery} is dead, can I use your phone? | Mám vybitou baterii, můžu si půjčit tvůj mobil?
+# words-town | B1 | In the town | Ve městě
+crossroads | křižovatka | Turn left at the {crossroads}. | Na křižovatce zahněte doleva.
+pedestrian | chodec | The driver stopped to let a {pedestrian} cross. | Řidič zastavil, aby nechal přejít chodce.
+pavement | chodník | Please walk on the {pavement}, not on the road. | Choď prosím po chodníku, ne po silnici.
+town hall | radnice | The {town hall} is the oldest building in the square. | Radnice je nejstarší budova na náměstí.
+crowded | přeplněný | The square is {crowded} with tourists in summer. | V létě je náměstí plné turistů.
+get lost | ztratit se, zabloudit | It’s easy to {get lost} in the old streets. | Ve starých uličkách se snadno ztratíš.
+public transport | veřejná doprava | I use {public transport} because parking is expensive. | Jezdím veřejnou dopravou, protože parkování je drahé.
+traffic jam | dopravní zácpa | We were stuck in a {traffic jam} for an hour. | Hodinu jsme stáli v zácpě.
+entrance | vchod | Let’s meet at the main {entrance} of the zoo. | Sejdeme se u hlavního vchodu do zoo.
+nearby | poblízku | Is there a cash machine {nearby}? | Je tu někde poblízku bankomat?
+# words-culture | B1 | Culture and media | Kultura a média
+audience | publikum, diváci | The {audience} clapped for ten minutes. | Publikum tleskalo deset minut.
+exhibition | výstava | We saw the {exhibition} of old cars in the museum. | V muzeu jsme viděli výstavu starých aut.
+performance | představení | The evening {performance} starts at seven. | Večerní představení začíná v sedm.
+novel | román | She is writing her first {novel}. | Píše svůj první román.
+plot | děj | The film has great actors, but the {plot} is boring. | Film má skvělé herce, ale děj je nudný.
+review | recenze | I read a good {review} of that restaurant. | Četl jsem dobrou recenzi na tu restauraci.
+queue | fronta | There was a long {queue} for the tickets. | Na lístky byla dlouhá fronta.
+take place | konat se | The festival will {take place} in July. | Festival se bude konat v červenci.
+character | postava (v knize, filmu) | My favourite {character} dies at the end. | Moje oblíbená postava na konci umře.
+the news | zprávy | My grandpa watches {the news} every evening. | Děda se každý večer dívá na zprávy.
+# words-clothes | B1 | Clothes and looks | Oblečení a vzhled
+try on | vyzkoušet si (oblečení) | Can I {try on} these jeans? | Můžu si vyzkoušet tyhle džíny?
+fit | padnout (velikostí) | These shoes don’t {fit} me, they’re too small. | Ty boty mi nejsou, jsou moc malé.
+suit | slušet | Dark colours {suit} you. | Tmavé barvy ti sluší.
+tight | těsný | The jacket is too {tight} for me. | Ta bunda je mi moc těsná.
+put on | obléct si, obout si | You should {put on} a coat, it’s cold outside. | Měl by sis obléct kabát, venku je zima.
+take off | sundat si | You have to {take off} your shoes at the door. | U dveří si musíš sundat boty.
+sleeve | rukáv | There is a hole in the left {sleeve} of my jumper. | Na levém rukávu svetru mám díru.
+second-hand | z druhé ruky | I buy a lot of {second-hand} clothes. | Kupuju hodně oblečení z druhé ruky.
+comfortable | pohodlný | Wear {comfortable} shoes, we’ll walk a lot. | Vezmi si pohodlné boty, budeme hodně chodit.
+pattern | vzor | I like the {pattern} on your dress. | Líbí se mi vzor na tvých šatech.
+# words-plans | B1 | Plans and problems | Plány a problémy
+arrange | domluvit, zařídit | Can we {arrange} a meeting for Friday? | Můžeme si domluvit schůzku na pátek?
+cancel | zrušit | They had to {cancel} the trip because of the rain. | Kvůli dešti museli výlet zrušit.
+put off | odložit | Don’t {put off} your homework until Sunday. | Neodkládej úkoly na neděli.
+change your mind | rozmyslet si to (jinak) | You can {change your mind} until tomorrow. | Do zítřka si to můžeš rozmyslet.
+be on time | přijít včas | Please {be on time}, the coach won’t wait. | Přijďte prosím včas, autobus nepočká.
+find out | zjistit | I’ll {find out} when the train leaves. | Zjistím, kdy jede vlak.
+deal with | řešit, poradit si s | My boss has to {deal with} a lot of problems. | Můj šéf musí řešit spoustu problémů.
+suggest | navrhnout | What time do you {suggest}? | Jaký čas navrhuješ?
+instead | místo toho | The cinema was full, so we went bowling {instead}. | Kino bylo plné, tak jsme místo toho šli na bowling.
+in the end | nakonec | We waited an hour, and {in the end} we walked home. | Hodinu jsme čekali a nakonec jsme šli domů pěšky.

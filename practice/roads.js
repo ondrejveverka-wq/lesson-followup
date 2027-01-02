@@ -10,7 +10,9 @@
     const D = {}; (get('lf-done', []) || []).forEach((x) => { const [k, d] = String(x).split('|'); if (!(D[k] > d)) D[k] = d || ''; });
     const off = get('lf-road-off', {}) || {}, all = Object.keys(A.r);
     const S = Object.fromEntries(all.map((id) => {
-      const L = A.r[id].st.flatMap((s, i) => s.map((p, j) => ({ t: p[0], c: p[1], s: i, j, k: `road-${id}-n${i + 1}x${j + 1}` })));
+      /* p = [name, Czech, its number when it was added later, 1 = only in a long round]; the same rule as fit() in way.js */
+      const ex = get('lf-exams', {}) || {}, lc = ex[id + '|long'], ck = ex[id + '|check'], lg = lc && lc[1] ? lc[1] === 1 : !!(ck && ck.length > 1 && A.r[id].pass && ck.slice(1).reduce((a, b) => a + b, 0) < A.r[id].pass);
+      const L = A.r[id].st.flatMap((s, i) => { const key = (p, j) => `road-${id}-n${i + 1}x${p[2] || j + 1}`, over = key(s[s.length - 1], s.length - 1) in D; return s.map((p, j) => ({ t: p[0], c: p[1], s: i, k: key(p, j), add: p[2], g: p[3] })).filter((p) => !(p.add > 10) || p.k in D || (!over && (lg || !p.g))).map((p, j) => ({ ...p, j })); });
       const at = Object.keys(D).filter((k) => k.startsWith(`road-${id}-at`)).sort((a, b) => (D[a] < D[b] ? -1 : 1)).pop(), from = at ? L.findIndex((p) => p.k.replace(/-n(\d+x\d+)$/, '-at$1') === at) : 0;
       const n = L.filter((p) => p.k in D).length, next = L.slice(Math.max(0, from)).find((p) => !(p.k in D)) || L.find((p) => !(p.k in D));
       return [id, { n, all: L.length, next, on: `road-${id}-go` in D || n > 0, last: L.map((p) => D[p.k] || '').sort().pop() || '' }];

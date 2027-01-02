@@ -1,4 +1,4 @@
-/* Plays a big road (practice/road-<id>.html) like real students do, by pressing its buttons only. Run from the repo root:  node tools/way-test.js b1      (--all = every practice of the road; --stage=3 = only the practices of stage 3, for several runs at the same time; --wide = a computer, not a phone; --shots=folder)
+/* Plays a big road (practice/road-<id>.html) like real students do, by pressing its buttons only. Run from the repo root:  node tools/way-test.js b1      (--all = every practice of the road; --stage=3 = only the practices of stage 3, for several runs at the same time; --long = an exam road with the long rounds; --wide = a computer, not a phone; --shots=folder)
    Students: first day; somebody who only takes tests (exam roads); the middle; back after three weeks; a second road without and with an account; a teacher; an exercise opened on another device. Nothing leaves the computer. */
 'use strict';
 const fs = require('fs'), { chromium } = require('playwright'), { step, server } = require('./smoke.js');
@@ -31,6 +31,7 @@ const bad = [], day = (n) => { const d = new Date(Date.now() - n * 864e5); retur
         for (let i = 0; i < 12; i++) {
           await p.waitForLoadState('domcontentloaded'); await p.waitForSelector('.playstage, #way .learn, #way .done3, #way .test, #way #keep', { state: 'attached', timeout: 9000 });
           const u = new URL(p.url()); if (u.searchParams.get('end')) { await p.waitForTimeout(150); return seen; }
+          if (await p.$('#way .warm')) { seen.push('warm-up'); await t.shot('warm'); for (let k = 0; k < 3 && p.url() === u.href; k++) { await p.click('#way .warm [data-w="1"]'); const y = await p.evaluate(() => { const r = document.querySelector('#way .warm [data-n]').getBoundingClientRect(); return r.bottom <= innerHeight && r.top >= 0; }); t.is(y, 'the Next button of the warm-up is not visible'); if (!k) await t.shot('warm-answer'); await Promise.all([p.waitForTimeout(80), p.click('#way .warm [data-n]')]); } await p.waitForURL((v) => v.href !== u.href); continue; }
           if (await p.$('#way .test')) { seen.push('test'); await t.test(); await Promise.all([p.waitForURL((v) => v.href !== u.href), p.click('#way .card .go')]); continue; }
           if (await p.$('#way .learn [data-l]')) { seen.push('lesson'); await t.shot('lesson'); for (let k = 0; k < 20 && p.url() === u.href; k++) { await p.click('#way [data-l=n]'); await p.waitForTimeout(60); } continue; }
           if (await p.$('#way a[href^="#type-"]')) { seen.push('past test'); await t.shot('past-test'); await p.click('#way a[href^="#type-"]'); await p.waitForSelector('#tform'); for (const f of await p.$$('#tform input')) await f.fill(String(Math.min(6, +(await f.getAttribute('max'))))); await Promise.all([p.waitForURL((v) => v.searchParams.get('end')), p.click('#tform .go')]); continue; }
@@ -53,24 +54,25 @@ const bad = [], day = (n) => { const d = new Date(Date.now() - n * 864e5); retur
   const PH = args.includes('--wide') ? [1280, 800] : [390, 780], go = (t) => () => t.p.click('#way .next .go'), marks = async (t) => ((await t.mem('lf-done')) || []).filter((m) => new RegExp(`^road-${id}-n`).test(m)).length;
   const only = +(args.find((a) => a.startsWith('--stage=')) || '').slice(8);
   if (only) {
-    const before = WAY.st.slice(0, only - 1).flatMap((s, i) => s.p.map((_, j) => `road-${id}-n${i + 1}x${j + 1}|${day(9)}`).concat(s.p.flatMap((p) => p.l.concat(p.us || [])).map((k) => k + '|' + day(9))));
-    await student('stage ' + only, PH, { 'lf-done': [`road-${id}-go|${day(40)}`, ...before], 'lf-way-keep': '1' }, async (t) => {
+    const len = args.includes('--long') ? { 'lf-exams': { [id + '|long']: [Math.floor(Date.now() / 1000), 1] } } : {}, inRound = WAY.st[only - 1].p.filter((q) => !q.g || args.includes('--long')).length;
+    const before = WAY.st.slice(0, only - 1).flatMap((s, i) => s.p.map((q, j) => `road-${id}-n${i + 1}x${q.m || j + 1}|${day(9)}`).concat(s.p.flatMap((p) => p.l.concat(p.us || [])).map((k) => k + '|' + day(9))));
+    await student('stage ' + only, PH, { 'lf-done': [`road-${id}-go|${day(40)}`, ...before], 'lf-way-keep': '1', ...len }, async (t) => {
       await t.open(); const n0 = await marks(t);
-      for (let i = 0; i < WAY.st[only - 1].p.length; i++) { const seen = await t.play(i ? go(t) : () => t.p.click('#way .next .go')); t.is(seen.length >= 1, 'an empty practice'); await t.shot('end'); t.is((await marks(t)) === n0 + i + 1, `practice ${only}.${i + 1} is not marked`); await t.open(); }
+      for (let i = 0; i < inRound; i++) { const seen = await t.play(i ? go(t) : () => t.p.click('#way .next .go')); t.is(seen.length >= 1, 'an empty practice'); await t.shot('end'); t.is((await marks(t)) === n0 + i + 1, `practice ${only}.${i + 1} is not marked`); await t.open(); }
       await t.shot('after');
     });
     await b.close(); server.close(); console.log(bad.length ? bad.join('\n') : `road ${id}, stage ${only}: fine`); process.exit(bad.length ? 1 : 0);
   }
   await student('first day', PH, {}, async (t) => {
-    await t.open(); await t.shot('start'); const way = await t.p.evaluate(() => ({ n: WAY.st.reduce((a, s) => a + s.p.length, 0) }));
-    const total = all ? way.n : 2;
+    await t.open(); await t.shot('start'); /* how many there are can change after the first check (an exam road) */ const size = async () => +((await t.text()).match(/(\d+) short practices|\d+ of (\d+) short/) || []).slice(1).find(Boolean);
+    let total = all ? await size() : 2;
     for (let i = 0; i < total; i++) {
       const seen = await t.play(go(t)); t.is(seen.length >= 1, 'an empty practice'); await t.shot('end'); t.is((await marks(t)) === i + 1, `practice ${i + 1} is not marked`);
       if (i === 0) t.is(/Keep your road/.test(await t.text()), 'no account offer after the first practice');
       if (i === 1) { await t.p.click('[data-go=nokeep]'); }
       if (i === 2) t.is(!/Keep your road/.test(await t.text()), 'the account offer came back after a no');
       await t.p.click('#way .rowb .go'); await t.p.waitForSelector('#way .next'); t.is(new RegExp(`\\b${i + 1}\\s*practices? done`).test(await t.text()), 'Today does not count ' + (i + 1));
-      /* the next day */ await t.p.evaluate((d) => localStorage.setItem('lf-done', JSON.stringify(JSON.parse(localStorage.getItem('lf-done')).map((m) => m.split('|')[0] + '|' + d))), day(1)); await t.open();
+      /* the next day */ await t.p.evaluate((d) => localStorage.setItem('lf-done', JSON.stringify(JSON.parse(localStorage.getItem('lf-done')).map((m) => m.split('|')[0] + '|' + d))), day(1)); await t.open(); if (all && i < total - 1) total = await size();
     }
     await t.shot('after');
   });

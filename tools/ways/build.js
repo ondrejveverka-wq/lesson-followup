@@ -23,6 +23,11 @@
        lesson: les-mat-3                                         a fixed part: the lesson, its easy and exam task, then the sets of learn: (no card needed; short: Part 3)
        weak: 1                                                   the weakest part (2 = the second one ...): its lesson the first time, then its sets
        take: check                                               a test, for example the first check
+       words: words-weather                                      ten words by theme: the card comes from the list (words-b1.txt), its two exercises by themselves
+       long: 1                                                   only in the long round (10 practices), the student chooses the length (way.js, fit); always with a mark:
+       mix: 3                                                    with weak: how many older exercises are repeated (nothing = 1)
+       mark: 11                                                  its number in the saved progress. Needed for a practice added to a round later (11, 12 ...): the others keep theirs
+   <id>-warm.txt (if there is one) = the one-minute warm-up about the test, one line for each part, see maturita-warm.txt.
      check: own-1                                                the round ends with a test
    Lessons are in tools/ways/*-lessons.txt: # id | level | title | Czech, then want: how: trap: (English | Czech), together: text, step: question | answer | Czech, easy: and exam: a hidden exercise.
    A recording that does not exist yet (practice/audio) is left out by itself: the lesson goes on without it and a test offers only the reading half.
@@ -51,6 +56,10 @@ function parse(file) {
       else if (k === 'day') R.day.push(cut(v, 4));
       else if (k === 'weak') Object.assign(on(), { k: 'weak', w: +v });
       else if (k === 'lesson') on().L = v;
+      else if (k === 'long') on().g = 1;
+      else if (k === 'mix') on().mix = +v;
+      else if (k === 'mark') { if (!(+v > 10)) die('mark: a number over 10'); on().m = +v; }
+      else if (k === 'words') { const w = wordList(v) || die('no word list ' + v); Object.assign(on(), { wd: 1, l: [v + '-quiz', v + '-gap'] }); w.forEach((x) => p.r.push([`*${x[0]}*`, x[1]])); w.slice(0, 2).forEach((x) => p.x.push([x[2].replace(/\{(.+)\}/, '*$1*'), x[3]])); }
       else if (k === 'take') Object.assign(on(), { k: 'test', T: v });
       else if (k === 'check' && R.parts.length) { st.p.push({ n: 'Test', c: 'Test', k: 'check', r: [], x: [], l: [], T: v }); p = null; }
       else if (k === 'check') { st.p.push({ n: 'Check', c: 'Kontrola', k: 'check', r: [], x: [], l: v.split(/\s+/) }); p = null; }
@@ -64,6 +73,13 @@ function parse(file) {
     } else die('what is this: ' + l);
   }
   return R;
+}
+const wordList = (id) => { const t = ['words-b1.txt', 'words-b2.txt'].map((f) => fs.readFileSync(path.join(__dirname, f), 'utf8')).join('\n').split(/^# /m).find((x) => x.startsWith(id + ' |')); return t && t.trim().split('\n').slice(1).filter((l) => l.trim()).map((l) => l.split(/\s*\|\s*/)); };
+/* the warm-up: [{ d: what you get, s: [right way to start, wrong, wrong], y: why }], each [English, Czech] */
+function warm(id, n) {
+  const f = path.join(__dirname, id + '-warm.txt'); if (!fs.existsSync(f)) return null;
+  const L = fs.readFileSync(f, 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('//')).map((l, i) => { const a = l.split(/\s*\|\s*/).map((x) => x.trim()); if (a.length !== 11 || +a[0] !== i + 1 || a.some((x) => !x)) throw new Error(`${id}-warm.txt, part ${i + 1}: 11 fields, parts in order`); return { d: [a[1], a[2]], s: [[a[3], a[4]], [a[5], a[6]], [a[7], a[8]]], y: [a[9], a[10]] }; });
+  if (L.length !== n) throw new Error(`${id}-warm.txt: ${n} parts needed`); return L;
 }
 /* the lessons about one part of an exam */
 function lessons() {
@@ -117,7 +133,10 @@ module.exports = ({ ROOT, EX, HID, slugs, TOPIC, W, page, plain, esc, json, WHY 
       t.q = P.map((p) => p.it.length); t.ls = P.map((p) => (p.ty === 'listen' ? 1 : 0)); t.ok = P.every((p) => p.ty !== 'listen' || p.au) ? 1 : 0; delete t.l;
       W(`practice/ways/${R.id}-${t.id}.json`, JSON.stringify({ p: P }));
     });
+    const WARM = R.parts.length ? warm(R.id, R.parts.length) : null;
     R.st.forEach((s, i) => {
+      let n = 0; const seen = new Set(); s.p.forEach((p, j) => { if (!p.m && ++n !== j + 1) p.m = n; const m = p.m || n; if (seen.has(m)) die(`round ${i + 1}: two practices with the mark ${m}`); seen.add(m); const q = R.parts.length && !p.L && p.n.match(/^Parts? (\d+)/); if (q) p.pt = +q[1]; });
+      s.p.forEach((p) => { if (p.g && !(p.m > 10)) die(`round ${i + 1}: long: 1 needs a mark: (11, 12 ...), else the short round shows it too: ${p.n}`); });
       if (!s.p.length !== !!s.soon) die(`stage ${i + 1} needs practices, or a line soon:`);
       if (s.p.length && s.p[s.p.length - 1].k !== 'check') die(`stage ${i + 1} has no check`);
       s.p.forEach((p) => {
@@ -143,13 +162,13 @@ module.exports = ({ ROOT, EX, HID, slugs, TOPIC, W, page, plain, esc, json, WHY 
     skills.forEach((s) => { s[3] = s[3].map((e) => (czOf(e[1]) ? [...e, czOf(e[1])] : e)); });
     W(`practice/ways/${R.id}.json`, JSON.stringify({ skills }));
     /* which skill an exercise of the road trains, for "Most to gain" */
-    const sk = {}; R.st.forEach((s) => s.p.forEach((p) => { p.l.forEach((k) => { sk[k] = p.k === 'read' ? 'Reading' : p.k === 'listen' ? 'Listening' : 'Grammar'; }); (p.us || []).forEach((k) => { sk[k] = p.u[0]; }); }));
+    const sk = {}; R.st.forEach((s) => s.p.forEach((p) => { p.l.forEach((k) => { sk[k] = p.wd ? 'Words by theme' : p.k === 'read' ? 'Reading' : p.k === 'listen' ? 'Listening' : 'Grammar'; }); (p.us || []).forEach((k) => { sk[k] = p.u[0]; }); }));
     R.parts.forEach((p, i) => { p.l.forEach((k) => { sk[k] = p.lb || 'Part ' + (i + 1); }); });
-    const exam = R.parts.length ? { pass: R.pass, date: R.date, parts: R.parts, les, tests: R.tests, off: R.off, day: R.day } : {};
+    const exam = R.parts.length ? { pass: R.pass, date: R.date, parts: R.parts, les, tests: R.tests, off: R.off, day: R.day, ...(WARM ? { warm: WARM } : {}) } : {};
     const data = { id: R.id, kind: R.kind, lv: R.lv, n: R.n, c: R.c, lead: R.lead, st: R.st, x: names, sk, extra, ...exam };
     page({ file: `road-${R.id}.html`, title: `Your ${R.lv} road \u00b7 Lesson Follow Up`, desc: plain(R.lead[0]), noindex: true,
       body: `<noscript><p>The road needs JavaScript.</p></noscript><div id="way" class="cz-skip"><h1>Your ${esc(R.lv)} road</h1><p>${esc(R.lead[0])}</p></div><link rel="stylesheet" href="way.css?v=0"><script>window.WAY=${json(data)};</script>${R.tests.length ? '<script src="way-exam.js?v=0" defer></script>' : ''}<script src="way.js?v=0" defer></script>` });
-    cards[R.id] = { n: R.id === 'b1' ? 'B1' : R.lv, r: R.kind === 'exam' ? 'Round' : 'Stage', rc: R.kind === 'exam' ? 'kolo' : 'etapa', st: R.st.map((s, i) => s.p.map((p) => (p.T ? [(R.tests.concat(R.off).find((t) => t.id === p.T) || {}).n || 'A whole test', ''] : p.k === 'check' ? [`Check of ${R.kind === 'exam' ? 'round' : 'stage'} ${i + 1}`, `Kontrola: ${R.kind === 'exam' ? 'kolo' : 'etapa'} ${i + 1}`] : p.k === 'weak' ? ['The exam part where you gain most', 'Část testu, kde získáš nejvíc'] : [p.n, p.c]))) };
+    cards[R.id] = { ...(R.pass ? { pass: R.pass[0] } : {}), n: R.id === 'b1' ? 'B1' : R.lv, r: R.kind === 'exam' ? 'Round' : 'Stage', rc: R.kind === 'exam' ? 'kolo' : 'etapa', st: R.st.map((s, i) => s.p.map((p) => (p.T ? [(R.tests.concat(R.off).find((t) => t.id === p.T) || {}).n || 'A whole test', ''] : p.k === 'check' ? [`Check of ${R.kind === 'exam' ? 'round' : 'stage'} ${i + 1}`, `Kontrola: ${R.kind === 'exam' ? 'kolo' : 'etapa'} ${i + 1}`] : p.k === 'weak' ? ['The exam part where you gain most', 'Část testu, kde získáš nejvíc'] : [p.n, p.c]).concat(p.m ? [p.m, p.g || 0] : []))) };
     made.push(`${R.id}: ${R.st.filter((s) => s.p.length).length} of ${R.st.length} stages, ${R.st.reduce((a, s) => a + s.p.length, 0)} practices, ${extra} extra`);
   }
   /* practice/roads.html: choose a road, or go on with the ones you have */
