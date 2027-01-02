@@ -1,0 +1,443 @@
+# a2-key | exam | A2 Key | The road to A2 Key | Cesta k A2 Key
+lead: Reading and Listening, with the grammar, words and spelling they need. Ten to fifteen minutes at a time, and a whole test at the end of every round. Writing the email, writing the story and Speaking are not part of it. | Čtení a poslech, k tomu potřebná gramatika, slovíčka a pravopis. Vždy deset až patnáct minut a na konci každého kola celý test. Psaní e-mailu, psaní příběhu a mluvení tu nejsou.
+
+pass: 37 | 44
+date: own
+part: 1 | Notices and messages | Cedule a vzkazy | 6 | les-a2k-1 | a2x-r1-notices-3 a2x-r1-notices-4
+part: 2 | Who is it? | Kdo to je? | 7 | les-a2k-2 | a2x-r2-early a2x-r2-boxes
+part: 3 | A longer text | Delší text | 5 | les-a2k-3 | a2x-r3-last a2x-r3-suitcase
+part: 4 | Choose the word | Vyber slovo | 6 | les-a2k-4 | a2x-r4-bicycle a2x-r4-lighthouse
+part: 5 | Write one word | Napiš jedno slovo | 6 | les-a2k-5 | a2x-r5-club a2x-r5-holiday
+part: 6 = Listening 1 = Poslech 1 | Choose the picture | Vyber obrázek | 5 | les-a2k-6 | a2x-l1-plans
+part: 7 = Listening 2 = Poslech 2 | Complete the notes | Doplň poznámky | 5 | les-a2k-7 | a2x-l2-pharmacy a2x-l2-lunch
+part: 8 = Listening 3 = Poslech 3 | A conversation | Rozhovor | 5 | les-a2k-8 | a2x-l3-flat a2x-l3-mess
+part: 9 = Listening 4 = Poslech 4 | Short recordings | Krátké nahrávky | 5 | les-a2k-9 | a2x-l4-day
+part: 10 = Listening 5 = Poslech 5 | Match | Přiřaď | 5 | les-a2k-10 | a2x-l5-week a2x-l5-words
+test: check | First check | První kontrola | 0 0 | hid-a2k-check-1 hid-a2k-check-2 hid-a2k-check-3 hid-a2k-check-4 hid-a2k-check-5 hid-a2k-check-6 hid-a2k-check-7 hid-a2k-check-8 hid-a2k-check-9 hid-a2k-check-10
+test: own-1 | Our test | Náš test | 30 40 | hid-a2k-test-1 hid-a2k-test-2 hid-a2k-test-3 hid-a2k-test-4 hid-a2k-test-5 hid-a2k-test-6 hid-a2k-test-7 hid-a2k-test-8 hid-a2k-test-9 hid-a2k-test-10
+official: schools-1 | Key for Schools, paper sample test | Key for Schools, ukázkový test na papíře | https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/preparation/
+official: key-1 | A2 Key, paper sample test | A2 Key, ukázkový test na papíře | https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/preparation/
+official: schools-2 | Key for Schools, computer sample test | Key for Schools, ukázkový test na počítači | https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/preparation/
+official: key-2 | A2 Key, computer sample test | A2 Key, ukázkový test na počítači | https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/preparation/
+day: Reading and Writing | Čtení a psaní | Seven parts in one hour. This road trains the first five. Leave about twenty minutes for the last two: a short email and a short story. | Sedm částí za hodinu. Tahle cesta trénuje prvních pět. Na poslední dvě, krátký e-mail a krátký příběh, si nech asi dvacet minut.
+day: Listening | Poslech | Five parts, about 30 minutes. You hear every recording twice, and the last six minutes are for copying your answers. | Pět částí, asi 30 minut. Každou nahrávku slyšíš dvakrát a posledních šest minut je na přepsání odpovědí.
+day: Writing and Speaking | Psaní a mluvení | They are the other half of the exam and this road doesn’t train them. Practise them with your teacher. | Tvoří druhou polovinu zkoušky a tahle cesta je netrénuje. Procvič je se svým učitelem.
+
+= Get to know the exam | Poznej zkoušku | recognise every part of the exam and talk about your day | poznat každou část zkoušky a mluvit o svém dni | People and home
+
+- First check | První kontrola
+take: check
+
+- Part 1: notices and messages | Část 1: cedule a vzkazy
+kind: read
+short: Part 1
+lesson: les-a2k-1
+learn: a2x-r1-notices-1
+use: New words | Nová slova | words-a2-family-quiz
+
+- I work, I’m working | I work, I’m working
+short: Now or every day
+topic: topic-present-simple.html
+r: *I work* = every day, usually, always. She *works* on Mondays. | I work = každý den, obvykle, vždycky. U he, she, it přidej -s.
+r: *I’m working* = now, at this moment. Be quiet, *I’m working*. | I’m working = teď, v tuhle chvíli.
+r: Like, want, know and need don’t take -ing: I *want* a tea. | Like, want, know a need nemívají -ing.
+x: She *drinks* tea every morning. | Každé ráno pije čaj.
+x: Look, *it’s snowing*! | Podívej, sněží!
+learn: tell-present-quiz ps-pc-quiz ps-pc-gap
+use: Rewrite the sentence | Přepiš větu | mistake-02-fix
+
+- Do you, are you, can you? | Do you, are you, can you?
+short: Questions
+topic: topic-questions.html
+r: Most verbs need *do* or *does*: *Do you live* here? *Does she live* here? | Většina sloves potřebuje do nebo does.
+r: With *be* and *can* only change the order: *Are you* ready? *Can you* swim? | U be a can jen prohoď pořadí.
+r: *Where, when, what, who, how* come first: *Where* do you live? | Where, when, what, who, how stojí na začátku.
+x: What *do you want* to drink? | Co chceš k pití?
+x: How old *is he*? | Kolik je mu let?
+learn: mistake-11-choose questions-gap wo-question-order
+use: Rewrite the sentence | Přepiš větu | mistake-11-fix
+long: 1
+mark: 12
+
+- Listening 3: a conversation | Poslech 3: rozhovor
+kind: listen
+short: Listening 3
+lesson: les-a2k-8
+learn: a2x-l3-airport
+use: New words | Nová slova | words-a2-home-quiz
+
+- Part 5: write one word | Část 5: napiš jedno slovo
+kind: read
+short: Part 5
+lesson: les-a2k-5
+learn: a2x-r5-visit
+use: Spelling | Pravopis | words-a2-family-gap
+
+- Ten words: people | Deset slov: lidé
+short: People
+words: words-a2-people
+use: Change the word | Změň slovo | av-form-gap
+long: 1
+mark: 13
+
+- A, an, the, or nothing? | A, an, the, nebo nic?
+short: A, an or the
+topic: topic-articles.html
+r: *A, an* = one, and you don’t know which one yet: I’ve got *a* dog. | A, an = jeden, ještě nevíš který.
+r: *The* = you both know which one: *The* dog is hungry. | The = oba víte který.
+r: A job has *a* or *an*: She is *a* nurse. Meals, school and home often have *nothing*: have lunch, go to school, go home. | U povolání je a nebo an. Jídla dne, school a home často nemají nic.
+x: I had *an* egg for breakfast. | K snídani jsem měl vejce.
+x: Close *the* door, please. | Zavři prosím dveře.
+learn: articles-quiz articles-gap
+use: Rewrite the sentence | Přepiš větu | mistake-06-fix
+
+- Listening 1: pictures | Poslech 1: obrázky
+kind: listen
+short: Listening 1
+lesson: les-a2k-6
+learn: a2x-l1-saturday
+use: Spelling | Pravopis | words-a2-home-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 1
+mix: 3
+long: 1
+mark: 14
+
+check: own-1
+
+= Yesterday | Včera | say what you did and how much there is | říct, co jsi dělal a kolik čeho je | Food and town
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 2: who is it? | Část 2: kdo to je?
+kind: read
+short: Part 2
+lesson: les-a2k-2
+learn: a2x-r2-cooks
+use: New words | Nová slova | words-a2-food-quiz
+
+- I went, I didn’t go | I went, I didn’t go
+short: Past simple
+topic: topic-past-simple.html
+r: The past simple says that it is *over*: I *lived* in Brno = I don’t live there now. | Minulý čas prostý říká, že je to pryč: teď už tam nebydlím.
+r: Many verbs take *-ed*: work*ed*, play*ed*. The others have their own form: go, *went*. | Hodně sloves má -ed, ostatní vlastní tvar.
+r: After *did* and *didn’t* the verb doesn’t change: I didn’t *go*. Did you *go*? | Po did a didn’t zůstává základní tvar.
+x: We *saw* a good film last night. | Včera večer jsme viděli dobrý film.
+x: *Did* you *have* a nice weekend? | Měl jsi hezký víkend?
+learn: tell-past-simple-quiz past-quiz past-gap
+use: Rewrite the sentence | Přepiš větu | mistake-18-fix
+
+- Listening 2: notes | Poslech 2: poznámky
+kind: listen
+short: Listening 2
+lesson: les-a2k-7
+learn: a2x-l2-hotel
+use: New words | Nová slova | words-a2-town-quiz
+
+- Went, saw, bought | Went, saw, bought
+short: Irregular verbs
+topic: topic-irregular-verbs.html
+r: The most common verbs have *their own past form*: go, *went*; buy, *bought*; take, *took*. | Nejběžnější slovesa mají vlastní minulý tvar.
+r: It is the same for everybody: I *went*, she *went*, they *went*. | Tvar je pro všechny osoby stejný.
+r: Learn a few every day, *in a sentence*. | Uč se jich pár denně, a to ve větě.
+x: I *found* ten euros in my old coat. | Ve starém kabátě jsem našel deset eur.
+x: She *broke* her glasses. | Rozbila si brýle.
+learn: iv-past-circle iv-story-gap iv-after-did-quiz
+use: Spelling | Pravopis | past-spelling-gap
+long: 1
+mark: 12
+
+- Part 4: choose the word | Část 4: vyber slovo
+kind: read
+short: Part 4
+lesson: les-a2k-4
+learn: a2x-r4-pizza
+use: Spelling | Pravopis | words-a2-food-gap
+
+- Some, any, much, many | Some, any, much, many
+short: Much, many, some
+topic: topic-much-many-some-any.html
+r: *Many* goes with things that you can count, *much* with the others: *many* eggs, *much* milk. | Many patří k věcem, které spočítáš, much k ostatním.
+r: *A lot of* goes with both, and it is the normal word in a sentence with plus: I’ve got *a lot of* friends. | A lot of jde s obojím a v kladné větě je nejběžnější.
+r: *Some* in a sentence with plus and in offers, *any* in questions and with not. | Some v kladné větě a v nabídce, any v otázce a v záporu.
+x: There isn’t *any* sugar. | Není tu žádný cukr.
+x: Would you like *some* soup? | Dáš si polévku?
+learn: tell-few-some-quiz mistake-04-choose there-some-any-gap
+use: Rewrite the sentence | Přepiš větu | mistake-04-fix
+
+- Ten words: the weather | Deset slov: počasí
+short: Weather
+words: words-a2-weather
+use: Spelling | Pravopis | spell-ing-gap
+long: 1
+mark: 13
+
+- Listening 4: short recordings | Poslech 4: krátké nahrávky
+kind: listen
+short: Listening 4
+lesson: les-a2k-9
+learn: a2x-l4-sunday
+use: Spelling | Pravopis | words-a2-town-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: schools-1
+
+= Where and when | Kde a kdy | say where and when, and compare things | říct kde a kdy a porovnávat věci | Travel and clothes
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 3: a longer text | Část 3: delší text
+kind: read
+short: Part 3
+lesson: les-a2k-3
+learn: a2x-r3-phone
+use: New words | Nová slova | words-a2-travel-quiz
+
+- In, on or at? | In, on, nebo at?
+short: In, on, at
+topic: topic-prepositions.html
+r: Time: *at* six o’clock, *on* Monday, *in* July. From small to big. | Čas: at k hodině, on ke dni, in k měsíci a roku. Od malého k velkému.
+r: Place: *in* the box, *on* the table, *at* the bus stop. | Místo: in uvnitř, on na povrchu, at u nějakého bodu.
+r: No preposition before *last, next, this, every*: I saw him *last Monday*. | Před last, next, this, every předložka není.
+x: My birthday is *on* 5 May. | Narozeniny mám 5. května.
+x: She is *at* work. | Je v práci.
+learn: prep-time-quiz inat-basic-circle prep-gap
+use: Rewrite the sentence | Přepiš větu | mistake-07-fix
+
+- Listening 5: match | Poslech 5: přiřaď
+kind: listen
+short: Listening 5
+lesson: les-a2k-10
+learn: a2x-l5-picnic
+use: New words | Nová slova | words-a2-clothes-quiz
+
+- Slow or slowly? | Slow, nebo slowly?
+short: Slow or slowly
+topic: topic-adjectives-and-adverbs.html
+r: *Slow* tells you about a person or a thing: a *slow* bus. | Slow říká, jaký někdo nebo něco je.
+r: *Slowly* tells you how somebody does it: He drives *slowly*. | Slowly říká, jak to někdo dělá.
+r: Three that you must remember: good, *well*; fast, *fast*; hard, *hard*. | Tři si musíš pamatovat.
+x: She sings *beautifully*. | Zpívá krásně.
+x: You speak English very *well*. | Mluvíš moc dobře anglicky.
+learn: adverb-quiz av-choose-circle
+use: Rewrite the sentence | Přepiš větu | av-spell-write
+long: 1
+mark: 12
+
+- Part 1: notices and messages | Část 1: cedule a vzkazy
+kind: read
+short: Part 1
+lesson: les-a2k-1
+learn: a2x-r1-notices-2
+use: Spelling | Pravopis | words-a2-travel-gap
+
+- Older, the oldest | Older, the oldest
+short: Comparing
+topic: topic-comparatives-and-superlatives.html
+r: Short words take *-er* and *the -est*: old*er*, *the* old*est*. Long ones take *more* and *the most*. | Krátká slova mají -er a the -est, dlouhá more a the most.
+r: After *older* or *more expensive* comes *than*: She is older *than* me. | Po older nebo more expensive následuje than.
+r: Three that you must remember: good, *better, the best*; bad, *worse, the worst*; far, *further, the furthest*. | Tři si musíš pamatovat.
+x: The bus is *cheaper than* the train. | Autobus je levnější než vlak.
+x: It’s *the most beautiful* beach in the country. | Je to nejkrásnější pláž v zemi.
+learn: tell-compare-quiz comparatives-quiz comp-gap
+use: Rewrite the sentence | Přepiš větu | mistake-19-fix
+
+- Ten words: animals and nature | Deset slov: zvířata a příroda
+short: Nature
+words: words-a2-nature
+use: Spelling | Pravopis | spr-s-gap
+long: 1
+mark: 13
+
+- Listening 3: a conversation | Poslech 3: rozhovor
+kind: listen
+short: Listening 3
+lesson: les-a2k-8
+learn: a2x-l3-cafe
+use: Spelling | Pravopis | words-a2-clothes-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: key-1
+
+= Plans and rules | Plány a pravidla | talk about your plans and say what you can, must and should do | mluvit o plánech a říct, co můžeš, musíš a měl bys dělat | School and work
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 5: write one word | Část 5: napiš jedno slovo
+kind: read
+short: Part 5
+lesson: les-a2k-5
+learn: a2x-r5-phone
+use: New words | Nová slova | words-a2-school-quiz
+
+- I’m going to, I’ll | I’m going to, I’ll
+short: Future
+topic: topic-future-forms.html
+r: *I’m going to* = it’s my plan, I have thought about it. | I’m going to = mám to v plánu.
+r: *I’ll* = I decide now, or I think that it will happen. | I’ll = rozhoduju se právě teď, nebo si myslím, že to tak bude.
+r: *I’m meeting* Eva at six = we have arranged it. | I’m meeting = jsme domluvení.
+x: *We’re going to* move in May. | V květnu se budeme stěhovat.
+x: It’s heavy. *I’ll* help you. | Je to těžké. Pomůžu ti.
+learn: tell-plans-quiz future-quiz future-gap
+use: Rewrite the sentence | Přepiš větu | steps-goingto-2
+
+- Listening 1: pictures | Poslech 1: obrázky
+kind: listen
+short: Listening 1
+lesson: les-a2k-6
+learn: a2x-l1-sunday
+use: New words | Nová slova | words-a2-work-quiz
+
+- My, mine, me | My, mine, me
+short: My, mine, me
+topic: topic-pronouns-and-possessives.html
+r: *My, your, his, her, our, their* stand before a thing: *her* bag. | My, your, his, her, our, their stojí před věcí.
+r: *Mine, yours, hers, ours* stand alone: This bag is *hers*. | Mine, yours, hers, ours stojí samostatně.
+r: After a verb or a preposition: *me, him, her, us, them*. Wait for *us*! | Po slovese a předložce: me, him, her, us, them.
+x: Is this *your* phone? No, it’s *his*. | To je tvůj telefon? Ne, jeho.
+x: I have *my own* room. | Mám vlastní pokoj.
+learn: pron-quiz pron-gap pn-own-circle
+use: Rewrite the sentence | Přepiš větu | pn-own-write
+long: 1
+mark: 12
+
+- Part 2: who is it? | Část 2: kdo to je?
+kind: read
+short: Part 2
+lesson: les-a2k-2
+learn: a2x-r2-camps
+use: Spelling | Pravopis | words-a2-school-gap
+
+- Can, must, have to, should | Can, must, have to, should
+short: Can, must, should
+topic: topic-modal-verbs.html
+r: *Mustn’t* = it isn’t allowed. *Don’t have to* = it isn’t necessary, but you can. | Mustn’t = nesmíš. Don’t have to = nemusíš, ale můžeš.
+r: *Should* = it’s a good idea: You *should* rest. | Should = bylo by to dobré.
+r: After can, must and should there is *no to*: I can *swim*. | Po can, must a should není to.
+x: You *don’t have to* wait for me. | Nemusíš na mě čekat.
+x: You *mustn’t* smoke here. | Tady se nesmí kouřit.
+learn: tell-rules-quiz have-to-quiz sh-advice-circle
+use: Rewrite the sentence | Přepiš větu | rq-fix-write
+
+- Ten words: phones and computers | Deset slov: telefony a počítače
+short: Technology
+words: words-a2-tech
+use: Spelling | Pravopis | spell-plural-quiz
+long: 1
+mark: 13
+
+- Listening 4: short recordings | Poslech 4: krátké nahrávky
+kind: listen
+short: Listening 4
+lesson: les-a2k-9
+learn: a2x-l4-saturday
+use: Spelling | Pravopis | words-a2-work-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: schools-2
+
+= The last round | Poslední kolo | talk about your experience and give reasons | mluvit o tom, co máš za sebou, a říct proč | Free time and health
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 4: choose the word | Část 4: vyber slovo
+kind: read
+short: Part 4
+lesson: les-a2k-4
+learn: a2x-r4-giraffe
+use: New words | Nová slova | words-a2-freetime-quiz
+
+- Have you ever been to London? | Byl jsi někdy v Londýně?
+short: Have you ever
+topic: topic-present-perfect.html
+r: *I’ve been* to London = I have this experience. You don’t say when. | I’ve been to London = mám to zažité. Neříkáš kdy.
+r: When you say *when*, use the past simple: I *went* there *in May*. | Když řekneš kdy, použij minulý čas prostý.
+r: *I’ve lost* my keys = I haven’t got them now. | I’ve lost my keys = teď je nemám.
+x: *Have* you *ever eaten* sushi? | Jedl jsi někdy sushi?
+x: I *haven’t finished yet*. | Ještě jsem neskončil.
+learn: tell-have-you-ever-quiz pp-basic-quiz have-you-ever-gap
+use: Rewrite the sentence | Přepiš větu | steps-pp-2
+
+- Listening 2: notes | Poslech 2: poznámky
+kind: listen
+short: Listening 2
+lesson: les-a2k-7
+learn: a2x-l2-week
+use: New words | Nová slova | words-a2-health-quiz
+
+- Too cold, warm enough | Too cold, warm enough
+short: Too and enough
+topic: topic-so-such-too-enough.html
+r: *Very* hot = a lot, but it’s OK. *Too* hot = there is a problem. | Very hot = hodně, ale v pořádku. Too hot = je to problém.
+r: *Enough* stands after an adjective, but before a thing: warm *enough*, *enough* money. | Enough stojí po přídavném jménu, ale před věcí.
+r: *Too many* people, *too much* noise. | Too many k tomu, co spočítáš, too much k ostatnímu.
+x: This coat is *too big* for me. | Ten kabát je mi velký.
+x: He isn’t *old enough* to drive. | Na řízení ještě není dost starý.
+learn: tell-too-enough-quiz too-enough-quiz too-enough-gap
+use: Rewrite the sentence | Přepiš větu | mistake-05-fix
+long: 1
+mark: 12
+
+- Part 3: a longer text | Část 3: delší text
+kind: read
+short: Part 3
+lesson: les-a2k-3
+learn: a2x-r3-island
+use: Spelling | Pravopis | words-a2-freetime-gap
+
+- Because, so, but, or | Because, so, but, or
+short: Because, so, but
+topic: topic-linking-words.html
+r: *Because* gives the reason: I went home *because* I was tired. | Because uvádí důvod.
+r: *So* gives the result: I was tired, *so* I went home. | So uvádí výsledek.
+r: *But* = something different comes now. *Or* = one of the two. | But = přijde něco jiného. Or = jedno z těch dvou.
+x: It was raining, *so* we took a taxi. | Pršelo, tak jsme jeli taxíkem.
+x: I like tea, *but* I don’t like coffee. | Čaj mám rád, ale kávu ne.
+learn: tell-because-so-quiz conjunctions-quiz
+use: Rewrite the sentence | Přepiš větu | wo-fix-write
+
+- Ten words: on holiday | Deset slov: na dovolené
+short: On holiday
+words: words-a2-holiday
+use: Spelling | Pravopis | spr-ing-circle
+long: 1
+mark: 13
+
+- Listening 5: match | Poslech 5: přiřaď
+kind: listen
+short: Listening 5
+lesson: les-a2k-10
+learn: a2x-l5-radio
+use: Spelling | Pravopis | words-a2-health-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: key-2

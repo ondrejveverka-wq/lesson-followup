@@ -1,0 +1,184 @@
+# hid-les-b1p-7-easy | B1 | B1 Preliminary: exam practice | Lesson, Listening Part 1: an easy one | Lekce, poslech 1: lehká | Choose the right picture.
+before: Say the names of the pictures first.
+same: hid-les-mat-1-easy
+? What is the woman going to drink? | pic:1f95b milk | pic:1f375 tea | pic:2615 coffee | Co bude žena pít? | “Could I just have a glass of milk?” | Chce jen sklenici mléka.
+
+# hid-les-b1p-7-exam | B1 | B1 Preliminary: exam practice | Lesson, Listening Part 1: like in the exam | Lekce, poslech 1: jako u zkoušky | Choose the right picture.
+before: Say the names of the pictures first. You will hear about all three.
+same: hid-les-mat-1-exam
+? What did the man do with his brother’s children? | pic:1f3ca swimming | pic:26f7 skiing | pic:1f6b4 cycling | Co muž dělal s bratrovými dětmi? | There was no snow, the bike broke, and then they “went to the swimming pool with his kids”. | Sníh nebyl, kolo se rozbilo, a tak šli s dětmi plavat.
+
+# hid-les-b1p-8-easy | B1 | B1 Preliminary: exam practice | Lesson, Listening Part 2: an easy one | Lekce, poslech 2: lehká | Choose A, B or C.
+before: Read the question and the three answers first.
+same: hid-les-mat-4-easy
+? Why is Mrs Green calling? | A dog is in her garden. | She has lost her dog. | She would like to buy some flowers. | Proč paní Greenová volá? | “Your dog’s in my garden again.” | Sousedův pes je zase u ní na zahradě.
+
+# hid-les-b1p-8-exam | B1 | B1 Preliminary: exam practice | Lesson, Listening Part 2: like in the exam | Lekce, poslech 2: jako u zkoušky | Choose A, B or C.
+before: Read the question and the three answers first.
+same: hid-les-mat-4-exam
+? What do they both agree about the bus? | It is a good choice, although it is slow. | It is too slow for them. | It is more expensive than the car. | Na čem se oba shodnou? | It takes five hours, but “it’s a third of the price, and we can sleep on the way”, and the man says “Fine”. | Jede pět hodin, ale stojí třetinu a dá se v něm spát. Muž souhlasí.
+
+# hid-les-b1p-9-easy | B1 | B1 Preliminary: exam practice | Lesson, Listening Part 3: an easy one | Lekce, poslech 3: lehká | Complete the notes with one or two words, a number, a date or a time.
+before: What is missing: a number, a day or a place?
+same: hid-les-mat-3-easy
+= Meet in front of the ___ | post office | Sraz před… | “We’ll meet in front of the post office”. “The” is already there, so don’t write it again. | Sraz je před poštou. „The“ už ve větě je, nepiš ho znovu.
+
+# hid-les-b1p-9-exam | B1 | B1 Preliminary: exam practice | Lesson, Listening Part 3: like in the exam | Lekce, poslech 3: jako u zkoušky | Complete the notes with one or two words, a number, a date or a time.
+before: What is missing: a number, a day or a place? You will hear three prices.
+same: hid-les-mat-3-exam
+= Price of a ticket this Friday: £___ | 5.50; 5,50; 5:50; five pounds fifty; five fifty; £5.50; £5,50 | Cena lístku tento pátek | Nine and seven are the usual prices: this Friday “everybody pays only five pounds fifty”. | Devět a sedm jsou běžné ceny, tento pátek platí všichni 5,50.
+
+# hid-les-b1p-10-easy | B1 | B1 Preliminary: exam practice | Lesson, Listening Part 4: an easy one | Lekce, poslech 4: lehká | Choose A, B or C.
+before: Read the question first.
+same: hid-les-mat-2-easy
+? Who is in the photo? | the man’s cousin | the man’s sister | the man’s brother | Kdo je na fotce? | “That’s my cousin Eva.” | Je to jeho sestřenice Eva.
+
+# hid-les-b1p-10-exam | B1 | B1 Preliminary: exam practice | Lesson, Listening Part 4: like in the exam | Lekce, poslech 4: jako u zkoušky | Choose A, B or C.
+before: Read the question first. Listen for what the woman thinks now.
+same: hid-les-mat-2-exam
+? How does the woman feel about moving? | She is glad that she did it. | She is sorry that she did it. | She isn’t sure yet. | Jak se žena dívá na své stěhování? | “Now you couldn’t pay me to go back.” She felt sorry only for a week. | Zpátky by nešla ani za peníze. Litovala jen asi týden.
+
+# hid-b1p-check-7 | B1 | B1 Preliminary: exam practice | First check, Listening Part 1: choose a picture | První test, poslech 1: vyber obrázek | Choose the right picture.
+before: You will hear two short recordings. Choose one picture for each.
+same: hid-mat-check-1
+? 1. What does the woman need from the shop? | pic:1f95a an egg | pic:1f95b milk | pic:1f34e an apple | Co žena potřebuje z obchodu? | “There’s only one egg left.” She has milk, and her mum gave her apples. | Má už jen jedno vejce. Mléko má a jablka dostala od mámy.
+? 2. What animal lives in the girl’s flat? | pic:1f41f a fish | pic:1f415 a dog | pic:1f408 a cat | Jaké zvíře žije u dívky v bytě? | The flat is too small for a dog, and her brother gets ill from cats: “we got two fish”. | Na psa je byt malý a bratrovi je z koček špatně. Mají dvě rybičky.
+
+# hid-b1p-check-8 | B1 | B1 Preliminary: exam practice | First check, Listening Part 2: short conversations | První test, poslech 2: krátké rozhovory | Choose A, B or C.
+before: You will hear two short recordings. Choose one answer for each.
+same: hid-mat-check-4
+? 1. What does Emma want Paul to do? | look for something in his kitchen | bring her glasses to school | cook with her again | Co chce Emma po Paulovi? | “On your kitchen table” … “Could you have a look, please?” | Má se podívat na svůj kuchyňský stůl.
+? 2. Why doesn’t the man take tickets for the second film? | It starts too late. | It is sold out. | He has seen it already. | Proč si muž nekoupí lístky na druhý film? | Half past nine is “too late for us”. The first film is the one with no tickets left. | Půl desáté je pro ně moc pozdě. Vyprodaný je ten první film.
+
+# hid-b1p-check-9 | B1 | B1 Preliminary: exam practice | First check, Listening Part 3: complete the notes | První test, poslech 3: doplň poznámky | Complete the notes with one or two words, a number, a date or a time.
+before: You will hear a message from a zoo. Write one or two words, a number or a time.
+same: hid-mat-check-3
+= This Saturday the zoo opens at ___ | 9; nine; 9:00; 9.00; 9 o’clock; nine o’clock; 9 am; 9 a.m. | Tuto sobotu zoo otevírá v… | “This Saturday we’re opening at nine”. Ten is the usual time. | Tuto sobotu v devět, jinak v deset.
+= At two o’clock visitors can feed the ___ | giraffes; giraffe | Ve dvě můžou návštěvníci krmit… | Come at two “if you’d like to feed the giraffes”. | Žirafy.
+
+# hid-b1p-check-10 | B1 | B1 Preliminary: exam practice | First check, Listening Part 4: a conversation | První test, poslech 4: rozhovor | Choose A, B or C.
+before: You will hear two people talking about a holiday.
+same: hid-mat-check-2
+? 1. Why did the woman stay in the village? | There was a problem with the car. | She didn’t like Rome. | The hotel was cheap. | Proč žena zůstala ve vesnici? | “The car broke down on the second day.” | Druhý den se porouchalo auto.
+? 2. How does she feel about the holiday? | She enjoyed it very much. | She is sad that she didn’t see more. | She was a little bored. | Jak se na dovolenou dívá? | “Not at all” … “I haven’t had such a good time for years.” | Vůbec jí to není líto, tak dobře se roky neměla.
+
+# hid-b1p-test-7 | B1 | B1 Preliminary: exam practice | Our test, Listening Part 1: seven pictures | Náš test, poslech 1: sedm obrázků | Choose the right picture.
+before: You will hear seven short recordings. Choose one picture for each.
+Man/m1: One. Shall I put the fish in the oven?
+Woman/f1: I gave it to the cat, sorry. It smelled strange.
+Man/m1: Then let’s order a pizza.
+Woman/f1: We had one yesterday. There’s still some of Mum’s soup in the freezer.
+Man/m1: Perfect. I’ll get the bowls.
+Anna/f1: Two. Hi Greg, it’s Anna. You don’t need to drive me to the airport tomorrow. I wanted to go by train, but they’re repairing the line this week. There’s a bus, but it leaves at four in the morning, and I’m not that brave. My boss is paying, so I’ve ordered a taxi. See you in two weeks.
+Man/m1: Three. And now the weather. The rain that we’ve had all week is finally moving away. Tomorrow will be cold but bright, with sunshine from morning till evening, so get your bikes out. And do it soon, because the first snow is coming on Monday night.
+Woman/f1: Four. Is that Adam I can hear? He’s getting really good on the violin.
+Man/m1: That’s his sister. Adam gave up the violin after a month.
+Woman/f1: And the guitar you bought him?
+Man/m1: It’s under his bed. He’s found some old drums, and he practises in the garage every day.
+Woman/f1: Your poor neighbours!
+Woman/f1: Five. Something was eating the cat’s food last night. I thought it was a hedgehog.
+Man/m1: We haven’t had a hedgehog here for years.
+Woman/f1: So I waited at the window with the light off. And there was a fox, sitting there like a guest in a restaurant.
+Man/m1: And where was the cat?
+Woman/f1: Under my bed.
+Man/m1: Six. The flat’s nearly ready. The bed came on Tuesday, and your old mirror looks great in the hall.
+Woman/f1: And where do you sit?
+Man/m1: On a box. I’m going to look for some chairs this afternoon. Do you want to come?
+Woman/f1: Only if you buy me a coffee.
+Girl/f1: Seven. Grandpa, is it true that you wanted to be a police officer?
+Man/m1: When I was six. Then I wanted to be a cook, because cooks are never hungry.
+Girl/f1: So you worked in a kitchen?
+Man/m1: No, I built houses. This one too. That’s why the door doesn’t close.
+? 1. What are they going to have for dinner? | pic:1f35c soup | pic:1f41f fish | pic:1f355 pizza | Co budou mít k večeři? | The cat had the fish and they had pizza yesterday: “There’s still some of Mum’s soup.” | Rybu dostala kočka a pizza byla včera. Zbývá mámina polévka.
+? 2. How is Anna going to get to the airport? | pic:1f695 a taxi | pic:1f686 a train | pic:1f68c a bus | Jak se Anna dostane na letiště? | “I’ve ordered a taxi.” No trains are running and the bus leaves too early. | Objednala si taxi. Vlak nejede a autobus odjíždí moc brzy.
+? 3. What will the weather be like tomorrow? | pic:2600 sunny | pic:1f327 rainy | pic:2744 snowy | Jaké bude zítra počasí? | Tomorrow there will be “sunshine from morning till evening”. The rain is leaving and the snow comes on Monday. | Zítra bude svítit slunce. Déšť odchází a sníh přijde až v pondělí.
+? 4. What does Adam play now? | pic:1f941 drums | pic:1f3bb a violin | pic:1f3b8 a guitar | Na co Adam hraje teď? | “He’s found some old drums.” The violin is his sister. | Našel staré bubny. Na housle hraje jeho sestra.
+? 5. What was eating the cat’s food? | pic:1f98a a fox | pic:1f994 a hedgehog | pic:1f408 a cat | Kdo jedl kočce jídlo? | She thought it was a hedgehog, but “there was a fox”. | Myslela si, že ježek, ale byla to liška.
+? 6. What does the man still need for his flat? | pic:1fa91 chairs | pic:1f6cf a bed | pic:1fa9e a mirror | Co muž do bytu ještě potřebuje? | He sits on a box, so he is going “to look for some chairs”. | Sedí na krabici, a tak jde hledat židle.
+? 7. What was Grandpa’s job? | pic:1f477 a builder | pic:1f46e a police officer | pic:1f9d1-200d-1f373 a cook | Čím byl děda? | “No, I built houses.” | Stavěl domy.
+w freezer | the very cold part of a fridge | It’s in the freezer. | mrazák
+w give up | stop doing something | Adam gave up the violin. | nechat něčeho, vzdát
+w bright | with a lot of sunshine | Cold but bright. | jasno
+ask: How do you usually get to the airport or the station?
+
+# hid-b1p-test-8 | B1 | B1 Preliminary: exam practice | Our test, Listening Part 2: six short conversations | Náš test, poslech 2: šest krátkých rozhovorů | Choose A, B or C.
+before: You will hear six short conversations. Choose one answer for each.
+Woman/f1: One. Did you enjoy the film?
+Man/m1: The music was fantastic. I’m going to look for it online.
+Woman/f1: Me too. But I’m still not sure who the man in the car was.
+Man/m1: Nobody is! I thought it was just me. They should have explained it.
+Woman/f1: At least it wasn’t too long.
+Man/m1: Two. You look tired. Is it the new job?
+Woman/f1: No, the job’s fine, and the people are lovely. It’s the journey. I spend three hours a day on the bus.
+Man/m1: Couldn’t you move closer?
+Woman/f1: I’m looking at a flat tonight.
+Woman/f1: Three. I’d like to return this jacket, please.
+Man/m1: Of course. Is it too small?
+Woman/f1: It fits perfectly. My husband bought it for me, and he didn’t notice that I’ve got the same one at home.
+Man/m1: Well, he knows what you like.
+Man/m1: Four. I’m thinking of joining your running group.
+Woman/f1: Great! But come to the park with me first, on Sundays, nice and slow. The group’s really fast, and if you try to keep up in your first month, you’ll hurt your knees.
+Man/m1: OK, no hurry then.
+Woman/f1: Five. Are you coming to Lenka’s party?
+Man/m1: I can’t. I promised my sister I’d look after her kids.
+Woman/f1: Bring them! There’s a garden and a dog.
+Man/m1: Really? In that case I’ll call Lenka and ask if it’s OK.
+Man/m1: Six. So, how was your first driving lesson?
+Woman/f1: I was sure I’d crash into something. I didn’t sleep all night. And then the teacher was so calm that after ten minutes I forgot to be nervous. I even sang.
+Man/m1: You sang?
+Woman/f1: He asked me to stop.
+? 1. What do they both say about the film? | It was difficult to understand. | It was too long. | The music was boring. | Co oba říkají o filmu? | She doesn’t know who the man was, and he says: “They should have explained it.” | Ona neví, kdo byl ten muž, a on říká, že to měli vysvětlit.
+? 2. What is the woman’s problem? | She lives too far from her work. | The people at work are unfriendly. | Her job is too difficult. | Jaký má žena problém? | “It’s the journey. I spend three hours a day on the bus.” | Tři hodiny denně stráví v autobuse.
+? 3. Why is the woman returning the jacket? | She already has one like it. | It is the wrong size. | She doesn’t like the colour. | Proč žena vrací bundu? | “I’ve got the same one at home.” It fits perfectly. | Stejnou už doma má. Velikost sedí.
+? 4. What does the woman tell the man to do? | start with something easier | run with the group straight away | see a doctor about his knees | Co žena muži radí? | “Come to the park with me first” … “nice and slow.” | Nejdřív s ní pomalu do parku.
+? 5. What is the man going to do next? | speak to Lenka | go to the party alone | call his sister | Co muž udělá teď? | “I’ll call Lenka and ask if it’s OK.” | Zavolá Lence a zeptá se.
+? 6. How did the woman feel during the lesson? | more relaxed than she had expected | as nervous as the night before | angry with the teacher | Jak se žena při hodině cítila? | “After ten minutes I forgot to be nervous.” | Po deseti minutách zapomněla být nervózní.
+w journey | the time and way from one place to another | It’s the journey. | cesta
+w fit | be the right size | It fits perfectly. | sedět, padnout
+w keep up | go as fast as somebody else | If you try to keep up | stačit někomu
+ask: What was the last film you didn’t understand?
+
+# hid-b1p-test-9 | B1 | B1 Preliminary: exam practice | Our test, Listening Part 3: a camp for young cooks | Náš test, poslech 3: tábor pro mladé kuchaře | Complete the notes with one or two words, a number, a date or a time.
+before: You will hear a woman talking about a summer camp. Complete the notes.
+Olivia/f1: Welcome, everybody, and thank you for coming to hear about our summer camp for young cooks. My name’s Olivia, and I’ll tell you what a week with us looks like.
+Olivia/f1: The camp used to take place in a school, but last year we found something much nicer: an old farm. It’s only five kilometres from the town, and it has the largest kitchen I’ve ever seen.
+Olivia/f1: There’ll be three camps this year. The one in June is already full, and so is the one in August, but we still have some places in July.
+Olivia/f1: You don’t need to bring any knives or pans. We’ll lend you everything. What you do need is a good pair of shoes, because a kitchen floor is often hot and wet. Sandals aren’t allowed.
+Olivia/f1: Every morning we’ll cook lunch together, and in the afternoons you’ll learn from local people. On Tuesday we’ll bake bread with a baker, and on Thursday a fisherman will take us to the lake.
+Olivia/f1: On the last evening you’ll cook a big dinner for your families. Last year there were sixty people at the table, and nobody went home hungry.
+Olivia/f1: The price is two hundred and forty pounds. If you book before the end of March, you’ll pay thirty pounds less.
+= Place: an old ___ | farm | Místo: stará… | “We found something much nicer: an old farm.” The school was before. | Dřív to byla škola, teď stará farma.
+= There are still places in the month of ___ | July | Volná místa jsou ještě v měsíci… | June and August are full, “but we still have some places in July”. | Červen a srpen jsou plné, místa jsou v červenci.
+= Bring a good pair of ___ | shoes | Vezmi si dobré… | “What you do need is a good pair of shoes.” They lend you everything else. | Potřebuješ dobré boty. Všechno ostatní ti půjčí.
+= On Thursday: a trip to the ___ | lake | Ve čtvrtek: výlet k… | On Tuesday there is bread, and on Thursday “a fisherman will take us to the lake”. | V úterý pečou chleba, ve čtvrtek jedou s rybářem k jezeru.
+= On the last evening: a dinner for your ___ | families; family | Poslední večer: večeře pro tvou… | “You’ll cook a big dinner for your families.” | Vaří se večeře pro rodiny.
+= Full price: £___ | 240; two hundred and forty; two hundred forty; £240 | Plná cena | “The price is two hundred and forty pounds.” Thirty pounds less is for people who book early. | Plná cena je 240 liber. O třicet méně platí, kdo se přihlásí brzy.
+w take place | happen | The camp used to take place in a school. | konat se
+w lend | give something to somebody for a short time | We’ll lend you everything. | půjčit (někomu)
+w local | from this area | You’ll learn from local people. | místní
+ask: Would you like to go to a camp like this?
+
+# hid-b1p-test-10 | B1 | B1 Preliminary: exam practice | Our test, Listening Part 4: the postman on skis | Náš test, poslech 4: pošťák na lyžích | Choose A, B or C.
+before: You will hear an interview with a postman called Marek Hora.
+Host/f1: Today I’m talking to Marek Hora, a postman with an unusual way to work. Marek, you deliver letters on skis?
+Marek/m1: From December to March, yes. There are eleven houses above our village, and the road’s closed in winter. My boss offered me a snow scooter, but it’s noisy and it frightens the animals in the forest. So I said I’d rather ski.
+Host/f1: Had you always wanted to be a postman?
+Marek/m1: Not at all. I was a ski teacher, and quite a good one. The money was better, too. But I said the same ten sentences all day long, and one morning I just couldn’t say them any more.
+Host/f1: What was your first winter like?
+Marek/m1: I was ready for the cold, and I knew I’d be tired. What I wasn’t ready for was the cake. Everybody invites you in, and you can’t say no in one house and yes in the next. I put on six kilos.
+Host/f1: So people are glad to see you.
+Marek/m1: They are, and not because of the post. Old Mrs Vlk gets one letter a month, but I stop there every day. I bring her some milk and see if she’s all right. That’s the part of the job I’d miss most.
+Host/f1: Have you ever been in danger?
+Marek/m1: Once. It was snowing so heavily that I couldn’t see my own hands. I should have waited in the last house. They’d even told me to stay. But my son had a concert, so I went on. I got home four hours later, and I’d missed it anyway.
+Host/f1: People send fewer and fewer letters. Are you worried about the future?
+Marek/m1: Not really. They send fewer letters, but more parcels. Last week I carried a lamp up the hill. I’d like to do this for another ten years, if my knees agree. After that, somebody else can eat the cake.
+? 1. Why does Marek use skis? | He doesn’t want to frighten animals. | He is faster on skis. | His boss couldn’t pay for a scooter. | Proč Marek jezdí na lyžích? | The scooter is noisy and “frightens the animals in the forest”. His boss offered him one. | Skútr je hlučný a plaší zvířata. Šéf mu ho nabízel.
+? 2. Why did he stop teaching skiing? | He was tired of saying the same things. | He didn’t earn enough. | He wasn’t good at it. | Proč přestal učit lyžování? | “I said the same ten sentences all day long.” The money was better there. | Celý den opakoval stejných deset vět. Peníze tam byly lepší.
+? 3. What surprised him in his first winter? | how much people gave him to eat | how cold it was | how tired he was | Co ho první zimu překvapilo? | “What I wasn’t ready for was the cake.” | Nebyl připravený na koláče v každém domě.
+? 4. What does he like best about his job? | helping people who live alone | being outside all day | having a lot of free time | Co má na své práci nejradši? | He visits old Mrs Vlk every day: “That’s the part of the job I’d miss most.” | Každý den se staví u staré paní Vlkové, a to by mu chybělo nejvíc.
+? 5. What does he say about the day when it snowed heavily? | It was a mistake to go on. | Nobody had told him about the danger. | He came to the concert just in time. | Co říká o dni, kdy hustě sněžilo? | “I should have waited in the last house.” | Měl počkat v posledním domě.
+? 6. How does he feel about the future? | There will be enough work for him. | He is afraid of losing his job. | He would like to do something else soon. | Jak se dívá na budoucnost? | “They send fewer letters, but more parcels.” | Dopisů je míň, ale balíků víc.
+w deliver | take letters or things to people’s homes | You deliver letters on skis? | doručovat
+w frighten | make somebody afraid | It frightens the animals. | vyplašit
+w parcel | a box that comes by post | Fewer letters, but more parcels. | balík
+ask: Would you like to have Marek’s job?

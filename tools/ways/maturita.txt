@@ -23,7 +23,7 @@ official: autumn-2025 | Autumn 2025 | Podzim 2025 | https://maturita.cermat.gov.
 official: spring-2026 | Spring 2026 | Jaro 2026 | https://maturita.cermat.gov.cz/menu/testy-a-zadani-z-predchozich-obdobi/anglicky-jazyk/testy-a-zadani-anglicky-jazyk.html
 official: autumn-2026 | Autumn 2026 | Podzim 2026 | https://maturita.cermat.gov.cz/menu/testy-a-zadani-z-predchozich-obdobi/anglicky-jazyk/testy-a-zadani-anglicky-jazyk.html
 
-= Get to know the test | Poznej test | know what the test looks like and talk about your experience | vědět, jak test vypadá, a mluvit o tom, co máš za sebou | People and family
+= Get to know the test | Poznej test | recognise every part of the test and talk about your experience | poznat každou část testu a mluvit o tom, co máš za sebou | People and family
 
 - First check | První kontrola
 take: check
@@ -408,7 +408,7 @@ r: After *did* there is no -d: Did you *use to* smoke? | Po did se d na konci ne
 r: *Be used to* + *-ing* is something else: it is normal for me. I’m *used to getting* up early. | Be used to + -ing je něco jiného: jsem na to zvyklý.
 x: There *used to be* a cinema here. | Dřív tu bývalo kino.
 x: She *isn’t used to working* at night. | Není zvyklá pracovat v noci.
-learn: used-or-past-circle beused-meaning-quiz
+learn: tell-used-to-quiz used-or-past-circle beused-meaning-quiz
 use: Rewrite the sentence | Přepiš větu | used-now-write
 long: 1
 mark: 12

@@ -1,0 +1,135 @@
+# les-a2k-1 | A2 | Part 1: notices and messages | Část 1: cedule a vzkazy
+want: You read six short texts: signs, notices, messages or emails. For each one you choose one answer out of three. One answer is one point. | Přečteš si šest krátkých textů: cedule, oznámení, vzkazy nebo e-maily. Ke každému vybereš jednu odpověď ze tří. Odpověď je za jeden bod.
+how: Ask where you can see the text and who it is for. | Zeptej se, kde takový text uvidíš a pro koho je.
+how: Say it in Czech in your own words, and only then read A, B and C. | Řekni si ho česky vlastními slovy a teprve pak si přečti A, B a C.
+how: Look at numbers and times twice. | Na čísla a časy se podívej dvakrát.
+together: “Swimming pool: no children after 7 p.m.” A: Children can swim in the afternoon. B: The pool closes at seven. C: Seven children can swim here.
+step: Who is it for? | Parents and children. | Pro rodiče a děti.
+step: What does the number mean? | A time: seven in the evening. | Čas: sedm večer.
+step: So which sentence is right? | A | A. Děti nesmějí až po sedmé, odpoledne tedy můžou. Bazén se v sedm nezavírá.
+trap: The same number or word is in the wrong answers too. | Stejné číslo nebo slovo je i ve špatných odpovědích.
+trap: “No”, “only” and “before” change everything. | „No“, „only“ a „before“ všechno změní.
+easy: hid-les-a2k-1-easy
+exam: hid-les-a2k-1-exam
+
+# les-a2k-2 | A2 | Part 2: who is it? | Část 2: kdo to je?
+want: You read about three people or three places, and then you answer seven questions. The answer is always A, B or C. | Přečteš si o třech lidech nebo místech a potom odpovíš na sedm otázek. Odpověď je vždy A, B nebo C.
+how: Read the questions first and underline the important word in each one. | Nejdřív si přečti otázky a v každé podtrhni důležité slovo.
+how: Then read text A and answer everything that you can. Do the same with B and C. | Potom čti text A a odpověz na všechno, co jde. Totéž udělej s B a C.
+how: Find the place in the text for every answer. | Ke každé odpovědi najdi místo v textu.
+together: “Who gets up early?” A: Ivan starts work at five in the morning. B: Jana likes late breakfasts. C: Petr goes to bed early.
+step: What is the important part of the question? | gets up early | „Gets up early“: brzy vstává.
+step: Who has the same word? | C: “early”. But he goes to bed early. | C: má tam „early“. Jenže brzy chodí spát.
+step: So who is it? | A | A. Kdo začíná v pět ráno, musí brzy vstávat.
+trap: The same word in the question and in the text is often a trap. | Stejné slovo v otázce a v textu bývá past.
+trap: All three people talk about the same things. Only one of them fits the whole question. | Všichni tři mluví o stejných věcech. Celé otázce odpovídá jen jeden.
+easy: hid-les-a2k-2-easy
+exam: hid-les-a2k-2-exam
+
+# les-a2k-3 | A2 | Part 3: a longer text | Část 3: delší text
+want: You read one longer text, a story or an article. There are five questions with three answers. | Přečteš si jeden delší text, příběh nebo článek. K němu je pět otázek se třemi odpověďmi.
+how: The questions follow the text. Read until you find the answer to question 1, then go on to question 2. | Otázky jdou podle textu. Čti, dokud nenajdeš odpověď na první otázku, a pak pokračuj druhou.
+how: Don’t stop at a word that you don’t know. Read to the end of the sentence. | Nezastavuj se u slova, které neznáš. Dočti větu do konce.
+how: Check the answer: where in the text does it say that? | Odpověď zkontroluj: kde přesně to v textu je?
+together: “I love my job, but I don’t like getting up at five.” What is difficult for the writer?
+step: What does the writer say about the job? | It is good. | Práce je dobrá.
+step: What comes after “but”? | Something bad. | Něco špatného.
+step: So what is difficult? | getting up early | Brzké vstávání.
+trap: Look for “but”. The answer often comes after it. | Hledej „but“. Odpověď často přijde až po něm.
+trap: An answer can be true in real life and still not be in the text. | Odpověď může být pravda v životě, a přitom v textu vůbec není.
+easy: hid-les-a2k-3-easy
+exam: hid-les-a2k-3-exam
+
+# les-a2k-4 | A2 | Part 4: choose the word | Část 4: vyber slovo
+want: You read a short text about a real person, an animal or a thing. There are six gaps and three words for each. | Přečteš si krátký text o skutečném člověku, zvířeti nebo věci. Je v něm šest mezer, do každé vybíráš ze tří slov.
+how: Read the whole text once without the gaps. | Nejdřív si přečti celý text a mezer si nevšímej.
+how: Look at the words just before and just after the gap. | Podívej se na slova těsně před mezerou a hned za ní.
+how: Put the word in and read the sentence again. | Slovo vlož a přečti si větu znovu.
+together: “She ___ a shower every morning.” A: has. B: makes. C: does.
+step: What do the three words mean in Czech? | Two of them mean “dělat”. | Dvě z nich znamenají „dělat“, čeština tedy nepomůže.
+step: Which word goes with “a shower”? | have | Říká se have a shower.
+step: So which one is it? | A | A: She has a shower every morning.
+trap: Learn words together: have a shower, make a cake, do homework, take a photo. | Uč se slova dohromady: have a shower, make a cake, do homework, take a photo.
+easy: hid-les-a2k-4-easy
+exam: hid-les-a2k-4-exam
+
+# les-a2k-5 | A2 | Part 5: write one word | Část 5: napiš jedno slovo
+want: You read one or two short emails or messages with six gaps. You write one word in each gap. | Přečteš si jeden nebo dva krátké e-maily či vzkazy se šesti mezerami. Do každé napíšeš jedno slovo.
+want: The spelling must be right. | Slovo musí být napsané správně.
+how: The missing words are small: to, the, is, do, than, because, for. | Chybějí malá slova: to, the, is, do, than, because, for.
+how: Ask what is missing. A question without “do”? A day without “on”? | Zeptej se, co chybí. Otázka bez „do“? Den bez „on“?
+how: Read the whole sentence again with your word in it. | Přečti si znovu celou větu i se svým slovem.
+together: “___ you got any brothers or sisters?”
+step: Is it a question? | Yes, there is a question mark. | Ano, na konci je otazník.
+step: Which word goes with “got”? | have | Have got = mít.
+step: So what do you write? | Have | Have. Jde o jediné slovo.
+trap: Two words are always wrong. | Dvě slova jsou vždycky špatně.
+trap: Czech often hasn’t got the small word at all: I am thirteen, a book, it is raining. | Čeština to malé slovo často vůbec nemá: I am thirteen, a book, it is raining.
+easy: hid-les-a2k-5-easy
+exam: hid-les-a2k-5-exam
+
+# les-a2k-6 | A2 | Listening Part 1: choose the picture | Poslech, část 1: vyber obrázek
+want: You hear five short conversations. For each one there is a question and three pictures. You hear everything twice. | Uslyšíš pět krátkých rozhovorů. Ke každému je otázka a tři obrázky. Všechno slyšíš dvakrát.
+how: Before the recording, say the names of the three pictures in English. | Než začne nahrávka, řekni si anglicky, co je na obrázcích.
+how: You will often hear all three. Listen for “no”, “but” and “not today”. | Často uslyšíš všechny tři. Čekej na „no“, „but“ a „not today“.
+how: The second time, check your answer. | Podruhé si odpověď zkontroluj.
+together: “Shall we go by car?” — “There’s no petrol. And the bus is late. Let’s walk.” How will they go: by car, by bus or on foot?
+step: Which pictures can you hear? | The car, the bus and walking. | Auto, autobus i chůzi.
+step: What is wrong with the car and the bus? | There is no petrol, and the bus is late. | Není benzin a autobus má zpoždění.
+step: So how will they go? | on foot | Pěšky: „Let’s walk.“
+trap: The first thing that you hear is often wrong. | První věc, kterou uslyšíš, často správná není.
+easy: hid-les-a2k-6-easy
+exam: hid-les-a2k-6-exam
+
+# les-a2k-7 | A2 | Listening Part 2: complete the notes | Poslech, část 2: doplň poznámky
+want: One person is talking. You complete five gaps in the notes with a word, a number, a date or a time. | Mluví jeden člověk. V poznámkách doplníš pět mezer: slovo, číslo, datum nebo čas.
+how: Look at the notes first. What is missing: a number, a day or a thing? | Nejdřív se podívej na poznámky. Co chybí: číslo, den, nebo věc?
+how: The notes go in the same order as the recording. | Poznámky jdou ve stejném pořadí jako nahrávka.
+how: If you hear two numbers, read the line again. Which one does it ask about? | Když uslyšíš dvě čísla, přečti si řádek znovu. Na které se ptá?
+together: Notes: “Price for children: £___”. You hear: “Tickets are ten pounds, and children pay six.”
+step: What is missing? | A price. | Cena.
+step: Which two numbers can you hear? | Ten and six. | Deset a šest.
+step: So what do you write? | 6 | 6. Deset platí dospělí.
+trap: Learn to hear the difference between thirteen and thirty. | Nauč se slyšet rozdíl mezi thirteen a thirty.
+trap: When somebody spells a name, write it letter by letter: A is “ey”, E is “ee”, I is “eye”. | Když někdo hláskuje jméno, piš ho po písmenech: A je „ej“, E je „í“, I je „aj“.
+easy: hid-les-a2k-7-easy
+exam: hid-les-a2k-7-exam
+
+# les-a2k-8 | A2 | Listening Part 3: a conversation | Poslech, část 3: rozhovor
+want: You hear two people who know each other. There are five questions with three answers. | Uslyšíš dva lidi, kteří se znají. K rozhovoru je pět otázek se třemi odpověďmi.
+how: Read the questions while you wait. You will know what the conversation is about. | Než to začne, přečti si otázky. Budeš vědět, o čem rozhovor bude.
+how: The questions go in the same order as the recording. | Otázky jdou ve stejném pořadí jako nahrávka.
+how: If you miss one, go on to the next one. You will hear it again. | Když ti jedna uteče, pokračuj další. Uslyšíš to ještě jednou.
+together: “Are you going with your sister?” — “She’s ill, so my friend Tim is coming.” Who is the speaker going with?
+step: Who do you hear about? | The sister and Tim. | O sestře a o Timovi.
+step: What is wrong with the sister? | She is ill. | Je nemocná.
+step: So who is it? | Tim | Tim.
+trap: One person asks and the other one says no. Wait for the answer. | Jeden se zeptá a druhý řekne ne. Počkej si na odpověď.
+easy: hid-les-a2k-8-easy
+exam: hid-les-a2k-8-exam
+
+# les-a2k-9 | A2 | Listening Part 4: short recordings | Poslech, část 4: krátké nahrávky
+want: You hear five short recordings. Each one has one question with three answers. | Uslyšíš pět krátkých nahrávek. Ke každé je jedna otázka se třemi odpověďmi.
+want: They ask about the main idea: what the person wants, feels or is talking about. | Ptají se na to hlavní: co člověk chce, jak se cítí nebo o čem mluví.
+how: Read the first sentence. It says who is talking. | Přečti si první větu. Říká, kdo mluví.
+how: Listen to the whole recording before you choose. | Než vybereš, poslechni si celou nahrávku.
+together: “I like the colour, and it isn’t expensive. But look, there’s a hole in it!” What is wrong with the jumper?
+step: What does the person say about the colour and the price? | They are good. | Obojí je v pořádku.
+step: What comes after “but”? | There is a hole in it. | Je v něm díra.
+step: So what is the problem? | It is broken. | Je poškozený.
+trap: The recording uses other words than the answers: “a hole in it” is “broken”. | Nahrávka používá jiná slova než odpovědi: „a hole in it“ je „broken“.
+easy: hid-les-a2k-9-easy
+exam: hid-les-a2k-9-exam
+
+# les-a2k-10 | A2 | Listening Part 5: match | Poslech, část 5: přiřaď
+want: You hear two people who know each other. You match five people, days or things with eight answers, so three are left over. | Uslyšíš dva lidi, kteří se znají. K pěti lidem, dnům nebo věcem přiřadíš odpovědi. Je jich osm, takže tři zbudou.
+how: The five things on the left come in the same order in the recording. | Pět věcí vlevo přijde v nahrávce ve stejném pořadí.
+how: Read the eight answers first and think of other words for them. | Nejdřív si přečti osm odpovědí a ke každé si vymysli jiné slovo.
+how: When you hear the next name, go on, even if you don’t know the last one. | Jakmile zazní další jméno, pokračuj, i když předchozí nevíš.
+together: “What did you buy for Dad? A book?” — “He never reads! I got him some gloves.” What is Dad’s present: something to read, something to wear or something to eat?
+step: What do you hear first? | A book. | Kniha.
+step: Is it right? | No, he never reads. | Ne, táta nikdy nečte.
+step: So what is it? | something to wear | Rukavice, tedy něco na sebe.
+trap: For every person you often hear two things. The second one is usually right. | U každého člověka často uslyšíš dvě věci. Platí většinou ta druhá.
+easy: hid-les-a2k-10-easy
+exam: hid-les-a2k-10-exam

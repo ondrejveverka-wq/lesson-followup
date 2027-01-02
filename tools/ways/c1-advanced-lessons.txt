@@ -1,0 +1,178 @@
+# les-cae-1 | C1 | Part 1: choose the word | Část 1: vyber slovo
+want: You read a short text with eight gaps and choose one of four words for each. One answer is worth one point. | Přečteš si krátký text s osmi mezerami a u každé vybereš jedno ze čtyř slov. Jedna odpověď je za jeden bod.
+want: At this level all four words often fit the grammar. The question is which one English really uses with its neighbours. | Na téhle úrovni sedí gramaticky často všechna čtyři slova. Jde o to, které angličtina s těmi kolem opravdu používá.
+how: Read the whole text once without looking at the answers. | Přečti si jednou celý text a na možnosti se nedívej.
+how: Cover the answers and say your own word for the gap. Then look for it, or for the nearest one. | Zakryj možnosti a řekni do mezery vlastní slovo. Potom ho hledej, nebo to nejbližší.
+how: Look for a fixed phrase: make a living, put to the test, take account of. | Hledej ustálené spojení: make a living, put to the test, take account of.
+together: “The film left a lasting ___ on her.” impression, effect, memory, feeling
+step: What do you already know: leave a … on somebody? | leave an impression on | leave an impression on = udělat na někoho dojem.
+step: Does “a lasting effect” exist too? | Yes, but something “has” an effect, it doesn’t “leave” it. | Ano, ale efekt něco „has“, ne „leaves“.
+step: So which word goes with both neighbours? | impression | impression
+trap: The word that you translate into Czech first is often the wrong one. | Slovo, které si jako první přeložíš do češtiny, bývá často špatně.
+trap: If you don’t know, guess and go on. A wrong answer costs nothing. | Když nevíš, tipni si a pokračuj. Za špatnou odpověď se body neodečítají.
+easy: hid-les-cae-1-easy
+exam: hid-les-cae-1-exam
+
+# les-cae-2 | C1 | Part 2: write one word | Část 2: napiš jedno slovo
+want: You read a text with eight gaps and write one word in each. | Přečteš si text s osmi mezerami a do každé napíšeš jedno slovo.
+want: They test the small words that hold a sentence together: that, which, as, for, nor, such, not. | Zkouší se malá slova, která drží větu pohromadě: that, which, as, for, nor, such, not.
+how: Read past the end of the sentence. The reason for the word is often in the next one. | Čti až za konec věty. Důvod pro to slovo bývá až v té další.
+how: If the verb stands before the subject (was the play, had I known), ask what turned it round. | Když stojí sloveso před podmětem (was the play, had I known), zeptej se, co slovosled obrátilo.
+how: Read the sentence once more with your word and ask if it makes sense, not only if it sounds good. | Přečti si větu znovu se svým slovem a zeptej se, jestli dává smysl, ne jen jestli dobře zní.
+together: “He didn’t call, ___ did he write.”
+step: Is the second half positive or negative? | Negative: he didn’t write either. | Záporná: ani nenapsal.
+step: What is strange about “did he write”? | The verb comes before the subject. | Sloveso stojí před podmětem.
+step: Which word means “and not” and turns the order round? | nor | nor = ani
+trap: Two words are always wrong, and so is a short form like “don’t”. | Dvě slova jsou vždycky špatně a zkrácený tvar jako „don’t“ také.
+trap: Every gap needs a word, so never leave one empty. | Do každé mezery nějaké slovo patří, žádnou tedy nenechávej prázdnou.
+easy: hid-les-cae-2-easy
+exam: hid-les-cae-2-exam
+
+# les-cae-3 | C1 | Part 3: change the word | Část 3: změň slovo
+want: You read a text with eight gaps. At the end of each line there is a word in capitals that you have to change. | Přečteš si text s osmi mezerami. Na konci každého řádku je slovo velkými písmeny, které musíš změnit.
+want: They want to see if you know whole families of words: clear, clarify, clarity, unclear. | Chtějí vidět, jestli znáš celé rodiny slov: clear, clarify, clarity, unclear.
+how: First decide: noun, adjective, adverb or verb? | Nejdřív rozhodni: podstatné jméno, přídavné, příslovce, nebo sloveso?
+how: Then ask two questions: is it negative, and is it plural? | Potom si polož dvě otázky: je to zápor a je to množné číslo?
+how: At this level one change is often not enough: resist, irresistible. | Na téhle úrovni jedna změna často nestačí: resist, irresistible.
+together: “The result came as a ___ to nobody.” (SURPRISE) “Her reaction was ___ calm.” (SURPRISE)
+step: What stands after “as a” in the first sentence? | A noun, and the word is a noun already: surprise. | Podstatné jméno, a to slovo už jím je: surprise.
+step: Would the exam give you that? | No, you always have to change the word. | Ne, slovo musíš vždycky změnit.
+step: And what stands before “calm”? | An adverb: surprisingly | Příslovce: surprisingly.
+trap: The word is right, but the meaning is the opposite. Always look for “but”, “however” or “without”. | Slovo je správně, ale význam je opačný. Vždycky hledej „but“, „however“ nebo „without“.
+trap: One wrong letter means no point. | Jedno špatné písmeno a bod je pryč.
+easy: hid-les-cae-3-easy
+exam: hid-les-cae-3-exam
+
+# les-cae-4 | C1 | Part 4: say it in another way | Část 4: řekni to jinak
+want: You get six sentences and finish a second one so that it means the same. You must use the word in capitals. | Dostaneš šest vět a dokončíš druhou větu tak, aby znamenala totéž. Musíš použít slovo velkými písmeny.
+want: You write three to six words. Each sentence has two halves, and each half is worth one point. | Napíšeš tři až šest slov. Každá věta má dvě půlky a za každou je jeden bod.
+how: Ask which grammar or phrase the word belongs to: wish, until, point, no sooner. | Zeptej se, ke které gramatice nebo spojení to slovo patří: wish, until, point, no sooner.
+how: Underline everything in the first sentence, and check that nothing is missing in yours. | Podtrhni si v první větě všechno důležité a zkontroluj, že v té tvojí nic nechybí.
+how: Count your words. A short form counts as two: didn’t = did not. | Spočítej slova. Zkrácený tvar se počítá jako dvě: didn’t = did not.
+together: “Nobody expected her to win.” (SURPRISE) “It ___ everybody when she won.”
+step: Which phrase do you know with “surprise”? | come as a surprise | come as a surprise = být překvapením.
+step: What comes after it, before “everybody”? | to | to
+step: So what do you write, and in which tense? | came as a surprise to | came as a surprise to
+trap: Don’t change the word in capitals, not even one letter. | Slovo velkými písmeny neměň, ani o jedno písmeno.
+trap: Don’t add new information. “She was very surprised” isn’t the same as “she was surprised”. | Nepřidávej nic navíc. „She was very surprised“ není totéž co „she was surprised“.
+trap: Write half of it if you don’t know the rest. Half is one point. | Když nevíš všechno, napiš aspoň půlku. Je za ni jeden bod.
+easy: hid-les-cae-4-easy
+exam: hid-les-cae-4-exam
+
+# les-cae-5 | C1 | Part 5: a long text | Část 5: dlouhý text
+want: You read one long text and answer six questions with four answers each. Every answer is worth two points. | Přečteš si jeden dlouhý text a odpovíš na šest otázek, každá má čtyři možnosti. Jedna odpověď je za dva body.
+want: They don’t ask what happened. They ask what the writer thinks, feels or only suggests. | Neptají se, co se stalo. Ptají se, co si autor myslí, co cítí nebo co jen naznačuje.
+how: The questions go in the order of the text. Read the first question, then read until you find the answer. | Otázky jdou v pořadí textu. Přečti si první otázku a čti, dokud nenajdeš odpověď.
+how: Answer in your own words before you look at A, B, C and D. | Než se podíváš na A, B, C a D, odpověz si vlastními slovy.
+how: For each wrong answer, say why it is wrong: too strong, not in the text, or true but about something else. | U každé špatné odpovědi si řekni, proč je špatně: je moc silná, v textu není, nebo je pravdivá, ale o něčem jiném.
+together: “My first review was so kind that I framed it. It took me a year to notice that the critic had got my name wrong.”
+step: What did the writer feel first? | Proud. | Hrdost.
+step: What does the second sentence do? | It makes fun of that feeling. | Dělá si z toho pocitu legraci.
+step: So what does the writer suggest? | The critic hadn’t paid much attention. | Že kritik moc pozorný nebyl.
+trap: The right answer almost never uses the same words as the text. | Správná odpověď skoro nikdy nepoužívá stejná slova jako text.
+trap: Answers with “all”, “never” or “only” are often too strong. | Odpovědi se slovy „all“, „never“ nebo „only“ bývají moc silné.
+easy: hid-les-cae-5-easy
+exam: hid-les-cae-5-exam
+
+# les-cae-6 | C1 | Part 6: who agrees with whom? | Část 6: kdo s kým souhlasí?
+want: You read four short texts about the same topic and answer four questions. Every answer is worth two points. | Přečteš si čtyři krátké texty na stejné téma a odpovíš na čtyři otázky. Jedna odpověď je za dva body.
+want: They ask you to compare: who shares A’s opinion, who disagrees with B? | Chtějí po tobě srovnání: kdo má stejný názor jako A, kdo nesouhlasí s B?
+how: Read the questions first. Each of them is about one small point, for example the cost. | Nejdřív si přečti otázky. Každá se týká jedné konkrétní věci, třeba ceny.
+how: For that point, find the sentence in all four texts and put a plus or a minus next to it. | Ke každé té věci najdi větu ve všech čtyřech textech a napiš k ní plus, nebo minus.
+how: Only then look for the same or the different sign. | Teprve potom hledej stejné, nebo opačné znaménko.
+together: A: “The new library is too big, but I love the light.” B: “It is dark and far too big.” Who disagrees with A about the light?
+step: What does A think about the light? | Plus: “I love the light”. | Plus: světlo se mu líbí.
+step: And B? | Minus: “it is dark”. | Minus: je tam tma.
+step: Do they disagree about everything? | No, both say that it is too big. Only the light counts here. | Ne, oba říkají, že je moc velká. Tady se počítá jen světlo.
+trap: Two people can agree about the topic and disagree about the one point in the question. | Dva lidé se můžou shodnout na tématu, ale neshodnout na té jedné věci z otázky.
+trap: One text can be the answer twice, and another one never. | Jeden text může být odpovědí dvakrát a jiný ani jednou.
+easy: hid-les-cae-6-easy
+exam: hid-les-cae-6-exam
+
+# les-cae-7 | C1 | Part 7: missing paragraphs | Část 7: chybějící odstavce
+want: Six paragraphs are missing from a text. You get seven and put six of them back. Every answer is worth two points. | V textu chybí šest odstavců. Dostaneš jich sedm a šest z nich vrátíš zpátky. Jedna odpověď je za dva body.
+want: They want to see that you follow how the story or the argument goes on. | Chtějí vidět, že dokážeš sledovat, jak příběh nebo úvaha pokračuje.
+how: Read the text with the gaps first, so that you know the whole story. | Nejdřív si přečti text s mezerami, ať znáš celý příběh.
+how: Look at the last line before the gap and the first line after it. | Podívej se na poslední řádek před mezerou a na první řádek za ní.
+how: Look for words that point back: this, she, the letter, by then, none of this. | Hledej slova, která ukazují zpátky: this, she, the letter, by then, none of this.
+together: “He opened the box. (1) ___ She had been looking for it for years.” A: “Inside was a ring.” B: “His sister went pale.”
+step: Who is “she” after the gap? | We need a woman in the gap. | V mezeře musí být nějaká žena.
+step: Which paragraph has one? | B: his sister | B: his sister
+step: What is “it”? | The thing in the box. B fits, and A has nobody for “she”. | Věc z krabice. Sedí B, v A není nikdo, na koho by „she“ ukazovalo.
+trap: The extra paragraph is about the same topic, but nothing points to it. | Odstavec navíc je na stejné téma, ale nic na něj nenavazuje.
+trap: When one answer changes, check the others too. | Když jednu odpověď změníš, zkontroluj i ostatní.
+easy: hid-les-cae-7-easy
+exam: hid-les-cae-7-exam
+
+# les-cae-8 | C1 | Part 8: who says what? | Část 8: kdo co říká?
+want: You read several short texts, or one text in parts, and find the right one for ten sentences. Each is worth one point. | Přečteš si několik krátkých textů, nebo jeden rozdělený na části, a najdeš ten správný k deseti větám. Každá je za jeden bod.
+want: The sentence says with other words what is hidden in the text. | Věta říká jinými slovy to, co je schované v textu.
+how: Read the ten sentences first and underline the important word in each. | Nejdřív si přečti těch deset vět a v každé podtrhni důležité slovo.
+how: Then read one text at a time and look for all ten ideas in it. | Potom čti vždy jeden text a hledej v něm všech deset myšlenek.
+how: Leave the difficult ones for the end. By then you know the texts. | Těžké si nech na konec. To už budeš texty znát.
+together: “Who was helped by a coincidence?” A: “I missed my train, and on the next one I sat next to my future boss.” B: “I wrote to sixty firms.”
+step: What is a coincidence? | Something that happens by chance. | Něco, co se stane náhodou.
+step: Does A use the word? | No, A only tells the story. | Ne, jen vypráví, co se stalo.
+step: So who is it? | A: the missed train led to the job. | A: k práci vedl zmeškaný vlak.
+trap: The same word in the sentence and in the text is often a trap. | Stejné slovo ve větě a v textu bývá past.
+trap: Keep about fifteen minutes for this part. Ten points are easy to lose at the end. | Nech si na tuhle část asi patnáct minut. O deset bodů se na konci snadno přijde.
+easy: hid-les-cae-8-easy
+exam: hid-les-cae-8-exam
+
+# les-cae-9 | C1 | Listening 1: three conversations | Poslech 1: tři rozhovory
+want: You hear three short conversations between two people and answer two questions about each. One answer is worth one point. | Uslyšíš tři krátké rozhovory dvou lidí a ke každému odpovíš na dvě otázky. Jedna odpověď je za jeden bod.
+want: They ask about opinions, feelings and reasons, and often only about one of the two people. | Ptají se na názory, pocity a důvody, a často jen u jednoho z těch dvou.
+how: Underline in the question who it is about: the man or the woman? | Podtrhni si v otázce, o koho jde: o muže, nebo o ženu?
+how: The first time, listen for the whole idea. The second time, check the two answers that are left. | Napoprvé poslouchej celou myšlenku. Napodruhé si ověř dvě odpovědi, které zbyly.
+together: “The food was wonderful, and the waiter knew everything about it. It was just that he told us everything.”
+step: What was good? | The food. | Jídlo.
+step: What did the person not like? | The waiter talked too much. | Číšník moc mluvil.
+step: Did they say so? | No. You hear it in “it was just that”. | Ne. Prozradí to „it was just that“.
+trap: One person says something, and the other one disagrees. Don’t mix up whose opinion it is. | Jeden něco řekne a druhý nesouhlasí. Nespleť si, čí je to názor.
+trap: Polite people criticise quietly. | Zdvořilí lidé kritizují potichu.
+easy: hid-les-cae-9-easy
+exam: hid-les-cae-9-exam
+
+# les-cae-10 | C1 | Listening 2: complete the sentence | Poslech 2: doplň větu
+want: You hear one person talking for about three minutes and complete eight sentences. One gap is worth one point. | Uslyšíš jednoho člověka, který mluví asi tři minuty, a doplníš osm vět. Jedna mezera je za jeden bod.
+want: You write one to three words, and you write exactly what you hear. | Píšeš jedno až tři slova, a to přesně ta, která uslyšíš.
+how: Before you listen, guess what kind of word is missing: a person, a place, a feeling? | Před poslechem odhadni, co v mezeře chybí: osoba, místo, pocit?
+how: The sentences go in the order of the talk. If you miss one, go on to the next. | Věty jdou v pořadí, v jakém člověk mluví. Když jedna uteče, přejdi na další.
+how: At the end read the whole sentence with your word. | Nakonec si přečti celou větu i se svým slovem.
+together: You read: “The biggest problem was the ___.” You hear: “I’d been worried about the cost, but it was the noise that nearly finished us.”
+step: Which two things could fit? | the cost and the noise | the cost a the noise
+step: Which word shows that the first one is wrong? | but | but
+step: So what do you write? | noise | noise
+trap: You often hear a second word that fits the gap. It is there on purpose. | Často uslyšíš i druhé slovo, které by se do mezery hodilo. Je tam schválně.
+trap: The spelling has to be right, and the word has to fit the grammar: one or more? | Pravopis musí být správně a slovo musí sedět i gramaticky: jednotné, nebo množné číslo?
+easy: hid-les-cae-10-easy
+exam: hid-les-cae-10-exam
+
+# les-cae-11 | C1 | Listening 3: an interview | Poslech 3: rozhovor
+want: You hear a conversation of about four minutes and answer six questions with four answers each. One answer is worth one point. | Uslyšíš asi čtyřminutový rozhovor a odpovíš na šest otázek, každá má čtyři možnosti. Jedna odpověď je za jeden bod.
+want: They ask about attitude: what the person thinks, regrets, doubts or is proud of. | Ptají se na postoj: co si ten člověk myslí, čeho lituje, o čem pochybuje, na co je hrdý.
+how: The questions follow the interview. Each new question of the interviewer usually means a new question for you. | Otázky jdou podle rozhovoru. Každá nová otázka moderátora obvykle znamená další otázku pro tebe.
+how: Read only the questions first and underline one word in each. The answers are long. | Nejdřív si přečti jen otázky a v každé podtrhni jedno slovo. Odpovědi jsou dlouhé.
+together: “Was I nervous? I’d been nervous for the first ten years. By then I was mostly curious.”
+step: Does the person say the word “nervous”? | Yes, twice. | Ano, dvakrát.
+step: When were they nervous? | For the first ten years, not at this moment. | Prvních deset let, v tu chvíli ne.
+step: So how did they feel? | curious | curious = zvědavost
+trap: All four answers use words that you will hear. Listen for what the person really says about them. | Ve všech čtyřech odpovědích jsou slova, která uslyšíš. Poslouchej, co o nich ten člověk doopravdy říká.
+trap: People change their opinion while they speak. Wait until the end of the answer. | Lidé svůj názor během řeči upřesňují. Počkej na konec odpovědi.
+easy: hid-les-cae-11-easy
+exam: hid-les-cae-11-exam
+
+# les-cae-12 | C1 | Listening 4: five people, two tasks | Poslech 4: pět lidí, dva úkoly
+want: You hear five people, each for about half a minute. For each of them you answer two questions at the same time. Together it is ten points. | Uslyšíš pět lidí, každého asi půl minuty. U každého odpovídáš na dvě otázky najednou. Celkem je to deset bodů.
+want: Both lists have eight sentences, and three in each are extra. | V obou seznamech je osm možností a tři v každém jsou navíc.
+how: Read both lists before you listen. There is a short pause for it. | Než začneš poslouchat, přečti si oba seznamy. Je na to krátká pauza.
+how: The first time, do the task that is easier for you. The second time, do the other one. | Napoprvé udělej úkol, který ti připadá lehčí. Napodruhé ten druhý.
+how: Write only a letter and go on. The next person starts soon. | Napiš jen písmeno a pokračuj. Další člověk začne brzy.
+together: “I sold it the same week. My brother still asks me about it, and I still change the subject.” What does the person feel?
+step: Does the person say how they feel? | No. | Ne.
+step: What do they do when the brother asks? | They change the subject. | Mění téma.
+step: So what is it? | They are embarrassed or sorry about it. | Stydí se za to, nebo toho litují.
+trap: Each letter is used only once in each list, so a wrong one often spoils two answers. | Každé písmeno se v jednom seznamu použije jen jednou, takže jedna chyba často zkazí dvě odpovědi.
+trap: The answers to the two tasks can come in any order. | Odpovědi na oba úkoly můžou přijít v jakémkoli pořadí.
+easy: hid-les-cae-12-easy
+exam: hid-les-cae-12-exam

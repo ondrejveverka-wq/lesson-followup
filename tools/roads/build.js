@@ -11,6 +11,7 @@
    Listening: # name | level | topic | title | Czech title | description, then before:, Name/voice: text, ? question (as quiz, 2 to 4 options),
    an option can be a picture: pic:1f511 a key (file in practice/img/tw, then its name for results and screen readers),
    same: name of an exercise, instead of the Name/voice lines: the same recording and text with new questions (tools/roads/9-reused-listenings.txt),
+   join: name-of-the-file exercise exercise ...: several short recordings of the site one after another (made by tools/audio/join.sh), for exam parts with five short conversations,
    choices: up to 8 answers, then > question | number of the right one | Czech | reason | Czech reason,
    = question to type a short answer | answer; answer | Czech | reason | Czech reason, w word | meaning | example | Czech, ask: */
 /* Hidden exercises (1 Jan 2027): a name that starts with hid-, in a file with "hidden" in its name. They are the checks and tests of the big roads (tools/ways). They go to tools/ways/hidden.json and get a page of their own,
@@ -63,6 +64,7 @@ for (const l of read('listenings')) {
     const [name, level, topic, title, czTitle, desc] = cut(l.slice(2), 6); k = name; if (out[k]) die('twice: ' + k);
     e = out[k] = { type: 'listen', level, pack: / exam practice$| for Schools$/.test(topic) ? topic : 'Listening: everyday situations', area: 'other', tags: ['listening', topic.toLowerCase()], title, description: desc, audio: `audio/${k}.mp3`, before: '', speakers: [], lines: [], items: [], words: [], ask: '' }; titles[title] = czTitle; scripts[k] = [];
   } else if ((m = l.match(/^same: (\S+)$/))) { const s = out[m[1]] || site(m[1]); if (!s || !s.audio) die('no recording to reuse: ' + m[1]); e.audio = s.audio; e.speakers = s.speakers; e.lines = s.lines; delete scripts[k]; }
+  else if ((m = l.match(/^join: (\S+) (.+)$/))) { const S = m[2].split(' ').map((x) => out[x] || site(x) || die('no recording to join: ' + x)); e.audio = `audio/${m[1]}.mp3`; if (!fs.existsSync(path.join(ROOT, 'practice', e.audio))) die('make it first: tools/audio/join.sh ' + l.slice(6)); e.speakers = [...new Set(S.flatMap((x) => x.speakers))]; e.lines = S.flatMap((x) => x.lines); delete scripts[k]; }
   else if ((m = l.match(/^(before|ask): (.+)$/))) e[m[1]] = m[2];
   else if (l.startsWith('? ')) { const n = Math.min(Math.max(l.split(/\s*\|\s+|\s+\|\s*/).length, 6), 8), p = cut(l.slice(2), n); why.push([k, e.items.length, p[n - 2], p[n - 1]].join('|')); e.items.push({ q: p[0], options: p.slice(1, n - 3), answer: 0 }); tr(p[0], p[n - 3]); }
   else if (l.startsWith('choices: ')) { /* written in the order of the speakers, so they are mixed here, always the same way for one exercise */

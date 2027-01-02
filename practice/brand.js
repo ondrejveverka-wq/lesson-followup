@@ -275,7 +275,7 @@
     var mp = mk('a', 'pg-go', tchr ? 'My students \u203A' : 'My progress and homework \u203A'); mp.href = tchr ? '../teacher.html' : 'account.html'; c.append(mp); /* a signed-in teacher gets the teacher's page, not the student account (26 Dec 2026) */
     wrap.append(c);
     /* the big roads somebody is on (practice/roads.html, 1 Jan 2027) */
-    var rn = { b1: 'B1', maturita: 'maturita', 'b2-first': 'B2 First' }, roff = jget('lf-road-off', null) || {}, rdone = (jget('lf-done', null) || []).map(function (x) { return String(x).split('|')[0]; });
+    var rn = { b1: 'B1', maturita: 'maturita', 'a2-key': 'A2 Key', 'b1-preliminary': 'B1 Preliminary', 'b2-first': 'B2 First', 'c1-advanced': 'C1 Advanced' }, roff = jget('lf-road-off', null) || {}, rdone = (jget('lf-done', null) || []).map(function (x) { return String(x).split('|')[0]; });
     if (!tchr) Object.keys(rn).forEach(function (k) {
       if (roff[k] || rdone.indexOf('road-' + k + '-go') < 0) return;
       var n = rdone.filter(function (x, i) { return x.indexOf('road-' + k + '-n') === 0 && rdone.indexOf(x) === i; }).length;

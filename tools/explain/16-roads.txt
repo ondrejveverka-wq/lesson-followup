@@ -3991,6 +3991,246 @@ mat-10-snow|1|“start to do something”.|„start to do“ = začít něco dě
 mat-10-snow|2|“how long” asks about time.|„how long“ = jak dlouho.
 mat-10-snow|3|The farmer invited us: “were” + invited.|Farmář nás pozval: „were“ + invited.
 mat-10-snow|4|“since then” = from that time until now.|„since then“ = od té doby.
+words-a2-family-quiz|0|Their daughter is four years old.|dcera = daughter
+words-a2-family-quiz|1|Her husband is a cook.|manžel = husband
+words-a2-family-quiz|2|My parents live in a small village.|rodiče = parents
+words-a2-family-quiz|3|Eva and Jana are twins, but they don’t look the same.|dvojčata = twins
+words-a2-family-quiz|4|They have been married for ten years.|ženatý, vdaná = married
+words-a2-family-quiz|5|My cousin has the same surname as me.|bratranec, sestřenice = cousin
+words-a2-family-quiz|6|My grandfather taught me to swim.|dědeček = grandfather
+words-a2-family-quiz|7|My sister has a son, so he is my nephew.|synovec = nephew
+words-a2-family-quiz|8|It’s my birthday on Saturday.|narozeniny = birthday
+words-a2-family-quiz|9|Our neighbour has three dogs.|soused, sousedka = neighbour
+words-a2-family-gap|0|Their daughter is four years old.|dcera = daughter
+words-a2-family-gap|1|My parents live in a small village.|rodiče = parents
+words-a2-family-gap|2|They have been married for ten years.|ženatý, vdaná = married
+words-a2-family-gap|3|My grandfather taught me to swim.|dědeček = grandfather
+words-a2-family-gap|4|It’s my birthday on Saturday.|narozeniny = birthday
+words-a2-family-gap|5|Our neighbour has three dogs.|soused, sousedka = neighbour
+words-a2-home-quiz|0|We always eat in the kitchen.|kuchyň = kitchen
+words-a2-home-quiz|1|It’s cold. Can you close the window?|okno = window
+words-a2-home-quiz|2|There are two towels in the bathroom.|koupelna = bathroom
+words-a2-home-quiz|3|There is some milk in the fridge.|lednice = fridge
+words-a2-home-quiz|4|The flat is empty, there isn’t any furniture.|nábytek = furniture
+words-a2-home-quiz|5|The cat is sleeping on the floor.|podlaha = floor
+words-a2-home-quiz|6|Your coat is in the wardrobe.|skříň na oblečení = wardrobe
+words-a2-home-quiz|7|He fell down the stairs.|schody = stairs
+words-a2-home-quiz|8|There is a big mirror in the hall.|zrcadlo = mirror
+words-a2-home-quiz|9|The car is in the garage.|garáž = garage
+words-a2-home-gap|0|We always eat in the kitchen.|kuchyň = kitchen
+words-a2-home-gap|1|There are two towels in the bathroom.|koupelna = bathroom
+words-a2-home-gap|2|The flat is empty, there isn’t any furniture.|nábytek = furniture
+words-a2-home-gap|3|Your coat is in the wardrobe.|skříň na oblečení = wardrobe
+words-a2-home-gap|4|There is a big mirror in the hall.|zrcadlo = mirror
+words-a2-home-gap|5|The car is in the garage.|garáž = garage
+words-a2-food-quiz|0|I have breakfast at seven.|snídaně = breakfast
+words-a2-food-quiz|1|I’d like a cheese sandwich, please.|sýr = cheese
+words-a2-food-quiz|2|Carrots and onions are vegetables.|zelenina = vegetables
+words-a2-food-quiz|3|This soup is too hot.|polévka = soup
+words-a2-food-quiz|4|There are two biscuits on the plate.|sušenky = biscuits
+words-a2-food-quiz|5|I drink tea without sugar.|cukr = sugar
+words-a2-food-quiz|6|We had chicken and rice for dinner.|kuře = chicken
+words-a2-food-quiz|7|Can we see the menu, please?|jídelní lístek = menu
+words-a2-food-quiz|8|I need a knife to cut the bread.|nůž = knife
+words-a2-food-quiz|9|There is one big strawberry on the cake.|jahoda = strawberry
+words-a2-food-gap|0|I have breakfast at seven.|snídaně = breakfast
+words-a2-food-gap|1|Carrots and onions are vegetables.|zelenina = vegetables
+words-a2-food-gap|2|There are two biscuits on the plate.|sušenky = biscuits
+words-a2-food-gap|3|We had chicken and rice for dinner.|kuře = chicken
+words-a2-food-gap|4|I need a knife to cut the bread.|nůž = knife
+words-a2-food-gap|5|There is one big strawberry on the cake.|jahoda = strawberry
+words-a2-town-quiz|0|You can borrow books from the library.|knihovna = library
+words-a2-town-quiz|1|Go over the bridge and turn left.|most = bridge
+words-a2-town-quiz|2|The museum is free on Sundays.|muzeum = museum
+words-a2-town-quiz|3|There is a market in the main square.|náměstí = square
+words-a2-town-quiz|4|I need some tablets from the pharmacy.|lékárna = pharmacy
+words-a2-town-quiz|5|The bank is on the corner.|roh = corner
+words-a2-town-quiz|6|It’s the tallest building in the city.|budova = building
+words-a2-town-quiz|7|I sent the letter from the post office.|pošta = post office
+words-a2-town-quiz|8|Let’s have lunch in a restaurant.|restaurace = restaurant
+words-a2-town-quiz|9|He found a phone and took it to the police station.|policejní stanice = police station
+words-a2-town-gap|0|You can borrow books from the library.|knihovna = library
+words-a2-town-gap|1|The museum is free on Sundays.|muzeum = museum
+words-a2-town-gap|2|I need some tablets from the pharmacy.|lékárna = pharmacy
+words-a2-town-gap|3|It’s the tallest building in the city.|budova = building
+words-a2-town-gap|4|Let’s have lunch in a restaurant.|restaurace = restaurant
+words-a2-town-gap|5|He found a phone and took it to the police station.|policejní stanice = police station
+words-a2-travel-quiz|0|I bought a ticket to Brno.|jízdenka = ticket
+words-a2-travel-quiz|1|The train leaves from platform two.|nástupiště = platform
+words-a2-travel-quiz|2|The journey takes three hours.|cesta = journey
+words-a2-travel-quiz|3|Ask the driver where to get off.|řidič = driver
+words-a2-travel-quiz|4|You need a passport to fly to the USA.|cestovní pas = passport
+words-a2-travel-quiz|5|The bus was late again.|pozdě = late
+words-a2-travel-quiz|6|She goes to work by motorbike.|motorka = motorbike
+words-a2-travel-quiz|7|My suitcase is too heavy.|kufr = suitcase
+words-a2-travel-quiz|8|We have to be at the airport at six.|letiště = airport
+words-a2-travel-quiz|9|Go straight on to the end of the street.|rovně = straight on
+words-a2-travel-gap|0|I bought a ticket to Brno.|jízdenka = ticket
+words-a2-travel-gap|1|The journey takes three hours.|cesta = journey
+words-a2-travel-gap|2|You need a passport to fly to the USA.|cestovní pas = passport
+words-a2-travel-gap|3|She goes to work by motorbike.|motorka = motorbike
+words-a2-travel-gap|4|We have to be at the airport at six.|letiště = airport
+words-a2-travel-gap|5|Go straight on to the end of the street.|rovně = straight on
+words-a2-clothes-quiz|0|These trousers are too long for me.|kalhoty = trousers
+words-a2-clothes-quiz|1|She is wearing a red skirt.|sukně = skirt
+words-a2-clothes-quiz|2|It’s snowing, so take your gloves.|rukavice = gloves
+words-a2-clothes-quiz|3|Put your coat on, we’re going out.|kabát = coat
+words-a2-clothes-quiz|4|It’s going to rain. Take an umbrella.|deštník = umbrella
+words-a2-clothes-quiz|5|I can’t read without my glasses.|brýle = glasses
+words-a2-clothes-quiz|6|She never wears jewellery, only a watch.|šperky = jewellery
+words-a2-clothes-quiz|7|My keys are in my pocket.|kapsa = pocket
+words-a2-clothes-quiz|8|This jumper is very warm.|svetr = jumper
+words-a2-clothes-quiz|9|What size are these shoes?|velikost = size
+words-a2-clothes-gap|0|These trousers are too long for me.|kalhoty = trousers
+words-a2-clothes-gap|1|It’s snowing, so take your gloves.|rukavice = gloves
+words-a2-clothes-gap|2|It’s going to rain. Take an umbrella.|deštník = umbrella
+words-a2-clothes-gap|3|She never wears jewellery, only a watch.|šperky = jewellery
+words-a2-clothes-gap|4|This jumper is very warm.|svetr = jumper
+words-a2-clothes-gap|5|What size are these shoes?|velikost = size
+words-a2-school-quiz|0|Look the word up in a dictionary.|slovník = dictionary
+words-a2-school-quiz|1|The first lesson starts at eight.|hodina (ve škole) = lesson
+words-a2-school-quiz|2|There is one mistake in this sentence.|chyba = mistake
+words-a2-school-quiz|3|What is your favourite subject?|předmět = subject
+words-a2-school-quiz|4|We have a lot of homework today.|domácí úkol = homework
+words-a2-school-quiz|5|Your pen is on your desk.|psací stůl = desk
+words-a2-school-quiz|6|She speaks three languages.|jazyk, řeč = language
+words-a2-school-quiz|7|We learnt about the war in history.|dějepis = history
+words-a2-school-quiz|8|My sister studies at university.|univerzita = university
+words-a2-school-quiz|9|I have an important exam in June.|zkouška = exam
+words-a2-school-gap|0|Look the word up in a dictionary.|slovník = dictionary
+words-a2-school-gap|1|There is one mistake in this sentence.|chyba = mistake
+words-a2-school-gap|2|We have a lot of homework today.|domácí úkol = homework
+words-a2-school-gap|3|She speaks three languages.|jazyk, řeč = language
+words-a2-school-gap|4|My sister studies at university.|univerzita = university
+words-a2-school-gap|5|I have an important exam in June.|zkouška = exam
+words-a2-work-quiz|0|She is an engineer and builds bridges.|inženýr = engineer
+words-a2-work-quiz|1|He works in an office in the centre.|kancelář = office
+words-a2-work-quiz|2|My tooth hurts, I have to see a dentist.|zubař = dentist
+words-a2-work-quiz|3|Her boss is very friendly.|šéf = boss
+words-a2-work-quiz|4|The waiter brought us the wrong soup.|číšník = waiter
+words-a2-work-quiz|5|The farmer has two hundred cows.|zemědělec = farmer
+words-a2-work-quiz|6|They make cars in this factory.|továrna = factory
+words-a2-work-quiz|7|We have a meeting every Monday morning.|schůze = meeting
+words-a2-work-quiz|8|The receptionist gave me the key.|recepční = receptionist
+words-a2-work-quiz|9|The journalist asked her five questions.|novinář = journalist
+words-a2-work-gap|0|She is an engineer and builds bridges.|inženýr = engineer
+words-a2-work-gap|1|My tooth hurts, I have to see a dentist.|zubař = dentist
+words-a2-work-gap|2|The waiter brought us the wrong soup.|číšník = waiter
+words-a2-work-gap|3|They make cars in this factory.|továrna = factory
+words-a2-work-gap|4|The receptionist gave me the key.|recepční = receptionist
+words-a2-work-gap|5|The journalist asked her five questions.|novinář = journalist
+words-a2-freetime-quiz|0|He plays the guitar in a band.|kytara = guitar
+words-a2-freetime-quiz|1|There are eleven players in a football team.|tým = team
+words-a2-freetime-quiz|2|She won first prize in a competition.|soutěž = competition
+words-a2-freetime-quiz|3|Can you take a photo of us?|fotka = photo
+words-a2-freetime-quiz|4|The film is on at the cinema tonight.|kino = cinema
+words-a2-freetime-quiz|5|Everybody knows this song.|písnička = song
+words-a2-freetime-quiz|6|I read about it in a magazine.|časopis = magazine
+words-a2-freetime-quiz|7|We slept in a tent by the lake.|stan = tent
+words-a2-freetime-quiz|8|He goes to school on his skateboard.|skateboard = skateboard
+words-a2-freetime-quiz|9|My grandpa plays chess every evening.|šachy = chess
+words-a2-freetime-gap|0|He plays the guitar in a band.|kytara = guitar
+words-a2-freetime-gap|1|She won first prize in a competition.|soutěž = competition
+words-a2-freetime-gap|2|The film is on at the cinema tonight.|kino = cinema
+words-a2-freetime-gap|3|I read about it in a magazine.|časopis = magazine
+words-a2-freetime-gap|4|He goes to school on his skateboard.|skateboard = skateboard
+words-a2-freetime-gap|5|My grandpa plays chess every evening.|šachy = chess
+words-a2-health-quiz|0|I ate too much and my stomach hurts.|žaludek, břicho = stomach
+words-a2-health-quiz|1|She broke her arm on the ice.|paže, ruka od ramene = arm
+words-a2-health-quiz|2|The little girl has lost her first tooth.|zub = tooth
+words-a2-health-quiz|3|He has a temperature, so he is in bed.|teplota = temperature
+words-a2-health-quiz|4|Take this medicine after meals.|lék = medicine
+words-a2-health-quiz|5|He carried his son on his shoulder.|rameno = shoulder
+words-a2-health-quiz|6|I have a headache. Can you turn the music down?|bolest hlavy = headache
+words-a2-health-quiz|7|My left foot is bigger than my right one.|chodidlo, noha od kotníku dolů = foot
+words-a2-health-quiz|8|Somebody called an ambulance.|sanitka = ambulance
+words-a2-health-quiz|9|Fruit is healthy, but chips aren’t.|zdravý = healthy
+words-a2-health-gap|0|I ate too much and my stomach hurts.|žaludek, břicho = stomach
+words-a2-health-gap|1|The little girl has lost her first tooth.|zub = tooth
+words-a2-health-gap|2|Take this medicine after meals.|lék = medicine
+words-a2-health-gap|3|I have a headache. Can you turn the music down?|bolest hlavy = headache
+words-a2-health-gap|4|Somebody called an ambulance.|sanitka = ambulance
+words-a2-health-gap|5|Fruit is healthy, but chips aren’t.|zdravý = healthy
+words-a2-weather-quiz|0|It’s cloudy, but it isn’t raining.|zataženo = cloudy
+words-a2-weather-quiz|1|There is a lot of snow in the mountains.|sníh = snow
+words-a2-weather-quiz|2|It’s so foggy that I can’t see the house.|mlhavý = foggy
+words-a2-weather-quiz|3|The dog hides when there is a storm.|bouřka = storm
+words-a2-weather-quiz|4|We could hear thunder all night.|hrom = thunder
+words-a2-weather-quiz|5|It’s a warm evening, so we can sit outside.|teplý = warm
+words-a2-weather-quiz|6|It’s too windy to play badminton.|větrný = windy
+words-a2-weather-quiz|7|There is ice on the road.|led = ice
+words-a2-weather-quiz|8|The leaves are yellow in autumn.|podzim = autumn
+words-a2-weather-quiz|9|The ground is very dry. It hasn’t rained for weeks.|suchý = dry
+words-a2-weather-gap|0|It’s cloudy, but it isn’t raining.|zataženo = cloudy
+words-a2-weather-gap|1|It’s so foggy that I can’t see the house.|mlhavý = foggy
+words-a2-weather-gap|2|We could hear thunder all night.|hrom = thunder
+words-a2-weather-gap|3|It’s too windy to play badminton.|větrný = windy
+words-a2-weather-gap|4|The leaves are yellow in autumn.|podzim = autumn
+words-a2-weather-gap|5|The ground is very dry. It hasn’t rained for weeks.|suchý = dry
+words-a2-nature-quiz|0|Sněžka is the highest mountain in the country.|hora = mountain
+words-a2-nature-quiz|1|There is a bridge over the river.|řeka = river
+words-a2-nature-quiz|2|We saw a deer in the forest.|les = forest
+words-a2-nature-quiz|3|The children are playing on the beach.|pláž = beach
+words-a2-nature-quiz|4|You can only get to the island by boat.|ostrov = island
+words-a2-nature-quiz|5|There are sheep in the field.|pole = field
+words-a2-nature-quiz|6|A yellow butterfly sat on my hand.|motýl = butterfly
+words-a2-nature-quiz|7|Please don’t walk on the grass.|tráva = grass
+words-a2-nature-quiz|8|An elephant has a very long nose.|slon = elephant
+words-a2-nature-quiz|9|The monkey stole my banana.|opice = monkey
+words-a2-nature-gap|0|Sněžka is the highest mountain in the country.|hora = mountain
+words-a2-nature-gap|1|We saw a deer in the forest.|les = forest
+words-a2-nature-gap|2|You can only get to the island by boat.|ostrov = island
+words-a2-nature-gap|3|A yellow butterfly sat on my hand.|motýl = butterfly
+words-a2-nature-gap|4|An elephant has a very long nose.|slon = elephant
+words-a2-nature-gap|5|The monkey stole my banana.|opice = monkey
+words-a2-people-quiz|0|She has a beautiful voice.|krásný = beautiful
+words-a2-people-quiz|1|He is tall, so he sits at the back.|vysoký = tall
+words-a2-people-quiz|2|The new teacher is friendly. Everybody likes her.|přátelský = friendly
+words-a2-people-quiz|3|He is shy and doesn’t say much.|stydlivý = shy
+words-a2-people-quiz|4|She has long curly hair.|kudrnatý = curly
+words-a2-people-quiz|5|Our dog is so clever that it can open doors.|chytrý = clever
+words-a2-people-quiz|6|There was nothing to do and the children were bored.|znuděný = bored
+words-a2-people-quiz|7|Dad was angry because I came home late.|naštvaný = angry
+words-a2-people-quiz|8|I was surprised to see him there.|překvapený = surprised
+words-a2-people-quiz|9|It was kind of you to help me.|laskavý = kind
+words-a2-people-gap|0|She has a beautiful voice.|krásný = beautiful
+words-a2-people-gap|1|The new teacher is friendly. Everybody likes her.|přátelský = friendly
+words-a2-people-gap|2|She has long curly hair.|kudrnatý = curly
+words-a2-people-gap|3|There was nothing to do and the children were bored.|znuděný = bored
+words-a2-people-gap|4|I was surprised to see him there.|překvapený = surprised
+words-a2-people-gap|5|It was kind of you to help me.|laskavý = kind
+words-a2-tech-quiz|0|Send me a message when you get home.|zpráva = message
+words-a2-tech-quiz|1|The screen of my phone is broken.|obrazovka, displej = screen
+words-a2-tech-quiz|2|Never tell anybody your password.|heslo = password
+words-a2-tech-quiz|3|You can download the app for free.|stáhnout = download
+words-a2-tech-quiz|4|Write your email address here.|adresa = address
+words-a2-tech-quiz|5|Can you print the tickets?|vytisknout = print
+words-a2-tech-quiz|6|I spilt tea on my keyboard.|klávesnice = keyboard
+words-a2-tech-quiz|7|Please turn off your phones during the film.|vypnout = turn off
+words-a2-tech-quiz|8|The prices are on our website.|webová stránka = website
+words-a2-tech-quiz|9|This old camera still takes good photos.|fotoaparát = camera
+words-a2-tech-gap|0|Send me a message when you get home.|zpráva = message
+words-a2-tech-gap|1|Never tell anybody your password.|heslo = password
+words-a2-tech-gap|2|Write your email address here.|adresa = address
+words-a2-tech-gap|3|I spilt tea on my keyboard.|klávesnice = keyboard
+words-a2-tech-gap|4|The prices are on our website.|webová stránka = website
+words-a2-tech-gap|5|This old camera still takes good photos.|fotoaparát = camera
+words-a2-holiday-quiz|0|I bought a small souvenir for my sister.|suvenýr = souvenir
+words-a2-holiday-quiz|1|Our hotel was next to the beach.|hotel = hotel
+words-a2-holiday-quiz|2|The children spent all day in the swimming pool.|bazén = swimming pool
+words-a2-holiday-quiz|3|We got lost because we didn’t have a map.|mapa = map
+words-a2-holiday-quiz|4|A tourist asked me the way to the castle.|turista = tourist
+words-a2-holiday-quiz|5|The castle is eight hundred years old.|hrad = castle
+words-a2-holiday-quiz|6|Our luggage didn’t arrive with us.|zavazadla = luggage
+words-a2-holiday-quiz|7|Our guide spoke very good Czech.|průvodce = guide
+words-a2-holiday-quiz|8|Grandma still has every postcard I sent her.|pohlednice = postcard
+words-a2-holiday-quiz|9|We went round the island by boat.|loď, člun = boat
+words-a2-holiday-gap|0|I bought a small souvenir for my sister.|suvenýr = souvenir
+words-a2-holiday-gap|1|The children spent all day in the swimming pool.|bazén = swimming pool
+words-a2-holiday-gap|2|A tourist asked me the way to the castle.|turista = tourist
+words-a2-holiday-gap|3|Our luggage didn’t arrive with us.|zavazadla = luggage
+words-a2-holiday-gap|4|Grandma still has every postcard I sent her.|pohlednice = postcard
+words-a2-holiday-gap|5|We went round the island by boat.|loď, člun = boat
 words-home-quiz|0|The rent for this flat is high, but it includes heating.|nájem = rent
 words-home-quiz|1|We bought all our furniture second-hand.|nábytek = furniture
 words-home-quiz|2|Our neighbour waters the plants when we are away.|soused, sousedka = neighbour
@@ -4615,6 +4855,134 @@ words2-sport-gap|2|I’d like to take up climbing.|začít s (koníčkem) = take
 words2-sport-gap|3|It won’t be easy to beat last year’s champion.|porazit = beat
 words2-sport-gap|4|Everybody can take part in the competition.|zúčastnit se = take part in
 words2-sport-gap|5|Running a marathon is a real challenge.|výzva = challenge
+wordsc1-work-quiz|0|Her redundancy turned out to be a new beginning.|propuštění pro nadbytečnost = redundancy
+wordsc1-work-quiz|1|Two of my colleagues are on sick leave because of burnout.|vyhoření = burnout
+wordsc1-work-quiz|2|Good managers know when to delegate.|předávat úkoly, delegovat = delegate
+wordsc1-work-quiz|3|The firm has a good track record on safety.|dosavadní výsledky = track record
+wordsc1-work-quiz|4|The first month was a steep learning curve.|náročné začátky, kdy se člověk musí rychle učit = steep learning curve
+wordsc1-work-quiz|5|My workload has doubled since he left.|množství práce = workload
+wordsc1-work-quiz|6|A bonus is not always the best incentive.|pobídka = incentive
+wordsc1-work-quiz|7|I can’t take on any more projects this year.|ujmout se, vzít si na starost = take on
+wordsc1-work-quiz|8|She is a versatile actor who can also sing.|všestranný = versatile
+wordsc1-work-quiz|9|Nursing is tiring but very rewarding.|uspokojující, obohacující = rewarding
+wordsc1-work-gap|0|Her redundancy turned out to be a new beginning.|propuštění pro nadbytečnost = redundancy
+wordsc1-work-gap|1|Good managers know when to delegate.|předávat úkoly, delegovat = delegate
+wordsc1-work-gap|2|The first month was a steep learning curve.|náročné začátky, kdy se člověk musí rychle učit = steep learning curve
+wordsc1-work-gap|3|A bonus is not always the best incentive.|pobídka = incentive
+wordsc1-work-gap|4|She is a versatile actor who can also sing.|všestranný = versatile
+wordsc1-work-gap|5|Nursing is tiring but very rewarding.|uspokojující, obohacující = rewarding
+wordsc1-mind-quiz|0|It was a subconscious reaction, not a decision.|podvědomý = subconscious
+wordsc1-mind-quiz|1|I have vivid memories of that summer.|živý (vzpomínka, sen) = vivid
+wordsc1-mind-quiz|2|Please don’t distract the driver.|rozptylovat = distract
+wordsc1-mind-quiz|3|I’m sorry, your birthday completely slipped my mind.|vypadnout z hlavy = slip my mind
+wordsc1-mind-quiz|4|Small children have a short attention span.|schopnost udržet pozornost = attention span
+wordsc1-mind-quiz|5|The book gives us an insight into how children think.|vhled, hlubší pochopení = insight
+wordsc1-mind-quiz|6|It took me a while to grasp the idea.|pochopit = grasp
+wordsc1-mind-quiz|7|I’m biased, of course, because she is my sister.|zaujatý = biased
+wordsc1-mind-quiz|8|There is no rational reason to be afraid of mice.|racionální, rozumný = rational
+wordsc1-mind-quiz|9|Who came up with this brilliant idea?|přijít s (nápadem) = come up with
+wordsc1-mind-gap|0|It was a subconscious reaction, not a decision.|podvědomý = subconscious
+wordsc1-mind-gap|1|Please don’t distract the driver.|rozptylovat = distract
+wordsc1-mind-gap|2|Small children have a short attention span.|schopnost udržet pozornost = attention span
+wordsc1-mind-gap|3|It took me a while to grasp the idea.|pochopit = grasp
+wordsc1-mind-gap|4|There is no rational reason to be afraid of mice.|racionální, rozumný = rational
+wordsc1-mind-gap|5|Who came up with this brilliant idea?|přijít s (nápadem) = come up with
+wordsc1-society-quiz|0|The report shows growing inequality between the regions.|nerovnost = inequality
+wordsc1-society-quiz|1|An ageing population needs more doctors.|stárnoucí populace = ageing population
+wordsc1-society-quiz|2|The average household spends a third of its income on housing.|domácnost = household
+wordsc1-society-quiz|3|Only a small minority voted against the plan.|menšina = minority
+wordsc1-society-quiz|4|There is widespread support for the new law.|rozšířený = widespread
+wordsc1-society-quiz|5|Every volunteer gets a free lunch.|dobrovolník = volunteer
+wordsc1-society-quiz|6|It is a long-standing problem that nobody wants to solve.|dlouholetý = long-standing
+wordsc1-society-quiz|7|The protest brought about a real change.|způsobit, přinést (změnu) = bring about
+wordsc1-society-quiz|8|The project helps children from deprived areas.|sociálně znevýhodněný, chudý = deprived
+wordsc1-society-quiz|9|The club helps newcomers to integrate.|začlenit se = integrate
+wordsc1-society-gap|0|The report shows growing inequality between the regions.|nerovnost = inequality
+wordsc1-society-gap|1|The average household spends a third of its income on housing.|domácnost = household
+wordsc1-society-gap|2|There is widespread support for the new law.|rozšířený = widespread
+wordsc1-society-gap|3|It is a long-standing problem that nobody wants to solve.|dlouholetý = long-standing
+wordsc1-society-gap|4|The project helps children from deprived areas.|sociálně znevýhodněný, chudý = deprived
+wordsc1-society-gap|5|The club helps newcomers to integrate.|začlenit se = integrate
+wordsc1-science-quiz|0|The team will publish its findings in May.|zjištění, výsledky (výzkumu) = findings
+wordsc1-science-quiz|1|The experiment did not confirm our hypothesis.|hypotéza = hypothesis
+wordsc1-science-quiz|2|There is no evidence that the cream works.|důkazy = evidence
+wordsc1-science-quiz|3|The new vaccine was a real breakthrough.|průlom = breakthrough
+wordsc1-science-quiz|4|Her groundbreaking work on bees won a prize.|převratný = groundbreaking
+wordsc1-science-quiz|5|They carried out the study in six schools.|provést (výzkum) = carry out
+wordsc1-science-quiz|6|The sample was too small to prove anything.|vzorek = sample
+wordsc1-science-quiz|7|The results were inconclusive, so we need another test.|neprůkazný = inconclusive
+wordsc1-science-quiz|8|The idea was good, but the method was flawed.|chybný, mající vady = flawed
+wordsc1-science-quiz|9|We can’t rule out a mistake in the data.|vyloučit = rule out
+wordsc1-science-gap|0|The team will publish its findings in May.|zjištění, výsledky (výzkumu) = findings
+wordsc1-science-gap|1|There is no evidence that the cream works.|důkazy = evidence
+wordsc1-science-gap|2|Her groundbreaking work on bees won a prize.|převratný = groundbreaking
+wordsc1-science-gap|3|The sample was too small to prove anything.|vzorek = sample
+wordsc1-science-gap|4|The idea was good, but the method was flawed.|chybný, mající vady = flawed
+wordsc1-science-gap|5|We can’t rule out a mistake in the data.|vyloučit = rule out
+wordsc1-nature-quiz|0|Old forests are important for biodiversity.|biologická rozmanitost = biodiversity
+wordsc1-nature-quiz|1|Many people thought that the fish was extinct.|vyhynulý = extinct
+wordsc1-nature-quiz|2|We need a more sustainable way of farming.|udržitelný = sustainable
+wordsc1-nature-quiz|3|The new road destroyed the animals’ habitat.|přirozené prostředí = habitat
+wordsc1-nature-quiz|4|Wild flowers thrive on this dry hill.|dařit se, prospívat = thrive
+wordsc1-nature-quiz|5|Water is scarce here in August.|vzácný, nedostatkový = scarce
+wordsc1-nature-quiz|6|The drought lasted for eight months.|sucho = drought
+wordsc1-nature-quiz|7|If we do nothing, the species will die out.|vyhynout, vymizet = die out
+wordsc1-nature-quiz|8|Some of the damage is irreversible.|nevratný = irreversible
+wordsc1-nature-quiz|9|Flying less reduces your carbon footprint.|uhlíková stopa = carbon footprint
+wordsc1-nature-gap|0|Old forests are important for biodiversity.|biologická rozmanitost = biodiversity
+wordsc1-nature-gap|1|We need a more sustainable way of farming.|udržitelný = sustainable
+wordsc1-nature-gap|2|Wild flowers thrive on this dry hill.|dařit se, prospívat = thrive
+wordsc1-nature-gap|3|The drought lasted for eight months.|sucho = drought
+wordsc1-nature-gap|4|Some of the damage is irreversible.|nevratný = irreversible
+wordsc1-nature-gap|5|Flying less reduces your carbon footprint.|uhlíková stopa = carbon footprint
+wordsc1-arts-quiz|0|He is the author of three acclaimed novels.|uznávaný, chválený = acclaimed
+wordsc1-arts-quiz|1|It was a thought-provoking film about old age.|podnětný, nutící k zamyšlení = thought-provoking
+wordsc1-arts-quiz|2|The acting was brilliant, but the script was mediocre.|průměrný, nic moc = mediocre
+wordsc1-arts-quiz|3|Critics call the painting a masterpiece.|mistrovské dílo = masterpiece
+wordsc1-arts-quiz|4|I think the restaurant is overrated.|přeceňovaný = overrated
+wordsc1-arts-quiz|5|The plot is so complicated that I got lost.|děj = plot
+wordsc1-arts-quiz|6|The music conveys a feeling of loss.|vyjádřit, zprostředkovat = convey
+wordsc1-arts-quiz|7|The smell of pine evokes memories of Christmas.|vyvolat (vzpomínky, pocity) = evoke
+wordsc1-arts-quiz|8|The sequel didn’t live up to our expectations.|splnit (očekávání) = live up to
+wordsc1-arts-quiz|9|There is a subtle difference between the two copies.|jemný, nenápadný = subtle
+wordsc1-arts-gap|0|He is the author of three acclaimed novels.|uznávaný, chválený = acclaimed
+wordsc1-arts-gap|1|The acting was brilliant, but the script was mediocre.|průměrný, nic moc = mediocre
+wordsc1-arts-gap|2|I think the restaurant is overrated.|přeceňovaný = overrated
+wordsc1-arts-gap|3|The music conveys a feeling of loss.|vyjádřit, zprostředkovat = convey
+wordsc1-arts-gap|4|The sequel didn’t live up to our expectations.|splnit (očekávání) = live up to
+wordsc1-arts-gap|5|There is a subtle difference between the two copies.|jemný, nenápadný = subtle
+wordsc1-character-quiz|0|Children are often more resilient than we think.|odolný = resilient
+wordsc1-character-quiz|1|I feel self-conscious when people watch me eat.|nesvůj, rozpačitý = self-conscious
+wordsc1-character-quiz|2|She is an outspoken critic of the plan.|mluvící otevřeně = outspoken
+wordsc1-character-quiz|3|He is a conscientious student who never misses a class.|svědomitý = conscientious
+wordsc1-character-quiz|4|A good teacher needs empathy.|empatie = empathy
+wordsc1-character-quiz|5|I take after my grandfather, we are both stubborn.|být po (rodiči) = take after
+wordsc1-character-quiz|6|I fell out with my brother over money.|pohádat se s = fall out with
+wordsc1-character-quiz|7|He looks down on people without a degree.|dívat se spatra na = look down on
+wordsc1-character-quiz|8|She never holds a grudge against anyone.|zášť, zlost (dlouhodobá) = grudge
+wordsc1-character-quiz|9|Please accept my sincere apology.|upřímný = sincere
+wordsc1-character-gap|0|Children are often more resilient than we think.|odolný = resilient
+wordsc1-character-gap|1|She is an outspoken critic of the plan.|mluvící otevřeně = outspoken
+wordsc1-character-gap|2|A good teacher needs empathy.|empatie = empathy
+wordsc1-character-gap|3|I fell out with my brother over money.|pohádat se s = fall out with
+wordsc1-character-gap|4|She never holds a grudge against anyone.|zášť, zlost (dlouhodobá) = grudge
+wordsc1-character-gap|5|Please accept my sincere apology.|upřímný = sincere
+wordsc1-opinion-quiz|0|He gave us a compelling reason to stay.|přesvědčivý = compelling
+wordsc1-opinion-quiz|1|The main drawback is the price.|nevýhoda = drawback
+wordsc1-opinion-quiz|2|It was a controversial decision, and many people disagreed.|kontroverzní = controversial
+wordsc1-opinion-quiz|3|The title of the article is misleading.|zavádějící = misleading
+wordsc1-opinion-quiz|4|May I point out one small mistake?|upozornit na = point out
+wordsc1-opinion-quiz|5|Jokes like that undermine his authority.|podkopat, oslabit = undermine
+wordsc1-opinion-quiz|6|I was sceptical at first, but the plan worked.|skeptický = sceptical
+wordsc1-opinion-quiz|7|The advantages clearly outweigh the risks.|převážit = outweigh
+wordsc1-opinion-quiz|8|We talked for hours without reaching a consensus.|shoda = consensus
+wordsc1-opinion-quiz|9|Clean water is often taken for granted.|brát jako samozřejmost = take for granted
+wordsc1-opinion-gap|0|He gave us a compelling reason to stay.|přesvědčivý = compelling
+wordsc1-opinion-gap|1|It was a controversial decision, and many people disagreed.|kontroverzní = controversial
+wordsc1-opinion-gap|2|May I point out one small mistake?|upozornit na = point out
+wordsc1-opinion-gap|3|I was sceptical at first, but the plan worked.|skeptický = sceptical
+wordsc1-opinion-gap|4|We talked for hours without reaching a consensus.|shoda = consensus
+wordsc1-opinion-gap|5|Clean water is often taken for granted.|brát jako samozřejmost = take for granted
 b1x-r1-notices-1|0|The adult has to be “in the water”, so watching is not enough.|Dospělý musí být „in the water“, jen se dívat nestačí.
 b1x-r1-notices-1|1|8.15 is half an hour before 8.45.|8.15 je o půl hodiny dřív než 8.45.
 b1x-r1-notices-1|2|“You can have it on Sunday” is a new offer.|„Můžeš ho mít v neděli“ je nová nabídka.
@@ -5139,6 +5507,221 @@ mixedcond-lost-dialogue|d1|Tom is stubborn in general, so the if-part has the pa
 mixedcond-lost-dialogue|d2|This morning is over: had + past participle.|Dnešní ráno už je pryč: had + příčestí minulé.
 mixedcond-lost-dialogue|d3|Something to eat now: would + have.|Něco k jídlu teď: would + have.
 mixedcond-lost-dialogue|d4|He never likes apples, not only today: past simple.|Jablka nemá rád nikdy, nejen dnes: minulý čas prostý.
+b1x-r1-notices-3|0|The cheese is for tonight, the cake is for you now.|Sýr je na večer, koláč si můžeš dát hned.
+b1x-r1-notices-3|1|“For free” means that you don’t pay. Only the guests show a key.|„For free“ znamená zdarma. Klíč ukazují jen hosté.
+b1x-r1-notices-3|2|Six o’clock or Sunday: two other times. “Would you rather” asks what Kim wants.|V šest, nebo v neděli: dva jiné časy. „Would you rather“ se ptá, co chce Kim.
+b1x-r1-notices-3|3|“Describe it” means: say what it looks like. The ring has already been found.|„Describe“ = popsat, jak vypadá. Prsten se už našel.
+b1x-r1-notices-3|4|In the park or in the hall: there will be a film.|V parku, nebo v hale, film se hrát bude.
+b1x-r5-train|0|You catch a train.|Stihnout vlak = catch a train.
+b1x-r5-train|1|“The first two hours”: only “first” can stand before the number.|Před číslo patří „first“: the first two hours.
+b1x-r5-train|2|The words go together: come to a stop.|Patří to k sobě: come to a stop = zastavit.
+b1x-r5-train|3|“Get angry” means become angry.|„Get angry“ = rozzlobit se.
+b1x-r5-train|4|Cheer somebody up = make them happier.|Cheer somebody up = někoho rozveselit.
+b1x-r5-train|5|“I wouldn’t have missed it for anything” means: I’m very glad that I was there.|„I wouldn’t have missed it for anything“ = jsem moc rád, že jsem u toho byl.
+b1x-r5-slow|0|The words go together: be in a hurry.|Patří to k sobě: be in a hurry = spěchat.
+b1x-r5-slow|1|A prize is what you win. A price is what you pay.|Prize je výhra, price je cena, kterou platíš.
+b1x-r5-slow|2|Be allowed to do something. “Let” has no “to”: they don’t let you stop.|Be allowed to = smět. Let je bez „to“: they don’t let you stop.
+b1x-r5-slow|3|The words go together: take part.|Patří to k sobě: take part = zúčastnit se.
+b1x-r5-slow|4|Spend time doing something.|Strávit čas: spend time doing something.
+b1x-r5-slow|5|The words go together: get married.|Patří to k sobě: get married = vzít se.
+b1x-r6-dinner|0|The words go together: for the first time.|Patří to k sobě: for the first time = poprvé.
+b1x-r6-dinner|1|“Didn’t have to” or “didn’t need to” = it wasn’t necessary.|„Didn’t have to“ nebo „didn’t need to“ = nemuseli jsme.
+b1x-r6-dinner|2|“So” + adjective + “that”.|„So“ + přídavné jméno + „that“.
+b1x-r6-dinner|3|After a comma “which” goes with things, and “that” isn’t possible.|Po čárce se u věcí píše „which“, „that“ tam být nemůže.
+b1x-r6-dinner|4|The passive: “are grown” + “by” and the person who does it.|Trpný rod: „are grown“ + „by“ a ten, kdo to dělá.
+b1x-r6-dinner|5|They have been there once, so they will go again.|Jednou už tam byli, příště půjdou znovu.
+a2x-r1-notices-1|0|“Back in ten minutes” means that somebody is coming soon.|„Back in ten minutes“ = za deset minut zpátky. Není to deset hodin.
+a2x-r1-notices-1|1|Max will bring it tonight. Tonight = this evening.|Max ji přinese dnes večer. Leo nikam jít nemusí.
+a2x-r1-notices-1|2|Under ten = younger than ten, so somebody must be with them.|Under ten = mladší než deset let. Není to počet dětí.
+a2x-r1-notices-1|3|There is no lesson, but they have to do one page at home.|Hodina není, ale doma mají udělat jednu stranu.
+a2x-r1-notices-1|4|Free = you don’t pay. The tea is free, not the cake.|Free = zdarma. Zdarma je čaj, ne zákusek.
+a2x-r1-notices-1|5|On your way home = before you get home. They don’t need milk.|On your way home = cestou domů. Mléko kupovat nemusí.
+a2x-r1-notices-2|0|No lift, so you walk on the stairs.|Výtah nejede, takže musíš po schodech.
+a2x-r1-notices-2|1|7.30 is earlier than 8.|7.30 je dřív než 8. Před kinem = místo, ne čas.
+a2x-r1-notices-2|2|Lost = he doesn’t know where she is.|Lost = ztracená. Kdyby ji našel, psalo by se „found“.
+a2x-r1-notices-2|3|Three days is shorter than three weeks.|Tři dny jsou méně než tři týdny. Číslo tři není počet knih.
+a2x-r1-notices-2|4|I’d love to come, but … = no.|„I’d love to come, but…“ je zdvořilé ne.
+a2x-r1-notices-2|5|It makes them ill = they feel bad after it.|„It makes them ill“ = je jim po něm špatně.
+a2x-r1-notices-3|0|There is a lot of traffic, so he can’t come in time.|Je provoz, takže to nestihne včas.
+a2x-r1-notices-3|1|By Friday = on Friday or earlier. It is the day for the money, not for the trip.|By Friday = nejpozději v pátek. Platí to pro peníze, ne pro výlet.
+a2x-r1-notices-3|2|At a time = together. Three is the most you can take.|At a time = najednou. Víc než tři kusy si vzít nesmíš.
+a2x-r1-notices-3|3|She has a new job. He has already helped her.|Má novou práci. Děda už jí pomohl, o pomoc nežádá.
+a2x-r1-notices-3|4|Ask in flat 4 = go there and talk. It already has new wheels.|Ask in flat 4 = zeptej se v bytě 4. Nová kola už má.
+a2x-r1-notices-3|5|The room is ready at two, but the bags can stay there earlier.|Pokoj je až od dvou, zavazadla si tam ale může nechat dřív.
+a2x-r1-notices-4|0|You can swim when there is no red flag, so look first.|Když tam červená vlajka není, plavat můžeš. Proto se nejdřív podívej.
+a2x-r1-notices-4|1|Get some flowers = buy them. Zoe is making the cake.|Get some flowers = koupit kytky. Dort peče Zoe.
+a2x-r1-notices-4|2|10 + one hour = 11.|10 + hodina = 11.
+a2x-r1-notices-4|3|Could you look? = look for it.|Could you look? = podíval by ses po ní?
+a2x-r1-notices-4|4|Half = 50%. They still pay something.|Half = polovina. Něco pořád platí.
+a2x-r1-notices-4|5|First tennis, now a film at home. My place = my home, not the cinema.|Nejdřív tenis, teď film. My place = u mě doma, ne v kině.
+a2x-r4-bicycle|0|Most places = nearly all of them. Much goes with things you can’t count, and after every there is only one place.|Most places = většina míst. Much patří k nepočitatelným a po every je jen jedno místo.
+a2x-r4-bicycle|1|You make a thing: a machine, a cake, a chair.|Věc se vyrábí: make. Do je činnost.
+a2x-r4-bicycle|2|Kilos tell you how heavy something is.|Kila říkají, jak je něco těžké.
+a2x-r4-bicycle|3|The pedals are a part of it: have.|Pedály jsou jeho část, proto have (mít).
+a2x-r4-bicycle|4|A thing is dangerous. A person is afraid or careful.|Věc je nebezpečná (dangerous). Bojí se (afraid) nebo dává pozor (careful) člověk.
+a2x-r4-bicycle|5|The words go together: in the world.|Patří to k sobě: in the world = na světě.
+a2x-r4-giraffe|0|Tall = how high a person or an animal is.|O výšce lidí a zvířat se říká tall.
+a2x-r4-giraffe|1|Before than you need the form with -er: taller than.|Před than patří tvar s -er: taller than = vyšší než.
+a2x-r4-giraffe|2|You spend time doing something.|Čas se tráví: spend time doing something.
+a2x-r4-giraffe|3|Water can’t be counted, so many and few are wrong.|Voda se nedá počítat, takže many ani few nejde.
+a2x-r4-giraffe|4|You need a verb after don’t: sleep. Bed is a thing.|Po don’t patří sloveso: sleep. Bed je věc.
+a2x-r4-giraffe|5|Two giraffes = they, so their.|Dvě žirafy = they, proto their. České „své“ tu angličtina nemá.
+a2x-r4-pizza|0|The words go together: come from.|Patří to k sobě: come from = pocházet z.
+a2x-r4-pizza|1|Poor = without much money.|Poor = chudý, má málo peněz.
+a2x-r4-pizza|2|You eat pizza from a plate, soup from a bowl.|Pizza se jí z talíře (plate), polévka z misky (bowl).
+a2x-r4-pizza|3|Take something with you.|Take something with you = vzít si s sebou.
+a2x-r4-pizza|4|A restaurant opens. You turn on a light.|Restaurace se otevírá (open). Turn on je zapnout, třeba světlo.
+a2x-r4-pizza|5|Almost every = not all, but nearly all.|Almost every = skoro každý.
+a2x-r4-lighthouse|0|The words go together: be born.|Patří to k sobě: be born = narodit se.
+a2x-r4-lighthouse|1|Water all around = an island.|Kolem dokola voda = ostrov (island).
+a2x-r4-lighthouse|2|Look after something = take care of it.|Look after = starat se o.
+a2x-r4-lighthouse|3|Hit = go hard into something.|Hit = narazit do něčeho, uhodit.
+a2x-r4-lighthouse|4|A boat can be small. Few goes with more things.|Loďka je malá (small). Few se říká o více věcech: málo.
+a2x-r4-lighthouse|5|Famous = a lot of people know you.|Famous = slavný. Favourite je oblíbený.
+a2x-r5-visit|0|The words go together: thank you for.|Patří to k sobě: thank you for.
+a2x-r5-visit|1|You are coming: be + -ing for a plan.|You are coming: be + -ing je domluvený plán.
+a2x-r5-visit|2|Need to do something.|Need to do something: po need je to.
+a2x-r5-visit|3|A question in the present simple starts with do.|Otázka v přítomném čase prostém začíná do.
+a2x-r5-visit|4|We say go to the cinema.|Říká se go to the cinema.
+a2x-r5-visit|5|What time = when.|What time = v kolik.
+a2x-r5-phone|0|I’ve got = I have. I’ve bought is right too.|I’ve got = mám. Jde i I’ve bought.
+a2x-r5-phone|1|On goes with days.|Ke dnům patří on.
+a2x-r5-phone|2|After better comes than.|Po better následuje than.
+a2x-r5-phone|3|But joins two different things: a bad one and a good one.|But spojuje dvě různé věci: jednu špatnou a jednu dobrou.
+a2x-r5-phone|4|After a verb we say me, not I.|Po slovese je me, ne I.
+a2x-r5-phone|5|After haven’t we use any.|Po záporu je any.
+a2x-r5-club|0|In or at the library: a place.|In nebo at the library: místo.
+a2x-r5-club|1|I would like = I want, but more polite.|I would like = chtěla bych.
+a2x-r5-club|2|Thirteen years old. We say I am, not I have.|Thirteen years old. Věk je s be: I am.
+a2x-r5-club|3|How much = a question about the price.|How much = otázka na cenu.
+a2x-r5-club|4|Can I …? = is it OK?|Can I…? = můžu?
+a2x-r5-club|5|Two girls, so there are.|Dvě holky, proto there are.
+a2x-r5-holiday|0|We are having: it is happening now.|We are having: děje se to teď.
+a2x-r5-holiday|1|Three days ago: ago stands after the time.|Three days ago = před třemi dny. Ago stojí až za časem.
+a2x-r5-holiday|2|Yesterday = the past: went.|Yesterday = minulost: went.
+a2x-r5-holiday|3|So many … that.|So many… that = tolik…, že.
+a2x-r5-holiday|4|Every morning = on all mornings.|Every morning = každé ráno.
+a2x-r5-holiday|5|On goes with days.|Ke dnům patří on.
+tell-plans-quiz|0|Going to = it’s already my plan.|Going to = mám to v plánu, už jsem o tom přemýšlel.
+tell-plans-quiz|1|I’ll = I decide at this moment.|I’ll = rozhodla jsem se právě teď.
+tell-plans-quiz|2|I’m seeing + a day = it’s arranged with somebody.|I’m seeing + den = je to domluvené.
+tell-plans-quiz|3|Going to = I can see now what will happen.|Going to = už teď vidím, co se stane.
+tell-plans-quiz|4|I think … will = what I believe about the future.|I think… will = co si myslím o budoucnosti.
+tell-plans-quiz|5|Not going to = the plan is not to do it.|Not going to = mám v plánu to nedělat.
+tell-rules-quiz|0|Don’t have to = it isn’t necessary, but it’s OK.|Don’t have to = nemusíš, ale můžeš.
+tell-rules-quiz|1|Mustn’t = don’t do it! It isn’t „nemusíš“.|Mustn’t = nesmíš. Není to „nemusíš“.
+tell-rules-quiz|2|Can I …? = is it OK for you?|Can I…? = nevadí ti to?
+tell-rules-quiz|3|Can you …? = please do it for me.|Can you…? = udělej to, prosím.
+tell-rules-quiz|4|Should = it’s good for you, but you decide.|Should = bylo by to dobré, ale rozhodneš se ty.
+tell-rules-quiz|5|Had to = must in the past.|Had to = musel jsem, tedy must v minulosti.
+tell-compare-quiz|0|Older than = only more years than somebody. She can be ten.|Older than = má víc let než někdo jiný. Klidně jí může být deset.
+tell-compare-quiz|1|The youngest = number one of all of them.|The youngest = nejmladší ze všech.
+tell-compare-quiz|2|Cheaper than = a lower price than the other one. Both can be expensive.|Cheaper than = nižší cena než u druhého. Drahé můžou být oba.
+tell-compare-quiz|3|The worst = nothing was worse. It comes from bad.|The worst = horší už nic nebylo. Je to od slova bad.
+tell-compare-quiz|4|Not as easy as = less easy, so more difficult.|Not as easy as = méně lehká, tedy těžší.
+tell-compare-quiz|5|Getting better = more good than before.|Getting better = lepší než dřív.
+tell-have-you-ever-quiz|0|I’ve been to = I have this experience. We don’t know when it was.|I’ve been to = mám to zažité. Kdy to bylo, nevíme.
+tell-have-you-ever-quiz|1|Went + a time = one finished trip.|Went + čas = jedna cesta, která skončila.
+tell-have-you-ever-quiz|2|I’ve lost = the phone is gone now.|I’ve lost = telefon teď nemá.
+tell-have-you-ever-quiz|3|Just = a very short time ago.|Just = před chvilkou.
+tell-have-you-ever-quiz|4|Not … yet = not now, but it will come.|Not… yet = ještě ne, ale přijde to.
+tell-have-you-ever-quiz|5|Ever = at any time in your life.|Ever = kdykoli v životě.
+tell-because-so-quiz|0|The reason comes before so, the result after it.|Před so je důvod, po so výsledek.
+tell-because-so-quiz|1|After because there is the reason.|Po because je důvod.
+tell-because-so-quiz|2|But = now comes something you don’t expect.|But = teď přijde něco, co nečekáš.
+tell-because-so-quiz|3|Or = one of the two.|Or = jedno z těch dvou.
+tell-because-so-quiz|4|When I got home = first home, then the call.|When I got home = nejdřív domů, pak telefon.
+tell-because-so-quiz|5|But turns the sentence round: after something good comes something bad.|But větu otočí: po dobrém přijde něco špatného.
+c1x-u1-keys|0|The fixed phrase is “make a living” = earn money to live on. You “earn” an income.|Ustálené spojení je „make a living“ = živit se. U income by bylo „earn“.
+c1x-u1-keys|1|“Detect” = notice something that is hard to notice. “Inspect” = look at it closely.|„Detect“ = zachytit něco těžko postřehnutelného. „Inspect“ = prohlédnout zblízka.
+c1x-u1-keys|2|“Prospect of something happening” = the chance that it will. “Outlook” goes with “for”.|„Prospect of“ = vyhlídka, že se něco stane. „Outlook“ se pojí s „for“.
+c1x-u1-keys|3|“Be put off by something” = not want to do it because of that.|„Be put off by“ = být něčím odrazený.
+c1x-u1-keys|4|“Do exist” = they really exist. “Occur” is for events.|„Do exist“ = opravdu existují. „Occur“ se používá o událostech.
+c1x-u1-keys|5|The phrase is “take account of” = think about it when you decide.|Spojení je „take account of“ = brát v úvahu.
+c1x-u1-keys|6|“A series of” + plural = many similar things. A “chain” needs things that cause one another.|„A series of“ + množné číslo = řada. „Chain“ je řetěz událostí, kde jedna způsobí druhou.
+c1x-u1-keys|7|“At the mercy of” or “leave something to the mercy of” = with no protection from it.|„To the mercy of“ = napospas něčemu.
+c1x-u1-fog|0|“Hardly ever” = almost never. “Almost” and “nearly” go with “never”.|„Hardly ever“ = skoro nikdy. „Almost“ a „nearly“ se pojí s „never“.
+c1x-u1-fog|1|“Fetch” = go to a place, get something and bring it back.|„Fetch“ = dojít pro něco a přinést to.
+c1x-u1-fog|2|The phrase is “put something to the test”.|Spojení je „put something to the test“ = vyzkoušet.
+c1x-u1-fog|3|The fog goes in on one side of the net and out on the other.|Mlha vejde jednou stranou sítě a vyjde druhou.
+c1x-u1-fog|4|“Required” = needed. People “demand” things.|„Required“ = potřebný. „Demand“ dělají lidé, když si něco vynucují.
+c1x-u1-fog|5|“Yield” = produce an amount. It is used for fields, trees and sources.|„Yield“ = vydat, přinést určité množství (pole, strom, zdroj).
+c1x-u1-fog|6|“Not without its drawbacks” = it has some disadvantages.|„Not without its drawbacks“ = má i nevýhody.
+c1x-u1-fog|7|“Make a difference to somebody”.|Spojení je „make a difference“ = něco změnit k lepšímu.
+c1x-u2-silence|0|“So” + adverb + “that” = the result.|„So“ + příslovce + „that“ = výsledek: tak …, že.
+c1x-u2-silence|1|The second half shows the pattern: “not as … but as …”.|Druhá půlka ukazuje vzor: „not as … but as …“.
+c1x-u2-silence|2|“Only to” + verb = a disappointing surprise that comes next.|„Only to“ + sloveso = načež přijde nemilé překvapení.
+c1x-u2-silence|3|“Nothing to” + verb.|„Nothing to“ + sloveso = není co.
+c1x-u2-silence|4|“Some people …, others …”|„Some …, others …“ = jedni …, druzí ….
+c1x-u2-silence|5|The two halves of the sentence are in contrast, and the linking word comes first.|Obě půlky věty stojí proti sobě a spojka je na začátku.
+c1x-u2-silence|6|“How much of” + something that you can’t count.|„How much of“ + nepočitatelné = jak velká část.
+c1x-u2-silence|7|“Were it not for” = if it wasn’t for, a formal way without “if”.|„Were it not for“ = nebýt (něčeho), formální podmínka bez „if“.
+c1x-u2-lostbook|0|The word joins the novel with the information about it.|Slovo spojuje román s informací o něm.
+c1x-u2-lostbook|1|After a negative: “nor was there”, with the verb before the subject.|Po záporu: „nor was there“ = a ani, sloveso stojí před podmětem.
+c1x-u2-lostbook|2|“All (that) somebody had written was …” The sentence has no main verb without it.|„All … had written was …“ = jediné, co napsal, bylo. Bez toho chybí hlavní sloveso.
+c1x-u2-lostbook|3|It isn’t true, so we imagine it: “if” + past.|Není to pravda, jen si to představujeme: „if“ + minulý čas.
+c1x-u2-lostbook|4|“Instead of” + -ing.|„Instead of“ + -ing = místo aby.
+c1x-u2-lostbook|5|“Such a success that …” = so successful that.|„Such a“ + podstatné jméno + „that“ = takový …, že.
+c1x-u2-lostbook|6|“No fewer than sixty” = sixty, and that is surprisingly many.|„No fewer than“ = celých, hned (překvapivě hodně).
+c1x-u2-lostbook|7|“As for” = now about.|„As for“ = co se týče.
+c1x-u3-mistakes|0|A plural noun after “were complete”: fail + -ure + -s.|Po „were complete“ podstatné jméno v množném čísle: fail + -ure + -s.
+c1x-u3-mistakes|1|You can’t mistake it for another smell: un- at the beginning and -able at the end.|Nejde zaměnit za jinou: un- na začátku a -able na konci.
+c1x-u3-mistakes|2|An adjective after “equally”. He is tired of them, so there is no un-.|Po „equally“ přídavné jméno. Je z nich unavený, takže bez un-.
+c1x-u3-mistakes|3|After “the” comes a noun: willing + -ness.|Po „the“ podstatné jméno: willing + -ness.
+c1x-u3-mistakes|4|How did they react? An adverb: defend, defensive, defensively.|Jak reagovaly? Příslovce: defend, defensive, defensively.
+c1x-u3-mistakes|5|An adjective about a feeling: relieved.|Přídavné jméno o pocitu: relieved.
+c1x-u3-mistakes|6|After “of” comes a noun: encourage + -ment.|Po „of“ podstatné jméno: encourage + -ment.
+c1x-u3-mistakes|7|An adjective after “less”: signify, significant.|Po „less“ přídavné jméno: signify, significant.
+c1x-u3-handwriting|0|They can’t read it: un- and -able.|Nedá se přečíst: un- a -able.
+c1x-u3-handwriting|1|A noun between “the” and “of”: arrive + -al.|Mezi „the“ a „of“ podstatné jméno: arrive + -al.
+c1x-u3-handwriting|2|The sentence needs a verb, and “writing” is one thing: strength + -en + -s.|Věta potřebuje sloveso a „writing“ je jednotné číslo: strength + -en + -s.
+c1x-u3-handwriting|3|How do they write? Without thinking: thoughtless + -ly.|Jak píšou? Bez přemýšlení: thoughtless + -ly.
+c1x-u3-handwriting|4|An adjective after “more”: select + -ive.|Po „more“ přídavné jméno: select + -ive.
+c1x-u3-handwriting|5|After “a deeper” comes a noun: understand + -ing.|Po „a deeper“ podstatné jméno: understand + -ing.
+c1x-u3-handwriting|6|A noun between “the” and “of”: remove + -al.|Mezi „the“ a „of“ podstatné jméno: remove + -al.
+c1x-u3-handwriting|7|“It is advisable to” = it is a good idea: advise + -able.|„It is advisable to“ = je dobré: advise + -able.
+c1x-u4-key-3|0|“No sooner” at the beginning turns the word order round: had + I.|„No sooner“ na začátku obrátí slovosled: had + I.
+c1x-u4-key-3|1|“In case” + present = because it might happen.|„In case“ + přítomný čas = pro případ, že.
+c1x-u4-key-3|2|“He is said to” + verb = people say that he does.|„He is said to“ + sloveso = říká se o něm, že.
+c1x-u4-key-3|3|“Never” at the beginning: have + I. And “I” didn’t speak, so the sentence is passive.|„Never“ na začátku: have + I. „Já“ nemluvil, proto trpný rod.
+c1x-u4-key-3|4|“Can’t have” + third form = I’m sure that it didn’t happen.|„Can’t have“ + třetí tvar = určitě se to nestalo.
+c1x-u4-key-3|5|“Call off” = cancel.|„Call off“ = zrušit.
+c1x-u4-key-4|0|“There is no need for somebody to do something.”|„There is no need for“ + kdo + „to“ = není potřeba, aby.
+c1x-u4-key-4|1|“It was not until … that” = only then, not earlier.|„It was not until … that“ = teprve když.
+c1x-u4-key-4|2|“Be likely to” + verb = it will probably happen.|„Be likely to“ + sloveso = pravděpodobně.
+c1x-u4-key-4|3|“Nowhere near as … as” = not at all so … as.|„Nowhere near as … as“ = ani zdaleka ne tak … jako.
+c1x-u4-key-4|4|“Wish” + past perfect = I didn’t do it, and now I’m sorry.|„Wish“ + had + třetí tvar = neudělal jsem to a teď toho lituju.
+c1x-u4-key-4|5|“Objection to” + somebody + -ing, because “to” is a preposition here.|„Objection to“ + kdo + -ing, „to“ je tu předložka.
+tell-inversion-quiz|0|The strong word comes first, so the sentence says: this is not an ordinary day.|Silné slovo stojí na začátku, a věta tak říká: tohle není obyčejný den.
+tell-inversion-quiz|1|“No sooner … than” = one thing, and immediately the next one.|„No sooner … than“ = sotva jedno skončilo, hned přišlo druhé.
+tell-inversion-quiz|2|“It was … who” points at one person and says: this one, and nobody else.|„It was … who“ ukazuje na jednoho člověka: tenhle, a nikdo jiný.
+tell-inversion-quiz|3|“What I need is” makes you wait for the important word at the end.|„What I need is“ tě nechá počkat na to důležité na konci.
+tell-inversion-quiz|4|“Not only … also” builds up: the first thing is bad, the second is worse.|„Not only … also“ stupňuje: první je špatné, druhé ještě horší.
+tell-inversion-quiz|5|“Little did she know” = she didn’t know it at all. The person telling the story does.|„Little did she know“ = vůbec to netušila. Vypravěč to ví.
+tell-hedging-quiz|0|“Is said to” = people say it. The writer keeps a safe distance.|„Is said to“ = říká se to. Autor si drží odstup.
+tell-hedging-quiz|1|“There seems to have been” names the problem, but not the person.|„There seems to have been“ pojmenuje problém, ale ne viníka.
+tell-hedging-quiz|2|“Suggest” is weaker than “prove”.|„Suggest“ = naznačovat, je slabší než „prove“ = dokázat.
+tell-hedging-quiz|3|“Believed to have left” = now people think that it happened before now.|„Believed to have left“ = teď se předpokládá, že se to stalo už dřív.
+tell-hedging-quiz|4|It is a soft way to criticise: the words are kind, the meaning isn’t.|Je to jemná kritika: slova jsou milá, význam už míň.
+tell-hedging-quiz|5|“Could do with” = needs. It only sounds more polite.|„Could do with“ = potřebuje. Jen to zní zdvořileji.
+tell-contrast-quiz|0|“Much as I like” = although I like him a lot.|„Much as I like“ = i když ho mám moc rád.
+tell-contrast-quiz|1|“Albeit” = although. It makes the good news a little smaller.|„Albeit“ = byť, i když. Dobrou zprávu trochu zmenší.
+tell-contrast-quiz|2|“However hard” = it makes no difference how hard.|„However hard“ = je jedno jak moc, výsledek je stejný.
+tell-contrast-quiz|3|“Strange as it may sound” prepares you: I know that this isn’t normal.|„Strange as it may sound“ tě připravuje: vím, že to není běžné.
+tell-contrast-quiz|4|“For all his money” = in spite of it.|„For all his money“ = navzdory všem penězům.
+tell-contrast-quiz|5|“Even though” is about a fact, “even if” only about a possibility.|„Even though“ mluví o faktu, „even if“ jen o možnosti.
+tell-participle-quiz|0|“Having read” = that part was finished first.|„Having read“ = tahle část skončila jako první.
+tell-participle-quiz|1|A sentence that starts with “Not knowing” often gives the reason.|Začátek „Not knowing“ často udává důvod.
+tell-participle-quiz|2|“Seen” is passive: somebody sees the town.|„Seen“ je trpné: město někdo vidí.
+tell-participle-quiz|3|“Sitting” = who is sitting.|„Sitting“ = který právě sedí.
+tell-participle-quiz|4|“With” + somebody + how they are = the situation around it.|„With“ + kdo + v jakém stavu = okolnosti kolem.
+tell-participle-quiz|5|The short beginning tells you who he is, and the rest follows from it.|Krátký začátek říká, kdo to je, a zbytek z toho vyplývá.
+tell-formal-quiz|0|“Insisted that he stay” (without -s) = what the doctor wanted, not what happened.|„Insisted that he stay“ (bez -s) = co doktor chtěl, ne co se stalo.
+tell-formal-quiz|1|Here “insisted” is about a fact, so the verb is normal: he was.|Tady jde o fakt, proto je sloveso normální: he was.
+tell-formal-quiz|2|“Admit” = say that you did something bad.|„Admit“ = přiznat něco špatného.
+tell-formal-quiz|3|“Deny” already means “no”, so there is no “not” after it.|„Deny“ už v sobě zápor má, další „not“ nepotřebuje.
+tell-formal-quiz|4|“It’s high time” + past form is about now: it should have happened already.|„It’s high time“ + minulý tvar mluví o teď: už se to dávno mělo stát.
+tell-formal-quiz|5|“If need be” = if it is necessary.|„If need be“ = bude-li to nutné.
 listen-interview-a2|0|You hear: “The café is next to my bus stop.”|Uslyšíš, že kavárna je vedle její zastávky.
 listen-interview-a2|1|You hear: “Last summer I worked in an ice cream shop.”|Uslyšíš „in an ice cream shop“.
 listen-interview-a2|2|Martin asks: “How long did you work there?” She says: “Two months.”|Na otázku „How long“ odpoví „Two months“.
@@ -5722,6 +6305,101 @@ listen-stillyet-bookkeeping|1|You hear: “even if you do not yet know where.”
 listen-stillyet-bookkeeping|2|You hear: “the books will still balance.”|„Still“ tu znamená „přesto, i tak“.
 listen-stillyet-bookkeeping|3|You hear: “Nowadays, software does the posting for us, yet the logic underneath is exactly the same”. Here “yet” means but.|„Yet“ tu znamená „a přece, ale“.
 listen-stillyet-bookkeeping|4|You hear: “If you forget a transaction completely, they will balance too.”|Knihy se i tak vyrovnají.
+a2x-l1-saturday|0|“Flour, two eggs, milk and a little salt.”|Dvě vejce. Mléko a sůl se na kusy nepočítají.
+a2x-l1-saturday|1|“Put this ice on your foot.” The elbow has only a small cut.|Led patří na nohu (foot). Na lokti má jen malou ranku.
+a2x-l1-saturday|2|No car, but “I’ve got a bike”. The cat is Lucy’s.|Auto nemá, má kolo. Kočka je Lucyina.
+a2x-l1-saturday|3|“Six tomatoes, two boxes of eggs and some strawberries.”|Šest rajčat, dvě krabice vajec a nějaké jahody.
+a2x-l1-saturday|4|He wants coffee, but Kate says “I’ve only got tea”.|Chtěl by kávu, ale Kate má jenom čaj.
+a2x-l1-sunday|0|There is “only a little” cheese, and Petr says “We need more”.|Sýra je jen trochu a Petr říká, že potřebují víc.
+a2x-l1-sunday|1|“I can’t even make soup.”|Neumí uvařit ani polévku.
+a2x-l1-sunday|2|“Who is the boy with the dog?” It is her uncle.|Kluk se psem je její strejda.
+a2x-l1-sunday|3|“I drink a cup of tea in the car.” She only eats at work.|Čaj pije v autě. V práci až snídá.
+a2x-l1-sunday|4|“There’s a big park behind the house.” The shops are near, but he doesn’t say where.|Za domem je velký park. Obchody jsou jen někde poblízku.
+a2x-l2-hotel|0|“A key card for room 214”. Room 312 is the new one.|První pokoj byl 214, až druhý byl 312.
+a2x-l2-hotel|1|“From seven to ten”.|Od sedmi do deseti.
+a2x-l2-hotel|2|“The room was very cold.”|V pokoji byla zima, topení nefungovalo.
+a2x-l2-hotel|3|“I have a room on the third floor.” The first room was on the second floor.|Nový pokoj je ve třetím patře, první byl ve druhém.
+a2x-l2-hotel|4|“An extra pillow and a hot tea”.|Polštář navíc a horký čaj.
+a2x-l2-week|0|“On Tuesday, we had our first seminar.” Monday was the lecture.|V úterý. V pondělí byla přednáška.
+a2x-l2-week|1|“We use a lot of new English words, so I make a list every evening.”|Píše si seznam slov.
+a2x-l2-week|2|“We have to record ten transactions”.|Deset transakcí.
+a2x-l2-week|3|She got it on Thursday, but has to “hand it in on Monday”.|Dostala ho ve čtvrtek, odevzdává v pondělí.
+a2x-l2-week|4|“After class, we went for a coffee”.|Po hodině šli na kávu.
+a2x-l2-pharmacy|0|“Yesterday I had a bad headache.”|Bolest hlavy.
+a2x-l2-pharmacy|1|“Take one tablet in the morning and one in the evening.”|Ráno a večer.
+a2x-l2-pharmacy|2|“Drink a lot of water.”|Hodně vody.
+a2x-l2-pharmacy|3|“Six euros fifty”. He gave her ten and got three fifty back.|Šest padesát. Desetieurovku dal a tři padesát dostal zpátky.
+a2x-l2-pharmacy|4|“If you still have a headache on Friday, please go to the doctor.”|V pátek.
+a2x-l2-lunch|0|“A small restaurant near the park”.|U parku.
+a2x-l2-lunch|1|“It is twelve o’clock”.|Ve dvanáct.
+a2x-l2-lunch|2|“I would like the chicken with rice.” The pasta is for Sara.|Kuře s rýží. Těstoviny má Sara.
+a2x-l2-lunch|3|“One big piece of chocolate cake. We share it.”|Čokoládový dort.
+a2x-l2-lunch|4|“The bill is thirty-two euros.”|Třicet dva eur.
+a2x-l3-airport|0|“We are waiting for you at the restaurant.” Bára is at the airport.|Eliška je v restauraci, na letišti je Bára.
+a2x-l3-airport|1|“He’s eating soup!”|Sedí vedle Elišky a jí polévku.
+a2x-l3-airport|2|“He’s flying to Italy next Tuesday.”|Letí až příští úterý.
+a2x-l3-airport|3|“Today we’re celebrating Mum’s birthday.”|Slaví maminčiny narozeniny.
+a2x-l3-airport|4|“All the taxis are leaving”, but “Uncle Petr is putting on his coat. He’s coming for you.”|Taxíky odjíždějí, ale přijede pro ni strejda Petr.
+a2x-l3-cafe|0|“The café is next to my bus stop.”|Má hned vedle zastávku.
+a2x-l3-cafe|1|“Last summer I worked in an ice cream shop.”|Pracovala ve zmrzlinárně.
+a2x-l3-cafe|2|“On the first of July.”|Prvního července.
+a2x-l3-cafe|3|“Four days a week.” The “two” was for two months in the other job.|Čtyři dny. Dva byly měsíce v minulé práci.
+a2x-l3-cafe|4|“One day for the coffee. One week for the milk!”|Káva jeden den, mléko celý týden.
+a2x-l3-flat|0|“There isn’t a kitchen, but there is a cooker in the hall.”|Kuchyň tam není, sporák je v předsíni.
+a2x-l3-flat|1|There is no lift, but “there are only five floors”.|Není tam výtah, takže se chodí po schodech.
+a2x-l3-flat|2|Lots of shops and a big park, and he says “That sounds good”.|Obchody a park. Na to řekne „That sounds good“.
+a2x-l3-flat|3|“A bed, a table and one chair. There were two chairs”, but that was before.|Teď jedna. Dvě tam byly dřív.
+a2x-l3-flat|4|“There is a hole in the floor. But don’t worry. There’s a carpet on it!”|Je pod ním díra.
+a2x-l3-mess|0|“Mum is coming home in an hour!” Lukas only thought that it was tomorrow.|Za hodinu. Lukas si jen myslel, že až zítra.
+a2x-l3-mess|1|Lukas wants to go, but Dan says “I’ll go to the shop”.|Lukas chtěl, ale půjde Dan.
+a2x-l3-mess|2|“You made pancakes at midnight.”|O půlnoci smažil palačinky.
+a2x-l3-mess|3|“Mum’s white shirt is pink now.”|Byla bílá a teď je růžová.
+a2x-l3-mess|4|Lukas can’t make a cake, so he calls: “Is that the bakery?”|Péct neumí, tak volá do pekárny.
+a2x-l4-sunday|0|“Six eggs, but they aren’t cooked.”|Mají jich šest, ale syrových.
+a2x-l4-sunday|1|“I went to the climbing wall.” “So did I! I didn’t see you.”|V sobotu byli oba na lezecké stěně.
+a2x-l4-sunday|2|“That is your grandma. She is twenty here.” You are “twenty here” only in a photo.|Prohlížejí si staré fotky: babičce je „tady“ dvacet.
+a2x-l4-sunday|3|She reads the news at the studio and has “never been late for the show”.|Pracuje ve studiu a čte tam zprávy.
+a2x-l4-sunday|4|“I’m calling about the flat in River Street.”|Ptá se na byt, kde by mohl bydlet.
+a2x-l4-saturday|0|“I can throw it in the air.” “It’s on the ceiling.”|Palačinka skončí na stropě.
+a2x-l4-saturday|1|“Can I go back on the pitch?” “Certainly not.”|Nick se zpátky na hřiště vrátit nesmí.
+a2x-l4-saturday|2|“I have breakfast at four in the morning.”|Snídá ve čtyři ráno.
+a2x-l4-saturday|3|“Fifty euros is a lot for some strawberries and two pairs of jeans.”|Připadá mu to drahé.
+a2x-l4-saturday|4|“The lift? Oh, you mean the elevator.” One is British, the other American.|Jeden mluví britsky, druhý americky.
+a2x-l5-radio|0|“I always get up at four o’clock.”|Vstává ve čtyři.
+a2x-l5-radio|1|“I eat breakfast at work at eight.”|Snídá až v osm v práci.
+a2x-l5-radio|2|“I left my keys in the fridge last winter.”|Loni v zimě.
+a2x-l5-radio|3|“I usually go home at one”.|Domů chodí v jednu.
+a2x-l5-radio|4|“I sleep for two hours in the afternoon.”|Odpoledne.
+a2x-l5-picnic|0|“Only a little. We need more.”|Je ho málo, potřebují víc.
+a2x-l5-picnic|1|“Get two bottles. It’s hot.”|Má vzít dvě lahve.
+a2x-l5-picnic|2|“Six eggs, but they aren’t cooked.”|Nejsou uvařená, takže se ještě nedají jíst.
+a2x-l5-picnic|3|“No chairs. Just a blanket.”|Židle nemají, sednou si na deku.
+a2x-l5-picnic|4|“We’ll eat with our fingers.”|Žádné nemají, budou jíst rukama.
+a2x-l5-words|0|“The lift? Oh, you mean the elevator.”|Výtah, americky elevator.
+a2x-l5-words|1|Chris says pants, but in Britain they are “trousers”.|Kalhoty. Američan řekne pants.
+a2x-l5-words|2|“Here pants are underwear!”|V Británii je to spodní prádlo.
+a2x-l5-words|3|“Chips are hot, like your fries.”|Hranolky, a ty jsou horké.
+a2x-l5-words|4|Chris wants chips “out of the bag”, and Kate says “Those are crisps here”.|Brambůrky ze sáčku.
+c1x-l1-offices|0|It isn’t paid yet: “But for your reminder, I’d have forgotten.”|Ještě není zaplacená a bez Helenina připomenutí by na to zapomněl.
+c1x-l1-offices|1|“Had I known they were so unreliable, I would have chosen another one.”|Kdyby věděl, jak jsou nespolehliví, vybral by jinou.
+c1x-l1-offices|2|“It was in summer, whereas our busiest time is December.”|Zkouška byla v létě, ale nejvíc práce mají v prosinci.
+c1x-l1-offices|3|“Another three months, then we decide.”|Ještě tři měsíce a pak se rozhodnou.
+c1x-l1-offices|4|He denied it “although nobody had accused him of it”.|Popíral něco, z čeho ho nikdo neobvinil, a tak se prozradil.
+c1x-l1-offices|5|The plans must be there on Monday, so he recommends “that we stop chatting”.|Plány musí být hotové do pondělí, takže konec povídání.
+c1x-l2-painting|0|“The guard assumed it was the storm.”|Bouřka.
+c1x-l2-painting|1|“The rest of the street was still lit.”|Na ulici.
+c1x-l2-painting|2|“The frame was still hanging perfectly straight.”|Rám.
+c1x-l2-painting|3|“At no time that evening did it ring.”|Alarm.
+c1x-l2-painting|4|“It was the cleaner who solved the mystery.”|Uklízečka.
+c1x-l2-painting|5|“A smell of fresh paint in the basement.”|Čerstvé barvy.
+c1x-l2-painting|6|“The wall was damp.”|Vlhká.
+c1x-l2-painting|7|He “came home and opened a newspaper”.|Z novin.
+c1x-l3-emus|0|“It started with a perfectly genuine problem.”|Byl to skutečný problém: emu žrali pšenici.
+c1x-l3-emus|1|“I’d assumed it was a handful.”|Myslel si, že jich byla jen hrstka.
+c1x-l3-emus|2|“That sounds like overkill, frankly.” Overkill = much more than you need.|„Overkill“ = zbytečně moc.
+c1x-l3-emus|3|The flock “would split into small groups and scatter”.|Hejno se rozdělilo na malé skupinky a rozuteklo.
+c1x-l3-emus|4|“The ground was so rough that the gunner couldn’t aim.”|Terén byl tak hrbolatý, že se nedalo mířit.
+c1x-l3-emus|5|Fences and bounties are what “should have been done from the start”.|Ploty a odměny pro farmáře měly přijít hned na začátku.
 read-wrong-bus-b1|0|Hana asked “Faro?” and the man nodded, so they got on.|Hana se zeptala „Faro?“, muž přikývl, a tak nastoupili.
 read-wrong-bus-b1|1|They fell asleep almost at once and had slept for two hours.|Skoro hned usnuli a spali dvě hodiny.
 read-wrong-bus-b1|2|They followed him, and his mother had put soup on the table.|Šli za ním a jeho matka měla na stole polévku.

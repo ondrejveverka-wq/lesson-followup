@@ -1,0 +1,31 @@
+# c1x-l1-offices | C1 | C1 Advanced: exam practice | Listening Part 1: three conversations at work | Poslech, část 1: tři rozhovory v práci | Two questions for each conversation. Choose A, B or C.
+before: You will hear three conversations: about a garden party, a four-day week and a school meeting. There are two questions for each one.
+join: three-offices listen-event-plan-c1 listen-four-day-week-c1 listen-school-board-c1
+? 1. What does Mark admit about the sports hall? | that he nearly forgot to pay for it | that it is too small | that he booked the wrong day | Co Mark přiznává o tělocvičně? | It isn’t paid yet: “But for your reminder, I’d have forgotten.” | Ještě není zaplacená a bez Helenina připomenutí by na to zapomněl.
+? 2. How does Mark feel about the band? | He regrets choosing it. | He is sure that it will come. | He would prefer a playlist anyway. | Co si Mark myslí o kapele? | “Had I known they were so unreliable, I would have chosen another one.” | Kdyby věděl, jak jsou nespolehliví, vybral by jinou.
+? 3. What is Nina’s main doubt about the trial? | It took place at a quiet time of year. | It was too short. | The staff didn’t enjoy it. | O čem Nina pochybuje? | “It was in summer, whereas our busiest time is December.” | Zkouška byla v létě, ale nejvíc práce mají v prosinci.
+? 4. What do Nina and Paul agree to do in the end? | continue for a limited time | hire two more people | close the office on Fridays for good | Na čem se Nina a Paul nakonec shodnou? | “Another three months, then we decide.” | Ještě tři měsíce a pak se rozhodnou.
+? 5. What does Vera suggest about Mr Novak? | He gave himself away. | He was accused unfairly. | He left the meeting early. | Co Vera naznačuje o panu Novákovi? | He denied it “although nobody had accused him of it”. | Popíral něco, z čeho ho nikdo neobvinil, a tak se prozradil.
+? 6. What does Adam want to do at the end? | go and finish his plans | complain to the head | talk about it a little longer | Co chce Adam nakonec udělat? | The plans must be there on Monday, so he recommends “that we stop chatting”. | Plány musí být hotové do pondělí, takže konec povídání.
+
+# c1x-l2-painting | C1 | C1 Advanced: exam practice | Listening Part 2: the missing painting | Poslech, část 2: ztracený obraz | Complete the sentences with a word or a short phrase.
+before: You will hear a museum guide telling a story that was made up for the tour. Complete the sentences with one to three words.
+same: listen-museum-c1
+= When the lights went out, the guard thought that the ___ was the reason. | storm | Když zhasla světla, hlídač si myslel, že za to může ___. | “The guard assumed it was the storm.” | Bouřka.
+= The guard later noticed that there was still light in the ___. | street; rest of the street | Hlídač si později všiml, že se pořád svítí na ___. | “The rest of the street was still lit.” | Na ulici.
+= The painting was gone, but its ___ was hanging straight. | frame | Obraz zmizel, ale jeho ___ visel rovně. | “The frame was still hanging perfectly straight.” | Rám.
+= The police couldn’t understand why the ___ hadn’t rung. | alarm | Policie nechápala, proč se neozval ___. | “At no time that evening did it ring.” | Alarm.
+= The mystery was solved by the museum’s ___. | cleaner | Záhadu vyřešila ___. | “It was the cleaner who solved the mystery.” | Uklízečka.
+= She had noticed a smell of ___ in the basement. | fresh paint; paint | Ve sklepě si všimla pachu ___. | “A smell of fresh paint in the basement.” | Čerstvé barvy.
+= The director had moved the painting because the wall was ___. | damp | Ředitel obraz přemístil, protože zeď byla ___. | “The wall was damp.” | Vlhká.
+= The director learned the news from a ___. | newspaper | Ředitel se to dozvěděl z ___. | He “came home and opened a newspaper”. | Z novin.
+
+# c1x-l3-emus | C1 | C1 Advanced: exam practice | Listening Part 3: an army against birds | Poslech, část 3: armáda proti ptákům | Listen to the conversation and choose A, B, C or D.
+before: You will hear two friends talking about something that happened in Australia in 1932. Read the questions first.
+same: listen-emu-c1
+? 1. What does Lucy say about the origin of the problem? | It was a real difficulty for farmers. | It was invented by the newspapers. | It was caused by the soldiers. | It was smaller than people claim. | Co říká Lucy o začátku problému? | “It started with a perfectly genuine problem.” | Byl to skutečný problém: emu žrali pšenici.
+? 2. How does Sam react to the number of emus? | He had imagined far fewer. | He doesn’t believe it. | He knew it already. | He thinks that it is funny. | Jak Sam reaguje na počet ptáků? | “I’d assumed it was a handful.” | Myslel si, že jich byla jen hrstka.
+? 3. What does Sam think about the equipment that was sent? | It was more than the situation called for. | It was old and unsafe. | It should have been sent sooner. | It was too expensive. | Co si Sam myslí o výzbroji? | “That sounds like overkill, frankly.” Overkill = much more than you need. | „Overkill“ = zbytečně moc.
+? 4. What made the emus so difficult to shoot? | the way the flock broke up | the colour of their feathers | their fear of water | the darkness | Proč bylo tak těžké emu zastřelit? | The flock “would split into small groups and scatter”. | Hejno se rozdělilo na malé skupinky a rozuteklo.
+? 5. Why did the idea of using a truck fail? | The ground was not flat enough. | The gun was too heavy. | The birds attacked it. | There was no petrol. | Proč nevyšel nápad s náklaďákem? | “The ground was so rough that the gunner couldn’t aim.” | Terén byl tak hrbolatý, že se nedalo mířit.
+? 6. What is Lucy’s view of the whole story? | A simpler solution was available from the beginning. | The army should have been given more time. | The farmers asked for too much. | Nobody can say what really happened. | Jaký má Lucy na celý příběh názor? | Fences and bounties are what “should have been done from the start”. | Ploty a odměny pro farmáře měly přijít hned na začátku.
