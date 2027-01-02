@@ -17,6 +17,8 @@ part: 11 = Listening 4 = Poslech 4 | An interview | Rozhovor | 7 | les-b2-11 | b
 test: check | First check | První kontrola | 0 0 | hid-b2-check-1 hid-b2-check-2 hid-b2-check-3 hid-b2-check-4 hid-b2-check-5 hid-b2-check-6 hid-b2-check-7 hid-b2-check-8 hid-b2-check-9 hid-b2-check-10 hid-b2-check-11
 test: own-1 | Our test | Náš test | 40 75 | hid-b2-test-1 hid-b2-test-2 hid-b2-test-3 hid-b2-test-4 hid-b2-test-5 hid-b2-test-6 hid-b2-test-7 hid-b2-test-8 hid-b2-test-9 hid-b2-test-10 hid-b2-test-11
 test: own-2 | Our second test | Náš druhý test | 40 75 | hid-b2-t2-1 hid-b2-t2-2 hid-b2-t2-3 hid-b2-t2-4 hid-b2-t2-5 hid-b2-t2-6 hid-b2-t2-7 hid-b2-t2-8 hid-b2-t2-9 hid-b2-t2-10 hid-b2-t2-11
+test: own-3 | Our third test | Náš třetí test | 40 75 | hid-b2-t3-1 hid-b2-t3-2 hid-b2-t3-3 hid-b2-t3-4 hid-b2-t3-5 hid-b2-t3-6 hid-b2-t3-7 hid-b2-t3-8 hid-b2-t3-9 hid-b2-t3-10 hid-b2-t3-11
+test: own-4 | Our fourth test | Náš čtvrtý test | 40 75 | hid-b2-t4-1 hid-b2-t4-2 hid-b2-t4-3 hid-b2-t4-4 hid-b2-t4-5 hid-b2-t4-6 hid-b2-t4-7 hid-b2-t4-8 hid-b2-t4-9 hid-b2-t4-10 hid-b2-t4-11
 official: schools-1 | First for Schools, sample test 1 | First for Schools, ukázkový test 1 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
 official: schools-2 | First for Schools, sample test 2 | First for Schools, ukázkový test 2 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
 official: first-1 | B2 First, sample test 1 | B2 First, ukázkový test 1 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
@@ -486,12 +488,14 @@ x: The man *sitting* by the window is my uncle. | Ten muž, co sedí u okna, je 
 learn: participle-clauses-quiz pcl-story-quiz
 use: Change the word | Změň slovo | wf-feelings-gap
 long: 1
+mark: 12
 
 - Ten words: food and cooking | Deset slov: jídlo a vaření
 short: Food
 words: words2-food
 use: Words that go together | Slova, která patří k sobě | collocations-quiz
 long: 1
+mark: 13
 
 - The third part where you gain most | Třetí část, kde získáš nejvíc
 weak: 3
@@ -501,5 +505,174 @@ use: Spelling | Pravopis | words2-clothes-gap
 weak: 4
 mix: 3
 long: 1
+mark: 14
 
 check: own-2
+
+= Look back and compare | Ohlédni se a porovnej | say what was a mistake, what was not necessary and compare two things | říct, co byla chyba, co nebylo nutné, a porovnat dvě věci | Work and learning
+
+- The exam part where you gain most | Část zkoušky, kde získáš nejvíc
+weak: 1
+use: Words that go together | Slova, která patří k sobě | b2-collocations-make-take
+
+- You should have told me | Měl jsi mi to říct
+short: Should have done
+topic: topic-modal-verbs.html
+r: *Should have done* = it was a good idea, but it didn’t happen: you *should have told* me (you didn’t). | Should have done = měl jsi, ale neudělal jsi to.
+r: *Needn’t have done* = it happened, but it wasn’t necessary: you *needn’t have cooked*, we’ve eaten. | Needn’t have done = udělal jsi to, a bylo to zbytečné.
+r: *Could have done* = it was possible, but it didn’t happen: we *could have won*. | Could have done = mohlo se to stát, ale nestalo.
+x: I *shouldn’t have said* that. | To jsem neměl říkat.
+x: You *needn’t have waited* for me. | Nemusel jsi na mě čekat (ale čekal jsi).
+learn: mod-neednt-have-quiz modal-past-gap
+use: Rewrite the sentence | Přepiš větu | should-regret-write
+
+- Part 4: rewrite the sentence | Část 4: přepiš větu
+kind: read
+short: Part 4
+lesson: les-b2-4
+learn: b2x-u4-transform-6
+use: Words that go together | Slova, která patří k sobě | collocations-weather-circle
+
+- The second part where you gain most | Druhá část, kde získáš nejvíc
+weak: 2
+use: Spelling | Pravopis | spr-fix-write
+
+- The more you practise, the better you get | Čím víc cvičíš, tím jsi lepší
+short: The more, the better
+topic: topic-comparatives-and-superlatives.html
+r: *The more* …, *the better* …: when one thing changes, the other one changes too. | The more, the better = čím víc, tím líp.
+r: *As … as* = the same, *not as … as* = less: it is*n’t as cold as* yesterday. | As … as = stejně jako, not as … as = méně než.
+r: Say how big the difference is: *much* better, *far* more expensive, *twice as* long. | Řekni, jak velký je rozdíl: o hodně, mnohem, dvakrát. Nikdy very better.
+x: *The sooner* we leave, *the better*. | Čím dřív vyrazíme, tím líp.
+x: This road is *twice as long as* the other one. | Tahle cesta je dvakrát delší než ta druhá.
+learn: the-more-b2-order cmp-the-the-quiz
+use: Rewrite the sentence | Přepiš větu | cmp-as-as-write
+
+- Part 5: a long text | Část 5: dlouhý text
+kind: read
+short: Part 5
+lesson: les-b2-5
+learn: b2x-r5-dinosaur
+use: Words that go together | Slova, která patří k sobě | b2-collocations-strong-heavy
+
+- It’s worth seeing, I’m afraid to ask | Stojí to za vidění, bojím se zeptat
+short: Worth doing
+topic: topic-worth-doing-afraid-to-do.html
+r: *It’s worth* + -ing, *there’s no point in* + -ing: it*’s worth seeing*, there’s *no point in waiting*. | Worth a no point in mají vždy -ing.
+r: *I saw him leave* = I saw all of it. *I saw him leaving* = I saw a part of it. | I saw him leave = viděl jsem to celé. I saw him leaving = viděl jsem kousek.
+r: *Afraid to do* = you don’t want to do it. *Afraid of doing* = you think that it may happen. | Afraid to do = bojím se to udělat. Afraid of doing = bojím se, že se to stane.
+x: The film *is worth watching* twice. | Ten film stojí za to vidět dvakrát.
+x: I heard somebody *singing* in the bathroom. | Slyšel jsem, jak si někdo zpívá v koupelně.
+learn: wa-adj-quiz wa-see-quiz
+use: Spelling | Pravopis | spell-adj-circle
+long: 1
+mark: 12
+
+- Idioms that people really use | Idiomy, které lidé opravdu říkají
+short: Idioms
+topic: topic-idioms.html
+r: An idiom means something *different from its words*: it *costs an arm and a leg* = it is very expensive. | Idiom znamená něco jiného než jeho slova: stojí to majlant.
+r: You can’t change the words: *a piece of cake*, not *a piece of pie*. | Slova v idiomu se nedají vyměnit za jiná.
+r: In Part 1 the missing word is often a part of a fixed phrase, so learn the *whole phrase*. | V části 1 chybí často kousek ustáleného spojení, proto se uč celé spojení.
+x: Let’s *call it a day* and finish tomorrow. | Pro dnešek toho necháme a zítra to dokončíme.
+x: With one salary it is hard to *make ends meet*. | S jedním platem je těžké vyjít.
+learn: idioms-b2-quiz idioms-money-time-quiz-b2
+use: Words that go together | Slova, která patří k sobě | idioms-b2-match
+long: 1
+mark: 13
+
+- The third part where you gain most | Třetí část, kde získáš nejvíc
+weak: 3
+use: Spelling | Pravopis | spr-ed-gap
+
+- One more exam part and old mistakes | Ještě jedna část zkoušky a staré chyby
+weak: 4
+mix: 3
+long: 1
+mark: 14
+
+check: own-3
+
+= The last round | Poslední kolo | say what people think without saying who, and choose the right small word | říct, co se říká, bez toho, kdo to říká, a vybrat správné malé slovo | The world around us
+
+- The exam part where you gain most | Část zkoušky, kde získáš nejvíc
+weak: 1
+use: New words | Nová slova | confusing-words-b2-quiz
+
+- He is said to be very rich | Říká se, že je velmi bohatý
+short: It is said that
+topic: topic-passive-voice.html
+r: People say that he is rich = *It is said that* he is rich = He *is said to be* rich. You don’t say who thinks so. | Říká se, že je bohatý. Nemusíš říct, kdo si to myslí.
+r: About the past, use *to have* + the third form: The thief *is thought to have left* the country. | O minulosti: to have + třetí tvar.
+r: The same with *believed, known, expected, reported*: She *is known to speak* six languages. | Stejně i s believed, known, expected, reported.
+x: The castle *is believed to be* 700 years old. | Má se za to, že hrad je starý 700 let.
+x: *It is expected that* prices will rise. | Očekává se, že ceny porostou.
+learn: reporting-passive-gap
+use: Rewrite the sentence | Přepiš větu | b2-reporting-passive
+
+- Part 3: change the word | Část 3: změň slovo
+kind: read
+short: Part 3
+lesson: les-b2-3
+learn: b2x-u3-choir
+use: Spelling | Pravopis | spell-past-write
+
+- The second part where you gain most | Druhá část, kde získáš nejvíc
+weak: 2
+use: Change the word | Změň slovo | wf-school-gap
+
+- Both, either, neither, none | Both, either, neither, none
+short: Both, neither, none
+topic: topic-both-either-neither.html
+r: For *two*: *both* = the two of them, *either* = one or the other, *neither* = not one and not the other. | Pro dva: both = oba, either = jeden nebo druhý, neither = ani jeden.
+r: For *three or more*: *all*, *any*, *none*: *None of* the five students passed. | Pro tři a víc: all, any, none.
+r: *Neither* and *none* are already negative, so the verb is positive: *Neither of them came*. | Neither a none už jsou záporné, sloveso je proto kladné.
+x: *Neither of* my parents speaks English. | Ani jeden z mých rodičů nemluví anglicky.
+x: You can take *either* bus. | Můžeš jet kterýmkoli z těch dvou autobusů.
+learn: quantifiers-b2-quiz both-pick-quiz
+use: Rewrite the sentence | Přepiš větu | both-fix-write
+
+- Part 6: missing sentences | Část 6: chybějící věty
+kind: read
+short: Part 6
+lesson: les-b2-6
+learn: b2x-r6-dog
+use: Words that go together | Slova, která patří k sobě | b2-prepositions-adjectives
+
+- In hospital, the Danube, the rich | V nemocnici, Dunaj, bohatí
+short: A, the or nothing
+topic: topic-articles.html
+r: *In hospital* = as a patient, *in prison*, *at school*. *In the hospital* = in the building, for example as a visitor. | In hospital = jako pacient. In the hospital = v té budově, třeba na návštěvě.
+r: *The* with rivers, seas and groups of mountains: *the Danube*, *the Alps*. Nothing with one mountain or lake: *Mount Everest*. | The u řek, moří a pohoří. U jedné hory nebo jezera nic.
+r: *The* + adjective = all such people: *the rich*, *the homeless*. No -s, and the verb is plural. | The + přídavné jméno = všichni takoví lidé. Bez -s a sloveso v množném čísle.
+x: My grandfather is *in hospital*. | Děda je v nemocnici.
+x: She plays *the violin*. | Hraje na housle.
+learn: articles-b2-quiz art-groups-quiz
+use: Change the word | Změň slovo | wf-health-gap
+long: 1
+mark: 12
+
+- Get by, take after, keep up with | Get by, take after, keep up with
+short: Get, take, keep up
+topic: topic-phrasal-verbs.html
+r: One verb, many meanings: *get by* = have just enough money, *get over* = feel well again, *get away with* = not be punished. | Jedno sloveso, hodně významů: get by = vyjít s penězi, get over = dostat se z toho, get away with = projde ti to.
+r: *Take after* your mother = be like her. *Take up* a sport = start doing it. | Take after = být po někom. Take up = začít s něčím.
+r: With three words, the last one is a preposition, and after it comes a noun or -ing: *put up with waiting*. | U tří slov je poslední předložka a po ní podstatné jméno nebo -ing.
+x: I can’t *keep up with* her. | Nestačím jí.
+x: He *took up* running last year. | Loni začal běhat.
+learn: phrasal-get-take-b2-match pvud-put-gap
+use: New words | Nová slova | b2-phrasal-work
+long: 1
+mark: 13
+
+- The third part where you gain most | Třetí část, kde získáš nejvíc
+weak: 3
+use: Spelling | Pravopis | spr-adj-quiz
+
+- One more exam part and old mistakes | Ještě jedna část zkoušky a staré chyby
+weak: 4
+mix: 3
+long: 1
+mark: 14
+
+check: own-4

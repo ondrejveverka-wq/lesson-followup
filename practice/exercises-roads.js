@@ -43652,6 +43652,138 @@ const ADD = {
    }
   ]
  },
+ "b2x-u4-transform-6": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 4: key words (6)",
+  "description": "Write two to five words. Use the word in capitals and don’t change it.",
+  "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+  "items": [
+   {
+    "text": "I didn’t know the way, but I didn’t ask anybody. (ALTHOUGH) → I didn’t ask anybody ___ the way.",
+    "answer": [
+     "although I didn’t know",
+     "although I didn't know",
+     "although I did not know"
+    ]
+   },
+   {
+    "text": "I can’t wait to see you again. (LOOKING) → I ___ you again.",
+    "answer": [
+     "am looking forward to seeing",
+     "’m looking forward to seeing",
+     "'m looking forward to seeing"
+    ]
+   },
+   {
+    "text": "It was careless of him to leave the window open. (OUGHT) → He ___ the window open.",
+    "answer": [
+     "ought not to have left",
+     "oughtn’t to have left",
+     "oughtn't to have left"
+    ]
+   },
+   {
+    "text": "If you practise more, you play better. (MORE) → The ___ better you play.",
+    "answer": [
+     "more you practise, the",
+     "more you practise the",
+     "more you practice, the",
+     "more you practice the"
+    ]
+   },
+   {
+    "text": "You should see the old castle, it’s a good idea. (WORTH) → The old castle ___.",
+    "answer": [
+     "is worth seeing",
+     "is worth a visit",
+     "is worth visiting",
+     "is really worth seeing",
+     "is well worth seeing"
+    ]
+   },
+   {
+    "text": "My room is 10 square metres and yours is 20. (TWICE) → Your room is ___ mine.",
+    "answer": [
+     "twice as big as",
+     "twice as large as",
+     "twice the size of"
+    ]
+   }
+  ]
+ },
+ "b2x-u3-choir": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 3: a choir for people who can’t sing",
+  "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Most choirs want to hear you sing first. This one has only one ___: you must be sure that you can’t. (REQUIRE)",
+    "answer": [
+     "requirement"
+    ]
+   },
+   {
+    "text": "It was started by a music teacher who had met hundreds of adults with the same ___ memory. (PLEASE)",
+    "answer": [
+     "unpleasant"
+    ]
+   },
+   {
+    "text": "Somebody had told them at school to open and close their mouths ___. (SILENT)",
+    "answer": [
+     "silently"
+    ]
+   },
+   {
+    "text": "Nobody learns to speak by keeping quiet, he says, so why should singing be any ___? (DIFFER)",
+    "answer": [
+     "different"
+    ]
+   },
+   {
+    "text": "In the first lesson, everybody has to make the most ___ noise that they can. (HORROR)",
+    "answer": [
+     "horrible",
+     "horrific",
+     "horrifying"
+    ]
+   },
+   {
+    "text": "It gives them a wonderful feeling of ___, and after that they can start to work. (FREE)",
+    "answer": [
+     "freedom"
+    ]
+   },
+   {
+    "text": "Last year they sang in public for the first time, in front of a ___ large audience. (SURPRISE)",
+    "answer": [
+     "surprisingly"
+    ]
+   },
+   {
+    "text": "It wasn’t perfect, but nobody will ever forget the ___ at the end. (APPLAUD)",
+    "answer": [
+     "applause"
+    ]
+   }
+  ]
+ },
  "beused-meaning-quiz": {
   "type": "quiz",
   "level": "B1",

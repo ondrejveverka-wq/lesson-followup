@@ -4882,6 +4882,20 @@ b2x-u2-seeds|4|The future seen from the past: “will” → “would”.|Budouc
 b2x-u2-seeds|5|“take something out” of the place where it is kept.|„take out“ = vyndat z místa, kde je věc uložená.
 b2x-u2-seeds|6|“two years later” = two years after that moment.|„two years later“ = o dva roky později.
 b2x-u2-seeds|7|“which” after a comma means the whole idea.|„which“ po čárce = což.
+b2x-u4-transform-6|0|“although” + a whole sentence.|„although“ + celá věta = i když.
+b2x-u4-transform-6|1|“look forward to” + -ing, because “to” is a preposition here.|„look forward to“ + -ing, „to“ je tu předložka.
+b2x-u4-transform-6|2|“ought not to have” + third form = it happened, and it was a mistake.|„ought not to have“ + třetí tvar = neměl, ale udělal to.
+b2x-u4-transform-6|3|“The more …, the better …”: both halves start with “the”.|„The more …, the better …“ = čím víc, tím líp.
+b2x-u4-transform-6|4|“something is worth doing”, always with -ing.|„worth“ + -ing = stojí za to.
+b2x-u4-transform-6|5|“twice as big as” or “twice the size of”.|„twice as big as“ = dvakrát větší než.
+b2x-u3-choir|0|After “one” comes a noun: require + -ment.|Po „one“ podstatné jméno: require + -ment.
+b2x-u3-choir|1|An adjective before “memory”, and the next sentence shows that it is a bad one: un-.|Před „memory“ přídavné jméno a další věta ukazuje, že je špatná: un-.
+b2x-u3-choir|2|How should they do it? An adverb.|Jak to měli dělat? Příslovce.
+b2x-u3-choir|3|After “be any” we need an adjective: differ + -ent.|Po „be any“ přídavné jméno: differ + -ent.
+b2x-u3-choir|4|An adjective after “the most”.|Po „the most“ přídavné jméno.
+b2x-u3-choir|5|After “of” comes a noun: free + -dom.|Po „of“ podstatné jméno: free + -dom.
+b2x-u3-choir|6|An adverb before the adjective “large”.|Před přídavným jménem „large“ příslovce.
+b2x-u3-choir|7|The noun from “applaud” is “applause”.|Podstatné jméno od „applaud“ je „applause“.
 beused-meaning-quiz|0|Am before used: something is normal for me now.|Před used je am: něco je pro mě teď normální.
 beused-meaning-quiz|1|Isn’t used to: it is not normal for her.|Isn’t used to: není to pro ni normální.
 beused-meaning-quiz|2|Getting shows that it is changing step by step.|Getting ukazuje, že se to pomalu mění.
