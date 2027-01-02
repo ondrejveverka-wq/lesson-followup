@@ -32660,6 +32660,267 @@ const ADD = {
    }
   ]
  },
+ "up-b1-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Upgrade your sentences",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "upgrade your sentences"
+  ],
+  "title": "Say it better: B1 grammar",
+  "description": "The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.",
+  "instructions": "The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.",
+  "items": [
+   {
+    "q": "“I moved to Brno in 2020. I still live here.”",
+    "options": [
+     "I’ve lived in Brno since 2020.",
+     "I live in Brno since 2020.",
+     "I lived in Brno until 2020."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“As a child I played football every day. I don’t play now.”",
+    "options": [
+     "I used to play football every day.",
+     "I’m used to playing football every day.",
+     "I use to play football every day."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I was in the shower. The phone rang.”",
+    "options": [
+     "I was having a shower when the phone rang.",
+     "I had a shower when the phone was ringing.",
+     "I have had a shower when the phone rang."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I want to travel, but I don’t have enough money.”",
+    "options": [
+     "If I had more money, I’d travel.",
+     "If I have more money, I’ll travel.",
+     "If I would have more money, I’d travel."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Somebody stole my bike yesterday. I don’t know who.”",
+    "options": [
+     "My bike was stolen yesterday.",
+     "My bike has been stolen yesterday.",
+     "My bike stole yesterday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I have a friend. She speaks five languages.”",
+    "options": [
+     "I have a friend who speaks five languages.",
+     "I have a friend which speaks five languages.",
+     "I have a friend she speaks five languages."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The film was very long. I fell asleep.”",
+    "options": [
+     "The film was so long that I fell asleep.",
+     "The film was such long that I fell asleep.",
+     "The film was so long that I didn’t fall asleep."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“It’s raining. I’m going for a walk anyway.”",
+    "options": [
+     "Although it’s raining, I’m going for a walk.",
+     "Although it’s raining, but I’m going for a walk.",
+     "Because it’s raining, I’m going for a walk."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "up-b2-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Upgrade your sentences",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "upgrade your sentences"
+  ],
+  "title": "Say it better: B2 grammar",
+  "description": "The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.",
+  "instructions": "The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.",
+  "items": [
+   {
+    "q": "“I did this task. It was really difficult and I had to practise a lot first. But it was worth it.”",
+    "options": [
+     "I had done a lot of practice before I managed to do this task, but it paid off.",
+     "I have done a lot of practice before I managed to do this task, but it paid off.",
+     "I would have done a lot of practice before I managed to do this task, but it paid off."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I didn’t study. That’s why I failed the exam.”",
+    "options": [
+     "If I had studied, I would have passed the exam.",
+     "If I had studied, I would have failed the exam.",
+     "If I studied, I would pass the exam."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I didn’t buy the tickets early. Now they’re expensive and I’m sorry.”",
+    "options": [
+     "I wish I had bought the tickets earlier.",
+     "I wish I hadn’t bought the tickets so early.",
+     "I wish I have bought the tickets earlier."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Petr isn’t here. Maybe he forgot about the meeting.”",
+    "options": [
+     "Petr might have forgotten about the meeting.",
+     "Petr might forget about the meeting.",
+     "Petr can’t have forgotten about the meeting."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“My car didn’t start. I paid a mechanic and he repaired it.”",
+    "options": [
+     "I had my car repaired.",
+     "I had repaired my car.",
+     "I had my car repair."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m writing the report. On Friday morning it will be ready.”",
+    "options": [
+     "I’ll have finished the report by Friday.",
+     "I’ll have finished the report until Friday.",
+     "I’ll start the report by Friday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“People say that this castle is 800 years old. I’m not sure if it’s true.”",
+    "options": [
+     "This castle is said to be 800 years old.",
+     "This castle says to be 800 years old.",
+     "This castle is known to be 800 years old."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I was very tired. I went to the gym anyway.”",
+    "options": [
+     "In spite of being very tired, I went to the gym.",
+     "In spite of I was very tired, I went to the gym.",
+     "Because of being very tired, I went to the gym."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "up-c1-quiz": {
+  "type": "quiz",
+  "level": "C1",
+  "pack": "Upgrade your sentences",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "upgrade your sentences"
+  ],
+  "title": "Say it better: C1 words",
+  "description": "The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.",
+  "instructions": "The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.",
+  "items": [
+   {
+    "q": "“It was very hard for a long time, but I worked a lot and in the end it was worth it.”",
+    "options": [
+     "It was an uphill struggle, but all the hard work paid off.",
+     "It was an uphill struggle, but all the hard work paid out.",
+     "It was plain sailing, and all the hard work paid off."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The new boss changed a lot of important things in a few weeks.”",
+    "options": [
+     "The new boss made sweeping changes within weeks.",
+     "The new boss did sweeping changes within weeks.",
+     "The new boss made minor changes within weeks."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“This is an important problem, but people often don’t notice it.”",
+    "options": [
+     "This important problem is often overlooked.",
+     "This important problem is often overseen.",
+     "This important problem is often looked after."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The plan has a very big mistake in it. I’m sure it won’t work.”",
+    "options": [
+     "The plan is fundamentally flawed and is bound to fail.",
+     "The plan is fundamentally flawed but is unlikely to fail.",
+     "The plan is virtually flawless and is bound to work."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“He said sorry, but it didn’t sound sincere.”",
+    "options": [
+     "His apology rang hollow.",
+     "His apology rang a bell.",
+     "His apology rang true."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The two witnesses told the police very different stories.”",
+    "options": [
+     "The two witnesses’ stories were completely at odds with each other.",
+     "The two witnesses’ stories were completely in line with each other.",
+     "The two witnesses’ stories were completely against the odds."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“More and more people work from home, and it will probably stay like that.”",
+    "options": [
+     "Working from home is on the rise, and the trend looks set to continue.",
+     "Working from home is on the rise, but the trend looks set to end.",
+     "Working from home is on the decline, and the trend looks set to continue."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I don’t want to say what I think yet. I don’t know all the facts.”",
+    "options": [
+     "I’d rather not comment until I have the full picture.",
+     "I’d rather not comment now that I have the full picture.",
+     "I’d rather not to comment until I have the full picture."
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "clock-read-quiz": {
   "type": "quiz",
   "level": "A1",
