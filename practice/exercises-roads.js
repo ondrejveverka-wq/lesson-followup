@@ -32225,6 +32225,441 @@ const ADD = {
    }
   ]
  },
+ "sit-wishes-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Wishes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "wishes"
+  ],
+  "title": "What would you say? Wishes",
+  "description": "Read the situation. All three sentences are good English, but only one fits.",
+  "instructions": "Read the situation. All three sentences are good English, but only one fits.",
+  "items": [
+   {
+    "q": "You don’t have a garden, and you’d love one. What do you say?",
+    "options": [
+     "I wish I had a garden.",
+     "I wish I didn’t have a garden.",
+     "I’m glad I have a garden."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You ate the whole cake, and now you feel sick. What do you say?",
+    "options": [
+     "I wish I hadn’t eaten it all.",
+     "I wish I had eaten it all.",
+     "I wish I could eat it all."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your exam is tomorrow. What do you say?",
+    "options": [
+     "I hope I pass.",
+     "I wish I had passed.",
+     "I’m glad I passed."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your neighbour plays loud music every night. What do you say?",
+    "options": [
+     "I wish he wouldn’t play it so loud.",
+     "I wish he would play it louder.",
+     "I hope he plays it tonight."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your friends are dancing, and you don’t know how. What do you say?",
+    "options": [
+     "I wish I could dance.",
+     "I wish I hadn’t danced.",
+     "I’m glad I can dance."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You didn’t take an umbrella, and now you’re wet. What do you say?",
+    "options": [
+     "I wish I had taken an umbrella.",
+     "I wish I hadn’t taken an umbrella.",
+     "I’m glad I took an umbrella."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You live in a big city, but you’d be happier in a village. What do you say?",
+    "options": [
+     "I wish I lived in a village.",
+     "I wish I didn’t live in a village.",
+     "I used to live in a village."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You told Tom a secret, and now everybody knows it. What do you say?",
+    "options": [
+     "If only I hadn’t told him!",
+     "If only I had told him!",
+     "If only he would tell me!"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "sit-present-perfect-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Present perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "present perfect"
+  ],
+  "title": "What would you say? Present perfect",
+  "description": "Read the situation. All three sentences are good English, but only one fits.",
+  "instructions": "Read the situation. All three sentences are good English, but only one fits.",
+  "items": [
+   {
+    "q": "You can’t find your phone, and you need it now. What do you say?",
+    "options": [
+     "I’ve lost my phone.",
+     "I lost my phone last year.",
+     "I’ll lose my phone."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You want to know if Jana knows Greece from a holiday, it doesn’t matter when. What do you ask?",
+    "options": [
+     "Have you ever been to Greece?",
+     "Did you go to Greece last summer?",
+     "Are you going to Greece?"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You moved to Plzeň five years ago, and Plzeň is still your home. What do you say?",
+    "options": [
+     "I’ve lived in Plzeň for five years.",
+     "I lived in Plzeň for five years.",
+     "I’m moving to Plzeň in five years."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Somebody wants to speak to Petr. He’s out at lunch now. What do you say?",
+    "options": [
+     "He’s gone to lunch.",
+     "He’s been to lunch.",
+     "He hasn’t gone to lunch yet."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You finished your dinner a minute ago. Somebody offers you a sandwich. What do you say?",
+    "options": [
+     "No, thanks. I’ve just eaten.",
+     "Yes, please. I haven’t eaten yet.",
+     "No, thanks. I never eat."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The fridge is empty. You want to go to the shop today. What do you say?",
+    "options": [
+     "I haven’t done the shopping yet.",
+     "I’ve already done the shopping.",
+     "I did the shopping this morning."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Somebody asks: “When were you in London?” It was in 2019. What do you say?",
+    "options": [
+     "I went there in 2019.",
+     "I’ve never been there.",
+     "I’ve been there twice."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You look out of the window and see your taxi. What do you tell your family?",
+    "options": [
+     "The taxi has arrived.",
+     "The taxi hasn’t arrived yet.",
+     "The taxi arrived yesterday."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "sit-used-to-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "used to"
+  ],
+  "title": "What would you say? Used to",
+  "description": "Read the situation. All three sentences are good English, but only one fits.",
+  "instructions": "Read the situation. All three sentences are good English, but only one fits.",
+  "items": [
+   {
+    "q": "You smoked for years, but you stopped. What do you say?",
+    "options": [
+     "I used to smoke.",
+     "I’m used to smoking.",
+     "I didn’t use to smoke."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You get up at five every day, and you don’t mind any more. What do you say?",
+    "options": [
+     "I’m used to getting up at five.",
+     "I used to get up at five.",
+     "I’m not used to getting up at five."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The old school in your street is a hotel now. What do you say?",
+    "options": [
+     "There used to be a school here.",
+     "There used to be a hotel here.",
+     "There’s a school here."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You work at night now. It’s hard, but every week it’s a bit easier. What do you say?",
+    "options": [
+     "I’m getting used to working at night.",
+     "I’m used to working at night.",
+     "I used to work at night."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You meet Adam after ten years. His long hair is gone. What do you say?",
+    "options": [
+     "You used to have long hair.",
+     "You used to have short hair.",
+     "You didn’t use to have long hair."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "As a child you hated olives. Now you love them. What do you say?",
+    "options": [
+     "I didn’t use to like olives.",
+     "I used to like olives.",
+     "I’ve never liked olives."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You have new glasses, and they feel strange. What do you say?",
+    "options": [
+     "I’m not used to my new glasses.",
+     "I’m used to my new glasses.",
+     "I didn’t use to wear glasses."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your grandma shows you her old tennis racket. What do you ask?",
+    "options": [
+     "Did you use to play tennis?",
+     "Are you used to playing tennis?",
+     "Are you going to play tennis?"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "sit-must-be-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "What would you say? Must be, might be, can’t be",
+  "description": "Read the situation. All three sentences are good English, but only one fits.",
+  "instructions": "Read the situation. All three sentences are good English, but only one fits.",
+  "items": [
+   {
+    "q": "Your friend has just run twenty kilometres. What do you say?",
+    "options": [
+     "You must be thirsty.",
+     "You might be thirsty.",
+     "You can’t be thirsty."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The phone is ringing. Maybe it’s your brother, maybe not. What do you say?",
+    "options": [
+     "It might be my brother.",
+     "It must be my brother.",
+     "It can’t be my brother."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Somebody says that a cup of tea here costs 900 crowns. You don’t believe it. What do you say?",
+    "options": [
+     "That can’t be right.",
+     "That must be right.",
+     "That might be right."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ema’s shoes are by the door, and you hear music from her room. What do you say?",
+    "options": [
+     "She must be at home.",
+     "She might be at work.",
+     "She can’t be at home."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can’t find your gloves. The shop is one possible place, the bus is another. What do you say?",
+    "options": [
+     "I might have left them in the shop.",
+     "I must have left them in the shop.",
+     "I can’t have left them in the shop."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You wake up, and the whole street is wet. What do you say?",
+    "options": [
+     "It must have rained in the night.",
+     "It can’t have rained in the night.",
+     "It might rain in the night."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says she saw Petr in town yesterday. But Petr is in Spain all week. What do you say?",
+    "options": [
+     "You can’t have seen him.",
+     "You must have seen him.",
+     "You might have seen him."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You open the door, and your sister is standing there. What do you call to your family?",
+    "options": [
+     "It’s Klára!",
+     "It must be Klára!",
+     "It might be Klára!"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "sit-should-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "What would you say? Should, should have, had better",
+  "description": "Read the situation. All three sentences are good English, but only one fits.",
+  "instructions": "Read the situation. All three sentences are good English, but only one fits.",
+  "items": [
+   {
+    "q": "Tom’s tooth has hurt for a week, and he does nothing. What do you say?",
+    "options": [
+     "You should go to the dentist.",
+     "You shouldn’t go to the dentist.",
+     "You shouldn’t have gone to the dentist."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You watched films until three, and now you’re very tired. What do you say?",
+    "options": [
+     "I should have gone to bed earlier.",
+     "I shouldn’t have gone to bed so early.",
+     "I should go to bed later."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The last bus leaves in five minutes, and Jana is still talking. What do you say?",
+    "options": [
+     "We’d better go now.",
+     "We’d better stay here.",
+     "We should have gone by taxi."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was Ema’s birthday yesterday, and nobody told you. What do you say to Ema?",
+    "options": [
+     "You should have told me.",
+     "You shouldn’t have told me.",
+     "You’d better not tell me."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You bought an expensive jacket, and you never wear it. What do you say?",
+    "options": [
+     "I shouldn’t have bought it.",
+     "I should have bought it.",
+     "I should buy it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam is leaving his bike in a street where bikes often disappear. What do you say?",
+    "options": [
+     "You’d better lock it.",
+     "You’d better not lock it.",
+     "You shouldn’t have locked it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your train is on time, and it gets to Brno at six. Your friend asks when you’ll be there. What do you say?",
+    "options": [
+     "I should be there at six.",
+     "I should have been there at six.",
+     "I shouldn’t be there at six."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your little brother has eaten three ice creams, and he wants one more. What do you say?",
+    "options": [
+     "You shouldn’t eat any more.",
+     "You should eat some more.",
+     "You should have eaten more."
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "clock-read-quiz": {
   "type": "quiz",
   "level": "A1",
