@@ -47033,6 +47033,1186 @@ const ADD = {
   ],
   "ask": "Tell a story with by mistake, in a hurry, on time."
  },
+ "listen-flat-viewing-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "adjective order"
+  ],
+  "title": "A flat by the river",
+  "description": "Nora is looking at a flat.",
+  "audio": "audio/listen-flat-viewing-b1.mp3",
+  "before": "What can you see from your window?",
+  "speakers": [
+   "Agent",
+   "Nora"
+  ],
+  "lines": [
+   [
+    "Agent",
+    "Come in. This is a lovely big flat, and it has just been painted."
+   ],
+   [
+    "Nora",
+    "Oh, I like the long white curtains."
+   ],
+   [
+    "Agent",
+    "They stay. So does the round wooden table in the kitchen."
+   ],
+   [
+    "Nora",
+    "And that horrible old brown sofa?"
+   ],
+   [
+    "Agent",
+    "No, don’t worry. The owner is taking it on Friday."
+   ],
+   [
+    "Nora",
+    "Good. Is the bedroom quiet? It looks small."
+   ],
+   [
+    "Agent",
+    "It is small, but it’s quiet and warm. The first two weeks you may hear the church bells."
+   ],
+   [
+    "Nora",
+    "I don’t mind bells. What’s in that pretty little blue box on the shelf?"
+   ],
+   [
+    "Agent",
+    "The keys. There are three of them."
+   ],
+   [
+    "Nora",
+    "The view looks wonderful. When can I move in?"
+   ]
+  ],
+  "items": [
+   {
+    "q": "What stays in the kitchen?",
+    "options": [
+     "a round wooden table",
+     "a brown sofa",
+     "a blue box"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the bedroom like?",
+    "options": [
+     "small, quiet and warm",
+     "big and noisy",
+     "small and cold"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is in the blue box?",
+    "options": [
+     "the keys",
+     "the curtains",
+     "the bells"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "curtain",
+    "cloth that covers a window",
+    "I like the long white curtains.",
+    "závěs"
+   ],
+   [
+    "owner",
+    "the person who something belongs to",
+    "The owner is taking it.",
+    "majitel"
+   ],
+   [
+    "view",
+    "what you can see from a place",
+    "The view looks wonderful.",
+    "výhled"
+   ]
+  ],
+  "ask": "Describe one thing in your room with two adjectives before the noun."
+ },
+ "listen-weekend-talk-a2": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "short answers, so do i"
+  ],
+  "title": "So do I",
+  "description": "Two new colleagues find things in common.",
+  "audio": "audio/listen-weekend-talk-a2.mp3",
+  "before": "What do you do at the weekend?",
+  "speakers": [
+   "Alex",
+   "Mia"
+  ],
+  "lines": [
+   [
+    "Alex",
+    "I love weekends."
+   ],
+   [
+    "Mia",
+    "So do I. Do you get up early?"
+   ],
+   [
+    "Alex",
+    "No, I don’t. I sleep until ten."
+   ],
+   [
+    "Mia",
+    "So do I! Are you a good cook?"
+   ],
+   [
+    "Alex",
+    "No, I’m not. I can’t even make soup."
+   ],
+   [
+    "Mia",
+    "Neither can I. Did you go out last Saturday?"
+   ],
+   [
+    "Alex",
+    "Yes, I did. I went to the climbing wall."
+   ],
+   [
+    "Mia",
+    "So did I! I didn’t see you."
+   ],
+   [
+    "Alex",
+    "I was the man on the floor."
+   ],
+   [
+    "Mia",
+    "Oh, was that you? Are you going again?"
+   ],
+   [
+    "Alex",
+    "I hope so. Are you?"
+   ],
+   [
+    "Mia",
+    "I think so. I’ve never been so tired."
+   ],
+   [
+    "Alex",
+    "Neither have I."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What time does Alex get up at the weekend?",
+    "options": [
+     "at ten",
+     "early",
+     "at twelve"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who can’t make soup?",
+    "options": [
+     "both of them",
+     "only Alex",
+     "only Mia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did they both go last Saturday?",
+    "options": [
+     "to the climbing wall",
+     "to a restaurant",
+     "to the cinema"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "early",
+    "before the usual time",
+    "Do you get up early?",
+    "brzy"
+   ],
+   [
+    "climbing wall",
+    "a wall for sport climbing",
+    "the climbing wall",
+    "lezecká stěna"
+   ],
+   [
+    "floor",
+    "what you stand on inside",
+    "the man on the floor",
+    "podlaha"
+   ]
+  ],
+  "ask": "Say three things you like. Your partner answers So do I or I don’t."
+ },
+ "listen-market-list-a2": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "singular and plural"
+  ],
+  "title": "The shopping list",
+  "description": "A father and daughter shop for a party.",
+  "audio": "audio/listen-market-list-a2.mp3",
+  "before": "What do you buy for a party?",
+  "speakers": [
+   "Dad",
+   "Ella"
+  ],
+  "lines": [
+   [
+    "Dad",
+    "Right, what’s on the list?"
+   ],
+   [
+    "Ella",
+    "Six tomatoes, two boxes of eggs and some strawberries."
+   ],
+   [
+    "Dad",
+    "How many people are coming?"
+   ],
+   [
+    "Ella",
+    "Twelve. Ten children and two women from my class."
+   ],
+   [
+    "Dad",
+    "Your teachers?"
+   ],
+   [
+    "Ella",
+    "Yes. Have we got enough glasses?"
+   ],
+   [
+    "Dad",
+    "There are some glasses, but the knives are all old."
+   ],
+   [
+    "Ella",
+    "We need new jeans too."
+   ],
+   [
+    "Dad",
+    "Jeans? For the party?"
+   ],
+   [
+    "Ella",
+    "Mine are torn. And Mum says your trousers are too short."
+   ],
+   [
+    "Dad",
+    "The news is not good today. How much is all this?"
+   ],
+   [
+    "Ella",
+    "Fifty euros."
+   ],
+   [
+    "Dad",
+    "Fifty euros is a lot for some strawberries and two pairs of jeans."
+   ],
+   [
+    "Ella",
+    "The jeans are another fifty."
+   ]
+  ],
+  "items": [
+   {
+    "q": "How many boxes of eggs do they need?",
+    "options": [
+     "two",
+     "six",
+     "twelve"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many children are coming?",
+    "options": [
+     "ten",
+     "twelve",
+     "two"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is wrong with Ella’s jeans?",
+    "options": [
+     "They are torn.",
+     "They are too short.",
+     "They are dirty."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "strawberry",
+    "a small red fruit",
+    "some strawberries",
+    "jahoda"
+   ],
+   [
+    "torn",
+    "with a hole in it",
+    "Mine are torn.",
+    "roztržený"
+   ],
+   [
+    "enough",
+    "as much as you need",
+    "Have we got enough glasses?",
+    "dost"
+   ]
+  ],
+  "ask": "Make a shopping list for six people. Say the numbers and the plurals."
+ },
+ "listen-gap-year-map-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "the with names"
+  ],
+  "title": "Planning the route",
+  "description": "Two students plan a summer trip.",
+  "audio": "audio/listen-gap-year-map-b1.mp3",
+  "before": "Which countries would you like to visit?",
+  "speakers": [
+   "Noah",
+   "Zoe"
+  ],
+  "lines": [
+   [
+    "Noah",
+    "So we start in the Netherlands?"
+   ],
+   [
+    "Zoe",
+    "Yes, two days in Amsterdam. Then we take the train along the Rhine to Switzerland."
+   ],
+   [
+    "Noah",
+    "Can we swim in Lake Geneva?"
+   ],
+   [
+    "Zoe",
+    "If you like cold water. Then we cross the Alps to northern Italy."
+   ],
+   [
+    "Noah",
+    "And the sea?"
+   ],
+   [
+    "Zoe",
+    "We’ll see the Adriatic in Venice."
+   ],
+   [
+    "Noah",
+    "I wanted to see the Tower of London."
+   ],
+   [
+    "Zoe",
+    "That’s in the United Kingdom, Noah. Wrong direction."
+   ],
+   [
+    "Noah",
+    "What about home?"
+   ],
+   [
+    "Zoe",
+    "We fly from Venice to Prague Airport, and my dad meets us."
+   ],
+   [
+    "Noah",
+    "Mr Kovář in his famous old car?"
+   ],
+   [
+    "Zoe",
+    "The Kovářs are proud of that car. Be nice."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Where does the trip start?",
+    "options": [
+     "in the Netherlands",
+     "in Switzerland",
+     "in Italy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which river do they follow?",
+    "options": [
+     "the Rhine",
+     "the Thames",
+     "the Danube"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where will they see the sea?",
+    "options": [
+     "in Venice",
+     "in Amsterdam",
+     "in Geneva"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "route",
+    "the way you go",
+    "Planning the route.",
+    "trasa"
+   ],
+   [
+    "direction",
+    "the way to a place",
+    "Wrong direction.",
+    "směr"
+   ],
+   [
+    "proud",
+    "pleased about something you have",
+    "They are proud of that car.",
+    "hrdý"
+   ]
+  ],
+  "ask": "Plan a trip through three places. Use the names with and without the."
+ },
+ "listen-daily-routine-a2": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "word order"
+  ],
+  "title": "A day in the radio studio",
+  "description": "An interview with a morning presenter.",
+  "audio": "audio/listen-daily-routine-a2.mp3",
+  "before": "What time do you get up?",
+  "speakers": [
+   "Host",
+   "Nina"
+  ],
+  "lines": [
+   [
+    "Host",
+    "What time do you get up?"
+   ],
+   [
+    "Nina",
+    "I always get up at four o’clock."
+   ],
+   [
+    "Host",
+    "Do you eat breakfast at home?"
+   ],
+   [
+    "Nina",
+    "No. I drink a cup of tea in the car and I eat breakfast at work at eight."
+   ],
+   [
+    "Host",
+    "What do you do first at the studio?"
+   ],
+   [
+    "Nina",
+    "I read the news very carefully."
+   ],
+   [
+    "Host",
+    "Are you ever late?"
+   ],
+   [
+    "Nina",
+    "I have never been late for the show. Well, once."
+   ],
+   [
+    "Host",
+    "What happened?"
+   ],
+   [
+    "Nina",
+    "I left my keys in the fridge last winter."
+   ],
+   [
+    "Host",
+    "When do you finish?"
+   ],
+   [
+    "Nina",
+    "I usually go home at one, and I sleep for two hours in the afternoon."
+   ],
+   [
+    "Host",
+    "Do you like your job?"
+   ],
+   [
+    "Nina",
+    "I like it very much. But I don’t like alarm clocks at all."
+   ]
+  ],
+  "items": [
+   {
+    "q": "When does Nina get up?",
+    "options": [
+     "at four",
+     "at eight",
+     "at one"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where does she eat breakfast?",
+    "options": [
+     "at work",
+     "at home",
+     "in the car"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where were her keys?",
+    "options": [
+     "in the fridge",
+     "in the car",
+     "at the studio"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "presenter",
+    "a person who leads a radio or TV show",
+    "a morning presenter",
+    "moderátor"
+   ],
+   [
+    "fridge",
+    "where you keep food cold",
+    "in the fridge",
+    "lednice"
+   ],
+   [
+    "alarm clock",
+    "a clock that wakes you",
+    "alarm clocks",
+    "budík"
+   ]
+  ],
+  "ask": "Describe your day. Keep the order: who, what, where, when."
+ },
+ "listen-first-jump-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "worth doing, afraid to do"
+  ],
+  "title": "Worth it?",
+  "description": "Mila tells a friend about a bungee jump.",
+  "audio": "audio/listen-first-jump-b1.mp3",
+  "before": "Is there anything you are afraid to do?",
+  "speakers": [
+   "Jon",
+   "Mila"
+  ],
+  "lines": [
+   [
+    "Jon",
+    "So did you jump?"
+   ],
+   [
+    "Mila",
+    "I did. I spent twenty minutes looking down first."
+   ],
+   [
+    "Jon",
+    "Were you afraid of falling?"
+   ],
+   [
+    "Mila",
+    "Falling is the point. I was afraid to move."
+   ],
+   [
+    "Jon",
+    "Why did you do it?"
+   ],
+   [
+    "Mila",
+    "My sister bought the ticket. It was kind of her, I suppose."
+   ],
+   [
+    "Jon",
+    "Was it worth it?"
+   ],
+   [
+    "Mila",
+    "Completely. It’s worth trying once."
+   ],
+   [
+    "Jon",
+    "I saw you on the video. I heard you shouting."
+   ],
+   [
+    "Mila",
+    "There’s no point in asking what I shouted."
+   ],
+   [
+    "Jon",
+    "Would you do it again?"
+   ],
+   [
+    "Mila",
+    "It’s no use asking me today. My legs are still busy shaking."
+   ],
+   [
+    "Jon",
+    "I’m glad to hear you’re alive. I’d be too scared to try."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Who bought the ticket?",
+    "options": [
+     "Mila’s sister",
+     "Jon",
+     "Mila herself"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the jump worth it?",
+    "options": [
+     "yes, completely",
+     "no, not at all",
+     "she doesn’t know yet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Jon hear on the video?",
+    "options": [
+     "Mila shouting",
+     "Mila laughing",
+     "her sister crying"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "jump",
+    "to push yourself into the air",
+    "So did you jump?",
+    "skočit"
+   ],
+   [
+    "shake",
+    "to move quickly from side to side",
+    "My legs are still busy shaking.",
+    "třást se"
+   ],
+   [
+    "alive",
+    "not dead",
+    "I’m glad to hear you’re alive.",
+    "naživu"
+   ]
+  ],
+  "ask": "Say one thing that is worth trying and one you would be afraid to do."
+ },
+ "listen-hostel-arrival-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "phrasal verbs: in, out"
+  ],
+  "title": "Late check-in",
+  "description": "A traveller arrives at a hostel.",
+  "audio": "audio/listen-hostel-arrival-b1.mp3",
+  "before": "What do you do first in a new place?",
+  "speakers": [
+   "Clerk",
+   "Guest"
+  ],
+  "lines": [
+   [
+    "Clerk",
+    "Hello! Are you checking in?"
+   ],
+   [
+    "Guest",
+    "Yes. Sorry I’m late. The train ran out of luck and power."
+   ],
+   [
+    "Clerk",
+    "No problem. Could you fill in this form?"
+   ],
+   [
+    "Guest",
+    "Sure. Do I write my address too?"
+   ],
+   [
+    "Clerk",
+    "Just your name. You can leave out the rest."
+   ],
+   [
+    "Guest",
+    "Is there anywhere to eat?"
+   ],
+   [
+    "Clerk",
+    "Most places have closed. You could eat in."
+   ],
+   [
+    "Guest",
+    "I haven’t got any food."
+   ],
+   [
+    "Clerk",
+    "There’s soup in the kitchen. Join in, everybody’s welcome."
+   ],
+   [
+    "Guest",
+    "That sounds great. What time do I check out?"
+   ],
+   [
+    "Clerk",
+    "By ten. And don’t lock yourself out at night."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What must the guest write?",
+    "options": [
+     "only a name",
+     "the full address",
+     "nothing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where can the guest eat?",
+    "options": [
+     "in the hostel kitchen",
+     "in a restaurant nearby",
+     "on the train"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When is check-out?",
+    "options": [
+     "by ten",
+     "by nine",
+     "at night"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "hostel",
+    "a cheap place to stay",
+    "At a hostel.",
+    "ubytovna"
+   ],
+   [
+    "form",
+    "a paper with spaces to write in",
+    "Fill in this form.",
+    "formulář"
+   ],
+   [
+    "lock",
+    "to close with a key",
+    "Don’t lock yourself out.",
+    "zamknout"
+   ]
+  ],
+  "ask": "Use check in, fill in and check out."
+ },
+ "listen-back-from-trip-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "phrasal verbs: away, back"
+  ],
+  "title": "While you were away",
+  "description": "A son comes home from a trip.",
+  "audio": "audio/listen-back-from-trip-b1.mp3",
+  "before": "Who looks after your home when you are away?",
+  "speakers": [
+   "Mum",
+   "Luke"
+  ],
+  "lines": [
+   [
+    "Mum",
+    "You’re back! How was it?"
+   ],
+   [
+    "Luke",
+    "Great. I didn’t want to come back."
+   ],
+   [
+    "Mum",
+    "A parcel came while you were away."
+   ],
+   [
+    "Luke",
+    "Did you send it back?"
+   ],
+   [
+    "Mum",
+    "No, I put it away in your room."
+   ],
+   [
+    "Luke",
+    "Good. Did anyone call?"
+   ],
+   [
+    "Mum",
+    "Sam. He wants his tent back."
+   ],
+   [
+    "Luke",
+    "I gave it back last week!"
+   ],
+   [
+    "Mum",
+    "Then he has put it away somewhere. Ring him back."
+   ],
+   [
+    "Luke",
+    "Later. First I’ll throw away these socks."
+   ],
+   [
+    "Mum",
+    "Please do. Far away."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What came for Luke?",
+    "options": [
+     "a parcel",
+     "a tent",
+     "a letter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Sam want?",
+    "options": [
+     "his tent",
+     "his socks",
+     "a parcel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What will Luke throw away?",
+    "options": [
+     "socks",
+     "the parcel",
+     "the tent"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "parcel",
+    "something sent by post in a box",
+    "A parcel came.",
+    "balík"
+   ],
+   [
+    "ring back",
+    "to phone somebody again",
+    "Ring him back.",
+    "zavolat zpět"
+   ],
+   [
+    "socks",
+    "what you wear inside shoes",
+    "These socks.",
+    "ponožky"
+   ]
+  ],
+  "ask": "Use come back, give back and throw away."
+ },
+ "listen-spelling-bee-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "spelling rules"
+  ],
+  "title": "Double or not?",
+  "description": "A girl practises spelling with her dad.",
+  "audio": "audio/listen-spelling-bee-b1.mp3",
+  "before": "Which English word do you always spell wrong?",
+  "speakers": [
+   "Dad",
+   "Lucy"
+  ],
+  "lines": [
+   [
+    "Dad",
+    "Ready? Spell “stopping”."
+   ],
+   [
+    "Lucy",
+    "S, T, O, P, P, I, N, G. Double p."
+   ],
+   [
+    "Dad",
+    "Good. Now “hoping”."
+   ],
+   [
+    "Lucy",
+    "H, O, P, I, N, G. The e goes."
+   ],
+   [
+    "Dad",
+    "And the plural of “city”?"
+   ],
+   [
+    "Lucy",
+    "C, I, T, I, E, S. The y turns into i."
+   ],
+   [
+    "Dad",
+    "What about “days”?"
+   ],
+   [
+    "Lucy",
+    "Just add s. There’s an a before the y."
+   ],
+   [
+    "Dad",
+    "“Beautiful”."
+   ],
+   [
+    "Lucy",
+    "One l at the end. But “beautifully” has two."
+   ],
+   [
+    "Dad",
+    "Excellent. Now you can spell “dishwasher” while you empty it."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Why is there a double p in “stopping”?",
+    "options": [
+     "one short vowel before one consonant",
+     "the word is long",
+     "it ends in e"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happens to the y in “city”?",
+    "options": [
+     "it becomes i",
+     "it stays",
+     "it is doubled"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Dad want at the end?",
+    "options": [
+     "help in the kitchen",
+     "another word",
+     "a longer lesson"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "spell",
+    "to say or write the letters",
+    "Spell “stopping”.",
+    "hláskovat"
+   ],
+   [
+    "plural",
+    "the form for more than one",
+    "The plural of city.",
+    "množné číslo"
+   ],
+   [
+    "empty",
+    "to take everything out",
+    "While you empty it.",
+    "vyprázdnit"
+   ]
+  ],
+  "ask": "Spell three words with -ing aloud."
+ },
+ "listen-penfriends-b1": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Listening: everyday situations",
+  "area": "other",
+  "tags": [
+   "listening",
+   "american and british grammar"
+  ],
+  "title": "Did you eat yet?",
+  "description": "A British girl talks to an American friend online.",
+  "audio": "audio/listen-penfriends-b1.mp3",
+  "before": "Which English do you hear more, British or American?",
+  "speakers": [
+   "Ann",
+   "Ben"
+  ],
+  "lines": [
+   [
+    "Ann",
+    "Ben! Have you had breakfast yet?"
+   ],
+   [
+    "Ben",
+    "I just had a bagel. Did you eat?"
+   ],
+   [
+    "Ann",
+    "I’ve just had lunch. It’s one o’clock here."
+   ],
+   [
+    "Ben",
+    "What are you doing on the weekend?"
+   ],
+   [
+    "Ann",
+    "At the weekend I’m seeing my gran. And you?"
+   ],
+   [
+    "Ben",
+    "I’m gonna take a shower and then take a trip."
+   ],
+   [
+    "Ann",
+    "Where to?"
+   ],
+   [
+    "Ben",
+    "My folks have a house by the lake."
+   ],
+   [
+    "Ann",
+    "Has your dog got any better?"
+   ],
+   [
+    "Ben",
+    "Yeah, he’s gotten much better."
+   ],
+   [
+    "Ann",
+    "We’d say he’s got much better, but I’m glad."
+   ]
+  ],
+  "items": [
+   {
+    "q": "What time is it where Ann is?",
+    "options": [
+     "one o’clock",
+     "breakfast time",
+     "midnight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where is Ben going?",
+    "options": [
+     "to a house by the lake",
+     "to see his gran",
+     "to the city"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How is Ben’s dog?",
+    "options": [
+     "much better",
+     "very ill",
+     "the same"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "bagel",
+    "a round bread with a hole",
+    "I just had a bagel.",
+    "bagel"
+   ],
+   [
+    "folks",
+    "parents (American, informal)",
+    "My folks have a house.",
+    "naši"
+   ],
+   [
+    "gran",
+    "grandmother",
+    "I’m seeing my gran.",
+    "babička"
+   ]
+  ],
+  "ask": "Say one sentence the British way and the American way."
+ },
  "b1x-l3-club": {
   "type": "listen",
   "level": "B1",
