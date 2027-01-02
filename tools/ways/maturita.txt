@@ -408,7 +408,7 @@ r: After *did* there is no -d: Did you *use to* smoke? | Po did se d na konci ne
 r: *Be used to* + *-ing* is something else: it is normal for me. I’m *used to getting* up early. | Be used to + -ing je něco jiného: jsem na to zvyklý.
 x: There *used to be* a cinema here. | Dřív tu bývalo kino.
 x: She *isn’t used to working* at night. | Není zvyklá pracovat v noci.
-learn: used-or-past-circle beused-meaning-quiz
+learn: tell-used-to-quiz used-or-past-circle beused-meaning-quiz
 use: Rewrite the sentence | Přepiš větu | used-now-write
 long: 1
 mark: 12

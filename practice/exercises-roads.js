@@ -45922,6 +45922,274 @@ const ADD = {
    ]
   ]
  },
+ "b1x-r1-notices-3": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Reading Part 1: notices and messages (3)",
+  "description": "Read the short text. Choose the sentence that means the same.",
+  "instructions": "Read the short text. Choose the sentence that means the same.",
+  "items": [
+   {
+    "q": "Note on a fridge: “The cheese is for tonight’s pizza. If you’re hungry, there’s some cake on the table. Mum”",
+    "options": [
+     "You can eat the cake now.",
+     "You can eat some of the cheese.",
+     "There is a pizza on the table."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sign at a car park: “Hotel guests park for free. Show your room key when you leave.”",
+    "options": [
+     "You don’t pay if you are staying at the hotel.",
+     "Every driver must show a key.",
+     "Hotel guests have to pay when they leave."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Message: “Sorry Kim, I can’t play tennis at five. Shall we make it six, or would you rather play on Sunday? Jo”",
+    "options": [
+     "Jo is offering two other times.",
+     "Jo doesn’t want to play tennis any more.",
+     "Jo would rather play on Sunday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Notice at school: “Found: a silver ring, near the gym. To get it back, describe it to Mrs Hill in room 3.”",
+    "options": [
+     "The owner must say what the ring looks like.",
+     "Mrs Hill has lost a ring.",
+     "If you see the ring, tell Mrs Hill."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Poster: “Cinema in the park, Friday at nine. If it rains, we’ll show the film in the sports hall, so don’t stay at home!”",
+    "options": [
+     "They will show the film in any weather.",
+     "There will be no film if it rains.",
+     "You can watch the film at home."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b1x-r5-train": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Reading Part 5: the last train",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "We ___ the last train home with only a minute to spare.",
+    "options": [
+     "caught",
+     "held",
+     "arrived",
+     "travelled"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was so full that we had to stand for the ___ two hours.",
+    "options": [
+     "first",
+     "early",
+     "beginning",
+     "start"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Then the lights went out, and the train came to a ___ in the middle of a forest.",
+    "options": [
+     "stop",
+     "finish",
+     "break",
+     "wait"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Nobody told us what was going on, and some people started to ___ angry.",
+    "options": [
+     "get",
+     "take",
+     "make",
+     "do"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Luckily, a woman with a guitar ___ us up with some old songs.",
+    "options": [
+     "cheered",
+     "laughed",
+     "smiled",
+     "joked"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We got home at three in the morning, but I wouldn’t have ___ it for anything.",
+    "options": [
+     "missed",
+     "lost",
+     "failed",
+     "dropped"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b1x-r5-slow": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Reading Part 5: the slowest race",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "Every September our village holds a race in which nobody is in a ___.",
+    "options": [
+     "hurry",
+     "speed",
+     "quick",
+     "run"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You have to walk ten kilometres, and the last person to finish wins the first ___.",
+    "options": [
+     "prize",
+     "price",
+     "cost",
+     "gift"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You are not ___ to stop or to walk backwards.",
+    "options": [
+     "allowed",
+     "let",
+     "agreed",
+     "accepted"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Last year my aunt ___ part for the first time.",
+    "options": [
+     "took",
+     "had",
+     "made",
+     "got"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She ___ most of the day talking to a man who was looking for mushrooms.",
+    "options": [
+     "spent",
+     "used",
+     "lasted",
+     "stayed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They finished together after nine hours, and this summer they are getting ___.",
+    "options": [
+     "married",
+     "marry",
+     "marriage",
+     "wedding"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "b1x-r6-dinner": {
+  "type": "gap",
+  "level": "B1",
+  "pack": "B1 Preliminary: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b1 preliminary: exam practice"
+  ],
+  "title": "Reading Part 6: the new restaurant",
+  "description": "Write one word in each gap. The sentences go in text order.",
+  "instructions": "Write one word in each gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "There is a new restaurant in our street, and last night we ate there ___ the first time.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "We were the only guests, so we didn’t ___ to wait.",
+    "answer": [
+     "have",
+     "need"
+    ]
+   },
+   {
+    "text": "The soup was ___ good that I finished it in a minute.",
+    "answer": [
+     "so"
+    ]
+   },
+   {
+    "text": "My brother chose the fish, ___ was a little dry.",
+    "answer": [
+     "which"
+    ]
+   },
+   {
+    "text": "The waiter told us that all the vegetables are grown ___ the owner’s mother.",
+    "answer": [
+     "by"
+    ]
+   },
+   {
+    "text": "I’m looking forward to going there ___.",
+    "answer": [
+     "again",
+     "soon",
+     "tomorrow",
+     "tonight"
+    ]
+   }
+  ]
+ },
  "listen-interview-a2": {
   "type": "listen",
   "level": "A2",

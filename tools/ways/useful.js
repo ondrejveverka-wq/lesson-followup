@@ -54,7 +54,11 @@ const MATURITA = { skills: MAT_NAMES.map((n, i) => [n, (x) => place(x.k, EX[x.k]
 const b2 = require('./useful-for-b2-first.js');
 const B2_NAMES = [...[1, 2, 3, 4, 5, 6, 7].map((n) => 'Part ' + n), ...[1, 2, 3, 4].map((n) => 'Listening ' + n), 'Spelling', 'Phrasal verbs', 'Words that go together', 'Words by theme'];
 const B2FIRST = { skills: B2_NAMES.map((n, i) => [n, (x) => b2.place(x.k, EX[x.k]) === i]), order: B2_NAMES };
-const ROAD = { b1: B1, maturita: MATURITA, 'b2-first': B2FIRST };
+/* ---- B1 Preliminary: useful-for-b1-preliminary.js (0-5 = Reading Part 1-6, 6-9 = Listening Part 1-4) ---- */
+const b1p = require('./useful-for-b1-preliminary.js');
+const B1P_NAMES = [...[1, 2, 3, 4, 5, 6].map((n) => 'Part ' + n), ...[1, 2, 3, 4].map((n) => 'Listening ' + n), 'Spelling', 'Change the word', 'Rewrite the sentence', 'Words by theme'];
+const B1PRELIM = { skills: B1P_NAMES.map((n, i) => [n, (x) => b1p.place(x.k, EX[x.k]) === i]), order: B1P_NAMES };
+const ROAD = { b1: B1, maturita: MATURITA, 'b2-first': B2FIRST, 'b1-preliminary': B1PRELIM };
 /* { skill: [[id, title, stage], ...] } without the exercises in used */
 return (id, used) => {
   const R = ROAD[id]; if (!R) throw new Error('tools/ways/useful.js has no rules for ' + id);

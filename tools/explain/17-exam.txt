@@ -333,3 +333,28 @@ b2x-r6-dog|2|It describes the children who were afraid, and “however” shows 
 b2x-r6-dog|3|The worry about hair explains why Berta has to have a bath.|Obava z chlupů vysvětluje, proč se Berta musí koupat.
 b2x-r6-dog|4|She is careful because she hasn’t measured it, and then: “What she does know”.|Je opatrná, protože nic neměřila, a pak: „What she does know“.
 b2x-r6-dog|5|“How it ends” is the end of the book about pirates.|„How it ends“ je konec té knihy o pirátech.
+b1x-r2-podcasts|0|It is funny, it comes every morning and it fits into his journey. B is two hours long, and only on Fridays.|Je to vtipné, vychází každé ráno a vejde se do cesty. B trvá dvě hodiny a vychází jen v pátek.
+b1x-r2-podcasts|1|Cheap food and cheap beds in different countries. D is about expensive hotels.|Levné jídlo a spaní v různých zemích. D je o drahých hotelech.
+b1x-r2-podcasts|2|“You can read every sentence on the website while you listen.”|Každou větu si můžeš zároveň přečíst na webu.
+b1x-r2-podcasts|3|True crimes, nobody was hurt, and the story is finished in one part. G has ten parts.|Skutečné případy, nikomu se nic nestalo a příběh je celý v jednom díle. G má deset dílů.
+b1x-r2-podcasts|4|“Nobody speaks.”|Nikdo tam nemluví.
+b1x-r2-jobs|0|Small children, from 16, no water. For A she is too young and can’t swim.|Malé děti, od 16 let, bez vody. Na A je moc mladá a neumí plavat.
+b1x-r2-jobs|1|It is outside and it ends at eleven. D is outside too, but in the afternoon and evening.|Je to venku a končí v jedenáct. D je taky venku, ale odpoledne a večer.
+b1x-r2-jobs|2|“After dark”, and she speaks two foreign languages.|Je to až po setmění a Zuzana umí dva cizí jazyky.
+b1x-r2-jobs|3|“A room is free” and “we will teach you everything”.|Pokoj je zdarma a všechno ho naučí.
+b1x-r2-jobs|4|Cats, and she works on her own. G is with dogs.|Kočky a pracuje sama. V G jsou psi.
+b1x-r3-late|0|“I thought it was quite charming.”|Připadalo mu to docela roztomilé.
+b1x-r3-late|1|“I felt worse than if she had shouted at me.” The planes didn’t change anything.|Cítil se hůř, než kdyby křičela. Letadla nic nezměnila.
+b1x-r3-late|2|“What did help was writing down how long things really take.”|Pomohlo mu zapsat si, jak dlouho věci opravdu trvají.
+b1x-r3-late|3|“I have started to look forward to it.” It was hard only at first.|Začal se na to těšit. Vadilo mu to jen zpočátku.
+b1x-r3-late|4|This time the writer waited and Klára was late.|Tentokrát čekal autor a pozdě přišla Klára.
+b1x-r4-shop|0|“It” is the shop, and the next sentence says how you buy things there.|„It“ je ten obchod a další věta říká, jak se v něm nakupuje.
+b1x-r4-shop|1|“She” is Mrs Bílá and “it” is everybody’s favourite bread.|„She“ je paní Bílá a „it“ je oblíbený chleba.
+b1x-r4-shop|2|“Their” and “them” are the old people, and the neighbours are “they” in the next sentence.|„Their“ a „them“ jsou ti staří lidé. Sousedé jsou pak „they“ v další větě.
+b1x-r4-shop|3|Only one thing has disappeared, so the friends weren’t right.|Zmizela jen jedna věc, kamarádi tedy neměli pravdu.
+b1x-r4-shop|4|“Ours” means our week, and “then” goes back to it.|„Ours“ je náš týden a „then“ se k němu vrací.
+b1x-r4-piano|0|“It” is the piano, and the only thing on it was a piece of paper.|„It“ je ten klavír. Byl na něm jen papírek.
+b1x-r4-piano|1|“She” with the school bag is the girl.|„She“ se školní taškou je ta holčička.
+b1x-r4-piano|2|“Some people … Others …” go together, and “nobody minded” shows that it wasn’t beautiful.|„Some people… Others…“ patří k sobě a „nobody minded“ ukazuje, že to krása nebyla.
+b1x-r4-piano|3|“He is a doctor” needs a man before it.|„He is a doctor“ potřebuje před sebou muže.
+b1x-r4-piano|4|“Money in it”: in the box.|„Money in it“: v té krabici.

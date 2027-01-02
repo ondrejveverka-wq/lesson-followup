@@ -89,7 +89,7 @@
     location.href = href(at, s, 0);
   }
   /* ---------- a second road at the same time ---------- */
-  const NAMES = { b1: 'B1', maturita: 'maturita', 'b2-first': 'B2 First' };
+  const NAMES = { b1: 'B1', maturita: 'maturita', 'b1-preliminary': 'B1 Preliminary', 'b2-first': 'B2 First' };
   const others = () => { const off = get('lf-road-off', {}) || {}; return Object.keys(days()).map((k) => (k.match(/^road-(.+)-go$/) || [])[1]).filter((k) => k && k !== W.id && !off[k]); };
   const canOffer = () => !!window.lfSync && !window.lfSync.signedIn() && (!window.lfWho || window.lfWho.suggestAccount());
   function gate(at) {

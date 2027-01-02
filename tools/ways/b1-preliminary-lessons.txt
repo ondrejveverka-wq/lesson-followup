@@ -1,0 +1,141 @@
+# les-b1p-1 | B1 | Part 1: notices and messages | Část 1: cedule a vzkazy
+want: You read five short texts: notices, messages, emails or labels. For each one you choose one sentence out of three. One answer is one point. | Přečteš si pět krátkých textů: cedule, vzkazy, e-maily nebo štítky. Ke každému vybereš jednu větu ze tří. Odpověď je za jeden bod.
+how: Ask who wrote it, to whom and why. | Zeptej se, kdo to napsal, komu a proč.
+how: Say the message in your own words, and only then read A, B and C. | Řekni si vzkaz vlastními slovy a teprve pak si přečti A, B a C.
+how: Put the chosen sentence next to the text again. Every part of it must be true. | Vybranou větu přilož znovu k textu. Musí sedět každá její část.
+together: “Students who want to join the choir should speak to Mr Lee before Friday.” A: The choir sings on Friday. B: You have until Thursday to tell Mr Lee. C: Mr Lee wants to join the choir.
+step: Who is it for? | Students who want to sing. | Pro studenty, kteří chtějí zpívat.
+step: What do they have to do, and when? | Speak to Mr Lee before Friday. | Promluvit s panem Leem do pátku, tedy nejpozději ve čtvrtek.
+step: So which sentence is right? | B | B. Pátek je termín, ne den koncertu.
+trap: All three sentences use words from the text. One word that you know isn’t enough. | Všechny tři věty používají slova z textu. Jedno známé slovo nestačí.
+trap: Small words decide: only, if, until, before, either. | Rozhodují malá slova: only, if, until, before, either.
+easy: hid-les-b1p-1-easy
+exam: hid-les-b1p-1-exam
+
+# les-b1p-2 | B1 | Part 2: who needs what? | Část 2: kdo potřebuje co?
+want: You read about five people and eight short texts, for example about courses, books or trips. You find the best text for each person. Three texts are left over. | Přečteš si o pěti lidech a osm krátkých textů, třeba o kurzech, knihách nebo výletech. Ke každému najdeš nejlepší text. Tři zbudou.
+how: Read about the people first and underline everything they want. Usually there are three things. | Nejdřív si přečti o lidech a podtrhni všechno, co chtějí. Většinou jsou to tři věci.
+how: Then read the texts and cross out those that break one rule. | Potom čti texty a škrtej ty, které některou podmínku porušují.
+how: When you have chosen, check every underlined thing once more. | Až vybereš, zkontroluj ještě jednou všechno, co máš podtržené.
+together: Eva wants to swim outside early in the morning. A: heated outdoor pool, from 6 a.m. B: outdoor pool by the river, from 10 a.m. C: indoor pool, from 6 a.m.
+step: What does Eva want? | To swim, outside, early. | Plavat, venku a brzy.
+step: What is wrong with B and C? | B opens too late and C is inside. | B otevírá pozdě a C je uvnitř.
+step: So which one is it? | A | A, sedí všechny tři věci.
+trap: Two or three texts share a word with the person. Only one has everything. | Dva nebo tři texty mají s člověkem společné slovo. Všechno splňuje jen jeden.
+trap: The text often uses other words: “costs nothing” for “free”, “at weekends” for “Sunday”. | Text to často říká jinak: „costs nothing“ místo „free“, „at weekends“ místo „Sunday“.
+easy: hid-les-b1p-2-easy
+exam: hid-les-b1p-2-exam
+
+# les-b1p-3 | B1 | Part 3: a longer text | Část 3: delší text
+want: You read one longer text in which somebody talks about their experience. There are five questions with four answers. | Přečteš si jeden delší text, ve kterém někdo mluví o své zkušenosti. K němu je pět otázek se čtyřmi odpověďmi.
+want: They ask mostly what the writer thinks or feels. The last question is about the whole text. | Většinou se ptají, co si autor myslí nebo jak se cítí. Poslední otázka je o celém textu.
+how: The questions follow the text. Read until you find the answer to question 1, then go on to question 2. | Otázky jdou podle textu. Čti, dokud nenajdeš odpověď na první otázku, a pak pokračuj druhou.
+how: Answer in your own words first, and then look at A, B, C and D. | Nejdřív si odpověz vlastními slovy a pak se podívej na A, B, C a D.
+how: Leave the last question for the end, when you know the whole story. | Poslední otázku si nech na konec, až budeš znát celý příběh.
+together: “Everyone said that the winter would be hard. The cold didn’t bother me. The silence did.” What was difficult for the writer?
+step: What did other people say? | That winter would be hard. | Že zima bude těžká.
+step: What does the writer say about the cold? | It wasn’t a problem. | Zima problém nebyla.
+step: So what was difficult? | The silence. | Ticho: „the silence did“ = ticho mi vadilo.
+trap: What other people think isn’t what the writer thinks. | Co si myslí ostatní, není to, co si myslí autor.
+trap: In the last question, a small detail is never the right answer. | U poslední otázky není malý detail nikdy správná odpověď.
+easy: hid-les-b1p-3-easy
+exam: hid-les-b1p-3-exam
+
+# les-b1p-4 | B1 | Part 4: missing sentences | Část 4: chybějící věty
+want: Five sentences are missing from a text. You choose them from eight, so three are left over. | V textu chybí pět vět. Vybíráš je z osmi, takže tři zbudou.
+how: Read the whole text first, without the sentences, to know the story. | Nejdřív si přečti celý text bez těch vět, ať znáš příběh.
+how: Look at the sentence before the gap and at the one after it. Who or what are “he”, “it”, “they” or “there”? | Podívej se na větu před mezerou a po ní. Kdo nebo co je „he“, „it“, „they“ nebo „there“?
+how: Put the sentence in and read all three together. | Větu vlož a přečti si všechny tři dohromady.
+together: “I found an old coat in the attic. ___ I have worn it every winter since.” A: It fitted me perfectly. B: They were too small. C: He gave it to me.
+step: What is “it” in the last sentence? | The coat. | Ten kabát.
+step: Which sentence can be about one coat? | “It” in A. “They” in B is about more things. | „It“ v A. „They“ v B je o více věcech.
+step: Why not C? | There is no “he” in the text. | V textu žádný „he“ není.
+trap: A sentence on the same topic can still be wrong. It must fit on both sides. | I věta na stejné téma může být špatně. Musí sedět z obou stran.
+trap: If one sentence is wrong, another one usually is too. Check the ones that are left over. | Když je špatně jedna věta, bývá špatně i druhá. Zkontroluj ty, které zbyly.
+easy: hid-les-b1p-4-easy
+exam: hid-les-b1p-4-exam
+
+# les-b1p-5 | B1 | Part 5: choose the word | Část 5: vyber slovo
+want: You read a short text with six gaps and choose one of four words for each. | Přečteš si krátký text se šesti mezerami a do každé vybereš jedno ze čtyř slov.
+want: It is mostly about vocabulary: words that are similar, and words that go together. | Jde hlavně o slovíčka: o slova, která jsou si podobná, a o slova, která k sobě patří.
+how: Read the whole text first. Don’t look at the words yet. | Nejdřív si přečti celý text. Na slova se ještě nedívej.
+how: Look at the words next to the gap. Is there “to”, “in” or “a” after it? | Podívej se na slova vedle mezery. Je za ní „to“, „in“ nebo „a“?
+how: Try all four, and say the sentence in your head each time. | Vyzkoušej všechna čtyři a pokaždé si větu řekni v duchu.
+together: “She ___ me how to get to the station.” said, told, spoke, talked
+step: What comes after the gap? | “me”, a person | „me“, tedy osoba.
+step: Which word can have a person right after it? | Only “told”. | Jen „told“.
+step: What about the others? | Say, speak and talk need “to”. | Say, speak a talk potřebují „to“.
+trap: All four words can have the same Czech translation. Learn words with their neighbours: do a favour, make a mistake. | Všechna čtyři slova můžeš do češtiny přeložit stejně. Uč se slova i se sousedy: do a favour, make a mistake.
+trap: Never leave a gap empty. A wrong answer takes no points away. | Nikdy nenechávej mezeru prázdnou. Za špatnou odpověď se body neodečítají.
+easy: hid-les-b1p-5-easy
+exam: hid-les-b1p-5-exam
+
+# les-b1p-6 | B1 | Part 6: write one word | Část 6: napiš jedno slovo
+want: You read a short text with six gaps and write one word in each. There are no words to choose from. | Přečteš si krátký text se šesti mezerami a do každé napíšeš jedno slovo. Na výběr nic není.
+how: The missing words are usually small: to, of, for, who, which, have, been, than, if. | Chybějí většinou malá slova: to, of, for, who, which, have, been, than, if.
+how: Ask what kind of word it is: a preposition, a helping verb, a word that joins two parts? | Zeptej se, jaké je to slovo: předložka, pomocné sloveso, nebo slovo, které spojuje dvě části?
+how: Read the whole sentence again with your word in it. | Přečti si znovu celou větu i se svým slovem.
+together: “My cousin, ___ lives in Canada, is coming at Christmas.”
+step: What does the middle part talk about? | The cousin. | O bratranci.
+step: Is it a person or a thing? | A person. | Osoba.
+step: So which word joins it? | who | who. Po čárce nemůže být „that“.
+trap: The word must be spelled correctly. | Slovo musí být napsané bez chyby.
+trap: One word only. Two words are always wrong, even when the sentence makes sense. | Jen jedno slovo. Dvě slova jsou vždycky špatně, i když věta dává smysl.
+easy: hid-les-b1p-6-easy
+exam: hid-les-b1p-6-exam
+
+# les-b1p-7 | B1 | Listening Part 1: choose the picture | Poslech, část 1: vyber obrázek
+want: You hear seven short recordings. For each one there is a question and three pictures. You hear everything twice. | Uslyšíš sedm krátkých nahrávek. Ke každé je otázka a tři obrázky. Všechno uslyšíš dvakrát.
+how: Read the question and name the three pictures in English before the recording starts. | Než nahrávka začne, přečti si otázku a pojmenuj si tři obrázky anglicky.
+how: The first time, choose. The second time, find out why the other two are wrong. | Poprvé vyber. Podruhé zjisti, proč dva zbylé nesedí.
+how: Look for the time in the question: now, yesterday, or next week? | Všimni si času v otázce: teď, včera, nebo příští týden?
+together: “I wanted to take the bus, but it was full, so I walked. Next time I’ll go by bike.” How did the woman get there? Bus, bike or on foot?
+step: Is the question about the past or the future? | The past: how did she get there? | O minulosti: jak se tam dostala?
+step: Which two pictures are wrong, and why? | The bus was full, and the bike is for next time. | Autobus byl plný a kolo je až příště.
+step: So what is the answer? | On foot. | Pěšky.
+trap: You often hear about all three pictures. A word you hear isn’t the answer yet. | Často se mluví o všech třech obrázcích. Slyšet slovo ještě neznamená, že je to odpověď.
+trap: Listen for “but”, “instead”, “in the end” and “not any more”. | Poslouchej „but“, „instead“, „in the end“ a „not any more“.
+easy: hid-les-b1p-7-easy
+exam: hid-les-b1p-7-exam
+
+# les-b1p-8 | B1 | Listening Part 2: short conversations | Poslech, část 2: krátké rozhovory
+want: You hear six short conversations. Each has one question with A, B and C, often about a feeling, a reason or a plan. | Uslyšíš šest krátkých rozhovorů. Ke každému je jedna otázka s A, B a C, často o pocitu, důvodu nebo plánu.
+how: Underline who the question is about: the man, the woman, or both? | Podtrhni si, o kom otázka je: o muži, o ženě, nebo o obou?
+how: Listen to the end before you choose. | Než vybereš, doposlouchej to do konce.
+how: If you aren’t sure, make a small mark and check it the second time. | Když si nejsi jistý, udělej si značku a ověř to podruhé.
+together: “The food was cold and the waiter forgot us. But we laughed so much that I’d go again tomorrow.” How did the speaker like the evening?
+step: What was bad? | The food and the waiter. | Jídlo a číšník.
+step: Which word turns it round? | But | but = ale
+step: So did the speaker like it? | Yes, very much. | Ano, moc.
+trap: A detail can be true and still not answer the question. | Detail může být pravda, a přesto neodpovídá na otázku.
+trap: The right answer usually says it with other words than the recording. | Správná odpověď to většinou říká jinými slovy než nahrávka.
+easy: hid-les-b1p-8-easy
+exam: hid-les-b1p-8-exam
+
+# les-b1p-9 | B1 | Listening Part 3: complete the notes | Poslech, část 3: doplň poznámky
+want: One person talks and you complete six gaps. You write one or two words, a number, a date or a time. | Mluví jeden člověk a ty doplníš šest mezer. Píšeš jedno nebo dvě slova, číslo, datum nebo čas.
+how: Before you listen, guess what is missing: a number, a place, a thing? | Před poslechem odhadni, co chybí: číslo, místo, věc?
+how: Write the word as you hear it. Don’t change it. | Napiš slovo tak, jak ho slyšíš. Neměň ho.
+how: The gaps follow the recording. If you miss one, go on. | Mezery jdou podle nahrávky. Když ti jedna uteče, pokračuj dál.
+together: “The course was on Mondays last year, but now we meet on Thursdays.” Day: ___
+step: What is missing? | A day of the week. | Den v týdnu.
+step: Which days do you hear? | Monday and Thursday. | Pondělí a čtvrtek.
+step: Which one is right now? | Thursday(s) | Čtvrtek. Pondělí platilo loni.
+trap: You often hear two numbers or two days. One is the old plan or a different price. | Často uslyšíš dvě čísla nebo dva dny. Jedno je starý plán nebo jiná cena.
+trap: Don’t write a word that is already in the notes, such as “the” or “£”. | Nepiš slovo, které už v poznámkách je, třeba „the“ nebo „£“.
+easy: hid-les-b1p-9-easy
+exam: hid-les-b1p-9-exam
+
+# les-b1p-10 | B1 | Listening Part 4: an interview | Poslech, část 4: rozhovor
+want: You hear a longer interview and answer six questions with A, B and C. They ask mostly about opinions and feelings. | Uslyšíš delší rozhovor a odpovíš na šest otázek s A, B a C. Ptají se hlavně na názory a pocity.
+how: You get time to read the questions before it starts. Use it, and underline one word in each. | Před začátkem máš čas přečíst si otázky. Využij ho a v každé podtrhni jedno slovo.
+how: Follow the interviewer. A new question usually means the next answer. | Sleduj toho, kdo se ptá. Nová otázka obvykle znamená další odpověď.
+how: If you miss one, go on. You will hear the whole interview again. | Když ti jedna uteče, pokračuj. Celý rozhovor uslyšíš znovu.
+together: “People think that I miss my old job. I miss my old office, because it had a garden.” What does the man miss?
+step: What do other people think? | That he misses his job. | Že mu chybí práce.
+step: What does he say himself? | He misses the office. | Že mu chybí kancelář.
+step: So what is the answer? | The place where he worked. | Místo, kde pracoval.
+trap: The speaker mentions something but doesn’t say that they like it. | Mluvčí něco zmíní, ale to neznamená, že se mu to líbí.
+trap: What was true at first is often different now: “at first”, “used to”, “now”. | Co platilo na začátku, je teď často jinak: „at first“, „used to“, „now“.
+easy: hid-les-b1p-10-easy
+exam: hid-les-b1p-10-exam

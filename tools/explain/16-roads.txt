@@ -5099,6 +5099,29 @@ mixedcond-lost-dialogue|d1|Tom is stubborn in general, so the if-part has the pa
 mixedcond-lost-dialogue|d2|This morning is over: had + past participle.|Dnešní ráno už je pryč: had + příčestí minulé.
 mixedcond-lost-dialogue|d3|Something to eat now: would + have.|Něco k jídlu teď: would + have.
 mixedcond-lost-dialogue|d4|He never likes apples, not only today: past simple.|Jablka nemá rád nikdy, nejen dnes: minulý čas prostý.
+b1x-r1-notices-3|0|The cheese is for tonight, the cake is for you now.|Sýr je na večer, koláč si můžeš dát hned.
+b1x-r1-notices-3|1|“For free” means that you don’t pay. Only the guests show a key.|„For free“ znamená zdarma. Klíč ukazují jen hosté.
+b1x-r1-notices-3|2|Six o’clock or Sunday: two other times. “Would you rather” asks what Kim wants.|V šest, nebo v neděli: dva jiné časy. „Would you rather“ se ptá, co chce Kim.
+b1x-r1-notices-3|3|“Describe it” means: say what it looks like. The ring has already been found.|„Describe“ = popsat, jak vypadá. Prsten se už našel.
+b1x-r1-notices-3|4|In the park or in the hall: there will be a film.|V parku, nebo v hale, film se hrát bude.
+b1x-r5-train|0|You catch a train.|Stihnout vlak = catch a train.
+b1x-r5-train|1|“The first two hours”: only “first” can stand before the number.|Před číslo patří „first“: the first two hours.
+b1x-r5-train|2|The words go together: come to a stop.|Patří to k sobě: come to a stop = zastavit.
+b1x-r5-train|3|“Get angry” means become angry.|„Get angry“ = rozzlobit se.
+b1x-r5-train|4|Cheer somebody up = make them happier.|Cheer somebody up = někoho rozveselit.
+b1x-r5-train|5|“I wouldn’t have missed it for anything” means: I’m very glad that I was there.|„I wouldn’t have missed it for anything“ = jsem moc rád, že jsem u toho byl.
+b1x-r5-slow|0|The words go together: be in a hurry.|Patří to k sobě: be in a hurry = spěchat.
+b1x-r5-slow|1|A prize is what you win. A price is what you pay.|Prize je výhra, price je cena, kterou platíš.
+b1x-r5-slow|2|Be allowed to do something. “Let” has no “to”: they don’t let you stop.|Be allowed to = smět. Let je bez „to“: they don’t let you stop.
+b1x-r5-slow|3|The words go together: take part.|Patří to k sobě: take part = zúčastnit se.
+b1x-r5-slow|4|Spend time doing something.|Strávit čas: spend time doing something.
+b1x-r5-slow|5|The words go together: get married.|Patří to k sobě: get married = vzít se.
+b1x-r6-dinner|0|The words go together: for the first time.|Patří to k sobě: for the first time = poprvé.
+b1x-r6-dinner|1|“Didn’t have to” or “didn’t need to” = it wasn’t necessary.|„Didn’t have to“ nebo „didn’t need to“ = nemuseli jsme.
+b1x-r6-dinner|2|“So” + adjective + “that”.|„So“ + přídavné jméno + „that“.
+b1x-r6-dinner|3|After a comma “which” goes with things, and “that” isn’t possible.|Po čárce se u věcí píše „which“, „that“ tam být nemůže.
+b1x-r6-dinner|4|The passive: “are grown” + “by” and the person who does it.|Trpný rod: „are grown“ + „by“ a ten, kdo to dělá.
+b1x-r6-dinner|5|They have been there once, so they will go again.|Jednou už tam byli, příště půjdou znovu.
 listen-interview-a2|0|You hear: “The café is next to my bus stop.”|Uslyšíš, že kavárna je vedle její zastávky.
 listen-interview-a2|1|You hear: “Last summer I worked in an ice cream shop.”|Uslyšíš „in an ice cream shop“.
 listen-interview-a2|2|Martin asks: “How long did you work there?” She says: “Two months.”|Na otázku „How long“ odpoví „Two months“.
