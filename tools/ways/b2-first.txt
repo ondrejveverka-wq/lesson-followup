@@ -16,6 +16,7 @@ part: 10 = Listening 3 = Poslech 3 | Five speakers | Pět mluvčích | 5 | les-b
 part: 11 = Listening 4 = Poslech 4 | An interview | Rozhovor | 7 | les-b2-11 | b2s-l4-author b2x-l4-silence b2x-l4-ferry
 test: check | First check | První kontrola | 0 0 | hid-b2-check-1 hid-b2-check-2 hid-b2-check-3 hid-b2-check-4 hid-b2-check-5 hid-b2-check-6 hid-b2-check-7 hid-b2-check-8 hid-b2-check-9 hid-b2-check-10 hid-b2-check-11
 test: own-1 | Our test | Náš test | 40 75 | hid-b2-test-1 hid-b2-test-2 hid-b2-test-3 hid-b2-test-4 hid-b2-test-5 hid-b2-test-6 hid-b2-test-7 hid-b2-test-8 hid-b2-test-9 hid-b2-test-10 hid-b2-test-11
+test: own-2 | Our second test | Náš druhý test | 40 75 | hid-b2-t2-1 hid-b2-t2-2 hid-b2-t2-3 hid-b2-t2-4 hid-b2-t2-5 hid-b2-t2-6 hid-b2-t2-7 hid-b2-t2-8 hid-b2-t2-9 hid-b2-t2-10 hid-b2-t2-11
 official: schools-1 | First for Schools, sample test 1 | First for Schools, ukázkový test 1 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
 official: schools-2 | First for Schools, sample test 2 | First for Schools, ukázkový test 2 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
 official: first-1 | B2 First, sample test 1 | B2 First, ukázkový test 1 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
@@ -352,7 +353,7 @@ mark: 14
 
 check: first-1
 
-= The last round | Poslední kolo | say what somebody did for you and use phrasal verbs | říct, co pro tebe někdo udělal, a používat frázová slovesa | Society and the arts
+= Done for you | Udělané za tebe | say what somebody did for you and use phrasal verbs | říct, co pro tebe někdo udělal, a používat frázová slovesa | Society and the arts
 
 - The exam part where you gain most | Část zkoušky, kde získáš nejvíc
 weak: 1
@@ -427,3 +428,78 @@ long: 1
 mark: 14
 
 check: first-2
+
+= Look ahead | Dívej se dopředu | talk about plans, be ready for problems and say more in fewer words | mluvit o plánech, počítat s problémy a říct víc méně slovy | Food and the future
+
+- The exam part where you gain most | Část zkoušky, kde získáš nejvíc
+weak: 1
+use: New words | Nová slova | words2-money-gap
+
+- I’ll be working, I’ll have finished | Budu zrovna pracovat, budu mít hotovo
+short: Will have done
+topic: topic-future-continuous-and-future-perfect.html
+r: *Will be doing* = in the middle of it at that time: at eight I’*ll be having* dinner, so don’t call. | Will be doing = v tu chvíli to zrovna budu dělat.
+r: *Will have done* = finished before that time: I’*ll have finished* by eight, so you can call. | Will have done = do té doby to bude hotové.
+r: *By* Friday = on Friday or before. It often goes with *will have done*. | By Friday = do pátku. Často stojí právě s will have done.
+x: This time tomorrow we*’ll be lying* on the beach. | Zítra touhle dobou budeme ležet na pláži.
+x: They *won’t have arrived* by then. | Do té doby ještě nedorazí.
+learn: fc-which-quiz fc-form-gap
+use: Rewrite the sentence | Přepiš větu | fc-fix-write
+
+- Part 2: write one word | Část 2: napiš jedno slovo
+kind: read
+short: Part 2
+lesson: les-b2-2
+learn: b2x-u2-seeds
+use: New words | Nová slova | words2-work-gap
+
+- The second part where you gain most | Druhá část, kde získáš nejvíc
+weak: 2
+use: Spelling | Pravopis | words2-media-gap
+
+- Take an umbrella in case it rains | Vezmi si deštník, kdyby pršelo
+short: In case, unless
+topic: topic-unless-as-long-as-in-case.html
+r: *In case* = you do it now, because something may happen later: I’ll take a map *in case* we get lost. | In case = uděláš to předem pro případ, že by se něco stalo.
+r: *Unless* = if … not: we’ll be late *unless we leave* now. Don’t add another *not*. | Unless = jestli ne, pokud ne. Další zápor už nepřidávej.
+r: *As long as* and *provided that* = only if: you can borrow it *as long as* you give it back. | As long as, provided that = jen pod podmínkou, že.
+x: I won’t go *unless you come* with me. | Nepůjdu, pokud nepůjdeš se mnou.
+x: Write it down *in case you forget*. | Zapiš si to, kdybys to zapomněl.
+learn: if-alternatives-quiz un-case-circle
+use: Rewrite the sentence | Přepiš větu | un-fix-write
+
+- Part 7: who says what? | Část 7: kdo co říká?
+kind: read
+short: Part 7
+lesson: les-b2-7
+learn: b2x-r7-cooks
+use: Change the word | Změň slovo | compound-adj-b2-gap
+
+- Walking home, I saw a fox | Cestou domů jsem viděl lišku
+short: Participle clauses
+topic: topic-participle-clauses.html
+r: *Walking* home, I saw a fox = *while I was walking* home. One person does both things. | Walking home = když jsem šel domů. Obě věci dělá tatáž osoba.
+r: *Built* in 1890 = the house *was built* in 1890. The third form has a passive meaning. | Built in 1890 = postavený roku 1890. Třetí tvar má trpný význam.
+r: *Having finished* = first one thing, then the next: *Having finished* the book, she gave it to me. | Having finished = nejdřív jedno, potom druhé: když knihu dočetla, dala mi ji.
+x: *Not knowing* what to say, he smiled. | Protože nevěděl, co říct, usmál se.
+x: The man *sitting* by the window is my uncle. | Ten muž, co sedí u okna, je můj strýc.
+learn: participle-clauses-quiz pcl-story-quiz
+use: Change the word | Změň slovo | wf-feelings-gap
+long: 1
+
+- Ten words: food and cooking | Deset slov: jídlo a vaření
+short: Food
+words: words2-food
+use: Words that go together | Slova, která patří k sobě | collocations-quiz
+long: 1
+
+- The third part where you gain most | Třetí část, kde získáš nejvíc
+weak: 3
+use: Spelling | Pravopis | words2-clothes-gap
+
+- One more exam part and old mistakes | Ještě jedna část zkoušky a staré chyby
+weak: 4
+mix: 3
+long: 1
+
+check: own-2

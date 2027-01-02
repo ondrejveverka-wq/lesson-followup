@@ -4874,6 +4874,14 @@ b2x-u4-transform-5|2|“there is no point in doing something”.|„there is no 
 b2x-u4-transform-5|3|“can’t afford something” = not have enough money for it.|„can’t afford“ = nemoct si dovolit.
 b2x-u4-transform-5|4|An unreal past: “would(n’t) have” + third form.|Neskutečná minulost: „would(n’t) have“ + třetí tvar.
 b2x-u4-transform-5|5|“he is believed to be” = people believe that he is.|„is believed to be“ = věří se, že je.
+b2x-u2-seeds|0|“not far from” = quite near.|„not far from“ = nedaleko od.
+b2x-u2-seeds|1|“so that” tells us the purpose.|„so that“ = aby, říká účel.
+b2x-u2-seeds|2|“almost every” + one thing.|„almost every“ + jednotné číslo = skoro každý.
+b2x-u2-seeds|3|One of two possible reasons.|Jeden ze dvou možných důvodů: nebo.
+b2x-u2-seeds|4|The future seen from the past: “will” → “would”.|Budoucnost viděná z minulosti: „will“ → „would“.
+b2x-u2-seeds|5|“take something out” of the place where it is kept.|„take out“ = vyndat z místa, kde je věc uložená.
+b2x-u2-seeds|6|“two years later” = two years after that moment.|„two years later“ = o dva roky později.
+b2x-u2-seeds|7|“which” after a comma means the whole idea.|„which“ po čárce = což.
 beused-meaning-quiz|0|Am before used: something is normal for me now.|Před used je am: něco je pro mě teď normální.
 beused-meaning-quiz|1|Isn’t used to: it is not normal for her.|Isn’t used to: není to pro ni normální.
 beused-meaning-quiz|2|Getting shows that it is changing step by step.|Getting ukazuje, že se to pomalu mění.

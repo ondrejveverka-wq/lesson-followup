@@ -311,3 +311,13 @@ b2x-r7-nocar|6|Patrik: on the tram his son sits on his knee and asks questions.|
 b2x-r7-nocar|7|Monika: “my best ideas come to me somewhere around the bridge”.|Moniku nejlepší nápady napadají u mostu.
 b2x-r7-nocar|8|Monika was told to buy good shoes: “I did.”|Monice poradili koupit dobré boty, a ona to udělala.
 b2x-r7-nocar|9|Hedvika: the lift “was always out of order”, and she was “in tears twice a week”.|Hedvika: výtah byl pořád rozbitý a ona dvakrát týdně brečela.
+b2x-r7-cooks|0|Ivo had “everything except matches”.|Ivo měl všechno kromě sirek.
+b2x-r7-cooks|1|Renata: the chef told the guests that “it had been his decision”.|Renata: šéfkuchař hostům řekl, že to bylo jeho rozhodnutí.
+b2x-r7-cooks|2|Marek finished a soup with strawberries and toothpaste and asked for more.|Marek snědl polévku s jahodami a zubní pastou a ještě si přidal.
+b2x-r7-cooks|3|Dagmar served potatoes with butter and salt.|Dagmar podávala brambory s máslem a solí.
+b2x-r7-cooks|4|Ivo’s group ate with “a family from Portugal”.|Ivovu partu nakrmila rodina z Portugalska.
+b2x-r7-cooks|5|Marek’s daughter “has made it every year since then”.|Marekova dcera to od té doby vaří každý rok.
+b2x-r7-cooks|6|Renata closes her eyes and then asks, as the chef did.|Renata zavře oči a pak se zeptá, stejně jako tehdy šéfkuchař.
+b2x-r7-cooks|7|Dagmar’s boss “hadn’t had a potato with butter for eleven years”.|Dagmařin šéf neměl brambor s máslem jedenáct let.
+b2x-r7-cooks|8|Ivo had talked about his cooking “all the way there”.|Ivo celou cestu mluvil o tom, jak vaří.
+b2x-r7-cooks|9|Dagmar’s French book is “under one leg of the kitchen table”.|Dagmařina francouzská kniha podpírá nohu stolu.

@@ -30,9 +30,9 @@ const { band } = require('./levels.js'); /* one level or two neighbours for a to
 const LEVEL_NAME = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper-intermediate', C1: 'advanced' };
 const slugs = Object.keys(EX).filter((k) => /^[a-z0-9-]+$/.test(k) && !/^ai-/.test(k) && TYPES[EX[k].type]);
 /* Hidden exercises (1 Jan 2027): the checks and tests of the big roads (tools/ways). They get a page, but they are not in slugs, so no list, search, count, sitemap or Next button knows them. tools/ways/hidden.json comes from tools/roads/build.js,
-   long texts are written in tools/ways/hidden-exercises.js (the same form as practice/exercises-exam.js). */
+   long texts are written in tools/ways/hidden-exercises.js and hidden-exercises-b2.js (the same form as practice/exercises-exam.js). */
 const HID = JSON.parse(R('tools/ways/hidden.json'));
-if (fs.existsSync(path.join(ROOT, 'tools/ways/hidden-exercises.js'))) { const h = { window: { EXERCISES: {} } }; h.window.window = h.window; vm.createContext(h); vm.runInContext('(function(window){' + R('tools/ways/hidden-exercises.js') + '\n})(window)', h); for (const [k, ex] of Object.entries(h.window.EXERCISES)) HID[k] = { ex: JSON.parse(JSON.stringify(ex)), cz: h.window.CZ_TR || {}, why: (h.window.EXPLAIN || {})[k] || [] }; }
+for (const f of ['hidden-exercises.js', 'hidden-exercises-b2.js']) { const h = { window: { EXERCISES: {} } }; h.window.window = h.window; vm.createContext(h); vm.runInContext('(function(window){' + R('tools/ways/' + f) + '\n})(window)', h); for (const [k, ex] of Object.entries(h.window.EXERCISES)) HID[k] = { ex: JSON.parse(JSON.stringify(ex)), cz: h.window.CZ_TR || {}, why: (h.window.EXPLAIN || {})[k] || [] }; }
 for (const k of Object.keys(HID)) { if (!/^hid-[a-z0-9-]+$/.test(k) || slugs.includes(k) || !TYPES[HID[k].ex.type]) throw new Error('hidden exercise: bad name or type: ' + k); HID[k].ex.example = false; /* in a check every question counts, none is shown as the worked example */ EX[k] = HID[k].ex; }
 /* a small list for the teacher page ("Give homework": search, filter, preview): id, title, level, type, pack, short description */
 W('practice/catalog.json', JSON.stringify(slugs.map((k) => ({ i: k, t: plain(EX[k].title || k), l: EX[k].level || '', y: TYPES[EX[k].type], p: EX[k].pack || '', d: cut(plain(EX[k].description || ''), 90) }))));
