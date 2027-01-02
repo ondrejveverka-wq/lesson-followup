@@ -512,4 +512,8 @@ module.exports = {
     after: ['amb-spell-gap', 'amb-fix-write', 'listen-penfriends-b1'],
     later: [['amer-meaning-quiz', 'amer-british-write'], ['amer-circle', 'amer-words-gap']],
   },
+  'Accounting': {
+    after: ['acc-study-a2-gap', 'acc-sentences-a2-order', 'listen-exam-prep-b1'],
+    later: [['acc-terms-b1-match', 'acc-mistakes-b1-circle'], ['acc-reports-b1-quiz', 'acc-doubleentry-b1-gap']],
+  },
 };
