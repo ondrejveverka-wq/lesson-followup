@@ -141,3 +141,75 @@ sleeve | rukáv | There is a hole in the left {sleeve}. | Na levém rukávu je d
 dress up | hezky se obléknout | You don’t have to {dress up} for dinner. | K večeři se nemusíš nijak strojit.
 be in fashion | být v módě | Wide trousers will {be in fashion} next year. | Příští rok budou v módě široké kalhoty.
 fabric | látka | The {fabric} feels like silk. | Ta látka je na dotek jako hedvábí.
+
+# words2-education | B2 | School and learning | Škola a učení
+degree | vysokoškolský titul | She has a {degree} in chemistry. | Má vysokoškolský titul z chemie.
+scholarship | stipendium | He couldn’t pay for the university, but he won a {scholarship}. | Na univerzitu neměl peníze, ale získal stipendium.
+lecture | přednáška | The {lecture} on history starts at nine. | Přednáška z historie začíná v devět.
+drop out of | nedokončit (školu) | He wants to {drop out of} university and start a band. | Chce nechat univerzity a založit kapelu.
+compulsory | povinný | Maths is {compulsory}, but you can choose your second language. | Matematika je povinná, ale druhý jazyk si můžeš vybrat.
+catch up | dohnat | I was ill for two weeks, so I have to {catch up} now. | Dva týdny jsem byl nemocný, takže to teď musím dohnat.
+revise | opakovat si učivo | I need to {revise} before the exam. | Před zkouškou si potřebuju zopakovat učivo.
+by heart | nazpaměť | We had to learn the poem {by heart}. | Museli jsme se tu báseň naučit nazpaměť.
+assignment | zadaný úkol | You have to hand in the {assignment} by Friday. | Ten zadaný úkol musíš odevzdat do pátku.
+graduate | absolvent | She is a {graduate} of a technical university. | Je absolventkou technické univerzity.
+
+# words2-relationships | B2 | Family and relationships | Rodina a vztahy
+get on with | vycházet (s někým) | Do you {get on with} your brother? | Vycházíš s bratrem?
+fall out | pohádat se a nemluvit spolu | They {fall out} every Christmas and make peace in January. | Každé Vánoce se pohádají a v lednu se usmíří.
+make up | usmířit se | They had an argument, but they want to {make up}. | Pohádali se, ale chtějí se usmířit.
+bring up | vychovat | It isn’t easy to {bring up} three children alone. | Není snadné vychovat sám tři děti.
+trust | důvěra | Without {trust}, a friendship can’t last. | Bez důvěry přátelství nevydrží.
+sibling | sourozenec | Have you got a {sibling}, or are you an only child? | Máš sourozence, nebo jsi jedináček?
+have in common | mít společné | What do you two {have in common}? | Co máte vy dva společného?
+rely on | spolehnout se na | You can {rely on} her, she never forgets. | Můžeš se na ni spolehnout, nikdy nezapomene.
+split up | rozejít se | I was surprised to hear that they want to {split up}. | Překvapilo mě, že se chtějí rozejít.
+look up to | vzhlížet k | Children need somebody to {look up to}. | Děti potřebují někoho, ke komu můžou vzhlížet.
+
+# words2-character | B2 | Character and behaviour | Povaha a chování
+stubborn | tvrdohlavý | He is so {stubborn} that he never changes his mind. | Je tak tvrdohlavý, že nikdy nezmění názor.
+generous | štědrý | It was {generous} of her to pay for everybody. | Bylo od ní štědré, že zaplatila za všechny.
+selfish | sobecký | Don’t be so {selfish}, leave some cake for the others. | Nebuď tak sobecký, nech trochu dortu ostatním.
+sensitive | citlivý | She is {sensitive}, so be careful what you say. | Je citlivá, tak dej pozor, co říkáš.
+sensible | rozumný | It was {sensible} to take a taxi at two in the morning. | Bylo rozumné vzít si ve dvě ráno taxík.
+show off | vytahovat se | He only speaks French to {show off}. | Francouzsky mluví jen proto, aby se vytahoval.
+reserved | uzavřený | My neighbour is {reserved}, he hardly ever talks. | Můj soused je uzavřený, skoro nemluví.
+get on somebody’s nerves | lézt někomu na nervy | That noise is starting to {get on my nerves}. | Ten hluk mi začíná lézt na nervy.
+take after | být po (rodičích) | Both children {take after} their mother. | Obě děti jsou po mamince.
+behave | chovat se | The children promised to {behave} well. | Děti slíbily, že se budou chovat dobře.
+
+# words2-environment | B2 | The environment | Životní prostředí
+pollution | znečištění | Air {pollution} is worst in winter. | Znečištění vzduchu je nejhorší v zimě.
+waste | odpad | The factory doesn’t know what to do with its {waste}. | Továrna neví, co s odpadem.
+throw away | vyhodit | Don’t {throw away} that bottle, we can use it again. | Nevyhazuj tu láhev, dá se ještě použít.
+endangered | ohrožený | The tiger is an {endangered} animal. | Tygr je ohrožené zvíře.
+species | druh | Scientists have found a new {species} of frog. | Vědci objevili nový druh žáby.
+harmful | škodlivý | Smoke is {harmful} to everybody in the room. | Kouř je škodlivý pro každého v místnosti.
+solar panel | solární panel | We have a {solar panel} on the roof. | Na střeše máme solární panel.
+run out of | spotřebovat (a už nemít) | One day we will {run out of} oil. | Jednou nám dojde ropa.
+protect | chránit | This law should {protect} the forest. | Tento zákon by měl chránit les.
+flood | povodeň | After a week of rain there was a {flood}. | Po týdnu deště přišla povodeň.
+
+# words2-food | B2 | Food and cooking | Jídlo a vaření
+recipe | recept | Can you give me the {recipe} for this soup? | Dáš mi recept na tuhle polévku?
+ingredient | přísada | There is one {ingredient} missing. | Chybí jedna přísada.
+starving | vyhladovělý | Is dinner ready? I’m {starving}. | Je večeře hotová? Umírám hlady.
+raw | syrový | Sushi is often made with {raw} fish. | Sushi se často dělá se syrovou rybou.
+leftovers | zbytky jídla | We had yesterday’s {leftovers} for lunch. | K obědu jsme měli zbytky od včerejška.
+go off | zkazit se | Put the milk in the fridge, or it will {go off}. | Dej mléko do lednice, nebo se zkazí.
+eat out | jíst v restauraci | We don’t cook on Fridays, we {eat out}. | V pátek nevaříme, jíme v restauraci.
+vegan | veganský | Is this cake {vegan}, or are there eggs in it? | Je ten dort veganský, nebo jsou v něm vejce?
+chop | nakrájet | First {chop} the onion. | Nejdřív nakrájej cibuli.
+flavour | příchuť | What {flavour} of ice cream do you want? | Jakou příchuť zmrzliny chceš?
+
+# words2-sport | B2 | Sport and free time | Sport a volný čas
+opponent | soupeř | My {opponent} was faster, but I won. | Můj soupeř byl rychlejší, ale vyhrál jsem já.
+draw | remíza | The match ended in a {draw}, two all. | Zápas skončil remízou dva dva.
+referee | rozhodčí (ve fotbale) | The {referee} showed him a red card. | Rozhodčí mu ukázal červenou kartu.
+spectator | divák (na stadionu) | One {spectator} ran onto the pitch. | Jeden divák vběhl na hřiště.
+take up | začít s (koníčkem) | I’d like to {take up} climbing. | Chtěl bych začít s lezením.
+keep fit | udržovat se v kondici | She swims every morning to {keep fit}. | Každé ráno plave, aby se udržela v kondici.
+beat | porazit | It won’t be easy to {beat} last year’s champion. | Nebude snadné porazit loňského mistra.
+exhausted | vyčerpaný | After the race I was {exhausted}. | Po závodě jsem byl vyčerpaný.
+take part in | zúčastnit se | Everybody can {take part in} the competition. | Soutěže se může zúčastnit každý.
+challenge | výzva | Running a marathon is a real {challenge}. | Uběhnout maraton je opravdová výzva.

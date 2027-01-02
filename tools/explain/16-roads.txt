@@ -4319,6 +4319,102 @@ words2-clothes-gap|2|You can wear casual clothes on Fridays.|neformální, pohod
 words2-clothes-gap|3|There is a hole in the left sleeve.|rukáv = sleeve
 words2-clothes-gap|4|Wide trousers will be in fashion next year.|být v módě = be in fashion
 words2-clothes-gap|5|The fabric feels like silk.|látka = fabric
+words2-education-quiz|0|She has a degree in chemistry.|vysokoškolský titul = degree
+words2-education-quiz|1|He couldn’t pay for the university, but he won a scholarship.|stipendium = scholarship
+words2-education-quiz|2|The lecture on history starts at nine.|přednáška = lecture
+words2-education-quiz|3|He wants to drop out of university and start a band.|nedokončit (školu) = drop out of
+words2-education-quiz|4|Maths is compulsory, but you can choose your second language.|povinný = compulsory
+words2-education-quiz|5|I was ill for two weeks, so I have to catch up now.|dohnat = catch up
+words2-education-quiz|6|I need to revise before the exam.|opakovat si učivo = revise
+words2-education-quiz|7|We had to learn the poem by heart.|nazpaměť = by heart
+words2-education-quiz|8|You have to hand in the assignment by Friday.|zadaný úkol = assignment
+words2-education-quiz|9|She is a graduate of a technical university.|absolvent = graduate
+words2-education-gap|0|She has a degree in chemistry.|vysokoškolský titul = degree
+words2-education-gap|1|The lecture on history starts at nine.|přednáška = lecture
+words2-education-gap|2|Maths is compulsory, but you can choose your second language.|povinný = compulsory
+words2-education-gap|3|I need to revise before the exam.|opakovat si učivo = revise
+words2-education-gap|4|You have to hand in the assignment by Friday.|zadaný úkol = assignment
+words2-education-gap|5|She is a graduate of a technical university.|absolvent = graduate
+words2-relationships-quiz|0|Do you get on with your brother?|vycházet (s někým) = get on with
+words2-relationships-quiz|1|They fall out every Christmas and make peace in January.|pohádat se a nemluvit spolu = fall out
+words2-relationships-quiz|2|They had an argument, but they want to make up.|usmířit se = make up
+words2-relationships-quiz|3|It isn’t easy to bring up three children alone.|vychovat = bring up
+words2-relationships-quiz|4|Without trust, a friendship can’t last.|důvěra = trust
+words2-relationships-quiz|5|Have you got a sibling, or are you an only child?|sourozenec = sibling
+words2-relationships-quiz|6|What do you two have in common?|mít společné = have in common
+words2-relationships-quiz|7|You can rely on her, she never forgets.|spolehnout se na = rely on
+words2-relationships-quiz|8|I was surprised to hear that they want to split up.|rozejít se = split up
+words2-relationships-quiz|9|Children need somebody to look up to.|vzhlížet k = look up to
+words2-relationships-gap|0|Do you get on with your brother?|vycházet (s někým) = get on with
+words2-relationships-gap|1|They had an argument, but they want to make up.|usmířit se = make up
+words2-relationships-gap|2|Without trust, a friendship can’t last.|důvěra = trust
+words2-relationships-gap|3|What do you two have in common?|mít společné = have in common
+words2-relationships-gap|4|I was surprised to hear that they want to split up.|rozejít se = split up
+words2-relationships-gap|5|Children need somebody to look up to.|vzhlížet k = look up to
+words2-character-quiz|0|He is so stubborn that he never changes his mind.|tvrdohlavý = stubborn
+words2-character-quiz|1|It was generous of her to pay for everybody.|štědrý = generous
+words2-character-quiz|2|Don’t be so selfish, leave some cake for the others.|sobecký = selfish
+words2-character-quiz|3|She is sensitive, so be careful what you say.|citlivý = sensitive
+words2-character-quiz|4|It was sensible to take a taxi at two in the morning.|rozumný = sensible
+words2-character-quiz|5|He only speaks French to show off.|vytahovat se = show off
+words2-character-quiz|6|My neighbour is reserved, he hardly ever talks.|uzavřený = reserved
+words2-character-quiz|7|That noise is starting to get on my nerves.|lézt někomu na nervy = get on somebody’s nerves
+words2-character-quiz|8|Both children take after their mother.|být po (rodičích) = take after
+words2-character-quiz|9|The children promised to behave well.|chovat se = behave
+words2-character-gap|0|He is so stubborn that he never changes his mind.|tvrdohlavý = stubborn
+words2-character-gap|1|Don’t be so selfish, leave some cake for the others.|sobecký = selfish
+words2-character-gap|2|It was sensible to take a taxi at two in the morning.|rozumný = sensible
+words2-character-gap|3|My neighbour is reserved, he hardly ever talks.|uzavřený = reserved
+words2-character-gap|4|Both children take after their mother.|být po (rodičích) = take after
+words2-character-gap|5|The children promised to behave well.|chovat se = behave
+words2-environment-quiz|0|Air pollution is worst in winter.|znečištění = pollution
+words2-environment-quiz|1|The factory doesn’t know what to do with its waste.|odpad = waste
+words2-environment-quiz|2|Don’t throw away that bottle, we can use it again.|vyhodit = throw away
+words2-environment-quiz|3|The tiger is an endangered animal.|ohrožený = endangered
+words2-environment-quiz|4|Scientists have found a new species of frog.|druh = species
+words2-environment-quiz|5|Smoke is harmful to everybody in the room.|škodlivý = harmful
+words2-environment-quiz|6|We have a solar panel on the roof.|solární panel = solar panel
+words2-environment-quiz|7|One day we will run out of oil.|spotřebovat (a už nemít) = run out of
+words2-environment-quiz|8|This law should protect the forest.|chránit = protect
+words2-environment-quiz|9|After a week of rain there was a flood.|povodeň = flood
+words2-environment-gap|0|Air pollution is worst in winter.|znečištění = pollution
+words2-environment-gap|1|Don’t throw away that bottle, we can use it again.|vyhodit = throw away
+words2-environment-gap|2|Scientists have found a new species of frog.|druh = species
+words2-environment-gap|3|We have a solar panel on the roof.|solární panel = solar panel
+words2-environment-gap|4|This law should protect the forest.|chránit = protect
+words2-environment-gap|5|After a week of rain there was a flood.|povodeň = flood
+words2-food-quiz|0|Can you give me the recipe for this soup?|recept = recipe
+words2-food-quiz|1|There is one ingredient missing.|přísada = ingredient
+words2-food-quiz|2|Is dinner ready? I’m starving.|vyhladovělý = starving
+words2-food-quiz|3|Sushi is often made with raw fish.|syrový = raw
+words2-food-quiz|4|We had yesterday’s leftovers for lunch.|zbytky jídla = leftovers
+words2-food-quiz|5|Put the milk in the fridge, or it will go off.|zkazit se = go off
+words2-food-quiz|6|We don’t cook on Fridays, we eat out.|jíst v restauraci = eat out
+words2-food-quiz|7|Is this cake vegan, or are there eggs in it?|veganský = vegan
+words2-food-quiz|8|First chop the onion.|nakrájet = chop
+words2-food-quiz|9|What flavour of ice cream do you want?|příchuť = flavour
+words2-food-gap|0|Can you give me the recipe for this soup?|recept = recipe
+words2-food-gap|1|Is dinner ready? I’m starving.|vyhladovělý = starving
+words2-food-gap|2|We had yesterday’s leftovers for lunch.|zbytky jídla = leftovers
+words2-food-gap|3|We don’t cook on Fridays, we eat out.|jíst v restauraci = eat out
+words2-food-gap|4|First chop the onion.|nakrájet = chop
+words2-food-gap|5|What flavour of ice cream do you want?|příchuť = flavour
+words2-sport-quiz|0|My opponent was faster, but I won.|soupeř = opponent
+words2-sport-quiz|1|The match ended in a draw, two all.|remíza = draw
+words2-sport-quiz|2|The referee showed him a red card.|rozhodčí (ve fotbale) = referee
+words2-sport-quiz|3|One spectator ran onto the pitch.|divák (na stadionu) = spectator
+words2-sport-quiz|4|I’d like to take up climbing.|začít s (koníčkem) = take up
+words2-sport-quiz|5|She swims every morning to keep fit.|udržovat se v kondici = keep fit
+words2-sport-quiz|6|It won’t be easy to beat last year’s champion.|porazit = beat
+words2-sport-quiz|7|After the race I was exhausted.|vyčerpaný = exhausted
+words2-sport-quiz|8|Everybody can take part in the competition.|zúčastnit se = take part in
+words2-sport-quiz|9|Running a marathon is a real challenge.|výzva = challenge
+words2-sport-gap|0|My opponent was faster, but I won.|soupeř = opponent
+words2-sport-gap|1|The referee showed him a red card.|rozhodčí (ve fotbale) = referee
+words2-sport-gap|2|I’d like to take up climbing.|začít s (koníčkem) = take up
+words2-sport-gap|3|It won’t be easy to beat last year’s champion.|porazit = beat
+words2-sport-gap|4|Everybody can take part in the competition.|zúčastnit se = take part in
+words2-sport-gap|5|Running a marathon is a real challenge.|výzva = challenge
 b1x-r1-notices-1|0|The adult has to be “in the water”, so watching is not enough.|Dospělý musí být „in the water“, jen se dívat nestačí.
 b1x-r1-notices-1|1|8.15 is half an hour before 8.45.|8.15 je o půl hodiny dřív než 8.45.
 b1x-r1-notices-1|2|“You can have it on Sunday” is a new offer.|„Můžeš ho mít v neděli“ je nová nabídka.
@@ -4718,6 +4814,66 @@ mat-10-concert|1|Somebody kept them in a drawer: “were” + kept.|Někdo je v 
 mat-10-concert|2|“surprised that” joins the two parts.|„surprised that“ = překvapení, že. Spojuje obě části.
 mat-10-concert|3|“there were” + two concerts, in the past.|„there were“ + dva koncerty, v minulosti.
 mat-10-concert|4|“ever since” = from that time until now.|„ever since“ = od té doby až dodnes.
+b2x-u1-nightbus|0|Only “cope” goes with “with”. The others take the object directly: handle it, face it, stand it.|S „with“ jde jen „cope“, ostatní slovesa mají předmět bez předložky.
+b2x-u1-nightbus|1|“get used to something” = it is no longer strange for you.|„get used to“ = zvyknout si.
+b2x-u1-nightbus|2|“hardly” is already negative, so it goes with “any”.|„hardly“ už je záporné, a tak po něm stojí „any“.
+b2x-u1-nightbus|3|You “miss” a train. You “lose” a thing.|Vlak ti ujede: „miss a train“. „Lose“ je ztratit věc.
+b2x-u1-nightbus|4|“keep somebody company” = stay with them so that they aren’t alone.|„keep somebody company“ = dělat někomu společnost.
+b2x-u1-nightbus|5|“as long as” = only if.|„as long as“ = pokud, jen když.
+b2x-u1-nightbus|6|“it turned out that” = people discovered that.|„it turned out that“ = ukázalo se, že.
+b2x-u1-nightbus|7|Only “proud” goes with “of”. We say glad about, pleased with, satisfied with.|S „of“ jde jen „proud“; pleased a satisfied mají „with“.
+b2x-u1-boards|0|“get rid of something” = throw it away or remove it.|„get rid of“ = zbavit se.
+b2x-u1-boards|1|“be opposed to something”. “Against” takes no “to”.|„be opposed to“ = být proti; po „against“ se „to“ nepíše.
+b2x-u1-boards|2|“be aware of” = know about. “Familiar” takes “with”.|„be aware of“ = vědět o; „familiar“ má „with“.
+b2x-u1-boards|3|“have no intention of doing something” = not plan to do it.|„have no intention of“ = nemít v úmyslu.
+b2x-u1-boards|4|“come across something” = find it by chance.|„come across“ = náhodou narazit na.
+b2x-u1-boards|5|The fixed phrase is “as a result”.|Ustálené spojení je „as a result“ = v důsledku toho.
+b2x-u1-boards|6|“make a profit”, like “make money”.|„make a profit“ = mít zisk, stejně jako „make money“.
+b2x-u1-boards|7|“show an interest in something”. We pay attention “to” something.|„show an interest in“ = projevit zájem o.
+b2x-u2-piano|0|“enough money to buy” = as much as you need.|„enough money to“ = dost peněz na to, aby.
+b2x-u2-piano|1|“take something up” = start a new hobby.|„take something up“ = začít s koníčkem.
+b2x-u2-piano|2|“Who” for a person, between commas, so not “that”.|O člověku „who“; mezi čárkami nemůže být „that“.
+b2x-u2-piano|3|“as if” = in the way you would do it in that situation.|„as if“ = jako by.
+b2x-u2-piano|4|“in spite of” + noun = although.|„in spite of“ + podstatné jméno = navzdory.
+b2x-u2-piano|5|“such a” + adjective + noun + “that”.|„such a“ + přídavné a podstatné jméno + „that“.
+b2x-u2-piano|6|“have been playing for two years”: it started in the past and still goes on.|„have been playing“: začalo to v minulosti a pořád to trvá.
+b2x-u2-piano|7|“look forward to something”.|„look forward to“ = těšit se na.
+b2x-u2-map|0|The street is the subject of “doesn’t exist”, so we need “that” or “which”.|„That“ nebo „which“ je tu podmět, a tak se nedá vynechat.
+b2x-u2-map|1|“may have been put”: a guess about the past, in the passive.|„may have been put“: odhad o minulosti v trpném rodě.
+b2x-u2-map|2|“used to” + verb = true in the past, but not now.|„used to“ + sloveso = dřív to tak bylo.
+b2x-u2-map|3|“afraid of somebody doing something”.|„afraid of“ + někdo + -ing.
+b2x-u2-map|4|“even” shows that the next thing is more surprising.|„even“ = dokonce.
+b2x-u2-map|5|The copying happened before they knew: “had copied”.|Kopírování se stalo dřív: předminulý čas.
+b2x-u2-map|6|“Although” joins two facts that don’t seem to go together.|„Although“ spojuje dvě věci, které k sobě nejdou: i když.
+b2x-u2-map|7|“make something up” = invent it.|„make something up“ = vymyslet si.
+b2x-u3-zoo|0|“the most ___ job”: an adjective, enjoyable.|„the most … job“: přídavné jméno enjoyable.
+b2x-u3-zoo|1|“in reality” = in fact.|„in reality“ = ve skutečnosti.
+b2x-u3-zoo|2|The reason is danger, so the adjective is negative: unpredictable.|Jde o nebezpečí, takže zápor: unpredictable.
+b2x-u3-zoo|3|After “good” and before “is” we need a noun.|Po „good“ a před „is“ patří podstatné jméno.
+b2x-u3-zoo|4|“knowledge of something”, a noun without a plural.|„knowledge of“ = znalost, bez množného čísla.
+b2x-u3-zoo|5|It says how they are planned, so we need an adverb.|Říká, jak se plánuje, proto příslovce.
+b2x-u3-zoo|6|“low … and” shows that it is a bad thing: irregular. The prefix before r is ir-.|Je to nevýhoda, takže zápor; před r se píše ir-.
+b2x-u3-zoo|7|“that ___ is worth”: the noun friendship, not the person.|Podstatné jméno friendship = přátelství, ne osoba.
+b2x-u3-notes|0|“some of the” and “were” need a plural noun.|Po „some of the“ a před „were“ patří množné číslo.
+b2x-u3-notes|1|“an American ___ was trying”: a person, scientist.|Potřebujeme osobu: scientist.
+b2x-u3-notes|2|After “a” comes a noun: disappointment.|Po „a“ patří podstatné jméno disappointment.
+b2x-u3-notes|3|The glue was weak, so the meaning is negative: useless.|Lepidlo bylo slabé, význam je záporný: useless.
+b2x-u3-notes|4|Nobody had thought of it: unexpected.|Nikoho to předtím nenapadlo: unexpected.
+b2x-u3-notes|5|After “didn’t” comes a verb: weaken = make weak.|Po „didn’t“ patří sloveso: weaken = oslabit.
+b2x-u3-notes|6|After “a” we need the noun: necessity.|Po „a“ patří podstatné jméno: necessity.
+b2x-u3-notes|7|“the ___ of”: a noun, importance.|„the … of“: podstatné jméno importance.
+b2x-u4-transform-4|0|A wish about now: “I wish” + could.|Přání o přítomnosti: „I wish“ + could.
+b2x-u4-transform-4|1|It started in the past and still goes on: “have been building for”.|Začalo to v minulosti a trvá to: „have been building for“.
+b2x-u4-transform-4|2|“accuse somebody of doing something”.|„accuse somebody of“ + -ing = obvinit z.
+b2x-u4-transform-4|3|“the best I’ve ever” = “I’ve never … a better one”.|„the best I’ve ever“ = „I’ve never … better“.
+b2x-u4-transform-4|4|“can’t have” + third form = I’m sure it didn’t happen.|„can’t have“ + třetí tvar = určitě se to nestalo.
+b2x-u4-transform-4|5|“run out of something” = have none left.|„run out of“ = dojít (nezbýt).
+b2x-u4-transform-5|0|“due to” + noun = because of.|„due to“ + podstatné jméno = kvůli.
+b2x-u4-transform-5|1|“have something done” = somebody else does it for you.|„have something done“ = nechat si něco udělat.
+b2x-u4-transform-5|2|“there is no point in doing something”.|„there is no point in“ + -ing = nemá smysl.
+b2x-u4-transform-5|3|“can’t afford something” = not have enough money for it.|„can’t afford“ = nemoct si dovolit.
+b2x-u4-transform-5|4|An unreal past: “would(n’t) have” + third form.|Neskutečná minulost: „would(n’t) have“ + třetí tvar.
+b2x-u4-transform-5|5|“he is believed to be” = people believe that he is.|„is believed to be“ = věří se, že je.
 beused-meaning-quiz|0|Am before used: something is normal for me now.|Před used je am: něco je pro mě teď normální.
 beused-meaning-quiz|1|Isn’t used to: it is not normal for her.|Isn’t used to: není to pro ni normální.
 beused-meaning-quiz|2|Getting shows that it is changing step by step.|Getting ukazuje, že se to pomalu mění.

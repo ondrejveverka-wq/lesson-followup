@@ -672,5 +672,113 @@ add("b2x-r7-screens", "B2 First: exam practice", "Reading Part 7: a month withou
   {"q": "Who used to have the television on for company?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Komu televize dělala společnost?"},
   {"q": "Who can no longer use an old excuse?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo už se nemůže vymlouvat jako dřív?"}
 ]);
+add("b2x-r5-sounds", "B2 First: exam practice", "Reading Part 5: the man who collects sounds", "Read the text. Choose the right answer for each question.", [
+  "I collect sounds that are about to disappear. It started with a coffee grinder. My grandmother turned the handle every morning at six, and for the first eighteen years of my life that noise meant that I could sleep for another hour. After she died, we kept the grinder, of course. It stands on a shelf and it looks very nice. One day I took it down and turned the handle, and my father, who was reading in the next room, got up and came to the kitchen door. Neither of us said anything. But I knew then that we had been looking after the wrong thing.",
+  "There is nothing complicated about my equipment. I have two microphones and a furry cover that keeps the wind off them, and the cover causes most of the questions. What takes time is persuading people. When I ask whether I may record their lift, their till or their garden gate, they apologise for it. They tell me that it should have been repaired long ago, and they offer to show me something better. I have learned to say that I am doing research. It isn’t quite true, but it lets them stop being ashamed of their gate.",
+  "Some sounds go quietly. Nobody decided to get rid of the noise that a telephone used to make while you were dialling. It simply wasn’t there any more, and it took most people years to realise it. Others are removed on purpose, and I can’t always be sorry. The old trams in my city screamed at every corner. Visitors loved it. I lived on one of those corners for four years, and when the new trams came, I recorded the last scream at midnight, went home and slept better than I had since I moved in.",
+  "People sometimes ask me who will ever listen to all this. For a long time I had no good answer. Then a woman wrote to me from a home for people who are losing their memory. She had found my recordings on the internet, and during afternoon tea she had played one of them, a school bell from the 1950s. A man who hadn’t spoken since the spring stood up and said that he would be late. It would be a better story if he had gone on talking. He sat down again and finished his cake. But I have stopped looking for a better answer.",
+  "Last month my daughter asked if she could borrow a microphone. I was delighted, and I spent a whole evening explaining to her how to hold it, where to stand and what to listen for. She was very patient. The next day I found the recording on my computer. It was four minutes long. There was a chair being moved, a cough, and then a man talking on and on about how to hold a microphone.",
+], [
+  {"q": "What did the writer understand when he used the grinder?", "options": ["His father wanted to have it back.", "The grinder should never have left the kitchen.", "The sound had mattered more than the object.", "His grandmother had taken good care of it."], "answer": 2, "cz": "Co autor pochopil, když mlýnek použil?"},
+  {"q": "Why does the writer say that he is doing research?", "options": ["It makes people feel less embarrassed.", "It explains why his equipment looks strange.", "He wants to sound more important than he is.", "People only help real scientists."], "answer": 0, "cz": "Proč autor říká, že dělá výzkum?"},
+  {"q": "What does the writer say about the sound of dialling?", "options": ["It was removed because people complained.", "He was the first person who missed it.", "It was replaced by something better.", "Most people didn’t notice when it was gone."], "answer": 3, "cz": "Co autor říká o zvuku vytáčení?"},
+  {"q": "How did the writer feel when the old trams disappeared?", "options": ["angry, because tourists loved them", "mainly glad that the noise had stopped", "worried that he had recorded them too late", "sorry that he had moved to that corner"], "answer": 1, "cz": "Jak se autor cítil, když staré tramvaje zmizely?"},
+  {"q": "Why does the writer say “It would be a better story if he had gone on talking”?", "options": ["He thinks the woman didn’t tell him everything.", "He is disappointed with the recording.", "He admits that only a small thing happened.", "He has changed the end of the story."], "answer": 2, "cz": "Proč autor píše „It would be a better story if he had gone on talking“?"},
+  {"q": "What had the daughter decided to record?", "options": ["her father", "the sounds of her school", "a film about microphones", "herself reading aloud"], "answer": 0, "cz": "Co se dcera rozhodla nahrát?"}
+]);
+add("b2x-r5-last", "B2 First: exam practice", "Reading Part 5: number 2,311", "Read the text. Choose the right answer for each question.", [
+  "Somebody has to be last. I know this because in April, out of the 2,311 people who finished our city marathon, I was number 2,311. I had a number on my chest and salt on my face, and behind me, moving at the speed of a tired cow, was a small lorry that was collecting the traffic cones.",
+  "I hadn’t planned to be last, and I hadn’t planned not to be. My friend Olga put both our names down in November, in a moment of enthusiasm that lasted, in her case, until January. By then I had already bought the shoes. I am not somebody who gives things up, but I would be lying if I called that strength of character. The shoes had cost a hundred and forty euros.",
+  "For the first twenty kilometres I was part of something. There was music, there were children holding out their hands, and for a while I ran next to a man dressed as a carrot, who told me about his divorce. Then the crowd got thinner. Around kilometre thirty, the volunteers were folding their tables. A woman ran after me with two cups, and I understood that she had been waiting for me, and that she had probably been told to go home an hour before. I have won prizes that meant less to me than that warm water.",
+  "The driver of the lorry was called Ivan. From kilometre thirty-four he drove next to me with his window down. He didn’t tell me that I could do it, which was wise of him. Instead he asked me things: what I did for a living, where I had gone to school, and whether my mother put potatoes in her plum dumplings. It is impossible to think about your knees and about potatoes at the same time. I have since recommended this method to several serious runners, and none of them has thanked me.",
+  "When I came round the last corner, the finish was being taken apart. Two men were carrying the big clock, which was still running, towards a van. They saw me, looked at each other, carried it back and held it up above the line until I was through. Six hours and fifty-one minutes. I used to think that the people at the back of a race were there because they weren’t good enough for the front. Now I think that it is simply a different event, and that hardly anybody knows how well it is organised.",
+], [
+  {"q": "How does the writer talk about the result in the first paragraph?", "options": ["as something that was unfair", "with humour", "as a secret", "with regret"], "answer": 1, "cz": "Jak autor mluví o výsledku v prvním odstavci?"},
+  {"q": "Why didn’t the writer stop training in January?", "options": ["Olga would have been disappointed.", "It was part of the writer’s character.", "The writer wanted to beat somebody.", "The writer had already spent money on it."], "answer": 3, "cz": "Proč autor v lednu nepřestal trénovat?"},
+  {"q": "Why was the water so important to the writer?", "options": ["Somebody had stayed longer just to give it.", "It was the only water on the whole way.", "The writer had asked for it many times.", "It came at the most dangerous moment."], "answer": 0, "cz": "Proč byla voda pro autora tak důležitá?"},
+  {"q": "How did Ivan help the writer?", "options": ["by saying that the finish was near", "by offering a place in the lorry", "by keeping the writer’s mind off the pain", "by sharing his experience of running"], "answer": 2, "cz": "Jak Ivan autorovi pomohl?"},
+  {"q": "What did the two men with the clock do?", "options": ["They stopped the clock for the writer.", "They gave the writer a proper finish.", "They asked the writer to hurry up.", "They had been told to wait for the writer."], "answer": 1, "cz": "Co udělali dva muži s hodinami?"},
+  {"q": "What has the writer changed their mind about?", "options": ["what the back of a race is like", "whether a marathon is healthy", "how important good shoes are", "who should organise the race"], "answer": 0, "cz": "Na co autor změnil názor?"}
+]);
+add("b2x-r6-clock", "B2 First: exam practice", "Reading Part 6: ninety-one steps", "Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.", [
+  "Every Monday at seven in the morning, Ruda climbs the ninety-one steps of our town hall tower. He has been doing it for thirty-four years. (1) ___ It takes him about twelve minutes, and after that the town has enough time for another week.",
+  "He never applied for the job. The man who used to do it, Mr Hora, lived next door, and one winter he broke his leg. (2) ___ The leg got better, but in the meantime Mr Hora had discovered that he liked spending Monday mornings in bed.",
+  "In 1998 the council bought an electric motor for the clock. A motor is cheap, and it is never ill. (3) ___ The mayor had to put the motor in a cupboard, and it is still there, in its box.",
+  "The clock is never exactly right. It loses about a minute a week, and a little more in hot weather. (4) ___ The baker thinks that it is slow, the headmaster thinks that it is fast, and both are sure that their own watch is right.",
+  "In all those years he has missed only two Mondays. The first one was when his son was born. (5) ___ That week the clock stopped at twenty to four, and a surprising number of people missed their bus.",
+  "Ruda is seventy now, and last autumn he started looking for somebody to take over from him. He didn’t expect anybody to be interested. (6) ___ She counts the steps aloud and she has already been late twice. So was he, says Ruda, at the beginning.",
+  "The missing sentences:",
+  "A. However, more than a thousand people signed a letter against it.",
+  "B. The second time he simply forgot, and he still doesn’t like to talk about it.",
+  "C. At the top, he winds up the big clock by hand.",
+  "D. The tower is open to visitors from May to September.",
+  "E. This is why people keep ringing Ruda up to complain.",
+  "F. He asked Ruda to climb the tower for him until he could walk again.",
+  "G. Then a girl from the secondary school knocked on his door.",
+], [
+  {"q": "Which sentence fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 2, "cz": "Která věta patří do mezery (1)?"},
+  {"q": "Which sentence fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 5, "cz": "Která věta patří do mezery (2)?"},
+  {"q": "Which sentence fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 0, "cz": "Která věta patří do mezery (3)?"},
+  {"q": "Which sentence fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 4, "cz": "Která věta patří do mezery (4)?"},
+  {"q": "Which sentence fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 1, "cz": "Která věta patří do mezery (5)?"},
+  {"q": "Which sentence fits gap (6)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 6, "cz": "Která věta patří do mezery (6)?"}
+]);
+add("b2x-r6-table", "B2 First: exam practice", "Reading Part 6: one table, no menu", "Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.", [
+  "In Věra’s restaurant there is one long table, sixteen chairs and no menu. You sit down at seven, next to people you have never met. (1) ___ Nobody knows in the morning what it will be, and on some days that includes Věra.",
+  "She used to run an ordinary restaurant with forty dishes on the menu. Every evening she threw away enough food for another thirty people. (2) ___ The next day she sold her big fridge, because without it she would have to buy only what she could cook that day.",
+  "Her friends told her that it would never work. People want to choose, they said. (3) ___ Guests often tell her that after a day full of decisions they are happy when somebody else makes one.",
+  "There are some rules, of course. If a certain food makes you ill, you have to say so when you book. (4) ___ “I don’t eat mushrooms” is not an illness, Věra says, it is a lack of experience.",
+  "At first, the long table was only a way of saving space. (5) ___ Two people who met there have got married, a choir has been started, and a retired judge plays chess every Thursday with the boy who delivers the vegetables.",
+  "Věra has often been asked to open a second restaurant. Her answer is always the same. (6) ___ Besides, she says, she likes to be in bed by eleven.",
+  "The missing sentences:",
+  "A. Now it is the main reason why people come back.",
+  "B. One night, on the way to the bins, she decided that this had to stop.",
+  "C. The vegetables come from the garden behind the kitchen.",
+  "D. Simply not liking something, on the other hand, doesn’t count.",
+  "E. Half an hour later, everybody gets the same meal.",
+  "F. A bigger business would need a manager, a menu and, sooner or later, a big fridge.",
+  "G. It has turned out that many of them don’t.",
+], [
+  {"q": "Which sentence fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 4, "cz": "Která věta patří do mezery (1)?"},
+  {"q": "Which sentence fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 1, "cz": "Která věta patří do mezery (2)?"},
+  {"q": "Which sentence fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 6, "cz": "Která věta patří do mezery (3)?"},
+  {"q": "Which sentence fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 3, "cz": "Která věta patří do mezery (4)?"},
+  {"q": "Which sentence fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 0, "cz": "Která věta patří do mezery (5)?"},
+  {"q": "Which sentence fits gap (6)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 5, "cz": "Která věta patří do mezery (6)?"}
+]);
+add("b2x-r7-teachers", "B2 First: exam practice", "Reading Part 7: a teacher I remember", "Which person says each thing? Choose A, B, C or D. You can use a letter more than once.", [
+  "A. Barbora. Mr Dvořák taught us physics, and I can’t remember a single thing that he explained. What I do remember is the day when he made a mistake on the board. A boy called Petr corrected him, and we all stopped breathing. Mr Dvořák looked at the board for a long time, handed Petr the chalk and sat down in Petr’s chair for the rest of the lesson. I’m a surgeon now. When a young nurse tells me that I’ve missed something, I think of that chair and say thank you.",
+  "B. Kamil. To be honest, I couldn’t stand her. Mrs Šimková used more red ink on my essays than I had used blue, and once she asked me in front of everybody if I had written one on the bus. I had. I started to work only because I wanted to prove that she was wrong about me. On the last day of school she gave me a folder. In it were copies of everything I had written in four years. I work for a newspaper now, and the folder is still on my desk.",
+  "C. Sylva. Our music teacher was, I think, bored. He put a record on, sat down by the window and marked tests from his other subject. Nobody would ever give him a prize. But it was in that room that I heard a cello for the first time, and I went home and said that I wanted one. My parents found a second-hand one, and for two summers we didn’t go on holiday. So when people thank their teachers, I thank a record, and then my mum and dad.",
+  "D. Igor. She taught me for a week. Our maths teacher was ill, and Miss Lane, who was still a student, came instead. I was fifteen, and I had decided that I was stupid. She gave me a problem and told me that she couldn’t solve it herself. It took me two evenings. Years later I found the same problem in a book for beginners, with the answer on the next page. I teach maths myself now, and I’m sorry to say that I’ve told the same lie many times.",
+], [
+  {"q": "Who was taught by the person for only a short time?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Koho ten člověk učil jen krátce?"},
+  {"q": "Who learned to accept it when others find a mistake?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo se naučil přijmout, když mu někdo najde chybu?"},
+  {"q": "Who was driven by a negative feeling?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Koho hnal dopředu nepříjemný pocit?"},
+  {"q": "Who doesn’t think that the teacher deserves much thanks?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo si nemyslí, že by si učitel zasloužil velký dík?"},
+  {"q": "Who found out much later that the teacher hadn’t told the truth?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo až mnohem později zjistil, že učitel nemluvil pravdu?"},
+  {"q": "Who discovered at the end that the teacher had valued their work?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo na konci zjistil, že si učitel jeho práce vážil?"},
+  {"q": "Whose family gave something up for them?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Čí rodina se kvůli nim něčeho vzdala?"},
+  {"q": "Who saw the teacher and a student change places?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo viděl, jak si učitel a žák vyměnili místo?"},
+  {"q": "Who does the same thing at work as the teacher did?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo dělá v práci totéž co jeho učitel?"},
+  {"q": "Who has forgotten what the lessons were about?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo zapomněl, co se v hodinách učilo?"}
+]);
+add("b2x-r7-nocar", "B2 First: exam practice", "Reading Part 7: life without a car", "Which person says each thing? Choose A, B, C or D. You can use a letter more than once.", [
+  "A. Lukáš. We sold the car a week after I had added up how much it cost us. I’m an accountant, so I should have done it years ago. With the money that we save, we take a taxi whenever we like, and at the end of the year there’s still enough left for a holiday. The only problem was my wife’s mother, who lives in a village with two buses a day. We visit her less often now, but we stay for longer, and she says that she prefers it.",
+  "B. Monika. I’ve never had a driving licence. I failed the test three times, and after the third time the examiner told me, very kindly, to buy a good pair of shoes. I did. I walk to work for fifty minutes, and my best ideas come to me somewhere around the bridge. It isn’t much fun in winter, I admit. But what really annoys me is that people offer me lifts as if I were ill. I’ve started telling them that my doctor won’t allow it.",
+  "C. Patrik. It was supposed to be an experiment for my blog: thirty days without a car and one photo a day. By day ten I had nothing left to photograph, and today nobody reads the blog, including me. But my son and I had got used to going to his nursery school by tram. In the car he only saw the back of my head. On the tram he sits on my knee and asks me why some people have a moustache. I gave the car to my sister.",
+  "D. Hedvika. I gave up the car when we moved to the centre, and a year and a half later I bought another one. With one child it was easy. With twins, a pushchair and a station lift that was always out of order, I was in tears twice a week. I still believe that cities should be built for people and not for cars, and I go to public meetings to say so. I just don’t mention how I got there.",
+], [
+  {"q": "Who has a car again?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo má zase auto?"},
+  {"q": "Who made the decision after doing some calculations?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo se rozhodl podle toho, co si spočítal?"},
+  {"q": "Who doesn’t like the way other people react?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Komu vadí, jak reagují ostatní?"},
+  {"q": "Who started for a reason that is no longer important?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo začal z důvodu, na kterém už nezáleží?"},
+  {"q": "Who doesn’t live exactly the way they tell others to live?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo nežije úplně podle toho, co říká ostatním?"},
+  {"q": "Who spends more time with a relative on each visit?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo při každé návštěvě zůstane u příbuzné déle?"},
+  {"q": "Who now talks more with their child?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo si teď víc povídá se svým dítětem?"},
+  {"q": "Who finds that the journey helps them think?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Komu cesta pomáhá přemýšlet?"},
+  {"q": "Who followed a piece of advice?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo se řídil něčí radou?"},
+  {"q": "Who was very unhappy because something often didn’t work?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo byl nešťastný, protože něco často nefungovalo?"}
+]);
 Object.assign(window.EXERCISES = window.EXERCISES || {}, ADD);
 })();

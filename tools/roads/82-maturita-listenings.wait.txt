@@ -1,0 +1,225 @@
+# mat-l1-family | B1 | Maturita: exam practice | Maturita Part 1: family matters | Maturita, část 1: rodinné starosti | Choose the right picture.
+before: You will hear four short recordings. Choose one picture for each.
+Girl/f1: One. What are we giving Grandpa for his birthday?
+Dad/m1: Last year we gave him a scarf, and he put it on the dog.
+Girl/f1: How about a new phone?
+Dad/m1: He’s only just learned how to use the old one.
+Girl/f1: He’d like a ladder, for the apples.
+Dad/m1: He’s eighty-two! Grandma would never speak to us again.
+Girl/f1: And what about a clock? The one in their kitchen stopped at Christmas.
+Dad/m1: That’s it! And this time the dog can’t wear it.
+Boy/m1: Two. Hi, Mum, it’s me. Please don’t be angry. I was playing football in the living room. I know, I know. The ball hit the window, but the window’s fine.
+Boy/m1: Then it just missed the mirror. So I was really happy, and I sat down on Dad’s chair. The problem is that his glasses were on it. Has he got another pair? He can’t find the old ones, and I can’t tell him why.
+Man/m1: Three. Do you want a lift to work tomorrow? I’ve got my car back from the garage.
+Woman/f1: Thanks, but I’ve just bought a monthly ticket for the tram.
+Man/m1: Haven’t you heard? There won’t be any trams tomorrow. The drivers are on strike.
+Woman/f1: And the buses will be full. Never mind, I’ll get my bike out. It isn’t far, and it’s going to be warm.
+Man/m1: As you like. But my car’s got a radio.
+Man/m1: Four. Hi! Are you at the top yet? What’s the view like?
+Woman/f1: What view? In this fog I can’t even see my shoes.
+Man/m1: Oh no. And yesterday it was so sunny.
+Woman/f1: Yesterday I was in the office. And they say it’ll rain in the afternoon.
+Man/m1: Well, at least it isn’t snowing.
+Woman/f1: Don’t say that. It’s only eleven o’clock.
+? 1. What are they going to give Grandpa? | pic:1f570 a clock | pic:1f9e3 a scarf | pic:1f4f1 a phone | pic:1fa9c a ladder | Co dají dědečkovi? | The father says “That’s it!” only when he hears about the clock. | Teprve na hodiny táta řekne „to je ono“.
+? 2. What did the boy break? | pic:1f453 glasses | pic:1fa9f a window | pic:1fa9e a mirror | pic:1fa91 a chair | Co kluk rozbil? | He sat down on the chair, and “his glasses were on it”. | Sedl si na židli, na které ležely tátovy brýle.
+? 3. How is the woman going to get to work tomorrow? | pic:1f6b2 by bike | pic:1f68b by tram | pic:1f697 by car | pic:1f68c by bus | Jak se žena zítra dostane do práce? | “I’ll get my bike out”. The trams won’t go and she doesn’t want the lift. | Na kole. Tramvaje nepojedou a odvoz nechce.
+? 4. What is the weather like where the woman is now? | pic:1f32b foggy | pic:2600 sunny | pic:1f327 rainy | pic:2744 snowy | Jaké je teď počasí tam, kde je žena? | “In this fog I can’t even see my shoes”. The sun was yesterday and the rain comes in the afternoon. | Je mlha. Slunečno bylo včera, pršet má až odpoledne.
+w give somebody a lift | take somebody in your car | Do you want a lift to work? | svézt někoho
+w on strike | not working, because you want more money or something better | The drivers are on strike. | ve stávce
+w view | what you can see from a place | What’s the view like? | výhled
+ask: What is the best present you have ever given?
+
+# mat-l1-saturday | B1 | Maturita: exam practice | Maturita Part 1: a busy Saturday | Maturita, část 1: sobota plná věcí | Choose the right picture.
+before: You will hear four short recordings. Choose one picture for each.
+Woman/f1: One. That was quick. Did you get everything?
+Man/m1: Nearly. There was no bread left, and I’d have waited an hour for the cheese.
+Woman/f1: And the milk?
+Man/m1: You said that we had two bottles.
+Woman/f1: We did, this morning. So what’s in that big bag?
+Man/m1: Eggs. They were half price, so I took fifty.
+Woman/f1: Two. Hi, Ben, it’s Sue. I’ve got our tickets. I know we said in front of the cinema, but there’ll be hundreds of people, because one of the actors is coming.
+Woman/f1: The café next door isn’t open at the weekend. So wait for me at the station, under the big clock. My train gets in at ten to seven. And please, don’t bring your own popcorn again.
+Man/m1: Three. So, Lucy, are you going to the seaside with your parents this summer?
+Girl/f1: They’re going. I’m staying here.
+Man/m1: Oh, you’ll be selling ice cream again.
+Girl/f1: Never again! I ate so much of it last year. No, there’s a farm near my grandma’s, and I’m going to look after their horses. They can’t pay me, but I can ride every evening.
+Man/m1: Four. Good morning, and welcome to the Toy Museum. You can take photos in all the rooms, so keep your cameras ready. Small bags are no problem, and you can take your umbrella in too, if it’s dry.
+Man/m1: But please finish your food out here. Last week somebody left half a hot dog in the arms of a teddy bear, and that bear is a hundred and ten years old.
+? 1. What did the man buy? | pic:1f95a eggs | pic:1f35e bread | pic:1f9c0 cheese | pic:1f95b milk | Co muž koupil? | The big bag is full of eggs: “They were half price, so I took fifty”. | Vajíčka. Byla za půlku, tak jich vzal padesát.
+? 2. Where are Sue and Ben going to meet? | pic:1f689 at a station | pic:1f3ac at a cinema | pic:2615 in a café | pic:26ea at a church | Kde se Sue a Ben sejdou? | The cinema was the old plan. Now it is “at the station, under the big clock”. | U kina byl starý plán, teď se sejdou na nádraží.
+? 3. What is Lucy going to do in the summer? | pic:1f40e look after horses | pic:1f3d6 go to the seaside | pic:1f366 sell ice cream | pic:1f3d5 go camping | Co bude Lucy v létě dělat? | “I’m going to look after their horses”. She sold ice cream last year. | Bude se starat o koně. Zmrzlinu prodávala loni.
+? 4. What can’t people take into the museum? | pic:1f32d food | pic:1f4f7 a camera | pic:2602 an umbrella | pic:1f45c a small bag | Co si lidé nesmí vzít do muzea? | “Please finish your food out here”. | Jídlo musí dojíst venku.
+w half price | for 50 % of the normal price | They were half price. | za poloviční cenu
+w look after | take care of somebody or something | I’m going to look after their horses. | starat se o
+w teddy bear | a soft toy that looks like a bear | He left it in the arms of a teddy bear. | plyšový medvídek
+ask: What do you usually buy when something is half price?
+
+# mat-l2-voice | B1 | Maturita: exam practice | Maturita Part 2: the voice on the train | Maturita, část 2: hlas z vlaku | Are the sentences true or false?
+before: You will hear a journalist talking to Peter Hale. Decide if each sentence is true or false.
+Journalist/f1: Peter, nobody knows your face, but thousands of people hear your voice every day. You’re the man who says “The next stop is” on our trains. How did you get the job?
+Peter/m1: By accident. I was a waiter in a restaurant next to a recording studio. One day their actor was ill. The director was having lunch, and he heard me reading the menu to an old lady. He asked me if I was free in the afternoon.
+Journalist/f1: Had you worked with your voice before?
+Peter/m1: Never. At school they only told me to be quiet.
+Journalist/f1: How long did the recording take?
+Peter/m1: They said one afternoon, but we needed nine days. There are over four hundred stations, and I had to say each of them three times: once in a happy voice, once in a normal one and once in a serious one.
+Journalist/f1: And which one do we hear?
+Peter/m1: The normal one. When they tried the happy one, people thought that something was wrong.
+Journalist/f1: Were the long names difficult?
+Peter/m1: No, I learned those quickly. The worst one was a tiny village with only four letters. My wife was born there. I’d been saying it wrong for twenty years, and nobody in her family had told me.
+Journalist/f1: Do people recognise you?
+Peter/m1: Sometimes. Once I said something in a lift, and the man next to me picked up his bags and got ready to get off.
+Journalist/f1: Do you go by train yourself?
+Peter/m1: Every day, to the restaurant. I still work there, I like it. But on the train I put my headphones on. Would you want to listen to yourself at seven in the morning?
+Journalist/f1: Last year they tried a computer voice. What happened?
+Peter/m1: People wrote letters, and after a month I was back. I was very proud, until my mother told me that she’d written eleven of them.
+? 1. Peter was working in a restaurant when somebody offered him the recording. | True | False | Když Petrovi někdo nahrávání nabídl, pracoval v restauraci. | “I was a waiter in a restaurant next to a recording studio”. | Byl číšník v restauraci vedle studia.
+? 2. Peter already had some experience with this kind of work. | False | True | Peter už měl s takovou prací zkušenosti. | “Had you worked with your voice before?” “Never”. | Nikdy předtím hlasem nepracoval.
+? 3. The recording took longer than they had expected. | True | False | Nahrávání trvalo déle, než čekali. | “They said one afternoon, but we needed nine days”. | Mělo to být jedno odpoledne, bylo to devět dní.
+? 4. On the trains we can hear Peter’s happy voice. | False | True | Ve vlacích slyšíme Petrův veselý hlas. | They use “the normal one”. With the happy one, people thought something was wrong. | Používají normální. U veselého si lidé mysleli, že se něco děje.
+? 5. The longest names were the hardest ones for Peter. | False | True | Nejdelší názvy byly pro Petra nejtěžší. | “The worst one was a tiny village with only four letters”. | Nejhorší byla vesnička o čtyřech písmenech.
+? 6. Peter doesn’t want to hear his own voice on the train. | True | False | Peter nechce ve vlaku slyšet vlastní hlas. | “On the train I put my headphones on”. | Ve vlaku si nasadí sluchátka.
+? 7. Peter has left his job in the restaurant. | False | True | Peter už v restauraci skončil. | “I still work there, I like it”. | Pořád tam pracuje a má to rád.
+? 8. Peter’s mother wanted him to be the voice on the train again. | True | False | Petrova matka chtěla, aby byl zase hlasem ve vlaku. | She had written eleven of the letters. | Sama napsala jedenáct z těch dopisů.
+w by accident | without planning it | I got the job by accident. | náhodou
+w recognise | know who somebody is, because you have seen or heard them before | Do people recognise you? | poznat
+w proud | pleased with something good that you have done | I was very proud. | hrdý
+ask: Would you like to hear your own voice every day?
+
+# mat-l2-phones | B1 | Maturita: exam practice | Maturita Part 2: a week without a phone | Maturita, část 2: týden bez mobilu | Are the sentences true or false?
+before: You will hear a conversation between Tom and Ella. Decide if each sentence is true or false.
+Tom/m1: Ella! I’ve sent you about ten messages this week. Are you angry with me?
+Ella/f1: Of course not! I haven’t had my phone since Monday. Our class is doing a week without phones.
+Tom/m1: That sounds like something a teacher would think of.
+Ella/f1: No, it was our idea. Our teacher only said that we’d never manage it. So we put our phones in a box, and the box is in the head teacher’s office.
+Tom/m1: And everybody did it?
+Ella/f1: Twenty-four of us. Two people didn’t want to, and that was fine.
+Tom/m1: The evenings must be terrible.
+Ella/f1: That’s what I thought. But the evenings are all right, I read or I go out. It’s the mornings! My phone’s my alarm clock, so on Tuesday I missed the whole first lesson.
+Tom/m1: And what do you do on the bus?
+Ella/f1: I talk to people. I’ve been going to school with the same driver for three years, and now I know that he used to play football for the national team.
+Tom/m1: You’re joking! What do your parents say?
+Ella/f1: Mum was against it at first, because she couldn’t call me. Now she wants the whole family to try it. Dad’s hiding his phone from her.
+Tom/m1: How do you find your way without a map?
+Ella/f1: You ask. I was looking for Lucy’s new flat, and I stopped a man with a dog. He didn’t know the street either, but he walked around with me until we found it. He was really nice.
+Tom/m1: So when do you get your phones back?
+Ella/f1: Tomorrow at twelve. Some people are going to wait outside the office from eleven. But I’m leaving mine there until Monday. I’d like to have one more quiet weekend.
+Tom/m1: And my ten messages?
+Ella/f1: Was there anything important?
+Tom/m1: Well, nine of them were photos of my cat.
+? 1. Ella didn’t answer because she was angry with Tom. | False | True | Ella neodpovídala, protože se na Toma zlobila. | “I haven’t had my phone since Monday”. | Od pondělí neměla mobil.
+? 2. The students thought of the week without phones themselves. | True | False | Týden bez mobilů vymysleli sami studenti. | “No, it was our idea”. | Byl to jejich nápad.
+? 3. Everybody in the class gave up their phone. | False | True | Mobilu se vzdali všichni ze třídy. | “Two people didn’t want to”. | Dva nechtěli.
+? 4. The evenings are harder for Ella than the mornings. | False | True | Večery jsou pro Ellu těžší než rána. | The evenings are all right: “It’s the mornings!” | Večery jsou v pohodě, horší jsou rána.
+? 5. Ella has learned something new about the bus driver. | True | False | Ella se dozvěděla něco nového o řidiči autobusu. | “He used to play football for the national team”. | Dřív hrál fotbal za národní tým.
+? 6. Ella’s mother has changed her mind about the idea. | True | False | Ellina maminka změnila na ten nápad názor. | She “was against it at first”. Now she wants the family to try it. | Nejdřív byla proti, teď to chce zkusit s celou rodinou.
+? 7. Ella found Lucy’s flat with the help of a stranger. | True | False | Lucyin byt našla Ella s pomocí cizího člověka. | A man with a dog “walked around with me until we found it”. | Muž se psem s ní chodil, dokud byt nenašli.
+? 8. Ella is going to take her phone back tomorrow. | False | True | Ella si mobil vezme zítra zpátky. | “I’m leaving mine there until Monday”. | Nechá ho tam do pondělí.
+w manage | do something difficult | She said that we’d never manage it. | zvládnout
+w be against something | not agree with something | Mum was against it at first. | být proti něčemu
+w change your mind | have a different opinion than before | She has changed her mind. | změnit názor
+ask: How long could you live without your phone?
+
+# mat-l3-river | B1 | Maturita: exam practice | Maturita Part 3: a trip on the river | Maturita, část 3: výlet po řece | Answer with three words at most.
+before: You will hear a captain talking to his passengers. Write three words at most. You can write numbers as figures (7, not seven).
+Captain/m1: Good afternoon, ladies and gentlemen, and welcome on board the Silver Duck. My name’s George, and I’m your captain.
+Captain/m1: Our trip usually takes two hours. But there’s not enough water in the river this week, so we can’t go as far as the old mill. Today we’ll be back in ninety minutes.
+Captain/m1: The Silver Duck is almost a hundred years old. She wasn’t built for people. For a long time she carried coal, so if you find something black on your trousers, now you know why.
+Captain/m1: The best seats are outside, but please hold on to your hats. People lose about twenty of them every year, and the swans never give them back.
+Captain/m1: In a few minutes you’ll see an island on your left. During the war there was a hospital on it, and later a summer camp. Today nobody lives there, only forty goats. They can swim, by the way.
+Captain/m1: We’ll stop in the village of Fernley for a quarter of an hour. Everybody goes there for the ginger biscuits, and you should too. But don’t be late. Last Saturday we had a wedding on board, and we left without the groom.
+Captain/m1: If you get cold, there are blankets under your seats. The umbrellas are in the box by the stairs, but there are only six, so be quick.
+Captain/m1: And if you leave something on the boat, write to my wife, who works in our office. She’s kept her own surname, Whelan. That’s W, H, E, L, A, N, at silver duck dot com.
+= 1. How long will the trip take today? | 90 minutes; ninety minutes; 90; 90 min; 90 mins; ninety; 1.5 hours | Jak dlouho bude výlet trvat dnes? | “Today we’ll be back in ninety minutes”. Two hours is the usual time. | Devadesát minut. Dvě hodiny trvá obvykle.
+= 2. What did the boat carry in the past? | coal; it carried coal | Co loď dřív vozila? | “For a long time she carried coal”. | Uhlí.
+= 3. What do about twenty people lose every year? | hats; a hat; hat; their hats; their hat | Co každý rok ztratí asi dvacet lidí? | “Hold on to your hats. People lose about twenty of them every year”. | Klobouky nebo čepice.
+= 4. What was on the island during the war? | a hospital; hospital | Co bylo na ostrově za války? | “During the war there was a hospital on it”. The summer camp came later. | Nemocnice. Letní tábor až později.
+= 5. Which animals live on the island now? | goats; goat; forty goats; 40 goats | Která zvířata teď žijí na ostrově? | “Today nobody lives there, only forty goats”. | Kozy.
+= 6. What should the passengers buy in the village? | ginger biscuits; biscuits; the ginger biscuits; some ginger biscuits; biscuit; ginger biscuit | Co by si cestující měli ve vesnici koupit? | “Everybody goes there for the ginger biscuits”. | Zázvorové sušenky.
+= 7. What is there under the seats? | blankets; blanket; a blanket | Co je pod sedadly? | “There are blankets under your seats”. The umbrellas are in the box. | Deky. Deštníky jsou v krabici.
+= 8. What is the e-mail address? ___@silverduck.com | whelan; whelan@silverduck.com | Jaká je e-mailová adresa? | “W, H, E, L, A, N”. | W, H, E, L, A, N.
+w on board | on a ship, a train or a plane | Welcome on board. | na palubě
+w coal | a hard black stone that you can burn | She carried coal. | uhlí
+w groom | the man who is getting married | We left without the groom. | ženich
+ask: Have you ever been on a boat trip?
+
+# mat-l3-inventors | B1 | Maturita: exam practice | Maturita Part 3: young inventors | Maturita, část 3: mladí vynálezci | Answer with three words at most.
+before: You will hear a radio programme about a competition. Write three words at most. You can write numbers as figures (7, not seven).
+Presenter/f1: Have you ever looked at something and thought, why hasn’t anybody invented this yet? Then listen carefully. The competition Bright Ideas is looking for young inventors again.
+Presenter/f1: You can enter if you’re between fourteen and nineteen. You don’t have to study at a technical school, and last year most of you didn’t.
+Presenter/f1: Bright Ideas started in two thousand and eleven in a garage. There were five children and one judge, and the judge was their grandfather. Last year over six hundred people took part.
+Presenter/f1: You can work alone or with friends, but there can’t be more than three people in one team.
+Presenter/f1: Last year’s winner was Nela, who was sixteen. She’d lost so many umbrellas that she invented one which calls you when you leave it behind. It’s very loud. People on the bus hate it, but the judges loved it.
+Presenter/f1: So what do you have to send us? Please, not your invention. There’s been a wooden boat in our office since April. Just make a video, and make it short. Two minutes are enough.
+Presenter/f1: We need it by the fifteenth of March, and you’ll hear from us at the beginning of May.
+Presenter/f1: The first prize isn’t money this time. The winner’s going to spend a week at a university in Sweden and work with real engineers. Whoever comes second will get a new laptop.
+Presenter/f1: Any questions? Write to my colleague Adam Brix. That’s B, R, I, X, at bright ideas dot com. He answers everybody, but not before ten o’clock.
+= 1. How old must you be at least? | 14; fourteen; 14 years; fourteen years; 14 years old; fourteen years old | Kolik vám musí být nejméně? | “You can enter if you’re between fourteen and nineteen”. | Čtrnáct.
+= 2. Where did the competition start? | in a garage; a garage; garage; in garage; in the garage; the garage | Kde soutěž začala? | It started “in two thousand and eleven in a garage”. | V garáži.
+= 3. How many people can there be in one team at most? | 3; three; three people; 3 people | Kolik lidí může být nejvýš v jednom týmu? | “There can’t be more than three people in one team”. | Tři.
+= 4. What did Nela invent? An ___ that calls you. | umbrella; an umbrella; loud umbrella | Co Nela vynalezla? | “She’d lost so many umbrellas that she invented one which calls you”. | Deštník, který na vás zavolá.
+= 5. What do you have to send? | a video; video; short video; a short video; the video | Co musíte poslat? | “Just make a video”. They don’t want the invention. | Video. Vynález samotný nechtějí.
+= 6. By which date do you have to send it? | 15 March; March 15; 15th March; March 15th; 15th of March; the 15th March; the fifteenth March; fifteenth of March; fifteenth March; 15 of March; 15. 3.; 15.3.; 15/3; 15 Mar | Do kterého data to musíte poslat? | “We need it by the fifteenth of March”. In May you will get the answer. | Do 15. března. V květnu se ozvou oni.
+= 7. Which country will the winner go to? | Sweden; to Sweden | Do které země vítěz pojede? | The winner will spend “a week at a university in Sweden”. | Do Švédska.
+= 8. What is the e-mail address? ___@brightideas.com | brix; brix@brightideas.com | Jaká je e-mailová adresa? | “B, R, I, X”. | B, R, I, X.
+w invent | make something that nobody has made before | She invented an umbrella. | vynalézt
+w judge | a person who decides who wins | The judges loved it. | porotce
+w leave behind | forget to take something with you | It calls you when you leave it behind. | zapomenout (někde)
+ask: What would you like to invent?
+
+# mat-l4-stories | B1 | Maturita: exam practice | Maturita Part 4: four small surprises | Maturita, část 4: čtyři malá překvapení | Choose A, B, C or D.
+before: You will hear four short recordings. Choose one answer for each.
+Receptionist/f1: One. Hello, Mr Novak, this is the Greenhill Hotel. You stayed with us last weekend, and I hope you had a good journey home. You asked us about your phone charger. I’m sorry, but we’ve looked everywhere and it isn’t here.
+Receptionist/f1: But we’ve found something else under the bed. It’s a small grey rabbit with one ear, and I think that one of your children is missing it very much. Send me your address and we’ll post it today. Don’t worry, it slept at reception last night, with a blanket.
+Man/m1: Two. So how’s the new job?
+Woman/f1: The office is lovely, and on my first day they made me a cake.
+Man/m1: But you’ll be earning less, won’t you?
+Woman/f1: A bit, but I knew that, and I don’t mind.
+Man/m1: So why don’t you look happy?
+Woman/f1: I’ve got nothing to do! I finish everything by ten o’clock, and then I look out of the window until five. I know all the pigeons by name.
+Reporter/m1: Three. And now a story from the seaside town of Harwick. Every morning a packet of crisps disappeared from Mr Lowe’s shop. First he thought of the boys from the school next door. Then he asked his cleaner, who didn’t speak to him for two days.
+Reporter/m1: In the end he bought a camera. On Tuesday the door opened, and a large white bird walked in, took a packet of cheese crisps and walked out again. Mr Lowe isn’t angry. He says that he’s never had so many customers. They all want to see the thief.
+Mum/f1: Four. Jack, have you finished packing?
+Jack/m1: Nearly. Can I have your big suitcase?
+Mum/f1: You’re going to Grandma’s for two days! Is yours broken?
+Jack/m1: No, but it’s too small. I need space for the way back. She’s giving me her old typewriter.
+Mum/f1: That thing hasn’t worked for thirty years.
+Jack/m1: I know. That’s why I want it. I’m going to repair it.
+? 1. Why is the woman calling Mr Novak? | The hotel has found a toy. | The hotel has found his charger. | He forgot to pay for his room. | She wants him to come again. | Proč žena panu Novákovi volá? | They haven’t got the charger, but “we’ve found something else under the bed”: a toy rabbit. | Nabíječku nenašli, ale pod postelí byl plyšový králík.
+? 2. What is wrong with the woman’s new job? | There isn’t enough work. | She doesn’t earn enough. | Her colleagues are unfriendly. | The office isn’t nice. | Co je na nové práci špatně? | “I’ve got nothing to do!” She doesn’t mind the money. | Nemá co dělat. Nižší plat jí nevadí.
+? 3. Who was stealing the crisps? | a bird | a cleaner | some schoolboys | a customer | Kdo kradl brambůrky? | The camera showed that “a large white bird walked in”. | Kamera ukázala velkého bílého ptáka.
+? 4. Why does Jack want the big suitcase? | He’s going to bring something back. | He’s going away for a long time. | His suitcase is broken. | He’s got a lot of clothes. | Proč chce Jack velký kufr? | “I need space for the way back”: he is getting a typewriter. | Potřebuje místo na cestu zpátky, dostane psací stroj.
+w charger | the thing that you use to charge your phone | You asked us about your charger. | nabíječka
+w I don’t mind | it is not a problem for me | I knew that, and I don’t mind. | nevadí mi to
+w disappear | go away, so that nobody can see it | A packet of crisps disappeared. | zmizet
+ask: Have you ever left something in a hotel?
+
+# mat-l4-reasons | B1 | Maturita: exam practice | Maturita Part 4: what is the real reason? | Maturita, část 4: jaký je skutečný důvod? | Choose A, B, C or D.
+before: You will hear four short recordings. Choose one answer for each.
+Announcer/m1: One. Dear visitors, this is a message for everybody in the big pool. Please don’t worry. The water’s fine, and nobody’s hurt. But there’s a storm on its way, and it’ll be here in about ten minutes.
+Announcer/m1: So please get out of the water now and wait inside. The café’s open, and so is the small pool under the roof. We’ll tell you when you can go back in. And would the owner of the pink crocodile please take it inside too?
+Woman/f1: Two. Shall I book a table at the Italian place for Saturday?
+Man/m1: The food’s great, but last time it was so loud that we had to write to each other.
+Woman/f1: Then the new Indian restaurant.
+Man/m1: It’s twice as expensive. I could cook something here at home.
+Woman/f1: You made soup last week, and the neighbours called the fire brigade.
+Man/m1: All right. My brother’s invited us for Saturday, and he’s a good cook.
+Woman/f1: Why didn’t you say that first? Tell him we’re coming.
+Runner/f1: Three. I’ve run four marathons, and people always ask me how I started. They think that I wanted to lose weight, or that my doctor sent me. The truth is that I can’t get up in the morning.
+Runner/f1: The station’s two kilometres from my house, and I was always late. So I ran to the train every day, with a heavy bag and in the wrong shoes. After a year I noticed that I wasn’t even tired. My boss noticed something too. I was on time.
+Assistant/f1: Four. Good afternoon. Can I help you?
+Customer/m1: I hope so. I bought this lamp here last week.
+Assistant/f1: Doesn’t it work?
+Customer/m1: It works perfectly.
+Assistant/f1: Then it’s the colour. We’ve got it in green as well.
+Customer/m1: No, the blue one’s beautiful. The problem is that my daughter thinks so too. It’s in her room now, and she won’t give it back.
+Assistant/f1: So what can I do for you?
+Customer/m1: Sell me one more, please. And have you got a lock for my door?
+? 1. Why must people leave the big pool? | Bad weather is coming. | Somebody is hurt. | The water isn’t clean. | It is closing for the day. | Proč musí lidé z velkého bazénu? | “There’s a storm on its way”. They can go back in later. | Blíží se bouřka. Později se můžou vrátit.
+? 2. Where are they going to eat on Saturday? | at his brother’s | at the Italian restaurant | at the Indian restaurant | at home | Kde budou v sobotu jíst? | “My brother’s invited us”, and the woman says “Tell him we’re coming”. | U jeho bratra, pozval je a žena souhlasí.
+? 3. Why did the woman start running? | She didn’t want to miss her train. | She wanted to lose weight. | Her doctor told her to do it. | Her boss ran too. | Proč žena začala běhat? | “So I ran to the train every day”. The other reasons are only what people think. | Běhala na vlak. Ostatní důvody si jen myslí lidé.
+? 4. What does the customer want? | another lamp | his money back | a lamp in a different colour | somebody to repair the lamp | Co zákazník chce? | “Sell me one more, please”. | Chce koupit ještě jednu lampu.
+w on its way | coming now | There’s a storm on its way. | na cestě, blíží se
+w lose weight | become thinner | They think that I wanted to lose weight. | zhubnout
+w notice | see or feel that something is happening | I noticed that I wasn’t tired. | všimnout si
+ask: Do you have to run for your bus or train sometimes?
