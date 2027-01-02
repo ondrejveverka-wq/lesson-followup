@@ -76,7 +76,7 @@ r: *Enough* comes after an adjective and before a noun: old *enough*, *enough* m
 r: *Too* means more than is good: it is *too* hot to eat. It does not mean “very”. | Too znamená příliš, víc, než je dobře. Neznamená velmi.
 x: It was *such a boring film that* we left. | Byl to tak nudný film, že jsme odešli.
 x: She isn’t *old enough to* drive. | Není dost stará na to, aby řídila.
-learn: so-such-b2-quiz so-such-mix-circle
+learn: tell-too-enough-quiz so-such-b2-quiz so-such-mix-circle
 use: Rewrite the sentence | Přepiš větu | too-enough-write
 long: 1
 mark: 12
@@ -132,7 +132,7 @@ r: A wish about *the past* takes had + the third form: I wish I *had listened*. 
 r: *Would* is for something that annoys you and somebody could change: I wish you *would stop*. | Would použij, když tě něco štve a někdo by to mohl změnit.
 x: I wish I *knew* the answer. | Kéž bych znal odpověď.
 x: If only we *had left* earlier! | Kéž bychom byli odešli dřív!
-learn: wish-past-gap wish-would-quiz
+learn: tell-wishes-quiz wish-past-gap wish-would-quiz
 use: Rewrite the sentence | Přepiš větu | wish-rewrite-write
 
 - I’d rather stay, I’d rather you stayed | Radši zůstanu, radši bych, abys zůstal
@@ -143,7 +143,7 @@ r: When somebody else should do it, use the past: I’*d rather you stayed*. It 
 r: *Prefer* + -ing + *to* + -ing: I *prefer walking to driving*. | Prefer + -ing + to + -ing: radši chodím, než jezdím autem.
 x: I’d rather *not* go out tonight. | Dnes večer bych radši nikam nešel.
 x: She’d rather we *didn’t tell* anybody. | Byla by radši, kdybychom to nikomu neříkali.
-learn: would-rather-b2-quiz wr-form-gap
+learn: tell-would-rather-quiz would-rather-b2-quiz wr-form-gap
 use: Rewrite the sentence | Přepiš větu | wr-fix-write
 long: 1
 mark: 12
@@ -227,7 +227,7 @@ r: *Be used to doing* = it is normal for you: I’*m used to getting up* early. 
 r: *Get used to doing* = it is becoming normal: you’ll *get used to* it. | Get used to doing = zvykáš si.
 x: I*’m not used to driving* on the left. | Nejsem zvyklý jezdit vlevo.
 x: Did you *use to play* the piano? | Hrával jsi dřív na klavír?
-learn: b2-used-to-get-used-to beused-form-gap
+learn: tell-used-to-quiz b2-used-to-get-used-to beused-form-gap
 use: Rewrite the sentence | Přepiš větu | used-fix-write
 long: 1
 mark: 12
@@ -293,7 +293,7 @@ r: Or something always true in the if-part, the past in the result: If I *spoke*
 r: There is *no would* in the if-part. | V části s if není would.
 x: If we *hadn’t missed* the flight, we *would be* at the beach now. | Kdybychom nezmeškali let, byli bychom teď na pláži.
 x: If he *weren’t* so shy, he *would have asked* her. | Kdyby nebyl tak stydlivý, byl by se jí zeptal.
-learn: mixedcond-then-now-circle mixedcond-fact-gap
+learn: tell-mixed-if-quiz mixedcond-then-now-circle mixedcond-fact-gap
 use: Change the word | Změň slovo | b2w-change-4
 
 - The second part where you gain most | Druhá část, kde získáš nejvíc
@@ -312,7 +312,7 @@ r: It isn’t for everything that happened long ago. With one action use the pas
 r: *Had been doing* shows how long something had been going on: she *had been waiting* for an hour. | Had been doing ukazuje, jak dlouho něco do té doby trvalo.
 x: I couldn’t pay, because I *had left* my wallet at home. | Nemohl jsem zaplatit, protože jsem nechal peněženku doma.
 x: It was the best film I *had ever seen*. | Byl to nejlepší film, jaký jsem do té doby viděl.
-learn: pperf-mistakes-circle pc-form-gap
+learn: tell-past-perfect-quiz pperf-mistakes-circle pc-form-gap
 use: Rewrite the sentence | Přepiš větu | pperf-join-write
 long: 1
 mark: 12
@@ -333,7 +333,7 @@ r: About the past add *have* + the third form: It *must have rained*. She *can�
 r: The opposite of *must be* is *can’t be*, not mustn’t be. | Opak must be je can’t be, ne mustn’t be.
 x: You *must be* exhausted. | Musíš být vyčerpaný.
 x: I *might have left* it in the taxi. | Možná jsem ho nechal v taxíku.
-learn: mc-past-circle maybe-reply-gap
+learn: tell-must-be-quiz mc-past-circle maybe-reply-gap
 use: Rewrite the sentence | Přepiš větu | b2w-rewrite-4
 
 - One more part to gain points | Ještě jedna část, kde získáš body
@@ -369,7 +369,7 @@ r: *Get* works the same way and is more informal: I must *get my watch fixed*. |
 r: It is also for bad luck: She *had her bike stolen*. | Používá se i pro smůlu: ukradli jí kolo.
 x: We are *having the kitchen painted*. | Malují nám kuchyň.
 x: Where do you *have your hair cut*? | Kam chodíš ke kadeřníkovi?
-learn: causative-b2-gap cause-bad-luck-circle
+learn: tell-have-done-quiz causative-b2-gap cause-bad-luck-circle
 use: Change the word | Změň slovo | b2w-change-5
 
 - The second part where you gain most | Druhá část, kde získáš nejvíc
@@ -467,7 +467,7 @@ r: *Unless* = if … not: we’ll be late *unless we leave* now. Don’t add ano
 r: *As long as* and *provided that* = only if: you can borrow it *as long as* you give it back. | As long as, provided that = jen pod podmínkou, že.
 x: I won’t go *unless you come* with me. | Nepůjdu, pokud nepůjdeš se mnou.
 x: Write it down *in case you forget*. | Zapiš si to, kdybys to zapomněl.
-learn: if-alternatives-quiz un-case-circle
+learn: tell-unless-quiz if-alternatives-quiz un-case-circle
 use: Rewrite the sentence | Přepiš větu | un-fix-write
 
 - Part 7: who says what? | Část 7: kdo co říká?
@@ -629,7 +629,7 @@ r: For *three or more*: *all*, *any*, *none*: *None of* the five students passed
 r: *Neither* and *none* are already negative, so the verb is positive: *Neither of them came*. | Neither a none už jsou záporné, sloveso je proto kladné.
 x: *Neither of* my parents speaks English. | Ani jeden z mých rodičů nemluví anglicky.
 x: You can take *either* bus. | Můžeš jet kterýmkoli z těch dvou autobusů.
-learn: quantifiers-b2-quiz both-pick-quiz
+learn: tell-both-neither-quiz quantifiers-b2-quiz both-pick-quiz
 use: Rewrite the sentence | Přepiš větu | both-fix-write
 
 - Part 6: missing sentences | Část 6: chybějící věty

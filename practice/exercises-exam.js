@@ -835,5 +835,94 @@ add("b2x-r6-dog", "B2 First: exam practice", "Reading Part 6: reading to Berta",
   {"q": "Which sentence fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 2, "cz": "Která věta patří do mezery (5)?"},
   {"q": "Which sentence fits gap (6)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 4, "cz": "Která věta patří do mezery (6)?"}
 ]);
+add("b1x-r2-podcasts", "B1 Preliminary: exam practice", "Reading Part 2: which podcast?", "Choose the best podcast for each person. Three podcasts are not needed.", [
+  "A. Two Cups. Two friends laugh about their week over a cup of tea. A new part every morning, fifteen minutes long.",
+  "B. Long Table. Six comedians tell jokes and stories at dinner. Two hours of fun every Friday.",
+  "C. Cheap Feet. Where to sleep for ten euros and eat for three. Every part visits a different country.",
+  "D. Grand Hotels. A journey through the most beautiful hotels in the world, with stories from the people who work there.",
+  "E. Word by Word. The news in slow English. You can read every sentence on the website while you listen.",
+  "F. Night Rain. One hour of rain, wind or sea. Nobody speaks.",
+  "G. The Missing Painting. One stolen picture and ten parts. You will have to wait until the last one to find out who did it.",
+  "H. Clever Thieves. True stories of crimes in which nobody was hurt. Each one is finished in forty minutes."
+], [
+  {"q": "Tomáš drives to work for twenty minutes every day. He would like to laugh before he gets there.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 0, "cz": "Tomáš jezdí každý den dvacet minut do práce. Chtěl by se cestou zasmát."},
+  {"q": "Ela is planning a trip abroad this summer, but she hasn’t got much money.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 2, "cz": "Ela plánuje na léto cestu do zahraničí, ale nemá moc peněz."},
+  {"q": "Adam is learning English. He understands more when he can see the words too.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 4, "cz": "Adam se učí anglicky. Rozumí líp, když slova i vidí."},
+  {"q": "Hana likes real crime, but not blood. She hates waiting for the end of a story.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 7, "cz": "Hana má ráda skutečné případy, ale bez krve. Nesnáší čekání na konec příběhu."},
+  {"q": "Radek can’t fall asleep. When he hears people talking, he always starts to listen.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 5, "cz": "Radek nemůže usnout. Když slyší někoho mluvit, vždycky začne poslouchat."}
+]);
+add("b1x-r2-jobs", "B1 Preliminary: exam practice", "Reading Part 2: which summer job?", "Choose the best summer job for each person. Three jobs are not needed.", [
+  "A. Lake Camp. Look after groups of six-year-olds in July and August. You must be over 18 and a good swimmer.",
+  "B. Play Centre. Two weeks of games and painting with small children, all indoors. You can start at 16.",
+  "C. Strawberry Farm. Pick fruit in the fields from five to eleven in the morning. We pay at the end of every day.",
+  "D. Garden Café. Serve drinks to our guests outside, from two in the afternoon to ten in the evening.",
+  "E. City Walks. Show tourists the old town after dark. You need English and one more foreign language.",
+  "F. Mountain Hotel. Help in our kitchen from June to September. We will teach you everything, and a room is free.",
+  "G. Happy Paws. Walk dogs for busy owners. You choose your own hours.",
+  "H. Cat Hotel. Feed and brush thirty cats. You will usually work on your own."
+], [
+  {"q": "Klára is 17 and would love to work with children. She can’t swim.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 1, "cz": "Kláře je 17 a moc by chtěla pracovat s dětmi. Neumí plavat."},
+  {"q": "Filip wants to work outside, but he needs his afternoons and evenings for basketball.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 2, "cz": "Filip chce pracovat venku, ale odpoledne a večer má basketbal."},
+  {"q": "Zuzana speaks English and German well. She has a course every day until five.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 4, "cz": "Zuzana mluví dobře anglicky a německy. Každý den má do pěti kurz."},
+  {"q": "Matěj wants to live away from home for the whole summer. He has never had a job before.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 5, "cz": "Matěj chce celé léto bydlet mimo domov. Ještě nikdy nepracoval."},
+  {"q": "Denisa likes animals, but she is afraid of dogs. She doesn’t like talking to people all day.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 7, "cz": "Denisa má ráda zvířata, ale bojí se psů. Nerada celý den mluví s lidmi."}
+]);
+add("b1x-r3-late", "B1 Preliminary: exam practice", "Reading Part 3: how I stopped being late", "Read the text. Choose the right answer for each question.", [
+  "I used to be late for everything: school, trains, even my own birthday party. My family told me that dinner was at six when it was really at half past, and so we all sat down together. I thought it was quite charming. It was a part of me, like my curly hair.",
+  "What changed my mind wasn’t missing a plane, although I’ve done that twice. It was my friend Klára. One January evening she waited for me in front of a theatre for forty minutes, without gloves. She wasn’t even angry. “I brought a book this time,” she said. I looked at the book, and I felt worse than if she had shouted at me.",
+  "After that I read everything I could find about time. Most of the advice was useless. One website told me to put all my clocks ten minutes forward, but I can count, so it only worked for a day. What did help was writing down how long things really take. I had always believed that I needed five minutes to leave the house. With the shoes, the keys and going back for my phone, it was twenty-two.",
+  "I have been on time for almost a year now. When I arrive, there is often nobody there, and at first I hated those empty minutes. Now I watch the people around me, or I simply do nothing. I had forgotten how good that is, and I have started to look forward to it.",
+  "Last Saturday I met Klára in front of the same theatre. I was there at ten to seven. At seven there was no Klára, and at quarter past she came running round the corner, red in the face and full of excuses. I only smiled and closed my book."
+], [
+  {"q": "What did the writer use to think about being late?", "options": ["It was the family’s fault.", "It was a serious problem.", "It was a nice part of the writer’s character.", "Nobody noticed it."], "answer": 2, "cz": "Co si autor dřív myslel o svém chození pozdě?"},
+  {"q": "Why did the writer decide to change?", "options": ["Klára’s words made the writer feel bad.", "Klára got very angry.", "The writer had missed two planes.", "The writer had to wait in the cold."], "answer": 0, "cz": "Proč se autor rozhodl změnit?"},
+  {"q": "What helped the writer most?", "options": ["putting the clocks forward", "reading about time every day", "leaving home five minutes earlier", "finding out how much time things take"], "answer": 3, "cz": "Co autorovi nejvíc pomohlo?"},
+  {"q": "How does the writer feel about arriving early now?", "options": ["It is boring.", "It is a pleasure.", "It is a good time to work.", "It is annoying when friends are late."], "answer": 1, "cz": "Jak se autor dnes cítí, když přijde dřív?"},
+  {"q": "What would the writer most likely say now?", "options": ["“Everybody is late sometimes, so why worry?”", "“I’m still looking for a way to be on time.”", "“I know now what it is like to wait for somebody.”", "“I don’t want to go out with Klára any more.”"], "answer": 2, "cz": "Co by autor teď nejspíš řekl?"}
+]);
+add("b1x-r4-shop", "B1 Preliminary: exam practice", "Reading Part 4: the shop without a shopkeeper", "Five sentences are missing from the text. Choose the right sentence for each gap. Three are not needed.", [
+  "There is a small shop at the end of our valley, and nobody works in it. (1) ___ You take what you need, write it down in a thick notebook and put the money in a box.",
+  "It hasn’t always been like that. For forty years the shop belonged to Mrs Bílá, who knew everybody’s favourite bread. (2) ___ When she stopped working, nobody wanted to take her place.",
+  "The nearest supermarket is twenty kilometres away, and many people here are too old to drive. (3) ___ They met in the pub one evening and had an idea: what if the shop looked after itself?",
+  "Our friends from the city said that everything would be stolen in a week. (4) ___ In three years only one thing has disappeared, a jar of honey. A month later somebody brought it back, empty, with the money inside.",
+  "Each family looks after the shop for one week. (5) ___ My brother and I count the money then, and there is always a little more than there should be.",
+  "The missing sentences:",
+  "A. Some of their neighbours decided to help them.",
+  "B. Ours is usually the first one in March.",
+  "C. The supermarket closes at eight in the evening.",
+  "D. It is open day and night, and there is no lock on the door.",
+  "E. He sold it to a company from the city.",
+  "F. They were wrong.",
+  "G. She used to put it aside for them before they came.",
+  "H. That is why the prices went up again."
+], [
+  {"q": "Which sentence fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 3, "cz": "Která věta patří do mezery (1)?"},
+  {"q": "Which sentence fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 6, "cz": "Která věta patří do mezery (2)?"},
+  {"q": "Which sentence fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 0, "cz": "Která věta patří do mezery (3)?"},
+  {"q": "Which sentence fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 5, "cz": "Která věta patří do mezery (4)?"},
+  {"q": "Which sentence fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 1, "cz": "Která věta patří do mezery (5)?"}
+]);
+add("b1x-r4-piano", "B1 Preliminary: exam practice", "Reading Part 4: a piano at the station", "Five sentences are missing from the text. Choose the right sentence for each gap. Three are not needed.", [
+  "Two years ago somebody left an old piano at our railway station, next to the ticket machine. (1) ___ There was only a piece of paper on it that said “Play me”.",
+  "For the first few days people walked around it as if it were asleep. (2) ___ She sat down with her school bag still on her back and played a song from a cartoon. Everybody stopped to listen.",
+  "After that there was music almost every day. Some people played beautifully. (3) ___ Nobody minded, because the trains make much more noise.",
+  "I started going to work a little earlier. I can’t play myself, but I like listening. (4) ___ He is a doctor, and he says that ten minutes at the piano are better than a cup of coffee.",
+  "Last month the station manager wanted to take the piano away, because it needed repairing. (5) ___ In one week there was enough money in it, and now the piano sounds better than ever.",
+  "The missing sentences:",
+  "A. One man comes at seven every morning, in a suit and trainers.",
+  "B. Then a girl of about ten came to catch her train.",
+  "C. The tickets for the concert were too expensive.",
+  "D. Her parents didn’t want to buy her one.",
+  "E. Nobody knew who it belonged to.",
+  "F. The passengers put a box next to it.",
+  "G. So the girl stopped taking lessons.",
+  "H. Others only knew one song and played it with one finger."
+], [
+  {"q": "Which sentence fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 4, "cz": "Která věta patří do mezery (1)?"},
+  {"q": "Which sentence fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 1, "cz": "Která věta patří do mezery (2)?"},
+  {"q": "Which sentence fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 7, "cz": "Která věta patří do mezery (3)?"},
+  {"q": "Which sentence fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 0, "cz": "Která věta patří do mezery (4)?"},
+  {"q": "Which sentence fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "answer": 5, "cz": "Která věta patří do mezery (5)?"}
+]);
 Object.assign(window.EXERCISES = window.EXERCISES || {}, ADD);
 })();

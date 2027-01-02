@@ -1,0 +1,443 @@
+# b1-preliminary | exam | B1 Preliminary | The road to B1 Preliminary | Cesta k B1 Preliminary
+lead: Reading and Listening, with the grammar, words and spelling they need. That is half of the exam. Ten to fifteen minutes at a time, and a whole test at the end of every round. Writing and Speaking are not part of it. | Čtení a poslech, k tomu potřebná gramatika, slovíčka a pravopis. To je polovina zkoušky. Vždy deset až patnáct minut a na konci každého kola celý test. Psaní a mluvení tu nejsou.
+
+pass: 41 | 47
+date: own
+part: 1 | Notices and messages | Cedule a vzkazy | 5 | les-b1p-1 | b1x-r1-notices-3 b1s-r1-school mat-5-short
+part: 2 | Who needs what? | Kdo potřebuje co? | 5 | les-b1p-2 | b1x-r2-podcasts b1x-r2-jobs mat-8-rooms
+part: 3 | A longer text | Delší text | 5 | les-b1p-3 | b1x-r3-late mat-7-letters mat-7-clock
+part: 4 | Missing sentences | Chybějící věty | 5 | les-b1p-4 | b1x-r4-piano b1x-r4-shop
+part: 5 | Choose the word | Vyber slovo | 6 | les-b1p-5 | b1x-r5-train b1x-r5-slow b1-reading5-phone mat-9-bakery
+part: 6 | Write one word | Napiš jedno slovo | 6 | les-b1p-6 | b1x-r6-dinner b1s-r6-exchange mat-10-concert
+part: 7 = Listening 1 = Poslech 1 | Choose the picture | Vyber obrázek | 7 | les-b1p-7 | mat-l1-town mat-l1-weekend
+part: 8 = Listening 2 = Poslech 2 | Short conversations | Krátké rozhovory | 6 | les-b1p-8 | mat-l4-short listen-two-cafes-b1
+part: 9 = Listening 3 = Poslech 3 | Complete the notes | Doplň poznámky | 6 | les-b1p-9 | mat-l3-library mat-l3-lighthouse
+part: 10 = Listening 4 = Poslech 4 | An interview | Rozhovor | 6 | les-b1p-10 | listen-career-advice-b1 listen-interview-advice-b1
+test: check | First check | První kontrola | 0 0 | hid-b1p-check-1 hid-b1p-check-2 hid-b1p-check-3 hid-b1p-check-4 hid-b1p-check-5 hid-b1p-check-6 hid-b1p-check-7 hid-b1p-check-8 hid-b1p-check-9 hid-b1p-check-10
+test: own-1 | Our test | Náš test | 30 45 | hid-b1p-test-1 hid-b1p-test-2 hid-b1p-test-3 hid-b1p-test-4 hid-b1p-test-5 hid-b1p-test-6 hid-b1p-test-7 hid-b1p-test-8 hid-b1p-test-9 hid-b1p-test-10
+official: schools-1 | Preliminary for Schools, paper sample test | Preliminary for Schools, ukázkový test na papíře | https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/preparation/
+official: preliminary-1 | B1 Preliminary, paper sample test | B1 Preliminary, ukázkový test na papíře | https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/preparation/
+official: schools-2 | Preliminary for Schools, computer sample test | Preliminary for Schools, ukázkový test na počítači | https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/preparation/
+official: preliminary-2 | B1 Preliminary, computer sample test | B1 Preliminary, ukázkový test na počítači | https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/preparation/
+day: Reading | Čtení | Six parts in 45 minutes. Do the short texts quickly, so that you have time for Parts 2, 3 and 4. | Šest částí za 45 minut. S krátkými texty si pospěš, ať máš čas na části 2, 3 a 4.
+day: Listening | Poslech | Four parts, about 30 minutes. You hear every recording twice, and the last six minutes are for copying your answers. | Čtyři části, asi 30 minut. Každou nahrávku slyšíš dvakrát a posledních šest minut je na přepsání odpovědí.
+day: Writing and Speaking | Psaní a mluvení | They are the other half of the exam and this road doesn’t train them. Practise them with your teacher. | Tvoří druhou polovinu zkoušky a tahle cesta je netrénuje. Procvič je se svým učitelem.
+
+= Get to know the exam | Poznej zkoušku | know what the exam looks like and talk about your experience | vědět, jak zkouška vypadá, a mluvit o tom, co máš za sebou | People and family
+
+- First check | První kontrola
+take: check
+
+- Part 1: notices and messages | Část 1: cedule a vzkazy
+kind: read
+short: Part 1
+lesson: les-b1p-1
+learn: b1x-r1-notices-1
+use: New words | Nová slova | words-people-quiz
+
+- Present perfect: I have lost my keys | Předpřítomný čas: I have lost my keys
+short: Present perfect
+topic: topic-present-perfect.html
+r: Use *have* or *has* + the third form when *now* is important: I’*ve lost* my keys (and I can’t get in). | Have nebo has + třetí tvar použij, když jde o to, co je teď: ztratil jsem klíče a nedostanu se domů.
+r: When you say *when* it happened, use the past simple: I *lost* them *yesterday*. | Když řekneš, kdy se to stalo, použij minulý čas prostý.
+r: *Since* goes with the start, *for* with how long: since 2020, for five years. Czech uses the present here. | Since patří k začátku, for k délce. Čeština tu má přítomný čas.
+x: *Have* you ever *been* to London? | Byl jsi někdy v Londýně?
+x: We *have lived* here *for* ten years. | Bydlíme tu deset let.
+learn: tell-present-perfect-quiz steps-pp-past-1 pp-for-since
+use: Rewrite the sentence | Přepiš větu | ppx-since-write
+
+- The order of a question | Pořadí slov v otázce
+short: Questions
+topic: topic-questions.html
+r: The order is: question word + *do, is, have, will …* + person + verb. Where *do you work*? | Pořadí: tázací slovo + do, is, have, will… + osoba + sloveso.
+r: Without a question word it is the same: *Do you work* here? *Are you* ready? | Bez tázacího slova je to stejné.
+r: A small word like *for, to, about* usually stays at the end: Who are you waiting *for*? | Malé slovo jako for, to, about obvykle zůstává na konci.
+x: Why *didn’t you call* me? | Proč jsi mi nezavolal?
+x: What *are they talking about*? | O čem mluví?
+learn: question-order mistake-11-choose
+use: Rewrite the sentence | Přepiš větu | ask-about-write
+long: 1
+mark: 12
+
+- Listening 3: notes | Poslech 3: poznámky
+kind: listen
+short: Listening 3
+lesson: les-b1p-9
+learn: b1x-l3-club
+use: New words | Nová slova | words-family-quiz
+
+- Part 5: choose the word | Část 5: vyber slovo
+kind: read
+short: Part 5
+lesson: les-b1p-5
+learn: b1x-r5-garden
+use: Spelling | Pravopis | words-people-gap
+
+- Ten words: feelings and character | Deset slov: pocity a povaha
+short: Feelings
+words: words-feelings
+use: Change the word | Změň slovo | wf-feelings-gap
+long: 1
+mark: 13
+
+- I was walking when it happened | Šel jsem, když se to stalo
+short: Past: simple or -ing
+topic: topic-past-continuous.html
+r: The past simple is for *what happened*: The phone *rang*. I *opened* the door. | Minulý čas prostý říká, co se stalo.
+r: *Was* or *were* + *-ing* is for what was *already going on* at that moment: I *was cooking* when the phone rang. | Was nebo were + -ing říká, co už v tu chvíli probíhalo.
+r: Things that happened *one after another* are all in the past simple. | Co se stalo jedno po druhém, je celé v minulém čase prostém.
+x: We *were watching* a film when the lights *went* out. | Dívali jsme se na film, když zhasla světla.
+x: She *got* up, *had* a shower and *left*. | Vstala, osprchovala se a odešla.
+learn: tell-past-continuous-quiz pastcont-mistakes-circle zoo-mistakes-gap
+use: Change the word | Změň slovo | word-formation-gap
+
+- Listening 1: pictures | Poslech 1: obrázky
+kind: listen
+short: Listening 1
+lesson: les-b1p-7
+learn: mat-l1-everyday
+use: Spelling | Pravopis | words-family-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 1
+mix: 3
+long: 1
+mark: 14
+
+check: own-1
+
+= What if? | Co kdyby? | say what you would do and what you want to do | říct, co bys udělal a co chceš dělat | Travel and work
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 2: who needs what? | Část 2: kdo potřebuje co?
+kind: read
+short: Part 2
+lesson: les-b1p-2
+learn: b1x-r2-courses
+use: New words | Nová slova | words-travel-quiz
+
+- Want to do, enjoy doing | Want to do, enjoy doing
+short: -ing or to
+topic: topic-verbs-with-ing-or-to.html
+r: After *want, hope, decide, learn, promise* there is *to*: I *want to go*. | Po want, hope, decide, learn, promise následuje to.
+r: After *enjoy, finish, avoid, suggest, keep* there is *-ing*: I *enjoy swimming*. | Po enjoy, finish, avoid, suggest, keep následuje -ing.
+r: After a preposition there is always *-ing*: thank you *for helping* me. | Po předložce je vždy -ing.
+x: We *decided to stay* at home. | Rozhodli jsme se zůstat doma.
+x: Have you *finished reading* that book? | Dočetl jsi tu knížku?
+learn: tell-ing-or-to-quiz gerund-quiz gerund-gap
+use: Rewrite the sentence | Přepiš větu | mistake-14-fix
+
+- Listening 2: short conversations | Poslech 2: krátké rozhovory
+kind: listen
+short: Listening 2
+lesson: les-b1p-8
+learn: b1x-l2-short
+use: Spelling | Pravopis | words-travel-gap
+
+- Because, although, so, however | Because, although, so, however
+short: Linking words
+topic: topic-linking-words.html
+r: *Because* gives a reason, *so* gives a result: I was tired, *so* I went home. | Because uvádí důvod, so výsledek.
+r: *Although* joins two things that don’t fit together: *Although* it was raining, we went out. | Although spojuje dvě věci, které k sobě nejdou: přestože.
+r: Before a noun use *because of* and *despite*: because of *the rain*, despite *the rain*. | Před podstatným jménem použij because of a despite.
+x: I like the flat. *However*, it is too expensive. | Byt se mi líbí. Je ale moc drahý.
+x: We stayed in *because of* the storm. | Zůstali jsme doma kvůli bouřce.
+learn: tell-linking-words-quiz linking-quiz linking-gap
+use: Change the word | Změň slovo | negative-prefix-quiz
+long: 1
+mark: 12
+
+- Part 6: write one word | Část 6: napiš jedno slovo
+kind: read
+short: Part 6
+lesson: les-b1p-6
+learn: b1x-r6-bikes
+use: Spelling | Pravopis | words-work-gap
+
+- If I have time, if I had time | If I have time, if I had time
+short: If
+topic: topic-conditionals.html
+r: Real future: *if* + present, then *will*: If it *rains*, we *will stay* in. No will after if here. | Skutečná budoucnost: po if přítomný čas, ve druhé části will.
+r: Not real now: *if* + past simple, then *would*: If I *had* a car, I *would drive*. | Teď to není skutečné: po if minulý čas, ve druhé části would.
+r: Not real in the past: *if* + had + third form, then *would have*: If you *had called*, I *would have come*. | V minulosti se to nestalo: po if had + třetí tvar, pak would have.
+x: *If* you *don’t hurry*, you *will miss* the bus. | Jestli si nepospíšíš, ujede ti autobus.
+x: What *would* you *do if* you *won* a million? | Co bys dělal, kdybys vyhrál milion?
+learn: tell-conditionals-quiz cond-quiz cond-gap
+use: Change the word | Změň slovo | av-fix-write
+
+- Ten words: plans and problems | Deset slov: plány a problémy
+short: Plans
+words: words-plans
+use: Change the word | Změň slovo | wf-say-gap
+long: 1
+mark: 13
+
+- Listening 4: an interview | Poslech 4: rozhovor
+kind: listen
+short: Listening 4
+lesson: les-b1p-10
+learn: b1x-l4-baker
+use: New words | Nová slova | words-work-quiz
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: schools-1
+
+= Plans | Plány | talk about your plans and use a, an and the | mluvit o plánech a správně používat členy | Health and shopping
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 3: a longer text | Část 3: delší text
+kind: read
+short: Part 3
+lesson: les-b1p-3
+learn: b1x-r3-clothes
+use: New words | Nová slova | words-health-quiz
+
+- A, the, or nothing? | A, the, nebo nic?
+short: A, the or nothing
+topic: topic-articles.html
+r: *A, an* = one of many, we don’t know which one yet: I bought *a* book. | A, an = jeden z mnoha, ještě nevíme který.
+r: *The* = we know which one: *The* book is on the table. | The = víme který.
+r: *Nothing* when you speak in general about things you can’t count or about many things: I like *music*. *Dogs* need walks. | Nic, když mluvíš obecně o nepočitatelných věcech nebo o množném čísle.
+x: She is *a* teacher. | Je učitelka.
+x: Can you close *the* window, please? | Můžeš prosím zavřít okno?
+learn: tell-articles-quiz articles-quiz-b1 articles-gap-b1
+use: Rewrite the sentence | Přepiš větu | tns-fix-write
+
+- Listening 1: pictures | Poslech 1: obrázky
+kind: listen
+short: Listening 1
+lesson: les-b1p-7
+learn: mat-l1-plans
+use: Spelling | Pravopis | words-health-gap
+
+- Irregular verbs: go, went, gone | Nepravidelná slovesa: go, went, gone
+short: Irregular verbs
+topic: topic-irregular-verbs.html
+r: Many everyday verbs have *their own past form*: go, went. Learn all three forms together. | Mnoho běžných sloves má vlastní minulý tvar. Uč se všechny tři tvary najednou.
+r: The *second* form is for a story: I *took* a taxi. | Druhý tvar je pro vyprávění: I took a taxi.
+r: The *third* form comes after have or had: I’ve *taken* your pen. | Třetí tvar stojí po have nebo had: I’ve taken your pen.
+x: She *left* early and *caught* the first train. | Odešla brzy a stihla první vlak.
+x: I’ve never *flown* before. | Ještě nikdy jsem neletěl.
+learn: iv-pairs-circle iv-have-quiz
+use: Spelling | Pravopis | spell-past-write
+long: 1
+mark: 12
+
+- Part 4: missing sentences | Část 4: chybějící věty
+kind: read
+short: Part 4
+lesson: les-b1p-4
+learn: b1x-r4-postbox
+use: New words | Nová slova | words-shopping-quiz
+
+- Will, going to, or I’m meeting? | Will, going to, nebo I’m meeting?
+short: Future
+topic: topic-future-forms.html
+r: *Going to* = a plan you already have: I’*m going to* change jobs. | Going to = plán, který už máš.
+r: *Will* = you decide now, you promise, or you say what you think will happen: I’*ll* help you. | Will = rozhoduješ se teď, slibuješ, nebo říkáš, co si myslíš, že bude.
+r: *Present continuous* = it is arranged with somebody: I’*m meeting* Jana at six. | Přítomný průběhový = je to domluvené s někým.
+x: The phone’s ringing. I’*ll* get it. | Zvoní telefon. Já to vezmu.
+x: When I *get* home, I’ll call you. | Až přijdu domů, zavolám ti.
+learn: tell-future-quiz fut-when-circle fut-was-going-gap
+use: Change the word | Změň slovo | ei-fix-write
+
+- Ten words: clothes and looks | Deset slov: oblečení a vzhled
+short: Clothes
+words: words-clothes
+use: Change the word | Změň slovo | wf-health-gap
+long: 1
+mark: 13
+
+- Listening 3: notes | Poslech 3: poznámky
+kind: listen
+short: Listening 3
+lesson: les-b1p-9
+learn: b1s-l3-club
+use: Spelling | Pravopis | words-shopping-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: preliminary-1
+
+= Compare and describe | Porovnat a popsat | compare things and say which one you mean | porovnat věci a říct, kterou myslíš | Free time and food
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 1: notices and messages | Část 1: cedule a vzkazy
+kind: read
+short: Part 1
+lesson: les-b1p-1
+learn: b1x-r1-notices-2
+use: New words | Nová slova | words-freetime-quiz
+
+- Bigger, more interesting, the best | Bigger, more interesting, the best
+short: Comparing
+topic: topic-comparatives-and-superlatives.html
+r: Short words take *-er* and *the -est*, long ones *more* and *the most*: *cheaper*, *more expensive*. | Krátká slova mají -er a the -est, dlouhá more a the most.
+r: After a comparative comes *than*: older *than* me. | Po 2. stupni následuje than.
+r: The same: *as* tall *as*. Less: *not as* tall *as*. | Stejně: as … as. Méně: not as … as.
+x: This is *the worst* film I’ve ever seen. | To je nejhorší film, jaký jsem kdy viděl.
+x: It isn’t *as cold as* yesterday. | Není taková zima jako včera.
+learn: tell-comparing-quiz cmp-the-the-quiz cmp-as-as-write
+use: Change the word | Změň slovo | ei-people-write
+
+- Listening 2: short conversations | Poslech 2: krátké rozhovory
+kind: listen
+short: Listening 2
+lesson: les-b1p-8
+learn: b1s-l2-short
+use: Spelling | Pravopis | words-freetime-gap
+
+- I used to, I’m used to | Dřív jsem, jsem zvyklý
+short: Used to
+topic: topic-used-to.html
+r: *Used to* + verb = it was true in the past and it isn’t now: I *used to live* in Brno. | Used to + sloveso = dřív to platilo a teď už ne.
+r: After *did* there is no -d: Did you *use to* smoke? | Po did se d na konci nepíše: Did you use to …?
+r: *Be used to* + *-ing* is something else: it is normal for me. I’m *used to getting* up early. | Be used to + -ing je něco jiného: jsem na to zvyklý.
+x: There *used to be* a cinema here. | Dřív tu bývalo kino.
+x: She *isn’t used to working* at night. | Není zvyklá pracovat v noci.
+learn: tell-used-to-quiz used-or-past-circle beused-meaning-quiz
+use: Rewrite the sentence | Přepiš větu | used-now-write
+long: 1
+mark: 12
+
+- Part 5: choose the word | Část 5: vyber slovo
+kind: read
+short: Part 5
+lesson: les-b1p-5
+learn: b1s-r5-club
+use: Spelling | Pravopis | words-food-gap
+
+- The man who, the book which | The man who, the book which
+short: Who, which, whose
+topic: topic-relative-clauses.html
+r: *Who* goes with people, *which* with things, *whose* means jehož, jejíž. *Where* goes with places. | Who patří k lidem, which k věcem, whose znamená jehož, jejíž, where patří k místům.
+r: *That* can take the place of who and which, but *not after a comma*. | That může stát místo who a which, ale ne po čárce.
+r: Don’t repeat the person: the man *who lives* here, not “who he lives”. | Osobu neopakuj: ne „who he lives“.
+x: That’s the girl *whose* brother plays with us. | To je ta holka, jejíž brácha s námi hraje.
+x: My uncle, *who* lives in Canada, is coming. | Přijede strejda, který bydlí v Kanadě.
+learn: tell-relative-clauses-quiz relative-quiz relative-gap
+use: Rewrite the sentence | Přepiš větu | rel-join-write
+
+- Ten words: culture and media | Deset slov: kultura a média
+short: Culture
+words: words-culture
+use: Change the word | Změň slovo | ei-which-quiz
+long: 1
+mark: 13
+
+- Part 2: who needs what? | Část 2: kdo potřebuje co?
+kind: read
+short: Part 2
+lesson: les-b1p-2
+learn: b1s-r2-clubs
+use: New words | Nová slova | words-food-quiz
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: schools-2
+
+= The last round | Poslední kolo | say what was done and what you must or should do | říct, co bylo uděláno a co musíš nebo bys měl | Home and school
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 6: write one word | Část 6: napiš jedno slovo
+kind: read
+short: Part 6
+lesson: les-b1p-6
+learn: b1x-r6-letter
+use: Spelling | Pravopis | words-home-gap
+
+- Must, have to, should, might | Must, have to, should, might
+short: Modal verbs
+topic: topic-modal-verbs.html
+r: *Mustn’t* = it is not allowed. *Don’t have to* = it isn’t necessary. They are not the same. | Mustn’t = nesmíš. Don’t have to = nemusíš. Není to totéž.
+r: *Should* gives advice, *might* means maybe: You *should* rest. It *might* rain. | Should radí, might znamená možná.
+r: Must has no past form. Say *had to*: I *had to* wait. | Must nemá minulý čas. Řekni had to.
+x: You *don’t have to* come, but you can. | Nemusíš chodit, ale můžeš.
+x: You *mustn’t* park here. | Tady se nesmí parkovat.
+learn: tell-modal-verbs-quiz modals-quiz modals-gap
+use: Rewrite the sentence | Přepiš větu | sh-fix-write
+
+- Listening 4: an interview | Poslech 4: rozhovor
+kind: listen
+short: Listening 4
+lesson: les-b1p-10
+learn: b1s-l4-swim
+use: New words | Nová slova | words-home-quiz
+
+- Give up, look after, run out of | Vzdát, starat se, dojít
+short: Phrasal verbs
+topic: topic-phrasal-verbs.html
+r: A verb + a small word can have *a new meaning*: give *up* = stop trying. | Sloveso + malé slovo může mít úplně nový význam.
+r: Learn them *in a sentence*, not one by one: I *gave up* smoking. | Uč se je ve větě, ne po jednom.
+r: People use them all the time when they talk. In a formal letter there is often one longer word. | V řeči se používají neustále. Ve formálním dopise bývá místo nich jedno delší slovo.
+x: Can you *look after* my dog? | Pohlídáš mi psa?
+x: We’ve *run out of* milk. | Došlo nám mléko.
+learn: pv-quiz pvud-up-quiz
+use: Rewrite the sentence | Přepiš větu | phrasal-swap-write
+long: 1
+mark: 12
+
+- Part 3: a longer text | Část 3: delší text
+kind: read
+short: Part 3
+lesson: les-b1p-3
+learn: b1s-r3-dog
+use: New words | Nová slova | words-school-quiz
+
+- It was built in 1900 | Bylo to postaveno v roce 1900
+short: Passive
+topic: topic-passive-voice.html
+r: *Be* + the third form, when it isn’t important *who* did it: The house *was built* in 1900. | Be + třetí tvar, když není důležité, kdo to udělal.
+r: *Be* shows the time: it *is* made, it *was* made, it *will be* made, it *has been* made. | Čas poznáš podle be.
+r: Who did it comes after *by*: It was written *by* a student. | Kdo to udělal, je po by.
+x: English *is spoken* here. | Mluví se tu anglicky.
+x: My bike *was stolen* last week. | Minulý týden mi ukradli kolo.
+learn: tell-passive-quiz passive-quiz passive-gap
+use: Change the word | Změň slovo | av-hard-gap
+
+- Ten words: weather | Deset slov: počasí
+short: Weather
+words: words-weather
+use: Change the word | Změň slovo | wf-nature-gap
+long: 1
+mark: 13
+
+- Part 4: missing sentences | Část 4: chybějící věty
+kind: read
+short: Part 4
+lesson: les-b1p-4
+learn: b1s-r4-bake
+use: Spelling | Pravopis | words-school-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: preliminary-2
