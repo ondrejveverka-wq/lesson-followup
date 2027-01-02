@@ -193,258 +193,322 @@ module.exports = {
     later: [['ff-actually-order', 'mistake-16-fix'], ['ff-meaning-b2-quiz', 'ff-swap-write']],
   },
   'All, every, whole, each, none': {
+    mail: true,
     after: ['ae-day-gap', 'ae-team-order', 'listen-class-trip-b1'],
     later: [['ae-everybody-gap', 'ae-fix-write'], ['ae-verb-quiz', 'ae-survey-write']],
   },
   'Dependent prepositions': {
+    mail: true,
     after: ['dp-feelings-gap', 'dp-noun-quiz', 'listen-career-advice-b1'],
     later: [['dp-verb-gap', 'dp-hotel-order'], ['dp-noun-gap', 'dp-fix-write']],
   },
   'During, for, while, by, until': {
+    mail: true,
     after: ['dw-deadline-circle', 'dw-which-quiz', 'listen-night-train-b1'],
     later: [['dw-word-gap', 'dw-present-order'], ['dw-fix-write', 'dw-fix-two-write']],
   },
   'Bored or boring': {
+    mail: true,
     after: ['ei-which-quiz', 'ei-after-gap', 'listen-after-film-b1'],
     later: [['ei-museum-dialogue', 'ei-story-order'], ['ei-people-write', 'ei-fix-write']],
   },
   'Future continuous and future perfect': {
+    mail: true,
     after: ['fc-which-quiz', 'fc-trip-order', 'listen-next-summer-b2'],
     later: [['fc-plans-gap', 'fc-fix-write'], ['fc-form-gap', 'fc-report-write']],
   },
   'Adjectives and adverbs': {
+    mail: true,
     after: ['av-hardly-quiz', 'av-fix-write', 'listen-adverbs-inventor'],
     later: [['av-hard-gap', 'av-senses-circle'], ['av-exam-order', 'av-driver-dialogue']],
   },
   'Requests, offers and invitations': {
+    mail: true,
     after: ['rq-restaurant-dialogue', 'rq-polite-write', 'listen-requests-restaurant'],
     later: [['rq-favour-quiz', 'rq-reply-circle'], ['rq-invite-order', 'rq-fix-write']],
   },
   'Two nouns together': {
+    mail: true,
     after: ['nn-make-write', 'nn-fix-write', 'listen-nouns-library'],
     later: [['nn-shop-quiz', 'nn-home-circle'], ['nn-station-order', 'nn-trip-gap']],
   },
   'Clothes': {
+    mail: true,
     after: ['clothes-quiz', 'clothes-wear-circle', 'listen-clothes-jacket'],
     later: [['clothes-shop-quiz', 'clothes-morning-gap'], ['clothes-suitcase-order', 'clothes-fix-write']],
   },
   'Irregular verbs': {
+    mail: true,
     after: ['iv-third-gap', 'iv-have-quiz', 'listen-irregular-eiffel'],
     later: [['iv-pairs-circle', 'iv-fix-write'], ['iv-done-circle', 'iv-news-order']],
   },
   'Be used to, get used to': {
+    mail: true,
     after: ['beused-habit-write', 'beused-job-gap', 'listen-usedto-grandma'],
     later: [['beused-abroad-dialogue', 'beused-meaning-quiz'], ['beused-form-gap', 'beused-order']],
   },
   'Ellipsis and substitution': {
+    mail: true,
     after: ['ellipsis-c1-quiz', 'ell-short-quiz', 'listen-ellipsis-extracts'],
     later: [['ell-leave-order', 'ell-cut-write'], ['ell-formal-circle', 'ell-build-order']],
   },
   'Hedging and impersonal passives': {
+    mail: true,
     after: ['hedging-c1-quiz', 'hedge-soft-order', 'listen-hedging-emu'],
     later: [['hedge-passive-write', 'hedge-word-gap'], ['hedge-soften-quiz', 'hedge-build-order']],
   },
   'Telling the time': {
+    mail: true,
     after: ['time-quiz', 'time-day-quiz', 'listen-time-nighttrain'],
     later: [['time-past-to-quiz', 'time-when-gap'], ['time-station-dialogue', 'clock-hours-quiz']],
   },
   'Spelling and numbers': {
+    mail: true,
     after: ['spelling-quiz', 'spelling-gap', 'listen-numbers-flats'],
     later: [['spell-letters-a-m', 'spell-letters-n-z'], ['spell-letters-all', 'spell-letters-tricky']],
   },
   'Rooms, things and furniture': {
+    mail: true,
     after: ['house-match', 'room-where-gap', 'listen-rooms-flat'],
     later: [['room-there-circle', 'room-move-dialogue'], ['room-do-gap', 'room-fix-write']],
   },
   'Shopping': {
+    mail: true,
     after: ['shopping-traps-quiz', 'shopping-order', 'listen-shopping-pharmacy'],
     later: [['shopping-quiz', 'shopping-gap'], ['shop-return-dialogue', 'shop-fix-write']],
   },
   'Countries & Nationalities': {
+    mail: true,
     after: ['countries-quiz', 'cty-language-quiz', 'listen-countries-toast'],
     later: [['cty-people-gap', 'cty-capital-circle'], ['cty-meet-dialogue', 'cty-fix-write']],
   },
   'Hotel stay': {
+    mail: true,
     after: ['hotel-sort', 'hotel-problems-match', 'listen-hotel-words'],
     later: [['htl-words-quiz', 'htl-polite-order'], ['htl-problem-gap', 'htl-fix-write']],
   },
   'Business English': {
+    mail: true,
     after: ['biz-email-gap-b2', 'biz-phone-order-b1', 'listen-business-launch'],
     later: [['biz-words-sort-b2', 'biz-false-friends-b2'], ['biz-negotiation-c1', 'biz-vocab-match-c1']],
   },
   'Small talk: start, keep going, finish': {
+    mail: true,
     after: ['small-talk-dialogue-b1', 'smt-keep-circle', 'listen-smalltalk-neighbours'],
     later: [['smt-finish-order', 'smt-question-gap'], ['smt-party-dialogue', 'smt-fix-write']],
   },
   'All English tenses': {
+    mail: true,
     after: ['tns-past-circle', 'tns-name-quiz', 'listen-tenses-yearoff'],
     later: [['tns-form-gap', 'tns-fix-write'], ['tenses-story-gap', 'tenses-mark-order']],
   },
   'In, on, at: places': {
+    mail: true,
     after: ['inat-top-gap', 'inat-fix-write', 'listen-places-tourist'],
     later: [['place-town-dialogue', 'place-map-order'], ['place-fix-circle', 'place-photo-gap']],
   },
   'Phrasal verbs: on, off': {
+    mail: true,
     after: ['pvof-off-gap', 'pvof-fix-write', 'listen-pvonoff-monday'],
     later: [['pvon-meet-order', 'pvon-fix-write'], ['pvon-screen-circle', 'pvon-day-gap']],
   },
   'Phrasal verbs: up, down': {
+    mail: true,
     after: ['pvud-up-quiz', 'pvud-put-gap', 'listen-pvupdown-monday'],
     later: [['pvud-fix-write', 'pvup-volume-circle'], ['pvup-plan-gap', 'pvup-life-order']],
   },
   'Short forms': {
+    mail: true,
     after: ['shf-s-quiz', 'shf-fix-write', 'listen-shortforms-airport'],
     later: [['short-talk-dialogue', 'short-neg-circle'], ['short-meaning-gap', 'short-fix-circle']],
   },
   'How often?': {
+    mail: true,
     after: ['l-dispatch-desk-5-gap-84', 'l-dispatch-desk-5-flip-85', 'listen-howoften-train'],
     later: [['l-dispatch-desk-5-match-86', 'l-dispatch-desk-5-gap-87'], ['howoften-order', 'howoften-gap']],
   },
   'Still, yet, already, even': {
+    mail: true,
     after: ['sy-word-gap', 'sy-order-order', 'listen-stillyet-bookkeeping'],
     later: [['sy-uz-jeste-quiz', 'sy-house-gap'], ['sy-if-order', 'sy-fix-write']],
   },
   'Have and have got': {
+    mail: true,
     after: ['hg-have-or-got-gap', 'hg-lost-bag-dialogue', 'listen-new-flatmate-a2'],
     later: [['hg-day-gap', 'hg-doctor-order'], ['hg-mistakes-write', 'hg-friend-circle']],
   },
   'Like, as, as if': {
+    mail: true,
     after: ['la-jako-circle', 'la-real-quiz', 'listen-old-photo-b1'],
     later: [['la-word-gap', 'la-fix-write'], ['la-look-order', 'la-fix-mail-write']],
   },
   'Past perfect continuous': {
+    mail: true,
     after: ['pc-form-gap', 'pc-fix-write', 'listen-lost-walkers-b2'],
     later: [['pc-result-quiz', 'pc-kitchen-gap'], ['pc-match-order', 'pc-story-write']],
   },
   'Quite, pretty, rather, fairly': {
+    mail: true,
     after: ['qp-place-circle', 'qp-meaning-quiz', 'listen-house-viewing-b1'],
     later: [['qp-small-gap', 'qp-fix-write'], ['qp-chat-order', 'qp-opinion-write']],
   },
   'To, for, so that': {
+    mail: true,
     after: ['purpose-write', 'sp-word-gap', 'listen-errands-b1'],
     later: [['sp-fix-write', 'sp-shop-circle'], ['sp-plan-order', 'sp-reason-gap']],
   },
   'Would rather and prefer': {
+    mail: true,
     after: ['wr-pattern-circle', 'wr-form-gap', 'listen-saturday-plans-b1'],
     later: [['wr-fix-write', 'wr-evening-quiz'], ['wr-travel-order', 'wr-fix-chat-write']],
   },
   'Advanced conditionals': {
+    mail: true,
     after: ['formal-conditionals-c1-gap', 'formal-conditionals-c1-order', 'listen-event-plan-c1'],
     later: [['advcond-inversion-order', 'advcond-inversion-write'], ['advcond-suppose-quiz', 'advcond-build-order']],
   },
   'Concession and contrast': {
+    mail: true,
     after: ['concession-c1-gap', 'conc-rewrite-circle', 'listen-four-day-week-c1'],
     later: [['conc-word-quiz', 'conc-notso-gap'], ['conc-rewrite-write', 'conc-build-order']],
   },
   'Mixed conditionals': {
+    mail: true,
     after: ['mixed-cond-quiz', 'mixed-cond-gap', 'listen-what-if-b2'],
     later: [['mixedcond-regret-write', 'mixedcond-true-quiz'], ['mixedcond-chain-order', 'advcond-time-circle']],
   },
   'Nominalisation': {
+    mail: true,
     after: ['nom-style-quiz', 'nom-news-order', 'listen-essay-feedback-c1'],
     later: [['nom-noun-gap', 'nom-rewrite-write'], ['nom-verb-circle', 'nom-build-order']],
   },
   'Participle clauses': {
+    mail: true,
     after: ['pcl-report-write', 'pcl-form-circle', 'listen-museum-guide-b2'],
     later: [['pcl-reduced-gap', 'pcl-dangling-quiz'], ['pcl-join-write', 'pcl-build-order']],
   },
   'Subjunctive and reporting verbs': {
+    mail: true,
     after: ['subj-report-quiz', 'subj-news-order', 'listen-school-board-c1'],
     later: [['subj-style-write', 'subj-form-circle'], ['subj-gap', 'report-verbs-write']],
   },
   'The UK and British English': {
+    mail: true,
     after: ['uk-true-false', 'ukw-countries-quiz', 'listen-two-englishes-a2'],
     later: [['ukw-polite-order', 'ukw-phrases-circle'], ['ukw-visit-dialogue', 'ukw-spelling-write']],
   },
   'Family Trees': {
+    mail: true,
     after: ['family-his-her-their', 'family-possessive-s', 'listen-family-album-a1'],
     later: [['fam-parents-gap', 'fam-photo-dialogue'], ['fam-order', 'fam-fix-write']],
   },
   'Cooking: verbs and recipes': {
+    mail: true,
     after: ['cooking-verbs-gap', 'cooking-speak', 'listen-pancake-night-a2'],
     later: [['photo-cooking', 'cook-recipe-order'], ['cook-amount-gap', 'cook-fix-write']],
   },
   'Body Parts & Injuries': {
+    mail: true,
     after: ['doctor-order', 'body-quiz', 'listen-football-ankle-a2'],
     later: [['body-hurt-gap', 'body-my-circle'], ['body-field-dialogue', 'body-fix-write']],
   },
   'At the doctor and in hospital': {
+    mail: true,
     after: ['hospital-dialogue-b1', 'hospital-quiz-a2', 'listen-clinic-visit-b1'],
     later: [['hospital-gap-b1', 'hospital-speak-b1'], ['doc-appoint-dialogue', 'doc-symptom-write']],
   },
   'Diplomatic English': {
+    mail: true,
     after: ['dip-soften-quiz', 'dip-phrase-gap', 'listen-border-talks-c1'],
     later: [['dip-build-order', 'dip-soften-order'], ['dip-refuse-write', 'dip-meaning-circle']],
   },
   'C1 Speaking: Linking & Interaction': {
+    mail: true,
     after: ['c1-link-gap', 'c1s-agree-quiz', 'listen-speaking-exam-c1'],
     later: [['c1s-signpost-order', 'c1s-fix-write'], ['c1s-talk-dialogue', 'c1s-contrast-gap']],
   },
   "Must be, might be, can't be": {
+    mail: true,
     after: ['mc-past-circle', 'mc-fix-write', 'listen-empty-house-b2'],
     later: [['maybe-proof-circle', 'maybe-detective-dialogue'], ['maybe-order', 'maybe-reply-gap']],
   },
   'Should, ought to, had better': {
+    mail: true,
     after: ['sh-supposed-gap', 'sh-fix-write', 'listen-interview-advice-b1'],
     later: [['should-past-order', 'should-advice-quiz'], ['should-regret-write', 'should-house-circle']],
   },
   'Would': {
+    mail: true,
     after: ['wd-will-circle', 'wd-have-quiz', 'listen-island-year-b1'],
     later: [['wd-fix-write', 'would-habit-quiz'], ['would-imagine-gap', 'would-fix-circle']],
   },
   'Unless, as long as, in case': {
+    mail: true,
     after: ['un-if-not-circle', 'un-fix-write', 'listen-borrow-tent-b1'],
     later: [['unless-join-order', 'unless-word-quiz'], ['unless-fix-gap', 'unless-trip-circle']],
   },
   'Countable and uncountable': {
+    mail: true,
     after: ['cu-advice-quiz', 'cu-two-circle', 'listen-picnic-list-a2'],
     later: [['cu-fix-write', 'count-shop-dialogue'], ['count-travel-order', 'count-kitchen-gap']],
   },
   'Both, either, neither': {
+    mail: true,
     after: ['be-verb-circle', 'be-fix-write', 'listen-two-cafes-b1'],
     later: [['both-join-order', 'both-pick-quiz'], ['both-reply-gap', 'both-fix-write']],
   },
   'In, on, by: fixed phrases': {
+    mail: true,
     after: ['fixp-na-quiz', 'fixp-phrase-gap', 'listen-lost-meeting-b1'],
     later: [['fixp-fix-write', 'fixed-means-order'], ['fixed-news-gap', 'fixed-fix-write']],
   },
   'Adjective order': {
+    mail: true,
     after: ['ao-build-order', 'ao-which-circle', 'listen-flat-viewing-b1'],
     later: [['ao-fix-write', 'ao-after-be-gap'], ['ao-room-order', 'ao-ad-write']],
   },
   'Short answers, so do I': {
+    mail: true,
     after: ['so-neither-quiz', 'sa-short-gap', 'listen-weekend-talk-a2'],
     later: [['sa-really-circle', 'sa-lunch-dialogue'], ['sa-yesno-quiz', 'sa-fix-write']],
   },
   'Singular and plural': {
+    mail: true,
     after: ['pl-pair-quiz', 'pl-fix-write', 'listen-market-list-a2'],
     later: [['pl-news-circle', 'pl-shop-gap'], ['pl-home-order', 'pl-travel-gap']],
   },
   'The with names': {
+    mail: true,
     after: ['tn-trip-dialogue', 'tn-fix-write', 'listen-gap-year-map-b1'],
     later: [['tn-map-quiz', 'tn-people-gap'], ['tn-geo-order', 'tn-hotel-write']],
   },
   'Word order': {
+    mail: true,
     after: ['wo-place-time-order', 'wo-which-circle', 'listen-daily-routine-a2'],
     later: [['wo-fix-write', 'wo-news-order'], ['wo-school-gap', 'wo-question-order']],
   },
   'Worth doing, afraid to do': {
+    mail: true,
     after: ['wa-worth-circle', 'wa-adj-quiz', 'listen-first-jump-b1'],
     later: [['wa-see-quiz', 'wa-fix-write'], ['wa-window-gap', 'wa-busy-order']],
   },
   'Phrasal verbs: in, out': {
+    mail: true,
     after: ['pvio-move-circle', 'pvio-meaning-quiz', 'listen-hostel-arrival-b1'],
     later: [['pvio-out-gap', 'pvio-it-order'], ['pvio-fix-write', 'pvin-order']],
   },
   'Phrasal verbs: away, back': {
+    mail: true,
     after: ['pvab-back-gap', 'pvab-it-order', 'listen-back-from-trip-b1'],
     later: [['pvab-fix-write', 'pvaway-mean-quiz'], ['pvaway-things-gap', 'pvaway-reply-order']],
   },
   'Spelling rules': {
+    mail: true,
     after: ['spr-ed-gap', 'spr-adj-quiz', 'listen-spelling-bee-b1'],
     later: [['spr-fix-write', 'spell-past-write'], ['spell-adj-circle', 'spell-ie-order']],
   },
   'American and British grammar': {
+    mail: true,
     after: ['amb-spell-gap', 'amb-fix-write', 'listen-penfriends-b1'],
     later: [['amer-meaning-quiz', 'amer-british-write'], ['amer-circle', 'amer-words-gap']],
   },
