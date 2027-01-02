@@ -3,13 +3,13 @@ lead: Reading, Use of English and Listening, with the grammar, words and spellin
 
 pass: 60 | 70
 date: own
-part: 1 | Choose the word | Vyber slovo | 8 | les-b2-1 | b2x-u1-repair b2s-u1-film b2x-u1-run
-part: 2 | Write one word | Napiš jedno slovo | 8 | les-b2-2 | b2x-u2-lighthouse b2s-u2-drums b2x-u2-phone
+part: 1 | Choose the word | Vyber slovo | 8 | les-b2-1 | b2x-u1-nightbus b2x-u1-boards b2x-u1-repair b2s-u1-film b2x-u1-run
+part: 2 | Write one word | Napiš jedno slovo | 8 | les-b2-2 | b2x-u2-map b2x-u2-piano b2x-u2-lighthouse b2s-u2-drums b2x-u2-phone
 part: 3 | Change the word | Změň slovo | 8 | les-b2-3 | b2x-u3-cycling b2s-u3-swim b2x-u3-sleep
-part: 4 | Rewrite the sentence | Přepiš větu | 12 | les-b2-4 | b2x-u4-transform-2 b2x-u4-transform-3 b2s-u4-school
-part: 5 | A long text | Dlouhý text | 12 | les-b2-5 | b2x-r5-stage b2s-r5-phonefree b2x-r5-swim
-part: 6 | Missing sentences | Chybějící věty | 12 | les-b2-6 | b2x-r6-library b2s-r6-kayak b2x-r6-bottle
-part: 7 | Who says what? | Kdo co říká? | 10 | les-b2-7 | b2x-r7-moves b2s-r7-jobs b2x-r7-screens
+part: 4 | Rewrite the sentence | Přepiš větu | 12 | les-b2-4 | b2x-u4-transform-5 b2x-u4-transform-2 b2x-u4-transform-3 b2s-u4-school
+part: 5 | A long text | Dlouhý text | 12 | les-b2-5 | b2x-r5-last b2x-r5-sounds b2x-r5-stage b2s-r5-phonefree b2x-r5-swim
+part: 6 | Missing sentences | Chybějící věty | 12 | les-b2-6 | b2x-r6-clock b2x-r6-table b2x-r6-library b2s-r6-kayak b2x-r6-bottle
+part: 7 | Who says what? | Kdo co říká? | 10 | les-b2-7 | b2x-r7-nocar b2x-r7-teachers b2x-r7-moves b2s-r7-jobs b2x-r7-screens
 part: 8 = Listening 1 = Poslech 1 | Short recordings | Krátké nahrávky | 8 | les-b2-8 | b2s-l1-short b2x-l1-calls b2x-l1-places
 part: 9 = Listening 2 = Poslech 2 | Complete the sentence | Doplň větu | 10 | les-b2-9 | b2s-l2-radio b2x-l2-stairs b2x-l2-night-market
 part: 10 = Listening 3 = Poslech 3 | Five speakers | Pět mluvčích | 5 | les-b2-10 | b2s-l3-jobs b2x-l3-mistakes b2x-l3-gifts
@@ -44,7 +44,7 @@ r: A reported question has *normal word order* and no *do*: He asked where I *li
 r: Every reporting verb has its own pattern: *suggest doing*, *refuse to do*, *advise somebody to do*. | Každé uvozovací sloveso má svou vazbu.
 x: She *denied taking* the money. | Popřela, že ty peníze vzala.
 x: He asked me *if I had* a car. | Zeptal se mě, jestli mám auto.
-learn: reported-q-gap repv-pattern-quiz
+learn: tell-reported-speech-quiz reported-q-gap repv-pattern-quiz
 use: Rewrite the sentence | Přepiš větu | repv-rewrite-gap
 
 - Part 1: choose the word | Část 1: vyber slovo
@@ -62,8 +62,36 @@ r: When a verb has two objects, English likes to start with *the person*: *I was
 r: *He is said to be* rich means: people say that he is rich. | He is said to be rich znamená: říká se, že je bohatý.
 x: The results *will be announced* next week. | Výsledky budou oznámeny příští týden.
 x: She *was offered* a job in Vienna. | Nabídli jí práci ve Vídni.
-learn: passive-b2-gap pas-two-objects-quiz
+learn: tell-passive-quiz passive-b2-gap pas-two-objects-quiz
 use: Rewrite the sentence | Přepiš větu | b2w-rewrite-1
+
+- So tired that, such a long day, old enough | So tired that, such a long day, old enough
+short: So, such, too, enough
+topic: topic-so-such-too-enough.html
+r: *So* stands before an adjective, *such* before a noun with an adjective: *so* cold, *such a* cold day. | So stojí před přídavným jménem, such před podstatným jménem s přídavným.
+r: *Enough* comes after an adjective and before a noun: old *enough*, *enough* money. | Enough stojí po přídavném jménu a před podstatným.
+r: *Too* means more than is good: it is *too* hot to eat. It does not mean “very”. | Too znamená příliš, víc, než je dobře. Neznamená velmi.
+x: It was *such a boring film that* we left. | Byl to tak nudný film, že jsme odešli.
+x: She isn’t *old enough to* drive. | Není dost stará na to, aby řídila.
+learn: so-such-b2-quiz so-such-mix-circle
+use: Rewrite the sentence | Přepiš větu | too-enough-write
+long: 1
+mark: 12
+
+- Part 3: change the word | Část 3: změň slovo
+kind: read
+short: Part 3
+lesson: les-b2-3
+learn: b2x-u3-zoo
+use: Spelling | Pravopis | words2-health-gap
+mark: 11
+
+- Ten words: character and behaviour | Deset slov: povaha a chování
+short: Character
+words: words2-character
+use: Change the word | Změň slovo | word-formation-b2-gap
+long: 1
+mark: 13
 
 - Part 5: a long text | Část 5: dlouhý text
 kind: read
@@ -72,9 +100,19 @@ lesson: les-b2-5
 learn: b2x-r5-repair
 use: Change the word | Změň slovo | b2w-change-1
 
+- One more exam part and old mistakes | Ještě jedna část zkoušky a staré chyby
+weak: 1
+mix: 3
+long: 1
+mark: 14
+
 check: own-1
 
 = Wishes and details | Přání a podrobnosti | say what you wish was different and add details to a sentence | říct, co by sis přál jinak, a přidat do věty podrobnosti | Travel and the media
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
 
 - Part 3: change the word | Část 3: změň slovo
 kind: read
@@ -94,6 +132,19 @@ x: If only we *had left* earlier! | Kéž bychom byli odešli dřív!
 learn: wish-past-gap wish-would-quiz
 use: Rewrite the sentence | Přepiš větu | wish-rewrite-write
 
+- I’d rather stay, I’d rather you stayed | Radši zůstanu, radši bych, abys zůstal
+short: Would rather, prefer
+topic: topic-would-rather-and-prefer.html
+r: *Would rather* + the verb without to: I’*d rather stay* at home. | Would rather + sloveso bez to: radši bych zůstal doma.
+r: When somebody else should do it, use the past: I’*d rather you stayed*. It is still about now. | Když to má udělat někdo jiný, použij minulý čas. Pořád jde o teď.
+r: *Prefer* + -ing + *to* + -ing: I *prefer walking to driving*. | Prefer + -ing + to + -ing: radši chodím, než jezdím autem.
+x: I’d rather *not* go out tonight. | Dnes večer bych radši nikam nešel.
+x: She’d rather we *didn’t tell* anybody. | Byla by radši, kdybychom to nikomu neříkali.
+learn: would-rather-b2-quiz wr-form-gap
+use: Rewrite the sentence | Přepiš větu | wr-fix-write
+long: 1
+mark: 12
+
 - Listening 1: short recordings | Poslech 1: krátké nahrávky
 kind: listen
 short: Listening 1
@@ -108,6 +159,13 @@ lesson: les-b2-2
 learn: b2x-u2-moving
 use: New words | Nová slova | words2-media-quiz
 
+- Ten words: family and relationships | Deset slov: rodina a vztahy
+short: Relationships
+words: words2-relationships
+use: Change the word | Změň slovo | wf-people-gap
+long: 1
+mark: 13
+
 - My dad, who is seventy, … | Můj táta, kterému je sedmdesát, …
 short: Who, which, whose
 topic: topic-relative-clauses.html
@@ -116,7 +174,7 @@ r: Extra information goes *between commas*, and there you can’t use *that*. | 
 r: *Which* after a comma can mean the whole idea: He was late, *which* made everybody angry. | Which po čárce může znamenat celou předchozí větu: což.
 x: The hotel *where* we stayed was quiet. | Hotel, kde jsme bydleli, byl klidný.
 x: I have two sisters, both *of whom* live abroad. | Mám dvě sestry a obě žijí v zahraničí.
-learn: relative-b2-gap rel-extra-quiz
+learn: tell-relative-clauses-quiz relative-b2-gap rel-extra-quiz
 use: Rewrite the sentence | Přepiš větu | b2w-rewrite-2
 
 - Listening 3: five speakers | Poslech 3: pět mluvčích
@@ -126,9 +184,19 @@ lesson: les-b2-10
 learn: b2x-l3-moving
 use: Spelling | Pravopis | words2-travel-gap
 
+- One more exam part and old mistakes | Ještě jedna část zkoušky a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
 check: schools-1
 
 = Join your ideas | Spoj svoje myšlenky | choose between -ing and to and join two ideas | vybrat mezi -ing a to a spojit dvě myšlenky | Feelings and the weather
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
 
 - Part 6: missing sentences | Část 6: chybějící věty
 kind: read
@@ -145,8 +213,21 @@ r: With *remember* and *stop* the form changes the meaning: I *stopped drinking*
 r: *Try doing* = see if it helps. *Try to do* = it is difficult, but you make an effort. | Try doing = zkus, jestli to pomůže. Try to do = snaž se, i když je to těžké.
 x: *Remember to lock* the door. | Nezapomeň zamknout dveře.
 x: I *remember locking* it. | Pamatuju si, že jsem zamkl.
-learn: ing-to-b2-quiz ito-preposition-gap
+learn: tell-ing-or-to-quiz ing-to-b2-quiz ito-preposition-gap
 use: Change the word | Změň slovo | b2w-change-3
+
+- I used to work, I’m used to working | Dřív jsem pracoval, jsem zvyklý pracovat
+short: Used to
+topic: topic-be-used-to-get-used-to.html
+r: *Used to do* = it was true in the past, but not now: I *used to live* in Brno. | Used to do = dřív to tak bylo, teď už ne.
+r: *Be used to doing* = it is normal for you: I’*m used to getting up* early. | Be used to doing = jsi na to zvyklý.
+r: *Get used to doing* = it is becoming normal: you’ll *get used to* it. | Get used to doing = zvykáš si.
+x: I*’m not used to driving* on the left. | Nejsem zvyklý jezdit vlevo.
+x: Did you *use to play* the piano? | Hrával jsi dřív na klavír?
+learn: b2-used-to-get-used-to beused-form-gap
+use: Rewrite the sentence | Přepiš větu | used-fix-write
+long: 1
+mark: 12
 
 - Listening 2: complete the sentence | Poslech 2: doplň větu
 kind: listen
@@ -162,6 +243,13 @@ lesson: les-b2-7
 learn: b2x-r7-languages
 use: Spelling | Pravopis | words2-feelings-gap
 
+- Ten words: school and learning | Deset slov: škola a učení
+short: School
+words: words2-education
+use: Change the word | Změň slovo | b2-word-formation
+long: 1
+mark: 13
+
 - Although, despite, due to, therefore | Although, despite, due to, therefore
 short: Linking words
 topic: topic-linking-words.html
@@ -170,7 +258,7 @@ r: The same with reasons: *because* + a sentence, *because of* or *due to* + a n
 r: *However* and *therefore* start a new sentence and take a comma. | However a therefore začínají novou větu a píše se za nimi čárka.
 x: *Despite being* tired, she finished the race. | I když byla unavená, závod doběhla.
 x: The flight was cancelled *due to* fog. | Let byl zrušen kvůli mlze.
-learn: b2-linking-quiz linking-reason-gap
+learn: tell-linking-words-quiz b2-linking-quiz linking-reason-gap
 use: Rewrite the sentence | Přepiš větu | b2w-rewrite-3
 
 - Listening 4: an interview | Poslech 4: rozhovor
@@ -179,6 +267,12 @@ short: Listening 4
 lesson: les-b2-11
 learn: b2x-l4-repair
 use: Spelling | Pravopis | words2-weather-gap
+
+- One more exam part and old mistakes | Ještě jedna část zkoušky a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
 
 check: schools-2
 
@@ -207,6 +301,27 @@ use: New words | Nová slova | words2-science-quiz
 weak: 3
 use: Spelling | Pravopis | words2-city-gap
 
+- The train had already left | Vlak už odjel
+short: Past perfect
+topic: topic-past-perfect.html
+r: *Had* + the third form = before another moment in the past: the train *had left* when we came. | Had + třetí tvar = dřív než něco jiného v minulosti.
+r: It isn’t for everything that happened long ago. With one action use the past simple: I *moved* here in 2010. | Nepoužívá se na všechno, co je dávno. Když jde jen o jednu věc, stačí minulý čas prostý.
+r: *Had been doing* shows how long something had been going on: she *had been waiting* for an hour. | Had been doing ukazuje, jak dlouho něco do té doby trvalo.
+x: I couldn’t pay, because I *had left* my wallet at home. | Nemohl jsem zaplatit, protože jsem nechal peněženku doma.
+x: It was the best film I *had ever seen*. | Byl to nejlepší film, jaký jsem do té doby viděl.
+learn: pperf-mistakes-circle pc-form-gap
+use: Rewrite the sentence | Přepiš větu | pperf-join-write
+long: 1
+mark: 12
+
+- Part 4: rewrite the sentence | Část 4: přepiš větu
+kind: read
+short: Part 4
+lesson: les-b2-4
+learn: b2x-u4-transform-4
+use: New words | Nová slova | words2-money-quiz
+mark: 11
+
 - It must have been the cat | To musela být kočka
 short: Must be, can’t be
 topic: topic-must-be-might-be-can-t-be.html
@@ -221,6 +336,19 @@ use: Rewrite the sentence | Přepiš větu | b2w-rewrite-4
 - One more part to gain points | Ještě jedna část, kde získáš body
 weak: 4
 use: Spelling | Pravopis | words2-science-gap
+
+- Ten words: the environment | Deset slov: životní prostředí
+short: Environment
+words: words2-environment
+use: Change the word | Změň slovo | make-verbs-gap
+long: 1
+mark: 13
+
+- One more exam part and old mistakes | Ještě jedna část zkoušky a staré chyby
+weak: 5
+mix: 3
+long: 1
+mark: 14
 
 check: first-1
 
@@ -249,6 +377,27 @@ use: New words | Nová slova | words2-arts-quiz
 weak: 3
 use: Spelling | Pravopis | words2-crime-gap
 
+- Insist on, apologise for, accuse of | Insist on, apologise for, accuse of
+short: Verb + preposition
+topic: topic-dependent-prepositions.html
+r: Many verbs and adjectives have *their own preposition*: insist *on*, good *at*, interested *in*. Learn them together. | Mnoho sloves a přídavných jmen má svou vlastní předložku. Uč se je dohromady.
+r: After the preposition the verb has *-ing*: she *apologised for being* late. | Po předložce má sloveso -ing.
+r: Some verbs need the person first: *accuse somebody of* doing it, *congratulate somebody on* it. | U některých sloves stojí nejdřív osoba.
+x: He *insisted on paying* for everybody. | Trval na tom, že zaplatí za všechny.
+x: Nobody *blamed her for* the mistake. | Nikdo jí tu chybu nevyčítal.
+learn: tell-dependent-prepositions-quiz dpv-verbs-gap
+use: Rewrite the sentence | Přepiš větu | dp-fix-write
+long: 1
+mark: 12
+
+- Part 3: change the word | Část 3: změň slovo
+kind: read
+short: Part 3
+lesson: les-b2-3
+learn: b2x-u3-notes
+use: New words | Nová slova | words2-clothes-quiz
+mark: 11
+
 - Put off, come up with, get over | Put off, come up with, get over
 short: Phrasal verbs
 topic: topic-phrasal-verbs.html
@@ -263,5 +412,18 @@ use: Rewrite the sentence | Přepiš větu | b2w-rewrite-5
 - One more part to gain points | Ještě jedna část, kde získáš body
 weak: 4
 use: Spelling | Pravopis | words2-arts-gap
+
+- Ten words: sport and free time | Deset slov: sport a volný čas
+short: Sport
+words: words2-sport
+use: Change the word | Změň slovo | adverb-twins-quiz
+long: 1
+mark: 13
+
+- One more exam part and old mistakes | Ještě jedna část zkoušky a staré chyby
+weak: 5
+mix: 3
+long: 1
+mark: 14
 
 check: first-2
