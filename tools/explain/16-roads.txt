@@ -4772,6 +4772,70 @@ listen-spelling-bee-b1|2|You hear: “while you empty it”|Má vyprázdnit myč
 listen-penfriends-b1|0|You hear: “It’s one o’clock here.”|Uslyšíš „one o’clock“.
 listen-penfriends-b1|1|You hear: “My folks have a house by the lake.”|Uslyšíš „by the lake“.
 listen-penfriends-b1|2|You hear: “he’s gotten much better”|Uslyšíš „much better“.
+mat-l1-everyday|0|The glasses are on his head, but the keys are still missing: “you can look for yours when we get back”.|Brýle má na hlavě, ale klíče pořád chybí.
+mat-l1-everyday|1|“I’ll have a burger”. The soup is gone and there is fish in the salad.|Dá si burger. Polévka došla a v salátu je ryba.
+mat-l1-everyday|2|“Bring your swimming things and meet me at the pool”.|Mají si vzít plavky a přijít k bazénu.
+mat-l1-everyday|3|“I drove a train for forty years”. The farm was only a summer job.|Čtyřicet let řídil vlak. Farma byla jen letní brigáda.
+mat-l1-plans|0|“There’s going to be a storm on Saturday night”. The sunshine was the old forecast.|Bude bouřka. Slunce slibovala stará předpověď.
+mat-l1-plans|1|He asks about the scarves and says “I’ll take the red one”.|Ptá se na šály a vezme si červenou.
+mat-l1-plans|2|“This is a hotel now”. He is still looking for the bank.|Jsou v hotelu, banku muž teprve hledá.
+mat-l1-plans|3|“I stepped back, fell down and hurt my arm”.|Uklouzla a poranila si ruku.
+mat-l2-bakery|0|“One of our customers had sent them a letter about us”.|Napsal tam jeden ze zákazníků.
+mat-l2-bakery|1|“I finished the course”.|Školu dokončila.
+mat-l2-bakery|2|“I planned to stay for two months”.|Plánovala zůstat dva měsíce.
+mat-l2-bakery|3|She was afraid, but “he just asked if he could have free bread”.|Bála se, ale on se jen zeptal, jestli bude mít chleba zadarmo.
+mat-l2-bakery|4|“People feel sorry for me, but I like it”.|Lidé ji litují, ale jí se to líbí.
+mat-l2-bakery|5|“He can’t bake at all”. He works with the customers.|Péct vůbec neumí, stará se o zákazníky.
+mat-l2-bakery|6|“What we really sell most is ordinary brown bread”.|Nejvíc se prodává obyčejný tmavý chléb.
+mat-l2-bakery|7|In the spring they are going to “start baking courses”.|Na jaře začnou kurzy pečení.
+mat-l3-lighthouse|0|“The lighthouse was built in eighteen fifty-two”. The year 1974 is about the light.|V roce 1852. Rok 1974 se týká světla.
+mat-l3-lighthouse|1|“There are a hundred and sixty-five steps”.|Sto šedesát pět.
+mat-l3-lighthouse|2|The lift “is only for food and luggage”.|Jen na jídlo a zavazadla.
+mat-l3-lighthouse|3|“Each of them has the name of a bird”. The ships were before.|Podle ptáků, dřív to byly lodě.
+mat-l3-lighthouse|4|“Breakfast is from eight to ten in the kitchen”.|V kuchyni.
+mat-l3-lighthouse|5|“We can lend you a bike, and that costs nothing”.|Kolo.
+mat-l3-lighthouse|6|“The horn goes off every thirty seconds”.|Každých třicet sekund.
+mat-l3-lighthouse|7|“M, A, double D, O, X”.|M, A, dvakrát D, O, X.
+mat-l1-weekend|0|The chicken was gone and the sandwich was frozen: “the man next to me gave me his banana”.|Kuře došlo a sendvič byl zmrzlý, soused jí dal banán.
+mat-l1-weekend|1|“He’s in the bath!”|Je ve vaně.
+mat-l1-weekend|2|He has the tent and the torch, but “I left my jumper at home”.|Stan i baterku má, ale zapomněl svetr.
+mat-l1-weekend|3|He says no to the others, “but I saw a small tortoise in the pet shop”.|Ostatní odmítne, ale viděl v obchodě želvu.
+mat-l1-town|0|“I gave my coat to you”, and there is something in the pocket.|Muž půjčil ženě kabát a peněženka byla v kapse.
+mat-l1-town|1|“The circus is in town” and there are plenty of tickets. The match is sold out.|Do cirkusu, lístků je dost. Fotbal je vyprodaný.
+mat-l1-town|2|“I’m going to be a cook”.|Bude kuchařka.
+mat-l1-town|3|“You can do that in the supermarket now”. The church only shows the way.|V supermarketu. Kostel jen ukazuje cestu.
+mat-l2-driver|0|“The doctor told him to stop”.|Lékař mu řekl, ať přestane.
+mat-l2-driver|1|“There’s one bus a day”, but it goes too early.|Jeden denně jezdí, ale moc brzy.
+mat-l2-driver|2|They had only one lesson together. Then “I found a teacher”.|Spolu měly jen jednu hodinu, pak si našla učitele.
+mat-l2-driver|3|She needed 62: “Most people need about forty-five”.|Potřebovala 62, většina lidí asi 45.
+mat-l2-driver|4|“I got all the questions right”.|Všechny otázky měla správně.
+mat-l2-driver|5|“He closes his eyes at every corner”.|V každé zatáčce zavírá oči.
+mat-l2-driver|6|They ate in the car “because it was raining”.|Jedli v autě, protože pršelo.
+mat-l2-driver|7|The children bought train tickets, but “I’m going to give them back”.|Děti koupily lístky na vlak, ona je vrátí.
+mat-l2-flatmates|0|“Two people have come to see it”.|Pokoj už viděli dva lidé.
+mat-l2-flatmates|1|“She’s found a job in Vienna”.|Našla si práci ve Vídni.
+mat-l2-flatmates|2|He needs the room on 25 February, and “that’s no problem”.|Potřebuje pokoj od 25. února a nevadí to.
+mat-l2-flatmates|3|“Electricity is extra, about thirty euros a month”.|Elektřina je navíc, asi 30 eur měsíčně.
+mat-l2-flatmates|4|“The photos make it look bigger”.|Na fotkách vypadá větší.
+mat-l2-flatmates|5|There is none in the room, but Daniel says “I’ve got one”.|V pokoji není, ale Daniel už jednu má.
+mat-l2-flatmates|6|Only “on Sundays”.|Jen v neděli.
+mat-l2-flatmates|7|Hannah is away, “but Chris will be here after three”.|Hannah bude pryč, po třetí tam bude Chris.
+mat-l3-chocolate|0|“Before that I was a dentist”.|Byl zubař.
+mat-l3-chocolate|1|“They made soap”.|Mýdlo.
+mat-l3-chocolate|2|“Two hundred and forty people work here”. More than 300 is only before Christmas.|240. Přes 300 jen před Vánocemi.
+mat-l3-chocolate|3|“Milk chocolate with nuts”. Sea salt is the guide’s favourite.|Ořechy. Mořskou sůl má rád průvodce.
+mat-l3-chocolate|4|“You’ll get a white hat, and you have to wear it all the time”.|Bílou čepici.
+mat-l3-chocolate|5|“An hour and a half”. You can also write 90 minutes.|Hodinu a půl. Můžeš napsat i 90 minutes.
+mat-l3-chocolate|6|“If you show your ticket, you’ll get a discount”.|Vstupenku.
+mat-l3-chocolate|7|“B, R, I, D, G, E, S”.|B, R, I, D, G, E, S.
+mat-l3-race|0|“On the last Sunday in June”.|V červnu.
+mat-l3-race|1|“The local hospital needed money for a new ambulance”.|Na novou sanitku.
+mat-l3-race|2|“Every team has five members”: four push and one lies in the bed.|Pět: čtyři tlačí a jeden leží.
+mat-l3-race|3|“That one has to wear pyjamas”.|Pyžamo.
+mat-l3-race|4|“A glass of milk” is four words, so write only milk.|Mléko. „A glass of milk“ jsou čtyři slova, stačí milk.
+mat-l3-race|5|“In front of the town hall”. Two words are enough.|Před radnicí. Stačí dvě slova: town hall.
+mat-l3-race|6|“The money will go to the children’s library this year”. The swimming pool was last year.|Dětská knihovna. Bazén byl loni.
+mat-l3-race|7|“J, A, C, O, B, S”.|J, A, C, O, B, S.
 b1x-l3-club|0|Six was at the start. “Now we have nearly forty”.|Šest jich bylo na začátku.
 b1x-l3-club|1|Tuesdays was the old day. “We meet on Thursdays”.|Úterý bylo dřív.
 b1x-l3-club|2|“We lend them to you”: the shoes.|Boty ti půjčí.
