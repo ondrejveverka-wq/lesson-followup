@@ -125,20 +125,20 @@ pron-gap|4|No noun follows, so ours, not our.|Nenásleduje podstatné jméno, pr
 pron-gap|5|A noun follows (bag), so your.|Následuje podstatné jméno (bag), proto your.
 pron-gap|6|I, so my. English has no word like the Czech svůj.|I, proto my. Angličtina nemá slovo jako svůj.
 pron-gap|7|After a verb, a woman is her.|Po slovese je žena her.
-wish-quiz|0|A wish about now goes one step back: I don't have, so I wish I had.|Přání o přítomnosti jde o krok zpět: I don't have, proto I wish I had.
-wish-quiz|1|A wish about the past: wish + had + past participle.|Přání o minulosti: wish + had + příčestí minulé.
+wish-quiz|0|You don’t have free time now. The wish is the opposite, one step back: had.|Teď volný čas nemáš. Přání je opak, o krok zpět: had.
+wish-quiz|1|You failed, and it’s over. The wish turns it around: had + third form.|Neuspěl jsi a je po všem. Přání to otáčí: had + třetí tvar.
 wish-quiz|2|Strong advice is had better + verb. It never changes to have better.|Důrazná rada je had better + sloveso. Nikdy ne have better.
-wish-quiz|3|You want someone to change what they do: would + verb.|Chcete, aby někdo změnil chování: would + sloveso.
+wish-quiz|3|He doesn’t listen, and it annoys you. You want him to change: would + verb.|Neposlouchá a tobě to vadí. Chceš, aby se změnil: would + sloveso.
 wish-quiz|4,7|After had better use the verb without to.|Po had better je sloveso bez to.
-wish-quiz|5|A habit of other people annoys you: wish + would.|Vadí vám zvyk jiných lidí: wish + would.
-wish-quiz|6|If only about now takes the past form: were.|If only o přítomnosti má minulý tvar: were.
-wish-gap|0|A wish about now takes past simple: I wish I lived.|Přání o přítomnosti má minulý čas: I wish I lived.
-wish-gap|1|It has already happened: wish + had + past participle.|Už se to stalo: wish + had + příčestí minulé.
+wish-quiz|5|The music is loud every night, and it annoys you: wish + would.|Hudba je každou noc nahlas a vadí ti to: wish + would.
+wish-quiz|6|You aren’t tall now. If only + past form says that it isn’t true: were.|Teď vysoký nejsi. If only + minulý tvar říká, že to není pravda: were.
+wish-gap|0|You don’t live by the sea, and you’d like to. A wish about now: wish + past simple.|Nebydlíš u moře a chtěl bys. Přání o přítomnosti: wish + minulý čas.
+wish-gap|1|You ate too much, and you’re sorry. A wish about the past: wish + had + third form.|Snědl jsi moc a mrzí tě to. Přání o minulosti: wish + had + třetí tvar.
 wish-gap|2,7|Had better + verb = you should do it now.|Had better + sloveso = měl bys to udělat.
-wish-gap|3|You don't know the answer now, so one step back: knew.|Odpověď teď neznáte, proto o krok zpět: knew.
-wish-gap|4|She can't play now. One step back from can is could.|Teď hrát neumí. O krok zpět od can je could.
-wish-gap|5|You want a change: wish + would + verb.|Chcete změnu: wish + would + sloveso.
-wish-gap|6|You did not bring it, that is past: had + past participle.|Nevzali jste ho, to je minulost: had + příčestí minulé.
+wish-gap|3|You don’t know the answer now. That’s why it goes one step back: knew.|Odpověď teď neznáš. Proto jde sloveso o krok zpět: knew.
+wish-gap|4|She can’t play, and she’d like to. One step back from can is could.|Hrát neumí a chtěla by. O krok zpět od can je could.
+wish-gap|5|It’s raining, and you want it to change: wish + would + verb.|Prší a chceš, aby se to změnilo: wish + would + sloveso.
+wish-gap|6|The umbrella is at home, and it’s too late. A wish about the past: had + third form.|Deštník je doma a už je pozdě. Přání o minulosti: had + třetí tvar.
 comp-gap|5|One river out of all in Africa: the + -est.|Jedna řeka ze všech v Africe: the + -est.
 comp-gap|6|Than = you compare two things: -er.|Than = porovnáváte dvě věci: -er.
 comp-gap|7|Bad is irregular: bad, worse, the worst.|Bad je nepravidelné: bad, worse, the worst.
@@ -268,8 +268,8 @@ causative-gap|0,1,2,3,4,5|Have or get + thing + past participle = somebody does 
 used-to-gap|0,4|True in the past, not now: used to, with -d.|Dřív to platilo, teď ne: used to, s -d.
 used-to-gap|1|After didn't the -d disappears: didn't use to.|Po didn't -d mizí: didn't use to.
 used-to-gap|2|After did the -d disappears: Did you use to.|Po did -d mizí: Did you use to.
-used-to-gap|3|After used to comes the basic verb.|Po used to je základní tvar slovesa.
-used-to-gap|5|The negative is didn't use to, without -d.|Zápor je didn't use to, bez -d.
+used-to-gap|3|He smoked before, and he doesn’t smoke now. After used to comes the basic verb.|Dřív kouřil a teď nekouří. Po used to je základní tvar slovesa.
+used-to-gap|5|Before: no coffee. Now: she loves it. The negative is didn’t use to, without -d.|Dřív jí káva nechutnala, teď ji miluje. Zápor je didn’t use to, bez -d.
 past-perfect-quiz|1|Before I went to Japan = earlier than another past action: had + past participle.|Before I went to Japan = dřív než jiný minulý děj: had + příčestí minulé.
 past-perfect-quiz|2|The work came first, the tiredness after: had worked.|Nejdřív práce, pak únava: had worked.
 past-perfect-quiz|4|By the time + past: the other action was already over: had escaped.|By the time + minulost: druhý děj už skončil: had escaped.

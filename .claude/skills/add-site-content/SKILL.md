@@ -19,6 +19,7 @@ in tools/topics/_sources.js, copied from the book itself, never from memory. Eve
 | Exercises, conversations | tools/roads/*-exercises.txt (format at top of tools/roads/build.js) | `node tools/roads/build.js` |
 | Listenings | tools/roads/*-listenings.txt | recording, see below |
 | Topic article | tools/topics/NAME.js (grammar) or NAME.txt (other), format in tools/topics/README.md | worksheet |
+| What the grammar tells you | tools/topics/_tells.txt (article) and tools/roads/46-tell-exercises.txt (exercise) | linked by itself |
 | Reasons after a mistake | tools/explain/*.txt, `slug\|place\|English\|Czech` | `node tools/explain-build.js --missing` |
 | Level labels | tools/seo/levels.js, TOPIC_BAND in build.js | one level or two neighbours |
 | Worksheet | own `wg:` lines or gap items | `ONLY=page-slug node tools/seo/worksheet.js`, then LOOK at the PNG |

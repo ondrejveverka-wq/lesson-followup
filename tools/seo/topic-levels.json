@@ -109,7 +109,7 @@
 "Speaking prompts":["A2","B1"],
 "Spelling and numbers":["A1","A2"],
 "Spelling rules":["A2","B1"],
-"Still, yet, already, even":["A2","B1"],
+"Still, yet, already, even":["B1"],
 "Subjunctive and reporting verbs":["C1"],
 "Technology and computers":["A2","B1"],
 "Telling the time":["A1","A2"],
@@ -130,11 +130,11 @@
 "Wedding":["A2"],
 "What's happening now?":["A1"],
 "What's happening right now?":["A1"],
-"Wishes":["B1","B2"],
+"Wishes":["B2"],
 "Word Drill":["A2","B1"],
 "Word formation":["B1","B2"],
 "Word order":["A1","A2"],
 "Words by theme":["B1","B2"],
 "Worth doing, afraid to do":["B1","B2"],
 "Would":["B1","B2"],
-"Would rather and prefer":["B1","B2"]}
+"Would rather and prefer":["B1"]}
