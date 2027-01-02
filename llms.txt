@@ -11,18 +11,18 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1937 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1963 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 467 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 809 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 835 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 325 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 424 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 388 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 432 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 396 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -36,7 +36,7 @@ Good to know:
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 136 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
-- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 55 exercises.
+- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 65 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 20 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 20 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 12 exercises.
@@ -113,7 +113,7 @@ Good to know:
 - [Rankings: first, second, third exercises](https://lessonfollowup.com/practice/topic-rankings-first-second-third.html): 7 exercises.
 - [Christmas toast: say a few words exercises](https://lessonfollowup.com/practice/topic-christmas-toast-say-a-few-words.html): 9 exercises.
 - [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 19 exercises.
-- [Maturita: exam practice exercises](https://lessonfollowup.com/practice/topic-maturita-exam-practice.html): 30 exercises.
+- [Maturita: exam practice exercises](https://lessonfollowup.com/practice/topic-maturita-exam-practice.html): 42 exercises.
 - [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 31 exercises.
 - [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 13 exercises.
 - [B1 Preliminary for Schools exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-for-schools.html): 9 exercises.
@@ -175,7 +175,7 @@ Good to know:
 - [Spelling rules exercises](https://lessonfollowup.com/practice/topic-spelling-rules.html): 10 exercises.
 - [American and British grammar exercises](https://lessonfollowup.com/practice/topic-american-and-british-grammar.html): 10 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 10 exercises.
-- [Words by theme exercises](https://lessonfollowup.com/practice/topic-words-by-theme.html): 52 exercises.
+- [Words by theme exercises](https://lessonfollowup.com/practice/topic-words-by-theme.html): 66 exercises.
 - [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
 ## Digital lessons
@@ -1099,6 +1099,16 @@ Good to know:
 - [Maturita Part 8: which workshop?](https://lessonfollowup.com/practice/e/mat-8-gifts.html): Reading, Maturita: exam practice. Choose the best workshop for each person. Two workshops are not needed.
 - [Maturita Part 7: my grandfather’s clock](https://lessonfollowup.com/practice/e/mat-7-clock.html): Reading, Maturita: exam practice. Read the text. Choose the right answer for each question.
 - [Maturita Part 8: which city tour?](https://lessonfollowup.com/practice/e/mat-8-tours.html): Reading, Maturita: exam practice. Choose the best tour for each person. Two tours are not needed.
+- [Maturita Part 5: five texts about a town](https://lessonfollowup.com/practice/e/mat-5-town.html): Reading, Maturita: exam practice. Read the five texts. Choose the right answer for each question.
+- [Maturita Part 5: five texts about school](https://lessonfollowup.com/practice/e/mat-5-school.html): Reading, Maturita: exam practice. Read the five texts. Choose the right answer for each question.
+- [Maturita Part 5: five texts from the road](https://lessonfollowup.com/practice/e/mat-5-travel.html): Reading, Maturita: exam practice. Read the five texts. Choose the right answer for each question.
+- [Maturita Part 6: a week on a farm](https://lessonfollowup.com/practice/e/mat-6-farm.html): Reading, Maturita: exam practice. Read the text. Is each sentence true or false?
+- [Maturita Part 6: the school on a ship](https://lessonfollowup.com/practice/e/mat-6-ferry.html): Reading, Maturita: exam practice. Read the text. Is each sentence true or false?
+- [Maturita Part 6: the night market](https://lessonfollowup.com/practice/e/mat-6-market.html): Reading, Maturita: exam practice. Read the text. Is each sentence true or false?
+- [Maturita Part 7: letters to a stranger](https://lessonfollowup.com/practice/e/mat-7-letters.html): Reading, Maturita: exam practice. Read the text. Choose the right answer for each question.
+- [Maturita Part 8: a room to rent](https://lessonfollowup.com/practice/e/mat-8-rooms.html): Reading, Maturita: exam practice. Choose the best room for each person. Two rooms are not needed.
+- [Maturita Part 8: a present for somebody](https://lessonfollowup.com/practice/e/mat-8-presents.html): Reading, Maturita: exam practice. Choose the best present for each person. Two presents are not needed.
+- [Maturita Part 8: who can help where?](https://lessonfollowup.com/practice/e/mat-8-volunteers.html): Reading, Maturita: exam practice. Choose the best place to help for each person. Two places are not needed.
 - [For Schools, Part 2: choosing an after-school club](https://lessonfollowup.com/practice/e/b1s-r2-clubs.html): Reading, B1 Preliminary for Schools. Choose the best club for each student. Three clubs are not needed.
 - [For Schools, Part 3: the dog at our school](https://lessonfollowup.com/practice/e/b1s-r3-dog.html): Reading, B1 Preliminary for Schools. Read the text. Choose the right answer for each question.
 - [For Schools, Part 4: the cake sale](https://lessonfollowup.com/practice/e/b1s-r4-bake.html): Reading, B1 Preliminary for Schools. Five sentences are missing from the text. Choose the right sentence for each gap. Three are not needed.
@@ -1625,6 +1635,20 @@ Good to know:
 - [Society: write the word](https://lessonfollowup.com/practice/e/words-society-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
 - [Nature and geography: choose the word](https://lessonfollowup.com/practice/e/words-nature-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
 - [Nature and geography: write the word](https://lessonfollowup.com/practice/e/words-nature-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Feelings and character: choose the word](https://lessonfollowup.com/practice/e/words-feelings-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Feelings and character: write the word](https://lessonfollowup.com/practice/e/words-feelings-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Weather: choose the word](https://lessonfollowup.com/practice/e/words-weather-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Weather: write the word](https://lessonfollowup.com/practice/e/words-weather-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Technology: choose the word](https://lessonfollowup.com/practice/e/words-tech-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Technology: write the word](https://lessonfollowup.com/practice/e/words-tech-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [In the town: choose the word](https://lessonfollowup.com/practice/e/words-town-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [In the town: write the word](https://lessonfollowup.com/practice/e/words-town-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Culture and media: choose the word](https://lessonfollowup.com/practice/e/words-culture-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Culture and media: write the word](https://lessonfollowup.com/practice/e/words-culture-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Clothes and looks: choose the word](https://lessonfollowup.com/practice/e/words-clothes-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Clothes and looks: write the word](https://lessonfollowup.com/practice/e/words-clothes-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Plans and problems: choose the word](https://lessonfollowup.com/practice/e/words-plans-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Plans and problems: write the word](https://lessonfollowup.com/practice/e/words-plans-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
 - [Reading Part 1: notices and messages (1)](https://lessonfollowup.com/practice/e/b1x-r1-notices-1.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 1: notices and messages (2)](https://lessonfollowup.com/practice/e/b1x-r1-notices-2.html): Multiple choice, B1 Preliminary: exam practice. Read the short text. Choose the sentence that means the same.
 - [Reading Part 5: a garden on the roof](https://lessonfollowup.com/practice/e/b1x-r5-garden.html): Multiple choice, B1 Preliminary: exam practice. The sentences go in text order. Choose the word that fits each gap.
@@ -1652,6 +1676,8 @@ Good to know:
 - [What does it tell you? Must, might, should](https://lessonfollowup.com/practice/e/tell-modal-verbs-quiz.html): Multiple choice, Modal verbs. Read what somebody says. What do you know now?
 - [What does it tell you? Who said what](https://lessonfollowup.com/practice/e/tell-reported-speech-quiz.html): Multiple choice, Reported speech. Read what somebody says. What do you know now?
 - [What does it tell you? Much, many, a few](https://lessonfollowup.com/practice/e/tell-much-many-quiz.html): Multiple choice, Countable and uncountable. Read what somebody says. What do you know now?
+- [Maturita Part 9: my first day in a bakery](https://lessonfollowup.com/practice/e/mat-9-bakery.html): Multiple choice, Maturita: exam practice. The sentences go in text order. Choose the word that fits each gap.
+- [Maturita Part 10: the wrong concert](https://lessonfollowup.com/practice/e/mat-10-concert.html): Gap fill, Maturita: exam practice. The sentences go in text order. Write one word in each gap.
 - [I’m used to it: what does it mean?](https://lessonfollowup.com/practice/e/beused-meaning-quiz.html): Multiple choice, Be used to, get used to. Read the sentence and choose the meaning.
 - [It was like that, or it is normal?](https://lessonfollowup.com/practice/e/beused-then-now-circle.html): Choose the right form, Be used to, get used to. Look at the end of the sentence. Then tap the right words.
 - [A new life in a village](https://lessonfollowup.com/practice/e/beused-new-town-dialogue.html): Conversation, Be used to, get used to. Fill the gaps with be, get or used in the right form.
