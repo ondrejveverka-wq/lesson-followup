@@ -780,5 +780,22 @@ add("b2x-r7-nocar", "B2 First: exam practice", "Reading Part 7: life without a c
   {"q": "Who followed a piece of advice?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo se řídil něčí radou?"},
   {"q": "Who was very unhappy because something often didn’t work?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo byl nešťastný, protože něco často nefungovalo?"}
 ]);
+add("b2x-r7-cooks", "B2 First: exam practice", "Reading Part 7: a meal that went wrong", "Which person says each thing? Choose A, B, C or D. You can use a letter more than once.", [
+  "A. Dagmar. I had invited my boss to dinner and I wanted to impress him, so I made something from a French book that took two days. Then I tasted it and threw it in the bin. There were forty minutes left. I boiled some potatoes, put butter and salt on the table, and told him the truth. He ate three plates. He said that his wife was a wonderful cook and that he hadn’t had a potato with butter for eleven years. I still have the French book. It’s under one leg of the kitchen table.",
+  "B. Ivo. There were four of us in two tents, and I was responsible for the food, because I’d talked about my cooking all the way there. I had brought everything except matches. You can eat cold beans, but you can’t eat dry rice. So I walked to the nearest tent and asked. They were a family from Portugal on their last evening, and they had far too much fish. We sat with them until two in the morning. My friends say that it was the best meal I’ve ever made.",
+  "C. Renata. I was nineteen and I worked in a hotel kitchen, and I put salt in the chocolate cream instead of sugar, for a hundred and twenty people. The chef tasted it, closed his eyes and didn’t shout. He asked me what I thought we should do. Nobody had ever asked me that before. We served fruit, and he told the guests that it had been his decision. I run my own kitchen now. When somebody makes a mistake, I close my eyes for a moment, and then I ask them.",
+  "D. Marek. My daughter wanted to cook for my birthday. She was six, and nobody was allowed to help. It was a soup with pasta, strawberries and, I think, toothpaste. She watched me while I was eating it. I finished the plate and asked for a little more, which was a mistake, because she has made it every year since then. She’s seventeen now, and she knows. And I know that she knows. But neither of us is going to be the one who stops."
+], [
+  {"q": "Who forgot to bring something important?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo zapomněl vzít něco důležitého?"},
+  {"q": "Who was protected by a boss?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Koho podržel šéf?"},
+  {"q": "Who had to pretend to like the food?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo musel předstírat, že mu jídlo chutná?"},
+  {"q": "Who served something very simple in the end?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo nakonec podával něco úplně jednoduchého?"},
+  {"q": "Who got help from strangers?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Komu pomohli cizí lidé?"},
+  {"q": "Whose meal has become a tradition?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Čí jídlo se stalo tradicí?"},
+  {"q": "Who treats people in the way that somebody once treated them?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo se k lidem chová tak, jak se kdysi někdo zachoval k němu?"},
+  {"q": "Whose guest enjoyed something that he never gets at home?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Čí host si pochutnal na něčem, co doma nedostává?"},
+  {"q": "Who had talked too much about their own skills?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo se moc chlubil tím, co umí?"},
+  {"q": "Who uses a book for something that it wasn’t made for?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo používá knihu k něčemu, k čemu není určená?"}
+]);
 Object.assign(window.EXERCISES = window.EXERCISES || {}, ADD);
 })();

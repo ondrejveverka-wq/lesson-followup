@@ -43584,6 +43584,74 @@ const ADD = {
    }
   ]
  },
+ "b2x-u2-seeds": {
+  "type": "gap",
+  "level": "B2",
+  "pack": "B2 First: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "b2 first: exam practice"
+  ],
+  "title": "Use of English Part 2: seeds in the ice",
+  "description": "The sentences go in text order. Write one word in each gap.",
+  "instructions": "The sentences go in text order. Write one word in each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "On an island in the Arctic, not ___ from the North Pole, there is a store with more than a million bags of seeds.",
+    "answer": [
+     "far"
+    ]
+   },
+   {
+    "text": "It was built inside a mountain so ___ the seeds stay cold even without electricity.",
+    "answer": [
+     "that"
+    ]
+   },
+   {
+    "text": "The seeds come from almost ___ country in the world.",
+    "answer": [
+     "every",
+     "each"
+    ]
+   },
+   {
+    "text": "If a plant disappears because of a war ___ a flood, farmers can start again.",
+    "answer": [
+     "or"
+    ]
+   },
+   {
+    "text": "Nobody expected that the store ___ be needed so soon.",
+    "answer": [
+     "would",
+     "might"
+    ]
+   },
+   {
+    "text": "Yet in 2015 scientists had to take some of the seeds ___, because a seed bank in Syria could no longer be used.",
+    "answer": [
+     "out",
+     "back",
+     "away"
+    ]
+   },
+   {
+    "text": "They planted them in other countries, and two years ___ they sent new seeds back to the island.",
+    "answer": [
+     "later"
+    ]
+   },
+   {
+    "text": "Visitors can’t go inside, ___ is a pity, because everybody would like to see it.",
+    "answer": [
+     "which"
+    ]
+   }
+  ]
+ },
  "beused-meaning-quiz": {
   "type": "quiz",
   "level": "B1",
