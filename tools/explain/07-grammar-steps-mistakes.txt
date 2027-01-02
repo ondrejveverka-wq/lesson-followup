@@ -46,13 +46,13 @@ steps-can-1|7|Can never takes -s.|Can nikdy nemá -s.
 steps-can-2|0,5|Can + basic verb. No -s and no to.|Can + základní tvar. Bez -s a bez to.
 steps-can-2|1,3,7|Can't + basic verb, without to.|Can't + základní tvar, bez to.
 steps-can-2|2,4,6|In a question can stands before the person. No do.|V otázce je can před osobou. Bez do.
-steps-pc-1|0|Right now: is + verb + -ing. You need both parts.|Právě teď: is + sloveso + -ing. Obě části jsou nutné.
+steps-pc-1|0|The person is asleep at this moment, so be quiet: is + sleeping.|Právě teď spí, proto ticho: is + sleeping.
 steps-pc-1|1,7|In a question are comes before you.|V otázce je are před you.
-steps-pc-1|2|The negative is I'm not + -ing. No don't here.|Zápor je I'm not + -ing. Bez don't.
+steps-pc-1|2|The TV is on, but I'm not looking at it now: 'm not + -ing. No don't here.|Televize běží, ale já se teď nedívám: 'm not + -ing. Žádné don't.
 steps-pc-1|3|Are + -ing, and sit doubles the t: sitting.|Are + -ing a sit zdvojí t: sitting.
 steps-pc-1|4|Look! = it is happening now: is snowing.|Look! = děje se to teď: is snowing.
 steps-pc-1|5|In a question is comes before she. No does with -ing.|V otázce je is před she. S -ing není does.
-steps-pc-1|6|Call you back = we are eating right now: are having.|Call you back = právě jíme: are having.
+steps-pc-1|6|We are in the middle of eating, so we can't talk: are having.|Zrovna jíme, a tak nemůžeme mluvit: are having.
 steps-pc-2|0,3|Am, is, are + verb + -ing.|Am, is, are + sloveso + -ing.
 steps-pc-2|1,4|Not goes after am or is: I'm not, it isn't.|Not je za am nebo is: I'm not, it isn't.
 steps-pc-2|2|Are you + -ing.|Are you + -ing.
@@ -121,13 +121,13 @@ steps-goingto-2|0,3,6|Am, is, are + going to + basic verb.|Am, is, are + going t
 steps-goingto-2|1,5|Not goes after am, is, are: I'm not, they aren't.|Not je za am, is, are: I'm not, they aren't.
 steps-goingto-2|2|Are + you + going to + verb.|Are + you + going to + sloveso.
 steps-goingto-2|4,7|Question word + is or are + person + going to.|Tázací slovo + is nebo are + osoba + going to.
-steps-pp-1|0|Your whole life up to now: have + never + past participle. Only one negative.|Celý život až dosud: have + never + příčestí minulé. Jen jeden zápor.
-steps-pp-1|1|Ever = in your whole life: have + been.|Ever = za celý život: have + been.
+steps-pp-1|0|Snow would be new for me, in my whole life up to now: have never + past participle. Only one negative.|Sníh by pro mě byl nový, za celý život až doteď: have never + příčestí minulé. Jen jeden zápor.
+steps-pp-1|1|The person asks about your whole life, not about one trip: Have you ever been.|Ptá se na celý tvůj život, ne na jednu cestu: Have you ever been.
 steps-pp-1|2|She takes has, and the third form is written.|She má has a třetí tvar je written.
-steps-pp-1|3|Not yet, and we takes have: haven't finished.|Not yet a we má have: haven't finished.
+steps-pp-1|3|The work is still going on, the end comes later: haven't finished. We takes have.|Práce ještě trvá, konec teprve přijde: haven't finished. K we patří have.
 steps-pp-1|4|My dad = he: has.|My dad = he: has.
 steps-pp-1|5|Have you …? Yes, I have. The answer repeats the helper.|Have you …? Yes, I have. Odpověď opakuje pomocné sloveso.
-steps-pp-1|6|After have comes the past participle: lived.|Po have je příčestí minulé: lived.
+steps-pp-1|6|They still live here: have + past participle, lived.|Pořád tu bydlí: have + příčestí minulé, lived.
 steps-pp-1|7|In a question about your life use ever. Never is negative.|V otázce o životních zkušenostech je ever. Never je zápor.
 steps-pp-2|0|Have you ever + past participle: ride, rode, ridden.|Have you ever + příčestí minulé: ride, rode, ridden.
 steps-pp-2|1|Three times in your life up to now: have been.|Třikrát za život dosud: have been.
@@ -137,13 +137,13 @@ steps-pp-2|4|Before = some time up to now: have met.|Before = někdy předtím a
 steps-pp-2|5|Have + never + past participle, with no second not.|Have + never + příčestí minulé, bez druhého not.
 steps-pp-2|6|Lose, lost, lost: Have you ever lost.|Lose, lost, lost: Have you ever lost.
 steps-pp-2|7|My parents = they: have. See, saw, seen.|My parents = they: have. See, saw, seen.
-steps-pp-past-1|0|In 2018 says when, so past simple.|In 2018 říká kdy, proto minulý prostý čas.
-steps-pp-past-1|1|Ever = in your life, no exact time: have + seen.|Ever = za život, bez přesného času: have + seen.
+steps-pp-past-1|0|The trip is over, and in 2018 says when: past simple, went.|Cesta skončila a in 2018 říká kdy: minulý prostý, went.
+steps-pp-past-1|1|At any time in your life, when doesn't matter: have + seen.|Kdykoli v životě, na tom kdy nezáleží: have + seen.
 steps-pp-past-1|2|She can't find them now, the result matters: has lost.|Nemůže je najít teď, jde o výsledek: has lost.
 steps-pp-past-1|3|When asks for the exact time: past simple with did.|When se ptá na přesný čas: minulý čas s did.
-steps-pp-past-1|4|Many times up to now, no exact time: have been.|Mnohokrát až dosud, bez přesného času: have been.
+steps-pp-past-1|4|We know the place well. It doesn't say when we went: have been.|To místo dobře známe. Kdy jsme tam byli, věta neříká: have been.
 steps-pp-past-1|5|Last winter says when, so past simple.|Last winter říká kdy, proto minulý prostý čas.
-steps-pp-past-1|6|Not yet = up to now: haven't seen.|Not yet = až dosud: haven't seen.
+steps-pp-past-1|6|The film is still waiting for me: haven't seen + yet.|Film mě teprve čeká: haven't seen + yet.
 steps-pp-past-1|7|Two years ago says when, so past simple: went.|Two years ago říká kdy, proto minulý čas: went.
 steps-pp-past-2|0,2,4,6|Ever = in your life, no exact time: Have you ever + past participle.|Ever = za život, bez přesného času: Have you ever + příčestí minulé.
 steps-pp-past-2|1,3,5|Now you ask about that one time: did + basic verb.|Teď se ptáte na tu jednu událost: did + základní tvar.
@@ -194,8 +194,8 @@ mfy-livecam-write-b2|4|As a result starts a new sentence and has a comma after i
 mfy-livecam-write-b2|5|Owing to + noun: its infrared light, no verb.|Owing to + podstatné jméno: its infrared light, bez slovesa.
 mfy-livecam-write-b2|6|After provided that use the present: your connection is.|Po provided that je přítomný čas: your connection is.
 mfy-livecam-write-b2|7|Moreover starts a new sentence and has a comma after it.|Moreover začíná novou větu a je za ním čárka.
-past-perfect-cont-quiz-b2|3|It went on all night before you saw the wet ground: had been + -ing.|Pršelo celou noc, než jste viděli mokrou zem: had been + -ing.
-past-perfect-cont-quiz-b2|5|Since 6 a.m. up to that moment = a long action before: had been + -ing.|Since 6 a.m. až do té chvíle = dlouhý předchozí děj: had been + -ing.
+past-perfect-cont-quiz-b2|3|We saw only the water. The rain came before, for a long time: had been raining.|Viděli jsme jen mokrou zem. Dlouhý déšť byl předtím: had been raining.
+past-perfect-cont-quiz-b2|5|You hear why she was tired: hours of work before that moment. Had been + -ing.|Říká, proč byla unavená: hodiny práce před tou chvílí. Had been + -ing.
 past-perfect-cont-quiz-b2|6|How long + before you moved: had you been + -ing.|How long + before you moved: had you been + -ing.
 inversion-quiz-c1|0|Never at the start: helper before the subject, have I seen.|Never na začátku: pomocné sloveso před podmětem, have I seen.
 inversion-quiz-c1|1|Not only at the start turns the order. The second part is past (forgot), so was he.|Not only na začátku obrátí slovosled. Forgot ukazuje na minulost: was he.
@@ -459,9 +459,9 @@ b2-relative-clauses|2,6|The son or the engine belongs to it: whose, also for thi
 b2-relative-clauses|3|I was born there: where.|Narodil jsem se tam: where.
 b2-relative-clauses|5|After a comma use which for a thing, never that.|Po čárce je u věci which, nikdy that.
 b2-relative-clauses|7|After everything, something, nothing use that, never what.|Po everything, something, nothing je that, nikdy what.
-b2-used-to-get-used-to|0|A past habit: used to + verb, with no be.|Minulý zvyk: used to + sloveso, bez be.
-b2-used-to-get-used-to|1|It's normal for me = be used to + -ing.|Je to pro mě normální = be used to + -ing.
-b2-used-to-get-used-to|2|It became normal step by step: get used to.|Postupně jsem si zvykl: get used to.
+b2-used-to-get-used-to|0|I played as a child, I don't play now: used to + verb, with no be.|Hrál jsem jako dítě, teď už ne: used to + sloveso, bez be.
+b2-used-to-get-used-to|1|Early mornings aren't hard for me any more: be used to + -ing.|Brzké vstávání už mi nevadí: be used to + -ing.
+b2-used-to-get-used-to|2|First the cold was hard, after a month it was normal: get used to.|Nejdřív mi zima vadila, po měsíci už byla normální: get used to.
 b2-used-to-get-used-to|3,6|After did and didn't: use to, without -d.|Po did a didn't: use to, bez -d.
 b2-used-to-get-used-to|5,7|After get used to use -ing, because to is a preposition here.|Po get used to je -ing, protože to je tu předložka.
 b2-spot-the-error|0|Last year says when, so past simple: went.|Last year říká kdy, proto minulý prostý čas: went.
@@ -511,18 +511,24 @@ c1-error-hunt|4|Look forward to + -ing.|Look forward to + -ing.
 c1-error-hunt|5|Would rather + another person + past form.|Would rather + jiná osoba + minulý tvar.
 c1-error-hunt|6|After had use the past participle: known.|Po had je příčestí minulé: known.
 c1-error-hunt|7|It is high time + past form: we left.|It is high time + minulý tvar: we left.
-ppc-mistakes-circle|0,1,2,4|It started in the past and still goes on: have been + -ing.|Začalo to v minulosti a trvá to dál: have been + -ing.
+ppc-mistakes-circle|0|I still live here: have been living. Am living doesn't go with since.|Pořád tu bydlím: have been living. Am living se se since nepojí.
+ppc-mistakes-circle|1|You are still learning, and the person asks about the time up to now: have you been learning.|Pořád se učíš a ptá se na dobu až doteď: have you been learning.
+ppc-mistakes-circle|2|She started three years ago and still works here: has been working.|Začala před třemi lety a pořád tu pracuje: has been working.
+ppc-mistakes-circle|4|The waiting began at seven and we are still here: have been waiting.|Čekáme od sedmi a pořád tu stojíme: have been waiting.
 ppc-mistakes-circle|3|All day and still raining: has been + -ing.|Celý den a pořád prší: has been + -ing.
-ppc-mistakes-circle|5|Know is a state, not an action, so no -ing: have known.|Know je stav, ne činnost, proto bez -ing: have known.
-pastcont-form-gap|0|I takes was, and at eight the cooking was in progress.|I má was a v osm vaření právě probíhalo.
+ppc-mistakes-circle|5|We met ten years ago and I still know her: have known. Know is a state, so no -ing.|Poznali jsme se před deseti lety a pořád ji znám: have known. Know je stav, proto bez -ing.
+pastcont-form-gap|0|At eight the dinner wasn't ready, I was in the middle of it: was cooking.|V osm večeře ještě nebyla hotová, zrovna jsem ji vařil: was cooking.
 pastcont-form-gap|1|They takes were: weren't + -ing.|They má were: weren't + -ing.
 pastcont-form-gap|2|After were use -ing: doing.|Po were je -ing: doing.
-pastcont-form-gap|3|In progress when I came in: was + -ing.|Probíhalo to, když jsem vešel: was + -ing.
-pastcont-form-gap|4|We takes were, and the game was in progress.|We má were a hra právě probíhala.
+pastcont-form-gap|3|The call started before I came in: was talking.|Hovor začal dřív, než jsem vešel: was talking.
+pastcont-form-gap|4|The game started before the rain: were playing.|Zápas začal dřív než déšť: were playing.
 pastcont-form-gap|5|All morning = it went on: was + -ing.|All morning = trvalo to: was + -ing.
-pastcont-interrupted-quiz|0,1,3|The long action was in progress when the short one happened: was or were + -ing.|Dlouhý děj probíhal, když přišel krátký: was nebo were + -ing.
+pastcont-interrupted-quiz|0|First I was on my way, then the snow came: was walking.|Nejdřív jsem byl na cestě, pak začalo sněžit: was walking.
+pastcont-interrupted-quiz|1|They fell asleep before we got home: were sleeping.|Usnuly dřív, než jsme přišli domů: were sleeping.
+pastcont-interrupted-quiz|3|The knock came in the middle of dinner: were having.|Někdo zaklepal uprostřed večeře: were having.
 pastcont-interrupted-quiz|2|Finding it is one short moment: past simple.|Najít ji je jeden okamžik: minulý prostý čas.
-pastcont-mistakes-circle|0,3|In progress when something short happened: was or were + -ing.|Probíhalo to, když se stalo něco krátkého: was nebo were + -ing.
+pastcont-mistakes-circle|0|The call came in the middle of my reading: was reading.|Zavolal jsi, když jsem měl rozečteno: was reading.
+pastcont-mistakes-circle|3|The dinner started before the dark: were having.|Večeře začala dřív, než zhasla světla: were having.
 pastcont-mistakes-circle|1|Weren't + -ing. Not goes after were.|Weren't + -ing. Not je až za were.
 pastcont-mistakes-circle|2|In a question were comes before you.|V otázce je were před you.
 pastcont-mistakes-circle|4|He takes was: was + -ing.|He má was: was + -ing.

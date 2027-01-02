@@ -36,34 +36,34 @@ ing-to-b2-gap|6|Be used to is followed by -ing.|Za be used to následuje -ing.
 ing-to-b2-gap|7|It's no use is followed by -ing.|Za it's no use následuje -ing.
 ing-to-b2-gap|8|Seem is followed by to + verb.|Za seem následuje to + sloveso.
 ing-to-b2-gap|9|Avoid is followed by -ing.|Za avoid následuje -ing.
-future-past-quiz|0|Was going to shows a plan in the past that did not happen.|Was going to ukazuje plán v minulosti, který se nestal.
-future-past-quiz|4|Would describes the future seen from a past moment.|Would popisuje budoucnost z pohledu minulosti.
-future-past-quiz|6|After promised (past) we use would: he promised he would.|Po promised (minulost) použijeme would: he promised he would.
-future-past-quiz|7|Believed is past, so the future becomes would reach.|Believed je minulost, budoucnost se mění na would reach.
-future-past-gap|0|About to + verb means very soon: she was about to get on.|About to + sloveso znamená za chvíli: she was about to get on.
-future-past-gap|1|Due to means scheduled: due to start.|Due to znamená naplánováno: due to start.
-future-past-gap|2|Would shows a prediction in the past: I knew you would like it.|Would ukazuje předpověď v minulosti: I knew you would like it.
-future-past-gap|3|Plural subject in the past: they were going to.|Množné číslo v minulosti: they were going to.
+future-past-quiz|0|I planned to call you, but I didn't: was going to.|Chtěl jsem ti zavolat, ale nezavolal jsem: was going to.
+future-past-quiz|4|In 1865 this was still the future, today we know it happened: would.|V roce 1865 to byla ještě budoucnost, dnes víme, že se to stalo: would.
+future-past-quiz|6|His words were “I will never be late again”. After promised, will becomes would.|Řekl: „I will never be late again.“ Po promised se will mění na would.
+future-past-quiz|7|He thought “I will reach Asia”, and he was wrong: after believed, will becomes would.|Myslel si „I will reach Asia“ a mýlil se: po believed se will mění na would.
+future-past-gap|0|One more second and she would have been on the bus: was about to.|Ještě vteřina a byla by v autobuse: was about to.
+future-past-gap|1|Nine o'clock was the official time, but the meeting didn't start then: was due to.|V devět to mělo oficiálně začít, ale nezačalo: was due to.
+future-past-gap|2|Before you read it, I was sure: “You will like it.” In the past, will becomes would.|Ještě než jsi ji četl, byl jsem si jistý: „You will like it.“ V minulosti se will mění na would.
+future-past-gap|3|They planned it, but they didn't buy the house: were going to.|Měli to v plánu, ale dům nekoupili: were going to.
 future-past-gap|4|Future seen from the past: nobody guessed he would become.|Budoucnost z minulosti: nobody guessed he would become.
-future-past-gap|5|I with the past takes was: I was going to.|I v minulosti bere was: I was going to.
-future-past-gap|6|Supposed to means expected: supposed to be.|Supposed to znamená očekávalo se: supposed to be.
+future-past-gap|5|I planned it, but I haven't done it: was going to.|Měl jsem to v plánu, ale neudělal jsem to: was going to.
+future-past-gap|6|They wanted people to laugh, but nobody did: was supposed to.|Lidé se měli smát, ale nikdo se nesmál: was supposed to.
 future-past-gap|7|Said is past, so will changes to would.|Said je minulost, will se mění na would.
-future-past-gap|8|On the point of + -ing means about to.|On the point of + -ing znamená těsně před.
-ps-pc-quiz|1|A permanent job or fact: present simple.|Trvalá práce nebo fakt: přítomný prostý.
-ps-pc-quiz|2|A habit (every morning): present simple.|Zvyk (každé ráno): přítomný prostý.
-ps-pc-quiz|3|Happening right now: present continuous.|Děje se právě teď: přítomný průběhový.
-ps-pc-quiz|4|Usually shows a routine: present simple.|Usually ukazuje rutinu: přítomný prostý.
-ps-pc-quiz|7|Now means present continuous: What are you doing?|Now znamená přítomný průběhový: What are you doing?
-ps-pc-quiz|8|A general question about taste: present simple with do.|Obecná otázka na vkus: přítomný prostý s do.
-ps-pc-quiz|9|At the moment means present continuous.|At the moment znamená přítomný průběhový.
-ps-pc-gap|0|A fact about where he lives: present simple, he lives.|Fakt o bydlišti: přítomný prostý, he lives.
-ps-pc-gap|1|Happening now: am talking.|Děje se teď: am talking.
-ps-pc-gap|2|Never shows a habit: present simple, she eats.|Never ukazuje zvyk: přítomný prostý, she eats.
-ps-pc-gap|3|Happening now, so present continuous: are laughing.|Děje se teď, proto průběhový: are laughing.
-ps-pc-gap|4|Now: present continuous negative: isn't raining.|Teď: záporný průběhový: isn't raining.
-ps-pc-gap|5|How often asks about a habit: do you go.|How often se ptá na zvyk: do you go.
-ps-pc-gap|6|A timetable uses present simple: leaves.|Jízdní řád používá přítomný prostý: leaves.
-ps-pc-gap|7|This month shows a temporary activity: am reading.|This month ukazuje dočasnou činnost: am reading.
+future-past-gap|8|One more moment and the guitar would have been gone: on the point of + -ing.|Ještě chvilku a kytara by byla pryč: on the point of + -ing.
+ps-pc-quiz|1|She does this every working day, it's her job: present simple, works.|Dělá to každý pracovní den, je to její práce: přítomný prostý, works.
+ps-pc-quiz|2|It tells you about every morning, not about now: present simple, drink.|Říká, co je každé ráno, ne co je teď: přítomný prostý, drink.
+ps-pc-quiz|3|The baby is asleep at this moment, so be quiet: is sleeping.|Miminko spí právě teď, proto ticho: is sleeping.
+ps-pc-quiz|4|It tells you what is normal for them, not what they do now: present simple, go.|Říká, co je u nich běžné, ne co dělají teď: přítomný prostý, go.
+ps-pc-quiz|7|The person wants to know about this moment: What are you doing?|Ptá se na tuhle chvíli: What are you doing?
+ps-pc-quiz|8|The person asks about your taste in general, not about now: Do you like?|Ptá se, co máš rád obecně, ne teď: Do you like?
+ps-pc-quiz|9|The TV is off for him now, but he may watch it on other days: isn't watching.|Teď se nedívá, jindy třeba ano: isn't watching.
+ps-pc-gap|0|Brno is his home, it isn't just for now: present simple, he lives.|Brno je jeho domov, není tam jen dočasně: přítomný prostý, he lives.
+ps-pc-gap|1|The call is going on at this moment: am talking.|Hovor právě probíhá: am talking.
+ps-pc-gap|2|It's true about her every day, not only now: present simple, she eats.|Platí to o ní každý den, nejen teď: přítomný prostý, she eats.
+ps-pc-gap|3|The person sees you laughing at this moment: are laughing.|Vidí, že se právě teď směješ: are laughing.
+ps-pc-gap|4|It's dry at this moment, so you can go out: isn't raining.|Zrovna neprší, takže můžete ven: isn't raining.
+ps-pc-gap|5|The person wants to know your habit, not your plan for today: do you go.|Ptá se na tvůj zvyk, ne na dnešní plán: do you go.
+ps-pc-gap|6|It's the same every day, a timetable: present simple, leaves.|Je to každý den stejně, jízdní řád: přítomný prostý, leaves.
+ps-pc-gap|7|I started the book and I haven't finished it yet: am reading.|Knihu mám rozečtenou, ještě jsem ji nedočetl: am reading.
 relative-quiz|0|Who is for people: the man who fixed.|Who je pro lidi: the man who fixed.
 relative-quiz|1|Where is for places: the hotel where we stayed.|Where je pro místa: the hotel where we stayed.
 relative-quiz|2|Which is for things: the phone which you gave me.|Which je pro věci: the phone which you gave me.
@@ -100,18 +100,18 @@ reported-q-gap|2|Word order is like a statement: what time it was.|Slovosled je 
 reported-q-gap|3|Present perfect moves back to past perfect: had finished.|Předpřítomný čas se posune na předminulý: had finished.
 reported-q-gap|4|Can moves back to could.|Can se posune na could.
 reported-q-gap|5|Past simple moves back to past perfect: had left.|Minulý prostý se posune na předminulý: had left.
-ppc-how-long-gap|0|How long + present perfect continuous: have you been learning.|How long + předpřítomný průběhový: have you been learning.
-ppc-how-long-gap|1|Has been + -ing: has been waiting.|Has been + -ing: has been waiting.
-ppc-how-long-gap|2|A recent activity with a visible result: have been working.|Nedávná činnost s viditelným výsledkem: have been working.
-ppc-how-long-gap|3|Since the morning: has been snowing.|Od rána: has been snowing.
-ppc-how-long-gap|4|Negative: haven't been sleeping.|Záporně: haven't been sleeping.
-ppc-how-long-gap|5|Since + a starting point: has been playing.|Since + počátek: has been playing.
-ppc-or-simple-quiz|0|A question about recent activity: What have you been doing?|Otázka na nedávnou činnost: What have you been doing?
-ppc-or-simple-quiz|1|A number (six) shows a result, so present perfect simple.|Počet (six) ukazuje výsledek, proto předpřítomný prostý.
+ppc-how-long-gap|0|You started before and you're still learning: have been learning.|Začal jsi dřív a pořád se učíš: have been learning.
+ppc-how-long-gap|1|The bus isn't here yet, she's still waiting: has been waiting.|Autobus ještě nepřijel, pořád čeká: has been waiting.
+ppc-how-long-gap|2|The dirty hands tell you what I was doing just before: have been working.|Špinavé ruce prozradí, co jsem dělal těsně předtím: have been working.
+ppc-how-long-gap|3|It started in the morning and it hasn't stopped: has been snowing.|Začalo ráno a nepřestalo: has been snowing.
+ppc-how-long-gap|4|It's a problem of these days, not of one night: haven't been sleeping.|Trápí nás to poslední dobou, ne jednu noc: haven't been sleeping.
+ppc-how-long-gap|5|He started at eight and he still plays: has been playing.|Začal v osmi letech a pořád hraje: has been playing.
+ppc-or-simple-quiz|0|The person wants to know what made you tired: What have you been doing?|Ptá se, co tě tak unavilo: What have you been doing?
+ppc-or-simple-quiz|1|Six e-mails are ready, the number tells you the result: has written.|Šest e-mailů je hotových, číslo říká výsledek: has written.
 ppc-or-simple-quiz|2|For two hours and still working: present perfect continuous.|For two hours a stále pracuje: předpřítomný průběhový.
-ppc-or-simple-quiz|3|The book is finished, so present perfect simple.|Kniha je dočtená, proto předpřítomný prostý.
-ppc-or-simple-quiz|4|Wet ground is the visible result of rain: has been raining.|Mokrá zem je viditelný výsledek deště: has been raining.
-ppc-or-simple-quiz|5|How many asks about the result: have you written.|How many se ptá na výsledek: have you written.
+ppc-or-simple-quiz|3|I don't need the book any more, every page is read: have finished.|Knihu už nepotřebuju, mám ji celou přečtenou: have finished.
+ppc-or-simple-quiz|4|You see the wet ground and you know why: has been raining.|Vidíš mokrou zem a víš proč: has been raining.
+ppc-or-simple-quiz|5|The person wants the number, so the result: have you written.|Chce vědět počet, tedy výsledek: have you written.
 pp-continuous-quiz|4|Since 3 o'clock: have been playing.|Od tří hodin: have been playing.
 pp-continuous-gap|0|The kitchen smells now because of cooking: has been cooking.|Kuchyň voní teď kvůli vaření: has been cooking.
 pp-continuous-gap|1|For a week: have been working.|Po dobu týdne: have been working.
@@ -146,18 +146,18 @@ zoo-mistakes-gap|7|While + a longer action: was sleeping.|While + delší děj: 
 zoo-mistakes-gap|8|A short event: jumped.|Krátká událost: jumped.
 zoo-mistakes-gap|9|A short event: looked.|Krátká událost: looked.
 zoo-mistakes-gap|10|A short event: entered.|Krátká událost: entered.
-modals-quiz|4|Might shows a possibility: we might go.|Might ukazuje možnost: we might go.
-modals-quiz|6|If I were you, I would... is the pattern for advice.|If I were you, I would... je vzorec pro radu.
-modals-quiz|7|Should gives advice.|Should dává radu.
-modals-quiz|8|Might not have heard: a possible reason in the past.|Might not have heard: možný důvod v minulosti.
-modals-quiz|9|Might shows a possibility.|Might ukazuje možnost.
-modals-gap|0|You offer help: I can help you.|Nabízíš pomoc: I can help you.
-modals-gap|1|Might shows a possibility: he might be working.|Might ukazuje možnost: he might be working.
-modals-gap|2|Should gives advice.|Should dává radu.
-modals-gap|3|Can shows ability.|Can ukazuje schopnost.
-modals-gap|4|Should gives advice.|Should dává radu.
-modals-gap|5|Would shows an imagined result.|Would ukazuje představovaný výsledek.
-modals-gap|6|Would you like is a polite offer.|Would you like je zdvořilá nabídka.
+modals-quiz|4|They may go or they may not, nobody knows yet: might.|Možná pojedou, možná ne, zatím to nikdo neví: might.
+modals-quiz|6|I imagine I'm you and say what I think is best. It's advice: would.|Představím si, že jsem ty, a říkám, co je podle mě nejlepší. Je to rada: would.
+modals-quiz|7|The person thinks it's a good idea, but you decide: should.|Myslí si, že je to dobrý nápad, ale rozhodneš se ty: should.
+modals-quiz|8|The person is guessing: maybe they didn't hear it. Might not have + past participle.|Jen hádá: možná to neslyšeli. Might not have + příčestí minulé.
+modals-quiz|9|It isn't sure, it depends on when people finish: might.|Není to jisté, záleží, kdy lidé skončí: might.
+modals-gap|0|I'm ready to help, you just say yes: can.|Jsem připravený pomoct, stačí říct ano: can.
+modals-gap|1|I'm guessing. I don't know it, but it's possible: might be.|Jen hádám. Nevím to, ale je to možné: might be.
+modals-gap|2|I think it's a good idea, but you decide: should.|Myslím, že je to dobrý nápad, ale rozhodneš se ty: should.
+modals-gap|3|I'm able to do it, I'm fit enough: can.|Zvládnu to, mám na to kondici: can.
+modals-gap|4|It's good advice, nobody orders you to do it: should.|Je to dobrá rada, nikdo ti to nepřikazuje: should.
+modals-gap|5|I don't have the money, I only imagine it: would.|Ty peníze nemám, jen si to představuju: would.
+modals-gap|6|The person invites you, it isn't a question about your taste: Would you like.|Zve tě, neptá se, co máš obecně rád: Would you like.
 modals-gap|7|It's against the rules, so it is not allowed: may not.|Je to proti pravidlům, tedy není to dovoleno: may not.
 conjunctions-quiz|4|If introduces a condition.|If uvádí podmínku.
 conjunctions-quiz|8|Because comes before the reason: I didn't sleep well.|Because stojí před důvodem: I didn't sleep well.
