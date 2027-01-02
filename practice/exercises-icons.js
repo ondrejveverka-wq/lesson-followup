@@ -27,7 +27,7 @@
     return Object.keys(all).sort(function (a, b) { return all[b] - all[a]; }).slice(0, 5);
   }
   /* hand-picked icons where the title words would mislead */
-  var OVR = {"intro-order":"tw/1f44b.svg","compound-adj-b2-gap":"tw/1f9e9.svg"};
+  var OVR = {"up-b1-quiz":"tw/1f680.svg","up-b2-quiz":"tw/1f680.svg","up-c1-quiz":"tw/1f680.svg","intro-order":"tw/1f44b.svg","compound-adj-b2-gap":"tw/1f9e9.svg"};
   var E = window.EXERCISES || {};
   Object.keys(E).forEach(function (k) {
     var ex = E[k], counts = {};

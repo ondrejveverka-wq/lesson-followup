@@ -11,17 +11,17 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 2130 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 2133 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 541 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 858 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 359 exercises.
-- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 193 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 506 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 859 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 360 exercises.
+- [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 194 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 509 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 445 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
@@ -1676,6 +1676,7 @@ Good to know:
 - [What does it tell you? Still, yet, already, even](https://lessonfollowup.com/practice/e/tell-still-yet-quiz.html): Multiple choice, Still, yet, already, even. Read what the person says. What do they think?
 - [What does it tell you? Both, either, neither, none](https://lessonfollowup.com/practice/e/tell-both-neither-quiz.html): Multiple choice, Both, either, neither. Read what the person says. How many people or things?
 - [What does it tell you? Like, as, as if](https://lessonfollowup.com/practice/e/tell-like-as-quiz.html): Multiple choice, Like, as, as if. Read what the person says. What do you know now?
+- [Say it better: B1 grammar](https://lessonfollowup.com/practice/e/up-b1-quiz.html): Multiple choice, Upgrade your sentences. The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.
 - [Who called? Who did you call?](https://lessonfollowup.com/practice/e/who-called-quiz.html): Multiple choice, Questions. Choose the right words.
 - [Ask about it](https://lessonfollowup.com/practice/e/ask-about-write.html): Write the sentence, Questions. Read the sentence and ask for more. Start with the word in brackets.
 - [If I had more time …](https://lessonfollowup.com/practice/e/second-if-gap.html): Gap fill, Conditionals. Write the right form of the verb in brackets.
@@ -2114,6 +2115,7 @@ Good to know:
 - [Grandpa’s summers](https://lessonfollowup.com/practice/e/would-habit-quiz.html): Multiple choice, Would. Choose the right words.
 - [What does it tell you? Wishes](https://lessonfollowup.com/practice/e/tell-wishes-quiz.html): Multiple choice, Wishes. Read what the person says. What do you know about them now?
 - [What does it tell you? If, then and now](https://lessonfollowup.com/practice/e/tell-mixed-if-quiz.html): Multiple choice, Mixed conditionals. Read what the person says. What really happened, and how is it now?
+- [Say it better: B2 grammar](https://lessonfollowup.com/practice/e/up-b2-quiz.html): Multiple choice, Upgrade your sentences. The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.
 - [Health and the body: choose the word](https://lessonfollowup.com/practice/e/words2-health-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
 - [Health and the body: write the word](https://lessonfollowup.com/practice/e/words2-health-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
 - [Work and business: choose the word](https://lessonfollowup.com/practice/e/words2-work-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
@@ -2372,6 +2374,7 @@ Good to know:
 - [The exam task](https://lessonfollowup.com/practice/e/c1s-talk-dialogue.html): Conversation, C1 Speaking: Linking & Interaction. Complete the conversation.
 - [When the word is missing](https://lessonfollowup.com/practice/e/c1s-rephrase-circle.html): Choose the right form, C1 Speaking: Linking & Interaction. Tap the right words.
 - [Compare two pictures](https://lessonfollowup.com/practice/e/c1s-contrast-gap.html): Gap fill, C1 Speaking: Linking & Interaction. Write the missing word.
+- [Say it better: C1 words](https://lessonfollowup.com/practice/e/up-c1-quiz.html): Multiple choice, Upgrade your sentences. The sentence is correct, but simple. Choose the version that says the same thing better. The other two are wrong or mean something else.
 - [Careers and ambition: choose the word](https://lessonfollowup.com/practice/e/wordsc1-work-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
 - [Careers and ambition: write the word](https://lessonfollowup.com/practice/e/wordsc1-work-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
 - [The mind and memory: choose the word](https://lessonfollowup.com/practice/e/wordsc1-mind-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
