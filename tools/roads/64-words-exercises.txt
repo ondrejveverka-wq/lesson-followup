@@ -657,3 +657,123 @@ You can wear ___ clothes on Fridays. (neformální, pohodlný) | casual; informa
 There is a hole in the left ___. (rukáv) | sleeve | Na levém rukávu je díra. | There is a hole in the left sleeve. | rukáv = sleeve
 Wide trousers will ___ next year. (být v módě) | be in fashion | Příští rok budou v módě široké kalhoty. | Wide trousers will be in fashion next year. | být v módě = be in fashion
 The ___ feels like silk. (látka) | fabric; material; cloth | Ta látka je na dotek jako hedvábí. | The fabric feels like silk. | látka = fabric
+
+# words2-education-quiz | quiz | B2 | Words by theme | School and learning: choose the word | Škola a učení: vyber slovo | Choose the word that means the same as the Czech one.
+She has a ___ in chemistry. (vysokoškolský titul) | degree | assignment | compulsory | Má vysokoškolský titul z chemie. | She has a degree in chemistry. | vysokoškolský titul = degree
+He couldn’t pay for the university, but he won a ___. (stipendium) | scholarship | lecture | graduate | Na univerzitu neměl peníze, ale získal stipendium. | He couldn’t pay for the university, but he won a scholarship. | stipendium = scholarship
+The ___ on history starts at nine. (přednáška) | lecture | graduate | by heart | Přednáška z historie začíná v devět. | The lecture on history starts at nine. | přednáška = lecture
+He wants to ___ university and start a band. (nedokončit) | drop out of | revise | catch up | Chce nechat univerzity a založit kapelu. | He wants to drop out of university and start a band. | nedokončit (školu) = drop out of
+Maths is ___, but you can choose your second language. (povinný) | compulsory | assignment | degree | Matematika je povinná, ale druhý jazyk si můžeš vybrat. | Maths is compulsory, but you can choose your second language. | povinný = compulsory
+I was ill for two weeks, so I have to ___ now. (dohnat) | catch up | revise | drop out of | Dva týdny jsem byl nemocný, takže to teď musím dohnat. | I was ill for two weeks, so I have to catch up now. | dohnat = catch up
+I need to ___ before the exam. (opakovat si učivo) | revise | drop out of | catch up | Před zkouškou si potřebuju zopakovat učivo. | I need to revise before the exam. | opakovat si učivo = revise
+We had to learn the poem ___. (nazpaměť) | by heart | lecture | graduate | Museli jsme se tu báseň naučit nazpaměť. | We had to learn the poem by heart. | nazpaměť = by heart
+You have to hand in the ___ by Friday. (zadaný úkol) | assignment | degree | compulsory | Ten zadaný úkol musíš odevzdat do pátku. | You have to hand in the assignment by Friday. | zadaný úkol = assignment
+She is a ___ of a technical university. (absolvent) | graduate | lecture | scholarship | Je absolventkou technické univerzity. | She is a graduate of a technical university. | absolvent = graduate
+
+# words2-education-gap | gap | B2 | Words by theme | School and learning: write the word | Škola a učení: napiš slovo | Write the English word. Check the spelling.
+She has a ___ in chemistry. (vysokoškolský titul) | degree | Má vysokoškolský titul z chemie. | She has a degree in chemistry. | vysokoškolský titul = degree
+The ___ on history starts at nine. (přednáška) | lecture | Přednáška z historie začíná v devět. | The lecture on history starts at nine. | přednáška = lecture
+Maths is ___, but you can choose your second language. (povinný) | compulsory; obligatory; mandatory | Matematika je povinná, ale druhý jazyk si můžeš vybrat. | Maths is compulsory, but you can choose your second language. | povinný = compulsory
+I need to ___ before the exam. (opakovat si učivo) | revise; study; review | Před zkouškou si potřebuju zopakovat učivo. | I need to revise before the exam. | opakovat si učivo = revise
+You have to hand in the ___ by Friday. (zadaný úkol) | assignment; task | Ten zadaný úkol musíš odevzdat do pátku. | You have to hand in the assignment by Friday. | zadaný úkol = assignment
+She is a ___ of a technical university. (absolvent) | graduate | Je absolventkou technické univerzity. | She is a graduate of a technical university. | absolvent = graduate
+
+# words2-relationships-quiz | quiz | B2 | Words by theme | Family and relationships: choose the word | Rodina a vztahy: vyber slovo | Choose the word that means the same as the Czech one.
+Do you ___ your brother? (vycházet) | get on with | bring up | rely on | Vycházíš s bratrem? | Do you get on with your brother? | vycházet (s někým) = get on with
+They ___ every Christmas and make peace in January. (pohádat se a nemluvit spolu) | fall out | split up | make up | Každé Vánoce se pohádají a v lednu se usmíří. | They fall out every Christmas and make peace in January. | pohádat se a nemluvit spolu = fall out
+They had an argument, but they want to ___. (usmířit se) | make up | look up to | bring up | Pohádali se, ale chtějí se usmířit. | They had an argument, but they want to make up. | usmířit se = make up
+It isn’t easy to ___ three children alone. (vychovat) | bring up | have in common | get on with | Není snadné vychovat sám tři děti. | It isn’t easy to bring up three children alone. | vychovat = bring up
+Without ___, a friendship can’t last. (důvěra) | trust | sibling | rely on | Bez důvěry přátelství nevydrží. | Without trust, a friendship can’t last. | důvěra = trust
+Have you got a ___, or are you an only child? (sourozenec) | sibling | trust | split up | Máš sourozence, nebo jsi jedináček? | Have you got a sibling, or are you an only child? | sourozenec = sibling
+What do you two ___? (mít společné) | have in common | look up to | bring up | Co máte vy dva společného? | What do you two have in common? | mít společné = have in common
+You can ___ her, she never forgets. (spolehnout se na) | rely on | get on with | split up | Můžeš se na ni spolehnout, nikdy nezapomene. | You can rely on her, she never forgets. | spolehnout se na = rely on
+I was surprised to hear that they want to ___. (rozejít se) | split up | fall out | look up to | Překvapilo mě, že se chtějí rozejít. | I was surprised to hear that they want to split up. | rozejít se = split up
+Children need somebody to ___. (vzhlížet k) | look up to | make up | have in common | Děti potřebují někoho, ke komu můžou vzhlížet. | Children need somebody to look up to. | vzhlížet k = look up to
+
+# words2-relationships-gap | gap | B2 | Words by theme | Family and relationships: write the word | Rodina a vztahy: napiš slovo | Write the English word. Check the spelling.
+Do you ___ your brother? (vycházet) | get on with; get along with | Vycházíš s bratrem? | Do you get on with your brother? | vycházet (s někým) = get on with
+They had an argument, but they want to ___. (usmířit se) | make up; make peace | Pohádali se, ale chtějí se usmířit. | They had an argument, but they want to make up. | usmířit se = make up
+Without ___, a friendship can’t last. (důvěra) | trust | Bez důvěry přátelství nevydrží. | Without trust, a friendship can’t last. | důvěra = trust
+What do you two ___? (mít společné) | have in common | Co máte vy dva společného? | What do you two have in common? | mít společné = have in common
+I was surprised to hear that they want to ___. (rozejít se) | split up; break up; separate | Překvapilo mě, že se chtějí rozejít. | I was surprised to hear that they want to split up. | rozejít se = split up
+Children need somebody to ___. (vzhlížet k) | look up to | Děti potřebují někoho, ke komu můžou vzhlížet. | Children need somebody to look up to. | vzhlížet k = look up to
+
+# words2-character-quiz | quiz | B2 | Words by theme | Character and behaviour: choose the word | Povaha a chování: vyber slovo | Choose the word that means the same as the Czech one.
+He is so ___ that he never changes his mind. (tvrdohlavý) | stubborn | sensitive | generous | Je tak tvrdohlavý, že nikdy nezmění názor. | He is so stubborn that he never changes his mind. | tvrdohlavý = stubborn
+It was ___ of her to pay for everybody. (štědrý) | generous | sensible | selfish | Bylo od ní štědré, že zaplatila za všechny. | It was generous of her to pay for everybody. | štědrý = generous
+Don’t be so ___, leave some cake for the others. (sobecký) | selfish | sensitive | generous | Nebuď tak sobecký, nech trochu dortu ostatním. | Don’t be so selfish, leave some cake for the others. | sobecký = selfish
+She is ___, so be careful what you say. (citlivý) | sensitive | reserved | stubborn | Je citlivá, tak dej pozor, co říkáš. | She is sensitive, so be careful what you say. | citlivý = sensitive
+It was ___ to take a taxi at two in the morning. (rozumný) | sensible | generous | sensitive | Bylo rozumné vzít si ve dvě ráno taxík. | It was sensible to take a taxi at two in the morning. | rozumný = sensible
+He only speaks French to ___. (vytahovat se) | show off | take after | behave | Francouzsky mluví jen proto, aby se vytahoval. | He only speaks French to show off. | vytahovat se = show off
+My neighbour is ___, he hardly ever talks. (uzavřený) | reserved | sensitive | generous | Můj soused je uzavřený, skoro nemluví. | My neighbour is reserved, he hardly ever talks. | uzavřený = reserved
+That noise is starting to ___. (lézt někomu na nervy) | get on my nerves | stubborn | sensible | Ten hluk mi začíná lézt na nervy. | That noise is starting to get on my nerves. | lézt někomu na nervy = get on somebody’s nerves
+Both children ___ their mother. (být po) | take after | show off | behave | Obě děti jsou po mamince. | Both children take after their mother. | být po (rodičích) = take after
+The children promised to ___ well. (chovat se) | behave | take after | show off | Děti slíbily, že se budou chovat dobře. | The children promised to behave well. | chovat se = behave
+
+# words2-character-gap | gap | B2 | Words by theme | Character and behaviour: write the word | Povaha a chování: napiš slovo | Write the English word. Check the spelling.
+He is so ___ that he never changes his mind. (tvrdohlavý) | stubborn; obstinate | Je tak tvrdohlavý, že nikdy nezmění názor. | He is so stubborn that he never changes his mind. | tvrdohlavý = stubborn
+Don’t be so ___, leave some cake for the others. (sobecký) | selfish | Nebuď tak sobecký, nech trochu dortu ostatním. | Don’t be so selfish, leave some cake for the others. | sobecký = selfish
+It was ___ to take a taxi at two in the morning. (rozumný) | sensible | Bylo rozumné vzít si ve dvě ráno taxík. | It was sensible to take a taxi at two in the morning. | rozumný = sensible
+My neighbour is ___, he hardly ever talks. (uzavřený) | reserved; withdrawn; introverted | Můj soused je uzavřený, skoro nemluví. | My neighbour is reserved, he hardly ever talks. | uzavřený = reserved
+Both children ___ their mother. (být po) | take after; be like; resemble | Obě děti jsou po mamince. | Both children take after their mother. | být po (rodičích) = take after
+The children promised to ___ well. (chovat se) | behave | Děti slíbily, že se budou chovat dobře. | The children promised to behave well. | chovat se = behave
+
+# words2-environment-quiz | quiz | B2 | Words by theme | The environment: choose the word | Životní prostředí: vyber slovo | Choose the word that means the same as the Czech one.
+Air ___ is worst in winter. (znečištění) | pollution | waste | flood | Znečištění vzduchu je nejhorší v zimě. | Air pollution is worst in winter. | znečištění = pollution
+The factory doesn’t know what to do with its ___. (odpad) | waste | species | solar panel | Továrna neví, co s odpadem. | The factory doesn’t know what to do with its waste. | odpad = waste
+Don’t ___ that bottle, we can use it again. (vyhodit) | throw away | run out of | protect | Nevyhazuj tu láhev, dá se ještě použít. | Don’t throw away that bottle, we can use it again. | vyhodit = throw away
+The tiger is an ___ animal. (ohrožený) | endangered | harmful | solar panel | Tygr je ohrožené zvíře. | The tiger is an endangered animal. | ohrožený = endangered
+Scientists have found a new ___ of frog. (druh) | species | waste | flood | Vědci objevili nový druh žáby. | Scientists have found a new species of frog. | druh = species
+Smoke is ___ to everybody in the room. (škodlivý) | harmful | endangered | protect | Kouř je škodlivý pro každého v místnosti. | Smoke is harmful to everybody in the room. | škodlivý = harmful
+We have a ___ on the roof. (solární panel) | solar panel | flood | waste | Na střeše máme solární panel. | We have a solar panel on the roof. | solární panel = solar panel
+One day we will ___ oil. (spotřebovat) | run out of | protect | throw away | Jednou nám dojde ropa. | One day we will run out of oil. | spotřebovat (a už nemít) = run out of
+This law should ___ the forest. (chránit) | protect | run out of | throw away | Tento zákon by měl chránit les. | This law should protect the forest. | chránit = protect
+After a week of rain there was a ___. (povodeň) | flood | solar panel | pollution | Po týdnu deště přišla povodeň. | After a week of rain there was a flood. | povodeň = flood
+
+# words2-environment-gap | gap | B2 | Words by theme | The environment: write the word | Životní prostředí: napiš slovo | Write the English word. Check the spelling.
+Air ___ is worst in winter. (znečištění) | pollution | Znečištění vzduchu je nejhorší v zimě. | Air pollution is worst in winter. | znečištění = pollution
+Don’t ___ that bottle, we can use it again. (vyhodit) | throw away; throw out | Nevyhazuj tu láhev, dá se ještě použít. | Don’t throw away that bottle, we can use it again. | vyhodit = throw away
+Scientists have found a new ___ of frog. (druh) | species | Vědci objevili nový druh žáby. | Scientists have found a new species of frog. | druh = species
+We have a ___ on the roof. (solární panel) | solar panel | Na střeše máme solární panel. | We have a solar panel on the roof. | solární panel = solar panel
+This law should ___ the forest. (chránit) | protect | Tento zákon by měl chránit les. | This law should protect the forest. | chránit = protect
+After a week of rain there was a ___. (povodeň) | flood | Po týdnu deště přišla povodeň. | After a week of rain there was a flood. | povodeň = flood
+
+# words2-food-quiz | quiz | B2 | Words by theme | Food and cooking: choose the word | Jídlo a vaření: vyber slovo | Choose the word that means the same as the Czech one.
+Can you give me the ___ for this soup? (recept) | recipe | ingredient | flavour | Dáš mi recept na tuhle polévku? | Can you give me the recipe for this soup? | recept = recipe
+There is one ___ missing. (přísada) | ingredient | leftovers | recipe | Chybí jedna přísada. | There is one ingredient missing. | přísada = ingredient
+Is dinner ready? I’m ___. (vyhladovělý) | starving | raw | vegan | Je večeře hotová? Umírám hlady. | Is dinner ready? I’m starving. | vyhladovělý = starving
+Sushi is often made with ___ fish. (syrový) | raw | starving | vegan | Sushi se často dělá se syrovou rybou. | Sushi is often made with raw fish. | syrový = raw
+We had yesterday’s ___ for lunch. (zbytky jídla) | leftovers | ingredient | flavour | K obědu jsme měli zbytky od včerejška. | We had yesterday’s leftovers for lunch. | zbytky jídla = leftovers
+Put the milk in the fridge, or it will ___. (zkazit se) | go off | chop | eat out | Dej mléko do lednice, nebo se zkazí. | Put the milk in the fridge, or it will go off. | zkazit se = go off
+We don’t cook on Fridays, we ___. (jíst v restauraci) | eat out | go off | chop | V pátek nevaříme, jíme v restauraci. | We don’t cook on Fridays, we eat out. | jíst v restauraci = eat out
+Is this cake ___, or are there eggs in it? (veganský) | vegan | starving | raw | Je ten dort veganský, nebo jsou v něm vejce? | Is this cake vegan, or are there eggs in it? | veganský = vegan
+First ___ the onion. (nakrájet) | chop | go off | eat out | Nejdřív nakrájej cibuli. | First chop the onion. | nakrájet = chop
+What ___ of ice cream do you want? (příchuť) | flavour | recipe | leftovers | Jakou příchuť zmrzliny chceš? | What flavour of ice cream do you want? | příchuť = flavour
+
+# words2-food-gap | gap | B2 | Words by theme | Food and cooking: write the word | Jídlo a vaření: napiš slovo | Write the English word. Check the spelling.
+Can you give me the ___ for this soup? (recept) | recipe | Dáš mi recept na tuhle polévku? | Can you give me the recipe for this soup? | recept = recipe
+Is dinner ready? I’m ___. (vyhladovělý) | starving; famished | Je večeře hotová? Umírám hlady. | Is dinner ready? I’m starving. | vyhladovělý = starving
+We had yesterday’s ___ for lunch. (zbytky jídla) | leftovers | K obědu jsme měli zbytky od včerejška. | We had yesterday’s leftovers for lunch. | zbytky jídla = leftovers
+We don’t cook on Fridays, we ___. (jíst v restauraci) | eat out | V pátek nevaříme, jíme v restauraci. | We don’t cook on Fridays, we eat out. | jíst v restauraci = eat out
+First ___ the onion. (nakrájet) | chop; cut; slice; chop up | Nejdřív nakrájej cibuli. | First chop the onion. | nakrájet = chop
+What ___ of ice cream do you want? (příchuť) | flavour; flavor | Jakou příchuť zmrzliny chceš? | What flavour of ice cream do you want? | příchuť = flavour
+
+# words2-sport-quiz | quiz | B2 | Words by theme | Sport and free time: choose the word | Sport a volný čas: vyber slovo | Choose the word that means the same as the Czech one.
+My ___ was faster, but I won. (soupeř) | opponent | spectator | draw | Můj soupeř byl rychlejší, ale vyhrál jsem já. | My opponent was faster, but I won. | soupeř = opponent
+The match ended in a ___, two all. (remíza) | draw | referee | opponent | Zápas skončil remízou dva dva. | The match ended in a draw, two all. | remíza = draw
+The ___ showed him a red card. (rozhodčí) | referee | challenge | spectator | Rozhodčí mu ukázal červenou kartu. | The referee showed him a red card. | rozhodčí (ve fotbale) = referee
+One ___ ran onto the pitch. (divák) | spectator | opponent | referee | Jeden divák vběhl na hřiště. | One spectator ran onto the pitch. | divák (na stadionu) = spectator
+I’d like to ___ climbing. (začít s) | take up | keep fit | beat | Chtěl bych začít s lezením. | I’d like to take up climbing. | začít s (koníčkem) = take up
+She swims every morning to ___. (udržovat se v kondici) | keep fit | take part in | beat | Každé ráno plave, aby se udržela v kondici. | She swims every morning to keep fit. | udržovat se v kondici = keep fit
+It won’t be easy to ___ last year’s champion. (porazit) | beat | keep fit | take part in | Nebude snadné porazit loňského mistra. | It won’t be easy to beat last year’s champion. | porazit = beat
+After the race I was ___. (vyčerpaný) | exhausted | opponent | take up | Po závodě jsem byl vyčerpaný. | After the race I was exhausted. | vyčerpaný = exhausted
+Everybody can ___ the competition. (zúčastnit se) | take part in | keep fit | beat | Soutěže se může zúčastnit každý. | Everybody can take part in the competition. | zúčastnit se = take part in
+Running a marathon is a real ___. (výzva) | challenge | referee | opponent | Uběhnout maraton je opravdová výzva. | Running a marathon is a real challenge. | výzva = challenge
+
+# words2-sport-gap | gap | B2 | Words by theme | Sport and free time: write the word | Sport a volný čas: napiš slovo | Write the English word. Check the spelling.
+My ___ was faster, but I won. (soupeř) | opponent; rival | Můj soupeř byl rychlejší, ale vyhrál jsem já. | My opponent was faster, but I won. | soupeř = opponent
+The ___ showed him a red card. (rozhodčí) | referee | Rozhodčí mu ukázal červenou kartu. | The referee showed him a red card. | rozhodčí (ve fotbale) = referee
+I’d like to ___ climbing. (začít s) | take up; start; begin | Chtěl bych začít s lezením. | I’d like to take up climbing. | začít s (koníčkem) = take up
+It won’t be easy to ___ last year’s champion. (porazit) | beat; defeat | Nebude snadné porazit loňského mistra. | It won’t be easy to beat last year’s champion. | porazit = beat
+Everybody can ___ the competition. (zúčastnit se) | take part in; participate in; enter | Soutěže se může zúčastnit každý. | Everybody can take part in the competition. | zúčastnit se = take part in
+Running a marathon is a real ___. (výzva) | challenge | Uběhnout maraton je opravdová výzva. | Running a marathon is a real challenge. | výzva = challenge
