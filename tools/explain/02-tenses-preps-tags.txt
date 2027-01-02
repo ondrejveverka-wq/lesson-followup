@@ -57,14 +57,14 @@ tags-special-quiz|2|After I'm the tag is aren't I? It is a special case.|Po I'm 
 tags-special-quiz|3|A negative request takes a positive tag: could you?|Záporná prosba bere kladný tag: could you?
 tags-special-quiz|4|With there, repeat there in the tag. No free tables is negative, so the tag is positive: were there?|S there zopakuj there v tagu. No free tables je zápor, proto je tag kladný: were there?
 tags-special-quiz|5|Positive sentence with should: shouldn't she?|Kladná věta s should: shouldn't she?
-third-conditional-gap|0|Third conditional: if + had + past participle, would have + past participle.|Třetí podmínka: if + had + příčestí, would have + příčestí.
-third-conditional-gap|1|The if part needs had + past participle: had left.|Část s if potřebuje had + příčestí: had left.
-third-conditional-gap|2|The result part needs would have + past participle: would have come.|Výsledná část potřebuje would have + příčestí: would have come.
-third-conditional-gap|3|The if part needs had + past participle: had listened.|Část s if potřebuje had + příčestí: had listened.
-third-conditional-gap|4|Could have + past participle means would have been able to: could have helped.|Could have + příčestí znamená mohl bych: could have helped.
-third-conditional-gap|5|Result part: would have + past participle: would have moved.|Výsledná část: would have + příčestí: would have moved.
-third-conditional-gap|6|Negative result: wouldn't have + past participle: wouldn't have got.|Záporný výsledek: wouldn't have + příčestí: wouldn't have got.
-third-conditional-gap|7|Negative if part: hadn't + past participle: hadn't rained.|Záporná část s if: hadn't + příčestí: hadn't rained.
+third-conditional-gap|0|You didn’t pass. You only imagine it: would have + third form.|Neudělal jsi to. Jen si to představuješ: would have + třetí tvar.
+third-conditional-gap|1|They didn’t leave earlier, so they were late. After if: had + third form.|Neodjeli dřív, a tak přijeli pozdě. Po if: had + třetí tvar.
+third-conditional-gap|2|You didn’t know, so you didn’t come. The result you imagine: would have + third form.|Nevěděl jsi to, a tak jsi nepřišel. Výsledek v představě: would have + třetí tvar.
+third-conditional-gap|3|You didn’t listen, and you made the mistake. After if: had + third form.|Neposlechl jsi a chybu jsi udělal. Po if: had + třetí tvar.
+third-conditional-gap|4|You didn’t tell me, so I didn’t help. It was possible: could have + third form.|Neřekl jsi mi to, a tak jsem nepomohl. Bylo to možné: could have + třetí tvar.
+third-conditional-gap|5|She didn’t take the job, and she didn’t move. The result you imagine: would have + third form.|Práci nevzala a nepřestěhovala se. Výsledek v představě: would have + třetí tvar.
+third-conditional-gap|6|You had no map, and you got lost. The sentence turns it around: wouldn’t have + third form.|Mapu jste neměli a ztratili jste se. Věta to otáčí: wouldn’t have + třetí tvar.
+third-conditional-gap|7|It rained, so you didn’t play. The if part turns it around: hadn’t + third form.|Pršelo, a tak jste nehráli. Část s if to otáčí: hadn’t + třetí tvar.
 third-conditional-quiz|0|The third conditional is about the past that did not happen.|Třetí podmínka je o minulosti, která se nestala.
 third-conditional-quiz|1|Had left means they did not leave earlier, so they were late.|Had left znamená, že neodešli dřív, a tak přišli pozdě.
 third-conditional-quiz|2|Had known means I did not know, so I did not come.|Had known znamená, že jsem nevěděl, a tak jsem nepřišel.

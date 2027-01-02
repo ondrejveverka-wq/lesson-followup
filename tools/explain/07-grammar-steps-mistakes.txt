@@ -430,16 +430,20 @@ mistake-20-fix|0,2,4|English needs a subject: it for weather and time.|Angličti
 mistake-20-fix|1|A problem exists: there is.|Nějaký problém tu je: there is.
 mistake-20-fix|3|Three eggs are somewhere: there are.|Tři vejce někde jsou: there are.
 mistake-20-fix|5|It is possible, and the question turns it: Is it possible.|It is possible, v otázce obráceně: Is it possible.
-b2-mixed-conditionals|2|The past changes now: had left, and now takes would + verb.|Minulost ovlivňuje přítomnost: had left, k now patří would + sloveso.
-b2-mixed-conditionals|3|The result was yesterday: would have + past participle.|Výsledek byl včera: would have + příčestí minulé.
+b2-mixed-conditionals|2|You didn’t leave earlier, so you aren’t here on time now. Now takes would + verb.|Neodjeli jste dřív, a tak tu teď nejste. Teď má would + sloveso.
+b2-mixed-conditionals|3|You’re tired, and you didn’t go. The party was yesterday: would have + third form.|Jsi unavený a nešel jsi. Oslava byla včera: would have + třetí tvar.
 b2-mixed-conditionals|4|He speaks English in general, not only once: past simple, didn't speak.|Anglicky umí obecně, ne jen jednou: minulý prostý čas, didn't speak.
-b2-mixed-conditionals|5|Today is now, so could + verb.|Today je přítomnost, proto could + sloveso.
-b2-mixed-conditionals|6,7|The if-part is about the past: had + past participle. The result is now.|Část s if je o minulosti: had + příčestí minulé. Výsledek je teď.
-b2-wish-if-only|0,6|A wish about now: past simple.|Přání o přítomnosti: minulý prostý čas.
-b2-wish-if-only|1,5,7|A wish about the past: had + past participle.|Přání o minulosti: had + příčestí minulé.
-b2-wish-if-only|2|You want the rain to change: would + verb.|Chcete, aby se to změnilo: would + sloveso.
-b2-wish-if-only|3|She isn't tall now, so past form: were (or was).|Vysoká teď není, proto minulý tvar: were (nebo was).
-b2-wish-if-only|4|Somebody's annoying habit: wouldn't + verb.|Něčí nepříjemný zvyk: wouldn't + sloveso.
+b2-mixed-conditionals|5|You didn’t save enough, so you can’t buy a house today. Today takes could + verb.|Nenašetřil sis dost, a tak si dnes dům koupit nemůžeš. Dnešek má could + sloveso.
+b2-mixed-conditionals|6|They didn’t take the map, and now they’re lost. The first thing is past: had + third form.|Mapu si nevzali a teď jsou ztracení. To první je minulost: had + třetí tvar.
+b2-mixed-conditionals|7|She didn’t accept the offer, and she isn’t rich now. The offer is past: had + third form.|Nabídku nepřijala a teď bohatá není. Nabídka je minulost: had + třetí tvar.
+b2-wish-if-only|0|You don’t have enough free time now. A wish about now: past simple.|Teď nemáš dost volného času. Přání o přítomnosti: minulý čas prostý.
+b2-wish-if-only|6|You don’t live near the sea. A wish about now: past simple.|U moře nebydlíte. Přání o přítomnosti: minulý čas prostý.
+b2-wish-if-only|1|You didn’t study hard last year, and you’re sorry: had + third form.|Loni ses moc neučil a mrzí tě to: had + třetí tvar.
+b2-wish-if-only|5|You didn’t know the number yesterday, and today it’s too late: had + third form.|Včera jsi to číslo neznal a dnes už je pozdě: had + třetí tvar.
+b2-wish-if-only|7|He said it, and he’s sorry. The wish turns it around: hadn’t + third form.|Řekl to a mrzí ho to. Přání to otáčí: hadn’t + třetí tvar.
+b2-wish-if-only|2|It’s raining, and you’ve had enough of it: would + verb.|Prší a už toho máš dost: would + sloveso.
+b2-wish-if-only|3|She isn’t as tall as she’d like to be. Past form for something that isn’t true: were (or was).|Není tak vysoká, jak by chtěla. Minulý tvar pro to, co není pravda: were (nebo was).
+b2-wish-if-only|4|The person shouts, and you want it to stop: wouldn’t + verb.|Ten člověk křičí a ty chceš, aby přestal: wouldn’t + sloveso.
 b2-reporting-passive|0,1|They say it about now: is said to be, is believed to be.|Říkají to o přítomnosti: is said to be, is believed to be.
 b2-reporting-passive|2|Is known + to + verb. The -s disappears after to.|Is known + to + sloveso. Po to -s mizí.
 b2-reporting-passive|3,5|About the future: to + basic verb, no will.|O budoucnosti: to + základní tvar, bez will.

@@ -54,7 +54,7 @@ Boss: No, but you’d better {not/don’t} forget your ID card. | Ne, ale raděj
 Nela: And what {should/am} I wear? | A co si mám vzít na sebe? | what should I…? | what should I…?
 # should-past-order | order | B1 | Should, ought to, had better | Too late now | Teď už pozdě | Put the words in the right order.
 I should have left earlier. | Měl jsem vyjet dřív. | should have + participle. | should have + příčestí.
-You shouldn’t have said that. | To jsi neměl říkat. | shouldn’t have = it was a mistake. | shouldn’t have = byla to chyba.
+You shouldn’t have said that. | To jsi neměl říkat. | You said it, and it was a mistake: shouldn’t have + third form. | shouldn’t have = byla to chyba.
 We ought to thank them. | Měli bychom jim poděkovat. | ought to + verb. | ought to + sloveso.
 Hadn’t we better ask first? | Neměli bychom se radši nejdřív zeptat? | had better in a question. | had better v otázce.
 They should be home by now. | Teď už by měli být doma. | should = I expect. | should = předpokládám.

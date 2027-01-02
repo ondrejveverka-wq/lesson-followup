@@ -30485,6 +30485,1746 @@ const ADD = {
    }
   ]
  },
+ "tell-wishes-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Wishes",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "wishes"
+  ],
+  "title": "What does it tell you? Wishes",
+  "description": "Read what the person says. What do you know about them now?",
+  "instructions": "Read what the person says. What do you know about them now?",
+  "items": [
+   {
+    "q": "Eva says: “I wish I had more time.” What do you know?",
+    "options": [
+     "She doesn’t have enough time now.",
+     "She had a lot of time before.",
+     "She will have more time soon."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “I wish I had asked her.” What do you know?",
+    "options": [
+     "He didn’t ask her, and he’s sorry.",
+     "He asked her, and she said no.",
+     "He wants to ask her tomorrow."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “I wish I could drive.” What do you know?",
+    "options": [
+     "She can’t drive.",
+     "She can drive, but she doesn’t like it.",
+     "She could drive when she was young."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “I wish you wouldn’t sing in the morning.” What do you know?",
+    "options": [
+     "You sing in the morning, and it annoys him.",
+     "You don’t sing in the morning, and he’s sorry.",
+     "You sang this morning for the first time."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “I wish I hadn’t sent that message.” What do you know?",
+    "options": [
+     "She sent the message.",
+     "She didn’t send the message.",
+     "She’s writing the message now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “I wish I didn’t have to work on Saturday.” What do you know?",
+    "options": [
+     "He has to work on Saturday.",
+     "He doesn’t have to work on Saturday.",
+     "He worked last Saturday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “I hope the train is on time.” What do you know?",
+    "options": [
+     "She doesn’t know yet, and it’s possible.",
+     "She knows that the train is late.",
+     "She missed the train."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “If only we had left earlier!” What do you know?",
+    "options": [
+     "They left too late.",
+     "They left early.",
+     "They haven’t left yet."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-past-simple-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Past simple",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past simple"
+  ],
+  "title": "What does it tell you? Past simple",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Eva says: “I lived in Brno for five years.” What do you know?",
+    "options": [
+     "She doesn’t live there now.",
+     "She still lives there.",
+     "She’s going to live there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “I played the guitar at school.” What do you know?",
+    "options": [
+     "He’s talking about a time that is over.",
+     "He’s playing the guitar now.",
+     "He’s still at school."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “I took off my shoes and went in.” What happened first?",
+    "options": [
+     "She took off her shoes.",
+     "She went in.",
+     "Both at the same moment."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “When the phone rang, I got up.” What happened first?",
+    "options": [
+     "The phone rang.",
+     "He got up.",
+     "Nobody knows."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “Did you have a dog?” What does she ask about?",
+    "options": [
+     "a time in the past",
+     "your life now",
+     "your plans"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “My grandma made the best cakes.” What do you know?",
+    "options": [
+     "He’s talking about the past.",
+     "She’s making a cake now.",
+     "She’ll make a cake soon."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “I didn’t see the message.” What do you know?",
+    "options": [
+     "There was a message.",
+     "Nobody wrote to her.",
+     "She’s reading it now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “We were in Italy last week.” What do you know?",
+    "options": [
+     "They aren’t in Italy now.",
+     "They’re in Italy now.",
+     "They’re going to Italy."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-present-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Present continuous",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "present continuous"
+  ],
+  "title": "What does it tell you? I do or I’m doing",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Tom says: “I’m living with my sister.” What do you know?",
+    "options": [
+     "It’s only for some time.",
+     "It’s for the rest of his life.",
+     "He lived with her long ago."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Eva says: “I work in a hospital.” What do you know?",
+    "options": [
+     "It’s her job.",
+     "She’s a patient.",
+     "She’s at work right now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “I’m meeting Jana at six.” What do you know?",
+    "options": [
+     "They have agreed on it.",
+     "He meets her every day.",
+     "He’s with Jana now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie asks: “What do you do?” What does she want to know?",
+    "options": [
+     "your job",
+     "what you’re doing now",
+     "your plans for tonight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “You’re always forgetting my name!” What do you know?",
+    "options": [
+     "It happens too often, and he doesn’t like it.",
+     "You’re forgetting it right now.",
+     "It happened once."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “The bus leaves at eight.” What do you know?",
+    "options": [
+     "It’s in the timetable.",
+     "The bus is leaving now.",
+     "The bus left at eight."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “I’m reading a great book.” What do you know?",
+    "options": [
+     "She has started it and hasn’t finished it.",
+     "She has finished it.",
+     "She reads it every year."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “I don’t eat meat.” What do you know?",
+    "options": [
+     "He never eats meat.",
+     "He isn’t hungry now.",
+     "He ate meat today."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-past-perfect-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Past perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "past perfect"
+  ],
+  "title": "What does it tell you? Past perfect",
+  "description": "Read the sentence. What do you know now?",
+  "instructions": "Read the sentence. What do you know now?",
+  "items": [
+   {
+    "q": "“When we got to the cinema, the film had started.” What do you know?",
+    "options": [
+     "They missed the beginning.",
+     "They saw the beginning.",
+     "They waited for the film."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“When we got to the cinema, the film started.” What do you know?",
+    "options": [
+     "They saw the beginning.",
+     "They missed the beginning.",
+     "The film was over."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I was nervous. I had never flown before.” What do you know?",
+    "options": [
+     "It was the first flight.",
+     "It was the last flight.",
+     "The person flew a lot."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Eva wasn’t hungry. She had eaten on the train.” What came first?",
+    "options": [
+     "the food on the train",
+     "not being hungry",
+     "both together"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“When I came home, Tom had cooked dinner.” What do you know?",
+    "options": [
+     "Dinner was ready.",
+     "He began to cook then.",
+     "They cooked together."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The house was empty. They had moved out.” What do you know?",
+    "options": [
+     "They left before that day.",
+     "They left later.",
+     "They were just leaving."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I didn’t watch the film because I had seen it.” What do you know?",
+    "options": [
+     "The person knew the film.",
+     "The person didn’t know the film.",
+     "The person fell asleep."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Jana said she had lost her phone.” What came first?",
+    "options": [
+     "She lost the phone.",
+     "She told us.",
+     "Nobody can say."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-ppc-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Present perfect continuous",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "present perfect continuous"
+  ],
+  "title": "What does it tell you? I’ve been doing",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Petr calls: “I’ve been waiting for an hour!” What do you know?",
+    "options": [
+     "He started an hour ago.",
+     "He’ll wait for one more hour.",
+     "He waited for an hour last week."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Eva asks you: “Have you been crying?” What do you know?",
+    "options": [
+     "She can see it on your face.",
+     "You’re going to cry.",
+     "You cried last year."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “I’ve been reading your book.” What do you know?",
+    "options": [
+     "He may not have finished it.",
+     "He has certainly finished it.",
+     "He hasn’t opened it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “I’ve read your book.” What do you know?",
+    "options": [
+     "She has finished it.",
+     "She’s in the middle of it.",
+     "She’s going to start it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “I’ve been learning Spanish since May.” What do you know?",
+    "options": [
+     "He’s still learning it.",
+     "He stopped in May.",
+     "He’ll start in May."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your hands are blue. You say: “I’ve been painting the door.” What does it explain?",
+    "options": [
+     "why your hands look like that",
+     "what you’ll do next",
+     "how many doors you have"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “I’ve written three e-mails.” What is important for her?",
+    "options": [
+     "how many are finished",
+     "how long it took",
+     "that she isn’t finished with one"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “I’ve been going to this doctor for years.” What do you know?",
+    "options": [
+     "He’s still his patient.",
+     "He changed doctors long ago.",
+     "He’s with the doctor now."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-used-to-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Used to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "used to"
+  ],
+  "title": "What does it tell you? Used to",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Eva says: “I used to smoke.” What do you know?",
+    "options": [
+     "She doesn’t smoke now.",
+     "She smokes every day.",
+     "She has started to smoke."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “I didn’t use to like olives.” What do you know?",
+    "options": [
+     "He likes them now.",
+     "He has never eaten them.",
+     "He still doesn’t like them."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “There used to be a bakery here.” What do you know?",
+    "options": [
+     "The bakery is gone.",
+     "The bakery is open.",
+     "They’re building a bakery."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “I’m used to getting up at five.” What do you know?",
+    "options": [
+     "It’s normal for him.",
+     "He did it in the past, but not now.",
+     "He has never done it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “I used to get up at five.” What do you know?",
+    "options": [
+     "She doesn’t get up at five now.",
+     "She’s used to it now.",
+     "She got up at five only today."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “When we were small, we would swim in the river.” What do you know?",
+    "options": [
+     "They did it many times.",
+     "They did it once.",
+     "They wanted to, but they couldn’t."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára asks: “Did you use to have long hair?” What do you know?",
+    "options": [
+     "She thinks you look different now.",
+     "You have long hair now.",
+     "She wants you to grow it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “We went to Spain in 2019.” Why doesn’t he say “used to go”?",
+    "options": [
+     "It happened once.",
+     "It was too long ago.",
+     "He didn’t like it."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-must-be-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Must be, might be, can't be",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "must be, might be, can't be"
+  ],
+  "title": "What does it tell you? How sure is the person?",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Eva says: “Tom is at home.” How sure is she?",
+    "options": [
+     "She knows it.",
+     "She guesses it.",
+     "She thinks it isn’t true."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Eva says: “Tom must be at home. The lights are on.” How sure is she?",
+    "options": [
+     "Almost sure, but she hasn’t seen him.",
+     "She has just talked to him.",
+     "She has no idea."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Eva says: “Tom might be at home.” How sure is she?",
+    "options": [
+     "Not sure. Maybe he is, maybe not.",
+     "Sure that he’s there.",
+     "Sure that he isn’t there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Eva says: “Tom can’t be at home. I saw him at work a minute ago.” What does she think?",
+    "options": [
+     "It isn’t possible.",
+     "He isn’t allowed to be there.",
+     "Maybe he’s there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “I must have left my wallet in the car.” What do you know?",
+    "options": [
+     "He hasn’t found it yet. It’s his best guess.",
+     "He remembers leaving it there.",
+     "He has to leave it there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “They might have missed the train.” What do you know?",
+    "options": [
+     "She doesn’t know if they caught it.",
+     "She knows they missed it.",
+     "They didn’t have to take it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “You could have broken your leg!” What do you know?",
+    "options": [
+     "Nothing happened, but it was dangerous.",
+     "Your leg is broken.",
+     "You did it well."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “She can’t have read my message.” What does Klára think?",
+    "options": [
+     "She’s sure the message wasn’t read.",
+     "The message was read twice.",
+     "She isn’t allowed to read it."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-should-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Should, ought to, had better",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "should, ought to, had better"
+  ],
+  "title": "What does it tell you? Should, should have, had better",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Eva says: “You should have called me.” What do you know?",
+    "options": [
+     "You didn’t call her.",
+     "You called her.",
+     "She’s waiting for your call."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “I shouldn’t have bought those shoes.” What do you know?",
+    "options": [
+     "He bought them, and he’s sorry.",
+     "He didn’t buy them.",
+     "He’s going to buy them."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “You’d better take a coat.” What does she think?",
+    "options": [
+     "Without a coat you’ll have a problem.",
+     "Your coat is better than hers.",
+     "You had a better coat before."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “You should visit Telč.” What do you know?",
+    "options": [
+     "He thinks it’s a good idea.",
+     "You have to go there.",
+     "You were there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “The parcel should be here by now.” What do you know?",
+    "options": [
+     "She expected it, but it hasn’t come.",
+     "It came this morning.",
+     "She doesn’t want it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “We’d better not tell Dad.” What does he think?",
+    "options": [
+     "It would cause trouble.",
+     "Dad knows it already.",
+     "Dad told them not to."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “You should be more careful.” What does she think?",
+    "options": [
+     "You aren’t careful enough.",
+     "You’re too careful.",
+     "You were careful yesterday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “I should be home by seven.” What do you know?",
+    "options": [
+     "He thinks he’ll be there, but he can’t promise.",
+     "He’s home now.",
+     "He came home at seven."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-would-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would"
+  ],
+  "title": "What does it tell you? Would",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Eva says: “I asked Tom, but he wouldn’t help me.” What do you know?",
+    "options": [
+     "He said no.",
+     "He wasn’t at home.",
+     "He’ll help her later."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “I would buy it, but I have no money.” What do you know?",
+    "options": [
+     "He isn’t going to buy it.",
+     "He bought it.",
+     "He’ll buy it today."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “The window wouldn’t open this morning.” What do you know?",
+    "options": [
+     "She tried, and it didn’t work.",
+     "She didn’t try.",
+     "She doesn’t like fresh air."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “Dad would tell us a story every night.” What do you know?",
+    "options": [
+     "It was a habit long ago.",
+     "He told one story.",
+     "He’s going to tell a story."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “I would have called you, but my phone was dead.” What do you know?",
+    "options": [
+     "She didn’t call.",
+     "She called late.",
+     "She called from her phone."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “I knew you would like it.” What do you know?",
+    "options": [
+     "She was right: you like it.",
+     "You’ll see it tomorrow.",
+     "You don’t like it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “I’d like a coffee, please.” What do you know?",
+    "options": [
+     "He wants one now.",
+     "He likes coffee in general.",
+     "He had one before."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “I wouldn’t do that.” What does he mean?",
+    "options": [
+     "It’s a bad idea.",
+     "He didn’t do it.",
+     "He isn’t able to do it."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-mixed-if-quiz": {
+  "type": "quiz",
+  "level": "B2",
+  "pack": "Mixed conditionals",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "mixed conditionals"
+  ],
+  "title": "What does it tell you? If, then and now",
+  "description": "Read what the person says. What really happened, and how is it now?",
+  "instructions": "Read what the person says. What really happened, and how is it now?",
+  "items": [
+   {
+    "q": "Eva says: “If I had taken that job, I would live in London now.” What do you know?",
+    "options": [
+     "She didn’t take the job, and she doesn’t live in London.",
+     "She took the job, but she doesn’t live in London.",
+     "She lives in London without a job."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “If I weren’t so shy, I would have talked to her.” What do you know?",
+    "options": [
+     "He’s shy, and he didn’t talk to her.",
+     "He isn’t shy, and he talked to her.",
+     "He was shy, but he talked to her."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “If we hadn’t missed the bus, we’d be there by now.” What do you know?",
+    "options": [
+     "They missed the bus and aren’t there yet.",
+     "They caught the bus and are there.",
+     "They missed the bus, but they’re there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “If I had slept, I wouldn’t be so tired.” What do you know?",
+    "options": [
+     "He didn’t sleep, and he’s tired.",
+     "He slept, and he isn’t tired.",
+     "He slept, but he’s tired."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “If I spoke German, I would have got the job.” What do you know?",
+    "options": [
+     "She doesn’t speak German, and she didn’t get the job.",
+     "She speaks German, but she didn’t get the job.",
+     "She learnt German and got the job."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “I wouldn’t be here if the doctors hadn’t helped me.” What do you know?",
+    "options": [
+     "The doctors helped him.",
+     "The doctors didn’t help him.",
+     "He’s waiting for a doctor."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “If you had listened, you would know what to do.” What do you know?",
+    "options": [
+     "You didn’t listen, and you don’t know.",
+     "You listened, but you forgot.",
+     "You’re listening now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “If I weren’t afraid of flying, we would have gone to Japan.” What do you know?",
+    "options": [
+     "They didn’t go to Japan because he’s afraid of flying.",
+     "They went to Japan by plane.",
+     "They’re going to Japan next year."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-unless-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Unless, as long as, in case",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "unless, as long as, in case"
+  ],
+  "title": "What does it tell you? Unless, as long as, in case",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Eva says: “I’ll come unless I have to work.” What do you know?",
+    "options": [
+     "Only work can stop her.",
+     "She’ll come if she has to work.",
+     "She isn’t coming."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “Take an umbrella in case it rains.” When do you take it?",
+    "options": [
+     "now, before any rain",
+     "when it starts to rain",
+     "only if it’s raining"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “You can use my car as long as you drive slowly.” What do you know?",
+    "options": [
+     "She says yes, with one condition.",
+     "She says no.",
+     "You can have it for a long time."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “I won’t call you unless there’s a problem.” He doesn’t call. What do you know?",
+    "options": [
+     "Everything is OK.",
+     "There’s a big problem.",
+     "He has lost your number."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “I’ll buy some food in case Tom comes.” What do you know?",
+    "options": [
+     "She buys it anyway. Maybe Tom will come.",
+     "She waits for Tom and then buys it.",
+     "Tom has just come."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “I’ll buy some food if Tom comes.” What do you know?",
+    "options": [
+     "No Tom, no food.",
+     "She’ll buy the food anyway.",
+     "She has bought the food."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “You can go out provided you’re back by ten.” What do you know?",
+    "options": [
+     "At ten you must be home.",
+     "You can go out after ten.",
+     "You can’t go out."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “I wrote down the number in case I forgot it.” Why did she write it down?",
+    "options": [
+     "She was worried she could forget it.",
+     "She had forgotten it.",
+     "She wanted to forget it."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-have-done-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Have something done",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "have something done"
+  ],
+  "title": "What does it tell you? Who did the work?",
+  "description": "Read what the person says. Who did it?",
+  "instructions": "Read what the person says. Who did it?",
+  "items": [
+   {
+    "q": "Eva says: “I had my hair cut.” Who cut it?",
+    "options": [
+     "somebody else",
+     "Eva",
+     "nobody, it’s still long"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “I cut my hair.” Who cut it?",
+    "options": [
+     "Tom",
+     "the hairdresser",
+     "nobody"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “We’re having the kitchen painted.” What do you know?",
+    "options": [
+     "Somebody is doing it for them now.",
+     "They’re painting it themselves.",
+     "It was painted last year."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “I’ve repaired my bike.” Who did it?",
+    "options": [
+     "Petr",
+     "a man in the shop",
+     "nobody yet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “I had my bag stolen.” What do you know?",
+    "options": [
+     "It was bad luck. She didn’t want it.",
+     "She asked somebody to take it.",
+     "She stole a bag."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “I have to have my eyes tested.” What is he going to do?",
+    "options": [
+     "go to an optician",
+     "test somebody’s eyes",
+     "buy a book"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “We built our house.” Marek says: “We had our house built.” Who paid a builder?",
+    "options": [
+     "Marek",
+     "Klára",
+     "both, for sure"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “I need to get the car washed.” What do you know?",
+    "options": [
+     "The car is dirty.",
+     "The car is clean now.",
+     "He’s washing it."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-future-time-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Future continuous and future perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "future continuous and future perfect"
+  ],
+  "title": "What does it tell you? I’ll be doing, I’ll have done",
+  "description": "Read what the person says. What will it be like at that time?",
+  "instructions": "Read what the person says. What will it be like at that time?",
+  "items": [
+   {
+    "q": "Eva says: “At nine I’ll be watching the match.” Can you call her at nine?",
+    "options": [
+     "Better not. She’ll be in the middle of it.",
+     "Yes, the match will be over.",
+     "Yes, she’ll turn it on later."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “By nine I’ll have finished.” What is true at nine?",
+    "options": [
+     "His work is done.",
+     "He’s in the middle of his work.",
+     "He starts his work."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “When you get here, we’ll have eaten.” What do you know?",
+    "options": [
+     "They won’t wait with the food.",
+     "They’ll eat with you.",
+     "They’ll start to cook then."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “When you get here, we’ll be eating.” What do you know?",
+    "options": [
+     "You’ll come in the middle of the meal.",
+     "The meal will be over.",
+     "They’ll start after you come."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “This time next week I’ll be lying on the beach.” What do you know?",
+    "options": [
+     "He’ll be on holiday then.",
+     "He’s on the beach now.",
+     "His holiday will be over then."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “In June I’ll have worked here for ten years.” What do you know?",
+    "options": [
+     "She started in June, almost ten years ago.",
+     "She’ll start in June.",
+     "She stopped working here."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam asks: “Will you be using the car tonight?” What does he probably want?",
+    "options": [
+     "to borrow the car",
+     "to sell the car",
+     "to go by bus"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “I won’t have read it by Monday.” What do you know?",
+    "options": [
+     "On Monday she’ll still have some pages left.",
+     "She finished it on Monday.",
+     "She’ll have read it on Monday."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-would-rather-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Would rather and prefer",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "would rather and prefer"
+  ],
+  "title": "What does it tell you? I’d rather, I prefer",
+  "description": "Read what the person says. What do they want?",
+  "instructions": "Read what the person says. What do they want?",
+  "items": [
+   {
+    "q": "Eva says: “I’d rather stay at home tonight.” What does she want?",
+    "options": [
+     "not to go out tonight",
+     "to go out with you",
+     "never to go out"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “I’d rather you didn’t smoke here.” What does he want?",
+    "options": [
+     "Please don’t smoke.",
+     "Please smoke.",
+     "He wants a cigarette."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “I prefer tea to coffee.” What do you know?",
+    "options": [
+     "She likes tea more.",
+     "She likes coffee more.",
+     "She’s drinking coffee now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “I’d rather you told her.” What does he want?",
+    "options": [
+     "You should tell her, not him.",
+     "He’ll tell her.",
+     "You told her yesterday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “I’d prefer to walk.” What do you know?",
+    "options": [
+     "She doesn’t want to take the bus this time.",
+     "She’s walking home now.",
+     "She walked yesterday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You ask: “Shall I turn on the TV?” Adam says: “I’d rather you didn’t.” What do you do?",
+    "options": [
+     "I leave it off.",
+     "I turn it on.",
+     "I turn on the radio."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “I’d rather not talk about it.” What do you know?",
+    "options": [
+     "She doesn’t want to talk about it.",
+     "She wants to tell you everything.",
+     "She has never heard about it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “Would you rather eat now or later?” What does he want?",
+    "options": [
+     "He lets you choose.",
+     "He wants to eat later.",
+     "He isn’t hungry."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-tags-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Question tags",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "question tags"
+  ],
+  "title": "What does it tell you? Question tags",
+  "description": "Read what the person says. What do they think or want?",
+  "instructions": "Read what the person says. What do they think or want?",
+  "items": [
+   {
+    "q": "Eva says: “It’s cold in here, isn’t it?” Her voice goes down at the end. What does she expect?",
+    "options": [
+     "that you say yes",
+     "that you say no",
+     "She has no idea what you’ll say."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “You’re from Plzeň, aren’t you?” His voice goes up at the end. What do you know?",
+    "options": [
+     "He isn’t sure and wants to know.",
+     "He’s sure and wants you to agree.",
+     "He’s from Plzeň too."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “You didn’t lock the door, did you?” What does she think?",
+    "options": [
+     "The door probably isn’t locked.",
+     "The door is certainly locked.",
+     "There isn’t a door."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “You couldn’t lend me a pen, could you?” What does he want?",
+    "options": [
+     "a pen",
+     "to give you a pen",
+     "to hear that you have no pen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “You like it, don’t you?” What does she think?",
+    "options": [
+     "You like it.",
+     "You don’t like it.",
+     "You have never tried it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “Let’s go, shall we?” What is it?",
+    "options": [
+     "an idea for both of you",
+     "an order for you",
+     "a question about the past"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “You haven’t seen my keys, have you?” What do you know?",
+    "options": [
+     "She can’t find her keys.",
+     "She’s holding her keys.",
+     "You lost her keys."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “He won’t be late, will he?” What does Marek think?",
+    "options": [
+     "He’ll probably come on time.",
+     "He’s already late.",
+     "He isn’t coming."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-still-yet-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Still, yet, already, even",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "still, yet, already, even"
+  ],
+  "title": "What does it tell you? Still, yet, already, even",
+  "description": "Read what the person says. What do they think?",
+  "instructions": "Read what the person says. What do they think?",
+  "items": [
+   {
+    "q": "Eva says: “It’s still raining.” What do you know?",
+    "options": [
+     "It was raining before, and it hasn’t stopped.",
+     "It has just started.",
+     "It has stopped."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “The parcel hasn’t come yet.” What does he think?",
+    "options": [
+     "It’ll come.",
+     "It’ll never come.",
+     "It came and he opened it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “Are you leaving already?” What does she think?",
+    "options": [
+     "It’s sooner than she expected.",
+     "You should have left long ago.",
+     "You aren’t going to leave."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “She doesn’t work here any more.” What do you know?",
+    "options": [
+     "She worked here before.",
+     "She has never worked here.",
+     "She’ll start soon."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “Even Adam passed the test.” What do you know about Adam?",
+    "options": [
+     "It’s a surprise that he passed.",
+     "He’s the best in the class.",
+     "He was the only one who passed."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “He still hasn’t called.” How does he feel?",
+    "options": [
+     "It’s taking too long.",
+     "It was quick.",
+     "It isn’t important who called."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “I’ve already seen it.” What does she probably mean?",
+    "options": [
+     "We don’t have to watch it.",
+     "She wants to see it for the first time.",
+     "She’s watching it now."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek asks: “Has the post come yet?” What do you know?",
+    "options": [
+     "He expects it today.",
+     "He knows it came.",
+     "He doesn’t want it."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-too-enough-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "So, such, too, enough",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "so, such, too, enough"
+  ],
+  "title": "What does it tell you? Very, too, enough",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Eva says: “The tea is very hot.” What do you know?",
+    "options": [
+     "Maybe she can drink it.",
+     "She certainly can’t drink it.",
+     "The tea is cold."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Eva says: “The tea is too hot.” What do you know?",
+    "options": [
+     "She can’t drink it now.",
+     "She’s drinking it.",
+     "It’s just right."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “My son isn’t old enough to drive.” What do you know?",
+    "options": [
+     "He’s too young.",
+     "He’s too old.",
+     "He drives every day."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “There’s enough food.” What do you know?",
+    "options": [
+     "Nobody will be hungry.",
+     "Somebody must buy more food.",
+     "There’s no food."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “The bag was so heavy that I left it there.” Why did he leave it?",
+    "options": [
+     "because of its weight",
+     "because it was empty",
+     "because it wasn’t his"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “These shoes are too small for me.” What do you know?",
+    "options": [
+     "She can’t wear them.",
+     "She loves wearing them.",
+     "They’re her size."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “There were too many people.” What do you know?",
+    "options": [
+     "He didn’t like it.",
+     "He wanted more people.",
+     "Nobody came."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “I didn’t run fast enough.” What probably happened?",
+    "options": [
+     "She missed the bus.",
+     "She won the race.",
+     "She caught the bus."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-few-some-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Much, many, some, any",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "much, many, some, any"
+  ],
+  "title": "What does it tell you? A few or few, some or any",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Eva says: “I have a few friends in Brno.” What does she mean?",
+    "options": [
+     "She has some friends there.",
+     "She has almost no friends there.",
+     "She has no friends there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “I have few friends in Brno.” What does he mean?",
+    "options": [
+     "He’d like more.",
+     "He has a lot.",
+     "He has enough."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana asks: “Would you like some cake?” What do you know?",
+    "options": [
+     "She has cake for you.",
+     "She wants your cake.",
+     "She has no cake."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr asks: “Is there any milk?” What do you know?",
+    "options": [
+     "He doesn’t know if there’s milk.",
+     "He’s giving you milk.",
+     "He has just bought milk."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “We have a little time.” What can you do?",
+    "options": [
+     "have a quick coffee",
+     "nothing, you must run",
+     "wait all day"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “We have little time.” What does he mean?",
+    "options": [
+     "Hurry up!",
+     "Sit down and relax.",
+     "We have no watch."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “You can take any bus.” What do you know?",
+    "options": [
+     "All the buses go there.",
+     "Only one bus goes there.",
+     "No bus goes there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “There aren’t many seats.” What do you know?",
+    "options": [
+     "There are only a few.",
+     "There are a lot.",
+     "There are none."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-both-neither-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Both, either, neither",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "both, either, neither"
+  ],
+  "title": "What does it tell you? Both, either, neither, none",
+  "description": "Read what the person says. How many people or things?",
+  "instructions": "Read what the person says. How many people or things?",
+  "items": [
+   {
+    "q": "Eva says: “Neither of my brothers is married.” How many brothers does she have?",
+    "options": [
+     "two",
+     "one",
+     "three or more"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “None of my brothers is married.” How many brothers does he have?",
+    "options": [
+     "three or more",
+     "two",
+     "one"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “You can sit on either chair.” How many chairs are there?",
+    "options": [
+     "two, and you choose one",
+     "two, and you need both",
+     "a lot of them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “Both cafés were closed.” Where did he have coffee?",
+    "options": [
+     "not in those two cafés",
+     "in the first café",
+     "in the second café"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “I like both pictures.” Which one does she like?",
+    "options": [
+     "the first and the second",
+     "only the first",
+     "one, but she won’t say which"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “Either Eva or Tom has the key.” What do you know?",
+    "options": [
+     "One of them has it.",
+     "They both have one.",
+     "Nobody has it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “All of my sisters came.” How many sisters does she have?",
+    "options": [
+     "three or more",
+     "two",
+     "one"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “Neither film was good.” What do you know?",
+    "options": [
+     "He saw two and didn’t like them.",
+     "He saw two and liked one.",
+     "He saw three."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-like-as-quiz": {
+  "type": "quiz",
+  "level": "B1",
+  "pack": "Like, as, as if",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "like, as, as if"
+  ],
+  "title": "What does it tell you? Like, as, as if",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "Eva says: “I worked as a waitress.” What do you know?",
+    "options": [
+     "It was her job.",
+     "She only looked like one.",
+     "She helped a waitress."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tom says: “You talk like my teacher.” What do you know?",
+    "options": [
+     "You aren’t his teacher.",
+     "You’re his teacher.",
+     "You talked to his teacher."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jana says: “He talks as if he owned the place.” What do you know?",
+    "options": [
+     "He doesn’t own it.",
+     "He owns it.",
+     "He sold it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Petr says: “It looks like rain.” What do you know?",
+    "options": [
+     "He thinks it’s going to rain.",
+     "It’s raining a lot.",
+     "It rained yesterday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lucie says: “We use this room as an office.” What do you know?",
+    "options": [
+     "It’s where they work.",
+     "It only looks like an office.",
+     "They have no office."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Adam says: “I felt like a king.” What do you know?",
+    "options": [
+     "He isn’t a king.",
+     "He’s a king.",
+     "He met a king."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Klára says: “You look as if you need a break.” What does she think?",
+    "options": [
+     "You’re probably tired.",
+     "You’ve had a long holiday.",
+     "You don’t work enough."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marek says: “As your doctor, I have to say no.” What do you know?",
+    "options": [
+     "He’s your doctor.",
+     "He isn’t a doctor.",
+     "He needs a doctor."
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "clock-read-quiz": {
   "type": "quiz",
   "level": "A1",

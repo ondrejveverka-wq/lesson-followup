@@ -1,0 +1,300 @@
+// "What does it tell you?" (2 Jan 2027, his words: "Knowing the meaning behind the grammar. And that's the whole point of grammar, right? Like giving you more information").
+// A short block at the start of the explanation of a grammar topic: the sentence you hear, and what you now know about the person or the situation. Never grammar terms on the right side.
+// # topic, then one line for each sentence: what you hear | what you know | Czech sentence | what you know, in Czech. Two to four lines. *word* = the part that tells it.
+// The exercise tell-….-quiz of the same topic is linked under it by itself. Drawn by tools/seo/build.js, look in practice/article.css (.tell).
+
+# Wishes
+I wish I *had* more time. | I don’t have enough time now, and I’m sorry about it. | Kéž bych měl víc času. | Teď nemám dost času a mrzí mě to.
+I wish I *had asked* her. | I didn’t ask her. It’s too late now. | Kéž bych se jí byl zeptal. | Nezeptal jsem se. Teď už je pozdě.
+I wish you *would listen*. | You don’t listen, and it annoys me. | Kéž bys mě poslouchal. | Neposloucháš a mně to vadí.
+I *hope* you pass. | It can still happen. | Doufám, že to uděláš. | Ještě se to může splnit.
+
+# Present simple
+I *work* in a bank. | It’s my job. Maybe I’m at home right now. | Pracuju v bance. | Je to moje práce. Právě teď můžu být doma.
+*Do* you *play* football? | I’m asking about your life, not about this minute. | Hraješ fotbal? | Ptám se na tvůj život, ne na tuhle minutu.
+The train *leaves* at 8:15. | It’s in the timetable. | Vlak odjíždí v 8:15. | Je to v jízdním řádu.
+
+# Present continuous
+I*’m living* with my sister. | It’s only for now. | Bydlím teď u sestry. | Je to jen na čas.
+I*’m meeting* Petr at six. | Petr knows about it. We agreed on it. | V šest se scházím s Petrem. | Petr o tom ví. Domluvili jsme se.
+You*’re always forgetting* my name! | It happens too often, and I don’t like it. | Ty pořád zapomínáš, jak se jmenuju! | Stává se to moc často a vadí mi to.
+
+# Past simple
+I *lived* in Brno for five years. | I don’t live there now. | Pět let jsem bydlel v Brně. | Teď už tam nebydlím.
+I *took off* my shoes and *went* in. | First the shoes, then the door. | Zul jsem se a vešel. | Nejdřív boty, potom dveře.
+*Did* you *have* a dog? | I’m asking about a time that is over. | Měl jsi psa? | Ptám se na dobu, která už skončila.
+
+# Past continuous
+When Tom came, we *were eating*. | We started before he came. | Když Tom přišel, zrovna jsme jedli. | Začali jsme dřív, než přišel.
+When Tom came, we *ate*. | We waited for him. | Když Tom přišel, najedli jsme se. | Počkali jsme na něj.
+I *was reading* your book last night. | Maybe I haven’t finished it. | Včera večer jsem četl tvou knihu. | Možná ji nemám dočtenou.
+
+# Present perfect
+I*’ve lost* my keys. | I don’t have them now. | Ztratil jsem klíče. | Teď je nemám.
+I*’ve lived* here for ten years. | I still live here. | Bydlím tu deset let. | Pořád tu bydlím.
+She*’s been* to Paris. | She’s back. She knows what it’s like. | Byla v Paříži. | Už je zpátky. Ví, jaké to tam je.
+She*’s gone* to Paris. | She’s there now, or on her way. | Odjela do Paříže. | Teď je tam, nebo na cestě.
+
+# Present perfect continuous
+I*’ve been waiting* for an hour. | I started an hour ago and nothing has come. | Čekám už hodinu. | Začal jsem před hodinou a pořád nic.
+*Have* you *been crying*? | I can see it on your face. | Tys plakal? | Je to na tobě vidět.
+I*’ve been reading* your book. | I may still need it. | Čtu tu tvoji knihu. | Možná ji ještě budu potřebovat.
+I*’ve read* your book. | You can have it back. | Tu tvoji knihu jsem přečetl. | Můžu ti ji vrátit.
+
+# Past perfect
+When we came, the film *had started*. | We missed the beginning. | Když jsme přišli, film už začal. | Začátek jsme neviděli.
+When we came, the film *started*. | We saw the beginning. | Když jsme přišli, film začal. | Začátek jsme viděli.
+I *had never flown* before. | It was my first flight. | Nikdy předtím jsem neletěl. | Byl to můj první let.
+
+# Past perfect continuous
+Her eyes were red. She *had been crying*. | She wasn’t crying when I saw her, but I could tell. | Měla červené oči. Předtím plakala. | Když jsem ji viděl, neplakala, ale bylo to poznat.
+We*’d been waiting* for an hour when the bus came. | One hour, and then the waiting was over. | Čekali jsme hodinu, když autobus přijel. | Hodina, a pak bylo po čekání.
+
+# Future forms
+I*’ll help* you. | I’ve decided just now. | Pomůžu ti. | Rozhodl jsem se právě teď.
+I*’m going to sell* the car. | I decided before we started talking. | Prodám to auto. | Rozhodl jsem se dřív, než jsme o tom začali mluvit.
+I*’m seeing* the doctor on Friday. | I have an appointment. | V pátek jdu k doktorovi. | Jsem objednaný.
+It*’s going to rain*. | I can see the dark clouds. | Bude pršet. | Vidím tmavé mraky.
+
+# Future continuous and future perfect
+At nine I*’ll be watching* the match. | Don’t call me at nine. | V devět se budu dívat na zápas. | V devět mi nevolej.
+I*’ll have finished* by nine. | At nine I’m free. | Do devíti budu hotový. | V devět mám volno.
+When you get here, we*’ll have eaten*. | We won’t wait for you with the food. | Až přijedeš, už budeme po jídle. | S jídlem na tebe čekat nebudeme.
+
+# All English tenses
+I *work* here. | This is my job. | Pracuju tady. | Je to moje práce.
+I*’m working* here this week. | Next week I’ll be somewhere else. | Tenhle týden pracuju tady. | Příští týden budu jinde.
+I*’ve worked* here for years. | I started long ago, and I’m still here. | Pracuju tu roky. | Začal jsem dávno a pořád tu jsem.
+I *worked* here for years. | I don’t work here now. | Roky jsem tu pracoval. | Teď už tu nepracuju.
+
+# Used to
+I *used to* smoke. | I don’t smoke now. | Dřív jsem kouřil. | Teď nekouřím.
+I *didn’t use to* like olives. | I like them now. | Dřív mi olivy nechutnaly. | Teď mi chutnají.
+There *used to* be a bakery here. | The bakery is gone. | Bývala tu pekárna. | Pekárna už tu není.
+
+# Be used to, get used to
+I*’m used to* getting up at five. | It’s normal for me. | Jsem zvyklý vstávat v pět. | Je to pro mě normální.
+I*’m getting used to* it. | It’s still a bit strange, but every day is easier. | Zvykám si na to. | Pořád je to trochu divné, ale je to čím dál lepší.
+I *used to* get up at five. | I don’t do it any more. | Dřív jsem vstával v pět. | Už to nedělám.
+
+# Modal verbs
+You *mustn’t* tell her. | Don’t do it. I’m serious. | Nesmíš jí to říct. | Nedělej to. Myslím to vážně.
+You *don’t have to* tell her. | You can, but it isn’t necessary. | Nemusíš jí to říkat. | Můžeš, ale není to nutné.
+I *might* come. | Don’t count on me. I’m not sure. | Možná přijdu. | Nepočítej se mnou najisto.
+
+# Must be, might be, can't be
+He *must be* at home. The lights are on. | I haven’t seen him, but I have a good reason to think so. | Musí být doma. Svítí se tam. | Neviděl jsem ho, ale mám dobrý důvod si to myslet.
+He *might be* at home. | Maybe yes, maybe no. | Možná je doma. | Možná ano, možná ne.
+He *can’t be* at home. | I’m sure he isn’t there. | Nemůže být doma. | Jsem si jistý, že tam není.
+I *must have left* it in the car. | I don’t remember it, but there’s no other place. | Musel jsem to nechat v autě. | Nepamatuju si to, ale jinde to být nemůže.
+
+# Should, ought to, had better
+You *should* call her. | I think it’s a good idea. You decide. | Měl bys jí zavolat. | Podle mě je to dobrý nápad. Rozhodnutí je na tobě.
+You *should have called* her. | You didn’t call her, and it was a mistake. | Měl jsi jí zavolat. | Nezavolal jsi a byla to chyba.
+You*’d better* call her. | If you don’t, there’ll be trouble. | Radši jí zavolej. | Jestli nezavoláš, bude problém.
+
+# Would
+I *would buy* it, but I have no money. | I’m not going to buy it. | Koupil bych si to, ale nemám peníze. | Nekoupím si to.
+He *wouldn’t help* me. | I asked him, and he said no. | Nechtěl mi pomoct. | Požádal jsem ho a odmítl.
+Dad *would tell* us a story every night. | It was our habit when we were small. | Táta nám každý večer vyprávěl pohádku. | Byl to náš zvyk, když jsme byli malí.
+
+# Requests, offers and invitations
+*Would you like* some tea? | I’m offering you tea now. | Dáš si čaj? | Nabízím ti teď čaj.
+*Do you like* tea? | I want to know what you like in general. | Máš rád čaj? | Chci vědět, co ti obecně chutná.
+*Do you mind* if I sit here? | If you say “No”, I’ll sit down. | Nevadí, když si sem sednu? | Když řekneš „No“, sednu si.
+
+# Conditionals
+If I *see* him, I*’ll tell* him. | I may see him today. | Jestli ho uvidím, řeknu mu to. | Možná ho dnes uvidím.
+If I *saw* him, I*’d tell* him. | I don’t think I will see him. | Kdybych ho viděl, řekl bych mu to. | Nemyslím si, že ho uvidím.
+If I*’d seen* him, I*’d have told* him. | I didn’t see him, so he doesn’t know it from me. | Kdybych ho byl viděl, byl bych mu to řekl. | Neviděl jsem ho, takže to ode mě neví.
+
+# Unless, as long as, in case
+I’ll come *unless* I have to work. | Only work can stop me. | Přijdu, pokud nebudu muset pracovat. | Zastavit mě může jen práce.
+Take an umbrella *in case* it rains. | Take it now. It isn’t raining yet. | Vezmi si deštník, kdyby pršelo. | Vezmi si ho teď. Ještě neprší.
+You can go *as long as* you’re back by ten. | Yes, but there’s one condition. | Můžeš jít, pokud budeš do deseti zpátky. | Ano, ale s jednou podmínkou.
+
+# Mixed conditionals
+If I *had taken* that job, I*’d live* in London now. | I didn’t take the job, and I don’t live in London. | Kdybych tu práci byl vzal, bydlel bych teď v Londýně. | Nevzal jsem ji a v Londýně nebydlím.
+If I *weren’t* so shy, I*’d have talked* to her. | I’m shy, and I didn’t talk to her. | Kdybych nebyl tak stydlivý, byl bych si s ní promluvil. | Jsem stydlivý a nepromluvil jsem s ní.
+
+# Advanced conditionals
+*If it hadn’t been for* Eva, we’d have missed the flight. | We caught the flight, and Eva was the reason. | Nebýt Evy, letadlo by nám uletělo. | Letadlo jsme stihli, a to díky Evě.
+*Should* you need help, call me. | You probably won’t need it, but I’m here. | Kdybyste náhodou potřebovali pomoc, zavolejte mi. | Asi ji potřebovat nebudete, ale jsem tu.
+*Had* I *known*, I would have come. | I didn’t know, and I didn’t come. | Kdybych to byl věděl, byl bych přišel. | Nevěděl jsem to a nepřišel jsem.
+
+# Passive voice
+My bike *was stolen*. | I don’t know who did it. | Ukradli mi kolo. | Nevím, kdo to udělal.
+The bridge *was built* in 1890. | The bridge is important here, not the builders. | Most byl postaven v roce 1890. | Důležitý je most, ne ti, kdo ho stavěli.
+Mistakes *were made*. | Somebody made them, but I’m not telling you who. | Staly se chyby. | Někdo je udělal, ale neříkám kdo.
+
+# Have something done
+I *had* my hair *cut*. | Another person cut it. | Nechal jsem se ostříhat. | Ostříhal mě někdo jiný.
+I *cut* my hair. | I did it myself. | Ostříhal jsem se. | Udělal jsem to sám.
+I *had* my phone *stolen*. | It was bad luck. I didn’t ask for it. | Ukradli mi telefon. | Byla to smůla. Nechtěl jsem to.
+
+# Hedging and impersonal passives
+He *is said to* be rich. | People say it. I don’t promise it’s true. | Prý je bohatý. | Říká se to. Neručím za to, že je to pravda.
+He *is* rich. | I’m sure of it. | Je bohatý. | Jsem si tím jistý.
+It *appears that* the data is wrong. | I think so, but I leave some room for doubt. | Zdá se, že data jsou chybná. | Myslím si to, ale nechávám prostor pro pochybnost.
+
+# Questions
+*Who called* you? | Your phone rang. I want to know who it was. | Kdo ti volal? | Zvonil ti telefon. Chci vědět, kdo to byl.
+*Who did* you *call*? | You made the call. I want to know to whom. | Komu jsi volal? | Volal jsi ty. Chci vědět komu.
+*Don’t* you *like* it? | I’m surprised. I thought you would. | Tobě se to nelíbí? | Divím se. Myslel jsem, že se ti to bude líbit.
+
+# Short answers, so do I
+*So do* I. | You said yes about yourself, and it’s the same with me. | Já taky. | Ty jsi řekl, že ano, a já to mám stejně.
+*Neither do* I. | You said no, and it’s the same with me. | Já taky ne. | Ty jsi řekl, že ne, a já to mám stejně.
+I *hope so*. | I want it to be true, but I don’t know. | Doufám, že ano. | Chci, aby to tak bylo, ale nevím to.
+
+# Question tags
+It’s cold, *isn’t it*? (voice down) | I’m sure. I want you to agree. | Je zima, viď? (hlas dolů) | Jsem si jistý. Chci, abys souhlasil.
+You’re from Plzeň, *aren’t you*? (voice up) | I’m not sure. Tell me. | Ty jsi z Plzně, že? (hlas nahoru) | Nejsem si jistý. Řekni mi to.
+You *haven’t* seen my keys, *have you*? | I can’t find them. Can you help me? | Neviděl jsi moje klíče? | Nemůžu je najít. Pomůžeš mi?
+
+# Polite questions
+*Do you know* where the station is? | “Yes” isn’t enough. I want to know the way. | Nevíte, kde je nádraží? | „Ano“ nestačí. Chci vědět cestu.
+*Could you tell me* what time it is? | I don’t want to sound rude. | Mohl byste mi říct, kolik je hodin? | Nechci znít nezdvořile.
+
+# Reported speech
+He said he *was* ill. | Those are his words. I don’t know if it’s true. | Říkal, že je nemocný. | To jsou jeho slova. Nevím, jestli je to pravda.
+He *told me to* wait. | He said “Wait!”, so he wanted something from me. | Řekl mi, ať počkám. | Řekl „Počkej!“, takže po mně něco chtěl.
+She *asked if* I was OK. | She didn’t know, so she asked. | Zeptala se, jestli jsem v pořádku. | Nevěděla to, tak se zeptala.
+
+# Subjunctive and reporting verbs
+He *admitted* taking the money. | He took it, and he says so. | Přiznal, že ty peníze vzal. | Vzal je a říká to.
+He *denied* taking the money. | He says he didn’t. Maybe he did. | Popřel, že ty peníze vzal. | Říká, že ne. Možná ano.
+She insisted that he *pay*. | She wanted it. I’m not saying that he paid. | Trvala na tom, aby zaplatil. | Chtěla to. Neříkám, že zaplatil.
+
+# To, for, so that
+I came *to help*. | That’s the reason I’m here. | Přišel jsem pomoct. | To je důvod, proč tu jsem.
+She spoke slowly *so that* we could understand. | She thought of us and wanted to make it easy. | Mluvila pomalu, abychom rozuměli. | Myslela na nás a chtěla nám to usnadnit.
+
+# Verbs with -ing or to
+I *stopped smoking*. | I don’t smoke now. | Přestal jsem kouřit. | Teď nekouřím.
+I *stopped to smoke*. | I had a break and a cigarette. | Zastavil jsem se, abych si zakouřil. | Dal jsem si pauzu a cigaretu.
+I *remembered to lock* the door. | I didn’t forget. The door is locked. | Nezapomněl jsem zamknout. | Je zamčeno.
+I *remember locking* the door. | I can see it in my head. | Pamatuju si, že jsem zamykal. | Mám to před očima.
+
+# Would rather and prefer
+I*’d rather* stay at home. | I don’t want to go out this time. | Radši bych zůstal doma. | Tentokrát se mi nikam nechce.
+I*’d rather you didn’t* smoke here. | Please don’t smoke. I’m being polite. | Byl bych radši, kdybys tu nekouřil. | Nekuř tu, prosím. Říkám to zdvořile.
+I *prefer* tea *to* coffee. | I like tea more, today and every day. | Mám radši čaj než kávu. | Čaj mám radši, dnes i jindy.
+
+# Worth doing, afraid to do
+It’s *worth seeing*. | Go and see it. You won’t be sorry. | Stojí to za vidění. | Jdi se podívat. Nebudeš litovat.
+*It’s no use* calling him. | You can call, but it won’t help. | Nemá cenu mu volat. | Zavolat můžeš, ale nepomůže to.
+I was *afraid to tell* her. | I didn’t want to do it, because I was scared. | Bál jsem se jí to říct. | Nechtěl jsem to udělat, protože jsem měl strach.
+
+# Participle clauses
+*Feeling* tired, I went to bed. | I was tired, and that’s why. | Byl jsem unavený, a tak jsem šel spát. | Byl jsem unavený a to byl důvod.
+*Having finished* the report, she went home. | First the report, then home. | Dokončila zprávu a šla domů. | Nejdřív zpráva, pak domů.
+
+# Countable and uncountable
+Would you like *some cake*? | You’ll get a piece. | Dáš si dort? | Dostaneš kousek.
+I made *a cake*. | The whole one. | Upekl jsem dort. | Celý.
+I don’t have *time*. | I’m busy. | Nemám čas. | Mám moc práce.
+I was there three *times*. | I went there on three days, for example. | Byl jsem tam třikrát. | Třeba ve třech různých dnech.
+
+# Articles
+I bought *a* car. | You hear about the car for the first time. | Koupil jsem auto. | O tom autě slyšíš poprvé.
+I bought *the* car. | You know which one. We talked about it. | Koupil jsem to auto. | Víš které. Mluvili jsme o něm.
+She’s *in hospital*. | She’s ill. She’s a patient there. | Je v nemocnici. | Je nemocná. Leží tam jako pacientka.
+She’s at *the* hospital. | She’s in that building. Maybe she’s visiting somebody. | Je v té nemocnici. | Je v té budově. Možná je tam na návštěvě.
+
+# Much, many, some, any
+I have *a few* friends here. | I’m not alone. | Mám tu pár přátel. | Nejsem tu sám.
+I have *few* friends here. | I’d like more. | Mám tu málo přátel. | Chtěl bych jich víc.
+Would you like *some* milk? | I have milk for you. | Dáš si mléko? | Mám pro tebe mléko.
+Is there *any* milk? | I don’t know if we have it. | Je tu nějaké mléko? | Nevím, jestli ho máme.
+
+# All, every, whole, each, none
+I read *the whole* book. | From the first page to the last. | Přečetl jsem celou knihu. | Od první stránky do poslední.
+*None* of my friends came. | Zero people, and I have more than two friends. | Nepřišel nikdo z mých přátel. | Nula lidí a přátel mám víc než dva.
+I go there *every* day. | Monday, Tuesday and all the others. | Chodím tam každý den. | V pondělí, v úterý i všechny ostatní dny.
+I was there *all day*. | One day, from morning to evening. | Byl jsem tam celý den. | Jeden den, od rána do večera.
+
+# Both, either, neither
+*Both* of them called. | Two people, two calls. | Volali oba. | Dva lidé, dva telefonáty.
+*Neither* of them called. | Two people, no calls. | Nezavolal ani jeden z nich. | Dva lidé, žádný telefonát.
+Take *either* bag. | There are two bags. Choose one. | Vezmi si kteroukoli z těch dvou tašek. | Tašky jsou dvě. Jednu si vyber.
+
+# Pronouns and possessives
+Tom hurt *himself*. | It was an accident, and Tom is the one in pain. | Tom se zranil. | Byla to nehoda a bolí to Toma.
+Tom hurt *him*. | Two people: Tom and somebody else. | Tom ho zranil. | Jsou dva: Tom a někdo jiný.
+He’s a friend *of mine*. | I have other friends too. | Je to jeden můj kamarád. | Mám i jiné kamarády.
+
+# Adjectives and adverbs
+He works *hard*. | He does a lot. | Pracuje tvrdě. | Udělá toho hodně.
+He *hardly* works. | He does almost nothing. | Skoro nepracuje. | Nedělá skoro nic.
+
+# Bored or boring
+I’m *bored*. | I have nothing interesting to do. | Nudím se. | Nemám nic zajímavého na práci.
+I’m *boring*. | Other people fall asleep when I talk. | Jsem nudný. | Ostatní usínají, když mluvím.
+
+# Comparatives and superlatives
+It’s getting *colder and colder*. | The change hasn’t stopped. | Je čím dál větší zima. | Ta změna ještě neskončila.
+He *isn’t as old as* he looks. | He looks older than he is. | Není tak starý, jak vypadá. | Vypadá starší, než je.
+This phone is *less expensive*. | The other one costs more. | Tenhle telefon je levnější. | Ten druhý stojí víc.
+
+# So, such, too, enough
+The tea is *very* hot. | Be careful, but you can drink it. | Čaj je hodně horký. | Dej pozor, ale pít se dá.
+The tea is *too* hot. | I can’t drink it now. | Čaj je moc horký. | Teď se nedá pít.
+He *isn’t old enough* to drive. | He’s too young. | Není dost starý na to, aby řídil. | Je moc mladý.
+
+# Quite, pretty, rather, fairly
+The film was *quite* good. | I liked it, but it wasn’t the best film of the year. | Film byl docela dobrý. | Líbil se mi, ale nejlepší film roku to nebyl.
+You’re *quite* right. | You’re one hundred per cent right. | Máš úplnou pravdu. | Máš pravdu na sto procent.
+
+# How often?
+I *usually* walk to work. | Most days, but not every day. | Do práce většinou chodím pěšky. | Skoro vždycky, ale ne každý den.
+I *hardly ever* cook. | Almost never. | Skoro nikdy nevařím. | Vařím jen výjimečně.
+
+# Still, yet, already, even
+It’s *still* raining. | It was raining before, and it hasn’t stopped. | Pořád prší. | Pršelo i předtím a nepřestalo.
+He hasn’t called *yet*. | I think he will. | Ještě nezavolal. | Počítám s tím, že zavolá.
+Are you leaving *already*? | It’s too soon for me. | Ty už jdeš? | Na mě je to moc brzy.
+*Even* Adam passed. | Nobody expected it from Adam. | Dokonce i Adam to udělal. | Od Adama to nikdo nečekal.
+
+# During, for, while, by, until
+I’ll be here *until* Friday. | I’m here every day, and on Friday I leave. | Budu tu do pátku. | Jsem tu každý den a v pátek odjedu.
+I’ll be back *by* Friday. | Friday at the latest. Maybe sooner. | Vrátím se do pátku. | Nejpozději v pátek. Možná dřív.
+
+# Like, as, as if
+She worked *as* a teacher. | She was a teacher. | Pracovala jako učitelka. | Byla učitelka.
+She talks *like* a teacher. | The way she talks is similar. Maybe she isn’t one. | Mluví jako učitelka. | Mluví podobně. Učitelka to být nemusí.
+He talks *as if he owned* the place. | He doesn’t own it. | Mluví, jako by mu to tu patřilo. | Nepatří mu to.
+
+# Linking words
+We went out *because of* the rain. | We wanted the rain. | Šli jsme ven kvůli dešti. | Ten déšť jsme chtěli.
+We went out *despite* the rain. | The rain didn’t stop us. | Šli jsme ven navzdory dešti. | Déšť nás nezastavil.
+I’m tired, *so* I’m going home. | Being tired is the reason. | Jsem unavený, a tak jdu domů. | Únava je ten důvod.
+
+# Relative clauses
+My brother *who lives in Brno* is a doctor. | I have more brothers. I’m telling you which one. | Ten můj bratr, který bydlí v Brně, je doktor. | Mám víc bratrů. Říkám ti, o kterém mluvím.
+My brother*, who lives in Brno,* is a doctor. | You already know which brother. Brno is only extra information. | Můj bratr, mimochodem bydlí v Brně, je doktor. | Víš, o kterém bratrovi mluvím. Brno je jen něco navíc.
+
+# Concession and contrast
+*Much as* I like him, I don’t trust him. | I do like him a lot. It just isn’t enough. | I když ho mám moc rád, nevěřím mu. | Mám ho opravdu moc rád. Jen to nestačí.
+*However hard* I try, I can’t do it. | I’ve tried many times. | Ať se snažím sebevíc, nejde mi to. | Zkoušel jsem to už mnohokrát.
+
+# Ellipsis and substitution
+I’d love *to*. | Yes! You know what I mean, so I don’t repeat it. | Moc rád. | Ano! Víš, co myslím, tak to neopakuju.
+I hope *not*. | I don’t want it to happen. | Doufám, že ne. | Nechci, aby se to stalo.
+
+# Inversion and cleft sentences
+*It was Eva who* paid. | Eva, and nobody else. | Zaplatila to Eva. | Eva, a nikdo jiný.
+*Never have I* seen such a mess. | It’s a really big mess, and I want you to feel it. | Ještě nikdy jsem neviděl takový nepořádek. | Je to opravdu hrozný nepořádek a chci, abys to cítil.
+*What I need is* a holiday. | A holiday, not anything else. | Co potřebuju, je dovolená. | Dovolená, nic jiného.
+
+# In, on, by: fixed phrases
+The train arrived *on time*. | At the right minute. | Vlak přijel přesně. | V tu správnou minutu.
+We got there *in time* for the film. | Before it was too late. | Dorazili jsme na film včas. | Dřív, než bylo pozdě.
+
+# Dependent prepositions
+He shouted *at* me. | He was angry. | Křičel na mě. | Zlobil se.
+He shouted *to* me. | I was far away, and he wanted me to hear him. | Volal na mě. | Byl jsem daleko a chtěl, abych ho slyšel.
+
+# Two nouns together
+There’s *a wine glass* on the table. | Maybe it’s empty. | Na stole je sklenička na víno. | Možná je prázdná.
+There’s *a glass of wine* on the table. | You can drink it. | Na stole je sklenička vína. | Můžeš se napít.

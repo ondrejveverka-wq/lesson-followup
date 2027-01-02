@@ -3195,7 +3195,7 @@ should-office-dialogue|d2|should + verb without to.|should + sloveso bez to.
 should-office-dialogue|d3|had better not + verb.|had better not + sloveso.
 should-office-dialogue|d4|what should I…?|what should I…?
 should-past-order|0|should have + participle.|should have + příčestí.
-should-past-order|1|shouldn’t have = it was a mistake.|shouldn’t have = byla to chyba.
+should-past-order|1|You said it, and it was a mistake: shouldn’t have + third form.|shouldn’t have = byla to chyba.
 should-past-order|2|ought to + verb.|ought to + sloveso.
 should-past-order|3|had better in a question.|had better v otázce.
 should-past-order|4|should = I expect.|should = předpokládám.
@@ -3567,6 +3567,166 @@ beused-fix-gap|1|get used to + -ing.|get used to + -ing.
 beused-fix-gap|2|used to + verb: a past habit.|used to + sloveso: dřívější zvyk.
 beused-fix-gap|3|used to + -ing.|used to + -ing.
 beused-fix-gap|4|after didn’t use to: verb.|po didn’t use to: sloveso.
+tell-wishes-quiz|0|Wish + past talks about now and about something that isn’t true: she doesn’t have the time.|Wish + minulý čas mluví o teď a o něčem, co není pravda: ten čas nemá.
+tell-wishes-quiz|1|Wish + had asked looks back. It didn’t happen, and it’s too late to change it.|Wish + had asked se ohlíží zpátky. Nestalo se to a už to nejde změnit.
+tell-wishes-quiz|2|Wish + could: the person can’t do it now.|Wish + could: ten člověk to teď neumí.
+tell-wishes-quiz|3|Wish + wouldn’t: somebody does it, and the speaker wants them to stop.|Wish + wouldn’t: někdo to dělá a mluvčí chce, aby přestal.
+tell-wishes-quiz|4|Wish + hadn’t is a minus, so in real life it’s a plus: she did it.|Wish + hadn’t je zápor, ve skutečnosti je to tedy naopak: udělala to.
+tell-wishes-quiz|5|The wish is a minus, real life is a plus: he has to.|Přání je v záporu, skutečnost je kladná: musí.
+tell-wishes-quiz|6|Hope is for things that can still come true. Wish + past is for things that aren’t true.|Hope je pro věci, které se ještě můžou splnit. Wish + minulý čas je pro to, co pravda není.
+tell-wishes-quiz|7|If only + had left is about the past, and it’s the opposite of what happened.|If only + had left mluví o minulosti a je to opak toho, co se stalo.
+tell-past-simple-quiz|0|Lived is finished. For “I still live there” you need “I’ve lived”.|Lived je ukončené. Pro „pořád tam bydlím“ je potřeba I’ve lived.
+tell-past-simple-quiz|1|The past simple puts it in a finished time: his school years.|Minulý čas prostý to dává do uzavřené doby: do školních let.
+tell-past-simple-quiz|2|Two past simple verbs in a story come one after the other.|Dvě slovesa v minulém čase jdou ve vyprávění po sobě.
+tell-past-simple-quiz|3|Rang, then got up. The phone is the reason.|Nejdřív rang, pak got up. Telefon je důvod.
+tell-past-simple-quiz|4|Did puts the question in the past. About now she says: Do you have a dog?|Did dává otázku do minulosti. Na teď se zeptá: Do you have a dog?
+tell-past-simple-quiz|5|Made is past, so he remembers how it was.|Made je minulost, takže vzpomíná, jaké to bylo.
+tell-past-simple-quiz|6|“The message” = you both know about it. Didn’t see = it’s the past.|The message = oba o ní víte. Didn’t see = minulost.
+tell-past-simple-quiz|7|Were + last week = it’s over.|Were + last week = už to skončilo.
+tell-present-quiz|0|I’m living says it’s temporary. “I live” doesn’t say that.|I’m living říká, že je to dočasné. I live to neříká.
+tell-present-quiz|1|The present simple is about her life, not about this minute.|Přítomný čas prostý mluví o jejím životě, ne o téhle minutě.
+tell-present-quiz|2|I’m meeting + a time in the future = it’s already arranged.|I’m meeting + čas v budoucnosti = už je to domluvené.
+tell-present-quiz|3|Do you do = your life, so your job. About now she asks: What are you doing?|Do you do = tvůj život, tedy práce. Na teď se zeptá: What are you doing?
+tell-present-quiz|4|Always + -ing here means too often.|Always + -ing tu znamená až moc často.
+tell-present-quiz|5|The present simple is used for timetables, also in the future.|Přítomný čas prostý je pro jízdní řády, i když jde o budoucnost.
+tell-present-quiz|6|I’m reading = in the middle. She may not have the book in her hand at this moment.|I’m reading = je uprostřed. Knížku teď ani nemusí mít v ruce.
+tell-present-quiz|7|The present simple is a fact about him, not about one meal.|Přítomný čas prostý je fakt o něm, ne o jednom jídle.
+tell-past-perfect-quiz|0|Had started is one step back: first the film, then they came.|Had started je o krok zpátky: nejdřív film, pak přišli.
+tell-past-perfect-quiz|1|Two past simple verbs: first they came, then it started.|Dvakrát minulý čas prostý: nejdřív přišli, pak to začalo.
+tell-past-perfect-quiz|2|Had never flown = not once before that day.|Had never flown = do toho dne ani jednou.
+tell-past-perfect-quiz|3|Had eaten goes back and gives the reason.|Had eaten se vrací a dává důvod.
+tell-past-perfect-quiz|4|Had cooked was finished before “I came home”.|Had cooked bylo hotové dřív než I came home.
+tell-past-perfect-quiz|5|Had moved out explains why it was empty. It happened earlier.|Had moved out vysvětluje, proč byl prázdný. Stalo se to dřív.
+tell-past-perfect-quiz|6|Had seen = at some time before that evening.|Had seen = někdy před tím večerem.
+tell-past-perfect-quiz|7|Had lost is earlier than said.|Had lost je dřív než said.
+tell-ppc-quiz|0|Have been waiting goes from the past up to now.|Have been waiting jde z minulosti až do teď.
+tell-ppc-quiz|1|It has just stopped, and there’s something to see now.|Zrovna to skončilo a teď je něco vidět.
+tell-ppc-quiz|2|Have been reading talks about the activity, not about the end. Finished = I’ve read your book.|Have been reading mluví o činnosti, ne o konci. Dočteno = I’ve read your book.
+tell-ppc-quiz|3|Have read = it’s done, she can give it back.|Have read = je hotovo, může ji vrátit.
+tell-ppc-quiz|4|Since May + have been learning = from May to now.|Since May + have been learning = od května do teď.
+tell-ppc-quiz|5|The activity was just now, and you can see its result.|Činnost byla před chvílí a je vidět, co po ní zůstalo.
+tell-ppc-quiz|6|How many = have written. How long = have been writing.|Kolik = have written. Jak dlouho = have been writing.
+tell-ppc-quiz|7|For years + have been going = again and again, up to now.|For years + have been going = znovu a znovu, až do teď.
+tell-used-to-quiz|0|Used to = true before, not now.|Used to = dřív to platilo, teď ne.
+tell-used-to-quiz|1|Didn’t use to = it has changed, so now it’s the opposite.|Didn’t use to = změnilo se to, takže teď je to naopak.
+tell-used-to-quiz|2|Used to be = it was here, and now it isn’t.|Used to be = byla tu a teď není.
+tell-used-to-quiz|3|Be used to + -ing = it isn’t strange for me. It isn’t about the past.|Be used to + -ing = není to pro mě nic zvláštního. Nemluví o minulosti.
+tell-used-to-quiz|4|Used to + verb = an old habit that is over.|Used to + sloveso = starý zvyk, který skončil.
+tell-used-to-quiz|5|Would + verb in a memory = again and again.|Would + sloveso ve vzpomínce = opakovaně.
+tell-used-to-quiz|6|Did you use to asks about a state that is over.|Did you use to se ptá na stav, který už skončil.
+tell-used-to-quiz|7|Used to is for habits and states, not for one event.|Used to je pro zvyky a stavy, ne pro jednu událost.
+tell-must-be-quiz|0|Is = a fact. No guessing.|Is = fakt. Žádný odhad.
+tell-must-be-quiz|1|Must be = I don’t know it, but I have a good reason.|Must be = nevím to, ale mám dobrý důvod.
+tell-must-be-quiz|2|Might = it’s possible, no more.|Might = je to možné, nic víc.
+tell-must-be-quiz|3|Can’t be = she’s sure that it isn’t true.|Can’t be = je si jistá, že to není pravda.
+tell-must-be-quiz|4|Must have + left = a guess about the past with a good reason.|Must have + left = odhad o minulosti s dobrým důvodem.
+tell-must-be-quiz|5|Might have + missed = maybe it happened.|Might have + missed = možná se to stalo.
+tell-must-be-quiz|6|Could have + broken here = it was possible, but it didn’t happen.|Could have + broken tu = bylo to možné, ale nestalo se to.
+tell-must-be-quiz|7|Can’t have + read = I’m sure it didn’t happen.|Can’t have + read = jsem si jistá, že se to nestalo.
+tell-should-quiz|0|Should have + called = it was a good idea, but it didn’t happen.|Should have + called = byl to dobrý nápad, ale nestalo se to.
+tell-should-quiz|1|Shouldn’t have + bought = he did it, and it was a mistake.|Shouldn’t have + bought = udělal to a byla to chyba.
+tell-should-quiz|2|Had better = do it now, or something bad can happen.|Had better = udělej to, jinak z toho může být problém.
+tell-should-quiz|3|Should is advice. You can say no.|Should je rada. Můžeš ji odmítnout.
+tell-should-quiz|4|Should be here = normally it would be, but something is different.|Should be here = normálně by tu byl, ale něco je jinak.
+tell-should-quiz|5|Had better not = if we do it, there’ll be a problem.|Had better not = jestli to uděláme, bude problém.
+tell-should-quiz|6|Should + be talks about now: it isn’t the way she wants it.|Should + be mluví o teď: není to tak, jak by chtěla.
+tell-should-quiz|7|Should is also for something you expect.|Should je i pro to, co očekáváš.
+tell-would-quiz|0|Wouldn’t + verb in the past = he refused.|Wouldn’t + sloveso v minulosti = odmítl.
+tell-would-quiz|1|Would = only in his head. Real life comes after “but”.|Would = jen v hlavě. Skutečnost je za but.
+tell-would-quiz|2|Wouldn’t is also for things that don’t do what we want.|Wouldn’t je i pro věci, které nedělají, co chceme.
+tell-would-quiz|3|Would + every night = again and again in the past.|Would + every night = opakovaně v minulosti.
+tell-would-quiz|4|Would have + called = she wanted to, but it didn’t happen.|Would have + called = chtěla, ale nestalo se to.
+tell-would-quiz|5|Would is the future seen from the past: first she thought it, now it’s true.|Would je budoucnost viděná z minulosti: nejdřív si to myslela, teď je to pravda.
+tell-would-quiz|6|I’d like = I want, only politer. I like = in general.|I’d like = chci, jen zdvořileji. I like = obecně.
+tell-would-quiz|7|I wouldn’t = if I were you. It’s advice.|I wouldn’t = být tebou. Je to rada.
+tell-mixed-if-quiz|0|If + had taken: it didn’t happen then. Would live: so it isn’t true now.|If + had taken: tehdy se to nestalo. Would live: takže to teď neplatí.
+tell-mixed-if-quiz|1|If I weren’t = I am. Would have talked = I didn’t.|If I weren’t = jsem. Would have talked = nepromluvil.
+tell-mixed-if-quiz|2|Turn both parts around: we missed it, we aren’t there.|Obě části otoč: ujel nám, nejsme tam.
+tell-mixed-if-quiz|3|Plus becomes minus, minus becomes plus: no sleep then, tired now.|Kladné je záporné a naopak: tehdy nespal, teď je unavený.
+tell-mixed-if-quiz|4|If I spoke = it isn’t true in general. Would have got = it didn’t happen.|If I spoke = obecně to neplatí. Would have got = nestalo se to.
+tell-mixed-if-quiz|5|If they hadn’t helped = in real life they did.|If they hadn’t helped = ve skutečnosti pomohli.
+tell-mixed-if-quiz|6|Had listened: then, no. Would know: now, no.|Had listened: tehdy ne. Would know: teď ne.
+tell-mixed-if-quiz|7|His fear is still true, and the trip didn’t happen.|Jeho strach pořád trvá a cesta se nekonala.
+tell-unless-quiz|0|Unless = except if. The plan is yes.|Unless = ledaže. Plán je ano.
+tell-unless-quiz|1|In case = because it’s possible. You do it before.|In case = protože se to může stát. Uděláš to předem.
+tell-unless-quiz|2|As long as = only if.|As long as = jen pokud.
+tell-unless-quiz|3|No call = no problem. Unless turns it around.|Nevolá = není problém. Unless to otáčí.
+tell-unless-quiz|4|In case: the food is there, Tom or no Tom.|In case: jídlo bude, ať Tom přijde, nebo ne.
+tell-unless-quiz|5|If = first Tom, then the food.|If = nejdřív Tom, potom jídlo.
+tell-unless-quiz|6|Provided = a condition you have to keep.|Provided = podmínka, kterou musíš dodržet.
+tell-unless-quiz|7|In case + past: she thought it was possible and did something before.|In case + minulý čas: myslela si, že se to může stát, a udělala něco předem.
+tell-have-done-quiz|0|Had + hair + cut = she arranged it, another person did it.|Had + hair + cut = zařídila to, udělal to někdo jiný.
+tell-have-done-quiz|1|I cut = he did it himself.|I cut = udělal to sám.
+tell-have-done-quiz|2|Are having + painted = the work is going on, done by another person.|Are having + painted = práce právě probíhá a dělá ji někdo jiný.
+tell-have-done-quiz|3|I’ve repaired = my own hands. With another person: I’ve had it repaired.|I’ve repaired = vlastníma rukama. Někdo jiný: I’ve had it repaired.
+tell-have-done-quiz|4|Have something done is also for bad things that happen to you.|Have something done je i pro nepříjemné věci, které se ti stanou.
+tell-have-done-quiz|5|Have + eyes + tested = an expert does it.|Have + eyes + tested = udělá to odborník.
+tell-have-done-quiz|6|Had it built says that other people built it.|Had it built říká, že dům postavil někdo jiný.
+tell-have-done-quiz|7|Need to get it washed = it hasn’t been done yet.|Need to get it washed = ještě to není hotové.
+tell-future-time-quiz|0|Will be watching = the match is on at that moment.|Will be watching = zápas v tu chvíli běží.
+tell-future-time-quiz|1|Will have finished = ready at nine or before.|Will have finished = hotovo v devět nebo dřív.
+tell-future-time-quiz|2|Will have eaten = before you come.|Will have eaten = dřív, než přijdeš.
+tell-future-time-quiz|3|Will be eating = started before you come, not finished yet.|Will be eating = začalo to před tvým příchodem a ještě to neskončilo.
+tell-future-time-quiz|4|This time next week + will be lying = in the middle of it at that time.|This time next week + will be lying = v tu dobu to bude právě probíhat.
+tell-future-time-quiz|5|Will have worked counts the years up to that June.|Will have worked počítá roky až do toho června.
+tell-future-time-quiz|6|Will you be using asks about your plans first. It’s a polite way to begin.|Will you be using se nejdřív ptá na tvoje plány. Je to zdvořilý začátek.
+tell-future-time-quiz|7|Won’t have read = not finished at that time.|Won’t have read = v tu dobu to nebude hotové.
+tell-would-rather-quiz|0|Would rather = what I want more, here tonight.|Would rather = co chci víc, tady dnes večer.
+tell-would-rather-quiz|1|I’d rather you didn’t = a polite no.|I’d rather you didn’t = zdvořilé ne.
+tell-would-rather-quiz|2|Prefer A to B = A wins.|Prefer A to B = A vyhrává.
+tell-would-rather-quiz|3|The past form told isn’t about the past here. It’s what he wants from you.|Minulý tvar told tu nemluví o minulosti. Je to, co chce od tebe.
+tell-would-rather-quiz|4|Would prefer = this time. I prefer = in general.|Would prefer = tentokrát. I prefer = obecně.
+tell-would-rather-quiz|5|Didn’t at the end = he says no to your idea.|Didn’t na konci = na tvůj nápad říká ne.
+tell-would-rather-quiz|6|Would rather not + verb = a polite no.|Would rather not + sloveso = zdvořilé ne.
+tell-would-rather-quiz|7|Would you rather A or B = it’s your choice.|Would you rather A or B = výběr je na tobě.
+tell-tags-quiz|0|Voice down = she’s sure and wants you to agree.|Hlas dolů = je si jistá a chce, abys souhlasil.
+tell-tags-quiz|1|Voice up = a real question.|Hlas nahoru = opravdová otázka.
+tell-tags-quiz|2|The first part shows what she thinks: you didn’t.|První část ukazuje, co si myslí: že ne.
+tell-tags-quiz|3|Minus + plus tag is a polite way to ask for something.|Zápor + kladný dovětek je zdvořilá prosba.
+tell-tags-quiz|4|The sentence is a plus, so that’s her idea. The tag only checks it.|Věta je kladná, a to je její názor. Dovětek ho jen ověřuje.
+tell-tags-quiz|5|Let’s …, shall we? = a suggestion.|Let’s …, shall we? = návrh.
+tell-tags-quiz|6|This is how you ask for help or information politely.|Takhle se zdvořile ptáš na pomoc nebo na informaci.
+tell-tags-quiz|7|His idea is in the first part: he won’t be late.|Jeho názor je v první části: nepřijde pozdě.
+tell-still-yet-quiz|0|Still = it goes on. Nothing has changed.|Still = trvá to dál. Nic se nezměnilo.
+tell-still-yet-quiz|1|Not yet = he’s waiting for it.|Not yet = čeká na něj.
+tell-still-yet-quiz|2|Already = earlier than expected.|Already = dřív, než čekala.
+tell-still-yet-quiz|3|Not any more = it was true, and now it isn’t.|Not any more = platilo to a teď už ne.
+tell-still-yet-quiz|4|Even = more than you would expect.|Even = víc, než bys čekal.
+tell-still-yet-quiz|5|Still + hasn’t is stronger than “not yet”: it should have happened by now.|Still + hasn’t je silnější než not yet: už se to mělo stát.
+tell-still-yet-quiz|6|Already = it’s done, before you asked.|Already = je to hotové dřív, než ses zeptal.
+tell-still-yet-quiz|7|Yet in a question = I think it’s coming.|Yet v otázce = počítám s tím, že přijde.
+tell-too-enough-quiz|0|Very = a lot, but it isn’t a problem by itself.|Very = hodně, ale samo o sobě to není problém.
+tell-too-enough-quiz|1|Too = more than is good. There’s a problem.|Too = víc, než je dobře. Je tu problém.
+tell-too-enough-quiz|2|Not old enough = too young.|Not old enough = moc mladý.
+tell-too-enough-quiz|3|Enough = as much as we need.|Enough = tolik, kolik potřebujeme.
+tell-too-enough-quiz|4|So … that = the first thing is the reason for the second.|So … that = to první je důvod toho druhého.
+tell-too-enough-quiz|5|Too small for me = they don’t fit.|Too small for me = nesedí mi.
+tell-too-enough-quiz|6|Too many = more than he wanted.|Too many = víc, než chtěl.
+tell-too-enough-quiz|7|Not fast enough = too slow for what she needed.|Not fast enough = moc pomalu na to, co potřebovala.
+tell-few-some-quiz|0|A few = some. It’s a positive idea.|A few = pár. Je to kladné.
+tell-few-some-quiz|1|Few without a = not many, not enough.|Few bez a = málo, ne dost.
+tell-few-some-quiz|2|Some in a question = an offer. She thinks you’ll say yes.|Some v otázce = nabídka. Čeká, že řekneš ano.
+tell-few-some-quiz|3|Any in a question = I don’t know, yes or no.|Any v otázce = nevím, ano, nebo ne.
+tell-few-some-quiz|4|A little = some, not much, but it’s there.|A little = trochu. Není ho hodně, ale je.
+tell-few-some-quiz|5|Little without a = almost none.|Little bez a = skoro žádný.
+tell-few-some-quiz|6|Any in a positive sentence = it doesn’t matter which.|Any v kladné větě = je jedno který.
+tell-few-some-quiz|7|Not many = a small number.|Not many = malý počet.
+tell-both-neither-quiz|0|Neither = not one and not the other, so there are two.|Neither = ani jeden ze dvou, takže jsou dva.
+tell-both-neither-quiz|1|None is for three or more. For two it’s neither.|None je pro tři a víc. Pro dva je neither.
+tell-both-neither-quiz|2|Either = one of two, it doesn’t matter which.|Either = jeden ze dvou, je jedno který.
+tell-both-neither-quiz|3|Both = the first one and the second one.|Both = první i druhý.
+tell-both-neither-quiz|4|Both = two of two.|Both = dva ze dvou.
+tell-both-neither-quiz|5|Either … or = one of the two.|Either … or = jeden z těch dvou.
+tell-both-neither-quiz|6|All is for three or more. For two she says both.|All je pro tři a víc. U dvou řekne both.
+tell-both-neither-quiz|7|Neither = zero of two.|Neither = nula ze dvou.
+tell-like-as-quiz|0|As + job = she really was one.|As + povolání = opravdu jí byla.
+tell-like-as-quiz|1|Like = similar, but not the same person.|Like = podobně, ale není to tentýž člověk.
+tell-like-as-quiz|2|As if + past = it isn’t true now.|As if + minulý čas = teď to není pravda.
+tell-like-as-quiz|3|Looks like = there are signs of it now.|Looks like = už je to na něčem vidět.
+tell-like-as-quiz|4|As = that’s what the room is for.|As = k tomu ten pokoj slouží.
+tell-like-as-quiz|5|Like compares two different things.|Like srovnává dvě různé věci.
+tell-like-as-quiz|6|As if + present = she thinks it’s probably true.|As if + přítomný čas = myslí si, že to asi tak je.
+tell-like-as-quiz|7|As your doctor = in that role. Like your doctor = the same as the doctor does.|As your doctor = v té roli. Like your doctor = stejně jako ten doktor.
 clock-read-quiz|0|A quarter past three is 15 minutes after 3:00.|Quarter past three je 15 minut po třetí, česky čtvrt na čtyři.
 clock-read-quiz|1|Half past seven is 30 minutes after 7:00.|Half past seven je půl osmé, ne půl sedmé.
 clock-read-quiz|2|To means before the next hour: 15 minutes before 6:00.|To znamená do další hodiny: 15 minut před šestou.

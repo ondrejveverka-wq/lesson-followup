@@ -59,3 +59,22 @@ html:not(#z):not(#z) body main .fnotes h2{font:700 20px/1.2 Gelasio,Georgia,seri
 .fnotes ol{margin:10px 0;padding-left:24px}.fnotes li{margin:0 0 4px;padding:4px 0}.fnotes li a{padding:8px 0}
 .fnotes p{margin:8px 0 0}
 .bq .nb{white-space:nowrap}
+
+/* "What does it tell you?": what you hear, and what you now know about the person (2 Jan 2027, tools/topics/_tells.txt) */
+.tell{margin:10px 0 26px;scroll-margin-top:84px}
+.tell ul{list-style:none;margin:6px 0 0;display:grid;gap:10px}
+html:not(#z):not(#z) body main .tell ul{padding-left:0!important}
+html:not(#z):not(#z) body main .tell li{margin:0!important;opacity:1!important;display:grid;grid-template-columns:1fr 1fr;border:1.5px solid #D9B968;border-radius:14px;overflow:hidden;background:#FFFDF6}
+.tellh{display:grid;grid-template-columns:1fr 1fr;margin-top:12px;font-size:15px}.tellh b{padding:0 14px}
+.tell li p{margin:0;padding:11px 14px;font-size:17px;line-height:1.4}
+.tell li .a{font-weight:600}.tell li .b{background:#0E1A33}
+.tell mark{background:#F5C842;color:#0E1A33;border-radius:4px;padding:0 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html:not(#z):not(#z) body main .tell li .a,html:not(#z):not(#z) body main .tell mark{color:#0E1A33!important;-webkit-text-fill-color:#0E1A33}
+html:not(#z):not(#z) body main .tell li .b{color:#fff!important;-webkit-text-fill-color:#fff}
+html:not(#z):not(#z) body main .tell .a .lfcz{color:#6B4A1E!important;-webkit-text-fill-color:#6B4A1E;font-weight:500}
+html:not(#z):not(#z) body main .tell .b .lfcz{color:#F5D98A!important;-webkit-text-fill-color:#F5D98A}
+html:not(#z):not(#z) body main .tell li .lfcz{opacity:1!important}
+.tellgo{margin:14px 0 0}
+html:not(#z):not(#z) body main .tellgo a{display:inline-block;padding:10px 20px;border-radius:999px;background:#F5C842;color:#0E1A33!important;-webkit-text-fill-color:#0E1A33;font-weight:700;text-decoration:none!important}
+html:not(#z):not(#z) body main .tellgo .lfcz{color:#3d2f12!important;-webkit-text-fill-color:#3d2f12;font-weight:500}
+@media (max-width:640px){.tellh{display:none}.tell li .b::before{content:"\2192";margin-right:8px;color:#F5C842;-webkit-text-fill-color:#F5C842}html:not(#z):not(#z) body main .tell li{grid-template-columns:1fr}.tell li p{font-size:16px;padding:10px 13px}}

@@ -39,6 +39,7 @@ topic: topic-present-continuous.html
 r: Something is happening *right now*: am, is, are + *-ing*. She *is talking* on the phone. | Něco se děje právě teď: am, is, are + -ing.
 r: It is also for things that are true only *for some time*: I’m *working* from home *this week*. | Používá se i pro to, co platí jen nějakou dobu: tento týden.
 r: Every day, usually, never: present simple. Czech has one form for both, so look for the time words. | Každý den, obvykle, nikdy: přítomný prostý. Čeština má pro obojí jeden tvar, proto hledej slova o čase.
+r: “I*’m living* with my sister” tells you: it’s only for some time. | „I’m living with my sister“ ti říká: je to jen na čas.
 x: Be quiet, please. The baby *is sleeping*. | Buď prosím potichu. Miminko spí.
 x: The baby usually *sleeps* after lunch. | Miminko po obědě obvykle spí.
 learn: pc-now-gap ps-pc-quiz
@@ -52,7 +53,7 @@ r: With these verbs we normally don’t use -ing, not even with “now”: I *un
 r: *Think* has two meanings. I *think* it’s great = my opinion. I’m *thinking* about my holiday = it’s in my head now. | Think má dva významy: I think = můj názor, I’m thinking about = právě na to myslím.
 x: I *need* some help. | Potřebuju pomoc.
 x: This bag *belongs* to my aunt. | Ta taška patří mojí tetě.
-learn: state-verbs-sort pcs-state-circle
+learn: state-verbs-sort pcs-state-circle tell-present-quiz
 use: Change the word | Změň slovo | noun-endings-match
 
 - A conversation: you’re new here | Rozhovor: ty jsi tu nový
@@ -94,9 +95,10 @@ topic: topic-past-simple.html
 r: Use the past simple for things that are *finished*: yesterday, last week, in 2019. | Minulý čas prostý je pro to, co je hotové a skončené: včera, minulý týden, v roce 2019.
 r: Questions and negatives take *did*. Did carries the past, so the verb stays in its basic form: Did you *see* it? | Otázka a zápor mají did. Minulost nese did, proto sloveso zůstává v základním tvaru.
 r: *Was* and *were* don’t need did: *Were* you at home? | Was a were žádné did nepotřebují.
+r: “I *lived* in Brno” tells you: not any more. | „I lived in Brno“ ti říká: už tam nebydlím.
 x: We *didn’t find* the hotel until midnight. | Hotel jsme našli až o půlnoci.
 x: Where *did* you *stay*? | Kde jste bydleli?
-learn: past-gap mistake-18-choose
+learn: past-gap mistake-18-choose tell-past-simple-quiz
 use: New words | Nová slova | words-travel-quiz
 
 - Irregular verbs: go, went, gone | Nepravidelná slovesa: go, went, gone
@@ -135,9 +137,10 @@ topic: topic-past-continuous.html
 r: The long thing in the background: was, were + *-ing*. The short thing that happens in the middle: *past simple*. | Delší děj v pozadí má was, were + -ing. Kratší děj, který do něj vstoupí, je v minulém čase prostém.
 r: *While* usually goes with the long one, *when* with the short one. | While obvykle patří k delšímu ději, when ke kratšímu.
 r: Things that come one after another are all in the past simple: He *got up*, *ate* and *left*. | Věci, které jdou po sobě, jsou všechny v minulém čase prostém.
+r: “We *were eating* when Tom came” tells you: we started without him. | „We were eating when Tom came“ ti říká: začali jsme bez něj.
 x: I *met* her while I *was waiting* for the bus. | Potkal jsem ji, když jsem čekal na autobus.
 x: We *were having* dinner when the phone *rang*. | Večeřeli jsme, když zazvonil telefon.
-learn: pastcont-interrupted-quiz pastcont-mistakes-circle
+learn: pastcont-interrupted-quiz pastcont-mistakes-circle tell-past-continuous-quiz
 use: New words | Nová slova | travel-quiz-b1
 
 - A conversation: never again in a tent | Rozhovor: už nikdy ve stanu
@@ -156,7 +159,7 @@ r: It is the same for all persons: I *had gone*, she *had gone*. | Je to stejné
 r: Czech has one past form for both, so ask yourself: what was first? | Čeština má jeden minulý čas pro obojí, proto se ptej: co bylo dřív?
 x: The shop *had closed* before we got there. | Než jsme tam dorazili, obchod zavřel.
 x: I was nervous because I *had never driven* abroad. | Byl jsem nervózní, protože jsem nikdy neřídil v zahraničí.
-learn: pperf-form-circle pperf-gap-b1
+learn: pperf-form-circle pperf-gap-b1 tell-past-perfect-quiz
 use: Rewrite the sentence | Přepiš větu | past-join-write
 
 - Went or had gone? | Went, nebo had gone?
@@ -165,6 +168,7 @@ topic: topic-past-perfect.html
 r: If you tell a story *in order*, the past simple is enough: We ate and then went out. | Když vyprávíš po pořádku, stačí minulý čas prostý.
 r: If you *jump back*, you need had: When we came home, somebody *had opened* the window. | Když skočíš zpátky, potřebuješ had.
 r: Compare: When he came, she *left* (after that). When he came, she *had left* (before that). | Porovnej: she left = odešla potom, she had left = odešla už předtím.
+r: “The film *had started*” tells you: we missed the beginning. | „The film had started“ ti říká: začátek jsme neviděli.
 x: When I got to the station, the train *had left*. | Když jsem dorazil na nádraží, vlak už byl pryč.
 x: I recognised him because we *had met* before. | Poznal jsem ho, protože jsme se už potkali.
 learn: pperf-first-quiz past-perfect-quiz
@@ -191,9 +195,10 @@ topic: topic-present-perfect.html
 r: You say *when* it happened (yesterday, in May, two years ago): past simple. | Když říkáš, kdy se to stalo, použij minulý čas prostý.
 r: Only *the result now* is important: present perfect. I’ve *lost* my keys = I don’t have them. | Když jde jen o to, co je teď, použij předpřítomný čas: ztratil jsem klíče a nemám je.
 r: *When* in a question always asks about a time in the past: When *did* you *start*? | When v otázce se ptá na čas v minulosti, proto: When did you start?
+r: “I*’ve lost* my keys” tells you: I don’t have them now. | „I’ve lost my keys“ ti říká: teď je nemám.
 x: I*’ve changed* my job. | Změnil jsem práci.
 x: I *changed* my job *in March*. | Práci jsem změnil v březnu.
-learn: steps-pp-past-1 past-or-perfect
+learn: steps-pp-past-1 past-or-perfect tell-present-perfect-quiz
 use: Spelling | Pravopis | words-work-gap
 
 - For ten years, since 2017 | Deset let, od roku 2017
@@ -202,6 +207,7 @@ topic: topic-present-perfect.html
 r: It started in the past and it is still true: *have* + third form. Czech uses the present here. | Začalo to v minulosti a pořád to platí: have + třetí tvar. Čeština tu má přítomný čas.
 r: *For* + how long: for ten years. *Since* + when it started: since 2017, since I was five. | For + jak dlouho. Since + od kdy.
 r: The question is *How long have you …?* | Otázka zní How long have you …?
+r: “I*’ve worked* here for ten years” tells you: I still work here. | „I’ve worked here for ten years“ ti říká: pořád tu pracuju.
 x: I*’ve had* this phone *for* three years. | Tenhle telefon mám tři roky.
 x: How long *have* you *known* him? | Jak dlouho ho znáš?
 learn: pp-for-since ppx-time-quiz
@@ -223,7 +229,7 @@ r: *Yet* goes at the end, in questions and negatives: Have you paid *yet*? I hav
 r: *Still* = it hasn’t stopped: He’s *still* working. | Still = pořád, ještě to neskončilo.
 x: I haven’t had lunch *yet*. | Ještě jsem neobědval.
 x: Are you *still* looking for a job? | Pořád ještě hledáš práci?
-learn: sy-word-gap sy-uz-jeste-quiz
+learn: sy-word-gap sy-uz-jeste-quiz tell-still-yet-quiz
 use: Change the word | Změň slovo | wf-people-gap
 
 - A conversation: a year off | Rozhovor: rok volna
@@ -240,9 +246,10 @@ topic: topic-present-perfect-continuous.html
 r: *Have been* + *-ing* says how long something *has been going on*: I’ve *been waiting* since six. | Have been + -ing říká, jak dlouho něco trvá až do teď.
 r: It also explains what we can see now: You’re wet. *Have* you *been running*? | Vysvětluje i to, co je teď vidět: jsi mokrý, ty jsi běhal?
 r: A finished number takes the simple form: I’ve *written* three e-mails. State verbs too: I’ve *known* her for years. | Hotový počet má prostý tvar: napsal jsem tři e-maily. Stavová slovesa také.
+r: “*Have* you *been crying*?” tells you: I can see it on your face. | „Have you been crying?“ ti říká: je to na tobě vidět.
 x: How long *have* you *been learning* English? | Jak dlouho se učíš anglicky?
 x: I*’ve been working* here since May. | Pracuji tu od května.
-learn: pp-continuous-gap ppc-or-simple-quiz
+learn: pp-continuous-gap ppc-or-simple-quiz tell-ppc-quiz
 use: New words | Nová slova | work-gap-b1
 
 - I used to, I’m used to | Dřív jsem, jsem zvyklý
@@ -251,9 +258,10 @@ topic: topic-used-to.html
 r: *Used to* + verb = it was true in the past and it isn’t now: I *used to live* in Brno. | Used to + sloveso = dřív to platilo a teď už ne.
 r: After *did* there is no -d: Did you *use to* smoke? | Po did se d na konci nepíše: Did you use to …?
 r: *Be used to* + *-ing* is something else: it is normal for me. I’m *used to getting* up early. | Be used to + -ing je něco jiného: jsem na to zvyklý.
+r: “I *used to* smoke” tells you: I don’t smoke now. | „I used to smoke“ ti říká: teď nekouřím.
 x: There *used to be* a cinema here. | Dřív tu bývalo kino.
 x: She *isn’t used to working* at night. | Není zvyklá pracovat v noci.
-learn: used-or-past-circle beused-meaning-quiz
+learn: used-or-past-circle beused-meaning-quiz tell-used-to-quiz
 use: Spelling | Pravopis | spell-ie-order
 
 check: hid-b1-check-3 hid-b1-check-3w
@@ -266,6 +274,7 @@ topic: topic-future-forms.html
 r: You decide *right now*: *will*. The phone’s ringing. I*’ll get* it. | Rozhoduješ se právě teď: will.
 r: You decided *before*, or you can see it coming: *be going to*. Look at the clouds. It*’s going to* rain. | Rozhodl ses už dřív, nebo je to vidět předem: be going to.
 r: What you think about the future: *I think* it *will* be fun. To offer something: *Shall* I help you? | Co si myslíš o budoucnosti: I think … will. Když něco nabízíš: Shall I …?
+r: “I*’m going to sell* the car” tells you: I decided before. “I*’ll help* you”: I’ve decided just now. | „I’m going to sell the car“ ti říká: rozhodl jsem se dřív. „I’ll help you“: rozhodl jsem se právě teď.
 x: I*’m going to* join a gym. | Chystám se chodit do posilovny.
 x: Don’t worry, I*’ll* help you. | Neboj, pomůžu ti.
 learn: future-quiz fut-shall-quiz
@@ -277,9 +286,10 @@ topic: topic-future-forms.html
 r: A plan that is *arranged* with other people: am, is, are + *-ing*. We*’re playing* tennis on Friday. | Plán domluvený s dalšími lidmi: am, is, are + -ing.
 r: A *timetable* or programme: present simple. The match *starts* at six. | Jízdní řád nebo program: přítomný čas prostý.
 r: Czech does the same: „zítra hrajeme“, „vlak odjíždí v šest“. | Čeština to dělá stejně.
+r: “I*’m meeting* Eva at six” tells you: Eva knows about it. | „I’m meeting Eva at six“ ti říká: Eva o tom ví.
 x: What *are* you *doing* on Saturday? | Co děláš v sobotu?
 x: Our plane *leaves* at 6.40. | Letadlo nám letí v 6.40.
-learn: present-for-future-quiz present-for-future-gap
+learn: present-for-future-quiz present-for-future-gap tell-future-quiz
 use: Spelling | Pravopis | words-freetime-gap
 
 - When I get home | Až přijdu domů
@@ -326,6 +336,7 @@ topic: topic-conditionals.html
 r: You only *imagine* it, it isn’t true now: *if* + past simple, and *would* in the other part. | Jen si to představuješ, teď to tak není: if + minulý čas prostý a v druhé části would.
 r: The past form doesn’t mean the past here. If I *had* time = now. | Minulý tvar tu neznamená minulost. Mluvíme o teď.
 r: For advice: *If I were you*, I would … . | Pro radu: If I were you, I would … (být tebou).
+r: “If I *had* more time” tells you: I don’t have enough time. | „If I had more time“ ti říká: nemám dost času.
 x: *If* I *won* the lottery, I *would buy* a boat. | Kdybych vyhrál v loterii, koupil bych si loď.
 x: What *would* you *do if* you *lost* your job? | Co bys dělal, kdybys přišel o práci?
 learn: second-if-gap would-imagine-gap
@@ -339,7 +350,7 @@ r: Possible: if + *present*, *will*. Only imagined: if + *past*, *would*. | Mož
 r: There is no will or would *in the if-part* of these sentences. | V části s if není v těchto větách will ani would.
 x: If I *see* him, I*’ll tell* him. (I may see him.) | Jestli ho uvidím, řeknu mu to.
 x: If I *saw* a bear, I*’d run*. (I don’t think I will see one.) | Kdybych uviděl medvěda, utekl bych.
-learn: conditionals-quiz mistake-15-fix
+learn: conditionals-quiz mistake-15-fix tell-conditionals-quiz
 use: Spelling | Pravopis | spell-adj-circle
 
 check: hid-b1-check-4 hid-b1-check-4w
@@ -352,9 +363,10 @@ topic: topic-articles.html
 r: *A, an* = one of many, we don’t know which: I bought *a* jacket. | A, an = jeden z mnoha, nevíme který.
 r: *The* = we both know which one: *The* jacket is blue. There is only one: *the* sun. | The = oba víme který. Nebo existuje jen jeden.
 r: Jobs take *a, an*: She’s *a* nurse. | U povolání je a, an.
+r: “I bought *the* car” tells you: we both know which one. | „I bought the car“ ti říká: oba víme které.
 x: There’s *a* shop on the corner. *The* shop is closed now. | Na rohu je obchod. Ten obchod má teď zavřeno.
 x: Can you close *the* window? | Můžeš zavřít okno?
-learn: articles-quiz-b1 art-only-one-circle
+learn: articles-quiz-b1 art-only-one-circle tell-articles-quiz
 use: New words | Nová slova | words-shopping-quiz
 
 - No article, and names with the | Bez členu a jména s the
@@ -393,9 +405,10 @@ topic: topic-much-many-some-any.html
 r: You can count it: *many, a few*. You can’t: *much, a little*. *A lot of* goes with both. | Co se dá spočítat: many, a few. Co ne: much, a little. A lot of jde k obojímu.
 r: *A few, a little* = some, enough. *Few, little* without a = almost none. | A few, a little = pár, trochu. Few, little bez a = skoro žádné.
 r: *Much* is usually for questions and negatives: There isn’t *much* time. | Much je hlavně v otázkách a záporech.
+r: “I have *a few* friends here” tells you: I’m not alone. | „I have a few friends here“ ti říká: nejsem tu sám.
 x: I’ve got *a few* coins and *a little* milk. | Mám pár mincí a trochu mléka.
 x: How *much* does it cost? How *many* do you want? | Kolik to stojí? Kolik jich chceš?
-learn: few-little-quiz shop-much-gap
+learn: few-little-quiz shop-much-gap tell-few-some-quiz
 use: New words | Nová slova | shopping-gap
 
 - A conversation: the parcel | Rozhovor: balík
@@ -414,7 +427,7 @@ r: *No-* already says no, so the verb stays positive: *Nobody came*. Czech has t
 r: *Everybody, somebody, nobody* take a verb like *he*: Everybody *knows*. | Everybody, somebody, nobody mají sloveso jako he.
 x: I *didn’t* buy *anything*. = I bought *nothing*. | Nic jsem nekoupil.
 x: There’s *somebody* in the shop. | V obchodě někdo je.
-learn: something-b1-quiz mistake-17-choose
+learn: something-b1-quiz mistake-17-choose tell-much-many-quiz
 use: Rewrite the sentence | Přepiš větu | nn-make-write
 
 - All, every, both, neither | Všichni, každý, oba, žádný z obou
@@ -425,7 +438,7 @@ r: *Both* = two of two, with a plural: *both* shirts *are*. | Both = oba, s mno�
 r: *Either* = one or the other. *Neither* = not one and not the other. Both take a singular noun: *neither* shirt. | Either = jeden nebo druhý. Neither = ani jeden. Obojí má po sobě jednotné číslo.
 x: *Every* child *gets* a present. | Každé dítě dostane dárek.
 x: *Neither* answer *is* right. | Ani jedna odpověď není správná.
-learn: ae-verb-quiz be-two-circle
+learn: ae-verb-quiz be-two-circle tell-both-neither-quiz
 use: Spelling | Pravopis | spell-plural-quiz
 
 check: hid-b1-check-5 hid-b1-check-5w
@@ -451,7 +464,7 @@ r: A big difference: *much* taller. A small one: *a bit* taller. Never “very t
 r: Two things change together: *The sooner, the better*. | Dvě věci se mění spolu: čím dřív, tím líp.
 x: He isn’t *as shy as* he was. | Už není tak stydlivý, jak býval.
 x: It’s getting *colder and colder*. | Je čím dál větší zima.
-learn: cmp-the-the-quiz superlative-gap
+learn: cmp-the-the-quiz superlative-gap tell-comparing-quiz
 use: Rewrite the sentence | Přepiš větu | cmp-as-as-write
 
 - Quick or quickly? | Rychlý, nebo rychle?
@@ -621,9 +634,10 @@ topic: topic-modal-verbs.html
 r: *Must* and *have to* = it is necessary. In the past only *had to*: I *had to* stay in bed. | Must a have to = je to nutné. V minulosti jen had to.
 r: *Mustn’t* = it isn’t allowed. You *mustn’t* smoke here. | Mustn’t = nesmíš. Ne nemusíš!
 r: *Don’t have to* or *needn’t* = it isn’t necessary, but you can. | Don’t have to nebo needn’t = nemusíš, ale můžeš.
+r: “You *don’t have to* come” tells you: you can, but you needn’t. | „You don’t have to come“ ti říká: můžeš, ale není to nutné.
 x: You *don’t have to* pay. It’s free. | Nemusíš platit. Je to zdarma.
 x: You *mustn’t* drive after this medicine. | Po tomhle léku nesmíš řídit.
-learn: have-to-quiz mod-neednt-circle
+learn: have-to-quiz mod-neednt-circle tell-modal-verbs-quiz
 use: Spelling | Pravopis | words-health-gap
 
 - You should, you’d better | Měl bys, radši bys měl
@@ -651,9 +665,10 @@ topic: topic-should-ought-to-had-better.html
 r: It is *too late* now: *should have* + third form. I *should have gone* to bed earlier. | Teď už je pozdě: should have + třetí tvar.
 r: *Shouldn’t have* = you did it, and it was a mistake. | Shouldn’t have = udělal jsi to a byla to chyba.
 r: In speech it is short: *should’ve*. Never write “should of”. | V řeči se krátí na should’ve. Nikdy nepiš „should of“.
+r: “You *should have told* me” tells you: you didn’t tell me. | „You should have told me“ ti říká: neřekl jsi mi to.
 x: You *should have called* the doctor. | Měl jsi zavolat lékaři.
 x: I *shouldn’t have eaten* so much. | Neměl jsem tolik jíst.
-learn: sh-have-circle should-past-order
+learn: sh-have-circle should-past-order tell-should-quiz
 use: Change the word | Změň slovo | wf-health-gap
 
 - A conversation: a week of coughing | Rozhovor: týden kašle
@@ -670,9 +685,10 @@ topic: topic-must-be-might-be-can-t-be.html
 r: You are *almost sure*: *must be*. She *must be* tired, she worked all night. | Jsi si skoro jistý: must be = určitě je.
 r: You *aren’t sure*: *might be, may be, could be*. | Nejsi si jistý: might be, may be, could be = možná je.
 r: You are almost sure that it *isn’t* so: *can’t be*, not “mustn’t be”. | Jsi si skoro jistý, že ne: can’t be, ne „mustn’t be“.
+r: “He *must be* at home” tells you: I haven’t seen him, but I have a good reason to think so. | „He must be at home“ ti říká: neviděl jsem ho, ale mám dobrý důvod si to myslet.
 x: He isn’t at work. He *might be* ill. | Není v práci. Možná je nemocný.
 x: That *can’t be* right. | To nemůže být správně.
-learn: mc-present-circle mc-door-quiz
+learn: mc-present-circle mc-door-quiz tell-must-be-quiz
 use: New words | Nová slova | words-food-quiz
 
 - Could you help me, please? | Mohl byste mi pomoct?
@@ -720,7 +736,7 @@ r: You can’t leave it out before a verb: the man *who lives* here. | Před slo
 r: *Whose* = jehož, jejíž: a boy *whose* mum is a pilot. *Where* = a place: the café *where* we met. | Whose = jehož, jejíž. Where = místo, kde.
 x: The photo *you sent* me is great. | Ta fotka, kterou jsi mi poslal, je skvělá.
 x: That’s the shop *where* I bought it. | To je ten obchod, kde jsem to koupil.
-learn: rel-leave-out-quiz rel-whose-circle
+learn: rel-leave-out-quiz rel-whose-circle tell-relative-clauses-quiz
 use: Rewrite the sentence | Přepiš větu | rel-join-write
 
 - A text: one photo | Text: jedna fotka
@@ -737,9 +753,10 @@ topic: topic-reported-speech.html
 r: When you tell later what somebody said, the verb usually goes *one step back*: am → *was*, work → *worked*, will → *would*, can → *could*. | Když později říkáš, co někdo řekl, sloveso se obvykle posune o krok zpět.
 r: Czech doesn’t do this: Řekla, že *je* unavená = She said she *was* tired. | Čeština čas neposouvá.
 r: Change the persons too: “*I* like *my* job.” He said *he* liked *his* job. | Změň i osoby: I na he, my na his.
+r: “She said she *was* tired” tells you what she said. It doesn’t tell you if it’s true. | „She said she was tired“ ti říká, co řekla. Neříká ti, jestli je to pravda.
 x: “I’ll call you.” → He said he *would* call me. | Řekl, že mi zavolá.
 x: “I can’t come.” → She said she *couldn’t* come. | Řekla, že nemůže přijít.
-learn: reported-b1-quiz reported-b1-write
+learn: reported-b1-quiz reported-b1-write tell-reported-speech-quiz
 use: Change the word | Změň slovo | wf-say-gap
 
 - A conversation: he stopped scrolling | Rozhovor: přestal scrollovat
@@ -782,6 +799,7 @@ topic: topic-passive-voice.html
 r: Use the passive when it isn’t important *who* does it: *am, is, are* + third form. Coffee *is grown* in Brazil. | Trpný rod použij, když není důležité, kdo to dělá: am, is, are + třetí tvar.
 r: The past: *was, were* + third form. The house *was built* in 1900. | Minulost: was, were + třetí tvar.
 r: To say who did it, use *by*: It was written *by* my aunt. Czech often says „vyrábí se“, „ukradli mi“. | Kdo to udělal, řekneš pomocí by. Čeština často říká „vyrábí se“, „ukradli mi“.
+r: “My bike *was stolen*” tells you: I don’t know who did it. | „My bike was stolen“ ti říká: nevím, kdo to udělal.
 x: My bike *was stolen*. | Ukradli mi kolo.
 x: English *is spoken* here. | Tady se mluví anglicky.
 learn: passive-simple-gap passive-quiz
@@ -795,7 +813,7 @@ r: After *can, must, should*: *be* + third form. It *must be* paid today. | Po c
 r: Negative and question work with the first word: It *hasn’t* been paid. *Will* it be paid? | Zápor a otázka se tvoří s prvním slovesem.
 x: Your car *will be repaired* by Friday. | Auto budete mít opravené do pátku.
 x: The meeting *has been cancelled*. | Schůzka byla zrušena.
-learn: passive-gap budapest-passive-gap
+learn: passive-gap budapest-passive-gap tell-passive-quiz
 use: Spelling | Pravopis | words-money-gap
 
 - I had my car repaired | Nechal jsem si opravit auto
@@ -804,9 +822,10 @@ topic: topic-have-something-done.html
 r: Somebody else does it *for you*: *have* + thing + third form. I *have my hair cut* every month. | Dělá to pro tebe někdo jiný: have + věc + třetí tvar.
 r: Compare: I *cut* my hair (I did it). I *had* my hair *cut* (at the hairdresser’s). | Porovnej: ostříhal jsem se sám / nechal jsem se ostříhat.
 r: *Have* changes with the tense: I*’m having* it done, I*’ll have* it done. Questions take do: *Did you have* it repaired? | Have se mění podle času. Otázka má do, does, did.
+r: “I *had* my car *repaired*” tells you: another person did the work. | „I had my car repaired“ ti říká: tu práci udělal někdo jiný.
 x: We*’re having* the kitchen *painted*. | Necháváme si vymalovat kuchyň.
 x: Where *do* you *have* your bike *repaired*? | Kde si necháváš opravovat kolo?
-learn: causative-quiz cause-form-circle
+learn: causative-quiz cause-form-circle tell-have-done-quiz
 use: Rewrite the sentence | Přepiš větu | passive-rewrite-write
 
 - A text: the repair evening | Text: opravářský večer
@@ -853,9 +872,10 @@ topic: topic-verbs-with-ing-or-to.html
 r: *Remember to* = don’t forget it: *Remember to* lock the door. *Remember -ing* = you have it in your memory. | Remember to = nezapomeň to udělat. Remember -ing = pamatuji si, že jsem to dělal.
 r: *Stop -ing* = not do it any more. *Stop to* = stop, because you want to do something else. | Stop -ing = přestat s něčím. Stop to = zastavit se, aby ses věnoval něčemu jinému.
 r: *It’s worth* + *-ing*: It’s *worth trying*. | It’s worth + -ing = stojí za to.
+r: “I *stopped smoking*” tells you: no more cigarettes. “I *stopped to smoke*”: I had one. | „I stopped smoking“ ti říká: už žádné cigarety. „I stopped to smoke“: jednu jsem si dal.
 x: I *remember paying* the bill. | Pamatuji si, že jsem ten účet platil.
 x: He *stopped to buy* petrol. | Zastavil, aby natankoval.
-learn: ing-to-meaning-quiz wa-worth-circle
+learn: ing-to-meaning-quiz wa-worth-circle tell-ing-or-to-quiz
 use: Spelling | Pravopis | money-match
 
 check: hid-b1-check-10 hid-b1-check-10w
@@ -881,7 +901,7 @@ r: *However* starts a new sentence and has a comma: It was cold. *However,* we s
 r: *Despite* + noun or *-ing*: *despite* the cold, *despite feeling* ill. | Despite + podstatné jméno nebo -ing.
 x: *Although* I was tired, I couldn’t sleep. | I když jsem byl unavený, nemohl jsem spát.
 x: We had a great time *despite* the weather. | Navzdory počasí jsme si to skvěle užili.
-learn: linking-contrast-quiz lwai-b1-circle
+learn: linking-contrast-quiz lwai-b1-circle tell-linking-words-quiz
 use: Spelling | Pravopis | words-nature-gap
 
 - So cold, such a cold day | Tak studený, tak studený den
@@ -909,9 +929,10 @@ topic: topic-so-such-too-enough.html
 r: *Too* = more than is good: The water is *too cold*. It doesn’t mean very. | Too = víc, než je dobře. Neznamená velmi.
 r: *Enough* comes *after* an adjective and *before* a noun: warm *enough*, *enough* time. | Enough stojí za přídavným jménem a před podstatným.
 r: Both go with *to* + verb: *too* cold *to* swim, warm *enough to* swim. | Obojí se pojí s to + sloveso.
+r: “The tea is *too hot*” tells you: I can’t drink it now. | „The tea is too hot“ ti říká: teď se nedá pít.
 x: I’m *too* tired *to* cook. | Jsem moc unavený na vaření.
 x: We don’t have *enough* wood for the fire. | Nemáme dost dřeva na oheň.
-learn: too-enough-gap enough-order
+learn: too-enough-gap enough-order tell-too-enough-quiz
 use: Rewrite the sentence | Přepiš větu | too-enough-write
 
 - A conversation: a useful mistake | Rozhovor: užitečný omyl
@@ -941,7 +962,7 @@ r: *As* = it is really your job or role: She works *as* a guide. | As = opravdu 
 r: After *look, sound, smell* + noun: *like*. It *smells like* coffee. | Po look, sound, smell + podstatné jméno je like.
 x: It looks *like* snow. | Vypadá to na sníh.
 x: We used the box *as* a table. | Krabici jsme použili jako stůl.
-learn: la-real-quiz la-jako-circle
+learn: la-real-quiz la-jako-circle tell-like-as-quiz
 use: Spelling | Pravopis | spell-past-write
 
 check: hid-b1-check-11 hid-b1-check-11w
@@ -997,7 +1018,7 @@ r: A verb after them takes *-ing*: I’m good *at cooking*. | Sloveso po nich m�
 r: Ask the question with the preposition at the end: What are you *interested in*? | V otázce zůstává předložka na konci.
 x: She’s *proud of* her students. | Je na své studenty pyšná.
 x: I’m *tired of waiting*. | Čekání už mě unavuje.
-learn: dp-adj-circle dp-feelings-gap
+learn: dp-adj-circle dp-feelings-gap tell-dependent-prepositions-quiz
 use: Change the word | Změň slovo | wf-school-gap
 
 - A conversation: the worst Monday | Rozhovor: nejhorší pondělí
@@ -1016,7 +1037,7 @@ r: A negative sentence takes a *positive* tag: You don’t smoke, *do you*? | Po
 r: Use the same helper: *can, can’t*; *has, hasn’t*. If there isn’t one: *do, does, did*. Czech has one word for all: že? | Použij stejné pomocné sloveso. Když ve větě není, pomůže do, does, did. Čeština má na všechno „že?“.
 x: It’s cold today, *isn’t it*? | Dnes je zima, že?
 x: She passed the exam, *didn’t she*? | Tu zkoušku udělala, že ano?
-learn: tags-quiz tags-build-order
+learn: tags-quiz tags-build-order tell-tags-quiz
 use: New words | Nová slova | education-quiz
 
 - So do I, neither do I | Já taky, já taky ne

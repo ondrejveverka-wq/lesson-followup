@@ -8,7 +8,7 @@
 'use strict';
 module.exports = {
   'Past simple': {
-    after: ['past-simple-order', 'steps-past-2', 'listen-hachiko-a2'],
+    after: ['tell-past-simple-quiz', 'steps-past-2', 'listen-hachiko-a2'],
     later: [['past-gap', 'mistake-18-fix'], ['budapest-story-gap', 'steps-past-3']],
     mail: true,
   },
@@ -24,37 +24,37 @@ module.exports = {
   },
   'Present perfect': {
     mail: true,
-    after: ['pp-basic-gap', 'pp-for-since', 'listen-viewing-b1'],
+    after: ['tell-present-perfect-quiz', 'pp-for-since', 'listen-viewing-b1'],
     later: [['just-yet-gap', 'steps-pp-2'], ['past-or-perfect', 'steps-pp-past-2']],
   },
   'Past continuous': {
     mail: true,
-    after: ['zoo-mistakes-gap', 'pastcont-mistakes-circle', 'listen-dancing-b2'],
+    after: ['tell-past-continuous-quiz', 'pastcont-mistakes-circle', 'listen-dancing-b2'],
     later: [['zoo-actions-match', 'usa-pastcont-gap'], ['usa-mixed-gap', 'usa-quiz']],
   },
   'Future forms': {
     mail: true,
-    after: ['steps-goingto-3', 'present-for-future-quiz', 'listen-delivery-b1'],
+    after: ['tell-future-quiz', 'present-for-future-quiz', 'listen-delivery-b1'],
     later: [['ppf-gap', 'present-for-future-gap'], ['future-continuous-quiz', 'ppf-order']],
   },
   'Modal verbs': {
     mail: true,
-    after: ['modals-meaning-sort', 'have-to-quiz', 'listen-hotel-a2'],
+    after: ['tell-modal-verbs-quiz', 'have-to-quiz', 'listen-hotel-a2'],
     later: [['modals-quiz', 'kinball-quiz'], ['modals-gap', 'deduction-quiz-b1']],
   },
   'Conditionals': {
     mail: true,
-    after: ['conjunctions-b1-quiz', 'third-conditional-gap', 'listen-launch-b2'],
+    after: ['tell-conditionals-quiz', 'third-conditional-gap', 'listen-launch-b2'],
     later: [['if-alternatives-quiz', 'third-conditional-quiz'], ['b2-mixed-conditionals', 'if-alternatives-match']],
   },
   'Passive voice': {
     mail: true,
-    after: ['passive-gap', 'passive-order', 'listen-four-day-week-b2'],
+    after: ['tell-passive-quiz', 'passive-gap', 'listen-four-day-week-b2'],
     later: [['budapest-passive-gap', 'passive-b2-gap'], ['reporting-passive-gap', 'b2-reporting-passive']],
   },
   'Articles': {
     mail: true,
-    after: ['articles-gap', 'mistake-06-choose', 'listen-eiffel-b1'],
+    after: ['tell-articles-quiz', 'mistake-06-choose', 'listen-eiffel-b1'],
     later: [['articles-gap-b1', 'mistake-06-fix'], ['articles-quiz-b1', 'articles-b2-quiz']],
   },
   'Prepositions': {
@@ -64,17 +64,17 @@ module.exports = {
   },
   'Comparatives and superlatives': {
     mail: true,
-    after: ['comp-gap', 'steps-compare-2', 'listen-shopping-a2'],
+    after: ['tell-comparing-quiz', 'comp-gap', 'listen-shopping-a2'],
     later: [['superlative-gap', 'mistake-19-fix'], ['compare-sup-quiz', 'steps-compare-3']],
   },
   'Much, many, some, any': {
     mail: true,
-    after: ['few-little-quiz', 'mistake-04-choose', 'listen-toast-a2'],
+    after: ['tell-few-some-quiz', 'mistake-04-choose', 'listen-toast-a2'],
     later: [['mistake-04-fix', 'mistake-05-choose'], ['mistake-05-fix', 'both-either-quiz']],
   },
   'Linking words': {
     mail: true,
-    after: ['linking-quiz', 'linking-gap', 'listen-shortest-war-b1'],
+    after: ['tell-linking-words-quiz', 'linking-gap', 'listen-shortest-war-b1'],
     later: [['linking-contrast-quiz', 'linking-order'], ['linking-contrast-gap', 'linking-reason-quiz']],
   },
   'Questions': {
@@ -104,22 +104,22 @@ module.exports = {
   },
   'Question tags': {
     mail: true,
-    after: ['tags-gap', 'tags-build-order', 'listen-neighbours-b1'],
+    after: ['tell-tags-quiz', 'tags-build-order', 'listen-neighbours-b1'],
     later: [['tags-fix-write', 'ps-short-answer-gap'], ['question-tags-b2-quiz', 'tags-special-quiz']],
   },
   'Present continuous': {
     mail: true,
-    after: ['pc-now-gap', 'pc-mistakes-circle', 'listen-airport-a2'],
+    after: ['tell-present-quiz', 'pc-mistakes-circle', 'listen-airport-a2'],
     later: [['ps-pc-gap', 'state-verbs-sort'], ['action-state-sort', 'future-forms-quiz-b2']],
   },
   'Reported speech': {
     mail: true,
-    after: ['rs-time-words-quiz', 'rs-gap', 'listen-gossip-b2'],
+    after: ['tell-reported-speech-quiz', 'rs-gap', 'listen-gossip-b2'],
     later: [['rs-questions-order', 'rs-quiz'], ['reported-q-gap', 'b2-reported-questions']],
   },
   'Present perfect continuous': {
     mail: true,
-    after: ['ppc-evidence-quiz', 'ppc-questions-order', 'listen-delay-b1'],
+    after: ['tell-ppc-quiz', 'ppc-questions-order', 'listen-delay-b1'],
     later: [['ppc-mixed-circle', 'ppc-form-write'], ['ppc-how-long-gap', 'ppc-or-simple-quiz']],
   },
   'Polite questions': {
@@ -129,7 +129,7 @@ module.exports = {
   },
   'Verbs with -ing or to': {
     mail: true,
-    after: ['mistake-14-choose', 'ing-to-meaning-quiz', 'listen-hobby-b1'],
+    after: ['tell-ing-or-to-quiz', 'ing-to-meaning-quiz', 'listen-hobby-b1'],
     later: [['mistake-14-fix', 'ing-to-b2-quiz'], ['ing-to-b2-gap', 'verb-patterns-c1-gap']],
   },
   'Collocations': {
@@ -149,22 +149,22 @@ module.exports = {
   },
   'Past perfect': {
     mail: true,
-    after: ['pperf-join-write', 'past-perfect-cont-quiz-b2', 'listen-brothers-b2'],
+    after: ['tell-past-perfect-quiz', 'past-perfect-cont-quiz-b2', 'listen-brothers-b2'],
     later: [['pastperfect-gap', 'pperf-mistakes-circle'], ['pastperfect-order', 'narrative-gap-b2']],
   },
   'Relative clauses': {
     mail: true,
-    after: ['relative-quiz', 'rel-join-write', 'listen-wedding-photo-b1'],
+    after: ['tell-relative-clauses-quiz', 'rel-join-write', 'listen-wedding-photo-b1'],
     later: [['b2-relative-clauses', 'relative-b2-gap'], ['rel-commas-quiz', 'relative-b2-quiz']],
   },
   'So, such, too, enough': {
     mail: true,
-    after: ['so-such-gap', 'enough-order', 'listen-camping-b1'],
+    after: ['tell-too-enough-quiz', 'enough-order', 'listen-camping-b1'],
     later: [['so-that-gap', 'too-enough-write'], ['so-such-b2-quiz', 'so-such-mix-circle']],
   },
   'Wishes': {
     mail: true,
-    after: ['wish-past-gap', 'wish-build-order', 'listen-village-b2'],
+    after: ['tell-wishes-quiz', 'wish-build-order', 'listen-village-b2'],
     later: [['wish-would-quiz', 'wish-gap'], ['wish-rewrite-write', 'unreal-past-c1-quiz']],
   },
   'There is, there are': {
@@ -174,12 +174,12 @@ module.exports = {
   },
   'Have something done': {
     mail: true,
-    after: ['cause-who-quiz', 'cause-tenses-gap', 'listen-renovation-b1'],
+    after: ['tell-have-done-quiz', 'cause-tenses-gap', 'listen-renovation-b1'],
     later: [['causative-b2-gap', 'cause-bad-luck-circle'], ['causative-b2-order', 'cause-rewrite-write']],
   },
   'Used to': {
     mail: true,
-    after: ['used-questions-order', 'used-now-write', 'listen-grandma-b1'],
+    after: ['tell-used-to-quiz', 'used-now-write', 'listen-grandma-b1'],
     later: [['used-be-get-gap', 'b2-used-to-get-used-to'], ['used-to-quiz-b2', 'used-fix-write']],
   },
   'Say, tell, speak, talk': {
@@ -199,7 +199,7 @@ module.exports = {
   },
   'Dependent prepositions': {
     mail: true,
-    after: ['dp-feelings-gap', 'dp-noun-quiz', 'listen-career-advice-b1'],
+    after: ['tell-dependent-prepositions-quiz', 'dp-noun-quiz', 'listen-career-advice-b1'],
     later: [['dp-verb-gap', 'dp-hotel-order'], ['dp-noun-gap', 'dp-fix-write']],
   },
   'During, for, while, by, until': {
@@ -214,7 +214,7 @@ module.exports = {
   },
   'Future continuous and future perfect': {
     mail: true,
-    after: ['fc-which-quiz', 'fc-trip-order', 'listen-next-summer-b2'],
+    after: ['tell-future-time-quiz', 'fc-trip-order', 'listen-next-summer-b2'],
     later: [['fc-plans-gap', 'fc-fix-write'], ['fc-form-gap', 'fc-report-write']],
   },
   'Adjectives and adverbs': {
@@ -329,7 +329,7 @@ module.exports = {
   },
   'Still, yet, already, even': {
     mail: true,
-    after: ['sy-word-gap', 'sy-order-order', 'listen-stillyet-bookkeeping'],
+    after: ['tell-still-yet-quiz', 'sy-order-order', 'listen-stillyet-bookkeeping'],
     later: [['sy-uz-jeste-quiz', 'sy-house-gap'], ['sy-if-order', 'sy-fix-write']],
   },
   'Have and have got': {
@@ -339,7 +339,7 @@ module.exports = {
   },
   'Like, as, as if': {
     mail: true,
-    after: ['la-jako-circle', 'la-real-quiz', 'listen-old-photo-b1'],
+    after: ['tell-like-as-quiz', 'la-real-quiz', 'listen-old-photo-b1'],
     later: [['la-word-gap', 'la-fix-write'], ['la-look-order', 'la-fix-mail-write']],
   },
   'Past perfect continuous': {
@@ -359,7 +359,7 @@ module.exports = {
   },
   'Would rather and prefer': {
     mail: true,
-    after: ['wr-pattern-circle', 'wr-form-gap', 'listen-saturday-plans-b1'],
+    after: ['tell-would-rather-quiz', 'wr-form-gap', 'listen-saturday-plans-b1'],
     later: [['wr-fix-write', 'wr-evening-quiz'], ['wr-travel-order', 'wr-fix-chat-write']],
   },
   'Advanced conditionals': {
@@ -374,7 +374,7 @@ module.exports = {
   },
   'Mixed conditionals': {
     mail: true,
-    after: ['mixed-cond-quiz', 'mixed-cond-gap', 'listen-what-if-b2'],
+    after: ['tell-mixed-if-quiz', 'mixed-cond-gap', 'listen-what-if-b2'],
     later: [['mixedcond-regret-write', 'mixedcond-true-quiz'], ['mixedcond-chain-order', 'advcond-time-circle']],
   },
   'Nominalisation': {
@@ -429,22 +429,22 @@ module.exports = {
   },
   "Must be, might be, can't be": {
     mail: true,
-    after: ['mc-past-circle', 'mc-fix-write', 'listen-empty-house-b2'],
+    after: ['tell-must-be-quiz', 'mc-fix-write', 'listen-empty-house-b2'],
     later: [['maybe-proof-circle', 'maybe-detective-dialogue'], ['maybe-order', 'maybe-reply-gap']],
   },
   'Should, ought to, had better': {
     mail: true,
-    after: ['sh-supposed-gap', 'sh-fix-write', 'listen-interview-advice-b1'],
+    after: ['tell-should-quiz', 'sh-fix-write', 'listen-interview-advice-b1'],
     later: [['should-past-order', 'should-advice-quiz'], ['should-regret-write', 'should-house-circle']],
   },
   'Would': {
     mail: true,
-    after: ['wd-will-circle', 'wd-have-quiz', 'listen-island-year-b1'],
+    after: ['tell-would-quiz', 'wd-have-quiz', 'listen-island-year-b1'],
     later: [['wd-fix-write', 'would-habit-quiz'], ['would-imagine-gap', 'would-fix-circle']],
   },
   'Unless, as long as, in case': {
     mail: true,
-    after: ['un-if-not-circle', 'un-fix-write', 'listen-borrow-tent-b1'],
+    after: ['tell-unless-quiz', 'un-fix-write', 'listen-borrow-tent-b1'],
     later: [['unless-join-order', 'unless-word-quiz'], ['unless-fix-gap', 'unless-trip-circle']],
   },
   'Countable and uncountable': {
@@ -454,7 +454,7 @@ module.exports = {
   },
   'Both, either, neither': {
     mail: true,
-    after: ['be-verb-circle', 'be-fix-write', 'listen-two-cafes-b1'],
+    after: ['tell-both-neither-quiz', 'be-fix-write', 'listen-two-cafes-b1'],
     later: [['both-join-order', 'both-pick-quiz'], ['both-reply-gap', 'both-fix-write']],
   },
   'In, on, by: fixed phrases': {

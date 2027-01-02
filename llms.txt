@@ -11,17 +11,17 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1995 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 2015 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 467 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 835 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 357 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 471 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 849 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 359 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 440 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 460 exercises.
 - [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 411 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
@@ -39,12 +39,12 @@ Good to know:
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 74 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 20 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 20 exercises.
-- [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 12 exercises.
+- [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 13 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 11 exercises.
 - [Make or do exercises](https://lessonfollowup.com/practice/topic-make-or-do.html): 10 exercises.
 - [Conditionals exercises](https://lessonfollowup.com/practice/topic-conditionals.html): 13 exercises.
 - [Prepositions exercises](https://lessonfollowup.com/practice/topic-prepositions.html): 13 exercises.
-- [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 25 exercises.
+- [Past simple exercises](https://lessonfollowup.com/practice/topic-past-simple.html): 26 exercises.
 - [Questions exercises](https://lessonfollowup.com/practice/topic-questions.html): 10 exercises.
 - [Family Trees exercises](https://lessonfollowup.com/practice/topic-family-trees.html): 10 exercises.
 - [Present simple exercises](https://lessonfollowup.com/practice/topic-present-simple.html): 44 exercises.
@@ -54,7 +54,7 @@ Good to know:
 - [Body Parts & Injuries exercises](https://lessonfollowup.com/practice/topic-body-parts-injuries.html): 10 exercises.
 - [Future forms exercises](https://lessonfollowup.com/practice/topic-future-forms.html): 24 exercises.
 - [Modal verbs exercises](https://lessonfollowup.com/practice/topic-modal-verbs.html): 27 exercises.
-- [Past perfect exercises](https://lessonfollowup.com/practice/topic-past-perfect.html): 10 exercises.
+- [Past perfect exercises](https://lessonfollowup.com/practice/topic-past-perfect.html): 11 exercises.
 - [Planet Earth, You Are a Crew exercises](https://lessonfollowup.com/practice/topic-planet-earth-you-are-a-crew.html): 4 exercises.
 - [Comparatives and superlatives exercises](https://lessonfollowup.com/practice/topic-comparatives-and-superlatives.html): 15 exercises.
 - [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 18 exercises.
@@ -73,10 +73,10 @@ Good to know:
 - [Articles exercises](https://lessonfollowup.com/practice/topic-articles.html): 14 exercises.
 - [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 47 exercises.
 - [Verbs with -ing or to exercises](https://lessonfollowup.com/practice/topic-verbs-with-ing-or-to.html): 14 exercises.
-- [Wishes exercises](https://lessonfollowup.com/practice/topic-wishes.html): 10 exercises.
+- [Wishes exercises](https://lessonfollowup.com/practice/topic-wishes.html): 11 exercises.
 - [C1 Speaking: Linking & Interaction exercises](https://lessonfollowup.com/practice/topic-c1-speaking-linking-interaction.html): 10 exercises.
 - [Picture Practice exercises](https://lessonfollowup.com/practice/topic-picture-practice.html): 11 exercises.
-- [Present perfect continuous exercises](https://lessonfollowup.com/practice/topic-present-perfect-continuous.html): 10 exercises.
+- [Present perfect continuous exercises](https://lessonfollowup.com/practice/topic-present-perfect-continuous.html): 11 exercises.
 - [Participle clauses exercises](https://lessonfollowup.com/practice/topic-participle-clauses.html): 10 exercises.
 - [Rooms, things and furniture exercises](https://lessonfollowup.com/practice/topic-rooms-things-and-furniture.html): 11 exercises.
 - [Wedding exercises](https://lessonfollowup.com/practice/topic-wedding.html): 4 exercises.
@@ -86,16 +86,16 @@ Good to know:
 - [The UK and British English exercises](https://lessonfollowup.com/practice/topic-the-uk-and-british-english.html): 11 exercises.
 - [Hotel stay exercises](https://lessonfollowup.com/practice/topic-hotel-stay.html): 11 exercises.
 - [Polite questions exercises](https://lessonfollowup.com/practice/topic-polite-questions.html): 10 exercises.
-- [Present continuous exercises](https://lessonfollowup.com/practice/topic-present-continuous.html): 11 exercises.
+- [Present continuous exercises](https://lessonfollowup.com/practice/topic-present-continuous.html): 12 exercises.
 - [Relative clauses exercises](https://lessonfollowup.com/practice/topic-relative-clauses.html): 14 exercises.
-- [So, such, too, enough exercises](https://lessonfollowup.com/practice/topic-so-such-too-enough.html): 10 exercises.
-- [Question tags exercises](https://lessonfollowup.com/practice/topic-question-tags.html): 9 exercises.
+- [So, such, too, enough exercises](https://lessonfollowup.com/practice/topic-so-such-too-enough.html): 11 exercises.
+- [Question tags exercises](https://lessonfollowup.com/practice/topic-question-tags.html): 10 exercises.
 - [Short answers, so do I exercises](https://lessonfollowup.com/practice/topic-short-answers-so-do-i.html): 11 exercises.
 - [There is, there are exercises](https://lessonfollowup.com/practice/topic-there-is-there-are.html): 10 exercises.
 - [Have and have got exercises](https://lessonfollowup.com/practice/topic-have-and-have-got.html): 10 exercises.
-- [Have something done exercises](https://lessonfollowup.com/practice/topic-have-something-done.html): 10 exercises.
-- [Used to exercises](https://lessonfollowup.com/practice/topic-used-to.html): 11 exercises.
-- [Mixed conditionals exercises](https://lessonfollowup.com/practice/topic-mixed-conditionals.html): 11 exercises.
+- [Have something done exercises](https://lessonfollowup.com/practice/topic-have-something-done.html): 11 exercises.
+- [Used to exercises](https://lessonfollowup.com/practice/topic-used-to.html): 12 exercises.
+- [Mixed conditionals exercises](https://lessonfollowup.com/practice/topic-mixed-conditionals.html): 12 exercises.
 - [Clothes exercises](https://lessonfollowup.com/practice/topic-clothes.html): 10 exercises.
 - [Technology and computers exercises](https://lessonfollowup.com/practice/topic-technology-and-computers.html): 4 exercises.
 - [Collocations exercises](https://lessonfollowup.com/practice/topic-collocations.html): 10 exercises.
@@ -142,28 +142,28 @@ Good to know:
 - [Bored or boring exercises](https://lessonfollowup.com/practice/topic-bored-or-boring.html): 10 exercises.
 - [All, every, whole, each, none exercises](https://lessonfollowup.com/practice/topic-all-every-whole-each-none.html): 11 exercises.
 - [Requests, offers and invitations exercises](https://lessonfollowup.com/practice/topic-requests-offers-and-invitations.html): 10 exercises.
-- [Still, yet, already, even exercises](https://lessonfollowup.com/practice/topic-still-yet-already-even.html): 10 exercises.
+- [Still, yet, already, even exercises](https://lessonfollowup.com/practice/topic-still-yet-already-even.html): 11 exercises.
 - [Dependent prepositions exercises](https://lessonfollowup.com/practice/topic-dependent-prepositions.html): 14 exercises.
 - [During, for, while, by, until exercises](https://lessonfollowup.com/practice/topic-during-for-while-by-until.html): 10 exercises.
 - [The with names exercises](https://lessonfollowup.com/practice/topic-the-with-names.html): 10 exercises.
 - [Two nouns together exercises](https://lessonfollowup.com/practice/topic-two-nouns-together.html): 10 exercises.
 - [Adjective order exercises](https://lessonfollowup.com/practice/topic-adjective-order.html): 10 exercises.
-- [Future continuous and future perfect exercises](https://lessonfollowup.com/practice/topic-future-continuous-and-future-perfect.html): 10 exercises.
+- [Future continuous and future perfect exercises](https://lessonfollowup.com/practice/topic-future-continuous-and-future-perfect.html): 11 exercises.
 - [Past perfect continuous exercises](https://lessonfollowup.com/practice/topic-past-perfect-continuous.html): 10 exercises.
-- [Would rather and prefer exercises](https://lessonfollowup.com/practice/topic-would-rather-and-prefer.html): 10 exercises.
-- [Like, as, as if exercises](https://lessonfollowup.com/practice/topic-like-as-as-if.html): 10 exercises.
+- [Would rather and prefer exercises](https://lessonfollowup.com/practice/topic-would-rather-and-prefer.html): 11 exercises.
+- [Like, as, as if exercises](https://lessonfollowup.com/practice/topic-like-as-as-if.html): 11 exercises.
 - [Quite, pretty, rather, fairly exercises](https://lessonfollowup.com/practice/topic-quite-pretty-rather-fairly.html): 10 exercises.
 - [Worth doing, afraid to do exercises](https://lessonfollowup.com/practice/topic-worth-doing-afraid-to-do.html): 10 exercises.
 - [Irregular verbs exercises](https://lessonfollowup.com/practice/topic-irregular-verbs.html): 10 exercises.
 - [Be used to, get used to exercises](https://lessonfollowup.com/practice/topic-be-used-to-get-used-to.html): 10 exercises.
 - [Nominalisation exercises](https://lessonfollowup.com/practice/topic-nominalisation.html): 10 exercises.
 - [Subjunctive and reporting verbs exercises](https://lessonfollowup.com/practice/topic-subjunctive-and-reporting-verbs.html): 10 exercises.
-- [Must be, might be, can't be exercises](https://lessonfollowup.com/practice/topic-must-be-might-be-can-t-be.html): 10 exercises.
-- [Should, ought to, had better exercises](https://lessonfollowup.com/practice/topic-should-ought-to-had-better.html): 11 exercises.
-- [Would exercises](https://lessonfollowup.com/practice/topic-would.html): 10 exercises.
-- [Unless, as long as, in case exercises](https://lessonfollowup.com/practice/topic-unless-as-long-as-in-case.html): 10 exercises.
+- [Must be, might be, can't be exercises](https://lessonfollowup.com/practice/topic-must-be-might-be-can-t-be.html): 11 exercises.
+- [Should, ought to, had better exercises](https://lessonfollowup.com/practice/topic-should-ought-to-had-better.html): 12 exercises.
+- [Would exercises](https://lessonfollowup.com/practice/topic-would.html): 11 exercises.
+- [Unless, as long as, in case exercises](https://lessonfollowup.com/practice/topic-unless-as-long-as-in-case.html): 11 exercises.
 - [Countable and uncountable exercises](https://lessonfollowup.com/practice/topic-countable-and-uncountable.html): 11 exercises.
-- [Both, either, neither exercises](https://lessonfollowup.com/practice/topic-both-either-neither.html): 10 exercises.
+- [Both, either, neither exercises](https://lessonfollowup.com/practice/topic-both-either-neither.html): 11 exercises.
 - [In, on, at: places exercises](https://lessonfollowup.com/practice/topic-in-on-at-places.html): 10 exercises.
 - [In, on, by: fixed phrases exercises](https://lessonfollowup.com/practice/topic-in-on-by-fixed-phrases.html): 10 exercises.
 - [Phrasal verbs: in, out exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs-in-out.html): 10 exercises.
@@ -900,6 +900,10 @@ Good to know:
 - [Short negatives](https://lessonfollowup.com/practice/e/short-neg-circle.html): Choose the right form, Short forms. Tap the right words.
 - [Which spelling?](https://lessonfollowup.com/practice/e/spell-plural-quiz.html): Multiple choice, Spelling rules. Choose the correct spelling.
 - [Add -ing](https://lessonfollowup.com/practice/e/spell-ing-gap.html): Gap fill, Spelling rules. Write the -ing form of the verb in brackets.
+- [What does it tell you? Past simple](https://lessonfollowup.com/practice/e/tell-past-simple-quiz.html): Multiple choice, Past simple. Read what the person says. What do you know now?
+- [What does it tell you? I do or I’m doing](https://lessonfollowup.com/practice/e/tell-present-quiz.html): Multiple choice, Present continuous. Read what the person says. What do you know now?
+- [What does it tell you? Very, too, enough](https://lessonfollowup.com/practice/e/tell-too-enough-quiz.html): Multiple choice, So, such, too, enough. Read what the person says. What do you know now?
+- [What does it tell you? A few or few, some or any](https://lessonfollowup.com/practice/e/tell-few-some-quiz.html): Multiple choice, Much, many, some, any. Read what the person says. What do you know now?
 - [Hours and how long it takes](https://lessonfollowup.com/practice/e/clock-hours-quiz.html): Multiple choice, Telling the time. Choose the right answer about hours and minutes.
 - [An interview in a café](https://lessonfollowup.com/practice/e/listen-interview-a2.html): Listening, Listening: everyday situations. Nela wants a summer job in a café. The manager asks her some questions.
 - [What are you doing at the airport?](https://lessonfollowup.com/practice/e/listen-airport-a2.html): Listening, Listening: everyday situations. Two sisters talk on the phone. One of them is not where she should be.
@@ -1582,6 +1586,20 @@ Good to know:
 - [Away or back](https://lessonfollowup.com/practice/e/pvaway-things-gap.html): Gap fill, Phrasal verbs: away, back. Write away or back.
 - [Answering people](https://lessonfollowup.com/practice/e/pvaway-reply-order.html): Word order, Phrasal verbs: away, back. Put the words in the right order.
 - [Getting used to it](https://lessonfollowup.com/practice/e/beused-fix-gap.html): Gap fill, Be used to, get used to. Write the verb in brackets in the right form.
+- [What does it tell you? Past perfect](https://lessonfollowup.com/practice/e/tell-past-perfect-quiz.html): Multiple choice, Past perfect. Read the sentence. What do you know now?
+- [What does it tell you? I’ve been doing](https://lessonfollowup.com/practice/e/tell-ppc-quiz.html): Multiple choice, Present perfect continuous. Read what the person says. What do you know now?
+- [What does it tell you? Used to](https://lessonfollowup.com/practice/e/tell-used-to-quiz.html): Multiple choice, Used to. Read what the person says. What do you know now?
+- [What does it tell you? How sure is the person?](https://lessonfollowup.com/practice/e/tell-must-be-quiz.html): Multiple choice, Must be, might be, can't be. Read what the person says. What do you know now?
+- [What does it tell you? Should, should have, had better](https://lessonfollowup.com/practice/e/tell-should-quiz.html): Multiple choice, Should, ought to, had better. Read what the person says. What do you know now?
+- [What does it tell you? Would](https://lessonfollowup.com/practice/e/tell-would-quiz.html): Multiple choice, Would. Read what the person says. What do you know now?
+- [What does it tell you? Unless, as long as, in case](https://lessonfollowup.com/practice/e/tell-unless-quiz.html): Multiple choice, Unless, as long as, in case. Read what the person says. What do you know now?
+- [What does it tell you? Who did the work?](https://lessonfollowup.com/practice/e/tell-have-done-quiz.html): Multiple choice, Have something done. Read what the person says. Who did it?
+- [What does it tell you? I’ll be doing, I’ll have done](https://lessonfollowup.com/practice/e/tell-future-time-quiz.html): Multiple choice, Future continuous and future perfect. Read what the person says. What will it be like at that time?
+- [What does it tell you? I’d rather, I prefer](https://lessonfollowup.com/practice/e/tell-would-rather-quiz.html): Multiple choice, Would rather and prefer. Read what the person says. What do they want?
+- [What does it tell you? Question tags](https://lessonfollowup.com/practice/e/tell-tags-quiz.html): Multiple choice, Question tags. Read what the person says. What do they think or want?
+- [What does it tell you? Still, yet, already, even](https://lessonfollowup.com/practice/e/tell-still-yet-quiz.html): Multiple choice, Still, yet, already, even. Read what the person says. What do they think?
+- [What does it tell you? Both, either, neither, none](https://lessonfollowup.com/practice/e/tell-both-neither-quiz.html): Multiple choice, Both, either, neither. Read what the person says. How many people or things?
+- [What does it tell you? Like, as, as if](https://lessonfollowup.com/practice/e/tell-like-as-quiz.html): Multiple choice, Like, as, as if. Read what the person says. What do you know now?
 - [Who called? Who did you call?](https://lessonfollowup.com/practice/e/who-called-quiz.html): Multiple choice, Questions. Choose the right words.
 - [Ask about it](https://lessonfollowup.com/practice/e/ask-about-write.html): Write the sentence, Questions. Read the sentence and ask for more. Start with the word in brackets.
 - [If I had more time …](https://lessonfollowup.com/practice/e/second-if-gap.html): Gap fill, Conditionals. Write the right form of the verb in brackets.
@@ -2014,6 +2032,8 @@ Good to know:
 - [Fix the advice](https://lessonfollowup.com/practice/e/should-regret-write.html): Write the sentence, Should, ought to, had better. One thing is wrong. Write the whole sentence correctly.
 - [Make it British](https://lessonfollowup.com/practice/e/amer-british-write.html): Write the sentence, American and British grammar. Rewrite the American sentence the British way.
 - [Grandpa’s summers](https://lessonfollowup.com/practice/e/would-habit-quiz.html): Multiple choice, Would. Choose the right words.
+- [What does it tell you? Wishes](https://lessonfollowup.com/practice/e/tell-wishes-quiz.html): Multiple choice, Wishes. Read what the person says. What do you know about them now?
+- [What does it tell you? If, then and now](https://lessonfollowup.com/practice/e/tell-mixed-if-quiz.html): Multiple choice, Mixed conditionals. Read what the person says. What really happened, and how is it now?
 - [Health and the body: choose the word](https://lessonfollowup.com/practice/e/words2-health-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
 - [Health and the body: write the word](https://lessonfollowup.com/practice/e/words2-health-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
 - [Work and business: choose the word](https://lessonfollowup.com/practice/e/words2-work-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
