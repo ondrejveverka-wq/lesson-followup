@@ -178,17 +178,17 @@ ask: Use come back, give back and throw away.
 
 # listen-spelling-bee-b1 | B1 | Spelling rules | Double or not? | Zdvojit, nebo ne? | A girl practises spelling with her dad.
 before: Which English word do you always spell wrong?
-Dad/f1: Ready? Spell “stopping”.
-Lucy/m1: S, T, O, P, P, I, N, G. Double p.
-Dad/f1: Good. Now “hoping”.
-Lucy/m1: H, O, P, I, N, G. The e goes.
-Dad/f1: And the plural of “city”?
-Lucy/m1: C, I, T, I, E, S. The y turns into i.
-Dad/f1: What about “days”?
-Lucy/m1: Just add s. There’s an a before the y.
-Dad/f1: “Beautiful”.
-Lucy/m1: One l at the end. But “beautifully” has two.
-Dad/f1: Excellent. Now you can spell “dishwasher” while you empty it.
+Dad/m1: Ready? Spell “stopping”.
+Lucy/f1: S, T, O, P, P, I, N, G. Double p.
+Dad/m1: Good. Now “hoping”.
+Lucy/f1: H, O, P, I, N, G. The e goes.
+Dad/m1: And the plural of “city”?
+Lucy/f1: C, I, T, I, E, S. The y turns into i.
+Dad/m1: What about “days”?
+Lucy/f1: Just add s. There’s an a before the y.
+Dad/m1: “Beautiful”.
+Lucy/f1: One l at the end. But “beautifully” has two.
+Dad/m1: Excellent. Now you can spell “dishwasher” while you empty it.
 ? Why is there a double p in “stopping”? | one short vowel before one consonant | the word is long | it ends in e | Jaké slovo má dvě p? | You hear: “Double p.” | Lucy hláskuje „stopping“ a říká „Double p“.
 ? What happens to the y in “city”? | it becomes i | it stays | it is doubled | Co se stane s y ve slově city? | You hear: “The y turns into i.” | Uslyšíš „turns into i“.
 ? What does Dad want at the end? | help in the kitchen | another word | a longer lesson | Co chce táta na konci? | You hear: “while you empty it” | Má vyprázdnit myčku.
@@ -217,4 +217,3 @@ w bagel | a round bread with a hole | I just had a bagel. | bagel
 w folks | parents (American, informal) | My folks have a house. | naši
 w gran | grandmother | I’m seeing my gran. | babička
 ask: Say one sentence the British way and the American way.
-

@@ -408,4 +408,44 @@ module.exports = {
     after: ['fixp-na-quiz', 'fixp-phrase-gap', 'listen-lost-meeting-b1'],
     later: [['fixp-fix-write', 'fixed-means-order'], ['fixed-news-gap', 'fixed-fix-write']],
   },
+  'Adjective order': {
+    after: ['ao-build-order', 'ao-which-circle', 'listen-flat-viewing-b1'],
+    later: [['ao-fix-write', 'ao-after-be-gap'], ['ao-room-order', 'ao-ad-write']],
+  },
+  'Short answers, so do I': {
+    after: ['so-neither-quiz', 'sa-short-gap', 'listen-weekend-talk-a2'],
+    later: [['sa-really-circle', 'sa-lunch-dialogue'], ['sa-yesno-quiz', 'sa-fix-write']],
+  },
+  'Singular and plural': {
+    after: ['pl-pair-quiz', 'pl-fix-write', 'listen-market-list-a2'],
+    later: [['pl-news-circle', 'pl-shop-gap'], ['pl-home-order', 'pl-travel-gap']],
+  },
+  'The with names': {
+    after: ['tn-trip-dialogue', 'tn-fix-write', 'listen-gap-year-map-b1'],
+    later: [['tn-map-quiz', 'tn-people-gap'], ['tn-geo-order', 'tn-hotel-write']],
+  },
+  'Word order': {
+    after: ['wo-place-time-order', 'wo-which-circle', 'listen-daily-routine-a2'],
+    later: [['wo-fix-write', 'wo-news-order'], ['wo-school-gap', 'wo-question-order']],
+  },
+  'Worth doing, afraid to do': {
+    after: ['wa-worth-circle', 'wa-adj-quiz', 'listen-first-jump-b1'],
+    later: [['wa-see-quiz', 'wa-fix-write'], ['wa-window-gap', 'wa-busy-order']],
+  },
+  'Phrasal verbs: in, out': {
+    after: ['pvio-move-circle', 'pvio-meaning-quiz', 'listen-hostel-arrival-b1'],
+    later: [['pvio-out-gap', 'pvio-it-order'], ['pvio-fix-write', 'pvin-order']],
+  },
+  'Phrasal verbs: away, back': {
+    after: ['pvab-back-gap', 'pvab-it-order', 'listen-back-from-trip-b1'],
+    later: [['pvab-fix-write', 'pvaway-mean-quiz'], ['pvaway-things-gap', 'pvaway-reply-order']],
+  },
+  'Spelling rules': {
+    after: ['spr-ed-gap', 'spr-adj-quiz', 'listen-spelling-bee-b1'],
+    later: [['spr-fix-write', 'spell-past-write'], ['spell-adj-circle', 'spell-ie-order']],
+  },
+  'American and British grammar': {
+    after: ['amb-spell-gap', 'amb-fix-write', 'listen-penfriends-b1'],
+    later: [['amer-meaning-quiz', 'amer-british-write'], ['amer-circle', 'amer-words-gap']],
+  },
 };

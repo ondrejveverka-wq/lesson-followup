@@ -4742,6 +4742,36 @@ listen-two-cafes-b1|2|You hear: “try the pizza van”|Uslyšíš „the pizza 
 listen-lost-meeting-b1|0|You hear: “I came by bus instead of by train.”|Uslyšíš „by bus“.
 listen-lost-meeting-b1|1|You hear: “My phone was out of battery.”|Uslyšíš „out of battery“.
 listen-lost-meeting-b1|2|You hear: “The meeting was moved.”|Uslyšíš „was moved“.
+listen-flat-viewing-b1|0|You hear: “So does the round wooden table in the kitchen.”|Uslyšíš „the round wooden table in the kitchen“.
+listen-flat-viewing-b1|1|You hear: “it’s quiet and warm”|Uslyšíš „quiet and warm“.
+listen-flat-viewing-b1|2|You hear: “The keys. There are three of them.”|Uslyšíš „the keys“.
+listen-weekend-talk-a2|0|You hear: “I sleep until ten.”|Uslyšíš „until ten“.
+listen-weekend-talk-a2|1|He can’t, and Mia says “Neither can I.”|On neumí a Mia říká „Neither can I“.
+listen-weekend-talk-a2|2|You hear: “I went to the climbing wall.” and “So did I!”|Uslyšíš „climbing wall“ a „So did I“.
+listen-market-list-a2|0|You hear: “two boxes of eggs”|Uslyšíš „two boxes of eggs“.
+listen-market-list-a2|1|You hear: “Ten children and two women”|Uslyšíš „Ten children“.
+listen-market-list-a2|2|You hear: “Mine are torn.”|Uslyšíš „torn“.
+listen-gap-year-map-b1|0|You hear: “So we start in the Netherlands?” and “Yes”.|Začínají „in the Netherlands“.
+listen-gap-year-map-b1|1|You hear: “along the Rhine”|Uslyšíš „along the Rhine“.
+listen-gap-year-map-b1|2|You hear: “We’ll see the Adriatic in Venice.”|Uslyšíš „in Venice“.
+listen-daily-routine-a2|0|You hear: “I always get up at four o’clock.”|Uslyšíš „at four“.
+listen-daily-routine-a2|1|You hear: “I eat breakfast at work at eight.”|Uslyšíš „at work“.
+listen-daily-routine-a2|2|You hear: “I left my keys in the fridge”|Uslyšíš „in the fridge“.
+listen-first-jump-b1|0|You hear: “My sister bought the ticket.”|Uslyšíš „My sister bought the ticket“.
+listen-first-jump-b1|1|You hear: “Completely. It’s worth trying once.”|Uslyšíš „worth trying once“.
+listen-first-jump-b1|2|You hear: “I heard you shouting.”|Uslyšíš „I heard you shouting“.
+listen-hostel-arrival-b1|0|You hear: “Just your name.”|Uslyšíš „Just your name“.
+listen-hostel-arrival-b1|1|You hear: “There’s soup in the kitchen.”|Uslyšíš „soup in the kitchen“.
+listen-hostel-arrival-b1|2|You hear: “By ten.”|Uslyšíš „By ten“.
+listen-back-from-trip-b1|0|You hear: “A parcel came while you were away.”|Uslyšíš „A parcel“.
+listen-back-from-trip-b1|1|You hear: “He wants his tent back.”|Uslyšíš „his tent back“.
+listen-back-from-trip-b1|2|You hear: “I’ll throw away these socks.”|Uslyšíš „these socks“.
+listen-spelling-bee-b1|0|You hear: “Double p.”|Lucy hláskuje „stopping“ a říká „Double p“.
+listen-spelling-bee-b1|1|You hear: “The y turns into i.”|Uslyšíš „turns into i“.
+listen-spelling-bee-b1|2|You hear: “while you empty it”|Má vyprázdnit myčku.
+listen-penfriends-b1|0|You hear: “It’s one o’clock here.”|Uslyšíš „one o’clock“.
+listen-penfriends-b1|1|You hear: “My folks have a house by the lake.”|Uslyšíš „by the lake“.
+listen-penfriends-b1|2|You hear: “he’s gotten much better”|Uslyšíš „much better“.
 b1x-l3-club|0|Six was at the start. “Now we have nearly forty”.|Šest jich bylo na začátku.
 b1x-l3-club|1|Tuesdays was the old day. “We meet on Thursdays”.|Úterý bylo dřív.
 b1x-l3-club|2|“We lend them to you”: the shoes.|Boty ti půjčí.
