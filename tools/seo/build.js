@@ -243,7 +243,7 @@ const onOtherRoad = (k, T) => T in require('./roads.js') && Object.entries(requi
 function topicPath(T) {
   if (T in pathCache) return pathCache[T];
   if (!topicFile(T)) return (pathCache[T] = null);
-  const words = (x) => GRAMMAR_TOPICS.has(T) && /^(Words|Meanings)\b.*:/.test(EX[x].title), ks = topicGroups[T].filter((x) => EX[x].type !== 'wheel' && !/^tell-/.test(x) && !onOtherRoad(x, T)); /* tell-…: what the grammar tells you, linked from the block of the same name in the article */
+  const words = (x) => GRAMMAR_TOPICS.has(T) && /^(Words|Meanings)\b.*:/.test(EX[x].title), ks = topicGroups[T].filter((x) => EX[x].type !== 'wheel' && !/^(tell|sit)-/.test(x) && !onOtherRoad(x, T)); /* tell-… and sit-…: what the grammar tells you and what you would say, linked from the block of the same name in the article */
   const inOrder = (list) => [...LEVELS, ''].flatMap((L) => pathOf(list.filter((x) => (LEVELS.includes(EX[x].level) ? EX[x].level : '') === L)));
   return (pathCache[T] = [...inOrder(ks.filter((x) => !words(x))), ...inOrder(ks.filter(words))].slice(0, 4));
 }
@@ -1035,8 +1035,8 @@ const TELLS = {};
 { let n = ''; for (const raw of fs.readFileSync(path.join(TDIR, '_tells.txt'), 'utf8').split('\n')) { const l = raw.trim(); if (!l || l.startsWith('//')) continue;
   if (l.startsWith('# ')) { n = l.slice(2); if (!TOPIC_CHART[n]) throw new Error('_tells.txt: no article ' + n); if (TELLS[n]) throw new Error('_tells.txt, twice: ' + n); TELLS[n] = []; continue; }
   const p = l.split(/\s*\|\s*/); if (p.length !== 4 || p.some((x) => !x)) throw new Error('_tells.txt, four fields expected: ' + l); TELLS[n].push(p); } }
-const tellHtml = (n) => { const L = TELLS[n]; if (!L) return ''; const mk = (s) => esc(s).replace(/\*(.+?)\*/g, '<mark>$1</mark>'), k = slugs.find((x) => /^tell-/.test(x) && TOPIC[x] === n);
-  return `<section class="tell" id="tell"><h2>What does it tell you?</h2>${czs('Co ti to říká?')}<div class="tellh" aria-hidden="true"><b>You hear${czs('Slyšíš')}</b><b>Now you know${czs('Teď víš')}</b></div><ul>${L.map(([a, b, c, d]) => `<li><p class="a">“${mk(a)}”${czs(esc(c))}</p><p class="b"><span class="vh">You know: </span>${esc(b)}${czs(esc(d))}</p></li>`).join('')}</ul>${k ? `<p class="tellgo"><a href="e/${k}.html">Try it: what do you know?${czs('Vyzkoušej si to')}</a></p>` : ''}</section>`; };
+const tellHtml = (n) => { const L = TELLS[n]; if (!L) return ''; const mk = (s) => esc(s).replace(/\*(.+?)\*/g, '<mark>$1</mark>'), [k, k2] = [/^tell-/, /^sit-/].map((r) => slugs.find((x) => r.test(x) && TOPIC[x] === n));
+  return `<section class="tell" id="tell"><h2>What does it tell you?</h2>${czs('Co ti to říká?')}<div class="tellh" aria-hidden="true"><b>You hear${czs('Slyšíš')}</b><b>Now you know${czs('Teď víš')}</b></div><ul>${L.map(([a, b, c, d]) => `<li><p class="a">“${mk(a)}”${czs(esc(c))}</p><p class="b"><span class="vh">You know: </span>${esc(b)}${czs(esc(d))}</p></li>`).join('')}</ul>${k ? `<p class="tellgo"><a href="e/${k}.html">Try it: what do you know?${czs('Vyzkoušej si to')}</a></p>` : ''}${k2 ? `<p class="tellgo"><a href="e/${k2}.html">Your turn: what would you say?${czs('A co bys řekl ty?')}</a></p>` : ''}</section>`; };
 const WS_MAN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/worksheets/manifest.json'), 'utf8')); } catch (e) { return {}; } })();
 const wsLvl = (n) => (WS_MAN[n] && WS_MAN[n].level) || 'A1 to A2';
 const wsFile = (n) => (WS_MAN[n] ? `assets/worksheets/${WS_MAN[n].file}` : `assets/worksheets/${slugify(n)}-worksheet-a1-a2.png`);
