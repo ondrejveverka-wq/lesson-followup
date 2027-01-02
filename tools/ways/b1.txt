@@ -140,7 +140,7 @@ r: Things that come one after another are all in the past simple: He *got up*, *
 r: “We *were eating* when Tom came” tells you: we started without him. | „We were eating when Tom came“ ti říká: začali jsme bez něj.
 x: I *met* her while I *was waiting* for the bus. | Potkal jsem ji, když jsem čekal na autobus.
 x: We *were having* dinner when the phone *rang*. | Večeřeli jsme, když zazvonil telefon.
-learn: pastcont-interrupted-quiz pastcont-mistakes-circle
+learn: pastcont-interrupted-quiz pastcont-mistakes-circle tell-past-continuous-quiz
 use: New words | Nová slova | travel-quiz-b1
 
 - A conversation: never again in a tent | Rozhovor: už nikdy ve stanu
@@ -198,7 +198,7 @@ r: *When* in a question always asks about a time in the past: When *did* you *st
 r: “I*’ve lost* my keys” tells you: I don’t have them now. | „I’ve lost my keys“ ti říká: teď je nemám.
 x: I*’ve changed* my job. | Změnil jsem práci.
 x: I *changed* my job *in March*. | Práci jsem změnil v březnu.
-learn: steps-pp-past-1 past-or-perfect
+learn: steps-pp-past-1 past-or-perfect tell-present-perfect-quiz
 use: Spelling | Pravopis | words-work-gap
 
 - For ten years, since 2017 | Deset let, od roku 2017
@@ -289,7 +289,7 @@ r: Czech does the same: „zítra hrajeme“, „vlak odjíždí v šest“. | �
 r: “I*’m meeting* Eva at six” tells you: Eva knows about it. | „I’m meeting Eva at six“ ti říká: Eva o tom ví.
 x: What *are* you *doing* on Saturday? | Co děláš v sobotu?
 x: Our plane *leaves* at 6.40. | Letadlo nám letí v 6.40.
-learn: present-for-future-quiz present-for-future-gap
+learn: present-for-future-quiz present-for-future-gap tell-future-quiz
 use: Spelling | Pravopis | words-freetime-gap
 
 - When I get home | Až přijdu domů
@@ -350,7 +350,7 @@ r: Possible: if + *present*, *will*. Only imagined: if + *past*, *would*. | Mož
 r: There is no will or would *in the if-part* of these sentences. | V části s if není v těchto větách will ani would.
 x: If I *see* him, I*’ll tell* him. (I may see him.) | Jestli ho uvidím, řeknu mu to.
 x: If I *saw* a bear, I*’d run*. (I don’t think I will see one.) | Kdybych uviděl medvěda, utekl bych.
-learn: conditionals-quiz mistake-15-fix
+learn: conditionals-quiz mistake-15-fix tell-conditionals-quiz
 use: Spelling | Pravopis | spell-adj-circle
 
 check: hid-b1-check-4 hid-b1-check-4w
@@ -366,7 +366,7 @@ r: Jobs take *a, an*: She’s *a* nurse. | U povolání je a, an.
 r: “I bought *the* car” tells you: we both know which one. | „I bought the car“ ti říká: oba víme které.
 x: There’s *a* shop on the corner. *The* shop is closed now. | Na rohu je obchod. Ten obchod má teď zavřeno.
 x: Can you close *the* window? | Můžeš zavřít okno?
-learn: articles-quiz-b1 art-only-one-circle
+learn: articles-quiz-b1 art-only-one-circle tell-articles-quiz
 use: New words | Nová slova | words-shopping-quiz
 
 - No article, and names with the | Bez členu a jména s the
@@ -427,7 +427,7 @@ r: *No-* already says no, so the verb stays positive: *Nobody came*. Czech has t
 r: *Everybody, somebody, nobody* take a verb like *he*: Everybody *knows*. | Everybody, somebody, nobody mají sloveso jako he.
 x: I *didn’t* buy *anything*. = I bought *nothing*. | Nic jsem nekoupil.
 x: There’s *somebody* in the shop. | V obchodě někdo je.
-learn: something-b1-quiz mistake-17-choose
+learn: something-b1-quiz mistake-17-choose tell-much-many-quiz
 use: Rewrite the sentence | Přepiš větu | nn-make-write
 
 - All, every, both, neither | Všichni, každý, oba, žádný z obou
@@ -464,7 +464,7 @@ r: A big difference: *much* taller. A small one: *a bit* taller. Never “very t
 r: Two things change together: *The sooner, the better*. | Dvě věci se mění spolu: čím dřív, tím líp.
 x: He isn’t *as shy as* he was. | Už není tak stydlivý, jak býval.
 x: It’s getting *colder and colder*. | Je čím dál větší zima.
-learn: cmp-the-the-quiz superlative-gap
+learn: cmp-the-the-quiz superlative-gap tell-comparing-quiz
 use: Rewrite the sentence | Přepiš větu | cmp-as-as-write
 
 - Quick or quickly? | Rychlý, nebo rychle?
@@ -637,7 +637,7 @@ r: *Don’t have to* or *needn’t* = it isn’t necessary, but you can. | Don�
 r: “You *don’t have to* come” tells you: you can, but you needn’t. | „You don’t have to come“ ti říká: můžeš, ale není to nutné.
 x: You *don’t have to* pay. It’s free. | Nemusíš platit. Je to zdarma.
 x: You *mustn’t* drive after this medicine. | Po tomhle léku nesmíš řídit.
-learn: have-to-quiz mod-neednt-circle
+learn: have-to-quiz mod-neednt-circle tell-modal-verbs-quiz
 use: Spelling | Pravopis | words-health-gap
 
 - You should, you’d better | Měl bys, radši bys měl
@@ -736,7 +736,7 @@ r: You can’t leave it out before a verb: the man *who lives* here. | Před slo
 r: *Whose* = jehož, jejíž: a boy *whose* mum is a pilot. *Where* = a place: the café *where* we met. | Whose = jehož, jejíž. Where = místo, kde.
 x: The photo *you sent* me is great. | Ta fotka, kterou jsi mi poslal, je skvělá.
 x: That’s the shop *where* I bought it. | To je ten obchod, kde jsem to koupil.
-learn: rel-leave-out-quiz rel-whose-circle
+learn: rel-leave-out-quiz rel-whose-circle tell-relative-clauses-quiz
 use: Rewrite the sentence | Přepiš větu | rel-join-write
 
 - A text: one photo | Text: jedna fotka
@@ -756,7 +756,7 @@ r: Change the persons too: “*I* like *my* job.” He said *he* liked *his* job
 r: “She said she *was* tired” tells you what she said. It doesn’t tell you if it’s true. | „She said she was tired“ ti říká, co řekla. Neříká ti, jestli je to pravda.
 x: “I’ll call you.” → He said he *would* call me. | Řekl, že mi zavolá.
 x: “I can’t come.” → She said she *couldn’t* come. | Řekla, že nemůže přijít.
-learn: reported-b1-quiz reported-b1-write
+learn: reported-b1-quiz reported-b1-write tell-reported-speech-quiz
 use: Change the word | Změň slovo | wf-say-gap
 
 - A conversation: he stopped scrolling | Rozhovor: přestal scrollovat
@@ -813,7 +813,7 @@ r: After *can, must, should*: *be* + third form. It *must be* paid today. | Po c
 r: Negative and question work with the first word: It *hasn’t* been paid. *Will* it be paid? | Zápor a otázka se tvoří s prvním slovesem.
 x: Your car *will be repaired* by Friday. | Auto budete mít opravené do pátku.
 x: The meeting *has been cancelled*. | Schůzka byla zrušena.
-learn: passive-gap budapest-passive-gap
+learn: passive-gap budapest-passive-gap tell-passive-quiz
 use: Spelling | Pravopis | words-money-gap
 
 - I had my car repaired | Nechal jsem si opravit auto
@@ -875,7 +875,7 @@ r: *It’s worth* + *-ing*: It’s *worth trying*. | It’s worth + -ing = stoj�
 r: “I *stopped smoking*” tells you: no more cigarettes. “I *stopped to smoke*”: I had one. | „I stopped smoking“ ti říká: už žádné cigarety. „I stopped to smoke“: jednu jsem si dal.
 x: I *remember paying* the bill. | Pamatuji si, že jsem ten účet platil.
 x: He *stopped to buy* petrol. | Zastavil, aby natankoval.
-learn: ing-to-meaning-quiz wa-worth-circle
+learn: ing-to-meaning-quiz wa-worth-circle tell-ing-or-to-quiz
 use: Spelling | Pravopis | money-match
 
 check: hid-b1-check-10 hid-b1-check-10w
@@ -901,7 +901,7 @@ r: *However* starts a new sentence and has a comma: It was cold. *However,* we s
 r: *Despite* + noun or *-ing*: *despite* the cold, *despite feeling* ill. | Despite + podstatné jméno nebo -ing.
 x: *Although* I was tired, I couldn’t sleep. | I když jsem byl unavený, nemohl jsem spát.
 x: We had a great time *despite* the weather. | Navzdory počasí jsme si to skvěle užili.
-learn: linking-contrast-quiz lwai-b1-circle
+learn: linking-contrast-quiz lwai-b1-circle tell-linking-words-quiz
 use: Spelling | Pravopis | words-nature-gap
 
 - So cold, such a cold day | Tak studený, tak studený den
@@ -1018,7 +1018,7 @@ r: A verb after them takes *-ing*: I’m good *at cooking*. | Sloveso po nich m�
 r: Ask the question with the preposition at the end: What are you *interested in*? | V otázce zůstává předložka na konci.
 x: She’s *proud of* her students. | Je na své studenty pyšná.
 x: I’m *tired of waiting*. | Čekání už mě unavuje.
-learn: dp-adj-circle dp-feelings-gap
+learn: dp-adj-circle dp-feelings-gap tell-dependent-prepositions-quiz
 use: Change the word | Změň slovo | wf-school-gap
 
 - A conversation: the worst Monday | Rozhovor: nejhorší pondělí

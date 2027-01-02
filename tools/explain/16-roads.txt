@@ -4639,6 +4639,118 @@ b2s-u4-school|2|“wish” + could for something that is not possible now.|„wi
 b2s-u4-school|3|A reported yes/no question with “if”.|Nepřímá otázka s „if“.
 b2s-u4-school|4|“have never … before”.|„have never … before“.
 b2s-u4-school|5|Passive after “have to”: to be + past participle.|Trpný rod po „have to“: to be + příčestí.
+tell-present-perfect-quiz|0|“I’ve lost” is about now: the keys are still gone.|„I’ve lost“ mluví o teď: klíče pořád nejsou.
+tell-present-perfect-quiz|1|“I lost” + a past time tells you only what happened then, nothing about now.|„I lost“ + čas v minulosti říká jen to, co se stalo tehdy. O teď neříká nic.
+tell-present-perfect-quiz|2|“has lived for” started in the past and is still true now.|„has lived for“ začalo v minulosti a platí to pořád.
+tell-present-perfect-quiz|3|“lived for” without “has” is finished: that time is over.|„lived for“ bez „has“ je uzavřené: ta doba skončila.
+tell-present-perfect-quiz|4|“Have you ever” asks about your whole life up to now, not about one day.|„Have you ever“ se ptá na celý život až do teď, ne na jeden den.
+tell-present-perfect-quiz|5|“has gone” = he went and he isn’t back yet.|„has gone“ = odešel a ještě se nevrátil.
+tell-present-perfect-quiz|6|“has been to” = he went there and came back. It is an experience.|„has been to“ = byl tam a vrátil se. Je to zkušenost.
+tell-present-perfect-quiz|7|“haven’t … yet” = not done up to now, but I expect to do it.|„haven’t … yet“ = do teď ne, ale počítám s tím.
+tell-past-continuous-quiz|0|“was cooking” was already going on when she came.|„was cooking“ už probíhalo, když přišla.
+tell-past-continuous-quiz|1|Two past simple verbs: one thing happened after the other.|Dvě slovesa v minulém prostém: jedna věc po druhé.
+tell-past-continuous-quiz|2|“was reading” shows the middle, not the end: you don’t know if I finished.|„was reading“ ukazuje prostředek děje, ne konec: nevíš, jestli jsem dočetla.
+tell-past-continuous-quiz|3|“I read a book” (past simple) shows the whole thing, with its end.|Minulý prostý ukazuje celou věc i s koncem.
+tell-past-continuous-quiz|4|“was shining” is the background: it was going on around that moment.|„was shining“ je pozadí: dělo se to kolem té chvíle.
+tell-past-continuous-quiz|5|“were you doing at ten” asks what was going on at that moment.|„were you doing at ten“ se ptá, co v tu chvíli probíhalo.
+tell-past-continuous-quiz|6|“was going to” = it was my plan, and it didn’t happen.|„was going to“ = měla jsem to v plánu, ale nestalo se to.
+tell-past-continuous-quiz|7|Two verbs with “was … -ing” went on at the same time.|Dvě slovesa s „was … -ing“ probíhala současně.
+tell-dependent-prepositions-quiz|0|“laugh at somebody” = make fun of them. Together it is “laugh with”.|„laugh at somebody“ = posmívat se. Společně je „laugh with“.
+tell-dependent-prepositions-quiz|1|“shout at” = loud and angry. “Shout to” = loud because you are far away.|„shout at“ = zlobit se a křičet. „Shout to“ = volat na dálku.
+tell-dependent-prepositions-quiz|2|“throw at” = I’m the target. “Throw to” = catch it.|„throw at“ = hodit po někom. „Throw to“ = hodit někomu, ať to chytí.
+tell-dependent-prepositions-quiz|3|“tired of” = I don’t want it any more. It isn’t about sleep.|„tired of“ = mám toho dost. Není to o spaní.
+tell-dependent-prepositions-quiz|4|“hear from somebody” = they called or wrote. “Hear of” = you know the name.|„hear from“ = ozvat se. „Hear of“ = vědět, že někdo existuje.
+tell-dependent-prepositions-quiz|5|“good with people” = he knows how to talk to them and look after them.|„good with“ + lidé = umí to s nimi.
+tell-dependent-prepositions-quiz|6|“sorry for somebody” = I feel sad because of their problem.|„sorry for somebody“ = je mi ho líto.
+tell-dependent-prepositions-quiz|7|“thinking of + -ing” = it is an idea, nothing is decided yet.|„thinking of + -ing“ = uvažujeme o tom, ještě nic není rozhodnuté.
+tell-linking-words-quiz|0|“Although” joins two things that you don’t expect together.|„Although“ spojuje dvě věci, které bys spolu nečekal.
+tell-linking-words-quiz|1|“in case” = I do it before, because something may happen.|„in case“ = udělám to předem, protože se něco může stát.
+tell-linking-words-quiz|2|“so that” tells you what she wanted.|„so that“ říká, co chtěla: aby.
+tell-linking-words-quiz|3|After “so” there is the result. The reason is before it.|Za „so“ je výsledek, důvod je před ním.
+tell-linking-words-quiz|4|“because of” + noun gives you the reason.|„because of“ + podstatné jméno říká důvod.
+tell-linking-words-quiz|5|“in spite of” = there was a problem, but we did it.|„in spite of“ = byla tu překážka, ale stejně jsme to udělali.
+tell-linking-words-quiz|6|“However” turns the story the other way: you expected that he had been there.|„However“ obrací děj: čekal bys, že tam byl.
+tell-linking-words-quiz|7|“as long as” = only if. It is a condition, not time.|„as long as“ = jen pokud. Je to podmínka, ne čas.
+tell-ing-or-to-quiz|0|“stop to do” = stop because you want to do something.|„stop to do“ = zastavit se, abys něco udělal.
+tell-ing-or-to-quiz|1|“stop doing” = not do it any more.|„stop doing“ = přestat to dělat.
+tell-ing-or-to-quiz|2|“remember doing” = first I did it, now I remember it.|„remember doing“ = nejdřív jsem to udělal, teď si to vybavuju.
+tell-ing-or-to-quiz|3|“remember to do” = don’t forget to do it.|„remember to do“ = nezapomeň to udělat.
+tell-ing-or-to-quiz|4|“forget doing” is about something that really happened.|„forget doing“ mluví o něčem, co se opravdu stalo.
+tell-ing-or-to-quiz|5|“try to do” = make an effort. It doesn’t say that it worked.|„try to do“ = snažit se. Neříká, že se to povedlo.
+tell-ing-or-to-quiz|6|“try doing” = do it and see if it helps.|„try doing“ = zkus to a uvidíš, jestli to pomůže.
+tell-ing-or-to-quiz|7|“I’d like to” = I want to. “I like dancing” = I enjoy it in general.|„I’d like to“ = chtěla bych. „I like dancing“ = baví mě to obecně.
+tell-conditionals-quiz|0|“If I had …, I’d …” = it isn’t true now. “Had” is not about the past here.|„If I had …, I’d …“ = teď to neplatí. „Had“ tu nemluví o minulosti.
+tell-conditionals-quiz|1|“If I have …, I’ll …” = it is really possible, but not sure.|„If I have …, I’ll …“ = je to možné, ale ne jisté.
+tell-conditionals-quiz|2|“If I were you, I’d” is friendly advice.|„If I were you, I’d“ je přátelská rada.
+tell-conditionals-quiz|3|Present + present after “if” = it is always like that.|Přítomný + přítomný čas s „if“ = platí to vždycky.
+tell-conditionals-quiz|4|“If we had left, we would have caught” = the past was different: we left late.|„If we had left, we would have caught“ = ve skutečnosti to bylo jinak: odešli jsme pozdě.
+tell-conditionals-quiz|5|“unless” = if not. Without you I stay at home.|„unless“ = pokud ne. Bez tebe zůstanu doma.
+tell-conditionals-quiz|6|“if you won … would” = only imagine it.|„if you won … would“ = jen si to představ.
+tell-conditionals-quiz|7|“When” = it will happen, only the time is open. “If” = maybe.|„When“ = stane se to, až. „If“ = možná, jestli.
+tell-articles-quiz|0|“a car” = one car, new in our talk.|„a car“ = nějaké auto, v řeči je nové.
+tell-articles-quiz|1|“the car” = we both know which one.|„the car“ = oba víme které.
+tell-articles-quiz|2|In British English “in hospital” without “the” = as a patient.|V britské angličtině „in hospital“ bez „the“ = jako pacient.
+tell-articles-quiz|3|“to the school” = to the building. “To school” = to learn there.|„to the school“ = do té budovy. „To school“ = učit se.
+tell-articles-quiz|4|Plural without “the” = all of them, in general.|Množné číslo bez „the“ = všichni, obecně.
+tell-articles-quiz|5|“the dogs next door” = only those dogs.|„the dogs next door“ = jen ti konkrétní psi.
+tell-articles-quiz|6|“the doctor” = the only one there. “A doctor” = one of more.|„the doctor“ = jediný, který tam je. „A doctor“ = jeden z více.
+tell-articles-quiz|7|“a pen” = any pen, it doesn’t matter which.|„a pen“ = jakákoli, na tom nezáleží.
+tell-future-quiz|0|“I’m meeting” + a future time = it is arranged with the other person.|„I’m meeting“ + čas v budoucnu = je to domluvené.
+tell-future-quiz|1|“going to” = it is my plan, I have thought about it.|„going to“ = mám to v plánu, už jsem si to rozmyslel.
+tell-future-quiz|2|“I’ll” = I decide at the moment when I say it.|„I’ll“ = rozhoduju se právě teď.
+tell-future-quiz|3|“going to” also means: I can see now what is coming.|„going to“ také znamená: už teď vidím, co přijde.
+tell-future-quiz|4|Present simple for the future = a timetable, the same for everybody.|Přítomný prostý pro budoucnost = jízdní řád, platí pro všechny.
+tell-future-quiz|5|“I think … will” = an opinion about the future.|„I think … will“ = názor na budoucnost.
+tell-future-quiz|6|“will be lying” = it will be going on at that moment.|„will be lying“ = v tu chvíli to bude probíhat.
+tell-future-quiz|7|“I’ll” + something good for you = an offer or a promise.|„I’ll“ + něco dobrého pro tebe = nabídka nebo slib.
+tell-comparing-quiz|0|“not as cold as” = less cold.|„not as cold as“ = menší zima než.
+tell-comparing-quiz|1|“as tall as” = the same.|„as tall as“ = stejně.
+tell-comparing-quiz|2|“the best … ever” = number one of all.|„the best … ever“ = nejlepší ze všech.
+tell-comparing-quiz|3|“the more …, the more …” = one grows and the other grows with it.|„the more …, the more …“ = čím víc, tím víc.
+tell-comparing-quiz|4|“darker and darker” = it doesn’t stop, more with every minute.|„darker and darker“ = čím dál víc, pořád to pokračuje.
+tell-comparing-quiz|5|“twice as big as” = two times the size.|„twice as big as“ = dvakrát tak velký.
+tell-comparing-quiz|6|“less expensive” = cheaper.|„less expensive“ = méně drahý, tedy levnější.
+tell-comparing-quiz|7|“the second most popular” = number two, so one is before it.|„the second most popular“ = druhé v pořadí, jedno je před ním.
+tell-relative-clauses-quiz|0|No commas: “who lives in Brno” tells you which sister.|Bez čárek: „who lives in Brno“ říká, která z nich.
+tell-relative-clauses-quiz|1|Commas = something extra. The sentence works without it.|Čárky = něco navíc. Věta funguje i bez toho.
+tell-relative-clauses-quiz|2|“whose dog” = his dog.|„whose dog“ = jeho pes.
+tell-relative-clauses-quiz|3|“I sit next to” only tells you which girl. The verb “speaks” belongs to the girl.|„I sit next to“ jen říká, která holka. „Speaks“ patří k ní.
+tell-relative-clauses-quiz|4|“where we met” = in this place we met.|„where we met“ = na tom místě jsme se potkali.
+tell-relative-clauses-quiz|5|No commas = only those who passed. The others are not in this sentence.|Bez čárek = jen ti, kteří ho udělali. O ostatních věta nemluví.
+tell-relative-clauses-quiz|6|“, which” can talk about the whole thing before it. In Czech: což.|„, which“ může mluvit o celé předchozí větě: což.
+tell-relative-clauses-quiz|7|“not anyone who can” = nobody that I know.|„not anyone who can“ = nikdo, koho znám.
+tell-passive-quiz|0|The passive is about the bike. Who did it isn’t in the sentence.|Trpný rod mluví o kole. Kdo to udělal, ve větě není.
+tell-passive-quiz|1|After “by” you find who did it: the cat followed the dog.|Za „by“ je ten, kdo to dělal: kočka šla za psem.
+tell-passive-quiz|2|“is being repaired” = the work is going on now.|„is being repaired“ = práce právě probíhá.
+tell-passive-quiz|3|“has been repaired” = it is done, you see the result now.|„has been repaired“ = je hotovo, výsledek vidíš teď.
+tell-passive-quiz|4|“is spoken” = people here speak it, it is normal.|„is spoken“ = mluví se tu, je to běžné.
+tell-passive-quiz|5|The passive lets you leave out the person. Here the boss does it on purpose.|Trpný rod dovolí vynechat osobu. Šéf toho tady využil.
+tell-passive-quiz|6|“was given” = somebody gave it to her, so she got it.|„was given“ = někdo jí ho dal, tedy dostala ho.
+tell-passive-quiz|7|“have something done” = another person does it for you.|„have something done“ = nechat si něco udělat od někoho.
+tell-modal-verbs-quiz|0|“don’t have to” = it isn’t necessary. You decide.|„don’t have to“ = nemusíš, je to na tobě.
+tell-modal-verbs-quiz|1|“mustn’t” = it is not allowed. Careful: it isn’t „nemusíš“.|„mustn’t“ = nesmíš. Pozor, není to „nemusíš“.
+tell-modal-verbs-quiz|2|“might” = it’s possible, maybe yes, maybe no.|„might“ = možná ano, možná ne.
+tell-modal-verbs-quiz|3|“must be” about a situation = I’m almost sure, everything points to it.|„must be“ o situaci = skoro jistě, všechno tomu nasvědčuje.
+tell-modal-verbs-quiz|4|“should” = I think it’s a good idea for you.|„should“ = rada: myslím, že by to bylo dobré.
+tell-modal-verbs-quiz|5|“should have called” = it was the right thing, but I didn’t do it.|„should have called“ = bylo by to správné, ale neudělala jsem to.
+tell-modal-verbs-quiz|6|“could” about the past = I was able to do it.|„could“ o minulosti = uměl jsem to.
+tell-modal-verbs-quiz|7|“Could you” is a polite way to ask for something.|„Could you“ je zdvořilá prosba.
+tell-reported-speech-quiz|0|After “said” the verb goes one step back: am becomes was.|Po „said“ jde sloveso o krok zpátky: am se mění na was.
+tell-reported-speech-quiz|1|“will” becomes “would” when you tell it later.|„will“ se při vyprávění mění na „would“.
+tell-reported-speech-quiz|2|“tell somebody to do” = say what the other person should do.|„tell somebody to do“ = říct někomu, ať něco udělá.
+tell-reported-speech-quiz|3|“asked if” = it was a question with yes or no.|„asked if“ = byla to otázka na ano nebo ne.
+tell-reported-speech-quiz|4|“told us not to” = he said: don’t.|„told us not to“ = řekl: nedělejte to.
+tell-reported-speech-quiz|5|“he says” = these are his words. It doesn’t say if it’s true.|„he says“ = jsou to jeho slova. Neříká to, jestli je to pravda.
+tell-reported-speech-quiz|6|“had seen” = one step back from “have seen” or “saw”.|„had seen“ = o krok zpátky od „have seen“ nebo „saw“.
+tell-reported-speech-quiz|7|“promise to do” = he said: I will. It is still in front of us.|„promise to do“ = řekl, že to udělá. Teprve se to stane.
+tell-much-many-quiz|0|“a few” = some, and it sounds positive.|„a few“ = pár, zní to pozitivně.
+tell-much-many-quiz|1|“few” without “a” = not many, and it sounds negative.|„few“ bez „a“ = málo, zní to negativně.
+tell-much-many-quiz|2|“a little” = some, small but enough.|„a little“ = trochu, malé množství, ale stačí.
+tell-much-many-quiz|3|“little” without “a” = almost nothing, not enough.|„little“ bez „a“ = skoro nic, nestačí to.
+tell-much-many-quiz|4|“some chicken” = food. “A chicken” is the whole bird.|„some chicken“ = jídlo. „A chicken“ je celé kuře.
+tell-much-many-quiz|5|“a hair” = one single hair. “Hair” without “a” = all of it on your head.|„a hair“ = jeden vlas. „Hair“ bez „a“ = vlasy.
+tell-much-many-quiz|6|“how much” with a verb asks about the amount, here about time.|„how much“ se slovesem se ptá na množství, tady na čas.
+tell-much-many-quiz|7|“too many” = more than is good. It is a problem.|„too many“ = víc, než je dobré. Je to problém.
 beused-meaning-quiz|0|Am before used: something is normal for me now.|Před used je am: něco je pro mě teď normální.
 beused-meaning-quiz|1|Isn’t used to: it is not normal for her.|Isn’t used to: není to pro ni normální.
 beused-meaning-quiz|2|Getting shows that it is changing step by step.|Getting ukazuje, že se to pomalu mění.

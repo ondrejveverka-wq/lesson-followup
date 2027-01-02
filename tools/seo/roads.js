@@ -24,37 +24,37 @@ module.exports = {
   },
   'Present perfect': {
     mail: true,
-    after: ['pp-basic-gap', 'pp-for-since', 'listen-viewing-b1'],
+    after: ['tell-present-perfect-quiz', 'pp-for-since', 'listen-viewing-b1'],
     later: [['just-yet-gap', 'steps-pp-2'], ['past-or-perfect', 'steps-pp-past-2']],
   },
   'Past continuous': {
     mail: true,
-    after: ['zoo-mistakes-gap', 'pastcont-mistakes-circle', 'listen-dancing-b2'],
+    after: ['tell-past-continuous-quiz', 'pastcont-mistakes-circle', 'listen-dancing-b2'],
     later: [['zoo-actions-match', 'usa-pastcont-gap'], ['usa-mixed-gap', 'usa-quiz']],
   },
   'Future forms': {
     mail: true,
-    after: ['steps-goingto-3', 'present-for-future-quiz', 'listen-delivery-b1'],
+    after: ['tell-future-quiz', 'present-for-future-quiz', 'listen-delivery-b1'],
     later: [['ppf-gap', 'present-for-future-gap'], ['future-continuous-quiz', 'ppf-order']],
   },
   'Modal verbs': {
     mail: true,
-    after: ['modals-meaning-sort', 'have-to-quiz', 'listen-hotel-a2'],
+    after: ['tell-modal-verbs-quiz', 'have-to-quiz', 'listen-hotel-a2'],
     later: [['modals-quiz', 'kinball-quiz'], ['modals-gap', 'deduction-quiz-b1']],
   },
   'Conditionals': {
     mail: true,
-    after: ['conjunctions-b1-quiz', 'third-conditional-gap', 'listen-launch-b2'],
+    after: ['tell-conditionals-quiz', 'third-conditional-gap', 'listen-launch-b2'],
     later: [['if-alternatives-quiz', 'third-conditional-quiz'], ['b2-mixed-conditionals', 'if-alternatives-match']],
   },
   'Passive voice': {
     mail: true,
-    after: ['passive-gap', 'passive-order', 'listen-four-day-week-b2'],
+    after: ['tell-passive-quiz', 'passive-gap', 'listen-four-day-week-b2'],
     later: [['budapest-passive-gap', 'passive-b2-gap'], ['reporting-passive-gap', 'b2-reporting-passive']],
   },
   'Articles': {
     mail: true,
-    after: ['articles-gap', 'mistake-06-choose', 'listen-eiffel-b1'],
+    after: ['tell-articles-quiz', 'mistake-06-choose', 'listen-eiffel-b1'],
     later: [['articles-gap-b1', 'mistake-06-fix'], ['articles-quiz-b1', 'articles-b2-quiz']],
   },
   'Prepositions': {
@@ -64,7 +64,7 @@ module.exports = {
   },
   'Comparatives and superlatives': {
     mail: true,
-    after: ['comp-gap', 'steps-compare-2', 'listen-shopping-a2'],
+    after: ['tell-comparing-quiz', 'comp-gap', 'listen-shopping-a2'],
     later: [['superlative-gap', 'mistake-19-fix'], ['compare-sup-quiz', 'steps-compare-3']],
   },
   'Much, many, some, any': {
@@ -74,7 +74,7 @@ module.exports = {
   },
   'Linking words': {
     mail: true,
-    after: ['linking-quiz', 'linking-gap', 'listen-shortest-war-b1'],
+    after: ['tell-linking-words-quiz', 'linking-gap', 'listen-shortest-war-b1'],
     later: [['linking-contrast-quiz', 'linking-order'], ['linking-contrast-gap', 'linking-reason-quiz']],
   },
   'Questions': {
@@ -114,7 +114,7 @@ module.exports = {
   },
   'Reported speech': {
     mail: true,
-    after: ['rs-time-words-quiz', 'rs-gap', 'listen-gossip-b2'],
+    after: ['tell-reported-speech-quiz', 'rs-gap', 'listen-gossip-b2'],
     later: [['rs-questions-order', 'rs-quiz'], ['reported-q-gap', 'b2-reported-questions']],
   },
   'Present perfect continuous': {
@@ -129,7 +129,7 @@ module.exports = {
   },
   'Verbs with -ing or to': {
     mail: true,
-    after: ['mistake-14-choose', 'ing-to-meaning-quiz', 'listen-hobby-b1'],
+    after: ['tell-ing-or-to-quiz', 'ing-to-meaning-quiz', 'listen-hobby-b1'],
     later: [['mistake-14-fix', 'ing-to-b2-quiz'], ['ing-to-b2-gap', 'verb-patterns-c1-gap']],
   },
   'Collocations': {
@@ -154,7 +154,7 @@ module.exports = {
   },
   'Relative clauses': {
     mail: true,
-    after: ['relative-quiz', 'rel-join-write', 'listen-wedding-photo-b1'],
+    after: ['tell-relative-clauses-quiz', 'rel-join-write', 'listen-wedding-photo-b1'],
     later: [['b2-relative-clauses', 'relative-b2-gap'], ['rel-commas-quiz', 'relative-b2-quiz']],
   },
   'So, such, too, enough': {
@@ -199,7 +199,7 @@ module.exports = {
   },
   'Dependent prepositions': {
     mail: true,
-    after: ['dp-feelings-gap', 'dp-noun-quiz', 'listen-career-advice-b1'],
+    after: ['tell-dependent-prepositions-quiz', 'dp-noun-quiz', 'listen-career-advice-b1'],
     later: [['dp-verb-gap', 'dp-hotel-order'], ['dp-noun-gap', 'dp-fix-write']],
   },
   'During, for, while, by, until': {
