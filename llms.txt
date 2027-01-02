@@ -11,14 +11,14 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1903 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1913 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 464 exercises.
-- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 778 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 467 exercises.
+- [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 785 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 325 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
 - [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 410 exercises.
@@ -33,7 +33,7 @@ Good to know:
 - [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 201 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 155 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 85 exercises.
-- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 116 exercises.
+- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 126 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
 - [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 55 exercises.
@@ -122,7 +122,7 @@ Good to know:
 - [To, for, so that exercises](https://lessonfollowup.com/practice/topic-to-for-so-that.html): 10 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 11 exercises.
 - [Short stories exercises](https://lessonfollowup.com/practice/topic-short-stories.html): 22 exercises.
-- [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 82 exercises.
+- [Listening: everyday situations exercises](https://lessonfollowup.com/practice/topic-listening-everyday-situations.html): 92 exercises.
 - [At the doctor and in hospital exercises](https://lessonfollowup.com/practice/topic-at-the-doctor-and-in-hospital.html): 10 exercises.
 - [Apple vs the EU exercises](https://lessonfollowup.com/practice/topic-apple-vs-the-eu.html): 4 exercises.
 - [Keep it going: Birthday party exercises](https://lessonfollowup.com/practice/topic-keep-it-going-birthday-party.html): 5 exercises.
@@ -910,6 +910,9 @@ Good to know:
 - [Pancake night](https://lessonfollowup.com/practice/e/listen-pancake-night-a2.html): Listening, Listening: everyday situations. Two flatmates make pancakes.
 - [After the match](https://lessonfollowup.com/practice/e/listen-football-ankle-a2.html): Listening, Listening: everyday situations. A player hurts an ankle.
 - [Picnic shopping](https://lessonfollowup.com/practice/e/listen-picnic-list-a2.html): Listening, Listening: everyday situations. Two friends plan a picnic.
+- [So do I](https://lessonfollowup.com/practice/e/listen-weekend-talk-a2.html): Listening, Listening: everyday situations. Two new colleagues find things in common.
+- [The shopping list](https://lessonfollowup.com/practice/e/listen-market-list-a2.html): Listening, Listening: everyday situations. A father and daughter shop for a party.
+- [A day in the radio studio](https://lessonfollowup.com/practice/e/listen-daily-routine-a2.html): Listening, Listening: everyday situations. An interview with a morning presenter.
 - [The jacket with short sleeves](https://lessonfollowup.com/practice/e/listen-clothes-jacket.html): Listening, Listening: everyday situations. Listen to the shopping story again, this time for the words about clothes.
 - [What is in the flat?](https://lessonfollowup.com/practice/e/listen-rooms-flat.html): Listening, Listening: everyday situations. Listen to the phone call again for the rooms and the furniture.
 - [From Amsterdam to Brno](https://lessonfollowup.com/practice/e/listen-countries-toast.html): Listening, Listening: everyday situations. Listen to the Christmas party again for countries, cities and nationalities.
@@ -1664,6 +1667,13 @@ Good to know:
 - [Can I borrow your tent?](https://lessonfollowup.com/practice/e/listen-borrow-tent-b1.html): Listening, Listening: everyday situations. A young woman asks her brother.
 - [Which café?](https://lessonfollowup.com/practice/e/listen-two-cafes-b1.html): Listening, Listening: everyday situations. Two colleagues choose a place for lunch.
 - [By mistake](https://lessonfollowup.com/practice/e/listen-lost-meeting-b1.html): Listening, Listening: everyday situations. A man explains why he missed a meeting.
+- [A flat by the river](https://lessonfollowup.com/practice/e/listen-flat-viewing-b1.html): Listening, Listening: everyday situations. Nora is looking at a flat.
+- [Planning the route](https://lessonfollowup.com/practice/e/listen-gap-year-map-b1.html): Listening, Listening: everyday situations. Two students plan a summer trip.
+- [Worth it?](https://lessonfollowup.com/practice/e/listen-first-jump-b1.html): Listening, Listening: everyday situations. Mila tells a friend about a bungee jump.
+- [Late check-in](https://lessonfollowup.com/practice/e/listen-hostel-arrival-b1.html): Listening, Listening: everyday situations. A traveller arrives at a hostel.
+- [While you were away](https://lessonfollowup.com/practice/e/listen-back-from-trip-b1.html): Listening, Listening: everyday situations. A son comes home from a trip.
+- [Double or not?](https://lessonfollowup.com/practice/e/listen-spelling-bee-b1.html): Listening, Listening: everyday situations. A girl practises spelling with her dad.
+- [Did you eat yet?](https://lessonfollowup.com/practice/e/listen-penfriends-b1.html): Listening, Listening: everyday situations. A British girl talks to an American friend online.
 - [Listening Part 3: the climbing club](https://lessonfollowup.com/practice/e/b1x-l3-club.html): Listening, B1 Preliminary: exam practice. Complete the notes with one word or a number.
 - [Listening Part 4: the night baker](https://lessonfollowup.com/practice/e/b1x-l4-baker.html): Listening, B1 Preliminary: exam practice. An interview with a man who bakes at night.
 - [Listening Part 2: a year off](https://lessonfollowup.com/practice/e/mat-l2-year-off.html): Listening, Maturita: exam practice. Are the sentences true or false?
