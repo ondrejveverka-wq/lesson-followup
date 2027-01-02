@@ -11,18 +11,18 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 2024 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 2094 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
 ## Exercises by level, type and topic
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
-- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 471 exercises.
+- [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 541 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 858 exercises.
 - [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 359 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 463 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 412 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 491 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 431 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -33,12 +33,12 @@ Good to know:
 - [Choose the right form exercises](https://lessonfollowup.com/practice/type-choose-the-right-form.html): 201 exercises.
 - [Write the sentence exercises](https://lessonfollowup.com/practice/type-write-the-sentence.html): 155 exercises.
 - [Conversation exercises](https://lessonfollowup.com/practice/type-conversation.html): 85 exercises.
-- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 136 exercises.
+- [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 151 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
-- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 79 exercises.
+- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 87 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 20 exercises.
-- [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 20 exercises.
+- [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 21 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 13 exercises.
 - [Idioms exercises](https://lessonfollowup.com/practice/topic-idioms.html): 11 exercises.
 - [Make or do exercises](https://lessonfollowup.com/practice/topic-make-or-do.html): 10 exercises.
@@ -52,11 +52,11 @@ Good to know:
 - [The verb be exercises](https://lessonfollowup.com/practice/topic-the-verb-be.html): 8 exercises.
 - [Describe the Job exercises](https://lessonfollowup.com/practice/topic-describe-the-job.html): 9 exercises.
 - [Body Parts & Injuries exercises](https://lessonfollowup.com/practice/topic-body-parts-injuries.html): 10 exercises.
-- [Future forms exercises](https://lessonfollowup.com/practice/topic-future-forms.html): 24 exercises.
-- [Modal verbs exercises](https://lessonfollowup.com/practice/topic-modal-verbs.html): 27 exercises.
+- [Future forms exercises](https://lessonfollowup.com/practice/topic-future-forms.html): 25 exercises.
+- [Modal verbs exercises](https://lessonfollowup.com/practice/topic-modal-verbs.html): 28 exercises.
 - [Past perfect exercises](https://lessonfollowup.com/practice/topic-past-perfect.html): 11 exercises.
 - [Planet Earth, You Are a Crew exercises](https://lessonfollowup.com/practice/topic-planet-earth-you-are-a-crew.html): 4 exercises.
-- [Comparatives and superlatives exercises](https://lessonfollowup.com/practice/topic-comparatives-and-superlatives.html): 15 exercises.
+- [Comparatives and superlatives exercises](https://lessonfollowup.com/practice/topic-comparatives-and-superlatives.html): 16 exercises.
 - [Passive voice exercises](https://lessonfollowup.com/practice/topic-passive-voice.html): 18 exercises.
 - [City vs Countryside exercises](https://lessonfollowup.com/practice/topic-city-vs-countryside.html): 5 exercises.
 - [The Great Classroom Debate exercises](https://lessonfollowup.com/practice/topic-the-great-classroom-debate.html): 20 exercises.
@@ -71,7 +71,7 @@ Good to know:
 - [Pronouns and possessives exercises](https://lessonfollowup.com/practice/topic-pronouns-and-possessives.html): 12 exercises.
 - [Vacation Series exercises](https://lessonfollowup.com/practice/topic-vacation-series.html): 11 exercises.
 - [Articles exercises](https://lessonfollowup.com/practice/topic-articles.html): 14 exercises.
-- [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 47 exercises.
+- [Linking words exercises](https://lessonfollowup.com/practice/topic-linking-words.html): 48 exercises.
 - [Verbs with -ing or to exercises](https://lessonfollowup.com/practice/topic-verbs-with-ing-or-to.html): 14 exercises.
 - [Wishes exercises](https://lessonfollowup.com/practice/topic-wishes.html): 11 exercises.
 - [C1 Speaking: Linking & Interaction exercises](https://lessonfollowup.com/practice/topic-c1-speaking-linking-interaction.html): 10 exercises.
@@ -118,6 +118,7 @@ Good to know:
 - [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 13 exercises.
 - [B1 Preliminary for Schools exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-for-schools.html): 9 exercises.
 - [B2 First for Schools exercises](https://lessonfollowup.com/practice/topic-b2-first-for-schools.html): 11 exercises.
+- [A2 Key: exam practice exercises](https://lessonfollowup.com/practice/topic-a2-key-exam-practice.html): 35 exercises.
 - [Cooking: verbs and recipes exercises](https://lessonfollowup.com/practice/topic-cooking-verbs-and-recipes.html): 10 exercises.
 - [To, for, so that exercises](https://lessonfollowup.com/practice/topic-to-for-so-that.html): 10 exercises.
 - [Small talk: start, keep going, finish exercises](https://lessonfollowup.com/practice/topic-small-talk-start-keep-going-finish.html): 11 exercises.
@@ -175,7 +176,7 @@ Good to know:
 - [Spelling rules exercises](https://lessonfollowup.com/practice/topic-spelling-rules.html): 10 exercises.
 - [American and British grammar exercises](https://lessonfollowup.com/practice/topic-american-and-british-grammar.html): 10 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 10 exercises.
-- [Words by theme exercises](https://lessonfollowup.com/practice/topic-words-by-theme.html): 78 exercises.
+- [Words by theme exercises](https://lessonfollowup.com/practice/topic-words-by-theme.html): 108 exercises.
 - [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
 ## Digital lessons
@@ -671,6 +672,14 @@ Good to know:
 - [Upgrade it: which sounds more confident?](https://lessonfollowup.com/practice/e/toast-upgrade-quiz-a2.html): Multiple choice, Christmas toast: say a few words. Polite, positive, grammatical, a clear end, no apology.
 - [Say it out loud: toast practice](https://lessonfollowup.com/practice/e/toast-speak-a2.html): Speaking, Christmas toast: say a few words. Short speaking tasks, 20–30 seconds each. Slow is confident.
 - [A toast, a fish and chocolate letters](https://lessonfollowup.com/practice/e/listen-toast-a2.html): Listening, Listening: true stories. Eva gives the toast at the office Christmas party. Jan from Amsterdam learns about a very strange Czech tradition.
+- [Reading Part 2: three young cooks](https://lessonfollowup.com/practice/e/a2x-r2-cooks.html): Reading, A2 Key: exam practice. Read about three people. Choose the right person for each question.
+- [Reading Part 2: three campsites](https://lessonfollowup.com/practice/e/a2x-r2-camps.html): Reading, A2 Key: exam practice. Read about three campsites. Choose the right campsite for each question.
+- [Reading Part 2: people who get up early](https://lessonfollowup.com/practice/e/a2x-r2-early.html): Reading, A2 Key: exam practice. Read about three people. Choose the right person for each question.
+- [Reading Part 2: things people collect](https://lessonfollowup.com/practice/e/a2x-r2-boxes.html): Reading, A2 Key: exam practice. Read about three people. Choose the right person for each question.
+- [Reading Part 3: my week without a phone](https://lessonfollowup.com/practice/e/a2x-r3-phone.html): Reading, A2 Key: exam practice. Read the text. Choose the right answer for each question.
+- [Reading Part 3: a school with four students](https://lessonfollowup.com/practice/e/a2x-r3-island.html): Reading, A2 Key: exam practice. Read the text. Choose the right answer for each question.
+- [Reading Part 3: the last man in the race](https://lessonfollowup.com/practice/e/a2x-r3-last.html): Reading, A2 Key: exam practice. Read the text. Choose the right answer for each question.
+- [Reading Part 3: the wrong suitcase](https://lessonfollowup.com/practice/e/a2x-r3-suitcase.html): Reading, A2 Key: exam practice. Read the text. Choose the right answer for each question.
 - [Cooking verbs: boil, fry, bake…](https://lessonfollowup.com/practice/e/cooking-verbs-match.html): Matching, Cooking: verbs and recipes. Ten verbs you need in the kitchen.
 - [In the kitchen: fill the gap](https://lessonfollowup.com/practice/e/cooking-verbs-gap.html): Gap fill, Cooking: verbs and recipes. Recipes, food facts and cooking verbs.
 - [Talk about cooking](https://lessonfollowup.com/practice/e/cooking-speak.html): Speaking, Cooking: verbs and recipes. Your kitchen, your favourite dish and your worst cooking story.
@@ -905,6 +914,53 @@ Good to know:
 - [What does it tell you? Very, too, enough](https://lessonfollowup.com/practice/e/tell-too-enough-quiz.html): Multiple choice, So, such, too, enough. Read what the person says. What do you know now?
 - [What does it tell you? A few or few, some or any](https://lessonfollowup.com/practice/e/tell-few-some-quiz.html): Multiple choice, Much, many, some, any. Read what the person says. What do you know now?
 - [Hours and how long it takes](https://lessonfollowup.com/practice/e/clock-hours-quiz.html): Multiple choice, Telling the time. Choose the right answer about hours and minutes.
+- [My family: choose the word](https://lessonfollowup.com/practice/e/words-a2-family-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [My family: write the word](https://lessonfollowup.com/practice/e/words-a2-family-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Inside the house: choose the word](https://lessonfollowup.com/practice/e/words-a2-home-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Inside the house: write the word](https://lessonfollowup.com/practice/e/words-a2-home-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Food and meals: choose the word](https://lessonfollowup.com/practice/e/words-a2-food-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Food and meals: write the word](https://lessonfollowup.com/practice/e/words-a2-food-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Around town: choose the word](https://lessonfollowup.com/practice/e/words-a2-town-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Around town: write the word](https://lessonfollowup.com/practice/e/words-a2-town-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [On the way: choose the word](https://lessonfollowup.com/practice/e/words-a2-travel-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [On the way: write the word](https://lessonfollowup.com/practice/e/words-a2-travel-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [What to wear: choose the word](https://lessonfollowup.com/practice/e/words-a2-clothes-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [What to wear: write the word](https://lessonfollowup.com/practice/e/words-a2-clothes-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [In the classroom: choose the word](https://lessonfollowup.com/practice/e/words-a2-school-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [In the classroom: write the word](https://lessonfollowup.com/practice/e/words-a2-school-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Jobs and work: choose the word](https://lessonfollowup.com/practice/e/words-a2-work-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Jobs and work: write the word](https://lessonfollowup.com/practice/e/words-a2-work-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Hobbies: choose the word](https://lessonfollowup.com/practice/e/words-a2-freetime-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Hobbies: write the word](https://lessonfollowup.com/practice/e/words-a2-freetime-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [My body: choose the word](https://lessonfollowup.com/practice/e/words-a2-health-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [My body: write the word](https://lessonfollowup.com/practice/e/words-a2-health-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [The weather outside: choose the word](https://lessonfollowup.com/practice/e/words-a2-weather-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [The weather outside: write the word](https://lessonfollowup.com/practice/e/words-a2-weather-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Animals and nature: choose the word](https://lessonfollowup.com/practice/e/words-a2-nature-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Animals and nature: write the word](https://lessonfollowup.com/practice/e/words-a2-nature-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Describing people: choose the word](https://lessonfollowup.com/practice/e/words-a2-people-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Describing people: write the word](https://lessonfollowup.com/practice/e/words-a2-people-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Phones and computers: choose the word](https://lessonfollowup.com/practice/e/words-a2-tech-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Phones and computers: write the word](https://lessonfollowup.com/practice/e/words-a2-tech-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [On holiday: choose the word](https://lessonfollowup.com/practice/e/words-a2-holiday-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [On holiday: write the word](https://lessonfollowup.com/practice/e/words-a2-holiday-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Reading Part 1: notices and messages (1)](https://lessonfollowup.com/practice/e/a2x-r1-notices-1.html): Multiple choice, A2 Key: exam practice. Read the short text. Choose the sentence that means the same.
+- [Reading Part 1: notices and messages (2)](https://lessonfollowup.com/practice/e/a2x-r1-notices-2.html): Multiple choice, A2 Key: exam practice. Read the short text. Choose the sentence that means the same.
+- [Reading Part 1: notices and messages (3)](https://lessonfollowup.com/practice/e/a2x-r1-notices-3.html): Multiple choice, A2 Key: exam practice. Read the short text. Choose the right answer.
+- [Reading Part 1: notices and messages (4)](https://lessonfollowup.com/practice/e/a2x-r1-notices-4.html): Multiple choice, A2 Key: exam practice. Read the short text. Choose the right answer.
+- [Reading Part 4: the first bicycles](https://lessonfollowup.com/practice/e/a2x-r4-bicycle.html): Multiple choice, A2 Key: exam practice. The sentences go in text order. Choose the word that fits each gap.
+- [Reading Part 4: the giraffe](https://lessonfollowup.com/practice/e/a2x-r4-giraffe.html): Multiple choice, A2 Key: exam practice. The sentences go in text order. Choose the word that fits each gap.
+- [Reading Part 4: the story of pizza](https://lessonfollowup.com/practice/e/a2x-r4-pizza.html): Multiple choice, A2 Key: exam practice. The sentences go in text order. Choose the word that fits each gap.
+- [Reading Part 4: a girl in a lighthouse](https://lessonfollowup.com/practice/e/a2x-r4-lighthouse.html): Multiple choice, A2 Key: exam practice. The sentences go in text order. Choose the word that fits each gap.
+- [Reading Part 5: an email about a visit](https://lessonfollowup.com/practice/e/a2x-r5-visit.html): Gap fill, A2 Key: exam practice. Write one word in each gap. The sentences go in text order.
+- [Reading Part 5: a new phone](https://lessonfollowup.com/practice/e/a2x-r5-phone.html): Gap fill, A2 Key: exam practice. Write one word in each gap. The sentences go in text order.
+- [Reading Part 5: a question about a club](https://lessonfollowup.com/practice/e/a2x-r5-club.html): Gap fill, A2 Key: exam practice. Write one word in each gap. The sentences go in text order.
+- [Reading Part 5: a message from the seaside](https://lessonfollowup.com/practice/e/a2x-r5-holiday.html): Gap fill, A2 Key: exam practice. Write one word in each gap. The sentences go in text order.
+- [What does it tell you? Plans](https://lessonfollowup.com/practice/e/tell-plans-quiz.html): Multiple choice, Future: will and going to. Read what the person says. What do you know now?
+- [What does it tell you? Can, must, have to](https://lessonfollowup.com/practice/e/tell-rules-quiz.html): Multiple choice, Modal verbs: can, might, should, would. Read what the person says. What do you know now?
+- [What does it tell you? Older, the oldest](https://lessonfollowup.com/practice/e/tell-compare-quiz.html): Multiple choice, Comparing Adjectives. Read what the person says. What do you know now?
+- [What does it tell you? I have been, I went](https://lessonfollowup.com/practice/e/tell-have-you-ever-quiz.html): Multiple choice, Present Perfect. Read what the person says. What do you know now?
+- [What does it tell you? Because, so, but](https://lessonfollowup.com/practice/e/tell-because-so-quiz.html): Multiple choice, Conjunctions: and, but, so, because. Read what the person says. What do you know now?
 - [An interview in a café](https://lessonfollowup.com/practice/e/listen-interview-a2.html): Listening, Listening: everyday situations. Nela wants a summer job in a café. The manager asks her some questions.
 - [What are you doing at the airport?](https://lessonfollowup.com/practice/e/listen-airport-a2.html): Listening, Listening: everyday situations. Two sisters talk on the phone. One of them is not where she should be.
 - [Mum is coming home](https://lessonfollowup.com/practice/e/listen-mess-a2.html): Listening, Listening: everyday situations. Two brothers have one hour to clean the flat.
@@ -922,6 +978,21 @@ Good to know:
 - [From Amsterdam to Brno](https://lessonfollowup.com/practice/e/listen-countries-toast.html): Listening, Listening: everyday situations. Listen to the Christmas party again for countries, cities and nationalities.
 - [Key cards and pillows](https://lessonfollowup.com/practice/e/listen-hotel-words.html): Listening, Listening: everyday situations. Listen to the hotel stay again for the words you need at reception.
 - [I'm, you're, isn't: on the phone](https://lessonfollowup.com/practice/e/listen-shortforms-airport.html): Listening, Listening: everyday situations. Listen to the phone call again and notice the short forms.
+- [Listening Part 1: choose the picture (1)](https://lessonfollowup.com/practice/e/a2x-l1-saturday.html): Listening, A2 Key: exam practice. Choose the right picture.
+- [Listening Part 1: choose the picture (2)](https://lessonfollowup.com/practice/e/a2x-l1-sunday.html): Listening, A2 Key: exam practice. Choose the right picture.
+- [Listening Part 2: a night in a hotel](https://lessonfollowup.com/practice/e/a2x-l2-hotel.html): Listening, A2 Key: exam practice. Complete the notes. Write one word, a number, a date or a time.
+- [Listening Part 2: the first week at university](https://lessonfollowup.com/practice/e/a2x-l2-week.html): Listening, A2 Key: exam practice. Complete the notes. Write one word, a number, a date or a time.
+- [Listening Part 2: at the pharmacy](https://lessonfollowup.com/practice/e/a2x-l2-pharmacy.html): Listening, A2 Key: exam practice. Complete the notes. Write one word, a number, a date or a time.
+- [Listening Part 2: lunch with a friend](https://lessonfollowup.com/practice/e/a2x-l2-lunch.html): Listening, A2 Key: exam practice. Complete the notes. Write one word, a number, a date or a time.
+- [Listening Part 3: where is Dad?](https://lessonfollowup.com/practice/e/a2x-l3-airport.html): Listening, A2 Key: exam practice. Choose A, B or C.
+- [Listening Part 3: a job in a café](https://lessonfollowup.com/practice/e/a2x-l3-cafe.html): Listening, A2 Key: exam practice. Choose A, B or C.
+- [Listening Part 3: a flat in River Street](https://lessonfollowup.com/practice/e/a2x-l3-flat.html): Listening, A2 Key: exam practice. Choose A, B or C.
+- [Listening Part 3: one hour to clean the flat](https://lessonfollowup.com/practice/e/a2x-l3-mess.html): Listening, A2 Key: exam practice. Choose A, B or C.
+- [Listening Part 4: five short conversations (1)](https://lessonfollowup.com/practice/e/a2x-l4-sunday.html): Listening, A2 Key: exam practice. Choose A, B or C.
+- [Listening Part 4: five short conversations (2)](https://lessonfollowup.com/practice/e/a2x-l4-saturday.html): Listening, A2 Key: exam practice. Choose A, B or C.
+- [Listening Part 5: a day on the radio](https://lessonfollowup.com/practice/e/a2x-l5-radio.html): Listening, A2 Key: exam practice. Listen and match. Three answers are not needed.
+- [Listening Part 5: what about the food?](https://lessonfollowup.com/practice/e/a2x-l5-picnic.html): Listening, A2 Key: exam practice. Listen and match. Three answers are not needed.
+- [Listening Part 5: one word, two meanings](https://lessonfollowup.com/practice/e/a2x-l5-words.html): Listening, A2 Key: exam practice. Listen and match. Three answers are not needed.
 - [Your first accounting lessons: what do the words mean?](https://lessonfollowup.com/practice/e/acc-words-a2-quiz.html): Multiple choice, Accounting and finance. Words from the first weeks of an accounting course. Choose the best answer.
 - [First-year accounting words: match the meaning](https://lessonfollowup.com/practice/e/acc-words-a2-match.html): Matching, Accounting and finance. Match each word with its meaning.
 - [Studying accounting: fill the gap](https://lessonfollowup.com/practice/e/acc-study-a2-gap.html): Gap fill, Accounting and finance. Write one word.
