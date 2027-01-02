@@ -11,7 +11,7 @@ Good to know:
 ## Start here
 - [Practice: all exercises and digital lessons](https://lessonfollowup.com/practice/index.html): search by topic, level or type.
 - [Topics: tenses, grammar and words](https://lessonfollowup.com/practice/topics.html): pick a topic, each page starts with the rule.
-- [All 1963 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
+- [All 1989 exercises as one list](https://lessonfollowup.com/practice/all.html): by level and topic.
 - [Digital lessons](https://lessonfollowup.com/digital/index.html): 45 whole interactive lessons for a projector, a shared screen or a tablet.
 - [Play Together (formerly Quiz Live)](https://lessonfollowup.com/practice/quiz-live.html): Coffee table, a free class game. Students join on their phones, the teacher runs it on the board.
 
@@ -19,10 +19,10 @@ Good to know:
 - [A1 English exercises](https://lessonfollowup.com/practice/level-a1.html): 231 exercises.
 - [A2 English exercises](https://lessonfollowup.com/practice/level-a2.html): 467 exercises.
 - [B1 English exercises](https://lessonfollowup.com/practice/level-b1.html): 835 exercises.
-- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 325 exercises.
+- [B2 English exercises](https://lessonfollowup.com/practice/level-b2.html): 351 exercises.
 - [C1 English exercises](https://lessonfollowup.com/practice/level-c1.html): 157 exercises.
-- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 432 exercises.
-- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 396 exercises.
+- [Multiple choice exercises](https://lessonfollowup.com/practice/type-multiple-choice.html): 440 exercises.
+- [Gap fill exercises](https://lessonfollowup.com/practice/type-gap-fill.html): 408 exercises.
 - [Matching exercises](https://lessonfollowup.com/practice/type-matching.html): 171 exercises.
 - [Flip cards exercises](https://lessonfollowup.com/practice/type-flip-cards.html): 86 exercises.
 - [Spin the wheel exercises](https://lessonfollowup.com/practice/type-spin-the-wheel.html): 52 exercises.
@@ -36,7 +36,7 @@ Good to know:
 - [Listening exercises](https://lessonfollowup.com/practice/type-listening.html): 136 exercises.
 - [Listen and write exercises](https://lessonfollowup.com/practice/type-listen-and-write.html): 13 exercises.
 - [Word drill exercises](https://lessonfollowup.com/practice/type-word-drill.html): 28 exercises.
-- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 65 exercises.
+- [Reading exercises](https://lessonfollowup.com/practice/type-reading.html): 71 exercises.
 - [Phrasal verbs exercises](https://lessonfollowup.com/practice/topic-phrasal-verbs.html): 20 exercises.
 - [Present perfect exercises](https://lessonfollowup.com/practice/topic-present-perfect.html): 20 exercises.
 - [Much, many, some, any exercises](https://lessonfollowup.com/practice/topic-much-many-some-any.html): 12 exercises.
@@ -114,7 +114,7 @@ Good to know:
 - [Christmas toast: say a few words exercises](https://lessonfollowup.com/practice/topic-christmas-toast-say-a-few-words.html): 9 exercises.
 - [B1 Preliminary: exam practice exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-exam-practice.html): 19 exercises.
 - [Maturita: exam practice exercises](https://lessonfollowup.com/practice/topic-maturita-exam-practice.html): 42 exercises.
-- [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 31 exercises.
+- [B2 First: exam practice exercises](https://lessonfollowup.com/practice/topic-b2-first-exam-practice.html): 45 exercises.
 - [C1 Advanced: exam practice exercises](https://lessonfollowup.com/practice/topic-c1-advanced-exam-practice.html): 13 exercises.
 - [B1 Preliminary for Schools exercises](https://lessonfollowup.com/practice/topic-b1-preliminary-for-schools.html): 9 exercises.
 - [B2 First for Schools exercises](https://lessonfollowup.com/practice/topic-b2-first-for-schools.html): 11 exercises.
@@ -175,7 +175,7 @@ Good to know:
 - [Spelling rules exercises](https://lessonfollowup.com/practice/topic-spelling-rules.html): 10 exercises.
 - [American and British grammar exercises](https://lessonfollowup.com/practice/topic-american-and-british-grammar.html): 10 exercises.
 - [Diplomatic English exercises](https://lessonfollowup.com/practice/topic-diplomatic-english.html): 10 exercises.
-- [Words by theme exercises](https://lessonfollowup.com/practice/topic-words-by-theme.html): 66 exercises.
+- [Words by theme exercises](https://lessonfollowup.com/practice/topic-words-by-theme.html): 78 exercises.
 - [Accounting exercises](https://lessonfollowup.com/practice/topic-accounting.html): 26 exercises.
 
 ## Digital lessons
@@ -1867,6 +1867,12 @@ Good to know:
 - [Reading Part 6: a letter in a bottle](https://lessonfollowup.com/practice/e/b2x-r6-bottle.html): Reading, B2 First: exam practice. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
 - [Reading Part 7: four people who changed jobs](https://lessonfollowup.com/practice/e/b2x-r7-moves.html): Reading, B2 First: exam practice. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
 - [Reading Part 7: a month without television](https://lessonfollowup.com/practice/e/b2x-r7-screens.html): Reading, B2 First: exam practice. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
+- [Reading Part 5: the man who collects sounds](https://lessonfollowup.com/practice/e/b2x-r5-sounds.html): Reading, B2 First: exam practice. Read the text. Choose the right answer for each question.
+- [Reading Part 5: number 2,311](https://lessonfollowup.com/practice/e/b2x-r5-last.html): Reading, B2 First: exam practice. Read the text. Choose the right answer for each question.
+- [Reading Part 6: ninety-one steps](https://lessonfollowup.com/practice/e/b2x-r6-clock.html): Reading, B2 First: exam practice. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
+- [Reading Part 6: one table, no menu](https://lessonfollowup.com/practice/e/b2x-r6-table.html): Reading, B2 First: exam practice. Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.
+- [Reading Part 7: a teacher I remember](https://lessonfollowup.com/practice/e/b2x-r7-teachers.html): Reading, B2 First: exam practice. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
+- [Reading Part 7: life without a car](https://lessonfollowup.com/practice/e/b2x-r7-nocar.html): Reading, B2 First: exam practice. Which person says each thing? Choose A, B, C or D. You can use a letter more than once.
 - [I was going to call you…](https://lessonfollowup.com/practice/e/future-past-quiz.html): Multiple choice, Future in the past: was going to, would. Plans and predictions that were in the future then.
 - [It was supposed to be funny](https://lessonfollowup.com/practice/e/future-past-gap.html): Gap fill, Future in the past: was going to, would. One word in each gap: about, due, would, were, on…
 - [Plans that changed](https://lessonfollowup.com/practice/e/future-past-wheel.html): Spin the wheel, Future in the past: was going to, would. Talk about plans and predictions from your past.
@@ -2029,6 +2035,18 @@ Good to know:
 - [Money: write the word](https://lessonfollowup.com/practice/e/words2-money-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
 - [Clothes and fashion: choose the word](https://lessonfollowup.com/practice/e/words2-clothes-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
 - [Clothes and fashion: write the word](https://lessonfollowup.com/practice/e/words2-clothes-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [School and learning: choose the word](https://lessonfollowup.com/practice/e/words2-education-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [School and learning: write the word](https://lessonfollowup.com/practice/e/words2-education-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Family and relationships: choose the word](https://lessonfollowup.com/practice/e/words2-relationships-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Family and relationships: write the word](https://lessonfollowup.com/practice/e/words2-relationships-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Character and behaviour: choose the word](https://lessonfollowup.com/practice/e/words2-character-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Character and behaviour: write the word](https://lessonfollowup.com/practice/e/words2-character-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [The environment: choose the word](https://lessonfollowup.com/practice/e/words2-environment-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [The environment: write the word](https://lessonfollowup.com/practice/e/words2-environment-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Food and cooking: choose the word](https://lessonfollowup.com/practice/e/words2-food-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Food and cooking: write the word](https://lessonfollowup.com/practice/e/words2-food-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
+- [Sport and free time: choose the word](https://lessonfollowup.com/practice/e/words2-sport-quiz.html): Multiple choice, Words by theme. Choose the word that means the same as the Czech one.
+- [Sport and free time: write the word](https://lessonfollowup.com/practice/e/words2-sport-gap.html): Gap fill, Words by theme. Write the English word. Check the spelling.
 - [Use of English Part 1: the repair café](https://lessonfollowup.com/practice/e/b2x-u1-repair.html): Multiple choice, B2 First: exam practice. The sentences go in text order. All four words look possible. Choose the one that fits.
 - [Use of English Part 2: a winter on an island](https://lessonfollowup.com/practice/e/b2x-u2-lighthouse.html): Gap fill, B2 First: exam practice. The sentences go in text order. Write one word in each gap.
 - [Use of English Part 3: a city for bikes](https://lessonfollowup.com/practice/e/b2x-u3-cycling.html): Gap fill, B2 First: exam practice. Change the word in capitals so that it fits the gap. The sentences go in text order.
@@ -2057,6 +2075,14 @@ Good to know:
 - [For Schools, Part 2: learning the drums](https://lessonfollowup.com/practice/e/b2s-u2-drums.html): Gap fill, B2 First for Schools. Write one word in each gap. The sentences go in text order.
 - [For Schools, Part 3: the swimming team](https://lessonfollowup.com/practice/e/b2s-u3-swim.html): Gap fill, B2 First for Schools. Change the word in capitals so that it fits the gap. The sentences go in text order.
 - [For Schools, Part 4: key words at school](https://lessonfollowup.com/practice/e/b2s-u4-school.html): Gap fill, B2 First for Schools. Write two to five words. Use the word in capitals and don’t change it.
+- [Use of English Part 1: the night bus](https://lessonfollowup.com/practice/e/b2x-u1-nightbus.html): Multiple choice, B2 First: exam practice. The sentences go in text order. All four words look possible. Choose the one that fits.
+- [Use of English Part 1: a town without adverts](https://lessonfollowup.com/practice/e/b2x-u1-boards.html): Multiple choice, B2 First: exam practice. The sentences go in text order. All four words look possible. Choose the one that fits.
+- [Use of English Part 2: the piano at forty](https://lessonfollowup.com/practice/e/b2x-u2-piano.html): Gap fill, B2 First: exam practice. The sentences go in text order. Write one word in each gap.
+- [Use of English Part 2: the village on the map](https://lessonfollowup.com/practice/e/b2x-u2-map.html): Gap fill, B2 First: exam practice. The sentences go in text order. Write one word in each gap.
+- [Use of English Part 3: working in a zoo](https://lessonfollowup.com/practice/e/b2x-u3-zoo.html): Gap fill, B2 First: exam practice. Change the word in capitals so that it fits the gap. The sentences go in text order.
+- [Use of English Part 3: a useful mistake](https://lessonfollowup.com/practice/e/b2x-u3-notes.html): Gap fill, B2 First: exam practice. Change the word in capitals so that it fits the gap. The sentences go in text order.
+- [Use of English Part 4: key words (4)](https://lessonfollowup.com/practice/e/b2x-u4-transform-4.html): Gap fill, B2 First: exam practice. Write two to five words. Use the word in capitals and don’t change it.
+- [Use of English Part 4: key words (5)](https://lessonfollowup.com/practice/e/b2x-u4-transform-5.html): Gap fill, B2 First: exam practice. Write two to five words. Use the word in capitals and don’t change it.
 - [What comes after it?](https://lessonfollowup.com/practice/e/beused-form-gap.html): Gap fill, Be used to, get used to. Write the verb in the right form.
 - [Build sentences: used to it](https://lessonfollowup.com/practice/e/beused-order.html): Word order, Be used to, get used to. Put the words in order.
 - [What is the truth?](https://lessonfollowup.com/practice/e/mixedcond-true-quiz.html): Multiple choice, Mixed conditionals. Read the sentence with if and choose what is true.
