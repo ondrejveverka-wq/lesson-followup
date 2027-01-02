@@ -167,25 +167,3 @@ w engine | the part that makes a car move | There mustn’t be an engine in it. 
 w town hall | the building where the mayor works | It starts in front of the town hall. | radnice
 ask: Is there an unusual event in your town?
 
-# mat-l4-daily | B1 | Maturita: exam practice | Maturita Part 4: four moments in a day | Maturita, část 4: čtyři chvíle jednoho dne | Choose A, B, C or D.
-before: You will hear four short recordings. Choose one answer for each.
-Man/m1: One. Good morning, this is a message for Mrs Lane. I’m calling from Oakley Garage. We’ve repaired the lights on your car, and you can pick it up after three. The good news is that it was cheaper than we thought. But our computer isn’t working today, so we can’t take cards. Please bring cash.
-Woman/f1: Two. How was the concert?
-Man/m1: The band was fantastic, and we had seats in the second row.
-Woman/f1: So why are you making that face?
-Man/m1: There was a very tall man in the first row. I listened to a great concert and saw the back of somebody’s head.
-Woman/f1: Three. I’m thinking of giving up my French course.
-Man/m1: Is it too difficult?
-Woman/f1: No, I’m one of the best there. And the teacher’s lovely.
-Man/m1: Is it the money?
-Woman/f1: My company pays for it. It’s just that I’m never going to use it. We’re moving to Spain in the summer.
-Man/m1: Then why don’t you ask them to pay for Spanish?
-Teacher/f1: Four. Before you go home, one more thing about the trip on Friday. We’ll meet at the school at seven, not at the station. You don’t need any food, because lunch is paid for. It’s going to be sunny, so you can leave your umbrellas at home too. But last year half of you came in sandals, and we’ll be walking in the forest for three hours. So, please, good shoes. I don’t want to carry anybody again.
-? 1. What does the man want Mrs Lane to do? | pay in cash | come before three | pay more than they agreed | bring her computer | Co muž chce po paní Laneové? | “We can’t take cards. Please bring cash”. | Nemůžou brát karty, má přinést hotovost.
-? 2. What was the problem at the concert? | The man couldn’t see well. | The music was bad. | The seats were too far from the band. | The man came late. | Jaký byl na koncertě problém? | He “saw the back of somebody’s head”. | Celý koncert viděl jen cizí hlavu.
-? 3. Why does the woman want to stop learning French? | She won’t need it. | It is too hard for her. | It costs too much. | She doesn’t like the teacher. | Proč chce žena přestat s francouzštinou? | “I’m never going to use it”: she is moving to Spain. | Nikdy ji nepoužije, stěhuje se do Španělska.
-? 4. What should the students bring on Friday? | good shoes | lunch | an umbrella | money for the train | Co si mají studenti v pátek vzít? | “So, please, good shoes”. Lunch is paid for and it will be sunny. | Dobré boty. Oběd je zaplacený a bude slunečno.
-w pick up | go somewhere and get something | You can pick it up after three. | vyzvednout
-w give up | stop doing something | I’m thinking of giving up my French course. | přestat s, vzdát
-w cash | money in coins and notes | Please bring cash. | hotovost
-ask: Have you ever had a bad seat at a concert?

@@ -48213,6 +48213,1634 @@ const ADD = {
   ],
   "ask": "Say one sentence the British way and the American way."
  },
+ "mat-l1-everyday": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 1: which picture?",
+  "description": "Choose the right picture.",
+  "audio": "audio/mat-l1-everyday.mp3",
+  "before": "You will hear four short recordings. Choose one picture for each.",
+  "speakers": [
+   "Woman",
+   "Man",
+   "Coach",
+   "Girl",
+   "Grandpa"
+  ],
+  "lines": [
+   [
+    "Woman",
+    "One. Are you ready? The film starts in half an hour."
+   ],
+   [
+    "Man",
+    "Almost. I’ve got my phone and the tickets, but I can’t find my glasses anywhere."
+   ],
+   [
+    "Woman",
+    "They’re on your head, darling."
+   ],
+   [
+    "Man",
+    "Oh. And what about the keys? I had them in my hand a minute ago."
+   ],
+   [
+    "Woman",
+    "I’ve got mine, we don’t need two sets. Come on, you can look for yours when we get back."
+   ],
+   [
+    "Man",
+    "Two. What can I get you?"
+   ],
+   [
+    "Woman",
+    "What’s the soup today?"
+   ],
+   [
+    "Man",
+    "Tomato. But I’m afraid we’ve just sold the last bowl. The pizza’s very good."
+   ],
+   [
+    "Woman",
+    "I had pizza yesterday. Is there any fish in the salad?"
+   ],
+   [
+    "Man",
+    "Yes, tuna."
+   ],
+   [
+    "Woman",
+    "I don’t eat fish. Then I’ll have a burger, please, but without onion."
+   ],
+   [
+    "Coach",
+    "Three. Hello, everybody, this is Coach Evans. I’m sorry to say that we can’t play football this afternoon. It stopped raining an hour ago, but the grass is still under water. The sports hall is full, because the basketball team is training for Saturday, so that isn’t possible either."
+   ],
+   [
+    "Coach",
+    "But I don’t want you to sit at home. Bring your swimming things and meet me at the pool at four. And no, Martin, we can’t play tennis instead. I know you’re going to ask."
+   ],
+   [
+    "Girl",
+    "Four. Grandpa, is that you in the photo? You look so young! Did you work on a farm?"
+   ],
+   [
+    "Grandpa",
+    "Only in the summer, when I was at school. I wanted to be a pilot, but my eyes weren’t good enough."
+   ],
+   [
+    "Girl",
+    "So you became a doctor."
+   ],
+   [
+    "Grandpa",
+    "No, that was your grandmother. I drove a train for forty years, and I loved every day of it. Well, almost every day."
+   ],
+   [
+    "Girl",
+    "And you still can’t park a car."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. What can’t the man find?",
+    "options": [
+     "pic:1f511 a key",
+     "pic:1f453 glasses",
+     "pic:1f4f1 a phone",
+     "pic:1f39f tickets"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What is the woman going to eat?",
+    "options": [
+     "pic:1f354 a burger",
+     "pic:1f355 pizza",
+     "pic:1f372 soup",
+     "pic:1f957 a salad"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What are the students going to do this afternoon?",
+    "options": [
+     "pic:1f3ca swimming",
+     "pic:26bd football",
+     "pic:1f3c0 basketball",
+     "pic:1f3be tennis"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What was Grandpa’s job?",
+    "options": [
+     "pic:1f686 a train",
+     "pic:1f69c a tractor",
+     "pic:2708 a plane",
+     "pic:1f9d1-200d-2695-fe0f a doctor"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "set",
+    "a group of things that belong together",
+    "We don’t need two sets of keys.",
+    "sada"
+   ],
+   [
+    "bowl",
+    "a deep round dish for soup",
+    "We’ve just sold the last bowl.",
+    "miska"
+   ],
+   [
+    "become",
+    "start to be",
+    "So you became a doctor.",
+    "stát se (kým)"
+   ]
+  ],
+  "ask": "What do you lose most often?"
+ },
+ "mat-l1-plans": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 1: plans and problems",
+  "description": "Choose the right picture.",
+  "audio": "audio/mat-l1-plans.mp3",
+  "before": "You will hear four short recordings. Choose one picture for each.",
+  "speakers": [
+   "Man",
+   "Woman",
+   "Rosie"
+  ],
+  "lines": [
+   [
+    "Man",
+    "One. So, Saturday. Are we still going to the lake with the tent?"
+   ],
+   [
+    "Woman",
+    "I’ve just looked at the forecast. They promised sunshine all week, but now they say there’s going to be a storm on Saturday night."
+   ],
+   [
+    "Man",
+    "A bit of rain won’t kill us."
+   ],
+   [
+    "Woman",
+    "The thunder nearly did last time. I didn’t sleep at all. Let’s go in winter, when there’s only snow."
+   ],
+   [
+    "Woman",
+    "Two. Good morning, can I help you?"
+   ],
+   [
+    "Man",
+    "Yes, I bought this jumper here on Monday, and there’s a hole in the sleeve."
+   ],
+   [
+    "Woman",
+    "I’m so sorry. Would you like another one?"
+   ],
+   [
+    "Man",
+    "You haven’t got my size any more. I was thinking of that blue shirt instead, but it’s too expensive. How much are the scarves?"
+   ],
+   [
+    "Woman",
+    "The same price as your jumper."
+   ],
+   [
+    "Man",
+    "Great, then I’ll take the red one. And I’ll look at the hats next time."
+   ],
+   [
+    "Man",
+    "Three. Excuse me, is this where I can get a new bank card?"
+   ],
+   [
+    "Woman",
+    "I’m afraid the bank moved last month. This is a hotel now."
+   ],
+   [
+    "Man",
+    "Oh no. Is it far?"
+   ],
+   [
+    "Woman",
+    "Not at all. Go past the school and turn left at the hospital. You’ll see it opposite the supermarket."
+   ],
+   [
+    "Man",
+    "Thank you. And have you got a free room, just in case I don’t find it?"
+   ],
+   [
+    "Rosie",
+    "Four. Hi Mum, it’s Rosie. Don’t worry, I’m fine. You were right about the ice, though. We were walking home from the swimming pool, and Lily wanted to take a photo of me."
+   ],
+   [
+    "Rosie",
+    "I stepped back, fell down and hurt my arm. I hit my head a bit too, but my hat saved me. The doctor says nothing’s broken, and I can go to school tomorrow. I can’t write with this hand, though, so I think I should stay at home. What do you think?"
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. What will the weather be like on Saturday night?",
+    "options": [
+     "pic:26c8 a storm",
+     "pic:2600 sunshine",
+     "pic:2744 snow",
+     "pic:1f32b fog"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What does the man take home from the shop?",
+    "options": [
+     "pic:1f9e3 a scarf",
+     "pic:1f455 a shirt",
+     "pic:1f9e2 a hat",
+     "pic:1f9e5 a jacket"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. Where are the man and the woman talking?",
+    "options": [
+     "pic:1f3e8 a hotel",
+     "pic:1f3e6 a bank",
+     "pic:1f3eb a school",
+     "pic:1f3e5 a hospital"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What has Rosie hurt?",
+    "options": [
+     "pic:1f4aa an arm",
+     "pic:1f9b5 a leg",
+     "pic:1f441 an eye",
+     "pic:1f9b7 a tooth"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "forecast",
+    "what people say the weather will be like",
+    "I’ve just looked at the forecast.",
+    "předpověď"
+   ],
+   [
+    "sleeve",
+    "the part of a shirt that covers your arm",
+    "There’s a hole in the sleeve.",
+    "rukáv"
+   ],
+   [
+    "opposite",
+    "on the other side of the street",
+    "It’s opposite the supermarket.",
+    "naproti"
+   ]
+  ],
+  "ask": "Do you check the weather forecast before you go out?"
+ },
+ "mat-l2-bakery": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 2: the night baker",
+  "description": "Are the sentences true or false?",
+  "audio": "audio/mat-l2-bakery.mp3",
+  "before": "You will hear a radio interview with Ellen, who has a bakery. Decide if each sentence is true or false.",
+  "speakers": [
+   "Host",
+   "Ellen"
+  ],
+  "lines": [
+   [
+    "Host",
+    "With me today is Ellen Marsh. Her bakery in Whitby was named the best in the county last month. Ellen, congratulations. Were you surprised?"
+   ],
+   [
+    "Ellen",
+    "Very. I didn’t even know that we were in the competition. One of our customers had sent them a letter about us."
+   ],
+   [
+    "Host",
+    "Did you always want to be a baker?"
+   ],
+   [
+    "Ellen",
+    "Not at all. I studied law, because my father is a lawyer. I finished the course, and then I worked in an office for exactly six weeks. I spent most of that time thinking about lunch."
+   ],
+   [
+    "Host",
+    "So what did you do?"
+   ],
+   [
+    "Ellen",
+    "My aunt had a small bakery, and she needed somebody for the summer. I planned to stay for two months. That was eleven years ago."
+   ],
+   [
+    "Host",
+    "What did your father say?"
+   ],
+   [
+    "Ellen",
+    "I was afraid to tell him. But he just asked if he could have free bread. He comes every Saturday, and he always takes more than he can eat."
+   ],
+   [
+    "Host",
+    "When does your day start?"
+   ],
+   [
+    "Ellen",
+    "At two in the morning. People feel sorry for me, but I like it. The streets are empty and nobody calls me. What I don’t like is that I can’t go out with my friends in the evening. I’m in bed by seven."
+   ],
+   [
+    "Host",
+    "Seven! And do you do everything by yourself?"
+   ],
+   [
+    "Ellen",
+    "I did at first. Now there are four of us. My brother joined us last year. He can’t bake at all, he burns toast, but he’s wonderful with customers."
+   ],
+   [
+    "Host",
+    "What do people buy most?"
+   ],
+   [
+    "Ellen",
+    "Everybody talks about our chocolate cake, and newspapers write about it. But what we really sell most is ordinary brown bread. We make three hundred loaves a day, and by noon they’re all gone."
+   ],
+   [
+    "Host",
+    "And what if something is left in the evening?"
+   ],
+   [
+    "Ellen",
+    "We don’t throw anything away. A man from a home for old people picks it up at closing time."
+   ],
+   [
+    "Host",
+    "So what’s next? A second shop?"
+   ],
+   [
+    "Ellen",
+    "People keep asking me that. I’d rather have one good shop than two average ones. But we’re going to start baking courses in the spring. The first one is already full."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Ellen entered the competition herself.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. Ellen left university before the end of her studies.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. At first Ellen wanted to work at the bakery only for a short time.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. Ellen’s father was angry when she became a baker.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. Ellen is unhappy about getting up at night.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. Ellen’s brother helps her with the baking.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "7. The bakery sells more bread than chocolate cake.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "8. Ellen is going to open another shop in the spring.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "loaf (loaves)",
+    "one whole piece of bread",
+    "We make three hundred loaves a day.",
+    "bochník"
+   ],
+   [
+    "average",
+    "not special, not very good",
+    "I’d rather have one good shop than two average ones.",
+    "průměrný"
+   ],
+   [
+    "join",
+    "start to work with somebody or become a member",
+    "My brother joined us last year.",
+    "přidat se"
+   ]
+  ],
+  "ask": "Would you like a job that starts at two in the morning?"
+ },
+ "mat-l3-lighthouse": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 3: a night in a lighthouse",
+  "description": "Answer with three words at most.",
+  "audio": "audio/mat-l3-lighthouse.mp3",
+  "before": "You will hear a guide talking about a lighthouse where you can sleep. Write three words at most. You can write numbers as figures (7, not seven).",
+  "speakers": [
+   "Guide"
+  ],
+  "lines": [
+   [
+    "Guide",
+    "Good morning, everybody, and welcome to Gull Point. My name’s Alice, and I’ll show you around before you go to your rooms."
+   ],
+   [
+    "Guide",
+    "The lighthouse was built in eighteen fifty-two. In nineteen seventy-four it got an automatic light, and the last keeper moved out. After that it was empty for many years."
+   ],
+   [
+    "Guide",
+    "There are a hundred and sixty-five steps to the top, so please wear good shoes. The lift you can see over there is only for food and luggage."
+   ],
+   [
+    "Guide",
+    "Your rooms are in the old keeper’s house. Each of them has the name of a bird. They used to have the names of ships, but all of those ships had sunk, and some guests didn’t like that."
+   ],
+   [
+    "Guide",
+    "Breakfast is from eight to ten in the kitchen. If you want to see the sunrise from the top, which I really recommend, ask me for a flask of tea tonight. The sun comes up at about half past five."
+   ],
+   [
+    "Guide",
+    "You can’t swim here, because the water is too dangerous, and fishing is allowed only from the small beach. But we can lend you a bike, and that costs nothing."
+   ],
+   [
+    "Guide",
+    "There’s one thing you should know. When it’s foggy, the horn goes off every thirty seconds. Some people can’t sleep then, so you’ll find earplugs next to your bed."
+   ],
+   [
+    "Guide",
+    "And if you need anything during the night, please don’t shout, because I won’t hear you. Send a message to my colleague Owen. His address is his surname, Maddox, at gull point dot com. That’s M, A, double D, O, X."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. When was the lighthouse built?",
+    "type": "text",
+    "answer": [
+     "1852",
+     "in 1852",
+     "eighteen fifty-two",
+     "eighteen fifty two"
+    ]
+   },
+   {
+    "q": "2. How many steps are there to the top?",
+    "type": "text",
+    "answer": [
+     "165",
+     "a hundred and sixty-five",
+     "one hundred and sixty-five",
+     "a hundred and sixty five",
+     "one hundred and sixty five",
+     "165 steps"
+    ]
+   },
+   {
+    "q": "3. What is the lift for?",
+    "type": "text",
+    "answer": [
+     "food and luggage",
+     "luggage and food",
+     "for food and luggage",
+     "for luggage and food"
+    ]
+   },
+   {
+    "q": "4. What are the rooms called after now?",
+    "type": "text",
+    "answer": [
+     "birds",
+     "bird",
+     "a bird",
+     "names of birds",
+     "after birds"
+    ]
+   },
+   {
+    "q": "5. Where do guests have breakfast?",
+    "type": "text",
+    "answer": [
+     "in the kitchen",
+     "the kitchen",
+     "kitchen",
+     "in kitchen"
+    ]
+   },
+   {
+    "q": "6. What can guests borrow for free?",
+    "type": "text",
+    "answer": [
+     "a bike",
+     "bike",
+     "bikes",
+     "a bicycle",
+     "bicycle",
+     "bicycles"
+    ]
+   },
+   {
+    "q": "7. How often does the horn go off when it is foggy?",
+    "type": "text",
+    "answer": [
+     "every 30 seconds",
+     "every thirty seconds",
+     "30 seconds",
+     "thirty seconds"
+    ]
+   },
+   {
+    "q": "8. What is the e-mail address? ___@gullpoint.com",
+    "type": "text",
+    "answer": [
+     "maddox",
+     "maddox@gullpoint.com"
+    ]
+   }
+  ],
+  "words": [
+   [
+    "lighthouse",
+    "a tall building with a light that helps ships",
+    "The lighthouse was built in 1852.",
+    "maják"
+   ],
+   [
+    "sink (sank, sunk)",
+    "go down under the water",
+    "All of those ships had sunk.",
+    "potopit se"
+   ],
+   [
+    "lend",
+    "give something to somebody for some time",
+    "We can lend you a bike.",
+    "půjčit (někomu)"
+   ]
+  ],
+  "ask": "Would you like to sleep in a lighthouse?"
+ },
+ "mat-l1-weekend": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 1: at the weekend",
+  "description": "Choose the right picture.",
+  "audio": "audio/mat-l1-weekend.mp3",
+  "before": "You will hear four short recordings. Choose one picture for each.",
+  "speakers": [
+   "Man",
+   "Woman",
+   "Girl",
+   "Dad"
+  ],
+  "lines": [
+   [
+    "Man",
+    "One. What did you eat on the plane?"
+   ],
+   [
+    "Woman",
+    "They had chicken, but it was gone before they got to my row. Then they offered me a cheese sandwich."
+   ],
+   [
+    "Man",
+    "That’s not too bad."
+   ],
+   [
+    "Woman",
+    "It was still frozen! In the end the man next to me gave me his banana. I’ve never enjoyed one so much."
+   ],
+   [
+    "Woman",
+    "Two. Where’s the dog?"
+   ],
+   [
+    "Man",
+    "I thought he was under the table, as usual."
+   ],
+   [
+    "Woman",
+    "No. And he isn’t on the sofa either. Did you leave the front door open?"
+   ],
+   [
+    "Man",
+    "No, look, it’s closed. Wait, what’s that noise? He’s in the bath! How did he get in there?"
+   ],
+   [
+    "Woman",
+    "The water’s warm. He isn’t stupid."
+   ],
+   [
+    "Man",
+    "Three. Hi, this is Mark. I’ve just arrived at the camp. It’s great, but I forgot something, and I need your help. The tent’s here, and I’ve even remembered the torch this time."
+   ],
+   [
+    "Man",
+    "But it’s really cold at night, and I left my jumper at home. Well, not at home, on the roof of your car. Is it still there? If not, could you lend me yours? I can buy socks here in the village."
+   ],
+   [
+    "Girl",
+    "Four. Dad, can we get a parrot?"
+   ],
+   [
+    "Dad",
+    "No. Parrots live for sixty years. Who’s going to look after it when you’re at university?"
+   ],
+   [
+    "Girl",
+    "A horse, then."
+   ],
+   [
+    "Dad",
+    "We live on the fourth floor."
+   ],
+   [
+    "Girl",
+    "Emma’s got a snake, and it only eats once a week."
+   ],
+   [
+    "Dad",
+    "Your mother would move out. But I saw a small tortoise in the pet shop, and it’s quiet, cheap and slow. Just like me."
+   ],
+   [
+    "Girl",
+    "Can we go and get it now?"
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. What did the woman eat on the plane?",
+    "options": [
+     "pic:1f34c a banana",
+     "pic:1f357 chicken",
+     "pic:1f96a a sandwich",
+     "pic:1f34e an apple"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. Where is the dog?",
+    "options": [
+     "pic:1f6c1 a bath",
+     "pic:1f6cb a sofa",
+     "pic:1f6aa a door",
+     "pic:1f6cf a bed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What did Mark forget?",
+    "options": [
+     "pic:1f9e5 something warm to wear",
+     "pic:26fa a tent",
+     "pic:1f526 a torch",
+     "pic:1f9e6 socks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. Which animal is the father going to buy?",
+    "options": [
+     "pic:1f422 a tortoise",
+     "pic:1f40d a snake",
+     "pic:1f40e a horse",
+     "pic:1f426 a bird"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "row",
+    "a line of seats",
+    "It was gone before they got to my row.",
+    "řada"
+   ],
+   [
+    "torch",
+    "a small electric light that you carry",
+    "I’ve even remembered the torch.",
+    "baterka"
+   ],
+   [
+    "tortoise",
+    "a slow animal with a hard shell",
+    "I saw a small tortoise.",
+    "želva (suchozemská)"
+   ]
+  ],
+  "ask": "What do you always take with you when you travel?"
+ },
+ "mat-l1-town": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 1: in the town",
+  "description": "Choose the right picture.",
+  "audio": "audio/mat-l1-town.mp3",
+  "before": "You will hear four short recordings. Choose one picture for each.",
+  "speakers": [
+   "Man",
+   "Woman",
+   "Girl"
+  ],
+  "lines": [
+   [
+    "Man",
+    "One. Have you seen my wallet? I had it when I paid for the coffee."
+   ],
+   [
+    "Woman",
+    "Did you leave it in the café?"
+   ],
+   [
+    "Man",
+    "I called them. They’ve found two umbrellas and a pair of glasses, but no wallet."
+   ],
+   [
+    "Woman",
+    "And you’ve looked in the car?"
+   ],
+   [
+    "Man",
+    "Twice. Oh, hang on. I gave my coat to you, because you were cold."
+   ],
+   [
+    "Woman",
+    "So you did. There’s something in the pocket. Here you are!"
+   ],
+   [
+    "Woman",
+    "Two. This is the news for Saturday. The open-air concert in the park has been cancelled because of the strong wind. The football match will go on as planned, but it’s sold out."
+   ],
+   [
+    "Woman",
+    "If you’d still like to go somewhere, the circus is in town for the last time this year, and there are plenty of tickets. The cinema in Bridge Street stays closed until Monday."
+   ],
+   [
+    "Man",
+    "Three. What would you like to be, Nina?"
+   ],
+   [
+    "Girl",
+    "Everybody in my family is a doctor. Mum, Dad, even my brother’s going to be one."
+   ],
+   [
+    "Man",
+    "So you’ll be a doctor too."
+   ],
+   [
+    "Girl",
+    "No way, I can’t look at blood. I used to want to be a singer, but have you heard me sing? I’m going to be a cook. I’ve already made dinner for twelve people."
+   ],
+   [
+    "Man",
+    "Were they all all right the next day?"
+   ],
+   [
+    "Woman",
+    "Four. Excuse me, is the post office near here?"
+   ],
+   [
+    "Man",
+    "It’s closed today, I’m afraid. What do you need?"
+   ],
+   [
+    "Woman",
+    "I want to send this box to my daughter."
+   ],
+   [
+    "Man",
+    "You can do that in the supermarket now. Do you see the church? It’s just behind it."
+   ],
+   [
+    "Woman",
+    "Thank you. I hope they’ve got bigger boxes too. She’s asked me for her guitar."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Where did they find the wallet?",
+    "options": [
+     "pic:1f9e5 in a coat",
+     "pic:1f697 in a car",
+     "pic:2615 in a café",
+     "pic:1f45c in a handbag"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What can people without a ticket do on Saturday?",
+    "options": [
+     "pic:1f3aa go to the circus",
+     "pic:1f3b8 go to a concert",
+     "pic:26bd go to a football match",
+     "pic:1f3ac go to the cinema"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What is Nina going to be?",
+    "options": [
+     "pic:1f9d1-200d-1f373 a cook",
+     "pic:1f9d1-200d-2695-fe0f a doctor",
+     "pic:1f9d1-200d-1f3a4 a singer",
+     "pic:1f9d1-200d-1f3eb a teacher"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. Where can the woman send the box today?",
+    "options": [
+     "pic:1f6d2 in a supermarket",
+     "pic:1f4ee in a post office",
+     "pic:26ea in a church",
+     "pic:1f3e6 in a bank"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "cancel",
+    "decide that something will not happen",
+    "The concert has been cancelled.",
+    "zrušit"
+   ],
+   [
+    "sold out",
+    "with no tickets left",
+    "The match is sold out.",
+    "vyprodaný"
+   ],
+   [
+    "plenty of",
+    "a lot of",
+    "There are plenty of tickets.",
+    "spousta"
+   ]
+  ],
+  "ask": "Where do you usually go on Saturdays?"
+ },
+ "mat-l2-driver": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 2: the oldest driver",
+  "description": "Are the sentences true or false?",
+  "audio": "audio/mat-l2-driver.mp3",
+  "before": "You will hear a journalist talking to Rose Turner. Decide if each sentence is true or false.",
+  "speakers": [
+   "Journalist",
+   "Rose"
+  ],
+  "lines": [
+   [
+    "Journalist",
+    "Rose, you’re eighty-six, and you passed your driving test last week. Why now?"
+   ],
+   [
+    "Rose",
+    "Because of my husband. He always drove, and he said that one driver in the family was enough. Then his eyes got worse, and the doctor told him to stop."
+   ],
+   [
+    "Journalist",
+    "You could take the bus."
+   ],
+   [
+    "Rose",
+    "There’s one bus a day in our village, and it goes at half past six in the morning. At my age I want to sleep until eight."
+   ],
+   [
+    "Journalist",
+    "Who taught you?"
+   ],
+   [
+    "Rose",
+    "My granddaughter wanted to, but after one lesson we didn’t speak to each other for a week. So I found a teacher. He was twenty-three, and very patient."
+   ],
+   [
+    "Journalist",
+    "How many lessons did you need?"
+   ],
+   [
+    "Rose",
+    "Sixty-two. Most people need about forty-five. I paid for them with the money that I’d saved for a cruise."
+   ],
+   [
+    "Journalist",
+    "Was the test difficult?"
+   ],
+   [
+    "Rose",
+    "The theory was easy, because I had time to study. I got all the questions right. In the car I was so nervous that I couldn’t find the seat belt. But then I thought, what can happen? I’ve had five children, I’m not afraid of a car park."
+   ],
+   [
+    "Journalist",
+    "What does your husband say?"
+   ],
+   [
+    "Rose",
+    "He’s the worst passenger in the world. He closes his eyes at every corner. But he’s proud of me. He’s told everybody in the village, and the baker too, twice."
+   ],
+   [
+    "Journalist",
+    "Where was your first trip?"
+   ],
+   [
+    "Rose",
+    "To the sea. It’s only thirty kilometres, but we hadn’t been there for six years. We ate fish and chips in the car, because it was raining, and it was the best day of the year."
+   ],
+   [
+    "Journalist",
+    "And what’s next?"
+   ],
+   [
+    "Rose",
+    "My sister lives in Scotland. My children think it’s too far for me, and they’ve bought us train tickets. I’m going to give them back."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Rose’s husband can’t drive any more.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. There is no bus from Rose’s village.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. Rose’s granddaughter gave her most of the lessons.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. Rose needed more lessons than most people.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. Rose made some mistakes in the theory test.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. Rose’s husband is relaxed when she drives.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "7. They had bad weather on their first trip.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "8. Rose wants to visit her sister by train.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "patient",
+    "able to wait and stay calm",
+    "He was very patient.",
+    "trpělivý"
+   ],
+   [
+    "seat belt",
+    "the belt that protects you in a car",
+    "I couldn’t find the seat belt.",
+    "bezpečnostní pás"
+   ],
+   [
+    "cruise",
+    "a holiday on a big ship",
+    "I’d saved money for a cruise.",
+    "okružní plavba"
+   ]
+  ],
+  "ask": "What would you like to learn when you are old?"
+ },
+ "mat-l2-flatmates": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 2: looking for a flatmate",
+  "description": "Are the sentences true or false?",
+  "audio": "audio/mat-l2-flatmates.mp3",
+  "before": "You will hear a phone call between Daniel and Hannah. Decide if each sentence is true or false.",
+  "speakers": [
+   "Hannah",
+   "Daniel"
+  ],
+  "lines": [
+   [
+    "Hannah",
+    "Hello?"
+   ],
+   [
+    "Daniel",
+    "Hi, my name’s Daniel. I’m calling about the room. Is it still free?"
+   ],
+   [
+    "Hannah",
+    "It is. Well, two people have come to see it, but one of them plays the trumpet and the other one never called back."
+   ],
+   [
+    "Daniel",
+    "I don’t play anything. How many people live there?"
+   ],
+   [
+    "Hannah",
+    "Two at the moment, Chris and me. Our third flatmate is moving out on the twentieth, because she’s found a job in Vienna. So you could move in on the first of March."
+   ],
+   [
+    "Daniel",
+    "I’d need it a bit earlier, actually. I have to leave my flat on the twenty-fifth of February."
+   ],
+   [
+    "Hannah",
+    "That’s no problem. You’d just pay for the extra days."
+   ],
+   [
+    "Daniel",
+    "And how much is the rent?"
+   ],
+   [
+    "Hannah",
+    "Three hundred and eighty euros, and that includes water and the internet. Electricity is extra, about thirty euros a month."
+   ],
+   [
+    "Daniel",
+    "The photos look nice. Is the room really so big?"
+   ],
+   [
+    "Hannah",
+    "To be honest, the photos make it look bigger. But there’s a balcony. Nobody sees it in the photos, because Chris’s bike was in the way."
+   ],
+   [
+    "Daniel",
+    "Great, I love sitting outside. Is there any furniture?"
+   ],
+   [
+    "Hannah",
+    "A bed and a desk. Our flatmate’s taking her wardrobe with her."
+   ],
+   [
+    "Daniel",
+    "I’ve got one. What about cooking? Do you eat together?"
+   ],
+   [
+    "Hannah",
+    "On Sundays. We take turns, and whoever doesn’t cook does the dishes. During the week everybody looks after themselves."
+   ],
+   [
+    "Daniel",
+    "I should tell you that I work nights in a hospital. I sleep until two in the afternoon."
+   ],
+   [
+    "Hannah",
+    "Oh, that’s perfect! Chris works nights too, and I’m at the university all day. You’ll never have to wait for the bathroom."
+   ],
+   [
+    "Daniel",
+    "Can I come and see it tomorrow?"
+   ],
+   [
+    "Hannah",
+    "I’m away tomorrow, but Chris will be here after three. I’ll tell him to make some coffee. Just don’t mention football, or you’ll be there until midnight."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Daniel is the first person who is interested in the room.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. One of the flatmates is leaving because of work.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. Daniel can’t move in before March.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. Daniel would pay extra for electricity.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. The room is as big as it looks in the photos.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "6. Daniel has to buy a wardrobe.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "7. The flatmates cook together every day.",
+    "options": [
+     "False",
+     "True"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "8. Chris is going to show Daniel the flat.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [
+   [
+    "flatmate",
+    "a person who shares a flat with you",
+    "Our third flatmate is moving out.",
+    "spolubydlící"
+   ],
+   [
+    "take turns",
+    "do something one after the other",
+    "We take turns.",
+    "střídat se"
+   ],
+   [
+    "wardrobe",
+    "a piece of furniture for clothes",
+    "She’s taking her wardrobe with her.",
+    "šatní skříň"
+   ]
+  ],
+  "ask": "Would you rather live alone or with flatmates?"
+ },
+ "mat-l3-chocolate": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 3: the chocolate factory tour",
+  "description": "Answer with three words at most.",
+  "audio": "audio/mat-l3-chocolate.mp3",
+  "before": "You will hear a guide at a chocolate factory. Write three words at most. You can write numbers as figures (7, not seven).",
+  "speakers": [
+   "Guide"
+  ],
+  "lines": [
+   [
+    "Guide",
+    "Hello, everyone, and welcome to Hartley’s. I’m Ben, and I’ve worked here for nine years. Before that I was a dentist, and no, that isn’t a joke."
+   ],
+   [
+    "Guide",
+    "The factory was opened by two brothers in nineteen twenty-six. At first they didn’t make chocolate at all. They made soap. When the price of oil went up, they looked for something else to sell."
+   ],
+   [
+    "Guide",
+    "Today two hundred and forty people work here. In the weeks before Christmas there are more than three hundred, and many of them are students."
+   ],
+   [
+    "Guide",
+    "Our chocolate comes in thirty different kinds. The most popular one is milk chocolate with nuts. My favourite is the one with sea salt, and the strangest one, with cheese, was sold only for a month."
+   ],
+   [
+    "Guide",
+    "A few rules before we start. Please leave your coats and bags here, and take off your rings and watches. You’ll get a white hat, and you have to wear it all the time. You can take photos everywhere except in the room where we test new recipes."
+   ],
+   [
+    "Guide",
+    "The tour takes an hour and a half. You can taste as much as you like, but you can’t take anything out in your pockets. We do check."
+   ],
+   [
+    "Guide",
+    "At the end we’ll stop at the shop. If you show your ticket, you’ll get a discount of twenty per cent."
+   ],
+   [
+    "Guide",
+    "And if you want to organise a school trip, please write to my colleague Sarah. Her address is her surname, Bridges, at hartleys dot com. That’s B, R, I, D, G, E, S."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. What was the guide’s job before?",
+    "type": "text",
+    "answer": [
+     "dentist",
+     "a dentist",
+     "he was a dentist"
+    ]
+   },
+   {
+    "q": "2. What did the brothers make at first?",
+    "type": "text",
+    "answer": [
+     "soap",
+     "soaps"
+    ]
+   },
+   {
+    "q": "3. How many people work there during the year?",
+    "type": "text",
+    "answer": [
+     "240",
+     "two hundred and forty",
+     "two hundred forty",
+     "240 people"
+    ]
+   },
+   {
+    "q": "4. What is in the most popular chocolate?",
+    "type": "text",
+    "answer": [
+     "nuts",
+     "milk and nuts",
+     "milk, nuts",
+     "with nuts",
+     "milk with nuts",
+     "nut"
+    ]
+   },
+   {
+    "q": "5. What do visitors have to wear?",
+    "type": "text",
+    "answer": [
+     "a white hat",
+     "white hat",
+     "a hat",
+     "hat",
+     "a white hats",
+     "white hats",
+     "hats"
+    ]
+   },
+   {
+    "q": "6. How long is the tour?",
+    "type": "text",
+    "answer": [
+     "90 minutes",
+     "1.5 hours",
+     "one and a half hours",
+     "an hour and a half",
+     "1.5 hour",
+     "1,5 hours",
+     "1 hour 30 minutes",
+     "ninety minutes",
+     "1 and a half hours",
+     "hour and a half"
+    ]
+   },
+   {
+    "q": "7. What do you need to show to get a discount?",
+    "type": "text",
+    "answer": [
+     "ticket",
+     "a ticket",
+     "your ticket",
+     "the ticket",
+     "my ticket"
+    ]
+   },
+   {
+    "q": "8. What is the e-mail address? ___@hartleys.com",
+    "type": "text",
+    "answer": [
+     "bridges",
+     "bridges@hartleys.com"
+    ]
+   }
+  ],
+  "words": [
+   [
+    "factory",
+    "a building where things are made",
+    "The factory was opened in 1926.",
+    "továrna"
+   ],
+   [
+    "soap",
+    "you wash your hands with it",
+    "They made soap.",
+    "mýdlo"
+   ],
+   [
+    "taste",
+    "eat a little to find out what it is like",
+    "You can taste as much as you like.",
+    "ochutnat"
+   ]
+  ],
+  "ask": "Which factory would you like to visit?"
+ },
+ "mat-l3-race": {
+  "type": "listen",
+  "level": "B1",
+  "pack": "Maturita: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "maturita: exam practice"
+  ],
+  "title": "Maturita Part 3: a race for everybody",
+  "description": "Answer with three words at most.",
+  "audio": "audio/mat-l3-race.mp3",
+  "before": "You will hear a radio programme about an unusual race. Write three words at most. You can write numbers as figures (7, not seven).",
+  "speakers": [
+   "Reporter"
+  ],
+  "lines": [
+   [
+    "Reporter",
+    "And now some local news. On the last Sunday in June, the streets of Milbrook will be full of beds. Yes, beds. It’s time for the thirty-first Milbrook Bed Race."
+   ],
+   [
+    "Reporter",
+    "It all started when the local hospital needed money for a new ambulance. Two nurses pushed a bed through the town and asked people for coins. That evening they had four hundred pounds."
+   ],
+   [
+    "Reporter",
+    "The rules are simple. Every team has five members. Four of them push and one lies in the bed, and that one has to wear pyjamas. The bed must have four wheels, and there mustn’t be an engine in it. Somebody tried that in two thousand and nine."
+   ],
+   [
+    "Reporter",
+    "The race is only two kilometres long, but there’s a hill in the middle. At the top of it each team has to stop and drink a glass of milk. Last year’s winners needed eleven minutes."
+   ],
+   [
+    "Reporter",
+    "This year sixty-four teams have already signed up. The oldest person in the race is a teacher, Mr Bell, who is seventy-eight. He won’t be pushing. He says he’s going to read a newspaper."
+   ],
+   [
+    "Reporter",
+    "The race starts at two o’clock in front of the town hall. If you want to watch, come by train, because the car parks will be closed."
+   ],
+   [
+    "Reporter",
+    "The money will go to the children’s library this year. Last year it was the swimming pool."
+   ],
+   [
+    "Reporter",
+    "There are still a few places left. If you’ve got a bed and four strong friends, write to the organiser, Mrs Jacobs. Her address is her surname, which is J, A, C, O, B, S, at milbrook dot com."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. In which month is the race?",
+    "type": "text",
+    "answer": [
+     "June",
+     "in June",
+     "june"
+    ]
+   },
+   {
+    "q": "2. What did the hospital need money for?",
+    "type": "text",
+    "answer": [
+     "an ambulance",
+     "ambulance",
+     "a new ambulance",
+     "new ambulance",
+     "for an ambulance",
+     "for a new ambulance"
+    ]
+   },
+   {
+    "q": "3. How many people are there in one team?",
+    "type": "text",
+    "answer": [
+     "5",
+     "five",
+     "five people",
+     "5 people"
+    ]
+   },
+   {
+    "q": "4. What must the person in the bed wear?",
+    "type": "text",
+    "answer": [
+     "pyjamas",
+     "pajamas"
+    ]
+   },
+   {
+    "q": "5. What do the teams drink on the way?",
+    "type": "text",
+    "answer": [
+     "milk",
+     "glass of milk"
+    ]
+   },
+   {
+    "q": "6. Where does the race start?",
+    "type": "text",
+    "answer": [
+     "town hall",
+     "the town hall",
+     "at the town hall",
+     "outside the town hall"
+    ]
+   },
+   {
+    "q": "7. Who will get the money this year?",
+    "type": "text",
+    "answer": [
+     "the children’s library",
+     "the children's library",
+     "children’s library",
+     "children's library",
+     "library",
+     "the library",
+     "a library",
+     "childrens library",
+     "the childrens library"
+    ]
+   },
+   {
+    "q": "8. What is the e-mail address? ___@milbrook.com",
+    "type": "text",
+    "answer": [
+     "jacobs",
+     "jacobs@milbrook.com"
+    ]
+   }
+  ],
+  "words": [
+   [
+    "sign up",
+    "put your name on a list to take part",
+    "Sixty-four teams have signed up.",
+    "přihlásit se"
+   ],
+   [
+    "engine",
+    "the part that makes a car move",
+    "There mustn’t be an engine in it.",
+    "motor"
+   ],
+   [
+    "town hall",
+    "the building where the mayor works",
+    "It starts in front of the town hall.",
+    "radnice"
+   ]
+  ],
+  "ask": "Is there an unusual event in your town?"
+ },
  "b1x-l3-club": {
   "type": "listen",
   "level": "B1",
