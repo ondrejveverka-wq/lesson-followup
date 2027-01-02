@@ -4015,6 +4015,118 @@ words-nature-gap|2|The tiger is an endangered animal.|ohrožený (druh) = endang
 words-nature-gap|3|We crossed the border without a passport check.|hranice = border
 words-nature-gap|4|We should protect old trees.|chránit = protect
 words-nature-gap|5|Winters by the sea are usually mild.|mírný (o počasí) = mild
+words-feelings-quiz|0|Her parents are proud of her.|hrdý, pyšný = proud
+words-feelings-quiz|1|I felt embarrassed when I forgot his name.|v rozpacích = embarrassed
+words-feelings-quiz|2|We were disappointed with the concert.|zklamaný = disappointed
+words-feelings-quiz|3|She is confident when she speaks in front of people.|sebejistý = confident
+words-feelings-quiz|4|My little brother is jealous of my new bike.|žárlivý, závistivý = jealous
+words-feelings-quiz|5|Be honest: do you like my haircut?|upřímný, poctivý = honest
+words-feelings-quiz|6|Please calm down and tell me what happened.|uklidnit se = calm down
+words-feelings-quiz|7|I look forward to your visit.|těšit se na = look forward to
+words-feelings-quiz|8|His loud music can really get on my nerves.|lézt mi na nervy = get on my nerves
+words-feelings-quiz|9|Come on, cheer up! It’s only a game.|rozveselit se = cheer up
+words-feelings-gap|0|Her parents are proud of her.|hrdý, pyšný = proud
+words-feelings-gap|1|We were disappointed with the concert.|zklamaný = disappointed
+words-feelings-gap|2|My little brother is jealous of my new bike.|žárlivý, závistivý = jealous
+words-feelings-gap|3|Please calm down and tell me what happened.|uklidnit se = calm down
+words-feelings-gap|4|His loud music can really get on my nerves.|lézt mi na nervy = get on my nerves
+words-feelings-gap|5|Come on, cheer up! It’s only a game.|rozveselit se = cheer up
+words-weather-quiz|0|The forecast says it will rain at the weekend.|předpověď počasí = forecast
+words-weather-quiz|1|The match was stopped because of a thunderstorm.|bouřka = thunderstorm
+words-weather-quiz|2|Take your gloves, it’s freezing outside.|mrazivý, ledový = freezing
+words-weather-quiz|3|Drive slowly, it’s foggy this morning.|mlhavý = foggy
+words-weather-quiz|4|The temperature fell to minus ten last night.|teplota = temperature
+words-weather-quiz|5|It started to pour when we left the house.|lít (o dešti) = pour
+words-weather-quiz|6|Let’s sit in the shade, it’s too hot here.|stín = shade
+words-weather-quiz|7|We had a mild winter with almost no snow.|mírný = mild
+words-weather-quiz|8|The snow will melt by the afternoon.|tát, roztát = melt
+words-weather-quiz|9|Take an umbrella, or you will get wet.|zmoknout = get wet
+words-weather-gap|0|The forecast says it will rain at the weekend.|předpověď počasí = forecast
+words-weather-gap|1|Take your gloves, it’s freezing outside.|mrazivý, ledový = freezing
+words-weather-gap|2|The temperature fell to minus ten last night.|teplota = temperature
+words-weather-gap|3|Let’s sit in the shade, it’s too hot here.|stín = shade
+words-weather-gap|4|The snow will melt by the afternoon.|tát, roztát = melt
+words-weather-gap|5|Take an umbrella, or you will get wet.|zmoknout = get wet
+words-tech-quiz|0|I have to charge my phone before the trip.|nabít = charge
+words-tech-quiz|1|Never tell anybody your password.|heslo = password
+words-tech-quiz|2|You can download the tickets to your phone.|stáhnout = download
+words-tech-quiz|3|The screen of my laptop is broken.|obrazovka = screen
+words-tech-quiz|4|You can use the app on any device.|zařízení = device
+words-tech-quiz|5|Please switch off your phones during the film.|vypnout = switch off
+words-tech-quiz|6|I’ll search for the address online.|hledat, vyhledávat = search for
+words-tech-quiz|7|You should update the app once a month.|aktualizovat = update
+words-tech-quiz|8|Don’t delete the photos from our holiday!|smazat = delete
+words-tech-quiz|9|My battery is dead, can I use your phone?|baterie = battery
+words-tech-gap|0|I have to charge my phone before the trip.|nabít = charge
+words-tech-gap|1|You can download the tickets to your phone.|stáhnout = download
+words-tech-gap|2|You can use the app on any device.|zařízení = device
+words-tech-gap|3|I’ll search for the address online.|hledat, vyhledávat = search for
+words-tech-gap|4|Don’t delete the photos from our holiday!|smazat = delete
+words-tech-gap|5|My battery is dead, can I use your phone?|baterie = battery
+words-town-quiz|0|Turn left at the crossroads.|křižovatka = crossroads
+words-town-quiz|1|The driver stopped to let a pedestrian cross.|chodec = pedestrian
+words-town-quiz|2|Please walk on the pavement, not on the road.|chodník = pavement
+words-town-quiz|3|The town hall is the oldest building in the square.|radnice = town hall
+words-town-quiz|4|The square is crowded with tourists in summer.|přeplněný = crowded
+words-town-quiz|5|It’s easy to get lost in the old streets.|ztratit se, zabloudit = get lost
+words-town-quiz|6|I use public transport because parking is expensive.|veřejná doprava = public transport
+words-town-quiz|7|We were stuck in a traffic jam for an hour.|dopravní zácpa = traffic jam
+words-town-quiz|8|Let’s meet at the main entrance of the zoo.|vchod = entrance
+words-town-quiz|9|Is there a cash machine nearby?|poblízku = nearby
+words-town-gap|0|Turn left at the crossroads.|křižovatka = crossroads
+words-town-gap|1|Please walk on the pavement, not on the road.|chodník = pavement
+words-town-gap|2|The square is crowded with tourists in summer.|přeplněný = crowded
+words-town-gap|3|I use public transport because parking is expensive.|veřejná doprava = public transport
+words-town-gap|4|Let’s meet at the main entrance of the zoo.|vchod = entrance
+words-town-gap|5|Is there a cash machine nearby?|poblízku = nearby
+words-culture-quiz|0|The audience clapped for ten minutes.|publikum, diváci = audience
+words-culture-quiz|1|We saw the exhibition of old cars in the museum.|výstava = exhibition
+words-culture-quiz|2|The evening performance starts at seven.|představení = performance
+words-culture-quiz|3|She is writing her first novel.|román = novel
+words-culture-quiz|4|The film has great actors, but the plot is boring.|děj = plot
+words-culture-quiz|5|I read a good review of that restaurant.|recenze = review
+words-culture-quiz|6|There was a long queue for the tickets.|fronta = queue
+words-culture-quiz|7|The festival will take place in July.|konat se = take place
+words-culture-quiz|8|My favourite character dies at the end.|postava (v knize, filmu) = character
+words-culture-quiz|9|My grandpa watches the news every evening.|zprávy = the news
+words-culture-gap|0|The audience clapped for ten minutes.|publikum, diváci = audience
+words-culture-gap|1|The evening performance starts at seven.|představení = performance
+words-culture-gap|2|The film has great actors, but the plot is boring.|děj = plot
+words-culture-gap|3|There was a long queue for the tickets.|fronta = queue
+words-culture-gap|4|My favourite character dies at the end.|postava (v knize, filmu) = character
+words-culture-gap|5|My grandpa watches the news every evening.|zprávy = the news
+words-clothes-quiz|0|Can I try on these jeans?|vyzkoušet si (oblečení) = try on
+words-clothes-quiz|1|These shoes don’t fit me, they’re too small.|padnout (velikostí) = fit
+words-clothes-quiz|2|Dark colours suit you.|slušet = suit
+words-clothes-quiz|3|The jacket is too tight for me.|těsný = tight
+words-clothes-quiz|4|You should put on a coat, it’s cold outside.|obléct si, obout si = put on
+words-clothes-quiz|5|You have to take off your shoes at the door.|sundat si = take off
+words-clothes-quiz|6|There is a hole in the left sleeve of my jumper.|rukáv = sleeve
+words-clothes-quiz|7|I buy a lot of second-hand clothes.|z druhé ruky = second-hand
+words-clothes-quiz|8|Wear comfortable shoes, we’ll walk a lot.|pohodlný = comfortable
+words-clothes-quiz|9|I like the pattern on your dress.|vzor = pattern
+words-clothes-gap|0|Can I try on these jeans?|vyzkoušet si (oblečení) = try on
+words-clothes-gap|1|Dark colours suit you.|slušet = suit
+words-clothes-gap|2|You should put on a coat, it’s cold outside.|obléct si, obout si = put on
+words-clothes-gap|3|There is a hole in the left sleeve of my jumper.|rukáv = sleeve
+words-clothes-gap|4|Wear comfortable shoes, we’ll walk a lot.|pohodlný = comfortable
+words-clothes-gap|5|I like the pattern on your dress.|vzor = pattern
+words-plans-quiz|0|Can we arrange a meeting for Friday?|domluvit, zařídit = arrange
+words-plans-quiz|1|They had to cancel the trip because of the rain.|zrušit = cancel
+words-plans-quiz|2|Don’t put off your homework until Sunday.|odložit = put off
+words-plans-quiz|3|You can change your mind until tomorrow.|rozmyslet si to (jinak) = change your mind
+words-plans-quiz|4|Please be on time, the coach won’t wait.|přijít včas = be on time
+words-plans-quiz|5|I’ll find out when the train leaves.|zjistit = find out
+words-plans-quiz|6|My boss has to deal with a lot of problems.|řešit, poradit si s = deal with
+words-plans-quiz|7|What time do you suggest?|navrhnout = suggest
+words-plans-quiz|8|The cinema was full, so we went bowling instead.|místo toho = instead
+words-plans-quiz|9|We waited an hour, and in the end we walked home.|nakonec = in the end
+words-plans-gap|0|Can we arrange a meeting for Friday?|domluvit, zařídit = arrange
+words-plans-gap|1|Don’t put off your homework until Sunday.|odložit = put off
+words-plans-gap|2|Please be on time, the coach won’t wait.|přijít včas = be on time
+words-plans-gap|3|My boss has to deal with a lot of problems.|řešit, poradit si s = deal with
+words-plans-gap|4|The cinema was full, so we went bowling instead.|místo toho = instead
+words-plans-gap|5|We waited an hour, and in the end we walked home.|nakonec = in the end
 words2-health-quiz|0|The first symptom was a high temperature.|příznak = symptom
 words2-health-quiz|1|This medicine has one unpleasant side effect.|vedlejší účinek = side effect
 words2-health-quiz|2|The doctor said it was an ear infection.|infekce = infection
@@ -4591,6 +4703,21 @@ tell-much-many-quiz|4|“some chicken” = food. “A chicken” is the whole bi
 tell-much-many-quiz|5|“a hair” = one single hair. “Hair” without “a” = all of it on your head.|„a hair“ = jeden vlas. „Hair“ bez „a“ = vlasy.
 tell-much-many-quiz|6|“how much” with a verb asks about the amount, here about time.|„how much“ se slovesem se ptá na množství, tady na čas.
 tell-much-many-quiz|7|“too many” = more than is good. It is a problem.|„too many“ = víc, než je dobré. Je to problém.
+mat-9-bakery|0|The story is in the past, and “before” shows a finished moment: started.|Příběh je v minulosti a jde o jednu uzavřenou chvíli: started.
+mat-9-bakery|1|Clock times go with “at”.|S hodinami se pojí „at“.
+mat-9-bakery|2|“so dark that” = taková tma, že. “Than” goes with comparing.|„so dark that“ = taková tma, že. „Than“ patří k porovnávání.
+mat-9-bakery|3|“show somebody how to do something”.|„show somebody how to do“ = ukázat někomu jak.
+mat-9-bakery|4|“tell somebody not to do something”.|„tell somebody not to do“ = říct někomu, ať něco nedělá.
+mat-9-bakery|5|Two things and “than”: the comparative, uglier.|Dvě věci a „than“: druhý stupeň, uglier.
+mat-9-bakery|6|“He said” is in the past, and his mistakes were even before that: had made.|„He said“ je v minulosti a jeho chyby byly ještě předtím: had made.
+mat-9-bakery|7|The rolls don’t buy anything, people buy them: passive with “by”.|Housky nic nekupují, kupují je lidé: trpný rod s „by“.
+mat-9-bakery|8|“proud of” somebody. Czech „na“ is not “on” here.|„proud of“. České „na“ tu není „on“.
+mat-9-bakery|9|It isn’t true, she has to get up. “If” + past, “would” in the other part.|Není to pravda, vstávat musí. „If“ + minulý čas, v druhé části „would“.
+mat-10-concert|0|“look forward to” something.|„look forward to“ = těšit se na.
+mat-10-concert|1|Somebody kept them in a drawer: “were” + kept.|Někdo je v šuplíku schovával: „were“ + kept.
+mat-10-concert|2|“surprised that” joins the two parts.|„surprised that“ = překvapení, že. Spojuje obě části.
+mat-10-concert|3|“there were” + two concerts, in the past.|„there were“ + dva koncerty, v minulosti.
+mat-10-concert|4|“ever since” = from that time until now.|„ever since“ = od té doby až dodnes.
 beused-meaning-quiz|0|Am before used: something is normal for me now.|Před used je am: něco je pro mě teď normální.
 beused-meaning-quiz|1|Isn’t used to: it is not normal for her.|Isn’t used to: není to pro ni normální.
 beused-meaning-quiz|2|Getting shows that it is changing step by step.|Getting ukazuje, že se to pomalu mění.

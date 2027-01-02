@@ -202,3 +202,68 @@ b2x-r7-screens|6|Zuzana had hoped for better marks.|Zuzana doufala v lepší zn�
 b2x-r7-screens|7|Lubomír: “we also finished the arguments”.|Lubomír: hádky teď dotáhli do konce.
 b2x-r7-screens|8|Renata: it was “a kind of flatmate”.|Renata: byla to taková spolubydlící.
 b2x-r7-screens|9|Zuzana always said she had no time for long books, and then she read one.|Zuzana vždycky tvrdila, že na dlouhé knihy nemá čas, a pak jednu přečetla.
+mat-5-town|0|“That way you always know where to go.” She says one bench is enough.|„Vždycky víš, kam jít.“ Jedna lavička podle ní stačí.
+mat-5-town|1|They ask you not to park there from Wednesday evening. The water lorry comes only on Thursday.|Od středy večer se tam nemá parkovat. Cisterna s vodou přijede až ve čtvrtek.
+mat-5-town|2|“Would it be OK if he came too?” He means his cousin.|„Nevadilo by, kdyby přišel taky?“ Mluví o bratranci.
+mat-5-town|3|The visitors vote, and that saved the cinema. The text says it was not cheaper tickets.|Diváci hlasují a to kino zachránilo. Levnější lístky to podle textu nebyly.
+mat-5-town|4|“What surprises me most … It’s how few of them come and ask.” The strange things surprise him less.|Nejvíc ho překvapuje, jak málo lidí se přijde zeptat. Divné věci ho překvapují méně.
+mat-5-school|0|“Something else changed much more: students stopped being late.” The marks got only a little better.|Mnohem víc se změnilo to, že studenti přestali chodit pozdě. Známky se zlepšily jen trochu.
+mat-5-school|1|The coach and two nights in a hostel. From the meals only breakfasts are included.|Autobus a dvě noci v hostelu. Z jídel jsou v ceně jen snídaně.
+mat-5-school|2|“I had written the date wrong.” The father saw it in the notebook.|V sešitě bylo špatně datum a otec si toho všiml.
+mat-5-school|3|She wants somebody “who would just talk to me in Czech”. She already has a teacher.|Chce někoho, kdo by si s ní česky jen povídal. Učitele už má.
+mat-5-school|4|Smaller portions, and everybody could come back for more. Nobody had to eat less, and the poster didn’t help.|Menší porce a možnost přijít si přidat. Nikdo nemusel jíst méně a plakát nepomohl.
+mat-5-travel|0|One passenger couldn’t find his passport at the border. There was no traffic jam.|Jeden cestující nemohl na hranicích najít pas. Zácpa žádná nebyla.
+mat-5-travel|1|His car broke down and the repair took three weeks. He has a licence and doesn’t train for a race.|Auto se mu rozbilo a oprava trvala tři týdny. Řidičák má a na závod netrénuje.
+mat-5-travel|2|The music club was open till four, and the writer “had come to sleep”.|Hudební klub hrál do čtyř a autor se tam přijel vyspat.
+mat-5-travel|3|Carry the packed bag around the flat for ten minutes. Then you know how heavy it is.|Nosit sbalenou tašku deset minut po bytě. Tak poznáš, jak je těžká.
+mat-5-travel|4|She “walked with us for two hours”, up to the cottage. She refused the money.|Šla s nimi dvě hodiny až k chatě. Peníze odmítla.
+mat-6-farm|0|Their son Owen suggested it.|Navrhl to jejich syn Owen.
+mat-6-farm|1|“Today the farm earns more from guests than from milk.”|Dnes farma vydělává víc na hostech než na mléce.
+mat-6-farm|2|The internet works only in the main building.|Internet funguje jen v hlavní budově.
+mat-6-farm|3|“Nobody will wake you up if you prefer to sleep.” Helping at 6:30 is your choice.|Kdo chce spát, toho nikdo nebudí. Pomáhat v 6:30 je dobrovolné.
+mat-6-farm|4|Children under eight must have an adult with them.|Děti do osmi let musí mít s sebou dospělého.
+mat-6-farm|5|Guests can only watch the cows. They can milk the goat.|U krav se hosté můžou jen dívat. Podojit si můžou kozu.
+mat-6-farm|6|“It isn’t included in the price.” You pay extra.|Není to v ceně, platí se zvlášť.
+mat-6-farm|7|Everybody brings something to eat.|Každý přinese něco k jídlu.
+mat-6-farm|8|A quarter less than £640 is £480.|O čtvrtinu méně než 640 je 480 liber.
+mat-6-farm|9|It is open in the week between Christmas and New Year.|Otevřeno je v týdnu mezi Vánocemi a Novým rokem.
+mat-6-ferry|0|It was built to carry fruit.|Postavili ji na převoz ovoce.
+mat-6-ferry|1|It was empty for almost twenty years.|Skoro dvacet let stála prázdná.
+mat-6-ferry|2|“They don’t need to know anything about ships.”|O lodích vědět nic nemusí.
+mat-6-ferry|3|The letter is more important to the teachers than marks.|Dopis je pro učitele důležitější než známky.
+mat-6-ferry|4|When the sea isn’t calm, lessons are moved to the weekend.|Když moře není klidné, vyučování se přesune na víkend.
+mat-6-ferry|5|Everybody has to do everything, and nobody can choose.|Všichni dělají všechno a nikdo si nevybírá.
+mat-6-ferry|6|It was living with the same people all the time.|Bylo to soužití pořád se stejnými lidmi.
+mat-6-ferry|7|Milena and five other girls: six together.|Milena a pět dalších dívek, dohromady šest.
+mat-6-ferry|8|They get their phones for two hours on Sunday.|Telefony dostanou jen v neděli na dvě hodiny.
+mat-6-ferry|9|One in four pays nothing: ten out of forty.|Jeden ze čtyř neplatí nic: deset ze čtyřiceti.
+mat-6-market|0|It takes place every month from April to October.|Koná se každý měsíc od dubna do října.
+mat-6-market|1|There were nine sellers then, and there are about eighty now.|Tehdy bylo devět prodejců, dnes jich je asi osmdesát.
+mat-6-market|2|He was offered the job, but he said no.|Práci mu nabídli, ale odmítl.
+mat-6-market|3|He wrote four times before he got an answer.|Psal čtyřikrát, než dostal odpověď.
+mat-6-market|4|Factory things are allowed if they are second-hand.|Věci z továrny se smějí prodávat, když jsou z druhé ruky.
+mat-6-market|5|Only the first three markets are free for students.|Zdarma jsou pro studenty jen první tři trhy.
+mat-6-market|6|Many sellers don’t take cards, and the cash machine is far.|Mnoho prodejců nebere karty a bankomat je daleko.
+mat-6-market|7|You pay £2 and get it back only when you return the glass.|Zaplatíš 2 libry a vrátí ti je, jen když skleničku přineseš.
+mat-6-market|8|The music stops at ten, and the market closes at midnight.|Hudba končí v deset, trh až o půlnoci.
+mat-6-market|9|Only tram number 6, and only with a market stamp.|Jen tramvaj číslo 6 a jen s razítkem z trhu.
+mat-7-letters|0|Her plan was “to save some money and then study in Prague”.|Chtěla si našetřit a pak studovat v Praze.
+mat-7-letters|1|He waited every day and there was nothing for him. “I hated that moment.”|Každý den čekal a nic pro něj neměla. Tu chvíli nesnášela.
+mat-7-letters|2|“Somebody has made a mistake”: he thought the card was not for him.|„Někdo se spletl“: myslel si, že pohlednice není pro něj.
+mat-7-letters|3|“I liked knowing people by their gates, their dogs and their handwriting.” Her parents only thought she was afraid.|Líbilo se jí, že zná lidi podle branek, psů a písma. Rodiče si jen mysleli, že se bojí.
+mat-7-letters|4|“You write your sevens in the same way on the parcels.” He knew it from the second postcard.|Poznal ji podle sedmiček, které psala i na balíky. Věděl to od druhé pohlednice.
+mat-8-rooms|0|In the centre, for one week or longer, and everything is there.|V centru, na týden i déle a všechno tam je.
+mat-8-rooms|1|A room for two: 9,000 CZK is 4,500 each, five minutes from the university.|Pokoj pro dva: 9 000 Kč je 4 500 na osobu, pět minut od univerzity.
+mat-8-rooms|2|On the ground floor, no stairs, and he can park there.|V přízemí bez schodů a dá se tam parkovat.
+mat-8-rooms|3|The only room where dogs are welcome. It is far from the centre, but she doesn’t mind.|Jediný pokoj, kam smí pes. Je daleko od centra, ale to jí nevadí.
+mat-8-rooms|4|Quiet, dinner included and no visitors in the evening. In F there is music until ten.|Klid, večeře v ceně a večer žádné návštěvy. V F se do deseti hraje.
+mat-8-presents|0|Music in the afternoon, a comfortable chair and a lift.|Hudba odpoledne, pohodlná židle a výtah.
+mat-8-presents|1|The books come to his door for half a year.|Knížky mu půl roku chodí až domů.
+mat-8-presents|2|Photos with a phone, on Sunday afternoon.|Focení mobilem v neděli odpoledne.
+mat-8-presents|3|A class for two, also without meat. The balloon isn’t for people who are afraid of heights.|Kurz pro dva, i bez masa. Balon není pro toho, kdo se bojí výšek.
+mat-8-presents|4|It is sport, any day they like, and a nine-year-old can go with an adult.|Je to sport, v kterýkoli den, a devítiletý smí s dospělým.
+mat-8-volunteers|0|Mornings from 7 to 9, outside, and he is over 15.|Ráno od 7 do 9, venku a už mu je přes 15.
+mat-8-volunteers|1|It is on a Saturday and families with children are welcome.|Je to v sobotu a rodiny s dětmi jsou vítané.
+mat-8-volunteers|2|She can do it from home and she knows how to make websites.|Může to dělat z domova a weby umí.
+mat-8-volunteers|3|He can chat with older people, drive there and choose the day.|Může si povídat se staršími lidmi, dojet tam autem a vybrat si den.
+mat-8-volunteers|4|Small children, on Tuesday at four. For the food bank she is too young.|Malé děti, v úterý ve čtyři. Na potravinovou banku je moc mladá.

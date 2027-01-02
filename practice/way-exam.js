@@ -100,6 +100,9 @@ ${I.map((i, k) => `<div class="it"><div><b>${pd(i)} ${esc(W.parts[i].n)}</b><sma
   /* ---------- the Test tab ---------- */
   const DAY = 864e5, daysLeft = () => { const d = W.date && (W.date[0] === 'own' ? (exams()[ekey('date')] || [])[1] && new Date(exams()[ekey('date')][1] * DAY).toISOString().slice(0, 10) : W.date[0]); return d ? [Math.round((Date.parse(d) - Date.parse(K.today())) / DAY), d] : null; };
   const setDate = (d) => { const e = exams(), n = Math.round(Date.parse(d) / DAY); e[ekey('date')] = n > 0 ? [nowS(), n] : [nowS()]; put('lf-exams', e); if (window.lfSync) window.lfSync.changed(); };
+  /* the length of a round: 1 = long, 2 = short, kept with the results so it follows an account; before the student chooses, the first check decides */
+  const long = () => { const c = exams()[ekey('long')], p = points('check'); return c && c[1] ? c[1] === 1 : !!(p && W.pass && sum(p) < W.pass[0]); };
+  const setLong = (v) => { const e = exams(); e[ekey('long')] = [nowS(), v]; put('lf-exams', e); if (window.lfSync) window.lfSync.changed(); };
   const newest = () => [...W.tests, ...W.off].filter((t) => points(t.id)).sort((a, b) => when(b.id) - when(a.id))[0];
   /* the parts where most points are still to gain, by the newest test; before the first one the parts with most points */
   const weak = () => { const t = newest(), p = t && points(t.id); return W.parts.map((x, i) => [i, p ? x.pt - p[i] : x.pt, x.pt]).filter(([i]) => W.parts[i].l.length || (W.les[W.parts[i].les] || {}).exam).sort((a, b) => b[1] - a[1] || b[2] - a[2] || a[0] - b[0]); };
@@ -117,5 +120,5 @@ ${W.off.length ? `<section class="card"><h2 class="wh">${W.date && W.date[0] ===
 ${W.day.length ? `<details class="card all2"><summary>What the exam day looks like</summary>${cz('Jak vypadá den zkoušky')}${W.day.map((x) => `<div class="it"><div><b>${esc(x[0])}</b>${cz(x[1])}<p>${esc(x[2])}</p>${cz(x[3])}</div></div>`).join('')}</details>` : ''}</div>`;
     const i = document.getElementById('tdate'); if (i) i.onchange = () => { if (!i.value || i.value > K.today()) { setDate(i.value || 0); tab(tabs); } };
   }
-  return { begin, tab, type, weak, daysLeft, points, sum, ALL, title: (id) => (T[id] || W.off.find((t) => t.id === id) || {}), own: (id) => T[id], stop };
+  return { begin, tab, type, weak, long, setLong, daysLeft, points, sum, ALL, title: (id) => (T[id] || W.off.find((t) => t.id === id) || {}), own: (id) => T[id], stop };
 };
