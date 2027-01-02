@@ -1,0 +1,181 @@
+# hid-les-a2k-6-easy | A2 | A2 Key: exam practice | Lesson, Listening Part 1: an easy one | Lekce, poslech 1: lehká | Choose the right picture.
+before: Say the names of the pictures first.
+same: hid-les-mat-1-easy
+? What is the woman going to have? | pic:1f95b milk | pic:1f375 tea | pic:2615 coffee | Co si žena dá? | “Could I just have a glass of milk?” | Chce jen sklenici mléka.
+
+# hid-les-a2k-6-exam | A2 | A2 Key: exam practice | Lesson, Listening Part 1: like in the exam | Lekce, poslech 1: jako u zkoušky | Choose the right picture.
+before: Say the names of the pictures first. You will hear about all three.
+same: hid-les-mat-1-exam
+? What did the man do on his holiday with the children? | pic:1f3ca swimming | pic:26f7 skiing | pic:1f6b4 cycling | Co dělal muž s dětmi o dovolené? | No snow, a broken bike, and then they “went to the swimming pool with his kids”. | Sníh nebyl, kolo se rozbilo, a tak šli plavat.
+
+# hid-les-a2k-7-easy | A2 | A2 Key: exam practice | Lesson, Listening Part 2: an easy one | Lekce, poslech 2: lehká | Complete the notes. Write one word, a number, a date or a time.
+before: What is missing: a number, a day or a place?
+same: listen-restaurant-a1
+= Number of people at the table: ___ | 2; two | Počet lidí u stolu | “A table for two?” | Stůl pro dva.
+
+# hid-les-a2k-7-exam | A2 | A2 Key: exam practice | Lesson, Listening Part 2: like in the exam | Lekce, poslech 2: jako u zkoušky | Complete the notes. Write one word, a number, a date or a time.
+before: What is missing: a number, a day or a place? You will hear two prices.
+same: listen-shopping-a2
+= Price of the blue jacket: €___ | 60; sixty; €60 | Cena modré bundy | “Sixty euros, not eighty.” Eighty was the price before. | Šedesát. Osmdesát stála předtím.
+
+# hid-les-a2k-8-easy | A2 | A2 Key: exam practice | Lesson, Listening Part 3: an easy one | Lekce, poslech 3: lehká | Choose A, B or C.
+before: Read the question first.
+same: listen-train-a1
+? How early did the train leave? | twenty seconds | twenty minutes | ten minutes | O kolik dřív vlak odjel? | “Twenty seconds.” Ten and twenty minutes is how late her bus is. | O dvacet sekund. Deset a dvacet minut mívá zpoždění její autobus.
+
+# hid-les-a2k-8-exam | A2 | A2 Key: exam practice | Lesson, Listening Part 3: like in the exam | Lekce, poslech 3: jako u zkoušky | Choose A, B or C.
+before: Read the question first. The answer comes at the end.
+same: listen-hachiko-a2
+? How long did Anna wait for her friend? | twenty-five minutes | ten years | ten minutes | Jak dlouho čekala Anna na kamarádku? | Yuki was late, and Anna waited “twenty-five minutes”. Ten years is the dog. | Pětadvacet minut. Deset let čekal pes.
+
+# hid-les-a2k-9-easy | A2 | A2 Key: exam practice | Lesson, Listening Part 4: an easy one | Lekce, poslech 4: lehká | Choose A, B or C.
+before: Read the question and the three answers first.
+same: hid-les-mat-4-easy
+? You hear a woman on the phone. Why is she calling? | An animal is in her garden. | She has lost her dog. | She wants to buy flowers. | Uslyšíš ženu telefonovat. Proč volá? | “Your dog’s in my garden again.” | Sousedův pes je zase u ní na zahradě.
+
+# hid-les-a2k-9-exam | A2 | A2 Key: exam practice | Lesson, Listening Part 4: like in the exam | Lekce, poslech 4: jako u zkoušky | Choose A, B or C.
+before: Read the question and the three answers first.
+same: hid-les-mat-4-exam
+? You hear two people talking about a journey. How will they travel? | by bus | by car | by train | Uslyšíš dva lidi mluvit o cestě. Jak pojedou? | The bus is slow, but “it’s a third of the price, and we can sleep on the way”. | Autobus je pomalý, ale stojí třetinu a dá se v něm spát.
+
+# hid-les-a2k-10-easy | A2 | A2 Key: exam practice | Lesson, Listening Part 5: an easy one | Lekce, poslech 5: lehká | Choose the right answer.
+before: What is each brother going to do? Listen for Lukas.
+same: listen-mess-a2
+? What is Lukas going to do? | the washing-up | the shopping | the beds | Co bude dělat Lukas? | He offers to do the shopping, but Dan says “You do the washing-up”. | Nabídne se na nákup, ale Dan mu dá nádobí.
+
+# hid-les-a2k-10-exam | A2 | A2 Key: exam practice | Lesson, Listening Part 5: like in the exam | Lekce, poslech 5: jako u zkoušky | Choose the right answer.
+before: Three things have a problem. Listen for the trousers.
+same: listen-market-list-a2
+? What is wrong with Dad’s trousers? | They are too short. | They are old. | They are torn. | Co je s tátovými kalhotami? | “Your trousers are too short.” The knives are old, and the jeans are torn. | Jsou mu krátké. Staré jsou nože a roztrhané jsou džíny.
+
+# hid-a2k-check-6 | A2 | A2 Key: exam practice | First check, Listening Part 1: choose the picture | První test, poslech 1: vyber obrázek | Choose the right picture.
+before: You will hear two short conversations. Choose one picture for each.
+same: hid-mat-check-1
+? 1. What does the woman need from the shop? | pic:1f95a eggs | pic:1f95b milk | pic:1f34e apples | Co žena potřebuje z obchodu? | “There’s only one egg left.” She has milk, and her mum gave her apples. | Má už jen jedno vejce. Mléko má a jablka dostala od mámy.
+? 2. What animal has the girl got? | pic:1f41f a fish | pic:1f415 a dog | pic:1f408 a cat | Jaké zvíře dívka má? | “In the end we got two fish.” | Nakonec si pořídili dvě rybičky.
+
+# hid-a2k-check-7 | A2 | A2 Key: exam practice | First check, Listening Part 2: complete the notes | První test, poslech 2: doplň poznámky | Complete the notes. Write one word, a number, a date or a time.
+before: You will hear a message from a zoo.
+same: hid-mat-check-3
+= This Saturday the zoo opens at ___ | 9; nine; 9:00; 9.00; 9 o’clock; nine o’clock; 9 am; 9 a.m. | Tuto sobotu zoo otevírá v… | “This Saturday we’re opening at nine”. Ten is the usual time. | Tuto sobotu v devět, jinak v deset.
+= Meet the guide at the ___ | café; cafe | Sraz s průvodcem v… | “Come to the café at two o’clock.” | V kavárně.
+
+# hid-a2k-check-8 | A2 | A2 Key: exam practice | First check, Listening Part 3: a bag on the train | První test, poslech 3: taška ve vlaku | Choose A, B or C.
+before: You will hear Ema and David on a train.
+same: listen-whose-bag-a1
+? 1. Whose bag is it? | a teacher’s | a woman’s | David’s | Čí je ta taška? | “He is our teacher, Mr Novák!” | Patří jejich učiteli.
+? 2. When will they give the bag back? | tomorrow | today | on Monday | Kdy tašku vrátí? | “We can give it to him at school tomorrow.” | Zítra ve škole.
+
+# hid-a2k-check-9 | A2 | A2 Key: exam practice | First check, Listening Part 4: two short recordings | První test, poslech 4: dvě krátké nahrávky | Choose A, B or C.
+before: You will hear two short recordings. Choose one answer for each.
+same: hid-mat-check-4
+? 1. You hear a message from Emma. What does she want Paul to do? | look for something | come for dinner | bring her glasses to school | Uslyšíš Emmin vzkaz. Co má Paul udělat? | “Could you have a look, please?” She thinks her glasses are on his table. | Má se podívat, jestli u něj nejsou její brýle.
+? 2. You hear a man at the cinema. What does he buy? | tickets for the next day | tickets for half past nine | nothing | Uslyšíš muže v kině. Co si koupí? | “We’ll try again tomorrow. Can I buy the tickets now?” | Koupí si lístky na zítra.
+
+# hid-a2k-check-10 | A2 | A2 Key: exam practice | First check, Listening Part 5: who is who? | První test, poslech 5: kdo je kdo? | Listen and match. Three answers are not needed.
+before: You will hear Lucy and her uncle with an old photo album.
+same: listen-family-album-a1
+choices: Grandma’s brother | Lucy’s mum | Lucy | Lucy’s dad | Lucy’s teacher
+> the man with the big hat | 1 | muž s velkým kloboukem | “That is her brother, Joe.” Her = Grandma’s. | Je to babiččin bratr Joe.
+> the baby | 2 | miminko | Lucy thinks that it’s her, but “that is your mum”. | Lucy si myslí, že je to ona, ale je to její máma.
+
+# hid-a2k-test-6 | A2 | A2 Key: exam practice | Our test, Listening Part 1: five short conversations | Náš test, poslech 1: pět krátkých rozhovorů | Choose the right picture.
+before: You will hear five short conversations. Choose one picture for each.
+Dad/m1: One. Are you going to wear your new dress tonight, Amy?
+Amy/f1: It’s too cold for a dress, Dad. I’m going to wear my jeans.
+Dad/m1: And where’s your coat?
+Amy/f1: I don’t need a coat. Mia’s mum is taking us in her car.
+Man/m1: Two. Are you going home by bus, Kate? I think the last one has just left.
+Kate/f1: Oh no! Really?
+Man/m1: I can take you in my car.
+Kate/f1: Thanks, but it’s a lovely evening and I don’t live far away. I’m going to walk.
+Grandma/f1: Three. So what would you like for your birthday, Leo? A new phone?
+Leo/m1: My phone’s fine, Grandma. And I got a bike last year.
+Grandma/f1: Your mum says that you want a guitar. Isn’t that very loud?
+Leo/m1: I can play it outside! Please, Grandma!
+Mum/f1: Four. Hi, Peter! How’s your holiday in the mountains? Is there any snow?
+Peter/m1: There was some on Monday, but it’s all gone. We’re sitting outside in the sun.
+Mum/f1: Lucky you! It’s raining here.
+Woman/f1: Five. Excuse me, I had lunch here an hour ago, and I left something on my chair.
+Waiter/m1: Was it an umbrella? We’ve found three today!
+Woman/f1: No, mine is here in my bag. I’m looking for my glasses.
+Waiter/m1: Ah, yes. They were next to some keys. Are the keys yours too?
+Woman/f1: No, only the glasses. Thank you!
+? 1. What is Amy going to wear tonight? | pic:1f456 jeans | pic:1f457 a dress | pic:1f9e5 a coat | Co si Amy vezme večer na sebe? | “I’m going to wear my jeans.” It’s too cold for a dress, and she doesn’t need a coat. | Džíny. Na šaty je zima a kabát nepotřebuje.
+? 2. How is Kate going home? | pic:1f6b6 on foot | pic:1f68c by bus | pic:1f697 by car | Jak jde Kate domů? | “I’m going to walk.” The bus has left, and she says no to the car. | Půjde pěšky. Autobus ujel a auto odmítla.
+? 3. What does Leo want for his birthday? | pic:1f3b8 a guitar | pic:1f4f1 a phone | pic:1f6b2 a bike | Co chce Leo k narozeninám? | He has a phone and a bike. He wants the guitar: “I can play it outside!” | Telefon i kolo má. Chce kytaru.
+? 4. What is the weather like in the mountains today? | pic:2600 sunny | pic:2744 snowy | pic:1f327 rainy | Jak je dnes na horách? | “We’re sitting outside in the sun.” The snow is gone, and the rain is at home. | Na horách svítí slunce. Sníh zmizel a prší doma.
+? 5. What did the woman leave in the restaurant? | pic:1f453 glasses | pic:2602 an umbrella | pic:1f511 keys | Co žena nechala v restauraci? | “I’m looking for my glasses.” The keys aren’t hers. | Brýle. Deštník má a klíče nejsou její.
+
+# hid-a2k-test-7 | A2 | A2 Key: exam practice | Our test, Listening Part 2: a summer club | Náš test, poslech 2: letní klub | Complete the notes. Write one word, a number, a date or a time.
+before: You will hear a man talking to parents and children about a summer club.
+Paul/m1: Good evening, everybody, and welcome to the Green Lake Summer Club. My name’s Paul, and I want to tell you a few important things.
+Paul/m1: The club starts on the fourth of July, and it’s two weeks long. You come to us at nine in the morning, and your parents can take you home at half past four.
+Paul/m1: You don’t need to bring any food or drinks. We have a very good cook! But please bring some sports shoes and a hat, because it can be very hot by the lake.
+Paul/m1: From Monday to Thursday we swim, play games and paint. Friday is different. On Fridays we get on a bus and go to the zoo or to a museum. This year, it’s the zoo.
+Paul/m1: The club costs a hundred and twenty pounds. If you come with your brother or sister, you only pay a hundred pounds each. Are there any questions?
+= First day: 4 ___ | july | První den: 4. … | “The fourth of July”. | Čtvrtého července.
+= Parents come at ___ | 4:30; 4.30; half past four; four thirty; 16:30; 16.30; 4:30 pm; 4.30 p.m.; 4.30 pm | Rodiče přijdou v… | “Your parents can take you home at half past four.” Nine is when it starts. | V půl páté. V devět to začíná.
+= Bring: sports shoes and a ___ | hat | Vezmi si: sportovní boty a… | “Please bring some sports shoes and a hat”. You don’t need food or drinks. | Pokrývku hlavy. Jídlo ani pití ne.
+= Trip on Friday: to the ___ | zoo | Páteční výlet: do… | “This year, it’s the zoo.” | Letos do zoo, ne do muzea.
+= Price for one child without a brother or sister: £___ | 120; a hundred and twenty; one hundred and twenty; £120 | Cena pro dítě bez sourozence | “A hundred and twenty pounds”. A hundred is the price with a brother or sister. | 120 liber. Sto platí sourozenci.
+
+# hid-a2k-test-8 | A2 | A2 Key: exam practice | Our test, Listening Part 3: a day in Vienna | Náš test, poslech 3: den ve Vídni | Choose A, B or C.
+before: You will hear Tom and Clara talking about a trip.
+Tom/m1: Hi, Clara! Where were you on Saturday? I wanted to play tennis with you.
+Clara/f1: Hi, Tom! I was in Vienna with my dad. My brother wanted to come too, but he had to study for a test.
+Tom/m1: Did you go by car?
+Clara/f1: No, our car is old, and Dad doesn’t like driving in big cities. We wanted to take the bus, but it was full. So we went by train.
+Tom/m1: And what did you do there? Did you go shopping?
+Clara/f1: My dad hates shopping! We went to the zoo. They’ve got a baby elephant. It’s only three weeks old.
+Tom/m1: Lovely! Was it expensive?
+Clara/f1: Dad paid twenty-five euros for his ticket, but mine was only fifteen.
+Tom/m1: And where did you have lunch?
+Clara/f1: All the restaurants were full. So we bought some sandwiches and ate them in the park. That was the best part of the day!
+Tom/m1: I’d love to go there one day.
+Clara/f1: We’re going again in December, to the Christmas market. Would you like to come with us?
+Tom/m1: That sounds great! But I have to ask my mum first.
+? 1. Who did Clara go to Vienna with? | her dad | her brother | Tom | S kým jela Clara do Vídně? | “I was in Vienna with my dad.” Her brother had to study. | S tátou. Bratr se musel učit.
+? 2. How did they travel? | by train | by bus | by car | Čím jeli? | The bus was full, “so we went by train”. | Autobus byl plný, tak jeli vlakem.
+? 3. How much was Clara’s ticket for the zoo? | €15 | €25 | €20 | Kolik stála Clařina vstupenka do zoo? | “Mine was only fifteen.” Her dad paid twenty-five. | Patnáct. Pětadvacet platil táta.
+? 4. Where did they eat? | in the park | in a restaurant | on the train | Kde jedli? | “We bought some sandwiches and ate them in the park.” | V parku, restaurace byly plné.
+? 5. What does Tom say about December? | He isn’t sure yet. | He can’t go. | He is going with his mum. | Co říká Tom o prosinci? | “That sounds great! But I have to ask my mum first.” | Chtěl by, ale musí se zeptat mámy.
+
+# hid-a2k-test-9 | A2 | A2 Key: exam practice | Our test, Listening Part 4: five short recordings | Náš test, poslech 4: pět krátkých nahrávek | Choose A, B or C.
+before: You will hear five short recordings. Choose one answer for each.
+Lucy/f1: One. Hi, Dan, it’s Lucy. The film was great, you have to see it! But I’m calling about my blue bag. I think I left it in your car. Can you bring it to work tomorrow? Thanks!
+Man/m1: Two. These shoes are really nice, and they aren’t expensive. But my feet hurt when I walk. Have you got them in a bigger size?
+Woman/f1: I’m sorry, this is the biggest size we have.
+Teacher/f1: Three. OK, everybody, close your books and put your pens down. There’s no test today! Mr Brown is going to tell you about his year in Africa. You can ask him questions when he finishes.
+Man/m1: Four. Did you like the new restaurant?
+Woman/f1: Well, the food was lovely, and the waiter was very funny. But the music was so loud! We couldn’t talk.
+Woman/f1: Five. Excuse me, is this the train to Oxford?
+Man/m1: No, this one goes to London. The train to Oxford left five minutes ago. But there’s another one in half an hour, from platform two.
+Woman/f1: Oh, good. Thank you very much.
+? 1. You hear a message. Why is Lucy calling? | She wants to get something back. | She wants to go to the cinema. | She can’t come to work tomorrow. | Uslyšíš vzkaz. Proč Lucy volá? | “I’m calling about my blue bag.” | Chce zpátky svou modrou tašku.
+? 2. You hear a man in a shop. What is wrong with the shoes? | They are too small. | They cost too much. | He doesn’t like the colour. | Uslyšíš muže v obchodě. Co je s botami? | His feet hurt, and he asks for “a bigger size”. | Jsou mu malé, chtěl by větší velikost.
+? 3. You hear a teacher. What are the students going to do now? | listen to somebody | write a test | read their books | Uslyšíš učitelku. Co budou studenti teď dělat? | “Mr Brown is going to tell you about his year in Africa.” | Budou poslouchat vyprávění pana Browna.
+? 4. You hear two friends. What didn’t the woman like? | the music | the food | the waiter | Uslyšíš dva přátele. Co se ženě nelíbilo? | “The music was so loud! We couldn’t talk.” | Hudba byla moc hlasitá.
+? 5. You hear a woman at a station. What does she have to do? | wait for the next train | get on this train | buy another ticket | Uslyšíš ženu na nádraží. Co musí udělat? | “There’s another one in half an hour, from platform two.” | Počkat půl hodiny na další vlak.
+
+# hid-a2k-test-10 | A2 | A2 Key: exam practice | Our test, Listening Part 5: a party for a teacher | Náš test, poslech 5: oslava pro učitelku | Listen and match. Three answers are not needed.
+before: You will hear Ben and Maya planning a party. What is each person going to do?
+Ben/m1: So, Mrs Hill’s last day is on Friday. Who’s doing what for the party?
+Maya/f1: Well, Olga wanted to make a cake, but there’s a problem with her cooker. So she’s going to buy the flowers.
+Ben/m1: And who’s making the cake? You?
+Maya/f1: Me? No! Adam is. His cakes are fantastic.
+Ben/m1: And Filip can play his guitar!
+Maya/f1: He hurt his hand yesterday. But he’s got a good camera, so he’s going to take the photos.
+Ben/m1: Poor Filip! What about Nina? She has beautiful handwriting.
+Maya/f1: Yes, she’s writing the card. Then we can all put our names on it.
+Ben/m1: And the drinks?
+Maya/f1: Lucas can bring them. His dad has a big car.
+Ben/m1: And what are you going to do?
+Maya/f1: I’m going to clean the classroom after the party.
+Ben/m1: That’s the worst job! I’ll help you.
+choices: get the flowers | make the cake | take the photos | write the card | bring the drinks | play the guitar | clean the classroom | invite the people
+> Olga | 1 | Olga | “She’s going to buy the flowers.” There’s a problem with her cooker, so no cake. | Koupí květiny. Má rozbitý sporák, takže dort nepeče.
+> Adam | 2 | Adam | “Adam is. His cakes are fantastic.” | Upeče dort.
+> Filip | 3 | Filip | His hand hurts, so he can’t play, but “he’s going to take the photos”. | Bolí ho ruka, hrát nemůže. Bude fotit.
+> Nina | 4 | Nina | “She’s writing the card.” | Napíše přání.
+> Lucas | 5 | Lucas | “And the drinks?” “Lucas can bring them.” | Přiveze pití.

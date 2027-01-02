@@ -89,7 +89,7 @@
     location.href = href(at, s, 0);
   }
   /* ---------- a second road at the same time ---------- */
-  const NAMES = { b1: 'B1', maturita: 'maturita', 'b1-preliminary': 'B1 Preliminary', 'b2-first': 'B2 First' };
+  const NAMES = { b1: 'B1', maturita: 'maturita', 'a2-key': 'A2 Key', 'b1-preliminary': 'B1 Preliminary', 'b2-first': 'B2 First' };
   const others = () => { const off = get('lf-road-off', {}) || {}; return Object.keys(days()).map((k) => (k.match(/^road-(.+)-go$/) || [])[1]).filter((k) => k && k !== W.id && !off[k]); };
   const canOffer = () => !!window.lfSync && !window.lfSync.signedIn() && (!window.lfWho || window.lfWho.suggestAccount());
   function gate(at) {
@@ -158,7 +158,7 @@
   const pick = (id) => { const d = /^d(\d)$/.exec(id); if (d) { const x = DIFF[d[1]], s = X.skills.find((y) => y[0] === x[3]); return [x[0], x[1], x[2], s ? s[3].filter((e) => x[4].test(e[0])) : []]; } const g = /^g(\d+)$/.exec(id); if (g) return [`Grammar for ${round.toLowerCase()} ${g[1]}`, 'Gramatika k této části', 'gram', X.skills.find((y) => y[0] === 'Grammar')[3].filter((e) => e[2] === +g[1])]; return X.skills[+id]; };
   const parts = () => { const o = {}, add = (n, k) => { const r = RES[k]; if (r && r[2] > ago(28)) { o[n] = o[n] || [0, 0, 0]; o[n][0] += r[0]; o[n][1] += r[1]; o[n][2]++; } }; Object.keys(W.sk).forEach((k) => add(W.sk[k], k)); Object.keys(SKILL).forEach((k) => add(SKILL[k], k)); return o; };
   /* an exam road: the lists are called Part 1, Part 2 ...; here they get their names */
-  const partNo = (n) => { const m = W.parts && /^(?:Part|Listening) (\d+)$/.exec(n); return m ? (/^L/.test(n) ? W.parts.length - 4 : 0) + +m[1] - 1 : -1; }, sn = (n) => { const i = partNo(n); return i < 0 ? n : `${n}: ${lcf(W.parts[i].n)}`; }, sc = (s) => { const i = partNo(s[0]); return i < 0 ? s[1] : W.parts[i].c; };
+  const partNo = (n) => { const m = W.parts && /^(?:Part|Listening) (\d+)$/.exec(n); return m ? (/^L/.test(n) ? W.parts.findIndex((x) => x.lb === n) : +m[1] - 1) : -1; }, sn = (n) => { const i = partNo(n); return i < 0 ? n : `${n}: ${lcf(W.parts[i].n)}`; }, sc = (s) => { const i = partNo(s[0]); return i < 0 ? s[1] : W.parts[i].c; };
   const pc = (r) => Math.round(r[0] / r[1] * 100);
   const wait = (on) => { app.className = 'cz-skip one'; app.innerHTML = tabs(on) + `<div class="narrow"><p class="lead">Loading…</p></div>`; return load().then(() => true, () => { app.querySelector('.narrow').innerHTML = `<p class="lead">It did not load. Check your internet and try again.</p>${cz('Nenačetlo se to. Zkontroluj internet a zkus to znovu.')}<button class="alt" data-go="again">Try again</button>`; return false; }); };
   async function drawPractise() {

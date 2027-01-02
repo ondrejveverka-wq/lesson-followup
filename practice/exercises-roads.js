@@ -34404,6 +34404,2370 @@ const ADD = {
    }
   ]
  },
+ "words-a2-family-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "My family: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Their ___ is four years old. (dcera)",
+    "options": [
+     "daughter",
+     "twins",
+     "nephew"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Her ___ is a cook. (manžel)",
+    "options": [
+     "husband",
+     "birthday",
+     "parents"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My ___ live in a small village. (rodiče)",
+    "options": [
+     "parents",
+     "cousin",
+     "neighbour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Eva and Jana are ___, but they don’t look the same. (dvojčata)",
+    "options": [
+     "twins",
+     "grandfather",
+     "daughter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They have been ___ for ten years. (ženatý, vdaná)",
+    "options": [
+     "married",
+     "nephew",
+     "husband"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My ___ has the same surname as me. (bratranec, sestřenice)",
+    "options": [
+     "cousin",
+     "birthday",
+     "parents"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My ___ taught me to swim. (dědeček)",
+    "options": [
+     "grandfather",
+     "neighbour",
+     "twins"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My sister has a son, so he is my ___. (synovec)",
+    "options": [
+     "nephew",
+     "daughter",
+     "birthday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s my ___ on Saturday. (narozeniny)",
+    "options": [
+     "birthday",
+     "husband",
+     "cousin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our ___ has three dogs. (soused, sousedka)",
+    "options": [
+     "neighbour",
+     "parents",
+     "grandfather"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-family-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "My family: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Their ___ is four years old. (dcera)",
+    "answer": [
+     "daughter"
+    ]
+   },
+   {
+    "text": "My ___ live in a small village. (rodiče)",
+    "answer": [
+     "parents"
+    ]
+   },
+   {
+    "text": "They have been ___ for ten years. (ženatý, vdaná)",
+    "answer": [
+     "married"
+    ]
+   },
+   {
+    "text": "My ___ taught me to swim. (dědeček)",
+    "answer": [
+     "grandfather"
+    ]
+   },
+   {
+    "text": "It’s my ___ on Saturday. (narozeniny)",
+    "answer": [
+     "birthday"
+    ]
+   },
+   {
+    "text": "Our ___ has three dogs. (soused, sousedka)",
+    "answer": [
+     "neighbour",
+     "neighbor"
+    ]
+   }
+  ]
+ },
+ "words-a2-home-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Inside the house: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "We always eat in the ___. (kuchyň)",
+    "options": [
+     "kitchen",
+     "fridge",
+     "stairs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s cold. Can you close the ___? (okno)",
+    "options": [
+     "window",
+     "furniture",
+     "mirror"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There are two towels in the ___. (koupelna)",
+    "options": [
+     "bathroom",
+     "floor",
+     "garage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is some milk in the ___. (lednice)",
+    "options": [
+     "fridge",
+     "wardrobe",
+     "kitchen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The flat is empty, there isn’t any ___. (nábytek)",
+    "options": [
+     "furniture",
+     "stairs",
+     "window"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The cat is sleeping on the ___. (podlaha)",
+    "options": [
+     "floor",
+     "mirror",
+     "bathroom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your coat is in the ___. (skříň na oblečení)",
+    "options": [
+     "wardrobe",
+     "garage",
+     "fridge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He fell down the ___. (schody)",
+    "options": [
+     "stairs",
+     "kitchen",
+     "furniture"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is a big ___ in the hall. (zrcadlo)",
+    "options": [
+     "mirror",
+     "window",
+     "floor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The car is in the ___. (garáž)",
+    "options": [
+     "garage",
+     "bathroom",
+     "wardrobe"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-home-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Inside the house: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "We always eat in the ___. (kuchyň)",
+    "answer": [
+     "kitchen"
+    ]
+   },
+   {
+    "text": "There are two towels in the ___. (koupelna)",
+    "answer": [
+     "bathroom"
+    ]
+   },
+   {
+    "text": "The flat is empty, there isn’t any ___. (nábytek)",
+    "answer": [
+     "furniture"
+    ]
+   },
+   {
+    "text": "Your coat is in the ___. (skříň na oblečení)",
+    "answer": [
+     "wardrobe",
+     "closet"
+    ]
+   },
+   {
+    "text": "There is a big ___ in the hall. (zrcadlo)",
+    "answer": [
+     "mirror"
+    ]
+   },
+   {
+    "text": "The car is in the ___. (garáž)",
+    "answer": [
+     "garage"
+    ]
+   }
+  ]
+ },
+ "words-a2-food-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Food and meals: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "I have ___ at seven. (snídaně)",
+    "options": [
+     "breakfast",
+     "soup",
+     "menu"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I’d like a ___ sandwich, please. (sýr)",
+    "options": [
+     "cheese",
+     "biscuits",
+     "knife"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Carrots and onions are ___. (zelenina)",
+    "options": [
+     "vegetables",
+     "sugar",
+     "strawberry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This ___ is too hot. (polévka)",
+    "options": [
+     "soup",
+     "chicken",
+     "breakfast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There are two ___ on the plate. (sušenky)",
+    "options": [
+     "biscuits",
+     "menu",
+     "cheese"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I drink tea without ___. (cukr)",
+    "options": [
+     "sugar",
+     "knife",
+     "vegetables"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We had ___ and rice for dinner. (kuře)",
+    "options": [
+     "chicken",
+     "strawberry",
+     "soup"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can we see the ___, please? (jídelní lístek)",
+    "options": [
+     "menu",
+     "breakfast",
+     "biscuits"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I need a ___ to cut the bread. (nůž)",
+    "options": [
+     "knife",
+     "cheese",
+     "sugar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is one big ___ on the cake. (jahoda)",
+    "options": [
+     "strawberry",
+     "vegetables",
+     "chicken"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-food-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Food and meals: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "I have ___ at seven. (snídaně)",
+    "answer": [
+     "breakfast"
+    ]
+   },
+   {
+    "text": "Carrots and onions are ___. (zelenina)",
+    "answer": [
+     "vegetables"
+    ]
+   },
+   {
+    "text": "There are two ___ on the plate. (sušenky)",
+    "answer": [
+     "biscuits",
+     "cookies"
+    ]
+   },
+   {
+    "text": "We had ___ and rice for dinner. (kuře)",
+    "answer": [
+     "chicken"
+    ]
+   },
+   {
+    "text": "I need a ___ to cut the bread. (nůž)",
+    "answer": [
+     "knife"
+    ]
+   },
+   {
+    "text": "There is one big ___ on the cake. (jahoda)",
+    "answer": [
+     "strawberry"
+    ]
+   }
+  ]
+ },
+ "words-a2-town-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Around town: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "You can borrow books from the ___. (knihovna)",
+    "options": [
+     "library",
+     "square",
+     "post office"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Go over the ___ and turn left. (most)",
+    "options": [
+     "bridge",
+     "pharmacy",
+     "restaurant"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ is free on Sundays. (muzeum)",
+    "options": [
+     "museum",
+     "corner",
+     "police station"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is a market in the main ___. (náměstí)",
+    "options": [
+     "square",
+     "building",
+     "library"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I need some tablets from the ___. (lékárna)",
+    "options": [
+     "pharmacy",
+     "post office",
+     "corner"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The bank is on the ___. (roh)",
+    "options": [
+     "corner",
+     "restaurant",
+     "museum"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s the tallest ___ in the city. (budova)",
+    "options": [
+     "building",
+     "police station",
+     "square"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I sent the letter from the ___. (pošta)",
+    "options": [
+     "post office",
+     "library",
+     "pharmacy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Let’s have lunch in a ___. (restaurace)",
+    "options": [
+     "restaurant",
+     "corner",
+     "police station"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He found a phone and took it to the ___. (policejní stanice)",
+    "options": [
+     "police station",
+     "museum",
+     "building"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-town-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Around town: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "You can borrow books from the ___. (knihovna)",
+    "answer": [
+     "library"
+    ]
+   },
+   {
+    "text": "The ___ is free on Sundays. (muzeum)",
+    "answer": [
+     "museum"
+    ]
+   },
+   {
+    "text": "I need some tablets from the ___. (lékárna)",
+    "answer": [
+     "pharmacy",
+     "chemist",
+     "chemist’s",
+     "chemist's"
+    ]
+   },
+   {
+    "text": "It’s the tallest ___ in the city. (budova)",
+    "answer": [
+     "building"
+    ]
+   },
+   {
+    "text": "Let’s have lunch in a ___. (restaurace)",
+    "answer": [
+     "restaurant"
+    ]
+   },
+   {
+    "text": "He found a phone and took it to the ___. (policejní stanice)",
+    "answer": [
+     "police station"
+    ]
+   }
+  ]
+ },
+ "words-a2-travel-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "On the way: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "I bought a ___ to Brno. (jízdenka)",
+    "options": [
+     "ticket",
+     "driver",
+     "suitcase"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The train leaves from ___ two. (nástupiště)",
+    "options": [
+     "platform",
+     "passport",
+     "airport"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ takes three hours. (cesta)",
+    "options": [
+     "journey",
+     "late",
+     "straight on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ask the ___ where to get off. (řidič)",
+    "options": [
+     "driver",
+     "motorbike",
+     "ticket"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You need a ___ to fly to the USA. (cestovní pas)",
+    "options": [
+     "passport",
+     "suitcase",
+     "platform"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The bus was ___ again. (pozdě)",
+    "options": [
+     "late",
+     "airport",
+     "journey"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She goes to work by ___. (motorka)",
+    "options": [
+     "motorbike",
+     "straight on",
+     "driver"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My ___ is too heavy. (kufr)",
+    "options": [
+     "suitcase",
+     "ticket",
+     "passport"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We have to be at the ___ at six. (letiště)",
+    "options": [
+     "airport",
+     "platform",
+     "late"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Go ___ to the end of the street. (rovně)",
+    "options": [
+     "straight on",
+     "journey",
+     "motorbike"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-travel-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "On the way: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "I bought a ___ to Brno. (jízdenka)",
+    "answer": [
+     "ticket"
+    ]
+   },
+   {
+    "text": "The ___ takes three hours. (cesta)",
+    "answer": [
+     "journey"
+    ]
+   },
+   {
+    "text": "You need a ___ to fly to the USA. (cestovní pas)",
+    "answer": [
+     "passport"
+    ]
+   },
+   {
+    "text": "She goes to work by ___. (motorka)",
+    "answer": [
+     "motorbike",
+     "motorcycle"
+    ]
+   },
+   {
+    "text": "We have to be at the ___ at six. (letiště)",
+    "answer": [
+     "airport"
+    ]
+   },
+   {
+    "text": "Go ___ to the end of the street. (rovně)",
+    "answer": [
+     "straight on"
+    ]
+   }
+  ]
+ },
+ "words-a2-clothes-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "What to wear: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "These ___ are too long for me. (kalhoty)",
+    "options": [
+     "trousers",
+     "pocket",
+     "skirt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She is wearing a red ___. (sukně)",
+    "options": [
+     "skirt",
+     "umbrella",
+     "jumper"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s snowing, so take your ___. (rukavice)",
+    "options": [
+     "gloves",
+     "glasses",
+     "pocket"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Put your ___ on, we’re going out. (kabát)",
+    "options": [
+     "coat",
+     "size",
+     "jewellery"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s going to rain. Take an ___. (deštník)",
+    "options": [
+     "umbrella",
+     "pocket",
+     "skirt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I can’t read without my ___. (brýle)",
+    "options": [
+     "glasses",
+     "jumper",
+     "gloves"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She never wears ___, only a watch. (šperky)",
+    "options": [
+     "jewellery",
+     "pocket",
+     "skirt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My keys are in my ___. (kapsa)",
+    "options": [
+     "pocket",
+     "trousers",
+     "umbrella"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This ___ is very warm. (svetr)",
+    "options": [
+     "jumper",
+     "skirt",
+     "glasses"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What ___ are these shoes? (velikost)",
+    "options": [
+     "size",
+     "coat",
+     "gloves"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-clothes-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "What to wear: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "These ___ are too long for me. (kalhoty)",
+    "answer": [
+     "trousers",
+     "pants"
+    ]
+   },
+   {
+    "text": "It’s snowing, so take your ___. (rukavice)",
+    "answer": [
+     "gloves"
+    ]
+   },
+   {
+    "text": "It’s going to rain. Take an ___. (deštník)",
+    "answer": [
+     "umbrella"
+    ]
+   },
+   {
+    "text": "She never wears ___, only a watch. (šperky)",
+    "answer": [
+     "jewellery",
+     "jewelry"
+    ]
+   },
+   {
+    "text": "This ___ is very warm. (svetr)",
+    "answer": [
+     "jumper",
+     "sweater",
+     "pullover"
+    ]
+   },
+   {
+    "text": "What ___ are these shoes? (velikost)",
+    "answer": [
+     "size"
+    ]
+   }
+  ]
+ },
+ "words-a2-school-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "In the classroom: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Look the word up in a ___. (slovník)",
+    "options": [
+     "dictionary",
+     "history",
+     "lesson"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The first ___ starts at eight. (hodina)",
+    "options": [
+     "lesson",
+     "homework",
+     "university"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is one ___ in this sentence. (chyba)",
+    "options": [
+     "mistake",
+     "desk",
+     "exam"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is your favourite ___? (předmět)",
+    "options": [
+     "subject",
+     "languages",
+     "dictionary"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We have a lot of ___ today. (domácí úkol)",
+    "options": [
+     "homework",
+     "history",
+     "lesson"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Your pen is on your ___. (psací stůl)",
+    "options": [
+     "desk",
+     "university",
+     "mistake"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She speaks three ___. (jazyk, řeč)",
+    "options": [
+     "languages",
+     "exam",
+     "history"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We learnt about the war in ___. (dějepis)",
+    "options": [
+     "history",
+     "dictionary",
+     "homework"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My sister studies at ___. (univerzita)",
+    "options": [
+     "university",
+     "lesson",
+     "desk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have an important ___ in June. (zkouška)",
+    "options": [
+     "exam",
+     "mistake",
+     "languages"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-school-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "In the classroom: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Look the word up in a ___. (slovník)",
+    "answer": [
+     "dictionary"
+    ]
+   },
+   {
+    "text": "There is one ___ in this sentence. (chyba)",
+    "answer": [
+     "mistake",
+     "error"
+    ]
+   },
+   {
+    "text": "We have a lot of ___ today. (domácí úkol)",
+    "answer": [
+     "homework"
+    ]
+   },
+   {
+    "text": "She speaks three ___. (jazyk, řeč)",
+    "answer": [
+     "languages"
+    ]
+   },
+   {
+    "text": "My sister studies at ___. (univerzita)",
+    "answer": [
+     "university"
+    ]
+   },
+   {
+    "text": "I have an important ___ in June. (zkouška)",
+    "answer": [
+     "exam",
+     "examination",
+     "test"
+    ]
+   }
+  ]
+ },
+ "words-a2-work-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Jobs and work: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "She is an ___ and builds bridges. (inženýr)",
+    "options": [
+     "engineer",
+     "boss",
+     "meeting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He works in an ___ in the centre. (kancelář)",
+    "options": [
+     "office",
+     "waiter",
+     "receptionist"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My tooth hurts, I have to see a ___. (zubař)",
+    "options": [
+     "dentist",
+     "farmer",
+     "journalist"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Her ___ is very friendly. (šéf)",
+    "options": [
+     "boss",
+     "factory",
+     "engineer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ brought us the wrong soup. (číšník)",
+    "options": [
+     "waiter",
+     "meeting",
+     "office"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ has two hundred cows. (zemědělec)",
+    "options": [
+     "farmer",
+     "receptionist",
+     "dentist"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They make cars in this ___. (továrna)",
+    "options": [
+     "factory",
+     "journalist",
+     "boss"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We have a ___ every Monday morning. (schůze)",
+    "options": [
+     "meeting",
+     "engineer",
+     "waiter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ gave me the key. (recepční)",
+    "options": [
+     "receptionist",
+     "office",
+     "farmer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ asked her five questions. (novinář)",
+    "options": [
+     "journalist",
+     "dentist",
+     "factory"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-work-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Jobs and work: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "She is an ___ and builds bridges. (inženýr)",
+    "answer": [
+     "engineer"
+    ]
+   },
+   {
+    "text": "My tooth hurts, I have to see a ___. (zubař)",
+    "answer": [
+     "dentist"
+    ]
+   },
+   {
+    "text": "The ___ brought us the wrong soup. (číšník)",
+    "answer": [
+     "waiter"
+    ]
+   },
+   {
+    "text": "They make cars in this ___. (továrna)",
+    "answer": [
+     "factory"
+    ]
+   },
+   {
+    "text": "The ___ gave me the key. (recepční)",
+    "answer": [
+     "receptionist"
+    ]
+   },
+   {
+    "text": "The ___ asked her five questions. (novinář)",
+    "answer": [
+     "journalist"
+    ]
+   }
+  ]
+ },
+ "words-a2-freetime-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Hobbies: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "He plays the ___ in a band. (kytara)",
+    "options": [
+     "guitar",
+     "photo",
+     "tent"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There are eleven players in a football ___. (tým)",
+    "options": [
+     "team",
+     "cinema",
+     "skateboard"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She won first prize in a ___. (soutěž)",
+    "options": [
+     "competition",
+     "song",
+     "chess"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can you take a ___ of us? (fotka)",
+    "options": [
+     "photo",
+     "magazine",
+     "guitar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The film is on at the ___ tonight. (kino)",
+    "options": [
+     "cinema",
+     "tent",
+     "team"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Everybody knows this ___. (písnička)",
+    "options": [
+     "song",
+     "skateboard",
+     "competition"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I read about it in a ___. (časopis)",
+    "options": [
+     "magazine",
+     "chess",
+     "photo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We slept in a ___ by the lake. (stan)",
+    "options": [
+     "tent",
+     "guitar",
+     "cinema"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He goes to school on his ___. (skateboard)",
+    "options": [
+     "skateboard",
+     "team",
+     "song"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My grandpa plays ___ every evening. (šachy)",
+    "options": [
+     "chess",
+     "competition",
+     "magazine"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-freetime-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Hobbies: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "He plays the ___ in a band. (kytara)",
+    "answer": [
+     "guitar"
+    ]
+   },
+   {
+    "text": "She won first prize in a ___. (soutěž)",
+    "answer": [
+     "competition",
+     "contest"
+    ]
+   },
+   {
+    "text": "The film is on at the ___ tonight. (kino)",
+    "answer": [
+     "cinema"
+    ]
+   },
+   {
+    "text": "I read about it in a ___. (časopis)",
+    "answer": [
+     "magazine"
+    ]
+   },
+   {
+    "text": "He goes to school on his ___. (skateboard)",
+    "answer": [
+     "skateboard"
+    ]
+   },
+   {
+    "text": "My grandpa plays ___ every evening. (šachy)",
+    "answer": [
+     "chess"
+    ]
+   }
+  ]
+ },
+ "words-a2-health-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "My body: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "I ate too much and my ___ hurts. (žaludek, břicho)",
+    "options": [
+     "stomach",
+     "temperature",
+     "foot"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She broke her ___ on the ice. (paže, ruka od ramene)",
+    "options": [
+     "arm",
+     "medicine",
+     "ambulance"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The little girl has lost her first ___. (zub)",
+    "options": [
+     "tooth",
+     "shoulder",
+     "temperature"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He has a ___, so he is in bed. (teplota)",
+    "options": [
+     "temperature",
+     "stomach",
+     "medicine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Take this ___ after meals. (lék)",
+    "options": [
+     "medicine",
+     "foot",
+     "arm"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He carried his son on his ___. (rameno)",
+    "options": [
+     "shoulder",
+     "ambulance",
+     "tooth"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I have a ___. Can you turn the music down? (bolest hlavy)",
+    "options": [
+     "headache",
+     "healthy",
+     "temperature"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "My left ___ is bigger than my right one. (chodidlo, noha od kotníku dolů)",
+    "options": [
+     "foot",
+     "stomach",
+     "medicine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Somebody called an ___. (sanitka)",
+    "options": [
+     "ambulance",
+     "arm",
+     "shoulder"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Fruit is ___, but chips aren’t. (zdravý)",
+    "options": [
+     "healthy",
+     "tooth",
+     "headache"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-health-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "My body: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "I ate too much and my ___ hurts. (žaludek, břicho)",
+    "answer": [
+     "stomach"
+    ]
+   },
+   {
+    "text": "The little girl has lost her first ___. (zub)",
+    "answer": [
+     "tooth"
+    ]
+   },
+   {
+    "text": "Take this ___ after meals. (lék)",
+    "answer": [
+     "medicine"
+    ]
+   },
+   {
+    "text": "I have a ___. Can you turn the music down? (bolest hlavy)",
+    "answer": [
+     "headache"
+    ]
+   },
+   {
+    "text": "Somebody called an ___. (sanitka)",
+    "answer": [
+     "ambulance"
+    ]
+   },
+   {
+    "text": "Fruit is ___, but chips aren’t. (zdravý)",
+    "answer": [
+     "healthy"
+    ]
+   }
+  ]
+ },
+ "words-a2-weather-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "The weather outside: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "It’s ___, but it isn’t raining. (zataženo)",
+    "options": [
+     "cloudy",
+     "storm",
+     "ice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is a lot of ___ in the mountains. (sníh)",
+    "options": [
+     "snow",
+     "thunder",
+     "autumn"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s so ___ that I can’t see the house. (mlhavý)",
+    "options": [
+     "foggy",
+     "warm",
+     "dry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The dog hides when there is a ___. (bouřka)",
+    "options": [
+     "storm",
+     "cloudy",
+     "thunder"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We could hear ___ all night. (hrom)",
+    "options": [
+     "thunder",
+     "ice",
+     "snow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s a ___ evening, so we can sit outside. (teplý)",
+    "options": [
+     "warm",
+     "foggy",
+     "windy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It’s too ___ to play badminton. (větrný)",
+    "options": [
+     "windy",
+     "dry",
+     "warm"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is ___ on the road. (led)",
+    "options": [
+     "ice",
+     "cloudy",
+     "thunder"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The leaves are yellow in ___. (podzim)",
+    "options": [
+     "autumn",
+     "snow",
+     "storm"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ground is very ___. It hasn’t rained for weeks. (suchý)",
+    "options": [
+     "dry",
+     "foggy",
+     "windy"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-weather-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "The weather outside: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "It’s ___, but it isn’t raining. (zataženo)",
+    "answer": [
+     "cloudy",
+     "overcast"
+    ]
+   },
+   {
+    "text": "It’s so ___ that I can’t see the house. (mlhavý)",
+    "answer": [
+     "foggy",
+     "misty"
+    ]
+   },
+   {
+    "text": "We could hear ___ all night. (hrom)",
+    "answer": [
+     "thunder"
+    ]
+   },
+   {
+    "text": "It’s too ___ to play badminton. (větrný)",
+    "answer": [
+     "windy"
+    ]
+   },
+   {
+    "text": "The leaves are yellow in ___. (podzim)",
+    "answer": [
+     "autumn",
+     "fall"
+    ]
+   },
+   {
+    "text": "The ground is very ___. It hasn’t rained for weeks. (suchý)",
+    "answer": [
+     "dry"
+    ]
+   }
+  ]
+ },
+ "words-a2-nature-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Animals and nature: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Sněžka is the highest ___ in the country. (hora)",
+    "options": [
+     "mountain",
+     "beach",
+     "grass"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There is a bridge over the ___. (řeka)",
+    "options": [
+     "river",
+     "island",
+     "elephant"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We saw a deer in the ___. (les)",
+    "options": [
+     "forest",
+     "field",
+     "monkey"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The children are playing on the ___. (pláž)",
+    "options": [
+     "beach",
+     "butterfly",
+     "mountain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can only get to the ___ by boat. (ostrov)",
+    "options": [
+     "island",
+     "grass",
+     "river"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There are sheep in the ___. (pole)",
+    "options": [
+     "field",
+     "elephant",
+     "forest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A yellow ___ sat on my hand. (motýl)",
+    "options": [
+     "butterfly",
+     "monkey",
+     "beach"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please don’t walk on the ___. (tráva)",
+    "options": [
+     "grass",
+     "mountain",
+     "island"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "An ___ has a very long nose. (slon)",
+    "options": [
+     "elephant",
+     "river",
+     "field"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ stole my banana. (opice)",
+    "options": [
+     "monkey",
+     "forest",
+     "butterfly"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-nature-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Animals and nature: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Sněžka is the highest ___ in the country. (hora)",
+    "answer": [
+     "mountain"
+    ]
+   },
+   {
+    "text": "We saw a deer in the ___. (les)",
+    "answer": [
+     "forest",
+     "wood",
+     "woods"
+    ]
+   },
+   {
+    "text": "You can only get to the ___ by boat. (ostrov)",
+    "answer": [
+     "island"
+    ]
+   },
+   {
+    "text": "A yellow ___ sat on my hand. (motýl)",
+    "answer": [
+     "butterfly"
+    ]
+   },
+   {
+    "text": "An ___ has a very long nose. (slon)",
+    "answer": [
+     "elephant"
+    ]
+   },
+   {
+    "text": "The ___ stole my banana. (opice)",
+    "answer": [
+     "monkey"
+    ]
+   }
+  ]
+ },
+ "words-a2-people-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Describing people: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "She has a ___ voice. (krásný)",
+    "options": [
+     "beautiful",
+     "shy",
+     "angry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He is ___, so he sits at the back. (vysoký)",
+    "options": [
+     "tall",
+     "curly",
+     "surprised"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The new teacher is ___. Everybody likes her. (přátelský)",
+    "options": [
+     "friendly",
+     "clever",
+     "kind"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "He is ___ and doesn’t say much. (stydlivý)",
+    "options": [
+     "shy",
+     "bored",
+     "beautiful"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She has long ___ hair. (kudrnatý)",
+    "options": [
+     "curly",
+     "angry",
+     "tall"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our dog is so ___ that it can open doors. (chytrý)",
+    "options": [
+     "clever",
+     "surprised",
+     "friendly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There was nothing to do and the children were ___. (znuděný)",
+    "options": [
+     "bored",
+     "kind",
+     "shy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Dad was ___ because I came home late. (naštvaný)",
+    "options": [
+     "angry",
+     "beautiful",
+     "curly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I was ___ to see him there. (překvapený)",
+    "options": [
+     "surprised",
+     "tall",
+     "clever"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was ___ of you to help me. (laskavý)",
+    "options": [
+     "kind",
+     "friendly",
+     "bored"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-people-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Describing people: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "She has a ___ voice. (krásný)",
+    "answer": [
+     "beautiful"
+    ]
+   },
+   {
+    "text": "The new teacher is ___. Everybody likes her. (přátelský)",
+    "answer": [
+     "friendly"
+    ]
+   },
+   {
+    "text": "She has long ___ hair. (kudrnatý)",
+    "answer": [
+     "curly"
+    ]
+   },
+   {
+    "text": "There was nothing to do and the children were ___. (znuděný)",
+    "answer": [
+     "bored"
+    ]
+   },
+   {
+    "text": "I was ___ to see him there. (překvapený)",
+    "answer": [
+     "surprised"
+    ]
+   },
+   {
+    "text": "It was ___ of you to help me. (laskavý)",
+    "answer": [
+     "kind"
+    ]
+   }
+  ]
+ },
+ "words-a2-tech-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Phones and computers: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "Send me a ___ when you get home. (zpráva)",
+    "options": [
+     "message",
+     "screen",
+     "password"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ of my phone is broken. (obrazovka, displej)",
+    "options": [
+     "screen",
+     "address",
+     "website"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Never tell anybody your ___. (heslo)",
+    "options": [
+     "password",
+     "screen",
+     "address"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You can ___ the app for free. (stáhnout)",
+    "options": [
+     "download",
+     "print",
+     "turn off"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Write your email ___ here. (adresa)",
+    "options": [
+     "address",
+     "screen",
+     "keyboard"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Can you ___ the tickets? (vytisknout)",
+    "options": [
+     "print",
+     "turn off",
+     "download"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "I spilt tea on my ___. (klávesnice)",
+    "options": [
+     "keyboard",
+     "screen",
+     "website"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Please ___ your phones during the film. (vypnout)",
+    "options": [
+     "turn off",
+     "camera",
+     "print"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The prices are on our ___. (webová stránka)",
+    "options": [
+     "website",
+     "screen",
+     "message"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "This old ___ still takes good photos. (fotoaparát)",
+    "options": [
+     "camera",
+     "turn off",
+     "download"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-tech-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "Phones and computers: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "Send me a ___ when you get home. (zpráva)",
+    "answer": [
+     "message"
+    ]
+   },
+   {
+    "text": "Never tell anybody your ___. (heslo)",
+    "answer": [
+     "password"
+    ]
+   },
+   {
+    "text": "Write your email ___ here. (adresa)",
+    "answer": [
+     "address"
+    ]
+   },
+   {
+    "text": "I spilt tea on my ___. (klávesnice)",
+    "answer": [
+     "keyboard"
+    ]
+   },
+   {
+    "text": "The prices are on our ___. (webová stránka)",
+    "answer": [
+     "website",
+     "site",
+     "web site"
+    ]
+   },
+   {
+    "text": "This old ___ still takes good photos. (fotoaparát)",
+    "answer": [
+     "camera"
+    ]
+   }
+  ]
+ },
+ "words-a2-holiday-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "On holiday: choose the word",
+  "description": "Choose the word that means the same as the Czech one.",
+  "instructions": "Choose the word that means the same as the Czech one.",
+  "items": [
+   {
+    "q": "I bought a small ___ for my sister. (suvenýr)",
+    "options": [
+     "souvenir",
+     "map",
+     "guide"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our ___ was next to the beach. (hotel)",
+    "options": [
+     "hotel",
+     "tourist",
+     "postcard"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The children spent all day in the ___. (bazén)",
+    "options": [
+     "swimming pool",
+     "castle",
+     "boat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We got lost because we didn’t have a ___. (mapa)",
+    "options": [
+     "map",
+     "luggage",
+     "souvenir"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A ___ asked me the way to the castle. (turista)",
+    "options": [
+     "tourist",
+     "guide",
+     "hotel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The ___ is eight hundred years old. (hrad)",
+    "options": [
+     "castle",
+     "postcard",
+     "swimming pool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our ___ didn’t arrive with us. (zavazadla)",
+    "options": [
+     "luggage",
+     "boat",
+     "map"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Our ___ spoke very good Czech. (průvodce)",
+    "options": [
+     "guide",
+     "souvenir",
+     "tourist"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Grandma still has every ___ I sent her. (pohlednice)",
+    "options": [
+     "postcard",
+     "hotel",
+     "castle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "We went round the island by ___. (loď, člun)",
+    "options": [
+     "boat",
+     "swimming pool",
+     "luggage"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "words-a2-holiday-gap": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "Words by theme",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "words by theme"
+  ],
+  "title": "On holiday: write the word",
+  "description": "Write the English word. Check the spelling.",
+  "instructions": "Write the English word. Check the spelling.",
+  "items": [
+   {
+    "text": "I bought a small ___ for my sister. (suvenýr)",
+    "answer": [
+     "souvenir"
+    ]
+   },
+   {
+    "text": "The children spent all day in the ___. (bazén)",
+    "answer": [
+     "swimming pool",
+     "pool"
+    ]
+   },
+   {
+    "text": "A ___ asked me the way to the castle. (turista)",
+    "answer": [
+     "tourist"
+    ]
+   },
+   {
+    "text": "Our ___ didn’t arrive with us. (zavazadla)",
+    "answer": [
+     "luggage",
+     "baggage"
+    ]
+   },
+   {
+    "text": "Grandma still has every ___ I sent her. (pohlednice)",
+    "answer": [
+     "postcard"
+    ]
+   },
+   {
+    "text": "We went round the island by ___. (loď, člun)",
+    "answer": [
+     "boat"
+    ]
+   }
+  ]
+ },
  "words-home-quiz": {
   "type": "quiz",
   "level": "B1",
@@ -46187,6 +48551,1144 @@ const ADD = {
      "tomorrow",
      "tonight"
     ]
+   }
+  ]
+ },
+ "a2x-r1-notices-1": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 1: notices and messages (1)",
+  "description": "Read the short text. Choose the sentence that means the same.",
+  "instructions": "Read the short text. Choose the sentence that means the same.",
+  "items": [
+   {
+    "q": "Sign on a shop door: “Back in ten minutes. Please wait or ring the bell at number 7.”",
+    "options": [
+     "The shop will open again soon.",
+     "The shop opens at ten o’clock.",
+     "The shop is now at number 7."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Message: “Hi Leo! I’ve got your blue jacket. You left it in my car. I’ll bring it to football tonight. Max”",
+    "options": [
+     "Leo will get his jacket back this evening.",
+     "Leo has to go to Max’s car.",
+     "Max wants to buy a blue jacket."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Notice at a swimming pool: “Children under ten must swim with an adult.”",
+    "options": [
+     "A nine-year-old can’t swim here alone.",
+     "Adults can’t swim with children.",
+     "Only ten children can swim here."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Email: “Dear students, there is no English lesson on Thursday because Mrs Bell is ill. Please do page 20 at home.”",
+    "options": [
+     "Students have to work at home this week.",
+     "Students have a new teacher on Thursday.",
+     "Students should visit Mrs Bell."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sign in a café: “Buy two cakes and get a free cup of tea.”",
+    "options": [
+     "You don’t pay for the tea if you have two cakes.",
+     "You get two cakes for the price of one.",
+     "You must buy tea with your cake."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Note: “Anna, can you buy some bread on your way home? We’ve got milk. Mum”",
+    "options": [
+     "Anna should go to the shop before she comes home.",
+     "Anna should buy bread and milk.",
+     "Mum is going to the shop."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "a2x-r1-notices-2": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 1: notices and messages (2)",
+  "description": "Read the short text. Choose the sentence that means the same.",
+  "instructions": "Read the short text. Choose the sentence that means the same.",
+  "items": [
+   {
+    "q": "Sign at a station: “The lift is not working. Please use the stairs at the other end of the platform.”",
+    "options": [
+     "You have to walk up or down.",
+     "You have to take another train.",
+     "You have to wait for the lift."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Message: “Tim, the film starts at 7.30, not 8. Can we meet at 7 in front of the cinema? Lily”",
+    "options": [
+     "The film starts earlier than Tim thought.",
+     "Lily wants to meet Tim after the film.",
+     "The film is half an hour long."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Poster: “Lost: a small grey cat. Her name is Smoke. If you see her, please call Ben on 555 0142.”",
+    "options": [
+     "Ben wants to find his cat.",
+     "Ben has found a cat.",
+     "Ben wants to buy a cat."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Notice in a library: “You can keep books for three weeks. DVDs: three days only.”",
+    "options": [
+     "You have to bring films back sooner than books.",
+     "You can take only three books home.",
+     "The library is closed for three weeks."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Email: “Hi Kate, thanks for inviting me to your party. I’d love to come, but I’m working that evening. Have a great time! Jo”",
+    "options": [
+     "Jo can’t go to the party.",
+     "Jo will come to the party after work.",
+     "Jo is having a party too."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sign in a park: “Please do not give bread to the birds. It makes them ill.”",
+    "options": [
+     "Bread is bad for the birds.",
+     "The birds here are hungry.",
+     "You can’t eat your lunch here."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "a2x-r1-notices-3": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 1: notices and messages (3)",
+  "description": "Read the short text. Choose the right answer.",
+  "instructions": "Read the short text. Choose the right answer.",
+  "items": [
+   {
+    "q": "Message: “Sara, I’m on the bus, but there are a lot of cars. Start dinner without me! Dan” Why is Dan writing?",
+    "options": [
+     "to say that he will be late",
+     "to ask Sara to cook",
+     "to say that he isn’t hungry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Notice at a school: “Trip to the zoo: give your money to Mr Hall by Friday, please.” What do students have to do?",
+    "options": [
+     "pay for the trip before the weekend",
+     "go to the zoo on Friday",
+     "tell Mr Hall which animals they like"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sign in a clothes shop: “Try on three things at a time, please.” What does it say?",
+    "options": [
+     "You can’t take four things with you.",
+     "You have to buy three things.",
+     "The shop closes at three."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Message: “Hi Grandpa, I got the job! I start on Monday. Thanks for helping me with the letter. Eva” What is Eva doing?",
+    "options": [
+     "telling him some good news",
+     "asking him for help",
+     "asking him about a letter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Notice on a bike: “For sale. Two years old, new wheels. £60. Ask in flat 4.” What should you do if you want the bike?",
+    "options": [
+     "speak to somebody in flat 4",
+     "send £60 in a letter",
+     "buy new wheels for it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Email: “Dear Mr Novák, your room is ready from 2 p.m. If you arrive earlier, you can leave your bags with us.” What can Mr Novák do in the morning?",
+    "options": [
+     "leave his bags at the hotel",
+     "go to his room",
+     "have breakfast in his room"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "a2x-r1-notices-4": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 1: notices and messages (4)",
+  "description": "Read the short text. Choose the right answer.",
+  "instructions": "Read the short text. Choose the right answer.",
+  "items": [
+   {
+    "q": "Sign on a beach: “No swimming when the red flag is up.” What does it say?",
+    "options": [
+     "Look at the flag before you swim.",
+     "You can never swim here.",
+     "Swim only near the red flag."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Message: “Pete, Mum’s birthday is on Sunday! I’ll make the cake. Can you get some flowers? Zoe” What does Zoe want Pete to do?",
+    "options": [
+     "buy something for Mum",
+     "make a cake",
+     "come on Saturday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Notice in a hotel: “Breakfast is from 7 to 10. On Saturdays and Sundays you can come an hour later.” When does breakfast finish on Sunday?",
+    "options": [
+     "at 11",
+     "at 10",
+     "at 8"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Email: “Hi Sam, I can’t find my maths book. Did I leave it at your house yesterday? Could you look, please? Tom” What should Sam do?",
+    "options": [
+     "look for a book",
+     "bring his maths book to Tom’s house",
+     "help Tom with maths"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Sign on a museum door: “Students: show your student card and pay half.” What is true?",
+    "options": [
+     "Tickets are cheaper for students.",
+     "Students don’t have to pay.",
+     "Students can come in half an hour earlier."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Message: “Hi Mia, it’s raining, so let’s not play tennis. Would you like to come to my place and watch a film? Ola” What is Ola doing?",
+    "options": [
+     "changing the plan",
+     "asking Mia about the weather",
+     "inviting Mia to the cinema"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "a2x-r4-bicycle": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 4: the first bicycles",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "Two hundred years ago, people went to ___ places on foot or by horse.",
+    "options": [
+     "most",
+     "much",
+     "every"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In 1817, a German man called Karl Drais ___ a machine with two wheels.",
+    "options": [
+     "made",
+     "did",
+     "took"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It was made of wood, and it was very ___: more than twenty kilos.",
+    "options": [
+     "heavy",
+     "strong",
+     "large"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "It didn’t ___ any pedals, so you had to push it with your feet.",
+    "options": [
+     "have",
+     "be",
+     "make"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Later bicycles were faster, but they were also more ___, and people often fell.",
+    "options": [
+     "dangerous",
+     "afraid",
+     "careful"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Today there are more than a billion bicycles in the ___.",
+    "options": [
+     "world",
+     "earth",
+     "place"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "a2x-r4-giraffe": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 4: the giraffe",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "The giraffe is the ___ animal in the world.",
+    "options": [
+     "tallest",
+     "longest",
+     "oldest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A baby giraffe is already ___ than most people when it is born.",
+    "options": [
+     "taller",
+     "tall",
+     "tallest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Giraffes live in Africa and ___ most of the day eating leaves.",
+    "options": [
+     "spend",
+     "make",
+     "stay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They don’t drink every day, because there is ___ water in the leaves.",
+    "options": [
+     "enough",
+     "many",
+     "few"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They don’t ___ much either: often less than two hours a day.",
+    "options": [
+     "sleep",
+     "asleep",
+     "bed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When two giraffes fight, they use ___ long necks.",
+    "options": [
+     "their",
+     "its",
+     "his"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "a2x-r4-pizza": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 4: the story of pizza",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "Pizza ___ from Naples, a city in the south of Italy.",
+    "options": [
+     "comes",
+     "goes",
+     "stays"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Three hundred years ago, it was food for ___ people, because it was cheap.",
+    "options": [
+     "poor",
+     "bad",
+     "low"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They bought it in the street and ate it without a ___.",
+    "options": [
+     "plate",
+     "bowl",
+     "cooker"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Later, many Italians went to live in America and ___ their favourite food with them.",
+    "options": [
+     "took",
+     "caught",
+     "kept"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The first American pizza restaurant ___ in New York in 1905.",
+    "options": [
+     "opened",
+     "stood up",
+     "turned on"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Now you can find pizza in ___ every country.",
+    "options": [
+     "almost",
+     "quite",
+     "really"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "a2x-r4-lighthouse": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 4: a girl in a lighthouse",
+  "description": "The sentences go in text order. Choose the word that fits each gap.",
+  "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+  "shuffle": false,
+  "items": [
+   {
+    "q": "Grace Darling was ___ in England in 1815.",
+    "options": [
+     "born",
+     "birth",
+     "began"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She lived in a lighthouse on a small ___, with water all around it.",
+    "options": [
+     "island",
+     "country",
+     "beach"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Her father ___ after the light and helped ships at night.",
+    "options": [
+     "looked",
+     "watched",
+     "saw"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "One night in 1838 there was a terrible storm, and a ship ___ a rock.",
+    "options": [
+     "hit",
+     "fought",
+     "pushed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Grace saw some people on the rock and went to help them with her father in a ___ boat.",
+    "options": [
+     "small",
+     "short",
+     "few"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "They saved nine people, and Grace soon became ___.",
+    "options": [
+     "famous",
+     "favourite",
+     "popular with"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "a2x-r5-visit": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 5: an email about a visit",
+  "description": "Write one word in each gap. The sentences go in text order.",
+  "instructions": "Write one word in each gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Hi Ella, thank you ___ your email.",
+    "answer": [
+     "for"
+    ]
+   },
+   {
+    "text": "I’m very happy that you ___ coming to see us next weekend.",
+    "answer": [
+     "are",
+     "'re",
+     "’re"
+    ]
+   },
+   {
+    "text": "We live near the station, so you don’t need ___ take a taxi.",
+    "answer": [
+     "to"
+    ]
+   },
+   {
+    "text": "___ you like swimming? There is a nice lake here.",
+    "answer": [
+     "do"
+    ]
+   },
+   {
+    "text": "In the evening we can go to ___ cinema or stay at home.",
+    "answer": [
+     "the",
+     "a"
+    ]
+   },
+   {
+    "text": "Tell me what ___ your train arrives, and I’ll meet you at the station.",
+    "answer": [
+     "time"
+    ]
+   }
+  ]
+ },
+ "a2x-r5-phone": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 5: a new phone",
+  "description": "Write one word in each gap. The sentences go in text order.",
+  "instructions": "Write one word in each gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Hi Jack, I’ve ___ a new phone!",
+    "answer": [
+     "got",
+     "bought",
+     "found",
+     "ordered"
+    ]
+   },
+   {
+    "text": "My old one fell into the bath ___ Tuesday.",
+    "answer": [
+     "on"
+    ]
+   },
+   {
+    "text": "The new one is much better ___ the old one.",
+    "answer": [
+     "than"
+    ]
+   },
+   {
+    "text": "It isn’t very pretty, ___ it takes really good photos.",
+    "answer": [
+     "but",
+     "though",
+     "yet"
+    ]
+   },
+   {
+    "text": "Can you send ___ your number again, please?",
+    "answer": [
+     "me"
+    ]
+   },
+   {
+    "text": "I haven’t got ___ numbers in it yet!",
+    "answer": [
+     "any",
+     "many",
+     "my",
+     "the"
+    ]
+   }
+  ]
+ },
+ "a2x-r5-club": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 5: a question about a club",
+  "description": "Write one word in each gap. The sentences go in text order.",
+  "instructions": "Write one word in each gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Dear Mr Price, I saw your poster ___ the library.",
+    "answer": [
+     "in",
+     "at",
+     "outside",
+     "near",
+     "by"
+    ]
+   },
+   {
+    "text": "I ___ like to come to your photo club.",
+    "answer": [
+     "would",
+     "'d",
+     "’d"
+    ]
+   },
+   {
+    "text": "I am thirteen years ___. Is that OK?",
+    "answer": [
+     "old"
+    ]
+   },
+   {
+    "text": "How ___ does it cost?",
+    "answer": [
+     "much"
+    ]
+   },
+   {
+    "text": "I haven’t got a camera. ___ I use my phone?",
+    "answer": [
+     "can",
+     "could",
+     "may"
+    ]
+   },
+   {
+    "text": "There ___ two other girls in my class who want to come too.",
+    "answer": [
+     "are"
+    ]
+   }
+  ]
+ },
+ "a2x-r5-holiday": {
+  "type": "gap",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "a2 key: exam practice"
+  ],
+  "title": "Reading Part 5: a message from the seaside",
+  "description": "Write one word in each gap. The sentences go in text order.",
+  "instructions": "Write one word in each gap. The sentences go in text order.",
+  "shuffle": false,
+  "items": [
+   {
+    "text": "Hi everyone, we ___ having a great time in Croatia!",
+    "answer": [
+     "are",
+     "'re",
+     "’re"
+    ]
+   },
+   {
+    "text": "We arrived three days ___.",
+    "answer": [
+     "ago"
+    ]
+   },
+   {
+    "text": "Yesterday we ___ to an island by boat.",
+    "answer": [
+     "went",
+     "got",
+     "travelled",
+     "traveled",
+     "sailed"
+    ]
+   },
+   {
+    "text": "There were ___ many people that we couldn’t find a place to sit.",
+    "answer": [
+     "so"
+    ]
+   },
+   {
+    "text": "The water is warm, and Dad swims ___ morning.",
+    "answer": [
+     "every",
+     "each",
+     "all"
+    ]
+   },
+   {
+    "text": "We’re flying home ___ Saturday, but nobody wants to go!",
+    "answer": [
+     "on",
+     "this",
+     "next"
+    ]
+   }
+  ]
+ },
+ "tell-plans-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Future: will and going to",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "future: will and going to"
+  ],
+  "title": "What does it tell you? Plans",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "“I’m going to buy a car.” What do you know?",
+    "options": [
+     "He thought about it before.",
+     "He has a new car.",
+     "He decided it this second."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m cold. — I’ll close the window.” When did she decide to close it?",
+    "options": [
+     "just now",
+     "yesterday",
+     "last week"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m seeing the dentist on Monday.” What do you know?",
+    "options": [
+     "The dentist knows that he’s coming.",
+     "He’s at the dentist’s now.",
+     "He sees the dentist every Monday."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Look at the sky! It’s going to rain.” What do you know?",
+    "options": [
+     "She can see dark clouds.",
+     "It’s raining now.",
+     "It rained in the morning."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I think it will be a nice day.” What do you know?",
+    "options": [
+     "It’s only what he thinks.",
+     "He knows it for sure.",
+     "The day is over."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m not going to eat sweets this month.” What do you know?",
+    "options": [
+     "She decided to stop for a month.",
+     "She doesn’t like sweets.",
+     "There are no sweets at home."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-rules-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Modal verbs: can, might, should, would",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "modal verbs: can, might, should, would"
+  ],
+  "title": "What does it tell you? Can, must, have to",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "“You don’t have to wear a tie.” What do you know?",
+    "options": [
+     "You can choose.",
+     "Ties are not allowed.",
+     "You need a tie."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You mustn’t take photos here.” What do you know?",
+    "options": [
+     "Photos are not allowed.",
+     "You don’t need photos.",
+     "You should take one photo."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Can I open the window?” What does she want?",
+    "options": [
+     "She’s asking if it’s OK.",
+     "She wants to know how to do it.",
+     "She wants you to open it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Can you open the window?” What does he want?",
+    "options": [
+     "He wants you to do it.",
+     "He’s going to do it.",
+     "He wants to know if the window is new."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“You should talk to your teacher.” What do you know?",
+    "options": [
+     "She thinks it’s a good idea for you.",
+     "She’s my teacher.",
+     "You have no choice."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I had to work on Sunday.” What do you know?",
+    "options": [
+     "He worked, and it wasn’t his choice.",
+     "He wanted to work, but he couldn’t.",
+     "He works every Sunday."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-compare-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Comparing Adjectives",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "comparing adjectives"
+  ],
+  "title": "What does it tell you? Older, the oldest",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "“My sister is older than me.” What do you know?",
+    "options": [
+     "He is younger than his sister.",
+     "His sister is an old woman.",
+     "They are the same age."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’m the youngest in the family.” What do you know?",
+    "options": [
+     "Everybody else in the family is older.",
+     "She has one older brother.",
+     "She is a small child."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“This hotel is cheaper than that one.” What do you know?",
+    "options": [
+     "The other hotel costs more.",
+     "This hotel is very cheap.",
+     "Both hotels cost the same."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“It was the worst day of my life.” What do you know?",
+    "options": [
+     "No other day was so bad.",
+     "The day before was worse.",
+     "It was a good day."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“My new job isn’t as easy as my old one.” What do you know?",
+    "options": [
+     "The old job was easier.",
+     "The new job is easier.",
+     "Both jobs are the same."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Your English is getting better.” What do you know?",
+    "options": [
+     "It was not so good before.",
+     "It was better last year.",
+     "It can’t be better."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-have-you-ever-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Present Perfect",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "present perfect"
+  ],
+  "title": "What does it tell you? I have been, I went",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "“I’ve been to London.” What do you know?",
+    "options": [
+     "She was there at some time in her life.",
+     "She is in London now.",
+     "She goes to London every year."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I went to London in May.” What do you know?",
+    "options": [
+     "We know when he was there.",
+     "He is still in London.",
+     "He’s going there in May."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I’ve lost my phone.” What do you know?",
+    "options": [
+     "She doesn’t have it now.",
+     "She has it again.",
+     "She has never had a phone."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“He has just left.” What do you know?",
+    "options": [
+     "He was here a minute ago.",
+     "He left last night.",
+     "He’s leaving soon."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I haven’t finished yet.” What do you know?",
+    "options": [
+     "He’s still working on it.",
+     "He finished a minute ago.",
+     "He doesn’t want to finish."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“Have you ever eaten sushi?” What does she want to know?",
+    "options": [
+     "if you have tried it at any time in your life",
+     "if you want sushi now",
+     "if you ate sushi last night"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "tell-because-so-quiz": {
+  "type": "quiz",
+  "level": "A2",
+  "pack": "Conjunctions: and, but, so, because",
+  "area": "grammar",
+  "tags": [
+   "grammar",
+   "conjunctions: and, but, so, because"
+  ],
+  "title": "What does it tell you? Because, so, but",
+  "description": "Read what the person says. What do you know now?",
+  "instructions": "Read what the person says. What do you know now?",
+  "items": [
+   {
+    "q": "“I was tired, so I went to bed.” What was first?",
+    "options": [
+     "She was tired.",
+     "She went to bed.",
+     "Both at the same time."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I went home because it was late.” Why did he go home?",
+    "options": [
+     "It was late.",
+     "He was at home.",
+     "He didn’t like the party."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“The soup was cold, but I ate it.” What do you know?",
+    "options": [
+     "The cold soup didn’t stop her.",
+     "She didn’t eat the soup.",
+     "She likes cold soup best."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“We can go by bus or walk.” What do you know?",
+    "options": [
+     "There are two ways to get there.",
+     "They will do both.",
+     "There is no bus."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“I called you when I got home.” What was first?",
+    "options": [
+     "He came home.",
+     "He called.",
+     "We don’t know."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "“It’s a nice flat, but …” What do you think comes next?",
+    "options": [
+     "something bad about the flat",
+     "another nice thing",
+     "the price of a car"
+    ],
+    "answer": 0
    }
   ]
  },
@@ -62321,6 +65823,2556 @@ const ADD = {
     "auditor"
    ]
   ],
+  "ask": ""
+ },
+ "a2x-l1-saturday": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 1: choose the picture (1)",
+  "description": "Choose the right picture.",
+  "audio": "audio/five-saturday.mp3",
+  "before": "You will hear five short conversations. Say the names of the pictures first.",
+  "speakers": [
+   "Zoe",
+   "Max",
+   "Coach",
+   "Nick",
+   "Lucy",
+   "Ben",
+   "Dad",
+   "Ella",
+   "Kate",
+   "Chris"
+  ],
+  "lines": [
+   [
+    "Zoe",
+    "I’m hungry. Let’s make pancakes."
+   ],
+   [
+    "Max",
+    "Good idea. What do we need?"
+   ],
+   [
+    "Zoe",
+    "Flour, two eggs, milk and a little salt."
+   ],
+   [
+    "Max",
+    "I’ll mix them in the big bowl."
+   ],
+   [
+    "Zoe",
+    "Don’t forget to whisk it well."
+   ],
+   [
+    "Max",
+    "Now heat some oil in the pan?"
+   ],
+   [
+    "Zoe",
+    "Yes, but not too much."
+   ],
+   [
+    "Max",
+    "How long do I fry it?"
+   ],
+   [
+    "Zoe",
+    "About a minute on each side. Then turn it over."
+   ],
+   [
+    "Max",
+    "Watch me. I can throw it in the air."
+   ],
+   [
+    "Zoe",
+    "Max! It’s on the ceiling."
+   ],
+   [
+    "Coach",
+    "Nick, sit down. What happened?"
+   ],
+   [
+    "Nick",
+    "I fell and turned my ankle."
+   ],
+   [
+    "Coach",
+    "Can you move your toes?"
+   ],
+   [
+    "Nick",
+    "Yes, but it hurts."
+   ],
+   [
+    "Coach",
+    "Does your knee hurt too?"
+   ],
+   [
+    "Nick",
+    "No, just the ankle. And my elbow is bleeding a bit."
+   ],
+   [
+    "Coach",
+    "Let me see. That’s only a small cut."
+   ],
+   [
+    "Nick",
+    "Can I go back on the pitch?"
+   ],
+   [
+    "Coach",
+    "Certainly not. Put this ice on your foot."
+   ],
+   [
+    "Nick",
+    "It’s so cold!"
+   ],
+   [
+    "Coach",
+    "Good. Keep it there for fifteen minutes."
+   ],
+   [
+    "Lucy",
+    "Hi! Come in. Have you got much luggage?"
+   ],
+   [
+    "Ben",
+    "No, I’ve only got two bags."
+   ],
+   [
+    "Lucy",
+    "Do you have a job?"
+   ],
+   [
+    "Ben",
+    "Yes, I have. I work in a bakery, so I have breakfast at four in the morning."
+   ],
+   [
+    "Lucy",
+    "Four! Have you got a car?"
+   ],
+   [
+    "Ben",
+    "No, I haven’t. I’ve got a bike."
+   ],
+   [
+    "Lucy",
+    "Do you have any pets?"
+   ],
+   [
+    "Ben",
+    "Well, I’ve got a small dog. Has this flat got a garden?"
+   ],
+   [
+    "Lucy",
+    "It hasn’t got a garden, but there’s a park next door. I have a cat."
+   ],
+   [
+    "Ben",
+    "Has the cat got a problem with dogs?"
+   ],
+   [
+    "Lucy",
+    "She hides if she sees one. No, I’m joking. She sleeps all day."
+   ],
+   [
+    "Ben",
+    "Great. Can we have a coffee and talk?"
+   ],
+   [
+    "Dad",
+    "Right, what’s on the list?"
+   ],
+   [
+    "Ella",
+    "Six tomatoes, two boxes of eggs and some strawberries."
+   ],
+   [
+    "Dad",
+    "How many people are coming?"
+   ],
+   [
+    "Ella",
+    "Twelve. Ten children and two women from my class."
+   ],
+   [
+    "Dad",
+    "Your teachers?"
+   ],
+   [
+    "Ella",
+    "Yes. Have we got enough glasses?"
+   ],
+   [
+    "Dad",
+    "There are some glasses, but the knives are all old."
+   ],
+   [
+    "Ella",
+    "We need new jeans too."
+   ],
+   [
+    "Dad",
+    "Jeans? For the party?"
+   ],
+   [
+    "Ella",
+    "Mine are torn. And Mum says your trousers are too short."
+   ],
+   [
+    "Dad",
+    "The news is not good today. How much is all this?"
+   ],
+   [
+    "Ella",
+    "Fifty euros."
+   ],
+   [
+    "Dad",
+    "Fifty euros is a lot for some strawberries and two pairs of jeans."
+   ],
+   [
+    "Ella",
+    "The jeans are another fifty."
+   ],
+   [
+    "Kate",
+    "Welcome to Leeds! The lift is broken, so we take the stairs."
+   ],
+   [
+    "Chris",
+    "The lift? Oh, you mean the elevator."
+   ],
+   [
+    "Kate",
+    "That’s it. My flat is on the second floor."
+   ],
+   [
+    "Chris",
+    "Great. Where can I leave my pants to dry?"
+   ],
+   [
+    "Kate",
+    "Your trousers, please. Here pants are underwear!"
+   ],
+   [
+    "Chris",
+    "Oh no. I’ll remember that."
+   ],
+   [
+    "Kate",
+    "Are you hungry? We can get chips."
+   ],
+   [
+    "Chris",
+    "I love chips. With ketchup, out of the bag?"
+   ],
+   [
+    "Kate",
+    "Those are crisps here. Chips are hot, like your fries."
+   ],
+   [
+    "Chris",
+    "Then I need a dictionary and a cup of coffee."
+   ],
+   [
+    "Kate",
+    "I’ve only got tea."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Zoe and Max are making pancakes. What do they need two of?",
+    "options": [
+     "pic:1f95a eggs",
+     "pic:1f95b milk",
+     "pic:1f9c2 salt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. Nick is talking to his coach. Where does he have to put the ice?",
+    "options": [
+     "pic:1f9b6 on his foot",
+     "pic:1f9b5 on his leg",
+     "pic:1f4aa on his arm"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. Ben is moving to a new flat. What has he got?",
+    "options": [
+     "pic:1f6b2 a bike",
+     "pic:1f697 a car",
+     "pic:1f408 a cat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. Ella and her dad have a shopping list. What do they need six of?",
+    "options": [
+     "pic:1f345 tomatoes",
+     "pic:1f95a eggs",
+     "pic:1f353 strawberries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. Chris is visiting Kate. What will he drink?",
+    "options": [
+     "pic:1f375 tea",
+     "pic:2615 coffee",
+     "pic:1f9c3 juice"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l1-sunday": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 1: choose the picture (2)",
+  "description": "Choose the right picture.",
+  "audio": "audio/five-sunday.mp3",
+  "before": "You will hear five short conversations. Say the names of the pictures first.",
+  "speakers": [
+   "Ola",
+   "Petr",
+   "Alex",
+   "Mia",
+   "Lucy",
+   "Uncle",
+   "Host",
+   "Nina",
+   "Agent",
+   "Simon"
+  ],
+  "lines": [
+   [
+    "Ola",
+    "What have we got for the picnic?"
+   ],
+   [
+    "Petr",
+    "Some bread and a few apples."
+   ],
+   [
+    "Ola",
+    "How much cheese is there?"
+   ],
+   [
+    "Petr",
+    "Only a little. We need more."
+   ],
+   [
+    "Ola",
+    "Shall I get a bottle of juice?"
+   ],
+   [
+    "Petr",
+    "Get two bottles. It’s hot."
+   ],
+   [
+    "Ola",
+    "Any eggs?"
+   ],
+   [
+    "Petr",
+    "Six eggs, but they aren’t cooked."
+   ],
+   [
+    "Ola",
+    "What about furniture? Have we got chairs?"
+   ],
+   [
+    "Petr",
+    "No chairs. Just a blanket."
+   ],
+   [
+    "Ola",
+    "And how many forks?"
+   ],
+   [
+    "Petr",
+    "None. We’ll eat with our fingers."
+   ],
+   [
+    "Alex",
+    "I love weekends."
+   ],
+   [
+    "Mia",
+    "So do I. Do you get up early?"
+   ],
+   [
+    "Alex",
+    "No, I don’t. I sleep until ten."
+   ],
+   [
+    "Mia",
+    "So do I! Are you a good cook?"
+   ],
+   [
+    "Alex",
+    "No, I’m not. I can’t even make soup."
+   ],
+   [
+    "Mia",
+    "Neither can I. Did you go out last Saturday?"
+   ],
+   [
+    "Alex",
+    "Yes, I did. I went to the climbing wall."
+   ],
+   [
+    "Mia",
+    "So did I! I didn’t see you."
+   ],
+   [
+    "Alex",
+    "I was the man on the floor."
+   ],
+   [
+    "Mia",
+    "Oh, was that you? Are you going again?"
+   ],
+   [
+    "Alex",
+    "I hope so. Are you?"
+   ],
+   [
+    "Mia",
+    "I think so. I’ve never been so tired."
+   ],
+   [
+    "Alex",
+    "Neither have I."
+   ],
+   [
+    "Lucy",
+    "Who is this? She is very pretty."
+   ],
+   [
+    "Uncle",
+    "That is your grandma. She is twenty here."
+   ],
+   [
+    "Lucy",
+    "And the man with the big hat?"
+   ],
+   [
+    "Uncle",
+    "That is her brother, Joe."
+   ],
+   [
+    "Lucy",
+    "So he is my uncle?"
+   ],
+   [
+    "Uncle",
+    "No. He is your mum’s uncle."
+   ],
+   [
+    "Lucy",
+    "Is this baby me?"
+   ],
+   [
+    "Uncle",
+    "No, that is your mum."
+   ],
+   [
+    "Lucy",
+    "Who is the boy with the dog?"
+   ],
+   [
+    "Uncle",
+    "That is me."
+   ],
+   [
+    "Lucy",
+    "You had a lot of hair!"
+   ],
+   [
+    "Host",
+    "What time do you get up?"
+   ],
+   [
+    "Nina",
+    "I always get up at four o’clock."
+   ],
+   [
+    "Host",
+    "Do you eat breakfast at home?"
+   ],
+   [
+    "Nina",
+    "No. I drink a cup of tea in the car and I eat breakfast at work at eight."
+   ],
+   [
+    "Host",
+    "What do you do first at the studio?"
+   ],
+   [
+    "Nina",
+    "I read the news very carefully."
+   ],
+   [
+    "Host",
+    "Are you ever late?"
+   ],
+   [
+    "Nina",
+    "I have never been late for the show. Well, once."
+   ],
+   [
+    "Host",
+    "What happened?"
+   ],
+   [
+    "Nina",
+    "I left my keys in the fridge last winter."
+   ],
+   [
+    "Host",
+    "When do you finish?"
+   ],
+   [
+    "Nina",
+    "I usually go home at one, and I sleep for two hours in the afternoon."
+   ],
+   [
+    "Host",
+    "Do you like your job?"
+   ],
+   [
+    "Nina",
+    "I like it very much. But I don’t like alarm clocks at all."
+   ],
+   [
+    "Agent",
+    "Good morning, City Flats."
+   ],
+   [
+    "Simon",
+    "Hello. I’m calling about the flat in River Street. How many rooms are there?"
+   ],
+   [
+    "Agent",
+    "There are two rooms and a bathroom."
+   ],
+   [
+    "Simon",
+    "Is there a kitchen?"
+   ],
+   [
+    "Agent",
+    "There isn’t a kitchen, but there is a cooker in the hall."
+   ],
+   [
+    "Simon",
+    "In the hall? OK. Is there a lift?"
+   ],
+   [
+    "Agent",
+    "No, there isn’t. But there are only five floors."
+   ],
+   [
+    "Simon",
+    "I see. Are there any shops near the flat?"
+   ],
+   [
+    "Agent",
+    "Yes, there are lots of shops. And there’s a big park behind the house."
+   ],
+   [
+    "Simon",
+    "That sounds good. Is there any furniture?"
+   ],
+   [
+    "Agent",
+    "There’s a bed, a table and one chair. There were two chairs, but there was a small accident."
+   ],
+   [
+    "Simon",
+    "What kind of accident?"
+   ],
+   [
+    "Agent",
+    "Well, there is a hole in the floor. But don’t worry. There’s a carpet on it!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Ola and Petr are planning a picnic. What do they need more of?",
+    "options": [
+     "pic:1f9c0 cheese",
+     "pic:1f35e bread",
+     "pic:1f34e apples"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. Alex is talking to Mia. What can’t he cook?",
+    "options": [
+     "pic:1f372 soup",
+     "pic:1f95e pancakes",
+     "pic:1f355 pizza"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. Lucy is looking at old photos. What animal is with the boy?",
+    "options": [
+     "pic:1f415 a dog",
+     "pic:1f408 a cat",
+     "pic:1f40e a horse"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. Nina works on the radio. Where does she have her first cup of tea?",
+    "options": [
+     "pic:1f697 in the car",
+     "pic:1f3e0 at home",
+     "pic:1f3e2 at work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. Simon is asking about a flat. What is behind the house?",
+    "options": [
+     "pic:1f3de a park",
+     "pic:1f3ea a shop",
+     "pic:1f3eb a school"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l2-hotel": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 2: a night in a hotel",
+  "description": "Complete the notes. Write one word, a number, a date or a time.",
+  "audio": "audio/listen-hotel-a2.mp3",
+  "before": "What is missing: a number, a time or a thing?",
+  "speakers": [
+   "Eva"
+  ],
+  "lines": [
+   [
+    "Eva",
+    "Last weekend I stayed in a hotel in a city by the river. I arrived late in the evening and I was very tired. At reception, I said, “Hello, I have a reservation. My name is Eva Šimková. I booked a single room for two nights.” The receptionist gave me a key card for room 214, on the second floor. Breakfast was included, from seven to ten, in the restaurant next to the lift."
+   ],
+   [
+    "Eva",
+    "I went up to my room, and there was a problem. The room was very cold. The heating did not work, and there was only one pillow on the bed. I went back to reception and said, “Excuse me, I am sorry, but there is a problem with my room.”"
+   ],
+   [
+    "Eva",
+    "The receptionist was very polite. She said, “I am very sorry. Could you wait here for five minutes, please? I will send somebody to look at it.” I asked, “Actually, could I change rooms? I am very tired.”"
+   ],
+   [
+    "Eva",
+    "She said, “Yes, I think so. I have a room on the third floor. It is bigger, and it has a view of the river. The heating works. I checked this morning.” I asked, “Is there an extra charge?” She said, “No, there is not. It is our mistake. And I will bring you an extra pillow and a hot tea, free of charge.”"
+   ],
+   [
+    "Eva",
+    "The new room was room 312. It was warm and quiet, and the view of the river was beautiful at night. I drank my tea and I slept for ten hours."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Number of Eva’s first room: ___",
+    "type": "text",
+    "answer": [
+     "214",
+     "two hundred and fourteen",
+     "two one four"
+    ]
+   },
+   {
+    "q": "Breakfast: from 7 to ___",
+    "type": "text",
+    "answer": [
+     "10",
+     "ten",
+     "10:00",
+     "10.00",
+     "10 am",
+     "10 a.m."
+    ]
+   },
+   {
+    "q": "Problem: the room was very ___",
+    "type": "text",
+    "answer": [
+     "cold"
+    ]
+   },
+   {
+    "q": "The new room is on the ___ floor",
+    "type": "text",
+    "answer": [
+     "third",
+     "3rd",
+     "3"
+    ]
+   },
+   {
+    "q": "Free of charge: a pillow and a hot ___",
+    "type": "text",
+    "answer": [
+     "tea",
+     "cup of tea"
+    ]
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l2-week": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 2: the first week at university",
+  "description": "Complete the notes. Write one word, a number, a date or a time.",
+  "audio": "audio/listen-first-week-a2.mp3",
+  "before": "What is missing: a day, a number or a thing?",
+  "speakers": [
+   "Hana"
+  ],
+  "lines": [
+   [
+    "Hana",
+    "My name is Hana and I study accounting at the university in Olomouc. This is my first year. My first week was busy, but I liked it."
+   ],
+   [
+    "Hana",
+    "On Monday, we had a lecture about the balance sheet. The teacher, Dr Kučera, is very friendly. He said, “Accounting is the language of business.” I wrote it in my notebook."
+   ],
+   [
+    "Hana",
+    "On Tuesday, we had our first seminar. We learnt the words debit and credit. At first I did not understand them, but my classmate Petra explained them to me over lunch. We use a lot of new English words, so I make a list every evening."
+   ],
+   [
+    "Hana",
+    "On Thursday, we got our first homework. We have to record ten transactions in a journal and hand it in on Monday. I think it is difficult, but I will try. After class, we went for a coffee, and everybody said the same thing: “We need a calculator and a lot of patience.”"
+   ]
+  ],
+  "items": [
+   {
+    "q": "Hana’s first seminar: on ___",
+    "type": "text",
+    "answer": [
+     "tuesday"
+    ]
+   },
+   {
+    "q": "Every evening she makes a list of new English ___",
+    "type": "text",
+    "answer": [
+     "words",
+     "word"
+    ]
+   },
+   {
+    "q": "Homework: write down ___ transactions",
+    "type": "text",
+    "answer": [
+     "10",
+     "ten"
+    ]
+   },
+   {
+    "q": "She has to give her homework to the teacher on ___",
+    "type": "text",
+    "answer": [
+     "monday"
+    ]
+   },
+   {
+    "q": "After class on Thursday they went for a ___",
+    "type": "text",
+    "answer": [
+     "coffee",
+     "cup of coffee"
+    ]
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l2-pharmacy": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 2: at the pharmacy",
+  "description": "Complete the notes. Write one word, a number, a date or a time.",
+  "audio": "audio/listen-pharmacy-a1.mp3",
+  "before": "What is missing: a number, a day or a thing?",
+  "speakers": [
+   "Mark"
+  ],
+  "lines": [
+   [
+    "Mark",
+    "Yesterday I had a bad headache. It was very bad. I did not have any tablets at home, so I went to the pharmacy."
+   ],
+   [
+    "Mark",
+    "“Good morning,” I said. “I have a headache.” The pharmacist was very kind. She asked, “Do you have a temperature?” I said, “No, I do not. I feel OK. Only my head hurts.”"
+   ],
+   [
+    "Mark",
+    "She gave me some tablets. She said, “Take one tablet in the morning and one in the evening. Drink a lot of water.” The tablets were six euros fifty. I gave her ten euros, and she gave me three euros fifty change."
+   ],
+   [
+    "Mark",
+    "She also said, “If you still have a headache on Friday, please go to the doctor.” I said, “Thank you very much. Goodbye!” And she said, “Get well soon!”"
+   ],
+   [
+    "Mark",
+    "Now I am at home. I have my tablets, and I have a big glass of water. I think I am OK."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Mark’s problem: a bad ___",
+    "type": "text",
+    "answer": [
+     "headache"
+    ]
+   },
+   {
+    "q": "Take one tablet in the morning and one in the ___",
+    "type": "text",
+    "answer": [
+     "evening"
+    ]
+   },
+   {
+    "q": "Drink a lot of ___",
+    "type": "text",
+    "answer": [
+     "water"
+    ]
+   },
+   {
+    "q": "The tablets cost €___",
+    "type": "text",
+    "answer": [
+     "6.50",
+     "6,50",
+     "6:50",
+     "six euros fifty",
+     "six fifty",
+     "€6.50",
+     "€6,50"
+    ]
+   },
+   {
+    "q": "If it doesn’t get better, go to the doctor on ___",
+    "type": "text",
+    "answer": [
+     "friday"
+    ]
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l2-lunch": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 2: lunch with a friend",
+  "description": "Complete the notes. Write one word, a number, a date or a time.",
+  "audio": "audio/listen-restaurant-a1.mp3",
+  "before": "What is missing: a number, a place or some food?",
+  "speakers": [
+   "Sara"
+  ],
+  "lines": [
+   [
+    "Sara",
+    "Today I have lunch with my friend Tom. We go to a small restaurant near the park. It is twelve o’clock and the restaurant is full."
+   ],
+   [
+    "Sara",
+    "The waiter says, “Good afternoon. A table for two?” I say, “Yes, please.” He gives us the menu. There is soup, chicken, fish and pasta."
+   ],
+   [
+    "Sara",
+    "Tom says, “I would like the chicken with rice.” I do not eat meat, so I take the pasta with cheese. The waiter asks, “What would you like to drink?” Tom orders a cola, and I order water."
+   ],
+   [
+    "Sara",
+    "The food is very good. The pasta is hot and the cheese is lovely. After lunch, we have a coffee and one big piece of chocolate cake. We share it."
+   ],
+   [
+    "Sara",
+    "Then I ask, “Can we have the bill, please?” The bill is thirty-two euros. We pay and we say, “Thank you!” It is a very nice lunch."
+   ]
+  ],
+  "items": [
+   {
+    "q": "The restaurant is near the ___",
+    "type": "text",
+    "answer": [
+     "park"
+    ]
+   },
+   {
+    "q": "Time of lunch: ___",
+    "type": "text",
+    "answer": [
+     "12",
+     "twelve",
+     "12:00",
+     "12.00",
+     "twelve o’clock",
+     "twelve o'clock",
+     "12 o’clock",
+     "12 o'clock",
+     "noon",
+     "12 pm",
+     "12 p.m."
+    ]
+   },
+   {
+    "q": "Tom’s lunch: chicken with ___",
+    "type": "text",
+    "answer": [
+     "rice"
+    ]
+   },
+   {
+    "q": "They share a piece of chocolate ___",
+    "type": "text",
+    "answer": [
+     "cake"
+    ]
+   },
+   {
+    "q": "The bill: €___",
+    "type": "text",
+    "answer": [
+     "32",
+     "thirty-two",
+     "thirty two",
+     "€32"
+    ]
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l3-airport": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 3: where is Dad?",
+  "description": "Choose A, B or C.",
+  "audio": "audio/listen-airport-a2.mp3",
+  "before": "You will hear Eliška and Bára talking on the phone. Read the questions first.",
+  "speakers": [
+   "Eliška",
+   "Bára"
+  ],
+  "lines": [
+   [
+    "Eliška",
+    "Hi, Bára! Where are you? We are waiting for you at the restaurant."
+   ],
+   [
+    "Bára",
+    "Hi! I’m standing at the airport."
+   ],
+   [
+    "Eliška",
+    "At the airport? What are you doing there?"
+   ],
+   [
+    "Bára",
+    "I’m looking for Dad. His plane is landing right now."
+   ],
+   [
+    "Eliška",
+    "Dad? But Dad is sitting next to me. He’s eating soup!"
+   ],
+   [
+    "Bára",
+    "What? That’s not possible. Is he wearing his brown hat?"
+   ],
+   [
+    "Eliška",
+    "Yes, he is. And he’s laughing at you."
+   ],
+   [
+    "Bára",
+    "But he’s coming back from Italy today!"
+   ],
+   [
+    "Eliška",
+    "No, he’s flying to Italy next Tuesday. Today we’re celebrating Mum’s birthday. Everybody is here."
+   ],
+   [
+    "Bára",
+    "Oh no. I’ve got the wrong day. And it’s snowing here, and all the taxis are leaving."
+   ],
+   [
+    "Eliška",
+    "Don’t worry. Uncle Petr is putting on his coat. He’s coming for you."
+   ],
+   [
+    "Bára",
+    "Thank you! What are you doing now?"
+   ],
+   [
+    "Eliška",
+    "We’re ordering a big cake. But we aren’t cutting it without you."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Where is Eliška?",
+    "options": [
+     "at a restaurant",
+     "at the airport",
+     "at home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What is Dad doing now?",
+    "options": [
+     "having some soup",
+     "coming back from Italy",
+     "looking for his hat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. When is Dad going to Italy?",
+    "options": [
+     "next week",
+     "today",
+     "tomorrow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. Why is the family together?",
+    "options": [
+     "It’s Mum’s birthday.",
+     "Dad is home again.",
+     "Bára is leaving."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. How will Bára get to the others?",
+    "options": [
+     "Her uncle will come for her.",
+     "She will take a taxi.",
+     "She will walk in the snow."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l3-cafe": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 3: a job in a café",
+  "description": "Choose A, B or C.",
+  "audio": "audio/listen-interview-a2.mp3",
+  "before": "You will hear Martin and Nela talking about a job. Read the questions first.",
+  "speakers": [
+   "Martin",
+   "Nela"
+  ],
+  "lines": [
+   [
+    "Martin",
+    "Hello, Nela. Come in and sit down. Did you find us easily?"
+   ],
+   [
+    "Nela",
+    "Yes, thank you. The café is next to my bus stop."
+   ],
+   [
+    "Martin",
+    "Great. So, why do you want to work here?"
+   ],
+   [
+    "Nela",
+    "I like coffee, and I like talking to people."
+   ],
+   [
+    "Martin",
+    "Good answer. Have you got any experience?"
+   ],
+   [
+    "Nela",
+    "Yes. Last summer I worked in an ice cream shop."
+   ],
+   [
+    "Martin",
+    "How long did you work there?"
+   ],
+   [
+    "Nela",
+    "Two months. It was hard, but it was fun."
+   ],
+   [
+    "Martin",
+    "What languages do you speak?"
+   ],
+   [
+    "Nela",
+    "Czech, English and a little German."
+   ],
+   [
+    "Martin",
+    "When can you start?"
+   ],
+   [
+    "Nela",
+    "On the first of July. Can I ask you something too?"
+   ],
+   [
+    "Martin",
+    "Of course. What would you like to know?"
+   ],
+   [
+    "Nela",
+    "How many days a week do I work? And who makes the coffee?"
+   ],
+   [
+    "Martin",
+    "Four days a week. And you make the coffee! Don’t worry, my sister teaches everybody."
+   ],
+   [
+    "Nela",
+    "How long does it take to learn?"
+   ],
+   [
+    "Martin",
+    "One day for the coffee. One week for the milk!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Why was it easy for Nela to find the café?",
+    "options": [
+     "Her bus stops next to it.",
+     "She lives next to it.",
+     "She often has coffee there."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What did Nela do last summer?",
+    "options": [
+     "She sold ice cream.",
+     "She worked in a café.",
+     "She learned German."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. When can Nela start?",
+    "options": [
+     "in July",
+     "in June",
+     "next summer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. How many days a week will she work?",
+    "options": [
+     "four",
+     "two",
+     "seven"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. What takes longer to learn?",
+    "options": [
+     "working with the milk",
+     "making the coffee",
+     "talking to people"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l3-flat": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 3: a flat in River Street",
+  "description": "Choose A, B or C.",
+  "audio": "audio/listen-new-flat-a2.mp3",
+  "before": "You will hear Simon asking about a flat. Read the questions first.",
+  "speakers": [
+   "Agent",
+   "Simon"
+  ],
+  "lines": [
+   [
+    "Agent",
+    "Good morning, City Flats."
+   ],
+   [
+    "Simon",
+    "Hello. I’m calling about the flat in River Street. How many rooms are there?"
+   ],
+   [
+    "Agent",
+    "There are two rooms and a bathroom."
+   ],
+   [
+    "Simon",
+    "Is there a kitchen?"
+   ],
+   [
+    "Agent",
+    "There isn’t a kitchen, but there is a cooker in the hall."
+   ],
+   [
+    "Simon",
+    "In the hall? OK. Is there a lift?"
+   ],
+   [
+    "Agent",
+    "No, there isn’t. But there are only five floors."
+   ],
+   [
+    "Simon",
+    "I see. Are there any shops near the flat?"
+   ],
+   [
+    "Agent",
+    "Yes, there are lots of shops. And there’s a big park behind the house."
+   ],
+   [
+    "Simon",
+    "That sounds good. Is there any furniture?"
+   ],
+   [
+    "Agent",
+    "There’s a bed, a table and one chair. There were two chairs, but there was a small accident."
+   ],
+   [
+    "Simon",
+    "What kind of accident?"
+   ],
+   [
+    "Agent",
+    "Well, there is a hole in the floor. But don’t worry. There’s a carpet on it!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. Where can you cook in the flat?",
+    "options": [
+     "in the hall",
+     "in the kitchen",
+     "in the bathroom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. What is a problem with the house?",
+    "options": [
+     "You have to use the stairs.",
+     "It is far from the shops.",
+     "It has too many rooms."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What does Simon like?",
+    "options": [
+     "the shops and the park",
+     "the big kitchen",
+     "the furniture"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. How many chairs are there now?",
+    "options": [
+     "one",
+     "two",
+     "none"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. Why is there a carpet on the floor?",
+    "options": [
+     "There is a hole under it.",
+     "The floor is cold.",
+     "The agent likes it."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l3-mess": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 3: one hour to clean the flat",
+  "description": "Choose A, B or C.",
+  "audio": "audio/listen-mess-a2.mp3",
+  "before": "You will hear Dan and his brother Lukas. Read the questions first.",
+  "speakers": [
+   "Dan",
+   "Lukas"
+  ],
+  "lines": [
+   [
+    "Dan",
+    "Lukas, wake up! Mum is coming home in an hour!"
+   ],
+   [
+    "Lukas",
+    "What? I thought she was coming tomorrow."
+   ],
+   [
+    "Dan",
+    "No, today! Look at this place. We have to do the washing-up, do the shopping and make the beds."
+   ],
+   [
+    "Lukas",
+    "OK, OK. Let’s make a plan. I’ll do the shopping."
+   ],
+   [
+    "Dan",
+    "No, you always do that! You do the washing-up. I’ll go to the shop."
+   ],
+   [
+    "Lukas",
+    "Fine. But who made this mess in the kitchen?"
+   ],
+   [
+    "Dan",
+    "You did! You made pancakes at midnight."
+   ],
+   [
+    "Lukas",
+    "Oh yes. They were good. Did you do the washing?"
+   ],
+   [
+    "Dan",
+    "I did it on Monday, but I made a mistake. Mum’s white shirt is pink now."
+   ],
+   [
+    "Lukas",
+    "Oh no. We should do something nice for her. Let’s make a cake!"
+   ],
+   [
+    "Dan",
+    "A cake? In one hour? Can you make a cake?"
+   ],
+   [
+    "Lukas",
+    "No. But I can make a phone call. Hello, is that the bakery?"
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. When is Mum coming home?",
+    "options": [
+     "in an hour",
+     "tomorrow",
+     "at midnight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. Who is going to the shop?",
+    "options": [
+     "Dan",
+     "Lukas",
+     "both of them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. What did Lukas do last night?",
+    "options": [
+     "He cooked.",
+     "He washed the clothes.",
+     "He made the beds."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. What is wrong with Mum’s shirt?",
+    "options": [
+     "It is a different colour now.",
+     "It is too small now.",
+     "Dan can’t find it."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. How will they get a cake?",
+    "options": [
+     "They will buy one.",
+     "They will make one.",
+     "Mum will bring one."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l4-sunday": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 4: five short conversations (1)",
+  "description": "Choose A, B or C.",
+  "audio": "audio/five-sunday.mp3",
+  "before": "You will hear five short conversations. Read each question before you listen.",
+  "speakers": [
+   "Ola",
+   "Petr",
+   "Alex",
+   "Mia",
+   "Lucy",
+   "Uncle",
+   "Host",
+   "Nina",
+   "Agent",
+   "Simon"
+  ],
+  "lines": [
+   [
+    "Ola",
+    "What have we got for the picnic?"
+   ],
+   [
+    "Petr",
+    "Some bread and a few apples."
+   ],
+   [
+    "Ola",
+    "How much cheese is there?"
+   ],
+   [
+    "Petr",
+    "Only a little. We need more."
+   ],
+   [
+    "Ola",
+    "Shall I get a bottle of juice?"
+   ],
+   [
+    "Petr",
+    "Get two bottles. It’s hot."
+   ],
+   [
+    "Ola",
+    "Any eggs?"
+   ],
+   [
+    "Petr",
+    "Six eggs, but they aren’t cooked."
+   ],
+   [
+    "Ola",
+    "What about furniture? Have we got chairs?"
+   ],
+   [
+    "Petr",
+    "No chairs. Just a blanket."
+   ],
+   [
+    "Ola",
+    "And how many forks?"
+   ],
+   [
+    "Petr",
+    "None. We’ll eat with our fingers."
+   ],
+   [
+    "Alex",
+    "I love weekends."
+   ],
+   [
+    "Mia",
+    "So do I. Do you get up early?"
+   ],
+   [
+    "Alex",
+    "No, I don’t. I sleep until ten."
+   ],
+   [
+    "Mia",
+    "So do I! Are you a good cook?"
+   ],
+   [
+    "Alex",
+    "No, I’m not. I can’t even make soup."
+   ],
+   [
+    "Mia",
+    "Neither can I. Did you go out last Saturday?"
+   ],
+   [
+    "Alex",
+    "Yes, I did. I went to the climbing wall."
+   ],
+   [
+    "Mia",
+    "So did I! I didn’t see you."
+   ],
+   [
+    "Alex",
+    "I was the man on the floor."
+   ],
+   [
+    "Mia",
+    "Oh, was that you? Are you going again?"
+   ],
+   [
+    "Alex",
+    "I hope so. Are you?"
+   ],
+   [
+    "Mia",
+    "I think so. I’ve never been so tired."
+   ],
+   [
+    "Alex",
+    "Neither have I."
+   ],
+   [
+    "Lucy",
+    "Who is this? She is very pretty."
+   ],
+   [
+    "Uncle",
+    "That is your grandma. She is twenty here."
+   ],
+   [
+    "Lucy",
+    "And the man with the big hat?"
+   ],
+   [
+    "Uncle",
+    "That is her brother, Joe."
+   ],
+   [
+    "Lucy",
+    "So he is my uncle?"
+   ],
+   [
+    "Uncle",
+    "No. He is your mum’s uncle."
+   ],
+   [
+    "Lucy",
+    "Is this baby me?"
+   ],
+   [
+    "Uncle",
+    "No, that is your mum."
+   ],
+   [
+    "Lucy",
+    "Who is the boy with the dog?"
+   ],
+   [
+    "Uncle",
+    "That is me."
+   ],
+   [
+    "Lucy",
+    "You had a lot of hair!"
+   ],
+   [
+    "Host",
+    "What time do you get up?"
+   ],
+   [
+    "Nina",
+    "I always get up at four o’clock."
+   ],
+   [
+    "Host",
+    "Do you eat breakfast at home?"
+   ],
+   [
+    "Nina",
+    "No. I drink a cup of tea in the car and I eat breakfast at work at eight."
+   ],
+   [
+    "Host",
+    "What do you do first at the studio?"
+   ],
+   [
+    "Nina",
+    "I read the news very carefully."
+   ],
+   [
+    "Host",
+    "Are you ever late?"
+   ],
+   [
+    "Nina",
+    "I have never been late for the show. Well, once."
+   ],
+   [
+    "Host",
+    "What happened?"
+   ],
+   [
+    "Nina",
+    "I left my keys in the fridge last winter."
+   ],
+   [
+    "Host",
+    "When do you finish?"
+   ],
+   [
+    "Nina",
+    "I usually go home at one, and I sleep for two hours in the afternoon."
+   ],
+   [
+    "Host",
+    "Do you like your job?"
+   ],
+   [
+    "Nina",
+    "I like it very much. But I don’t like alarm clocks at all."
+   ],
+   [
+    "Agent",
+    "Good morning, City Flats."
+   ],
+   [
+    "Simon",
+    "Hello. I’m calling about the flat in River Street. How many rooms are there?"
+   ],
+   [
+    "Agent",
+    "There are two rooms and a bathroom."
+   ],
+   [
+    "Simon",
+    "Is there a kitchen?"
+   ],
+   [
+    "Agent",
+    "There isn’t a kitchen, but there is a cooker in the hall."
+   ],
+   [
+    "Simon",
+    "In the hall? OK. Is there a lift?"
+   ],
+   [
+    "Agent",
+    "No, there isn’t. But there are only five floors."
+   ],
+   [
+    "Simon",
+    "I see. Are there any shops near the flat?"
+   ],
+   [
+    "Agent",
+    "Yes, there are lots of shops. And there’s a big park behind the house."
+   ],
+   [
+    "Simon",
+    "That sounds good. Is there any furniture?"
+   ],
+   [
+    "Agent",
+    "There’s a bed, a table and one chair. There were two chairs, but there was a small accident."
+   ],
+   [
+    "Simon",
+    "What kind of accident?"
+   ],
+   [
+    "Agent",
+    "Well, there is a hole in the floor. But don’t worry. There’s a carpet on it!"
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. You hear two friends talking about a picnic. What is the problem with the eggs?",
+    "options": [
+     "Nobody has cooked them.",
+     "There are only two.",
+     "They are too old."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. You hear Alex and Mia. What do they find out?",
+    "options": [
+     "They were at the same place on Saturday.",
+     "They both cook very well.",
+     "They both get up early."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. You hear a girl and her uncle. What are they doing?",
+    "options": [
+     "looking at old photos",
+     "visiting Grandma",
+     "choosing a hat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. You hear a woman talking about her day. Why does she get up so early?",
+    "options": [
+     "because of her job",
+     "because of her children",
+     "because she can’t sleep"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. You hear a man on the phone. What does he want?",
+    "options": [
+     "to find a place to live",
+     "to sell his flat",
+     "to buy some furniture"
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l4-saturday": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 4: five short conversations (2)",
+  "description": "Choose A, B or C.",
+  "audio": "audio/five-saturday.mp3",
+  "before": "You will hear five short conversations. Read each question before you listen.",
+  "speakers": [
+   "Zoe",
+   "Max",
+   "Coach",
+   "Nick",
+   "Lucy",
+   "Ben",
+   "Dad",
+   "Ella",
+   "Kate",
+   "Chris"
+  ],
+  "lines": [
+   [
+    "Zoe",
+    "I’m hungry. Let’s make pancakes."
+   ],
+   [
+    "Max",
+    "Good idea. What do we need?"
+   ],
+   [
+    "Zoe",
+    "Flour, two eggs, milk and a little salt."
+   ],
+   [
+    "Max",
+    "I’ll mix them in the big bowl."
+   ],
+   [
+    "Zoe",
+    "Don’t forget to whisk it well."
+   ],
+   [
+    "Max",
+    "Now heat some oil in the pan?"
+   ],
+   [
+    "Zoe",
+    "Yes, but not too much."
+   ],
+   [
+    "Max",
+    "How long do I fry it?"
+   ],
+   [
+    "Zoe",
+    "About a minute on each side. Then turn it over."
+   ],
+   [
+    "Max",
+    "Watch me. I can throw it in the air."
+   ],
+   [
+    "Zoe",
+    "Max! It’s on the ceiling."
+   ],
+   [
+    "Coach",
+    "Nick, sit down. What happened?"
+   ],
+   [
+    "Nick",
+    "I fell and turned my ankle."
+   ],
+   [
+    "Coach",
+    "Can you move your toes?"
+   ],
+   [
+    "Nick",
+    "Yes, but it hurts."
+   ],
+   [
+    "Coach",
+    "Does your knee hurt too?"
+   ],
+   [
+    "Nick",
+    "No, just the ankle. And my elbow is bleeding a bit."
+   ],
+   [
+    "Coach",
+    "Let me see. That’s only a small cut."
+   ],
+   [
+    "Nick",
+    "Can I go back on the pitch?"
+   ],
+   [
+    "Coach",
+    "Certainly not. Put this ice on your foot."
+   ],
+   [
+    "Nick",
+    "It’s so cold!"
+   ],
+   [
+    "Coach",
+    "Good. Keep it there for fifteen minutes."
+   ],
+   [
+    "Lucy",
+    "Hi! Come in. Have you got much luggage?"
+   ],
+   [
+    "Ben",
+    "No, I’ve only got two bags."
+   ],
+   [
+    "Lucy",
+    "Do you have a job?"
+   ],
+   [
+    "Ben",
+    "Yes, I have. I work in a bakery, so I have breakfast at four in the morning."
+   ],
+   [
+    "Lucy",
+    "Four! Have you got a car?"
+   ],
+   [
+    "Ben",
+    "No, I haven’t. I’ve got a bike."
+   ],
+   [
+    "Lucy",
+    "Do you have any pets?"
+   ],
+   [
+    "Ben",
+    "Well, I’ve got a small dog. Has this flat got a garden?"
+   ],
+   [
+    "Lucy",
+    "It hasn’t got a garden, but there’s a park next door. I have a cat."
+   ],
+   [
+    "Ben",
+    "Has the cat got a problem with dogs?"
+   ],
+   [
+    "Lucy",
+    "She hides if she sees one. No, I’m joking. She sleeps all day."
+   ],
+   [
+    "Ben",
+    "Great. Can we have a coffee and talk?"
+   ],
+   [
+    "Dad",
+    "Right, what’s on the list?"
+   ],
+   [
+    "Ella",
+    "Six tomatoes, two boxes of eggs and some strawberries."
+   ],
+   [
+    "Dad",
+    "How many people are coming?"
+   ],
+   [
+    "Ella",
+    "Twelve. Ten children and two women from my class."
+   ],
+   [
+    "Dad",
+    "Your teachers?"
+   ],
+   [
+    "Ella",
+    "Yes. Have we got enough glasses?"
+   ],
+   [
+    "Dad",
+    "There are some glasses, but the knives are all old."
+   ],
+   [
+    "Ella",
+    "We need new jeans too."
+   ],
+   [
+    "Dad",
+    "Jeans? For the party?"
+   ],
+   [
+    "Ella",
+    "Mine are torn. And Mum says your trousers are too short."
+   ],
+   [
+    "Dad",
+    "The news is not good today. How much is all this?"
+   ],
+   [
+    "Ella",
+    "Fifty euros."
+   ],
+   [
+    "Dad",
+    "Fifty euros is a lot for some strawberries and two pairs of jeans."
+   ],
+   [
+    "Ella",
+    "The jeans are another fifty."
+   ],
+   [
+    "Kate",
+    "Welcome to Leeds! The lift is broken, so we take the stairs."
+   ],
+   [
+    "Chris",
+    "The lift? Oh, you mean the elevator."
+   ],
+   [
+    "Kate",
+    "That’s it. My flat is on the second floor."
+   ],
+   [
+    "Chris",
+    "Great. Where can I leave my pants to dry?"
+   ],
+   [
+    "Kate",
+    "Your trousers, please. Here pants are underwear!"
+   ],
+   [
+    "Chris",
+    "Oh no. I’ll remember that."
+   ],
+   [
+    "Kate",
+    "Are you hungry? We can get chips."
+   ],
+   [
+    "Chris",
+    "I love chips. With ketchup, out of the bag?"
+   ],
+   [
+    "Kate",
+    "Those are crisps here. Chips are hot, like your fries."
+   ],
+   [
+    "Chris",
+    "Then I need a dictionary and a cup of coffee."
+   ],
+   [
+    "Kate",
+    "I’ve only got tea."
+   ]
+  ],
+  "items": [
+   {
+    "q": "1. You hear two friends in the kitchen. What goes wrong?",
+    "options": [
+     "The pancake goes too high.",
+     "The pan is too hot.",
+     "They forget the salt."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "2. You hear a coach and a player. What does the coach say?",
+    "options": [
+     "Nick can’t play any more now.",
+     "Nick has to go to hospital.",
+     "Nick has to stand up and run."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "3. You hear two new flatmates. What do we learn about Ben?",
+    "options": [
+     "He gets up very early.",
+     "He has a lot of bags.",
+     "He doesn’t like animals."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "4. You hear a girl and her dad. What does Dad say about the shopping?",
+    "options": [
+     "It costs a lot.",
+     "There are too many guests.",
+     "They don’t need eggs."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "5. You hear Kate and Chris. Why don’t they understand each other?",
+    "options": [
+     "They use different words.",
+     "The music is too loud.",
+     "Chris speaks very fast."
+    ],
+    "answer": 0
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l5-radio": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 5: a day on the radio",
+  "description": "Listen and match. Three answers are not needed.",
+  "audio": "audio/listen-daily-routine-a2.mp3",
+  "before": "When does Nina do these things? You will hear them in the same order, only the keys come earlier.",
+  "speakers": [
+   "Host",
+   "Nina"
+  ],
+  "lines": [
+   [
+    "Host",
+    "What time do you get up?"
+   ],
+   [
+    "Nina",
+    "I always get up at four o’clock."
+   ],
+   [
+    "Host",
+    "Do you eat breakfast at home?"
+   ],
+   [
+    "Nina",
+    "No. I drink a cup of tea in the car and I eat breakfast at work at eight."
+   ],
+   [
+    "Host",
+    "What do you do first at the studio?"
+   ],
+   [
+    "Nina",
+    "I read the news very carefully."
+   ],
+   [
+    "Host",
+    "Are you ever late?"
+   ],
+   [
+    "Nina",
+    "I have never been late for the show. Well, once."
+   ],
+   [
+    "Host",
+    "What happened?"
+   ],
+   [
+    "Nina",
+    "I left my keys in the fridge last winter."
+   ],
+   [
+    "Host",
+    "When do you finish?"
+   ],
+   [
+    "Nina",
+    "I usually go home at one, and I sleep for two hours in the afternoon."
+   ],
+   [
+    "Host",
+    "Do you like your job?"
+   ],
+   [
+    "Nina",
+    "I like it very much. But I don’t like alarm clocks at all."
+   ]
+  ],
+  "items": [
+   {
+    "q": "Nina gets up",
+    "options": [
+     "at eight o’clock",
+     "last Monday",
+     "at six o’clock",
+     "at one o’clock",
+     "in the afternoon",
+     "in the evening",
+     "at four o’clock",
+     "last winter"
+    ],
+    "answer": 6
+   },
+   {
+    "q": "Nina has breakfast",
+    "options": [
+     "at eight o’clock",
+     "last Monday",
+     "at six o’clock",
+     "at one o’clock",
+     "in the afternoon",
+     "in the evening",
+     "at four o’clock",
+     "last winter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Nina’s keys were in the fridge",
+    "options": [
+     "at eight o’clock",
+     "last Monday",
+     "at six o’clock",
+     "at one o’clock",
+     "in the afternoon",
+     "in the evening",
+     "at four o’clock",
+     "last winter"
+    ],
+    "answer": 7
+   },
+   {
+    "q": "Nina goes home",
+    "options": [
+     "at eight o’clock",
+     "last Monday",
+     "at six o’clock",
+     "at one o’clock",
+     "in the afternoon",
+     "in the evening",
+     "at four o’clock",
+     "last winter"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Nina sleeps for two hours",
+    "options": [
+     "at eight o’clock",
+     "last Monday",
+     "at six o’clock",
+     "at one o’clock",
+     "in the afternoon",
+     "in the evening",
+     "at four o’clock",
+     "last winter"
+    ],
+    "answer": 4
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l5-picnic": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 5: what about the food?",
+  "description": "Listen and match. Three answers are not needed.",
+  "audio": "audio/listen-picnic-list-a2.mp3",
+  "before": "What do Ola and Petr say about each thing?",
+  "speakers": [
+   "Ola",
+   "Petr"
+  ],
+  "lines": [
+   [
+    "Ola",
+    "What have we got for the picnic?"
+   ],
+   [
+    "Petr",
+    "Some bread and a few apples."
+   ],
+   [
+    "Ola",
+    "How much cheese is there?"
+   ],
+   [
+    "Petr",
+    "Only a little. We need more."
+   ],
+   [
+    "Ola",
+    "Shall I get a bottle of juice?"
+   ],
+   [
+    "Petr",
+    "Get two bottles. It’s hot."
+   ],
+   [
+    "Ola",
+    "Any eggs?"
+   ],
+   [
+    "Petr",
+    "Six eggs, but they aren’t cooked."
+   ],
+   [
+    "Ola",
+    "What about furniture? Have we got chairs?"
+   ],
+   [
+    "Petr",
+    "No chairs. Just a blanket."
+   ],
+   [
+    "Ola",
+    "And how many forks?"
+   ],
+   [
+    "Petr",
+    "None. We’ll eat with our fingers."
+   ]
+  ],
+  "items": [
+   {
+    "q": "the cheese",
+    "options": [
+     "They will sit on something else.",
+     "It is already in the car.",
+     "They need more of it.",
+     "It is too expensive.",
+     "They aren’t ready to eat.",
+     "They will use their hands.",
+     "Petr doesn’t like it.",
+     "Ola should get two bottles."
+    ],
+    "answer": 2
+   },
+   {
+    "q": "the juice",
+    "options": [
+     "They will sit on something else.",
+     "It is already in the car.",
+     "They need more of it.",
+     "It is too expensive.",
+     "They aren’t ready to eat.",
+     "They will use their hands.",
+     "Petr doesn’t like it.",
+     "Ola should get two bottles."
+    ],
+    "answer": 7
+   },
+   {
+    "q": "the eggs",
+    "options": [
+     "They will sit on something else.",
+     "It is already in the car.",
+     "They need more of it.",
+     "It is too expensive.",
+     "They aren’t ready to eat.",
+     "They will use their hands.",
+     "Petr doesn’t like it.",
+     "Ola should get two bottles."
+    ],
+    "answer": 4
+   },
+   {
+    "q": "the chairs",
+    "options": [
+     "They will sit on something else.",
+     "It is already in the car.",
+     "They need more of it.",
+     "It is too expensive.",
+     "They aren’t ready to eat.",
+     "They will use their hands.",
+     "Petr doesn’t like it.",
+     "Ola should get two bottles."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "the forks",
+    "options": [
+     "They will sit on something else.",
+     "It is already in the car.",
+     "They need more of it.",
+     "It is too expensive.",
+     "They aren’t ready to eat.",
+     "They will use their hands.",
+     "Petr doesn’t like it.",
+     "Ola should get two bottles."
+    ],
+    "answer": 5
+   }
+  ],
+  "words": [],
+  "ask": ""
+ },
+ "a2x-l5-words": {
+  "type": "listen",
+  "level": "A2",
+  "pack": "A2 Key: exam practice",
+  "area": "other",
+  "tags": [
+   "listening",
+   "a2 key: exam practice"
+  ],
+  "title": "Listening Part 5: one word, two meanings",
+  "description": "Listen and match. Three answers are not needed.",
+  "audio": "audio/listen-two-englishes-a2.mp3",
+  "before": "Kate is British and Chris is American. What does each word mean in Britain?",
+  "speakers": [
+   "Kate",
+   "Chris"
+  ],
+  "lines": [
+   [
+    "Kate",
+    "Welcome to Leeds! The lift is broken, so we take the stairs."
+   ],
+   [
+    "Chris",
+    "The lift? Oh, you mean the elevator."
+   ],
+   [
+    "Kate",
+    "That’s it. My flat is on the second floor."
+   ],
+   [
+    "Chris",
+    "Great. Where can I leave my pants to dry?"
+   ],
+   [
+    "Kate",
+    "Your trousers, please. Here pants are underwear!"
+   ],
+   [
+    "Chris",
+    "Oh no. I’ll remember that."
+   ],
+   [
+    "Kate",
+    "Are you hungry? We can get chips."
+   ],
+   [
+    "Chris",
+    "I love chips. With ketchup, out of the bag?"
+   ],
+   [
+    "Kate",
+    "Those are crisps here. Chips are hot, like your fries."
+   ],
+   [
+    "Chris",
+    "Then I need a dictionary and a cup of coffee."
+   ],
+   [
+    "Kate",
+    "I’ve only got tea."
+   ]
+  ],
+  "items": [
+   {
+    "q": "a lift",
+    "options": [
+     "You wear them over your underwear.",
+     "You drink it with milk.",
+     "They are hot.",
+     "It is another word for underwear.",
+     "You find words in it.",
+     "You put it on your food.",
+     "You use it to go up and down.",
+     "They are cold and come in a bag."
+    ],
+    "answer": 6
+   },
+   {
+    "q": "trousers",
+    "options": [
+     "You wear them over your underwear.",
+     "You drink it with milk.",
+     "They are hot.",
+     "It is another word for underwear.",
+     "You find words in it.",
+     "You put it on your food.",
+     "You use it to go up and down.",
+     "They are cold and come in a bag."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "pants",
+    "options": [
+     "You wear them over your underwear.",
+     "You drink it with milk.",
+     "They are hot.",
+     "It is another word for underwear.",
+     "You find words in it.",
+     "You put it on your food.",
+     "You use it to go up and down.",
+     "They are cold and come in a bag."
+    ],
+    "answer": 3
+   },
+   {
+    "q": "chips",
+    "options": [
+     "You wear them over your underwear.",
+     "You drink it with milk.",
+     "They are hot.",
+     "It is another word for underwear.",
+     "You find words in it.",
+     "You put it on your food.",
+     "You use it to go up and down.",
+     "They are cold and come in a bag."
+    ],
+    "answer": 2
+   },
+   {
+    "q": "crisps",
+    "options": [
+     "You wear them over your underwear.",
+     "You drink it with milk.",
+     "They are hot.",
+     "It is another word for underwear.",
+     "You find words in it.",
+     "You put it on your food.",
+     "You use it to go up and down.",
+     "They are cold and come in a bag."
+    ],
+    "answer": 7
+   }
+  ],
+  "words": [],
   "ask": ""
  },
  "read-wrong-bus-b1": {
