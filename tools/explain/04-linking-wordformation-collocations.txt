@@ -185,3 +185,12 @@ collocations-quiz|6|We keep a promise.|Říkáme keep a promise.
 collocations-quiz|7|We spend time.|Říkáme spend time.
 collocations-quiz|8|Highly recommended is a fixed pair.|Highly recommended je ustálená dvojice.
 collocations-quiz|9|We make an effort.|Říkáme make an effort.
+phrasal-c1-gap|0|Iron out means to solve small problems.|Iron out = vyřešit drobné problémy.
+phrasal-c1-gap|1|Fall through means that a plan fails. The past form is fell.|Fall through = nevyjít, padnout (o plánu). Minulý tvar je fell.
+phrasal-c1-gap|2|Brush up on a language means to practise it again.|Brush up on = oprášit, třeba jazyk.
+phrasal-c1-gap|3|Stem from tells you where a problem began.|Stem from = pramenit z něčeho, mít v něčem původ.
+phrasal-c1-gap|4|Play down means to make it seem less serious.|Play down = zlehčovat.
+phrasal-c1-gap|5|Live up to my expectations means to be as good as I hoped.|Live up to = splnit očekávání.
+phrasal-c1-gap|6|Gloss over means to say very little about something unpleasant.|Gloss over = něco nepříjemného jen tak přejít.
+phrasal-c1-gap|7|Bring about means to cause. The past form is brought about.|Bring about = způsobit. Minulý tvar je brought about.
+phrasal-c1-gap|8|Come up with means to think of an idea.|Come up with = přijít s nápadem.

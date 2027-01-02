@@ -23,7 +23,7 @@ official: autumn-2025 | Autumn 2025 | Podzim 2025 | https://maturita.cermat.gov.
 official: spring-2026 | Spring 2026 | Jaro 2026 | https://maturita.cermat.gov.cz/menu/testy-a-zadani-z-predchozich-obdobi/anglicky-jazyk/testy-a-zadani-anglicky-jazyk.html
 official: autumn-2026 | Autumn 2026 | Podzim 2026 | https://maturita.cermat.gov.cz/menu/testy-a-zadani-z-predchozich-obdobi/anglicky-jazyk/testy-a-zadani-anglicky-jazyk.html
 
-= Get to know the test | Poznej test | know what the test looks like and talk about your experience | vědět, jak test vypadá, a mluvit o tom, co máš za sebou | People and family
+= Get to know the test | Poznej test | recognise every part of the test and talk about your experience | poznat každou část testu a mluvit o tom, co máš za sebou | People and family
 
 - First check | První kontrola
 take: check

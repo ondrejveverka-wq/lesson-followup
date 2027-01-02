@@ -1028,5 +1028,77 @@ add("a2x-r3-suitcase", "A2 Key: exam practice", "Reading Part 3: the wrong suitc
   {"q": "What did the writer do at the school?", "options": ["took the suitcase and left", "listened to the children", "played the piano"], "answer": 1, "cz": "Co autor ve škole dělal?"},
   {"q": "What is probably in the writer’s suitcase now?", "options": ["the writer’s summer clothes", "nothing", "things for the children"], "answer": 2, "cz": "Co má teď autor v kufru nejspíš?"}
 ]);
+add("cae-r5-manual", "C1 Advanced: exam practice", "Reading Part 5: the man who wrote instructions", "Read the text. Choose the answer which fits best according to the text.", [
+  "My grandfather wrote instruction manuals, which is a job that people assume nobody has. When I told a school friend, she said that surely machines came with them, in the way that apples come with skins. He was rather pleased by this. A good manual, he used to say, ought to seem as if nobody had written it.",
+  "He had begun as an engineer, and not a distinguished one. By his own account he was moved into the office because he asked too many questions on the factory floor. There he was handed a booklet for a washing machine and told to “tidy up the commas”. Instead he took the booklet home, gave it to my grandmother together with the machine itself, and sat in the corner with a notebook while she tried to follow it. She was not allowed to ask him anything. She has never entirely forgiven him, but the notebook filled up quickly, and the method, which these days has an impressive name and its own conferences, served him for the next thirty-one years.",
+  "What he learned from that kitchen was that readers of manuals are not calm. They are kneeling on a wet floor, or it is Christmas Eve and a child is watching. They will not begin at page one, whatever page one tells them. So he put the thing that could hurt you first, the thing you probably wanted second, and the history of the company nowhere at all. This last decision led to the only serious row of his career, and he won it by reading the managing director’s introduction aloud, slowly, in front of a flooded machine.",
+  "I have some of his manuals at home, and I am struck by how much he left out. Beginners explain everything, because they are afraid of being blamed. It takes a certain nerve to decide that the reader can be trusted to find the plug. Yet he was never brief for the sake of it. If a step was easy to get wrong, he would slow down, and sometimes there is a sentence that no engineer would have thought necessary: “You will hear a loud click. This is normal.” He told me he was prouder of that line than of anything else he wrote.",
+  "I write novels, and I am often asked who influenced me. I give the answers that are expected. It would take too long to explain that I learned my trade from a booklet about a dishwasher, and that whenever a chapter will not come right, I imagine somebody on their knees in the kitchen, in a hurry, wondering whether that noise was supposed to happen.",
+], [
+  {"q": "How did the writer’s grandfather react to the school friend’s comment?", "options": ["He was hurt that she did not value his work.", "He took it as a kind of compliment.", "He thought that she had misunderstood machines.", "He used it to explain what his job was."], "answer": 1, "cz": "Jak dědeček reagoval na poznámku spolužačky?"},
+  {"q": "What do we learn about his move to the office?", "options": ["It was a reward for his talent as an engineer.", "He had asked for it several times.", "His questions had become a nuisance in the factory.", "He was needed there because of his good grammar."], "answer": 2, "cz": "Co se dozvídáme o jeho přesunu do kanceláře?"},
+  {"q": "Why did he watch his wife use the washing machine?", "options": ["He wanted to see where the instructions failed.", "He hoped that she would help him to write them.", "He needed to check that the machine was safe.", "He was asked to do so by his employer."], "answer": 0, "cz": "Proč se díval, jak jeho žena používá pračku?"},
+  {"q": "What was the “serious row” about?", "options": ["A machine which had flooded someone’s kitchen.", "The order in which safety information was given.", "His refusal to start at page one.", "A text about the company that he wanted to remove."], "answer": 3, "cz": "O co šlo v té velké hádce?"},
+  {"q": "The line “You will hear a loud click” is mentioned as an example of", "options": ["something that only beginners would include.", "his understanding of what might worry a reader.", "his habit of keeping sentences short.", "a mistake that other engineers had made."], "answer": 1, "cz": "Příkladem čeho je věta „You will hear a loud click“?"},
+  {"q": "In the last paragraph, the writer suggests that", "options": ["novels should be as clear as instructions.", "interviewers are not interested in the truth.", "she would rather have been an engineer.", "thinking about the reader helps her when she is stuck."], "answer": 3, "cz": "Co autorka naznačuje v posledním odstavci?"}
+]);
+add("cae-r6-cities", "C1 Advanced: exam practice", "Reading Part 6: should cars leave the city centre?", "Read what four writers think. For each question choose A, B, C or D.", [
+  "A. Every city that has closed its centre to cars was told that the shops would die. I have looked at the figures from eleven of them, and in nine the takings went up within two years. People on foot spend less at a time but come more often. What the figures do not show is who is doing the spending. Rents rise, the ironmonger goes, and a shop selling scented candles arrives. I support the closures, but let us not pretend that everybody wins.",
+  "B. It is easy to be in favour of a car-free centre if you live in it. My parents live in a village with two buses a day, and for them the centre has simply become further away. Those who design these schemes talk about the quiet and the clean air, and they are right about both. But they should be made to do their weekly shopping from my parents’ house, without a car, before they are allowed to draw a single line on the map.",
+  "C. Nobody in our town misses the traffic, and hardly anybody will admit to having defended it. I did defend it, in this very newspaper. I argued that my customers would vanish, and I was wrong: my bookshop has had its three best years. I still think that it was done too fast. We learned about the closing date from a poster, and some of my neighbours went under in the first winter who might have been saved by six months’ warning.",
+  "D. We keep discussing cars when we should be discussing buses. Where public transport is frequent and cheap, a centre without traffic is hardly noticed. Where it is not, the change punishes whoever lives furthest out. The order matters: first the buses, then the barriers. Most councils do it the other way round, since a barrier costs almost nothing and can be photographed. As for the shops, I have yet to see convincing evidence in either direction.",
+], [
+  {"q": "Which writer shares B’s concern about people who live a long way from the centre?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo má stejnou obavu jako B o lidi, kteří bydlí daleko?"},
+  {"q": "Which writer disagrees with A about what is known of the effect on business?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo se s A neshodne v tom, co se ví o vlivu na obchody?"},
+  {"q": "Which writer’s opinion has been changed by their own experience?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo změnil názor podle vlastní zkušenosti?"},
+  {"q": "Which writer, like C, thinks that some local businesses lose because of the change?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo si stejně jako C myslí, že některé místní obchody na změně prodělají?"}
+]);
+add("cae-r7-bell", "C1 Advanced: exam practice", "Reading Part 7: the village that bought its own bell", "Six paragraphs have been removed from the text. Choose the right paragraph for each gap. There is one extra paragraph.", [
+  "The bell of Horni Lhota weighs as much as a small car, and for most of the last century nobody in the village had heard it. It had been taken down in the war, along with thousands of others, to be melted.",
+  "(1) ___",
+  "The photograph was taken in a harbour in northern Germany. It showed a field of bells standing in rows like cups on a shelf, and on the nearest of them you could read two words and a date.",
+  "(2) ___",
+  "The reply took five months. Yes, the bell existed. It had never been melted, and since 1951 it had been hanging in a school, where it rang for the end of lessons.",
+  "(3) ___",
+  "This might have been the end of the story. But the headmaster, who had grown fond of his visitors, made them an offer as they were leaving.",
+  "(4) ___",
+  "Raising the money took three years, and it was not raised in any sensible way. There was a calendar of local dogs. There was a dinner at which the soup was sold by the spoon.",
+  "(5) ___",
+  "In the end, two thirds of the sum came from people who had moved away and who, it turned out, had been waiting for somebody to ask.",
+  "(6) ___",
+  "It now rings at noon and at six. One family has complained about the noise, and the mayor tells me, with great satisfaction, that they are new.",
+  "The missing paragraphs:",
+  "A. Somebody had to go and see. Four villagers drove through the night in a borrowed van, and when the bell rang at ten to eleven, one of them had to sit down on the stairs.",
+  "B. So everyone believed until 2009, when the retired postman, who spends his evenings looking at old pictures on the internet, called his wife over to the screen.",
+  "C. If the village could pay for a new bell for the school, he said, they could have the old one back. Nobody in the van spoke until they reached the border.",
+  "D. Those words were the name of the village. The mayor wrote to the harbour that same night, in German corrected by the postman’s granddaughter.",
+  "E. The war had other consequences for the region. Several factories were never rebuilt, and many young people left to look for work in the cities.",
+  "F. They came back for the day it was hung. The crane driver, who was being paid by the hour, switched off his engine and refused to say what he was owed.",
+  "G. None of this brought in very much. What it did was get the village talked about, and a newspaper article about the soup was passed from one former resident to another.",
+], [
+  {"q": "Which paragraph fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 1, "cz": "Který odstavec patří do mezery (1)?"},
+  {"q": "Which paragraph fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 3, "cz": "Který odstavec patří do mezery (2)?"},
+  {"q": "Which paragraph fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 0, "cz": "Který odstavec patří do mezery (3)?"},
+  {"q": "Which paragraph fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 2, "cz": "Který odstavec patří do mezery (4)?"},
+  {"q": "Which paragraph fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 6, "cz": "Který odstavec patří do mezery (5)?"},
+  {"q": "Which paragraph fits gap (6)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 5, "cz": "Který odstavec patří do mezery (6)?"}
+]);
+add("cae-r8-languages", "C1 Advanced: exam practice", "Reading Part 8: learning a language late", "Which person says each thing? Choose A, B, C or D. You can use a letter more than once.", [
+  "A. Judit. At sixty-three I enrolled on a beginners’ course in Finnish, and my children asked if I was feeling all right. There was no reason, and that was the attraction. Everything I had studied before was for an exam or a salary. I am slow, and I forget on Thursday what I knew on Tuesday, but I have stopped apologising for it. Our teacher is twenty-six and has the gift of never looking surprised. If she were a fraction less patient, half the class would have disappeared by Christmas.",
+  "B. Rafael. I moved to Prague for love, and the love lasted less long than the grammar. By then I had a flat, a dog and a favourite baker, so I stayed. I never took a class. I learned from the people in my building, which means that my Czech is fluent, friendly and, I am told, about eighty years old. Young people giggle when I speak. I could correct it, I suppose, but I would be giving up the voice of the woman downstairs, and she is no longer with us.",
+  "C. Ingrid. I had worked with Spanish suppliers for a decade, always in English, and considered that perfectly normal. Then one of them made a joke, everybody laughed, and somebody kindly translated it for me. I booked a course that evening. What surprised me was how little I had understood of the people themselves. In English they were correct and a bit dull. In their own language they turned out to be the funniest people I have ever done business with.",
+  "D. Yusuf. People say that children learn without effort. I have two, and I can tell you that they cry over it, they just forget that they did. An adult has advantages. I knew what a verb was, I knew how to study, and I could decide which words I needed, which for a plumber are not the ones in the textbook. What I lacked was time, so I put the recordings on in the van. I passed my exam between two blocked sinks.",
+], [
+  {"q": "Who enjoys learning something that has no practical purpose?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Koho baví učit se něco bez praktického důvodu?"},
+  {"q": "Who has decided not to change the way they speak?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo se rozhodl svou řeč neměnit?"},
+  {"q": "Who questions a common belief about young learners?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo zpochybňuje běžnou představu o dětech?"},
+  {"q": "Who changed their opinion of some people after learning their language?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Kdo změnil názor na lidi, když se naučil jejich jazyk?"},
+  {"q": "Who praises somebody for making students feel comfortable?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo chválí někoho za to, že se u něj studenti cítí dobře?"},
+  {"q": "Who fitted learning into the working day?", "options": ["A", "B", "C", "D"], "answer": 3, "cz": "Kdo se učil během pracovního dne?"},
+  {"q": "Who was pushed into action by feeling left out?", "options": ["A", "B", "C", "D"], "answer": 2, "cz": "Koho přimělo začít to, že se cítil mimo?"},
+  {"q": "Who learned without any formal teaching?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo se učil úplně bez výuky?"},
+  {"q": "Who says that they no longer feel bad about making slow progress?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo už se netrápí tím, že mu to jde pomalu?"},
+  {"q": "Who stayed in a country although the original reason was gone?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo zůstal v zemi, i když původní důvod zmizel?"}
+]);
 Object.assign(window.EXERCISES = window.EXERCISES || {}, ADD);
 })();

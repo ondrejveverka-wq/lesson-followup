@@ -1,0 +1,360 @@
+# c1-advanced | exam | C1 Advanced | The road to C1 Advanced | Cesta k C1 Advanced
+lead: Reading, Use of English and Listening, with the grammar and words they need. That is 60% of the exam. Ten to fifteen minutes at a time, and a whole test at the end of every round. Writing and Speaking are not part of it. | Čtení, Use of English a poslech, k tomu potřebná gramatika a slovíčka. To je 60 % zkoušky. Vždy deset až patnáct minut a na konci každého kola celý test. Psaní a mluvení tu nejsou.
+
+pass: 66 | 76
+date: own
+part: 1 | Choose the word | Vyber slovo | 8 | les-cae-1 | cae-choice-quiz
+part: 2 | Write one word | Napiš jedno slovo | 8 | les-cae-2 | cae-open-cloze-dialogue
+part: 3 | Change the word | Změň slovo | 8 | les-cae-3 | cae-word-formation-dialogue
+part: 4 | Rewrite the sentence | Přepiš větu | 12 | les-cae-4 | cae-keyword-2-gap c1x-u4-key-4
+part: 5 | A long text | Dlouhý text | 12 | les-cae-5 | cae-r5-manual
+part: 6 | Four opinions | Čtyři názory | 8 | les-cae-6 | cae-r6-cities
+part: 7 | Missing paragraphs | Chybějící odstavce | 12 | les-cae-7 | cae-r7-bell
+part: 8 | Who says what? | Kdo co říká? | 10 | les-cae-8 | cae-r8-languages
+part: 9 = Listening 1 = Poslech 1 | Three conversations | Tři rozhovory | 6 | les-cae-9 | c1x-l1-offices
+part: 10 = Listening 2 = Poslech 2 | Complete the sentence | Doplň větu | 8 | les-cae-10 | c1x-l2-painting
+part: 11 = Listening 3 = Poslech 3 | An interview | Rozhovor | 6 | les-cae-11 | c1x-l3-emus
+part: 12 = Listening 4 = Poslech 4 | Five people, two tasks | Pět lidí, dva úkoly | 10 | les-cae-12 | c1x-l4-objects
+test: check | First check | První kontrola | 0 0 | hid-cae-check-1 hid-cae-check-2 hid-cae-check-3 hid-cae-check-4 hid-cae-check-5 hid-cae-check-6 hid-cae-check-7 hid-cae-check-8 hid-cae-check-9 hid-cae-check-10 hid-cae-check-11 hid-cae-check-12
+test: own-1 | Our test | Náš test | 40 90 | hid-cae-test-1 hid-cae-test-2 hid-cae-test-3 hid-cae-test-4 hid-cae-test-5 hid-cae-test-6 hid-cae-test-7 hid-cae-test-8 hid-cae-test-9 hid-cae-test-10 hid-cae-test-11 hid-cae-test-12
+official: paper-1 | C1 Advanced, paper sample test 1 | C1 Advanced, ukázkový test na papíře 1 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/preparation/
+official: paper-2 | C1 Advanced, paper sample test 2 | C1 Advanced, ukázkový test na papíře 2 | https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/preparation/
+official: digital | C1 Advanced, computer sample test | C1 Advanced, ukázkový test na počítači | https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/preparation/
+day: Reading and Use of English | Čtení a Use of English | Parts 1 to 8 in 90 minutes. Keep an hour for the long texts in Parts 5 to 8, they give more than half of the points. | Části 1 až 8 za 90 minut. Na dlouhé texty v částech 5 až 8 si nech hodinu, je za ně víc než polovina bodů.
+day: Listening | Poslech | Four parts, about 40 minutes. You hear every recording twice. In Part 4 you do two tasks at the same time. | Čtyři části, asi 40 minut. Každou nahrávku slyšíš dvakrát. Ve čtvrté části děláš dva úkoly najednou.
+day: Writing and Speaking | Psaní a mluvení | They are the other 40% of the exam and this road doesn’t train them. Practise them with your teacher. | Tvoří zbylých 40 % zkoušky a tahle cesta je netrénuje. Procvič je se svým učitelem.
+
+= Get to know the exam | Poznej zkoušku | recognise every part of the exam and say what would be different now | poznat každou část zkoušky a říct, co by teď bylo jinak | Work and the mind
+
+- First check | První kontrola
+take: check
+
+- Part 4: rewrite the sentence | Část 4: přepiš větu
+kind: read
+short: Part 4
+lesson: les-cae-4
+learn: cae-keyword-1-gap
+use: New words | Nová slova | wordsc1-work-quiz
+
+- If I had studied, I’d be a doctor | Kdybych byl studoval, byl bych doktor
+short: Mixed conditionals
+topic: topic-mixed-conditionals.html
+r: *If I had studied medicine, I’d be a doctor now* tells you two things: the person didn’t study it, and isn’t a doctor today. | Dozvíš se dvě věci: medicínu nestudoval a dnes doktorem není.
+r: Past reason, result now: *if + had done*, *would + do*. | Příčina v minulosti, výsledek teď: if + had done, would + základní tvar.
+r: A reason that is always true, result in the past: If I *were* braver, I *would have said* something. | Příčina, která platí pořád, výsledek v minulosti.
+x: If we *had left* earlier, we *would be* there by now. | Kdybychom vyrazili dřív, už bychom tam byli.
+x: If she *weren’t* so shy, she *would have asked* him. | Kdyby nebyla tak stydlivá, byla by se ho zeptala.
+learn: tell-mixed-if-quiz mixed-cond-quiz mixed-cond-gap
+use: Rewrite the sentence | Přepiš větu | mixedcond-regret-write
+
+- Listening 2: complete the sentence | Poslech 2: doplň větu
+kind: listen
+short: Listening 2
+lesson: les-cae-10
+learn: cae-l2-night
+use: New words | Nová slova | wordsc1-work-gap
+
+- Never have I seen, only then did I | Nikdy jsem neviděl, teprve tehdy jsem
+short: Never have I
+topic: topic-inversion-and-cleft-sentences.html
+r: *Never have I* seen such a mess tells you the same as *I’ve never seen*, but the speaker says it with much more force. | Říká totéž co I’ve never seen, jen mnohem důrazněji.
+r: After *never, rarely, not only, only then, no sooner* at the beginning, the verb comes before the subject, as in a question. | Když věta začíná never, rarely, not only, only then, no sooner, je slovosled jako v otázce.
+r: No helping verb? Then add *do, does, did*: Only then *did I understand*. | Když ve větě není pomocné sloveso, přidej do, does, did.
+x: *Rarely do we* get such a chance. | Takovou šanci dostaneme málokdy.
+x: *Not only did he* forget, he didn’t even apologise. | Nejenže zapomněl, ani se neomluvil.
+learn: tell-inversion-quiz inversion-quiz-c1 inversion-gap-c1
+use: Rewrite the sentence | Přepiš větu | inversion-fix-write
+
+- Part 1: choose the word | Část 1: vyber slovo
+kind: read
+short: Part 1
+lesson: les-cae-1
+learn: c1x-u1-keys
+use: Words that go together | Slova, která patří k sobě | collocations-c1-quiz
+
+- But for you, otherwise, provided that | Nebýt tebe, jinak, pod podmínkou
+short: Without if
+topic: topic-advanced-conditionals.html
+r: *But for your help*, I’d have failed tells you that you helped and the person passed. | Dozvíš se, že jsi pomohl a že to ten člověk zvládl.
+r: In formal English *if* can disappear and the order changes: *Had I known* = if I had known, *Should you need* = if you need. | Ve formální angličtině může if zmizet a slovosled se obrátí.
+r: *Provided that* = only if. *Otherwise* = if not. | Provided that = jen pokud. Otherwise = jinak, v opačném případě.
+x: *Had we known* about the strike, we would have gone by car. | Kdybychom byli o stávce věděli, jeli bychom autem.
+x: You can borrow it, *provided that* you bring it back. | Můžeš si to půjčit, pokud to vrátíš.
+learn: advcond-link-circle advcond-other-gap advcond-suppose-quiz
+use: Rewrite the sentence | Přepiš větu | advcond-inversion-write
+long: 1
+mark: 12
+
+- Ten words: the mind and memory | Deset slov: mysl a paměť
+short: The mind
+words: wordsc1-mind
+use: Change the word | Změň slovo | c1-prefixes-sort
+long: 1
+mark: 13
+
+- Part 5: a long text | Část 5: dlouhý text
+kind: read
+short: Part 5
+lesson: les-cae-5
+learn: cae-r5-queue
+use: Change the word | Změň slovo | word-formation-c1-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 1
+mix: 3
+long: 1
+mark: 14
+
+check: own-1
+
+= Careful words | Opatrná slova | hear how sure somebody is and what they regret | poznat, jak moc si je někdo jistý a čeho lituje | Science and society
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 2: write one word | Část 2: napiš jedno slovo
+kind: read
+short: Part 2
+lesson: les-cae-2
+learn: c1x-u2-silence
+use: New words | Nová slova | wordsc1-science-quiz
+
+- It is thought to be, it would appear | Má se za to, zdálo by se
+short: Careful claims
+topic: topic-hedging-and-impersonal-passives.html
+r: *The painting is thought to be a copy* tells you that people believe it, but nobody has proved it. | Dozvíš se, že si to lidé myslí, ale nikdo to nedokázal.
+r: Now or always: is thought *to be*. In progress: is thought *to be hiding*. Earlier: is thought *to have left*. | Teď nebo obecně: to be. Právě probíhá: to be hiding. Dřív: to have left.
+r: *It would appear that, arguably, to some extent* make a claim more careful. | It would appear that, arguably, to some extent tvrzení zmírňují.
+x: He *is believed to have left* the country. | Má se za to, že opustil zemi.
+x: *It would seem* that the letter never arrived. | Zdá se, že ten dopis nikdy nedorazil.
+learn: tell-hedging-quiz hedging-c1-quiz hedge-infinitive-circle
+use: Rewrite the sentence | Přepiš větu | hedge-passive-write
+
+- Listening 1: three conversations | Poslech 1: tři rozhovory
+kind: listen
+short: Listening 1
+lesson: les-cae-9
+learn: cae-l1-extracts
+use: New words | Nová slova | wordsc1-science-gap
+
+- I should have, I needn’t have | Měl jsem, nemusel jsem
+short: Should have
+topic: topic-modal-verbs.html
+r: *You needn’t have cooked* tells you that the person cooked and it wasn’t necessary. | Dozvíš se, že ten člověk vařil, a bylo to zbytečné.
+r: *Should have* = it was a good idea, but it didn’t happen. *Must have* = I’m almost sure that it happened. | Should have = bylo by to dobré, ale nestalo se to. Must have = jsem si skoro jistý, že se to stalo.
+r: *Didn’t need to* only says that it wasn’t necessary. You don’t know if the person did it. | Didn’t need to říká jen to, že to nebylo nutné. Jestli to ten člověk udělal, nevíš.
+x: She *must have forgotten* about the meeting. | Určitě na tu schůzku zapomněla.
+x: You *shouldn’t have told* him. | Neměl jsi mu to říkat.
+learn: modal-past-sort modals-past-c1-quiz modal-past-gap
+use: Rewrite the sentence | Přepiš větu | c1-error-hunt
+
+- Part 3: change the word | Část 3: změň slovo
+kind: read
+short: Part 3
+lesson: les-cae-3
+learn: c1x-u3-mistakes
+use: Change the word | Změň slovo | prefix-gap-c1
+
+- What I need is, it was Tom who | Co potřebuju, je; byl to Tom, kdo
+short: What I need is
+topic: topic-inversion-and-cleft-sentences.html
+r: *It was Tom who* called tells you that somebody called for sure, and the news is that it was Tom. | Že někdo volal, je jasné. Nové je to, že to byl Tom.
+r: *What I need is* a holiday: you put the important thing at the end. | Důležitou věc dáš až na konec.
+r: *Hardly had I* sat down *when*, *no sooner had I* sat down *than* = the second thing came immediately. | Hardly … when, no sooner … than = druhá věc přišla hned potom.
+x: *What* surprised me *was* the price. | Co mě překvapilo, byla cena.
+x: *It was only then that* I understood. | Teprve tehdy jsem to pochopil.
+learn: cleft-choose-circle inversion-hardly-quiz cleft-gap-c1
+use: Rewrite the sentence | Přepiš větu | c1-cleft-sentences
+long: 1
+mark: 12
+
+- Ten words: society and change | Deset slov: společnost a změny
+short: Society
+words: wordsc1-society
+use: Phrasal verbs | Frázová slovesa | phrasal-c1-gap
+long: 1
+mark: 13
+
+- Part 6: four opinions | Část 6: čtyři názory
+kind: read
+short: Part 6
+lesson: les-cae-6
+learn: cae-r6-homework
+use: Words that go together | Slova, která patří k sobě | verb-patterns-c1-gap
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: paper-1
+
+= The whole argument | Celá úvaha | follow a long argument and say one thing against another | sledovat dlouhou úvahu a postavit jednu věc proti druhé | Nature and the arts
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 4: rewrite the sentence | Část 4: přepiš větu
+kind: read
+short: Part 4
+lesson: les-cae-4
+learn: c1x-u4-key-3
+use: New words | Nová slova | wordsc1-nature-quiz
+
+- Having finished, seen from above | Když dokončil, při pohledu shora
+short: Having done
+topic: topic-participle-clauses.html
+r: *Having missed the bus, she walked* tells you that the bus came first, and that it is the reason why she walked. | Dozvíš se, co bylo dřív, a zároveň proč šla pěšky.
+r: *-ing* = at the same time or the reason. *Having done* = before that. *Seen, written* = passive. | -ing = současně nebo důvod. Having done = předtím. Seen, written = trpný rod.
+r: The person in both halves must be the same: *Walking home*, *I* saw a fox. | V obou půlkách musí být tatáž osoba.
+x: *Not knowing* what to say, he smiled. | Nevěděl, co říct, a tak se usmál.
+x: *Written* in a hurry, the letter was full of mistakes. | Ten dopis vznikl ve spěchu, a tak byl plný chyb.
+learn: tell-participle-quiz pcl-form-circle pcl-reduced-gap
+use: Rewrite the sentence | Přepiš větu | pcl-join-write
+
+- Listening 3: an interview | Poslech 3: rozhovor
+kind: listen
+short: Listening 3
+lesson: les-cae-11
+learn: cae-l3-bread
+use: New words | Nová slova | wordsc1-nature-gap
+
+- Much as I like it, however hard I try | Jakkoli se mi líbí, ať se snažím sebevíc
+short: Much as, albeit
+topic: topic-concession-and-contrast.html
+r: *Much as I like him, I can’t work with him* tells you two true things. The second one decides. | Obě věci platí. Rozhoduje ta druhá.
+r: *However hard I try* = it doesn’t matter how hard. The adjective or adverb comes right after however. | However hard I try = ať se snažím sebevíc. Přídavné jméno nebo příslovce stojí hned za however.
+r: *Despite* and *for all* take a noun, *although* takes a whole sentence: *for all* his money, *although* he is rich. | Po despite a for all je podstatné jméno, po although celá věta.
+x: *Strange as it may seem*, I miss the noise. | Jakkoli to zní divně, ten hluk mi chybí.
+x: It was a useful, *albeit* expensive, lesson. | Byla to užitečná, i když drahá lekce.
+learn: tell-contrast-quiz conc-word-quiz conc-despite-gap
+use: Rewrite the sentence | Přepiš větu | conc-rewrite-write
+
+- Part 7: missing paragraphs | Část 7: chybějící odstavce
+kind: read
+short: Part 7
+lesson: les-cae-7
+learn: cae-r7-allotment
+use: Words that go together | Slova, která patří k sobě | c1-verb-noun-gap
+
+- I’d love to, if so, the one that | Rád bych, pokud ano, ten, který
+short: Leave it out
+topic: topic-ellipsis-and-substitution.html
+r: *I’d love to* tells you that the answer is yes to what was just said. English doesn’t repeat it. | Je to souhlas s tím, co právě zaznělo. Angličtina to neopakuje.
+r: *Do so* stands for a whole action, *one* and *those* for a thing, *so* and *not* for a sentence. | Do so zastupuje celou činnost, one a those věc, so a not celou větu.
+r: After two verbs keep the helping one: I haven’t read it, but she *has*. | Ze dvou sloves nech to pomocné.
+x: Is it open? *If so*, let’s go in. | Je otevřeno? Jestli ano, pojďme dovnitř.
+x: He asked me to sign it, but I refused *to do so*. | Chtěl, abych to podepsal, ale odmítl jsem.
+learn: ell-short-quiz ell-do-so-circle ell-to-gap
+use: Rewrite the sentence | Přepiš větu | ell-cut-write
+long: 1
+mark: 12
+
+- Ten words: art and criticism | Deset slov: umění a kritika
+short: Art
+words: wordsc1-arts
+use: Words that go together | Slova, která patří k sobě | intensifiers-c1-quiz
+long: 1
+mark: 13
+
+- Part 1: choose the word | Část 1: vyber slovo
+kind: read
+short: Part 1
+lesson: les-cae-1
+learn: c1x-u1-fog
+use: Words that go together | Slova, která patří k sobě | precise-verbs-c1-quiz
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: paper-2
+
+= The last round | Poslední kolo | understand formal English and hear what people really want | rozumět formální angličtině a poznat, co lidé opravdu chtějí | Character and opinions
+
+- The part that went worst in the last test | Část, která v minulém testu dopadla nejhůř
+weak: 1
+mark: 11
+
+- Part 3: change the word | Část 3: změň slovo
+kind: read
+short: Part 3
+lesson: les-cae-3
+learn: c1x-u3-handwriting
+use: New words | Nová slova | wordsc1-character-quiz
+
+- I insist that he be told | Trvám na tom, aby mu to řekli
+short: I suggest he go
+topic: topic-subjunctive-and-reporting-verbs.html
+r: *I insist that he pay* tells you what the person wants. *I insist that he paid* tells you what the person says is true. | První věta říká, co ten člověk chce. Druhá, co tvrdí, že se stalo.
+r: After *suggest, insist, demand, it is vital that* the verb stays without *-s*: that she *be*, that he *go*. | Po suggest, insist, demand, it is vital that zůstává sloveso bez -s.
+r: Each reporting verb has its own pattern: *urge somebody to do*, *suggest doing*, *accuse somebody of doing*. | Každé uvozovací sloveso má svou vazbu.
+x: The doctor recommended that he *rest*. | Doktor mu doporučil, aby odpočíval.
+x: It is essential that everyone *be* on time. | Je nezbytné, aby všichni přišli včas.
+learn: tell-formal-quiz subj-report-quiz subj-gap
+use: Rewrite the sentence | Přepiš větu | report-verbs-write
+
+- Listening 4: five people | Poslech 4: pět lidí
+kind: listen
+short: Listening 4
+lesson: les-cae-12
+learn: cae-l4-changes
+use: New words | Nová slova | wordsc1-character-gap
+
+- A decision was made | Padlo rozhodnutí
+short: From verb to noun
+topic: topic-nominalisation.html
+r: *The closure of the school upset many parents* tells you what happened, but not who did it. That is why offices and newspapers like it. | Dozvíš se, co se stalo, ale ne kdo to udělal. Proto to mají rády úřady a noviny.
+r: Verb to noun: *decide → decision*, *fail → failure*, *arrive → arrival*. | Ze slovesa podstatné jméno: decide → decision, fail → failure, arrive → arrival.
+r: The noun needs the right partner: *reach* a decision, *an increase in*, *a reason for*. | To podstatné jméno potřebuje správného partnera: reach a decision, an increase in, a reason for.
+x: There has been *an increase in* prices. | Došlo ke zvýšení cen.
+x: His *refusal to* help surprised us. | Překvapilo nás, že odmítl pomoct.
+learn: nom-style-quiz nom-noun-gap nom-prep-quiz
+use: Rewrite the sentence | Přepiš větu | nom-rewrite-write
+
+- Part 8: who says what? | Část 8: kdo co říká?
+kind: read
+short: Part 8
+lesson: les-cae-8
+learn: cae-r8-change
+use: Register | Formálně a běžně | register-quiz-c1
+
+- It’s time we went, I’d rather you didn’t | Je čas jít, radši bych, abys ne
+short: It’s time we went
+topic: topic-wishes.html
+r: *It’s time we went* tells you that we are still here and we should go now. The past form is not about the past. | Dozvíš se, že jsme pořád tady a měli bychom jít. Minulý tvar tu neznamená minulost.
+r: *I’d rather you didn’t* = please don’t. *I’d rather you hadn’t* = you did it, and I’m not happy about it. | I’d rather you didn’t = radši to nedělej. I’d rather you hadn’t = udělal jsi to a mně to vadí.
+r: *As if he were the boss* = he isn’t the boss. | As if he were the boss = šéf to není.
+x: *I’d rather you told* me the truth. | Byl bych radši, kdybys mi řekl pravdu.
+x: *I wish I had listened* to her. | Kéž bych ji byl poslechl.
+learn: tell-wishes-quiz unreal-past-c1-quiz
+use: Rewrite the sentence | Přepiš větu | subj-style-write
+long: 1
+mark: 12
+
+- Ten words: opinions and arguments | Deset slov: názory a argumenty
+short: Opinions
+words: wordsc1-opinion
+use: Words that go together | Slova, která patří k sobě | idioms-c1-match
+long: 1
+mark: 13
+
+- Part 2: write one word | Část 2: napiš jedno slovo
+kind: read
+short: Part 2
+lesson: les-cae-2
+learn: c1x-u2-lostbook
+use: Phrasal verbs | Frázová slovesa | c1-phrasal-advanced
+
+- One more exam part and old mistakes | Ještě jedna část testu a staré chyby
+weak: 2
+mix: 3
+long: 1
+mark: 14
+
+check: digital
