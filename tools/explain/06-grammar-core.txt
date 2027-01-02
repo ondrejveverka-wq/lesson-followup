@@ -270,10 +270,10 @@ used-to-gap|1|After didn't the -d disappears: didn't use to.|Po didn't -d mizí:
 used-to-gap|2|After did the -d disappears: Did you use to.|Po did -d mizí: Did you use to.
 used-to-gap|3|He smoked before, and he doesn’t smoke now. After used to comes the basic verb.|Dřív kouřil a teď nekouří. Po used to je základní tvar slovesa.
 used-to-gap|5|Before: no coffee. Now: she loves it. The negative is didn’t use to, without -d.|Dřív jí káva nechutnala, teď ji miluje. Zápor je didn’t use to, bez -d.
-past-perfect-quiz|1|Before I went to Japan = earlier than another past action: had + past participle.|Before I went to Japan = dřív než jiný minulý děj: had + příčestí minulé.
-past-perfect-quiz|2|The work came first, the tiredness after: had worked.|Nejdřív práce, pak únava: had worked.
-past-perfect-quiz|4|By the time + past: the other action was already over: had escaped.|By the time + minulost: druhý děj už skončil: had escaped.
-past-perfect-quiz|5|The invitation should have come before the party: had invited.|Pozvání mělo přijít dřív než oslava: had invited.
+past-perfect-quiz|1|In Japan it was my first sushi. Before the trip: had never eaten.|V Japonsku to bylo moje první sushi. Před cestou: had never eaten.
+past-perfect-quiz|2|First the work, then she was tired: had worked.|Nejdřív práce, pak byla unavená: had worked.
+past-perfect-quiz|4|The police found nobody, the thief was already gone: had escaped.|Policie nikoho nenašla, zloděj už byl pryč: had escaped.
+past-perfect-quiz|5|He had no invitation before the party, so he stayed away: had invited.|Před oslavou ho nikdo nepozval, a tak nepřišel: had invited.
 ed-ing-quiz|0,2,5,7|-ing says what a thing is like. -ed says how a person feels.|-ing říká, jaká věc je. -ed říká, jak se člověk cítí.
 ed-ing-quiz|1,3,4,6|-ed says how a person feels. -ing says what causes the feeling.|-ed říká, jak se člověk cítí. -ing říká, co ten pocit způsobuje.
 prep-movement-quiz|0|Into = from outside to inside.|Into = zvenku dovnitř.
@@ -321,9 +321,11 @@ adverb-quiz|2|How do you drive? A verb takes the -ly word: carefully.|Jak řídi
 adverb-quiz|6|After look, feel, seem, be we use the adjective: tired.|Po look, feel, seem, be je přídavné jméno: tired.
 adverb-quiz|7|How did they play? A verb takes the -ly word: happily.|Jak si hrály? Ke slovesu patří tvar s -ly: happily.
 adverb-quiz|8|Hardly = almost not. Hard = with a lot of effort.|Hardly = skoro ne. Hard = usilovně, tvrdě.
-have-to-quiz|0,4|Mustn't = it is not allowed. Don't have to = you can, but it isn't needed.|Mustn't = nesmíš. Don't have to = nemusíš.
-have-to-quiz|1,3|Don't have to = it isn't needed. Mustn't = it is not allowed.|Don't have to = nemusíš. Mustn't = nesmíš.
-have-to-quiz|2|It is a rule of the country: have to.|Je to pravidlo v zemi: have to.
+have-to-quiz|0|Smoking is forbidden there: mustn't. Don't have to = you can choose.|Kouřit se tam nesmí: mustn't. Don't have to = nemusíš, vybereš si.
+have-to-quiz|4|Telling people is a bad thing here, so don't do it: mustn't.|Říct to by bylo špatně, tak to nedělej: mustn't.
+have-to-quiz|1|I can sleep late if I want, nobody needs me: don't have to.|Můžu si přispat, nikdo mě nepotřebuje: don't have to.
+have-to-quiz|3|You can go in with no money, it isn't necessary to pay: don't have to.|Dostaneš se tam bez peněz, platit není potřeba: don't have to.
+have-to-quiz|2|It's the law, you can't choose the side: have to.|Je to zákon, stranu si nevybereš: have to.
 have-to-quiz|5|Have to makes questions with do: Do you have to.|Have to tvoří otázku pomocí do: Do you have to.
 have-to-quiz|6|She takes has to. After must there is no to.|She má has to. Po must není to.
 just-yet-gap|0,6|Not + yet = it has not happened up to now. Yet goes at the end.|Not + yet = ještě ne. Yet stojí na konci.
@@ -353,11 +355,12 @@ czech-mistakes-quiz|4|Depend always goes with on.|Depend se pojí vždy s on.
 czech-mistakes-quiz|6|Must has no past form. The past is had to.|Must nemá minulý čas. Minulost je had to.
 czech-mistakes-quiz|8|You ask for a name, a thing: What do you call it?|Ptáte se na název, tedy věc: What do you call it?
 czech-mistakes-quiz|10|Only once: older, or more + long word. Never both.|Jen jednou: older, nebo more + dlouhé slovo. Nikdy obojí.
-used-to-quiz-b2|0,5|A past habit that is over: used to + verb, with no be.|Minulý zvyk, který skončil: used to + sloveso, bez be.
-used-to-quiz-b2|2|Slowly = the change is in progress: getting used to.|Slowly = změna právě probíhá: getting used to.
-used-to-quiz-b2|4|After can't use the basic verb: get used to.|Po can't je základní tvar: get used to.
+used-to-quiz-b2|0|He smoked before, he doesn't now: used to + verb, with no be.|Dřív kouřil, teď už ne: used to + sloveso, bez be.
+used-to-quiz-b2|5|It was our summer habit, we don't do it now: used to + verb, with no be.|Byl to náš letní zvyk, teď už to neděláme: used to + sloveso, bez be.
+used-to-quiz-b2|2|It's still strange, but better every day: getting used to.|Pořád je to zvláštní, ale každý den lepší: getting used to.
+used-to-quiz-b2|4|The noise still bothers me, it isn't normal for me: can't get used to.|Hluk mi pořád vadí, nezvykl jsem si: can't get used to.
 used-to-quiz-b2|6|Be used to + -ing, because to is a preposition here.|Be used to + -ing, protože to je tu předložka.
-used-to-quiz-b2|7|A past state that is over: there used to be.|Minulý stav, který skončil: there used to be.
+used-to-quiz-b2|7|The cinema is gone: there used to be.|Kino už tam není: there used to be.
 reporting-passive-gap|0|He is + said + to: what people say about him.|He is + said + to: co se o něm říká.
 reporting-passive-gap|1,4|After is thought, is known, is said comes to + verb.|Po is thought, is known, is said je to + sloveso.
 reporting-passive-gap|2,5|It happened earlier, so to have + past participle.|Stalo se to dřív, proto to have + příčestí minulé.
@@ -380,22 +383,22 @@ cleft-gap-c1|3|It was + the important part + that.|It was + to důležité + tha
 cleft-gap-c1|5|All he did was + verb: did stands for the action in the past.|All he did was + sloveso: did zastupuje děj v minulosti.
 cleft-gap-c1|6|The reason goes with why or that.|K the reason patří why nebo that.
 cleft-gap-c1|7|The place goes with where or that.|K the place patří where nebo that.
-deduction-quiz-b1|0|12 hours of work is the proof, you are almost sure: must be.|Dvanáct hodin práce je důkaz, jste si skoro jistí: must be.
-deduction-quiz-b1|2|An umbrella just in case: it is possible, might.|Deštník pro jistotu: je to možné, might.
+deduction-quiz-b1|0|I don't know it, but after 12 hours I'm almost sure he's tired: must be.|Nevím to jistě, ale po 12 hodinách jsem si skoro jistý, že je unavený: must be.
+deduction-quiz-b1|2|Maybe rain, maybe not. Take the umbrella just in case: might.|Možná bude pršet, možná ne. Deštník si vezmi pro jistotu: might.
 deduction-quiz-b1|3|He always comes at ten, so you are almost sure: must.|Chodí vždy v deset, jste si skoro jistí: must.
-deduction-quiz-b1|4|It's impossible = can't be. Mustn't means it is not allowed.|It's impossible = can't be. Mustn't znamená nesmíš.
+deduction-quiz-b1|4|The person is sure it isn't true: can't be. Mustn't means it's not allowed.|Je si jistý, že to není pravda: can't be. Mustn't znamená, že se to nesmí.
 deduction-quiz-b1|6|After a big lunch it isn't possible: can't be.|Po velkém obědě to není možné: can't be.
 deduction-quiz-b1|7|Two countries are possible, so you aren't sure: might.|Možné jsou dvě země, nejste si jistí: might.
-narrative-gap-b2|0|The rain is the background, it was already going on: was + -ing.|Déšť je pozadí, už probíhal: was + -ing.
-narrative-gap-b2|1|The train left before I arrived: had + past participle.|Vlak odjel dřív, než jsem dorazil: had + příčestí minulé.
+narrative-gap-b2|0|The rain started before I left and was still going on: was raining.|Začalo pršet dřív, než jsem odešel, a pořád pršelo: was raining.
+narrative-gap-b2|1|At the station there was no train any more, it was too late: had already left.|Na nádraží už vlak nebyl, bylo pozdě: had already left.
 narrative-gap-b2|2|A short event in the middle of waiting: past simple, saw.|Krátká událost uprostřed čekání: minulý prostý čas, saw.
-narrative-gap-b2|3|The waiting went on for an hour up to that moment: had been + -ing.|Čekání trvalo hodinu až do té chvíle: had been + -ing.
-narrative-gap-b2|4|The years without seeing him came before: hadn't seen.|Roky, kdy jsem ho neviděl, byly předtím: hadn't seen.
-narrative-gap-b2|5|A description of the background: was + -ing.|Popis pozadí: was + -ing.
+narrative-gap-b2|3|The hour of waiting came before the bus: had been waiting.|Hodina čekání byla před příjezdem autobusu: had been waiting.
+narrative-gap-b2|4|The years before this meeting were without him: hadn't seen.|Roky před tímhle setkáním jsem ho neviděl: hadn't seen.
+narrative-gap-b2|5|It describes how he looked at that moment: was wearing.|Popisuje, jak v tu chvíli vypadal: was wearing.
 narrative-gap-b2|6|The next event in the story: past simple.|Další událost v příběhu: minulý prostý čas.
-narrative-gap-b2|7|The keys were left before I got home: had left.|Klíče jsem zapomněl dřív, než jsem přišel domů: had left.
-narrative-gap-b2|8|He was in the middle of it when I came: was + -ing.|Byl uprostřed toho, když jsem přišel: was + -ing.
-narrative-gap-b2|9|By midnight = finished before that time: had + past participle.|By midnight = do té doby hotovo: had + příčestí minulé.
+narrative-gap-b2|7|I was at home and the keys were still at the café: had left.|Já byl doma a klíče zůstaly v kavárně: had left.
+narrative-gap-b2|8|He was at home, in the middle of watching, when I came: was watching.|Byl doma a zrovna se díval, když jsem přišel: was watching.
+narrative-gap-b2|9|At midnight three people already knew the story: had told.|O půlnoci už příběh znali tři lidé: had told.
 deduction-past-quiz-b2|0|The wet ground is the proof, you are sure: must have.|Mokrá zem je důkaz, jste si jistí: must have.
 deduction-past-quiz-b2|1|She didn't say hello, so you are sure she didn't see me: can't have.|Nepozdravila, jste si jistí, že mě neviděla: can't have.
 deduction-past-quiz-b2|2|It is one possibility, you aren't sure: might have.|Je to jedna z možností, nejste si jistí: might have.
@@ -412,13 +415,13 @@ relative-b2-gap|4|Summer is a time: when or that.|Léto je čas: when nebo that.
 relative-b2-gap|6|Which after a comma = the whole thing that happened.|Which po čárce = celá ta předchozí věc.
 causative-b2-gap|0,1|Have or get + thing + past participle = somebody does it for you.|Have nebo get + věc + příčestí minulé = udělá to za vás někdo jiný.
 causative-b2-gap|2,3,4,6,7|After the thing comes the past participle, because somebody else does it.|Po věci je příčestí minulé, protože to dělá někdo jiný.
-passive-b2-gap|0|At the moment + passive: is being + past participle.|At the moment + trpný rod: is being + příčestí minulé.
-passive-b2-gap|1|Sold already, and tickets is plural: have been sold.|Už jsou prodané a tickets je množné číslo: have been sold.
+passive-b2-gap|0|The bridge isn't ready yet, people are working on it: is being built.|Most ještě není hotový, pracuje se na něm: is being built.
+passive-b2-gap|1|There are no tickets left: have been sold.|Žádné lístky už nezbyly: have been sold.
 passive-b2-gap|2|Will + be + past participle.|Will + be + příčestí minulé.
 passive-b2-gap|3,7|Hate or like + -ing. In the passive it is being + past participle.|Hate nebo like + -ing. V trpném rodu being + příčestí minulé.
-passive-b2-gap|4|The food was gone before we arrived: had been eaten.|Jídlo zmizelo dřív, než jsme přišli: had been eaten.
-passive-b2-gap|5|One moment in the past: was stolen.|Jeden okamžik v minulosti: was stolen.
-passive-b2-gap|6|Decided already, and it matters now: has been postponed.|Už je rozhodnuto a platí to teď: has been postponed.
+passive-b2-gap|4|When we came, there was nothing left: had been eaten.|Když jsme přišli, už nic nezbylo: had been eaten.
+passive-b2-gap|5|We don't know who took it: was stolen.|Nevíme, kdo ho vzal: was stolen.
+passive-b2-gap|6|The meeting isn't today, the change is already made: has been postponed.|Schůzka dnes není, změna už platí: has been postponed.
 passive-b2-gap|8|After should: be + past participle.|Po should: be + příčestí minulé.
 question-tags-b2-quiz|0|Positive are, so the tag is negative: aren't you?|Kladné are, proto záporný dovětek: aren't you?
 question-tags-b2-quiz|1|Negative didn't, so the tag is positive: did she?|Záporné didn't, proto kladný dovětek: did she?
@@ -434,26 +437,29 @@ so-such-b2-quiz|8|More difficult than they could do: too. Enough stands after th
 quantifiers-b2-quiz|1|Two brothers and a plural verb (live): both.|Dva bratři a množné číslo (live): both.
 quantifiers-b2-quiz|4|Each + singular: each student gets. With students both and all need the plural: all students.|Each + jednotné číslo: each student gets. U students chtějí both a all množné číslo: all students.
 quantifiers-b2-quiz|6|The whole day = all of one day. The article stands before whole.|The whole day = celý jeden den. Člen stojí před whole.
-would-rather-b2-quiz|0|Would rather + verb without to.|Would rather + sloveso bez to.
-would-rather-b2-quiz|2|Prefer A to B. Never than.|Prefer A to B. Nikdy than.
-would-rather-b2-quiz|3|Would prefer + to + verb.|Would prefer + to + sloveso.
-would-rather-b2-quiz|4,8|Had better + verb without to.|Had better + sloveso bez to.
-would-rather-b2-quiz|5|Not supposed to = the rule says no. It needs the verb be.|Not supposed to = podle pravidel se to nemá. Potřebuje sloveso be.
-would-rather-b2-quiz|6|Be supposed to + basic verb.|Be supposed to + základní tvar.
-would-rather-b2-quiz|7|Would rather A than B.|Would rather A than B.
+would-rather-b2-quiz|0|Tonight I want to stay in more than go out: would rather + verb without to.|Dnes večer chci být radši doma než venku: would rather + sloveso bez to.
+would-rather-b2-quiz|2|Tea is my favourite, coffee is number two: prefer A to B, never than.|Čaj mám radši, káva je až druhá: prefer A to B, nikdy than.
+would-rather-b2-quiz|3|This time I want the train more than something else: would prefer + to + verb.|Tentokrát chci radši vlak než něco jiného: would prefer + to + sloveso.
+would-rather-b2-quiz|4|Go now, or there will be a problem: had better + verb without to.|Jdi hned, nebo bude problém: had better + sloveso bez to.
+would-rather-b2-quiz|8|If we are late again, there will be trouble: had better not + verb without to.|Když zase přijdeme pozdě, bude zle: had better not + sloveso bez to.
+would-rather-b2-quiz|5|The rule says no jeans, but people break it: aren't supposed to.|Pravidlo džíny zakazuje, ale lidé ho porušují: aren't supposed to.
+would-rather-b2-quiz|6|Eight was the plan, but it happened later: was supposed to start.|V osm to bylo v plánu, ale začalo to později: was supposed to start.
+would-rather-b2-quiz|7|I want to walk, I don't want the taxi: would rather A than B.|Chci jít pěšky, taxi nechci: would rather A than B.
 modals-past-c1-quiz|2|You didn't tell me, and that was wrong: should have.|Neřekl jsi mi to a byla to chyba: should have.
 modals-past-c1-quiz|3|I wanted to come, but it wasn't possible: would have.|Chtěl jsem přijít, ale nešlo to: would have.
 modals-past-c1-quiz|5|He's never late, so this is the only explanation: must have.|Nikdy nechodí pozdě, jiné vysvětlení není: must have.
 modals-past-c1-quiz|7|Ought to have = should have. We were late, that was a mistake.|Ought to have = should have. Přišli jsme pozdě, byla to chyba.
-future-c1-quiz|4|On the point of + -ing = just before doing it.|On the point of + -ing = těsně před tím.
-future-c1-quiz|7|By 2030 + for twenty years: will have + past participle.|By 2030 + for twenty years: will have + příčestí minulé.
-future-c1-quiz|8|This time next week it will be in progress: will be + -ing.|This time next week to bude probíhat: will be + -ing.
-formal-conditionals-c1-gap|0,5|Should + subject + basic verb = if, about the future.|Should + podmět + základní tvar = if, o budoucnosti.
-formal-conditionals-c1-gap|1,8|Had + subject + past participle = if … had, about the past.|Had + podmět + příčestí minulé = if … had, o minulosti.
-formal-conditionals-c1-gap|2|Were I = if I were.|Were I = if I were.
-formal-conditionals-c1-gap|4|Were it not for = if it wasn't for the rain.|Were it not for = kdyby nebylo toho deště.
+future-c1-quiz|4|One more moment and I would have stopped trying: on the point of + -ing.|Ještě chvilku a vzdal bych to: on the point of + -ing.
+future-c1-quiz|7|In 2030 the twenty years will be complete: will have + past participle.|V roce 2030 bude těch dvacet let plných: will have + příčestí minulé.
+future-c1-quiz|8|Think of that moment: I'm already there, in the middle of it. Will be + -ing.|Představ si tu chvíli: už tam jsem, zrovna ležím. Will be + -ing.
+formal-conditionals-c1-gap|0|Maybe you'll need help, maybe not: Should you need = if you need.|Možná budeš potřebovat pomoc, možná ne: Should you need = if you need.
+formal-conditionals-c1-gap|5|Nobody knows if the weather will be bad, but there's a plan for it: Should + subject + basic verb.|Nikdo neví, jestli bude ošklivo, ale plán na to je: Should + podmět + základní tvar.
+formal-conditionals-c1-gap|1|I didn't know, so I didn't fix it: Had I known = if I had known.|Nevěděl jsem to, a tak jsem to neopravil: Had I known = if I had known.
+formal-conditionals-c1-gap|8|He missed the bus and he didn't get the job: Had he not missed = if he hadn't missed.|Autobus mu ujel a práci nedostal: Had he not missed = if he hadn't missed.
+formal-conditionals-c1-gap|2|I'm not in your position, I only imagine it: Were I = if I were.|Nejsem na tvém místě, jen si to představuju: Were I = if I were.
+formal-conditionals-c1-gap|4|It's raining, so we are inside: Were it not for = if it wasn't for.|Prší, a tak jsme vevnitř: Were it not for = if it wasn't for.
 formal-conditionals-c1-gap|6|Otherwise = if not.|Otherwise = jinak, pokud ne.
-formal-conditionals-c1-gap|7|Supposing or Suppose = imagine that.|Supposing nebo Suppose = představte si, že.
+formal-conditionals-c1-gap|7|Nobody won anything, we only imagine it: Supposing = imagine that.|Nikdo nic nevyhrál, jen si to představujeme: Supposing = představ si, že.
 unreal-past-c1-quiz|2|He isn't the boss, it is unreal: as if he were.|Šéf není, je to neskutečné: as if he were.
 unreal-past-c1-quiz|3|After it is essential that, use the basic verb, with no -s.|Po it is essential that je základní tvar, bez -s.
 unreal-past-c1-quiz|4|You don't have time now, so one step back: had.|Čas teď nemáte, proto o krok zpět: had.

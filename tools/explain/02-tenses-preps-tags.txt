@@ -20,11 +20,11 @@ past-spelling-gap|6|British English doubles the l: travelled. American: traveled
 past-spelling-gap|7|Vowel + y just adds -ed: enjoyed.|Samohláska + y jen přidá -ed: enjoyed.
 past-spelling-gap|8|Ends in -e, so add -d: decided.|Končí na -e, přidej -d: decided.
 past-spelling-gap|9|One vowel + one consonant: double the t. chatted.|Jedna samohláska + jedna souhláska: zdvoj t. chatted.
-past-quiz|1|The past negative is didn't + base verb: didn't go.|Minulá záporka je didn't + základní tvar: didn't go.
+past-quiz|1|I stayed at home last night: didn't + basic verb, didn't go.|Včera večer jsem zůstal doma: didn't + základní tvar, didn't go.
 past-quiz|2|A past question starts with did: Where did you go?|Minulá otázka začíná did: Where did you go?
 past-quiz|3|After didn't use the base verb: call, not called.|Po didn't následuje základní tvar: call, ne called.
 past-quiz|4|A past question needs did + base verb: What did you do?|Minulá otázka potřebuje did + základní tvar: What did you do?
-past-quiz|6|Repeat the helper verb: No, they didn't.|Zopakuj pomocné sloveso: No, they didn't.
+past-quiz|6|They lost. The answer repeats the helper verb: No, they didn't.|Prohráli. Odpověď opakuje pomocné sloveso: No, they didn't.
 past-quiz|7|Past question: When did he arrive? The verb stays arrive.|Minulá otázka: When did he arrive? Sloveso zůstává arrive.
 tags-quiz|0|Positive sentence, negative tag. Verb be: aren't you?|Kladná věta, záporný tag. Sloveso be: aren't you?
 tags-quiz|1|Positive sentence, negative tag. Likes needs does: doesn't she?|Kladná věta, záporný tag. Likes vyžaduje does: doesn't she?
