@@ -4,7 +4,7 @@ name: SEO pages
 on:
   push:
     branches: [main]
-    paths: ['practice/**', 'digital/**', 'assets/**', 'blog/**', 'start/**', '*.html', '*.js', 'tools/seo/**', 'tools/blog/**', 'tools/stamp.js', '.github/workflows/seo.yml']
+    paths: ['practice/**', 'digital/**', 'assets/**', 'blog/**', 'start/**', '*.html', '*.js', 'tools/**', '.github/workflows/seo.yml']
   workflow_dispatch:
 permissions:
   contents: write
