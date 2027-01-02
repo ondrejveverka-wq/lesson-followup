@@ -1,0 +1,137 @@
+# a2x-l1-saturday | A2 | A2 Key: exam practice | Listening Part 1: choose the picture (1) | Poslech, část 1: vyber obrázek (1) | Choose the right picture.
+before: You will hear five short conversations. Say the names of the pictures first.
+join: five-saturday listen-pancake-night-a2 listen-football-ankle-a2 listen-new-flatmate-a2 listen-market-list-a2 listen-two-englishes-a2
+? 1. Zoe and Max are making pancakes. What do they need two of? | pic:1f95a eggs | pic:1f95b milk | pic:1f9c2 salt | Zoe a Max dělají palačinky. Čeho potřebují dva kusy? | “Flour, two eggs, milk and a little salt.” | Dvě vejce. Mléko a sůl se na kusy nepočítají.
+? 2. Nick is talking to his coach. Where does he have to put the ice? | pic:1f9b6 on his foot | pic:1f9b5 on his leg | pic:1f4aa on his arm | Nick mluví s trenérem. Kam si má dát led? | “Put this ice on your foot.” The elbow has only a small cut. | Led patří na nohu (foot). Na lokti má jen malou ranku.
+? 3. Ben is moving to a new flat. What has he got? | pic:1f6b2 a bike | pic:1f697 a car | pic:1f408 a cat | Ben se stěhuje do nového bytu. Co má? | No car, but “I’ve got a bike”. The cat is Lucy’s. | Auto nemá, má kolo. Kočka je Lucyina.
+? 4. Ella and her dad have a shopping list. What do they need six of? | pic:1f345 tomatoes | pic:1f95a eggs | pic:1f353 strawberries | Ella a její táta mají nákupní seznam. Čeho potřebují šest? | “Six tomatoes, two boxes of eggs and some strawberries.” | Šest rajčat, dvě krabice vajec a nějaké jahody.
+? 5. Chris is visiting Kate. What will he drink? | pic:1f375 tea | pic:2615 coffee | pic:1f9c3 juice | Chris je na návštěvě u Kate. Co bude pít? | He wants coffee, but Kate says “I’ve only got tea”. | Chtěl by kávu, ale Kate má jenom čaj.
+
+# a2x-l1-sunday | A2 | A2 Key: exam practice | Listening Part 1: choose the picture (2) | Poslech, část 1: vyber obrázek (2) | Choose the right picture.
+before: You will hear five short conversations. Say the names of the pictures first.
+join: five-sunday listen-picnic-list-a2 listen-weekend-talk-a2 listen-family-album-a1 listen-daily-routine-a2 listen-new-flat-a2
+? 1. Ola and Petr are planning a picnic. What do they need more of? | pic:1f9c0 cheese | pic:1f35e bread | pic:1f34e apples | Ola a Petr plánují piknik. Čeho potřebují víc? | There is “only a little” cheese, and Petr says “We need more”. | Sýra je jen trochu a Petr říká, že potřebují víc.
+? 2. Alex is talking to Mia. What can’t he cook? | pic:1f372 soup | pic:1f95e pancakes | pic:1f355 pizza | Alex mluví s Miou. Co neumí uvařit? | “I can’t even make soup.” | Neumí uvařit ani polévku.
+? 3. Lucy is looking at old photos. What animal is with the boy? | pic:1f415 a dog | pic:1f408 a cat | pic:1f40e a horse | Lucy se dívá na staré fotky. Jaké zvíře je s tím klukem? | “Who is the boy with the dog?” It is her uncle. | Kluk se psem je její strejda.
+? 4. Nina works on the radio. Where does she have her first cup of tea? | pic:1f697 in the car | pic:1f3e0 at home | pic:1f3e2 at work | Nina pracuje v rádiu. Kde si dá první šálek čaje? | “I drink a cup of tea in the car.” She only eats at work. | Čaj pije v autě. V práci až snídá.
+? 5. Simon is asking about a flat. What is behind the house? | pic:1f3de a park | pic:1f3ea a shop | pic:1f3eb a school | Simon se ptá na byt. Co je za domem? | “There’s a big park behind the house.” The shops are near, but he doesn’t say where. | Za domem je velký park. Obchody jsou jen někde poblízku.
+
+# a2x-l2-hotel | A2 | A2 Key: exam practice | Listening Part 2: a night in a hotel | Poslech, část 2: noc v hotelu | Complete the notes. Write one word, a number, a date or a time.
+before: What is missing: a number, a time or a thing?
+same: listen-hotel-a2
+= Number of Eva’s first room: ___ | 214; two hundred and fourteen; two one four | Číslo Evina prvního pokoje | “A key card for room 214”. Room 312 is the new one. | První pokoj byl 214, až druhý byl 312.
+= Breakfast: from 7 to ___ | 10; ten; 10:00; 10.00; 10 am; 10 a.m. | Snídaně: od 7 do… | “From seven to ten”. | Od sedmi do deseti.
+= Problem: the room was very ___ | cold | Problém: v pokoji byla velká… | “The room was very cold.” | V pokoji byla zima, topení nefungovalo.
+= The new room is on the ___ floor | third; 3rd; 3 | Nový pokoj je v … patře | “I have a room on the third floor.” The first room was on the second floor. | Nový pokoj je ve třetím patře, první byl ve druhém.
+= Free of charge: a pillow and a hot ___ | tea; cup of tea | Zdarma: polštář a horký… | “An extra pillow and a hot tea”. | Polštář navíc a horký čaj.
+
+# a2x-l2-week | A2 | A2 Key: exam practice | Listening Part 2: the first week at university | Poslech, část 2: první týden na univerzitě | Complete the notes. Write one word, a number, a date or a time.
+before: What is missing: a day, a number or a thing?
+same: listen-first-week-a2
+= Hana’s first seminar: on ___ | tuesday | První seminář měla Hana v… | “On Tuesday, we had our first seminar.” Monday was the lecture. | V úterý. V pondělí byla přednáška.
+= Every evening she makes a list of new English ___ | words; word | Každý večer si píše seznam nových anglických… | “We use a lot of new English words, so I make a list every evening.” | Píše si seznam slov.
+= Homework: write down ___ transactions | 10; ten | Domácí úkol: zapsat … transakcí | “We have to record ten transactions”. | Deset transakcí.
+= She has to give her homework to the teacher on ___ | monday | Úkol musí odevzdat v… | She got it on Thursday, but has to “hand it in on Monday”. | Dostala ho ve čtvrtek, odevzdává v pondělí.
+= After class on Thursday they went for a ___ | coffee; cup of coffee | Ve čtvrtek po škole šli na… | “After class, we went for a coffee”. | Po hodině šli na kávu.
+
+# a2x-l2-pharmacy | A2 | A2 Key: exam practice | Listening Part 2: at the pharmacy | Poslech, část 2: v lékárně | Complete the notes. Write one word, a number, a date or a time.
+before: What is missing: a number, a day or a thing?
+same: listen-pharmacy-a1
+= Mark’s problem: a bad ___ | headache | Markův problém: silná… | “Yesterday I had a bad headache.” | Bolest hlavy.
+= Take one tablet in the morning and one in the ___ | evening | Jedna tableta ráno a jedna… | “Take one tablet in the morning and one in the evening.” | Ráno a večer.
+= Drink a lot of ___ | water | Pít hodně… | “Drink a lot of water.” | Hodně vody.
+= The tablets cost €___ | 6.50; 6,50; 6:50; six euros fifty; six fifty; €6.50; €6,50 | Tablety stály… | “Six euros fifty”. He gave her ten and got three fifty back. | Šest padesát. Desetieurovku dal a tři padesát dostal zpátky.
+= If it doesn’t get better, go to the doctor on ___ | friday | Když se to nezlepší, jít k lékaři v… | “If you still have a headache on Friday, please go to the doctor.” | V pátek.
+
+# a2x-l2-lunch | A2 | A2 Key: exam practice | Listening Part 2: lunch with a friend | Poslech, část 2: oběd s kamarádem | Complete the notes. Write one word, a number, a date or a time.
+before: What is missing: a number, a place or some food?
+same: listen-restaurant-a1
+= The restaurant is near the ___ | park | Restaurace je blízko… | “A small restaurant near the park”. | U parku.
+= Time of lunch: ___ | 12; twelve; 12:00; 12.00; twelve o’clock; 12 o’clock; noon; 12 pm; 12 p.m. | Čas oběda | “It is twelve o’clock”. | Ve dvanáct.
+= Tom’s lunch: chicken with ___ | rice | Tomův oběd: kuře s… | “I would like the chicken with rice.” The pasta is for Sara. | Kuře s rýží. Těstoviny má Sara.
+= They share a piece of chocolate ___ | cake | Dají si napůl kousek čokoládového… | “One big piece of chocolate cake. We share it.” | Čokoládový dort.
+= The bill: €___ | 32; thirty-two; thirty two; €32 | Účet | “The bill is thirty-two euros.” | Třicet dva eur.
+
+# a2x-l3-airport | A2 | A2 Key: exam practice | Listening Part 3: where is Dad? | Poslech, část 3: kde je táta? | Choose A, B or C.
+before: You will hear Eliška and Bára talking on the phone. Read the questions first.
+same: listen-airport-a2
+? 1. Where is Eliška? | at a restaurant | at the airport | at home | Kde je Eliška? | “We are waiting for you at the restaurant.” Bára is at the airport. | Eliška je v restauraci, na letišti je Bára.
+? 2. What is Dad doing now? | having some soup | coming back from Italy | looking for his hat | Co dělá táta teď? | “He’s eating soup!” | Sedí vedle Elišky a jí polévku.
+? 3. When is Dad going to Italy? | next week | today | tomorrow | Kdy jede táta do Itálie? | “He’s flying to Italy next Tuesday.” | Letí až příští úterý.
+? 4. Why is the family together? | It’s Mum’s birthday. | Dad is home again. | Bára is leaving. | Proč je rodina pohromadě? | “Today we’re celebrating Mum’s birthday.” | Slaví maminčiny narozeniny.
+? 5. How will Bára get to the others? | Her uncle will come for her. | She will take a taxi. | She will walk in the snow. | Jak se Bára dostane k ostatním? | “All the taxis are leaving”, but “Uncle Petr is putting on his coat. He’s coming for you.” | Taxíky odjíždějí, ale přijede pro ni strejda Petr.
+
+# a2x-l3-cafe | A2 | A2 Key: exam practice | Listening Part 3: a job in a café | Poslech, část 3: práce v kavárně | Choose A, B or C.
+before: You will hear Martin and Nela talking about a job. Read the questions first.
+same: listen-interview-a2
+? 1. Why was it easy for Nela to find the café? | Her bus stops next to it. | She lives next to it. | She often has coffee there. | Proč Nela kavárnu snadno našla? | “The café is next to my bus stop.” | Má hned vedle zastávku.
+? 2. What did Nela do last summer? | She sold ice cream. | She worked in a café. | She learned German. | Co Nela dělala minulé léto? | “Last summer I worked in an ice cream shop.” | Pracovala ve zmrzlinárně.
+? 3. When can Nela start? | in July | in June | next summer | Kdy může Nela nastoupit? | “On the first of July.” | Prvního července.
+? 4. How many days a week will she work? | four | two | seven | Kolik dní v týdnu bude pracovat? | “Four days a week.” The “two” was for two months in the other job. | Čtyři dny. Dva byly měsíce v minulé práci.
+? 5. What takes longer to learn? | working with the milk | making the coffee | talking to people | Co se člověk učí déle? | “One day for the coffee. One week for the milk!” | Káva jeden den, mléko celý týden.
+
+# a2x-l3-flat | A2 | A2 Key: exam practice | Listening Part 3: a flat in River Street | Poslech, část 3: byt v River Street | Choose A, B or C.
+before: You will hear Simon asking about a flat. Read the questions first.
+same: listen-new-flat-a2
+? 1. Where can you cook in the flat? | in the hall | in the kitchen | in the bathroom | Kde se dá v bytě vařit? | “There isn’t a kitchen, but there is a cooker in the hall.” | Kuchyň tam není, sporák je v předsíni.
+? 2. What is a problem with the house? | You have to use the stairs. | It is far from the shops. | It has too many rooms. | V čem je dům nepohodlný? | There is no lift, but “there are only five floors”. | Není tam výtah, takže se chodí po schodech.
+? 3. What does Simon like? | the shops and the park | the big kitchen | the furniture | Co se Simonovi líbí? | Lots of shops and a big park, and he says “That sounds good”. | Obchody a park. Na to řekne „That sounds good“.
+? 4. How many chairs are there now? | one | two | none | Kolik židlí tam teď je? | “A bed, a table and one chair. There were two chairs”, but that was before. | Teď jedna. Dvě tam byly dřív.
+? 5. Why is there a carpet on the floor? | There is a hole under it. | The floor is cold. | The agent likes it. | Proč je na podlaze koberec? | “There is a hole in the floor. But don’t worry. There’s a carpet on it!” | Je pod ním díra.
+
+# a2x-l3-mess | A2 | A2 Key: exam practice | Listening Part 3: one hour to clean the flat | Poslech, část 3: hodina na úklid | Choose A, B or C.
+before: You will hear Dan and his brother Lukas. Read the questions first.
+same: listen-mess-a2
+? 1. When is Mum coming home? | in an hour | tomorrow | at midnight | Kdy přijde máma domů? | “Mum is coming home in an hour!” Lukas only thought that it was tomorrow. | Za hodinu. Lukas si jen myslel, že až zítra.
+? 2. Who is going to the shop? | Dan | Lukas | both of them | Kdo půjde do obchodu? | Lukas wants to go, but Dan says “I’ll go to the shop”. | Lukas chtěl, ale půjde Dan.
+? 3. What did Lukas do last night? | He cooked. | He washed the clothes. | He made the beds. | Co Lukas dělal minulou noc? | “You made pancakes at midnight.” | O půlnoci smažil palačinky.
+? 4. What is wrong with Mum’s shirt? | It is a different colour now. | It is too small now. | Dan can’t find it. | Co je s maminčinou košilí? | “Mum’s white shirt is pink now.” | Byla bílá a teď je růžová.
+? 5. How will they get a cake? | They will buy one. | They will make one. | Mum will bring one. | Jak seženou dort? | Lukas can’t make a cake, so he calls: “Is that the bakery?” | Péct neumí, tak volá do pekárny.
+
+# a2x-l4-sunday | A2 | A2 Key: exam practice | Listening Part 4: five short conversations (1) | Poslech, část 4: pět krátkých rozhovorů (1) | Choose A, B or C.
+before: You will hear five short conversations. Read each question before you listen.
+join: five-sunday listen-picnic-list-a2 listen-weekend-talk-a2 listen-family-album-a1 listen-daily-routine-a2 listen-new-flat-a2
+? 1. You hear two friends talking about a picnic. What is the problem with the eggs? | Nobody has cooked them. | There are only two. | They are too old. | Uslyšíš dva kamarády mluvit o pikniku. Co je s vejci? | “Six eggs, but they aren’t cooked.” | Mají jich šest, ale syrových.
+? 2. You hear Alex and Mia. What do they find out? | They were at the same place on Saturday. | They both cook very well. | They both get up early. | Uslyšíš Alexe a Miu. Co zjistí? | “I went to the climbing wall.” “So did I! I didn’t see you.” | V sobotu byli oba na lezecké stěně.
+? 3. You hear a girl and her uncle. What are they doing? | looking at old photos | visiting Grandma | choosing a hat | Uslyšíš dívku a jejího strejdu. Co dělají? | “That is your grandma. She is twenty here.” You are “twenty here” only in a photo. | Prohlížejí si staré fotky: babičce je „tady“ dvacet.
+? 4. You hear a woman talking about her day. Why does she get up so early? | because of her job | because of her children | because she can’t sleep | Uslyšíš ženu mluvit o jejím dni. Proč vstává tak brzy? | She reads the news at the studio and has “never been late for the show”. | Pracuje ve studiu a čte tam zprávy.
+? 5. You hear a man on the phone. What does he want? | to find a place to live | to sell his flat | to buy some furniture | Uslyšíš muže telefonovat. Co chce? | “I’m calling about the flat in River Street.” | Ptá se na byt, kde by mohl bydlet.
+
+# a2x-l4-saturday | A2 | A2 Key: exam practice | Listening Part 4: five short conversations (2) | Poslech, část 4: pět krátkých rozhovorů (2) | Choose A, B or C.
+before: You will hear five short conversations. Read each question before you listen.
+join: five-saturday listen-pancake-night-a2 listen-football-ankle-a2 listen-new-flatmate-a2 listen-market-list-a2 listen-two-englishes-a2
+? 1. You hear two friends in the kitchen. What goes wrong? | The pancake goes too high. | The pan is too hot. | They forget the salt. | Uslyšíš dva kamarády v kuchyni. Co se nepovede? | “I can throw it in the air.” “It’s on the ceiling.” | Palačinka skončí na stropě.
+? 2. You hear a coach and a player. What does the coach say? | Nick can’t play any more now. | Nick has to go to hospital. | Nick has to stand up and run. | Uslyšíš trenéra a hráče. Co trenér říká? | “Can I go back on the pitch?” “Certainly not.” | Nick se zpátky na hřiště vrátit nesmí.
+? 3. You hear two new flatmates. What do we learn about Ben? | He gets up very early. | He has a lot of bags. | He doesn’t like animals. | Uslyšíš dva nové spolubydlící. Co se dozvíme o Benovi? | “I have breakfast at four in the morning.” | Snídá ve čtyři ráno.
+? 4. You hear a girl and her dad. What does Dad say about the shopping? | It costs a lot. | There are too many guests. | They don’t need eggs. | Uslyšíš dívku a jejího tátu. Co říká táta o nákupu? | “Fifty euros is a lot for some strawberries and two pairs of jeans.” | Připadá mu to drahé.
+? 5. You hear Kate and Chris. Why don’t they understand each other? | They use different words. | The music is too loud. | Chris speaks very fast. | Uslyšíš Kate a Chrise. Proč si nerozumějí? | “The lift? Oh, you mean the elevator.” One is British, the other American. | Jeden mluví britsky, druhý americky.
+
+# a2x-l5-radio | A2 | A2 Key: exam practice | Listening Part 5: a day on the radio | Poslech, část 5: den v rádiu | Listen and match. Three answers are not needed.
+before: When does Nina do these things? You will hear them in the same order, only the keys come earlier.
+same: listen-daily-routine-a2
+choices: at four o’clock | at eight o’clock | last winter | at one o’clock | in the afternoon | at six o’clock | in the evening | last Monday
+> Nina gets up | 1 | Nina vstává | “I always get up at four o’clock.” | Vstává ve čtyři.
+> Nina has breakfast | 2 | Nina snídá | “I eat breakfast at work at eight.” | Snídá až v osm v práci.
+> Nina’s keys were in the fridge | 3 | Nina měla klíče v lednici | “I left my keys in the fridge last winter.” | Loni v zimě.
+> Nina goes home | 4 | Nina jde domů | “I usually go home at one”. | Domů chodí v jednu.
+> Nina sleeps for two hours | 5 | Nina spí dvě hodiny | “I sleep for two hours in the afternoon.” | Odpoledne.
+
+# a2x-l5-picnic | A2 | A2 Key: exam practice | Listening Part 5: what about the food? | Poslech, část 5: a co jídlo? | Listen and match. Three answers are not needed.
+before: What do Ola and Petr say about each thing?
+same: listen-picnic-list-a2
+choices: They need more of it. | Ola should get two bottles. | They aren’t ready to eat. | They will sit on something else. | They will use their hands. | It is too expensive. | It is already in the car. | Petr doesn’t like it.
+> the cheese | 1 | sýr | “Only a little. We need more.” | Je ho málo, potřebují víc.
+> the juice | 2 | džus | “Get two bottles. It’s hot.” | Má vzít dvě lahve.
+> the eggs | 3 | vejce | “Six eggs, but they aren’t cooked.” | Nejsou uvařená, takže se ještě nedají jíst.
+> the chairs | 4 | židle | “No chairs. Just a blanket.” | Židle nemají, sednou si na deku.
+> the forks | 5 | vidličky | “We’ll eat with our fingers.” | Žádné nemají, budou jíst rukama.
+
+# a2x-l5-words | A2 | A2 Key: exam practice | Listening Part 5: one word, two meanings | Poslech, část 5: jedno slovo, dva významy | Listen and match. Three answers are not needed.
+before: Kate is British and Chris is American. What does each word mean in Britain?
+same: listen-two-englishes-a2
+choices: You use it to go up and down. | You wear them over your underwear. | It is another word for underwear. | They are hot. | They are cold and come in a bag. | You drink it with milk. | You find words in it. | You put it on your food.
+> a lift | 1 | lift | “The lift? Oh, you mean the elevator.” | Výtah, americky elevator.
+> trousers | 2 | trousers | Chris says pants, but in Britain they are “trousers”. | Kalhoty. Američan řekne pants.
+> pants | 3 | pants | “Here pants are underwear!” | V Británii je to spodní prádlo.
+> chips | 4 | chips | “Chips are hot, like your fries.” | Hranolky, a ty jsou horké.
+> crisps | 5 | crisps | Chris wants chips “out of the bag”, and Kate says “Those are crisps here”. | Brambůrky ze sáčku.

@@ -1,3 +1,303 @@
+# words-a2-family-quiz | quiz | A2 | Words by theme | My family: choose the word | Moje rodina: vyber slovo | Choose the word that means the same as the Czech one.
+Their ___ is four years old. (dcera) | daughter | twins | nephew | Jejich dceři jsou čtyři roky. | Their daughter is four years old. | dcera = daughter
+Her ___ is a cook. (manžel) | husband | birthday | parents | Její manžel je kuchař. | Her husband is a cook. | manžel = husband
+My ___ live in a small village. (rodiče) | parents | cousin | neighbour | Moji rodiče bydlí v malé vesnici. | My parents live in a small village. | rodiče = parents
+Eva and Jana are ___, but they don’t look the same. (dvojčata) | twins | grandfather | daughter | Eva a Jana jsou dvojčata, ale nejsou si podobné. | Eva and Jana are twins, but they don’t look the same. | dvojčata = twins
+They have been ___ for ten years. (ženatý, vdaná) | married | nephew | husband | Jsou svoji deset let. | They have been married for ten years. | ženatý, vdaná = married
+My ___ has the same surname as me. (bratranec, sestřenice) | cousin | birthday | parents | Moje sestřenice má stejné příjmení jako já. | My cousin has the same surname as me. | bratranec, sestřenice = cousin
+My ___ taught me to swim. (dědeček) | grandfather | neighbour | twins | Dědeček mě naučil plavat. | My grandfather taught me to swim. | dědeček = grandfather
+My sister has a son, so he is my ___. (synovec) | nephew | daughter | birthday | Sestra má syna, takže je to můj synovec. | My sister has a son, so he is my nephew. | synovec = nephew
+It’s my ___ on Saturday. (narozeniny) | birthday | husband | cousin | V sobotu mám narozeniny. | It’s my birthday on Saturday. | narozeniny = birthday
+Our ___ has three dogs. (soused, sousedka) | neighbour | parents | grandfather | Náš soused má tři psy. | Our neighbour has three dogs. | soused, sousedka = neighbour
+
+# words-a2-family-gap | gap | A2 | Words by theme | My family: write the word | Moje rodina: napiš slovo | Write the English word. Check the spelling.
+Their ___ is four years old. (dcera) | daughter | Jejich dceři jsou čtyři roky. | Their daughter is four years old. | dcera = daughter
+My ___ live in a small village. (rodiče) | parents | Moji rodiče bydlí v malé vesnici. | My parents live in a small village. | rodiče = parents
+They have been ___ for ten years. (ženatý, vdaná) | married | Jsou svoji deset let. | They have been married for ten years. | ženatý, vdaná = married
+My ___ taught me to swim. (dědeček) | grandfather | Dědeček mě naučil plavat. | My grandfather taught me to swim. | dědeček = grandfather
+It’s my ___ on Saturday. (narozeniny) | birthday | V sobotu mám narozeniny. | It’s my birthday on Saturday. | narozeniny = birthday
+Our ___ has three dogs. (soused, sousedka) | neighbour; neighbor | Náš soused má tři psy. | Our neighbour has three dogs. | soused, sousedka = neighbour
+
+# words-a2-home-quiz | quiz | A2 | Words by theme | Inside the house: choose the word | V domě: vyber slovo | Choose the word that means the same as the Czech one.
+We always eat in the ___. (kuchyň) | kitchen | fridge | stairs | Jíme vždycky v kuchyni. | We always eat in the kitchen. | kuchyň = kitchen
+It’s cold. Can you close the ___? (okno) | window | furniture | mirror | Je zima. Můžeš zavřít okno? | It’s cold. Can you close the window? | okno = window
+There are two towels in the ___. (koupelna) | bathroom | floor | garage | V koupelně jsou dva ručníky. | There are two towels in the bathroom. | koupelna = bathroom
+There is some milk in the ___. (lednice) | fridge | wardrobe | kitchen | V lednici je mléko. | There is some milk in the fridge. | lednice = fridge
+The flat is empty, there isn’t any ___. (nábytek) | furniture | stairs | window | Byt je prázdný, není v něm žádný nábytek. | The flat is empty, there isn’t any furniture. | nábytek = furniture
+The cat is sleeping on the ___. (podlaha) | floor | mirror | bathroom | Kočka spí na podlaze. | The cat is sleeping on the floor. | podlaha = floor
+Your coat is in the ___. (skříň na oblečení) | wardrobe | garage | fridge | Kabát máš ve skříni. | Your coat is in the wardrobe. | skříň na oblečení = wardrobe
+He fell down the ___. (schody) | stairs | kitchen | furniture | Spadl ze schodů. | He fell down the stairs. | schody = stairs
+There is a big ___ in the hall. (zrcadlo) | mirror | window | floor | V předsíni je velké zrcadlo. | There is a big mirror in the hall. | zrcadlo = mirror
+The car is in the ___. (garáž) | garage | bathroom | wardrobe | Auto je v garáži. | The car is in the garage. | garáž = garage
+
+# words-a2-home-gap | gap | A2 | Words by theme | Inside the house: write the word | V domě: napiš slovo | Write the English word. Check the spelling.
+We always eat in the ___. (kuchyň) | kitchen | Jíme vždycky v kuchyni. | We always eat in the kitchen. | kuchyň = kitchen
+There are two towels in the ___. (koupelna) | bathroom | V koupelně jsou dva ručníky. | There are two towels in the bathroom. | koupelna = bathroom
+The flat is empty, there isn’t any ___. (nábytek) | furniture | Byt je prázdný, není v něm žádný nábytek. | The flat is empty, there isn’t any furniture. | nábytek = furniture
+Your coat is in the ___. (skříň na oblečení) | wardrobe; closet | Kabát máš ve skříni. | Your coat is in the wardrobe. | skříň na oblečení = wardrobe
+There is a big ___ in the hall. (zrcadlo) | mirror | V předsíni je velké zrcadlo. | There is a big mirror in the hall. | zrcadlo = mirror
+The car is in the ___. (garáž) | garage | Auto je v garáži. | The car is in the garage. | garáž = garage
+
+# words-a2-food-quiz | quiz | A2 | Words by theme | Food and meals: choose the word | Jídlo: vyber slovo | Choose the word that means the same as the Czech one.
+I have ___ at seven. (snídaně) | breakfast | soup | menu | Snídám v sedm. | I have breakfast at seven. | snídaně = breakfast
+I’d like a ___ sandwich, please. (sýr) | cheese | biscuits | knife | Dal bych si sendvič se sýrem. | I’d like a cheese sandwich, please. | sýr = cheese
+Carrots and onions are ___. (zelenina) | vegetables | sugar | strawberry | Mrkev a cibule jsou zelenina. | Carrots and onions are vegetables. | zelenina = vegetables
+This ___ is too hot. (polévka) | soup | chicken | breakfast | Tahle polévka je moc horká. | This soup is too hot. | polévka = soup
+There are two ___ on the plate. (sušenky) | biscuits | menu | cheese | Na talíři jsou dvě sušenky. | There are two biscuits on the plate. | sušenky = biscuits
+I drink tea without ___. (cukr) | sugar | knife | vegetables | Čaj piju bez cukru. | I drink tea without sugar. | cukr = sugar
+We had ___ and rice for dinner. (kuře) | chicken | strawberry | soup | K večeři jsme měli kuře s rýží. | We had chicken and rice for dinner. | kuře = chicken
+Can we see the ___, please? (jídelní lístek) | menu | breakfast | biscuits | Můžeme se podívat na jídelní lístek? | Can we see the menu, please? | jídelní lístek = menu
+I need a ___ to cut the bread. (nůž) | knife | cheese | sugar | Potřebuju nůž, abych nakrájel chleba. | I need a knife to cut the bread. | nůž = knife
+There is one big ___ on the cake. (jahoda) | strawberry | vegetables | chicken | Na dortu je jedna velká jahoda. | There is one big strawberry on the cake. | jahoda = strawberry
+
+# words-a2-food-gap | gap | A2 | Words by theme | Food and meals: write the word | Jídlo: napiš slovo | Write the English word. Check the spelling.
+I have ___ at seven. (snídaně) | breakfast | Snídám v sedm. | I have breakfast at seven. | snídaně = breakfast
+Carrots and onions are ___. (zelenina) | vegetables | Mrkev a cibule jsou zelenina. | Carrots and onions are vegetables. | zelenina = vegetables
+There are two ___ on the plate. (sušenky) | biscuits; cookies | Na talíři jsou dvě sušenky. | There are two biscuits on the plate. | sušenky = biscuits
+We had ___ and rice for dinner. (kuře) | chicken | K večeři jsme měli kuře s rýží. | We had chicken and rice for dinner. | kuře = chicken
+I need a ___ to cut the bread. (nůž) | knife | Potřebuju nůž, abych nakrájel chleba. | I need a knife to cut the bread. | nůž = knife
+There is one big ___ on the cake. (jahoda) | strawberry | Na dortu je jedna velká jahoda. | There is one big strawberry on the cake. | jahoda = strawberry
+
+# words-a2-town-quiz | quiz | A2 | Words by theme | Around town: choose the word | Ve městě: vyber slovo | Choose the word that means the same as the Czech one.
+You can borrow books from the ___. (knihovna) | library | square | post office | V knihovně si můžeš půjčit knížky. | You can borrow books from the library. | knihovna = library
+Go over the ___ and turn left. (most) | bridge | pharmacy | restaurant | Jdi přes most a zahni doleva. | Go over the bridge and turn left. | most = bridge
+The ___ is free on Sundays. (muzeum) | museum | corner | police station | Muzeum je v neděli zdarma. | The museum is free on Sundays. | muzeum = museum
+There is a market in the main ___. (náměstí) | square | building | library | Na hlavním náměstí je trh. | There is a market in the main square. | náměstí = square
+I need some tablets from the ___. (lékárna) | pharmacy | post office | corner | Potřebuju prášky z lékárny. | I need some tablets from the pharmacy. | lékárna = pharmacy
+The bank is on the ___. (roh) | corner | restaurant | museum | Banka je na rohu. | The bank is on the corner. | roh = corner
+It’s the tallest ___ in the city. (budova) | building | police station | square | Je to nejvyšší budova ve městě. | It’s the tallest building in the city. | budova = building
+I sent the letter from the ___. (pošta) | post office | library | pharmacy | Dopis jsem poslal z pošty. | I sent the letter from the post office. | pošta = post office
+Let’s have lunch in a ___. (restaurace) | restaurant | corner | police station | Pojďme na oběd do restaurace. | Let’s have lunch in a restaurant. | restaurace = restaurant
+He found a phone and took it to the ___. (policejní stanice) | police station | museum | building | Našel telefon a odnesl ho na policii. | He found a phone and took it to the police station. | policejní stanice = police station
+
+# words-a2-town-gap | gap | A2 | Words by theme | Around town: write the word | Ve městě: napiš slovo | Write the English word. Check the spelling.
+You can borrow books from the ___. (knihovna) | library | V knihovně si můžeš půjčit knížky. | You can borrow books from the library. | knihovna = library
+The ___ is free on Sundays. (muzeum) | museum | Muzeum je v neděli zdarma. | The museum is free on Sundays. | muzeum = museum
+I need some tablets from the ___. (lékárna) | pharmacy; chemist; chemist’s | Potřebuju prášky z lékárny. | I need some tablets from the pharmacy. | lékárna = pharmacy
+It’s the tallest ___ in the city. (budova) | building | Je to nejvyšší budova ve městě. | It’s the tallest building in the city. | budova = building
+Let’s have lunch in a ___. (restaurace) | restaurant | Pojďme na oběd do restaurace. | Let’s have lunch in a restaurant. | restaurace = restaurant
+He found a phone and took it to the ___. (policejní stanice) | police station | Našel telefon a odnesl ho na policii. | He found a phone and took it to the police station. | policejní stanice = police station
+
+# words-a2-travel-quiz | quiz | A2 | Words by theme | On the way: choose the word | Na cestě: vyber slovo | Choose the word that means the same as the Czech one.
+I bought a ___ to Brno. (jízdenka) | ticket | driver | suitcase | Koupil jsem si jízdenku do Brna. | I bought a ticket to Brno. | jízdenka = ticket
+The train leaves from ___ two. (nástupiště) | platform | passport | airport | Vlak odjíždí z druhého nástupiště. | The train leaves from platform two. | nástupiště = platform
+The ___ takes three hours. (cesta) | journey | late | straight on | Cesta trvá tři hodiny. | The journey takes three hours. | cesta = journey
+Ask the ___ where to get off. (řidič) | driver | motorbike | ticket | Zeptej se řidiče, kde máš vystoupit. | Ask the driver where to get off. | řidič = driver
+You need a ___ to fly to the USA. (cestovní pas) | passport | suitcase | platform | Na cestu letadlem do USA potřebuješ pas. | You need a passport to fly to the USA. | cestovní pas = passport
+The bus was ___ again. (pozdě) | late | airport | journey | Autobus jel zase pozdě. | The bus was late again. | pozdě = late
+She goes to work by ___. (motorka) | motorbike | straight on | driver | Jezdí do práce na motorce. | She goes to work by motorbike. | motorka = motorbike
+My ___ is too heavy. (kufr) | suitcase | ticket | passport | Můj kufr je moc těžký. | My suitcase is too heavy. | kufr = suitcase
+We have to be at the ___ at six. (letiště) | airport | platform | late | V šest musíme být na letišti. | We have to be at the airport at six. | letiště = airport
+Go ___ to the end of the street. (rovně) | straight on | journey | motorbike | Jdi rovně až na konec ulice. | Go straight on to the end of the street. | rovně = straight on
+
+# words-a2-travel-gap | gap | A2 | Words by theme | On the way: write the word | Na cestě: napiš slovo | Write the English word. Check the spelling.
+I bought a ___ to Brno. (jízdenka) | ticket | Koupil jsem si jízdenku do Brna. | I bought a ticket to Brno. | jízdenka = ticket
+The ___ takes three hours. (cesta) | journey | Cesta trvá tři hodiny. | The journey takes three hours. | cesta = journey
+You need a ___ to fly to the USA. (cestovní pas) | passport | Na cestu letadlem do USA potřebuješ pas. | You need a passport to fly to the USA. | cestovní pas = passport
+She goes to work by ___. (motorka) | motorbike; motorcycle | Jezdí do práce na motorce. | She goes to work by motorbike. | motorka = motorbike
+We have to be at the ___ at six. (letiště) | airport | V šest musíme být na letišti. | We have to be at the airport at six. | letiště = airport
+Go ___ to the end of the street. (rovně) | straight on | Jdi rovně až na konec ulice. | Go straight on to the end of the street. | rovně = straight on
+
+# words-a2-clothes-quiz | quiz | A2 | Words by theme | What to wear: choose the word | Co na sebe: vyber slovo | Choose the word that means the same as the Czech one.
+These ___ are too long for me. (kalhoty) | trousers | pocket | skirt | Tyhle kalhoty jsou mi dlouhé. | These trousers are too long for me. | kalhoty = trousers
+She is wearing a red ___. (sukně) | skirt | umbrella | jumper | Má na sobě červenou sukni. | She is wearing a red skirt. | sukně = skirt
+It’s snowing, so take your ___. (rukavice) | gloves | glasses | pocket | Sněží, tak si vezmi rukavice. | It’s snowing, so take your gloves. | rukavice = gloves
+Put your ___ on, we’re going out. (kabát) | coat | size | jewellery | Obleč si kabát, jdeme ven. | Put your coat on, we’re going out. | kabát = coat
+It’s going to rain. Take an ___. (deštník) | umbrella | pocket | skirt | Bude pršet. Vezmi si deštník. | It’s going to rain. Take an umbrella. | deštník = umbrella
+I can’t read without my ___. (brýle) | glasses | jumper | gloves | Bez brýlí nepřečtu nic. | I can’t read without my glasses. | brýle = glasses
+She never wears ___, only a watch. (šperky) | jewellery | pocket | skirt | Nikdy nenosí šperky, jen hodinky. | She never wears jewellery, only a watch. | šperky = jewellery
+My keys are in my ___. (kapsa) | pocket | trousers | umbrella | Klíče mám v kapse. | My keys are in my pocket. | kapsa = pocket
+This ___ is very warm. (svetr) | jumper | skirt | glasses | Tenhle svetr je moc teplý. | This jumper is very warm. | svetr = jumper
+What ___ are these shoes? (velikost) | size | coat | gloves | Jakou velikost mají tyhle boty? | What size are these shoes? | velikost = size
+
+# words-a2-clothes-gap | gap | A2 | Words by theme | What to wear: write the word | Co na sebe: napiš slovo | Write the English word. Check the spelling.
+These ___ are too long for me. (kalhoty) | trousers; pants | Tyhle kalhoty jsou mi dlouhé. | These trousers are too long for me. | kalhoty = trousers
+It’s snowing, so take your ___. (rukavice) | gloves | Sněží, tak si vezmi rukavice. | It’s snowing, so take your gloves. | rukavice = gloves
+It’s going to rain. Take an ___. (deštník) | umbrella | Bude pršet. Vezmi si deštník. | It’s going to rain. Take an umbrella. | deštník = umbrella
+She never wears ___, only a watch. (šperky) | jewellery; jewelry | Nikdy nenosí šperky, jen hodinky. | She never wears jewellery, only a watch. | šperky = jewellery
+This ___ is very warm. (svetr) | jumper; sweater; pullover | Tenhle svetr je moc teplý. | This jumper is very warm. | svetr = jumper
+What ___ are these shoes? (velikost) | size | Jakou velikost mají tyhle boty? | What size are these shoes? | velikost = size
+
+# words-a2-school-quiz | quiz | A2 | Words by theme | In the classroom: choose the word | Ve třídě: vyber slovo | Choose the word that means the same as the Czech one.
+Look the word up in a ___. (slovník) | dictionary | history | lesson | Najdi si to slovo ve slovníku. | Look the word up in a dictionary. | slovník = dictionary
+The first ___ starts at eight. (hodina) | lesson | homework | university | První hodina začíná v osm. | The first lesson starts at eight. | hodina (ve škole) = lesson
+There is one ___ in this sentence. (chyba) | mistake | desk | exam | V téhle větě je jedna chyba. | There is one mistake in this sentence. | chyba = mistake
+What is your favourite ___? (předmět) | subject | languages | dictionary | Jaký je tvůj oblíbený předmět? | What is your favourite subject? | předmět = subject
+We have a lot of ___ today. (domácí úkol) | homework | history | lesson | Dnes máme hodně úkolů. | We have a lot of homework today. | domácí úkol = homework
+Your pen is on your ___. (psací stůl) | desk | university | mistake | Pero máš na stole. | Your pen is on your desk. | psací stůl = desk
+She speaks three ___. (jazyk, řeč) | languages | exam | history | Mluví třemi jazyky. | She speaks three languages. | jazyk, řeč = language
+We learnt about the war in ___. (dějepis) | history | dictionary | homework | V dějepise jsme se učili o válce. | We learnt about the war in history. | dějepis = history
+My sister studies at ___. (univerzita) | university | lesson | desk | Sestra studuje na univerzitě. | My sister studies at university. | univerzita = university
+I have an important ___ in June. (zkouška) | exam | mistake | languages | V červnu mám důležitou zkoušku. | I have an important exam in June. | zkouška = exam
+
+# words-a2-school-gap | gap | A2 | Words by theme | In the classroom: write the word | Ve třídě: napiš slovo | Write the English word. Check the spelling.
+Look the word up in a ___. (slovník) | dictionary | Najdi si to slovo ve slovníku. | Look the word up in a dictionary. | slovník = dictionary
+There is one ___ in this sentence. (chyba) | mistake; error | V téhle větě je jedna chyba. | There is one mistake in this sentence. | chyba = mistake
+We have a lot of ___ today. (domácí úkol) | homework | Dnes máme hodně úkolů. | We have a lot of homework today. | domácí úkol = homework
+She speaks three ___. (jazyk, řeč) | languages | Mluví třemi jazyky. | She speaks three languages. | jazyk, řeč = language
+My sister studies at ___. (univerzita) | university | Sestra studuje na univerzitě. | My sister studies at university. | univerzita = university
+I have an important ___ in June. (zkouška) | exam; examination; test | V červnu mám důležitou zkoušku. | I have an important exam in June. | zkouška = exam
+
+# words-a2-work-quiz | quiz | A2 | Words by theme | Jobs and work: choose the word | Povolání a práce: vyber slovo | Choose the word that means the same as the Czech one.
+She is an ___ and builds bridges. (inženýr) | engineer | boss | meeting | Je inženýrka a staví mosty. | She is an engineer and builds bridges. | inženýr = engineer
+He works in an ___ in the centre. (kancelář) | office | waiter | receptionist | Pracuje v kanceláři v centru. | He works in an office in the centre. | kancelář = office
+My tooth hurts, I have to see a ___. (zubař) | dentist | farmer | journalist | Bolí mě zub, musím k zubaři. | My tooth hurts, I have to see a dentist. | zubař = dentist
+Her ___ is very friendly. (šéf) | boss | factory | engineer | Její šéf je moc milý. | Her boss is very friendly. | šéf = boss
+The ___ brought us the wrong soup. (číšník) | waiter | meeting | office | Číšník nám přinesl špatnou polévku. | The waiter brought us the wrong soup. | číšník = waiter
+The ___ has two hundred cows. (zemědělec) | farmer | receptionist | dentist | Ten zemědělec má dvě stě krav. | The farmer has two hundred cows. | zemědělec = farmer
+They make cars in this ___. (továrna) | factory | journalist | boss | V téhle továrně se vyrábějí auta. | They make cars in this factory. | továrna = factory
+We have a ___ every Monday morning. (schůze) | meeting | engineer | waiter | Každé pondělí ráno máme schůzi. | We have a meeting every Monday morning. | schůze = meeting
+The ___ gave me the key. (recepční) | receptionist | office | farmer | Recepční mi dala klíč. | The receptionist gave me the key. | recepční = receptionist
+The ___ asked her five questions. (novinář) | journalist | dentist | factory | Novinář jí položil pět otázek. | The journalist asked her five questions. | novinář = journalist
+
+# words-a2-work-gap | gap | A2 | Words by theme | Jobs and work: write the word | Povolání a práce: napiš slovo | Write the English word. Check the spelling.
+She is an ___ and builds bridges. (inženýr) | engineer | Je inženýrka a staví mosty. | She is an engineer and builds bridges. | inženýr = engineer
+My tooth hurts, I have to see a ___. (zubař) | dentist | Bolí mě zub, musím k zubaři. | My tooth hurts, I have to see a dentist. | zubař = dentist
+The ___ brought us the wrong soup. (číšník) | waiter | Číšník nám přinesl špatnou polévku. | The waiter brought us the wrong soup. | číšník = waiter
+They make cars in this ___. (továrna) | factory | V téhle továrně se vyrábějí auta. | They make cars in this factory. | továrna = factory
+The ___ gave me the key. (recepční) | receptionist | Recepční mi dala klíč. | The receptionist gave me the key. | recepční = receptionist
+The ___ asked her five questions. (novinář) | journalist | Novinář jí položil pět otázek. | The journalist asked her five questions. | novinář = journalist
+
+# words-a2-freetime-quiz | quiz | A2 | Words by theme | Hobbies: choose the word | Koníčky: vyber slovo | Choose the word that means the same as the Czech one.
+He plays the ___ in a band. (kytara) | guitar | photo | tent | Hraje v kapele na kytaru. | He plays the guitar in a band. | kytara = guitar
+There are eleven players in a football ___. (tým) | team | cinema | skateboard | Ve fotbalovém týmu je jedenáct hráčů. | There are eleven players in a football team. | tým = team
+She won first prize in a ___. (soutěž) | competition | song | chess | V soutěži vyhrála první cenu. | She won first prize in a competition. | soutěž = competition
+Can you take a ___ of us? (fotka) | photo | magazine | guitar | Můžeš nás vyfotit? | Can you take a photo of us? | fotka = photo
+The film is on at the ___ tonight. (kino) | cinema | tent | team | Ten film dávají dnes večer v kině. | The film is on at the cinema tonight. | kino = cinema
+Everybody knows this ___. (písnička) | song | skateboard | competition | Tuhle písničku zná každý. | Everybody knows this song. | písnička = song
+I read about it in a ___. (časopis) | magazine | chess | photo | Četl jsem o tom v časopise. | I read about it in a magazine. | časopis = magazine
+We slept in a ___ by the lake. (stan) | tent | guitar | cinema | Spali jsme ve stanu u jezera. | We slept in a tent by the lake. | stan = tent
+He goes to school on his ___. (skateboard) | skateboard | team | song | Jezdí do školy na skateboardu. | He goes to school on his skateboard. | skateboard = skateboard
+My grandpa plays ___ every evening. (šachy) | chess | competition | magazine | Dědeček hraje každý večer šachy. | My grandpa plays chess every evening. | šachy = chess
+
+# words-a2-freetime-gap | gap | A2 | Words by theme | Hobbies: write the word | Koníčky: napiš slovo | Write the English word. Check the spelling.
+He plays the ___ in a band. (kytara) | guitar | Hraje v kapele na kytaru. | He plays the guitar in a band. | kytara = guitar
+She won first prize in a ___. (soutěž) | competition; contest | V soutěži vyhrála první cenu. | She won first prize in a competition. | soutěž = competition
+The film is on at the ___ tonight. (kino) | cinema | Ten film dávají dnes večer v kině. | The film is on at the cinema tonight. | kino = cinema
+I read about it in a ___. (časopis) | magazine | Četl jsem o tom v časopise. | I read about it in a magazine. | časopis = magazine
+He goes to school on his ___. (skateboard) | skateboard | Jezdí do školy na skateboardu. | He goes to school on his skateboard. | skateboard = skateboard
+My grandpa plays ___ every evening. (šachy) | chess | Dědeček hraje každý večer šachy. | My grandpa plays chess every evening. | šachy = chess
+
+# words-a2-health-quiz | quiz | A2 | Words by theme | My body: choose the word | Moje tělo: vyber slovo | Choose the word that means the same as the Czech one.
+I ate too much and my ___ hurts. (žaludek, břicho) | stomach | temperature | foot | Snědl jsem toho moc a bolí mě břicho. | I ate too much and my stomach hurts. | žaludek, břicho = stomach
+She broke her ___ on the ice. (paže, ruka od ramene) | arm | medicine | ambulance | Zlomila si na ledě ruku. | She broke her arm on the ice. | paže, ruka od ramene = arm
+The little girl has lost her first ___. (zub) | tooth | shoulder | temperature | Holčička přišla o první zub. | The little girl has lost her first tooth. | zub = tooth
+He has a ___, so he is in bed. (teplota) | temperature | stomach | medicine | Má teplotu, tak leží v posteli. | He has a temperature, so he is in bed. | teplota = temperature
+Take this ___ after meals. (lék) | medicine | foot | arm | Tenhle lék berte po jídle. | Take this medicine after meals. | lék = medicine
+He carried his son on his ___. (rameno) | shoulder | ambulance | tooth | Nesl syna na rameni. | He carried his son on his shoulder. | rameno = shoulder
+I have a ___. Can you turn the music down? (bolest hlavy) | headache | healthy | temperature | Bolí mě hlava. Můžeš ztlumit tu hudbu? | I have a headache. Can you turn the music down? | bolest hlavy = headache
+My left ___ is bigger than my right one. (chodidlo, noha od kotníku dolů) | foot | stomach | medicine | Levé chodidlo mám větší než pravé. | My left foot is bigger than my right one. | chodidlo, noha od kotníku dolů = foot
+Somebody called an ___. (sanitka) | ambulance | arm | shoulder | Někdo zavolal sanitku. | Somebody called an ambulance. | sanitka = ambulance
+Fruit is ___, but chips aren’t. (zdravý) | healthy | tooth | headache | Ovoce je zdravé, ale hranolky ne. | Fruit is healthy, but chips aren’t. | zdravý = healthy
+
+# words-a2-health-gap | gap | A2 | Words by theme | My body: write the word | Moje tělo: napiš slovo | Write the English word. Check the spelling.
+I ate too much and my ___ hurts. (žaludek, břicho) | stomach | Snědl jsem toho moc a bolí mě břicho. | I ate too much and my stomach hurts. | žaludek, břicho = stomach
+The little girl has lost her first ___. (zub) | tooth | Holčička přišla o první zub. | The little girl has lost her first tooth. | zub = tooth
+Take this ___ after meals. (lék) | medicine | Tenhle lék berte po jídle. | Take this medicine after meals. | lék = medicine
+I have a ___. Can you turn the music down? (bolest hlavy) | headache | Bolí mě hlava. Můžeš ztlumit tu hudbu? | I have a headache. Can you turn the music down? | bolest hlavy = headache
+Somebody called an ___. (sanitka) | ambulance | Někdo zavolal sanitku. | Somebody called an ambulance. | sanitka = ambulance
+Fruit is ___, but chips aren’t. (zdravý) | healthy | Ovoce je zdravé, ale hranolky ne. | Fruit is healthy, but chips aren’t. | zdravý = healthy
+
+# words-a2-weather-quiz | quiz | A2 | Words by theme | The weather outside: choose the word | Počasí venku: vyber slovo | Choose the word that means the same as the Czech one.
+It’s ___, but it isn’t raining. (zataženo) | cloudy | storm | ice | Je zataženo, ale neprší. | It’s cloudy, but it isn’t raining. | zataženo = cloudy
+There is a lot of ___ in the mountains. (sníh) | snow | thunder | autumn | Na horách je hodně sněhu. | There is a lot of snow in the mountains. | sníh = snow
+It’s so ___ that I can’t see the house. (mlhavý) | foggy | warm | dry | Je taková mlha, že nevidím dům. | It’s so foggy that I can’t see the house. | mlhavý = foggy
+The dog hides when there is a ___. (bouřka) | storm | cloudy | thunder | Pes se schová, když je bouřka. | The dog hides when there is a storm. | bouřka = storm
+We could hear ___ all night. (hrom) | thunder | ice | snow | Celou noc jsme slyšeli hromy. | We could hear thunder all night. | hrom = thunder
+It’s a ___ evening, so we can sit outside. (teplý) | warm | foggy | windy | Je teplý večer, můžeme sedět venku. | It’s a warm evening, so we can sit outside. | teplý = warm
+It’s too ___ to play badminton. (větrný) | windy | dry | warm | Na badminton moc fouká. | It’s too windy to play badminton. | větrný = windy
+There is ___ on the road. (led) | ice | cloudy | thunder | Na silnici je led. | There is ice on the road. | led = ice
+The leaves are yellow in ___. (podzim) | autumn | snow | storm | Na podzim jsou listy žluté. | The leaves are yellow in autumn. | podzim = autumn
+The ground is very ___. It hasn’t rained for weeks. (suchý) | dry | foggy | windy | Země je hodně suchá. Už týdny nepršelo. | The ground is very dry. It hasn’t rained for weeks. | suchý = dry
+
+# words-a2-weather-gap | gap | A2 | Words by theme | The weather outside: write the word | Počasí venku: napiš slovo | Write the English word. Check the spelling.
+It’s ___, but it isn’t raining. (zataženo) | cloudy; overcast | Je zataženo, ale neprší. | It’s cloudy, but it isn’t raining. | zataženo = cloudy
+It’s so ___ that I can’t see the house. (mlhavý) | foggy; misty | Je taková mlha, že nevidím dům. | It’s so foggy that I can’t see the house. | mlhavý = foggy
+We could hear ___ all night. (hrom) | thunder | Celou noc jsme slyšeli hromy. | We could hear thunder all night. | hrom = thunder
+It’s too ___ to play badminton. (větrný) | windy | Na badminton moc fouká. | It’s too windy to play badminton. | větrný = windy
+The leaves are yellow in ___. (podzim) | autumn; fall | Na podzim jsou listy žluté. | The leaves are yellow in autumn. | podzim = autumn
+The ground is very ___. It hasn’t rained for weeks. (suchý) | dry | Země je hodně suchá. Už týdny nepršelo. | The ground is very dry. It hasn’t rained for weeks. | suchý = dry
+
+# words-a2-nature-quiz | quiz | A2 | Words by theme | Animals and nature: choose the word | Zvířata a příroda: vyber slovo | Choose the word that means the same as the Czech one.
+Sněžka is the highest ___ in the country. (hora) | mountain | beach | grass | Sněžka je nejvyšší hora v zemi. | Sněžka is the highest mountain in the country. | hora = mountain
+There is a bridge over the ___. (řeka) | river | island | elephant | Přes řeku vede most. | There is a bridge over the river. | řeka = river
+We saw a deer in the ___. (les) | forest | field | monkey | V lese jsme viděli srnku. | We saw a deer in the forest. | les = forest
+The children are playing on the ___. (pláž) | beach | butterfly | mountain | Děti si hrají na pláži. | The children are playing on the beach. | pláž = beach
+You can only get to the ___ by boat. (ostrov) | island | grass | river | Na ostrov se dostaneš jenom lodí. | You can only get to the island by boat. | ostrov = island
+There are sheep in the ___. (pole) | field | elephant | forest | Na poli jsou ovce. | There are sheep in the field. | pole = field
+A yellow ___ sat on my hand. (motýl) | butterfly | monkey | beach | Na ruku mi sedl žlutý motýl. | A yellow butterfly sat on my hand. | motýl = butterfly
+Please don’t walk on the ___. (tráva) | grass | mountain | island | Nechoďte prosím po trávě. | Please don’t walk on the grass. | tráva = grass
+An ___ has a very long nose. (slon) | elephant | river | field | Slon má velmi dlouhý nos. | An elephant has a very long nose. | slon = elephant
+The ___ stole my banana. (opice) | monkey | forest | butterfly | Opice mi ukradla banán. | The monkey stole my banana. | opice = monkey
+
+# words-a2-nature-gap | gap | A2 | Words by theme | Animals and nature: write the word | Zvířata a příroda: napiš slovo | Write the English word. Check the spelling.
+Sněžka is the highest ___ in the country. (hora) | mountain | Sněžka je nejvyšší hora v zemi. | Sněžka is the highest mountain in the country. | hora = mountain
+We saw a deer in the ___. (les) | forest; wood; woods | V lese jsme viděli srnku. | We saw a deer in the forest. | les = forest
+You can only get to the ___ by boat. (ostrov) | island | Na ostrov se dostaneš jenom lodí. | You can only get to the island by boat. | ostrov = island
+A yellow ___ sat on my hand. (motýl) | butterfly | Na ruku mi sedl žlutý motýl. | A yellow butterfly sat on my hand. | motýl = butterfly
+An ___ has a very long nose. (slon) | elephant | Slon má velmi dlouhý nos. | An elephant has a very long nose. | slon = elephant
+The ___ stole my banana. (opice) | monkey | Opice mi ukradla banán. | The monkey stole my banana. | opice = monkey
+
+# words-a2-people-quiz | quiz | A2 | Words by theme | Describing people: choose the word | Jak lidé vypadají a jací jsou: vyber slovo | Choose the word that means the same as the Czech one.
+She has a ___ voice. (krásný) | beautiful | shy | angry | Má krásný hlas. | She has a beautiful voice. | krásný = beautiful
+He is ___, so he sits at the back. (vysoký) | tall | curly | surprised | Je vysoký, tak sedí vzadu. | He is tall, so he sits at the back. | vysoký = tall
+The new teacher is ___. Everybody likes her. (přátelský) | friendly | clever | kind | Nová učitelka je přátelská. Všichni ji mají rádi. | The new teacher is friendly. Everybody likes her. | přátelský = friendly
+He is ___ and doesn’t say much. (stydlivý) | shy | bored | beautiful | Je stydlivý a moc toho neřekne. | He is shy and doesn’t say much. | stydlivý = shy
+She has long ___ hair. (kudrnatý) | curly | angry | tall | Má dlouhé kudrnaté vlasy. | She has long curly hair. | kudrnatý = curly
+Our dog is so ___ that it can open doors. (chytrý) | clever | surprised | friendly | Náš pes je tak chytrý, že umí otevřít dveře. | Our dog is so clever that it can open doors. | chytrý = clever
+There was nothing to do and the children were ___. (znuděný) | bored | kind | shy | Nebylo co dělat a děti se nudily. | There was nothing to do and the children were bored. | znuděný = bored
+Dad was ___ because I came home late. (naštvaný) | angry | beautiful | curly | Táta byl naštvaný, protože jsem přišel pozdě. | Dad was angry because I came home late. | naštvaný = angry
+I was ___ to see him there. (překvapený) | surprised | tall | clever | Překvapilo mě, že ho tam vidím. | I was surprised to see him there. | překvapený = surprised
+It was ___ of you to help me. (laskavý) | kind | friendly | bored | Bylo od tebe laskavé, že jsi mi pomohl. | It was kind of you to help me. | laskavý = kind
+
+# words-a2-people-gap | gap | A2 | Words by theme | Describing people: write the word | Jak lidé vypadají a jací jsou: napiš slovo | Write the English word. Check the spelling.
+She has a ___ voice. (krásný) | beautiful | Má krásný hlas. | She has a beautiful voice. | krásný = beautiful
+The new teacher is ___. Everybody likes her. (přátelský) | friendly | Nová učitelka je přátelská. Všichni ji mají rádi. | The new teacher is friendly. Everybody likes her. | přátelský = friendly
+She has long ___ hair. (kudrnatý) | curly | Má dlouhé kudrnaté vlasy. | She has long curly hair. | kudrnatý = curly
+There was nothing to do and the children were ___. (znuděný) | bored | Nebylo co dělat a děti se nudily. | There was nothing to do and the children were bored. | znuděný = bored
+I was ___ to see him there. (překvapený) | surprised | Překvapilo mě, že ho tam vidím. | I was surprised to see him there. | překvapený = surprised
+It was ___ of you to help me. (laskavý) | kind | Bylo od tebe laskavé, že jsi mi pomohl. | It was kind of you to help me. | laskavý = kind
+
+# words-a2-tech-quiz | quiz | A2 | Words by theme | Phones and computers: choose the word | Telefony a počítače: vyber slovo | Choose the word that means the same as the Czech one.
+Send me a ___ when you get home. (zpráva) | message | screen | password | Pošli mi zprávu, až budeš doma. | Send me a message when you get home. | zpráva = message
+The ___ of my phone is broken. (obrazovka, displej) | screen | address | website | Displej mého telefonu je rozbitý. | The screen of my phone is broken. | obrazovka, displej = screen
+Never tell anybody your ___. (heslo) | password | screen | address | Nikdy nikomu neříkej svoje heslo. | Never tell anybody your password. | heslo = password
+You can ___ the app for free. (stáhnout) | download | print | turn off | Aplikaci si můžeš stáhnout zdarma. | You can download the app for free. | stáhnout = download
+Write your email ___ here. (adresa) | address | screen | keyboard | Sem napište svou e-mailovou adresu. | Write your email address here. | adresa = address
+Can you ___ the tickets? (vytisknout) | print | turn off | download | Můžeš vytisknout lístky? | Can you print the tickets? | vytisknout = print
+I spilt tea on my ___. (klávesnice) | keyboard | screen | website | Polil jsem si klávesnici čajem. | I spilt tea on my keyboard. | klávesnice = keyboard
+Please ___ your phones during the film. (vypnout) | turn off | camera | print | Během filmu si prosím vypněte telefony. | Please turn off your phones during the film. | vypnout = turn off
+The prices are on our ___. (webová stránka) | website | screen | message | Ceny najdete na našich stránkách. | The prices are on our website. | webová stránka = website
+This old ___ still takes good photos. (fotoaparát) | camera | turn off | download | Tenhle starý foťák pořád dobře fotí. | This old camera still takes good photos. | fotoaparát = camera
+
+# words-a2-tech-gap | gap | A2 | Words by theme | Phones and computers: write the word | Telefony a počítače: napiš slovo | Write the English word. Check the spelling.
+Send me a ___ when you get home. (zpráva) | message | Pošli mi zprávu, až budeš doma. | Send me a message when you get home. | zpráva = message
+Never tell anybody your ___. (heslo) | password | Nikdy nikomu neříkej svoje heslo. | Never tell anybody your password. | heslo = password
+Write your email ___ here. (adresa) | address | Sem napište svou e-mailovou adresu. | Write your email address here. | adresa = address
+I spilt tea on my ___. (klávesnice) | keyboard | Polil jsem si klávesnici čajem. | I spilt tea on my keyboard. | klávesnice = keyboard
+The prices are on our ___. (webová stránka) | website; site; web site | Ceny najdete na našich stránkách. | The prices are on our website. | webová stránka = website
+This old ___ still takes good photos. (fotoaparát) | camera | Tenhle starý foťák pořád dobře fotí. | This old camera still takes good photos. | fotoaparát = camera
+
+# words-a2-holiday-quiz | quiz | A2 | Words by theme | On holiday: choose the word | Na dovolené: vyber slovo | Choose the word that means the same as the Czech one.
+I bought a small ___ for my sister. (suvenýr) | souvenir | map | guide | Koupil jsem sestře malý suvenýr. | I bought a small souvenir for my sister. | suvenýr = souvenir
+Our ___ was next to the beach. (hotel) | hotel | tourist | postcard | Náš hotel byl hned u pláže. | Our hotel was next to the beach. | hotel = hotel
+The children spent all day in the ___. (bazén) | swimming pool | castle | boat | Děti strávily celý den v bazénu. | The children spent all day in the swimming pool. | bazén = swimming pool
+We got lost because we didn’t have a ___. (mapa) | map | luggage | souvenir | Ztratili jsme se, protože jsme neměli mapu. | We got lost because we didn’t have a map. | mapa = map
+A ___ asked me the way to the castle. (turista) | tourist | guide | hotel | Nějaký turista se mě zeptal na cestu k hradu. | A tourist asked me the way to the castle. | turista = tourist
+The ___ is eight hundred years old. (hrad) | castle | postcard | swimming pool | Ten hrad je starý osm set let. | The castle is eight hundred years old. | hrad = castle
+Our ___ didn’t arrive with us. (zavazadla) | luggage | boat | map | Naše zavazadla nedorazila s námi. | Our luggage didn’t arrive with us. | zavazadla = luggage
+Our ___ spoke very good Czech. (průvodce) | guide | souvenir | tourist | Náš průvodce mluvil moc dobře česky. | Our guide spoke very good Czech. | průvodce = guide
+Grandma still has every ___ I sent her. (pohlednice) | postcard | hotel | castle | Babička má pořád každou pohlednici, co jsem jí poslal. | Grandma still has every postcard I sent her. | pohlednice = postcard
+We went round the island by ___. (loď, člun) | boat | swimming pool | luggage | Objeli jsme ostrov lodí. | We went round the island by boat. | loď, člun = boat
+
+# words-a2-holiday-gap | gap | A2 | Words by theme | On holiday: write the word | Na dovolené: napiš slovo | Write the English word. Check the spelling.
+I bought a small ___ for my sister. (suvenýr) | souvenir | Koupil jsem sestře malý suvenýr. | I bought a small souvenir for my sister. | suvenýr = souvenir
+The children spent all day in the ___. (bazén) | swimming pool; pool | Děti strávily celý den v bazénu. | The children spent all day in the swimming pool. | bazén = swimming pool
+A ___ asked me the way to the castle. (turista) | tourist | Nějaký turista se mě zeptal na cestu k hradu. | A tourist asked me the way to the castle. | turista = tourist
+Our ___ didn’t arrive with us. (zavazadla) | luggage; baggage | Naše zavazadla nedorazila s námi. | Our luggage didn’t arrive with us. | zavazadla = luggage
+Grandma still has every ___ I sent her. (pohlednice) | postcard | Babička má pořád každou pohlednici, co jsem jí poslal. | Grandma still has every postcard I sent her. | pohlednice = postcard
+We went round the island by ___. (loď, člun) | boat | Objeli jsme ostrov lodí. | We went round the island by boat. | loď, člun = boat
+
 # words-home-quiz | quiz | B1 | Words by theme | Home: choose the word | Domov a bydlení: vyber slovo | Choose the word that means the same as the Czech one.
 The ___ for this flat is high, but it includes heating. (nájem) | rent | furniture | ceiling | Nájem za tenhle byt je vysoký, ale je v něm i topení. | The rent for this flat is high, but it includes heating. | nájem = rent
 We bought all our ___ second-hand. (nábytek) | furniture | neighbour | stairs | Všechen nábytek jsme koupili z druhé ruky. | We bought all our furniture second-hand. | nábytek = furniture

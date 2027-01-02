@@ -358,3 +358,51 @@ b1x-r4-piano|1|“She” with the school bag is the girl.|„She“ se školní 
 b1x-r4-piano|2|“Some people … Others …” go together, and “nobody minded” shows that it wasn’t beautiful.|„Some people… Others…“ patří k sobě a „nobody minded“ ukazuje, že to krása nebyla.
 b1x-r4-piano|3|“He is a doctor” needs a man before it.|„He is a doctor“ potřebuje před sebou muže.
 b1x-r4-piano|4|“Money in it”: in the box.|„Money in it“: v té krabici.
+a2x-r2-cooks|0|Her grandmother taught her to make soup.|Polévku ji naučila babička.
+a2x-r2-cooks|1|“I watch one every week.”|Každý týden se podívá na jedno video.
+a2x-r2-cooks|2|“I don’t like making dinner. It’s boring.”|Říká, že večeře ho nebaví.
+a2x-r2-cooks|3|The red pan was the prize in a competition.|Červená pánev byla cena v soutěži.
+a2x-r2-cooks|4|She never uses a book or her phone. She just tries the food.|Nepoužívá knihu ani telefon, jen ochutnává.
+a2x-r2-cooks|5|He wants to open a café one day.|Jednou si chce otevřít kavárnu.
+a2x-r2-cooks|6|He makes a cake for every birthday in his class.|Peče dort na každé narozeniny ve třídě.
+a2x-r2-camps|0|It is open all year, also at Christmas.|Mají otevřeno celý rok, i o Vánocích.
+a2x-r2-camps|1|“Your dog can stay for free.” Green Farm doesn’t take dogs.|Pes je tam zdarma. Green Farm psy nebere.
+a2x-r2-camps|2|There is no shop, but the village is five minutes away on foot.|Obchod tam není, do vesnice je to pět minut pěšky.
+a2x-r2-camps|3|Live music every evening in summer.|V létě tam každý večer hraje živá hudba.
+a2x-r2-camps|4|You can sleep in a small wooden house.|Můžeš spát v malém dřevěném domku.
+a2x-r2-camps|5|“Children can help us with the animals.”|Děti můžou pomáhat se zvířaty.
+a2x-r2-camps|6|You can take a surfing lesson.|Dá se tam vzít lekce surfování.
+a2x-r2-early|0|The people on the bus bring him coffee.|Lidé v autobuse mu nosí kávu.
+a2x-r2-early|1|Marta works with her brother.|Marta pracuje s bratrem.
+a2x-r2-early|2|She reads the news at home, in her pyjamas.|Zprávy čte doma v pyžamu.
+a2x-r2-early|3|He doesn’t like driving when there is snow.|Nerad řídí, když je na silnici sníh.
+a2x-r2-early|4|“Once I didn’t wake up, and there was no news that day.”|Jednou se neprobudila a zprávy ten den nebyly.
+a2x-r2-early|5|She goes to bed at five, so she never sees them during the week.|Chodí spát v pět, takže je přes týden nevídá.
+a2x-r2-early|6|At ten she goes back to bed for two hours.|V deset si jde na dvě hodiny lehnout.
+a2x-r2-boxes|0|She buys them at the market.|Kupuje je na trhu.
+a2x-r2-boxes|1|Tickets from thirty countries, but he has visited only four.|Jízdenky z třiceti zemí, ale navštívil jen čtyři.
+a2x-r2-boxes|2|He writes the name of the place and the date on every stone.|Na každý kámen napíše místo a datum.
+a2x-r2-boxes|3|The postcards are on the kitchen wall.|Pohlednice visí na zdi v kuchyni.
+a2x-r2-boxes|4|His dad drove a train and gave him tickets.|Táta řídil vlak a dával mu jízdenky.
+a2x-r2-boxes|5|“My mum isn’t happy when I bring more home.”|Máma nemá radost, když přinese další.
+a2x-r2-boxes|6|There was a story about him in the newspaper.|Psali o něm v novinách.
+a2x-r3-phone|0|“She had pushed it off the table”: she is the cat.|„She“ je kočka, shodila ho ze stolu.
+a2x-r3-phone|1|An old man sat down next to her and told her stories.|Přisedl si k ní starý pán a vyprávěl jí.
+a2x-r3-phone|2|The writer was there ten minutes before her. “That never happens!”|Autorka tam byla o deset minut dřív, a to se nestává.
+a2x-r3-phone|3|“I missed music.” She didn’t miss her games.|Chyběla jí hudba, hry ne.
+a2x-r3-phone|4|She read ten of the 214 messages and then listened to the old man.|Z 214 zpráv si přečetla deset a pak poslouchala starého pána.
+a2x-r3-island|0|“I wanted to teach in a big city.” The island was only the first job.|Chtěl učit ve velkém městě.
+a2x-r3-island|1|“The big ones helped the small ones.”|Velcí pomáhali malým.
+a2x-r3-island|2|When the sea is bad, the boat can’t come.|Když je moře rozbouřené, loď nepřijede.
+a2x-r3-island|3|The writer didn’t tell anybody, but they knew.|Nikomu nic neřekl, ale oni to poznali.
+a2x-r3-island|4|Six years later the writer is still there and has seven students.|Po šesti letech je tam pořád a má sedm žáků.
+a2x-r3-last|0|She said, “Get a dog.”|Řekla mu, ať si pořídí psa.
+a2x-r3-last|1|Bruno saw a rabbit, so Karel had to run with him.|Bruno uviděl králíka a Karel musel běžet za ním.
+a2x-r3-last|2|First they laughed, but later they “asked if they could come too”.|Nejdřív se smáli, potom se přidali.
+a2x-r3-last|3|He wanted to sit down, and then he heard Bruno.|Chtěl si sednout, ale pak uslyšel Bruna.
+a2x-r3-last|4|“I’m very happy about it”, and “I have never felt so fast.”|Má velkou radost, i když doběhl poslední.
+a2x-r3-suitcase|0|There were children’s shoes and a music book in it: it wasn’t the writer’s.|Byly v něm dětské boty a noty. Nebyl autorův.
+a2x-r3-suitcase|1|The number was in the music book.|Číslo bylo v notovém sešitě.
+a2x-r3-suitcase|2|The children wanted to wear the new shoes at the concert.|Děti si chtěly vzít nové boty na koncert.
+a2x-r3-suitcase|3|The writer wanted to leave, but got a chair and the children played for an hour.|Chtěl odejít, ale posadili ho a děti hodinu hrály.
+a2x-r3-suitcase|4|There are never any clothes “for me” in it, so they are for somebody else: the children.|Pro sebe tam oblečení nemá, takže jsou to věci pro děti.

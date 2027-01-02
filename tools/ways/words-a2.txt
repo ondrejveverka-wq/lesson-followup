@@ -1,0 +1,165 @@
+# words-a2-family | A2 | My family | Moje rodina
+daughter | dcera | Their {daughter} is four years old. | Jejich dceři jsou čtyři roky.
+husband | manžel | Her {husband} is a cook. | Její manžel je kuchař.
+parents | rodiče | My {parents} live in a small village. | Moji rodiče bydlí v malé vesnici.
+twins | dvojčata | Eva and Jana are {twins}, but they don’t look the same. | Eva a Jana jsou dvojčata, ale nejsou si podobné.
+married | ženatý, vdaná | They have been {married} for ten years. | Jsou svoji deset let.
+cousin | bratranec, sestřenice | My {cousin} has the same surname as me. | Moje sestřenice má stejné příjmení jako já.
+grandfather | dědeček | My {grandfather} taught me to swim. | Dědeček mě naučil plavat.
+nephew | synovec | My sister has a son, so he is my {nephew}. | Sestra má syna, takže je to můj synovec.
+birthday | narozeniny | It’s my {birthday} on Saturday. | V sobotu mám narozeniny.
+neighbour | soused, sousedka | Our {neighbour} has three dogs. | Náš soused má tři psy.
+# words-a2-home | A2 | Inside the house | V domě
+kitchen | kuchyň | We always eat in the {kitchen}. | Jíme vždycky v kuchyni.
+window | okno | It’s cold. Can you close the {window}? | Je zima. Můžeš zavřít okno?
+bathroom | koupelna | There are two towels in the {bathroom}. | V koupelně jsou dva ručníky.
+fridge | lednice | There is some milk in the {fridge}. | V lednici je mléko.
+furniture | nábytek | The flat is empty, there isn’t any {furniture}. | Byt je prázdný, není v něm žádný nábytek.
+floor | podlaha | The cat is sleeping on the {floor}. | Kočka spí na podlaze.
+wardrobe | skříň na oblečení | Your coat is in the {wardrobe}. | Kabát máš ve skříni.
+stairs | schody | He fell down the {stairs}. | Spadl ze schodů.
+mirror | zrcadlo | There is a big {mirror} in the hall. | V předsíni je velké zrcadlo.
+garage | garáž | The car is in the {garage}. | Auto je v garáži.
+# words-a2-food | A2 | Food and meals | Jídlo
+breakfast | snídaně | I have {breakfast} at seven. | Snídám v sedm.
+cheese | sýr | I’d like a {cheese} sandwich, please. | Dal bych si sendvič se sýrem.
+vegetables | zelenina | Carrots and onions are {vegetables}. | Mrkev a cibule jsou zelenina.
+soup | polévka | This {soup} is too hot. | Tahle polévka je moc horká.
+biscuits | sušenky | There are two {biscuits} on the plate. | Na talíři jsou dvě sušenky.
+sugar | cukr | I drink tea without {sugar}. | Čaj piju bez cukru.
+chicken | kuře | We had {chicken} and rice for dinner. | K večeři jsme měli kuře s rýží.
+menu | jídelní lístek | Can we see the {menu}, please? | Můžeme se podívat na jídelní lístek?
+knife | nůž | I need a {knife} to cut the bread. | Potřebuju nůž, abych nakrájel chleba.
+strawberry | jahoda | There is one big {strawberry} on the cake. | Na dortu je jedna velká jahoda.
+# words-a2-town | A2 | Around town | Ve městě
+library | knihovna | You can borrow books from the {library}. | V knihovně si můžeš půjčit knížky.
+bridge | most | Go over the {bridge} and turn left. | Jdi přes most a zahni doleva.
+museum | muzeum | The {museum} is free on Sundays. | Muzeum je v neděli zdarma.
+square | náměstí | There is a market in the main {square}. | Na hlavním náměstí je trh.
+pharmacy | lékárna | I need some tablets from the {pharmacy}. | Potřebuju prášky z lékárny.
+corner | roh | The bank is on the {corner}. | Banka je na rohu.
+building | budova | It’s the tallest {building} in the city. | Je to nejvyšší budova ve městě.
+post office | pošta | I sent the letter from the {post office}. | Dopis jsem poslal z pošty.
+restaurant | restaurace | Let’s have lunch in a {restaurant}. | Pojďme na oběd do restaurace.
+police station | policejní stanice | He found a phone and took it to the {police station}. | Našel telefon a odnesl ho na policii.
+# words-a2-travel | A2 | On the way | Na cestě
+ticket | jízdenka | I bought a {ticket} to Brno. | Koupil jsem si jízdenku do Brna.
+platform | nástupiště | The train leaves from {platform} two. | Vlak odjíždí z druhého nástupiště.
+journey | cesta | The {journey} takes three hours. | Cesta trvá tři hodiny.
+driver | řidič | Ask the {driver} where to get off. | Zeptej se řidiče, kde máš vystoupit.
+passport | cestovní pas | You need a {passport} to fly to the USA. | Na cestu letadlem do USA potřebuješ pas.
+late | pozdě | The bus was {late} again. | Autobus jel zase pozdě.
+motorbike | motorka | She goes to work by {motorbike}. | Jezdí do práce na motorce.
+suitcase | kufr | My {suitcase} is too heavy. | Můj kufr je moc těžký.
+airport | letiště | We have to be at the {airport} at six. | V šest musíme být na letišti.
+straight on | rovně | Go {straight on} to the end of the street. | Jdi rovně až na konec ulice.
+# words-a2-clothes | A2 | What to wear | Co na sebe
+trousers | kalhoty | These {trousers} are too long for me. | Tyhle kalhoty jsou mi dlouhé.
+skirt | sukně | She is wearing a red {skirt}. | Má na sobě červenou sukni.
+gloves | rukavice | It’s snowing, so take your {gloves}. | Sněží, tak si vezmi rukavice.
+coat | kabát | Put your {coat} on, we’re going out. | Obleč si kabát, jdeme ven.
+umbrella | deštník | It’s going to rain. Take an {umbrella}. | Bude pršet. Vezmi si deštník.
+glasses | brýle | I can’t read without my {glasses}. | Bez brýlí nepřečtu nic.
+jewellery | šperky | She never wears {jewellery}, only a watch. | Nikdy nenosí šperky, jen hodinky.
+pocket | kapsa | My keys are in my {pocket}. | Klíče mám v kapse.
+jumper | svetr | This {jumper} is very warm. | Tenhle svetr je moc teplý.
+size | velikost | What {size} are these shoes? | Jakou velikost mají tyhle boty?
+# words-a2-school | A2 | In the classroom | Ve třídě
+dictionary | slovník | Look the word up in a {dictionary}. | Najdi si to slovo ve slovníku.
+lesson | hodina (ve škole) | The first {lesson} starts at eight. | První hodina začíná v osm.
+mistake | chyba | There is one {mistake} in this sentence. | V téhle větě je jedna chyba.
+subject | předmět | What is your favourite {subject}? | Jaký je tvůj oblíbený předmět?
+homework | domácí úkol | We have a lot of {homework} today. | Dnes máme hodně úkolů.
+desk | psací stůl | Your pen is on your {desk}. | Pero máš na stole.
+language | jazyk, řeč | She speaks three {languages}. | Mluví třemi jazyky.
+history | dějepis | We learnt about the war in {history}. | V dějepise jsme se učili o válce.
+university | univerzita | My sister studies at {university}. | Sestra studuje na univerzitě.
+exam | zkouška | I have an important {exam} in June. | V červnu mám důležitou zkoušku.
+# words-a2-work | A2 | Jobs and work | Povolání a práce
+engineer | inženýr | She is an {engineer} and builds bridges. | Je inženýrka a staví mosty.
+office | kancelář | He works in an {office} in the centre. | Pracuje v kanceláři v centru.
+dentist | zubař | My tooth hurts, I have to see a {dentist}. | Bolí mě zub, musím k zubaři.
+boss | šéf | Her {boss} is very friendly. | Její šéf je moc milý.
+waiter | číšník | The {waiter} brought us the wrong soup. | Číšník nám přinesl špatnou polévku.
+farmer | zemědělec | The {farmer} has two hundred cows. | Ten zemědělec má dvě stě krav.
+factory | továrna | They make cars in this {factory}. | V téhle továrně se vyrábějí auta.
+meeting | schůze | We have a {meeting} every Monday morning. | Každé pondělí ráno máme schůzi.
+receptionist | recepční | The {receptionist} gave me the key. | Recepční mi dala klíč.
+journalist | novinář | The {journalist} asked her five questions. | Novinář jí položil pět otázek.
+# words-a2-freetime | A2 | Hobbies | Koníčky
+guitar | kytara | He plays the {guitar} in a band. | Hraje v kapele na kytaru.
+team | tým | There are eleven players in a football {team}. | Ve fotbalovém týmu je jedenáct hráčů.
+competition | soutěž | She won first prize in a {competition}. | V soutěži vyhrála první cenu.
+photo | fotka | Can you take a {photo} of us? | Můžeš nás vyfotit?
+cinema | kino | The film is on at the {cinema} tonight. | Ten film dávají dnes večer v kině.
+song | písnička | Everybody knows this {song}. | Tuhle písničku zná každý.
+magazine | časopis | I read about it in a {magazine}. | Četl jsem o tom v časopise.
+tent | stan | We slept in a {tent} by the lake. | Spali jsme ve stanu u jezera.
+skateboard | skateboard | He goes to school on his {skateboard}. | Jezdí do školy na skateboardu.
+chess | šachy | My grandpa plays {chess} every evening. | Dědeček hraje každý večer šachy.
+# words-a2-health | A2 | My body | Moje tělo
+stomach | žaludek, břicho | I ate too much and my {stomach} hurts. | Snědl jsem toho moc a bolí mě břicho.
+arm | paže, ruka od ramene | She broke her {arm} on the ice. | Zlomila si na ledě ruku.
+tooth | zub | The little girl has lost her first {tooth}. | Holčička přišla o první zub.
+temperature | teplota | He has a {temperature}, so he is in bed. | Má teplotu, tak leží v posteli.
+medicine | lék | Take this {medicine} after meals. | Tenhle lék berte po jídle.
+shoulder | rameno | He carried his son on his {shoulder}. | Nesl syna na rameni.
+headache | bolest hlavy | I have a {headache}. Can you turn the music down? | Bolí mě hlava. Můžeš ztlumit tu hudbu?
+foot | chodidlo, noha od kotníku dolů | My left {foot} is bigger than my right one. | Levé chodidlo mám větší než pravé.
+ambulance | sanitka | Somebody called an {ambulance}. | Někdo zavolal sanitku.
+healthy | zdravý | Fruit is {healthy}, but chips aren’t. | Ovoce je zdravé, ale hranolky ne.
+# words-a2-weather | A2 | The weather outside | Počasí venku
+cloudy | zataženo | It’s {cloudy}, but it isn’t raining. | Je zataženo, ale neprší.
+snow | sníh | There is a lot of {snow} in the mountains. | Na horách je hodně sněhu.
+foggy | mlhavý | It’s so {foggy} that I can’t see the house. | Je taková mlha, že nevidím dům.
+storm | bouřka | The dog hides when there is a {storm}. | Pes se schová, když je bouřka.
+thunder | hrom | We could hear {thunder} all night. | Celou noc jsme slyšeli hromy.
+warm | teplý | It’s a {warm} evening, so we can sit outside. | Je teplý večer, můžeme sedět venku.
+windy | větrný | It’s too {windy} to play badminton. | Na badminton moc fouká.
+ice | led | There is {ice} on the road. | Na silnici je led.
+autumn | podzim | The leaves are yellow in {autumn}. | Na podzim jsou listy žluté.
+dry | suchý | The ground is very {dry}. It hasn’t rained for weeks. | Země je hodně suchá. Už týdny nepršelo.
+# words-a2-nature | A2 | Animals and nature | Zvířata a příroda
+mountain | hora | Sněžka is the highest {mountain} in the country. | Sněžka je nejvyšší hora v zemi.
+river | řeka | There is a bridge over the {river}. | Přes řeku vede most.
+forest | les | We saw a deer in the {forest}. | V lese jsme viděli srnku.
+beach | pláž | The children are playing on the {beach}. | Děti si hrají na pláži.
+island | ostrov | You can only get to the {island} by boat. | Na ostrov se dostaneš jenom lodí.
+field | pole | There are sheep in the {field}. | Na poli jsou ovce.
+butterfly | motýl | A yellow {butterfly} sat on my hand. | Na ruku mi sedl žlutý motýl.
+grass | tráva | Please don’t walk on the {grass}. | Nechoďte prosím po trávě.
+elephant | slon | An {elephant} has a very long nose. | Slon má velmi dlouhý nos.
+monkey | opice | The {monkey} stole my banana. | Opice mi ukradla banán.
+# words-a2-people | A2 | Describing people | Jak lidé vypadají a jací jsou
+beautiful | krásný | She has a {beautiful} voice. | Má krásný hlas.
+tall | vysoký | He is {tall}, so he sits at the back. | Je vysoký, tak sedí vzadu.
+friendly | přátelský | The new teacher is {friendly}. Everybody likes her. | Nová učitelka je přátelská. Všichni ji mají rádi.
+shy | stydlivý | He is {shy} and doesn’t say much. | Je stydlivý a moc toho neřekne.
+curly | kudrnatý | She has long {curly} hair. | Má dlouhé kudrnaté vlasy.
+clever | chytrý | Our dog is so {clever} that it can open doors. | Náš pes je tak chytrý, že umí otevřít dveře.
+bored | znuděný | There was nothing to do and the children were {bored}. | Nebylo co dělat a děti se nudily.
+angry | naštvaný | Dad was {angry} because I came home late. | Táta byl naštvaný, protože jsem přišel pozdě.
+surprised | překvapený | I was {surprised} to see him there. | Překvapilo mě, že ho tam vidím.
+kind | laskavý | It was {kind} of you to help me. | Bylo od tebe laskavé, že jsi mi pomohl.
+# words-a2-tech | A2 | Phones and computers | Telefony a počítače
+message | zpráva | Send me a {message} when you get home. | Pošli mi zprávu, až budeš doma.
+screen | obrazovka, displej | The {screen} of my phone is broken. | Displej mého telefonu je rozbitý.
+password | heslo | Never tell anybody your {password}. | Nikdy nikomu neříkej svoje heslo.
+download | stáhnout | You can {download} the app for free. | Aplikaci si můžeš stáhnout zdarma.
+address | adresa | Write your email {address} here. | Sem napište svou e-mailovou adresu.
+print | vytisknout | Can you {print} the tickets? | Můžeš vytisknout lístky?
+keyboard | klávesnice | I spilt tea on my {keyboard}. | Polil jsem si klávesnici čajem.
+turn off | vypnout | Please {turn off} your phones during the film. | Během filmu si prosím vypněte telefony.
+website | webová stránka | The prices are on our {website}. | Ceny najdete na našich stránkách.
+camera | fotoaparát | This old {camera} still takes good photos. | Tenhle starý foťák pořád dobře fotí.
+# words-a2-holiday | A2 | On holiday | Na dovolené
+souvenir | suvenýr | I bought a small {souvenir} for my sister. | Koupil jsem sestře malý suvenýr.
+hotel | hotel | Our {hotel} was next to the beach. | Náš hotel byl hned u pláže.
+swimming pool | bazén | The children spent all day in the {swimming pool}. | Děti strávily celý den v bazénu.
+map | mapa | We got lost because we didn’t have a {map}. | Ztratili jsme se, protože jsme neměli mapu.
+tourist | turista | A {tourist} asked me the way to the castle. | Nějaký turista se mě zeptal na cestu k hradu.
+castle | hrad | The {castle} is eight hundred years old. | Ten hrad je starý osm set let.
+luggage | zavazadla | Our {luggage} didn’t arrive with us. | Naše zavazadla nedorazila s námi.
+guide | průvodce | Our {guide} spoke very good Czech. | Náš průvodce mluvil moc dobře česky.
+postcard | pohlednice | Grandma still has every {postcard} I sent her. | Babička má pořád každou pohlednici, co jsem jí poslal.
+boat | loď, člun | We went round the island by {boat}. | Objeli jsme ostrov lodí.

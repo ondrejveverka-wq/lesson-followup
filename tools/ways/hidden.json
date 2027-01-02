@@ -6835,6 +6835,930 @@
    ]
   ]
  },
+ "hid-les-a2k-1-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Part 1: an easy one",
+   "description": "Read the short text. Choose the sentence that means the same.",
+   "instructions": "Read the short text. Choose the sentence that means the same.",
+   "items": [
+    {
+     "q": "Sign on a door: “Please be quiet. The baby is sleeping.”",
+     "options": [
+      "Don’t make any noise.",
+      "You can sleep here.",
+      "There is nobody at home."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Sign on a door: “Please be quiet. The baby is sleeping.”": "Cedule na dveřích: „Ticho prosím. Miminko spí.“"
+  },
+  "why": [
+   [
+    0,
+    "Be quiet = don’t make any noise.",
+    "Be quiet = nedělejte hluk."
+   ]
+  ]
+ },
+ "hid-les-a2k-1-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Part 1: like in the exam",
+   "description": "Read the short text. Choose the sentence that means the same.",
+   "instructions": "Read the short text. Choose the sentence that means the same.",
+   "items": [
+    {
+     "q": "Message: “Hi Alex, the shop didn’t have any oranges, so I bought apples. They’re in the blue bag. Kim”",
+     "options": [
+      "Kim couldn’t buy what Alex wanted.",
+      "Kim forgot to go to the shop.",
+      "Alex has to buy some apples."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Message: “Hi Alex, the shop didn’t have any oranges, so I bought apples. They’re in the blue bag. Kim”": "Vzkaz: „Ahoj Alexi, v obchodě neměli pomeranče, tak jsem koupila jablka. Jsou v modré tašce. Kim“"
+  },
+  "why": [
+   [
+    0,
+    "There were no oranges, so Kim took something different.",
+    "Pomeranče nebyly, tak Kim vzala něco jiného."
+   ]
+  ]
+ },
+ "hid-les-a2k-2-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Part 2: an easy one",
+   "description": "Choose the right person.",
+   "instructions": "Choose the right person.",
+   "items": [
+    {
+     "q": "Adam: “I go to school by bike.” Bára: “My dad takes me in his car.” Cyril: “I live next to the school, so I walk.” Who doesn’t need a bike or a car?",
+     "options": [
+      "Cyril",
+      "Adam",
+      "Bára"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Adam: “I go to school by bike.” Bára: “My dad takes me in his car.” Cyril: “I live next to the school, so I walk.” Who doesn’t need a bike or a car?": "Adam jezdí na kole, Báru vozí táta a Cyril bydlí hned vedle školy. Kdo nepotřebuje kolo ani auto?",
+   "Adam": "Adam"
+  },
+  "why": [
+   [
+    0,
+    "Cyril walks.",
+    "Cyril chodí pěšky."
+   ]
+  ]
+ },
+ "hid-les-a2k-2-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Part 2: like in the exam",
+   "description": "Choose the right person.",
+   "instructions": "Choose the right person.",
+   "items": [
+    {
+     "q": "Dora: “I love swimming, but only in the sea.” Erik: “I learned to swim last year, when I was forty.” Fanny: “I teach small children to swim.” Who started swimming late?",
+     "options": [
+      "Erik",
+      "Dora",
+      "Fanny"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Dora: “I love swimming, but only in the sea.” Erik: “I learned to swim last year, when I was forty.” Fanny: “I teach small children to swim.” Who started swimming late?": "Dora ráda plave, ale jen v moři. Erik se to naučil loni ve čtyřiceti. Fanny učí plavat malé děti. Kdo začal plavat pozdě?"
+  },
+  "why": [
+   [
+    0,
+    "“Last year, when I was forty” is late. All three swim.",
+    "Ve čtyřiceti je to pozdě. Plavou všichni tři."
+   ]
+  ]
+ },
+ "hid-les-a2k-3-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Part 3: an easy one",
+   "description": "Read the text and choose the answer.",
+   "instructions": "Read the text and choose the answer.",
+   "items": [
+    {
+     "q": "“I wanted to buy a dog, but my flat is too small. So now I have two birds.” Why didn’t the writer buy a dog?",
+     "options": [
+      "There wasn’t enough space.",
+      "The writer doesn’t like dogs.",
+      "Dogs cost too much."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "“I wanted to buy a dog, but my flat is too small. So now I have two birds.” Why didn’t the writer buy a dog?": "„Chtěl jsem si koupit psa, ale mám moc malý byt. Tak mám teď dva ptáky.“ Proč si autor psa nekoupil?"
+  },
+  "why": [
+   [
+    0,
+    "The flat is too small = there isn’t enough space.",
+    "Byt je malý = není tam dost místa."
+   ]
+  ]
+ },
+ "hid-les-a2k-3-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Part 3: like in the exam",
+   "description": "Read the text and choose the answer.",
+   "instructions": "Read the text and choose the answer.",
+   "items": [
+    {
+     "q": "“My first day at work was terrible. I got on the wrong bus, and I was forty minutes late. My boss only laughed. ‘On my first day,’ she said, ‘I went to the wrong town!’” What did the boss do?",
+     "options": [
+      "She told a story about herself.",
+      "She was angry with the writer.",
+      "She got on the wrong bus too."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "“My first day at work was terrible. I got on the wrong bus, and I was forty minutes late. My boss only laughed. ‘On my first day,’ she said, ‘I went to the wrong town!’” What did the boss do?": "„První den v práci byl hrozný. Nastoupil jsem do špatného autobusu a přišel o čtyřicet minut pozdě. Šéfová se jen zasmála: Já první den jela do špatného města!“ Co šéfová udělala?"
+  },
+  "why": [
+   [
+    0,
+    "“On my first day” is her story. It was the wrong town, not the wrong bus.",
+    "„On my first day“ je její vlastní příběh. Spletla si město, ne autobus."
+   ]
+  ]
+ },
+ "hid-les-a2k-4-easy": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Part 4: an easy one",
+   "description": "Choose the word that fits the gap.",
+   "instructions": "Choose the word that fits the gap.",
+   "items": [
+    {
+     "q": "Can you ___ a photo of us, please?",
+     "options": [
+      "take",
+      "do",
+      "give"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Can you ___ a photo of us, please?": "Můžeš nás prosím vyfotit?"
+  },
+  "why": [
+   [
+    0,
+    "The words go together: take a photo.",
+    "Patří to k sobě: take a photo."
+   ]
+  ]
+ },
+ "hid-les-a2k-4-exam": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Part 4: like in the exam",
+   "description": "Choose the word that fits the gap.",
+   "instructions": "Choose the word that fits the gap.",
+   "items": [
+    {
+     "q": "The museum is ___ of old cars and buses.",
+     "options": [
+      "full",
+      "many",
+      "busy"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "The museum is ___ of old cars and buses.": "Muzeum je plné starých aut a autobusů."
+  },
+  "why": [
+   [
+    0,
+    "“Full” is the one that goes with “of”.",
+    "K „of“ patří „full“: full of = plný něčeho."
+   ]
+  ]
+ },
+ "hid-les-a2k-5-easy": {
+  "ex": {
+   "type": "gap",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Part 5: an easy one",
+   "description": "Write one word in the gap.",
+   "instructions": "Write one word in the gap.",
+   "items": [
+    {
+     "text": "Where ___ you live? — In Brno.",
+     "answer": [
+      "do"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "Where ___ you live? — In Brno.": "Kde bydlíš? V Brně."
+  },
+  "why": [
+   [
+    0,
+    "A question with “you” in the present simple needs “do”.",
+    "Otázka s „you“ v přítomném čase prostém potřebuje „do“."
+   ]
+  ]
+ },
+ "hid-les-a2k-5-exam": {
+  "ex": {
+   "type": "gap",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Part 5: like in the exam",
+   "description": "Write one word in the gap.",
+   "instructions": "Write one word in the gap.",
+   "items": [
+    {
+     "text": "I’m going to be late, ___ please start without me.",
+     "answer": [
+      "so"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "I’m going to be late, ___ please start without me.": "Přijdu pozdě, tak prosím začněte beze mě."
+  },
+  "why": [
+   [
+    0,
+    "First the reason, then the result: so.",
+    "Nejdřív důvod, potom výsledek: so."
+   ]
+  ]
+ },
+ "hid-a2k-check-1": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "First check, Part 1: two messages",
+   "description": "Read the short text. Choose the sentence that means the same.",
+   "instructions": "Read the short text. Choose the sentence that means the same.",
+   "items": [
+    {
+     "q": "Sign at a bakery: “Yesterday’s bread: half price.”",
+     "options": [
+      "Old bread is cheaper.",
+      "There was no bread yesterday.",
+      "All the bread is cheap today."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Message: “Hi Petra, I’m at the station, but I can’t see you. I’m next to the clock. Where are you? Jan”",
+     "options": [
+      "Jan is waiting for Petra.",
+      "Jan’s train is late.",
+      "Jan doesn’t know where the station is."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Sign at a bakery: “Yesterday’s bread: half price.”": "Cedule v pekárně: „Včerejší chleba za polovinu.“",
+   "Message: “Hi Petra, I’m at the station, but I can’t see you. I’m next to the clock. Where are you? Jan”": "Vzkaz: „Ahoj Petro, jsem na nádraží, ale nevidím tě. Stojím u hodin. Kde jsi? Jan“"
+  },
+  "why": [
+   [
+    0,
+    "Yesterday’s bread is the bread from the day before.",
+    "Yesterday’s bread = chleba ze včerejška. Dnešní stojí stejně."
+   ],
+   [
+    1,
+    "He is there and looks for her.",
+    "Je na místě a hledá ji."
+   ]
+  ]
+ },
+ "hid-a2k-check-2": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "First check, Part 2: who is it?",
+   "description": "Choose the right person.",
+   "instructions": "Choose the right person.",
+   "items": [
+    {
+     "q": "Iva: “I cook every day, because my parents come home late.” Jonáš: “I can only make tea.” Karla: “I cook at weekends with my grandma.” Who makes dinner for the family during the week?",
+     "options": [
+      "Iva",
+      "Jonáš",
+      "Karla"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Lukáš: “I read on the bus.” Mia: “I have three hundred books at home.” Nikol: “I get my books from the library.” Who doesn’t pay for books?",
+     "options": [
+      "Nikol",
+      "Mia",
+      "Lukáš"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Iva: “I cook every day, because my parents come home late.” Jonáš: “I can only make tea.” Karla: “I cook at weekends with my grandma.” Who makes dinner for the family during the week?": "Iva vaří každý den, protože rodiče chodí pozdě. Jonáš umí jen čaj. Karla vaří o víkendu s babičkou. Kdo dělá rodině večeři přes týden?",
+   "Lukáš: “I read on the bus.” Mia: “I have three hundred books at home.” Nikol: “I get my books from the library.” Who doesn’t pay for books?": "Lukáš čte v autobuse, Mia má doma tři sta knížek a Nikol si je půjčuje v knihovně. Kdo za knížky neplatí?"
+  },
+  "why": [
+   [
+    0,
+    "Iva cooks every day. Karla cooks only at weekends.",
+    "Iva vaří každý den, Karla jen o víkendu."
+   ],
+   [
+    1,
+    "You borrow books from a library, you don’t buy them.",
+    "Z knihovny si knížky půjčuješ, nekupuješ."
+   ]
+  ]
+ },
+ "hid-a2k-check-3": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "First check, Part 3: two stories",
+   "description": "Read the text and choose the answer.",
+   "instructions": "Read the text and choose the answer.",
+   "items": [
+    {
+     "q": "“The film was two and a half hours long, and my seat was very hard. But when the lights came on, I wanted to see it again.” What did the writer think of the film?",
+     "options": [
+      "It was very good.",
+      "It was too long.",
+      "It was difficult to understand."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "“My brother gave me his old bike. I painted it green and put a basket on it for my cat. Now everybody in our street knows us.” Why do people know the writer?",
+     "options": [
+      "because of the cat on the bike",
+      "because the bike is very fast",
+      "because the brother is famous"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "“The film was two and a half hours long, and my seat was very hard. But when the lights came on, I wanted to see it again.” What did the writer think of the film?": "„Film trval dvě a půl hodiny a sedadlo bylo strašně tvrdé. Ale když se rozsvítilo, chtěl jsem ho vidět znovu.“ Co si autor o filmu myslel?",
+   "“My brother gave me his old bike. I painted it green and put a basket on it for my cat. Now everybody in our street knows us.” Why do people know the writer?": "„Brácha mi dal staré kolo. Natřel jsem ho na zeleno a dal na něj košík pro kočku. Teď nás zná celá ulice.“ Proč lidé autora znají?"
+  },
+  "why": [
+   [
+    0,
+    "“I wanted to see it again.” Only the seat was bad.",
+    "Chtěl ho vidět znovu. Špatné bylo jen sedadlo."
+   ],
+   [
+    1,
+    "“Us” is the writer and the cat in the basket.",
+    "„Us“ je autor a kočka v košíku."
+   ]
+  ]
+ },
+ "hid-a2k-check-4": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "First check, Part 4: choose the word",
+   "description": "Choose the word that fits the gap.",
+   "instructions": "Choose the word that fits the gap.",
+   "items": [
+    {
+     "q": "We ___ a lot of fun at the party.",
+     "options": [
+      "had",
+      "made",
+      "did"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Turn left at the traffic ___.",
+     "options": [
+      "lights",
+      "lamps",
+      "colours"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "We ___ a lot of fun at the party.": "Na oslavě jsme si užili spoustu legrace.",
+   "Turn left at the traffic ___.": "Na semaforu zahni doleva."
+  },
+  "why": [
+   [
+    0,
+    "The words go together: have fun.",
+    "Patří to k sobě: have fun."
+   ],
+   [
+    1,
+    "The words go together: traffic lights.",
+    "Patří to k sobě: traffic lights = semafor."
+   ]
+  ]
+ },
+ "hid-a2k-check-5": {
+  "ex": {
+   "type": "gap",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "First check, Part 5: write one word",
+   "description": "Write one word in each gap.",
+   "instructions": "Write one word in each gap.",
+   "items": [
+    {
+     "text": "My birthday is ___ 5 May.",
+     "answer": [
+      "on"
+     ]
+    },
+    {
+     "text": "She ___ like coffee, but she drinks a lot of tea.",
+     "answer": [
+      "doesn't",
+      "doesn’t"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "My birthday is ___ 5 May.": "Narozeniny mám 5. května.",
+   "She ___ like coffee, but she drinks a lot of tea.": "Kávu nemá ráda, ale pije hodně čaje."
+  },
+  "why": [
+   [
+    0,
+    "On goes with a date or a day.",
+    "K datu a ke dni patří on."
+   ],
+   [
+    1,
+    "She + doesn’t.",
+    "She + doesn’t."
+   ]
+  ]
+ },
+ "hid-a2k-test-1": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Our test, Part 1: six short texts",
+   "description": "Read the short text. Choose the right answer.",
+   "instructions": "Read the short text. Choose the right answer.",
+   "items": [
+    {
+     "q": "Sign on a bus: “Please show your ticket to the driver when you get on.” What should you do?",
+     "options": [
+      "let the driver see your ticket",
+      "buy a ticket from the driver",
+      "give your ticket back when you get off"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Message: “Emma, I can’t find my keys and I’m in front of our door. When are you coming home? Ben” What is Ben’s problem?",
+     "options": [
+      "He can’t get into the house.",
+      "He can’t find Emma’s keys.",
+      "He is late for work."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Notice at school: “The music room is closed this week. Guitar lessons are in room 9.” What is different this week?",
+     "options": [
+      "the place of the lessons",
+      "the day of the lessons",
+      "the teacher of the lessons"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Email: “Dear guests, the pool opens tomorrow. Today you can use the pool at the Park Hotel next door for free.” What can guests do today?",
+     "options": [
+      "swim in another hotel",
+      "swim in the hotel pool",
+      "pay to swim at the Park Hotel"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Label on a jumper: “Wash in cold water. Do not put in the dryer.” What does it say?",
+     "options": [
+      "Hot water is bad for this jumper.",
+      "You can’t wash this jumper.",
+      "You should wash this jumper every day."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Message: “Dan, thanks for the book! I started it last night and I only stopped at the last page. Have you got any more? Iris” What does Iris want?",
+     "options": [
+      "another book",
+      "to give the book back",
+      "more time to read the book"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Sign on a bus: “Please show your ticket to the driver when you get on.” What should you do?": "Cedule v autobuse: „Při nástupu ukažte prosím řidiči jízdenku.“ Co máš udělat?",
+   "Message: “Emma, I can’t find my keys and I’m in front of our door. When are you coming home? Ben” What is Ben’s problem?": "Vzkaz: „Emmo, nemůžu najít klíče a stojím před dveřmi. Kdy přijdeš domů? Ben“ Jaký má Ben problém?",
+   "Notice at school: “The music room is closed this week. Guitar lessons are in room 9.” What is different this week?": "Oznámení ve škole: „Hudebna je tento týden zavřená. Kytara je v učebně 9.“ Co je tento týden jinak?",
+   "Email: “Dear guests, the pool opens tomorrow. Today you can use the pool at the Park Hotel next door for free.” What can guests do today?": "E-mail: „Vážení hosté, bazén otevíráme zítra. Dnes můžete zdarma využít bazén ve vedlejším hotelu Park.“ Co můžou hosté dělat dnes?",
+   "Label on a jumper: “Wash in cold water. Do not put in the dryer.” What does it say?": "Štítek na svetru: „Perte ve studené vodě. Nedávejte do sušičky.“ Co říká?",
+   "Message: “Dan, thanks for the book! I started it last night and I only stopped at the last page. Have you got any more? Iris” What does Iris want?": "Vzkaz: „Dane, díky za knížku! Začala jsem ji včera večer a skončila až na poslední stránce. Nemáš další? Iris“ Co Iris chce?"
+  },
+  "why": [
+   [
+    0,
+    "Show = let somebody see it.",
+    "Show = ukázat. Kupovat ji u něj nemusíš."
+   ],
+   [
+    1,
+    "No keys, and he is in front of the door: he has to wait outside.",
+    "Nemá klíče a stojí před dveřmi, takže se nedostane dovnitř."
+   ],
+   [
+    2,
+    "Another room = another place.",
+    "Jiná učebna = jiné místo."
+   ],
+   [
+    3,
+    "Their pool opens tomorrow. The one next door is free of charge.",
+    "Vlastní bazén otevře až zítra, ten vedlejší je zdarma."
+   ],
+   [
+    4,
+    "Only cold water, so hot water is bad for it.",
+    "Jen studená voda, horká mu tedy škodí."
+   ],
+   [
+    5,
+    "She has finished it. “Any more” = more books.",
+    "Dočetla ji celou. „Any more“ = ještě nějakou další."
+   ]
+  ]
+ },
+ "hid-a2k-test-4": {
+  "ex": {
+   "type": "quiz",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Our test, Part 4: the penguin",
+   "description": "The sentences go in text order. Choose the word that fits each gap.",
+   "instructions": "The sentences go in text order. Choose the word that fits each gap.",
+   "shuffle": false,
+   "items": [
+    {
+     "q": "Penguins are birds, but they can’t ___.",
+     "options": [
+      "fly",
+      "run",
+      "sing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In the water, they are ___ than any person.",
+     "options": [
+      "faster",
+      "fast",
+      "fastest"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Most of them live in cold places, but a few ___ live in warm countries near the sea.",
+     "options": [
+      "kinds",
+      "pieces",
+      "parts"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In the coldest place on Earth, thousands of them stand close together to ___ warm.",
+     "options": [
+      "keep",
+      "hold",
+      "put"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The father looks ___ the egg for two months and doesn’t eat anything.",
+     "options": [
+      "after",
+      "for",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When the mother comes back, she can find him by his ___.",
+     "options": [
+      "voice",
+      "letter",
+      "word"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Penguins are birds, but they can’t ___.": "Tučňáci jsou ptáci, ale neumějí létat.",
+   "In the water, they are ___ than any person.": "Ve vodě jsou rychlejší než kterýkoli člověk.",
+   "Most of them live in cold places, but a few ___ live in warm countries near the sea.": "Většina žije na chladných místech, ale pár druhů žije v teplých zemích u moře.",
+   "In the coldest place on Earth, thousands of them stand close together to ___ warm.": "Na nejchladnějším místě na Zemi jich tisíce stojí těsně u sebe, aby jim nebyla zima.",
+   "The father looks ___ the egg for two months and doesn’t eat anything.": "Otec se dva měsíce stará o vejce a nic nejí.",
+   "When the mother comes back, she can find him by his ___.": "Když se matka vrátí, pozná ho podle hlasu."
+  },
+  "why": [
+   [
+    0,
+    "It is strange for a bird: no flying.",
+    "Na ptákovi je zvláštní, že nelétá: fly."
+   ],
+   [
+    1,
+    "Before than comes the form with -er.",
+    "Před than patří tvar s -er."
+   ],
+   [
+    2,
+    "A kind of bird = a type of bird.",
+    "Kind = druh: a kind of bird."
+   ],
+   [
+    3,
+    "The words go together: keep warm.",
+    "Patří to k sobě: keep warm."
+   ],
+   [
+    4,
+    "Look after = take care of. Look for = try to find.",
+    "Look after = starat se. Look for = hledat."
+   ],
+   [
+    5,
+    "You speak and call with your voice.",
+    "Hlas = voice. Mluvíš jím a voláš."
+   ]
+  ]
+ },
+ "hid-a2k-test-5": {
+  "ex": {
+   "type": "gap",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "a2 key: exam practice"
+   ],
+   "title": "Our test, Part 5: an email to a friend",
+   "description": "Write one word in each gap. The sentences go in text order.",
+   "instructions": "Write one word in each gap. The sentences go in text order.",
+   "shuffle": false,
+   "items": [
+    {
+     "text": "Hi Tina, how ___ you?",
+     "answer": [
+      "are"
+     ]
+    },
+    {
+     "text": "I’m writing ___ tell you about my new school.",
+     "answer": [
+      "to"
+     ]
+    },
+    {
+     "text": "It’s bigger ___ my old school, and the teachers are nice.",
+     "answer": [
+      "than"
+     ]
+    },
+    {
+     "text": "I ___ know anybody on the first day, but now I have two good friends.",
+     "answer": [
+      "didn't",
+      "didn’t"
+     ]
+    },
+    {
+     "text": "They both live in ___ same street as me.",
+     "answer": [
+      "the"
+     ]
+    },
+    {
+     "text": "Would you ___ to visit me in the spring?",
+     "answer": [
+      "like",
+      "love"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "Hi Tina, how ___ you?": "Ahoj Tino, jak se máš?",
+   "I’m writing ___ tell you about my new school.": "Píšu ti, abych ti řekla o své nové škole.",
+   "It’s bigger ___ my old school, and the teachers are nice.": "Je větší než moje stará škola a učitelé jsou milí.",
+   "I ___ know anybody on the first day, but now I have two good friends.": "První den jsem nikoho neznala, ale teď mám dvě dobré kamarádky.",
+   "They both live in ___ same street as me.": "Obě bydlí ve stejné ulici jako já.",
+   "Would you ___ to visit me in the spring?": "Nechtěla bys mě na jaře navštívit?"
+  },
+  "why": [
+   [
+    0,
+    "How are you?",
+    "How are you?"
+   ],
+   [
+    1,
+    "To says why you are writing.",
+    "To říká, proč píšeš: abych."
+   ],
+   [
+    2,
+    "After bigger comes than.",
+    "Po bigger následuje than."
+   ],
+   [
+    3,
+    "The first day is in the past: didn’t.",
+    "První den je minulost: didn’t."
+   ],
+   [
+    4,
+    "The words go together: the same.",
+    "Patří to k sobě: the same."
+   ],
+   [
+    5,
+    "Would you like to …? is an invitation.",
+    "Would you like to…? je pozvání."
+   ]
+  ]
+ },
  "hid-mat-test-1": {
   "ex": {
    "type": "listen",
@@ -13634,6 +14558,2052 @@
     5,
     "“They send fewer letters, but more parcels.”",
     "Dopisů je míň, ale balíků víc."
+   ]
+  ]
+ },
+ "hid-les-a2k-6-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Listening Part 1: an easy one",
+   "description": "Choose the right picture.",
+   "audio": "audio/hid-les-mat-1-easy.mp3",
+   "before": "Say the names of the pictures first.",
+   "speakers": [
+    "Man",
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Man",
+     "Would you like tea or coffee?"
+    ],
+    [
+     "Woman",
+     "Neither, thanks. It’s too hot. Could I just have a glass of milk?"
+    ]
+   ],
+   "items": [
+    {
+     "q": "What is the woman going to have?",
+     "options": [
+      "pic:1f95b milk",
+      "pic:1f375 tea",
+      "pic:2615 coffee"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What is the woman going to have?": "Co si žena dá?"
+  },
+  "why": [
+   [
+    0,
+    "“Could I just have a glass of milk?”",
+    "Chce jen sklenici mléka."
+   ]
+  ]
+ },
+ "hid-les-a2k-6-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Listening Part 1: like in the exam",
+   "description": "Choose the right picture.",
+   "audio": "audio/hid-les-mat-1-exam.mp3",
+   "before": "Say the names of the pictures first. You will hear about all three.",
+   "speakers": [
+    "Woman",
+    "Man"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "What did you do on Sunday? Did you go skiing?"
+    ],
+    [
+     "Man",
+     "We wanted to, but there wasn’t enough snow. So we took the bikes out, and after ten minutes mine broke."
+    ],
+    [
+     "Woman",
+     "Oh no. So you went home?"
+    ],
+    [
+     "Man",
+     "No, we left them at my brother’s and went to the swimming pool with his kids. I can still feel it in my arms."
+    ]
+   ],
+   "items": [
+    {
+     "q": "What did the man do on his holiday with the children?",
+     "options": [
+      "pic:1f3ca swimming",
+      "pic:26f7 skiing",
+      "pic:1f6b4 cycling"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What did the man do on his holiday with the children?": "Co dělal muž s dětmi o dovolené?"
+  },
+  "why": [
+   [
+    0,
+    "No snow, a broken bike, and then they “went to the swimming pool with his kids”.",
+    "Sníh nebyl, kolo se rozbilo, a tak šli plavat."
+   ]
+  ]
+ },
+ "hid-les-a2k-7-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Listening Part 2: an easy one",
+   "description": "Complete the notes. Write one word, a number, a date or a time.",
+   "audio": "audio/listen-restaurant-a1.mp3",
+   "before": "What is missing: a number, a day or a place?",
+   "speakers": [
+    "Sara"
+   ],
+   "lines": [
+    [
+     "Sara",
+     "Today I have lunch with my friend Tom. We go to a small restaurant near the park. It is twelve o’clock and the restaurant is full."
+    ],
+    [
+     "Sara",
+     "The waiter says, “Good afternoon. A table for two?” I say, “Yes, please.” He gives us the menu. There is soup, chicken, fish and pasta."
+    ],
+    [
+     "Sara",
+     "Tom says, “I would like the chicken with rice.” I do not eat meat, so I take the pasta with cheese. The waiter asks, “What would you like to drink?” Tom orders a cola, and I order water."
+    ],
+    [
+     "Sara",
+     "The food is very good. The pasta is hot and the cheese is lovely. After lunch, we have a coffee and one big piece of chocolate cake. We share it."
+    ],
+    [
+     "Sara",
+     "Then I ask, “Can we have the bill, please?” The bill is thirty-two euros. We pay and we say, “Thank you!” It is a very nice lunch."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Number of people at the table: ___",
+     "type": "text",
+     "answer": [
+      "2",
+      "two"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Number of people at the table: ___": "Počet lidí u stolu"
+  },
+  "why": [
+   [
+    0,
+    "“A table for two?”",
+    "Stůl pro dva."
+   ]
+  ]
+ },
+ "hid-les-a2k-7-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Listening Part 2: like in the exam",
+   "description": "Complete the notes. Write one word, a number, a date or a time.",
+   "audio": "audio/listen-shopping-a2.mp3",
+   "before": "What is missing: a number, a day or a place? You will hear two prices.",
+   "speakers": [
+    "Ben"
+   ],
+   "lines": [
+    [
+     "Ben",
+     "Last Saturday, I went shopping for my brother’s birthday. I wanted to buy him a jacket. I found a nice blue one in a big shop in the centre. It was on sale: sixty euros, not eighty."
+    ],
+    [
+     "Ben",
+     "My brother is taller than me, so I asked the shop assistant for a large. She said, “Do you want to try it on?” I said, “No, it is a present.” That was a mistake."
+    ],
+    [
+     "Ben",
+     "On Sunday, my brother opened the present. He put on the jacket, and the sleeves were too short. He looked like a boy in his older brother’s clothes. We laughed a lot, but I felt bad."
+    ],
+    [
+     "Ben",
+     "On Monday, I went back to the shop with the receipt. The assistant was very helpful. She said, “I am sorry. We do not have the extra large in blue, but we have it in green.” I asked, “Can I get my money back?” She said, “Of course. Or you can take a different jacket.”"
+    ],
+    [
+     "Ben",
+     "In the end, I took the green one. My brother says it is his favourite colour now. But next time, I am going to ask him for his size before I go shopping."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Price of the blue jacket: €___",
+     "type": "text",
+     "answer": [
+      "60",
+      "sixty",
+      "€60"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Price of the blue jacket: €___": "Cena modré bundy"
+  },
+  "why": [
+   [
+    0,
+    "“Sixty euros, not eighty.” Eighty was the price before.",
+    "Šedesát. Osmdesát stála předtím."
+   ]
+  ]
+ },
+ "hid-les-a2k-8-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Listening Part 3: an easy one",
+   "description": "Choose A, B or C.",
+   "audio": "audio/listen-train-a1.m4a",
+   "before": "Read the question first.",
+   "speakers": [
+    "Tom",
+    "Anna"
+   ],
+   "lines": [
+    [
+     "Tom",
+     "Anna, look at this news. A train company in Japan says sorry."
+    ],
+    [
+     "Anna",
+     "Sorry? Why? Is the train late?"
+    ],
+    [
+     "Tom",
+     "No. The train is early."
+    ],
+    [
+     "Anna",
+     "Early? How early?"
+    ],
+    [
+     "Tom",
+     "Twenty seconds."
+    ],
+    [
+     "Anna",
+     "Twenty seconds? Only twenty seconds?"
+    ],
+    [
+     "Tom",
+     "Yes. The train is near Tokyo. It leaves the station at nine forty-four and twenty seconds. The time on the timetable is nine forty-four and forty seconds."
+    ],
+    [
+     "Anna",
+     "And people are angry?"
+    ],
+    [
+     "Tom",
+     "No, nobody is angry. Nobody is late for work. But the company writes a message on its website. It says: \"We are very sorry. We are very, very sorry.\""
+    ],
+    [
+     "Anna",
+     "That is funny. My bus is never early. It is always late. Ten minutes, twenty minutes…"
+    ],
+    [
+     "Tom",
+     "My train is late every Monday."
+    ],
+    [
+     "Anna",
+     "Does your train company say sorry?"
+    ],
+    [
+     "Tom",
+     "Never!"
+    ],
+    [
+     "Anna",
+     "In Japan, trains are very fast and very clean. And they are on time. The average delay is under one minute."
+    ],
+    [
+     "Tom",
+     "Under one minute? Wow. I want to go to Japan."
+    ],
+    [
+     "Anna",
+     "Me too. But first, I need my bus. And it is late again."
+    ]
+   ],
+   "items": [
+    {
+     "q": "How early did the train leave?",
+     "options": [
+      "twenty seconds",
+      "twenty minutes",
+      "ten minutes"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "How early did the train leave?": "O kolik dřív vlak odjel?"
+  },
+  "why": [
+   [
+    0,
+    "“Twenty seconds.” Ten and twenty minutes is how late her bus is.",
+    "O dvacet sekund. Deset a dvacet minut mívá zpoždění její autobus."
+   ]
+  ]
+ },
+ "hid-les-a2k-8-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Listening Part 3: like in the exam",
+   "description": "Choose A, B or C.",
+   "audio": "audio/listen-hachiko-a2.m4a",
+   "before": "Read the question first. The answer comes at the end.",
+   "speakers": [
+    "Tom",
+    "Anna"
+   ],
+   "lines": [
+    [
+     "Tom",
+     "Anna, you're back from Japan! How was Tokyo?"
+    ],
+    [
+     "Anna",
+     "It was amazing. But do you know what I remember best? A dog."
+    ],
+    [
+     "Tom",
+     "A dog? In Tokyo? Not the food or the temples?"
+    ],
+    [
+     "Anna",
+     "The food was great too. But listen. Outside Shibuya station there's a small statue of a dog. His name was Hachiko."
+    ],
+    [
+     "Tom",
+     "Why is there a statue of a dog at a station?"
+    ],
+    [
+     "Anna",
+     "It's a sad story, but a beautiful one. In the 1920s, Hachiko lived with a university professor. Every morning the professor took the train to work, and every afternoon Hachiko waited for him at the station."
+    ],
+    [
+     "Tom",
+     "Every day?"
+    ],
+    [
+     "Anna",
+     "Every day. Then one day in 1925, the professor didn't come back. He died at work."
+    ],
+    [
+     "Tom",
+     "Oh no. What did the dog do?"
+    ],
+    [
+     "Anna",
+     "He went back to the station the next day. And the next day. He waited there every afternoon for almost ten years."
+    ],
+    [
+     "Tom",
+     "Ten years? That's incredible."
+    ],
+    [
+     "Anna",
+     "People at the station started to know him. They gave him food, and the newspapers wrote about him. He became famous all over Japan."
+    ],
+    [
+     "Tom",
+     "And the statue?"
+    ],
+    [
+     "Anna",
+     "They made it when Hachiko was still alive. Now it's a meeting point. When people in Tokyo want to meet a friend, they say, \"Let's meet at Hachiko.\""
+    ],
+    [
+     "Tom",
+     "That's lovely. Did you meet anyone there?"
+    ],
+    [
+     "Anna",
+     "Yes, my Japanese friend Yuki. She was late, of course. So I waited too, next to the dog."
+    ],
+    [
+     "Tom",
+     "Only a few minutes, I hope. Not ten years!"
+    ],
+    [
+     "Anna",
+     "Ha! Twenty-five minutes. Hachiko was more patient than me."
+    ]
+   ],
+   "items": [
+    {
+     "q": "How long did Anna wait for her friend?",
+     "options": [
+      "twenty-five minutes",
+      "ten years",
+      "ten minutes"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "How long did Anna wait for her friend?": "Jak dlouho čekala Anna na kamarádku?"
+  },
+  "why": [
+   [
+    0,
+    "Yuki was late, and Anna waited “twenty-five minutes”. Ten years is the dog.",
+    "Pětadvacet minut. Deset let čekal pes."
+   ]
+  ]
+ },
+ "hid-les-a2k-9-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Listening Part 4: an easy one",
+   "description": "Choose A, B or C.",
+   "audio": "audio/hid-les-mat-4-easy.mp3",
+   "before": "Read the question and the three answers first.",
+   "speakers": [
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "Hello, it’s Mrs Green from number six. Your dog’s in my garden again. He’s lovely, but he’s eating my flowers. Could you come and get him, please?"
+    ]
+   ],
+   "items": [
+    {
+     "q": "You hear a woman on the phone. Why is she calling?",
+     "options": [
+      "An animal is in her garden.",
+      "She has lost her dog.",
+      "She wants to buy flowers."
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "You hear a woman on the phone. Why is she calling?": "Uslyšíš ženu telefonovat. Proč volá?"
+  },
+  "why": [
+   [
+    0,
+    "“Your dog’s in my garden again.”",
+    "Sousedův pes je zase u ní na zahradě."
+   ]
+  ]
+ },
+ "hid-les-a2k-9-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Listening Part 4: like in the exam",
+   "description": "Choose A, B or C.",
+   "audio": "audio/hid-les-mat-4-exam.mp3",
+   "before": "Read the question and the three answers first.",
+   "speakers": [
+    "Man",
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Man",
+     "Shall we take the train on Saturday? It’s the fastest."
+    ],
+    [
+     "Woman",
+     "Have you seen the prices? We could ask your dad for the car."
+    ],
+    [
+     "Man",
+     "He needs it. And the bus takes five hours."
+    ],
+    [
+     "Woman",
+     "I know, but it’s a third of the price, and we can sleep on the way."
+    ],
+    [
+     "Man",
+     "Fine. But you’re buying the sandwiches."
+    ]
+   ],
+   "items": [
+    {
+     "q": "You hear two people talking about a journey. How will they travel?",
+     "options": [
+      "by bus",
+      "by car",
+      "by train"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "You hear two people talking about a journey. How will they travel?": "Uslyšíš dva lidi mluvit o cestě. Jak pojedou?"
+  },
+  "why": [
+   [
+    0,
+    "The bus is slow, but “it’s a third of the price, and we can sleep on the way”.",
+    "Autobus je pomalý, ale stojí třetinu a dá se v něm spát."
+   ]
+  ]
+ },
+ "hid-les-a2k-10-easy": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Listening Part 5: an easy one",
+   "description": "Choose the right answer.",
+   "audio": "audio/listen-mess-a2.mp3",
+   "before": "What is each brother going to do? Listen for Lukas.",
+   "speakers": [
+    "Dan",
+    "Lukas"
+   ],
+   "lines": [
+    [
+     "Dan",
+     "Lukas, wake up! Mum is coming home in an hour!"
+    ],
+    [
+     "Lukas",
+     "What? I thought she was coming tomorrow."
+    ],
+    [
+     "Dan",
+     "No, today! Look at this place. We have to do the washing-up, do the shopping and make the beds."
+    ],
+    [
+     "Lukas",
+     "OK, OK. Let’s make a plan. I’ll do the shopping."
+    ],
+    [
+     "Dan",
+     "No, you always do that! You do the washing-up. I’ll go to the shop."
+    ],
+    [
+     "Lukas",
+     "Fine. But who made this mess in the kitchen?"
+    ],
+    [
+     "Dan",
+     "You did! You made pancakes at midnight."
+    ],
+    [
+     "Lukas",
+     "Oh yes. They were good. Did you do the washing?"
+    ],
+    [
+     "Dan",
+     "I did it on Monday, but I made a mistake. Mum’s white shirt is pink now."
+    ],
+    [
+     "Lukas",
+     "Oh no. We should do something nice for her. Let’s make a cake!"
+    ],
+    [
+     "Dan",
+     "A cake? In one hour? Can you make a cake?"
+    ],
+    [
+     "Lukas",
+     "No. But I can make a phone call. Hello, is that the bakery?"
+    ]
+   ],
+   "items": [
+    {
+     "q": "What is Lukas going to do?",
+     "options": [
+      "the washing-up",
+      "the shopping",
+      "the beds"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What is Lukas going to do?": "Co bude dělat Lukas?"
+  },
+  "why": [
+   [
+    0,
+    "He offers to do the shopping, but Dan says “You do the washing-up”.",
+    "Nabídne se na nákup, ale Dan mu dá nádobí."
+   ]
+  ]
+ },
+ "hid-les-a2k-10-exam": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Lesson, Listening Part 5: like in the exam",
+   "description": "Choose the right answer.",
+   "audio": "audio/listen-market-list-a2.mp3",
+   "before": "Three things have a problem. Listen for the trousers.",
+   "speakers": [
+    "Dad",
+    "Ella"
+   ],
+   "lines": [
+    [
+     "Dad",
+     "Right, what’s on the list?"
+    ],
+    [
+     "Ella",
+     "Six tomatoes, two boxes of eggs and some strawberries."
+    ],
+    [
+     "Dad",
+     "How many people are coming?"
+    ],
+    [
+     "Ella",
+     "Twelve. Ten children and two women from my class."
+    ],
+    [
+     "Dad",
+     "Your teachers?"
+    ],
+    [
+     "Ella",
+     "Yes. Have we got enough glasses?"
+    ],
+    [
+     "Dad",
+     "There are some glasses, but the knives are all old."
+    ],
+    [
+     "Ella",
+     "We need new jeans too."
+    ],
+    [
+     "Dad",
+     "Jeans? For the party?"
+    ],
+    [
+     "Ella",
+     "Mine are torn. And Mum says your trousers are too short."
+    ],
+    [
+     "Dad",
+     "The news is not good today. How much is all this?"
+    ],
+    [
+     "Ella",
+     "Fifty euros."
+    ],
+    [
+     "Dad",
+     "Fifty euros is a lot for some strawberries and two pairs of jeans."
+    ],
+    [
+     "Ella",
+     "The jeans are another fifty."
+    ]
+   ],
+   "items": [
+    {
+     "q": "What is wrong with Dad’s trousers?",
+     "options": [
+      "They are too short.",
+      "They are old.",
+      "They are torn."
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "What is wrong with Dad’s trousers?": "Co je s tátovými kalhotami?"
+  },
+  "why": [
+   [
+    0,
+    "“Your trousers are too short.” The knives are old, and the jeans are torn.",
+    "Jsou mu krátké. Staré jsou nože a roztrhané jsou džíny."
+   ]
+  ]
+ },
+ "hid-a2k-check-6": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "First check, Listening Part 1: choose the picture",
+   "description": "Choose the right picture.",
+   "audio": "audio/hid-mat-check-1.mp3",
+   "before": "You will hear two short conversations. Choose one picture for each.",
+   "speakers": [
+    "Woman",
+    "Man",
+    "Girl"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "One. Can you stop at the shop on your way home?"
+    ],
+    [
+     "Man",
+     "Sure. Do we need milk?"
+    ],
+    [
+     "Woman",
+     "I got some this morning, and bread too. But I want to bake a cake, and there’s only one egg left."
+    ],
+    [
+     "Man",
+     "OK, a box of eggs. And apples for the cake?"
+    ],
+    [
+     "Woman",
+     "No, Mum gave us a whole bag."
+    ],
+    [
+     "Man",
+     "Two. Is it true that you’ve got a dog?"
+    ],
+    [
+     "Girl",
+     "I wish! Our flat’s too small for a dog."
+    ],
+    [
+     "Man",
+     "So you’ve got a cat."
+    ],
+    [
+     "Girl",
+     "My brother gets ill when there’s a cat in the room, and it’s the same with rabbits. In the end we got two fish. I call them Salt and Pepper."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. What does the woman need from the shop?",
+     "options": [
+      "pic:1f95a eggs",
+      "pic:1f95b milk",
+      "pic:1f34e apples"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. What animal has the girl got?",
+     "options": [
+      "pic:1f41f a fish",
+      "pic:1f415 a dog",
+      "pic:1f408 a cat"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. What does the woman need from the shop?": "Co žena potřebuje z obchodu?",
+   "2. What animal has the girl got?": "Jaké zvíře dívka má?"
+  },
+  "why": [
+   [
+    0,
+    "“There’s only one egg left.” She has milk, and her mum gave her apples.",
+    "Má už jen jedno vejce. Mléko má a jablka dostala od mámy."
+   ],
+   [
+    1,
+    "“In the end we got two fish.”",
+    "Nakonec si pořídili dvě rybičky."
+   ]
+  ]
+ },
+ "hid-a2k-check-7": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "First check, Listening Part 2: complete the notes",
+   "description": "Complete the notes. Write one word, a number, a date or a time.",
+   "audio": "audio/hid-mat-check-3.mp3",
+   "before": "You will hear a message from a zoo.",
+   "speakers": [
+    "Zoo"
+   ],
+   "lines": [
+    [
+     "Zoo",
+     "Hello, this is a message from Green Park Zoo. We usually open at ten, but this Saturday we’re opening at nine."
+    ],
+    [
+     "Zoo",
+     "Children under six don’t pay. The lions are sleeping at the moment and the penguins have moved to a new place."
+    ],
+    [
+     "Zoo",
+     "But if you’d like to feed the giraffes, come to the café at two o’clock. Our guide will be waiting for you."
+    ]
+   ],
+   "items": [
+    {
+     "q": "This Saturday the zoo opens at ___",
+     "type": "text",
+     "answer": [
+      "9",
+      "nine",
+      "9:00",
+      "9.00",
+      "9 o’clock",
+      "9 o'clock",
+      "nine o’clock",
+      "nine o'clock",
+      "9 am",
+      "9 a.m."
+     ]
+    },
+    {
+     "q": "Meet the guide at the ___",
+     "type": "text",
+     "answer": [
+      "café",
+      "cafe"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "This Saturday the zoo opens at ___": "Tuto sobotu zoo otevírá v…",
+   "Meet the guide at the ___": "Sraz s průvodcem v…"
+  },
+  "why": [
+   [
+    0,
+    "“This Saturday we’re opening at nine”. Ten is the usual time.",
+    "Tuto sobotu v devět, jinak v deset."
+   ],
+   [
+    1,
+    "“Come to the café at two o’clock.”",
+    "V kavárně."
+   ]
+  ]
+ },
+ "hid-a2k-check-8": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "First check, Listening Part 3: a bag on the train",
+   "description": "Choose A, B or C.",
+   "audio": "audio/listen-whose-bag-a1.mp3",
+   "before": "You will hear Ema and David on a train.",
+   "speakers": [
+    "Ema",
+    "David",
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Ema",
+     "Look, David. There is a bag under this seat. Is it yours?"
+    ],
+    [
+     "David",
+     "No, it isn’t mine. My bag is here. Is it hers? That woman at the door?"
+    ],
+    [
+     "Ema",
+     "Excuse me! Is this your bag?"
+    ],
+    [
+     "Woman",
+     "No, it isn’t. Mine is blue. But I saw two men with it."
+    ],
+    [
+     "David",
+     "Let’s look inside. There is a phone, a red hat and two sandwiches."
+    ],
+    [
+     "Ema",
+     "There is a photo too. Look at them! A man, his wife and their dog."
+    ],
+    [
+     "David",
+     "I know him! He is our teacher, Mr Novák!"
+    ],
+    [
+     "Ema",
+     "You’re right. That is him, and that is his dog, Rex."
+    ],
+    [
+     "David",
+     "The phone is ringing. Hello? Mr Novák? Yes, we have your bag. It is with us, on the train."
+    ],
+    [
+     "Ema",
+     "What does he say?"
+    ],
+    [
+     "David",
+     "He says thank you. We can give it to him at school tomorrow."
+    ],
+    [
+     "Ema",
+     "And the sandwiches?"
+    ],
+    [
+     "David",
+     "He says they are ours now!"
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. Whose bag is it?",
+     "options": [
+      "a teacher’s",
+      "a woman’s",
+      "David’s"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. When will they give the bag back?",
+     "options": [
+      "tomorrow",
+      "today",
+      "on Monday"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. Whose bag is it?": "Čí je ta taška?",
+   "2. When will they give the bag back?": "Kdy tašku vrátí?"
+  },
+  "why": [
+   [
+    0,
+    "“He is our teacher, Mr Novák!”",
+    "Patří jejich učiteli."
+   ],
+   [
+    1,
+    "“We can give it to him at school tomorrow.”",
+    "Zítra ve škole."
+   ]
+  ]
+ },
+ "hid-a2k-check-9": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "First check, Listening Part 4: two short recordings",
+   "description": "Choose A, B or C.",
+   "audio": "audio/hid-mat-check-4.mp3",
+   "before": "You will hear two short recordings. Choose one answer for each.",
+   "speakers": [
+    "Emma",
+    "Man",
+    "Woman"
+   ],
+   "lines": [
+    [
+     "Emma",
+     "One. Hi Paul, it’s Emma. I can’t find my glasses. They aren’t in the car, I’ve just looked, and I know I didn’t have them at school. I remember putting them on your kitchen table when we were cooking. Could you have a look, please?"
+    ],
+    [
+     "Man",
+     "Two. Two tickets for the eight o’clock film, please."
+    ],
+    [
+     "Woman",
+     "I’m sorry, there are none left. There’s another film at half past nine."
+    ],
+    [
+     "Man",
+     "That’s too late for us. We’ll try again tomorrow. Can I buy the tickets now?"
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. You hear a message from Emma. What does she want Paul to do?",
+     "options": [
+      "look for something",
+      "come for dinner",
+      "bring her glasses to school"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. You hear a man at the cinema. What does he buy?",
+     "options": [
+      "tickets for the next day",
+      "tickets for half past nine",
+      "nothing"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. You hear a message from Emma. What does she want Paul to do?": "Uslyšíš Emmin vzkaz. Co má Paul udělat?",
+   "2. You hear a man at the cinema. What does he buy?": "Uslyšíš muže v kině. Co si koupí?"
+  },
+  "why": [
+   [
+    0,
+    "“Could you have a look, please?” She thinks her glasses are on his table.",
+    "Má se podívat, jestli u něj nejsou její brýle."
+   ],
+   [
+    1,
+    "“We’ll try again tomorrow. Can I buy the tickets now?”",
+    "Koupí si lístky na zítra."
+   ]
+  ]
+ },
+ "hid-a2k-check-10": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "First check, Listening Part 5: who is who?",
+   "description": "Listen and match. Three answers are not needed.",
+   "audio": "audio/listen-family-album-a1.mp3",
+   "before": "You will hear Lucy and her uncle with an old photo album.",
+   "speakers": [
+    "Lucy",
+    "Uncle"
+   ],
+   "lines": [
+    [
+     "Lucy",
+     "Who is this? She is very pretty."
+    ],
+    [
+     "Uncle",
+     "That is your grandma. She is twenty here."
+    ],
+    [
+     "Lucy",
+     "And the man with the big hat?"
+    ],
+    [
+     "Uncle",
+     "That is her brother, Joe."
+    ],
+    [
+     "Lucy",
+     "So he is my uncle?"
+    ],
+    [
+     "Uncle",
+     "No. He is your mum’s uncle."
+    ],
+    [
+     "Lucy",
+     "Is this baby me?"
+    ],
+    [
+     "Uncle",
+     "No, that is your mum."
+    ],
+    [
+     "Lucy",
+     "Who is the boy with the dog?"
+    ],
+    [
+     "Uncle",
+     "That is me."
+    ],
+    [
+     "Lucy",
+     "You had a lot of hair!"
+    ]
+   ],
+   "items": [
+    {
+     "q": "the man with the big hat",
+     "options": [
+      "Lucy’s mum",
+      "Lucy’s dad",
+      "Lucy",
+      "Grandma’s brother",
+      "Lucy’s teacher"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "the baby",
+     "options": [
+      "Lucy’s mum",
+      "Lucy’s dad",
+      "Lucy",
+      "Grandma’s brother",
+      "Lucy’s teacher"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "the man with the big hat": "muž s velkým kloboukem",
+   "the baby": "miminko"
+  },
+  "why": [
+   [
+    0,
+    "“That is her brother, Joe.” Her = Grandma’s.",
+    "Je to babiččin bratr Joe."
+   ],
+   [
+    1,
+    "Lucy thinks that it’s her, but “that is your mum”.",
+    "Lucy si myslí, že je to ona, ale je to její máma."
+   ]
+  ]
+ },
+ "hid-a2k-test-6": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Our test, Listening Part 1: five short conversations",
+   "description": "Choose the right picture.",
+   "audio": "audio/hid-a2k-test-6.mp3",
+   "before": "You will hear five short conversations. Choose one picture for each.",
+   "speakers": [
+    "Dad",
+    "Amy",
+    "Man",
+    "Kate",
+    "Grandma",
+    "Leo",
+    "Mum",
+    "Peter",
+    "Woman",
+    "Waiter"
+   ],
+   "lines": [
+    [
+     "Dad",
+     "One. Are you going to wear your new dress tonight, Amy?"
+    ],
+    [
+     "Amy",
+     "It’s too cold for a dress, Dad. I’m going to wear my jeans."
+    ],
+    [
+     "Dad",
+     "And where’s your coat?"
+    ],
+    [
+     "Amy",
+     "I don’t need a coat. Mia’s mum is taking us in her car."
+    ],
+    [
+     "Man",
+     "Two. Are you going home by bus, Kate? I think the last one has just left."
+    ],
+    [
+     "Kate",
+     "Oh no! Really?"
+    ],
+    [
+     "Man",
+     "I can take you in my car."
+    ],
+    [
+     "Kate",
+     "Thanks, but it’s a lovely evening and I don’t live far away. I’m going to walk."
+    ],
+    [
+     "Grandma",
+     "Three. So what would you like for your birthday, Leo? A new phone?"
+    ],
+    [
+     "Leo",
+     "My phone’s fine, Grandma. And I got a bike last year."
+    ],
+    [
+     "Grandma",
+     "Your mum says that you want a guitar. Isn’t that very loud?"
+    ],
+    [
+     "Leo",
+     "I can play it outside! Please, Grandma!"
+    ],
+    [
+     "Mum",
+     "Four. Hi, Peter! How’s your holiday in the mountains? Is there any snow?"
+    ],
+    [
+     "Peter",
+     "There was some on Monday, but it’s all gone. We’re sitting outside in the sun."
+    ],
+    [
+     "Mum",
+     "Lucky you! It’s raining here."
+    ],
+    [
+     "Woman",
+     "Five. Excuse me, I had lunch here an hour ago, and I left something on my chair."
+    ],
+    [
+     "Waiter",
+     "Was it an umbrella? We’ve found three today!"
+    ],
+    [
+     "Woman",
+     "No, mine is here in my bag. I’m looking for my glasses."
+    ],
+    [
+     "Waiter",
+     "Ah, yes. They were next to some keys. Are the keys yours too?"
+    ],
+    [
+     "Woman",
+     "No, only the glasses. Thank you!"
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. What is Amy going to wear tonight?",
+     "options": [
+      "pic:1f456 jeans",
+      "pic:1f457 a dress",
+      "pic:1f9e5 a coat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. How is Kate going home?",
+     "options": [
+      "pic:1f6b6 on foot",
+      "pic:1f68c by bus",
+      "pic:1f697 by car"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "3. What does Leo want for his birthday?",
+     "options": [
+      "pic:1f3b8 a guitar",
+      "pic:1f4f1 a phone",
+      "pic:1f6b2 a bike"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "4. What is the weather like in the mountains today?",
+     "options": [
+      "pic:2600 sunny",
+      "pic:2744 snowy",
+      "pic:1f327 rainy"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "5. What did the woman leave in the restaurant?",
+     "options": [
+      "pic:1f453 glasses",
+      "pic:2602 an umbrella",
+      "pic:1f511 keys"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. What is Amy going to wear tonight?": "Co si Amy vezme večer na sebe?",
+   "2. How is Kate going home?": "Jak jde Kate domů?",
+   "3. What does Leo want for his birthday?": "Co chce Leo k narozeninám?",
+   "4. What is the weather like in the mountains today?": "Jak je dnes na horách?",
+   "5. What did the woman leave in the restaurant?": "Co žena nechala v restauraci?"
+  },
+  "why": [
+   [
+    0,
+    "“I’m going to wear my jeans.” It’s too cold for a dress, and she doesn’t need a coat.",
+    "Džíny. Na šaty je zima a kabát nepotřebuje."
+   ],
+   [
+    1,
+    "“I’m going to walk.” The bus has left, and she says no to the car.",
+    "Půjde pěšky. Autobus ujel a auto odmítla."
+   ],
+   [
+    2,
+    "He has a phone and a bike. He wants the guitar: “I can play it outside!”",
+    "Telefon i kolo má. Chce kytaru."
+   ],
+   [
+    3,
+    "“We’re sitting outside in the sun.” The snow is gone, and the rain is at home.",
+    "Na horách svítí slunce. Sníh zmizel a prší doma."
+   ],
+   [
+    4,
+    "“I’m looking for my glasses.” The keys aren’t hers.",
+    "Brýle. Deštník má a klíče nejsou její."
+   ]
+  ]
+ },
+ "hid-a2k-test-7": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Our test, Listening Part 2: a summer club",
+   "description": "Complete the notes. Write one word, a number, a date or a time.",
+   "audio": "audio/hid-a2k-test-7.mp3",
+   "before": "You will hear a man talking to parents and children about a summer club.",
+   "speakers": [
+    "Paul"
+   ],
+   "lines": [
+    [
+     "Paul",
+     "Good evening, everybody, and welcome to the Green Lake Summer Club. My name’s Paul, and I want to tell you a few important things."
+    ],
+    [
+     "Paul",
+     "The club starts on the fourth of July, and it’s two weeks long. You come to us at nine in the morning, and your parents can take you home at half past four."
+    ],
+    [
+     "Paul",
+     "You don’t need to bring any food or drinks. We have a very good cook! But please bring some sports shoes and a hat, because it can be very hot by the lake."
+    ],
+    [
+     "Paul",
+     "From Monday to Thursday we swim, play games and paint. Friday is different. On Fridays we get on a bus and go to the zoo or to a museum. This year, it’s the zoo."
+    ],
+    [
+     "Paul",
+     "The club costs a hundred and twenty pounds. If you come with your brother or sister, you only pay a hundred pounds each. Are there any questions?"
+    ]
+   ],
+   "items": [
+    {
+     "q": "First day: 4 ___",
+     "type": "text",
+     "answer": [
+      "july"
+     ]
+    },
+    {
+     "q": "Parents come at ___",
+     "type": "text",
+     "answer": [
+      "4:30",
+      "4.30",
+      "half past four",
+      "four thirty",
+      "16:30",
+      "16.30",
+      "4:30 pm",
+      "4.30 p.m.",
+      "4.30 pm"
+     ]
+    },
+    {
+     "q": "Bring: sports shoes and a ___",
+     "type": "text",
+     "answer": [
+      "hat"
+     ]
+    },
+    {
+     "q": "Trip on Friday: to the ___",
+     "type": "text",
+     "answer": [
+      "zoo"
+     ]
+    },
+    {
+     "q": "Price for one child without a brother or sister: £___",
+     "type": "text",
+     "answer": [
+      "120",
+      "a hundred and twenty",
+      "one hundred and twenty",
+      "£120"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "First day: 4 ___": "První den: 4. …",
+   "Parents come at ___": "Rodiče přijdou v…",
+   "Bring: sports shoes and a ___": "Vezmi si: sportovní boty a…",
+   "Trip on Friday: to the ___": "Páteční výlet: do…",
+   "Price for one child without a brother or sister: £___": "Cena pro dítě bez sourozence"
+  },
+  "why": [
+   [
+    0,
+    "“The fourth of July”.",
+    "Čtvrtého července."
+   ],
+   [
+    1,
+    "“Your parents can take you home at half past four.” Nine is when it starts.",
+    "V půl páté. V devět to začíná."
+   ],
+   [
+    2,
+    "“Please bring some sports shoes and a hat”. You don’t need food or drinks.",
+    "Pokrývku hlavy. Jídlo ani pití ne."
+   ],
+   [
+    3,
+    "“This year, it’s the zoo.”",
+    "Letos do zoo, ne do muzea."
+   ],
+   [
+    4,
+    "“A hundred and twenty pounds”. A hundred is the price with a brother or sister.",
+    "120 liber. Sto platí sourozenci."
+   ]
+  ]
+ },
+ "hid-a2k-test-8": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Our test, Listening Part 3: a day in Vienna",
+   "description": "Choose A, B or C.",
+   "audio": "audio/hid-a2k-test-8.mp3",
+   "before": "You will hear Tom and Clara talking about a trip.",
+   "speakers": [
+    "Tom",
+    "Clara"
+   ],
+   "lines": [
+    [
+     "Tom",
+     "Hi, Clara! Where were you on Saturday? I wanted to play tennis with you."
+    ],
+    [
+     "Clara",
+     "Hi, Tom! I was in Vienna with my dad. My brother wanted to come too, but he had to study for a test."
+    ],
+    [
+     "Tom",
+     "Did you go by car?"
+    ],
+    [
+     "Clara",
+     "No, our car is old, and Dad doesn’t like driving in big cities. We wanted to take the bus, but it was full. So we went by train."
+    ],
+    [
+     "Tom",
+     "And what did you do there? Did you go shopping?"
+    ],
+    [
+     "Clara",
+     "My dad hates shopping! We went to the zoo. They’ve got a baby elephant. It’s only three weeks old."
+    ],
+    [
+     "Tom",
+     "Lovely! Was it expensive?"
+    ],
+    [
+     "Clara",
+     "Dad paid twenty-five euros for his ticket, but mine was only fifteen."
+    ],
+    [
+     "Tom",
+     "And where did you have lunch?"
+    ],
+    [
+     "Clara",
+     "All the restaurants were full. So we bought some sandwiches and ate them in the park. That was the best part of the day!"
+    ],
+    [
+     "Tom",
+     "I’d love to go there one day."
+    ],
+    [
+     "Clara",
+     "We’re going again in December, to the Christmas market. Would you like to come with us?"
+    ],
+    [
+     "Tom",
+     "That sounds great! But I have to ask my mum first."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. Who did Clara go to Vienna with?",
+     "options": [
+      "her dad",
+      "her brother",
+      "Tom"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. How did they travel?",
+     "options": [
+      "by train",
+      "by bus",
+      "by car"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "3. How much was Clara’s ticket for the zoo?",
+     "options": [
+      "€15",
+      "€25",
+      "€20"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "4. Where did they eat?",
+     "options": [
+      "in the park",
+      "in a restaurant",
+      "on the train"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "5. What does Tom say about December?",
+     "options": [
+      "He isn’t sure yet.",
+      "He can’t go.",
+      "He is going with his mum."
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. Who did Clara go to Vienna with?": "S kým jela Clara do Vídně?",
+   "2. How did they travel?": "Čím jeli?",
+   "3. How much was Clara’s ticket for the zoo?": "Kolik stála Clařina vstupenka do zoo?",
+   "4. Where did they eat?": "Kde jedli?",
+   "5. What does Tom say about December?": "Co říká Tom o prosinci?"
+  },
+  "why": [
+   [
+    0,
+    "“I was in Vienna with my dad.” Her brother had to study.",
+    "S tátou. Bratr se musel učit."
+   ],
+   [
+    1,
+    "The bus was full, “so we went by train”.",
+    "Autobus byl plný, tak jeli vlakem."
+   ],
+   [
+    2,
+    "“Mine was only fifteen.” Her dad paid twenty-five.",
+    "Patnáct. Pětadvacet platil táta."
+   ],
+   [
+    3,
+    "“We bought some sandwiches and ate them in the park.”",
+    "V parku, restaurace byly plné."
+   ],
+   [
+    4,
+    "“That sounds great! But I have to ask my mum first.”",
+    "Chtěl by, ale musí se zeptat mámy."
+   ]
+  ]
+ },
+ "hid-a2k-test-9": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Our test, Listening Part 4: five short recordings",
+   "description": "Choose A, B or C.",
+   "audio": "audio/hid-a2k-test-9.mp3",
+   "before": "You will hear five short recordings. Choose one answer for each.",
+   "speakers": [
+    "Lucy",
+    "Man",
+    "Woman",
+    "Teacher"
+   ],
+   "lines": [
+    [
+     "Lucy",
+     "One. Hi, Dan, it’s Lucy. The film was great, you have to see it! But I’m calling about my blue bag. I think I left it in your car. Can you bring it to work tomorrow? Thanks!"
+    ],
+    [
+     "Man",
+     "Two. These shoes are really nice, and they aren’t expensive. But my feet hurt when I walk. Have you got them in a bigger size?"
+    ],
+    [
+     "Woman",
+     "I’m sorry, this is the biggest size we have."
+    ],
+    [
+     "Teacher",
+     "Three. OK, everybody, close your books and put your pens down. There’s no test today! Mr Brown is going to tell you about his year in Africa. You can ask him questions when he finishes."
+    ],
+    [
+     "Man",
+     "Four. Did you like the new restaurant?"
+    ],
+    [
+     "Woman",
+     "Well, the food was lovely, and the waiter was very funny. But the music was so loud! We couldn’t talk."
+    ],
+    [
+     "Woman",
+     "Five. Excuse me, is this the train to Oxford?"
+    ],
+    [
+     "Man",
+     "No, this one goes to London. The train to Oxford left five minutes ago. But there’s another one in half an hour, from platform two."
+    ],
+    [
+     "Woman",
+     "Oh, good. Thank you very much."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. You hear a message. Why is Lucy calling?",
+     "options": [
+      "She wants to get something back.",
+      "She wants to go to the cinema.",
+      "She can’t come to work tomorrow."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. You hear a man in a shop. What is wrong with the shoes?",
+     "options": [
+      "They are too small.",
+      "They cost too much.",
+      "He doesn’t like the colour."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "3. You hear a teacher. What are the students going to do now?",
+     "options": [
+      "listen to somebody",
+      "write a test",
+      "read their books"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "4. You hear two friends. What didn’t the woman like?",
+     "options": [
+      "the music",
+      "the food",
+      "the waiter"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "5. You hear a woman at a station. What does she have to do?",
+     "options": [
+      "wait for the next train",
+      "get on this train",
+      "buy another ticket"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. You hear a message. Why is Lucy calling?": "Uslyšíš vzkaz. Proč Lucy volá?",
+   "2. You hear a man in a shop. What is wrong with the shoes?": "Uslyšíš muže v obchodě. Co je s botami?",
+   "3. You hear a teacher. What are the students going to do now?": "Uslyšíš učitelku. Co budou studenti teď dělat?",
+   "4. You hear two friends. What didn’t the woman like?": "Uslyšíš dva přátele. Co se ženě nelíbilo?",
+   "5. You hear a woman at a station. What does she have to do?": "Uslyšíš ženu na nádraží. Co musí udělat?"
+  },
+  "why": [
+   [
+    0,
+    "“I’m calling about my blue bag.”",
+    "Chce zpátky svou modrou tašku."
+   ],
+   [
+    1,
+    "His feet hurt, and he asks for “a bigger size”.",
+    "Jsou mu malé, chtěl by větší velikost."
+   ],
+   [
+    2,
+    "“Mr Brown is going to tell you about his year in Africa.”",
+    "Budou poslouchat vyprávění pana Browna."
+   ],
+   [
+    3,
+    "“The music was so loud! We couldn’t talk.”",
+    "Hudba byla moc hlasitá."
+   ],
+   [
+    4,
+    "“There’s another one in half an hour, from platform two.”",
+    "Počkat půl hodiny na další vlak."
+   ]
+  ]
+ },
+ "hid-a2k-test-10": {
+  "ex": {
+   "type": "listen",
+   "level": "A2",
+   "pack": "A2 Key: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "a2 key: exam practice"
+   ],
+   "title": "Our test, Listening Part 5: a party for a teacher",
+   "description": "Listen and match. Three answers are not needed.",
+   "audio": "audio/hid-a2k-test-10.mp3",
+   "before": "You will hear Ben and Maya planning a party. What is each person going to do?",
+   "speakers": [
+    "Ben",
+    "Maya"
+   ],
+   "lines": [
+    [
+     "Ben",
+     "So, Mrs Hill’s last day is on Friday. Who’s doing what for the party?"
+    ],
+    [
+     "Maya",
+     "Well, Olga wanted to make a cake, but there’s a problem with her cooker. So she’s going to buy the flowers."
+    ],
+    [
+     "Ben",
+     "And who’s making the cake? You?"
+    ],
+    [
+     "Maya",
+     "Me? No! Adam is. His cakes are fantastic."
+    ],
+    [
+     "Ben",
+     "And Filip can play his guitar!"
+    ],
+    [
+     "Maya",
+     "He hurt his hand yesterday. But he’s got a good camera, so he’s going to take the photos."
+    ],
+    [
+     "Ben",
+     "Poor Filip! What about Nina? She has beautiful handwriting."
+    ],
+    [
+     "Maya",
+     "Yes, she’s writing the card. Then we can all put our names on it."
+    ],
+    [
+     "Ben",
+     "And the drinks?"
+    ],
+    [
+     "Maya",
+     "Lucas can bring them. His dad has a big car."
+    ],
+    [
+     "Ben",
+     "And what are you going to do?"
+    ],
+    [
+     "Maya",
+     "I’m going to clean the classroom after the party."
+    ],
+    [
+     "Ben",
+     "That’s the worst job! I’ll help you."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Olga",
+     "options": [
+      "get the flowers",
+      "make the cake",
+      "bring the drinks",
+      "play the guitar",
+      "take the photos",
+      "invite the people",
+      "clean the classroom",
+      "write the card"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Adam",
+     "options": [
+      "get the flowers",
+      "make the cake",
+      "bring the drinks",
+      "play the guitar",
+      "take the photos",
+      "invite the people",
+      "clean the classroom",
+      "write the card"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Filip",
+     "options": [
+      "get the flowers",
+      "make the cake",
+      "bring the drinks",
+      "play the guitar",
+      "take the photos",
+      "invite the people",
+      "clean the classroom",
+      "write the card"
+     ],
+     "answer": 4
+    },
+    {
+     "q": "Nina",
+     "options": [
+      "get the flowers",
+      "make the cake",
+      "bring the drinks",
+      "play the guitar",
+      "take the photos",
+      "invite the people",
+      "clean the classroom",
+      "write the card"
+     ],
+     "answer": 7
+    },
+    {
+     "q": "Lucas",
+     "options": [
+      "get the flowers",
+      "make the cake",
+      "bring the drinks",
+      "play the guitar",
+      "take the photos",
+      "invite the people",
+      "clean the classroom",
+      "write the card"
+     ],
+     "answer": 2
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Olga": "Olga",
+   "Adam": "Adam",
+   "Filip": "Filip",
+   "Nina": "Nina",
+   "Lucas": "Lucas"
+  },
+  "why": [
+   [
+    0,
+    "“She’s going to buy the flowers.” There’s a problem with her cooker, so no cake.",
+    "Koupí květiny. Má rozbitý sporák, takže dort nepeče."
+   ],
+   [
+    1,
+    "“Adam is. His cakes are fantastic.”",
+    "Upeče dort."
+   ],
+   [
+    2,
+    "His hand hurts, so he can’t play, but “he’s going to take the photos”.",
+    "Bolí ho ruka, hrát nemůže. Bude fotit."
+   ],
+   [
+    3,
+    "“She’s writing the card.”",
+    "Napíše přání."
+   ],
+   [
+    4,
+    "“And the drinks?” “Lucas can bring them.”",
+    "Přiveze pití."
    ]
   ]
  }
