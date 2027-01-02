@@ -24,7 +24,7 @@
        weak: 1                                                   the weakest part (2 = the second one ...): its lesson the first time, then its sets
        take: check                                               a test, for example the first check
        words: words-weather                                      ten words by theme: the card comes from the list (words-b1.txt), its two exercises by themselves
-       long: 1                                                   only in the long round (10 practices), the student chooses the length (way.js, fit)
+       long: 1                                                   only in the long round (10 practices), the student chooses the length (way.js, fit); always with a mark:
        mix: 3                                                    with weak: how many older exercises are repeated (nothing = 1)
        mark: 11                                                  its number in the saved progress. Needed for a practice added to a round later (11, 12 ...): the others keep theirs
    <id>-warm.txt (if there is one) = the one-minute warm-up about the test, one line for each part, see maturita-warm.txt.
@@ -136,6 +136,7 @@ module.exports = ({ ROOT, EX, HID, slugs, TOPIC, W, page, plain, esc, json, WHY 
     const WARM = R.parts.length ? warm(R.id, R.parts.length) : null;
     R.st.forEach((s, i) => {
       let n = 0; const seen = new Set(); s.p.forEach((p, j) => { if (!p.m && ++n !== j + 1) p.m = n; const m = p.m || n; if (seen.has(m)) die(`round ${i + 1}: two practices with the mark ${m}`); seen.add(m); const q = R.parts.length && !p.L && p.n.match(/^Parts? (\d+)/); if (q) p.pt = +q[1]; });
+      s.p.forEach((p) => { if (p.g && !(p.m > 10)) die(`round ${i + 1}: long: 1 needs a mark: (11, 12 ...), else the short round shows it too: ${p.n}`); });
       if (!s.p.length !== !!s.soon) die(`stage ${i + 1} needs practices, or a line soon:`);
       if (s.p.length && s.p[s.p.length - 1].k !== 'check') die(`stage ${i + 1} has no check`);
       s.p.forEach((p) => {

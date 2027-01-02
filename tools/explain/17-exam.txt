@@ -321,3 +321,15 @@ b2x-r7-cooks|6|Renata closes her eyes and then asks, as the chef did.|Renata zav
 b2x-r7-cooks|7|Dagmar’s boss “hadn’t had a potato with butter for eleven years”.|Dagmařin šéf neměl brambor s máslem jedenáct let.
 b2x-r7-cooks|8|Ivo had talked about his cooking “all the way there”.|Ivo celou cestu mluvil o tom, jak vaří.
 b2x-r7-cooks|9|Dagmar’s French book is “under one leg of the kitchen table”.|Dagmařina francouzská kniha podpírá nohu stolu.
+b2x-r5-dinosaur|0|He used to get letters himself, and now he has to say “throw them away”.|Jako kluk tam sám psal, a teď musí říct, ať je vyhodí.
+b2x-r5-dinosaur|1|“It was raining, the kettle was slow, and she opened one.”|Pršelo, voda se pomalu vařila, a tak jeden otevřela.
+b2x-r5-dinosaur|2|Filip asked for a letter “from the dinosaur”, and not from a scientist.|Filip chtěl dopis od dinosaura, ne od vědkyně.
+b2x-r5-dinosaur|3|They wrote about “new babies, lost cats and fathers who had moved out”.|Psaly o miminkách, ztracených kočkách a tátech, kteří se odstěhovali.
+b2x-r5-dinosaur|4|“I was seven,” he said, and he still keeps the answer in his wallet.|V sedmi letech dinosaurovi napsal a odpověď má dodnes v peněžence.
+b2x-r5-dinosaur|5|Forty letters a month come for the dinosaur, and only three people ever wrote about her research.|Dinosaurovi chodí čtyřicet dopisů měsíčně, o jejím výzkumu napsali jen tři lidé.
+b2x-r6-dog|0|“They come one by one” needs people in the sentence before.|„They come one by one“ potřebuje v předchozí větě nějaké lidi.
+b2x-r6-dog|1|“The things that she doesn’t do” are in the next sentence: “doesn’t laugh”, “doesn’t correct”.|„The things that she doesn’t do“ vypočítává další věta.
+b2x-r6-dog|2|It describes the children who were afraid, and “however” shows the change.|Popisuje děti, které se bály, a „however“ ukazuje změnu.
+b2x-r6-dog|3|The worry about hair explains why Berta has to have a bath.|Obava z chlupů vysvětluje, proč se Berta musí koupat.
+b2x-r6-dog|4|She is careful because she hasn’t measured it, and then: “What she does know”.|Je opatrná, protože nic neměřila, a pak: „What she does know“.
+b2x-r6-dog|5|“How it ends” is the end of the book about pirates.|„How it ends“ je konec té knihy o pirátech.

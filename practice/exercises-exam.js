@@ -797,5 +797,43 @@ add("b2x-r7-cooks", "B2 First: exam practice", "Reading Part 7: a meal that went
   {"q": "Who had talked too much about their own skills?", "options": ["A", "B", "C", "D"], "answer": 1, "cz": "Kdo se moc chlubil tím, co umí?"},
   {"q": "Who uses a book for something that it wasn’t made for?", "options": ["A", "B", "C", "D"], "answer": 0, "cz": "Kdo používá knihu k něčemu, k čemu není určená?"}
 ]);
+add("b2x-r5-dinosaur", "B2 First: exam practice", "Reading Part 5: dear dinosaur", "Read the text. Choose the right answer for each question.", [
+  "When Lucie Marek started work at a natural history museum, she was given a desk, a key to the bird room and a box of letters that nobody had opened. They were addressed to the dinosaur. “He gets about forty a month,” her manager explained. “We used to have somebody who answered them, but there’s no money for that now. You can throw them away if you like.” He said this while he was looking out of the window.",
+  "She meant to throw them away. She was a scientist, she had written a book about the teeth of small reptiles, and she wasn’t going to become a dinosaur’s secretary. But it was raining, the kettle was slow, and she opened one. “Dear Dinosaur,” it said, “are you lonely at night? I could come. I’m allowed to stay up until eight.” Lucie read it twice. Then she took a sheet of the museum’s best paper.",
+  "Her first answers were terrible. She corrected the children’s spelling and added a few facts about the Jurassic. A boy called Filip wrote back: “Thank you for your letter, but please can I have one from the dinosaur?” Professors from four universities have written about her work, and she says that none of them has ever helped her as much as Filip.",
+  "So she tried to imagine how you see the world if you have been standing in the same room since 1936. The dinosaur, she decided, was polite, proud of his teeth, and tired of people who only photographed his head. He didn’t know much about dinosaurs, because nobody had ever told him that he was one. The children’s letters became longer. They told him about new babies, lost cats and fathers who had moved out. She answered all of them in her lunch break, and told nobody.",
+  "It came out by accident. A teacher phoned to thank the museum, and the call went to the manager. He asked Lucie to come to his office. On his desk there was a letter, brown with age. “I was seven,” he said. “I’d asked him if he was afraid of the cleaning lady. Do you know what he wrote? He wrote that he was, but that I mustn’t tell anybody.” He folded the letter and put it back in his wallet, between the banknotes.",
+  "There is still no money for the job. But there is a new line in Lucie’s contract: “letters, two hours a week”. It takes her about ten. When people ask if she doesn’t find it a little childish, she tells them that in all her years of research, three people have written to her about the teeth of reptiles. “And one of them,” she says, “wanted to sell me a toothbrush.”"
+], [
+  {"q": "Why was the manager looking out of the window?", "options": ["He was waiting for somebody.", "He didn’t like what he had to say.", "He wasn’t interested in Lucie.", "He was watching the children."], "answer": 1, "cz": "Proč se ředitel díval z okna?"},
+  {"q": "Why did Lucie open the first letter?", "options": ["She had nothing to do for a few minutes.", "She wanted to help the children.", "Her manager had asked her to.", "She hoped to find something about reptiles."], "answer": 0, "cz": "Proč Lucie otevřela první dopis?"},
+  {"q": "What was wrong with her first answers?", "options": ["They were too short.", "There were mistakes in them.", "They came too late.", "They sounded like a scientist."], "answer": 3, "cz": "Co bylo špatně na jejích prvních odpovědích?"},
+  {"q": "How did the children’s letters change?", "options": ["There were fewer questions about the museum.", "They were written more carefully.", "The children wrote about their own lives.", "The children wanted to know more facts."], "answer": 2, "cz": "Jak se dopisy dětí změnily?"},
+  {"q": "What did the letter on the manager’s desk show?", "options": ["He had once written to the dinosaur himself.", "He had answered the letters before Lucie.", "He was going to close the museum.", "He was angry with Lucie."], "answer": 0, "cz": "Co ukázal dopis na ředitelově stole?"},
+  {"q": "What does Lucie want to say with the story about the toothbrush?", "options": ["She is tired of her research.", "Her book has made her famous.", "The letters to the dinosaur reach more people than her research does.", "People shouldn’t write to scientists."], "answer": 2, "cz": "Co chce Lucie říct tou historkou o kartáčku?"}
+]);
+add("b2x-r6-dog", "B2 First: exam practice", "Reading Part 6: reading to Berta", "Six sentences are missing from the text. Choose the right sentence for each gap. One is not needed.", [
+  "On Wednesday afternoons, the quietest corner of our library belongs to Berta. She lies on a blue blanket and listens. (1) ___ They come one by one, with a book under their arm, and each of them has fifteen minutes.",
+  "Berta is a dog, and the children read to her aloud. (2) ___ She doesn’t laugh at mistakes, she doesn’t correct anybody, and she never looks at her watch.",
+  "Her owner, Milada, used to be a teacher. In every class there was somebody who would rather say “I’ve forgotten my book” than read in front of the others. (3) ___ With a dog next to them, however, the same children can read whole pages.",
+  "At the beginning, not everybody was happy about an animal among the books. (4) ___ In the end it was agreed that Berta would have a bath every Tuesday evening.",
+  "Does it really work? Milada is careful with her answer. (5) ___ What she does know is that the children ask when they can come again, and some of them have never asked that about reading before.",
+  "One boy, Vojta, came every week for a year. He is eleven now, and he reads without any trouble. (6) ___ “She hasn’t heard how it ends,” he explained.",
+  "The missing sentences:",
+  "A. She is very good at it, mainly because of the things that she doesn’t do.",
+  "B. The librarians were worried about the hair and about people with allergies.",
+  "C. She isn’t a scientist, she says, and she hasn’t measured anything.",
+  "D. Most of her visitors are between six and nine years old.",
+  "E. Last month he came back with a thick book about pirates.",
+  "F. Their hands were wet, and their voices disappeared.",
+  "G. The library is going to be closed in the summer."
+], [
+  {"q": "Which sentence fits gap (1)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 3, "cz": "Která věta patří do mezery (1)?"},
+  {"q": "Which sentence fits gap (2)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 0, "cz": "Která věta patří do mezery (2)?"},
+  {"q": "Which sentence fits gap (3)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 5, "cz": "Která věta patří do mezery (3)?"},
+  {"q": "Which sentence fits gap (4)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 1, "cz": "Která věta patří do mezery (4)?"},
+  {"q": "Which sentence fits gap (5)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 2, "cz": "Která věta patří do mezery (5)?"},
+  {"q": "Which sentence fits gap (6)?", "options": ["A", "B", "C", "D", "E", "F", "G"], "answer": 4, "cz": "Která věta patří do mezery (6)?"}
+]);
 Object.assign(window.EXERCISES = window.EXERCISES || {}, ADD);
 })();

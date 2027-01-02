@@ -4788,6 +4788,1003 @@
    ]
   ]
  },
+ "hid-b2-t3-1": {
+  "ex": {
+   "type": "quiz",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our third test, Use of English Part 1: letters to strangers",
+   "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+   "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+   "shuffle": false,
+   "items": [
+    {
+     "q": "Every month, Olga Novotná ___ in touch with people whom she has never met.",
+     "options": [
+      "gets",
+      "comes",
+      "goes",
+      "takes"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "She ___ part in a project that sends letters to people who live alone.",
+     "options": [
+      "takes",
+      "has",
+      "plays",
+      "does"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The rules are simple: you write one page by hand, and you never ___ money.",
+     "options": [
+      "mention",
+      "tell",
+      "speak",
+      "talk"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Some people don’t answer, but Olga doesn’t take it ___.",
+     "options": [
+      "personally",
+      "privately",
+      "closely",
+      "individually"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "One man has been writing to her for so long that she feels as ___ she knew him.",
+     "options": [
+      "though",
+      "when",
+      "how",
+      "that"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "He has a wonderful ___ of humour, and his letters always end with a joke.",
+     "options": [
+      "sense",
+      "feeling",
+      "mind",
+      "taste"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Last spring they wanted to meet, but he changed his ___ at the last minute.",
+     "options": [
+      "mind",
+      "idea",
+      "head",
+      "opinion"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "“I was disappointed,” says Olga, “but ___ second thoughts, he was right. We’re better on paper.”",
+     "options": [
+      "on",
+      "at",
+      "in",
+      "by"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "Every month, Olga Novotná ___ in touch with people whom she has never met.": "Olga Novotná se každý měsíc ozve lidem, které nikdy nepotkala.",
+   "She ___ part in a project that sends letters to people who live alone.": "Účastní se projektu, který posílá dopisy lidem, kteří žijí sami.",
+   "The rules are simple: you write one page by hand, and you never ___ money.": "Pravidla jsou jednoduchá: napíšeš rukou jednu stránku a nikdy se nezmíníš o penězích.",
+   "Some people don’t answer, but Olga doesn’t take it ___.": "Někteří lidé neodpoví, ale Olga si to nebere osobně.",
+   "One man has been writing to her for so long that she feels as ___ she knew him.": "Jeden muž jí píše tak dlouho, že má pocit, jako by ho znala.",
+   "He has a wonderful ___ of humour, and his letters always end with a joke.": "Má úžasný smysl pro humor a jeho dopisy vždycky končí vtipem.",
+   "Last spring they wanted to meet, but he changed his ___ at the last minute.": "Loni na jaře se chtěli sejít, ale na poslední chvíli si to rozmyslel.",
+   "“I was disappointed,” says Olga, “but ___ second thoughts, he was right. We’re better on paper.”": "„Byla jsem zklamaná,“ říká Olga, „ale když o tom tak přemýšlím, měl pravdu. Na papíře jsme lepší.“"
+  },
+  "why": [
+   [
+    0,
+    "“get in touch with somebody” = write to them or phone them.",
+    "„get in touch with“ = ozvat se někomu."
+   ],
+   [
+    1,
+    "The phrase is “take part in something”.",
+    "„take part in“ = účastnit se čeho."
+   ],
+   [
+    2,
+    "“mention something” has no preposition; you “speak about” and “talk about” it.",
+    "„mention“ je bez předložky; „speak“ a „talk“ potřebují „about“."
+   ],
+   [
+    3,
+    "“take something personally” = think that it is against you.",
+    "„take it personally“ = brát si to osobně."
+   ],
+   [
+    4,
+    "“as though” = “as if”.",
+    "„as though“ = „as if“ = jako by."
+   ],
+   [
+    5,
+    "The phrase is “a sense of humour”.",
+    "„a sense of humour“ = smysl pro humor."
+   ],
+   [
+    6,
+    "“change your mind” = decide something different.",
+    "„change your mind“ = rozmyslet si to."
+   ],
+   [
+    7,
+    "“on second thoughts” = after thinking about it again.",
+    "„on second thoughts“ = když o tom tak znovu přemýšlím."
+   ]
+  ]
+ },
+ "hid-b2-t3-2": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our third test, Use of English Part 2: why we forget names",
+   "description": "The sentences go in text order. Write one word in each gap.",
+   "instructions": "The sentences go in text order. Write one word in each gap.",
+   "shuffle": false,
+   "items": [
+    {
+     "text": "You meet somebody at a party, they tell you their name, and five seconds ___ you can’t remember it.",
+     "answer": [
+      "later",
+      "afterwards"
+     ]
+    },
+    {
+     "text": "Don’t worry: there is nothing wrong ___ your memory.",
+     "answer": [
+      "with"
+     ]
+    },
+    {
+     "text": "We remember jobs and hobbies better because they mean something, ___ a name tells us nothing about the person.",
+     "answer": [
+      "whereas",
+      "while",
+      "but",
+      "and",
+      "whilst"
+     ]
+    },
+    {
+     "text": "In one study, half of the people were told that the man in a photo was a baker, and the ___ half that his name was Baker.",
+     "answer": [
+      "other",
+      "second"
+     ]
+    },
+    {
+     "text": "A week later, the job was ___ easier to remember than the name.",
+     "answer": [
+      "much",
+      "far",
+      "even",
+      "considerably",
+      "significantly",
+      "definitely",
+      "clearly"
+     ]
+    },
+    {
+     "text": "So ___ can you do about it?",
+     "answer": [
+      "what"
+     ]
+    },
+    {
+     "text": "Say the name aloud as soon as you hear it, and try to connect it ___ something funny.",
+     "answer": [
+      "with",
+      "to"
+     ]
+    },
+    {
+     "text": "And if you forget it anyway, just ask again. Most people will be glad that you ___, because they’ve forgotten yours too.",
+     "answer": [
+      "did",
+      "asked",
+      "have"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "You meet somebody at a party, they tell you their name, and five seconds ___ you can’t remember it.": "Na večírku se s někým seznámíš, řekne ti jméno a za pět vteřin si ho nepamatuješ.",
+   "Don’t worry: there is nothing wrong ___ your memory.": "Neboj, tvoje paměť je v pořádku.",
+   "We remember jobs and hobbies better because they mean something, ___ a name tells us nothing about the person.": "Povolání a koníčky si pamatujeme líp, protože něco znamenají, kdežto jméno o člověku nic neříká.",
+   "In one study, half of the people were told that the man in a photo was a baker, and the ___ half that his name was Baker.": "V jedné studii řekli polovině lidí, že muž na fotce je pekař, a druhé polovině, že se jmenuje Baker.",
+   "A week later, the job was ___ easier to remember than the name.": "O týden později se povolání vybavovalo mnohem snáz než jméno.",
+   "So ___ can you do about it?": "Co se s tím tedy dá dělat?",
+   "Say the name aloud as soon as you hear it, and try to connect it ___ something funny.": "Řekni jméno nahlas, jakmile ho uslyšíš, a zkus si ho spojit s něčím legračním.",
+   "And if you forget it anyway, just ask again. Most people will be glad that you ___, because they’ve forgotten yours too.": "A když ho stejně zapomeneš, zeptej se znovu. Většina lidí bude ráda, že ses zeptal, protože to tvoje taky zapomněli."
+  },
+  "why": [
+   [
+    0,
+    "“five seconds later” = five seconds after that.",
+    "„five seconds later“ = o pět vteřin později."
+   ],
+   [
+    1,
+    "“something is wrong with” a thing.",
+    "„wrong with“ = v nepořádku s čím."
+   ],
+   [
+    2,
+    "A linking word that compares two different things.",
+    "Spojka, která staví proti sobě dvě věci: kdežto."
+   ],
+   [
+    3,
+    "Two halves: one and “the other”.",
+    "Dvě poloviny: jedna a „the other“."
+   ],
+   [
+    4,
+    "“much” or “far” makes a comparative stronger, “very” doesn’t.",
+    "2. stupeň zesiluje „much“ nebo „far“, ne „very“."
+   ],
+   [
+    5,
+    "“do” needs an object, so we ask with “what”.",
+    "„do“ potřebuje předmět, proto „what“."
+   ],
+   [
+    6,
+    "“connect something with” or “to” another thing.",
+    "„connect with“ nebo „to“ = spojit s."
+   ],
+   [
+    7,
+    "“did” stands for “asked again”.",
+    "„did“ zastupuje „asked again“."
+   ]
+  ]
+ },
+ "hid-b2-t3-3": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our third test, Use of English Part 3: the island that whistles",
+   "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+   "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+   "shuffle": false,
+   "items": [
+    {
+     "text": "On the Spanish island of La Gomera, people can have a ___ without using a single word. (CONVERSE)",
+     "answer": [
+      "conversation"
+     ]
+    },
+    {
+     "text": "They whistle, and the sound can be heard at a ___ of several kilometres. (DISTANT)",
+     "answer": [
+      "distance"
+     ]
+    },
+    {
+     "text": "This was extremely ___ in a place with deep valleys and few roads. (USE)",
+     "answer": [
+      "useful"
+     ]
+    },
+    {
+     "text": "When telephones arrived, the whistling seemed ___, and young people stopped learning it. (NECESSARY)",
+     "answer": [
+      "unnecessary"
+     ]
+    },
+    {
+     "text": "Since 1999, however, it has been taught at school, and the number of ___ has grown. (SPEAK)",
+     "answer": [
+      "speakers"
+     ]
+    },
+    {
+     "text": "Beginners often find it ___ to make any sound at all. (DIFFICULTY)",
+     "answer": [
+      "difficult"
+     ]
+    },
+    {
+     "text": "What you need is a lot of patience and regular ___. (TRAIN)",
+     "answer": [
+      "training"
+     ]
+    },
+    {
+     "text": "The islanders are ___ proud of their language and will gladly show you how it works. (UNDERSTAND)",
+     "answer": [
+      "understandably"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "On the Spanish island of La Gomera, people can have a ___ without using a single word. (CONVERSE)": "Na španělském ostrově La Gomera si lidé dokážou popovídat bez jediného slova.",
+   "They whistle, and the sound can be heard at a ___ of several kilometres. (DISTANT)": "Pískají a zvuk je slyšet na vzdálenost několika kilometrů.",
+   "This was extremely ___ in a place with deep valleys and few roads. (USE)": "To bylo nesmírně užitečné v místě s hlubokými údolími a málem silnic.",
+   "When telephones arrived, the whistling seemed ___, and young people stopped learning it. (NECESSARY)": "Když přišly telefony, zdálo se pískání zbytečné a mladí se ho přestali učit.",
+   "Since 1999, however, it has been taught at school, and the number of ___ has grown. (SPEAK)": "Od roku 1999 se ale učí ve škole a počet mluvčích vzrostl.",
+   "Beginners often find it ___ to make any sound at all. (DIFFICULTY)": "Pro začátečníky bývá těžké vydat vůbec nějaký zvuk.",
+   "What you need is a lot of patience and regular ___. (TRAIN)": "Potřebuješ hodně trpělivosti a pravidelný trénink.",
+   "The islanders are ___ proud of their language and will gladly show you how it works. (UNDERSTAND)": "Ostrované jsou na svůj jazyk pochopitelně hrdí a rádi ti ukážou, jak funguje."
+  },
+  "why": [
+   [
+    0,
+    "After “a” comes a noun: “have a conversation”.",
+    "Po „a“ podstatné jméno: „have a conversation“."
+   ],
+   [
+    1,
+    "The noun from “distant” is “distance”.",
+    "Podstatné jméno od „distant“ je „distance“."
+   ],
+   [
+    2,
+    "An adjective with a good meaning: use + -ful.",
+    "Přídavné jméno s kladným významem: use + -ful."
+   ],
+   [
+    3,
+    "They stopped learning it, so the meaning is negative: un-.",
+    "Přestali se ho učit, význam je tedy záporný: un-."
+   ],
+   [
+    4,
+    "People, and more than one: speak + -er + -s.",
+    "Osoby a víc než jedna: speak + -er + -s."
+   ],
+   [
+    5,
+    "“find it” + adjective + “to do”.",
+    "„find it“ + přídavné jméno + „to do“."
+   ],
+   [
+    6,
+    "After the adjective “regular” comes a noun.",
+    "Po přídavném jménu „regular“ podstatné jméno."
+   ],
+   [
+    7,
+    "An adverb before “proud”: understand + -able → -ably.",
+    "Před „proud“ příslovce: understand + -able → -ably."
+   ]
+  ]
+ },
+ "hid-b2-t3-4": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our third test, Use of English Part 4: key words",
+   "description": "Write two to five words. Use the word in capitals and don’t change it.",
+   "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+   "items": [
+    {
+     "text": "Tom is too short to reach the top shelf. (ENOUGH) → Tom ___ reach the top shelf.",
+     "answer": [
+      "isn’t tall enough to",
+      "isn't tall enough to",
+      "is not tall enough to",
+      "’s not tall enough to",
+      "'s not tall enough to"
+     ]
+    },
+    {
+     "text": "They are building a new school in our street. (BUILT) → A new school ___ in our street.",
+     "answer": [
+      "is being built",
+      "’s being built",
+      "'s being built"
+     ]
+    },
+    {
+     "text": "“Don’t touch the wire,” he told us. (WARNED) → He ___ the wire.",
+     "answer": [
+      "warned us not to touch",
+      "warned us against touching"
+     ]
+    },
+    {
+     "text": "I overslept, so I missed the train. (CAUGHT) → If I hadn’t overslept, I ___ the train.",
+     "answer": [
+      "would have caught",
+      "’d have caught",
+      "'d have caught",
+      "could have caught",
+      "might have caught"
+     ]
+    },
+    {
+     "text": "It took me three hours to write the e-mail. (SPENT) → I ___ the e-mail.",
+     "answer": [
+      "spent three hours writing",
+      "spent 3 hours writing",
+      "spent three hours on",
+      "spent 3 hours on"
+     ]
+    },
+    {
+     "text": "Jana is the only person who knows the code. (APART) → Nobody ___ knows the code.",
+     "answer": [
+      "apart from Jana"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "Tom is too short to reach the top shelf. (ENOUGH) → Tom ___ reach the top shelf.": "Tom není dost vysoký, aby dosáhl na horní polici.",
+   "They are building a new school in our street. (BUILT) → A new school ___ in our street.": "V naší ulici se staví nová škola.",
+   "“Don’t touch the wire,” he told us. (WARNED) → He ___ the wire.": "Varoval nás, abychom se nedotýkali drátu.",
+   "I overslept, so I missed the train. (CAUGHT) → If I hadn’t overslept, I ___ the train.": "Kdybych nezaspal, vlak bych stihl.",
+   "It took me three hours to write the e-mail. (SPENT) → I ___ the e-mail.": "Psaním toho e-mailu jsem strávil tři hodiny.",
+   "Jana is the only person who knows the code. (APART) → Nobody ___ knows the code.": "Nikdo kromě Jany nezná kód."
+  },
+  "why": [
+   [
+    0,
+    "“too short” = “not tall enough”. “Enough” comes after the adjective.",
+    "„too short“ = „not tall enough“. „Enough“ stojí za přídavným jménem."
+   ],
+   [
+    1,
+    "Passive of “are building”: “is being built”.",
+    "Trpný rod od „are building“: „is being built“."
+   ],
+   [
+    2,
+    "“warn somebody not to do something”.",
+    "„warn somebody not to do“ = varovat před."
+   ],
+   [
+    3,
+    "An unreal past: “would have” + third form.",
+    "Neskutečná minulost: „would have“ + třetí tvar."
+   ],
+   [
+    4,
+    "“spend time doing something”.",
+    "„spend time“ + -ing = strávit čas čím."
+   ],
+   [
+    5,
+    "“apart from” = except.",
+    "„apart from“ = kromě."
+   ]
+  ]
+ },
+ "hid-b2-t4-1": {
+  "ex": {
+   "type": "quiz",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our fourth test, Use of English Part 1: the slow lifts",
+   "description": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+   "instructions": "The sentences go in text order. All four words look possible. Choose the one that fits.",
+   "shuffle": false,
+   "items": [
+    {
+     "q": "There is an old story about an office building where everybody complained ___ the slow lifts.",
+     "options": [
+      "about",
+      "for",
+      "at",
+      "on"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The owner asked several engineers for ___.",
+     "options": [
+      "advice",
+      "tip",
+      "suggestion",
+      "idea"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "They all came to the same ___: he had to buy new lifts, and they would cost a fortune.",
+     "options": [
+      "conclusion",
+      "finish",
+      "ending",
+      "final"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Then a young employee pointed ___ that the lifts were not the real problem.",
+     "options": [
+      "out",
+      "up",
+      "on",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "People had nothing to do. In other ___, they were bored.",
+     "options": [
+      "words",
+      "letters",
+      "sentences",
+      "voices"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "He suggested ___ large mirrors on the wall next to the lifts.",
+     "options": [
+      "putting",
+      "to put",
+      "put",
+      "for putting"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "It cost very little, but it ___ a big difference.",
+     "options": [
+      "made",
+      "did",
+      "gave",
+      "had"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "From then on, hardly anybody complained, because they were all ___ looking at themselves.",
+     "options": [
+      "busy",
+      "full",
+      "occupied",
+      "engaged"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "cz": {
+   "There is an old story about an office building where everybody complained ___ the slow lifts.": "Existuje stará historka o kancelářské budově, kde si všichni stěžovali na pomalé výtahy.",
+   "The owner asked several engineers for ___.": "Majitel požádal několik inženýrů o radu.",
+   "They all came to the same ___: he had to buy new lifts, and they would cost a fortune.": "Všichni došli ke stejnému závěru: musí koupit nové výtahy a ty budou stát majlant.",
+   "Then a young employee pointed ___ that the lifts were not the real problem.": "Pak jeden mladý zaměstnanec upozornil, že problém nejsou výtahy.",
+   "People had nothing to do. In other ___, they were bored.": "Lidé neměli co dělat. Jinými slovy, nudili se.",
+   "He suggested ___ large mirrors on the wall next to the lifts.": "Navrhl dát na stěnu vedle výtahů velká zrcadla.",
+   "It cost very little, but it ___ a big difference.": "Stálo to velmi málo, ale znamenalo to velký rozdíl.",
+   "From then on, hardly anybody complained, because they were all ___ looking at themselves.": "Od té doby si skoro nikdo nestěžoval, protože se všichni prohlíželi."
+  },
+  "why": [
+   [
+    0,
+    "“complain about something”.",
+    "„complain about“ = stěžovat si na."
+   ],
+   [
+    1,
+    "“advice” is uncountable; “tip”, “suggestion” and “idea” would need “a” or “-s”.",
+    "„advice“ je nepočitatelné; ostatní slova by potřebovala „a“ nebo „-s“."
+   ],
+   [
+    2,
+    "“come to a conclusion” = decide after thinking.",
+    "„come to a conclusion“ = dojít k závěru."
+   ],
+   [
+    3,
+    "“point out” = say something that others haven’t noticed.",
+    "„point out“ = upozornit na něco."
+   ],
+   [
+    4,
+    "“in other words” = to say it in a different way.",
+    "„in other words“ = jinými slovy."
+   ],
+   [
+    5,
+    "“suggest” + -ing, never “suggest to do”.",
+    "„suggest“ + -ing, nikdy „suggest to do“."
+   ],
+   [
+    6,
+    "The phrase is “make a difference”.",
+    "„make a difference“ = něco změnit, znamenat rozdíl."
+   ],
+   [
+    7,
+    "“be busy doing something”; “occupied” needs “with”.",
+    "„be busy“ + -ing; „occupied“ se pojí s „with“."
+   ]
+  ]
+ },
+ "hid-b2-t4-2": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our fourth test, Use of English Part 2: nobody is smiling",
+   "description": "The sentences go in text order. Write one word in each gap.",
+   "instructions": "The sentences go in text order. Write one word in each gap.",
+   "shuffle": false,
+   "items": [
+    {
+     "text": "If you look at photographs from the nineteenth century, you will see that hardly ___ is smiling.",
+     "answer": [
+      "anybody",
+      "anyone"
+     ]
+    },
+    {
+     "text": "It isn’t because people ___ unhappy in those days.",
+     "answer": [
+      "were",
+      "felt"
+     ]
+    },
+    {
+     "text": "One reason is that it took much longer to make a photograph ___ it does today.",
+     "answer": [
+      "than"
+     ]
+    },
+    {
+     "text": "You had to sit without moving ___ several seconds or even minutes.",
+     "answer": [
+      "for"
+     ]
+    },
+    {
+     "text": "Try to smile for a whole minute, and you will find out ___ hard it is.",
+     "answer": [
+      "how"
+     ]
+    },
+    {
+     "text": "A photograph was expensive, and many people had only one in ___ whole life.",
+     "answer": [
+      "their"
+     ]
+    },
+    {
+     "text": "They wanted to look serious, ___ if they were sitting for a painter.",
+     "answer": [
+      "as"
+     ]
+    },
+    {
+     "text": "It was not ___ cameras became small and cheap that people started to smile.",
+     "answer": [
+      "until",
+      "till"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "If you look at photographs from the nineteenth century, you will see that hardly ___ is smiling.": "Když se podíváš na fotografie z devatenáctého století, uvidíš, že se skoro nikdo neusmívá.",
+   "It isn’t because people ___ unhappy in those days.": "Není to tím, že by lidé tehdy byli nešťastní.",
+   "One reason is that it took much longer to make a photograph ___ it does today.": "Jedním důvodem je, že udělat fotografii trvalo mnohem déle než dnes.",
+   "You had to sit without moving ___ several seconds or even minutes.": "Musel jsi bez hnutí sedět několik vteřin, nebo i minut.",
+   "Try to smile for a whole minute, and you will find out ___ hard it is.": "Zkus se celou minutu usmívat a zjistíš, jak je to těžké.",
+   "A photograph was expensive, and many people had only one in ___ whole life.": "Fotografie byla drahá a mnoho lidí mělo za celý život jen jednu.",
+   "They wanted to look serious, ___ if they were sitting for a painter.": "Chtěli vypadat vážně, jako by seděli malíři.",
+   "It was not ___ cameras became small and cheap that people started to smile.": "Lidé se začali usmívat, až když se fotoaparáty zmenšily a zlevnily."
+  },
+  "why": [
+   [
+    0,
+    "“hardly” is already negative, so “anybody”, not “nobody”.",
+    "„hardly“ už je záporné, proto „anybody“, ne „nobody“."
+   ],
+   [
+    1,
+    "“in those days” = in the past.",
+    "„in those days“ = tehdy, minulý čas."
+   ],
+   [
+    2,
+    "“longer … than”.",
+    "„longer … than“ = déle než."
+   ],
+   [
+    3,
+    "“for” + how long.",
+    "„for“ + jak dlouho."
+   ],
+   [
+    4,
+    "“how hard it is”: an indirect question with normal word order.",
+    "„how hard it is“: nepřímá otázka s běžným slovosledem."
+   ],
+   [
+    5,
+    "“many people … their life”.",
+    "„many people“ → „their“."
+   ],
+   [
+    6,
+    "“as if” + past = like something that isn’t true.",
+    "„as if“ + minulý čas = jako by."
+   ],
+   [
+    7,
+    "“It was not until … that …” = only then.",
+    "„It was not until … that …“ = teprve když."
+   ]
+  ]
+ },
+ "hid-b2-t4-3": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our fourth test, Use of English Part 3: nobody under sixty-five",
+   "description": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+   "instructions": "Change the word in capitals so that it fits the gap. The sentences go in text order.",
+   "shuffle": false,
+   "items": [
+    {
+     "text": "In our town there is a café with an ___ rule: nobody under sixty-five is allowed to bake. (USUAL)",
+     "answer": [
+      "unusual"
+     ]
+    },
+    {
+     "text": "All the cakes are made by ___ men and women, and the menu changes every day. (RETIRE)",
+     "answer": [
+      "retired"
+     ]
+    },
+    {
+     "text": "The owner got the idea when she was ill and missed her grandmother’s ___. (COOK)",
+     "answer": [
+      "cooking"
+     ]
+    },
+    {
+     "text": "At first, the bank thought that her plan was completely ___. (REAL)",
+     "answer": [
+      "unrealistic"
+     ]
+    },
+    {
+     "text": "Today you need a ___ if you want to have a table on Sunday. (RESERVE)",
+     "answer": [
+      "reservation"
+     ]
+    },
+    {
+     "text": "Visitors love the cakes, but they also come because of the ___ atmosphere. (FRIEND)",
+     "answer": [
+      "friendly"
+     ]
+    },
+    {
+     "text": "Doctors say that work of this kind is good for your ___. (HEALTHY)",
+     "answer": [
+      "health"
+     ]
+    },
+    {
+     "text": "Mrs Weiss, who is 84, has just trained two new bakers, and she has no ___ of stopping. (INTEND)",
+     "answer": [
+      "intention"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "In our town there is a café with an ___ rule: nobody under sixty-five is allowed to bake. (USUAL)": "V našem městě je kavárna s neobvyklým pravidlem: nikdo pod pětašedesát nesmí péct.",
+   "All the cakes are made by ___ men and women, and the menu changes every day. (RETIRE)": "Všechny dorty pečou muži a ženy v důchodu a nabídka se každý den mění.",
+   "The owner got the idea when she was ill and missed her grandmother’s ___. (COOK)": "Majitelku to napadlo, když byla nemocná a chybělo jí babiččino vaření.",
+   "At first, the bank thought that her plan was completely ___. (REAL)": "Banka si nejdřív myslela, že je její plán úplně nereálný.",
+   "Today you need a ___ if you want to have a table on Sunday. (RESERVE)": "Dnes potřebuješ rezervaci, když chceš mít v neděli stůl.",
+   "Visitors love the cakes, but they also come because of the ___ atmosphere. (FRIEND)": "Návštěvníci mají rádi dorty, ale chodí i kvůli přátelské atmosféře.",
+   "Doctors say that work of this kind is good for your ___. (HEALTHY)": "Lékaři říkají, že taková práce je dobrá pro zdraví.",
+   "Mrs Weiss, who is 84, has just trained two new bakers, and she has no ___ of stopping. (INTEND)": "Paní Weissová, které je 84, zrovna zaučila dva nové pekaře a nemá v úmyslu přestat."
+  },
+  "why": [
+   [
+    0,
+    "“an” shows a vowel at the beginning: un- + usual.",
+    "„an“ ukazuje na samohlásku na začátku: un- + usual."
+   ],
+   [
+    1,
+    "An adjective before “men and women”: people who have retired.",
+    "Před „men and women“ přídavné jméno: lidé v důchodu."
+   ],
+   [
+    2,
+    "After “grandmother’s” comes a noun. “Cooker” is a machine.",
+    "Po „grandmother’s“ podstatné jméno. „Cooker“ je sporák."
+   ],
+   [
+    3,
+    "The bank didn’t believe in it: un- + realistic.",
+    "Banka tomu nevěřila: un- + realistic."
+   ],
+   [
+    4,
+    "After “a” comes a noun: reserve → reservation.",
+    "Po „a“ podstatné jméno: reserve → reservation."
+   ],
+   [
+    5,
+    "“friendly” ends in -ly, but it is an adjective.",
+    "„friendly“ končí na -ly, ale je to přídavné jméno."
+   ],
+   [
+    6,
+    "After “your” comes the noun.",
+    "Po „your“ podstatné jméno."
+   ],
+   [
+    7,
+    "“have no intention of doing something” = not plan to do it.",
+    "„have no intention of“ + -ing = nemít v úmyslu."
+   ]
+  ]
+ },
+ "hid-b2-t4-4": {
+  "ex": {
+   "type": "gap",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "grammar",
+   "tags": [
+    "grammar",
+    "b2 first: exam practice"
+   ],
+   "title": "Our fourth test, Use of English Part 4: key words",
+   "description": "Write two to five words. Use the word in capitals and don’t change it.",
+   "instructions": "Write two to five words. Use the word in capitals and don’t change it.",
+   "items": [
+    {
+     "text": "We couldn’t start before Jana arrived. (UNTIL) → We had ___ Jana arrived.",
+     "answer": [
+      "to wait until"
+     ]
+    },
+    {
+     "text": "Petr was able to open the door without a key. (MANAGED) → Petr ___ the door without a key.",
+     "answer": [
+      "managed to open"
+     ]
+    },
+    {
+     "text": "Everybody said it was Karel’s fault that we lost the match. (BLAMED) → Everybody ___ losing the match.",
+     "answer": [
+      "blamed Karel for"
+     ]
+    },
+    {
+     "text": "I like walking more than driving. (PREFER) → I ___ driving.",
+     "answer": [
+      "prefer walking to"
+     ]
+    },
+    {
+     "text": "Please don’t forget to call the doctor. (REMEMBER) → Please ___ the doctor.",
+     "answer": [
+      "remember to call",
+      "do remember to call"
+     ]
+    },
+    {
+     "text": "The tickets were cheaper than I had expected. (EXPENSIVE) → The tickets ___ I had expected.",
+     "answer": [
+      "were not as expensive as",
+      "weren’t as expensive as",
+      "weren't as expensive as",
+      "weren’t so expensive as",
+      "weren't so expensive as",
+      "were not so expensive as",
+      "were less expensive than"
+     ]
+    }
+   ]
+  },
+  "cz": {
+   "We couldn’t start before Jana arrived. (UNTIL) → We had ___ Jana arrived.": "Museli jsme počkat, až Jana přijde.",
+   "Petr was able to open the door without a key. (MANAGED) → Petr ___ the door without a key.": "Petrovi se podařilo otevřít dveře bez klíče.",
+   "Everybody said it was Karel’s fault that we lost the match. (BLAMED) → Everybody ___ losing the match.": "Všichni dávali Karlovi za vinu, že jsme prohráli zápas.",
+   "I like walking more than driving. (PREFER) → I ___ driving.": "Radši chodím, než řídím.",
+   "Please don’t forget to call the doctor. (REMEMBER) → Please ___ the doctor.": "Nezapomeň prosím zavolat doktorovi.",
+   "The tickets were cheaper than I had expected. (EXPENSIVE) → The tickets ___ I had expected.": "Lístky nebyly tak drahé, jak jsem čekal."
+  },
+  "why": [
+   [
+    0,
+    "“couldn’t start before” = “had to wait until”.",
+    "„couldn’t start before“ = „had to wait until“."
+   ],
+   [
+    1,
+    "“manage to do something” = be able to do it, although it is difficult.",
+    "„manage to do“ = podařit se."
+   ],
+   [
+    2,
+    "“blame somebody for doing something”.",
+    "„blame somebody for“ + -ing = dávat někomu za vinu."
+   ],
+   [
+    3,
+    "“prefer” + -ing + “to” + -ing.",
+    "„prefer“ + -ing + „to“ + -ing."
+   ],
+   [
+    4,
+    "“don’t forget to do” = “remember to do”. “Remember calling” is about the past.",
+    "„don’t forget to do“ = „remember to do“. „Remember calling“ je o minulosti."
+   ],
+   [
+    5,
+    "“cheaper than” = “not as expensive as” or “less expensive than”.",
+    "„cheaper than“ = „not as expensive as“ nebo „less expensive than“."
+   ]
+  ]
+ },
  "hid-mat-test-1": {
   "ex": {
    "type": "listen",
@@ -8556,6 +9553,1427 @@
     6,
     "“It was a cow” is the answer to his question about the picture on the fence.",
     "Věta „It was a cow“ odpovídá na otázku z jejich první lekce."
+   ]
+  ]
+ },
+ "hid-b2-t3-8": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our third test, Listening Part 1: eight short recordings",
+   "description": "Choose A, B or C for each recording.",
+   "audio": "audio/hid-b2-t3-8.mp3",
+   "before": "You will hear eight short recordings. They are not connected. Read each question before you listen.",
+   "speakers": [
+    "Woman",
+    "Man"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "One. I bought these boots from you in October, and they’re warm, and they don’t let any water in. It’s just that they’ve started to sound like a duck. I work in a library. Every time I move, forty people look up."
+    ],
+    [
+     "Man",
+     "Two. I’ve read your application twice. You speak the languages, you’ve got the experience, and I’d love to work with you. The thing is, we need somebody from Monday, and you can’t start before March. I’m really sorry."
+    ],
+    [
+     "Woman",
+     "Three. People ask me why I still go by train when flying’s cheaper. I’d like to say that it’s because of the environment. But it’s because nobody can ask me to do anything there. Six hours, a window, and no signal."
+    ],
+    [
+     "Man",
+     "Four. It’s been the wettest April for thirty years, and I know that you’re all tired of hearing it. Tomorrow starts dry, and some of you will even see the sun. Don’t let that fool you, though. If you want to cut the grass, do it before lunch."
+    ],
+    [
+     "Woman",
+     "Five. Dad, don’t worry, I’m fine, and the car’s fine. I’ve locked the keys inside it, that’s all, and there’s a man coming in an hour. I’m only calling because there’s nothing to do here. Tell me something. What are you having for dinner?"
+    ],
+    [
+     "Man",
+     "Six. My grandfather had one rule about fishing. You never say how big the fish was. You just say that you had a nice day. I didn’t understand that until I got my first job and sat in my first meeting."
+    ],
+    [
+     "Woman",
+     "Seven. The new swimming pool opens on Saturday, and the first two hundred visitors swim for free. But if I were you, I’d wait until Sunday. I went to have a look last night, and they were still putting in the showers."
+    ],
+    [
+     "Man",
+     "Eight. I wouldn’t say that we argued. She said what she thought, I said what I thought, and then we both looked at the ceiling for a while. In the end we threw a coin in the air, and now we’ve got an orange kitchen."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. What is wrong with the woman’s boots?",
+     "options": [
+      "They are too noisy.",
+      "They let water in.",
+      "They are not warm enough."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. Why won’t the woman get the job?",
+     "options": [
+      "She isn’t free soon enough.",
+      "She hasn’t got enough experience.",
+      "She doesn’t speak the right languages."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "3. Why does the woman like going by train?",
+     "options": [
+      "She gets some peace there.",
+      "It is better for nature.",
+      "It is cheaper than flying."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "4. What will the weather be like tomorrow afternoon?",
+     "options": [
+      "wet",
+      "sunny",
+      "windy"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "5. Why is the woman calling her father?",
+     "options": [
+      "She has to wait and she is bored.",
+      "She needs him to bring her the keys.",
+      "She is going to miss dinner."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "6. What did the man learn from his grandfather?",
+     "options": [
+      "not to talk about how successful you are",
+      "to tell people exactly what happened",
+      "to be patient"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "7. What does the woman advise people to do?",
+     "options": [
+      "go a day later",
+      "arrive early on Saturday",
+      "have a shower at home"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "8. How did the couple choose the colour?",
+     "options": [
+      "by chance",
+      "They asked a friend.",
+      "One of them changed their mind."
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. What is wrong with the woman’s boots?": "Co je s botami té ženy špatně?",
+   "2. Why won’t the woman get the job?": "Proč žena tu práci nedostane?",
+   "3. Why does the woman like going by train?": "Proč žena ráda jezdí vlakem?",
+   "4. What will the weather be like tomorrow afternoon?": "Jaké bude zítra odpoledne počasí?",
+   "5. Why is the woman calling her father?": "Proč žena volá tátovi?",
+   "6. What did the man learn from his grandfather?": "Co se muž naučil od dědečka?",
+   "7. What does the woman advise people to do?": "Co žena lidem radí?",
+   "8. How did the couple choose the colour?": "Jak si pár vybral barvu?"
+  },
+  "why": [
+   [
+    0,
+    "“They’ve started to sound like a duck.”",
+    "Vydávají zvuk a v knihovně to ruší."
+   ],
+   [
+    1,
+    "“We need somebody from Monday, and you can’t start before March.”",
+    "Mohla by nastoupit až v březnu."
+   ],
+   [
+    2,
+    "“Nobody can ask me to do anything there.”",
+    "Má tam klid, nikdo po ní nic nechce."
+   ],
+   [
+    3,
+    "“If you want to cut the grass, do it before lunch.” The sun won’t stay.",
+    "Trávu máš posekat do oběda, potom začne pršet."
+   ],
+   [
+    4,
+    "“I’m only calling because there’s nothing to do here.”",
+    "Čeká na pomoc a nudí se."
+   ],
+   [
+    5,
+    "“You never say how big the fish was.”",
+    "Nechlubit se."
+   ],
+   [
+    6,
+    "“If I were you, I’d wait until Sunday.”",
+    "Počkat do neděle."
+   ],
+   [
+    7,
+    "“In the end we threw a coin in the air.”",
+    "Hodili si mincí."
+   ]
+  ]
+ },
+ "hid-b2-t3-9": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our third test, Listening Part 2: wooden horses",
+   "description": "Complete the sentences with a word or a short phrase.",
+   "audio": "audio/hid-b2-t3-9.mp3",
+   "before": "You will hear a woman called Iris Cole talking about repairing the horses of old merry-go-rounds (kolotoč). Complete the sentences with one to three words.",
+   "speakers": [
+    "Iris"
+   ],
+   "lines": [
+    [
+     "Iris",
+     "Good evening. I’m Iris Cole, and I repair wooden horses. Not toys. I mean the big ones that go round and round at a fair, with music. There are five people in this country who can do it, and I’ve been the youngest of them for twenty years."
+    ],
+    [
+     "Iris",
+     "I studied chemistry, believe it or not, and I was working in a paint factory when an old man rang and asked which of our paints was strong enough for children. I went to see what he meant. He had thirty horses in a barn, and some of them were over a hundred years old. I never went back to the factory, except to buy paint."
+    ],
+    [
+     "Iris",
+     "When I get a new horse, I don’t touch it for a week. I just look at it. Then I take off the paint with a small knife, one layer after another. There can be fifteen of them. It’s like reading a diary from the end. Once I found a name under the paint, Dora. Three years later I met a lady who was over ninety, and she told me that her father had painted those horses, and that Dora was her sister."
+    ],
+    [
+     "Iris",
+     "People think that the legs are the problem, because they’re so thin. In fact, it’s the ears. Children hold on to them when they should be holding on to the pole. I make a new pair nearly every month, and I use the wood of old church benches, because it’s hard and very dry. The tails are real hair, and I get that from a farmer who lives near me. He keeps it for me in a pillowcase."
+    ],
+    [
+     "Iris",
+     "One horse takes me about six weeks. The owners always want it to look new, and I always try to change their minds. If children have been kissing a horse on the nose since 1910, there’s no paint left on it, and I leave it like that. For me it’s the most beautiful part."
+    ],
+    [
+     "Iris",
+     "And when it’s finished, yes, I have to test it. I put the music on, I get on the horse, and I go round a few times. I always do it in the evening, when nobody’s looking."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Iris studied ___.",
+     "type": "text",
+     "answer": [
+      "chemistry"
+     ]
+    },
+    {
+     "q": "Her first job was in a factory that made ___.",
+     "type": "text",
+     "answer": [
+      "paint",
+      "paints"
+     ]
+    },
+    {
+     "q": "The old man kept his horses in a ___.",
+     "type": "text",
+     "answer": [
+      "barn"
+     ]
+    },
+    {
+     "q": "An old horse can have ___ layers of paint.",
+     "type": "text",
+     "answer": [
+      "fifteen",
+      "15"
+     ]
+    },
+    {
+     "q": "Under the paint of one horse she found a ___.",
+     "type": "text",
+     "answer": [
+      "name",
+      "girl’s name",
+      "girl's name"
+     ]
+    },
+    {
+     "q": "The parts that she repairs most often are the ___.",
+     "type": "text",
+     "answer": [
+      "ears"
+     ]
+    },
+    {
+     "q": "She makes new parts from old church ___.",
+     "type": "text",
+     "answer": [
+      "benches",
+      "bench"
+     ]
+    },
+    {
+     "q": "She gets the hair for the tails from a ___.",
+     "type": "text",
+     "answer": [
+      "farmer",
+      "local farmer"
+     ]
+    },
+    {
+     "q": "It takes her about ___ to repair one horse.",
+     "type": "text",
+     "answer": [
+      "six weeks",
+      "6 weeks"
+     ]
+    },
+    {
+     "q": "She doesn’t put new paint on the ___ if children have kissed it.",
+     "type": "text",
+     "answer": [
+      "nose"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Iris studied ___.": "Iris studovala ___.",
+   "Her first job was in a factory that made ___.": "Nejdřív pracovala v továrně na ___.",
+   "The old man kept his horses in a ___.": "Starý pán měl koně ve ___.",
+   "An old horse can have ___ layers of paint.": "Starý kůň může mít ___ vrstev barvy.",
+   "Under the paint of one horse she found a ___.": "Pod barvou jednoho koně našla ___.",
+   "The parts that she repairs most often are the ___.": "Nejčastěji opravuje ___.",
+   "She makes new parts from old church ___.": "Nové díly vyrábí ze starých kostelních ___.",
+   "She gets the hair for the tails from a ___.": "Žíně na ocasy dostává od ___.",
+   "It takes her about ___ to repair one horse.": "Oprava jednoho koně jí trvá asi ___.",
+   "She doesn’t put new paint on the ___ if children have kissed it.": "Novou barvu nedává na ___, když ho děti líbaly."
+  },
+  "why": [
+   [
+    0,
+    "“I studied chemistry, believe it or not.”",
+    "Chemii."
+   ],
+   [
+    1,
+    "“I was working in a paint factory.”",
+    "Na barvy."
+   ],
+   [
+    2,
+    "“He had thirty horses in a barn.”",
+    "Ve stodole."
+   ],
+   [
+    3,
+    "One layer after another: “there can be fifteen of them”.",
+    "Patnáct."
+   ],
+   [
+    4,
+    "“Once I found a name under the paint, Dora.”",
+    "Jméno."
+   ],
+   [
+    5,
+    "“In fact, it’s the ears.” Not the legs.",
+    "Uši, ne nohy."
+   ],
+   [
+    6,
+    "“I use the wood of old church benches.”",
+    "Z lavic."
+   ],
+   [
+    7,
+    "“I get that from a farmer who lives near me.”",
+    "Od farmáře."
+   ],
+   [
+    8,
+    "“One horse takes me about six weeks.”",
+    "Šest týdnů."
+   ],
+   [
+    9,
+    "“There’s no paint left on it, and I leave it like that.”",
+    "Na nos."
+   ]
+  ]
+ },
+ "hid-b2-t3-10": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our third test, Listening Part 3: the day I was late",
+   "description": "Match each speaker with a sentence.",
+   "audio": "audio/hid-b2-t3-10.mp3",
+   "before": "You will hear five people talking about a day when they were late. What happened to each of them? Read the eight sentences first. Three of them you will not need.",
+   "speakers": [
+    "Speaker"
+   ],
+   "lines": [
+    [
+     "Speaker",
+     "Speaker one. I missed the train by about three seconds. The doors closed on my scarf. There was one other person on the platform who’d missed it too, and he offered me a biscuit. We’ve got two children now, and he’s still late for everything."
+    ],
+    [
+     "Speaker",
+     "Speaker two. The interview was at ten, and I got there at quarter past. The lady at the desk just shook her head. I was so angry with myself that I walked all the way home, and in the window of a bicycle shop I saw a piece of paper: help needed. That was eight years ago. Half of the shop is mine now."
+    ],
+    [
+     "Speaker",
+     "Speaker three. It was my own birthday party, and because of the snow I was an hour late. I stood outside the door and I could hear them. They weren’t annoyed at all. They were telling stories about me, one after another, and they were lovely stories. I stayed there in the cold for another ten minutes, just to hear the end."
+    ],
+    [
+     "Speaker",
+     "Speaker four. My son was a tree in the school play. He had one sentence, and by the time I’d found somewhere to park, he’d said it. He told me that it didn’t matter. He was seven, and he was being kind to me. That was twelve years ago, and since then I’ve been ten minutes early for everything."
+    ],
+    [
+     "Speaker",
+     "Speaker five. I told my boss that I’d been stuck in the lift. I described it very well: how dark it was, and the old man with the dog. She listened and said how awful it must have been. Then she told me that the lift had been out of order since Friday."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Speaker 1",
+     "options": [
+      "The speaker was caught telling a lie.",
+      "The speaker found a better job.",
+      "The speaker lost some money.",
+      "The speaker had an argument with a friend.",
+      "The speaker decided to change.",
+      "The speaker had an accident.",
+      "The speaker met a future partner.",
+      "The speaker heard something nice."
+     ],
+     "answer": 6
+    },
+    {
+     "q": "Speaker 2",
+     "options": [
+      "The speaker was caught telling a lie.",
+      "The speaker found a better job.",
+      "The speaker lost some money.",
+      "The speaker had an argument with a friend.",
+      "The speaker decided to change.",
+      "The speaker had an accident.",
+      "The speaker met a future partner.",
+      "The speaker heard something nice."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Speaker 3",
+     "options": [
+      "The speaker was caught telling a lie.",
+      "The speaker found a better job.",
+      "The speaker lost some money.",
+      "The speaker had an argument with a friend.",
+      "The speaker decided to change.",
+      "The speaker had an accident.",
+      "The speaker met a future partner.",
+      "The speaker heard something nice."
+     ],
+     "answer": 7
+    },
+    {
+     "q": "Speaker 4",
+     "options": [
+      "The speaker was caught telling a lie.",
+      "The speaker found a better job.",
+      "The speaker lost some money.",
+      "The speaker had an argument with a friend.",
+      "The speaker decided to change.",
+      "The speaker had an accident.",
+      "The speaker met a future partner.",
+      "The speaker heard something nice."
+     ],
+     "answer": 4
+    },
+    {
+     "q": "Speaker 5",
+     "options": [
+      "The speaker was caught telling a lie.",
+      "The speaker found a better job.",
+      "The speaker lost some money.",
+      "The speaker had an argument with a friend.",
+      "The speaker decided to change.",
+      "The speaker had an accident.",
+      "The speaker met a future partner.",
+      "The speaker heard something nice."
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Speaker 1": "Mluvčí 1",
+   "Speaker 2": "Mluvčí 2",
+   "Speaker 3": "Mluvčí 3",
+   "Speaker 4": "Mluvčí 4",
+   "Speaker 5": "Mluvčí 5"
+  },
+  "why": [
+   [
+    0,
+    "The man with the biscuit: “We’ve got two children now.”",
+    "Muž se sušenkou je dnes otcem jejích dětí."
+   ],
+   [
+    1,
+    "He missed the interview, but “half of the shop is mine now”.",
+    "Pohovor nestihl, ale dnes mu patří půlka obchodu."
+   ],
+   [
+    2,
+    "“They were telling stories about me”, and “they were lovely stories”.",
+    "Za dveřmi o ní hezky mluvili."
+   ],
+   [
+    3,
+    "“Since then I’ve been ten minutes early for everything.”",
+    "Od té doby chodí všude o deset minut dřív."
+   ],
+   [
+    4,
+    "The lift “had been out of order since Friday”.",
+    "Výtah nejezdil už od pátku, takže si to vymyslela."
+   ]
+  ]
+ },
+ "hid-b2-t3-11": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our third test, Listening Part 4: a place to fall down",
+   "description": "Listen to the interview and choose A, B or C.",
+   "audio": "audio/hid-b2-t3-11.mp3",
+   "before": "You will hear an interview with a woman who designs playgrounds. Read the questions first.",
+   "speakers": [
+    "Presenter",
+    "Tess"
+   ],
+   "lines": [
+    [
+     "Presenter",
+     "My guest tonight is Tess Arden, who designs playgrounds. Tess, some parents say that your playgrounds are dangerous."
+    ],
+    [
+     "Tess",
+     "They do, and I always thank them. My playgrounds look more dangerous than they are. With the normal ones it’s the other way round. They look safe, so the children get bored and climb up the outside of the slide, and that’s when somebody breaks an arm."
+    ],
+    [
+     "Presenter",
+     "Where did you get the idea?"
+    ],
+    [
+     "Tess",
+     "From a failure. We’d finished a playground in Bristol, very modern, very expensive, and on the opening day all the children were next door, on a building site, in a pile of sand. The mayor was making a speech to an empty swing. I climbed over the fence and asked them what was so good about it. And a girl said, “Nobody’s finished it yet.”"
+    ],
+    [
+     "Presenter",
+     "So what do yours look like?"
+    ],
+    [
+     "Tess",
+     "Unfinished. There’s wood, there’s water, there are ropes and old tyres, and it looks different every week, because the children move everything. Not everybody likes that. One gentleman who lives opposite wrote to me every month to say how ugly it was. I wrote back that I agreed with him. It isn’t there to be looked at."
+    ],
+    [
+     "Presenter",
+     "And what about accidents?"
+    ],
+    [
+     "Tess",
+     "We’ve counted them for nine years, and we have fewer than other playgrounds. Small ones, yes, plenty. But do you know when children fall? When somebody shouts “Be careful!” and they turn round to see who it is."
+    ],
+    [
+     "Presenter",
+     "What do you say to those parents?"
+    ],
+    [
+     "Tess",
+     "Nothing. I’ve put the benches a long way from the climbing tree, and there’s very good coffee there."
+    ],
+    [
+     "Presenter",
+     "You’re a mother yourself."
+    ],
+    [
+     "Tess",
+     "I am, and I’ll be honest with you. The first time my son went up that tree, I had to go and stand behind the café. I knew every branch of it, I’d tested them all myself, and it didn’t help. So I’m not laughing at anybody."
+    ],
+    [
+     "Presenter",
+     "And what are you working on now?"
+    ],
+    [
+     "Tess",
+     "A playground for people over seventy. Everybody smiles when I say that, and they ask me about chess tables. But I’ve talked to a lot of people of that age, and not one of them asked me for chess. They want a swing."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. What does Tess say about normal playgrounds?",
+     "options": [
+      "Children do dangerous things there because they are bored.",
+      "They look more dangerous than they really are.",
+      "They are only good for small children."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. What did the girl in Bristol like about the building site?",
+     "options": [
+      "She could still change things there.",
+      "There weren’t any adults.",
+      "It was modern."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "3. How did Tess react to the man who lives opposite?",
+     "options": [
+      "She said that he was right.",
+      "She made the playground prettier.",
+      "She didn’t answer his letters."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "4. When do children often fall, according to Tess?",
+     "options": [
+      "when somebody takes their attention away",
+      "when they climb too high",
+      "when they play with old tyres"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "5. How does Tess keep parents away from the tree?",
+     "options": [
+      "She has made another place more attractive.",
+      "She asks them to go home.",
+      "She explains the rules to them."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "6. What do we learn from the story about her son?",
+     "options": [
+      "Tess was as afraid as other parents are.",
+      "Tess hadn’t tested the tree well.",
+      "Her son didn’t want to climb."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "7. What does Tess say about people over seventy?",
+     "options": [
+      "They want to have fun and move.",
+      "They would like to play chess.",
+      "They don’t like her idea."
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. What does Tess say about normal playgrounds?": "Co Tess říká o běžných hřištích?",
+   "2. What did the girl in Bristol like about the building site?": "Co se holčičce v Bristolu líbilo na staveništi?",
+   "3. How did Tess react to the man who lives opposite?": "Jak Tess reagovala na muže, který bydlí naproti?",
+   "4. When do children often fall, according to Tess?": "Kdy podle Tess děti často padají?",
+   "5. How does Tess keep parents away from the tree?": "Jak Tess drží rodiče dál od stromu?",
+   "6. What do we learn from the story about her son?": "Co se dozvíme z příběhu o jejím synovi?",
+   "7. What does Tess say about people over seventy?": "Co Tess říká o lidech nad sedmdesát?"
+  },
+  "why": [
+   [
+    0,
+    "“The children get bored and climb up the outside of the slide.”",
+    "Děti se tam nudí, a tak lezou, kam nemají."
+   ],
+   [
+    1,
+    "“Nobody’s finished it yet.”",
+    "Nebylo hotové, a tak si tam děti mohly tvořit samy."
+   ],
+   [
+    2,
+    "“I wrote back that I agreed with him.”",
+    "Odepsala mu, že s ním souhlasí."
+   ],
+   [
+    3,
+    "“When somebody shouts “Be careful!” and they turn round”.",
+    "Když na ně někdo zavolá a ony se otočí."
+   ],
+   [
+    4,
+    "The benches are far away, “and there’s very good coffee there”.",
+    "Lavičky jsou daleko a je tam dobrá káva."
+   ],
+   [
+    5,
+    "She “had to go and stand behind the café”, although she knew the tree.",
+    "Strom znala, a přesto se bála jako každý rodič."
+   ],
+   [
+    6,
+    "“Not one of them asked me for chess. They want a swing.”",
+    "Nechtějí šachy, chtějí houpačku."
+   ]
+  ]
+ },
+ "hid-b2-t4-8": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our fourth test, Listening Part 1: eight short recordings",
+   "description": "Choose A, B or C for each recording.",
+   "audio": "audio/hid-b2-t4-8.mp3",
+   "before": "You will hear eight short recordings. They are not connected. Read each question before you listen.",
+   "speakers": [
+    "Woman",
+    "Man"
+   ],
+   "lines": [
+    [
+     "Woman",
+     "One. I’m not complaining about the present. But it’s the third year that my sister’s given me a cookery book, and the last one was called Easy Meals for Beginners. I’m starting to think that she’s trying to tell me something."
+    ],
+    [
+     "Man",
+     "Two. If you’re waiting for the ten fifteen to Brighton, I’m afraid it’s now expected at ten fifty. There’s a horse standing on the line. It isn’t hurt, it just doesn’t want to leave. We’ll let you know when it changes its mind."
+    ],
+    [
+     "Woman",
+     "Three. I said two centimetres, and the hairdresser said, of course. Then she told me about her holiday in Greece, and it was a very long holiday, and I think that’s where it went wrong. My husband says that it’ll grow."
+    ],
+    [
+     "Man",
+     "Four. Our flat’s tiny, it’s on a busy street, and we can hear what the neighbours are watching on television. But when I’m lying in the bath, I can see the castle. You don’t move away from something like that."
+    ],
+    [
+     "Woman",
+     "Five. Thank you for ringing the Grand Theatre. If you’d like to change your tickets, please press one. If you’ve lost them, please press two. If you’re calling about Saturday’s performance, every seat’s been taken, and we’re sorry, but pressing anything won’t help."
+    ],
+    [
+     "Man",
+     "Six. Everybody asked why I was selling the motorbike. They thought that I’d had an accident, or that my wife had told me to. But I went out to the garage one sunny Sunday, and I looked at it, and I found out that I’d rather sit in the garden."
+    ],
+    [
+     "Woman",
+     "Seven. I know that they’ve got their phones under the desk, and I can live with that. What I can’t stand is that they think I don’t know. Nobody looks at their own knees and smiles."
+    ],
+    [
+     "Man",
+     "Eight. Right, the cake’s in the oven, and it needs forty minutes. I’ll be back by then. Whatever you do, don’t open the door to have a look at it. I know you. Just sit down and read something."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. What does the woman think her sister is telling her?",
+     "options": [
+      "that she isn’t a good cook",
+      "that she eats too much",
+      "that books are the best presents"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. Why is the train late?",
+     "options": [
+      "There is an animal in its way.",
+      "There has been an accident.",
+      "The driver hasn’t arrived."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "3. What does the woman think about her haircut?",
+     "options": [
+      "Her hair is too short now.",
+      "It cost too much.",
+      "It took too long."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "4. Why doesn’t the man want to move?",
+     "options": [
+      "He loves the view.",
+      "The flat is cheap.",
+      "He likes his neighbours."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "5. What do we learn about Saturday’s performance?",
+     "options": [
+      "There are no tickets left.",
+      "It has been cancelled.",
+      "You can change your tickets for it."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "6. Why is the man selling his motorbike?",
+     "options": [
+      "He isn’t interested in it any more.",
+      "He has had an accident.",
+      "His wife is afraid."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "7. What annoys the teacher?",
+     "options": [
+      "The students think that she doesn’t notice.",
+      "The students use their phones.",
+      "The students laugh at her."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "8. What does the man ask his friend to do?",
+     "options": [
+      "leave the cake alone",
+      "take the cake out in time",
+      "look at the cake after a while"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. What does the woman think her sister is telling her?": "Co jí podle ní chce sestra naznačit?",
+   "2. Why is the train late?": "Proč má vlak zpoždění?",
+   "3. What does the woman think about her haircut?": "Co si žena myslí o svém účesu?",
+   "4. Why doesn’t the man want to move?": "Proč se muž nechce stěhovat?",
+   "5. What do we learn about Saturday’s performance?": "Co se dozvíme o sobotním představení?",
+   "6. Why is the man selling his motorbike?": "Proč muž prodává motorku?",
+   "7. What annoys the teacher?": "Co učitelku štve?",
+   "8. What does the man ask his friend to do?": "Co muž chce po kamarádovi?"
+  },
+  "why": [
+   [
+    0,
+    "The last book was “Easy Meals for Beginners”.",
+    "Dostala kuchařku pro začátečníky."
+   ],
+   [
+    1,
+    "“There’s a horse standing on the line.”",
+    "Na trati stojí kůň."
+   ],
+   [
+    2,
+    "She wanted “two centimetres”, and her husband says “that it’ll grow”.",
+    "Chtěla zkrátit o dva centimetry a manžel ji utěšuje, že to doroste."
+   ],
+   [
+    3,
+    "“When I’m lying in the bath, I can see the castle.”",
+    "Z vany vidí na hrad."
+   ],
+   [
+    4,
+    "“Every seat’s been taken.”",
+    "Všechna místa jsou obsazená."
+   ],
+   [
+    5,
+    "“I found out that I’d rather sit in the garden.”",
+    "Už ho to nebaví, radši sedí na zahradě."
+   ],
+   [
+    6,
+    "“What I can’t stand is that they think I don’t know.”",
+    "Že si myslí, že o tom neví."
+   ],
+   [
+    7,
+    "“Whatever you do, don’t open the door.”",
+    "Aby troubu vůbec neotvíral."
+   ]
+  ]
+ },
+ "hid-b2-t4-9": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our fourth test, Listening Part 2: a post office on the ice",
+   "description": "Complete the sentences with a word or a short phrase.",
+   "audio": "audio/hid-b2-t4-9.mp3",
+   "before": "You will hear a woman called Laura Finn talking about her work in Antarctica. Complete the sentences with one to three words.",
+   "speakers": [
+    "Laura"
+   ],
+   "lines": [
+    [
+     "Laura",
+     "Hello, everyone. I’m Laura Finn, and I’ve just come back from Antarctica, where I worked in a post office for five months. There were four of us on an island the size of a football pitch, and about a thousand penguins."
+    ],
+    [
+     "Laura",
+     "I saw the advertisement on a bus. I was a dentist’s assistant at the time, and it was raining. Two thousand people had applied for the job. At the interview they didn’t ask me anything about letters. They asked me how I’d feel without a shower for a month. I said that I’d grown up with three brothers, and I think that’s why they took me."
+    ],
+    [
+     "Laura",
+     "We all lived in one room. There was no internet and no running water, so every morning somebody had to go out for ice, and we melted it. In the first week I missed my phone. After that, I only missed fruit. At Christmas a ship brought us a box of oranges, and for a while we just sat there and smelled them."
+    ],
+    [
+     "Laura",
+     "Ships came nearly every day, and the visitors wrote postcards, thousands of them. Every card needs a stamp, and we did it all by hand. My right arm’s still stronger than my left. It takes about six weeks for a card to get to Europe. I sent one to myself, and I was home before it was."
+    ],
+    [
+     "Laura",
+     "The other part of our job was counting. People wanted to know if the visitors were a problem for the penguins. So one half of the island is closed to people, and we counted the nests in both halves. And there’s no difference. If it’s a bad year for them, it’s because of the snow, and not because of us."
+    ],
+    [
+     "Laura",
+     "Everybody asks me about the cold. It was around zero most of the time, and I’ve been colder at bus stops in Leeds. What nobody tells you about is the smell. It gets into everything. When I came home, my mother hugged me, and then she put my jacket in the garden. It’s still out there."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Laura worked in Antarctica for ___.",
+     "type": "text",
+     "answer": [
+      "five months",
+      "5 months"
+     ]
+    },
+    {
+     "q": "She saw the advertisement for the job on a ___.",
+     "type": "text",
+     "answer": [
+      "bus"
+     ]
+    },
+    {
+     "q": "Before that, she worked for a ___.",
+     "type": "text",
+     "answer": [
+      "dentist"
+     ]
+    },
+    {
+     "q": "At the interview they asked her about living without a ___.",
+     "type": "text",
+     "answer": [
+      "shower"
+     ]
+    },
+    {
+     "q": "They got their water from ___.",
+     "type": "text",
+     "answer": [
+      "ice",
+      "melted ice"
+     ]
+    },
+    {
+     "q": "At Christmas they were happy to get some ___.",
+     "type": "text",
+     "answer": [
+      "oranges",
+      "fruit"
+     ]
+    },
+    {
+     "q": "A postcard needs about ___ to get to Europe.",
+     "type": "text",
+     "answer": [
+      "six weeks",
+      "6 weeks"
+     ]
+    },
+    {
+     "q": "They counted the ___ of the penguins on the whole island.",
+     "type": "text",
+     "answer": [
+      "nests"
+     ]
+    },
+    {
+     "q": "In a bad year, the problem is the ___, and not the visitors.",
+     "type": "text",
+     "answer": [
+      "snow"
+     ]
+    },
+    {
+     "q": "Because of the smell, Laura’s ___ had to stay in the garden.",
+     "type": "text",
+     "answer": [
+      "jacket"
+     ]
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Laura worked in Antarctica for ___.": "Laura pracovala v Antarktidě ___.",
+   "She saw the advertisement for the job on a ___.": "Inzerát na tu práci viděla v ___.",
+   "Before that, she worked for a ___.": "Předtím pracovala u ___.",
+   "At the interview they asked her about living without a ___.": "Na pohovoru se jí ptali na život bez ___.",
+   "They got their water from ___.": "Vodu získávali z ___.",
+   "At Christmas they were happy to get some ___.": "O Vánocích měli radost z ___.",
+   "A postcard needs about ___ to get to Europe.": "Pohled putuje do Evropy asi ___.",
+   "They counted the ___ of the penguins on the whole island.": "Po celém ostrově počítali ___ tučňáků.",
+   "In a bad year, the problem is the ___, and not the visitors.": "Ve špatném roce je problémem ___, a ne návštěvníci.",
+   "Because of the smell, Laura’s ___ had to stay in the garden.": "Kvůli zápachu musela Lauřina ___ zůstat na zahradě."
+  },
+  "why": [
+   [
+    0,
+    "“I worked in a post office for five months.”",
+    "Pět měsíců."
+   ],
+   [
+    1,
+    "“I saw the advertisement on a bus.”",
+    "V autobuse."
+   ],
+   [
+    2,
+    "“I was a dentist’s assistant at the time.”",
+    "U zubaře."
+   ],
+   [
+    3,
+    "“They asked me how I’d feel without a shower for a month.”",
+    "Bez sprchy."
+   ],
+   [
+    4,
+    "“Somebody had to go out for ice, and we melted it.”",
+    "Z ledu."
+   ],
+   [
+    5,
+    "“A ship brought us a box of oranges.”",
+    "Z pomerančů."
+   ],
+   [
+    6,
+    "“It takes about six weeks for a card to get to Europe.”",
+    "Šest týdnů."
+   ],
+   [
+    7,
+    "“We counted the nests in both halves.”",
+    "Hnízda."
+   ],
+   [
+    8,
+    "“It’s because of the snow, and not because of us.”",
+    "Sníh."
+   ],
+   [
+    9,
+    "“She put my jacket in the garden.”",
+    "Bunda."
+   ]
+  ]
+ },
+ "hid-b2-t4-10": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our fourth test, Listening Part 3: I won’t throw it away",
+   "description": "Match each speaker with a sentence.",
+   "audio": "audio/hid-b2-t4-10.mp3",
+   "before": "You will hear five people talking about an old thing that they still use. Why do they keep it? Read the eight sentences first. Three of them you will not need.",
+   "speakers": [
+    "Speaker"
+   ],
+   "lines": [
+    [
+     "Speaker",
+     "Speaker one. It’s a coat. It was my father’s, and it’s two sizes too big for me, and there’s a hole in one pocket. He used to have peppermints in there, and when it rains, you can still smell them. My wife’s bought me a new coat. It’s very nice. It hangs next to the old one."
+    ],
+    [
+     "Speaker",
+     "Speaker two. My phone’s got buttons, and my children are ashamed of me. But I drop it twice a week, and nothing happens to it, and I only have to charge it on Sundays. My daughter’s had three phones in the same time, and all of them had to be repaired."
+    ],
+    [
+     "Speaker",
+     "Speaker three. They’re just football socks. Yellow, or they used to be. I was wearing them in 2009 when we won for the first time ever, and I’ve never played without them since. I know it’s nonsense. We lost on Saturday, and do you know what my wife had done? She’d washed them."
+    ],
+    [
+     "Speaker",
+     "Speaker four. My washing machine’s thirty-one years old. People tell me that a new one would use less electricity, and perhaps it would. But where would the old one go? I’ve seen that place. It’s a mountain with birds on top. So when something breaks, I get my tools and I repair it."
+    ],
+    [
+     "Speaker",
+     "Speaker five. I drive a car from 1971. It’s slow, and it’s loud, and it’s always thirsty. But at every traffic light somebody opens a window and tells me about their grandfather, who had one just like it. I live alone, you see. When I drove a normal car, nobody ever said a word to me."
+    ]
+   ],
+   "items": [
+    {
+     "q": "Speaker 1",
+     "options": [
+      "It could be sold for a lot of money.",
+      "It brings the speaker luck.",
+      "It helps the speaker to meet people.",
+      "The speaker doesn’t want to make more rubbish.",
+      "The speaker can’t afford a new one.",
+      "It reminds the speaker of a person.",
+      "The speaker’s children like it.",
+      "It is more practical than a new one."
+     ],
+     "answer": 5
+    },
+    {
+     "q": "Speaker 2",
+     "options": [
+      "It could be sold for a lot of money.",
+      "It brings the speaker luck.",
+      "It helps the speaker to meet people.",
+      "The speaker doesn’t want to make more rubbish.",
+      "The speaker can’t afford a new one.",
+      "It reminds the speaker of a person.",
+      "The speaker’s children like it.",
+      "It is more practical than a new one."
+     ],
+     "answer": 7
+    },
+    {
+     "q": "Speaker 3",
+     "options": [
+      "It could be sold for a lot of money.",
+      "It brings the speaker luck.",
+      "It helps the speaker to meet people.",
+      "The speaker doesn’t want to make more rubbish.",
+      "The speaker can’t afford a new one.",
+      "It reminds the speaker of a person.",
+      "The speaker’s children like it.",
+      "It is more practical than a new one."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Speaker 4",
+     "options": [
+      "It could be sold for a lot of money.",
+      "It brings the speaker luck.",
+      "It helps the speaker to meet people.",
+      "The speaker doesn’t want to make more rubbish.",
+      "The speaker can’t afford a new one.",
+      "It reminds the speaker of a person.",
+      "The speaker’s children like it.",
+      "It is more practical than a new one."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Speaker 5",
+     "options": [
+      "It could be sold for a lot of money.",
+      "It brings the speaker luck.",
+      "It helps the speaker to meet people.",
+      "The speaker doesn’t want to make more rubbish.",
+      "The speaker can’t afford a new one.",
+      "It reminds the speaker of a person.",
+      "The speaker’s children like it.",
+      "It is more practical than a new one."
+     ],
+     "answer": 2
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "Speaker 1": "Mluvčí 1",
+   "Speaker 2": "Mluvčí 2",
+   "Speaker 3": "Mluvčí 3",
+   "Speaker 4": "Mluvčí 4",
+   "Speaker 5": "Mluvčí 5"
+  },
+  "why": [
+   [
+    0,
+    "The coat “was my father’s”, and his peppermints can still be smelled.",
+    "Kabát patřil tátovi a pořád voní po jeho mentolkách."
+   ],
+   [
+    1,
+    "“I drop it twice a week, and nothing happens to it.”",
+    "Nerozbije se a stačí ho nabít v neděli."
+   ],
+   [
+    2,
+    "They won in the socks, and he’s “never played without them since”.",
+    "Poprvé v nich vyhráli a od té doby v nich hraje pokaždé."
+   ],
+   [
+    3,
+    "“But where would the old one go?” She has seen the mountain of rubbish.",
+    "Nechce, aby pračka skončila na skládce."
+   ],
+   [
+    4,
+    "“At every traffic light somebody opens a window” and talks to him.",
+    "Díky autu si s ním lidé povídají."
+   ]
+  ]
+ },
+ "hid-b2-t4-11": {
+  "ex": {
+   "type": "listen",
+   "level": "B2",
+   "pack": "B2 First: exam practice",
+   "area": "other",
+   "tags": [
+    "listening",
+    "b2 first: exam practice"
+   ],
+   "title": "Our fourth test, Listening Part 4: the same bench",
+   "description": "Listen to the interview and choose A, B or C.",
+   "audio": "audio/hid-b2-t4-11.mp3",
+   "before": "You will hear an interview with a man who takes a photograph of the same place every day. Read the questions first.",
+   "speakers": [
+    "Presenter",
+    "Victor"
+   ],
+   "lines": [
+    [
+     "Presenter",
+     "Victor Lane has taken a photograph of the same bench every day for twelve years. Victor, why a bench?"
+    ],
+    [
+     "Victor",
+     "Because it’s opposite my bus stop. I wish I had a better story. Somebody had given me a camera, my bus was late, and the bench was the only thing that wasn’t moving. The next day the bus was late again."
+    ],
+    [
+     "Presenter",
+     "When did it become more than that?"
+    ],
+    [
+     "Victor",
+     "When I missed a day. I was lying in bed with the flu, and all I could think about was that somebody might be sitting there, and I wouldn’t know. So I sent my brother, and he took a picture of the wrong bench. I’ve still got it. It’s the only one that hangs on my wall."
+    ],
+    [
+     "Presenter",
+     "And what do you see after twelve years?"
+    ],
+    [
+     "Victor",
+     "People hope that I’ll tell them love stories. I’ve got about four thousand pictures of an empty bench and three hundred of a bench with somebody on it. But you start to see little things. There’s one week in October when the sun comes in under the trees at ten past eight, for about four minutes. I’d waited at that stop for years, and I’d never noticed."
+    ],
+    [
+     "Presenter",
+     "Do you talk to the people who sit there?"
+    ],
+    [
+     "Victor",
+     "I always ask them first, and nearly everybody says yes. There was one lady who said no, every Tuesday, for six years. We became quite good friends. After she died, her son brought me an envelope. Inside there was a photograph of her, on the bench, and on the back she’d written, “All right, then.”"
+    ],
+    [
+     "Presenter",
+     "Your pictures are in a gallery now. Has that changed anything?"
+    ],
+    [
+     "Victor",
+     "It has, and I’m not sure that I like it. People go there because they want to be in a picture. They bring flowers, they bring a guitar. I understand them, but it’s a bit like going fishing in a fish shop."
+    ],
+    [
+     "Presenter",
+     "And now the town wants to put a new bench there."
+    ],
+    [
+     "Victor",
+     "A metal one, yes. Eight hundred people have signed a letter against it, and I haven’t, and some of them are rather angry with me. But I’ve got twelve years of pictures which show that everything changes. It would be strange if I was the one who said stop."
+    ],
+    [
+     "Presenter",
+     "So what will you do on the day when the new one comes?"
+    ],
+    [
+     "Victor",
+     "I’ll be at the bus stop at ten past eight. And the bus will be late."
+    ]
+   ],
+   "items": [
+    {
+     "q": "1. Why did Victor choose the bench?",
+     "options": [
+      "It was simply there.",
+      "It was his favourite place.",
+      "Somebody had told him about it."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2. What did Victor find out when he was ill?",
+     "options": [
+      "how much he cared about the bench",
+      "how good his brother’s pictures were",
+      "how tired he was of the project"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "3. What has the project taught him?",
+     "options": [
+      "to notice small things",
+      "to wait for love stories",
+      "to get up earlier"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "4. What do we learn about the lady?",
+     "options": [
+      "In the end she gave him what he had asked for.",
+      "She was angry with him for six years.",
+      "She loved to be in pictures."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "5. Why isn’t Victor happy about the new visitors?",
+     "options": [
+      "They don’t behave naturally.",
+      "They leave flowers there.",
+      "They don’t ask him first."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "6. Why hasn’t Victor signed the letter?",
+     "options": [
+      "He thinks that change is normal.",
+      "He likes metal benches.",
+      "He is afraid of an argument."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "7. What is Victor going to do when the new bench comes?",
+     "options": [
+      "take his picture as always",
+      "look for another bench",
+      "stop the project"
+     ],
+     "answer": 0
+    }
+   ],
+   "words": [],
+   "ask": ""
+  },
+  "cz": {
+   "1. Why did Victor choose the bench?": "Proč si Victor vybral tu lavičku?",
+   "2. What did Victor find out when he was ill?": "Co Victor zjistil, když byl nemocný?",
+   "3. What has the project taught him?": "Co ho projekt naučil?",
+   "4. What do we learn about the lady?": "Co se dozvíme o té paní?",
+   "5. Why isn’t Victor happy about the new visitors?": "Proč Victora nové návštěvy netěší?",
+   "6. Why hasn’t Victor signed the letter?": "Proč Victor dopis nepodepsal?",
+   "7. What is Victor going to do when the new bench comes?": "Co Victor udělá, až přijde nová lavička?"
+  },
+  "why": [
+   [
+    0,
+    "“It’s opposite my bus stop”, and it “wasn’t moving”.",
+    "Byla naproti zastávce, nic víc za tím nebylo."
+   ],
+   [
+    1,
+    "“All I could think about was that somebody might be sitting there.”",
+    "Nemyslel na nic jiného než na lavičku."
+   ],
+   [
+    2,
+    "“You start to see little things”, for example the sun in October.",
+    "Začal si všímat maličkostí."
+   ],
+   [
+    3,
+    "She left him a photograph of her “on the bench”, with the words “All right, then”.",
+    "Nakonec mu svou fotku na lavičce nechala."
+   ],
+   [
+    4,
+    "“People go there because they want to be in a picture.”",
+    "Chodí tam jen kvůli fotce, není to přirozené."
+   ],
+   [
+    5,
+    "His pictures “show that everything changes”.",
+    "Jeho fotky ukazují, že se všechno mění."
+   ],
+   [
+    6,
+    "“I’ll be at the bus stop at ten past eight.”",
+    "Bude na zastávce jako vždycky."
    ]
   ]
  }
